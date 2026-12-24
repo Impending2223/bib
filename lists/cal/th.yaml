@@ -106,6 +106,14 @@ entries:
   - id: cal.thread.cambodia
     s: Cambodia
     c: 'Cambodia: Sihanouk, the government, its neutrality and its neighbors.'
+  - id: cal.thread.cameroon
+    s: Cameroon
+    c: 'Cameroon: its government, its independence and its dealings abroad.'
+    parent: africa
+  - id: cal.thread.madagascar
+    s: Madagascar
+    c: Madagascar's government, economy and dealings abroad.
+    parent: africa
   - id: cal.thread.canada
     s: Canada
     c: 'Canada: the federal government and the provinces.'
@@ -820,6 +828,27 @@ entries:
     s: Ivory Coast
     c: 'Ivory Coast: Houphouët-Boigny and the government, and their dealings abroad.'
     parent: africa
+  - id: cal.thread.congo-brazzaville
+    s: Congo (Brazzaville)
+    c: 'Congo (Brazzaville): Youlou''s government and those after it, its part in the affairs of the other Congo, and its ties with France, the Community and the Communist states.'
+  - id: cal.thread.dahomey
+    s: Dahomey
+    c: 'Dahomey: its governments, and its dealings with France and its neighbors.'
+  - id: cal.thread.mali
+    s: Mali
+    c: 'Mali: Keita''s government, its dealings with France, Algeria, the Soviet Union and China, and its neighbors.'
+  - id: cal.thread.mauritania
+    s: Mauritania
+    c: 'Mauritania: its government, Morocco''s claim to it, and its dealings with France and its neighbors.'
+  - id: cal.thread.niger
+    s: Niger
+    c: 'Niger: Diori''s government, and its dealings with France and its neighbors.'
+  - id: cal.thread.senegal
+    s: Senegal
+    c: 'Senegal: Senghor''s and Dia''s governments, and its dealings with France, the Community and its neighbors.'
+  - id: cal.thread.togo
+    s: Togo
+    c: 'Togo: its governments, and its dealings with France and its neighbors.'
   - id: cal.thread.kenya
     s: Kenya
     c: 'Kenya: Kenyatta and the government, and their dealings abroad.'
@@ -863,6 +892,9 @@ entries:
   - id: cal.thread.health
     s: 'U.S.: Health'
     c: 'Health policy other than Medicare: drugs, tobacco, mental health, the health professions, Medicaid, birth control and abortion. {{1966-03..1966-11|The health planning and allied health acts.}} {{1968-01..1968-10|Cohen to HEW.}}'
+  - id: cal.thread.lobbying
+    s: 'U.S.: Lobbying'
+    c: 'Lobbyists: their registrations, their spending and the law on them.'
   - id: cal.thread.hungary
     s: Hungary
     c: 'Hungary: the party, the government and the police, and their dealings abroad.'
@@ -1029,6 +1061,10 @@ entries:
     s: Honduras
     c: 'Honduras: the government, its parties and army, and Cuba.'
     parent: latin-america
+  - id: cal.thread.latin-america-nicaragua
+    s: Nicaragua
+    c: 'Nicaragua: the Somozas, their opponents and elections, and the United States there.'
+    parent: latin-america
   - id: cal.thread.latin-america-el-salvador
     s: El Salvador
     c: 'El Salvador: the government, its parties and army, and their dealings abroad.'
@@ -1089,6 +1125,10 @@ entries:
   - id: cal.thread.middle-east-dimona
     s: Dimona
     parent: middle-east
+  - id: cal.thread.middle-east-gulf
+    s: The Gulf states
+    c: 'The lower Gulf: Bahrain, Qatar, the Trucial States, and Muscat and Oman, their rulers and governments, and Britain''s place there.'
+    parent: middle-east
   - id: cal.thread.middle-east-iran-arms
     s: Iran's arms
     parent: middle-east
@@ -1145,6 +1185,10 @@ entries:
   - id: cal.thread.jordan
     s: Jordan
     c: 'Jordan: King Hussein, his government and their dealings abroad.'
+    parent: middle-east
+  - id: cal.thread.lebanon
+    s: Lebanon
+    c: 'Lebanon: its government, its economy and its dealings abroad.'
     parent: middle-east
   - id: cal.thread.saudi-arabia
     s: Saudi Arabia
@@ -1312,6 +1356,9 @@ entries:
   - id: cal.thread.spain
     s: Spain
     c: 'Spain: Franco''s government.'
+  - id: cal.thread.sweden
+    s: Sweden
+    c: 'Sweden: its government and its dealings abroad.'
   - id: cal.thread.specials-old-place
     s: Special elections
     see: specials
@@ -1357,6 +1404,9 @@ entries:
   - id: cal.thread.thailand
     s: Thailand
     c: 'Thailand: its governments, the alliance, its neighbors.'
+  - id: cal.thread.seato
+    s: SEATO
+    c: 'The Southeast Asia Treaty Organization: its councils, its members and its work.'
   - id: cal.thread.trade
     s: 'U.S.: Trade'
     c: 'Trade and the tariff: the Trade Expansion Act, the Kennedy Round, the sales to the Communist countries. {{1963-12-04..1963-12-24|Passman''s amendment.}} {{1968-01-01|The balance-of-payments program.}}'
@@ -1566,6 +1616,12 @@ entries:
   - id: cal.thread.welfare
     s: 'U.S.: Welfare'
     c: Public assistance and Social Security. {{1960-08-26..1960-08-29|Kerr–Mills.}} {{1961-02-02|Aid to children of the unemployed.}} {{1961-06-30|The Social Security Amendments of 1961.}} {{1962-11-06|Texas's ceiling on aid raised.}} {{1963-11-09|Texas's ceiling raised again.}} {{1965-03-23..1965-11-02|The Howard University address; Gallup on a guaranteed income; Texas joins the federal programs.}} {{1966-03-31..1966-04|New York's Medicaid law.}} {{1967-11-20|*Morris v. Williams*.}} {{1968-06-18|Gallup on a guaranteed income.}}
+  - id: cal.thread.social-security
+    s: 'U.S.: Social Security'
+    c: 'Social Security: old-age, survivors and disability insurance, its benefits and its taxes.'
+  - id: cal.thread.veterans
+    s: 'U.S.: Veterans'
+    c: 'Veterans: their pensions, benefits and hospitals, and their organizations.'
   - id: cal.thread.west-germany
     s: West Germany
     c: 'The West German government: the Chancellor, the Cabinet, the Bundestag and the parties.'
@@ -1573,6 +1629,12 @@ entries:
   - id: cal.thread.east-germany
     s: East Germany
     c: 'The East German government: Ulbricht, the party and the police, the economy, and their dealings abroad.'
+  - id: cal.thread.denmark
+    s: Denmark
+    c: 'Denmark: its governments, the alliance, its neighbors.'
+  - id: cal.thread.vatican
+    s: Vatican
+    c: The Pope and the Holy See as a government, and its dealings abroad.
   - id: cal.thread.white-house
     s: 'U.S.: White House restoration'
     c: The restoration of the White House's public rooms under Jacqueline Kennedy and its continuance under Lady Bird Johnson; the Fine Arts Committee, the White House Historical Association, the guidebook.

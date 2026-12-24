@@ -131,3 +131,14 @@ def test_combine_refuses_rather_than_writes_an_entry_that_cannot_be_stored(root,
     assert not touched and any("cuts do not fit" in x for x in rep.lines)
     assert series.get(DROP)[2]["id"] == DROP                     # nothing changed in memory
     assert (root / "lists" / "cal" / "196101.yaml").read_text(encoding="utf-8") == before
+
+
+def test_combine_carries_the_parts_and_the_order(root):
+    _mini(root, dict(BARE), dict(BARE, id=DROP))
+    p = root / "lists" / "cal" / "196101.yaml"
+    d = store.yaml.safe_load(p.read_text(encoding="utf-8"))
+    d["entries"][2].update(part_of=DROP, follows=[DROP])
+    store.dump_yaml(d, str(p))
+    now, _ = _combine(root)
+    e = now.get(OTHER)[2]
+    assert e["part_of"] == KEEP and e["follows"] == [KEEP]

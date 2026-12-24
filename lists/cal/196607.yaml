@@ -662,7 +662,7 @@ entries:
     when: July 3
     date: '1966-07-03'
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, nepal]
     follows:
       - cal.1966-07-03.china-leadership-7
     c: Zhou Enlai takes part in receiving Nepal's Crown Prince Birendra on his visit to China.{1}
@@ -685,7 +685,7 @@ entries:
     time: 1966-07-03T10:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, nepal]
     follows:
       - cal.1966-07-03.china-leadership-7
     c: Zhou receives and gives a banquet for Crown Prince Birendra of Nepal in the Great Hall of the People and goes with him to a Peking opera evening.
@@ -842,6 +842,14 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 171: all'
     tags: [polity:prc, vis:only:prc, a:place:peking]
+  - id: cal.1966-07-03.testing
+    when: July 3
+    date: '1966-07-03'
+    thread: testing
+    also: [france]
+    c: France tests a nuclear device on a Polynesian atoll.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 3, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages (July 4). The chronology calls it the first French H-bomb, the account the first French thermonuclear bomb. Check: the day; the account heading the 1966 pages gives July 4. Check: the kind of device; the same chronology gives the first French thermonuclear explosion as Aug. 24, 1968 ([[cal.1968-08-24.testing]]).'
+    tags: [polity:fr, ok:fields-place]
   - id: cal.1966-07-04.press-and-broadcasting
     when: July 4
     date: '1966-07-04'
@@ -957,7 +965,7 @@ entries:
     date: '1966-07-04'
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, nepal]
     c: Zhou attends the banquet given by Nepal's ambassador for the Crown Prince's visit.
     n: '[[w.zhou-enlai-waijiao-huodong]], 500 (July 4, 1966; evening; Beijing); [[w.chen-yi-nianpu]], 1155 (July 4, 1966, evening; Chen Yi toasts at the banquet of Nepal''s Ambassador 伦迪尔·苏巴 and his wife at the Great Hall of the People for the Crown Prince''s visit). Made public: [[w.zhou-enlai-waijiao-huodong]], 500 (1993; marking not seen). Names: Zhou Enlai.'
     src:
@@ -1040,6 +1048,15 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 168–169: all'
         - 'via x.1966-07-04.qinghua-fuzhong-work-group-report-material: all'
     tags: [polity:prc, vis:only:prc, a:place:peking]
+  - id: cal.1966-07-04.africa
+    when: July 4–8
+    date: '1966-07-04'
+    place: paris
+    thread: africa
+    also: [france]
+    c: De Gaulle receives in turn General Soglo, President of Dahomey; Grunitzky of Togo; General Lamizana of Upper Volta; Tombalbaye of Chad; and Colonel Bokassa of the Central African Republic.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 4–8, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages. Names: de Gaulle, Soglo, Grunitzky, Lamizana, Tombalbaye, Bokassa. Check: the day of each talk.'
+    tags: [name:de-gaulle-charles, name:christophe-soglo, name:nicolas-grunitzky, name:lamizana-sangoule, name:tombalbaye-francois, name:bokassa-jean-bedel, ok:name-untagged]
   - id: cal.1966-07-05.succession-us
     when: July 5
     date: '1966-07-05'
@@ -1229,6 +1246,7 @@ entries:
     when: July 5
     date: '1966-07-05'
     thread: china-may-sixteenth
+    also: [china-tibet]
     c: The Tibet Autonomous Region committee's 中共西藏自治区委 enlarged meeting decides to criticize by name in the press Jin Sha 金沙, deputy head of its propaganda department and chief editor of the *Xizang ribao* 西藏日报.
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 98. Made public: 2008.'
     src:
@@ -1281,6 +1299,14 @@ entries:
     c: Omaha. Mayor Sorensen keeps the police and 128 National Guardsmen on alert until Thursday, to break up any groups at 24th and Lake.
     n: '[[w.howard-then-the-burnings-began]], 85 (next after the Guard''s march, in Howard''s order). Check: the day of the order. See [[cal.1966-07-02.states-and-cities-omaha]]. Names: Sorensen.'
     tags: [state:ne, city:omaha, name:sorensen-a-v, a:place:omaha]
+  - id: cal.1966-07-05.france
+    when: July 5
+    date: '1966-07-05'
+    place: paris
+    thread: france
+    c: 'De Gaulle, having seen the Premier''s and the Interior Minister''s letters: approves that the organic law empower the Constitutional Council to set the time for new candidacies and put off the election if a candidate dies after filing; he thinks there is no need to raise the number of sponsors, the joke candidates not changing the result.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 5, 1966, note for Bernard Ducamin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Ducamin. Check: the place.'
+    tags: [name:de-gaulle-charles, name:bernard-ducamin]
   - id: cal.1966-07-06.vietnam
     when: July 6
     date: '1966-07-06'
@@ -1966,12 +1992,12 @@ entries:
     when: July 9
     date: '1966-07-09'
     place: paris
-    thread: africa
+    thread: ivory-coast
     also: [france]
     follows:
       - cal.1966-06-24.africa
     c: 'Élysée reception for the presidents of Niger, Gabon, the Ivory Coast, Dahomey, Togo, Upper Volta, Chad and the Central African Republic, after Tananarive. De Gaulle: the visit a chance to make their fraternal cooperation with France firmer.'
-    n: '[[w.gaulle-discours-et-messages-5]], July 9, 1966, at the Élysée. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], July 9, 1966, at the Élysée; [[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 9, 1966. Names: de Gaulle.'
     tags: [name:de-gaulle-charles, ok:name-untagged]
   - id: cal.1966-07-09.france
     when: July 9
@@ -1980,6 +2006,20 @@ entries:
     c: Law organizing the national police, after the work of a commission under Léon Noël, former president of the Constitutional Council, on reforming the police services and their relation to the courts.
     n: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the Ben Barka affair, n.25. To check: the law of July 9, 1966, on the national police. Names: Noël. Check: the place.'
     tags: [name:leon-noel]
+  - id: cal.1966-07-09.france-2
+    when: July 9
+    date: '1966-07-09'
+    thread: france
+    c: 'De Gaulle condoles with the Duchess of Choiseul-Praslin on the Duke''s death: he had a high notion of France and its service inherited from illustrious ancestors, proved in both wars and in the Resistance notably, and as long as his health let him gave de Gaulle his support.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 9, 1966, to the Duchess of Choiseul-Praslin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Choiseul-Praslin.'
+    tags: [name:de-gaulle-charles, name:duchesse-de-choiseul-praslin, name:duc-de-choiseul-praslin]
+  - id: cal.1966-07-09.france-3
+    when: July 9
+    date: '1966-07-09'
+    thread: france
+    c: 'De Gaulle to General Conquet, on Conquet''s word of a monument going up at Fleury-sous-Douaumont and a plan to bury Pétain at Douaumont: the battlefield and its military cemeteries would not do, for evident political reasons and by the tradition on the burial of combatants.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 9, 1966, to General Conquet. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Conquet, Pétain.'
+    tags: [name:de-gaulle-charles, name:general-conquet, name:philippe-petain, ok:fields-place]
   - id: cal.1966-07-10.open-housing
     when: July 10–11
     date: '1966-07-10'
@@ -2691,8 +2731,13 @@ entries:
     place: orly
     thread: laos
     also: [france, vietnam-diplomacy]
-    c: 'Orly: de Gaulle welcomes King Savang Vatthana of Laos and the Queen on a state visit, a chance for Laos and France to consult directly on the "baneful war" ravaging Southeast Asia.'
-    n: '[[w.gaulle-discours-et-messages-5]], July 12, 1966, at Orly. Names: de Gaulle, Savang Vatthana.'
+    c: 'Orly: de Gaulle welcomes King Savang Vatthana of Laos and the Queen on a state visit, a chance for Laos and France to consult directly on the "baneful war" ravaging Southeast Asia.{1} The official visit runs July 12–13.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], July 12, 1966, at Orly; [[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 12–13, 1966. Names: de Gaulle, Savang Vatthana.'
+    src:
+      c: 5822276e
+      rows:
+        - 'w.gaulle-discours-et-messages-5 July 12, 1966, at Orly: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 Aide-mémoire chronologique, July 12–13, 1966: 2'
     tags: [name:de-gaulle-charles, name:savang-vatthana]
   - id: cal.1966-07-12.laos-2
     when: July 12
@@ -2731,6 +2776,7 @@ entries:
     time: 1966-07-13T14:30Z
     place: washington
     thread: middle-east-iran-arms
+    also: [iran]
     c: 'Humphrey to Johnson: unless something changes, "the Shah is going to buy a package of Soviet arms."'
     n: '[FRUS 1964–68, XXII, doc. 155](https://history.state.gov/historicaldocuments/frus1964-68v22/d155). See [[cal.1966-06-29.middle-east]]. Names: Humphrey, Johnson, Pahlavi.'
     tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, name:pahlavi-mohammed-reza]
@@ -2961,7 +3007,7 @@ entries:
     date: '1966-07-14'
     time: 1966-07-14T16:10Z
     place: washington
-    thread: africa
+    thread: south-africa
     c: 'South West Africa. The NSC: Ball expects the World Court to rule against South Africa; avoid economic sanctions. Johnson asks for a task force on the question.'
     n: 'FRUS 1964–68, XXIV, docs. [621](https://history.state.gov/historicaldocuments/frus1964-68v24/d621), [622](https://history.state.gov/historicaldocuments/frus1964-68v24/d622). Made public: FRUS 1964–68, XXIV (1999). To check: [[w.irwin-gordian-knot]]; [[w.borstelmann-cold-war-and-the]]. See [[cal.1964-04-24.africa]]. Names: Ball, Johnson.'
     tags: [name:ball-george-w, name:johnson-lyndon-b, a:polity:za]
@@ -3534,6 +3580,29 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 254: all'
     tags: [polity:prc, vis:only:prc, a:place:tianjin, a:place:hebei]
+  - id: cal.1966-07-16.france
+    when: July 16
+    date: '1966-07-16'
+    thread: france
+    c: 'De Gaulle to General Conquet, who had sent him the report on the moral and military crisis of 1917 that Pétain had charged him to publish in due time: of very high historical interest; Conquet''s preliminary note well judged.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 16, 1966, to General Conquet. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Conquet, Pétain.'
+    tags: [name:de-gaulle-charles, name:general-conquet, name:philippe-petain]
+  - id: cal.1966-07-16.france-2
+    when: July 16
+    date: '1966-07-16'
+    place: paris
+    thread: france
+    c: France creates a sickness insurance scheme for those not on wages.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 16, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages. Check: the place.'
+    tags: [polity:fr]
+  - id: cal.1966-07-16.france-3
+    when: July 16
+    date: '1966-07-16'
+    place: paris
+    thread: france
+    c: The government draws up the bill on giving wage earners a share in firms' self-financing.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 16, 1966. Check: the place.'
+    tags: [polity:fr]
   - id: cal.1966-07-17.opinion
     when: July 17
     date: '1966-07-17'
@@ -3635,7 +3704,7 @@ entries:
     time: 1966-07-17T09:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     follows:
       - cal.1966-07-17.china-leadership-3
     c: Zhou receives Pakistan's ambassador Sultan Muhammad Khan in the Jiangsu Hall of the Great Hall of the People.
@@ -3722,7 +3791,8 @@ entries:
     when: July 18
     date: '1966-07-18'
     place: the-hague
-    thread: africa
+    thread: liberia
+    also: [south-africa]
     c: 'The World Court rejects the claims of Ethiopia and Liberia against South Africa over South West Africa, 8–7, the President''s casting vote deciding: no legal right or interest in the subject of the claims (Check).'
     n: '*South West Africa Cases (Ethiopia v. South Africa; Liberia v. South Africa)*, [1966 I.C.J. 6](https://www.icj-cij.org/case/46) (July 18, 1966). See [[cal.1966-07-14.africa]].'
     tags: [ok:section-ref, a:polity:et, a:polity:lr, a:polity:za]
@@ -3925,6 +3995,27 @@ entries:
     c: Peking 北京. Chen Yun 陈云 visits the exhibition "In agriculture learn from Dazhai" 农业学大寨 a third time.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 154. The order: after [[cal.1966-07-18.china-leadership]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 153–154, 154). Made public: [[w.chen-yun-nianpu-xiuding]], III, 154 (2015; marking not seen). See [[cal.1966-07-08.china-leadership-5]]. Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, a:place:peking, a:place:dazhai]
+  - id: cal.1966-07-18.france
+    when: July 18
+    date: '1966-07-18'
+    thread: france
+    c: 'De Gaulle to Mme Villetard de Laguérie at Bayancourt: twice before Henry de Laguérie''s death he came to the door of the Moulin and found no one; he and his wife, at Colombey from the end of July to Aug. 23, wish to call.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 18, 1966, to Mme H. Villetard de Laguérie. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Villetard de Laguérie, Laguérie.'
+    tags: [name:de-gaulle-charles, name:mme-h-villetard-de-laguerie, name:henry-de-laguerie, ok:fields-place]
+  - id: cal.1966-07-18.france-2
+    when: July 18
+    date: '1966-07-18'
+    thread: france
+    c: 'De Gaulle to Romain Gary on his novel *Les Mangeurs d''étoiles*: its people happy, perhaps, since they live with their dream and die with their chimera; but how many dictators rose in Latin America; a beautiful, colorful, humorous drama.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 18, 1966, to Romain Gary. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Gary.'
+    tags: [name:de-gaulle-charles, name:romain-gary, ok:fields-place]
+  - id: cal.1966-07-18.france-3
+    when: July 18
+    date: '1966-07-18'
+    thread: france
+    c: 'De Gaulle praises to d''Astier the *Entretiens* of d''Astier and Francis Crémieux, read along with Gary''s novel: what makes the résistants close, alike and of worth, through their quarrels, is that they live with a dream and will die with it.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 18, 1966, to Emmanuel d''Astier de la Vigerie. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, d''Astier de la Vigerie, Crémieux, Gary.'
+    tags: [name:de-gaulle-charles, name:emmanuel-dastier-de-la-vigerie, name:francis-cremieux, name:romain-gary, ok:fields-place]
   - id: cal.1966-07-19.economy
     when: July 19
     date: '1966-07-19'
@@ -4206,6 +4297,13 @@ entries:
     c: The Seventh Air Force staff briefs Westmoreland on its plan for Tally Ho, drawn at his request by Momyer, the new commander.
     n: '[[w.staaveren-u-s-air-force]], 152. See [[cal.1966-07-20.vietnam-air-war]]. Names: Westmoreland, Momyer.'
     tags: [name:westmoreland-william, name:momyer-william-w]
+  - id: cal.1966-07-19.france
+    when: July 19
+    date: '1966-07-19'
+    thread: france
+    c: 'De Gaulle condoles with René Pleven on Mme Pleven''s death: her grace, goodness and intelligence; she was ardently and effectively with the Free French in the trial and the effort for liberation.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 19, 1966, to René Pleven. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Pleven, Mme Pleven.'
+    tags: [name:de-gaulle-charles, name:rene-pleven, name:mme-rene-pleven]
   - id: cal.1966-07-20.opinion
     when: July 20
     date: '1966-07-20'
@@ -4234,6 +4332,7 @@ entries:
     date: '1966-07-20'
     place: washington
     thread: middle-east-iran-arms
+    also: [iran]
     c: 'Johnson''s letter to the Shah, on Iran''s defense requirements: "Candor between friends is essential."'
     n: '[FRUS 1964–68, XXII, doc. 158](https://history.state.gov/historicaldocuments/frus1964-68v22/d158). See [[cal.1966-06-29.middle-east]]. Names: Johnson, Pahlavi.'
     tags: [name:johnson-lyndon-b, name:pahlavi-mohammed-reza, a:polity:ir]
@@ -4354,7 +4453,7 @@ entries:
     when: July 20
     date: '1966-07-20'
     place: washington
-    thread: latin-america
+    thread: latin-america-bolivia
     follows:
       - cal.1966-07-20.governors
     c: The White House. Johnson's stag luncheon for President René Barrientos of Bolivia.
@@ -4462,6 +4561,15 @@ entries:
         witness: w.zhisui-mao-zedong-siren-yisheng
         reads: 1966-07-22 (七月十八日毛由武漢回到北京，七月二十二日毛叫我到他的菊香書屋)
         at: '453'
+  - id: cal.1966-07-20.africa
+    when: July 20
+    date: '1966-07-20'
+    place: paris
+    thread: africa
+    also: [france]
+    c: De Gaulle receives President Senghor of Senegal at the Élysée.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 20, 1966. Names: de Gaulle, Senghor.'
+    tags: [name:de-gaulle-charles, name:senghor-leopold-sedar]
   - id: cal.1966-07-21.vietnam
     when: July 21
     date: '1966-07-21'
@@ -4595,9 +4703,14 @@ entries:
     place: bonn
     thread: west-germany
     also: [france]
-    c: De Gaulle at Bonn for one of the periodic meetings of the 1963 treaty.
-    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1966. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    c: De Gaulle at Bonn for one of the periodic meetings of the 1963 treaty.{1} He confers with Chancellor Erhard and visits former Chancellor Adenauer.{2}
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 21, 1966. Names: de Gaulle, Erhard, Adenauer.'
+    src:
+      c: 72e4ac06
+      rows:
+        - 'w.gaulle-discours-et-messages-5 chronology, 1966: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 Aide-mémoire chronologique, July 21, 1966: 2'
+    tags: [name:de-gaulle-charles, name:erhard-ludwig, name:adenauer-konrad]
   - id: cal.1966-07-22.vietnam
     when: July 22
     date: '1966-07-22'
@@ -5469,6 +5582,14 @@ entries:
     c: At the Peking Foreign Languages Institute 北京外国语学院, Chen Yi 陈毅 asks the teachers and students, who shout "long live" at every turn, whether those who see Chairman Mao daily shout slogans and clap each time.
     n: '[[w.chen-yi-nianpu]], 1157–1158. Made public: 1995. Names: Chen Yi, Mao Zedong.'
     tags: [polity:prc, name:chen-yi, name:mao-zedong, vis:only:prc, a:place:peking]
+  - id: cal.1966-07-24.european-community
+    when: July 24
+    date: '1966-07-24'
+    place: brussels
+    thread: european-community
+    also: [france]
+    c: The six Common Market states adopt for good at Brussels the financial regulation for farming, and a common position on farm products for the Kennedy Round.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 24, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages.'
   - id: cal.1966-07-25.vietnam
     when: July 25
     date: '1966-07-25'
@@ -5748,6 +5869,14 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 186: all'
     tags: [polity:prc, vis:only:prc, a:place:peking]
+  - id: cal.1966-07-25.czechoslovakia
+    when: July 25–27
+    date: '1966-07-25'
+    thread: czechoslovakia
+    also: [france]
+    c: Couve de Murville, Foreign Minister, pays an official visit to Czechoslovakia.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 25–27, 1966. Names: Couve de Murville.'
+    tags: [name:couve-de-murville-maurice, polity:fr, ok:fields-place]
   - id: cal.1966-07-26.elections-1966
     when: July 26
     date: '1966-07-26'
@@ -6012,7 +6141,7 @@ entries:
     time_approx: true
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     follows:
       - cal.1966-07-27.china-leadership
       - cal.1966-07-27.china-leadership-2
@@ -6221,10 +6350,10 @@ entries:
     place: chicago
     thread: open-housing
     also: [civil-disorders]
-    c: 'Chicago, the agenda committee, on the Sun-Timess report that most of Daleys new police-community relations committee think police brutality beyond them. Jesse Jackson: what can it be expected to do; McDermott: "recommend a civilian police review board"; Bevel: not worth fighting for.'
+    c: 'Chicago, the agenda committee, on the Sun-Times''s report that most of Daley''s new police-community relations committee think police brutality beyond them. Jesse Jackson: what can it be expected to do; McDermott: "recommend a civilian police review board"; Bevel: not worth fighting for.'
     n: '[[w.anderson-confronting-the-color-line]], 221. Names: Daley.'
     src:
-      c: 6b4d6ca2
+      c: 37b0a788
       rows:
         - 'w.anderson-confronting-the-color-line 221: all'
         - 'via x.1966-07-28.agenda-committee-minutes: all'
@@ -6274,7 +6403,7 @@ entries:
     time: 1966-07-28T10:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     follows:
       - cal.1966-07-28.china-leadership
     c: Zhou receives Pakistan's commerce minister Ghulam Faruque and the Pakistani military delegation again in the Jiangsu Hall of the Great Hall of the People.
@@ -6290,8 +6419,8 @@ entries:
     when: July 28
     date: '1966-07-28'
     place: peking
-    thread: china
-    also: [south-asia]
+    thread: india
+    also: [china]
     follows:
       - cal.1966-07-28.china-leadership-3
     c: Foreign Ministry note to the Indian embassy, rebutting India's note of May 13 and protesting strongly at its plot to make "two Chinas" and tolerate the Chiang clique's anti-Chinese acts. India's note calls Chiang Kai-shek's men in Taiwan the "Formosa delegation" and "Taiwan representatives", and Taiwan a "member state" of an international body, which interferes in China's sovereignty and internal affairs and openly makes "one China, one Taiwan". China will oppose any "two Chinas" plot, in any form, at any time and place.
@@ -6431,6 +6560,14 @@ entries:
       - 1966-07-28T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1966-07-28.hungary
+    when: July 28–30
+    date: '1966-07-28'
+    thread: hungary
+    also: [france]
+    c: Couve de Murville pays an official visit to Hungary.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 28–30, 1966. Names: Couve de Murville.'
+    tags: [name:couve-de-murville-maurice, polity:fr, ok:fields-place]
   - id: cal.1966-07-29.europe-and-the-alliance
     when: July 29
     date: '1966-07-29'
@@ -6472,7 +6609,7 @@ entries:
   - id: cal.1966-07-29.africa
     when: July 29
     date: '1966-07-29'
-    thread: africa
+    thread: nigeria
     c: Nigeria. Northern officers mutiny in the west; Ironsi killed. Gowon, chief of staff of the army, head of the military government.
     n: 'FRUS 1964–68, XXIV, doc. [364](https://history.state.gov/historicaldocuments/frus1964-68v24/d364). See [[cal.1966-01-15.africa]]. Names: Ironsi, Gowon.'
     tags: [name:ironsi-johnson-aguiyi, name:gowon-yakubu, polity:ng, a:polity:ng]
@@ -6592,7 +6729,7 @@ entries:
     time: 1966-07-29T11:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     c: Zhou attends the signing of the agreement on Chinese military aid to Pakistan and the banquet given by Pakistan's commerce minister Faruque.
     n: '[[w.zhou-enlai-waijiao-huodong]], 502 (July 29, 1966; 7 p.m., Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 120 (July 27–30, 1966; Chen Yi''s speech at Faruque''s banquet: a friendship tested and to be relied on; no day given); [[w.chen-yi-nianpu]], 1158 (July 29, 1966, evening; Chen Yi toasts at Ghulam Faruque''s banquet for China''s leaders). Made public: [[w.zhou-enlai-waijiao-huodong]], 502 (1993; marking not seen). Names: Zhou Enlai, Faruque.'
     src:
@@ -6790,7 +6927,7 @@ entries:
     time: 1966-07-30T02:30Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     c: Zhou receives Pakistan's commerce minister and chief adviser on defense Faruque for the third time in Building 6 of the Diaoyutai guesthouse.
     n: '[[w.zhou-enlai-waijiao-huodong]], 502 (July 30, 1966; 10:30 a.m., Building 6, Diaoyutai guesthouse). The book gives no content. Made public: [[w.zhou-enlai-waijiao-huodong]], 502 (1993; marking not seen). Names: Zhou Enlai, Faruque.'
     src:
@@ -7183,7 +7320,7 @@ entries:
   - id: cal.1966-07.africa
     when: July
     date: 1966-07
-    thread: africa
+    thread: angola
     also: [civil-rights-organizations]
     c: Château de Bossey, near Geneva. Young, of SCLC, for the United Church of Christ at the World Council of Churches' board, which he gives as that of the Programme to Combat Racism; meets Sam Nujoma, leader of SWAPO, and José Chipenda of Angola.
     n: '[[w.young-easy-burden]], 410–11. Young''s account. Check: the month; Young gives "that summer," after the Chicago riot; and the board''s name. Names: Young.'

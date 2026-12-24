@@ -66,8 +66,8 @@ entries:
     date: '1962-12-01'
     place: moscow
     thread: soviet-union-leadership
-    c: Khrushchev, Brezhnev with him, tours the Moscow artists' exhibition at the Manège and speaks before the pictures.{1} At a Falk canvas he asks whether the painters are married; as Chairman of the Council of Ministers he would give not a kopeck for such "trash," those who take the money will be punished and the press will not back them; those who prefer to go abroad to their kindred may. Of a letter from a group of artists he first reacted sharply; on looking at its facts he does not endorse them.{2}
-    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 522–33 (VII, doc. 8). [[w.schattenberg-brezhnev]], 251 (Brezhnev with him; the rage before the abstract paintings). Made public: 2009. To check: [[w.gerchuk-krovoizliyanie-v-moskh-ili]] (cited by [[w.schattenberg-brezhnev]], 251 n.63). Names: Khrushchev, Brezhnev. Check: his remarks were noted by hand and are partly illegible in the printed text; the press reports of the day not read.'
+    c: Khrushchev, Brezhnev with him, tours the Moscow artists' exhibition at the Manège and speaks before the pictures.{1} At a Falk canvas he asks whether the painters are married; as Chairman of the Council of Ministers he would give not a kopeck for such "trash," those who take the money will be punished and the press will not back them; those who prefer to go abroad to their kindred may. Of a letter from a group of artists he first reacted sharply; on looking at its facts he does not endorse them.{2} Also jazz, Neizvestny, Zhutovsky and Soster.{3}
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 522–33 (VII, doc. 8; RGANI, f. 52, op. 1, d. 329, ll. 85–111, unedited stenogram), printed also in *Istochnik*, 2003, no. 6, 159–67 (p. 533); [[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.3. [[w.schattenberg-brezhnev]], 251 (Brezhnev with him; the rage before the abstract paintings). Made public: 2003. To check: [[w.gerchuk-krovoizliyanie-v-moskh-ili]] (cited by [[w.schattenberg-brezhnev]], 251 n.63). Names: Khrushchev, Brezhnev. Check: his remarks were noted by hand and are partly illegible in the printed text; the press reports of the day not read.'
     tags: [name:khrushchev-nikita-s, polity:ussr, name:brezhnev-leonid, vis:only:ussr@2, a:place:moscow]
   - id: cal.1962-12-01.china-leadership
     when: Dec. 1
@@ -104,14 +104,15 @@ entries:
     time: 1962-12-01T10:00Z
     place: peking
     thread: china-foreign
-    c: Yangfeng Jiadao 养蜂夹道, 6 to 7:30 p.m. Deng Xiaoping's 邓小平 dinner for the Norwegian party's delegation; Yang Shangkun 杨尚昆 attends.
-    n: '[[w.yang-shangkun-riji]], II, 229 (Dec. 1, 1962); [[w.peng-zhen-nianpu-1902]], IV, 230 (Dec. 1, 1962, evening; Peng Zhen, with Deng Xiaoping and others, at the dinner for the Norwegian party''s delegation under its chairman, Emil Løvlien). The words: 6时至7时半 (II, 229). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-11-29.china-leadership-2]]. Names: Deng Xiaoping, Yang Shangkun.'
+    c: Yangfeng Jiadao 养蜂夹道, 6 to 7:30 p.m. Deng Xiaoping's 邓小平 dinner for the Norwegian party's delegation; Yang Shangkun 杨尚昆 attends.{1} Peng Zhen, Lu Dingyi and Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], II, 229 (Dec. 1, 1962); [[w.peng-zhen-nianpu-1902]], IV, 230 (Dec. 1, 1962, evening; Peng Zhen, with Deng Xiaoping and others, at the dinner for the Norwegian party''s delegation under its chairman, Emil Løvlien); [[w.kang-sheng-nianpu]], 311. The words: 6时至7时半 (II, 229). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: Xinhua report of Dec. 1, 1962 (cited by [[w.kang-sheng-nianpu]], 311 n.1411). See [[cal.1962-11-29.china-leadership-2]]. Names: Deng Xiaoping, Yang Shangkun, Peng Zhen, Lu Dingyi, Kang Sheng.'
     src:
-      c: faaf8457
+      c: a85009c4
       rows:
-        - 'w.yang-shangkun-riji II, 229: all'
+        - 'w.yang-shangkun-riji II, 229: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 230: ?'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:yang-shangkun]
+        - 'w.kang-sheng-nianpu 311: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:yang-shangkun, name:peng-zhen, name:lu-dingyi, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-01.china-leadership-4
     when: Dec. 1
@@ -171,6 +172,157 @@ entries:
     c: A. Molter's dossier on the Berlin affair, for the General Affairs Committee of the Western European Union's Assembly.
     n: '[[w.ddf-1960]], I, no. 64, 166 n.1 (WEU document A/UEO/GA (62) 44; eighth ordinary session, 14–15). Check: the place. Names: Molter.'
     tags: [name:a-molter]
+  - id: cal.1962-12-01.soviet-union
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: Khrushchev, the same day as the Manège, sees the abstractionists' show on Communist Street at Taganka.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.10. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Khrushchev.'
+    tags: [polity:ussr, name:khrushchev-nikita-s]
+  - id: cal.1962-12-01.soviet-union-culture
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Khrushchev at the Manège: jazz is unbearable, on his Japanese pocket radio like colic; Shostakovich served the leaders at a closing concert a "sodom" trio, then reported as delighting all; Negro-derived dances, American and Cuban, are indecent, Russian, Uzbek, Turkmen, Tajik and Georgian ones dances. In England he told Eden he understood neither a sculpture nor Picasso. No state kopeck for daubs a donkey bitten by a fly might paint; real art gets encouragement; history will judge who has not grown up.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 523 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. Names: Khrushchev, Shostakovich, Eden, Picasso.'
+    tags: [name:khrushchev-nikita-s, name:shostakovich, name:eden-anthony, name:picasso, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-2
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Khrushchev: a painting of a woman seen in America was perverse; "pederasts in art"; talents may leave, history judging. At Reshetnikov''s satirical drawings, one a child''s smear, a voice says a fight broke out over it. At "Geologists" whoever commissioned it should pay, not the state; voices say such things cannot be criticised for whistling and din, and it was not bought; order is needed; the Culture Ministry, which approved the juries, is defeated.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 524 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture]], as printed. Names: Khrushchev, Reshetnikov.'
+    tags: [name:khrushchev-nikita-s, name:reshetnikov, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-3
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-ideology]
+    follows:
+      - cal.1962-12-01.soviet-union-culture-2
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Khrushchev: a picture should lift men to feats of war and labour; the government cannot be amorphous and will pursue the policy the people support. To Ilyichev: it is bad work of the Central Committee, the ideological commission and the Culture Ministry; help him find where the press backs it. A voice says real art prevails; Khrushchev: no neutrality, a little filth poisons the air; why does the people need it; let its makers speak; one must fight.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 524 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-2]], as printed. Names: Khrushchev, Ilyichev.'
+    tags: [name:khrushchev-nikita-s, name:ilyichev, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-4
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-3
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'To the young abstractionists Khrushchev: daubers who wasted the people''s money, anti-Soviet, amoral; a "drugged girl"; are they "pederasts"? Those who list themselves for the free world get passports. Zhutovsky calls a picture his brother''s portrait; Khrushchev would take his trousers down. Shelepin: 2,600 such, most not working. Khrushchev: free passage abroad, or felling timber to repay twenty years'' teaching; a former miner, he will not let miners feed them.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 525–26 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-3]], as printed. Names: Khrushchev, Zhutovsky, Shelepin.'
+    tags: [name:khrushchev-nikita-s, name:zhutovsky, name:shelepin-aleksandr-n, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-5
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-4
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Khrushchev: they sell pictures to foreigners, and their souls; ass''s art, yet they want to legislate. To Ilyichev: he is angrier still at his department and the Culture Ministry, which fear critics and "degenerates"; remove these men from teaching and give them work, or they leave or are expelled, not hanged, whatever talk of Stalinism. A voice: it is hard on them that he took it so. Of another work: "what Kremlin!"'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 526 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-4]], as printed. Names: Khrushchev, Ilyichev.'
+    tags: [name:khrushchev-nikita-s, name:ilyichev, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-6
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-5
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Neizvestny asks to show his work, Khrushchev calls praise from such people an insult; to an artist, whose dead mother was a nurse and dead father a worker, he says she is spared seeing his perversions, that he was born in the wrong land: quit or leave. The artist, schooled at an energy institute, was born here and will not. A voice: they are book illustrators who paint in free time.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 526–27 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-5]], as printed. Names: Khrushchev, Neizvestny. Check: the artist''s name, not given.'
+    tags: [name:khrushchev-nikita-s, name:neizvestny, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-7
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-6
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Khrushchev tells a 39-year-old graphic artist an Ostap Vyshnya sketch, graphic artist at work, dauber at home; recalls Merkurov showing him a Dutch painting; says his three great-grandchildren could paint like these. At "G. Gorky" he would thrash the painter: shame, what does it call to, does he want to be a misunderstood genius; asks if he has children; calls it parasitic work, giving society nothing. A voice: we do it for ourselves; Khrushchev: worse, insincere.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 527–28 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-6]], as printed. Names: Khrushchev, Vyshnya, Merkurov.'
+    tags: [name:khrushchev-nikita-s, name:ostap-vyshnya, name:merkurov, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-8
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-7
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'At Zhutovsky''s self-portrait, "protoplasm," the artists say they live on graphics and posters and sold no canvas. Khrushchev: you rob society; who lives from the common pot without useful work is a thief and parasite; laws should be tightened, the public condemn; people made the cement and glass of your flat, what right to it. A voice says the works here were meant for the Yunost hotel.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 528 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-7]], as printed. Names: Khrushchev, Zhutovsky.'
+    tags: [name:khrushchev-nikita-s, name:zhutovsky, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-9
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-8
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Soster: art experiments, no single style for all ages. Khrushchev: "pederasts" wanting state money; war is declared; no work near youth, no book design; paint for yourselves or leave; expel them from the Union of Artists. A voice: check their graphics; he agrees. The leaders had a stormy sitting over it; Stalin was right on art, not in his methods; journalists hailing the hotel show helped; clean up, such people slip past millions of young.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 528–29 (VII, doc. 8; the printed "we all stand with Stalin" read as one opinion, the editors'' note, 529). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-8]], as printed. Names: Khrushchev, Soster, Stalin. Check: the day of the stormy sitting.'
+    tags: [name:khrushchev-nikita-s, name:soster, name:stalin-joseph, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-10
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-9
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Neizvestny shows constructions; Khrushchev asks where he gets copper, to be investigated; Neizvestny: once sold by the Art Fund, or taps and basins. A foundry work shows an atomic blast. Khrushchev: some ideas good, this form unacceptable, communists too want vivid art; he does not only curse. Neizvestny defends new friends of ten days as sincere; Khrushchev: enemies too can be sincere; the quarrel is with the people, art must not frighten.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 529–30 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-9]], as printed. Names: Khrushchev, Neizvestny.'
+    tags: [name:khrushchev-nikita-s, name:neizvestny, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-11
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-10
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Neizvestny says western communist artists write to him. Khrushchev: communists share the struggle; he loathes jazz, likes a spring picture in a Ukrainian guest palace; Solzhenitsyn wrote of terrible things from a life-affirming stand; art others must see, and he sees a devil; as premier Neizvestny would have boiled his enemies, the government will not, but will not help. Half a day given him: angel and devil fight in him; if the devil wins, they will stifle it.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 530–31 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-10]], as printed. Names: Khrushchev, Neizvestny, Solzhenitsyn.'
+    tags: [name:khrushchev-nikita-s, name:neizvestny, name:solzhenitsyn-aleksandr-i, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-12
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-11
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Neizvestny: to live, one must stifle the devil; Landau and Kapitsa visit him; art sometimes precedes science, as the intuitive Kremlin arches. Khrushchev: Mayakovsky once wore a yellow blouse on the Nevsky; naked marchers drew crowds; a tale of the physiologist Pavlov bowing and crossing himself before the Kazan cathedral shows even great men backward; no authority weighs on this. Parting, he wishes the angel to win.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 531–32 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-11]], as printed. Names: Khrushchev, Neizvestny, Landau, Kapitsa, Mayakovsky, Pavlov.'
+    tags: [name:khrushchev-nikita-s, name:neizvestny, name:lev-landau, name:pyotr-kapitsa, name:vladimir-mayakovsky, name:ivan-pavlov, polity:ussr]
+  - id: cal.1962-12-01.soviet-union-culture-13
+    when: Dec. 1
+    date: '1962-12-01'
+    place: moscow
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-01.soviet-union-culture-12
+    part_of: cal.1962-12-01.soviet-union-leadership
+    c: 'Khrushchev leaving: artists must fight themselves; the close backed, others "stifled"; a press against them is against the leaders; tell Moscow artists there is good, bad and middling; all institutions and institutes will be cleaned; cement for houses, paper for communism; better works for the art lottery; strictness. Shelepin: make the 2,600 work. Khrushchev: name them, work here or go abroad; television needs order; struggle keeps life lively. A voice thanks him.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 532–33 (VII, doc. 8). Made public: 2003. See [[cal.1962-12-01.soviet-union-leadership]]. The order: after [[cal.1962-12-01.soviet-union-culture-12]], as printed. Names: Khrushchev, Shelepin.'
+    tags: [name:khrushchev-nikita-s, name:shelepin-aleksandr-n, polity:ussr]
   - id: cal.1962-12-02.goldwater
     when: Dec. 2
     date: '1962-12-02'
@@ -208,7 +360,7 @@ entries:
   - id: cal.1962-12-02.india-and-china
     when: Dec. 2
     date: '1962-12-02'
-    thread: south-asia
+    thread: india
     c: Galbraith proposes bolstering India's air defense with American aircraft and crews, India supplying ground men and equipment.
     n: '[[w.poole-joint-chiefs-of-staff]], 269. Names: Galbraith.'
     src:
@@ -383,6 +535,16 @@ entries:
     c: 'De Gaulle to Mme Jacques Vendroux: the referendum fell short of his hope, the elections exceeded it; Jacques truly triumphed at Calais.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 281. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Vendroux.'
     tags: [name:de-gaulle-charles, name:mme-jacques-vendroux, name:jacques-vendroux]
+  - id: cal.1962-12-02.soviet-union-culture
+    when: Dec. 2
+    date: '1962-12-02'
+    thread: soviet-union-culture
+    also: [soviet-union-publishing]
+    follows:
+      - cal.1962-12-01.soviet-union-leadership
+    c: '*Pravda* prints "The high calling of Soviet art: to serve the people, the cause of communism" on the leaders'' visit to the Moscow artists'' exhibition, with harsh criticism of the abstractionists'' show on Bolshaya Kommunisticheskaya Street at Taganka.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72. To check: *Pravda*, Dec. 2, 1962 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72). Made public: *Pravda*, Dec. 2, 1962. See [[cal.1962-12-01.soviet-union-leadership]]. Check: the editors say the leaders visited that show the same day. The order: after [[cal.1962-12-01.soviet-union-leadership]], the visit it reports (p. 772, n.72).'
+    tags: [polity:ussr, ok:fields-place]
   - id: cal.1962-12-03.japan-and-korea
     when: Dec. 3–5
     date: '1962-12-03'
@@ -486,7 +648,7 @@ entries:
   - id: cal.1962-12-03.india-and-china
     when: Dec. 3
     date: '1962-12-03'
-    thread: south-asia
+    thread: india
     c: 'The Harriman mission''s report: a "major national interest" in "appropriate aid" for India.'
     n: '[[w.poole-joint-chiefs-of-staff]], 268. Names: Harriman.'
     src:
@@ -553,7 +715,7 @@ entries:
     time: 1962-12-03T07:45Z
     place: peking
     thread: china-india-war
-    also: [south-asia, indonesia, china-zhou-foreign]
+    also: [indonesia, china-zhou-foreign, india]
     c: 'Zhou Enlai receives Indonesia''s Ambassador, Sukarni, who leaves Dec. 5 for the Colombo conference: the Sino-Indian border is calmer, since China stopped fire and withdrew of its own accord and will not fight again;{1} the trouble is India; even British and American military experts do not favor an Indian war, and Nehru knows it; the Indian papers'' daily cry for war is only to hearten; so Afro-Asian work may now have effect. Why China withdrew so fast: to avoid widening the conflict; it does not favor force for the border; and it will not push India to the West.{2}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 516 (Dec. 3, 1962); [[w.zhou-enlai-waijiao-huodong]], 343–44 (Dec. 3, 1962; 下午3时45分, 中南海西花厅). Continues 517. Made public: 1993. Check: the ambassador''s name in Roman letters. Names: Zhou Enlai, Sukarni, Nehru.'
     src:
@@ -649,6 +811,7 @@ entries:
     when: Dec. 3
     date: '1962-12-03'
     thread: china-india-war
+    also: [india]
     c: 'Zhu De 朱德 receives Arudji Kartawinata 阿鲁季·卡塔威纳塔, Deputy Speaker of Indonesia''s Gotong Royong parliament 印度尼西亚合作国会, and his wife, and Ahmadi 阿赫马迪, Minister of Transmigration and Cooperatives, and his secretary.{1} On the Sino-Indian 中印 border he says: in September 1959 the NPC Standing Committee''s eighth session adopted a good resolution urging India to settle the border by peaceful talks; India did not listen and encroached, each time warned, until the two sides'' posts stood some fifty meters apart; China held back and urged them not to use force, but they pressed on and on Oct. 20 attacked in force, and this time China struck back; the clash came wholly of India''s refusal of advice and talks, thinking China''s transport hard and troops few there; China won in self-defense yet withdrew of itself behind the line of actual control of Nov. 7, 1959; China wants no war and no land by force, but American imperialism stirs things up, setting Asians to fight Asians; the Bandung spirit 万隆会议精神 should guide this age, and by it war can be ended and peace kept.{2}'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1854–1855. Made public: 2016. Names: Zhu De, Arudji Kartawinata.'
     tags: [polity:prc, polity:id, ok:fields-place, name:zhu-de, vis:only:prc+id@2, a:polity:id, a:polity:in, a:polity:prc, a:place:bandung, name:arudji-kartawinata]
@@ -739,6 +902,15 @@ entries:
     c: The EEC Council of Ministers, at its meeting of Dec. 3 and 4, reaches a basic understanding on the general framework of an association treaty with Turkey.
     n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP C, n.11. To check: B 136/2554; PA AA B 20-200, vols. 608–610; B 102/65204–65210 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place; the note gives the meeting of Dec. 3 and 4.'
     tags: [polity:eec, polity:tr, a:polity:tr]
+  - id: cal.1962-12-03.china-leadership-9
+    when: Dec. 3
+    date: '1962-12-03'
+    place: peking
+    thread: china-leadership
+    also: [china-foreign]
+    c: Peking. Deng Xiaoping and Kang Sheng see off the Norwegian Communist Party's delegation at the airport.
+    n: '[[w.kang-sheng-nianpu]], 311. To check: Xinhua report of Dec. 1, 1962 (cited by [[w.kang-sheng-nianpu]], 311 n.1411). Names: Deng Xiaoping 邓小平, Kang Sheng 康生.'
+    tags: [polity:prc, name:deng-xiaoping, name:kang-sheng]
   - id: cal.1962-12-04.laos
     when: Dec. 4
     date: '1962-12-04'
@@ -985,6 +1157,7 @@ entries:
     when: Dec. 4
     date: '1962-12-04'
     thread: china-foreign
+    also: [pakistan]
     follows:
       - cal.1962-12-04.china-leadership-7
       - cal.1962-12-04.china-leadership-8
@@ -1202,7 +1375,7 @@ entries:
   - id: cal.1962-12-05.india-and-china
     when: Dec. 5
     date: '1962-12-05'
-    thread: south-asia
+    thread: india
     c: Kennedy suggests to Macmillan that Britain and the Commonwealth commit fighter squadrons to India, the United States providing radar.
     n: '[[w.poole-joint-chiefs-of-staff]], 269. See [[cal.1962-12-02.india-and-china]]. Names: Kennedy, Macmillan.'
     src:
@@ -1399,6 +1572,7 @@ entries:
     when: Dec. 5
     date: '1962-12-05'
     thread: west-germany
+    also: [east-germany]
     c: Leopold and Behrendt talk again on a goods agreement; East Germany holds to its demand for separate talks on travel and payments.
     n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.13. Check: the place; the note gives the day only. See [[cal.1962-12-12.europe-and-the-alliance-federal-republic]]. Names: Leopold, Behrendt.'
     tags: [polity:de, polity:ddr, ok:polity-tag, name:leopold-kurt, name:behrendt-heinz, a:polity:ddr]
@@ -1681,6 +1855,14 @@ entries:
     c: 'Élysée: de Gaulle with Tsiranana.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Tsiranana.'
     tags: [name:de-gaulle-charles, name:tsiranana-philibert]
+  - id: cal.1962-12-05.africa-2
+    when: Dec. 5
+    date: '1962-12-05'
+    place: washington
+    thread: africa
+    also: [soviet-union]
+    c: National Intelligence Estimate 11-12-62, "Trends in Soviet Policy Toward Sub-Saharan Africa."
+    n: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (n.5). Made public: FRUS 1961–63, V (1998). To check: NIE 11-12-62, Trends in Soviet Policy Toward Sub-Saharan Africa (cited by FRUS 1961–63, V, doc. 326 n.5).'
   - id: cal.1962-12-06.press-and-broadcasting
     when: Dec. 6
     date: '1962-12-06'
@@ -2018,6 +2200,15 @@ entries:
     c: 'De Gaulle to Debré: in the national interest, their cause''s and his own, he should for now stay systematically in reserve, hard as it is.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 282. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Debré.'
     tags: [name:de-gaulle-charles, name:debre-michel]
+  - id: cal.1962-12-06.china-leadership-10
+    when: Dec. 6
+    date: '1962-12-06'
+    place: peking
+    thread: china-leadership
+    also: [china-foreign]
+    c: Peking. Kang Sheng welcomes at the station Ii Yashirō, secretary of the Japanese Communist Party's Central Committee, come to visit and rest.
+    n: '[[w.kang-sheng-nianpu]], 311. To check: Xinhua report of Dec. 6, 1962 (cited by [[w.kang-sheng-nianpu]], 311 n.1412). Names: Kang Sheng 康生, Ii Yashirō 伊井弥四郎.'
+    tags: [polity:prc, name:kang-sheng, name:ii-yashiro]
   - id: cal.1962-12-07.middle-east-johnson-plan
     when: Dec. 7
     date: '1962-12-07'
@@ -2108,11 +2299,12 @@ entries:
     thread: china-center
     also: [comecon, czechoslovakia]
     c: Peking 北京. Peng Zhen 彭真, with Lu Dingyi 陆定一, Kang Sheng 康生, Chen Boda 陈伯达, Yang Shangkun 杨尚昆, Liu Ningyi 刘宁一 and others, Deng Xiaoping 邓小平 presiding, on Wu Xiuquan's 伍修权 draft greeting to the Czechoslovak party's twelfth congress.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 230. The words: 上午 (IV, 230). Made public: 2012. See [[cal.1962-12-04.soviet-union]]. Names: Peng Zhen, Lu Dingyi, Kang Sheng, Chen Boda, Deng Xiaoping, Yang Shangkun, Liu Ningyi, Wu Xiuquan.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 230; [[w.kang-sheng-nianpu]], 311. The words: 上午 (IV, 230). Made public: 2012. See [[cal.1962-12-04.soviet-union]]. Names: Peng Zhen, Lu Dingyi, Kang Sheng, Chen Boda, Deng Xiaoping, Yang Shangkun, Liu Ningyi, Wu Xiuquan.'
     src:
       c: 3623999c
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 230: all'
+        - 'w.kang-sheng-nianpu 311: all'
     tags: [polity:prc, name:peng-zhen, name:lu-dingyi, name:kang-sheng, name:chen-boda, name:deng-xiaoping, vis:only:prc, name:liu-ningyi, name:wu-xiuquan, name:yang-shangkun, a:place:peking]
     time_range:
       - 1962-12-06T22:00Z
@@ -2230,7 +2422,7 @@ entries:
     date: '1962-12-08'
     place: peking
     thread: china-india-war
-    also: [south-asia]
+    also: [india]
     c: The Foreign Ministry spokesman issues a statement setting out the true state of the Sino-Indian conflict. It rejects India's insistence that talks begin only when the situation before Sept. 8, 1962, with India holding large tracts of Chinese territory, is restored, and again states China's peace proposals.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 258 (Dec. 8, 1962). Check: the place.'
     src:
@@ -2242,7 +2434,7 @@ entries:
     when: Dec. 8
     date: '1962-12-08'
     thread: china
-    also: [africa]
+    also: [tanzania]
     follows:
       - cal.1962-12-08.china
     c: Liu Shaoqi and Zhou Enlai each cable Julius K. Nyerere, President of the Republic of Tanganyika, congratulating him on the founding of the republic and his becoming its first president.
@@ -2257,7 +2449,7 @@ entries:
     date: '1962-12-08'
     place: peking
     thread: china-india-war
-    also: [south-asia]
+    also: [india]
     follows:
       - cal.1962-12-08.china-2
     c: 'The Foreign Ministry sends a note to the Indian embassy: the Indian government has demanded that China withdraw its consulates general at Calcutta and Bombay, tearing up the agreement on the mutual setting up of consulates general unilaterally. China protests strongly. It decides to withdraw the two consulates general and recall their staff from Dec. 15, but says the decision does not mean China accepts India''s unreasonable demand or agrees to India''s one-sided action.'
@@ -2324,7 +2516,7 @@ entries:
     date: '1962-12-08'
     place: lausanne
     thread: west-germany
-    also: [europe-and-the-alliance]
+    also: [europe-and-the-alliance, east-germany]
     c: 'Lausanne. The West German and East German National Olympic Committees meet, with the IOC taking part, on all-German teams for the 1964 Games; a compromise follows from this first meeting: two German teams under common symbols (flag, emblem, anthem). A communiqué is issued.'
     n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 3, n.9 (the communiqués of Dec. 8, 1962 and Jan. 12, 1963 and the final protocol of Feb. 6, 1963, in *Dokumente zur Deutschlandpolitik* IV 8/2, 1485–87, and IV 9/1, 13–15 and 101, cited there). To check: *Dokumente zur Deutschlandpolitik* IV 8/2, 1485–87. See [[cal.1962-11-28.europe-and-the-alliance-federal-republic]], [[cal.1962-11-20.europe-and-the-alliance-federal-republic-10]], [[cal.1963-01.west-germany]]. Check: that the two committees met on Dec. 8 and the compromise followed from that meeting; the note''s words are "nach dem ersten Treffen vereinbart".'
     tags: [polity:de, polity:ddr, a:place:lausanne]
@@ -2344,8 +2536,13 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1962-12-06.yugoslavia
-    c: Volgograd. The Yugoslav party visits, with Andropov, Adzhubei and Firyubin, Deputy Foreign Minister.
-    n: '[[w.keesings-contemporary-archives]], 19207 (item A). Names: Tito, Andropov, Adzhubei, Firyubin.'
+    c: Volgograd. The Yugoslav party visits, with Andropov, Adzhubei and Firyubin, Deputy Foreign Minister.{1} Tito's tour also takes in Leningrad.{2}
+    n: '[[w.keesings-contemporary-archives]], 19207 (item A); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.85). Names: Tito, Andropov, Adzhubei, Firyubin.'
+    src:
+      c: 84e42e24
+      rows:
+        - 'w.keesings-contemporary-archives 19207: ?'
+        - 'w.khrushchev-dva-tsveta-vremeni II, 773: 2'
     tags: [name:tito-josip-broz, name:andropov-yuriy-vladimirovich, name:adzhubei-aleksei, name:firyubin-nikolai-pavlovich, a:place:volgograd]
   - id: cal.1962-12-09.opinion-5
     when: Dec. 9
@@ -2511,7 +2708,7 @@ entries:
   - id: cal.1962-12-10.india-and-china
     when: Dec. 10
     date: '1962-12-10'
-    thread: south-asia
+    thread: india
     c: Kennedy authorizes $60 million of emergency aid for India, Britain and the Commonwealth to give as much.
     n: '[[w.poole-joint-chiefs-of-staff]], 268. Names: Kennedy.'
     src:
@@ -2549,7 +2746,7 @@ entries:
     date: '1962-12-10'
     place: peking
     thread: china-india-war
-    also: [south-asia, china-zhou-foreign]
+    also: [china-zhou-foreign, pakistan]
     c: Peking Hotel.{1} Zhou Enlai attends the dinner given by the Pakistani Ambassador, Raza, and his wife for the Chinese leaders; he speaks his warm welcome to the convening of the conference of six Asian and African states and hopes it will help bring about direct India–China talks.{2}
     n: '[[w.zhou-enlai-waijiao-huodong]], 345 (Dec. 10, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 259 (Dec. 10, 1962; Zhou, at the banquet given by the new Pakistani ambassador, Raza (罗查), says on behalf of the Chinese government and people that he warmly welcomes the convening of the conference of six Asian and African states, sincerely hopes it will help direct Sino-Indian negotiations, and hopes all Asian and African countries will strengthen their unity so that imperialism''s plot to sow division among them never succeeds); [[w.chen-yi-nianpu]], 945 (Dec. 10, 1962, evening; Chen Yi at the dinner of Raza 罗查 and his wife at the Peking Hotel for Zhou and the leaders). Made public: [[w.zhou-enlai-waijiao-huodong]], 345 (1993; marking not seen). Names: Zhou Enlai.'
     src:
@@ -2576,8 +2773,8 @@ entries:
     when: Dec. 10–12
     date: '1962-12-10'
     place: colombo
-    thread: south-asia
-    also: [china]
+    thread: india
+    also: [china, ghana]
     c: 'The conference of six Asian states, Ceylon, Cambodia, Burma, Indonesia, the United Arab Republic and Ghana, proposed by Prime Minister Bandaranaike of Ceylon to help bring about a peaceful settlement of the Sino-Indian conflict, meets at Colombo, Dec. 10–12. Its proposals, as the book''s editors'' note gives them: the existing cease-fire is a good starting point. In the west China is asked to make the 20-kilometer withdrawal proposed in Zhou''s letters of Nov. 21 and 28, India to keep its present positions, and the vacated area to be a demilitarized zone under civilian posts of both sides. In the east the line of actual control recognized by the two governments may serve as the cease-fire line. The middle sector is to be settled by peaceful means. A positive response would not prejudice either side''s position on the final boundary.'
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 259, 263–264 (Dec. 10–12, 1962). Names: Bandaranaike, Zhou Enlai. Check: the proposals are in the editors'' note on the item of Dec. 31–Jan. 9, 1963 (pp. 263–264), the book gives no day for the adoption of the proposals.'
     src:
@@ -2903,11 +3100,19 @@ entries:
     when: Dec. 11
     date: '1962-12-11'
     place: paris
-    thread: latin-america
+    thread: latin-america-argentina
     also: [france]
     c: 'Élysée: de Gaulle with General Aramburu, former President of Argentina.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Aramburu.'
     tags: [name:de-gaulle-charles, name:aramburu-pedro-eugenio]
+  - id: cal.1962-12-11.soviet-union
+    when: Dec. 11
+    date: '1962-12-11'
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Literaturnaya gazeta* prints A. Prokofiev''s ''Let the critics judge of that...''.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 381 n.50. Names: Prokofiev.'
+    tags: [polity:ussr, name:prokofiev]
   - id: cal.1962-12-12.opinion-5
     when: Dec. 12
     date: '1962-12-12'
@@ -2964,14 +3169,15 @@ entries:
     place: washington
     thread: vietnam
     also: [press-and-broadcasting, missile-crisis]
-    c: 'News conference, on Vietnam: ten or eleven times as many men there as a year ago; "We don''t see the end of the tunnel, but I must say I don''t think it is darker than it was a year ago, and in some ways lighter."{1} On the articles of Stevenson''s part in the Executive Committee: Stevenson "renders very distinguished service."{2} "I''m going to keep my old friends. But I am responsible for many things under the Constitution, but not for what they write."{3} The article is Bartlett''s and Stewart Alsop''s.{4}'
-    n: 'The President''s News Conference of December 12, 1962, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926), at 873 (Stevenson). [[w.reeves-president-kennedy]], 444; [[w.sorensen-kennedy]], 315. [[w.sorensen-kennedy]], 315 (the answer, of the Bartlett and Stewart Alsop article; to Sorensen later: "I''ve never told Bartlett what to write, so I can''t start telling him what not to write"). Names: Kennedy, Stevenson, Stewart Alsop, Bartlett.'
+    c: 'News conference, on Vietnam: ten or eleven times as many men there as a year ago; "We don''t see the end of the tunnel, but I must say I don''t think it is darker than it was a year ago, and in some ways lighter."{1} On the articles of Stevenson''s part in the Executive Committee: Stevenson "renders very distinguished service."{2} "I''m going to keep my old friends. But I am responsible for many things under the Constitution, but not for what they write."{3} The article is Bartlett''s and Stewart Alsop''s.{4} The strategic hamlet proposal goes ahead and in some phases the military program has succeeded, but guerrilla war takes ten or eleven to one.{5}'
+    n: '[FRUS 1961–63, III, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v03/d106) (n.2 and point 2, quoting 1962 Pub. Papers 870). The President''s News Conference of December 12, 1962, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926), at 873 (Stevenson). [[w.reeves-president-kennedy]], 444; [[w.sorensen-kennedy]], 315. [[w.sorensen-kennedy]], 315 (the answer, of the Bartlett and Stewart Alsop article; to Sorensen later: "I''ve never told Bartlett what to write, so I can''t start telling him what not to write"). Names: Kennedy, Stevenson, Stewart Alsop, Bartlett.'
     src:
-      c: a2c59da0
+      c: bfc841f7
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 1, 2, 3'
         - 'w.reeves-president-kennedy 444: 1'
         - 'w.sorensen-kennedy 315: 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d106: 5'
     tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:bartlett-charles, name:alsop-stewart]
     aliases: [cal.1962-12-12.press-and-broadcasting]
   - id: cal.1962-12-12.testing
@@ -3216,7 +3422,7 @@ entries:
     when: Dec. 12
     date: '1962-12-12'
     place: paris
-    thread: africa
+    thread: guinea
     also: [france]
     c: De Gaulle tells Foccart he approves the draft accord on the Franco-Guinean "contentious matters", to be concluded by diplomacy.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 282. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Foccart. Check: the place.'
@@ -3557,7 +3763,7 @@ entries:
     when: Dec. 14
     date: '1962-12-14'
     thread: china
-    also: [africa]
+    also: [tanzania]
     c: China's first ambassador to Tanganyika, He Ying 何英, presents his credentials to President Nyerere. He reached Dar es Salaam on Mar. 31.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 260 (Dec. 14, 1962). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 260 (2001; marking not seen). Names: He Ying, Nyerere. Check: the book says 第一任总统尼雷尔 (First President Nyerere).'
     src:
@@ -3569,7 +3775,7 @@ entries:
     when: Dec. 14–16
     date: '1962-12-14'
     thread: china-india-war
-    also: [south-asia]
+    also: [india]
     c: Zhang Wenjin, Director of the First Asian Department of the Foreign Ministry, twice calls in the Indian embassy's chargé d'affaires and hands him a note. To show its sincerity in seeking a peaceful settlement of the boundary question, China has directed its frontier troops to hand over to India the arms, ammunition and military stores the Indian troops left behind at Walong, Dirang Dzong and other places, and hopes India will send administrative personnel to take them over. A list of the stores is attached.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 260 (Dec. 14–16, 1962). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 260 (2001; marking not seen). Names: Zhang. Check: the place names are 里米金、梅楚卡、吉牙、德让宗 and 瓦弄 in the book; the Latin forms are back-converted; the chargé is 纳吉 and the days of the two calls are not given.'
     src:
@@ -3647,7 +3853,7 @@ entries:
     date: '1962-12-14'
     place: dar-es-salaam
     thread: china-foreign
-    also: [africa]
+    also: [tanzania]
     c: 'The Chinese Embassy in Tanganyika to the Foreign Ministry and the Peace Committee: China had backed an opposition party in Tanganyika; its delegation to Moshi to bring representatives of many organizations, stay on after the conference, make friends and perhaps an agreement on economic and technical cooperation.'
     n: '[[w.friedman-shadow-cold-war]], 99. Made public: 2015. To check: PRC embassy Tanganyika to MFA and Peace Committee, December 14, 1962, CFMA doc. 108-00834-03, 8 (cited by [[w.friedman-shadow-cold-war]], 99 n.196); PRC embassy Tanganyika to MFA and Peace Committee, December 14, 1962, CFMA doc. 108-00834-03 (cited by [[w.friedman-shadow-cold-war]], 99 n.197).'
     src:
@@ -3852,6 +4058,23 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 185: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 422: ?'
     tags: [name:de-gaulle-charles, name:macmillan-harold]
+  - id: cal.1962-12-15.soviet-union
+    when: Dec. 15
+    date: '1962-12-15'
+    place: moscow
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Literaturnaya gazeta* prints Rozhdestvensky''s ''... And the earth does not end'', on young writers.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 379 n.13. Names: Rozhdestvensky. Check: the content, which the note does not give; Rozhdestvensky on Dec. 24 says it spoke of critics of young writers.'
+    tags: [polity:ussr, name:rozhdestvensky]
+  - id: cal.1962-12-15.soviet-union-culture
+    when: Dec. 15
+    date: '1962-12-15'
+    place: moscow
+    thread: soviet-union-culture
+    c: The Moscow party committee's bureau sits; Shchipachev, present, says nothing, as Gribachev is told, on Romm's speech and its charges.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 556 (VII, doc. 9, Gribachev, Dec. 17: "on Saturday"). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Shchipachev, Gribachev, Romm. Check: the day, and the bureau''s sitting.'
+    tags: [name:shchipachev, name:gribachev, name:m-romm, polity:ussr]
   - id: cal.1962-12-16.cuba
     when: Dec. 16
     date: '1962-12-16'
@@ -3936,6 +4159,24 @@ entries:
     c: Schröder meets Couve de Murville, the French Foreign Minister.
     n: '[[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP A, n.1 (by the spokesman''s account of Schröder''s report, Dec. 19). To check: the text, B 145 I F/130 (cited there). See [[cal.1962-12-19.west-germany-8]]. Names: Schröder, Couve de Murville. Check: the place and what was said.'
     tags: [polity:de, polity:fr, name:schroder-gerhard, name:couve-de-murville-maurice]
+  - id: cal.1962-12-16.soviet-union
+    when: Dec. 16
+    date: '1962-12-16'
+    place: moscow
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Pravda* prints V. Yasny, ''Art must be beautiful'', with a letter of a Mytishchi works technologist to Khrushchev on the Moscow artists'' show; *Sovetskaya kultura* reprints it Dec. 18.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 379 n.20, 379 n.21, 307. Names: Yasny, Khrushchev. Check: the place.'
+    tags: [polity:ussr, name:yasny, name:khrushchev-nikita-s]
+  - id: cal.1962-12-16.soviet-union-2
+    when: Dec. 16
+    date: '1962-12-16'
+    place: moscow
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Pravda* prints E. Katsman, ''The artist''s high responsibility to the people''.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 381 n.46. Names: Katsman. Check: the place.'
+    tags: [polity:ussr, name:katsman]
   - id: cal.1962-12-17.press-and-broadcasting
     when: Dec. 17
     date: '1962-12-17'
@@ -4013,7 +4254,7 @@ entries:
     date: '1962-12-17'
     time: 1962-12-17T14:15Z
     place: brasilia
-    thread: latin-america
+    thread: latin-america-brazil
     also: [robert-kennedy]
     c: 'Brasília, 11:15 a.m. to 2:30 p.m. Robert Kennedy, with Ambassador Gordon, to Goulart for the President: the gravest doubts, the government and the unions "systematically and resolutely anti-American"; business to be treated fairly. Goulart: the popular classes against the old elites; the hostility will pass after the plebiscite. Kennedy''s note to Gordon: "We seem to be getting no place." Gordon names agencies with left-wing penetration; Goulart: in any showdown Brazil with the United States.'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 581–82. To check: American embassy, Brazil, memorandum of conversation, Robert Kennedy, Goulart and Gordon, Dec. 17, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 582 n.90). Check: Campos thought the results "negligible, if not negative"; Gordon, Kennedy too casual (582). See [[cal.1962-04-03.latin-america]]. Names: Robert Kennedy, Gordon, Goulart, Kennedy.'
@@ -4078,11 +4319,18 @@ entries:
   - id: cal.1962-12-17.soviet-union-leadership
     when: Dec. 17
     date: '1962-12-17'
+    time: 1962-12-17T10:00Z
+    place: moscow
     thread: soviet-union-leadership
     also: [press-and-broadcasting]
-    c: 'Khrushchev opens a meeting of the party and government leaders with writers and artists: no emergency; the party''s position good, the country''s good, the international position "excellent," the crisis survived. Ilyichev gives the Central Committee''s report. Yevtushenko, Deineka and Gribachev speak; Khrushchev, repeatedly, on the "rubbish" shown ("I am against" it), the young and the "healthy" art; Deineka asks for a gallery of Soviet art and says the young are not all rotten.'
-    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 533–600 (VII, doc. 9, the stenogram). Made public: 2009. Names: Khrushchev, Ilyichev. Check: the place and the list present; the closing of the meeting, pp. 590–600, not read.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, name:ilyichev]
+    c: 'Khrushchev opens a meeting of party and government leaders with writers and artists: no emergency; the party''s and country''s position good, the international one "excellent," the crisis survived. Ilyichev reports for the Central Committee. After a break, Gribachev, Deineka, Yevtushenko, Gerasimov, Serebryakova, Shchipachev, Ehrenburg and Serov speak and Vuchetich''s note is read; Khrushchev interjects often on the "rubbish" shown and the young, and closes on the press, the arts, coexistence and Stalin, proposing to meet again after the New Year.{1} The meeting is at the House of Receptions on the Lenin Hills.{2}'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 533–601 (VII, doc. 9, the stenogram); [[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.1. Made public: 2009. The stenogram gives "I am against" it as Deineka''s words (p. 561); the meeting sat at the Reception House on Mosfilmovskaya (p. 563). Names: Khrushchev, Ilyichev, Gribachev, Deineka, Yevtushenko, Gerasimov, Serebryakova, Shchipachev, Ehrenburg, Serov, Vuchetich. Check: the list present.'
+    src:
+      c: b6cc468b
+      rows:
+        - 'w.khrushchev-dva-tsveta-vremeni II, 533–601: 1'
+        - 'w.ideologicheskiye-komissii-tsk-kpss 378 n.1: 2'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, name:ilyichev, name:gribachev, name:deineka, name:yevtushenko, name:s-a-gerasimov, name:g-i-serebryakova, name:shchipachev, name:ehrenburg, name:serov, name:vuchetich]
   - id: cal.1962-12-17.china-leadership
     when: Dec. 17
     date: '1962-12-17'
@@ -4136,6 +4384,520 @@ entries:
     thread: japan-and-korea-civilian-rule
     c: 'Referendum on a new constitution: a popularly elected President, head of government and of state; a one-chamber Assembly of 150 to 200 members that may recommend the dismissal of ministers but has no vote of no confidence; parties the President may dissolve on a Supreme Court ruling. The count, announced Dec. 18: 85 per cent of 12,500,000 electors voted; 7,843,505 (78.61 per cent) for, 1,910,077 against.'
     n: '[[w.keesings-contemporary-archives]], 19644 (the constitution''s terms, the count of the following day). Keesing: the U.N. Commission for the Unification and Rehabilitation of Korea (UNCURK) later reported the voting well organized and orderly.'
+  - id: cal.1962-12-17.soviet-union
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Literaturnaya gazeta* prints Antokolsky''s article "Fathers and Sons": from Turgenev''s novel to the young writers, the recent plenum of the Moscow writers on their work, and the elders'' duty to discern what makes the children unlike them.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 554; 772 n.73 (VII, doc. 9, Gribachev; the comment); [[w.ideologicheskiye-komissii-tsk-kpss]], 381 n.53 (the printing, under the title "Fathers and children"). To check: P. G. Antokolsky, "Ottsy i deti," *Literaturnaya gazeta*, Dec. 17, 1962 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73). Names: Antokolsky. Check: the commissions'' note gives it as probably the article meant. Check: Gribachev speaks of it as printed days earlier. Check: the place.'
+    tags: [polity:ussr, name:antokolsky, ok:fields-place]
+    aliases: [cal.1962-12-17.soviet-union-culture-21]
+  - id: cal.1962-12-17.soviet-union-culture-22
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, soviet-union-ideology]
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev reports: two and a half years since the last such meeting; the Twenty-second Congress and new Programme; nothing extraordinary, the Committee is content with culture; the meetings are a good tradition; responsibility for ideology has grown. The leaders lately at the Manège justly criticised formalism in Nikonov, Falk and Vasnetsov, and saw Neizvestny''s sculptures; partisanship and popular character remain the base of policy.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 534–35 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Ilyichev, Nikonov, Falk, Vasnetsov, Neizvestny.'
+    tags: [name:ilyichev, name:nikonov, name:falk, name:vasnetsov, name:neizvestny, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-23
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, soviet-union-ideology]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-22
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev: letters protest the encouraging of formalism and mockery of realists; abstractionists court foreign correspondents, whom Belyutin invited, who wrote to humiliate Soviet art; some call innovative art beyond the masses, for the few; visitors mostly condemn such pictures; the young "searchers" stand outside art; critics exalting formalism impose a new dictate of taste; abstraction wanes even in the West and defies the Party Programme; Lenin never stood for "a hundred flowers."'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 535–38 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-22]], as printed. Names: Ilyichev, Belyutin, Lenin.'
+    tags: [name:ilyichev, name:belyutin, name:vladimir-lenin, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-24
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-28
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev: formalism spreads to music, film and literature: jazz cacophony; immature films; poems losing sense; Aksenov''s excerpt in *Literaturnaya gazeta*, talented but slangy, cynical toward women and love. Bourgeois correspondents seek the discontented; Yesenin-Vol''pin''s *Vesenny list*, published in New York, he calls hate-filled, hailed abroad as rebel youth''s manifesto, its author a poisonous toadstool; some young writers preach cynicism, though the main direction is healthy.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 538–40 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The editors'' comment (II, 771, n.70): Aksenov''s novels *Kollegi* and *Zvezdnyi bilet*, of the early 1960s, lean heavily on youth slang. The order: after [[cal.1962-12-17.soviet-union-culture-28]], as printed. Names: Ilyichev, Aksenov, Yesenin-Vol''pin.'
+    tags: [name:ilyichev, name:aksenov, name:esenin-volpin, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-25
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, soviet-union-ideology]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-24
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev: after the Manège criticism, widely approved as press shows, rumours spread of a campaign against the creative intelligentsia; letters ask that the cult''s days not return. Their concern is sincere, but comradeship among styles on socialist realism is not coexistence of ideologies, which cannot be; ideology is a ceaseless fight for youth''s hearts; Khrushchev had called coexistence betrayal; Matveeva''s poem to Marshak preaches classless values.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 540–43 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-24]], as printed. Names: Ilyichev, Khrushchev, Matveeva, Marshak.'
+    tags: [name:ilyichev, name:khrushchev-nikita-s, name:novella-matveeva, name:samuil-marshak, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-26
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, soviet-union-ideology]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-25
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev: there is freedom to fight for communism, none against it; the end of the cult does not license anarchy; some meetings make defending party positions unfashionable; Sergei Gerasimov told a film workers'' conference days ago it now takes courage. Shows without juries, books without editors, are wilfulness; the people judge art. Ideologists like himself were sharply criticised by Khrushchev and the Presidium.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 543–45, 550 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-25]], as printed. Names: Ilyichev, Gerasimov, Khrushchev.'
+    tags: [name:ilyichev, name:s-a-gerasimov, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-27
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, soviet-union-ideology]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-26
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev: it is a lie that criticism of the cult is hindered; the party exposed Stalin''s crimes and removed its distortions; Lenin mocked non-interference in art; unmasking must not weaken Soviet society. Antisemitism is loathsome, but why raise it now: setting such poems to music would provoke the reverse. The Manège remarks began a new stage of guidance; "there is such a party" to watch art.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 545–47, 550–51 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-26]], as printed. Names: Ilyichev, Stalin, Lenin.'
+    tags: [name:vladimir-lenin, name:ilyichev, name:stalin-joseph, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-28
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-23
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev interrupts: Neizvestny took that name to become known; his sculpture is pornography; it was shown as sculpture''s future; a "woman" is no woman to him, no banner for communism; its author said its hole was a foetus, and he asked how a mother could bear him. Abstract works are brought into the hall at his demand; one its author evidently thinks unfinished. Tastes differ.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 537–39 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-23]], as printed. Names: Khrushchev, Neizvestny.'
+    tags: [name:khrushchev-nikita-s, name:neizvestny, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-29
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-27
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: measure is needed, what literature if all write of camps. He meets today, presented by Tvardovsky, the author of *One Day in the Life of Ivan Denisovich*, and has Solzhenitsyn stand, a new recruit: the story does not crush; a ten-year convict finishes laying his mortar, a human being working for people; great mastery and moral strength.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 546 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-27]], as printed. Names: Khrushchev, Tvardovsky, Solzhenitsyn.'
+    tags: [name:khrushchev-nikita-s, name:tvardovsky, name:solzhenitsyn-aleksandr-i, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-30
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, jewish-diaspora]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-29
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: the miners opposed the Yuzovka pogrom he saw as a child; more Slavs than Jews died, why sow discord; no antisemitism now, though Stalin harboured it; many Jews in leadership would breed it, as he told Bierut; Rakosi erred; Poland and Hungary ended in disaster. Shostakovich''s music to Yevtushenko''s verse may feed it; nations will merge, but time is needed; justice-seeking may be nationalism; Ehrenburg is mistaken to raise it.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 547–49 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-29]], as printed. Names: Khrushchev, Stalin, Bierut, Rakosi, Shostakovich, Yevtushenko, Ehrenburg.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:boleslaw-bierut, name:rakosi-matyas, name:shostakovich, name:yevtushenko, name:ehrenburg, polity:ussr, polity:pl, polity:hu]
+  - id: cal.1962-12-17.soviet-union-culture-31
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-30
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: anarchy is arbitrariness too; these freedom-seekers are a tiny minority who, in power, would twist the others into a ram''s horn; defenders of the party are called Stalinists; this is no return to the cult, only continuity with Stalin''s stand on formalism; nobody will be jailed, daubers may take passports and go. The Committee apparatus and press were slovenly and have been washed; Ilyichev: well washed; Khrushchev: we shall see.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 544, 549–50 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-30]], as printed. Names: Khrushchev, Stalin, Ilyichev.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:ilyichev, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-32
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-31
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gribachev: two ideologies fight without pause; literature''s public role has risen; Soviet aesthetics is weak, no usable work exists, and a collective should write one; yardsticks of good and evil let in bourgeois values; young poets are a golden crop from better life and schooling, yet some elders fawn and some young claim elders bear the cult''s shadow; older writers should not shout at them.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 551–53 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-31]], as printed. Names: Gribachev.'
+    tags: [name:gribachev, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-33
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-32
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: Gribachev faults Antokolsky's article for setting generations at odds, blanket praise lumping Yevtushenko, truly the young poets' flag-bearer, with Okudzhava's slight songs, Rozhdestvensky's defence against criticism of the young after Alexander Prokof'yevich doubted Voznesensky's verse, and Voznesensky's "Polutorka" in *Komsomolskaya pravda* as vulgar; he praises Svetlov's article, and says he recommended Voznesensky to the Writers' Union.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 554–55 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-32]], as printed. Names: Gribachev, Antokolsky, Yevtushenko, Okudzhava, Rozhdestvensky, Prokof''yevich, Voznesensky, Svetlov. Check: the name Prokof''yevich, as printed.'
+    tags: [name:gribachev, name:antokolsky, name:yevtushenko, name:okudzhava, name:rozhdestvensky, name:alexander-prokofyevich, name:voznesensky, name:svetlov, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-34
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-33
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gribachev: Shchipachev''s article on the young cut the irony from his phrase on poets praised for jabbing at Soviet power and charged him with calling section leaders antisoviet, a method of the cult. Shchipachev, heading the Moscow writers, is silent while some line up votes to cut off a group, the critic Popelny stirs factions and Romm''s speech starts a war; the Moscow organisation is neglected.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 555–56 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-33]], as printed. Names: Gribachev, Shchipachev, Popelny, Romm.'
+    tags: [name:gribachev, name:shchipachev, name:popelny, name:m-romm, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-35
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, jewish-diaspora]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-34
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gribachev on Romm''s speech: Italian neorealism is a poorer heir of Russian critical realism and his banner for it opposes socialist realism. To Romm''s claim that the fight against cosmopolitanism was antisemitism: antisemitism is racism no honest communist touches, Jewish comrades should ignore rumours; cosmopolitanism is a Trojan horse of Americanism; the speech is ignorance or provocation.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 556–58 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-34]], as printed. Names: Gribachev, Romm.'
+    tags: [name:gribachev, name:m-romm, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-36
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership, soviet-union-publishing]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-35
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gribachev: the All-Union writers'' secretariat, of which he is one, spends itself on jubilees and funds, and since the congress has not discussed *Novy mir*, *Znamya* or *Literaturnaya gazeta*; the paper lacks articles on the republics, prints Antokolsky, Rozhdestvensky and Aksenov''s excerpt uncritically. Current business to the Litfond (which, he answers Khrushchev, runs rest homes and writers'' welfare); a Council of Literature or one union of arts and letters.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 558–59 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-35]], as printed. Names: Gribachev, Antokolsky, Rozhdestvensky, Aksenov, Khrushchev.'
+    tags: [name:gribachev, name:antokolsky, name:rozhdestvensky, name:aksenov, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-37
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-36
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gribachev quotes proposals from the Moscow writers'' discussion of the Twenty-second Congress: Vasiliev, Bolshagovsky, Zalessky, Chicherov and Tvardovsky on new forms of work, sections and dull party meetings; a year on nothing has changed. He cites an American''s *America Is Not Invincible* on Soviet revolutionary spirit, and trusts old and young to justify it.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 559–60 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-36]], as printed. Names: Gribachev, Vasiliev, Bolshagovsky, Zalessky, Chicherov, Tvardovsky. Check: the author he calls Elmont John Hughes.'
+    tags: [name:gribachev, name:arkady-vasiliev, name:bolshagovsky, name:zalessky, name:ivan-chicherov, name:tvardovsky, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-38
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-37
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Deineka: art is complex; society, not one painter, can make great artists; students of 1938 died in the war; his 1942 picture of a downed German ace was written off at a ruble as formalist, and in 1960 the purchase commission offered 45,000 rubles. Against cliques; Moore''s Paris show last year, like the works here, is rubbish; a gallery of some twenty halls for Soviet art, its good pictures now in stores.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 560–62 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-37]], as printed. Names: Deineka.'
+    tags: [name:deineka, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-39
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-38
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Deineka: the young are not all rotten and will build communism; he is for healthy art; he knows Western abstraction from a whole library and is not converted; he is recognised in Paris; he began at *Bezbozhnik* and worked in the Donbass, where miners understood his pictures; the people understand more than some think; for dream and invention, not naturalism, though innovation in painting is counted as formalism.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 562–63 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-38]], as printed. Names: Deineka.'
+    tags: [name:deineka, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-40
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-39
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Yevtushenko: a taxi driver had heard the government would decide today whether writers may tell the truth. Castro called the Twentieth Congress report a feat; Russia suffered its way to Marxism and communism; an old camp survivor brought him his grandfather''s dying words; Stalin''s chief error was to seek truth by lies, silence among them. Khrushchev: Stalin was a devoted communist and Marxist. Yevtushenko: so much the better for Stalin.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 563–65 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-39]], as printed. Names: Yevtushenko, Castro, Stalin, Khrushchev.'
+    tags: [name:yevtushenko, name:castro-fidel, name:stalin-joseph, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-41
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-40
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Yevtushenko: the party and writers must fight revisionism and dogmatism at once; charlatan abstractionists and Yesenin-Vol''pin''s book disgust him; dogmatism is now a form of revisionism. Solzhenitsyn was printed only once the book reached Khrushchev: something blocks such books. Dogmatists use the leaders'' words to shield bad dogmatic works at the show, such as the picture of Khrushchev with workers; the cult''s sin in art was to belittle ordinary people.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 565–67 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-40]], as printed. Names: Yevtushenko, Yesenin-Vol''pin, Solzhenitsyn, Khrushchev.'
+    tags: [name:yevtushenko, name:esenin-volpin, name:solzhenitsyn-aleksandr-i, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-42
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-41
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Yevtushenko: abstraction, like realism, can be good or bad, is useful in design and architecture; he fought daubers at a New York show; Picasso should not be shut out; Cuban artists are largely abstract, and two, realist and abstract, died together storming the palace. Neizvestny, war-wounded, is gifted; he dislikes Khrushchev''s offer of passports. Khrushchev: let them show talent there; only the grave cures a hunchback. Yevtushenko: now life, not graves, should correct.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 567–68 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-41]], as printed. Names: Yevtushenko, Picasso, Neizvestny, Khrushchev.'
+    tags: [name:yevtushenko, name:picasso, name:neizvestny, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-43
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-42
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gerasimov thanks the Committee: truth is complex and fought over; a liberal view of enemies would be false; Yevtushenko is brave and gifted, but art needs Lenin''s theory of knowledge and common sense; the old pictures on show please him, Deineka and Plastov are realists, Deineka''s speech fiery, somewhat contradictory; the "left" are rather right; show abstract works at the ZIL and Serp i Molot plants.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 568–70 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-42]], as printed. Names: Gerasimov, Yevtushenko, Lenin, Deineka, Plastov.'
+    tags: [name:s-a-gerasimov, name:yevtushenko, name:vladimir-lenin, name:deineka, name:plastov, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-44
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-43
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Gerasimov: cinema''s tie with people and villages leaves little doubt of the young Alov, Naumov, Tarkovsky and others, though some imitate; he cannot call the clash a class battle; theory and explanation are wanting; young writers call Mayakovsky old-fashioned; art must be perceived; no pure formalist stands with the great realists; realism is boundless, but new forms are not at an end; Western art''s theme is death.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 570–72 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-43]], as printed. Names: Gerasimov, Alov, Naumov, Tarkovsky, Mayakovsky.'
+    tags: [name:s-a-gerasimov, name:alov, name:naumov, name:tarkovsky, name:vladimir-mayakovsky, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-45
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-44
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: Serebryakova thanks Khrushchev for her second birth; her party card records twenty years of prison, camp and exile since 1936, and she bears five knife scars for refusing to sign slanders. Unpublished camp manuscripts may relish horrors; works on the cult need historical perspective and party checking, and Solzhenitsyn's rightly passed the Committee; verse praising Stalin was sincere, the cult hypnotic.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 572–75 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-44]], as printed. Names: Serebryakova, Khrushchev, Stalin, Solzhenitsyn.'
+    tags: [name:g-i-serebryakova, name:khrushchev-nikita-s, name:stalin-joseph, name:solzhenitsyn-aleksandr-i, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-46
+    when: Dec. 17
+    date: '1962-12-17'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-45
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev interrupts: Yakir, shot, cried "Long live Stalin"; Stalin believed him a traitor on evidence planted by German intelligence, and killed Yakir, Kork and other commanders for that. Serebryakova: those unrepressed should write truly how they took Stalin; some who glorified him, Ehrenburg among them, now pose as victims; some young writers slide into bedroom lyrics, not Yevtushenko; there is no ideological coexistence; Khrushchev leads.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 575–76 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-45]], as printed. Names: Khrushchev, Yakir, Stalin, Kork, Serebryakova, Ehrenburg, Yevtushenko.'
+    tags: [name:khrushchev-nikita-s, name:yakir, name:stalin-joseph, name:kork, name:g-i-serebryakova, name:ehrenburg, name:yevtushenko, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-46
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Shchipachev, who chairs the Moscow writers: abstractionist and naturalist daubs deserve anger; the future is realism''s, whose searches must not be branded formalism. His 1,400 members, most through the war and the cult years, dozens now known under thirty, work calmly, in ''good weather''; Khrushchev jokes on a chairman''s hard bread. Against Gribachev, absent from their section for three years: no poet comes to needle Soviet power; a Luzhniki evening days ago drew 15,000, Surkov presiding, Voznesensky reading from a Lenin poem, Rozhdestvensky civic verse.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 576–78 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. The speech opens on p. 576. Khrushchev that summer at the dacha called the weather in literature good (p. 577). The order: after [[cal.1962-12-17.soviet-union-culture-46]], [[w.khrushchev-dva-tsveta-vremeni]], II, 576 (the stenogram''s order). Names: Shchipachev, Khrushchev, Gribachev, Surkov, Voznesensky, Rozhdestvensky.'
+    tags: [name:shchipachev, name:khrushchev-nikita-s, name:gribachev, name:surkov, name:voznesensky, name:rozhdestvensky, polity:ussr, ok:fields-time, ok:fields-place]
+  - id: cal.1962-12-17.soviet-union-culture-2
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-17.soviet-union-culture
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Shchipachev on the young writers: no lost generation; the board''s plenum found them devoted to the party. He had said Yevtushenko''s ''Babi Yar'' misses its address, lacking lines against the Nazi crime. Travel was won hard, Yevtushenko thrice refused; it gave ''Snotty Fascism'', in dozens of languages, and verses from Africa, America and Cuba. Gentleness before rebuke, though he is rapped for softness; universal themes, love, death, motherhood, belong to socialist art, against Ilyichev''s report; youth are not set against elders. With Gribachev: the writers'' unions cost too much and breed officials.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 578–80 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Shchipachev, Yevtushenko, Ilyichev, Gribachev.'
+    tags: [name:shchipachev, name:yevtushenko, name:ilyichev, name:gribachev, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-3
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-17.soviet-union-culture-2
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ehrenburg: the writers'' letter''s ''cold war'', said in jest, meant feuds left from the cult, not ending struggle with bourgeois ideology; writers should get on better. To Serebryakova: Stalin never wrote him and spoke to him once by telephone; he believed in and feared Stalin, kept silent through friends'' arrests, in Spain too; Stalin in 1949 called the disclosing of pseudonyms antisemitic. A document seen a month before Stalin''s death opened his eyes. Aksenov lately asked how he survived; he does not know.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 580–81 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. He recalls Aragon at the 1949 peace congress pressing him on the pseudonyms (p. 581). Names: Ehrenburg, Serebryakova, Stalin, Aksenov.'
+    tags: [name:ehrenburg, name:g-i-serebryakova, name:stalin-joseph, name:aksenov, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-4
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-17.soviet-union-culture-3
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ehrenburg: the young must hear why people went on working; art, not physics, educates feeling, against Komsomolskaya Pravda''s campaign. Lenin preferred Pushkin to Mayakovsky and imposed nothing; Stalin ruled on Mayakovsky and struck Shostakovich, and officials followed. A search for a new language may fail yet must not be cut off in advance, as test pilots must fly. Khlebnikov was needed for Mayakovsky.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 581–83 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. He cites the Korneichuk affair and the decree on music (p. 582). Names: Ehrenburg, Lenin, Khlebnikov, Pushkin, Mayakovsky, Stalin, Shostakovich.'
+    tags: [name:ehrenburg, name:velimir-khlebnikov, name:vladimir-lenin, name:alexander-pushkin, name:vladimir-mayakovsky, name:stalin-joseph, name:shostakovich, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-5
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-4
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ehrenburg: Belyutin''s painters cannot draw, though he would not send them abroad; abstract art is decadent, fit for textiles. A Léger exhibition, catalogued by Thorez, is to open at the Pushkin Museum on the 29th. He defends Falk, Drevin and Konchalovsky. Abroad he is accused of killing Jewish writers, Markish among them, and of urging rape of German women. Writers should live amicably, leaders spare the young, who will live under communism; Khrushchev: ''They are building it already. Don''t give in!'''
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 583–84 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Konchalovsky painted Meyerhold as he waited for arrest (p. 583). Falk''s works on show were of 1924 (p. 583). Names: Ehrenburg, Belyutin, Léger, Thorez, Falk, Drevin, Konchalovsky, Markish, Khrushchev. Check: that the Léger exhibition opened on Dec. 29; ''the 29th'' is taken as December''s.'
+    tags: [name:ehrenburg, name:belyutin, name:fernand-leger, name:thorez-maurice, name:falk, name:drevin, name:konchalovsky, name:markish, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-6
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-5
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ehrenburg: the letter was no criticism but a plea not to return to the old; provincial officials turn Khrushchev''s words into directives and multiply them. Criticism by blows to the head teaches nothing. He differs from Khrushchev on some painters and hopes for more tolerance, tastes diversifying under communism; the hasty verdicts on old and dead painters rest on a few things; Falk''s portraits and landscapes should have been shown; one word sets the little cogs turning.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 584–85 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Ehrenburg, Khrushchev, Falk.'
+    tags: [name:ehrenburg, name:khrushchev-nikita-s, name:falk, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-7
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-17.soviet-union-culture-6
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'V. A. Serov, the painter: painting is the sharpest front between socialist realism and abstractionism, a militant form of bourgeois ideology, unlike patterns on fabric; Yevtushenko and Ehrenburg err, and the young, led to believe in it, are harmed. Organizers hung 1920s works of Falk, Kuznetsov and Shterenberg in the thirty-year Moscow artists'' exhibition to make the 1920s the only progressive line; the cult did not stamp all Soviet art.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 585–87 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Serov, Yevtushenko, Ehrenburg, Falk, Kuznetsov, Shterenberg.'
+    tags: [name:serov, name:yevtushenko, name:ehrenburg, name:falk, name:pavel-kuznetsov, name:shterenberg, polity:ussr, ok:fields-place]
+  - id: cal.1962-12-17.soviet-union-culture-8
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-17.soviet-union-culture-7
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Serov: champions of the young use the cult''s own methods, shouting critics down, and the press and radio push one line. Korzhev, the Tkachev brothers, Simonov and Golovnitsky are helped, not blocked; Nikonov, Andronov and Neizvestny are not the only innovators. Realism never ages; innovation is high ideas clearly expressed, not tricks and holes. Some weak works are attacked for errors of principle.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 588–89 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Serov, Korzhev, Tkachev, Simonov, Golovnitsky, Nikonov, Andronov, Neizvestny.'
+    tags: [name:serov, name:g-m-korzhev, name:tkachev-brothers, name:simonov, name:golovnitsky, name:nikonov, name:andronov, name:neizvestny, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-9
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-8
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Serov: Neizvestny''s interjection that a picture showing Khrushchev was by ''Serov''s son'' was invented; Neizvestny has trampled his spark. Abstractionists look down on the people for bourgeois snobs'' magazines such as Life; abroad such works are business. At a Soviet exhibition in Copenhagen, which he had just left, tickets drew queues and some 800 had come partway through a day against a forecast 300; an abstractionist show opened that day drew his own party of three.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 589–90 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Serov, Neizvestny, Khrushchev. Check: the Copenhagen exhibition''s dates.'
+    tags: [name:serov, name:neizvestny, name:khrushchev-nikita-s, polity:ussr, ok:fields-place]
+  - id: cal.1962-12-17.soviet-union-culture-10
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    follows:
+      - cal.1962-12-17.soviet-union-culture-9
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Serov: nobody will twist anyone; the party will work seriously and amicably with talented youth but not let the poison of alien ideas reach the people, whom irresponsible persons would lead into formalism. Talk of a return to the cult is senseless; the Leninist road is struggle. He feels, with all artists, great joy that the leaders reaffirmed it.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 590–91 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Serov.'
+    tags: [name:serov, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-11
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-10
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Ilyichev reads Vuchetich''s note to the presidium: the evening Khrushchev spoke at the Manege, Literaturnaya gazeta asked him for a review; he wrote an article with three friends, which was taken and neither printed nor returned. Khrushchev: ''And they say they are the ones stifled. Let''s see who stifles whom.'''
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 591 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. The Manege visit: [[cal.1962-12-01.soviet-union-leadership]]. Names: Ilyichev, Vuchetich, Khrushchev.'
+    tags: [name:ilyichev, name:vuchetich, name:khrushchev-nikita-s, polity:ussr, ok:fields-time]
+  - id: cal.1962-12-17.soviet-union-culture-12
+    when: Dec. 17
+    date: '1962-12-17'
+    time: 1962-12-17T17:25Z
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-11
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: the press, a long-range weapon, must be checked before battle. Eight of forty listed have spoken since 1 p.m.; at 8:25 he proposes meeting again, perhaps after New Year, as he leaves next day for Kiev with guests. A war for minds is on. Writing on camps, exile and the cult is dangerous, no sensation: those least responsible for today seize it greedily, drawing flies and foreigners. Writers are marshals whose minds must be won; only one serving the party can treat it. Called a Stalinist, he says some things must be held down.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 591–93 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330); [[w.ideologicheskiye-komissii-tsk-kpss]], 373 (Ilyichev''s report of the words on the camps, Dec. 26). Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). "a war for people''s minds," in his words (p. 592). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, ok:fields-place]
+    aliases: [cal.1962-12-17.soviet-union-2]
+  - id: cal.1962-12-17.soviet-union-culture-13
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-12
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: a writer is a biased judge of his own work; society, through the party, decides what is printed or does not survive; communism will need means against madmen. Esenin''s son Esenin-Volpin, printed by enemies abroad and held up as the new youth, is mad, and a suicide like his father earns no respect. The writers must clear the rubbish or the Central Committee will; it has erred and may, but without authority comes cacophony, jazz.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 593 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Khrushchev, Esenin-Volpin.'
+    tags: [name:khrushchev-nikita-s, name:esenin-volpin, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-14
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-13
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: Polyansky told of a student''s wedding gift to Polyansky''s daughter, a yellow stripe called a lemon. Neizvestny''s sculpture is ''pederasty in art'', yet pederasts get ten years, these want medals; the party, unlike Noah, takes not all aboard. Laktionov''s bearded self-portrait, which he saw two or three years ago, shows a fine man; on Zhutovsky''s, as through a hole in cardboard, 95 percent could not tell the face from another part.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 594–95 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Printed "Жутковский" here, "Жутовский" at p. 613. Names: Khrushchev, Polyansky, Neizvestny, Laktionov, Zhutovsky.'
+    tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:neizvestny, name:a-i-laktionov, name:zhutovsky, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-15
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-14
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: as a Central Committee secretary he cannot be neutral; like Pinya, the cell elder of a story, he goes first. Neizvestny is like the medium in Tolstoy''s Fruits of Enlightenment; Moor''s poster ''Have You Enlisted'' calls a man, the sculpture calls to nothing, and to Yevtushenko, seated by the sculptor, he says he had not made out a mouse sitting there.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 595 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Khrushchev, Neizvestny, Tolstoy, Moor, Yevtushenko.'
+    tags: [name:khrushchev-nikita-s, name:neizvestny, name:leo-tolstoy, name:moor, name:yevtushenko, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-16
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-15
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev to Yevtushenko: none here is called counterrevolutionary or will be jailed, but society may condemn; live-and-let-live is wrong, all living on the people''s means must give back; the leaders are generals, their critics colonels. To Neizvestny, who says he cast it himself: miners and smelters made the copper; Shelepin is to check where it came from (a voice: the Artists'' Union). The party backs what unites the people for communism; the Berlin war memorial moves him, Neizvestny''s work makes him want to spit; disputes are normal, within the Presidium too.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 596–97 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Khrushchev, Yevtushenko, Neizvestny, Shelepin.'
+    tags: [name:khrushchev-nikita-s, name:yevtushenko, name:neizvestny, name:shelepin-aleksandr-n, polity:ussr, ok:fields-place]
+  - id: cal.1962-12-17.soviet-union-culture-17
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-16
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev on music: Shostakovich once put on jazz that gave him colic; jazz is Negro music, he told Thompson; the twist is indecent. He likes Glinka, Oistrakh, Solovyov-Sedoi, Yevtushenko''s ''Do the Russians Want War'' and Malyshko''s song, and fully agrees with Muradeli in today''s Pravda. History will judge, but the state must fight. Abstractionists are not backed; those sure of their talent may go abroad.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 597–98 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Khrushchev, Shostakovich, Thompson, Glinka, Oistrakh, Solovyov-Sedoi, Yevtushenko, Malyshko, Muradeli.'
+    tags: [name:khrushchev-nikita-s, name:shostakovich, name:thompson-llewellyn-e, name:glinka, name:david-oistrakh, name:v-p-solovyov-sedoi, name:yevtushenko, name:andrei-malyshko, name:muradeli, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-18
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-17
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: close the channels of Westernism: review the conservatories, art schools, publishers and radio committees and the editors, installing new ones; he faults Ilyichev for leading so. Ehrenburg''s coexistence was read as written: between states it is a question of war or peace, within society there is none, and the alien is fought like a boil. Struggle admits no compromise; the compromise with Kennedy does not carry over.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 598–99 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. Names: Khrushchev, Ilyichev, Ehrenburg, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:ilyichev, name:ehrenburg, name:kennedy-john-f, polity:ussr]
+  - id: cal.1962-12-17.soviet-union-culture-19
+    when: Dec. 17
+    date: '1962-12-17'
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1962-12-17.soviet-union-culture-18
+    part_of: cal.1962-12-17.soviet-union-leadership
+    c: 'Khrushchev: calling them shows the leaders mean to decide with them, unlike Stalin, whose whims made decrees, as on the opera Bohdan Khmelnytsky, and who suspected the actor Buchma of nationalism and once challenged Khrushchev as a Pole on Yezhov''s word. The cult is condemned and will not return, but the party will not drop the reins. A non-party man could be named for the Central Committee. He asks support, as one arresting a murderer is taken for an oppressor; the unrecognized may take passports abroad, though the law would have them repay.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 599–601 (VII, doc. 9; RGANI, f. 52, op. 1, d. 330). Made public: 2009. He will meet them again, hardly before Jan. 1 (p. 601). Names: Khrushchev, Stalin, Buchma, Yezhov.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:amvrosiy-buchma, name:n-i-yezhov, polity:ussr]
   - id: cal.1962-12-18.europe-and-the-alliance
     when: Dec. 18–21
     date: '1962-12-18'
@@ -4145,7 +4907,7 @@ entries:
     follows:
       - cal.1962-12-18.europe-and-the-alliance-2
     c: Nassau.{1} Polaris for Britain in place of Skybolt, assigned to a NATO force.{2} The same offered de Gaulle.{3}
-    n: 'Joint Statement Following Discussions With Prime Minister Macmillan - The Nassau Agreement, [1962 Pub. Papers 908](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=968) (Dec. 21, 1962). [FRUS 1961–63, XIII, doc. 402](https://history.state.gov/historicaldocuments/frus1961-63v13/d402); [doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v13/d403); [doc. 407](https://history.state.gov/historicaldocuments/frus1961-63v13/d407). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 383–84 (the meeting; the agreement); [[w.poole-joint-chiefs-of-staff]], 201–202; [[w.rusk-as-i-saw-it-1990]], 266–67 (Polaris for Britain); [[w.sorensen-kennedy]], 565–67; [[w.taylor-swords-and-plowshares]], 283–84 (Dec. 18 to 21; Skybolt jointly and Hound Dog declined; Polaris without warheads; the same offered France); [[w.schwartz-lyndon-johnson-and-europe]], 11 (Kennedy''s decision of December 1962 to supply the British with Polaris; not Nassau, Skybolt or the NATO force; n.12 on the approach to the French); [[w.gaulle-discours-et-messages-vol]], xix, 71 n.2; [[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe, n.113. [[w.reeves-president-kennedy]], 438–40; [[w.gaulle-lettres-notes-et-carnets-1986]], 422 (the conference, Dec. 18–21). [[w.ball-past-has-another-pattern]], 265–68 (the meeting; the multilateral force pressed by Ball; the communiqué; the letters to de Gaulle). After the flight: [[w.ball-past-has-another-pattern]], 265–66. To check: [[w.macmillan-at-the-end-of]]; [[w.neustadt-report-to-jfk]]. See [[cal.1961-12-21.europe-and-the-alliance]]. Names: Macmillan, de Gaulle.'
+    n: '[FRUS 1964–68, XI, doc. 8](https://history.state.gov/historicaldocuments/frus1964-68v11/d8) (n.2: the U.S.-U.K. agreement on nuclear defense systems concluded at Nassau Dec. 21, 1962). Joint Statement Following Discussions With Prime Minister Macmillan - The Nassau Agreement, [1962 Pub. Papers 908](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=968) (Dec. 21, 1962). [FRUS 1961–63, XIII, doc. 402](https://history.state.gov/historicaldocuments/frus1961-63v13/d402); [doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v13/d403); [doc. 407](https://history.state.gov/historicaldocuments/frus1961-63v13/d407). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 383–84 (the meeting; the agreement); [[w.poole-joint-chiefs-of-staff]], 201–202; [[w.rusk-as-i-saw-it-1990]], 266–67 (Polaris for Britain); [[w.sorensen-kennedy]], 565–67; [[w.taylor-swords-and-plowshares]], 283–84 (Dec. 18 to 21; Skybolt jointly and Hound Dog declined; Polaris without warheads; the same offered France); [[w.schwartz-lyndon-johnson-and-europe]], 11 (Kennedy''s decision of December 1962 to supply the British with Polaris; not Nassau, Skybolt or the NATO force; n.12 on the approach to the French); [[w.gaulle-discours-et-messages-vol]], xix, 71 n.2; [[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe, n.113. [[w.reeves-president-kennedy]], 438–40; [[w.gaulle-lettres-notes-et-carnets-1986]], 422 (the conference, Dec. 18–21); [[w.gaulle-discours-et-messages-vol]], 229 n.4. [[w.ball-past-has-another-pattern]], 265–68 (the meeting; the multilateral force pressed by Ball; the communiqué; the letters to de Gaulle). After the flight: [[w.ball-past-has-another-pattern]], 265–66; [FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the door held out to France). Check: the volume prints the Nassau agreement as of Dec. 21, 1965. To check: [[w.macmillan-at-the-end-of]]; [[w.neustadt-report-to-jfk]]. See [[cal.1961-12-21.europe-and-the-alliance]]. Names: Macmillan, de Gaulle.'
     src:
       c: 4889bf95
       rows:
@@ -4171,6 +4933,7 @@ entries:
         - 'w.gaulle-discours-et-messages-vol xix, 71 n.2: 1, 2, 3'
         - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on Europe, n.113: 1, 2, 3'
         - 'w.gaulle-lettres-notes-et-carnets-1986 422: ?'
+        - 'w.gaulle-discours-et-messages-vol 229 n.4: 1, 2, 3'
     tags: [name:de-gaulle-charles, name:kennedy-john-f, name:macmillan-harold, a:place:nassau, a:polity:uk]
     short: Nassau
   - id: cal.1962-12-18.cuba
@@ -4254,7 +5017,7 @@ entries:
   - id: cal.1962-12-18.india-and-china
     when: Dec. 18
     date: '1962-12-18'
-    thread: south-asia
+    thread: india
     c: 'Taylor, Rusk and Galbraith on India''s radars: India''s plan of eleven along the whole Himalayan front; Adams''s, Ladakh and the NEFA; the Joint Chiefs'', the NEFA alone. The British to be asked for a joint survey.'
     n: '[[w.poole-joint-chiefs-of-staff]], 269. Names: Taylor, Rusk, Galbraith.'
     src:
@@ -4303,7 +5066,7 @@ entries:
     date: '1962-12-18'
     place: peking
     thread: overseas-chinese
-    also: [china-india-war, south-asia, china-shipping]
+    also: [china-india-war, china-shipping, india]
     c: The Foreign Ministry sends a note to the Indian embassy, a most serious renewed protest at India's intensified cruel persecution of overseas Chinese. The Chinese government decides to send ships to bring home the overseas Chinese in India who are detained or in distress, can find no living there and wish to return.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 261 (Dec. 18, 1962). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 261 (2001; marking not seen).'
     src:
@@ -4413,7 +5176,7 @@ entries:
   - id: cal.1962-12-18.south-asia
     when: Dec. 18
     date: '1962-12-18'
-    thread: south-asia
+    thread: india
     c: 'Harriman, to a Japanese correspondent: the United States wants the Soviet Union to help India''s defense.'
     n: '[[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record). Check: Harriman''s own words; the record gives them in translation. Names: Harriman.'
     src:
@@ -4491,6 +5254,14 @@ entries:
     c: 'De Gaulle to Burin des Roziers: he will not have household officials and officers crowded onto lists for Dahomey''s Black Star, or a decree put before him without whoever proposed them (Foccart?) having spoken of it; take it up again.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 284. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Burin des Roziers, Foccart. Check: the place.'
     tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers, name:jacques-foccart]
+  - id: cal.1962-12-18.soviet-union
+    when: Dec. 18
+    date: '1962-12-18'
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Literaturnaya gazeta* publishes the works nominated for the 1963 Lenin Prizes, Egor Isaev''s poem *Court of Memory* among them.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 379 n.15. Names: Isaev.'
+    tags: [polity:ussr, name:isaev]
   - id: cal.1962-12-19.testing
     when: Dec. 19
     date: '1962-12-19'
@@ -4788,7 +5559,7 @@ entries:
     part_of: cal.1962-12-19.europe-and-the-alliance-federal-republic
     c: The Posts Minister says that, against the Cabinet's decision, some postal tariffs must take effect only after Jan. 1, 1963; the Post Administrative Council has lately so decided. The Cabinet raises no objection. The council has yet to decide when a higher postal-newspaper charge takes effect. A number of publishers, national papers above all, fear heavy effects on their sales; for the *Frankfurter Allgemeine Zeitung* the rise would be about DM 0.90 a month. Adenauer stresses the charge's weight for national papers and asks the Posts Minister to examine it again and talk with the publishers; he agrees. Dahlgrün, the Finance Minister, agrees to a basic talk with him on the Post's payments to the Federation.
     n: '[[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP B and nn.9–10. (taken after 12:15, when the sitting, to then the ministers alone, went on to these items: "Anschließend werden folgende Punkte behandelt"; it ended 1:15 p.m.). Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). The order: after [[cal.1962-12-19.west-germany-3]], the order of the minutes, which record the items out of the agenda''s order, as taken ([[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e))). See [[cal.1962-12-19.europe-and-the-alliance-federal-republic]], [[cal.1962-12-17.west-germany-2]], [[cal.1962-12-05.europe-and-the-alliance-federal-republic]]. Names: Adenauer, Dahlgrün. Check: the Posts Minister, who the minutes give by office.'
-    tags: [polity:de, name:adenauer-konrad, name:rolf-dahlgrun]
+    tags: [polity:de, name:adenauer-konrad, name:dahlgruen-rolf]
     time_range:
       - 1962-12-19T11:15Z
       - 1962-12-19T12:15Z
@@ -4837,13 +5608,14 @@ entries:
     when: Dec. 20
     date: '1962-12-20'
     thread: latin-america
-    c: Bosch elected president of the Dominican Republic.{1}
-    n: '[[w.ball-past-has-another-pattern]], 327 (the election of Dec. 19, 1962, a two-to-one victory for Bosch, to everyone''s surprise; Ball has Dec. 19); [[w.rusk-as-i-saw-it-1990]], 369 (Bosch the winner of the election, Dec. 19, 1962). Check: Ball (327) dates the election Dec. 19. Check: Rusk, 369, dates the election Dec. 19 too. See [[cal.1961-05-30.latin-america]]. Names: Bosch.'
+    c: Bosch elected president of the Dominican Republic.{1} Bosch polls some 58 percent.{2}
+    n: '[FRUS 1964–68, XXXII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v32/d171) (paragraph 13). [[w.ball-past-has-another-pattern]], 327 (the election of Dec. 19, 1962, a two-to-one victory for Bosch, to everyone''s surprise; Ball has Dec. 19); [[w.rusk-as-i-saw-it-1990]], 369 (Bosch the winner of the election, Dec. 19, 1962). Check: Ball (327) dates the election Dec. 19. Check: Rusk, 369, dates the election Dec. 19 too. See [[cal.1961-05-30.latin-america]]. Names: Bosch.'
     src:
-      c: 540e8a9d
+      c: 598d437d
       rows:
         - 'w.ball-past-has-another-pattern 327: ?'
         - 'w.rusk-as-i-saw-it-1990 369: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d171: 2'
     tags: [name:bosch-juan, a:polity:do]
     short: Bosch elected
     time_range:
@@ -4919,7 +5691,7 @@ entries:
     date: '1962-12-20'
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [south-asia, china-foreign, afghanistan]
     c: 'Zhou Enlai, at the banquet of Afghanistan''s Ambassador, Mohammad Shoaib Miskinyar: Asian and African states should live in peace and friendship and settle the questions left between them by imperialist rule by friendly talks, not force or threat of force.{1}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 519 (Dec. 20, 1962); [[w.zhou-enlai-waijiao-huodong]], 345 (Dec. 20, 1962; 晚上, 阿富汗驻华大使馆); [[w.chen-yi-nianpu]], 946 (Dec. 20, 1962, evening; Chen Yi at the dinner of the ambassador and his wife for Zhou at the embassy). Made public: [[w.zhou-enlai-waijiao-huodong]], 345 (1993; marking not seen). Check: the ambassador''s name in Roman letters. Names: Zhou Enlai, Mohammad Shoaib Miskinyar.'
     src:
@@ -5201,7 +5973,7 @@ entries:
     when: Dec. 21
     date: '1962-12-21'
     thread: law-of-the-sea
-    also: [africa]
+    also: [south-africa]
     c: Verwoerd announces that the South African Government will introduce legislation to extend the territorial sea of South Africa and South West Africa from three to six nautical miles and to set up a contiguous fishing zone out to 12 miles, with the same rights over fishing and the sea's resources as in the territorial waters. It is "prepared to consider sympathetically" the representations of any State whose interests are affected, in keeping with the "six plus six" formula, and means to accede to the 1958 Conventions on the High Seas and on the Conservation of the Living Resources of the High Seas. He recalls that the 1960 Conference on the Law of the Sea failed by one vote to give the two-thirds majority to the formula.
     n: '[[w.keesings-contemporary-archives]], 19207 (item C; State Information Department, Pretoria, and the Cape Times). Names: Verwoerd. Check: the place of the announcement.'
     tags: [name:verwoerd-hendrik-f]
@@ -5214,6 +5986,22 @@ entries:
     c: 'De Gaulle to Macmillan on the Rambouillet visit: the subjects grave, treated frankly; agreed on many points, time will settle the rest.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 285. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Macmillan. Check: the place.'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:dorothy-macmillan]
+  - id: cal.1962-12-21.soviet-union
+    when: Dec. 21
+    date: '1962-12-21'
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Komsomol''skaya pravda* prints the young people''s collective letter ''For an art of big ideas'', signed by Yuri Gagarin among others, faulting writers who tell the 1930s mainly as arrests and searches: the decade cannot be understood without Dneprogres, Magnitka, Komsomolsk and labor heroism.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.9, 319–20. Names: Gagarin. Check: the day; Gogoberidze speaks of reading it the day before yesterday, Dec. 22.'
+    tags: [polity:ussr, name:gagarin-yuri]
+  - id: cal.1962-12-21.soviet-union-2
+    when: Dec. 21
+    date: '1962-12-21'
+    thread: soviet-union-publishing
+    also: [soviet-union-culture]
+    c: '*Pravda* prints Averchenko''s feuilleton ''The Rat on a Tray'', mocking abstract art.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.4, 381 n.52. Names: Averchenko.'
+    tags: [polity:ussr, name:averchenko]
   - id: cal.1962-12-22.congo
     when: Dec. 22
     date: '1962-12-22'
@@ -5242,7 +6030,7 @@ entries:
     date: '1962-12-22'
     place: peking
     thread: china-india-war
-    also: [south-asia, china-zhou-foreign]
+    also: [china-zhou-foreign, india]
     c: Zhou Enlai and Chen Yi receive Ceylon's Prime Minister's special envoy, G. S. Peiris, Ambassador to Burma, who hands over the six-state conference's appeal to China and India for a peaceful settlement.{1} Zhou admires Ceylon's initiative; the aim is direct talks of China and India for a peaceful settlement; China will talk at any time; it welcomes Bandaranaike's visit, to speak of the border and of Sino-Ceylonese friendship.{2}
     n: '[[w.zhou-enlai-nianpu-1949]], II, 519 (Dec. 22, 1962); [[w.zhou-enlai-waijiao-huodong]], 345 (Dec. 22, 1962; 上午, 中南海西花厅, 接见并宴请); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 261 (Dec. 22, 1962; Zhou and Chen Yi receive Ceylon''s special envoy G. S. Peiris (格·斯·佩里斯), who on Bandaranaike''s behalf hands over the six-state conference''s appeal to the Chinese and Indian governments for a peaceful settlement of the boundary conflict); [[w.chen-yi-nianpu]], 946 (Dec. 22, 1962, morning; the envoy G. S. Peiris 格·斯·佩里斯, Ceylon''s Ambassador to Burma, hands Zhou and Chen Yi the six Asian countries'' appeal). Continues 520. Made public: 1993. Names: Zhou Enlai, Chen Yi, G. S. Peiris, Srimavo Bandaranaike.'
     src:
@@ -5376,6 +6164,13 @@ entries:
     c: 'De Gaulle to Adenauer, answering his message of Dec. 21: the year was decisive for both peoples, joined in a community of destiny; much remains to do; they will meet early in 1963.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 285. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Adenauer. Check: the place.'
     tags: [name:de-gaulle-charles, name:adenauer-konrad]
+  - id: cal.1962-12-22.soviet-union
+    when: Dec. 22
+    date: '1962-12-22'
+    thread: soviet-union-ideology
+    c: '*Pravda* prints Ilyichev''s speech at the Dec. 17 reception, ''To create for the people''.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 379 n.11. Names: Ilyichev.'
+    tags: [polity:ussr, name:ilyichev]
   - id: cal.1962-12-23.robert-kennedy
     when: Dec. 23
     date: '1962-12-23'
@@ -5749,6 +6544,269 @@ entries:
     c: 'De Gaulle''s letters of thanks for books: to Mme Lucienne Julien-Cain, on *Berdiaev* in Russia; to Jean-Raymond Tournoux, on *L''Histoire secrète*: some true, some less.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 286. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Julien-Cain, Berdiaev, Tournoux.'
     tags: [name:de-gaulle-charles, name:lucienne-julien-cain, name:nikolai-berdyaev, name:jean-raymond-tournoux]
+  - id: cal.1962-12-24.soviet-union
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture, press-and-broadcasting]
+    c: The commission meets young writers, artists, composers, theatre and film people in the Central Committee's Secretariat hall, on the questions of the Dec. 17 reception and the Manège. Ilyichev presides, with Snastin, Romanov, Yegorov, Kirillin, Polikarpov, Stepakov, Satyukov, Adzhubei, Stepanov and Pavlov the commission's members. Ilyichev, Surovtsev, Rozhdestvensky, Firsov, Andronov, Yevtushenko, Khachaturyan, Neizvestny, Gogoberidze, Govorov, Aksenov, Glazunov, Shakhnazarova and Pavel Nikonov speak; adjourns to Wednesday at 2 p.m. Thirteen of 33 who had asked have spoken.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 293–339, 378 n.2. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Snastin, Romanov, Yegorov, Kirillin, Polikarpov, Stepakov, Satyukov, Adzhubei, Stepanov, Pavlov, Surovtsev, Rozhdestvensky, Firsov, Andronov, Yevtushenko, Khachaturyan, Neizvestny, Gogoberidze, Govorov, Aksenov, Glazunov, Shakhnazarova, Pavel Nikonov. Govorov''s speech is not printed (321 n.).'
+    tags: [polity:ussr, name:ilyichev, name:snastin, name:romanov, name:yegorov, name:kirillin, name:polikarpov, name:stepakov, name:satyukov, name:adzhubei-aleksei, name:stepanov, name:pavlov, name:surovtsev, name:rozhdestvensky, name:firsov, name:andronov, name:yevtushenko, name:khachaturyan, name:neizvestny, name:gogoberidze, name:govorov, name:aksenov, name:glazunov, name:shakhnazarova, name:pavel-nikonov, ok:fields-time]
+  - id: cal.1962-12-24.soviet-union-2
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Ilyichev opens: Khrushchev''s line at the Dec. 17 reception will long guide the arts; the New York Times calls it a crackdown on the avant-garde; no catastrophe, but formalism and abstraction are a concession to bourgeois ideology and have reached literature, music, cinema and theatre; praises the young (Aitmatov, Yevtushenko, Voznesensky, Tarkovsky, Shchedrin, Pakhmutova, Yefremov, the Tkachev brothers).'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 293–296. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Khrushchev, Aitmatov, Yevtushenko, Voznesensky, Tarkovsky, Shchedrin, Pakhmutova, Yefremov, Tkachev.'
+    tags: [polity:ussr, name:ilyichev, name:khrushchev-nikita-s, name:aitmatov, name:yevtushenko, name:voznesensky, name:tarkovsky, name:shchedrin, name:pakhmutova, name:yefremov, name:tkachev]
+  - id: cal.1962-12-24.soviet-union-3
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-2
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Ilyichev: no peaceful coexistence of ideologies; rejects Sartre''s piece on the cold war and the unity of culture, just out in Rinascita; the young lack civic pathos, too many light verses on abroad, imitation of foreign fashion; Komsomolskaya Pravda''s readers have presented a bill; the Party does not mean to pillory anyone but asks self-criticism; speeches of 10–15 minutes.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 296–298. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Sartre.'
+    tags: [polity:ussr, name:ilyichev, name:sartre]
+  - id: cal.1962-12-24.soviet-union-4
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-3
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Surovtsev: the Party has warned in time against liberal good nature toward alien ideas; the ''modern style'' label fits no great novelist such as Sholokhov, Leonov or Fedin; cheap innovation (a rhyme makes an innovator), the ''modern style'' of dynamic, laconic subtext; abstraction is dehumanized art, foretold by bourgeois aesthetics (a 1908 passage the print gives as Strindberg''s, the stenogram as Worringer''s); Der Spiegel''s ''Yevtushenko, you are brave'' shows the West hunting for a breach, though it grants he is for communism.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 298–301. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Surovtsev, Strindberg, Yevtushenko, Worringer, Sholokhov, Leonov, Fedin.'
+    tags: [polity:ussr, name:surovtsev, name:strindberg, name:yevtushenko, name:worringer, name:sholokhov, name:leonov, name:fedin]
+  - id: cal.1962-12-24.soviet-union-5
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-4
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Rozhdestvensky: his generation is lost only to idleness and fear, and will lead science, culture and the armies in 15–20 years (Bratsk, Angarsk, the Altai virgin lands); foreign specialists and broadcasts hailing Yevtushenko, Aksenov, Voznesensky and him as resisting the regime are provocation; the young did not come to a ready-made world; critics doubted young writers'' political reliability (Komsomolskaya Pravda on Voznesensky; calls at the RSFSR writers'' plenum at Rostov to wipe out Yevtushenko); reads his poem ''The Argument'', written for the Moscow writers'' plenum.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 301–303. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Rozhdestvensky, Yevtushenko, Aksenov, Voznesensky.'
+    tags: [polity:ussr, name:rozhdestvensky, name:yevtushenko, name:aksenov, name:voznesensky]
+  - id: cal.1962-12-24.soviet-union-6
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-5
+    part_of: cal.1962-12-24.soviet-union
+    c: Firsov thanks the Party for saying no to formalism; socialist realism is hardly heard in the Writers' Union; Neizvestny's sculpture shows contempt for man; young men loyal to the Party line are called orthodox (he names Gribachev, Kochetov, Smirnov, Sofronov); part of the Moscow intelligentsia runs down Khrushchev and the farm reorganization (noise in the hall); Egor Isaev and others still outside the Union, Dmitry Smirnov and Vasily Fedorov among them; meat, milk and butter fall short, and Khrushchev is blamed; the Komsomol's Parfentiev ignores the young; asks Stepan Petrovich to meet them.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 303–305. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Firsov, Neizvestny, Gribachev, Kochetov, Smirnov, Sofronov, Khrushchev, Isaev, Dmitry Smirnov, Fedorov, Parfentiev. Check: who Stepan Petrovich is.'
+    tags: [polity:ussr, name:firsov, name:neizvestny, name:gribachev, name:kochetov, name:smirnov, name:sofronov, name:khrushchev-nikita-s, name:isaev, name:dmitry-smirnov, name:vasily-fedorov, name:viktor-parfentiev]
+  - id: cal.1962-12-24.soviet-union-7
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-6
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Andronov: backs the Party against alien ideology, but since the Manège visit Serov, Plastov, Katsman and others have turned the blow on other painters, as in 1949, when Konenkov, Konchalovsky, Favorsky and Saryan were hit; defends Pavel Nikonov; Plastov wants the Moscow union''s board dissolved, Katsman wrote Khrushchev against it, Favorsky wrote for it; asks who the critics who want more abstraction, in Ilyichev''s speech, are; no abstractionist in the Artists'' Union; protests Pravda''s use of a technologist''s letter and Averchenko; asks professional discussion.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 305–309. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Andronov, Serov, Plastov, Katsman, Konenkov, Konchalovsky, Favorsky, Saryan, Khrushchev, Pavel Nikonov, Ilyichev, Averchenko. Check: the painting in the technologist''s letter.'
+    tags: [polity:ussr, name:andronov, name:serov, name:plastov, name:katsman, name:konenkov, name:konchalovsky, name:favorsky, name:saryan, name:khrushchev-nikita-s, name:pavel-nikonov, name:ilyichev, name:averchenko]
+  - id: cal.1962-12-24.soviet-union-8
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-7
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Yevtushenko: no peaceful coexistence in ideology; the young are heirs of the revolution, not of Stalin; Western journalists call the fathers and sons at war; Esenin-Volpin''s book, pushed under his door in London, and the typed journals Sintaksis and Kokteil are not the young; Shchipachev, at the Dec. 17 reception, praised a poetry evening at the Sports Palace for drawing no bad notes; he has had none anti-Soviet in some 200 readings.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 309–311. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Yevtushenko, Stalin, Esenin-Volpin, Shchipachev.'
+    tags: [polity:ussr, name:yevtushenko, name:stalin, name:esenin-volpin, name:shchipachev, ok:fields-time]
+  - id: cal.1962-12-24.soviet-union-9
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-8
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Yevtushenko: Deineka''s remark that not all youth are rotten insults those who went to the virgin lands, Gagarin and Titov; answers Firsov: of Neizvestny he is a deeply friendly ally; Khrushchev''s criticism of ''Babi Yar'' was friendly and he reworked it overnight, adding a Russian peasant woman who hid a Jewish girl from the SS; Dymshits wrote him down as leader of the spiritual stilyagi; asks trust for the young.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 311–313. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Yevtushenko, Deineka, Gagarin, Titov, Firsov, Neizvestny, Khrushchev, Dymshits. Check: which Dymshits.'
+    tags: [polity:ussr, name:yevtushenko, name:deineka, name:gagarin-yuri, name:titov-gherman, name:firsov, name:neizvestny, name:khrushchev-nikita-s, ok:fields-time, name:dymshits]
+  - id: cal.1962-12-24.soviet-union-10
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-9
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Yevtushenko: distrust of the young goes on: at Polytechnic Museum evenings filmed for Khutsiev''s Ilyich''s Gate, a district Komsomol official balked at an unprepared debate; one night the poets read to a half-empty hall, held for bused-in ring-road builders, while crowds waited outside; the Mayakovsky Square readings were broken up by men in red armbands, a surrender, not a struggle; asks Saturday readings there.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 313–315. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Yevtushenko, Khutsiyev.'
+    tags: [polity:ussr, name:yevtushenko, name:khutsiyev, ok:fields-time]
+  - id: cal.1962-12-24.soviet-union-11
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-10
+    part_of: cal.1962-12-24.soviet-union
+    c: 'K. Khachaturyan: Soviet composers stand on the right positions; some young Muscovites shun public work (Shostakovich the model); a few follow the Western avant-garde: Pärt, after criticism of the twelve-tone ''Obituary'' (1960), won first prize for ''Stride of the World'' (1961); Volkonsky rejects criticism; asks the Central Committee to unite the three composers'' unions'' secretariats, whose doubled meetings crowd out music.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 315–318. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Khachaturyan, Shostakovich, Pärt, Volkonsky.'
+    tags: [polity:ussr, name:khachaturyan, name:shostakovich, name:part, name:volkonsky]
+  - id: cal.1962-12-24.soviet-union-12
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-11
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Neizvestny: came not to speak; Andronov is deeply wrong to draw a parallel with the 1940s, though right to ask a skilled look at artists'' searches; having been sharply criticized himself, he says after all that has happened they will work better.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 318. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Neizvestny, Andronov.'
+    tags: [polity:ussr, name:neizvestny, name:andronov]
+  - id: cal.1962-12-24.soviet-union-13
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-12
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Lana Gogoberidze: her father was shot when she was six, and Solzhenitsyn''s story and the Twenty-Second Congress let them speak of the past; she knows no works that tell the 1930s only as arrests; fears that critics such as Surovtsev, armed with Ilyichev''s speech, will lay down what is right in film, and that others will use the talk to sweep away what is good; Polikarpov interjects that a view differing from hers is not therefore wrong.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 318–320. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Gogoberidze, Solzhenitsyn, Surovtsev, Ilyichev, Polikarpov.'
+    tags: [polity:ussr, name:gogoberidze, name:solzhenitsyn-aleksandr-i, name:surovtsev, name:ilyichev, name:polikarpov]
+  - id: cal.1962-12-24.soviet-union-14
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-13
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Aksenov, back two days from Japan: Japanese publishers begin to sign for Soviet books after gray ones such as Babaevsky''s; he told a Japanese intellectual that interest in Soviet art is a victory of Soviet ideology, not a move to the West; names young prose writers (Kazakov, Gladilin, Vladimov, Konetsky, Amlinsky, Voinovich); they stand by the Twentieth and Twenty-Second Congresses; fears editorial tutelage; says of the Western press that Soviet books must speak for themselves; asks search in form not to stop; says they respect their fathers, his own camp-tried.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 320–323. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Aksenov, Babaevsky, Kazakov, Gladilin, Vladimov, Konetsky, Amlinsky, Voinovich.'
+    tags: [polity:ussr, name:aksenov, name:babaevsky, name:kazakov, name:gladilin, name:vladimov, name:konetsky, name:amlinsky, name:voinovich]
+  - id: cal.1962-12-24.soviet-union-15
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-14
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Glazunov, not in the Artists'' Union: against Andronov, the ''Jack of Diamonds'' is an intervention in Russian culture, and he likes Averchenko''s story; ''left'' and ''right'' alike forget man''s inner world; rejects both pompous painting of the cult years and crude muscle-and-labour scenes; abstraction rests on a false appeal to science and photography; Russian art must be national; no journal is devoted to Russian art.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 323–327. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Glazunov, Andronov, Averchenko.'
+    tags: [polity:ussr, name:glazunov, name:andronov, name:averchenko]
+  - id: cal.1962-12-24.soviet-union-16
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-15
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Glazunov: monuments are being destroyed: Minin''s and Pozharsky''s graves, a Leningrad cathedral on Sennaya Square blown up a year before despite protest (some 7 million old rubles), a twelfth-century monument at Vitebsk, the Chernigov museum of the Lay of Igor; icons burnt, northern churches sold for firewood; there is no monument society in the RSFSR, though Ioganson told him there was; the Lay of Igor''s anniversary; asks books on Dionisii and the old schools.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 327–330. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Glazunov, Minin, Pozharsky, Dionisii, Ioganson.'
+    tags: [polity:ussr, name:glazunov, name:minin, name:pozharsky, name:dionisii, name:ioganson]
+  - id: cal.1962-12-24.soviet-union-17
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-16
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Shakhnazarova: people shy of saying socialist realism, partisanship or popularity, words that in the cult years covered weakness; calling Shostakovich unpopular because a neighbor switches off his radio vulgarizes the idea; the Bolshoi drops Shchedrin''s Not Love Alone and keeps Dzerzhinsky''s weak Fate of Man; wants sincere criteria against formalism and against willful isolation; Shostakovich''s Katerina Izmailova shows the harm done by the old ''muddle'' verdict.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 330–334. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Shakhnazarova, Shostakovich, Shchedrin, Dzerzhinsky.'
+    tags: [polity:ussr, name:shakhnazarova, name:shostakovich, name:shchedrin, name:dzerzhinsky, ok:fields-time]
+  - id: cal.1962-12-24.soviet-union-18
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-17
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Shakhnazarova: no daily professional music criticism; Sovetskaya kultura''s year shows nothing of musical life; wants more talk of talent; welcomes the end of the national-republic art decades; warns on jazz imitation but defends Black American jazz, faulting Sovetskaya kultura''s attack on a small Russian booklet; a Leningrad bandleader, Vainshtein, said at a plenum on popular music that the radio broadcasts abroad at night what he is criticized for; socialist realism should go on the offensive at international congresses.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 334–337. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Shakhnazarova, Vainshtein.'
+    tags: [polity:ussr, name:shakhnazarova, name:vainshtein, ok:fields-time]
+  - id: cal.1962-12-24.soviet-union-19
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-24.soviet-union-18
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Pavel Nikonov: the Manège exhibition showed for the first time artists long forgotten or repressed; the ''Belyutin'' show is a sensation that sought foreigners; his own and Vasnetsov''s work should not have hung beside it; wants knowledge of Falk, Shterenberg, Pavel Kuznetsov and Konchalovsky; Serov, Katsman and Ioganson distort in the press what the meeting said; painters of his age have worked at Magnitka and Bratsk; rejects Serov''s charge that Falk was smuggled in as a banner; fears what follows when the meetings stop; 1911–15 Jack of Diamonds and the 1920s should be seen.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 337–339. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Pavel Nikonov, Belyutin, Vasnetsov, Falk, Shterenberg, Pavel Kuznetsov, Konchalovsky, Serov, Katsman, Ioganson.'
+    tags: [polity:ussr, name:pavel-nikonov, name:belyutin, name:vasnetsov, name:falk, name:shterenberg, name:pavel-kuznetsov, name:konchalovsky, name:serov, name:ioganson]
+  - id: cal.1962-12-24.soviet-union-36
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Glazunov on tradition: art is universal only as national, there being no art Esperanto; the magazines pass over Perm sculpture, Dionisii and the old schools; Matisse advised young painters to study Old Russian art; Repin''s *Barge Haulers* is reprinted endlessly while monographs on Dionisii and Novgorod are not to be had.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 327–29. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Glazunov, Matisse, Repin, Dionisii. Check: the place.'
+    tags: [polity:ussr, name:glazunov, name:dionisii, ok:name-untagged, ok:fields-place, name:matisse, name:repin]
+  - id: cal.1962-12-24.soviet-union-37
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    part_of: cal.1962-12-24.soviet-union
+    c: 'Glazunov adds: icons burnt and boarding windows in Ryazan and Kostroma; a house on Gorky Street, seat of the first cosmonauts'' club, pulled down the day Gagarin came to Moscow; students climb the walls of Tsaritsyno; the Kremlin frescoes unpublished; Poland guards 60,000 monuments and the RSFSR about as many, but Vladimir province has just struck 13 off its register.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 328–29. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Glazunov, Gagarin. Check: the place.'
+    tags: [polity:ussr, name:glazunov, name:gagarin-yuri, ok:fields-place]
+  - id: cal.1962-12-24.soviet-union-39
+    when: Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    part_of: cal.1962-12-24.soviet-union
+    c: Shakhnazarova faults *Pravda*'s notice of the Sverdlovsk theatre's Moscow tour, which spared it for its fiftieth year, and praises *Izvestiya*'s; she cites Khrushchev's sharp criticism on his visit to the republics for their fortieth anniversary.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 334–35. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Shakhnazarova, Khrushchev. Check: the place.'
+    tags: [polity:ussr, name:shakhnazarova, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1962-12-24.soviet-union-25
+    when: By Dec. 24
+    date: '1962-12-24'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    part_of: cal.1962-12-24.soviet-union
+    c: Soviet composers meet in Warsaw a Greek communist writing twelve-tone music who, asked what he means by it, answers that he sees in it a demonstration and a protest; Shakhnazarova cites him as one to be won over.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 336–37. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Shakhnazarova. Check: the occasion''s day. Check: the place.'
+    tags: [polity:ussr, name:shakhnazarova, ok:fields-place]
   - id: cal.1962-12-25.missile-crisis
     when: Dec. 25
     date: '1962-12-25'
@@ -5961,6 +7019,13 @@ entries:
     c: 'De Gaulle thanks Yves Guéna, deputy, for his history of the Community: its chronology might reach back to 1945, when African territories voted and named deputies who later governed the new states; congratulations on his election. He thanks the duc de Lévis-Mirepoix for *Grandeur et misère de l''individualisme français*.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 287. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Guéna, Lévis-Mirepoix.'
     tags: [name:de-gaulle-charles, name:yves-guena, name:antoine-de-levis-mirepoix]
+  - id: cal.1962-12-25.soviet-union-leadership
+    when: Dec. 25
+    date: '1962-12-25'
+    thread: soviet-union-leadership
+    c: Khrushchev, with Podgorny, visits the Ukrainian research institute of synthetic superhard materials and tools, directed by Bakul.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 691–92 (VIII, doc. 9, his note of Dec. 26). Made public: 2008. See [[cal.1962-12-26.soviet-union-leadership]]. Names: Khrushchev, Podgorny, Bakul.'
+    tags: [name:khrushchev-nikita-s, name:podgorny-nikolai-v, name:bakul, polity:ussr, vis:only:ussr]
   - id: cal.1962-12-26.vietnam
     when: Dec. 26
     date: '1962-12-26'
@@ -6186,6 +7251,308 @@ entries:
     c: 'De Gaulle''s letters of thanks: to André Maurois for his sixty years of United States history set beside Aragon''s Soviet Russia; on Dec. 27 to Marcel Achard for *Turlututu*; on Dec. 29 to Pierre Brisson of *Le Figaro* for a maquette of a work on his father, his mother''s thought for de Gaulle in the heroic times.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 288-289. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Maurois, Aragon, Achard, Brisson.'
     tags: [name:de-gaulle-charles, name:andre-maurois, name:louis-aragon, name:marcel-achard, name:pierre-brisson]
+  - id: cal.1962-12-26.soviet-union
+    when: Dec. 26
+    date: '1962-12-26'
+    time: '1962-12-26T11:00:00Z'
+    time_approx: true
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture, press-and-broadcasting]
+    follows:
+      - cal.1962-12-24.soviet-union
+    c: 'The commission meets again, Ilyichev in the chair: of 33 who had asked to speak, with five or six more today, 13 spoke on Monday; till six, one break. Belyutin, Starikov, Okudzhava, Isaev, Zhutovsky, Akhmadulina, Mal''tsev, Kazakova, Kotov, Shchedrin, Satyukov and Chivilikhin speak, 25 in all at both sittings; Ilyichev sums up and expects further meetings in the first half or middle of January.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 339–378; 344 n. (Starikov unpublished); 355 n. (Kazakova unpublished). Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Belyutin, Starikov, Okudzhava, Isaev, Zhutovsky, Akhmadulina, Mal''tsev, Kazakova, Kotov, Shchedrin, Satyukov, Chivilikhin. Set on Dec. 24 for Wednesday at 2 p.m. (339). Starikov''s and Kazakova''s speeches are not printed. Check: that the meetings of January took place. Check: the place. Check: the number of speakers; Ilyichev says 25 (368), the report to Khrushchev 24 (382).'
+    tags: [polity:ussr, name:ilyichev, name:belyutin, name:starikov, name:okudzhava, name:isaev, name:zhutovsky, name:akhmadulina, name:maltsev, name:kazakova, name:kotov, name:shchedrin, name:satyukov, name:chivilikhin]
+    time_zone: Europe/Moscow
+  - id: cal.1962-12-26.soviet-union-24
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Belyutin: with Yevtushenko, his generation lives for work; a national Russian school, Chistyakov''s, is the base; after the cult artists'' growing pains were cultivated; the point, he tells Nikonov, is not his pupils or one picture; search, yes, but no half-finished work to viewers; civic responsibility weakened; as Ilyichev said, they searched and were found; the union''s anniversary show held too much laboratory work.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 340–342. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Belyutin, Yevtushenko, Pavel Nikonov, Ilyichev. Check: the place.'
+    tags: [polity:ussr, name:belyutin, name:yevtushenko, name:pavel-nikonov, name:ilyichev]
+  - id: cal.1962-12-26.soviet-union-2
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-24
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Belyutin: the hardest month of his life; told on Monday that he alone would answer; he has no group, only pupils, honest printing and production artists; no Soviet artist can be an abstractionist, abstraction being primitive; a hard lesson; he thanks the party. Ilyichev shows photographs of works by Moscow artists'' union members; Belyutin: such things cannot be in Soviet art; the freedom given was taken as complete freedom.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 340–344. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Belyutin, Ilyichev. "В понедельник в коридоре один товарищ сказал мне" (340). Check: the place.'
+    tags: [polity:ussr, name:belyutin, name:ilyichev]
+  - id: cal.1962-12-26.soviet-union-23
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-2
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Belyutin: the Taganka showing was meant for 20–30 architects; neither he nor his students invited correspondents or diplomats; state security can find how they came, one a Soviet cameraman told he might film. Satyukov asks why foreigners were drawn so widely. The studio showed openly at Gorky Park, the Houses of Art Workers, Cinema and Scientists; the city committee instructor Pocheluev did not come to see it.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 342–343. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Belyutin, Satyukov. He says the city committee was written to about the show, Pocheluev. Check: the place.'
+    tags: [polity:ussr, name:belyutin, name:satyukov, name:pocheluev]
+  - id: cal.1962-12-26.soviet-union-3
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-23
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Okudzhava: no left or right in literature, only the more and the less gifted; a set of young poets, Yevtushenko, Voznesensky and Rozhdestvensky, is named together and called not ours, artificially; they perform over much of the world but are all but barred from Leningrad, Aleksandr Prokofiev having said he will not let them appear there while he lives.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 344–345. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Okudzhava, Yevtushenko, Voznesensky, Rozhdestvensky, Prokofiev. Check: the place.'
+    tags: [polity:ussr, name:okudzhava, name:yevtushenko, name:voznesensky, name:rozhdestvensky, name:prokofiev]
+  - id: cal.1962-12-26.soviet-union-4
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-3
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Isaev: the Lenin Hills meeting shows democratic leadership, not less principle; likes Plastov, Nisky and Glazunov; abstract pictures are no one''s and not art, only noise in the bourgeois press; Levitan and Repin are the realists to follow; he quotes Roerich''s diary on the return to realism and calls Blok the true realist among the decadents; the generation quarrel is overblown; at a Kiev round table lately Vingranovsky said young poets cannot recognize the middle generation, which Isaev calls sacrilege: it bore the war and is least to blame for the cult.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 345–347. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Isaev, Plastov, Nisky, Glazunov, Vingranovsky, Levitan, Repin, Roerich, Blok. Check: the place.'
+    tags: [polity:ussr, name:isaev, name:plastov, name:nisky, name:glazunov, name:vingranovsky, ok:fields-place, name:levitan, name:repin, name:roerich, name:alexander-blok]
+  - id: cal.1962-12-26.soviet-union-5
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-4
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Isaev: the main fault is formalism, innovation in reverse, simplicity being harder; he quotes an unprinted poem by Gurich; Voznesensky''s ''Polutorka'' is vulgar, though some of *The Triangular Pear* is good; with Svetlov on Voznesensky''s late poems, a Lenin extract excepted; Yevtushenko writes better and simpler; young writers know life poorly; the Literary Institute is needed, though it gives less than a university.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 347–349. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Isaev, Voznesensky, Svetlov, Yevtushenko. Check: the place.'
+    tags: [polity:ussr, name:isaev, name:voznesensky, name:svetlov, name:yevtushenko]
+  - id: cal.1962-12-26.soviet-union-6
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-5
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Zhutovsky: his works at the Manège are formalistic and deserve the party''s criticism; unlike the old days of striking out a life''s work in a day, reworking mistakes is slow and an artist proves himself by his work; he thanks the party and government for a chance to discuss and be helped to the right road.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 349. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Zhutovsky. Check: the place.'
+    tags: [polity:ussr, name:zhutovsky]
+  - id: cal.1962-12-26.soviet-union-7
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-6
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Akhmadulina: the party''s concern is just; all agree with the line, and none thinks of abstraction, though art''s semblance was possible; reproaches to painters she took as her own; the generation quarrel is ill-wishers'' invention; no one forbids Firsov his love of Gribachev, Sofronov and Kochetov; defends Shchipachev against Govorov; Yevtushenko, Voznesensky and Rozhdestvensky have widened poetry''s audience.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 349–351. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Akhmadulina, Shchipachev, Govorov, Voznesensky, Aksenov, Firsov, Gribachev, Sofronov, Kochetov, Yevtushenko, Rozhdestvensky. Check: the place.'
+    tags: [polity:ussr, name:akhmadulina, name:shchipachev, name:govorov, name:voznesensky, name:aksenov, name:firsov, name:gribachev, name:sofronov, name:kochetov, name:yevtushenko, name:rozhdestvensky]
+  - id: cal.1962-12-26.soviet-union-25
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-7
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Akhmadulina: young writers perform almost daily and signed a letter to join public control, Voznesensky and Aksenov among them; worse than abstraction is speculating on realism and the party''s name, as at the Literary Institute, which she recalls as a nightmare; recalls Yevtushenko worn by reproaches; with Aksenov, asks the party to watch how its decisions are carried out. Long applause.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 351–353. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Akhmadulina, Voznesensky, Aksenov, Yevtushenko. Check: the place.'
+    tags: [polity:ussr, name:akhmadulina, name:voznesensky, name:aksenov, name:yevtushenko]
+  - id: cal.1962-12-26.soviet-union-8
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-25
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Mal''tsev, from Leningrad: the board split over admitting and discussing a Moscow group''s show; all sides claim Andrei Rublev, some even for Picasso, so criteria are due; the 1920s are defended as a fight against the cult; groups within the union are now mooted; urges a large show of Russian art; the North''s monuments decay, unsaved by the Culture Ministry''s work.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 353–355. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Mal''tsev, Picasso. The stenogram names the Moscow group as "Андрей Никонов, Бюргер" (353). Check: the names. Check: the place.'
+    tags: [polity:ussr, name:maltsev, name:picasso]
+  - id: cal.1962-12-26.soviet-union-9
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-8
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Kotov: not to lament the bourgeois press; a tendency in Soviet art since the fight on the cult leads from party spirit into abstraction; Ilyichev''s speech voices his own convictions, and talk of old methods returning is doomed; the hero now offered is a nihilist dandy, a path to black-marketeers and traitors; Nazarenko rightly faulted *The Triangular Pear*; with Prokofiev, against Rozhdestvensky, better Mayakovsky than Voznesensky.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 355–359. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Kotov, Ilyichev, Voznesensky, Prokofiev, Rozhdestvensky, Nazarenko. Check: the place.'
+    tags: [polity:ussr, name:kotov, name:ilyichev, name:voznesensky, name:prokofiev, name:rozhdestvensky, name:nazarenko]
+  - id: cal.1962-12-26.soviet-union-10
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-9
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Kotov: a cult in reverse surrounds a handful of fashionable poets, Yevtushenko advertising his own exceptionality; a recent Moscow television broadcast called him the great poet of the day, his books to stand by Lenin''s; *Komsomol''skaya pravda*, shut to Kotov lately, and *Pravda*''s literature desk join in; *Literaturnaya gazeta* attacked *Molodaya gvardiya* for not printing them, though it has printed young poets from Volgograd to Bratsk and Magadan; he reads out 38 other poets. Ilyichev rebukes hecklers.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 355, 359–361. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Kotov, Yevtushenko, Ilyichev. Check: the place.'
+    tags: [polity:ussr, name:kotov, name:yevtushenko, name:ilyichev, ok:name-untagged]
+  - id: cal.1962-12-26.soviet-union-11
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-10
+    part_of: cal.1962-12-26.soviet-union
+    c: Shchedrin, having named two songs of Kotov's to a heckler, wishes such meetings regular; young composers are sound but complacent, with grey music; after criticism Pärt wrote two fine cantatas, Grabovsky four Russian songs; music criticism is a splinter lamp; Moscow's young composers keep apart, unlike the Armenians; three unions duplicate one another; composers sit in meetings and write little; the *Komsomol'skaya pravda* letter knows music only as song, the propaganda's fault.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 361–364. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Shchedrin, Pärt, Grabovsky, Kotov. Check: the place.'
+    tags: [polity:ussr, name:shchedrin, name:part, name:grabovsky, name:kotov]
+  - id: cal.1962-12-26.soviet-union-12
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-11
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Satyukov, for *Pravda*: the criticism will be taken into account; Andronov was twice wrong about Averchenko: Lenin in *Pravda* (Nov. 22, 1921) found his book talented and some stories worth reprinting, and ''The Rat on a Tray'' appeared in *Novy Satirikon* no. 16 in 1915, so could not libel young Soviet art. Applause.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 364–365. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Satyukov, Andronov, Averchenko, Lenin. Check: the place.'
+    tags: [polity:ussr, name:satyukov, name:andronov, name:averchenko, name:vladimir-lenin]
+  - id: cal.1962-12-26.soviet-union-13
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-12
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Chivilikhin: no measure of talent exists; at the last Moscow writers'' plenum Voznesensky set Akhmadulina, admitted to the Union that day, by Lermontov, and Smelyakov demurred; television calls Yevtushenko great; Antokolsky calls Okudzhava an ashug; a verse in *Mosaic* is hooliganism; the people, underfed, feed the writers; no political labels; factions keep many from the Union; he has never met Kochetov or Gribachev, and saw Sofronov once.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 365–367. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Chivilikhin, Voznesensky, Akhmadulina, Smelyakov, Yevtushenko, Antokolsky, Okudzhava, Kochetov, Gribachev, Sofronov. Check: the place.'
+    tags: [polity:ussr, name:chivilikhin, name:voznesensky, name:akhmadulina, name:smelyakov, name:yevtushenko, name:antokolsky, name:okudzhava, name:kochetov, name:gribachev, name:sofronov]
+  - id: cal.1962-12-26.soviet-union-14
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-13
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Chivilikhin: asks why Isaev, who mowed hay on a kolkhoz two months last summer, is not in the Union; he should see Germany for his poem, Kazakov and Vasily Fyodorov go abroad; Ilyichev: Isaev will go, Kazakov has gone. Asks the commission to take up keeping national culture; Ilyichev: perhaps, though Glazunov exaggerated and passed over the party''s restoring of great monuments.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 367. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Chivilikhin, Isaev, Kazakov, Fyodorov, Ilyichev, Glazunov. Check: the place.'
+    tags: [polity:ussr, name:chivilikhin, name:isaev, name:kazakov, name:fedorov, name:ilyichev, name:glazunov]
+  - id: cal.1962-12-26.soviet-union-15
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-14
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Ilyichev sums up: most young talent is sound and approves the criticism; nothing extraordinary, but the tendencies will not die of themselves; the *New York Times* witnesses how closely the West watches; praises Yevtushenko, Aksenov, Neizvestny, Zhutovsky, Chivilikhin and Shchedrin, Rozhdestvensky too despite a subtext; others stand in all-round defence.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 368–371. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Yevtushenko, Aksenov, Neizvestny, Zhutovsky, Chivilikhin, Shchedrin, Rozhdestvensky, Khrushchev. The New York Times, as Ilyichev quotes it: the criticism of abstraction a "ликвидацию ... подспудного мятежа против социалистического реализма" (369). Check: the place.'
+    tags: [polity:ussr, name:ilyichev, name:yevtushenko, name:aksenov, name:neizvestny, name:zhutovsky, name:chivilikhin, name:shchedrin, name:rozhdestvensky, name:khrushchev-nikita-s]
+  - id: cal.1962-12-26.soviet-union-16
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-15
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Ilyichev: Mal''tsev''s Rublev shows tradition''s notions unworked; the Party programme sets the line: truthful, heroic art without varnish or gloom; the Art History Institute debate erred; the party backed Tvardovsky, Yevtushenko and Solzhenitsyn''s story, affirming, unlike abstraction; the cult did not change the Soviet system; Khrushchev warned that those least feeling for today pounce on the camps.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 371–373. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Tvardovsky, Yevtushenko, Solzhenitsyn, Khrushchev, Mal''tsev. Check: the place.'
+    tags: [polity:ussr, name:ilyichev, name:tvardovsky, name:yevtushenko, name:solzhenitsyn-aleksandr-i, name:khrushchev-nikita-s, name:maltsev]
+  - id: cal.1962-12-26.soviet-union-17
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-16
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Ilyichev: some young writers dwell only on the cult period''s bad side and distrust their elders as unable to shake the past; perhaps a dozen or more youths talk so; foreign propaganda trumpets a new wave and a war of fathers and sons; it may grow unless they are rightly brought up.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 373. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev. Check: the place.'
+    tags: [polity:ussr, name:ilyichev]
+  - id: cal.1962-12-26.soviet-union-18
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-17
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Ilyichev: the ''searching'' painters found nothing and lost much; Belyutin admits errors and should teach on a right footing; tolerating abstraction, as Kopelev does, is conciliation; Andronov, a party member at odds with the programme, should change his views and be given time; citing Nikonov, the leaders do not confuse formalism with the Communist Street show of Belyutin''s studio.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 373–375, 377. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Belyutin, Kopelev, Andronov, Pavel Nikonov. Check: the place.'
+    tags: [polity:ussr, name:ilyichev, name:belyutin, name:kopelev, name:andronov, name:pavel-nikonov]
+  - id: cal.1962-12-26.soviet-union-19
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-18
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Ilyichev on music: stop the wish, voiced at the last RSFSR plenum, for conservatory courses on American jazz, though not ban jazz; some Okudzhava songs clash with Soviet life; Okudzhava disowns ''Golden Youth''; young composers waste themselves on twelve-tone experiment, Volkonsky in a narrow world; Stravinsky in Leningrad recoiled from local works in his style; Bogoslovsky and L''vov defend nonsense songs.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 375–376. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Okudzhava, Volkonsky, Stravinsky, Bogoslovsky, L''vov. Check: the place.'
+    tags: [polity:ussr, name:ilyichev, name:okudzhava, name:volkonsky, name:stravinsky, name:bogoslovsky, name:lvov]
+  - id: cal.1962-12-26.soviet-union-20
+    when: Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    follows:
+      - cal.1962-12-26.soviet-union-19
+    part_of: cal.1962-12-26.soviet-union
+    c: 'Ilyichev: cinema rises, lately decreed on, but grey films fill screens (*Razdumya* ended with five in the hall; favourites draw 1.5 million in Moscow, *A Man Follows the Sun* 100,000–200,000); critics egg on stubbornness, as with Aksenov''s and Zarkhi''s film, attacked for heeding criticism of the novel after *Pravda* praised it; no administrative reprisals, yet those expecting a battle once criticism reaches the grassroots, or a softening, are wrong; help for realism''s offensive; no middle positions.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 376–378. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Aksenov, Zarkhi. Check: the place. Check: the resolution on cinema he calls lately adopted; [[cal.1963-03-06.soviet-union]], which the book''s note 57 gives, is later than the sitting.'
+    tags: [polity:ussr, name:ilyichev, name:aksenov, name:zarkhi]
+  - id: cal.1962-12-26.soviet-union-21
+    when: By Dec. 26
+    date: '1962-12-26'
+    place: moscow
+    thread: soviet-union-culture
+    c: 'At the Art History Institute''s conference on tradition and innovation in socialist realist art, Kopelev attacks Dmitriyeva''s paper, which held modernism to be in imperialism''s pay: abstraction flowered under Soviet power before the cult, suppressing it left Soviet poster and applied art behind the Poles and Czechs, and whoever wants may paint abstractions; bans should be banned.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 374–375. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Kopelev, Dmitriyeva. By Ilyichev''s account, which calls the conference recent; Kopelev noted that the abstractionists'' show on Communist Street was then open. Check: the day. Check: the place.'
+    tags: [polity:ussr, name:kopelev, name:dmitriyeva]
+  - id: cal.1962-12-26.soviet-union-22
+    when: By Dec. 26
+    date: '1962-12-26'
+    place: leningrad
+    thread: soviet-union-ideology
+    c: At a debate at Leningrad University a third- or fourth-year student tells the older generation that it worked well but made many mistakes, and should step aside for the young, who will work without them.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 373. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). By Ilyichev''s account, "некоторое время назад". Check: the day. Check: who.'
+    tags: [polity:ussr]
+  - id: cal.1962-12.soviet-union-2
+    when: Dec., the 26th or after
+    date: 1962-12
+    at: after 1962-12-26
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-culture]
+    c: 'Ilyichev reports to Khrushchev on the meetings of Dec. 24 and 26: 140 invited, 24 spoke; most accept the criticism; Glazunov, Isaev, Kotov, Starikov, Surovtsev, Chivilikhin, Shchedrin and Khachaturyan spoke best, Yevtushenko better than at the reception; Aksenov, Kazakova and Rozhdestvensky approve; Neizvestny, Belyutin and Zhutovsky recant; Pavel Nikonov and, above all, Andronov persist; Akhmadulina and Okudzhava pit talent against mediocrity; fears of reprisals in the localities. Sends transcripts.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 382–383. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Khrushchev, Glazunov, Isaev, Kotov, Starikov, Surovtsev, Chivilikhin, Shchedrin, Khachaturyan, Yevtushenko, Neizvestny, Belyutin, Zhutovsky, Pavel Nikonov, Andronov, Akhmadulina, Okudzhava, Aksenov, Kazakova, Rozhdestvensky. Check: the place. Check: the day; the note is headed as not earlier than Dec. 26 (382).'
+    tags: [polity:ussr, name:ilyichev, name:khrushchev-nikita-s, name:glazunov, name:isaev, name:kotov, name:starikov, name:surovtsev, name:chivilikhin, name:shchedrin, name:khachaturyan, name:yevtushenko, name:neizvestny, name:belyutin, name:zhutovsky, name:pavel-nikonov, name:andronov, name:akhmadulina, name:okudzhava, name:aksenov, name:kazakova, name:rozhdestvensky]
   - id: cal.1962-12-27.middle-east
     when: Dec. 27
     date: '1962-12-27'
@@ -6193,7 +7560,7 @@ entries:
     place: palm-beach
     thread: middle-east
     c: 'Kennedy and Meir at Palm Beach, 70 minutes. Kennedy: the United States has "a special relationship with Israel in the Middle East really comparable only to that which it has with Britain"; but it cannot make Israel its exclusive friend in the region.'
-    n: 'FRUS 1961–63, XVIII, doc. [121](https://history.state.gov/historicaldocuments/frus1961-63v18/d121). To check: [[w.gazit-president-kennedys-policy-toward]]; [[w.little-making-of-a-special]]; [[w.ben-zvi-decade-of-transition]]; [[w.bass-support-any-friend]]. Names: Meir.'
+    n: '[FRUS 1961–63, XVIII, doc. 236](https://history.state.gov/historicaldocuments/frus1961-63v18/d236) (Kennedy''s recall of the talk, May 4, 1963: the friendship). FRUS 1961–63, XVIII, doc. [121](https://history.state.gov/historicaldocuments/frus1961-63v18/d121). To check: [[w.gazit-president-kennedys-policy-toward]]; [[w.little-making-of-a-special]]; [[w.ben-zvi-decade-of-transition]]; [[w.bass-support-any-friend]]. Names: Meir.'
     tags: [name:kennedy-john-f, name:meir-golda, a:place:palm-beach, a:polity:us, a:polity:il, a:polity:uk]
     short: Kennedy and Meir at Palm Beach
   - id: cal.1962-12-27.defense
@@ -6449,7 +7816,7 @@ entries:
     when: Dec. 28
     date: '1962-12-28'
     thread: china
-    also: [south-asia]
+    also: [pakistan]
     c: China and Pakistan issue a joint communique on the boundary question. The two sides reach agreement in principle on the location and alignment of the boundary actually existing between the two countries, and agree to sign a boundary agreement between them as soon as possible on that basis.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 262 (Dec. 28, 1962). Check: the book does not say where the communique was issued.'
     src:
@@ -6526,6 +7893,20 @@ entries:
     c: Zhu De 朱德 reaches Nanchang 南昌, Jiangxi 江西省.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1858. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1858 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:nanchang, a:place:jiangxi]
+  - id: cal.1962-12-28.china-leadership-8
+    when: Dec. 28
+    date: '1962-12-28'
+    place: peking
+    thread: china-leadership
+    also: [china-foreign]
+    c: Peking. Kang Sheng welcomes at the airport Hakamada Satomi of the Japanese Communist Party's Politburo and Secretariat and its secretary Oka Masayoshi.
+    n: '[[w.kang-sheng-nianpu]], 311. The words: 下午 (311). To check: Xinhua report of Dec. 28, 1962 (cited by [[w.kang-sheng-nianpu]], 311 n.1414). Names: Kang Sheng 康生, Hakamada Satomi 榜田里见, Oka Masayoshi 冈正芳.'
+    tags: [polity:prc, name:kang-sheng, name:hakamada-satomi, name:oka-masayoshi]
+    time_range:
+      - 1962-12-28T04:00Z
+      - 1962-12-28T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1962-12-29.cuba
     when: Dec. 29
     date: '1962-12-29'
@@ -6833,7 +8214,7 @@ entries:
     when: Dec. 30
     date: '1962-12-30'
     thread: middle-east-yemen
-    also: [egypt]
+    also: [egypt, saudi-arabia]
     c: 'Reports that Egyptian aircraft have bombed the Saudi village of Nejran, a route of arms to the royalists. Jan. 2, 1963, the Joint Chiefs advise caution: the facts "clouded considerably" by Saudi support of the royalists.'
     n: '[[w.poole-joint-chiefs-of-staff]], 242.'
     src:
@@ -6885,7 +8266,7 @@ entries:
     when: Dec. 30
     date: '1962-12-30'
     thread: china-india-war
-    also: [south-asia, china-zhou-foreign]
+    also: [china-zhou-foreign, india]
     c: 'Zhou Enlai to Nehru, by letter: China has made unremitting efforts for a peaceful settlement of the differences; he hopes both sides will seek a reasonable settlement by those principles. He proposes that officials of the two meet at once on the arrangements for disengagement and withdrawal, checkposts and the return of prisoners, and in January 1963 meet in Peking, in Delhi or in the capital of a friendly Afro-Asian state.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 521 (Dec. 30, 1962). Made public: 1997. To check: the letter''s text. Names: Zhou Enlai, Nehru.'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:prc, a:place:peking]
@@ -7992,3 +9373,40 @@ entries:
     c: 'De Gaulle to Marie-Agnès Cailliau: wishes; France''s year 1963 does not look bad; God grant France use the assets at her disposal.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 289. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Cailliau.'
     tags: [name:de-gaulle-charles, name:marie-agnes-cailliau]
+  - id: cal.1962-12.soviet-union-culture
+    when: Dec.
+    date: 1962-12
+    thread: soviet-union-culture
+    c: 'By Dec. 17, Favorsky, Vsevolod Ivanov, Chukovsky, Selvinsky, Kataev, Romm, Zavadsky, Prorokov, Chuikov, Bubnov, Alpatov, Shostakovich, Ehrenburg, Simonov, Lebedeva, Golitsyn, Zakharov, Kaverin and Konenkov write Khrushchev: he did most to uproot Stalinist arbitrariness; this first show in 25 years of all tendencies came only after the Twentieth and Twenty-second Congresses; without rival tendencies art perishes; painters alone favoured under Stalin now twist his words; stop a return to past methods.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 540–41 (VII, doc. 9, Ilyichev quoting the letter). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Favorsky, Ivanov, Chukovsky, Selvinsky, Kataev, Romm, Zavadsky, Prorokov, Chuikov, Bubnov, Alpatov, Shostakovich, Ehrenburg, Simonov, Lebedeva, Golitsyn, Zakharov, Kaverin, Konenkov, Khrushchev, Stalin. Check: the day.'
+    tags: [name:favorsky, name:vsevolod-ivanov, name:chukovsky, name:selvinsky, name:kataev, name:m-romm, name:zavadsky, name:prorokov, name:chuikov, name:alpatov, name:shostakovich, name:ehrenburg, name:simonov, name:lebedeva, name:golitsyn, ok:name-untagged, name:kaverin, name:konenkov, name:khrushchev-nikita-s, name:stalin-joseph, polity:ussr]
+  - id: cal.1962-12.soviet-union-culture-2
+    when: Dec.
+    date: 1962-12
+    thread: soviet-union-culture
+    c: 'By Dec. 17, a second group of writers sends a letter much like the artists'', calling for "peaceful coexistence" of all tendencies to end the cold war among writers, without which fruitful creation is impossible; its signers then take it back. Khrushchev: well done, better never written; he later calls it a letter some Communists signed, Ehrenburg its author.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 541–42 (VII, doc. 9, Ilyichev), 580 (VII, doc. 9, Ehrenburg), 603 (VII, doc. 10, Khrushchev). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Khrushchev, Ehrenburg. Check: the day and the signers, whom Ilyichev does not name; that Ehrenburg''s "cold war" letter is this one.'
+    tags: [polity:ussr, name:ehrenburg, name:khrushchev-nikita-s]
+    aliases: [cal.1962-12-17.soviet-union-culture-20]
+  - id: cal.1962-12.soviet-union-culture-3
+    when: Dec.
+    date: 1962-12
+    thread: soviet-union-culture
+    c: 'By Dec. 17, Young abstractionists who had been criticised write the Central Committee a third letter: without search art cannot advance; they aim to praise the Russian woman''s purity and the beauty of the Soviet conqueror of space. Ilyichev: search is needed, but alien ideology has found them; Khrushchev: by some signs it is a woman, otherwise hard to tell.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 543 (VII, doc. 9, Ilyichev). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Ilyichev, Khrushchev. Check: the day and the signers.'
+    tags: [name:ilyichev, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12.soviet-union-culture-4
+    when: Dec.
+    date: 1962-12
+    thread: soviet-union-culture
+    c: In the Kremlin hospital Serebryakova, with others, hears from Poskrebyshev, once close to Stalin, that Stalin loved and defended Ehrenburg, the writer now striving to pose as a victim of the cult, who promises a full book on 1937.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 575 (VII, doc. 9, Serebryakova). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Serebryakova, Poskrebyshev, Stalin, Ehrenburg. Check: the day.'
+    tags: [name:ehrenburg, name:g-i-serebryakova, name:poskrebyshev, name:stalin-joseph, polity:ussr]
+  - id: cal.1962-12.soviet-union-3
+    when: Dec.
+    date: 1962-12
+    place: moscow
+    thread: soviet-union
+    c: The Moscow city party committee proposes not to start 19 building projects, a proposal not yet considered by Jan. 10, by Khrushchev's note.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 695 (VIII, doc. 10). Made public: 2009. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]

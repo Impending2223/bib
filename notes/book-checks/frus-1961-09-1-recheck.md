@@ -1,0 +1,103 @@
+# FRUS 1961-09-1 and 1961-09-2: closing check from the page
+
+Each printed document read once against the lines under it. Copies: the two files of the session (printed documents; no page offset). Patches: inbox/2026-12-23-frus-1961-09-1-recheck.yaml, inbox/2026-12-23-frus-1961-09-2-recheck.yaml. No new cites of other works; no witnesses read.
+
+## List 1961-09-1
+
+- cal.1961-09-01.testing-4: substance not in the line; added that Cleveland asked Schlesinger to stay in channels.
+- cal.1961-09-01.congo: Cleveland's remark read as about Linnér; substance not in the line; Cleveland's "extreme" put on Katanga; added "not the responsible party" and the friendly mask.
+- cal.1961-09-01.testing-6: qualifiers dropped ("assume", "likely", "almost certain"); substance not in the line; restored; added his agreement to using the propaganda advantage.
+- cal.1961-09-02.testing-3: "probably should propose" told as settled; "probably" restored.
+- cal.1961-09-02.testing-4: qualifier dropped; "thought desirable" restored.
+- cal.1961-09-02.testing-5: "might be", "at least" dropped; effects-test doubt not in the line; restored and added.
+- cal.1961-09-02.testing-8: "them" read as the Soviets; doc. does not say so; source's words quoted.
+- cal.1961-09-05.testing-16: "if possible" and "now proposed" dropped; substance not in the line; restored; added his worry over comment and acceptance of the press reaction.
+- cal.1961-08-31.africa: "expected" told as "perhaps"; substance not in the line; restored and added.
+- cal.1961-09-01.spain: substance not in the line; "might very well"; added the advice if Don Juan raises it, and the risk.
+- cal.1961-09-01.spain-2: "may well be difficult" told as "needs"; substance not in the line; restored and added.
+- cal.1961-09-01.spain-3: "sensitive" told as "resent"; restored.
+- cal.1961-09-01.greece-2: "probably" dropped; comment not in the line; restored and added.
+- cal.1961-09-01.congo-6: unit not told; new entry.
+- cal.1961-09-01.africa: "highly likely" dropped; example told as the required step; restored.
+- cal.1961-09-01.africa-3: new part of cal.1961-09-01.africa; also takes its last two sentences, moved for length.
+- cal.1961-09-01.united-nations: condition not in the line; added.
+- cal.1961-09.space-2: purpose of the initiative not in the line; "for brief periods" and "hopes" dropped; added and restored.
+- cal.1961-09.space-3: "planned" dropped; figure not in the line; restored and added.
+- cal.1961-09-02.testing-10: condition on concessions and the aim before the Assembly not in the line; added.
+- cal.1961-09-02.testing-9: suggested time and condition on British agreement told as set; restored; added Kennan's recommendation.
+- cal.1961-09-01.latin-america: qualifier not in the line; added.
+- cal.1961-09-02.latin-america-panama: request to the Army Secretary told as his undertaking to report; corrected; added the recommendations to come.
+- cal.1961-09-02.turkey: "apparent" dropped; hope told as expectation; substance not in the line; restored and added.
+- cal.1961-09-02.south-asia-6: "perhaps overconfident" and condition dropped; border war not in the line; restored and added.
+- cal.1961-09-02.south-asia-2: substance not in the line; added.
+- cal.1961-09-02.africa-algeria-morocco: question told as offer; comment not in the line; corrected and added.
+- cal.1961-09-02.africa-algeria-morocco-2: "ultimately" dropped; uncertainty not in the line; restored and added.
+- cal.1961-09-01.china: "on Okinawa" told as "off"; demand overstated, China's peaceful wish not in the line; corrected and added.
+- cal.1961-09-01.china-2: substance not in the line; added.
+- cal.1961-09-01.china-3: substance not in the line; added.
+- cal.1961-09-05.china: "sound out" misstates the authority; wish told as settled; corrected.
+- cal.1961-09-02.indonesia: "uncertain", "unlikely" dropped; substance not in the line; restored and added.
+- cal.1961-09-02.indonesia-4: unit not told; new entry.
+- cal.1961-09-02.indonesia-2: Soebchan told as head of the NU; substance not in the line; corrected and added.
+- cal.1961-09-03.berlin-and-vienna-5: unit not told; new entry.
+- cal.1961-09-03.berlin-and-vienna-2: qualified hope not in the line; added.
+- cal.1961-09-03.yugoslavia-2: substance not in the line; added.
+- cal.1961-09-01.south-asia: intention told as a promise; restored.
+- cal.1961-09-03.south-asia: "he thought" dropped; restored.
+- cal.1961-09-03.south-asia-2: "eventual" dropped; substance not in the line; restored and added.
+- cal.1961-09-04.latin-america-2: condition on covert actions not in the line; added.
+- cal.1961-09-04.berlin-and-vienna-2: hope told as expectation; "likely" weakened; substance not in the line; restored and added; Khrushchev tagged.
+- cal.1961-09-04.berlin-and-vienna-3: qualifier not in the line; added.
+- cal.1961-09-04.berlin-and-vienna-4: "pretty" dropped; substance not in the line; restored and added.
+- cal.1961-09-01.spain-5: split from cal.1961-09-01.spain for length, with the advice it not in the line.
+- cal.1961-09-02.indonesia-5: split from cal.1961-09-02.indonesia-2 for length (Soebchan).
+- cal.1961-09-02.testing-19: split from cal.1961-09-02.testing-10 for length.
+
+## List 1961-09-2
+
+- cal.1961-09-05.vietnam-3: author's answers to the objections not in the line; "will" weakened; added and restored.
+- cal.1961-09-15.vietnam: substance not in the line; added.
+- cal.1961-09-06.vietnam: need for fresher evidence told as weakness judgment; restored.
+- cal.1961-09-05.testing-3: questions told as proposals; restored.
+- cal.1961-09-05.testing-4: "foreseeable future" and "probably" dropped; substance not in the line; restored and added.
+- cal.1961-09-05.testing-5: "very likely" dropped; restored.
+- cal.1961-09-05.testing-6: words that may be of the President given as Bundy's own view; substance not in the line; quoted as in the record; added.
+- cal.1961-09-05.testing-7: what made the decision inevitable misstated; corrected.
+- cal.1961-09-05.testing-8: question garbled (telling the President to inform); corrected.
+- cal.1961-09-07.testing: substance not in the line; added.
+- cal.1961-09-05.latin-america-2: withheld readiness told as withholding agreement; substance not in the line; corrected and added.
+- cal.1961-09-05.european-community: plan told as settled; the concern on associated states misstated; corrected.
+- cal.1961-09-05.berlin-and-vienna-2: autobahn proposal misstated; undertaking to abide not in the line; corrected and added.
+- cal.1961-09-05.africa-2: "a major" told as "the main"; substance not in the line; corrected and added.
+- cal.1961-09-05.laos: "expects", "appear", "at this point" dropped; substance not in the line; restored and added.
+- cal.1961-09-06.laos: undertaking and understanding told as firmer; restored.
+- cal.1961-09-06.defense-soviet-forces: "could", "almost certain", "perhaps" dropped; substance not in the line; restored and added.
+- cal.1961-09-06.defense-soviet-forces-2: "probably" and "if" dropped; substance not in the line; restored and added.
+- cal.1961-09-06.defense-soviet-forces-3: "may" told as "expect"; condition on limited war not in the line; restored and added.
+- cal.1961-09-06.defense-soviet-forces-4: qualifier and substance not in the line; restored and added.
+- cal.1961-09-02.south-asia: permission to tell Kabul not in the line; told as a wish; corrected.
+- cal.1961-09-06.south-asia: "apparent", "apparently", "doubt" dropped; restored.
+- cal.1961-09-06.congo: "probably" dropped; right to arrest told as "should"; substance not in the line; restored, corrected and added.
+- cal.1961-09-06.congo-2: conditional forecast told as a certain attack within a week; corrected.
+- cal.1961-09-06.taiwan: the consequences of a veto told as Kennedy's flat prediction; corrected.
+- cal.1961-09-06.intelligence: substance not in the line; added.
+- cal.1961-09-07.testing-3: "probably" (twice) and "very unlikely" dropped; restored.
+- cal.1961-09-07.testing-4: "probably" and "may" levelled; substance not in the line; restored and added.
+- cal.1961-09-07.testing-5: "probably" dropped; restored.
+- cal.1961-10-07.testing: substance not in the line; added.
+- cal.1961-09-07.testing-2: "on balance" dropped; a preference for the Assembly not in the letter; corrected.
+- cal.1961-09-07.cuba: condition misstated; "may retreat" dropped; corrected.
+- cal.1961-09-07.cuba-2: "as far as we are able to determine" dropped; restored.
+- cal.1961-09-07.latin-america: "as I understand it", "I have not heard", "my guess" told as fact; restored.
+- cal.1961-09-07.berlin-and-vienna-3: substance not in the line; added.
+- cal.1961-09-06.middle-east: National Security Council given as "Security Council"; corrected.
+- cal.1961-09-07.middle-east: "seemingly", "apparently", "appeared" dropped; substance not in the line; restored and added.
+- cal.1961-09-07.middle-east-2: gap told as money "missing"; "apparently" dropped; reopening told as required first; corrected and restored.
+- cal.1961-09-07.middle-east-3: substance not in the line; added.
+- cal.1961-09-07.middle-east-5: "if ... probably" told as flat fact; question told as proposal; corrected.
+- cal.1961-09-07.middle-east-6: Spain's "If I were Amini" told as a "should"; restored.
+- cal.1961-09-07.korea: "probably", "at least in the near term", "could" dropped; restored.
+- cal.1961-09-07.laos-3: "seems" and "likely" dropped; substance not in the line; restored and added.
+- cal.1961-09-07.laos-4: "likely" and "to a certain degree" dropped; restored.
+- cal.1961-09-07.laos-5: Brown's "less pessimistic" set on the stalemate; substance not in the line; corrected and added.
+- cal.1961-09-07.laos-7: "should have a chance" and "may well be" told as certain; restored.

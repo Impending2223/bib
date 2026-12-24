@@ -6,7 +6,7 @@ The patch, `inbox/2026-12-10-small-readings-x12.yaml`, now gives 0 errors in `./
 
 ## What the patch now holds
 
-52 new entries: the reader's 32, mended, one of them under a new id, and 20 I added. I claimed the 20 new ids and the new id for petition 50 in the ledger, and dropped the claim on `cal.1960-01-25.africa-3`. I added 21 rows to `sources/people.yaml`, at the end of the file, for the persons the lines now name and tag.
+52 new entries: the reader's 32, mended, one of them under a new id, and 20 I added. I claimed the 20 new ids and the new id for petition 50 in the ledger, and dropped the claim on `cal.1960-01-25.africa-4`. I added 21 rows to `sources/people.yaml`, at the end of the file, for the persons the lines now name and tag.
 
 ## Faults, by kind
 

@@ -44,6 +44,12 @@ retired_parts:   # the year pages of Nov. 4, 2026, split Nov. 12 (the owner: "Ke
   - {page: cal1960Q3, from: '1960-07-01', to: '1960-09-30'}
   - {page: cal1960Q4, from: '1960-10-01', to: '1960-12-31'}
   - {page: cal1961Q1, from: '1961-01-01', to: '1961-03-31'}
+  - {page: cal1961H2, from: '1961-07-01', to: '1961-12-31'}
+  - {page: cal1963Q4, from: '1963-10-01', to: '1963-12-31'}
+  - {page: cal1961Q2, from: '1961-04-01', to: '1961-06-30'}
+  - {page: cal1962H1, from: '1962-01-01', to: '1962-06-30'}
+  - {page: cal1967Q1, from: '1967-01-01', to: '1967-03-31'}
+  - {page: cal1964Q1, from: '1964-01-01', to: '1964-03-31'}
 split:
   - page: cal1960-01
     abbr: Cal. Jan. 1960
@@ -180,32 +186,68 @@ split:
     h1: '1961, March'
     lede: Executive, legislative, judicial, and state events of March 1961.
   - from: '1961-04-01'
-    page: cal1961Q2
-    abbr: Cal. Apr.–June 1961
-    called: the calendar of April–June 1961
-    title: 'Calendar, April–June 1961: the 87th Congress''s first session'
-    span: Apr. 1–June 30, 1961
-    page_title: Calendar, April–June 1961
-    h1: '1961, April–June'
-    lede: Executive, legislative, judicial, and state events of April–June 1961.
+    page: cal1961-04
+    abbr: Cal. Apr. 1961
+    called: the calendar of April 1961
+    title: 'Calendar, April 1961: the 87th Congress''s first session'
+    span: Apr. 1–30, 1961
+    page_title: Calendar, April 1961
+    h1: '1961, April'
+    lede: Executive, legislative, judicial, and state events of April 1961.
+  - from: '1961-05-01'
+    page: cal1961-05
+    abbr: Cal. May 1961
+    called: the calendar of May 1961
+    title: 'Calendar, May 1961: the 87th Congress''s first session'
+    span: May 1–31, 1961
+    page_title: Calendar, May 1961
+    h1: '1961, May'
+    lede: Executive, legislative, judicial, and state events of May 1961.
+  - from: '1961-06-01'
+    page: cal1961-06
+    abbr: Cal. June 1961
+    called: the calendar of June 1961
+    title: 'Calendar, June 1961: the 87th Congress''s first session'
+    span: June 1–30, 1961
+    page_title: Calendar, June 1961
+    h1: '1961, June'
+    lede: Executive, legislative, judicial, and state events of June 1961.
   - from: '1961-07-01'
-    page: cal1961H2
-    abbr: Cal. July–Dec. 1961
-    called: the calendar of July–December 1961
-    title: 'Calendar, July–December 1961: the 87th Congress''s first session'
-    span: July 1–Dec. 31, 1961
-    page_title: Calendar, July–December 1961
-    h1: '1961, July–December'
-    lede: Executive, legislative, judicial, and state events of July–December 1961.
+    page: cal1961Q3
+    abbr: Cal. July–Sept. 1961
+    called: the calendar of July–September 1961
+    title: 'Calendar, July–September 1961: the 87th Congress''s first session'
+    span: July 1–Sept. 30, 1961
+    page_title: Calendar, July–September 1961
+    h1: '1961, July–September'
+    lede: Executive, legislative, judicial, and state events of July–September 1961.
+  - from: '1961-10-01'
+    page: cal1961Q4
+    abbr: Cal. Oct.–Dec. 1961
+    called: the calendar of October–December 1961
+    title: 'Calendar, October–December 1961: the 87th Congress''s first session'
+    span: Oct. 1–Dec. 31, 1961
+    page_title: Calendar, October–December 1961
+    h1: '1961, October–December'
+    lede: Executive, legislative, judicial, and state events of October–December 1961.
   - from: '1962-01-01'
-    page: cal1962H1
-    abbr: Cal. Jan.–June 1962
-    called: the calendar of January–June 1962
-    title: 'Calendar, January–June 1962: the 87th Congress''s second session'
-    span: Jan. 1–June 30, 1962
-    page_title: Calendar, January–June 1962
-    h1: '1962, January–June'
-    lede: Executive, legislative, judicial, and state events of January–June 1962.
+    page: cal1962Q1
+    abbr: Cal. Jan.–Mar. 1962
+    called: the calendar of January–March 1962
+    title: 'Calendar, January–March 1962: the 87th Congress''s second session'
+    span: Jan. 1–Mar. 31, 1962
+    page_title: Calendar, January–March 1962
+    h1: '1962, January–March'
+    lede: Executive, legislative, judicial, and state events of January–March 1962.
+  - from: '1962-04-01'
+    page: cal1962Q2
+    abbr: Cal. Apr.–June 1962
+    called: the calendar of April–June 1962
+    title: 'Calendar, April–June 1962: the 87th Congress''s second session'
+    span: Apr. 1–June 30, 1962
+    page_title: Calendar, April–June 1962
+    h1: '1962, April–June'
+    lede: Executive, legislative, judicial, and state events of April–June 1962.
   - from: '1962-07-01'
     page: cal1962Q3
     abbr: Cal. July–Sept. 1962
@@ -252,23 +294,59 @@ split:
     h1: '1963, July–September'
     lede: Executive, legislative, judicial, and state events of July–September 1963.
   - from: '1963-10-01'
-    page: cal1963Q4
-    abbr: Cal. Oct.–Dec. 1963
-    called: the calendar of October–December 1963
-    title: 'Calendar, October–December 1963: the 88th Congress''s first session'
-    span: Oct. 1–Dec. 31, 1963
-    page_title: Calendar, October–December 1963
-    h1: '1963, October–December'
-    lede: Executive, legislative, judicial, and state events of October–December 1963.
+    page: cal1963-10
+    abbr: Cal. Oct. 1963
+    called: the calendar of October 1963
+    title: 'Calendar, October 1963: the 88th Congress''s first session'
+    span: Oct. 1–31, 1963
+    page_title: Calendar, October 1963
+    h1: '1963, October'
+    lede: Executive, legislative, judicial, and state events of October 1963.
+  - from: '1963-11-01'
+    page: cal1963-11
+    abbr: Cal. Nov. 1963
+    called: the calendar of November 1963
+    title: 'Calendar, November 1963: the 88th Congress''s first session'
+    span: Nov. 1–30, 1963
+    page_title: Calendar, November 1963
+    h1: '1963, November'
+    lede: Executive, legislative, judicial, and state events of November 1963.
+  - from: '1963-12-01'
+    page: cal1963-12
+    abbr: Cal. Dec. 1963
+    called: the calendar of December 1963
+    title: 'Calendar, December 1963: the 88th Congress''s first session'
+    span: Dec. 1–31, 1963
+    page_title: Calendar, December 1963
+    h1: '1963, December'
+    lede: Executive, legislative, judicial, and state events of December 1963.
   - from: '1964-01-01'
-    page: cal1964Q1
-    abbr: Cal. Jan.–Mar. 1964
-    called: the calendar of January–March 1964
-    title: 'Calendar, January–March 1964: the 88th Congress''s second session'
-    span: Jan. 1–Mar. 31, 1964
-    page_title: Calendar, January–March 1964
-    h1: '1964, January–March'
-    lede: Executive, legislative, judicial, and state events of January–March 1964.
+    page: cal1964-01
+    abbr: Cal. Jan. 1964
+    called: the calendar of January 1964
+    title: 'Calendar, January 1964: the 88th Congress''s second session'
+    span: Jan. 1–31, 1964
+    page_title: Calendar, January 1964
+    h1: '1964, January'
+    lede: Executive, legislative, judicial, and state events of January 1964.
+  - from: '1964-02-01'
+    page: cal1964-02
+    abbr: Cal. Feb. 1964
+    called: the calendar of February 1964
+    title: 'Calendar, February 1964: the 88th Congress''s second session'
+    span: Feb. 1–29, 1964
+    page_title: Calendar, February 1964
+    h1: '1964, February'
+    lede: Executive, legislative, judicial, and state events of February 1964.
+  - from: '1964-03-01'
+    page: cal1964-03
+    abbr: Cal. Mar. 1964
+    called: the calendar of March 1964
+    title: 'Calendar, March 1964: the 88th Congress''s second session'
+    span: Mar. 1–31, 1964
+    page_title: Calendar, March 1964
+    h1: '1964, March'
+    lede: Executive, legislative, judicial, and state events of March 1964.
   - from: '1964-04-01'
     page: cal1964Q2
     abbr: Cal. Apr.–June 1964
@@ -387,14 +465,32 @@ split:
     h1: '1966, October–December'
     lede: Executive, legislative, judicial, and state events of October–December 1966.
   - from: '1967-01-01'
-    page: cal1967Q1
-    abbr: Cal. Jan.–Mar. 1967
-    called: the calendar of January–March 1967
-    title: 'Calendar, January–March 1967: the 90th Congress''s first session'
-    span: Jan. 1–Mar. 31, 1967
-    page_title: Calendar, January–March 1967
-    h1: '1967, January–March'
-    lede: Executive, legislative, judicial, and state events of January–March 1967.
+    page: cal1967-01
+    abbr: Cal. Jan. 1967
+    called: the calendar of January 1967
+    title: 'Calendar, January 1967: the 90th Congress''s first session'
+    span: Jan. 1–31, 1967
+    page_title: Calendar, January 1967
+    h1: '1967, January'
+    lede: Executive, legislative, judicial, and state events of January 1967.
+  - from: '1967-02-01'
+    page: cal1967-02
+    abbr: Cal. Feb. 1967
+    called: the calendar of February 1967
+    title: 'Calendar, February 1967: the 90th Congress''s first session'
+    span: Feb. 1–28, 1967
+    page_title: Calendar, February 1967
+    h1: '1967, February'
+    lede: Executive, legislative, judicial, and state events of February 1967.
+  - from: '1967-03-01'
+    page: cal1967-03
+    abbr: Cal. Mar. 1967
+    called: the calendar of March 1967
+    title: 'Calendar, March 1967: the 90th Congress''s first session'
+    span: Mar. 1–31, 1967
+    page_title: Calendar, March 1967
+    h1: '1967, March'
+    lede: Executive, legislative, judicial, and state events of March 1967.
   - from: '1967-04-01'
     page: cal1967Q2
     abbr: Cal. Apr.–June 1967
