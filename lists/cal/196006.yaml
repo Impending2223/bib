@@ -4333,7 +4333,7 @@ entries:
     thread: elections-1960-rockefeller
     also: [elections-1960-nixon]
     c: 'Ehrlichman, a young Seattle lawyer hired to follow Rockefeller, reports to Nixon''s office in six pages on Rockefeller''s two days in North Dakota: who met him at Fargo airport, the reporters'' questions ("Reporters mainly easy on NR—didn''t bore in as they do with RN"), his local television interviews, how people in the street took his handshaking.'
-    n: '[[w.ambrose-nixon-1987]], 539; [[w.ambrose-nixon]], vol. 2, 84. To check: "Notes on Rockefeller''s North Dakota Trip," June 4, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 539 n.22). Names: Ehrlichman, Rockefeller, Nixon. Check: the day; Ambrose has early June, the notes are of June 4.'
+    n: '[[w.ambrose-nixon-1987]], 539; [[w.ambrose-nixon]], vol. 2, 84. [[w.farrell-richard-nixon]], 627 (n.: Ehrlichman sent to infiltrate the Rockefeller camp). To check: "Notes on Rockefeller''s North Dakota Trip," June 4, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 539 n.22). Names: Ehrlichman, Rockefeller, Nixon. Check: the day; Ambrose has early June, the notes are of June 4.'
     tags: [name:ehrlichman-john-d, name:rockefeller-nelson, name:nixon-richard-m, ok:fields-place]
   - id: cal.1960-06-04.soviet-union-u2
     when: June 4
@@ -5770,6 +5770,126 @@ entries:
         - 'w.cq-weekly-report June 10, 1960, 997: 4'
         - 'w.cq-weekly-report June 24, 1960, 12-13: 1, 4, 9'
     tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:norman-h-martell, name:norman-hass, name:george-mclain, name:bell-alphonzo, name:chotiner-murray-m, name:baldwin-john-f-jr, name:george-h-mclain, name:corman-james-c, name:lemoine-blanchard, name:rousselot-john-h, name:kennedy-john-f, name:finch-robert-h]
+    conflict:
+      - field: c
+        ours: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota. South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512. Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth. CQ: in California, Brown 1,354,031, 67.7 percent, over the slate of George H. McLain, the old-age pension advocate, 646,387; Nixon 1,517,652. Nixon is unopposed in California; in its 16th District''s Republican primary Alphonzo E. Bell beats Murray Chotiner, 33,551 to 12,225; in the 6th, Baldwin draws 7,465 Democratic write-ins. Chotiner is a former political aide of Nixon. James C. Corman is unopposed for the Democratic nomination in the 22nd, Lemoine Blanchard facing eight Republicans; John H. Rousselot beats three well-known opponents in the 25th. Nixon has 58.6 percent of the Republican voters. Finch: "People now believe with justification that Nixon and the Republicans can carry California." In all the primaries 4.9 million of the 5.5 million Republicans voting, nearly 90 percent, have chosen Nixon. Republicans are overjoyed that he has outpolled the governor. By CQ, South Dakota''s Republican slate is pledged to Nixon.'
+        theirs: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota. South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512. Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth. CQ: in California, Brown 1,354,031, 67.7 percent, over the slate of George H. McLain, the old-age pension advocate, 646,387; Nixon 1,517,652. Nixon is unopposed in California; in its 16th District''s Republican primary Alphonzo E. Bell beats Murray Chotiner, 33,551 to 12,225; in the 6th, Baldwin draws 7,465 Democratic write-ins. Nixon has 58.6 percent of the Republican voters. Finch: "People now believe with justification that Nixon and the Republicans can carry California." In all the primaries 4.9 million of the 5.5 million Republicans voting, nearly 90 percent, have chosen Nixon. Republicans are overjoyed that he has outpolled the governor. Chotiner, cut loose by Nixon after a Senate committee''s influence-peddling questioning, is absent from Nixon''s 1960 campaign.'
+        base: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota. South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512. Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth. CQ: in California, Brown 1,354,031, 67.7 percent, over the slate of George H. McLain, the old-age pension advocate, 646,387; Nixon 1,517,652. Nixon is unopposed in California; in its 16th District''s Republican primary Alphonzo E. Bell beats Murray Chotiner, 33,551 to 12,225; in the 6th, Baldwin draws 7,465 Democratic write-ins. Nixon has 58.6 percent of the Republican voters. Finch: "People now believe with justification that Nixon and the Republicans can carry California." In all the primaries 4.9 million of the 5.5 million Republicans voting, nearly 90 percent, have chosen Nixon. Republicans are overjoyed that he has outpolled the governor.'
+        from: git merge lists/cal/196006.yaml
+      - field: cuts
+        ours:
+          -
+            - 170
+            - '1'
+          -
+            - 276
+            - '2'
+          -
+            - 425
+            - '3'
+          -
+            - 567
+            - '4'
+          -
+            - 755
+            - '5'
+          -
+            - 981
+            - '6'
+          -
+            - 1302
+            - '7'
+          -
+            - 1362
+            - '9'
+        theirs:
+          -
+            - 170
+            - '1'
+          -
+            - 276
+            - '2'
+          -
+            - 425
+            - '3'
+          -
+            - 567
+            - '4'
+          -
+            - 755
+            - '5'
+          -
+            - 1076
+            - '6'
+          -
+            - 1202
+            - '7'
+        base:
+          -
+            - 170
+            - '1'
+          -
+            - 276
+            - '2'
+          -
+            - 425
+            - '3'
+          -
+            - 567
+            - '4'
+          -
+            - 755
+            - '5'
+          -
+            - 1076
+            - '6'
+        from: git merge lists/cal/196006.yaml
+      - field: n
+        ours: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Oct. 28, 1960, 1769–70; [[w.cq-weekly-report]], Apr. 1, 1960, 565. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, ii, 1958, 1959, 1966, 1996. [[w.gellman-campaign-of-the-century]], 102–103. [[w.cq-weekly-report]], Dec. 9, 1960, 1944. [[w.cq-weekly-report]], June 10, 1960, 997; [[w.cq-weekly-report]], June 24, 1960, 12-13. Check: CQ Weekly Report, June 24, 1960, 13, says South Dakota''s Republican slate was pledged to Nixon, not unpledged. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass, McLain, Bell, Chotiner, Baldwin, McLain, George McLain, Corman, Blanchard, Rousselot, Kennedy, Finch, McLain.'
+        theirs: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Oct. 28, 1960, 1769–70. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, ii, 1958, 1959, 1966, 1996. [[w.gellman-campaign-of-the-century]], 102–103; [[w.farrell-richard-nixon]], 262 (Chotiner). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass, McLain, Bell, Chotiner, Baldwin, McLain, George McLain, Kennedy, Finch.'
+        base: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Oct. 28, 1960, 1769–70. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, ii, 1958, 1959, 1966, 1996. [[w.gellman-campaign-of-the-century]], 102–103. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass, McLain, Bell, Chotiner, Baldwin, McLain, George McLain, Kennedy, Finch.'
+        from: git merge lists/cal/196006.yaml
+      - field: src
+        ours:
+          c: e085aa09
+          rows:
+            - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
+            - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
+            - 'w.cq-weekly-report July 1, 1960, 1141: 2'
+            - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report July 8, 1960, 1202: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1769–70: 4, 5'
+            - 'w.cq-weekly-report Dec. 9, 1960, 1944: 6'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959, 1966, 1996: 1, 2, 4'
+            - 'w.gellman-campaign-of-the-century 102–103: 7'
+            - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
+            - 'w.cq-weekly-report June 10, 1960, 997: 4'
+            - 'w.cq-weekly-report June 24, 1960, 12-13: 1, 4, 9'
+        theirs:
+          rows:
+            - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
+            - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
+            - 'w.cq-weekly-report July 1, 1960, 1141: 2'
+            - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report July 8, 1960, 1202: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1769–70: 4, 5'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959, 1966, 1996: 1, 2, 4'
+            - 'w.gellman-campaign-of-the-century 102–103: 6'
+            - 'w.farrell-richard-nixon 262: 7'
+        base:
+          rows:
+            - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
+            - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
+            - 'w.cq-weekly-report July 1, 1960, 1141: 2'
+            - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report July 8, 1960, 1202: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1769–70: 4, 5'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959, 1966, 1996: 1, 2, 4'
+            - 'w.gellman-campaign-of-the-century 102–103: 6'
+        from: git merge lists/cal/196006.yaml
     time_range:
       - 1960-06-08T02:00Z
       - 1960-06-08T09:00Z
@@ -9769,9 +9889,14 @@ entries:
     when: June 9
     date: '1960-06-09'
     thread: elections-1960-nixon
-    c: J. Edgar Hoover writes Nixon that Kennedy is "very popular" and has "sufficient capital to finance his campaign," but Nixon is "more able than all of the Democrats put together." The calls noted in the daily logs of Nixon's private secretary, Rose Mary Woods, show the FBI director's close interest in the campaign since at least the start of 1960.
-    n: '[[w.gellman-campaign-of-the-century]], 158. To check: Edgar to Dick, June 9, 1960, PPS320.103.234C.1, Nixon Library (cited by [[w.gellman-campaign-of-the-century]], 158 n.1); Hoover Logs, April 19 to June 23, 1960, File 66-1855-A-2860, FBI papers (cited by [[w.gellman-campaign-of-the-century]], 158 n.1); Memos, May 16 and 24, 1960, PPS320.103.233*C, Nixon Library (cited by [[w.gellman-campaign-of-the-century]], 158 n.1). Names: Hoover, Kennedy, Nixon, Woods. Check: the day is the letter''s, from the note.'
-    tags: [name:hoover-j-edgar, name:nixon-richard-m, name:woods-rose-mary, name:kennedy-john-f]
+    c: J. Edgar Hoover writes Nixon that Kennedy is "very popular" and has "sufficient capital to finance his campaign," but Nixon is "more able than all of the Democrats put together." The calls noted in the daily logs of Nixon's private secretary, Rose Mary Woods, show the FBI director's close interest in the campaign since at least the start of 1960.{1} Over the campaign Hoover has the FBI spy for Nixon, funneling him damaging information on Kennedy and Rockefeller.{2}
+    n: '[[w.gellman-campaign-of-the-century]], 158; [[w.farrell-richard-nixon]], 290. To check: Edgar to Dick, June 9, 1960, PPS320.103.234C.1, Nixon Library (cited by [[w.gellman-campaign-of-the-century]], 158 n.1); Hoover Logs, April 19 to June 23, 1960, File 66-1855-A-2860, FBI papers (cited by [[w.gellman-campaign-of-the-century]], 158 n.1); Memos, May 16 and 24, 1960, PPS320.103.233*C, Nixon Library (cited by [[w.gellman-campaign-of-the-century]], 158 n.1). Names: Hoover, Kennedy, Nixon, Woods, Rockefeller. Check: the day is the letter''s, from the note.'
+    src:
+      c: badc4921
+      rows:
+        - 'w.gellman-campaign-of-the-century 158: 1'
+        - 'w.farrell-richard-nixon 290: 2'
+    tags: [name:hoover-j-edgar, name:nixon-richard-m, name:woods-rose-mary, name:kennedy-john-f, name:rockefeller-nelson]
   - id: cal.1960-06-09.space
     when: June 9
     date: '1960-06-09'
@@ -16162,6 +16287,14 @@ entries:
     c: Nixon tells a loyalist, Tim Murphy, that Rockefeller has stirred up excitement and the coming months will "not be dull and uneventful"; he later tells another supporter he has "tried to keep a potentially explosive situation from getting out of hand."
     n: '[[w.gellman-campaign-of-the-century]], 115. Names: Nixon, Murphy, Rockefeller.'
     tags: [name:nixon-richard-m, name:tim-murphy, name:rockefeller-nelson]
+  - id: cal.1960-06-16.elections-1960-rockefeller
+    when: June 16
+    date: '1960-06-16'
+    thread: elections-1960-rockefeller
+    also: [elections-1960-nixon]
+    c: 'Robert Finch writes a friend: Rockefeller''s behavior is "simply inexplicable," "a tragic waste of a valuable political property."'
+    n: '[[w.farrell-richard-nixon]], 274. To check: Finch to Spindell, June 16, 1960, Nixon Library (cited by [[w.farrell-richard-nixon]], 274). Names: Finch, Rockefeller, Nixon.'
+    tags: [name:finch-robert-h, name:rockefeller-nelson, name:nixon-richard-m]
   - id: cal.1960-06-16.legislatures
     when: June 16
     date: '1960-06-16'

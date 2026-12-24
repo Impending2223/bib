@@ -7446,3 +7446,13 @@ Each awaits a source that gives its time; the book gives none.
 - FO 371/148578, /148583, /148588 (British Embassy telegrams); Selwyn Lloyd papers Box 308; Nixon's Woodcliff Lake boxes 8, 14, 17, 18, 33, 38; Aitken's interviews. Not held.
 - To date from another source: the Hills' win in New York's Court of Appeals (PDF 283); Johnson's quip on Humphrey taking a deep breath (PDF 316); Nixon's 1978 account of choosing Agnew and Maryland kickbacks (PDF 321, a later account).
 - Nixon's first meeting with Agnew at 20 Broad Street (PDF 320) against the Gore reception (cal.1968-01.elections-1968-nixon-3): a Check written.
+
+## Farrell, *Richard Nixon* (2017), pp. 260–350 (Dec. 24, 2026)
+
+- Undated, apparently before 1960 (outside the span unless dated): p. 263, Nixon's drunken tirade on an airplane against Eisenhower (Lichenstein interview); Richardson on Nixon "literally shaking with tension" after Cabinet meetings (Richardson oral history, Nixon Library).
+- The days of items dated only to 1960 from the notes' lists (Robinson's memorandum of Sept. 1 or 22; Nixon's memoranda to Finch of Apr. 14 and May 27; Finch to Nixon, Oct. 12; Robinson, Sept. 28; Hoffa's offer). Look: RNL.
+- p. 280 and p. 626 n.: Gallup's 22 percent and its Nov. 4 and Nov. 7 figures, to check against Gallup's releases.
+- p. 625 n., 630 n.: the WHSF-R and RNL files (Keyes to Haldeman; the *Six Crises* file) are unread. p. 631 n.: notes of the Sept. 28, 1961 campaign meeting (WHSF-R, Box 57), for "tailed and tapped". p. 632 n.: Jacqueline Kennedy's 1964 oral history; the Miller Center transcript of the Kennedy and Brown call of Nov. 7, 1962.
+- The WHSF-R and WHSE-R files cited for Chennault, the Johnson tapes and FRUS 1964–1968, vol. 7, as cited, are unread.
+- p. 320: Bay Tuyen and Ut Nho and five guards killed, against the entry's two military police (cal.1968-01-31.vietnam-tet-11, a Check).
+- p. 349: the day of Wilson's remark; the ambassador (John Freeman) and the day of his appointment.

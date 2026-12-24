@@ -18,7 +18,7 @@ b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | merged Dec. 
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | merged Dec. 24 (125 added); 61 lines over 110 words, to divide some time (C9)
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | merged Dec. 24 (58 added)
-b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | read (145 adds, 192 cites), to merge
+b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | merged Dec. 24 (145 added)
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | merged Dec. 24 (92 added); cited by chapter and note
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 389-488 read (40 adds, 294 cites), to merge; left: 489-508 and the notes from ch. 8 n. 12, then -2
 b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: to 264 read (13 adds, 59 cites), to merge; left: 265-386
