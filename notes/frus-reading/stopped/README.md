@@ -1,0 +1,1 @@
+Two readings of August 1967 stopped part way on Dec. 24, 2026 (the ceiling): 1967-08-1 and 1967-08-2. Drafts only: they are not reread from the page, not merged, not to be merged as they stand. Lists 1967-08-3 and 08-4 were barely begun and start again.

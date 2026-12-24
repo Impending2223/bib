@@ -7076,3 +7076,105 @@ Each awaits a source that gives its time; the book gives none.
 ### Dates and facts not settled
 - cal.1961-02-21.defense-9: the Permanent Investigations hearings on MSTS; officials still to be called.
 - cal.1961-03-02.confirmations: the date of Patterson's endorsement of Kennedy.
+## FRUS of June 14-15, 1967 (frus-1967-06-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-9-sonnet.md)
+- Records named in the notes, not printed, registered as witnesses, unread: State, Oslo, Tel Aviv, Tunis, Tripoli, Kuwait, Warsaw, Bucharest and USUN telegrams; the Kitchen-Killick memorandum; the Bundy and Rostow memorandums of June 14 (entries of June 6 to July 15, 1967).
+- FRUS 1964-68, XVII, 430-435: the Johnson-Maurer memorandum of conversation, June 26.
+- cal.1967-06-14.vietnam: Pike, *The Bunker Papers*, 45-51, Bunker's seventh weekly telegram in full (FRUS V, doc. 200).
+- cal.1967-06-17.intelligence: *Corona: America's First Satellite Program* (CIA, 1995), 289-297, the June 17-22 photography report.
+- cal.1967-06-17.foreign-aid: *American Foreign Policy: Current Documents, 1967*, 134-135; Department of State *Bulletin*, Dec. 25, 1967, 874.
+- cal.1967-06-13.middle-east-six-day-war-aftermath-30: Department of State *Bulletin*, July 3, 1967, 5-9, Goldberg's June 13 statement.
+## FRUS of June 16, 1967 (frus-1967-06-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-10-sonnet.md)
+- cal.1967-06-15.vietnam-2: Carver's briefing record for the President's Foreign Intelligence Advisory Board (CIA, Executive Registry, Job 80-R01580R, PFIAB 14; FRUS V doc. 204 n.1) unread; the day rests on "The previous day".
+- Washington to Saigon 212155, June 16, read only in FRUS's summary (V doc. 205 n.7).
+- XIX doc. 301 is part 2 of 3 of the Rusk-Dobrynin talk of June 16; parts 1 and 3 are not in this list.
+- XIX doc. 304 n.2: SecDef telegram 7852, June 15, not found.
+- XXXI doc. 438: whether Anderson met the Panamanians on June 19, and when Rostow telephoned him after June 17.
+## FRUS of June 21-22, 1967 (frus-1967-06-12, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-12-sonnet.md)
+- Records named in the notes and not read are registered as witnesses (DIA memorandum of June 13, Paris 20454, USUN 5844 and 5848, State 213238 and 212867, Jidda 5319, 5467 and 5496, Tripoli 175, JCSM-780-66, Lang's memorandum, the Jan. 7, 1964 guidelines).
+- Rostow's covering memoranda to the President (FRUS V doc. 215 n.1; XIV doc. 226 n.2) and Denney's memorandum (XIX doc. 311 n.2): Johnson Library, unread.
+- cal.1967-06-21.vietnam-pacification: Pike, *The Bunker Papers*, 52-59, prints Bunker's eighth weekly telegram in full.
+- cal.1967-06-07.middle-east-six-day-war-4: June 6 or June 7 for the Special Committee's establishment (XIV doc. 222 n.1).
+## FRUS of June 17-20, 1967 (frus-1967-06-11, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-11-sonnet.md)
+- cal.1967-06-16.middle-east-six-day-war-aftermath-4 and cal.1967-06-16.soviet-union-5: the memoranda of the June 16 Rusk-Dobrynin and Thompson-Dobrynin talks, RG 59, POL 27 VIET S and POL 7 USSR (FRUS V doc. 206 n.2).
+- cal.1967-06-17.middle-east-dimona: the Control Group's second paper, "The Arms Supply Question and the UN", not printed (XIX doc. 305 n.1).
+- cal.1967-06-17.middle-east-dimona-6: XIX doc. 305, para. 6, "with substantial progress" as printed; check the original for "without".
+- cal.1967-06-17.middle-east-six-day-war-aftermath-4: who "Shamaz" is, and which foreign ministers Anderson's consensus means (XIX doc. 306).
+- cal.1967-06-17.middle-east-six-day-war: the Israeli court of inquiry's full translated record, and the spelling of Shimgar (XIX doc. 307).
+- cal.1967-05-25.trade and cal.1967-06-13.trade: telegrams 202165 (May 25) and 212564 (June 13) to Tokyo, read only as FRUS summarizes them (VIII docs. 365 n.5, 366 n.2).
+## FRUS of June 23-28, 1967 (frus-1967-06-13, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-13-sonnet.md)
+- Unread records named in the footnotes, registered as witnesses: Cooper's memoranda of June 16 and 22; USUN telegram 5848; Jidda 5467 and 5495; Manila 12912; Bonn 15093; State 213850 and 214217; the CIA memorandum of June 14 on Bolivia; the Navy court's Proceedings on the *Liberty*; the recording of Johnson to Eisenhower, June 25.
+- Not found: Strauss's memorandum of July 31; Rusk's letter to Brandt.
+- Helms to Rostow (FRUS X doc. 182) is not declassified.
+## FRUS of June 27-28, 1967 (frus-1967-06-14, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-14-sonnet.md)
+- cal.1967-06-27.defense: the 14 annexes of IX doc. 344, XIX docs. 320-321, IX doc. 307 n.2 and the draft NSAM not read.
+- cal.1967-06-28.middle-east-yemen: Jidda telegrams 5520 and 5538 and State 214082 (XXI doc. 451 nn.3-5) cited, not summarized; unread.
+- cal.1967-06-27.jordan-6 and jordan-7: the Rostow and Bundy memoranda of June 27 on the Hussein visit, quoted in XIX doc. 329 n.2, unread in the originals.
+- cal.1967-06-28.vietnam-diplomacy-2: the memorandum of the Johnson-Bhumibol talk, June 27 (V doc. 221 n.2), unread.
+- cal.1967-06-27.indonesia-3: the memorandum of the Widjojo conversation, June 27 (XXVI doc. 235 n.4), unread.
+- cal.1967-06-27.oil-6: which Brunet spoke to the Embassy (XXXIV doc. 250).
+## FRUS of June 29-30, 1967 (frus-1967-06-15, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-15-sonnet.md)
+- V, 227, n.7: Bundy's two memoranda of June 29 on the Pell conversation are not printed; cal.1967-06-29.vietnam-congress.
+- V, 227, n.4: the INR briefing note of June 29 on Pham Binh, and the Indonesian talks opened May 25 (POL 27-14 VIET), not read.
+- XXVII, 350: the Clifford-Taylor report of Aug. 5 is printed in part in FRUS 1964-68, V, doc. 270 (cal.1967-08-05.vietnam); the Thai troops passage not compared.
+- XIX, 333: the day of Dayan's long press conference is to be found.
+- XXII, 214: the day of the Shah's recent visit to Ankara is to be found.
+- XXXIV, 252: the New York Times article on resumed aid to Israel (about June 25-26) and Wilson's explanation in Parliament not read.
+- XXIX pt. 2, 86, n.2: the transcript of the Aug. 22-23 Bonins discussion (POL 23 JAPAN-US) not read.
+- XXXIV, 253: whether Maziq put the oil-destinations policy to King Idris on June 27.
+## FRUS of July 1-6, 1967 (frus-1967-07-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-1-sonnet.md)
+- XXVIII, 282 (JCSM-215-67): the Joint Chiefs' study behind the Prairie Fire guerrilla proposal not read.
+- Department of State *Bulletin*, July 24, 1967, p. 112: Goldberg's statement on Jerusalem, released July 4, not read.
+- XIX, 339: who "Guest" is, to whom a copy of the June 18 note was given.
+- XIX, 338, n.4: which Israeli Minister of Justice and officials Barbour saw, and the day; telegram 3 from Tel Aviv not read.
+- XXIII, 503: the names not declassified; the source's two reports on Tshombe's kidnapping not found.
+- XXXI, 61, n.2: Bowdler's memorandum of the July 5 meeting on Cuban subversion not read.
+## FRUS of July 7-10, 1967 (frus-1967-07-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-2-sonnet.md)
+- XXVI, 236, para. 11 and n.5: Deptel 216750 (Document 235, not on the list read) on Scheveningen, which this page does not date; check a run reads it.
+- XXXIV, 256, n.4: the Harris poll on the war of June 1967, not found by FRUS (cal.1967-07-10.middle-east-six-day-war-aftermath-4).
+- XXVIII, 297, n.2: no other record of the July 8 briefing on Laos and Cambodia has been found (cal.1967-07-10.laos).
+- XXIII, 517, n.4: American Foreign Policy: Current Documents, 1967, 250, for the text of Resolution 239 (cal.1967-07-10.united-nations).
+## FRUS of July 22-25, 1967 (frus-1967-07-7, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-7-sonnet.md)
+- The telegrams and memoranda the footnotes cite and do not print are registered as witnesses not read and stand behind "To check:" on their entries.
+- *The New York Times*, July 22 (Eisenhower's circular) and about July 24 (the story on the Senators' testimony on Iran, which Meyer expects).
+- The record of a Johnson-Barbour talk of July 24 (XIX doc. 388 n.2: none found) and of the President's visit with Ginsburg and Feinberg of July 25 (XIX doc. 391: none found).
+- The peak of "80 per month last fall" for Aden incidents (XXI doc. 99) sits oddly beside 376 in April.
+- The CINCPAC telegram's time group (200137Z) is July 19 in Honolulu; the volume says July 20.
+- "Rashad" (XXI doc. 454) is taken as Rashad Pharaon.
+## FRUS of July 11-12, 1967 (frus-1967-07-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-3-sonnet.md)
+- Unprinted records named in the footnotes are registered as witnesses not read.
+- The Bunker Papers, pp. 78-85, print telegram 893 (V, 237) in full, with the passage FRUS omits.
+- Printed FRUS documents named and not on this list: V, 224 and 232; XVI, 294; XIX, 344.
+- UN documents A/L.528 and revisions; the Weekly Digest of the Soviet Press, July 26, 1967, p. 20.
+- XVI, 295 dates the TASS statement on Cyprus July 4; its footnote 2 says July 5.
+- XIX, 349 is dated July 12, 1200Z, but was received July 11; the volume says the date is wrong.
+- V, 237: the day of the luncheon for Katzenbach and of Minh's supporters' request.
+- Who "Safran" is (XIX, 349); the Congolese Interior Minister's name (XXIII, 521).
+- The places of several acts the documents leave unplaced (marked "Check: the place").
+## FRUS of July 13-15, 1967 (frus-1967-07-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-4-sonnet.md)
+- Unprinted records named in the footnotes are registered as witnesses: among them Johnson's message of July 6 to Wilson (XII doc. 273 n.2; cal.1967-07-06.middle-east-six-day-war-aftermath-4), Watson's letter of June 14 to Kohler (XIII doc. 260 n.2, not found; cal.1967-06-14.europe-and-the-alliance-4), State 4217 (XIX doc. 359 n.3, not found; cal.1967-07-10.middle-east-six-day-war-aftermath-8).
+- XIX doc. 361, sections II-VII of the CIA memorandum, and the appendices to JCSM-397-67 (XXIV doc. 338): not printed.
+- Department of State Bulletin, July 31, 1967, 148-151: the statement on Jerusalem, Resolution 2254 and Goldberg's statement of July 14 (cal.1967-07-14.middle-east).
+- Which Prime Minister negotiates through U.N. agencies (XIX doc. 367; cal.1967-07-15.middle-east-six-day-war-aftermath-4).
+- Tom Johnson's notes of the July 13 NSC meeting, not read (XXIV doc. 225 n.1; cal.1967-07-13.africa).
+## FRUS of July 16-18, 1967 (frus-1967-07-5, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-5-sonnet.md)
+- The notes the documents cite and do not print are registered as witnesses not read: Tripoli telegram 185, USUN circular 242, Embtel 523 from Bonn, London telegram 496, Bundy to the President of July 17, Katzenbach to Humphrey of July 26, the transmittals of Hoopes and Holmes, the Rostow-Rusk call record and Rostow to the President of July 20; with Ankara telegrams 216 and 290 and Wriggins to Rostow and Bundy of July 16.
+- XIX doc. 370 n.2, the Jordan Scenario paper, not found.
+- XXVIII doc. 299 n.2, State 208755 (Kirnassovsky's remark), not found.
+- Checks left open are on the entries: the White Paper's release, the day of the House committee vote on Adair's amendment, the garbled name in XIX doc. 375, the Ambassadors not named in XIX docs. 370 and 371.
+## FRUS of July 26-28, 1967 (frus-1967-07-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-8-sonnet.md)
+- The records under "To check" in the entries are not held; they are witnesses not read.
+- XXIII, doc. 530 says nothing of Bukavu: when the mercenaries took it (cal.1967-07-29.congo).
+- XXX, doc. 274: the day of the Rusk-Dobrynin lunch on China, headed July 27, taken as July 24.
+- XXXIII, doc. 123 against XXXII, doc. 364: whether the senior interdepartmental group met July 27 or 28.
+- XIX, doc. 393: whether Hussein went to Tehran that weekend.
+## FRUS of July 19-21, 1967 (frus-1967-07-6, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-6-sonnet.md)
+- Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 181-184 (no card): Schelling and Katzenbach (XXXIII doc. 122 n.2).
+- FRUS 1964-68, XVIII, doc. 246 n.2: the Israeli talks of Oct. 12-13, 1965; FRUS 1961-63, XVIII, docs. 359-360: the 1963 talks (XIX doc. 381 nn.2-3).
+- Records cited and not seen are in "To check:" on the entries.
+## FRUS of July 29-31, 1967 (frus-1967-07-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-9-sonnet.md)
+- Gaud's memorandum on the Senate Foreign Relations Committee's cuts, "not further identified" (IX, doc. 66 n.3; cal.1967-07-29.foreign-aid-8): Johnson Library, NSF, Subject File, Foreign Aid.
+- Sullivan's telegram 433 (XXVIII, doc. 301) and the third message Bundy's complaint covers, not identified (XXVIII, doc. 302 n.3; cal.1967-07-27.laos).
+- State telegram 135828, which the country team in Taipei answers, not dated by XXX, doc. 276 (see XXX, doc. 242 n.2 and doc. 266; cal.1967-07-31.taiwan).
+- The nine pages of the CIA report on Vang Pao's forces not printed (XXVIII, doc. 303; cal.1967-07-29.laos-6).
+- No record of the Aug. 1 luncheon found by FRUS: Tom Johnson's and Christian's notes (cal.1967-08-01.middle-east-six-day-war-aftermath-2).
+- Eshkol's letter of June 5 to Johnson itself (quoted in XIX, doc. 396; cal.1967-06-05.middle-east-six-day-war-51).
