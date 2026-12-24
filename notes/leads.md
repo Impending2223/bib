@@ -6018,3 +6018,15 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1964-05-09.indonesia-2: the day of Adenauer's call to editors not to vilify Sukarno (FRUS 1964–68, XXVI, doc. 47).
 - cal.1964-05-07.testing-3: the day of a Soviet visit to the McMurdo reactor (FRUS 1964–68, XI, doc. 27).
 - cal.1964-05-07.united-nations-3: Barton's paper on a consolidated account (FRUS 1964–68, XXXIII, doc. 296 n.6, "not found").
+
+## FRUS of May 10-13, 1964 (frus-1964-05-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-05-4-sonnet.md)
+
+#### National
+
+- cal.1964-05-13.foreign-aid-4: the NBC "Brinkley Journal" program on Salem, N.J., and its air date; NBC listings for 1964.
+
+#### Foreign
+
+- cal.1963-09.indonesia: the day of the Secretary-General's report on Sabah and Sarawak and its text; look in the United Nations record of Sept. 1963.
+- cal.1963-12.west-germany: the day of the Paris meeting on Germany and who met; FRUS 1961-63, XV, doc. 245.
+- cal.1963-04.space: Starbird's testimony, April 1963; the hearings of the House Military Operations Subcommittee on satellite communications.
