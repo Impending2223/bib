@@ -9,17 +9,21 @@ entries:
     place: palm-beach
     thread: jobs-and-wages
     also: [transition-and-staff]
-    c: 'Palm Beach. Douglas''s task force on area redevelopment, six of its members from West Virginia, reports to the President-elect: the area redevelopment bill first; more food distribution, longer unemployment benefits, wider public assistance; for Appalachia, access roads and a regional commission.{2} The bill to go in on the opening day.{3} Kennedy, at a press conference with Douglas, says depressed areas "deserve the most important domestic priority."{4}'
+    c: 'Palm Beach.{5} Douglas''s task force on area redevelopment, six of its members from West Virginia, reports to the President-elect: the area redevelopment bill first;{6} more food distribution, longer unemployment benefits, wider public assistance; for Appalachia, access roads and a regional commission.{7} The bill to go in on the opening day.{3} Kennedy, at a press conference with Douglas, says depressed areas "deserve the most important domestic priority."{4} The report lays chronic unemployment to shifts in demand, depleted resources, changes in defense buying or bases, decentralized production, lack of industrial diversity and technological change.{8}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.sundquist-politics-and-policy]], 84; [[w.cq-weekly-report]], Jan. 6, 1961, 6. [[w.cq-weekly-report]], Jan. 6, 1961, 9. Names: Douglas, Kennedy. Check: the day; Flood, 107 Cong. Rec. 100 (Jan. 4, 1961), has Kennedy receiving the report Jan. 2.'
+      '5': '2'
+      '6': '2'
+      '7': '2'
+    n: '[[w.sundquist-politics-and-policy]], 84; [[w.cq-weekly-report]], Jan. 6, 1961, 6. [[w.cq-weekly-report]], Jan. 6, 1961, 9. [[w.cq-weekly-report]], Feb. 3, 1961, 186. Names: Douglas, Kennedy. Check: the day; Flood, 107 Cong. Rec. 100 (Jan. 4, 1961), has Kennedy receiving the report Jan. 2.'
     src:
-      c: b96f5229
+      c: 0a06428a
       rows:
-        - 'w.sundquist-politics-and-policy 84: 2, 3'
-        - 'w.cq-weekly-report Jan. 6, 1961, 6: 2'
+        - 'w.sundquist-politics-and-policy 84: 5, 6, 7, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 6: 5, 6, 7'
         - 'w.cq-weekly-report Jan. 6, 1961, 9: 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 186: 6, 4, 8'
     tags: [name:douglas-paul-h, name:kennedy-john-f, a:place:palm-beach, a:place:west-virginia]
     time_range:
       - 1961-01-01T14:00Z
@@ -415,6 +419,13 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 58: 1'
         - 'w.cq-weekly-report Jan. 27, 1961, 110: 2'
     tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1961-01-01.jobs-and-wages-4
+    when: Jan. 1
+    date: '1961-01-01'
+    thread: jobs-and-wages
+    c: The highest State maximum weekly unemployment benefit is California's $55, the lowest South Carolina's $26.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 183, 184.'
+    tags: [state:ca, state:sc]
   - id: cal.1961-01-02.laos
     when: Jan. 2–3
     date: '1961-01-02'
@@ -1001,6 +1012,16 @@ entries:
     c: Eisenhower accepts the resignation of Frederick H. Mueller as Secretary of Commerce, effective Jan. 20.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Mueller. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:mueller-frederick-h, ok:fields-place]
+  - id: cal.1961-01-02.republican-party-congress
+    when: Jan. 2
+    date: '1961-01-02'
+    thread: republican-party-congress
+    also: [rules]
+    perhaps:
+      - cal.1961-01.republican-party-congress-2
+    c: 'Curtis writes Halleck: the Republican-Southern Democratic coalition is a fiction the Democrats make for their own use, Southerners to say it spares the South a Republican party, Northern Democrats to blame it for their failures; let Halleck not oppose reform of the Rules Committee, so the Democratic party can no longer hide behind it.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 175. Names: Curtis, Halleck.'
+    tags: [name:curtis-thomas-b, name:halleck-charles-a]
   - id: cal.1961-01-03.rules
     when: Jan. 3
     date: '1961-01-03'
@@ -2034,8 +2055,13 @@ entries:
     date: '1961-01-03'
     place: washington
     thread: republican-party-congress
-    c: House Republicans in caucus re-elect Halleck minority leader, Arends whip, Byrnes Policy chairman and Hoeven Conference chairman. On Byrnes's motion, a "pretty solid vote" by Curtis's account, they send to the Policy Committee a resolution of Curtis, Dwyer, Lindsay, Conte, Bass, Halpern and Cahill against any coalition with Southern Democrats opposing civil rights or other "constructive" legislation.
-    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Halleck, Arends, Byrnes, Hoeven, Curtis, Dwyer, Lindsay, Conte, Bass, Halpern, Cahill.'
+    c: House Republicans in caucus re-elect Halleck minority leader, Arends whip, Byrnes Policy chairman and Hoeven Conference chairman. On Byrnes's motion, a "pretty solid vote" by Curtis's account, they send to the Policy Committee a resolution of Curtis, Dwyer, Lindsay, Conte, Bass, Halpern and Cahill against any coalition with Southern Democrats opposing civil rights or other "constructive" legislation.{1} The resolution carries the essentials of the Jan. 1 statement; by Curtis's associates' account, Halleck and Byrnes promise it hearings, full consideration and a return to the conference.{2}
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. [[w.cq-weekly-report]], Feb. 3, 1961, 175. Names: Halleck, Arends, Byrnes, Hoeven, Curtis, Dwyer, Lindsay, Conte, Bass, Halpern, Cahill.'
+    src:
+      c: 81f83c98
+      rows:
+        - 'w.cq-weekly-report Jan. 6, 1961, 4: 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 175: 2'
     tags: [name:halleck-charles-a, name:arends-leslie-c, name:byrnes-john-w, name:hoeven-charles-b, name:curtis-thomas-b, name:dwyer-florence-p, name:lindsay-john-v, name:conte-silvio-o, name:bass-perkins, name:halpern-seymour, name:cahill-william-t, congress:87]
   - id: cal.1961-01-03.rules-5
     when: Jan. 3
@@ -2797,17 +2823,19 @@ entries:
     date: '1961-01-04'
     place: washington
     thread: jobs-and-wages
-    c: 'Area redevelopment bills in.{1} Flood: his, in the House "at high noon on the first minute of the first hour of the first day" of the 87th Congress, Jan. 3;{2} $389.5 million in all.{3} Douglas''s, S. 1, in the Senate, forty-three cosponsors.{4}'
-    n: 'Flood, [107 Cong. Rec. 99–100](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-2-2.pdf#page=7) (1961) (Jan. 4, 1961). [[w.sundquist-politics-and-policy]], 84 (S. 1, the cosponsors); [[w.mann-walls-of-jericho]], 297 (Douglas''s bill, early in the session); [[w.cq-weekly-report]], Jan. 13, 1961, ii. The Senate sat from noon to 4:01 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). The House sat from noon to 12:32 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). Check: CQ, Jan. 13, 1961, ii, gives S. 1 $379.5 million and 41 cosponsors. Check: CQ, Jan. 27, 1961, 141, lists S. 1 on Jan. 5. See [[cal.1961-01-01.jobs-and-wages]]. Names: Flood, Douglas.'
+    c: 'Area redevelopment bills in.{1} Flood: his, in the House "at high noon on the first minute of the first hour of the first day" of the 87th Congress, Jan. 3;{2} $389.5 million in all.{3} Douglas''s, S. 1, in the Senate, forty-three cosponsors.{4} S. 1 was written with help from Kennedy''s staff, its cosponsors by CQ 39 Democrats and four Republicans and Flood''s H.R. 5 the House companion.{5} Through Jan. 26 Representatives introduce 53 area redevelopment bills.{6}'
+    n: 'Flood, [107 Cong. Rec. 99–100](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-2-2.pdf#page=7) (1961) (Jan. 4, 1961). [[w.sundquist-politics-and-policy]], 84 (S. 1, the cosponsors); [[w.mann-walls-of-jericho]], 297 (Douglas''s bill, early in the session); [[w.cq-weekly-report]], Jan. 13, 1961, ii. The Senate sat from noon to 4:01 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). The House sat from noon to 12:32 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). [[w.cq-weekly-report]], Feb. 3, 1961, 187. [[w.cq-weekly-report]], Feb. 3, 1961, 186. Check: CQ, Jan. 13, 1961, ii, gives S. 1 $379.5 million and 41 cosponsors. Check: CQ, Jan. 27, 1961, 141, lists S. 1 on Jan. 5. Check: CQ (Feb. 3, 1961) has Douglas introduce S. 1 on Jan. 5 (186, 187) and, in its sponsors box, Jan. 3 (187). See [[cal.1961-01-01.jobs-and-wages]]. Names: Flood, Douglas, Kennedy.'
     src:
-      c: fa2904bc
+      c: a0e8ef1c
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-2-2.pdf#page=7: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 84: 1, 2, 4'
         - 'via w.sundquist-politics-and-policy 84 n.60: 2'
         - 'w.mann-walls-of-jericho 297: 4'
         - 'w.cq-weekly-report Jan. 13, 1961, ii: 4'
-    tags: [name:flood-daniel-j, name:douglas-paul-h]
+        - 'w.cq-weekly-report Feb. 3, 1961, 187: 5'
+        - 'w.cq-weekly-report Feb. 3, 1961, 186: 4, 5, 6'
+    tags: [name:flood-daniel-j, name:douglas-paul-h, name:kennedy-john-f]
     time_range:
       - 1961-01-04T17:00Z
       - 1961-01-04T21:01Z
@@ -3585,6 +3613,13 @@ entries:
     c: 'Economic policy bills introduced, as CQ lists them. Jan. 4: Westland, HR 1844, accounts of old series currency; Collier, H J Res 92, a commission on the legal status of women; Celler, H J Res 93, an Institute of Corrections. Jan. 5: Kefauver, with Church of Idaho, Humphrey, Morse of Oregon, Moss of Utah, Magnuson of Washington, Wiley, Smathers and Jackson, S 11, to amend the Robinson-Patman Act on equal opportunity; Goldwater, S 56, on broadcasting presidential election returns; Javits, S 113, bankruptcy priority for workers'' and some salesmen''s claims; Bush, with Bennett of Utah, S 144, stable prices an explicit Employment Act aim; Kefauver, S 166, prior notice of corporate mergers; Kefauver, S 167, Attorney General civil investigative demands in antitrust; Kefauver, S 168, antitrust law for baseball, with partial exemption for professional team sports. Jan. 6: Magnuson of Washington, S 204, to exempt presidential and vice presidential candidates from equal time; Allott, with Bennett of Utah, S 210, a national mining and minerals policy; Byrnes, HR 1997, to repeal the interest limit on federal bonds; Libonati, HR 2040, no discharge in bankruptcy for debts of moral turpitude; Van Zandt, HR 2078, to enlarge and stockpile railroad equipment. No day given: Harris, HR 1165, limits on transfer of broadcast licenses.'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 160–162. Names: Westland, Collier, Celler, Kefauver, Church of Idaho, Humphrey, Morse of Oregon, Moss of Utah, Magnuson of Washington, Wiley, Smathers, Jackson, Goldwater, Javits, Bush, Bennett of Utah, Allott, Byrnes, Libonati, Van Zandt, Harris. Check: the day, which CQ does not print for the bills listed as without one. Check: CQ prints H J Res 92''s sponsor as Collier (D N.Y.); the 87th Congress''s Collier is an Illinois Republican.'
     tags: [name:westland-alfred-j, name:celler-emanuel, name:kefauver-estes, name:church-frank, name:humphrey-hubert-h, name:morse-wayne, name:moss-frank-e, name:magnuson-warren-g, name:wiley-alexander, name:smathers-george-a, name:jackson-henry-m, name:goldwater-barry-m, name:javits-jacob-k, name:bush-prescott-s, name:bennett-wallace-f, name:allott-gordon-l, name:byrnes-john-w, name:libonati-roland-v, name:van-zandt-james-e, name:harris-oren, ok:name-untagged]
+  - id: cal.1961-01-04.jobs-and-wages-2
+    when: Jan. 4
+    date: '1961-01-04'
+    thread: jobs-and-wages
+    part_of: cal.1961-01-04.jobs-and-wages
+    c: 'S. 1: an Area Redevelopment Administration outside Commerce; a $200 million Treasury-borrowed revolving fund for industrial and rural loans and $100 million for public facility loans; $75 million in facility grants; training and subsistence payments; federal share at most 65 percent; limits on outlays before July 1, 1962.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 187, 188. Also $4.5 million a year technical aid, $10 million a year subsistence, urban renewal funds opened to commercial and industrial areas, wage and hour law on projects; rural areas at the Administrator''s discretion, industrial areas by the Bureau of Employment Security''s criteria; loans by Treasury borrowing, not appropriations, and a separate agency, the two points the Eisenhower administration had fought (188, 189). Also an advisory board of Cabinet members and a citizens committee; loans for 25 years (public facility loans 40) at half a point above the Treasury rate, with at least 10 percent State or local and 5 percent private money; before July 1, 1962, no more than $30 million outstanding from each revolving fund and $10 million appropriated in facility grants; rural areas to be those of low income with substantial unemployment or underemployment (187, 188).'
   - id: cal.1961-01-05.economy
     when: Jan. 5
     date: '1961-01-05'
@@ -4633,8 +4668,13 @@ entries:
     place: washington
     thread: jobs-and-wages
     also: [social-security]
-    c: 'Unemployment and area bills introduced in the Senate, as CQ lists them. Jan. 5: Douglas with Clark of Pennsylvania, Cooper, Byrd of West Virginia, Randolph, Sparkman, Williams of New Jersey, Muskie, Beall, Javits, Humphrey, Morse of Oregon, Pastore, Kefauver, Monroney, Anderson of New Mexico, Symington, Chavez, Magnuson of Washington, McCarthy, McNamara, Jackson, Hart, Carroll, Case of New Jersey, Bible, Church of Idaho, Hartke, Gruening, Moss of Utah, Bartlett, McGee, Young of Ohio, Long of Hawaii, Yarborough, Engle, Dodd, Burdick, Neuberger, Long of Missouri, Metcalf, Pell, Smith of Massachusetts and Cannon of Nevada, S 1, a program for depressed areas, and the same from Scott of Pennsylvania (S 6); Prouty, S 5, permanent extended unemployment compensation in high-unemployment periods; Dirksen with Bush, Carlson, Wiley, Beall, Hickenlooper, Saltonstall, Miller of Iowa, Fong and Morton, S 9, help areas build stable, diversified economies and jobs. Referred, where CQ names a committee, to Banking and Currency, except S 5 to Finance.'
-    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 141. Names: Douglas, Clark of Pennsylvania, Cooper, Byrd of West Virginia, Randolph, Sparkman, Williams of New Jersey, Muskie, Beall, Javits, Humphrey, Morse of Oregon, Pastore, Kefauver, Monroney, Anderson of New Mexico, Symington, Chavez, Magnuson of Washington, McCarthy, McNamara, Jackson, Hart, Carroll, Case of New Jersey, Bible, Church of Idaho, Hartke, Gruening, Moss of Utah, Bartlett, McGee, Young of Ohio, Long of Hawaii, Yarborough, Engle, Dodd, Burdick, Neuberger, Long of Missouri, Metcalf, Pell, Smith of Massachusetts, Cannon of Nevada, Prouty, Scott of Pennsylvania, Dirksen, Bush, Carlson, Wiley, Hickenlooper, Saltonstall, Miller of Iowa, Fong, Morton.'
+    c: 'Unemployment and area bills introduced in the Senate, as CQ lists them. Jan. 5: Douglas with Clark of Pennsylvania, Cooper, Byrd of West Virginia, Randolph, Sparkman, Williams of New Jersey, Muskie, Beall, Javits, Humphrey, Morse of Oregon, Pastore, Kefauver, Monroney, Anderson of New Mexico, Symington, Chavez, Magnuson of Washington, McCarthy, McNamara, Jackson, Hart, Carroll, Case of New Jersey, Bible, Church of Idaho, Hartke, Gruening, Moss of Utah, Bartlett, McGee, Young of Ohio, Long of Hawaii, Yarborough, Engle, Dodd, Burdick, Neuberger, Long of Missouri, Metcalf, Pell, Smith of Massachusetts and Cannon of Nevada, S 1, a program for depressed areas, and the same from Scott of Pennsylvania (S 6); Prouty, S 5, permanent extended unemployment compensation in high-unemployment periods; Dirksen with Bush, Carlson, Wiley, Beall, Hickenlooper, Saltonstall, Miller of Iowa, Fong and Morton, S 9, help areas build stable, diversified economies and jobs. Referred, where CQ names a committee, to Banking and Currency, except S 5 to Finance.{1} Both Republican bills are smaller than S. 1, run by the Commerce Department, with lower federal shares, appropriations rather than Treasury loans and no limit in the coming year. S. 6, $214 million: $100 million industrial and $50 million rural loans, $50 million facility loans, $10 million retraining payments, $4 million technical aid, a federal share of at most 50 percent, loans to 30 years. S. 9, $180 million: $75 million industrial loans, $100 million more lending authority for the Community Facilities Administration, $3.5 million technical grants, $1.5 million retraining, a federal share of at most 35 percent, local at least 15, no funds where the jobs gained engage in "restrictive work practices."{2}'
+    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 141. [[w.cq-weekly-report]], Feb. 3, 1961, 186, 189. Names: Douglas, Clark of Pennsylvania, Cooper, Byrd of West Virginia, Randolph, Sparkman, Williams of New Jersey, Muskie, Beall, Javits, Humphrey, Morse of Oregon, Pastore, Kefauver, Monroney, Anderson of New Mexico, Symington, Chavez, Magnuson of Washington, McCarthy, McNamara, Jackson, Hart, Carroll, Case of New Jersey, Bible, Church of Idaho, Hartke, Gruening, Moss of Utah, Bartlett, McGee, Young of Ohio, Long of Hawaii, Yarborough, Engle, Dodd, Burdick, Neuberger, Long of Missouri, Metcalf, Pell, Smith of Massachusetts, Cannon of Nevada, Prouty, Scott of Pennsylvania, Dirksen, Bush, Carlson, Wiley, Hickenlooper, Saltonstall, Miller of Iowa, Fong, Morton.'
+    src:
+      c: f33863ce
+      rows:
+        - 'w.cq-weekly-report Jan. 27, 1961, 141: 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 186, 189: 2'
     tags: [name:douglas-paul-h, name:clark-joseph-s, name:cooper-john-sherman, name:byrd-robert-c, name:randolph-jennings, name:sparkman-john, name:williams-harrison-a-jr, name:muskie-edmund-s, name:beall-james-g, name:javits-jacob-k, name:humphrey-hubert-h, name:morse-wayne, name:pastore-john-o, name:kefauver-estes, name:monroney-almer-s, name:anderson-clinton-p, name:symington-william-s, name:chavez-dennis, name:magnuson-warren-g, name:mccarthy-eugene-j, name:mcnamara-patrick-v, name:jackson-henry-m, name:hart-philip-a, name:carroll-john-a, name:case-clifford-p, name:bible-alan-h, name:church-frank, name:hartke-rupert-v, name:gruening-ernest, name:moss-frank-e, name:bartlett-edward-l, name:mcgee-gale-w, name:young-stephen-m, name:long-oren-e, name:yarborough-ralph, name:engle-clair, name:dodd-thomas-j, name:burdick-quentin-n, name:neuberger-maurine-b, name:long-edward-v, name:metcalf-lee-w, name:pell-claiborne-d, name:smith-benjamin-a-ii, name:cannon-howard-w, name:prouty-winston-l, name:scott-hugh-d-jr, name:dirksen-everett, name:bush-prescott-s, name:carlson-frank, name:wiley-alexander, name:hickenlooper-bourke-b, name:saltonstall-leverett, name:miller-jack-r, name:fong-hiram-l, name:morton-thruston-b]
   - id: cal.1961-01-05.social-security
     when: Jan. 5–6
@@ -4678,6 +4718,12 @@ entries:
     c: 'Tax bills introduced, as CQ lists them. Jan. 5: Smathers, S 58, a deduction for college tuition; Allott, with Carroll, S 122, a 27.5 percent depletion allowance for synthetic oil and gas minerals. Jan. 6: Carlson, S 196, college foundations taxed as the colleges; Symington, S 214, to amend the Internal Revenue Code; Boggs of Louisiana, HR 1923, the retirement credit equalized; Utt, HR 1973, husband and wife one shareholder of a small business corporation; Utt, HR 1974, equity investment in new and small business, against unemployment and debt; Utt, HR 1976, no club dues tax on some nonprofit club charges; Byrnes, HR 1996, technical revisions of the Internal Revenue Code; Fino, HR 2007, federal lotteries to cut the debt and income taxes; Green of Pennsylvania, HR 2016, one retail dealer tax on State and local liquor stores; Green of Pennsylvania, HR 2017, city income tax withholding on federal pay; Herlong, HR 2030, scheduled income tax cuts; Baker, HR 2031, scheduled income tax cuts; Lindsay, HR 2043, no admissions tax on live drama and musicals; Utt, HR 2077, an estate tax deduction for property left to children; McCormack, H J Res 107, and Halleck, H J Res 108, no excise on inaugural admissions and medallions.'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 164, 167. Names: Smathers, Allott, Carroll, Carlson, Symington, Boggs of Louisiana, Utt, Byrnes, Fino, Green of Pennsylvania, Herlong, Baker, Lindsay, McCormack, Halleck.'
     tags: [name:smathers-george-a, name:allott-gordon-l, name:carroll-john-a, name:carlson-frank, name:symington-william-s, name:boggs-hale, name:utt-james-b, name:byrnes-john-w, name:fino-paul-a, name:green-william-j-jr, name:herlong-a-sydney-jr, name:baker-howard-h, name:lindsay-john-v, name:mccormack-john-w, name:halleck-charles-a]
+  - id: cal.1961-01-05.economy-investment-credit
+    when: Jan. 5
+    date: '1961-01-05'
+    thread: economy-investment-credit
+    c: 'The Treasury releases a preliminary report on a mid-1960 survey: of nearly 2,000 answers from the largest corporations, 63 percent call depreciation allowances unsatisfactory; of about 1,200 small businesses, 42 percent. Both put first the freedom to set asset lives and method (51 and 50 percent).'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 179. The large firms: 32 percent reasonably satisfactory; the small: 53 percent satisfactory. Second choice, some form of price-level adjustment: 29 percent of large, 22 of small (179).'
   - id: cal.1961-01-06.berlin-and-vienna
     when: Jan. 6
     date: '1961-01-06'
@@ -6508,6 +6554,15 @@ entries:
     c: Eisenhower accepts the resignation of Thomas S. Gates as Secretary of Defense, effective Jan. 20.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Gates. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:gates-thomas-s-jr, ok:fields-place]
+  - id: cal.1961-01-08.congress
+    when: Jan. 8–13
+    date: '1961-01-08'
+    place: washington
+    thread: congress
+    also: [cities-and-housing]
+    c: 'Government operations bills introduced, as CQ lists them. Jan. 8: Lennon, HR 2253, like HR 439. Jan. 9: Baring, HR 2210, a Department of Mineral Resources; Smith of Mississippi, HR 2309, surplus property for public libraries; Smith of Mississippi, HR 2318, surplus property for certain schools; Van Zandt, HR 2327, surplus property for volunteer fire companies. Jan. 10: Keating, S 289, a Department of Urban Affairs. Jan. 11: Hartke, S 375, a Department of Local Affairs. Jan. 12: Addonizio, HR 2389, a Department of Urban Affairs; Cunningham, HR 2468, a Commission on Noxious and Obscene Matters; Hagen, HR 2477, Lipscomb, HR 2492, like HR 439. Jan. 13: Randolph, with Byrd of West Virginia and Boggs of Delaware, S 394, to amend the Randolph-Sheppard Vending Stand Act.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 208. Names: Lennon, Baring, Smith of Mississippi, Van Zandt, Keating, Hartke, Addonizio, Cunningham, Hagen, Lipscomb, Randolph, Byrd of West Virginia, Boggs of Delaware. Check: CQ dates Lennon''s H.R. 2253 Jan. 8, a Sunday.'
+    tags: [name:lennon-alton-a, name:baring-walter-s-jr, name:smith-frank-e, name:van-zandt-james-e, name:keating-kenneth-b, name:hartke-rupert-v, name:addonizio-hugh-j, name:cunningham-glenn-c, name:hagen-harlan-f, name:lipscomb-glenard-p, name:randolph-jennings, name:byrd-robert-c, name:boggs-james-c]
   - id: cal.1961-01-09.desegregation-schools-uga
     when: Jan. 9
     date: '1961-01-09'
@@ -7386,6 +7441,288 @@ entries:
     thread: jobs-and-wages
     c: Executive Order 10903 delegates to certain officials the President's authority to prescribe regulations on allowances and benefits to Government civilian employees at overseas posts.
     n: 'Appendix B, [1960–61 Pub. Papers 1090](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1142) (26 Fed. Reg. 217). [[w.cq-weekly-report]], Jan. 20, 1961, 105. Check: CQ dates it Jan. 10. Check: the place (the capital of the government whose act it is).'
+  - id: cal.1961-01-09.economy-investment-credit
+    when: Jan. 9
+    date: '1961-01-09'
+    thread: economy-investment-credit
+    also: [transition-and-staff]
+    c: Surrey's tax task force reports to the President-elect; an "investment credit" is reportedly among its recommendations.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 179. Names: Surrey, Kennedy. Check: the day the report was given.'
+    tags: [name:surrey-stanley-s, name:kennedy-john-f]
+  - id: cal.1961-01-09.farm-2
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'Farm bills introduced, as CQ lists them. Jan. 9: Cederberg, HR 2220, a different basis for money due Michigan for its national forest lands; McIntire, HR 2258, to adjust farm operating loan funds under the Bankhead-Jones Act; McIntire, HR 2260, to ban trading in Irish potato futures; Smith of Mississippi, HR 2305, to let farms in a county swap cotton for rice acreage; Smith of Mississippi, HR 2321, to give surplus food to State and local penal institutions; Jensen, H J Res 112, to raise farm income from wheat, feed grains, soybeans and flaxseed. Jan. 10: Ellender, S 302, on Superior National Forest in Minnesota, by request. Jan. 11: Long of Hawaii, S 347, to count school lunch meals served in apportioning school-lunch funds. Jan. 12: Hagen, HR 2427, to extend the Sugar Act of 1948; Hagen, HR 2428, to continue for three years the upland cotton A and B program; McFall, HR 2496, to extend import restrictions to all imported shelled walnuts; Montoya, H J Res 129, to study saltcedar and other phreatophytes and their water use; Morris, H J Res 130, like H J Res 129. Jan. 13: Byrd of West Virginia, with Randolph and Cooper, S 388, to authorize buying and distributing surplus farm products.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 204. Names: Cederberg, McIntire, Smith of Mississippi, Jensen, Ellender, Long of Hawaii, Hagen, McFall, Montoya, Morris, Byrd of West Virginia, Randolph, Cooper.'
+    tags: [name:cederberg-elford-a, name:mcintire-clifford-g, name:smith-frank-e, name:jensen-benton-f, name:ellender-allen-j, name:long-oren-e, name:hagen-harlan-f, name:mcfall-john-j, name:montoya-joseph-m, name:morris-thomas-g, name:byrd-robert-c, name:randolph-jennings, name:cooper-john-sherman]
+  - id: cal.1961-01-09.school-aid
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    c: 'Education and library bills introduced, as CQ lists them. Jan. 9: Hill, S 278, on practical nurse training under the Vocational Education Act; Ashley, HR 2201, federal aid for school construction and loans to private nonprofit schools; Chelf, HR 2227, grants for programs in the arts; Powell, HR 2275, like HR 2227. Jan. 10: Cotton, S 293, to return part of federal taxes to the States for education; Young of North Dakota, with Burdick, S 341, aid to public schools building classrooms for Indian children from outside their districts. Jan. 12: Roberts, HR 2445, grants to strengthen professional nurse education; Andrews, HR 2451, a ten-year program of grants to build veterinary schools; Hagen, HR 2476, a National Spelling Commission and an official U.S. dictionary; Rabaut, HR 2513, an emergency two-year program of school construction aid; Daniels, HR 2537, to carry out the agreement on importing educational and cultural materials.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 204, 205. Names: Hill, Ashley, Chelf, Powell, Cotton, Young of North Dakota, Burdick, Roberts, Andrews, Hagen, Rabaut, Daniels.'
+    tags: [name:hill-lister, name:ashley-thomas-l, name:chelf-frank-l, name:powell-adam-clayton-jr, name:cotton-norris-h, name:young-milton-r, name:burdick-quentin-n, name:roberts-kenneth-a, name:andrews-george-w, name:hagen-harlan-f, name:rabaut-louis-c, name:daniels-dominick-v]
+  - id: cal.1961-01-09.health
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: health
+    also: [congress, medicare]
+    c: 'Health bills introduced, as CQ lists them. Jan. 9: Clem Miller, HR 2262, to let certain fishing boat owners use Public Health Service hospitals; Smith of California, H Res 96, that the President call a White House Conference on Narcotics. Jan. 12: Dingell, HR 2407, to pay hospital and health services for the retired aged and study their needs; Dingell, HR 2414, grants for medical, dental and public health schools and loan guarantees for group practice; Rabaut, HR 2518, like HR 2407; Addonizio, H Res 97, like H Res 96.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 205. Names: Clem Miller, Smith of California, Dingell, Rabaut, Addonizio.'
+    tags: [name:miller-clement-w, name:smith-h-allen, name:dingell-john-d, name:rabaut-louis-c, name:addonizio-hugh-j]
+  - id: cal.1961-01-09.welfare
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: welfare
+    also: [congress, social-security]
+    c: 'Senate welfare and social security bills introduced, as CQ lists them. Jan. 9: Hill, with Clark of Pennsylvania, S 279, federal aid to control juvenile delinquency. Jan. 10: Clark of Pennsylvania, with Randolph, S 306, to aid dependent children of the unemployed; Hill, with Clark of Pennsylvania, Stennis, Kefauver, Symington, Saltonstall and Wiley, S 336, teachers of the deaf and speech specialists. Jan. 11: Morton, with Cooper, S 361, more books and materials for the blind; Magnuson of Washington, S 363, a Bureau of Older Persons in Health, Education, and Welfare. Jan. 13: Sparkman, with Humphrey, Morse of Oregon, Bible, Randolph, Bartlett, Williams of New Jersey, Javits, Cooper, Gruening and Yarborough, S 377, to encourage voluntary retirement plans; Randolph, with Byrd of West Virginia, S 390, to raise allowed earnings under Social Security to $1,800; Humphrey, with Randolph, Byrd of West Virginia, Cannon of Nevada, Clark of Pennsylvania, Church of Idaho, Gruening, Hart, Jackson, Long of Hawaii, Long of Missouri, Magnuson of Washington, McCarthy, Metcalf, Morse of Oregon, Moss of Utah, Neuberger, Pell, Williams of New Jersey, Yarborough and Burdick, S 404, a Youth Conservation Corps.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 205. Names: Hill, Clark of Pennsylvania, Randolph, Stennis, Kefauver, Symington, Saltonstall, Wiley, Morton, Cooper, Magnuson of Washington, Sparkman, Humphrey, Morse of Oregon, Bible, Bartlett, Williams of New Jersey, Javits, Gruening, Yarborough, Byrd of West Virginia, Cannon of Nevada, Church of Idaho, Hart, Jackson, Long of Hawaii, Long of Missouri, McCarthy, Metcalf, Moss of Utah, Neuberger, Pell, Burdick.'
+    tags: [name:hill-lister, name:clark-joseph-s, name:randolph-jennings, name:stennis-john-c, name:kefauver-estes, name:symington-william-s, name:saltonstall-leverett, name:wiley-alexander, name:morton-thruston-b, name:cooper-john-sherman, name:magnuson-warren-g, name:sparkman-john, name:humphrey-hubert-h, name:morse-wayne, name:bible-alan-h, name:bartlett-edward-l, name:williams-harrison-a-jr, name:javits-jacob-k, name:gruening-ernest, name:yarborough-ralph, name:byrd-robert-c, name:cannon-howard-w, name:church-frank, name:hart-philip-a, name:jackson-henry-m, name:long-oren-e, name:long-edward-v, name:mccarthy-eugene-j, name:metcalf-lee-w, name:moss-frank-e, name:neuberger-maurine-b, name:pell-claiborne-d, name:burdick-quentin-n]
+  - id: cal.1961-01-09.social-security
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: social-security
+    also: [congress, welfare]
+    c: 'House social security, retirement and recreation bills introduced, as CQ lists them. Jan. 9: Becker, HR 2216, to raise allowed earnings without Social Security deductions; Cederberg, HR 2223, allowed earnings of $1,800 a year; Cederberg, HR 2224, like HR 525; Church of Illinois, HR 2229, to end the dependency test for spouses under the Railroad Retirement Act; Church of Illinois, HR 2231, to end the limit on earnings while drawing Social Security; Church of Illinois, HR 2232, to end the dependency test for husband''s and widower''s benefits; Fogarty, HR 2238, a Federal Commission on Aging; Gray, HR 2239, Saylor, HR 2286, like HR 25; Holland of Pennsylvania, HR 2247, Moeller, HR 2265, Olsen, HR 2272, Schneebeli, HR 2288, Whalley, HR 2330, like HR 5; Holland of Pennsylvania, HR 2248, higher benefits, full benefits at 60, spouse age rules dropped and more outside earnings; Clem Miller, HR 2263, a Federal Recreation Service; Rhodes of Pennsylvania, HR 2278, full benefits for men at 62 and women at 60; Schwengel, HR 2289, like HR 10; Siler, HR 2298, like HR 449; Smith of Mississippi, HR 2312, to ease restrictions on crediting self-employment income; Smith of Mississippi, HR 2315, to count Mississippi teachers as State employees; Smith of Mississippi, HR 2319, on proof of support for beneficiaries unable to give it for illness. Jan. 12: Addonizio, HR 2375, like HR 110; Addonizio, HR 2377, like HR 246; Addonizio, HR 2378, to strengthen State and local juvenile delinquency programs; Addonizio, HR 2379, like HR 1266; Addonizio, HR 2382, to cover physicians; Addonizio, HR 2385, like HR 2231; Addonizio, HR 2387, a more realistic definition of disability; Addonizio, HR 2388, like HR 449; Anfuso, HR 2391, Broomfield, HR 2406, like HR 10; Anfuso, HR 2393, like HR 1285; Broomfield, HR 2404, like HR 2216; Broomfield, HR 2405, like HR 356; Fino, HR 2423, full benefits to men at 60 and women at 55.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 205. Names: Becker, Cederberg, Church of Illinois, Fogarty, Gray, Saylor, Holland of Pennsylvania, Moeller, Olsen, Schneebeli, Whalley, Clem Miller, Rhodes of Pennsylvania, Schwengel, Siler, Smith of Mississippi, Addonizio, Anfuso, Broomfield, Fino.'
+    tags: [name:becker-frank-j, name:cederberg-elford-a, name:church-marguerite-s, name:fogarty-john-e, name:gray-kenneth-j, name:saylor-john-p, name:holland-elmer-j, name:moeller-walter-h, name:olsen-arnold, name:schneebeli-herman-t, name:whalley-john-i, name:miller-clement-w, name:rhodes-george-m, name:schwengel-frederick-d, name:siler-eugene, name:smith-frank-e, name:addonizio-hugh-j, name:anfuso-victor-l, name:broomfield-william-s, name:fino-paul-a]
+  - id: cal.1961-01-09.veterans
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: veterans
+    also: [congress, welfare]
+    c: 'Veterans'' bills introduced, as CQ lists them. Jan. 9: Fino, HR 2237, further bases for deciding disability for pension; Holland of Pennsylvania, HR 2246, pensions for World War I veterans; Moeller, HR 2266, to end the 90-day service rule for certain benefits; Smith of Mississippi, HR 2304, to bar severing service connection after ten years of compensation. Jan. 11: Yarborough, with Hill, Humphrey, McNamara, Morse of Oregon, Clark of Pennsylvania, Randolph, Williams of New Jersey, Smith of Massachusetts, Sparkman, Kuchel, Chavez, Eastland, Magnuson of Washington, Kefauver, Smith of Maine, Pastore, Young of Ohio, Hart, McGee, Byrd of West Virginia, Gruening, Douglas, Fulbright, Wiley, Symington, Bible, Bartlett, Metcalf, Long of Missouri, Neuberger and Pell, S 349, readjustment help for veterans of Jan. 31, 1955 to July 1, 1963. Jan. 12: Addonizio, HR 2381, five more years of presumption for multiple sclerosis; Baring, HR 2399, premium waivers for certain totally disabled veterans regardless of age, by request; Baring, HR 2400, a year''s new chance to apply for National Service Life Insurance; Baring, HR 2401, like HR 2400; Dingell, HR 2415, to recognize the Polish Legion of American Veterans; Dorn, HR 2417, more for parents of veterans dead of service disabilities, by request; Addonizio, HR 2449, pensions for World War II and Korea widows and children on World War I terms; Baring, HR 2455, premium waivers for veterans disabled before their policy lapsed; Dorn, HR 2474, dependency compensation for survivors of certain veterans; Rabaut, HR 2515, 60 days'' service instead of 90 for World War I non-service pensions; Rabaut, HR 2516, pensions for widows of pensioned veterans; Rabaut, HR 2517, to leave Social Security out of World War I pension income; Shelley, HR 2525, pensions for those who served on certain Army vessels in the Spanish, Philippine and China campaigns; Morgan, HR 2549, like HR 2246; Patman, HR 2558, readjustment help for veterans of 1955 to 1963; Rains, HR 2565, World War I pensions equal to Spanish War pensions; Teague of Texas, HR 2578, loans to veterans where housing credit is unavailable; Teague of Texas, HR 2579, higher pensions for World War I widows; Siler, H J Res 134, status of Philippine Insurrection service for service in the Moro Province and Visayas after July 4, 1902.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 206. Names: Fino, Holland of Pennsylvania, Moeller, Smith of Mississippi, Yarborough, Hill, Humphrey, McNamara, Morse of Oregon, Clark of Pennsylvania, Randolph, Williams of New Jersey, Smith of Massachusetts, Sparkman, Kuchel, Chavez, Eastland, Magnuson of Washington, Kefauver, Smith of Maine, Pastore, Young of Ohio, Hart, McGee, Byrd of West Virginia, Gruening, Douglas, Fulbright, Wiley, Symington, Bible, Bartlett, Metcalf, Long of Missouri, Neuberger, Pell, Addonizio, Baring, Dingell, Dorn, Rabaut, Shelley, Morgan, Patman, Rains, Teague of Texas, Siler.'
+    tags: [name:fino-paul-a, name:holland-elmer-j, name:moeller-walter-h, name:smith-frank-e, name:yarborough-ralph, name:hill-lister, name:humphrey-hubert-h, name:mcnamara-patrick-v, name:morse-wayne, name:clark-joseph-s, name:randolph-jennings, name:williams-harrison-a-jr, name:smith-benjamin-a-ii, name:sparkman-john, name:kuchel-thomas-h, name:chavez-dennis, name:eastland-james-o, name:magnuson-warren-g, name:kefauver-estes, name:smith-margaret-chase, name:pastore-john-o, name:young-stephen-m, name:hart-philip-a, name:mcgee-gale-w, name:byrd-robert-c, name:gruening-ernest, name:douglas-paul-h, name:fulbright-j-william, name:wiley-alexander, name:symington-william-s, name:bible-alan-h, name:bartlett-edward-l, name:metcalf-lee-w, name:long-edward-v, name:neuberger-maurine-b, name:pell-claiborne-d, name:addonizio-hugh-j, name:baring-walter-s-jr, name:dingell-john-d, name:dorn-william-j, name:rabaut-louis-c, name:shelley-john-f, name:morgan-thomas-e, name:patman-wright, name:rains-albert-m, name:teague-olin-e, name:siler-eugene]
+  - id: cal.1961-01-09.foreign-aid-3
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: foreign-aid
+    also: [congress, antisubversion, united-nations]
+    c: 'International affairs bills introduced, as CQ lists them. Jan. 9: Wiley, with Bennett of Utah, S 229, to deny passports to supporters of the international Communist movement; Moeller, HR 2267, a national peace agency; Healey, H J Res 111, federal part in the New York World''s Fair; Smith of California, H J Res 115, that the film industry guard against movies abroad that misrepresent the United States; Clark of Pennsylvania, H Con Res 53, the sense of Congress on using a Great White Fleet for foreign policy; O''Hara, H Con Res 55, like H Con Res 53. Jan. 10: Williams of Delaware, S 300, like S 229; Humphrey, with Aiken, Anderson of New Mexico, Carroll, Case of New Jersey, Church of Idaho, Clark of Pennsylvania, Cooper, Engle, Gruening, Hart, Hartke, Jackson, Javits, Keating, Kefauver, McCarthy, McGee, Morse of Oregon, Moss of Utah, Muskie, Pastore, Proxmire, Randolph, Symington, Williams of New Jersey, Yarborough and Young of Ohio, S 324, a White Fleet for disaster aid to other nations. Jan. 12: Addonizio, HR 2380, like HR 2267; Ryan, HR 2447, to repay New York City for costs of the U.N. meeting of September and October 1960; Bailey, HR 2454, on war claims for servicemen killed by enemy action after hostilities; Judd, HR 2485, standards for issuing passports; Derounian, HR 2538, to deny passports to supporters of the international Communist movement; Michel, HR 2546, that certain claims against Czechoslovakia count as timely; Farbstein, H J Res 123, like H J Res 111; Addonizio, H Con Res 58, Albert, H Con Res 59, Aspinall, H Con Res 60, Breeding, H Con Res 61, Burke of Kentucky, H Con Res 62, Kitchin, H Con Res 63, Moss of California, H Con Res 64, Natcher, H Con Res 65, Powell, H Con Res 66, Rogers of Colorado, H Con Res 67, Sisk, H Con Res 68, like H Con Res 53; Addonizio, H Con Res 78, international educational programs through the United Nations. Jan. 13: Symington, with Engle, S 407, a Foreign Service Academy; Symington, S 408, to use surplus farm goods in foreign aid; Humphrey, with Morse of Oregon and Javits, S Res 39, to recognize World Court jurisdiction in certain disputes.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 206, 207. Names: Wiley, Bennett of Utah, Moeller, Healey, Smith of California, Clark of Pennsylvania, O''Hara, Williams of Delaware, Humphrey, Aiken, Anderson of New Mexico, Carroll, Case of New Jersey, Church of Idaho, Cooper, Engle, Gruening, Hart, Hartke, Jackson, Javits, Keating, Kefauver, McCarthy, McGee, Morse of Oregon, Moss of Utah, Muskie, Pastore, Proxmire, Randolph, Symington, Williams of New Jersey, Yarborough, Young of Ohio, Addonizio, Ryan, Bailey, Judd, Derounian, Michel, Farbstein, Albert, Aspinall, Breeding, Burke of Kentucky, Kitchin, Moss of California, Natcher, Powell, Rogers of Colorado, Sisk.'
+    tags: [name:wiley-alexander, name:bennett-wallace-f, name:moeller-walter-h, name:healey-james-c, name:smith-h-allen, name:clark-frank-m, name:ohara-barratt, name:williams-john-j, name:humphrey-hubert-h, name:aiken-george-d, name:anderson-clinton-p, name:carroll-john-a, name:case-clifford-p, name:church-frank, name:cooper-john-sherman, name:engle-clair, name:gruening-ernest, name:hart-philip-a, name:hartke-rupert-v, name:jackson-henry-m, name:javits-jacob-k, name:keating-kenneth-b, name:kefauver-estes, name:mccarthy-eugene-j, name:mcgee-gale-w, name:morse-wayne, name:moss-frank-e, name:muskie-edmund-s, name:pastore-john-o, name:proxmire-william, name:randolph-jennings, name:symington-william-s, name:williams-harrison-a-jr, name:yarborough-ralph, name:young-stephen-m, name:addonizio-hugh-j, name:ryan-william-f, name:bailey-cleveland-m, name:judd-walter-h, name:derounian-steven-b, name:michel-robert-h, name:farbstein-leonard, name:albert-carl, name:aspinall-wayne-n, name:breeding-james-f, name:burke-frank-w, name:kitchin-alvin-p, name:moss-john-e, name:natcher-william-h, name:powell-adam-clayton-jr, name:rogers-byron-g, name:sisk-bernice-f]
+  - id: cal.1961-01-09.immigration
+    when: Jan. 9
+    date: '1961-01-09'
+    place: washington
+    thread: immigration
+    also: [congress, veterans]
+    c: 'Immigration bills introduced, as CQ lists them. Jan. 9: Shelley, HR 2293, non-quota entry for two years for unmarried children of certain U.S. and Philippine Scout veterans; Shelley, HR 2294, naturalization privileges for Korean War veterans.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 207. Names: Shelley.'
+    tags: [name:shelley-john-f]
+  - id: cal.1961-01-09.congress
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: congress
+    also: [elections-1964]
+    c: 'Senate Congress and election bills introduced, as CQ lists them. Jan. 9: Mansfield, S 227, to repay parties for radio and television spending in presidential campaigns; Mansfield, S 228, a Federal Presidential Election Board to run presidential preference primaries; Beall, with Byrd of Virginia, S 254, to let federal employees in the Washington suburbs take part in politics. Jan. 10: Clark of Pennsylvania, S 326, on pay of Senators'' office employees. Jan. 13: McNamara, S Res 33, a Special Committee on Aging; Engle, S Res 34, that the President call a White House Conference on Narcotics; Clark of Pennsylvania, S Res 35, on printing remarks in the Congressional Record; Clark of Pennsylvania, S Res 36, on limiting debate under Rule XIX; Clark of Pennsylvania, S Res 37, on transgressing the debate rule; Clark of Pennsylvania, S Res 38, on the morning business rule, Rule VII.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 207. Names: Mansfield, Beall, Byrd of Virginia, Clark of Pennsylvania, McNamara, Engle.'
+    tags: [name:mansfield-mike, name:beall-james-g, name:byrd-harry-f, name:clark-joseph-s, name:mcnamara-patrick-v, name:engle-clair, ok:fields-time]
+  - id: cal.1961-01-09.congress-2
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: congress
+    c: 'House Congress and election bills introduced, as CQ lists them. Jan. 9: Church of Illinois, HR 2228, better review of executive agencies'' fiscal requirements; Moeller, HR 2264, a residence for Capitol pages; Shelley, H J Res 114, travel pay for two House office employees and more Member mileage. Jan. 12: Anfuso, HR 2390, to repeal the Hatch Act; Ashley, HR 2396, to revise election law against corrupt practices; Ashley, HR 2397, public financial reports from Members and certain officers; Bennett of Florida, HR 2402, to encourage presidential preference primaries; Chamberlain, HR 2460, an extra electric typewriter for Members; Monagan, HR 2500, qualifications for President and Vice President; Monagan, HR 2501, to repay parties for radio and television spending in presidential campaigns; Monagan, HR 2502, a Federal Presidential Election Board to run presidential preference primaries; St. George, HR 2522, voting machines for federal elections; Whitener, HR 2531, 438 House Members from the 88th Congress on; Lankford, HR 2541, on Government Printing Office pay dates; Tollefson, HR 2580, to loosen the Hatch Act for State, city and some federal employees; Dingell, H J Res 121, to remove limits on electrical equipment for Members and committees.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 207. Names: Church of Illinois, Moeller, Shelley, Anfuso, Ashley, Bennett of Florida, Chamberlain, Monagan, St. George, Whitener, Lankford, Tollefson, Dingell.'
+    tags: [name:church-marguerite-s, name:moeller-walter-h, name:shelley-john-f, name:anfuso-victor-l, name:ashley-thomas-l, name:bennett-charles-e, name:chamberlain-charles-e, name:monagan-john-s, name:st-george-katharine-p, name:whitener-basil-l, name:lankford-richard-e, name:tollefson-thor-c, name:dingell-john-d]
+  - id: cal.1961-01-09.congress-3
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: congress
+    c: 'House committee and investigation bills introduced, as CQ lists them. Jan. 9: Slack, H Con Res 56, a Joint Committee on National Fuels Study; Aspinall, H Res 92, to let the Interior Committee investigate any matter in its jurisdiction; Cooley, H Res 94, funds for studies authorized by H Res 86; Saylor, H Res 95, a study of the problems of births outside wedlock. Jan. 12: Aspinall, H Con Res 69, Fino, H Con Res 70, Huddleston, H Con Res 71, Whalley, H Con Res 72, like H Con Res 56; Bonner, H Res 98, studies by the Merchant Marine and Fisheries Committee; Bonner, H Res 99, funds for them; Cederberg, H Res 100, a select committee to study Congress''s fiscal organization; Fino, H Res 101, Ray, H Res 102, Utt, H Res 103, like H Res 100; Devine, H Res 105, recorded votes on final passage of general appropriation bills.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 207. Names: Slack, Aspinall, Cooley, Saylor, Fino, Huddleston, Whalley, Bonner, Cederberg, Ray, Utt, Devine.'
+    tags: [name:slack-john-m-jr, name:aspinall-wayne-n, name:cooley-harold-d, name:saylor-john-p, name:fino-paul-a, name:huddleston-george-jr, name:whalley-john-i, name:bonner-herbert-c, name:cederberg-elford-a, name:ray-john-h, name:utt-james-b, name:devine-samuel-l]
+  - id: cal.1961-01-09.amendments
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: amendments
+    also: [congress]
+    c: 'Senate constitutional amendment bills introduced, as CQ lists them. Jan. 9: Mansfield, S J Res 23, to amend the Constitution on the presidential term and elect by popular vote; McGee, S J Res 26, to amend the Constitution on presidential elections. Jan. 11: Saltonstall, S J Res 28, like S J Res 26. Jan. 13: Talmadge, with Byrd of Virginia, Robertson, Johnston, Hill, Sparkman, Eastland, Stennis, Ellender and Long of Louisiana, S J Res 30, to reserve public schools to the States; Keating, S J Res 31, an item veto on general appropriation bills.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 207. Names: Mansfield, McGee, Saltonstall, Talmadge, Byrd of Virginia, Robertson, Johnston, Hill, Sparkman, Eastland, Stennis, Ellender, Long of Louisiana, Keating.'
+    tags: [name:mansfield-mike, name:mcgee-gale-w, name:saltonstall-leverett, name:talmadge-herman-e, name:byrd-harry-f, name:robertson-absalom-w, name:johnston-olin-d, name:hill-lister, name:sparkman-john, name:eastland-james-o, name:stennis-john-c, name:ellender-allen-j, name:long-russell-b, name:keating-kenneth-b]
+  - id: cal.1961-01-09.amendments-2
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: amendments
+    also: [congress, civil-rights-bill]
+    c: 'House constitutional and civil liberties bills introduced, as CQ lists them. Jan. 9: Smith of Mississippi, H J Res 116, a constitutional amendment on electing the President and Vice President. Jan. 12: Farbstein, HR 2475, to ban job discrimination by race, religion, color, origin or ancestry; Bailey, H J Res 119, an equal rights amendment; Cederberg, H J Res 120, to amend the Constitution on who may vote for electors, Senators and Representatives; Dingell, H J Res 122, Matthews, H J Res 125, Merrow, H J Res 126, like H J Res 116; Monagan, H J Res 127, to amend the Constitution on qualifications for President and Vice President; Monagan, H J Res 128, to amend the Constitution on the presidential term and popular election; Rains, H J Res 132, to reserve public schools to the States; Van Zandt, H J Res 136, like H J Res 119.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 208. Names: Smith of Mississippi, Farbstein, Bailey, Cederberg, Dingell, Matthews, Merrow, Monagan, Rains, Van Zandt. Check: CQ gives the number H.J. Res. 132 both to Rains on public schools and to Rains on a National Children''s Day.'
+    tags: [name:smith-frank-e, name:farbstein-leonard, name:bailey-cleveland-m, name:cederberg-elford-a, name:dingell-john-d, name:matthews-donald-r, name:merrow-chester-e, name:monagan-john-s, name:rains-albert-m, name:van-zandt-james-e]
+  - id: cal.1961-01-09.congress-4
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: congress
+    c: 'Senate postal and civil service bills introduced, as CQ lists them. Jan. 9: Long of Hawaii, with Johnston, Fong, Bartlett and Gruening, S 248, to restore fourth-class mail limits for Alaska and Hawaii. Jan. 10: Young of North Dakota, S 339, a higher equipment allowance for rural carriers. Jan. 13: Carlson, S 387, retirement credit for service in Federal-State programs.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 208. Names: Long of Hawaii, Johnston, Fong, Bartlett, Gruening, Young of North Dakota, Carlson.'
+    tags: [name:long-oren-e, name:johnston-olin-d, name:fong-hiram-l, name:bartlett-edward-l, name:gruening-ernest, name:young-milton-r, name:carlson-frank]
+  - id: cal.1961-01-09.congress-5
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: congress
+    c: 'House postal and civil service bills introduced, as CQ lists them. Jan. 9: Cederberg, HR 2218, to ban printed or engraved envelopes sold by the Post Office; Church of Illinois, HR 2230, equal retirement treatment of widows and widowers; Smith of Mississippi, HR 2306, retirement credit for sick leave; Smith of Mississippi, HR 2307, return postage pledges on bulk third-class mail; Smith of Mississippi, HR 2310, retirement benefits for certain widows of federal employees. Jan. 12: Anfuso, HR 2394, to bar moving postal custodians to the General Services Administration; Anfuso, HR 2395, full annuity after 30 years at any age; Dingell, HR 2416, annuities for certain widows of employees; Granahan, HR 2424, to recognize federal employee unions for grievances; Lesinski, HR 2432, to correct inequities for supervisory and other postal field employees; Lesinski, HR 2433, on salary levels and step increases for postal field employees; Corbett, HR 2464, advance pay for civilians evacuated overseas; Lesinski, HR 2489, to correct an inequity in postal field promotions; Thompson of Texas, HR 2529, on retirement amendments of 1956 for certain people; Corbett, HR 2536, to repeal a yearly report on bonding federal employees; Matthews, HR 2542, what service counts for retirement; Matthews, HR 2543, to credit unused annual leave to sick leave; Murray, HR 2554, like HR 2536; Murray, HR 2555, like HR 2464; Murray, HR 2556, to end the Postal Savings System; Wallhauser, HR 2587, book postage rates for 8-millimeter educational films and catalogs.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 208. Names: Cederberg, Church of Illinois, Smith of Mississippi, Anfuso, Dingell, Granahan, Lesinski, Corbett, Thompson of Texas, Matthews, Murray, Wallhauser.'
+    tags: [name:cederberg-elford-a, name:church-marguerite-s, name:smith-frank-e, name:anfuso-victor-l, name:dingell-john-d, name:granahan-kathryn-ohay, name:lesinski-john-jr, name:corbett-robert-j, name:thompson-clark-w, name:matthews-donald-r, name:murray-thomas-e, name:wallhauser-george-m]
+  - id: cal.1961-01-09.american-indians
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: american-indians
+    also: [congress, states-and-cities]
+    c: 'Senate District of Columbia and Indian bills introduced, as CQ lists them. Jan. 9: Morse of Oregon, S 286, to refund tuition of former nonresident pupils in the District of Columbia; Morse of Oregon, with Bible, S 287, an elected mayor, council and nonvoting Delegate for the District. Jan. 10: Church of Idaho, S 322, funds for the Nez Perce Tribe; Young of North Dakota, S 337, trust interests in Fort Berthold lands for tribal members; Young of North Dakota, S 340, a contract with the Standing Rock Tribe to clear Oahe Reservoir land. Jan. 11: Keating, with Javits, S 344, to amend the Seneca Leasing Act; Javits, S 352, to ban age discrimination in District employment. Jan. 13: Case of South Dakota, S 381, on arrangements with States for Indian education, health and welfare.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 208. Names: Morse of Oregon, Bible, Church of Idaho, Young of North Dakota, Keating, Javits, Case of South Dakota.'
+    tags: [name:morse-wayne, name:bible-alan-h, name:church-frank, name:young-milton-r, name:keating-kenneth-b, name:javits-jacob-k, name:case-francis-h]
+  - id: cal.1961-01-09.american-indians-2
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: american-indians
+    also: [congress, states-and-cities]
+    c: 'House District, Indian and territorial bills introduced, as CQ lists them. Jan. 9: Green of Oregon, HR 2240, an elected mayor, council and nonvoting Delegate for the District. Jan. 12: Halpern, HR 2481, to ban age discrimination in District employment; Tollefson, HR 2581, on the Yakima tribal membership roll; Fernós-Isern, H J Res 124, to amend section 3 of the Puerto Rican Federal Relations Act.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 209. Names: Green of Oregon, Halpern, Tollefson, Fernós-Isern.'
+    tags: [name:green-edith, name:halpern-seymour, name:tollefson-thor-c, name:antonio-fernos-isern]
+  - id: cal.1961-01-09.court-3
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: court
+    also: [congress]
+    c: 'Senate judiciary bills introduced, as CQ lists them. Jan. 9: Butler, S 226, more judges for Maryland and the Fourth Circuit; Bush, S 250, two more district judges for Connecticut; Bush, S 251, district court terms at Bridgeport; Keating, S 257, on transporting water hyacinths and seeds. Jan. 10: Bush, S 291, on divesting certain interests under the Trading With the Enemy Act. Jan. 13: Sparkman, with Humphrey, Morse of Oregon, Bible, Randolph, Bartlett, Williams of New Jersey, Cooper, Scott of Pennsylvania, Prouty, Gruening and Yarborough, S 379, which court precedents bind tax administration; Bible, with Cannon of Nevada, S 396, another district judge for Nevada; Clark of Pennsylvania, with Scott of Pennsylvania, S 403, more circuit and district judges; Talmadge, with Ellender, S 409, qualifications for Supreme Court justices; Talmadge, with Ellender, S 410, a hearing for litigants in cases the Supreme Court reviews; Talmadge, with Ellender, S 411, on federal court injunctions and punishment of disobedience; Talmadge, with Ellender, S 412, on the jurisdiction of federal courts.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 209. Names: Butler, Bush, Keating, Sparkman, Humphrey, Morse of Oregon, Bible, Randolph, Bartlett, Williams of New Jersey, Cooper, Scott of Pennsylvania, Prouty, Gruening, Yarborough, Cannon of Nevada, Clark of Pennsylvania, Talmadge, Ellender.'
+    tags: [name:butler-john-m, name:bush-prescott-s, name:keating-kenneth-b, name:sparkman-john, name:humphrey-hubert-h, name:morse-wayne, name:bible-alan-h, name:randolph-jennings, name:bartlett-edward-l, name:williams-harrison-a-jr, name:cooper-john-sherman, name:scott-hugh-d-jr, name:prouty-winston-l, name:gruening-ernest, name:yarborough-ralph, name:cannon-howard-w, name:clark-joseph-s, name:talmadge-herman-e, name:ellender-allen-j]
+  - id: cal.1961-01-09.court-4
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: court
+    also: [congress]
+    c: 'House judiciary bills introduced, as CQ lists them. Jan. 9: Aspinall, HR 2205, to amend the act of June 13, 1930; Celler, HR 2226, more circuit and district judges; Cramer, HR 2234, two more judges for the southern district of Florida; Davis of Tennessee, HR 2235, another judge for western Tennessee; Lane, HR 2252, suits against federal employees for driving on duty; Morris, HR 2268, another judge for New Mexico. Jan. 12: Granahan, HR 2425, on mailing obscene matter to minors; Wallhauser, HR 2426, like HR 2425; Broomfield, HR 2459, humane trapping on federal lands and waters; Cohelan, HR 2463, a new eastern division of the Northern California court; Hardy, HR 2482, continuances for State legislators in district court; George Miller, HR 2499, like HR 2463; Monagan, HR 2503, court sessions at Bridgeport, Hartford, New Haven and Waterbury; Monagan, HR 2504, two more judges for Connecticut; Saund, HR 2523, a new southern judicial district of Imperial and San Diego counties; Sibal, HR 2575, district court terms at Bridgeport; Sibal, HR 2576, like HR 2504; Utt, HR 2584, like HR 2523; Willis, HR 2597, to codify recent military law.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 209. Names: Aspinall, Celler, Cramer, Davis of Tennessee, Lane, Morris, Granahan, Wallhauser, Broomfield, Cohelan, Hardy, George Miller, Monagan, Saund, Sibal, Utt, Willis.'
+    tags: [name:aspinall-wayne-n, name:celler-emanuel, name:cramer-william-c, name:davis-clifford, name:lane-thomas-j, name:morris-thomas-g, name:granahan-kathryn-ohay, name:wallhauser-george-m, name:broomfield-william-s, name:cohelan-jeffery, name:hardy-porter-jr, name:miller-george-p, name:monagan-john-s, name:saund-dalip-s, name:sibal-abner-w, name:utt-james-b, name:willis-edwin-e]
+  - id: cal.1961-01-09.congress-6
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: congress
+    c: 'Commemorative bills introduced, as CQ lists them. Jan. 9: Keating, S J Res 24, an Interfaith Day in September; Cederberg, HR 2219, a stamp honoring pioneer lumberjacks; Cederberg, HR 2221, a half dollar honoring pioneer lumbermen; Stratton, HR 2324, certain national holidays on Mondays; McCormack, H J Res 110, a George Washington Carver Commemorative Commission; Jensen, H J Res 113, like H J Res 110; Stratton, H J Res 117, a National Children''s Day in October. Jan. 10: Javits, with Aiken, Bush, Cotton, Fong, Keating, Kuchel, Miller of Iowa, Saltonstall and Scott of Pennsylvania, S J Res 27, May as Senior Citizens Month. Jan. 12: Lane, HR 2430, the new Boston federal building for Edith Nourse Rogers; Lane, HR 2431, Signers for Freedom stamps; Addonizio, HR 2448, October 12 a legal holiday; Anfuso, HR 2452, presidential and congressional election day a legal holiday; Donohue, HR 2473, Philbin, HR 2509, like HR 2431; Rains, HR 2564, a stamp honoring Sequoyah; Addonizio, H J Res 118, Arbor Day in April; Morse of Massachusetts, H J Res 131, the Bedford veterans'' hospital for Edith Nourse Rogers; Rains, H J Res 132, a National Children''s Day; Rains, H Con Res 80, a National Day of Prayer for a cancer cure. Jan. 13: Javits, with Keating, S J Res 29, Alexander Hamilton''s house a national monument.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 209. Names: Keating, Cederberg, Stratton, McCormack, Jensen, Javits, Aiken, Bush, Cotton, Fong, Kuchel, Miller of Iowa, Saltonstall, Scott of Pennsylvania, Lane, Addonizio, Anfuso, Donohue, Philbin, Rains, Morse of Massachusetts. Check: CQ gives the number H.J. Res. 132 both to Rains on public schools and to Rains on a National Children''s Day.'
+    tags: [name:keating-kenneth-b, name:cederberg-elford-a, name:stratton-samuel-s, name:mccormack-john-w, name:jensen-benton-f, name:javits-jacob-k, name:aiken-george-d, name:bush-prescott-s, name:cotton-norris-h, name:fong-hiram-l, name:kuchel-thomas-h, name:miller-jack-r, name:saltonstall-leverett, name:scott-hugh-d-jr, name:lane-thomas-j, name:addonizio-hugh-j, name:anfuso-victor-l, name:donohue-harold-d, name:philbin-philip-j, name:rains-albert-m, name:morse-frank-b, ok:name-untagged]
+  - id: cal.1961-01-09.defense-4
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: defense
+    also: [congress, antisubversion]
+    c: 'Military bills introduced, as CQ lists them. Jan. 9: Cederberg, HR 2222, land in Grayling Township to Michigan for the National Guard; Healey, HR 2241, Herlong, HR 2243, like HR 193; Shelley, HR 2290, like HR 1167; Smith of California, HR 2302, penalties for Communist Party membership and immunity for compelled testimony; Smith of Mississippi, HR 2322, leave for servicemen on a close relative''s critical illness or death; Westland, HR 2328, like HR 250. Jan. 11: Magnuson of Washington, with Jackson, S 364, to repeal an act of Feb. 18, 1896. Jan. 12: Farbstein, HR 2418, more competition in military procurement; Merrow, HR 2436, $90 a month subsistence for senior ROTC members; Celler, HR 2461, like HR 708; Celler, HR 2462, like HR 193. Jan. 13: Goldwater, with Hickenlooper, Morse of Oregon, Curtis of Nebraska, Holland of Florida, Sparkman, Bridges, Schoeppel, McClellan, Scott of Pennsylvania, Humphrey, Wiley, Prouty, Cooper, Cotton, Javits, Kuchel, Morton, Bennett of Utah, Hruska, Church of Idaho, McCarthy, Butler, Bartlett and Fong, S 401, to equalize the pay of retired servicemen.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 209, 210. Names: Cederberg, Healey, Herlong, Shelley, Smith of California, Smith of Mississippi, Westland, Magnuson of Washington, Jackson, Farbstein, Merrow, Celler, Goldwater, Hickenlooper, Morse of Oregon, Curtis of Nebraska, Holland of Florida, Sparkman, Bridges, Schoeppel, McClellan, Scott of Pennsylvania, Humphrey, Wiley, Prouty, Cooper, Cotton, Javits, Kuchel, Morton, Bennett of Utah, Hruska, Church of Idaho, McCarthy, Butler, Bartlett, Fong.'
+    tags: [name:cederberg-elford-a, name:healey-james-c, name:herlong-a-sydney-jr, name:shelley-john-f, name:smith-h-allen, name:smith-frank-e, name:westland-alfred-j, name:magnuson-warren-g, name:jackson-henry-m, name:farbstein-leonard, name:merrow-chester-e, name:celler-emanuel, name:goldwater-barry-m, name:hickenlooper-bourke-b, name:morse-wayne, name:curtis-carl-t, name:holland-spessard-l, name:sparkman-john, name:bridges-henry-s, name:schoeppel-andrew-f, name:mcclellan-john-l, name:scott-hugh-d-jr, name:humphrey-hubert-h, name:wiley-alexander, name:prouty-winston-l, name:cooper-john-sherman, name:cotton-norris-h, name:javits-jacob-k, name:kuchel-thomas-h, name:morton-thruston-b, name:bennett-wallace-f, name:hruska-roman-l, name:church-frank, name:mccarthy-eugene-j, name:butler-john-m, name:bartlett-edward-l, name:fong-hiram-l]
+  - id: cal.1961-01-09.conservation
+    when: Jan. 9–13
+    date: '1961-01-09'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Senate land bills introduced, as CQ lists them. Jan. 9: Capehart, S 283, property to Brigham Young University. Jan. 11: Gruening, S 353, to withdraw public land in Alaska''s Ladd-Eielson area for the Army, by request; Gruening, S 354, to withdraw land east of Fairbanks for a Nike range; Gruening, S 355, to withdraw land in the Big Delta area for Fort Greely; Gruening, S 356, to withdraw land in the Granite Creek area for Fort Greely; Gruening, S 357, to reserve land in the Campbell Creek area for Fort Richardson; McGee, with Hickey, S 358, a patent to lands in Powell for the Shoshone Irrigation District; Butler, S 359, to reconvey a tract at College Park to Maryland. Jan. 13: Curtis of Nebraska, S 385, to exchange lands in Rocky Mountain National Park; Byrd of West Virginia, with Randolph, S 389, land to a West Virginia development corporation; Randolph, S 392, property to the Morgantown Ordnance Works; Hill, with Sparkman and Stennis, S 406, seaward boundaries for Alabama, Mississippi and Louisiana.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 210. Names: Capehart, Gruening, McGee, Hickey, Butler, Curtis of Nebraska, Byrd of West Virginia, Randolph, Hill, Sparkman, Stennis.'
+    tags: [name:capehart-homer-e, name:gruening-ernest, name:mcgee-gale-w, name:hickey-john-j, name:butler-john-m, name:curtis-carl-t, name:byrd-robert-c, name:randolph-jennings, name:hill-lister, name:sparkman-john, name:stennis-john-c, ok:name-untagged]
+  - id: cal.1961-01-09.conservation-2
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'House land bills introduced, as CQ lists them. Jan. 9: Hébert, HR 2242, property to Plaquemines Parish; Johnson of California, HR 2249, property to Trinity County, California; Johnson of California, HR 2250, land in Lassen County to Susanville; Lennon, HR 2254, surplus property to Cumberland County, North Carolina; Rhodes of Arizona, HR 2277, property to Phoenix; Rivers of Alaska, HR 2279, to withdraw Alaska''s Granite Creek land for the Army at Fort Greely, by request; Rivers of Alaska, HR 2280, to withdraw land east of Fairbanks for a Nike range; Rivers of Alaska, HR 2281, to reserve land in the Campbell Creek area for Fort Richardson; Rivers of Alaska, HR 2282, to withdraw land in the Ladd-Eielson area as a training site; Rivers of Alaska, HR 2283, to withdraw land in the Big Delta area for Fort Greely; Westland, HR 2329, land for a road into the Ozette Lake region. Jan. 12: Harrison of Wyoming, HR 2540, a patent to lands in Powell for the Shoshone Irrigation District; Morris, HR 2551, to waive Enabling Act limits on New Mexico land sales; Rains, HR 2562, to convey retained federal interest in Attalla school lands; Selden, HR 2574, like HR 4.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 210. Names: Hébert, Johnson of California, Lennon, Rhodes of Arizona, Rivers of Alaska, Westland, Harrison of Wyoming, Morris, Rains, Selden.'
+    tags: [name:hebert-felix-e, name:johnson-harold-t, name:lennon-alton-a, name:rhodes-john-j, name:rivers-ralph-j, name:westland-alfred-j, name:harrison-william-henry, name:morris-thomas-g, name:rains-albert-m, name:selden-armistead-i-jr, ok:name-untagged]
+  - id: cal.1961-01-09.conservation-3
+    when: Jan. 9–11
+    date: '1961-01-09'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Senate resources and public works bills introduced, as CQ lists them. Jan. 9: Burdick, with Young of North Dakota, S 230, on the Garrison Diversion Unit; Engle, with Bartlett, Bible, Burdick, Byrd of West Virginia, Cannon of Nevada, Carroll, Case of South Dakota, Chavez, Church of Idaho, Cooper, Gruening, Hart, Humphrey, Jackson, Kefauver, Long of Hawaii, Long of Missouri, Magnuson of Washington, McCarthy, Metcalf, Moss of Utah, Morse of Oregon, Neuberger, Randolph, Sparkman, Symington, Williams of New Jersey, Yarborough, Young of North Dakota and Young of Ohio, S 239, a national policy on natural resources; Capehart, S 282, a national cemetery at Fort Douglas, Utah; Allott, with Carroll, S 284, to build the Fryingpan-Arkansas project. Jan. 10: Bush, S 290, to build the Ansonia-Derby project on the Naugatuck; Beall, S 299, a Washington monument at Fort Cumberland; Kuchel, with Engle, S 307, beach erosion control in San Diego County; Morse of Oregon, with Neuberger, S 308, the upper Baker reclamation project; Church of Idaho, with Neuberger and Engle, S 323, to conserve fish spawning areas on the Salmon River; Morse of Oregon, with Neuberger and Magnuson of Washington, S 325, a water pollution research laboratory in the Pacific Northwest. Jan. 11: Symington, with Long of Missouri, S 360, a Pershing memorial in Washington; Magnuson of Washington, S 365, more storage at Bumping Lake Reservoir; Magnuson of Washington, S 366, a Pig War National Monument; Bush, with Bridges, Cotton, Dodd, Muskie, Pastore, Pell, Saltonstall and Smith of Massachusetts, S 374, consent to a Northeastern water compact.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 210. Names: Burdick, Young of North Dakota, Engle, Bartlett, Bible, Byrd of West Virginia, Cannon of Nevada, Carroll, Case of South Dakota, Chavez, Church of Idaho, Cooper, Gruening, Hart, Humphrey, Jackson, Kefauver, Long of Hawaii, Long of Missouri, Magnuson of Washington, McCarthy, Metcalf, Moss of Utah, Morse of Oregon, Neuberger, Randolph, Sparkman, Symington, Williams of New Jersey, Yarborough, Young of Ohio, Capehart, Allott, Bush, Beall, Kuchel, Bridges, Cotton, Dodd, Muskie, Pastore, Pell, Saltonstall, Smith of Massachusetts.'
+    tags: [name:burdick-quentin-n, name:young-milton-r, name:engle-clair, name:bartlett-edward-l, name:bible-alan-h, name:byrd-robert-c, name:cannon-howard-w, name:carroll-john-a, name:case-francis-h, name:chavez-dennis, name:church-frank, name:cooper-john-sherman, name:gruening-ernest, name:hart-philip-a, name:humphrey-hubert-h, name:jackson-henry-m, name:kefauver-estes, name:long-oren-e, name:long-edward-v, name:magnuson-warren-g, name:mccarthy-eugene-j, name:metcalf-lee-w, name:moss-frank-e, name:morse-wayne, name:neuberger-maurine-b, name:randolph-jennings, name:sparkman-john, name:symington-william-s, name:williams-harrison-a-jr, name:yarborough-ralph, name:young-stephen-m, name:capehart-homer-e, name:allott-gordon-l, name:bush-prescott-s, name:beall-james-g, name:kuchel-thomas-h, name:bridges-henry-s, name:cotton-norris-h, name:dodd-thomas-j, name:muskie-edmund-s, name:pastore-john-o, name:pell-claiborne-d, name:saltonstall-leverett, name:smith-benjamin-a-ii]
+  - id: cal.1961-01-09.conservation-4
+    when: Jan. 9
+    date: '1961-01-09'
+    place: washington
+    thread: conservation
+    also: [congress, transportation]
+    c: 'House resources and public works bills introduced, as CQ lists them. Jan. 9: Aspinall, HR 2202, a Water Resources Commission; Aspinall, HR 2203, to exchange property in Rocky Mountain National Park; Aspinall, HR 2204, more time for the Outdoor Recreation Resources Review Commission; Aspinall, HR 2206, to build the Fryingpan-Arkansas project; Chenoweth, HR 2207, Rogers of Colorado, HR 2208, Dominick, HR 2209, like HR 2206; Nygaard, HR 2270, water and sewage works for Medora; Nygaard, HR 2271, provisions for the Garrison Diversion Unit; O''Neill, HR 2273, to repay States for certain free and toll roads on the Interstate System; Powell, HR 2276, to study siting federal courts near the Supreme Court; Rooney, HR 2285, like HR 2273; Saylor, HR 2287, like HR 2202; Short, HR 2295, like HR 2270; Short, HR 2296, like HR 2271; Siler, HR 2229, on leases for recreation in reservoir areas; Smith of Mississippi, HR 2320, Interior approval of highway takings of historic lands; Thompson of Texas, HR 2325, to build the Columbus Bend project in Texas; Van Zandt, HR 2326, national cemeteries in Pennsylvania; Baring, H Res 93, the sense of the House on Commerce''s running of the highway program.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 211. Names: Aspinall, Chenoweth, Rogers of Colorado, Dominick, Nygaard, O''Neill, Powell, Rooney, Saylor, Short, Siler, Smith of Mississippi, Thompson of Texas, Van Zandt, Baring. Check: CQ gives Siler''s bill the number H.R. 2229, which it also gives Church''s railroad retirement bill.'
+    tags: [name:aspinall-wayne-n, name:chenoweth-john-e, name:rogers-byron-g, name:dominick-peter-h, name:nygaard-hjalmar-c, name:oneill-thomas-p-jr, name:powell-adam-clayton-jr, name:rooney-john-j, name:saylor-john-p, name:short-don-l, name:siler-eugene, name:smith-frank-e, name:thompson-clark-w, name:van-zandt-james-e, name:baring-walter-s-jr]
+  - id: cal.1961-01-09.economy-4
+    when: Jan. 9–11
+    date: '1961-01-09'
+    place: washington
+    thread: economy
+    also: [congress, trade]
+    c: 'Senate economic policy bills introduced, as CQ lists them. Jan. 9: Dirksen, with Hickenlooper, Wiley, Hruska, Cotton, Dworshak, Bush, Keating, Aiken, Prouty, Bennett of Utah, Scott of Pennsylvania, Bridges, Saltonstall, Schoeppel, Smith of Maine, Case of New Jersey and Carlson, S J Res 25, a commission on foreign trade''s effect on business; Hartke, S J Res 32, a commission on the Federal Communications Commission and spectrum allocation. Jan. 11: Magnuson of Washington, S 362, a separate yearly session for appropriations and a calendar fiscal year.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 211. Names: Dirksen, Hickenlooper, Wiley, Hruska, Cotton, Dworshak, Bush, Keating, Aiken, Prouty, Bennett of Utah, Scott of Pennsylvania, Bridges, Saltonstall, Schoeppel, Smith of Maine, Case of New Jersey, Carlson, Hartke, Magnuson of Washington.'
+    tags: [name:dirksen-everett, name:hickenlooper-bourke-b, name:wiley-alexander, name:hruska-roman-l, name:cotton-norris-h, name:dworshak-henry-c, name:bush-prescott-s, name:keating-kenneth-b, name:aiken-george-d, name:prouty-winston-l, name:bennett-wallace-f, name:scott-hugh-d-jr, name:bridges-henry-s, name:saltonstall-leverett, name:schoeppel-andrew-f, name:smith-margaret-chase, name:case-clifford-p, name:carlson-frank, name:hartke-rupert-v, name:magnuson-warren-g]
+  - id: cal.1961-01-09.economy-2
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: economy
+    also: [congress, trade]
+    c: 'House economic policy bills introduced, as CQ lists them. Jan. 9: Baring, HR 2211, Baring, HR 2212, like HR 334; Baring, HR 2213, to retire the public debt; Cederberg, HR 2225, that federal contractors name subcontractors and prices; Flood, HR 2236, a secondary market for industrial mortgages in depressed areas; Mahon, HR 2261, on trademarks and unfair competition; O''Neill, HR 2274, higher priority for wages and benefits in bankruptcy; Smith of Mississippi, HR 2314, to retire debt by the yearly growth in national product; Stratton, HR 2323, that advertising of East German goods say so; Baring, H Con Res 52, the sense of Congress on paying the national debt. Jan. 12: Anfuso, HR 2392, a Customs Enforcement Division against smuggling; Broomfield, HR 2403, federal guarantees for State and city sanitary bonds; Devine, HR 2471, at least 10 percent of net receipts to cut the debt; Morgan, HR 2548, plans to keep a high level of prosperity; Rains, HR 2560, reports on dispersing industry under the Defense Production Act; Rains, HR 2571, federal mutual savings banks; Rivers of Alaska, HR 2573, a higher price for newly mined domestic gold.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 211, 212. Names: Baring, Cederberg, Flood, Mahon, O''Neill, Smith of Mississippi, Stratton, Anfuso, Broomfield, Devine, Morgan, Rains, Rivers of Alaska.'
+    tags: [name:baring-walter-s-jr, name:cederberg-elford-a, name:flood-daniel-j, name:mahon-george-h, name:oneill-thomas-p-jr, name:smith-frank-e, name:stratton-samuel-s, name:anfuso-victor-l, name:broomfield-william-s, name:devine-samuel-l, name:morgan-thomas-e, name:rains-albert-m, name:rivers-ralph-j]
+  - id: cal.1961-01-09.labor
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: labor
+    also: [congress]
+    c: 'Labor bills introduced, as CQ lists them. Jan. 9: Neuberger, with Morse of Oregon, Kefauver, Humphrey, Yarborough and Proxmire, S 243, to ban age discrimination by federal contractors; Dirksen, S 256, to amend the Fair Labor Standards Act; Baring, HR 2215, to ban age discrimination by federal contractors. Jan. 11: Humphrey, with Javits, S 346, to let unions that admit other workers be certified for guards; Javits, S 350, to ban age discrimination in employment; Javits, S 351, to end age discrimination by federal and District contractors. Jan. 12: Addonizio, HR 2376, like HR 165; Dingell, HR 2411, to amend section 8(b)(4) of the National Labor Relations Act; Dingell, HR 2412, like HR 13; Dingell, HR 2413, to make age discrimination an unfair labor practice; Halpern, HR 2479, like HR 247; Halpern, HR 2480, to end age discrimination by federal and District contractors; Rabaut, HR 2514, wage-law coverage for large retail and service firms and a $1.25 minimum; Ostertag, H Con Res 79, the sense of Congress on discrimination against older workers.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 212. Names: Neuberger, Morse of Oregon, Kefauver, Humphrey, Yarborough, Proxmire, Dirksen, Baring, Javits, Addonizio, Dingell, Halpern, Rabaut, Ostertag.'
+    tags: [name:neuberger-maurine-b, name:morse-wayne, name:kefauver-estes, name:humphrey-hubert-h, name:yarborough-ralph, name:proxmire-william, name:dirksen-everett, name:baring-walter-s-jr, name:javits-jacob-k, name:addonizio-hugh-j, name:dingell-john-d, name:halpern-seymour, name:rabaut-louis-c, name:ostertag-harold-c]
+  - id: cal.1961-01-09.transportation-2
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'House transportation bills introduced, as CQ lists them. Jan. 9: Lennon, HR 2255, on allocating funds under an act of 1939; Shelley, HR 2291, on approving bids of Pacific coast shipbuilders; Shelley, HR 2292, disenrollment certificates for some wartime Coast Guard Reserve members; Siler, HR 2297, to ban interstate carriage of liquor advertisements; Smith of Mississippi, HR 2308, on applying the Ship Mortgage Act. Jan. 12: Harris, HR 2429, to ban damaging interstate freight shipments; Bonner, HR 2457, on ship reconstruction subsidies; Bonner, HR 2458, that certain vessel funds be spent only through the Commerce Secretary; Cunningham, HR 2467, to assure an adequate supply of railroad freight cars; Harris, HR 2483, State registration of interstate motor carriers; Lennon, HR 2488, to license independent ocean freight forwarders; Tollefson, HR 2530, like HR 2457; Aspinall, HR 2534, like HR 2467; Pucinski, HR 2559, an Urban Mass Transportation Act; Vanik, HR 2586, housing agency aid for urban mass transit.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 212. Names: Lennon, Shelley, Siler, Smith of Mississippi, Harris, Bonner, Cunningham, Tollefson, Aspinall, Pucinski, Vanik.'
+    tags: [name:lennon-alton-a, name:shelley-john-f, name:siler-eugene, name:smith-frank-e, name:harris-oren, name:bonner-herbert-c, name:cunningham-glenn-c, name:tollefson-thor-c, name:aspinall-wayne-n, name:pucinski-roman-c, name:vanik-charles-a]
+  - id: cal.1961-01-09.economy-3
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'House tax bills introduced, as CQ lists them. Jan. 9: Alger, HR 2200, scheduled cuts in personal and corporate income taxes; Baring, HR 2214, like HR 244; Boggs of Louisiana, HR 2217, tax treatment of property Cuba seized; Church of Illinois, HR 2233, on water soluble cutting oils; Herlong, HR 2244, on deducting gifts to charities that give to other charities; Herlong, HR 2245, to defer income from service contracts; Lennon, HR 2256, to tax cigarettes made with tobacco substitutes; Lipscomb, HR 2257, a Commission on Federal Taxation; McIntire, HR 2259, like HR 2; Nelsen, HR 2269, like HR 233; Rogers of Florida, HR 2284, deductions for providing or getting higher education; Siler, HR 2301, an import tax on natural gas; Smith of California, HR 2303, like HR 346; Smith of Mississippi, HR 2311, to exempt some licensed nonbeverage makers from the spirits tax; Smith of Mississippi, HR 2313, to repeal the excise tax on rebuilt auto parts; Smith of Mississippi, HR 2316, on tax liens against mechanics'' liens; Smith of Mississippi, HR 2317, to exempt nonprofit hospitals from communications and transport taxes. Jan. 12: Addonizio, HR 2383, an extra exemption for the physically handicapped; Addonizio, HR 2384, like HR 79; Addonizio, HR 2386, the extra age exemption at 62 for women; Ashley, HR 2398, fast write-off of pollution treatment works; Dingell, HR 2408, like HR 485; Dingell, HR 2409, like HR 277; Dingell, HR 2410, like HR 554; Riehlman, HR 2440, like HR 2245.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 213. Names: Alger, Baring, Boggs of Louisiana, Church of Illinois, Herlong, Lennon, Lipscomb, McIntire, Nelsen, Rogers of Florida, Siler, Smith of California, Smith of Mississippi, Addonizio, Ashley, Dingell, Riehlman.'
+    tags: [name:alger-bruce-r, name:baring-walter-s-jr, name:boggs-hale, name:church-marguerite-s, name:herlong-a-sydney-jr, name:lennon-alton-a, name:lipscomb-glenard-p, name:mcintire-clifford-g, name:nelsen-ancher, name:rogers-paul-g, name:siler-eugene, name:smith-h-allen, name:smith-frank-e, name:addonizio-hugh-j, name:ashley-thomas-l, name:dingell-john-d, name:riehlman-roy-w]
+  - id: cal.1961-01-09.trade
+    when: Jan. 9–12
+    date: '1961-01-09'
+    place: washington
+    thread: trade
+    also: [congress, economy]
+    c: 'Tariff bills introduced, as CQ lists them. Jan. 9: Yarborough, S 244, duty-free entry of an electron microscope for a Dallas research institute; Keogh, HR 2251, on duty on certain caps under paragraph 1504; Siler, HR 2300, like HR 581; Lane, H Con Res 54, like H Con Res 4; Van Zandt, H Con Res 57, no more tariff cuts while the Trade Agreements Act runs. Jan. 12: McIntire, HR 2435, like HR 656; Daniels, HR 2469, duty-free electron microscope for Stevens Institute; Herlong, HR 2484, on marking imported articles and containers; Berry, H Con Res 73, Cederberg, H Con Res 74, Dorn, H Con Res 75, Mason, H Con Res 76, Whitener, H Con Res 77, like H Con Res 4.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 213. Names: Yarborough, Keogh, Siler, Lane, Van Zandt, McIntire, Daniels, Herlong, Berry, Cederberg, Dorn, Mason, Whitener.'
+    tags: [name:yarborough-ralph, name:keogh-eugene-j, name:siler-eugene, name:lane-thomas-j, name:van-zandt-james-e, name:mcintire-clifford-g, name:daniels-dominick-v, name:herlong-a-sydney-jr, name:berry-ellis-y, name:cederberg-elford-a, name:dorn-william-j, name:mason-noah-m, name:whitener-basil-l]
   - id: cal.1961-01-10.legislatures
     when: Jan. 10
     date: '1961-01-10'
@@ -8306,6 +8643,15 @@ entries:
     c: 'Eisenhower receives the Hoover Medal of four engineering societies at their Washington dinner, recalling American engineers'' work in the war: the Malta airfield, the Rhine bridge, Sergeant Culin''s hedgerow cutter.'
     n: 'Remarks Upon Receiving the Hoover Medal Award, [1960–61 Pub. Papers 906](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=958). [[w.cq-weekly-report]], Jan. 20, 1961, 105. Names: Eisenhower, Culin.'
     tags: [name:eisenhower-dwight-d, name:curtis-j-culin]
+  - id: cal.1961-01-10.transportation
+    when: Jan. 10–11
+    date: '1961-01-10'
+    place: washington
+    thread: transportation
+    also: [congress, cities-and-housing]
+    c: 'Senate transportation bills introduced, as CQ lists them. Jan. 10: Smathers, S 319, on long- and short-haul rail and water charges; Smathers, S 320, State registration of motor carriers in interstate commerce. Jan. 11: Williams of New Jersey, with Beall, Bible, Bridges, Bush, Clark of Pennsylvania, Dodd, Douglas, Engle, Gruening, Hartke, Humphrey, Javits, Keating, Kuchel, Long of Missouri, Morse of Oregon, Symington and Young of Ohio, S 345, housing agency aid to preserve urban mass transit; Lausche, S 348, proof of State tax claims settled before a motor carrier certificate moves; Magnuson of Washington, with Bartlett, S 367, medical care for some who serve aboard vessels.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 212. Names: Smathers, Williams of New Jersey, Beall, Bible, Bridges, Bush, Clark of Pennsylvania, Dodd, Douglas, Engle, Gruening, Hartke, Humphrey, Javits, Keating, Kuchel, Long of Missouri, Morse of Oregon, Symington, Young of Ohio, Lausche, Magnuson of Washington, Bartlett.'
+    tags: [name:smathers-george-a, name:williams-harrison-a-jr, name:beall-james-g, name:bible-alan-h, name:bridges-henry-s, name:bush-prescott-s, name:clark-joseph-s, name:dodd-thomas-j, name:douglas-paul-h, name:engle-clair, name:gruening-ernest, name:hartke-rupert-v, name:humphrey-hubert-h, name:javits-jacob-k, name:keating-kenneth-b, name:kuchel-thomas-h, name:long-edward-v, name:morse-wayne, name:symington-william-s, name:young-stephen-m, name:lausche-frank-j, name:magnuson-warren-g, name:bartlett-edward-l]
   - id: cal.1961-01-11.rules
     when: Jan. 11
     date: '1961-01-11'
@@ -8897,9 +9243,27 @@ entries:
     place: washington
     thread: transition-and-staff
     also: [economy]
-    c: 'Dillon before the Senate Finance Committee: no present intention of recommending a temporary tax cut; a task force''s proposal of discretionary presidential power to extend temporary cuts is most unusual and for Congress; tax reforms to be proposed by Apr. 1, with revised depreciation allowances he hopes; he holds stock in 12 corporations, his securities in a trust irrevocable while he holds office.'
-    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 109. Names: Dillon.'
+    c: 'Dillon before the Senate Finance Committee: no present intention of recommending a temporary tax cut; a task force''s proposal of discretionary presidential power to extend temporary cuts is most unusual and for Congress;{2} tax reforms to be proposed by Apr. 1, with revised depreciation allowances he hopes;{3} he holds stock in 12 corporations, his securities in a trust irrevocable while he holds office.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 109. [[w.cq-weekly-report]], Feb. 3, 1961, 179. Check: CQ (Feb. 3, 1961, 179) dates the statement to Senate Finance Jan. 13. Names: Dillon.'
+    src:
+      c: f9dcccd7
+      rows:
+        - 'w.cq-weekly-report Jan. 27, 1961, 109: 2, 3, 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 179: 3'
     tags: [name:dillon-c-douglas]
+  - id: cal.1961-01-11.conservation
+    when: Jan. 11–13
+    date: '1961-01-11'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'More Senate resources bills introduced, as CQ lists them. Jan. 11: Hartke, S 376, a Lincoln Boyhood National Memorial. Jan. 13: McGee, S 380, the Savery-Pot Hook reclamation project; Hayden, S 382, the middle Gila River project; Hayden, with Goldwater, S 383, to buy a mining claim on the Grand Canyon rim; Church of Idaho, with Dworshak, S 405, the Mann Creek reclamation project; Allott, S 413, public records of oil and gas leases; Allott, with Carroll, S 430, like S 380.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 211. Names: Hartke, McGee, Hayden, Goldwater, Church of Idaho, Dworshak, Allott, Carroll.'
+    tags: [name:hartke-rupert-v, name:mcgee-gale-w, name:hayden-carl, name:goldwater-barry-m, name:church-frank, name:dworshak-henry-c, name:allott-gordon-l, name:carroll-john-a]
   - id: cal.1961-01-12.program
     when: Jan. 12
     date: '1961-01-12'
@@ -9780,8 +10144,8 @@ entries:
     date: '1961-01-12'
     place: washington
     thread: congress
-    c: 'Senate measures with large blocs of sponsors, Jan. 3–12: Sparkman and 24, S. 2, small-business reinvestment deductions; McClellan and 21, S. 3, against federal preemption of state law; saline water (S. 22, 100, 109; 16); school milk (S. 146; 27); obscene materials commission (S. 162; 22); natural resources policy (S. 239; 31); Joint Committee on National Fuels Policy (S. Con. Res. 4; 26); Dirksen and 18, S. J. Res. 25, import study; urban mass transit loans, $100 million (S. 345; 19); Great White Fleet of hospital ships (S. 324; 28); wilderness (S. 174; 15); GI Bill to 1955–63 service (S. 349; 31). Republican area-redevelopment bills: Dirksen and nine, S. 56; Scott, S. 59.'
-    n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii. S. 1, Douglas''s area redevelopment bill: [[cal.1961-01-04.jobs-and-wages]]. Names: Sparkman, McClellan, Dirksen, Scott.'
+    c: 'Senate measures with large blocs of sponsors, Jan. 3–12: Sparkman and 24, S. 2, small-business reinvestment deductions; McClellan and 21, S. 3, against federal preemption of state law; saline water (S. 22, 100, 109; 16); school milk (S. 146; 27); obscene materials commission (S. 162; 22); natural resources policy (S. 239; 31); Joint Committee on National Fuels Policy (S. Con. Res. 4; 26); Dirksen and 18, S. J. Res. 25, import study; urban mass transit loans, $100 million (S. 345; 19); Great White Fleet of hospital ships (S. 324; 28); wilderness (S. 174; 15); GI Bill to 1955–63 service (S. 349; 31). Republican area-redevelopment bills: Dirksen and nine, S. 9; Scott, S. 6.'
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii (it prints the Republican bills as S. 56 and 59; its list of Jan. 27, 141, and its article of Feb. 3, 189, have S. 9 and S. 6). S. 1, Douglas''s area redevelopment bill: [[cal.1961-01-04.jobs-and-wages]]. Names: Sparkman, McClellan, Dirksen, Scott.'
     tags: [name:sparkman-john, name:mcclellan-john-l, name:dirksen-everett, name:scott-hugh-d-jr]
   - id: cal.1961-01-12.congress-3
     when: By Jan. 12
@@ -9940,6 +10304,51 @@ entries:
     c: The Arkansas Senate approves the Mays redistricting bill.
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 113. Names: Mays.'
     tags: [name:raymond-mays, state:ar]
+  - id: cal.1961-01-12.social-security
+    when: Jan. 12
+    date: '1961-01-12'
+    place: washington
+    thread: social-security
+    also: [congress, welfare, veterans]
+    c: 'More House social security and welfare bills introduced, as CQ lists them. Jan. 12: Lindsay, HR 2434, to raise allowed earnings from $1,200 to $2,500; Roberts, HR 2443, hospital insurance for the insured aged, their dependents and survivors and the disabled; Cunningham, HR 2466, safety rules and training under the Federal Employees'' Compensation Act; Dingell, HR 2472, Kowalski, HR 2486, McDowell, HR 2495, Rabaut, HR 2510, Slack, HR 2528, Monagan, HR 2547, Morris, HR 2550, like HR 5; Moorhead, HR 2507, disabled women''s widow''s benefits before retirement age; Rabaut, HR 2512, like HR 1266; Rabaut, HR 2519, like HR 449; Roberts, HR 2521, child''s benefits to 22 for students; Seely-Brown, HR 2524, like HR 2231; Matthews, HR 2544, widow''s benefits at any age for the permanently and totally disabled; Matthews, HR 2545, like HR 527; Rains, HR 2561, like HR 254; Rains, HR 2563, that railroad retirement benefits not count as income for veterans'' non-service disability pensions; Rains, HR 2566, allowed earnings from $1,200 to $3,000.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 205, 206. Names: Lindsay, Roberts, Cunningham, Dingell, Kowalski, McDowell, Rabaut, Slack, Monagan, Morris, Moorhead, Seely-Brown, Matthews, Rains.'
+    tags: [name:lindsay-john-v, name:roberts-kenneth-a, name:cunningham-glenn-c, name:dingell-john-d, name:kowalski-frank, name:mcdowell-harris-b-jr, name:rabaut-louis-c, name:slack-john-m-jr, name:monagan-john-s, name:morris-thomas-g, name:moorhead-william-s, name:seely-brown-horace-jr, name:matthews-donald-r, name:rains-albert-m]
+  - id: cal.1961-01-12.cities-and-housing
+    when: Jan. 12
+    date: '1961-01-12'
+    place: washington
+    thread: cities-and-housing
+    also: [congress]
+    c: 'Housing bills introduced, as CQ lists them. Jan. 12: Farbstein, HR 2419, that rental and cooperative housing in urban renewal areas be designed for middle incomes.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 206. Names: Farbstein.'
+    tags: [name:farbstein-leonard]
+  - id: cal.1961-01-12.conservation
+    when: Jan. 12
+    date: '1961-01-12'
+    place: washington
+    thread: conservation
+    also: [congress, transportation]
+    c: 'More House resources and public works bills introduced, as CQ lists them. Jan. 12: Farbstein, HR 2420, Powell, HR 2439, Riehlman, HR 2442, like HR 2273; Farbstein, HR 2421, to bar federal approval and money for the Lower Manhattan Expressway; Fino, HR 2422, Riehlman, HR 2441, Ray, HR 2572, like HR 768; Merrow, HR 2437, consent to a northeastern water compact; Poage, HR 2438, local agencies'' interest in federal reservoirs they helped finance; Bailey, HR 2453, a national cemetery near Oak Hill, West Virginia; Denton, HR 2470, a Lincoln Boyhood National Memorial; Hagen, HR 2478, Moss of California, HR 2508, Sisk, HR 2526, like HR 899; Montoya, HR 2506, approval of the Navajo irrigation and San Juan-Chama projects; Rabaut, HR 2511, grants for public works to employ the jobless; Williams of Mississippi, HR 2532, to consolidate Vicksburg National Military Park; Aspinall, HR 2533, the Savery-Pot Hook project; Berry, HR 2535, to amend an act of 1934; Harrison of Wyoming, HR 2539, like HR 2533; Morris, HR 2552, the Navajo irrigation and San Juan-Chama projects; Moss of California, HR 2553, to add Yolo County to the Sacramento canals unit; Walter, HR 2589, a study of more cemeteries in Pennsylvania; Walter, HR 2590, national cemeteries in Pennsylvania; Barrett, HR 2591, Fenton, HR 2592, Holland of Pennsylvania, HR 2593, Milliken, HR 2594, Morgan, HR 2595, Whalley, HR 2596, like HR 2590; Tollefson, H J Res 135, a hotel in Mount Rainier National Park.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 211. Names: Farbstein, Powell, Riehlman, Fino, Ray, Merrow, Poage, Bailey, Denton, Hagen, Moss of California, Sisk, Montoya, Rabaut, Williams of Mississippi, Aspinall, Berry, Harrison of Wyoming, Morris, Walter, Barrett, Fenton, Holland of Pennsylvania, Milliken, Morgan, Whalley, Tollefson.'
+    tags: [name:farbstein-leonard, name:powell-adam-clayton-jr, name:riehlman-roy-w, name:fino-paul-a, name:ray-john-h, name:merrow-chester-e, name:poage-william-r, name:bailey-cleveland-m, name:denton-winfield-k, name:hagen-harlan-f, name:moss-john-e, name:sisk-bernice-f, name:montoya-joseph-m, name:rabaut-louis-c, name:williams-john-b, name:aspinall-wayne-n, name:berry-ellis-y, name:harrison-william-henry, name:morris-thomas-g, name:walter-francis-e, name:barrett-william-a, name:fenton-ivor-d, name:holland-elmer-j, name:milliken-william-h-jr, name:morgan-thomas-e, name:whalley-john-i, name:tollefson-thor-c]
+  - id: cal.1961-01-12.economy-3
+    when: Jan. 12
+    date: '1961-01-12'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Commerce bills introduced, as CQ lists them. Jan. 12: Roberts, HR 2446, brake fluid specifications; Montoya, HR 2505, to stabilize small producers'' lead and zinc mining.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 212. Names: Roberts, Montoya.'
+    tags: [name:roberts-kenneth-a, name:montoya-joseph-m]
+  - id: cal.1961-01-12.economy-2
+    when: Jan. 12
+    date: '1961-01-12'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'More House tax bills introduced, as CQ lists them. Jan. 12: Roberts, HR 2444, a higher deduction for care of dependents; Andrews, HR 2450, Slack, HR 2527, Rains, HR 2570, like HR 346; Betts, HR 2456, equal retirement income credit; Cunningham, HR 2465, Lankford, HR 2487, like HR 2; Libonati, HR 2490, to amend the revenue act of 1939; Libonati, HR 2491, a $2,400 exemption for annuities and pensions; Lipscomb, HR 2493, like HR 2398; Lipscomb, HR 2494, a deduction for adoption expenses; Machrowicz, HR 2497, to aid small brewers against concentration; Marshall, HR 2498, withholding taxes for education; Rabaut, HR 2520, like HR 277; Ostertag, HR 2557, on States'' sales and use taxes on interstate business; Rains, HR 2567, no excise on cars given to schools for driver training; Rains, HR 2568, an extra exemption for supporting an invalid child; Rains, HR 2569, no gain recognized when property is involuntarily converted; Slack, HR 2577, like HR 336; Tollefson, HR 2582, gift tax refunds on community property divisions; Tollefson, HR 2583, like HR 2456; Utt, HR 2585, employment tax credits for successor employers; Walter, HR 2588, a deduction for gifts to nonprofit industrial development corporations.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 213. Names: Roberts, Andrews, Slack, Rains, Betts, Cunningham, Lankford, Libonati, Lipscomb, Machrowicz, Marshall, Rabaut, Ostertag, Tollefson, Utt, Walter.'
+    tags: [name:roberts-kenneth-a, name:andrews-george-w, name:slack-john-m-jr, name:rains-albert-m, name:betts-jackson-e, name:cunningham-glenn-c, name:lankford-richard-e, name:libonati-roland-v, name:lipscomb-glenard-p, name:machrowicz-thaddeus-m, name:marshall-fred, name:rabaut-louis-c, name:ostertag-harold-c, name:tollefson-thor-c, name:utt-james-b, name:walter-francis-e]
   - id: cal.1961-01-13.desegregation-schools-uga
     when: Jan. 13–16
     date: '1961-01-13'
@@ -10416,8 +10825,17 @@ entries:
     date: '1961-01-13'
     thread: jobs-and-wages
     also: [economy]
-    c: 'Labor Department: unemployment 4,540,000 in December, the most for the month since 1940, up 509,000 from November, three times the usual rise; 6.8 percent seasonally adjusted (6.3 in November). Employment fell 1.2 million to 66 million; a million out 15 weeks or more; 2,386,500 drew compensation.'
-    n: '[[w.cq-weekly-report]], Jan. 20, 1961, 70. Compensation up 423,900 over November: California 46,800, New York 39,100, Michigan 35,800, Illinois 34,900, Ohio 30,300, Pennsylvania 29,400. The drop in employment "sharper than usual" even allowing for 250,000 temporary election workers and 700,000 farm jobs; the 66 million about the number of December 1959. The million out 15 weeks or more were about 200,000 above December 1959, about half of them out over six months.'
+    c: 'Labor Department: unemployment 4,540,000 in December, the most for the month since 1940, up 509,000 from November, three times the usual rise;{2} 6.8 percent seasonally adjusted (6.3 in November).{3} Employment fell 1.2 million to 66 million; a million out 15 weeks or more; 2,386,500 drew compensation.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, 70. Compensation up 423,900 over November: California 46,800, New York 39,100, Michigan 35,800, Illinois 34,900, Ohio 30,300, Pennsylvania 29,400. The drop in employment "sharper than usual" even allowing for 250,000 temporary election workers and 700,000 farm jobs; the 66 million about the number of December 1959. The million out 15 weeks or more were about 200,000 above December 1959, about half of them out over six months. [[w.cq-weekly-report]], Feb. 3, 1961, 184.'
+    src:
+      c: a13ff32a
+      rows:
+        - 'w.cq-weekly-report Jan. 20, 1961, 70: 2, 3, 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 184: 3'
   - id: cal.1961-01-13.republican-party-congress-2
     when: Jan. 13
     date: '1961-01-13'
@@ -10452,6 +10870,22 @@ entries:
     c: 'Representative Norrell charges that Oren Harris drafted the Mays plan; Harris and Mays deny it. Norrell, 64, denies he may retire: "I am in the race to stay."'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 114. Names: Norrell, Harris, Mays. Check: the days of the denials of Harris and Mays.'
     tags: [name:norrell-william-f, name:harris-oren, name:raymond-mays, state:ar]
+  - id: cal.1961-01-13.congress
+    when: By Jan. 13
+    date: '1961-01-13'
+    place: washington
+    thread: congress
+    c: 'CQ''s tally of measures introduced in the 87th Congress from Jan. 3 through Jan. 13: in the Senate 431 bills, 32 joint, 6 concurrent and 41 simple resolutions, 510 in all; in the House 2,690, 136, 82 and 105, 3,013 in all.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 204. Check: the day.'
+  - id: cal.1961-01-13.economy-2
+    when: Jan. 13
+    date: '1961-01-13'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Senate tax bills introduced, as CQ lists them. Jan. 13: Sparkman, with Humphrey, Smathers, Morse of Oregon, Bible, Randolph, Engle, Bartlett, Williams of New Jersey, Javits, Cooper, Scott of Pennsylvania, Prouty, Gruening and Yarborough, S 378, new depreciation methods for used property; Randolph, S 391, a deduction for higher education tuition and fees; Kerr, S 397, a deduction for life insurers on accident and health premiums; Kerr, S 398, the banks'' treatment of certain securities losses for life insurers; Hartke, S 431, a $1,000 personal exemption.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 212, 213. Names: Sparkman, Humphrey, Smathers, Morse of Oregon, Bible, Randolph, Engle, Bartlett, Williams of New Jersey, Javits, Cooper, Scott of Pennsylvania, Prouty, Gruening, Yarborough, Kerr, Hartke.'
+    tags: [name:sparkman-john, name:humphrey-hubert-h, name:smathers-george-a, name:morse-wayne, name:bible-alan-h, name:randolph-jennings, name:engle-clair, name:bartlett-edward-l, name:williams-harrison-a-jr, name:javits-jacob-k, name:cooper-john-sherman, name:scott-hugh-d-jr, name:prouty-winston-l, name:gruening-ernest, name:yarborough-ralph, name:kerr-robert-s, name:hartke-rupert-v]
   - id: cal.1961-01-14.economy
     when: Jan. 14
     date: '1961-01-14'
@@ -11370,15 +11804,16 @@ entries:
     when: Jan. 16
     date: '1961-01-16'
     thread: economy
-    c: 'Eisenhower''s last budget, fiscal 1962: receipts $82.3 billion, expenditures $80.9 billion, a surplus of $1.5 billion.{1} Fiscal 1961''s surplus put at $79 million.{2} Fiscal 1961 is estimated at $79 billion of receipts and $78.9 billion of expenditures; 1962 spending is $1.9 billion above it and $4.3 billion above 1960''s; new obligational authority $80.9 billion, down from $82.1 billion.{3}'
-    n: 'Annual Budget Message to the Congress: Fiscal Year 1962, [1960–61 Pub. Papers 934](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=986). [[w.stein-fiscal-revolution-in-america]], 367 (the surplus); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 53 (Defense: $41.84 billion in new obligational authority); [[w.cq-weekly-report]], Jan. 20, 1961, 61, 63–64. To check: [[w.morgan-eisenhower-versus-the-spenders]]. See [[cal.1961-01-05.economy]]. Names: Eisenhower.'
+    c: 'Eisenhower''s last budget, fiscal 1962: receipts $82.3 billion, expenditures $80.9 billion, a surplus of $1.5 billion.{1} Fiscal 1961''s surplus put at $79 million.{2} Fiscal 1961 is estimated at $79 billion of receipts and $78.9 billion of expenditures; 1962 spending is $1.9 billion above it and $4.3 billion above 1960''s; new obligational authority $80.9 billion, down from $82.1 billion.{3} Eisenhower asks a "review" of depreciation: "More liberal and flexible depreciation" would offset high tax rates on investment and help long-range growth.{4}'
+    n: 'Annual Budget Message to the Congress: Fiscal Year 1962, [1960–61 Pub. Papers 934](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=986). [[w.stein-fiscal-revolution-in-america]], 367 (the surplus); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 53 (Defense: $41.84 billion in new obligational authority); [[w.cq-weekly-report]], Jan. 20, 1961, 61, 63–64. [[w.cq-weekly-report]], Feb. 3, 1961, 179. To check: [[w.morgan-eisenhower-versus-the-spenders]]. See [[cal.1961-01-05.economy]]. Names: Eisenhower.'
     src:
-      c: '30788789'
+      c: 651184c1
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=986: 1, 2'
         - 'w.stein-fiscal-revolution-in-america 367: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 53: 1'
         - 'w.cq-weekly-report Jan. 20, 1961, 61, 63–64: 3, 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 179: 4'
     tags: [name:eisenhower-dwight-d, budget:1962]
     time_range:
       - 1961-01-16T14:00Z
@@ -15403,6 +15838,21 @@ entries:
     c: 'Eisenhower accepts resignations: Robert E. Merriam, deputy assistant for intergovernmental relations; Hart H. Spiegel, chief counsel of Internal Revenue; F. A. Bantz, Under Secretary of the Navy; John P. Weitzel, Assistant Secretary of the Treasury; Fred G. Aandahl and Ross Leffler, Assistant Secretaries of the Interior.'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 137. Names: Eisenhower, Merriam, Spiegel, Bantz, Weitzel, Aandahl, Leffler.'
     tags: [name:eisenhower-dwight-d, name:merriam-robert-e, name:hart-h-spiegel, name:bantz-fred-a, name:weitzel-john-p, name:aandahl-fred-g, name:leffler-ross-l]
+  - id: cal.1961-01-18.congress-3
+    when: Jan. 18
+    date: '1961-01-18'
+    thread: congress
+    c: Udall resigns his House seat (Arizona, 2nd District) to be Secretary of the Interior; the House is then 261 Democrats, 174 Republicans, one vacancy and one seat in doubt.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177. Names: Udall.'
+    tags: [name:udall-stewart-l, state:az]
+  - id: cal.1961-01-18.jobs-and-wages
+    when: Jan. 18
+    date: '1961-01-18'
+    place: washington
+    thread: jobs-and-wages
+    c: 'Douglas opens his subcommittee''s hearings (Jan. 18, 19, 26) on S. 1, "an old and cherished friend": nearly 100 areas of chronic unemployment, national joblessness above 6 percent and in those areas nearly twice that, 15 percent or more in some 20 communities, and hundreds of poor rural counties holding 4 to 7 million more.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 189. Names: Douglas.'
+    tags: [name:douglas-paul-h]
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -16266,9 +16716,14 @@ entries:
     place: washington
     thread: rules
     also: [republican-party-congress]
-    c: The 27-member House Republican Policy Committee unanimously disapproves Rayburn's plan for "packing" the Rules Committee.
-    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 109. Names: Rayburn.'
-    tags: [name:rayburn-sam]
+    c: The 27-member House Republican Policy Committee unanimously disapproves Rayburn's plan for "packing" the Rules Committee.{1} It votes without hearing Curtis or his colleagues, and holds no hearings on their resolution in January.{2}
+    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 109. [[w.cq-weekly-report]], Feb. 3, 1961, 175. Names: Rayburn, Curtis.'
+    src:
+      c: f643abe8
+      rows:
+        - 'w.cq-weekly-report Jan. 27, 1961, 109: 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 175: 2'
+    tags: [name:rayburn-sam, name:curtis-thomas-b]
   - id: cal.1961-01-19.space-2
     when: Jan. 19
     date: '1961-01-19'
@@ -16372,7 +16827,7 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: 'Exchange of Greetings With Leaders of the Soviet Union, [1961 Pub. Papers 3](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=61) (Jan. 21, 1961). FRUS 1961–63, VI, docs. [3](https://history.state.gov/historicaldocuments/frus1961-63v06/d3), [4](https://history.state.gov/historicaldocuments/frus1961-63v06/d4); V, docs. [9](https://history.state.gov/historicaldocuments/frus1961-63v05/d9), [10](https://history.state.gov/historicaldocuments/frus1961-63v05/d10). [[w.dobrynin-in-confidence]], 43–44 (the message of greetings on the inauguration: a "radical improvement of relations"); [[w.department-of-state-bulletin]], [Feb. 13, 1961, 214–15](https://archive.org/details/departmentofstat441961unit/page/214/mode/1up). [[w.cq-weekly-report]], Jan. 27, 1961, 107. [[w.cq-weekly-report]], Jan. 27, 1961, iv. To check: [[w.beschloss-crisis-years]]; [[w.thompson-kremlinologist]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.taubman-khrushchev]]. See [[cal.1960-07-11.soviet-union]]. The release announced: [[cal.1961-01-25.press-and-broadcasting]]. Names: Khrushchev, Brezhnev, Thompson, Olmstead, McKone.'
+    n: 'Exchange of Greetings With Leaders of the Soviet Union, [1961 Pub. Papers 3](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=61) (Jan. 21, 1961). FRUS 1961–63, VI, docs. [3](https://history.state.gov/historicaldocuments/frus1961-63v06/d3), [4](https://history.state.gov/historicaldocuments/frus1961-63v06/d4); V, docs. [9](https://history.state.gov/historicaldocuments/frus1961-63v05/d9), [10](https://history.state.gov/historicaldocuments/frus1961-63v05/d10). [[w.dobrynin-in-confidence]], 43–44 (the message of greetings on the inauguration: a "radical improvement of relations"); [[w.department-of-state-bulletin]], [Feb. 13, 1961, 214–15](https://archive.org/details/departmentofstat441961unit/page/214/mode/1up). [[w.cq-weekly-report]], Jan. 27, 1961, 107. [[w.cq-weekly-report]], Jan. 27, 1961, iv. [[w.cq-weekly-report]], Feb. 3, 1961, 194 (the texts, called a Jan. 30 communication; CQ already reports them in its Jan. 27 issue). To check: [[w.beschloss-crisis-years]]; [[w.thompson-kremlinologist]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.taubman-khrushchev]]. See [[cal.1960-07-11.soviet-union]]. The release announced: [[cal.1961-01-25.press-and-broadcasting]]. Names: Khrushchev, Brezhnev, Thompson, Olmstead, McKone.'
     src:
       c: 22b14294
       rows:
@@ -16383,6 +16838,7 @@ entries:
         - 'w.department-of-state-bulletin [Feb. 13, 1961, 214–15]: 1, 3'
         - 'w.cq-weekly-report Jan. 27, 1961, 107: 1, 5'
         - 'w.cq-weekly-report Jan. 27, 1961, iv: 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 194: 1'
     tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:kennedy-john-f, name:thompson-llewellyn-e, name:olmstead-freeman-b, name:mckone-john-r, a:polity:ussr]
   - id: cal.1961-01-20.civil-rights-the-executive
     when: Jan. 20
@@ -20989,8 +21445,16 @@ entries:
     place: washington
     thread: economy
     also: [economy-gold]
-    c: Kennedy meets the committee on the U.S. economic position, Dillon present, and thanks it for an excellent report, which he found very useful. He expects it to improve public understanding of the recession, the gold outflow and the payments deficit, and to bring wide discussion of the measures to deal with them. The report's recommendations for positive action merit close attention.
-    n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 215](https://archive.org/details/departmentofstat441961unit/page/215/mode/1up) (White House press release of Jan. 25: "this afternoon"). See [[cal.1961-01-18.economy-2]]. Names: Kennedy, Dillon, Sproul, Blough, McCracken.'
+    c: Kennedy meets the committee on the U.S. economic position, Dillon present, and thanks it for an excellent report, which he found very useful.{2} He expects it to improve public understanding of the recession, the gold outflow and the payments deficit, and to bring wide discussion of the measures to deal with them. The report's recommendations for positive action merit close attention.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 215](https://archive.org/details/departmentofstat441961unit/page/215/mode/1up) (White House press release of Jan. 25: "this afternoon"). [[w.cq-weekly-report]], Feb. 3, 1961, 203. See [[cal.1961-01-18.economy-2]]. Names: Kennedy, Dillon, Sproul, Blough, McCracken.'
+    src:
+      c: 02e9156d
+      rows:
+        - 'https://archive.org/details/departmentofstat441961unit/page/215/mode/1up: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 203: 2'
     tags: [name:kennedy-john-f, name:dillon-c-douglas, name:allan-sproul, name:roy-blough, name:mccracken-paul-w]
     time_range:
       - 1961-01-25T17:00Z
@@ -21005,8 +21469,16 @@ entries:
     thread: testing
     follows:
       - cal.1961-01-25.press-and-broadcasting
-    c: 'At Kennedy''s direction the U.S. Disarmament Administration announces a panel of experts to review the technical considerations bearing on an agreement to end nuclear weapon tests. James B. Fisk, president of the Bell Telephone Laboratories, chairs. The members: Bethe, Betts, Harold Brown, Keeny, Latter, Loper, J. Carson Mark, Northrup, Panofsky, Press, Starbird and York. Observers come from interested departments and agencies.'
-    n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 215](https://archive.org/details/departmentofstat441961unit/page/215/mode/1up) (White House press release of Jan. 25). The order: after [[cal.1961-01-25.press-and-broadcasting]], Kennedy there: "Mr. Salinger will have a list of the names at the end of the conference" ([1961 Pub. Papers 8](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=66)). See [[cal.1961-01-25.press-and-broadcasting]]. Names: Kennedy, Fisk, Bethe, Betts, Harold Brown, Keeny, Latter, Loper, Mark, Northrup, Panofsky, Press, Starbird, York.'
+    c: 'At Kennedy''s direction the U.S. Disarmament Administration announces a panel of experts to review the technical considerations bearing on an agreement to end nuclear weapon tests.{2} James B. Fisk, president of the Bell Telephone Laboratories, chairs. The members: Bethe, Betts, Harold Brown, Keeny, Latter, Loper, J. Carson Mark, Northrup, Panofsky, Press, Starbird and York. Observers come from interested departments and agencies.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 215](https://archive.org/details/departmentofstat441961unit/page/215/mode/1up) (White House press release of Jan. 25). [[w.cq-weekly-report]], Feb. 3, 1961, 177 (13 members). The order: after [[cal.1961-01-25.press-and-broadcasting]], Kennedy there: "Mr. Salinger will have a list of the names at the end of the conference" ([1961 Pub. Papers 8](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=66)). See [[cal.1961-01-25.press-and-broadcasting]]. Names: Kennedy, Fisk, Bethe, Betts, Harold Brown, Keeny, Latter, Loper, Mark, Northrup, Panofsky, Press, Starbird, York.'
+    src:
+      c: 4a0b6316
+      rows:
+        - 'https://archive.org/details/departmentofstat441961unit/page/215/mode/1up: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 177: 2'
     tags: [name:kennedy-john-f, name:fisk-james-b, name:bethe-hans-a, name:betts-austin-w, name:brown-harold, name:keeny-spurgeon-m-jr, name:latter-richard, name:loper-herbert-b, name:j-carson-mark, name:dr-northrup, name:panofsky-wolfgang-k-h, name:frank-press, name:starbird-alfred-d, name:york-herbert-f]
   - id: cal.1961-01-25.laos-6
     when: Jan. 25
@@ -21294,8 +21766,17 @@ entries:
     follows:
       - cal.1961-01-25.latin-america-3
     part_of: cal.1961-01-25.press-and-broadcasting
-    c: 'Kennedy on enlarging the House Rules Committee: each House judges its rules, and Rayburn wants the House to settle it its own way; as "an interested citizen" he believes the members should be able to vote on the program -- housing, aid to education, farm income -- and not the Rules Committee alone; a small group should not keep them from a vote.'
-    n: 'News Conference, [1961 Pub. Papers 11](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=69) (Jan. 25, 1961); [[w.cq-weekly-report]], Jan. 27, 1961, 134. Names: Kennedy, Rayburn.'
+    c: 'Kennedy on enlarging the House Rules Committee: each House judges its rules, and Rayburn wants the House to settle it its own way; as "an interested citizen" he believes the members should be able to vote on the program -- housing, aid to education, farm income -- and not the Rules Committee alone;{2} a small group should not keep them from a vote.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'News Conference, [1961 Pub. Papers 11](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=69) (Jan. 25, 1961); [[w.cq-weekly-report]], Jan. 27, 1961, 134. [[w.cq-weekly-report]], Feb. 3, 1961, 170. Names: Kennedy, Rayburn.'
+    src:
+      c: b425ec04
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=69: 2, 3'
+        - 'w.cq-weekly-report Jan. 27, 1961, 134: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 170: 3'
     tags: [name:kennedy-john-f, name:rayburn-sam]
   - id: cal.1961-01-25.immigration
     when: Jan. 25
@@ -21471,6 +21952,29 @@ entries:
     c: 'Kennedy: has made no agreement with Johnson on presidential disability; Eisenhower''s with Nixon was a good precedent, and one would be a good matter.'
     n: 'News Conference, [1961 Pub. Papers 17](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=75) (Jan. 25, 1961); [[w.cq-weekly-report]], Jan. 27, 1961, 137. Names: Kennedy, Johnson, Eisenhower, Nixon.'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:eisenhower-dwight-d, name:nixon-richard-m]
+  - id: cal.1961-01-25.economy-investment-credit
+    when: Jan. 25
+    date: '1961-01-25'
+    thread: economy-investment-credit
+    c: Wilbur Mills, Ways and Means chairman, says he doubts tax revision is possible in 1961.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 179. Names: Mills.'
+    tags: [name:mills-wilbur-d]
+  - id: cal.1961-01-25.jobs-and-wages-3
+    when: Jan. 25
+    date: '1961-01-25'
+    place: washington
+    thread: jobs-and-wages
+    also: [program]
+    follows:
+      - cal.1961-01-01.jobs-and-wages
+    c: 'Kennedy to Johnson and Rayburn: he accords with his task force and recommends an area redevelopment bill with technical aid, loans for private projects, loans and grants for public facilities and training; nearly 100 areas have substantial and persistent unemployment; Commerce is best equipped to run it, though a new agency could; urges prompt enactment.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 186, 189, 190. CQ: the letter does not mention the limit on spending before July 1, 1962, or endorse S. 1 (189). Text (190). Private initiative alone is not enough, nor can States and localities carry the whole burden: the federal government must join them and private industry (190). [[w.cq-weekly-report]], Feb. 3, 1961, 203 (the letter). Names: Kennedy, Johnson, Rayburn.'
+    src:
+      c: 130db9ce
+      rows:
+        - 'w.cq-weekly-report Feb. 3, 1961, 186, 189, 190: all'
+        - 'w.cq-weekly-report Feb. 3, 1961, 203: date'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:rayburn-sam]
   - id: cal.1961-01-26.economy
     when: Jan. 26
     date: '1961-01-26'
@@ -22226,9 +22730,56 @@ entries:
     place: washington
     thread: farm
     also: [congress]
-    c: Freeman, Secretary of Agriculture-designate, is to meet farm organization leaders and Congressional agricultural leaders in Washington.
-    n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. Names: Freeman. Check: that it took place as announced.'
+    c: Freeman, Secretary of Agriculture-designate, meets farm organization leaders in Washington all day, without substantial agreement on a 1961 farm program; Congressional agricultural leaders were also to meet him.
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. [[w.cq-weekly-report]], Feb. 3, 1961, 177 (the conference, held). Names: Freeman. Check: that the Congressional leaders met him.'
     tags: [name:freeman-orville-l]
+  - id: cal.1961-01-26.jobs-and-wages
+    when: Jan. 26
+    date: '1961-01-26'
+    thread: jobs-and-wages
+    follows:
+      - cal.1960-12-13.jobs-and-wages
+    c: Hodges says again that he expects the Commerce Department to run any federal program for depressed areas; Douglas strongly opposes placing it there.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 189. Names: Hodges, Douglas.'
+    tags: [name:hodges-luther-h, name:douglas-paul-h]
+  - id: cal.1961-01-26.jobs-and-wages-3
+    when: By Jan. 26
+    date: '1961-01-26'
+    place: washington
+    thread: jobs-and-wages
+    follows:
+      - cal.1961-01-18.jobs-and-wages
+    c: 'For S. 1 at the hearings: Jennings Randolph (West Virginia''s joblessness is chronic and worse); Governors Lawrence (Pennsylvania has 17 percent of chronic areas), Patterson (looser eligibility) and Ellington; Reuther; Biemiller of the AFL-CIO (Commerce would be "a catastrophe"; Labor should run it, a new agency acceptable); Robert Partridge of the rural electric cooperatives (the rural loans to Agriculture).'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 189, 190. Lawrence: Pennsylvania, with 6.5 percent of population and labor force, has 21 percent of the jobless in such areas; its authority has put nearly $20 million into a revolving fund since 1956, expected to make just over 25,000 factory jobs. Ellington: 635 of the 675 lowest-income counties covered are in the South, which earlier bills gave only half the industrial funds. Reuther: persistent-unemployment areas regained 31 percent of recession job losses, the nation 93 percent (May 1958 to May 1959). Partridge: about half of farm families have under $1,500 a year (189, 190). Names: Randolph, Lawrence, Patterson, Ellington, Reuther, Biemiller, Partridge. Check: the days of the testimony.'
+    tags: [name:randolph-jennings, name:lawrence-david-l, name:patterson-john, name:ellington-buford, name:reuther-walter, name:biemiller-andrew-j, name:robert-d-partridge]
+  - id: cal.1961-01-26.jobs-and-wages-4
+    when: By Jan. 26
+    date: '1961-01-26'
+    place: washington
+    thread: jobs-and-wages
+    follows:
+      - cal.1961-01-18.jobs-and-wages
+    c: 'Against S. 1, Robert P. Lee for the U.S. Chamber of Commerce: such bills hold out false hopes and offer palliatives; consumer demand matters more than factory space; a job costs at least $15,000 to create.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 190. Such legislation fosters a delusion that cheap factory space is enough and, unless it ran to billions, would do little for depressed areas (190). Names: Lee. Check: the day of the testimony.'
+    tags: [name:robert-p-lee]
+  - id: cal.1961-01-26.jobs-and-wages-5
+    when: Jan. 26
+    date: '1961-01-26'
+    place: washington
+    thread: jobs-and-wages
+    follows:
+      - cal.1961-01-18.jobs-and-wages
+    c: 'Daniel Cannon of the National Association of Manufacturers: S. 1 lacks an "effective anti-pirating provision"; Pennsylvania''s development authority has shown substantial "pirating" from other States.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 190. Names: Cannon.'
+    tags: [name:daniel-w-cannon]
+  - id: cal.1961-01-26.confirmations
+    when: Jan. 26
+    date: '1961-01-26'
+    place: washington
+    thread: confirmations
+    c: The Senate confirms Docking to the Export-Import Bank and Heller, Gordon and Tobin to the Council of Economic Advisers.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 190. Names: Docking, Heller, Gordon, Tobin.'
+    tags: [name:docking-george, name:heller-walter-w, name:gordon-kermit, name:tobin-james]
   - id: cal.1961-01-27.opinion
     when: Jan. 27
     date: '1961-01-27'
@@ -22242,13 +22793,17 @@ entries:
     date: '1961-01-27'
     thread: immigration
     also: [cuba]
-    c: 'Cuban refugees. Kennedy puts Ribicoff in charge of the federal work for them from Feb. 1 and sends him to southern Florida.{1} The letter: an on-the-scene investigation within the week as his personal representative; the refugees to be assured that the U.S. will seek to speed their voluntary return when conditions allow; HEW''s welfare and health skills and private services brought to bear; no interruption of present services; surplus foods if needed, and use of the qualified physicians and other professionals; the work coordinated with the Secretaries of State, Defense, Labor and Agriculture; funds already available through State, Defense or other agencies.{2}'
-    n: 'Letter to Secretary Ribicoff Requesting Him To Undertake Direction of Cuban Refugee Activities, [1961 Pub. Papers 17](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=75) (Jan. 27, 1961). [[w.department-of-state-bulletin]], [Feb. 20, 1961, 257](https://archive.org/details/departmentofstat441961unit/page/257/mode/1up) (the letter to Ribicoff, dated Jan. 27, White House press release dated Jan. 26: "effective February 1"; the "on-the-scene investigation" within the week, the place not named). [[w.department-of-state-bulletin]], [Feb. 20, 1961, 257](https://archive.org/details/departmentofstat441961unit/page/257/mode/1up) (the letter to Ribicoff). To check: [[w.garcia-havana-usa]]; [[w.bon-tempo-americans-at-the-gate]]. See [[cal.1960-12-09.cuba]]. Names: Ribicoff.'
+    c: 'Cuban refugees.{3} Kennedy puts Ribicoff in charge of the federal work for them from Feb. 1 and sends him to southern Florida.{4} The letter: an on-the-scene investigation within the week as his personal representative; the refugees to be assured that the U.S. will seek to speed their voluntary return when conditions allow; HEW''s welfare and health skills and private services brought to bear; no interruption of present services; surplus foods if needed, and use of the qualified physicians and other professionals; the work coordinated with the Secretaries of State, Defense, Labor and Agriculture; funds already available through State, Defense or other agencies.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'Letter to Secretary Ribicoff Requesting Him To Undertake Direction of Cuban Refugee Activities, [1961 Pub. Papers 17](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=75) (Jan. 27, 1961). [[w.department-of-state-bulletin]], [Feb. 20, 1961, 257](https://archive.org/details/departmentofstat441961unit/page/257/mode/1up) (the letter to Ribicoff, dated Jan. 27, White House press release dated Jan. 26: "effective February 1"; the "on-the-scene investigation" within the week, the place not named). [[w.department-of-state-bulletin]], [Feb. 20, 1961, 257](https://archive.org/details/departmentofstat441961unit/page/257/mode/1up) (the letter to Ribicoff). [[w.cq-weekly-report]], Feb. 3, 1961, 203 (the request that he take charge, dated Jan. 26, the day of the White House release). To check: [[w.garcia-havana-usa]]; [[w.bon-tempo-americans-at-the-gate]]. See [[cal.1960-12-09.cuba]]. Names: Ribicoff.'
     src:
       c: 7fb5be5d
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=75: 1'
-        - 'https://archive.org/details/departmentofstat441961unit/page/257/mode/1up: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=75: 3, 4'
+        - 'https://archive.org/details/departmentofstat441961unit/page/257/mode/1up: 3, 4, 2'
+        - 'w.cq-weekly-report Feb. 3, 1961, 203: 4'
     tags: [name:kennedy-john-f, name:ribicoff-abraham, a:place:florida]
     short: the Cuban refugee program
     time_range:
@@ -22973,8 +23528,16 @@ entries:
     place: washington
     thread: cuba
     also: [immigration]
-    c: Kennedy accepts Tracy Voorhees's resignation as the President's representative for the Cuban refugee problem, effective Feb. 1, with thanks for his prompt mobilizing of public and private resources; the work now to be augmented by HEW under Ribicoff, who will coordinate, as a member of the Cabinet, the other federal agencies' activities.
-    n: '[[w.department-of-state-bulletin]], [Feb. 20, 1961, 256–57](https://archive.org/details/departmentofstat441961unit/page/256/mode/1up) (the letter, White House press release dated Jan. 27). Check: the place. See [[cal.1961-01-27.immigration]]. Names: Kennedy, Voorhees, Ribicoff.'
+    c: Kennedy accepts Tracy Voorhees's resignation as the President's representative for the Cuban refugee problem, effective Feb. 1, with thanks for his prompt mobilizing of public and private resources;{2} the work now to be augmented by HEW under Ribicoff, who will coordinate, as a member of the Cabinet, the other federal agencies' activities.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.department-of-state-bulletin]], [Feb. 20, 1961, 256–57](https://archive.org/details/departmentofstat441961unit/page/256/mode/1up) (the letter, White House press release dated Jan. 27). [[w.cq-weekly-report]], Feb. 3, 1961, 203 (the acceptance). Check: the place. See [[cal.1961-01-27.immigration]]. Names: Kennedy, Voorhees, Ribicoff.'
+    src:
+      c: c2200ba7
+      rows:
+        - 'https://archive.org/details/departmentofstat441961unit/page/256/mode/1up: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 203: 2'
     tags: [name:kennedy-john-f, name:voorhees-tracy-s, name:ribicoff-abraham, ok:fields-time]
   - id: cal.1961-01-27.transition-and-staff
     when: Jan. 27
@@ -23315,6 +23878,12 @@ entries:
     thread: congress
     c: 'CQ: nearly 4,500 bills and resolutions introduced in the Senate and House since Jan. 3, most in the early days of the session; this issue records, in eight categories over 30 pages, all public bills and resolutions introduced through Jan. 6, later ones to follow in later issues.'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, iv.'
+  - id: cal.1961-01-27.economy
+    when: Jan. 27
+    date: '1961-01-27'
+    thread: economy
+    c: 'The Labor Department: consumer prices up 0.1 percent from November to December 1960, a record for the fourth month running, on food and housing.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177.'
   - id: cal.1961-01-28.vietnam
     when: Jan. 28
     date: '1961-01-28'
@@ -23890,6 +24459,55 @@ entries:
     c: The Women's National Republican Club is to hold its 40th anniversary luncheon at the Waldorf-Astoria, New York, Goldwater and Walter Judd (R, Minn.) speaking.
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. Names: Goldwater, Judd. Check: that it took place as announced.'
     tags: [name:goldwater-barry-m, name:judd-walter-h, state:ny]
+  - id: cal.1961-01-28.rules
+    when: Jan. 28
+    date: '1961-01-28'
+    thread: rules
+    perhaps:
+      - cal.1961-01.rules-3
+    c: 'Rayburn: "There has never been any basis between Mr. Smith and me for a compromise." Smith, in a statement: "We who oppose the packing scheme have made every offer we properly could." Smith had offered that Rules, left unchanged, would clear the five priority bills (depressed areas, housing, minimum wage, health insurance, education) and give up its power to keep a House-passed bill from conference; Rayburn insisted on a written guarantee that every administration bill be cleared at his request.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 170. Names: Rayburn, Smith. Check: the days of Smith''s offer and his statement; CQ says only that the offers were last-minute.'
+    tags: [name:rayburn-sam, name:smith-howard-w, ok:name-untagged]
+  - id: cal.1961-01-28.press-and-broadcasting
+    when: Jan. 28
+    date: '1961-01-28'
+    place: washington
+    thread: press-and-broadcasting
+    follows:
+      - cal.1961-01.right-and-the-military
+    c: 'Salinger: White House staff were "among those who counseled" rewriting Burke''s speech; Kennedy did not see it. He declines to say what was cut.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177. Names: Salinger, Burke, Kennedy.'
+    tags: [name:salinger-pierre, name:burke-arleigh-a, name:kennedy-john-f]
+  - id: cal.1961-01-28.press-and-broadcasting-2
+    when: Jan. 28
+    date: '1961-01-28'
+    thread: press-and-broadcasting
+    also: [republican-party-congress, soviet-union]
+    follows:
+      - cal.1961-01.right-and-the-military
+    c: Styles Bridges, Senate Republican Policy chairman, asks whether the order on Burke means "we are entering an era of appeasement with Communist Russia?" Other Republican congressional leaders issue statements criticizing it.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177. Names: Bridges, Burke. Check: the day of the other leaders'' statements.'
+    tags: [name:styles-bridges, name:burke-arleigh-a]
+  - id: cal.1961-01-28.press-and-broadcasting-3
+    when: Jan. 28
+    date: '1961-01-28'
+    place: washington
+    thread: press-and-broadcasting
+    also: [defense]
+    follows:
+      - cal.1961-01.right-and-the-military
+    c: 'The Defense Department: there will be "full and free discussion of all policy disputes" in it, but once an issue is settled, "we do not want the services then to carry on the arguments through the newspapers."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177.'
+  - id: cal.1961-01-28.indonesia
+    when: Jan. 28
+    date: '1961-01-28'
+    place:
+      - washington
+      - jakarta
+    thread: indonesia
+    c: Kennedy and Sukarno exchange telegrams reaffirming close ties between Indonesia and the United States.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 203. Names: Kennedy, Sukarno.'
+    tags: [name:kennedy-john-f, name:sukarno]
   - id: cal.1961-01-29.economy
     when: Jan. 29
     date: '1961-01-29'
@@ -24080,10 +24698,10 @@ entries:
     date: '1961-01-30'
     place: washington
     thread: program
-    c: The Address to the Joint Session.{1} The tide running against the United States in every area of crisis;{2} the economy in recession.{3} He means to explore promptly all areas of cooperation with the Soviet Union and other nations, inviting all into weather prediction and communications satellites.{4}
-    n: '[FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the message as the paper recalls it). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (n.3: the request to modify the MDA Control Act). Annual Message to the Congress on the State of the Union, [1961 Pub. Papers 19](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=77) (Jan. 30, 1961). H. Doc. No. 73, 87th Cong.: [107 Cong. Rec. 1427](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt2/pdf/GPO-CRECB-1961-pt2-1-2.pdf#page=2) (1961). [[w.schlesinger-thousand-days-1965]], 167–68; [[w.stein-fiscal-revolution-in-america]], 386 (the economy: "seven months of recession, three and one-half years of slack"); [[w.selverstone-kennedy-withdrawal]], 21 (the address to Congress, Jan. 30: the tide "unfavorable," the economy "in trouble"). [[w.sorensen-kennedy]], 292. To check: [[w.bernstein-promises-kept]].'
+    c: The Address to the Joint Session.{1} The tide running against the United States in every area of crisis;{2} the economy in recession.{3} He means to explore promptly all areas of cooperation with the Soviet Union and other nations, inviting all into weather prediction and communications satellites.{4} Also on the economy, the dollar, the budget, recovery measures, schools, housing, medical care, resources and crime, Laos and Asia, the Congo, Cuba, the Soviet Union and China, Europe, defense, aid, Eastern Europe, Latin America, arms, the United Nations, space and the Executive Branch.{5}
+    n: '[FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the message as the paper recalls it). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (n.3: the request to modify the MDA Control Act). Annual Message to the Congress on the State of the Union, [1961 Pub. Papers 19](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=77) (Jan. 30, 1961). H. Doc. No. 73, 87th Cong.: [107 Cong. Rec. 1427](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt2/pdf/GPO-CRECB-1961-pt2-1-2.pdf#page=2) (1961). [[w.schlesinger-thousand-days-1965]], 167–68; [[w.stein-fiscal-revolution-in-america]], 386 (the economy: "seven months of recession, three and one-half years of slack"); [[w.selverstone-kennedy-withdrawal]], 21 (the address to Congress, Jan. 30: the tide "unfavorable," the economy "in trouble"); [[w.cq-weekly-report]], Feb. 3, 1961, ii. [[w.sorensen-kennedy]], 292. [[w.cq-weekly-report]], Feb. 3, 1961, 191–194. To check: [[w.bernstein-promises-kept]].'
     src:
-      c: 353bc57a
+      c: 2f562f1e
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=77: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt2/pdf/GPO-CRECB-1961-pt2-1-2.pdf#page=2: 1, 2, 3'
@@ -24093,6 +24711,8 @@ entries:
         - 'via w.stein-fiscal-revolution-in-america 386 n.3: 1, 3'
         - 'w.selverstone-kennedy-withdrawal 21: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d417: 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, ii: 1, 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 191–194: 1, 5'
     gloss:
       title: Style
       text:
@@ -24795,6 +25415,275 @@ entries:
         - 'w.cq-weekly-report Jan. 6, 1961, ii: 1'
         - 'w.cq-weekly-report Jan. 20, 1961, ii: 1'
     tags: [state:mi, city:detroit]
+  - id: cal.1961-01-30.congress
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: congress
+    c: 'Senate Government Operations reports S. 153 (S. Rept. 28) without amendment, extending the Reorganization Act of 1949, expired June 1, 1959, to June 1, 1963, and recommends early floor action: without it the President loses the reorganization authority every President since 1932 has had; it has been told he will ask for the extension.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 171.'
+  - id: cal.1961-01-30.jobs-and-wages
+    when: Jan. 30
+    date: '1961-01-30'
+    thread: jobs-and-wages
+    also: [lobbying]
+    c: Rector, registered lobbyist for Unemployment Benefit Advisors, tells CQ that Kennedy's old bill S. 791 was "a bad bill, bad for the system" and that he will move fast if the President sends a like one; his group, he says, spends about $125,000 a year on its work, lobbying included.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 185. The group is backed by business organizations and has 400 subscribers (185). Names: Rector, Kennedy.'
+    tags: [name:stanley-rector, name:kennedy-john-f]
+  - id: cal.1961-01-30.jobs-and-wages-2
+    when: Jan. 30
+    date: '1961-01-30'
+    thread: jobs-and-wages
+    c: 'The Bureau of Employment Security: 1.6 million workers used up their State unemployment benefits in 1960; CQ: those drawing benefits did so 12.7 weeks on average.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 184.'
+  - id: cal.1961-01-30.confirmations
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: confirmations
+    c: 'The Senate confirms: at State, Ball, G. Mennen Williams and Roger Jones; at Interior, Carr, Holum, Carver and Solicitor Barry; at Commerce, Gudeman; at Labor, Wirtz, Holleman and Esther Peterson; at Treasury, Fowler, Roosa and Treasurer Elizabeth Smith; Gleason to run the Veterans Administration.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 190. Names: Ball, Williams, Jones, Carr, Holum, Carver, Barry, Gudeman, Wirtz, Holleman, Peterson, Fowler, Roosa, Smith, Gleason.'
+    tags: [name:ball-george-w, name:williams-g-mennen, name:jones-roger-w, name:carr-james-k, name:holum-kenneth, name:carver-john-a-jr, name:barry-frank-j, name:gudeman-edward, name:wirtz-w-willard, name:holleman-jerry-r, name:peterson-esther, name:fowler-henry-h, name:roosa-robert-v, name:smith-elizabeth-rudel, name:gleason-john-s-jr]
+  - id: cal.1961-01-30.economy-3
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: economy
+    also: [jobs-and-wages]
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union: the economy is "in trouble" after seven months of recession; about 5.5 million are out of work, over a million of them for more than four months, and some 150,000 a month use up their benefits. Bankruptcies are at their highest since the Depression, farm income down 25 percent since 1951. Nearly an eighth of the jobless are in some 100 depressed areas; recovery from 1958 was anemic. Forecasts of continued slack are unanimous; the administration "does not intend to stand helplessly by."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 191. See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.economy-gold-2
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: economy-gold
+    follows:
+      - cal.1961-01-30.jobs-and-wages-3
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on the dollar: the payments deficit rose by nearly $11 billion in three years, with nearly $5 billion in gold lost, and another $2 billion is predicted for 1961. No rise in gold''s $35 price, exchange controls, trade restrictions or cut in commitments; the $22 billion in gold and reserves stands behind the dollar. Executive orders, legislation and allied cooperation will draw investment and travel, promote exports, curb loopholes and share defense costs. The deficit and the outflow call for concern, "but not for panic."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 191, 192. The order: after [[cal.1961-01-30.jobs-and-wages-3]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.economy-2
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: economy
+    follows:
+      - cal.1961-01-30.economy-gold-2
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on the budget: fiscal 1961 is almost certain to show a net deficit; fiscal 1962 balances only if Congress enacts every revenue measure asked and recovery is sharper than his advisers expect. Barring urgent defense needs or a worse slump, he means to propose spending that, with revenue from a stimulated economy, will not of itself unbalance the earlier budget.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.economy-gold-2]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.jobs-and-wages-3
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: jobs-and-wages
+    also: [economy, welfare]
+    follows:
+      - cal.1961-01-30.economy-3
+    part_of: cal.1961-01-30.program
+    c: Within 14 days he will propose longer unemployment benefits on a self-supporting basis, more food for the families of the jobless and aid to their children, redevelopment of surplus-labor areas, expanded employment offices, housing stimulus, a higher and wider minimum wage, tax incentives for plant investment, resource development and price stability.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 191. The order: after [[cal.1961-01-30.economy-3]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.school-aid
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: school-aid
+    follows:
+      - cal.1961-01-30.economy-2
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on schools: classrooms hold 2 million more children than they can properly house, 90,000 teachers are not properly qualified, a third of the most promising high school graduates cannot afford to go on, and colleges are ill prepared. Federal grants for public and higher education "can no longer be delayed"; oceanography, saline water conversion and basic research have been neglected.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.economy-2]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.cities-and-housing
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: cities-and-housing
+    follows:
+      - cal.1961-01-30.school-aid
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on housing: twelve years after Congress set the goal of a decent home for every family, 25 million Americans live in substandard homes and cities are being engulfed in squalor; a new program under a Housing and Urban Affairs Department is needed this year.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.school-aid]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.medicare
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: medicare
+    also: [health]
+    follows:
+      - cal.1961-01-30.cities-and-housing
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on medical care: medical advances are out of reach of too many, especially the aged, for lack of income, hospital beds, nursing homes, doctors and dentists; health care for the aged under Social Security, and more facilities and personnel, "must be undertaken this year."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.cities-and-housing]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.program-2
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: program
+    also: [civil-rights-bill, crime-and-hijacking, conservation]
+    follows:
+      - cal.1961-01-30.medicare
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union: water supply is dwindling; organized and juvenile crime calls for better enforcement and new law; denial of constitutional rights for race, at the ballot box and elsewhere, disturbs the national conscience; private morality has not kept pace with public. Messages on most of these matters will go to Congress within two weeks.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.medicare]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.laos-2
+    when: Jan. 30
+    date: '1961-01-30'
+    thread: laos
+    also: [china, vietnam, south-asia]
+    follows:
+      - cal.1961-01-30.soviet-union
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on Asia: Chinese Communist pressure menaces the whole area, from the borders of India and South Vietnam to the jungles of Laos; the U.S. seeks for Laos freedom for the people and independence for the government, and "shall persevere."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.soviet-union]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.congo-3
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: congo
+    also: [united-nations]
+    follows:
+      - cal.1961-01-30.laos-2
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on the Congo: brutally torn by civil strife, unrest and disorder; the U.S. will continue to support the U.N.''s efforts, now endangered by mounting tensions, unsolved problems and falling support from many members.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.laos-2]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.cuba
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: cuba
+    also: [latin-america]
+    follows:
+      - cal.1961-01-30.congo-3
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on Cuba: Communist agents have established a base there; the U.S. does not object to the people''s drive for a better life but to foreign and domestic tyranny. Economic and trade policy can be negotiated, Communist domination in the hemisphere never.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.congo-3]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.soviet-union
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: soviet-union
+    also: [china, program]
+    follows:
+      - cal.1961-01-30.program-2
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on the world: the nation must test anew whether one so governed can endure; each day the crises multiply and hostile forces grow stronger; the first obstacle remains relations with the Soviet Union and China, which have lately restated ambitions for world domination. Aggression and subversion must be made unprofitable; in peaceful competition he would look to the future with confidence. The news will be worse before it is better. He closes with words from Franklin Roosevelt''s final State of the Union, on Roosevelt''s birthday.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192, 193, 194. The order: after [[cal.1961-01-30.program-2]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy, Roosevelt.'
+    tags: [name:kennedy-john-f, name:franklin-d-roosevelt]
+  - id: cal.1961-01-30.europe-and-the-alliance
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: europe-and-the-alliance
+    follows:
+      - cal.1961-01-30.cuba
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on Europe: the alliances are unfulfilled and in some disarray; NATO''s unity is weakened by economic rivalry and national interest, and it has not fully mobilized its resources or reached a common outlook. No Atlantic power can meet the problems of defense, aid and reserves alone.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 192. The order: after [[cal.1961-01-30.cuba]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.defense-2
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: defense
+    follows:
+      - cal.1961-01-30.europe-and-the-alliance
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on defense: the Secretary of Defense is to reappraise strategy, bases, forces, warning and organization, preliminary conclusions by the end of February. Meanwhile he has ordered more airlift; unobligated shipbuilding funds spent now to put Polaris submarines on station at least nine months early; and faster missile work, chiefly better organization and decisions.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 193. The order: after [[cal.1961-01-30.europe-and-the-alliance]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.foreign-aid-3
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: foreign-aid
+    also: [peace-corps, europe-and-the-alliance]
+    follows:
+      - cal.1961-01-30.defense-2
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on economic tools: Congress to be asked for a new aid program, more flexible, committed longer, attentive to education and the recipients'' own effort, with planning. He hopes the Senate will soon approve the OECD convention; Food for Peace is being expanded, its director asked for more uses of surpluses, world food reserves among them; talent is to be mobilized in a National Peace Corps.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 193. The order: after [[cal.1961-01-30.defense-2]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.foreign-aid-4
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: foreign-aid
+    also: [poland, trade]
+    follows:
+      - cal.1961-01-30.latin-america-2
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on Eastern Europe: he asks more discretion to use economic tools there when clearly in the national interest, amending the Mutual Defense Assistance Control Act on the lines he proposed as Senator; he hopes to explore with Poland using frozen Polish funds on peace projects.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 193. The order: after [[cal.1961-01-30.latin-america-2]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.latin-america-2
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: latin-america
+    follows:
+      - cal.1961-01-30.foreign-aid-3
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union''s recommendations for the Alliance for Progress: Congress to appropriate in full the $500 million pledged at Bogotá; a task force under State to coordinate hemisphere policy; OAS delegates to strengthen the body against foreign domination; a hemispheric attack on illiteracy; a Food for Peace mission to Latin America at once.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 193. The order: after [[cal.1961-01-30.foreign-aid-3]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.testing
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    follows:
+      - cal.1961-01-30.foreign-aid-4
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on arms: arms control is to be a central goal and the arms race kept from new nations and outer space; he has asked the other governments for a reasonable delay in the test ban talks, intending to resume prepared to reach an effective, enforceable treaty. Negotiators are to be better informed and better prepared.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 194. The order: after [[cal.1961-01-30.foreign-aid-4]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.united-nations
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: united-nations
+    follows:
+      - cal.1961-01-30.testing
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on the U.N.: the U.S. will enlarge its mission, help finance the body properly, keep the Secretary-General''s office whole and asks the smaller nations to join in strengthening it.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 194. The order: after [[cal.1961-01-30.testing]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.space
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: space
+    also: [soviet-union]
+    follows:
+      - cal.1961-01-30.united-nations
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union invites all nations, the Soviet Union among them, to join in weather prediction, a communications satellite program and probes of Mars and Venus: the U.S. leads in space science, the Soviet Union in lifting large vehicles into orbit. Scientific exchanges and laboratories to be shared.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 194. The order: after [[cal.1961-01-30.united-nations]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-30.transition-and-staff-3
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: transition-and-staff
+    follows:
+      - cal.1961-01-30.space
+    part_of: cal.1961-01-30.program
+    c: 'State of the Union on the Executive Branch: full of honest and useful servants, its power to act muffled in committees and timidity; he will reward initiative, value dissent and measure a man by his job, not his staff or budget. He will withhold no fact from Congress or people, shift no executive decision to Congress and avoid none. He expects friendship with Congress, each branch holding the other in mutual respect.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 191, 194. The order: after [[cal.1961-01-30.space]], the printed order of the address ([[w.cq-weekly-report]], Feb. 3, 1961, 191–194). See [[cal.1961-01-30.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-01-31.georgia-ga
     when: Jan. 31
     date: '1961-01-31'
@@ -24816,10 +25705,10 @@ entries:
     date: '1961-01-31'
     place: washington
     thread: rules
-    c: House enlarges the Rules Committee from twelve to fifteen, [217–212](https://voteview.com/rollcall/RH0870003).{1} Rayburn's last great fight.{2} Smith and Colmer lose their veto.{3}
-    n: 'H.R. Res. 127, 87th Cong. [[w.obrien-no-final-victories]], for the White House whip count. The vote divided about 195 Democrats and 22 Republicans against 64 Democrats and 148 Republicans. [[w.reeves-president-kennedy]], 55–57 (the vote; Smith and Colmer); [[w.sorensen-kennedy]], 340–41; [[w.albert-little-giant-1990]], 240–43 (the House vote, 217 to 212, Rayburn announcing it, for a fifteen-member Rules Committee against twelve, p. 240; not Rayburn''s "last" fight or the veto; the page prints the day "December 31, 1961," a slip for Jan. 31); [[w.obrien-no-final-victories]], 106–07 (the White House whip count, which first showed a loss by seven votes, with Bolling and other House allies helping; Kennedy''s one call, to Cooley, dean of the North Carolina delegation, urging him to reconvene it, with no vote changed; the vote 217 to 212 with twenty-two Republicans and thirty-four Southern Democrats); [[w.legislative-history-of-titles]], 8–9. [[w.kabaservice-rule-and-ruin]], 43 (twenty-two Republicans the margin). The House sat from noon to 2:33 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D29](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=27). To check: [[w.cummings-decision-to-enlarge-the]]; [[w.robinson-house-rules-committee]]; [[w.schickler-disjointed-pluralism]]; [[w.hardeman-rayburn]]; [[w.dierenfield-keeper-of-the-rules]]. Names: Rayburn, Smith, Colmer, Bolling, Halleck.'
+    c: 'House enlarges the Rules Committee from twelve to fifteen, [217–212](https://voteview.com/rollcall/RH0870003).{1} Rayburn''s last great fight.{2} Smith and Colmer lose their veto.{3} Three seats added, two for Democrats and one for Republicans: 195 Democrats and 22 Republicans for, 64 and 148 against; Southern Democrats 47–63, the nine Southern Republicans all against; Paul Jones of Missouri the only other Democrat against.{4} Calls to the Capitol for Rayburn''s plan were reportedly made by Johnson, Robert Kennedy, Udall, Hodges and O''Brien; Carl Vinson worked with Rayburn. CQ: Halleck has worked openly with Smith since becoming leader in 1959. Joseph Martin, the leader before him, had worked closely with Rayburn. Republicans and Southern Democrats hold 285 of the 435 seats; CQ: each side could bring to bear committee assignments, pet bills and patronage.{5}'
+    n: 'H.R. Res. 127, 87th Cong. [[w.obrien-no-final-victories]], for the White House whip count. The vote divided about 195 Democrats and 22 Republicans against 64 Democrats and 148 Republicans. [[w.reeves-president-kennedy]], 55–57 (the vote; Smith and Colmer); [[w.sorensen-kennedy]], 340–41; [[w.albert-little-giant-1990]], 240–43 (the House vote, 217 to 212, Rayburn announcing it, for a fifteen-member Rules Committee against twelve, p. 240; not Rayburn''s "last" fight or the veto; the page prints the day "December 31, 1961," a slip for Jan. 31); [[w.obrien-no-final-victories]], 106–07 (the White House whip count, which first showed a loss by seven votes, with Bolling and other House allies helping; Kennedy''s one call, to Cooley, dean of the North Carolina delegation, urging him to reconvene it, with no vote changed; the vote 217 to 212 with twenty-two Republicans and thirty-four Southern Democrats); [[w.legislative-history-of-titles]], 8–9; [[w.cq-weekly-report]], Feb. 3, 1961, 170, 172. [[w.kabaservice-rule-and-ruin]], 43 (twenty-two Republicans the margin); [[w.cq-weekly-report]], Feb. 3, 1961, 170, 171. The House sat from noon to 2:33 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D29](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=27). To check: [[w.cummings-decision-to-enlarge-the]]; [[w.robinson-house-rules-committee]]; [[w.schickler-disjointed-pluralism]]; [[w.hardeman-rayburn]]; [[w.dierenfield-keeper-of-the-rules]]. Names: Rayburn, Smith, Colmer, Bolling, Halleck, Jones, Johnson, Robert Kennedy, Udall, Hodges, O''Brien, Vinson.'
     src:
-      c: ce24dc4e
+      c: '98049543'
       rows:
         - 'https://voteview.com/rollcall/RH0870003: 1'
         - 'w.reeves-president-kennedy 55–57: 1, 3'
@@ -24830,7 +25719,9 @@ entries:
         - 'w.albert-little-giant-1990 240–43: 1'
         - 'w.obrien-no-final-victories 106–07: ?'
         - 'w.legislative-history-of-titles 8–9: 1'
-    tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:bolling-richard, name:halleck-charles-a]
+        - 'w.cq-weekly-report Feb. 3, 1961, 170, 172: 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 170, 171: 4, 5'
+    tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:bolling-richard, name:halleck-charles-a, name:jones-paul-c, name:johnson-lyndon-b, name:kennedy-robert-f, name:udall-stewart-l, name:hodges-luther-h, name:obrien-lawrence-f, name:vinson-carl]
     short: the Rules Committee enlarged
     time_range:
       - 1961-01-31T17:00Z
@@ -24894,10 +25785,10 @@ entries:
     date: 1961-01
     thread: republican-party-congress
     also: [rules, civil-rights-the-executive]
-    c: 'Seven moderate House Republicans, Curtis of Missouri at their head, against Halleck''s arrangement with the Southern Democrats: "We repudiate any suggestion of a coalition of Southern Democrats ... based on opposition either to civil rights or to other constructive legislation";{1} it would give the party "an image which has consistently been rejected by the Republican Party and by the American people." The "Saintly Seven" bring other Republicans to vote to enlarge the Rules Committee.{2} Thomas B. Curtis also calls the conservative coalition a fiction Democrats made to excuse their failures, to be tested by letting them rearrange the Committee; Lindsay, that the Policy Committee puts the Republicans in seeming coalition with the Southern Democrats; Dwyer, that it does not speak for all Republicans.{3}'
-    n: '[[w.kabaservice-rule-and-ruin]], 43, 56; [[w.cq-weekly-report]], Jan. 6, 1961, 4. Check the day. [[w.cq-weekly-report]], Jan. 27, 1961, 109. To check: National Committee for an Effective Congress, "Congressional Report," July 10, 1961 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34a); Charles P. Taft to George Hecht, Mar. 24, 1961, Charles P. Taft Papers, Library of Congress, box 209 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34b). See [[cal.1961-01-31.rules]]. Names: Curtis, Halleck, Lindsay, Dwyer.'
+    c: 'Seven moderate House Republicans, Curtis of Missouri at their head, against Halleck''s arrangement with the Southern Democrats: "We repudiate any suggestion of a coalition of Southern Democrats ... based on opposition either to civil rights or to other constructive legislation";{1} it would give the party "an image which has consistently been rejected by the Republican Party and by the American people." The "Saintly Seven" bring other Republicans to vote to enlarge the Rules Committee.{2} Thomas B. Curtis also calls the conservative coalition a fiction Democrats made to excuse their failures, to be tested by letting them rearrange the Committee; Lindsay, that the Policy Committee puts the Republicans in seeming coalition with the Southern Democrats; Dwyer, that it does not speak for all Republicans.{3} Issued Jan. 1 by Curtis, Dwyer, Lindsay, Conte, Halpern, Cahill and Perkins Bass: "The party of Lincoln is the party of freedom, of human rights, of individual responsibility, of sound social progress"; narrowing the party''s base would make it "a negative weapon of obstruction."{4}'
+    n: '[[w.kabaservice-rule-and-ruin]], 43, 56; [[w.cq-weekly-report]], Jan. 6, 1961, 4. Check the day. [[w.cq-weekly-report]], Jan. 27, 1961, 109. [[w.cq-weekly-report]], Feb. 3, 1961, 174, 175. To check: National Committee for an Effective Congress, "Congressional Report," July 10, 1961 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34a); Charles P. Taft to George Hecht, Mar. 24, 1961, Charles P. Taft Papers, Library of Congress, box 209 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34b). See [[cal.1961-01-31.rules]]. Names: Curtis, Halleck, Lindsay, Dwyer, Conte, Halpern, Cahill, Bass.'
     src:
-      c: c4d3b3fa
+      c: ec46400f
       rows:
         - 'w.kabaservice-rule-and-ruin 43: 1, 2'
         - 'w.kabaservice-rule-and-ruin 56: 1'
@@ -24905,7 +25796,8 @@ entries:
         - 'via w.kabaservice-rule-and-ruin 43 n.34b: 1'
         - 'w.cq-weekly-report Jan. 6, 1961, 4: date'
         - 'w.cq-weekly-report Jan. 27, 1961, 109: 3'
-    tags: [name:curtis-thomas-b, name:halleck-charles-a, a:place:missouri, name:lindsay-john-v, name:dwyer-florence-p]
+        - 'w.cq-weekly-report Feb. 3, 1961, 174, 175: 1, 4'
+    tags: [name:curtis-thomas-b, name:halleck-charles-a, a:place:missouri, name:lindsay-john-v, name:dwyer-florence-p, name:conte-silvio-o, name:halpern-seymour, name:cahill-william-t, name:bass-perkins]
   - id: cal.1961-01.transition-and-staff-2
     when: Jan., late
     date: 1961-01
@@ -24961,18 +25853,15 @@ entries:
         - 'w.sundquist-politics-and-policy 133: all'
     tags: [name:kennedy-john-f, name:bell-david-e]
   - id: cal.1961-01.right-and-the-military
-    when: Jan., after the inauguration
-    date: 1961-01
-    at: after 1961-01-20
+    when: By Jan. 27
+    date: '1961-01-27'
     place: washington
     thread: right-and-the-military
-    c: Kennedy's first week. A strong anti-Soviet speech of Admiral Burke's, Chief of Naval Operations, toned down in the White House lest it upset the RB-47 fliers' release; outcry over "muzzling" the military. By Sorensen's account, Burke had submitted the speech himself, and the review was not unusual.
-    n: '[[w.sorensen-kennedy]], 286. See [[cal.1962-01-23.right-and-the-military]]. Names: Kennedy, Burke. Check: the day; the speech.'
-    src:
-      c: 2aa5e2aa
-      rows:
-        - 'w.sorensen-kennedy 286: all'
-    tags: [name:kennedy-john-f, name:burke-arleigh-a]
+    also: [press-and-broadcasting, soviet-union]
+    c: Kennedy's first week. The administration orders Admiral Burke, Chief of Naval Operations, to rewrite a strong anti-Soviet speech for a Jan. 27 New York dinner of National Business Publications, toned down in the White House lest it upset the RB-47 fliers' release; press reports say the original was highly critical of the Soviet Union and said it could not be trusted. Republicans protest a "gag policy"; outcry over "muzzling" the military. By Sorensen's account, Burke had submitted the speech himself, and the review was not unusual.
+    n: '[[w.sorensen-kennedy]], 286 (the toning down, the outcry, Burke''s submission); [[w.cq-weekly-report]], Feb. 3, 1961, 177 (the order, the dinner, the press reports, the protest). See [[cal.1962-01-23.right-and-the-military]]. Names: Kennedy, Burke. Check: the day of the order.'
+    tags: [name:kennedy-john-f, name:burke-arleigh-a, ok:fields-place]
+    aliases: [cal.1961-01-27.press-and-broadcasting]
   - id: cal.1961-01.transition-and-staff-3
     when: Jan., late
     date: 1961-01
@@ -30234,11 +31123,12 @@ entries:
     n: '[[w.jackson-allen-welsh-dulles-vol-1]], 76. Names: Wisner.'
     tags: [name:wisner-frank-g]
   - id: cal.1961.space
-    when: '1961'
-    date: '1961'
+    when: Jan. 31
+    date: '1961-01-31'
     thread: space
-    c: A Mercury-Redstone flies with a live chimpanzee, the first.
-    n: '[[w.dunar-power-to-explore]], 608. Check: the day.'
+    c: A Mercury-Redstone flies with a live chimpanzee, the first. The 37-pound chimpanzee goes 155 miles up and 420 miles down range in a Mercury capsule and returns alive, a test toward a manned flight.
+    n: '[[w.dunar-power-to-explore]], 608 (the first flight with a chimpanzee); [[w.cq-weekly-report]], Feb. 3, 1961, 177. CQ dates it Jan. 31.'
+    aliases: [cal.1961-01-31.space]
   - id: cal.1961.space-2
     when: '1961'
     date: '1961'
@@ -31726,3 +32616,115 @@ entries:
     c: 'In the Arkansas debate: Faubus insists redistricting be done early in the session or wait for a special one; members of Arkansas, Jefferson and Lincoln Counties fail to move their counties from the new 1st to the 4th, and the *Pine Bluff Commercial* says the plan would snatch them from southern Arkansas and tack them onto the Mississippi River counties of the far northeast, to be outvoted; Conway County''s members move it from the 3rd to the 2nd; most Arkansas newspapers call the Mays plan the most equitable.'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 114. Names: Faubus, Mays. Check: the days.'
     tags: [name:faubus-orval-e, name:raymond-mays, state:ar, ok:fields-place]
+  - id: cal.1961-01-31.republican-party-congress
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: republican-party-congress
+    also: [program, soviet-union]
+    follows:
+      - cal.1961-01-30.program
+    c: 'The House Republican Policy Committee, over the names of Thomas Curtis, Laird, Gerald Ford, Cramer and Rhodes: Kennedy has shown "a startlingly poor understanding of the Communist enemy"; the Republican Party "cannot and will not tolerate such dangerous naivete."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, ii. Names: Curtis, Laird, Ford, Cramer, Rhodes, Kennedy.'
+    tags: [name:curtis-thomas-b, name:laird-melvin-r, name:ford-gerald-r, name:cramer-william-c, name:rhodes-john-j, name:kennedy-john-f]
+  - id: cal.1961-01-31.rules-2
+    when: Jan. 31
+    date: '1961-01-31'
+    place: washington
+    thread: rules
+    part_of: cal.1961-01-31.rules
+    c: 'The hour''s debate on H. Res. 127. Rayburn: a new President has programs he holds vital and the whole House should vote on them; Kennedy showed "we are not in good shape"; "Let''s move this program." Smith: he will cooperate with the leadership as far as conscience allows, but will not pledge to any Member aid to a bill he opposes.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 170. Names: Rayburn, Smith, Kennedy.'
+    tags: [name:rayburn-sam, name:smith-howard-w, name:kennedy-john-f]
+  - id: cal.1961-01-31.rules-3
+    when: Jan. 31
+    date: '1961-01-31'
+    place: washington
+    thread: rules
+    part_of: cal.1961-01-31.rules
+    c: In the debate Walter, for, says hostile eyes behind the Iron Curtain watch the House; Halleck, against, calls the resolution "unwise, unjustified, untimely, unnecessary and, therefore, unsupportable"; Judd says a majority can act on a bill whenever it wishes. Halleck says that if the President is really worried about dealing with Khrushchev should it fail, he would like word direct. For it too Trimble, Kilday and Curtis; against, Clarence Brown, Arends and William Miller. Curtis says he means to oppose most of Kennedy's legislation on its merits.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 170, 174. Names: Walter, Halleck, Judd, Trimble, Kilday, Curtis, Brown, Arends, Miller, Kennedy.'
+    tags: [name:walter-francis-e, name:halleck-charles-a, name:judd-walter-h, name:trimble-james-w, name:kilday-paul-j, name:curtis-thomas-b, name:brown-clarence-j, name:arends-leslie-c, name:miller-william-e, name:kennedy-john-f]
+  - id: cal.1961-01-31.rules-4
+    when: By Jan. 31
+    date: '1961-01-31'
+    thread: rules
+    also: [lobbying]
+    c: 'Lobbying for Rayburn''s plan, reportedly: the AFL-CIO and some of its unions, the National Education Association, Americans for Democratic Action, the American Municipal Association, the U.S. Conference of Mayors and the National Farmers Union.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 171. Check: the day. Names: Rayburn.'
+    tags: [name:rayburn-sam]
+  - id: cal.1961-01-31.rules-5
+    when: By Jan. 31
+    date: '1961-01-31'
+    thread: rules
+    also: [lobbying]
+    c: 'Lobbying on the other side: Rayburn''s supporters say Howard Smith appealed for votes to the National Association of Manufacturers, the American Farm Bureau Federation, the Southern States Industrial Council and the U.S. Chamber of Commerce; letters from local chambers and businessmen are numerous. The American Medical Association (health care for the aged), the National Association of Real Estate Boards (urban renewal) and the National Lumber Manufacturers Association (minimum wage) are reported lobbying against. Republicans and Southern Democrats report Cabinet and White House officials pressing wavering Democrats.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 171. Names: Smith, Rayburn. Check: the day.'
+    tags: [name:smith-howard-w, name:rayburn-sam]
+  - id: cal.1961-01-31.republican-party-congress-2
+    when: Jan. 31
+    date: '1961-01-31'
+    place: washington
+    thread: republican-party-congress
+    also: [rules]
+    part_of: cal.1961-01-31.rules
+    c: In the debate the Republican leaders refuse Conte and Lindsay time to speak for the resolution; Lindsay says of 30 Republican minutes only two went to a Member who favored it, Curtis.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 175. Names: Conte, Lindsay, Curtis.'
+    tags: [name:conte-silvio-o, name:lindsay-john-v, name:curtis-thomas-b]
+  - id: cal.1961-01-31.republican-party-congress-3
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: republican-party-congress
+    c: 'Lindsay: the independent Republicans will meet regularly on Kennedy''s program, hire a full-time staff of paid experts, open talks with Republican liberals in the Senate and mesh their positions with Governor Rockefeller''s.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 175. Names: Lindsay, Kennedy, Rockefeller.'
+    tags: [name:lindsay-john-v, name:kennedy-john-f, name:rockefeller-nelson]
+  - id: cal.1961-01-31.farm
+    when: Jan. 31
+    date: '1961-01-31'
+    place: washington
+    thread: farm
+    c: 'The White House releases four farm task force reports: over-all problems, feed grains, wheat and cotton.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 176.'
+  - id: cal.1961-01-31.farm-2
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: farm
+    c: '"Key Elements of the Agricultural Situation," by Efferson, Soth and Tapp: under present programs output will outrun consumption, surpluses pile up and costs stay $2 billion to $4 billion a year; neither wider markets nor giveaways can end the wheat and grain surplus. Short run: greatly expanded land retirement from fall 1961 plantings, price support conditional on it, a conservation reserve, curbing programs that add output (the $250 million of Agricultural Conservation payments might go to land retirement); no higher wheat or corn supports, dairy supports unchanged.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 176. Long run: whole farms retired, Rural Development widened, marginal areas in depressed-area programs; adjustment "depends largely on the achievement of a vigorous rate of growth" and non-farm jobs; farmers "would be unlikely to support rigid supply control programs at this time"; costs partly offset in 1961 by lower support and storage costs. The soil bank''s conservation reserve, begun in 1956, expired in 1960. CQ: the report appears to clash with the wheat task force and with Kennedy''s campaign support for supply management, and to endorse Eisenhower''s soil bank and conservation reserve. CQ: Eisenhower had many times in recent years asked for sharp cuts in Agricultural Conservation payments (176). Names: Efferson, Soth, Tapp.'
+    tags: [name:j-n-efferson, name:lauren-soth, name:jess-w-tapp]
+  - id: cal.1961-01-31.farm-3
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: farm
+    c: 'The feed grains group of 13, Fred Heinkel chairman: government holdings were 70 million tons, worth $3.6 billion, on Jan. 1 and may reach 90 million tons by Oct. 1, 1962, without controls. Too late for mandatory controls in 1961: an emergency voluntary program, higher price support and in-kind bonuses for farmers who retire feed grain acres; details to follow.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 176. In 1960 corn was supported at 65 percent of parity, the other feed grains a little lower, with no production or marketing controls (176). Names: Heinkel.'
+    tags: [name:fred-v-heinkel, ok:name-untagged]
+  - id: cal.1961-01-31.farm-4
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: farm
+    c: 'The wheat task force under John Schnittker, Carl Bruns of the National Wheat Growers on it: new law before May 15 for the 1962 crop; marketing quotas in bushels, 900 million the first year and 950 million the second, the rest of need drawn from government stocks until these are gone, and the quota then raised to the need; the 15-acre exemption ended.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 176, 177. Farmers grow about 1.25 billion bushels against markets of about 1.1 billion (CQ prints "1.1 million"); 53 million acres planted, 45 million needed, plus some 100 million bushels for seed and feed; the eight million acres must not go to feed grains, so some wheat land must be retired, by conservation payments or as a condition of the quota (176, 177). CQ points to a like proposal of 1960 (177). Names: Schnittker, Bruns.'
+    tags: [name:schnittker-john-a, name:carl-bruns]
+  - id: cal.1961-01-31.farm-5
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: farm
+    c: 'The Cotton Advisory Committee under Alexander Nunn makes no long-range recommendation: for 1961 the industry agrees on continuing export subsidies and the present support program (at least 70 percent of parity, a national allotment of at least 16 million acres); base supports on 7/8-inch middling, not the average of the crop.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177. The two-price support program of 1959 and 1960 lapsed with the 1960 crop (177). Names: Nunn.'
+    tags: [name:alex-nunn]
+  - id: cal.1961-01-31.space-2
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: space
+    also: [intelligence, defense]
+    c: Samos II, an experimental reconnaissance satellite with photographic equipment to find Soviet missile bases, goes into polar orbit, the first time.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177.'
+  - id: cal.1961-01-31.press-and-broadcasting
+    when: Jan. 31–Feb. 1
+    date: '1961-01-31'
+    place: washington
+    thread: press-and-broadcasting
+    also: [elections-1964, congress]
+    c: At Senate hearings on amending Section 315 of the Communications Act, Pastore asks whether an incumbent President would debate an outside candidate on television, a reporter says at the Feb. 1 news conference, adding that Robert Kennedy had doubted it after the election.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197. Names: Pastore, Kennedy. Check: the hearings'' days, taken from the reporter''s "yesterday and today."'
+    tags: [name:pastore-john-o, name:kennedy-robert-f]

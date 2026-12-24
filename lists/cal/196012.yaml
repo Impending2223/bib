@@ -2695,7 +2695,13 @@ entries:
     thread: transition-and-staff
     also: [jobs-and-wages]
     c: 'Kennedy appoints an 11-member committee under Senator Paul H. Douglas to draft a program for depressed areas: growth and new jobs where unemployment is chronic, removal of handicaps to industrial development and investment in new industries.'
-    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1953. [[w.cq-weekly-report]], Jan. 6, 1961, 6, 9 (the task force). Check: CQ (Jan. 6, 1961, 9) gives a 23-man task force appointed Dec. 5; p. 6 says a committee was named late in November. Names: Kennedy, Douglas.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1953. [[w.cq-weekly-report]], Jan. 6, 1961, 6, 9 (the task force). [[w.cq-weekly-report]], Feb. 3, 1961, 186. Check: CQ (Jan. 6, 1961, 9) gives a 23-man task force appointed Dec. 5; p. 6 says a committee was named late in November. Check: CQ (Feb. 3, 1961, 186) gives a 22-man task force appointed Dec. 5; the President''s letter of Jan. 25, 1961 (190) dates it Dec. 4. Names: Kennedy, Douglas.'
+    src:
+      c: db099ca5
+      rows:
+        - 'w.cq-weekly-report Dec. 9, 1960, 1953: all'
+        - 'w.cq-weekly-report Jan. 6, 1961, 6, 9: ?'
+        - 'w.cq-weekly-report Feb. 3, 1961, 186: date'
     tags: [name:kennedy-john-f, name:douglas-paul-h]
   - id: cal.1960-12-04.africa
     when: Dec. 4–5
@@ -10338,6 +10344,14 @@ entries:
     c: Eisenhower accepts the resignation of Amory Houghton as Ambassador to France, effective Jan. 20.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Houghton. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:houghton-amory, ok:fields-place]
+  - id: cal.1960-12-13.jobs-and-wages
+    when: Dec. 13
+    date: '1960-12-13'
+    thread: jobs-and-wages
+    also: [transition-and-staff]
+    c: Hodges, Commerce Secretary-designate, says he expects his Department to run any federal aid to depressed areas.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 189. Names: Hodges.'
+    tags: [name:hodges-luther-h]
   - id: cal.1960-12-14.africa
     when: Dec. 14
     date: '1960-12-14'
@@ -17616,8 +17630,16 @@ entries:
     when: Dec. 21
     date: '1960-12-21'
     thread: transition-and-staff
-    c: 'Landis''s 16 recommendations: renew the Reorganization Act of 1949, lapsed 1959, for two to four years, plans to stand unless both houses disapprove; plans making agency chairmen serve at the President''s pleasure and run administration, and delegating cases to panels and examiners; White House offices for transportation, communications and energy policy and for oversight of the agencies, replacing some Special Assistants, the Advisory Committee on Government Organization and the Office of Emergency Management; an executive order on ethics and ex parte approaches; and an Administrative Conference of the United States.'
-    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019-2020. Names: Landis.'
+    c: 'Landis''s 16 recommendations: renew the Reorganization Act of 1949, lapsed 1959, for two to four years, plans to stand unless both houses disapprove;{2} plans making agency chairmen serve at the President''s pleasure and run administration, and delegating cases to panels and examiners; White House offices for transportation, communications and energy policy and for oversight of the agencies, replacing some Special Assistants, the Advisory Committee on Government Organization and the Office of Emergency Management; an executive order on ethics and ex parte approaches; and an Administrative Conference of the United States.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019-2020. [[w.cq-weekly-report]], Feb. 3, 1961, 171. Names: Landis.'
+    src:
+      c: 0dc55ad6
+      rows:
+        - 'w.cq-weekly-report Dec. 30, 1960, 2019-2020: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 171: 2'
     tags: [name:landis-james-m]
   - id: cal.1960-12-21.immigration
     when: Dec. 21
@@ -18979,6 +19001,14 @@ entries:
     also: [farm, trade]
     c: Brazil's chargé in Washington says the United States acted with "cold indifference" to an old and trusted ally in giving Brazil only 11,474 of the 824,299 tons cut from Cuba, and is confident Congress will take note in revising the Sugar Act. At the House hearings there was also complaint that Peru got too little of the Cuban cut.
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 129.'
+  - id: cal.1960-12-23.jobs-and-wages
+    when: Dec. 23
+    date: '1960-12-23'
+    thread: jobs-and-wages
+    also: [lobbying]
+    c: The U.S. Chamber of Commerce's Washington Report says it will go on opposing the unions' unemployment insurance demands.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 185.'
+    tags: [ok:fields-place]
   - id: cal.1960-12-24.oil
     when: Dec. 24
     date: '1960-12-24'
@@ -23141,14 +23171,15 @@ entries:
     when: Dec.
     date: 1960-12
     thread: republican-party-congress
-    c: 'Halleck, the House Republican leader, meets Howard Smith and other Southern Democrats after the election: in the new Congress they will see "eye to eye."{1} William M. Colmer of Mississippi, the Rules Committee''s second Democrat, with them.{3} Smith''s Rules Committee to hold back Kennedy''s domestic bills.{2}'
-    n: '[[w.kabaservice-rule-and-ruin]], 43; [[w.cq-weekly-report]], Dec. 16, 1960, 1961. Check: CQ, Dec. 16, 1960, 1961, dates the meeting Nov. 28. To check: "House Republican Challenges Halleck on Coalition with South," *CQ*, Dec. 15, 1960 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.33). See [[cal.1961-01-31.rules]]. Names: Halleck, Smith, Colmer.'
+    c: 'Halleck, the House Republican leader, meets Howard Smith and other Southern Democrats after the election: in the new Congress they will see "eye to eye."{1} William M. Colmer of Mississippi, the Rules Committee''s second Democrat, with them.{3} Smith''s Rules Committee to hold back Kennedy''s domestic bills.{2} CQ: the meeting apparently to consolidate "working arrangements."{4}'
+    n: '[[w.kabaservice-rule-and-ruin]], 43; [[w.cq-weekly-report]], Dec. 16, 1960, 1961. [[w.cq-weekly-report]], Feb. 3, 1961, 174. Check: CQ, Dec. 16, 1960, 1961, and Feb. 3, 1961, 174, date the meeting Nov. 28. To check: "House Republican Challenges Halleck on Coalition with South," *CQ*, Dec. 15, 1960 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.33). See [[cal.1961-01-31.rules]]. Names: Halleck, Smith, Colmer.'
     src:
-      c: 25ba992c
+      c: 'e783faa1'
       rows:
         - 'w.kabaservice-rule-and-ruin 43: 1, 2'
         - 'via w.kabaservice-rule-and-ruin 43 n.33: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, 1961: 1, 3, 2'
+        - 'w.cq-weekly-report Feb. 3, 1961, 174: 1, 4'
     tags: [name:halleck-charles-a, name:smith-howard-w, name:colmer-william-m]
   - id: cal.1960-12.goldwater-2
     when: Dec.
@@ -25457,3 +25488,17 @@ entries:
     also: [congress]
     c: The Senate Post Office and Civil Service Committee releases "United States Government Policy and Supporting Positions," a 141-page list of every executive job exempt from career merit systems, with its place, holder, salary, status and manner of appointment, and of judicial vacancies and the legislative jobs the President fills.
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, 80. Check: the place (the capital of the government whose act it is).'
+  - id: cal.1960-12.republican-party-congress-2
+    when: Dec.
+    date: 1960-12
+    thread: republican-party-congress
+    also: [rules]
+    c: Republicans who share Curtis's views speak with Halleck and his associates to persuade them against a coalition with the Southern Democrats; Clarence Brown of Rules reportedly leads House Republican leaders' resistance to Curtis's view.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 174. Names: Curtis, Halleck, Brown.'
+    tags: [name:curtis-thomas-b, name:halleck-charles-a, name:brown-clarence-j]
+  - id: cal.1960-12-31.jobs-and-wages
+    when: Dec. 31
+    date: '1960-12-31'
+    thread: jobs-and-wages
+    c: 'State unemployment insurance in 1960: $2.5 billion taken in, nearly $2.7 billion paid out; $6.6 billion in the trust fund at year''s end, Michigan''s reserve among the thinnest.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 181, 182. CQ''s chart of Labor Department figures, by State (182): U.S. average weekly benefit $32 in the first half of 1960, average weekly wage in covered work (1959) $91, average employer State tax 1.9 percent of taxable wages; benefits paid $2,726,767,000, collections $2,483,130,000, reserve $6,643,400,000. State average rates run from 0.5 percent in Iowa and Colorado to 3.1 in Pennsylvania (181). Through March 1960 the program had taken in $30.4 billion and paid $24.2 billion (181).'

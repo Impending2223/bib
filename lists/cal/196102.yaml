@@ -162,13 +162,18 @@ entries:
     date: '1961-02-01'
     thread: economy
     also: [defense]
-    c: On Gilpatric's recommendation Kennedy rescinds Eisenhower's directive of Nov. 16, 1960, curtailing dependents abroad; a smaller reduction in their place. Gilpatric also proposes less spending by military and civilian personnel and on contract services, and host countries sharing the costs of joint training facilities.
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450. See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower.'
+    c: On Gilpatric's recommendation Kennedy rescinds Eisenhower's directive of Nov. 16, 1960, curtailing dependents abroad;{2} a smaller reduction in their place. Gilpatric also proposes less spending by military and civilian personnel and on contract services, and host countries sharing the costs of joint training facilities.{3} The limits are to be lifted as soon as arrangements are made; McNamara has found equivalent savings in personnel costs, so the dollar is no weaker for it.{4} The Joint Chiefs were most concerned about the order's effect on morale and enlistment.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 195. See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower, McNamara.'
     src:
-      c: 90b1d5d9
+      c: da170073
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: all'
-    tags: [name:gilpatric-roswell-l, name:kennedy-john-f, name:eisenhower-dwight-d]
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 169: 2, 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 195: 5'
+    tags: [name:gilpatric-roswell-l, name:kennedy-john-f, name:eisenhower-dwight-d, name:mcnamara-robert-s]
     time_range:
       - 1961-02-01T14:00Z
       - 1961-02-01T22:00Z
@@ -196,12 +201,13 @@ entries:
     when: Feb. 1
     date: '1961-02-01'
     thread: defense
-    c: A Minuteman ICBM's first flight test, fully successful.
-    n: '[[w.poole-joint-chiefs-of-staff]], 35–36.'
+    c: A Minuteman ICBM's first flight test, fully successful.{1} The three-stage solid-fuel missile is shot 4,200 miles down the Atlantic range to its target.{2}
+    n: '[[w.poole-joint-chiefs-of-staff]], 35–36; [[w.cq-weekly-report]], Feb. 3, 1961, 177.'
     src:
-      c: 2c35fcbb
+      c: bb362d95
       rows:
-        - 'w.poole-joint-chiefs-of-staff 35–36: all'
+        - 'w.poole-joint-chiefs-of-staff 35–36: 1'
+        - 'w.cq-weekly-report Feb. 3, 1961, 177: 1, 2'
   - id: cal.1961-02-01.defense-3
     when: Feb. 1
     date: '1961-02-01'
@@ -448,8 +454,24 @@ entries:
     also: [soviet-union, congo, defense]
     follows:
       - cal.1961-02-01.economy
-    c: 'News conference, the second, State Department auditorium, 4 p.m. Announced: the ban on dependents'' travel abroad to be lifted; five pilot food-stamp areas; faster Veterans Administration insurance dividends, over $250 million; a lower FHA maximum interest. Asked about Khrushchev and the U.N., the RB-47 fliers, a tax cut (not now), the Congo.'
-    n: 'The President''s News Conference of February 1, 1961, [1961 Pub. Papers 30](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=88) (Feb. 1, 1961). Names: Kennedy, Khrushchev.'
+    c: 'News conference, the second, State Department auditorium, 4 p.m.{2} Announced: the ban on dependents'' travel abroad to be lifted;{3} five pilot food-stamp areas;{5} faster Veterans Administration insurance dividends, over $250 million;{6} a lower FHA maximum interest.{8} Asked about Khrushchev and the U.N., the RB-47 fliers, a tax cut (not now), the Congo.{9} Also lower interest on new Community Facilities Administration loans for public works, and the housing agency told to hasten approved projects.{10} One food-stamp area each in West Virginia, Pennsylvania, southern Illinois and eastern Kentucky, a fifth undetermined; the insurance dividends to be paid out this winter; the FHA maximum cut from 5 3/4 to 5 1/2 percent.{11} The Veterans Administration''s insurance fund has very ample reserves.{12} Also asked about civil rights, revenue and prices, the State of the Union''s picture, Berlin, China, Latin America, defense, the Rules vote, farm legislation, the Santa Maria, delinquency, the Gaither Report, visits, a 1964 debate and Burke''s speech.{13}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '4'
+      '8': '7'
+      '9': '7'
+    n: 'The President''s News Conference of February 1, 1961, [1961 Pub. Papers 30](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=88) (Feb. 1, 1961). [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 195–199. [[w.cq-weekly-report]], Feb. 3, 1961, 195. Names: Kennedy, Khrushchev.'
+    src:
+      c: 03ac3082
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=88: 2, 3, 5, 6, 8, 9'
+        - 'w.cq-weekly-report Feb. 3, 1961, 169: 3, 6, 8, 10'
+        - 'w.cq-weekly-report Feb. 3, 1961, 195: 11, 12'
+        - 'w.cq-weekly-report Feb. 3, 1961, 195–199: 2, 13'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:zr]
     time_zone: America/New_York
   - id: cal.1961-02-01.china-army
@@ -1084,12 +1106,17 @@ entries:
   - id: cal.1961-02-01.berlin-and-vienna
     when: Feb. 1
     date: '1961-02-01'
+    time: 1961-02-01T21:00Z
     place: washington
     thread: berlin-and-vienna
     also: [west-germany]
-    c: 'Kennedy, asked at his press conference about the silence on Germany and Berlin: "There is no change in our view on Berlin."'
-    n: '[[w.aapd-1961]], no. 51, 208 n.8. Names: Kennedy.'
+    follows:
+      - cal.1961-02-01.portugal
+    part_of: cal.1961-02-01.economy-2
+    c: 'Kennedy, asked at his press conference about the silence on Germany and Berlin: "There is no change in our view on Berlin." The omission from the State of the Union, he says, means nothing, the view the same as the previous administration''s. A reporter recalls that last fall he foresaw a possible Berlin and Germany crisis in the spring.'
+    n: '[[w.aapd-1961]], no. 51, 208 n.8; [[w.cq-weekly-report]], Feb. 3, 1961, 198. The order: after [[cal.1961-02-01.portugal]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
     tags: [name:kennedy-john-f]
+    aliases: [cal.1961-02-01.berlin-and-vienna-2]
   - id: cal.1961-02-01.iran
     when: Feb. 1
     date: '1961-02-01'
@@ -1106,15 +1133,307 @@ entries:
     c: 'De Gaulle to Richard Nixon, thanking for Nixon''s letter on leaving the vice presidency: excellent memories of their dealings in the United States; he and his wife would be glad to receive the Nixons at the Élysée on a European trip.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 35. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Nixon.'
     tags: [name:de-gaulle-charles, name:nixon-richard-m]
+  - id: cal.1961-02-01.rules
+    when: Feb. 1
+    date: '1961-02-01'
+    place: washington
+    thread: rules
+    also: [democratic-party, congress]
+    follows:
+      - cal.1961-01-31.rules
+    c: 'House Democrats'' Committee on Committees names Sisk and Elliott unanimously to the two new Rules seats; Republicans put off their three until the following week. CQ: the appointments assure Rules approval of most of Kennedy''s priority bills, but without Republican support some, civil rights above all, may be blocked; Elliott has opposed civil rights measures.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 171. CQ''s 86th Congress scores, conservative coalition support and opposition, federal role larger and smaller: Elliott 23, 57, 67, 17 percent; Sisk 0, 100, 100, 0. Names: Sisk, Elliott, Kennedy.'
+    tags: [name:sisk-bernice-f, name:elliott-carl-a, name:kennedy-john-f]
+  - id: cal.1961-02-01.republican-party-congress
+    when: Feb. 1
+    date: '1961-02-01'
+    place: washington
+    thread: republican-party-congress
+    follows:
+      - cal.1961-01-31.rules
+    c: At the House Republican Committee on Committees, Clare Hoffman circulates a mimeographed list headed "Republicans Voting with Sam." Halleck says he has no plans to punish the independents for their vote.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 174. Names: Hoffman, Halleck, Rayburn.'
+    tags: [name:hoffman-clare-e, name:halleck-charles-a, name:rayburn-sam]
+  - id: cal.1961-02-01.farm
+    when: Feb. 1
+    date: '1961-02-01'
+    thread: farm
+    also: [economy]
+    c: 'The Agriculture Department: farm prices fell 0.4 percent in the month to Jan. 15, the first fall since August 1960.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177.'
+  - id: cal.1961-02-01.conservation
+    when: Feb. 1
+    date: '1961-02-01'
+    thread: conservation
+    also: [states-and-cities]
+    c: The governors of Delaware, New Jersey, New York and Pennsylvania approve a federal-interstate compact for the long-range development of the Delaware River Basin, with a regional agency; the four legislatures, Congress and the President must still approve.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177.'
+    tags: [state:de, state:nj, state:ny, state:pa, ok:fields-place]
+  - id: cal.1961-02-01.soviet-union-6
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: soviet-union
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: no sign, public or private, that Khrushchev plans to visit; wait to say whether he would see him. The two released RB-47 fliers, after leave and Air Force debriefing, should be free to talk to the press. Stevenson had guessed he would be glad to meet him. A reporter says the Pentagon holds the fliers'' silence to be in the national interest.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 195. See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Khrushchev, Stevenson.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:stevenson-adlai-e]
+  - id: cal.1961-02-01.civil-rights-the-executive
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: civil-rights-the-executive
+    follows:
+      - cal.1961-02-01.program
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: what steps executive action could take to widen civil rights is under study; he hopes to conclude shortly and make a statement. The question recalls his Los Angeles campaign speech.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 196. The order: after [[cal.1961-02-01.program]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.economy-3
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: economy
+    follows:
+      - cal.1961-02-01.press-and-broadcasting
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: no tax cut now; the economy to be judged again in two or three months. His new proposals, sent within 14 days, will not of themselves unbalance the budget; each will name its revenue. Spending figures follow when the Budget Bureau finishes its analysis. Critics, a reporter says, warn the added spending may force the nation to "kick the bottom out of the money barrel."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 195, 197. The order: after [[cal.1961-02-01.press-and-broadcasting]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.economy-4
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: economy
+    follows:
+      - cal.1961-02-01.rules-2
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on revenue and prices: he will go ahead with Eisenhower''s revenue requests, among them $843 million in mail rates, though doubtful Congress will vote so much; some of the budget''s revenue estimates are generous, and it shows a $900 million Post Office deficit. Prices have risen steadily through U.S. history and he cannot judge the next 12 months. No devaluation; price stability, without accepting that only a slack economy keeps the cost of living level.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197. The order: after [[cal.1961-02-01.rules-2]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.program
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: program
+    follows:
+      - cal.1961-02-01.economy-3
+    part_of: cal.1961-02-01.economy-2
+    c: 'Answering critics of the State of the Union''s dark picture, he says it is accurate as he sees it: he is not a candidate for at least four years, and to call it laid on thick for political reasons is "a serious mistake." Sacrifices he will ask of the people when needed; 5.5 million are unemployed, over 60 million employed.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 196. The order: after [[cal.1961-02-01.economy-3]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.program-2
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: program
+    also: [laos, congo, cuba]
+    follows:
+      - cal.1961-02-01.civil-rights-the-executive
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: things are less satisfactory than last fall; he is not yet convinced the tide has turned in some critical areas. He cites Communist intervention in Laos, the Congo''s sharp deterioration as U.N. contingents leave, and Castro''s tighter control, thousands of tons of arms and a larger militia in Cuba.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 196. The order: after [[cal.1961-02-01.civil-rights-the-executive]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Castro.'
+    tags: [name:kennedy-john-f, name:castro-fidel]
+  - id: cal.1961-02-01.congo-5
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: congo
+    also: [laos, soviet-union, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-01.program-2
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: Ambassadors Timberlake and Brown, and General Norstad, are in Washington, Thompson due next week; steps to stop the Congo''s deterioration are being weighed, with nothing further to say.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 196. The order: after [[cal.1961-02-01.program-2]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Timberlake, Brown, Norstad, Thompson.'
+    tags: [name:kennedy-john-f, name:timberlake-clare-h, name:brown-winthrop-g, name:norstad-lauris, name:thompson-llewellyn-e]
+  - id: cal.1961-02-01.jobs-and-wages
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: jobs-and-wages
+    also: [labor]
+    follows:
+      - cal.1961-02-01.congo-5
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on unemployment compensation: emergency payments to those who have used up benefits come first; permanent standards, duration and benefits in a second message in March or April. Labor-management proposals not within 14 days.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 196. The order: after [[cal.1961-02-01.congo-5]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.rules-2
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: rules
+    follows:
+      - cal.1961-02-01.jobs-and-wages
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on the Rules vote: Speaker Rayburn succeeded, so the House can vote on the bills; the House, perhaps the country, is closely divided, and close debates in both chambers are to be expected. Should the House reject the program, the country has at least shown its view.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 196, 197. The order: after [[cal.1961-02-01.jobs-and-wages]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Rayburn.'
+    tags: [name:kennedy-john-f, name:rayburn-sam]
+  - id: cal.1961-02-01.defense-4
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: defense
+    follows:
+      - cal.1961-02-01.europe-and-the-alliance-13
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on military policy: a preliminary assessment of whether strength matches plans, due at the end of February, may change budget requests and command decisions; no criticism of Eisenhower is meant. Chinese Communist strength and Communist intervention are growing; limited-war capacity as well as the nuclear deterrent is in question.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197. The order: after [[cal.1961-02-01.europe-and-the-alliance-13]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Eisenhower.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1961-02-01.farm-2
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: farm
+    follows:
+      - cal.1961-02-01.elections-1964
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: feed grain legislation goes to Congress within seven days, he believes, and wheat legislation in February; cotton is different. A task force reported on cotton, feed grains and wheat the day before; price supports wait for the Secretary''s bill.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197. The order: after [[cal.1961-02-01.elections-1964]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.portugal
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: portugal
+    follows:
+      - cal.1961-02-01.farm-2
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on the Santa Maria: the U.S. is concerned for the lives of Americans and other passengers and aware of Portugal''s wish to regain the ship; it knows of no Portuguese protest or threat to U.S. air rights in the Azores, though Portugal has made its concern known.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197, 198. The order: after [[cal.1961-02-01.farm-2]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.latin-america-7
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: latin-america
+    follows:
+      - cal.1961-02-01.china-5
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: the Food for Peace Mission leaves in the next few days; Berle, head of the new interdepartmental task force as assistant to the Secretary of State, will with Rusk and Mann carry out the commitments to Latin America.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 198. The order: after [[cal.1961-02-01.china-5]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Berle, Rusk, Mann.'
+    tags: [name:kennedy-john-f, name:berle-adolf-a, name:rusk-dean, name:mann-thomas-c]
+  - id: cal.1961-02-01.china-5
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: china
+    also: [cuba, poland]
+    follows:
+      - cal.1961-02-01.berlin-and-vienna
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: six Americans sentenced to 30 years in Cuba (the Swiss minister represents U.S. interests) and five held six years and more in China; while those in China are held, normal relations are extremely difficult. The U.S. asked to put off the Warsaw talks from February to March, the meetings having become a matter of form.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 198. The order: after [[cal.1961-02-01.berlin-and-vienna]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.defense-5
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: defense
+    follows:
+      - cal.1961-02-01.latin-america-7
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: Nike-Zeus and anti-missile spending are being considered by Defense and the President''s Science Advisory Committee; he discussed it with Wiesner that day and judges with care sums that run into billions.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 198. The order: after [[cal.1961-02-01.latin-america-7]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Wiesner.'
+    tags: [name:kennedy-john-f, name:wiesner-jerome-b]
+  - id: cal.1961-02-01.crime-and-hijacking
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: crime-and-hijacking
+    follows:
+      - cal.1961-02-01.defense-5
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on juvenile delinquency and violence in films and on air: legislation is under consideration, but federal influence on movies is limited and parents come first; housing and schools shape the conditions children grow up in. The questioner cites concern from J. Edgar Hoover, parents and clergy, and a Senate committee''s investigation.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 198. The order: after [[cal.1961-02-01.defense-5]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Hoover.'
+    tags: [name:kennedy-john-f, name:hoover-j-edgar]
+  - id: cal.1961-02-01.defense-6
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: defense
+    follows:
+      - cal.1961-02-01.crime-and-hijacking
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on the Gaither Report: parts are dated, others involve security; he has not finished reading it and hopes to judge shortly whether parts can be released.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 198, 199. The order: after [[cal.1961-02-01.crime-and-hijacking]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.elections-1964
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: elections-1964
+    follows:
+      - cal.1961-02-01.defense-4
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: if a candidate in 1964, he would agree to a television debate.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197. The order: after [[cal.1961-02-01.defense-4]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.transition-and-staff
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: transition-and-staff
+    also: [confirmations]
+    follows:
+      - cal.1961-02-01.economy-4
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: he calls himself a Democrat elected President and hopes to be a responsible one; the problem he did not foresee is getting decisions on security carried out in the field. Ambassadorial names, London and Paris among them, go to the Senate as agreements come back. At Mrs. Kennedy''s request he says that over 100,000 letters and telegrams of congratulation have come since the election, too many to answer each.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 195, 197, 198, 199. The order: after [[cal.1961-02-01.economy-4]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-01.europe-and-the-alliance-13
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: europe-and-the-alliance
+    follows:
+      - cal.1961-02-01.transition-and-staff
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference: no announcement yet of visits by Macmillan or de Gaulle; timing is to be agreed with the countries.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 197. The order: after [[cal.1961-02-01.transition-and-staff]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Macmillan, de Gaulle.'
+    tags: [name:kennedy-john-f, name:macmillan-harold, name:de-gaulle-charles]
+  - id: cal.1961-02-01.press-and-broadcasting
+    when: Feb. 1
+    date: '1961-02-01'
+    time: 1961-02-01T21:00Z
+    place: washington
+    thread: press-and-broadcasting
+    also: [right-and-the-military]
+    follows:
+      - cal.1961-02-01.soviet-union-6
+    part_of: cal.1961-02-01.economy-2
+    c: 'At the news conference on Burke''s speech: the procedure is a traditional one, and statements on national security by high officials should "represent national policy"; Eisenhower''s administration made over 65 known efforts to keep military speeches in line with foreign policy, and the rule does not restrain speeches that do not involve national security. Burke may not have known, when his speech was drafted, that the fliers would be released.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177, 195. The order: after [[cal.1961-02-01.soviet-union-6]], the printed order of the conference ([[w.cq-weekly-report]], Feb. 3, 1961, 195–199). See [[cal.1961-02-01.economy-2]]. Names: Kennedy, Burke, Eisenhower. Check: CQ (Feb. 3, 1961, 177) dates the answer on Burke''s speech Feb. 2; the conference was Feb. 1.'
+    tags: [name:kennedy-john-f, name:burke-arleigh-a, name:eisenhower-dwight-d]
   - id: cal.1961-02-02.program
     when: Feb. 2
     date: '1961-02-02'
     thread: jobs-and-wages
     also: [welfare]
-    c: Special message on economic recovery and growth.{1} Temporary unemployment benefits, aid to children of the unemployed, minimum wage, area redevelopment, housing, Social Security.{2} No tax cut yet.{3}
-    n: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
+    c: Special message on economic recovery and growth.{1} Temporary unemployment benefits, aid to children of the unemployed, minimum wage, area redevelopment, housing, Social Security.{2} No tax cut yet.{3} Patterned closely on the Samuelson task force's report to him of Jan. 5.{4} Also output and the budget, credit, public works and highways, veterans' dividends, resources, tax incentives and labor-management policy.{5}
+    n: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 199–203. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
     src:
-      c: 00a05913
+      c: 754f1e3b
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99: 1, 2, 3'
         - 'w.stein-fiscal-revolution-in-america 386: 1'
@@ -1123,6 +1442,8 @@ entries:
         - 'w.sundquist-politics-and-policy 35: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 126: 2'
         - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 169: 1, 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 199–203: 1, 5'
     tags: [name:kennedy-john-f, name:heller-walter-w, name:tobin-james, name:gordon-kermit]
     short: Recovery message
     to:
@@ -1805,6 +2126,136 @@ entries:
         - 'w.cq-weekly-report Jan. 6, 1961, ii: 1'
         - 'w.cq-weekly-report Jan. 20, 1961, ii: 1'
     tags: [state:tx, city:dallas]
+  - id: cal.1961-02-02.economy-7
+    when: Feb. 2
+    date: '1961-02-02'
+    thread: economy
+    c: 'The Commerce Department: business inventories cut by $450 million in December, the sharpest cut since the 1958 recession.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 177.'
+  - id: cal.1961-02-02.economy-2
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: economy
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message: 1960 output was $503 billion against a capacity of $535 billion, and over a third of the unemployed could have had jobs; even at the $515 billion projected for 1961, unemployment would stay at 6 to 7 percent. The budget should balance over the cycle, the present taxes yielding over $90 billion in fiscal 1962 at full employment; he will ask more if the first quarter calls for it. The message puts no price on the program, which he says will not of itself unbalance the January budget; CQ expects a substantial fiscal 1962 deficit.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 169, 199. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.economy-3
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: economy
+    also: [economy-gold, farm]
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message on credit: long-term rates should fall while further falls in short-term rates, which would drain funds abroad, are checked; Treasury and Federal Reserve are working together. Separate messages on payments and gold, and on agriculture, will follow.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 199, 200. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.cities-and-housing
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: cities-and-housing
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message on housing: the FNMA stock-purchase requirement for mortgages sold to it is halved for a time and the Home Loan Bank Board asked to help lower rates; public facility loans are widened; the Housing Agency is to favor ready projects in areas of chronic unemployment and speed college housing funds. A wider urban program will be recommended shortly. He has been assured that many leading lenders find mortgage yields unrealistic and will help lower rates. He has wired the mayors of 297 cities to speed urban renewal.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 169, 200. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.welfare
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: welfare
+    also: [farm]
+    part_of: cal.1961-02-02.program
+    c: Recovery message asks an interim amendment to Aid to Dependent Children covering the children of the needy unemployed; pilot food stamps in West Virginia, Pennsylvania, eastern Kentucky, northern Minnesota, southern Illinois and the Detroit area; and Agriculture's recommendations to improve school lunches.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 201. Check: CQ (Feb. 3, 1961, 169) has six States for the pilot food stamps; the Feb. 1 news conference announced five pilot areas. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.jobs-and-wages
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: jobs-and-wages
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message: the Labor Secretary is to improve the Employment Service for claimants and job seekers, in depressed and rural areas, for the displaced, older workers and new graduates; he urges area redevelopment without delay, with loans, grants, technical aid and retraining for urban and rural areas alike.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 201. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.social-security
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: social-security
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message asks five Social Security changes from Apr. 1: a $43 minimum (from $33), benefits for men at 62 (600,000 people), one covered quarter in four to qualify (170,000), widows at 85 percent of the husband''s benefit (from 75; 1,550,000) and disability benefits after six months (85,000). All from Apr. 1, financed by a quarter-point more payroll tax from 1963; no medical care is asked in this message.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 169, 201, 202. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.veterans
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: veterans
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message: the Veterans Administration is asked to pay the 1961 dividends of $258 million on National Service and U.S. Government life insurance early, much of it within 30 to 60 days; he hopes a second dividend can follow.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 202. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.economy-4
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: economy
+    part_of: cal.1961-02-02.program
+    c: Recovery message orders agencies to review and speed procurement and construction, reporting by Mar. 1, and Cabinet and agency heads to list by Feb. 17 public works that can be speeded or started; the Budget Director and CEA chairman are to appraise them.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 202. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.economy-5
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: economy
+    also: [transportation]
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message: the Commerce Secretary is to release at once the whole $724 million balance of this year''s federal highway money to the States; agencies are to give preference to labor-surplus areas, and Defense, Labor and GSA to improve how contracts reach their firms. Commerce is also to recommend how to speed highway construction further if need be.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 202. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.economy-6
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: economy
+    also: [economy-investment-credit]
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message on tax: later, a change to give investment in plant and equipment more incentive, paid for by removing unwarranted special benefits and improving compliance, without cutting revenue.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 169, 179, 203. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f, ok:name-untagged]
+  - id: cal.1961-02-02.conservation
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: conservation
+    also: [atomic-power]
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message on resources: a long-range minerals policy; priority for water, desalting above all, with uniform cost-sharing; more forest credit, research and funds; energy development, nuclear fusion included, and regional power pooling.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 203. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.labor
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: labor
+    also: [economy]
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message: an executive order will establish the President''s Advisory Committee on Labor-Management Policy, of labor, management and the public; prices turn on wage and price decisions, and the government will use fiscal and monetary tools to arrest inflation. Further proposals within 75 days if these prove inadequate.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 203. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-02.jobs-and-wages-2
+    when: Feb. 2
+    date: '1961-02-02'
+    place: washington
+    thread: jobs-and-wages
+    also: [economy]
+    part_of: cal.1961-02-02.program
+    c: 'Recovery message asks a temporary extension of unemployment benefits by federal advances, repaid by raising the taxable wage from $3,000 to $4,800, permanent changes to follow by the end of March; a minimum wage of $1.15, then $1.25, for several million more, newly covered workers starting at $1.00 and rising to $1.25. January''s unemployed he puts at 5.4 million, over 1.3 million out 15 weeks or more, about 500,000 with benefits used up. CQ: a 12-month federal program adding up to 13 weeks.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 169, 180, 185, 202. See [[cal.1961-02-02.program]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-02-03.immigration
     when: Feb. 3
     date: '1961-02-03'
@@ -2583,6 +3034,124 @@ entries:
     c: 'Jones to Harman: nuclear proliferation is anathema to the U.S., and, rightly or wrongly, suspicion of seeking the weapon has fallen on Israel; a quiet visit by qualified experts, offered by Israel itself, would be invaluable in allaying it. Jones judges that Harman would rather the matter had not come up, took the nudge as tactful and will probably say something to Rusk.'
     n: '[FRUS 1961–63, XVII, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v17/d7) (Jones''s memorandum, with his comment). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-02-03.middle-east-dimona]]. Names: Jones, Harman, Rusk.'
     tags: [name:jones-g-lewis, name:harman-avraham, name:rusk-dean]
+  - id: cal.1961-02-03.program
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: program
+    also: [republican-party-congress]
+    follows:
+      - cal.1961-01-30.program
+    c: 'Dirksen, Senate Republican leader, on the State of the Union: budget balancing goes "down the drain" if all Kennedy''s proposals pass; Republicans will try to see that "no ill-digested stuff" is "rushed through Congress."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, ii. Names: Dirksen, Kennedy. Check: the day.'
+    tags: [name:dirksen-everett, name:kennedy-john-f]
+  - id: cal.1961-02-03.program-2
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: program
+    follows:
+      - cal.1961-01-30.program
+    c: Fulbright, Senate Foreign Relations chairman, calls the State of the Union message "sobering and realistic."
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, ii. Names: Fulbright. Check: the day.'
+    tags: [name:fulbright-j-william]
+  - id: cal.1961-02-03.program-3
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: program
+    also: [civil-rights-bill]
+    follows:
+      - cal.1961-01-30.program
+    c: 'Hale Boggs on the State of the Union: "certainly completely conciliatory toward the South. ... There was no recommendation for radical civil rights legislation of any kind."'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, ii, 169. Names: Boggs. Check: the day.'
+    tags: [name:boggs-hale]
+  - id: cal.1961-02-03.republican-party-congress
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: republican-party-congress
+    c: Curtis's associates tell CQ the Republican leaders have been "frigid, brittle, unfair and undemocratic" toward the independents; while that lasts they will work together outside the party's regular channels.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 175. Names: Curtis. Check: the day.'
+    tags: [name:curtis-thomas-b]
+  - id: cal.1961-02-03.republican-party-congress-2
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: republican-party-congress
+    also: [rules]
+    follows:
+      - cal.1961-01-31.rules
+    c: 'CQ on the 23 Republicans who carried the Rules vote: Merrow, Bass, Conte, Morse, Bates, Joseph Martin (paired), Seely-Brown, Sibal, Halpern, Lindsay, Fino, Cahill, Dwyer, Osmers, Wallhauser, Scranton, Fulton, Corbett, Mathias, Curtis, Ayres, O''Konski, Baldwin. Nineteen from the industrial Northeast, three from the Midwest, one from the West, none from the South; five freshmen. Of the 18 who sat in the 86th, all but Bates opposed the conservative coalition more often than the average Republican.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 174, 175. 86th Congress conservative coalition support and opposition, federal role larger and smaller, percent (-- none): Merrow 23, 40, 67, 25; Bass 60, 37, 8, 92; Conte 33, 67, 50, 50; Morse --; Bates 90, 10, 17, 83; Martin 33, 27, 25, 42; Seely-Brown 17, 83 (85th Congress), federal role --; Sibal --; Halpern 17, 77, 67, 33; Lindsay 23, 77, 33, 67; Fino 13, 73, 67, 33; Cahill 57, 33, 42, 58; Dwyer 30, 70, 50, 50; Osmers 80, 20, 25, 75; Wallhauser 70, 23, 42, 50; Scranton --; Fulton 27, 73, 75, 25; Corbett 23, 70, 75, 25; Mathias --; Curtis 50, 47, 17, 83; Ayres 63, 27, 25, 75; O''Konski 30, 60, 75, 17; Baldwin 63, 37, 58, 42; Republican House average 75, 18, 17, 80 (175). All but Bass, Bates and Curtis also voted for a larger federal role more often than the average Republican (174). Several are young men thought likely leaders in their States or candidates for the Senate or other high office. The five freshmen Morse, Seely-Brown, Sibal, Scranton and Mathias sat on no committee yet. CQ: their liberal record does not assure their votes for Kennedy''s program; many would have voted for enlargement without party leadership, but Curtis''s leadership appears to have supplied a number of votes, perhaps enough for Rayburn''s majority of five (174). Names: Merrow, Bass, Conte, Morse, Bates, Martin, Seely-Brown, Sibal, Halpern, Lindsay, Fino, Cahill, Dwyer, Osmers, Wallhauser, Scranton, Fulton, Corbett, Mathias, Curtis, Ayres, O''Konski, Baldwin. Check: the day.'
+    tags: [name:merrow-chester-e, name:bass-perkins, name:conte-silvio-o, name:morse-frank-b, name:bates-william-h, name:martin-joseph-w-jr, name:seely-brown-horace-jr, name:sibal-abner-w, name:halpern-seymour, name:lindsay-john-v, name:fino-paul-a, name:cahill-william-t, name:dwyer-florence-p, name:osmers-frank-c-jr, name:wallhauser-george-m, name:scranton-william-w, name:fulton-james-g, name:corbett-robert-j, name:mathias-charles-mcc-jr, name:curtis-thomas-b, name:ayres-william-h, name:okonski-alvin-e, name:baldwin-john-f-jr, ok:fields-place]
+  - id: cal.1961-02-03.republican-party-congress-3
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: republican-party-congress
+    also: [rules]
+    c: 'CQ: the independents may gain Republicans who often voted against the conservative coalition but, under strong pressure at home, voted with Halleck on Rules: Saylor, Kearns, Van Zandt and Curtin, Arch Moore, Charles Chamberlain and Tollefson, each against the coalition on more than 45 percent of the 86th Congress''s such roll calls; John Bennett was not recorded.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 174. Names: Saylor, Kearns, Van Zandt, Curtin, Moore, Chamberlain, Tollefson, Bennett, Halleck. Check: the day.'
+    tags: [name:saylor-john-p, name:kearns-carroll-d, name:van-zandt-james-e, name:curtin-willard-s, name:moore-arch-a-jr, name:chamberlain-charles-e, name:tollefson-thor-c, name:bennett-john-b, name:halleck-charles-a]
+  - id: cal.1961-02-03.economy-investment-credit
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: economy-investment-credit
+    also: [lobbying]
+    c: 'CQ: a concerted "educational" campaign by business for more liberal tax depreciation is in high gear, helped by Eisenhower''s parting recommendation and Kennedy''s vague campaign words; reform is industry''s first tax aim, with broad political and press support, but whether a law comes in 1961 is open.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 178. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1961-02-03.economy-investment-credit-2
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: economy-investment-credit
+    c: 'CQ: there has been little public criticism of the case for liberal depreciation, but economists and tax experts are not agreed on its merits.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 179. Check: the day.'
+  - id: cal.1961-02-03.jobs-and-wages
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: jobs-and-wages
+    also: [labor, lobbying]
+    c: 'CQ: a major AFL-CIO goal for 1961 is to revise unemployment insurance. Now: emergency federal aid, possibly grants, to lengthen benefits, done so as to make States improve their own programs; long run: federal minimum standards, benefits of half the former wage for most, at least 39 weeks when needed, coverage of most of the 13.3 million uncovered, pooled resources. It argues States will not do this themselves, under business pressure and low-tax rivalry.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 180, 184. CQ names Michigan, Delaware, West Virginia, Ohio, Illinois, California, Pennsylvania, Maryland and Alaska as States with reserves so slender they might soon be in trouble even without an extension (184). Check: the day.'
+  - id: cal.1961-02-03.jobs-and-wages-2
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: jobs-and-wages
+    part_of: cal.1961-02-03.jobs-and-wages
+    c: 'The AFL-CIO''s current proposals, nearly those of S. 791: federal minimum standards; maximum benefits of at least two-thirds the State''s average wage; every claimant at least half his wage; easier eligibility; coverage of all employment of one or more; a $4,800 wage base; 26 weeks plus 13 federally financed; federal reinsurance grants; uniform State rate cuts allowed; supplemental private benefits not to cut State ones.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 184, 185. The 13 weeks by raising the federal tax from 3.1 to 3.3 percent (185). Kennedy sponsored S. 791 as a Senator in 1959 with 33 others; the AFL-CIO counts 103 House sponsors; neither chamber passed it (184). Check: the day.'
+  - id: cal.1961-02-03.jobs-and-wages-3
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: jobs-and-wages
+    also: [lobbying]
+    c: CQ expects the AFL-CIO's federal standards to meet opposition from most of business (States know their needs; costs would wreck State funds; benefits have risen; some say insurance breeds idleness) and, even with strong Presidential backing, a very hard fight, chiefly in the Senate Finance Committee.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 180, 185. CQ: chances in Ways and Means may be better; the AFL-CIO told CQ a 60 percent maximum-benefit rule lost there 12 to 13 in spring 1959. A strong business lobby is likely, probably led again by Stanley Rector of Unemployment Benefit Advisors (185). Check: the day.'
+  - id: cal.1961-02-03.jobs-and-wages-4
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: jobs-and-wages
+    c: 'CQ: with Kennedy''s support an area redevelopment bill seems likely in the early months, over controversy on cost, federal share, rural areas and control. A limit of $114.5 million before July 1, 1962, reportedly inserted at Kennedy aides'' request, would leave little for any one area; committee sources tell CQ S. 1 would then fund only pilot projects.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 186. Opponents of the Douglas bills have argued that industrial capital is not the central problem, that workers should be helped to move and that loans favor some areas over others (186). Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-03.jobs-and-wages-5
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: jobs-and-wages
+    c: 'CQ: of the 17 States that borrowed under the Temporary Unemployment Compensation Act of 1958 to lengthen benefits, none has repaid anything.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 184. Check: the day.'
+  - id: cal.1961-02-03.congress
+    when: Feb. 3
+    date: '1961-02-03'
+    thread: congress
+    also: [rules]
+    follows:
+      - cal.1961-01-31.rules
+    c: CQ charts the Jan. 31 vote to enlarge Rules, 217–212 (Democrats 195–64, Republicans 22–148), beside each Representative's support of and opposition to the conservative coalition on 30 roll calls of the 86th Congress.
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 172, 173.'
+    tags: [scores:1961-02-03]
+  - id: cal.1961-02-03.jobs-and-wages-6
+    when: By Feb. 3
+    date: '1961-02-03'
+    thread: jobs-and-wages
+    c: 'CQ: federal law sets no benefit levels but requires approval by the Secretary of Labor and bars denying benefits for refusing struck or substandard jobs; every State requires claimants be able and available to work, 28 that they seek it; all but Alaska rate employers by their record of employment; 19 States and the District cover firms with one employee, four others firms with three, 27 follow the federal four; 39 States (Jan. 1, 1960) set the weekly benefit as a fraction of high-quarter wages.'
+    n: '[[w.cq-weekly-report]], Feb. 3, 1961, 181, 183. Workers are disqualified or made to wait for quitting without good cause, discharge for misconduct, refusing suitable work or striking (New York and Rhode Island only put strikers off, seven and six weeks); students, fraud and, in nearly all States, other income also bar. Every State sets a base-year test of earnings or weeks. Besides the high-quarter method, seven States pay a percentage of annual wages and five of the average weekly wage (183). Check: the day.'
   - id: cal.1961-02-04.defense
     when: Feb. 4–5
     date: '1961-02-04'

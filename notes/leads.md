@@ -5724,3 +5724,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The Talbot letter and the three lists of resignations: the Public Papers, 1960-61, not searched (cal.1961-01-20.trade).
 - The reporters "Mr. Lawrence" and "Mr. Morgan" at the Jan. 25 news conference (CQ, 133): surname only, not tagged.
 - cal.1961-01-23.defense (CQ, 107) is perhaps the White House meeting on Laos (cal.1961-01-23.laos).
+
+## CQ Weekly Report, Feb. 3, 1961 (cq-1961-02-03, two Sonnet readers, merged Dec. 24, 2026)
+- Editorial Research Reports, Dec. 23, 1960, "Aid to Depressed Areas" (CQ, 187): not reached (the entries on S. 1 and the depressed areas).
+- The four farm task force reports of Jan. 31, 1961, and the Treasury's depreciation survey of Jan. 5, 1961: CQ summarizes them; the texts not held.
+- The House Republican Policy Committee statement of Jan. 31 (CQ, ii): the full text not read (cal.1961-01-31.republican-party-congress).
+- The Public Papers texts of Jan. 30, Feb. 1 and Feb. 2 not read by this run; the parts cite CQ (cal.1961-01-30.program, cal.1961-02-01.economy-2, cal.1961-02-02.program).
+- The Senate subcommittee's printed hearings on Section 315 (Jan.-Feb. 1961): the days and Pastore's words (cal.1961-01-31.press-and-broadcasting).
