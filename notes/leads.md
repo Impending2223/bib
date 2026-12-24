@@ -5825,3 +5825,27 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ## FRUS 1964-68, reading list 1965-01-3 (frus-1965-01-3-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-01-3-sonnet.md)
 
 - cal.1965-01-14.jordan-2: the summary of Jan. 15 on Jordan's arms request is not attached in FRUS (XVIII, doc. 121, n.2); Jernegan to Rusk, Mar. 27, 1964, NSAM Files, Lot 72 D 316.
+
+## FRUS documents of Jan. 15-19, 1965 (frus-1965-01-4, Sonnet reader, merged Dec. 23, 2026)
+
+### West Germany
+- Telegram 1989 to Bonn (Rusk's reply to McGhee) is noted "not found" (FRUS XV, 89, n.3).
+
+### China
+- JCSM-1013-64 (Dec. 3, 1964) and memorandum I-30032/64 (Dec. 11, 1964) are noted "not found" (FRUS XXX, 76, nn.2, 4).
+
+### South Africa
+- XXIV 600's Sections II and III and Part II are not printed.
+
+### United Nations
+- What U Thant said on Jan. 18: the line has only the morning newspaper's forecast; Public Papers of the Secretaries-General, U Thant, 1965-1967, 27-29.
+
+### Indonesia
+- FRUS XXXIII, 330 has the Moroccan Foreign Minister see Sisco "yesterday" in a memorandum of Jan. 18; XXIV 111 has it on Jan. 18.
+
+### Soviet Union
+- FRUS XXXIII, 328, n.2 dates Khrushchev's letter Dec. 31, 1964, evidently 1963 (entry cal.1964-01-18.testing-4).
+
+### The merger's
+
+- cal.1965-01-15.testing: that the Chagan shot is the test FRUS 1964-68, XI, doc. 62 reports as venting; the document names no site. AEC press release of Jan. 19; Seaborg, Journal, vol. 10, 73-75.
