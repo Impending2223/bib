@@ -1206,6 +1206,14 @@ entries:
     thread: latin-america-brazil
     c: Brazil's Congress passes an amendment curbing the presidency and making a parliamentary system with a strong prime minister.
     n: '[FRUS 1961–63, XII, doc. 213](https://history.state.gov/historicaldocuments/frus1961-63v12/d213). Made public: FRUS 1961–63, XII (1996).'
+  - id: cal.1961-09-02.congo-2
+    when: Sept. 2
+    date: '1961-09-02'
+    place: washington
+    thread: congo
+    c: 'CIA Headquarters to Léopoldville: the Station''s recent proposals have had mostly preliminary answers; long-range planning, though the Congo makes it a contradiction, is more feasible now, and an overall American approach is needed to fit the CIA''s role into, as discussed with the new ambassador, Gullion, who plans a country-team approach and hopes to bring home firm recommendations by year''s end. New CIA programs will not wait that long, but it believes the earliest fitting of its efforts into general American thinking essential.'
+    n: '[FRUS 1964–68, XXIII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v23/d95) (editorial note, telegram 09810). Made public: FRUS 1964–68, XXIII (2013). Names: Gullion. Check: the place, the government''s capital.'
+    tags: [name:gullion-edmund-a]
   - id: cal.1961-09-03.economy
     when: Sept. 3
     date: '1961-09-03'
@@ -2434,9 +2442,14 @@ entries:
     when: Sept. 5
     date: '1961-09-05'
     thread: south-africa
-    c: An American aide-mémoire to South Africa sets a policy of "divided cooperation", which Louw later reads as premised on South Africa's denying human rights.
-    n: '[FRUS 1961–63, XXI, doc. 391](https://history.state.gov/historicaldocuments/frus1961-63v21/d391) (Louw, Oct. 20). Made public: FRUS 1961–63, XXI (1995). To check: the aide-mémoire, Sept. 5, 1961. Names: Louw. Check: whether handed to South Africa that day.'
-    tags: [name:louw-eric-h]
+    c: An American aide-mémoire to South Africa sets a policy of "divided cooperation", which Louw later reads as premised on South Africa's denying human rights.{1} Satterthwaite reports Louw's reaction so negative that he has not raised the tracking station.{2}
+    n: '[FRUS 1961–63, XXI, doc. 384](https://history.state.gov/historicaldocuments/frus1961-63v21/d384) (n.3, telegrams 178 and 180). [FRUS 1961–63, XXI, doc. 391](https://history.state.gov/historicaldocuments/frus1961-63v21/d391) (Louw, Oct. 20). Made public: FRUS 1961–63, XXI (1995). To check: the aide-mémoire, Sept. 5, 1961. Names: Louw, Satterthwaite. Check: whether handed to South Africa that day.'
+    src:
+      c: f45c88f7
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d391: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d384: 2'
+    tags: [name:louw-eric-h, name:satterthwaite-joseph-c]
   - id: cal.1961-09-06.steel
     when: Sept. 6
     date: '1961-09-06'
@@ -6099,8 +6112,18 @@ entries:
     date: '1961-09-13'
     place: elisabethville
     thread: congo
-    c: 'Fighting in Elisabethville: UN forces try to seize public buildings and strong points and arrest Munongo and most Katangan leaders, not Tshombe, hoping for a settlement; Munongo and most escape; late in the day European-led Katangan forces attack strongly. Tshombe takes asylum at the British consulate, by a CAS report. By Ball''s account to Kennedy, one fighter plane immobilizes the UN ground forces.'
-    n: '[FRUS 1961–63, XX, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v20/d108) (and n.2). [FRUS 1961–63, XX, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v20/d122) (Sept. 23: the move inadequately prepared, the forces too few for the fighter). Names: Munongo, Tshombe, Ball, Kennedy.'
+    c: 'Fighting in Elisabethville: UN forces try to seize public buildings and strong points and arrest Munongo and most Katangan leaders, not Tshombe, hoping for a settlement; Munongo and most escape;{2} late in the day European-led Katangan forces attack strongly.{3} Tshombe takes asylum at the British consulate, by a CAS report. By Ball''s account to Kennedy, one fighter plane immobilizes the UN ground forces.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1964–68, XXIII, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v23/d96) (editorial note). [FRUS 1961–63, XX, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v20/d108) (and n.2). [FRUS 1961–63, XX, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v20/d122) (Sept. 23: the move inadequately prepared, the forces too few for the fighter). Names: Munongo, Tshombe, Ball, Kennedy.'
+    src:
+      c: d3a9ed49
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d108: 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d122: 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d96: 3'
     tags: [name:munongo-godefroid, name:tshombe-moise, name:ball-george-w, name:kennedy-john-f]
     aliases: [cal.1961-09-13.congo-4]
   - id: cal.1961-09-13.congo-2
@@ -7203,7 +7226,7 @@ entries:
     place: washington
     thread: congo
     c: 'Rusk to Gullion: he and the President deeply concerned. Press Hammarskjöld hard, and Adoula at Gullion''s discretion, to move from fighting to talks, using Tshombe if possible; urge statesmanship over feeling; keep pressing on Bocheley-Davidson, Katanga and American support for the Congo operation being at stake; repeat American dismay that the UN took so serious a step without consultation, its timing most unfortunate, America having hoped to get Tshombe to Léopoldville.{1} He is much relieved that Hammarskjöld feels as Washington does about Bocheley-Davidson.{2} The UN warned that force might be needed; Washington would have counseled against it now. Criticism of the operation grows at home.{3}'
-    n: '[FRUS 1961–63, XX, doc. 112](https://history.state.gov/historicaldocuments/frus1961-63v20/d112). Made public: FRUS 1961–63, XX (1994). Names: Rusk, Kennedy, Gullion, Hammarskjöld, Adoula, Tshombe, Bocheley-Davidson.'
+    n: '[FRUS 1964–68, XXIII, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v23/d96) (editorial note). [FRUS 1961–63, XX, doc. 112](https://history.state.gov/historicaldocuments/frus1961-63v20/d112). Made public: FRUS 1961–63, XX (1994). Names: Rusk, Kennedy, Gullion, Hammarskjöld, Adoula, Tshombe, Bocheley-Davidson.'
     src:
       c: 66d820c2
       rows:
@@ -8605,7 +8628,7 @@ entries:
     place: ndola
     thread: congo
     c: Hammarskjöld killed in a crash near Ndola on his way to meet Tshombe.{1} Léopoldville and Salisbury report the plane missing, then the wreckage found and his body identified.{2}
-    n: '[FRUS 1961–63, XX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v20/d116) (editorial note). Statement by the President on the Death of Dag Hammarskjold, [1961 Pub. Papers 605](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=663). [FRUS 1961–63, XX, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v20/d118). [[w.rusk-as-i-saw-it-1990]], 278; [[w.sorensen-kennedy]], 520; [[w.ball-past-has-another-pattern]], 229 (Ball at the Bank and Fund''s annual meeting in Vienna when the crash is announced); [[w.sorensen-kennedy]], 293 (Sept. 18, Hammarskjöld killed in a plane crash touring the Congo); [[w.gaulle-lettres-notes-et-carnets-1986]], 113 (113 n.2: Hammarskjöld died in the crash). Check: the day: FRUS 1961–63, XX, doc. 116 has the crash "that evening" of Sept. 17; whether before or after midnight, by Ndola''s clock and by Greenwich''s, wants a record of the hour. See [[cal.1961-02-13.congo]]. The UN inquiries of 2015–24 reopened the cause. Names: Hammarskjöld, Tshombe.'
+    n: '[FRUS 1964–68, XXIII, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v23/d96) (editorial note). [FRUS 1961–63, XX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v20/d116) (editorial note). Statement by the President on the Death of Dag Hammarskjold, [1961 Pub. Papers 605](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=663). [FRUS 1961–63, XX, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v20/d118). [[w.rusk-as-i-saw-it-1990]], 278; [[w.sorensen-kennedy]], 520; [[w.ball-past-has-another-pattern]], 229 (Ball at the Bank and Fund''s annual meeting in Vienna when the crash is announced); [[w.sorensen-kennedy]], 293 (Sept. 18, Hammarskjöld killed in a plane crash touring the Congo); [[w.gaulle-lettres-notes-et-carnets-1986]], 113 (113 n.2: Hammarskjöld died in the crash). Check: the day: FRUS 1961–63, XX, doc. 116 has the crash "that evening" of Sept. 17; whether before or after midnight, by Ndola''s clock and by Greenwich''s, wants a record of the hour. Check: FRUS 1964–68, XXIII, doc. 96 gives Sept. 17 for the death. See [[cal.1961-02-13.congo]]. The UN inquiries of 2015–24 reopened the cause. Names: Hammarskjöld, Tshombe.'
     src:
       c: af9e7387
       rows:
@@ -8643,7 +8666,7 @@ entries:
     date: '1961-09-18'
     thread: congo
     c: 'Washington authorizes American transports for airlift within the Congo for the first time: three C-130s and a C-124 to Léopoldville.{1} Washington, 9 p.m.: the airlift meets Hammarskjöld''s late request and is to strengthen the U.N. in Katanga, with Ethiopia''s jet fighters, toward an early cease-fire on terms it can accept, not a long campaign; collapse or a settlement on Tshombe''s and Munongo''s terms would strengthen Gizenga and damage the U.N.; flights only where the command''s man in the Congo finds no undue risk.{2} Hammarskjöld''s death and the doubtful results cannot but hearten the U.N.''s Katangan opponents.{3}'
-    n: '[FRUS 1961–63, XX, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v20/d117) and n.2. [[w.poole-joint-chiefs-of-staff]], 259. Names: Hammarskjöld, Tshombe, Munongo, Gizenga.'
+    n: '[FRUS 1964–68, XXIII, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v23/d96) (editorial note). [FRUS 1961–63, XX, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v20/d117) and n.2. [[w.poole-joint-chiefs-of-staff]], 259. Names: Hammarskjöld, Tshombe, Munongo, Gizenga.'
     src:
       c: c752d704
       rows:
@@ -9835,8 +9858,13 @@ entries:
     place: washington
     thread: congo
     also: [united-nations, india]
-    c: At 4 p.m. Kennedy authorizes, in NSAM 97 to Rusk, U.S. fighters, with support, for the Congo, only if the United Nations gets no other nation's, to defend American and U.N. transports and forces from air attack, not to hunt Katanga's jets or attack its forces without further word. Bundy has revised a draft by hand. Bunche has reported India will make jets available and the U.N. would ask America only if India or Ethiopia gave none.
-    n: '[FRUS 1961–63, XX, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v20/d120) (NSAM 97; n.2, Bunche, telegram 823 from USUN). Made public: FRUS 1961–63, XX (1994). Names: Kennedy, Rusk, Bunche, Bundy.'
+    c: At 4 p.m. Kennedy authorizes, in NSAM 97 to Rusk, U.S. fighters, with support, for the Congo, only if the United Nations gets no other nation's, to defend American and U.N. transports and forces from air attack, not to hunt Katanga's jets or attack its forces without further word. Bundy has revised a draft by hand. Bunche has reported India will make jets available and the U.N. would ask America only if India or Ethiopia gave none.{1} The United Nations gets fighters elsewhere, and American fighters are not asked again for over a year.{2}
+    n: '[FRUS 1964–68, XXIII, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v23/d96) (editorial note). [FRUS 1961–63, XX, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v20/d120) (NSAM 97; n.2, Bunche, telegram 823 from USUN). Made public: FRUS 1961–63, XX (1994). Names: Kennedy, Rusk, Bunche, Bundy.'
+    src:
+      c: d62b3715
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d120: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d96: 2'
     tags: [name:kennedy-john-f, name:bunche-ralph-j, name:bundy-mcgeorge, name:rusk-dean]
     aliases: [cal.1961-09-19.congo-2, cal.1961-09-19.congo-3]
     time_zone: America/New_York

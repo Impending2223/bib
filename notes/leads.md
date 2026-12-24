@@ -5953,3 +5953,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
 - XII, doc. 320 names Barnes of the CIA with part of the line not declassified; left untagged (cal.1961-08-28.latin-america).
 - XXIV, doc. 167 puts the Southeast Asia Task Force of Aug. 23 in the evening, doc. 165 at 5:30 (cal.1961-08-23.laos-7, "Check").
+
+## FRUS documents of Aug. 25-29, 1961 (`notes/frus-reading/1961-08-8.tsv`; frus-1961-08-8-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-8-sonnet.md)
+
+### Foreign
+
+- Wilhelm Grewe, *Rückblenden*, 494-495, on the Aug. 26 talk with Rusk (not held): cal.1961-08-26.berlin-and-vienna-29.
+- Conor Cruise O'Brien, *To Katanga and Back*, 214-215 (not held): cal.1961-08-26.congo.
+- *Declassified Documents*, 1986, 912, prints part of Kennedy's memorandum of Aug. 28: cal.1961-08-28.berlin-and-vienna-14.
+
+### National
+
+- Who "Harry" is in the Ball-McConaughy telephone talk on Indonesian oil and the road (FRUS 1961-63, XXIII, doc. 184; cal.1961-08-25.indonesia-2).
+- The State meeting of Thursday, Aug. 24, and the Steeves Plan draft behind the Southeast Asia talk (FRUS 1961-63, XXIV, doc. 168; cal.1961-08-25.laos-2): see docs. 165 and 167.
