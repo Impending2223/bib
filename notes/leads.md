@@ -5787,3 +5787,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Kissinger's talk with Adenauer of May 18: airgram G–1278, May 19, Central Files, 375/5–1961.
 - De Gaulle's reply of July 6 to Kennedy (XIII, 232 n.2): Mémoires d'espoir, Le Renouveau, p. 272.
 - Krulak's visit (III, 207): the days of the places visited are not given; the Military Assistance Command's answers were not found.
+
+## FRUS documents of July 5-10, 1961 (`notes/frus-reading/1961-07-2.tsv`; frus-1961-07-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-2-sonnet.md)
+
+- Foreign: FRUS 1961-63, XXII, doc. 39, and XXIII, doc. 414: telegrams 715 (to Taipei) and 5 (from Taipei) and Sarit's message of June 4 (not found) are unprinted there; the Supplement and NSF files (`cal.1961-06-30.taiwan`, `cal.1961-07-01.taiwan`, `cal.1961-06-04.thailand`).
+- Foreign: FRUS 1961-63, IX, doc. 46 n.3: no record found of Strauss's visit due July 14 (`cal.1961-07-09.west-germany`).
+- To settle: `cal.1961-07-05.west-germany-2`: Rusk writes of "our meeting yesterday" (July 8); doc. 46 n.0 dates the President's request July 5.
+- To settle: `cal.1961-05-19.latin-america-3`: Berle's July 7 report says the Defense draft went to the NSC; `cal.1961-06-28.latin-america` has memoranda indicating it did not.
