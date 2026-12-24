@@ -562,6 +562,43 @@ entries:
         - 'w.buchanan-greatest-comeback 350–351: ?'
         - 'w.carter-politics-of-rage-1995 358–360: 1, 2, 3'
     tags: [name:wallace-george-c, name:lemay-curtis-e, state:pa, city:pittsburgh, a:place:pittsburgh, a:place:san-francisco]
+    conflict:
+      - field: n
+        ours: '[American Independent Party Platform of 1968](https://www.presidency.ucsb.edu/documents/american-independent-party-platform-1968) (Oct. 13, 1968). [[w.chester-american-melodrama]], 692–93, 697–98 (the news conference at Pittsburgh; LeMay''s two conditions at Montgomery, the last weekend of September; Jimmie Davis standing by); [[w.white-making-of-the-president-1969]], 368; [[w.zelizer-fierce-urgency-of-now]], 312–13; [[w.witcover-resurrection-of-richard-nixon]], 412–14; [[w.buchanan-greatest-comeback]], 350–351 (LeMay’s words in Pittsburgh; Wallace interrupts); [[w.carter-politics-of-rage-1995]], 358–360. To check: [[w.lesher-george-wallace]]; [[w.kozak-lemay]]. See [[cal.1968-09-02.elections-1968]]. Names: Wallace, LeMay.'
+        theirs: '[American Independent Party Platform of 1968](https://www.presidency.ucsb.edu/documents/american-independent-party-platform-1968) (Oct. 13, 1968). [[w.chester-american-melodrama]], 692–93, 697–98 (the news conference at Pittsburgh; LeMay''s two conditions at Montgomery, the last weekend of September; Jimmie Davis standing by); [[w.white-making-of-the-president-1969]], 368; [[w.zelizer-fierce-urgency-of-now]], 312–13; [[w.witcover-resurrection-of-richard-nixon]], 412–14; [[w.buchanan-greatest-comeback]], 350–351 (LeMay’s words in Pittsburgh; Wallace interrupts); [[w.aitken-nixon]], ch. 16 at n.35 (LeMay on using nuclear weapons). To check: [[w.carter-politics-of-rage-1995]]; [[w.lesher-george-wallace]]; [[w.kozak-lemay]]. See [[cal.1968-09-02.elections-1968]]. Names: Wallace, LeMay.'
+        base: '[American Independent Party Platform of 1968](https://www.presidency.ucsb.edu/documents/american-independent-party-platform-1968) (Oct. 13, 1968). [[w.chester-american-melodrama]], 692–93, 697–98 (the news conference at Pittsburgh; LeMay''s two conditions at Montgomery, the last weekend of September; Jimmie Davis standing by); [[w.white-making-of-the-president-1969]], 368; [[w.zelizer-fierce-urgency-of-now]], 312–13; [[w.witcover-resurrection-of-richard-nixon]], 412–14; [[w.buchanan-greatest-comeback]], 350–351 (LeMay’s words in Pittsburgh; Wallace interrupts). To check: [[w.carter-politics-of-rage-1995]]; [[w.lesher-george-wallace]]; [[w.kozak-lemay]]. See [[cal.1968-09-02.elections-1968]]. Names: Wallace, LeMay.'
+        from: git merge lists/cal/196810.yaml
+      - field: src
+        ours:
+          c: 8e760a83
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/american-independent-party-platform-1968: 1, 2'
+            - 'w.chester-american-melodrama 692–93, 697–98: 1'
+            - 'w.white-making-of-the-president-1969 368: 1, 2'
+            - 'w.zelizer-fierce-urgency-of-now 312–13: 1, 2'
+            - 'w.witcover-resurrection-of-richard-nixon 412–14: 1, 2, 3'
+            - 'w.buchanan-greatest-comeback 350–351: ?'
+            - 'w.carter-politics-of-rage-1995 358–360: 1, 2, 3'
+        theirs:
+          c: 8e760a83
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/american-independent-party-platform-1968: 1, 2'
+            - 'w.chester-american-melodrama 692–93, 697–98: 1'
+            - 'w.white-making-of-the-president-1969 368: 1, 2'
+            - 'w.zelizer-fierce-urgency-of-now 312–13: 1, 2'
+            - 'w.witcover-resurrection-of-richard-nixon 412–14: 1, 2, 3'
+            - 'w.buchanan-greatest-comeback 350–351: ?'
+            - 'w.aitken-nixon ch. 16 at n.35: ?'
+        base:
+          c: 8e760a83
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/american-independent-party-platform-1968: 1, 2'
+            - 'w.chester-american-melodrama 692–93, 697–98: 1'
+            - 'w.white-making-of-the-president-1969 368: 1, 2'
+            - 'w.zelizer-fierce-urgency-of-now 312–13: 1, 2'
+            - 'w.witcover-resurrection-of-richard-nixon 412–14: 1, 2, 3'
+            - 'w.buchanan-greatest-comeback 350–351: ?'
+        from: git merge lists/cal/196810.yaml
     short: LeMay
     time_range:
       - 1968-10-03T13:00Z
@@ -689,7 +726,7 @@ entries:
     place: pittsburgh
     thread: elections-1968
     c: 'Pittsburgh, more from LeMay on nuclear weapons: "I don''t believe the world would end if we exploded a nuclear weapon." At Bikini, "everything is about the same except the land crabs," a little "hot."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 412–13. Names: LeMay.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 412–13; [[w.aitken-nixon]], ch. 16 at n.36 (land crabs; Wallace''s support crumbles). Names: LeMay.'
     tags: [name:lemay-curtis-e]
   - id: cal.1968-10-03.elections-1968-nixon
     when: Oct. 3
@@ -1993,15 +2030,16 @@ entries:
     date: '1968-10-12'
     thread: elections-1968-chennault
     also: [vietnam-paris]
-    c: 'Kissinger''s report, by Nixon''s account: a strong possibility the administration moves before Oct. 23; Nixon not to say Humphrey hurts the prospects of peace; "more to this than meets the eye."'
-    n: '[[w.nixon-rn]], 324; [[w.bernstein-guns-or-butter]], 518 (Kissinger to Mitchell); [[w.clifford-counsel-to-the-president-2]], 574 (Oct. 12, Kissinger secretly tells Mitchell there is a strong probability that the Johnson Administration will stop the bombing before the election; 687 n.7, from Nixon''s and Kissinger''s memoirs; not Oct. 23, the words or Nixon''s not saying Humphrey hurts the prospects of peace). Check: Clifford, 574 n.7, quotes Kissinger''s own account: early in October, Buckley introduces him to Mitchell, who asks about a bombing halt. See [[cal.1968-09-12.elections-1968-2]]. Names: Kissinger, Nixon, Humphrey. Check: the day; Nixon gives three days after Hanoi''s public call of Oct. 9.'
+    c: 'Kissinger''s report, by Nixon''s account: a strong possibility the administration moves before Oct. 23; Nixon not to say Humphrey hurts the prospects of peace; "more to this than meets the eye."{1} Kissinger, then advising Rockefeller and a consultant to the administration, talks regularly to Mitchell and never to Nixon; Nixon later says Kissinger''s role may not have been too admirable, with a foot in both camps.{2}'
+    n: '[[w.nixon-rn]], 324; [[w.bernstein-guns-or-butter]], 518 (Kissinger to Mitchell); [[w.clifford-counsel-to-the-president-2]], 574 (Oct. 12, Kissinger secretly tells Mitchell there is a strong probability that the Johnson Administration will stop the bombing before the election; 687 n.7, from Nixon''s and Kissinger''s memoirs; not Oct. 23, the words or Nixon''s not saying Humphrey hurts the prospects of peace); [[w.aitken-nixon]], ch. 16 at n.41. Check: Clifford, 574 n.7, quotes Kissinger''s own account: early in October, Buckley introduces him to Mitchell, who asks about a bombing halt. See [[cal.1968-09-12.elections-1968-2]]. Names: Kissinger, Nixon, Humphrey, Mitchell, Rockefeller. Check: the day; Nixon gives three days after Hanoi''s public call of Oct. 9.'
     src:
-      c: 66195cb2
+      c: 7a8a6467
       rows:
-        - 'w.nixon-rn 324: all'
+        - 'w.nixon-rn 324: 1'
         - 'w.bernstein-guns-or-butter 518: ?'
         - 'w.clifford-counsel-to-the-president-2 574: ?'
-    tags: [name:kissinger-henry-a, name:nixon-richard-m, name:humphrey-hubert-h]
+        - 'w.aitken-nixon ch. 16 at n.41: 2'
+    tags: [name:kissinger-henry-a, name:nixon-richard-m, name:humphrey-hubert-h, name:mitchell-john-n, name:rockefeller-nelson]
   - id: cal.1968-10-12.elections-1968-2
     when: Oct. 12
     date: '1968-10-12'
@@ -2688,7 +2726,7 @@ entries:
     thread: vietnam-paris
     also: [elections-1968]
     c: 'Johnson, by conference call, to Humphrey, Nixon and Wallace, 11:41 a.m.: "our position ... today is exactly what it was the last time all three of you were briefed."{1} Christian: no basic change, no breakthrough.{2} Nixon takes the call at Union Station, Kansas City, before speaking to a large crowd.{3}'
-    n: '[Johnson, Humphrey, Nixon and Wallace, 11:41 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-conference-call-richard-nixon-george-wallace), Conversation WH6810-04-13547 (Miller Center). FRUS 1964–68, VII, doc. [80](https://history.state.gov/historicaldocuments/frus1964-68v07/d80). The President''s News Conference, [1968–69 Pub. Papers 1063](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=373) (Oct. 24, 1968) (Christian''s statement; Check the day). [[w.dallek-flawed-giant]], 583 (the conference call); [[w.solberg-hubert-humphrey]], 391 (the call; Humphrey from a morning rally in St. Louis); [[w.white-making-of-the-president-1969]], 387; [[w.witcover-resurrection-of-richard-nixon]], 420; [[w.witcover-white-knight]], 269 (the call at Kansas City); [[w.ambrose-nixon]], vol. 2, 206–7. [[w.nixon-rn]], 325 (the conference call, by Nixon''s account). [[w.clifford-counsel-to-the-president-2]], 577 (the conference call; Nixon''s promise; Humphrey treated as the others). Check: Witcover (420) has the call to Nixon at Kansas City only as reported later to be Johnson''s. Check: [[w.witcover-white-knight]], 269, has Johnson telling Nixon at Kansas City that a breakthrough is near. See [[cal.1968-09-07.vietnam]]. Names: Johnson, Humphrey, Nixon, Wallace, Christian. Check: Dallek, 583, after William Bundy, has Johnson telling the candidates he was ready to stop the bombing, Hanoi meeting his conditions; the words quoted say the position unchanged.'
+    n: '[Johnson, Humphrey, Nixon and Wallace, 11:41 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-conference-call-richard-nixon-george-wallace), Conversation WH6810-04-13547 (Miller Center). FRUS 1964–68, VII, doc. [80](https://history.state.gov/historicaldocuments/frus1964-68v07/d80). The President''s News Conference, [1968–69 Pub. Papers 1063](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=373) (Oct. 24, 1968) (Christian''s statement; Check the day). [[w.dallek-flawed-giant]], 583 (the conference call); [[w.solberg-hubert-humphrey]], 391 (the call; Humphrey from a morning rally in St. Louis); [[w.white-making-of-the-president-1969]], 387; [[w.witcover-resurrection-of-richard-nixon]], 420; [[w.witcover-white-knight]], 269 (the call at Kansas City); [[w.ambrose-nixon]], vol. 2, 206–7. [[w.nixon-rn]], 325 (the conference call, by Nixon''s account); [[w.aitken-nixon]], ch. 16 at n.43 (the briefing of the candidates). [[w.clifford-counsel-to-the-president-2]], 577 (the conference call; Nixon''s promise; Humphrey treated as the others). Check: Witcover (420) has the call to Nixon at Kansas City only as reported later to be Johnson''s. Check: [[w.witcover-white-knight]], 269, has Johnson telling Nixon at Kansas City that a breakthrough is near. See [[cal.1968-09-07.vietnam]]. Names: Johnson, Humphrey, Nixon, Wallace, Christian. Check: Dallek, 583, after William Bundy, has Johnson telling the candidates he was ready to stop the bombing, Hanoi meeting his conditions; the words quoted say the position unchanged.'
     src:
       c: bd331dae
       rows:
@@ -2706,6 +2744,7 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 420: 3'
         - 'w.witcover-white-knight 269: ?'
         - 'w.ambrose-nixon vol. 2, 206–7: 1, 2, 3'
+        - 'w.aitken-nixon ch. 16 at n.43: ?'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, name:christian-george]
   - id: cal.1968-10-16.vietnam
     when: Oct. 16
@@ -3362,6 +3401,14 @@ entries:
     c: 'Pennsylvania. Nixon, of Humphrey: "You know politicians are in trouble when they start to name call, when they start to panic, to hit below the belt." With great circling motions of his arms: "We can''t be led into the seventies by the same men who stumbled their way through the sixties."'
     n: '[[w.ambrose-nixon]], vol. 2, 202. To check: *New York Times*, Oct. 18, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 673 n.4). Names: Nixon, Humphrey. Check: the day.'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h]
+  - id: cal.1968-10-18.elections-1968-nixon-70
+    when: Oct. 18
+    date: '1968-10-18'
+    thread: elections-1968-nixon
+    also: [china]
+    c: 'In private Nixon outlines to Harrison Salisbury of the *New York Times* the foreign policy ahead: first to Western Europe, whose allies have been neglected, to strengthen the alliance; then end the war, "within six months"; then an opening to China, without whose cooperation no secure world is conceivable and ahead of any accord with the Russians: "I don''t want to bargain with Brezhnev until I''m holding all the chips."'
+    n: '[[w.aitken-nixon]], ch. 16 at n.36 (Salisbury''s account, 1991; Aitken holds the talk, six weeks before Nixon met Kissinger, shows the policy Nixon''s own). Made public: Aitken, 1993. Names: Nixon, Salisbury, Brezhnev.'
+    tags: [name:nixon-richard-m, name:salisbury-harrison-e, name:brezhnev-leonid, ok:fields-place]
   - id: cal.1968-10-18.intelligence
     when: Oct. 18
     date: '1968-10-18'
@@ -5400,7 +5447,7 @@ entries:
     thread: vietnam-paris
     also: [elections-1968]
     c: 'Address to the nation, 8 p.m.: "all air, naval, and artillery bombardment of North Vietnam" to cease at 8 a.m., Washington time, Nov. 1.{1} The Paris meeting of Nov. 6 one "at which the representatives of the Government of South Vietnam are free to participate";{2} the NLF to be present, "in no way" recognized.{3} "We cannot have productive talks in an atmosphere where the cities are being shelled and where the demilitarized zone is being abused."{4} Johnson had told Humphrey, Nixon and Wallace by conference call, 6:05 p.m.{5} Nixon thanks him for the advance word and hangs up.{9} Bunker to Thiệu: the President "had decided that he must go ahead."{6} In the conference call he says that "some old China hands" are implying to embassies that a better deal might come from someone else; Nixon says he will support the decision.{8} He taped the address the day before, a cold coming on; on Oct. 31 he records three sentences more, those on the meeting of Nov. 6 and the Front''s attendance.{7}'
-    n: 'The President''s Address to the Nation Upon Announcing His Decision To Halt the Bombing of North Vietnam, [1968–69 Pub. Papers 1099](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=409) (Oct. 31, 1968). FRUS 1964–68, VII, docs. [164](https://history.state.gov/historicaldocuments/frus1964-68v07/d164) (Johnson to Kosygin), [166](https://history.state.gov/historicaldocuments/frus1964-68v07/d166), [167](https://history.state.gov/historicaldocuments/frus1964-68v07/d167), [169](https://history.state.gov/historicaldocuments/frus1964-68v07/d169), [170](https://history.state.gov/historicaldocuments/frus1964-68v07/d170). [[w.frankum-like-rolling-thunder]], 64 (the end of Rolling Thunder); [[w.cosmas-joint-chiefs-of-staff]], 234–35 (the address); [[w.drea-mcnamara-clifford-and-the-2011]], 199 (the address; the talks to open five days later); [[w.johnson-vantage-point]], 525–28; [[w.nixon-rn]], 322 (the conference call, by Nixon''s account); [[w.chester-american-melodrama]], 733–34 (the address; Clifford''s press conference); [[w.clifford-counsel-to-the-president-2]], 592–93 (the address taped Oct. 30, three sentences added Oct. 31, quoted; the call to the candidates at 6 p.m.; Bunker''s seven hours with Thiệu; the Chiefs'' letter: "a perfectly acceptable military risk"); [[w.rusk-as-i-saw-it-1990]], 489; [[w.califano-triumph-and-tragedy-of]], 327–28 (Johnson: "the most important decision" he had ever made; Thiệu''s refusal the next day; Finch: "hastily contrived"; Humphrey would not use the Chennault material); [[w.solberg-hubert-humphrey]], 395 (the conference call a few hours before the address: "by some of our folks, even including some of the old China lobbyists, that a better deal might be made with another president"; Wallace, Nixon, "We''ll back you," Humphrey last); [[w.zaroulis-who-spoke-up]], 202–03 (Oct. 31: Johnson on television halts all bombing of North Vietnam; Paris talks among four sides, the NLF included; the bombing of the Ho Chi Minh Trail in Laos to continue); [[w.dallek-flawed-giant]], 587–88 (Bunker''s final run at Thiệu, Oct. 30–31, nine hours in three meetings on the 31st: Thiệu refuses to go to Paris before the election; Johnson''s final meeting with his advisers, the address at 8 that evening, the bombing to stop at 8 the next morning; the conference call to Humphrey, Nixon and Wallace at 6:05 p.m.); [[w.johnson-white-house-diary]], 730–31 (Oct. 31: in the Rose Garden, a little before 3, Johnson to Mrs. Johnson: "It looks as if Ellsworth Bunker has done the impossible, in light of all that has gone before. He''s gotten Thieu aboard for the bombing halt"; George Christian and Tom Johnson decide on a time "between 7 and 8 tonight"; "a little past 7" she and Johnson watch him on all three channels; most of the commentators good; she quotes "I do not know who will be inaugurated as the thirty-seventh President of the United States next January. But I do know that I shall do all that I can in the next few months to try to lighten his burdens"; the diary has no conference call, no 8 a.m. and no Paris terms); [[w.obrien-no-final-victories]], 264 ("On October 31, five days before the election, President Johnson announced a halt of the bombing in Vietnam"; not the hour, the terms or the words); [[w.clifford-counsel-to-the-president-2]], 592–93; [[w.clifford-counsel-to-the-president-2]], 593; [[w.witcover-resurrection-of-richard-nixon]], 435–36 (Johnson''s call, Nixon''s thanks, the address announcing the halt); [[w.buchanan-greatest-comeback]], 356–357 (the halt ordered); [[w.witcover-white-knight]], 277; [[w.ambrose-nixon]], vol. 2, 211. [[w.longley-lbjs-1968]], 239–41 (the conference call; the address). [[w.mcpherson-political-education]], 441–43 (the struggle over a full halt; Bunker''s three days with the South Vietnamese). See [[cal.1968-05-13.vietnam]]. Names: Johnson, Humphrey, Nixon, Wallace, Bunker, Nguyễn Văn Thiệu.'
+    n: 'The President''s Address to the Nation Upon Announcing His Decision To Halt the Bombing of North Vietnam, [1968–69 Pub. Papers 1099](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=409) (Oct. 31, 1968). FRUS 1964–68, VII, docs. [164](https://history.state.gov/historicaldocuments/frus1964-68v07/d164) (Johnson to Kosygin), [166](https://history.state.gov/historicaldocuments/frus1964-68v07/d166), [167](https://history.state.gov/historicaldocuments/frus1964-68v07/d167), [169](https://history.state.gov/historicaldocuments/frus1964-68v07/d169), [170](https://history.state.gov/historicaldocuments/frus1964-68v07/d170). [[w.frankum-like-rolling-thunder]], 64 (the end of Rolling Thunder); [[w.cosmas-joint-chiefs-of-staff]], 234–35 (the address); [[w.drea-mcnamara-clifford-and-the-2011]], 199 (the address; the talks to open five days later); [[w.johnson-vantage-point]], 525–28; [[w.nixon-rn]], 322 (the conference call, by Nixon''s account); [[w.chester-american-melodrama]], 733–34 (the address; Clifford''s press conference); [[w.clifford-counsel-to-the-president-2]], 592–93 (the address taped Oct. 30, three sentences added Oct. 31, quoted; the call to the candidates at 6 p.m.; Bunker''s seven hours with Thiệu; the Chiefs'' letter: "a perfectly acceptable military risk"); [[w.rusk-as-i-saw-it-1990]], 489; [[w.califano-triumph-and-tragedy-of]], 327–28 (Johnson: "the most important decision" he had ever made; Thiệu''s refusal the next day; Finch: "hastily contrived"; Humphrey would not use the Chennault material); [[w.solberg-hubert-humphrey]], 395 (the conference call a few hours before the address: "by some of our folks, even including some of the old China lobbyists, that a better deal might be made with another president"; Wallace, Nixon, "We''ll back you," Humphrey last); [[w.zaroulis-who-spoke-up]], 202–03 (Oct. 31: Johnson on television halts all bombing of North Vietnam; Paris talks among four sides, the NLF included; the bombing of the Ho Chi Minh Trail in Laos to continue); [[w.dallek-flawed-giant]], 587–88 (Bunker''s final run at Thiệu, Oct. 30–31, nine hours in three meetings on the 31st: Thiệu refuses to go to Paris before the election; Johnson''s final meeting with his advisers, the address at 8 that evening, the bombing to stop at 8 the next morning; the conference call to Humphrey, Nixon and Wallace at 6:05 p.m.); [[w.johnson-white-house-diary]], 730–31 (Oct. 31: in the Rose Garden, a little before 3, Johnson to Mrs. Johnson: "It looks as if Ellsworth Bunker has done the impossible, in light of all that has gone before. He''s gotten Thieu aboard for the bombing halt"; George Christian and Tom Johnson decide on a time "between 7 and 8 tonight"; "a little past 7" she and Johnson watch him on all three channels; most of the commentators good; she quotes "I do not know who will be inaugurated as the thirty-seventh President of the United States next January. But I do know that I shall do all that I can in the next few months to try to lighten his burdens"; the diary has no conference call, no 8 a.m. and no Paris terms); [[w.obrien-no-final-victories]], 264 ("On October 31, five days before the election, President Johnson announced a halt of the bombing in Vietnam"; not the hour, the terms or the words); [[w.clifford-counsel-to-the-president-2]], 592–93; [[w.clifford-counsel-to-the-president-2]], 593; [[w.witcover-resurrection-of-richard-nixon]], 435–36 (Johnson''s call, Nixon''s thanks, the address announcing the halt); [[w.buchanan-greatest-comeback]], 356–357 (the halt ordered); [[w.witcover-white-knight]], 277; [[w.ambrose-nixon]], vol. 2, 211. [[w.longley-lbjs-1968]], 239–41 (the conference call; the address); [[w.aitken-nixon]], ch. 16 at n.42 (the announcement). [[w.mcpherson-political-education]], 441–43 (the struggle over a full halt; Bunker''s three days with the South Vietnamese). See [[cal.1968-05-13.vietnam]]. Names: Johnson, Humphrey, Nixon, Wallace, Bunker, Nguyễn Văn Thiệu.'
     src:
       c: 652e5dba
       rows:
@@ -5434,6 +5481,7 @@ entries:
         - 'w.buchanan-greatest-comeback 356–357: ?'
         - 'w.witcover-white-knight 277: 1, 2, 3, 4, 5, 9, 6, 8, 7'
         - 'w.ambrose-nixon vol. 2, 211: 1, 2, 3, 4, 5, 9, 6, 8, 7'
+        - 'w.aitken-nixon ch. 16 at n.42: ?'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, name:bunker-ellsworth, name:nguyen-van-thieu, ok:diacritics, a:polity:drv, a:place:washington, a:place:paris, a:polity:rvn, a:polity:prc]
     short: the bombing halt
     variants:
@@ -5457,14 +5505,15 @@ entries:
     thread: elections-1968
     follows:
       - cal.1968-10-31.vietnam
-    c: 'New York, Madison Square Garden, a televised rally. Nixon on the halt: neither he nor Agnew "will say anything that might destroy the chance to have peace."{1} Gleason and others of show business entertain 19,000 screened faithful. Nixon hopes the halt will "bring some progress" to the talks; "Neither he nor I will destroy the chance of peace. We want peace."{2}'
-    n: '[[w.nixon-rn]], 328; [[w.witcover-resurrection-of-richard-nixon]], 435–36; [[w.witcover-white-knight]], 277. Order: on the halt announced in the address. See [[cal.1968-10-31.vietnam]]. Names: Nixon, Agnew, Gleason.'
+    c: 'New York, Madison Square Garden, a televised rally. Nixon on the halt: neither he nor Agnew "will say anything that might destroy the chance to have peace."{1} Gleason and others of show business entertain 19,000 screened faithful. Nixon hopes the halt will "bring some progress" to the talks; "Neither he nor I will destroy the chance of peace. We want peace."{2} Nixon, who had expected the halt since Kissinger''s warning and made speeches readying the public, suspects Saigon will not come to the table and that Johnson''s plan will crumble.{3}'
+    n: '[[w.nixon-rn]], 328; [[w.witcover-resurrection-of-richard-nixon]], 435–36; [[w.witcover-white-knight]], 277; [[w.aitken-nixon]], ch. 16 at n.43. Order: on the halt announced in the address. See [[cal.1968-10-31.vietnam]]. Names: Nixon, Agnew, Gleason.'
     src:
-      c: 4c8f5498
+      c: af40af92
       rows:
         - 'w.nixon-rn 328: 1'
         - 'w.witcover-resurrection-of-richard-nixon 435–36: 1, 2'
         - 'w.witcover-white-knight 277: 1, 2'
+        - 'w.aitken-nixon ch. 16 at n.43: 3'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, a:place:new-york-city, name:jackie-gleason]
     short: the bombing halt
   - id: cal.1968-10.elections-1968
@@ -6292,7 +6341,7 @@ entries:
     thread: elections-1968-nixon
     also: [press-and-broadcasting]
     c: 'Atlanta, a panel over forty-eight stations in twelve Southern and border States. Reg Murphy of the *Constitution* asks whether Wallace is "the apostle of hate and racism." Nixon begs off, then: no President will say a person lying before his limousine would be the last to do so, and "anybody who says that shouldn''t be President." Outside, to reporters: not "even fit to be President."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 408–09. Names: Nixon, Reg Murphy, Wallace. Check: the day.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 408–09; [[w.aitken-nixon]], ch. 16 at n.33 (Nixon on an Atlanta television audience turning Wallace''s line). Names: Nixon, Reg Murphy, Wallace. Check: the day.'
     tags: [name:nixon-richard-m, name:reg-murphy, name:wallace-george-c]
   - id: cal.1968-10.elections-1968-nixon-4
     when: Oct., early, the day after the Atlanta panel
@@ -6309,13 +6358,14 @@ entries:
     at: before 1968-10-01
     thread: elections-1968-wallace
     c: 'Wallace in the North: Sam Smith''s band, the Taylor Sisters, Dick Smith of an Alabama weekly passing yellow pails for money; Alabama and Georgia labor officials, Spurling of a Columbus, Ga., plumbers'' local among them. Wallace: not "a dime''s worth of difference" between the parties; "anarchists" to be put under a good jail; a disabled veteran who fought the Nazis; the next anarchists to lie before his car will be the last; "Let the police handle it!"; blacks blamed. Gallup finds Wallace taking enough from Humphrey to make Nixon a winner even in the East.{1} Wallace calls hecklers "pointy-headed liberals," "the kind of people we don''t want in America," "bums and jerks"; his audiences love it.{2}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 410–12; [[w.buchanan-greatest-comeback]], 292, 310 (the dime''s worth; the limousine); [[w.ambrose-nixon]], vol. 2, 185. Names: Wallace, Sam Smith, Dick Smith, Spurling, Humphrey, Nixon.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 410–12; [[w.buchanan-greatest-comeback]], 292, 310 (the dime''s worth; the limousine); [[w.ambrose-nixon]], vol. 2, 185. [[w.aitken-nixon]], ch. 16 at n.31 (the dime''s worth and the police). Names: Wallace, Sam Smith, Dick Smith, Spurling, Humphrey, Nixon.'
     src:
       c: 1b94217b
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 410–12: 1'
         - 'w.buchanan-greatest-comeback 292, 310: ?'
         - 'w.ambrose-nixon vol. 2, 185: 2'
+        - 'w.aitken-nixon ch. 16 at n.31: ?'
     tags: [name:wallace-george-c, name:sam-smith, name:dick-smith, name:arnold-spurling, name:humphrey-hubert-h, name:nixon-richard-m, ok:fields-place]
   - id: cal.1968-10.elections-1968-nixon-5
     when: Oct., after Oct. 3
@@ -6337,7 +6387,7 @@ entries:
     place: flint
     thread: elections-1968-nixon
     c: 'Flint, Mich. Nixon to about 5,000, after Wallace filled a ball park there: "Do you just want to make a point, or do you want to make a change? . . . do you want to get four years of action?" A straw poll of Buick''s UAW Local 599 a week earlier had Wallace 49 percent, Humphrey 39, Nixon 12.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 415. Names: Nixon, Wallace, Humphrey.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 415; [[w.aitken-nixon]], ch. 16 at n.34 ("make a point or make a change"). Names: Nixon, Wallace, Humphrey.'
     tags: [name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
   - id: cal.1968-10.elections-1968-nixon-7
     when: Oct.
@@ -6371,8 +6421,13 @@ entries:
     date: 1968-10
     at: before 1968-10-11
     thread: elections-1968-nixon
-    c: 'The first week of the "blitz": fewer than two public appearances a day; radio talks on crime, NATO and American youth taped, spots and a plan for an election-eve television show; at staged rallies Nixon: "we''re gonna sock it to ''em all over this country." Humphrey''s media men lack money for television. In the Nixon camp a creeping concern at intelligence that Johnson is readying a surprise.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 418. Names: Nixon, Humphrey, Johnson.'
+    c: 'The first week of the "blitz": fewer than two public appearances a day; radio talks on crime, NATO and American youth taped, spots and a plan for an election-eve television show; at staged rallies Nixon: "we''re gonna sock it to ''em all over this country." Humphrey''s media men lack money for television. In the Nixon camp a creeping concern at intelligence that Johnson is readying a surprise.{1} The radio talks, on draft reform, NATO, American youth and "A New Alignment for American Unity," a coalition of Black Americans wanting jobs, enlightened Southerners, new liberals and traditional Republicans, are reprinted in a booklet, backed by a $24 million war chest.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 418; [[w.aitken-nixon]], ch. 16 at n.36. Names: Nixon, Humphrey, Johnson.'
+    src:
+      c: fa417955
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 418: 1'
+        - 'w.aitken-nixon ch. 16 at n.36: 2'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:johnson-lyndon-b]
   - id: cal.1968-10.elections-1968-nixon-9
     when: Oct.
@@ -6924,5 +6979,14 @@ entries:
     thread: elections-1968-chennault
     also: [vietnam-paris]
     c: 'At Nixon''s direction Mitchell telephones Anna Chennault: "Anna, I''m speaking on behalf of Mr. Nixon. It''s very important that our Vietnamese friends understand our Republican position and I hope you have made that clear to them." Were Thiệu to refuse the peace table, Johnson''s halt would look unwise or cynical and backfire on the Democrats. He speaks guardedly, knowing the FBI taps her telephone and Hoover will see that Johnson hears.'
-    n: '[[w.ambrose-nixon]], vol. 2, 208. To check: [[w.hersh-price-of-power]], 21–22; [[w.hung-palace-file]], 24 (cited by [[w.ambrose-nixon]], vol. 2, 673 n.23). Names: Nixon, Mitchell, Chennault, Thiệu, Johnson, Hoover. Check: the day.'
+    n: '[[w.ambrose-nixon]], vol. 2, 208. [[w.aitken-nixon]], ch. 16 at n.46 (the obvious point that talks would rebound on the Democrats without Thiệu). To check: [[w.hersh-price-of-power]], 21–22; [[w.hung-palace-file]], 24 (cited by [[w.ambrose-nixon]], vol. 2, 673 n.23). Names: Nixon, Mitchell, Chennault, Thiệu, Johnson, Hoover. Check: the day.'
     tags: [name:nixon-richard-m, name:mitchell-john-n, name:chennault-anna, name:nguyen-van-thieu, name:johnson-lyndon-b, name:hoover-j-edgar]
+  - id: cal.1968-10.elections-1968-9
+    when: Oct., mid-month
+    date: 1968-10
+    at: before 1968-10-11
+    thread: elections-1968
+    also: [vietnam-paris]
+    c: 'By Clifford''s account Moscow sends Johnson a secret message three weeks before election day: if the United States stops bombing the North, Hanoi will agree to Saigon''s participation in talks to follow at once. Johnson, suspicious until Clifford recalls Harriman''s prediction that Moscow would try to prevent a victory by Nixon, an unreconstructed cold warrior, agrees, requiring talks to begin within twenty-four hours of the halt, for their effect on the election.'
+    n: '[[w.aitken-nixon]], ch. 16 at nn.37–39. To check: [[w.clifford-counsel-to-the-president-2]], 574–6 (cited by [[w.aitken-nixon]], ch. 16 nn.37–39). Names: Johnson, Clifford, Harriman, Nixon.'
+    tags: [name:johnson-lyndon-b, name:clifford-clark, name:harriman-w-averell, name:nixon-richard-m, ok:fields-place]

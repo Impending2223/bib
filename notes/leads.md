@@ -7442,3 +7442,7 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1964-05-11.west-germany-9: the communique, American Foreign Policy: Current Documents, 1964, 531-532.
 - cal.1964-04-03.west-germany: Public Papers, 1964, I, 433-436, not read.
 - cal.1964-05-16.vietnam-supplemental: the May 18 message, Current Documents, 1964, 970-972.
+## Aitken, *Nixon: A Life*, chs. 13-16 (b18-aitken, merged Dec. 24, 2026; notes/book-checks/aitken-nixon.md)
+- FO 371/148578, /148583, /148588 (British Embassy telegrams); Selwyn Lloyd papers Box 308; Nixon's Woodcliff Lake boxes 8, 14, 17, 18, 33, 38; Aitken's interviews. Not held.
+- To date from another source: the Hills' win in New York's Court of Appeals (PDF 283); Johnson's quip on Humphrey taking a deep breath (PDF 316); Nixon's 1978 account of choosing Agnew and Maryland kickbacks (PDF 321, a later account).
+- Nixon's first meeting with Agnew at 20 Broad Street (PDF 320) against the Gore reception (cal.1968-01.elections-1968-nixon-3): a Check written.
