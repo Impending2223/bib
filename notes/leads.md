@@ -4848,3 +4848,8 @@ Undated in the book, for another source:
 - cal.1961-07-21.republican-party: Robert S. Johnson, formerly chancellor of Temple, as CQ prints him; the initial is in doubt, perhaps Robert L. Johnson (unchecked): Temple University's records.
 - CQ, Aug. 18, p. iv, corrects Aug. 11, p. 1413: Hampton is 38 and a Republican, not 40 and a Democrat; no calendar entry for the confirmation was found.
 - cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills (CQ p. 1275). The hearings CQ notes: Senate Interior subcommittee on lead and zinc from July 25 (p. 1272), House Ways and Means on H.R. 4222 from July 24 (p. 1275).
+
+## CQ Weekly Report, Aug. 25, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-25-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-21.crime-and-hijacking-2: the House vote on H.R. 8384, 373–5 (CQ p. 1473) or 374–5 (p. 1498); the *Congressional Record*.
+- cal.1961-08-21.crime-and-hijacking-2: the Convention on the High Seas as CQ has Representative Harris date it (1960); the *Congressional Record*, Aug. 21, 1961.
