@@ -4053,3 +4053,14 @@ Undated in the book, for another source:
 ## CQ Weekly Report, May 20, 1960 (Sonnet reader, merged Dec. 24, 2026)
 - The National Academy of Sciences report on radiation (CQ p. 879; cal.1960-05-05.atomic-power-2 and the entries of its parts): the report itself, not read.
 - The Public Papers texts of the President's May statements that CQ reports (among them cal.1960-05-11.trade-2 and cal.1960-05-14.japan): not read.
+
+## CQ Weekly Report, May 27, 1960 (Sonnet reader, merged Dec. 24, 2026)
+
+- CQ dates Senate passage of S. 8 Feb. 5 (p. 920); the calendar has Feb. 4.
+- CQ's Oregon and Florida returns are unofficial and differ from the official figures in the calendar, which are kept.
+- CQ dates Kennedy's California statement Mar. 2 (p. 928), the calendar Mar. 1: a check added to the entry.
+- CQ spells the county "McCormack" where the line has McCormick, and Judge McGarraghy "McGarragy" (p. 938).
+- CQ calls Robert E. Lee a Federal Trade Commission nominee (p. 948); he sat on the FCC.
+- Dilworth's "$4 million" more FHA authority (p. 947) may be billion: check against the hearing.
+- CQ dates Nixon's letters on mutual security May 22 (p. 943); the calendar has May 19, from FRUS 1958-60, IV, doc. 258, which says released May 23.
+- The day of General White's supersonic-transport testimony is not given (p. 945).
