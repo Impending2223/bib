@@ -44,14 +44,15 @@ entries:
     date: '1963-12-01'
     thread: economy
     also: [defense]
-    c: 'Johnson''s letter to the 7,500 defense contractors holding 90 percent of the Defense Department''s prime contracts: cost reduction.'
-    n: 'Letter to Defense Contractors on the Need for Cost Reduction, [1963–64 Pub. Papers 16](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=100) (Dec. 1, 1963). [[w.bernstein-guns-or-butter]], 33. Names: Johnson.'
+    c: 'Johnson''s letter to the 7,500 defense contractors holding 90 percent of the Defense Department''s prime contracts: cost reduction.{1} Defense Secretary McNamara writes the contractors too.{2} Contractors are to set up or widen cost reduction programs; the Secretary is to weigh results in choosing sources and setting profit and fee rates on negotiated contracts. Savings of $4 billion a year are sought by fiscal 1967, $1.5 billion this year.{3} McNamara’s enclosed letter: buy only what is needed, at the lowest sound price, and cut operating costs; question excess specifications, use value engineering, compete subcontracts (25 cents saved a dollar), with fixed-price and incentive terms, and tighten manpower and budgets.{4}'
+    n: 'Letter to Defense Contractors on the Need for Cost Reduction, [1963–64 Pub. Papers 16](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=100) (Dec. 1, 1963). [[w.bernstein-guns-or-butter]], 33; [[w.cq-weekly-report]], Dec. 6, 1963, 2121, 2140. Names: Johnson, McNamara.'
     src:
-      c: 4a6095c6
+      c: 7f368465
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=100: all'
-        - 'w.bernstein-guns-or-butter 33: all'
-    tags: [name:johnson-lyndon-b]
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=100: 1'
+        - 'w.bernstein-guns-or-butter 33: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2121, 2140: 1, 2, 3, 4'
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s]
     time_range:
       - 1963-12-01T14:00Z
       - 1963-12-01T22:00Z
@@ -166,6 +167,22 @@ entries:
     c: '*Pravda* publishes an account of the Ideological Commission''s sittings on the theater repertoire.'
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 457 n.1. To check: *Pravda*, Dec. 1, 1963 (cited at 457 n.1). The order: after [[cal.1963-11-28.soviet-union-leadership-6]], the sittings reported.'
     tags: [polity:ussr]
+  - id: cal.1963-12-01.civil-rights-organizations
+    when: Dec. 1
+    date: '1963-12-01'
+    place: new-york
+    thread: civil-rights-organizations
+    also: [civil-rights-bill]
+    c: Wilkins says on WABC-TV that the NAACP will open a drive to purge from office every Member of Congress who opposes civil rights legislation; it had only reported candidates’ voting records before.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2126. Names: Wilkins.'
+    tags: [name:wilkins-roy, city:new-york]
+  - id: cal.1963-12-01.succession
+    when: Dec. 1
+    date: '1963-12-01'
+    thread: succession
+    c: 'Keating suggests electing two Vice Presidents to strengthen the line of succession: neither the Speaker nor the Senate’s President pro tempore could take on a Vice President’s duties with their own.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Keating.'
+    tags: [name:keating-kenneth-b]
   - id: cal.1963-12-02.africa
     when: Dec. 2
     date: '1963-12-02'
@@ -487,8 +504,13 @@ entries:
     place: washington
     thread: civil-rights-bill
     also: [republican-party-congress]
-    c: 'McCulloch, Lindsay, Cahill, Shriver, MacGregor, Mathias and Bromwell file additional views on H.R. 7152 as part 2 of the report: no legislation of greater significance to the Nation has come before this Congress in their lifetime; they subscribe in substance to the committee report; it is no panacea and will not end racial turmoil, but will commit the nation to ending many of the worst forms of prejudice.'
-    n: '[[w.hr-rep-88-914]], pt. 2, 1–2. Names: McCulloch, Lindsay, Cahill, Shriver, MacGregor, Mathias, Bromwell.'
+    c: 'McCulloch, Lindsay, Cahill, Shriver, MacGregor, Mathias and Bromwell file additional views on H.R. 7152 as part 2 of the report: no legislation of greater significance to the Nation has come before this Congress in their lifetime; they subscribe in substance to the committee report; it is no panacea and will not end racial turmoil, but will commit the nation to ending many of the worst forms of prejudice.{1} Seven other Republicans on Judiciary, Miller among them, decline to sign.{2}'
+    n: '[[w.hr-rep-88-914]], pt. 2, 1–2. [[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: McCulloch, Lindsay, Cahill, Shriver, MacGregor, Mathias, Bromwell.'
+    src:
+      c: 55826b27
+      rows:
+        - 'w.hr-rep-88-914 pt. 2, 1–2: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2118: 1, 2'
     tags: [name:mcculloch-william-m, name:lindsay-john-v, name:cahill-william-t, name:shriver-garner-e, name:macgregor-clark, name:mathias-charles-mcc-jr, name:bromwell-james-e]
   - id: cal.1963-12-02.civil-rights-bill-5
     when: Dec. 2
@@ -579,6 +601,208 @@ entries:
     c: 'The seven on federal aid: Hill-Burton had put $2 billion into hospitals by May 1963, yet Negroes are denied equal treatment under it; Celebrezze had testified that cut-offs be "pinpoint[ed]"; both parties'' 1960 platforms pledged a permanent Civil Rights Commission.'
     n: '[[w.hr-rep-88-914]], pt. 2, 23–24, 26. See [[cal.1963-12-02.civil-rights-bill-4]]. Names: Celebrezze.'
     tags: [name:celebrezze-anthony-j]
+  - id: cal.1963-12-02.farm
+    when: Dec. 2
+    date: '1963-12-02'
+    thread: farm
+    c: California’s Governor Brown telegraphs every member of the State’s House delegation, urging support of the cotton bill, H.R. 6196.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2111. Names: Brown.'
+    tags: [name:brown-edmund-g, state:ca]
+  - id: cal.1963-12-02.succession-4
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: succession
+    follows:
+      - cal.1963-12-02.succession-5
+    c: 'The House passes by voice vote H.R. 9291, sponsored by Murray, for Mrs. Kennedy: office space and staff for six months, salaries to $50,000; Secret Service protection, two agents at least, for her and her children for a year; the late President’s funeral expenses; free mailing for life. Post Office committee members had approved it without a formal report. She also has a $10,000 life pension under P.L. 85-745.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113. The order: after [[cal.1963-12-02.succession-5]], [[w.cq-weekly-report]], Dec. 6, 1963, 2113. Names: Murray, Kennedy.'
+    tags: [name:tom-murray, name:kennedy-jacqueline]
+  - id: cal.1963-12-02.succession-5
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: succession
+    c: 'House debate on Mrs. Kennedy’s bill, unopposed. Members: the frank is customary for Presidents’ widows, and funeral expenses were paid for Franklin Roosevelt. Halleck: no precedent for protecting the family or giving office and staff. Morrison: her duties are "unprecedented", answering heads of state and citizens in keeping with the office; over 290,000 condolences came in the first week and still pour in; law officers unanimously find "an unusual degree of danger" to her and the children.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113. Names: Halleck, Morrison, Kennedy, Roosevelt. Check: the day of the remarks; CQ gives them as debate in the bill’s passage.'
+    tags: [name:halleck-charles-a, name:morrison-james-h, name:kennedy-jacqueline, name:franklin-d-roosevelt]
+  - id: cal.1963-12-02.defense
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: defense
+    also: [desegregation-schools]
+    follows:
+      - cal.1963-12-02.defense-3
+    c: The House refuses, 177-154, short of two-thirds, to suspend the rules and pass H.R. 9124, revising the Army, Navy and Air Force ROTC, junior and senior. Southern Democrats all back suspension; Stratton and Pike of New York object, seeking a floor amendment barring discrimination.{1} Republicans vote 76-65 for suspension, Democrats 101-89 (Northern 27-89, Southern 74-0).{2}
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2116, 2144. The order: after [[cal.1963-12-02.defense-3]], [[w.cq-weekly-report]], Dec. 6, 1963, 2116. Names: Stratton, Pike.'
+    src:
+      c: ad0c2da3
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2116, 2144: 1, 2'
+    tags: [name:stratton-samuel-s, name:pike-otis-g]
+  - id: cal.1963-12-02.defense-2
+    when: Dec. 2
+    date: '1963-12-02'
+    thread: defense
+    also: [desegregation-schools]
+    c: 'H.R. 9124: the junior program kept in high schools, goal 2,000 (254 now); an accelerated two-year college course as an alternative to the four-year; more scholarships and allowances; retired officers as instructors. Added senior-program cost $15.1 million (ROTC total about $96 million a year); Defense puts the junior program at the goal at $25–40 million a year against $5 million. Of 90,000 in the Air Force basic course, 3,300 are expected to be commissioned.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2116.'
+  - id: cal.1963-12-02.defense-3
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: defense
+    also: [desegregation-schools]
+    c: 'Hébert, managing the ROTC bill, calls it "perhaps the most important, if not the most important" the House would take up in 1963: ROTC "touches the home" of every American; if it fails under suspension "the ROTC program can be thrown out the window next year." A former student of the "Vinson College", he sees nothing "dishonest or devious" in the procedure.{1} ROTC, he says, exposes the Nation''s youth to "recognition of authority ... discipline" and their own country.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2116. Names: Hébert, Vinson.'
+    src:
+      c: 339396f4
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2116: 1, 2'
+    tags: [name:hebert-felix-e, name:vinson-carl]
+  - id: cal.1963-12-02.defense-4
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: defense
+    also: [desegregation-schools]
+    c: 'Stratton and Pike call Hébert’s tactics "incredible" and him a Mississippi riverboat gambler with "aces dripping from his sleeves"; Pike says Hébert knew of his amendment to bar segregated schools: "It does not make sense" to teach in segregated schools the benefits of a career in an integrated military. Hébert holds the amendment would "kill" the bill.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2116. Names: Stratton, Pike, Hébert.'
+    tags: [name:stratton-samuel-s, name:pike-otis-g, name:hebert-felix-e]
+  - id: cal.1963-12-02.jobs-and-wages-3
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: jobs-and-wages
+    follows:
+      - cal.1963-12-02.jobs-and-wages-4
+    c: 'The House passes, 301-18, H.R. 10, which the Administration opposes, apportioning temporary summer jobs in federal agencies around Washington among the States, territories and District by population, with competitive examinations, and sends it to the Senate. Backers: it opens the jobs to all citizens and ends patronage.{1} By party: Republicans 133-4, Democrats 168-14 (Northern 104-8, Southern 64-6).{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2117, 2144. The order: after [[cal.1963-12-02.jobs-and-wages-4]], [[w.cq-weekly-report]], Dec. 6, 1963, 2117.'
+    src:
+      c: 24551b2b
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2117, 2144: 1, 2'
+  - id: cal.1963-12-02.jobs-and-wages-4
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: jobs-and-wages
+    c: 'Broyhill of Virginia and Lankford, Mathias and Sickles of Maryland oppose the summer-jobs apportionment: examinations alone would end patronage, and the 1883 apportionment rule for permanent jobs is "archaic", about 90 percent of them now outside the District area. Suspension of the rules bars floor amendments.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2117. Names: Broyhill, Lankford, Mathias, Sickles.'
+    tags: [name:broyhill-joel-t, name:lankford-richard-e, name:mathias-charles-mcc-jr, name:sickles-carlton-r]
+  - id: cal.1963-12-02.civil-rights-bill-12
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: civil-rights-bill
+    c: Howard Smith, chairman of House Rules, says he has no hearings planned on H.R. 7152.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: Smith.'
+    tags: [name:smith-howard-w]
+  - id: cal.1963-12-02.congress
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: congress
+    c: Schweiker leaves House Government Operations; Albert W. Johnson of Pennsylvania takes the place.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119. Names: Schweiker, Johnson.'
+    tags: [name:schweiker-richard-s, name:johnson-albert-w]
+  - id: cal.1963-12-02.labor
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: labor
+    c: 'House Education and Labor reports H.R. 9000 (H. Rept. 936), backed by the Administration, putting small coal mines, with 14 or fewer regularly underground, under the 1952 Federal Coal Mine Safety Act after six months: 90 days to correct faults not an immediate danger; $750,000 for federal-state safety education; Bureau of Mines cooperation with the States; an Interior study of the law within a year; the Board of Review raised from three members to five, the two new for small operators and small-mine workers.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119.'
+  - id: cal.1963-12-02.labor-2
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: labor
+    c: 'The committee’s majority on H.R. 9000: to cut casualties as far as legislation can, with a "minimum burden" on small mines; their record "not outstanding", 129 disaster-type accidents in the past decade; basic requirements’ costs "infinitesimal" against a miner’s life; drift mines not to be exempted.{1} The bill would augment, not duplicate, State efforts; features such as man hoists are peculiar to large mines, so small mines face little added cost.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119.'
+    src:
+      c: e669c208
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2119: 1, 2'
+  - id: cal.1963-12-02.labor-3
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: labor
+    c: 'Minority views against H.R. 9000 (Frelinghuysen, Goodell, Ashbrook, Martin, Bell, Findley, Taft, and the Democrat Scott): the 1952 law aimed at major disasters and left daily operations to the States; "human failure" is the main cause; small mines, often the only work in depressed areas, could be forced to close.{1} The minority holds small mines'' safety record good if "not perfect", and a federal law unlikely to improve it, likely to preempt the field and impede State programs; its costs might ruin them.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119. Names: Frelinghuysen, Goodell, Ashbrook, Martin, Bell, Findley, Taft, Scott.'
+    src:
+      c: a80edbd7
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2119: 1, 2'
+    tags: [name:frelinghuysen-peter-h-jr, name:goodell-charles-e, name:ashbrook-john-m, name:martin-david-t, name:bell-alphonzo, name:findley-paul, name:taft-robert-jr, name:scott-ralph-j]
+  - id: cal.1963-12-02.labor-4
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: labor
+    c: 'The minority asks four steps: investigation of alleged pressure on the Bureau of Mines for H.R. 9000 by large coal producers and the United Mine Workers, and a study of State mine laws; study of changes in the 1952 Act, separating it from the "so-called code" in the large operators’ contract with the union; the Republican amendment, rejected, applying federal control only where a State plan proves inadequate; and State safety training.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119.'
+  - id: cal.1963-12-02.economy-2
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: economy
+    c: After reviewing the fiscal 1965 budget with Kermit Gordon and Elmer B. Staats of the Budget Bureau, Johnson asks them to review Government employment carefully and keep it "at a minimum".
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Gordon, Staats.'
+    tags: [name:johnson-lyndon-b, name:gordon-kermit, name:staats-elmer-b]
+  - id: cal.1963-12-02.economy-3
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: Johnson telephones the chairmen of the House and Senate Government Operations and Armed Services Committees, asking them to report any duplication or overstaffing.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-02.defense-5
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: defense
+    also: [economy]
+    c: Johnson asks McNamara to instruct all Defense Department personnel to give "primary attention to savings in manpower and procurement operations and maintenance".
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, McNamara.'
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s]
+  - id: cal.1963-12-02.economy-4
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: economy
+    c: Johnson confers with Walter Heller, chairman of the Council of Economic Advisers, on the economy, the balance of payments and the proposed tax cut.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Heller.'
+    tags: [name:johnson-lyndon-b, name:heller-walter-w]
+  - id: cal.1963-12-02.space
+    when: Dec. 2
+    date: '1963-12-02'
+    place: new-york
+    thread: space
+    also: [united-nations]
+    c: At the United Nations, Stevenson announces, on Johnson’s instruction, that the President renews Kennedy’s proposal for a joint United States–Soviet manned lunar landing.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Stevenson, Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:stevenson-adlai-e, name:kennedy-john-f]
+  - id: cal.1963-12-02.congress-2
+    when: By Dec. 2
+    date: '1963-12-02'
+    thread: congress
+    also: [consumers]
+    c: 'Registering under the lobbying act: Lovre & DeVany (Harold O. Lovre, a former Republican Representative from South Dakota) for the Fine Hardwoods Association, on fine hardwoods legislation, supporting the wood products labeling bills (H.R. 1998, 6226, S. 1249).'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2125. CQ lists 13 new registrants, made public Nov. 13–Dec. 2; the filing date is not given here. Names: Lovre.'
+    tags: [name:harold-o-lovre]
+  - id: cal.1963-12-02.succession-6
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: succession
+    c: 'Ayres proposes two ways to fill the Vice Presidency after a succession: H.R. 9305, the House, one vote a State delegation, to choose an "acting Vice President" from three to five named by the President, not in line of succession; H. J. Res. 818, the Senate to elect a Vice President with full succession from such a list.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Ayres.'
+    tags: [name:ayres-william-h]
   - id: cal.1963-12-03.state-constitutions-ok
     when: Dec. 3
     date: '1963-12-03'
@@ -600,15 +824,16 @@ entries:
     place: iowa
     thread: legislatures
     also: [state-constitutions]
-    c: 'Iowa rejects the Shaff plan at a special election, 190,424 to 272,382, 41.1 percent: a Senate of 58 by population, a House of 99, one to a county.{1} The federal court, May 3, had held the apportionment of 1904 and 1928 invidiously discriminatory and let the election go ahead; Judge McManus would have enjoined it. Jan. 14, 1964, the court orders a special session to reapportion before the 1964 elections.{2}'
-    n: '*Davis v. Synhorst*, [217 F. Supp. 492](https://static.case.law/f-supp/217/case-pdfs/0492-01.pdf) (S.D. Iowa 1963); [225 F. Supp. 689](https://static.case.law/f-supp/225/case-pdfs/0689-01.pdf) (S.D. Iowa 1964); [*Iowa Official Register, 1965–1966*](https://publications.iowa.gov/41452/1/Iowa%20Official%20Register%201965-1966.pdf), 113–115. [[w.peirce-great-plains-states-of]], 95 (the plan rejected, Hughes for population in both houses). Check: Peirce has the plan rejected "by a three-to-one margin" ([[w.peirce-great-plains-states-of]], 95); the figures here give some three to two. To check: [[w.dixon-democratic-representation]]; [[w.larew-party-reborn]]. See [[cal.1962-03-26.court]]. Names: McManus.'
+    c: 'Iowa rejects the Shaff plan at a special election, 190,424 to 272,382, 41.1 percent: a Senate of 58 by population, a House of 99, one to a county.{1} The federal court, May 3, had held the apportionment of 1904 and 1928 invidiously discriminatory and let the election go ahead; Judge McManus would have enjoined it. Jan. 14, 1964, the court orders a special session to reapportion before the 1964 elections.{2} Governor Hughes strongly opposed it, many Republicans, the Iowa Farm Bureau Federation and the Iowa Manufacturers Association backed it; the 17 most populous counties voted it down, 48,291 to 163,903, the other 82 for it, 143,314 to 107,794 (unofficial).{3}'
+    n: '*Davis v. Synhorst*, [217 F. Supp. 492](https://static.case.law/f-supp/217/case-pdfs/0492-01.pdf) (S.D. Iowa 1963); [225 F. Supp. 689](https://static.case.law/f-supp/225/case-pdfs/0689-01.pdf) (S.D. Iowa 1964); [*Iowa Official Register, 1965–1966*](https://publications.iowa.gov/41452/1/Iowa%20Official%20Register%201965-1966.pdf), 113–115. [[w.peirce-great-plains-states-of]], 95 (the plan rejected, Hughes for population in both houses); [[w.cq-weekly-report]], Dec. 6, 1963, 2126. Check: Peirce has the plan rejected "by a three-to-one margin" ([[w.peirce-great-plains-states-of]], 95); the figures here give some three to two. To check: [[w.dixon-democratic-representation]]; [[w.larew-party-reborn]]. See [[cal.1962-03-26.court]]. Names: McManus.'
     src:
-      c: 358bd4bc
+      c: d608aeb6
       rows:
         - 'https://static.case.law/f-supp/217/case-pdfs/0492-01.pdf: 1, 2'
         - 'https://static.case.law/f-supp/225/case-pdfs/0689-01.pdf: 1, 2'
         - 'https://publications.iowa.gov/41452/1/Iowa%20Official%20Register%201965-1966.pdf: 1, 2'
         - 'w.peirce-great-plains-states-of 95: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2126: 3'
     tags: [state:ia, name:mcmanus-edward-j, a:place:iowa]
     variants:
       - unit: '1'
@@ -655,7 +880,7 @@ entries:
     thread: civil-rights-bill
     also: [foreign-aid]
     c: 'The leaders'' breakfast, Meany in with Johnson from The Elms;{1} labor''s "full support."{2} The tax cut: "We have been a year in doing it. [We] can''t expect better results in a week."{3} Civil rights before the committee since May, no hearings before next year;{4} Johnson for the petition: "All you are asking is a hearing"; as many Democrats as can be had, the Republicans to match them.{5} Albert''s count, 165 or 150;{6} Johnson asks one by the whips.{7} Albert Thomas brings six Texans.{8} The leaders offer a cotton bill; Johnson will not "launch my administration with a Cotton Bill."{9}'
-    n: 'The breakfast, the petition and the counts: [Johnson and Carl Albert, 5:56 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-carl-albert-december-3-1963), Tape K6312.03 (Miller Center); [Johnson and David McDonald, 12:10 p.m.](https://prde.upress.virginia.edu/conversations/9020036), Tape K6312.02, PNO 18 (PRDE only); [[w.caro-passage-of-power]], 492–94. [[w.dallek-flawed-giant]], 70 (the tax cut, the committee and the cotton bill, from the notes of the breakfast, Diary Backup, LBJ Library); [[w.kotz-judgment-days]], 35, 37 (Meany''s ride and the pledge; the discharge petition agreed at the breakfast); [[w.bernstein-guns-or-butter]], 35 (Mansfield on Byrd: "Byrd has been cooperative. ... He is against things, but he doesn''t hold them up"); [[w.whalen-longest-debate]], 81 (the breakfast, 8:45 a.m.; Meany''s ride the next day); [[w.risen-bill-of-the-century]], 143 (Johnson''s ride with Meany to urge the discharge petition; Risen''s day is Dec. 4); [[w.purdum-idea-whose-time-has-2014]], 164–65 (the weekly meeting with the Democratic leadership on Dec. 3; Johnson unsure of the head count; his call to Albert afterwards for a fuller poll; not Meany nor the rest). Check: Whalen, 82, has Meany''s ride downtown with Johnson the next morning, Dec. 4 (the President''s Appointment File, Dec. 4, cited 253). To check: "Notes on the First Congressional Leadership Breakfast," Dec. 3, 1963, Diary Backup, LBJ Library; [Johnson and Carl Albert, 3:00 p.m.](https://prde.upress.virginia.edu/conversations/9020038), Tape K6312.03, PNO 1 (PRDE only; the call Caro cites for the whips'' poll); [Johnson and Thornberry, 3:22 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-homer-thornberry-december-3-1963), Tape K6312.03 (Miller Center; not heard here: millercenter.org fails TLS verification from this environment) (cited by [[w.caro-passage-of-power]], 492–94). See [[cal.1963-11-15.foreign-aid]]. Names: Meany, Johnson, Albert, Boggs, Albert Thomas, McCormack. Check: Dallek''s text gives Dec. 5, his note the breakfast of Dec. 3 (70 n.36).'
+    n: 'The breakfast, the petition and the counts: [Johnson and Carl Albert, 5:56 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-carl-albert-december-3-1963), Tape K6312.03 (Miller Center); [Johnson and David McDonald, 12:10 p.m.](https://prde.upress.virginia.edu/conversations/9020036), Tape K6312.02, PNO 18 (PRDE only); [[w.caro-passage-of-power]], 492–94. [[w.dallek-flawed-giant]], 70 (the tax cut, the committee and the cotton bill, from the notes of the breakfast, Diary Backup, LBJ Library); [[w.kotz-judgment-days]], 35, 37 (Meany''s ride and the pledge; the discharge petition agreed at the breakfast); [[w.bernstein-guns-or-butter]], 35 (Mansfield on Byrd: "Byrd has been cooperative. ... He is against things, but he doesn''t hold them up"); [[w.whalen-longest-debate]], 81 (the breakfast, 8:45 a.m.; Meany''s ride the next day); [[w.risen-bill-of-the-century]], 143 (Johnson''s ride with Meany to urge the discharge petition; Risen''s day is Dec. 4); [[w.purdum-idea-whose-time-has-2014]], 164–65 (the weekly meeting with the Democratic leadership on Dec. 3; Johnson unsure of the head count; his call to Albert afterwards for a fuller poll; not Meany nor the rest); [[w.cq-weekly-report]], Dec. 6, 1963, 2118 (Johnson''s backing for the petition). Check: Whalen, 82, has Meany''s ride downtown with Johnson the next morning, Dec. 4 (the President''s Appointment File, Dec. 4, cited 253). To check: "Notes on the First Congressional Leadership Breakfast," Dec. 3, 1963, Diary Backup, LBJ Library; [Johnson and Carl Albert, 3:00 p.m.](https://prde.upress.virginia.edu/conversations/9020038), Tape K6312.03, PNO 1 (PRDE only; the call Caro cites for the whips'' poll); [Johnson and Thornberry, 3:22 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-homer-thornberry-december-3-1963), Tape K6312.03 (Miller Center; not heard here: millercenter.org fails TLS verification from this environment) (cited by [[w.caro-passage-of-power]], 492–94). See [[cal.1963-11-15.foreign-aid]]. Names: Meany, Johnson, Albert, Boggs, Albert Thomas, McCormack. Check: Dallek''s text gives Dec. 5, his note the breakfast of Dec. 3 (70 n.36).'
     src:
       c: b4467413
       rows:
@@ -674,6 +899,7 @@ entries:
         - 'w.whalen-longest-debate 81: 1'
         - 'w.risen-bill-of-the-century 143: ?'
         - 'w.purdum-idea-whose-time-has-2014 164–65: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2118: ?'
     tags: [name:meany-george, name:johnson-lyndon-b, name:albert-carl, name:boggs-hale, name:thomas-albert, name:mccormack-john-w]
     aliases: [cal.1963-12-03.foreign-aid]
     time_range:
@@ -896,6 +1122,173 @@ entries:
     c: 'Kohler with Gromyko: he reviews the whole range of pending bilateral issues to focus Gromyko on relations as a whole, the civil air agreement, leased line, satellite communications, consular convention and exchange agreement interrelated.'
     n: '[FRUS 1964–68, XIV, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v14/d3). Made public: FRUS 1964–68, XIV (2001). To check: FRUS 1961–63, V, doc. 383 (cited by FRUS 1964–68, XIV, doc. 3 n.3). Names: Kohler, Gromyko.'
     tags: [name:kohler-foy-d, name:gromyko-andrei]
+  - id: cal.1963-12-03.farm-2
+    when: Dec. 3
+    date: '1963-12-03'
+    thread: farm
+    c: Cooley, the cotton bill’s sponsor, announces that Johnson gives it "his 100-percent support". The three-year subsidy, he says, costs $118.2 million, $87.9 million and $44 million more than the present system; consumers save $500 million; Midwestern Republicans should back it, or Southern growers leaving cotton will compete with their farmers. He would rather pay growers directly (S. 1190, Talmadge and Humphrey), which he thinks cannot pass; the Administration is also believed to favor that bill. Republicans put the true cost near $250 million a year.{1} The House takes up the bill that day.{2}
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2111, 2112. Names: Cooley, Johnson, Talmadge, Humphrey.'
+    src:
+      c: e662879d
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2111, 2112: 1, 2'
+    tags: [name:cooley-harold-d, name:johnson-lyndon-b, name:talmadge-herman-e, name:humphrey-hubert-h]
+  - id: cal.1963-12-03.conservation
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: conservation
+    follows:
+      - cal.1963-12-03.conservation-2
+      - cal.1963-12-03.conservation-3
+      - cal.1963-12-03.conservation-4
+    c: 'The Senate passes, 59-19, H.R. 8667, the river basins bill: $950,847,000, raising 11 basin authorizations and authorizing six new reservoir and flood control projects; four of the increases and all six projects were not in the House’s bill. Two of the new projects, with federal power (the Apalachicola basin on the Flint River in Georgia; Knowles Dam on the Flathead in Montana), had been opposed by House Public Works members and Senate Republicans. The Public Works Committee had added the funds in reporting it.{1} By party: Republicans 11-14, Democrats 48-5.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113, 2146. The order: after [[cal.1963-12-03.conservation-2]] and [[cal.1963-12-03.conservation-3]] and [[cal.1963-12-03.conservation-4]], [[w.cq-weekly-report]], Dec. 6, 1963, 2113.'
+    src:
+      c: 9b450a36
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2113, 2146: 1, 2'
+    tags: [state:ga, state:mt]
+  - id: cal.1963-12-03.conservation-2
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: conservation
+    c: 'The Senate rejects by voice vote Simpson’s amendment striking the $50 million Knowles Dam. Simpson: it is only for federal commercial power, with little or no reclamation benefit, would flood Indian lands and tribal damsites and damage the tax base, a "gold-plated monstrosity"; Montana Power has applied for two run-of-river dams nearby, and the Governor and Water Conservation Board oppose it. Mansfield and Metcalf: Kennedy, the Engineers and Interior recommended it; Metcalf: the objections echo Montana Power’s pamphlet; the company never filed competing applications and acts "like a dog in a manger".{1} Metcalf says the company dropped each of its own applications.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113. Names: Simpson, Mansfield, Metcalf, Kennedy.'
+    src:
+      c: 533fdda5
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2113: 1, 2'
+    tags: [name:simpson-milward-l, name:mansfield-mike, name:metcalf-lee-w, name:kennedy-john-f, state:mt]
+  - id: cal.1963-12-03.conservation-3
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: conservation
+    also: [trade]
+    c: 'The Senate adds to the river basins bill, by voice vote, Hugh Scott’s amendment: no funds it authorizes to buy foreign products unless the comparable domestic one costs over 50 percent more. A like amendment Scott offered earlier to the Buy American Act of 1933 was ruled out of order.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113. Names: Scott.'
+    tags: [name:scott-hugh-d-jr]
+  - id: cal.1963-12-03.succession
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: succession
+    also: [assassination]
+    c: 'The Senate passes by voice vote its version of H.R. 9291, sponsored by Johnston: staff for a year within $50,000, protection as long as Mrs. Kennedy asks, funeral payments to $5,000, $55,000 appropriated for staff and funeral. Tower moves $10,000 for Mrs. Tippit, the slain Dallas policeman’s wife; it is left to a separate private bill, such as Yarborough has introduced.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113. Names: Johnston, Kennedy, Tower, Tippit, Yarborough.'
+    tags: [name:johnston-olin-d, name:kennedy-jacqueline, name:tower-john-g, name:mrs-j-d-tippit, name:yarborough-ralph]
+  - id: cal.1963-12-03.jobs-and-wages-farm-workers
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    c: Ellender moves to agree to the House’s S. 1703 rather than go to conference, promising to seek no further extension of the bracero program; it would be unfair, he says, to cut off growers with 1964 crops to harvest.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2115. Names: Ellender.'
+    tags: [name:ellender-allen-j]
+  - id: cal.1963-12-03.conservation-4
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: conservation
+    c: 'Further on Knowles Dam in the Senate: Simpson calls it a "back-breaking burden to everyone -- the state, the region and the nation"; Metcalf says Montana Power has consistently opposed federal "multipurpose" projects to develop the state.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2113. Names: Simpson, Metcalf.'
+    tags: [name:simpson-milward-l, name:metcalf-lee-w, state:mt]
+  - id: cal.1963-12-03.transportation-auto-safety
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: transportation-auto-safety
+    c: The House agrees to the Senate amendments to H.R. 134, the seat belt bill, and sends it to the President.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2117.'
+  - id: cal.1963-12-03.civil-rights-bill-3
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: civil-rights-bill
+    c: Speaker McCormack announces support for the petition to discharge H.R. 7152 from Rules, to be filed by Celler on the first day the House rules allow, presumably Dec. 9.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: McCormack, Celler.'
+    tags: [name:mccormack-john-w, name:celler-emanuel]
+  - id: cal.1963-12-03.conservation-5
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: conservation
+    c: 'Morse in the Senate: he feels "very bad" that Interior reported S. 1137 over his objection to its condemnation power and will oppose it; he is "exceedingly displeased" with Udall, who, despite Morse’s offers to meet on a compromise, "took it upon himself to ignore me", and he will fight Udall’s policies on electric power rights "precious" to Oregon and the Northwest.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2120. "I serve notice tonight that I shall oppose the bill." Names: Morse, Udall.'
+    tags: [name:morse-wayne, name:udall-stewart-l]
+  - id: cal.1963-12-03.economy
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: economy
+    also: [governors]
+    c: Johnson tells a bipartisan group of nine officials of the National Governors’ Conference that the fiscal 1965 budget will be $98 billion to $103 billion, roughly Kennedy’s figures.{1} He tells them, as he tells business, labor and Congressional leaders, that passing the tax bill is vital to solving unemployment and other domestic economic problems.{2}
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Kennedy.'
+    src:
+      c: 0ea2f248
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2121: 1, 2'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
+  - id: cal.1963-12-03.civil-rights-the-executive
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: civil-rights-the-executive
+    c: Johnson proclaims Dec. 10–17 Human Rights Week, Dec. 10 Human Rights Day and Dec. 15 Bill of Rights Day, saying the "past year has seen a great surge of determination in this country" to assure the rights without distinction as to race, sex, creed or color, and that both documents’ ideals were "ever foremost in the heart" of Kennedy.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
+  - id: cal.1963-12-03.program
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: program
+    also: [civil-rights-bill, economy]
+    c: At a meeting with Congressional leaders of both parties, Johnson again presses for the earliest possible passage of the civil rights and tax cut bills.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-03.economy-2
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: economy
+    also: [program]
+    c: Johnson tells the heads of 16 federal regulatory agencies he will continue Kennedy’s work in the regulatory field, and urges them to examine the pressures brought on them, "when those pressures are honorable, respect them; when they are not, reject them".
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
+  - id: cal.1963-12-03.assassination
+    when: Dec. 3
+    date: '1963-12-03'
+    place: dallas
+    thread: assassination
+    c: Judge Joe B. Brown of Dallas County District Court postpones Ruby’s trial for Oswald’s murder from Dec. 9 to Feb. 3, after the attorneys for Ruby and the State say they cannot be ready earlier.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Brown, Ruby, Oswald.'
+    tags: [name:joe-b-brown, name:ruby-jack, name:oswald-lee-harvey, city:dallas]
+  - id: cal.1963-12-03.program-2
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: program
+    c: Representative Wright and Senator Fulbright introduce a White House-drafted resolution (H. J. Res. 830, S. J. Res. 136) making the National Cultural Center a memorial to Kennedy and authorizing public funds to match private gifts.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2123. The land was given in 1958; cost about $30 million. Names: Wright, Fulbright, Kennedy.'
+    tags: [name:wright-jim, name:fulbright-j-william, name:kennedy-john-f]
+  - id: cal.1963-12-03.succession-2
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: succession
+    c: The White House announces that Johnson has ordered McCormack, next in line, kept "continuously and appropriately informed" on national security and invited to National Security Council and other key decision meetings consistent with the Speaker’s legislative duties; McCormack is not to attend Cabinet meetings.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2127. CQ: Nixon and Johnson, as Vice Presidents, attended all NSC and Cabinet meetings. Names: Johnson, McCormack.'
+    tags: [name:johnson-lyndon-b, name:mccormack-john-w]
+  - id: cal.1963-12-03.succession-3
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: succession
+    c: The White House says Hayden, President pro tempore of the Senate, 86 and third in line, will attend the weekly White House meetings of Congressional leaders.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2127. Names: Hayden.'
+    tags: [name:hayden-carl]
   - id: cal.1963-12-04.africa
     when: Dec. 4
     date: '1963-12-04'
@@ -948,10 +1341,10 @@ entries:
     place: washington
     thread: civil-rights-bill
     also: [republican-party-congress]
-    c: 'The House Republican conference against the petition, McCulloch and Ford speaking.{1} Johnson to the Business Council and the AFL-CIO''s Executive Council: "the party of Lincoln."{2} That evening Clarence Brown, Rules'' ranking Republican, to Smith: something has to be done.{3}'
-    n: 'Remarks to Members of the Business Council, [1963–64 Pub. Papers 22](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=106) (Dec. 4, 1963); Remarks at a Meeting With the AFL-CIO Executive Council, [1963–64 Pub. Papers 20](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=104) (Dec. 4, 1963). [[w.caro-passage-of-power]], 494–97; [[w.bernstein-guns-or-butter]], 36 (to the AFL-CIO, the tax bill "alive and working"; to the Business Council, "I need it now"); [[w.bernstein-guns-or-butter]], 49 (Brown to Smith: "I don''t want to run over you, Judge, but. . . ."); [[w.whalen-longest-debate]], 82–86 (twenty of the AFL-CIO''s council in the Rose Garden; after 5 p.m., ninety of the Business Advisory Council; Brown to Smith: "I don''t want to run over you, Judge"); [[w.purdum-idea-whose-time-has-2014]], 165–66 (Clarence Brown to Smith on the evening of Dec. 4; Johnson that day to the AFL-CIO leaders and the Business Advisory Council ("right in the Republicans'' lap"); not the Republican conference nor "party of Lincoln"); [[w.risen-bill-of-the-century]], 148 (Dec. 4, Brown with Smith: "the heat was getting so great"; two or three Republicans enough to make a majority on Rules; not the evening, the conference or Johnson''s speeches). To check: [Johnson and Albert, 6:00 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-carl-albert-december-4-1963-0), Tape K6312.03 (Miller Center; not heard here: millercenter.org fails TLS verification from this environment) (cited by [[w.caro-passage-of-power]], 495). Names: McCulloch, Ford, Johnson, Clarence Brown, Smith.'
+    c: 'The House Republican conference against the petition, McCulloch and Ford speaking.{1} Johnson to the Business Council and the AFL-CIO''s Executive Council: "the party of Lincoln."{2} That evening Clarence Brown, Rules'' ranking Republican, to Smith: something has to be done.{3} Halleck, McCulloch and Ford announce opposition to the petition.{4} To the Business Council: the bill sent in May has been reported; the Speaker asked Rules for a hearing and was told to come back in January.{5}'
+    n: 'Remarks to Members of the Business Council, [1963–64 Pub. Papers 22](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=106) (Dec. 4, 1963); Remarks at a Meeting With the AFL-CIO Executive Council, [1963–64 Pub. Papers 20](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=104) (Dec. 4, 1963). [[w.caro-passage-of-power]], 494–97; [[w.bernstein-guns-or-butter]], 36 (to the AFL-CIO, the tax bill "alive and working"; to the Business Council, "I need it now"); [[w.bernstein-guns-or-butter]], 49 (Brown to Smith: "I don''t want to run over you, Judge, but. . . ."); [[w.whalen-longest-debate]], 82–86 (twenty of the AFL-CIO''s council in the Rose Garden; after 5 p.m., ninety of the Business Advisory Council; Brown to Smith: "I don''t want to run over you, Judge"); [[w.purdum-idea-whose-time-has-2014]], 165–66 (Clarence Brown to Smith on the evening of Dec. 4; Johnson that day to the AFL-CIO leaders and the Business Advisory Council ("right in the Republicans'' lap"); not the Republican conference nor "party of Lincoln"); [[w.risen-bill-of-the-century]], 148 (Dec. 4, Brown with Smith: "the heat was getting so great"; two or three Republicans enough to make a majority on Rules; not the evening, the conference or Johnson''s speeches); [[w.cq-weekly-report]], Dec. 6, 1963, 2118, 2142. To check: [Johnson and Albert, 6:00 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-carl-albert-december-4-1963-0), Tape K6312.03 (Miller Center; not heard here: millercenter.org fails TLS verification from this environment) (cited by [[w.caro-passage-of-power]], 495). Names: McCulloch, Ford, Johnson, Clarence Brown, Smith.'
     src:
-      c: f09c5e78
+      c: 0e870cb4
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=106: 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=104: 2'
@@ -964,7 +1357,17 @@ entries:
         - 'w.whalen-longest-debate 82–86: 2, 3'
         - 'w.purdum-idea-whose-time-has-2014 165–66: 3'
         - 'w.risen-bill-of-the-century 148: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2118, 2142: 4, 5'
     tags: [name:mcculloch-william-m, name:ford-gerald-r, name:johnson-lyndon-b, name:brown-clarence-j, name:smith-howard-w]
+  - id: cal.1963-12-04.economy-2
+    when: 'Dec. 4'
+    date: '1963-12-04'
+    place: washington
+    thread: economy
+    part_of: cal.1963-12-04.civil-rights-bill
+    c: 'In two afternoon meetings, with the 29-member AFL-CIO Executive Council and then 90 members of the Business Advisory Council, Johnson appeals for support of the tax bill; he assures the businessmen they have "no reason to be scared" of a Democratic Administration, and Council president F. R. Kappel answers that "I’m one businessman who has no fears, and I think you’re looking at 89 of them."'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Kappel.'
+    tags: [name:johnson-lyndon-b, name:kappel-frederick-r]
   - id: cal.1963-12-04.robert-kennedy
     when: Dec. 4
     date: '1963-12-04'
@@ -1066,13 +1469,14 @@ entries:
     date: '1963-12-04'
     thread: republican-party-congress
     c: 'Dirksen at breakfast with Johnson: the Senate "certainly would act on the bill early next year."'
-    n: '[[w.whalen-longest-debate]], 82; [[w.purdum-idea-whose-time-has-2014]], 165 (Dirksen''s breakfast on Wednesday, Dec. 4; to the Tribune, "words can never be put in his mouth"; not the words quoted here). To check: [*New York Times*, Dec. 5, 1963](https://timesmachine.nytimes.com/timesmachine/1963/12/05/issue.html), at 26 (cited by [[w.whalen-longest-debate]], 253). Names: Dirksen, Johnson.'
+    n: '[[w.whalen-longest-debate]], 82; [[w.purdum-idea-whose-time-has-2014]], 165 (Dirksen''s breakfast on Wednesday, Dec. 4; to the Tribune, "words can never be put in his mouth"; not the words quoted here); [[w.cq-weekly-report]], Dec. 6, 1963, 2121. To check: [*New York Times*, Dec. 5, 1963](https://timesmachine.nytimes.com/timesmachine/1963/12/05/issue.html), at 26 (cited by [[w.whalen-longest-debate]], 253). Names: Dirksen, Johnson.'
     src:
       c: 40a31ba8
       rows:
         - 'w.whalen-longest-debate 82: all'
         - 'via x.1963-12-05.new-york-times: all'
         - 'w.purdum-idea-whose-time-has-2014 165: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2121: all'
     tags: [name:dirksen-everett, name:johnson-lyndon-b]
     time_range:
       - 1963-12-04T11:00Z
@@ -1188,13 +1592,255 @@ entries:
       - cal.1963-11-14.latin-america-peru
     c: Peru and the International Petroleum Company hold preliminary talks and decide on more formal negotiations after Peru's municipal elections of Dec. 15.
     n: '[FRUS 1961–63, XII, doc. 432](https://history.state.gov/historicaldocuments/frus1961-63v12/d432). Made public: FRUS 1961–63, XII (1996). To check: State to Lima, telegram 451, Dec. 6, 1963 (cited by FRUS 1961–63, XII, doc. 432). See [[cal.1963-11-14.latin-america-peru]]. Check: the place, New York as arranged; that they took place there.'
+  - id: cal.1963-12-04.farm
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: farm
+    follows:
+      - cal.1963-12-04.farm-3
+      - cal.1963-12-04.farm-4
+      - cal.1963-12-04.farm-5
+    c: The House passes H.R. 6196, a cotton subsidy bill, 216-182 (D 182-48, R 34-134), after rejecting, 179-224, Hoeven’s motion to recommit, and sends it to the Senate. Kennedy and Johnson had supported it; Democratic leaders billed it a test of Johnson’s support in the House. Passage is the first major House action since the assassination. McIntire’s floor amendment, approved earlier by the Agriculture Committee, sets price supports at 30 cents a pound for 1964, up to 29.5 for 1965 and up to 29 from 1966; cotton-area Members and Democratic leaders accept it as the price of Republican and urban Democratic votes.{1} On the motion to recommit, Republicans voted 136-33 for it, Democrats 43-191.{2}
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2111, 2144. Actual 1963 support 32.47 cents a pound; the law then let the Secretary fix support at 65-90 percent of parity (26.2 to 36.3 cents). The order: after [[cal.1963-12-04.farm-3]] and [[cal.1963-12-04.farm-4]] and [[cal.1963-12-04.farm-5]], [[w.cq-weekly-report]], Dec. 6, 1963, 2111-2112. Names: Hoeven, Kennedy, Johnson, McIntire.'
+    src:
+      c: b1cc21aa
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2111, 2144: 1, 2'
+    tags: [name:hoeven-charles-b, name:kennedy-john-f, name:johnson-lyndon-b, name:mcintire-clifford-g]
+  - id: cal.1963-12-04.farm-2
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: farm
+    c: 'H.R. 6196 as passed: in 1964-67 a subsidy in raw cotton from the federal stockpile to bring domestic mills’ cost down to the world price foreign mills pay (domestic about 32.5 cents a pound, world 24); $10 million a year of research to cut production costs; export-market acreage allotments, the crop sold only at the world price; a permanent change in price supports. Republicans in debate: tariffs on foreign textiles instead; a lower support price; too costly, a "Rube Goldberg contraption" for the Administration’s mismanagement; a subsidy to mills and growers at taxpayers’ expense.{1} The subsidy, they say, is a way to avoid cutting supports toward the level of supply and demand.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2111.'
+    src:
+      c: 43a4cee4
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2111: 1, 2'
+  - id: cal.1963-12-04.farm-3
+    when: By Dec. 4
+    date: '1963-12-04'
+    thread: farm
+    c: 'Lobbying on the cotton bill before the House vote: the American Textile Manufacturers Association and the National Cotton Council work for it, with Secretary Freeman and Speaker McCormack, who reportedly presses urban Democrats hard; the American Farm Bureau Federation opposes it; the National Farmers Union opposes the McIntire amendment.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2111. Check: the days. Names: Freeman, McCormack, McIntire.'
+    tags: [name:freeman-orville-l, name:mccormack-john-w, name:mcintire-clifford-g]
+  - id: cal.1963-12-04.farm-4
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: farm
+    c: 'Debate on the cotton bill. Vinson: it is so "delicate" a balance that to "tamper" with it might jeopardize passage. Hoeven calls it a "mill subsidy bill", a "triple subsidy" and a precedent for bailing out faltering industries; his substitute, without the mill subsidy, keeping research and McIntire’s price steps, is rejected on a teller vote, 122-184. McCormack, against it: cutting the subsidy would "cut out its heart so far as justice" to the textile industry "is concerned."'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2112. Names: Vinson, Hoeven, McIntire, McCormack. Check: the day of Vinson’s remark and Hoeven’s speech, Dec. 3 or 4.'
+    tags: [name:vinson-carl, name:hoeven-charles-b, name:mcintire-clifford-g, name:mccormack-john-w]
+  - id: cal.1963-12-04.farm-5
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: farm
+    c: 'Other House amendments to the cotton bill. Accepted: Jones of Missouri, by teller 125-122, lets the Secretary set the domestic mill subsidy below the export subsidy (the Administration held transport costs made mills’ disadvantage smaller); McIntire’s price supports, by voice. Rejected: Jones, export-market acreage above 16 million acres, standing 53-112; Quie, paying the subsidy to producers, 57-94; Grant’s substitute, mill payments and $10 million a year of research, by voice.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2112. Names: Jones, McIntire, Quie, Grant.'
+    tags: [name:jones-paul-c, name:mcintire-clifford-g, name:quie-albert-h, name:grant-george-m]
+  - id: cal.1963-12-04.farm-6
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: farm
+    c: 'Further terms of the cotton bill as passed: payments in kind through July 31, 1967, to others than producers, inventories included, at a level the Secretary sets; after 1964 the support falls with production costs; up to 10 percent more on 15 bales a farm, 1964-66, no higher than 32.47 cents; from Aug. 1, 1964, CCC sales at 105 percent of support, not 115; of national allotments over 17 million acres, half as export acreage, at most 20 percent of a farm’s regular allotment.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2112.'
+  - id: cal.1963-12-04.conservation
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: conservation
+    follows:
+      - cal.1963-12-04.conservation-2
+      - cal.1963-12-04.conservation-5
+    c: 'The Senate passes by voice vote and sends to the House S. 1111, the Water Resources Planning Act: a federal Water Resources Council and future river basin commissions to draw up, with state and local agencies, comprehensive water and land plans, and $50 million in matching grants to states over 10 years; based on the 1961 recommendations of the Senate Select Committee on National Water Resources.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114. The order: after [[cal.1963-12-04.conservation-2]] and [[cal.1963-12-04.conservation-5]], [[w.cq-weekly-report]], Dec. 6, 1963, 2114.'
+  - id: cal.1963-12-04.conservation-2
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: conservation
+    c: 'Debate on S. 1111 turns on fears of federal encroachment on state water rights and policy. Anderson, its sponsor, to make legislative history: it alters no existing state water right; no state can be forced into a basin commission, made to share its costs without joining, or to carry out recommendations on water under state control; states and Congress may take or reject the plans. The Interstate Conference on Water Problems, the Council of State Governments, the rural electric cooperatives, the National Reclamation Association and the soil conservation district officials support it, he says.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114. Names: Anderson.'
+    tags: [name:anderson-clinton-p]
+  - id: cal.1963-12-04.conservation-3
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: conservation
+    c: 'S. 1111 as passed: no change in federal or state jurisdiction or existing law; a Council of the Secretaries of Interior, Agriculture, Army, and Health, Education and Welfare and the Federal Power Commission chairman, to assess water needs every two years, study regional plans, set standards for federal projects and send commission recommendations to the President; commissions the President creates on request of the Council or a state, with half the affected states agreeing.{1} The Council may recommend changes in federal projects.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114.'
+    src:
+      c: a3468758
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2114: 1, 2'
+  - id: cal.1963-12-04.conservation-4
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: conservation
+    c: 'S. 1111 as passed, its commissions: a presidential chairman and federal agency members, a member chosen and paid by each state, interstate or international representatives where apt; state members elect the vice chairman; disagreements go on the record in full. Grants of $5 million a year cover one-third to two-thirds of state planning costs by per capita income; the federal and state governments share commission costs; federal administration capped at $7.5 million a year for three years.{1} A commission ends by agreement of the Council or at least half its states.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114.'
+    src:
+      c: da768d05
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2114: 1, 2'
+  - id: cal.1963-12-04.conservation-5
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: conservation
+    c: 'The Senate adds to S. 1111 by voice vote Allott’s amendments: a commission ends on the request of half, not a majority, of its states; grants to Puerto Rico and the Virgin Islands at most 50 percent; federal administration at most $7.5 million a year for three years; a sub-basin set up by Congress may count as a separate basin.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114. Names: Allott.'
+    tags: [name:allott-gordon-l]
+  - id: cal.1963-12-04.jobs-and-wages-farm-workers
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    follows:
+      - cal.1963-12-04.jobs-and-wages-farm-workers-2
+    c: The Senate, 50-36, accepts the House text of S. 1703, extending the Mexican farm labor program (P.L. 78) through Dec. 31, 1964, and sends it to the President; in effect dropping McCarthy’s amendment, 36 for it to 50 against (Republicans 6-22, Northern Democrats 27-11, Southern 3-17).
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2115, 2146. The order: after [[cal.1963-12-04.jobs-and-wages-farm-workers-2]], [[w.cq-weekly-report]], Dec. 6, 1963, 2115. Names: McCarthy.'
+    tags: [name:mccarthy-eugene-j]
+  - id: cal.1963-12-04.jobs-and-wages-farm-workers-2
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    c: 'McCarthy on the bracero bill: he does not oppose extending P.L. 78, but it should not be extended without more safeguards for domestic workers, the Administration’s position too.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2115. Names: McCarthy. Check: the day, Dec. 3 or 4.'
+    tags: [name:mccarthy-eugene-j]
+  - id: cal.1963-12-04.civil-rights-bill-5
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: civil-rights-bill
+    c: The Leadership Conference on Civil Rights, for about 80 Negro, labor, welfare and religious organizations, meets to plan a campaign for discharge petition signatures; Bolling, addressing it, reviews the plans and warns that a House vote before January is impossible. Wilkins then repeats threats to work for the defeat of Congressmen who vote against the bill and says many religious organizations will join civil rights groups in pressing Members to sign.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: Bolling, Wilkins.'
+    tags: [name:bolling-richard, name:wilkins-roy]
+  - id: cal.1963-12-04.labor
+    when: Dec. 4
+    date: '1963-12-04'
+    thread: labor
+    c: A Bureau of Mines spokesman tells *CQ* the Bureau strongly supports H.R. 9000 and that more legislation, on dangerous equipment and ventilation of gassy mines, is expected after the Interior Secretary’s study.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119.'
+  - id: cal.1963-12-04.assassination
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: assassination
+    c: At a White House ceremony Johnson honors the Secret Service agents who protected him and Mrs. Kennedy during the shooting of President Kennedy in Dallas.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:kennedy-jacqueline, name:kennedy-john-f]
+  - id: cal.1963-12-04.farm-7
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: farm
+    c: Johnson discusses development of a wheat program with Agriculture Secretary Freeman.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson, Freeman.'
+    tags: [name:johnson-lyndon-b, name:freeman-orville-l]
+  - id: cal.1963-12-04.assassination-2
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: assassination
+    c: Keating introduces S. 2358, giving the presidential commission subpoena powers, "to compel the production of live testimony and documentary evidence", citing Franklin Roosevelt’s Pearl Harbor commission.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Keating.'
+    tags: [name:keating-kenneth-b]
+  - id: cal.1963-12-04.congress
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: congress
+    also: [trade]
+    c: 'Abbitt of Virginia says the *Record* wrongly marked him absent on the Nov. 14 vote on H.R. 8864, the International Coffee Agreement bill: he voted nay. The corrected total is 181-145.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2124. Republicans 18-118, Democrats 163-27 (Northern 94-8, Southern 69-19). Names: Abbitt.'
+    tags: [name:abbitt-watkins-m]
+  - id: cal.1963-12-04.legislatures
+    when: Dec. 4
+    date: '1963-12-04'
+    thread: legislatures
+    c: The three-judge federal court in Des Moines indicates it will await more guidance from the Supreme Court before deciding what is a fair apportionment for Iowa.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2126. After the Dec. 3 defeat of the Shaff plan.'
+    tags: [state:ia]
+  - id: cal.1963-12-04.specials
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: specials
+    c: The White House says Johnson will vote in the Texas 10th runoff, in person or by absentee ballot.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-04.democratic-party
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: democratic-party
+    also: [elections-1964]
+    c: Bailey confirms that Johnson has asked him to stay as chairman of the Democratic National Committee for the 1964 campaign, and that he said he would be happy to.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Bailey, Johnson.'
+    tags: [name:john-m-bailey, name:johnson-lyndon-b]
+  - id: cal.1963-12-04.republican-party
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: republican-party
+    c: Bob Wilson, chairman of the Republican Congressional Campaign Committee, announces that Jack Mills, its campaign director, becomes executive director Dec. 31, replacing Edward Terrar, who leaves for private industry, and Wayne N. Bradley, aide to Glenn Cunningham, director of administration Jan. 1.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Wilson, Mills, Terrar, Bradley, Cunningham.'
+    tags: [name:wilson-bob, name:jack-mills, name:edward-f-terrar, name:wayne-n-bradley, name:cunningham-glenn-c]
+  - id: cal.1963-12-04.succession-2
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: succession
+    c: Senate Judiciary considers S. J. Res. 35, on Presidential disability, in executive session and reportedly puts off action to await Johnson’s views.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-04.jobs-and-wages
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [civil-rights-bill, medicare]
+    part_of: cal.1963-12-04.civil-rights-bill
+    c: 'Johnson to the AFL-CIO Executive Committee: since 1961 GNP up $100 billion, civilian employment 2.5 million, factory weekly earnings 13 percent; the goal is 75 million jobs; the tax cut, $11 billion more in GNP, "must pass"; a medicare bill this Congress; labor to hurry ending discrimination in its ranks and to stand by him.{1} He recites gains since 1961: area redevelopment, public works, manpower training, a $1.25 minimum wage covering 3.6 million more, retirement at 62 for men, extended jobless benefits; poverty in an abundant land is "vile and shameful".{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2140-2141. Names: Johnson.'
+    src:
+      c: bcf81556
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2140-2141: 1, 2'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-04.economy
+    when: Dec. 4
+    date: '1963-12-04'
+    place: washington
+    thread: economy
+    part_of: cal.1963-12-04.civil-rights-bill
+    c: 'Johnson to the Business Advisory Council: the 34th month of expansion, GNP soon past $600 billion, profits after taxes up 43 percent since January 1961; the tax cut, "languishing" 11 months, could add $12 billion to GNP in 1964; "we are not pro-labor; we are not pro-business"; 100 top corporations hired 60,000 last quarter, 15,000 of them Negroes.{1} The Administration will not harass or persecute business; he asks its confidence and help, and tells it to banish its fears.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2141-2142. Names: Johnson.'
+    src:
+      c: fc893385
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2141-2142: 1, 2'
+    tags: [name:johnson-lyndon-b]
   - id: cal.1963-12-05.assassination
     when: Dec. 5
     date: '1963-12-05'
     place: washington
     thread: assassination
-    c: The Warren Commission's first meeting, at the National Archives. The FBI's summary report to it, Dec. 9. Rankin its general counsel.
-    n: '[Warren Commission, executive session transcript, Dec. 5, 1963](https://aarclibrary.org/publib/jfk/wc/wcexec/wcex1205/html/WCEX1205_0001a.htm) (AARC). National Archives: JFK Assassination Records Collection (K–J Adm. II.K). See [[cal.1963-11-29.assassination]]. Names: Warren, Rankin.'
+    c: The Warren Commission's first meeting, at the National Archives. The FBI's summary report to it, Dec. 9. Rankin its general counsel.{1} It deals largely with organization and procedure; its report is estimated to need at least a month, possibly longer.{2}
+    n: '[Warren Commission, executive session transcript, Dec. 5, 1963](https://aarclibrary.org/publib/jfk/wc/wcexec/wcex1205/html/WCEX1205_0001a.htm) (AARC). National Archives: JFK Assassination Records Collection (K–J Adm. II.K). [[w.cq-weekly-report]], Dec. 6, 1963, 2122. See [[cal.1963-11-29.assassination]]. Names: Warren, Rankin.'
+    src:
+      c: ed00408b
+      rows:
+        - 'https://aarclibrary.org/publib/jfk/wc/wcexec/wcex1205/html/WCEX1205_0001a.htm: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2122: 1, 2'
     tags: [name:warren-earl, name:rankin-j-lee]
     time_range:
       - 1963-12-05T14:00Z
@@ -1227,10 +1873,10 @@ entries:
     when: Dec. 5
     date: '1963-12-05'
     thread: civil-rights-bill
-    c: 'Smith''s statement: hearings on the bill "reasonably soon" in January.{1} Brown: early January, seven to ten days, twelve at most; Halleck: the five Republicans on Rules to vote it out, the House to pass it by the end of January.{2}'
-    n: '[[w.caro-passage-of-power]], 496–97; [[w.purdum-idea-whose-time-has-2014]], 166 (Smith''s announcement of Dec. 5, hearings "reasonably soon"; not January); [[w.risen-bill-of-the-century]], 149 (the statement the day after Brown''s talk with Smith: hearings "reasonably soon" in January; not Brown''s or Halleck''s terms). To check: *Richmond Times-Dispatch*, Dec. 5, 1963; *New York Times*, [Dec. 5](https://timesmachine.nytimes.com/timesmachine/1963/12/05/issue.html) and [Dec. 6, 1963](https://timesmachine.nytimes.com/timesmachine/1963/12/06/issue.html) (cited by [[w.caro-passage-of-power]], 497). Check: the statement''s text. Names: Smith, Clarence Brown, Halleck.'
+    c: 'Smith''s statement: hearings on the bill "reasonably soon" in January.{1} Brown: early January, seven to ten days, twelve at most; Halleck: the five Republicans on Rules to vote it out, the House to pass it by the end of January.{2} Brown believes the hearings and a vote to clear the bill "can and will be accomplished without undue delay"; Halleck, after meeting Johnson, announces he will push the bill and says he has told Johnson he can count on all five Republicans on Rules.{3}'
+    n: '[[w.caro-passage-of-power]], 496–97; [[w.purdum-idea-whose-time-has-2014]], 166 (Smith''s announcement of Dec. 5, hearings "reasonably soon"; not January); [[w.risen-bill-of-the-century]], 149 (the statement the day after Brown''s talk with Smith: hearings "reasonably soon" in January; not Brown''s or Halleck''s terms); [[w.cq-weekly-report]], Dec. 6, 1963, 2118. To check: *Richmond Times-Dispatch*, Dec. 5, 1963; *New York Times*, [Dec. 5](https://timesmachine.nytimes.com/timesmachine/1963/12/05/issue.html) and [Dec. 6, 1963](https://timesmachine.nytimes.com/timesmachine/1963/12/06/issue.html) (cited by [[w.caro-passage-of-power]], 497). Check: the statement''s text. Names: Smith, Clarence Brown, Halleck.'
     src:
-      c: cd6e5333
+      c: e138521c
       rows:
         - 'w.caro-passage-of-power 497: 1, 2'
         - 'via w.caro-passage-of-power 497 n.reasonably-soon.a: 1'
@@ -1238,6 +1884,7 @@ entries:
         - 'via w.caro-passage-of-power 497 n.brown-explained: 2'
         - 'w.purdum-idea-whose-time-has-2014 166: ?'
         - 'w.risen-bill-of-the-century 149: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2118: 1, 3'
     tags: [name:smith-howard-w, name:brown-clarence-j, name:halleck-charles-a]
     time_range:
       - 1963-12-05T14:00Z
@@ -1614,6 +2261,55 @@ entries:
     c: De Gaulle congratulates Senghor on winning a decisive contest, at a time when grave crises shake new African states. France will not intervene, but agreements bind it at most to protect a president's person, who must not strip himself of office at adversaries' demand (Youlou, Maga); the African and Malagasy Union should stay active; neighbours' plotters, Togolese in Lagos, concern him, and France would resume relations with Nigeria if assured nothing is stirred from Lagos against Togo.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 397–98. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Senghor, Youlou, Maga. Check: the place.'
     tags: [name:de-gaulle-charles, name:senghor-leopold-sedar, name:youlou, name:maga-hubert]
+  - id: cal.1963-12-05.civil-rights-bill-3
+    when: Dec. 5
+    date: '1963-12-05'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-12-05.civil-rights-bill
+    c: McCormack and Celler say they will go ahead with the discharge petition despite Smith’s announcement of hearings; observers believe it now has no chance, and the mere filing appears to have moved Smith to act.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2118. The order: after [[cal.1963-12-05.civil-rights-bill]], [[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: McCormack, Celler, Smith.'
+    tags: [name:mccormack-john-w, name:celler-emanuel, name:smith-howard-w]
+  - id: cal.1963-12-05.civil-rights-bill-4
+    when: By Dec. 5
+    date: '1963-12-05'
+    place: washington
+    thread: civil-rights-bill
+    c: Republicans who helped write the bipartisan bill, highly critical of the discharge petition, suggest privately that Bolling may have filed it to appeal to Negro civil rights groups or for partisan ends, and say the Republicans had long agreed with the Democratic leaders and the White House to furnish votes to clear it through Rules.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: Bolling. Check: the days.'
+    tags: [name:bolling-richard]
+  - id: cal.1963-12-05.civil-rights-bill-5
+    when: By Dec. 5
+    date: '1963-12-05'
+    thread: civil-rights-bill
+    also: [labor]
+    c: Meany and Reuther state jointly that organized labor will launch a letter and telegram campaign urging support of the discharge move.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2118. Names: Meany, Reuther. Check: the day.'
+    tags: [name:meany-george, name:reuther-walter]
+  - id: cal.1963-12-05.succession
+    when: Dec. 5
+    date: '1963-12-05'
+    place: washington
+    thread: succession
+    c: The White House announces that Johnson and Speaker McCormack, next in line, have agreed verbally to follow the Eisenhower–Nixon and Kennedy–Johnson arrangements for a President’s disability.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2127. CQ: McCormack, barring a new reading of the 1947 succession law and the Constitution, would have to resign from Congress even to act for hours. Names: Johnson, McCormack.'
+    tags: [name:johnson-lyndon-b, name:mccormack-john-w]
+  - id: cal.1963-12-05.succession-2
+    when: Dec. 5
+    date: '1963-12-05'
+    place: washington
+    thread: succession
+    c: McCormack attends a first National Security Council meeting.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2127. Names: McCormack.'
+    tags: [name:mccormack-john-w]
+  - id: cal.1963-12-05.intelligence
+    when: Dec. 5
+    date: '1963-12-05'
+    place: washington
+    thread: intelligence
+    c: H.R. 8427 is still pending before Senate Armed Services.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2138.'
   - id: cal.1963-12-06.opinion
     when: Dec. 6
     date: '1963-12-06'
@@ -1886,6 +2582,228 @@ entries:
       - cal.1963-08-22.portugal
     c: 1,952 bazooka rounds of lot COP 4-226 are shipped to Portugal under Military Assistance Sales, for use in the NATO area.
     n: '[FRUS 1964–68, XXIV, doc. 440](https://history.state.gov/historicaldocuments/frus1964-68v24/d440) (para. 2). Made public: FRUS 1964–68, XXIV (1999).'
+  - id: cal.1963-12-06.farm
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: farm
+    c: 'Cotton as it stands: the government supports the domestic price and pays exporters a subsidy, now 8.5 cents a pound; it shuts out nearly all cheap foreign raw cotton but admits cotton textiles duty free, and U.S. textile makers complain that this puts them at a disadvantage in their own market.{1} Textile makers have sought tariffs or import limits without success and increasingly use rayon and other cheap synthetics in place of cotton.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2111, 2112. Check: the day.'
+    src:
+      c: ae5f7bec
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2111, 2112: 1, 2'
+  - id: cal.1963-12-06.congress-12
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'A later newspaper story quotes Steed: he would not have named the Senator even had the Senate conferees refused Representatives the "occupant" mail; he did not know whether a Senator now had call girls on the payroll, but "there was, some time ago".'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2115. See [[cal.1963-10-30.congress-8]]. Names: Steed. Check: the day.'
+    tags: [name:steed-thomas-j]
+  - id: cal.1963-12-06.congress
+    when: Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    also: [program]
+    c: 'CQ’s boxscore of 25 major bills in the 88th Congress as of Dec. 6, House 257 Democrats to 178 Republicans, Senate 67 to 33, no vacancies: six are law and the test ban treaty is ratified, none vetoed; the one step dated since Nov. 29 is the House’s passage of the cotton bill, Dec. 4.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2110. CQ’s boxscore, "As of Dec. 6, 1963".'
+    tags: [boxscore:1963-12-06]
+  - id: cal.1963-12-06.europe-and-the-alliance
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: europe-and-the-alliance
+    also: [west-germany, italy, britain, france]
+    c: Johnson invites Chancellor Erhard, President Segni of Italy and Prime Minister Douglas-Home, each new in office, to meet with him in the next three months, and expresses hopes of a meeting soon with President de Gaulle.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. CQ: during Johnson’s first days in office. Names: Johnson, Erhard, Segni, Douglas-Home, de Gaulle.'
+    tags: [name:johnson-lyndon-b, name:erhard-ludwig, name:segni-antonio, name:home-alec-douglas, name:de-gaulle-charles]
+  - id: cal.1963-12-06.economy
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: economy
+    c: Some see Johnson’s concern for keeping the budget to a bare minimum as a move to meet the demands of Congressmen who oppose a tax cut without a cut in spending.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2121. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-06.assassination
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: assassination
+    c: Waggoner Carr, Attorney General of Texas, offers the presidential commission the evidence obtained by a State court of inquiry.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Carr. Check: the day.'
+    tags: [name:carr-waggoner, state:tx]
+  - id: cal.1963-12-06.assassination-2
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: assassination
+    c: 'Reported: the FBI’s report on the assassination and Ruby’s killing of Oswald will be ready for Johnson by the end of the week; whether it will go to the commission before being made public is not known.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Ruby, Oswald, Johnson.'
+    tags: [name:ruby-jack, name:oswald-lee-harvey, name:johnson-lyndon-b]
+  - id: cal.1963-12-06.assassination-3
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: assassination
+    also: [soviet-union]
+    c: The Soviet press hints that Oswald was an American spy during his two and a half years in the Soviet Union.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Oswald. Check: the days.'
+    tags: [name:oswald-lee-harvey]
+  - id: cal.1963-12-06.assassination-4
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: assassination
+    also: [press-and-broadcasting]
+    c: Many newspaper reports call Oswald a "Marxist".
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Oswald.'
+    tags: [name:oswald-lee-harvey]
+  - id: cal.1963-12-06.assassination-5
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: assassination
+    also: [press-and-broadcasting]
+    c: 'Questions raised in the U.S. press that the commission may clarify: whether Oswald had help or a foreign connection; his tie to the Fair Play for Cuba Committee; FBI and Secret Service precautions; Ruby’s motive, ties and access to the police basement; FBI warnings to Dallas police of an attempt on Oswald; whether the FBI showed Oswald’s mother a picture of Ruby before the shooting, which the FBI denies.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2122. Names: Oswald, Ruby.'
+    tags: [name:oswald-lee-harvey, name:ruby-jack]
+  - id: cal.1963-12-06.program
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: program
+    c: Gifts and pledges to the proposed National Cultural Center total about $13 million, of an estimated $30 million construction cost.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2123.'
+  - id: cal.1963-12-06.succession
+    when: By Dec. 6
+    date: '1963-12-06'
+    place: washington
+    thread: succession
+    c: Bills in Congress would coin money with "the likeness of John F. Kennedy", rename the Peace Corps the Kennedy Peace Corps and Cape Cod National Seashore for Kennedy, authorize a Kennedy exhibit at the 1964 New York World’s Fair, and award Kennedy the Medal of Honor posthumously.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2123. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-12-06.succession-2
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: succession
+    c: 'Many State and local memorials to Kennedy are set up: schools, towns, highways, bridges, parks and wildlife sanctuaries renamed.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2123. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-12-06.specials
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: specials
+    also: [elections-1964]
+    c: 'Texas 10th: many Democratic liberals who dislike Pickle now say they will vote for him, to spare Johnson a rebuff in the President’s home district; Ritter, who at first refused to endorse Pickle, is expected to; resentment of extremism may harm Dobbs, who had had an outside chance before Nov. 22.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2126. Pickle led the Nov. 9 first election with 14,386, Dobbs 13,702, Ritter 13,027; CQ gives Dec. 17 for the runoff. Check: the runoff’s day. Names: Pickle, Johnson, Ritter, Dobbs.'
+    tags: [name:pickle-james-j, name:johnson-lyndon-b, name:jack-ritter, name:dobbs-jim, state:tx]
+  - id: cal.1963-12-06.specials-2
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: specials
+    also: [civil-rights-bill]
+    c: Pickle and Dobbs both oppose the public accommodations section of the civil rights bill while backing its other parts, and are reported organizing precincts for a runoff expected to draw a light turnout.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. The district votes over 60 percent Democratic. Names: Pickle, Dobbs.'
+    tags: [name:pickle-james-j, name:dobbs-jim, state:tx]
+  - id: cal.1963-12-06.democratic-party
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: democratic-party
+    also: [elections-1964]
+    c: United Press International reports that Stephen E. Smith, Kennedy’s brother-in-law, might not continue as the Democratic National Committee’s big-city liaison.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Smith, Kennedy.'
+    tags: [name:smith-stephen-e, name:kennedy-john-f]
+  - id: cal.1963-12-06.defense-4
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: defense
+    c: Basic ROTC is compulsory at 167 colleges and elective at 172; four States (Illinois, Kansas, Maine, West Virginia) require it; 700 Army regulars run the junior program at 254 high schools.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2116. CQ, on existing programs.'
+  - id: cal.1963-12-06.congress-2
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'CQ finds discharge petitions rarely successful: since the 68th Congress 22 bills discharged, 18 passed by the House, only two made law (the 1938 wages and hours act, the 1960 pay raise); Members shun them out of opposition to the bill, comity, fear of pressure to sign others and "half-baked" bills; some would sign more but for the "Wonnies".'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2130.'
+  - id: cal.1963-12-06.civil-rights-bill-2
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: civil-rights-bill
+    also: [congress]
+    c: The petition on H.R. 7152 would be the fifth filed in the 88th Congress; backers hope that, even short of 218, it may move Rules as the 1960 petition did.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2129.'
+  - id: cal.1963-12-06.congress-3
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'Congress has enacted only 4 of the 12 regular appropriation bills of fiscal 1964; State, Justice, Commerce, the Veterans Administration, NASA, General Services, Housing and Home Finance, regulatory agencies and the legislative branch run on stopgap funds. Criticism grows from the public, newspapers and some Members; doubt that all pass before Christmas.{1} Weeks from House passage to Senate report in 1963: Agriculture 14, Defense 12, District 17, independent offices 5, Interior 7, Labor–HEW 13, legislative 2, public works 2, State–Justice 24, Treasury–Post Office 4, military construction, unreported, 3.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2131, 2134.'
+    src:
+      c: 2602873e
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2131, 2134: 1, 2'
+  - id: cal.1963-12-06.congress-4
+    when: Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: Senate Appropriations reports the State, Justice and Commerce appropriation bill, 24 weeks after the House passed it, the longest such wait of 1963.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2132, 2134.'
+  - id: cal.1963-12-06.congress-5
+    when: Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: Senate Appropriations reports the public works appropriation bill; the military construction bill is being marked up.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2133, 2134.'
+  - id: cal.1963-12-06.congress-6
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    also: [civil-rights-bill]
+    c: Some Members and other observers suspect Southern appropriations chairmen of deliberately holding money bills to block civil rights action; others point to the workload, late authorizations (now annual for foreign aid, the Peace Corps, NASA, military construction and procurement) and chairmen’s bargaining for last-minute advantage.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2132-2133.'
+  - id: cal.1963-12-06.defense-5
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: defense
+    also: [congress]
+    c: A Senate Armed Services staff member lays the delay of the military construction bill to the committee’s workload, the military pay increase, draft extension and "an unusually large number of other bills"; Russell, its chairman and chief strategist against the civil rights bill, also heads defense appropriations.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2133. Check: the day. Names: Russell.'
+    tags: [name:russell-richard-b]
+  - id: cal.1963-12-06.congress-7
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'Senate Appropriations: Hayden chairman; subcommittees under Holland (agriculture), Russell (defense), Pastore (deficiencies), Byrd of West Virginia (District), Magnuson (independent offices), Hayden (interior), Hill (labor and health), Monroney (legislative), Stennis (military construction), Ellender (public works), McClellan (State, Justice, Commerce) and Robertson (Treasury and Post Office).'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2132. Names: Hayden, Holland, Russell, Pastore, Byrd, Magnuson, Hill, Monroney, Stennis, Ellender, McClellan, Robertson.'
+    tags: [name:hayden-carl, name:holland-spessard-l, name:russell-richard-b, name:pastore-john-o, name:byrd-robert-c, name:magnuson-warren-g, name:hill-lister, name:monroney-almer-s, name:stennis-john-c, name:ellender-allen-j, name:mcclellan-john-l, name:robertson-absalom-w]
+  - id: cal.1963-12-06.congress-8
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'House Appropriations: Cannon chairman; subcommittees under Whitten (agriculture), Mahon (defense), Thomas (deficiencies and independent offices), Natcher (District), Passman (foreign operations), Kirwan (interior), Fogarty (labor and health), Steed (legislative), Sheppard (military construction), Cannon (public works), Rooney (State, Justice, Commerce) and Gary (Treasury and Post Office).'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2132. Names: Cannon, Whitten, Mahon, Thomas, Natcher, Passman, Kirwan, Fogarty, Steed, Sheppard, Rooney, Gary.'
+    tags: [name:cannon-clarence, name:whitten-jamie-l, name:mahon-george-h, name:thomas-albert, name:natcher-william-h, name:passman-otto-e, name:kirwan-michael-j, name:fogarty-john-e, name:steed-thomas-j, name:sheppard-harry-r, name:rooney-john-j, name:gary-julian-v]
+  - id: cal.1963-12-06.congress-10
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'Appropriations final so far: Defense $47,220,010,000 (asked $49,014,237,000); Interior $958,456,500 ($1,028,509,000); Labor and Health, Education and Welfare $5,471,087,500 ($5,759,489,000); Treasury, Post Office and Executive Offices $6,045,466,000 ($6,146,842,000). The 1963 supplemental is $1,467,430,491, the Commodity Credit Corporation’s $508,172,000.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143.'
+  - id: cal.1963-12-06.congress-11
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: congress
+    c: 'Appropriations not yet final: Agriculture (Senate-passed $6,047,988,340), independent offices (Senate $13,266,789,650), legislative ($168,273,069), District of Columbia (federal payment $47,868,000 in the Senate), public works (House $4,276,116,400), State, Justice and Commerce (House $1,851,269,900), military construction (House $1,562,964,000); no foreign aid figures.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Check: the independent offices figure; the Senate passage of Nov. 20 is told at $13,300,214,650.'
+  - id: cal.1963-12-06.intelligence
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: intelligence
+    c: 'CQ: with H.R. 8427 enacted the CIA will begin "encouraged and induced attrition" among older officers abroad, substantial given 125 separated in 1962; whether the force shrinks is speculative, but McCone, one observer says "valued for his unsentimental talents as an organizer", may have concluded he can do the job with fewer.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2138. Names: McCone.'
+    tags: [name:mccone-john-a]
+  - id: cal.1963-12-06.intelligence-2
+    when: By Dec. 6
+    date: '1963-12-06'
+    thread: intelligence
+    c: 'CQ: the CIA’s manpower is guessed at up to 20,000, as many as half abroad, and has presumably not shrunk since its Korean War expansion; many have ten years’ service; pay is on the civil service scale, $3,245 to $20,000, with 6.5 percent of salary to a retirement fund the government matches.{1} Retirement now follows the civil service: full annuity at 60 with 30 years or 62 with five, reduced at 50 with 20 if separated involuntarily.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2136. Public information on CIA personnel is, CQ says, no larger than on its operations.'
+    src:
+      c: 1c16bc6e
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2136: 1, 2'
   - id: cal.1963-12-07.economy
     when: Dec. 7
     date: '1963-12-07'

@@ -347,6 +347,50 @@ In `sources/people.yaml`: the names new to the register (Johnson's associates, h
 
 - Public Papers cites for the Austin speech of Nov. 22, the Nov. 23 mourning proclamation and Kennedy's Sept. 23 letter to Albert Thomas: not read; the entries cite CQ alone.
 
+## Dec. 6, 1963
+
+Run cq-1963-12-a (Sonnet; one reader in four sittings, Dec. 23-24, 2026). Card `w.cq-weekly-report`, the owner's Drive scan; printed page = PDF page + 2108, but PDF 28-31 stand in reverse pairs (2137, 2136, 2139, 2138). Printed 2109-2147. The issue has no footnotes; the sources its text names are registered as witnesses (none read). The box score (p. 2110) is `congress/boxscores/1963-12-06.yaml`.
+
+Pages read: 2110-2146 (2147 is the index, no units); 2134-2146 on the images. The merger compared 2115, 2118, 2121 and 2136-2142 with the images again. 2134-2135 (appropriations Tables I and II): every step dated 1960-63 is an entry, joined by day, or a cite. 2144-2146 (roll-call charts): votes and party splits told, not each member's vote.
+
+### Cites held up (C29), and the errata of p. 2124
+
+| entry | outcome |
+| --- | --- |
+| cal.1963-11-14.trade-2 | carried the coffee vote 181-144 (D 163-26); corrected to 181-145 (D 163-27) by edit |
+| cal.1963-10-30.economy | Daane as Under Secretary; corrected to Deputy Under Secretary by edit |
+| cal.1962-06-14.defense | CQ's table dates Senate passage June 13: `check` |
+| cal.1963-10-22.testing | CQ's law list dates the House report Oct. 23: `check` |
+| H.R. 8100, Railroad Retirement, Rockefeller date, Reynolds, Russell Long, Hart, travel vote, votes 88 and 167, Morse, McMillan | no calendar entry found carrying the mistake |
+
+The other cites added to existing entries are labelled in the patch with the part they support.
+
+The errata give no substance, so no entry is made from them alone. They correct pages of the September-November issues (pp. 1630, 1781, 1883, 1927, 1928 among them).
+
+### Passed over
+
+| page | date | unit | ground |
+| --- | --- | --- | --- |
+| 2116 | Jan. 1947 | Army policy against expanding junior ROTC | outside the span |
+| 2122 | 1939-59 | Oswald's birth, childhood, Marine service and discharge, 1959 move to the Soviet Union | outside the span |
+| 2123 | 1958 | land given for the National Cultural Center (recalled in a note) | outside the span |
+| 2124 | Sept. 23, 1952 | Nixon's fund speech | outside the span |
+| 2127-2128 | 1955-58 | Eisenhower's illnesses, the 1957-58 disability proposals and agreement, Rayburn's challenge | outside the span |
+| 2116-2130 | 1910-1959 | the discharge rule's history, earlier petitions, Smith's absences, the 1959 petition filing, Lovre's and DeVany's registrations of 1957-59 | outside the span |
+| 2135 and earlier columns | 1951-59 | clearance dates of appropriation bills | outside the span |
+| 2116-2128 | 1954-58 and before | other recalled background (Army policy of 1947, Eisenhower's illnesses, the 1958 pact's challenge) | outside the span |
+| 2135 | 1951-59 | dates appropriation bills were cleared; vetoes of 1959 | outside the span |
+| 2136 | 1947-1958 | National Security and CIA Acts, Korean expansion, 1953 truce, mid-1950s force cuts | outside the span |
+| 2144-2146 | Nov. 27-Dec. 4 | each member's vote in the charts | not told one by one, by the assignment; votes and party splits told |
+
+### Leads
+
+- The CIA fact sheet (pp. 2136-2138) dates Carter's and members' statements only to the hearings of July 23-25 and Sept. 11: the printed hearings give the days.
+- H.R. 5244: CQ (2143) dates the Senate committee report Sept. 25, before the House acted.
+- S. 912: CQ gives Moss as D Calif.
+- Gerald Johnson (Military Liaison Committee) has a register row apart from `johnson-gerald-w`: whether they are one man is not settled.
+- The witnesses of this issue: none read.
+
 ## The box scores of Nov. 1–22, 1963
 
 

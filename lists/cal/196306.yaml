@@ -748,6 +748,13 @@ entries:
     c: 'State concurs with Rowan: the other Scandinavian states have received Kekkonen''s proposal coolly, so the United States need take no formal step with Finland.'
     n: '[FRUS 1961–63, XVI, doc. 241](https://history.state.gov/historicaldocuments/frus1961-63v16/d241) (n.3; State to Helsinki, June 3). Made public: FRUS 1961–63, XVI (1994). To check: State to Helsinki, telegram 233, June 3, 1963, Department of State, Central Files, POL 15-1 Fin (cited by FRUS 1961–63, XVI, doc. 241 n.3). Names: Rowan, Kekkonen. Check: the place.'
     tags: [name:rowan-carl-t, name:kekkonen-urho]
+  - id: cal.1963-06-03.farm
+    when: June 3
+    date: '1963-06-03'
+    place: washington
+    thread: farm
+    c: House Appropriations reports the fiscal 1964 Agriculture appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
   - id: cal.1963-06-04.civil-rights-the-executive
     when: June 4
     date: '1963-06-04'
@@ -993,6 +1000,13 @@ entries:
     c: Goldwater, with the rest of the Arizona delegation, co-sponsors the Central Arizona Project, a billion-dollar water scheme.
     n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Goldwater.'
     tags: [name:goldwater-barry-m, state:az]
+  - id: cal.1963-06-04.congress
+    when: June 4
+    date: '1963-06-04'
+    place: washington
+    thread: congress
+    c: Congress clears for the President the fiscal 1964 Treasury, Post Office and Executive Offices appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134–2135.'
   - id: cal.1963-06-05.transportation
     when: June 5
     date: '1963-06-05'
@@ -1652,8 +1666,14 @@ entries:
     date: '1963-06-06'
     place: washington
     thread: farm
-    c: H.R. 6196, the cotton controls bill, is reported to the House.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
+    c: H.R. 6196, the cotton controls bill, is reported to the House.{1} The committee later approves McIntire’s amendment.{2}
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii. [[w.cq-weekly-report]], Dec. 6, 1963, 2112. Names: McIntire.'
+    src:
+      c: 768ec3a8
+      rows:
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2112: 1, 2'
+    tags: [name:mcintire-clifford-g]
   - id: cal.1963-06-06.vietnam-saigon
     when: June 6
     date: '1963-06-06'
@@ -1812,6 +1832,21 @@ entries:
     thread: antarctica
     c: 'The third preparatory meeting for the third Antarctic Treaty consultative meeting, at Brussels, on Chile''s amendments to a British convention on flora and fauna: the consultative meeting to decide code or convention, preparatory meetings free to draft the text; agenda tentatively the draft, scientific information, the Washington telecommunications meeting, arrangements between meetings and creation of a regional meteorological establishment.'
     n: '[FRUS 1961–63, XXV, doc. 473](https://history.state.gov/historicaldocuments/frus1961-63v25/d473). From Airgram A-1439 from Brussels, June 13. Made public: FRUS 1961–63, XXV (2001).'
+  - id: cal.1963-06-06.congress
+    when: June 6
+    date: '1963-06-06'
+    place: washington
+    thread: congress
+    also: [farm]
+    c: House Appropriations reports the fiscal 1964 legislative appropriation; the House passes the fiscal 1964 Agriculture appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1963-06-06.testing
+    when: June 6
+    date: '1963-06-06'
+    place: washington
+    thread: testing
+    c: Senate Foreign Relations reports S. 777, on the Arms Control and Disarmament Agency.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143.'
   - id: cal.1963-06-07.civil-rights-organizations
     when: June 7
     date: '1963-06-07'
@@ -3310,7 +3345,7 @@ entries:
     place: washington
     thread: congress
     c: House passes H.R. 6868, the legislative appropriation, leaving out the franking limitation.
-    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032. [[w.cq-weekly-report]], Dec. 6, 1963, 2134 (the passage).'
   - id: cal.1963-06-12.mississippi
     when: June 12
     date: '1963-06-12'
@@ -4748,6 +4783,13 @@ entries:
     also: [france, united-nations]
     c: France refuses to contribute to the U.N.'s expenses in the Congo.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425.'
+  - id: cal.1963-06-14.congress
+    when: June 14
+    date: '1963-06-14'
+    place: washington
+    thread: congress
+    c: House Appropriations reports the fiscal 1964 State, Justice and Commerce appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
   - id: cal.1963-06-15.mississippi
     when: June 15
     date: '1963-06-15'
@@ -5495,7 +5537,7 @@ entries:
     place: washington
     thread: testing
     c: Senate passes S. 777, $20 million for the Arms Control Agency for fiscal 1964 and 1965, with Lausche's ratification amendment.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1901. Names: Lausche.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1901. [[w.cq-weekly-report]], Dec. 6, 1963, 2143 (the passage). Names: Lausche.'
     tags: [name:lausche-frank-j]
   - id: cal.1963-06-17.congress
     when: June 17
@@ -5850,6 +5892,22 @@ entries:
       - 1963-06-19T05:00Z
     time_band: night
     time_zone: America/New_York
+  - id: cal.1963-06-18.congress-2
+    when: June 18
+    date: '1963-06-18'
+    place: washington
+    thread: congress
+    also: [civil-rights-bill]
+    c: Ryan of New York files a petition to discharge from Judiciary H.R. 5741, barring federal aid under any program with racial discrimination; 4 signatures.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2129. Names: Ryan.'
+    tags: [name:ryan-william-f]
+  - id: cal.1963-06-18.congress-3
+    when: June 18
+    date: '1963-06-18'
+    place: washington
+    thread: congress
+    c: The House passes the fiscal 1964 State, Justice and Commerce appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
   - id: cal.1963-06-19.civil-rights-bill
     when: June 19
     date: '1963-06-19'
@@ -6284,6 +6342,14 @@ entries:
     thread: conservation
     c: Senate Public Works reports S. 1523, the Beach Erosion Board and river and harbor engineers.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-05-13.conservation]].'
+  - id: cal.1963-06-19.press-and-broadcasting
+    when: June 19
+    date: '1963-06-19'
+    place: washington
+    thread: press-and-broadcasting
+    also: [elections-1964]
+    c: The House passes H. J. Res. 247, 263-126, suspending the equal-time requirement of Section 315(a) for the 1964 Presidential and Vice Presidential campaigns, as in 1960.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2126.'
   - id: cal.1963-06-20.civil-rights-bill-2
     when: June 20
     date: '1963-06-20'
@@ -6685,11 +6751,12 @@ entries:
     thread: defense
     also: [congress]
     c: 'House Appropriations reports $47.092 billion, about $2.2 billion under the request, without the RS-70 money. McNamara protests the cuts in Air Force tactical aircraft and personnel: 60,000 fewer men. June 26, the House passes it, 410 to 1.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 137. Names: McNamara.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 137; [[w.cq-weekly-report]], Dec. 6, 1963, 2134 (the report). Names: McNamara.'
     src:
       c: 8966792d
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 137: all'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2134: ?'
     tags: [name:mcnamara-robert-s]
     time_range:
       - 1963-06-21T13:00Z
@@ -7645,7 +7712,23 @@ entries:
     thread: conservation
     also: [congress]
     c: House passes H.R. 6016, $784 million more for eleven river basins, fiscal 1964 and 1965.
-    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107.'
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107. [[w.cq-weekly-report]], Dec. 6, 1963, 2113 (the passage).'
+  - id: cal.1963-06-24.labor
+    when: June 24
+    date: '1963-06-24'
+    place: washington
+    thread: labor
+    c: Celler introduces H.R. 7193, for medals marking the 50th anniversary of the first union health center in the United States, founded by the International Ladies’ Garment Workers’ Union.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Names: Celler.'
+    tags: [name:celler-emanuel]
+  - id: cal.1963-06-24.intelligence
+    when: June 24
+    date: '1963-06-24'
+    place: washington
+    thread: intelligence
+    c: Vinson introduces, at the CIA’s request, H.R. 7216, amending the 1949 CIA Act, chiefly for a more liberal early retirement system for certain employees.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2136. Names: Vinson.'
+    tags: [name:vinson-carl]
   - id: cal.1963-06-25.europe-and-the-alliance-kennedy-in-europe
     when: June 25
     date: '1963-06-25'
@@ -7908,6 +7991,21 @@ entries:
     c: The Democratic National Committee picks Atlantic City for the 1964 convention, to open Aug. 24 at Convention Hall, on the recommendation of a site committee under National Committeeman William S. Potter of Delaware. The opening is the latest either party has set since 1864, a shorter campaign, evidently favored by a party likely to renominate the President.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1951. Names: Potter.'
     tags: [name:william-s-potter, ok:fields-place]
+  - id: cal.1963-06-25.succession
+    when: June 25
+    date: '1963-06-25'
+    place: washington
+    thread: succession
+    c: 'The Senate Constitutional Amendments Subcommittee reports to Judiciary an amended S. J. Res. 35, the late Kefauver’s: Congress to determine when a Presidential disability exists and ends, the Vice President acting meanwhile; no provision for a Speaker acting.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2128. Names: Kefauver.'
+    tags: [name:kefauver-estes]
+  - id: cal.1963-06-25.congress
+    when: June 25
+    date: '1963-06-25'
+    place: washington
+    thread: congress
+    c: Senate Appropriations reports the fiscal 1964 legislative appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
   - id: cal.1963-06-26.berlin-and-vienna
     when: June 26
     date: '1963-06-26'
@@ -8382,7 +8480,7 @@ entries:
     place: washington
     thread: defense
     c: House passes H.R. 7179, the fiscal 1964 Defense appropriations.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. [[w.cq-weekly-report]], Dec. 6, 1963, 2134 (the passage).'
   - id: cal.1963-06-26.congress
     when: June 26
     date: '1963-06-26'
@@ -8396,11 +8494,12 @@ entries:
     place: washington
     thread: congress
     c: Senate passes H.R. 6868. It adopts, 59–29, over Monroney's objection, Williams's amendment carrying the ban on franked "occupant" mail through fiscal 1964. Steed then holds the bill from conference until the House is sure to prevail.{1} The Senate committee had applied the limit to the Senate alone "in the interest of comity"; the feud flares with the vote, as Monroney and Hayden had predicted, and Steed repeatedly charges the Senate with meddling in House affairs.{2}
-    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032. See [[cal.1963-06-11.congress]]. Names: Monroney, John J. Williams, Steed, Hayden.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032. [[w.cq-weekly-report]], Dec. 6, 1963, 2134 (the passage). See [[cal.1963-06-11.congress]]. Names: Monroney, John J. Williams, Steed, Hayden.'
     src:
       c: 2d20013d
       rows:
         - 'w.cq-weekly-report Nov. 22, 1963, 2032: 1, 2'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2134: ?'
     tags: [name:monroney-almer-s, name:williams-john-j, name:steed-thomas-j, name:hayden-carl]
   - id: cal.1963-06-27.vietnam
     when: June 27
@@ -10148,7 +10247,7 @@ entries:
     place: washington
     thread: congress
     c: 'H.J. Res. 508, [77 Stat. 74](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg74.pdf), enacted: agencies to spend at fiscal 1963 rates in July and August; later extended to cover September and October.'
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1872. [[w.cq-weekly-report]], Nov. 29, 1963, 2103 (the first continuing resolution, July and August, and its extensions). Check: the day, and the days of the extensions.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1872. [[w.cq-weekly-report]], Nov. 29, 1963, 2103 (the first continuing resolution, July and August, and its extensions). [[w.cq-weekly-report]], Dec. 6, 1963, 2131 (the July and August rates). Check: the day, and the days of the extensions.'
   - id: cal.1963-06.labor
     when: June, early
     date: 1963-06

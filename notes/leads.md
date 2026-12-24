@@ -5678,3 +5678,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ## Gellman, Campaign of the Century, pp. 270-324 (b18-gellman-c-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/gellman-campaign-of-the-century.md)
 
 - Books not yet read that the pages rest on: Kallina, *Courthouse over White House*; the Jaworski oral memoir; White, *In Search of History*, 454-525; Klein, *Making It Perfectly Clear*, 85-86, 372-75.
+## CQ Weekly Report, Dec. 6, 1963, printed 2109-2147 (cq-1963-12-a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+
+- The CIA fact sheet (pp. 2136-2138) dates Carter's and members' statements only to the hearings of July 23-25 and Sept. 11: the printed hearings give the days (cal.1963-07-23.intelligence).
+- H.R. 5244: CQ (p. 2143) dates the Senate committee report Sept. 25, before the House acted.
+- S. 912: CQ gives Moss as D Calif.
+- Gerald Johnson of the Military Liaison Committee has a register row apart from johnson-gerald-w: whether they are one man is not settled.
+- The errata of p. 2124 correct pages of the September-November issues (pp. 1630, 1781, 1883, 1927, 1928 among them).
