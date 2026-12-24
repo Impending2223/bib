@@ -1,1 +1,0 @@
-Read, not yet merged: the patches, witnesses and notes of the third reading session, kept here against the loss of its container. `registers.diff`: the readers' rows in the people register, the ledger and the by-work files. Each goes when it is merged.

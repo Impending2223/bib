@@ -4247,3 +4247,13 @@ Undated in the book, for another source:
 - The cipher telegrams and documents sent to the dacha and apartment are not identified.
 - sources/people.yaml: bare rows that may be the same man as a row with initials, left for the volume's index: pankin and b-d-pankin; lesnichy and p-s-lesnichy; yeliseyev and g-p-yeliseyev; grigoryev and m-g-grigoryev; golikov and v-a-golikov; vorobyev and g-i-vorobyov.
 - The name tags gomulka-wladyslaw and gomu-ka-w-adys-aw both stand in the calendar.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 309-381 (brezh2i and brezh2j, Sonnet readers, merged Dec. 24, 2026)
+
+- The Politburo's and Secretariat's business on the 1969 log's days: the log gives hours and members, seldom matters; the protocols (RGANI) are not read.
+- The register's row `ussedi` (name "Ussedi"): the log has Усседик (p. 321), Ussedik.
+- The Finnish talks of Mar. 27: the log prints "2:30" after an 8:15 p.m. reception (p. 325).
+- The Korean ambassador, Тен Ду Хван (p. 333): the Korean form of the name not established.
+- Kulikov (p. 335) is taken as I. I. Kulikov from the volume's index; in that company V. G. Kulikov might be expected.
+- The original of the log, a working journal: RGANI f. 80, op. 1, d. 339, ll. 1-185 (II, 381).
+- Records of talks the log only times: Bashev (July 25), Hoffmann (Nov. 27), the East German delegation (Dec. 2), Pak Song-chol (Dec. 9), Sadat (Dec. 10), Lê Duẩn (Dec. 30), Sunay (Nov. 20).

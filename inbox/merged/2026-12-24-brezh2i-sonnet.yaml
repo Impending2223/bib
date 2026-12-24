@@ -548,7 +548,7 @@ ops:
       - name:andropov-yuriy-vladimirovich
       - name:ponomarev-boris-n
       - name:katushev-konstantin-f
-      - name:justas-paleckis
+      - name:paletskis
       - name:chervonenko-stepan-v
       - name:tsukanov
       - name:aleksandrov-agentov-andrei-m
@@ -1136,7 +1136,7 @@ ops:
       - polity:ussr
       - name:brezhnev-leonid
       - name:yakubovsky
-      - name:a-i-yeremenko
+      - name:eremenko
       - name:abrasimov-pyotr-a
       - name:s-p-trapeznikov
       - name:s-k-tsvigun
@@ -1924,7 +1924,7 @@ ops:
       - name:l-ya-florentyev
       - name:gusev
       - name:korniyets
-      - name:ye-ye-alekseyevsky
+      - name:alekseevsky
       - name:yezhevsky
       - name:shauro
       - name:l-a-borodin
@@ -2694,7 +2694,7 @@ ops:
       - name:nuriyev
       - name:dubcek-alexander
       - name:kadar-janos
-      - name:udaltsov
+      - name:i-udaltsov
       - name:v-s-fedorov
       - name:m-t-yefremov
       - name:gromyko-andrei
@@ -2772,7 +2772,7 @@ ops:
       - name:v-s-fedorov
       - name:konotop
       - name:n-a-mikhailov
-      - name:s-m-budyonny
+      - name:budenny
       - name:shelest-petro-y
       - name:tsukanov
       - vis:only:ussr
@@ -4221,7 +4221,7 @@ ops:
       - name:i-v-arkhipov
       - name:kuznetsov-vasily-v
       - name:s-a-shaidurov
-      - name:zh-a-tashenev
+      - name:tashenev
       - vis:only:ussr
       - ok:fields-time
 - add:
@@ -5003,7 +5003,7 @@ ops:
       - name:goryachev
       - name:g-s-zolotukhin
       - name:kulakov
-      - name:churayev
+      - name:churaev
       - name:b-p-danilov
       - name:v-d-timakov
       - name:v-n-starovsky
@@ -6072,7 +6072,7 @@ ops:
       - name:abrasimov-pyotr-a
       - name:n-i-kamov
       - name:k-v-krainyukov
-      - name:churayev
+      - name:churaev
       - name:i-i-gordiyenko
       - name:i-i-lebed
       - name:d-n-leibman
@@ -7010,7 +7010,7 @@ ops:
       tags:
       - polity:ussr
       - name:brezhnev-leonid
-      - name:a-i-shokin
+      - name:shokin
       - name:m-s-likhachev
       - name:tsukanov
       - name:polyansky-dmitri-s
@@ -8242,14 +8242,11 @@ ops:
     kind: expand
     settles:
     - 'Check: The record''s last line is cut off.'
-- edit:
+- add-words:
     id: cal.1969-06-05.soviet-union-leadership
-    base: c224dbec
-    set:
-      c: Moscow. The International Meeting of Communist and Workers' Parties opens in the Kremlin's Georgiyevsky
-        Hall, June 5, 3 p.m., Brezhnev welcoming the delegations; it sits that day 3 to 6; he is at its sittings
-        June 6, 10 to 2 and from 4, and June 7, 10 to 7:30, when he makes his main speech.
-    kind: expand
+    after: end
+    words: 'The log''s hours of the sittings: June 5, 3 to 6 p.m.; June 6, 10 a.m. to 2 and from 4; June 7, 10 a.m. to 7:30.'
+    item: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 341–342'
 - edit:
     id: cal.1969-06-13.soviet-union-leadership
     base: 680515ac
