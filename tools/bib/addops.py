@@ -195,6 +195,11 @@ def cite(e, body):
     return new, None
 
 
+def _cited(url, n):
+    """The note holds the address itself, not a longer one that opens with it ('.../d3' is not in '.../d323')."""
+    return re.search(re.escape(url) + r"(?![\w-])", n) is not None
+
+
 def primary(e, body):
     from . import claims
     text = (body.get("text") or "").strip()
@@ -215,7 +220,7 @@ def primary(e, body):
         if claims.source_of(it):
             named.update({url: claims.with_source(url, it) for _, url in claims.LINK.findall(it)})
     have = {claims.with_source(url, it) for it in claims.note_parts(n)[0] for _, url in claims.LINK.findall(it)}
-    if not any(url in n for _, url in links) or set(named.values()) - have:
+    if not any(_cited(url, n) for _, url in links) or set(named.values()) - have:
         new["n"] = (text if text.endswith(".") else text + ".") + (" " + n if n else "")
     if body.get("units"):
         for _, url in links:
