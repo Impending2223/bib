@@ -5886,3 +5886,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - cal.1964-04-30.vietnam-5: Johnson's telegram 1791 to Lodge, Apr. 28 (FRUS 1964–68, I, doc. 129), which doc. 132 answers: no entry cites it.
 - cal.1964-06-18.transition-and-staff-nsc: Bromley K. Smith, *Organizational History of the National Security Council during the Kennedy and Johnson Administrations* (1988), cited by FRUS 1964–68, XXXIII, doc. 147.
+
+## FRUS of May 1-4, 1964 (frus-1964-05-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-05-1-sonnet.md)
+
+#### National
+
+- Records the footnotes cite and do not print, in the witnesses with `read: false`: telegram 2110 from Saigon; A-47 from Baida; A-285, Embtels 1366 and 1462 from Bangkok; A-333, A-387 and 894 from Lisbon; Topol 1696; telegrams 2508 and 5140 (Nasser); the Stikker-McNamara memorandum of Mar. 18.
+- McNamara's letter on NATO infrastructure and EUR's draft reply: not found (FRUS 1964–68, XIII, doc. 21 n.2).
+- "Nazir" (cal.1964-05-01.oil) and "Blitgen" (cal.1964-05-02.europe-and-the-alliance, -3): untagged, the documents give the surname alone; the series holds nazir-hisham and blitgen-glenn-e, to be confirmed. "Mr. Johnson" at the May 2 NATO meeting: likely U. Alexis Johnson.
+- Whether the Cabinet Committee met with the President on May 4, 1964 (cal.1964-05-01.economy-10; FRUS 1964–68, VIII, doc. 4).
+- cal.1964-05-19.portugal: when the last F-86s left Guinea (the reader saw December).
