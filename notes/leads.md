@@ -5747,3 +5747,12 @@ Each awaits a source that gives its time; the book gives none.
 - Haldeman's diary of Apr. 28, 1969 (p. 372 n.3): the day record to read for Nixon's remarks.
 - Bremer's trial (p. 444, June 1972; cal.1972-06.assassination-2): chapter 13 n.19 cites the *New York Times* of Aug. 6, 1972; compare the trial's date.
 - The held January and February 1972 units (inbox/held/2026-12-23-carter2c-sonnet-janfeb.yaml): the calendar has no section before March 1972.
+
+## Churchill and Vander Wall, *The COINTELPRO Papers*, pp. 165-327 (cointelc-sonnet and its second reader, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/cointelc-check-sonnet.md)
+### Surveillance at home
+- Lee Otis Johnson's thirty-year sentence in Texas for one joint (376 n.102 gives it no year) waits for a Sonnet reader.
+- Jack Weinberg's "Never trust anyone over thirty" (370 n.42 gives it no year) waits for a Sonnet reader.
+- The Godfrey and Tackwood disclosures and the Secret Army Organization's list of activists to be "liquidated" (224-225), with no year, wait for a Sonnet reader.
+- Writings the notes cite with dates and no act told beside them (Hayden in *Dissent*, Calvert, the Rowntrees, 370 n.52; the dated items of the bibliography) wait for a Sonnet reader.
+- Details of notes 60, 63 and 64 and 370 n.52 (police testimony in the Oakland Seven trial, campus demonstrations, exposed contracts) wait for a Sonnet reader.
+- Chapters 7 and 8, pp. 231-327, and their notes: a full reading is still owed; waits for a Sonnet reader.
