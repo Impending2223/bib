@@ -2439,6 +2439,13 @@ CQ Weekly Report, 1968-08-16:
 - X, doc. 59, the meeting of Saturday, Mar. 11, on Cuba (named in X, doc. 55 n.1); the Dobrynin and Hammer report of an export license (V, doc. 43).
 - Checks open for another record: the days of the Armistice Commission's finding and of the U.S. approach (`cal.1961-03-16.middle-east-3`, `cal.1961-04-01.middle-east`); the places and days of the Special Group items of Mar. 8; `cal.1960-12.spain`; `cal.1961-02.cuba-bay-of-pigs`; the meeting near Novosibirsk for the talk on crab meat, the Congo and the U.N.
 
+### FRUS documents of Dec. 1961, list 6 (Dec. 23-24, 2026; notes/book-checks/frus-1961-12-6-sonnet.md)
+
+- I, doc. 321, n.2: Department telegram 556 on the defoliants: the FRUS editors found no copy of it (no copy).
+- XXI, doc. 55, nn.1-2: EUR's memorandum of Oct. 3 and Johnson's of Dec. 11, 1961: not found (cal.1961-10-09.africa-algeria-morocco, cal.1961-12-11.africa-algeria-morocco).
+- XX, doc. 164, n.2: no other record of Gullion's telephone talk with Kennedy found (cal.1961-12-15.congo-5).
+- *Washington Post*, Dec. 14, 1961, on an operation the CIA papers do not name (X, doc. 283): not read (cal.1961-12-14.cuba-5).
+
 ## The Executive roster
 
 - NSCID No. 1: the texts of 1958, 1964 and 1972 not in the file (`usib.yaml`). Open on archive.org, the CIA's CREST copies (Oct. 23, 2026): the text effective Feb. 17, 1972 (`CIA-RDP87B01034R000700020013-3`); a 1958 draft (`CIA-RDP85S00362R000600150011-7`, "Concurred in by the IAC 21 January"), with the drafts of 1957; for 1964 only Bundy's approval of the revisions, Mar. 27, 1964, "the President's decision of March 5, 1964 on the reorganization of the USIB" (`cia-readingroom-document-cia-rdp80b01676r000400180031-7`; the text exempt). FRUS 1964–68, XXXIII, doc. 196, n. 3: revised Jan. 18, 1961, and Mar. 4, 1964. Lay shown as the Board's Executive Secretary only for Mar. 1964, in a note.
