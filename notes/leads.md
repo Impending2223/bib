@@ -4821,3 +4821,8 @@ Undated in the book, for another source:
 - cal.1961-07-09.labor: Hoffa on "Meet the Press", July 9, and the *Newsday* article of July 8 in the original (CQ p. 1237).
 - cal.1961-07-06.school-aid-3: H. Rept. 674, Part 2, the five members' views (CQ p. 1239), not read.
 - CQ House roll calls 42-47 of 1961: p. 1246 corrects the correction of p. 1207: Ray's (R, N.Y.) votes read YN YYYN (chart, p. 1055): the issue with that chart.
+
+## CQ Weekly Report, July 21, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-07-19.* (news conference) and the letters printed on CQ pp. 1292-1294: the Public Papers texts, to read and cite first.
+- cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills, not read (CQ p. 1275).
+- Senate Interior subcommittee hearings on lead and zinc from July 25 (CQ p. 1272); House Ways and Means hearings on H.R. 4222 from July 24 (p. 1275): the hearings.
