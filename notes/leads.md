@@ -4021,3 +4021,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Mar. 17, 2: *Yomiuri* and *Nihon Keizai* of Mar. 14 on the Yoshida-Sato-Ikeda meeting; FRUS 1958-60, XVIII, doc. 151.
 - Mar. 17, 4: Ibrahim's resignation was unconfirmed at Rabat; the date of its announcement is to be found.
 - Mar. 17, 1: Chen Cheng's report to the National Assembly: the Central Daily News text.
+
+## *Cankao xiaoxi*, Mar. 18 and 19, 1960 (patch `2026-12-23-ckxx-1960-03-18-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Records
+- cal.1960-03-16.testing-8 (Eisenhower's news conference): read the Public Papers, 1960-61, 293 ff., for the wording on disarmament, China, Berlin and Nixon.
+- cal.1960-03-15.china (Chen Yi to Subandrio): the letter's text as published at Peking on Mar. 17 (*Renmin ribao*, Mar. 18).
+
+### Names not fully given
+- The Labour member Smith (Mar. 15), Lieutenant Eddy (Djakarta), Ponce and Videra (Cuban officers), the Burmese cabinet's names read from characters: Hansard, and the Cuban and Burmese press.
