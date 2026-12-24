@@ -30,7 +30,7 @@ b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 a
 b18-white-knight-2 | same | 116-235 | | merged Dec. 23 (316 added)
 b18-white-knight-3 | same | 234-284 | | merged Dec. 24 (119 added); book whole to 285
 b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | merged Dec. 24 (144 added)
-b18-rarick-2 | same | 255-384 | | read to the end (309 adds), to merge
+b18-rarick-2 | same | 255-384 | | merged Dec. 24 (310 added); book whole
 b18-hosang | `w.hosang-racial-propositions` | 24-130, the 1960s | | merged Dec. 24 (108 added)
 then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |

@@ -5743,3 +5743,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - p. 203: "four days after" Oct. 25 for the Texas speech against note 10's New York Times of Nov. 2; a Check is set.
 - p. 209: the "fastest, loosest tongue" attack dated Oct. 23 against the series' Oct. 24; a Check is set.
 - The newspaper issues, Johnson Library memoranda, Eisenhower Library letters and interviews of notes 672-675: registered, none read.
+
+## Rarick, California Rising, pp. 255-384 (b18-rarick-2, merged Dec. 24, 2026; notes/book-checks/rarick-california-rising.md)
+
+- cal.1964-02-05.california-4: the petitions' filing about Feb. 4 against HoSang's signature gathering from February and filing in March; where: Sacramento Bee, Feb. 5, 1964; the Secretary of State's certification.
+- cal.1962-10.california: the note cited for the mid-October declaration is dated Jan. 7, 1962; where: San Francisco Chronicle, Jan. 7, 1962 and 1963.
+- cal.1964-04-06.elections-1964-primaries: p. 280 n. 30 prints the tape's year as 1994, n. 32 gives Apr. 6, 1964; where: LBJ tape WH6404.03.
+- cal.1963.consumers: the publication date of Mitford, The American Way of Death.
+- Weinberg's "no one over thirty" (p. 299): no day or year; where: San Francisco Chronicle, late 1964.
+- Undated: Brown's "married to a beautiful shrew" (p. 341); the Santa Barbara News-Press editor's Pulitzer (p. 342); Unruh's "President" and Yorty's "rather give a speech than eat" (p. 347); Ida Brown's Social Security filing (p. 353).
