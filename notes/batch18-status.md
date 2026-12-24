@@ -18,7 +18,7 @@ b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | read (163 ad
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | read (126 adds), to merge
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | read (60 adds), to merge
-b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 293 read (33 adds); 294-350 reading
+b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 311 read (67 adds); 312-350 reading
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | ch. 13-14 read (20 adds); 15-16 reading; cited by chapter and note
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1 reading
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
@@ -26,7 +26,7 @@ then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
 b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 added; the thread `maryland`)
 b18-white-knight-2 | same | 116-235 | | merged Dec. 23 (316 added)
-b18-white-knight-3 | same | 234-284 | | read to 285 (113 adds), to merge
+b18-white-knight-3 | same | 234-284 | | merged Dec. 24 (119 added); book whole to 285
 b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | read (141 adds), to merge
 b18-rarick-2 | same | 255-384 | | read to the end (309 adds), to merge
 b18-hosang | `w.hosang-racial-propositions` | 24-130, the 1960s | | read (104 adds), to merge

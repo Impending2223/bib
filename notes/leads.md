@@ -5695,3 +5695,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ## CQ Weekly Report, Dec. 20, 1963, printed ii, 2195-2239 (cq-1963-12-c, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
 
 - Thornberry's swearing as Federal judge, El Paso, Dec. 21, 1963 (p. 2216), entered as planned (cal.1963-12-21.congress): a later issue or the El Paso press for whether it took place.
+
+## Witcover, White Knight, pp. 234-285 (b18-white-knight-3, merged Dec. 24, 2026)
+
+- Agnew's pride and loyalty, as his friends give them (p. 236): no source dates it.
+- The first "dump Agnew" stories (p. 243) and the Spiro Agnew watch, sweat shirts, dolls and toys (p. 285): dated only to "later, as Vice-President" and "in time", no year. The reader of pp. 286 on, or the press.
+- Days not given: the Ware resignation and the Maryland Democrats' suit (p. 238, and the suit's court and outcome); Agnew's San Francisco war-plan claim and Cleaver remarks (pp. 254, 262); the Fort Worth speech (p. 250); Matsunaga's floor speech (p. 258); the Staunton statement and the third *Times* editorial (pp. 274-275). The Congressional Record, the *Times* and the Baltimore *Sun* would give them.
+- The *Times* items of Oct. 22 to Nov. 4 and Homan's Post story of Sept. 22 are registered as witnesses, not read.
