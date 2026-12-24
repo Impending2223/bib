@@ -4011,3 +4011,24 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - To settle: whether the Izvestia words of June 2 (p. 904 n.4) are in the June 4 editorial Dejean names (cal.1960-06-02.soviet-union-2).
 - Klein, the Argentine finance minister, Ceballos, Solar Dorrego and Lourie: the forenames (the volume's index gives none).
 - Records not reproduced: the unprinted telegrams and despatches the notes name, registered in the witness file.
+
+## Documents diplomatiques français 1960, tome I, nos. 38-96, those of order 2 (ddf-1960-1o2b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2b-sonnet.md)
+
+- Poland's approaches to the West named without dates: Jarosewicz's American journey, Roman Fidelski's mission to Italy, the British Energy Minister Wood's stay in Poland (w.ddf-1960, I, 157 n.4). With [[cal.1960-02-10.poland]]; look in the Warsaw telegrams or the Polish press.
+- Nowa Huta: the day and course of the dispute (w.ddf-1960, I, 101 n.1; Warsaw telegrams of Apr. 30 and May 3, not printed). With [[cal.1960-04-30.poland]].
+
+## Documents diplomatiques français 1960, tome I, nos. 2-35, those of order 2 (ddf-1960-1o2a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2a-sonnet.md)
+
+- The Jan. 12-14 Paris economic meeting and its Sages: the calendar has it; these documents are the French preparations and the appraisal after.
+- Selwyn Lloyd's Strasbourg speech: the Council of Europe record would fix the day (Jan. 20 or 21) (cal.1960-02-03.european-community-3).
+- The Six's next quarterly consultation, Luxembourg, in principle May 9, 1960 (p. 95).
+- Schaus's account of Israel's request for association, and the Netherlands Antilles request of Feb. 2 (pp. 88, 90): follow in the EEC records.
+
+## Documents diplomatiques français 1960, tome I, nos. 97-127, those of order 2 (ddf-1960-1o2c, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2c-sonnet.md)
+### Records not yet read
+- EMGDN note 5681 of May 1960 on foreign volunteers for Algeria (no. 107, 259 n.1), not printed (`cal.1960-05-06.africa-algeria-morocco`).
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 1-31, those of order 2 (aapd-1961-o2a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-o2a-sonnet.md)
+
+- Kabinettsprotokolle 1960 and 1961, not reached (cited for the Jan. 25 and 30, 1961, cabinet talks and the war weapons bill, pp. 72-87). With [[cal.1961-01-25.west-germany-4]] and [[cal.1961-01-30.west-germany]].
+- Bundesgesetzblatt 1961, I, 444-450, the War Weapons Control Act, not read. With [[cal.1961-04-20.west-germany-3]].
