@@ -151,3 +151,28 @@ def test_names_entry_as_calendar(series):
     assert "Cal. " not in html and "Apr. 1, 1961:" not in html and 'class="rt"' in html
     assert 'class="tn"' not in html and 'class="tnl"' not in html and "data-threads" not in html
     assert 'class="lvp"' not in html                       # no pointer's sans in the text ("106 Cong. Rec.")
+
+
+def test_a_part_planned_again_within_its_year():
+    """A part from October 1960 planned again is named and labelled from October, not from January (STYLE 6); an entry
+    of a loose date set within it is counted within it; the last part stops where the next begins."""
+    D = datetime.date
+    sizes = [(D(1960, 1, 1), 10), (D(1960, 10, 3), 60), (D(1961, 2, 1), 100), (D(1962, 5, 1), 90)]
+    ps = threads.plan_parts("un", sizes, 120, start="1960-10-01", stop="1962-07-01")
+    assert [(p["page"][-6:], p["from"], p["label"]) for p in ps] == [
+        ("1960Q4", "1960-10-01", "Oct.–Dec. 1960"), ("n-1961", "1961-01-01", "1961"),
+        ("n-1962", "1962-01-01", "Jan.–June 1962")]
+
+
+def test_labels_made_true_to_their_parts():
+    ps = [{"page": "p-1961Q1", "from": "1961-01-01", "label": "Jan.–June 1961"},
+          {"page": "p-1961Q1x", "from": "1961-04-01", "label": "Jan.–Sept. 1961"},
+          {"page": "p-1961Q4", "from": "1961-10-01", "label": "Oct. 1961–Dec. 1962"},
+          {"page": "p-1962", "from": "1962-01-01", "label": "1962"},
+          {"page": "p-1962x", "from": "1962-01-01", "label": "1962"},
+          {"page": "p-1963", "from": "1963-01-01", "label": "1963–1969"}]
+    got = threads.tidy(ps)
+    assert [(p["page"], p["label"]) for p in got] == [
+        ("p-1961Q1", "Jan.–Mar. 1961"), ("p-1961Q1x", "Apr.–Sept. 1961"), ("p-1961Q4", "Oct.–Dec. 1961"),
+        ("p-1962", "1962"), ("p-1963", "1963–1969")]
+    assert threads.tidy(got) == got
