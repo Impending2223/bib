@@ -4811,3 +4811,6 @@ Undated in the book, for another source:
 - cal.1960-06-18.intelligence: the FBI's 63-page book on Soviet espionage released by the Senate Internal Security subcommittee, not read.
 - cal.1960-06-20.economy-debt-limit: Clark's amendment, 45-32 (CQ p. 1072) or 45-39 (vote chart, p. 1112): the *Congressional Record*'s roll call.
 - cal.1960-06-17.cities-and-housing: which committee reported S. 1342 on June 17 (CQ June 24, 1107, has Senate Banking): the Senate and House reports.
+
+## CQ Weekly Report, July 7, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- CQ House roll calls 42-47 of 1961: a correction (CQ p. 1207) gives Ray (R, N.Y.), missing from the chart, as Y Y Y Y Y N (chart, p. 1055): the issue with that chart.
