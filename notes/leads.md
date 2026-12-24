@@ -5731,3 +5731,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The House Republican Policy Committee statement of Jan. 31 (CQ, ii): the full text not read (cal.1961-01-31.republican-party-congress).
 - The Public Papers texts of Jan. 30, Feb. 1 and Feb. 2 not read by this run; the parts cite CQ (cal.1961-01-30.program, cal.1961-02-01.economy-2, cal.1961-02-02.program).
 - The Senate subcommittee's printed hearings on Section 315 (Jan.-Feb. 1961): the days and Pastore's words (cal.1961-01-31.press-and-broadcasting).
+
+## CQ Weekly Report, Feb. 10, 1961 (cq-1961-02-10, two Sonnet readers, merged Dec. 24, 2026)
+- Rusk's "I depend on careful briefings. I don't play hunches" and "not a raft tossed by the winds": CQ, 233, dates neither even to the year (cal.1960-12-12.transition-and-staff-cabinet); look in Rusk's writing.
+- Rusk as chairman of the Scarsdale Democratic campaign committee: no year (CQ, 233).
+- "What's Ahead" (ii) gives S 204 for the Mar. 1-2 educational television hearing; S 204 is Magnuson's equal-time bill (219): Senate Commerce's calendar.
+- CQ prints "Manatose" for Manatos (250), "Quinauelt" for Quinault (256), Louisville twice in the 25 areas (259); S 477 and H.R. 2894 are each printed for two bills (255-258).
+- Page iv counts 49 executives sentenced in the price-fixing, p. 259 counts 45 (cal.1961-02-06.court).
+- *New York Times*, not read: Rusk's statement of Feb. 6 on tyranny in Latin America (cal.1961-02-06.latin-america); the New Orleans family of late January (cal.1961-01-30.desegregation-schools); Goldberg's tour of Feb. 10-12 (cal.1961-02-10.jobs-and-wages-5).

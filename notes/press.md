@@ -204,3 +204,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-01-09 | *Wall Street Journal* | report | Surrey's tax task force proposals, its report not released | [[w.cq-weekly-report]], Jan. 13, 1961, 44
 1961-01 | *Pine Bluff Commercial* | editorial | the Mays plan would snatch three counties from southern Arkansas | [[w.cq-weekly-report]], Jan. 27, 1961, 114
 1961-01 | Arkansas newspapers (most; not named) | comment | the Mays plan the most equitable of the redistricting proposals | [[w.cq-weekly-report]], Jan. 27, 1961, 114
+1961-02 | Washington and other papers (not named) | news stories | McNamara quoted as saying there is no missile gap | [[w.cq-weekly-report]], Feb. 10, 1961, 215 | cq-1961-02-10
+1961-02 | newspapers (not named) | reports | Robert Kennedy rides horseback an hour every morning at McLean | [[w.cq-weekly-report]], Feb. 10, 1961, 235 | cq-1961-02-10
+1961-02-08 | a report from Australia (paper not named) | report | an American scientist: a man in space within six weeks | [[w.cq-weekly-report]], Feb. 10, 1961, 250 | cq-1961-02-10
