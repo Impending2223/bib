@@ -621,7 +621,7 @@ entries:
     follows:
       - cal.1965-12-03.alabama-2
     c: Montgomery.{1} A federal jury, all white, convicts Wilkins and two other Klansmen from the car from which Viola Liuzzo was shot of conspiracy against the rights of citizens, 18 U.S.C. § 241; each sentenced to ten years, the maximum.{2} Judge Johnson presiding (Check). Wilkins twice tried for murder in Lowndes County without conviction.{3}
-    n: '*Wilkins v. United States*, [376 F.2d 552](https://static.case.law/f2d/376/case-pdfs/0552-01.pdf) (5th Cir. 1967) (affirmed). [[w.branch-at-canaans-edge]], 390–91; [[w.garrow-bearing-the-cross]], 454 (Dec. 3, the federal convictions; the maximum ten-year sentences); [[w.fbi-liuzzo-file]], part 12, PDF p. 31 (Mobile teletype, Dec. 3: verdict at 2:10 p.m. CST; all three sentenced to ten years and released on $10,000 appeal bonds). [[w.fbi-liuzzo-file]], part 12, PDF p. 29 (Belmont to Tolson, Dec. 3: the three found guilty under 18 U.S.C. 241). The order: after [[cal.1965-12-03.alabama-2]], [[w.fbi-liuzzo-file]], part 12, PDF pp. 37–38 and 31 (the jury sent back, then the verdict at 2:10 p.m.). To check: [[w.may-informant]]. See [[cal.1965-03-25.alabama]]; [[cal.1965-05-07.alabama]]. Names: Wilkins, Liuzzo, Johnson.'
+    n: '*Wilkins v. United States*, [376 F.2d 552](https://static.case.law/f2d/376/case-pdfs/0552-01.pdf) (5th Cir. 1967) (affirmed). [[w.branch-at-canaans-edge]], 390–91; [[w.garrow-bearing-the-cross]], 454 (Dec. 3, the federal convictions; the maximum ten-year sentences); [[w.hsca-final-report]], 274 (three of the four Klansmen arrested convicted of violating her civil rights, ten years); [[w.fbi-liuzzo-file]], part 12, PDF p. 31 (Mobile teletype, Dec. 3: verdict at 2:10 p.m. CST; all three sentenced to ten years and released on $10,000 appeal bonds). [[w.fbi-liuzzo-file]], part 12, PDF p. 29 (Belmont to Tolson, Dec. 3: the three found guilty under 18 U.S.C. 241). The order: after [[cal.1965-12-03.alabama-2]], [[w.fbi-liuzzo-file]], part 12, PDF pp. 37–38 and 31 (the jury sent back, then the verdict at 2:10 p.m.). To check: [[w.may-informant]]. See [[cal.1965-03-25.alabama]]; [[cal.1965-05-07.alabama]]. Names: Wilkins, Liuzzo, Johnson.'
     src:
       c: 639b37ac
       rows:
@@ -630,6 +630,7 @@ entries:
         - 'w.garrow-bearing-the-cross 454: 2'
         - 'w.fbi-liuzzo-file part 12, PDF p. 31: ?'
         - 'w.fbi-liuzzo-file part 12, PDF p. 29: ?'
+        - 'w.hsca-final-report 274: ?'
     tags: [name:wilkins-collie-leroy-jr, name:liuzzo-viola, name:johnson-frank-m-jr, a:place:montgomery]
   - id: cal.1965-12-03.mississippi
     when: Dec. 3
@@ -2464,14 +2465,18 @@ entries:
     place: selma
     thread: alabama
     also: [voting-rights-selma]
-    c: Selma. A Dallas County jury acquits the three men charged in the beating death of James Reeb;{1} applause in the courtroom.{2} Flowers denounces the trial.{3}
-    n: '[[w.branch-at-canaans-edge]], 392. To check: *New York Times*, [Dec. 11 at 1](https://timesmachine.nytimes.com/timesmachine/1965/12/11/issue.html) and [Dec. 18, 1965, at 17](https://timesmachine.nytimes.com/timesmachine/1965/12/18/issue.html); *Washington Post*, Dec. 13, 1965, at 3 (cited by [[w.branch-at-canaans-edge]], 392). See [[cal.1965-03-15.voting-rights-selma-2]]. Names: Reeb, Flowers.'
+    c: Selma.{4} A Dallas County jury acquits the three men charged in the beating death of James Reeb;{5} applause in the courtroom.{2} Flowers denounces the trial.{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.branch-at-canaans-edge]], 392; [[w.carter-politics-of-rage-1995]], 251. To check: *New York Times*, [Dec. 11 at 1](https://timesmachine.nytimes.com/timesmachine/1965/12/11/issue.html) and [Dec. 18, 1965, at 17](https://timesmachine.nytimes.com/timesmachine/1965/12/18/issue.html); *Washington Post*, Dec. 13, 1965, at 3 (cited by [[w.branch-at-canaans-edge]], 392). See [[cal.1965-03-15.voting-rights-selma-2]]. Names: Reeb, Flowers.'
     src:
       c: 237a1c02
       rows:
-        - 'w.branch-at-canaans-edge 392: 1, 2, 3'
-        - 'via w.branch-at-canaans-edge 392 n.acquitted-the-three: 1'
+        - 'w.branch-at-canaans-edge 392: 4, 5, 2, 3'
+        - 'via w.branch-at-canaans-edge 392 n.acquitted-the-three: 4, 5'
         - 'via w.branch-at-canaans-edge 392 n.richmond-flowers-denounced: 2'
+        - 'w.carter-politics-of-rage-1995 251: 5'
     tags: [name:reeb-james-j, name:flowers-richmond-m, a:place:selma]
   - id: cal.1965-12-10.cities-and-housing
     when: Dec. 10
@@ -6899,12 +6904,13 @@ entries:
     date: 1965-12
     thread: king
     c: Microphones on King in hotels authorized again, for two or three days.{1} At the Sheraton Atlantic, Dec. 10–11.{2}
-    n: '[[w.navasky-kennedy-justice]], 147 n; [[w.report-of-the-department]], 127–128. To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 127–128); FBI file New York 100-136585, sub-files 7-8 (cited by [[w.report-of-the-department]], 127). See [[cal.1965-06.king]]. Names: Martin Luther King. Check: the days and who authorized.'
+    n: '[[w.navasky-kennedy-justice]], 147 n; [[w.report-of-the-department]], 127–128; [[w.hsca-final-report]], 436. To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 127–128); FBI file New York 100-136585, sub-files 7-8 (cited by [[w.report-of-the-department]], 127). See [[cal.1965-06.king]]. Names: Martin Luther King. Check: the days and who authorized.'
     src:
       c: 518ebd6c
       rows:
         - 'w.navasky-kennedy-justice 147: 1'
         - 'w.report-of-the-department 127–128: 2'
+        - 'w.hsca-final-report 436: 1, 2'
     tags: [name:king-martin-luther-jr]
   - id: cal.1965-12.economy
     when: Dec.
@@ -7996,3 +8002,29 @@ entries:
     c: Lefevre, former Belgian Prime Minister, speaks at Harvard on U.S.–European technological disparities.
     n: '[FRUS 1964–68, XXXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v34/d6) (attachment H, not found). Names: Lefevre.'
     tags: [name:lefevre-theodore]
+  - id: cal.1965-12.alabama
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-01
+    thread: alabama
+    also: [women]
+    c: Lurleen Wallace begins two weeks of outpatient radiation at St. Margaret's; the governor's office tells the press nothing.
+    n: '[[w.carter-politics-of-rage-1995]], 278. Made public: Carter, *The Politics of Rage* (1995). Names: Lurleen Wallace.'
+    tags: [state:al, name:wallace-lurleen-b]
+  - id: cal.1965-12.alabama-2
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-01
+    thread: alabama
+    also: [women]
+    c: A friend of Wallace's, not knowing she was never told, lets slip to Lurleen Wallace at St. Margaret's that "they thought you had cancer once before"; it almost drives her crazy, and Wallace says there was no point worrying her. Juanita Halstead recalled her anger.
+    n: '[[w.carter-politics-of-rage-1995]], 278. Made public: Carter, *The Politics of Rage* (1995). To check: House, *Lady of Courage*, 44 (cited by [[w.carter-politics-of-rage-1995]], 278 n.54). Names: Lurleen Wallace, Wallace, Halstead.'
+    tags: [state:al, name:wallace-lurleen-b, name:wallace-george-c, name:juanita-halstead]
+  - id: cal.1965-12.alabama-3
+    when: Dec.
+    date: 1965-12
+    thread: alabama
+    also: [women, press-and-broadcasting]
+    c: Physicians decide on a hysterectomy; the governor's office announces that Mrs. Wallace will enter hospital in mid-January for one, without mentioning cancer.
+    n: '[[w.carter-politics-of-rage-1995]], 278. Names: Lurleen Wallace. Check: the day of the release.'
+    tags: [state:al, name:wallace-lurleen-b]

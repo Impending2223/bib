@@ -1,0 +1,65 @@
+patch: merge7-merger
+by: 'merger of 2026-12-23-carterc-sonnet: units told twice brought together'
+ops:
+- add-words:
+    id: cal.1964-02-19.elections-1964
+    after: Wallace speaks at the University of Wisconsin, Madison.
+    words: Protesters wait at the student union; Wallace thanks them for new beard styles, and his jokes leave the hostile audience bewildered.
+    item: '[[w.carter-politics-of-rage-1995]], 202'
+- to-check:
+    id: cal.1964-02-19.elections-1964
+    add: '*Daily Cardinal*, Feb. 21, 1963 (so the note; the year 1964) (cited by [[w.carter-politics-of-rage-1995]], 202 n.30)'
+- add-words:
+    id: cal.1964-05-11.desegregation-public-places-cambridge
+    after: Wallace, campaigning for the May 19 primary, speaks to a white audience at the Rescue Fire Company's arena, invited by the Dorchester Business and Citizens Association.
+    words: He draws 2,000 whites, subdued and stumbling; aides hurry him off, pausing to seize the collection box.
+    item: '[[w.carter-politics-of-rage-1995]], 214'
+- to-check:
+    id: cal.1964-05-11.desegregation-public-places-cambridge
+    add: Kempton, "The State of Maryland," 8 (cited by [[w.carter-politics-of-rage-1995]], 214 n.77)
+- add-words:
+    id: cal.1964-07-12.goldwater
+    after: Goldwater does not consider it.
+    words: Vern Stephens takes Martin to the roof, where Goldwater hears him as a *Life* photographer shoots from across the street. Goldwater tells Martin that Wallace is still a Democrat and "this was a Republican convention."
+    item: '[[w.carter-politics-of-rage-1995]], 221'
+- to-check:
+    id: cal.1964-07-12.goldwater
+    add: '*Huntsville Times*, July 30, 1992, and July 24, 1964, at 20; Martin, APT interview (cited by [[w.carter-politics-of-rage-1995]], 221 nn.108, 110)'
+- add-words:
+    id: cal.1965-03.voting-rights-selma-4
+    after: end
+    words: With second thoughts on his public mastery of Wallace, he likens it to a 250-pound man who pins his wife and boasts he can lick any hundred-pound woman.
+    item: '[[w.carter-politics-of-rage-1995]], 254'
+- to-check:
+    id: cal.1965-03.voting-rights-selma-4
+    add: Richard Harwood and Haynes Johnson, *Lyndon* (1973), 107 (cited by [[w.carter-politics-of-rage-1995]], 254 n.111)
+- add-words:
+    id: cal.1965-03-11.civil-rights-the-executive
+    after: end
+    words: From his bedroom Johnson hears over 600 pickets in Lafayette Park through the night.
+    item: '[[w.carter-politics-of-rage-1995]], 251'
+- check:
+    id: cal.1965-03-11.civil-rights-the-executive
+    text: 'Check: the night of the pickets; Carter gives no day.'
+- add-words:
+    id: cal.1964-05-05.elections-1964
+    after: end
+    words: Without a stop there Wallace takes Lake and Porter counties, Gary and Hammond, with 53 percent.
+    item: '[[w.carter-politics-of-rage-1995]], 212'
+- add-words:
+    id: cal.1964-06-18.goldwater-2
+    after: end
+    words: Dirksen warns of the cost to him in the fall.
+    item: '[[w.carter-politics-of-rage-1995]], 218'
+- edit:
+    id: cal.1965-03-25.voting-rights-selma-6
+    base: '56881758'
+    set:
+      perhaps:
+      - cal.1965-03-25.voting-rights-selma-3
+- edit:
+    id: cal.1965-03-26.alabama-7
+    base: 20aa8da0
+    set:
+      perhaps:
+      - cal.1965-03-26.alabama-4

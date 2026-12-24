@@ -7816,6 +7816,14 @@ entries:
     c: De Gaulle visits Algeria; demonstrations and riots leave people injured.
     n: '[[w.aapd-1961]], no. 25, 106 n.4. Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1960-12-09.intelligence
+    when: Dec. 9
+    date: '1960-12-09'
+    thread: intelligence
+    also: [assassination]
+    c: The CIA opens a 201 file on Oswald, under the name Lee Henry Oswald, as a defector of continuing intelligence interest. The officer who opens it, by her account, answers State's request and then opens a file on each defector involved who has none (five of 11 the committee checked, Oswald among them); she marks Oswald's "restricted" to stay aware of developments. No agency witness can explain "Henry." The opening form carries the code "AG", which the CIA says means an actual or potential defector to the East.
+    n: '[[w.hsca-final-report]], 200–203. Of 29 defectors'' files the committee reviewed for 1958–63, 8 were opened before the defection; of the other 21, 4 at defection and 17 from four months to years after, [[w.hsca-final-report]], 202. Delayed opening was not uncommon. Made public: [[w.hsca-final-report]] (1979). To check: classified staff summary on the opening of Oswald''s 201 file, Dec. 15, 1978, JFK Document 014839 (cited by [[w.hsca-final-report]], 201 n.40–42); classified deposition of a CIA employee, May 17, 1978, JFK Document 014731 (cited by [[w.hsca-final-report]], 201 n.40, 203 n.52); JFK exhibit F-523, IV HSCA-JFK Hearings, 206, 406 (cited by [[w.hsca-final-report]], 201 n.39, 202 n.44, 203 n.51); CIA memorandum of Sept. 18, 1975 (cited by [[w.hsca-final-report]], 201 n.36–37). See [[cal.1960-11-21.intelligence]]. Names: Oswald. Check: a CIA memorandum of Sept. 18, 1975, says the file answered five documents (two FBI, two State, one Navy) and renewed interest over Oswald''s queries about return; no intention to return is recorded before mid-February 1961, [[w.hsca-final-report]], 201. Check: whether the "AG" code was added then: a CIA records expert puts it in 1964.'
+    tags: [name:oswald-lee-harvey]
   - id: cal.1960-12-09.elections-1960-count
     when: Dec. 9
     date: '1960-12-09'
@@ -13624,7 +13632,7 @@ entries:
     date: '1960-12-16'
     place: san-juan
     thread: atomic-power
-    also: [foreign-aid]
+    also: [foreign-aid, puerto-rico]
     c: A small training reactor is completed at the Puerto Rico Nuclear Center.
     n: '[FRUS 1958–60, III, microfiche supp., doc. 608](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d608) (enclosure, ¶50) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-12-16.foreign-aid]]. Check: the day.'
     tags: [a:place:puerto-rico]
@@ -14641,7 +14649,13 @@ entries:
     thread: congo-lumumba
     also: [intelligence]
     c: 'A CIA message envisions using WI/ROGUE as a utility agent: a surveillance team, interception of pouches, blowing up bridges, and "executing other assignments requiring positive action."'
-    n: '[FRUS 1964–68, XXIII, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v23/d50) (editorial note: CIA Files, Job 79–00149A, DDO/IMS Files, Box 23, Folder 1; the text not declassified) Made public: FRUS 1964–68, XXIII (2013). See [[cal.1960-12-02.congo-lumumba]]. Check: the day, the sender and the receiver; the note gives neither.'
+    n: '[FRUS 1964–68, XXIII, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v23/d50) (editorial note: CIA Files, Job 79–00149A, DDO/IMS Files, Box 23, Folder 1; the text not declassified) Made public: FRUS 1964–68, XXIII (2013). [[w.sen-church-alleged-assassination-plots]], 46. See [[cal.1960-12-02.congo-lumumba]]. Check: the day, the sender and the receiver; the note gives neither.'
+    variants:
+      - field: date
+        value: 1960-10
+        witness: w.sen-church-alleged-assassination-plots
+        reads: a cable to Léopoldville of October 1960, by the Inspector General's memorandum of Mar. 14, 1975
+        at: '46'
   - id: cal.1960-12-17.berlin-and-vienna
     when: Dec. 17
     date: '1960-12-17'
@@ -15494,13 +15508,14 @@ entries:
     when: Dec. 19
     date: '1960-12-19'
     thread: crime-and-hijacking
-    c: 'McAndrews to Belmont: on the tip of Giancana''s part in a plot against Castro, Hoover authorizes a microphone in Giancana''s headquarters, the Armory Lounge in Chicago.'
-    n: '[[w.thomas-robert-kennedy]], 161 n.. To check: McAndrews to Belmont, Dec. 19, 1960, House Assassinations Committee Records, National Archives (cited by [[w.thomas-robert-kennedy]], 161 n.). Names: Hoover, Giancana.'
+    c: 'McAndrews to Belmont: on the tip of Giancana''s part in a plot against Castro, Hoover authorizes a microphone in Giancana''s headquarters, the Armory Lounge in Chicago.{1} Through the Florida plotting the FBI has Rosselli and Giancana under surveillance, with a bug where they live.{2}'
+    n: '[[w.thomas-robert-kennedy]], 161 n.. [[w.sen-church-alleged-assassination-plots]], 328. To check: McAndrews to Belmont, Dec. 19, 1960, House Assassinations Committee Records, National Archives (cited by [[w.thomas-robert-kennedy]], 161 n.). Names: Hoover, Giancana.'
     src:
-      c: 0a44b68d
+      c: 7371598b
       rows:
-        - 'w.thomas-robert-kennedy 161 n.: all'
-        - 'via x.1960-12-19.mcand-thomas: all'
+        - 'w.thomas-robert-kennedy 161 n.: 1'
+        - 'via x.1960-12-19.mcand-thomas: 1'
+        - 'w.sen-church-alleged-assassination-plots 328: 2'
     tags: [name:hoover-j-edgar, name:giancana-sam, city:chicago, a:place:chicago]
     time_range:
       - 1960-12-19T14:00Z
@@ -18081,6 +18096,15 @@ entries:
     also: [france, trade]
     c: At Brussels an agreement on the principles of a common agricultural policy lets the ministers of the Six decide to speed up the Common Market from Jan. 1, 1961.
     n: '[[w.gaulle-discours-et-messages-3]], chronology, 1960.'
+  - id: cal.1960-12-21.cuba-2
+    when: Dec. 21
+    date: '1960-12-21'
+    place: washington
+    thread: cuba
+    also: [crime-and-hijacking-maheu]
+    c: 'An FBI memorandum: a Cuban exile leader is associated with anti-Castro activities financed by American racketeers, Trafficante among them, who hope to win illegal monopolies if Castro is overthrown.'
+    n: '[[w.sen-church-alleged-assassination-plots]], 124 n.2 and 331 n.1 (the two FBI memoranda, the other of Jan. 18, 1961; Rosselli used the Cuban in the second passage of pills, April 1962). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: FBI memorandum, Dec. 21, 1960 (cited by [[w.sen-church-alleged-assassination-plots]], 124 n.2 and 331 n.1). Names: Trafficante, Castro. Check: the place, the capital for a government paper.'
+    tags: [name:santos-trafficante, name:castro-fidel]
   - id: cal.1960-12-21.transition-and-staff-3
     when: Dec. 21
     date: '1960-12-21'
@@ -26004,6 +26028,13 @@ entries:
     also: [japan]
     c: Late in 1960, Japanese general-staff experts remark that France took 14 years and 3 months from its first experimental reactor to its first bomb; even halved by Soviet aid, China, whose first reactor began working in 1955 by their account, might show a test explosion only during 1962.
     n: '[[w.ddf-1962]], I, no. 106, 343. Made public: [[w.ddf-1962]] (1998). Check: the day.'
+  - id: cal.1960-12.congo-lumumba
+    when: Dec., late
+    date: 1960-12
+    at: before 1960-12-21
+    thread: congo-lumumba
+    c: QJ/WIN, a foreign citizen with a criminal background recruited in Europe, returns to Europe from the Congo.
+    n: '[[w.sen-church-alleged-assassination-plots]], 43 (cable, Headquarters to Léopoldville, Dec. 9, 1960; memorandum of Jan. 31, 1961, for the background). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: CIA cable, Director to Leopoldville, Dec. 9, 1960 (cited by [[w.sen-church-alleged-assassination-plots]], 43). See [[cal.1960-11-21.congo-lumumba]]. Check: the day: "late December 1960."'
   - id: cal.1960-12-31.elections-1960-los-angeles
     when: Dec. 31
     date: '1960-12-31'

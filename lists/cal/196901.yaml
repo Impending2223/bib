@@ -207,6 +207,15 @@ entries:
         witness: w.gaulle-discours-et-messages-5
         reads: 6 Janvier
         at: chronology, 1969
+  - id: cal.1969-01-03.intelligence
+    when: Jan. 3
+    date: '1969-01-03'
+    place: san-juan
+    thread: puerto-rico
+    also: [intelligence, press-and-broadcasting]
+    c: The San Juan office writes Hoover about planting material in *El Imparcial*.
+    n: '[[w.churchill-cointelpro-papers]], 347 n.34. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: the memorandum of Jan. 3, 1969 (cited by [[w.churchill-cointelpro-papers]], 347 n.34). Names: Hoover.'
+    tags: [name:hoover-j-edgar, city:san-juan]
   - id: cal.1969-01-04.china-leadership
     when: Jan. 4
     date: '1969-01-04'
@@ -685,6 +694,15 @@ entries:
     c: Spiljak, President of the Yugoslav Federal Executive Council, on an official visit to France, Jan. 10–16.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 10–16, 1969. Names: Spiljak.'
     tags: [name:mika-spiljak]
+  - id: cal.1969-01-10.black-nationalism
+    when: Jan. 10
+    date: '1969-01-10'
+    place: chicago
+    thread: black-nationalism
+    also: [intelligence]
+    c: Marlin Johnson, Chicago's agent in charge, outlines to Hoover that a letter to Jeff Fort "may intensify the degree of animosity" between the Blackstone Rangers and the Panthers and lead Fort to retaliate against the Panthers or their leaders.
+    n: '[[w.churchill-cointelpro-papers]], 135–136. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: SAC, Chicago, to Director, Jan. 10, 1969 (cited by [[w.churchill-cointelpro-papers]], 358 n.89). Names: Hoover, Marlin Johnson, Fort. Check: the Jan. 30 authority cites Chicago''s letter of Jan. 13.'
+    tags: [name:hoover-j-edgar, name:marlin-johnson, name:fort-jeff, state:il]
   - id: cal.1969-01-11.transition-and-staff
     when: Jan. 11–12
     date: '1969-01-11'
@@ -1309,6 +1327,29 @@ entries:
     c: 'De Gaulle toasts G. Fornari, Italy''s ambassador, leaving after more than four years: Italy and France are neighbors, cousins and Latin, privileged friends by nature, though their tendencies do not always coincide; European union, becoming in fact the continent''s nature whatever the theories and formulas, first needs harmony between the two. Praise of Fornari and his wife; greetings to President Saragat.'
     n: '[[w.gaulle-discours-et-messages-5]], Jan. 17, 1969, toast to Fornari. Names: de Gaulle, Fornari, Mme Fornari, Saragat.'
     tags: [name:de-gaulle-charles, name:giovanni-fornari, name:mme-giovanni-fornari, name:saragat-giuseppe]
+  - id: cal.1969-01-17.black-nationalism
+    when: Jan. 17
+    date: '1969-01-17'
+    place: los-angeles
+    thread: black-nationalism
+    also: [students]
+    c: Los Angeles. Alprentice "Bunchy" Carter and Jon Huggins, Black Panther leaders, are shot dead by members of US, George and Joseph Stiner and Claude Hubert, in a classroom in UCLA's Campbell Hall.
+    n: '[[w.churchill-cointelpro-papers]], 133. Made public: at the time, by the press. Names: Carter, Huggins, Stiner, Joseph Stiner, Hubert.'
+    tags: [name:alprentice-carter, name:jon-huggins, name:george-stiner, name:joseph-stiner, name:claude-hubert, state:ca, city:los-angeles]
+  - id: cal.1969-01-17.black-nationalism-2
+    when: Jan. 17, evening
+    date: '1969-01-17'
+    place: los-angeles
+    thread: black-nationalism
+    follows: cal.1969-01-17.black-nationalism
+    c: Seventy-five to a hundred armed police raid the home of Ericka Huggins, Jon Huggins's widow, to "avert further violence"; during the raid, by the authors' account, an officer puts a loaded gun to her six-month-old daughter's head and says "You're next."
+    n: '[[w.churchill-cointelpro-papers]], 133. Made public: [[w.churchill-cointelpro-papers]] (1990), 133, after its sources. See [[cal.1969-01-17.black-nationalism]]. Names: Ericka Huggins, Jon Huggins.'
+    tags: [name:ericka-huggins, name:jon-huggins, state:ca, city:los-angeles]
+    time_range:
+      - 1969-01-18T02:00Z
+      - 1969-01-18T06:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
   - id: cal.1969-01-18.vietnam-paris
     when: Jan. 18
     date: '1969-01-18'
@@ -1461,12 +1502,13 @@ entries:
     place: washington
     thread: war-opposition
     c: 'Washington. The Mobilization''s counterinaugural: some 10,000.'
-    n: '[[w.wells-war-within]], 292; [[w.zaroulis-who-spoke-up]], 209–10 (fewer than ten thousand down Pennsylvania Avenue, west to east; the Counterinaugural Ball).'
+    n: '[[w.wells-war-within]], 292; [[w.zaroulis-who-spoke-up]], 209–10 (fewer than ten thousand down Pennsylvania Avenue, west to east; the Counterinaugural Ball); [[w.churchill-cointelpro-papers]], 60 (the Mobilization''s "so-called ''counter-inaugural''").'
     src:
       c: 8eeeaf3c
       rows:
         - 'w.wells-war-within 292: all'
         - 'w.zaroulis-who-spoke-up 209–10: ?'
+        - 'w.churchill-cointelpro-papers 60: ?'
     tags: [city:washington, a:place:washington]
   - id: cal.1969-01-19.transition-and-staff-2
     when: Jan. 19, the evening
@@ -2098,6 +2140,19 @@ entries:
     c: 'De Gaulle toasts J.-G. Cardinal, Vice-Premier of Quebec, come in place of Premier Jean-Jacques Bertrand, kept by his health: Quebec and Paris now have direct relations, the French on both sides of the Atlantic have officially found each other, and a wound two centuries old begins to heal; now joint action and preferential mutual help in every modern field, which the two governments will multiply despite shortcomings and delays. Wishes for Bertrand''s recovery.'
     n: '[[w.gaulle-discours-et-messages-5]], Jan. 22, 1969, toast to Cardinal. Names: de Gaulle, Cardinal, Bertrand.'
     tags: [name:de-gaulle-charles, name:jean-guy-cardinal, name:jean-jacques-bertrand]
+  - id: cal.1969-01-22.black-nationalism
+    when: Jan. 22
+    date: '1969-01-22'
+    place: chicago
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'Chicago tells Hoover that over the years, with Bureau approval, it has worked to discredit the Nation of Islam among blacks and to split its leadership: "Factional disputes have been developed - the most notable being MALCOLM X LITTLE." Prominent blacks, Judge James Parsons among them, have spoken against it; a press that plays it down works best.'
+    n: 'SAC, Chicago, to Director, Jan. 22, 1969 (facsimile in [[w.churchill-cointelpro-papers]], 102). [[w.churchill-cointelpro-papers]], 102. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover, Malcolm X, Parsons, Elijah Muhammad. Check: the authors, 102–103, read this as credit taken for Malcolm X''s assassination and give it as Feb. 14, 1965; he was shot Feb. 21 ([[cal.1965-02-21.states-and-cities]]).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Churchill and Vander Wall (1990): the Nation''s factionalism did not just happen but was developed by the Bureau, and the Chicago office treats Malcolm X''s murder as something of a model of successful counterintelligence ([[w.churchill-cointelpro-papers]], 103).'
+    tags: [name:hoover-j-edgar, name:malcolm-x, name:james-benton-parsons, name:muhammad-elijah, state:il, city:chicago]
   - id: cal.1969-01-23.china-leadership
     when: Jan. 23
     date: '1969-01-23'
@@ -2442,6 +2497,15 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 680: all'
     tags: [polity:prc, a:place:shadian]
+  - id: cal.1969-01-30.black-nationalism
+    when: Jan. 30
+    date: '1969-01-30'
+    place: washington
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'Hoover authorizes an anonymous letter to Jeff Fort, care of a Presbyterian church, as from "A black brother you don''t know": the Panthers blame him for blocking their way "and there''s supposed to be a hit out for you."'
+    n: 'Director to SAC, Chicago, Jan. 30, 1969 (facsimile in [[w.churchill-cointelpro-papers]], 138). [[w.churchill-cointelpro-papers]], 138. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover, Fort, Hampton. Check: the facsimile names no Hampton; the authors, 135, say the letter warned that Hampton had the "hit."'
+    tags: [name:hoover-j-edgar, name:fort-jeff, name:fred-hampton]
   - id: cal.1969-01-31.china-leadership
     when: Jan. 31
     date: '1969-01-31'
@@ -4207,20 +4271,26 @@ entries:
     date: 1969-01
     place: memphis
     thread: king
-    c: Ray's new attorney, Percy Foreman, who had entered the case about November 1968, contracts with the writer Huie; Ray's first attorney, Arthur Hanes Sr., had contracted with Huie on taking the suit.{1} By his account he withholds parts of what he knows from his lawyers, who are tied to Huie.{2}
-    n: '[[w.report-of-the-department]], 182. (Ray''s account, in his 1976 complaint, Exhibit 15.) Made public: [[w.report-of-the-department]] (1977). Names: Ray, Foreman, Huie, Hanes, Foreman.'
+    c: Ray's new attorney, Percy Foreman, who had entered the case about November 1968, contracts with the writer Huie; Ray's first attorney, Arthur Hanes Sr., had contracted with Huie on taking the suit.{1} By his account he withholds parts of what he knows from his lawyers, who are tied to Huie.{2} Foreman takes Hanes's rights without his $20,000 limit; his fee, by his testimony, is $165,000 plus expenses.{3}
+    n: '[[w.report-of-the-department]], 182; [[w.hsca-final-report]], 318. (Ray''s account, in his 1976 complaint, Exhibit 15.) Made public: [[w.report-of-the-department]] (1977). Names: Ray, Foreman, Huie, Hanes, Foreman.'
     src:
-      c: c42a3a01
+      c: 97dd5e39
       rows:
         - 'w.report-of-the-department 182: 1, 2'
+        - 'w.hsca-final-report 318: 3'
     tags: [name:percy-foreman, name:ray-james-earl, name:william-bradford-huie, name:arthur-hanes-sr]
   - id: cal.1969.king
     when: '1969'
     date: '1969'
     place: washington
     thread: king
-    c: The FBI sends its monograph on King to the President and the Attorney General to block a holiday in his honor.
-    n: '[[w.report-of-the-department]], 135. (It had also briefed members of Congress, by the Senate Select Committee.) Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 135). Names: King, Hoover.'
+    c: The FBI sends its monograph on King to the President and the Attorney General to block a holiday in his honor.{1} Its furnishing of ammunition to conservatives to attack his memory goes on.{2}
+    n: '[[w.report-of-the-department]], 135; [[w.churchill-cointelpro-papers]], 101. (It had also briefed members of Congress, by the Senate Select Committee.) Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 135). Names: King, Hoover.'
+    src:
+      c: 403b6966
+      rows:
+        - 'w.report-of-the-department 135: 1'
+        - 'w.churchill-cointelpro-papers 101: 1, 2'
     tags: [name:king-martin-luther-jr]
   - id: cal.1969.king-2
     when: '1969'
@@ -4229,7 +4299,7 @@ entries:
     place: chicago
     thread: king
     c: After March, by Ray's account, his brother Jerry is pressed until he has to give up his job around Chicago, and the FBI then tries to frame him; his brother John is arrested in the St. Louis area, charged with aiding a bank robbery, convicted and given 18 years, the man alleged to have robbed the bank 10, whose conviction the Eighth Circuit reverses while letting John's stand.
-    n: '[[w.report-of-the-department]], 183–184 (Ray''s 1976 complaint, Exhibit 15). Made public: [[w.report-of-the-department]] (1977). Check: the years; the complaint gives none, only that these followed Jensen''s warning of March 1969. Names: Ray, Jerry Ray, John Ray.'
+    n: '[[w.report-of-the-department]], 183–184 (Ray''s 1976 complaint, Exhibit 15); [[w.hsca-final-report]], 323 (John Ray''s 18-year sentence for bank robbery). Made public: [[w.report-of-the-department]] (1977). Check: the years; the complaint gives none, only that these followed Jensen''s warning of March 1969. Check: the House committee, 336, has Jerry Ray hold his job until the summer of 1968. Names: Ray, Jerry Ray, John Ray.'
     tags: [name:ray-james-earl]
   - id: cal.1969.elections-1968-nixon
     when: 1969, early in the year
@@ -4445,6 +4515,325 @@ entries:
     c: Farmer is assistant secretary of health, education, and welfare in the Nixon administration.
     n: '[[w.buchanan-greatest-comeback]], 285. Names: Farmer. Buchanan puts it six months after the 1968 delegates'' gathering at Baltusrol. Check: the day.'
     tags: [name:farmer-james]
+  - id: cal.1969.assassination-garrison
+    when: '1969'
+    date: '1969'
+    place: new-orleans
+    thread: assassination-garrison
+    c: Clay L. Shaw is acquitted.
+    n: '[[w.hsca-final-report]], 142. See [[cal.1967-03-01.assassination]]. Names: Shaw.'
+    tags: [name:shaw-clay, state:la, city:new-orleans]
+  - id: cal.1969.latin-america-chile
+    when: '1969'
+    date: '1969'
+    thread: latin-america-chile
+    c: Gen. Roberto Viaux leads the "Tacnazo" insurrection, ostensibly to press the military's demand for higher pay but widely read as an abortive coup, and is dismissed from the Army; many junior and non-commissioned officers and several right-wing civilian groups stay loyal.
+    n: '[[w.sen-church-alleged-assassination-plots]], 239 and n.1 (CIA briefing paper, July 15, 1975). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: CIA Briefing Paper, ''Special Mandate from the President on Chile,'' July 15, 1975 (cited by [[w.sen-church-alleged-assassination-plots]], 239 and n.1). Names: Viaux. Check: the day and month: "a year before" September 1970.'
+    tags: [name:roberto-viaux]
+  - id: cal.1969.intelligence-2
+    when: 1969, early
+    date: '1969'
+    at: before 1969-01
+    thread: intelligence
+    also: [antisubversion]
+    c: The Bureau learns that the Soviet Union plans to send Gus Hall a gift of stallions and mares, which Hall means to ship to his brother's farm in Minnesota to breed and sell colts for the party; one of Sullivan's men proposes to have them sterilized, Hoover quickly approves, and a veterinarian, not told why, agrees to inject them before they leave the ship in New York.
+    n: '[[w.churchill-cointelpro-papers]], 48, quoting Sullivan; the plan was never carried out, the Soviets never shipping the horses (341 n.49). Made public: Sullivan and Brown, *The Bureau* (1979), as [[w.churchill-cointelpro-papers]], 341 n.49, cites it. To check: Sullivan and Brown, *The Bureau*, 149 (cited by [[w.churchill-cointelpro-papers]], 341 n.49). Names: Hall, Sullivan, Hoover.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Sullivan (1979): "Even though the CPUSA was finished we kept after them" (quoted, [[w.churchill-cointelpro-papers]], 48).'
+    tags: [name:gus-hall, name:sullivan-william-c, name:hoover-j-edgar, state:mn, ok:fields-place]
+  - id: cal.1969.students
+    when: '1969'
+    date: '1969'
+    thread: students
+    also: [intelligence]
+    c: A telephone threat helps split the emerging women's movement from Students for a Democratic Society; a widely accepted account, which Todd Gitlin repeats, gives it to Cathy Wilkerson of the late SDS. Neither she nor any other SDS woman made the call, Gitlin learned at a 1988 reunion.
+    n: '[[w.churchill-cointelpro-papers]], xv (Brian Glick''s preface). To check: [[w.gitlin-sixties]], 363-4 (cited by [[w.churchill-cointelpro-papers]], note 16); Glick, *War at Home*, 47. Names: Gitlin, Wilkerson. Check: the day, and whose call.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Glick (1990): the call "turns out to have been an FBI covert operation" ([[w.churchill-cointelpro-papers]], xv).'
+    tags: [name:todd-gitlin, name:cathy-wilkerson]
+  - id: cal.1969.intelligence-3
+    when: '1969'
+    date: '1969'
+    place: new-york-city
+    thread: intelligence
+    c: The FBI runs operations against Paul Boutelle, the SWP's black candidate for mayor of New York.
+    n: '[[w.churchill-cointelpro-papers]], 343 n.17, citing Judge Greisa. Made public: Jayko, ed., *FBI on Trial* (1988), as cited there. To check: Jayko, ed., *FBI on Trial*, 61-2 (cited by [[w.churchill-cointelpro-papers]], 343 n.17). Names: Boutelle.'
+    tags: [name:paul-boutelle, state:ny, city:nyc]
+  - id: cal.1969.king-4
+    when: '1969'
+    date: '1969'
+    thread: king
+    c: Jerry Ray is employed as Stoner's bodyguard.
+    n: '[[w.hsca-final-report]], 381; [[w.hsca-final-report]], 359 (the bodyguard). Made public: [[w.hsca-final-report]] (1979). Names: Jerry Ray, Stoner.'
+    tags: [name:jerry-ray, name:j-b-stoner]
+  - id: cal.1969.king-3
+    when: '1969'
+    date: '1969'
+    thread: king
+    c: The United Klans' board meets on its fund for arrested members, Shelton absent, Hanes and the secretary, Melvin Sexton, there; Hanes's defense of Klansmen in North Carolina for $12,500 is named; after Hanes leaves, Sexton speaks of the King killing and says he has a paper for Hanes on the Ray case, a source tells the FBI.
+    n: '[[w.hsca-final-report]], 379–80. To check: FBI headquarters file, serial 157-370-4-575 (cited by [[w.hsca-final-report]], 380 n.37). Made public: [[w.hsca-final-report]] (1979). Names: Hanes, Sexton, Shelton, Ray, King.'
+    tags: [name:arthur-hanes-sr, name:melvin-sexton, name:robert-shelton, name:ray-james-earl, name:king-martin-luther-jr]
+  - id: cal.1969.crime-and-hijacking
+    when: '1969'
+    date: '1969'
+    thread: crime-and-hijacking
+    also: [assassination]
+    follows:
+      - cal.1962-09.crime-and-hijacking
+    c: A book first publishes the story of Marcello's threat. The FBI had the informant's allegation more than a year and a half before, and information that he may have met Marcello in the fall of 1962, but never investigated it; Hoover and senior officials know agents are acting to discredit the informant, the originating office relying on derogatory information from an underworld figure; a memorandum to Hoover says another source is working to have the incident deleted from the book.
+    n: '[[w.hsca-final-report]], 171; [[w.hsca-final-report]], 246. Made public: [[w.hsca-final-report]] (1979). To check: HSCA appendix, vol. IX (organized crime), ¶376–98 (cited by [[w.hsca-final-report]], 171 n.286–90). Names: Marcello, Hoover. Check: the day of the book and the memorandum, which [[w.hsca-final-report]], 171 does not name.'
+    tags: [name:carlos-marcello, name:hoover-j-edgar]
+  - id: cal.1969.king-5
+    when: 1969, before Mar. 10
+    date: '1969'
+    at: before 1969-03
+    thread: king
+    c: By Ray's later charges, the FBI threatens to return his father to a prison he escaped 40 years before and burglarizes his sister Carol Pepper's home, and Foreman tells him Jerry Ray will be arrested for conspiracy unless he pleads and tries to get the family to persuade him. Ray later says he pleads chiefly to be rid of Foreman, trusting neither him nor the public defender.
+    n: '[[w.hsca-final-report]], 322–23. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Pepper, Foreman, Jerry Ray. Check: the days.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The House committee (1979): no evidence bears out the charges; Jerry Ray was the source of the story about the father, and Ray conceded Foreman only alluded to Jerry''s being picked up; the plea was knowing and voluntary ([[w.hsca-final-report]], 322–23).'
+    tags: [name:ray-james-earl, name:carol-pepper, name:percy-foreman, name:jerry-ray, ok:fields-place]
+  - id: cal.1969.king-6
+    when: 1969, before Mar. 10
+    date: '1969'
+    at: before 1969-03
+    thread: king
+    c: Ray later alleges Foreman told him to plead even if innocent, that John J. Hooker Jr., next Governor, would pardon him, that the prosecution would bribe a key witness, that Foreman would try less hard at a trial and that Battle would not let him change lawyers.
+    n: '[[w.hsca-final-report]], 321. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Foreman, Hooker, Battle. Check: the days; the district court, by the Sixth Circuit, found none proved.'
+    tags: [name:ray-james-earl, name:percy-foreman, name:john-j-hooker-jr, name:w-preston-battle, ok:fields-place]
+  - id: cal.1969.king-7
+    when: 1969 and after
+    date: '1969'
+    thread: king
+    c: In Jerry Ray's prison visits James speaks of King, Jerry later admits, having falsely denied it.
+    n: '[[w.hsca-final-report]], 357. Made public: [[w.hsca-final-report]] (1979). Names: Jerry Ray, Ray, King. Check: the report speaks of visits over the ten years after the assassination and dates none.'
+    tags: [name:jerry-ray, name:ray-james-earl, name:king-martin-luther-jr]
+  - id: cal.1969.civil-disorders
+    when: '1969'
+    date: '1969'
+    thread: civil-disorders
+    also: [assassination]
+    c: 'The Violence Commission''s final report, To Establish Justice, to Insure Domestic Tranquility: the typical U.S. assassination the act of a deranged, self-appointed savior; violence woven through American history; extremist rhetoric, vilification, rapid change, unmet demands, urban guerrilla warfare, group confrontations and belief in violence increasingly evident. Control measures alone "could turn us into a repressive society."'
+    n: '[[w.hsca-final-report]], 461–64 (the quotation, 464). To check: *To Establish Justice, to Insure Domestic Tranquility* (Washington, 1969), xix, xxiii, 2–16, 125, 127–28 (cited by [[w.hsca-final-report]], 461 n.3, n.7, 463 nn.10–11, 464 n.13). See [[cal.1968-06-10.civil-disorders]].'
+  - id: cal.1969-01.civil-rights-the-executive
+    when: Jan.
+    date: 1969-01
+    thread: civil-rights-the-executive
+    c: With the change of administrations, Jerris Leonard replaces Stephen Pollak as Assistant Attorney General for Civil Rights.
+    n: '[[w.hsca-final-report]], 458. Made public: [[w.hsca-final-report]] (1979). Names: Leonard, Pollak.'
+    tags: [name:leonard-jerris, name:pollak-stephen-j]
+  - id: cal.1969.assassination
+    when: '1969'
+    date: '1969'
+    place: dallas
+    thread: assassination
+    c: 'A newly appointed Dallas police chief has a locked cabinet outside his office opened: reports and materials on the assassination submitted to Chief Curry, the November 22 Dictabelts and tapes among them. Paul McCaghren, director of the Intelligence Division, takes custody of them.'
+    n: '[[w.hsca-final-report]], 67. Made public: [[w.hsca-final-report]] (1979). Check: McCaghren, a lieutenant in 1963, had then submitted investigative reports and materials to Curry; he held these until 1978 (67). Names: Curry, McCaghren.'
+    tags: [name:jesse-curry, name:paul-mccaghren]
+  - id: cal.1969.intelligence-4
+    when: '1969'
+    date: '1969'
+    thread: intelligence
+    c: By Gaudet's account, his last contact with the CIA, for which he had been a source on his trips abroad and at times run errands; the relationship is never formally ended.
+    n: '[[w.hsca-final-report]], 218. Made public: [[w.hsca-final-report]] (1979). To check: deposition of William G. Gaudet, June 15, 1978, JFK Document 010347, 7–9 (cited by [[w.hsca-final-report]], 218 n.172–73). Names: Gaudet. Check: the CIA''s file shows no contact after 1961 and no errands, [[w.hsca-final-report]], 218–19.'
+    tags: [name:william-g-gaudet]
+  - id: cal.1969.black-nationalism
+    when: '1969'
+    date: '1969'
+    place:
+      - los-angeles
+      - san-diego
+    thread: black-nationalism
+    also: [intelligence]
+    c: The FBI's Los Angeles and San Diego offices draw and spread among black residents cartoons in which the Panthers and the US organization appear to ridicule each other.
+    n: 'Samples in facsimile, [[w.churchill-cointelpro-papers]], 131. [[w.churchill-cointelpro-papers]], 130–131. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the date of the cartoons.'
+    tags: [state:ca]
+  - id: cal.1969.black-nationalism-2
+    when: '1969'
+    date: '1969'
+    place: chicago
+    thread: black-nationalism
+    also: [intelligence]
+    c: Chicago's letter-writing campaign works against the alliances Fred Hampton is building, with the Mau Maus, the Young Lords, the Young Patriots and SDS, his city-wide "Rainbow Coalition."
+    n: '[[w.churchill-cointelpro-papers]], 139. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hampton.'
+    tags: [name:fred-hampton, state:il]
+  - id: cal.1969.black-nationalism-3
+    when: '1969'
+    date: '1969'
+    place: san-francisco
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'The U.S. Attorney in San Francisco, of a Justice Department unit on the Panthers: "Whatever they say they''re doing, they''re out to get the Panthers."'
+    n: '[[w.churchill-cointelpro-papers]], 142. Made public: [[w.churchill-cointelpro-papers]] (1990), after Elliff, 1971, cited there. To check: Elliff, *Crime, Dissent and the Attorney General*, 140 (cited by [[w.churchill-cointelpro-papers]], 359 n.105).'
+  - id: cal.1969.black-nationalism-4
+    when: 1969, Apr.–Dec.
+    date: '1969'
+    at: before 1969-04
+    thread: black-nationalism
+    c: Police raid Black Panther offices in San Francisco, Chicago (four times), Salt Lake City, Indianapolis, Denver, San Diego (twice), Sacramento and Los Angeles (twice), with arrests on charges such as harboring fugitives or possessing stolen goods, often later dropped, and heavy damage. In September alone Panthers are arrested in forty-six incidents. At least 348 Panthers are arrested in 1969.
+    n: '[[w.churchill-cointelpro-papers]], 142. Made public: at the time, by the press. To check: Goldstein, *Political Repression in Modern America*, 526–7 (cited by [[w.churchill-cointelpro-papers]], 359 n.106).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Goldstein, as [[w.churchill-cointelpro-papers]], 148 and 362 n.128, quotes him: by the beginning of 1970 the party "had been severely damaged by arrests, trials, shootouts and police and FBI harassment which had jailed, killed or exiled most of the top leadership of the party."'
+    tags: [ok:fields-place]
+  - id: cal.1969.black-nationalism-5
+    when: '1969'
+    date: '1969'
+    place: chicago
+    thread: black-nationalism
+    also: [court]
+    c: Seale, chairman of the Black Panthers, is charged with seven others with conspiracy over the Chicago convention, though he had only flown in to make two speeches; denied the right to defend himself, he is bound to his chair and gagged in open court.
+    n: '[[w.churchill-cointelpro-papers]], 146. Made public: at the time, in open court. To check: Goldstein, *Political Repression in Modern America*, 529 (cited by [[w.churchill-cointelpro-papers]], 360 n.111); U.S. v. Dellinger, No. 69-180 (1969) (360 n.112). Names: Seale.'
+    tags: [name:seale-bobby, state:il]
+  - id: cal.1969.black-nationalism-6
+    when: '1969'
+    date: '1969'
+    place: los-angeles
+    thread: black-nationalism
+    also: [intelligence]
+    c: The FBI puts Geronimo Pratt, a decorated Vietnam veteran who succeeded Bunchy Carter as head of the Los Angeles Panthers, in its Key Black Extremist file.
+    n: '[[w.churchill-cointelpro-papers]], 359 n.99. Made public: [[w.churchill-cointelpro-papers]] (1990), 359 n.99. To check: Glick, *G''s Life and Times, 1967–72* (1979) (cited there). Names: Pratt, Carter.'
+    tags: [name:elmer-pratt, name:alprentice-carter, state:ca]
+  - id: cal.1969.black-nationalism-7
+    when: '1969'
+    date: '1969'
+    place: san-francisco
+    thread: black-nationalism
+    also: [intelligence]
+    c: San Francisco's agents, with two weeks from Sullivan to put their best men on it, tap and bug Panther homes and offices, tip a reporter to Newton's apartment, spread a rumor of venereal disease at headquarters, write to wives of affairs and help plan to harass the lawyer Charles Garry.
+    n: '[[w.churchill-cointelpro-papers]], 146. Made public: [[w.oreilly-racial-matters-the-fbis]] (1989), as [[w.churchill-cointelpro-papers]], 360 n.110, cites it. To check: O''Reilly, *"Racial Matters"*, 302–3 (cited by [[w.churchill-cointelpro-papers]], 360 n.110). Names: Sullivan, Newton, Garry.'
+    tags: [name:sullivan-william-c, name:newton-huey-p, name:charles-garry, state:ca]
+  - id: cal.1969.black-nationalism-8
+    when: 1969, summer
+    date: '1969'
+    at: before 1969-06-21
+    thread: black-nationalism
+    c: George Sams, then still sought over the Rackley killing, travels the country spending large sums; each city he visits, Washington, Denver, Indianapolis, Chicago and others, is then raided before dawn by police, who arrest Panthers for harboring him.
+    n: '[[w.churchill-cointelpro-papers]], 360 n.114. Made public: [[w.churchill-cointelpro-papers]] (1990), 360 n.114. To check: Freed, as quoted by [[w.churchill-cointelpro-papers]], 360 n.114 (cited by [[w.churchill-cointelpro-papers]], 360 n.114). Names: Sams. Check: the authors present the pattern as evidence Sams was an infiltrator.'
+    tags: [name:george-sams, ok:fields-time, ok:fields-place]
+  - id: cal.1969.black-nationalism-9
+    when: 1969–70
+    date: '1969'
+    at: after 1969-05-01
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'George Moore''s results for the year to May 1970: a spurious letter to Cleaver in Algiers leads him to fire most of the Panthers'' international staff; a call to a landlord gets US evicted in San Diego; news articles close a Panther chapter in Cleveland, Miss.; a Florida station is helped to expose the Nation of Islam. Hoover gives Bureau men incentive awards for the Cleaver letter.'
+    n: '[[w.churchill-cointelpro-papers]], 149. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Moore, Cleaver, Hoover. Check: the report runs to May 1970, so some of these may fall after Jan. 19, 1970; the facsimile gives no days.'
+    tags: [name:moore-george-c, name:cleaver-eldridge, name:hoover-j-edgar, ok:fields-place]
+  - id: cal.1969.black-nationalism-10
+    when: '1969'
+    date: '1969'
+    thread: black-nationalism
+    c: At its peak, before repression begins to decimate it, the Black Panther Party has an estimated 5,000 members, up from five in 1966, with chapters in more than a dozen cities.
+    n: '[[w.churchill-cointelpro-papers]], 125, 357 n.66. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the authors, 125, have the 5,000 reached within two years of 1966; 356 n.66 cites Powers, 458, for 3,000.'
+  - id: cal.1969-01.welfare
+    when: Jan., before the inauguration
+    date: 1969-01
+    at: before 1969-01-20
+    thread: welfare
+    also: [transition-and-staff]
+    c: 'Before Nixon takes the oath Moynihan lays out an agenda playing to Nixon''s contempt for the welfare bureaucracy: not to abandon the poor but to get past the "service" approach, which he had likened to "feeding the sparrows by feeding the horses".'
+    n: '[[w.carter-politics-of-rage-1995]], 373–374. Made public: Carter, *The Politics of Rage* (1995). Names: Moynihan, Nixon. Check: the month; the book says before the inauguration.'
+    tags: [name:moynihan-daniel-patrick, name:nixon-richard-m]
+  - id: cal.1969.welfare
+    when: '1969'
+    date: '1969'
+    thread: welfare
+    c: Against the Family Assistance Plan the Chamber of Commerce comes out in bitter opposition; neither Republican conservatives nor Nixon's Cabinet show much enthusiasm. The program stalls in Congress; Nixon blames liberal Democrats swayed by welfare workers and the National Welfare Rights Organization.
+    n: '[[w.carter-politics-of-rage-1995]], 374. To check: Parmet, *Richard Nixon*, 549–61; Ambrose, *Nixon: The Triumph of a Politician* (cited by [[w.carter-politics-of-rage-1995]], 374 n.12). Names: Nixon. Check: the days and the year; the book gives none but the plan''s.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1969.civil-rights-the-executive-2
+    when: '1969'
+    date: '1969'
+    thread: civil-rights-the-executive
+    also: [jobs-and-wages]
+    c: 'In his first year Nixon creates an Office of Minority Enterprises to promote black capitalism, backs set-aside contracts for minority businesses, and through the Labor Department institutes the "Philadelphia Plan": goals and timetables for minority hiring and promotion at federal contractors, seniority notwithstanding.'
+    n: '[[w.carter-politics-of-rage-1995]], 374. Names: Nixon. Check: the days.'
+    tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1969.white-house
+    when: 1969, early
+    date: '1969'
+    at: before 1969-01
+    thread: white-house
+    c: 'Told that the IRS has audited John Wayne and Billy Graham, Nixon "hit the ceiling" and tells his assistants: "Get the word out down to the IRS. I want them to conduct field audits of those who are our opponents, if they''re going to do in our friends."'
+    n: '[[w.carter-politics-of-rage-1995]], 389–390. Made public: Carter, *The Politics of Rage* (1995). To check: *Newsweek*, Apr. 16, 1984, 37 (cited by [[w.carter-politics-of-rage-1995]], 390 n.82). Names: Nixon, Wayne, Graham. Check: the day; the book says shortly after he took office, by Nixon''s recollection.'
+    tags: [name:nixon-richard-m, name:john-wayne, name:graham-billy]
+  - id: cal.1969.elections-1972
+    when: '1969'
+    date: '1969'
+    thread: elections-1972
+    also: [alabama]
+    c: Planning his 1972 run, the ex-governor finds Alabama contractors and business backers, with nothing to get for their money while he is out of office, no longer willing to pay.
+    n: '[[w.carter-politics-of-rage-1995]], 382. Made public: Carter, *The Politics of Rage* (1995). Names: Wallace. Check: the time.'
+    tags: [state:al, name:wallace-george-c]
+  - id: cal.1969.opinion
+    when: '1969'
+    date: '1969'
+    thread: opinion
+    c: Peter Schrag writes that the working-class and lower white-collar American finds change for the better hard to imagine, has for a decade borne the burden of social reform, and is asked by comfortable people to pay the debts due the poor and the black.
+    n: '[[w.carter-politics-of-rage-1995]], 377. To check: Schrag, "The Forgotten American," 30 (cited by [[w.carter-politics-of-rage-1995]], 377 n.19). Names: Schrag. Check: the date.'
+    tags: [name:peter-schrag]
+  - id: cal.1969.alabama
+    when: '1969'
+    date: '1969'
+    place: montgomery
+    thread: alabama
+    c: By her autobiography Cornelia Snively, divorced from John Snively III and back in Montgomery, has her brother introduce her to Wallace.
+    n: '[[w.carter-politics-of-rage-1995]], 416. Made public: Cornelia Wallace, *C''Nelia* (1976). To check: Cornelia Wallace, *C''Nelia*, 133–225 (cited by [[w.carter-politics-of-rage-1995]], 416 n.3). Names: Cornelia Wallace, Wallace. Check: the date; the book says she had traveled in his 1968 campaign.'
+    tags: [state:al, name:cornelia-wallace, name:wallace-george-c]
+  - id: cal.1969.assassination-2
+    when: '1969'
+    date: '1969'
+    place: milwaukee
+    thread: assassination
+    c: After high school Bremer lives with his parents, works as a grocery bagger, part-time janitor and busboy at the Milwaukee Athletic Club, drops most college classes, finishes a darkroom course and talks of being a photographer.
+    n: '[[w.carter-politics-of-rage-1995]], 420. To check: *Milwaukee Journal*, May 16 and 17, 1972; Wittner, "A Boy Who Shut Everyone Out," 32–33 (cited by [[w.carter-politics-of-rage-1995]], 420 n.24). Names: Bremer. Check: the years.'
+    tags: [name:arthur-bremer, ok:fields-at]
+  - id: cal.1969.elections-1968
+    when: '1969'
+    date: '1969'
+    thread: elections-1968
+    also: [democratic-party]
+    c: 'Theodore White, in The Making of the President—1968, gives Edmund Muskie his benediction: "an almost immeasurable asset" to the Democratic campaign, he had made "trust of people for government, trust of black for white and white for black, trust of Americans in Americans" his keynote.'
+    n: '[[w.carter-politics-of-rage-1995]], 384. To check: White, *The Making of the President, 1968*, 359 (cited by [[w.carter-politics-of-rage-1995]], 384 n.52). Names: White, Muskie. Check: the date is the book''s year.'
+    tags: [name:white-theodore-h, name:muskie-edmund-s]
+  - id: cal.1969.white-house-2
+    when: 1969, fall
+    date: '1969'
+    at: before 1969-09-23
+    place: washington
+    thread: white-house
+    c: Charles Colson, a lawyer and ex-Marine, joins the White House to head its Office of Public Liaison.
+    n: '[[w.carter-politics-of-rage-1995]], 439. To check: Kelly, "David Gergen," 68 (cited by [[w.carter-politics-of-rage-1995]], 439 n.107). Names: Colson, Nixon. Check: the day.'
+    gloss:
+      - By Carter (1995), Colson soon proved skilled at mobilizing "spontaneous" support for the President and adept at increasingly illegal dirty tricks ([[w.carter-politics-of-rage-1995]], 439).
+      - 'A White House aide who worked closely with him: Colson was "tougher than hell, smarter than hell, meaner than hell" ([[w.carter-politics-of-rage-1995]], 439).'
+    tags: [name:colson-charles-w, name:nixon-richard-m]
+  - id: cal.1969.white-house-3
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: white-house
+    also: [elections-1972]
+    c: Colson plants in a tabloid a photograph of Senator Edward Kennedy leaving a nightclub arm in arm with a young woman not his wife; thereafter, by Haldeman, one of his prime tasks is to "catch him [Kennedy] in the sack with one of his babes", and for Nixon "Colson was Mr. Can-Do."
+    n: '[[w.carter-politics-of-rage-1995]], 439. Made public: Haldeman, *The Ends of Power* (1978). To check: Haldeman, *The Ends of Power*, 93 (cited by [[w.carter-politics-of-rage-1995]], 439 n.108). Names: Colson, Kennedy, Haldeman, Nixon. Check: the date; the book says early in his time at the White House, from the fall of 1969.'
+    tags: [name:colson-charles-w, name:kennedy-edward-m, name:haldeman-h-r, name:nixon-richard-m, ok:name-untagged]
+  - id: cal.1969.civil-rights-the-executive-3
+    when: '1969'
+    date: '1969'
+    thread: civil-rights-the-executive
+    c: Privately Nixon tells John Ehrlichman that "America's blacks could only marginally benefit from Federal programs because blacks were genetically inferior to whites."
+    n: '[[w.carter-politics-of-rage-1995]], 372. Made public: Ehrlichman, *Witness to Power* (1982). To check: Ehrlichman, *Witness to Power*, 196–97; *The Haldeman Diaries* (CD-ROM), Apr. 28, 1969 (cited by [[w.carter-politics-of-rage-1995]], 372 n.3). Names: Nixon, Ehrlichman. Check: the date; the book gives none for the remark; its note says Haldeman''s diary of Apr. 28, 1969, among others, bears out Ehrlichman.'
+    gloss:
+      - 'Ehrlichman: Nixon "always couched his views in such a way that a citizen could avoid admitting to himself that he was attracted by a racist appeal" ([[w.carter-politics-of-rage-1995]], 372).'
+    tags: [name:nixon-richard-m, name:ehrlichman-john-d]
   - id: cal.1969.governors
     when: '1969'
     date: '1969'

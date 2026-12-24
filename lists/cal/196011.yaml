@@ -1126,8 +1126,13 @@ entries:
     when: Nov. 2
     date: '1960-11-02'
     thread: congo-lumumba
-    c: 'Headquarters to Léopoldville: QJ/WIN is to go to the Congo on a mission that "might involve a large element of personal risk." "In view of the extreme sensitivity of the objective" he is not told what is wanted, only to "spot, assess, and recommend some dependable, quick-witted persons for our use." The cable is to be "reduced to cryptic necessary notes and destroyed after the first reading."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 43 (the cable; the report calls QJ/WIN "a foreign citizen with a criminal background, recruited in Europe"). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: CIA cable, headquarters to Leopoldville, Nov. 2, 1960 (cited by [[w.sen-church-alleged-assassination-plots]], 43). See [[cal.1960-10-29.congo-lumumba]].'
+    c: 'Headquarters to Léopoldville: QJ/WIN is to go to the Congo on a mission that "might involve a large element of personal risk." "In view of the extreme sensitivity of the objective" he is not told what is wanted, only to "spot, assess, and recommend some dependable, quick-witted persons for our use." The cable is to be "reduced to cryptic necessary notes and destroyed after the first reading."{1} Headquarters also means to send QJ/WIN on from the Congo to another African country on an unexplained mission.{2}'
+    n: '[[w.sen-church-alleged-assassination-plots]], 43 (the cable; the report calls QJ/WIN "a foreign citizen with a criminal background, recruited in Europe"); [[w.sen-church-alleged-assassination-plots]], 43 n.1. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: CIA cable, headquarters to Leopoldville, Nov. 2, 1960 (cited by [[w.sen-church-alleged-assassination-plots]], 43). See [[cal.1960-10-29.congo-lumumba]].'
+    src:
+      c: 25f5b092
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 43: ?'
+        - 'w.sen-church-alleged-assassination-plots 43 n.1: 2'
     tags: [a:place:leopoldville, a:polity:zr]
   - id: cal.1960-11-02.elections-1960-kennedy
     when: Nov. 2
@@ -3064,6 +3069,62 @@ entries:
     gloss:
       - 'Johnson (eight years later): Representatives Alger and Tower "had whipped up a lot of mink-coat fascist-type women"; he was regarded as left wing in Texas, where there was "a great revulsion" at his joining the ticket ([[w.gellman-campaign-of-the-century]], 225).'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:alger-bruce-r, a:place:dallas, a:place:houston, name:tower-john-g, ok:name-untagged]
+    conflict:
+      - field: n
+        ours: '[[w.caro-passage-of-power]], 149–50; Sorensen''s view of its effect quoted, 156. [[w.kallina-kennedy-v-nixon]], 166–67 (the Adolphus; Alger; thirty minutes); [[w.mann-walls-of-jericho]], 287 (the hotel, Alger, thirty minutes, the police sent off); [[w.bernstein-guns-or-butter]], 7 (Alger leading the crowd; Mrs. Johnson struck with a picket sign; thirty minutes through the lobby); [[w.peirce-great-plains-states-of]], 343 (the Johnsons shouted at, shoved and spat on in Dallas, 1960); [[w.cq-weekly-report]], Nov. 29, 1963, 2076–2077. [[w.sorensen-kennedy]], 215 (the Adolphus); [[w.gellman-campaign-of-the-century]], 225–26 (the hotel, Alger and the sign, the pamphlets, Tower and Mrs. Johnson). Names: Johnson, Lady Bird Johnson, Alger, Tower. Check: Kallina gives late October (166). Check: Mann, 287, gives the placard "He Sold Out to Yankee Socialists," with Johnson carrying a carpetbag.'
+        theirs: '[[w.caro-passage-of-power]], 149–50; Sorensen''s view of its effect quoted, 156. [[w.kallina-kennedy-v-nixon]], 166–67 (the Adolphus; Alger; thirty minutes); [[w.mann-walls-of-jericho]], 287 (the hotel, Alger, thirty minutes, the police sent off); [[w.bernstein-guns-or-butter]], 7 (Alger leading the crowd; Mrs. Johnson struck with a picket sign; thirty minutes through the lobby); [[w.peirce-great-plains-states-of]], 343 (the Johnsons shouted at, shoved and spat on in Dallas, 1960); [[w.hsca-final-report]], 36. [[w.sorensen-kennedy]], 215 (the Adolphus). Names: Johnson, Lady Bird Johnson, Alger. Check: Kallina gives late October (166). Check: Mann, 287, gives the placard "He Sold Out to Yankee Socialists," with Johnson carrying a carpetbag.'
+        base: '[[w.caro-passage-of-power]], 149–50; Sorensen''s view of its effect quoted, 156. [[w.kallina-kennedy-v-nixon]], 166–67 (the Adolphus; Alger; thirty minutes); [[w.mann-walls-of-jericho]], 287 (the hotel, Alger, thirty minutes, the police sent off); [[w.bernstein-guns-or-butter]], 7 (Alger leading the crowd; Mrs. Johnson struck with a picket sign; thirty minutes through the lobby); [[w.peirce-great-plains-states-of]], 343 (the Johnsons shouted at, shoved and spat on in Dallas, 1960). [[w.sorensen-kennedy]], 215 (the Adolphus). Names: Johnson, Lady Bird Johnson, Alger. Check: Kallina gives late October (166). Check: Mann, 287, gives the placard "He Sold Out to Yankee Socialists," with Johnson carrying a carpetbag.'
+        from: git merge lists/cal/196011.yaml
+      - field: src
+        ours:
+          c: a4d94d15
+          rows:
+            - 'w.caro-passage-of-power 149: 1, 2, 3'
+            - 'w.caro-passage-of-power 150: 4'
+            - 'via w.caro-passage-of-power 149 n.alger-was-raising: 2'
+            - 'via w.caro-passage-of-power 149 n.thirty-minutes.a: 3'
+            - 'via w.caro-passage-of-power 149 n.thirty-minutes.b: 3'
+            - 'via w.caro-passage-of-power 150 n.we-had-been-told.a: 4'
+            - 'via w.caro-passage-of-power 150 n.we-had-been-told.b: 4'
+            - 'w.kallina-kennedy-v-nixon 166–67: 1, 2, 3'
+            - 'w.sorensen-kennedy 215: 1, 2, 3'
+            - 'w.mann-walls-of-jericho 287: 1, 2, 3'
+            - 'w.bernstein-guns-or-butter 7: 1, 3'
+            - 'w.peirce-great-plains-states-of 343: 1, 2'
+            - 'w.cq-weekly-report Nov. 29, 1963, 2076–2077: 1, 2, 3, 4'
+            - 'w.gellman-campaign-of-the-century 225–26: 5'
+        theirs:
+          c: e927feea
+          rows:
+            - 'w.caro-passage-of-power 149: 1, 2, 3'
+            - 'w.caro-passage-of-power 150: 4'
+            - 'via w.caro-passage-of-power 149 n.alger-was-raising: 2'
+            - 'via w.caro-passage-of-power 149 n.thirty-minutes.a: 3'
+            - 'via w.caro-passage-of-power 149 n.thirty-minutes.b: 3'
+            - 'via w.caro-passage-of-power 150 n.we-had-been-told.a: 4'
+            - 'via w.caro-passage-of-power 150 n.we-had-been-told.b: 4'
+            - 'w.kallina-kennedy-v-nixon 166–67: 1, 2, 3'
+            - 'w.sorensen-kennedy 215: 1, 2, 3'
+            - 'w.mann-walls-of-jericho 287: 1, 2, 3'
+            - 'w.bernstein-guns-or-butter 7: 1, 3'
+            - 'w.peirce-great-plains-states-of 343: 1, 2'
+            - 'w.hsca-final-report 36: 1, 2, 3, 4'
+        base:
+          c: e927feea
+          rows:
+            - 'w.caro-passage-of-power 149: 1, 2, 3'
+            - 'w.caro-passage-of-power 150: 4'
+            - 'via w.caro-passage-of-power 149 n.alger-was-raising: 2'
+            - 'via w.caro-passage-of-power 149 n.thirty-minutes.a: 3'
+            - 'via w.caro-passage-of-power 149 n.thirty-minutes.b: 3'
+            - 'via w.caro-passage-of-power 150 n.we-had-been-told.a: 4'
+            - 'via w.caro-passage-of-power 150 n.we-had-been-told.b: 4'
+            - 'w.kallina-kennedy-v-nixon 166–67: 1, 2, 3'
+            - 'w.sorensen-kennedy 215: 1, 2, 3'
+            - 'w.mann-walls-of-jericho 287: 1, 2, 3'
+            - 'w.bernstein-guns-or-butter 7: 1, 3'
+            - 'w.peirce-great-plains-states-of 343: 1, 2'
+        from: git merge lists/cal/196011.yaml
   - id: cal.1960-11-04.elections-1960-2
     when: Nov. 4
     date: '1960-11-04'
@@ -7510,6 +7571,13 @@ entries:
     c: 'Johnson, home in Texas, to rallies: "If elected, Jack Kennedy and Lyndon Johnson will work their fingers to the bone for you." His travel, 40,000 miles through forty States, ends that evening.'
     n: '[[w.gellman-campaign-of-the-century]], 226. Names: Johnson, Kennedy.'
     tags: [name:johnson-lyndon-b, name:kennedy-john-f, ok:fields-time]
+  - id: cal.1960-11-06.elections-1960-kennedy-11
+    when: Nov. 6
+    date: '1960-11-06'
+    thread: elections-1960-kennedy
+    c: 'Kennedy, two days before the election: "I am not promising action in the first 100 days alone. I am promising you 1,000 days of exacting Presidential leadership."'
+    n: '[[w.hsca-final-report]], 24. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1960-11-06.elections-1960-kennedy-10
     when: Nov. 6
     date: '1960-11-06'
@@ -9151,6 +9219,97 @@ entries:
             - 'w.cq-weekly-report Oct. 28, 1960, ii: date'
             - 'w.cq-weekly-report Nov. 15, 1963, 1933, 1969: 8'
             - 'w.akten-zur-auswartigen-politik no. 148, 710 n.26: 1, 2, 3, 4, 5, 6'
+        base:
+          c: 6de7b3d2
+          rows:
+            - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1, 2, 3, 4, 5, 6'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=909: 1, 2, 3, 4, 5, 6'
+            - 'https://www.presidency.ucsb.edu/documents/remarks-hyannis-massachusetts-accepting-election-the-35th-president-the-united-states: 1, 2, 3, 4, 5, 6'
+            - 'w.kallina-kennedy-v-nixon 180–81: 6'
+            - 'w.kallina-kennedy-v-nixon 192–93: 1'
+            - 'via w.kallina-kennedy-v-nixon 180 n.9a: 6'
+            - 'via w.kallina-kennedy-v-nixon 180 n.9b: 6'
+            - 'via w.kallina-kennedy-v-nixon 193 n.38: 1'
+            - 'w.nixon-six-crises 398: 6'
+            - 'w.nixon-six-crises 411: 4'
+            - 'w.sorensen-kennedy 212, 220: 1, 6'
+            - 'w.white-making-of-the-president 1–26, 345–50: 1, 2, 3, 6'
+            - 'w.young-two-suns-of-the 28, 36–37: 1, 3, 4'
+            - 'w.schlesinger-robert-kennedy-and-his 220: 6'
+            - 'w.aapd-1961 no. 13, 56 n.15: 1, 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Jan. 1, 1960, 1: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 21, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 28, 1960, ii: date'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1933, 1969: 8'
+            - 'w.akten-zur-auswartigen-politik no. 148, 710 n.26: 1, 2, 3, 4, 5, 6'
+        from: git merge lists/cal/196011.yaml
+      - field: n
+        ours: 'Returns: [Clerk of the House, *Statistics of the Presidential and Congressional Election of 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf). Telegrams of Congratulations to the President- and Vice President-Elect, [1960–61 Pub. Papers 857](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=909); [Remarks in Hyannis, Massachusetts Accepting Election as the 35th President of the United States](https://www.presidency.ucsb.edu/documents/remarks-hyannis-massachusetts-accepting-election-the-35th-president-the-united-states) (Nov. 9), Nixon''s telegram quoted. The national figures: the Clerk''s State figures, added (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 180–81, 192–93 (Nixon''s concession; Alabama''s vote); [[w.sorensen-kennedy]], 212, 220 (the margin, under 120,000; the concession the next day); [[w.white-making-of-the-president]], 1–26, 345–50 (election day and night; the AP''s figures, 350, 386; Nixon''s concession by Klein, 347–48; the Armory, 348); [[w.young-two-suns-of-the]], 28, 36–37 (a narrow victory; Nixon and Lodge 26 States, Kennedy and Johnson 23, Mississippi''s electors to Byrd; Democrats down 21 House seats and 2 in the Senate); [[w.schlesinger-robert-kennedy-and-his]], 220 (Herbert Klein, on Nixon''s behalf, reads a curt concession at the press conference Nixon called in Los Angeles, the morning after election night; not the figures, the States or the House and Senate); [[w.aapd-1961]], no. 13, 56 n.15; [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.nixon-six-crises]], 398, 411 (the concession by telegram, Nov. 9; two Senate seats gained); [[w.cq-weekly-report]], Nov. 15, 1963, 1933, 1969 (the State returns); [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.26; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. [[w.cq-weekly-report]], Oct. 7, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, 1972. Check: White, by the AP''s "final official figures," gives Kennedy 34,221,463 (49.7 percent), Nixon 34,108,582 (49.6) ([[w.white-making-of-the-president]], 350 and n.8; App. A, 385). Check: Young gives Kennedy''s margin as 112,803 (36) and the Republicans'' gain in the House as twenty (28) and twenty-one (37). Check: CQ Weekly (Nov. 15, 1963) gives the electoral vote as 303 to 219 (1933) and as 302 to 219 (1931). Check: CQ''s compilation of official returns (Dec. 16, 1960, 1972) gives Kennedy 34,221,463 and Nixon 34,108,582. To check: [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.pietrusza-1960]]; [[w.matthews-kennedy-and-nixon]]; [[w.casey-making-of-a-catholic]]; [[w.carty-catholic-in-the-white]]; [[w.converse-stability-and-change-in]]; [[w.pool-candidates-issues-and-strategies]]; [[w.gellman-president-and-the-apprentice]]. Names: Kennedy, Johnson, Lodge, Nixon, Byrd, Green. Check: Nixon gives a net gain of 22 House seats and a popular margin of 113,000 of 68,800,000 votes (*Six Crises*, 411).'
+        theirs: 'Returns: [Clerk of the House, *Statistics of the Presidential and Congressional Election of 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf). Telegrams of Congratulations to the President- and Vice President-Elect, [1960–61 Pub. Papers 857](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=909); [Remarks in Hyannis, Massachusetts Accepting Election as the 35th President of the United States](https://www.presidency.ucsb.edu/documents/remarks-hyannis-massachusetts-accepting-election-the-35th-president-the-united-states) (Nov. 9), Nixon''s telegram quoted. The national figures: the Clerk''s State figures, added (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 180–81, 192–93 (Nixon''s concession; Alabama''s vote); [[w.sorensen-kennedy]], 212, 220 (the margin, under 120,000; the concession the next day); [[w.white-making-of-the-president]], 1–26, 345–50 (election day and night; the AP''s figures, 350, 386; Nixon''s concession by Klein, 347–48; the Armory, 348); [[w.young-two-suns-of-the]], 28, 36–37 (a narrow victory; Nixon and Lodge 26 States, Kennedy and Johnson 23, Mississippi''s electors to Byrd; Democrats down 21 House seats and 2 in the Senate); [[w.schlesinger-robert-kennedy-and-his]], 220 (Herbert Klein, on Nixon''s behalf, reads a curt concession at the press conference Nixon called in Los Angeles, the morning after election night; not the figures, the States or the House and Senate); [[w.aapd-1961]], no. 13, 56 n.15; [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.nixon-six-crises]], 398, 411 (the concession by telegram, Nov. 9; two Senate seats gained); [[w.cq-weekly-report]], Nov. 15, 1963, 1933, 1969 (the State returns); [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.26; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. [[w.cq-weekly-report]], Oct. 7, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.hsca-final-report]], 24. Check: White, by the AP''s "final official figures," gives Kennedy 34,221,463 (49.7 percent), Nixon 34,108,582 (49.6) ([[w.white-making-of-the-president]], 350 and n.8; App. A, 385). Check: Young gives Kennedy''s margin as 112,803 (36) and the Republicans'' gain in the House as twenty (28) and twenty-one (37). Check: CQ Weekly (Nov. 15, 1963) gives the electoral vote as 303 to 219 (1933) and as 302 to 219 (1931). Check: [[w.hsca-final-report]], 24 gives the margin as 118,450 of nearly 69 million votes and calls Kennedy the first Roman Catholic and, at 43, the youngest man ever elected President. To check: [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.pietrusza-1960]]; [[w.matthews-kennedy-and-nixon]]; [[w.casey-making-of-a-catholic]]; [[w.carty-catholic-in-the-white]]; [[w.converse-stability-and-change-in]]; [[w.pool-candidates-issues-and-strategies]]; [[w.gellman-president-and-the-apprentice]]. Names: Kennedy, Johnson, Lodge, Nixon, Byrd, Green. Check: Nixon gives a net gain of 22 House seats and a popular margin of 113,000 of 68,800,000 votes (*Six Crises*, 411).'
+        base: 'Returns: [Clerk of the House, *Statistics of the Presidential and Congressional Election of 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf). Telegrams of Congratulations to the President- and Vice President-Elect, [1960–61 Pub. Papers 857](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=909); [Remarks in Hyannis, Massachusetts Accepting Election as the 35th President of the United States](https://www.presidency.ucsb.edu/documents/remarks-hyannis-massachusetts-accepting-election-the-35th-president-the-united-states) (Nov. 9), Nixon''s telegram quoted. The national figures: the Clerk''s State figures, added (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 180–81, 192–93 (Nixon''s concession; Alabama''s vote); [[w.sorensen-kennedy]], 212, 220 (the margin, under 120,000; the concession the next day); [[w.white-making-of-the-president]], 1–26, 345–50 (election day and night; the AP''s figures, 350, 386; Nixon''s concession by Klein, 347–48; the Armory, 348); [[w.young-two-suns-of-the]], 28, 36–37 (a narrow victory; Nixon and Lodge 26 States, Kennedy and Johnson 23, Mississippi''s electors to Byrd; Democrats down 21 House seats and 2 in the Senate); [[w.schlesinger-robert-kennedy-and-his]], 220 (Herbert Klein, on Nixon''s behalf, reads a curt concession at the press conference Nixon called in Los Angeles, the morning after election night; not the figures, the States or the House and Senate); [[w.aapd-1961]], no. 13, 56 n.15; [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.nixon-six-crises]], 398, 411 (the concession by telegram, Nov. 9; two Senate seats gained); [[w.cq-weekly-report]], Nov. 15, 1963, 1933, 1969 (the State returns); [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.26; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. [[w.cq-weekly-report]], Oct. 7, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: White, by the AP''s "final official figures," gives Kennedy 34,221,463 (49.7 percent), Nixon 34,108,582 (49.6) ([[w.white-making-of-the-president]], 350 and n.8; App. A, 385). Check: Young gives Kennedy''s margin as 112,803 (36) and the Republicans'' gain in the House as twenty (28) and twenty-one (37). Check: CQ Weekly (Nov. 15, 1963) gives the electoral vote as 303 to 219 (1933) and as 302 to 219 (1931). To check: [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.pietrusza-1960]]; [[w.matthews-kennedy-and-nixon]]; [[w.casey-making-of-a-catholic]]; [[w.carty-catholic-in-the-white]]; [[w.converse-stability-and-change-in]]; [[w.pool-candidates-issues-and-strategies]]; [[w.gellman-president-and-the-apprentice]]. Names: Kennedy, Johnson, Lodge, Nixon, Byrd, Green. Check: Nixon gives a net gain of 22 House seats and a popular margin of 113,000 of 68,800,000 votes (*Six Crises*, 411).'
+        from: git merge lists/cal/196011.yaml
+      - field: src
+        ours:
+          c: 3cc29556
+          rows:
+            - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1, 2, 3, 4, 5, 6'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=909: 1, 2, 3, 4, 5, 6'
+            - 'https://www.presidency.ucsb.edu/documents/remarks-hyannis-massachusetts-accepting-election-the-35th-president-the-united-states: 1, 2, 3, 4, 5, 6'
+            - 'w.kallina-kennedy-v-nixon 180–81: 6'
+            - 'w.kallina-kennedy-v-nixon 192–93: 1'
+            - 'via w.kallina-kennedy-v-nixon 180 n.9a: 6'
+            - 'via w.kallina-kennedy-v-nixon 180 n.9b: 6'
+            - 'via w.kallina-kennedy-v-nixon 193 n.38: 1'
+            - 'w.nixon-six-crises 398: 6'
+            - 'w.nixon-six-crises 411: 4'
+            - 'w.sorensen-kennedy 212, 220: 1, 6'
+            - 'w.white-making-of-the-president 1–26, 345–50: 1, 2, 3, 6'
+            - 'w.young-two-suns-of-the 28, 36–37: 1, 3, 4'
+            - 'w.schlesinger-robert-kennedy-and-his 220: 6'
+            - 'w.aapd-1961 no. 13, 56 n.15: 1, 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Jan. 1, 1960, 1: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 21, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 28, 1960, ii: date'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1933, 1969: 8'
+            - 'w.akten-zur-auswartigen-politik no. 148, 710 n.26: 1, 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Nov. 4, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 16, 1960, 1972: date'
+        theirs:
+          c: 6de7b3d2
+          rows:
+            - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1, 2, 3, 4, 5, 6'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=909: 1, 2, 3, 4, 5, 6'
+            - 'https://www.presidency.ucsb.edu/documents/remarks-hyannis-massachusetts-accepting-election-the-35th-president-the-united-states: 1, 2, 3, 4, 5, 6'
+            - 'w.kallina-kennedy-v-nixon 180–81: 6'
+            - 'w.kallina-kennedy-v-nixon 192–93: 1'
+            - 'via w.kallina-kennedy-v-nixon 180 n.9a: 6'
+            - 'via w.kallina-kennedy-v-nixon 180 n.9b: 6'
+            - 'via w.kallina-kennedy-v-nixon 193 n.38: 1'
+            - 'w.nixon-six-crises 398: 6'
+            - 'w.nixon-six-crises 411: 4'
+            - 'w.sorensen-kennedy 212, 220: 1, 6'
+            - 'w.white-making-of-the-president 1–26, 345–50: 1, 2, 3, 6'
+            - 'w.young-two-suns-of-the 28, 36–37: 1, 3, 4'
+            - 'w.schlesinger-robert-kennedy-and-his 220: 6'
+            - 'w.aapd-1961 no. 13, 56 n.15: 1, 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Jan. 1, 1960, 1: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 21, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 28, 1960, ii: date'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1933, 1969: 8'
+            - 'w.akten-zur-auswartigen-politik no. 148, 710 n.26: 1, 2, 3, 4, 5, 6'
+            - 'w.hsca-final-report 24: 1, 2, 3, 4, 5, 6, 8'
         base:
           c: 6de7b3d2
           rows:
@@ -12317,6 +12476,31 @@ entries:
         - 'w.salinger-with-kennedy 50–51: 1, 3'
         - 'w.gellman-campaign-of-the-century 291: 1, 2, 3'
     tags: [name:klein-herbert-g, name:nixon-richard-m, name:kennedy-john-f, state:ma, a:place:hyannis-port, a:place:los-angeles]
+    conflict:
+      - field: n
+        ours: '[[w.schlesinger-robert-kennedy-and-his]], 220 (the hour not given); [[w.salinger-with-kennedy]], 50–51 (Klein, not Nixon, reads the concession on the television set at Ambassador Kennedy''s house; not that Nixon called the press conference); [[w.gellman-campaign-of-the-century]], 291. See [[cal.1960-11-09.elections-1960-2]]. Names: Klein, Nixon, Kennedy.'
+        theirs: '[[w.schlesinger-robert-kennedy-and-his]], 220 (the hour not given); [[w.salinger-with-kennedy]], 50–51 (Klein, not Nixon, reads the concession on the television set at Ambassador Kennedy''s house; not that Nixon called the press conference); [[w.carter-politics-of-rage-1995]], 324 (the loser congratulating Kennedy). See [[cal.1960-11-09.elections-1960-2]]. Names: Klein, Nixon, Kennedy.'
+        base: '[[w.schlesinger-robert-kennedy-and-his]], 220 (the hour not given); [[w.salinger-with-kennedy]], 50–51 (Klein, not Nixon, reads the concession on the television set at Ambassador Kennedy''s house; not that Nixon called the press conference). See [[cal.1960-11-09.elections-1960-2]]. Names: Klein, Nixon, Kennedy.'
+        from: git merge lists/cal/196011.yaml
+      - field: src
+        ours:
+          c: c460de37
+          rows:
+            - 'w.schlesinger-robert-kennedy-and-his 220: 1, 2, 3'
+            - 'w.salinger-with-kennedy 50–51: 1, 3'
+            - 'w.gellman-campaign-of-the-century 291: 1, 2, 3'
+        theirs:
+          c: c460de37
+          rows:
+            - 'w.schlesinger-robert-kennedy-and-his 220: 1, 2, 3'
+            - 'w.salinger-with-kennedy 50–51: 1, 3'
+            - 'w.carter-politics-of-rage-1995 324: ?'
+        base:
+          c: c460de37
+          rows:
+            - 'w.schlesinger-robert-kennedy-and-his 220: 1, 2, 3'
+            - 'w.salinger-with-kennedy 50–51: 1, 3'
+        from: git merge lists/cal/196011.yaml
   - id: cal.1960-11-09.economy
     when: Nov. 9
     date: '1960-11-09'
@@ -18769,6 +18953,15 @@ entries:
     c: The chief of JMARC and Pawley speak by telephone; the call is taped, and WH/4 transcribes it for the record, Nov. 15. Pawley reports Nixon's remark of some weeks before on Cuba.
     n: '[[w.pfeiffer-official-history-of-the]], III, 276 n.33 (the call and the transcript), 276 n.* (the remark, by Pfeiffer''s citation of the transcript). Made public: [[w.pfeiffer-official-history-of-the]], III, 276 (released 1998, under the JFK Act). To check: WH/4, memorandum for the record, Nov. 15, 1960, "[Transcript of Tape of] Telephone Conversation between C/JMARC and William D. Pawley on 14 Nov 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 276 n.33). See [[cal.1960-10.cuba-bay-of-pigs-2]]. Names: Pawley, Nixon. Check: what else was said.'
     tags: [name:pawley-william, name:nixon-richard-m, ok:fields-place, a:polity:cu]
+  - id: cal.1960-11-14.intelligence
+    when: Nov. 14
+    date: '1960-11-14'
+    place: washington
+    thread: puerto-rico
+    also: [intelligence]
+    c: Hoover tells San Juan its proposed article would not set Juan Mari Bras against Juan Antonio Corretjer or show the independence groups' danger, asks for a brief article for a newspaper contact, and suggests informants raise controversial issues and criticisms of leaders at meetings, watching for articles praising Puerto Rico's tie to the United States for anonymous mailings, and pitting nationalists against communists to break up the MPIPR and FUPI, the largest independence groups.
+    n: 'Director, FBI, to SAC, San Juan, memorandum, Nov. 14, 1960, re San Juan''s of Oct. 26, in facsimile, [[w.churchill-cointelpro-papers]], 70-71. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Mari Bras, Corretjer, Hoover. Check: the place.'
+    tags: [name:juan-mari-bras, name:juan-antonio-corretjer, name:hoover-j-edgar, city:washington]
   - id: cal.1960-11-14.trade
     when: Nov. 14–16
     date: '1960-11-14'
@@ -20197,6 +20390,14 @@ entries:
     c: 'The EEC Council takes up the merger proposals: Couve de Murville sees welcome aims but warns against an administrative simplification that hides the real problem, harmonizing the treaties; Schaus, for Luxembourg, objects that substantial treaty changes, now inopportune, are being asked.'
     n: '[[w.aapd-1961]], no. 56, 242 n.32. Made public: [[w.aapd-1961]]. To check: Ophüls, Drahtbericht Nr. 961, Nov. 17, 1960, B 20-200, Bd. 502, PA/AA (cited by [[w.aapd-1961]], no. 56, 242 n.32). Names: Couve de Murville, Schaus. Check: the place.'
     tags: [name:couve-de-murville-maurice, name:eugene-schaus]
+  - id: cal.1960-11-15.intelligence
+    when: Nov. 15
+    date: '1960-11-15'
+    place: new-york-city
+    thread: intelligence
+    c: The New York office proposes, as aims against the independence movement, disruption and discord, doubts as to the wisdom of remaining in it, and defections, by such means as exploiting factionalism.
+    n: 'SAC, New York, to Director, FBI, memorandum, Nov. 15, 1960, in facsimile, [[w.churchill-cointelpro-papers]], 69. Made public: [[w.churchill-cointelpro-papers]] (1990).'
+    tags: [state:ny, city:nyc]
   - id: cal.1960-11-15.cities-and-housing-3
     when: Nov. 15
     date: '1960-11-15'
@@ -24637,6 +24838,14 @@ entries:
     c: 'Paris: Sulzberger notes in his diary what Blankenhorn told him of Adenauer''s talk with Norstad and Stikker on a NATO nuclear force.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 148, 709 n.25. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sulzberger, *Giants*, 703–04 (cited by [[w.akten-zur-auswartigen-politik]], no. 148, 709 n.25). Names: Sulzberger, Blankenhorn, Adenauer, Norstad, Stikker.'
     tags: [name:sulzberger-c-l, name:blankenhorn-herbert, name:adenauer-konrad, name:norstad-lauris, name:stikker-dirk-u]
+  - id: cal.1960-11-21.intelligence
+    when: Nov. 21
+    date: '1960-11-21'
+    place: washington
+    thread: intelligence
+    also: [assassination]
+    c: The CIA answers State's request on defectors with the information asked, and adds two names to State's list.
+    n: '[[w.hsca-final-report]], 201. Made public: [[w.hsca-final-report]] (1979). To check: classified staff summary on the opening of Oswald''s 201 file, Dec. 15, 1978, JFK Document 014839, 19 (cited by [[w.hsca-final-report]], 201 n.41). See [[cal.1960-10-25.intelligence]]. Check: the place, taken as the government paper''s capital.'
   - id: cal.1960-11-21.press-and-broadcasting-2
     when: Nov. 21
     date: '1960-11-21'
@@ -30157,7 +30366,7 @@ entries:
     place: washington
     thread: elections-1960-count
     c: 'Late November, Washington, back from Florida and Nassau, by Nixon''s account. A day with his staff on the returns and the charges of fraud: a recount in Cook County would take a year and a half, and Texas has none for a losing candidate. Against his friends'' advice, Nixon will not demand one: the transition, the bitterness, the example abroad.{1} His daughters, friends, many supporters and the President urge him to demand a recount in Texas and Illinois, where charges of fraud are widespread and persistent.{2} Nixon: "I could think of no worse example for nations abroad" than wrangling over the result.{3}'
-    n: '[[w.nixon-six-crises]], 411–13; [[w.ambrose-nixon-1987]], 606–07 (Nixon''s account; Ambrose gives it in the words of his own notes, 606–07 nn.64–67); [[w.buchanan-greatest-comeback]], 10 (no demand for an investigation). Check: the day. See [[cal.1960-11-14.transition-and-staff]]. Names: Nixon, Eisenhower.'
+    n: '[[w.nixon-six-crises]], 411–13; [[w.ambrose-nixon-1987]], 606–07 (Nixon''s account; Ambrose gives it in the words of his own notes, 606–07 nn.64–67); [[w.buchanan-greatest-comeback]], 10 (no demand for an investigation); [[w.carter-politics-of-rage-1995]], 324 (the loser who discouraged challenges to Cook County returns). Check: the day. See [[cal.1960-11-14.transition-and-staff]]. Names: Nixon, Eisenhower.'
     src:
       c: 289550c7
       rows:
@@ -30165,6 +30374,7 @@ entries:
         - 'w.ambrose-nixon-1987 606: 2'
         - 'w.ambrose-nixon-1987 606–07: 3'
         - 'w.buchanan-greatest-comeback 10: ?'
+        - 'w.carter-politics-of-rage-1995 324: ?'
     gloss:
       title: Commentary
       text:
