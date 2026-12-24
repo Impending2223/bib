@@ -5953,3 +5953,26 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XIX doc. 370 n.2, the Jordan Scenario paper, not found.
 - XXVIII doc. 299 n.2, State 208755 (Kirnassovsky's remark), not found.
 - Checks left open are on the entries: the White Paper's release, the day of the House committee vote on Adair's amendment, the garbled name in XIX doc. 375, the Ambassadors not named in XIX docs. 370 and 371.
+
+## FRUS of July 26-28, 1967 (frus-1967-07-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-8-sonnet.md)
+
+- The records under "To check" in the entries are not held; they are witnesses not read.
+- XXIII, doc. 530 says nothing of Bukavu: when the mercenaries took it (cal.1967-07-29.congo).
+- XXX, doc. 274: the day of the Rusk-Dobrynin lunch on China, headed July 27, taken as July 24.
+- XXXIII, doc. 123 against XXXII, doc. 364: whether the senior interdepartmental group met July 27 or 28.
+- XIX, doc. 393: whether Hussein went to Tehran that weekend.
+
+## FRUS of July 19-21, 1967 (frus-1967-07-6, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-6-sonnet.md)
+
+- Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 181-184 (no card): Schelling and Katzenbach (XXXIII doc. 122 n.2).
+- FRUS 1964-68, XVIII, doc. 246 n.2: the Israeli talks of Oct. 12-13, 1965; FRUS 1961-63, XVIII, docs. 359-360: the 1963 talks (XIX doc. 381 nn.2-3).
+- Records cited and not seen are in "To check:" on the entries.
+
+## FRUS of July 29-31, 1967 (frus-1967-07-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-9-sonnet.md)
+
+- Gaud's memorandum on the Senate Foreign Relations Committee's cuts, "not further identified" (IX, doc. 66 n.3; cal.1967-07-29.foreign-aid-8): Johnson Library, NSF, Subject File, Foreign Aid.
+- Sullivan's telegram 433 (XXVIII, doc. 301) and the third message Bundy's complaint covers, not identified (XXVIII, doc. 302 n.3; cal.1967-07-27.laos).
+- State telegram 135828, which the country team in Taipei answers, not dated by XXX, doc. 276 (see XXX, doc. 242 n.2 and doc. 266; cal.1967-07-31.taiwan).
+- The nine pages of the CIA report on Vang Pao's forces not printed (XXVIII, doc. 303; cal.1967-07-29.laos-6).
+- No record of the Aug. 1 luncheon found by FRUS: Tom Johnson's and Christian's notes (cal.1967-08-01.middle-east-six-day-war-aftermath-2).
+- Eshkol's letter of June 5 to Johnson itself (quoted in XIX, doc. 396; cal.1967-06-05.middle-east-six-day-war-51).

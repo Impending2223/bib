@@ -211,3 +211,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1967-07-13 | (papers not named) | reports, by July 13 | the West German defense budget and troop cuts | FRUS 1964-68, XV, doc. 220 | frus-1967-07-4
 1967-07-13 | (papers not named) | stories, by July 13 | that the United States did not consult on the aircraft rotation | FRUS 1964-68, XV, doc. 220 | frus-1967-07-4
 1967-07-13 | (papers of various parts of the world, not named) | much published, by July 13 | Britain's long-term intentions east of Suez (Wilson's account) | FRUS 1964-68, XII, doc. 273 | frus-1967-07-4
+1967-07-21 | CBS | broadcast, morning | Daniel Schorr on Arthur Schlesinger's letter about the Alliluyeva book | FRUS 1964-68, XIV, doc. 243 | frus-1967-07-6
+1967-07-21 | *New York Times* | worry, reported (not an item) | its Moscow correspondents might be expelled if it serializes the book | FRUS 1964-68, XIV, doc. 243 | frus-1967-07-6
