@@ -4239,3 +4239,11 @@ Undated in the book, for another source:
 - The business of the Politburo and Secretariat sittings, which the log does not give.
 - The meeting of the Central Committee secretaries with the report drafters (Sept. 23) and the drafts Brezhnev worked on at Zavidovo.
 - The register's bare rows sokolov and mikhailov hold different men; s-l-sokolov and n-a-mikhailov are new beside them, and cal.1968-12-13 and 1969-01 tag S. L. Sokolov as sokolov.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 232-308 (brezh2g and brezh2h, Sonnet readers, merged Dec. 24, 2026)
+
+- Records of talks the log only times: Dang Quang Minh (Feb. 9), U Thant (Feb. 12), Ptasiński (Feb. 19), Kim Chang Bong (Feb. 26), the department heads (Mar. 20), the ambassadors (Apr. 11, Sept. 5), the Komsomol bureau (June 18), Chňoupek (June 8), Kekkonen (June 24), the agriculture meetings of June 15-17 and 26, Tsedenbal (Sept. 3), the Shah (Sept. 25), Indra (Sept. 26), the Czechoslovak delegations (Oct. 3-4).
+- The text of the letter to the Czechoslovak comrades sent to Gromyko on June 30 (II, 268).
+- The cipher telegrams and documents sent to the dacha and apartment are not identified.
+- sources/people.yaml: bare rows that may be the same man as a row with initials, left for the volume's index: pankin and b-d-pankin; lesnichy and p-s-lesnichy; yeliseyev and g-p-yeliseyev; grigoryev and m-g-grigoryev; golikov and v-a-golikov; vorobyev and g-i-vorobyov.
+- The name tags gomulka-wladyslaw and gomu-ka-w-adys-aw both stand in the calendar.
