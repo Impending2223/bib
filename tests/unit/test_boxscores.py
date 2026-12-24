@@ -76,3 +76,26 @@ def test_a_presidents_requests_faults(monkeypatch):
     monkeypatch.setattr(boxscores, "load", lambda: {k: bad})
     got = " | ".join(m for _, m in boxscores.problems())
     assert "five marks" in got and "a letter of" in got and "come to 4 and 1" in got
+
+
+def test_a_table_by_state(monkeypatch):
+    D = {"congress": 86, "date": "1960-09-16", "card": "w.cq", "issue": "1960-09-16", "page": 1590, "name": "Aid by State",
+         "unit": "thousands of dollars", "groups": [{"name": "Aid", "columns": ["Share, %", "New"]}, {"name": "Both", "columns": ["All"]}],
+         "total": [None, 5, 9], "states": {"Alabama": [80, 5, 1200], "Alaska": [50.5, 0, 9]}}
+    monkeypatch.setitem(boxscores._C, "d", {"1960-09-16-states": D})
+    h = boxscores.block("1960-09-16-states")
+    assert "1,200" in h and ">–<" in h and "50.5" in h and boxscores.title("1960-09-16-states") == "Aid by State"
+    assert ["column 3" in p[1] for p in boxscores.problems()] == [True]
+    D["over"] = {2: 1200}
+    assert boxscores.problems() == []
+
+
+def test_a_request_of_two_messages_and_one_that_congress_not_act(monkeypatch):
+    D = {"congress": 86, "date": "1960-09-01", "card": "w.cq", "issue": "1960-09-09", "page": 1549, "president": "Eisenhower", "total": [2, 1],
+         "messages": {"B": {"name": "Budget message", "date": "1960-01-18"}, "M": {"name": "Veto", "date": "1960-06-30"}},
+         "subjects": [{"name": "Pay", "requests": [{"ask": "No raise", "inaction": True, "from": ["B", "M"], "acts": "yyyyy"},
+                                                   {"ask": "A cut", "acts": "....."}]}]}
+    monkeypatch.setitem(boxscores._C, "d", {"1960-09-01-requests": D})
+    assert boxscores.problems() == []
+    h = boxscores.block("1960-09-01-requests")
+    assert "No raise#" in h and "Budget message, Jan.&nbsp;18; Veto, June&nbsp;30" in h
