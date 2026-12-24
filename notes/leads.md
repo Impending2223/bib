@@ -5905,3 +5905,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - cal.1961-08-05.testing: the McCloy draft of July 28 on disarmament (FRUS 1961-63, XXV, doc. 177, n.4, "presumably"); FRUS 1961-63, VII, for the text.
 - cal.1961-08-05.berlin-and-vienna-11: the Acheson report on Berlin strategy, FRUS 1961-63, XIV, doc. 89 (XXV, doc. 177, n.8), and Secto 18 of Aug. 7, 762.00/8-761 (n.7), not read.
+
+## FRUS documents of Aug. 7-9, 1961 (`notes/frus-reading/1961-08-3.tsv`; frus-1961-08-3-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-3-sonnet.md)
+
+### Foreign
+- Telegram 117 from Montevideo, Aug. 9, 1961, the text of the Tragen-Cox memorandum on Venezuela (FRUS 1961-63, XII, doc. 21 n.2; cal.1961-06-12.latin-america-venezuela).
+- The memorandum of Kennedy and Balewa, July 25, 1961, printed in FRUS 1961-63, XXI (XX, doc. 94 n.2; cal.1961-07-25.nigeria).
+
+### National
+- Seaborg, *Kennedy, Khrushchev and the Test Ban*, 71-76, on test readiness after the Aug. 8 NSC meeting (VII, doc. 53 nn.0, 3; cal.1961-08-08.testing-10).
+- Seaborg to Bundy, Aug. 10, 1961, printed in the VII-IX microfiche supplement (VII, doc. 53 n.3; cal.1961-08-10.testing-2).
