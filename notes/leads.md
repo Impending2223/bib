@@ -4775,3 +4775,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXIV, doc. 334: the body of NIE 75/76-67 is not printed (CIA, Job 79-R01012A).
 - XXI, doc. 438: State telegrams 181932 and 182453 (doc. 436), Washington's comments on the Yemen mediation.
 - XXXI, doc. 145 n.3: doc. 51, the Ecuadorean President's statements.
+
+## FRUS documents of May 1-3, 1967 (frus-1967-05-1, Dec. 24, 2026)
+
+- XIV, 212 n.6 dates Rusk's talk with Dobrynin Jan. 5, 1967; cal.1967-01-04.vietnam has a Rusk–Dobrynin talk of Jan. 4. See V, doc. 7 n.2.
+- XXX, 256: McConaughy dates his talk with Chiang Ching-kuo Apr. 20, the note (n.3) Apr. 28; see Taipei telegram 3390 (cal.1967-05-02.taiwan).
+- XXIX, pt. 1, 116: date the Samsong (Samsung) saccharin scandal.
+- XXIX, pt. 1, 116: identify "George Paek" and "Madam Pak" (their rows in `sources/people.yaml` carry the letter's forms only); "KCP" may be Kim Jong-pil's initials (from memory, unchecked).
+- V, 158 and XXVII, 205: the parts FRUS does not print are in Pike, The Bunker Papers, 1–7 ([[w.bunker-papers]]), and in Central Files, POL 27 VIET S.

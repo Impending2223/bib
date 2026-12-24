@@ -20,6 +20,10 @@ Entries with no place, the record giving none: cal.1967-05.soviet-union (the Wal
 
 Checked from the page before handing in: all 20 documents printed again whole beside their lines; 30 entries mended and 3 parts added by splitting (India, the Geneva report, the Ecuador conversation), plus one clause (the 1965 end of the malaria program).
 
+## Merger's preparation (Dec. 24, 2026)
+
+The patch now holds 71 adds: cal.1967-05-17.middle-east-yemen-2 became words and a Check on the tree's cal.1967-05-17.middle-east-yemen; cal.1967-05-23.trade-2 was split off for the rest of the President's remarks. The "already entered" rows below are now cited on those entries (C10). Tagged on held keys: kayyali, c-m-maclehose, m-n-f-stewart. The rows galeb-kayali and macklehose are to come out of sources/people.yaml.
+
 ## Passed over
 
 | page | date | unit | ground |

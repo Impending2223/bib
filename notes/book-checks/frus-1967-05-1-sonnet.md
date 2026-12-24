@@ -45,11 +45,11 @@ How the list was made: from the check against the page, each document's dated un
 
 - XIV, 212 n.6 dates Rusk's talk with Dobrynin Jan. 5, 1967; cal.1967-01-04.vietnam has a Rusk–Dobrynin talk of Jan. 4. See V, doc. 7 n.2.
 - XXX, 256: McConaughy dates his talk with Chiang Ching-kuo Apr. 20, the note (n.3) Apr. 28; see Taipei telegram 3390 (cal.1967-05-02.taiwan).
-- XXIX, pt. 1, 116: date the Samsong (Samsung) saccharin scandal; identify "KCP" and Madam Pak.
+- XXIX, pt. 1, 116: date the Samsong (Samsung) saccharin scandal.
+- XXIX, pt. 1, 116: identify "George Paek" and "Madam Pak" (their rows in `sources/people.yaml` carry the letter's forms only); "KCP" may be Kim Jong-pil's initials (from memory, unchecked).
 - V, 158 and XXVII, 205: the parts FRUS does not print are in Pike, The Bunker Papers, 1–7 ([[w.bunker-papers]]), and in Central Files, POL 27 VIET S.
 - Unprinted records named by the volumes stand under "To check:" in the entries and in `inbox/witnesses/2026-12-23-frus-1967-05-1-sonnet.yaml`.
 
 ## People rows added (`sources/people.yaml`)
 
-tedla-bairu, george-paek, madam-pak, yi-pom-sok, yu-chin-san, so-min-ho, larry-eagleburger
-- XXIX, pt. 1, 116: identify "George Paek" and "Madam Pak" (their rows in `sources/people.yaml` carry the letter's forms only); "KCP" may be Kim Jong-pil's initials (from memory, unchecked).
+tedla-bairu, george-paek, madam-pak, yu-chin-san, so-min-ho, larry-eagleburger. Yi Pom-sok is tagged `yi-pom-suk`, the FRUS key.
