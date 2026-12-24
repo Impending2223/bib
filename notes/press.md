@@ -157,6 +157,11 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-27 | *Die Welt* | article, pp. 1-2 | Mende for ambassadorial talks between Bonn and Moscow | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
+1961-11-22 | *New York Herald Tribune* | article (Joseph Newman) | the United States mouse-trapped on the test talks | FRUS 1961-63, VII, doc. 98 | frus-1961-11-9
+1961-11-22 | a morning paper (not named) | column (Alsop) | de Gaulle, as Kennedy and Adenauer discuss it | FRUS 1961-63, XIV, doc. 221 | frus-1961-11-9
+1961-11-24 | *Washington Evening Star* | article (Earl Voss) | the United States urges Diệm to broaden his government | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Washington Post* | interview (Vũ Văn Thái) | critical of Diệm | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Thoi Bao* (Saigon) | editorial | Nolting's démarche infringes sovereignty | FRUS 1961-63, I, doc. 276, n.2 | frus-1961-11-10
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
 1968-09 | *Washington Post* | story | Agnew's "fat Jap", at the foot of a story | Witcover, *Resurrection of Richard Nixon*, 387-88
 1968-09 | *Ripon Forum* | editorial (Hatfield) | Nixon's "honorable peace": voters not to vote "with their fingers crossed" | Witcover, *Resurrection of Richard Nixon*, 407-08
@@ -195,3 +200,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
 1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
 1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6
+1964-03-02 | *Pravda* | article | a story on the Romanian leaders' visit to China | FRUS 1964-68, XVII, doc. 140 n.3 | frus-1964-03-2
+1964-03 | Romanian press | reports | first talks in Peking held in a "friendly atmosphere"; the sightseeing after | FRUS 1964-68, XVII, doc. 140 | frus-1964-03-2
+1964-03 | Madrid press | dispatches | on Spain's trade with Cuba, referred to by Alexis Johnson | FRUS 1964-68, XII, doc. 178 | frus-1964-03-2
+1964-03-19 | *The New York Times* | article (Tad Szulc) | Mann at a closed session of the ambassadors' conference; Humphrey's and Morse's reported reaction | FRUS 1964-68, XXXI, doc. 10 | frus-1964-03-2
+1964-03-10 | *The New York Times*, *The Washington Post* | reports | an agreement with Panama on relations and new-treaty talks is near | FRUS 1964-68, XXXI, doc. 397 | frus-1964-03-3
+1964-03 | Pakistani press | comment | constant attacks on the United States | FRUS 1964-68, XXV, doc. 23 | frus-1964-03-3
+1961-12-06 | *Pravda* | editorial | underplays the 22nd Congress, by Kennan's reading | [FRUS 1961–63, XIV, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v14/d246) | frus-1961-12-9
