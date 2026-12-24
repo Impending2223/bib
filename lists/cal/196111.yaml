@@ -4972,6 +4972,12 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-vol 54 n.2, 68 n.1: 1'
         - 'w.akten-zur-auswartigen-politik no. 11, 85 n.73: 2'
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-vol]], 54 n.2, 68 n.1; [[w.akten-zur-auswartigen-politik]], no; [[w.gaulle-discours-et-messages-3]], chronology, 1961. 11, 85 n.73.'
+        theirs: '[[w.gaulle-discours-et-messages-vol]], 54 n.2, 68 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.aapd-1963]], no. 21, 69 n.9.'
+        base: '[[w.gaulle-discours-et-messages-vol]], 54 n.2, 68 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1961.'
+        from: git merge lists/cal/196111.yaml
   - id: cal.1961-11-08.law-of-the-sea
     when: Nov. 8
     date: '1961-11-08'

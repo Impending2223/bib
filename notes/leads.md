@@ -5591,3 +5591,29 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - No notes of the meetings with Johnson of Feb. 10 and Feb. 11 (V, docs. 54 n.2, 57 n.5; `cal.1967-02-10.vietnam-sunflower-10`, `cal.1967-02-11.vietnam-sunflower-13`): the Johnson Library, Tom Johnson's and Jim Jones's notes.
 - No other record of Wheeler's talk with McNamara (V, doc. 62 n.2; `cal.1967-02-11.vietnam-air-war-6`).
 - The action program and the overt suggestions Talbot says follow: not declassified or not found (XVI, doc. 255; `cal.1967-02-11.greece`); Papakhelas, The Rape of Greek Democracy, pp. 276-281, not read.
+## AAPD 1963, nos. 1-33 of order 1, Jan. 4-19 (aapd-1963-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1963-1-sonnet.md)
+- Records not yet read, named by the notes: Abteilung II (II 7), VS-Bd. 1344; Abteilung 7 (AB-700), VS-Bd. 5 and 23; Abteilung I, VS-Bd. 136; Referat II A 1, Bd. 185 (the East-West postal letters).
+- DzD IV/9 for Amrehn's statement of Jan. 17 (p. 91 n.3); Bulletin 1963, 69 f. (p. 63 n.6).
+- Brandt's documentation of Jan. 23 on the planned meeting with Khrushchev ([[w.dzd-iv-9]]).
+- Krone's diary of Jan. 1963, on the Chancellor and the meeting.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 276-306 (order 1; aapd-1961-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-10-sonnet.md)
+### Foreign
+- FRUS 1961-63, XIV, docs. 120-130 (doc. 129, the Aug. 26 meeting; doc. 130, Rusk and Grewe) and the Microfiche Supplement, doc. 146 (the instruction to Norstad, Aug. 28): not read.
+- DBPO III/VI, nos. 223, 296, 309 and 320: not read.
+- DDF 1961, II, the French record for Aug. 16-29: not read.
+- AAPD 1961, docs. 286, 289, 290 and 299 are outside this list.
+## Documents diplomatiques français 1960, tome I, nos. 257-278 (order 1; ddf-1960-1k, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1k-sonnet.md)
+### National
+- Alphand, dispatch 1557/EU, June 16, 1960, on Kennedy (p. 839): `cal.1960-06-16.elections-1960-nomination-2`.
+### Foreign
+- L'Année politique 1960 for Fort-Lamy (p. 351), the independence talks (pp. 359-360), the Six and the Seven (pp. 500-504), the Soviet and Chinese polemic (pp. 510-511).
+- Records not reproduced: Rabat telegrams 2906-2910 and 3087-3089; Moscow telegrams 408-410, 756-763 and 2411-2414; Quai d'Orsay telegrams 3430-3431 and 3444-3449; the Europe direction's note of Nov. 23, 1959.
+- Bangkok dispatch 143/AS-O, June 28 (printed as no. 306, not this run's).
+- Papua New Guinea, self-government in 1973 and independence on Sept. 16, 1975 (p. 798 n.1): outside the span.
+- Junot, the French deputy of the letter in The Times of May 24, 1960: the forename (`cal.1960-05-24.european-community`; the Assemblée nationale's notices).
+## Documents diplomatiques français 1960, tome I, nos. 279-309 (order 1; ddf-1960-1l, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1l-sonnet.md)
+- Chambon's despatch 166 of Feb. 1, 1960, summarised only in p. 873 n.1: its text is in the French archives (cal.1960-02-01.vietnam-diplomacy).
+- The year of *Nhan Dan*'s second article on American support to France in Algeria (no. 290, p. 879) (cal.1960-06-23.vietnam-diplomacy-4).
+- To settle: whether the Izvestia words of June 2 (p. 904 n.4) are in the June 4 editorial Dejean names (cal.1960-06-02.soviet-union-2).
+- Klein, the Argentine finance minister, Ceballos, Solar Dorrego and Lourie: the forenames (the volume's index gives none).
+- Records not reproduced: the unprinted telegrams and despatches the notes name, registered in the witness file.
