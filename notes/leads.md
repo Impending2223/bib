@@ -3862,3 +3862,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - The telegrams, letters and memoranda that the documents' footnotes name are witness rows, unread (`sources/witnesses/`, from `notes/frus-reading/1961-06-3.tsv`).
 - X, doc. 227: Appendix B of the Lemnitzer estimate, the list of second- and third-line Cuban leaders, is not printed (cal.1961-06-08.cuba-2).
+
+## *Cankao xiaoxi*, Feb. 23-24, 1960 (patch `2026-12-23-ckxx-1960-02-23-sonnet`; merger's copy, Dec. 24, 2026)
+
+- cal.1960-02-19.china-2 to china-5 (Parsons at Milwaukee): the address in full, to be read in the Department of State Bulletin; Cankao prints a digest.
+- cal.1960-02-22.india (Nehru in the Lok Sabha): the Lok Sabha Debates of Feb. 22, 1960.
+- cal.1960-02-19.taiwan (the joint warning): the United Commentary 联合评论 of Kowloon, Feb. 19, 1960, for the full text and all the signers.
+- cal.1960-02-08.defense-8 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
+- cal.1960-01-16.congress-3 and -4: the Harvard study "Ideology and Foreign Affairs" in the Senate Foreign Relations Committee's print.
