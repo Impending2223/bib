@@ -86,14 +86,15 @@ entries:
     when: June 1
     date: '1967-06-01'
     thread: vietnam-air-war
-    c: 'Helms to McNamara, the CIA''s reply to "Bombing Options," memorandum 196752/67, "Alternative Programs for Bombing North Vietnam": "we do not believe that any of the programs presented in your memorandum is capable of reducing the flow of military and other essential goods sufficiently to affect the war in the South or to decrease Hanoi''s determination."'
-    n: '[[w.gibbons-u-s-government-and]], IV, 653–54. To check: Helms to McNamara, letter, June 1, 1967, with CIA memorandum 196752/67, "Alternative Programs for Bombing North Vietnam", Warnke Papers, McNaughton Files, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 654 n.109). See [[cal.1967-05-20.vietnam-air-war-3]]. Names: Helms, McNamara.'
+    c: 'Helms to McNamara, the CIA''s reply to "Bombing Options," memorandum 196752/67, "Alternative Programs for Bombing North Vietnam": "we do not believe that any of the programs presented in your memorandum is capable of reducing the flow of military and other essential goods sufficiently to affect the war in the South or to decrease Hanoi''s determination."{1} He notes the draft memorandum''s two options differ in pilot and aircraft losses and effect on the Communist bloc, but neither would significantly curtail or deter Hanoi''s aggression or its ability to keep or raise the insurgency.{2}'
+    n: '[[w.gibbons-u-s-government-and]], IV, 653–54; [[w.foreign-relations-of-the]], [FRUS 1964–68, V, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v05/d180) (n.1). To check: Helms to McNamara, letter, June 1, 1967, with CIA memorandum 196752/67, "Alternative Programs for Bombing North Vietnam", Warnke Papers, McNaughton Files, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 654 n.109). See [[cal.1967-05-20.vietnam-air-war-3]]. Names: Helms, McNamara.'
     src:
-      c: 99928e98
+      c: 363e8974
       rows:
-        - 'w.gibbons-u-s-government-and IV, 653–54: all'
-        - 'w.gibbons-u-s-government-and IV, 654 n: all'
-        - 'via x.1967-06-01.helms-to-mcnamara-letter-june-1: all'
+        - 'w.gibbons-u-s-government-and IV, 653–54: 1'
+        - 'w.gibbons-u-s-government-and IV, 654 n: 1'
+        - 'via x.1967-06-01.helms-to-mcnamara-letter-june-1: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d180: 2'
     tags: [name:helms-richard, name:mcnamara-robert-s, a:polity:drv, a:place:hanoi]
     time_range:
       - 1967-06-01T13:00Z
@@ -215,6 +216,25 @@ entries:
     c: Fowler answers Schiller's Apr. 21 letter, after drafts of May 10 and May 29, and writes the same day to Colombo, Italy's Treasury minister.
     n: 'Deming''s memorandum to McCloy, May 17, 1967, [FRUS 1964–68, VIII, doc. 124](https://history.state.gov/historicaldocuments/frus1964-68v08/d124) n.3. The order: after [[cal.1967-04-21.economy-gold]], the reply answers it. FRUS n.3; the letter is doc. 126. Made public: FRUS 1964–68, VIII (1998). See [[cal.1967-04-21.economy-gold]]. Names: Fowler, Schiller, Colombo. Check: the place.'
     tags: [name:fowler-henry-h, name:schiller-karl, name:colombo-emilio]
+  - id: cal.1967-06-01.saudi-arabia
+    when: By June 1
+    date: '1967-06-01'
+    thread: saudi-arabia
+    also: [middle-east-six-day-war]
+    follows:
+      - cal.1967-05-25.saudi-arabia
+    c: Yamani tells Aramco he has conveyed Eugene Rostow's message to the King. In his view the U.A.R. and Syria can handle Israel, so efforts at restraint do not matter, and even if Saudi Arabia had an interest in keeping the Gulf of Aqaba open, it could not say so.
+    n: '[FRUS 1964–68, XIX, doc. 56](https://history.state.gov/historicaldocuments/frus1964-68v19/d56) (n.3: telegram 206646 to Jidda, June 1). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-25.saudi-arabia]]. Names: Yamani, Rostow, Faisal. Check: the day; the King taken as Faisal.'
+    tags: [name:yamani-ahmad-zaki, name:rostow-eugene, name:faisal-ibn-abd-al-aziz-al-saud, ok:fields-place]
+  - id: cal.1967-06-01.middle-east-six-day-war-3
+    when: June 1
+    date: '1967-06-01'
+    place: washington
+    thread: middle-east-six-day-war
+    also: [united-nations]
+    c: Read sends Rusk a memorandum on the background of Goldberg's May 24 statement in the Security Council.
+    n: '[FRUS 1964–68, XIX, doc. 60](https://history.state.gov/historicaldocuments/frus1964-68v19/d60) (n.5). Made public: FRUS 1964–68, XIX (2004). To check: Read to Rusk, June 1, 1967, Central Files, POL 27–14 ARAB–ISR (cited by FRUS 1964–68, XIX, doc. 60 n.5). See [[cal.1967-05-24.middle-east-six-day-war-10]]. Names: Read, Rusk, Goldberg.'
+    tags: [name:read-benjamin-h, name:rusk-dean, name:goldberg-arthur-j]
   - id: cal.1967-06-02.vietnam
     when: June 2–3
     date: '1967-06-02'
@@ -1791,6 +1811,15 @@ entries:
     c: The Senate confirms Oliver as Assistant Secretary of State for Inter-American Affairs.
     n: '[FRUS 1964–68, XXXI, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v31/d43) (n.3). See [[cal.1967-05-24.latin-america]]. Names: Oliver.'
     tags: [name:oliver-covey-t]
+  - id: cal.1967-06-08.health
+    when: June 8
+    date: '1967-06-08'
+    place: washington
+    thread: health
+    also: [foreign-aid]
+    c: Rusk approves a memorandum recommending that Johnson sign the Declaration and let Rusk tell Wilson, Japan's Prime Minister and leaders of several smaller countries that Johnson hopes they will join him.
+    n: '[FRUS 1964–68, XXXIV, doc. 289](https://history.state.gov/historicaldocuments/frus1964-68v34/d289) (n.7: Tab A, not printed). Made public: FRUS 1964–68, XXXIV (1999). To check: Rusk to Johnson, June 8, 1967, Central Files, SOC 13 (cited by FRUS 1964–68, XXXIV, doc. 289 n.7). Names: Rusk, Johnson, Wilson.'
+    tags: [name:rusk-dean, name:johnson-lyndon-b, name:wilson-harold]
   - id: cal.1967-06-09.middle-east
     when: June 9
     date: '1967-06-09'
@@ -4282,6 +4311,16 @@ entries:
     c: 'Brezhnev''s jottings for the plenum speech: the Politburo takes up army matters almost daily; reckon with West German revanchism, Vietnam and China''s position; the fight at the United Nations and Kosygin''s speech there; Johnson seeks a meeting; a new outbreak not ruled out; vigilance and discipline; plans, military-strategic too, to be looked at again.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 230–32 (№ 60), 284 nn.215–216. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kosygin, Johnson.'
     tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:johnson-lyndon-b, vis:only:ussr]
+  - id: cal.1967-06-20.atomic-power
+    when: June 20
+    date: '1967-06-20'
+    thread: atomic-power
+    also: [foreign-aid]
+    follows:
+      - cal.1967-03-23.atomic-power
+    c: 'Weinberg to AID Administrator Bell: the AEC''s study of the credibility and economics of Hammond''s proposal is under way, no conclusions yet, the trend positive; nuclear people, skeptical at first, now take it far more seriously for recent advances in desalting the sea; Seaborg and Ramey show interest in agro-industrial complexes in several recent speeches.'
+    n: '[FRUS 1964–68, XXXIV, doc. 161](https://history.state.gov/historicaldocuments/frus1964-68v34/d161). Made public: FRUS 1964–68, XXXIV (1999). To check: Weinberg to Bell, June 20, 1967 (cited by FRUS 1964–68, XXXIV, doc. 161). See [[cal.1967-03-23.atomic-power]]. Names: Weinberg, Bell, Hammond, Seaborg, Ramey. Check: Bell''s office that day, as the note gives it.'
+    tags: [name:alvin-weinberg, name:bell-david-e, name:r-philip-hammond, name:seaborg-glenn-t, name:ramey-james-t, ok:fields-place]
   - id: cal.1967-06-21.economy-debt-limit
     when: June 21
     date: '1967-06-21'
@@ -4929,6 +4968,14 @@ entries:
     c: 'Luodaozhuang 罗道庄, Peking 北京. Peng Dehuai 彭德怀 writes his historical autobiography, rising at two or three in the morning and writing until 10:30 at night, his midday rest and half hour''s airing dropped: over nine hours a day, at most thirteen.'
     n: '[[w.peng-dehuai-nianpu]], 805–806. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, ok:fields-time, a:place:peking]
+  - id: cal.1967-06-24.foreign-aid
+    when: June 24
+    date: '1967-06-24'
+    place: washington
+    thread: foreign-aid
+    c: Rusk names Robert F. Woodward interim director of the Water for Peace Office.
+    n: '[FRUS 1964–68, XXXIV, doc. 159](https://history.state.gov/historicaldocuments/frus1964-68v34/d159) (n.2). To check: Department of State Press Release 168, July 28, 1967 (cited by FRUS 1964–68, XXXIV, doc. 159 n.2). See [[cal.1967-05-25.foreign-aid]]. Names: Rusk, Woodward. Check: the day, June 24 by the note, which cites a release of July 28.'
+    tags: [name:rusk-dean, name:woodward-robert-f]
   - id: cal.1967-06-25.opinion
     when: June 25
     date: '1967-06-25'

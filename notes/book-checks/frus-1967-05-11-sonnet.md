@@ -22,7 +22,11 @@ No calendar entry cited any of the 17 documents before this patch. One existing 
 
 ## Register rows added (`sources/people.yaml`)
 
-pinchas-sapir, gough-whitlam, john-tsouderos, mohammed-bin-faisal, donald-a-wehmeyer, yuli-daniel, owens (apart from the three Owens already held). Check: Sapir's, Whitlam's and Daniel's first names are not in the documents. "Walsh" (initialed for Rusk, XIX docs. 111, 112) is tagged walsh-john-p: Check, the documents give the surname alone.
+john-tsouderos, mohammed-bin-faisal, owens (apart from the three Owens already held). Tagged with held keys instead, the reader's rows to come out at the merge: pinchas-sapir (sapir-pinhas), gough-whitlam (whitlam-gough), donald-a-wehmeyer (wehmeyer-donald-a), yuli-daniel (daniel). "Walsh" (initialed for Rusk, XIX docs. 111, 112) is not tagged: XIX's list of persons has John C. Walsh, Deputy Executive Secretary; the series' key is walsh-john-p.
+
+## Merger (before the merge)
+
+The May 28 press conference of Nasser (XIX doc. 114) is added to cal.1967-05-28.middle-east-six-day-war-5 (the May 30 list's run) instead of a new entry. Three long lines split: cal.1967-05-31.soviet-union-5 and -6, cal.1967-05-31.middle-east-six-day-war-31. APP's page for the June 1 Remarks of Welcome opened for its title and date.
 
 ## Passed over
 
@@ -33,7 +37,6 @@ Made by setting each document and footnote beside the entries.
 | all | May 31 | classification, distribution, file numbers, telegram numbers, transmission copies ("sent for info only", copies to posts) | C9 (form and transmission, not units) |
 | XIX 110 n.1, n.3 | May 31 | Proctor, who prepared the notes of the two calls (the form of the record) | C9 |
 | XIX 115 n.1 | May 31 | Read's covering memorandum of the report, adding nothing (the sending itself is in the note of the entry) | C10, covering |
-| XIV 217 | undated | the volume's plan of where the messages and discussions are printed | C10, outside the brief (the edition's own account) |
 
 ## Leads (C32)
 

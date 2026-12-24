@@ -17,7 +17,7 @@ No calendar entry cited any of the 30 documents before this patch, so there was 
 - XXXI, 483's May 19 request for the Peru loan is cal.1967-05-19.latin-america-peru (frus-1967-05-6); XXXI, 484's four conditions are added to it (the loan request is entered).
 - Rusk's May 28 message to Gromyko is cal.1967-05-28.soviet-union (frus-1967-05-6, known there only by name): XIX, 90's substance is added to it, which settles that entry's "Check:" on its content.
 
-The two add-words ops wait on those patches (deferred if this one merges first).
+Merger's preparation: the Gromyko message's thin entry is rewritten (an edit), its legal argument and appeal split out as parts of it; V, 186's Friday talk with Thiệu is added to cal.1967-05-26.vietnam-elections (frus-1967-05-8), not told again; cal.1967-05.vietnam is corrected to May 22–June 3 from V, 185 n.1. Lines were set against the text and mended.
 
 ## Passed over
 

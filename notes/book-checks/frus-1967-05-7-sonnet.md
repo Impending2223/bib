@@ -16,6 +16,10 @@ New people rows: miles-copeland, jacques-freymond, roger-gallopin, dal, lattu, m
 
 Places and times are set only where the record gives them. No place: Rusk with Matsas, the Wilson-Eshkol letters, U Thant at the correspondents' luncheon, Israel's Cabinet decision and the three desalting letters. 89 entries have no time: the record gives only the day.
 
+## Merger's preparation (Dec. 24)
+
+Lines were set against the text and mended. cal.1967-05-11.middle-east became words and a cite on cal.1967-05-11.united-nations; May 13 (cal.1967-05-13.united-nations) and Dec. 16, 1964 (cal.1964-12-16.middle-east) added; seven long lines split. Rows jacques-freymond and roger-gallopin give way to the FRUS keys.
+
 ## Passed over
 
 Rows made by going through each document's units and footnotes against the lines.
@@ -25,7 +29,7 @@ Rows made by going through each document's units and footnotes against the lines
 - XIX, 32 and n.2-4, Nov. 13-24, 1956, Hammarskjold's exchanges with Egypt, the aide-memoire and resolution 1121: outside the span (the Secretary-General's view told in Goldberg's line).
 - XIX, 32 and n.6, Feb. 11 and 17, and Mar. 1, 1957, the aide-memoire to Eban and Lodge's statement: outside the span.
 - XIX, 32 and n.4, Mar. 15, 1957, the memorandum to Hammarskjold: outside the span; the volume prints none of its text.
-- XXII, 203 n.3, July 1966, Johnson's letter to the Shah: already entered or to be read with its own document (XXII, 158), told here as recalled.
+- XXII, 203 n.3, July 1966, Johnson's letter to the Shah: already in the calendar at cal.1966-07-20.middle-east-iran-arms; the recollection is told in cal.1967-05-22.middle-east-iran-arms-4.
 - XXII, 203, the Iran treaty of 1907: outside the span.
 - XIX, 48, items 7 and 8 ("Noted", "Not resolved"): no unit, the text gives nothing of them.
 - Drafting, clearance, approval, distribution and receipt lines of the telegrams: C9 (approvals that change or make an act are told).

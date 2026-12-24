@@ -5745,3 +5745,19 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - VIII, 124, nn.7-8: Margaret de Vries, *The International Monetary Fund, 1966-1971*, I, 132-33, and II, 15-29, the two outlines of Feb. 1967 (cal.1967-02-28.economy-gold).
 - XXX, 262, n.3: "Hong Kong: Guidelines for Policy and Operations," Nov. 1962, Policy Guidelines, Lot 67 D 396 (cal.1962-11.hong-kong).
 - XII, 131, n.3: 18 UST 1268, the U.S.-Italian science agreement of June 19, 1967 (cal.1967-06-19.italy).
+## FRUS documents of May 21-23, 1967 (frus-1967-05-7, Dec. 24, 2026)
+- Unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+- XIX, 39: the President's Daily Brief of May 23, one page not declassified (cal.1967-05-23.middle-east-six-day-war-8).
+- XXXIV, 228: the full names of Lattu, Harway and Rogers (the Biographic Register).
+- XIX, 50: "Ambassador Dal," and telegram 199747, not found.
+- The DRV's statement of May 21 on the demilitarized zone: its words, *Current Documents*, 1967, 936-938, or *Nhân Dân* (cal.1967-05-21.vietnam-hanoi).
+- Nasser's speech at Bir Gafgafa: FBIS Daily Report, May 23, for his words on Eilat.
+
+## FRUS documents of May 24-25, 1967 (frus-1967-05-8, Dec. 24, 2026)
+
+- XXI, 448: the list of Yemen gas attacks rests on press and royalist reports and unnamed Red Cross and intelligence information; the Red Cross record of the May 1967 attacks would settle the casualties (cal.1967-05-11.middle-east-yemen ff.).
+- XIX, 61: the Israeli intelligence estimate of May 25 is not printed: the Johnson Library copy and Israeli records (cal.1967-05-25.middle-east-six-day-war-8).
+- XIX, 62: Wilson, *The Chariot of Israel* (1971), 329-361, for the Cabinet of May 25 and the talk with Eban, and the day the first-strike remark was made (cal.1967-05-24.middle-east-six-day-war-11).
+- XIX, 63: Eban, *An Autobiography*, 348-350, and *Personal Witness*, 382-383, for the talk with Rusk at 5 p.m. May 25.
+- XIX, 64: the memoranda of the working dinner and of Eban's private talk with Eugene Rostow are not printed (RG 59, POL ISR-US; NSF, Middle East Crisis, Vol. II).
+- XXXIV, 289: the list of the further 25 countries asked to sign the Declaration (Tab C, not printed).
