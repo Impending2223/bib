@@ -1341,14 +1341,21 @@ entries:
     date: '1967-06-06'
     thread: middle-east-six-day-war
     also: [egypt]
-    c: Egypt, Syria, Iraq, Algeria, Sudan and Yemen break relations with the United States, June 6–7 (Check the list).{1}
+    c: Egypt, Syria, Iraq, Algeria, Sudan and Yemen break relations with the United States, June 6–7 (Check the list).{1} Algeria announces its break June 6, accusing the United States of aiding Israel.{2}
     n: '[[w.drea-mcnamara-clifford-and-the-2011]], 443 (the breaks, "from Mauritania to Iraq"; no day); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967, puts under that day six Arab states'' break with the United States and Britain; [[w.buchanan-greatest-comeback]], 163 (relations severed). To check: Cairo to State, msgs 8586 and 8597, June 6, 1967, Cable files, OSD Historical Office (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 443 n.62). Check: Drea lists Algeria, Egypt, Iraq, Mauritania, Syria, Sudan and Yemen (443 n.). Check: the days, which rest on the line this entry was split from. See [[cal.1967-06-06.middle-east]].'
     src:
-      c: e492318d
+      c: 46abe894
       rows:
         - 'w.drea-mcnamara-clifford-and-the-2011 443: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, June 10, 1967: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d35: 2'
     tags: [polity:dz, polity:sd, a:polity:uar, a:polity:sy, a:polity:iq, a:polity:dz, a:polity:sd, a:polity:ye, a:polity:us]
+    conflict:
+      - field: n
+        ours: '[[w.drea-mcnamara-clifford-and-the-2011]], 443 (the breaks, "from Mauritania to Iraq"; no day); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967, puts under that day six Arab states'' break with the United States and Britain; [[w.buchanan-greatest-comeback]], 163 (relations severed). To check: Cairo to State, msgs 8586 and 8597, June 6, 1967, Cable files, OSD Historical Office (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 443 n.62). Check: Drea lists Algeria, Egypt, Iraq, Mauritania, Syria, Sudan and Yemen (443 n.). Check: the days, which rest on the line this entry was split from. See [[cal.1967-06-06.middle-east]].'
+        theirs: '[FRUS 1964–68, XXIV, doc. 35](https://history.state.gov/historicaldocuments/frus1964-68v24/d35). [[w.drea-mcnamara-clifford-and-the-2011]], 443 (the breaks, "from Mauritania to Iraq"; no day); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967, puts under that day six Arab states'' break with the United States and Britain. To check: Cairo to State, msgs 8586 and 8597, June 6, 1967, Cable files, OSD Historical Office (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 443 n.62). Check: Drea lists Algeria, Egypt, Iraq, Mauritania, Syria, Sudan and Yemen (443 n.). Check: the days, which rest on the line this entry was split from. See [[cal.1967-06-06.middle-east]].'
+        base: '[[w.drea-mcnamara-clifford-and-the-2011]], 443 (the breaks, "from Mauritania to Iraq"; no day); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 10, 1967, puts under that day six Arab states'' break with the United States and Britain. To check: Cairo to State, msgs 8586 and 8597, June 6, 1967, Cable files, OSD Historical Office (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 443 n.62). Check: Drea lists Algeria, Egypt, Iraq, Mauritania, Syria, Sudan and Yemen (443 n.). Check: the days, which rest on the line this entry was split from. See [[cal.1967-06-06.middle-east]].'
+        from: git merge lists/cal/196706.yaml
   - id: cal.1967-06-06.middle-east-six-day-war-6
     when: June 6
     date: '1967-06-06'
@@ -1368,6 +1375,15 @@ entries:
     c: 'De Gaulle to Georges Wormser, banker, on his *Georges Mandel*: the politician well explained, and the trials and weaknesses of the Third Republic between the wars; it completes the triptych with his *Gambetta dans les tempêtes* and *La République de Clemenceau*.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], June 6, 1967, to Georges Wormser, and 1967 n.63. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Wormser, Mandel.'
     tags: [name:de-gaulle-charles, name:georges-wormser, name:georges-mandel, ok:name-untagged]
+  - id: cal.1967-06-06.africa-algeria-morocco
+    when: June 6
+    date: '1967-06-06'
+    place: washington
+    thread: africa-algeria-morocco
+    also: [middle-east-six-day-war]
+    c: As Algeria breaks relations, Palmer tells Guellal the U.S. will treat the break strictly reciprocally and expects full protection of Americans and their property; he denies any U.S. aggression and says every effort was made to deal with the Near East with the "greatest impartiality".
+    n: '[FRUS 1964–68, XXIV, doc. 35](https://history.state.gov/historicaldocuments/frus1964-68v24/d35). Made public: FRUS 1964–68, XXIV (1999). To check: telegram 208730 to Algiers, June 6, 1967 (cited by FRUS 1964–68, XXIV, doc. 35). See [[cal.1967-06-06.middle-east-six-day-war-5]]. Names: Palmer, Guellal.'
+    tags: [name:palmer-joseph-ii, name:guellal-cherif]
   - id: cal.1967-06-06.soviet-union-leadership
     when: June 6
     date: '1967-06-06'
@@ -2231,6 +2247,16 @@ entries:
     n: 'FRUS 1964–68, XIX, doc. [252](https://history.state.gov/historicaldocuments/frus1964-68v19/d252). The order: after [[cal.1967-06-10.middle-east-six-day-war]], the message''s words ("I have your last message"). See [[cal.1967-06-10.middle-east-six-day-war]]. Names: Johnson, Kosygin, Nasser, Bull.'
     tags: [name:johnson-lyndon-b, name:kosygin-aleksei, name:nasser-gamal-abdel, name:bull-odd, a:polity:il, a:place:damascus]
     time_zone: America/New_York
+  - id: cal.1967-06-10.africa-algeria-morocco
+    when: June 10
+    date: '1967-06-10'
+    place: algiers
+    thread: africa-algeria-morocco
+    follows:
+      - cal.1967-06-06.africa-algeria-morocco
+    c: Ambassador Jernegan leaves Algiers; later a U.S. Interests Section opens in the Swiss Embassy, consular relations going on, with direct telegrams to Washington still tagged "AmEmbassy Algiers".
+    n: '[FRUS 1964–68, XXIV, doc. 35](https://history.state.gov/historicaldocuments/frus1964-68v24/d35). The Interests Section''s opening is not dated ("subsequently"). Made public: FRUS 1964–68, XXIV (1999). Names: Jernegan.'
+    tags: [name:jernegan-john-d]
   - id: cal.1967-06-11.civil-disorders
     when: June 11
     date: '1967-06-11'

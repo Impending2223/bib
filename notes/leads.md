@@ -5570,3 +5570,24 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The State officer who told Harman and Evron of the F-104 plans (XVIII, doc. 385; `cal.1967-01-26.jordan`).
 - The day in February 1967 of the arbitration agreement and the Congo's contract (XXIII, doc. 489 n.3; `cal.1967-02.congo`).
 - The day of Johnson's revision of Eugene Rostow's recommendations (XXV, doc. 418 nn.4-5; `cal.1967-01-27.india-and-china-food-2`).
+
+## FRUS documents of Feb. 7-9, 1967 (frus-1967-02-2, Dec. 24, 2026)
+
+- Which Bundy sat with Wheeler on Feb. 9 (FRUS 1964-68, V, doc. 47 n.2; `cal.1967-02-09.vietnam-air-war-3`).
+- Who "Jack Fisher" is (XVII, doc. 126; `cal.1967-02-09.poland-4`).
+- Whether the advisers' Near East policy review of Feb. 10-11 met (XXI, doc. 18; `cal.1967-02-08.middle-east-2`).
+- Goldberg's Howard University speech, Feb. 10, 1967: text to be read, Department of State Bulletin, Feb. 27, 1967, 310-316 (XXXIII, docs. 408 n.2, 409 n.3; `cal.1967-02-10.vietnam`).
+
+## FRUS documents of Feb. 13-14, 1967 (frus-1967-02-4, Dec. 24, 2026)
+
+- Telegrams 103125 and 110241 to Kinshasa (FRUS 1964-68, XXIII, doc. 490 n.2; see doc. 487); their dates are with doc. 487.
+- The day Feinberg asked for his appointment (XVIII, doc. 389 n.2): the President's Daily Diary.
+- The day of the Greek Crown Council that committed party leaders to the Toumbas-Caglayangil protocol (XVI, doc. 256).
+- The day Haile Selassie arrived in Washington (the Rusk and Rostow memoranda of Feb. 11 give Feb. 13).
+- The scientists' petition and letter on chemical and biological weapons (X, doc. 170 n.2): not found by the editors; The New York Times, Feb. 15, 1967, pp. 1, 16.
+
+## FRUS documents of Feb. 10-12, 1967 (frus-1967-02-3, Dec. 24, 2026)
+
+- No notes of the meetings with Johnson of Feb. 10 and Feb. 11 (V, docs. 54 n.2, 57 n.5; `cal.1967-02-10.vietnam-sunflower-10`, `cal.1967-02-11.vietnam-sunflower-13`): the Johnson Library, Tom Johnson's and Jim Jones's notes.
+- No other record of Wheeler's talk with McNamara (V, doc. 62 n.2; `cal.1967-02-11.vietnam-air-war-6`).
+- The action program and the overt suggestions Talbot says follow: not declassified or not found (XVI, doc. 255; `cal.1967-02-11.greece`); Papakhelas, The Rape of Greek Democracy, pp. 276-281, not read.
