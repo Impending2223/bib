@@ -1,0 +1,536 @@
+patch: frus-check-1966-02-4
+by: frus-check-1966-02-4, Sonnet
+ops:
+# doc. XVIII 273
+- edit:
+    id: cal.1966-02-12.israel
+    base: fc28ce1f
+    kind: correct
+    set:
+      c: Komer gets Eban down to Washington, and McNamara disposes of him in "twenty no-nonsense minutes," by Komer's account.{1} The tactic of putting McNamara on the Israelis over the planes seems to Komer to have worked.{2}
+      n: '[FRUS 1964–68, XVIII, doc. 273](https://history.state.gov/historicaldocuments/frus1964-68v18/d273) (Komer to Johnson, Feb. 22). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-02.middle-east]]. Names: Komer, Eban, McNamara. The Papers, XVIII, doc. 273, say "down here", not the White House.'
+- add-words:
+    id: cal.1966-02-22.jordan
+    after: Criticism will come either way; the risk is now less of Zionist complaints than of the Arabs doing something foolish.
+    words: If the U.S. plays its hand skillfully, Komer believes, it can handle this.
+    text: '[FRUS 1964–68, XVIII, doc. 273](https://history.state.gov/historicaldocuments/frus1964-68v18/d273)'
+# doc. XXXI 479
+- add-words:
+    id: cal.1966-02-22.latin-america-peru
+    after: If Peru's press reports Belaúnde's promise not to confiscate, Belaúnde may move against IPC to prove patriotism, invoking the Hickenlooper amendment, and relations would be in open crisis.
+    words: Komer has a summary of the facts on the IPC problem and the aid program, which Mann hopes Johnson will read.
+    text: '[FRUS 1964–68, XXXI, doc. 479](https://history.state.gov/historicaldocuments/frus1964-68v31/d479)'
+- edit:
+    id: cal.1966-02-22.latin-america-peru-3
+    base: bd7c5fb1
+    kind: correct
+    set:
+      c: 'Mann calls Johnson, who has not read the Feb. 19 memorandum on the IPC matter and tells the staff to get him a balancing announcement: on paper, and not saying that the Administration has backed down and Robert Kennedy forced the change. Johnson has no objection to the deal, but to announcing both deals, as if the Mann–Johnson policy were dropped and Peru let confiscate.'
+      n: '[FRUS 1964–68, XXXI, doc. 479](https://history.state.gov/historicaldocuments/frus1964-68v31/d479) (n.2, the Mann Papers'' telephone conversations; "At 11 a.m."). Made public: FRUS 1964–68, XXXI (2004). Names: Mann, Johnson, Robert Kennedy. The Papers, XXXI, doc. 479 n.2, give the memorandum asked about as Document 478.'
+- follows:
+    id: cal.1966-02-22.latin-america-peru-3
+    remove: [cal.1966-02-22.latin-america-peru]
+    why: the call (XXXI, doc. 479 n.2) asks about Document 478, the Feb. 19 memorandum; nothing shows it came after the Feb. 22 one.
+# doc. IV 83
+- add:
+    entry:
+      id: cal.1966-02-06.vietnam-honolulu-14
+      when: Feb. 6–8
+      date: '1966-02-06'
+      place: honolulu
+      thread: vietnam-honolulu
+      also: [vietnam-pacification]
+      part_of: cal.1966-02-06.vietnam
+      c: 'Honolulu, rural construction: a land reform organization in each priority area to be studied; at least 50 new electrification stations in 1966 if feasible, Freeman to investigate; better farm credit and more efficient production; a joint training program for village and hamlet chiefs, presumably to be elected, to be studied; one name for the program to be chosen among pacification, rural construction and social construction, on which the Saigon Embassy cabled on Feb. 15, 17 and 22.'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Freeman.'
+      tags: [name:freeman-orville-l]
+- add:
+    entry:
+      id: cal.1966-02-06.vietnam-honolulu-15
+      when: Feb. 6–8
+      date: '1966-02-06'
+      place: honolulu
+      thread: vietnam-honolulu
+      part_of: cal.1966-02-06.vietnam
+      c: 'Honolulu, exchange and the Fund: the U.S. to back the request for IMF help, Bell to press Schweitzer for a mission to Saigon by February''s end; raising the import-duty rate from 35.1 to 60.1 to be taken up politically, to take effect at the start of April–June, agreed the fittest way to cut liquidity, raise revenue and trim war profits; recommendations by month''s end on the 118-piaster rate and the gold reserves; the GVN to carry out promptly what it agreed with Bell in early January.'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Bell, Schweitzer.'
+      tags: [name:bell-david-e, name:schweitzer-pierre-paul]
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-2
+    base: 5eda963b
+    kind: correct
+    set:
+      c: 'Honolulu, diplomacy: both governments to press for a peaceful settlement in every forum, in close touch; full consultation on further Security Council action; an independent Viet Cong role at any negotiation to be prevented (nothing more precise decided); all possible pressure on Hanoi to come to the table, or stop by tacit acceptance that it cannot win. Johnson asks for the GVN''s suggestions on further peace initiatives the U.S. might take. Humphrey and Harriman to visit Asian capitals to explain the U.S. position. Rusk and Foreign Minister Do reportedly agree on wording for a Japanese consensus statement.'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Johnson, Humphrey, Harriman, Rusk, Trần Văn Đỗ. The Papers, IV, doc. 83, have Johnson ask for suggestions for U.S. initiatives.'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-3
+    base: 747f55db
+    kind: expand
+    set:
+      c: 'Honolulu, the military program: growing effectiveness and closer cooperation, with all possible regard for civilians and neighbors'' territory and the 1949 Geneva convention on prisoners. Among the measures to be considered to bring Hanoi to talk, Ambassador Thai''s idea of feints by GVN sea forces against the North, to pin down its forces and create uncertainty. Rusk to look again at pressures, including bombing dikes or water gates before the flood season. The GVN urged to reform its armed forces further.'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Vũ Văn Thái, Rusk. Check: that Ambassador Thai is Vũ Văn Thái.'
+- add-words:
+    id: cal.1966-02-06.vietnam-honolulu-5
+    after: four priority areas in 1966.
+    words: Rural construction is the central instrument of the social revolution.
+    text: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83)'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-6
+    base: 43a4695d
+    kind: correct
+    set:
+      c: 'Honolulu, rural construction: more cadre training, political indoctrination and winning the people; troops, American and Vietnamese, indoctrinated to win them over; agricultural cadres, especially for priority areas; handicraft and cottage industry, hiring refugees, veterans and, in Minister Ton''s words, "people whose livelihood comes from the presence of allied forces".{1} The U.S. to study added support requirements for indoctrinating troops.{2}'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Ton. Check: Minister Ton''s full name. Parted from the Papers, IV, doc. 83: the rest of the rural program is told separately.'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-7
+    base: 158dae3e
+    kind: correct
+    set:
+      c: 'Honolulu, refugees and Chiêu Hồi: full U.S. support for the GVN''s refugee plans; schools for their children; vocational training and small loans, Johnson urging special attention; light-industry work.{2} Refugee care is a means of bringing those who left the Viet Cong into the social revolution and readying them for a useful role; refugees to be trained in handicrafts.{4} General Thang: the new society to treat all groups, Montagnards among them, equally. The GVN appeals to the enemy to come over; Kỳ and Thiệu agree to more stress on Chiêu Hồi;{5} the U.S. pledges full support for open arms and amnesty.{7} Johnson urges a strong program aimed at the "very young" in the Viet Cong.{6}'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Johnson, Nguyễn Đức Thắng, Nguyễn Cao Kỳ, Nguyễn Văn Thiệu. Check: that General Thang is Nguyễn Đức Thắng. The Papers, IV, doc. 83, put Johnson''s urging on training and loans, not light industry.'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-8
+    base: 1775f76e
+    kind: correct
+    set:
+      c: 'Honolulu, politics: the GVN to widen popular participation, the U.S. backing free elections. An 80-member advisory council by the end of February to draft a constitution, for popular discussion and change and a referendum late in 1966; the council also to discuss electoral laws and parties; an elected government on the basis of elections; Lodge to carry on the dialogue; a Washington representative or group to go to Saigon. Johnson: the U.S. is not pushing the GVN to move faster than wise or to change its ideas. Kỳ urged to spend more time in the countryside as a political leader.{1} The council''s members to come from a cross-section of society and all regions.{2}'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Lodge, Johnson, Nguyễn Cao Kỳ. The Papers, IV, doc. 83, have the council discuss electoral and party laws, not enact them after the referendum.'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-9
+    base: 8505c180
+    kind: expand
+    set:
+      c: 'Honolulu, health and schools: the GVN to meet basic health needs, the U.S. to expand its program; a team under Secretary Gardner to set goals; more health workers, U.S. and free-world medical teams, medical logistics, epidemic reporting, immunizing equipment, refugee immunization; pay, incentives and perhaps release of long-serving military health staff to hold manpower. Vocational and technical schooling and refugees stressed; elementary schools and teachers in priority areas; 7 million more U.S. textbooks in 1966. A Saigon cable of Feb. 15 gives the details.'
+- add-words:
+    id: cal.1966-02-06.vietnam-honolulu-10
+    after: farm output and processing, fertilizer and implement industries first.
+    words: More food is held fundamental to a better life and to the U.S. pledge to attack hunger.
+    text: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83)'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-11
+    base: 6dd317b1
+    kind: expand
+    set:
+      c: 'Honolulu, stabilization: inflation serious but manageable, the GVN to follow austerity; U.S. commodity imports and Food for Peace aid at least $400 million in 1966, market and port capacity permitting; the GVN to raise imports to help fight inflation, take advance deposits from importers, drop the 90-day grace on duties, enlarge customs with U.S. help, simplify import procedures; U.S. barter requirements dropped and bulk supplies sped. Details are in the Minutes of Understanding of Feb. 8 and a report of a Feb. 7 meeting.{1} The barter requirements dropped are those on commodities other than petroleum products bought from less developed countries.{2}'
+- edit:
+    id: cal.1966-02-06.vietnam-honolulu-12
+    base: 15b937fa
+    kind: correct
+    set:
+      c: 'Honolulu, port and money: a master port director under the Prime Minister, a single Saigon port director given authority; U.S. port help and security stockpiles; PX goods out of port warehouses; about 4 billion piasters more tax and 2 billion in bonds, lotteries too; 1966 exchange earnings against inflation; Ky to announce some stabilization measures by mid-February.{1} The U.S. to give technical help against inflation and moderate the demands of its spending on the Vietnamese economy.{2}'
+      n: '[FRUS 1964–68, IV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v04/d83). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Cao Kỳ. Parted from the Papers, IV, doc. 83: exchange rates and the Fund are told separately.'
+# doc. XVIII 274
+- add:
+    entry:
+      id: cal.1966-02-23.egypt-4
+      when: Feb. 23
+      date: '1966-02-23'
+      time: 1966-02-23T16:30Z
+      place: washington
+      thread: egypt
+      also: [foreign-aid]
+      part_of: cal.1966-02-23.egypt
+      c: 'Johnson to Sadat: a more mature understanding encourages him; many difficulties are public-relations ones. Watched by 200 million in a "goldfish bowl", he asks U.A.R. leaders to put themselves in his shoes, and cannot call Congressmen names while asking them to pass foreign aid, which he expects to pass with much trouble. The U.S., deeply interested in the U.A.R.''s welfare and security, has given over $1 billion; relations should be of the best. People say hard things of him, hoping he will react; he rarely does. He likes and admires Kamel: tell Kamel to "put on his hat and come on down here", not the public.'
+      n: '[FRUS 1964–68, XVIII, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v18/d274) ("11:30 a.m."). Made public: FRUS 1964–68, XVIII (2000). Names: Johnson, Sadat, Kamel.'
+      tags: [name:johnson-lyndon-b, name:kamel-mustafa, name:sadat-anwar]
+- edit:
+    id: cal.1966-02-23.egypt
+    base: 92f35c38
+    kind: correct
+    set:
+      c: 'Sadat, President of the U.A.R. National Assembly, reads Johnson a message from Nasser, introducing him at a time of "marked improvement" in relations, the recent economic agreement an example.{1} Sadat thanks Johnson for the reception, U.S. help and Johnson''s personal attention to relations. Johnson promises a reply to Nasser, sends Nasser regards, and says there is a sound basis for excellent relations, the U.S. to do its part. Johnson on public quarrels and aid, and the talk of Vietnam, Israel and Yemen, are told apart.{2}'
+      n: '[FRUS 1964–68, XVIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v18/d302). [FRUS 1964–68, XVIII, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v18/d274) ("11:30 a.m."). Made public: FRUS 1964–68, XVIII (2000). Names: Sadat, Johnson, Nasser, al-Feqi, Hare, Sterner, Kamel. Parted from the Papers, XVIII, doc. 274.'
+- edit:
+    id: cal.1966-02-23.egypt-2
+    base: dc75cd46
+    kind: expand
+    set:
+      c: 'Johnson to Sadat: thanks for the U.A.R.''s help on Vietnam, of which Harriman reported first-hand; the U.S. wants peace but will not let the other side take South Vietnam. Less alarmed than Cairo about an Israeli bomb, it is watching and opposes proliferation. A Yemen settlement still possible, though progress since last summer has slowed; the Egyptians and Saudis should talk, as Hare says the U.S. has urged; Hare to see what more it can do. The U.A.R.''s self-help welcomed. The meeting to be described only as on mutual problems; Sadat and Kamel agree.'
+- edit:
+    id: cal.1966-02-23.middle-east-yemen
+    base: 19dd70e3
+    kind: expand
+    set:
+      c: 'Sadat to Johnson: Yemen worries Cairo. After the Jidda Agreement Nasser declared the U.A.R. wanted nothing more of Yemen and was ready to evacuate, but the Saudis misread it; Faisal politely evaded offers to meet, before and after the Haradh conference, and seems to think the U.A.R. desperate and "begging for peace". It is not, but will make every reasonable effort for a peace honorable to both, must leave a viable government behind, and does not know what more to do. Johnson asks whether another Nasser–Faisal meeting is out; Sadat: that is what Cairo seeks.'
+# doc. XXI 388
+- add:
+    entry:
+      id: cal.1966-02-23.middle-east-yemen-8
+      when: Feb. 23
+      date: '1966-02-23'
+      time: 1966-02-23T17:40Z
+      place: washington
+      thread: middle-east-yemen
+      also: [egypt, saudi-arabia]
+      part_of: cal.1966-02-23.middle-east-yemen-2
+      c: 'Sadat to Rusk: on the surface Haradh foundered on the country''s title under the provisional government (the Saudis disliked "Republic", and Cairo readily agreed to "state"); underneath, on whether the Hamid al-Din family would have a political future. After so much blood and money the U.A.R. cannot accept their restoration, nor can most Yemenis; Cairo thought it had Faisal''s understanding, but at Haradh Faisal had given the Royalists no clear order that the family be exiled.'
+      n: '[FRUS 1964–68, XXI, doc. 388](https://history.state.gov/historicaldocuments/frus1964-68v21/d388) ("12:40 p.m."). Made public: FRUS 1964–68, XXI (2000). Names: Sadat, Rusk, Faisal.'
+      tags: [name:sadat-anwar, name:rusk-dean, name:faisal-ibn-abd-al-aziz-al-saud]
+- add:
+    entry:
+      id: cal.1966-02-23.middle-east-yemen-9
+      when: Feb. 23
+      date: '1966-02-23'
+      time: 1966-02-23T17:40Z
+      place: washington
+      thread: middle-east-yemen
+      also: [egypt, saudi-arabia]
+      part_of: cal.1966-02-23.middle-east-yemen-2
+      c: 'Rusk: the personal equation matters especially with Faisal, and largely made Jidda succeed. Sadat agrees: hence the repeated offers of direct contact, refused politely but refused, leaving it hard to know where to go. Kamel thinks Faisal''s ultimate aim is a U.S.–U.A.R. confrontation; Sadat adds, also to see the U.A.R. humiliated by a costly involvement whose only alternative is "total surrender", the Imamate restored.'
+      n: '[FRUS 1964–68, XXI, doc. 388](https://history.state.gov/historicaldocuments/frus1964-68v21/d388) ("12:40 p.m."). Made public: FRUS 1964–68, XXI (2000). Names: Rusk, Sadat, Kamel, Faisal.'
+      tags: [name:rusk-dean, name:sadat-anwar, name:kamel-mustafa, name:faisal-ibn-abd-al-aziz-al-saud]
+- edit:
+    id: cal.1966-02-23.middle-east-yemen-2
+    base: 79900b56
+    kind: correct
+    set:
+      c: 'Sadat to Rusk, after calling the meeting with Johnson wholly satisfying (Hare: friendly and productive) and thanking Rusk for the invitation: under Jidda, which Rusk says the U.S. felt very constructive, a conference was to set up a provisional government, a plebiscite approve it, and then Egypt withdraw; Cairo is ready, but not before a workable government exists.{2} Haradh failed, as Sadat foresaw without prior Egyptian–Saudi agreement; six offers of direct contact, among them one by Marshal Amer to go to Riyadh, were rejected. Why it foundered and how to deal with Faisal are told apart.{1}'
+      n: '[FRUS 1964–68, XXI, doc. 388](https://history.state.gov/historicaldocuments/frus1964-68v21/d388) ("12:40 p.m."). Made public: FRUS 1964–68, XXI (2000). Names: Sadat, Rusk, Amer, Hare, Faisal, Kamel, al-Feqi, Sterner. The Papers, XXI, doc. 388, have Amer offer to go to Riyadh, not a visit.'
+- edit:
+    id: cal.1966-02-23.middle-east-yemen-3
+    base: d0d626a0
+    kind: correct
+    set:
+      c: 'Rusk has the impression that Yemenis on both sides resent decisions made without them; Sadat calls it a problem, but far less than the lack of U.A.R.–Saudi agreement on carrying out Jidda.{2} Rusk wonders whether even full agreement could be made to stick with the Yemenis; Sadat: they would have no choice but to fall into place. Rusk hopes the Saudi reply to Nasser''s recent proposals will be constructive; Hare: the Saudi ambassador in Cairo was due back with it the day Sadat left.{1}'
+      n: '[FRUS 1964–68, XXI, doc. 388](https://history.state.gov/historicaldocuments/frus1964-68v21/d388). Made public: FRUS 1964–68, XXI (2000). Names: Rusk, Sadat, Hare, Nasser. The Papers, XXI, doc. 388, have Rusk wonder, not doubt, whether a deal would hold.'
+# doc. XXI 389
+- edit:
+    id: cal.1966-02-23.middle-east-yemen-5
+    base: 3dac2f49
+    kind: correct
+    settles: ['Check: the day Faisal''s answer was sent.']
+    set:
+      c: 'Sultan: at Haradh the Saudis made every effort to have the royalists respond to chances of peace; Nasser did not so control the republicans, and, told of it, suggested the two governments come together again, inviting Faisal to send an emissary to Cairo, with five points: a coalition provisional government; two thirds of it republican; the name "State of Yemen"; Egyptian troops out ten months after it is formed; the Hamid al-Din excluded.'
+      n: '[FRUS 1964–68, XXI, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v21/d389). Made public: FRUS 1964–68, XXI (2000). Names: Sultan ibn Abd al-Aziz, Nasser, Faisal. The Papers, XXI, doc. 389, count the ten months from the coalition''s formation; Faisal''s answer is told separately.'
+- add:
+    entry:
+      id: cal.1966-02-23.middle-east-yemen-10
+      when: Feb. 23
+      date: '1966-02-23'
+      place: washington
+      thread: middle-east-yemen
+      also: [saudi-arabia, egypt]
+      part_of: cal.1966-02-23.middle-east-yemen-4
+      c: 'Sultan: Faisal grew disturbed at apparent Communist involvement: "popular fronts" in Yemen, some 400 Chinese and as many Russians there, a reported Soviet submarine base on U.A.R. territory and an alleged republican agreement, made with U.A.R. help, for a Soviet naval base south of Hodeida. Faisal''s answer: royalists and republicans half and half, as agreed before; U.A.R. troops out within ten months of Nov. 23, 1965, as under Jidda (ten months from mid-February probably acceptable); once a government is formed and both have left, Nasser and Faisal to enforce any decision of its to exclude the Hamid al-Din or others.'
+      n: '[FRUS 1964–68, XXI, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v21/d389). Made public: FRUS 1964–68, XXI (2000). Names: Sultan ibn Abd al-Aziz, Faisal, Nasser. Check: the day Faisal''s answer was sent.'
+      tags: [name:sultan-ibn-abd-al-aziz-al-saud, name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel]
+- add:
+    entry:
+      id: cal.1966-02-23.middle-east-yemen-11
+      when: Feb. 23
+      date: '1966-02-23'
+      place: washington
+      thread: middle-east-yemen
+      also: [saudi-arabia, egypt]
+      part_of: cal.1966-02-23.middle-east-yemen-4
+      c: 'Sultan opens with Faisal''s sincerest greetings. Rusk to Sultan: whatever the trouble with the Yemenis, Faisal and Nasser will have the final say on a settlement, and carrying out Jidda would do much to keep Saudi Arabia''s stability; Rusk will take the matter up further with Hare and Johnson and may be in touch in New York in the next two days. Hare: the messages from Cairo and Jidda in recent weeks show a spirit of agreement still on both sides.'
+      n: '[FRUS 1964–68, XXI, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v21/d389). Made public: FRUS 1964–68, XXI (2000). Names: Rusk, Sultan ibn Abd al-Aziz, Faisal, Nasser, Hare, Johnson.'
+      tags: [name:rusk-dean, name:sultan-ibn-abd-al-aziz-al-saud, name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel, name:hare-raymond-a, name:johnson-lyndon-b]
+- add-words:
+    id: cal.1966-02-23.middle-east-yemen-4
+    after: Nasser kept neither the Bunker agreement nor the Alexandria one.
+    words: The Saudis worked hard to carry both out, in letter and spirit.
+    text: '[FRUS 1964–68, XXI, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v21/d389)'
+# doc. XXVI 325
+- add-words:
+    id: cal.1966-02-23.philippines
+    after: 'William Bundy asks Rusk to approve Part One of the National Policy Paper on the Philippines, cleared by all main agencies: the country is of key interest, needs dynamic leadership against stagnation and growth to match population, and Filipino nationalism is to be met, not opposed.'
+    words: Filipinos are to some extent coming to doubt the wisdom of American prescriptions for the relationship.
+    text: '[FRUS 1964–68, XXVI, doc. 325](https://history.state.gov/historicaldocuments/frus1964-68v26/d325)'
+- edit:
+    id: cal.1966-02-23.philippines-2
+    base: c65a0b4d
+    kind: expand
+    set:
+      c: 'The paper''s courses for three to five years: promote motivated, dynamic Filipino leadership serving the national interest and sure of the U.S. stake in a free, democratic Philippines; keep helping the effort at self-sustaining growth; revise the trade and investment tie toward partnership, dropping outworn special advantage; build up defense, above all internal; make the U.S. bases more palatable and secure.'
+# doc. XXX 128
+- edit:
+    id: cal.1966-02-23.united-nations
+    base: bff3aeb8
+    kind: correct
+    set:
+      c: 'Berger to William Bundy: Rusk had him in and did not approve the Chinese representation memorandum, nor want it before the President now. In Taipei Bundy is to go no further than the close last vote, the Assembly''s shift to abstention or opposition, its growing use of majority rule on substance, to be stressed, and next fall''s problem; then ask their views should the line not hold, with no mention of two Chinas. The Assembly is eight months off, too early for conclusions; should real trouble loom, Rusk has ideas, a study committee among them, to tie the issue up a year or more.{1} Sisco was sent for too but was not at hand.{2}'
+      n: '[FRUS 1964–68, XXX, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v30/d128). Made public: FRUS 1964–68, XXX (1998). Names: Berger, William Bundy, Rusk, Sisco. Check: the day Rusk saw Berger. The Papers, XXX, doc. 128, make Rusk''s ideas conditional on real trouble.'
+# doc. XXXI 480
+- add:
+    entry:
+      id: cal.1966-02-23.latin-america-peru-3
+      when: Feb. 23
+      date: '1966-02-23'
+      place: washington
+      thread: latin-america-peru
+      also: [press-and-broadcasting, foreign-aid]
+      part_of: cal.1966-02-23.latin-america-peru
+      c: 'Komer to Johnson: keep Peru on a short rein by stretching out the four small loans, only $15 million since the rest is local currency, any help beyond them to depend on adequate self-help; telling of this in four or five weeks, when the first is ready to sign, would make no trouble. In six months or so, if all goes well, correct the record by showing how the hard line on aid has paid off in Pakistan, India, Turkey, Colombia, Brazil and Peru.'
+      n: '[FRUS 1964–68, XXXI, doc. 480](https://history.state.gov/historicaldocuments/frus1964-68v31/d480). Made public: FRUS 1964–68, XXXI (2004). Names: Komer, Johnson.'
+      tags: [name:komer-robert-w, name:johnson-lyndon-b]
+- edit:
+    id: cal.1966-02-23.latin-america-peru-2
+    base: 3ae1a54d
+    kind: correct
+    set:
+      c: 'Komer: the most possible was got from Belaúnde on IPC; things are going the U.S. way in Peru, and stirring up IPC again might bring back the impasse.{2} Do not penalize Belaúnde, who acted in good faith; be tough with Peru on needed self-help and inflation instead, as Mann proposes, where no one can complain. The loose talk does not come from the White House, but correcting the record may hit the wrong culprits. Johnson: "I agree—go ahead."{1}'
+      n: '[FRUS 1964–68, XXXI, doc. 480](https://history.state.gov/historicaldocuments/frus1964-68v31/d480) (and n.3, the President''s note). Made public: FRUS 1964–68, XXXI (2004). Names: Komer, Johnson, Belaúnde, Mann. Check: the day of Johnson''s note. Parted from the Papers, XXXI, doc. 480: the loan plan is told separately.'
+- edit:
+    id: cal.1966-02-23.latin-america-peru
+    base: '24933338'
+    kind: correct
+    set:
+      c: 'Komer to Johnson: countering the leak risks more trouble and a setback to the course Rostow''s successful visit set. The story was a two-day wonder unnoticed in the country at large; a counter-story, even the mild one Walt Rostow reluctantly suggests, may set "smart-aleck reporters" like Kurzman of the Washington Post and Eder digging again, and stir up Robert Kennedy and others, whom the quiet deal with Belaúnde undercut and who meant to speak out on Peru. Komer on IPC and the loans is told apart.'
+      n: '[FRUS 1964–68, XXXI, doc. 480](https://history.state.gov/historicaldocuments/frus1964-68v31/d480) (n.2, Kurzman). Made public: FRUS 1964–68, XXXI (2004). Names: Komer, Johnson, Rostow, Kurzman, Eder, Robert Kennedy, Belaúnde. The Papers, XXXI, doc. 480 n.2, put Kurzman at the Washington Post.'
+# doc. XXI 390
+- edit:
+    id: cal.1966-02-24.middle-east-yemen
+    base: 5cd8f347
+    kind: expand
+    set:
+      c: 'Rusk calls Hare on the Saudi–Egyptian business: perhaps too hopeful of agreement? Hare thinks not, though Faisal has been needling Nasser. Rusk to see Sadat again, at 5 p.m. Friday, Hare saying Rusk had said so, and to talk of slowing the arms race; a letter to Faisal is being drafted for Sultan to take back tomorrow night, and Rusk must reach Sultan to hand it over. Better that the two deal with each other directly, both agree.'
+# doc. XXIV 618
+- edit:
+    id: cal.1966-02-24.south-africa-2
+    base: 2b3fece0
+    kind: expand
+    set:
+      c: 'Mann recommends: refuse these eight, to be registered in the South African Air Force and flown by its pilots, with special radar to watch for smugglers and usable in war for reconnaissance, against the spirit of the Security Council''s 1963 arms resolution; keep selling such Cessnas for civilian use without that radar, safety radar allowed; make no public commitment that could end peaceful trade. Read strictly, the U.S. U.N. statement would stop virtually all trade, against U.S. interest. Mann asks Komer to say whether the three are acceptable as policy guidelines, since export policy toward South Africa needs defining (n.2).'
+# doc. XXXII 161
+- edit:
+    id: cal.1966-02-24.latin-america-dominican-republic
+    base: 353921f0
+    kind: correct
+    set:
+      c: 'McGeorge Bundy to Johnson: Bunker reports García Godoy making slow but steady progress with the chiefs, having won a group of ranking officers who see it serves the armed forces better than a clash; talks with the two chiefs go on this morning, with no reading at noon, and Bunker is unsure it can be announced tonight. FBI sources increasingly report that Bosch wants the elections put off some months; several reports say García Godoy would welcome a plebiscite to extend the Provisional Government a couple of years, believing neither Bosch nor Balaguer could give stability. Bosch likely wants time to recoup; nothing is heard directly from García Godoy, who may find power sweet.{1} Bosch, the reports say, gives the existing political insecurity as the reason.{2}'
+      n: '[FRUS 1964–68, XXXII, doc. 161](https://history.state.gov/historicaldocuments/frus1964-68v32/d161) ("noon"). Made public: FRUS 1964–68, XXXII (2005). Names: McGeorge Bundy, Johnson, Bunker, García Godoy, Bosch, Balaguer. The Papers, XXXII, doc. 161, give the doubt of Bosch and Balaguer as García Godoy''s reported belief.'
+# doc. XII 257
+- edit:
+    id: cal.1966-02-25.britain
+    base: 09f78f52
+    kind: expand
+    set:
+      c: 'Johnson to Wilson, thanking him for his messages of the week before on aircraft sales and Britain''s defence review and his account of the start of his Moscow visit: full private discussion ahead of time helps, and Americans await the final conclusions with great interest; McNamara reports very important agreements with Healey, and Johnson has asked for careful thought on aircraft procurement; he is very glad Britain will not sell that airplane to China right now. Their joint work shows the worth of keeping in touch.'
+# doc. XII 54
+- edit:
+    id: cal.1966-02-25.france-5
+    base: a711eeea
+    kind: correct
+    set:
+      c: 'A high Foreign Office source tells McGuire, of the Embassy: after Bohlen''s call, De Gaulle saw Couve de Murville and peremptorily ordered papers "by 7 o clock tonight" denouncing all multilateral agreements of NATO but the Treaty itself, and all military agreements with the U.S., denunciable or not; France would later discuss facilities for a war it would join; timing open, possibly rather soon, certainly before De Gaulle''s Moscow visit. Once the denunciation is out, the method and timing of U.S. withdrawal matter less and could be arranged to ease U.S. difficulties. The change came in the last five days; the source calls it a declaration of neutralism.'
+      n: '[FRUS 1964–68, XII, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v12/d54) ("this afternoon"). Made public: FRUS 1964–68, XII (2001). Names: de Gaulle, Couve de Murville, Bohlen, McGuire. The Papers, XII, doc. 54, give the deadline as "by 7 o clock tonight".'
+- edit:
+    id: cal.1966-02-25.france-3
+    base: 6baead7e
+    kind: expand
+    set:
+      c: 'Bohlen to Rusk: no reason to doubt the report, which Couve passed to the source on reaching the Quai from the Elysée, but it is extremely curious, countering De Gaulle''s press-conference promise of gradual change and suggesting a sudden turn of policy and tactics for undisclosed reasons; more comments to follow.'
+# doc. XXI 207
+- edit:
+    id: cal.1966-02-25.middle-east-kuwait-2
+    base: 10c6f6ea
+    kind: expand
+    set:
+      c: 'Hare: offtake is complex, for experts, and the companies can best speak for it; even the Shah is dissatisfied; talk it through before concluding. Ateegi: with normal relations it would be no issue, but now Kuwaitis read it as punishment or pressure. Hare: the companies'' tie with producer governments has been constructive and beneficial; keep the dialogue. Ateegi: Kuwait wants that, easier with more understanding, and no laws that would "upset" the companies; but their "third ranking" men, of too low a rank to deal with a minister, may be read as unreadiness to agree. Symmes: Gulf''s Elston Law may know the issues better than someone senior.'
+# doc. XXI 391
+- add:
+    entry:
+      id: cal.1966-02-25.middle-east-yemen-3
+      when: Feb. 25
+      date: '1966-02-25'
+      place: washington
+      thread: middle-east-yemen
+      also: [egypt, saudi-arabia]
+      part_of: cal.1966-02-25.middle-east-yemen
+      c: 'Sadat agrees that diplomacy must persist: before the trip Sadat and Nasser agreed that Cairo would give Saudi Arabia another two months, counted from the date it informs the U.S., before deciding on a "change of strategy" in Yemen. Kamel later tells Hare this was no ultimatum: Cairo had decided to wait at least two more months before reviewing whether a change was needed.'
+      n: '[FRUS 1964–68, XXI, doc. 391](https://history.state.gov/historicaldocuments/frus1964-68v21/d391) (and n.2, Kamel to Hare). Made public: FRUS 1964–68, XXI (2000). Names: Sadat, Nasser, Kamel, Hare. Check: the day Kamel told Hare.'
+      tags: [name:sadat-anwar, name:nasser-gamal-abdel, name:kamel-mustafa, name:hare-raymond-a]
+- edit:
+    id: cal.1966-02-25.middle-east-yemen
+    base: 7f053007
+    kind: correct
+    set:
+      c: 'Rusk to Sadat: after hearing Sultan too, Rusk sees no major obstacle, and a little more work by both countries could narrow the gap. Sadat hopes so: since Jidda Cairo has aimed to withdraw entirely, but may be forced to change that aim; Faisal says he wants a settlement, but the acts, which count, say otherwise. What if the Saudi reply is more sugared words? Rusk: the gap is not so great; against the background of relations with the U.S.S.R., say little publicly that is sharp, and do not decide too soon that talk is pointless; diplomacy has a duty to persist. Sadat''s two months and the talk of the arms race are told apart.'
+      n: '[FRUS 1964–68, XXI, doc. 391](https://history.state.gov/historicaldocuments/frus1964-68v21/d391) ("5:05–6:39 p.m."). Made public: FRUS 1964–68, XXI (2000). Names: Rusk, Sadat, Sultan ibn Abd al-Aziz, Faisal, al-Feqi, Hare, Sterner, Kamel. Parted from the Papers, XXI, doc. 391: the two months are told separately.'
+- edit:
+    id: cal.1966-02-25.middle-east-yemen-2
+    base: 48b9cb7b
+    kind: expand
+    set:
+      c: 'Sadat wishes the U.S. would think further about a helpful part: Cairo sees the need to compromise but cannot leave the field empty-handed; the Saudis now seem to want the Yemeni Republic extinct and the U.A.R. discredited, which it will never accept, after its blood and treasure and the Republic''s recognition by the U.N. and most states. Rusk: the U.S. keeps a friendly interest but can be no substitute for direct contact; it wants peace between the two and a Yemeni government Yemenis accept, and will consider what it can do.'
+# doc. XXIV 77
+- edit:
+    id: cal.1966-02-25.libya
+    base: a32ff8f5
+    kind: expand
+    set:
+      c: 'The State Department to London: the U.S. will talk on Libya soon, Kitchen and Root for it, on diplomatic and intelligence exchanges about how aggression against Libya might occur and be deterred or countered, and on British capabilities under the defence review. As principals agreed, the talks are to study and narrow the problem, an exchange of views only, the U.S. unable to consider further commitments. The British are told informally that Mar. 7 suits, subject to Kitchen''s schedule.{1} The U.S. members of the joint U.K./U.S. Planning Group in London could be on call for military advice; participation by Defense''s International Security Affairs is under consideration.{2}'
+- edit:
+    id: cal.1966-02-25.libya-2
+    base: e8900265
+    kind: expand
+    set:
+      c: 'The Department finds the British now seeking a firm U.S. commitment of forces for Britain''s treaty obligations, on the assumption of little backup from their own; the U.S. does not concede it. Sources of backup and airlift can be weighed only as the defence review takes shape; Britain may come to need U.S. help, but must prove its own forces are lacking. Meanwhile information on Libya and the study group on forces continue, without saying who would provide them.'
+# doc. XXVI 326
+- edit:
+    id: cal.1966-02-25.philippines
+    base: 9a061e65
+    kind: correct
+    set:
+      c: 'Johnson to Marcos, through Ambassador Blair: after Humphrey''s report of their talk, glad Marcos had a full account of Honolulu and the further measures, Johnson fully backs Marcos''s call for Asian leaders to take more of the lead; Marcos, strongly mandated, can build solidarity among free Asian and Pacific nations. Johnson praises the recent address and private remarks on Vietnam and the courageous decision to send units there, voices respect for Marcos''s start in office and invites Marcos to Washington.{1} Johnson would fit the schedule to Marcos''s, after pressing matters if wished; dates to be arranged privately with Blair, the matter secret until a joint announcement; William Bundy to be briefed.{2}'
+      n: '[FRUS 1964–68, XXVI, doc. 326](https://history.state.gov/historicaldocuments/frus1964-68v26/d326) ("5:47 p.m."; drafted by Rusk, cleared by McGeorge Bundy). Made public: FRUS 1964–68, XXVI (2000). Names: Johnson, Marcos, Humphrey, Blair, William Bundy. The Papers, XXVI, doc. 326, give the letter; the drafting is in n.1.'
+# doc. XIV 152
+- add:
+    entry:
+      id: cal.1966-02-26.soviet-union-culture-3
+      when: Feb. 26
+      date: '1966-02-26'
+      place: moscow
+      thread: soviet-union-culture
+      part_of: cal.1966-02-26.soviet-union-culture
+      c: 'Kohler: wanting also to destroy the two writers'' reputations, the regime needed publicity, best got by a trial that could show "Soviet legality", hence the publicity campaign and the semi-open trial; the four months from arrest were not needed to build a case resting on the writings. It probably gained little credit by supplying the trappings but not the substance of justice.'
+      n: '[FRUS 1964–68, XIV, doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v14/d152) (paras. 2, 4, 5, 10). Made public: FRUS 1964–68, XIV (2001). Names: Kohler.'
+      tags: [name:kohler-foy-d]
+- edit:
+    id: cal.1966-02-22.soviet-union-culture
+    base: 9d7ef262
+    kind: correct
+    set:
+      c: Pravda reassures intellectuals that the trial does not affect the literary scene, being aimed primarily at criminal activity.
+      n: '[FRUS 1964–68, XIV, doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v14/d152) (Kohler to the Department, Feb. 26, on the article of Feb. 22). The Papers, XIV, doc. 152, say aimed "primarily" at criminal activity.'
+# doc. XVIII 276
+- edit:
+    id: cal.1966-02-26.jordan
+    base: 94d0a3a7
+    kind: expand
+    set:
+      c: 'The President''s oral message to Hussein, sent through Ambassador Barnes: after full consideration he has decided on a special effort, "on a one time basis," to meet the request for supersonic defensive aircraft, though the reasons for reluctance still stand, for the two countries'' special relationship and the pressures on the King; the proposals are the most the policy can stretch, and he hopes the King can accept them. If the King remarks that nothing is said of his complaints about the aid program and other parts of his letter, Barnes may say the letter is under study.{1} The Department welcomes Barnes''s comments.{2}'
+# doc. XXI 262
+- edit:
+    id: cal.1966-02-16.saudi-arabia
+    base: 9fe573f1
+    kind: expand
+    set:
+      c: 'Faisal to Johnson: esteem for Johnson''s stand for peace against Communism; the U.S. holds back its advance in Asia and Africa with a helping hand and development, fighting it on doctrinal grounds as the Saudis do on religious ones, their aims the same. Communists in the Middle East see the area as part of a wider plan for bases. Faisal proposes coordinating to end Communism''s spread as a first step to eliminating it, and sends Prince Sultan, fully trusted, with a special letter and an explanation.'
+- edit:
+    id: cal.1966-02-24.saudi-arabia-2
+    base: 541143f9
+    kind: expand
+    set:
+      c: 'Johnson to Faisal: he shares the concern that international Communism and Soviet and Chinese imperialism not spread, has wanted the Near East to have an alternative, and will have Eilts discuss the threat after studying Faisal''s views. The Jidda Agreement, an act of statesmanship, still offers the best way to peace in Yemen despite difficulties, and renewed fighting would threaten stability and open the area to Communists; every effort should avert it.'
+# doc. XII 258
+- edit:
+    id: cal.1966-02-27.britain-3
+    base: f5200ecf
+    kind: correct
+    set:
+      c: 'Wilson: an early election is essential for sterling, weakened a little by election talk and fear that the Conservatives would devalue at once; tougher measures are easier after it. Labour''s lead in the polls is at an all-time high, odds 6-1 on Labour and 7-2 against the Tories, but easy victory could keep voters home, as 1948 warns. Wilson writes of all this to Johnson less as head of government than as a student of politics, and may need to be in touch during the month, any hysteria to be put down to election fever.{1} Labour does not mean to hide from voters how serious the situation is and what measures may be needed.{2}'
+      n: '[FRUS 1964–68, XII, doc. 258](https://history.state.gov/historicaldocuments/frus1964-68v12/d258). Made public: FRUS 1964–68, XII (2001). Names: Wilson, Johnson. The Papers, XII, doc. 258, have no laugh in Wilson''s word on getting hysterical.'
+# doc. XXXIII 161
+- edit:
+    id: cal.1966-02-27.transition-and-staff
+    base: 68142fe1
+    kind: correct
+    set:
+      c: 'Johnson and McNamara discuss appointing Robert Kintner to the White House, and Bundy''s job: Johnson likes Rostow but does not want people thinking war and a hard-liner; McNamara still favors Moyers; Johnson says that is like wanting Vance as General Counsel, which McNamara would like too, but McNamara needs Vance more where Vance is, and says Johnson needs Moyers more in Bundy''s job, now that the other one is bucked up.'
+      n: '[FRUS 1964–68, XXXIII, doc. 161](https://history.state.gov/historicaldocuments/frus1964-68v33/d161) ("9:10 a.m."). Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson, McNamara, Kintner, McGeorge Bundy, Rostow, Moyers, Vance. The Papers, XXXIII, doc. 161, have McNamara need Vance where Vance is, and Johnson need Moyers in the Bundy job.'
+- edit:
+    id: cal.1966-02-27.transition-and-staff-2
+    base: f7b2fcbc
+    kind: correct
+    set:
+      c: 'Johnson: McNamara could do Bundy''s job, with Komer and the Defense groups just processing the papers; does not about half McNamara''s time go on cleaning up mistakes in the press? McNamara agrees, lacking a Moyers: the function is essential to Johnson and is being done beautifully; Moyers could give 25 to 30 percent of the time to the press and 60 to 70 to the other, with Komer perhaps working for Moyers.'
+      n: '[FRUS 1964–68, XXXIII, doc. 161](https://history.state.gov/historicaldocuments/frus1964-68v33/d161). Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson, McNamara, Komer, Moyers, McGeorge Bundy. The Papers, XXXIII, doc. 161, have Johnson ask about McNamara''s time and McNamara agree.'
+# doc. XVIII 277
+- add:
+    entry:
+      id: cal.1966-02-25.middle-east-5
+      when: Feb. 25
+      date: '1966-02-25'
+      place: washington
+      thread: middle-east
+      also: [egypt, israel]
+      part_of: cal.1966-02-25.middle-east-yemen
+      c: 'Sadat fears little can be done about the arms race: the U.A.R. arms against Israeli attacks that have repeatedly followed professions of peace; the Anglo-French invasion of 1956 broke the 1950 Tripartite Declaration; Ben-Gurion called Sinai part of Israel. Israel, now stronger and backed by an untrustworthy Britain, cannot be trusted; only arming "to teeth" protects the U.A.R., Israel''s smallness and encouragement of Jewish immigration making expansion inevitable. Cairo hates to spend scarce exchange on arms but will not become a nation of refugees like Palestine.'
+      n: '[FRUS 1964–68, XVIII, doc. 277](https://history.state.gov/historicaldocuments/frus1964-68v18/d277) (telegram 4851 to Cairo, Feb. 28, a summary from uncleared memcons). Made public: FRUS 1964–68, XVIII (2000). Names: Sadat, Ben-Gurion.'
+      tags: [name:sadat-anwar, name:ben-gurion-david]
+- edit:
+    id: cal.1966-02-25.middle-east
+    base: a5c062de
+    kind: correct
+    set:
+      c: 'Rusk tells Sadat the U.S. is deeply concerned at the Near East arms race, has tried not to be directly or heavily involved, and thinks the area''s security better served without fear from an arms imbalance. Informally: before Vietnam grew acute, U.S. and Soviet mutual example turned arms output down, though Vietnam has since forced heavy spending; could reciprocal restraint flatten the spiral here? If not, a sane future for the Near East is hard to foresee.'
+      n: '[FRUS 1964–68, XVIII, doc. 277](https://history.state.gov/historicaldocuments/frus1964-68v18/d277) (telegram 4851 to Cairo, Feb. 28, a summary from uncleared memcons). Made public: FRUS 1964–68, XVIII (2000). Names: Rusk, Sadat. Parted from the Papers, XVIII, doc. 277: Sadat''s answer is told separately.'
+- edit:
+    id: cal.1966-02-25.middle-east-2
+    base: 7e0b73c9
+    kind: expand
+    set:
+      c: 'Rusk asks whether the U.A.R. fears Israel''s expansion or its existence: both, Sadat says; Rusk: something might be done about the first, less surely about the second. The unalterable U.S. opposition to proliferation covers every country, imported and home-made weapons alike, and their entry into the arms race would make the U.S. react very harshly. Sadat shares the concern: Cairo would be forced into preventive war if Israel got the bomb. Rusk hopes for preventive steps short of war; Israel is under no illusions; the U.S. wants IAEA safeguards accepted as widely as possible.'
+- edit:
+    id: cal.1966-02-25.middle-east-3
+    base: 9415bad8
+    kind: correct
+    set:
+      c: 'Sadat suspects Israel turned down a U.S. try at safeguards for Dimona; Rusk, avoiding a detailed reply, would not take that as a conclusion, and Sadat says "very good". Al-Feqi: Cairo said at Vienna it would accept safeguards, and the French acknowledge that Israel, with French help, could probably now make plutonium on its own; Rusk: recheck, the agreement left no materials behind. A Soviet nuclear-free Near East without Turkey could have advantages. Sadat: the U.A.R. will never act, only react; Rusk calls that important, the trouble being to get Israel to believe it.'
+      n: '[FRUS 1964–68, XVIII, doc. 277](https://history.state.gov/historicaldocuments/frus1964-68v18/d277). Made public: FRUS 1964–68, XVIII (2000). Names: Rusk, Sadat, al-Feqi. The Papers, XVIII, doc. 277, have Rusk not take the refusal as a conclusion, and the French say "probably".'
+- edit:
+    id: cal.1966-02-25.middle-east-4
+    base: 6a9c1109
+    kind: correct
+    set:
+      c: 'Rusk: it is inconceivable that the U.S. would ever support Israeli territorial expansion, though Sadat thinks it could, should U.S.–U.A.R. relations grow poor. The U.A.R.''s economic reforms are the best way to the respect a leading world role needs, an aim posing no problem for relations; Sadat: Israel is the only real problem, perhaps not solved in this generation, but time ended the Crusaders'' 80 years in Egypt. The U.S. public is sensitive: Johnson holds that leaders seeking better relations should not engage in polemics, and would not let Rusk make speeches attacking Nasser; Sadat, smiling, understands. Kamel reports the talks to Cairo.'
+      n: '[FRUS 1964–68, XVIII, doc. 277](https://history.state.gov/historicaldocuments/frus1964-68v18/d277). Made public: FRUS 1964–68, XVIII (2000). Names: Rusk, Sadat, Johnson, Nasser, Kamel. The Papers, XVIII, doc. 277, have Johnson not let Rusk make such speeches.'
+# doc. XXVII 310
+- edit:
+    id: cal.1966-02-28.thailand-2
+    base: 235b782b
+    kind: correct
+    set:
+      c: 'Cooper: the police, above all the provincial, are the weakest link, as a RAND team found last summer: village posting intolerably slow for want of stations and men, though villages build their own; recruiting weak; men should serve their own communities and local police be trained as the government''s presence. AID''s public safety officer is able, but a CIA deputy with Vietnam police experience should run the village program.'
+      n: '[FRUS 1964–68, XXVII, doc. 310](https://history.state.gov/historicaldocuments/frus1964-68v27/d310) (n.2: the RAND study, RM 4744, not found). Made public: FRUS 1964–68, XXVII (2000). Names: Cooper. The Papers, XXVII, doc. 310, give the RAND study''s number, which belongs in the cite.'
+- edit:
+    id: cal.1966-02-28.thailand-3
+    base: d153c766
+    kind: expand
+    set:
+      c: 'Cooper: the U.S. needs the Thais at least as much as they need, or think they need, the U.S. Cooper recommends exchanging ideas and U.S. personnel between Vietnam and Thailand, lessons going both ways; relating Thailand and Laos to Vietnam in Washington planning; giving Thai counter-insurgency the management considered for Vietnam pacification; and a counter-insurgency czar in Bangkok, like Porter in Saigon.'
+# doc. XXXIV 146
+- add:
+    entry:
+      id: cal.1966-02-28.middle-east-3
+      when: Feb. 28
+      date: '1966-02-28'
+      place: cambridge-ma
+      thread: middle-east
+      also: [egypt, israel]
+      part_of: cal.1966-02-28.middle-east
+      c: 'Wiesner: Egypt and Israel would welcome lower arms bills without added risk, Egypt only if it did not seem to be dealing with Israel; Egypt, short of water despite Aswan and fearing an Israeli bomb, seems anxious for a like project, as a visiting Egyptian says and Goldberg confirms from Egypt''s U.N. ambassador; Israel, Wiesner is told, would try a substantial defense cut next year if assured Egypt would not raise its own spending.'
+      n: '[FRUS 1964–68, XXXIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v34/d146). Made public: FRUS 1964–68, XXXIV (1999). Names: Wiesner, Goldberg.'
+      tags: [name:wiesner-jerome-b, name:goldberg-arthur-j]
+- edit:
+    id: cal.1966-02-28.middle-east
+    base: 9544b4c4
+    kind: correct
+    set:
+      c: 'Wiesner to Johnson: the U.S.-Israel desalting project could bring nuclear disarmament and some arms cuts to the Middle East, if the approach is bold: a plant for Egypt too, both declaring no nuclear weapons, perhaps registered with the U.N., IAEA inspection of all nuclear facilities, U.S. reprocessing of spent fuel, and, hardest, limits on conventional arms, for which the wish for water plants is a powerful lever; what each country would welcome is told apart.{1} Conventional arms could be limited by budgets or by a freeze on new weapons.{2}'
+      n: '[FRUS 1964–68, XXXIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v34/d146). Made public: FRUS 1964–68, XXXIV (1999). Names: Wiesner, Johnson. Parted from the Papers, XXXIV, doc. 146: what each country would welcome is told separately.'
+- edit:
+    id: cal.1966-03-11.middle-east
+    base: 1ecd0d6f
+    kind: correct
+    set:
+      c: 'Komer to Johnson, with Wiesner''s letter: a "glorious scheme" of U.S. reactors as sweeteners for the U.A.R. and Israel to cut military budgets and forgo the bomb, to go to State and ACDA, but only a long shot. Israel might agree if Nasser froze new conventional weapons, but no old Arab hand sees a prayer of that; and why pay with a reactor for Nasser to forgo a bomb with no nuclear potential? The U.S. has made clear to Israel it would insist on IAEA controls on a new reactor; asking them on French-supplied Dimona would bring a violent reaction, as a false leak did, and Israel already lets the U.S. police it secretly.'
+      n: '[FRUS 1964–68, XXXIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v34/d146) (nn.2–4). Made public: FRUS 1964–68, XXXIV (1999). Names: Komer, Johnson, Wiesner, Nasser. The Papers, XXXIV, doc. 146 nn.3–4, have the U.S. make the controls clear to Israel, not agree them, and the prayer refer to Nasser''s freeze.'
+# parents name their parts
+- add-words:
+    id: cal.1966-02-23.middle-east-yemen-4
+    after: Nasser entered the Jidda Agreement under economic pressure at home and probably after strong U.S. words.
+    words: Faisal's answer and Rusk's further word are told apart.
+    text: '[FRUS 1964–68, XXI, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v21/d389)'
+- add-words:
+    id: cal.1966-02-26.soviet-union-culture
+    after: Sinyavsky had a good name among liberal intellectuals and youth.
+    words: Kohler on the publicity and its gain is told apart.
+    text: '[FRUS 1964–68, XIV, doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v14/d152)'
+- add-words:
+    id: cal.1966-02-27.britain
+    after: Johnson sees the message.
+    words: Wilson supposes that Johnson, the more accomplished politician, may have reached the same conclusion first.
+    text: '[FRUS 1964–68, XII, doc. 258](https://history.state.gov/historicaldocuments/frus1964-68v12/d258)'
