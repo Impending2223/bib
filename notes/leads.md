@@ -4905,3 +4905,23 @@ Undated in the book, for another source:
 - The Leyland bus contract and European sales to Cuba (XXXII, doc. 249), undated there: `cal.1964-03-06.cuba-5`.
 - The talk on Cuba and Vietnam in the Johnson-Russell call of Mar. 9, not printed (XXXI, doc. 396): Johnson Library, Tape F64.16, Side B, PNO 3 (`cal.1964-03-09.latin-america`).
 - Whether Komer's "UAR/Israeli Missile Problem" paper of Mar. 6 (XVIII, doc. 27 n.4) is the paper of that title at `cal.1964-02-15.israel`.
+
+
+## FRUS 1961-63, the documents of Dec. 7-9, 1961 (frus-1961-12-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-3-sonnet.md)
+
+### National
+
+- Defense: the Bissell task force report, "Elements of U.S. Strategy To Deal with 'Wars of National Liberation'" (FRUS 1961–63, VIII, supplement), and the Special Group's memorandum on it, not found. cal.1961-12-08.defense.
+- Defense: McNamara to Kennedy, Dec. 7, and Kaysen's second memorandum of Dec. 9 on the fiscal 1963 budget (Kennedy Library, NSF). cal.1961-12.defense.
+- Intelligence: the marked attachment to Rusk's memorandum on covert funding of private organizations, not printed (XXV, doc. 94); what U. Alexis Johnson did with it.
+- Law of the sea: FRUS 1961–63, XXV, docs. 490, 494 and 496.
+
+### Foreign
+
+- West New Guinea: the meetings at State of Dec. 8, of which no other record was found (XXIII, doc. 207 n.3).
+- Katanga: the enclosure with the Defense Department's views on U.N. operations (XX, doc. 153 n.4).
+
+### Names
+
+- Santos, Aytona, Cruz, Nable and Press reports' Rodriguez and Romualdez are named by surname only (FRUS 1961-63, XXIII, doc. 362; cal.1961-12-09.philippines, -3, -4): their given names from a source of the span.
+- The U.S. Ambassador at the Malacanang farewell dinner of Dec. 7 is not named (cal.1961-12-07.philippines-4).
