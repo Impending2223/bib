@@ -15,6 +15,7 @@ The 1968 series: a calendar, a bibliography and a set of reference tables for Am
 | [Indicators](https://impending2223.github.io/bib/indicators.html) | The economic indicators set under each calendar month, 1960–69: what each series measured then and measures today, its sources, and every figure, as first reported and as revised. Each calendar carries the part of this statement that concerns its own months. |
 | [Ebooks and feeds](https://impending2223.github.io/bib/ebooks.html) | The daybook's documents as ebooks (EPUB), a month a book, Jan. 1960–Jan. 1969: every FRUS document of the month in full, the President's Public Papers by title, day by day. The White House recordings the Miller Center gives free as podcast feeds (RSS), a year a feed, each recording dated by the day it was made, in date order; [all the feeds](https://impending2223.github.io/bib/feeds/recordings.opml) (OPML). |
 | [Works](https://impending2223.github.io/bib/works.html) | The bibliography, A to Z: every work the series cites, one entry a work (6,552), with where each is cited. |
+| [Patches](https://impending2223.github.io/bib/patches.html) | The patch viewer: each merged patch of the readings (`inbox/merged/`) shown as calendar entries, with what it changed marked: words added, words struck, entries new. |
 | [The reader](https://impending2223.github.io/bib/) | All of it on one page, cross-referenced. |
 
 ### The calendar's pages
