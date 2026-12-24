@@ -4584,7 +4584,7 @@ Undated in the book, for another source:
 ## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 233-255 (aapd-1961-8, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-8-sonnet.md)
 ### Records not yet read
 - AAPD 1961, no. 248, 1053-1054: Adenauer's note of the Aug. 3 talk at Cadenabbia with Strauss and Carstens (in no list of this run; nos. 258, 259 and 264 carry the sequels).
-- *Besondere Bemühungen*, 39-40: the release of Toussaint, Schmidt and Hitzegrad (cal.1961-12.czechoslovakia-4).
+- *Besondere Bemühungen*, 39-40: the release of Toussaint, Schmidt and Hitzegrad (cal.1961-12.czechoslovakia-2).
 - Adenauer, *Briefe 1959-1961*, 76-77 and 299; *Chruschtschows Westpolitik*, III, 314-355; *Ulbricht, Chruschtschow und die Mauer*, 93-94.
 - DDF 1961, II, 242-262, and FRUS 1961-63, XIV, docs. 95-97: the French and American records of the Aug. 5-6 meetings (cal.1961-08-05.berlin-and-vienna).
 - DzD IV/6, 1503 and 1529: the East Berlin decision of Aug. 4 and order of Aug. 9 (cal.1961-08-09.east-germany).
@@ -4951,7 +4951,7 @@ Undated in the book, for another source:
 - Berlin: *The New York Times*, Dec. 12, 1961, on Menshikov's speech (XIV, doc. 236 n.3). cal.1961-12-11.berlin-and-vienna.
 - Congo: *Public Papers of the Secretaries-General*, VI, 57–59, U Thant's statement of Dec. 10, 1961 (XX, doc. 154 n.3). cal.1961-12-10.congo.
 - Congo: *Department of State Bulletin*, Jan. 1, 1962, 12–13, Ball's briefing statement of Dec. 13 (XX, doc. 156 n.5). cal.1961-12-13.congo.
-- State: records of the Tuesday planning lunches, Bundy Files, Lot 85 D 240 (XXIII, doc. 212 n.1). cal.1961.transition-and-staff-4.
+- State: records of the Tuesday planning lunches, Bundy Files, Lot 85 D 240 (XXIII, doc. 212 n.1). cal.1961.transition-and-staff-5.
 - Ball Papers, Kennedy Library, telephone conversations of Oct. 2, Nov. 22 and Dec. 11, 1961. cal.1961-10-02.trade, cal.1961-11-22.trade, cal.1961-12-11.laos-3.
 
 ### Names
