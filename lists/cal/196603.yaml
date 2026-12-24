@@ -2693,7 +2693,7 @@ entries:
     part_of: cal.1966-03-07.greece
     c: 'CIA Athens on the officers: both factions now mean to neutralize officers linked to Aspida, identifying those in secondary Athens commands, replacements to speed in March; Stamatelopoulos''s group favors retired Maj. Gen. Georgios Ballas as figurehead; Col. Lazaris, director of the army staff chief''s office, well thought of by the Palace and influenced by Stamatelopoulos, is key in placing officers; Spandidakis condones many transfers, thinking the group shares the view that the King would rule by martial law. Back or expected in Athens commands: Mexis, Ledis (heading military police), Ioannides, Patsouros, Roufogalis and Lekkas.'
     n: 'Field Information Report, [FRUS 1964–68, XVI, doc. 225](https://history.state.gov/historicaldocuments/frus1964-68v16/d225). Paras. 2, 6 and n.3 (the source''s comment on Spandidakis). Made public: FRUS 1964–68, XVI (2000). Names: Stamatelopoulos, Ballas, Lazaris, Spandidakis, Mexis, Ledis, Ioannides, Patsouros, Roufogalis, Lekkas.'
-    tags: [name:stamatelopoulos-dimitrios, name:georgios-ballas, name:ioannis-lazaris, name:grigorios-spandidakis, name:roufogalis-michael, name:mexis-antonios, name:ioannis-ledis, name:dimitrios-ioannidis, name:patsouros-theodoros, name:antonios-lekkas]
+    tags: [name:stamatelopoulos-dimitrios, name:georgios-ballas, name:grigorios-spandidakis, name:roufogalis-michael, name:mexis-antonios, name:ioannis-ledis, name:dimitrios-ioannidis, name:patsouros-theodoros, name:antonios-lekkas, name:lazaris-ioannis]
   - id: cal.1966-03-07.transition-and-staff-8
     when: Mar. 7
     date: '1966-03-07'
@@ -8468,11 +8468,6 @@ entries:
     c: 'Same meeting. Kamel: Nasser wishes to leave Yemen with honor; the Arab-Israel issue is quiet, without progress but frozen against deterioration, UAR speeches on it for home use; the UAR will follow the U.S. lead on nonproliferation, is much concerned by reports that Israel is working toward nuclear weapons, and recalls Shepilov''s proposal for nuclear control in the area, which the U.S. refused. On instructions, he says better relations would lessen the urgency of UAR arms buying; its arms are for defense, not aggression, as in the 1956 tripartite invasion.'
     n: '[FRUS 1964–68, XVIII, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v18/d282) (summary to Cairo, Mar. 24). Made public: FRUS 1964–68, XVIII (2000). Names: Kamel, Nasser, Shepilov. Check: the place.'
     tags: [name:kamel-mustafa, name:shepilov-dmitrii-trofimovich, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-22.egypt-2
-        from: frus-check-1966-03-4
   - id: cal.1966-03-22.egypt-6
     when: Mar. 22
     date: '1966-03-22'
@@ -8483,12 +8478,6 @@ entries:
     c: 'Same meeting. Rusk is much interested in Nasser''s "forthcoming statement" on area denuclearization: so far little Soviet cooperation, Moscow having tried to draw in Turkey and Greece, though in NATO; the U.S. will follow up. The U.S. seeks no major part as an arms supplier and is sometimes drawn in (Jordan, Saudi Arabia, Israel), which complicates its relations, but legitimate defense needs and a reasonable balance make it a disagreeable necessity; removing sources of fear and suspicion might help; it is unhappy at economic resources diverted to arms.'
     n: '[FRUS 1964–68, XVIII, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v18/d282) (summary to Cairo, Mar. 24). Made public: FRUS 1964–68, XVIII (2000). Names: Rusk, Kamel, Nasser. Check: the place.'
     tags: [name:rusk-dean, name:kamel-mustafa, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-22.egypt-3
-          - cal.1966-03-22.middle-east-yemen-2
-        from: frus-check-1966-03-4
   - id: cal.1966-03-22.egypt-7
     when: Mar. 22
     date: '1966-03-22'
@@ -8499,14 +8488,6 @@ entries:
     c: 'Same meeting. Kamel asks a new one-year PL-480 agreement of $150 million, which would encourage a pro-Western trend. Rusk: turbulent U.S. domestic politics complicates PL-480, the President needing help; no official answer yet to the UAR request; two six-month agreements are politically "twice as easy" as one year''s. Kamel: a year''s program would strengthen Nasser against Soviet pressure; Kosygin may visit Cairo in May or June; no gap after the present agreement ends June 30, and he hopes the agonizing efforts over the last one will not be repeated.'
     n: '[FRUS 1964–68, XVIII, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v18/d282) (summary to Cairo, Mar. 24). Made public: FRUS 1964–68, XVIII (2000). Names: Rusk, Kamel, Nasser, Kosygin. Check: the place.'
     tags: [name:rusk-dean, name:kamel-mustafa, name:nasser-gamal-abdel, name:kosygin-aleksei]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-22.legislatures-ny
-          - cal.1966-03-22.egypt-2
-          - cal.1966-03-22.egypt-4
-          - cal.1966-03-22.egypt-5
-        from: frus-check-1966-03-4
   - id: cal.1966-03-23.europe-and-the-alliance-france
     when: Mar. 23
     date: '1966-03-23'
@@ -9474,36 +9455,10 @@ entries:
     also: [middle-east-iran-arms]
     follows:
       - cal.1966-03-15.middle-east-iran-arms
-    c: 'The Shah to Johnson, answering the Mar. 16 letter: oil, petrochemical, gas and other revenue should pass $1,500 million a year by 1970, and 70 percent of oil revenue now goes to development, but 1966–70 foreign exchange will make it hard to meet all security needs; parliament has authorized $200 million beyond the $200 million agreement and will authorize more if necessary. He wishes to buy American, asks how far he can be supplied, at interesting prices, and for the survey team''s findings and the experts'' evaluation; he will then decide, tell Washington and await McNamara''s word on the materiel. Delivered to State under a note from the Iranian Ambassador on Mar. 28. His security stance, the corps and the economy apart.'
-    n: '[FRUS 1964–68, XXII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v22/d126) (the delivery from n.1). Doc. 126 has him find it difficult, not impossible, to meet the needs. Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Johnson, McNamara.'
-    tags: [name:pahlavi-mohammed-reza, name:johnson-lyndon-b, name:mcnamara-robert-s, name:rostow-walt-w]
+    c: 'The Shah to Johnson, answering the Mar. 16 letter: the two hold identical views on defense against disruptive elements. Oil and other revenue should pass $1,500 million a year by 1970, 70 percent of oil revenue now going to development, but 1966–70 foreign exchange will not cover security needs; parliament has authorized $200 million beyond the $200 million agreement; he wishes to buy American, asks the survey team''s findings and the experts'' evaluation report, and will await McNamara''s word on the materiel. Delivered to State under a note from the Iranian Ambassador on Mar. 28. Reforms and development apart.'
+    n: '[FRUS 1964–68, XXII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v22/d126) (the delivery from n.1). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Johnson, McNamara.'
+    tags: [name:pahlavi-mohammed-reza, name:johnson-lyndon-b, name:mcnamara-robert-s]
     aliases: [cal.1966-04-07.middle-east-iran-arms]
-    conflict:
-      - field: c
-        ours: 'The Shah to Johnson, answering the Mar. 16 letter: the two hold identical views on defense against disruptive elements. Oil and other revenue should pass $1,500 million a year by 1970, 70 percent of oil revenue now going to development, but 1966–70 foreign exchange will not cover security needs; parliament has authorized $200 million beyond the $200 million agreement; he wishes to buy American, asks the survey team''s findings and the experts'' evaluation report, and will await McNamara''s word on the materiel. Delivered to State under a note from the Iranian Ambassador on Mar. 28. Reforms and development apart.'
-        theirs: 'The Shah answers Johnson''s letter almost at once: his economic revolution is not neglected in pressing for arms (illiteracy, rural life and health, new land, fertilizer); oil earnings should put Iran on its feet by 1970, but till then it needs help to build an effective military while putting most resources into development.'
-        base: null
-        from: 'frus-check-1966-04-1: combined cal.1966-04-07.middle-east-iran-arms'
-      - field: when
-        ours: Mar. 25
-        theirs: By Apr. 7
-        base: null
-        from: 'frus-check-1966-04-1: combined cal.1966-04-07.middle-east-iran-arms'
-      - field: date
-        ours: '1966-03-25'
-        theirs: '1966-04-07'
-        base: null
-        from: 'frus-check-1966-04-1: combined cal.1966-04-07.middle-east-iran-arms'
-      - field: thread
-        ours: iran
-        theirs: middle-east-iran-arms
-        base: null
-        from: 'frus-check-1966-04-1: combined cal.1966-04-07.middle-east-iran-arms'
-      - field: n
-        ours: '[FRUS 1964–68, XXII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v22/d126) (the delivery from n.1). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Johnson, McNamara.'
-        theirs: '[FRUS 1964–68, XXII, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v22/d128) (Rostow''s summary; the letter is in docs. 124 and 126). Made public: FRUS 1964–68, XXII (1999). Names: Shah, Johnson, Rostow. Check: the day and the place.'
-        base: null
-        from: 'frus-check-1966-04-1: combined cal.1966-04-07.middle-east-iran-arms'
   - id: cal.1966-03-25.iran-2
     when: Mar. 25
     date: '1966-03-25'
@@ -9562,11 +9517,6 @@ entries:
     c: 'Same meeting, debt and savings. Solomon: State''s estimate next week of what debt prepayments can be negotiated; Fowler asks Deming and Trued to work on them. Fowler: Johnson takes great interest in the voluntary savings plan, and pressing the military abroad would not discriminate, civilians at home being pressed too. Mann: junior officers'' pay is too low to save much from; officials might be asked to buy American cars. Kovarik: at 6 or 7 percent interest military personnel would save more; he and Connor: anything involuntary for officials should be tied to tourist restriction.'
     n: '[FRUS 1964–68, VIII, doc. 88](https://history.state.gov/historicaldocuments/frus1964-68v08/d88) (minutes). Made public: FRUS 1964–68, VIII (1998). Names: Solomon, Fowler, Deming, Trued, Johnson, Mann, Kovarik, Connor.'
     tags: [name:solomon-anthony-m, name:fowler-henry-h, name:deming-frederick-l, name:trued-merlyn-n, name:johnson-lyndon-b, name:mann-thomas-c, name:robert-kovarik, name:connor-john-t]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-25.economy-gold-5
-        from: frus-check-1966-03-4
   - id: cal.1966-03-25.economy-gold-8
     when: Mar. 25
     date: '1966-03-25'
@@ -9577,12 +9527,6 @@ entries:
     c: 'Same meeting, aid. Gaud: dollar financing of local costs is down to tens of millions, under letters of credit, a Zwick committee studying how well the tie works; Fowler asks a budget ceiling on it, shared flexibly among countries, and Gaud promises an estimated range, countries and reasons. Gaud: since Mar. 15 AID buys offshore only for Vietnam and Laos, from tied countries such as Taiwan, Korea and Thailand, mostly goods the U.S. imports; some, cement among them, cost too much to buy at home.'
     n: '[FRUS 1964–68, VIII, doc. 88](https://history.state.gov/historicaldocuments/frus1964-68v08/d88) (minutes). Made public: FRUS 1964–68, VIII (1998). Names: Gaud, Zwick, Fowler.'
     tags: [name:gaud-william-s, name:zwick-charles-j, name:fowler-henry-h]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-25.economy-gold-4
-          - cal.1966-03-25.economy-gold-2
-        from: frus-check-1966-03-4
   - id: cal.1966-03-25.economy-gold-9
     when: Mar. 25
     date: '1966-03-25'
@@ -9593,11 +9537,6 @@ entries:
     c: 'Same meeting, wheat. Koffsky: the Soviet bloc may buy none this year, not known for months, though it might take $100 million a year; Moscow dislikes cargo preference and may avoid buying at all, the long-run answer lying with Labor and Justice. Fowler asks whether a long-run package with a short-term transport subsidy is best; Koffsky agrees. Two-thirds of a ten-cent price rise is in, the rest hoped for about midyear, the whole worth about $45 million a year; farm exports look to rise $300 million in 1966.'
     n: '[FRUS 1964–68, VIII, doc. 88](https://history.state.gov/historicaldocuments/frus1964-68v08/d88) (minutes). Made public: FRUS 1964–68, VIII (1998). Names: Koffsky, Fowler.'
     tags: [name:koffsky-nathan-m, name:fowler-henry-h]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-25.economy-gold-3
-        from: frus-check-1966-03-4
   - id: cal.1966-03-25.economy-gold-10
     when: Mar. 25
     date: '1966-03-25'
@@ -11635,11 +11574,6 @@ entries:
     c: 'Same report: he recalls drawing up his report to ministers at the end of 1965, disturbed at the lack of progress; a decision to fail would matter as much as one to succeed.'
     n: '[FRUS 1964–68, VIII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v08/d308) (released to the press). Made public: FRUS 1964–68, VIII (1998). Names: Wyndham White.'
     tags: [name:wyndham-white-eric]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-30.iran-2
-        from: frus-check-1966-03-4
   - id: cal.1966-03-30.trade-2
     when: Mar. 30
     date: '1966-03-30'
@@ -11649,12 +11583,6 @@ entries:
     c: 'Same report, the sectors. Some, perhaps considerable, progress has identified tariff cuts on industrial goods, though he doubts the bilateral exploration has gone far enough for the autumn; agriculture invites "complete depression": cereals obstacles identified, dairy and meat usefully examined, no comprehensive offers, concrete ones at present seemingly impossible; no clear way to a major advance on tropical products, vital to poorer countries; a gloomy report on cotton textiles is to come.'
     n: '[FRUS 1964–68, VIII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v08/d308) (released to the press). Names: Wyndham White.'
     tags: [name:wyndham-white-eric]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-30.iran-2
-          - cal.1966-03-30.trade-3
-        from: frus-check-1966-03-4
   - id: cal.1966-03-30.iran-3
     when: Mar. 30
     date: '1966-03-30'
@@ -11665,13 +11593,6 @@ entries:
     c: 'Same memorandum, arms: the Shah sees his only immediate threat in the Arab states, Iraq among them, that he thinks Nasser dominates, and wants faster fighters, better air defense and a stronger Gulf navy to guard the southern oil fields; with oil revenue rising, more output pressed from the companies and $200 million in arms credit authorized, he will no longer hear that Iran cannot afford them. He prefers American equipment for logistics but will probably turn to Western Europe if the U.S. is not forthcoming, and hints at Moscow as a last resort, which on a large scale could force out the U.S. military mission.'
     n: '[FRUS 1964–68, XXII, doc. 127](https://history.state.gov/historicaldocuments/frus1964-68v22/d127). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Nasser.'
     tags: [name:pahlavi-mohammed-reza, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-03-30.iran-2
-          - cal.1966-03-30.trade-3
-          - cal.1966-03-30.trade-2
-        from: frus-check-1966-03-4
   - id: cal.1966-03-31.transition-and-staff
     when: Mar. 31
     date: '1966-03-31'
