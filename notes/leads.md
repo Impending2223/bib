@@ -4527,3 +4527,21 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 - cal.1966-12-14.middle-east-samu: the day Goldberg briefed Comay (FRUS XVIII, doc. 369 n.3; USUN telegram 3188).
 - cal.1966-12-28.congo: no copy of Tshombe's letter to Johnson found (FRUS XXIII, doc. 487 n.2).
+
+## FRUS documents of Dec. 8-12, 1966 (frus-1966-12-3, Dec. 24, 2026)
+
+### Records to read
+- cal.1966-12-08.iran, cal.1966-12-10.middle-east-samu, cal.1966-12-09.vietnam-marigold: unprinted records the footnotes name, registered as witnesses (Amman 1415 and 1457; Warsaw 1422; Tehran 2435).
+- cal.1966-12-08.india-and-china-food, cal.1966-12-12.vietnam-barrier: the Johnson-Katzenbach (Dec. 8) and Johnson-McNamara (Dec. 12) recordings.
+- cal.1966-12-23.vietnam-macv: the CIA study "The South Vietnamese Army Today" (Dec. 12).
+- cal.1966-12-05.testing: Documents on Disarmament, 1966, 798-802 (Resolution 2162; Nabrit's statement).
+- cal.1966-12-08.soviet-union: the Paris declaration, American Foreign Policy: Current Documents, 1966, 422-425.
+- cal.1966-12-09.vietnam-marigold: Herring, Secret Diplomacy, 293-295.
+- FRUS documents named and not on the list: X, docs. 145, 150, 170; XI, docs. 169-171; XV, doc. 186.
+
+### Days, places and names to find
+- cal.1966-12-12.africa-algeria-morocco: the days of Harriman's visit to Algiers.
+- cal.1964.malaya: the year of the Cessna loss to Canada (by "two years ago", Dec. 1966).
+- cal.1966-12-09.vietnam-marigold-4: the date of State 98924 (printed as Dec. 2, though it answers Dec. 7).
+- cal.1966-12-12.vietnam-pacification: whether the Cabinet took up national reconciliation on Dec. 15.
+- cal.1966-12-14.india-and-china-food: the day the Congressional delegation reached India.
