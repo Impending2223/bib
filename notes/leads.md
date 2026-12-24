@@ -4118,3 +4118,16 @@ Undated in the book, for another source:
 - The Central Committee's cipher telegram to Gottwald on Svoboda (I, 439 n.57), drafted by Molotov, corrected by Stalin: no date given.
 - Kosmos-305 and Kosmos-306 (I, 449 n.227): the Soviet announcements in the press (`cal.1969-10-22.soviet-union-space-2`, `cal.1969-10-24.soviet-union-space`).
 - The Politburo of Sept. 9, 1969 (I, 448 n.220) and the joint statement of Oct. 27: Pravda's print.
+
+## FBI file 44-28601 (Liuzzo), parts 2, 3, 5, 6 (liuzzoa, c, d, Sonnet readers, merged Dec. 24, 2026)
+- Part 1 of the Vault release (the first papers of Mar. 25-26) is not on the owner's Drive; the FBI Vault.
+- Not released: part 3, report pp. 25 and 43-44; the b7A blocks of the arrested men's statements and the cadets' accounts (part 2, PDF pp. 19, 22-37; part 3, pp. 64-67).
+- Liuzzo's unmailed letters (part 3, PDF p. 45) and her letter to the Detroit Free Press on the Hoffa charges (p. 11): find and date them.
+- The Klan's Mar. 20 parade request: the city's answer (part 3, PDF p. 82, Mayor Earl James).
+- The Fulton County charter of the United Klans, Feb. 21, 1961: the court record.
+- The Detroit, Baltimore and Atlanta papers on the car and the SCLC registration cards (part 3, PDF pp. 36-37).
+- The day Wilkins pleaded under the National Firearms Act, and which probation term is right (`cal.1964-03-11.alabama`); the outcome of the Nov. 7, 1964 charge (`cal.1964-11-07.alabama`): court records.
+- The Laboratory's Apr. 28 firearms findings (`cal.1965-04-28.civil-rights-the-executive-2`): later parts of the file.
+- The Congressional Record pages of the Mar. 29 floor speeches, and Paul Hope in the *Washington Star*, Mar. 28 (`cal.1965-03-29.alabama-3`, `cal.1965-03-29.baker`, `cal.1965-03-29.congress`).
+- The *Washington Post*, Apr. 21, 1965, in print (`cal.1965-04-21.alabama`); the *Tuscaloosa News* photograph of the rally (`cal.1965-04-24.alabama`); the *Birmingham Post-Herald*, May 1 (`cal.1965-05-01.alabama`).
+- The day of Scoggins's order, struck out (`cal.1965-04-25.alabama`): a less redacted release.
