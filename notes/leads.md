@@ -4137,3 +4137,10 @@ Undated in the book, for another source:
 - cal.1961-12-12.european-community: AAPD dates the Swedish, Austrian and Swiss applications 1962; the entry carries a Check.
 - Norstad's ideas of September 1960 (AAPD 1962, doc. 11, n.83), which Adenauer and Spaak's talk of July 26, 1962 turns on.
 - cal.1962-07-13.europe-and-the-alliance-3 and cal.1962-07-13.west-germany-2: whether telegram 2454 (AAPD 1962, no. 286, 1284 n.8) is also the answer to Lilienfeld on the Berlin plans (no. 281, 1259 n.27).
+
+## DDF 1962, II, nos. 1-18, part (ddf-1962-2-r01, merged Dec. 24, 2026)
+
+- French telegrams and despatches the notes of DDF 1962, II, nos. 1, 3, 4, 8, 12, 14 and 18 name: registered as witnesses, none read.
+- *L'Année politique* 1962 and *Le Monde*, July 3-12, 1962: de Gaulle and Adenauer's visit.
+- cal.1961.comecon: DDF 1962, II, no. 3, 7 nn.2-3 puts the Romanian Central Committee session in December 1961 (Check entered); the Bucharest telegrams of Dec. 8 and 12, 1961.
+- cal.1962-06-06.comecon: the close, June 9 by DDF 1962, II, no. 3, 6 n.2 (Check entered); the communiqué in *Articles et documents*, no. 01257.

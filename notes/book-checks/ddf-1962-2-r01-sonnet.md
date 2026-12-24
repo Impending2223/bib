@@ -56,3 +56,8 @@ Made from a search of the text of the pages read for years up to 1960, and from 
 
 - French telegrams and despatches named by the notes (witness rows), not read.
 - L'Année politique 1962 and Le Monde, July 3-12, 1962, for de Gaulle and Adenauer's visit.
+
+## Merger (Dec. 24, 2026)
+
+- The July 3-5 sittings (no. 4) and the other units already standing were folded into the standing entries (AAPD 1962, nos. 271-277 among them), speaker by speaker.
+- The row of the table above on references to standing acts: each given a cite or words on its standing entry. The 1960 rows of that table (Apr.-May 1960 visit and summit) are inside the span and were cited likewise. Norstad's 1960 plan (29-30) is told in cal.1962-07-04.europe-and-the-alliance-2 as Norstad's words; DDF 1960-1, no. 131, not identified here, does not fix a 1960 entry to take the cite.
