@@ -6684,3 +6684,72 @@ Each awaits a source that gives its time; the book gives none.
 - Osterheld, *Kanzlerjahre*, pp. 138-139, on the cabinet committee on British entry that was not formed (no. 291, 1299 n.14; cal.1962-07-17.european-community-11).
 - *Ben Gurion und Adenauer*, pp. 330-344 (no. 268, 1185 n.9; cal.1960-03-14.israel-3).
 - Stiftung Bundeskanzler-Adenauer-Haus, III/61: Adenauer's talk with Modibo Keita, June 7, 1962 (no. 268, 1186 n.11; cal.1962-06-07.mali).
+## Documents diplomatiques français 1960, tome I, nos. 38-96, those of order 2 (ddf-1960-1o2b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2b-sonnet.md)
+- Poland's approaches to the West named without dates: Jarosewicz's American journey, Roman Fidelski's mission to Italy, the British Energy Minister Wood's stay in Poland (w.ddf-1960, I, 157 n.4). With [[cal.1960-02-10.poland]]; look in the Warsaw telegrams or the Polish press.
+- Nowa Huta: the day and course of the dispute (w.ddf-1960, I, 101 n.1; Warsaw telegrams of Apr. 30 and May 3, not printed). With [[cal.1960-04-30.poland]].
+## Documents diplomatiques français 1960, tome I, nos. 2-35, those of order 2 (ddf-1960-1o2a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2a-sonnet.md)
+- The Jan. 12-14 Paris economic meeting and its Sages: the calendar has it; these documents are the French preparations and the appraisal after.
+- Selwyn Lloyd's Strasbourg speech: the Council of Europe record would fix the day (Jan. 20 or 21) (cal.1960-02-03.european-community-3).
+- The Six's next quarterly consultation, Luxembourg, in principle May 9, 1960 (p. 95).
+- Schaus's account of Israel's request for association, and the Netherlands Antilles request of Feb. 2 (pp. 88, 90): follow in the EEC records.
+## Documents diplomatiques français 1960, tome I, nos. 97-127, those of order 2 (ddf-1960-1o2c, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2c-sonnet.md)
+### Records not yet read
+- EMGDN note 5681 of May 1960 on foreign volunteers for Algeria (no. 107, 259 n.1), not printed (`cal.1960-05-06.africa-algeria-morocco`).
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 1-31, those of order 2 (aapd-1961-o2a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-o2a-sonnet.md)
+- Kabinettsprotokolle 1960 and 1961, not reached (cited for the Jan. 25 and 30, 1961, cabinet talks and the war weapons bill, pp. 72-87). With [[cal.1961-01-25.west-germany-4]] and [[cal.1961-01-30.west-germany]].
+- Bundesgesetzblatt 1961, I, 444-450, the War Weapons Control Act, not read. With [[cal.1961-04-20.west-germany-6]].
+## Documents diplomatiques français 1960, tome I, nos. 218-270, those of order 2 (ddf-1960-1o2f, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2f-sonnet.md)
+### Unsourced or undated (no source read dates them)
+- cal.1960-05-19.britain-6 to britain-9: the days of Gaitskell's stand, the Trades Union Council's invitation (and whether the May 26 meeting was held), Barber's answer to the Liberal leader, and the pamphlet Wind of Change (no. 223, 692-693). Look in Hansard and The Times.
+- cal.1960-05-21.testing-2: whether the fuller French disarmament paper went to the four partners on May 30 (no. 228, 709). Look in FRUS 1958-60, III.
+- cal.1960-06-14.egypt-2: the day Egypt and Britain resumed relations, which Weber mentions (no. 267, 811).
+## Documents diplomatiques français 1960, tome I, nos. 273-310, those of order 2 (ddf-1960-1o2g, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2g-sonnet.md)
+### Records not yet read
+- The Melun proceedings (June 25-29, 1960), printed in DDF 1960, tome II. With [[cal.1960-06-30.france]].
+- *New York Times*, June 29 (Sulzberger) and June 30 (editorial), *Washington Post*, June 27, and *Chicago Sun-Times*, June 26 (Sevareid), cited through no. 310 and not read. With [[cal.1960-06-29.africa]], [[cal.1960-06-30.africa-14]], [[cal.1960-06-27.africa-3]] and [[cal.1960-06-26.africa-6]].
+- The unprinted telegrams the notes name (rows in inbox/witnesses/2026-12-23-ddf-1960-1o2g-sonnet.yaml, none read).
+## Documents diplomatiques français 1960, tome I, nos. 168-215, those of order 2 (ddf-1960-1o2e, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2e-sonnet.md)
+### Records not yet read
+- Chambon's Hanoi dispatches 216 of Mar. 1 and 437 of Apr. 18, not found by the editors (no. 215, 616-617); dispatch 521 of May 5 is analysed under no. 290. With [[cal.1960-03-01.vietnam-2]] and [[cal.1960-04-18.vietnam-4]].
+## Documents diplomatiques français 1960, tome I, nos. 129-164, those of order 2 (ddf-1960-1o2d, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2d-sonnet.md)
+### Dates to check
+- The conference on the property of the former AOF: "Thursday, 19 March" 1960 was a Saturday. With [[cal.1960-03-19.africa-9]].
+- The Bobo-Dioulasso meeting of the Entente: Mar. 8-9 or 8-11. With [[cal.1960-03-08.ivory-coast]].
+- Yugoslavia's oral claims on the *Slovenija*: Apr. 2 or 3. With [[cal.1960-04-03.yugoslavia]].
+- The Hungarian amnesty: declared Mar. 31, the decree published Apr. 1. With [[cal.1960-03-31.comecon]].
+- The National Assembly's vote on Title XII: May 11 or 12. With [[cal.1960-05-12.africa-2]].
+### Persons
+- Whether Lamrani of the Office chérifien des phosphates (no. 162) is Mohamed Karim-Lamrani, and is the Lamrani of Ibrahim's cabinet (no. 29), as the volume's index has it.
+### Records not yet read
+- The unprinted Brussels, Léopoldville, Belgrade, Tunis, Addis Ababa, Conakry and Geneva telegrams and despatches, and the *Le Monde* issues of 1960 (rows in inbox/witnesses/2026-12-23-ddf-1960-1o2d-sonnet.yaml, none read).
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 34-63, those of order 2 (aapd-1961-o2b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-o2b-sonnet.md)
+### Records not yet read
+- AAPD 1962, vols. I and III: the documents on Samorè and Splett (cited by no. 42 n.8, p. 173); the entry of Aug. 21, 1962, rests on the 1961 volume's note. With [[cal.1962-08-21.west-germany]].
+- The U.S. draft memorandum of Jan. 11, 1961, on the balance of payments (p. 229 n.8, from no. 5): not in the series. With [[cal.1961-01-11.west-germany-2]].
+### Dates to check
+- Strauss against developing Blue Streak further (p. 156 n.10) is told "By Feb. 7"; the day he said it is open. With [[cal.1961-02-07.space-3]].
+## Documents diplomatiques français 1960, tome II, nos. 1-15 (ddf-1960-2a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-2a-sonnet.md)
+### Unsourced or undated (no source read dates them)
+- Novotný's and Fierlinger's visits to China, where Czech leaders showed sympathy for Peking's theses (nos. 2-3). With [[cal.1960-07-02.china-moscow-1960]].
+- Contacts with Pompidou and others at the time of the early 1960 approaches (no. 7, p. 23 n.1, citing Lacouture, III, 107). With [[cal.1960-02.france-2]].
+- A note of the Syndicat national des éditeurs of Nov. 21 on French books in Yugoslavia, the year not given (no. 13, p. 47 n.3). With [[cal.1960-06.yugoslavia-2]].
+### Dates to check
+- Khrushchev's speech at Bucharest: June 23 (no. 10, p. 41 n.2) or June 21 (tome I). With [[cal.1960-06-20.soviet-union]].
+- The speech of May 28 that no. 11, p. 43, calls one to the Supreme Soviet: whether it is that of [[cal.1960-05-28.soviet-union-2]].
+- The days of Aoueini's talk with Boisséson and of Lon Nol's talk with General Chase. With [[cal.1960-04-01.lebanon]] and [[cal.1960-07-06.cambodia-2]].
+### Records not yet read
+- The other version of the instructions to Moris (no. 7, p. 20 n.1). With [[cal.1960-06-20.france-8]].
+- Debré, *Gouverner 1958-1962*, 253-258, and Tricot, *Les sentiers de la paix*, 187-190, on Melun (no. 7, p. 13 n.1). With [[cal.1960-06-25.europe-and-the-alliance-france]].
+## Documents diplomatiques français 1960, tome II, nos. 16-32 (ddf-1960-2b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-2b-sonnet.md)
+### Records not yet read
+- II, no. 33 (a tripartite meeting on the Congo, Paris, July 18), from p. 117, outside the run; its notes give Yawa's resignation of July 17. With [[cal.1960-07-18.congo-8]].
+- The unpublished telegrams behind the notes' statements, at the French diplomatic archives (the run's entries flagged "To check").
+### Dates to check
+- Khrushchev's press conference in Austria on West Germany and Berlin: July 7 (II, no. 32, p. 107 n.1) or the farewell conference of July 8 (FRUS 1958–60, IX, doc. 327). With [[cal.1960-07-07.soviet-union]] and [[cal.1960-07-08.berlin-and-vienna]].
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 307-329 (order 1; aapd-1961-11, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-11-sonnet.md)
+### Records not yet read
+- FRUS 1961-63, XIV, doc. 133 (Grewe with Kennedy, Aug. 30). With [[cal.1961-08-30.berlin-and-vienna-18]].
+- FRUS 1961-63, Western Europe and Berlin microfiche supplement, doc. 161 (Rusk's call to Grewe, Sept. 6). With [[cal.1961-09-06.berlin-and-vienna-7]].
+- DzD IV/7 (the statements of Aug.-Sept. 1961 the notes cite).
+- The NATO archive's files at nato.int/cps/en/natohq/71081.htm and 71082.htm (Sept. 2 and 4, 1961). With [[cal.1961-09-04.europe-and-the-alliance]].
+- Stikker, *Bausteine*, 419 (July 11-12, 1961).

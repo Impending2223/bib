@@ -675,6 +675,12 @@ entries:
     c: The multilateral GATT tariff conference opens at Geneva. Randall makes the U.S. opening statement. Wyndham-White is chairman, after McKinnon of Canada withdrew from consideration.
     n: '[FRUS 1958–60, IV, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v04/d133) n.1 (Randall''s statement at the opening meeting: Department of State Bulletin, Sept. 19, 1960, 453–56). [[w.akten-zur-auswartigen-politik]], no. 14, 102 n.11. [[w.ddf-1962]], I, no. 195, 678 n.3. Names: Randall, Wyndham-White, McKinnon. Check: the chairman''s selection, the day.'
     tags: [name:randall-clarence-b, name:wyndham-white-eric, name:mckinnon, a:place:geneva, a:polity:ca]
+    conflict:
+      - field: n
+        ours: '[FRUS 1958–60, IV, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v04/d133) n.1 (Randall''s statement at the opening meeting: Department of State Bulletin, Sept. 19, 1960, 453–56). [[w.akten-zur-auswartigen-politik]], no. 14, 102 n.11. [[w.ddf-1962]], I, no. 195, 678 n.3. Names: Randall, Wyndham-White, McKinnon. Check: the chairman''s selection, the day.'
+        theirs: '[FRUS 1958–60, IV, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v04/d133) n.1 (Randall''s statement at the opening meeting: Department of State Bulletin, Sept. 19, 1960, 453–56). [[w.aapd-1961]], no. 31, 129 n.6. Names: Randall, Wyndham-White, McKinnon. Check: the chairman''s selection, the day.'
+        base: '[FRUS 1958–60, IV, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v04/d133) n.1 (Randall''s statement at the opening meeting: Department of State Bulletin, Sept. 19, 1960, 453–56). Names: Randall, Wyndham-White, McKinnon. Check: the chairman''s selection, the day.'
+        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-01.china-economy
     when: Sept. 1
     date: '1960-09-01'
@@ -2247,6 +2253,13 @@ entries:
     c: Khrushchev visits Finland.
     n: '[FRUS 1961–63, XVI, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v16/d189) (n.1). Names: Khrushchev. Check: the places visited.'
     tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1960-09-02.space
+    when: Sept. 2
+    date: '1960-09-02'
+    thread: space
+    also: [britain]
+    c: The British government asks several European governments whether they will join in developing rockets, from its Blue Streak and Black Knight, to put scientific satellites into space.
+    n: '[[w.aapd-1961]], no. 10, 40-41 n.4. To check: the note of Müller-Roschach of the day, B 22 (Referat 202), Bd. 232 (cited by [[w.aapd-1961]], no. 10, 40-41 n.4).'
   - id: cal.1960-09-02.congress
     when: By Sept. 2
     date: '1960-09-02'
@@ -3199,7 +3212,7 @@ entries:
     thread: cambodia
     c: Lon Nol tells General Chase, head of the Military Assistance Advisory Group, that Sihanouk has just instructed him to go to the United States, and that he expects to leave within ten days.
     n: '[FRUS 1958–60, XVI, doc. 146](https://history.state.gov/historicaldocuments/frus1958-60v16/d146) (Trimble''s comment in the telegram of Sept. 3). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-09-02.cambodia]]. Names: Lon Nol, Chase, Sihanouk.'
-    tags: [name:lon-nol, name:chase-william-c, name:norodom-sihanouk, a:polity:us]
+    tags: [name:lon-nol, name:norodom-sihanouk, a:polity:us, name:chase-charles-h]
   - id: cal.1960-09-03.indonesia
     when: Sept. 3
     date: '1960-09-03'
@@ -4792,6 +4805,93 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 41: 2'
         - 'w.gellman-campaign-of-the-century 175: 5'
     tags: [name:kennedy-john-f, state:wa, city:seattle, a:place:seattle, a:place:oregon, name:bill-buskirk]
+    conflict:
+      - field: c
+        ours: 'Seattle, the Civic Auditorium. Kennedy: the people "want this country to begin to move again." The crowd below expectations, 500 to 600 seats short of 5,800, by the Times. The advance work in Washington and Oregon "atrocious," by White''s account. Asked by the reporter Bill Buskirk how he will answer attacks on his Catholicism, above all in the South, Kennedy says some will never vote for him, but he does not believe "that anyone would throw away their vote by voting for me or against me because of my religion, rather than the things for which I might stand."'
+        theirs: 'Seattle, the Civic Auditorium. Kennedy: the people "want this country to begin to move again." The crowd below expectations, 500 to 600 seats short of 5,800, by the Times. The advance work in Washington and Oregon "atrocious," by White''s account. He says it is an unfortunate fact that peace can be secured only by preparing for war, and quotes Churchill: "We arm to parley".'
+        base: 'Seattle, the Civic Auditorium. Kennedy: the people "want this country to begin to move again." The crowd below expectations, 500 to 600 seats short of 5,800, by the Times. The advance work in Washington and Oregon "atrocious," by White''s account.'
+        from: git merge lists/cal/196009.yaml
+      - field: cuts
+        ours:
+          -
+            - 30
+            - '1'
+          -
+            - 94
+            - '2'
+          -
+            - 171
+            - '3'
+          -
+            - 246
+            - '4'
+          -
+            - 564
+            - '5'
+        theirs:
+          -
+            - 30
+            - '1'
+          -
+            - 94
+            - '2'
+          -
+            - 171
+            - '3'
+          -
+            - 246
+            - '4'
+          -
+            - 375
+            - '5'
+        base:
+          -
+            - 30
+            - '1'
+          -
+            - 94
+            - '2'
+          -
+            - 171
+            - '3'
+          -
+            - 246
+            - '4'
+        from: git merge lists/cal/196009.yaml
+      - field: n
+        ours: 'Speech of Senator John F. Kennedy, Civic Auditorium, Seattle, WA, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa) (Sept. 6, 1960). "Kennedy Pledges ''Fight for Peace,''" [*New York Times*, Sept. 8, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html), at 1, 24. [[w.white-making-of-the-president]], 258 (the advance work, "particularly in Washington and Oregon," atrocious; no stop or day); [[w.kallina-kennedy-v-nixon]], 103 (the advance work in Oregon and Washington "atrocious" by the admission of Kennedy''s admirers; no stops or days); [[w.communications-freedom-of-communications-part]], 134–36 (the speech); [[w.cq-weekly-report]], Jan. 13, 1961, 41; [[w.gellman-campaign-of-the-century]], 175. To check: *Freedom of Communications*, pt. 1, 123, 137 and 1285–89 (cited by [[w.gellman-campaign-of-the-century]], 175 n.19). See [[cal.1960-09-05.elections-1960]], [[cal.1960-09-06.elections-1960-kennedy]]. Names: Kennedy, Buskirk.'
+        theirs: 'Speech of Senator John F. Kennedy, Civic Auditorium, Seattle, WA, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa) (Sept. 6, 1960). "Kennedy Pledges ''Fight for Peace,''" [*New York Times*, Sept. 8, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html), at 1, 24. [[w.white-making-of-the-president]], 258 (the advance work, "particularly in Washington and Oregon," atrocious; no stop or day); [[w.kallina-kennedy-v-nixon]], 103 (the advance work in Oregon and Washington "atrocious" by the admission of Kennedy''s admirers; no stops or days); [[w.communications-freedom-of-communications-part]], 134–36 (the speech); [[w.aapd-1961]], no. 24, 104 n.11. See [[cal.1960-09-05.elections-1960]], [[cal.1960-09-06.elections-1960-kennedy]]. Names: Kennedy.'
+        base: 'Speech of Senator John F. Kennedy, Civic Auditorium, Seattle, WA, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa) (Sept. 6, 1960). "Kennedy Pledges ''Fight for Peace,''" [*New York Times*, Sept. 8, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html), at 1, 24. [[w.white-making-of-the-president]], 258 (the advance work, "particularly in Washington and Oregon," atrocious; no stop or day); [[w.kallina-kennedy-v-nixon]], 103 (the advance work in Oregon and Washington "atrocious" by the admission of Kennedy''s admirers; no stops or days); [[w.communications-freedom-of-communications-part]], 134–36 (the speech). See [[cal.1960-09-05.elections-1960]], [[cal.1960-09-06.elections-1960-kennedy]]. Names: Kennedy.'
+        from: git merge lists/cal/196009.yaml
+      - field: src
+        ours:
+          c: 71cd2a11
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
+            - 'w.white-making-of-the-president 258: 3'
+            - 'w.kallina-kennedy-v-nixon 103: ?'
+            - 'w.communications-freedom-of-communications-part 134–36: 1'
+            - 'w.cq-weekly-report Jan. 13, 1961, 41: 2'
+            - 'w.gellman-campaign-of-the-century 175: 5'
+        theirs:
+          c: 8add9192
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
+            - 'w.white-making-of-the-president 258: 3'
+            - 'w.kallina-kennedy-v-nixon 103: ?'
+            - 'w.communications-freedom-of-communications-part 134–36: 1'
+            - 'w.aapd-1961 no. 24, 104 n.11: 5'
+        base:
+          c: 76a872bf
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
+            - 'w.white-making-of-the-president 258: 3'
+            - 'w.kallina-kennedy-v-nixon 103: ?'
+            - 'w.communications-freedom-of-communications-part 134–36: 1'
+        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-06.congo-lumumba
     when: Sept. 6
     date: '1960-09-06'
@@ -7420,6 +7520,15 @@ entries:
     c: 'Joseph Alsop''s column: of those interviewed in Akron, 25 percent are for Nixon because they are anti-Catholic.'
     n: '[[w.ambrose-nixon-1987]], 565. Names: Alsop, Nixon. Check: the column''s day; Nixon''s letter of Sept. 7 has it just seen.'
     tags: [name:alsop-joseph, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-09-07.west-germany
+    when: Sept. 7
+    date: '1960-09-07'
+    place: bonn
+    thread: west-germany
+    also: [berlin-and-vienna]
+    c: Janz notes that Bonn has so far been able to stop deliveries to East Germany only by refusing permits until the zone stops obstructing Berlin traffic, the Economics Ministry holding that permits already issued cannot lawfully be revoked.
+    n: '[[w.aapd-1961]], no. 6, 29 n.9. Made public: [[w.aapd-1961]] (2018). To check: Janz, note of Sept. 7, 1960, on goods permits, B 12 (Referat 700), Bd. 220, PA/AA (cited by [[w.aapd-1961]], no. 6, 29 n.9). Names: Janz. Check: the place.'
+    tags: [name:friedrich-janz]
   - id: cal.1960-09-07.iran
     when: Sept. 7
     date: '1960-09-07'
@@ -7577,6 +7686,37 @@ entries:
         - 'w.aapd-1961 no. 262, 1123 n.9: 1, 2'
         - 'w.akten-zur-auswartigen-politik no. 61, 291 n.14: 1, 2'
     tags: [a:polity:ddr, a:place:east-berlin, a:place:berlin]
+    conflict:
+      - field: n
+        ours: '"German Reds Put a Continuing Curb on Berlin Travel," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 7 (the permits; not the passports). [[w.department-of-state-bulletin]], [Sept. 26, 1960, 473–74](https://archive.org/details/departmentofstat431960unit/page/473/mode/1up) (the American statement at Bonn, Sept. 3, on the East German "Decree on Entry into the Capital of the German Democratic Republic (Democratic Berlin) by Citizens of the Federal Republic" of Aug. 30; the Department''s statement of Sept. 9 against "the East German order"); [FRUS 1958–60, IX: Berlin Crisis, 1959–1960; Germany; Austria, doc. 214](https://history.state.gov/historicaldocuments/frus1958-60v09/d214) (Dulles to the NSC, Sept. 21: restrictions on West Germans'' travel to East Berlin). [[w.aapd-1961]], no. 262, 1123 n.9. [[w.akten-zur-auswartigen-politik]], no. 61, 291 n.14. Check: the day; the records read give a decree of Aug. 30, not the permits of Sept. 8, and nothing of the passports. Check: the *Times*, Sept. 9, 1960, at 1, 7, says it was not clear whether the curbs restricted residents of West Berlin from crossing to East Berlin, and reports no refusal of West German passports held by West Berliners. To check: [[w.harrison-driving-the-soviets-up]]; [[w.eisenhower-white-house-years]].'
+        theirs: '"German Reds Put a Continuing Curb on Berlin Travel," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 7 (the permits; not the passports). [[w.department-of-state-bulletin]], [Sept. 26, 1960, 473–74](https://archive.org/details/departmentofstat431960unit/page/473/mode/1up) (the American statement at Bonn, Sept. 3, on the East German "Decree on Entry into the Capital of the German Democratic Republic (Democratic Berlin) by Citizens of the Federal Republic" of Aug. 30; the Department''s statement of Sept. 9 against "the East German order"); [FRUS 1958–60, IX: Berlin Crisis, 1959–1960; Germany; Austria, doc. 214](https://history.state.gov/historicaldocuments/frus1958-60v09/d214) (Dulles to the NSC, Sept. 21: restrictions on West Germans'' travel to East Berlin). [[w.aapd-1961]], no. 262, 1123 n.9. [[w.aapd-1961]], no. 39, 159 n.3. Check: the day; the records read give a decree of Aug. 30, not the permits of Sept. 8, and nothing of the passports. Check: the *Times*, Sept. 9, 1960, at 1, 7, says it was not clear whether the curbs restricted residents of West Berlin from crossing to East Berlin, and reports no refusal of West German passports held by West Berliners. To check: [[w.harrison-driving-the-soviets-up]]; [[w.eisenhower-white-house-years]].'
+        base: '"German Reds Put a Continuing Curb on Berlin Travel," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 7 (the permits; not the passports). [[w.department-of-state-bulletin]], [Sept. 26, 1960, 473–74](https://archive.org/details/departmentofstat431960unit/page/473/mode/1up) (the American statement at Bonn, Sept. 3, on the East German "Decree on Entry into the Capital of the German Democratic Republic (Democratic Berlin) by Citizens of the Federal Republic" of Aug. 30; the Department''s statement of Sept. 9 against "the East German order"); [FRUS 1958–60, IX: Berlin Crisis, 1959–1960; Germany; Austria, doc. 214](https://history.state.gov/historicaldocuments/frus1958-60v09/d214) (Dulles to the NSC, Sept. 21: restrictions on West Germans'' travel to East Berlin). [[w.aapd-1961]], no. 262, 1123 n.9. Check: the day; the records read give a decree of Aug. 30, not the permits of Sept. 8, and nothing of the passports. Check: the *Times*, Sept. 9, 1960, at 1, 7, says it was not clear whether the curbs restricted residents of West Berlin from crossing to East Berlin, and reports no refusal of West German passports held by West Berliners. To check: [[w.harrison-driving-the-soviets-up]]; [[w.eisenhower-white-house-years]].'
+        from: git merge lists/cal/196009.yaml
+      - field: src
+        ours:
+          c: 62fa86dd
+          rows:
+            - 'https://archive.org/details/departmentofstat431960unit/page/473/mode/1up: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d214: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 1, 2'
+            - 'w.aapd-1961 no. 262, 1123 n.9: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 61, 291 n.14: 1, 2'
+        theirs:
+          c: 62fa86dd
+          rows:
+            - 'https://archive.org/details/departmentofstat431960unit/page/473/mode/1up: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d214: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 1, 2'
+            - 'w.aapd-1961 no. 262, 1123 n.9: 1, 2'
+            - 'w.aapd-1961 no. 39, 159 n.3: 1, 2'
+        base:
+          c: 62fa86dd
+          rows:
+            - 'https://archive.org/details/departmentofstat431960unit/page/473/mode/1up: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d214: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 1, 2'
+            - 'w.aapd-1961 no. 262, 1123 n.9: 1, 2'
+        from: git merge lists/cal/196009.yaml
     short: the East German permits
     time_range:
       - 1960-09-08T18:00Z
@@ -14470,6 +14610,15 @@ entries:
     c: Boltze, in Paris, reports that Son Sann told him for Prince Sihanouk that Cambodia proposes consular relations with the Federal Republic early next year, offered to it first; if East Germany wants them too, Cambodia cannot refuse.
     n: '[[w.aapd-1961]], no. 71, 319 n.3. Made public: [[w.aapd-1961]]. To check: Boltze, Drahtbericht Nr. 877, B 12 (Referat 710), Bd. 1553, PA/AA (cited by [[w.aapd-1961]], no. 71, 319 n.3). Names: Boltze, Son Sann, Sihanouk.'
     tags: [name:erich-boltze, name:son-sann, name:norodom-sihanouk]
+  - id: cal.1960-09-13.cameroon
+    when: Sept. 13
+    date: '1960-09-13'
+    place: bonn
+    thread: cameroon
+    also: [west-germany]
+    c: Cameroon's Economics Minister Mekongo, visiting West Berlin Sept. 8-11 and Bonn to Sept. 14, tells Erhard on the 13th that the question of a currency of its own is not yet being put.
+    n: '[[w.aapd-1961]], no. 65, 292 n.11. Made public: [[w.aapd-1961]]. To check: Schlitter to the Embassy at Yaoundé, Sept. 20, 1960, on Mekongo''s visit, B 68 (Referat III B 5), Bd. 102, PA/AA (cited by [[w.aapd-1961]], no. 65, 292 n.11). Names: Mekongo, Erhard.'
+    tags: [name:germain-tsala-mekongo, name:erhard-ludwig]
   - id: cal.1960-09-13.voting-rights
     when: Sept. 13
     date: '1960-09-13'
@@ -15866,6 +16015,14 @@ entries:
     c: 'CIA intelligence summary, prepared for Dulles to brief the NSC: Boun Oum is "an earthy, practical man of action widely respected in southern Laos."'
     n: '[[w.rust-before-the-quagmire]], 204 and n.5 (the words, quoted; n.5 gives the record: NSC briefing, Sept. 14, 1960, NARA, CREST). Made public: [[w.rust-before-the-quagmire]] (2012), 204 n.5. To check: NSC briefing, Sept. 14, 1960, NARA, CREST (cited by [[w.rust-before-the-quagmire]], 204 n.5). Check: the place (a CIA paper; Washington taken). See [[cal.1960-09-15.laos-2]]. Names: Boun Oum na Champassak, Dulles.'
     tags: [name:boun-oum-na-champassak, name:dulles-allen-w]
+  - id: cal.1960-09-14.spain
+    when: Sept. 14
+    date: '1960-09-14'
+    thread: spain
+    also: [europe-and-the-alliance]
+    c: 'Renger, SPD deputy, reports to the Consultative Assembly''s committee for non-represented nations on Spain: the Franco regime a dictatorship, individual freedom curtailed by police-state methods, the economy and society those of an underdeveloped country; OEEC and U.S. aid may strengthen the government unless internal reforms come with it.'
+    n: '[[w.aapd-1961]], no. 34, 143 n.3 (Jansen''s account of Jan. 19, 1961). Made public: [[w.aapd-1961]]. To check: Renger''s report, Sept. 14, 1960, and Jansen''s memorandum of Jan. 19, 1961, VS-Bd. 2110 (cited by [[w.aapd-1961]], no. 34, 143 n.3). Names: Renger, Franco. Check: the place.'
+    tags: [name:annemarie-renger, name:franco-y-bahamonde-francisco]
   - id: cal.1960-09-14.elections-1960-4
     when: Sept. 14
     date: '1960-09-14'
@@ -17049,6 +17206,15 @@ entries:
     also: [west-germany, europe-and-the-alliance, east-germany]
     c: 'The Council of Europe Consultative Assembly''s committee on the non-represented nations: farmers among GDR refugees trebled from May 1958 to May 1960, their share rising from 5.4 percent in April-May 1959 to 11.4 percent a year later, sure to rise by autumn as they lose their independence after the harvest.'
     n: '[[w.aapd-1961]], no. 27, 113 n.7.'
+  - id: cal.1960-09-15.west-germany
+    when: Sept. 15
+    date: '1960-09-15'
+    place: bonn
+    thread: west-germany
+    also: [berlin-and-vienna, britain, france]
+    c: Erhard tells Ambassadors Dowling and Seydoux and Minister Rose that, in answer to East Germany's pass decree, Bonn has stopped West German industrialists from taking part in the next Leipzig Fair.
+    n: '[[w.aapd-1961]], no. 6, 29 n.11 (Carstens''s telegram of the day to Adenauer at Cadenabbia). Made public: [[w.aapd-1961]] (2018). To check: Carstens, telegram no. 6 to Adenauer at Cadenabbia on the Leipzig Fair, B 2-VS, Bd. 315 A, PA/AA (cited by [[w.aapd-1961]], no. 6, 29 n.11). Names: Erhard, Dowling, Seydoux, Rose. Check: the place.'
+    tags: [name:erhard-ludwig, name:dowling-walter-c, name:seydoux-de-clausonne-francois-fornier, name:edward-michael-rose]
   - id: cal.1960-09-15.antisubversion
     when: Sept. 15
     date: '1960-09-15'
@@ -22188,6 +22354,24 @@ entries:
     c: 'De Gaulle at a solemn sitting of the Court of Accounts, with the Prime Minister, the Minister of Finance and the Parliament''s representatives, after Premier President Roger Léonard and Procureur général Vincent Bourrel: the State''s high esteem for the Court; its audits and judgments matter the more as the State''s tasks and funds grow, and its annual report serves the State''s recovery.'
     n: 'Address at the Cour des Comptes, Sept. 20, 1960, [[w.gaulle-discours-et-messages-3]], 269–70. Names: de Gaulle, Léonard, Bourrel.'
     tags: [name:de-gaulle-charles, name:leonard-roger-e-j, name:vincent-bourrel]
+  - id: cal.1960-09-20.britain
+    when: Sept. 20–21
+    date: '1960-09-20'
+    place: london
+    thread: britain
+    also: [european-community, west-germany]
+    c: The Commonwealth finance and trade ministers meet, Sept. 20-21; Barclay, adviser on European trade questions, tells Ambassador Herwarth in London the meeting confirmed that Britain's Commonwealth ties make a quick way to Europe hard, the preferences serving the members unequally and their views on British accession to the EEC differing.
+    n: '[[w.aapd-1961]], no. 64, 288 n.11. Made public: [[w.aapd-1961]]. To check: Herwarth from London, Drahtbericht Nr. 739, Sept. 23, 1960, VS-Bd. 4958 (401), B 150, PA/AA (cited by [[w.aapd-1961]], no. 64, 288 n.11). Names: Barclay, Herwarth. Check: the place and the day Barclay spoke (Herwarth reported Sept. 23).'
+    tags: [name:barclay-roderick-e, name:herwarth-von-bittenfeld-hans-heinrich]
+  - id: cal.1960-09-20.european-community
+    when: Sept. 20
+    date: '1960-09-20'
+    place: bonn
+    thread: european-community
+    also: [france, west-germany]
+    c: Voigt sets out that Bonn, holding the university should be founded within the Communities, accepted the interim committee's proposal of founding it leaning on them and financed by them and the members, which failed at the ministers' meeting because France asked that it be wholly detached from the Communities.
+    n: '[[w.aapd-1961]], no. 76, 361 n.29. Made public: [[w.aapd-1961]]. To check: Voigt, note of Sept. 20, 1960, on the European University, B 20-200, Bd. 505, PA/AA (cited by [[w.aapd-1961]], no. 76, 361 n.29). Names: Voigt. Check: the place.'
+    tags: [name:heinz-voigt]
   - id: cal.1960-09-21.laos-8
     when: Sept. 20
     date: '1960-09-20'
@@ -25221,6 +25405,15 @@ entries:
     c: It lists plastic sabotage of the Done-Chanh wells and mortar fire on Chinaimo camp on Sept. 15; on Sept. 16, thirty minutes of mortar and heavy automatic fire from the Thai bank on Vientiane's Phya Vath quarter, without victims, Zellweger among eyewitnesses; and on Sept. 20–22 mortar fire from Bungkan backing Phoumi Nosavan's attack at Paksane, heavy weapons dropped there by Thai military aircraft and his troops supplied by Thailand. The Lao Government has protested.
     n: 'Khamking Souvanlasy to Hammarskjöld, letter no. 197/MPL/ONU, with aide-mémoire on Lao-Thai relations since Aug. 9, Sept. 23, 1960, [aide-mémoire](https://weburn.kb.se/handskrifter/555/004351555,7000049.pdf#page=4) (file pp. 3–5; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-23.laos-6]]. Names: Zellweger, Phoumi Nosavan. Check: the dates are the Lao Government''s charges; it puts the Phya Vath firing on Sept. 16, against Zellweger''s Sept. 18.'
     tags: [name:zellweger, name:phoumi-nosavan, a:polity:th, a:polity:la, a:place:vientiane, a:place:paksane]
+  - id: cal.1960-09-23.berlin-and-vienna
+    when: Sept. 23
+    date: '1960-09-23'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [east-germany]
+    c: Kempff, in West Berlin, reports on a West Berlin travel agency's word that every other Eastern-bloc state but Yugoslavia has joined the East German rule in force since Sept. 15, taking only the West Berlin identity card from residents and no Federal Republic passport.
+    n: '[[w.aapd-1961]], no. 4, 20 n.8 (his report of the day). Names: Kempff.'
+    tags: [name:gunther-kempff]
   - id: cal.1960-09-23.elections-1960-kennedy-5
     when: By Sept. 23
     date: '1960-09-23'
@@ -28789,6 +28982,25 @@ entries:
     c: Khrushchev proposes to the General Assembly that the Ten-Nation Disarmament Committee be widened by Ghana, India, Indonesia, Mexico and the United Arab Republic.
     n: '[[w.aapd-1961]], no. 83, 394 n.12. The volume cites *Documents on Disarmament* 1960, 250-51. Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s]
+  - id: cal.1960-09-26.greece
+    when: Sept. 26
+    date: '1960-09-26'
+    thread: greece
+    also: [west-germany]
+    c: '*Der Spiegel* carries, citing Merten, the charge that in 1942 Karamanlis, now premier, Makris, now interior minister, and the woman who is now Makris''s wife received, for information to the German commander at Salonika, the silk store of a deported Jew worth £15,000.'
+    n: '[[w.aapd-1961]], no. 11, 45 n.9 (Janz''s note of Sept. 26; the issue is dated Sept. 28). To check: Janz, note on the Spiegel article on Merten, B 83 (Referat 503), Bd. 136, PA/AA; "Ihr Onkel Konstantin", Der Spiegel, no. 40, Sept. 28, 1960, 30-34, Der Spiegel (cited by [[w.aapd-1961]], no. 11, 45 n.9). Names: Merten, Karamanlis, Makris.'
+    tags: [name:max-merten, name:karamanlis-constantine-g, name:demetrios-makris]
+  - id: cal.1960-09-26.poland
+    when: Sept. 26
+    date: '1960-09-26'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    follows:
+      - cal.1960-06-21.poland
+    c: Klarenaar notes that Poland's plan raises industrial investment, heavy industry and within it machinery and chemicals above all, with large rises to 1965 in crude steel, rolled products, power and sulphuric acid; producer goods take 71.3 percent of investment and consumer goods 28.7, farm investment also raised.
+    n: '[[w.aapd-1961]], no. 73, 333 n.5. Made public: [[w.aapd-1961]]. To check: Klarenaar, note of Sept. 26, 1960, on the Polish five-year plan, B 12 (Referat 705), Bd. 605 C, PA/AA (cited by [[w.aapd-1961]], no. 73, 333 n.5). Names: Klarenaar. Check: the place.'
+    tags: [name:franz-rudolf-klarenaar]
   - id: cal.1960-09-26.labor-2
     when: Sept. 26–30
     date: '1960-09-26'
@@ -30337,6 +30549,15 @@ entries:
     c: 'Letters after the first debate. Ralph Barstow from California: "Your makeup man betrayed you," Nixon looked old, tired and pale, Kennedy tanned and fresh; and, "You are running for President, not Mr. Eisenhower ... we are not interested in agreements. The differences are the real issue," the man who demolished Jerry Voorhis and smashed Helen Gahagan is the one to vote for. Jack Danciger from Fort Worth: Nixon looked tired and ill, and should slow down.'
     n: '[[w.ambrose-nixon-1987]], 575–76. To check: Barstow to Nixon, Sept. 27, 1960, and Danciger to Nixon, Sept. 27, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 575 n.58, 59); (cited by [[w.ambrose-nixon-1987]], 576 n.65). Names: Barstow, Danciger, Nixon, Kennedy, Eisenhower, Voorhis, Gahagan.'
     tags: [name:ralph-barstow, name:jack-danciger, name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d, name:jerry-voorhis, name:helen-gahagan-douglas, ok:fields-place]
+  - id: cal.1960-09-27.greece-2
+    when: Sept. 27
+    date: '1960-09-27'
+    place: bonn
+    thread: greece
+    also: [west-germany]
+    c: Ypsilanti, the Greek ambassador, tells Janz his government expects Bonn to condemn what Merten has been putting in the press, which charged that Karamanlis and others had taken a deported Jew's silk store in 1942 for information to the German commander at Salonika, a charge he calls untrue and a poor return for Greece's generosity.
+    n: '[[w.aapd-1961]], no. 11, 45-46 n.9 (Janz''s note; Merten, sentenced at Athens in 1959 to 25 years for his part in seizing and deporting 42,000 Jews of Salonika, was handed over only at Adenauer''s wish). Made public: [[w.aapd-1961]] (2018). Names: Ypsilanti, Janz, Merten, Karamanlis.'
+    tags: [name:thomas-ypsilanti, name:friedrich-janz, name:max-merten, name:karamanlis-constantine-g, name:adenauer-konrad]
   - id: cal.1960-09-27.egypt
     when: Sept. 27
     date: '1960-09-27'
@@ -31329,6 +31550,13 @@ entries:
     thread: west-germany
     c: First reading in the Bundestag of the emergency-law draft with drafts of an emergency-service law and of an amendment to the Federal Services Act (Bundesleistungsgesetz) of 1956; referred to the committees.
     n: '[[w.akten-zur-auswartigen-politik]], no. 96, 480 n.10 (Stenographische Berichte, vol. 47, 7174–7214, 7224–27, cited there).'
+  - id: cal.1960-09-28.west-germany-3
+    when: Sept. 28
+    date: '1960-09-28'
+    thread: west-germany
+    also: [belgium]
+    c: The Federal Republic and Belgium conclude an agreement on compensation for victims of Nazi persecution.
+    n: '[[w.aapd-1961]], no. 11, 45 n.6.'
   - id: cal.1960-09-28.belgium
     when: Sept. 28
     date: '1960-09-28'
@@ -34266,6 +34494,39 @@ entries:
     c: 'Castro is provocative: blasts the OAS, rips up a 1952 defense pact with the United States and confiscates American-owned tire plants in Cuba.'
     n: '[[w.ambrose-nixon-1987]], 570. Names: Castro. Check: the days.'
     tags: [name:castro-fidel]
+  - id: cal.1960-09-30.greece
+    when: Sept. 30
+    date: '1960-09-30'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    c: Seelos reports from Athens that the Hamburger Echo now attacks Greece's acting defense minister Themelis and the prosecutor Toussis, saying Themelis as a colonel collected hostages in the occupation and that Toussis was paid to drop proceedings against 900 German war criminals.
+    n: '[[w.aapd-1961]], no. 11, 46 n.9. Made public: [[w.aapd-1961]] (2018). To check: Seelos, telegram no. 249 from Athens on the Greek press, B 7 (Referat 990), Bd. 59, PA/AA (cited by [[w.aapd-1961]], no. 11, 46 n.9). Names: Seelos, Themelis, Toussis.'
+    tags: [name:gebhard-seelos, name:georgios-themelis, name:toussis]
+  - id: cal.1960-09.european-community
+    when: Sept.
+    date: 1960-09
+    place: brussels
+    thread: european-community
+    c: A special committee set up by the EEC Council of Ministers takes up the Commission's proposals for a common agricultural policy.
+    n: '[[w.aapd-1961]], no. 21, 85 n.1. To check: Carstens, circular of Nov. 21, 1960, on the common agricultural policy, B 20-200, Bd. 437, PA/AA (cited by [[w.aapd-1961]], no. 21, 85 n.1).'
+  - id: cal.1960-09-30.greece-2
+    when: Sept. 30
+    date: '1960-09-30'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    c: Ambassador Seelos reports that Greek Interior Minister Makris has filed a criminal complaint for libel against the Hamburger Echo.
+    n: '[[w.aapd-1961]], no. 69, 308 n.5. Made public: [[w.aapd-1961]]. To check: Seelos from Athens, Drahtbericht Nr. 249, Sept. 30, 1960, B 7 (Referat 990), Bd. 59, PA/AA (cited by [[w.aapd-1961]], no. 69, 308 n.5). Names: Seelos, Makris.'
+    tags: [name:gebhard-seelos, name:demetrios-makris]
+  - id: cal.1960-09.greece
+    when: Sept.
+    date: 1960-09
+    thread: greece
+    also: [west-germany]
+    c: Statements of the Berlin lawyer Merten about members of the Greek government spread.
+    n: '[[w.aapd-1961]], no. 69, 308 n.4. Names: Merten.'
+    tags: [name:max-merten, ok:fields-place]
   - id: cal.1960-09.africa-algeria-morocco
     when: Sept.–Oct.
     date: 1960-09

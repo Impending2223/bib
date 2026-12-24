@@ -2095,6 +2095,40 @@ entries:
         - 'w.aapd-1961 no. 89, 427-428 nn.21-23: 1, 2'
         - 'w.akten-zur-auswartigen-politik no. 41, 219 n.5: 1, 2'
     tags: [name:adenauer-konrad, a:place:bonn, a:polity:nl, a:place:basel]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v14/d9) (Mar. 10, 1961). Federal Reserve Board, H.13 releases on FRASER (K–J Adm. II.J). [[w.gavin-gold-dollars-and-power]], 66 (the revaluation, among the German measures Washington pressed for); [[w.aapd-1961]], no. 78, 369 n.4. [[w.aapd-1961]], no. 89, 427-428 nn.21-23; [[w.akten-zur-auswartigen-politik]], no. 41, 219 n.5. To check: [[w.bundesbank-monatsbericht]] (März 1961); [[w.emminger-d-mark-dollar-wahrungskrisen]]; [[w.doru-kiki-to-1961]]; [[w.coombs-arena-of-international-finance]] (K–J Adm. II.B). Check: Gavin, 66, gives 5 percent, the mark''s rise from 4.20 to 4.00 to the dollar; 4.75 is the dollar''s fall in marks. Names: Adenauer.'
+        theirs: '[FRUS 1961–63, XIV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v14/d9) (Mar. 10, 1961). Federal Reserve Board, H.13 releases on FRASER (K–J Adm. II.J). [[w.gavin-gold-dollars-and-power]], 66 (the revaluation, among the German measures Washington pressed for); [[w.aapd-1961]], no. 78, 369 n.4. [[w.aapd-1961]], no. 89, 427-428 nn.21-23. [[w.aapd-1961]], no. 81, 383 n.1. To check: [[w.bundesbank-monatsbericht]] (März 1961); [[w.emminger-d-mark-dollar-wahrungskrisen]]; [[w.doru-kiki-to-1961]]; [[w.coombs-arena-of-international-finance]] (K–J Adm. II.B). Check: Gavin, 66, gives 5 percent, the mark''s rise from 4.20 to 4.00 to the dollar; 4.75 is the dollar''s fall in marks. Names: Adenauer.'
+        base: '[FRUS 1961–63, XIV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v14/d9) (Mar. 10, 1961). Federal Reserve Board, H.13 releases on FRASER (K–J Adm. II.J). [[w.gavin-gold-dollars-and-power]], 66 (the revaluation, among the German measures Washington pressed for); [[w.aapd-1961]], no. 78, 369 n.4. [[w.aapd-1961]], no. 89, 427-428 nn.21-23. To check: [[w.bundesbank-monatsbericht]] (März 1961); [[w.emminger-d-mark-dollar-wahrungskrisen]]; [[w.doru-kiki-to-1961]]; [[w.coombs-arena-of-international-finance]] (K–J Adm. II.B). Check: Gavin, 66, gives 5 percent, the mark''s rise from 4.20 to 4.00 to the dollar; 4.75 is the dollar''s fall in marks. Names: Adenauer.'
+        from: git merge lists/cal/196103.yaml
+      - field: src
+        ours:
+          c: 85e304fc
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d9: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 66: 1'
+            - 'via w.gavin-gold-dollars-and-power 66 n.23: 1'
+            - 'w.aapd-1961 no. 78, 369 n.4: 1, 2'
+            - 'w.aapd-1961 no. 89, 427-428 nn.21-23: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 41, 219 n.5: 1, 2'
+        theirs:
+          c: 85e304fc
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d9: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 66: 1'
+            - 'via w.gavin-gold-dollars-and-power 66 n.23: 1'
+            - 'w.aapd-1961 no. 78, 369 n.4: 1, 2'
+            - 'w.aapd-1961 no. 89, 427-428 nn.21-23: 1, 2'
+            - 'w.aapd-1961 no. 81, 383 n.1: 1, 2'
+        base:
+          c: 85e304fc
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d9: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 66: 1'
+            - 'via w.gavin-gold-dollars-and-power 66 n.23: 1'
+            - 'w.aapd-1961 no. 78, 369 n.4: 1, 2'
+            - 'w.aapd-1961 no. 89, 427-428 nn.21-23: 1, 2'
+        from: git merge lists/cal/196103.yaml
   - id: cal.1961-03-04.robert-kennedy
     when: Mar. 4
     date: '1961-03-04'
@@ -3810,9 +3844,15 @@ entries:
     date: '1961-03-06'
     place: bonn
     thread: west-germany
-    c: Harriman also talks with President Lübke and, apart from Erhard, with Defense Minister Strauss.
-    n: '[[w.aapd-1961]], no. 72, 321 n.2. Made public: [[w.aapd-1961]]. To check: The record of the talk with Lübke, B 32 (Referat 305), Bd. 135, PA/AA (cited by [[w.aapd-1961]], no. 72, 321 n.2). Names: Harriman, Lübke, Strauss, Erhard. Check: the place.'
-    tags: [name:harriman-w-averell, name:lubke-heinrich, name:strauss-franz-josef, name:erhard-ludwig]
+    also: [europe-and-the-alliance, france]
+    c: 'Harriman also talks with President Lübke and, apart from Erhard, with Defense Minister Strauss.{1} Hoffmann reports on Strauss''s talk with Harriman: Strauss asked whether there are plans to turn the shield forces conventional, even by separating them, which the Americans firmly denied; asked by Harriman his greatest worry, Strauss named France, which views its NATO part only as national defense.{2}'
+    n: '[[w.aapd-1961]], no. 72, 321 n.2. [[w.aapd-1961]], no. 79, 374 n.8. Made public: [[w.aapd-1961]]. Check: [[w.aapd-1961]], no. 79, 374 n.8, gives the talk with Strauss as of Mar. 7; no. 72, 321 n.2, as of Mar. 6. To check: The record of the talk with Lübke, B 32 (Referat 305), Bd. 135, PA/AA (cited by [[w.aapd-1961]], no. 72, 321 n.2); Hoffmann, report of Mar. 7, 1961, on the Strauß-Harriman talk, VS-Bd. 3858 (305), B 150, PA/AA (cited by [[w.aapd-1961]], no. 79, 374 n.8). Names: Harriman, Lübke, Strauss, Erhard, Hoffmann. Check: the place.'
+    src:
+      c: 67fc69cb
+      rows:
+        - 'w.aapd-1961 no. 72, 321 n.2: 1'
+        - 'w.aapd-1961 no. 79, 374 n.8: 2'
+    tags: [name:harriman-w-averell, name:lubke-heinrich, name:strauss-franz-josef, name:erhard-ludwig, name:franz-josef-hoffmann]
   - id: cal.1961-03-06.africa
     when: Mar. 6
     date: '1961-03-06'
@@ -5158,6 +5198,372 @@ entries:
     c: Voigt notes that at the Paris summit of Feb. 10–11 it was agreed that the political side was for now getting too little weight; regular meetings of heads of government to further cooperation stand under a Dutch reservation, the Netherlands wanting Britain in from the start, lest the split between the two economic groups spread to politics. A commission of the six governments is to prepare the next meeting.
     n: '[[w.akten-zur-auswartigen-politik]], no. 19, 127 n.10 (B 2 (Büro Staatssekretär), Bd. 79). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Voigt. Check: the place.'
     tags: [name:heinz-voigt]
+  - id: cal.1961-03-07.european-community-13
+    when: Mar. 7
+    date: '1961-03-07'
+    thread: european-community
+    also: [oil, west-germany, france]
+    c: 'Coal and steel Council of Ministers: basic differences on energy show. France''s Jeanneney backs common trade measures and protection in a crisis; Westrick, with the other delegations, rejects protection as against a liberal economic policy. The matter goes to bilateral talks with the High Authority, the mixed committee and periodic Council discussion.'
+    n: '[[w.aapd-1961]], no. 46, 195 n.20 (Jansen''s note of Mar. 10). Made public: [[w.aapd-1961]]. To check: Jansen''s note of Mar. 10, 1961, B 20-200, Bd. 567 (cited by [[w.aapd-1961]], no. 46, 195 n.20). Names: Jeanneney, Westrick. Check: the place.'
+    tags: [name:jean-marcel-jeanneney, name:westrick-ludger]
+  - id: cal.1961-03-07.europe-and-the-alliance-13
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, west-germany]
+    follows:
+      - cal.1961-03-02.europe-and-the-alliance
+    c: Brentano asks first for the Defense Ministry's view; whether and how to approach France later is to be discussed; he agrees the matter cannot be left, but the timing of a demarche must be chosen very carefully.
+    n: '[[w.aapd-1961]], no. 60, 268 n.29. Made public: [[w.aapd-1961]]. Names: Brentano.'
+    tags: [name:brentano-heinrich-von]
+  - id: cal.1961-03-07.west-germany-3
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: west-germany
+    also: [yugoslavia]
+    c: Duckwitz, in a review Carstens ordered of the rules toward Warsaw Pact states and Yugoslavia at multilateral occasions, writes that the ban on bilateral relations sits awkwardly with the practice at international meetings and argues for a single rule.
+    n: '[[w.aapd-1961]], no. 63, 286 n.26. Made public: [[w.aapd-1961]]. To check: VS-Bd. 3009 (cited by [[w.aapd-1961]], no. 63, 286 n.26). Names: Duckwitz, Carstens.'
+    tags: [name:duckwitz-georg-ferdinand, name:carstens-karl]
+  - id: cal.1961-03-07.european-community-12
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    c: 'The draft instruction: no objection to the commission taking up the French topics: heads-of-government and ministers'' consultations, a political secretariat, the Dutch demand to bring Britain in, fusing the three executives and direct European elections. Should the last two be called the Communities'' affair, the answer is that reshaping a three-treaty system by a higher political decision belongs to governments, as when the Communities'' common organs were set up by separate agreement, and the six chiefs showed their interest on Feb. 10.'
+    n: '[[w.aapd-1961]], no. 76, 352-354. Made public: [[w.aapd-1961]]. To check: Europa-Archiv 1961, D 129, the communiqué of the Paris conference of Feb. 10 (cited by [[w.aapd-1961]], no. 76, 353 n.6). Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-07.european-community-2
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    part_of: cal.1961-03-07.european-community-12
+    c: 'The draft''s general line: world conditions require a new effort at political cooperation, which the EEC Council cannot give; wider cooperation needs new impulses and a new European initiative, and every effort furthering unity is to be backed without putting the three Communities and their organs in question.'
+    n: '[[w.aapd-1961]], no. 76, 354. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-07.european-community-3
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-2
+    part_of: cal.1961-03-07.european-community-12
+    c: 'On regular conferences of heads of government, Bonn supports them as an essential step to European union. The Dutch will likely argue that they lack supranational character and make sense only with Britain at once; answers: supranational bodies cannot now be had and the step bars nothing, perhaps preparing a federal order, and Britain cannot join the Six''s consultations before its tie to the Communities is cleared, but may consult in WEU, as Heath accepted, though his convoluted statement hinted at wanting the heads'' conferences too.'
+    n: '[[w.aapd-1961]], no. 76, 354-356. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen, Heath. Check: the place.'
+    tags: [name:josef-jansen, name:heath-edward-r-g]
+  - id: cal.1961-03-07.european-community-4
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-3
+    part_of: cal.1961-03-07.european-community-12
+    c: The draft judges the Dutch integration objection a pretext for opposing closer political cooperation without Britain, from fear as a small state of depending on France and Germany, which must be dispelled, neither seeking hegemony. If the Dutch delegate holds to Luns's refusal, the best lever is the five's firmness, as they will hardly risk isolation; failing agreement, talks go on subject to Dutch assent, at the May 19 chiefs' conference.
+    n: '[[w.aapd-1961]], no. 76, 355-357. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen, Luns. Check: the place.'
+    tags: [name:josef-jansen, name:luns-joseph-m-a-h]
+  - id: cal.1961-03-07.european-community-5
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-4
+    part_of: cal.1961-03-07.european-community-12
+    c: Foreign ministers' consultations, the draft says, have proved themselves and should go on; whether fewer are needed once the heads meet regularly can be settled later, and Bonn should not raise it.
+    n: '[[w.aapd-1961]], no. 76, 357. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-07.european-community-6
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-5
+    part_of: cal.1961-03-07.european-community-12
+    c: 'On culture ministers: culture lying with the Länder, the Foreign Minister could join binding decisions only with the prior assent of all eleven Länder ministers; Bonn favors cultural cooperation of the Six but ties it to a concrete solution and timetable for the European University, and can for now only hear concrete proposals while the constitutional route is found.'
+    n: '[[w.aapd-1961]], no. 76, 357. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-07.european-community-7
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-6
+    part_of: cal.1961-03-07.european-community-12
+    c: 'On a standing political secretariat, a long French wish the Dutch will firmly resist: Bonn has not liked it, there being no need and a Paris seat meaning French predominance, and still sees none, commissions like the present one sufficing. Should it come nearer, France must concede in the Community field, perhaps fusion and elections; it is to be decided only once the heads'' and ministers'' meetings are agreed.'
+    n: '[[w.aapd-1961]], no. 76, 357-359. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-07.european-community-8
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-7
+    part_of: cal.1961-03-07.european-community-12
+    c: Fusion of the executives would strengthen integration, but no final instruction is possible while Economics Minister Erhard has not agreed, pending the Chancellor or Cabinet. If approved, sound whether France, so far persistently opposed, would accept it for concessions; Bonn could accept a fixed later date, say Jan. 1, 1964, extending the Commissions' and High Authority's mandates, which also leaves room for maneuver on posts.
+    n: '[[w.aapd-1961]], no. 76, 359. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen, Erhard, Adenauer. Check: the place.'
+    tags: [name:josef-jansen, name:erhard-ludwig, name:adenauer-konrad]
+  - id: cal.1961-03-07.european-community-9
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-8
+    part_of: cal.1961-03-07.european-community-12
+    c: On direct elections to the European Parliament Bonn is in favor and accepts in principle the Councils' draft, reserving its provisions; France's once flat no seems to have softened, so sound what it would want in return. Bonn would not press for immediate elections but wants a fixed latest date, perhaps end-1963, as French deputies Peyrefitte and de la Malène accepted at the European Movement's Luxembourg conference of November 1960.
+    n: '[[w.aapd-1961]], no. 76, 360. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen, Peyrefitte, de la Malène. Check: the place.'
+    tags: [name:josef-jansen, name:alain-peyrefitte, name:christian-de-la-malene]
+  - id: cal.1961-03-07.european-community-10
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-9
+    part_of: cal.1961-03-07.european-community-12
+    c: The European University, institutes and higher-education cooperation, stuck on French resistance to tying them to the Communities, can now be done only outside them, in the Six's cultural cooperation, which Bonn can accept while stating its difficulty with the German culture ministers and universities; it will likely need treaties and a new fourth community, giving the university legal personality and a council power to designate national institutes as European.
+    n: '[[w.aapd-1961]], no. 76, 360-362. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen, Couve de Murville. Check: the place.'
+    tags: [name:josef-jansen, name:couve-de-murville-maurice]
+  - id: cal.1961-03-07.european-community-11
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-03-07.european-community-10
+    part_of: cal.1961-03-07.european-community-12
+    c: The Dutch will object that a fourth community deepens Europe's split, and Britain, Denmark and Austria want in from the start; the draft answers that only the Six can make concrete progress, leaving accession open and inviting all Europeans. Use the interim committee's work and structure, oppose French plans to lower the status, and make Bonn's assent to the other projects and the ministers' consultations depend on France accepting a full graduate university.
+    n: '[[w.aapd-1961]], no. 76, 362-363. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-07.west-germany-4
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Janz argues that German teams' uneven conduct, competing in the Geneva ice hockey but withdrawing in Gothenburg, confuses opinion abroad, harms Bonn's standing and lets the East act as a sovereign state among friends; best would be the two sports bodies agreeing to appear under the Olympic flag, failing which, and failing no flags, West German teams must withdraw under protest.
+    n: '[[w.aapd-1961]], no. 77, 364 n.2. Made public: [[w.aapd-1961]]. To check: Janz, memorandum of Mar. 7, 1961, 502-80.SL/0-94.05 SBZ, B 12 (Referat 700), Bd. 83, PA/AA (cited by [[w.aapd-1961]], no. 77, 364 n.2). Names: Janz. Check: the place.'
+    tags: [name:friedrich-janz]
+  - id: cal.1961-03-07.west-germany-5
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Sattler explains that the Sports Federation held the ice hockey championship too important, and the German team's chances too good, to stay away, and doubts withdrawals would move the international bodies on flags; more and more the Zone alone would represent Germany, which the federation and interested public would hardly accept.
+    n: '[[w.aapd-1961]], no. 77, 364 n.3. Made public: [[w.aapd-1961]]. To check: Sattler, memorandum of Mar. 7, 1961, on the Sports Federation and the ice hockey championship, B 12 (Referat 700), Bd. 83, PA/AA (cited by [[w.aapd-1961]], no. 77, 364 n.3). Names: Sattler. Check: the place.'
+    tags: [name:sattler]
+  - id: cal.1961-03-07.europe-and-the-alliance-29
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    c: Defence Ministers Strauß and Watkinson talk in Bonn, with Sabatini, Rose, Marjoribanks and McFarlane for Britain, Hopf, Fischer, Knieper and Harkort for Germany, on NATO strategy, interdependence, joint projects and the Blue Streak rocket, leaving finance and advance payments for arms undiscussed, very openly and in a friendly tone.
+    n: '[[w.aapd-1961]], no. 79, 372-379. Made public: [[w.aapd-1961]]. To check: Dokumente zur europäischen Sicherheitspolitik, ch. 7, doc. 13, on the Strauß-Watkinson talk, Dokumente zur europäischen Sicherheitspolitik, Kapitel 7, Dok. 13 (cited by [[w.aapd-1961]], no. 79, 372 n.2). Names: Strauß, Watkinson, Sabatini, Rose, Marjoribanks, McFarlane, Hopf, Fischer, Knieper, Harkort.'
+    tags: [name:strauss-franz-josef, name:watkinson-harold, name:l-j-sabatini, name:edward-michael-rose, name:marjoribanks-james-a-m, name:c-f-mcfarlane, name:hopf-volkmar, name:karl-fischer, name:werner-knieper, name:gunther-harkort]
+  - id: cal.1961-03-07.europe-and-the-alliance-30
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Watkinson calls NATO''s state disturbing, ideas of the outgoing U.S. administration causing London great concern: the problem is not more bombs but controlling their use, political control first; Britain has nothing against weapons in NATO''s hands if decisions could really be taken. Its memorandum seeks study, not an attack on NATO; give the Americans time, but not too long.'
+    n: '[[w.aapd-1961]], no. 79, 373. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson.'
+    tags: [name:watkinson-harold]
+  - id: cal.1961-03-07.europe-and-the-alliance-14
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-30
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Strauß agrees NATO''s confusion has grown, no single nation at fault: that defense is not primarily national needs early discussion, and differences should be defined by heads of government and foreign ministers, perhaps by year''s end. Under nuclear balance the Americans, feeling threatened, fear short-circuit reaction or error, as McCloy told him, while others want assurance nuclear war would work; arithmetic makes others'' own arsenals senseless, but prestige, a say and distrust of the Americans count, an owner of atomic arms being able to force them into a nuclear war; that distrust too NATO must discuss openly.'
+    n: '[[w.aapd-1961]], no. 79, 373. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Strauß, McCloy.'
+    tags: [name:strauss-franz-josef, name:mccloy-john-j]
+  - id: cal.1961-03-07.europe-and-the-alliance-15
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-14
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Strauß: the Defense Ministry is preparing answers to the British memorandum; answering a non-nuclear attack only without nuclear arms is unacceptable, save perhaps clearly limited cases; NATO''s great success is turning the USSR from Europe and bringing Khrushchev to the avoidability of war, so firing in Europe must not look too safe to the East. He told Harriman today that Bonn always opposed the Radford plan and a separate nuclear command, wants strong conventional forces, divisional control, top political decision and safeguards, to which Watkinson says "very good".'
+    n: '[[w.aapd-1961]], no. 79, 374. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Strauß, Khrushchev, Harriman, Watkinson.'
+    tags: [name:strauss-franz-josef, name:khrushchev-nikita-s, name:harriman-w-averell, name:watkinson-harold]
+  - id: cal.1961-03-07.europe-and-the-alliance-16
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-15
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: Strauß supports a NATO nuclear force, the decision formula lying between America alone and unanimity, perhaps the three of the Standing Group and a power of the affected area; work to replace MC 70 stalls waiting for the Americans, and Bonn urgently wishes them to consult allies confidentially before going public with a new concept. Watkinson agrees.
+    n: '[[w.aapd-1961]], no. 79, 374-375. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Strauß, Watkinson.'
+    tags: [name:strauss-franz-josef, name:watkinson-harold]
+  - id: cal.1961-03-07.europe-and-the-alliance-17
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-16
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Watkinson: Kennedy''s government will not yet say whether it keeps the offer of Polaris submarines to NATO, and London cannot answer without an exact proposal, meanwhile asking whether Herter''s offer still fits the new concept; Polaris seems too big, complex and dear, Britain being expected to supply 100 surface ships, and many small missiles on sea and trucks around the Soviet periphery would be better.'
+    n: '[[w.aapd-1961]], no. 79, 375. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson, Kennedy, Herter.'
+    tags: [name:watkinson-harold, name:kennedy-john-f, name:herter-christian-a]
+  - id: cal.1961-03-07.europe-and-the-alliance-18
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-17
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: Strauß reports a first French-German conference of senior officers under Heusinger, mostly on procedure, with a second in April, and proposes a like German-British one in Bonn; Watkinson accepts at once, proposes an informal talk with Strauß perhaps in May, reports to come, and accepts Strauß's idea to include France's Defense Minister Messmer.
+    n: '[[w.aapd-1961]], no. 79, 375. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Strauß, Heusinger, Watkinson, Messmer.'
+    tags: [name:strauss-franz-josef, name:heusinger-adolf-e, name:watkinson-harold, name:messmer-pierre-a]
+  - id: cal.1961-03-07.europe-and-the-alliance-19
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-18
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Watkinson: interdependence does not work, all states including Britain at fault, and the burden will grow too heavy unless there are more joint and bilateral projects, licenses and planner exchanges, more resistance to powerful industries and mutual testing of aircraft and tanks; Germany will get any facilities it wishes in Britain.'
+    n: '[[w.aapd-1961]], no. 79, 376. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson.'
+    tags: [name:watkinson-harold]
+  - id: cal.1961-03-07.europe-and-the-alliance-20
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-19
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Strauß: the choice is more interdependence or slipping back into an old-style alliance, which has ill served everyone; proposes a committee with authority of the United States, Britain, France, Germany, Canada and Italy. Strauß would also resist disruptive industry wishes. Watkinson finds it interesting, deeper interdependence needing those states to take more responsibility and a body able to decide with authority which types to adopt, will ask McNamara whether Washington would agree, and welcomes full accord. Strauß adds division of research and testing, licensing, early information exchange and pilot projects, full interdependence needing a common political concept and restored trust, both now lacking.'
+    n: '[[w.aapd-1961]], no. 79, 376-377. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Strauß, Watkinson, McNamara.'
+    tags: [name:strauss-franz-josef, name:watkinson-harold, name:mcnamara-robert-s]
+  - id: cal.1961-03-07.europe-and-the-alliance-21
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-20
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: On the 105 mm tank gun, Watkinson, alarmed at British delay, will remedy it; Strauß says the next German tanks will mount it, 500 guns and 250,000 rounds being ordered and about 1,500 more to follow after Easter, regrets France has not chosen it; Watkinson asks early orders, to match delivery to the tanks, and tank exchanges for testing; Britain has chosen the heavy tank but wants the best, and will ask McNamara which way Washington leans.
+    n: '[[w.aapd-1961]], no. 79, 377. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson, Strauß, Hopf, McNamara.'
+    tags: [name:watkinson-harold, name:strauss-franz-josef, name:hopf-volkmar, name:mcnamara-robert-s]
+  - id: cal.1961-03-07.europe-and-the-alliance-22
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-21
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Watkinson wants a relatively simple, cheap subsonic vertical-takeoff plane, needed to learn on and for some overseas tasks, built with Germany and if possible interesting the Americans, the Hunters ending in 1965; Strauß pursues a top-performance type (first test flight 1965, Rolls-Royce engines), which he would gladly do with Britain (Watkinson: "very gladly"), and a subsonic one, the British type clearly best; a German group has gone to study it and no impossible demands will be made.'
+    n: '[[w.aapd-1961]], no. 79, 377-378. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson, Strauß.'
+    tags: [name:watkinson-harold, name:strauss-franz-josef]
+  - id: cal.1961-03-07.europe-and-the-alliance-23
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-22
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: Watkinson sets out a new, early-stage weapon system against very low-flying aircraft, to be taken up by the officers; both ministers hold newer strategy wrong to drop such defense. Britain can supply cheap helicopter engines; Strauß says the helicopters will be bought in the United States, two years ahead of the French, the engines depending on American talks, which Watkinson will try to win in Washington. No ship orders are asked.
+    n: '[[w.aapd-1961]], no. 79, 378. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson, Strauß.'
+    tags: [name:watkinson-harold, name:strauss-franz-josef]
+  - id: cal.1961-03-07.europe-and-the-alliance-24
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [space, britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-23
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Watkinson argues for Blue Streak, civil only: satellite communications alone will pay, so make it a European venture free of the Americans, not disposal of surplus hardware, with Blue Streak first stage, a French rocket second and the third the continent''s, chiefly Germany''s, sharing knowledge of all three, and asks thorough study.'
+    n: '[[w.aapd-1961]], no. 79, 378. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson.'
+    tags: [name:watkinson-harold]
+  - id: cal.1961-03-07.europe-and-the-alliance-25
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [space, britain, west-germany]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-24
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: 'Strauß protests distorted reporting of his Winter Shield press conference; he answers favorably, though not the competent minister, having only given the Cabinet''s unanimous decision: Germany will join a European project, sign the foreseen agreement and study it, not excluding American experience, so cannot yet say Blue Streak will serve; Sandys''s three-country limit still seems right. Watkinson answers that it goes better without the Americans, many Europeans sharing, the three bearing the most.'
+    n: '[[w.aapd-1961]], no. 79, 379. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Strauß, Sandys, Watkinson.'
+    tags: [name:strauss-franz-josef, name:sandys-duncan-e, name:watkinson-harold]
+  - id: cal.1961-03-07.europe-and-the-alliance-26
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [testing, britain]
+    follows:
+      - cal.1961-03-07.europe-and-the-alliance-25
+    part_of: cal.1961-03-07.europe-and-the-alliance-29
+    c: Watkinson stresses Britain's interest in stopping atomic tests; Strauß notes the difficulty of stopping the Soviets from many small underground tests; Watkinson says many would be a danger but a few despite a stop need not alarm.
+    n: '[[w.aapd-1961]], no. 79, 379. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.europe-and-the-alliance-29]]. Names: Watkinson, Strauß.'
+    tags: [name:watkinson-harold, name:strauss-franz-josef]
+  - id: cal.1961-03-07.europe-and-the-alliance-27
+    when: Mar. 7–8
+    date: '1961-03-07'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    c: Watkinson is in the Federal Republic, Mar. 7-8.
+    n: '[[w.aapd-1961]], no. 79, 372 n.2. To check: Bulletin 1961, 429, on Watkinson''s visit (cited by [[w.aapd-1961]], no. 79, 372 n.2). Names: Watkinson.'
+    tags: [name:watkinson-harold]
+  - id: cal.1961-03-07.britain
+    when: Mar. 7
+    date: '1961-03-07'
+    place: bonn
+    thread: britain
+    also: [west-germany, economy-gold]
+    c: Brentano writes to Erhard proposing that van Scherpenberg, as in the U.S. finance talks, prepare the talks with Chancellor of the Exchequer Lloyd on the balance of payments with Erhard's officials and direct and coordinate the negotiations, Erhard or Etzel presiding in Brentano's absence.
+    n: '[[w.aapd-1961]], no. 82, 387 n.13. Made public: [[w.aapd-1961]]. To check: Brentano to Erhard, Mar. 7, 1961, on the Lloyd visit, B 1 (Ministerbüro), Bd. 60, PA/AA (cited by [[w.aapd-1961]], no. 82, 387 n.13). Names: Brentano, Erhard, Van Scherpenberg, Lloyd, Etzel. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:erhard-ludwig, name:scherpenberg-albert-h-van, name:lloyd-selwyn, name:etzel-franz]
   - id: cal.1961-03-07.africa-angola
     when: Mar. 7
     date: '1961-03-07'
@@ -8819,8 +9225,10 @@ entries:
     date: '1961-03-13'
     thread: west-germany
     also: [economy-gold]
+    follows:
+      - cal.1961-03-13.economy-gold-3
     c: Van Scherpenberg talks with Ambassador Dowling on the open financial questions.
-    n: '[[w.aapd-1961]], no. 53, 222 n.27. Names: Scherpenberg, Dowling. Check: the place.'
+    n: '[[w.aapd-1961]], no. 53, 222 n.27. [[w.aapd-1961]], no. 82, 387-388. The order: after [[cal.1961-03-13.economy-gold-3]], [[w.aapd-1961]], no. 80, 383. Names: Scherpenberg, Dowling. Check: the place.'
     tags: [name:scherpenberg-albert-h-van, name:dowling-walter-c]
   - id: cal.1961-03-13.soviet-union
     when: Mar. 13
@@ -10357,6 +10765,35 @@ entries:
     c: Scherpenberg decides that, on purely foreign-policy grounds and with an eye to Kennedy's known attitude to Poland, the Foreign Office agrees to a long-term agreement as Stalmann proposes; Stalmann may tell the Poles Bonn is ready to open talks in Warsaw early in May.
     n: '[[w.akten-zur-auswartigen-politik]], no. 33, 186 and n.5 (Harkort, memorandum of Mar. 27, 1961, VS-Bd. 5028 (III A 6)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Scherpenberg, Stalmann, Jansen, Harkort. Check: the place.'
     tags: [name:scherpenberg-albert-h-van, name:otto-stalmann, name:josef-jansen, name:gunther-harkort]
+  - id: cal.1961-03-15.poland-3
+    when: Mar. 15
+    date: '1961-03-15'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    follows:
+      - cal.1961-03-08.poland
+    c: 'At a meeting with van Scherpenberg, Stalmann and Departments 2, 4 and 7, it is settled: long-term talks start early in May; Stalmann first consults the Foreign Office on any political instructions; the EEC is consulted; and no further long-term farm treaties, with Sweden or Austria, before the elections. Harkort notes later that despite doubts the State Secretary decided on foreign-policy grounds, Kennedy''s attitude to Poland counting, that the Office agrees to a long-term agreement as Stalmann proposes. Jansen records having urged how to put it to the EEC bodies.'
+    n: '[[w.aapd-1961]], no. 73, 335 and n.11. Made public: [[w.aapd-1961]]. To check: Harkort, note of Mar. 27, 1961, on the meeting of Mar. 15 with van Scherpenberg, VS-Bd. 5028 (III A 6), B 150, PA/AA (cited by [[w.aapd-1961]], no. 73, 335 n.11). Names: Van Scherpenberg, Stalmann, Harkort, Kennedy. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:otto-stalmann, name:gunther-harkort, name:kennedy-john-f]
+  - id: cal.1961-03-15.poland-2
+    when: Mar. 15
+    date: '1961-03-15'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    part_of: cal.1961-03-15.poland-3
+    c: Jansen notes having urged at a meeting on a long-term trade agreement with Poland that the EEC bodies be told firmly that Bonn takes it first of all on foreign-policy grounds, which Poland's known special place in the East bloc should make its partners understand.
+    n: '[[w.aapd-1961]], no. 73, 333-334 n.8. Made public: [[w.aapd-1961]]. To check: Jansen, note of Mar. 15, 1961, on the long-term agreement with Poland, VS-Bd. 2123 (I A 2), B 150, PA/AA (cited by [[w.aapd-1961]], no. 73, 333 n.8). Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-03-15.europe-and-the-alliance-3
+    when: Mar. 15
+    date: '1961-03-15'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    c: The Federal Defense Ministry submits a statement on the British government's memorandum on NATO strategy.
+    n: '[[w.aapd-1961]], no. 79, 374 n.6. Made public: [[w.aapd-1961]]. To check: Defense Ministry, statement on the British memorandum, Mar. 15, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 79, 374 n.6). Check: the place.'
   - id: cal.1961-03-15.africa-9
     when: Mar. 15
     date: '1961-03-15'
@@ -12007,8 +12444,13 @@ entries:
     also: [west-germany, european-community]
     perhaps:
       - cal.1961-03.foreign-aid
-    c: 'Ball in Bonn: informal sessions with Finance Minister Etzel, the Foreign Office under Scherpenberg, Economics Minister Erhard and Defense Minister Strauss.'
-    n: 'Editorial Note, [FRUS 1961–63, IX, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v09/d99) (Mar. 19–22; he holds two talks with Scherpenberg on Mar. 20). Made public: FRUS 1961–63, IX (1995). Names: Ball, Etzel, Scherpenberg, Erhard, Strauss. Check: the days of the separate sessions.'
+    c: 'Ball in Bonn: informal sessions with Finance Minister Etzel, the Foreign Office under Scherpenberg, Economics Minister Erhard and Defense Minister Strauss.{1} He puts new development-aid proposals, which the German side agrees to in principle.{2}'
+    n: 'Editorial Note, [FRUS 1961–63, IX, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v09/d99) (Mar. 19–22; he holds two talks with Scherpenberg on Mar. 20). [[w.aapd-1961]], no. 80, 381 n.7. Made public: FRUS 1961–63, IX (1995). To check: Von Schweinitz, note of Mar. 23, 1961, on Ball''s talks with Etzel, Erhard and van Scherpenberg, B 32 (Referat 305), Bd. 135, PA/AA (cited by [[w.aapd-1961]], no. 80, 381 n.7); FRUS 1961-1963, microfiche supplement to the arms control, national security and foreign economic policy volumes, docs. 369, 370 and 372, FRUS 1961-63, Microfiche Supplement (cited by [[w.aapd-1961]], no. 80, 381 n.7). Names: Ball, Etzel, Scherpenberg, Erhard, Strauss. Check: the days of the separate sessions.'
+    src:
+      c: c53e5b52
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d99: 1'
+        - 'w.aapd-1961 no. 80, 381 n.7: 1, 2'
     tags: [name:ball-george-w, name:etzel-franz, name:scherpenberg-albert-h-van, name:erhard-ludwig, name:strauss-franz-josef]
   - id: cal.1961-03-19.south-asia
     when: Mar. 19–22
@@ -13634,6 +14076,33 @@ entries:
     c: 'Webb to Kennedy: Eisenhower''s own skepticism helped delay the US effort; the Russians were first to orbit a satellite, hit the moon, photograph its far side and send a large craft to Venus, have recovered animals after 24 hours in orbit, and are stepping up the pace. Defense gains from NASA''s boosters, launch sites and electronics; Centaur will orbit Advent. Britain, France, Italy, West Germany, Japan and others seek a part, reinforcing alliances. Lost prestige cannot be regained without better boosters before a Soviet breakthrough; communications and weather satellites might draw even the USSR into cooperation.'
     n: '[FRUS 1961–63, XXV, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v25/d359) (Webb to Kennedy, Mar. 21, 1961). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-03-21.space]]. Names: Webb, Kennedy, Eisenhower.'
     tags: [name:webb-james-e, name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1961-03-21.space-4
+    when: Mar. 21
+    date: '1961-03-21'
+    place: bonn
+    thread: space
+    also: [west-germany, france]
+    c: Meyer-Lohse notes that the German experts Pilz's and Kutzer's opinions on the French Super-Véronique came a few days ago and are not yet examined.
+    n: '[[w.aapd-1961]], no. 37, 156 n.12. Made public: [[w.aapd-1961]]. To check: Meyer-Lohse''s note of Mar. 21, 1961, B 22 (Referat 202), Bd. 234 (cited by [[w.aapd-1961]], no. 37, 156 n.12). Names: Meyer-Lohse, Pilz, Kutzer.'
+    tags: [name:heinz-werner-meyer-lohse, name:wolfgang-pilz, name:ants-kutzer]
+  - id: cal.1961-03-21.jordan
+    when: Mar. 21
+    date: '1961-03-21'
+    place: bonn
+    thread: jordan
+    also: [west-germany, defense]
+    c: With Jordan's chief of staff al-Majali visiting (Mar. 18–24), Stechow asks Becker for the Defense Ministry's view on Jordan's arms wishes and whether armaments are to be discussed; Becker firmly says no, and the visit has so far yielded nothing.
+    n: '[[w.aapd-1961]], no. 58, 254 n.5. Made public: [[w.aapd-1961]]. To check: B 130, Bd. 4966 A (cited by [[w.aapd-1961]], no. 58, 254 n.5). Names: Majali, Stechow, Becker.'
+    tags: [name:majali-habis, name:johann-von-stechow, name:herbert-becker]
+  - id: cal.1961-03-21.europe-and-the-alliance-4
+    when: Mar. 21
+    date: '1961-03-21'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Werz notes that the Defense Ministry said late last week that Strauß wishes to revise the internal draft by Schnez and Bertram, so it cannot yet be sent and the joint meeting set for Monday and Tuesday is off.
+    n: '[[w.aapd-1961]], no. 82, 389-390 n.25. Made public: [[w.aapd-1961]]. To check: Werz, note of Mar. 21, 1961, B 130, Bd. 8413 A (Ministerbüro), PA/AA (cited by [[w.aapd-1961]], no. 82, 389 n.25). Names: Werz, Strauß, Schnez, Bertram. Check: the place.'
+    tags: [name:luitpold-werz, name:strauss-franz-josef, name:albert-schnez, name:helmut-bertram]
   - id: cal.1961-03-21.latin-america-british-guiana
     when: Mar. 21
     date: '1961-03-21'
@@ -18097,7 +18566,7 @@ entries:
     thread: transition-and-staff
     also: [india]
     c: The appointment of Galbraith as Ambassador to India is announced.
-    n: '[FRUS 1961–63, XXV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v25/d9) n.1 (n.1) Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-03-22.foreign-aid-6]]. Names: Galbraith. See [[cal.1961-03-24.transition-and-staff]] (the Foreign Relations Committee hears him as nominee). Check: the place.'
+    n: '[FRUS 1961–63, XXV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v25/d9) n.1 (n.1) Made public: FRUS 1961–63, XXV (2001). [[w.aapd-1961]], no. 14, 61 n.8. See [[cal.1961-03-22.foreign-aid-6]]. Names: Galbraith. See [[cal.1961-03-24.transition-and-staff]] (the Foreign Relations Committee hears him as nominee). Check: the place.'
     tags: [name:galbraith-john-kenneth]
   - id: cal.1961-03-29.congo-3
     when: Mar. 29
@@ -18166,6 +18635,17 @@ entries:
     c: Gilpatric writes Rusk endorsing Rusk's recommendations for the study of military aid that Marshall has already begun.
     n: 'Editorial note, [FRUS 1961–63, IX, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v09/d108) (the editorial note; Central Files 700.5-MSP/3-2961 not read). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-03-15.defense]]. Names: Gilpatric, Rusk, Marshall. Check: the place.'
     tags: [name:gilpatric-roswell-l, name:rusk-dean, name:marshall-charles-burton]
+  - id: cal.1961-03-29.foreign-aid-3
+    when: Mar. 29
+    date: '1961-03-29'
+    place: badenweiler
+    thread: foreign-aid
+    also: [west-germany]
+    follows:
+      - cal.1961-03-25.foreign-aid-2
+    c: Limbourg notes on Hopmann's draft organization decree of Mar. 27 that Brentano has today told him he agrees to Harkort's heading Department 8 provisionally until Weber arrives.
+    n: '[[w.aapd-1961]], no. 82, 386 n.10. Made public: [[w.aapd-1961]]. To check: Limbourg, handwritten note of Mar. 29, 1961, on the organization decree draft, B 110 (Referat Z B 1), Bd. 215, PA/AA (cited by [[w.aapd-1961]], no. 82, 386 n.10). Names: Limbourg, Brentano, Harkort, Weber, Hopmann. Check: the place.'
+    tags: [name:peter-limbourg, name:brentano-heinrich-von, name:gunther-harkort, name:walter-weber, name:alexander-hopmann]
   - id: cal.1961-03-29.west-germany
     when: Mar. 29
     date: '1961-03-29'
@@ -20481,6 +20961,37 @@ entries:
     c: 'De Gaulle''s note: the embassy in London''s eagerness to explain France''s nuclear tests to Nigeria''s high commissioner is deplorable: Nigeria has insulted France, expelled its ambassador and closed its ports to French ships; no dealings or explanations of any kind, no Nigerian to be admitted, and why no retaliation yet; "let us not build up our adversaries'' importance ourselves".'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 63. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles, polity:ng]
+  - id: cal.1961-03.west-germany
+    when: Mar., mid
+    date: 1961-03
+    at: before 1961-03-11
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    follows:
+      - cal.1961-03-06.west-germany-2
+    c: The German side hands the Soviet side the draft exchange agreement in mid-March.
+    n: '[[w.aapd-1961]], no. 67, 304 n.14. To check: Sattler, note of the ministries'' talk of Mar. 6, 1961, and the draft as given the Soviet side in mid-March, sent Mar. 23, B 12 (Referat 702), Bd. 243, PA/AA (cited by [[w.aapd-1961]], no. 67, 304 n.14).'
+  - id: cal.1961-03.west-germany-2
+    when: Mar., by the 21st
+    date: 1961-03
+    place: bonn
+    thread: west-germany
+    also: [israel]
+    follows:
+      - cal.1961-03-04.west-germany
+    c: The circular is also handed to the American, British and French embassies.
+    n: '[[w.aapd-1961]], no. 70, 315 n.1. Made public: [[w.aapd-1961]]. To check: Werz, note of Mar. 21, 1961, on giving the circular to the three embassies, B 130, Bd. 3907 A (993), PA/AA (cited by [[w.aapd-1961]], no. 70, 315 n.1). Check: the day (Werz noted it on Mar. 21).'
+    tags: [ok:fields-at]
+  - id: cal.1961-03.west-germany-3
+    when: Mar., by the 2nd
+    date: 1961-03
+    place: geneva
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Shortly before its first game at the world championship, representatives of the Federal government urge the West German ice hockey team to withdraw, after the East German flag goes up beside the black-red-gold in Geneva's stadium, the General-Anzeiger reports.
+    n: '[[w.aapd-1961]], no. 77, 365 n.7. To check: General-Anzeiger, Mar. 2, 1961, "Eishockey und Politik", General-Anzeiger, Mar. 2, 1961, 1 (cited by [[w.aapd-1961]], no. 77, 365 n.7). Check: the day.'
+    tags: [ok:fields-at]
   - id: cal.1961-03-01.latin-america
     when: Mar. 1
     date: '1961-03-01'
@@ -20499,6 +21010,287 @@ entries:
     c: 'Walther: with Italy keeping its candidate, no successor to Spaak is in sight; several colleagues hinted yesterday that only Bonn could break it, by urging Rome to withdraw Brosio as hopeless.'
     n: '[[w.aapd-1961]], no. 89, 430 n.33. Made public: [[w.aapd-1961]]. To check: Drahtbericht Nr. 173 of Walther from Paris, VS-Bd. 942 (II A 7); B 150, PA/AA (cited by [[w.aapd-1961]], no. 89, 430 n.33). Names: Walther, Brosio, Spaak.'
     tags: [name:gebhard-von-walther, name:brosio-manlio-g, name:spaak-paul-henri]
+  - id: cal.1961-03-01.jewish-diaspora
+    when: Mar. 1
+    date: '1961-03-01'
+    time: '1961-03-01T15:00:00Z'
+    place: bonn
+    thread: jewish-diaspora
+    also: [west-germany, austria]
+    c: Brentano talks with Goldmann, who raises, as expected, the special fund and the Austrian talks; Brentano only listens, saying Bonn may expect Austria to take a fair share of the compensation. Goldmann apparently agrees and says it is most unsatisfying that racially persecuted Austrians get nothing, though the Austrian government alone is so far to blame, lacking all understanding of the problem.
+    n: '[[w.aapd-1961]], no. 66, 298 n.13. Made public: [[w.aapd-1961]]. To check: Brentano, note of Mar. 2, 1961, for Janz on his talk with Goldmann, VS-Bd. 5657 (V 2), B 150, PA/AA (cited by [[w.aapd-1961]], no. 66, 298 n.13). Names: Brentano, Goldmann. Check: that the talk was held at the hour set, 4 p.m. (296).'
+    tags: [name:brentano-heinrich-von, name:goldmann-nahum]
+    time_zone: Europe/Berlin
+  - id: cal.1961-03-01.jewish-diaspora-2
+    when: Mar. 1–2
+    date: '1961-03-01'
+    place: bonn
+    thread: jewish-diaspora
+    also: [west-germany]
+    c: Goldmann is in the Federal Republic, Mar. 1-2.
+    n: '[[w.aapd-1961]], no. 66, 296 n.2. Names: Goldmann.'
+    tags: [name:goldmann-nahum]
+  - id: cal.1961-03-01.europe-and-the-alliance-4
+    when: Mar. 1
+    date: '1961-03-01'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Legation Counsellor Hensel notes on Jansen's telegram that the separate report on the political consultation at the WEU Council has not arrived by the morning of Mar. 1.
+    n: '[[w.aapd-1961]], no. 64, 287 n.4. Made public: [[w.aapd-1961]]. Names: Hensel, Jansen. Check: the place.'
+    tags: [name:kurt-hensel, ok:fields-time, name:josef-jansen]
+  - id: cal.1961-03-02.transition-and-staff-2
+    when: Mar. 2
+    date: '1961-03-02'
+    place: washington
+    thread: transition-and-staff
+    also: [europe-and-the-alliance]
+    c: The Senate confirms Thomas K. Finletter as permanent representative to NATO in Paris.
+    n: '[[w.aapd-1961]], no. 17, 71 n.11. Names: Finletter.'
+    tags: [name:finletter-thomas-k]
+  - id: cal.1961-03-02.european-community-2
+    when: Mar. 2
+    date: '1961-03-02'
+    place: bonn
+    thread: european-community
+    also: [west-germany, france]
+    c: Jansen recommends agreeing with France at once to move de Gaulle's Bonn visit from May 18 to May 20, after the heads of government's conference, to meet Luns's charge that France and Bonn mean to lord it over the smaller partners.
+    n: '[[w.aapd-1961]], no. 49, 201 n.9. Brentano puts it to Adenauer the same day. Made public: [[w.aapd-1961]]. To check: B 21 (Referat 201), Bd. 372 (cited by [[w.aapd-1961]], no. 49, 201 n.9). Names: Jansen, Brentano, Adenauer, Luns, de Gaulle.'
+    tags: [name:josef-jansen, name:brentano-heinrich-von, name:adenauer-konrad, name:luns-joseph-m-a-h, name:de-gaulle-charles]
+  - id: cal.1961-03-02.europe-and-the-alliance
+    when: Mar. 2
+    date: '1961-03-02'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, west-germany]
+    c: 'Carstens, largely agreeing with the memorandum, sends it to Brentano: at Paris on Feb. 27 Laloy assured him no conclusions should be drawn from the statement; he would take it up diplomatically, saying that changed weapons technology would then call for reviewing essential parts of the treaty.'
+    n: '[[w.aapd-1961]], no. 60, 268 n.29. Made public: [[w.aapd-1961]]. To check: VS-Bd. 419 (cited by [[w.aapd-1961]], no. 60, 268 n.29). Names: Carstens, Brentano, Laloy.'
+    tags: [name:carstens-karl, name:brentano-heinrich-von, name:laloy-jean-leonard]
+  - id: cal.1961-03-02.jewish-diaspora
+    when: Mar. 2
+    date: '1961-03-02'
+    place: bonn
+    thread: jewish-diaspora
+    also: [west-germany, austria]
+    follows:
+      - cal.1961-03-01.jewish-diaspora
+    c: Goldmann hands Etzel the draft of a global agreement for a special fund for the racially persecuted who left Eastern Europe after Oct. 1, 1953; Etzel only listens, but seems to give some positive signs on raising the restitution law's limit, reaffirms his interest in a satisfactory German-Austrian settlement and confirms ministers' talks for Apr. 7-8.
+    n: '[[w.aapd-1961]], no. 66, 298 n.12. Made public: [[w.aapd-1961]]. To check: Born, summary of Mar. 2, 1961, of Féaux de la Croix''s report on Etzel''s talk with Goldmann, VS-Bd. 5657 (V 2), B 150, PA/AA (cited by [[w.aapd-1961]], no. 66, 298 n.12). Names: Goldmann, Etzel. Check: the place.'
+    tags: [name:goldmann-nahum, name:etzel-franz]
+  - id: cal.1961-03-02.west-germany-2
+    when: Mar. 2
+    date: '1961-03-02'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Legation Counsellor Hille tells a press conference that, in view of the special constitutional situation, the Foreign Office cannot approve the German ice hockey team's taking part in the championship in Switzerland under these conditions.
+    n: '[[w.aapd-1961]], no. 77, 367 n.17. To check: Neue Zürcher Zeitung, Mar. 3, 1961, "Zum deutschen Flaggenstreit", Neue Zürcher Zeitung, Fernausgabe, Mar. 3, 1961, Sportblatt (cited by [[w.aapd-1961]], no. 77, 367 n.17). Names: Hille. Check: the place.'
+    tags: [name:hans-joachim-hille]
+  - id: cal.1961-03-02.foreign-aid
+    when: Mar. 2
+    date: '1961-03-02'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    c: The Foreign Office and Economics Ministry lay a joint draft Cabinet paper empowering the interministerial development committee to decide in fiscal 1961 payments for bilateral capital aid and special measures up to 2.5 billion marks, planning on 3 billion a year until further notice.
+    n: '[[w.aapd-1961]], no. 82, 387 n.12. Made public: [[w.aapd-1961]]. To check: Joint draft Cabinet paper of the Foreign Office and Economics Ministry, Mar. 2, 1961, B 1 (Ministerbüro), Bd. 121, PA/AA (cited by [[w.aapd-1961]], no. 82, 387 n.12). Check: the place.'
+  - id: cal.1961-03-03.europe-and-the-alliance-3
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Etzdorf submits for Adenauer a survey of German initiatives in NATO, among them the Africa committee formed in 1959 at the Chancellor's prompting.
+    n: '[[w.aapd-1961]], no. 59, 257 n.7. Made public: [[w.aapd-1961]]. To check: VS-Bd. 1407 (cited by [[w.aapd-1961]], no. 59, 257 n.7). Names: Etzdorf, Adenauer.'
+    tags: [name:hasse-von-etzdorf, name:adenauer-konrad]
+  - id: cal.1961-03-03.cameroon
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: cameroon
+    also: [west-germany]
+    follows:
+      - cal.1961-02-28.cameroon
+    c: Van Scherpenberg instructs Hess orally to tell Cameroon that Bonn can in no way accept Thomsen being called persona non grata and not returning to his post; it would understand if the government found the lack of real trust a hindrance, and Thomsen, once back at post, would be given another assignment within the next months.
+    n: '[[w.aapd-1961]], no. 65, 295 n.19. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg, note of Mar. 3, 1961, on his instruction to Hess, B 2-VS, Bd. 312 B (Büro Staatssekretär), PA/AA (cited by [[w.aapd-1961]], no. 65, 295 n.19). Names: Van Scherpenberg, Hess, Thomsen. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:walther-hess, name:henning-thomsen]
+  - id: cal.1961-03-03.france
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    c: 'Weinhold, after talks with the legal adviser Amathieu and the lawyers Doublet, Catrice and Tomasi: a quick pardon for the last three Germans held is not likely; only de Gaulle can grant one and is very reserved, and by the December 1959 commutation release comes in December 1979, conditional release needing half the term served. The effort must be to have pre-trial custody counted from 1945, about 16 years, leaving the other four to administrative conditional release.'
+    n: '[[w.aapd-1961]], no. 68, 304-305. Made public: [[w.aapd-1961]]. To check: Annexes to Weinhold''s memorandum: Mertes''s memorandum and Doublet''s survey of the arrest, detention, convictions and pardons of Oberg and Knochen, B 130, Bd. 5855 A (V 4), PA/AA (cited by [[w.aapd-1961]], no. 68, 307 n.8). Names: Weinhold, Amathieu, Doublet, Catrice, Tomasi, de Gaulle. Check: the place (the memorandum names none).'
+    tags: [name:edgar-weinhold, name:amathieu, name:doublet, name:r-catrice, name:albert-tomasi, name:de-gaulle-charles]
+  - id: cal.1961-03-03.france-2
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    part_of: cal.1961-03-03.france
+    c: Weinhold reports Doublet's plan, pursued since the end of 1960, to have his client Oberg, very ill, declared unfit for detention, so that pardons would follow for the other two; Doublet hoped for a favourable decision early this year, but after the Jan. 8 referendum nothing came and the Justice Ministry's officials see no early prospect, Michelet being unwilling to propose a pardon to de Gaulle.
+    n: '[[w.aapd-1961]], no. 68, 305-306. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.france]]. Names: Weinhold, Doublet, Oberg, Michelet, de Gaulle. Check: the place.'
+    tags: [name:edgar-weinhold, name:doublet, name:karl-albrecht-oberg, name:edmond-michelet, name:de-gaulle-charles]
+  - id: cal.1961-03-03.france-3
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.france-2
+    part_of: cal.1961-03-03.france
+    c: Doublet now means to have Oberg and Knochen recognized as political prisoners, on Oberg's health and the political character of their acts, to get unlimited food parcels and visits; Oberg is to be examined soon by the court-recognized psychiatrist Durand, and Doublet wants a meeting with Orvain, head of the prison administration, with Weinhold, whose long work he thinks would help.
+    n: '[[w.aapd-1961]], no. 68, 306. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.france]]. Names: Doublet, Oberg, Knochen, Durand, Orvain, Weinhold. Check: the place.'
+    tags: [name:doublet, name:karl-albrecht-oberg, name:helmut-knochen, name:h-durand, name:pierre-orvain, name:edgar-weinhold]
+  - id: cal.1961-03-03.france-4
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.france-3
+    part_of: cal.1961-03-03.france
+    c: 'Weinhold: Tomasi offers to bring him to Holleaux, Michelet''s chef de cabinet and nephew of the judge of the French-German jurists'' meetings, who is open to German matters; since Michelet is reluctant to engage himself with de Gaulle, his aide must be won. Michelet is held to be very amiable, quick to promise and slow to keep, no firebrand; the road to a new pardon runs only through him and he must be stiffened.'
+    n: '[[w.aapd-1961]], no. 68, 306-307. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.france]]. Names: Weinhold, Tomasi, Holleaux, Michelet, de Gaulle. Check: the place.'
+    tags: [name:edgar-weinhold, name:albert-tomasi, name:andre-holleaux, name:edmond-michelet, name:de-gaulle-charles]
+  - id: cal.1961-03-03.france-5
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.france-4
+    part_of: cal.1961-03-03.france
+    c: 'Weinhold advises against seeking a pardon from de Gaulle at President Lübke''s coming visit: de Gaulle would hardly grant it, and it could raise a strong French public reaction harming the visit; try at most with the general pardons of July 14.'
+    n: '[[w.aapd-1961]], no. 68, 307. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.france]]. Names: Weinhold, de Gaulle, Lübke. Check: the place.'
+    tags: [name:edgar-weinhold, name:de-gaulle-charles, name:lubke-heinrich]
+  - id: cal.1961-03-03.greece
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    c: 'Pauls, Athens, to the Foreign Office on the deteriorating relations, on Greece''s wish for large German aid for the Acheloos and Megalopolis projects before the 200 million mark loan is used: relations have for months been in the shadow of the Merten case, whose coming trials, three in Germany and three in Greece, will keep them so for months. Karamanlis''s late remark to a prominent politician that the cause is not the affair but his ministers'' incompetence is true only in very limited degree; Merten''s political rampage met a psychologically ripe situation.'
+    n: '[[w.aapd-1961]], no. 69, 308-309. Made public: [[w.aapd-1961]]. Names: Pauls, Karamanlis, Merten.'
+    tags: [name:rolf-friedemann-pauls, name:karamanlis-constantine-g, name:max-merten]
+  - id: cal.1961-03-03.greece-2
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls: a kind of election fever, more than a year early, over a new electoral law meant, the talk runs, to give the government a sure majority even with fewer votes than in 1958; polarization between ERE and EDA leaves the unaligned anticommunists resigned. Broad circles play down the communist danger, almost every group but ERE having worked with EDA in local elections, and with the party banned and no social democrats EDA, surely run from abroad, can pose as left socialist.'
+    n: '[[w.aapd-1961]], no. 69, 309-310. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls, Karamanlis.'
+    tags: [name:rolf-friedemann-pauls, name:karamanlis-constantine-g]
+  - id: cal.1961-03-03.greece-3
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.greece-2
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls: economic successes are undeniable, but living standards have not risen with the product, unemployment has eased more by exporting labor than by production, labor law recalls early capitalism, and gains concentrate in Athens, Piraeus and Salonika with the peasants, the poorest, hardly better off; the leading circles'' indolence, not Karamanlis, is to blame, though he, in office nearly six years and abrupt, is made the scapegoat.'
+    n: '[[w.aapd-1961]], no. 69, 310. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls, Karamanlis.'
+    tags: [name:rolf-friedemann-pauls, name:karamanlis-constantine-g]
+  - id: cal.1961-03-03.greece-4
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.greece-3
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls on attitudes to Germany: after the war only the Americans and then Germany helped Greece, covering much of the past; as others returned and communist agitation merged with the fight against Karamanlis''s right, the Merten affair grew far beyond its substance, the irony being that no Greek statesman is more anticommunist, anti-Soviet and pro-NATO, and his handling draws sharp criticism even from his supporters. Relations may stay clouded under Karamanlis and Averoff, yet Bonn should wish his government firm and returned.'
+    n: '[[w.aapd-1961]], no. 69, 310-311. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls, Karamanlis, Averoff, Merten.'
+    tags: [name:rolf-friedemann-pauls, name:karamanlis-constantine-g, name:averoff-evangelos, name:max-merten]
+  - id: cal.1961-03-03.greece-5
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.greece-4
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls: civil war has bred a fervent nationalism as central Europe turns from it, hence difficulties in the association talks and public sensitivities, seized on passionately and at times ludicrously; best overlook them, but make clear that Greeks cannot use Germans as whipping boys and then ask for more money, an attitude Averoff''s own remarks show widespread.'
+    n: '[[w.aapd-1961]], no. 69, 311-312. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls, Averoff.'
+    tags: [name:rolf-friedemann-pauls, name:averoff-evangelos]
+  - id: cal.1961-03-03.greece-6
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.greece-5
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls urges aid: to strengthen NATO and steady Greece, and with German capital showing little interest only the government can give it; plan this phase without haste, psychologically too, the Greeks lacking, save in the forces, readiness for reciprocity; insist Greeks'' own effort keep pace, engage their capital abroad, reform labor law and social partnership, set up training shops and technical schools, and get the public to see that its unused labor, idle partly from unwillingness to work, is worth far more than the imported capital.'
+    n: '[[w.aapd-1961]], no. 69, 312. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls.'
+    tags: [name:rolf-friedemann-pauls]
+  - id: cal.1961-03-03.greece-7
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.greece-6
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls''s annex lists political faults on the Greek side: repeated promises to return small seized German assets unkept; the promised ratification of the war-graves law not made; the ultimatum of November to vacate the Salonika consulate; no press-office support for the German Athener Kurier; reluctance to ease German schools'' work; reserve toward a German-Greek society, first to be headed by Deputy Premier Kanellopoulos; a needlessly sharp denial by the Foreign Minister of reports of German military aid; public silence on Bonn''s help in the association talks while Italy and France are thanked.'
+    n: '[[w.aapd-1961]], no. 69, 313-314. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls, Kanellopoulos, Averoff.'
+    tags: [name:rolf-friedemann-pauls, name:kanellopoulos-panayotis, name:averoff-evangelos]
+  - id: cal.1961-03-03.greece-8
+    when: Mar. 3
+    date: '1961-03-03'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.greece-7
+    part_of: cal.1961-03-03.greece
+    c: 'Pauls''s annex on the economy: no readiness to conclude the capital-investment treaty since Karamanlis''s Paris visit of July 1960; no consultation of Bonn before the aluminium project was awarded, against earlier promises; an attempt to present Bonn with accomplished facts on the loan''s second tranche; the public not told of German shares in big infrastructure works.'
+    n: '[[w.aapd-1961]], no. 69, 314-315. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.greece]]. Names: Pauls, Karamanlis.'
+    tags: [name:rolf-friedemann-pauls, name:karamanlis-constantine-g]
+  - id: cal.1961-03-03.west-germany
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: west-germany
+    also: [israel]
+    c: 'Brentano to the missions on the Eichmann case: the trial will lift every distrustful or envious force abroad and reinforce anti-German complexes; publicity cannot stop old resentments reviving but must fend off or blunt the worst effects. The East bloc and Soviet Zone will paint the trial as one against the Federal Republic; countering it and exposing communist anti-Israel stances is a chief task, as is showing that today''s Germany is not Hitler''s, with its positive acts, restitution, prosecutions, teaching, help for Israel, and changed public attitude.'
+    n: '[[w.aapd-1961]], no. 70, 315-316. Made public: [[w.aapd-1961]]. Names: Brentano, Eichmann, Hitler. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:adolf-eichmann, name:adolf-hitler]
+  - id: cal.1961-03-03.west-germany-2
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: west-germany
+    also: [israel]
+    part_of: cal.1961-03-03.west-germany
+    c: 'Brentano: the Press and Information Office''s folder for the missions, soon to arrive, is to be used as far as local conditions allow, with the government''s radio service and Bulletin; German press and public reaction weighs much abroad and will be reported; speakers can be had. Every member of a mission, not only press officers, is to work with care and energy to keep the standing Germany has regained.'
+    n: '[[w.aapd-1961]], no. 70, 316-318. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.west-germany]]. Names: Brentano, Eichmann. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:adolf-eichmann]
+  - id: cal.1961-03-03.west-germany-3
+    when: Mar. 3
+    date: '1961-03-03'
+    place: bonn
+    thread: west-germany
+    also: [israel]
+    follows:
+      - cal.1961-03-03.west-germany-2
+    part_of: cal.1961-03-03.west-germany
+    c: 'Brentano''s points: Bonn wants Eichmann''s grave crimes cleared up and punished; for eleven years it has done all it could by law to atone and make good and to educate the young; the Nazi crimes concern the whole German people; the Soviet Zone, which has offered no restitution, continues Hitler''s dictatorship with totalitarian methods and partly the same persons and runs fierce anti-Israel propaganda, whereas Bonn''s policy has won Israel''s trust; German resistance to Hitler showed in failed assassination attempts and persecution of opponents, the first inmates of the camps.'
+    n: '[[w.aapd-1961]], no. 70, 317-318. Made public: [[w.aapd-1961]]. See [[cal.1961-03-03.west-germany]]. Names: Brentano, Eichmann, Hitler, Ben-Gurion, Heuss. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:adolf-eichmann, name:adolf-hitler, name:ben-gurion-david, name:heuss-theodor]
   - id: cal.1961-03-04.european-community
     when: Mar. 4
     date: '1961-03-04'
@@ -20517,6 +21309,76 @@ entries:
     c: A reception at the Élysée for the heads of state of the Conseil de l'Entente (Côte d'Ivoire, Upper Volta, Niger, Togo).
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1961-03-04.yugoslavia
+    when: Mar. 4–7
+    date: '1961-03-04'
+    thread: yugoslavia
+    also: [togo]
+    c: Tito visits Togo.
+    n: '[[w.aapd-1961]], no. 63, 282 n.2. Made public: [[w.aapd-1961]]. Names: Tito.'
+    tags: [name:tito-josip-broz]
+  - id: cal.1961-03-04.cameroon
+    when: Mar. 4–8
+    date: '1961-03-04'
+    place: yaounde
+    thread: cameroon
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.cameroon
+    c: 'Hess is in Yaoundé, Mar. 4-8, and reports on the 8th an arrangement to that effect: the talks visibly eased the situation and largely restored a friendly atmosphere.'
+    n: '[[w.aapd-1961]], no. 65, 295 n.19. Made public: [[w.aapd-1961]]. To check: Hess from Yaoundé, Drahtbericht Nr. 33, Mar. 8, 1961, B 130, Bd. 2179 A (I B 3), PA/AA (cited by [[w.aapd-1961]], no. 65, 295 n.19). Names: Hess.'
+    tags: [name:walther-hess]
+  - id: cal.1961-03-04.west-germany
+    when: Mar. 4
+    date: '1961-03-04'
+    place: bonn
+    thread: west-germany
+    also: [israel]
+    c: In a house meeting with State Secretaries van Scherpenberg and Carstens on measures for the Eichmann trial it is decided to condense the circular's material into 10 to 12 pages, translate it into English, French and other major languages, and pass the circular and background to the American, French and British embassies.
+    n: '[[w.aapd-1961]], no. 70, 316 n.4. Made public: [[w.aapd-1961]]. To check: Carstens, note of Mar. 4, 1961, on the meeting on Eichmann measures, VS-Bd. 5571 (V 4), B 150, PA/AA (cited by [[w.aapd-1961]], no. 70, 316 n.4). Names: Van Scherpenberg, Carstens, Eichmann. Check: the place. Check: the day of the meeting (Carstens noted it Mar. 4).'
+    tags: [name:scherpenberg-albert-h-van, name:carstens-karl, name:adolf-eichmann]
+  - id: cal.1961-03-04.west-germany-2
+    when: Mar. 4
+    date: '1961-03-04'
+    place: bonn
+    thread: west-germany
+    also: [israel]
+    follows:
+      - cal.1961-03-03.west-germany
+    c: Ahrens instructs the missions to keep the circular and annexes, on receipt, as if classed VS-confidential, and to see that the announced information folder does not reach outsiders whole.
+    n: '[[w.aapd-1961]], no. 70, 315 n.1. Made public: [[w.aapd-1961]]. To check: Ahrens''s instruction to the missions, Mar. 4, 1961, on handling the circular, VS-Bd. 2307 (I B 4), B 150, PA/AA (cited by [[w.aapd-1961]], no. 70, 315 n.1). Names: Ahrens. Check: the place.'
+    tags: [name:werner-ahrens]
+  - id: cal.1961-03-04.european-community-2
+    when: Mar. 4
+    date: '1961-03-04'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-28.european-community-2
+    c: The draft instruction of Mar. 4 is discussed at Carstens's.
+    n: '[[w.aapd-1961]], no. 76, 352 n.2. Made public: [[w.aapd-1961]]. To check: Draft instruction for the study-commission delegation, Mar. 4, 1961, B 130, Bd. 2216 (I A 1), PA/AA (cited by [[w.aapd-1961]], no. 76, 352 n.2). Names: Carstens.'
+    tags: [name:carstens-karl]
+  - id: cal.1961-03-04.europe-and-the-alliance
+    when: Mar. 4
+    date: '1961-03-04'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Brentano writes to Strauß proposing a working group to draft a German concept on the urgent questions of Western defense policy, first its own mandate for the two ministers.
+    n: '[[w.aapd-1961]], no. 82, 389 n.22. Made public: [[w.aapd-1961]]. To check: Brentano to Strauß, Mar. 4, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 82, 389 n.22). Names: Brentano, Strauß. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:strauss-franz-josef]
+  - id: cal.1961-03-04.europe-and-the-alliance-2
+    when: Mar. 4
+    date: '1961-03-04'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-04.europe-and-the-alliance
+    c: Etzdorf records that Adenauer in the Federal Defense Council demanded that a German concept on Western defense be worked out under Foreign Office lead, and that Carstens agreed orally with Strauß on a working group from both ministries; Brentano's letter has likely not yet reached Strauß.
+    n: '[[w.aapd-1961]], no. 82, 389 n.22. Made public: [[w.aapd-1961]]. To check: Etzdorf, memorandum of Mar. 4, 1961, on the Defense Council''s demand, VS-Bd. 922 (II A 7), B 150, PA/AA (cited by [[w.aapd-1961]], no. 82, 389 n.22). Names: Etzdorf, Adenauer, Carstens, Strauß, Brentano. Check: the place.'
+    tags: [name:hasse-von-etzdorf, name:adenauer-konrad, name:carstens-karl, name:strauss-franz-josef, name:brentano-heinrich-von]
   - id: cal.1961-03-05.france
     when: Mar. 5
     date: '1961-03-05'
@@ -20557,6 +21419,76 @@ entries:
     also: [european-community]
     c: The Dutch government, after five hours, decides to follow the mark's revaluation and raise the guilder 4.75 percent from Mar. 7, subject to the Monetary Fund's consent.
     n: '[[w.aapd-1961]], no. 89, 427 n.22. To check: Drahtbericht Nr. 48 of Dvorak from The Hague, B 52 (Referat 400/III A 1), Bd. 332, PA/AA (cited by [[w.aapd-1961]], no. 89, 427 n.22). See [[cal.1961-03-04.economy]].'
+  - id: cal.1961-03-06.european-community
+    when: Mar. 6
+    date: '1961-03-06'
+    place: bonn
+    thread: european-community
+    also: [west-germany, france]
+    follows:
+      - cal.1961-03-02.european-community-2
+    c: 'Osterheld, of the Chancellery, passes on Adenauer''s note on moving the visit: de Gaulle made the proposal, he accepted it; a change of date for Luns''s sake is not possible.'
+    n: '[[w.aapd-1961]], no. 49, 201 n.9. The words: ist nicht möglich. Made public: [[w.aapd-1961]]. To check: B 130, Bd. 8434 A (cited by [[w.aapd-1961]], no. 49, 201 n.9). Names: Osterheld, Adenauer, de Gaulle, Luns.'
+    tags: [name:osterheld-horst, name:adenauer-konrad, name:de-gaulle-charles, name:luns-joseph-m-a-h]
+  - id: cal.1961-03-06.west-germany-2
+    when: Mar. 6
+    date: '1961-03-06'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: The ministries discuss the revised draft of the Soviet cultural, scientific and technical-economic exchange agreement.
+    n: '[[w.aapd-1961]], no. 67, 304 n.14. To check: Sattler, note of the ministries'' talk of Mar. 6, 1961, and the draft as given the Soviet side in mid-March, sent Mar. 23, B 12 (Referat 702), Bd. 243, PA/AA (cited by [[w.aapd-1961]], no. 67, 304 n.14).'
+  - id: cal.1961-03-06.poland-3
+    when: Mar. 6
+    date: '1961-03-06'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    c: 'Klarenaar on Poland''s wish for a long-term, probably three-year, goods agreement: business has no particular interest; it would help the 1965 development plan and indirectly the East bloc''s integration; it would give Warsaw a great benefit without like gain; it would waste a card for any later talks on war claims, reparations being refused under the London debt agreement, and how much such a pact can be worth showed in Moscow''s urgent wish for one; and it would run against the EEC''s farm efforts.'
+    n: '[[w.aapd-1961]], no. 73, 332-333. Made public: [[w.aapd-1961]]. Names: Klarenaar. Check: the place. Check: Harkort saw it Mar. 8.'
+    tags: [name:franz-rudolf-klarenaar]
+  - id: cal.1961-03-06.poland-4
+    when: Mar. 6
+    date: '1961-03-06'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    part_of: cal.1961-03-06.poland-3
+    c: 'Klarenaar rejects the Agriculture Ministry''s view that closer economic and cultural ties improve the climate with Poland: the communist leaders would pocket the gains without changing toward Bonn, and Poles rejecting communism would lose faith in a West they see as helping the system.'
+    n: '[[w.aapd-1961]], no. 73, 334. Made public: [[w.aapd-1961]]. See [[cal.1961-03-06.poland-3]]. Names: Klarenaar. Check: the place.'
+    tags: [name:franz-rudolf-klarenaar]
+  - id: cal.1961-03-06.poland-5
+    when: Mar. 6
+    date: '1961-03-06'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    follows:
+      - cal.1961-03-06.poland-4
+    part_of: cal.1961-03-06.poland-3
+    c: 'Klarenaar on Stalmann''s proposed deals: on Berlin''s reserve tinned meat, which Poland says sometimes arrived spoiled, for grain, he fears Poland would spend the meat proceeds on other goods, as with rye in 1955-57, its credit request against policy; coal back as coke is impractical, Polish coal not coking well and transport uneconomic; a first diesel quota of 100,000 tonnes, a sensitive product, needs the Economics Ministry''s review.'
+    n: '[[w.aapd-1961]], no. 73, 334-335. Made public: [[w.aapd-1961]]. See [[cal.1961-03-06.poland-3]]. Names: Klarenaar, Stalmann. Check: the place.'
+    tags: [name:franz-rudolf-klarenaar, name:otto-stalmann]
+  - id: cal.1961-03-06.europe-and-the-alliance
+    when: Mar. 6
+    date: '1961-03-06'
+    place: london
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    c: 'Ambassador Herwarth reports from London that Watkinson means at his Mar. 7-8 visit to talk openly of training grounds: since German contingents would stay under German command, a parliamentary resolution is needed, hard perhaps to pass unless arms purchases in Britain and joint production are first fairly settled.'
+    n: '[[w.aapd-1961]], no. 79, 376 n.16. Made public: [[w.aapd-1961]]. To check: Herwarth from London, Drahtbericht Nr. 226, Mar. 6, 1961, VS-Bd. 396 (301/II 7), B 150, PA/AA (cited by [[w.aapd-1961]], no. 79, 376 n.16). Names: Herwarth, Watkinson.'
+    tags: [name:herwarth-von-bittenfeld-hans-heinrich, name:watkinson-harold]
+  - id: cal.1961-03-06.economy-gold
+    when: Mar. 6
+    date: '1961-03-06'
+    time: 1961-03-06T19:00Z
+    time_approx: true
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    c: At dinner at Ambassador Dowling's, Erhard presses Harriman for release of the liquidation proceeds of seized German property as of the greatest psychological moment when taxpayers and investors are asked to help developing countries; Harriman is wholly negative, American opinion never agreeing to a return.
+    n: '[[w.aapd-1961]], no. 80, 381 n.9. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg, note of Mar. 7, 1961, on the dinner talk at Dowling''s, B 130, Bd. 3022 A (701), PA/AA (cited by [[w.aapd-1961]], no. 80, 381 n.9). Names: Erhard, Harriman, Dowling, Van Scherpenberg.'
+    tags: [name:erhard-ludwig, name:harriman-w-averell, name:dowling-walter-c, name:scherpenberg-albert-h-van]
   - id: cal.1961-03-07.africa-algeria-morocco-3
     when: Mar. 7
     date: '1961-03-07'
@@ -20575,6 +21507,17 @@ entries:
     c: De Gaulle talks with the heads of state of the Conseil de l'Entente at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1961-03-07.transition-and-staff
+    when: Mar. 7
+    date: '1961-03-07'
+    place: washington
+    thread: transition-and-staff
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1961-03-02.transition-and-staff-2
+    c: Finletter is sworn in as ambassador to NATO.
+    n: '[[w.aapd-1961]], no. 17, 71 n.11. Names: Finletter.'
+    tags: [name:finletter-thomas-k]
   - id: cal.1961-03-08.berlin-and-vienna
     when: Mar. 8
     date: '1961-03-08'
@@ -20591,6 +21534,142 @@ entries:
     c: 'De Gaulle to General Pierre Garbay, leaving active service for his health, his move to the second section accepted on Mar. 7: regret, and the memory of Garbay''s fidelity since 1940, when both were Free French.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 54. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Garbay.'
     tags: [name:de-gaulle-charles, name:pierre-garbay]
+  - id: cal.1961-03-08.space-4
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: space
+    also: [west-germany]
+    c: The joint cabinet submission on the British-French space proposal is dated.
+    n: '[[w.aapd-1961]], no. 37, 157 n.16. Made public: [[w.aapd-1961]]. To check: the cabinet submission of Mar. 8, 1961, B 22 (Referat 202), Bd. 233 (cited by [[w.aapd-1961]], no. 37, 157 n.16).'
+  - id: cal.1961-03-08.poland
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    follows:
+      - cal.1961-03-06.poland-3
+    c: 'Harkort sends Klarenaar''s memorandum to van Scherpenberg, stressing Bonn''s position in the EEC: it has not without reason come under suspicion of being lukewarm to the common farm policy, every long-term treaty with much agriculture adds to it and weakens its hand in the Special Committee, Council and with the Commission, and the Agriculture Ministry, playing this down, steadily seeks to narrow the common policy''s scope by long-term treaties.'
+    n: '[[w.aapd-1961]], no. 73, 335 n.12. Made public: [[w.aapd-1961]]. Names: Harkort, Klarenaar, Van Scherpenberg. Check: the place.'
+    tags: [name:gunther-harkort, name:franz-rudolf-klarenaar, name:scherpenberg-albert-h-van]
+  - id: cal.1961-03-08.european-community
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: european-community
+    also: [west-germany, europe-and-the-alliance]
+    c: Jansen submits to Brentano the draft instruction for the German delegate on the Six's study commission of Feb. 10, discussed in detail with and approved by Carstens, the commission to meet in Paris Mar. 16-17, and proposes a delegation of himself as head, Ophüls as adviser, Groepper, Lang and Kusterer as interpreter. Brentano marks it "agreed" on Mar. 13.
+    n: '[[w.aapd-1961]], no. 76, 352. Made public: [[w.aapd-1961]]. See [[cal.1961-03-07.european-community-12]]. Names: Jansen, Brentano, Carstens, Ophüls, Groepper, Lang, Kusterer. Check: the place.'
+    tags: [name:josef-jansen, name:brentano-heinrich-von, name:carstens-karl, name:carl-friedrich-ophuls, name:groepper-horst, name:norbert-lang, name:hermann-kusterer]
+  - id: cal.1961-03-08.west-germany-7
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Brentano talks with Willi Daume, president of the German Sports Federation, in his room at the Bundeshaus, on how German sport should treat events abroad where the East German flag is flown, with Departments 5, 6 and 7, Forster and Klingeberg; Duckwitz records it. The talk settles that the Foreign Office will prepare the press against any bad reaction should Sunday's game end in a scene, and agrees a short press statement.
+    n: '[[w.aapd-1961]], no. 77, 364-368. Made public: [[w.aapd-1961]]. To check: Press release on the Brentano-Daume talk, Bulletin 1961, 436, and the Diplomatische Korrespondenz, 455, Bulletin 1961, 436 and 455 (cited by [[w.aapd-1961]], no. 77, 368 n.21). Names: Brentano, Daume, Forster, Klingeberg, Duckwitz.'
+    tags: [name:brentano-heinrich-von, name:daume, name:hermann-w-forster, name:werner-klingeberg, name:duckwitz-georg-ferdinand]
+  - id: cal.1961-03-08.west-germany
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    part_of: cal.1961-03-08.west-germany-7
+    c: Brentano voices deep concern that two German teams, as at the current ice hockey world championship, play abroad with the East German flag raised and perhaps its anthem, showing foreigners a divided Germany and serving the East's two-states line at a time Bonn needs support on Berlin. Non-recognition has so far fully succeeded; acquiescing in sport would cost reunification policy its credibility, which must never happen.
+    n: '[[w.aapd-1961]], no. 77, 365. Made public: [[w.aapd-1961]]. See [[cal.1961-03-08.west-germany-7]]. Names: Brentano, Daume.'
+    tags: [name:brentano-heinrich-von, name:daume]
+  - id: cal.1961-03-08.west-germany-2
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1961-03-08.west-germany
+    part_of: cal.1961-03-08.west-germany-7
+    c: 'Daume agrees and sets out the sports bodies'' line: at home the East German flag and anthem are never tolerated, even at internationally awarded events, which they would forgo. Abroad, an all-German team avoids the problem, but East German resistance increasingly blocks them; with two teams they seek no flags or the Olympic flag, sometimes successfully, not at this hockey championship, and likely not at April''s table tennis in Peking or the boxing in Belgrade.'
+    n: '[[w.aapd-1961]], no. 77, 365-366. Made public: [[w.aapd-1961]]. See [[cal.1961-03-08.west-germany-7]]. Names: Daume.'
+    tags: [name:daume]
+  - id: cal.1961-03-08.west-germany-3
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1961-03-08.west-germany-2
+    part_of: cal.1961-03-08.west-germany-7
+    c: Daume holds that taking part is tenable while the East German flag vanishes in the forest of flags, not where it is specially honored, which West German athletes would never join; the 1962 football World Cup in Chile is the critical case, the German public not understanding an absence, nor ceding the field to the East. Brentano grants the difficulty but warns of an unstoppable path of small concessions to the great one, giving up reunification.
+    n: '[[w.aapd-1961]], no. 77, 366-367. Made public: [[w.aapd-1961]]. See [[cal.1961-03-08.west-germany-7]]. Names: Daume, Brentano.'
+    tags: [name:daume, name:brentano-heinrich-von]
+  - id: cal.1961-03-08.west-germany-4
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1961-03-08.west-germany-3
+    part_of: cal.1961-03-08.west-germany-7
+    c: 'Daume shares the worry but warns against honorable principles that cannot be kept: better draw the line narrowly but clearly and hold it. Brentano leaves for the Bundestag''s budget debate.'
+    n: '[[w.aapd-1961]], no. 77, 367. Made public: [[w.aapd-1961]]. See [[cal.1961-03-08.west-germany-7]]. Names: Daume, Brentano.'
+    tags: [name:daume, name:brentano-heinrich-von]
+  - id: cal.1961-03-08.west-germany-8
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1961-03-08.west-germany-4
+    part_of: cal.1961-03-08.west-germany-7
+    c: On Sunday's game in Geneva between West and East German teams, Daume says he will go himself; the international ice hockey federation shows both flags at each game and plays the winner's anthem, and the German skating association has told it that without a binding assurance on flag and anthem it could not play, though Daume will not rule out play, perhaps leaving the ice before the anthem, and thinks staying away right if refused, seeming unsure the skating association will hold its stand. He accepts that Bonn does not approve the teams' taking part.
+    n: '[[w.aapd-1961]], no. 77, 367. Made public: [[w.aapd-1961]]. See [[cal.1961-03-08.west-germany-7]]. Names: Daume.'
+    tags: [name:daume]
+  - id: cal.1961-03-08.west-germany-5
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1961-03-08.west-germany-8
+    part_of: cal.1961-03-08.west-germany-7
+    c: Daume promises the Foreign Office six months' notice of major events where the flag question may arise; the sports bodies will ask the International Olympic Committee, meeting in Athens in June, to recommend the German flag with the five rings, for which he asks governmental backing and will send a memorandum.
+    n: '[[w.aapd-1961]], no. 77, 368. Made public: [[w.aapd-1961]]. See [[cal.1961-03-08.west-germany-7]]. Names: Daume, Brentano.'
+    tags: [name:daume, name:brentano-heinrich-von]
+  - id: cal.1961-03-08.west-germany-6
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Duckwitz grants that staying away risks isolating German sport and leaving the field to the East, but takes organizers to want to avoid it; the threat of withdrawal should be a tactic to bring international bodies to an acceptable solution, the Olympic flag or no flags, and above all the bodies should form all-German teams, in line with all-German policy and the Olympic precedent, which keeps the flag question from arising.
+    n: '[[w.aapd-1961]], no. 77, 364 n.4. Made public: [[w.aapd-1961]]. To check: Duckwitz, note of Mar. 8, 1961, on German sports abroad, B 12 (Referat 700), Bd. 82, PA/AA (cited by [[w.aapd-1961]], no. 77, 364 n.4). Names: Duckwitz. Check: the place.'
+    tags: [name:duckwitz-georg-ferdinand]
+  - id: cal.1961-03-08.europe-and-the-alliance
+    when: Mar. 8–9
+    date: '1961-03-08'
+    place: london
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    c: The German commission studying the Hawker P 1127 vertical-takeoff project visits the British Air Ministry on the 8th and Hawker at Kingston on Thames on the 9th; Herwarth sends on Mar. 16 a British report that Watkinson was pleased with the course of the talks.
+    n: '[[w.aapd-1961]], no. 79, 378 n.22. Made public: [[w.aapd-1961]]. To check: Herwarth from London, Mar. 16, 1961, sending the British report on the P 1127 commission, VS-Bd. 5031 (III A 4), B 150, PA/AA (cited by [[w.aapd-1961]], no. 79, 378 n.22). Names: Herwarth, Watkinson.'
+    tags: [name:herwarth-von-bittenfeld-hans-heinrich, name:watkinson-harold]
+  - id: cal.1961-03-08.west-germany-9
+    when: Mar. 8
+    date: '1961-03-08'
+    place: bonn
+    thread: west-germany
+    also: [foreign-aid]
+    follows:
+      - cal.1961-03-08.west-germany-7
+    c: In the Bundestag's second reading of the federal budget, Brentano speaks on the plans for development aid.
+    n: '[[w.aapd-1961]], no. 77, 367 n.15. Made public: [[w.aapd-1961]]. To check: Bundestag stenographic reports, vol. 48, 8351-8354, Brentano in the budget debate of Mar. 8, 1961, BT Stenographische Berichte, Bd. 48, S. 8351-8354 (cited by [[w.aapd-1961]], no. 77, 367 n.15). Names: Brentano.'
+    tags: [name:brentano-heinrich-von]
   - id: cal.1961-03-09.press-and-broadcasting-2
     when: Mar. 9
     date: '1961-03-09'
@@ -20623,6 +21702,17 @@ entries:
     c: 'De Gaulle to Mme Max Hymans: he esteemed and loved Max Hymans, firm and upright in the terrible days of 1940 and faithful since.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 56. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Mme Hymans, Hymans.'
     tags: [name:de-gaulle-charles, name:mme-max-hymans, name:max-hymans]
+  - id: cal.1961-03-09.france-2
+    when: Mar. 9
+    date: '1961-03-09'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    follows:
+      - cal.1961-03-03.france
+    c: Gawlik sends Weinhold's memorandum to Ministerialrat Röhrig of the Federal President's office, agreeing fully, above all on whether the President should raise a pardon with de Gaulle in Paris.
+    n: '[[w.aapd-1961]], no. 68, 304 n.1. Made public: [[w.aapd-1961]]. To check: Gawlik to Röhrig, Mar. 9, 1961, forwarding Weinhold''s memorandum, B 130, Bd. 5855 A (V 4), PA/AA (cited by [[w.aapd-1961]], no. 68, 304 n.1). Names: Gawlik, Weinhold, Röhrig, Lübke, de Gaulle. Check: the place.'
+    tags: [name:johannes-gawlik, name:edgar-weinhold, name:georg-rohrig, name:lubke-heinrich, name:de-gaulle-charles]
   - id: cal.1961-03-10.berlin-and-vienna-3
     when: Mar. 10
     date: '1961-03-10'
@@ -20650,6 +21740,42 @@ entries:
     c: 'Acheson answers Adenauer: it confirms what he had heard, that de Gaulle was much hurt by America''s abstention in last year''s Algeria vote; he thought the abstention a mistake then and still does.'
     n: '[[w.aapd-1961]], no. 103, 478 n.14. Made public: [[w.aapd-1961]]. Check: the place. To check: Acheson''s letter of Mar. 10, 1961, B 32 (Referat 305), Bd. 128, PA/AA (cited by [[w.aapd-1961]], no. 103, 478 n.14). Names: Acheson, Adenauer, de Gaulle.'
     tags: [name:acheson-dean-g, name:adenauer-konrad, name:de-gaulle-charles]
+  - id: cal.1961-03-10.european-community
+    when: Mar. 10
+    date: '1961-03-10'
+    thread: european-community
+    also: [west-germany, france]
+    c: De Gaulle asks, out of regard for the smaller powers' sensitivities, to put off his meeting in Bonn to May 20.
+    n: '[[w.aapd-1961]], no. 49, 201 n.9 (Knoke, Paris). Made public: [[w.aapd-1961]]. To check: Knoke, Drahtbericht Nr. 242 of Mar. 10, B 130, Bd. 8434 A (cited by [[w.aapd-1961]], no. 49, 201 n.9). Names: de Gaulle. Check: the place.'
+    tags: [name:de-gaulle-charles, ok:fields-place, ok:fields-place]
+  - id: cal.1961-03-10.greece
+    when: Mar. 10
+    date: '1961-03-10'
+    place: bonn
+    thread: greece
+    also: [west-germany]
+    c: Wollenweber notes that a bill releasing German assets is apparently to go to the Greek parliament once the compensation treaty is ratified in Athens, but that Bonn fears only the very small, unliquidated assets are meant.
+    n: '[[w.aapd-1961]], no. 69, 313 n.14. Made public: [[w.aapd-1961]]. To check: Wollenweber, note of Mar. 10, 1961, on the asset-release law, B 26 (Referat 206), Bd. 133, PA/AA (cited by [[w.aapd-1961]], no. 69, 313 n.14). Names: Wollenweber. Check: the place.'
+    tags: [name:karl-gustav-wollenweber]
+  - id: cal.1961-03-10.foreign-aid-6
+    when: Mar. 10
+    date: '1961-03-10'
+    thread: foreign-aid
+    also: [west-germany]
+    c: Adenauer writes that he thinks it impossible to empower an interministerial committee to allocate 2.5 to 3 billion marks.
+    n: '[[w.aapd-1961]], no. 82, 386-387. Made public: [[w.aapd-1961]]. Names: Adenauer. Check: to whom the letter went.'
+    tags: [name:adenauer-konrad]
+  - id: cal.1961-03-10.europe-and-the-alliance
+    when: Mar. 10
+    date: '1961-03-10'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-04.europe-and-the-alliance-2
+    c: Etzdorf concludes from the Defense Ministry's proposals that it is not ready to take part in a meaningful joint working out of the basis of a policy for the ministers and Chancellor, so a working group in the proposed form is pointless.
+    n: '[[w.aapd-1961]], no. 82, 389 n.24. Made public: [[w.aapd-1961]]. To check: Etzdorf, summary of Mar. 10, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 82, 389 n.24). Names: Etzdorf. Check: the place.'
+    tags: [name:hasse-von-etzdorf]
   - id: cal.1961-03-11.france
     when: Mar. 11
     date: '1961-03-11'
@@ -20657,6 +21783,52 @@ entries:
     c: De Gaulle praises Maurice Druon's *Les Rois maudits* as a new pillar of the cathedral; Ivan Loiseau's book on Rivarol, above all the chapter on Machiavelli and Rivarol before the constitutional problem, and the monograph on Laclos; and Jean Guéhenno's *Changer la vie*, read with emotion as one finds a spring.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 56-57. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Druon, Loiseau, Guéhenno.'
     tags: [name:de-gaulle-charles, name:maurice-druon, name:ivan-loiseau, name:jean-guehenno]
+  - id: cal.1961-03-11.europe-and-the-alliance-2
+    when: Mar. 11
+    date: '1961-03-11'
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: The American–Dutch agreement on storing atomic weapons in the Federal Republic is concluded by an exchange of notes and takes effect the same day, a U.S. embassy secretary, Starkey, informs.
+    n: '[[w.aapd-1961]], no. 60, 264 n.11. Made public: [[w.aapd-1961]]. To check: Schmidt-Pauli''s note of Mar. 17, B 130, Bd. 13750 A (cited by [[w.aapd-1961]], no. 60, 264 n.11). Names: Starkey. Check: the place.'
+    tags: [name:joseph-f-starkey]
+  - id: cal.1961-03-11.economy-gold
+    when: Mar. 11–12
+    date: '1961-03-11'
+    place: basel
+    thread: economy-gold
+    also: [west-germany]
+    c: 'At the Bank for International Settlements in Basel, Mar. 11-12, the European central bank governors, all present in person, criticize the mark revaluation most sharply as a grave breach of trust toward the other European countries: it has thrown the world''s exchange markets into near-chaos that the central banks hold only with the utmost effort and sacrifice, failure meaning a general collapse of parities, sterling hit hardest, while funds again flow alarmingly into Germany, France and Switzerland.'
+    n: '[[w.aapd-1961]], no. 81, 383-384. Made public: [[w.aapd-1961]].'
+  - id: cal.1961-03-11.britain
+    when: Mar. 11
+    date: '1961-03-11'
+    place: bonn
+    thread: britain
+    also: [west-germany, economy-gold]
+    follows:
+      - cal.1961-03-07.britain
+    c: Erhard writes to Brentano that having van Scherpenberg coordinate the talks with Lloyd wholly misses the facts and before German and international opinion is so grave a slight and defamation that he will not accept it under any circumstances; with Lloyd only questions for the Economics and Finance Ministers will arise, and he has not the least understanding of the Foreign Office's conduct.
+    n: '[[w.aapd-1961]], no. 82, 387 n.14. Made public: [[w.aapd-1961]]. To check: Erhard to Brentano, Mar. 11, 1961, B 1 (Ministerbüro), Bd. 60, PA/AA (cited by [[w.aapd-1961]], no. 82, 387 n.14). Names: Erhard, Brentano, Van Scherpenberg, Lloyd. Check: the place.'
+    tags: [name:erhard-ludwig, name:brentano-heinrich-von, name:scherpenberg-albert-h-van, name:lloyd-selwyn]
+  - id: cal.1961-03-12.west-germany
+    when: Mar. 12
+    date: '1961-03-12'
+    place: geneva
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: 'West Germany''s team does not play East Germany at the ice hockey world championship: the international federation refused a game without the winner''s flag and anthem ceremony and threatened the German skating association with exclusion if the team left the ice before it ended.'
+    n: '[[w.aapd-1961]], no. 77, 368 n.18. To check: Die Welt, Mar. 13, 1961, "Spiel gegen Zone abgesagt", Die Welt, Mar. 13, 1961, 12 (cited by [[w.aapd-1961]], no. 77, 368 n.18).'
+  - id: cal.1961-03-12.west-germany-2
+    when: Mar. 12
+    date: '1961-03-12'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1961-03-12.west-germany
+    c: State Secretary von Eckardt of the Press and Information Office says the Federal government stands wholly behind the team leadership's decision.
+    n: '[[w.aapd-1961]], no. 77, 368 n.18. To check: Forster, note of Mar. 13, 1961, on Eckardt''s statement, B 12 (Referat 700), Bd. 83, PA/AA (cited by [[w.aapd-1961]], no. 77, 368 n.18). Names: Eckardt. Check: the place.'
+    tags: [name:eckardt-felix-von]
   - id: cal.1961-03-13.berlin-and-vienna-11
     when: Mar. 13
     date: '1961-03-13'
@@ -20805,8 +21977,122 @@ entries:
     place: cadenabbia
     thread: west-germany
     c: Adenauer begins a holiday at Cadenabbia on Lake Como, to Apr. 8.
-    n: '[[w.aapd-1961]], no. 89, 422 n.2. Names: Adenauer.'
+    n: '[[w.aapd-1961]], no. 89, 422 n.2. [[w.aapd-1961]], no. 82, 384 n.3. Names: Adenauer.'
     tags: [name:adenauer-konrad]
+  - id: cal.1961-03-13.yugoslavia
+    when: Mar. 13–18
+    date: '1961-03-13'
+    thread: yugoslavia
+    also: [liberia]
+    c: Tito stays in Liberia.
+    n: '[[w.aapd-1961]], no. 63, 282 n.2. Made public: [[w.aapd-1961]]. Names: Tito.'
+    tags: [name:tito-josip-broz]
+  - id: cal.1961-03-13.economy-gold-3
+    when: Mar. 13
+    date: '1961-03-13'
+    time: '1961-03-13T09:45:00Z'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    c: 'State secretaries meet, 10.45 to noon, on continuing the German-American finance talks: van Scherpenberg, Westrick and Hettlage with their departments, the Defense Ministry and Bundesbank Vice President Troeger; Schweinitz records it.'
+    n: '[[w.aapd-1961]], no. 80, 380-383. Made public: [[w.aapd-1961]]. To check: Attendance list of the state secretaries'' meeting of Mar. 13, 1961, VS-Bd. 4984 (414), B 150, PA/AA (cited by [[w.aapd-1961]], no. 80, 380 n.2). Names: Van Scherpenberg, Westrick, Hettlage, Troeger, Schweinitz.'
+    tags: [name:scherpenberg-albert-h-van, name:westrick-ludger, name:hettlage, name:heinrich-troeger, name:hans-ulrich-von-schweinitz]
+    time_zone: Europe/Berlin
+  - id: cal.1961-03-13.economy-gold-4
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    part_of: cal.1961-03-13.economy-gold-3
+    c: Van Scherpenberg, recalling talks with Ball and the U.S. aide-mémoire, says the problem is long-term and will mean more German development aid, but bilateral talks should go on to end this year's net gold and currency outflow to Germany; with the package dropped, only debt repayment, arms purchases with advance payment and joint use of military installations remain, not Greek and Turkish defense aid, DLF projects or seized property. Washington presses; Bonn wants progress before Adenauer's visit, Ball's coming visit being for long-term questions.
+    n: '[[w.aapd-1961]], no. 80, 380-381. Made public: [[w.aapd-1961]]. See [[cal.1961-03-13.economy-gold-3]]. Names: Van Scherpenberg, Ball, Adenauer.'
+    tags: [name:scherpenberg-albert-h-van, name:ball-george-w, name:adenauer-konrad]
+  - id: cal.1961-03-13.economy-gold-5
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    follows:
+      - cal.1961-03-13.economy-gold-4
+    part_of: cal.1961-03-13.economy-gold-3
+    c: 'Westrick: Germany never asked to tie debt repayment to the property question, the idea being American, and should say it keeps its claim though property is not negotiated now. The offer stays at $587 million, a new figure suggesting the property claim given up, the old one recalling the $200 million held back for it. Henckel would point out the large interest cost of early repayment.'
+    n: '[[w.aapd-1961]], no. 80, 381. Made public: [[w.aapd-1961]]. See [[cal.1961-03-13.economy-gold-3]]. Names: Westrick, Henckel.'
+    tags: [name:westrick-ludger, name:hans-henckel]
+  - id: cal.1961-03-13.economy-gold-6
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    follows:
+      - cal.1961-03-13.economy-gold-5
+    part_of: cal.1961-03-13.economy-gold-3
+    c: The Finance Ministry and Bundesbank are to draft a new paper on the technical handling of repayment for talks with Ambassador Dowling, a note exchange to follow; a working group under the Finance Ministry's Spindler or Fechner, with Bundesbank and Foreign Office, will negotiate. Britain is to be offered repayment of all the post-war debt, about $190 million, the Americans told of the difference.
+    n: '[[w.aapd-1961]], no. 80, 381-382. Made public: [[w.aapd-1961]]. See [[cal.1961-03-13.economy-gold-3]]. Names: Dowling, Spindler, Fechner.'
+    tags: [name:dowling-walter-c, name:joachim-von-spindler, name:fritz-georg-fechner]
+  - id: cal.1961-03-13.economy-gold-7
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: economy-gold
+    also: [europe-and-the-alliance, west-germany]
+    follows:
+      - cal.1961-03-13.economy-gold-6
+    part_of: cal.1961-03-13.economy-gold-3
+    c: No new points arise on offering the Americans 500 million marks more on advance payments, about 1 billion marks of new 1961 arms purchases paid in advance, talks soon on purchases after 1961 and joint use of installations. Knieper will discuss only military installations, ready to give in German ones but wanting use of American ones, outside Germany too; civilian facilities, under the Finance Ministry, to be shared as far as communities and the Forces Treaty allow, without hidden stationing costs.
+    n: '[[w.aapd-1961]], no. 80, 382-383. Made public: [[w.aapd-1961]]. See [[cal.1961-03-13.economy-gold-3]]. Names: Knieper.'
+    tags: [name:werner-knieper]
+  - id: cal.1961-03-13.economy-gold-8
+    when: Mar. 13
+    date: '1961-03-13'
+    time: 1961-03-13T11:00Z
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    follows:
+      - cal.1961-03-13.economy-gold-7
+    part_of: cal.1961-03-13.economy-gold-3
+    c: The group on points 1-4 is under Knieper, a separate one for civilian use if it grows; repayment to the U.S. of about 2.4 billion marks, advances of 1.5 billion plus the installations and repayment to Britain of 800 million make 4.7 to 5 billion. The meeting ends at noon for the talk with Dowling.
+    n: '[[w.aapd-1961]], no. 80, 383. Made public: [[w.aapd-1961]]. See [[cal.1961-03-13.economy-gold-3]]. Names: Knieper, Dowling.'
+    tags: [name:werner-knieper, name:dowling-walter-c]
+  - id: cal.1961-03-13.europe-and-the-alliance
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Boss notes that Brentano has recalled his instruction of Mar. 1 and asks for a draft letter to Acheson on German ideas for reorganizing NATO as soon as possible.
+    n: '[[w.aapd-1961]], no. 82, 390 n.28. Made public: [[w.aapd-1961]]. To check: Boss, note of Mar. 13, 1961, on Brentano''s reminder, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 82, 390 n.28). Names: Boss, Brentano, Acheson. Check: the place.'
+    tags: [name:walter-boss, name:brentano-heinrich-von, name:acheson-dean-g]
+  - id: cal.1961-03-13.europe-and-the-alliance-2
+    when: Mar. 13
+    date: '1961-03-13'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: 'Walther reports Finletter''s first call: he will sit in the NATO Council on Mar. 15 and return to Washington next day to work another fortnight or so in the Acheson group, which in his view underrated from the start the difficulties of NATO planning.'
+    n: '[[w.aapd-1961]], no. 82, 390 n.29. Made public: [[w.aapd-1961]]. To check: Walther from Paris, Drahtbericht Nr. 225, Mar. 13, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 82, 390 n.29). Names: Walther, Finletter, Acheson.'
+    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:acheson-dean-g]
+  - id: cal.1961-03-13.europe-and-the-alliance-3
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    c: 'Harkort sends his record of the talk to van Scherpenberg: Department 4 will inform the London and NATO missions of the part on arms supplies, and Departments 3 and 2 are asked to act on theirs.'
+    n: '[[w.aapd-1961]], no. 79, 372 n.1. Made public: [[w.aapd-1961]]. Names: Harkort, Van Scherpenberg.'
+    tags: [name:gunther-harkort, name:scherpenberg-albert-h-van]
+  - id: cal.1961-03-13.european-community-2
+    when: Mar. 13
+    date: '1961-03-13'
+    place: bonn
+    thread: european-community
+    also: [west-germany]
+    c: Brentano approves Jansen's draft instruction and delegation for the Six's study commission, writing "Agreed."
+    n: '[[w.aapd-1961]], no. 76, 352 n.4. Made public: [[w.aapd-1961]]. Names: Brentano, Jansen.'
+    tags: [name:brentano-heinrich-von, name:josef-jansen]
   - id: cal.1961-03-14.berlin-and-vienna
     when: Mar. 14
     date: '1961-03-14'
@@ -20823,6 +22109,142 @@ entries:
     c: 'De Gaulle to Pleven, deputy for Côtes-du-Nord: he read Pleven''s *Avenir de la Bretagne* two days before, with great interest, its writing striking and founded on facts; he asks Pleven to come and talk it over, Brouillet to arrange it.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 58. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Pleven, Brouillet.'
     tags: [name:de-gaulle-charles, name:rene-pleven, name:rene-brouillet]
+  - id: cal.1961-03-14.economy-gold
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    follows:
+      - cal.1961-03-11.economy-gold
+    c: 'Van Scherpenberg reports to Brentano what Bundesbank directorate circles told him in strict confidence of the Basel criticism: everything must be done to keep it from the public and currency speculators, and Germany should stress again and again that a further revaluation is out of the question.'
+    n: '[[w.aapd-1961]], no. 81, 383-384. Made public: [[w.aapd-1961]]. Names: Van Scherpenberg, Brentano. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:brentano-heinrich-von]
+  - id: cal.1961-03-14.west-germany
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: west-germany
+    c: 'Van Scherpenberg reports to Brentano, at Badenweiler since the 13th, on the main work of the last days: much to do, nearly all larger questions open. Adenauer approved the delegation proposed for Washington before leaving and was asked to add Jansen for the Como talks, the Italians bringing Straneo and others.'
+    n: '[[w.aapd-1961]], no. 82, 384-385. Made public: [[w.aapd-1961]]. Names: Van Scherpenberg, Brentano, Adenauer, Jansen, Straneo. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:brentano-heinrich-von, name:adenauer-konrad, name:josef-jansen, name:straneo-carlo-alberto]
+  - id: cal.1961-03-14.foreign-aid
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    part_of: cal.1961-03-14.west-germany
+    c: 'Van Scherpenberg on the development department: stand it up at once after the budget passes Friday. Westrick is not disinclined to head it but will not leave Erhard before the elections, so not before autumn; meanwhile Weber would do, Curtius lacking experience, though Westrick-Curtius would pair better than Westrick-Weber. As a short stopgap, give the department to Harkort, already overburdened.'
+    n: '[[w.aapd-1961]], no. 82, 385-386. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Van Scherpenberg, Westrick, Erhard, Weber, Curtius, Harkort. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:westrick-ludger, name:erhard-ludwig, name:walter-weber, name:klaus-curtius, name:gunther-harkort]
+  - id: cal.1961-03-14.foreign-aid-2
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.foreign-aid
+    part_of: cal.1961-03-14.west-germany
+    c: 'Westrick, reluctant to be a third State Secretary after ten years as first, asks whom he would take orders from in Brentano''s absence, and suggests putting him under both the Foreign and Economics Ministers as a Cabinet development body. Van Scherpenberg calls that bad: the Foreign Minister should stay in charge and Westrick sole chair of the interministerial committee, disagreement going to the economic or full Cabinet.'
+    n: '[[w.aapd-1961]], no. 82, 386. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Westrick, Van Scherpenberg, Brentano. Check: the place.'
+    tags: [name:westrick-ludger, name:scherpenberg-albert-h-van, name:brentano-heinrich-von]
+  - id: cal.1961-03-14.foreign-aid-3
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.foreign-aid-2
+    part_of: cal.1961-03-14.west-germany
+    c: Van Scherpenberg doubts Adenauer grasps the committee's level, department heads and, where needed, state secretaries; with appeal to the Cabinet besides, careful management of the funds is assured.
+    n: '[[w.aapd-1961]], no. 82, 387. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Van Scherpenberg, Adenauer. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:adenauer-konrad]
+  - id: cal.1961-03-14.britain
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: britain
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.foreign-aid-3
+    part_of: cal.1961-03-14.west-germany
+    c: 'Van Scherpenberg: Erhard answers Brentano''s proposal for Selwyn Lloyd''s visit sourly; he and Westrick agree that he joins Erhard''s talks and brings Westrick into substantive talks with Lloyd, whose Foreign Office call will likely be courtesy only, the substance going to Erhard. Erhard''s remarks cannot go wholly unanswered; Boss is drafting a reply.'
+    n: '[[w.aapd-1961]], no. 82, 387. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Van Scherpenberg, Erhard, Brentano, Lloyd, Westrick, Boss. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:erhard-ludwig, name:brentano-heinrich-von, name:lloyd-selwyn, name:westrick-ludger, name:walter-boss]
+  - id: cal.1961-03-14.economy-gold-2
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.britain
+    part_of: cal.1961-03-14.west-germany
+    c: 'Van Scherpenberg: after a long preliminary with Westrick, Hettlage and Troeger he had a first talk with Dowling on the short-term problems yesterday, expecting quick agreement at least on debt repayment, the Foreign Office''s overall direction uncontested; success would ease the currency balance by nearly 5 billion marks and win time for the long-term ones, the more so as he hears in strict confidence of unusually sharp criticism of the revaluation at the last Basel meeting and of the central banks'' great alarm.'
+    n: '[[w.aapd-1961]], no. 82, 387-388. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Van Scherpenberg, Westrick, Hettlage, Troeger, Dowling. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:westrick-ludger, name:hettlage, name:heinrich-troeger, name:dowling-walter-c]
+  - id: cal.1961-03-14.west-germany-2
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: west-germany
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.economy-gold-2
+    part_of: cal.1961-03-14.west-germany
+    c: 'Van Scherpenberg: at Wahn airfield Krone, relieved at how van Scherpenberg''s talk with Prelate Kunst had gone, said he had discussed with Adenauer Kunst''s idea of a Protestant consultor at the Vatican embassy during the Council, weighed in Protestant circles; Adenauer is taken with it in the highest degree and would much welcome it.'
+    n: '[[w.aapd-1961]], no. 82, 388. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Van Scherpenberg, Krone, Kunst, Adenauer. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:krone-heinrich, name:hermann-kunst, name:adenauer-konrad]
+  - id: cal.1961-03-14.europe-and-the-alliance
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.west-germany-2
+    part_of: cal.1961-03-14.west-germany
+    c: 'Sahm, in a section van Scherpenberg appends, finds talks with the Defense Ministry on NATO reform very unsatisfactory: Brentano on Mar. 4 proposed to Strauß a joint working group to draft a German concept, first a mandate; no answer, but Colonel Bertram telephoned that the ministry''s paper already lay before Strauß, to come to the Foreign Office once approved, perhaps Mar. 16, and junior officers would then meet Sahm, Reinkemeyer and Balken on Mar. 20-21.'
+    n: '[[w.aapd-1961]], no. 82, 388-389. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Sahm, Van Scherpenberg, Brentano, Strauß, Bertram, Reinkemeyer, Balken. Check: the place.'
+    tags: [name:ulrich-sahm, name:scherpenberg-albert-h-van, name:brentano-heinrich-von, name:strauss-franz-josef, name:helmut-bertram, name:hans-albert-reinkemeyer, name:richard-balken]
+  - id: cal.1961-03-14.europe-and-the-alliance-2
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.europe-and-the-alliance
+    part_of: cal.1961-03-14.west-germany
+    c: 'Sahm: this wholly changes matters, any Foreign Office criticism of the Defense paper being criticism of Strauß himself, and with its inexperienced officers real joint review is ruled out. With van Scherpenberg''s assent he told Bertram today the procedure is hardly workable; Bertram answered that Easter and the April 10-15 Military Committee in Washington would likely keep the officers from sessions.'
+    n: '[[w.aapd-1961]], no. 82, 389-390. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Sahm, Van Scherpenberg, Bertram, Strauß, Foertsch. Check: the place.'
+    tags: [name:ulrich-sahm, name:scherpenberg-albert-h-van, name:helmut-bertram, name:strauss-franz-josef, name:foertsch-friedrich]
+  - id: cal.1961-03-14.europe-and-the-alliance-3
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.europe-and-the-alliance-2
+    part_of: cal.1961-03-14.west-germany
+    c: Van Scherpenberg proposes that the Defense paper be examined with all speed, the Foreign Office's view go to Brentano, and if need be Brentano set out his view to Strauß by letter or put the differing views to the Chancellor, though it delays the promised letter to Acheson, Finletter having told Walther the Acheson group needs some weeks yet; he has asked Walther to have Finletter, returning Thursday, tell Acheson of regret that the German view is not ready, and sends Brentano the British NATO strategy memorandum as holiday reading.
+    n: '[[w.aapd-1961]], no. 82, 390-391. Made public: [[w.aapd-1961]]. See [[cal.1961-03-14.west-germany]]. Names: Van Scherpenberg, Brentano, Strauß, Acheson, Walther, Finletter. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:brentano-heinrich-von, name:strauss-franz-josef, name:acheson-dean-g, name:gebhard-von-walther, name:finletter-thomas-k]
+  - id: cal.1961-03-14.europe-and-the-alliance-4
+    when: Mar. 14
+    date: '1961-03-14'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-13.europe-and-the-alliance-2
+    c: Van Scherpenberg cables Walther to have Finletter tell Acheson that Brentano regrets not yet being able to write the promised letter.
+    n: '[[w.aapd-1961]], no. 82, 391 and n.31. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg, Drahterlaß Nr. 793 to Walther, Mar. 14, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 82, 391 n.31). Names: Van Scherpenberg, Walther, Finletter, Acheson, Brentano. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:gebhard-von-walther, name:finletter-thomas-k, name:acheson-dean-g, name:brentano-heinrich-von]
   - id: cal.1961-03-15.europe-and-the-alliance-2
     when: Mar. 15
     date: '1961-03-15'
@@ -20920,8 +22342,27 @@ entries:
     date: '1961-03-16'
     place: paris
     thread: european-community
-    c: The Six's study commission on political cooperation holds its first meeting.
+    c: The Six's study commission on political cooperation holds its first meeting.{1} It sits in Paris Mar. 16-17 under Fouchet, French Ambassador at Copenhagen. By Jansen's report the Dutch are wholly negative and the others agree in principle to the French proposals for political and cultural cooperation; further sessions are set for Mar. 24-25 and Apr. 6-7, and a subcommittee on the European University.{2}
     n: '[[w.aapd-1961]], no. 89, 428 and n.24. Fanfani: it went like the February summit ([[cal.1961-03-21.european-community-2]]). [[w.akten-zur-auswartigen-politik]], no. 19, 127 n.11.'
+    src:
+      c: 1b1048b0
+      rows:
+        - 'w.aapd-1961 no. 89, 428 and n.24: 1'
+        - 'w.aapd-1961 no. 76, 352 n.3: 1, 2'
+    conflict:
+      - field: n
+        ours: '[[w.aapd-1961]], no. 89, 428 and n.24. Fanfani: it went like the February summit ([[cal.1961-03-21.european-community-2]]). [[w.akten-zur-auswartigen-politik]], no. 19, 127 n.11.'
+        theirs: '[[w.aapd-1961]], no. 89, 428 and n.24. Fanfani: it went like the February summit ([[cal.1961-03-21.european-community-2]]). [[w.aapd-1961]], no. 76, 352 n.3. To check: Jansen, report of Mar. 19, 1961, on the study commission''s first session, B 130, Bd. 2216 (I A 1), PA/AA (cited by [[w.aapd-1961]], no. 76, 352 n.3); Jansen, circular no. 866 of Mar. 20, 1961, on the first session, B 130, Bd. 2216 (I A 1), PA/AA (cited by [[w.aapd-1961]], no. 76, 352 n.3).'
+        base: '[[w.aapd-1961]], no. 89, 428 and n.24. Fanfani: it went like the February summit ([[cal.1961-03-21.european-community-2]]).'
+        from: git merge lists/cal/196103.yaml
+  - id: cal.1961-03-16.greece
+    when: Mar. 16–27
+    date: '1961-03-16'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    c: German-Greek economic talks in Athens, Mar. 16-27, after which it is announced that the loan's second tranche will suitably go to the further building-out of the Greek road network, agreed to be a valuable contribution to a key programme.
+    n: '[[w.aapd-1961]], no. 69, 315 n.26. To check: Bulletin of the Federal Government, 1961, 593, on the Athens economic talks, Bulletin 1961, 593 (cited by [[w.aapd-1961]], no. 69, 315 n.26).'
   - id: cal.1961-03-17.antisubversion
     when: Mar. 17–18
     date: '1961-03-17'
@@ -20930,6 +22371,31 @@ entries:
     also: [france, africa-algeria-morocco]
     c: A wave of bombings in Paris by the O.A.S., Mar. 17-18.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology).'
+  - id: cal.1961-03-17.europe-and-the-alliance
+    when: Mar. 17
+    date: '1961-03-17'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [italy, britain]
+    c: Hensel notes that Italy has let it be known it would oppose any French motions in the sense of the statement, and that Britain, its stand not yet fixed, has hinted it cannot accept the French argument and is against any change or softening of the treaty.
+    n: '[[w.aapd-1961]], no. 60, 267 n.23. Made public: [[w.aapd-1961]]. To check: VS-Bd. 419 (cited by [[w.aapd-1961]], no. 60, 267 n.23). Names: Hensel.'
+    tags: [name:kurt-hensel]
+  - id: cal.1961-03-17.west-germany-2
+    when: Mar. 17
+    date: '1961-03-17'
+    place: cairo
+    thread: west-germany
+    also: [israel, egypt]
+    c: 'Ambassador Weber in Cairo, privately to Voigt, supposes that the circular went out without his seeing it, or it would have noted the Arab countries'' particular attitude: arguments fit for western Europe and North America would have the opposite effect there if followed to the letter.'
+    n: '[[w.aapd-1961]], no. 70, 318 n.11. Made public: [[w.aapd-1961]]. To check: Weber to Voigt, private service letter of Mar. 17, 1961, VS-Bd. 2307 (I B 4), B 150, PA/AA (cited by [[w.aapd-1961]], no. 70, 318 n.11). Names: Weber, Voigt.'
+    tags: [name:walter-weber, name:hermann-voigt]
+  - id: cal.1961-03-17.west-germany-3
+    when: Mar. 17
+    date: '1961-03-17'
+    place: bonn
+    thread: west-germany
+    c: The Bundestag debates the federal budget and takes the final vote.
+    n: '[[w.aapd-1961]], no. 82, 385 n.7. To check: Bundestag stenographic reports, vol. 48, 8766-8801, budget debate and final vote of Mar. 17, 1961, BT Stenographische Berichte, Bd. 48, S. 8766-8801 (cited by [[w.aapd-1961]], no. 82, 385 n.7).'
   - id: cal.1961-03-18.west-germany
     when: Mar. 18
     date: '1961-03-18'
@@ -20939,6 +22405,24 @@ entries:
     c: Northe asks the Washington embassy whether the President at once answered no to his own question on Kennan-style zones.
     n: '[[w.aapd-1961]], no. 84, 399 n.13. Made public: [[w.aapd-1961]]. Check: the place. To check: Drahterlaß Nr. 325 of Northe to Washington, B 130, Bd. 2958 A (700), PA/AA (cited by [[w.aapd-1961]], no. 84, 399 n.13). Names: Northe, Kennedy.'
     tags: [name:heinrich-northe, name:kennedy-john-f]
+  - id: cal.1961-03-18.economy-gold
+    when: Mar. 18
+    date: '1961-03-18'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    c: At the first meeting of the debt-repayment negotiating group Fechner puts the proposal to repay the United States $587 million of the post-war debt, the sum chosen to keep open every possibility for a later settlement of the property problem.
+    n: '[[w.aapd-1961]], no. 80, 382 n.11. Made public: [[w.aapd-1961]]. To check: Von Schweinitz, note of Mar. 20, 1961, on the first meeting of the repayment group, VS-Bd. 4984 (414), B 150, PA/AA (cited by [[w.aapd-1961]], no. 80, 382 n.11). Names: Fechner. Check: the place.'
+    tags: [name:fritz-georg-fechner]
+  - id: cal.1961-03-18.europe-and-the-alliance
+    when: Mar. 18
+    date: '1961-03-18'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Van Scherpenberg writes to Strauß that under the Defense Ministry's procedure the group can hardly draft a joint paper for both ministers, so the Foreign Office will set down its own thinking, Adenauer needing papers for his U.S. trip; he hopes a paper approved by both ministers can still be laid before him.
+    n: '[[w.aapd-1961]], no. 82, 390 n.27. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg to Strauß, Mar. 18, 1961, B 14-301, Bd. 151, PA/AA (cited by [[w.aapd-1961]], no. 82, 390 n.27). Names: Van Scherpenberg, Strauß, Adenauer. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:strauss-franz-josef, name:adenauer-konrad]
   - id: cal.1961-03-19.west-germany-2
     when: Mar. 19
     date: '1961-03-19'
@@ -20946,6 +22430,14 @@ entries:
     c: 'Local elections in Lower Saxony and North Rhine-Westphalia: the CDU rises on 1956 from 20.5 to 28.2 percent in Lower Saxony, from 38.2 to 45 percent in North Rhine-Westphalia.'
     n: '[[w.aapd-1961]], no. 89, 422 n.6. Check: the official returns.'
     tags: [ok:fields-place]
+  - id: cal.1961-03-19.yugoslavia
+    when: Mar. 19–26
+    date: '1961-03-19'
+    thread: yugoslavia
+    also: [guinea]
+    c: Tito is in Guinea, and on Mar. 25 and 26 in Mali.
+    n: '[[w.aapd-1961]], no. 63, 282 n.2. Made public: [[w.aapd-1961]]. Names: Tito.'
+    tags: [name:tito-josip-broz]
   - id: cal.1961-03-20.west-germany
     when: Mar. 20
     date: '1961-03-20'
@@ -20962,6 +22454,23 @@ entries:
     c: De Gaulle thanks Joseph Paul-Boncour for a kind sign at a moment of heavy cares, and praises Paul-Boncour's moving address at Max Hymans's funeral.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 59. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Paul-Boncour, Hymans.'
     tags: [name:de-gaulle-charles, name:joseph-paul-boncour, name:max-hymans]
+  - id: cal.1961-03-20.economy-gold-2
+    when: Mar. 20
+    date: '1961-03-20'
+    place: bonn
+    thread: economy-gold
+    also: [west-germany]
+    c: Van Scherpenberg tells Ball that Germany does not mean to return to the property question in these talks, which does not mean it is no longer interested in it.
+    n: '[[w.aapd-1961]], no. 80, 381 n.9. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg, note of Mar. 20, 1961, on his statement to Ball, B 86 (Referat V 7), Bd. 636, PA/AA (cited by [[w.aapd-1961]], no. 80, 381 n.9). Names: Van Scherpenberg, Ball.'
+    tags: [name:scherpenberg-albert-h-van, name:ball-george-w]
+  - id: cal.1961-03-20.europe-and-the-alliance-2
+    when: Mar. 20
+    date: '1961-03-20'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: The Defense Ministry submits its 'Draft on the political and military concept of NATO as seen by the Federal Republic'.
+    n: '[[w.aapd-1961]], no. 82, 391 n.33. Made public: [[w.aapd-1961]]. To check: Defense Ministry draft on the political and military concept of NATO, Mar. 20, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 82, 391 n.33). Check: the place.'
   - id: cal.1961-03-21.laos-10
     when: Mar. 21
     date: '1961-03-21'
@@ -20979,7 +22488,7 @@ entries:
     thread: italy
     also: [west-germany, europe-and-the-alliance, european-community]
     c: 'Adenauer and Fanfani, with Segni first, then with advisers, at Como, from 11. Fanfani is sorry the Bonn visit was put off and congratulates on the elections; Adenauer takes the CDU success as confidence for September and will welcome Italians to Bonn. Agreed to take Harriman''s visits, the May 19 summit of the Six and NATO, Adenauer adding direct elections to the European Parliament; Fanfani: Italy''s parliament takes these up again in a few days. A communiqué issues.'
-    n: '[[w.aapd-1961]], no. 89, 422-423 and 430. The meeting began at 11.00 with a long confidential talk; Carstens, Jansen, Klaiber, Lang and Barth were with the Chancellor, Straneo, Quaroni, Vanni d''Archirafi and Sensi with Fanfani (p. 422 n.3). The summit was later put off to July 18 (p. 423 n.8). Made public: [[w.aapd-1961]]. To check: the communiqué, *Bulletin* 1961, 553 (p. 430 n.34) (cited by [[w.aapd-1961]], no. 89, 422-423). Names: Adenauer, Fanfani, Segni, Harriman.'
+    n: '[[w.aapd-1961]], no. 89, 422-423 and 430. The meeting began at 11.00 with a long confidential talk; Carstens, Jansen, Klaiber, Lang and Barth were with the Chancellor, Straneo, Quaroni, Vanni d''Archirafi and Sensi with Fanfani (p. 422 n.3). The summit was later put off to July 18 (p. 423 n.8). [[w.aapd-1961]], no. 82, 385 n.5. Made public: [[w.aapd-1961]]. To check: the communiqué, *Bulletin* 1961, 553 (p. 430 n.34) (cited by [[w.aapd-1961]], no. 89, 422-423). Names: Adenauer, Fanfani, Segni, Harriman.'
     tags: [name:adenauer-konrad, name:fanfani-amintore, name:segni-antonio, name:harriman-w-averell]
   - id: cal.1961-03-21.italy-2
     when: Mar. 21
@@ -21153,6 +22662,26 @@ entries:
     c: 'Berendonck: with the SEATO ministers about to meet, the Laotian rebel units stand threateningly near Vientiane; Thailand appears bent on stopping their advance and the capital''s fall by military countermeasures, with American support.'
     n: '[[w.aapd-1961]], no. 83, 392 n.3. Made public: [[w.aapd-1961]]. To check: Schriftbericht Nr. 332 of Berendonck from Bangkok, B 12 (Referat 710), Bd. 1603, PA/AA (cited by [[w.aapd-1961]], no. 83, 392 n.3). Names: Berendonck.'
     tags: [name:gerd-berendonck]
+  - id: cal.1961-03-23.britain
+    when: Mar. 23
+    date: '1961-03-23'
+    place: badenweiler
+    thread: britain
+    also: [west-germany]
+    follows:
+      - cal.1961-03-11.britain
+    c: Brentano replies from Badenweiler that it is a complete misunderstanding to think he would dispute Erhard's right to talk and negotiate with a foreign colleague, nor claim Foreign Office direction for it; he only proposed under the government's rules of procedure that van Scherpenberg coordinate and lead where Erhard does not take part.
+    n: '[[w.aapd-1961]], no. 82, 387-388. Made public: [[w.aapd-1961]]. To check: Brentano to Erhard, Mar. 23, 1961, B 1 (Ministerbüro), Bd. 60, PA/AA (cited by [[w.aapd-1961]], no. 82, 387 n.16). Names: Brentano, Erhard, Van Scherpenberg.'
+    tags: [name:brentano-heinrich-von, name:erhard-ludwig, name:scherpenberg-albert-h-van]
+  - id: cal.1961-03-23.europe-and-the-alliance
+    when: Mar. 23
+    date: '1961-03-23'
+    place: badenweiler
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: 'Brentano tells Adenauer at Cadenabbia that efforts for a joint view with Defense on NATO''s development have had no convincing success and the Ministry''s draft of the 20th is neither happy nor sufficient: the essential questions of political consultation and nuclear arms must be put and answered precisely, including what Germany means by arming NATO forces also with tactical nuclear weapons.'
+    n: '[[w.aapd-1961]], no. 82, 391 n.34. Made public: [[w.aapd-1961]]. To check: Baring, Bundeskanzler, 310 f., printing Brentano to Adenauer, Mar. 23, 1961 (cited by [[w.aapd-1961]], no. 82, 391 n.34). Names: Brentano, Adenauer.'
+    tags: [name:brentano-heinrich-von, name:adenauer-konrad]
   - id: cal.1961-03-24.europe-and-the-alliance
     when: Mar. 24
     date: '1961-03-24'
@@ -21168,6 +22697,14 @@ entries:
     c: 'Envoy Scholl from Moscow analyzes Soviet Congo policy: it first sought predominant influence over the whole Congo through Léopoldville and in July 1960 threatened armed intervention under a U.N. mandate; the Security Council gave authority to Hammarskjöld alone, a clear Soviet defeat, great powers and African states opposing intervention; Moscow has not dared follow its words with force.'
     n: '[[w.aapd-1961]], no. 140, 629 n.27. Made public: [[w.aapd-1961]]. To check: Scholl''s Schriftbericht Nr. 1140, B 34 (Referat 307), Bd. 162 (cited by [[w.aapd-1961]], no. 140, 629 n.27). Names: Scholl, Lumumba, Hammarskjöld.'
     tags: [name:gunther-scholl, name:lumumba-patrice, name:hammarskjold-dag]
+  - id: cal.1961-03-24.west-germany
+    when: Mar. 24
+    date: '1961-03-24'
+    place: bonn
+    thread: west-germany
+    c: Krone notes he spoke with State Secretary Globke of Kunst's proposal to send Meinhold, Kiel professor of Protestant theology, to Rome for the Council.
+    n: '[[w.aapd-1961]], no. 82, 388 n.21. Made public: [[w.aapd-1961]]. To check: Krone, Tagebücher, 477, entry of Mar. 24, 1961 (cited by [[w.aapd-1961]], no. 82, 388 n.21). Names: Krone, Globke, Kunst, Meinhold. Check: the place.'
+    tags: [name:krone-heinrich, name:globke-hans, name:hermann-kunst, name:peter-meinhold]
   - id: cal.1961-03-25.west-germany
     when: Mar. 25
     date: '1961-03-25'
@@ -21177,6 +22714,26 @@ entries:
     c: Adenauer writes Acheson proposing that they meet as soon as possible.
     n: '[[w.aapd-1961]], no. 103, 475 n.2. Grewe''s report of Mar. 27. Check: the place, Cadenabbia. To check: Adenauer''s letter of Mar. 25, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 103, 475 n.2). Names: Adenauer, Acheson.'
     tags: [name:adenauer-konrad, name:acheson-dean-g]
+  - id: cal.1961-03-25.europe-and-the-alliance
+    when: Mar. 25
+    date: '1961-03-25'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Carstens sends Brentano a draft memorandum on NATO's political and military planning made with the Defense Ministry and proposes giving it to Acheson and as a basis for Adenauer's talks with Kennedy on Apr. 12-13, its problems to be discussed again in the closest circle, perhaps only the Chancellor, Brentano, Strauß with a military adviser and himself.
+    n: '[[w.aapd-1961]], no. 82, 391 n.34. Made public: [[w.aapd-1961]]. To check: Carstens to Brentano, Mar. 25, 1961, with the draft memorandum, B 130, Bd. 8413 A (Ministerbüro), PA/AA (cited by [[w.aapd-1961]], no. 82, 391 n.34). Names: Carstens, Brentano, Acheson, Adenauer, Kennedy, Strauß. Check: the place.'
+    tags: [name:carstens-karl, name:brentano-heinrich-von, name:acheson-dean-g, name:adenauer-konrad, name:kennedy-john-f, name:strauss-franz-josef]
+  - id: cal.1961-03-25.foreign-aid-2
+    when: Mar. 25
+    date: '1961-03-25'
+    place: bonn
+    thread: foreign-aid
+    also: [egypt, west-germany]
+    follows:
+      - cal.1961-03-14.west-germany
+    c: Van Scherpenberg informs Brentano he has ordered that, per the Minister's decision, every step be taken for the department to start under Ambassador Weber at once; Harkort's provisional charge was meant only until Weber arrives, who cannot be recalled head over heels from a delicate country like the UAR without time to take leave decently.
+    n: '[[w.aapd-1961]], no. 82, 386 n.10. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg to Brentano, Mar. 25, 1961, on the department''s head, B 2 (Büro Staatssekretär), Bd. 77, PA/AA (cited by [[w.aapd-1961]], no. 82, 386 n.10). Names: Van Scherpenberg, Brentano, Weber, Harkort. Check: the place.'
+    tags: [name:scherpenberg-albert-h-van, name:brentano-heinrich-von, name:walter-weber, name:gunther-harkort]
   - id: cal.1961-03-26.belgium
     when: Mar. 26
     date: '1961-03-26'
@@ -21218,6 +22775,25 @@ entries:
     c: 'De Gaulle to General Gambiez, commander in chief in Algeria: the Premier''s directive on interrupting offensive operations has his full approval, a very important phase of his plan for peace once arms have prevailed everywhere; apply it from the date set, which he sees as about Apr. 12, and stay ready to resume at once if the truce''s end is ordered.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 61-62. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Gambiez, Debré. Check: the place.'
     tags: [name:de-gaulle-charles, name:gambiez-louis-charles-fernand, name:debre-michel]
+  - id: cal.1961-03-27.greece
+    when: Mar. 27
+    date: '1961-03-27'
+    place: athens
+    thread: greece
+    also: [west-germany]
+    c: The Federal Republic and Greece sign in Athens the treaty for the promotion and mutual protection of capital investments, with exchanges of letters.
+    n: '[[w.aapd-1961]], no. 69, 314 n.24. To check: Bundesgesetzblatt 1963, Teil II, 217-226, the investment treaty of Mar. 27, 1961, BGBl. 1963 II, 217-226 (cited by [[w.aapd-1961]], no. 69, 314 n.24).'
+  - id: cal.1961-03-27.economy-gold
+    when: Mar. 27
+    date: '1961-03-27'
+    place: badenweiler
+    thread: economy-gold
+    also: [west-germany]
+    follows:
+      - cal.1961-03-14.economy-gold
+    c: Brentano notes for van Scherpenberg that the criticism of the revaluation is in his view not unjustified.
+    n: '[[w.aapd-1961]], no. 81, 384 n.3. Made public: [[w.aapd-1961]]. To check: Brentano, handwritten note of Mar. 27, 1961, on van Scherpenberg''s memorandum, B 2-VS, Bd. 313 (Büro Staatssekretär), PA/AA (cited by [[w.aapd-1961]], no. 81, 384 n.3). Names: Brentano, Van Scherpenberg. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:scherpenberg-albert-h-van]
   - id: cal.1961-03-28.taiwan
     when: Mar. 28
     date: '1961-03-28'
@@ -21289,6 +22865,17 @@ entries:
     also: [soviet-union, comecon, west-germany]
     c: Moscow. The Warsaw Pact's Political Consultative Committee declares that securing peace urgently requires a peace treaty with both German states to liquidate the remains of the war, and, with it, defusing West Berlin by making it a demilitarized free city.
     n: '[[w.aapd-1961]], no. 124, 563 n.8. [[w.aapd-1961]], no. 256, 1089 n.6. To check: DzD IV/6, 501 (cited by [[w.aapd-1961]], no. 124, 563 n.8).'
+  - id: cal.1961-03-29.europe-and-the-alliance-2
+    when: Mar. 29
+    date: '1961-03-29'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-03-18.europe-and-the-alliance
+    c: 'Strauß answers that the procedure cannot have the harm described: his internal order is to make sure his officials argue what he holds right, past cases showing the harm when a ministry''s representatives voice ideas its leadership has not approved; with so weighty a matter and clear views of his own he cannot do otherwise.'
+    n: '[[w.aapd-1961]], no. 82, 390 n.27. Made public: [[w.aapd-1961]]. To check: Van Scherpenberg to Strauß, Mar. 18, 1961, B 14-301, Bd. 151, PA/AA (cited by [[w.aapd-1961]], no. 82, 390 n.27). Names: Strauß. Check: the place.'
+    tags: [name:strauss-franz-josef]
   - id: cal.1961-03-30.testing-7
     when: By Mar. 30
     date: '1961-03-30'
@@ -21334,6 +22921,17 @@ entries:
     c: De Gaulle talks with Prince Souvanna Phouma, head of the Laotian government, at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Names: de Gaulle, Souvanna Phouma.'
     tags: [name:de-gaulle-charles, name:souvanna-phouma]
+  - id: cal.1961-03-30.foreign-aid-2
+    when: Mar. 30
+    date: '1961-03-30'
+    place: cairo
+    thread: foreign-aid
+    also: [egypt, west-germany]
+    follows:
+      - cal.1961-03-29.foreign-aid-3
+    c: Ambassador Weber in Cairo asks Brentano to reconsider the decision to give him the development policy department.
+    n: '[[w.aapd-1961]], no. 82, 386 n.10. Made public: [[w.aapd-1961]]. To check: Weber to Brentano, private service letter of Mar. 30, 1961, B 1 (Ministerbüro), Bd. 29, PA/AA (cited by [[w.aapd-1961]], no. 82, 386 n.10). Names: Weber, Brentano.'
+    tags: [name:walter-weber, name:brentano-heinrich-von]
   - id: cal.1961-03-01.latin-america-2
     when: Mar., early
     date: 1961-03
@@ -21502,7 +23100,7 @@ entries:
     thread: europe-and-the-alliance
     also: [west-germany]
     c: 'Brentano notes for Etzdorf that Acheson asked him in Washington for Bonn''s view on reorganizing NATO in writing, if need be as "purely private information", and asks how to sum up German thinking: consultation for closer political cooperation, beyond NATO''s own field; more integration; and the arming of NATO''s troops with tactical atomic weapons and the control of them.'
-    n: '[[w.aapd-1961]], no. 61, 270 n.12. Made public: [[w.aapd-1961]]. To check: Brentano to Etzdorf, Mar. 1, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 61, 270 n.12). Names: Brentano, Acheson, Etzdorf. Check: the place.'
+    n: '[[w.aapd-1961]], no. 61, 270 n.12. [[w.aapd-1961]], no. 82, 390 n.28. Made public: [[w.aapd-1961]]. To check: Brentano to Etzdorf, Mar. 1, 1961, B 130, Bd. 1996 A (201), PA/AA (cited by [[w.aapd-1961]], no. 61, 270 n.12). Names: Brentano, Acheson, Etzdorf. Check: the place.'
     tags: [name:brentano-heinrich-von, name:acheson-dean-g, name:hasse-von-etzdorf]
   - id: cal.1961-03-01.foreign-aid-2
     when: Mar. 1
