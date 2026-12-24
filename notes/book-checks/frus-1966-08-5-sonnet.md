@@ -33,3 +33,10 @@ The list was made document by document, text and footnotes, against the entries 
 - Ayub's letter of Aug. 20 and Gandhi's letter given by Ambassador Nehru: FRUS 1964-68, XXV, 369 and 368, for the reader of those documents (answered in cal.1966-08-30.pakistan and cal.1966-08-31.india).
 - The full CIA study "The Vietnamese Communists' Will to Persist" (IV, 219 n.1): not found in the Johnson Library. With cal.1966-08-26.vietnam-2.
 - Unprinted records named in the footnotes: registered in inbox/witnesses and left "To check" on their entries.
+
+## Merger's preparation (Dec. 23, 2026)
+
+- Lines past about 150 words split (C7), nine parts added: cal.1966-08-26.vietnam-4, .libya-3, .korea-4, .korea-5, cal.1966-08-28.europe-and-the-alliance-2, cal.1966-08-30.vietnam-pacification-7, cal.1966-08-31.foreign-aid-3, .china-foreign-4, .united-nations-7.
+- Threads: `middle-east-syria` (the 1961 secession) to `syria`; `jewish-diaspora` to `middle-east`; parents taken out of `also:`.
+- cal.1966-08-25.foreign-aid: the $1.103 billion, a sum the letter does not print, replaced by its own $292 million and $811 million; Check added on $500 against $550 million.
+- After the merges: cal.1966-08-26.vietnam-hanoi (patch frus-1966-09-4) tells the report of cal.1966-08-26.vietnam-2: `./bib combine cal.1966-08-26.vietnam-2 cal.1966-08-26.vietnam-hanoi`.

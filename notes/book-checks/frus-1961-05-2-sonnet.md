@@ -43,7 +43,7 @@ The list was made by reading each document and footnote for a dated act, word or
 
 ## Leads
 
-- cal.1961-05-04.laos and the new cal.1961-05-06.laos: whether the May 4 State-Defense draft of XXIV 82 is the draft plan of the May 4 entry (written as `perhaps`). Look in Kennedy Library, NSF, Countries, Laos.
+- cal.1961-05-04.laos and the new cal.1961-05-06.laos-4: whether the May 4 State-Defense draft of XXIV 82 is the draft plan of the May 4 entry (written as `perhaps`). Look in Kennedy Library, NSF, Countries, Laos.
 - XXIII 404 n.2 gives an NSC meeting of May 19 on Vietnam (its 484th); its number and the President's May 5 approval in the same note do not agree well. Check the NSC file.
 - I 41 n.2: Harriman's telegram 1473 (printed in Declassified Documents, 1975, p. 318B), not read.
 - XVII 42 n.1: the draft letters and inserts are printed in the XVII supplement, not read.

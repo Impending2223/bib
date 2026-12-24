@@ -59,6 +59,10 @@ STYLE:
  5. An entry with `at` (or a year alone) is shown in the dated section that holds its day, which may be another month's
     of the same list (hosts); its anchor and its part follow (place_iso). Files and sections are unchanged. Where no
     section holds the day (early January 1960, before the calendar's first day), it stays in its own, at the head.
+ 6. A page of a third (calsplit.py, STYLE 17) takes its days from STYLE 3's thirds, and its names here (third_of,
+    third_names): "Early January 1960", "Mid-January 1960", "Late January 1960"; in Chinese, 上旬, 中旬, 下旬 after the
+    month's numeral (一月中旬), or the first character alone in the top bar ("Jan. 中, 1960"). Half a third is named by
+    its days ("January 11–15, 1960").
 """
 import calendar
 import datetime
@@ -86,6 +90,47 @@ def thirds(y, m):
     """The first day of each third of a month (STYLE 3)."""
     n = calendar.monthrange(y, m)[1]
     return [datetime.date(y, m, k * n // 3 + 1) for k in range(3)]
+
+
+THIRDS = ("early", "mid", "late")             # a third in a page's name (cal1960-01-mid)
+XUN = ("上", "中", "下")                       # 上旬, 中旬, 下旬
+ZH_MONTHS = ("一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月")
+
+
+def third_spans(y, m):
+    """[(first day, last day)] of a month's thirds (STYLE 3)."""
+    a = thirds(y, m)
+    ends = [d - datetime.timedelta(days=1) for d in a[1:]] + [datetime.date(y, m, calendar.monthrange(y, m)[1])]
+    return list(zip(a, ends))
+
+
+def halves(a, b):
+    """A span of days in two equal spans, the odd day in the second: Jan. 21-31 is 21-25 and 26-31."""
+    c = a + datetime.timedelta(days=((b - a).days + 1) // 2)
+    return [(a, c - datetime.timedelta(days=1)), (c, b)]
+
+
+def third_of(a, b):
+    """(k, whole) of a span of days within one third of a month: which third (0, 1, 2), and whether it is all of it;
+    None for a span that is not within one."""
+    for k, (x, z) in enumerate(third_spans(a.year, a.month)):
+        if x <= a and b <= z:
+            return k, (a, b) == (x, z)
+    return None
+
+
+def third_names(a, b):
+    """The names of a page of a third, or of half a third (STYLE 6): {words, name, short, h1, bar, xun}."""
+    k, whole = third_of(a, b)
+    y, full, ab = a.year, calendar.month_name[a.month], MON[a.month - 1]
+    part = ["Early ", "Mid-", "Late "][k]
+    days = f"{a.day}–{b.day}"
+    zh = f"{ZH_MONTHS[a.month - 1]}{XUN[k]}旬"
+    if whole:
+        return {"words": f"{part[0].lower()}{part[1:]}{full} {y}", "name": f"{part}{full} {y}", "short": f"{part}{ab} {y}",
+                "h1": f"{y}, {part}{full} {zh}", "bar": f"{ab} {XUN[k]}, {y}", "xun": XUN[k]}
+    return {"words": f"{full} {days}, {y}", "name": f"{full} {days}, {y}", "short": f"{ab} {days}, {y}",
+            "h1": f"{y}, {part}{full} {zh}, {days}", "bar": f"{ab} {XUN[k]} {days}, {y}", "xun": f"{XUN[k]} {days}"}
 
 
 _TERMS = [(485, 324.96, 1934.136), (203, 337.23, 32964.467), (199, 342.08, 20.186), (182, 27.85, 445112.039),
@@ -439,3 +484,12 @@ def hosts(lst):
         away.add(e["id"])
     _HOSTS[id(lst)] = (key, (guests, away))
     return guests, away
+
+
+def shown(lst, sec):
+    """The entries a section shows (STYLE 5): its own, less those shown elsewhere, and its guests; of a piece of a month
+    cut between two pages (calsplit.pieces), the piece's."""
+    if getattr(sec, "cut_of", None) is not None:
+        return sec.entries
+    guests, away = hosts(lst)
+    return [e for e in sec.entries if e.get("id") not in away] + guests.get(sec.id, [])
