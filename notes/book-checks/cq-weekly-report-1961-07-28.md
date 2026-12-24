@@ -1,6 +1,10 @@
-# *Congressional Quarterly Weekly Report*, 1961-07-28: a reading against the calendar
+# *Congressional Quarterly Weekly Report*, 1961-07-28: the readers' findings, by reader
 
-## Reader cq-1961-07-28 (Sonnet), Dec. 24, 2026
+## Reader sonnet
+
+## *Congressional Quarterly Weekly Report*, 1961-07-28: a reading against the calendar
+
+### Reader cq-1961-07-28 (Sonnet), Dec. 24, 2026
 
 Card `w.cq-weekly-report`. Cited "[[w.cq-weekly-report]], July 28, 1961, <printed page>."
 
@@ -18,7 +22,7 @@ Witnesses (C30): 12 rows in `inbox/witnesses/2026-12-24-cq-1961-07-28-sonnet.yam
 
 For the merger: patch-check warns of many "a duplicate of" among the bill introductions, public laws and box-score steps. Those looked at are distinct (different bill numbers or steps): `./bib resolve ID --take keep`.
 
-## Passed over
+### Passed over
 
 How made: page by page against the images. Each row is dated matter of the pages told only in part or outside the span.
 
@@ -36,7 +40,7 @@ How made: page by page against the images. Each row is dated matter of the pages
 
 `tools/daybook/leaveouts.py` was run on this note.
 
-## Leads
+### Leads
 
 Points of the source to check.
 

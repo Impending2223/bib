@@ -4826,3 +4826,7 @@ Undated in the book, for another source:
 - cal.1961-07-19.* (news conference) and the letters printed on CQ pp. 1292-1294: the Public Papers texts, to read and cite first.
 - cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills, not read (CQ p. 1275).
 - Senate Interior subcommittee hearings on lead and zinc from July 25 (CQ p. 1272); House Ways and Means hearings on H.R. 4222 from July 24 (p. 1275): the hearings.
+
+## CQ Weekly Report, July 28, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-07-25.berlin-and-vienna-5 and -6, cal.1961-07-20.defense, cal.1961-07-21.space-6: the Berlin report and the signing remarks of July 20 and 21 as CQ prints them (pp. 1319–1323): the Public Papers texts, to read and cite first.
+- cal.1961-07-24.foreign-aid (S. Rept. 612), cal.1961-07-20.transition-and-staff (H. Rept. 748), cal.1961-07-10.american-indians-2 (the task force report to Udall): the reports, not read (CQ pp. 1315, 1311, 1328).

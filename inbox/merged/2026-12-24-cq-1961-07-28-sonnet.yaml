@@ -356,19 +356,6 @@ ops:
       - ok:name-untagged
 - add:
     entry:
-      id: cal.1961-07-12.defense-3
-      when: July 12
-      date: '1961-07-12'
-      thread: defense
-      also:
-      - congress
-      place: washington
-      c: Kennedy sends Congress amendments to the Defense construction budget, which go into H.R. 8302.
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1309. Names: Kennedy.'
-      tags:
-      - name:kennedy-john-f
-- add:
-    entry:
       id: cal.1961-06-13.defense
       when: June 13
       date: '1961-06-13'
@@ -468,6 +455,8 @@ ops:
       place: washington
       c: 'House Judiciary reports H.R. 8140 (H. Rept. 748), amended, consolidating and supplementing the conflict-of-interest laws, with fines up to $10,000 and up to two years. Its report: three years of study; read literally, present law makes a crime of a postal clerk’s helping his mother claim a tax refund, not of a Cabinet officer’s seeking a television license for a firm whose profits he shares. Told apart: the bars on payment and representation; on former employees and partners, and on bribery; on financial interests, private pay and part-time employees.'
       n: '[[w.cq-weekly-report]], July 28, 1961, 1311. To check: H. Rept. 748, the Judiciary committee’s report on H.R. 8140, conflict of interest (cited by [[w.cq-weekly-report]], July 28, 1961, 1311). The Administration backs it; Kennedy asked for it in a special message and the previous Administration had supported such revision; the report calls existing law "inadequate and confused". CQ prints H.R. 8410 once for H.R. 8140.'
+      follows:
+      - cal.1961-07-18.congress-2
 - add:
     entry:
       id: cal.1961-07-18.health-4
@@ -677,28 +666,6 @@ ops:
       tags:
       - name:minow-newton-n
       - name:pastore-john-o
-- add:
-    entry:
-      id: cal.1961-07-17.press-and-broadcasting-4
-      when: July 17
-      date: '1961-07-17'
-      thread: press-and-broadcasting
-      also:
-      - congress
-      place: washington
-      c: House committee reports H.R. 7856, the FCC reorganization bill, requiring a constitutional majority to delegate functions and letting the FCC limit review of delegated decisions.
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1313. CQ: "a bill reported in the House July 17"; the committee not named.'
-- add:
-    entry:
-      id: cal.1961-06-15.press-and-broadcasting-2
-      when: June 15
-      date: '1961-06-15'
-      thread: press-and-broadcasting
-      also:
-      - congress
-      place: washington
-      c: House disapproves Reorganization Plan No. 2, on the FCC.
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1313.'
 - add:
     entry:
       id: cal.1961-05-23.press-and-broadcasting
@@ -1295,17 +1262,6 @@ ops:
       - name:teague-olin-e
 - add:
     entry:
-      id: cal.1961-07-14.conservation-4
-      when: July 14
-      date: '1961-07-14'
-      thread: conservation
-      also:
-      - congress
-      place: washington
-      c: Senate agrees to the conference report on H.R. 6441.
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1324.'
-- add:
-    entry:
       id: cal.1961-02.american-indians
       when: Feb., early
       date: 1961-02
@@ -1375,19 +1331,6 @@ ops:
       - name:capehart-homer-e
       - name:williams-john-j
       - name:fulbright-j-william
-- add:
-    entry:
-      id: cal.1961-07-17.farm-5
-      when: July 17
-      date: '1961-07-17'
-      thread: farm
-      also:
-      - congress
-      place: washington
-      c: Senate Agriculture reports S. 1643, the omnibus farm bill (S. Rept. 566). It carries Proxmire’s cooperative antitrust immunity, adopted by a reported 9–8 vote.
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1305. CQ does not date the committee vote. Proponents: the amendment answers the Supreme Court’s decision of May 2, 1960. Names: Proxmire.'
-      tags:
-      - name:proxmire-william
 - add:
     entry:
       id: cal.1961-07-22.farm
@@ -1510,12 +1453,11 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Bills introduced: Kirwan H.R. 8181, a National Fisheries Center and Aquarium in the District of Columbia; Wharton H.R. 8187, upkeep of former Presidents’ graves; Aspinall H.R. 8177, coordinated water and land planning: a Water Resources Council, river basin commissions and aid to States.'
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1326, 1327. CQ prints each bill’s committee beside it. Names: Kirwan, Wharton, Aspinall.'
+      c: 'Bills introduced: Kirwan H.R. 8181, a National Fisheries Center and Aquarium in the District of Columbia; Wharton H.R. 8187, upkeep of former Presidents’ graves.'
+      n: '[[w.cq-weekly-report]], July 28, 1961, 1326, 1327. CQ prints each bill’s committee beside it. Names: Kirwan, Wharton.'
       tags:
       - name:kirwan-michael-j
       - name:wharton-james-e
-      - name:aspinall-wayne-n
 - add:
     entry:
       id: cal.1961-07-17.court
@@ -1612,20 +1554,6 @@ ops:
       n: '[[w.cq-weekly-report]], July 28, 1961, 1327. CQ prints each bill’s committee beside it. Names: Zelenko.'
       tags:
       - name:zelenko-herbert
-- add:
-    entry:
-      id: cal.1961-07-17.states-and-cities-2
-      when: July 17
-      date: '1961-07-17'
-      thread: states-and-cities
-      also:
-      - congress
-      place: washington
-      c: 'Bills introduced: Cohelan H.R. 8178, an elected mayor and council and a nonvoting delegate for the District of Columbia; Multer H.R. 8184, like H.R. 8178.'
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1326. CQ prints each bill’s committee beside it. A bill given as like another is identical in nature; CQ does not describe here the earlier bills numbered below this issue’s range. Names: Cohelan, Multer.'
-      tags:
-      - name:cohelan-jeffery
-      - name:multer-abraham-j
 - add:
     entry:
       id: cal.1961-07-17.trade-2
@@ -1790,20 +1718,6 @@ ops:
       tags:
       - name:chamberlain-charles-e
       - name:st-george-katharine-p
-- add:
-    entry:
-      id: cal.1961-07-18.health-3
-      when: July 18
-      date: '1961-07-18'
-      thread: health
-      also:
-      - congress
-      place: washington
-      c: 'Bills introduced: Hill, with Kerr, S. 2269, an Institute of Child Health and Human Development; Kerr, with Hill, S. 2273, grants and contracts for research on maternal and child health and crippled children’s services.'
-      n: '[[w.cq-weekly-report]], July 28, 1961, 1325. CQ prints each bill’s committee beside it. Names: Hill, Kerr.'
-      tags:
-      - name:hill-lister
-      - name:kerr-robert-s
 - add:
     entry:
       id: cal.1961-07-18.labor-2
@@ -2483,17 +2397,6 @@ ops:
       n: '[[w.cq-weekly-report]], July 28, 1961, ii.'
 - add:
     entry:
-      id: cal.1961-07-18.transportation-4
-      when: July 18
-      date: '1961-07-18'
-      thread: transportation
-      also:
-      - congress
-      place: washington
-      c: House committee reports the airport grants bill, H.R. 8102.
-      n: '[[w.cq-weekly-report]], July 28, 1961, ii.'
-- add:
-    entry:
       id: cal.1961-07-28.congress
       when: July 28
       date: '1961-07-28'
@@ -3078,3 +2981,70 @@ ops:
     tags:
     - name:russell-richard-b
     - name:case-francis-h
+- cite:
+    id: cal.1961-07-18.transportation
+    item: '[[w.cq-weekly-report]], July 28, 1961, ii'
+    'on': date
+- cite:
+    id: cal.1961-07-14.conservation
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1324'
+    'on': date
+- cite:
+    id: cal.1961-06-15.program
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1313'
+    'on': The House vetoes Kennedy's reorganization plan for the Federal Communications Commission.
+- add-words:
+    id: cal.1961-07-12.defense
+    after: end
+    words: The amendments go into H.R. 8302.
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1309'
+- add-words:
+    id: cal.1961-07-17.farm-2
+    after: end
+    words: The cooperative merger clearance is Proxmire’s, adopted by a reported 9–8 vote; its proponents say it answers the Supreme Court’s decision of May 2, 1960.
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1305'
+- names:
+    id: cal.1961-07-17.farm-2
+    add:
+    - Proxmire
+    tags:
+    - name:proxmire-william
+- add-words:
+    id: cal.1961-07-17.press-and-broadcasting-2
+    after: end
+    words: As reported, it requires a constitutional majority of the commissioners to delegate functions.
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1313'
+- cite:
+    id: cal.1961-07-17.states-and-cities
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1326'
+    'on': Cohelan (H.R. 8178) and Multer (H.R. 8184) introduce the D.C. home rule bill in the House, identical; a Senate bill is expected late in July.
+- add-words:
+    id: cal.1961-07-18.health-2
+    after: end
+    words: Kerr joins him on the bill, an Institute of Child Health and Human Development.
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1325'
+- names:
+    id: cal.1961-07-18.health-2
+    add:
+    - Kerr
+    tags:
+    - name:kerr-robert-s
+- add-words:
+    id: cal.1961-07-18.welfare
+    after: end
+    words: Hill joins him on S. 2273.
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1325'
+- names:
+    id: cal.1961-07-18.welfare
+    add:
+    - Hill
+    tags:
+    - name:hill-lister
+- add-words:
+    id: cal.1961-07-17.conservation-2
+    after: end
+    words: The bill, for coordinated water and land planning, provides a Water Resources Council, river basin commissions and aid to States.
+    item: '[[w.cq-weekly-report]], July 28, 1961, 1326'
+- check:
+    id: cal.1961-07-18.congress-2
+    text: 'Check: CQ, July 28, 1961, 1311, gives 135 days, not 130, as the part-time limit in the bill as reported July 20.'
