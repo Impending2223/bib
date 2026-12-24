@@ -1,0 +1,43 @@
+# CQ Weekly Report: what becomes a table, what becomes entries
+
+Every assignment for an issue of *CQ Weekly Report* names this guide. It says in what form *CQ*'s standing features are set out. It adds no limit and no ground for passing over: what is told is in `rules/content.md` alone, and the rest of an issue is read as any other source. The owner's words are in `rules/owner-words/2026-12.md` (Dec. 23, 2026, the entries on *CQ*).
+
+## Tables
+
+A table stands beneath one calendar entry, on the issue's date, whose line says what the feature is and gives its totals. Its rows are kept in a data file of their own, not in the line. What each table looks like is settled in the code that draws it (the STYLE notes at the head of the file); a reader writes only the data. Copy the figures, dates and columns as *CQ* prints them, from the page image, in *CQ*'s order; leave a blank blank. Where *CQ* errs, keep its figure in the row and say in the file's `note` what is right, and by what source.
+
+- **Members' scores** (presidential support, party unity, Conservative Coalition, participation, and the like): `congress/scores/<key>.yaml`, the entry tagged `scores:<key>`; `tools/bib/scores.py`.
+- **Members' religion**: `congress/religion-<year>.yaml`; `tools/bib/religion.py` and `congress-opening.md`.
+- **The legislative box score** ("Congressional Boxscore: Major Legislation"): `congress/boxscores/<date>.yaml`, the entry tagged `boxscore:<date>`; `tools/bib/boxscores.py`. One table for each box score printed, a row a bill, shown open, never folded. The entry's line keeps the date, the party totals and vacancies, how many bills there are and how many are law, signed or vetoed, and what has changed since the last box score.
+- **A President's requests** ("Presidential Boxscore": each request, marked at each stage in committee and on the floor): its table is not settled. Until it is, tell it in entries, and say in the report which pages have it.
+
+A table does not stand in for entries. Each dated step in a box score (reported, passed, signed, vetoed) is a unit of its own day: find its entry, or make it (C7). Its row then names that entry, and the table links to it.
+
+```yaml
+congress: 86
+date: '1960-07-01'                  # as of
+card: w.cq-weekly-report
+issue: '1960-07-01'
+page: ii
+parties: {Senate: [65, 35, 0], House: [280, 152, 5]}      # Democrats, Republicans, vacant
+rows:
+  - name: Depressed areas           # CQ's name for the bill, its abbreviations written out
+    bills: [S. 722]
+    house: [{what: Reported, date: '1959-05-14'}, {what: Passed, date: '1960-05-04', entry: cal.1960-05-04.jobs-and-wages}]
+    senate: [{what: Reported, date: '1959-03-18'}, {what: Passed, date: '1959-03-23'}]
+    status: {what: Vetoed, date: '1960-05-13', entry: cal.1960-05-13.jobs-and-wages}
+  - name: Postal rate increase
+    bills: [S. 3192, H.R. 11140]
+    house: [{what: Hearings completed}]
+note: 'CQ dates the veto of the pay raise June 29; the message is of June 30.'
+```
+
+## Entries
+
+- **Race previews and forecasts** (the candidates in each State, the ratings of each race): a parent entry for each State, and a subentry (`part_of:`) for each race in it, Senate, Governor, each House district. The parent states what is true of the State as a whole; the race's candidates, *CQ*'s account of them and its rating go in the subentry. Not a table. How parents and subentries are written: `entries.md`, "Standing conditions and subentries".
+- **Tables whose matter has a home already** (roll calls, committees, appropriations, primaries, returns): `committees.md`, `rosters-elections.md`, `budgets-bills.md`, `primaries.md`, `elections.md`, `governors.md` say where it goes.
+- Any other long table: set it out in entries, and say in the report that it might make a table.
+
+## Citing
+
+Give the page as printed. The box score is often on the inside of the front cover, which has no number of its own: the contents list calls it "ii", and so do we ("July 1, 1960, ii"), never the number before the issue's first page.

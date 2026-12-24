@@ -44,7 +44,7 @@ def plain(src):
 
 def persons(keys):
     """{document key: ["name-key (role)", ...]} for KEYS, from sources/frus-names/<letter>.json."""
-    want = {tuple(k.split(":", 1)[1].split("/d", 1)): k for k in keys}
+    want = {tuple(k.split(":", 1)[1].split("/d", 1)): k for k in keys if "/d" in k}      # a volume's other parts have no number
     vols, out = {v for v, _ in want}, {}
     for f in sorted(glob.glob(os.path.join(ROOT, "sources", "frus-names", "[A-Z].json"))):
         with open(f, encoding="utf-8") as h:

@@ -116,3 +116,76 @@ Undated in the book, for another source:
 - Nixon's appointments of Stein and Burns (p. 154): the dates from the record.
 - Nixon's eulogy of Mar. 30, 1969, and Eisenhower's death: the Public Papers.
 - "Loyalists he knew were gay" (pp. 155-156), a trait with no date.
+
+## Pp. 162–288
+
+Readers b18-buchanan-2 (Sonnet and Haiku), Dec. 22–23, 2026; merged Dec. 23, 2026.
+
+### Copy and offset
+
+Drive 1e2EmVouea6YKkpSB1UHePVaIijTX0T3Z (PDF, scan with OCR text). Printed page = PDF page less 20 through p. 264 (PDF 182–284), less 28 from p. 265 (PDF 293–316); PDF 285–292 are photograph plates.
+
+### Pages read
+
+Printed pp. 162–288, all, in the text layer and on the page images; quotations checked against the images. No endnotes or footnotes in these pages.
+
+### Cites held up (C29)
+
+No calendar entry cited the card with a pinpoint in these pages before this run. New cites where the source differs from the entry (Check or variant added):
+
+| Entry | The difference |
+|---|---|
+| cal.1968-01-21.japan-and-korea | Buchanan dates the Blue House raid Jan. 22 (Check added) |
+| cal.1968-01-23.japan-and-korea | seizure "two days later", 16 miles off, one killed, several wounded (Check) |
+| cal.1968-01-31.vietnam-tet | 50,000 in the first days (Check) |
+| cal.1960-09-25.elections-1960-3 | the 5,000 at a rally, not the airport (Check) |
+| cal.1968-02-02.jobs-and-wages-nyc | strike since Feb. 1 (Check) |
+| cal.1968-03-21.robert-kennedy | Buchanan dates the Nashville words Mar. 22 (220) |
+| cal.1968-03-24.robert-kennedy | Buchanan puts the "darker impulses" words on Mar. 25 (220) |
+| cal.1968-04-06.civil-disorders-baltimore | the start Friday, Apr. 5; 6 dead, 700 injured, 4,000 arrested (246) |
+| cal.1968-04-11.open-housing | the signing Apr. 10 |
+| cal.1968-05-14.elections-1968 | Nixon 65 percent, Reagan 21 (258); the entry's canvass has 70 |
+
+### Passed over (C31)
+
+The list was made by reading the pages through and setting each dated unit against the entries and ops; not a sentence-by-sentence second pass.
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 164 | before 1967 | Nixon's travels as congressman, senator and Vice President; Queen Soraya then | outside the span (C3) |
+| 166 | 1952 | Kennan declared persona non grata, Bohlen succeeding | outside the span (C3) |
+| 170 | 1938, 1940 | Douglas-Home at Munich; spinal tuberculosis | outside the span (C3) |
+| 173 | 1936 | Haile Selassie at the League | outside the span (C3) |
+| 179-180 | 1971-1997 | Selassie's overthrow, Mengistu, Tolbert's death, Mobutu's later rule, Tshombe aftermath | outside the span (C3) |
+| 179, 181, 186 | 1974, 1981-95, 2013 | junta's fall and Pattakos's trial; Rabin's later offices and death; Buchanan's 2013 finds | outside the span (C3) |
+| 182 | 1981-82 | the radio-show return to the kibbutz | outside the span (C3) |
+| 188-189 | before 1960 | Buchanan's Washington childhood, his father, Kahn's years | outside the span (C3) |
+| 190-192 | 1916, 1919, 1945 | Nixon's mother's vote, Wilson's St. Louis speech, the Wilson volume | outside the span (C3) |
+| 193 | 1972-73 | China visit, Christmas bombing, Yom Kippur War | outside the span (C3) |
+| 198-199 | 1960 | Shelley asleep on the staff bus | private (C10) |
+| 201 | 1972 | Rose Garden campaign | outside the span (C3) |
+| 202 | 1979-81 | the Iran hostages | outside the span (C3) |
+| 203 | 1972 | the photograph of the burned girl | outside the span (C3) |
+| 206 | after 1981 | Brokaw's 2013 interview aside; Novak's friendship, baptism, Moynihan's quip | outside the span (C3) |
+| 222 | 1987-2008 | Hart, Clinton, Edwards scandals | outside the span (C3) |
+| 229 | 1972 | the mining of Haiphong and the B-52s | outside the span (C3) |
+| 234 | 1940s | the earlier writing on the arrangement | outside the span (C3) |
+| 240 | later | the King holiday and conservatives' claims on King | outside the span (C3) |
+| 240-241 | 1967-68 | Academy Award nominations of Bonnie and Clyde and In Cold Blood; Wolfe's "Pornoviolence" | art with no trace in public affairs told here (C10): the owner may rule otherwise |
+| 244, 266 | 1968 | recapitulations of events told at their own dates | told elsewhere (C8) |
+| 245 | 1968 | Buchanan's $20,000 salary; the friend's telephone call on the Washington fires | private (C10) |
+| 249 | after 1970 | H. Rap Brown's life sentence | outside the span (C3) |
+| 262 | years after | the Martha's Vineyard reunion | outside the span (C3) |
+| 264 | 1946, 1958 | John Kennedy's election to the House; the Palm Beach wedding | outside the span (C3) |
+| 274 | 1948 | Humphrey at the Democratic convention | outside the span (C3) |
+| 282-288 | 1972, 1992 | later references | outside the span (C3) |
+
+### Leads
+
+- Undated in the source: Nixon gives Buchanan the Wilson volume (191); "For God's sakes, Buchanan, get some lift into it!" and "Why can't I get speechwriters like Wilson's?" in the Oval Office, "years later" (193): the day, from the White House record.
+- Undated: Kahn on when life's beliefs form (189).
+- MacArthur's "Duty, Honor, Country" address at West Point (193), not dated by the book; the calendar has no entry: the address's own text.
+- Carmichael goes to Guinea (249; within the span if 1969); his "smash everything Western civilization has created" (249), undated.
+- Buckley's "Harold Stassen" line and Rowan's Reader's Digest attack on King (240) are entered by year: their days.
+- The Derby day Douglas-Home was bound for (169) would date the London talk.
+- Not read: the Economist's June 1967 issues (171, 185); Alsop's and Just's Post pieces; Novak on *Firing Line* (195); the newspaper columns and editorials Buchanan quotes; the Pageant and Reader's Digest pieces.
