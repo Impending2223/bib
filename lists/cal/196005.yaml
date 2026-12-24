@@ -584,15 +584,28 @@ entries:
     c: 'At Fort-de-France, place de la Savane, de Gaulle recalls 350 years together and Sévère, Rimbaud, Calvert, Desetages and Colonel Tourtet, dead, who joined him when France was in peril: the finances are balanced and the franc stable, Martinique''s lag to be made up; world respect for France has grown; tomorrow a conference opens that may bring peace or disaster; the Algerians will decide for themselves once calm returns; France wants all the well-off to lift the two billion from misery.'
     n: 'Speech at Fort-de-France, May 1, 1960, [[w.gaulle-discours-et-messages-3]], 227–29. Names: de Gaulle, Sévère, Rimbaud, Calvert, Desetages, Tourtet.'
     tags: [name:de-gaulle-charles, name:severe, name:rimbaud, name:calvert, name:desetages, name:tourtet]
+  - id: cal.1960-05-01.california
+    when: May 1
+    date: '1960-05-01'
+    place: sacramento
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: 'The eve of the execution: Brown goes to mass, sits at the mansion unable to read, and speaks three times with the chief justice; the court has not moved.'
+    n: '[[w.rarick-california-rising]], 175 and n. 75. To check: Brown diary, EGB Papers, Bancroft Library (cited by [[w.rarick-california-rising]], 175 n.75). Names: Brown.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1960-05-02.crime-and-hijacking-ca
     when: May 2
     date: '1960-05-02'
     place: san-quentin
-    thread: crime-and-hijacking-chessman
-    also: [states-and-cities]
-    c: Chessman executed in the gas chamber at San Quentin, his appeals refused.
-    n: 'See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Chessman.'
-    tags: [state:ca, name:chessman-caryl]
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: Chessman executed in the gas chamber at San Quentin, his appeals refused.{1} Brown waits at his desk, Poole on an open line to the prison, and writes in his diary that he is happy he has not the responsibility; told the cyanide has been lowered, he walks out, is driven to Folsom Lake and walks its shore, and does not return to the office that day.{2}
+    n: '[[w.rarick-california-rising]], 175 and nn. 76, 77. See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Chessman, Brown, Poole.'
+    src:
+      c: 6e65e2c1
+      rows:
+        - 'w.rarick-california-rising 175 and nn. 76, 77: 1, 2'
+    tags: [state:ca, name:chessman-caryl, name:brown-edmund-g, name:cecil-poole]
   - id: cal.1960-05-02.elections-1960-rockefeller
     when: May 2
     date: '1960-05-02'
@@ -1912,6 +1925,19 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 98, 110: 1, 2'
     tags: [name:nixon-richard-m, name:krock-arthur, name:eisenhower-dwight-d, name:rockefeller-nelson]
+  - id: cal.1960-05-03.california
+    when: May 3
+    date: '1960-05-03'
+    place: sacramento
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: 'Poole tells Brown that at least he had tried to save Chessman. Brown shakes his head: "Do you suppose anybody thinks that this is a better world now?"'
+    n: '[[w.rarick-california-rising]], 175 and n. 77. To check: Lemmon, interview with Rarick, June 12, 2000 (cited by [[w.rarick-california-rising]], 175 n.77a); Cecil Poole oral history #1, "Executive Clemency and the Chessman Case," Regional Oral History Office, Berkeley (cited by [[w.rarick-california-rising]], 175 n.77b); Cecil Poole oral history #2, "Civil Rights, Law and the Federal Courts," Regional Oral History Office, Berkeley (cited by [[w.rarick-california-rising]], 175 n.77c); [[w.brown-public-justice-private-mercy]] (cited by [[w.rarick-california-rising]], 175 n.77d). Names: Poole, Brown, Chessman.'
+    gloss:
+      title: Later account
+      text:
+        - 'Brown, in his book on the death penalty: given the passions of the day no elected official could have stopped the execution, "I firmly believe all of that. I also believe that I should have found a way to spare Chessman''s life" ([[w.rarick-california-rising]], 178 and n. 82).'
+    tags: [state:ca, name:cecil-poole, name:brown-edmund-g, name:chessman-caryl]
   - id: cal.1960-05-04.elections-1960
     when: May 4
     date: '1960-05-04'
@@ -10728,9 +10754,15 @@ entries:
     when: May 15–18
     date: '1960-05-15'
     thread: states-and-cities
-    also: [governors]
-    c: The Western Governors' Conference is set to meet at Olympia, Wash.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264. Check: whether it met as announced.'
+    also: [governors, california]
+    c: The Western Governors' Conference is set to meet at Olympia, Wash.{1} Brown, who attends, at Bainbridge Island near Seattle, tells reporters the U-2 affair has damaged Eisenhower and will spill over to Nixon, and that the Republicans may drop Nixon for Rockefeller; Hatfield of Oregon answers that the Soviets know Nixon would be a tough President, which will only strengthen him. Crowds hoot at Brown's name after Chessman.{2}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264. [[w.rarick-california-rising]], 180-181 and n. 2. Check: whether it met as announced. Check: the place (CQ had it at Olympia) and the day of the exchange, which the Sacramento Bee reports May 17. Names: Brown, Eisenhower, Nixon, Rockefeller, Hatfield.'
+    src:
+      c: 084d72ce
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, 264: 1'
+        - 'w.rarick-california-rising 180-181 and n. 2: 1, 2'
+    tags: [name:brown-edmund-g, name:eisenhower-dwight-d, name:nixon-richard-m, name:rockefeller-nelson, name:hatfield-mark-o]
   - id: cal.1960-05-16.soviet-union-u2
     when: May 16
     date: '1960-05-16'
@@ -23790,3 +23822,26 @@ entries:
     c: Jackie Robinson's *New York Post* column records favorable impressions of Nixon, Attorney General Rogers and Labor Secretary Mitchell.
     n: '[[w.gellman-campaign-of-the-century]], 235. Names: Robinson, Nixon, Rogers, Mitchell.'
     tags: [name:robinson-jackie, name:nixon-richard-m, name:rogers-william-p, name:mitchell-james-p]
+  - id: cal.1960-05.california
+    when: May
+    date: 1960-05
+    at: after 1960-05-02
+    place: sacramento
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: After the execution, letters flood Brown's office calling the execution "institutionalized barbarity" and a "mockery" of justice, a New Yorker calling California "the slaughter state." Dutton tells Brown point-blank that he has broken the public's trust, throwing away a chance to help "the blind and the crippled and the disabled and the poor" for "a foul man like Chessman." Brown thinks he has lost Dutton's respect.
+    n: '[[w.rarick-california-rising]], 176 and nn. 78, 79. To check: Sampling of correspondence, EGB Papers, carton 209, folders 1 and 11, EGB Papers, Bancroft Library (cited by [[w.rarick-california-rising]], 176 n.78); Frederick Dutton oral history, 117-121 (cited by [[w.rarick-california-rising]], 176 n.79a); Edmund G. Brown oral history, "Years of Growth," 283-284, 301-302, 395-398 (cited by [[w.rarick-california-rising]], 176 n.79b). Names: Brown, Dutton, Chessman.'
+    gloss:
+      title: Later account
+      text:
+        - 'Dutton (oral history): Brown had won big in 1958 and made a great record in 1959, and was thought of as a possible President; "Chessman splattered all that" ([[w.rarick-california-rising]], 176).'
+    tags: [state:ca, name:brown-edmund-g, name:dutton-frederick-g, name:chessman-caryl]
+  - id: cal.1960-05.elections-1960-nomination-11
+    when: May
+    date: 1960-05
+    place: california
+    thread: elections-1960-nomination
+    also: [elections-1960-kennedy, california]
+    c: 'California. Brown keeps letting on that Kennedy is his man and hints at it at a news conference. Dutton in a memo: "a serious mis-timing, if not mistake"; "You will lose an appreciable amount of effectiveness with your own delegation."'
+    n: '[[w.rarick-california-rising]], 194 and nn. 45, 46. To check: Edmund G. Brown oral history, "Years of Growth," 283-284, 301-302, 395-398 (cited by [[w.rarick-california-rising]], 194 n.45); Fred Dutton to Brown, undated memorandum on his leaning to Kennedy, EGB Papers, Bancroft Library, carton 1000 (cited by [[w.rarick-california-rising]], 194 n.46). Names: Brown, Kennedy, Dutton. Check: the date of the news conference and of the memo, which is undated.'
+    tags: [state:ca, name:brown-edmund-g, name:kennedy-john-f, name:dutton-frederick-g]

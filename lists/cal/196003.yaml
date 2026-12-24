@@ -638,8 +638,14 @@ entries:
     when: Mar. 1
     date: '1960-03-01'
     thread: elections-1960-primaries
-    c: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. Names: Kennedy, Brown. Check: CQ, 363, says he announced it on Mar. 2.'
+    also: [california]
+    c: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.{1} On Mar. 2 he goes over California with Sorensen, declares himself satisfied and hours later announces he will skip its primary.{2}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.rarick-california-rising]], 193. Check: Rarick dates the announcement Mar. 2. Names: Kennedy, Brown. Check: CQ, 363, says he announced it on Mar. 2.'
+    src:
+      c: 7f939729
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 347: 1'
+        - 'w.rarick-california-rising 193: 2'
     tags: [name:kennedy-john-f, name:brown-edmund-g, state:ca]
   - id: cal.1960-03-01.elections-1960
     when: Mar. 1
@@ -940,6 +946,15 @@ entries:
     also: [france]
     c: Guinea leaves the franc zone and takes its own currency without prior contact with France; transfers stop.
     n: '[[w.ddf-1960]], I, no. 231, 713, 713 n.3. Made public: [[w.ddf-1960]] (1995). Check: the place, taken from the government''s capital.'
+  - id: cal.1960-03-01.california
+    when: Mar. 1
+    date: '1960-03-01'
+    place: sacramento
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: The *Sacramento Bee* gives Brown's bill to abolish the death penalty no more chance "than a mid-summer snowfall in the Sahara."
+    n: '[[w.rarick-california-rising]], 174 and n. 69. To check: "Senate Will Get Death Penalty Bill Tomorrow," Sacramento Bee, Mar. 1, 1960, 1 (cited by [[w.rarick-california-rising]], 174 n.69). Names: Brown.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1960-03-02.latin-america-trip
     when: Mar. 2
     date: '1960-03-02'
@@ -965,19 +980,20 @@ entries:
     when: Mar. 2
     date: '1960-03-02'
     place: california
-    thread: crime-and-hijacking-chessman
-    also: [states-and-cities]
-    c: The California Legislature in special session, on Brown's proclamation.{2} His message asks it to abolish the death penalty.{3}
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: The California Legislature in special session, on Brown's proclamation.{2} His message asks it to abolish the death penalty.{3} State Sen. Fred Farr, a former legal aid lawyer, introduces the bill, to abolish the penalty and commute the sentence of every man on death row.{4}
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[*Journal of the Senate*, 1960 Second Extraordinary Session, 2–6](https://archive.org/details/jour1960cali/page/n833) (the proclamation and message). [[w.cq-weekly-report]], Mar. 4, 1960, 363. See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Brown.'
+    n: '[*Journal of the Senate*, 1960 Second Extraordinary Session, 2–6](https://archive.org/details/jour1960cali/page/n833) (the proclamation and message). [[w.cq-weekly-report]], Mar. 4, 1960, 363. [[w.rarick-california-rising]], 174 and n. 65. See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Brown, Farr.'
     src:
-      c: 9312f9cc
+      c: 1e2404d3
       rows:
         - 'https://archive.org/details/jour1960cali/page/n833: 2, 3'
         - 'w.cq-weekly-report Mar. 4, 1960, 363: 3'
-    tags: [state:ca, name:brown-edmund-g, a:place:california]
+        - 'w.rarick-california-rising 174 and n. 65: 2, 3, 4'
+    tags: [state:ca, name:brown-edmund-g, a:place:california, name:fred-farr]
     time_range:
       - 1960-03-02T22:00Z
       - 1960-03-03T01:00Z
@@ -5719,6 +5735,15 @@ entries:
     c: 'The note: a catalogue of measures to make the Soviets negotiate, approved in principle, each needing a government decision: strengthening tripartite forces; a counter-offensive beyond Berlin, such as closing the Strait of Gibraltar and the Turkish straits and barring Soviet ships from allied ports; action on the autobahn or air corridors. The aim: to face Moscow with imminent general war. Live Oak, military, meets serious political, economic and psychological obstacles; a French-proposed politico-military group found no favor in Washington or London.'
     n: '[[w.ddf-1960]], I, no. 102, 246–247. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-03-08.berlin-and-vienna-3]]. Check: the place.'
     tags: [ok:fields-place]
+  - id: cal.1960-03-08.california
+    when: By Mar. 8
+    date: '1960-03-08'
+    place: sacramento
+    thread: california
+    also: [students]
+    c: California. The Legislature's Joint Budget Committee backs the Master Plan for Higher Education.
+    n: '[[w.rarick-california-rising]], 149 and n. 46. To check: "Legislature''s Joint Budget Committee Backs Plan for Higher Education," Sacramento Bee, Mar. 8, 1960, 6 (cited by [[w.rarick-california-rising]], 149 n.46b). Check: the day.'
+    tags: [state:ca]
   - id: cal.1960-03-09.sit-ins
     when: Mar. 9
     date: '1960-03-09'
@@ -6308,6 +6333,15 @@ entries:
     c: Maurine Neuberger says she will run for her husband's Senate seat in November.
     n: '[[w.cq-weekly-report]], Mar. 11, 1960, 414. Names: Maurine Neuberger.'
     tags: [name:neuberger-maurine-b, ok:fields-place]
+  - id: cal.1960-03-10.elections-1960-nomination
+    when: Mar. 10
+    date: '1960-03-10'
+    place: california
+    thread: elections-1960-nomination
+    also: [california]
+    c: California. Brown's office announces the delegation, "broadly based."
+    n: '[[w.rarick-california-rising]], 193 and n. 41. To check: Governor''s office press release on the delegation, EGB Papers, Bancroft Library, carton 431 (cited by [[w.rarick-california-rising]], 193 n.41). Names: Brown. Check: the words of the release.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1960-03-11.elections-1960-primaries
     when: Mar. 11
     date: '1960-03-11'
@@ -6640,11 +6674,16 @@ entries:
     when: Mar. 10
     date: '1960-03-10'
     place: california
-    thread: crime-and-hijacking-chessman
-    also: [states-and-cities]
-    c: The State Senate's Judiciary Committee holds the abolition bill, 8–7 (Check the date and the vote). The special session adjourns.
-    n: '[*Journal of the Senate*, 1960 Second Extraordinary Session, 15–17](https://archive.org/details/jour1960cali/page/n846) (adjournment). See [[cal.1960-02-19.crime-and-hijacking-ca]].'
-    tags: [state:ca]
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: 'The State Senate''s Judiciary Committee holds the abolition bill, 8–7 (Check the date and the vote). The special session adjourns.{1} The committee heard it Mar. 9, 400 in the gallery and thousands watching public television, the testimony running 16 hours to 1 a.m.; Farr cut it to a three-year moratorium, and six Democrats joined two Republicans against it. Poole later: Democrats held the vote close to let Brown down easily.{2}'
+    n: '[*Journal of the Senate*, 1960 Second Extraordinary Session, 15–17](https://archive.org/details/jour1960cali/page/n846) (adjournment). [[w.rarick-california-rising]], 174 and nn. 69-71. See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Farr, Poole, Brown.'
+    src:
+      c: 9ffd8dfc
+      rows:
+        - 'https://archive.org/details/jour1960cali/page/n846: 1'
+        - 'w.rarick-california-rising 174 and nn. 69-71: 1, 2'
+    tags: [state:ca, name:fred-farr, name:cecil-poole, name:brown-edmund-g]
     time_range:
       - 1960-03-10T17:00Z
       - 1960-03-11T01:00Z
@@ -12928,6 +12967,15 @@ entries:
     n: '[[w.ddf-1960]], I, no. 118, 288–89 (telegram 1475–1477, Mar. 18, priority: Parodi received about 5.30 p.m., the talk three quarters of an hour; the original by bag, 289 n.1). Made public: [[w.ddf-1960]] (1995). Names: Parodi, Mohammed V, Hassan, de Gaulle. The order: after [[cal.1960-03-18.africa-3]], the letter it hands over.'
     tags: [name:alexandre-parodi, name:mohammed-v, name:hassan-ii, name:de-gaulle-charles]
     time_zone: Africa/Casablanca
+  - id: cal.1960-03-18.california
+    when: Mar. 18
+    date: '1960-03-18'
+    place: berkeley
+    thread: california
+    also: [students]
+    c: 'California. McHenry to Kerr: the stability sought cannot be had if each biennium brings revisionists to alter the colleges'' assigned functions; no legislature binds its successor, so a compromise may be the best; enlist the governor, whose silence has caused much of the wrangling. He muses on calling the plan "The Organic Act of California Higher Education."'
+    n: '[[w.rarick-california-rising]], 150-151 and nn. 49, 54. To check: Memorandum from Dean McHenry to Clark Kerr, UC President''s Papers, series 5, box 5, folder 1 (cited by [[w.rarick-california-rising]], 150 n.49). Names: McHenry, Kerr, Brown. Check: the place.'
+    tags: [state:ca, name:dean-mchenry, name:kerr-clark, name:brown-edmund-g]
   - id: cal.1960-03-19.testing
     when: Mar. 19
     date: '1960-03-19'
@@ -13773,6 +13821,15 @@ entries:
       rows:
         - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+  - id: cal.1960-03-20.california
+    when: By Mar. 20
+    date: '1960-03-20'
+    place: sacramento
+    thread: california
+    also: [students]
+    c: 'California. Grunsky, a rural Republican chairing the State Senate''s Education Committee, introduces the academics'' Master Plan bill with the colleges'' constitutional independence; George Miller Jr. rallies the votes to kill it for his own bill without most of the constitutional provisions. Miller to Dumke of the state colleges: "We''re never going to do it."'
+    n: '[[w.rarick-california-rising]], 149-150 and nn. 46, 53. To check: Glenn Dumke oral history, 20 (cited by [[w.rarick-california-rising]], 149 n.46a); "Legislature''s Joint Budget Committee Backs Plan for Higher Education," Sacramento Bee, Mar. 8, 1960, 6 (cited by [[w.rarick-california-rising]], 149 n.46b); "Solons Dislike Mixing School Plan, Constitution," Sacramento Bee, Mar. 20, 1960, 1 (cited by [[w.rarick-california-rising]], 150 n.53). Names: Grunsky, Miller, Dumke. Check: the days.'
+    tags: [state:ca, name:donald-grunsky, name:george-miller-jr, name:glenn-dumke]
   - id: cal.1960-03-21.africa
     when: Mar. 21–22
     date: '1960-03-21'
@@ -16250,6 +16307,15 @@ entries:
     c: 'AFL-CIO Committee on Political Education scorecard: Johnson voted "right" on labor issues 45.9 percent of the time over 12 years.'
     n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2074. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
+  - id: cal.1960-03-23.california
+    when: Mar. 23
+    date: '1960-03-23'
+    place: sacramento
+    thread: california
+    also: [students]
+    c: California. In late March Brown calls Kerr and the other academic players to his office; Miller tells them the constitutional provisions are dead, and Brown suggests all agree on a statute. "As soon as George committed himself, I knew that was the end of it," Kerr recalls. Brown states his support for the bill as it stands.
+    n: '[[w.rarick-california-rising]], 151 and nn. 55, 56. To check: Louis Heilbron oral history, 66-67 (cited by [[w.rarick-california-rising]], 151 n.55a); Clark Kerr, interview with Rarick, fall 1999 (cited by [[w.rarick-california-rising]], 151 n.55b); "Brown Endorses Key Education Plan," Sacramento Bee, Mar. 24, 1960 (cited by [[w.rarick-california-rising]], 151 n.56). Names: Brown, Kerr, Miller. Check: the day.'
+    tags: [state:ca, name:brown-edmund-g, name:kerr-clark, name:george-miller-jr]
   - id: cal.1960-03-24.africa
     when: Mar. 24
     date: '1960-03-24'
@@ -18825,6 +18891,15 @@ entries:
         - 'w.cq-weekly-report Jan. 22, 1960, iii: 2'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+  - id: cal.1960-03-27.california
+    when: By Mar. 27
+    date: '1960-03-27'
+    place: california
+    thread: california
+    also: [students]
+    c: California. Kerr, Simpson, the superintendent of public instruction, and the heads of the Regents and the Board of Education accept the statutory Master Plan in a written statement.
+    n: '[[w.rarick-california-rising]], 151 and n. 57. To check: San Francisco Chronicle, Mar. 27, 1960, 14 (cited by [[w.rarick-california-rising]], 151 n.57a); "Senate OK''s Master Plan for Colleges," San Francisco Chronicle, Mar. 30, 1960, 1 (cited by [[w.rarick-california-rising]], 151 n.57b). Names: Kerr, Simpson. Check: the day.'
+    tags: [state:ca, name:kerr-clark, name:roy-simpson]
   - id: cal.1960-03-28.testing
     when: Mar. 28–30
     date: '1960-03-28'
@@ -20172,6 +20247,15 @@ entries:
     c: 'Fred Lowey, a New York Republican, lunches with Robinson and finds he "would come on the Nixon band wagon," Nixon his second choice after Humphrey; for weeks, though he does not say so, Robinson has been moving toward Nixon. Lowey urges Nixon to meet him: "Robinson is more or less considered sort of a God up here."'
     n: '[[w.gellman-campaign-of-the-century]], 97. Names: Lowey, Robinson, Nixon, Humphrey.'
     tags: [name:fred-lowey, name:robinson-jackie, name:nixon-richard-m, name:humphrey-hubert-h]
+  - id: cal.1960-03-29.california
+    when: Mar. 29
+    date: '1960-03-29'
+    place: sacramento
+    thread: california
+    also: [students]
+    c: California. The State Senate passes the Master Plan bill, 36–1.
+    n: '[[w.rarick-california-rising]], 151 and n. 57. To check: San Francisco Chronicle, Mar. 27, 1960, 14 (cited by [[w.rarick-california-rising]], 151 n.57a); "Senate OK''s Master Plan for Colleges," San Francisco Chronicle, Mar. 30, 1960, 1 (cited by [[w.rarick-california-rising]], 151 n.57b). Check: the day.'
+    tags: [state:ca]
   - id: cal.1960-03-30.africa
     when: Mar. 30
     date: '1960-03-30'
@@ -22960,3 +23044,12 @@ entries:
     thread: states-and-cities
     c: Congress clears for the President the fiscal 1961 District of Columbia appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2135.'
+  - id: cal.1960-03-31.california
+    when: Mar. 31
+    date: '1960-03-31'
+    place: berkeley
+    thread: california
+    also: [students]
+    c: 'California. Kerr thanks Miller: "Some real progress has been made," but the "best solution" would have written the changes into the constitution, "Perhaps some other time."'
+    n: '[[w.rarick-california-rising]], 151 and n. 58. To check: Clark Kerr to George Miller Jr., UC President''s Papers, series 5, box 5, folder 1 (cited by [[w.rarick-california-rising]], 151 n.58). Names: Kerr, Miller. Check: the place.'
+    tags: [state:ca, name:kerr-clark, name:george-miller-jr]

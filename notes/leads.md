@@ -5702,3 +5702,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The first "dump Agnew" stories (p. 243) and the Spiro Agnew watch, sweat shirts, dolls and toys (p. 285): dated only to "later, as Vice-President" and "in time", no year. The reader of pp. 286 on, or the press.
 - Days not given: the Ware resignation and the Maryland Democrats' suit (p. 238, and the suit's court and outcome); Agnew's San Francisco war-plan claim and Cleaver remarks (pp. 254, 262); the Fort Worth speech (p. 250); Matsunaga's floor speech (p. 258); the Staunton statement and the third *Times* editorial (pp. 274-275). The Congressional Record, the *Times* and the Baltimore *Sun* would give them.
 - The *Times* items of Oct. 22 to Nov. 4 and Homan's Post story of Sept. 22 are registered as witnesses, not read.
+
+## Rarick, California Rising, pp. 1-6, 113-254 (b18-rarick-1, merged Dec. 24, 2026; notes/book-checks/rarick-california-rising.md)
+
+- Undated in the book, the oral histories to date them: Brown's "Damned attractive fellow" of Kennedy to Bart Lytton (p. 190); Ribicoff's question at a San Francisco dinner (p. 203); the stair-stepped water price with a surcharge on big landowners (p. 226); Abbott Goldberg on water and birth control (p. 227).
+- Sacramento, Bakersfield and San Francisco newspapers, Brown's diary, news conference transcripts and the UC and Brown papers named in the notes: not read (witness rows, `open`).
+- The day of the Master Plan special session's opening (1960): 1960 First Extraordinary Session journals.
+- The Journal of the Senate for the Mar. 9-10 vote on the abolition bill (cal.1960-03-10.crime-and-hijacking-chessman).
+- cal.1960-05-15.states-and-cities: whether the Western Governors' Conference met at Olympia or Bainbridge Island.
