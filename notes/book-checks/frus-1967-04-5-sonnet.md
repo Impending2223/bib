@@ -4,7 +4,7 @@ Copy: the full text with footnotes, `sources/frus-text/` as set out in the sessi
 
 ## Cites held up (C29)
 
-None of the 18 was cited in the calendar before. Cites added to entries already in: cal.1967-04-21.europe-and-the-alliance (XVI, 275 and 276, supporting); cal.1967-04-24.europe-and-the-alliance (XV, 211 n.2: Johnson's flight to Bonn, Apr. 23).
+None of the 18 was cited in the calendar before. Cites added to entries already in: cal.1967-04-21.europe-and-the-alliance (XVI, 275 and 276, supporting); cal.1967-04-24.europe-and-the-alliance (XV, 211 n.2: Johnson's flight to Bonn, Apr. 23). Merger: the Mar. 21 attempt on Imbert and Amiama's appointment (XXXII, 198) are told by cal.1967-04-07.latin-america-dominican-republic-6 and -7; the add for them was dropped, XXXII, 198 cited there, with Balaguer's concern added to -7.
 
 ## Notes on the sources (C30)
 

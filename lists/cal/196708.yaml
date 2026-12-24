@@ -5002,6 +5002,20 @@ entries:
       - 1967-08-22T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1967-08-22.intelligence
+    when: Aug. 22
+    date: '1967-08-22'
+    place: washington
+    thread: intelligence
+    c: At the 303 Committee, Helms mentions a limit, part not declassified, that has been the usual yardstick of a small-scale covert action.
+    n: 'Editorial Note, [FRUS 1964–68, XXXIII, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v33/d265) (by Trueheart''s memorandum of Aug. 24). Made public: FRUS 1964–68, XXXIII (2004). Names: Helms. Check: the place.'
+    tags: [name:helms-richard]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-08-22.middle-east
+          - cal.1967-08-22.vietnam
+        from: frus-1967-04-3-sonnet
   - id: cal.1967-08-23.opinion
     when: Aug. 23
     date: '1967-08-23'
@@ -5541,6 +5555,16 @@ entries:
     time_band: morning
     time_zone: America/New_York
     range_basis: record
+  - id: cal.1967-08-24.intelligence
+    when: Aug. 24
+    date: '1967-08-24'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967-08-22.intelligence
+    c: 'Trueheart of INR reviews how small covert operations are approved: 5412/2 requires Defense, State and a representative of the President for major ones, so 303 action is not always needed; the Agency has cleared some small proposals with regional assistant secretaries, or gone ahead on a chief of mission''s and station chief''s word, weighing political sensitivity as well as Helms''s limit, and lately takes most or all to the regional meetings. He proposes a change, in a memorandum meant for Kohler that is not forwarded.'
+    n: 'Editorial Note, [FRUS 1964–68, XXXIII, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v33/d265). Made public: FRUS 1964–68, XXXIII (2004). To check: Trueheart memorandum, Aug. 24, 1967, 303 Committee, July–Dec 1967, INR Files (cited by FRUS 1964–68, XXXIII, doc. 265). Names: Trueheart, Kohler, Helms.'
+    tags: [name:trueheart-william-c, name:kohler-foy-d, name:helms-richard]
   - id: cal.1967-08-25.black-nationalism
     when: Aug. 25
     date: '1967-08-25'

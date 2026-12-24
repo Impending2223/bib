@@ -4712,3 +4712,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - EKN 1398 (XVI, doc. 263): not found (`cal.1967-03-21.cyprus-3`).
 - Polansky of the Berlin mission (XV, doc. 204; `cal.1967-03-17.west-germany`): first name not given; perhaps Sol Polansky.
 - The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
+
+## FRUS documents of Apr. 1-6, 1967 (frus-1967-04-1, Dec. 24, 2026)
+
+- XXXIV, doc. 286: the day Title X was enacted is not given; whether the six points come from the July 13, 1968 circular ("Ibid."): Check on `cal.1968-07-13.foreign-aid`.
+- V, doc. 130: the discussion of China, NATO, Cyprus and Iran is not printed; Goodpaster's memorandum is in the Johnson Library, NSF, Name File, Eisenhower.
+- XXXIII, doc. 175: Bator's notes on the White House staff are in XXXIII, doc. 118, part III.
+- XXXIII, doc. 174: a minor administrative matter is not printed.
+- The run's other documents: the unprinted records behind "To check:" in the entries (Saigon 22404 and 25837, Prague, Warsaw, Baghdad, Rawalpindi, Jidda and Cairo telegrams, Talbot's letter of Mar. 31, not found, among them), each in the witness registry; none read.

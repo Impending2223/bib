@@ -300,7 +300,7 @@ ops:
       place: washington
       time: '1967-04-21T19:30:00Z'
       time_zone: America/New_York
-      c: 'Bator to Johnson, 2:30 p.m.: Rostow having told him of it, Bator, though hating to miss the trip, had better stay behind from Sunday to Wednesday, with the Kennedy Round, liquidity, the trilaterals and non-proliferation coming to a head. On Kiesinger: "you are three times his size—and that he knows it"; he knows Erhard was close to Johnson, and, with that and "the Nazi business," is deeply insecure. A congenial approach could make him a more reliable friend without misleading him that he has any claim.'
+      c: 'Bator to Johnson, 2:30 p.m.: Rostow having spoken to Johnson of it, Bator, though hating to miss the trip, had better stay behind from Sunday to Wednesday, with the Kennedy Round, liquidity, the trilaterals and non-proliferation coming to a head. On Kiesinger: "you are three times his size—and that he knows it"; he knows Erhard was close to Johnson, and, with that and "the Nazi business," is deeply insecure. A congenial approach could make him a more reliable friend without misleading him that he has any claim.'
       n: 'Bator, "Your Trip to Germany," [FRUS 1964–68, XV, doc. 211](https://history.state.gov/historicaldocuments/frus1964-68v15/d211) (n.3, Kiesinger had been a member of a Nazi youth organization). Made public: FRUS 1964–68, XV (1999). Names: Bator, Johnson, Rostow, Kiesinger, Erhard.'
       tags:
       - name:bator-francis-m
@@ -337,13 +337,19 @@ ops:
       also:
       - europe-and-the-alliance
       place: athens
+      follows:
+      - cal.1967-04-21.europe-and-the-alliance
+      time_range:
+      - '1967-04-21T17:00Z'
+      - '1967-04-21T20:00Z'
+      time_band: evening
+      time_zone: Europe/Athens
       c: 'King Constantine, "blazingly angry," tells Talbot that neither he nor the generals control the army tonight: "Incredibly stupid ultra-rightwing bastards, having gained control of tanks, have brought disaster to Greece." The government he swore in was forced on him after five hours with the coup leaders, his sole concession a civilian head. He thinks Spandidakis knew of the plan and joined three officers. He thought of shooting them at the swearing-in, useless with tanks around the Palace.'
       n: 'Talbot from Athens, 2030Z, "Flash; Limdis," [FRUS 1964–68, XVI, doc. 275](https://history.state.gov/historicaldocuments/frus1964-68v16/d275) (paras. 1–2; n.1, Rostow forwarded the substance to Johnson at 6:30 p.m.; n.2, the King''s fuller account to Talbot, telegram of Apr. 22). Made public: FRUS 1964–68, XVI (2000). To check: telegrams 4767, Apr. 21, and 4794, Apr. 22, from Athens. See [[cal.1967-04-21.europe-and-the-alliance]]. Names: Constantine, Talbot, Spandidakis.'
       tags:
       - name:constantine-ii
       - name:talbot-phillips
       - name:grigorios-spandidakis
-      - ok:fields-time
 - add:
     entry:
       id: cal.1967-04-21.greece-2
@@ -353,8 +359,13 @@ ops:
       also:
       - europe-and-the-alliance
       place: athens
+      time_range:
+      - '1967-04-21T17:00Z'
+      - '1967-04-21T20:00Z'
+      time_band: evening
+      time_zone: Europe/Athens
       part_of: cal.1967-04-21.greece
-      c: The King, unsure what comes next, asks how fast helicopters could reach Tatoi to evacuate his family, and whether U.S. Marines could land to help him and the generals regain the army, which he thinks would not fire on them; asks Talbot to press the new government to keep order, protect the arrested and obey him, saying America holds him responsible for it. At his request emergency communications with Tatoi are arranged; Talbot asks that the King's comments be held closely.
+      c: The King, unsure what comes next, asks how fast helicopters could reach Tatoi to evacuate his family, and whether U.S. Marines could land to help him and the generals regain the army, which he thinks would not fire on them; asks Talbot to press the new government to keep order, protect the arrested and obey him, saying the United States will hold the King responsible for the government''s acts and the government responsible to him. At his request emergency communications with Tatoi are arranged; Talbot asks that the King's comments be held closely.
       n: '[FRUS 1964–68, XVI, doc. 275](https://history.state.gov/historicaldocuments/frus1964-68v16/d275) (paras. 3–5, 7). Made public: FRUS 1964–68, XVI (2000). See [[cal.1967-04-21.greece]]. Names: Constantine, Talbot.'
       tags:
       - name:constantine-ii
@@ -368,6 +379,11 @@ ops:
       also:
       - europe-and-the-alliance
       place: athens
+      time_range:
+      - '1967-04-21T17:00Z'
+      - '1967-04-21T20:00Z'
+      time_band: evening
+      time_zone: Europe/Athens
       part_of: cal.1967-04-21.greece
       c: 'Talbot has seen Spandidakis and Farmakis, now his aide, and has an immediate appointment with the new Prime Minister. He will say he speaks on instructions: the government is to keep order, open communications for stranded Americans and restore normal life quickly, and, with all force, protect detainees from physical harm; the United States, which gives Greece much aid, will watch minutely and supports the King as Chief of State.'
       n: '[FRUS 1964–68, XVI, doc. 275](https://history.state.gov/historicaldocuments/frus1964-68v16/d275) (para. 6). Made public: FRUS 1964–68, XVI (2000). See [[cal.1967-04-21.greece]]. Names: Talbot, Spandidakis, Farmakis, Constantine.'
@@ -387,8 +403,9 @@ ops:
       place: washington
       follows:
       - cal.1967-04-21.greece
+      - cal.1967-04-21.greece-4
       c: 'State approves Talbot''s approach, estimates American helicopters could evacuate the royal family within 36 hours of a request, and tells him to disabuse the King of any notion of American military intervention. It is "alarmed" by the King''s tenor: "Admittedly he is not calling all the shots" but riding herd on this faction would not seem to hold nearly the dangers of an Aspida-type military team.'
-      n: '[FRUS 1964–68, XVI, doc. 276](https://history.state.gov/historicaldocuments/frus1964-68v16/d276) (n.2, telegram 180319, not printed). Made public: FRUS 1964–68, XVI (2000). To check: telegram 180319 to Athens, Apr. 21, 1967. See [[cal.1967-04-21.greece]]. Names: Talbot, Constantine. Check: the hour, the telegram answering Talbot''s of 2030Z.'
+      n: '[FRUS 1964–68, XVI, doc. 276](https://history.state.gov/historicaldocuments/frus1964-68v16/d276) (n.2, telegram 180319, not printed). Made public: FRUS 1964–68, XVI (2000). To check: telegram 180319 to Athens, Apr. 21, 1967. See [[cal.1967-04-21.greece]]. The order: after [[cal.1967-04-21.greece-4]], the telegram answering one received in Washington at 3:59 p.m. (20:59Z), after the call of 2000Z ([FRUS 1964–68, XVI, doc. 275](https://history.state.gov/historicaldocuments/frus1964-68v16/d275), n.1). Names: Talbot, Constantine. Check: the hour, the telegram answering Talbot''s of 2030Z.'
       tags:
       - name:talbot-phillips
       - name:constantine-ii
@@ -480,18 +497,18 @@ ops:
       c: 'At State, Lemberger, Gruber and Zundritsch with Leddy, Douglas MacArthur II, Stoessel, Kotschnig, McKisson, Kranich, Stabler and Foley. Gruber: economic necessity, not a love affair, drives Austria to the EEC; industry must specialize, in machine tools say, and needs markets; EEC barriers hurt industry and farming, and political troubles follow economic ones. Neutrality forbids membership, so Austria seeks an affiliation, which the Soviets dislike; since Klaus''s Mar. 20–21 Moscow visit they understand Austria''s needs better, and they suggest trade agreements with the Six instead.'
       n: 'Memorandum of conversation, drafted by Foley on Apr. 25, [FRUS 1964–68, XVII, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v17/d200) (n.2, the Klaus visit). Made public: FRUS 1964–68, XVII (1996). Names: Lemberger, Gruber, Zundritsch, Leddy, MacArthur, Stoessel, Kotschnig, McKisson, Kranich, Stabler, Foley, Klaus.'
       tags:
-      - name:ernst-lemberger
-      - name:karl-gruber
+      - name:lemberger-ernst
+      - name:gruber-karl
       - name:otto-zundritsch
       - name:leddy-john-m
       - name:macarthur-douglas-ii
       - name:stoessel-walter-j-jr
       - name:kotschnig-walter-m
-      - name:robert-m-mckisson
-      - name:robert-h-kranich
+      - name:mckisson-robert-m
+      - name:kranich-robert-h
       - name:stabler-wells
       - name:arthur-d-foley
-      - name:chancellor-klaus
+      - name:klaus-josef
 - add:
     entry:
       id: cal.1967-04-21.austria-2
@@ -505,7 +522,7 @@ ops:
       c: 'Gruber: the Soviets have a long paper with a factory-by-factory case and will do nothing dramatic; in his own view they must one day recognize the Common Market; never an official blessing, the answer a title they can accept. EFTA was always a means to negotiate with the Six; France, a State Treaty signer, has helped with the Soviets. Trade with the Six grew only in the boom; Kennedy Round and trade agreements would not be enough. About half of trade is with the Common Market, 15 percent with the East, 17 with EFTA. Britain will get enough support to enter, after long negotiations. Trade unions now support an arrangement.'
       n: '[FRUS 1964–68, XVII, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v17/d200) (answers to Leddy and MacArthur). Made public: FRUS 1964–68, XVII (1996). See [[cal.1967-04-21.austria]]. Names: Gruber, Leddy, MacArthur.'
       tags:
-      - name:karl-gruber
+      - name:gruber-karl
       - name:leddy-john-m
       - name:macarthur-douglas-ii
 - add:
@@ -523,7 +540,7 @@ ops:
       tags:
       - name:leddy-john-m
       - name:macarthur-douglas-ii
-      - name:karl-gruber
+      - name:gruber-karl
       - name:stabler-wells
 - add:
     entry:
@@ -554,7 +571,7 @@ ops:
       time: '1967-04-21T22:34:00Z'
       time_zone: America/New_York
       part_of: cal.1967-04-21.lebanon
-      c: 'State asks the embassy''s analysis: will responsible leaders let the drift get out of hand; is the power structure threatened, the alternatives and their effect on American interests; will those who gained most from private enterprise refuse more control of their wealth as insurance against extremism; would news of a "massive Soviet aid offer" Helou spoke of help or hurt the moderates, and the projects and Soviet-bloc influence be accepted?'
+      c: 'State asks the embassy''s analysis: will responsible leaders let the drift get out of hand; is the power structure threatened, the alternatives and their effect on American interests; will those who gained most from private enterprise refuse more control of their wealth as insurance against extremism; would news of a "massive Soviet aid offer" Helou spoke of help or hurt the moderates, what would Soviet projects, if carried out, do politically, and would the power structure accept significant Soviet-bloc influence?'
       n: '[FRUS 1964–68, XVIII, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v18/d411) (para. 3). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1967-04-21.lebanon]]. Names: Helou.'
       tags:
       - name:helou-charles
@@ -623,7 +640,7 @@ ops:
       date: '1967-04-21'
       thread: tunisia
       place: washington
-      c: 'Rostow to Johnson: Bourguiba''s recovery is likely to be complete, but he needs long rest; his doctors and Tunisia''s top officials hope Johnson will suggest putting off the June visit, already delayed nine months, though Bourguiba, anxious to see Johnson, may try to come anyway. A fall visit would suit Washington; State tentatively weighs a State visit in late September, not to be named in the letter. Send the letter before Johnson sees Bourguiba Jr. at next week''s funeral: he has informally asked help to slow his father down. The recommendation approved.'
+      c: 'Rostow to Johnson: Bourguiba''s recovery is likely to be complete, but he needs long rest; his doctors, who have not yet told him he must put it off, and Tunisia''s top officials hope Johnson will suggest putting off the June visit, already delayed nine months, though Bourguiba, anxious to see Johnson, may try to come anyway. A fall visit would suit Washington; State tentatively weighs a State visit in late September, not to be named in the letter. Send the letter before Johnson sees Bourguiba Jr. at next week''s funeral: he has informally asked help to slow his father down. The recommendation approved.'
       n: 'Rostow, "Letter to President Bourguiba," [FRUS 1964–68, XXIV, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v24/d171) (the message attached, not printed; n.3, approval indicated). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1967-03-15.tunisia]]. Names: Rostow, Johnson, Bourguiba, Bourguiba Jr.'
       tags:
       - name:rostow-walt-w
@@ -800,6 +817,8 @@ ops:
       also:
       - britain
       place: washington
+      follows:
+      - cal.1967-04-21.britain
       part_of: cal.1967-04-21.australia-new-zealand
       c: 'Hasluck: Indonesia''s change cannot be counted on; a threat to Thailand would remain after a good Vietnam outcome, with others in east Burma, southern Thailand and elsewhere. Holyoake asks if Cambodia is another; Rusk: not serious for now. Both have sent Brown messages, Rusk''s against significant cuts during Vietnam and most strongly against any announcement. Rusk speculates Britain wants to avoid any engagement with China; all see hopes of entering Europe among the motives.'
       n: '[FRUS 1964–68, XXVII, doc. 22](https://history.state.gov/historicaldocuments/frus1964-68v27/d22) (Rusk''s message to Brown). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-04-21.australia-new-zealand]]; [[cal.1967-04-21.britain]]. Names: Hasluck, Holyoake, Rusk, George Brown.'
@@ -818,7 +837,7 @@ ops:
       - britain
       place: washington
       part_of: cal.1967-04-21.australia-new-zealand
-      c: 'Hasluck: Britain has seemed devious for long, and Brown''s account may be a planned handling of America, Australia and New Zealand. Rusk asks if Brown was seeking economic help to carry on; none volunteered, though "rather wryly" he could help if British forces went to Vietnam. Hasluck: British planning may be too far gone for it. Kitchen: any such aid, on which thought had been given, would be plainly a subsidy; the agitation likely tied to the London elections and White Paper defections. Only concrete step: Australian planners to counter any mobile concept.'
+      c: 'Hasluck: Britain has seemed devious for long, and Brown''s account may be a planned handling of America, Australia and New Zealand. Rusk asks if Brown was seeking economic help to carry on; none volunteered, though "rather wryly" Washington could help if British forces went to Vietnam. Hasluck: British planning may be too far gone for it. Kitchen: any such aid, on which thought had been given, would be plainly a subsidy; the agitation likely tied to the London elections and White Paper defections. Only concrete step: Australian planners to counter any mobile concept.'
       n: '[FRUS 1964–68, XXVII, doc. 22](https://history.state.gov/historicaldocuments/frus1964-68v27/d22). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-04-21.australia-new-zealand]]. Names: Hasluck, George Brown, Rusk, Kitchen.'
       tags:
       - name:hasluck-paul-m-c
@@ -1033,28 +1052,13 @@ ops:
       - name:mao-zedong
 - add:
     entry:
-      id: cal.1967-03-21.latin-america-dominican-republic
-      when: Mar. 21
-      date: '1967-03-21'
-      thread: latin-america-dominican-republic
-      place: santo-domingo
-      c: An attempt to assassinate Antonio Imbert in the Dominican Republic. Balaguer, deeply concerned by it and the charges of "Trujillista" influence it reinforced, makes Amiama Tió, the only other survivor of the team that killed Trujillo, Interior Minister to investigate.
-      n: '[FRUS 1964–68, XXXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v32/d198) (Bowdler to Rostow, Apr. 21). Made public: FRUS 1964–68, XXXII (2005). Names: Imbert, Balaguer, Amiama Tió. Check: the day of the appointment; the place.'
-      tags:
-      - name:imbert-barrera-antonio
-      - name:balaguer-joaquin-videla
-      - name:luis-amiama-tio
-- add:
-    entry:
       id: cal.1967-04-21.latin-america-dominican-republic
       when: Apr. 21
       date: '1967-04-21'
       thread: latin-america-dominican-republic
       place: washington
-      follows:
-      - cal.1967-03-21.latin-america-dominican-republic
       c: 'Bowdler to Rostow: Crimmins, by cable of Apr. 11, finds the Imbert attempt has made a new, perhaps the most fluid, political-military situation since Balaguer took office. Balaguer has handled it well and his hold on the armed forces and government is not threatened, but it has set off realignment by his opponents that needs watching. It came amid growing fear of "Trujillista" influence in the government.'
-      n: 'Bowdler, "Political Situation in the DR," [FRUS 1964–68, XXXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v32/d198) (n.2, telegram 3115 from Santo Domingo, not printed). Made public: FRUS 1964–68, XXXII (2005). To check: telegram 3115 from Santo Domingo, Apr. 11, 1967. See [[cal.1967-03-21.latin-america-dominican-republic]]. Names: Bowdler, Rostow, Crimmins, Imbert, Balaguer.'
+      n: 'Bowdler, "Political Situation in the DR," [FRUS 1964–68, XXXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v32/d198) (n.2, telegram 3115 from Santo Domingo, not printed). Made public: FRUS 1964–68, XXXII (2005). To check: telegram 3115 from Santo Domingo, Apr. 11, 1967. See [[cal.1967-04-07.latin-america-dominican-republic-6]]. Names: Bowdler, Rostow, Crimmins, Imbert, Balaguer.'
       tags:
       - name:bowdler-william-g
       - name:rostow-walt-w
@@ -1072,7 +1076,7 @@ ops:
       c: 'Amiama pushes the inquiry hard but also presses Balaguer to shed Trujillista elements, how far unclear, with PRD support; the PRD uses him to build an anti-Trujillista front. The inquiry pointing to the San Isidro air base, Defense Minister Pérez''s cooperation and changes forced in the police and military household have made the military edgy, the first time since the inauguration. All turns on Amiama''s aims: solving the attack is well; using Balaguer''s enemies for a housecleaning could bring trouble.'
       n: '[FRUS 1964–68, XXXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v32/d198). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1967-04-21.latin-america-dominican-republic]]. Names: Amiama Tió, Balaguer, Pérez y Pérez.'
       tags:
-      - name:luis-amiama-tio
+      - name:amiama-tio-luis
       - name:balaguer-joaquin-videla
       - name:enrique-perez-y-perez
 - to-check:
@@ -1080,12 +1084,20 @@ ops:
     add: '[[w.mcghee-at-the-creation-of]], 220–223 (cited by FRUS 1964–68, XV, doc. 211 n.2)'
 - cite:
     id: cal.1967-04-21.europe-and-the-alliance
-    item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XVI, doc. 275](https://history.state.gov/historicaldocuments/frus1964-68v16/d275) (the King at Tatoi, that evening)'
+    item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XVI, doc. 275](https://history.state.gov/historicaldocuments/frus1964-68v16/d275) (the swearing-in under a civilian head)'
 - cite:
     id: cal.1967-04-21.europe-and-the-alliance
     item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XVI, doc. 276](https://history.state.gov/historicaldocuments/frus1964-68v16/d276) (the arrests; Kollias)'
 - add-words:
     id: cal.1967-04-24.europe-and-the-alliance
     after: Back in Washington Apr. 26.
-    words: He flew from Washington to Bonn on Apr. 23.
+    words: He had flown from Washington on Apr. 23.
     item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XV, doc. 211](https://history.state.gov/historicaldocuments/frus1964-68v15/d211) (n.2)'
+- cite:
+    id: cal.1967-04-07.latin-america-dominican-republic-6
+    item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XXXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v32/d198) (the Mar. 21 attempt; the Trujillista charges)'
+- add-words:
+    id: cal.1967-04-07.latin-america-dominican-republic-7
+    after: criticism mostly fell silent, for a time.
+    words: 'Bowdler, Apr. 21: Balaguer was deeply concerned by the attempt and the Trujillista charges it reinforced.'
+    item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XXXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v32/d198) (the concern; Amiama Tió made Interior Minister to investigate)'
