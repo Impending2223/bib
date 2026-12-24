@@ -5903,3 +5903,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - `cal.1965-01-20.european-community`: the New York Times international edition of Jan. 20, 1965 (XIII, 73), not read.
 - `cal.1965-02-01.middle-east-yemen`: telegram 304 from Taiz, Feb. 1 (XXI, 359 n.2), not read.
 
+
+## FRUS 1964-68, reading list 1965-02-3 (frus-1965-02-3-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-02-3-sonnet.md)
+
+### Foreign
+- Eshkol's letter to Johnson on the Jordan arms offer (XVIII, doc. 140, "see footnote 3, Document 137"): day not given in the documents read; perhaps the message of `cal.1965-02-05.jordan-10`. Look in XVIII, doc. 137 n.3. Entry `cal.1965-02-07.jordan-11`.
+- The handwritten "omit" and "not good point" marks on the memorandum of Humphrey's talk with Mansholt (VIII, doc. 276 nn.4-5): neither the hand nor the day is given. Herter Papers, box 14. Entry `cal.1965-02-09.trade-3`.
+- Erhard's letter to Johnson (XV, doc. 93; cited by doc. 94 n.2): day not given in this list. Entry `cal.1965-02-09.west-germany`.
+- The day of Burnham's meeting with Greenwood in London (XXXII, doc. 404 n.2): told in `cal.1965-02-03.latin-america-british-guiana` with a "Check:".
