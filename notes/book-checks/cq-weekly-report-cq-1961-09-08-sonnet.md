@@ -24,7 +24,7 @@ The list was made while rereading each page's text and image beside the lines wr
 |---|---|---|---|
 | 1553-55 | 1946-1958 | Passman's earlier primaries, votes of 1947 and 1952, his 1955 chairmanship and his 1958 suspension of hearings (the chairmanship rule is told in the line's gloss) | C10, outside the span (before Jan. 1, 1960) |
 | 1555 | 1900-1944 | Passman's birth, schooling, businesses founded and Navy service | C10, outside the span (before Jan. 1, 1960) |
-| 1555-56 | undated | Passman's marriage, holdings, net worth, daily calisthenics and dress (but for the dress in debate, told) | C10, private |
+| 1555-56 | undated | Passman's marriage, daily calisthenics and dress (but for the dress in debate, told); his holdings and net worth are told | C10, private |
 | ii, 1, 1539-1567 | - | masthead, running heads, cross-references to earlier pages | C10, covering papers |
 
 ## Leads

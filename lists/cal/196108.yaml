@@ -61,16 +61,17 @@ entries:
     date: '1961-08-01'
     place: washington
     thread: berlin-and-vienna
-    c: Congress authorizes the call-up of up to 250,000 reservists for a year, [75 Stat. 242](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg242-3.pdf).{1}
-    n: CQ Almanac 1961. [[w.sorensen-kennedy]], 627; [[w.sorensen-kennedy]], 627 (up to 250,000; some 158,000 called up; 300,000 more men before winter; 40,000 to Europe); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 154 (the authority granted); [[w.poole-joint-chiefs-of-staff]], 147; [[w.aapd-1961]], no. 232, 1001 n.3. See [[cal.1961-07-25.berlin-and-vienna]].
+    c: Congress authorizes the call-up of up to 250,000 reservists for a year, [75 Stat. 242](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg242-3.pdf).{1} The President signs it Aug. 1; the authority expires July 1, 1962.{2}
+    n: CQ Almanac 1961. [[w.sorensen-kennedy]], 627; [[w.sorensen-kennedy]], 627 (up to 250,000; some 158,000 called up; 300,000 more men before winter; 40,000 to Europe); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 154 (the authority granted); [[w.poole-joint-chiefs-of-staff]], 147; [[w.aapd-1961]], no. 232, 1001 n.3. [[w.cq-weekly-report]], Aug. 4, 1961, 1333. See [[cal.1961-07-25.berlin-and-vienna]].
     src:
-      c: 5c162bec
+      c: 3465d7f1
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg242-3.pdf: 1'
         - 'w.sorensen-kennedy 627: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 154: 1'
         - 'w.poole-joint-chiefs-of-staff 147: 1'
         - 'w.aapd-1961 no. 232, 1001 n.3: 1'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1333: 2, date'
     time_range:
       - 1961-08-01T13:00Z
       - 1961-08-01T21:00Z
@@ -330,8 +331,16 @@ entries:
     also: [west-germany, east-germany]
     follows:
       - cal.1961-07.berlin-and-vienna-4
-    c: East Berlin. The East German authorities clamp down on the Grenzgänger, the some 37,000 East Berliners working in West Berlin, taking away their identity cards and sending their wives to their employers to ask for their employment cards.
-    n: '[[w.survey-of-international-affairs]], 243.'
+    c: East Berlin.{2} The East German authorities clamp down on the Grenzgänger, the some 37,000 East Berliners working in West Berlin, taking away their identity cards and sending their wives to their employers to ask for their employment cards.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.survey-of-international-affairs]], 243; [[w.cq-weekly-report]], Aug. 4, 1961, 1333. Check: CQ (Aug. 4, 1961, 1333) has some 80,000 East Berliners working in West Berlin, pressed to give up their jobs there and work in the East.'
+    src:
+      c: 27cb46ba
+      rows:
+        - 'w.survey-of-international-affairs 243: 2, 3'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1333: 3'
   - id: cal.1961-08-01.europe-and-the-alliance
     when: Aug. 1
     date: '1961-08-01'
@@ -429,6 +438,172 @@ entries:
     c: Lemmer speaks in the same vein on the refugees at a press conference and in a radio interview on Aug. 1, on television on Aug. 6 and on radio again on Aug. 10.
     n: '[[w.aapd-1961]], no. 274, 1168 n.18. To check: DzD IV/6, 1458–1462, 1508–1510, 1530 f. (cited by [[w.aapd-1961]], no. 274, 1168 n.18). Names: Lemmer.'
     tags: [name:lemmer-ernst, ok:fields-place]
+  - id: cal.1961-08-01.defense-2
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: defense
+    also: [berlin-and-vienna, draft]
+    c: 'The Air Force alerts 71 units for "possible" callup: 64 Air National Guard and 7 Air Reserve, fighters, transports and reconnaissance planes, about 28,000 men and 750 aircraft.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333–1334.'
+  - id: cal.1961-08-01.defense-4
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: defense
+    also: [congress, berlin-and-vienna]
+    c: 'Senate Appropriations reports the Defense appropriation (H.R. 7851, S. Rept. 653): $46,848,000,000, $451 million net over the budget, $4.137 billion over the House; all $3,454,000,000 of the July 26 requests; $449 million for the B-70 ($220 million asked) and $525 million, unasked, for B-52s or B-58s.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1336.'
+  - id: cal.1961-08-01.defense-6
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: Senate Appropriations follows LeMay's recommendations on bombers almost exactly, views the B-70 cutback "with grave concern", doubts full dependence on untested missiles, and directs McNamara to give it before Jan. 1, 1962 a "firm program" for the B-70. It also loosens the House ban on advertising costs in contracts, excepting help-wanted notices, the search for scarce materials and sales of scrap or surplus, and asking McNamara to forbid advertising that pirates one contractor's staff for another, and urges austerity on high officers.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1336. Names: LeMay, McNamara.'
+    tags: [name:lemay-curtis-e, name:mcnamara-robert-s]
+  - id: cal.1961-08-01.defense-7
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'McNamara writes Proxmire: more than 700 B-52s and B-58s in the operational inventory at the end of fiscal 1966, and no need to decide before mid-1963 whether to keep the heavy bomber force beyond 1966.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1335. Names: McNamara, Proxmire.'
+    tags: [name:mcnamara-robert-s, name:proxmire-william]
+  - id: cal.1961-08-01.defense-8
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: defense
+    also: [congress, economy, transition-and-staff]
+    c: Budget Director David Bell tells the subcommittee budgeting and planning should move together over long periods and reflect a national security strategy, military and aid alike; he commends Defense's plan to budget five years ahead.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1361. Names: Bell.'
+    tags: [name:bell-david-e]
+  - id: cal.1961-08-01.defense-9
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: defense
+    also: [congress, europe-and-the-alliance]
+    part_of: cal.1961-08-01.defense-4
+    c: 'The July 26 requests as the committee approves them: $86 million for nuclear strike and air defense; $226 million for three combat-ready STRAC divisions; $150 million for Army forces in Europe; $170 million for the Army training base; $167 million for sealift and airlift; $107 million for transportation; $57 million for antisubmarine warfare; $139 million for other fleet capabilities; $171 million for tactical air power; $221 million for other readiness; procurement of weapons and equipment, Army $552 million, Navy $709 million, Marine Corps $67 million, Air Force $425 million; civil defense $207 million (shelters $169 million, warning and detection $25 million, research and development $13 million). The committee urges pressing the NATO allies to meet their commitments.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1336.'
+    aliases: [cal.1961-08-01.defense-5]
+  - id: cal.1961-08-01.foreign-aid
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: foreign-aid
+    also: [lobbying]
+    c: The President's aides brief the citizens' committee again; by now its members have held at least four meetings with administration officials, two with Kennedy.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1354–1355. Names: John Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-01.foreign-aid-2
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: foreign-aid
+    also: [congress, china]
+    c: 'House Foreign Affairs orders reported H.R. 8400, Morgan''s clean bill, 27–4 (Burleson, Chiperfield, Marguerite Church and Adair against), cutting $407 million of $4,763,000,000: $7.3 billion to borrow over five years, supporting assistance $481 million, military aid $1.8 billion, contingency $300 million; with a statement against seating Red China.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1366. Names: Adair, Burleson, Chiperfield, Marguerite Church, Morgan.'
+    tags: [name:morgan-thomas-e, name:burleson-omar-t, name:chiperfield-robert-b, name:church-marguerite-s, name:adair-e-ross]
+  - id: cal.1961-08-01.foreign-aid-3
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: foreign-aid
+    part_of: cal.1961-08-01.foreign-aid-2
+    c: 'The House committee''s figures, in millions: development grants 380; investment surveys 5; development research no sum, any economic aid money usable; international organizations 153.5; supporting assistance 481; contingency fund 300; military assistance 1,800, with $400 million of Defense supplies besides; administration 49 of 51; development loans $900 million borrowed from the Treasury in fiscal 1962 and $287 million of repayments, a revolving fund; $4,355.5 million. It requires aid to "give effect" to freedom of navigation and of persons to travel and work without discrimination by race or religion, as the 1960 Mutual Security Act did.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1366.'
+  - id: cal.1961-08-01.health
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: health
+    also: [congress]
+    c: 'Senate rejects cuts to the Labor–HEW bill: Proxmire''s $297 million, 22–67 (D 8–50, R 14–17); Bush''s $44,659,000 from NIH general research, 37–50 (D 11–46, R 26–4), and $25,900,000 from neurology and blindness, 25–58 (D 8–46, R 17–12).'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1341, 1374. Names: Bush, Proxmire.'
+    tags: [name:proxmire-william, name:bush-prescott-s]
+  - id: cal.1961-08-01.intelligence
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: intelligence
+    also: [transition-and-staff]
+    c: The White House announces that James J. Rowley, chief of the White House Secret Service detail, will succeed U.E. Baughman, chief since 1948, when Baughman retires Aug. 31; Gerald A. Behn replaces Rowley.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1367. Names: Baughman, Behn, Rowley.'
+    tags: [name:rowley-james-j, name:baughman-u-e, name:gerald-a-behn]
+  - id: cal.1961-08-01.jobs-and-wages
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: jobs-and-wages
+    also: [students, congress]
+    c: 'Senate Labor orders reported by voice S. 404: a Youth Conservation Corps growing to 150,000 in fiscal 1965, at $525 million a year, at $60 a month, with public service training; on-the-job training moved to S. 1991.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1364.'
+  - id: cal.1961-08-01.medicare
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: medicare
+    also: [congress, health]
+    c: 'Dr. Allan Butler of the Physicians Forum: the bill forbids interference in practice, and the AMA does not speak for all doctors, many afraid to differ. The Farm Bureau and four State medical societies and the Georgia nurses oppose it; the Machinists back it.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1365. Names: Allan Butler.'
+    tags: [name:allan-m-butler]
+  - id: cal.1961-08-01.republican-party-congress
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: republican-party-congress
+    also: [foreign-aid]
+    c: The House Republican Policy Committee backs long-range aid planning but opposes "bypassing the regular annual appropriation process" by five-year borrowing; the bill's supporters call it "absolutely essential".
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1366.'
+  - id: cal.1961-08-01.taiwan
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: taiwan
+    also: [china, united-nations, mongolia, mauritania]
+    c: Vice President Chen Cheng tells the National Press Club Nationalist China will use "every power" in the UN Charter to block seating Outer Mongolia; the Soviet Union has said it would veto Mauritania unless Mongolia is admitted too.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1367. Names: Chen Cheng.'
+    tags: [name:chen-cheng]
+  - id: cal.1961-08-01.transportation
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'House passes, by voice, H.R. 8102 extending the Federal Airport Act: $375 million in grants for five years to June 30, 1966, to be appropriated, not contracted; no terminal money but for safety. Derounian''s amendment keeps commercial projects off Nassau County, N.Y. (Mitchel field) without the county board; John Bell Williams''s limits the parking ban to cars; Harris manages it.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1336–1337. Names: Derounian, Harris, John Bell Williams.'
+    tags: [name:derounian-steven-b, name:williams-john-b, name:harris-oren]
+  - id: cal.1961-08-01.transportation-2
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'Senate Commerce reports S. 1703, the airport act extended five years with $375 million: keeping the administrator''s contract authority, which the House drops, and granting Hawaii with Puerto Rico and the Virgin Islands; Lausche dissents, wanting States and localities to pay more.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1337. Names: Lausche.'
+    tags: [name:lausche-frank-j]
+  - id: cal.1961-08-01.transportation-3
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: transportation
+    part_of: cal.1961-08-01.transportation
+    c: 'The House airport bill, H.R. 8102, divides $375 million for fiscal 1962–66: $332.5 million ($66.5 million a year) to the States and the District of Columbia, 75 percent by population and area, 25 percent at the administrator''s discretion; $7.5 million to Puerto Rico ($975,000 a year) and the Virgin Islands ($525,000); $35 million ($7 million a year) for general aviation airports. It requires landing aids, raises the federal share of high-intensity runway lighting from 50 to 75 percent, keeps 50–50 matching otherwise, requires owners to give the Government without cost the property rights for air control and weather areas, the program published each Jan. 1, and State money unobligated after two years returned to the discretionary fund.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1337.'
+  - id: cal.1961-08-02.taiwan
+    when: Aug. 1–2
+    date: '1961-08-01'
+    place: washington
+    thread: taiwan
+    also: [china, united-nations, mauritania]
+    c: 'After two days of talks with Chen Cheng, a communique: Kennedy pledges support for the Republic of China''s continued representation in the UN and reaffirms opposition to seating the Chinese Communists; both support Mauritania''s admission.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1367. Names: Chen Cheng, John Kennedy.'
+    tags: [name:kennedy-john-f, name:chen-cheng]
   - id: cal.1961-08-02.right-and-the-military
     when: Aug. 2
     date: '1961-08-02'
@@ -647,8 +822,21 @@ entries:
     also: [soviet-union, berlin-and-vienna]
     follows:
       - cal.1961-08-01.italy
-    c: 'Moscow. Fanfani and Khrushchev talk. As the Italians report it: Khrushchev genial but unshakeable in refusing any tie between West Germany and Berlin; a treaty with East Germany would end Western access rights; no reunification or self-determination; ready for a conference only on a peace treaty, and to discuss a federation of the two Germanies; no yielding on Germany''s eastern frontiers; after a separate treaty the Soviets will use force to stop unauthorized air access, and may "shoot first" against an airlift, having shot down a U-2 once. Fanfani says the Soviets are raising a threat of general war. Khrushchev says he is close to the position of Senators Mansfield and Fulbright but cannot agree with Kennedy: "He is too complicated, much more complicated than old Foster Dulles."'
-    n: '[[w.survey-of-international-affairs]], 243–44 and 244 n.1 (Corriere della Sera, Aug. 3, 4 and 5, 1961; the Sunday Telegraph''s Rome correspondent, Aug. 6; the Times'' Moscow correspondent, Aug. 7; Le Monde, citing Telesera, Aug. 8); [[w.aapd-1961]], no. 255, 1076–1077. [FRUS 1961–63, XIV, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v14/d96) (Couve reads the Moscow cable, Paris, Aug. 6: Khrushchev may "shoot first"; the U-2). [FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94) (Rusk, Paris, Aug. 5: the Italians'' account to the U.S. ambassador). [FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290) (Fanfani: "my talks from August 2 to 5 with Mr. Khrushchev"). Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-08-02.italy-2]]. Names: Fanfani, Khrushchev, Segni, Mansfield, Fulbright, Kennedy. Check: the days: Survey gives Aug. 1 arrival and two following days; FRUS has Aug. 2–5 and Aug. 3–5.'
+    c: 'Moscow.{3} Fanfani and Khrushchev talk.{4} As the Italians report it: Khrushchev genial but unshakeable in refusing any tie between West Germany and Berlin; a treaty with East Germany would end Western access rights; no reunification or self-determination; ready for a conference only on a peace treaty, and to discuss a federation of the two Germanies; no yielding on Germany''s eastern frontiers; after a separate treaty the Soviets will use force to stop unauthorized air access, and may "shoot first" against an airlift, having shot down a U-2 once. Fanfani says the Soviets are raising a threat of general war. Khrushchev says he is close to the position of Senators Mansfield and Fulbright but cannot agree with Kennedy: "He is too complicated, much more complicated than old Foster Dulles."{5} Fanfani: "We believe that there will be no war. A German peace treaty is necessary, and so are negotiations."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.survey-of-international-affairs]], 243–44 and 244 n.1 (Corriere della Sera, Aug. 3, 4 and 5, 1961; the Sunday Telegraph''s Rome correspondent, Aug. 6; the Times'' Moscow correspondent, Aug. 7; Le Monde, citing Telesera, Aug. 8); [[w.aapd-1961]], no. 255, 1076–1077. [FRUS 1961–63, XIV, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v14/d96) (Couve reads the Moscow cable, Paris, Aug. 6: Khrushchev may "shoot first"; the U-2). [FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94) (Rusk, Paris, Aug. 5: the Italians'' account to the U.S. ambassador). [FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290) (Fanfani: "my talks from August 2 to 5 with Mr. Khrushchev"). [[w.cq-weekly-report]], Aug. 4, 1961, 1333. Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-08-02.italy-2]]. Names: Fanfani, Khrushchev, Segni, Mansfield, Fulbright, Kennedy. Check: the days: Survey gives Aug. 1 arrival and two following days; FRUS has Aug. 2–5 and Aug. 3–5.'
+    src:
+      c: 4c25016b
+      rows:
+        - 'w.survey-of-international-affairs 243–44 and 244 n.1: ?'
+        - 'w.aapd-1961 no. 255, 1076–1077: 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d96: 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d94: 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d290: 3, 4, 5'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1333: 4, 2'
     tags: [name:fanfani-amintore, name:khrushchev-nikita-s, name:segni-antonio, name:mansfield-mike, name:fulbright-j-william, name:kennedy-john-f, a:place:moscow, a:polity:de, a:place:berlin, a:polity:ddr]
   - id: cal.1961-08-02.italy-2
     when: By Aug. 2
@@ -728,6 +916,132 @@ entries:
     c: 'Walther passes on Finletter''s account of McCloy''s talks with Khrushchev at Pitsunda on July 26–27, stormy and calm in turns: Khrushchev ready to guarantee West Berlin''s freedom and independence after a treaty, wishing only to pull the "rotten tooth" by treaty, not ultimatum; a test ban, he said, would not solve disarmament, rockets and nuclear arms being the chief weapons, air forces soon history and bases without military value.'
     n: '[[w.aapd-1961]], no. 274, 1170 n.38. Made public: [[w.aapd-1961]] (2018). To check: Walther''s telegrams nos. 766 and 768, VS-Bd. 3852 (700), VS-Bd. 3998 (302/II 8); FRUS 1961–63, XIV, docs. 84, 85 (cited by [[w.aapd-1961]], no. 274, 1170 n.38). Names: Walther, Finletter, McCloy, Khrushchev.'
     tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:mccloy-john-j, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1961-08-02.conservation
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: conservation
+    also: [congress, states-and-cities]
+    follows:
+      - cal.1961-08-02.conservation-2
+    c: House passes by voice H.R. 30, consent to the Northeastern Water and Related Land Resources Compact of six New England States and seven federal agencies, after rejecting, 139–261 (D 1–233, R 138–28), Baldwin's motion to make the federal members non-voting and accepting Clifford Davis's to strike $50,000 a year for expenses; Maine and Vermont have not ratified.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1338, 1376. Names: Baldwin, Davis.'
+    tags: [name:baldwin-john-f-jr, name:davis-clifford]
+  - id: cal.1961-08-02.conservation-2
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: conservation
+    also: [congress, states-and-cities]
+    c: 'Baldwin in the House: the compact gives the Federal Government a veto over the commission, even in State concerns, has made Maine and Vermont "back away" and would put "federal control at every stage"; Cramer joins him. Proponents: most New England members back it, and the State majority rule makes the veto mutual.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1338. Names: Baldwin, Cramer.'
+    tags: [name:baldwin-john-f-jr, name:cramer-william-c]
+  - id: cal.1961-08-02.conservation-3
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: conservation
+    part_of: cal.1961-08-02.conservation
+    c: The Northeastern compact's 13-member commission, one voting member from each of six New England States and seven federal departments and agencies, is to recommend changes in law and policy on water and land, collect data, plan projects and schedule development; all but internal decisions need majorities of both the State and the federal members; it takes effect when three States and the Federal Government ratify, all but Maine and Vermont having done so by Aug. 2.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1338.'
+  - id: cal.1961-08-02.defense-2
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: defense
+    also: [congress, berlin-and-vienna]
+    follows:
+      - cal.1961-08-02.defense-3
+    c: House passes S. 2311, 406–0 (D 239–0, R 167–0), completing action on the $958,570,000 authorization.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1334, 1376.'
+  - id: cal.1961-08-02.defense-3
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: defense
+    also: [congress, cuba, laos, vietnam, berlin-and-vienna]
+    c: 'House debate on the authorization. Arends: the buildup is no departure from basic strategy but supplements forces of "immeasurable destructive power"; Younger: the people are ahead of the President and want action in Cuba, Laos, Vietnam and Berlin.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1335. Names: Arends, Younger.'
+    tags: [name:arends-leslie-c, name:younger-jesse-a]
+  - id: cal.1961-08-02.farm
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'Farm conferees agree (H. Rept. 839): wheat cutbacks of 10 percent mandatory and 30 voluntary at 45 and 60 percent payments; wool act four years; PL 480 sales capped at $4.5 billion over three years; marketing orders widened but most major crops left out; loan limits raised; school milk five years.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1339–1340.'
+  - id: cal.1961-08-02.farm-2
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: farm
+    part_of: cal.1961-08-02.farm
+    c: 'Other terms of the conference report: a wheat grower may retire up to 40 percent of the allotment or 10 acres, and plant castor beans, sunflower, safflower, sesame or guar on diverted land instead of taking payment; the wool act runs to Mar. 31, 1966; surplus sales under Public Law 480 are also capped at $2.5 billion a year, dollar credit sales unchanged pending study; soil and water loans to nonprofit associations are limited to $1 million insured and $500,000 direct, land loans to individuals to $60,000, operating loans raised from $20,000 to $35,000 for seven years with one five-year renewal.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1339.'
+  - id: cal.1961-08-02.farm-3
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: farm
+    part_of: cal.1961-08-02.farm
+    c: 'The conference report also has: soil conservation districts may borrow $35,000 for equipment but not rent it to farmers; emergency loans are for natural disaster; school milk runs to June 30, 1967, the veterans'' and armed forces dairy programs to Dec. 31, 1964. Dropped: surplus food for prisons, the ban on drainage harming wildlife, the Senate''s restatement of policy on cooperatives, and its marketing-order changes on hatching eggs and tobacco.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1339.'
+  - id: cal.1961-08-02.health
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: health
+    also: [congress, welfare]
+    c: Senate rejects, 39–53 (D 11–49, R 28–4), Bush's cut of NIH to the $695 million HEW had asked of the Budget Bureau; it accepts by voice his ban on entertainment from NIH grants. It passes H.R. 7035 by voice, $5,161,380,000, and sends it to conference; Bush and Proxmire had urged the President's figures amid the defense buildup.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1341, 1375. Names: Bush, Proxmire.'
+    tags: [name:bush-prescott-s, name:proxmire-william]
+  - id: cal.1961-08-02.health-2
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: health
+    part_of: cal.1961-08-02.health
+    c: 'H.R. 7035 as the Senate passes it: Labor Department $679,829,000; Health, Education and Welfare $4,451,303,000; related agencies $26,186,000, $5,157,318,000 in all, with $4,062,000 of indefinite appropriations, $5,161,380,000; $833,923,000 over the House.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1341.'
+  - id: cal.1961-08-02.jobs-and-wages
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: jobs-and-wages
+    also: [economy]
+    c: 'Labor reports unemployment down to 5,140,000 in July from 5,580,000, the seasonally adjusted rate up to 6.9 percent from 6.8, at 6.8 or above eight months running; the labor force 645,000 smaller as teenagers left; long-term jobless 1,026,000 from 928,000; 88 of 150 major job centers over 6 percent. Goldberg: the hard core remains.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1367. Names: Goldberg.'
+    tags: [name:goldberg-arthur-j]
+  - id: cal.1961-08-02.medicare
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: medicare
+    also: [congress, health]
+    c: 'Larson of the American Medical Association: the bill would lower care by "compulsion, regulation and control" and be unpredictably but extremely expensive.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1365. Names: Larson.'
+    tags: [name:leonard-w-larson]
+  - id: cal.1961-08-02.medicare-2
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: medicare
+    also: [congress, health]
+    follows:
+      - cal.1961-08-02.medicare
+    c: Cecil King, the bill's sponsor, says the AMA statement shows "how far desperate men will go" and attacks things the bill does not contain.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1365. Names: King.'
+    tags: [name:king-cecil-r]
+  - id: cal.1961-08-02.school-aid
+    when: Aug. 2
+    date: '1961-08-02'
+    place: washington
+    thread: school-aid
+    also: [congress, health]
+    c: Dirksen offers, with Bridges, Kuchel and Jack Miller, three more years of the impacted-area aid laws (PL 815, 874), lapsed June 30, to the Labor–HEW bill. Mansfield's motion to table his germaneness question carries 57–37 (D 55–6, R 2–31); his motion to table Dirksen's recommittal carries 51–40 (D 49–8, R 2–32). Lausche says the area aid is being used to force a general school bill.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1341, 1375. Names: Bridges, Dirksen, Kuchel, Lausche, Mansfield, Jack Miller.'
+    tags: [name:dirksen-everett, name:bridges-henry-s, name:kuchel-thomas-h, name:miller-jack-r, name:mansfield-mike, name:lausche-frank-j]
   - id: cal.1961-08-03.crime-and-hijacking
     when: Aug. 3
     date: '1961-08-03'
@@ -812,13 +1126,14 @@ entries:
     date: '1961-08-03'
     thread: defense
     also: [congress, berlin-and-vienna]
-    c: The additional authorization for aircraft, missiles and naval vessels signed, [75 Stat. 243](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg243.pdf), passed unanimously in both houses.
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 68. See [[cal.1961-07-28.defense]].'
+    c: The additional authorization for aircraft, missiles and naval vessels signed, [75 Stat. 243](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg243.pdf), passed unanimously in both houses.{1}
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 68; [[w.cq-weekly-report]], Aug. 4, 1961, 1334. See [[cal.1961-07-28.defense]].'
     src:
       c: 3f522fdb
       rows:
-        - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg243.pdf: all'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 68: all'
+        - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg243.pdf: 1'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 68: 1'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1334: 1'
     tags: [name:kennedy-john-f]
     time_range:
       - 1961-08-03T13:00Z
@@ -1070,6 +1385,32 @@ entries:
     c: '*Le Figaro* writes on "the ''void'' of Aug. 15", that unrest may come again that day.'
     n: '[[w.aapd-1961]], no. 261, 1116 n.30 (the unrest, as Adenauer told Rusk, 1116). To check: "Le ''vide'' du 15 août", *Le Figaro*, Aug. 3, 1961, 1 (cited by [[w.aapd-1961]], no. 261, 1116 n.30).'
     tags: [polity:fr, ok:fields-place]
+  - id: cal.1961-08-03.defense-3
+    when: Aug. 3
+    date: '1961-08-03'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: Senate rejects, 4–87 (D 2–56, R 2–31), Proxmire's amendment to strike the $525 million for B-52s or B-58s from the Defense appropriation; it accepts by voice John J. Williams's to validate foreign-duty bonus pay to airmen on Texas Towers.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1335, 1375. Names: Proxmire, John J. Williams.'
+    tags: [name:proxmire-william, name:williams-john-j]
+  - id: cal.1961-08-03.defense-4
+    when: Aug. 3
+    date: '1961-08-03'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'Senate debate on the bombers. Robertson, the floor manager: the greatest crisis in the nation''s history; Proxmire: decide in mid-1963; Saltonstall: "We simply cannot choose to gamble"; Symington: McNamara, on the job a few months, should defer to the committees'' senior members; Stennis: manned bombers the chief deterrent for years.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1335–1336. Names: McNamara, Proxmire, Robertson, Saltonstall, Stennis, Symington.'
+    tags: [name:robertson-absalom-w, name:proxmire-william, name:saltonstall-leverett, name:symington-william-s, name:stennis-john-c, name:mcnamara-robert-s]
+  - id: cal.1961-08-03.foreign-aid-3
+    when: Aug. 3
+    date: '1961-08-03'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: As of Aug. 3, compromises on the borrowing authority are suggested, but the administration claims none acceptable.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1366.'
   - id: cal.1961-08-04.welfare
     when: Aug. 4
     date: '1961-08-04'
@@ -1124,12 +1465,13 @@ entries:
     place: washington
     thread: defense
     also: [congress, berlin-and-vienna]
-    c: 'The Senate passes the Defense appropriation, 85 to 0: more than $48.848 billion, with the whole $3.454 billion the President asked the week before.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 68. The Senate sat from noon to 5:34 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D435](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=433). Check: the day; the note cites the Record of Aug. 3. Conference and passage: [[cal.1961-08-10.defense]].'
+    c: 'The Senate passes the Defense appropriation, 85 to 0: more than $48.848 billion, with the whole $3.454 billion the President asked the week before.{1}'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 68; [[w.cq-weekly-report]], Aug. 4, 1961, 1335–1336. The Senate sat from noon to 5:34 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D435](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=433). Check: the day; the note cites the Record of Aug. 3. Conference and passage: [[cal.1961-08-10.defense]]. Check: CQ (Aug. 4, 1961, 1335) has the Senate''s total as $46,848,292,000, $4,137,187,000 over the House''s $42,711,105,000; the figure above reads $48.848 billion.'
     src:
       c: 194f38a1
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 68: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 68: 1'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1335–1336: 1'
     time_range:
       - 1961-08-04T16:00Z
       - 1961-08-04T21:34Z
@@ -1335,6 +1677,197 @@ entries:
     c: 'Gesandter Scholl reports from Moscow that the Italians are all dismayed at Khrushchev''s high-handed, peremptory, even bellicose language: he left no doubt of a separate treaty this year, only its practical effects now negotiable, and the West neither ready nor able to defend the ways to Berlin.'
     n: '[[w.aapd-1961]], no. 255, 1076 n.2. Made public: [[w.aapd-1961]] (2018). To check: Drahtbericht Nr. 854, B 24 (Referat 204), Bd. 404 (cited by [[w.aapd-1961]], no. 255, 1076 n.2). Names: Scholl, Khrushchev, Fanfani.'
     tags: [name:gunther-scholl, name:khrushchev-nikita-s, name:fanfani-amintore]
+  - id: cal.1961-08-04.berlin-and-vienna-6
+    when: By Aug. 4
+    date: '1961-08-04'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Khrushchev, CQ reports, angered when he first heard the content of Kennedy's speech, later stressing the need for negotiations.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333. Names: John Kennedy, Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place]
+  - id: cal.1961-08-04.congress
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: congress
+    c: 'CQ''s box score of major legislation as of Aug. 4: House 263 Democrats, 174 Republicans, no vacancies; Senate 64 and 36, none. Of 25 bills, 13 are law and the farm bill has gone to the President. Dated in the week: the farm bill through the House, a clean foreign aid bill ordered reported, the NDEA amendments reported to the Senate, airport grants through the House.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, ii.'
+    tags: [boxscore:1961-08-04]
+  - id: cal.1961-08-04.congress-2
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: congress
+    also: [defense, berlin-and-vienna]
+    c: Democratic and Republican leaders say the rapid, near-unanimous action of Congress on the defense bills is meant to show Khrushchev that Congress and the people back the President on West Berlin.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333. Names: Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1961-08-04.congress-3
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: congress
+    also: [economy]
+    c: 'As of Aug. 4, CQ''s table of appropriations: requested for Defense $46,396,945,000 and Agriculture $6,089,244,000; Senate committee Defense $46,848,292,000, Labor–HEW $5,161,380,000, Independent Offices $9,098,614,500; final Agriculture $5,967,494,500 and Interior $779,158,650.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1357.'
+  - id: cal.1961-08-04.congress-4
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: congress
+    also: [economy]
+    c: 'As of Aug. 4, CQ''s table, other bills: passed by the Senate, Legislative $135,432,065 and Treasury–Post Office $5,327,631,000; final, Commerce and Executive Offices $641,135,800, Latin America aid $600,000,000, the third 1961 supplemental $1,694,055,637 and the fourth $47,214,000; military construction passed by the House, $883,359,000 of $1,035,568,000 asked.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1357.'
+  - id: cal.1961-08-04.consumers
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: consumers
+    also: [congress, economy]
+    c: 'CQ: Douglas''s credit disclosure bill, now with the administration behind it, has no chance of reaching the floor before 1962 and faces a stiff fight; consumer debt is $54 billion, $42 billion installment.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1351. Names: Douglas. Check: the day.'
+    tags: [name:douglas-paul-h]
+  - id: cal.1961-08-04.defense-2
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: defense
+    also: [berlin-and-vienna, europe-and-the-alliance]
+    c: 'CQ: the President''s requests are generally read as pointing to conventional weapons if needed in Berlin; some Republicans ask whether the stress on them may not dilute the nuclear deterrent; administration sources warn that NATO''s conventional strength should not be underrated and that battlefield atomic weapons are not precluded.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333. Check: the days.'
+  - id: cal.1961-08-04.defense-3
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: defense
+    part_of: cal.1961-08-04.defense
+    c: 'The Defense appropriation as the Senate passes it, $46,848,292,000, the most for one year since the Korean War and $6,550,635,000 over fiscal 1961 spending: military personnel $12,845,000,000; operation and maintenance $11,771,996,000; procurement $16,729,556,000; research, development, test and evaluation $5,294,140,000; civil defense $207,600,000. By service: Army $11,868,152,000; Navy $14,529,680,000; Air Force $18,932,415,000; Office of the Secretary of Defense $1,310,445,000; civil defense $207,600,000.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1335.'
+  - id: cal.1961-08-04.draft
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: draft
+    also: [defense, berlin-and-vienna]
+    c: 'CQ: all signs point to a slow increase in the draft and the Reserve callup, the course of the Berlin crisis deciding whether Kennedy uses his new authority in full.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333. Names: John Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-04.foreign-aid
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: foreign-aid
+    also: [lobbying]
+    c: 'CQ: the aid bill''s backers include the citizens'' committees, the National Conference, the Point Four Information Service, the International Economic Policy Association, the U.S. Council of the International Chamber of Commerce, AFL-CIO, National Farmers Union, National Council of Churches, League of Women Voters, ADA, the Committee for Economic Development, the Cooperative League, the Home Builders, the University Women, the American Veterans'' Committee and the Friends Committee on National Legislation.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1356–1357.'
+    gloss:
+      - CQ (Aug. 4, 1961) lists the International Economic Policy Association's president N. R. Danielian and directors H. Robert Diercks, E. V. Huggins, Nicholas Kelley Jr., George N. Monro III, Murray Preston, H. Chapman Rose, Walter C. Skuce, Philip H. Watts and F. Hugh Burns, and names the Point Four Information Service's Mrs. George Bell chairman ([[w.cq-weekly-report]], Aug. 4, 1961, 1356–1357).
+  - id: cal.1961-08-04.foreign-aid-2
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: foreign-aid
+    also: [lobbying]
+    c: The Chamber of Commerce, the American Farm Bureau and the American Coalition of Patriotic Societies have, CQ says, recommended changing the program in the past.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1357.'
+  - id: cal.1961-08-04.foreign-aid-3
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'CQ: Kennedy''s request for $8.8 billion in borrowing authority over five years for development loans has made the aid fight unusually intense; opponents call it "backdoor spending" that takes control from Congress.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1353. Names: John Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-04.foreign-aid-4
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: foreign-aid
+    also: [lobbying]
+    c: The Committee for International Economic Growth, about 12,000 members, $177,000 a year and unregistered as a lobby, now informs on all aid programs and prepares a World Economic Progress Assembly at Chicago, Nov. 10–25, 1962.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1356. Check: the days.'
+    gloss:
+      - 'CQ (Aug. 4, 1961) lists the board: Robert E. Asher, Benton, Ray R. Eppert, Lincoln Gordon, Paul G. Hoffman, Eric Johnston, Max F. Millikan, Robert R. Nathan, George M. Parker, Theodore W. Schultz, Eugene Staley, Henry M. Wriston; executive director William N. Collison ([[w.cq-weekly-report]], Aug. 4, 1961, 1356).'
+  - id: cal.1961-08-04.lobbying
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: lobbying
+    also: [foreign-aid]
+    c: The citizens' committee (about 200 leaders) makes 1,000 recordings for radio with Kennedy, Case and Humphrey, sends news kits to 1,800 newspapers with messages from Eisenhower, Nixon, Herter and Rockefeller, wires Democratic governors and 200 mayors, plans to work on wavering members, and finds "upwards of 80 percent" of economic aid money spent in the United States.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1355. Names: Case, Eisenhower, Herter, Humphrey, John Kennedy, Nixon, Rockefeller. Check: the days.'
+    tags: [name:kennedy-john-f, name:case-clifford-p, name:humphrey-hubert-h, name:eisenhower-dwight-d, name:nixon-richard-m, name:herter-christian-a, name:rockefeller-nelson]
+  - id: cal.1961-08-04.lobbying-2
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: lobbying
+    also: [foreign-aid, conservative-movement]
+    c: The Citizens Foreign Aid Committee, 45 industrialists and others, Harnischfeger chairman, Fellers director, Manion counsel, budget about $50,000, urges the public to write Congress against the aid bill, supplying form letters; Fellers tells CQ that aid ends in "socialism" and military aid often in dictatorships, and that all of it should go but technical help the recipient asks and pays part of.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1353–1354. Names: Fellers, Harnischfeger, Manion. Check: the days.'
+    gloss:
+      - 'CQ (Aug. 4, 1961) lists the committee''s members besides Harnischfeger, Fellers and Manion: T. Coleman Andrews, Spruille Braden, Frank C. Brophy, Howard Buffett, F. Gano Chance, Robert B. Dresser, E. M. Elkin, Guy George Gabrielson, Robert M. Gaylord, William J. Grede, Luther O. Griffith, Robert M. Harriss, A. G. Heinsohn Jr., Clarence Budington Kelland, James S. Kemper, Conrad Kohler, Otto T. Kreuser, J. Bracken Lee, William Loeb, R. Chesley McCormick, William L. McGrath, Roger Milliken, Mrs. Robert Murray, Gerald P. Nye, Samuel B. Pettengill, J. Howard Pew, J. T. Phelps, Edgar Monsanto Queeny, Willard F. Rockwell, Hubbard S. Russell, H. A. Sawyer, T. G. W. Settle, George E. Stratemeyer, Ernest G. Swigert, Mrs. Garvin E. Tankersley, Charles C. Tansill, E. McL. Tittmann, Leigh Wade, Albert Wedemeyer, Burton K. Wheeler, Donald R. Wilson, Robert E. Wood ([[w.cq-weekly-report]], Aug. 4, 1961, 1354).'
+    tags: [name:walter-harnischfeger, name:bonner-fellers, name:manion-clarence]
+  - id: cal.1961-08-04.social-security
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: social-security
+    c: In the first four weeks under the June 30 amendments, 100,798 men under 65 filed to retire at 62 or after on reduced benefits, of 397,010 new claims; 3.7 million beneficiaries due new benefits without applying.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1367. Check: the day.'
+  - id: cal.1961-08-04.trade
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: trade
+    also: [congress, program]
+    c: 'CQ: protectionist pressure on Congress heralds a major political crisis over trade, with the Trade Agreements Act due to expire June 30, 1962; no Democrat has led for the administration, Javits the chief champion of a liberal policy.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1347, 1350. Names: Javits. Check: the day.'
+    tags: [name:javits-jacob-k]
+  - id: cal.1961-08-04.trade-2
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: trade
+    also: [transition-and-staff, program]
+    c: Kennedy plans, CQ reports, to make Howard C. Petersen, president of the Fidelity-Philadelphia Trust Co., White House coordinator for the trade program due in January.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350. Names: John Kennedy, Petersen. Check: the day.'
+    tags: [name:kennedy-john-f, name:howard-c-petersen]
+  - id: cal.1961-08-04.trade-3
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: trade
+    also: [congress, jobs-and-wages]
+    c: 'CQ: the promised adjustment aid for import-injured industries, apparently held for the January package, is not expected to win over protectionists; the question is whether it holds past supporters of liberal trade under rising district pressure.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350. Check: the day.'
+  - id: cal.1961-08-04.trade-4
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Boggs, under protectionist pressure from shrimp interests, silent on trade in recent months, plans hearings in October; Ways and Means has taken no step, and its subcommittee on trade policy was not reconstituted in January, reportedly for friction between Boggs and Mills.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350. Names: Boggs, Mills. Check: the day.'
+    tags: [name:boggs-hale, name:mills-wilbur-d]
+  - id: cal.1961-08-04.trade-5
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: trade
+    also: [congress, legislatures, medicare]
+    c: Mills, facing an at-large race after Arkansas lost two seats, will have to reckon with lead, zinc and other protectionists while carrying medical care and tax reform, CQ judges.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350. Names: Mills.'
+    tags: [name:mills-wilbur-d]
+  - id: cal.1961-08-04.trade-6
+    when: By Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: trade
+    also: [labor, economy]
+    c: 'CQ: labor, long for liberal trade, has stood firm (the AFL-CIO among them) but could turn with recession or a surge of imports; exporters, offended by the tax proposals on foreign income and building abroad, may also shift.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350.'
   - id: cal.1961-08-05.latin-america
     when: Aug. 5–7
     date: '1961-08-05'
@@ -9400,7 +9933,7 @@ entries:
     also: [soviet-union]
     c: Watson calls on Solovyev; the two exchange views in full on responsibilities in Berlin. Trouble over two U.S. army buses the same day.
     n: '[FRUS 1961–63, XIV, doc. 192](https://history.state.gov/historicaldocuments/frus1961-63v14/d192) (recalled Oct. 25; telegram 333 from Berlin, Aug. 26). Made public: FRUS 1961–63, XIV (1993). To check: telegram 333 from Berlin, Aug. 26, 1961, Department of State, Central Files, 762.0221/8-2661 (cited by FRUS 1961–63, XIV, doc. 192 n.3). Names: Watson, Solovyev. Check: the day of the buses.'
-    tags: [name:watson-albert-w, name:solovyev-a-i]
+    tags: [name:albert-watson, name:solovyev-a-i]
   - id: cal.1961-08-26.berlin-and-vienna-5
     when: Aug. 26
     date: '1961-08-26'

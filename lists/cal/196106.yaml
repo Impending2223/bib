@@ -29,13 +29,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.graham-uncertain-triumph]], 21; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii. Names: Delaney, O''Neill.'
+    n: '[[w.graham-uncertain-triumph]], 21; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. Names: Delaney, O''Neill.'
     src:
       c: 5e9cb42f
       rows:
         - 'w.graham-uncertain-triumph 21: 2, 3'
         - 'w.cq-weekly-report July 7, 1961, ii: 2'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
     tags: [name:delaney-james-j, name:oneill-thomas-p-jr]
     time_range:
       - 1961-06-01T13:00Z
@@ -287,7 +288,7 @@ entries:
     place: washington
     thread: cities-and-housing
     c: House committee reports the omnibus housing bill.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: 300761f7
       rows:
@@ -295,6 +296,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: 1'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-01.foreign-aid-3
     when: June 1
     date: '1961-06-01'
@@ -580,6 +582,15 @@ entries:
     also: [congress]
     c: House Appropriations reports that it has raised the budget request for the Agricultural Conservation Program six times in nine years.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1286.'
+  - id: cal.1961-06-02.farm-2
+    when: June 2
+    date: '1961-06-02'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: Whitten introduces H.R. 7444, the Agriculture appropriation; House Appropriations reports it.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: Whitten.'
+    tags: [name:whitten-jamie-l]
   - id: cal.1961-06-03.berlin-and-vienna
     when: June 3–4
     date: '1961-06-03'
@@ -1825,7 +1836,7 @@ entries:
     place: washington
     thread: economy
     c: House committee reports H.R. 7446, the tax rate extension.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: 019e1b95
       rows:
@@ -1833,6 +1844,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: 1'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-05.veterans
     when: June 5
     date: '1961-06-05'
@@ -1854,6 +1866,15 @@ entries:
     also: [congress]
     c: House passes H.R. 10, the self-employed retirement bill.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1313.'
+  - id: cal.1961-06-05.transition-and-staff
+    when: June 5
+    date: '1961-06-05'
+    place: washington
+    thread: transition-and-staff
+    also: [women]
+    c: Goldberg writes that the new Assistant Secretary is needed for the "increasingly important role of women in our labor force."
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1346. Names: Goldberg.'
+    tags: [name:goldberg-arthur-j]
   - id: cal.1961-06-06.berlin-and-vienna
     when: June 6
     date: '1961-06-06'
@@ -2297,7 +2318,12 @@ entries:
     thread: farm
     also: [congress]
     c: House passes its version of H.R. 7444, fiscal 1962 Agriculture appropriations.
-    n: '[[w.cq-weekly-report]], July 21, 1961, 1262.'
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1262; [[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
+    src:
+      c: 68099d51
+      rows:
+        - 'w.cq-weekly-report July 21, 1961, 1262: all'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1368: date'
   - id: cal.1961-06-06.state-legislatures
     when: June 6
     date: '1961-06-06'
@@ -2542,7 +2568,7 @@ entries:
     place: washington
     thread: conservation
     c: Senate committee reports the water pollution bill.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: 20ef96b6
       rows:
@@ -2550,6 +2576,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: 1'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-07.legislatures
     when: June 7
     date: '1961-06-07'
@@ -2566,6 +2593,22 @@ entries:
     also: [atomic-power]
     c: A contractor is chosen to develop the Nerva nuclear rocket engine under Rover.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1274.'
+  - id: cal.1961-06-07.congress
+    when: June 7
+    date: '1961-06-07'
+    place: washington
+    thread: congress
+    also: [space, veterans]
+    c: House passes the independent offices appropriation, H.R. 7445, $8,404,098,000, $221,463,000 below the request of $8,625,561,000.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1343.'
+  - id: cal.1961-06-07.conservation-3
+    when: June 7
+    date: '1961-06-07'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: Senate votes $790,591,850 for the Interior appropriation, H.R. 6345.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1346.'
   - id: cal.1961-06-08.economy
     when: June 8
     date: '1961-06-08'
@@ -2576,7 +2619,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Mills, [107 Cong. Rec. 9778](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt8/pdf/GPO-CRECB-1961-pt8-1-1.pdf#page=10) (1961) (June 8, 1961). [[w.sundquist-politics-and-policy]], 42; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii (box score); [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii. The House sat from noon to 6:09 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D277](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=275). Names: Mills, Humphrey.'
+    n: 'Mills, [107 Cong. Rec. 9778](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt8/pdf/GPO-CRECB-1961-pt8-1-1.pdf#page=10) (1961) (June 8, 1961). [[w.sundquist-politics-and-policy]], 42; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii (box score); [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. The House sat from noon to 6:09 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D277](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=275). Names: Mills, Humphrey.'
     src:
       c: 87fc70ed
       rows:
@@ -2587,6 +2630,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 4'
         - 'w.cq-weekly-report July 21, 1961, ii: 2'
         - 'w.cq-weekly-report July 28, 1961, ii: 4'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
     tags: [name:mills-wilbur-d, name:humphrey-george-m]
     time_range:
       - 1961-06-08T16:00Z
@@ -3327,6 +3371,14 @@ entries:
     c: State sends the letters to the CIA, Justice and Defense asking their comments on the draft memorandum to the President on travel restrictions.
     n: '[FRUS 1961–63, V, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v05/d75) (n.6). Made public: FRUS 1961–63, V (1998). To check: the letters of June 9; FRUS 1961–63, V, doc. 184 n.2 (cited by FRUS 1961–63, V, doc. 75 n.6). Names: Kennedy.'
     tags: [name:kennedy-john-f]
+  - id: cal.1961-06-09.jobs-and-wages
+    when: June 9
+    date: '1961-06-09'
+    place: washington
+    thread: jobs-and-wages
+    c: Hodges lists 114 depressed industrial areas eligible for aid.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1367. Names: Hodges.'
+    tags: [name:hodges-luther-h]
   - id: cal.1961-06-10.berlin-and-vienna
     when: June 10
     date: '1961-06-10'
@@ -3591,6 +3643,23 @@ entries:
     c: Strauss tells Carstens he can agree to the memorandum's text for the Americans, asking a sentence that Bonn expects to be kept informed of all three-power plans and told of test actions beforehand; Carstens agrees, subject to checking the wording.
     n: '[[w.aapd-1961]], no. 182, 799 n.7. Made public: [[w.aapd-1961]] (2018). To check: Carstens, note of June 12, 1961, B 130, Bd. 3588 A (cited by [[w.aapd-1961]], no. 182, 799 n.7). Names: Strauss, Carstens.'
     tags: [name:strauss-franz-josef, name:carstens-karl, ok:fields-place]
+  - id: cal.1961-06-10.farm
+    when: June 10
+    date: '1961-06-10'
+    place: washington
+    thread: farm
+    c: Freeman says the wheat program would save the Government an estimated $258 million net on the 1962 crop.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1340. Names: Freeman.'
+    tags: [name:freeman-orville-l]
+  - id: cal.1961-06-10.oil
+    when: June 10
+    date: '1961-06-10'
+    place: washington
+    thread: oil
+    also: [trade, congress]
+    c: Twenty-seven senators ask Udall, by letter, to cut all oil imports substantially.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1349. Names: Stewart Udall.'
+    tags: [name:udall-stewart-l]
   - id: cal.1961-06-11.china-leadership
     when: June 11
     date: '1961-06-11'
@@ -3722,12 +3791,16 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: 'Both houses, by voice votes, approve the conference bill, $12.571 billion, the Senate''s $525 million for long-range aircraft kept. Vinson: "little, if any" may be spent, "but the authority is there."'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 64. The Senate sat from noon to 6:16 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D280](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=278). The House sat from noon to 6:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D284](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=282). See [[cal.1961-05-15.defense]]. Names: Vinson.'
+    c: 'Both houses, by voice votes, approve the conference bill, $12.571 billion, the Senate''s $525 million for long-range aircraft kept.{2} Vinson: "little, if any" may be spent, "but the authority is there."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 64; [[w.cq-weekly-report]], Aug. 4, 1961, 1334–1335. The Senate sat from noon to 6:16 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D280](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=278). The House sat from noon to 6:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D284](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=282). Check: CQ (Aug. 4, 1961) dates the enactment June 12 at 1334 and June 21 at 1335. See [[cal.1961-05-15.defense]]. Names: Vinson.'
     src:
       c: 1b541199
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 64: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 64: 2, 3'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1334–1335: 2'
     tags: [name:vinson-carl]
     time_range:
       - 1961-06-12T16:00Z
@@ -4040,7 +4113,7 @@ entries:
     thread: cities-and-housing
     also: [veterans]
     c: The Senate passes the omnibus housing bill.{1} It carries a veterans' home loan provision.{2}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1206; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1206; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: 26e42767
       rows:
@@ -4049,13 +4122,14 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: 1'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-12.transportation
     when: June 12
     date: '1961-06-12'
     place: washington
     thread: transportation
     c: Senate committee reports H.R. 6713, highway financing.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -4063,6 +4137,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-12.transportation-2
     when: June 12
     date: '1961-06-12'
@@ -4070,6 +4145,14 @@ entries:
     thread: transportation
     c: The House passes H.R. 6775, authorizing the steamship conferences' dual-rate system, lower rates for shippers signing exclusive patronage contracts, permanently, under the Federal Maritime Board.
     n: '[[w.cq-weekly-report]], July 7, 1961, 1206.'
+  - id: cal.1961-06-12.crime-and-hijacking
+    when: June 12
+    date: '1961-06-12'
+    place: washington
+    thread: crime-and-hijacking
+    also: [crime-and-hijacking-guns, congress]
+    c: Senate passes S. 1750, widening the Federal Firearms Act.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1344.'
   - id: cal.1961-06-13.cuba
     when: June 13
     date: '1961-06-13'
@@ -4746,7 +4829,7 @@ entries:
     place: washington
     thread: economy
     c: Senate committee reports H.R. 7446, the tax rate extension.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -4754,6 +4837,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-14.program
     when: June 14
     date: '1961-06-14'
@@ -4777,6 +4861,22 @@ entries:
     also: [congress]
     c: House passes H.R. 2244, the charitable deduction bill.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1313.'
+  - id: cal.1961-06-14.labor
+    when: June 14
+    date: '1961-06-14'
+    place: washington
+    thread: labor
+    also: [congress]
+    c: House passes H.R. 929, union dues and income taxes.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
+  - id: cal.1961-06-14.trade
+    when: June 14
+    date: '1961-06-14'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: House Ways and Means reports H.R. 4591, the scrap duty suspension.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
   - id: cal.1961-06-15.berlin-and-vienna
     when: June 15
     date: '1961-06-15'
@@ -5180,8 +5280,13 @@ entries:
     date: '1961-06-15'
     place: washington
     thread: foreign-aid
-    c: Kennedy and Rusk address the Eighth National Conference on International Economic and Social Development on the foreign assistance program.
-    n: '[FRUS 1961–63, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v09/d116) (editorial note). To check: *Department of State Bulletin*, July 3, 1961, 3–10 (cited by FRUS 1961–63, IX, doc. 116). Names: Kennedy, Rusk.'
+    c: 'Kennedy and Rusk address the Eighth National Conference on International Economic and Social Development on the foreign assistance program.{1} The conference, June 15–16, sets up its first permanent staff: David D. Lloyd and Wallace J. Campbell co-chairmen, Frank A. Schuler Jr. director.{2}'
+    n: '[FRUS 1961–63, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v09/d116) (editorial note). [[w.cq-weekly-report]], Aug. 4, 1961, 1356. To check: *Department of State Bulletin*, July 3, 1961, 3–10 (cited by FRUS 1961–63, IX, doc. 116). Names: Kennedy, Rusk.'
+    src:
+      c: a5ecb7a2
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 1'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1356: 1, 2'
     tags: [name:kennedy-john-f, name:rusk-dean]
   - id: cal.1961-06-15.berlin-and-vienna-2
     when: June 15
@@ -5210,7 +5315,7 @@ entries:
     place: washington
     thread: transportation
     c: The Senate passes H.R. 6713, highway financing.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -5218,6 +5323,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-15.program
     when: June 15
     date: '1961-06-15'
@@ -5256,6 +5362,14 @@ entries:
     c: North Carolina's Democratic General Assembly passes a redistricting bill.
     n: '[[w.cq-weekly-report]], July 14, 1961, 1233.'
     tags: [state:nc]
+  - id: cal.1961-06-15.farm
+    when: June 15
+    date: '1961-06-15'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: Senate Appropriations reports H.R. 7444, the Agriculture appropriation.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
   - id: cal.1961-06-16.cuba
     when: June 16
     date: '1961-06-16'
@@ -5710,6 +5824,22 @@ entries:
     also: [congress]
     c: House Merchant Marine and Fisheries reports H.R. 1159 (H. Rept. 548); a like bill of the 86th Congress died in Rules.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1271.'
+  - id: cal.1961-06-16.lobbying
+    when: June 16
+    date: '1961-06-16'
+    place: washington
+    thread: lobbying
+    also: [foreign-aid]
+    c: The Citizens' Committee for International Development opens Washington offices to recruit members.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1354. Check: CQ has "about June 16".'
+  - id: cal.1961-06-16.trade-2
+    when: June 16
+    date: '1961-06-16'
+    place: washington
+    thread: trade
+    also: [defense]
+    c: 'The civil defense office publishes notice of its inquiry on textile imports: 45 days for briefs, 45 more for rebuttals.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348.'
   - id: cal.1961-06-17.robert-kennedy
     when: June 17
     date: '1961-06-17'
@@ -6472,6 +6602,32 @@ entries:
     c: McNamara, the Senate Aging Committee's chairman, says its report shows "the need to make the Kerr-Mills program a supplemental" one under "basic health benefits to all the aged", financed by higher Social Security payroll taxes.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1277. Names: McNamara.'
     tags: [name:mcnamara-patrick-v]
+  - id: cal.1961-06-19.farm-3
+    when: June 19
+    date: '1961-06-19'
+    place: washington
+    thread: farm
+    c: Freeman says he would raise wheat supports to $2.00 a bushel, 83½ percent of parity, from $1.79, 75 percent, if the farm bill passed.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1340. Names: Freeman.'
+    tags: [name:freeman-orville-l]
+  - id: cal.1961-06-19.trade
+    when: June 19
+    date: '1961-06-19'
+    place: washington
+    thread: trade
+    also: [hong-kong, congress]
+    c: 'Ball briefs members of Congress and the industry, June 19: talks limited to cotton goods, 1960 the base year, a 30 percent cut for Hong Kong.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348. Names: Ball.'
+    tags: [name:ball-george-w]
+  - id: cal.1961-06-19.trade-2
+    when: June 19–20
+    date: '1961-06-19'
+    place: washington
+    thread: trade
+    also: [congress, jobs-and-wages]
+    c: Dent's Education and Labor subcommittee on imports and employment, Bailey vice chairman, set up in March, hears coal in Washington, June 19–20.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1349. Names: Bailey, Dent.'
+    tags: [name:dent-john-h, name:bailey-cleveland-m]
   - id: cal.1961-06-20.transition-and-staff
     when: June 20–22
     date: '1961-06-20'
@@ -6729,7 +6885,7 @@ entries:
     place: washington
     thread: social-security
     c: Senate committee reports H.R. 6027, social security changes.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: '12270321'
       rows:
@@ -6737,6 +6893,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: 1'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-20.program
     when: June 20
     date: '1961-06-20'
@@ -6832,7 +6989,12 @@ entries:
     thread: farm
     also: [congress]
     c: Senate passes H.R. 7444 with $18,991,500 more than the House for the Department's work and $95.6 million more in loans; the other appropriation sections are identical.
-    n: '[[w.cq-weekly-report]], July 21, 1961, 1262.'
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1262; [[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
+    src:
+      c: 5441fe05
+      rows:
+        - 'w.cq-weekly-report July 21, 1961, 1262: all'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1368: date'
   - id: cal.1961-06-20.farm-2
     when: June 20
     date: '1961-06-20'
@@ -6842,6 +7004,32 @@ entries:
     c: Senate rejects Williams's amendment cutting the 1962 Agricultural Conservation Program from $250 million to $150 million, 26–64 (Republicans 17–16 for, Democrats 9–48 against), assuring the Limestone Institute's success.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1286–1287. Names: Williams.'
     tags: [name:williams-john-j]
+  - id: cal.1961-06-20.conservation
+    when: June 20
+    date: '1961-06-20'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: Senate Commerce reports S. 901, Magnuson's ten-year oceanography program (S. Rept. 426), after hearings Mar. 15–17 and May 2.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1345. Names: Magnuson.'
+    tags: [name:magnuson-warren-g]
+  - id: cal.1961-06-20.foreign-aid
+    when: June 20
+    date: '1961-06-20'
+    place: washington
+    thread: foreign-aid
+    also: [congress, lobbying]
+    c: Fellers of the Citizens Foreign Aid Committee tells Senate Foreign Relations the program undermines private investment abroad and should be held to $1 billion for fiscal 1962.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1354. Names: Fellers.'
+    tags: [name:bonner-fellers]
+  - id: cal.1961-06-20.trade
+    when: June 20
+    date: '1961-06-20'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: House passes H.R. 4591, the scrap duty suspension.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
   - id: cal.1961-06-21.opinion
     when: June 21
     date: '1961-06-21'
@@ -7470,7 +7658,7 @@ entries:
     place: washington
     thread: cities-and-housing
     c: The House passes the omnibus housing bill.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -7478,13 +7666,14 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-22.conservation
     when: June 22
     date: '1961-06-22'
     place: washington
     thread: conservation
     c: The Senate passes the water pollution bill.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -7492,13 +7681,14 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-22.economy
     when: June 22
     date: '1961-06-22'
     place: washington
     thread: economy
     c: The Senate passes H.R. 7446, the tax rate extension.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -7506,6 +7696,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-22.cities-and-housing-2
     when: June 22
     date: '1961-06-22'
@@ -7978,6 +8169,23 @@ entries:
     c: Wagner proposes a ticket with Abe Stark for Controller and Screvane for Council President, drops Controller Gerosa as "an obstructionist," and loses the organization support of Sharkey of Brooklyn and Buckley of the Bronx, which names its own ticket under Levitt.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1317. The organization ticket: Levitt, Mackell, DiFede. Names: Wagner, Stark, Screvane, Gerosa, Sharkey, Buckley, Levitt.'
     tags: [name:wagner-robert-f-jr, name:abe-stark, name:screvane-paul-r, name:gerosa-lawrence-e, name:joseph-t-sharkey, name:buckley-charles-a, name:levitt-arthur, ok:name-untagged]
+  - id: cal.1961-06-23.trade
+    when: June 23
+    date: '1961-06-23'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Vinson, with 125 other representatives and 36 senators, delivers a letter to the White House denouncing Ball's textile program as "piecemeal" and asking to drop the international conference; Kennedy refuses.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348. Names: Ball, John Kennedy, Vinson.'
+    tags: [name:vinson-carl, name:ball-george-w, name:kennedy-john-f]
+  - id: cal.1961-06-23.trade-2
+    when: June 23
+    date: '1961-06-23'
+    thread: trade
+    also: [japan, hong-kong, europe-and-the-alliance]
+    c: Belgium, France, West Germany, Italy, the Netherlands, Britain and Canada agree with Ball to recommend freer textile access to their markets; Ball to press export quotas on Japan and Hong Kong.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348. Names: Ball.'
+    tags: [name:ball-george-w, ok:fields-place]
   - id: cal.1961-06-24.cuba
     when: June 24
     date: '1961-06-24'
@@ -8206,6 +8414,15 @@ entries:
     c: The Governors' Committee on Civil Defense, headed by Rockefeller, reports the civilian population "almost totally exposed and totally vulnerable to the fallout from nuclear weapons"; it recommends income tax deductions for private fallout shelters, mandatory shelters in public buildings and key neighborhoods, and stocks of emergency food and medicine.
     n: '[[w.cq-weekly-report]], July 7, 1961, 1208. Check: the day of the report within the June 24–28 conference. Names: Rockefeller.'
     tags: [name:rockefeller-nelson]
+  - id: cal.1961-06-24.foreign-aid-2
+    when: June 24
+    date: '1961-06-24'
+    place: washington
+    thread: foreign-aid
+    also: [lobbying]
+    c: About 32 members of the citizens' committee get a White House briefing from Dungan, the liaison, Coffin of the Development Loan Fund, Salter of the aid agency and Tannenwald of the aid task force.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1354–1355. Names: Coffin, Dungan, Salter, Tannenwald.'
+    tags: [name:dungan-ralph-a, name:coffin-frank-m, name:salter-john, name:tannenwald-theodore-jr]
   - id: cal.1961-06-25.opinion
     when: June 25
     date: '1961-06-25'
@@ -8828,7 +9045,7 @@ entries:
     place: washington
     thread: social-security
     c: The Senate passes H.R. 6027, social security changes.{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii.'
     src:
       c: cf881bbf
       rows:
@@ -8836,6 +9053,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
   - id: cal.1961-06-26.veterans
     when: June 26
     date: '1961-06-26'
@@ -9066,6 +9284,14 @@ entries:
     c: Gerosa announces he will run for mayor as an independent Democrat, saying Wagner dropped him because he "refused consistently to be a rubber stamp."
     n: '[[w.cq-weekly-report]], July 28, 1961, 1317. Names: Gerosa, Wagner.'
     tags: [name:gerosa-lawrence-e, name:wagner-robert-f-jr]
+  - id: cal.1961-06-26.trade
+    when: June 26
+    date: '1961-06-26'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: '"The United States and World Trade" reprinted as S. Rept. 446, neither approved nor disapproved by Commerce.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1349.'
   - id: cal.1961-06-27.economy
     when: June 27
     date: '1961-06-27'
@@ -9756,6 +9982,31 @@ entries:
     also: [congress, transportation]
     c: Senate passes H.R. 7577, with a substitute amendment letting slack-season cruise ships keep full subsidies if they avoid ports served by lower-subsidy lines.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1310.'
+  - id: cal.1961-06-27.lobbying-3
+    when: June 27
+    date: '1961-06-27'
+    place: washington
+    thread: lobbying
+    also: [foreign-aid]
+    c: The Citizens' Committee for International Development incorporated in the District of Columbia.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1354.'
+  - id: cal.1961-06-27.trade-2
+    when: June 27
+    date: '1961-06-27'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Senate Finance reports H.R. 4591, the scrap duty suspension.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
+  - id: cal.1961-06-27.transition-and-staff-2
+    when: June 27
+    date: '1961-06-27'
+    place: washington
+    thread: transition-and-staff
+    also: [health]
+    c: Ribicoff backs a second new HEW Assistant Secretary, to replace the Special Assistant for Health and Medical Affairs, by letter.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1337. Names: Ribicoff.'
+    tags: [name:ribicoff-abraham]
   - id: cal.1961-06-28.cuba
     when: June 28
     date: '1961-06-28'
@@ -9875,12 +10126,16 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: 'The House passes the fiscal 1962 Defense appropriation unchanged, unanimously: just over $42.711 billion, $758 million added, $449 million of it for manned bombers, $527 million cut elsewhere. Reported June 23.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 66–67. The House sat from noon to 6:39 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D338](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=336). To check: 107 Cong. Rec. 10621–43, 10672–99 (June 27–28, 1961) (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 67 n.51). Check: the roll call.'
+    c: 'The House passes the fiscal 1962 Defense appropriation unchanged, unanimously: just over $42.711 billion, $758 million added, $449 million of it for manned bombers, $527 million cut elsewhere.{2} Reported June 23.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 66–67; [[w.cq-weekly-report]], Aug. 4, 1961, 1335–1336. The House sat from noon to 6:39 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D338](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=336). To check: 107 Cong. Rec. 10621–43, 10672–99 (June 27–28, 1961) (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 67 n.51). Check: the roll call.'
     src:
       c: 44a70a81
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 66–67: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 66–67: 2, 3'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1335–1336: 2'
     time_range:
       - 1961-06-28T16:00Z
       - 1961-06-28T22:39Z
@@ -10444,6 +10699,32 @@ entries:
     c: Dirksen says Republicans will add the China resolution to the foreign aid bill as a rider if the committee does not act.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1323. Names: Dirksen.'
     tags: [name:dirksen-everett]
+  - id: cal.1961-06-28.congress
+    when: June 28
+    date: '1961-06-28'
+    place: washington
+    thread: congress
+    also: [congress]
+    c: House Administration reports H.J. Res. 392, members' equipment allotment, and the House passes it.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
+  - id: cal.1961-06-28.press-and-broadcasting
+    when: June 28
+    date: '1961-06-28'
+    place: washington
+    thread: press-and-broadcasting
+    also: [crime-and-hijacking, congress]
+    c: 'Senate juvenile delinquency subcommittee on crime and violence on television: Maurice J. Unger of ZIV-United Artists blames the networks and would have the FCC regulate them; Desilu''s Jerry Thorpe defends "The Untouchables" as a melodrama of a flamboyant era of racketeering.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1358. Names: Thorpe, Unger.'
+    tags: [name:maurice-j-unger, name:jerry-thorpe]
+  - id: cal.1961-06-28.trade
+    when: June 28
+    date: '1961-06-28'
+    place: washington
+    thread: trade
+    also: [japan]
+    c: 'Kennedy defends the textile conference at his news conference: the country sells Japan more raw cotton than it takes in textiles from the whole world.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348. See [[cal.1961-06-28.soviet-union]]. Names: John Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-06-29.africa
     when: June 29
     date: '1961-06-29'
@@ -10764,7 +11045,7 @@ entries:
     place: washington
     thread: transportation
     c: 'The highway financing act becomes law, P.L. 87-61 (H.R. 6713, Fallon''s, of May 1); both houses agreed to the conference report June 26.{1} Kennedy, signing H.R. 6713: the authorizations and revenues to finish the Interstate and Defense system on time, a system that will raise defense readiness, cut the accident toll and transport costs and stimulate development.{2}'
-    n: '[[w.cq-weekly-report]], July 7, 1961, 1218; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1216; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii. Names: Fallon, Kennedy.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, 1218; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1216; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. Names: Fallon, Kennedy.'
     src:
       c: ff07a9fb
       rows:
@@ -10774,6 +11055,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: 1'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
     tags: [name:fallon-george-h, name:kennedy-john-f]
   - id: cal.1961-06-29.program
     when: June 29
@@ -10808,7 +11090,13 @@ entries:
     thread: conservation
     also: [states-and-cities]
     c: 'The House passes H.J. Res. 225 by voice vote, consent to a federal-interstate compact for a five-member Delaware River Basin commission (a federal member named by the President and the four Governors) to plan pollution control, flood protection, watersheds, power and recreation; first rejecting Cramer''s motion to make the federal member non-voting, unbinding on federal agencies, and free of the commission''s financial commitments, 92 to 257 (Democrats 1 to 205, Republicans 91 to 52), and his two amendments to the same end, and by voice Ray''s to drop the government as an operating partner; adopting Walter''s 21 conditions on federal participation. Cramer: the government would be "morally obligated" by the commission''s decisions, and the States, four to one, would fix its share of costs. Walter: "perfectly constitutional", after 18 compacts with federal members, and in accord with Kennedy''s Feb. 23 message. Kennedy takes no position; the administration makes no report.'
-    n: '[[w.cq-weekly-report]], July 7, 1961, 1224 (CQ House vote 53); [[w.cq-weekly-report]], July 7, 1961, 1207 (the vote on recommittal, the debate). Names: Cramer, Ray, Walter, Kennedy.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, 1224 (CQ House vote 53); [[w.cq-weekly-report]], July 7, 1961, 1207 (the vote on recommittal, the debate); [[w.cq-weekly-report]], Aug. 4, 1961, 1338. Names: Cramer, Ray, Walter, Kennedy.'
+    src:
+      c: 54a5f34c
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, 1224: ?'
+        - 'w.cq-weekly-report July 7, 1961, 1207: ?'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1338: date'
     tags: [name:cramer-william-c, name:ray-john-h, name:walter-francis-e, name:kennedy-john-f]
   - id: cal.1961-06-29.congress
     when: June 29
@@ -11105,8 +11393,13 @@ entries:
     date: '1961-06-29'
     place: washington
     thread: trade
-    c: Kennedy returns to the Tariff Commission, for further analysis and information, requests to use the escape clause for baseball and softball gloves and mitts, ceramic mosaic tile and cylinder, crown and sheet glass (announced June 30).
-    n: '[[w.cq-weekly-report]], July 21, 1961, 1293. Names: Kennedy.'
+    c: Kennedy returns to the Tariff Commission, for further analysis and information, requests to use the escape clause for baseball and softball gloves and mitts, ceramic mosaic tile and cylinder, crown and sheet glass (announced June 30).{1} The Commission's recommendations of higher duties are unanimous; he neither approves nor disapproves them. The items had come off the American list for GATT bargaining in 1960.{2}
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1293; [[w.cq-weekly-report]], Aug. 4, 1961, 1349. Names: Kennedy.'
+    src:
+      c: 26a399f4
+      rows:
+        - 'w.cq-weekly-report July 21, 1961, 1293: 1'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1349: 2'
     tags: [name:kennedy-john-f]
   - id: cal.1961-06-29.veterans-3
     when: June 29
@@ -11116,12 +11409,37 @@ entries:
     also: [school-aid]
     c: Senate Labor committee strikes the post-Korea veterans' education plan from S. 1726.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1312.'
+  - id: cal.1961-06-29.conservation-4
+    when: June 29
+    date: '1961-06-29'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: House Interior reports H.R. 5548 (Siler), adding land to Cumberland Gap National Historical Park.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: Siler.'
+    tags: [name:siler-eugene]
+  - id: cal.1961-06-29.republican-party-congress
+    when: June 29
+    date: '1961-06-29'
+    place: washington
+    thread: republican-party-congress
+    also: [school-aid]
+    c: 'House Republican Policy Committee''s education report: local effort "more than adequate" in most districts, federal aid would curtail it and bring control; school methods for local boards; without proven need, aid to nonpublic schools moot.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1364.'
+  - id: cal.1961-06-29.trade-4
+    when: June 29
+    date: '1961-06-29'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Senate passes H.R. 4591, the scrap duty suspension, amended.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368.'
   - id: cal.1961-06-30.program
     when: June 30
     date: '1961-06-30'
     thread: cities-and-housing
     c: 'Housing Act of 1961, [75 Stat. 149](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg149.pdf), signed.{1} Moderate-income housing, urban renewal, open space.{2} It is P.L. 87-70 (S. 1922, Sparkman''s); both houses agreed to the conference report June 28.{4} Kennedy: the most far-reaching federal housing law since 1949, with first federal aid to keep open land and improve urban transit, low-interest loans for families between public housing and the market, and long-term authorizations; he thanks Spence, Sparkman and Rains, absent, and Weaver, Mrs. McGuire and Mayor Dilworth.{3}'
-    n: 'Remarks Upon Signing the Housing Act, [1961 Pub. Papers 488](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=546) (June 30, 1961; S. 1922; Public Law 87-70). Statutes (K–J Cong. II.J.2). [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1216–17; [[w.cq-weekly-report]], July 7, 1961, 1219; [[w.cq-weekly-report]], July 28, 1961, ii. To check: [[w.gelfand-nation-of-cities]]; [[w.pritchett-robert-clifton-weaver-and]]. Split under R17: the Social Security Amendments signed that day are [[cal.1961-06-30.program-2]]; LeMay''s swearing-in is [[cal.1961-06-30.defense]]. Names: Weaver, Sparkman, Spence, Rains, McGuire, Dilworth.'
+    n: 'Remarks Upon Signing the Housing Act, [1961 Pub. Papers 488](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=546) (June 30, 1961; S. 1922; Public Law 87-70). Statutes (K–J Cong. II.J.2). [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1216–17; [[w.cq-weekly-report]], July 7, 1961, 1219; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. To check: [[w.gelfand-nation-of-cities]]; [[w.pritchett-robert-clifton-weaver-and]]. Split under R17: the Social Security Amendments signed that day are [[cal.1961-06-30.program-2]]; LeMay''s swearing-in is [[cal.1961-06-30.defense]]. Names: Weaver, Sparkman, Spence, Rains, McGuire, Dilworth.'
     src:
       c: 01dc8e1d
       rows:
@@ -11131,6 +11449,7 @@ entries:
         - 'w.cq-weekly-report July 7, 1961, 1216–17: 3'
         - 'w.cq-weekly-report July 7, 1961, 1219: 4'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
     tags: [name:kennedy-john-f, name:weaver-robert-c, name:sparkman-john, name:spence-brent, name:rains-albert-m, name:mcguire-marie-c, name:dilworth-richardson]
     short: the Housing Act of 1961
     time_range:
@@ -12031,7 +12350,7 @@ entries:
     place: washington
     thread: welfare
     c: 'Social Security Amendments of 1961, [75 Stat. 131](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg131.pdf), signed.{1} Earlier retirement for men at sixty-two.{2} It is P.L. 87-64 (H.R. 6027, Mills''s), introduced Mar. 29; both houses agreed to the conference report June 29.{4} Kennedy: a further step against the hardships of old age, disability and a wage-earner''s death; the program needs constant revision, and Congress acted promptly and soundly.{3}'
-    n: 'Statement by the President Upon Signing the Social Security Amendments of 1961, [1961 Pub. Papers 488](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=546) (June 30, 1961; "I have signed into law"; Public Law 87-64). Split under R17: the Housing Act of the day is [[cal.1961-06-30.program]]. [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1216; [[w.cq-weekly-report]], July 7, 1961, 1218; [[w.cq-weekly-report]], July 28, 1961, ii. See [[cal.1961-06-30.program]].'
+    n: 'Statement by the President Upon Signing the Social Security Amendments of 1961, [1961 Pub. Papers 488](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=546) (June 30, 1961; "I have signed into law"; Public Law 87-64). Split under R17: the Housing Act of the day is [[cal.1961-06-30.program]]. [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 7, 1961, 1216; [[w.cq-weekly-report]], July 7, 1961, 1218; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. See [[cal.1961-06-30.program]].'
     src:
       c: fba66d42
       rows:
@@ -12041,6 +12360,7 @@ entries:
         - 'w.cq-weekly-report July 7, 1961, 1216: 3'
         - 'w.cq-weekly-report July 7, 1961, 1218: 4'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
     tags: [name:kennedy-john-f]
   - id: cal.1961-06.japan
     when: June
@@ -12313,7 +12633,7 @@ entries:
     place: washington
     thread: economy
     c: The tax rate extension becomes law, P.L. 87-72 (H.R. 7446, Mills's, of June 5).{1}
-    n: '[[w.cq-weekly-report]], July 7, 1961, 1219; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii. Names: Mills.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, 1219; [[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. Names: Mills.'
     src:
       c: cf881bbf
       rows:
@@ -12322,6 +12642,7 @@ entries:
         - 'w.cq-weekly-report July 14, 1961, ii: 1'
         - 'w.cq-weekly-report July 21, 1961, ii: date'
         - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
     tags: [name:mills-wilbur-d, name:kennedy-john-f]
   - id: cal.1961-06-30.republican-party
     when: June 30
@@ -12529,3 +12850,30 @@ entries:
     also: [trade, lobbying]
     c: The lead-zinc industry telegraphs the White House that the stockpile proposal would have "disastrous results" and ignores excessive imports, which only higher tariffs can cut.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1272. Check: the day.'
+  - id: cal.1961-06.foreign-aid-3
+    when: June, early
+    date: 1961-06
+    at: before 1961-06-01
+    place: washington
+    thread: foreign-aid
+    c: Early in June Kennedy seeks out citizens to organize a committee for his foreign aid bill; it becomes the Citizens' Committee for International Development, under Warren Lee Pierson of TWA.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1353. Names: John Kennedy, Pierson.'
+    tags: [name:kennedy-john-f, name:warren-lee-pierson]
+  - id: cal.1961-06-30.foreign-aid
+    when: June 30
+    date: '1961-06-30'
+    place: washington
+    thread: foreign-aid
+    also: [lobbying]
+    c: Kennedy meets about 12 leaders of business, labor and citizens' groups on setting up the committee for the aid bill.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1355. Names: John Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-06-30.trade
+    when: June 30
+    date: '1961-06-30'
+    place: fond-du-lac
+    thread: trade
+    also: [congress, farm]
+    c: Dent's subcommittee hears cheese producers at Fond du Lac, Wis.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1349. Names: Dent.'
+    tags: [name:dent-john-h, ok:name-untagged]

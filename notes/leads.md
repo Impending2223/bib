@@ -4830,3 +4830,8 @@ Undated in the book, for another source:
 ## CQ Weekly Report, July 28, 1961 (Sonnet reader, merged Dec. 24, 2026)
 - cal.1961-07-25.berlin-and-vienna-5 and -6, cal.1961-07-20.defense, cal.1961-07-21.space-6: the Berlin report and the signing remarks of July 20 and 21 as CQ prints them (pp. 1319–1323): the Public Papers texts, to read and cite first.
 - cal.1961-07-24.foreign-aid (S. Rept. 612), cal.1961-07-20.transition-and-staff (H. Rept. 748), cal.1961-07-10.american-indians-2 (the task force report to Udall): the reports, not read (CQ pp. 1315, 1311, 1328).
+
+## CQ Weekly Report, Aug. 4, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-04-sonnet.yaml: the reports, letters and studies CQ quotes or tells (pp. 1333–1367), none opened; the committee reports first, for primary cites.
+- cal.1961-08-04.defense: the Senate's Defense total, $46,848,292,000 (CQ p. 1335) against $48.848 billion in the entry: the *Congressional Record*.
+- CQ House roll call 43 as corrected (p. 1352), 292–63 (D 191–19, R 101–44): no entry found with that tally; the vote's entry, if the calendar has it under another.
