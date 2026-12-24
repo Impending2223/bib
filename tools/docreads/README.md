@@ -1,0 +1,12 @@
+# Reading the AAPD and DDF, a run at a time
+
+The scripts with which the fourth reading session ran batches W2 and W3. All take their working folder from the environment: `export READS=<a folder outside the repository>`. It holds `src/` (the copies, each named by its Drive id), `txt/` (their text, `<id>.txt`, pages divided by form feeds), `runs/`, `readers/`, `bywork/`, `merge-notes/` and `tags.txt` (the calendar's `name:` tags, one a line). None of it goes into the repository.
+
+- `lists.sh`: the Drive id of each volume, and how the lists in `notes/aapd-reading/` and `notes/ddf-reading/` were made.
+- `mkddf.py`, `mkaapd.py`: a run's list, its text and the reader's assignment (`assign.py`, `mkrun.py`), the documents of `notes/aapd-reading/put-by.tsv` left out. `ORD=2` takes only order 2; the default is all.
+- `runs/persons-<volume>.txt` in the working folder: the volume's index of persons, taken from its text; the assignments name it.
+- `draftorph.py NAME`: a draft's entries of one document and day with no parent; `people.py NAME`: its new people rows against keys in use.
+- `premerge.sh NAME BYWORK.yaml`: brings a reader's patch into the tree; `edges.py`, `deadedges.py`, `dedupwit.py` serve it.
+- `massign1.py NAME SOURCE PAGES`: the merger's assignment, with `$READS/merge-notes/NAME.md` and `merge-notes/standing.md`.
+- `verify.py`: after a merge, that nothing is gone and every added entry stands; `sample.py`, `orphans.py`: to look at it.
+- `finishx.sh MESSAGEFILE NAME...`: folds the witnesses, commits and pushes; run under `tools/withlock.sh`, after `tools/claims/renew_hash.py --write` and `tidy2.py`. `EXCL` names what stays out of the commit.

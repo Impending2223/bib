@@ -4101,3 +4101,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Dates to check
 
 - Khrushchev's press conference in Austria on West Germany and Berlin: July 7 (II, no. 32, p. 107 n.1) or the farewell conference of July 8 (FRUS 1958–60, IX, doc. 327). With [[cal.1960-07-07.soviet-union]] and [[cal.1960-07-08.berlin-and-vienna]].
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 307-329 (order 1; aapd-1961-11, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-11-sonnet.md)
+
+### Records not yet read
+
+- FRUS 1961-63, XIV, doc. 133 (Grewe with Kennedy, Aug. 30). With [[cal.1961-08-30.berlin-and-vienna-18]].
+- FRUS 1961-63, Western Europe and Berlin microfiche supplement, doc. 161 (Rusk's call to Grewe, Sept. 6). With [[cal.1961-09-06.berlin-and-vienna-7]].
+- DzD IV/7 (the statements of Aug.-Sept. 1961 the notes cite).
+- The NATO archive's files at nato.int/cps/en/natohq/71081.htm and 71082.htm (Sept. 2 and 4, 1961). With [[cal.1961-09-04.europe-and-the-alliance]].
+- Stikker, *Bausteine*, 419 (July 11-12, 1961).
