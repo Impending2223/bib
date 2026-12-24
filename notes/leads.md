@@ -5966,3 +5966,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - Who "Harry" is in the Ball-McConaughy telephone talk on Indonesian oil and the road (FRUS 1961-63, XXIII, doc. 184; cal.1961-08-25.indonesia-2).
 - The State meeting of Thursday, Aug. 24, and the Steeves Plan draft behind the Southeast Asia talk (FRUS 1961-63, XXIV, doc. 168; cal.1961-08-25.laos-2): see docs. 165 and 167.
+
+## FRUS of Aug. 29-31, 1961 (frus-1961-08-9, merged Dec. 24, 2026)
+
+- `cal.1961-08-30.testing-6`: the day Washington recalled Arthur Dean from Geneva; Popović's remark gives only "by Aug. 31". Look in the Geneva delegation's telegrams, Central Files 397.5611-GE.
+- `cal.1961.vietnam-force-levels-3`: what Nolting means by the "CF agreement last spring"; look in FRUS I for April-June 1961.
+- `cal.1961-07-28.testing-13`: India's memorandum of July 28 itself; only the sentences quoted by the FRUS volume were read.
+- `cal.1961-08-30.berlin-and-vienna-8`: Grewe's own account, *Rückblenden*, 496, not reached.
