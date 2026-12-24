@@ -1,0 +1,19 @@
+patch: brezh2cd-hours
+by: 'merger of brezh2c and brezh2d, Dec. 24, 2026: hours the log gives set as fields'
+ops:
+- edit:
+    id: cal.1966-09-10.soviet-union-leadership
+    base: 0544400a
+    set:
+      time_range:
+      - 1966-09-10T06:00Z
+      - 1966-09-10T18:00Z
+      time_zone: Europe/Moscow
+- edit:
+    id: cal.1966-12-16.soviet-union-leadership-2
+    base: eb3e0e82
+    set:
+      time_range:
+      - 1966-12-16T08:00Z
+      - 1966-12-16T10:00Z
+      time_zone: Europe/Moscow

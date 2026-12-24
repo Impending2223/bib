@@ -6753,3 +6753,85 @@ Each awaits a source that gives its time; the book gives none.
 - DzD IV/7 (the statements of Aug.-Sept. 1961 the notes cite).
 - The NATO archive's files at nato.int/cps/en/natohq/71081.htm and 71082.htm (Sept. 2 and 4, 1961). With [[cal.1961-09-04.europe-and-the-alliance]].
 - Stikker, *Bausteine*, 419 (July 11-12, 1961).
+## FBI file 44-28601 (Liuzzo), parts 13 and 14 (liuzzoj, k, Sonnet readers, merged Dec. 24, 2026)
+- Part 1 of the file is not on the owner's Drive.
+- The trial record the appellants' brief cites as R. 1-942.
+- The first page of the memorandum on Rowe's "ultimate settlement" (part 13, PDF p. 10); the Attorney General's two enclosures of Dec. 27, 1965 (p. 6).
+- Human Events, Hoover's account of the director's duties (part 13, PDF p. 60).
+- The day the Supreme Court denied certiorari (part 14, p. 106 gives none).
+- The matter the California source speaks of (part 14, PDF p. 29) and the passages withheld on pp. 80 and 120.
+- Part III entry proposed for Gary Thomas Rowe Jr. (FBI informant, 1962-66); Gary May, The Informant (2005) treats him.
+## Presidium of the CPSU, vol. I, pp. 415-534 (prez-2a, Sonnet reader, merged Dec. 24, 2026)
+- The archival files the editors cite (f. 2 and f. 3): registered as witnesses, unread.
+- The article Khrushchev names on May 26, 1961 (I, 500): not identified by the page or the editors (1090 n.2).
+- "Rubakin" for "Rubakhin" (I, 527; 1092 n.15) is the editors' supposition.
+- I, 418: whom Mikoyan found not energetic, Puzikov or Yenyutin, the page does not say.
+- The editors' dates left as Checks: the Romanian congress June 18-25 (cal.1960-06-20.soviet-union); the UN closing the Congo airports Sept. 6 (cal.1960-09-05.congo: UN doc. S/4531); the Vlora withdrawal printed as May 1963 (cal.1961-05.soviet-union).
+## Presidium TsK KPSS, vols. I and III (prez-2b and 2e, Sonnet readers, merged Dec. 24, 2026)
+- cal.1962-10-25.south-asia: the *Pravda* article of Oct. 25, 1962, is known here through the editors (I, 1107 n.3). To check: the paper.
+- cal.1963-03-30.soviet-union-culture: "Куда ведет хлестаковщина", *Komsomol'skaya pravda*, Mar. 30, 1963; Yevtushenko's answer. To check: the article; Eggeling, *Politika i kul'tura*, 141-142 (cited at I, 1121 n.8).
+- cal.1963-02.soviet-union-culture: B. Runin, *Voprosy literatury*, 1963, no. 2. To check: the article.
+- cal.1961-12-02.soviet-union-2: the year of the Stroibank decree (*Vedomosti*, no. 49, st. 495).
+- cal.1962.soviet-union-7: the unit of the coal figures (I, 1101 n.2 prints thousands of tons).
+- *Apparat TsK KPSS i kul'tura, 1958-1964* (2005), 415, 426-27: the days of Grossman's talks with Kozhevnikov, Markov, Sartakov and Shchipachev (III, 995 n.10); entry cal.1962-02-23.soviet-union-culture-2.
+- *Pravda*, May 3 and 23, June 9, July 23 and 25, 1962: the texts named in III, 995-1004.
+- III, 994 cites *Pravda* of Mar. 18 for the joint statement it dates Mar. 27; cal.1962-03-27.berlin-and-vienna-5.
+## Presidium TsK KPSS, vol. III, pp. 71-232, 318-421 and nos. 222.0.1, 228.0.1-3 (prez-2d, 2j and 2h, Sonnet readers, merged Dec. 24, 2026)
+- cal.1961-03-23.albania: Kozlov commission's draft and economic proposals, RGANI f. 3, op. 12, d. 883, ll. 9-19.
+- cal.1961-05-13.berlin-and-vienna: the two Foreign Ministry memoranda, RGANI f. 3, op. 12, d. 911, ll. 17-89.
+- cal.1961-04-26.albania and cal.1961-05-15.china-foreign: texts not found by the editors.
+- The Bucharest, Albania and China papers cited at Salonika (KPSS i formirovanie sovetskoi politiki na Balkanakh, 2003): no copy in hand.
+- cal.1960-04-07.soviet-union-leadership: draft press statement on the tax law, RGANI f. 3, op. 12, d. 662, ll. 70-76.
+- cal.1961-02-16.soviet-union-agriculture-8: annexes 1-4 to the draft decree (apparatus, model structures, district model farms), RGANI f. 3, op. 12, d. 851, ll. 35-43, not printed.
+- *Pravda*, Apr. 28, 1962 (III, 1011 n.16: a bare reference, at the Soviet proposal for general disarmament).
+- S. A. Mikoyan, *Anatomiya Karibskogo krizisa* (2006): letters and instructions the notes name.
+- Preparatory material: III, 1007 n.4 (P58/III), 1008 n.6 (P58/IV), 1010 n.14 (P60/IV), 1012 n.26 (P61/VI), 1013 nn.9, 11 (P63/I, II), 1016 n.3 (P70/I), 1017 nn.3, 8 (P75/I, III). Where to look: RGANI, f. 3.
+## Presidium TsK KPSS, vol. I, pp. 700-880 (prez-2c, 2i and 2k, Sonnet readers, merged Dec. 24, 2026)
+- cal.1963-05-25.cuba: the text of the May 23 Soviet-Cuban statement, *Pravda*, May 25, 1963, not read.
+- P 125/XVII (Cambodia), P 140/V and P 145/I: printed by the editors' reference only, not read.
+- Kunaev made First Secretary of Kazakhstan after Khrushchev's removal, day not given (I, 1180 n.10); Sel'khoztekhnika reorganized after it (I, 1169 n.37).
+- Sakharov's memoirs on Khrushchev and the test ban (I, 1183 n.55): not read.
+- Gomułka's complaint on Czechoslovak deliveries, its time not given (I, 1176 n.13).
+- The texts in *Pravda* of Aug. 17, 21, 25 and 31 and Sept. 2, 6 and 10, 1964, cited by the editors, not read.
+- The works the editors cite (Bernov, Adzhubei, Khrushchev's memoirs, *Pravda* texts, the Kennedy letters): witnesses registered, not read.
+## Presidium TsK KPSS, vol. III, pp. 422-775 (prez-2f and 2g, Sonnet readers, merged Dec. 24, 2026)
+- The days of John XXIII's audience for Adzhubei and of Slipyj's release in 1963 (III, 1027 nn.8-9), each entered with a Check.
+- The month of the 1969 meeting of parties (III, 1022 n.9) and the day of *Renmin ribao*'s comment on the CPC's ninth plenum (III, 1022 n.6, quoting Kulik, 306).
+- Closed or missing and not seen: Ustinov's draft of Feb. 9 and Serbin's note of Mar. 19, 1963 (III, 1024 n.3); Lesechko's note of May 29 (III, 1031 n.3); Semichastny's note of May 27 on Zhukov (III, 1031 n.5; printed in Karpov, *Marshal Zhukov*, 1999, 608-10, not read).
+- Presidium resolutions and annexes the editors say are closed (III, 1048 n.5, 1049, 1050 nn.15, 17, 1052 n.4, 1054 n.10).
+- Gomułka's reaction to Khrushchev's fall: A. S. Stykalin's publication of the Brezhnev-Andropov note (III, 1057 n.4).
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 11-100 (brezh2a and brezh2b, Sonnet readers, merged Dec. 24, 2026)
+- cal.1965-07-17.cuba: the text of Brezhnev's letter to Fidel Castro sent from Bucharest on July 17 (II, 53); the log does not give it.
+- Records of the talks the log only times: Gollan's delegation, June 8 (II, 37); the North Vietnamese, June 9 (II, 37); the conference on the Algerian question, June 23 (II, 43); the Belgian party, July 7 (II, 49); the business of the Presidium sittings of April-July.
+- RGANI, f. 80, op. 1, d. 335, ll. 1-132 (II, 100): the diary itself, for the leaves and the struck names.
+- *Pravda* for the public receptions and visits of Aug.-Dec. 1965: the ambassadors, the DRV (Aug. 27), the Greek and East German delegations.
+- cal.1965-12-29.korea: the North Korean ambassador the record writes "Kim Ben Dik".
+- What "Vodopad" after General Sokolov's name (Nov. 1) and the record's "13/IV" (Sept. 12) mean.
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 101-166 (brezh2c and brezh2d, Sonnet readers, merged Dec. 24, 2026)
+- cal.1966-06-21 and 22: the Soviet records of the talks with de Gaulle; cal.1966-04-23 to 30: of the talks with the Indian and Syrian delegations; cal.1966-06-20: with Ri's DPRK economic delegation. The log gives the hours, not the business.
+- The Politburo protocols for the sittings the log times; the irrigation conference of June 15; the meeting of June 23 on the Warsaw Pact conference.
+- The explosion at the Rumyantsevo mine, Donbass, reported Apr. 28, 1966.
+- The two notes on the diary's last cover (II, 166), Mar. 2 and 9, entered under 1966, the diary's year; the pages give none.
+- Calendar entries taken from vols. I and II are worth checking for hours at 300 dpi: raised minutes are misread (30 as 20, 45 as 15, 57 as 52).
+- The volume's index of names: full names for the log's bare surnames still untagged; whether Silin and M. A. Silin, Afanasenko and Ye. I. Afanasenko are one person each.
+- sources/people.yaml holds two rows for some men: e-i-afanasenko and ye-i-afanasenko; alekseevsky and e-ye-alekseyevsky; gomulka-wladyslaw and gomu-ka-w-adys-aw.
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 167-231 (brezh2e and brezh2f, Sonnet readers, merged Dec. 24, 2026)
+- The log's May 9 entry and cal.1967-05-09.soviet-union-leadership: the landing at Sofia, 11:07, by which clock is not said.
+- The records of talks the log only times: Pompidou (July 8), Arismendi (July 18), Hoveyda (July 19), Gollan (Sept. 13-14), Dang Quang Minh (Sept. 16), Lê Duẩn (Oct. 14, Nov. 27, Dec. 2), the Spanish and Syrian parties (Nov. 15).
+- The business of the Politburo and Secretariat sittings, which the log does not give.
+- The meeting of the Central Committee secretaries with the report drafters (Sept. 23) and the drafts Brezhnev worked on at Zavidovo.
+- The register's bare rows sokolov and mikhailov hold different men; s-l-sokolov and n-a-mikhailov are new beside them, and cal.1968-12-13 and 1969-01 tag S. L. Sokolov as sokolov.
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 232-308 (brezh2g and brezh2h, Sonnet readers, merged Dec. 24, 2026)
+- Records of talks the log only times: Dang Quang Minh (Feb. 9), U Thant (Feb. 12), Ptasiński (Feb. 19), Kim Chang Bong (Feb. 26), the department heads (Mar. 20), the ambassadors (Apr. 11, Sept. 5), the Komsomol bureau (June 18), Chňoupek (June 8), Kekkonen (June 24), the agriculture meetings of June 15-17 and 26, Tsedenbal (Sept. 3), the Shah (Sept. 25), Indra (Sept. 26), the Czechoslovak delegations (Oct. 3-4).
+- The text of the letter to the Czechoslovak comrades sent to Gromyko on June 30 (II, 268).
+- The cipher telegrams and documents sent to the dacha and apartment are not identified.
+- sources/people.yaml: bare rows that may be the same man as a row with initials, left for the volume's index: pankin and b-d-pankin; lesnichy and p-s-lesnichy; yeliseyev and g-p-yeliseyev; grigoryev and m-g-grigoryev; golikov and v-a-golikov; vorobyev and g-i-vorobyov.
+- The name tags gomulka-wladyslaw and gomu-ka-w-adys-aw both stand in the calendar.
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 309-381 (brezh2i and brezh2j, Sonnet readers, merged Dec. 24, 2026)
+- The Politburo's and Secretariat's business on the 1969 log's days: the log gives hours and members, seldom matters; the protocols (RGANI) are not read.
+- The register's row `ussedi` (name "Ussedi"): the log has Усседик (p. 321), Ussedik.
+- The Finnish talks of Mar. 27: the log prints "2:30" after an 8:15 p.m. reception (p. 325).
+- The Korean ambassador, Тен Ду Хван (p. 333): the Korean form of the name not established.
+- Kulikov (p. 335) is taken as I. I. Kulikov from the volume's index; in that company V. G. Kulikov might be expected.
+- The original of the log, a working journal: RGANI f. 80, op. 1, d. 339, ll. 1-185 (II, 381).
+- Records of talks the log only times: Bashev (July 25), Hoffmann (Nov. 27), the East German delegation (Dec. 2), Pak Song-chol (Dec. 9), Sadat (Dec. 10), Lê Duẩn (Dec. 30), Sunay (Nov. 20).

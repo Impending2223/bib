@@ -10,6 +10,8 @@ STYLE (keep it):
       drop: [[start of its unit, start of the standing unit that tells it], ...]   its sources go to that unit's part
       stand: [[old words, new words], ...]     on the standing side's line
       gone: [part numbers]     parts of the other side that the standing side moved to another entry: their rows go too
+    Where one side moved parts of the line to entries of their own, that side stands (`swap`): the other's old parts must
+    not come back. A row left with no part is printed ("ROW GONE"): see that the entry the part went to has the source.
     A base unit the other side reworded or left out stands as the standing side has it, and is printed ("reworded").
  3. A row of the other side's claim map follows its parts: to the standing parts that hold the same units, and to the new
     ones. One source on both sides: its parts are the two lists together.
@@ -118,7 +120,8 @@ def join(e, ch):
     out = []
     for key in order:
         v = rows[key]
-        if not v:
+        if not v:                                              # its part was moved to another entry by the standing side
+            msgs.append(f"ROW GONE: {key}")
             continue
         nums = sorted((x for x in v if x.isdigit()), key=int)
         rest = [x for x in v if not x.isdigit() and not (x == "?" and nums)]
