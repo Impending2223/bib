@@ -4692,3 +4692,8 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - McGhee's analysis of relations with the Germans, which Rusk answers (XV, doc. 201, not read; `cal.1967-03-01.west-germany`).
 - The country of the Mar. 5 INR summary (XXIV, doc. 332; `cal.1967-03-05.africa`).
 - The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
+
+## FRUS documents of Mar. 11-17, 1967 (frus-1967-03-3, Dec. 24, 2026)
+
+- The Chung-Rusk and Kim-McNamara memoranda of Mar. 15 (XXIX, pt. 1, doc. 111, an editorial note; `cal.1967-03-15.korea`, `cal.1967-03-15.japan-and-korea-korean-troops-2`), not read.
+- The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.

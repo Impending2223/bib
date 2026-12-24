@@ -43,3 +43,9 @@ Every unit within the span that a source dates is told, or is in an entry named 
 ### Foreign
 
 - The unprinted telegrams and memoranda behind "To check:" in the patch, registered in the witnesses file; none was read.
+
+## Merger's preparation (Dec. 24, 2026)
+
+Three adds became words or cites on entries already held (`cal.1967-04-01.latin-america`, `cal.1967-03-29.greece`, `cal.1967-04-07.latin-america-dominican-republic`). Two units added from V, doc. 132, n.6 (`cal.1964.vietnam-saigon`, `cal.1965-05.vietnam-saigon`); the London meeting of XIII, doc. 246 dated on `cal.1966-04.europe-and-the-alliance-2`. Five people tags moved to held keys.
+
+At the merge: take out the rows el-feki, a-r-khan, luis-amiama-tio, ignacio-iribarren-borges, polibio-diaz from `sources/people.yaml`; add `follows` iraq-2 (04-06) to iraq (04-05), pakistan (04-07) to south-asia (04-05), middle-east-yemen-3 (04-07) to middle-east-yemen (04-07), india-2 (04-10) to south-asia (04-05).
