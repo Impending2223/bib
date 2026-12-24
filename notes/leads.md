@@ -3857,3 +3857,8 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - cal.1961-06-05.korea: McConaughy's forecast that Park Chung-hee would replace Chang Do-young; the calendar's July entries have the act.
 - I, doc. 66: the text's "[not?]" leaves McGarr's sentence on British and American experience unsure (cal.1961-06-07.vietnam). Check the Lemnitzer Papers.
 - V, doc. 91 has Dirksen ask whether "the Germans" are all out of Austria, perhaps for "the Russians" (cal.1961-06-06.berlin-and-vienna-10).
+
+## FRUS, June 7-12, 1961 (patch `2026-12-22-frus-1961-06-3-sonnet`; merger's copy, Dec. 24, 2026)
+
+- The telegrams, letters and memoranda that the documents' footnotes name are witness rows, unread (`sources/witnesses/`, from `notes/frus-reading/1961-06-3.tsv`).
+- X, doc. 227: Appendix B of the Lemnitzer estimate, the list of second- and third-line Cuban leaders, is not printed (cal.1961-06-08.cuba-2).
