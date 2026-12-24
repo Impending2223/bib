@@ -1525,12 +1525,13 @@ entries:
     date: '1964-11-03'
     thread: soviet-union
     also: [elections-1964]
-    c: 'Election day. Dobrynin hands Thompson the Soviet government''s note for Johnson, at his ranch: both sides to cut military spending further without formal agreements; mutual troop reductions in Europe; relations of trust "including through established confidential channels." Brezhnev for sending it before the result. By Dobrynin''s account.'
-    n: '[[w.dobrynin-in-confidence]], 137. Names: Dobrynin, Thompson, Johnson, Brezhnev.'
+    c: 'Election day. Dobrynin hands Thompson the Soviet government''s note for Johnson, at his ranch: both sides to cut military spending further without formal agreements; mutual troop reductions in Europe; relations of trust "including through established confidential channels." Brezhnev for sending it before the result. By Dobrynin''s account.{1} U.N. financing and bilateral matters also raised.{2}'
+    n: '[FRUS 1964–68, XI, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v11/d61) (n.3). [[w.dobrynin-in-confidence]], 137. Names: Dobrynin, Thompson, Johnson, Brezhnev.'
     src:
-      c: 839ea80b
+      c: 4681ae3a
       rows:
-        - 'w.dobrynin-in-confidence 137: all'
+        - 'w.dobrynin-in-confidence 137: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v11/d61: 2'
     tags: [name:dobrynin-anatoly, name:thompson-llewellyn-e, name:johnson-lyndon-b, name:brezhnev-leonid]
     time_range:
       - 1964-11-03T14:00Z
@@ -2554,6 +2555,15 @@ entries:
         - 'w.kang-sheng-nianpu 357: 1'
         - 'via w.kang-sheng-nianpu 357 n.1718: 1'
     tags: [name:zhou-enlai, name:he-long, name:kang-sheng, name:liu-xiao, name:wu-xiuquan, name:pan-zili, name:qiao-guanhua, polity:prc]
+  - id: cal.1964-11-04.vietnam-air-war
+    when: Nov. 4
+    date: '1964-11-04'
+    place: washington
+    thread: vietnam-air-war
+    also: [vietnam]
+    c: 'Joint Chiefs, JCSM-933-64: strong reprisal against North Vietnam for the Biên Hòa airfield attack.'
+    n: '[FRUS 1964–68, II, doc. 51](https://history.state.gov/historicaldocuments/frus1964-68v02/d51) (para. 4, as the memorandum of Jan. 29, 1965 recalls it). Made public: FRUS 1964–68, II (1996). To check: JCSM-933-64, Nov. 4, 1964 (cited by FRUS 1964–68, II, doc. 51 n.5, to vol. I, doc. 395 n.3). See [[cal.1964-11-01.vietnam]]. Names: Wheeler.'
+    tags: [name:wheeler-earle]
   - id: cal.1964-11-05.republican-party
     when: Nov. 5
     date: '1964-11-05'
@@ -5845,14 +5855,18 @@ entries:
     date: '1964-11-14'
     place: washington
     thread: vietnam
-    c: 'The Joint Chiefs to McNamara, JCSM-955-64, on the enemy''s reactions to strikes on the North: Hanoi and Peking would try propaganda and diplomacy; the DRV and the Chinese "unlikely to expand the conflict"; China "very reluctant" to enter the fighting; no significant shortfalls short of the upper scale of action. Their program of Nov. 4 repeated.'
-    n: '[FRUS 1964–68, I, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v01/d411). [[w.cosmas-joint-chiefs-of-staff-2012]], 157–58. See [[cal.1964-11-03.vietnam]]. Names: McNamara.'
+    c: 'The Joint Chiefs to McNamara, JCSM-955-64, on the enemy''s reactions to strikes on the North: Hanoi and Peking would try propaganda and diplomacy; the DRV and the Chinese "unlikely to expand the conflict"; China "very reluctant" to enter the fighting; no significant shortfalls short of the upper scale of action.{2} The reprisals recommended for Biên Hòa apply equally, they advise, to any later provocation of the kind in Southeast Asia.{4} Their program of Nov. 4 repeated.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1964–68, I, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v01/d411). [FRUS 1964–68, II, doc. 51](https://history.state.gov/historicaldocuments/frus1964-68v02/d51) (para. 4, as the memorandum of Jan. 29, 1965 recalls JCSM-955-64). [[w.cosmas-joint-chiefs-of-staff-2012]], 157–58. See [[cal.1964-11-03.vietnam]]. Names: McNamara.'
     src:
-      c: f3f240d0
+      c: '05105754'
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d411: all'
-        - 'via x.1964-11-14.jcsm-955-64-to-mcnamara-nov-14-1964: all'
-        - 'w.cosmas-joint-chiefs-of-staff-2012 157–58: all'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d411: 2, 3'
+        - 'via x.1964-11-14.jcsm-955-64-to-mcnamara-nov-14-1964: 2, 3'
+        - 'w.cosmas-joint-chiefs-of-staff-2012 157–58: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d51: 4'
     tags: [name:mcnamara-robert-s, name:wheeler-earle, a:place:hanoi, a:place:peking, a:polity:prc]
   - id: cal.1964-11-14.poverty
     when: Nov. 14
@@ -7307,6 +7321,13 @@ entries:
     c: Wilkins is placed on probation for a year and a day for violating the Federal Firearms Act.
     n: '[[w.fbi-liuzzo-file]], part 12, PDF p. 79 (General Investigative Division slip, Dec. 1965, date partly cut off). Names: Wilkins.'
     tags: [name:wilkins-collie-leroy-jr]
+  - id: cal.1964-11-16.trade
+    when: Nov. 16
+    date: '1964-11-16'
+    thread: trade
+    also: [european-community]
+    c: The principal trading countries table their industrial exceptions lists in the Kennedy Round; agriculture is left out, which some read as weakening the American resolve to link it with industry.
+    n: '[FRUS 1964–68, VIII, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v08/d272).'
   - id: cal.1964-11-17.vietnam
     when: Nov. 17
     date: '1964-11-17'
@@ -8605,13 +8626,14 @@ entries:
     date: '1964-11-22'
     place: strasbourg
     thread: france
-    c: 'De Gaulle speaks at Strasbourg, commemorating its liberation in 1944.{1} In the Place Kléber he recalls the offensive of Nov. 14, 1944, and how Leclerc''s 2nd Armored Division took Saverne and, on the 23rd, Strasbourg, losing 120 killed and wounded and taking 13,000 prisoners. Franco-German cooperation, he says, is the only base for western Europe''s union: the Six must bring agriculture into the Common Market and organize their own defense, allied to America but independent.{2}'
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Nov. 22, 1964. [[w.gaulle-discours-et-messages-vol]], 312–316. Names: de Gaulle.'
+    c: 'De Gaulle speaks at Strasbourg, commemorating its liberation in 1944.{1} In the Place Kléber he recalls the offensive of Nov. 14, 1944, and how Leclerc''s 2nd Armored Division took Saverne and, on the 23rd, Strasbourg, losing 120 killed and wounded and taking 13,000 prisoners. Franco-German cooperation, he says, is the only base for western Europe''s union: the Six must bring agriculture into the Common Market and organize their own defense, allied to America but independent.{2} Political union, he says, "is first of all the field of defense."{3}'
+    n: '[FRUS 1964–68, XIII, doc. 72](https://history.state.gov/historicaldocuments/frus1964-68v13/d72). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Nov. 22, 1964. [[w.gaulle-discours-et-messages-vol]], 312–316. Names: de Gaulle.'
     src:
-      c: 1213e09f
+      c: 37cd1c78
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Nov. 22, 1964: 1'
         - 'w.gaulle-discours-et-messages-vol 312–316: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v13/d72: 3'
     tags: [name:de-gaulle-charles]
   - id: cal.1964-11-23.assassination
     when: Nov. 23
@@ -9383,9 +9405,14 @@ entries:
     place: cairo
     thread: egypt
     also: [congo, belgium]
-    c: 'Cairo, Thanksgiving Day. Several hundred African students attack the embassy, after the American and Belgian rescue at Stanleyville; the USIS library burned. Battle protests. Nov. 30, the Prime Minister: the UAR''s deep regret; it will negotiate compensation.'
-    n: 'FRUS 1964–68, XVIII, docs. [110](https://history.state.gov/historicaldocuments/frus1964-68v18/d110), [111](https://history.state.gov/historicaldocuments/frus1964-68v18/d111). To check: [[w.burns-economic-aid-and-american]]; [[w.ferris-nassers-gamble]]. Names: Battle.'
-    tags: [name:battle-lucius-d, a:place:cairo, a:place:stanleyville]
+    c: 'Cairo, Thanksgiving Day. Several hundred African students attack the embassy, after the American and Belgian rescue at Stanleyville; the USIS library burned. Battle protests. Nov. 30, the Prime Minister: the UAR''s deep regret; it will negotiate compensation.{1} The UAR later offers a building to house the library meanwhile; Talbot lays the burning partly to its laxity.{2}'
+    n: '[FRUS 1964–68, XXI, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v21/d6) (Talbot, Jan. 13). FRUS 1964–68, XVIII, docs. [110](https://history.state.gov/historicaldocuments/frus1964-68v18/d110), [111](https://history.state.gov/historicaldocuments/frus1964-68v18/d111). To check: [[w.burns-economic-aid-and-american]]; [[w.ferris-nassers-gamble]]. Names: Battle, Talbot.'
+    src:
+      c: af6d9b3e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v18/d110: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d6: 2'
+    tags: [name:battle-lucius-d, a:place:cairo, a:place:stanleyville, name:talbot-phillips]
   - id: cal.1964-11-26.vietnam-congress
     when: Nov. 26
     date: '1964-11-26'
@@ -11418,6 +11445,29 @@ entries:
     thread: europe-and-the-alliance
     c: The disagreements over the multilateral force show at the annual conference of NATO parliamentarians in Paris.
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1185 n.5 (the editors'' note).'
+  - id: cal.1964-11.europe-and-the-alliance-3
+    when: Nov.
+    date: 1964-11
+    thread: europe-and-the-alliance
+    also: [european-community, west-germany]
+    c: Erhard's government floats a plan for slow movement to political union, defense included, strengthening the European Communities. Washington calls it "a constructive contribution" to European unification within Atlantic partnership.
+    n: '[FRUS 1964–68, XIII, doc. 72](https://history.state.gov/historicaldocuments/frus1964-68v13/d72) (the attached paper: floated in November 1964; the comment not dated). To check: the text of the US comment on the Erhard plan (cited by FRUS 1964–68, XIII, doc. 72). Names: Erhard.'
+    tags: [name:erhard-ludwig, ok:fields-place]
+  - id: cal.1964-11.europe-and-the-alliance-2
+    when: Nov.
+    date: 1964-11
+    thread: europe-and-the-alliance
+    also: [european-community, italy]
+    c: Italy floats a plan for European political union with an important part for the European Parliament, defense to be discussed when necessary.
+    n: '[FRUS 1964–68, XIII, doc. 72](https://history.state.gov/historicaldocuments/frus1964-68v13/d72) (the attached paper: floated in November 1964; less precise on defense than Erhard''s).'
+    tags: [polity:it]
+  - id: cal.1964-11.cyprus
+    when: Nov.
+    date: 1964-11
+    thread: cyprus
+    c: The government of Cyprus permits a Turkish troop rotation, the action Bernardes's letter is to cite against it.
+    n: '[FRUS 1964–68, XVI, doc. 176](https://history.state.gov/historicaldocuments/frus1964-68v16/d176) (Belcher, Feb. 10, 1965: "GOC action last November permitting rotation"). See [[cal.1965-02-09.cyprus]]. Names: Bernardes. Check: the day; that the rotation was Turkish.'
+    tags: [name:bernardes-carlos-alfredo]
   - id: cal.1964-11.elections-1964-2
     when: Nov., after the 3rd
     date: 1964-11

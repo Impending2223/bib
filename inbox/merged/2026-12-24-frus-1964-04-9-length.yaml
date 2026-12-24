@@ -1,0 +1,36 @@
+patch: frus-1964-04-9-length
+by: 'frus-1964-04-9 merger, Dec. 24, 2026: lines brought to length (C9)'
+ops:
+- add:
+    entry:
+      id: cal.1964-05-06.west-germany
+      when: May 6
+      date: '1964-05-06'
+      thread: west-germany
+      also:
+      - press-and-broadcasting
+      place: washington
+      time: 1964-05-06T20:30Z
+      time_zone: America/New_York
+      part_of: cal.1964-05-06.press-and-broadcasting
+      c: 'Johnson, asked about his reported remark to Erhard that Germans should put themselves in the Russians'' shoes: he told a German newspaperman informally of the American wish to avoid war and find peace, by the Golden Rule.'
+      n: '[1963–64 Pub. Papers 621](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=705). Names: Johnson, Erhard.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:erhard-ludwig
+- edit:
+    id: cal.1964-04-25.laos
+    base: 42ad49a6
+    kind: reword
+    set:
+      c: 'McNamara to Johnson: "I see only two ways to prevent an expansion of the influence of the Pathet Lao in Laos: either we must support the Geneva Accords or we must be prepared to introduce U.S. forces into that country. Of the two I much prefer the first." Low-level reconnaissance by American aircraft.{1} McNamara, asked by Johnson that afternoon: accept Bill Bundy''s recommendations, force the junta to back a Geneva government; otherwise an agreement is broken and Laos may be lost; the Pathet Lao will refuse a government that shuts them out or cuts their influence, and could move militarily; the junta must take Souvanna Phouma as premier, the Pathet Lao with him.{2}'
+- edit:
+    id: cal.1964-05-06.press-and-broadcasting
+    base: 9458f2f4
+    kind: reword
+    set:
+      c: 'The south lawn, 4:30 p.m.{1} Johnson''s news conference for the reporters and their families, more than a thousand: punch, the Marine Band, a twelve-minute statement on spending, profits and wages;{2} the children;{3} the beagles.{4} A slowdown in the Senate on the food stamp, poverty, Appalachia and medical aid bills: he "would seriously consider coming back here" after the conventions;{5} "The people''s business must come first."{6} Russell Baker in the *Times*: "In his search for the ideal news conference, President Johnson is like a woman buying a hat."{7} Asked about his reported remark to Erhard: no differences with Erhard.{8}'
+- follows:
+    id: cal.1964-05-06.west-germany
+    add:
+    - cal.1964-05-03.west-germany

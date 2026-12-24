@@ -228,3 +228,8 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-12-09 | *New York Times* | interview with McCormack | on the succession law and his health | CQ Weekly Report, Dec. 13, 1963, 2165-2167 (interview not read) | cq-1963-12-b
 1962-03-09 | *Le Monde* | article, p. 16 | the accord of the Six's ministers at Brussels, Mar. 5-7 | DDF 1962, I, 127 n.1 | ddf-1962-1-r11
 1961-07-08 | *Newsday* | article, Hoffa interviewed | he would soon control the labor movement, then take over the party that loses in 1964 | [[w.cq-weekly-report]], July 14, 1961, 1237 | cq-1961-07-14
+1964-05-04 | *Izvestiia* | interview | Khrushchev supports Makarios on Cyprus | FRUS 1964-68, XVI, doc. 39 n.4 (not read) | frus-1964-05-2
+1964-05-05 | *New York Times* | article (Tad Szulc) | Moscoso's resignation; Latin American disillusionment with the Alliance | FRUS 1964-68, XXXI, doc. 12 n.2 | frus-1964-05-2
+1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
+1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
+1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3
