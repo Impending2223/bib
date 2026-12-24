@@ -6996,3 +6996,32 @@ Each awaits a source that gives its time; the book gives none.
 - The twelve-actions letter is dated July 6 (p. 26); *The COINTELPRO Papers* have July 5 (cal.1968-07-05.intelligence).
 - Undated, wait for the documents: the American Legion's and VFW's printing of Bureau pamphlets on SDS and the DuBois Clubs (p. 49); letters to parents on communes and roommates, an actress's pregnancy sent to a gossip columnist, a law partner's affair (p. 51 n. 213); anonymous letters on an activist professor to a state investigating committee's chairman (p. 60).
 - Dates not known: Hoover's oral briefings of Attorneys General and Presidents (p. 69); the three-man White Hate "COINTELPRO unit" (p. 62 n. 252).
+## CQ Weekly Report, Aug. 25, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-25-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-21.crime-and-hijacking-2: the House vote on H.R. 8384, 373–5 (CQ p. 1473) or 374–5 (p. 1498); the *Congressional Record*.
+- cal.1961-08-21.crime-and-hijacking-2: the Convention on the High Seas as CQ has Representative Harris date it (1960); the *Congressional Record*, Aug. 21, 1961.
+## CQ Weekly Report, Sept. 1, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-09-01-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-08.transportation-3: CQ names the Senate Finance Committee for the airline bill S. 1969 (p. 1511); S. Rept. 688.
+- cal.1961-08-10.economy: H. Rept. 882 reported Aug. 10 (CQ, Aug. 18, 1455) or Aug. 2 (Sept. 1, 1514); the report.
+## CQ Weekly Report, Sept. 8, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-09-08-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-24.alabama: Governor Patterson's Aug. 24 message returning the redistricting bill, not held; the Alabama legislative journals.
+- cal.1961-09-01.economy-3: the veto message on H.R. 4640, not found in the 1961 Public Papers by title; CQ prints it (p. 1558); the *Congressional Record*.
+- cal.1961-08-31.medicare: Senator McNamara's Aug. 30 letter, released with the reply; the Public Papers print only the reply.
+- cal.1961-07-31.labor-2: CQ (p. 1541) gives H.R. 7234–35 and 7324–35; the *Congressional Record*.
+- cal.1961-07-17.conservation: the day the Senate Interior Committee reported S. 174, July 17 or July 27 (CQ p. 1543); S. Rept. 635.
+- cal.1961-09-08.congress: the House Judiciary vote, dated "Sept. 9" in the issue dated Sept. 8 (CQ p. 1549); the *Congressional Record*.
+## CQ Weekly Report, Sept. 15, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-09-09.voting-rights-2: United States Commission on Civil Rights, *Voting* (1961 report, book 1), released Sept. 9; not read (CQ p. 1582).
+- cal.1961-09-09.transportation: *Project Horizon*, report of the Task Force on National Aviation Goals, 1961; not read (CQ p. 1593).
+- cal.1961-09.desegregation-schools-2: *Southern School News* on the 1961–62 school opening (CQ p. 1586).
+## CQ Weekly Report, Sept. 22, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-09-22-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-18.civil-rights-the-executive: whether the box score's Aug. 18 House report under H.R. 7371 means H.R. 6496; the *Congressional Record* or the House report.
+- congress/appropriations.yaml: CQ's appropriations status table (p. 1644) is not entered there; the session's table is read off the *Congressional Record*.
+- cal.1961-07-14.program: CQ (p. 1630) says H.R. 8666 passed the Senate July 14; which bill passed; the *Congressional Record*.
+- cal.1961-09-18.farm: the barley bill report's number, H. Rept. 1149 or 1194 (CQ p. 1618); the report.
+- cal.1961-09-15.testing: its map should be checked, and CQ's account of the announcement (p. 1643, in cal.1961-09-15.testing-7) joined to it if one event.
+## CQ Weekly Report, Sept. 29, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-09-01.transportation-2: CQ gives both Sept. 1 (box score, p. ii) and Aug. 22 (p. 1679) for the Senate's passage of the airport bill, H.R. 8102; the Congressional Record would settle it.

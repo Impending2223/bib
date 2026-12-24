@@ -4161,12 +4161,13 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '"Meiguo gangtie gongren douzheng huode shengli" 美国钢铁工人斗争获得胜利 ("American Steelworkers'' Struggle Wins"), [[w.renmin-ribao]], [Jan. 7, 1960, 6](https://cn.govopendata.com/renminribao/1960/01/07/6/). See also the *Cankao xiaoxi* item of Jan. 7 at 3 (the signing, Cooper and McDonald, Mitchell present). [[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: McDonald, Nixon, Mitchell.'
+    n: '"Meiguo gangtie gongren douzheng huode shengli" 美国钢铁工人斗争获得胜利 ("American Steelworkers'' Struggle Wins"), [[w.renmin-ribao]], [Jan. 7, 1960, 6](https://cn.govopendata.com/renminribao/1960/01/07/6/). See also the *Cankao xiaoxi* item of Jan. 7 at 3 (the signing, Cooper and McDonald, Mitchell present). [[w.cq-weekly-report]], Jan. 8, 1960, 42. [[w.cq-weekly-report]], Sept. 15, 1961, 1596. Names: McDonald, Nixon, Mitchell.'
     src:
       c: 47d4297c
       rows:
         - 'https://cn.govopendata.com/renminribao/1960/01/07/6/: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 42: 2, 4'
+        - 'w.cq-weekly-report Sept. 15, 1961, 1596: 2'
     tags: [name:mcdonald-david-l, name:nixon-richard-m, name:mitchell-james-p]
   - id: cal.1960-01-05.jewish-diaspora-2
     when: Jan. 5
@@ -26444,8 +26445,16 @@ entries:
     when: Jan. 16
     date: '1960-01-16'
     thread: space
-    c: Wallops Island, Va. The National Aeronautics and Space Administration launches an aluminum-coated sphere 250 miles up, brighter than the stars, in a rocket nose. It is the last of a series testing whether a packaged plastic sphere can be sent high and inflated. Similar inflatable spheres are to go into earth orbit next spring in communications tests. Reuters.
-    n: '"Mei shiyan fa jian suliao qiuti" 美试验发箭塑料球体 ("U.S. Tests Rocket-Launched Plastic Sphere"), [[w.cankao-xiaoxi]], [Jan. 20, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/). Check: the place key (Wallops Island is not in the gazetteer).'
+    c: Wallops Island, Va. The National Aeronautics and Space Administration launches an aluminum-coated sphere 250 miles up, brighter than the stars, in a rocket nose.{2} A Bell Telephone transmitter at Holmdel, N.J., sends a signal off the reflector to a receiver near Boston.{4} It is the last of a series testing whether a packaged plastic sphere can be sent high and inflated. Similar inflatable spheres are to go into earth orbit next spring in communications tests. Reuters.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '"Mei shiyan fa jian suliao qiuti" 美试验发箭塑料球体 ("U.S. Tests Rocket-Launched Plastic Sphere"), [[w.cankao-xiaoxi]], [Jan. 20, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/). [[w.cq-weekly-report]], Sept. 1, 1961, 1517. Check: the place key (Wallops Island is not in the gazetteer).'
+    src:
+      c: 4e9e4a11
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/: 2, 3'
+        - 'w.cq-weekly-report Sept. 1, 1961, 1517: 4'
   - id: cal.1960-01-16.africa-algeria-morocco
     when: Jan. 16
     date: '1960-01-16'
@@ -38098,6 +38107,64 @@ entries:
         - 'w.cq-weekly-report Mar. 25, 1960, 478: date'
         - 'w.cq-weekly-report Apr. 22, 1960, 663: 1'
     tags: [name:hennings-thomas-c-jr]
+    conflict:
+      - field: n
+        ours: 'S. 2436, 86th Cong. The Senate sat from noon to 5:51 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D27](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=25). [[w.cq-weekly-report]], Jan. 29, 1960, 176. [[w.cq-weekly-report]], Jan. 29, 1960 (Congressional Boxscore, unpaged). [[w.cq-weekly-report]], Jan. 29, 1960, 173. [[w.cq-weekly-report]], Feb. 12, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 18. [[w.cq-weekly-report]], Dec. 2, 1960, 1930. [[w.cq-weekly-report]], Apr. 22, 1960, 663. The order: after [[cal.1960-01-25.congress-14]] and [[cal.1960-01-25.congress-3]] and [[cal.1960-01-25.congress-4]], [[w.cq-weekly-report]], Jan. 29, 1960, 173–75. [[w.cq-weekly-report]], July 1, 1960, 1157; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Mar. 25, 1960, 478. Check: that the "clean elections" bill of CQ is this Hennings bill. See [[cal.1960-01-19.congress]]. Names: Hennings.'
+        theirs: 'S. 2436, 86th Cong. The Senate sat from noon to 5:51 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D27](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=25). [[w.cq-weekly-report]], Jan. 29, 1960, 176. [[w.cq-weekly-report]], Jan. 29, 1960 (Congressional Boxscore, unpaged). [[w.cq-weekly-report]], Jan. 29, 1960, 173. [[w.cq-weekly-report]], Feb. 12, 1960, ii. [[w.cq-weekly-report]], Apr. 22, 1960, 663. [[w.cq-weekly-report]], Sept. 15, 1961, 1589. The order: after [[cal.1960-01-25.congress-14]] and [[cal.1960-01-25.congress-3]] and [[cal.1960-01-25.congress-4]], [[w.cq-weekly-report]], Jan. 29, 1960, 173–75. [[w.cq-weekly-report]], July 1, 1960, 1157; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Mar. 25, 1960, 478. Check: that the "clean elections" bill of CQ is this Hennings bill. See [[cal.1960-01-19.congress]]. Names: Hennings.'
+        base: 'S. 2436, 86th Cong. The Senate sat from noon to 5:51 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D27](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=25). [[w.cq-weekly-report]], Jan. 29, 1960, 176. [[w.cq-weekly-report]], Jan. 29, 1960 (Congressional Boxscore, unpaged). [[w.cq-weekly-report]], Jan. 29, 1960, 173. [[w.cq-weekly-report]], Feb. 12, 1960, ii. [[w.cq-weekly-report]], Apr. 22, 1960, 663. The order: after [[cal.1960-01-25.congress-14]] and [[cal.1960-01-25.congress-3]] and [[cal.1960-01-25.congress-4]], [[w.cq-weekly-report]], Jan. 29, 1960, 173–75. [[w.cq-weekly-report]], July 1, 1960, 1157; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Mar. 25, 1960, 478. Check: that the "clean elections" bill of CQ is this Hennings bill. See [[cal.1960-01-19.congress]]. Names: Hennings.'
+        from: git merge lists/cal/196001.yaml
+      - field: src
+        ours:
+          c: c653bc7d
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
+            - 'https://voteview.com/rollcall/RS0860218: 1'
+            - 'w.cq-weekly-report Jan. 29, 1960, 176: 3'
+            - 'w.cq-weekly-report Jan. 29, 1960: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, 173: 4'
+            - 'w.cq-weekly-report July 1, 1960, 1157: 1, 5'
+            - 'w.cq-weekly-report Feb. 12, 1960, ii: date'
+            - 'w.cq-weekly-report July 1, 1960, ii: date'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1, 5, 6, 3, 4'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1, 5, 6, 3, 4'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1, 5, 6, 3, 4'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: 1, 5, 6, 3, 4'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 18: 1, 7'
+            - 'w.cq-weekly-report Dec. 2, 1960, 1930: 1'
+            - 'w.cq-weekly-report Mar. 25, 1960, 478: date'
+            - 'w.cq-weekly-report Apr. 22, 1960, 663: 1'
+        theirs:
+          c: 57ca5c5d
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
+            - 'https://voteview.com/rollcall/RS0860218: 1'
+            - 'w.cq-weekly-report Jan. 29, 1960, 176: 3'
+            - 'w.cq-weekly-report Jan. 29, 1960: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, 173: 4'
+            - 'w.cq-weekly-report July 1, 1960, 1157: 1, 5'
+            - 'w.cq-weekly-report July 1, 1960, 1116: date'
+            - 'w.cq-weekly-report Feb. 12, 1960, ii: date'
+            - 'w.cq-weekly-report July 15, 1960, 1224: date'
+            - 'w.cq-weekly-report Mar. 25, 1960, 478: date'
+            - 'w.cq-weekly-report Apr. 22, 1960, 663: 1'
+            - 'w.cq-weekly-report Sept. 15, 1961, 1589: 5'
+        base:
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
+            - 'https://voteview.com/rollcall/RS0860218: 1'
+            - 'w.cq-weekly-report Jan. 29, 1960, 176: 3'
+            - 'w.cq-weekly-report Jan. 29, 1960: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, 173: 4'
+            - 'w.cq-weekly-report July 1, 1960, 1157: 1, 5'
+            - 'w.cq-weekly-report July 1, 1960, 1116: date'
+            - 'w.cq-weekly-report Feb. 12, 1960, ii: date'
+            - 'w.cq-weekly-report July 15, 1960, 1224: date'
+            - 'w.cq-weekly-report Mar. 25, 1960, 478: date'
+            - 'w.cq-weekly-report Apr. 22, 1960, 663: 1'
+          c: 57ca5c5d
+        from: git merge lists/cal/196001.yaml
     time_range:
       - 1960-01-25T17:00Z
       - 1960-01-25T22:51Z
@@ -52083,6 +52150,27 @@ entries:
     c: Americans for Constitutional Action makes its first cash campaign contribution, to Robert Morris, the conservative seeking to unseat Senator Case in New Jersey's Apr. 19 Republican primary.
     n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1657. Names: Morris, Case. Check: whether the gift was made before the primary.'
     tags: [name:robert-b-morris, name:case-clifford-p, state:nj]
+  - id: cal.1960.elections-1960-11-3
+    when: '1960'
+    date: '1960'
+    thread: elections-1960
+    c: Passman refuses to endorse the Kennedy–Johnson ticket, for its platform's liberal economics and civil rights, the first Democratic nominee he has not supported; Kennedy runs behind Nixon and an unpledged States Rights ticket in his district.
+    n: '[[w.cq-weekly-report]], Sept. 8, 1961, 1556. Outside observers put the weak Kennedy vote and Davis''s big win over Morrison down to anti-Catholic feeling; district observers to conservatism. Names: Passman, Kennedy, Johnson.'
+    tags: [name:passman-otto-e, name:kennedy-john-f, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1960.governors
+    when: '1960'
+    date: '1960'
+    thread: governors
+    c: Passman backs Jimmie H. Davis for the Democratic nomination for Governor of Louisiana; Davis carries the 5th District overwhelmingly over deLesseps Morrison.
+    n: '[[w.cq-weekly-report]], Sept. 8, 1961, 1556. Names: Passman, Davis, Morrison. Check: CQ prints deLessups; the primaries ran into January 1960.'
+    tags: [name:passman-otto-e, name:davis-jimmie-h, name:morrison-delesseps-s, ok:fields-place]
+  - id: cal.1960.right-and-the-military-2
+    when: '1960'
+    date: '1960'
+    thread: right-and-the-military
+    c: Maj. Gen. Edwin Walker recommends to his troops and their families, for the 1960 congressional election, a guide by Americans for Constitutional Action rating incumbents' votes; McNamara, quoting an Army report in September 1961, says this broke the Hatch Act and was one ground of Walker's April 1961 reprimand.
+    n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1588. Names: Walker, McNamara.'
+    tags: [name:walker-edwin-a, name:mcnamara-robert-s, ok:fields-place]
   - id: cal.1960.elections-1960-11-2
     when: '1960'
     date: '1960'
@@ -53151,6 +53239,17 @@ entries:
     c: By Fulbright's memorandum, "Education for American Security" classes at Glenview, Illinois, in late 1960; in 1960 too, speeches by military officers at Seattle and "Project Alert" at Pensacola, later carried into South Carolina and Georgia. It also lists, undated, an alert at Corpus Christi and seminars at New Orleans (8th Naval District headquarters) and Houston.
     n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1432. Names: Fulbright. Check: the months; CQ gives only the year.'
     tags: [name:fulbright-j-william, ok:fields-place, ok:fields-at]
+  - id: cal.1960.cities-and-housing
+    when: '1960'
+    date: '1960'
+    thread: cities-and-housing
+    c: 'Census, 1960, by CQ''s table, nonwhites as a share of the 22 cities of 500,000 or more, against 1950: Washington 54.8 percent (35.4), Honolulu 64.3 (84.5), New Orleans 37.4 (32.0), Baltimore 35.0 (23.8), Detroit 29.2 (16.4), Cleveland 28.9 (16.3), St. Louis 28.8 (18.0), Philadelphia 26.7 (18.3); white population fell in Washington 33.3 percent, St. Louis 24.0, Detroit 23.5, Cleveland 18.6, Boston 17.1.'
+    n: '[[w.cq-weekly-report]], Aug. 25, 1961, 1486.'
+    gloss:
+      title: The record
+      text:
+        - 'City: total 1960 (1950); nonwhite 1960 (1950); nonwhite percent 1960 (1950); change 1950–60 white, nonwhite, percent. New York 7,781,984 (7,891,957); 1,141,322 (775,516); 14.7 (9.8); -6.7, +47.2. Chicago 3,550,404 (3,620,962); 837,656 (509,437); 23.6 (14.1); -12.8, +64.4. Los Angeles 2,479,015 (1,970,358); 417,207 (211,585); 16.8 (10.7); +17.2, +97.2. Philadelphia 2,002,512 (2,071,605); 535,033 (378,968); 26.7 (18.3); -13.3, +41.2. Detroit 1,670,144 (1,849,568); 487,174 (303,721); 29.2 (16.4); -23.5, +60.4. Baltimore 939,024 (949,708); 328,416 (226,053); 35.0 (23.8); -15.6, +45.3. Houston 938,219 (596,163); 217,672 (125,660); 23.2 (21.1); +53.1, +73.2. Cleveland 876,050 (914,808); 253,108 (149,544); 28.9 (16.3); -18.6, +69.3. Washington 763,956 (802,178); 418,693 (284,313); 54.8 (35.4); -33.3, +47.3. St. Louis 750,026 (856,796); 216,022 (154,448); 28.8 (18.0); -24.0, +39.9. San Francisco 740,316 (775,357); 135,913 (81,469); 18.3 (10.5); -12.5, +66.8. Milwaukee 741,324 (637,392); 65,752 (22,742); 8.9 (3.6); +9.9, +189.1. Boston 697,197 (801,444); 68,493 (42,744); 9.8 (5.3); -17.1, +60.2. Dallas 679,684 (434,462); 131,211 (57,263); 19.3 (13.2); +45.5, +129.1. New Orleans 627,525 (570,445); 234,931 (182,631); 37.4 (32.0); +1.2, +28.6. Pittsburgh 604,332 (676,806); 101,739 (82,981); 16.8 (12.3); -15.4, +22.6. San Antonio 587,718 (408,442); 43,221 (29,545); 7.4 (7.2); +43.7, +46.3. San Diego 573,224 (334,387); 44,712 (18,364); 7.8 (5.5); +67.2, +143.5. Seattle 557,087 (467,591); 46,528 (27,167); 8.4 (5.8); +15.9, +71.3. Buffalo 532,759 (580,132); 73,388 (37,700); 13.8 (6.5); -15.3, +94.7. Cincinnati 502,550 (503,998); 109,682 (78,685); 21.8 (15.6); -7.6, +39.4. Honolulu 500,409 (353,020); 321,548 (298,311); 64.3 (84.5); +226.9, +7.8.'
+    tags: [ok:fields-place, state:dc]
   - id: cal.1960.republican-party-6
     when: 1960, 1960s
     date: '1960'
@@ -53374,6 +53473,14 @@ entries:
       text:
         - 'Aligned with the AFL-CIO for Forand-type legislation: Group Health Association of America, Council of Jewish Federations and Welfare Funds, American Public Health Association, United Mine Workers Welfare and Retirement Fund, American Public Welfare Association, National Federation of Settlements, National Farmers Union, Golden Ring Club of Senior Citizens, National Association of Social Workers, Community Health Association, American Nurses Association, National Consumers League, Hospital Council of Philadelphia, Physicians'' Forum, Family Service Association''s Public Issues Committee, Synagogue Council of America, National Medical Association, National Council of Jewish Women, Townsend Clubs of America, Americans for Democratic Action, Indiana Funeral Directors Association, International Longshoremen''s and Warehousemen''s Union ([[w.cq-weekly-report]], May 6, 1960, 796).'
     tags: [ok:fields-place, ok:fields-at]
+  - id: cal.1960.lobbying-4
+    when: '1960'
+    date: '1960'
+    thread: lobbying
+    also: [school-aid]
+    c: Bernard Locker registers as an individual member of the Bi-Partisan Citizens Committee for Federal Aid for School Construction.
+    n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1594. Names: Locker.'
+    tags: [name:bernard-locker, ok:fields-place]
   - id: cal.1960.lobbying-2
     when: 1960, first quarter
     date: '1960'

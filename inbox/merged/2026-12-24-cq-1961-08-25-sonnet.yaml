@@ -770,7 +770,7 @@ ops:
       tags: []
 - add:
     entry:
-      id: cal.1961-08-22.press-and-broadcasting
+      id: cal.1961-08-22.press-and-broadcasting-3
       when: Aug. 22
       date: '1961-08-22'
       thread: press-and-broadcasting
@@ -795,7 +795,7 @@ ops:
       tags:
       - name:minow-newton-n
       follows:
-      - cal.1961-08-22.press-and-broadcasting
+      - cal.1961-08-22.press-and-broadcasting-3
 - add:
     entry:
       id: cal.1961-08-18.press-and-broadcasting-2
@@ -823,7 +823,7 @@ ops:
       - name:kennedy-john-f
 - add:
     entry:
-      id: cal.1961-08-22.defense
+      id: cal.1961-08-22.defense-3
       when: Aug. 22
       date: '1961-08-22'
       thread: defense
@@ -934,7 +934,7 @@ ops:
       - name:kennedy-john-f
 - add:
     entry:
-      id: cal.1961-08-21.economy
+      id: cal.1961-08-21.economy-4
       when: Aug. 21
       date: '1961-08-21'
       thread: economy
@@ -1040,7 +1040,7 @@ ops:
       - name:gudeman-edward
 - add:
     entry:
-      id: cal.1961-06-21.trade
+      id: cal.1961-06-21.trade-4
       when: June 21 – July 24
       date: '1961-06-21'
       thread: trade
@@ -1079,7 +1079,7 @@ ops:
       - name:virgil-w-cothren
       - name:john-i-taylor
       - name:matt-triggs
-      - name:william-g-mcfadzean
+      - name:william-mcfadzean
 - add:
     entry:
       id: cal.1961-08-16.conservation-3
@@ -1566,7 +1566,7 @@ ops:
       - ok:fields-place
       - name:john-m-bailey
       - name:matthew-a-reese
-      - name:paul-corbin
+      - name:corbin
       - name:tom-r-brislin
       - name:william-f-logue
       - name:clare-stafford-jones
@@ -1647,7 +1647,7 @@ ops:
       - state:ny
 - add:
     entry:
-      id: cal.1961-08-23.testing-2
+      id: cal.1961-08-23.testing-4
       when: Aug. 23
       date: '1961-08-23'
       thread: testing
@@ -2013,7 +2013,7 @@ ops:
       - name:churchill-winston-s
 - add:
     entry:
-      id: cal.1961-08-21.berlin-and-vienna-4
+      id: cal.1961-08-21.berlin-and-vienna-20
       when: Aug. 21
       date: '1961-08-21'
       thread: berlin-and-vienna
@@ -2123,7 +2123,7 @@ ops:
       - name:kennedy-john-f
 - add:
     entry:
-      id: cal.1961-08-18.europe-and-the-alliance
+      id: cal.1961-08-18.europe-and-the-alliance-2
       when: Aug. 18
       date: '1961-08-18'
       thread: europe-and-the-alliance
@@ -2137,7 +2137,7 @@ ops:
       - name:gursel-cemal
 - add:
     entry:
-      id: cal.1961-08-21.latin-america-2
+      id: cal.1961-08-21.latin-america-3
       when: Aug. 21
       date: '1961-08-21'
       thread: latin-america
@@ -2151,7 +2151,7 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1961-08-21.economy-2
+      id: cal.1961-08-21.economy-5
       when: Aug. 21
       date: '1961-08-21'
       thread: economy
@@ -2471,7 +2471,7 @@ ops:
       - name:halpern-seymour
 - add:
     entry:
-      id: cal.1961-08-15.testing-2
+      id: cal.1961-08-15.testing-6
       when: Aug. 15
       date: '1961-08-15'
       thread: testing
@@ -2508,7 +2508,7 @@ ops:
       - name:cahill-william-t
 - add:
     entry:
-      id: cal.1961-08-16.testing-3
+      id: cal.1961-08-16.testing-5
       when: Aug. 16
       date: '1961-08-16'
       thread: testing
@@ -2522,7 +2522,7 @@ ops:
       - name:santangelo-alfred-e
 - add:
     entry:
-      id: cal.1961-08-17.testing-2
+      id: cal.1961-08-17.testing-30
       when: Aug. 17
       date: '1961-08-17'
       thread: testing
@@ -2536,7 +2536,7 @@ ops:
       - name:holtzman-lester
 - add:
     entry:
-      id: cal.1961-08-18.testing
+      id: cal.1961-08-18.testing-2
       when: Aug. 18
       date: '1961-08-18'
       thread: testing
@@ -2698,7 +2698,7 @@ ops:
       - name:okonski-alvin-e
 - add:
     entry:
-      id: cal.1961-08-14.congress
+      id: cal.1961-08-14.congress-3
       when: Aug. 14
       date: '1961-08-14'
       thread: congress
@@ -3540,11 +3540,10 @@ ops:
     tags:
     - name:clark-joseph-s
     - name:holland-elmer-j
-- add-words:
+- cite:
     id: cal.1961-06-08.economy
-    after: end
-    words: The House passes it.
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
+    'on': The House passes it the same day.
 - cite:
     id: cal.1961-07-18.school-aid
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1477'
@@ -3625,11 +3624,11 @@ ops:
 - cite:
     id: cal.1961-07-06.school-aid
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': 'Reported in the House: the NDEA amendments (H.R. 6774).'
+    'on': date
 - cite:
     id: cal.1961-07-31.school-aid
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': Senate Labor reports a clean NDEA bill, S. 2345 (S. Rept.
+    'on': date
 - cite:
     id: cal.1961-02-25.jobs-and-wages
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
@@ -3722,7 +3721,7 @@ ops:
 - cite:
     id: cal.1961-07-25.jobs-and-wages-farm-workers
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': Senate Agriculture reports H.R. 2010, extending the Mexican farm labor program two years to Dec.
+    'on': date
 - cite:
     id: cal.1961-07-22.farm
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
@@ -3738,13 +3737,11 @@ ops:
 - cite:
     id: cal.1961-07-26.farm
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': Senate passes S. 1643 by voice and sends it to the House, after rejecting Williams’s striking of the one-year
-      extension of the feed grain program 36–59 (D 10–51, R 26–8) and Kefauver’s applying antitrust law to cooperative
-      federations 40–53;
+    'on': date
 - cite:
     id: cal.1961-08-08.farm
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': Kennedy signs the Agricultural Act of 1961 (S. 1643, Pub.
+    'on': date
 - cite:
     id: cal.1961-08-04.foreign-aid-9
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
@@ -3872,15 +3869,16 @@ ops:
 - cite:
     id: cal.1961-08-01.transportation
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': 'House passes, by voice, H.R. 8102 extending the Federal Airport Act:'
+    'on': date
 - cite:
     id: cal.1961-08-01.transportation-2
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, ii'
-    'on': 'Senate Commerce reports S. 1703, the airport act extended five years with $375 million:'
+    'on': date
 - cite:
     id: cal.1961-07-31.jobs-and-wages
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1463'
-    'on': Senate Labor reports S. 1991 (S. Rept. 651)
+    'on': 'Senate Labor reports S. 1991 (S. Rept. 651): $90 million in fiscal 1962, $165 million in 1963, $200 million
+      each in 1964–65;'
 - add-words:
     id: cal.1961-08-10.jobs-and-wages
     after: end
@@ -3899,7 +3897,8 @@ ops:
 - cite:
     id: cal.1961-08-01.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1465'
-    'on': House Judiciary reports H.R. 468
+    'on': House Judiciary reports H.R. 468 (H. Rept. 827), one of Robert Kennedy's eight anti-crime bills, widening
+      the Fugitive Felon Act to anyone fleeing a State after any felony.
 - add-words:
     id: cal.1961-07-24.crime-and-hijacking-2
     after: end
@@ -3908,7 +3907,8 @@ ops:
 - cite:
     id: cal.1961-07-28.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1465'
-    'on': Senate passes by voice six of Robert Kennedy's eight organized-crime bills
+    'on': 'Senate passes by voice six of Robert Kennedy''s eight organized-crime bills, with Judiciary''s amendments:
+      travel and mail for rackets;'
 - add-words:
     id: cal.1961-08-11.foreign-aid-2
     after: end
@@ -3927,18 +3927,21 @@ ops:
 - cite:
     id: cal.1961-08-16.foreign-aid-6
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1468'
-    'on': Javits's, private American and foreign channels where possible
+    'on': Javits's, private American and foreign channels where possible;
 - check:
     id: cal.1961-08-16.foreign-aid-6
     text: 'Check: CQ of Aug. 25 dates Javits''s amendment Aug. 14 (1468) and Lausche''s Aug. 15 (1469).'
 - cite:
     id: cal.1961-08-15.foreign-aid-4
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1466, 1468–69'
-    'on': Senate adopts Dirksen's substitute for the Hickenlooper amendment
+    'on': 'Senate adopts Dirksen''s substitute for the Hickenlooper amendment, Fulbright supporting, 52–44 (Democrats
+      40–22, Republicans 12–22): loans of $5 million or more to lie 30 days before the four committees, which may
+      report a privileged concurrent resolution of disapproval, may waive the report for security and may hire staff.'
 - cite:
     id: cal.1961-08-16.foreign-aid-6
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1469'
-    'on': Lausche's, no investment guarantee of "normal business-type risks"
+    'on': 'Senate adopts by voice amendments to S. 1983: Lausche''s, no investment guarantee of "normal business-type
+      risks";'
 - cite:
     id: cal.1961-08-15.foreign-aid-5
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1469'
@@ -3958,29 +3961,34 @@ ops:
 - cite:
     id: cal.1961-08-16.foreign-aid
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1469'
-    'on': Senate adopts Fulbright's substitute for Williams's 8 percent ceiling on Development Loan Fund lending
-      and relending, 48–45
+    'on': 'Senate adopts Fulbright''s substitute for Williams''s 8 percent ceiling on Development Loan Fund lending
+      and relending, 48–45 (Democrats 46–14, Republicans 2–31): no rates the Development Loan Committee finds excessive,
+      and none above the recipient''s legal rate.'
 - cite:
     id: cal.1961-08-16.foreign-aid-2
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1469'
     'on': Senate cuts the Development Loan Fund borrowing authorization for fiscal 1963–66 from $1.9 billion to
-      $1.7 billion a year
+      $1.7 billion a year, Ellender's amendment, 51–43 (Democrats 21–39, Republicans 30–4).
 - cite:
     id: cal.1961-08-16.foreign-aid-3
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1469'
-    'on': Senate cuts the military assistance authorization for fiscal 1962 and 1963 from $1.8 billion to $1,550,000,000
+    'on': Senate cuts the military assistance authorization for fiscal 1962 and 1963 from $1.8 billion to $1,550,000,000,
+      Ellender's second amendment, 57–37 (Democrats 32–29, Republicans 25–8).
 - cite:
     id: cal.1961-08-16.foreign-aid-6
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1469'
-    'on': Magnuson's, dollars for marine insurance on certain shipments
+    'on': Magnuson's, dollars for marine insurance on certain shipments;
 - cite:
     id: cal.1961-08-16.foreign-aid-4
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1470'
-    'on': Senate rejects Capehart's amendment
+    'on': Senate rejects Capehart's amendment requiring supplies and engineering services not bought in the project's
+      country to be bought in the United States, 27–67 (Democrats 7–54, Republicans 20–13).
 - cite:
     id: cal.1961-08-16.foreign-aid-5
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1470'
-    'on': Senate rejects Church's amendment ending grant military aid to Western Europe
+    'on': Senate rejects Church's amendment ending grant military aid to Western Europe after July 1, 1961, but
+      for commitments made before it, unless the President declares an emergency or finds that buying the equipment
+      would unduly burden the country, 22–70 (Democrats 19–41, Republicans 3–29).
 - add-words:
     id: cal.1961-08-16.foreign-aid-7
     after: end
@@ -4005,28 +4013,35 @@ ops:
 - cite:
     id: cal.1961-08-07.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1473'
-    'on': hears, Aug. 7 and 8,
+    'on': A House Commerce subcommittee on transportation hears, Aug. 7 and 8, H.R. 8380, making crimes aboard aircraft
+      federal, and H.R. 8370, letting the FAA Administrator issue rules against hijacking, from the same witnesses
+      as the Senate's.
 - check:
     id: cal.1961-08-07.crime-and-hijacking
     text: 'Check: CQ of Aug. 25 names H.R. 8384 as the bill heard (1473).'
 - cite:
     id: cal.1961-08-10.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1473'
-    'on': The Senate passes S. 2268
+    'on': 'The Senate passes S. 2268, 92–0, making aircraft hijacking a federal crime: death at the jury''s direction
+      or 20 years to life for piracy with a weapon (Yarborough, D, Texas), the same for piracy over the high seas
+      (Engle, D, Calif.), county as well as other officers armed aboard planes (Miller, R, Iowa).'
 - cite:
     id: cal.1961-07-27.press-and-broadcasting-2
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1473'
-    'on': Senate passes by voice S. 2034, reorganizing the FCC
+    'on': Senate passes by voice S. 2034, reorganizing the FCC, with Pastore's and Dirksen's amendments and most
+      of what Kennedy sought in the Reorganization Plan the House killed June 15, but no chairman's power to assign
+      members and staff, which he may do only with a majority of the commission;
 - cite:
     id: cal.1961-08-03.press-and-broadcasting
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1473'
-    'on': The House passes H.R. 7856
+    'on': 'The House passes H.R. 7856, 198–150 (Democrats 165–38, Republicans 33–112), and sends S. 2034, its text
+      put in, to conference: most of Kennedy''s rejected plan, without the chairman''s power to assign work;'
 - cite:
     id: cal.1961-07-25.defense
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1474'
     'on': House passes H.R. 8302 409–0, at $883,359,000 (Army $147,450,000, Navy $181,387,000, Air Force $479,522,000,
       Defense $25 million, reserves $50 million), $323,064,000 of it for ballistic missile facilities, mostly Minuteman,
-      with 2,000 family housing units and 3,000 Capehart units, after taking by 241–170 (D 177–66, R 64–104) Yates’s
+      with 2,000 family housing units and 3,000 Capehart units, after taking by 241–170 (D 177–66, R 64–104) Yates's
       cut of $3,409,000 to move the Army Food and Container Institute from Chicago to Natick.
 - add-words:
     id: cal.1960-06-27.court-3
@@ -4054,7 +4069,8 @@ ops:
 - cite:
     id: cal.1961-08-08.civil-rights-the-executive
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1479'
-    'on': House Judiciary orders reported H.R. 6496
+    'on': 'House Judiciary orders reported H.R. 6496, extending the Civil Rights Commission two years, to Sept.
+      9, 1963: a permanent Commission, as Celler first wrote it, falls 7–17;'
 - cite:
     id: cal.1961-06-29.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1479'
@@ -4062,7 +4078,8 @@ ops:
 - cite:
     id: cal.1961-07-19.jobs-and-wages-farm-workers
     item: '[[w.cq-weekly-report]], Aug. 25, 1961, 1479'
-    'on': The House Education and Labor Committee reports a clean bill, H.R. 7812 (H. Rept. 723)
+    'on': The House Education and Labor Committee reports a clean bill, H.R. 7812 (H. Rept. 723), the Farm Labor
+      Contractor Registration Act, companion to S. 1126.
 - add-words:
     id: cal.1961-07-03.labor-disputes
     after: end

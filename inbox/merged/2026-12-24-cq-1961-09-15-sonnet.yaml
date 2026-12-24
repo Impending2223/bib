@@ -201,6 +201,7 @@ ops:
 - add:
     entry:
       id: cal.1961-09-06.immigration-3
+      part_of: cal.1961-09-06.immigration
       when: Sept. 6
       date: '1961-09-06'
       thread: immigration
@@ -280,7 +281,7 @@ ops:
       - name:jordan-benjamin-e
 - add:
     entry:
-      id: cal.1961-09-11.jobs-and-wages-farm-workers
+      id: cal.1961-09-11.jobs-and-wages-farm-workers-3
       when: Sept. 11
       date: '1961-09-11'
       thread: jobs-and-wages-farm-workers
@@ -308,7 +309,7 @@ ops:
       also:
       - congress
       place: washington
-      part_of: cal.1961-09-11.jobs-and-wages-farm-workers
+      part_of: cal.1961-09-11.jobs-and-wages-farm-workers-3
       c: 'The Senate rejects 35–49 Keating''s amendment barring Mexicans unless U.S. workers cannot be had after offering them like terms, including transportation, workmen''s compensation, a guarantee of work on three-fourths of the workdays and subsistence: "It is inconceivable that we treat foreign workers better than we treat our own domestic farm workers." Holland objects that a contract term binds a worker who is otherwise free to leave.'
       n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1574, 1603. Names: Keating, Holland.'
       tags:
@@ -468,7 +469,7 @@ ops:
       - name:horne-john-e
 - add:
     entry:
-      id: cal.1961-09-12.health
+      id: cal.1961-09-12.health-3
       when: Sept. 12
       date: '1961-09-12'
       thread: health
@@ -814,7 +815,7 @@ ops:
       - name:ford-gerald-r
 - add:
     entry:
-      id: cal.1961-09-13.congress
+      id: cal.1961-09-13.congress-5
       when: Sept. 13
       date: '1961-09-13'
       thread: congress
@@ -834,7 +835,7 @@ ops:
       place:
       - bonham
       - washington
-      follows: cal.1961-09-13.congress
+      follows: cal.1961-09-13.congress-5
       c: 'Rayburn, by telephone from Bonham to CQ, calls those saying he may retire "a lot of damned idiots": "I''m going to get over this thing," lumbago, "Nobody dies from lumbago." He says he told Carl Albert, temporary majority leader, it would be "OK with me" to add a few seats to the House, without choosing among 4, 9, 11 or 15, many members being disappointed their states "were cut so deep," but doubts "they will really do anything."'
       n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1586. Names: Rayburn, Albert.'
       tags:
@@ -1182,7 +1183,7 @@ ops:
       - state:mi
 - add:
     entry:
-      id: cal.1961-09-12.republican-party
+      id: cal.1961-09-12.republican-party-2
       when: Sept. 12
       date: '1961-09-12'
       thread: republican-party
@@ -1456,7 +1457,7 @@ ops:
       - name:dean-arthur-h
 - add:
     entry:
-      id: cal.1961-09-01.atomic-power
+      id: cal.1961-09-01.atomic-power-3
       when: Sept. 1
       date: '1961-09-01'
       thread: atomic-power
@@ -2245,7 +2246,7 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1960.lobbying-3
+      id: cal.1960.lobbying-4
       when: '1960'
       date: '1960'
       thread: lobbying
@@ -2271,7 +2272,7 @@ ops:
       - name:desapio-carmine
 - add:
     entry:
-      id: cal.1960-09-27.voting-rights
+      id: cal.1960-09-27.voting-rights-2
       when: Sept. 27–28
       date: '1960-09-27'
       thread: voting-rights
@@ -2312,14 +2313,15 @@ ops:
     words: Carl Elliott, Homer Thornberry and James Trimble reportedly would have voted to table the NDEA bill had it been taken alone.
     item: '[[w.cq-weekly-report]], Sept. 15, 1961, 1581'
 - edit:
+    base: c654ad4f
     id: cal.1961-09-06.school-aid-2
-    base: 6b383f7c
     kind: correct
     set:
-      c: The House, under suspension of the rules on Powell's motion, passes H.R. 9000, extending the National Defense Education Act and aid to impacted areas two years, 378–32; two years was the price of Halleck's support, some Democratic leaders having wanted one.
-      n: '[[w.graham-uncertain-triumph]], 24. [[w.cq-weekly-report]], Sept. 15, 1961, 1569, 1581.'
+      c: 'The House extends the National Defense Education Act and aid to impacted areas two years;{2} the Senate, Sept. 12, passes its own identical bill, against Kennedy''s plea for one year.{3} The House vote on H.R. 9000 is 378–32 (D 221–23, R 157–9) under suspension, the Education and Labor Committee not having considered it: $402,992,000 for impacted areas (Pub. L. 815 and 874), which aid the districts of 319 Members, and $902,992,000 for the NDEA. Powell, the committee chairman, calls it up with the leadership''s agreement on both sides; Democratic leaders reportedly wanted one year but yielded to Halleck''s two. Supporters cite tax-free federal property and the student loans; opponents call impacted aid a "pork barrel" and want the NDEA revised, a bill for which, H.R. 7904, the Rules Committee tabled.{4}'
+      n: '[[w.graham-uncertain-triumph]], 24; [[w.cq-weekly-report]], Sept. 8, 1961, 1541, ii. [[w.cq-weekly-report]], Sept. 15, 1961, 1569, 1581. Names: Powell, Halleck.'
     settles:
     - 'Check: the Senate''s day.'
+    - 'Check: CQ, Sept. 8, 1961, 1541, has the House send H.R. 9000 to the Senate, with no Senate action as of the issue.'
 - edit:
     id: cal.1961.voting-rights
     base: add25cdd

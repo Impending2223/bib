@@ -2271,6 +2271,14 @@ entries:
     also: [britain]
     c: The British government asks several European governments whether they will join in developing rockets, from its Blue Streak and Black Knight, to put scientific satellites into space.
     n: '[[w.aapd-1961]], no. 10, 40-41 n.4. To check: the note of Müller-Roschach of the day, B 22 (Referat 202), Bd. 232 (cited by [[w.aapd-1961]], no. 10, 40-41 n.4).'
+  - id: cal.1960-09-02.space-2
+    when: Sept. 2
+    date: '1960-09-02'
+    place: washington
+    thread: space
+    also: [defense]
+    c: The Army is given direct responsibility for developing a military communications-satellite system; Project Advent is to put three or four active satellites in synchronous equatorial orbit.
+    n: '[[w.cq-weekly-report]], Sept. 1, 1961, 1517.'
   - id: cal.1960-09-02.congress
     when: By Sept. 2
     date: '1960-09-02'
@@ -10513,6 +10521,41 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d597: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d74: 2'
     tags: [a:polity:us]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 124
+            - '1'
+          -
+            - 195
+            - '2'
+        theirs:
+          -
+            - 124
+            - '1'
+        base: null
+        from: git merge lists/cal/196009.yaml
+      - field: n
+        ours: '[FRUS 1961–63, XXV, doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v25/d74) (editorial note: Circular No. 370, Oct. 12, 1960). [FRUS 1958–60, III, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v03/d261) (editorial note: Department of State press release 520, Sept. 9; Documents on Disarmament, 1960, 225); [FRUS 1958–60, III, microfiche supp., doc. 597](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d597) (Herter''s letter to Gray of Sept. 9, the press release "today"). To check: the release''s text. See [[cal.1960-08-22.testing]].'
+        theirs: '[FRUS 1958–60, III, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v03/d261) (editorial note: Department of State press release 520, Sept. 9; Documents on Disarmament, 1960, 225); [FRUS 1958–60, III, microfiche supp., doc. 597](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d597) (Herter''s letter to Gray of Sept. 9, the press release "today"). [[w.cq-weekly-report]], Sept. 15, 1961, 1575. To check: the release''s text. See [[cal.1960-08-22.testing]].'
+        base: '[FRUS 1958–60, III, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v03/d261) (editorial note: Department of State press release 520, Sept. 9; Documents on Disarmament, 1960, 225); [FRUS 1958–60, III, microfiche supp., doc. 597](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d597) (Herter''s letter to Gray of Sept. 9, the press release "today"). To check: the release''s text. See [[cal.1960-08-22.testing]].'
+        from: git merge lists/cal/196009.yaml
+      - field: src
+        ours:
+          c: b39a8ee1
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d261: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d597: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d74: 2'
+        theirs:
+          c: 6073eca5
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d261: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d597: 1'
+            - 'w.cq-weekly-report Sept. 15, 1961, 1575: 1'
+        base: null
+        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-09.testing-2
     when: Sept. 9
     date: '1960-09-09'
@@ -30584,6 +30627,14 @@ entries:
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: 2'
+    tags: [state:la]
+  - id: cal.1960-09-27.voting-rights-2
+    when: Sept. 27–28
+    date: '1960-09-27'
+    place: louisiana
+    thread: voting-rights
+    c: The Civil Rights Commission holds hearings in Louisiana on the denial of Negroes' vote, the Supreme Court having lifted on June 20 the injunction the state attorney general got after 18 registrars were subpoenaed.
+    n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1582.'
     tags: [state:la]
   - id: cal.1960-09-27.middle-east-5
     when: Sept. 27
