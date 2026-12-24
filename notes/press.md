@@ -202,3 +202,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1960-12 | *Washington Post* | letter (Walter) | the Committee did not distort the facts in the film | [[w.cq-weekly-report]], Jan. 13, 1961, 49–50
 1961-01-02 | a Washington newspaper (not named) | two-page advertisement | 346 petition the House to eliminate the Un-American Activities Committee | [[w.cq-weekly-report]], Jan. 13, 1961, 49
 1961-01-09 | *Wall Street Journal* | report | Surrey's tax task force proposals, its report not released | [[w.cq-weekly-report]], Jan. 13, 1961, 44
+1961-01 | *Pine Bluff Commercial* | editorial | the Mays plan would snatch three counties from southern Arkansas | [[w.cq-weekly-report]], Jan. 27, 1961, 114
+1961-01 | Arkansas newspapers (most; not named) | comment | the Mays plan the most equitable of the redistricting proposals | [[w.cq-weekly-report]], Jan. 27, 1961, 114

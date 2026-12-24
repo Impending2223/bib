@@ -5714,3 +5714,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1960-12-21.transition-and-staff-6 (Landis report): check the added words on the Oversight Office against the report itself or the 1960 Weekly Report, p. 2020.
 - cal.1961-01-17.farm and cal.1961-01-17.italy: texts in the Public Papers not checked.
 - Documents named but not read: H. Rept. 2238; *Pattern for Progress*; the task force reports; the Civil Rights Commission's higher education report.
+
+## CQ Weekly Report, Jan. 27, 1961 (cq-1961-01-27, three Sonnet readers, merged Dec. 24, 2026)
+- Congressional Record, Jan. 21 and 23, 1961: the confirmation debates (Allott, Cotton, Goldwater, Morse, Proxmire) (cal.1961-01-21.transition-and-staff-6, cal.1961-01-23.transition-and-staff-3).
+- H. Rept. 1 (H. Res. 127); H. Rept. 1746 (86th Cong.) on the Sugar Act: not read.
+- The Livernash, Sprague, Lincoln and Voorhees reports and the Executive Order of Jan. 10 on classification (EO 10901, CQ's day): the texts not read (cal.1961-01-18.steel, cal.1960-12-23.press-and-broadcasting, cal.1961-01-19.foreign-aid-4, cal.1961-01-18.cuba-3, cal.1961-01-09.defense-2).
+- The memorandum of Nov. 18, 1960, on domestic sugar to Koffsky (cal.1960-11-18.farm).
+- The Nov. 16, 1960 directive on military dependents abroad (CQ, 137, to the 1960 Weekly Report p. 1907).
+- The Talbot letter and the three lists of resignations: the Public Papers, 1960-61, not searched (cal.1961-01-20.trade).
+- The reporters "Mr. Lawrence" and "Mr. Morgan" at the Jan. 25 news conference (CQ, 133): surname only, not tagged.
+- cal.1961-01-23.defense (CQ, 107) is perhaps the White House meeting on Laos (cal.1961-01-23.laos).
