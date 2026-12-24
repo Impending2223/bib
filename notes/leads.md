@@ -4901,3 +4901,11 @@ Undated in the book, for another source:
 - Oklahoma supreme court, Nov. 28 hearing on Wheeler: the outcome (cal.1960-11-18.elections-1960-3).
 - The events listed ahead on p. ii: whether each was held.
 - The Jackson subcommittee's staff report and the U.S. News interview of Rayburn (issue of Nov. 28): unread (cal.1960-11-22.transition-and-staff-nsc, cal.1960-11-25.congress-5).
+
+## CQ Weekly Report, Dec. 2, 1960 (cq-1960-12-02, one Sonnet reader, merged Dec. 24, 2026)
+
+- p. 1939 prints Circuit Judge "Reeves"; 188 F. Supp. 916 names Rives (Check added on cal.1960-11-30.desegregation-schools).
+- p. 1936 puts Henderson's primary in "Georgia's 3rd District", apparently North Carolina's; and puts Preston 501 votes ahead of Hagan, where p. 1934's figures give 421.
+- p. 1938 prints "June 31, 1960".
+- CQ lists the NATO Ministers' meeting for Dec. 15; cal.1960-12-16.europe-and-the-alliance (Check added).
+- CQ dates Morton's announcement Dec. 1; cal.1960-12.elections-1960 has it in early December in Chicago (Check added).

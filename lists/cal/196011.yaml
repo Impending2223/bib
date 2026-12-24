@@ -2690,7 +2690,7 @@ entries:
     place: louisiana
     thread: desegregation-schools
     c: 'Louisiana''s legislature meets in extraordinary session, called by Davis ten days before New Orleans''s schools are to desegregate. It enacts 25 measures, the first after the session''s appropriation an interposition act: Louisiana will not recognize *Brown* or the court''s orders.'
-    n: '*Bush v. Orleans Parish School Board*, [188 F. Supp. 916](https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf) (E.D. La. 1960), App. A–B. To check: [[w.inger-politics-and-reality-in]]; [[w.baker-second-battle-of-new]]; [[w.fairclough-race-and-democracy]]. See [[cal.1960-08-27.desegregation-schools-la]]. Names: Jimmie Davis.'
+    n: '*Bush v. Orleans Parish School Board*, [188 F. Supp. 916](https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf) (E.D. La. 1960), App. A–B. Check: CQ, Dec. 2, 1960, 1939 has the special session on Nov. 13. To check: [[w.inger-politics-and-reality-in]]; [[w.baker-second-battle-of-new]]; [[w.fairclough-race-and-democracy]]. See [[cal.1960-08-27.desegregation-schools-la]]. Names: Jimmie Davis.'
     tags: [name:davis-jimmie-h, state:la, city:new-orleans, a:place:louisiana, a:place:new-orleans]
     time_range:
       - 1960-11-04T20:00Z
@@ -6188,6 +6188,14 @@ entries:
     c: Connelly is released from prison after six months of his two years, a week before his parole date, for good behavior; Caudle had been paroled a few days before.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923. Names: Connelly, Caudle.'
     tags: [name:matthew-j-connelly, name:t-lamar-caudle]
+  - id: cal.1960-11-05.labor
+    when: Nov. 5
+    date: '1960-11-05'
+    thread: labor
+    also: [confirmations]
+    c: Eisenhower gives a recess appointment to Walter C. Wallace of New York, a Republican, as Assistant Secretary of Labor for Employment and Manpower.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940. Names: Eisenhower, Wallace.'
+    tags: [name:eisenhower-dwight-d, name:walter-c-wallace, ok:fields-place]
   - id: cal.1960-11-06.elections-1960
     when: Nov. 6
     date: '1960-11-06'
@@ -12326,8 +12334,16 @@ entries:
     date: '1960-11-10'
     thread: transportation
     also: [congress]
-    c: The House Commerce transportation and aeronautics subcommittee announces hearings Dec. 14–16 on the Federal Aviation Agency's making and enforcing of safety rules; chairman John Bell Williams says a review is due, the agency nearly two years old.
-    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1877. Names: Williams.'
+    c: The House Commerce transportation and aeronautics subcommittee announces hearings Dec. 14–16 on the Federal Aviation Agency's making and enforcing of safety rules;{2} chairman John Bell Williams says a review is due, the agency nearly two years old.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1877. [[w.cq-weekly-report]], Dec. 2, 1960, ii. Names: Williams.'
+    src:
+      c: 38a75cc4
+      rows:
+        - 'w.cq-weekly-report Nov. 11, 1960, 1877: 2, 3'
+        - 'w.cq-weekly-report Dec. 2, 1960, ii: 2'
     tags: [name:williams-john-b]
   - id: cal.1960-11-10.transition-and-staff-2
     when: Nov. 10
@@ -12398,8 +12414,17 @@ entries:
     date: '1960-11-10'
     place: louisiana
     thread: desegregation-schools
-    c: 'New Orleans schools: Judge Wright enjoins Governor Davis and State officials from interfering with desegregation, voiding laws enacted Nov. 8 against it and the legislature''s committee to take over the school system; the Orleans Parish School Board, formerly opposed, votes to carry out his order.'
-    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Wright, Davis.'
+    c: 'New Orleans schools: Judge Wright enjoins Governor Davis and State officials from interfering with desegregation, voiding laws enacted Nov. 8 against it and the legislature''s committee to take over the school system;{3} the Orleans Parish School Board, formerly opposed, votes to carry out his order.{4} The restraint is temporary, and a three-judge court is set up to hear the appeals.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '*Bush v. Orleans Parish School Board*, [188 F. Supp. 916](https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf) (E.D. La. 1960) (restraining orders of Nov. 10). [[w.cq-weekly-report]], Nov. 18, 1960, 1908. [[w.cq-weekly-report]], Dec. 2, 1960, 1939. Names: Wright, Davis.'
+    src:
+      c: b0a6b6b9
+      rows:
+        - 'w.cq-weekly-report Nov. 18, 1960, 1908: 3, 4'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1939: 2'
+        - 'https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf: 3'
     tags: [name:wright-j-skelly, name:davis-jimmie-h, state:la, city:new-orleans]
   - id: cal.1960-11-10.cuba
     when: Nov. 10
@@ -13803,8 +13828,13 @@ entries:
     date: '1960-11-11'
     thread: democratic-party
     also: [elections-1960]
-    c: Jackson says he stays Democratic national chairman until some time in the spring, not leaving before Congress meets in January as he had hoped on taking the post in July, because of a campaign deficit that might run to $2 million.
-    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Jackson.'
+    c: Jackson says he stays Democratic national chairman until some time in the spring, not leaving before Congress meets in January as he had hoped on taking the post in July, because of a campaign deficit that might run to $2 million.{1}
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. [[w.cq-weekly-report]], Dec. 2, 1960, 1934. Names: Jackson.'
+    src:
+      c: 2f4693c4
+      rows:
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1934: 1'
     tags: [name:jackson-henry-m]
   - id: cal.1960-11-11.republican-party-2
     when: Nov. 11
@@ -13833,8 +13863,16 @@ entries:
     when: Nov. 11
     date: '1960-11-11'
     thread: specials
-    c: Gov. Price Daniel says he will offer William A. Blakley, Senator in 1957, the interim appointment to the seat Johnson reportedly will vacate in January; Blakley, 62, a Dallas attorney and businessman, says he has talked to Daniel but not decided.
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Daniel, Blakley, Johnson.'
+    c: Gov. Price Daniel says he will offer William A. Blakley, Senator in 1957, the interim appointment to the seat Johnson reportedly will vacate in January;{2} Blakley, 62, a Dallas attorney and businessman, says he has talked to Daniel but not decided.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. [[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Daniel, Blakley, Johnson.'
+    src:
+      c: 9214574c
+      rows:
+        - 'w.cq-weekly-report Nov. 25, 1960, 1923, iv: 2, 3'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1935: 2'
     tags: [name:daniel-price, name:blakley-william-a, name:johnson-lyndon-b, state:tx, ok:fields-place]
   - id: cal.1960-11-11.white-house
     when: Nov. 11
@@ -15162,14 +15200,18 @@ entries:
     date: '1960-11-14'
     place: louisiana
     thread: desegregation-schools
-    c: 'New Orleans, under Judge Wright''s order. Four Black first-graders enter two white schools with federal marshals: Ruby Bridges at William Frantz, three at McDonogh No. 19.{1} White parents withdraw their children; crowds of women at Frantz. The legislature, in special session, passes act after act to stop it; Wright enjoins them. Nov. 16, after a Citizens'' Council rally, white youths riot downtown.{2} Nov. 14 the legislature votes out of office the board''s president, Lloyd Rittiner, and three of its four members. Nov. 15–17 the girls keep attending; white enrollment falls to a few dozen; mobs harass, with some violence.{3}'
-    n: 'The case: *Bush v. Orleans Parish School Board*; the three-judge court''s decision of Aug. 27, [187 F. Supp. 42](https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf) (E.D. La. 1960). [[w.young-easy-burden]], 116 (four little girls, federal marshals, the Frantz School); [[w.cq-weekly-report]], Nov. 18, 1960, 1908. To check: [[w.bass-unlikely-heroes]] (on Wright); [[w.steinbeck-travels-with-charley]] (the women at Frantz); [[w.fairclough-race-and-democracy]]; [[w.baker-second-battle-of-new]]; [[w.mcmillen-citizens-council]]; [[w.coles-children-of-crisis]]; [[w.bridges-through-my-eyes]]. See [[cal.1960-11-04.desegregation-schools-la]]. Names: Wright, Bridges, Rittiner.'
+    c: 'New Orleans, under Judge Wright''s order.{4} Four Black first-graders enter two white schools with federal marshals: Ruby Bridges at William Frantz, three at McDonogh No. 19.{5} White parents withdraw their children; crowds of women at Frantz. The legislature, in special session, passes act after act to stop it; Wright enjoins them. Nov. 16, after a Citizens'' Council rally, white youths riot downtown.{2} Nov. 14 the legislature votes out of office the board''s president, Lloyd Rittiner, and three of its four members. Nov. 15–17 the girls keep attending; white enrollment falls to a few dozen; mobs harass, with some violence.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: 'The case: *Bush v. Orleans Parish School Board*; the three-judge court''s decision of Aug. 27, [187 F. Supp. 42](https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf) (E.D. La. 1960). [[w.young-easy-burden]], 116 (four little girls, federal marshals, the Frantz School); [[w.cq-weekly-report]], Nov. 18, 1960, 1908. [[w.cq-weekly-report]], Dec. 2, 1960, 1939 (two grade schools integrated, Nov. 14). To check: [[w.bass-unlikely-heroes]] (on Wright); [[w.steinbeck-travels-with-charley]] (the women at Frantz); [[w.fairclough-race-and-democracy]]; [[w.baker-second-battle-of-new]]; [[w.mcmillen-citizens-council]]; [[w.coles-children-of-crisis]]; [[w.bridges-through-my-eyes]]. See [[cal.1960-11-04.desegregation-schools-la]]. Names: Wright, Bridges, Rittiner.'
     src:
       c: 14824a83
       rows:
-        - 'https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf: 1, 2'
-        - 'w.young-easy-burden 116: 1'
+        - 'https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf: 4, 5, 2'
+        - 'w.young-easy-burden 116: 4, 5'
         - 'w.cq-weekly-report Nov. 18, 1960, 1908: 3'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1939: 5'
     tags: [name:wright-j-skelly, name:bridges-ruby, state:la, city:new-orleans, a:place:new-orleans, name:lloyd-j-rittiner]
   - id: cal.1960-11-14.court
     when: Nov. 14
@@ -16209,6 +16251,15 @@ entries:
     c: Eisenhower and President Garcia of the Philippines exchange letters on Philippine-American Day.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower, Garcia.'
     tags: [name:eisenhower-dwight-d, name:garcia-carlos-p]
+  - id: cal.1960-11-14.states-and-cities-2
+    when: Nov. 14–15
+    date: '1960-11-14'
+    place: new-york-city
+    thread: states-and-cities
+    also: [crime-and-hijacking]
+    c: 'New York: in the court of general sessions, the retrial of Manhattan Borough President Hulan Jack on charter and obstruction charges opens Nov. 14. Jack, a Negro, fails on Nov. 15 to quash the 86-member jury panel for discrimination; no Negro sits on the jury chosen. Jack has suspended himself from office since before the first trial. The first trial''s foreman was a Negro.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-01-13.crime-and-hijacking-8]], [[cal.1960-07-07.states-and-cities]]. Names: Jack.'
+    tags: [name:hulan-jack, city:new-york]
   - id: cal.1960-11-15.defense
     when: Nov. 15
     date: '1960-11-15'
@@ -18434,6 +18485,13 @@ entries:
     c: Eisenhower writes Nnamdi Azikiwe congratulating him on his investiture as Governor General of the Federation of Nigeria.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower, Azikiwe.'
     tags: [name:eisenhower-dwight-d, name:azikiwe-nnamdi]
+  - id: cal.1960-11-16.state-and-city-finance
+    when: Nov. 16
+    date: '1960-11-16'
+    thread: state-and-city-finance
+    c: Rockefeller says estimates of fiscal 1961 revenue let him recommend a 10 percent cut in New York's personal income tax on 1960 income, from efficiency, better collection by withholding and business activity above forecast.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937. Names: Rockefeller.'
+    tags: [name:rockefeller-nelson, state:ny, ok:fields-place]
   - id: cal.1960-11-17.latin-america
     when: Nov. 17
     date: '1960-11-17'
@@ -20803,8 +20861,14 @@ entries:
     when: Nov. 20
     date: '1960-11-20'
     thread: elections-1960-count
-    c: 'Don Magnuson (D) wins Washington''s 7th District over John Stender on the official count, the last of 437 House races decided: the 87th House as elected has 261 Democrats and 176 Republicans.'
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Magnuson, Stender.'
+    c: 'Don Magnuson (D) wins Washington''s 7th District over John Stender on the official count, the last of 437 House races decided: the 87th House as elected has 261 Democrats and 176 Republicans.{1} Magnuson''s margin is 116 votes; Stender had led the unofficial count.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. [[w.cq-weekly-report]], Dec. 2, 1960, iv. [[w.cq-weekly-report]], Dec. 2, 1960, 1934. Names: Magnuson, Stender.'
+    src:
+      c: 4113403d
+      rows:
+        - 'w.cq-weekly-report Nov. 25, 1960, 1923, iv: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, iv: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1934: 2'
     tags: [name:don-magnuson, name:stender-john-h, state:wa, ok:fields-place]
   - id: cal.1960-11-20.republican-party-2
     when: Nov. 20
@@ -21467,8 +21531,14 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [defense]
-    c: 'Norstad, the Supreme Commander, to the NATO Parliamentarians'' Conference on its first day of business: three issues for the fifteen Parliaments. NATO''s forces need medium-range ballistic missiles of 1,000 to 1,500 nautical miles, the U.S. to assign 100 missiles and five Polaris submarines with 80, in all 180, the cost to be shared. A NATO strategic retaliatory force, put as a possibility. A broader sharing of political control of NATO''s nuclear weapons: "A search for a fair solution to the problem of sharing their control is thus of the most vital concern to all of us."'
-    n: '[HL Deb 25 Jan 1961, vol. 227, cols. 1196–97, 1205](https://api.parliament.uk/historic-hansard/lords/1961/jan/25/the-north-atlantic-treaty-organisation) (Ogmore''s account; the words as Alexander of Hillsborough quotes the speech). [[w.akten-zur-auswartigen-politik]], no. 29, 166 n.7. See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Norstad. Check: the day; Ogmore has it on the first day of the Conference''s business, and the Conference opened Nov. 21. Check: Alexander of Hillsborough recalls the Lord Privy Seal telling the Commons that the U.S. would meet the whole cost of the Polaris offer, and perhaps of the 100 missiles (col. 1215).'
+    c: 'Norstad, the Supreme Commander, to the NATO Parliamentarians'' Conference on its first day of business: three issues for the fifteen Parliaments. NATO''s forces need medium-range ballistic missiles of 1,000 to 1,500 nautical miles, the U.S. to assign 100 missiles and five Polaris submarines with 80, in all 180, the cost to be shared. A NATO strategic retaliatory force, put as a possibility. A broader sharing of political control of NATO''s nuclear weapons: "A search for a fair solution to the problem of sharing their control is thus of the most vital concern to all of us."{1} The modernized force is to include a pool of nuclear weapons; Norstad had long advocated a nuclear force for NATO.{2}'
+    n: '[HL Deb 25 Jan 1961, vol. 227, cols. 1196–97, 1205](https://api.parliament.uk/historic-hansard/lords/1961/jan/25/the-north-atlantic-treaty-organisation) (Ogmore''s account; the words as Alexander of Hillsborough quotes the speech). [[w.akten-zur-auswartigen-politik]], no. 29, 166 n.7. [[w.cq-weekly-report]], Dec. 2, 1960, 1939. See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Norstad. Check: the day; Ogmore has it on the first day of the Conference''s business, and the Conference opened Nov. 21. Check: Alexander of Hillsborough recalls the Lord Privy Seal telling the Commons that the U.S. would meet the whole cost of the Polaris offer, and perhaps of the 100 missiles (col. 1215).'
+    src:
+      c: aee4d4bf
+      rows:
+        - 'https://api.parliament.uk/historic-hansard/lords/1961/jan/25/the-north-atlantic-treaty-organisation: 1'
+        - 'w.akten-zur-auswartigen-politik no. 29, 166 n.7: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1939: 2'
     tags: [name:norstad-lauris]
   - id: cal.1960-11-21.vietnam-6
     when: Nov. 21
@@ -21534,6 +21604,22 @@ entries:
     c: A Textile Workers Union official tells CQ that Representative-elect John W. Davis (D Ga.) declined the $500 the union reported on Nov. 2 giving his campaign committee in Rome, Ga., and returned it to the union's New York headquarters, too late for his name to be struck from the report.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Davis.'
     tags: [name:davis-john-w, state:ga, ok:fields-place]
+  - id: cal.1960-11-21.georgia
+    when: Nov. 21
+    date: '1960-11-21'
+    place: savannah
+    thread: georgia
+    also: [elections-1960]
+    c: 'Mr. and Mrs. William C. Helmly of Savannah file separate federal damage suits over the Sept. 14 primary, challenging Georgia''s county unit system: his that electing a Representative with fewer popular votes violates Article I, Section 2; hers that a voter of a populous county counts for less. Atlanta''s mayor, Hartsfield, is their counsel.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-09-14.elections-1960-4]]. Names: Helmly, Mrs. Helmly, Hartsfield.'
+    tags: [name:william-c-helmly, name:mrs-william-c-helmly, name:hartsfield-william-b, state:ga]
+  - id: cal.1960-11-21.elections-1960-religion
+    when: Nov. 21
+    date: '1960-11-21'
+    thread: elections-1960-religion
+    c: Archbishop James P. Davis of San Juan says Catholics who defied three bishops' ban, Davis among them, on voting for Muñoz Marín or his party will not be punished; reports that they would be punished for disobedience are unauthorized. The reports, and the denial of communion to San Juan's mayor, Felisa Rincón de Gautier, had caused a furor. The ban had drawn wide notice in the United States because of the religious issue around Kennedy.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937. Names: Davis, Muñoz Marín, Rincón de Gautier, Kennedy.'
+    tags: [name:james-p-davis, name:munoz-marin-luis, name:felisa-rincon-de-gautier, name:kennedy-john-f, ok:fields-place]
   - id: cal.1960-11-22.congo
     when: Nov. 22
     date: '1960-11-22'
@@ -21997,8 +22083,13 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [france]
-    c: Johnson, the Vice President-elect, at Paris, visits NATO and sees de Gaulle and Debré.
-    n: '[FRUS 1958–60, VII, pt. 1, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d126) (his press conference of Nov. 22, as Tuthill heard of it). Names: Johnson, de Gaulle, Debré. Check: the days.'
+    c: Johnson, the Vice President-elect, at Paris, visits NATO and sees de Gaulle and Debré.{1}
+    n: '[FRUS 1958–60, VII, pt. 1, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d126) (his press conference of Nov. 22, as Tuthill heard of it). [[w.cq-weekly-report]], Dec. 2, 1960, 1939 (de Gaulle, Nov. 22). Names: Johnson, de Gaulle, Debré. Check: the days.'
+    src:
+      c: 9c004ea1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d126: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1939: 1'
     tags: [name:johnson-lyndon-b, name:de-gaulle-charles, name:debre-michel, a:place:paris]
   - id: cal.1960-11-22.european-community-2
     when: Nov. 22
@@ -22245,8 +22336,13 @@ entries:
     date: '1960-11-22'
     place: washington
     thread: economy
-    c: Douglas announces that the Joint Economic Committee, which he chairs, will hold hearings Dec. 7–8 on the current economic situation and the short-run outlook.
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920, ii, iv. Names: Douglas. Check: that they were held as announced.'
+    c: Douglas announces that the Joint Economic Committee, which he chairs, will hold hearings Dec. 7–8 on the current economic situation and the short-run outlook.{1}
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920, ii, iv. [[w.cq-weekly-report]], Dec. 2, 1960, ii. Names: Douglas. Check: that they were held as announced.'
+    src:
+      c: 38115a58
+      rows:
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920, ii, iv: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
     tags: [name:douglas-paul-h]
   - id: cal.1960-11-22.electoral-college
     when: Nov. 22
@@ -22258,6 +22354,43 @@ entries:
     c: An aide to Gov. Jimmie Davis of Louisiana denies Davis called a Nov. 30 conference of Southern governors on the federal desegregation orders and on Southern electors joining to deny either candidate a majority and send the election to the House.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Davis.'
     tags: [name:davis-jimmie-h, state:la]
+  - id: cal.1960-11-22.republican-party
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: republican-party
+    c: Morton says the Republican National Committee meeting of Dec. 9–10 is put off to Jan. 6–7, for conflicts and the recounts and vote investigations; it is to begin work on the 1962 elections.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934–35. Names: Morton.'
+    tags: [name:morton-thruston-b]
+  - id: cal.1960-11-22.elections-1960
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: elections-1960
+    c: King County's election board orders a recount of the 7th District House race on the request of the Republican county chairman, John R. Bernard.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934. See [[cal.1960-11-20.elections-1960-count]]. Names: Bernard.'
+    tags: [name:john-r-bernard, state:wa]
+  - id: cal.1960-11-22.transition-and-staff-3
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: transition-and-staff
+    also: [democratic-party]
+    c: Kennedy confers with Clifford, his liaison with the Eisenhower Administration, and with Matthew McCloskey, the Democratic National Committee treasurer, on the party's campaign deficit.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Kennedy, Clifford, McCloskey.'
+    tags: [name:kennedy-john-f, name:clifford-clark, name:mccloskey-matthew-h-jr]
+  - id: cal.1960-11-22.republican-party-2
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: republican-party
+    c: David E. Arnt, a Hillsdale, Mich., industrialist, reports "tremendous response" to his proposal that Nixon head an organization to rebuild the Republican party over four years, financed by $10-a-year pledges from 100,000 persons, Nixon to receive $100,000 a year; no reaction from Nixon.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Arnt, Nixon.'
+    tags: [name:david-e-arnt, name:nixon-richard-m, state:mi]
+  - id: cal.1960-11-22.consumers
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: consumers
+    also: [health]
+    c: 'The Food and Drug Administration bans further use of Red No. 1, a coal-tar color in foods, drugs and cosmetics but not lipsticks, under the color additive law of 1960, P.L. 86–618: preliminary tests show liver damage. Deputy Commissioner John L. Harvey: no safe level set, no ground to say it causes cancer; tests go on. The law puts proof of safety on industry.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Harvey.'
+    tags: [name:john-l-harvey]
   - id: cal.1960-11-23.transition-and-staff
     when: Nov. 23
     date: '1960-11-23'
@@ -22944,6 +23077,35 @@ entries:
     c: 'Unofficial totals, 10 of 50 States official and 166,064 of 166,078 voting units in, absentee ballots out: Kennedy–Johnson 33,960,478 (50.1 percent), Nixon–Lodge 33,767,497 (49.9), a margin of 192,981; electoral votes 300 and 223, 14 unpledged, 269 needed to win.'
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922, iv. CQ''s count as of Nov. 23. Names: Kennedy, Johnson, Nixon, Lodge.'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m, name:lodge-henry-cabot]
+  - id: cal.1960-11-23.elections-1961
+    when: Nov. 23
+    date: '1960-11-23'
+    thread: elections-1961
+    c: Former Governor Allan Shivers says he might run for Johnson's Senate seat.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Shivers, Johnson.'
+    tags: [name:allan-shivers, name:johnson-lyndon-b, state:tx]
+  - id: cal.1960-11-23.transition-and-staff-2
+    when: Nov. 23
+    date: '1960-11-23'
+    thread: transition-and-staff
+    also: [congress]
+    c: Sorensen, to be Kennedy's special counsel, says "no Senator or Congressman is going to have a tough time getting in to see the country's new President."
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Sorensen.'
+    tags: [name:sorensen-theodore-c]
+  - id: cal.1960-11-23.europe-and-the-alliance
+    when: Nov. 23
+    date: '1960-11-23'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: The U.S. delegation to the NATO Parliamentarians' Conference approves the concept of a NATO nuclear force.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939. See [[cal.1960-11-21.europe-and-the-alliance]].'
+  - id: cal.1960-11-23.space
+    when: Nov. 23
+    date: '1960-11-23'
+    thread: space
+    c: The United States launches TIROS II, its second weather satellite and the first to return information useful to meteorologists, taking pictures from 400 miles up.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939.'
   - id: cal.1960-11-24.white-house
     when: Nov. 24
     date: '1960-11-24'
@@ -23444,6 +23606,15 @@ entries:
     c: 'De Gaulle''s note on Laos: the Souvanna Phouma government is to be helped, the best way to counter Communist influence and keep the official Laos of the king and Phoumi from American hegemony; give it the materiel France can.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 412–13. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Souvanna Phouma, Phoumi. Check: the place.'
     tags: [name:de-gaulle-charles, name:souvanna-phouma, name:phoumi-nosavan]
+  - id: cal.1960-11-24.europe-and-the-alliance
+    when: Nov. 24
+    date: '1960-11-24'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [transition-and-staff]
+    c: Johnson, to the NATO Parliamentarians' Conference, pledges the Kennedy Administration to responsible continuity in foreign policy.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
   - id: cal.1960-11-25.defense
     when: Nov. 25
     date: '1960-11-25'
@@ -24415,6 +24586,38 @@ entries:
     c: CQ prints unofficial returns, some incomplete, for 11 of the 16 House races without any a week before; the closest, Magnuson's over Stender, 95,639 to 95,523, and Burke's (Ky. 3) over Heyburn, 115,421 to 114,263.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923. CQ''s table, Late House Returns, 1923, not copied. Names: Magnuson, Stender, Burke, Heyburn. Check: the day.'
     tags: [name:don-magnuson, name:stender-john-h, name:burke-frank-w, name:henry-r-heyburn, ok:fields-place]
+  - id: cal.1960-11-25.white-house
+    when: Nov. 25
+    date: '1960-11-25'
+    time: 1960-11-25T05:22Z
+    place: washington
+    thread: white-house
+    also: [transition-and-staff]
+    c: John F. Kennedy Jr. born at 12:22 a.m.; the birth brings Kennedy back to Washington for a stay of undetermined length. He had just returned to Florida after Thanksgiving with his family in Washington and had meant to go on planning at his father's Palm Beach house.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Kennedy, John F. Kennedy Jr. Check: Salinger ([[w.salinger-with-kennedy]], 60) has Kennedy learn of the birth on the flight back of Nov. 24. See [[cal.1960-11-24.white-house]].'
+    tags: [name:kennedy-john-f, name:john-f-kennedy-jr]
+  - id: cal.1960-11-25.republican-party
+    when: Nov. 25
+    date: '1960-11-25'
+    thread: republican-party
+    c: Eisenhower congratulates Nixon on his losing race at their first meeting since the election; they talk of "almost everything under the sun", Nixon's plans included. Klein says Nixon is considering a California law firm, and also other professions elsewhere; there had been speculation that a move to California would mean a run for governor in 1962.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Eisenhower, Nixon, Klein.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:klein-herbert-g]
+  - id: cal.1960-11-25.europe-and-the-alliance-4
+    when: Nov. 25
+    date: '1960-11-25'
+    thread: europe-and-the-alliance
+    perhaps:
+      - cal.1960-11.europe-and-the-alliance
+    c: Johnson meets Spaak, NATO's Secretary General, and Macmillan, separately.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939. See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Johnson, Spaak, Macmillan.'
+    tags: [name:johnson-lyndon-b, name:spaak-paul-henri, name:macmillan-harold]
+  - id: cal.1960-11-25.economy-5
+    when: Nov. 25
+    date: '1960-11-25'
+    thread: economy
+    c: The Labor Department reports consumer prices up 0.4 percent in October to a record 127.3 (1947–49=100), from 126.8 in September; 40 percent of the year's rise was food, and services rose slightly more than food.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940.'
   - id: cal.1960-11-26.china-leadership
     when: Nov. 26
     date: '1960-11-26'
@@ -24809,6 +25012,21 @@ entries:
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
     tags: [ok:fields-place]
+  - id: cal.1960-11-26.elections-1961
+    when: Nov. 26
+    date: '1960-11-26'
+    thread: elections-1961
+    c: Representative Joe M. Kilgore says he had considered running for Johnson's Senate seat but decided to stay in the House.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Kilgore, Johnson.'
+    tags: [name:kilgore-joe-m, name:johnson-lyndon-b, state:tx]
+  - id: cal.1960-11-26.atomic-power
+    when: Nov. 26
+    date: '1960-11-26'
+    thread: atomic-power
+    also: [europe-and-the-alliance, defense]
+    c: Holifield, the incoming chairman, Aspinall, Hosmer, Westland and Senator Wallace Bennett of the Joint Committee on Atomic Energy leave for two weeks in Europe to inspect U.S. nuclear warhead storage and missile bases.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939. Names: Holifield, Aspinall, Hosmer, Westland, Bennett.'
+    tags: [name:holifield-chet, name:aspinall-wayne-n, name:hosmer-craig, name:westland-alfred-j, name:bennett-wallace-f]
   - id: cal.1960-11-27.congo
     when: Nov. 27
     date: '1960-11-27'
@@ -25046,6 +25264,44 @@ entries:
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
+  - id: cal.1960-11-27.transition-and-staff
+    when: Nov. 27
+    date: '1960-11-27'
+    thread: transition-and-staff
+    c: Kennedy confers with Robert Kennedy.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Kennedy, Robert Kennedy.'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f]
+  - id: cal.1960-11-27.republican-party
+    when: Nov. 27
+    date: '1960-11-27'
+    thread: republican-party
+    c: 'Nixon answers Republicans who say Rockefeller did not work hard enough to carry New York, lost by 404,535: "No one in the country worked harder for the Nixon-Lodge ticket than did Gov. Rockefeller."'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, state:ny, ok:fields-place]
+  - id: cal.1960-11-27.medicare
+    when: Nov. 27
+    date: '1960-11-27'
+    thread: medicare
+    also: [health]
+    c: The American Medical Association, by Ernest B. Howard, its assistant executive vice president, announces it will oppose with all its "tremendous strength" any attempt by Congress and Kennedy to put medical care for the aged into Social Security; the strength had won "last time", against Kennedy's program in 1960.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Howard, Kennedy.'
+    tags: [name:ernest-b-howard, name:kennedy-john-f]
+  - id: cal.1960-11-27.europe-and-the-alliance
+    when: Nov. 27
+    date: '1960-11-27'
+    thread: europe-and-the-alliance
+    also: [transition-and-staff]
+    c: Johnson returns from Europe, where he attended the NATO Parliamentarians' sixth annual conference, talked with NATO officials and discussed the incoming administration's policies with European heads of state.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939; [[w.cq-weekly-report]], Dec. 2, 1960, iv (CQ prints the return as Nov. 7). See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1960-11-27.economy
+    when: Nov. 27
+    date: '1960-11-27'
+    thread: economy
+    also: [europe-and-the-alliance]
+    c: Representatives Reuss and Byron Johnson of the House Banking and Currency Committee begin a three-week tour of Western Europe to study the deficit in foreign trade.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940. Names: Reuss, Johnson.'
+    tags: [name:reuss-henry-s, name:byron-l-johnson]
   - id: cal.1960-11-28.economy
     when: Nov. 28
     date: '1960-11-28'
@@ -25053,10 +25309,10 @@ entries:
     also: [west-germany]
     follows:
       - cal.1960-11-28.economy-2
-    c: Eisenhower's statement on Anderson's and Dillon's report from Bonn.{1} He says the U.S.–German talks on removing German restrictions on U.S. farm products will continue.{2}
-    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: Dillon and Anderson return to Washington Nov. 28 and report to the President; he announces that U.S.–German talks on removing German restrictions on U.S. agricultural products will continue; *American Foreign Policy: Current Documents, 1960*, 364–365). Statement by the President Upon Completion of the Mission of Secretary Anderson and Under Secretary Dillon, [1960–61 Pub. Papers 868](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=920) (Nov. 28, 1960). FRUS 1958–60, IV, doc. [61](https://history.state.gov/historicaldocuments/frus1958-60v04/d61). [[w.gavin-gold-dollars-and-power]], 51–52 (the report). The order: after [[cal.1960-11-28.economy-2]], the conference, at which Eisenhower read "the proposed text for release" and asked for a paragraph on European nervousness about U.S. fiscal policy ([FRUS 1958–60, IX, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v09/d264)). See [[cal.1960-11-19.economy]]. Names: Eisenhower, Anderson, Dillon.'
+    c: Eisenhower's statement on Anderson's and Dillon's report from Bonn.{1} He says the U.S.–German talks on removing German restrictions on U.S. farm products will continue.{2} The statement pledges any action needed "to protect the integrity of the dollar," admits the mission won no West German payment for U.S. troops, says the talks "contributed greatly" to understanding of the payments problem, and that Anderson and Dillon carried out instructions cleared with State and Defense.{3}
+    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: Dillon and Anderson return to Washington Nov. 28 and report to the President; he announces that U.S.–German talks on removing German restrictions on U.S. agricultural products will continue; *American Foreign Policy: Current Documents, 1960*, 364–365). Statement by the President Upon Completion of the Mission of Secretary Anderson and Under Secretary Dillon, [1960–61 Pub. Papers 868](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=920) (Nov. 28, 1960). FRUS 1958–60, IV, doc. [61](https://history.state.gov/historicaldocuments/frus1958-60v04/d61). [[w.gavin-gold-dollars-and-power]], 51–52 (the report); [[w.cq-weekly-report]], Dec. 2, 1960, 1940. The order: after [[cal.1960-11-28.economy-2]], the conference, at which Eisenhower read "the proposed text for release" and asked for a paragraph on European nervousness about U.S. fiscal policy ([FRUS 1958–60, IX, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v09/d264)). See [[cal.1960-11-19.economy]]. Names: Eisenhower, Anderson, Dillon.'
     src:
-      c: c34403a6
+      c: 165e51fa
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=920: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d61: 1'
@@ -25064,6 +25320,7 @@ entries:
         - 'via w.gavin-gold-dollars-and-power 51 n.45: 1'
         - 'via w.gavin-gold-dollars-and-power 51 n.46: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d138: 2'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1940: 3'
     tags: [name:eisenhower-dwight-d, name:anderson-robert-b, name:dillon-c-douglas, a:place:bonn]
     time_range:
       - 1960-11-28T14:00Z
@@ -25697,6 +25954,47 @@ entries:
     thread: latin-america
     c: The Council of the Organization of American States is to open a conference studying Latin America's economic development, running to Dec. 14, at the Pan American Union, Washington.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. Check: that it took place as announced.'
+  - id: cal.1960-11-28.elections-1960-count
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: elections-1960-count
+    c: Illinois's State canvassing board puts off official action on the vote until it is verified; Kennedy's unofficial margin there 8,849.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934. Names: Kennedy.'
+    tags: [name:kennedy-john-f, state:il]
+  - id: cal.1960-11-28.elections-1961
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: elections-1961
+    c: Blakley says he will take the interim appointment and also run in the special election for the rest of the term, to 1967. It comes 60 to 90 days after Johnson resigns, an open primary with all parties' candidates and a runoff of the top two if none has a majority.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-11-11.specials]]. Names: Blakley, Johnson.'
+    tags: [name:blakley-william-a, name:johnson-lyndon-b, state:tx]
+  - id: cal.1960-11-28.transition-and-staff-2
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: transition-and-staff
+    c: Kennedy confers with Dean Acheson, the former Secretary of State.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Kennedy, Acheson.'
+    tags: [name:kennedy-john-f, name:acheson-dean-g]
+  - id: cal.1960-11-28.transition-and-staff-3
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: transition-and-staff
+    c: Hagerty announces that Eisenhower and Kennedy will meet at the White House Dec. 6, with other members of the Administration standing by to join if called.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Hagerty, Eisenhower, Kennedy.'
+    tags: [name:hagerty-james-c, name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1960-11-28.defense
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: defense
+    c: The Air Force says it will close Mitchel (New York), Chennault (Louisiana) and MacDill (Florida) by June 1961, turn Donaldson (South Carolina) to reserve units and Hunter (Georgia) to the Military Air Transport Command, as it becomes a service of missiles and aircraft together; about 2,300 civilians lose jobs; the military are transferred.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940; [[w.cq-weekly-report]], Dec. 2, 1960, iv.'
+    tags: [ok:fields-place]
+  - id: cal.1960-11-28.crime-and-hijacking
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: crime-and-hijacking
+    c: 'The U.S. Court of Appeals reverses, unanimously, the Apalachin convictions of 19 men: no sufficient proof of an agreement to lie about the meeting, and on the day of it, in 1957, no reason to expect to testify under oath about it.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-01-13.crime-and-hijacking-2]].'
   - id: cal.1960-11-29.cuba
     when: Nov. 29
     date: '1960-11-29'
@@ -26317,13 +26615,57 @@ entries:
     also: [intelligence]
     c: Brigade training starts with two compasses for 405 men, the trainees' own; compasses asked on Oct. 2 had not come, and their use is left out.
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. L, par. 21). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1960-11-29.elections-1960
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: elections-1960
+    c: Don Magnuson contests the recount order, alleging the Republicans showed no proof of the discrepancy or fraud the law requires.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-11-22.elections-1960]]. Names: Magnuson.'
+    tags: [name:don-magnuson, state:wa]
+  - id: cal.1960-11-29.transition-and-staff
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: transition-and-staff
+    c: Kennedy confers with Representative Chester Bowles and with Governor-elect Terry Sanford of North Carolina.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1935. Names: Kennedy, Bowles, Sanford.'
+    tags: [name:kennedy-john-f, name:bowles-chester, name:sanford-terry]
+  - id: cal.1960-11-29.republican-party
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: republican-party
+    also: [elections-1962]
+    c: Rockefeller says he will run for reelection in 1962, which he will not call a step to the 1964 nomination, though he will work to strengthen the party for 1964; Nixon "one of the vital forces", but between elections a party that has lost the Presidency has no head but its national chairman. He looks forward to building the party with Nixon.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Rockefeller, Nixon.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, state:ny, ok:fields-place]
+  - id: cal.1960-11-29.economy
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: economy
+    c: Gore proposes an eight-point tax program, partly to cut the balance-of-payments deficit by repealing or changing the foreign tax credit laws, and also to close loopholes and raise revenue.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940. Names: Gore.'
+    tags: [name:gore-albert-sr]
+  - id: cal.1960-11-29.antisubversion
+    when: Nov. 29
+    date: '1960-11-29'
+    place: new-york-city
+    thread: antisubversion
+    also: [intelligence]
+    c: 'A federal grand jury indicts Dr. Robert Soblen, brother of the convicted spy Jack Soble, for espionage: conspiring with Soviet agents in the Second World War, and acts since, in a ring the indictment says Beria headed. Soblen is arrested in New York, bail $75,000.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940. Names: Soblen.'
+    tags: [name:robert-soblen, city:new-york]
   - id: cal.1960-11-30.desegregation-schools
     when: Nov. 30
     date: '1960-11-30'
     thread: desegregation-schools
-    c: 'A three-judge court voids Louisiana''s acts against the New Orleans order: "interposition is not a constitutional doctrine." The Supreme Court refuses a stay, Dec. 12, on *Cooper v. Aaron*.'
-    n: '*Bush v. Orleans Parish School Board*, [188 F. Supp. 916](https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf) (E.D. La. 1960); [364 U.S. 500](https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364500/usrep364500.pdf) (1960). See [[cal.1960-11-14.desegregation-schools]]. Names: Wright.'
-    tags: [name:wright-j-skelly, a:place:louisiana, a:place:new-orleans]
+    c: 'A three-judge court voids Louisiana''s acts against the New Orleans order: "interposition is not a constitutional doctrine." The Supreme Court refuses a stay, Dec. 12, on *Cooper v. Aaron*.{1} Unanimous, Circuit Judge Richard T. Rives with Christenberry and Wright, it refuses the School Board''s request to suspend desegregation and the State''s to abandon it, and enjoins more than 700 officials, Governor Davis among them; Attorney General Gremillion says the State will appeal.{2}'
+    n: '*Bush v. Orleans Parish School Board*, [188 F. Supp. 916](https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf) (E.D. La. 1960); [364 U.S. 500](https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364500/usrep364500.pdf) (1960). [[w.cq-weekly-report]], Dec. 2, 1960, 1939. Check: CQ prints the circuit judge as "Reeves"; the opinion at 188 F. Supp. 916 gives Rives. See [[cal.1960-11-14.desegregation-schools]]. Names: Wright, Rives, Christenberry, Davis, Gremillion.'
+    src:
+      c: d83d376f
+      rows:
+        - 'https://static.case.law/f-supp/188/case-pdfs/0916-01.pdf: 1'
+        - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364500/usrep364500.pdf: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1939: 2'
+    tags: [name:wright-j-skelly, a:place:louisiana, a:place:new-orleans, name:rives-richard-t, name:herbert-w-christenberry, name:davis-jimmie-h, name:jack-p-f-gremillion]
     time_range:
       - 1960-11-30T15:00Z
       - 1960-11-30T23:00Z
@@ -26358,15 +26700,16 @@ entries:
     date: 1960-11
     at: before 1960-11-21
     thread: elections-1960-count
-    c: 'Late November. Kennedy: "My information is the count has been accurate"; he favors recounting votes whenever "they ought to be counted."'
-    n: '[[w.kallina-kennedy-v-nixon]], 187. To check: *Washington Post*, Nov. 29, 1960; Harold Leventhal to RFK, Dec. 5, 1960, "Status of Illinois Recount," RFK Papers, JFK Library; *Washington Post*, Nov. 2, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 187 n.27). Names: Kennedy. Check: the day; Kallina''s note cites the *Washington Post* of Nov. 29 (252 n.27).'
+    c: 'Late November. Kennedy: "My information is the count has been accurate"; he favors recounting votes whenever "they ought to be counted."{1} He says on Nov. 28 that he is not disturbed by the reports of fraud.{2}'
+    n: '[[w.kallina-kennedy-v-nixon]], 187; [[w.cq-weekly-report]], Dec. 2, 1960, 1934. To check: *Washington Post*, Nov. 29, 1960; Harold Leventhal to RFK, Dec. 5, 1960, "Status of Illinois Recount," RFK Papers, JFK Library; *Washington Post*, Nov. 2, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 187 n.27). Names: Kennedy. Check: the day; Kallina''s note cites the *Washington Post* of Nov. 29 (252 n.27).'
     src:
-      c: 7902f7dc
+      c: cecf5201
       rows:
-        - 'w.kallina-kennedy-v-nixon 187: all'
-        - 'via w.kallina-kennedy-v-nixon 187 n.27a: all'
-        - 'via w.kallina-kennedy-v-nixon 187 n.27b: all'
-        - 'via w.kallina-kennedy-v-nixon 187 n.27c: all'
+        - 'w.kallina-kennedy-v-nixon 187: 1'
+        - 'via w.kallina-kennedy-v-nixon 187 n.27a: 1'
+        - 'via w.kallina-kennedy-v-nixon 187 n.27b: 1'
+        - 'via w.kallina-kennedy-v-nixon 187 n.27c: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1934: 2'
     tags: [name:kennedy-john-f]
   - id: cal.1960-11.republican-party
     when: Nov., after the election
@@ -28412,8 +28755,13 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [european-community, foreign-aid]
-    c: 'The NATO Parliamentarians'' Conference, Paris: the U.S. delegation under Johnson, the Vice President-elect, with Fulbright and Kefauver; the British under Lord Crathorne, seven peers among them; Lady Elliot of Harwood speaks. It recommends: that the NATO Council find ways to establish NATO''s political authority over nuclear delivery systems and their use; direct negotiations between the Six and the Seven toward the economic and political integration of Western Europe; the OECD Treaty ratified without delay; substantial educational, economic and technical aid to the developing countries, multilateral where possible.'
-    n: '[HL Deb 25 Jan 1961, vol. 227, cols. 1196, 1198, 1200–01](https://api.parliament.uk/historic-hansard/lords/1961/jan/25/the-north-atlantic-treaty-organisation) (Ogmore''s account; the British delegation, col. 1195). See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Johnson, Fulbright, Kefauver, Crathorne, Elliot of Harwood. Check: the days.'
+    c: 'The NATO Parliamentarians'' Conference, Paris: the U.S. delegation under Johnson, the Vice President-elect, with Fulbright and Kefauver; the British under Lord Crathorne, seven peers among them; Lady Elliot of Harwood speaks. It recommends: that the NATO Council find ways to establish NATO''s political authority over nuclear delivery systems and their use; direct negotiations between the Six and the Seven toward the economic and political integration of Western Europe; the OECD Treaty ratified without delay; substantial educational, economic and technical aid to the developing countries, multilateral where possible.{1} Nov. 26 the whole conference adopts a resolution recommending a voice for each of the 15 members in the use of NATO missiles, to go to the December Council; it stops short of recommending NATO control of a nuclear strike force, the conference''s central question, warheads now being under the nation holding them.{2}'
+    n: '[HL Deb 25 Jan 1961, vol. 227, cols. 1196, 1198, 1200–01](https://api.parliament.uk/historic-hansard/lords/1961/jan/25/the-north-atlantic-treaty-organisation) (Ogmore''s account; the British delegation, col. 1195). [[w.cq-weekly-report]], Dec. 2, 1960, 1939. See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Johnson, Fulbright, Kefauver, Crathorne, Elliot of Harwood. Check: the days.'
+    src:
+      c: db709978
+      rows:
+        - 'https://api.parliament.uk/historic-hansard/lords/1961/jan/25/the-north-atlantic-treaty-organisation: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1939: 2'
     tags: [name:johnson-lyndon-b, name:fulbright-j-william, name:kefauver-estes, name:lord-crathorne, name:lady-elliot-of-harwood, a:place:paris]
   - id: cal.1960-11.italy
     when: Nov., early
@@ -28849,3 +29197,26 @@ entries:
     c: Key Biscayne, the Jamaica Inn, after losing. Nixon dines with staff and friends; Kennedy telephones with an invitation to a meeting.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 456. Names: Nixon, Kennedy.'
     tags: [name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11-30.elections-1960-count
+    when: Nov. 30
+    date: '1960-11-30'
+    thread: elections-1960-count
+    c: 'Returns from 165,883 of 166,064 voting units, partly official: Kennedy 34,126,130 (50.12 percent), Nixon 33,960,457 (49.88), a plurality of 165,673; 14 unpledged electors. Electoral vote: Kennedy 300, Nixon 223.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-30.elections-1960-count-2
+    when: Nov. 30
+    date: '1960-11-30'
+    thread: elections-1960-count
+    also: [electoral-college]
+    c: 'Governor Stratton says that if enough evidence of fraud is found, Illinois''s board might not certify the Democratic electors. CQ: with no Illinois vote 255 would win, and Kennedy would have 273, a margin of 18.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1934. See [[cal.1960-11-28.elections-1960-count]]. Names: Stratton, Kennedy.'
+    tags: [name:stratton-william-g, name:kennedy-john-f, state:il]
+  - id: cal.1960-11-30.health
+    when: Nov. 30
+    date: '1960-11-30'
+    place: washington
+    thread: health
+    also: [medicare]
+    c: The American Medical Association, at its clinical meeting in Washington, votes to set up a national voluntary health insurance program through commercial medical insurers such as Blue Shield, Blue Cross and the American Hospital Association.
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939.'

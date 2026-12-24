@@ -890,15 +890,19 @@ entries:
     place: washington
     thread: latin-america-dominican-republic
     also: [farm, cuba]
-    c: 'The Senate passes H.R. 13062 by voice vote, after adopting Dirksen''s amendment, 62–17: the President may at once cut the 321,857 tons from the Dominican quota, with no OAS condition; the Act runs through 1961. Dirksen and the Administration''s spokesmen: sanctions cannot be had by Oct. 15, and the authority is needed now.{1} Dirksen''s substitute passes with Democrats 35–17, Republicans 27–0; a yea supports the President.{2}'
-    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509. [[w.cq-weekly-report]], Sept. 2, 1960, 1541. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 2, 1960, ii (Aug. 31). Names: Dirksen. Check: CQ dates it early Sept. 1; p. 1506 says Aug. 31.'
+    c: 'The Senate passes H.R. 13062 by voice vote, after adopting Dirksen''s amendment, 62–17: the President may at once cut the 321,857 tons from the Dominican quota, with no OAS condition;{3} the Act runs through 1961. Dirksen and the Administration''s spokesmen: sanctions cannot be had by Oct. 15, and the authority is needed now.{4} Dirksen''s substitute passes with Democrats 35–17, Republicans 27–0; a yea supports the President.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509. [[w.cq-weekly-report]], Sept. 2, 1960, 1541. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 2, 1960, ii (Aug. 31). [[w.cq-weekly-report]], Dec. 2, 1960, 1933. Names: Dirksen. Check: CQ dates it early Sept. 1; p. 1506 says Aug. 31.'
     src:
       c: dfed07d1
       rows:
-        - 'w.cq-weekly-report Sept. 2, 1960, 1509: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1509: 3, 4'
         - 'w.cq-weekly-report Sept. 2, 1960, 1541: 2'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: ?'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1933: 3'
     tags: [name:dirksen-everett]
   - id: cal.1960-09-01.latin-america-dominican-republic-5
     when: Sept. 1
@@ -15232,13 +15236,14 @@ entries:
     when: Sept. 14
     date: '1960-09-14'
     thread: elections-1960
-    c: 'Georgia''s congressional primary, by CQ''s list.{1} Voters favor keeping the 12 presidential electors unpledged, 116,907 to 94,826 in 1,185 of 1,826 precincts, a straw vote, 10 electors having pledged the Democratic ticket; seen as Southern dissatisfaction and a setback for Governor Vandiver, who proposed it and then backed the ticket. Senate: Russell unopposed. House: Hagan apparently beats Representative Prince Preston (First District); John W. Davis takes the Seventh, Robert G. Stephens Jr. the Tenth; other incumbents win; Ralph Ivey (R) to face Davis.{2}'
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. Names: Vandiver, Russell, Hagan, Preston, Davis, Stephens, Ivey.'
+    c: 'Georgia''s congressional primary, by CQ''s list.{1} Voters favor keeping the 12 presidential electors unpledged, 116,907 to 94,826 in 1,185 of 1,826 precincts, a straw vote, 10 electors having pledged the Democratic ticket; seen as Southern dissatisfaction and a setback for Governor Vandiver, who proposed it and then backed the ticket. Senate: Russell unopposed. House: Hagan apparently beats Representative Prince Preston (First District); John W. Davis takes the Seventh, Robert G. Stephens Jr. the Tenth; other incumbents win; Ralph Ivey (R) to face Davis.{2} Preston polls 33,795 votes to Hagan''s 33,374, but Hagan takes the county units. Hagan, 44, of Sylvania, married with three children, a Baptist deacon, campaigned as a segregationist, against economic waste and "dollar diplomacy and give-away programs": "our own people should be considered first." The fight has brought calls to reform the county unit system. Davis won a four-way primary, Stephens a six-man one.{3}'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Dec. 2, 1960, 1934, 1936. Check: CQ, Dec. 2, 1960, 1936 puts Preston 501 votes ahead; its figures at 1934 give 421. Names: Vandiver, Russell, Hagan, Preston, Davis, Stephens, Ivey.'
     src:
-      c: 091e473a
+      c: c0db69ea
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 16, 1960, 1587: 2'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1934, 1936: 3'
     tags: [state:ga, state:ga, name:vandiver-s-ernest-jr, name:russell-richard-b, name:hagan-george-e, name:prince-h-preston, name:davis-john-w, name:stephens-robert-g-jr, name:ralph-ivey]
   - id: cal.1960-09-14.cities-and-housing
     when: Sept. 14
