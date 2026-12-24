@@ -5717,3 +5717,7 @@ Items the book gives no year for, with the entry concerned in brackets.
 ## *The Politics of Rage*, pp. 133-194 (carterb-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/carterb-sonnet.md)
 - Books cited with no card in the series: Sikora, The Judge; Dorman, The George Wallace Myth. Witness edges use study rows for both.
 - Archive items the notes point to: the Hamilton Papers "Notes" of Jan. 28, 1964; the unsigned police surveillance report in the Birmingham Public Library; the Kennedy and Marshall interviews by Lewis, John F. Kennedy Library; Wallace Papers, drawer 399 (Ford letter).
+## *The Politics of Rage*, pp. 195-263 (carterc-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/carterc-sonnet.md)
+- For the gloss at 236, find the issue and year of the Wicker article cited in note 8.32.
+- Books cited with no card in the series: Greenhaw, Watch Out for George Wallace; Chestnut and Cass, Black in Selma; Mikell, Selma; Carlson, George C. Wallace and the Politics of Powerlessness; Harwood and Johnson, Lyndon.
+- Archive items to seek: the Wallace Papers files on Marion (drawer 412) and on the march film (drawer 413); Humphrey's memorandum of Mar. 12, 1965; Strickland's memorandum of Mar. 8, 1965; Quayle Study 219.

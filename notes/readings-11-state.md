@@ -15,7 +15,7 @@ The pace (the owner, Dec. 23, evening, by the queue session): at most four reade
 
 ## Runs
 
-| Source | Printed pages | State, Dec. 23, 11:30 p.m. Pacific |
+| Source | Printed pages | State, Dec. 24, 12:30 a.m. Pacific |
 |---|---|---|
 | `w.hsca-final-report` | 1-512, its whole body | merged |
 | S. Rep. 94-465 | 225-254, 281-349, and the units left out before | merged |
@@ -23,10 +23,9 @@ The pace (the owner, Dec. 23, evening, by the queue session): at most four reade
 | | 91-164 (cointelb) | being read |
 | | 165-230 (the New Left) | not begun |
 | | 231-327 (AIM, conclusion) | not begun: mostly after the span; skim for what falls in it |
-| `w.carter-politics-of-rage-1995` | 7-194 | merged |
-| | 195-263 (carterc) | read; being merged |
-| | 264-323 (carter2a), 324-370 (carter2b) | being read |
-| | 371-468 | not begun: 1969-70 and the primaries of 1972 and 1976 only |
+| `w.carter-politics-of-rage-1995` | 7-263 | merged |
+| | 264-323 (carter2a), 324-370 (carter2b; its lines compared again with the pages by a second reader, `notes/book-checks/carter2b-check-sonnet.md`: the first left no note) | read; being merged |
+| | 371-468 (carter2c) | being read: 1969-70 and the primaries of 1972 and 1976 only |
 
 `main` (40a2e127) was joined at f1206c70.
 
