@@ -5677,3 +5677,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The boxing hearing's "Wallman" (p. 1955): the first name; the subcommittee's hearings (cal.1960-12-07.crime-and-hijacking).
 - *Wall Street Journal*, Aug. 24, 1960, on the Golden Ring Clubs' buses: unread (cal.1960-08-24.medicare).
 - elections/1960.yaml gives Maine's Senate vote as 256,890 to 159,809; CQ's corrected figures are 255,521 to 159,736 (p. 1951; cal.1960-11-08.elections-1960-24).
+
+## CQ Weekly Report, Dec. 16, 1960 (cq-1960-12-16, two Sonnet readers, merged Dec. 24, 2026)
+- The Goals report: the day it went to Eisenhower and the day of release (cal.1960-11-16.program); Public Papers 1960-61 and [[w.goals-goals-for-americans]]. p. 1960's total government expenses of 1970, $33 billion: check the report.
+- The final decree in United States v. Louisiana, Dec. 12, 1960: U.S. Reports, not read (cal.1960-12-12.court-2).
+- Indiana 5th: the House committee's inquiry and the seating, January 1961; CQ gives the margin as 10, 5 and 13 votes (cal.1960-11-08.elections-1960-32). "George A. Chambers" (cal.1960-11-29.elections-1960-count) and George O. Chambers have two rows in sources/people.yaml.
+- Whether the meetings listed ahead on p. ii were held.
+- The meeting chart (p. 1958) and the desegregation chart by State (p. 1963) might make tables.
+- p. 1976's corrections with no entry to carry them to: p. 822, Vote 30, Republican yeas 41, not 44 (the vote not identified); p. 965, a "retired" Marine Corps nominee of a minor party (the party and man not named).
+- S. 743 (coal mine safety, small mines): CQ's correction has it not passed by the House; check the Congressional Record, Aug. 31, 1960 (cal.1960-08-31.labor, cal.1960-09-30.labor-4).
