@@ -26,7 +26,32 @@
 
 ## Passed over
 
-The reader left no list of passed-over units, and the merger did not read the pages again to make one. Seen in the reader's entries, units before Jan. 1, 1960 (outside the span, C3) are only recalled in a line, not told: Chad's joining Free France (Aug. 27, 1940), the Bizerte agreement (June 17, 1958), the end of price indexing (Dec. 30, 1958), Lyautey's forecast of 1920.
+How the list was made: after the merge, the chronology and the editors' notes for 1961 and 1962 were set item by item against the merged entries, and the dated back-references in the speeches were found by a search of the e-book for years, dates and words of past time, then set against the entries by searches of the calendar. The speeches were not read through again for this list. Identifications with no date (persons, aircraft, books cited) are not units.
+
+| where | date | unit | ground |
+| --- | --- | --- | --- |
+| 297 | 1940-1945 | de Lattre's campaigns (Rethel, Elba, Provence, the First Army), and his command in Indochina that followed | outside the span |
+| 310; 415; 329 | June 1940-1944 | the appeal of June 18, Chad's joining Free France (Aug. 27, 1940), the Brazzaville conference (Jan. 30, 1944) and the Mémoires passages cited (310 n., 382 n.1, 390 n.1, 391 n.1, 415 n.1) | outside the span |
+| 310 | 1941-1947 | Syria's and Lebanon's independence, the vote to all Africans, the statute of Algeria | outside the span |
+| 310; 311 n. | 1958-1959 | the Community; the press conference of Oct. 23, 1958; self-determination proclaimed Sept. 16, 1959 | outside the span |
+| 316 | 1945 | the United Nations founded, with France's approval | outside the span |
+| 324 n. | Oct. 1956 | Ben Bella's capture | outside the span |
+| 338 | 1920 | Lyautey on North Africa | outside the span |
+| 354 | 1830-1958 | Algeria's question left unprepared; the insurrection begun late 1954 | outside the span |
+| 359 n.2 | July 1945 | the Potsdam meeting, without France, which set up Berlin's status | outside the span |
+| 366 n.2 | 1949 | the Atlantic Pact covers in North Africa only Algeria's territory | outside the span |
+| 367-368 | 1954-1958 | Tunisia's treaty, independence and the withdrawal; the letters of June 17, 1958; the Edjelé pipeline decided | outside the span |
+| 375; 450 | May 1958 | the crisis and the state's collapse | outside the span |
+| 392 | 1871-1944 | Strasbourg lost, recovered, lost and freed (Nov. 22-23, 1944) | outside the span |
+| 399 and n. | 1947-1958 | twenty-two cabinets; the measures of December 1958 | outside the span |
+| 426 n. | Sept. 28, 1958 | the constitutional referendum | outside the span |
+| 432 | 1958-1959 | the economic and financial recovery that let the Common Market be applied | outside the span |
+| 453; 454 n.1 | 19th century; Mar. 29, 1959 | first contacts with the Ubangi and Chari lands; Boganda's death | outside the span |
+| 459 | 1948-1959 | the start of Adenauer's fourteen years | outside the span |
+
+The units first found untold or uncited were dealt with on Dec. 23, 2026 (patch `2026-12-23-passed-over`): p. 322 n.1 is added to cal.1961-01-20.france, with the editors' judgment in its gloss; p. 424 n.1 is cal.1962-03.africa-algeria-morocco; p. 445 n.1 is cal.1962-03-25.africa, entered as 1962 with a Check on the note's "1961"; every entry that was told without the volume now cites it, with its figures.
+
+The note on p. 320 has Kennedy take office on Jan. 6, 1961; he took office Jan. 20. The line of the calendar stands; the slip is the volume's.
 
 ## People rows added
 
