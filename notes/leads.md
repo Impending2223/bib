@@ -4815,3 +4815,9 @@ Undated in the book, for another source:
 ### Dates and facts to settle
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
+## Documents diplomatiques français 1962, tome II, nos. 50-72, run 3 (ddf-1962-2-r03, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r03-sonnet.md)
+### Not reached
+- Jean Herly, consul general at Algiers: report on the work of the post in 1962, its own date not given (no. 50, 140 n.1). Archive of the French Foreign Ministry.
+### To check
+- The Sept. 10 invitation (cal.1962-09-10.france-4) and de Gaulle's answer through Alphand (cal.1962-09.europe-and-the-alliance-france): link once the answer's date is found, DDF 1962 II, later documents.
+- Whether Harriman saw Alphand on Sept. 10 (no. 70, 188): cal.1962-09-10.laos.
