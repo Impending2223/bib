@@ -21,9 +21,8 @@ Patch `inbox/2026-12-23-ddf-1962-2-r08-sonnet.yaml`: 171 new entries, 16 cites, 
 | page | date | unit | ground |
 |---|---|---|---|
 | 501 n.1 | 1955-58 | Perón deposed; Aramburu provisional president and his handover to Frondizi | C10: outside the span |
-| 505 n.2 | May 1960 | the U-2 over the Soviet Union | C10: outside the span |
 | 509 n.2 | 1913-14 | the Simla conference and the McMahon line | C10: outside the span |
-| 515 n.1 | 1960 | the reference on the Live Oak plan (D.D.F. 1960 I, no. 102) | C10: outside the span |
+| 515 n.1 | 1960 | the footnote's pointer to D.D.F. 1960 I, no. 102, on the Live Oak plan: a cross-reference that tells no act or word | no unit (a cross-reference; the 1960 document is a lead) |
 | 520 n.2, 521 n.1 | 1959 | the Western peace plan and the second phase at Geneva | C10: outside the span |
 | 463 n.1, 472 n.1, 488 n.1, 517 n.2 and like notes | as dated | the telegrams' circulation lists | C10: covering matter |
 

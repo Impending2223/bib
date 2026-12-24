@@ -1254,6 +1254,14 @@ entries:
     c: Msgr. Duval calls on Ben Bella, President of the Council, and hands him a report on the churches; a joint commission and an amicable settlement agreed, confirmed when Tawfik el-Madani visits the archbishopric in the days after.
     n: '[[w.ddf-1962]], II, no. 163, 446. Made public: [[w.ddf-1962]] (1999). Names: Duval, Ben Bella, el-Madani.'
     tags: [name:leon-etienne-duval, name:ben-bella-ahmed, name:tawfik-el-madani]
+  - id: cal.1962-10-02.africa-algeria-morocco-2
+    when: Oct. 2
+    date: '1962-10-02'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    c: A note for the Minister on the status of the Paris Mosque and Muslim Institute.
+    n: '[[w.ddf-1962]], II, no. 181, 477 n.3. Made public: [[w.ddf-1962]] (1999). To check: the note of Oct. 2, 1962 (cited by [[w.ddf-1962]], II, 477 n.3). Check: the place.'
   - id: cal.1962-10-02.foreign-aid
     when: Oct. 2
     date: '1962-10-02'
@@ -4785,10 +4793,10 @@ entries:
     date: '1962-10-11'
     place: rome
     thread: italy
-    c: Rome. The Second Vatican Council opens.{1} Two thousand five hundred prelates attend, John XXIII presiding.{2}
+    c: Rome. The Second Vatican Council opens.{1} Two thousand five hundred prelates attend, John XXIII presiding.{2} John XXIII speaks to the Council that day.{3}
     n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420; [[w.ddf-1962]], II, no. 4, 39 n.2. [[w.ddf-1962]], I, no. 66, 203 n.2; [[w.prezidium-tsk-kpss-1954]], III, 1021 n.7. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council. Names: John XXIII.'
     src:
-      c: 50d3267d
+      c: c100c15f
       rows:
         - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c: 1'
         - 'w.gaulle-discours-et-messages-vol 61 n.1: 1'
@@ -4796,7 +4804,14 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 420: 1'
         - 'w.ddf-1962 II, no. 4, 39 n.2: 1'
         - 'w.ddf-1962 I, no. 66, 203 n.2: 2'
+        - 'w.akten-zur-auswartigen-politik no. 498, 2108 n.6: 3'
     tags: [polity:va, a:place:rome, a:polity:va, name:john-xxiii]
+    conflict:
+      - field: n
+        ours: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420; [[w.ddf-1962]], II, no. 4, 39 n.2. [[w.ddf-1962]], I, no. 66, 203 n.2; [[w.prezidium-tsk-kpss-1954]], III, 1021 n.7. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council. Names: John XXIII.'
+        theirs: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420; [[w.ddf-1962]], II, no. 4, 39 n.2. [[w.ddf-1962]], I, no. 66, 203 n.2. [[w.akten-zur-auswartigen-politik]], no. 498, 2108 n.6. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council. Names: John XXIII.'
+        base: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420; [[w.ddf-1962]], II, no. 4, 39 n.2. [[w.ddf-1962]], I, no. 66, 203 n.2. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council. Names: John XXIII.'
+        from: git merge lists/cal/196210.yaml
   - id: cal.1962-10-11.latin-america
     when: Oct. 11
     date: '1962-10-11'
@@ -4932,6 +4947,14 @@ entries:
     also: [india]
     c: At the Bhutan–India–Tibet trijunction, after about ten days' quiet between Indian and Chinese troops, lively fighting breaks out again.
     n: '[[w.akten-zur-auswartigen-politik]], no. 394, 1698 n.17 (Schuh''s report, Oct. 12). To check: Written report no. 1502; Cable report no. 401 (cited there). See [[cal.1962-10-10.south-asia]].'
+  - id: cal.1962-10-11.africa-algeria-morocco
+    when: Oct. 11
+    date: '1962-10-11'
+    place: tiaret
+    thread: africa-algeria-morocco
+    also: [france]
+    c: The French consul at Tiaret reports again on vacant property and the ploughing operation.
+    n: '[[w.ddf-1962]], II, no. 193, 518 n.1. Made public: [[w.ddf-1962]] (1999). To check: the consuls'' reports of 1962 from Tiaret, Oct. 11 (cited by [[w.ddf-1962]], II, 518 n.1).'
   - id: cal.1962-10-11.congress
     when: Oct. 11
     date: '1962-10-11'
@@ -6326,6 +6349,22 @@ entries:
     c: Mannesmann applies for leave to deliver 120,000 tons of large pipe to the Soviet Union; Phoenix-Rheinrohr and Hoesch are negotiating for 70,000 and 32,000 tons more.
     n: '[[w.akten-zur-auswartigen-politik]], no. 474, 2036–37 n.5 (Allardt''s telegram of Nov. 14). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
     tags: [polity:de, polity:ussr]
+  - id: cal.1962-10-15.africa-algeria-morocco-3
+    when: Oct. 15
+    date: '1962-10-15'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: About this date violence against former auxiliaries in Algeria resumes.
+    n: '[[w.ddf-1962]], II, no. 184, 484 n.1.'
+  - id: cal.1962-10-15.africa-algeria-morocco-4
+    when: Oct. 15
+    date: '1962-10-15'
+    place: nyc
+    thread: africa-algeria-morocco
+    also: [france, testing]
+    c: In New York, talking with Adlai Stevenson on Canadian television, Ben Bella says the French tests took place in the Sahara, where there are unhappily still nuclear bases, and that Algeria wants no more talk of war, above all nuclear war.
+    n: '[[w.ddf-1962]], II, no. 196, 525 n.1. Names: Ben Bella, Stevenson.'
+    tags: [name:ben-bella-ahmed, name:stevenson-adlai-e]
   - id: cal.1962-10-16.missile-crisis
     when: Oct. 16
     date: '1962-10-16'
@@ -6978,12 +7017,13 @@ entries:
     date: '1962-10-17'
     thread: europe-and-the-alliance
     c: 'Norstad to the North Atlantic Council: 600 targets need direct coverage, 1,000 more "of concern"; his nuclear capability destroyable by fewer than 300 missiles; a land and sea mix of medium-range missiles. "You either have this or you have no defense."'
-    n: '[[w.poole-joint-chiefs-of-staff]], 199–200; [[w.akten-zur-auswartigen-politik]], no. 469, 2014 n.17. Names: Norstad.'
+    n: '[[w.poole-joint-chiefs-of-staff]], 199–200; [[w.akten-zur-auswartigen-politik]], no. 469, 2014 n.17. [[w.akten-zur-auswartigen-politik]], no. 500, 2123 n.29. Names: Norstad.'
     src:
       c: 545fe0ce
       rows:
         - 'w.poole-joint-chiefs-of-staff 199–200: all'
         - 'w.akten-zur-auswartigen-politik no. 469, 2014 n.17: all'
+        - 'w.akten-zur-auswartigen-politik no. 500, 2123 n.29: all'
     tags: [name:norstad-lauris]
     time_range:
       - 1962-10-17T08:00Z
@@ -7229,8 +7269,9 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: The French economic and financial mission in Algiers writes on the crisis of Algerian agriculture, after a note of Sept. 13 warning that the economy is threatened with paralysis.
-    n: '[[w.ddf-1962]], II, no. 106, 303 n.2. Made public: [[w.ddf-1962]] (1999). To check: notes 383 of Oct. 17 and 115 of Sept. 13 (cited by [[w.ddf-1962]], II, 303 n.2).'
+    n: '[[w.ddf-1962]], II, no. 106, 303 n.2; [[w.ddf-1962]], II, no. 193, 517 n.3. Made public: [[w.ddf-1962]] (1999). To check: notes 383 of Oct. 17 and 115 of Sept. 13 (cited by [[w.ddf-1962]], II, 303 n.2); report 383 of Oct. 17, 1962 (cited by [[w.ddf-1962]], II, 517 n.3).'
     tags: [polity:dz]
+    aliases: [cal.1962-10-17.africa-algeria-morocco-4]
   - id: cal.1962-10-17.congo
     when: Oct. 17
     date: '1962-10-17'
@@ -11352,6 +11393,15 @@ entries:
     c: 'Adenauer calls the President''s thinking noble but the other side unscrupulous: he asks Dowling to give Acheson the papers of the Stashynsky trial for the President; Gromyko, on his last visit, lied to the President too; one must use other means, morally justified then.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 409, 1764. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-10-23.missile-crisis-diplomacy-33]], the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 409, 1764). Names: Adenauer, Dowling, Acheson, Gromyko, Stashynsky.'
     tags: [name:adenauer-konrad, name:dowling-walter-c, name:acheson-dean-g, name:gromyko-andrei, name:bohdan-stashynsky]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-34
+    when: Oct. 23
+    date: '1962-10-23'
+    place: nyc
+    thread: missile-crisis-diplomacy
+    also: [united-nations]
+    c: At the U.N., the delegates of forty-five non-aligned states meet, at the Algerian delegate's initiative, to seek a compromise on Cuba; they charge Ghana and the U.A.R., members of the Security Council, to meet U Thant.
+    n: '[[w.ddf-1962]], II, no. 175, 463 n.4. Names: U Thant.'
+    tags: [name:u-thant]
   - id: cal.1962-10-23.missile-crisis-anadyr
     when: Oct. 23
     date: '1962-10-23'
@@ -11496,7 +11546,14 @@ entries:
         - 'w.ddf-1962 II, no. 109, 310 n.3: 2'
         - 'w.akten-zur-auswartigen-politik no. 435, 1851 n.7: 1'
         - 'w.akten-zur-auswartigen-politik no. 455, 1961 n.14: 1, 2'
+        - 'w.ddf-1962 II, no. 192, 506 and n.1: 1, 2'
     tags: [name:ball-george-w, a:polity:cu]
+    conflict:
+      - field: n
+        ours: 'Recited in [Proclamation No. 3504](https://www.presidency.ucsb.edu/documents/proclamation-3504-interdiction-the-delivery-offensive-weapons-cuba) (Oct. 23, 1962) (the recommendation). [[w.ball-past-has-another-pattern]], 299 (19–0); [[w.fursenko-one-hell-of-a]], 255; [[w.rusk-as-i-saw-it-1990]], 236 (the OAS vote); [[w.fursenko-khrushchevs-cold-war]], 482 (the OAS); [[w.sorensen-kennedy]], 706, 708 (the OAS unanimous); [FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166) (Mexico''s support, as Ball recalls it). [[w.ddf-1962]], II, no. 109, 310 n.3. [[w.prezidium-tsk-kpss-1954]], III, 1010 n.5. [[w.akten-zur-auswartigen-politik]], no. 435, 1851 n.7 (the editors'' note on the resolution). [[w.akten-zur-auswartigen-politik]], no. 455, 1961 n.14. See [[cal.1962-10-16.missile-crisis]]. Names: Ball.'
+        theirs: 'Recited in [Proclamation No. 3504](https://www.presidency.ucsb.edu/documents/proclamation-3504-interdiction-the-delivery-offensive-weapons-cuba) (Oct. 23, 1962) (the recommendation). [[w.ball-past-has-another-pattern]], 299 (19–0); [[w.fursenko-one-hell-of-a]], 255; [[w.rusk-as-i-saw-it-1990]], 236 (the OAS vote); [[w.fursenko-khrushchevs-cold-war]], 482 (the OAS); [[w.sorensen-kennedy]], 706, 708 (the OAS unanimous); [FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166) (Mexico''s support, as Ball recalls it). [[w.ddf-1962]], II, no. 109, 310 n.3. [[w.akten-zur-auswartigen-politik]], no. 435, 1851 n.7 (the editors'' note on the resolution). [[w.akten-zur-auswartigen-politik]], no. 455, 1961 n.14. [[w.ddf-1962]], II, no. 192, 506 and n.1. See [[cal.1962-10-16.missile-crisis]]. Names: Ball.'
+        base: 'Recited in [Proclamation No. 3504](https://www.presidency.ucsb.edu/documents/proclamation-3504-interdiction-the-delivery-offensive-weapons-cuba) (Oct. 23, 1962) (the recommendation). [[w.ball-past-has-another-pattern]], 299 (19–0); [[w.fursenko-one-hell-of-a]], 255; [[w.rusk-as-i-saw-it-1990]], 236 (the OAS vote); [[w.fursenko-khrushchevs-cold-war]], 482 (the OAS); [[w.sorensen-kennedy]], 706, 708 (the OAS unanimous); [FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166) (Mexico''s support, as Ball recalls it). [[w.ddf-1962]], II, no. 109, 310 n.3. [[w.akten-zur-auswartigen-politik]], no. 435, 1851 n.7 (the editors'' note on the resolution). [[w.akten-zur-auswartigen-politik]], no. 455, 1961 n.14. See [[cal.1962-10-16.missile-crisis]]. Names: Ball.'
+        from: git merge lists/cal/196210.yaml
   - id: cal.1962-10-23.china-leadership
     when: Oct. 23
     date: '1962-10-23'
@@ -12213,6 +12270,34 @@ entries:
         - 'w.ddf-1962 II, no. 121, 335 n.5: 3'
         - 'w.prezidium-tsk-kpss-1954 III, 363: ?'
     tags: [name:u-thant, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:cu]
+    conflict:
+      - field: n
+        ours: 'Message to the Acting Secretary General of the United Nations, [1962 Pub. Papers 811](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=871) (Oct. 25, 1962), note (the appeal). [[w.ball-past-has-another-pattern]], 300 (the proposal; no verification); [[w.ddf-1962]], II, no. 121, 335 n.5; [[w.prezidium-tsk-kpss-1954]], III, 363 (doc. 265.3.2). See [[cal.1962-10-14.missile-crisis]]. Names: U Thant, Kennedy, Khrushchev.'
+        theirs: 'Message to the Acting Secretary General of the United Nations, [1962 Pub. Papers 811](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=871) (Oct. 25, 1962), note (the appeal). [[w.ball-past-has-another-pattern]], 300 (the proposal; no verification); [[w.ddf-1962]], II, no. 121, 335 n.5. [[w.ddf-1962]], II, no. 175, 464 n.1 (two identical messages; the two to three weeks). See [[cal.1962-10-14.missile-crisis]]. Names: U Thant, Kennedy, Khrushchev.'
+        base: 'Message to the Acting Secretary General of the United Nations, [1962 Pub. Papers 811](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=871) (Oct. 25, 1962), note (the appeal). [[w.ball-past-has-another-pattern]], 300 (the proposal; no verification); [[w.ddf-1962]], II, no. 121, 335 n.5. See [[cal.1962-10-14.missile-crisis]]. Names: U Thant, Kennedy, Khrushchev.'
+        from: git merge lists/cal/196210.yaml
+      - field: src
+        ours:
+          c: fa55873a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=871: 1'
+            - 'w.ball-past-has-another-pattern 300: 1, 2'
+            - 'w.ddf-1962 II, no. 121, 335 n.5: 3'
+            - 'w.prezidium-tsk-kpss-1954 III, 363: ?'
+        theirs:
+          c: fa55873a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=871: 1'
+            - 'w.ball-past-has-another-pattern 300: 1, 2'
+            - 'w.ddf-1962 II, no. 121, 335 n.5: 3'
+            - 'w.ddf-1962 II, no. 175, 464 n.1: ?'
+        base:
+          c: fa55873a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=871: 1'
+            - 'w.ball-past-has-another-pattern 300: 1, 2'
+            - 'w.ddf-1962 II, no. 121, 335 n.5: 3'
+        from: git merge lists/cal/196210.yaml
     time_range:
       - 1962-10-24T13:00Z
       - 1962-10-24T21:00Z
@@ -12909,6 +12994,16 @@ entries:
     c: 'Reinkemeyer notes on the Soviet statement of Oct. 23: less interesting for what it says than for what it leaves out, no guarantee for Cuba and no sharp countermeasure to the blockade.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 413, 1777 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Reinkemeyer. Check: the place.'
     tags: [name:hans-albert-reinkemeyer, polity:de, polity:ussr, polity:cu]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-26
+    when: Oct. 24
+    date: '1962-10-24'
+    place: nyc
+    thread: missile-crisis-diplomacy
+    also: [united-nations]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-29
+    c: Ghana and the U.A.R. table a draft resolution on the Cuban crisis in the Security Council.
+    n: '[[w.ddf-1962]], II, no. 175, 463 n.4.'
   - id: cal.1962-10-24.missile-crisis-diplomacy-16
     when: By Oct. 24
     date: '1962-10-24'
@@ -12936,6 +13031,15 @@ entries:
     c: '*Pravda*, p. 1, casts the crisis as American aggression against Cuba, a threat to no one by its socialist order.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 418, 1797 n.8 ("Sorvat'' prestupnye zamysly vragov mira"; the editors'' summary of the Soviet press). Check: the article read only through the editors.'
     tags: [polity:ussr, polity:cu, polity:us]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-27
+    when: Oct. 24
+    date: '1962-10-24'
+    place: washington
+    thread: missile-crisis-diplomacy
+    also: [berlin-and-vienna, west-germany]
+    c: Washington, the Ambassadorial Group. Rusk proposes a standing four-power committee there through the Cuban crisis, for quick first-hand information and swift decisions should Soviet countermoves come in Berlin. Knappstein proposes a round-the-clock teleprinter service, for talk between embassy and Bonn, and a round-the-clock telephone service.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 482, 2059 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 3191, VS-Bd. 8474 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 482, 2059 n.7). Names: Rusk, Knappstein. Check: the day of the meeting, the telegram''s date.'
+    tags: [name:rusk-dean, name:knappstein-heinrich-k]
   - id: cal.1962-10-24.south-asia-13
     when: By Oct. 24
     date: '1962-10-24'
@@ -13761,6 +13865,15 @@ entries:
     c: Steel, Britain's Ambassador, is in West Berlin Oct. 25–26.
     n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1871 n.16 (the editors'' note). Names: Steel.'
     tags: [polity:de, name:steel-christopher-e]
+  - id: cal.1962-10-25.africa-algeria-morocco
+    when: Oct. 25
+    date: '1962-10-25'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france, testing]
+    c: Palewski asks the Algerian Affairs side for the political situation in the Saharan departments and the reaction to Ben Bella's statements on nuclear tests.
+    n: '[[w.ddf-1962]], II, no. 196, 524–25. Made public: [[w.ddf-1962]] (1999). To check: Palewski to the Algerian Affairs secretariat, letter D 343 Cab, Oct. 25, 1962, and the letter of Nov. 6 repeating it (cited by [[w.ddf-1962]], II, 524 and 524 n.2). Names: Ben Bella, Palewski.'
+    tags: [name:palewski-gaston, name:ben-bella-ahmed]
   - id: cal.1962-10-25.missile-crisis-diplomacy-12
     when: Oct. 25
     date: '1962-10-25'
@@ -16361,6 +16474,13 @@ entries:
         - 'w.gaulle-discours-et-messages-5 1969 n.30: 1'
         - 'w.ddf-1962 II, no. 142, 378 n.1: 2'
         - 'w.akten-zur-auswartigen-politik no. 431, 1830 n.15: 1, 2'
+        - 'w.ddf-1962 II, no. 192, 511 n.1: 1, 2'
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-vol]], xviii, 42; [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.3, and Feb. 21, 1966, on the election, n.7. [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (more than 62 percent); [[w.gaulle-discours-et-messages-vol]], 164 n.1; [[w.gaulle-discours-et-messages-5]], 1969 n.30; [[w.ddf-1962]], II, no. 142, 378 n.1. [[w.akten-zur-auswartigen-politik]], no. 431, 1830 n.15. Check: the share: the volume''s note gives 61.7 percent Yes. Check: [[w.aapd-1963]], no. 21, 72 n.20, gives 12.8 against 7.9 million.'
+        theirs: '[[w.gaulle-discours-et-messages-vol]], xviii, 42; [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.3, and Feb. 21, 1966, on the election, n.7. [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (more than 62 percent); [[w.gaulle-discours-et-messages-vol]], 164 n.1; [[w.gaulle-discours-et-messages-5]], 1969 n.30; [[w.ddf-1962]], II, no. 142, 378 n.1. [[w.akten-zur-auswartigen-politik]], no. 431, 1830 n.15. [[w.ddf-1962]], II, no. 192, 511 n.1. Check: the share: the volume''s note gives 61.7 percent Yes.'
+        base: '[[w.gaulle-discours-et-messages-vol]], xviii, 42; [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.3, and Feb. 21, 1966, on the election, n.7. [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (more than 62 percent); [[w.gaulle-discours-et-messages-vol]], 164 n.1; [[w.gaulle-discours-et-messages-5]], 1969 n.30; [[w.ddf-1962]], II, no. 142, 378 n.1. [[w.akten-zur-auswartigen-politik]], no. 431, 1830 n.15. Check: the share: the volume''s note gives 61.7 percent Yes.'
+        from: git merge lists/cal/196210.yaml
   - id: cal.1962-10-28.press-and-broadcasting-2
     when: Oct. 28
     date: '1962-10-28'
@@ -17302,10 +17422,10 @@ entries:
     place: havana
     thread: missile-crisis-settlement
     also: [cuba]
-    c: Havana.{1} U Thant and his party with Castro, to arrange the inspection;{2} Castro will have none.{3} They leave at 4:30 p.m., Oct. 31, "difficulties with Castro."{4} Castro proposes that the UN also send observers to see that the émigrés' raid bases are closed.{5}
-    n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 129](https://history.state.gov/historicaldocuments/frus1961-63v11/d129) (McCloy to Kuznetsov, Oct. 31: "U Thant and his entire party leaving Havana 4:30 p.m. today, and according our info there were difficulties with Castro"). [[w.sorensen-kennedy]], 720 (Castro''s five conditions; U Thant harangued and harassed, and back to New York baffled); [[w.ddf-1962]], II, no. 137, 365 n.1. [[w.ddf-1962]], II, no. 156, 426 and 426 n.1. [[w.akten-zur-auswartigen-politik]], no. 455, 1961 n.20. [[w.akten-zur-auswartigen-politik]], no. 469, 2018 n.15. Check: the days of the talks (U Thant''s report). See [[cal.1962-10-28.missile-crisis]]. Names: U Thant, Castro.'
+    c: Havana.{1} U Thant and his party with Castro, to arrange the inspection;{2} Castro will have none.{3} They leave at 4:30 p.m., Oct. 31, "difficulties with Castro."{4} Castro proposes that the UN also send observers to see that the émigrés' raid bases are closed.{5} In Havana, by Seydoux's account, he refused to take up Cuba's "five points", saying he meant to limit his mission to problems tied directly to the crisis.{6}
+    n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 129](https://history.state.gov/historicaldocuments/frus1961-63v11/d129) (McCloy to Kuznetsov, Oct. 31: "U Thant and his entire party leaving Havana 4:30 p.m. today, and according our info there were difficulties with Castro"). [[w.sorensen-kennedy]], 720 (Castro''s five conditions; U Thant harangued and harassed, and back to New York baffled); [[w.ddf-1962]], II, no. 137, 365 n.1. [[w.ddf-1962]], II, no. 156, 426 and 426 n.1. [[w.akten-zur-auswartigen-politik]], no. 455, 1961 n.20. [[w.akten-zur-auswartigen-politik]], no. 469, 2018 n.15. [[w.ddf-1962]], II, no. 175, 465. Check: the days of the talks (U Thant''s report). See [[cal.1962-10-28.missile-crisis]]. Names: U Thant, Castro, Seydoux.'
     src:
-      c: a2421824
+      c: 5243f1aa
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d129: 1, 3'
         - 'w.sorensen-kennedy 720: 1, 2, 3, 4'
@@ -17313,7 +17433,8 @@ entries:
         - 'w.ddf-1962 II, no. 156, 426 and 426 n.1: 1, 2, 3, 4, 5'
         - 'w.akten-zur-auswartigen-politik no. 455, 1961 n.20: 3'
         - 'w.akten-zur-auswartigen-politik no. 469, 2018 n.15: 2'
-    tags: [name:u-thant, name:castro-fidel, a:place:havana]
+        - 'w.ddf-1962 II, no. 175, 465: 6'
+    tags: [name:u-thant, name:castro-fidel, a:place:havana, name:seydoux-de-clausonne-roger]
   - id: cal.1962-10-30.desegregation-schools
     when: Oct. 30
     date: '1962-10-30'
@@ -18040,12 +18161,13 @@ entries:
     place: bonn
     thread: west-germany
     c: Bonn, the Cabinet all day, with long breaks; from 6:30 p.m. without the FDP's ministers. The social package passed all the same (continued pay in sickness, sickness insurance, child allowances), eleven CDU/CSU ministers a quorum. The FDP's parliamentary executive asks the dismissal of Hopf and Strauß, the state secretaries.{1} The Cabinet also approves Höcherl's revised draft amendment for a state of emergency and the economic, food and transport securing bills, with bills on self-protection and on civilians' residence in war; the shelter bill is discussed.{2}
-    n: 'Carstens to Schröder at Entebbe, Fernschreiben Nr. 21, Oct. 31, 1962, 9 p.m.: "Hier ist eine ernste Regierungskrise ausgebrochen" (a serious government crisis has broken out here). [[w.akten-zur-auswartigen-politik]], III, 1821 (Dok. 427; n.5, the FDP''s demand, refused Nov. 2; n.6, the Cabinet''s decision); [[w.akten-zur-auswartigen-politik]], no. 406, 1755 n.20. The range: the Cabinet sat all day; the hour the FDP''s ministers left, 6:30 p.m., is a later act. To check: *Kabinettsprotokolle* 1962, 490–92 (cited by [[w.akten-zur-auswartigen-politik]], III, 1821 n.6). See [[cal.1962-10-31.europe-and-the-alliance-2]]. Names: Hopf, Strauss, Höcherl.'
+    n: 'Carstens to Schröder at Entebbe, Fernschreiben Nr. 21, Oct. 31, 1962, 9 p.m.: "Hier ist eine ernste Regierungskrise ausgebrochen" (a serious government crisis has broken out here). [[w.akten-zur-auswartigen-politik]], III, 1821 (Dok. 427; n.5, the FDP''s demand, refused Nov. 2; n.6, the Cabinet''s decision); [[w.akten-zur-auswartigen-politik]], no. 406, 1755 n.20. The range: the Cabinet sat all day; the hour the FDP''s ministers left, 6:30 p.m., is a later act. [[w.akten-zur-auswartigen-politik]], no. 481, 2056 n.5. To check: *Kabinettsprotokolle* 1962, 490–92 (cited by [[w.akten-zur-auswartigen-politik]], III, 1821 n.6). See [[cal.1962-10-31.europe-and-the-alliance-2]]. Names: Hopf, Strauss, Höcherl.'
     src:
       c: 24801b9d
       rows:
         - 'w.akten-zur-auswartigen-politik III, 1821: ?'
         - 'w.akten-zur-auswartigen-politik no. 406, 1755 n.20: 2'
+        - 'w.akten-zur-auswartigen-politik no. 481, 2056 n.5: 2'
     tags: [name:hopf-volkmar, name:strauss-walter, polity:de, a:place:bonn, name:hermann-hocherl]
     time_range:
       - 1962-10-31T05:00Z
@@ -18804,6 +18926,22 @@ entries:
     c: Stikker is operated on in Washington for the cancer found in September.
     n: '[[w.akten-zur-auswartigen-politik]], no. 446, 1911 n.7 (the editors cite Stikker, *Bausteine*, 448–450). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker.'
     tags: [polity:de, name:stikker-dirk-u]
+  - id: cal.1962-10.africa-algeria-morocco-3
+    when: Oct., early
+    date: 1962-10
+    at: before 1962-10-11
+    thread: africa-algeria-morocco
+    also: [france]
+    c: In early autumn, for the weather the Larzac camp and then Bourg-Lastic are to close; the some 9,000 still there move to the camps of Rivesaltes and Saint-Maurice-l'Ardoise.
+    n: '[[w.ddf-1962]], II, no. 184, 485–86.'
+  - id: cal.1962-10.africa-algeria-morocco-2
+    when: Oct., late
+    date: 1962-10
+    at: after 1962-10-20
+    thread: africa-algeria-morocco
+    also: [france]
+    c: Transport to France begins for the harkis and families who had come under army protection at the end of September; it is still going on in December.
+    n: '[[w.ddf-1962]], II, no. 184, 486.'
   - id: cal.1962-10.missile-crisis-6
     when: Oct., late
     date: 1962-10

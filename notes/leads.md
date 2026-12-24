@@ -7456,3 +7456,14 @@ Each awaits a source that gives its time; the book gives none.
 - The WHSF-R and WHSE-R files cited for Chennault, the Johnson tapes and FRUS 1964–1968, vol. 7, as cited, are unread.
 - p. 320: Bay Tuyen and Ut Nho and five guards killed, against the entry's two military police (cal.1968-01-31.vietnam-tet-11, a Check).
 - p. 349: the day of Wilson's remark; the ambassador (John Freeman) and the day of his appointment.
+## DDF 1962, II, nos. 175-197 in part (ddf-1962-2-r08, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r08-sonnet.md)
+- The French records the notes name and do not print are witness rows, none read (closed archive).
+- *L'Année politique 1962* is cited by these notes for the Franco-Algerian talks, Algerian immigration, the Congo, Berlin, the NATO session and the French elections; not held.
+- II, 515 n.1: the Live Oak plan, D.D.F. 1960, I, no. 102 (for that volume's reader).
+- `cal.1962-12-14.cuba-6`: whether the New York speech the DDF editors quote on Cuba is the Economic Club address (`cal.1962-12-14.economy`); 1962 Pub. Papers 875.
+- `cal.1962-08-15.africa-algeria-morocco-9`: whether Jeanneney's Aug. 15 intervention (II, 487) is the dinner talk of II, no. 50 (`cal.1962-08-15.africa-algeria-morocco-5`).
+## AAPD 1962, nos. 478-501 (aapd-1962-r19, merged Dec. 24, 2026)
+- DzD IV/8, 1505-09: Khrushchev's letter of Dec. 24 to Adenauer in full ([[cal.1962-12-24.west-germany]]); DzD IV/8, 1498: the German text of the NATO communique.
+- DDF 1962, II, 535-49 and 549-53: the French record of Rambouillet and the Home-Couve talk ([[cal.1962-12-16.britain]]).
+- Adenauer, Briefe 1961-1963, 208-16: the letters to Kennedy (Dec. 24) and to Schroeder (Dec. 31) in full ([[cal.1962-12-24.west-germany-2]], [[cal.1962-12-31.west-germany]]).
+- AAPD 1963, I, no. 12: Schroeder's Chequers talk of Jan. 8, 1963 ([[cal.1963-01-08.britain]]).
