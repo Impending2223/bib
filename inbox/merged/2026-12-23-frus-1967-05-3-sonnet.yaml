@@ -502,7 +502,7 @@ ops:
       n: '[FRUS 1964–68, VIII, doc. 352](https://history.state.gov/historicaldocuments/frus1964-68v08/d352). Made public: FRUS 1964–68, VIII (1998). To check: Roth''s note to Sir Richard Powell (not found) (cited by FRUS 1964–68, VIII, doc. 352 n.4). Names: Roth, Powell, Bator.'
       tags:
       - name:roth-william-m
-      - name:richard-powell
+      - name:powell-richard-r
       - name:bator-francis-m
 - add:
     entry:
@@ -1569,20 +1569,6 @@ ops:
       - name:humphrey-hubert-h
 - add:
     entry:
-      id: cal.1967-05-09.vietnam-elections-5
-      when: May 9
-      date: '1967-05-09'
-      place: saigon
-      thread: vietnam-elections
-      follows:
-      - cal.1967-05-09.vietnam-elections-2
-      c: 'Kỳ to Bunker, on running for President: confident of a respectable mandate, and skeptical of civilians'' motives and abilities. Bunker urges strong civilians on any slate, for votes and world opinion; Kỳ is giving it serious thought.'
-      n: '[FRUS 1964–68, V, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v05/d171). Made public: FRUS 1964–68, V (2002). See [[cal.1967-05-10.vietnam-elections]]. Names: Nguyễn Cao Kỳ, Bunker. Check: the day; doc. 171 gives May 9, FRUS 1964–68, V, doc. 166 n.4 reports Kỳ''s word that he would run from Saigon telegram 25233 of May 10.'
-      tags:
-      - name:nguyen-cao-ky
-      - name:bunker-ellsworth
-- add:
-    entry:
       id: cal.1967-05-10.vietnam-pacification
       when: May 10
       date: '1967-05-10'
@@ -2185,10 +2171,17 @@ ops:
 - primary:
     id: cal.1967-05-09.vietnam-elections-2
     text: '[FRUS 1964–68, V, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v05/d171) (para. 5)'
+- edit:
+    id: cal.1967-05-10.vietnam-elections
+    base: af2f7371
+    set:
+      when: May 9
+      date: '1967-05-09'
+    unset: [time_range, time_zone]
 - add-words:
     id: cal.1967-05-10.vietnam-elections
     after: end
-    words: 'Kỳ calls the talk long and frank: Thiệu worried about his standing with the generals; Kỳ assured him of their loyalty should he return to a military career, and swears there will be no split. He told Thiệu apparently on Viên''s advice.'
+    words: 'Kỳ calls the talk long and frank: Thiệu worried about his standing with the generals; Kỳ assured him of their loyalty should he return to a military career, and swears there will be no split. He told Thiệu apparently on Viên''s advice. Confident of a respectable mandate, Kỳ doubts civilians'' motives and abilities; Bunker urges strong civilians on any slate, for votes and world opinion, and Kỳ is giving it serious thought.'
     text: '[FRUS 1964–68, V, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v05/d171)'
 - names:
     id: cal.1967-05-10.vietnam-elections
@@ -2196,4 +2189,4 @@ ops:
     tags: ['name:cao-van-vien']
 - check:
     id: cal.1967-05-10.vietnam-elections
-    text: 'Check: the day; FRUS 1964–68, V, doc. 171 has Kỳ describe the talk to Bunker on May 9, the day of the talk, and doc. 166 n.4 reports it from Saigon telegram 25233 of May 10.'
+    text: 'Check: the day; dated by Bunker''s telegram (FRUS 1964–68, V, doc. 171), where Kỳ describes the talk on May 9, the morning of his talk with Thiệu; doc. 166 n.4 reports it from Saigon telegram 25233 of May 10.'

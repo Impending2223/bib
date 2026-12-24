@@ -34,4 +34,4 @@ Made by setting each document and footnote beside its lines. Routing, classifica
 
 ## Rows added to sources/people.yaml
 
-Jules Bassin, James E. Hoofnagle, William Belton, Robert Hennemeyer, William O. Boswell, Stephen Liapis, Harold Hartman, Ahnumi, Juzaylan, Pinnock, Tshisekedi, Jorge Peterson, Mirando, Pauluku, Kamanda, Angel A. Solá, Hotaki, Bromley (and any other row the file's diff shows).
+Jules Bassin, James E. Hoofnagle, Robert Hennemeyer, William O. Boswell, Stephen Liapis, Harold Hartman, Ahnumi, Juzaylan, Pinnock, Tshisekedi, Jorge Peterson, Mirando, Pauluku, Kamanda, Angel A. Solá, Hotaki, Bromley (and any other row the file's diff shows).

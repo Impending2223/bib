@@ -4759,3 +4759,19 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - VIII, doc. 120 n.7, XXVI, doc. 234 n.2 and XXVII, doc. 344 n.6: Fowler's letter to Colombo, Berger's letter of Mar. 31 and the Thai Working Group's report of Sept. 2, 1966, not found (`cal.1967-04-22.economy-3`, `cal.1967-03-31.indonesia`, `cal.1967-04-26.thailand-3`).
 - XXXII, doc. 313: the date of Rusk's talk with Carrillo Flores on Cuba, "many months ago", not given (`cal.1967-04-22.cuba`).
 - The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+
+## FRUS reading list 1967-05-2 (frus-1967-05-2, merged Dec. 24, 2026)
+
+- FRUS 1964-68, V, doc. 177: the May 19 draft Presidential memorandum, which the drafts in V 161 lead to (cal.1967-05-06.vietnam-program-5).
+- FRUS 1964-68, XXXII, doc. 196: the Dominican CASP paper taken up May 8 (cal.1967-05-05.latin-america-dominican-republic-2).
+- FRUS 1964-68, XXIII, doc. 496: parts II-IV of the Rusk-Adoula talk, not in this list (cal.1967-05-05.congo-2).
+- Embassy Athens telegrams 5000 (Apr. 27), 5047 (May 1) and 5066 (May 3), POL GREECE files (cal.1967-05-05.greece).
+- Embassy Saigon telegrams 24733, 25083, 25233 and airgram A-638 (cal.1967-05-09.vietnam-elections).
+- Johnson's May 23 lunch: President's Daily Diary (cal.1967-05-23.israel).
+
+## FRUS documents of Apr. 27-30, 1967 (frus-1967-04-7, Dec. 24, 2026)
+
+- XXIV, doc. 637 n.2: Department telegram 153195, Mar. 10, 1967, on the South West Africa dialogue; only its number and date are given (`cal.1967-04-20.south-africa`).
+- XXIV, doc. 334: the body of NIE 75/76-67 is not printed (CIA, Job 79-R01012A).
+- XXI, doc. 438: State telegrams 181932 and 182453 (doc. 436), Washington's comments on the Yemen mediation.
+- XXXI, doc. 145 n.3: doc. 51, the Ecuadorean President's statements.

@@ -31,11 +31,10 @@ The list was made by going through each printed document and its footnotes besid
 - FRUS 1964-68, V, doc. 177: the May 19 draft Presidential memorandum, which the drafts in V 161 lead to.
 - FRUS 1964-68, XXXII, doc. 196: the Dominican CASP paper taken up May 8.
 - FRUS 1964-68, XXIII, doc. 496: parts II-IV of the Rusk-Adoula talk, not in this list.
-- FRUS 1964-68, XII, doc. 269: Rusk to Brown, Apr. 21.
 - Embassy Athens telegrams 5000 (Apr. 27), 5047 (May 1) and 5066 (May 3), POL GREECE files.
 - Embassy Saigon telegrams 24733, 25083, 25233 and airgram A-638.
 - Johnson's May 23 lunch: President's Daily Diary.
 
 ## People rows added (sources/people.yaml)
 
-arthur-gardner, avgheris, brommell, casimiro-castro, charles-van-dorn, ernst, haverkamp, john-macdonald, liapis, margaret-papandreou, otto-pfleiderer, polstein, ray-male, saleh-nasser, ted-long, alec-touamayan, white. The AID men Liapis and Hartman are tagged with the rows of frus-1967-04-7, stephen-liapis and harold-hartman (the merger; the key hartman is a trade official of 1966), and the row liapis is to go.
+arthur-gardner, avgheris, brommell, casimiro-castro, charles-van-dorn, ernst, haverkamp, john-macdonald, margaret-papandreou, otto-pfleiderer, polstein, ray-male, saleh-nasser, ted-long, alec-touamayan, white. The AID men Liapis and Hartman are tagged with the rows of frus-1967-04-7, stephen-liapis and harold-hartman (the merger; the key hartman is a trade official of 1966); the reader's row liapis is taken out.
