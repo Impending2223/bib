@@ -5741,3 +5741,9 @@ Each awaits a source that gives its time; the book gives none.
 - James A. Harrison's recruitment as informant (chapter notes): the suit's records.
 - The spurious letter to Cleaver, the US eviction, the Cleveland, Miss., chapter and the Florida program (149): told in one entry as of the year to May 1970; the Oct. 21, 1969 Moore memorandum should fix their days.
 - George Jackson's ten years served by 1970 (363 n.139): his sentencing, about 1960.
+## *The Politics of Rage*, pp. 371-468 (carter2c-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/carter2c-sonnet.md)
+- The bomb at the home of Judge Johnson's mother (p. 463): a date, and an entry of its own; so far only in a gloss.
+- Wallace's testimony for a school-prayer amendment (p. 461; cal.1964-04-22.amendments): find the transcript.
+- Haldeman's diary of Apr. 28, 1969 (p. 372 n.3): the day record to read for Nixon's remarks.
+- Bremer's trial (p. 444, June 1972; cal.1972-06.assassination-2): chapter 13 n.19 cites the *New York Times* of Aug. 6, 1972; compare the trial's date.
+- The held January and February 1972 units (inbox/held/2026-12-23-carter2c-sonnet-janfeb.yaml): the calendar has no section before March 1972.
