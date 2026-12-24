@@ -1564,7 +1564,7 @@ entries:
     date: '1967-02-04'
     thread: morocco
     c: King Hassan II begins a visit to the United States, Feb. 4–12.
-    n: '[FRUS 1964–68, XII, doc. 204](https://history.state.gov/historicaldocuments/frus1964-68v12/d204) (n.2). Names: Hassan. Check: the day of arrival and the places.'
+    n: '[FRUS 1964–68, XII, doc. 204](https://history.state.gov/historicaldocuments/frus1964-68v12/d204) (n.2). Check: FRUS 1964–68, XXIV, doc. 133 has a two-day informal visit to Washington Feb. 9–10, the King leaving for New York on Feb. 13, a private visitor there until due to fly home late Feb. 17; doc. 130 has him arrive Thursday, Feb. 9. Names: Hassan. Check: the day of arrival and the places.'
     tags: [name:hassan-ii]
   - id: cal.1967-02-04.vietnam-sunflower
     when: Feb. 4
@@ -3747,6 +3747,15 @@ entries:
     c: Stephanopoulos says he will see the King within 24 hours and asks whether to tell him Washington's view; on the NATO base, he says Makarios, who first proposed it, has clearly lost interest.
     n: '[FRUS 1964–68, XVI, doc. 254](https://history.state.gov/historicaldocuments/frus1964-68v16/d254) (paras. 11-12). Made public: FRUS 1964–68, XVI (2000). See [[cal.1967-02-09.cyprus]]. Names: Stephanopoulos, Constantine, Makarios.'
     tags: [name:stephanopoulos-stephan, name:constantine-ii, name:makarios-iii]
+  - id: cal.1967-02-09.morocco-3
+    when: Feb. 9
+    date: '1967-02-09'
+    place: washington
+    thread: morocco
+    part_of: cal.1967-02-09.morocco
+    c: 'The same talk: the U.S. offers 167,000 tons more of P.L. 480 wheat against the drought; Johnson stresses the weight the U.S. puts on Moroccan self-help in farming; the arms deliveries run over several years, conditioned on peaceful policies; the King says U.S. use of the Kenitra naval communications center and the Voice of America station at Tangier can continue, and stresses four years of irrigation; Johnson stresses peace efforts in Vietnam, with no serious response yet, and thanks Morocco for its understanding.'
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (para. 2), from an uncleared memorandum of conversation. Made public: FRUS 1964–68, XXIV (1999). Names: Johnson, Hassan.'
+    tags: [name:johnson-lyndon-b, name:hassan-ii]
   - id: cal.1967-02-10.succession
     when: Feb. 10
     date: '1967-02-10'
@@ -4218,6 +4227,46 @@ entries:
     n: '[FRUS 1964–68, XXXI, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v31/d95) (paras. 5-6). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1967-02-10.latin-america-nicaragua]]. Names: Brown, Somoza.'
     tags: [name:brown-aaron-s, name:somoza-debayle-anastasio]
     time_zone: America/Managua
+  - id: cal.1967-02-10.morocco
+    when: Feb. 10
+    date: '1967-02-10'
+    place: washington
+    thread: morocco
+    follows:
+      - cal.1967-02-09.morocco
+    c: King Hassan makes a brief farewell call on Johnson.
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (para. 2 and n.2). Made public: FRUS 1964–68, XXIV (1999). To check: three memoranda of conversation, Feb. 10, 1967, Country File, Morocco, Vol. I, LBJ Library (cited by FRUS 1964–68, XXIV, doc. 133 n.2). Names: Hassan, Johnson.'
+    tags: [name:hassan-ii, name:johnson-lyndon-b]
+  - id: cal.1967-02-10.morocco-2
+    when: Feb. 10
+    date: '1967-02-10'
+    place: washington
+    thread: morocco
+    also: [spain]
+    follows:
+      - cal.1967-02-09.morocco
+    c: Hassan goes on with substantive talks with Rusk; he takes up Spanish Sahara, within a peaceful resolution by self-determination.
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (paras. 2 and 9). Made public: FRUS 1964–68, XXIV (1999). Names: Hassan, Rusk.'
+    tags: [name:hassan-ii, name:rusk-dean]
+    time_range:
+      - 1967-02-10T11:00Z
+      - 1967-02-10T17:00Z
+    time_band: morning
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1967-02-10.morocco-3
+    when: Feb. 10
+    date: '1967-02-10'
+    place: washington
+    thread: morocco
+    c: 'Rusk and the Moroccan Foreign Minister, Cherkaoui, sign a cultural agreement at the Moroccan Embassy, Hassan present: a standard form with no immediate or explicit obligations.'
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (para. 3); [doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v24/d132) (the Foreign Minister''s name, among those present Feb. 9). Made public: FRUS 1964–68, XXIV (1999). Names: Rusk, Cherkaoui, Hassan.'
+    tags: [name:rusk-dean, name:cherkaoui-mohammed, name:hassan-ii]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-10.morocco-2
+        from: frus-1967-02-4-sonnet
   - id: cal.1967-02-11.students-ca
     when: Feb. 11
     date: '1967-02-11'
@@ -4600,11 +4649,6 @@ entries:
     c: 'Read, asked, confirms that yesterday''s message in effect decides to resume bombing in the south of North Vietnam at 6 p.m. Washington time today. Bruce: if it resumes before Kosygin leaves Britain, it "cannot" be overstated what difficulty that would cause Wilson and the Soviets, and it would end for some time the chance of a settlement through this British-Soviet channel.'
     n: '[FRUS 1964–68, V, doc. 56](https://history.state.gov/historicaldocuments/frus1964-68v05/d56) (point 3). Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-11.vietnam-sunflower-6]]. Names: Read, Bruce, Kosygin, Wilson. Check: "cannot under-emphasize", as printed.'
     tags: [name:read-benjamin-h, name:bruce-david-k-e, name:kosygin-aleksei, name:wilson-harold]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-air-war-3
-        from: frus-1967-02-3-sonnet
     time_zone: Europe/London
   - id: cal.1967-02-11.vietnam-sunflower-8
     when: Feb. 11
@@ -4625,12 +4669,6 @@ entries:
     c: 'Rostow, by telephone, gives Johnson three things: the North Vietnamese reply; Bruce''s vehement view that bombing even the south of the North would remove Kosygin''s help for some time, which Rusk and McNamara are discussing, Rostow not having heard Bruce nor knowing how solid it is; and British trouble over "has stopped" against "will stop". Johnson asks, "he''s not afraid of getting hit in London, is he?"'
     n: '[FRUS 1964–68, V, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v05/d57). Made public: FRUS 1964–68, V (2002). To check: Recording of telephone conversation, Johnson and Rostow, Feb. 11, 1967, 9:49 a.m., Tape F67.05, Side B, PNO 2 (cited by FRUS 1964–68, V, doc. 57 n.1). See [[cal.1967-02-06.vietnam]]. Names: Rostow, Johnson, Bruce, Kosygin, Rusk, McNamara.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:bruce-david-k-e, name:kosygin-aleksei, name:rusk-dean, name:mcnamara-robert-s]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-air-war-3
-          - cal.1967-02-11.vietnam-sunflower-6
-        from: frus-1967-02-3-sonnet
     time_zone: America/New_York
   - id: cal.1967-02-11.vietnam-sunflower-10
     when: Feb. 11
@@ -4642,11 +4680,6 @@ entries:
     c: 'Rostow: the new package, with its cut in augmentation, is a new diplomatic situation, and the U.S. cannot negotiate its wording with intermediaries; Rusk and McNamara are convinced that the "boys in London" are playing with the tense of its language; Rostow thinks Cooper, Bruce, the British and Soldatov, not Kosygin.'
     n: '[FRUS 1964–68, V, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v05/d57) (and n.4). Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-11.vietnam-sunflower-9]]. Names: Rostow, Rusk, McNamara, Cooper, Bruce, Soldatov, Kosygin.'
     tags: [name:rostow-walt-w, name:rusk-dean, name:mcnamara-robert-s, name:cooper-chester-l, name:bruce-david-k-e, name:soldatov-aleksandr-andreevich, name:kosygin-aleksei]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-sunflower-6
-        from: frus-1967-02-3-sonnet
     time_zone: America/New_York
   - id: cal.1967-02-11.vietnam-sunflower-11
     when: Feb. 11
@@ -4658,15 +4691,6 @@ entries:
     c: 'Johnson asks Rostow''s recommendations: hold the bombing till Kosygin goes, and change not one letter of what has been said until dealing directly with Hanoi. Johnson agrees to both; Rostow will find out whether Rusk and McNamara want a meeting.'
     n: '[FRUS 1964–68, V, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v05/d57). Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-11.vietnam-sunflower-9]]. Names: Johnson, Rostow, Kosygin, Rusk, McNamara.'
     tags: [name:johnson-lyndon-b, name:rostow-walt-w, name:kosygin-aleksei, name:rusk-dean, name:mcnamara-robert-s]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-sunflower-2
-          - cal.1967-02-11.vietnam-air-war-3
-          - cal.1967-02-11.vietnam-sunflower-3
-          - cal.1967-02-11.vietnam-sunflower-4
-          - cal.1967-02-11.vietnam-sunflower-10
-        from: frus-1967-02-3-sonnet
     time_zone: America/New_York
   - id: cal.1967-02-11.vietnam-sunflower-12
     when: Feb. 11
@@ -4680,18 +4704,6 @@ entries:
     c: Rostow telephones Johnson that McNamara will hold the resumption message and that a meeting is set for noon.
     n: '[FRUS 1964–68, V, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v05/d57) (n.5, the recording of 10:08 a.m.). Made public: FRUS 1964–68, V (2002). To check: Recording of telephone conversation, Johnson and Rostow, Feb. 11, 1967, 10:08 a.m., Tape F67.05, Side B, PNO 3 (cited by FRUS 1964–68, V, doc. 57 n.5). See [[cal.1967-02-06.vietnam]]. Names: Rostow, Johnson, McNamara.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:mcnamara-robert-s]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-sunflower-2
-          - cal.1967-02-11.vietnam-air-war-3
-          - cal.1967-02-11.vietnam-sunflower-3
-          - cal.1967-02-11.vietnam-sunflower-4
-          - cal.1967-02-11.vietnam-sunflower-5
-          - cal.1967-02-11.vietnam-sunflower-9
-          - cal.1967-02-11.vietnam-sunflower-10
-          - cal.1967-02-11.vietnam-sunflower-11
-        from: frus-1967-02-3-sonnet
     time_zone: America/New_York
   - id: cal.1967-02-11.vietnam-sunflower-13
     when: Feb. 11
@@ -4704,16 +4716,6 @@ entries:
     c: Johnson meets Rostow, Rusk, McNamara, Bundy and Katzenbach from 12:23 to 2:26 p.m.; no record of the meeting is found.
     n: '[FRUS 1964–68, V, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v05/d57) (n.5, the Daily Diary). Made public: FRUS 1964–68, V (2002). To check: The President''s Daily Diary, Feb. 11, 1967 (cited by FRUS 1964–68, V, doc. 57 n.5). See [[cal.1967-02-06.vietnam]]. Names: Johnson, Rostow, Rusk, McNamara, William Bundy, Katzenbach. Check: which Bundy; William Bundy is taken.'
     tags: [name:johnson-lyndon-b, name:rostow-walt-w, name:rusk-dean, name:mcnamara-robert-s, name:bundy-william, name:katzenbach-nicholas]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-air-war-2
-          - cal.1967-02-11.vietnam-air-war-3
-          - cal.1967-02-11.vietnam-sunflower-9
-          - cal.1967-02-11.vietnam-sunflower-10
-          - cal.1967-02-11.vietnam-sunflower-11
-          - cal.1967-02-11.vietnam-sunflower-12
-        from: frus-1967-02-3-sonnet
     time_zone: America/New_York
   - id: cal.1967-02-11.vietnam-sunflower-14
     when: Feb. 11
@@ -4726,19 +4728,6 @@ entries:
     c: 'Rusk to Johnson (Bundy''s draft): the British have put the proposal to Kosygin, who has sent it to Hanoi and meets Wilson for the last time tomorrow. Bruce reports Wilson''s most urgent plea not to resume against the North before the talks end, and judges that resuming tonight would have the Soviets refuse to discuss it and the break-up blamed wholly on the U.S. Yesterday''s decision was to resume bombing and naval action to the 20th parallel; a B-52 strike in the northern DMZ is canceled, those in the South not raising the same issue, and South Vietnam goes back into action in the South tomorrow.'
     n: '[FRUS 1964–68, V, doc. 58](https://history.state.gov/historicaldocuments/frus1964-68v05/d58) (paras. 1-3; drafted by Bundy). Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-06.vietnam]]. Names: Rusk, Johnson, Kosygin, Wilson, Bruce, William Bundy.'
     tags: [name:rusk-dean, name:johnson-lyndon-b, name:kosygin-aleksei, name:wilson-harold, name:bruce-david-k-e, name:bundy-william]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-02-11.vietnam-sunflower
-          - cal.1967-02-11.vietnam-air-war-3
-          - cal.1967-02-11.vietnam-sunflower-4
-          - cal.1967-02-11.vietnam-sunflower-6
-          - cal.1967-02-11.vietnam-sunflower-7
-          - cal.1967-02-11.vietnam-sunflower-9
-          - cal.1967-02-11.vietnam-sunflower-10
-          - cal.1967-02-11.vietnam-sunflower-11
-          - cal.1967-02-11.vietnam-sunflower-13
-        from: frus-1967-02-3-sonnet
   - id: cal.1967-02-11.vietnam-sunflower-15
     when: Feb. 11
     date: '1967-02-11'
@@ -5328,6 +5317,31 @@ entries:
           - cal.1967-02-11.latin-america
         from: frus-1967-02-3-sonnet
     time_zone: America/New_York
+  - id: cal.1967-02-11.vietnam-sunflower-27
+    when: Feb. 11
+    date: '1967-02-11'
+    thread: vietnam-sunflower
+    also: [vietnam-saigon]
+    c: Lodge describes to Kỳ the proposal for Hanoi; Kỳ is concerned whether the International Control Commission can verify infiltration from the North.
+    n: '[FRUS 1964–68, V, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v05/d75) n.3 and para. 8. Made public: FRUS 1964–68, V (2002). Names: Lodge, Nguyễn Cao Kỳ. Check: the place.'
+    tags: [name:lodge-henry-cabot, name:nguyen-cao-ky, ok:fields-place]
+  - id: cal.1967-02-11.middle-east
+    when: Feb. 11–12
+    date: '1967-02-11'
+    place: washington
+    thread: middle-east
+    also: [israel]
+    c: A panel of outside consultants on Middle Eastern affairs meets in Washington; a balance sheet of U.S.–Israeli relations, what the United States has done for Israel, is written for it.
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389) (para. on the panel). "Over the weekend" before Monday, Feb. 13. Made public: FRUS 1964–68, XVIII (2000).'
+  - id: cal.1967-02-11.latin-america-nicaragua
+    when: By Feb. 11
+    date: '1967-02-11'
+    place: managua
+    thread: latin-america-nicaragua
+    also: [press-and-broadcasting]
+    c: Recent press accounts sting Somoza's government, among them a Newsweek article in which an embassy officer allegedly admits that "we got the wrong number in 1932", when the elder Somoza got the National Guard, "and to this day we're trying to live it down."
+    n: '[FRUS 1964–68, XXXI, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v31/d96) n.3. Made public: FRUS 1964–68, XXXI (2004). To check: telegram 1293 from Managua, Feb. 11, 1967 (cited by FRUS 1964–68, XXXI, doc. 96 n.3). Names: Somoza. Check: the article''s date.'
+    tags: [name:somoza-debayle-anastasio]
   - id: cal.1967-02-12.opinion
     when: Feb. 12
     date: '1967-02-12'
@@ -5926,17 +5940,102 @@ entries:
     n: '[FRUS 1964–68, XXIV, doc. 632](https://history.state.gov/historicaldocuments/frus1964-68v24/d632) (telegram 135747). Made public: FRUS 1964–68, XXIV (1999). Names: Yates. Check: whether the order reached the ship.'
     tags: [name:yates]
     time_zone: America/New_York
+  - id: cal.1967-02-12.vietnam-sunflower-22
+    when: Feb. 12
+    date: '1967-02-12'
+    place: washington
+    thread: vietnam-sunflower
+    c: State explains to Lodge that chiefly British pressure made the administration defer resuming the bombing, and urges him to tell Kỳ promptly that the suspension goes on.
+    n: '[FRUS 1964–68, V, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v05/d75) n.2. Made public: FRUS 1964–68, V (2002). To check: telegram 135744 to Saigon, Feb. 12, 1967 (cited by FRUS 1964–68, V, doc. 75 n.2). Names: Lodge, Nguyễn Cao Kỳ. Check: the place.'
+    tags: [name:lodge-henry-cabot, name:nguyen-cao-ky]
+  - id: cal.1967-02-12.cyprus
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey]
+    c: 'Talbot, Hart and Belcher meet aboard USS America: Greeks and Turks should be pressed to resume talks urgently and stretch for prompt agreement; opportunities unlikely soon to recur. The Greek Crown Council has committed party leaders for now to the Toumbas–Çağlayangil protocol and the dialogue, Makarios reluctantly too; Greek politics and his machinations could soon unravel it, reviving opposition and trouble over Czech arms or rotation; failure soon could make things harder for all.'
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (paras. 1-2). The report was sent from Athens, Feb. 13, 1550Z. Made public: FRUS 1964–68, XVI (2000). See [[cal.1966-12-21.cyprus]]. Names: Talbot, Hart, Belcher, Toumbas, Çağlayangil, Makarios.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:toumbas-john, name:caglayangil-ihsan-sabri, name:makarios-iii]
+  - id: cal.1967-02-12.cyprus-2
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey]
+    part_of: cal.1967-02-12.cyprus
+    c: 'The ambassadors: Greek leaks suggest the protocol may shield Turkish Cypriots from the majority; Toumbas hints at Greek sovereignty with fiscal, economic, administrative and political autonomy, differences manageable. It points to a "NATO base" at Dhekelia giving Turkey a locus standi: British sovereignty kept, Greek and Turkish contingents moved there, perhaps other NATO units, the rest of Cyprus demilitarized like the Dodecanese. Whether Turkey will move quickly is unclear.'
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (paras. 3-5). Made public: FRUS 1964–68, XVI (2000). Names: Talbot, Hart, Belcher, Toumbas.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:toumbas-john]
+  - id: cal.1967-02-12.cyprus-3
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey]
+    part_of: cal.1967-02-12.cyprus
+    c: 'The ambassadors: if so, the Greek government, with the Palace and leaders, could negotiate, subject to the Crown Council and Parliament; if Turkey insists on a Turkish sovereign base, Athens would lack authority and support, and contact would likely stop until after Greek elections, when the climate (see Andreas Papandreou''s speeches) may be worse for NATO solutions. Serious Turkey–Cyprus trouble may come in the coming weeks, even with progress, almost certainly without.'
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (para. 5). Made public: FRUS 1964–68, XVI (2000). Names: Talbot, Hart, Belcher, Papandreou.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:papandreou-andreas, ok:fields-place]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-12.cyprus-2
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-12.cyprus-4
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey, united-nations]
+    part_of: cal.1967-02-12.cyprus
+    c: 'On Czech arms: Turkey will press for U.N. custody but probably settle for the Secretary-General''s understanding if Cyprus''s position, as Rossides gives it, is reasonably tight. Wide distribution would force it to act, against charges of swallowing another Makarios fait accompli: a Security Council meeting on the Mar. 4, 1964, resolution, perhaps minor infiltration later; small arms would not justify war, so diplomacy first, then graduated military steps to stir the U.N.; an arms drop only last, Çağlayangil having said it means war.'
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (para. 6A). Made public: FRUS 1964–68, XVI (2000). Names: Talbot, Hart, Belcher, Rossides, Çağlayangil, Makarios.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:rossides-zenon-g, name:caglayangil-ihsan-sabri, name:makarios-iii]
+  - id: cal.1967-02-12.cyprus-5
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey, united-nations]
+    part_of: cal.1967-02-12.cyprus
+    c: 'Rotation, the most serious problem soon: Turkey rejects the conditions in Cyprus''s aide-mémoire, and its Chief of Staff has written the contingent commander that Turkey "will use force". Without a UNFICYP agreement by Mar. 31, unarmed troops would likely first join the force alerted at Mersin–İskenderun, not land at Famagusta; Turkey would go to the Security Council, then "shoot her way in": demonstrations, bombing, an air drop and invasion, since Cyprus and Grivas would order attack.'
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (paras. 6B-7). Made public: FRUS 1964–68, XVI (2000). To check: the aide-mémoire, enclosed with airgram A-137 from Nicosia, Feb. 6, 1967 (cited by FRUS 1964–68, XVI, doc. 256 n.2). Names: Talbot, Hart, Belcher, Grivas.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:grivas-george]
+  - id: cal.1967-02-12.cyprus-6
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey, united-nations]
+    part_of: cal.1967-02-12.cyprus
+    c: Rotation falls before EOKA day and four days before Sunay is due in Washington; failure would raise tension, and Turkey might delay so Sunay could put it to Johnson. Push the U.N. to a compromise without acting directly yet; soon tell Makarios the view of U.S. intervention he gave the Crown Council is "utterly wrong", contrary to all the Nicosia embassy has said; Belcher to say the U.S. would be warned in time to try to prevent hostilities, through diplomacy as before.
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (paras. 8-9). "US [garble]" in the text. Made public: FRUS 1964–68, XVI (2000). Names: Talbot, Hart, Belcher, Sunay, Makarios, Johnson.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:sunay-cedvet, name:makarios-iii, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1967-02-12.cyprus-7
+    when: Feb. 12–13
+    date: '1967-02-12'
+    thread: cyprus
+    also: [greece, turkey]
+    part_of: cal.1967-02-12.cyprus
+    c: Hart and Talbot propose, subject to the Department''s approval, to urge the Athens and Ankara leaders to resume talks, touching lightly on a commonwealth idea; Belcher will take up Czech arms and rotation with Makarios and ministers under the policy on intervention and stress a new chance for a solution.
+    n: '[FRUS 1964–68, XVI, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v16/d256) (para. 10). Made public: FRUS 1964–68, XVI (2000). Names: Talbot, Hart, Belcher, Makarios.'
+    tags: [name:talbot-phillips, name:hart-parker-t, name:belcher-taylor-g, name:makarios-iii, ok:fields-place]
+  - id: cal.1967-02-12.egypt
+    when: Feb. 12
+    date: '1967-02-12'
+    place: cairo
+    thread: egypt
+    also: [jordan]
+    c: The UAR Foreign Office tells the U.S. Embassy that the government has cancelled its permission for U.S. aircraft carrying arms to Jordan to overfly the UAR.
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390) n.3. Made public: FRUS 1964–68, XVIII (2000). To check: telegram 4542 from Cairo, Feb. 12, 1967 (cited by FRUS 1964–68, XVIII, doc. 390 n.3).'
   - id: cal.1967-02-13.vietnam-sunflower
     when: Feb. 13
     date: '1967-02-13'
+    time: 1967-02-13T21:15Z
     thread: vietnam-sunflower
     also: [britain]
     follows:
       - cal.1967-02-13.vietnam
-    c: 'Bombing of the North resumed.{1} Christian reads Johnson''s statement: Hanoi used the truces for "major resupply efforts." Wilson to the Commons: a settlement "could have been very near."{2}'
-    n: '[FRUS 1964–68, V, doc. 76](https://history.state.gov/historicaldocuments/frus1964-68v05/d76); [doc. 80](https://history.state.gov/historicaldocuments/frus1964-68v05/d80). Statement by the President on the Resumption of Bombing in North Vietnam, [1967 Pub. Papers 178](https://www.govinfo.gov/content/pkg/PPP-1967-book1/pdf/PPP-1967-book1.pdf#page=246) (Feb. 13, 1967). [[w.rusk-as-i-saw-it-1990]], 470; [[w.gibbons-u-s-government-and]], IV, 518 (the bombing resumed, 7 p.m. Washington time); [[w.zaroulis-who-spoke-up]], 104 (Wilson on British television: peace "almost within our grasp"; Feb. 14, bombing resumed after a week''s suspension for Tet); [[w.schlesinger-robert-kennedy-and-his]], 769 ("On February 14 Johnson ordered the resumption of the bombing"; Wilson: "Peace was almost within our grasp"; the book''s day is the 14th, Saigon''s; not the hour or the statement); [[w.gaulle-discours-et-messages-5]], May 16, 1967, headnote. Order: after the morning''s meeting, which set the hour (doc. 76). Check: Discours et messages (May 16, 1967, headnote) puts the British mediation that failed in January. See [[cal.1967-02-06.vietnam]]. Names: Christian, Wilson, Johnson. Check: Rusk dates the resumption Feb. 14 ([[w.rusk-as-i-saw-it-1990]], 470).'
+      - cal.1967-02-13.vietnam-sunflower-8
+    c: 'Bombing of the North resumed.{1} Christian reads Johnson''s statement: Hanoi used the truces for "major resupply efforts." Wilson to the Commons: a settlement "could have been very near."{2} Christian''s statement adds that the hope had been that the Christmas, New Year and Tet truces would bring moves toward peace; despite U.S. and third-party efforts no other response had come from Hanoi; fairness to the troops left no alternative but full hostilities; "the door to peace is and will remain open", the United States ready "to go more than halfway" toward any equitable overture.{3}'
+    n: '[FRUS 1964–68, V, doc. 79](https://history.state.gov/historicaldocuments/frus1964-68v05/d79) (n.2). [FRUS 1964–68, V, doc. 76](https://history.state.gov/historicaldocuments/frus1964-68v05/d76); [doc. 80](https://history.state.gov/historicaldocuments/frus1964-68v05/d80). Statement by the President on the Resumption of Bombing in North Vietnam, [1967 Pub. Papers 178](https://www.govinfo.gov/content/pkg/PPP-1967-book1/pdf/PPP-1967-book1.pdf#page=246) (Feb. 13, 1967). [[w.rusk-as-i-saw-it-1990]], 470; [[w.gibbons-u-s-government-and]], IV, 518 (the bombing resumed, 7 p.m. Washington time); [[w.zaroulis-who-spoke-up]], 104 (Wilson on British television: peace "almost within our grasp"; Feb. 14, bombing resumed after a week''s suspension for Tet); [[w.schlesinger-robert-kennedy-and-his]], 769 ("On February 14 Johnson ordered the resumption of the bombing"; Wilson: "Peace was almost within our grasp"; the book''s day is the 14th, Saigon''s; not the hour or the statement); [[w.gaulle-discours-et-messages-5]], May 16, 1967, headnote. Order: after the morning''s meeting, which set the hour (doc. 76). Check: Discours et messages (May 16, 1967, headnote) puts the British mediation that failed in January. The order: after [[cal.1967-02-13.vietnam-sunflower-8]], McNamara speaks of the announcement still to come ([[cal.1967-02-13.vietnam-sunflower]]; FRUS 1964–68, V, docs. 77-79). See [[cal.1967-02-06.vietnam]]. Names: Christian, Wilson, Johnson. Check: Rusk dates the resumption Feb. 14 ([[w.rusk-as-i-saw-it-1990]], 470).'
     src:
-      c: b59843a4
+      c: 48c17f9f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d76: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1967-book1/pdf/PPP-1967-book1.pdf#page=246: 1, 2'
@@ -5946,6 +6045,7 @@ entries:
         - 'w.zaroulis-who-spoke-up 104: 1'
         - 'w.schlesinger-robert-kennedy-and-his 769: 1'
         - 'w.gaulle-discours-et-messages-5 May 16, 1967, headnote: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d79: 3'
     tags: [name:christian-george, name:wilson-harold, name:johnson-lyndon-b, a:place:hanoi]
   - id: cal.1967-02-13.intelligence
     when: Feb. 13–15
@@ -6082,7 +6182,7 @@ entries:
     time: 1967-02-14T02:00Z
     thread: vietnam-air-war
     c: Rolling Thunder resumes at 4 p.m. after the Tet stand-down, first set for 0700 Feb. 8 to 0700 Feb. 12, extended by the international political situation.{1} Pacific Air Forces had urged Route Package 1 opened to strikes and left out of future truces.{2}
-    n: '[[w.macv-command-history-1967]], 429; [[w.cosmas-joint-chiefs-of-staff]], 17 (the resumption, a day after the Tet stand-down); [[w.drea-mcnamara-clifford-and-the-2011]], 204 (Feb. 11, Johnson approves McNamara''s proposal to resume as far north as the 20th parallel; strikes resumed Feb. 14); [[w.zaroulis-who-spoke-up]], 104 (the resumption after the Tet suspension, Feb. 14 there); [[w.dallek-flawed-giant]], 446 (a bombing pause for Tet, Feb. 6–13; not the hour or the resumption). Check: the hour, the History''s "131600W." Check: Drea dates the strikes'' resumption Feb. 14 (204). The time: 131600W, zone W (UTC−10), 10 a.m. Feb. 14 in Saigon.'
+    n: '[[w.macv-command-history-1967]], 429; [[w.cosmas-joint-chiefs-of-staff]], 17 (the resumption, a day after the Tet stand-down); [[w.drea-mcnamara-clifford-and-the-2011]], 204 (Feb. 11, Johnson approves McNamara''s proposal to resume as far north as the 20th parallel; strikes resumed Feb. 14); [[w.zaroulis-who-spoke-up]], 104 (the resumption after the Tet suspension, Feb. 14 there); [[w.dallek-flawed-giant]], 446 (a bombing pause for Tet, Feb. 6–13; not the hour or the resumption). Check: the hour, the History''s "131600W." Check: Drea dates the strikes'' resumption Feb. 14 (204). The time: 131600W, zone W (UTC−10), 10 a.m. Feb. 14 in Saigon. Check: FRUS 1964–68, V, doc. 78 has Sharp report the first strike over its target at 12:10 (no zone given; the call is at 12:28 p.m. Washington time).'
     src:
       c: 85d128ab
       rows:
@@ -6126,23 +6226,6 @@ entries:
         - 'via x.1967.hist-cincpac-1967-ii-667: ?'
         - 'via x.1967.valentiny-usaf-operations-from-thailand-1-january: ?'
     tags: [a:place:muong-phalane, a:place:korat]
-  - id: cal.1967-02-13.war-opposition
-    when: Feb. 13
-    date: '1967-02-13'
-    place: washington
-    thread: war-opposition
-    c: 'Four scientists bring the White House a petition signed by 5,000: a study of chemical and biological warfare; an end to the antipersonnel, chemical and anticrop weapons.'
-    n: '[[w.zaroulis-who-spoke-up]], 103.'
-    src:
-      c: bbc942ec
-      rows:
-        - 'w.zaroulis-who-spoke-up 103: all'
-    time_range:
-      - 1967-02-13T14:00Z
-      - 1967-02-13T22:00Z
-    time_band: workday daytime
-    time_zone: America/New_York
-    range_basis: kind
   - id: cal.1967-02-13.china-leadership
     when: Feb. 13
     date: '1967-02-13'
@@ -6172,6 +6255,316 @@ entries:
     c: De Gaulle receives at the Élysée Jean Chapdelaine, Quebec's delegate general.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Feb. 13, 1967. Names: de Gaulle, Chapdelaine.'
     tags: [name:de-gaulle-charles, name:jean-chapdelaine]
+  - id: cal.1967-02-13.vietnam-sunflower-2
+    when: Feb. 13
+    date: '1967-02-13'
+    place: dalat
+    thread: vietnam-sunflower
+    also: [vietnam-saigon]
+    follows:
+      - cal.1967-02-11.vietnam-sunflower-27
+      - cal.1967-02-12.vietnam-sunflower-22
+    c: 'Lodge flies to Dalat and tells Kỳ: the bombing was held back while Kosygin was in London only from British concern, to keep British support, lest the U.S. be blamed should the talks yield nothing; resumption would have damaged any British or Soviet part and put Wilson in an almost untenable position. Nothing shows Hanoi will accept; Kosygin, who has probably passed on the proposal, had nothing new Sunday. Wilson, at his suggestion, may tell Kosygin the suspension continues if Hanoi by 10 a.m. London time (5 p.m. Saigon) assures infiltration has stopped, U.S. augmentation to stop a few days later.'
+    n: '[FRUS 1964–68, V, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v05/d75) (paras. 1-4). Monday afternoon; the telegram 1100Z. Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-11.vietnam-sunflower-27]]; [[cal.1967-02-12.vietnam-sunflower-22]]. Names: Lodge, Nguyễn Cao Kỳ, Kosygin, Wilson.'
+    tags: [name:lodge-henry-cabot, name:nguyen-cao-ky, name:kosygin-aleksei, name:wilson-harold, ok:fields-time]
+    time_range:
+      - 1967-02-13T04:00Z
+      - 1967-02-13T11:00Z
+    time_band: afternoon
+    time_zone: Asia/Ho_Chi_Minh
+    range_basis: record
+  - id: cal.1967-02-13.vietnam-sunflower-3
+    when: Feb. 13
+    date: '1967-02-13'
+    place: dalat
+    thread: vietnam-sunflower
+    also: [vietnam-saigon]
+    part_of: cal.1967-02-13.vietnam-sunflower-2
+    c: 'Lodge to Kỳ: absent Hanoi''s acceptance the bombing resumes within hours of Kosygin''s leaving, about 6 p.m. Saigon; no halt for mere talks; a planned Monday statement: allied operations resumed Feb. 12, the offer to extend the truce unanswered, the bombing suspension briefly prolonged so as not to be misread as to Kosygin''s visit. Speculation is rife, secrecy vital, Lodge and Westmoreland silent; should Hanoi accept, reconnaissance and Laos intelligence would make violations virtually certain to be caught.'
+    n: '[FRUS 1964–68, V, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v05/d75) (paras. 5-8). The planned statement in full is in paragraph 6. Made public: FRUS 1964–68, V (2002). Names: Lodge, Nguyễn Cao Kỳ, Kosygin, Westmoreland.'
+    tags: [name:lodge-henry-cabot, name:nguyen-cao-ky, name:kosygin-aleksei, name:westmoreland-william, ok:fields-time]
+    time_range:
+      - 1967-02-13T04:00Z
+      - 1967-02-13T11:00Z
+    time_band: afternoon
+    time_zone: Asia/Ho_Chi_Minh
+    range_basis: record
+  - id: cal.1967-02-13.vietnam-sunflower-4
+    when: Feb. 13
+    date: '1967-02-13'
+    place: dalat
+    thread: vietnam-sunflower
+    also: [vietnam-saigon]
+    part_of: cal.1967-02-13.vietnam-sunflower-2
+    c: Kỳ thanks Lodge and says in French, "J'ai peur que Hanoi va vous jouer un mauvais tour" (I fear Hanoi will play you a dirty trick); both will be much stronger in a few months, militarily and above all politically, which underlies the military, after the hamlet elections next month.
+    n: '[FRUS 1964–68, V, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v05/d75) (para. 9). Lodge''s translation of the French. Made public: FRUS 1964–68, V (2002). Names: Nguyễn Cao Kỳ, Lodge.'
+    tags: [name:nguyen-cao-ky, name:lodge-henry-cabot]
+    time_range:
+      - 1967-02-13T04:00Z
+      - 1967-02-13T11:00Z
+    time_band: afternoon
+    time_zone: Asia/Ho_Chi_Minh
+    range_basis: record
+  - id: cal.1967-02-13.vietnam-sunflower-5
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T16:55Z
+    place: washington
+    thread: vietnam-sunflower
+    also: [britain]
+    follows:
+      - cal.1967-02-13.vietnam
+    c: 'McNamara to Johnson by telephone: may Rostow draft a contingency release on charges "we screwed up another peace effort", citing the 10-mile restriction, Polish talks, bombing "of the 13th, 14th" and current talks; after the afternoon''s announcement the press will ask about peace talks, their failure and the Hanoi restriction; Wilson, claiming a peace could be arranged, may make himself a hero at U.S. expense. Both would stay off the London talks; Johnson agrees.'
+    n: '[FRUS 1964–68, V, doc. 77](https://history.state.gov/historicaldocuments/frus1964-68v05/d77). 11:55 a.m.; from the recording''s transcript. Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-13.vietnam]]. Names: McNamara, Johnson, Rostow, Wilson.'
+    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, name:rostow-walt-w, name:wilson-harold]
+  - id: cal.1967-02-13.vietnam-sunflower-6
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T16:55Z
+    place: washington
+    thread: vietnam-sunflower
+    also: [vietnam-air-war]
+    part_of: cal.1967-02-13.vietnam-sunflower-5
+    c: 'McNamara, the same call: "he" has landed, five minutes ago; he has just spoken to "Buzz", nothing on the bombing yet; naval gunfire is due in five minutes, a statement ready should Hanoi announce it; "the other thing" should start around 2:30, word by 3:00 to 3:30.'
+    n: '[FRUS 1964–68, V, doc. 77](https://history.state.gov/historicaldocuments/frus1964-68v05/d77). Times as McNamara gives them. Made public: FRUS 1964–68, V (2002). Names: McNamara, Johnson. Check: who "he" and "Buzz" are.'
+    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b]
+  - id: cal.1967-02-13.vietnam-sunflower-7
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T17:28Z
+    place: washington
+    thread: vietnam-sunflower
+    also: [vietnam-air-war]
+    follows:
+      - cal.1967-02-13.vietnam-sunflower-5
+    c: 'McNamara to Johnson: Sharp reports the first strike over its target at 12:10, planes held ready sent off; the announcement should go, and McNamara reads it: operations against North Vietnam resumed, the Tet suspension prolonged briefly so resumption not be misread in relation to Kosygin''s visit. Johnson: wait a minute; Rostow was to tell the British of a few more hours. "Let me see if I could top that."'
+    n: '[FRUS 1964–68, V, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v05/d78). 12:28 p.m. Sharp, "Uly Sharp" in the transcript, had planes "saddled up". Made public: FRUS 1964–68, V (2002). Names: McNamara, Johnson, Sharp, Rostow, Kosygin.'
+    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, name:sharp-u-s-grant, name:rostow-walt-w, name:kosygin-aleksei]
+  - id: cal.1967-02-13.vietnam-sunflower-8
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T17:31Z
+    place: washington
+    thread: vietnam-sunflower
+    also: [britain]
+    follows:
+      - cal.1967-02-13.vietnam-sunflower-7
+    c: 'Johnson to McNamara: Rostow was to tell the British this could raise false hopes; as partners they must remember no reply from Hanoi in three months: "how in the hell could he say that you can have peace with somebody that never has even answered you?" McNamara: Johnson must not be cast as torpedoing peace; Wilson would claim glory, and any later peace as his own doing; have Bruce turn it off, ready a contingency story, which Rostow and Katzenbach are drafting.'
+    n: '[FRUS 1964–68, V, doc. 79](https://history.state.gov/historicaldocuments/frus1964-68v05/d79). 12:31 p.m.; McNamara has read what the wire said, not the rest, and will put it out right away. Made public: FRUS 1964–68, V (2002). Names: Johnson, McNamara, Rostow, Wilson, Bruce, Katzenbach.'
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, name:rostow-walt-w, name:wilson-harold, name:bruce-david-k-e, name:katzenbach-nicholas]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.vietnam
+          - cal.1967-02-13.vietnam-sunflower-5
+          - cal.1967-02-13.vietnam-sunflower-6
+          - cal.1967-02-13.vietnam-sunflower-7
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.trade
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T15:00Z
+    place: washington
+    thread: trade
+    follows:
+      - cal.1966-11.trade
+    c: 'Roth asks Johnson''s authority to offer supplementary Kennedy Round concessions, the legal requirements met: to clear the cloud later tariff laws cast over much of the earlier offers, answer other delegations'' requests for concessions withheld, and end tropical-hardwood duties unstaged for developing countries. Some withheld articles'' concessions would not fit the Act''s purposes. Offers await final approval; some may be held back or withdrawn, more sought for foreign concessions that matter to exporters.'
+    n: '[FRUS 1964–68, VIII, doc. 331](https://history.state.gov/historicaldocuments/frus1964-68v08/d331). 10 a.m. Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-08-16.trade]]. Names: Roth, Johnson.'
+    tags: [name:roth-william-m, name:johnson-lyndon-b]
+  - id: cal.1967-02-13.trade-2
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T15:00Z
+    place: washington
+    thread: trade
+    part_of: cal.1967-02-13.trade
+    c: 'Roth recommends, the other agencies concurring: on the Aug. 16 list, offers in place of or confirming earlier ones: the full 50 percent cut under section 201 save listed exceptions, duties removed where sections 202 or 212 allow, elsewhere no increase or new duty; added cuts on certain articles withheld before; the listed tropical hardwoods'' duties removed under section 213.'
+    n: '[FRUS 1964–68, VIII, doc. 331](https://history.state.gov/historicaldocuments/frus1964-68v08/d331) (recommendation). The annexes are not printed. Made public: FRUS 1964–68, VIII (1998). Names: Roth, Johnson.'
+    tags: [name:roth-william-m, name:johnson-lyndon-b]
+  - id: cal.1967-02-13.soviet-union-leadership
+    when: Feb. 13
+    date: '1967-02-13'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Thompson from Moscow, after a month back: the leadership appears weak; Brezhnev clearly first but the Politburo collective, an observer saying nearly any member can now block what once needed only Khrushchev. Farm and economic management is better, the "business-like" pride largely justified, though collectivity breeds indecision. Ideology weighs even more, perhaps from Chinese attacks on revisionism, the fiftieth anniversary to raise it; internal problems count more against foreign ones. Khrushchev told much; diplomats'' contact with leaders is now slight, seldom rewarding.'
+    n: '[FRUS 1964–68, XIV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v14/d200) (paras. 2, 6-8). The observer he quotes on the Politburo is not named. Sent 0930Z. First impressions, subject to change. Made public: FRUS 1964–68, XIV (2001). Names: Thompson, Brezhnev, Khrushchev.'
+    tags: [name:thompson-llewellyn-e, name:brezhnev-leonid, name:khrushchev-nikita-s]
+  - id: cal.1967-02-13.soviet-union
+    when: Feb. 13
+    date: '1967-02-13'
+    place: moscow
+    thread: soviet-union
+    part_of: cal.1967-02-13.soviet-union-leadership
+    c: 'Thompson: daily anti-U.S. items in the press exceed what he had realized, on Vietnam and in distorting American life and policies; the standard of living has risen over four and a half years, slowly; people speak more freely in private, intellectuals straining at limits wider than on his last tour.'
+    n: '[FRUS 1964–68, XIV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v14/d200) (paras. 3-5). Made public: FRUS 1964–68, XIV (2001). Names: Thompson.'
+    tags: [name:thompson-llewellyn-e]
+  - id: cal.1967-02-13.israel
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: israel
+    c: 'Saunders recommends to Rostow that Johnson see Feinberg: circumstances may force large cuts from last year''s economic and military aid, and the President should lay the groundwork himself.'
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389) n.2. Made public: FRUS 1964–68, XVIII (2000). To check: Saunders to Rostow, Feb. 13, 1967, Country File, Israel, Vol. VI, LBJ Library (cited by FRUS 1964–68, XVIII, doc. 389 n.2). Names: Saunders, Rostow, Feinberg, Johnson. Check: the place.'
+    tags: [name:saunders-harold-h, name:rostow-walt-w, name:feinberg-abraham, name:johnson-lyndon-b]
+  - id: cal.1967-02-13.israel-2
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: israel
+    follows:
+      - cal.1967-02-13.israel
+    c: 'Rostow to Johnson before the Feinberg talk: the aid requests are being assembled, Rusk to recommend within two weeks; aid will be tough, so lay ground for a slim response, FY 1966 having been a record by 25 percent with the plane sale. Israel cites austerity to compete in Europe, debt and defense, over two or three years, partly exaggerated given reserves; growth, over 10 percent before, fell to 7 in 1965 and 1–2 in 1966, a short recession. Make a low year stick: level with Feinberg.'
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389). The chart is not attached. Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, Johnson, Feinberg, Rusk.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:feinberg-abraham, name:rusk-dean]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.vietnam
+          - cal.1967-02-13.vietnam-sunflower-2
+          - cal.1967-02-13.vietnam-sunflower-5
+          - cal.1967-02-13.vietnam-sunflower-7
+          - cal.1967-02-13.israel
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.israel-3
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: israel
+    also: [jordan]
+    part_of: cal.1967-02-13.israel-2
+    c: 'Six requests, at least $75 million: $9.4 million in grant arms (200 armored carriers, $2 million tank spares), to match the December Jordan package: no grant arms ever and none wants to break precedent after Israel''s raid, the Chiefs see no serious need, but Eshkol''s case likely forces a credit sale State and Defense oppose; $14 million credits for Hawk and tank maintenance on the 1962 terms, which Defense cannot match, though harder terms could if military help is essential.'
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389) (items 1-2). Made public: FRUS 1964–68, XVIII (2000). Names: Eshkol.'
+    tags: [name:eshkol-levi]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.vietnam-sunflower-5
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.israel-4
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: israel
+    part_of: cal.1967-02-13.israel-2
+    c: 'Rostow: $20 million in development loans is unrealistic even to Israel, $10 million having come last year with $10 million Ex-Im and $6 million left from FY 1963, Ex-Im loans still possible; $32 million PL 480 might be $23 million on harder terms even without wheat, Congress critical of cheap sales to a richer country; eight aircraft in December, not four, desirable pending McNamara; AID likely to let Israel bid on fertilizer for Korea and Vietnam. The cotton textile quota has just risen 35 percent.'
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389) (items 3-6). Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, McNamara.'
+    tags: [name:rostow-walt-w, name:mcnamara-robert-s]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.vietnam
+          - cal.1967-02-13.vietnam-sunflower-2
+          - cal.1967-02-13.vietnam-sunflower-5
+          - cal.1967-02-13.vietnam-sunflower-7
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.israel-5
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: israel
+    part_of: cal.1967-02-13.israel-2
+    c: 'Rostow: on desalting, Bunker''s report is due; his study shows a nuclear or oil plant needs an outright grant of some $50 million, and Eshkol was more relaxed on timing than Bunker expected; little spending in FY 1967 but much later if undertaken; hear Bunker before any commitment to Feinberg. Get across the balance sheet of what the U.S. has done for Israel, pretty much a one-way street, so Israel knows there are limits.'
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389). The attached "U.S.-Israel Relations" is not printed. Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, Bunker, Eshkol, Feinberg.'
+    tags: [name:rostow-walt-w, name:bunker-ellsworth, name:eshkol-levi, name:feinberg-abraham]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.trade-2
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.congo
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: congo
+    c: 'A State officer answers Mike Pons, self-styled Tshombe emissary, on his repeated request for support of a Tshombe coup: the U.S. will back the central government, Mobutu included, as every one since independence; Mobutu voices what any independent government would; another coup now could be disastrous for the Congo and the free world in Africa. Pons expected it, appreciates the frankness, but says Tshombe still plans a coup in three to four months, soundly. State tells Kinshasa to inform Mobutu.'
+    n: '[FRUS 1964–68, XXIII, doc. 490](https://history.state.gov/historicaldocuments/frus1964-68v23/d490). The instruction, 8:51 p.m. Made public: FRUS 1964–68, XXIII (2013). See [[cal.1966-12-28.congo]]. Names: Pons, Tshombe, Mobutu.'
+    tags: [name:mike-pons, name:tshombe-moise, name:mobutu-joseph-d]
+  - id: cal.1967-02-13.morocco
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: morocco
+    follows:
+      - cal.1967-02-10.morocco
+    c: Hassan leaves Washington for New York, a private visitor until he is due to fly home late on Feb. 17.
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (para. 1). Departed "this morning". Made public: FRUS 1964–68, XXIV (1999). Names: Hassan. Check: that the party left on Feb. 17.'
+    tags: [name:hassan-ii]
+    time_range:
+      - 1967-02-13T11:00Z
+      - 1967-02-13T17:00Z
+    time_band: morning
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1967-02-13.morocco-2
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T22:23Z
+    place: washington
+    thread: morocco
+    follows:
+      - cal.1967-02-09.morocco
+    c: 'State to Rabat and others: the Moroccans seemed highly pleased; arms are to be played down, the guidance a limited expansion of the ongoing modest sales for purely defensive purposes, categories to be worked out, no sudden infusion, no figures; security was discussed solely as Moroccan defense, a condition the King accepted without question; both put North Africa''s resources to peaceful use, development first, with regional cooperation.'
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (paras. 4-6). 5:23 p.m. Made public: FRUS 1964–68, XXIV (1999). Names: Hassan.'
+    tags: [name:hassan-ii]
+  - id: cal.1967-02-13.morocco-3
+    when: Feb. 13
+    date: '1967-02-13'
+    time: 1967-02-13T22:23Z
+    place: washington
+    thread: morocco
+    also: [africa-algeria-morocco]
+    part_of: cal.1967-02-13.morocco-2
+    c: 'State: tell Algiers the sales are a negligible fraction of Algeria''s from the USSR, years in delivery, no arms race, no grounds for more Algerian buying; no border claim raised, and Hassan anxious for good terms; a 200,000-ton Title IV wheat sale looks very good, which its press should not complicate. Tell Madrid territorial claims stayed out of Johnson''s talks, and Paris that nothing changes limited aid, no one aims to "replace French", Franco-Moroccan cooperation matters.'
+    n: '[FRUS 1964–68, XXIV, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v24/d133) (paras. 7-10). Made public: FRUS 1964–68, XXIV (1999). Names: Hassan, Johnson.'
+    tags: [name:hassan-ii, name:johnson-lyndon-b]
+  - id: cal.1967-02-13.africa-algeria-morocco
+    when: By Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: africa-algeria-morocco
+    follows:
+      - cal.1967-02-08.africa
+    c: 'Palmer calls in Algerian Ambassador Guellal on future purchases: Guellal is "confident that Algeria would continue to have every reason to look to the American commercial market for its future requirements"; approving the PL 480 request would make it easier.'
+    n: '[FRUS 1964–68, XXIV, doc. 34](https://history.state.gov/historicaldocuments/frus1964-68v24/d34). After the NSC meeting of Wednesday, Feb. 8. Made public: FRUS 1964–68, XXIV (1999). Names: Palmer, Guellal. Check: the day.'
+    tags: [name:palmer-joseph-ii, name:guellal-cherif]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.israel-4
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.africa-algeria-morocco-2
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: africa-algeria-morocco
+    also: [foreign-aid]
+    follows:
+      - cal.1967-02-13.africa-algeria-morocco
+    c: 'Rostow to Johnson, for the 200,000-ton dollar credit sale Rusk recommends: it completes this year''s needs, 500,000 tons (50 percent) already bought for about $31 million cash; Algeria will surely buy again, Katzenbach and Palmer think, though a purchase condition is hard to spell out and next year''s needs are unclear; Harriman, after seeing Guellal, would go ahead to keep the door open. Tell Algiers this year''s purchases made it possible.'
+    n: '[FRUS 1964–68, XXIV, doc. 34](https://history.state.gov/historicaldocuments/frus1964-68v24/d34). Signed Mar. 2. Made public: FRUS 1964–68, XXIV (1999). Names: Rostow, Johnson, Rusk, Katzenbach, Palmer, Harriman, Guellal.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean, name:katzenbach-nicholas, name:palmer-joseph-ii, name:harriman-w-averell, name:guellal-cherif]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.trade-2
+          - cal.1967-02-13.israel-5
+          - cal.1967-02-13.morocco-3
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.africa-algeria-morocco-3
+    when: Feb. 13
+    date: '1967-02-13'
+    place: washington
+    thread: africa-algeria-morocco
+    also: [foreign-aid]
+    part_of: cal.1967-02-13.africa-algeria-morocco-2
+    c: 'Rostow: the Findley waiver needs Johnson''s signature; Algeria''s trade with Cuba is non-strategic, and it trades none with North Vietnam.'
+    n: '[FRUS 1964–68, XXIV, doc. 34](https://history.state.gov/historicaldocuments/frus1964-68v24/d34). Made public: FRUS 1964–68, XXIV (1999). Names: Rostow, Johnson.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-13.vietnam-sunflower-7
+        from: frus-1967-02-4-sonnet
   - id: cal.1967-02-14.congress-powell
     when: Feb. 14
     date: '1967-02-14'
@@ -6343,6 +6736,420 @@ entries:
     thread: south-africa
     c: State instructs the embassy to tell South Africa that, given the anti-apartheid feeling stirred in the United States by the FDR visit, Washington might not use Durban's facilities and might send the ship elsewhere.
     n: '[FRUS 1964–68, XXIV, doc. 632](https://history.state.gov/historicaldocuments/frus1964-68v24/d632) (n.3, telegram 136558 to Cape Town). Made public: FRUS 1964–68, XXIV (1999). To check: Telegram 136558 to Cape Town, Feb. 14, 1967 (cited by FRUS 1964–68, XXIV, doc. 632 n.3).'
+  - id: cal.1967-02-14.israel
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-14T18:20Z
+    place: washington
+    thread: israel
+    follows:
+      - cal.1967-02-13.israel-2
+    c: Johnson sees Abe Feinberg from 1:20 to 1:47 p.m.; Feinberg had asked for an appointment before leaving for Israel on Feb. 18.
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389) n.2. From the President''s Daily Diary. Made public: FRUS 1964–68, XVIII (2000). Names: Johnson, Feinberg.'
+    tags: [name:johnson-lyndon-b, name:feinberg-abraham]
+  - id: cal.1967-02-14.testing-missile-talks
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: testing-missile-talks
+    also: [defense-soviet-forces]
+    c: 'A Special National Intelligence Estimate on monitoring limits on Soviet strategic forces over five years assumes: no new ABM or ABM-capable SAM sites, launchers or radars; no added fixed strategic missiles beyond those complete or building; no new missile submarines, those building finished; no missile-armed surface ships; no mobile missiles; no flight tests of MRVs, MIRVs or certain penetration aids; research free. Also a ban on radically new systems and an exchange of information not to be relied on.'
+    n: '[FRUS 1964–68, X, doc. 169](https://history.state.gov/historicaldocuments/frus1964-68v10/d169) (note, a-e and supporting provisions). SNIE 11–10–67, prepared by CIA, concurred by the Intelligence Board. Surface ships'' existing cruise missiles are left aside; effects on collection and Soviet development are not estimated. Made public: FRUS 1964–68, X (2001). Check: the place.'
+  - id: cal.1967-02-14.testing-missile-talks-2
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: testing-missile-talks
+    also: [defense-soviet-forces]
+    part_of: cal.1967-02-14.testing-missile-talks
+    c: 'The estimate concludes: absent large-scale deception, extensive new deployment would almost certainly be detected, timing varying, small increases perhaps not; a land-mobile system might show only once operational in numbers. Big test programs would be seen, their purposes not always, offensive better than defensive; MIRV tests detectable, ABM work perhaps unidentified until operational. A SAM''s ABM capability is now about even odds, improving; MIRVs in deployed missiles could not be detected.'
+    n: '[FRUS 1964–68, X, doc. 169](https://history.state.gov/historicaldocuments/frus1964-68v10/d169) (conclusions A-C). Made public: FRUS 1964–68, X (2001).'
+  - id: cal.1967-02-14.testing-missile-talks-3
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: testing-missile-talks
+    also: [defense-soviet-forces]
+    part_of: cal.1967-02-14.testing-missile-talks
+    c: 'The estimate: Soviet deception and concealment would chiefly delay detection, perhaps until significant deployment, some recognizable but not its purpose, the Soviets assumed not to interfere actively; no estimate could guarantee against violation; proving one would use, maybe compromise, costly and sophisticated collection methods.'
+    n: '[FRUS 1964–68, X, doc. 169](https://history.state.gov/historicaldocuments/frus1964-68v10/d169) (conclusions D-F). Made public: FRUS 1964–68, X (2001).'
+  - id: cal.1967-02-14.testing-missile-talks-4
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: testing-missile-talks
+    also: [defense-soviet-forces]
+    part_of: cal.1967-02-14.testing-missile-talks
+    c: 'The estimate: overhead photography and signals intelligence are essential, confidence rising with the extent of deployment or testing; new systems show in testing after years of development; production rates are little known, current order of battle held with high confidence; collection will improve, yet some qualitative changes stay hard to judge and minor increases could pass unnoticed, large net deployment not.'
+    n: '[FRUS 1964–68, X, doc. 169](https://history.state.gov/historicaldocuments/frus1964-68v10/d169) (discussion 1-3). Made public: FRUS 1964–68, X (2001).'
+  - id: cal.1967-02-14.testing
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-14T20:30Z
+    place: washington
+    thread: testing
+    also: [war-opposition]
+    follows:
+      - cal.1967-02-13.war-opposition
+    c: 'Hornig to Johnson: the scientists'' concern is broad, not merely criticism of Vietnam policy; say the petition is under study, Hornig acknowledging it, then at an early press conference, asked, state "no first use" of chemical and biological warfare, riot gases and herbicides excepted, meeting the chief question though not every point. McNamara and Katzenbach had agreed, McNamara preferring not to push it then against the Chiefs'' objections; a low-key restatement could be cleared.'
+    n: '[FRUS 1964–68, X, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v10/d170). 3:30 p.m.; a copy to Rostow. Neither option is marked. Made public: FRUS 1964–68, X (2001). See [[cal.1966-12-09.testing]]; [[cal.1967-02-13.war-opposition]]. Names: Hornig, Johnson, McNamara, Katzenbach.'
+    tags: [name:hornig-donald-f, name:johnson-lyndon-b, name:mcnamara-robert-s, name:katzenbach-nicholas]
+  - id: cal.1967-02-14.egypt
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: egypt
+    also: [foreign-aid]
+    c: 'Rostow to Johnson: Katzenbach wants lunch to take up the April 1966 request for new PL 480, the toughest, most important Middle East decision now. Many, Nasser''s vice president too, fear a showdown; Nasser sees the U.S. behind his troubles, and the UAR looks increasingly incompatible. The question is keeping a relationship: last summer''s $70 million CCC credit is gone; Soviet grain, 250,000 tons and perhaps 400,000 more, leaves at least 600,000 short; Nasser reads the answer as whether Washington means to get him.'
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390). Economic aid has shrunk to a little technical assistance and school feeding. Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, Johnson, Katzenbach, Nasser.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:katzenbach-nicholas, name:nasser-gamal-abdel]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.testing-missile-talks-3
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.egypt-2
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: egypt
+    part_of: cal.1967-02-14.egypt
+    c: 'Rostow: would leaving bring unchallenged Soviet influence, or Nasser''s own independence turn him back West? Friends, some Israeli, British and Saudi, urge letting economic pressure hem him in, exchange at rock bottom and an IMF repayment defaulted; Kollek told Harriman to keep relations open and not leave the field to the Soviets, though Washington gave too much before. Five years'' effort gained little, so a tougher line tempts.'
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390). Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, Nasser, Kollek, Harriman.'
+    tags: [name:rostow-walt-w, name:nasser-gamal-abdel, name:kollek-teddy, name:harriman-w-averell]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.testing-missile-talks-3
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.egypt-6
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: egypt
+    part_of: cal.1967-02-14.egypt
+    c: 'Rostow: quiet signals through Bob Anderson and other private Americans suggest Nasser near the brink of dependence on Moscow; his top military man has just invited top U.S. executives to visit at Easter; if Nasser seeks a Western anchor again, it is hard to cut him adrift.'
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390). Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, Nasser, Anderson. Check: who the military man is.'
+    tags: [name:rostow-walt-w, name:nasser-gamal-abdel, name:anderson-robert-b]
+  - id: cal.1967-02-14.egypt-3
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: egypt
+    also: [oil]
+    part_of: cal.1967-02-14.egypt
+    c: 'Rostow: none likes paying off a bully, but Nasser can cut overflights, as just done on the Jordan airlift, tighten the boycott, trouble Jordan, Saudi Arabia or Lebanon, the Canal, Wheelus, Israel through the PLO, or oil firms; yet he is the strongest figure, has restrained wilder Arabs, and the UAR has trained people and will to modernize, two U.S. firms'' promising oil finds. Hard to burn bridges with the Arab world''s capital.'
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390) (Why should we care?). Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, Nasser.'
+    tags: [name:rostow-walt-w, name:nasser-gamal-abdel]
+  - id: cal.1967-02-14.egypt-4
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: egypt
+    also: [foreign-aid]
+    part_of: cal.1967-02-14.egypt
+    c: 'Katzenbach''s choices: $68 million through June (250,000 tons wheat, 500,000 corn or milo, oil, tobacco, tallow), 10 years with 2 grace; $52 million without wheat, same terms; $25 million with 250–300,000 tons wheat, 15 years, no grace; $17 million, 250,000 tons, matching Moscow, 10 years. The first two weigh Near East interests, the last two domestic reaction.'
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390) (four alternatives). Made public: FRUS 1964–68, XVIII (2000). Names: Katzenbach.'
+    tags: [name:katzenbach-nicholas]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.china-leadership-4
+          - cal.1967-02-14.china-leadership-6
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.egypt-7
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: egypt
+    also: [foreign-aid]
+    part_of: cal.1967-02-14.egypt
+    c: 'Rostow: AID and MacArthur expect a storm on the Hill, friends too, but he, watching relations closely since 1961, would not shut the door, Indonesia showing the worth of insurance; the UAR could be a showplace for farm output and population control, has put more into farming and bought 700,000 tons of grain on CCC credit; Kamel, twice with Rusk, was promised an answer, owed soon.'
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390). Check: "Doug MacArthur" is taken as Douglas MacArthur II. Made public: FRUS 1964–68, XVIII (2000). Names: Rostow, MacArthur, Kamel, Rusk.'
+    tags: [name:rostow-walt-w, name:macarthur-douglas-ii, name:kamel-mustafa, name:rusk-dean]
+  - id: cal.1967-02-14.egypt-5
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-14T19:00Z
+    place: washington
+    thread: egypt
+    follows:
+      - cal.1967-02-14.egypt
+    c: Johnson lunches at 2 p.m. with McNamara, Katzenbach, Rostow, Christian and Califano; Katzenbach wants the UAR's request discussed, Rostow to learn Johnson's priorities.
+    n: '[FRUS 1964–68, XVIII, doc. 390](https://history.state.gov/historicaldocuments/frus1964-68v18/d390) (n.2). From the President''s Daily Diary; no record of the discussion has been found. Made public: FRUS 1964–68, XVIII (2000). See [[cal.1967-02-14.egypt]]. Names: Johnson, McNamara, Katzenbach, Rostow, Christian, Califano.'
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, name:katzenbach-nicholas, name:rostow-walt-w, name:christian-george, name:califano-joseph-a-jr]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.testing
+          - cal.1967-02-14.egypt
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.ethiopia
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-14T16:34Z
+    place: washington
+    thread: ethiopia
+    also: [somalia]
+    follows:
+      - cal.1967-02-11.ethiopia
+    c: 'Haile Selassie, at the White House, after words on the value of chiefs of state meeting, reviews the long alliance: Ethiopia''s U.N. collective-security contributions and no recognition of Communist China despite criticism; then its dangers: Somali irredentism with "massive" Soviet arms, Soviet and Chinese sway in Somalia, Djibouti in hostile hands, Arab aid, Nasser reaching into the Gulf of Aden with Soviet collusion, UAR dominance after Britain leaves.'
+    n: '[FRUS 1964–68, XXIV, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v24/d328). Also present: Rostow, Minassie Haile; Toumayan interpreting. Made public: FRUS 1964–68, XXIV (1999). Names: Haile Selassie, Johnson, Nasser.'
+    tags: [name:haile-selassie-i, name:johnson-lyndon-b, name:nasser-gamal-abdel]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.testing-missile-talks-3
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.ethiopia-2
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: ethiopia
+    also: [somalia]
+    part_of: cal.1967-02-14.ethiopia
+    c: 'Haile Selassie: Soviet aid gives control of Somalia, beyond defense: 20,000 soldiers, one in 100 people, against Ethiopia''s one in 625, more guns and armor; its Assembly urges recognizing rebels in Ethiopia and Kenya and takes responsibility for them. Asks: the military commitment, averaging $10 million, at $20 million; newer weapons for those in hand; budget support for petroleum and housing; wider economic aid.'
+    n: '[FRUS 1964–68, XXIV, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v24/d328). "ten (sic)" as the memorandum prints it. Made public: FRUS 1964–68, XXIV (1999). Names: Haile Selassie.'
+    tags: [name:haile-selassie-i]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.israel
+          - cal.1967-02-14.testing-missile-talks-3
+          - cal.1967-02-14.egypt-4
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.ethiopia-3
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: ethiopia
+    also: [somalia]
+    part_of: cal.1967-02-14.ethiopia
+    c: 'Johnson: firm on Ethiopia''s integrity, shares concerns known through Korry, over a quarter billion dollars in aid; Congress is hard, especially on arms; avoid an arms race and trust the Emperor''s statesmanlike restraint in East Africa; modest internal-security help, appropriations permitting; on Djibouti, take stock after the plebiscite and work at the U.N. for internationalization if wise. Details go to McNamara and Katzenbach later that day; friendship, with candor on Congress.'
+    n: '[FRUS 1964–68, XXIV, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v24/d328). Made public: FRUS 1964–68, XXIV (1999). Names: Johnson, Haile Selassie, Korry, McNamara, Katzenbach.'
+    tags: [name:johnson-lyndon-b, name:haile-selassie-i, name:korry-edward-m, name:mcnamara-robert-s, name:katzenbach-nicholas]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.testing
+          - cal.1967-02-14.egypt-4
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.ethiopia-4
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: ethiopia
+    also: [soviet-union, somalia]
+    part_of: cal.1967-02-14.ethiopia
+    c: Haile Selassie agrees to take details up later and looks to seeing Johnson again; he says Johnson carries great weight in Congress and could change things. He goes to Moscow at month's end, having wanted Washington first, to ask why it arms Somalia, doubting a good answer; the Soviets offered Ethiopia arms, but he wants no such venture.
+    n: '[FRUS 1964–68, XXIV, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v24/d328). Made public: FRUS 1964–68, XXIV (1999). Names: Haile Selassie, Johnson.'
+    tags: [name:haile-selassie-i, name:johnson-lyndon-b]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.testing-missile-talks-3
+          - cal.1967-02-14.ethiopia-2
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.ethiopia-5
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: ethiopia
+    also: [somalia]
+    follows:
+      - cal.1967-02-14.ethiopia
+    c: 'McNamara and Katzenbach with Haile Selassie, a friendly hour and a half: he asks a doubled MAP and budget support. McNamara: the army is well trained and equipped, three times Somalia''s, the long frontier well held; a bigger one would burden the economy; maintenance may be helped; Congress dislikes more military aid. Katzenbach: PL 480 cotton already supports the budget; seek political answers. The Emperor: his hand is always out to Somalia, always refused.'
+    n: '[FRUS 1964–68, XXIV, doc. 329](https://history.state.gov/historicaldocuments/frus1964-68v24/d329). The afternoon; the memorandum by Hamilton. Made public: FRUS 1964–68, XXIV (1999). To check: another record, Central Files, DEF 19–8 US–ETH (cited by FRUS 1964–68, XXIV, doc. 329 n.2). Names: McNamara, Katzenbach, Haile Selassie.'
+    tags: [name:mcnamara-robert-s, name:katzenbach-nicholas, name:haile-selassie-i]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.egypt
+        from: frus-1967-02-4-sonnet
+    time_range:
+      - 1967-02-14T17:00Z
+      - 1967-02-14T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1967-02-14.ethiopia-6
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: ethiopia
+    part_of: cal.1967-02-14.ethiopia-5
+    c: 'Agreed: Haile Selassie to put requests and rationale in writing; McNamara, Katzenbach and Korry to review the whole; Korry to answer in Addis Ababa once the Emperor is back, after Sudan and Turkey, in a month.'
+    n: '[FRUS 1964–68, XXIV, doc. 329](https://history.state.gov/historicaldocuments/frus1964-68v24/d329). Made public: FRUS 1964–68, XXIV (1999). Names: Haile Selassie, McNamara, Katzenbach, Korry.'
+    tags: [name:haile-selassie-i, name:mcnamara-robert-s, name:katzenbach-nicholas, name:korry-edward-m]
+    time_range:
+      - 1967-02-14T17:00Z
+      - 1967-02-14T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1967-02-14.ethiopia-7
+    when: Feb. 14
+    date: '1967-02-14'
+    place: washington
+    thread: ethiopia
+    also: [somalia]
+    follows:
+      - cal.1967-02-14.ethiopia-5
+    c: 'Hamilton suggests to Rostow Johnson''s line tonight: the talks helped each side; the review will be thorough and as sympathetic as restraints allow; joint development, especially of river basins, could ease the Somali quarrel; the security problem is chiefly internal, and the U.S. will be as forthcoming as it can.'
+    n: '[FRUS 1964–68, XXIV, doc. 329](https://history.state.gov/historicaldocuments/frus1964-68v24/d329). Made public: FRUS 1964–68, XXIV (1999). Names: Hamilton, Rostow, Johnson.'
+    tags: [name:hamilton-edward-k, name:rostow-walt-w, name:johnson-lyndon-b]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.egypt
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.ethiopia-8
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-15T01:00Z
+    place: washington
+    thread: ethiopia
+    also: [somalia]
+    follows:
+      - cal.1967-02-14.ethiopia-7
+    c: 'Johnson to Haile Selassie, Humphrey and Korry there part of the time: the talks helped each side understand; the review will be thorough and sympathetic within restraints, Congress''s difficulty not to be understated; joint river-basin development could soften the Somali problem; internal security first, as forthcoming as Congress and means allow. The Emperor presses no immediate answer, wanted a face-to-face meeting, is satisfied with the procedure, and stresses his concern anew.'
+    n: '[FRUS 1964–68, XXIV, doc. 330](https://history.state.gov/historicaldocuments/frus1964-68v24/d330). 8 p.m.; the Acting Secretary, Katzenbach, attends. Made public: FRUS 1964–68, XXIV (1999). See [[cal.1967-02-14.ethiopia-7]]. Names: Johnson, Haile Selassie, Humphrey, Katzenbach, Korry.'
+    tags: [name:johnson-lyndon-b, name:haile-selassie-i, name:humphrey-hubert-h, name:katzenbach-nicholas, name:korry-edward-m]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.ethiopia-3
+          - cal.1967-02-14.ethiopia-4
+          - cal.1967-02-14.ethiopia-5
+          - cal.1967-02-14.ethiopia-6
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.nigeria
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-14T12:30Z
+    place: lagos
+    thread: nigeria
+    c: 'Mathews from Lagos: both federal and Eastern military think their armies ready, conflict ever more accepted; Ojukwu''s words goad northerners, perhaps to force a crisis while time allows; Gowon''s aversion to force is wearing down and may not stop hostilities; some officers and civil servants want Ojukwu removed before the East goes; Ojukwu''s circle thinks Lagos unpopular and ineffective; Western and Mid-Western governors lean to autonomy; control of revenue is seen as critical; trust is at its lowest.'
+    n: '[FRUS 1964–68, XXIV, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v24/d371) (para. 1). Sent 1230Z. Made public: FRUS 1964–68, XXIV (1999). Names: Mathews, Ojukwu, Gowon.'
+    tags: [name:mathews-elbert-g, name:ojukwu-chukwuemeka-odumegwu, name:gowon-yakubu]
+  - id: cal.1967-02-14.nigeria-2
+    when: Feb. 14
+    date: '1967-02-14'
+    place: lagos
+    thread: nigeria
+    part_of: cal.1967-02-14.nigeria
+    c: 'Mathews: time is with Lagos if it avoids force, keeps the revenue and recognition; force, whoever won, would loose tribal violence, above all in Lagos, and almost certainly split Nigeria into three or more states, unlikely if force is averted; a settlement must fall between the 1963 federation that Lagos civil servants urge and Ojukwu''s confederation. No go-between (Ankrah, Wey, Adebo, Martins, MacDonald) would do much.'
+    n: '[FRUS 1964–68, XXIV, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v24/d371) (paras. 2-3). Made public: FRUS 1964–68, XXIV (1999). Names: Mathews, Ojukwu, Ankrah, Wey, Adebo, Martins, MacDonald.'
+    tags: [name:mathews-elbert-g, name:ojukwu-chukwuemeka-odumegwu, name:ankrah-joseph-a, name:wey, name:adebo-s-o, name:martins-n-ade, name:macdonald-malcolm-john]
+  - id: cal.1967-02-14.nigeria-3
+    when: Feb. 14
+    date: '1967-02-14'
+    place: lagos
+    thread: nigeria
+    part_of: cal.1967-02-14.nigeria
+    c: 'Mathews urges, lest the crisis peak in the next six weeks, foreign concern and support for Lagos, to hold Gowon against force and warn Ojukwu of no support: Britain, U.S.-backed, to give African Commonwealth heads an estimate and have them tell Gowon of concern, ask that the Aburi renunciation of force hold, refuse to recognize unilateral independence, and inform the Supreme Military Council; Ankrah, Kaunda and Kenyatta most effective, perhaps the Emperor and Tubman too.'
+    n: '[FRUS 1964–68, XXIV, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v24/d371) (paras. 3-5). "Kuanda" in the text. Made public: FRUS 1964–68, XXIV (1999). Names: Mathews, Gowon, Ankrah, Kaunda, Kenyatta, Haile Selassie, Tubman, Ojukwu.'
+    tags: [name:mathews-elbert-g, name:gowon-yakubu, name:ankrah-joseph-a, name:kaunda-kenneth-d, name:kenyatta-jomo, name:haile-selassie-i, name:tubman-william-v-s, name:ojukwu-chukwuemeka-odumegwu]
+  - id: cal.1967-02-14.nigeria-4
+    when: Feb. 14
+    date: '1967-02-14'
+    place: lagos
+    thread: nigeria
+    part_of: cal.1967-02-14.nigeria
+    c: 'Mathews: then the British High Commissioner and he tell Gowon and the Council privately: force would break Nigeria, whoever won; give notice to move nationals, safety in Lagos above all; no recognition of unilateral independence; seek practical accommodation, not doctrine. Back it by urging Shell-BP and others not to pay the East federal revenue, obeying Lagos''s closing of Eastern ports and airports, and limiting the East''s contacts abroad; London to explore it.'
+    n: '[FRUS 1964–68, XXIV, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v24/d371) (paras. 6-7). Made public: FRUS 1964–68, XXIV (1999). Names: Mathews, Gowon.'
+    tags: [name:mathews-elbert-g, name:gowon-yakubu]
+  - id: cal.1967-02-14.nigeria-5
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-15T01:09Z
+    place: washington
+    thread: nigeria
+    follows:
+      - cal.1967-02-14.nigeria
+    c: 'Katzenbach to Lagos: agrees with Mathews''s account; doubts Wey or Adebo would do much, but Nigerians must solve it: see Wey''s Enugu trip, then try Adebo, just back, before African heads; holding Gowon from force matters most, and Ojukwu should expect no early support; some African states would balk at flat non-recognition; better that Lagos keep the world''s full support, and London, with Shell-BP exposed, may want vaguer words.'
+    n: '[FRUS 1964–68, XXIV, doc. 372](https://history.state.gov/historicaldocuments/frus1964-68v24/d372) (paras. 1-4). 8:09 p.m. Made public: FRUS 1964–68, XXIV (1999). Names: Katzenbach, Mathews, Wey, Adebo, Gowon, Ojukwu.'
+    tags: [name:katzenbach-nicholas, name:mathews-elbert-g, name:wey, name:adebo-s-o, name:gowon-yakubu, name:ojukwu-chukwuemeka-odumegwu]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.nigeria
+          - cal.1967-02-14.nigeria-2
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.nigeria-6
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-15T01:09Z
+    place: washington
+    thread: nigeria
+    part_of: cal.1967-02-14.nigeria-5
+    c: 'Katzenbach: agrees force would break Nigeria; rather than demand notice, say the U.S. would be gravely concerned for its nationals, whose removal to safety would be imperative; word the recognition point as before; pressure on the companies and ports needs study and talk with Britain; wants Mathews''s further views before London is told to explore it.'
+    n: '[FRUS 1964–68, XXIV, doc. 372](https://history.state.gov/historicaldocuments/frus1964-68v24/d372) (paras. 5-7). Made public: FRUS 1964–68, XXIV (1999). Names: Katzenbach, Mathews.'
+    tags: [name:katzenbach-nicholas, name:mathews-elbert-g]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.nigeria-4
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-14.japan-and-korea-normalization
+    when: Feb. 14
+    date: '1967-02-14'
+    place: tokyo
+    thread: japan-and-korea-normalization
+    also: [japan, korea]
+    follows:
+      - cal.1966-12-18.japan-and-korea-normalization
+    c: 'Tokyo''s embassy: in a year private contact and understanding have much broadened and deepened, though Koreans in Japan stay unpopular and Japanese coverage and study of Korea modest; official problems are mostly solved, with strain; development and attitudes to Communism differ; the trade gap favors Japan, Korea''s bid for more imports and concessions moderately successful; the two may still work together on Asian development and Korea''s U.N. place.'
+    n: '[FRUS 1964–68, XXIX, pt. 1, doc. 369](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d369). Drafted by Armstrong; only the summary printed. Imports sought include laver and cuttlefish. Made public: FRUS 1964–68, XXIX, pt. 1 (2000). See [[cal.1966-12-18.japan-and-korea-normalization]].'
+  - id: cal.1967-02-14.latin-america-nicaragua
+    when: Feb. 14
+    date: '1967-02-14'
+    place: managua
+    thread: latin-america-nicaragua
+    follows:
+      - cal.1967-01-22.latin-america-nicaragua-3
+      - cal.1967-02-11.latin-america-nicaragua
+    c: 'General Somoza, sounding U.S. attitudes, lunches alone with Brown: he tried to show correspondents Nicaragua, but they lambast his family as a cruel dynasty, Newsweek too; State should teach them history. Agüero, not said to be Communist, sought U.S. intervention by the Jan. 22 coup try, Communists using him to plot the capital''s destruction; the Jan. 23 Gran Hotel evacuation encouraged him and Chamorro, and the Jan. 25 fracas gave cause to jail Chamorro.'
+    n: '[FRUS 1964–68, XXXI, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v31/d96) (paras. 1-3). The memorandum of conversation went by pouch. Made public: FRUS 1964–68, XXXI (2004). To check: airgram A-220 from Managua, Feb. 18, 1967 (cited by FRUS 1964–68, XXXI, doc. 96 n.2). Names: Somoza, Brown, Agüero, Chamorro.'
+    tags: [name:somoza-debayle-anastasio, name:brown-aaron-s, name:aguero-rocha-fernando-bernabe, name:chamorro-cardenal-pedro-joaquin]
+  - id: cal.1967-02-14.latin-america-nicaragua-2
+    when: Feb. 14
+    date: '1967-02-14'
+    place: managua
+    thread: latin-america-nicaragua
+    also: [latin-america]
+    part_of: cal.1967-02-14.latin-america-nicaragua
+    c: 'Somoza: the conservatives keep sniping at a free election and run down their own country, hurting investment as much for them as for Liberals; rich conservatives will not like paying taxes, which he will make them do, proving Nicaragua loyal to the Alliance for Progress; its possibilities are tremendous if he has a chance.'
+    n: '[FRUS 1964–68, XXXI, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v31/d96) (para. 4). Made public: FRUS 1964–68, XXXI (2004). Names: Somoza.'
+    tags: [name:somoza-debayle-anastasio]
+  - id: cal.1967-02-14.latin-america-nicaragua-3
+    when: Feb. 14
+    date: '1967-02-14'
+    place: managua
+    thread: latin-america-nicaragua
+    part_of: cal.1967-02-14.latin-america-nicaragua
+    c: Brown tells Somoza the adverse image will die hard, only deeds persuading; criticism of the evacuation comes from both sides, which Somoza grants, others not; urges calm and compromise; tries to sound friendly, hoping Nicaragua thrives. Somoza, doing most of the talking, wary for change in their old relationship, seeks almost desperately, with little humility, the understanding of his best friends the Americans.
+    n: '[FRUS 1964–68, XXXI, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v31/d96) (paras. 2-4 and comment). Made public: FRUS 1964–68, XXXI (2004). Names: Brown, Somoza.'
+    tags: [name:brown-aaron-s, name:somoza-debayle-anastasio]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-14.latin-america-nicaragua-2
+        from: frus-1967-02-4-sonnet
+  - id: cal.1967-02-13.war-opposition
+    when: Feb. 14
+    date: '1967-02-14'
+    time: 1967-02-14T16:00Z
+    place: washington
+    thread: war-opposition
+    also: [testing]
+    c: 'Four scientists bring the White House, to Hornig and Adrian Fisher at 11 a.m., a petition against weakening the restraints on chemical and biological weapons, faulting U.S. use in Vietnam of "non-lethal" antipersonnel chemicals and crop herbicides, signed by over 5,000 scientists and physicians, 127 of the National Academy among them: a White House study of chemical and biological weapons policy; an end to antipersonnel and anticrop chemical weapons in Vietnam; a declared U.S. intention not to initiate chemical or biological use. The covering letter praises U.S. support of the Assembly resolution on the Geneva Protocol and urges accession. The group plans to discuss it with the press at 2 p.m.'
+    n: '[FRUS 1964–68, X, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v10/d170) (Hornig''s memorandum: the delivery, its hour and contents); [[w.zaroulis-who-spoke-up]], 103 (four scientists; the White House; the study and the end). The FRUS record dates the delivery Feb. 14. Made public: FRUS 1964–68, X (2001). To check: New York Times, Feb. 15, 1967, 1, 16 (cited by FRUS 1964–68, X, doc. 170 n.2). Names: Hornig, Fisher. Check: Zaroulis gives Feb. 13.'
+    src:
+      c: 0ee0bdb1
+      rows:
+        - 'w.zaroulis-who-spoke-up 103: all'
+    tags: [name:hornig-donald-f, name:fisher-adrian-s]
   - id: cal.1967-02-15.vietnam
     when: Feb. 15
     date: '1967-02-15'
@@ -6586,6 +7393,58 @@ entries:
     thread: latin-america
     c: The Third Special Inter-American Conference sits in Buenos Aires, Feb. 15–27.
     n: '[FRUS 1964–68, XXXI, doc. 45](https://history.state.gov/historicaldocuments/frus1964-68v31/d45) (n.2). Made public: FRUS 1964–68, XXXI (2004).'
+  - id: cal.1967-02-15.vietnam-sunflower
+    when: Feb. 15
+    date: '1967-02-15'
+    place: saigon
+    thread: vietnam-sunflower
+    also: [vietnam-saigon]
+    follows:
+      - cal.1967-02-13.vietnam-sunflower-2
+    c: 'Lodge: letting Kỳ know of London was "unquestionably wise"; tell the government of South Vietnam ahead what the United States plans, lest, with a strong sense of fatalism, it become "capable of desperate action" if left out.'
+    n: '[FRUS 1964–68, V, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v05/d75) n.4. Made public: FRUS 1964–68, V (2002). To check: telegram 18022 from Saigon, Feb. 15, 1967 (cited by FRUS 1964–68, V, doc. 75 n.4). See [[cal.1967-02-13.vietnam-sunflower-2]]. Names: Lodge, Nguyễn Cao Kỳ.'
+    tags: [name:lodge-henry-cabot, name:nguyen-cao-ky]
+  - id: cal.1967-02-15.israel
+    when: Feb. 15
+    date: '1967-02-15'
+    thread: israel
+    c: Bunker writes a memorandum on the Israeli desalting project's economic and engineering aspects, sent to Rostow with a letter of Feb. 17.
+    n: '[FRUS 1964–68, XVIII, doc. 389](https://history.state.gov/historicaldocuments/frus1964-68v18/d389) n.4. Made public: FRUS 1964–68, XVIII (2000). To check: the memorandum, with Bunker to Rostow, Feb. 17, 1967, Subject File, Desalting Projects, Vol. II, LBJ Library (cited by FRUS 1964–68, XVIII, doc. 389 n.4). Names: Bunker, Rostow.'
+    tags: [name:bunker-ellsworth, name:rostow-walt-w]
+  - id: cal.1967-02-15.war-opposition-2
+    when: Feb. 15
+    date: '1967-02-15'
+    place: new-york-city
+    thread: war-opposition
+    also: [press-and-broadcasting]
+    follows:
+      - cal.1967-02-13.war-opposition
+    c: The New York Times summarizes the scientists' petition at length and reports their press conference.
+    n: '[FRUS 1964–68, X, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v10/d170) nn.2-3. Made public: FRUS 1964–68, X (2001). To check: New York Times, Feb. 15, 1967, 1, 16 (cited by FRUS 1964–68, X, doc. 170 n.2). See [[cal.1967-02-13.war-opposition]].'
+  - id: cal.1967-02-15.nigeria
+    when: Feb. 15
+    date: '1967-02-15'
+    place: lagos
+    thread: nigeria
+    follows:
+      - cal.1967-02-14.nigeria-5
+    c: 'Mathews: no Nigerian would be trusted in the East as intermediary.'
+    n: '[FRUS 1964–68, XXIV, doc. 372](https://history.state.gov/historicaldocuments/frus1964-68v24/d372) n.3. Made public: FRUS 1964–68, XXIV (1999). To check: telegram 6190 from Lagos, Feb. 15, 1967 (cited by FRUS 1964–68, XXIV, doc. 372 n.3). See [[cal.1967-02-14.nigeria-5]]. Names: Mathews.'
+    tags: [name:mathews-elbert-g]
+  - id: cal.1967-02-15.latin-america-nicaragua
+    when: Feb. 15
+    date: '1967-02-15'
+    place: managua
+    thread: latin-america-nicaragua
+    c: Managua reports that General Somoza plans to visit the United States in March.
+    n: '[FRUS 1964–68, XXXI, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v31/d96) n.4. Made public: FRUS 1964–68, XXXI (2004). To check: telegram 1312 from Managua, Feb. 15, 1967 (cited by FRUS 1964–68, XXXI, doc. 96 n.4). Names: Somoza.'
+    tags: [name:somoza-debayle-anastasio]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-02-15.vietnam
+          - cal.1967-02-15.vietnam-sunflower
+        from: frus-1967-02-4-sonnet
   - id: cal.1967-02-16.consumers
     when: Feb. 16
     date: '1967-02-16'
@@ -6884,6 +7743,16 @@ entries:
     thread: latin-america
     c: The Eleventh Meeting of Consultation of Ministers of Foreign Affairs of the American Republics sits in Buenos Aires, Feb. 16–26.
     n: '[FRUS 1964–68, XXXI, doc. 45](https://history.state.gov/historicaldocuments/frus1964-68v31/d45) (n.2). Made public: FRUS 1964–68, XXXI (2004).'
+  - id: cal.1967-02-16.latin-america-nicaragua
+    when: Feb. 16
+    date: '1967-02-16'
+    place: washington
+    thread: latin-america-nicaragua
+    follows:
+      - cal.1967-02-15.latin-america-nicaragua
+    c: 'State tells Managua to discourage the visit: those Somoza would expect to see in the Department will be out of the country.'
+    n: '[FRUS 1964–68, XXXI, doc. 96](https://history.state.gov/historicaldocuments/frus1964-68v31/d96) n.4. Made public: FRUS 1964–68, XXXI (2004). To check: telegram 138358 to Managua, Feb. 16, 1967 (cited by FRUS 1964–68, XXXI, doc. 96 n.4). Names: Somoza. Check: the place.'
+    tags: [name:somoza-debayle-anastasio]
   - id: cal.1967-02-17.assassination
     when: Feb. 17
     date: '1967-02-17'
@@ -7453,6 +8322,16 @@ entries:
     c: 'Lodge to State: no move to popular government without a political stability resting largely on the military; Kỳ and Thiệu on rival tickets "could be a disaster," so Kỳ''s government-sponsored slate by consensus is more attractive; Hương the only civilian candidate taken seriously, and Lodge doubts Kỳ will back him.'
     n: '[FRUS 1964–68, V, doc. 44](https://history.state.gov/historicaldocuments/frus1964-68v05/d44) (n.3). Made public: FRUS 1964–68, V (2002). To check: Telegram 18354 from Saigon, Feb. 18, 1967 (cited by FRUS 1964–68, V, doc. 44 n.3). See [[cal.1967-02-09.vietnam-elections]]. Names: Lodge, Kỳ, Thiệu, Hương.'
     tags: [name:lodge-henry-cabot, name:nguyen-cao-ky, name:nguyen-van-thieu, name:tran-van-huong]
+  - id: cal.1967-02-18.congo
+    when: By Feb. 18
+    date: '1967-02-18'
+    place: leopoldville
+    thread: congo
+    follows:
+      - cal.1967-02-13.congo
+    c: Blake gives Mobutu the substance of the answer to Pons; Mobutu is obviously pleased.
+    n: '[FRUS 1964–68, XXIII, doc. 490](https://history.state.gov/historicaldocuments/frus1964-68v23/d490) n.3. Made public: FRUS 1964–68, XXIII (2013). To check: telegram 5314 from Kinshasa, Feb. 18, 1967 (cited by FRUS 1964–68, XXIII, doc. 490 n.3). See [[cal.1967-02-13.congo]]. Names: Blake, Mobutu, Pons. Check: the day.'
+    tags: [name:blake-robert-o, name:mobutu-joseph-d, name:mike-pons]
   - id: cal.1967-02-19.elections-1968
     when: Feb. 19
     date: '1967-02-19'
