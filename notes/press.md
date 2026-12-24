@@ -208,3 +208,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1967-06 | *The New York Times* | article, about June 25-26 | the United States resuming aid to Israel (McCone's account, June 29) | FRUS 1964-68, XXXIV, doc. 252, para. 16 | frus-1967-06-15
 1967-06 | *Borba* (Belgrade) | article, after June 19 (day not given; Belgrade telegram of June 23) | Milenkovic: Cairo sees only talks and "crucial concessions" can win back the ground | FRUS 1964-68, XIX, doc. 339 | frus-1967-07-1
 1967-07-04 | (U.S. papers not named) | news reports | Lebanon admitting U.S. tourists whose passports are not valid there | FRUS 1964-68, XIX, doc. 341 | frus-1967-07-1
+1967-07-13 | (papers not named) | reports, by July 13 | the West German defense budget and troop cuts | FRUS 1964-68, XV, doc. 220 | frus-1967-07-4
+1967-07-13 | (papers not named) | stories, by July 13 | that the United States did not consult on the aircraft rotation | FRUS 1964-68, XV, doc. 220 | frus-1967-07-4
+1967-07-13 | (papers of various parts of the world, not named) | much published, by July 13 | Britain's long-term intentions east of Suez (Wilson's account) | FRUS 1964-68, XII, doc. 273 | frus-1967-07-4

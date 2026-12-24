@@ -10,7 +10,7 @@ The calendar cited none of the 15 documents before. Cites added to entries alrea
 
 ## Patch
 
-`inbox/2026-12-23-frus-1967-07-9-sonnet.yaml`. No new thread, no new place. Witnesses: `inbox/witnesses/2026-12-23-frus-1967-07-9-sonnet.yaml`. People rows appended to `sources/people.yaml`: jack-rosenthal, bill-pittman, lesley-glass. Henry Ruth is tagged ruth-henry-s-jr, the register's form.
+`inbox/2026-12-23-frus-1967-07-9-sonnet.yaml`. No new thread, no new place. Witnesses: `inbox/witnesses/2026-12-23-frus-1967-07-9-sonnet.yaml`. People rows appended to `sources/people.yaml`: jack-rosenthal, bill-pittman, lesley-glass (the last is to come out: Sir Lesley Glass of the British mission is tagged leslie-charles-glass, the register's row; merger). Henry Ruth is tagged ruth-henry-s-jr, the register's form.
 
 ## Passed over
 

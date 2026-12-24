@@ -5926,3 +5926,30 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The peak of "80 per month last fall" for Aden incidents (XXI doc. 99) sits oddly beside 376 in April.
 - The CINCPAC telegram's time group (200137Z) is July 19 in Honolulu; the volume says July 20.
 - "Rashad" (XXI doc. 454) is taken as Rashad Pharaon.
+
+## FRUS of July 11-12, 1967 (frus-1967-07-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-3-sonnet.md)
+
+- Unprinted records named in the footnotes are registered as witnesses not read.
+- The Bunker Papers, pp. 78-85, print telegram 893 (V, 237) in full, with the passage FRUS omits.
+- Printed FRUS documents named and not on this list: V, 224 and 232; XVI, 294; XIX, 344.
+- UN documents A/L.528 and revisions; the Weekly Digest of the Soviet Press, July 26, 1967, p. 20.
+- XVI, 295 dates the TASS statement on Cyprus July 4; its footnote 2 says July 5.
+- XIX, 349 is dated July 12, 1200Z, but was received July 11; the volume says the date is wrong.
+- V, 237: the day of the luncheon for Katzenbach and of Minh's supporters' request.
+- Who "Safran" is (XIX, 349); the Congolese Interior Minister's name (XXIII, 521).
+- The places of several acts the documents leave unplaced (marked "Check: the place").
+
+## FRUS of July 13-15, 1967 (frus-1967-07-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-4-sonnet.md)
+
+- Unprinted records named in the footnotes are registered as witnesses: among them Johnson's message of July 6 to Wilson (XII doc. 273 n.2; cal.1967-07-06.middle-east-six-day-war-aftermath-4), Watson's letter of June 14 to Kohler (XIII doc. 260 n.2, not found; cal.1967-06-14.europe-and-the-alliance-4), State 4217 (XIX doc. 359 n.3, not found; cal.1967-07-10.middle-east-six-day-war-aftermath-8).
+- XIX doc. 361, sections II-VII of the CIA memorandum, and the appendices to JCSM-397-67 (XXIV doc. 338): not printed.
+- Department of State Bulletin, July 31, 1967, 148-151: the statement on Jerusalem, Resolution 2254 and Goldberg's statement of July 14 (cal.1967-07-14.middle-east).
+- Which Prime Minister negotiates through U.N. agencies (XIX doc. 367; cal.1967-07-15.middle-east-six-day-war-aftermath-4).
+- Tom Johnson's notes of the July 13 NSC meeting, not read (XXIV doc. 225 n.1; cal.1967-07-13.africa).
+
+## FRUS of July 16-18, 1967 (frus-1967-07-5, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-5-sonnet.md)
+
+- The notes the documents cite and do not print are registered as witnesses not read: Tripoli telegram 185, USUN circular 242, Embtel 523 from Bonn, London telegram 496, Bundy to the President of July 17, Katzenbach to Humphrey of July 26, the transmittals of Hoopes and Holmes, the Rostow-Rusk call record and Rostow to the President of July 20; with Ankara telegrams 216 and 290 and Wriggins to Rostow and Bundy of July 16.
+- XIX doc. 370 n.2, the Jordan Scenario paper, not found.
+- XXVIII doc. 299 n.2, State 208755 (Kirnassovsky's remark), not found.
+- Checks left open are on the entries: the White Paper's release, the day of the House committee vote on Adair's amendment, the garbled name in XIX doc. 375, the Ambassadors not named in XIX docs. 370 and 371.

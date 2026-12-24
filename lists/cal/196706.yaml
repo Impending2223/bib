@@ -3677,6 +3677,15 @@ entries:
     c: The Foreign Broadcast Information Service's Mediterranean bureau, monitoring Israel Radio, flashes the outbreak of war, which the draft briefing puts at 2:05 a.m. Washington time, 20 minutes ahead of the news agencies and 50 ahead of the first official report.
     n: '[FRUS 1964–68, XIX, doc. 297](https://history.state.gov/historicaldocuments/frus1964-68v19/d297) (the recounting). Made public: FRUS 1964–68, XIX (2004).'
     time_zone: America/New_York
+  - id: cal.1967-06-05.middle-east-six-day-war-51
+    when: June 5
+    date: '1967-06-05'
+    place: jerusalem
+    thread: middle-east-six-day-war
+    also: [israel]
+    c: 'Eshkol writes to Johnson on the war''s first day: "the hour of danger can also be an hour of opportunity."'
+    n: '[FRUS 1964–68, XIX, doc. 396](https://history.state.gov/historicaldocuments/frus1964-68v19/d396) (para. 9). Quoted by Rusk, July 29. Made public: FRUS 1964–68, XIX (2004). Names: Eshkol, Johnson. Check: the letter and its hour. Check: the place.'
+    tags: [name:eshkol-levi, name:johnson-lyndon-b]
   - id: cal.1967-06-06.middle-east
     when: June 6
     date: '1967-06-06'
@@ -18669,16 +18678,17 @@ entries:
     date: '1967-06-25'
     time: 1967-06-26T01:44Z
     thread: cuba
-    also: [soviet-union, latin-america, middle-east-six-day-war-aftermath]
+    also: [soviet-union, latin-america, middle-east-six-day-war-aftermath, middle-east]
     follows:
       - cal.1967-06-25.latin-america
-    c: 'Johnson to Eisenhower by telephone, 9:44 p.m.: he told Kosygin of "6 or 7 hot spots" with Soviet equipment and Castro-trained people, in Venezuela, the Dominican Republic, Haiti, Bolivia and elsewhere, very serious, so that "we" would have to act and the OAS would. Kosygin, he says, could not comment now but, leaving for Cuba tomorrow, would bear it in mind; he acted a little upset with Castro, though he did not say so.{1} Eisenhower repeats what he told Thompson: two things must be settled before even a modus operandi in the Middle East, "these waters" and "these refugees"; he suggests a corporation the United States owns 51 percent of, the rest sold to bankers around the world. Johnson, noncommittal, says Kosygin had no response.{2}'
-    n: '[FRUS 1964–68, XXXIV, doc. 164](https://history.state.gov/historicaldocuments/frus1964-68v34/d164) (n.2). [FRUS 1964–68, XXXI, doc. 60](https://history.state.gov/historicaldocuments/frus1964-68v31/d60). Made public: FRUS 1964–68, XXXI (2004). To check: recording, LBJ Library, Tape F67.13 (cited by FRUS 1964–68, XXXI, doc. 60). See [[cal.1967-06-23.soviet-union]]. Names: Johnson, Eisenhower, Kosygin, Castro.'
+    c: 'Johnson to Eisenhower by telephone, 9:44 p.m.: he told Kosygin of "6 or 7 hot spots" with Soviet equipment and Castro-trained people, in Venezuela, the Dominican Republic, Haiti, Bolivia and elsewhere, very serious, so that "we" would have to act and the OAS would. Kosygin, he says, could not comment now but, leaving for Cuba tomorrow, would bear it in mind; he acted a little upset with Castro, though he did not say so.{1} Eisenhower repeats what he told Thompson: two things must be settled before even a modus operandi in the Middle East, "these waters" and "these refugees"; he suggests a corporation the United States owns 51 percent of, the rest sold to bankers around the world. Johnson, noncommittal, says Kosygin had no response.{2} He also assures Eisenhower the administration is considering a variety of water programs for the Middle East.{3}'
+    n: 'Editorial Note, [FRUS 1964–68, XXXIV, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v34/d168). [FRUS 1964–68, XXXIV, doc. 164](https://history.state.gov/historicaldocuments/frus1964-68v34/d164) (n.2). [FRUS 1964–68, XXXI, doc. 60](https://history.state.gov/historicaldocuments/frus1964-68v31/d60). Made public: FRUS 1964–68, XXXI (2004). To check: recording, LBJ Library, Tape F67.13 (cited by FRUS 1964–68, XXXI, doc. 60). See [[cal.1967-06-23.soviet-union]]. Names: Johnson, Eisenhower, Kosygin, Castro.'
     src:
-      c: a0d33e57
+      c: 6308ffb6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d60: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d164: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d168: 3'
     tags: [name:johnson-lyndon-b, name:eisenhower-dwight-d, name:kosygin-aleksei, name:castro-fidel]
   - id: cal.1967-06-25.soviet-union-5
     when: June 25
@@ -19182,13 +19192,6 @@ entries:
     thread: nigeria
     c: State, by circular, notes the wish to continue existing aid programs in all parts of Nigeria and discusses how.
     n: '[FRUS 1964–68, XXIV, doc. 391](https://history.state.gov/historicaldocuments/frus1964-68v24/d391) (n.2). Made public: FRUS 1964–68, XXIV (1999). To check: Circular telegram 216694, June 26, 1967, AID (US) BIAFRA (cited by FRUS 1964–68, XXIV, doc. 391 n.2).'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-06-26.vietnam-elections-2
-          - cal.1967-06-26.middle-east-six-day-war-aftermath
-          - cal.1967-06-26.middle-east-six-day-war-aftermath-2
-        from: frus-1967-07-6-sonnet
   - id: cal.1967-06-27.school-aid
     when: June 27–29
     date: '1967-06-27'
@@ -22947,7 +22950,7 @@ entries:
     follows:
       - cal.1967-06-27.middle-east-six-day-war-aftermath-10
     c: 'Walt Rostow asks Johnson, at the LBJ Ranch, to decide that day on three items for fiscal 1967 money: a C-130 and a $9.9 million weapons maintenance program for Saudi Arabia and $14 million in credit for Morocco. All military aid to Israel is suspended until he decides; Evron asked, but after Israel''s move on Jerusalem "you may be in no hurry." Johnson approves the three.{1} These are the actions the Control Group''s June 21 memorandum to the Special Committee described, the Moroccan credit, arranged between Johnson and King Hassan, to be negotiated and programmed. McNamara sees Bundy''s record of the approval July 13.{2}'
-    n: '[FRUS 1964–68, XXI, doc. 298](https://history.state.gov/historicaldocuments/frus1964-68v21/d298) (Bundy to the Special Committee, July 11). [FRUS 1964–68, XIX, doc. 330](https://history.state.gov/historicaldocuments/frus1964-68v19/d330) (n.4). Made public: FRUS 1964–68, XIX (2004). To check: Rostow to Johnson, June 30, NSF, NSC Special Committee Files, Arms Limits (cited by FRUS 1964–68, XIX, doc. 330 n.4). Names: Walt Rostow, Johnson, Evron, Hassan, McNamara, Bundy. Check: the day of Johnson''s approval, noted by Jim Jones on Rostow''s message.'
+    n: '[FRUS 1964–68, XXI, doc. 298](https://history.state.gov/historicaldocuments/frus1964-68v21/d298) (Bundy to the Special Committee, July 11). [FRUS 1964–68, XIX, doc. 330](https://history.state.gov/historicaldocuments/frus1964-68v19/d330) (n.4). Made public: FRUS 1964–68, XIX (2004). To check: Rostow to Johnson, June 30, NSF, NSC Special Committee Files, Arms Limits (cited by FRUS 1964–68, XIX, doc. 330 n.4). Names: Walt Rostow, Johnson, Evron, Hassan, McNamara, Bundy. Jim Jones noted the approval on Rostow''s message.'
     src:
       c: 491c344e
       rows:
