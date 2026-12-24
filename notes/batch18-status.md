@@ -21,7 +21,7 @@ b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-
 b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | merged Dec. 24 (145 added)
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | merged Dec. 24 (92 added); cited by chapter and note
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 376-488 merged Dec. 24 (60 added); left: 489-508, the notes from ch. 8 n. 12, then -2
-b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: to 264 read (13 adds, 59 cites), to merge; left: 265-386
+b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: 207-264 merged Dec. 24 (27 added); left: 265-386
 b18-price | `w.price-with-nixon` | 1-66, and the rest searched | 18 | stopped at the start, Dec. 24; nothing entered
 (Dec. 24, the owner: finish the merging of what is read, and only that; no reading until they say.)
 then | Klein, Safire, Garment, Whalen | to the inauguration | |

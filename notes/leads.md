@@ -5773,3 +5773,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Macmillan's comparison of the Kennedys to a medieval Italian clan taking over a town (421): the book gives no date; look for it in Macmillan's diaries or Horne.
 - Black, 405, 424: the glosses written rest on the book's judgments; 443 on Kennedy and Warren joking cites note 70, not followed.
 - cal.1966-10-12.republican-party: Eisenhower's letter to Robinson itself (Eisenhower Library).
+
+## Wicker, *One of Us*, pp. 207-264 (b18-wicker-1, merged Dec. 24, 2026; notes/book-checks/wicker-one-of-us.md)
+
+- cal.1960-09-27.elections-1960-debates-3: Wicker (229) puts himself with Lodge in New York at the first debate; Gellman and Ambrose put Lodge in Texas. Look: *New York Times*, Sept. 27, 1960.
+- cal.1960.elections-1960-nixon-61: Stewart Alsop, *Nixon and Rockefeller* (1960), 148-49, 192-97, not held; no card.
+- cal.1969-02-03.soviet-union: the President's Handwriting File, box 1, Feb. 3, 1969 (Nixon Records Center).
+- Sources: William Ewald, *Eisenhower the President* (1981), cited by Wicker's chapter at notes 9, 21, 22, 25, 36; no card.
