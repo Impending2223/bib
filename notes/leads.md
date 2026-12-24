@@ -5859,3 +5859,19 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XIX doc. 301 is part 2 of 3 of the Rusk-Dobrynin talk of June 16; parts 1 and 3 are not in this list.
 - XIX doc. 304 n.2: SecDef telegram 7852, June 15, not found.
 - XXXI doc. 438: whether Anderson met the Panamanians on June 19, and when Rostow telephoned him after June 17.
+
+## FRUS of June 21-22, 1967 (frus-1967-06-12, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-12-sonnet.md)
+
+- Records named in the notes and not read are registered as witnesses (DIA memorandum of June 13, Paris 20454, USUN 5844 and 5848, State 213238 and 212867, Jidda 5319, 5467 and 5496, Tripoli 175, JCSM-780-66, Lang's memorandum, the Jan. 7, 1964 guidelines).
+- Rostow's covering memoranda to the President (FRUS V doc. 215 n.1; XIV doc. 226 n.2) and Denney's memorandum (XIX doc. 311 n.2): Johnson Library, unread.
+- cal.1967-06-21.vietnam-pacification: Pike, *The Bunker Papers*, 52-59, prints Bunker's eighth weekly telegram in full.
+- cal.1967-06-07.middle-east-six-day-war-4: June 6 or June 7 for the Special Committee's establishment (XIV doc. 222 n.1).
+
+## FRUS of June 17-20, 1967 (frus-1967-06-11, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-11-sonnet.md)
+
+- cal.1967-06-16.middle-east-six-day-war-aftermath-4 and cal.1967-06-16.soviet-union-5: the memoranda of the June 16 Rusk-Dobrynin and Thompson-Dobrynin talks, RG 59, POL 27 VIET S and POL 7 USSR (FRUS V doc. 206 n.2).
+- cal.1967-06-17.middle-east-dimona: the Control Group's second paper, "The Arms Supply Question and the UN", not printed (XIX doc. 305 n.1).
+- cal.1967-06-17.middle-east-dimona-6: XIX doc. 305, para. 6, "with substantial progress" as printed; check the original for "without".
+- cal.1967-06-17.middle-east-six-day-war-aftermath-4: who "Shamaz" is, and which foreign ministers Anderson's consensus means (XIX doc. 306).
+- cal.1967-06-17.middle-east-six-day-war: the Israeli court of inquiry's full translated record, and the spelling of Shimgar (XIX doc. 307).
+- cal.1967-05-25.trade and cal.1967-06-13.trade: telegrams 202165 (May 25) and 212564 (June 13) to Tokyo, read only as FRUS summarizes them (VIII docs. 365 n.5, 366 n.2).
