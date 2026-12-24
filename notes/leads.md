@@ -4684,3 +4684,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - FRUS XI, docs. 178 and 181, and XV, doc. 200 n.7 (Public Papers 1967, 210-12).
 - NSAM 338 (Revised), FRUS XXXIV, doc. 96; O'Connell's memorandum to the President, doc. 93 (not on this list).
 - Whether Saqqaf went to Kuwait on Feb. 21 (`cal.1967-02-18.middle-east-yemen-2`), and whether the Amsterdam meeting of Feb. 23-24 took place (`cal.1967-02-23.indonesia-2`).
+
+## FRUS documents of Mar. 1-5, 1967 (frus-1967-03-1, Dec. 24, 2026)
+
+- The day of Johnson's request to Rostow for a statement on no first use of chemical and biological weapons (X, docs. 154, 173; `cal.1967-03-10.testing`), and McNamara's response (X, doc. 178, not read; `cal.1967-03-17.testing`).
+- SNIE 11-10-67 itself (X, doc. 169; `cal.1967-02-14.testing-missile-talks-5`), its para. 27 here from doc. 172.
+- McGhee's analysis of relations with the Germans, which Rusk answers (XV, doc. 201, not read; `cal.1967-03-01.west-germany`).
+- The country of the Mar. 5 INR summary (XXIV, doc. 332; `cal.1967-03-05.africa`).
+- The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.

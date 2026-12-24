@@ -36,7 +36,7 @@ The rows above are the whole list. In XXXIII 174 the volume does not print a min
 
 ## Leads (C32)
 
-- Unread records named in the footnotes, each with a witness row: Saigon 21308, 22404 and 25837 and State 185018 (V 125, 129); Prague 1653, 1596 and 1393 (XVII 48); Warsaw 2366 and 2369 (XVII 127); Baghdad 1696 and 1719 (XXI 190); the Deputy Secretary's memorandum of Feb. 21 (XXIV 632); Rawalpindi 3489 and State 158121 (XXV 433); Jidda 4008, State 16551 and 165522, Cairo 5937 (XXI 431); the Evening Star of Mar. 28 and Caracas A-735 (XXXIV 285); AIDTO 2417 and AID PA 201 (XXXIV 286); State 168638 (XVI 266); Talbot's letters of Mar. 30 (XVI 265) and Mar. 31 (not found) (XVI 267); SNIE 98-67 (XXXI 49); Paris 14402, 14574 and 9137 (XIII 245); Schultze's memorandum of Apr. 3 (XXV 432).
+- Unread records named in the footnotes, each with a witness row: Saigon 22404 and 25837 and State 185018 (V 125, 129); Prague 1653, 1596 and 1393 (XVII 48); Warsaw 2366 and 2369 (XVII 127); Baghdad 1696 and 1719 (XXI 190); the Deputy Secretary's memorandum of Feb. 21 (XXIV 632); Rawalpindi 3489 and State 158121 (XXV 433); Jidda 4008, State 16551 and 165522, Cairo 5937 (XXI 431); the Evening Star of Mar. 28 and Caracas A-735 (XXXIV 285); AIDTO 2417 and AID PA 201 (XXXIV 286); State 168638 (XVI 266); Talbot's letter of Mar. 31 (not found) (XVI 267); SNIE 98-67 (XXXI 49); Paris 14402, 14574 and 9137 (XIII 245); Schultze's memorandum of Apr. 3 (XXV 432).
 - XXXIV 286: the day Title X was enacted is not given.
 - XXXIV 286: whether the six points come from the July 13, 1968 circular ("Ibid."): Check on `cal.1968-07-13.foreign-aid`.
 - V 130: no copy of the discussion of China, NATO, Cyprus and Iran, which the volume does not print; the Goodpaster memorandum is in Johnson Library, NSF, Name File, Eisenhower.
@@ -44,4 +44,4 @@ The rows above are the whole list. In XXXIII 174 the volume does not print a min
 
 ## Rows added to sources/people.yaml
 
-`hanh`, `hall`, `benjamin-h-oehlert-jr`, `bannerjee`.
+`hall`, `bannerjee` (`hanh` is `nguyen-huu-hanh` and `benjamin-h-oehlert-jr` is `oehlert-benjamin-h`: both rows out at the merge).
