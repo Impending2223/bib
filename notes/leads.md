@@ -4747,3 +4747,7 @@ Undated in the book, for another source:
 ### Unread pages
 
 - HSCA printed pp. 148-262 (the rest of section C4 on, hscab's span) and 286-374, with their notes (pp. 595 on for the latter). Later pages are with other runs.
+
+## Church Committee interim report, pp. 225-254 and 281-349 (church-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/church-sonnet.md)
+### Unread pages
+- The witness pass over the notes of pp. 225-254 and 281-349, beyond the rows the run's new words rest on (C30): not done; `./bib notes-coverage`. The reader's two other leads are already entered (`cal.1967.crime-and-hijacking-maheu`, `cal.1962-08-11.cuba`).
