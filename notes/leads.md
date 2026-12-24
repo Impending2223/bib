@@ -3877,3 +3877,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - cal.1961-06-17.testing: the U.S. aide-mémoire delivered at Moscow June 17, text in *Documents on Disarmament, 1961*, 189-195 (not read).
 - cal.1961-05-27.vietnam: Kennedy's May 29 letter to ambassadors and covering memorandum, *American Foreign Policy: Current Documents, 1961*, 1345-1347 (not read).
+
+## *Cankao xiaoxi*, Feb. 25-26, 1960 (patch `2026-12-23-ckxx-1960-02-25-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Koirala's visit (Feb. 25, p. 1): what came of it.
+- The names of the Somaliland premier and capital in the Yang Hsi-kun matter.
+- The Bolivia item (Feb. 25, p. 3) ends garbled in the copy; a page image would give the sentence.
+- Time and Tide's "Africa" is dated "Feb. 30" by the page.
+- Readings of several of the Taiwan motion's sponsors, of Kagawa, Anami and Hayashi, and of the Latin American visitors and the Libyan minister named in the Taipei dispatches.
+- The originals behind the paper's digests (*Canadian Tribune*, *Avenir*, *Dagong bao*, *Yomiuri*, *Nihon Keizai*, *Knjizevne novine*, *Borba*, *Politika*) were not read.
