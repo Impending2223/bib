@@ -2,6 +2,8 @@
 
 Drafted by the queue session, Dec. 23, 2026, at the owner's request. It would replace the last sentence of S2 [bc8d] ("Ask with the questionnaire tool, in plain words that stand on their own.").
 
+**On hold, Dec. 23, 2026.** The owner first tries one session that asks the other sessions' questions by questionnaire ("Questions for you (Bib 1968 series)"). The rules session drafts the rule after about five questions; the wording below stands ready if the trial fails.
+
 ## What a questionnaire does
 
 A questionnaire holds the session that asks it until the owner answers. In this session's record, the two of Dec. 22 held it for 12 minutes and for 6, and it did nothing in either time. No agents were running then, so the record does not show whether agents go on during a wait. Even if they do, the session cannot take up what they finish, start the next reader or merge. Claude Code's documentation says the same: a question stays open until it is answered. It has a setting that lets a question lapse after 1, 5 or 10 minutes, but not for sessions of every kind, and it does not say how cloud sessions stand.
