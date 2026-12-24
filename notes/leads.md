@@ -3918,3 +3918,20 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1961-06-24.testing`: the date of Galbraith's memorandum to the President on resuming tests (XXV, doc. 125 quotes it).
 - `cal.1961-06-30.cuba-2`: who "Joe" is, writer of the July 5 note to Hilsman (X-XII microfiche supp., doc. 266).
 - State circular 2042 (June 17), USUN 1275 (June 19) and 1304 (June 30) on the disarmament talks are in the VII-IX microfiche supplement: for that volume's reading.
+
+## FRUS, June 26-28, 1961 (patch `2026-12-22-frus-1961-06-8-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources not reached
+
+- FRUS 1961–63, XII, doc. 14: Parts II (political appreciation), III (Castro influence) and V (collective action) of Stevenson's report are not printed (Department of State, Central Files, 033.1100-ST): `cal.1961-06-27.latin-america-2`.
+- XVII, doc. 68: the eight-page discussion of NIE 36-61 (FRUS supplement): `cal.1961-06-27.egypt`.
+- XXII, doc. 36: the appended analysis of a Chinese nuclear capability (FRUS supplement): `cal.1961-06-26.china`.
+- XVII, doc. 69: the appendix to the Joint Chiefs' memorandum on Iran: `cal.1961-06-28.iran`.
+- XXIII, doc. 414: the telegram to Bangkok as sent (another reading list's document): `cal.1961-06-26.thailand`.
+- IX, doc. 301: the Commerce press release of June 22 (not found by FRUS); Polto 1758 of June 26, content not given: `cal.1961-06-22.trade-3`, `cal.1961-06-28.trade`.
+- *Newsweek*, July 3, 1961: `cal.1961-06.press-and-broadcasting`, `cal.1961-06-27.berlin-and-vienna-3`.
+
+### To check
+
+- That Thomas Liao is Liao Wenyi 廖文毅 (tagged `name:liao-wenyi` on that understanding; Wikipedia and Wikidata refused the lookup, rate limit): `cal.1961-06-26.taiwan-3`.
+- XXIV, doc. 121: which Johnson (besides McConaughy) Cottrell's paper went to: `cal.1961-06-26.laos-4`.
