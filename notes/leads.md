@@ -4750,3 +4750,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXX, doc. 251 n.2: the Freeman-Gaud memorandum on Taiwan, attached and not printed (`cal.1967-04-08.taiwan`).
 - XIII, doc. 246: the record read gives no place for the Nuclear Planning Group's meeting of Apr. 6-7 (`cal.1967-04-06.europe-and-the-alliance-6`).
 - The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+
+## FRUS documents of Apr. 22-26, 1967 (frus-1967-04-6, Dec. 24, 2026)
+
+- VIII, doc. 120 n.12: no record of Johnson's private talk with Kiesinger on Apr. 26 (`cal.1967-04-24.europe-and-the-alliance`).
+- XXVII, doc. 344 n.2: no record of the East Asia group's meeting with Ambassador Martin set for Apr. 27 (`cal.1967-04-26.thailand`).
+- V, doc. 148 n.3: FVS 14,196 and 14,920, on the run-off, not found (`cal.1967-04-26.vietnam-elections`).
+- VIII, doc. 120 n.7, XXVI, doc. 234 n.2 and XXVII, doc. 344 n.6: Fowler's letter to Colombo, Berger's letter of Mar. 31 and the Thai Working Group's report of Sept. 2, 1966, not found (`cal.1967-04-22.economy-3`, `cal.1967-03-31.indonesia`, `cal.1967-04-26.thailand-3`).
+- XXXII, doc. 313: the date of Rusk's talk with Carrillo Flores on Cuba, "many months ago", not given (`cal.1967-04-22.cuba`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.

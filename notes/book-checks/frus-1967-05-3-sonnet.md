@@ -10,7 +10,9 @@ No calendar entry cited any of the 28 documents before this patch, so there was 
 
 ## Patch
 
-`inbox/2026-12-23-frus-1967-05-3-sonnet.yaml`: 138 new entries, no new thread. FRUS sources and words are added to entries in the tree or in pending patches: cal.1967-04-20.south-africa, cal.1967-04-27.middle-east-yemen-6 (with a Check), cal.1967-05-07.vietnam-elections, cal.1967-05-09.vietnam, cal.1967-05-11.vietnam, cal.1967-05-12.vietnam-elections, cal.1967-03-17.europe-and-the-alliance, cal.1967-06-07.middle-east, cal.1967-04-11.latin-america-dominican-republic-5 and cal.1967-10-10.space.
+`inbox/2026-12-23-frus-1967-05-3-sonnet.yaml`: 134 new entries, no new thread. FRUS sources and words are added to entries in the tree or in pending patches: cal.1967-04-20.south-africa, cal.1967-04-27.middle-east-yemen-6 (with a Check), cal.1967-05-07.vietnam-elections, cal.1967-05-09.vietnam, cal.1967-05-11.vietnam, cal.1967-05-12.vietnam-elections, cal.1967-03-17.europe-and-the-alliance, cal.1967-06-07.middle-east, cal.1967-04-11.latin-america-dominican-republic-5 and cal.1967-10-10.space.
+
+At the merge four adds that told units already in the tree became words and cites on cal.1967-05-10.middle-east-yemen, cal.1967-05-17.middle-east-yemen, cal.1967-05-08.vietnam-elections, cal.1967-05-09.vietnam-elections-2 and cal.1967-05-10.vietnam-elections.
 
 Two drafted entries were dropped as already told in a pending patch (the South African aide-memoire of Apr. 20; the Yemen accusation of Apr. 27).
 

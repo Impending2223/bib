@@ -50,3 +50,5 @@ Made by reading each document again against its lines. Cross-references, source 
 ## Merger, prepared (Dec. 24, 2026)
 
 Changes to the patch, not yet merged: the Apr. 14 letter (VIII, doc. 120, n.6) and Heller's three hours (Attachment A) went as words onto `cal.1967-04-11.economy-gold` and `cal.1967-04-10.economy-gold` (the add of `cal.1967-04-14.economy` dropped; `cal.1967-04-22.economy-3` keeps Colombo and van Lennep); `cal.1967-04-25.trade`, `cal.1967-04-23.greece-2` and `cal.1967-04-25.indonesia` split, each a new `-6`; held keys retagged (Burin des Roziers, Valdés, Nolte, Powell, Masters, Widman); `also: defense-abm` on `cal.1967-04-24.soviet-union`.
+
+Merged Dec. 24, 2026: 36 duplicate flags, each pair read and kept as distinct; witnesses folded; people rows taken out: burin-des-rosiers, gabriel-valdez, richard-h-nolte, ed-masters, f-lisle-widman (richard-powell stays, tagged by a waiting patch of frus-1967-05-3).
