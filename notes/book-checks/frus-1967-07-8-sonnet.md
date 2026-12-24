@@ -6,7 +6,7 @@ Copy: the list's text of the FRUS documents (State Department online edition), o
 
 Documents: all 28 of `notes/frus-reading/1967-07-8.tsv` read with their footnotes, and each printed again beside its lines before handing in. Cites held up (C29): none; no tree entry cited these documents.
 
-New entries: 114. Additive ops: words added to `cal.1967.foreign-aid` (IX, doc. 139 n.4) and to `cal.1967-06-25.cuba` (XXXIV, doc. 168), which also gains the thread middle-east; a check on `cal.1967-07-29.congo` (XXIII, doc. 529 reports only feints at Bukavu).
+New entries: 114; the merger split four (IX, doc. 138; XXIX, pt. 1, doc. 123; XIX, doc. 393; XXX, doc. 274), 118. Additive ops: words added to `cal.1967.foreign-aid` (IX, doc. 139 n.4) and to `cal.1967-06-25.cuba` (XXXIV, doc. 168), which also gains the thread middle-east; a check on `cal.1967-07-29.congo` (XXIII, doc. 529 reports only feints at Bukavu).
 
 New people rows: `abdul-hamid-sharaf`, `do-phat-quang`, `drubi`, `edmund-de-rothschild`, `thomas-dunlap`.
 
@@ -18,8 +18,8 @@ New people rows: `abdul-hamid-sharaf`, `do-phat-quang`, `drubi`, `edmund-de-roth
 
 ## Passed over
 
-- Entered as words on an existing entry, not anew: the Bulletin summary (IX, doc. 139 n.4) and Johnson's June 25 words to Eisenhower (XXXIV, doc. 168), already entered.
-- Canada's statement on de Gaulle's speech and the visit itself (XII, doc. 76 n.2): already in the tree (July 23-26, France).
+- C10, entered as words on an existing entry, not anew: the Bulletin summary (IX, doc. 139 n.4) and Johnson's June 25 words to Eisenhower (XXXIV, doc. 168), already entered.
+- Canada's statement on de Gaulle's speech and the visit itself (XII, doc. 76 n.2): C10, already in the tree (July 23-26, France).
 - The Clifford-Taylor announcement of July 20 (XXIX, pt. 1, doc. 123 n.7): C10, already in the tree (cal.1967-07-22.vietnam).
 - Appointments and addresses of earlier date named as background (XXXIV, doc. 167 n.2; XXIV, doc. 91 n.2; XXIX, pt. 1, doc. 123 nn.5-6): C10, background to the document's act, each cited in its source.
 - Cross-references, "not found" and "not printed" footnotes, distribution lists: C10, no act of their own.

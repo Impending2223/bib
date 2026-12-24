@@ -4368,6 +4368,14 @@ entries:
       - 1965-06-15T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1965-06-15.intelligence
+    when: June 15
+    date: '1965-06-15'
+    place: washington
+    thread: intelligence
+    c: 'The Foreign Intelligence Advisory Board submits preliminary recommendations on the handling of intelligence information: training programs for agency personnel, an experimental inter-agency computer system storing intelligence open to distant users over secure circuits, and a broad study by outside experts under the Board and Hornig.'
+    n: '[FRUS 1964–68, XXXIII, doc. 268](https://history.state.gov/historicaldocuments/frus1964-68v33/d268) (n.2). Made public: FRUS 1964–68, XXXIII (2004). Names: Hornig. Check: the place.'
+    tags: [name:hornig-donald-f]
   - id: cal.1965-06-16.cities-and-housing
     when: June 16
     date: '1965-06-16'
@@ -9604,3 +9612,20 @@ entries:
     c: Wenwu no. 6 prints Guo Moruo's 郭沫若 article on the Wang and Xie epitaphs and the authenticity of the Lanting preface.
     n: '[[w.kang-sheng-nianpu]], 364. The issue number is the chronology''s: 《文物》1965年第6期 (364 n.1786). See [[cal.1965-04-10.china-propaganda]]. Names: Guo Moruo.'
     tags: [polity:prc, name:guo-moruo]
+  - id: cal.1965-06.intelligence
+    when: June
+    date: 1965-06
+    at: after 1965-06-15
+    place: washington
+    thread: intelligence
+    c: Johnson approves the Board's preliminary recommendations on handling intelligence information.
+    n: '[FRUS 1964–68, XXXIII, doc. 268](https://history.state.gov/historicaldocuments/frus1964-68v33/d268). Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson. Check: the day and the place.'
+    tags: [name:johnson-lyndon-b]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1965-06.desegregation-schools-milwaukee
+          - cal.1965-06.vietnam-force-levels
+          - cal.1965-06.program
+          - cal.1965-06.transition-and-staff
+        from: frus-1967-07-6-sonnet

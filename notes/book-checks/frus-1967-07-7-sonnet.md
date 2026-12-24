@@ -16,7 +16,7 @@ None of the 20 documents was cited in the calendar. One entry already in tells V
 
 ## People rows added
 
-husayn-bayumi, ali-murtopo (`sources/people.yaml`).
+husayn-bayumi (`sources/people.yaml`).
 
 ## Places added
 

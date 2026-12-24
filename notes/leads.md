@@ -5917,3 +5917,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXXIV, 256, n.4: the Harris poll on the war of June 1967, not found by FRUS (cal.1967-07-10.middle-east-six-day-war-aftermath-4).
 - XXVIII, 297, n.2: no other record of the July 8 briefing on Laos and Cambodia has been found (cal.1967-07-10.laos).
 - XXIII, 517, n.4: American Foreign Policy: Current Documents, 1967, 250, for the text of Resolution 239 (cal.1967-07-10.united-nations).
+
+## FRUS of July 22-25, 1967 (frus-1967-07-7, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-7-sonnet.md)
+
+- The telegrams and memoranda the footnotes cite and do not print are registered as witnesses not read and stand behind "To check:" on their entries.
+- *The New York Times*, July 22 (Eisenhower's circular) and about July 24 (the story on the Senators' testimony on Iran, which Meyer expects).
+- The record of a Johnson-Barbour talk of July 24 (XIX doc. 388 n.2: none found) and of the President's visit with Ginsburg and Feinberg of July 25 (XIX doc. 391: none found).
+- The peak of "80 per month last fall" for Aden incidents (XXI doc. 99) sits oddly beside 376 in April.
+- The CINCPAC telegram's time group (200137Z) is July 19 in Honolulu; the volume says July 20.
+- "Rashad" (XXI doc. 454) is taken as Rashad Pharaon.

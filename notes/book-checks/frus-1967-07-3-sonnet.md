@@ -34,7 +34,11 @@ None of the 22 was cited in the calendar before this run. Entries in the tree or
 
 - XVI, 295 dates the TASS statement on Cyprus July 4; its footnote 2 says July 5.
 - XIX, 349 is dated July 12, 1200Z, but was received July 11; the volume says the date is wrong.
-- XXIII, 521 has Kisangani unchanged at 11 a.m. July 12; `cal.1967-07-12.congo` has the mercenaries leaving that day.
+- Kisangani (settled at the merge): XXIII, 521 (11 a.m. Washington, July 12) has it unchanged; XXIII, 522 (4:30 p.m.) reports from Mobutu that the mercenaries fled by truck convoy at noon Washington time. No conflict: `cal.1967-07-12.congo` takes the hour (noon Washington, 16:00Z) and cites both.
 - V, 237: the day of the luncheon for Katzenbach and of Minh's supporters' request.
 - Who "Safran" is (XIX, 349); the Congolese Interior Minister's name (XXIII, 521).
 - The places of several acts the documents leave unplaced (marked "Check: the place").
+
+## At the merge (C29)
+
+Thắng's account to Lansdale (V, 237, para. 19) was already told from V, 232 (`cal.1967-07-06.vietnam-saigon`): it is a cite and words there, and the pending entry keeps the CIA report and Bunker's intention.

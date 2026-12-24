@@ -1,6 +1,6 @@
 # FRUS 1964-68, documents of July 13-15, 1967 (`notes/frus-reading/1967-07-4.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-07-4-sonnet.yaml`. Witnesses `inbox/witnesses/2026-12-23-frus-1967-07-4-sonnet.yaml`. New rows in `sources/people.yaml`: odinga, malacela, reddaway, adam-watson, marshall.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-07-4-sonnet.yaml`. Witnesses `inbox/witnesses/2026-12-23-frus-1967-07-4-sonnet.yaml`. New rows in `sources/people.yaml`: odinga, reddaway. (Malacela, Adam Watson and Marshall are tagged by the keys held: john-malecela, watson-john-hugh-adam, john-r-marshall.)
 
 ## The copy
 
@@ -12,7 +12,7 @@ All 30 documents whole, footnotes included, and each printed again beside its li
 
 ## Cites held up (C29)
 
-None of the 30 was found cited in the calendar for these acts. Entries in the tree or in pending patches that the documents bear on: `cal.1967-07-12.congo` (XXIV, 225 added as a primary), `cal.1967-07-06.vietnam-2` (XXVI, 237 n.2 added), `cal.1967-07-14.middle-east` (words and names added from XIX, 363 n.4; its vote of 99-0-18 differs from the footnote's 100-0-18, marked "Check"), `cal.1967-06.korea` (words added), and the pending Peru entry `cal.1967-07-10.latin-america-peru` (not told again).
+None of the 30 was found cited in the calendar for these acts. Entries in the tree or in pending patches that the documents bear on: `cal.1967-07-12.congo` (XXIV, 225 added as a primary), `cal.1967-07-06.vietnam-2` (XXVI, 237 n.2 added), `cal.1967-07-14.middle-east` (words and names added from XIX, 363 n.4; its vote of 99-0-18, the resolution's own, is kept; the footnote's 100-0-18 is given beside its cite), `cal.1967-06.korea` (words added), `cal.1967-07-06.indonesia-7` (words added from XXVI, 237: Suharto on the dikes and the North; the rest of his talk is told there from XXVI, 236), and the pending Peru entry `cal.1967-07-10.latin-america-peru` (not told again).
 
 ## Passed over (C10, C31)
 
