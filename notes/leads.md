@@ -5875,3 +5875,29 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1967-06-17.middle-east-six-day-war-aftermath-4: who "Shamaz" is, and which foreign ministers Anderson's consensus means (XIX doc. 306).
 - cal.1967-06-17.middle-east-six-day-war: the Israeli court of inquiry's full translated record, and the spelling of Shimgar (XIX doc. 307).
 - cal.1967-05-25.trade and cal.1967-06-13.trade: telegrams 202165 (May 25) and 212564 (June 13) to Tokyo, read only as FRUS summarizes them (VIII docs. 365 n.5, 366 n.2).
+
+## FRUS of June 23-28, 1967 (frus-1967-06-13, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-13-sonnet.md)
+
+- Unread records named in the footnotes, registered as witnesses: Cooper's memoranda of June 16 and 22; USUN telegram 5848; Jidda 5467 and 5495; Manila 12912; Bonn 15093; State 213850 and 214217; the CIA memorandum of June 14 on Bolivia; the Navy court's Proceedings on the *Liberty*; the recording of Johnson to Eisenhower, June 25.
+- Not found: Strauss's memorandum of July 31; Rusk's letter to Brandt.
+- Helms to Rostow (FRUS X doc. 182) is not declassified.
+
+## FRUS of June 27-28, 1967 (frus-1967-06-14, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-14-sonnet.md)
+
+- cal.1967-06-27.defense: the 14 annexes of IX doc. 344, XIX docs. 320-321, IX doc. 307 n.2 and the draft NSAM not read.
+- cal.1967-06-28.middle-east-yemen: Jidda telegrams 5520 and 5538 and State 214082 (XXI doc. 451 nn.3-5) cited, not summarized; unread.
+- cal.1967-06-27.jordan-6 and jordan-7: the Rostow and Bundy memoranda of June 27 on the Hussein visit, quoted in XIX doc. 329 n.2, unread in the originals.
+- cal.1967-06-28.vietnam-diplomacy-2: the memorandum of the Johnson-Bhumibol talk, June 27 (V doc. 221 n.2), unread.
+- cal.1967-06-27.indonesia-3: the memorandum of the Widjojo conversation, June 27 (XXVI doc. 235 n.4), unread.
+- cal.1967-06-27.oil-6: which Brunet spoke to the Embassy (XXXIV doc. 250).
+
+## FRUS of June 29-30, 1967 (frus-1967-06-15, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-15-sonnet.md)
+
+- V, 227, n.7: Bundy's two memoranda of June 29 on the Pell conversation are not printed; cal.1967-06-29.vietnam-congress.
+- V, 227, n.4: the INR briefing note of June 29 on Pham Binh, and the Indonesian talks opened May 25 (POL 27-14 VIET), not read.
+- XXVII, 350: the Clifford-Taylor report of Aug. 5 is printed in part in FRUS 1964-68, V, doc. 270 (cal.1967-08-05.vietnam); the Thai troops passage not compared.
+- XIX, 333: the day of Dayan's long press conference is to be found.
+- XXII, 214: the day of the Shah's recent visit to Ankara is to be found.
+- XXXIV, 252: the New York Times article on resumed aid to Israel (about June 25-26) and Wilson's explanation in Parliament not read.
+- XXIX pt. 2, 86, n.2: the transcript of the Aug. 22-23 Bonins discussion (POL 23 JAPAN-US) not read.
+- XXXIV, 253: whether Maziq put the oil-destinations policy to King Idris on June 27.

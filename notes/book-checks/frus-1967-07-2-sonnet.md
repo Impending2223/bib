@@ -21,7 +21,7 @@ The list was made by going through each document and its footnotes beside the li
 | Source notes of the documents | 1967 | drafting, clearance, approval, distribution, repeat and receipt lines | C9, the handling of the record (in the notes where useful) |
 | V, 234, heading | July 9 | Walt Rostow relays Komer's assessment to Johnson at the Ranch | C9, transmission (in the line of cal.1967-07-09.vietnam-program-5) |
 | XXIX pt. 2, 87, n.3 | June 27 | the memoranda of the May Tokyo talks are sent as attachments to airgram A-1738 | C9, transmission (in "To check:") |
-| XIX, 348, n.2 | June 19 | Kosygin's address to the General Assembly, an extract in print | already in the tree |
+| XIX, 348, n.2 | June 19 | Kosygin's address to the General Assembly, an extract in print | already in the tree (cal.1967-06-19.middle-east) |
 | XXVI, 236, n.9 | May 26, 1966 | Green's first private meeting with Suharto | already in the tree (cal.1966-05-26.indonesia) |
 
 ## Leads (C32)

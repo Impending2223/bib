@@ -970,19 +970,6 @@ ops:
       n: '[FRUS 1964–68, VIII, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v08/d132). Made public: FRUS 1964–68, VIII (1998). See [[cal.1967-07-04.economy-gold]].'
 - add:
     entry:
-      id: cal.1967-06-28.middle-east-six-day-war-aftermath-7
-      when: June 28
-      date: '1967-06-28'
-      thread: middle-east-six-day-war-aftermath
-      also:
-      - united-nations
-      - yugoslavia
-      - india
-      place: nyc
-      c: Yugoslavia and India submit to the General Assembly a draft calling on Israel to withdraw all forces at once to the pre-June 5 positions and asking the Security Council to examine all sides of the Middle East question; it does not name Jerusalem.
-      n: '[FRUS 1964–68, XIX, doc. 340](https://history.state.gov/historicaldocuments/frus1964-68v19/d340) (para. 2 and n.3). To check: U.N. doc. A/L.522/Rev.2 (cited by FRUS 1964–68, XIX, doc. 340 n.3). Check: the draft''s first text.'
-- add:
-    entry:
       id: cal.1967-06-30.middle-east-six-day-war-aftermath-2
       when: June 30
       date: '1967-06-30'
@@ -1989,23 +1976,14 @@ ops:
       - cuba
       - intelligence
       c: 'Walt Rostow meets Covey Oliver and others of the inter-agency group on Cuban subversion, and they examine whether Defense, CIA and AID police programs are adequate in the seven countries with active or potential insurgencies. They agree that Oliver will organize a group, probably those present, to watch Cuban insurgency trends, review countries and meet regularly and speed aid decisions, and first write each ambassador of the importance Johnson attaches to alertness to internal-security needs and reporting them in time. Also: the countries.'
-      n: '[FRUS 1964–68, XXXI, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v31/d61) (Walt Rostow to Johnson, July 6; "yesterday"). Made public: FRUS 1964–68, XXXI (2004). Names: Walt Rostow, Oliver, Johnson.'
+      n: '[FRUS 1964–68, XXXI, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v31/d61) (Walt Rostow to Johnson, July 6; "yesterday"). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1967-07-05.latin-america-bolivia-2]]; the hour and the White House Situation Room as [FRUS 1964–68, XXXI, doc. 166](https://history.state.gov/historicaldocuments/frus1964-68v31/d166) gives them for that meeting. Names: Walt Rostow, Oliver, Johnson.'
       tags:
       - name:rostow-walt-w
       - name:oliver-covey-t
       - name:johnson-lyndon-b
-- add:
-    entry:
-      id: cal.1967-07-05.latin-america-bolivia
-      when: July 5
-      date: '1967-07-05'
-      thread: latin-america-bolivia
-      part_of: cal.1967-07-05.latin-america
-      c: 'The group: Bolivia is the most serious problem, not for the guerrillas'' size but its weak security forces and fragile politics; given its limited capacity to absorb aid, press on training a second Ranger battalion with an intelligence unit, widen rural police aid and plan for when Barrientos can no longer control things.'
-      n: '[FRUS 1964–68, XXXI, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v31/d61) (the group''s conclusions). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1967-07-05.latin-america]]. Names: Barrientos, Oliver.'
-      tags:
-      - name:barrientos-ortuno-rene
-      - name:oliver-covey-t
+      place: washington
+      time: '1967-07-05T20:30:00Z'
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-07-05.latin-america-colombia
@@ -2193,3 +2171,21 @@ ops:
     - time_range
     - time_band
     - range_basis
+- add-words:
+    id: cal.1967-07-05.latin-america-bolivia-2
+    after: end
+    words: Walt Rostow reports to Johnson the next day that the group finds Bolivia its most serious problem, not for the guerrillas' size but for its weak security forces and fragile politics, its capacity to absorb aid limited.
+    text: '[FRUS 1964–68, XXXI, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v31/d61)'
+- add-words:
+    id: cal.1967-06-28.middle-east-six-day-war-aftermath-8
+    after: end
+    words: India joins Yugoslavia in it; as the Control Group describes the draft in early July, it calls on Israel to withdraw all forces at once to the pre-June 5 positions and asks the Security Council to examine all aspects of the Middle East question, without naming Jerusalem.
+    text: '[FRUS 1964–68, XIX, doc. 340](https://history.state.gov/historicaldocuments/frus1964-68v19/d340)'
+- also:
+    id: cal.1967-06-28.middle-east-six-day-war-aftermath-8
+    add:
+    - yugoslavia
+    - india
+- to-check:
+    id: cal.1967-06-28.middle-east-six-day-war-aftermath-8
+    add: U.N. doc. A/L.522/Rev.2 (cited by FRUS 1964–68, XIX, doc. 340 n.3)
