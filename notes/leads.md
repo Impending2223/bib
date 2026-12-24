@@ -5924,3 +5924,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### National
 - Behind "To check:" in the entries: the Saudi status report, NSAM 73 and Battle's memoranda of Sept. 28 and Oct. 9 (cal.1961-08-18.saudi-arabia to cal.1961-10-09.saudi-arabia); McGhee's paper (cal.1961-08-14.transition-and-staff); Bell's draft of Aug. 9 (cal.1961-08-09.transition-and-staff); McNamara to Lemnitzer, Aug. 1 (cal.1961-08-01.laos-3); Rostow's patrol-force memorandum (cal.1961-08-09.laos-2).
 - "World Opinion of Southeast Asia", State's undated statement (FRUS 1961-63, XXIV, doc. 159 n.3), not printed (cal.1961-08-11.laos-4).
+
+## FRUS documents of Aug. 12-16, 1961 (`notes/frus-reading/1961-08-5.tsv`; frus-1961-08-5-sonnet, merged Dec. 2026; notes/book-checks/frus-1961-08-5-sonnet.md)
+
+### Foreign
+- Murrow's telegram of about Aug. 14 to the White House (cal.1961-08-14.berlin-and-vienna-25, "Check"): no copy found; Cates, *The Ides of August*, 348-49; Dulles, *The Wall*, 68.
+- Cates, *The Ides of August*, 366-69 and 376-77, gives other accounts of the Bonn meeting of Aug. 14 and the Washington meeting of Aug. 15 (XIV 106 n.2, 113 n.2); not read.
+- Beam's full report of the 106th Warsaw meeting, airgram A-116 of Aug. 18 (cal.1961-08-15.china): Department of State, Central Files, 611.93/8-1861.
+- The body of Bonsal's paper on Morocco (cal.1961-08-14.morocco) is not printed: Central Files, 611.71/8-1461.
+- NIE 14.3/53-61, Aug. 15 (cal.1961-08-16.vietnam): conclusions in *United States-Vietnam Relations*, Book 11, 245-46; not read.
