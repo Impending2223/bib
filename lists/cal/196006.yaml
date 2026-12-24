@@ -5089,14 +5089,14 @@ entries:
     date: '1960-06-07'
     thread: elections-1960
     also: [opinion]
-    c: '*Congressional Quarterly* polls editors, 407 answering, on the strongest tickets: Johnson 43 percent (17 in April), Stevenson 30, Kennedy 21, Symington 5; for second place Kennedy 65; for the Republicans Nixon 76, Rockefeller 23; second place Rockefeller 38, Lodge 16.{1} Votes: Johnson 175, Stevenson 121, Kennedy 87, Symington 21; Kennedy 264 for second place; Nixon 309, Rockefeller 93; second place Rockefeller 153, Lodge 64, Nixon 42 (10 percent).{2}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1133–34; [[w.cq-weekly-report]], Apr. 1, 1960, 565. Names: Johnson, Stevenson, Kennedy, Symington, Nixon, Rockefeller, Lodge.'
+    c: 'CQ''s poll of editors, dated June 7, asks each: "Please give us your judgment on the two parties'' strongest possible tickets." 407 reply and choose Johnson–Kennedy and Nixon–Rockefeller; its earlier polls of editors were of April 1960, October 1959 and April 1959. CQ notes that the summit''s collapse and Kennedy''s wins in West Virginia on May 10 and Oregon on May 20 came after the April poll.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1133; [[w.cq-weekly-report]], Apr. 1, 1960, 565. Names: Johnson, Kennedy, Nixon, Rockefeller.'
     src:
-      c: '80645047'
+      c: 0d22385a
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1133–34: 1, 2'
+        - 'w.cq-weekly-report July 1, 1960, 1133: all'
         - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
-    tags: [name:johnson-lyndon-b, name:stevenson-adlai-e, name:kennedy-john-f, name:symington-stuart-s, name:nixon-richard-m, name:rockefeller-nelson, name:lodge-henry-cabot]
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1960-06-07.elections-1960-2-2
     when: June 7
     date: '1960-06-07'
@@ -5115,13 +5115,13 @@ entries:
     date: '1960-06-07'
     thread: elections-1960
     also: [opinion]
-    c: '*Congressional Quarterly* polls members of Congress, 220 answering: Johnson 54 percent, Kennedy 20, Stevenson 14, Symington 5; second place Kennedy 63; Republicans, Nixon 62, Rockefeller 28; second place Rockefeller 20, Lodge 15.{1} Votes: Johnson 118, Kennedy 45, Stevenson 31, Symington 10; Kennedy 138 for second place; Nixon 137, Rockefeller 62; second place Rockefeller 45, Lodge 33.{2}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1134–35. Names: Johnson, Kennedy, Stevenson, Symington, Nixon, Rockefeller, Lodge.'
+    c: CQ's poll of Members of Congress, dated June 7, asks all of them, anonymously, to "report their current judgment on the strongest possible tickets the political parties could nominate for the 1960 election," where its polls of January 1960, June 1959 and January 1959 asked each for his own party's ticket only; 220 reply and choose Johnson–Kennedy and Nixon–Rockefeller.
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1134. Names: Johnson, Kennedy, Nixon, Rockefeller. Check: CQ here dates the midyear poll of 1959 June; on Jan. 29 it dates it July ([[w.cq-weekly-report]], Jan. 29, 1960, 137).'
     src:
-      c: 1e8b426e
+      c: 35b03360
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1134–35: 1, 2'
-    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:stevenson-adlai-e, name:symington-stuart-s, name:nixon-richard-m, name:rockefeller-nelson, name:lodge-henry-cabot]
+        - 'w.cq-weekly-report July 1, 1960, 1134: all'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1960-06-07.conservation
     when: June 7
     date: '1960-06-07'
@@ -5284,6 +5284,78 @@ entries:
     c: The subcommittee makes public letters from Welch's private files showing he solicited reprint orders for his magazine ventures from drug firms.
     n: '[[w.cq-weekly-report]], June 10, 1960, 1022. Names: Welch.'
     tags: [name:henry-welch]
+  - id: cal.1960-06-07.elections-1960-13
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-2
+    c: 'The editors for the Democrats'' President, with the percentages of April 1960, October 1959 and April 1959 after each: Johnson 175 votes (43 percent; 17, 20, 17), Stevenson 121 (30; 40, 44, 35), Kennedy 87 (21; 23, 17, 25), Symington 21 (5; 17, 14, 17); Byrd and Faubus 1 each; one no choice. By region (East, South, Midwest, West, none given): Johnson 37, 51, 45, 28, 14; Stevenson 30, 18, 36, 24, 13; Kennedy 29, 13, 31, 9, 5; Symington 7, 4, 5, 4, 1; Byrd''s vote is Midwestern, Faubus''s Southern. Johnson leads in every region, most strongly in the South.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1133. Names: Johnson, Stevenson, Kennedy, Symington, Byrd, Faubus.'
+    tags: [name:johnson-lyndon-b, name:stevenson-adlai-e, name:kennedy-john-f, name:symington-william-s, name:byrd-harry-f, name:faubus-orval-e]
+  - id: cal.1960-06-07.elections-1960-14
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-2
+    c: 'The editors for the Democrats'' Vice President, with the percentages of April 1960, October 1959 and April 1959 after each: Kennedy 264 votes (65 percent; 58, 60, 52), Johnson 59 (14; 15, 11, 13), Symington 27 (7; 9, 9, 10), Stevenson 10 (2.5; 3, none, 2), Freeman 5 (1; none, none, none), Humphrey 5 (1; 3, 4, 5), Lausche 5 (1; none, none, none, with 3 votes in April). By region (East, South, Midwest, West, none given): Kennedy 66, 58, 71, 46, 23; Johnson 19, 13, 18, 6, 3; Symington 6, 4, 8, 4, 5; Stevenson 3, none, 7, none, none. Others: Meyner 4; Collins and Brown 3 each; Bowles, Rockefeller, Loveless and Jackson 2 each; Nelson, Hodges, Thurmond, J. Bracken Lee, Fulbright, Docking, Wagner and Engle 1 each; six no choice.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1133–34. Names: Kennedy, Johnson, Symington, Stevenson, Freeman, Humphrey, Lausche, Meyner, Collins, Brown, Bowles, Rockefeller, Loveless, Jackson, Nelson, Hodges, Thurmond, Lee, Fulbright, Docking, Wagner, Engle.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:symington-william-s, name:stevenson-adlai-e, name:freeman-orville-l, name:humphrey-hubert-h, name:lausche-frank-j, name:robert-b-meyner, name:collins-leroy, name:brown-edmund-g, name:bowles-chester, name:rockefeller-nelson, name:loveless-herschel-c, name:jackson-henry-m, name:nelson-gaylord-a, name:hodges-luther-h, name:thurmond-strom, name:j-bracken-lee, name:fulbright-j-william, name:docking-george, name:wagner-robert-f-jr, name:engle-clair]
+  - id: cal.1960-06-07.elections-1960-15
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-2
+    c: 'The editors for the Republicans'' President, with the percentages of April 1960, October 1959 and April 1959 after each: Nixon 309 votes (76 percent; 72, 76, 61), Rockefeller 93 (23; 27, 24, 36), Goldwater 3 (0.7; 1, none, 1), Lodge 2 (0.5; none, none, none). By region (East, South, Midwest, West, none given): Nixon 77, 57, 101, 46, 28; Rockefeller 26, 29, 15, 19, 4; Goldwater 1 Southern, 2 Midwestern; Lodge 1 Midwestern, 1 of no region.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1134. Names: Nixon, Rockefeller, Goldwater, Lodge.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:goldwater-barry-m, name:lodge-henry-cabot]
+  - id: cal.1960-06-07.elections-1960-16
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-2
+    c: 'The editors for the Republicans'' Vice President, with the percentages of April 1960, October 1959 and April 1959 after each: Rockefeller 153 votes (38 percent; 56, 63, 39), Lodge 64 (16; 3, 3, 2), Nixon 42 (10; 13, 11, 14), Goldwater 28 (7; 5, 1, 4), Mitchell 21 (5; 4, 2, 8), Seaton 20 (5; 1, 2, 4), Morton 15 (4; 2, none, 2), Halleck 12 (3; 1, 5, 2). By region (East, South, Midwest, West, none given): Rockefeller 42, 28, 47, 27, 9; Lodge 19, 12, 23, 6, 4; Nixon 12, 10, 10, 8, 2; Goldwater 4, 12, 8, 2, 2; Mitchell 5, 4, 9, 3, none; Seaton 4, 1, 5, 8, 2; Morton none, 4, 3, 5, 3; Halleck 2, 4, 3, none, 3. Others: Hatfield and Ford 6 each; Keating, Hugh Scott and Rogers 3 each; Dirksen, Case, Cooper, Bohlen and Anderson 2 each; Capehart, Bridges, John J. Williams, Margaret Chase Smith, Collins, Underwood, Warren, Byrnes, Knight and Curtis 1 each; 11 no choice.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1134. Names: Rockefeller, Lodge, Nixon, Goldwater, Mitchell, Seaton, Morton, Halleck, Hatfield, Ford, Keating, Scott, Rogers, Dirksen, Case, Cooper, Bohlen, Anderson, Capehart, Bridges, Williams, Smith, Collins, Underwood, Warren, Byrnes, Knight, Curtis.'
+    tags: [name:rockefeller-nelson, name:lodge-henry-cabot, name:nixon-richard-m, name:goldwater-barry-m, name:mitchell-james-p, name:seaton-fred-a, name:morton-thruston-b, name:halleck-charles-a, name:hatfield-mark-o, name:ford-gerald-r, name:keating-kenneth-b, name:scott-hugh-d-jr, name:rogers-william-p, name:dirksen-everett, name:case-clifford-p, name:cooper-john-sherman, name:bohlen-charles-e, name:anderson-robert-b, name:capehart-homer-e, name:bridges-henry-s, name:williams-john-j, name:smith-margaret-chase, name:collins-leroy, name:underwood-cecil-h, name:warren-earl, name:byrnes-john-w, name:goodwin-j-knight, name:curtis-thomas-b]
+  - id: cal.1960-06-07.elections-1960-17
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-3
+    c: 'The Members for the Democrats'' President, with the Democrats'' own percentages of January 1960, June 1959 and January 1959 after each: Johnson 118 votes (54 percent; 37, 32, 14), Kennedy 45 (20; 16, 17, 17), Stevenson 31 (14; 10, 18, 12), Symington 10 (5; 21, 18, 33), Humphrey 3 (1; 8, 6, 13), Russell and Truman 1 each (0.5); 10 no opinion (5). Split votes are rounded. By region (East, South, Midwest, West, none given): Johnson 28, 27, 20, 25, 17; Kennedy 14, none, 12, 11, 8; Stevenson 9, 1, 9, 5, 7; Symington 2, 1, 4, 1, 2; Humphrey 1, none, 1, none, 1; Russell''s vote gives no region, Truman''s is Southern. Johnson leads in every region.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1134–35. Names: Johnson, Kennedy, Stevenson, Symington, Humphrey, Russell, Truman. Check: Johnson''s regional votes add to 117, his total is 118.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:stevenson-adlai-e, name:symington-william-s, name:humphrey-hubert-h, name:russell-richard-b, name:truman-harry-s, ok:fields-place]
+  - id: cal.1960-06-07.elections-1960-18
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-3
+    c: 'The Members for the Democrats'' Vice President, with the Democrats'' own percentages of January 1960, June 1959 and January 1959 after each: Kennedy 138 votes (63 percent; 53, 49, 41), Johnson 15 (7; 5, 4, 6), Jackson 9 (4; none, none, none), Brown 6 (3; 7, 12, 5), Symington 4 (2; 5, 6, 12), Stevenson 4 (2), Williams 4 (2), Freeman 3 (1), Collins 3 (1), Humphrey 2 (1; 3, 4, 5). One each: Franklin D. Roosevelt Jr., Meyner, Harmon, Rockefeller, Wagner, Bowles, Lausche, Mills, Muskie, Yarborough, Engle and Proxmire; 18 no choice. Split votes are rounded. Kennedy leads overwhelmingly in every region.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1135. Names: Kennedy, Johnson, Jackson, Brown, Symington, Stevenson, Williams, Freeman, Collins, Humphrey, Roosevelt, Meyner, Harmon, Rockefeller, Wagner, Bowles, Lausche, Mills, Muskie, Yarborough, Engle, Proxmire.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:jackson-henry-m, name:brown-edmund-g, name:symington-william-s, name:stevenson-adlai-e, name:williams-g-mennen, name:freeman-orville-l, name:collins-leroy, name:humphrey-hubert-h, name:roosevelt-franklin-d-jr, name:robert-b-meyner, name:randall-s-harmon, name:rockefeller-nelson, name:wagner-robert-f-jr, name:bowles-chester, name:lausche-frank-j, name:mills-wilbur-d, name:muskie-edmund-s, name:yarborough-ralph, name:engle-clair, name:proxmire-william, ok:fields-place]
+  - id: cal.1960-06-07.elections-1960-19
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-3
+    c: 'The Members for the Republicans'' President, with the Republicans'' own percentages of January 1960, June 1959 and January 1959 after each: Nixon 137 votes (62 percent; 95, 84, 78), Rockefeller 62 (28; 4, 14, 17), Goldwater 2 (1), Lodge 1 (0.5); 18 no opinion (8). By region (East, South, Midwest, West, none given): Nixon 41, 17, 27, 28, 24; Rockefeller 14, 12, 14, 12, 10; Goldwater 1 Southern, 1 of no region; Lodge 1 Midwestern. Nixon leads in every region; CQ lays Rockefeller''s rise apparently to the Democrats'' votes.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1135. Names: Nixon, Rockefeller, Goldwater, Lodge.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:goldwater-barry-m, name:lodge-henry-cabot]
+  - id: cal.1960-06-07.elections-1960-20
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [opinion]
+    part_of: cal.1960-06-07.elections-1960-3
+    c: 'The Members for the Republicans'' Vice President, with the Republicans'' own percentages of January 1960, June 1959 and January 1959 after each: Rockefeller 45 votes (20 percent; 38, 53, 21), though he insists he will not be a candidate for it, Lodge 33 (15; 4, none, none), Nixon 27 (12), Morton 21 (10; 4, 1, none), Goldwater 17 (8), Halleck 9 (4; 12, 4, 8), Seaton 6 (3), Hatfield 5 (2), Mitchell 5 (2; 6, 3, 5), Ford 4 (2), Keating 4 (2; 5, none, 3), Byrnes 2 (1). One each: Anderson, Ayres, Bricker, Cooper, Dirksen, Eisenhower, Judd and Landon; 33 no opinion. By region (East, South, Midwest, West, none given): Rockefeller 12, 12, 4, 10, 7; Lodge 14, none, 7, 7, 5; Nixon 6, 6, 9, 3, 3; Morton 4, 2, 6, 4, 5; Goldwater 1, 1, 3, 8, 4.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1135. Names: Rockefeller, Lodge, Nixon, Morton, Goldwater, Halleck, Seaton, Hatfield, Mitchell, Ford, Keating, Byrnes, Anderson, Ayres, Bricker, Cooper, Dirksen, Eisenhower, Judd, Landon.'
+    tags: [name:rockefeller-nelson, name:lodge-henry-cabot, name:nixon-richard-m, name:morton-thruston-b, name:goldwater-barry-m, name:halleck-charles-a, name:seaton-fred-a, name:hatfield-mark-o, name:mitchell-james-p, name:ford-gerald-r, name:keating-kenneth-b, name:byrnes-john-w, name:anderson-robert-b, name:ayres-william-h, name:bricker-john-w, name:cooper-john-sherman, name:dirksen-everett, name:eisenhower-dwight-d, name:judd-walter-h, name:alf-landon]
   - id: cal.1960-06-08.elections-1960
     when: June 8
     date: '1960-06-08'
@@ -16372,7 +16444,7 @@ entries:
       c: dc8841cd
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1125: 1, 2'
-    tags: [name:morse-wayne, name:symington-stuart-s]
+    tags: [name:morse-wayne, name:symington-william-s]
   - id: cal.1960-06-24.congress-2
     when: June 24
     date: '1960-06-24'
