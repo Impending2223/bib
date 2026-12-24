@@ -4012,8 +4012,8 @@ entries:
     place: cairo
     thread: middle-east
     also: [yugoslavia, indonesia, egypt]
-    c: 'Reinhardt, leaving Cairo, reports his farewell calls: Nasser stresses economic development and is surprised at U.S. complaints of press coverage. Reinhardt: despite more aid and exchanges, mutual confidence has if anything lessened, from Nasser''s wish to keep and raise his standing as a neutralist, attacking the U.S. as needed; the Nasser–Tito–Sukarno initiative for a nonaligned conference shows it will last.'
-    n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v17/d23) (n.6: telegram 1811 from Cairo, May 6). Made public: FRUS 1961–63, XVII (1994). To check: telegram 1811 from Cairo, May 6, 1961, Central Files, 611.86B/5–661 (cited by FRUS 1961–63, XVII, doc. 23 n.6). Names: Reinhardt, Nasser, Tito, Sukarno.'
+    c: 'Reinhardt, leaving Cairo, reports his farewell calls: Nasser stresses economic development and is surprised at U.S. complaints of press coverage. Reinhardt: despite more aid and exchanges, mutual confidence has if anything lessened, largely from Nasser''s wish to keep and raise his standing as a neutralist, attacking the U.S. as needed; the Nasser–Tito–Sukarno initiative for a nonaligned conference shows it will last.'
+    n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v17/d23) (n.6: telegram 1811 from Cairo, May 6). Made public: FRUS 1961–63, XVII (1994). To check: telegram 1811 from Cairo, May 6, 1961, Central Files, 611.86B/5–661 (cited by FRUS 1961–63, XVII, doc. 23 n.6). Line corrected from the page: FRUS 1961–63, XVII, doc. 23. Names: Reinhardt, Nasser, Tito, Sukarno.'
     tags: [name:reinhardt-g-frederick, name:nasser-gamal-abdel, name:tito-josip-broz, name:sukarno]
   - id: cal.1961-05-06.european-community
     when: May 6
@@ -9355,6 +9355,60 @@ entries:
             - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d486: 1, 2'
             - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d491: 3'
         from: git merge lists/cal/196105.yaml
+      - field: c
+        ours: 'Heeney, Canada''s Ambassador, leaves State an aide-memoire: a Canadian-British survey of eighteen countries on a multilateral treaty of the Geneva proposal (6-mile sea, 6-mile fishing zone, ten-year phase-out) is encouraging, about 21 states besides the United States likely to back a "six-plus-six" convention, nine or ten more with U.S. help; will the United States join a confidential wider survey of 25 to 30 and three-way talks, the Brazilian amendment left open? Britain''s embassy approaches too, its ambassador, Chayes believes, mentioning it to Rusk. Legal adviser Yingling had advised Bowles to say the Department will consider it carefully. Italy and the Netherlands are favorable, replies outstanding; Sweden and Thailand hesitant. On May 16 the British Embassy delivers a like aide-mémoire to the Legal Adviser''s Office.'
+        theirs: 'Heeney, Canada''s Ambassador, leaves State an aide-memoire: a Canadian-British survey of eighteen countries on a multilateral treaty of the Geneva proposal (6-mile sea, 6-mile fishing zone, ten-year phase-out) is encouraging, about 21 states besides the United States likely to back a "six-plus-six" convention, nine or ten more with U.S. help; will the United States join a confidential wider survey of 25 to 30 and three-way talks, the Brazilian amendment left open? Britain''s embassy approaches too, its ambassador, Chayes believes, mentioning it to Rusk. Legal adviser Yingling had advised Bowles to say the Department will consider it carefully. Italy and the Netherlands are favorable, replies outstanding; Sweden and Thailand hesitant.'
+        base: 'Heeney, Canada''s Ambassador, leaves State an aide-memoire: a Canadian-British survey of eighteen countries on a multilateral treaty of the Geneva proposal (6-mile sea, 6-mile fishing zone, ten-year phase-out) is encouraging, about 21 states besides the United States likely to back a "six-plus-six" convention, nine or ten more with U.S. help; will the United States join a confidential wider survey of 25 to 30 and three-way talks, the Brazilian amendment left open? Britain''s embassy approaches too, its ambassador mentioning it to Rusk. Legal adviser Yingling had advised Bowles to say the Department will consider it carefully. Italy and the Netherlands are favorable, replies outstanding; Sweden and Thailand hesitant.'
+        from: git merge lists/cal/196105.yaml
+      - field: cuts
+        ours:
+          -
+            - 649
+            - '1'
+          -
+            - 741
+            - '2'
+          -
+            - 831
+            - '3'
+        theirs:
+          -
+            - 649
+            - '1'
+          -
+            - 741
+            - '2'
+        base:
+          -
+            - 631
+            - '1'
+          -
+            - 723
+            - '2'
+        from: git merge lists/cal/196105.yaml
+      - field: n
+        ours: '[FRUS 1961–63, XXV, doc. 491](https://history.state.gov/historicaldocuments/frus1961-63v25/d491). [FRUS 1961–63, XXV, doc. 486](https://history.state.gov/historicaldocuments/frus1961-63v25/d486) (the aide-mémoire, to be delivered to Bowles at 6 p.m.; support listed: Australia, New Zealand, Portugal, Ireland, Spain, Switzerland, Greece, South Africa; the advice in n.1); [FRUS 1961–63, XXV, doc. 496](https://history.state.gov/historicaldocuments/frus1961-63v25/d496) (the Geneva background). FRUS 1961–63, XXV, doc. 496 settles the hedge on the British ambassador. Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-01-27.law-of-the-sea]]. Names: Heeney, Yingling, Bowles, Rusk, Chayes. Check: that Heeney, ambassador, handed it. Check: whether Heeney delivered it at 6.'
+        theirs: '[FRUS 1961–63, XXV, doc. 486](https://history.state.gov/historicaldocuments/frus1961-63v25/d486) (the aide-mémoire, to be delivered to Bowles at 6 p.m.; support listed: Australia, New Zealand, Portugal, Ireland, Spain, Switzerland, Greece, South Africa; the advice in n.1); [FRUS 1961–63, XXV, doc. 496](https://history.state.gov/historicaldocuments/frus1961-63v25/d496) (the Geneva background). FRUS 1961–63, XXV, doc. 496 settles the hedge on the British ambassador. Made public: FRUS 1961–63, XXV (2001). To check: Yingling to Bowles, May 15, 1961, Central Files, 399.731/5-1561 (cited by FRUS 1961–63, XXV, doc. 486 n.1). See [[cal.1961-01-27.law-of-the-sea]]. Names: Heeney, Yingling, Bowles, Rusk, Chayes. Check: that Heeney, ambassador, handed it. Check: whether Heeney delivered it at 6.'
+        base: '[FRUS 1961–63, XXV, doc. 486](https://history.state.gov/historicaldocuments/frus1961-63v25/d486) (the aide-mémoire, to be delivered to Bowles at 6 p.m.; support listed: Australia, New Zealand, Portugal, Ireland, Spain, Switzerland, Greece, South Africa; the advice in n.1); [FRUS 1961–63, XXV, doc. 496](https://history.state.gov/historicaldocuments/frus1961-63v25/d496) (the Geneva background). Made public: FRUS 1961–63, XXV (2001). To check: Yingling to Bowles, May 15, 1961, Central Files, 399.731/5-1561 (cited by FRUS 1961–63, XXV, doc. 486 n.1). See [[cal.1961-01-27.law-of-the-sea]]. Names: Heeney, Yingling, Bowles, Rusk. Check: that Heeney, ambassador, handed it. Check: whether Heeney delivered it at 6.'
+        from: git merge lists/cal/196105.yaml
+      - field: src
+        ours:
+          c: 24df9ce7
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d496: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d486: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d491: 3'
+        theirs:
+          c: f330a82e
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d496: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d486: 1, 2'
+        base:
+          c: 750b8dbf
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d496: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d486: 1, 2'
+        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-15.trade
     when: May 15–19
     date: '1961-05-15'
@@ -14359,10 +14413,10 @@ entries:
     when: May 23
     date: '1961-05-23'
     thread: vietnam-johnson-asia
-    c: Johnson's report to Kennedy on the trip urges a decision to stand in Southeast Asia.{1} The fight must be joined there or the U.S. fall back to its own shores, though it is far from lost; no substitute for U.S. leadership; SEATO not the answer, a new alliance of free Asian and Pacific nations to be considered; no American combat troops wanted or desirable; aid to be mutual; hunger, ignorance, poverty and disease the greatest danger; Vietnam and Thailand the critical spots, the best MAAG officers to run the aid.{2}
-    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note quoting the report, "personal conclusions"). Johnson to Kennedy, "Mission to Southeast Asia, India and Pakistan," May 23, 1961, [[w.united-states-vietnam-relations]], bk. 11, [159–66](https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf#page=188) ("The basic decision in Southeast Asia is here," [164](https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf#page=193)). Letter from Johnson to Kennedy (K–J Adm. II.H.3), FRUS 1961–63, I, docs. [59](https://history.state.gov/historicaldocuments/frus1961-63v01/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v01/d60). [[w.gibbons-u-s-government-and]], II, 44–45; [[w.sorensen-kennedy]], 653. Check: Gibbons, II, 44, has the report given May 24, the day Johnson returned, with an oral report to congressional leaders; FRUS prints it undated. [[w.preston-war-council]], 84. Check: FRUS prints the paper (doc. 59) without its sections on the Laotian crisis and Southeast Asia, Taiwan and the Philippines; its section on Vietnam urges that the effort there be made. See [[cal.1961-05-09.vietnam]]. Names: Johnson, Kennedy.'
+    c: Johnson's report to Kennedy on the trip urges a decision to stand in Southeast Asia.{1} The fight must be joined there or the U.S. fall back to its own shores, though it is far from lost; no substitute for U.S. leadership; SEATO not, and probably never to be, the answer, a new alliance of free Asian and Pacific nations to be considered; Asian leaders at this time want no American combat troops, not required or desirable, though open attack, now seemingly unlikely, would probably bring calls for them; aid to be mutual; hunger, ignorance, poverty and disease the greatest danger; Vietnam and Thailand the critical spots, the best MAAG officers to run the aid.{2}
+    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note quoting the report, "personal conclusions"). Johnson to Kennedy, "Mission to Southeast Asia, India and Pakistan," May 23, 1961, [[w.united-states-vietnam-relations]], bk. 11, [159–66](https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf#page=188) ("The basic decision in Southeast Asia is here," [164](https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf#page=193)). Letter from Johnson to Kennedy (K–J Adm. II.H.3), FRUS 1961–63, I, docs. [59](https://history.state.gov/historicaldocuments/frus1961-63v01/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v01/d60). [[w.gibbons-u-s-government-and]], II, 44–45; [[w.sorensen-kennedy]], 653. Check: Gibbons, II, 44, has the report given May 24, the day Johnson returned, with an oral report to congressional leaders; FRUS prints it undated. [[w.preston-war-council]], 84. Check: FRUS prints the paper (doc. 59) without its sections on the Laotian crisis and Southeast Asia, Taiwan and the Philippines; its section on Vietnam urges that the effort there be made. See [[cal.1961-05-09.vietnam]]. The line is set from the text of doc. 4. Names: Johnson, Kennedy.'
     src:
-      c: 8a609fc2
+      c: 430314b2
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d59: 1'
         - 'w.gibbons-u-s-government-and II, 44–45: 1'
