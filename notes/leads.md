@@ -4960,3 +4960,14 @@ Undated in the book, for another source:
 - FRUS 1961–63, XII, doc. 333 (the Santo Domingo cable), not read. cal.1961-12-17.latin-america-dominican-republic.
 - The date of Sukarno's speech: XXIII, doc. 214 gives Dec. 9 and Dec. 19. cal.1961-12-17.west-new-guinea-5.
 - The persons meant by Alemán, Rodríguez, Ortiz Mena and Díaz Ordaz, given by surname alone (X–XII supp., doc. 186). cal.1961-12-17.latin-america-mexico-3.
+
+## FRUS 1961-63, the documents of Dec. 19-21, 1961 (frus-1961-12-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-8-sonnet.md)
+
+### Foreign
+
+- Record of Kennedy's telephone call to de Gaulle, Dec. 12 (Kennedy Library, National Security Files, France), and Polto Circular 76, Dec. 16, on the fight over the communique's Berlin paragraph (FRUS 1961-63, XIII, doc. 119 n.2).
+- Telegram 1622 from Leopoldville, Dec. 21, the hour-by-hour account of Kitona (XX, doc. 175 n.2; cal.1961-12-21.congo-2).
+- U. Alexis Johnson's debriefing notes on the Special Group of Dec. 21 (X, doc. 284 n.1; cal.1961-12-21.cuba).
+- Circular airgram CA-715, Dec. 22, the draft resolution on Cuba (XII, doc. 126 n.3; cal.1961-12-22.cuba).
+- MC-96 and MC-95 (not found by FRUS; NATO Archives may hold them).
+- I, doc. 323 (Trueheart, Dec. 15) is in the reading list for another run and bears on the Saigon entries.
