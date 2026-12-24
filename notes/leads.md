@@ -5832,3 +5832,17 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The day of the review's deferral: Kitchen on July 21 has McNamara's decision already taken, Poole dates it Aug. 7: `cal.1961-07-21.defense`, `cal.1961-08-07.defense`.
 - Who Morris is, to whom Phoumi spoke (XXIV 137): `cal.1961-07-18.laos-2`.
 - The person given Johnson's terms by telephone, not declassified (XXI 352 n.2): `cal.1961-07-18.angola`.
+
+## FRUS documents of July 19-22, 1961 (`notes/frus-reading/1961-07-6.tsv`; frus-1961-07-6, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-6-sonnet.md)
+
+### Sources not reached or unread
+
+- cal.1961-07-27.berlin-and-vienna-3: what Rusk said of Korea on July 27 (*American Foreign Policy: Current Documents*, 1961, 483; XXII 237 n.2).
+- cal.1961-07-21.laos-2: Rostow's tabs on Laos (XXIV, docs. 137-139); the date of the Staley report (*United States-Vietnam Relations*, book 11, 182-209).
+- cal.1961-07-19.berlin-and-vienna-10: Rusk's talking paper on the Berlin political scenario, "not further identified" (XIV 76 n.5).
+- The witness x.1961-07-19.bundy-to-kennedy-july-19-1961 (XIV, doc. 76) stands unread in sources/witnesses/1961.yaml, though the document is read.
+
+### Figures and facts to check
+
+- cal.1961-07-20.middle-east: which Morgan (Policy Planning) and which Jones (IO) (XVII, doc. 88).
+- cal.1961-07-20.transition-and-staff: which Roger Jones; the editors' list gives Thomas O. Jones (XXV, doc. 31).
