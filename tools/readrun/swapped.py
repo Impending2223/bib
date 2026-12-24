@@ -1,7 +1,6 @@
-"""ids whose event differs between the merge base and ours, where the branch changed the entry: the change may be on the wrong event"""
-import sys,subprocess,yaml,difflib,pickle,os
+"""OURS THEIRS...: ids whose event differs between the merge base and ours, where the branch changed the entry: the change may be on the wrong event. After a join M: swapped.py M^1 M^2; a hit goes to its twin by totwin.py."""
+import sys,subprocess,yaml,difflib
 from concurrent.futures import ProcessPoolExecutor
-S=os.environ['S']
 def git(*a): return subprocess.run(['git',*a],capture_output=True,text=True).stdout
 def load(rev,files):
     out={}
@@ -25,7 +24,6 @@ def one(b):
             r.append((round(q,2),i,tw,[k for k in t if t.get(k)!=x.get(k)],o['c'][:110],x['c'][:110]))
     return b,mb[:9],r
 if __name__=='__main__':
-    os.chdir(S+'/wt/mar')
     with ProcessPoolExecutor(4) as p:
         for b,mb,r in p.map(one,sys.argv[2:]):
             print('=====',b,mb,len(r))
