@@ -65,3 +65,23 @@ Units the documents only recall that are already in the tree, cited in the entri
 - Diacritics of Dang Van Sung, La Thanh Nghe, Pham Dang Lan, Le Van Truong.
 - "Breakfield", "El Sayah", "Puati", "Nzeza", "Malve", "Bihin", "Salimei": given names.
 - "Robert Taft of Cincinnati" (IV 193): tagged taft-robert-jr; Check in the entry.
+
+## Merger's preparation (Dec. 23, 2026)
+
+Same unit as an entry of an earlier list: the `add` taken out, its ledger row dropped, words or a cite on that entry.
+
+| taken out | into | from list |
+|---|---|---|
+| cal.1966-07-22.vietnam-elections-2 | cal.1966-07-22.vietnam-elections-3 | 07-5 |
+| cal.1966-07-16.vietnam-elections-2 | cal.1966-07-16.vietnam-elections | 07-4 |
+| cal.1966-07-25.latin-america-panama | cal.1966-07-25.latin-america-panama-2 (cite) | 07-5 |
+| cal.1966-07-24.space | cal.1966-07-24.space-2 (cite) | 07-5 |
+| cal.1966-07-28.space-3 | cal.1966-07-28.space (also: africa) | 06-5 |
+| cal.1966-07-13.middle-east-yemen | cal.1966-07-13.egypt (cite) | 07-3 |
+| cal.1966-10-14.space-2 | cal.1966-09.space | 05-3 |
+
+cal.1966-07-26.latin-america-panama and -2 are now parts of cal.1966-07-26.latin-america-panama-3 (07-5, the meeting).
+
+Long lines split, new parts: cal.1966-07-28.soviet-union-4, .space-5, .egypt-3, cal.1966-07-27.vietnam-diplomacy, cal.1966-07-26.trade-5 (food aid), cal.1966-07-28.middle-east-dimona-2, cal.1966-07-30.latin-america-argentina-4. A thread beside its parent taken out of `also`.
+
+People rows: none of this run's to take out (`register_check.py`: none).

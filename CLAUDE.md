@@ -110,8 +110,10 @@ A deliberate exception to a `check` warning is tagged `ok:<rule>` on the entry (
 - `names.md`: the Names pages, who is one person, races, hearings.
 - `executive.md`: the Executive Branch roster.
 - `congress-opening.md`, `committees.md`, `rosters-elections.md`: each Congress at its opening, leaders and committees, roster and race links.
+- `cq-weekly.md`: *CQ Weekly Report*: what becomes a table, what becomes entries.
 - `elections.md`, `specials.md`, `primaries.md`, `conventions.md`, `governors.md`, `legislatures.md`: returns and their sources.
 - `state-sources.md`, `state-finance.md`: the States' publications and law registers; State finance.
+- `statutes.md`: public laws' pages in the Statutes and sections of the Code of the day, and the script that writes them.
 - `indicators.md`, `armed-forces.md`, `budgets-bills.md`: economic indicators, the war's tables, forces, budgets, bills.
 - `indochina-maps.md`, `china-map.md`: the maps.
 - `ebooks-feeds.md`, `desk.md`: the ebooks and feeds; the owner's desk.

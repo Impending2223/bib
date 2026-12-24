@@ -20,11 +20,12 @@ STYLE
     entry; an id it does not know, one line, "Entry not found", and a link to the calendar's index. The pages split
     as their size directs (pages.py, calsplit.py); the permalink does not change.
  4. e.json, compact, written with the calendar's pages from the anchors they hold (calsplit.REAL): `k` the list's key;
-    `d` the one page where the calendar is not split; `m` {YYYY-MM: page}, the month's page (calsplit.years); `s` the
+    `d` the one page where the calendar is not split; `m` {YYYY-MM: page}, the month's page, and of a month
+    in thirds each later one by its first day, {YYYY-MM-DD: page} (calsplit.years, page_on); `s` the
     ids' slugs (`cal.1961-04-17.cuba`: `cuba`), the commonest first; `e` {date as the id writes it: the slugs' indexes
     in base 36, space-separated}, every id the pages hold; `x` {id: page}, an id whose page is not its month's (a year's
     or a moved entry's, one of another form); `a` {alias: id}. An id is known if `x` or `e` holds it; its page is `x`'s,
-    else its month's (a year alone: its first month's); its anchor is itself. resolve() is the script's rule in Python.
+    else its month's, by its day (a year alone: its first month's); its anchor is itself. resolve() is the script's rule in Python.
 """
 import json
 import os
@@ -93,7 +94,7 @@ def _rule(D, date):
     if D.get("d"):
         return D["d"]
     if len(date) >= 7:
-        return D["m"].get(date[:7])
+        return calsplit.page_on(D["m"], date)
     ms = sorted(k for k in D["m"] if k[:4] == date[:4])
     return D["m"][ms[0]] if ms else None
 
@@ -176,7 +177,8 @@ SCRIPT = r"""(function(){
   function nf(){M.innerHTML='Entry not found. <a href="IX.html">The calendar’s index</a>.';}
   function rule(D,d){
     if(D.d) return D.d;
-    if(d.length>=7) return D.m[d.slice(0,7)]||null;
+    if(d.length>=7){ var ds=Object.keys(D.m).filter(function(k){return k.slice(0,7)===d.slice(0,7)&&k<=d;}).sort();
+      return ds.length?D.m[ds[ds.length-1]]:null; }
     var ks=Object.keys(D.m).filter(function(k){return k.slice(0,4)===d;}).sort();
     return ks.length?D.m[ks[0]]:null;
   }

@@ -1,0 +1,34 @@
+patch: b18-witcover-res-4-merge
+by: 'merger of b18-witcover-res-4, Dec. 23, 2026. Source: w.witcover-resurrection-of-richard-nixon, pp. 361-466.'
+ops:
+- add-words:
+    id: cal.1968-10-31.vietnam
+    after: 'Johnson had told Humphrey, Nixon and Wallace by conference call, 6:05 p.m.'
+    words: Nixon thanks him for the advance word and hangs up.
+    item: '[[w.witcover-resurrection-of-richard-nixon]], 435–36'
+- delete:
+    id: cal.1968-10-31.vietnam-paris-6
+    base: c006de25
+- add-words:
+    id: cal.1968-09-10.elections-1968-humphrey
+    after: end
+    words: The administration at once says it is not so.
+    item: '[[w.witcover-resurrection-of-richard-nixon]], 386'
+- delete:
+    id: cal.1968-09.elections-1968-humphrey-6
+    base: 4c431b47
+- add-words:
+    id: cal.1968-09.elections-1968-nixon-8
+    after: end
+    words: 'After Agnew''s "soft on Communism" too, Nixon declines to hold a press conference; asked whether Nixon is "withdrawing from us," Ziegler: "Not at all, certainly not."'
+    item: '[[w.witcover-resurrection-of-richard-nixon]], 391'
+- names:
+    id: cal.1968-09.elections-1968-nixon-8
+    add: [Agnew, Ziegler]
+    tags: [name:agnew-spiro-t, name:ziegler-ronald-l]
+- also:
+    id: cal.1968-09.elections-1968-nixon-8
+    add: [press-and-broadcasting]
+- delete:
+    id: cal.1968-09.elections-1968-nixon-14
+    base: a173edfe

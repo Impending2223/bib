@@ -23,7 +23,7 @@ Not read: the records the notes cite (listed in the witness file as open, or und
 
 ## Cites held up (C29)
 
-- cal.1961-10-23.berlin-and-vienna dates Clay's telegram 813 to Oct. 23 and cites Fursenko, 402. FRUS XIV, doc. 189 dates it Oct. 24, 1 p.m. Not held up as dated; the entry is marked for the settlement of its Check (edit op, base 724132c7), and the Oct. 24 telegram is told inside that entry (its claim cal.1961-10-24.berlin-and-vienna-2 was released). Held up on the text; the date is FRUS's.
+- cal.1961-10-23.berlin-and-vienna dates Clay's telegram 813 to Oct. 23 and cites Fursenko, 402. FRUS XIV, doc. 189 dates it Oct. 24, 1 p.m. Not held up as dated; the entry is marked for the settlement of its Check (edit op, base 724132c7), and the Oct. 24 telegram is told inside that entry (its claim cal.1961-10-24.berlin-and-vienna-10 was released). Held up on the text; the date is FRUS's.
 - cal.1961-10-26.berlin-and-vienna-2 cites Clay's message as "Berlin's 843". FRUS XIV, doc. 191 n.3 gives telegram 834. Check op added.
 - cal.1961-10-25.berlin-and-vienna (the first armed probe) covers Lightner's telegram 825, which FRUS XIV, doc. 192 n.2 gives. Cited via primary op; the claim cal.1961-10-25.berlin-and-vienna-5 released as duplicate.
 - cal.1960-10-12.africa-algeria-morocco-3 is named by the new Morocco entry (FRUS XXI, doc. 125) as the place the Crown Prince's Oct. 1960 briefing would be recorded. The 1960 entry does not record it; check op added, not settled.
@@ -32,7 +32,7 @@ Not read: the records the notes cite (listed in the witness file as open, or und
 
 How the list was made: each document was read whole, and each dated unit in it was listed against the entries drafted. Nothing is passed over.
 
-At the merge (Dec. 22, 2026): this reader's entries repeated the Sonnet patch's and were cut to their additions (`add-words` on its entries); its ledger claims are released. The units of Aug. 26 and Oct. 13 named in the notes of XIV, doc. 192, are told by the Sonnet patch (cal.1961-08-26.berlin-and-vienna-2, cal.1961-10-13.berlin-and-vienna-6); the USOM television proposal (I, doc. 185 and doc. 166) is told in cal.1961-10-23.vietnam-3 and from doc. 166 in the tree; the week's items of XXIV, doc. 210, are told by the Sonnet patch's Laos entries.
+At the merge (Dec. 22, 2026): this reader's entries repeated the Sonnet patch's and were cut to their additions (`add-words` on its entries); its ledger claims are released. The units of Aug. 26 and Oct. 13 named in the notes of XIV, doc. 192, are told by the Sonnet patch (cal.1961-08-26.berlin-and-vienna-7, cal.1961-10-13.berlin-and-vienna-6); the USOM television proposal (I, doc. 185 and doc. 166) is told in cal.1961-10-23.vietnam-3 and from doc. 166 in the tree; the week's items of XXIV, doc. 210, are told by the Sonnet patch's Laos entries.
 
 ## Leads (C32)
 
