@@ -6179,6 +6179,15 @@ entries:
     c: 'Nixon: Kennedy prefers government action and spending to the individual''s, every program resting on federal law or appropriation; the farm program would put all agriculture under control and take at least 50,000 new inspectors. He opposes federal involvement wherever other solutions can be found and trusts 180 million free Americans.'
     n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1875–76. Names: Nixon, Kennedy.'
     tags: [name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11-05.court
+    when: Nov. 5
+    date: '1960-11-05'
+    thread: court
+    follows:
+      - cal.1960-05-04.court
+    c: Connelly is released from prison after six months of his two years, a week before his parole date, for good behavior; Caudle had been paroled a few days before.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923. Names: Connelly, Caudle.'
+    tags: [name:matthew-j-connelly, name:t-lamar-caudle]
   - id: cal.1960-11-06.elections-1960
     when: Nov. 6
     date: '1960-11-06'
@@ -9388,9 +9397,16 @@ entries:
     date: '1960-11-08'
     place: washington
     thread: foreign-aid
-    c: Eisenhower issues Executive Order 10893, on the administration of mutual security and related functions.
-    n: '[FRUS 1961–63, I, doc. 33](https://history.state.gov/historicaldocuments/frus1961-63v01/d33) (n.6). [FRUS 1958–60, III, microfiche supp., doc. 284](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d284) (the heading of item 4 lists the order among the papers on evacuation); [FRUS 1958–60, III, microfiche supp., doc. 276](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d276) (reference D). Made public: FRUS 1958–60, III, microfiche supp. (1998). To check: Executive Order 10893—Administration of Mutual Security and Related Functions, [The American Presidency Project](https://www.presidency.ucsb.edu/documents/executive-order-10893-administration-mutual-security-and-related-functions) (Nov. 8, 1960). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    c: Eisenhower issues Executive Order 10893, on the administration of mutual security and related functions.{1} Hagerty says its first part "streamlines and codifies existing authority for the operation of the mutual security program", keeping the past pattern of administration; Part II strengthens coordination of U.S. activities abroad, giving each chief of mission "affirmative responsibility" for them in his country.{2}
+    n: '[FRUS 1961–63, I, doc. 33](https://history.state.gov/historicaldocuments/frus1961-63v01/d33) (n.6). [FRUS 1958–60, III, microfiche supp., doc. 284](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d284) (the heading of item 4 lists the order among the papers on evacuation); [FRUS 1958–60, III, microfiche supp., doc. 276](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d276) (reference D). [[w.cq-weekly-report]], Nov. 25, 1960, 1927. Made public: FRUS 1958–60, III, microfiche supp. (1998). To check: Executive Order 10893—Administration of Mutual Security and Related Functions, [The American Presidency Project](https://www.presidency.ucsb.edu/documents/executive-order-10893-administration-mutual-security-and-related-functions) (Nov. 8, 1960). Names: Eisenhower, Hagerty.'
+    src:
+      c: a139ab82
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d33: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d284: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d276: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1927: 2'
+    tags: [name:eisenhower-dwight-d, name:hagerty-james-c]
   - id: cal.1960-11-08.cambodia
     when: Nov. 8
     date: '1960-11-08'
@@ -9669,6 +9685,14 @@ entries:
     c: Arkansas voters reject an amendment Governor Faubus endorsed, to let school districts vote to close schools and pay tuition grants from school money, easing opposition to integration orders; Faubus is returned by a large margin.
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1906. Names: Faubus.'
     tags: [name:faubus-orval-e, state:ar]
+  - id: cal.1960-11-08.defense
+    when: Nov. 8
+    date: '1960-11-08'
+    place: washington
+    thread: defense
+    c: Eisenhower issues an executive order setting the conditions for authorizing incentive pay for submarine duty.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-11-09.transition-and-staff
     when: Nov. 9–10
     date: '1960-11-09'
@@ -11174,8 +11198,17 @@ entries:
     also: [elections-1960-count]
     follows:
       - cal.1960-11-09.elections-1960
-    c: Shortly after noon Nixon wires Kennedy his congratulations again and the united support of all Americans; Eisenhower wires congratulations, promising a fuller telegram. Kennedy replies to Nixon on a fine race, counting on Nixon's unswerving loyalty, and to Eisenhower that the country hopes Eisenhower's experience can be drawn on further.
-    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1876. Nixon''s wire "Shortly after noon". Names: Nixon, Kennedy, Eisenhower. Check: CQ says Nixon''s wire went "the following day" after the morning''s concession, yet Kennedy read it on Nov. 9. Check: the time zone of "noon". The order: after [[cal.1960-11-09.elections-1960]], the wire repeating the televised congratulations ([[w.cq-weekly-report]], Nov. 11, 1960, 1876).'
+    c: Shortly after noon Nixon wires Kennedy his congratulations again and the united support of all Americans;{2} Eisenhower wires congratulations, promising a fuller telegram.{3} Kennedy replies to Nixon on a fine race, counting on Nixon's unswerving loyalty, and to Eisenhower that the country hopes Eisenhower's experience can be drawn on further.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1876. Nixon''s wire "Shortly after noon". [[w.cq-weekly-report]], Nov. 25, 1960, 1927 (Eisenhower''s telegram). Names: Nixon, Kennedy, Eisenhower. Check: CQ says Nixon''s wire went "the following day" after the morning''s concession, yet Kennedy read it on Nov. 9. Check: the time zone of "noon". The order: after [[cal.1960-11-09.elections-1960]], the wire repeating the televised congratulations ([[w.cq-weekly-report]], Nov. 11, 1960, 1876).'
+    src:
+      c: 493a9276
+      rows:
+        - 'w.cq-weekly-report Nov. 11, 1960, 1876: 2, 3, 4'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1927: 3'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d]
     time_zone: America/New_York
   - id: cal.1960-11-09.transition-and-staff-6
@@ -11211,6 +11244,13 @@ entries:
     c: Maurine Neuberger (D, Ore.), elected to a short and a six-year term, goes on the Senate payroll; her seniority runs from this day, as Edward Long's (D, Mo., appointed Sept. 23, elected Nov. 8) from that, ahead of the five new Senators whose terms begin Jan. 3; neither is a Senator until sworn in open session.
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1906. Names: Neuberger, Long.'
     tags: [name:neuberger-maurine-b, name:long-edward-v, state:or, state:mo]
+  - id: cal.1960-11-09.elections-1960-count-11
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: elections-1960-count
+    c: 'Eisenhower telegraphs Johnson, Nixon and Lodge on the outcome, as he does Kennedy; to Nixon: "Your hard-fought courageous campaign to carry forward the principle of sound government will have my lasting respect...."'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. See [[cal.1960-11-09.transition-and-staff-5]]. Names: Eisenhower, Kennedy, Johnson, Nixon, Lodge.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m, name:lodge-henry-cabot]
   - id: cal.1960-11-10.elections-1960
     when: Nov. 10–11
     date: '1960-11-10'
@@ -12361,6 +12401,16 @@ entries:
     c: 'New Orleans schools: Judge Wright enjoins Governor Davis and State officials from interfering with desegregation, voiding laws enacted Nov. 8 against it and the legislature''s committee to take over the school system; the Orleans Parish School Board, formerly opposed, votes to carry out his order.'
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Wright, Davis.'
     tags: [name:wright-j-skelly, name:davis-jimmie-h, state:la, city:new-orleans]
+  - id: cal.1960-11-10.cuba
+    when: Nov. 10
+    date: '1960-11-10'
+    thread: cuba
+    also: [immigration]
+    follows:
+      - cal.1960-11-01.cuba-5
+    c: At the request of the Cuban Refugee Committee for help for more than 30,000 Cuban refugees in the United States, Eisenhower asks Tracy Voorhees, chairman of his Committee for Hungarian Refugee Relief, to look into it and report.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower, Voorhees.'
+    tags: [name:eisenhower-dwight-d, name:voorhees-tracy-s]
   - id: cal.1960-11-11.vietnam
     when: Nov. 11–12
     date: '1960-11-11'
@@ -13767,9 +13817,32 @@ entries:
     when: Nov. 11
     date: '1960-11-11'
     thread: transition-and-staff
-    c: 'The White House announces resignations: George V. Allen, Director of the U.S. Information Agency since Oct. 16, 1957, to leave Dec. 1 for private industry; Assistant Secretary of Labor Newell Brown; Robert Hill, Ambassador to Mexico; Wilson Flake, Ambassador to Ghana.'
-    n: 'Letter accepting Allen''s resignation, listed [1960–61 Pub. Papers, App. A](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1132); [[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Allen, Brown, Hill, Flake.'
+    c: 'The White House announces resignations: George V. Allen, Director of the U.S. Information Agency since Oct. 16, 1957, to leave Dec. 1 for private industry;{2} Assistant Secretary of Labor Newell Brown; Robert Hill, Ambassador to Mexico; Wilson Flake, Ambassador to Ghana.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Letter accepting Allen''s resignation, listed [1960–61 Pub. Papers, App. A](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1132); [[w.cq-weekly-report]], Nov. 18, 1960, 1908. [[w.cq-weekly-report]], Nov. 25, 1960, 1927 (Allen''s resignation accepted). Names: Allen, Brown, Hill, Flake.'
+    src:
+      c: a6fb7bd3
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1132: 2, 3'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1908: 2, 3'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1927: 2'
     tags: [name:allen-george-v, name:newell-c-brown, name:hill-robert-c, name:flake-wilson-c, polity:mx, polity:gh]
+  - id: cal.1960-11-11.specials
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: specials
+    c: Gov. Price Daniel says he will offer William A. Blakley, Senator in 1957, the interim appointment to the seat Johnson reportedly will vacate in January; Blakley, 62, a Dallas attorney and businessman, says he has talked to Daniel but not decided.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Daniel, Blakley, Johnson.'
+    tags: [name:daniel-price, name:blakley-william-a, name:johnson-lyndon-b, state:tx, ok:fields-place]
+  - id: cal.1960-11-11.white-house
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: white-house
+    c: Eisenhower proclaims Nov. 24 Thanksgiving Day.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-11-12.transition-and-staff
     when: Nov. 12
     date: '1960-11-12'
@@ -14512,6 +14585,20 @@ entries:
     c: The Justice Department indicates unofficially, at Wright's request, that it will enter the New Orleans cases as friend of the court, and warns Louisiana officials not to interfere with the decree and to see that no violence or serious disorder follows.
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. The suits: *Bush v. Orleans Parish School Board*; *Williams v. Davis* (CQ). Names: Wright. Check: the place.'
     tags: [name:wright-j-skelly, state:la, city:new-orleans]
+  - id: cal.1960-11-12.white-house
+    when: Nov. 12
+    date: '1960-11-12'
+    thread: white-house
+    c: Eisenhower proclaims the week of Dec. 11 Human Rights Week.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-11-12.white-house-2
+    when: Nov. 12
+    date: '1960-11-12'
+    thread: white-house
+    c: Eisenhower asks Commerce Secretary Mueller to "take the lead" in weighing federal participation in the 1964 World's Fair, with recommendations by Jan. 1, 1961.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower, Mueller.'
+    tags: [name:eisenhower-dwight-d, name:mueller-frederick-h]
   - id: cal.1960-11-13.elections-1960
     when: Nov. 13
     date: '1960-11-13'
@@ -15094,12 +15181,13 @@ entries:
     cut_from:
       '4': '2'
       '5': '2'
-    n: 'Cases: K–J Cong. II.J.1. [[w.cq-weekly-report]], Nov. 18, 1960, 1907. To check: [[w.taper-gomillion-versus-lightfoot]]; [[w.norrell-reaping-the-whirlwind]]; [[w.schwartz-super-chief]]; [[w.powe-warren-court-and-american]].'
+    n: 'Cases: K–J Cong. II.J.1. [[w.cq-weekly-report]], Nov. 18, 1960, 1907. [[w.cq-weekly-report]], Nov. 25, 1960, 1920 (the Court intervening Nov. 14 in a Tuskegee redistricting suit). To check: [[w.taper-gomillion-versus-lightfoot]]; [[w.norrell-reaping-the-whirlwind]]; [[w.schwartz-super-chief]]; [[w.powe-warren-court-and-american]].'
     src:
       c: f2b2bc75
       rows:
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364339/usrep364339.pdf: 1'
         - 'w.cq-weekly-report Nov. 18, 1960, 1907: 4, 3'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920: date'
     tags: [state:al, city:tuskegee, state:al, a:place:alabama, a:place:tuskegee]
     short: '*Gomillion*'
     time_range:
@@ -16114,6 +16202,13 @@ entries:
     c: Cuba withdraws from the World Bank, a Bank official saying Nov. 15 that written notice had come; its holding $700,000 and 613 million pesos in non-interest-bearing notes; the Bank's members fall to 67.
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908.'
     tags: [polity:cu]
+  - id: cal.1960-11-14.philippines
+    when: Nov. 14
+    date: '1960-11-14'
+    thread: philippines
+    c: Eisenhower and President Garcia of the Philippines exchange letters on Philippine-American Day.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower, Garcia.'
+    tags: [name:eisenhower-dwight-d, name:garcia-carlos-p]
   - id: cal.1960-11-15.defense
     when: Nov. 15
     date: '1960-11-15'
@@ -16121,7 +16216,7 @@ entries:
     thread: defense
     also: [europe-and-the-alliance, britain]
     c: The *George Washington* leaves Charleston on the first Polaris patrol, sixteen missiles.{1} Macmillan announced Nov. 1 a base for the submarines in the Holy Loch.{2}
-    n: 'Statement by the President on the Entrance Into Sea Duty of the Polaris Submarine George Washington, [1960–61 Pub. Papers 860](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=912). [[w.watson-into-the-missile-age]], 379 (the patrol); [[w.jackson-allen-welsh-dulles-vol-5]], 127 (the first Polaris submarine operational, fall 1960). To check: [[w.sapolsky-polaris-system-development]]; [[w.roman-eisenhower-and-the-missile]]; [*New York Times*, Nov. 16, 1960](https://timesmachine.nytimes.com/timesmachine/1960/11/16/issue.html) (cited by [[w.watson-into-the-missile-age]], 379 n.107). Names: Macmillan.'
+    n: 'Statement by the President on the Entrance Into Sea Duty of the Polaris Submarine George Washington, [1960–61 Pub. Papers 860](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=912). [[w.watson-into-the-missile-age]], 379 (the patrol); [[w.jackson-allen-welsh-dulles-vol-5]], 127 (the first Polaris submarine operational, fall 1960). Check: CQ, Nov. 25, 1960, 1927, lists the Nov. 15 White House statement as announcing the launching of the *George Washington*. To check: [[w.sapolsky-polaris-system-development]]; [[w.roman-eisenhower-and-the-missile]]; [*New York Times*, Nov. 16, 1960](https://timesmachine.nytimes.com/timesmachine/1960/11/16/issue.html) (cited by [[w.watson-into-the-missile-age]], 379 n.107). Names: Macmillan.'
     src:
       c: 756fd656
       rows:
@@ -16225,8 +16320,17 @@ entries:
     date: '1960-11-15'
     place: palm-beach
     thread: transition-and-staff-cabinet
-    c: 'Palm Beach, Tuesday. Ribicoff golfs with Kennedy, talks with him two hours, and is offered the Attorney Generalship. Ribicoff declines: the Attorney General would be mainly involved in civil rights, and an Irish Catholic President with a Jewish Attorney General enforcing school desegregation would hardly "set well in the Protestant South." He goes instead to Health, Education and Welfare.'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 258–59 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Ribicoff, Kennedy, Robert Kennedy.'
+    c: 'Palm Beach, Tuesday.{2} Ribicoff golfs with Kennedy, talks with him two hours, and is offered the Attorney Generalship.{3} Ribicoff declines: the Attorney General would be mainly involved in civil rights, and an Irish Catholic President with a Jewish Attorney General enforcing school desegregation would hardly "set well in the Protestant South." He goes instead to Health, Education and Welfare.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 258–59 (O''Donnell''s and Powers''s account); [[w.cq-weekly-report]], Nov. 25, 1960, 1922. Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Ribicoff, Kennedy, Robert Kennedy.'
+    src:
+      c: e1dd7425
+      rows:
+        - 'w.odonnell-johnny-we-hardly-knew 258–59: ?'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1922: 3'
     tags: [name:ribicoff-abraham, name:kennedy-john-f, name:kennedy-robert-f, state:ct, a:place:palm-beach]
   - id: cal.1960-11-15.china-leadership
     when: Nov. 15
@@ -17312,8 +17416,9 @@ entries:
     date: '1960-11-15'
     place: washington
     thread: transportation
-    c: House Commerce's Transportation and Aeronautics Subcommittee is to hold hearings on the Electra and the Oct. 4 Boston accident.
-    n: '[[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: whether it met.'
+    c: 'House Commerce''s Transportation and Aeronautics Subcommittee hears on Lockheed Electra crashes, the Oct. 4 Boston accident among them. CAB chairman Gillilland: the FAA rightly rejected the board''s grounding recommendation after Tell City, as no such accident recurred; it was made when only half the Electras had been reinspected. Gough, its safety director: no structural failure in the Boston crash; a flock of starlings went into the jet engine at takeoff; all engines apparently could run normally, one apparently turned off.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1921, iv; [[w.cq-weekly-report]], Nov. 4, 1960, ii (the hearings announced). Names: Gillilland, Gough.'
+    tags: [name:gillilland-whitney, name:melvin-n-gough]
   - id: cal.1960-11-15.legislatures-2
     when: Nov. 15
     date: '1960-11-15'
@@ -17355,16 +17460,34 @@ entries:
     place: augusta-ga
     thread: jobs-and-wages-farm-workers
     also: [farm]
-    c: 'Eisenhower establishes the President''s Committee on Migratory Labor, making permanent the temporary one of Aug. 26, 1954, the Secretary of Labor chairman, with Agriculture, Interior, HEW and the Housing and Home Finance Agency, to coordinate programs for low-paid migrant farm workers. Its second report: most lack adequate employment, education, health and welfare, with low wages, poor housing and sometimes unsafe transport; since 1956, Social Security for many, transport safety rules and more State migrant housing laws.'
-    n: 'Executive Order 10894, listed [1960–61 Pub. Papers, App. B](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1141) (25 F.R. 10913); [[w.cq-weekly-report]], Nov. 18, 1960, 1907–1908. Names: Eisenhower. Check: the place.'
+    c: 'Eisenhower establishes the President''s Committee on Migratory Labor, making permanent the temporary one of Aug. 26, 1954, the Secretary of Labor chairman, with Agriculture, Interior, HEW and the Housing and Home Finance Agency, to coordinate programs for low-paid migrant farm workers.{2} Its second report: most lack adequate employment, education, health and welfare, with low wages, poor housing and sometimes unsafe transport; since 1956, Social Security for many, transport safety rules and more State migrant housing laws.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Executive Order 10894, listed [1960–61 Pub. Papers, App. B](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1141) (25 F.R. 10913); [[w.cq-weekly-report]], Nov. 18, 1960, 1907–1908. [[w.cq-weekly-report]], Nov. 25, 1960, 1927 (the order). Names: Eisenhower. Check: the place.'
+    src:
+      c: bd9c936a
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1141: 2, 3'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1907–1908: 2, 3'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1927: 2'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-11-15.transportation-2
+    when: Nov. 15–16
+    date: '1960-11-15'
+    place: washington
+    thread: transportation
+    part_of: cal.1960-11-15.transportation
+    c: At the hearings Lockheed's chairman, Robert E. Gross, calls the speed-restricted Electra as safe as any transport, safer than others since every part was reexamined; C. I. Smith of the Flight Engineers says the evidence "does not support the bird strike theory", the plane safe with limits but its cockpit design and procedures faulty, the pilots perhaps busy in takeoff procedure at the crash; Tipton of the Air Transport Association says any of six airlines flying it would ground it on "the slightest doubt". The committee plans hearings Dec. 14–16 on FAA safety, rule-making and enforcement.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1921, ii. Names: Gross, Smith, Tipton.'
+    tags: [name:robert-e-gross, name:c-i-smith, name:tipton-stuart-g]
   - id: cal.1960-11-16.economy
     when: Nov. 16
     date: '1960-11-16'
     place: augusta-ga
     thread: economy
     c: 'Eisenhower''s directive on the balance of payments, issued at Augusta.{1} Dependents abroad, military and civilian, to be held to 200,000 at most, cut by 15,000 a month from Jan. 1, 1961; planned foreign procurement for 1961 cut by "a very substantial amount."{6} Fewer dependents abroad, of the services'' half million;{2} less buying abroad;{3} aid loans and grants to pay for American goods.{4} The gold stock $18.1 billion, Nov. 9.{5} To ICA through Herter: emphasize financing U.S. goods and services in all its activities, put a ceiling on operations that do not finance direct procurement of them, and cut commodity purchases abroad as far as possible. The Development Loan Fund''s directors get like orders.{7} On trade: keep pressing other countries, the economically strong above all, to cut tariffs, ease quotas, and drop restrictions on U.S. exports and internal taxes that curb their buying of U.S. goods; and push exports by every responsible means, easier export financing among them.{8} Military dependents abroad to fall from 484,000 to 200,000 between Jan. 1, 1961, and Aug. 1, 1962; officials estimate about $1 billion a year saved abroad, nearly $500 million from dependents. Also ordered: fewer foreign goods in post exchanges and commissaries, less foreign military equipment, surplus farm sales abroad not to cut cash sales.{9}'
-    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: the directive "dated November 16", released Nov. 17; *American Foreign Policy: Current Documents, 1960*, 786–792); [FRUS 1958–60, IV, doc. 269](https://history.state.gov/historicaldocuments/frus1958-60v04/d269) (editorial note: the statement of Nov. 16 released Nov. 17 at Augusta); [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: the directive of Nov. 16; fewer dependents abroad, less buying abroad, aid to finance American goods). The President''s News Conference at Augusta, Georgia, [1960–61 Pub. Papers 861](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=913). FRUS 1958–60, IV, docs. [57](https://history.state.gov/historicaldocuments/frus1958-60v04/d57) (Anderson on gold, Nov. 9), [58](https://history.state.gov/historicaldocuments/frus1958-60v04/d58), [59](https://history.state.gov/historicaldocuments/frus1958-60v04/d59) (the directive; its text in [[w.current-documents-1960]], 786–792). [[w.gavin-gold-dollars-and-power]], 48–49 (the meeting of Nov. 9; the decision at Augusta, Nov. 15); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 449 (the order of Nov. 16, at Anderson''s insistence: fewer civilian employees and dependents abroad); [[w.watson-into-the-missile-age]], 749 (the directive released Nov. 16: the number of military and civilian dependents abroad to be reduced to "not more than 200,000 at any one time," by 15,000 a month from Jan. 1, 1961; procurement abroad to be cut by "a very substantial amount"; the military dependents estimated at 500,000; not Augusta, aid loans or the gold stock); [[w.watson-into-the-missile-age]], 749; [[w.cq-weekly-report]], Nov. 18, 1960, 1907. Check: the day: FRUS 1958–60, IV, doc. 138, has the White House releasing the directive on Nov. 17, dated Nov. 16. To check: [[w.zimmermann-money-and-security]]; [[w.kunz-butter-and-guns]]. Names: Eisenhower, Herter.'
+    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: the directive "dated November 16", released Nov. 17; *American Foreign Policy: Current Documents, 1960*, 786–792); [FRUS 1958–60, IV, doc. 269](https://history.state.gov/historicaldocuments/frus1958-60v04/d269) (editorial note: the statement of Nov. 16 released Nov. 17 at Augusta); [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: the directive of Nov. 16; fewer dependents abroad, less buying abroad, aid to finance American goods). The President''s News Conference at Augusta, Georgia, [1960–61 Pub. Papers 861](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=913). FRUS 1958–60, IV, docs. [57](https://history.state.gov/historicaldocuments/frus1958-60v04/d57) (Anderson on gold, Nov. 9), [58](https://history.state.gov/historicaldocuments/frus1958-60v04/d58), [59](https://history.state.gov/historicaldocuments/frus1958-60v04/d59) (the directive; its text in [[w.current-documents-1960]], 786–792). [[w.gavin-gold-dollars-and-power]], 48–49 (the meeting of Nov. 9; the decision at Augusta, Nov. 15); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 449 (the order of Nov. 16, at Anderson''s insistence: fewer civilian employees and dependents abroad); [[w.watson-into-the-missile-age]], 749 (the directive released Nov. 16: the number of military and civilian dependents abroad to be reduced to "not more than 200,000 at any one time," by 15,000 a month from Jan. 1, 1961; procurement abroad to be cut by "a very substantial amount"; the military dependents estimated at 500,000; not Augusta, aid loans or the gold stock); [[w.watson-into-the-missile-age]], 749; [[w.cq-weekly-report]], Nov. 18, 1960, 1907. [[w.cq-weekly-report]], Nov. 25, 1960, 1920, 1924–1926. Check: the day: FRUS 1958–60, IV, doc. 138, has the White House releasing the directive on Nov. 17, dated Nov. 16. To check: [[w.zimmermann-money-and-security]]; [[w.kunz-butter-and-guns]]. Names: Eisenhower, Herter.'
     src:
       c: 139368c6
       rows:
@@ -17381,6 +17504,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d269: 1, 7'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d138: 8'
         - 'w.cq-weekly-report Nov. 18, 1960, 1907: 9'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920, 1924–1926: 1'
     tags: [name:eisenhower-dwight-d, name:herter-christian-a]
     short: the balance-of-payments directive
     time_range:
@@ -17447,14 +17571,15 @@ entries:
     date: '1960-11-16'
     place: lbj-ranch
     thread: transition-and-staff
-    c: 'The LBJ Ranch, eight days after the election, by Manchester''s account: Kennedy, President-elect, Johnson''s guest, goes deer hunting at dawn.{1} Johnson''s account, 1966: "he insisted on killing a second," and one for his companion.{2}'
-    n: '[[w.taking-charge]], 11–12. Names: Kennedy, Johnson. Check: the day; "eight days after" the election.'
+    c: 'The LBJ Ranch, eight days after the election, by Manchester''s account: Kennedy, President-elect, Johnson''s guest, goes deer hunting at dawn.{1} Johnson''s account, 1966: "he insisted on killing a second," and one for his companion.{2} Kennedy meets Johnson at the ranch Nov. 15–16; bad weather keeps Rayburn from joining them, though he and Kennedy meet briefly before Kennedy returns to Palm Beach. Kennedy afterward: Johnson''s "great talents and experience equip him to be the most effective Vice President" in history; they worked closely in the campaign and will go on: "I believe the Vice President-elect can be of great assistance in implementing our commitments to the American people."{3}'
+    n: '[[w.taking-charge]], 11–12; [[w.cq-weekly-report]], Nov. 25, 1960, 1922, iv. Names: Kennedy, Johnson, Rayburn. Check: the day; "eight days after" the election.'
     src:
-      c: '27003290'
+      c: 18acf0f9
       rows:
         - 'w.taking-charge 11–12: 1, 2'
         - 'via x.1967.manchester-death-of-a-president: 1'
-    tags: [name:kennedy-john-f, name:johnson-lyndon-b, state:tx, a:place:lbj-ranch]
+        - 'w.cq-weekly-report Nov. 25, 1960, 1922, iv: 3'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, state:tx, a:place:lbj-ranch, name:rayburn-sam]
     time_range:
       - 1960-11-16T10:00Z
       - 1960-11-16T14:00Z
@@ -17771,7 +17896,7 @@ entries:
     thread: poland
     also: [comecon, trade]
     c: Eisenhower notifies Anderson, Secretary of the Treasury, that the 1952 suspension of most-favored-nation rates for imports from Poland ends for goods entered on and after Dec. 16.
-    n: '[*Department of State Bulletin*, Dec. 5, 1960, 863–864](https://archive.org/details/departmentofstat4360unit/page/863/mode/1up) (the President''s letter, Nov. 16); [FRUS 1958–60, X, pt. 2, doc. 112](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d112) (editorial note). Names: Eisenhower, Anderson. Check: the place the letter was signed.'
+    n: '[*Department of State Bulletin*, Dec. 5, 1960, 863–864](https://archive.org/details/departmentofstat4360unit/page/863/mode/1up) (the President''s letter, Nov. 16); [FRUS 1958–60, X, pt. 2, doc. 112](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d112) (editorial note). [[w.cq-weekly-report]], Nov. 25, 1960, 1927. Check: CQ, Nov. 25, 1960, 1927, dates the letter to Anderson Nov. 17. Names: Eisenhower, Anderson. Check: the place the letter was signed.'
     tags: [name:eisenhower-dwight-d, name:anderson-robert-b, a:polity:pl]
   - id: cal.1960-11-16.latin-america-11
     when: By Nov. 16
@@ -18250,19 +18375,78 @@ entries:
     c: Senator Russell Long and Representatives Brooks, Hébert, Willis and McSween, Louisiana Democrats, confer with State officials on the desegregation of the New Orleans schools.
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Long, Brooks, Hébert, Willis, McSween.'
     tags: [name:long-russell-b, name:brooks-overton, name:hebert-felix-e, name:willis-edwin-e, name:mcsween-harold-b, state:la, city:new-orleans]
+  - id: cal.1960-11-16.economy-5
+    when: Nov. 16
+    date: '1960-11-16'
+    place: augusta-ga
+    thread: economy
+    follows:
+      - cal.1960-11-16.economy-9
+    part_of: cal.1960-11-16.economy
+    c: 'Eisenhower''s statement: payments deficits since about 1950, 1957 excepted, come of rebuilding abroad, forces overseas and aid; about $10 billion more paid out than received in three years, Treasury gold down about $4.5 billion since the end of 1957; the merchandise surplus, $1 billion in 1959, may pass $4 billion a year, goods and services less military spending go from $3 billion to about $6.5 billion, against some $8.5 billion a year paid out on forces, aid and investment abroad; the over-all deficit runs over $3 billion a year, near 1959''s nearly $4 billion.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1924. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-11-16.economy-6
+    when: Nov. 16
+    date: '1960-11-16'
+    place: augusta-ga
+    thread: economy
+    follows:
+      - cal.1960-11-16.economy-5
+    part_of: cal.1960-11-16.economy
+    c: 'The statement calls improvement mandatory, with short-term capital flowing out and heavy foreign gold purchases in four months. Done: Treasury coordination by last year''s Cabinet decision; pressure on foreign trade barriers; the International Development Association and Development Assistance Group; export financing; the Development Loan Fund''s preference for U.S. goods. To go on: allies'' full share of security costs; other currencies and foreign borrowing by international institutions; anti-inflation policy; competitiveness from management and labor; a public–private export campaign.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1924–1925. The order: after [[cal.1960-11-16.economy-5]], the printed order alone ([[w.cq-weekly-report]], Nov. 25, 1960, 1924–1925).'
+  - id: cal.1960-11-16.economy-7
+    when: Nov. 16
+    date: '1960-11-16'
+    place: augusta-ga
+    thread: economy
+    follows:
+      - cal.1960-11-16.economy-6
+    part_of: cal.1960-11-16.economy
+    c: 'The directive further: exceptions to the dependents'' limit need the Defense Secretary''s or Deputy''s leave; no foreign goods for the services'' nonappropriated-fund stores or the embassy commissaries, save by leave of the Secretary or deputy of Defense or of State, the Coast Guard likewise; State to seek reciprocal travel; agencies abroad to cut staff and procurement; reports by Dec. 15, then meetings under the Treasury in the National Advisory Council.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1925–1926. See [[cal.1960-11-16.economy]]. The order: after [[cal.1960-11-16.economy-6]], the printed order alone ([[w.cq-weekly-report]], Nov. 25, 1960, 1925).'
+  - id: cal.1960-11-16.economy-8
+    when: Nov. 16
+    date: '1960-11-16'
+    place: augusta-ga
+    thread: economy
+    part_of: cal.1960-11-16.economy
+    c: 'Eisenhower, telling reporters at Augusta of the payments paper they are to get afterward: a run on gold could bring bad inflation; sound fiscal policy keeps costs and dollars at home, and others will not demand gold while "we can, and will, pay our bills as we go"; a Cabinet committee has long pushed exports, which may show a $4 billion balance this year, not enough; measures will check needless flows abroad, fewer dependents among them.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1926. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-11-16.economy-9
+    when: Nov. 16
+    date: '1960-11-16'
+    place: augusta-ga
+    thread: economy
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1960-11-16.economy-8
+    part_of: cal.1960-11-16.economy
+    c: 'To reporters Scali, Belair, Eaton, Karasik and Harold Davis, Eisenhower: the NSC may take it up, though it is not on its agenda; Treasury is trying to estimate savings; half a million military dependents abroad, to fall 3 percent a month to 200,000; family separations unhappy, perhaps eased by shorter tours, as in Korea; he will insist richer NATO countries share the burden, Anderson and Dillon going Saturday; no troop cuts until NATO fills the gaps, though the load needs study; diplomatic and aid staffs can shrink; travel is not to be curbed, more visitors wanted.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1926–1927. Names: Scali, Belair, Eaton, Karasik, Davis, Eisenhower, Anderson, Dillon.'
+    tags: [name:scali-john-a, name:felix-belair-jr, name:william-j-eaton, name:dan-karasik, name:harold-davis, name:eisenhower-dwight-d, name:anderson-robert-b, name:dillon-c-douglas]
+  - id: cal.1960-11-16.nigeria
+    when: Nov. 16
+    date: '1960-11-16'
+    thread: nigeria
+    c: Eisenhower writes Nnamdi Azikiwe congratulating him on his investiture as Governor General of the Federation of Nigeria.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower, Azikiwe.'
+    tags: [name:eisenhower-dwight-d, name:azikiwe-nnamdi]
   - id: cal.1960-11-17.latin-america
     when: Nov. 17
     date: '1960-11-17'
     place: augusta-ga
     thread: latin-america-guatemala
     also: [cuba]
-    c: After a rising against Ydígoras, Nov. 13, Guatemala and Nicaragua ask for help.{1} American naval and air units off their Caribbean coasts to stop landings of men or arms from abroad.{3} Hagerty announces it for the President at Augusta; the carrier Shangri-La and a number of destroyers take station off Guatemala and Nicaragua.{5} Withdrawn Dec. 7.{4} By Eisenhower's account, the ships are to report any Castroite attempt to send the rebels supplies or reinforcements, and to refrain from combat unless authorized or to bar a direct Communist invasion. Nicaragua claims evidence of Cuban complicity in a recent revolt there.{6}
+    c: After a rising against Ydígoras, Nov. 13, Guatemala and Nicaragua ask for help.{1} American naval and air units off their Caribbean coasts to stop landings of men or arms from abroad.{3} Hagerty announces it for the President at Augusta; the carrier Shangri-La and a number of destroyers take station off Guatemala and Nicaragua.{5} Withdrawn Dec. 7.{4} By Eisenhower's account, the ships are to report any Castroite attempt to send the rebels supplies or reinforcements, and to refrain from combat unless authorized or to bar a direct Communist invasion. Nicaragua claims evidence of Cuban complicity in a recent revolt there.{6} Hagerty says the unit, five destroyers, an aircraft carrier and patrol planes, has orders to intervene against any attack on Guatemala and Nicaragua by any third country, Cuba or another; the State Department reports from Washington that the ships will operate within the two countries' territorial limits, not on the high seas.{7}
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[FRUS 1958–60, V, microfiche supp., doc. GT–47](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/gt_d47) (editorial note: the White House release of Dec. 7 said the emergency in Guatemala and Nicaragua had passed and the U.S. units were ordered back to normal operations; Public Papers, 1960–61, 872 note; Eisenhower, *Waging the Peace*, 613); [FRUS 1958–60, V, doc. 135](https://history.state.gov/historicaldocuments/frus1958-60v05/d135) (Herter to Alphand, Nov. 18: the governments asked only on Nov. 17 for surveillance against Castro invasion attempts and for interdiction; the ships stay out of territorial waters for now); [doc. 136](https://history.state.gov/historicaldocuments/frus1958-60v05/d136) (State–JCS meeting, Nov. 18: the naval movement announced Nov. 17); [FRUS 1958–60, V, microfiche supp., doc. GT–42](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/gt_d42) (n.4: telegram 348 to Guatemala, Nov. 17: the President issued the statement at Augusta, Georgia; 611.14/11–1760); [FRUS 1958–60, V, microfiche supp., doc. NI–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ni_d26) (editorial note: Hagerty''s statement for the President, Nov. 17; the Bulletin, Dec. 12, 1960, 888; the Shangri-La and destroyers on station; the withdrawal ordered Dec. 7); [FRUS 1958–60, V, doc. 346](https://history.state.gov/historicaldocuments/frus1958-60v05/d346) (editorial note on Nicaragua; document HU–26 in the microfiche supplement). Exchange of Messages Between the President and President Ydigoras Fuentes on U.S. Naval Aid to Guatemala, [1960–61 Pub. Papers 871](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=923) (released Dec. 2), with the White House release of Dec. 7. [FRUS 1958–60, V, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v05/d134) (Dulles to the NSC, Nov. 17: the Guatemalan revolt "largely by disaffected army officers," not over). [[w.bissell-reflections-of-a-cold]], 158–59 (the rising; the NSC); [[w.eisenhower-white-house-years]], 613 (the requests of Guatemala and Nicaragua; the naval and air patrols; their recall three weeks later); [[w.eisenhower-white-house-years]], 613. To check: [[w.gleijeses-ships-in-the-night]] (on the Cuban exiles'' base in Guatemala); [[w.rabe-eisenhower-and-latin-america]]. Names: Ydígoras Fuentes, Hagerty.'
+    n: '[FRUS 1958–60, V, microfiche supp., doc. GT–47](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/gt_d47) (editorial note: the White House release of Dec. 7 said the emergency in Guatemala and Nicaragua had passed and the U.S. units were ordered back to normal operations; Public Papers, 1960–61, 872 note; Eisenhower, *Waging the Peace*, 613); [FRUS 1958–60, V, doc. 135](https://history.state.gov/historicaldocuments/frus1958-60v05/d135) (Herter to Alphand, Nov. 18: the governments asked only on Nov. 17 for surveillance against Castro invasion attempts and for interdiction; the ships stay out of territorial waters for now); [doc. 136](https://history.state.gov/historicaldocuments/frus1958-60v05/d136) (State–JCS meeting, Nov. 18: the naval movement announced Nov. 17); [FRUS 1958–60, V, microfiche supp., doc. GT–42](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/gt_d42) (n.4: telegram 348 to Guatemala, Nov. 17: the President issued the statement at Augusta, Georgia; 611.14/11–1760); [FRUS 1958–60, V, microfiche supp., doc. NI–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ni_d26) (editorial note: Hagerty''s statement for the President, Nov. 17; the Bulletin, Dec. 12, 1960, 888; the Shangri-La and destroyers on station; the withdrawal ordered Dec. 7); [FRUS 1958–60, V, doc. 346](https://history.state.gov/historicaldocuments/frus1958-60v05/d346) (editorial note on Nicaragua; document HU–26 in the microfiche supplement). Exchange of Messages Between the President and President Ydigoras Fuentes on U.S. Naval Aid to Guatemala, [1960–61 Pub. Papers 871](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=923) (released Dec. 2), with the White House release of Dec. 7. [FRUS 1958–60, V, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v05/d134) (Dulles to the NSC, Nov. 17: the Guatemalan revolt "largely by disaffected army officers," not over). [[w.bissell-reflections-of-a-cold]], 158–59 (the rising; the NSC); [[w.eisenhower-white-house-years]], 613 (the requests of Guatemala and Nicaragua; the naval and air patrols; their recall three weeks later); [[w.eisenhower-white-house-years]], 613; [[w.cq-weekly-report]], Nov. 25, 1960, 1920. Check: CQ has the State Department put the ships within the two countries'' territorial limits; Herter to Alphand, Nov. 18, has them stay out of territorial waters for now. To check: [[w.gleijeses-ships-in-the-night]] (on the Cuban exiles'' base in Guatemala); [[w.rabe-eisenhower-and-latin-america]]. Names: Ydígoras Fuentes, Hagerty.'
     src:
-      c: bddb2002
+      c: f11a0248
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=923: 1, 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d134: 1'
@@ -18271,6 +18455,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ni_d26: 5'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/gt_d47: 4'
         - 'w.eisenhower-white-house-years 613: 6'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920: 3, 7'
     tags: [name:eisenhower-dwight-d, name:ydigoras-fuentes-miguel, name:hagerty-james-c, a:polity:gt, a:polity:ni]
   - id: cal.1960-11-17.europe-and-the-alliance
     when: Nov. 17
@@ -18561,13 +18746,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: the directive on trade); [FRUS 1958–60, IV, doc. 269](https://history.state.gov/historicaldocuments/frus1958-60v04/d269) (editorial note: the White House at Augusta released the President''s statement of Nov. 16 on Nov. 17); [*Department of State Bulletin*, Dec. 5, 1960, 859–862](https://archive.org/details/departmentofstat4360unit/page/859/mode/1up) (the President''s directive, White House (Augusta) release dated Nov. 16, for release Nov. 17); [FRUS 1958–60, IV, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v04/d208) (editorial note). See [[cal.1960-11-16.economy]].'
+    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: the directive on trade); [FRUS 1958–60, IV, doc. 269](https://history.state.gov/historicaldocuments/frus1958-60v04/d269) (editorial note: the White House at Augusta released the President''s statement of Nov. 16 on Nov. 17); [*Department of State Bulletin*, Dec. 5, 1960, 859–862](https://archive.org/details/departmentofstat4360unit/page/859/mode/1up) (the President''s directive, White House (Augusta) release dated Nov. 16, for release Nov. 17); [FRUS 1958–60, IV, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v04/d208) (editorial note). [[w.cq-weekly-report]], Nov. 25, 1960, 1925. See [[cal.1960-11-16.economy]].'
     src:
       c: 86721abd
       rows:
         - 'https://archive.org/details/departmentofstat4360unit/page/859/mode/1up: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d208: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d269: 2'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1925: 3'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-11-17.latin-america-7
     when: Nov. 17
@@ -18886,13 +19072,36 @@ entries:
     c: 'Returns: 260 Democrats and 176 Republicans in the new House, Washington''s 7th undecided, Rep. Don Magnuson (D) closely behind John Stender (R) with absentee ballots due Nov. 21–22; 30 seats to the Republicans, 8 to the Democrats, a net 22; 63 freshmen, four of them former Members, and 373 re-elected. Delegations: 29 with Democratic majorities, 17 Republican, four tied, weighty if the House chose the President; all 13 Southern delegations Democratic. Late results: Burke (D, Ky.) and Moulder (D, Mo.) re-elected; Clyde Wheeler (R) beats ex-Rep. Wickersham in Oklahoma; Blaine Peterson (D) takes Utah''s 1st.'
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1904–1905. CQ''s chart of the delegations by State and of the lineup in all offices: 1904–1905. Names: Don Magnuson, Stender, Burke, Moulder, Wheeler, Wickersham, Peterson.'
     tags: [name:don-magnuson, name:stender-john-h, name:burke-frank-w, name:moulder-morgan-m, name:wheeler-clyde-a-jr, name:wickersham-victor-e, name:peterson-morris-b, state:wa, state:ky, state:mo, state:ok, state:ut, ok:fields-place]
+  - id: cal.1960-11-17.elections-1960-religion
+    when: Nov. 17
+    date: '1960-11-17'
+    place: washington
+    thread: elections-1960-religion
+    c: The Internal Revenue Service says it is investigating churches and other organizations complained of for breaking their tax exemption by political activity in the campaign; a spokesman says no hard rule defines political activity, a minister's political sermon being especially hard to judge.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922, iv. Check: the place.'
+  - id: cal.1960-11-17.elections-1960-3
+    when: Nov. 17
+    date: '1960-11-17'
+    thread: elections-1960
+    follows:
+      - cal.1960-08-12.elections-1960
+    c: 'Former Rep. Victor Wickersham asks Oklahoma''s supreme court to take original jurisdiction of his bid to disqualify Representative-elect Clyde Wheeler Jr., who beat him in the 6th District: Wheeler is no legal resident, for voting, of Harper County, his given home, and was improperly nominated, Mrs. Fryer having resigned after the period state law allows. The election board has not certified Wheeler, awaiting the court.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Wickersham, Wheeler, Fryer.'
+    tags: [name:wickersham-victor-e, name:wheeler-clyde-a-jr, name:alice-w-fryer, state:ok]
+  - id: cal.1960-11-17.legislatures
+    when: Nov. 17
+    date: '1960-11-17'
+    thread: legislatures
+    c: Rep. Frank Chelf (D Ky.), who may lose his seat when redistricting in 1962 takes one of Kentucky's, asks Commerce Secretary Mueller by letter to recount the State; a Census Bureau spokesman says it cannot be done, the law requiring the State counts be finished by April 1 of the census year.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Chelf, Mueller.'
+    tags: [name:chelf-frank-l, name:mueller-frederick-h, state:ky]
   - id: cal.1960-11-18.cuba
     when: Nov. 18
     date: '1960-11-18'
     place: palm-beach
     thread: cuba-bay-of-pigs
     c: 'Dulles and Bissell brief the President-elect at Palm Beach on the Cuba program: Radio Swan, the FRD, the exiles in training in Guatemala;{1} guerrilla action first, then a combined sea-air assault by the FRD''s forces.{2} By Dulles''s account, a status report on covert operations, to bring him up to date on the policy paper of March 1960; not to ask his approval.{3}'
-    n: 'FRUS 1961–63, X–XII, microfiche supp., doc. [232](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d232) (their briefing papers); X, doc. [231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 16. Made public: FRUS 1961–63, X (1997), and its microfiche supplement. [[w.schlesinger-thousand-days-1965]], 164 (the briefing, Nov. 18); [[w.jones-bay-of-pigs]], 44 (the briefing at Palm Beach, two weeks after the election); [[w.bissell-reflections-of-a-cold]], 160 (Palm Beach, by the pool; Kennedy "careful not to say much"); [[w.fursenko-khrushchevs-cold-war]], 343 (the first formal briefing of the President-elect on Cuba; Dulles and Bissell confident); [[w.wofford-of-kennedys-and-kings]], 344 (Dulles and Bissell brief the President-elect at Palm Beach on a landing by some 1,500 exiles; not the Radio Swan program); [[w.sen-church-alleged-assassination-plots]], 120 (Dulles and Bissell "jointly briefed" the President-elect in "the latter part of November 1960" on "the most important details with respect to the operation which became the Bay of Pigs," by Bissell''s testimony of June 9, 1975, 34; not Palm Beach, the day or the details); [[w.odonnell-johnny-we-hardly-knew]], 276 (Dulles told Kennedy "for the first time back in November" of the training in Guatemala, "the day after we came back from the LBJ Ranch"); [[w.salinger-with-kennedy]], 54 (Dulles and Bissell tell the President-elect, among his visitors at Palm Beach, of the Cuban exile force training on a coffee plantation on Guatemala''s Pacific coast; not Radio Swan, the FRD or the plan); [[w.pfeiffer-official-history-of-the]], III, 148–49, and 148 nn.6–8 (the concept planned for the briefing, as of the meetings of Nov. 15–16; not the briefing itself); [[w.pfeiffer-official-history-of-the]], III, 273, and 273 n.30 (Nov. 18, Dulles and Bissell fully brief the President-elect on the anti-Castro plans; not the place or the contents); [[w.jackson-allen-welsh-dulles-as]], 117–18; [[w.jackson-allen-welsh-dulles-vol-1]], 106. [[w.fursenko-one-hell-of-a]], 84 (the briefing). Check: Wofford, 344, dates the Palm Beach briefing Nov. 27. Check: the day: [[w.salinger-with-kennedy]], 54, has Dulles and Bissell tell the President-elect "for the first time on November 17.". To check: [[w.wyden-bay-of-pigs]]; [[w.rasenberger-brilliant-disaster]]; WH/4, memorandum for C/CA, Nov. 15, 1960, "Draft Cuban Operational Briefing: President Elect" (cited by [[w.pfeiffer-official-history-of-the]], III, 273 n.30). See [[cal.1960-03-17.cuba]]. Names: Kennedy, Dulles, Bissell. Check: Schlesinger also has Kennedy first hear of the project Nov. 17 (232) and receive a detailed briefing from Dulles Nov. 29 (233). Check: Fursenko and Naftali give Nov. 19 for Dulles''s first detailed briefing (84).'
+    n: 'FRUS 1961–63, X–XII, microfiche supp., doc. [232](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d232) (their briefing papers); X, doc. [231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 16. Made public: FRUS 1961–63, X (1997), and its microfiche supplement. [[w.schlesinger-thousand-days-1965]], 164 (the briefing, Nov. 18); [[w.jones-bay-of-pigs]], 44 (the briefing at Palm Beach, two weeks after the election); [[w.bissell-reflections-of-a-cold]], 160 (Palm Beach, by the pool; Kennedy "careful not to say much"); [[w.fursenko-khrushchevs-cold-war]], 343 (the first formal briefing of the President-elect on Cuba; Dulles and Bissell confident); [[w.wofford-of-kennedys-and-kings]], 344 (Dulles and Bissell brief the President-elect at Palm Beach on a landing by some 1,500 exiles; not the Radio Swan program); [[w.sen-church-alleged-assassination-plots]], 120 (Dulles and Bissell "jointly briefed" the President-elect in "the latter part of November 1960" on "the most important details with respect to the operation which became the Bay of Pigs," by Bissell''s testimony of June 9, 1975, 34; not Palm Beach, the day or the details); [[w.odonnell-johnny-we-hardly-knew]], 276 (Dulles told Kennedy "for the first time back in November" of the training in Guatemala, "the day after we came back from the LBJ Ranch"); [[w.salinger-with-kennedy]], 54 (Dulles and Bissell tell the President-elect, among his visitors at Palm Beach, of the Cuban exile force training on a coffee plantation on Guatemala''s Pacific coast; not Radio Swan, the FRD or the plan); [[w.pfeiffer-official-history-of-the]], III, 148–49, and 148 nn.6–8 (the concept planned for the briefing, as of the meetings of Nov. 15–16; not the briefing itself); [[w.pfeiffer-official-history-of-the]], III, 273, and 273 n.30 (Nov. 18, Dulles and Bissell fully brief the President-elect on the anti-Castro plans; not the place or the contents); [[w.jackson-allen-welsh-dulles-as]], 117–18; [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.cq-weekly-report]], Nov. 25, 1960, 1922. [[w.fursenko-one-hell-of-a]], 84 (the briefing). Check: Wofford, 344, dates the Palm Beach briefing Nov. 27. Check: the day: [[w.salinger-with-kennedy]], 54, has Dulles and Bissell tell the President-elect "for the first time on November 17.". To check: [[w.wyden-bay-of-pigs]]; [[w.rasenberger-brilliant-disaster]]; WH/4, memorandum for C/CA, Nov. 15, 1960, "Draft Cuban Operational Briefing: President Elect" (cited by [[w.pfeiffer-official-history-of-the]], III, 273 n.30). See [[cal.1960-03-17.cuba]]. Names: Kennedy, Dulles, Bissell. Check: Schlesinger also has Kennedy first hear of the project Nov. 17 (232) and receive a detailed briefing from Dulles Nov. 29 (233). Check: Fursenko and Naftali give Nov. 19 for Dulles''s first detailed briefing (84).'
     src:
       c: 015a468b
       rows:
@@ -18914,6 +19123,7 @@ entries:
         - 'w.pfeiffer-official-history-of-the III, 273, and 273 n.30: ?'
         - 'w.jackson-allen-welsh-dulles-as 117–18: 3'
         - 'w.jackson-allen-welsh-dulles-vol-1 106: 1, 2, 3'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1922: 1'
     tags: [name:kennedy-john-f, name:dulles-allen-w, name:bissell-richard-m-jr, a:place:palm-beach, a:polity:cu, a:polity:gt]
     time_range:
       - 1960-11-18T14:00Z
@@ -19570,12 +19780,16 @@ entries:
     place: nyc
     thread: united-nations
     also: [cuba, latin-america-guatemala]
-    c: Roa writes the President of the General Assembly on the order the U.S. President gave on Nov. 17 to U.S. air and naval units to support Guatemala and Nicaragua against their internal conflicts. An act of force by the United States, he says, an aggression and a threat to peace, meant to force the Latin American governments into a regional accord against Cuba. He cites the Montevideo Convention of 1933 and the Mexico City protocol of 1938 on non-intervention.{1} The mobilization, he says, violates the principle of non-intervention, the inter-American treaties, the U.N. Charter (Article 2, paragraph 4) and Article 15 of the OAS Charter. He recalls the paratroops mobilized against Venezuela at Vice-President Nixon's visit, the 4,000 marines landed in the Dominican Republic, the naval and air forces massed off Costa Rica during the San José meeting, and the recent provocations at Guantánamo. Most of the mercenaries trained in Guatemala have been moved to Nicaragua since the rising against Ydígoras, he says. The United States plays gendarme for the dictatorships. The incidents join Cuba's complaint against the United States. He asks that the letter go to all delegations.{2}
-    n: 'U.N. doc. [A/4581](https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf), 1–4 (letter of Nov. 18, 1960, issued Nov. 19). See [[cal.1960-12-06.united-nations-3]]. Names: Roa, Nixon, Ydígoras Fuentes.'
+    c: Roa writes the President of the General Assembly on the order the U.S. President gave on Nov. 17 to U.S. air and naval units to support Guatemala and Nicaragua against their internal conflicts.{3} An act of force by the United States, he says, an aggression and a threat to peace, meant to force the Latin American governments into a regional accord against Cuba. He cites the Montevideo Convention of 1933 and the Mexico City protocol of 1938 on non-intervention.{4} The mobilization, he says, violates the principle of non-intervention, the inter-American treaties, the U.N. Charter (Article 2, paragraph 4) and Article 15 of the OAS Charter. He recalls the paratroops mobilized against Venezuela at Vice-President Nixon's visit, the 4,000 marines landed in the Dominican Republic, the naval and air forces massed off Costa Rica during the San José meeting, and the recent provocations at Guantánamo. Most of the mercenaries trained in Guatemala have been moved to Nicaragua since the rising against Ydígoras, he says. The United States plays gendarme for the dictatorships. The incidents join Cuba's complaint against the United States. He asks that the letter go to all delegations.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'U.N. doc. [A/4581](https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf), 1–4 (letter of Nov. 18, 1960, issued Nov. 19). [[w.cq-weekly-report]], Nov. 25, 1960, 1920. See [[cal.1960-12-06.united-nations-3]]. Names: Roa, Nixon, Ydígoras Fuentes.'
     src:
       c: 040430f3
       rows:
-        - 'https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf: 1, 2'
+        - 'https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf: 3, 4, 2'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920: 3'
     tags: [name:roa-y-garcia-raul, name:nixon-richard-m, name:ydigoras-fuentes-miguel, a:polity:gt, a:polity:ni, a:polity:us, a:polity:cu, a:place:montevideo, a:place:mexico-city, a:polity:ve, a:polity:do, a:polity:cr, a:place:san-jose-cr, a:place:guantanamo]
     time_zone: America/New_York
   - id: cal.1960-11-18.cuba-bay-of-pigs-3
@@ -19669,23 +19883,51 @@ entries:
     c: 'Utah''s 1st District: A. Walter Stevenson (R) and Republican officials announce they will try to force a recount by proving irregularities in court; the final official count gives Blaine Peterson (D) the seat by 64 votes.'
     n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1905. Names: Stevenson, Peterson. Check: the day.'
     tags: [name:a-walter-stevenson, name:peterson-morris-b, state:ut]
+  - id: cal.1960-11-18.cuba-3
+    when: Nov. 18
+    date: '1960-11-18'
+    place: washington
+    thread: cuba
+    also: [soviet-union]
+    c: The United States releases a statement that Cuba has received 28,000 tons of arms from the Soviet Union and Communist-bloc countries, among them guns of various types, heavy artillery and aircraft.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920. Check: the place.'
+  - id: cal.1960-11-18.specials
+    when: Nov. 18
+    date: '1960-11-18'
+    thread: specials
+    c: Rep. James C. Wright Jr. (D Texas) says he is a candidate for the Senate seat Johnson will leave; he does not wish the temporary appointment, which he says should go to someone not planning to run in the special election 60 to 90 days after Johnson resigns.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Wright, Johnson.'
+    tags: [name:wright-jim, name:johnson-lyndon-b, state:tx]
+  - id: cal.1960-11-18.elections-1960-3
+    when: Nov. 18
+    date: '1960-11-18'
+    thread: elections-1960
+    follows:
+      - cal.1960-11-17.elections-1960-3
+    c: Oklahoma's supreme court sets Nov. 28 for hearings in Wickersham's attempt to disqualify Wheeler.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Wickersham, Wheeler. Check: that the hearings began as set; the day of the order is CQ''s summary''s (iv).'
+    tags: [name:wickersham-victor-e, name:wheeler-clyde-a-jr, state:ok]
   - id: cal.1960-11-19.economy
     when: Nov. 19–22
     date: '1960-11-19'
     place: bonn
     thread: economy
     also: [europe-and-the-alliance, west-germany]
-    c: Anderson and Dillon to Bonn.{1} They ask Adenauer, Nov. 21–22, to bear part of the $600 million a year in gold that the American forces in Germany cost. Refused;{2} Bonn offers aid to poor countries, early payment of its postwar debt, arms bought in the United States.{3} A German paper before the visit proposes that America waive some 200 million dollars of post-war aid payments so the owners of seized German property get about half; Dillon calls this fair, Anderson is against.{4}
-    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: Dillon and Anderson at Bonn Nov. 19–23; back in Washington Nov. 28, they report to the President, see doc. 61); [FRUS 1958–60, IX, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v09/d264) nn.1, 3 (Goodpaster''s memorandum of conference, Nov. 28: Anderson and Dillon in Bonn Nov. 19–23, Paris Nov. 23–25, London Nov. 25–26; Dillon and Anderson with Adenauer Nov. 21, 10 a.m., and Nov. 22, 5:30 p.m., no record of the first found). FRUS 1958–60, IV, doc. [61](https://history.state.gov/historicaldocuments/frus1958-60v04/d61). [[w.gavin-gold-dollars-and-power]], 50–51; [[w.akten-zur-auswartigen-politik]], no. 88, 433 n.10. Check: the record of the talks. Check: FRUS 1958–60, X, pt. 2, doc. 172, n. 3, dates Dillon and Anderson''s visit to Bonn Sept. 19–22, on a three-nation trip; the memorandum of Nov. 2 has them going on Nov. 21. Check: the span: FRUS 1958–60, IV, doc. 138, dates the visit to Bonn Nov. 19–23; the entry has Nov. 19–22. To check: [[w.zimmermann-money-and-security]]. See [[cal.1960-11-16.economy]]. Names: Anderson, Dillon, Adenauer.'
+    c: Anderson and Dillon to Bonn.{1} They ask Adenauer, Nov. 21–22, to bear part of the $600 million a year in gold that the American forces in Germany cost.{5} Refused;{6} Bonn offers aid to poor countries, early payment of its postwar debt, arms bought in the United States.{3} A German paper before the visit proposes that America waive some 200 million dollars of post-war aid payments so the owners of seized German property get about half; Dillon calls this fair, Anderson is against.{4}
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: Dillon and Anderson at Bonn Nov. 19–23; back in Washington Nov. 28, they report to the President, see doc. 61); [FRUS 1958–60, IX, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v09/d264) nn.1, 3 (Goodpaster''s memorandum of conference, Nov. 28: Anderson and Dillon in Bonn Nov. 19–23, Paris Nov. 23–25, London Nov. 25–26; Dillon and Anderson with Adenauer Nov. 21, 10 a.m., and Nov. 22, 5:30 p.m., no record of the first found). FRUS 1958–60, IV, doc. [61](https://history.state.gov/historicaldocuments/frus1958-60v04/d61). [[w.gavin-gold-dollars-and-power]], 50–51; [[w.akten-zur-auswartigen-politik]], no. 88, 433 n.10. [[w.cq-weekly-report]], Nov. 25, 1960, 1920. Check: the record of the talks. Check: FRUS 1958–60, X, pt. 2, doc. 172, n. 3, dates Dillon and Anderson''s visit to Bonn Sept. 19–22, on a three-nation trip; the memorandum of Nov. 2 has them going on Nov. 21. Check: the span: FRUS 1958–60, IV, doc. 138, dates the visit to Bonn Nov. 19–23; the entry has Nov. 19–22. To check: [[w.zimmermann-money-and-security]]. See [[cal.1960-11-16.economy]]. Names: Anderson, Dillon, Adenauer.'
     src:
       c: cb286784
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d61: 1, 2, 3'
-        - 'w.gavin-gold-dollars-and-power 50–51: 1, 2, 3'
-        - 'via w.gavin-gold-dollars-and-power 50 n.42: 1, 2, 3'
-        - 'via w.gavin-gold-dollars-and-power 51 n.44: 1, 2, 3'
-        - 'via w.gavin-gold-dollars-and-power 51 n.45: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d61: 1, 5, 6, 3'
+        - 'w.gavin-gold-dollars-and-power 50–51: 1, 5, 6, 3'
+        - 'via w.gavin-gold-dollars-and-power 50 n.42: 1, 5, 6, 3'
+        - 'via w.gavin-gold-dollars-and-power 51 n.44: 1, 5, 6, 3'
+        - 'via w.gavin-gold-dollars-and-power 51 n.45: 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 88, 433 n.10: 4'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920: 5'
     tags: [name:anderson-robert-b, name:dillon-c-douglas, name:adenauer-konrad, a:place:bonn, a:polity:us, a:polity:de]
   - id: cal.1960-11-19.cuba
     when: Nov. 19
@@ -20136,6 +20378,34 @@ entries:
     c: 'Gray: since the Cuba plan was approved, bloc arms and a militia have come, and a few hundred exiles may do little. Dulles: internal support is needed, and may come, perhaps from the militia. Mann: seal Cuba off from Latin America, wait a year or two, infiltrate small groups, and put off a strike force four or five months. Bissell: a trained Cuban nucleus is needed even if U.S. forces are used. The Group orders urgent study of splitting the trainees into three or four groups and of Vieques, Laughlin and another site, DOD help a holding operation only, and of a CCC-like body under Voorhees.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 263](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263) (quoting the minutes). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Gray, Dulles, Mann, Bissell, Douglas, Voorhees.'
     tags: [name:gray-gordon, name:dulles-allen-w, name:mann-thomas-c, name:bissell-richard-m-jr, name:douglas-james-h-jr, name:voorhees-tracy-s]
+  - id: cal.1960-11-19.transition-and-staff-2
+    when: Nov. 19
+    date: '1960-11-19'
+    thread: transition-and-staff
+    also: [defense]
+    follows:
+      - cal.1960-09.elections-1960-2
+    c: Kennedy meets Senators Symington and Smathers; Symington presents the study of reorganizing the Defense Department he prepared at Kennedy's request.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Kennedy, Symington, Smathers.'
+    tags: [name:kennedy-john-f, name:symington-william-s, name:smathers-george-a]
+  - id: cal.1960-11-19.press-and-broadcasting
+    when: Nov. 19
+    date: '1960-11-19'
+    place: williamsburg-va
+    thread: press-and-broadcasting
+    also: [transition-and-staff]
+    c: 'Johnson to the Associated Press Managing Editors: a Kennedy Administration will give the "fullest possible freedom of information", though Kennedy will not "make any ridiculous promise to conduct all governmental affairs in a goldfish bowl"; the right to know was "considerably muted" under Eisenhower.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922, iv. Names: Johnson, Kennedy, Eisenhower.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1960-11-19.legislatures
+    when: Nov. 19
+    date: '1960-11-19'
+    thread: legislatures
+    follows:
+      - cal.1960-11-17.legislatures
+    c: 'Chelf writes House Judiciary chairman Celler that the 1960 census is a "mathematical monstrosity", suggests a Congressional inquiry into where its money went and offers to lead it: "From the evidence I have in my possession, I am convinced Kentucky has not had a fair count"; other States should have their complaints heard.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923. Names: Chelf, Celler.'
+    tags: [name:chelf-frank-l, name:celler-emanuel, state:ky]
   - id: cal.1960-11-20.japan-and-korea
     when: Nov. 20
     date: '1960-11-20'
@@ -20529,20 +20799,41 @@ entries:
     c: Souvanna Phouma, back at Vientiane from Sam Neua, says Souphanouvong has agreed to support a neutral foreign policy and to include representatives of the Revolutionary Committee in the Government "if that is possible."
     n: '[[w.keesings-contemporary-archives]], 17975; [[w.rust-before-the-quagmire]], 234 (the return from Sam Neua with the agreement). Check: the quotation "if that is possible" is not on page 234; Rust gives the agreed cabinet as including representatives of the NLHS and the Savannakhet group, without the condition. See [[cal.1960-11-18.laos-4]]. Names: Souvanna Phouma, Souphanouvong.'
     tags: [name:souvanna-phouma, name:souphanouvong, a:place:vientiane]
+  - id: cal.1960-11-20.elections-1960-count
+    when: Nov. 20
+    date: '1960-11-20'
+    thread: elections-1960-count
+    c: 'Don Magnuson (D) wins Washington''s 7th District over John Stender on the official count, the last of 437 House races decided: the 87th House as elected has 261 Democrats and 176 Republicans.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Magnuson, Stender.'
+    tags: [name:don-magnuson, name:stender-john-h, state:wa, ok:fields-place]
+  - id: cal.1960-11-20.republican-party-2
+    when: Nov. 20
+    date: '1960-11-20'
+    thread: republican-party
+    also: [elections-1960]
+    follows:
+      - cal.1960-10-03.elections-1960-3
+    c: Carl L. Shipley, District of Columbia GOP chairman, says Republicans have stopped soliciting the $2,000-a-page yearbook advertisements Democrats questioned; the yearbook is to appear in early 1961.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923. Names: Shipley.'
+    tags: [name:carl-shipley, ok:fields-place]
   - id: cal.1960-11-21.transition-and-staff
     when: Nov. 21
     date: '1960-11-21'
     place: palm-beach
     thread: transition-and-staff
-    c: 'Palm Beach. Clifford and Neustadt report on the transition to the President-elect and his staff.{1} Neustadt, seen alone after dinner: few imperatives in the Presidency; gives him *Presidential Power*.{2} Kennedy, before dinner: "People, people, people! I don''t know any people."{3}'
-    n: '[[w.schlesinger-thousand-days-1965]], 125–27; the remark as Neustadt recalls it. [[w.clifford-counsel-to-the-president-2]], 334–36 (Clifford at Palm Beach three days from Sunday, Nov. 20, by his account; Shriver''s lists). See [[cal.1960-11-09.transition-and-staff]]. Names: Clifford, Neustadt, Kennedy.'
+    c: 'Palm Beach.{4} Clifford and Neustadt report on the transition to the President-elect and his staff.{5} Neustadt, seen alone after dinner: few imperatives in the Presidency; gives him *Presidential Power*.{2} Kennedy, before dinner: "People, people, people! I don''t know any people."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.schlesinger-thousand-days-1965]], 125–27; the remark as Neustadt recalls it. [[w.clifford-counsel-to-the-president-2]], 334–36 (Clifford at Palm Beach three days from Sunday, Nov. 20, by his account; Shriver''s lists); [[w.cq-weekly-report]], Nov. 25, 1960, 1922. See [[cal.1960-11-09.transition-and-staff]]. Names: Clifford, Neustadt, Kennedy.'
     src:
       c: 79267a5c
       rows:
-        - 'w.schlesinger-thousand-days-1965 125: 1'
+        - 'w.schlesinger-thousand-days-1965 125: 4, 5'
         - 'w.schlesinger-thousand-days-1965 126: 2'
         - 'w.schlesinger-thousand-days-1965 127: 3'
-        - 'w.clifford-counsel-to-the-president-2 334–36: 1'
+        - 'w.clifford-counsel-to-the-president-2 334–36: 4, 5'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1922: 5'
     tags: [name:clifford-clark, name:neustadt-richard-e, name:kennedy-john-f, a:place:palm-beach]
     short: Clifford's and Neustadt's reports
     time_range:
@@ -20570,12 +20861,13 @@ entries:
     place: palm-beach
     thread: transition-and-staff
     also: [desegregation-schools]
-    c: 'Palm Beach. Clifford, for the President-elect, hears a group of Southern legislators protesting court-ordered desegregation, by Clifford''s account: he will convey their views.'
-    n: '[[w.clifford-counsel-to-the-president-2]], 334. See [[cal.1960-11-21.transition-and-staff]]. Names: Clifford. Check: Clifford names neither the legislators nor their State.'
+    c: 'Palm Beach. Clifford, for the President-elect, hears a group of Southern legislators protesting court-ordered desegregation, by Clifford''s account: he will convey their views.{1} CQ: Clifford met a group of Louisiana legislators on Nov. 20 who asked Kennedy''s opinion, saying then it would be "highly inappropriate" for Kennedy to give one on a matter pending before the federal judiciary; on Nov. 21 Kennedy, through him, tells them he will express no opinion on the federal District Court''s ruling for integration.{2}'
+    n: '[[w.clifford-counsel-to-the-president-2]], 334; [[w.cq-weekly-report]], Nov. 25, 1960, 1922, iv. Check: whether the hearing Clifford recalls is the meeting CQ dates Nov. 20. See [[cal.1960-11-21.transition-and-staff]]. Names: Clifford. Check: Clifford names neither the legislators nor their State.'
     src:
-      c: 0ed99347
+      c: 6f684c7a
       rows:
-        - 'w.clifford-counsel-to-the-president-2 334: all'
+        - 'w.clifford-counsel-to-the-president-2 334: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1922, iv: 2'
     tags: [name:clifford-clark, a:place:palm-beach]
     time_range:
       - 1960-11-21T14:00Z
@@ -21085,9 +21377,18 @@ entries:
     date: '1960-11-21'
     place: paris
     thread: europe-and-the-alliance
-    c: Johnson, the Vice President-elect, addresses the NATO parliamentarians at Paris and calls for a larger NATO role in economic development around the world. The parliamentarians, in session, discuss proposals for a separate NATO nuclear force, in answer to French demands for more say on nuclear policy and de Gaulle's plan for a French-U.S.-British committee on strategy. Lange, Norway's Foreign Minister, at the opening meeting, backs the OECD.
-    n: '[FRUS 1958–60, VII, pt. 1, doc. 127](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d127) n.3 (Johnson''s speech, The New York Times, Nov. 22); [FRUS 1958–60, VII, pt. 1, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d126) and nn.3 and text (the parliamentarians'' meeting; Lange at the opening). See [[cal.1960-11.europe-and-the-alliance]]. Names: Johnson, Lange. Check: the day of Lange''s speech, "the day before" Nov. 22; whether the nuclear discussion and the speech were one session.'
-    tags: [name:johnson-lyndon-b, name:lange-halvard-m, a:place:paris, a:polity:no]
+    c: 'Johnson, the Vice President-elect, addresses the NATO parliamentarians at Paris and calls for a larger NATO role in economic development around the world.{2} The parliamentarians, in session, discuss proposals for a separate NATO nuclear force, in answer to French demands for more say on nuclear policy and de Gaulle''s plan for a French-U.S.-British committee on strategy. Lange, Norway''s Foreign Minister, at the opening meeting, backs the OECD.{3} Johnson also says NATO should add to its military defense by promoting economic and social advance throughout the world, and that the U.S. elections did not repudiate Eisenhower''s program of building mutual strength in Western Europe. He heads the Senators, Fulbright, Neuberger, Frear, Kefauver, Javits, Kuchel, Hruska and Cooper, to the six-day conference; Wayne Hays heads the House delegation: Frank Smith, Denton, Anfuso, Thornberry, Wolf, Canfield, Frelinghuysen, Barry, Curtis.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VII, pt. 1, doc. 127](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d127) n.3 (Johnson''s speech, The New York Times, Nov. 22); [FRUS 1958–60, VII, pt. 1, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d126) and nn.3 and text (the parliamentarians'' meeting; Lange at the opening). [[w.cq-weekly-report]], Nov. 25, 1960, 1920. Check: CQ says Johnson headed a delegation of seven Senators, and names eight others. See [[cal.1960-11.europe-and-the-alliance]]. Names: Johnson, Lange, Fulbright, Neuberger, Frear, Kefauver, Javits, Kuchel, Hruska, Cooper, Hays, Smith, Denton, Anfuso, Thornberry, Wolf, Canfield, Frelinghuysen, Barry, Curtis, Eisenhower. Check: the day of Lange''s speech, "the day before" Nov. 22; whether the nuclear discussion and the speech were one session.'
+    src:
+      c: d866adb9
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d127: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d126: 2, 3'
+        - 'w.cq-weekly-report Nov. 25, 1960, 1920: 2, 4'
+    tags: [name:johnson-lyndon-b, name:lange-halvard-m, a:place:paris, a:polity:no, name:fulbright-j-william, name:neuberger-maurine-b, name:frear-j-allen-jr, name:kefauver-estes, name:javits-jacob-k, name:kuchel-thomas-h, name:hruska-roman-l, name:cooper-john-sherman, name:hays-wayne-l, name:smith-frank-e, name:denton-winfield-k, name:anfuso-victor-l, name:thornberry-william-h, name:leonard-g-wolf, name:gordon-canfield, name:frelinghuysen-peter-h-jr, name:barry-robert-r, name:curtis-laurence, name:eisenhower-dwight-d]
   - id: cal.1960-11-21.europe-and-the-alliance-2
     when: Nov. 21–25
     date: '1960-11-21'
@@ -21204,6 +21505,35 @@ entries:
     c: 'Paris: Sulzberger notes in his diary what Blankenhorn told him of Adenauer''s talk with Norstad and Stikker on a NATO nuclear force.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 148, 709 n.25. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sulzberger, *Giants*, 703–04 (cited by [[w.akten-zur-auswartigen-politik]], no. 148, 709 n.25). Names: Sulzberger, Blankenhorn, Adenauer, Norstad, Stikker.'
     tags: [name:sulzberger-c-l, name:blankenhorn-herbert, name:adenauer-konrad, name:norstad-lauris, name:stikker-dirk-u]
+  - id: cal.1960-11-21.transition-and-staff-4
+    when: Nov. 21
+    date: '1960-11-21'
+    thread: transition-and-staff
+    c: 'Clifford, Kennedy''s liaison with the Eisenhower Administration, announces that Kennedy has no plans "at present" to fill the $22,500-a-year post of Assistant to the President, held by Sherman Adams (1953–58) and Persons, and will trim the White House staff below its present level for "greater contact with the staff": he opposes "setting up a man who would act between him and his staff, as I think that position has existed in this past Administration." CQ reads it that deputies like Adams, Hopkins and House will have no part.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1919, iv. Names: Clifford, Kennedy, Adams, Persons, Eisenhower.'
+    tags: [name:clifford-clark, name:kennedy-john-f, name:adams-sherman, name:persons-wilton-b, name:eisenhower-dwight-d, ok:name-untagged]
+  - id: cal.1960-11-21.space
+    when: Nov. 21
+    date: '1960-11-21'
+    thread: space
+    c: 'NASA fails to launch a one-ton capsule of the kind meant to carry a man into space, on a Redstone booster: part of Project Mercury, four months ahead of the expected attempt to put one of the seven astronauts into orbit.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920.'
+  - id: cal.1960-11-21.electoral-college
+    when: Nov. 21
+    date: '1960-11-21'
+    thread: electoral-college
+    also: [desegregation-schools]
+    c: Gov. Ross Barnett of Mississippi says he has telegraphed Gov. Davis of Louisiana accepting an invitation to a meeting of Southern governors.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Barnett, Davis.'
+    tags: [name:barnett-ross-r, name:davis-jimmie-h, state:ms, state:la]
+  - id: cal.1960-11-21.elections-1960-2
+    when: Nov. 21
+    date: '1960-11-21'
+    thread: elections-1960
+    also: [labor]
+    c: A Textile Workers Union official tells CQ that Representative-elect John W. Davis (D Ga.) declined the $500 the union reported on Nov. 2 giving his campaign committee in Rome, Ga., and returned it to the union's New York headquarters, too late for his name to be struck from the report.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Davis.'
+    tags: [name:davis-john-w, state:ga, ok:fields-place]
   - id: cal.1960-11-22.congo
     when: Nov. 22
     date: '1960-11-22'
@@ -21860,6 +22190,74 @@ entries:
     c: Louis Joxe is named minister of state for Algerian affairs, the secretary general for Algerian affairs' responsibilities passing to a member of the government.
     n: '[[w.gaulle-discours-et-messages-3]], 282 (the editors'' headnote); [[w.gaulle-discours-et-messages-3]], chronology, 1960. Names: Joxe.'
     tags: [name:louis-joxe]
+  - id: cal.1960-11-22.transition-and-staff-nsc
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: transition-and-staff-nsc
+    also: [defense]
+    follows:
+      - cal.1960-11-21.transition-and-staff-4
+    c: 'Jackson, releasing a staff report of his National Policy Machinery Subcommittee, says the American system has "no place for a First Secretary of the Government." The report: a First Secretary or larger White House planning staff "would not ease" but probably increase the President''s burdens; an official above the Cabinet would lower Cabinet posts'' prestige, draw less talented men into them, hang wholly on the President''s "confidence", could hardly keep a "close, confidential, personal relationship" with him, and risk becoming an independent force drawing antagonisms. CQ: the proposed aides would interfere with planning more than aid it.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1919, iv. The release: "the following day" after Nov. 21. Names: Jackson.'
+    tags: [name:jackson-henry-m]
+  - id: cal.1960-11-22.transition-and-staff-nsc-2
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: transition-and-staff-nsc
+    also: [defense]
+    part_of: cal.1960-11-22.transition-and-staff-nsc
+    c: Jackson's staff report also rejects more authority for the Vice President over foreign policy and national security, which would make the Secretary of State his assistant, leave an office free of Presidential control over tenure and raise a "serious" constitutional question for "an officer of the Legislative Branch by statute"; and a Presidential Staff Agency for National Security Affairs replacing the NSC staff, the Planning Board and the Operations Coordinating Board, whose "superstaff" would risk "ivory tower" thinking.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1919.'
+  - id: cal.1960-11-22.transition-and-staff-nsc-3
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: transition-and-staff-nsc
+    also: [defense]
+    part_of: cal.1960-11-22.transition-and-staff-nsc
+    c: 'The report''s "promising paths": individual responsibility over committees; a smaller, more flexible National Security Council; for State a wider "scope of… guidance and influence", not "command authority"; a State–Defense "partnership" in recommendations, Defense''s Secretary stronger over the Pentagon; the budget a "management tool", its targets "policy instruments"; better rather than more Presidential staff; no legal, financial or partisan bars to top talent. Later staff studies are to follow.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1919.'
+  - id: cal.1960-11-22.transition-and-staff-nsc-4
+    when: By Nov. 22
+    date: '1960-11-22'
+    thread: transition-and-staff-nsc
+    c: Rockefeller and others had testified before Jackson's subcommittee for a First Secretary; Kennedy aides Harriman and Nitze had opposed officers between the President and his staff and Cabinet, and the report appears to side with them. Neustadt of Columbia, special consultant on the study, is also working with Clifford on the transfer of executive responsibility.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1919. See [[cal.1960-11-22.transition-and-staff-nsc]]. Names: Jackson, Rockefeller, Kennedy, Harriman, Nitze, Neustadt, Clifford. Check: the days of Harriman''s and Nitze''s testimony.'
+    tags: [name:jackson-henry-m, name:rockefeller-nelson, name:kennedy-john-f, name:harriman-w-averell, name:nitze-paul, name:neustadt-richard-e, name:clifford-clark, ok:fields-place]
+  - id: cal.1960-11-22.court
+    when: Nov. 22
+    date: '1960-11-22'
+    place: washington
+    thread: court
+    also: [legislatures]
+    c: 'The Supreme Court agrees to hear *Baker v. Carr*: metropolitan residents charge that the Tennessee legislature''s refusal since 1901 to redistrict, against the state constitution''s ten-year requirement, violates the Fourteenth Amendment and swells the rural vote; the court below held such suits outside federal jurisdiction. CQ: the second time in eight days, after *Gomillion*, that the Court admits federal jurisdiction over redistricting, long refused as political questions.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920, iv. See [[cal.1960-11-14.court]]. Check: the day of the order (CQ gives Nov. 22, a Tuesday).'
+  - id: cal.1960-11-22.court-2
+    when: Nov. 22
+    date: '1960-11-22'
+    place: washington
+    thread: court
+    also: [antisubversion, testing]
+    c: The Supreme Court dismisses Linus Pauling's appeal from a lower court's ruling that he had no right to withhold from the Senate Internal Security Subcommittee the names of those who signed his 1957 petition for a nuclear test ban.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920, iv. Names: Pauling. Check: the day.'
+    tags: [name:linus-pauling]
+  - id: cal.1960-11-22.economy
+    when: Nov. 22
+    date: '1960-11-22'
+    place: washington
+    thread: economy
+    c: Douglas announces that the Joint Economic Committee, which he chairs, will hold hearings Dec. 7–8 on the current economic situation and the short-run outlook.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920, ii, iv. Names: Douglas. Check: that they were held as announced.'
+    tags: [name:douglas-paul-h]
+  - id: cal.1960-11-22.electoral-college
+    when: Nov. 22
+    date: '1960-11-22'
+    thread: electoral-college
+    also: [desegregation-schools]
+    follows:
+      - cal.1960-11-21.electoral-college
+    c: An aide to Gov. Jimmie Davis of Louisiana denies Davis called a Nov. 30 conference of Southern governors on the federal desegregation orders and on Southern electors joining to deny either candidate a majority and send the election to the House.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Davis.'
+    tags: [name:davis-jimmie-h, state:la]
   - id: cal.1960-11-23.transition-and-staff
     when: Nov. 23
     date: '1960-11-23'
@@ -22528,6 +22926,24 @@ entries:
     c: 'The Special Group. Bissell: Cuban dissidents may try to take the Isle of Pines, which the Agency has no part in and could hardly support, and which may not happen on time, showing how others'' moves may bring sudden requests; a major sabotage is reported imminent; six B-26s and eleven crews are ready, Nicaragua perhaps for refueling, the first aim airstrips on the Isle of Pines. Dulles: that would need an active revolt.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 263](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263) (quoting the minutes). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Bissell, Dulles.'
     tags: [name:bissell-richard-m-jr, name:dulles-allen-w]
+  - id: cal.1960-11-23.economy-5
+    when: Nov. 23
+    date: '1960-11-23'
+    place: bonn
+    thread: economy
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1960-11-19.economy
+    c: 'Bonn: Anderson and Dillon end three days of talks on West Germany''s share of the alliance''s military and aid costs without agreement. The joint communiqué, as CQ reads it, shows Bonn refusing the $600 million for troop maintenance, but says arrangements protect the U.S. gold reserve by a greater German contribution to Western defense and foreign aid: $720 million to $958 million to its foreign aid program in 1961.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1920. The talks were initiated by the United States. See [[cal.1960-11-19.economy]]. Names: Anderson, Dillon.'
+    tags: [name:anderson-robert-b, name:dillon-c-douglas]
+  - id: cal.1960-11-23.elections-1960-count
+    when: Nov. 23
+    date: '1960-11-23'
+    thread: elections-1960-count
+    c: 'Unofficial totals, 10 of 50 States official and 166,064 of 166,078 voting units in, absentee ballots out: Kennedy–Johnson 33,960,478 (50.1 percent), Nixon–Lodge 33,767,497 (49.9), a margin of 192,981; electoral votes 300 and 223, 14 unpledged, 269 needed to win.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922, iv. CQ''s count as of Nov. 23. Names: Kennedy, Johnson, Nixon, Lodge.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m, name:lodge-henry-cabot]
   - id: cal.1960-11-24.white-house
     when: Nov. 24
     date: '1960-11-24'
@@ -23941,6 +24357,64 @@ entries:
     c: Khrushchev, Russian by birth, says he is asked abroad which he is and answers Ukrainian. The union rests chiefly on Russians and Ukrainians, without slighting others, Georgadze of Georgia present. In 1938 he told Kiev reporters he would meet nationalists in Russian from Lenin's positions, and defended some accused; Malyshko may remember. Lenin's idea and common political convictions bind the peoples; he toasts their friendship, Russian and Ukrainian above all.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 521–22 (VII, doc. 7). Made public: 2009. See [[cal.1960-11-25.soviet-union-culture]]. Names: Khrushchev, Georgadze, Lenin, Malyshko.'
     tags: [name:khrushchev-nikita-s, name:georgadze, name:vladimir-lenin, name:andrei-malyshko, polity:ussr]
+  - id: cal.1960-11-25.congress
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: congress
+    c: 'Congressional Quarterly finds majorities of both parties agreed on 175 of 300 roll calls in 1960, 58 percent: Senate 131 of 207 (63), House 44 of 93 (47); 1959, 151 of 302 (50); 1958, 169 of 293 (58); 1957, 110 of 207 (53). Average bipartisan support: Democrats 70 percent, Republicans 75 (86th Congress 71 and 73); opposition 15 and 13 (16 and 15). Senate support 64 and 74, opposition 16 and 11; House support 74 and 76, opposition 13 and 15.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1915–1918, iv. CQ''s tables of Members'' scores, 1916–1918, not copied. Check: the day.'
+    tags: [scores:1960-11-25]
+  - id: cal.1960-11-25.congress-2
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: congress
+    c: 'CQ''s Senate leaders in bipartisan support in 1960: Johnson (Texas) 94 percent, Jackson (Wash.) 83, Bible 82, Randolph 81, Church 81; Republicans Prouty 89, Smith (Maine) 89, Aiken 85, Mundt 84, Kuchel 84. In opposition: Thurmond 37, Ervin 37, Talmadge 33, Johnston 29, Stennis 29; Williams (Del.) 24, Goldwater 24, Curtis (Neb.) 21, Young (N.D.) 17, Keating 16.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1915. Names: Johnson, Jackson, Bible, Randolph, Church, Prouty, Smith, Aiken, Mundt, Kuchel, Thurmond, Ervin, Talmadge, Johnston, Stennis, Williams, Goldwater, Curtis, Young, Keating. Check: the day.'
+    tags: [name:johnson-lyndon-b, name:jackson-henry-m, name:bible-alan-h, name:randolph-jennings, name:church-frank, name:prouty-winston-l, name:smith-margaret-chase, name:aiken-george-d, name:mundt-karl-e, name:kuchel-thomas-h, name:thurmond-strom, name:ervin-sam-j-jr, name:talmadge-herman-e, name:johnston-olin-d, name:stennis-john-c, name:williams-john-j, name:goldwater-barry-m, name:curtis-carl-t, name:young-milton-r, name:keating-kenneth-b]
+  - id: cal.1960-11-25.congress-3
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: congress
+    c: 'CQ''s House leaders in bipartisan support in 1960: O''Hara (Ill.), Murphy (Ill.), Taylor (N.C.) 100 percent, Thornberry, Kilday, Albert, Karsten, Burke (Mass.), Irwin, Cohelan 98; Republicans Wallhauser, Baldwin 100, Dwyer, Conte, Springer, Chenoweth 98, Curtin, Ostertag 95. In opposition: Dorn (S.C.) 57, Abbitt, Whitten, Tuck, Colmer, Harmon 45; Hoffman (Mich.) 48, Gross, Alger, Johansen 45, Poff, Smith (Kan.) 43.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1915. Names: O''Hara, Murphy, Taylor, Thornberry, Kilday, Albert, Karsten, Burke, Irwin, Cohelan, Wallhauser, Baldwin, Dwyer, Conte, Springer, Chenoweth, Curtin, Ostertag, Dorn, Abbitt, Whitten, Tuck, Colmer, Harmon, Hoffman, Gross, Alger, Johansen, Poff, Smith. Check: the day.'
+    tags: [name:ohara-barratt, name:murphy-william-t, name:taylor-roy-a, name:thornberry-william-h, name:kilday-paul-j, name:albert-carl, name:karsten-frank-m, name:burke-james-a, name:irwin-donald-j, name:cohelan-jeffery, name:wallhauser-george-m, name:baldwin-john-f-jr, name:dwyer-florence-p, name:conte-silvio-o, name:springer-william-l, name:chenoweth-john-e, name:curtin-willard-s, name:ostertag-harold-c, name:dorn-william-j, name:abbitt-watkins-m, name:whitten-jamie-l, name:tuck-william-m, name:colmer-william-m, name:randall-s-harmon, name:hoffman-clare-e, name:gross-h-r, name:alger-bruce-r, name:johansen-august-e, name:poff-richard-h, name:wint-smith]
+  - id: cal.1960-11-25.congress-4
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: congress
+    c: Rep. Rogers (R Mass.) and Sen. Hennings (D Mo.) have died since the 1960 session ended, CQ's score tables note.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1917–1918. Names: Rogers, Hennings. Check: the days.'
+    tags: [name:edith-nourse-rogers, name:hennings-thomas-c-jr]
+  - id: cal.1960-11-25.congress-5
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: congress
+    also: [program, defense]
+    c: 'Rayburn, in a U.S. News interview: with a President of its party Congress will move fast, passing early the depressed-areas bill Eisenhower vetoed, a housing, a school-construction and a minimum-wage bill, and something for the aged; defense needs a thorough look and probably a Defense Department reorganization so the services work in unison, with spending watched; Agriculture is laying ground for a much-needed farm bill. The 87th, mostly the same Members, will differ little from the 86th; Kennedy will show a little more drive than Eisenhower, he hopes in the right direction.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1921, iv. Undated interview, *U.S. News & World Report*, issue of Nov. 28. Names: Rayburn, Eisenhower, Kennedy. Check: the day.'
+    tags: [name:rayburn-sam, name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1960-11-25.school-aid
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: school-aid
+    c: 'Rayburn: aid for school construction, certainly; whether Congress goes further, to teachers'' salaries, he questions, for many fear Washington would then dictate curriculum and management and want schools left to local hands.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1921. The same interview, *U.S. News & World Report*, issue of Nov. 28. Names: Rayburn. Check: the day.'
+    tags: [name:rayburn-sam, ok:fields-place]
+  - id: cal.1960-11-25.economy-4
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: economy
+    also: [oil]
+    c: 'Rayburn hopes Congress closes tax loopholes: 104 things carry depletion allowances, and it should look for both those escaping taxes and those paying too much; oil need not fear for its 27½ percent allowance, in force 34 years, 28 of them under Democratic Congresses, which he does not call a loophole.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1921. The same interview, *U.S. News & World Report*, issue of Nov. 28. Names: Rayburn. Check: the day.'
+    tags: [name:rayburn-sam]
+  - id: cal.1960-11-25.elections-1960-count
+    when: By Nov. 25
+    date: '1960-11-25'
+    thread: elections-1960-count
+    c: CQ prints unofficial returns, some incomplete, for 11 of the 16 House races without any a week before; the closest, Magnuson's over Stender, 95,639 to 95,523, and Burke's (Ky. 3) over Heyburn, 115,421 to 114,263.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923. CQ''s table, Late House Returns, 1923, not copied. Names: Magnuson, Stender, Burke, Heyburn. Check: the day.'
+    tags: [name:don-magnuson, name:stender-john-h, name:burke-frank-w, name:henry-r-heyburn, ok:fields-place]
   - id: cal.1960-11-26.china-leadership
     when: Nov. 26
     date: '1960-11-26'
@@ -24324,7 +24798,7 @@ entries:
     place: new-york-city
     thread: states-and-cities
     c: The American Municipal Association is to hold its 37th annual congress at the Waldorf-Astoria, New York.{1}
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: aec3c8f2
       rows:
@@ -24333,6 +24807,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-11-27.congo
     when: Nov. 27
@@ -24515,7 +24990,7 @@ entries:
     place: new-orleans
     thread: farm
     c: The National Milk Producers Federation is to hold its 44th annual convention at New Orleans.{1}
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: a1ad5c4f
       rows:
@@ -24524,6 +24999,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-11-27.consumers
     when: Nov. 27–30
@@ -24531,7 +25007,7 @@ entries:
     place: miami-beach
     thread: consumers
     c: The National Association of Food Chains is to hold its 27th annual meeting at the Americana Hotel, Miami Beach.{1}
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: 75aeb48d
       rows:
@@ -24539,6 +25015,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-11-27.consumers-2
     when: Nov. 27–Dec. 1
@@ -24546,7 +25023,7 @@ entries:
     place: new-york-city
     thread: consumers
     c: The National Association of Shoe Chain Stores is to hold the Popular Price Shoe Show of America at the New Yorker and Sheraton-Atlantic hotels, New York.{1}
-    n: '[[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Oct. 14, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: feaeeadc
       rows:
@@ -24554,6 +25031,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
     tags: [state:ny]
   - id: cal.1960-11-27.economy-3
     when: Nov. 27–Dec. 2
@@ -24561,12 +25039,13 @@ entries:
     place: hollywood-fl
     thread: economy
     c: The Investment Bankers Association of America's 49th annual convention, the Hollywood Beach Hotel and The Diplomat, Hollywood, Fla.{1}
-    n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: 1b5707eb
       rows:
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
   - id: cal.1960-11-28.economy
     when: Nov. 28
     date: '1960-11-28'
@@ -25194,7 +25673,7 @@ entries:
     place: milwaukee
     thread: farm
     c: The Vegetable Growers Association of America is to hold its annual convention at the Schroeder Hotel, Milwaukee.{1}
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: c38bca4d
       rows:
@@ -25202,6 +25681,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-11-28.state-legislatures
     when: Nov. 28
@@ -25209,7 +25689,14 @@ entries:
     place: washington
     thread: state-legislatures
     c: The American Veterans Committee's National Affairs Commission is to hold a working conference on reapportionment at the Presidential Arms Hotel, Washington.
-    n: '[[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-28.latin-america-4
+    when: Nov. 28
+    date: '1960-11-28'
+    place: washington
+    thread: latin-america
+    c: The Council of the Organization of American States is to open a conference studying Latin America's economic development, running to Dec. 14, at the Pan American Union, Washington.
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. Check: that it took place as announced.'
   - id: cal.1960-11-29.cuba
     when: Nov. 29
     date: '1960-11-29'
@@ -28346,13 +28833,14 @@ entries:
     place: new-york-city
     thread: press-and-broadcasting
     c: Sigma Delta Chi, the professional journalistic fraternity, is to hold its 51st convention at the Biltmore, New York.{1}
-    n: '[[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, ii. [[w.cq-weekly-report]], Oct. 28, 1960, ii. [[w.cq-weekly-report]], Nov. 4, 1960, ii. [[w.cq-weekly-report]], Nov. 25, 1960, ii. Check: that it took place as announced.'
     src:
       c: 7c16fa07
       rows:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+        - 'w.cq-weekly-report Nov. 25, 1960, ii: 1'
   - id: cal.1960-11.elections-1960-9
     when: Nov.
     date: 1960-11

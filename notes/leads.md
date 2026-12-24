@@ -4894,3 +4894,10 @@ Undated in the book, for another source:
 ### Names and facts not settled
 
 - The issue's masthead prints "Stephen Chatrnuck"; the row `stephen-chotrnuck` added to sources/people.yaml by this run is a misreading that no entry tags.
+
+## CQ Weekly Report, Nov. 25, 1960 (cq-1960-11-25, one Sonnet reader, merged Dec. 24, 2026)
+
+- Baker v. Carr and Pauling's appeal: CQ gives Nov. 22; the United States Reports would fix the day of the orders (cal.1960-11-22.court, cal.1960-11-22.court-2).
+- Oklahoma supreme court, Nov. 28 hearing on Wheeler: the outcome (cal.1960-11-18.elections-1960-3).
+- The events listed ahead on p. ii: whether each was held.
+- The Jackson subcommittee's staff report and the U.S. News interview of Rayburn (issue of Nov. 28): unread (cal.1960-11-22.transition-and-staff-nsc, cal.1960-11-25.congress-5).
