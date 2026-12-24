@@ -24,6 +24,8 @@ p. 1045 n.7 dates Adenauer's letter to Brandt on the plebiscite Mar. 17, 1960; t
 
 ## Passed over
 
+Rows for units the calendar already had were gone through on Dec. 23, 2026 (patch `2026-12-23-passed-over`): each took its cite and left the list; a row that stays only points to another document of the volume which the entry already cites.
+
 Routing marks and filing notes giving only a name or a passing on are covering papers (C10) and are not listed one by one; a cross-reference to another document of the volume is told where that document is. Background that the editors give on events before 1960 is outside the span.
 
 | p. | date | unit | ground |
@@ -35,13 +37,8 @@ Routing marks and filing notes giving only a name or a passing on are covering p
 | 1060 | 1957-10-23; 1958-10-31 | reports on French finances | outside the span |
 | 1063 | 1956-11-22; 1958-09-17; 1959-03-11 | NATO Council war papers; de Gaulle's directorate | outside the span |
 | 1085 | 1951-11-13 | the General Assembly debate on Article 107 | outside the span |
-| 1017, 1082 | 1961-09-19 | the General Assembly opens | already in the tree |
-| 1015, 1082 | 1961-09-17 | the Bundestag election | already in the tree |
-| 1082 | 1961-09-01 to 1961-09-06; 1961-10-17 to 1961-10-31 | the Belgrade conference; the Twenty-second Congress | already in the tree |
-| 1017, 1028 | 1961-07-17; 1961-07-19; 1961-07-25 | the three powers' memoranda; Kennedy's news conference; his speech | already in the tree |
-| 1072, 1084 | 1961-08-03 | the Soviet note to the Three Powers | already in the tree (the memorandum to Bonn added to it) |
-| 1077 | 1960-05-01 | the U-2 | already in the tree |
-| 1018, 1089 | 1961-08-08 | the NATO Council | already in the tree |
+| 1072, 1084 | 1961-08-03 | the Soviet note to the Three Powers | cited in cal.1961-08-03.berlin-and-vienna-2 (no. 255, 1084 n.23) |
+| 1018, 1089 | 1961-08-08 | the NATO Council | a pointer to Dok. 258, already cited on cal.1961-08-08.berlin-and-vienna-3 |
 
 ## Leads
 

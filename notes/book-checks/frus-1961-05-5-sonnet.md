@@ -56,4 +56,4 @@ The list was made document by document, footnotes and source notes included. Eve
 
 ### Threads
 
-- latin-america-colombia (made by another session): cal.1961-05-18.latin-america, cal.1961-05-15.latin-america-2; latin-america-venezuela: cal.1961-05-09.latin-america-2; south-africa: cal.1961-04-03.africa-2, cal.1961-05-17.africa; india and pakistan: cal.1961-05-18.south-asia.
+- latin-america-colombia (made by another session): cal.1961-05-18.latin-america, cal.1961-05-15.latin-america-2; latin-america-venezuela: cal.1961-05-09.latin-america-2; south-africa: cal.1961-04-03.africa, cal.1961-05-17.africa; india and pakistan: cal.1961-05-18.south-asia.

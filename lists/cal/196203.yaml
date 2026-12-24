@@ -377,6 +377,14 @@ entries:
     c: Blankenhorn expects the National Assembly to be dissolved within a week of the referendum on the coming Algerian cease-fire, with elections probably May 6 and 13.
     n: '[[w.akten-zur-auswartigen-politik]], no. 148, 707 n.14 (Blankenhorn''s telegram of Mar. 1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Blankenhorn.'
     tags: [name:blankenhorn-herbert]
+  - id: cal.1962-03-01.china
+    when: Mar. 1
+    date: '1962-03-01'
+    place: warsaw
+    thread: china
+    c: Warsaw. Cabot, the new American Ambassador, resumes the contact with Wang Bingnan, the 108th Sino-American talk.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 924 n.15. To check: FRUS 1961–63, XXII, 168–69, 187–88 (cited by AAPD, no. 205 n.15). Names: Cabot, Wang Bingnan.'
+    tags: [name:cabot-john-m, name:wang-bingnan]
   - id: cal.1962-03-02.testing
     when: Mar. 2
     date: '1962-03-02'
@@ -629,8 +637,15 @@ entries:
     also: [britain, defense]
     follows:
       - cal.1962-02-19.europe-and-the-alliance-6
-    c: Britain lays its proposal for a NATO Nuclear Committee.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 81, 413 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1997 (201) (cited there). Check: the place.'
+    c: Britain lays its proposal for a NATO Nuclear Committee.{1} The British representative hands the paper to the North Atlantic Council; it proposes a permanent committee to study nuclear strategy, to receive general information, share in managing weapons assigned to NATO and be consulted on their deployment.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 81, 413 n.14. [[w.ddf-1962]], I, no. 186, 626 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1997 (201) (cited there). Check: the place.'
+    src:
+      c: e9f5c546
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 81, 413 n.14: 1'
+        - 'w.ddf-1962 I, no. 186, 626 n.1: 2'
+    tags: [polity:uk]
+    aliases: [cal.1962-03-02.europe-and-the-alliance-2]
   - id: cal.1962-03-02.west-germany
     when: Mar. 2
     date: '1962-03-02'
@@ -660,6 +675,14 @@ entries:
     n: '[[w.akten-zur-auswartigen-politik]], no. 103, 521–22 (drafted by Sahm; submitted to the State Secretary). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Krapf, Norstad, Sahm. Check: the place.'
     tags: [name:krapf-franz, name:norstad-lauris, name:ulrich-sahm]
     aliases: [cal.1962-03-02.berlin-and-vienna-2]
+  - id: cal.1962-03-02.britain
+    when: Mar. 2
+    date: '1962-03-02'
+    place: london
+    thread: britain
+    also: [european-community]
+    c: Britain applies to join the Coal and Steel Community and Euratom.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18. To check: the volume''s no. 39 n.7 and no. 185 n.5 (cited by [[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18). Check: the place.'
   - id: cal.1962-03-03.mayors-new-orleans
     when: Mar. 3
     date: '1962-03-03'
@@ -1568,9 +1591,9 @@ entries:
     when: Mar. 5
     date: '1962-03-05'
     thread: thailand
-    c: 'Felt, with Unger, calls on Prime Minister Sarit: on SEATO, which Sarit thinks unhelpful; on Laos, where Felt delivers Kennedy''s message; on Souvanna Phouma; on intelligence coordination and communications; the counterinsurgency plan; and the Air Cobra exercise, which Sarit calls not useful.'
-    n: 'Telegram From the Embassy in Thailand to the Department of State, [FRUS 1961–63, XXIII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v23/d23) (telegram 1341, Mar. 6, 1962, midnight; Secret; Priority; signed Unger) Made public: FRUS 1961–63, XXIII (1994). See [[cal.1962-02-28.thailand]]. Names: Felt, Unger, Sarit, Kennedy, Souvanna. Check: the place; the first names of Unger and Bun Charoenchai.'
-    tags: [name:felt-harry-d, name:unger-leonard, name:sarit-thanarat, name:kennedy-john-f, name:souvanna-phouma]
+    c: 'Felt, with Unger, calls on Prime Minister Sarit: Sarit says SEATO has not been useful; Felt argues its military value. Sarit warns that neglecting Laos would let the Vietnamese and Chinese into all Southeast Asia and endanger northern Thailand; Felt delivers Kennedy''s message, and Sarit says the chief question is whether Souvanna Phouma is truly neutral. Sarit doubts Souphanouvong will join a reasonable coalition, though Phoumi and Souvanna might agree; he has an unconfirmed secret report that Souvanna is considering breaking with the Pathet Lao.'
+    n: 'Telegram From the Embassy in Thailand to the Department of State, [FRUS 1961–63, XXIII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v23/d23) (telegram 1341, Mar. 6, 1962, midnight; Secret; Priority; signed Unger) Made public: FRUS 1961–63, XXIII (1994). See [[cal.1962-02-28.thailand]]. Names: Felt, Unger, Sarit, Kennedy, Souvanna, Phoumi, Souphanouvong. Check: the place; the first names of Unger and Bun Charoenchai.'
+    tags: [name:felt-harry-d, name:unger-leonard, name:sarit-thanarat, name:kennedy-john-f, name:souvanna-phouma, name:phoumi-nosavan, name:souphanouvong]
   - id: cal.1962-03-05.elections-1962-2
     when: Mar. 5
     date: '1962-03-05'
@@ -1591,23 +1614,31 @@ entries:
     date: '1962-03-05'
     thread: africa-algeria-morocco
     also: [france]
-    c: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced.{1} Announced at Paris and Tunis at once, in the evening, for Mar. 7.{2}
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.ddf-1962]], I, no. 91, 262 n.1.'
+    c: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced.{1} Announced at Paris and Tunis at once, in the evening, for Mar. 7;{2} they run to Mar. 18.{3}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.ddf-1962]], I, no. 91, 262 n.1; [[w.gaulle-discours-et-messages-3]], 417.'
     src:
-      c: 1d439ee8
+      c: 122e0ef0
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
         - 'w.ddf-1962 I, no. 91, 262 n.1: 2'
+        - 'w.gaulle-discours-et-messages-3 417: 3'
     tags: [ok:fields-place]
   - id: cal.1962-03-05.soviet-union-agriculture
     when: Mar. 5
     date: '1962-03-05'
     place: moscow
     thread: soviet-union-agriculture
-    also: [china-polemic, soviet-union]
     c: 'Khrushchev opens the Central Committee plenum on agriculture at the Kremlin, the first part of his report reaffirming the line of the XX–XXII Congresses against the dogmatists: communism''s laws, the productive forces and "material interest", which is no concession to bourgeois ideology. He implicitly answers Chinese critics who fault Soviet Communists for showing their ideal as a laden table, mocking sermons in the spirit of the first Christians and a banquet of "perfectly equal people" before empty plates.'
     n: '[[w.ddf-1962]], I, no. 82, 240 n.2. Dejean''s telegram of Mar. 6. To check: Dejean, telegrams 1104–1112, Mar. 6, 1962 (cited by [[w.ddf-1962]], I, 240 n.2). Made public: [[w.ddf-1962]] (1998). Names: Khrushchev, Dejean.'
-    tags: [name:khrushchev-nikita-s, name:dejean-maurice, polity:ussr, polity:prc]
+    tags: [polity:ussr]
+  - id: cal.1962-03-05.thailand-8
+    when: Mar. 5
+    date: '1962-03-05'
+    thread: thailand
+    part_of: cal.1962-03-05.thailand-7
+    c: Sarit reports Chinese-language orders heard around Nam Tha, and Phoumi's word of French firing orders to enemy artillery. Felt urges a center to coordinate all intelligence; Sarit asks more help with communications and, on counterinsurgency, worries at slow U.S. action. Dawee says Thai plans are close to the U.S. one. Sarit calls Air Cobra not useful and unaffordable, with too many exercises and plans and not enough action; Felt backs shared costs. Unger finds Sarit holding his views on Laos and SEATO with less conviction.
+    n: 'Telegram From the Embassy in Thailand to the Department of State, [FRUS 1961–63, XXIII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v23/d23) (telegram 1341, Mar. 6, 1962). Made public: FRUS 1961–63, XXIII (1994). See [[cal.1962-03-05.thailand-7]]. Names: Sarit, Phoumi, Felt, Dawee, Unger.'
+    tags: [name:sarit-thanarat, name:felt-harry-d, name:unger-leonard, name:phoumi-nosavan, name:dawee-chullasapya, ok:fields-place]
   - id: cal.1962-03-05.soviet-union-agriculture-3
     when: Mar. 5–9
     date: '1962-03-05'
@@ -1617,6 +1648,15 @@ entries:
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 761 (comment 30 to Section V, citing *KPSS v rezoliutsiiakh*, X, 217–30), 775 (VIII, comments, n.2, the editors'' note). Made public: 2009. See [[cal.1962-03-07.soviet-union-leadership]].'
     tags: [polity:ussr, vis:only:ussr]
     aliases: [cal.1962-03-05.soviet-union-agriculture-2]
+  - id: cal.1962-03-05.soviet-union-agriculture-4
+    when: Mar. 5
+    date: '1962-03-05'
+    place: moscow
+    thread: soviet-union-agriculture
+    also: [china-polemic, soviet-union]
+    c: 'Khrushchev opens the Central Committee plenum on agriculture at the Kremlin, the first part of his report reaffirming the line of the XX–XXII Congresses against the dogmatists: communism''s laws, the productive forces and "material interest", which is no concession to bourgeois ideology. He implicitly answers Chinese critics who fault Soviet Communists for showing their ideal as a laden table, mocking sermons in the spirit of the first Christians and a banquet of "perfectly equal people" before empty plates.'
+    n: '[[w.ddf-1962]], I, no. 82, 240 n.2. Dejean''s telegram of Mar. 6. To check: Dejean, telegrams 1104–1112, Mar. 6, 1962 (cited by [[w.ddf-1962]], I, 240 n.2). Made public: [[w.ddf-1962]] (1998). Names: Khrushchev, Dejean.'
+    tags: [name:khrushchev-nikita-s, name:dejean-maurice, polity:ussr, polity:prc]
   - id: cal.1962-03-05.testing-2
     when: Mar. 5
     date: '1962-03-05'
@@ -1626,8 +1666,8 @@ entries:
     follows:
       - cal.1962-02-17.testing
     c: The French Foreign Ministry declares that France will take no part in the Geneva meeting of the eighteen on Mar. 14, recalling its indication of Feb. 9 of extreme reserve; no delegation, not even an observer, is to go, as announced on Mar. 6.
-    n: '[[w.ddf-1962]], I, no. 49, 147 n.3; no. 59, 180 n.4; [[w.akten-zur-auswartigen-politik]], no. 73, 373 n.8. See [[cal.1962-02-09.testing]]; [[w.akten-zur-auswartigen-politik]], no. 109, 535 n.4 (announced Mar. 6; Europa-Archiv 1962, D 188, cited there).'
-    aliases: [cal.1962-03-05.testing-3, cal.1962-03-05.france]
+    n: '[[w.ddf-1962]], I, no. 49, 147 n.3; no. 59, 180 n.4; [[w.akten-zur-auswartigen-politik]], no. 73, 373 n.8. [[w.ddf-1962]], I, no. 172, 569 n.6. See [[cal.1962-02-09.testing]]; [[w.akten-zur-auswartigen-politik]], no. 109, 535 n.4 (announced Mar. 6; Europa-Archiv 1962, D 188, cited there).'
+    aliases: [cal.1962-03-05.testing-3, cal.1962-03-05.france, cal.1962-03-05.testing-4]
   - id: cal.1962-03-05.britain
     when: Mar. 5
     date: '1962-03-05'
@@ -1980,7 +2020,7 @@ entries:
     follows:
       - cal.1962-03-05.thailand-5
     c: 'The Rusk–Thanat statement: the United States guarantees Thailand''s defense.{1} Rusk reaffirms that the preservation of the independence and integrity of Thailand is vital to the national interest of the United States and to world peace, and that the Treaty obligation of the United States "does not depend upon the prior agreement of all other parties to the Treaty, since this Treaty obligation is individual as well as collective"; in an attack the United States intends to give full effect to its obligations to act "in accordance with its constitutional processes." He regards its commitments under the Treaty and its bilateral aid agreements as an important basis for action against indirect aggression, and the United States is to accelerate deliveries to the Thai armed forces. Rusk reviews the American actions to help South Vietnam against indirect aggression; Thanat: Thailand will pursue vigorously its economic and social welfare and its people''s safety. The Joint Thai-United States Committee at Bangkok to continue. The two agree on a free, independent and truly neutral Laos, and discuss an early treaty of friendship, commerce and navigation to replace the treaty of 1937.{2}'
-    n: '"Secretary Rusk, Thai Foreign Minister Discuss Matters of Mutual Concern," [[w.department-of-state-bulletin]], [Mar. 26, 1962, 498–99](https://archive.org/details/departmentofstat461962unit/page/498/mode/1up) (the joint statement, press release 145 of Mar. 6). [[w.guan-vietnamese-communists-relations-with]], 220; [[w.department-of-state-bulletin]], [Mar. 26, 1962, 498–99](https://archive.org/details/departmentofstat461962unit/page/498/mode/1up). [[w.gibbons-u-s-government-and]], II, 114 (the agreement: the United States "would honor its pledge to defend Thailand under the SEATO Treaty even if no other SEATO nations were willing to act"); [[w.moyar-triumph-forsaken]], 162 ("in March," the pledge to defend Thailand unilaterally that the Thais had asked; not the day, the form or the signers). The order: after [[cal.1962-03-05.thailand-5]], the dates alone: Kennedy sees Thanat Mar. 5 ([[cal.1962-03-05.thailand-5]]). To check: Department of State press release 145, Mar. 6, 1962 (the joint statement; printed in the Bulletin as cited). See [[cal.1962-02-27.laos]].'
+    n: '[FRUS 1964–68, XXVII, doc. 332](https://history.state.gov/historicaldocuments/frus1964-68v27/d332) (attachment, para. 2b, among the pledges cited). [FRUS 1964–68, XXVII, doc. 329](https://history.state.gov/historicaldocuments/frus1964-68v27/d329) (the Rusk–Thanat communiqué reaffirming the commitment in effect on a bilateral basis). "Secretary Rusk, Thai Foreign Minister Discuss Matters of Mutual Concern," [[w.department-of-state-bulletin]], [Mar. 26, 1962, 498–99](https://archive.org/details/departmentofstat461962unit/page/498/mode/1up) (the joint statement, press release 145 of Mar. 6). [[w.guan-vietnamese-communists-relations-with]], 220; [[w.department-of-state-bulletin]], [Mar. 26, 1962, 498–99](https://archive.org/details/departmentofstat461962unit/page/498/mode/1up). [[w.gibbons-u-s-government-and]], II, 114 (the agreement: the United States "would honor its pledge to defend Thailand under the SEATO Treaty even if no other SEATO nations were willing to act"); [[w.moyar-triumph-forsaken]], 162 ("in March," the pledge to defend Thailand unilaterally that the Thais had asked; not the day, the form or the signers). The order: after [[cal.1962-03-05.thailand-5]], the dates alone: Kennedy sees Thanat Mar. 5 ([[cal.1962-03-05.thailand-5]]). To check: Department of State press release 145, Mar. 6, 1962 (the joint statement; printed in the Bulletin as cited). See [[cal.1962-02-27.laos]].'
     src:
       c: f75ac6ab
       rows:
@@ -1989,6 +2029,7 @@ entries:
         - 'w.department-of-state-bulletin [Mar. 26, 1962, 498–99]: 2'
         - 'w.gibbons-u-s-government-and II, 114: ?'
         - 'w.moyar-triumph-forsaken 162: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v27/d329: 1'
     gloss:
       title: Commentary
       text:
@@ -2315,6 +2356,24 @@ entries:
     c: 'Monnet to Sulzberger: Britain will certainly come into the Common Market this year; the forces working for it are too strong, the British reasonable, and no one could take the responsibility of keeping them out.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 148, 707 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Monnet, Sulzberger. Check: the place.'
     tags: [name:monnet-jean, name:sulzberger-c-l]
+  - id: cal.1962-03-06.china-moscow
+    when: Mar. 6
+    date: '1962-03-06'
+    place: bonn
+    thread: china-moscow
+    also: [europe-and-the-alliance]
+    c: 'Welczeck, for NATO''s Far East experts: the gap between Moscow and Peking exists, but a full break or war is unrealistic; China backed Moscow without reserve on its renewed tests, Germany, Berlin and supplying the Pathet Lao, and will again whenever Moscow steers against the West.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 923 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Welczeck. Check: the place.'
+    tags: [name:johannes-graf-welczeck]
+  - id: cal.1962-03-06.laos-2
+    when: Mar. 6
+    date: '1962-03-06'
+    place: bonn
+    thread: laos
+    also: [china-foreign]
+    c: 'Bassler notes: at Geneva China holds back, seeming to agree with Moscow, but fears an American–Soviet bargain on neutralizing Laos and, having the longer lever through the Pathet Lao, will block the princes until a popular-front government oriented on Peking is assured.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 924 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bassler. Check: the place.'
+    tags: [name:hilmar-bassler]
   - id: cal.1962-03-07.opinion-5
     when: Mar. 7
     date: '1962-03-07'
@@ -2810,6 +2869,22 @@ entries:
     c: 'Kennedy, in Washington: for economic reasons, agriculture, labor and business, and political ones, the U.S. should be more closely associated with the great effort in Europe.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 148, 708 n.18. To check: Public Papers, Kennedy, 1962, 194–95. Names: Kennedy.'
     tags: [name:kennedy-john-f]
+  - id: cal.1962-03-07.india
+    when: Mar. 7
+    date: '1962-03-07'
+    place: bombay
+    thread: india
+    c: Köhler ascribes Menon's overwhelming re-election to Nehru's appeal, the votes of the strong communists and of the many Catholics after Cardinal Gracias spoke for him.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 275, 1224 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the Schriftbericht to the New Delhi embassy, B 12 (Referat 709), Bd. 1245 (cited by [[w.akten-zur-auswartigen-politik]], no. 275, 1224 n.14). Names: Köhler, Menon, Nehru, Gracias.'
+    tags: [name:heinrich-kohler, name:menon-v-k-krishna, name:nehru-jawaharlal, name:valerian-gracias]
+  - id: cal.1962-03-07.trade
+    when: Mar. 7
+    date: '1962-03-07'
+    place: geneva
+    thread: trade
+    also: [european-community]
+    c: 'At Geneva the United States and the Common Market sign a tariff agreement after negotiations open since Sept. 1, 1960: the Six are to cut most American industrial goods'' duties gradually by 20 percent, with much smaller concessions to Europe.'
+    n: '[[w.ddf-1962]], II, no. 91, 255 n.2.'
   - id: cal.1962-03-08.soviet-union
     when: Mar. 8
     date: '1962-03-08'
@@ -3273,6 +3348,14 @@ entries:
     also: [morocco]
     c: 'A Rabat dispatch: the Algerian–Moroccan dispute made little headway in recent talks between Morocco''s leaders and the rebel executive; on the frontier the Moroccans got no concession, and talks are to resume after peace in Algeria.'
     n: '[[w.ddf-1962]], I, no. 123, 411 n.1. Made public: [[w.ddf-1962]] (1998).'
+  - id: cal.1962-03-08.guinea
+    when: Mar. 8–16
+    date: '1962-03-08'
+    thread: guinea
+    also: [france]
+    c: France and Guinea take up the aviation talks again and hold them normally; a quarter of the arrears is transferred as agreed on Apr. 10.
+    n: '[[w.ddf-1962]], II, no. 89, 248 n.1. The transfer is dated Apr. 10. Names: Touré.'
+    tags: [name:sekou-toure]
   - id: cal.1962-03-09.opinion-5
     when: Mar. 9
     date: '1962-03-09'
@@ -3607,6 +3690,13 @@ entries:
     c: Grewe telegraphs that he is somewhat saddened that Kennedy's remarks linking the assets and the bonds are now called a joke.
     n: '[[w.akten-zur-auswartigen-politik]], no. 120, 581 n.28 (Dok. 118). Names: Grewe, Kennedy. Check: the wording.'
     tags: [name:grewe-wilhelm, name:kennedy-john-f]
+  - id: cal.1962-03-09.china-moscow
+    when: Mar. 9
+    date: '1962-03-09'
+    thread: china-moscow
+    also: [europe-and-the-alliance]
+    c: An American paper to NATO, "The Sino-Soviet Conflict and Its Implications".
+    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 920 n.3.'
   - id: cal.1962-03-10.vietnam-hanoi
     when: Mar. 10
     date: '1962-03-10'
@@ -3858,14 +3948,15 @@ entries:
     place: geneva
     thread: berlin-and-vienna
     also: [east-germany]
-    c: 'Geneva, after dinner: Rusk and Home to Gromyko on the harassment of the air corridors to Berlin, Soviet bombers dropping chaff three days before, flights filed for the hours of the Western airlines.{1} Rusk: not tolerable; the United States would not shrink from the danger. Gromyko: the Soviet note answers it; the Soviet Union will look to its own interests and East Germany''s.{2}'
-    n: '[FRUS 1961–63, XV, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v15/d7). [[w.sorensen-kennedy]], 596 (the chaff); [[w.akten-zur-auswartigen-politik]], no. 132, 635 (Rusk''s and Home''s reproaches). Check: Rusk has Home shout at Gromyko over the chaff, "This harassment has got to stop!", and the harassment end soon after, undated ([[w.rusk-as-i-saw-it-1990]], 225–26). Names: Rusk, Douglas-Home, Gromyko.'
+    c: 'Geneva, after dinner: Rusk and Home to Gromyko on the harassment of the air corridors to Berlin, Soviet bombers dropping chaff three days before, flights filed for the hours of the Western airlines.{1} Rusk: not tolerable; the United States would not shrink from the danger. Gromyko: the Soviet note answers it; the Soviet Union will look to its own interests and East Germany''s.{2} On the spot, East German authorities and the Soviet command make many incidents from January to March.{3}'
+    n: '[FRUS 1961–63, XV, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v15/d7). [[w.sorensen-kennedy]], 596 (the chaff); [[w.akten-zur-auswartigen-politik]], no. 132, 635 (Rusk''s and Home''s reproaches); [[w.gaulle-discours-et-messages-3]], 437 n.1. Check: Rusk has Home shout at Gromyko over the chaff, "This harassment has got to stop!", and the harassment end soon after, undated ([[w.rusk-as-i-saw-it-1990]], 225–26). Names: Rusk, Douglas-Home, Gromyko.'
     src:
-      c: 09b7e576
+      c: 5c7dd74f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d7: 1, 2'
         - 'w.sorensen-kennedy 596: 1'
         - 'w.akten-zur-auswartigen-politik no. 132, 635: ?'
+        - 'w.gaulle-discours-et-messages-3 437 n.1: 3'
     tags: [name:rusk-dean, name:douglas-home-alec, name:gromyko-andrei, a:place:geneva, a:place:berlin, a:polity:us, a:polity:ussr, a:polity:ddr]
   - id: cal.1962-03-11.china-leadership
     when: Mar. 11
@@ -4757,9 +4848,10 @@ entries:
     follows:
       - cal.1962-03-13.west-germany-14
     part_of: cal.1962-03-13.west-germany
-    c: 'Gromyko: Bonn seems unwilling to settle the minor case of Pripoltsev satisfactorily, which challenges Moscow to treat Germans in the Soviet Union badly too, a contest nobody should want; a release would be welcomed. Schröder: Bonn has no thought of treating Soviet citizens badly or of such a contest; he cannot answer now but will look into the case.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 124, 606–07. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-03-13.west-germany-14]], the record''s sequence. Names: Gromyko, Pripoltsev, Schröder. Check: the name "Pripoltsev" (Pripoltsev in the record).'
-    tags: [name:gromyko-andrei, name:schroder-gerhard, name:valentin-pripoltsev]
+    c: 'Gromyko: Bonn seems unwilling to settle the minor case of Pripoltsev satisfactorily, which challenges Moscow to treat Germans in the Soviet Union badly too, a contest nobody should want; a release would be welcomed. Schröder: Bonn has no thought of treating Soviet citizens badly or of such a contest; he cannot answer now but will look into the case. Recalling it to Smirnov on May 15, Schröder says he promised to put the case to the Cabinet again, not before May.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 124, 606–07; [[w.akten-zur-auswartigen-politik]], no. 208, 943 and n.5 (Schröder''s account of May 15). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-03-13.west-germany-14]], the record''s sequence. Names: Gromyko, Pripoltsev, Schröder, Smirnov. Check: the name "Pripoltsev" (Pripoltsev in the record).'
+    tags: [name:gromyko-andrei, name:schroder-gerhard, name:valentin-pripoltsev, name:smirnov-andrei-a]
+    aliases: [cal.1962-03-13.berlin-and-vienna-5]
     time_zone: Europe/Zurich
   - id: cal.1962-03-13.west-germany-16
     when: Mar. 13
@@ -4842,7 +4934,7 @@ entries:
     thread: testing
     also: [berlin-and-vienna]
     c: Eighteen-Nation Disarmament Committee opens at Geneva.{1} Rusk and Gromyko on Berlin there.{2} Seventeen states take part, not France.{3} The opening sitting lasts forty minutes, a chair kept at the table for France.{4} Rusk and Gromyko met on Mar. 12, 13, 19, 20, 26 and 27.{5}
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1; [[w.akten-zur-auswartigen-politik]], no. 128, 621 n.1. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech); [[w.akten-zur-auswartigen-politik]], no. 130, 627 n.3 (the conference opens). [[w.ddf-1962]], I, no. 130, 427 n.3. To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1; [[w.akten-zur-auswartigen-politik]], no. 128, 621 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1962. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech); [[w.akten-zur-auswartigen-politik]], no. 130, 627 n.3 (the conference opens). [[w.ddf-1962]], I, no. 130, 427 n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the opening). [[w.ddf-1962]], I, no. 193, 661 n.4 (Rusk and Gromyko at Geneva in March, on the margin of the disarmament conference, which the editors date Mar. 16–31). [[w.ddf-1962]], II, no. 20, 75 n.1 (France absent by de Gaulle''s decision, the bomb to go on). Check: [[w.ddf-1962]], I, no. 193, 661 n.4, dates the conference Mar. 16–31. To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
     src:
       c: 00659bb8
       rows:
@@ -4854,10 +4946,14 @@ entries:
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
         - 'w.gaulle-discours-et-messages-vol 127 n.1: 1, 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
-        - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 128, 621 n.1: 4'
         - 'w.akten-zur-auswartigen-politik no. 130, 627 n.3: ?'
         - 'w.ddf-1962 I, no. 130, 427 n.3: 5'
+        - 'w.ddf-1962 I, no. 172, 569 n.7: ?'
+        - 'w.ddf-1962 I, no. 193, 661 n.4: 2'
+        - 'w.ddf-1962 II, no. 20, 75 n.1: 3'
+        - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2, 3'
     tags: [name:gromyko-andrei, name:rusk-dean, a:place:geneva, a:place:berlin]
     short: the Eighteen-Nation Committee
     time_range:
@@ -5050,9 +5146,14 @@ entries:
     date: '1962-03-14'
     thread: africa
     also: [france]
-    c: Tombalbaye, President of Chad, on an official visit to France, Mar. 14–17.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: Tombalbaye.'
-    tags: [name:tombalbaye-francois, ok:name-untagged]
+    c: 'Tombalbaye, President of Chad, on an official visit to France, Mar. 14–17.{1} At Bry-sur-Marne and at the Élysée de Gaulle welcomes him: Chad gave Free France courage and hope, joining it on Aug. 27, 1940, under Éboué, Pleven and Marchand, and was the base of Leclerc''s forces; it is now an independent state and a friend, at the heart of Africa.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 414–16. Names: Tombalbaye, de Gaulle.'
+    src:
+      c: 640ba02a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 414–16: 2'
+    tags: [name:tombalbaye-francois, ok:name-untagged, name:de-gaulle-charles]
   - id: cal.1962-03-14.africa-2
     when: Mar. 14
     date: '1962-03-14'
@@ -5528,7 +5629,7 @@ entries:
     place: leopoldville
     thread: congo
     c: Tshombe goes to Léopoldville for talks with Adoula.
-    n: '[[w.ddf-1962]], I, no. 74, 222 n.1. Made public: [[w.ddf-1962]] (1998). Names: Tshombe, Adoula.'
+    n: '[[w.ddf-1962]], I, no. 74, 222 n.1. [[w.ddf-1962]], II, no. 20, 70 n.1. Made public: [[w.ddf-1962]] (1998). Names: Tshombe, Adoula.'
     tags: [name:tshombe-moise, name:adoula-cyrille, polity:zr]
   - id: cal.1962-03-15.european-community
     when: Mar. 15
@@ -5538,8 +5639,13 @@ entries:
     also: [france]
     follows:
       - cal.1962-02-22.european-community-3
-    c: The study commission on a political union, under Fouchet, sits again in Paris.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 90, 448 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: [[w.akten-zur-auswartigen-politik]], no. 122 n.13 (cited there). Names: Fouchet. Check: the substance.'
+    c: The study commission on a political union, under Fouchet, sits again in Paris.{1} It submits a draft treaty with the delegations' alternative wordings, setting France's draft of Jan. 18 beside the common one of the other five.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 90, 448 n.19. [[w.akten-zur-auswartigen-politik]], no. 272, 1209 n.25. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Fouchet. Check: the substance.'
+    src:
+      c: 2bc4d664
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 90, 448 n.19: 1'
+        - 'w.akten-zur-auswartigen-politik no. 272, 1209 n.25: 2'
     tags: [name:fouchet-christian]
   - id: cal.1962-03-15.europe-and-the-alliance
     when: Mar. 15
@@ -6139,13 +6245,18 @@ entries:
     place: evian
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Évian. France and the Algerian provisional government sign a cease-fire, from Mar. 19, with a referendum on independence to follow. Kennedy''s statement.{1} By the count of the editors of the *Lettres*, the war has killed about 180,000 Algerian Muslims, those on both sides added together.{2} De Gaulle reports it in a radio and television address.{3} The accords: a cease-fire, an amnesty decree, a general declaration, the referendum and provisional-authority texts and declarations of principles; French forces to come down to 80,000 within twelve months of self-determination, the rest within twenty-four more.{4}'
-    n: 'Statement by the President on the French-Algerian Cease-fire Agreement, [1962 Pub. Papers 246](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306) (Mar. 18, 1962). FRUS 1961–63, XXI, docs. [62](https://history.state.gov/historicaldocuments/frus1961-63v21/d62), [63](https://history.state.gov/historicaldocuments/frus1961-63v21/d63). [[w.gaulle-lettres-notes-et-carnets]], 413 n.3; [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (the Algerian war over three years before); [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.ddf-1962]], I, no. 91, 301 n.1 and 267 n.2. [[w.akten-zur-auswartigen-politik]], no. 120, 579 n.21 (the Évian talks of Mar. 7–18). [[w.akten-zur-auswartigen-politik]], no. 141, 672 (the lease of the Reggane test site). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. To check: [[w.connelly-diplomatic-revolution]]; [[w.byrne-mecca-of-revolution]].'
+    c: 'Évian.{5} France and the Algerian provisional government sign a cease-fire, from Mar. 19, with a referendum on independence to follow.{6} Kennedy''s statement.{7} By the count of the editors of the *Lettres*, the war has killed about 180,000 Algerian Muslims, those on both sides added together.{2} De Gaulle reports it in a radio and television address.{3} The accords: a cease-fire, an amnesty decree, a general declaration, the referendum and provisional-authority texts and declarations of principles; French forces to come down to 80,000 within twelve months of self-determination, the rest within twenty-four more.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '1'
+      '4': '1'
+    n: 'Statement by the President on the French-Algerian Cease-fire Agreement, [1962 Pub. Papers 246](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306) (Mar. 18, 1962). FRUS 1961–63, XXI, docs. [62](https://history.state.gov/historicaldocuments/frus1961-63v21/d62), [63](https://history.state.gov/historicaldocuments/frus1961-63v21/d63). [[w.gaulle-lettres-notes-et-carnets]], 413 n.3; [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (the Algerian war over three years before); [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.ddf-1962]], I, no. 91, 301 n.1 and 267 n.2. [[w.akten-zur-auswartigen-politik]], no. 120, 579 n.21 (the Évian talks of Mar. 7–18). [[w.akten-zur-auswartigen-politik]], no. 141, 672 (the lease of the Reggane test site). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. [[w.ddf-1962]], I, no. 199, 687 (the Évian declarations of Mar. 19, as Couve cites them). [[w.ddf-1962]], II, no. 41, 123 n.2. [[w.akten-zur-auswartigen-politik]], no. 220, 990 n.13. [[w.akten-zur-auswartigen-politik]], no. 221, 991 n.3; [[w.gaulle-discours-et-messages-3]], chronology, 1962. To check: [[w.connelly-diplomatic-revolution]]; [[w.byrne-mecca-of-revolution]].'
     src:
       c: 8f9b71fb
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d62: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306: 5, 6, 7'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d62: 5, 6, 7'
         - 'w.gaulle-lettres-notes-et-carnets 413 n.3: 2'
         - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
@@ -6153,7 +6264,12 @@ entries:
         - 'w.ddf-1962 I, no. 91, 301 n.1 and 267 n.2: 4'
         - 'w.akten-zur-auswartigen-politik no. 120, 579 n.21: ?'
         - 'w.akten-zur-auswartigen-politik no. 141, 672: ?'
-        - 'w.akten-zur-auswartigen-politik no. 163, 772 n.21: 1, 2, 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 163, 772 n.21: 5, 6, 7, 2, 3, 4'
+        - 'w.ddf-1962 I, no. 199, 687: ?'
+        - 'w.ddf-1962 II, no. 41, 123 n.2: 5, 6, 7, 2, 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 220, 990 n.13: 6'
+        - 'w.akten-zur-auswartigen-politik no. 221, 991 n.3: 6'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 5'
     tags: [name:kennedy-john-f, polity:dz, a:place:evian, a:polity:fr]
     short: Évian and Algeria's independence
     time_range:
@@ -6320,6 +6436,16 @@ entries:
     c: Couve circulates that the Évian talks have concluded and posts may use circular no. 20's guidance for conversations and local press, handing papers no written notes; de Gaulle's and Joxe's addresses, the message to Parliament and the government's statement will follow for distribution.
     n: '[[w.ddf-1962]], I, no. 90, 257 and nn.1–2. Circular no. 23, sent at 7 p.m., drafted on Mar. 17; to all posts except the states of the African and Malagasy Union. Made public: [[w.ddf-1962]] (1998). Names: Couve de Murville, de Gaulle, Joxe.'
     tags: [name:couve-de-murville-maurice, name:de-gaulle-charles, name:louis-joxe, polity:fr, polity:dz]
+  - id: cal.1962-03-18.africa-algeria-morocco-4
+    when: Mar. 18
+    date: '1962-03-18'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    part_of: cal.1962-03-18.africa
+    c: 'De Gaulle on radio and television: the cease-fire and self-determination satisfy France''s reason. Its interest requires that Algeria dispose of itself; Algeria''s needs and the French community there require association; and ties of 132 years make the peoples fit to walk together. The settlement is due to the Republic, the army and above all the French people; its approval must now be asked.'
+    n: '[[w.gaulle-discours-et-messages-3]], 417–19. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-03-18.africa-algeria-morocco-3
     when: Mar. 18
     date: '1962-03-18'
@@ -6533,7 +6659,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: Provisional institutions and executive set up in Algeria under Christian Fouchet, named High Commissioner.{1} Decrees 62-305, on the referendum, and 62-306, on the provisional authority, are published with the accords in the Journal officiel of Mar. 20.{2}
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, no. 91, 301 n.1. Names: Fouchet.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, no. 91, 301 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Fouchet.'
     src:
       c: 4e69ca19
       rows:
@@ -6563,11 +6689,11 @@ entries:
     date: '1962-03-19'
     place: geneva
     thread: berlin-and-vienna
-    also: [soviet-union]
+    also: [soviet-union, west-germany]
     c: 'Geneva, in the margin of the conference: at a new talk Gromyko hands Rusk a Soviet memorandum on "General principles" of the Berlin problem: a peace treaty; West Berlin a free city, the occupation troops replaced by token U.N. or neutral contingents for three to five years; an international access authority; non-transfer of nuclear arms, a NATO–Warsaw Pact nonaggression pact and no force against borders taken as given, the Soviet position on Germany and Berlin unchanged. Hase, Mar. 21: intransigent, almost a step back.'
-    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.1 (the memorandum handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the memorandum handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.5, 667 n.8, 669 n.13. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Hase.'
-    tags: [name:rusk-dean, name:gromyko-andrei, name:karl-gunther-von-hase]
-    aliases: [cal.1962-03-19.berlin-and-vienna-2, cal.1962-03-19.berlin-and-vienna-4]
+    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.1 (the memorandum handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the memorandum handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.5, 667 n.8, 669 n.13. [[w.akten-zur-auswartigen-politik]], no. 299, 1328 and n.4 (Gromyko on July 21: the paper on access and East German sovereignty unanswered). [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Hase. Check: Smirnov, June 6, names an arbitration commission too among the proposals ([[w.akten-zur-auswartigen-politik]], no. 232, 1040 and n.8).'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:karl-gunther-von-hase, polity:ussr, polity:us, polity:ddr]
+    aliases: [cal.1962-03-19.berlin-and-vienna-2, cal.1962-03-19.berlin-and-vienna-4, cal.1962-03-19.berlin-and-vienna-5, cal.1962-03-19.berlin-and-vienna-7, cal.1962-03-19.berlin-and-vienna-8]
   - id: cal.1962-03-19.west-germany
     when: Mar. 19
     date: '1962-03-19'
@@ -6601,6 +6727,39 @@ entries:
     c: 'Mende, the FDP chairman, with Kennedy: asked what the West should do if Geneva fails, how far to concede on recognizing the zone and the Oder–Neisse line, and whether West Germans would bear a war over Berlin, Mende answers in the government''s line: the zone regime, a system of slavery, borne at most; little hope the border would ever change, its acceptance conceivable only with reunification, not for a shaky status quo; most would defend their freedom and West Berlin''s. Mende was in the U.S. Mar. 19–28.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 150, 716 n.17 (Grewe''s telegram of Mar. 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Mende, Kennedy.'
     tags: [name:mende-erich, name:kennedy-john-f]
+  - id: cal.1962-03-19.berlin-and-vienna-6
+    when: Mar. 19
+    date: '1962-03-19'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: Paris. Froment-Meurice writes a note for Laloy on BQD-CC-11, which lists military counter-measures that could be taken fairly easily against harassment of access short of blockade.
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998). Names: Froment-Meurice, Laloy.'
+    tags: [name:froment-meurice-henri, name:laloy-jean-leonard]
+  - id: cal.1962-03-19.european-community-2
+    when: Mar. 19
+    date: '1962-03-19'
+    place: bonn
+    thread: european-community
+    also: [turkey, france]
+    c: 'Ministerial Director Jansen: France agrees that association with Turkey matters politically, but its spokesmen at Brussels avoid commitments, objecting to an eventual customs union for so weak an economy; without one Turkey, expecting Greece''s treatment, would be upset, and GATT would raise difficulties.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 229, 1027 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Jansen, note of Mar. 19, 1962, B 20-200, vol. 608 (cited by [[w.akten-zur-auswartigen-politik]], 1027 n.4). Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1962-03-19.yugoslavia
+    when: Mar. 19
+    date: '1962-03-19'
+    thread: yugoslavia
+    also: [france, africa-algeria-morocco]
+    c: Tito congratulates de Gaulle on the agreement reached with the GPRA and hopes for good and friendly relations between France and Yugoslavia.
+    n: '[[w.ddf-1962]], II, no. 63, 161 and 161 n.5. Names: Tito, de Gaulle.'
+    tags: [name:tito-josip-broz, name:de-gaulle-charles]
+  - id: cal.1962-03-19.africa-algeria-morocco-3
+    when: Mar. 19
+    date: '1962-03-19'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: The exodus of Europeans from Algeria turns to panic. Nearly a million will be counted repatriated, among them 60,000 Muslims, children not included, from the auxiliary units.
+    n: '[[w.ddf-1962]], II, no. 67, 172 n.2.'
   - id: cal.1962-03-20.soviet-union-space
     when: Mar. 20
     date: '1962-03-20'
@@ -6998,8 +7157,13 @@ entries:
     date: '1962-03-20'
     thread: africa-algeria-morocco
     also: [france]
-    c: De Gaulle's message to Parliament, in extraordinary session, announcing a referendum on the Évian accords.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.akten-zur-auswartigen-politik]], no. 148, 709 n.23 (the referendum announced). Names: de Gaulle.'
+    c: De Gaulle's message to Parliament, in extraordinary session, announcing a referendum on the Évian accords.{1} He refers to the referendum, under Article 11, a bill approving the government's declarations of Mar. 19, letting the President conclude the acts of cooperation and, until Algerian public powers exist, legislate by ordinance or decree; he says the difficulties of application need these means.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.akten-zur-auswartigen-politik]], no. 148, 709 n.23 (the referendum announced); [[w.gaulle-discours-et-messages-3]], 420–21. Names: de Gaulle.'
+    src:
+      c: ad0bb623
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 420–21: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
   - id: cal.1962-03-20.africa-algeria-morocco-2
     when: Mar. 20
@@ -7055,7 +7219,7 @@ entries:
     follows:
       - cal.1962-03-19.berlin-and-vienna
     c: 'Geneva, working dinner: Rusk and Gromyko talk mostly of Berlin, in light of new instructions to Gromyko. Gromyko hands Rusk a paper on free transit of civilians and freight to the Free City of West Berlin across East Germany: the city''s authorities decide who may enter; travellers meet the formalities agreed with the transit state. Rusk calls Gromyko''s paper disappointing; vital American interests are at stake, a solution for all Berlin preferred, the city no part of the Federal Republic but an American responsibility, the Western troops to stay until some comprehensive settlement such as German reunification and general disarmament. Gromyko: the Soviets are categorically against their staying. Rusk: the three interests are meant literally; no dangerous games on the roof of a house where millions live. Hase, Mar. 21: East Germany would get full control of all traffic to West Berlin, air traffic too; agreeing on transit with it would mean recognizing it, which is unacceptable. Bonn (Ritter) later passes its delegation the impression that the talk was very valuable.'
-    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.2 (the dinner, a paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the dinner, a paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 665–66 n.3, 669 n.12 (the transit paper, Hase); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.6 (the talk). Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Hase, Ritter.'
+    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.2 (the dinner, a paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the dinner, a paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 665–66 n.3, 669 n.12 (the transit paper, Hase); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.6 (the talk). [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Hase, Ritter.'
     tags: [name:rusk-dean, name:gromyko-andrei, name:joachim-friedrich-ritter, name:karl-gunther-von-hase]
     aliases: [cal.1962-03-20.berlin-and-vienna-2, cal.1962-03-20.berlin-and-vienna-3, cal.1962-03-20.berlin-and-vienna-4]
   - id: cal.1962-03-20.africa-algeria-morocco-4
@@ -7106,6 +7270,40 @@ entries:
     c: 'Durbrow, the American minister to NATO, to Walther, very sharply against MC 95: Lemnitzer''s assent means nothing, since on the Military Committee he sits as an expert, not for the U.S. government; the American answer in the Council will be wholly negative, the paper not fitting Washington''s concept.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 147, 697 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Durbrow, Walther, Lemnitzer.'
     tags: [name:durbrow-elbridge, name:gebhard-von-walther, name:lemnitzer-lyman-l]
+  - id: cal.1962-03-20.poland
+    when: Mar. 20
+    date: '1962-03-20'
+    place: geneva
+    thread: poland
+    also: [testing, britain]
+    c: Geneva. Home and Rapacki meet at a lunch given by Sweden's Foreign Minister Undén, at the edge of the disarmament conference.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 194, 887 n.29. To check: "Weitere Berlin-Gespräche in Genf", *Frankfurter Allgemeine Zeitung*, Mar. 21, 1962, 3 (cited by AAPD, no. 194 n.29). Names: Home, Rapacki, Undén.'
+    tags: [name:douglas-home-alec, name:rapacki-adam, name:unden-bo-osten]
+    time_range:
+      - 1962-03-20T11:00Z
+      - 1962-03-20T13:00Z
+    time_band: workday midday
+    time_zone: Europe/Zurich
+  - id: cal.1962-03-20.china-2
+    when: Mar. 20
+    date: '1962-03-20'
+    place: hong-kong
+    thread: china
+    also: [taiwan, china-moscow]
+    c: 'Bach from Hong Kong: recovering Taiwan rules China''s policy and clashes head-on with American defense interests; Moscow has never promised support for it, and Soviet arms would not let China mount large landings. China wants Moscow–Washington tension kept at boiling point and stirs Berlin and East Germany so that Moscow cannot settle acceptably.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 922 nn.9, 11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bach.'
+    tags: [name:franz-josef-bach]
+  - id: cal.1962-03-20.berlin-and-vienna-5
+    when: Mar. 20–23
+    date: '1962-03-20'
+    place:
+      - washington
+      - paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: The French embassy in Washington (Mar. 20–21) and the French representative to the North Atlantic Council (Mar. 23) report on the naval counter-measures the United States proposes.
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998).'
+    tags: [polity:fr]
   - id: cal.1962-03-21.defense
     when: Mar. 21
     date: '1962-03-21'
@@ -7750,20 +7948,22 @@ entries:
     date: '1962-03-22'
     place: geneva
     thread: berlin-and-vienna
-    also: [soviet-union]
+    also: [soviet-union, testing]
     follows:
       - cal.1962-03-20.berlin-and-vienna
-    c: 'Geneva: Rusk hands Gromyko the American "Draft principles" on Berlin, Germany, non-proliferation and nonaggression, with a committee of foreign ministers'' deputies, France and Britain invited, to carry the talks on, and interim steps. Three technical commissions fall under reunification, contacts in culture and technology standing for free movement. Kohler: nothing in it but what was agreed with Bonn. Hase finds little to object to.{1} By Rusk''s account of May 3, the Americans'' ground on Berlin: no accord being possible on liquidating the war''s aftermath in Germany, and certain facts, the allied presence in West Berlin among them, to be recognized by both sides, the question is how to organize the disagreement.{2}'
-    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it). [[w.ddf-1962]], I, no. 140, 455 and n.3. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Kohler, Hase.'
+    c: 'Geneva: Rusk hands Gromyko the American "Draft principles" on Berlin, Germany, non-proliferation and nonaggression, with a committee of foreign ministers'' deputies, France and Britain invited, to carry the talks on, and interim steps. Three technical commissions fall under reunification, contacts in culture and technology standing for free movement. Kohler: nothing in it but what was agreed with Bonn. Hase finds little to object to.{1} By Rusk''s account of May 3, the Americans'' ground on Berlin: no accord being possible on liquidating the war''s aftermath in Germany, and certain facts, the allied presence in West Berlin among them, to be recognized by both sides, the question is how to organize the disagreement.{2} By the French Direction of Political Affairs'' note of June 19, the written paper has Rusk accept that commitments on the German frontiers, non-distribution of nuclear weapons and non-aggression between the western and eastern alliances may be considered, in return for internationalized access to Berlin with the three powers'' troops staying.{3}'
+    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it); [[w.akten-zur-auswartigen-politik]], no. 302, 1338 n.6 (the paper handed). [[w.ddf-1962]], I, no. 140, 455 and n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). [[w.ddf-1962]], I, no. 183, 595 and 595 n.2. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Kohler, Hase.'
     src:
-      c: 096b3fbe
+      c: 097c2d45
       rows:
         - 'w.ddf-1962 I, no. 113, 370 n.3, 372 n.3: ?'
         - 'w.akten-zur-auswartigen-politik no. 109, 537 n.16: ?'
         - 'w.akten-zur-auswartigen-politik no. 140, 666 n.4: ?'
         - 'w.ddf-1962 I, no. 140, 455 and n.3: 2'
-    tags: [name:rusk-dean, name:gromyko-andrei, name:kohler-foy-d, name:karl-gunther-von-hase]
-    aliases: [cal.1962-03-22.berlin-and-vienna-2, cal.1962-03-22.berlin-and-vienna-3, cal.1962-03-22.berlin-and-vienna-4]
+        - 'w.ddf-1962 I, no. 172, 569 n.7: ?'
+        - 'w.ddf-1962 I, no. 183, 595 and 595 n.2: 3'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:kohler-foy-d, name:karl-gunther-von-hase, polity:us, polity:ussr]
+    aliases: [cal.1962-03-22.berlin-and-vienna-2, cal.1962-03-22.berlin-and-vienna-3, cal.1962-03-22.berlin-and-vienna-4, cal.1962-03-22.berlin-and-vienna-5, cal.1962-03-22.berlin-and-vienna-6]
   - id: cal.1962-03-22.west-germany
     when: Mar. 22
     date: '1962-03-22'
@@ -8139,6 +8339,13 @@ entries:
     c: 'Geneva, Kohler to Semyonov: the Western troops are left out of the American paper on purpose, being part of the vital interests and needing no confirmation; a Soviet paper resting on their going and East German control of access is unacceptable, and there is no point discussing an access authority tied to their withdrawal. No lasting Berlin settlement but through reunification.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 146, 692–93 nn.7, 8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kohler, Semyonov.'
     tags: [name:kohler-foy-d, name:semenov-vladimir-s, ok:fields-place]
+  - id: cal.1962-03-24.turkey
+    when: Mar. 24
+    date: '1962-03-24'
+    thread: turkey
+    c: Feridun Cemal Erkin, ambassador in London since 1960, is appointed foreign minister of Turkey; he takes office Apr. 2.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 212, 958 n.2 and 959 n.6. To check: Haas, Schriftbericht of Apr. 3, 1962, B 26 (206), vol. 168 (cited by [[w.akten-zur-auswartigen-politik]], 959 n.6). Names: Erkin.'
+    tags: [name:erkin-feridun-c, ok:fields-place]
   - id: cal.1962-03-25.cuba
     when: Mar. 25
     date: '1962-03-25'
@@ -8250,6 +8457,21 @@ entries:
     c: 'Geneva, Semyonov to Kohler: a German peace treaty must be signed, the situation is dangerous, West Berlin a centre of subversion against East Germany; neither German state to get nuclear arms, directly or through organizations; without agreement on access the West will have to deal with East Germany; the Soviet transit paper is the solution.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 140, 667 and n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Semyonov, Kohler. Check: the day; no. 140, 665 n.2 lists the talks of Mar. 15, 18, 24 and 26, not 25.'
     tags: [name:semenov-vladimir-s, name:kohler-foy-d]
+  - id: cal.1962-03-25.africa
+    when: Mar. 25–27
+    date: '1962-03-25'
+    place: bangui
+    thread: africa
+    c: The Union's heads of state at Bangui try to strengthen its cohesion and solidarity without setting up all the structures needed; leanings to African unity doubtless weigh on their work, and the Monrovia group's draft charter, not yet approved, is to come before it meets the Casablanca group.
+    n: '[[w.ddf-1962]], II, no. 94, 265 and n.2, 267. To check: L''Année politique 1962, 352–53 (cited by [[w.ddf-1962]], II, 265 n.2).'
+  - id: cal.1962-03-25.africa-2
+    when: Mar. 25–27
+    date: '1962-03-25'
+    place: bangui
+    thread: africa
+    also: [france]
+    c: At Bangui the heads of state of the African and Malagasy Union take up harmonizing their relations with France.
+    n: '[[w.gaulle-discours-et-messages-3]], 445 n.1. Check: the year: the note gives 1961 ("du 25 au 27 mars 1961"), but the same volume has these states at Yaoundé Mar. 26–28, 1961 ([[cal.1961-03-26.africa]]); entered as 1962.'
   - id: cal.1962-03-26.court
     when: Mar. 26
     date: '1962-03-26'
@@ -8516,8 +8738,14 @@ entries:
     place: paris
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Élysée: de Gaulle on radio and television announces a referendum on Algeria for Apr. 8.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle on radio and television announces a referendum on Algeria for Apr. 8.{1} Apr. 8''s vote means peace and a common work of civilization: for the new state only development or chaos, and only France can give steady aid. The "Yes" he asks is also an answer to himself as head of state; the criminals who try to force the state by attacks have no future but punishment.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 422–24; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: de Gaulle.'
+    src:
+      c: b3b518fd
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 422–24: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-03-26.africa-algeria-morocco-2
     when: Mar. 26
@@ -8575,10 +8803,18 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1962-03-22.berlin-and-vienna
-    c: 'Geneva: Rusk and Gromyko repeat their earlier talks, about four and a half hours on Mar. 26. Rusk: the Soviet access paper ties access to withdrawing Western troops, which is unacceptable; without the tie, arrangements could be explored; the Soviet principles clash with vital American interests; the American paper has things both could agree. Gromyko reads a long statement like Semyonov''s: peace treaty, East German sovereignty, troop variants, borders, no nuclear arms to or made in either German state, a nonaggression pact. No progress, going in circles; contacts to continue, time and place open. Kohler reports it to Hase the next day. The final communiqué has the ministers resume contacts "in an appropriate way" and does not mention a peace treaty. The Soviet harassment of Western planes in the air corridors then stops, as does that on the autobahn in East Germany.'
-    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372–373 (the talks, the communiqué); [[w.ddf-1962]], I, no. 130, 427 n.3; no. 140, 452 n.4 (the harassment stops); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16; [[w.akten-zur-auswartigen-politik]], no. 140, 665–67 (the talk of Mar. 26). Made public: [[w.ddf-1962]] (1998). To check: FRUS 1961–63, XV, 76–89 and 91–92 (cited by [[w.akten-zur-auswartigen-politik]], no. 140, 670 n.16). Names: Gromyko, Rusk, Hase, Kohler.'
+    c: 'Geneva: Rusk and Gromyko repeat their earlier talks, about four and a half hours on Mar. 26. Rusk: the Soviet access paper ties access to withdrawing Western troops, which is unacceptable; without the tie, arrangements could be explored; the Soviet principles clash with vital American interests; the American paper has things both could agree. Gromyko reads a long statement like Semyonov''s: peace treaty, East German sovereignty, troop variants, borders, no nuclear arms to or made in either German state, a nonaggression pact. No progress, going in circles; contacts to continue, time and place open. Kohler reports it to Hase the next day. The final communiqué has the ministers resume contacts "in an appropriate way" and does not mention a peace treaty. The Soviet harassment of Western planes in the air corridors then stops, as does that on the autobahn in East Germany.{1} The joint statement that contacts on Berlin will resume is of Mar. 27.{2}'
+    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372–373 (the talks, the communiqué); [[w.ddf-1962]], I, no. 130, 427 n.3; no. 140, 452 n.4 (the harassment stops); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16; [[w.akten-zur-auswartigen-politik]], no. 140, 665–67 (the talk of Mar. 26). [[w.ddf-1962]], I, no. 172, 569 n.7. Made public: [[w.ddf-1962]] (1998). To check: FRUS 1961–63, XV, 76–89 and 91–92 (cited by [[w.akten-zur-auswartigen-politik]], no. 140, 670 n.16). Names: Gromyko, Rusk, Hase, Kohler.'
+    src:
+      c: e44da5af
+      rows:
+        - 'w.ddf-1962 I, no. 113, 370 n.3, 372–373: ?'
+        - 'w.ddf-1962 I, no. 130, 427 n.3: 1'
+        - 'w.akten-zur-auswartigen-politik no. 109, 537 n.16: 1'
+        - 'w.akten-zur-auswartigen-politik no. 140, 665–67: ?'
+        - 'w.ddf-1962 I, no. 172, 569 n.7: 2'
     tags: [name:rusk-dean, name:gromyko-andrei, name:karl-gunther-von-hase, name:kohler-foy-d]
-    aliases: [cal.1962-03-26.berlin-and-vienna-2, cal.1962-03-26.berlin-and-vienna-7, cal.1962-03-27.berlin-and-vienna-3]
+    aliases: [cal.1962-03-26.berlin-and-vienna-2, cal.1962-03-26.berlin-and-vienna-7, cal.1962-03-27.berlin-and-vienna-3, cal.1962-03-26.berlin-and-vienna-9]
   - id: cal.1962-03-26.britain
     when: Mar. 26
     date: '1962-03-26'
@@ -9022,6 +9258,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 224: 1, 2'
     tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers, name:fouchet-christian, ok:fields-time]
+  - id: cal.1962-03-27.africa-algeria-morocco-2
+    when: Mar. 27
+    date: '1962-03-27'
+    thread: africa-algeria-morocco
+    c: The provisional executive of Algeria is formed under Abderrahmane Farès.
+    n: '[[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Farès.'
+    tags: [name:abderrahmane-fares]
   - id: cal.1962-03-27.australia-new-zealand
     when: Mar. 27
     date: '1962-03-27'
@@ -9089,6 +9332,15 @@ entries:
     c: Klaiber, ambassador in Rome, reports that Italy's presidential election will fall between Apr. 11 and May 11, the last 30 days of Gronchi's term, sworn in May 11, 1955.
     n: '[[w.akten-zur-auswartigen-politik]], no. 153, 734 n.21. To check: Klaiber, Rome, Schriftbericht no. 490, Mar. 27, 1962, B 24 (Referat 204), Bd. 449 (cited by AAPD at 734 n.21). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Klaiber, Gronchi.'
     tags: [name:manfred-klaiber, name:gronchi-giovanni]
+  - id: cal.1962-03-27.berlin-and-vienna-4
+    when: Mar. 27
+    date: '1962-03-27'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: 'Paris to Washington: the French government approves in principle the three naval counter-measures proposed: pursuit, surveillance and naval exercises in preselected zones.'
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998).'
+    tags: [polity:fr]
   - id: cal.1962-03-28.opinion
     when: Mar. 28
     date: '1962-03-28'
@@ -9287,6 +9539,33 @@ entries:
     c: 'The White House, after the press takes up a line from Stewart Alsop''s coming article: Kennedy''s words on using nuclear arms first must be read in context; a massive Soviet conventional attack that threatened to overrun Europe would have to be prevented by all available means.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 151, 719 n.13 (Grewe''s telegram of Mar. 28). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kennedy, Alsop.'
     tags: [name:kennedy-john-f, name:alsop-stewart]
+  - id: cal.1962-03-28.pakistan
+    when: Mar. 28
+    date: '1962-03-28'
+    place: karachi
+    thread: pakistan
+    also: [china-foreign]
+    c: 'Trützschler from Karachi: early in 1961 Pakistan proposed to Peking a joint demarcation of the frontier; China left the approach hanging; Ayub has lately denied press reports that China is now ready to negotiate.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 191, 863 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Trützschler, Ayub Khan.'
+    tags: [name:heinz-trutzschler-von-falkenstein, name:ayub-khan-mohammad]
+  - id: cal.1962-03-28.china-moscow
+    when: Mar. 28
+    date: '1962-03-28'
+    place: bonn
+    thread: china-moscow
+    also: [west-germany]
+    c: 'Groepper: the West has rightly preferred better relations with the Soviet Union; it should also consider whether lessening Peking''s isolation would not be a political gain for the West.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 925 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Groepper. Check: the place.'
+    tags: [name:groepper-horst]
+  - id: cal.1962-03-28.berlin-and-vienna
+    when: Mar. 28
+    date: '1962-03-28'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: Paris. Jean Mille, of the Central Europe section, writes a note on naval counter-measures.
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998). To check: the note, "Des contre-mesures navales", not printed. Names: Mille.'
+    tags: [name:jean-mille]
   - id: cal.1962-03-29.latin-america
     when: Mar. 29
     date: '1962-03-29'
@@ -9577,10 +9856,19 @@ entries:
     when: Mar. 29
     date: '1962-03-29'
     thread: china-moscow
-    also: [soviet-union, press-and-broadcasting]
+    also: [soviet-union, press-and-broadcasting, china-polemic]
     c: '*Die Welt* carries the report that Moscow is recalling its technicians from China.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 153, 737 n.33. To check: "Moskau ruft Techniker aus China zurück," *Die Welt*, Mar. 29, 1962, 1 (cited by AAPD at 737 n.33). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the recall.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 153, 737 n.33; [[w.akten-zur-auswartigen-politik]], no. 191, 864 n.9; [[w.akten-zur-auswartigen-politik]], no. 215, 975 n.22. To check: "Moskau ruft Techniker aus China zurück," *Die Welt*, Mar. 29, 1962, 1 (cited by AAPD, no. 153 n.33 and no. 191 n.9). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the recall. Check: the day of the recall.'
     tags: [ok:fields-place]
+    aliases: [cal.1962-03-29.china-moscow-2, cal.1962-03-29.china]
+  - id: cal.1962-03-29.west-new-guinea
+    when: Mar. 29
+    date: '1962-03-29'
+    thread: west-new-guinea
+    also: [laos]
+    c: 'Bunker, at acting Secretary-General U Thant''s request, puts a plan: an administrator named by U Thant runs West New Guinea for one to two years, then it passes to Indonesia, with guarantees for the Netherlands'' interests, the Papuans'' self-determination among them.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 213, 963 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XXIII, 566–68; *Department of State Bulletin* 46 (1962), 1039 f. (cited by [[w.akten-zur-auswartigen-politik]], 963 n.16). Names: Bunker, U Thant. Check: the document number.'
+    tags: [name:bunker-ellsworth, name:u-thant, ok:fields-place]
   - id: cal.1962-03-29.farm
     when: Mar. 29
     date: '1962-03-29'
@@ -9677,12 +9965,13 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: Three days after the Rusk–Gromyko talks on Berlin end without agreement, the Soviet flights at the disputed altitudes in the air corridors stop.{1}
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 167. To check: Minutes of the NSC meeting, Mar. 28, 1962, FRUS 1961–63, XV, 93–94 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 n.106). See [[cal.1962-02-14.berlin-and-vienna]]. Names: Rusk, Gromyko.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 167; [[w.ddf-1962]], I, no. 172, 569 n.3 (the March talks). To check: Minutes of the NSC meeting, Mar. 28, 1962, FRUS 1961–63, XV, 93–94 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 n.106). See [[cal.1962-02-14.berlin-and-vienna]]. Names: Rusk, Gromyko.'
     src:
       c: f2f89626
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: 1'
         - 'via x.1962-03-28.minutes-of-the-nsc-meeting-mar-28: 1'
+        - 'w.ddf-1962 I, no. 172, 569 n.3: ?'
     tags: [name:rusk-dean, name:gromyko-andrei, a:place:berlin]
   - id: cal.1962-03-30.defense
     when: Mar. 30
@@ -10264,12 +10553,14 @@ entries:
     at: before 1962-03-11
     thread: europe-and-the-alliance
     also: [defense]
-    c: 'State circulates a "Suggested NATO Nuclear Program": the United States willing to join a sea-based multilateral force of about 200 missiles, without urgency. The Joint Chiefs: a military requirement for medium-range missiles, land and sea; no multilateral control of Polaris; no mixed crews.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 198.'
+    c: 'State circulates a "Suggested NATO Nuclear Program": the United States willing to join a sea-based multilateral force of about 200 missiles, without urgency. The Joint Chiefs: a military requirement for medium-range missiles, land and sea; no multilateral control of Polaris; no mixed crews.{1} Kennedy approves it in April.{2}'
+    n: '[[w.poole-joint-chiefs-of-staff]], 198; [[w.akten-zur-auswartigen-politik]], no. 207, 941 n.10.'
     src:
-      c: d60b45dd
+      c: dabf7c43
       rows:
-        - 'w.poole-joint-chiefs-of-staff 198: all'
+        - 'w.poole-joint-chiefs-of-staff 198: 1'
+        - 'w.akten-zur-auswartigen-politik no. 207, 941 n.10: 2'
+        - 'w.akten-zur-auswartigen-politik no. 207, 941 n.10: 1, 2'
     tags: [a:polity:us]
   - id: cal.1962-03.latin-america-2
     when: Mar.
@@ -10963,6 +11254,14 @@ entries:
     c: A reception for Carl Braden on his return from the penitentiary, which William Kunstler attends, having failed with others to get him a pardon, by Tuck's account.
     n: '[[w.civil-rights-rules-hearings-hr-7152]], 398 (Tuck, Jan. 22, 1964: Kunstler was a signer of a petition for presidential clemency). Made public: [[w.civil-rights-rules-hearings-hr-7152]], 398 (1964). Names: Braden, Kunstler, Tuck. Check: the reception; only Tuck''s account is read.'
     tags: [name:carl-braden, name:william-kunstler, name:tuck-william-m]
+  - id: cal.1962-03.africa-algeria-morocco
+    when: Mar., mid
+    date: 1962-03
+    at: before 1962-03-11
+    thread: africa-algeria-morocco
+    c: From mid-March the OAS, in whose name Salan, underground since the April 1961 putsch failed, speaks in pirate radio broadcasts, organizes attacks and local insurrections in all the towns of Algeria.
+    n: '[[w.gaulle-discours-et-messages-3]], 424 n.1 ("Depuis la mi-mars"). Names: Salan. Check: the days.'
+    tags: [name:raoul-salan]
   - id: cal.1962-03.west-germany
     when: Mar.
     date: 1962-03
@@ -11064,6 +11363,15 @@ entries:
     also: [france, africa-algeria-morocco]
     c: The Cairo government, on learning of the Evian accords, declares that they make possible a peaceful rapprochement between "the Arab revolution" and France.
     n: '[[w.ddf-1962]], I, no. 116, 378. Check: the day, on or soon after Mar. 18.'
+  - id: cal.1962-03.egypt-2
+    when: Mar.
+    date: 1962-03
+    place: cairo
+    thread: egypt
+    also: [foreign-aid]
+    c: Economist Edward Mason visits the UAR.
+    n: '[FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381) (n.5). To check: the summary of Mason''s report, FRUS 1961–63, XVII, doc. 230 (cited by FRUS 1964–68, XVIII, doc. 381 n.5). See [[cal.1967-01-14.egypt]]. Names: Mason. Check: the place.'
+    tags: [name:mason-edward-s]
   - id: cal.1962-03.italy
     when: Mar.
     date: 1962-03
@@ -11150,6 +11458,42 @@ entries:
     also: [morocco]
     c: Madrid flatly refuses the new Moroccan ambassador's attempts to open talks between the two countries on Ifni and Río de Oro.
     n: '[[w.ddf-1962]], I, no. 145, 471 n.1.'
+  - id: cal.1962-03-31.vietnam-diplomacy
+    when: Mar. 31
+    date: '1962-03-31'
+    place: saigon
+    thread: vietnam-diplomacy
+    c: 'Saigon. Diệm to 93 non-communist heads of state and government: Hanoi radio''s broadcast of Jan. 18 on a People''s Revolutionary Party, founded in late 1961 by the South''s Marxist-Leninists to overthrow the government and unify the country, publicly admits that communists direct the aggression; attacks now average over 400 a week, with about 800 killed and wounded a week; for over seven years the communists have violated the 1954 Geneva accords.'
+    n: '[[w.ddf-1962]], I, no. 164, 539 n.2. Made public: [[w.ddf-1962]] (1998). Names: Ngô Đình Diệm. Check: the place.'
+    tags: [name:ngo-dinh-diem]
+  - id: cal.1962-03.turkey
+    when: Mar., late
+    date: 1962-03
+    at: after 1962-03-20
+    place: paris
+    thread: turkey
+    also: [france, european-community, berlin-and-vienna]
+    c: 'Paris, on his way home from London, for his government. De Gaulle complains that Turkey''s embassy in Paris has been vacant 14 months and asks whether France counts so little; Erkin: the 1960 revolution delayed appointments. Erkin''s Berlin views: de Gaulle passes over the Oder–Neisse line but confirms he agrees. De Gaulle: Turkey is strong and big and needs no wider market; Erkin: else it must yield to its northern neighbor; de Gaulle, after a moment, says he is persuaded.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 212, 959; [[w.akten-zur-auswartigen-politik]], no. 229, 1028. By Erkin''s accounts of May 18 (no. 212) and June 4 (no. 229); the EEC exchange is given in no. 229, 1028. By June 4 nothing has changed, by Erkin''s account. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erkin, de Gaulle. Check: the day.'
+    tags: [name:erkin-feridun-c, name:de-gaulle-charles]
+  - id: cal.1962-03.berlin-and-vienna-2
+    when: Mar.
+    date: 1962-03
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Gromyko, at Geneva, speaks of a glimmer of hope in the soundings.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 208, 946. Recalled by Schröder to Smirnov, May 15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Gromyko. Check: the day.'
+    tags: [name:gromyko-andrei]
+  - id: cal.1962-03-31.guinea
+    when: Mar. 31
+    date: '1962-03-31'
+    place: paris
+    thread: guinea
+    also: [france]
+    c: 'Foccart tells Tounkara that a Guinean mission to de Gaulle on Apr. 4 cannot be accepted, and again on Apr. 2: talks must be prepared by diplomacy.'
+    n: '[[w.ddf-1962]], II, no. 89, 248 n.2. Made public: [[w.ddf-1962]] (1999). Names: Foccart, Tounkara, de Gaulle. Check: the place.'
+    tags: [name:jacques-foccart, name:tibou-tounkara, name:de-gaulle-charles]
   - id: cal.1962-03.press-and-broadcasting
     when: Mar.
     date: 1962-03

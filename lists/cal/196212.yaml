@@ -170,8 +170,18 @@ entries:
     place: paris
     thread: berlin-and-vienna
     c: A. Molter's dossier on the Berlin affair, for the General Affairs Committee of the Western European Union's Assembly.
-    n: '[[w.ddf-1960]], I, no. 64, 166 n.1 (WEU document A/UEO/GA (62) 44; eighth ordinary session, 14–15). Check: the place. Names: Molter.'
+    n: '[[w.ddf-1960]], I, no. 64, 166 n.1 (WEU document A/UEO/GA (62) 44; eighth ordinary session, 14–15). [[w.ddf-1962]], II, no. 75, 198 n.5 (the dossier). Check: the place. Names: Molter.'
     tags: [name:a-molter]
+  - id: cal.1962-12-01.berlin-and-vienna-2
+    when: Dec. 1
+    date: '1962-12-01'
+    place: west-berlin
+    thread: berlin-and-vienna
+    also: [east-germany, west-germany]
+    follows:
+      - cal.1962-11-12.berlin-and-vienna-3
+    c: West Berlin's postal administration, refusing, addresses its answer "to the deputy of the Minister"; the Foreign Office raises its doubts with the Federal Ministry of Posts.
+    n: '[[w.aapd-1963]], no. 15, 49. The Foreign Office''s doubts are in Löer''s letter of Dec. 18 (49 n.8). Made public: [[w.aapd-1963]] (1994). To check: West Berlin Landespostdirektion, answer to Franke, Dec. 1, 1962 (cited by [[w.aapd-1963]], no. 15, 49 n.7); Löer to the Federal Ministry of Posts, Dec. 18, 1962 (cited by [[w.aapd-1963]], no. 15, 49 n.8).'
   - id: cal.1962-12-01.soviet-union
     when: Dec. 1
     date: '1962-12-01'
@@ -543,6 +553,14 @@ entries:
     c: 'De Gaulle to Mme Jacques Vendroux: the referendum fell short of his hope, the elections exceeded it; Jacques truly triumphed at Calais.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 281. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Vendroux.'
     tags: [name:de-gaulle-charles, name:mme-jacques-vendroux, name:jacques-vendroux]
+  - id: cal.1962-12-02.east-germany
+    when: Dec. 2
+    date: '1962-12-02'
+    thread: east-germany
+    also: [west-germany]
+    c: Ulbricht speaks at a district delegates' conference of the SED in Cottbus, a speech Krapf reads as showing the revision of its German policy.
+    n: '[[w.aapd-1963]], no. 15, 48. To check: Ulbricht, speech at the SED district delegates'' conference, Cottbus, Dec. 2, 1962 (cited by [[w.aapd-1963]], no. 15, 48 n.3). Names: Ulbricht, Krapf. Check: what was said.'
+    tags: [name:ulbricht-walter, name:krapf-franz]
   - id: cal.1962-12-02.soviet-union-culture
     when: Dec. 2
     date: '1962-12-02'
@@ -1581,9 +1599,14 @@ entries:
     date: '1962-12-05'
     thread: west-germany
     also: [east-germany]
-    c: Leopold and Behrendt talk again on a goods agreement; East Germany holds to its demand for separate talks on travel and payments.
-    n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.13. Check: the place; the note gives the day only. See [[cal.1962-12-12.europe-and-the-alliance-federal-republic]]. Names: Leopold, Behrendt.'
-    tags: [polity:de, polity:ddr, ok:polity-tag, name:leopold-kurt, name:behrendt-heinz, a:polity:ddr]
+    c: Leopold and Behrendt talk again on a goods agreement; East Germany holds to its demand for separate talks on travel and payments.{1} Behrendt repeats that Leopold should talk separately with Wandel on political concessions.{2}
+    n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.13. [[w.aapd-1963]], no. 15, 50. Check: the place; the note gives the day only. See [[cal.1962-12-12.europe-and-the-alliance-federal-republic]]. Names: Leopold, Behrendt, Wandel.'
+    src:
+      c: d4b3e64d
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8: 1'
+        - 'w.aapd-1963 no. 15, 50: 2'
+    tags: [polity:de, polity:ddr, ok:polity-tag, name:leopold-kurt, name:behrendt-heinz, a:polity:ddr, name:paul-wandel]
   - id: cal.1962-12-05.europe-and-the-alliance-federal-republic-4
     when: Dec. 5
     date: '1962-12-05'
@@ -1871,6 +1894,24 @@ entries:
     also: [soviet-union]
     c: National Intelligence Estimate 11-12-62, "Trends in Soviet Policy Toward Sub-Saharan Africa."
     n: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (n.5). Made public: FRUS 1961–63, V (1998). To check: NIE 11-12-62, Trends in Soviet Policy Toward Sub-Saharan Africa (cited by FRUS 1961–63, V, doc. 326 n.5).'
+  - id: cal.1962-12-05.west-germany-22
+    when: Dec. 5
+    date: '1962-12-05'
+    place: bonn
+    thread: west-germany
+    also: [france]
+    c: Jansen writes a note in preparation of the foreign ministers' meeting of Dec. 16–17.
+    n: '[[w.aapd-1963]], no. 6, 20 n.6. Made public: [[w.aapd-1963]] (1994). To check: Jansen, note, Dec. 5, 1962, preparing the Dec. 16–17 meeting (cited by [[w.aapd-1963]], no. 6, 20 n.6). Names: Jansen. Check: the content, not given; the place.'
+    tags: [name:josef-jansen]
+  - id: cal.1962-12-05.european-community-2
+    when: By Dec. 5
+    date: '1962-12-05'
+    place: paris
+    thread: european-community
+    also: [france, west-germany, britain]
+    c: 'Jansen records a long talk in Paris with Maillard, the Quai d''Orsay''s man at the Élysée: on balance British entry into the Common Market is not desirable, endangering both the Community and the Commonwealth; from it Jansen reads de Gaulle''s view fairly surely.'
+    n: '[[w.aapd-1963]], no. 21, 68 n.2. Made public: [[w.aapd-1963]] (1994). To check: Jansen, note, Dec. 5, 1962, on his talk with Maillard in Paris (cited by [[w.aapd-1963]], no. 21, 68 n.2). Names: Jansen, Maillard, de Gaulle. Check: the day of the talk.'
+    tags: [name:josef-jansen, name:pierre-maillard, name:de-gaulle-charles]
   - id: cal.1962-12-06.press-and-broadcasting
     when: Dec. 6
     date: '1962-12-06'
@@ -2363,6 +2404,12 @@ entries:
     c: The second Pompidou government formed.
     n: '[[w.gaulle-discours-et-messages-vol]], xviii, 47. Names: Pompidou.'
     tags: [name:pompidou-georges-j-r]
+  - id: cal.1962-12-07.morocco
+    when: Dec. 7
+    date: '1962-12-07'
+    thread: morocco
+    c: Morocco's referendum on the constitution.
+    n: '[[w.ddf-1962]], II, no. 142, 378 n.2.'
   - id: cal.1962-12-08.press-and-broadcasting
     when: Dec. 8
     date: '1962-12-08'
@@ -2665,6 +2712,15 @@ entries:
     c: The Yinian Tang 颐年堂, Peking 北京. Zhu De 朱德 at a meeting.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1855. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:peking]
+  - id: cal.1962-12-09.east-germany
+    when: Dec. 9
+    date: '1962-12-09'
+    place: leipzig
+    thread: east-germany
+    also: [west-germany]
+    c: Ulbricht speaks at Leipzig, the second speech of early December in which the GDR's revision of its German policy shows, by Krapf.
+    n: '[[w.aapd-1963]], no. 15, 48. To check: Ulbricht, speech at Leipzig, Dec. 9, 1962 (cited by [[w.aapd-1963]], no. 15, 48 n.4). Names: Ulbricht, Krapf. Check: what was said.'
+    tags: [name:ulbricht-walter, name:krapf-franz]
   - id: cal.1962-12-10.european-community
     when: Dec. 10
     date: '1962-12-10'
@@ -3194,11 +3250,12 @@ entries:
     place: geneva
     thread: testing
     c: The American delegation at Geneva tables a generally worded proposal for emergency communications links.
-    n: '[[w.poole-joint-chiefs-of-staff]], 87. See [[cal.1962-10-23.testing]].'
+    n: '[[w.poole-joint-chiefs-of-staff]], 87; [[w.aapd-1963]], no. 5, 17 n.7. See [[cal.1962-10-23.testing]].'
     src:
       c: 77d37776
       rows:
         - 'w.poole-joint-chiefs-of-staff 87: all'
+        - 'w.aapd-1963 no. 5, 17 n.7: all'
     tags: [a:place:geneva]
     time_range:
       - 1962-12-12T08:00Z
@@ -3443,6 +3500,22 @@ entries:
     c: 'Élysée: de Gaulle with Rusk.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Rusk.'
     tags: [name:de-gaulle-charles, name:rusk-dean]
+  - id: cal.1962-12-12.berlin-and-vienna
+    when: Dec. 12
+    date: '1962-12-12'
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    c: The United States, Britain and France declare, with Bonn's agreement, that they see no occasion for now for further Berlin talks with the Soviet Union.
+    n: '[[w.aapd-1963]], no. 5, 17 n.4. To check: Declaration of the Three Powers on further Berlin talks, Dec. 12, 1962 (cited by [[w.aapd-1963]], no. 5, 17 n.4); [[w.grewe-ruckblenden-1951-1976]], 499–505 (cited by [[w.aapd-1963]], no. 5, 17 n.4). Check: the place.'
+    tags: [ok:fields-place]
+  - id: cal.1962-12-12.press-and-broadcasting-2
+    when: Dec. 12
+    date: '1962-12-12'
+    thread: press-and-broadcasting
+    also: [italy, west-germany]
+    c: Der Spiegel reports on "The Four Days of Naples", which stages Wehrmacht executions in occupied Naples; welcomed by various Italian public bodies, it sets off a German–Italian controversy in the press and in diplomacy.
+    n: '[[w.aapd-1963]], no. 24, 81 n.9. To check: Der Spiegel, no. 50, Dec. 12, 1962, 95–99 (the film) (cited by [[w.aapd-1963]], no. 24, 81 n.9). Check: the report''s content, not given.'
+    tags: [ok:fields-place]
   - id: cal.1962-12-13.legislatures-us
     when: Dec. 13
     date: '1962-12-13'
@@ -4058,13 +4131,14 @@ entries:
     thread: france
     also: [britain]
     c: Rambouillet. De Gaulle talks with Macmillan, Dec. 15–16.{1} On Britain's Common Market candidacy, and a proposal that France join a Polaris submarine missile system under American control; de Gaulle judges the first premature and refuses the second.{2}
-    n: '[[w.gaulle-discours-et-messages-vol]], xix; [[w.gaulle-lettres-notes-et-carnets-1986]], 185; [[w.gaulle-lettres-notes-et-carnets-1986]], 422 (Dec. 15–16). Names: de Gaulle, Macmillan.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xix; [[w.gaulle-lettres-notes-et-carnets-1986]], 185; [[w.gaulle-lettres-notes-et-carnets-1986]], 422 (Dec. 15–16); [[w.aapd-1963]], no. 12, 39 n.6. Names: de Gaulle, Macmillan.'
     src:
       c: cc077a38
       rows:
         - 'w.gaulle-discours-et-messages-vol xix: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 185: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 422: ?'
+        - 'w.aapd-1963 no. 12, 39 n.6: 1, 2'
     tags: [name:de-gaulle-charles, name:macmillan-harold]
   - id: cal.1962-12-15.soviet-union
     when: Dec. 15
@@ -4083,6 +4157,15 @@ entries:
     c: The Moscow party committee's bureau sits; Shchipachev, present, says nothing, as Gribachev is told, on Romm's speech and its charges.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 556 (VII, doc. 9, Gribachev, Dec. 17: "on Saturday"). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. Names: Shchipachev, Gribachev, Romm. Check: the day, and the bureau''s sitting.'
     tags: [name:shchipachev, name:gribachev, name:m-romm, polity:ussr]
+  - id: cal.1962-12-15.africa-algeria-morocco
+    when: Dec. 15
+    date: '1962-12-15'
+    place: algiers
+    thread: africa-algeria-morocco
+    also: [france]
+    c: Algiers telegraphs on the negotiations over state property.
+    n: '[[w.ddf-1962]], II, no. 104, 293 n.1. Made public: [[w.ddf-1962]] (1999). To check: the Algiers telegram 2685–2688 of Dec. 15 (cited by [[w.ddf-1962]], II, 293 n.1).'
+    tags: [polity:dz]
   - id: cal.1962-12-16.cuba
     when: Dec. 16
     date: '1962-12-16'
@@ -4164,9 +4247,16 @@ entries:
     date: '1962-12-16'
     thread: europe-and-the-alliance
     also: [west-germany]
-    c: Schröder meets Couve de Murville, the French Foreign Minister.
-    n: '[[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP A, n.1 (by the spokesman''s account of Schröder''s report, Dec. 19). To check: the text, B 145 I F/130 (cited there). See [[cal.1962-12-19.west-germany-8]]. Names: Schröder, Couve de Murville. Check: the place and what was said.'
-    tags: [polity:de, polity:fr, name:schroder-gerhard, name:couve-de-murville-maurice]
+    c: Schröder meets Couve de Murville, the French Foreign Minister.{1} The ministers examine the French and German memoranda and charge Jansen and Lucet, their political directors, to lay a summary of the exchange jointly before Adenauer and de Gaulle's conference in January; a joint instruction to both states' missions lies before them.{2}
+    n: '[[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP A, n.1 (by the spokesman''s account of Schröder''s report, Dec. 19). [[w.aapd-1963]], no. 6, 21 n.8. [[w.aapd-1963]], no. 25, 82–83. [[w.aapd-1963]], no. 6, 20. To check: the text, B 145 I F/130 (cited there). See [[cal.1962-12-19.west-germany-8]]. Names: Schröder, Couve de Murville, Jansen, Lucet, Adenauer, de Gaulle. Check: the place and what was said.'
+    src:
+      c: c501eee2
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e: 1'
+        - 'w.aapd-1963 no. 6, 21 n.8: 1'
+        - 'w.aapd-1963 no. 25, 82–83: 2'
+        - 'w.aapd-1963 no. 6, 20: 1, 2'
+    tags: [polity:de, polity:fr, name:schroder-gerhard, name:couve-de-murville-maurice, name:josef-jansen, name:lucet-charles-e, name:adenauer-konrad, name:de-gaulle-charles]
   - id: cal.1962-12-16.soviet-union
     when: Dec. 16
     date: '1962-12-16'
@@ -4915,7 +5005,7 @@ entries:
     follows:
       - cal.1962-12-18.europe-and-the-alliance-2
     c: Nassau.{1} Polaris for Britain in place of Skybolt, assigned to a NATO force.{2} The same offered de Gaulle.{3}
-    n: '[FRUS 1964–68, XI, doc. 8](https://history.state.gov/historicaldocuments/frus1964-68v11/d8) (n.2: the U.S.-U.K. agreement on nuclear defense systems concluded at Nassau Dec. 21, 1962). Joint Statement Following Discussions With Prime Minister Macmillan - The Nassau Agreement, [1962 Pub. Papers 908](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=968) (Dec. 21, 1962). [FRUS 1961–63, XIII, doc. 402](https://history.state.gov/historicaldocuments/frus1961-63v13/d402); [doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v13/d403); [doc. 407](https://history.state.gov/historicaldocuments/frus1961-63v13/d407). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 383–84 (the meeting; the agreement); [[w.poole-joint-chiefs-of-staff]], 201–202; [[w.rusk-as-i-saw-it-1990]], 266–67 (Polaris for Britain); [[w.sorensen-kennedy]], 565–67; [[w.taylor-swords-and-plowshares]], 283–84 (Dec. 18 to 21; Skybolt jointly and Hound Dog declined; Polaris without warheads; the same offered France); [[w.schwartz-lyndon-johnson-and-europe]], 11 (Kennedy''s decision of December 1962 to supply the British with Polaris; not Nassau, Skybolt or the NATO force; n.12 on the approach to the French); [[w.gaulle-discours-et-messages-vol]], xix, 71 n.2; [[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe, n.113. [[w.reeves-president-kennedy]], 438–40; [[w.gaulle-lettres-notes-et-carnets-1986]], 422 (the conference, Dec. 18–21); [[w.gaulle-discours-et-messages-vol]], 229 n.4. [[w.ball-past-has-another-pattern]], 265–68 (the meeting; the multilateral force pressed by Ball; the communiqué; the letters to de Gaulle). After the flight: [[w.ball-past-has-another-pattern]], 265–66; [FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the door held out to France). Check: the volume prints the Nassau agreement as of Dec. 21, 1965. To check: [[w.macmillan-at-the-end-of]]; [[w.neustadt-report-to-jfk]]. See [[cal.1961-12-21.europe-and-the-alliance]]. Names: Macmillan, de Gaulle.'
+    n: '[FRUS 1964–68, XI, doc. 8](https://history.state.gov/historicaldocuments/frus1964-68v11/d8) (n.2: the U.S.-U.K. agreement on nuclear defense systems concluded at Nassau Dec. 21, 1962). Joint Statement Following Discussions With Prime Minister Macmillan - The Nassau Agreement, [1962 Pub. Papers 908](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=968) (Dec. 21, 1962). [FRUS 1961–63, XIII, doc. 402](https://history.state.gov/historicaldocuments/frus1961-63v13/d402); [doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v13/d403); [doc. 407](https://history.state.gov/historicaldocuments/frus1961-63v13/d407). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 383–84 (the meeting; the agreement); [[w.poole-joint-chiefs-of-staff]], 201–202; [[w.rusk-as-i-saw-it-1990]], 266–67 (Polaris for Britain); [[w.sorensen-kennedy]], 565–67; [[w.taylor-swords-and-plowshares]], 283–84 (Dec. 18 to 21; Skybolt jointly and Hound Dog declined; Polaris without warheads; the same offered France); [[w.schwartz-lyndon-johnson-and-europe]], 11 (Kennedy''s decision of December 1962 to supply the British with Polaris; not Nassau, Skybolt or the NATO force; n.12 on the approach to the French); [[w.gaulle-discours-et-messages-vol]], xix, 71 n.2; [[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe, n.113. [[w.reeves-president-kennedy]], 438–40; [[w.gaulle-lettres-notes-et-carnets-1986]], 422 (the conference, Dec. 18–21); [[w.gaulle-discours-et-messages-vol]], 229 n.4; [[w.aapd-1963]], no. 2, 5 n.2, 6 n.4. [[w.ball-past-has-another-pattern]], 265–68 (the meeting; the multilateral force pressed by Ball; the communiqué; the letters to de Gaulle). After the flight: [[w.ball-past-has-another-pattern]], 265–66; [FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the door held out to France). Check: the volume prints the Nassau agreement as of Dec. 21, 1965. To check: [[w.macmillan-at-the-end-of]]; [[w.neustadt-report-to-jfk]]. See [[cal.1961-12-21.europe-and-the-alliance]]. Names: Macmillan, de Gaulle.'
     src:
       c: 4889bf95
       rows:
@@ -4942,6 +5032,7 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on Europe, n.113: 1, 2, 3'
         - 'w.gaulle-lettres-notes-et-carnets-1986 422: ?'
         - 'w.gaulle-discours-et-messages-vol 229 n.4: 1, 2, 3'
+        - 'w.aapd-1963 no. 2, 5 n.2, 6 n.4: 1, 2, 3'
     tags: [name:de-gaulle-charles, name:kennedy-john-f, name:macmillan-harold, a:place:nassau, a:polity:uk]
     short: Nassau
   - id: cal.1962-12-18.cuba
@@ -5262,6 +5353,14 @@ entries:
     c: 'De Gaulle to Burin des Roziers: he will not have household officials and officers crowded onto lists for Dahomey''s Black Star, or a decree put before him without whoever proposed them (Foccart?) having spoken of it; take it up again.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 284. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Burin des Roziers, Foccart. Check: the place.'
     tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers, name:jacques-foccart]
+  - id: cal.1962-12-18.east-germany
+    when: Dec. 18
+    date: '1962-12-18'
+    thread: east-germany
+    also: [west-germany]
+    c: Behrendt repeats that Leopold should talk with Wandel separately on political concessions, and hints that agreements on the credits and on the political expectations would have to be in separate documents with different East German signatures. Leopold is instructed to go on refusing separate political talks but not to object to Wandel's taking part.
+    n: '[[w.aapd-1963]], no. 15, 50. Made public: [[w.aapd-1963]] (1994). Names: Behrendt, Leopold, Wandel.'
+    tags: [name:behrendt-heinz, name:leopold-kurt, name:paul-wandel]
   - id: cal.1962-12-18.soviet-union
     when: Dec. 18
     date: '1962-12-18'
@@ -5270,6 +5369,14 @@ entries:
     c: '*Literaturnaya gazeta* publishes the works nominated for the 1963 Lenin Prizes, Egor Isaev''s poem *Court of Memory* among them.'
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 379 n.15. Names: Isaev.'
     tags: [polity:ussr, name:isaev]
+  - id: cal.1962-12-18.congo
+    when: Dec. 18
+    date: '1962-12-18'
+    place: leopoldville
+    thread: congo
+    c: 'Léopoldville. The central government publishes its second White Paper on the Katanga secession: the Kitona talks, the two series of talks at Léopoldville to the final break, and 101 annexes of declarations, letters and communiqués.'
+    n: '[[w.ddf-1962]], I, no. 190, 653 n.1. To check: the White Paper.'
+    tags: [ok:fields-place]
   - id: cal.1962-12-19.testing
     when: Dec. 19
     date: '1962-12-19'
@@ -5302,7 +5409,7 @@ entries:
     thread: middle-east-yemen
     also: [egypt]
     c: 'Washington recognizes the Yemen Arab Republic. The YAR''s statement of Dec. 18, written to an American text: it will honor the treaties of previous governments. The UAR''s of Dec. 19: a phased withdrawal of its troops as Saudi and Jordanian support of the royalists ends.'
-    n: 'FRUS 1961–63, XVIII, docs. [96](https://history.state.gov/historicaldocuments/frus1961-63v18/d96), [114](https://history.state.gov/historicaldocuments/frus1961-63v18/d114), [116](https://history.state.gov/historicaldocuments/frus1961-63v18/d116) (editorial note: the statements and the recognition). See [[cal.1962-09-26.middle-east]].'
+    n: '[FRUS 1964–68, XXI, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v21/d411) (normal relations since the recognition). FRUS 1961–63, XVIII, docs. [96](https://history.state.gov/historicaldocuments/frus1961-63v18/d96), [114](https://history.state.gov/historicaldocuments/frus1961-63v18/d114), [116](https://history.state.gov/historicaldocuments/frus1961-63v18/d116) (editorial note: the statements and the recognition). See [[cal.1962-09-26.middle-east]].'
     tags: [a:polity:ye]
     short: the Yemen republic recognized
     time_range:
@@ -5612,6 +5719,14 @@ entries:
     also: [court]
     c: The Court of State Security established.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 422.'
+  - id: cal.1962-12-19.east-germany
+    when: Dec. 19
+    date: '1962-12-19'
+    thread: east-germany
+    also: [berlin-and-vienna, west-germany]
+    c: König, the GDR's Deputy Foreign Minister, writes Brandt proposing direct negotiations between government organs of the GDR and the West Berlin Senate on questions of interest to both, with the head of the GDR Foreign Ministry's legal department as contact for a first approach.
+    n: '[[w.aapd-1963]], no. 15, 50; [[w.aapd-1963]], no. 3, 9 n.3. Made public: [[w.aapd-1963]] (1994). To check: König, Deputy Foreign Minister of the GDR, to Governing Mayor Brandt, Dec. 19, 1962 (cited by [[w.aapd-1963]], no. 15, 9 n.3). Names: König, Brandt.'
+    tags: [name:johannes-konig, name:brandt-willy, ok:fields-place]
   - id: cal.1962-12-20.latin-america
     when: Dec. 20
     date: '1962-12-20'
@@ -5771,6 +5886,21 @@ entries:
         - 'w.gaulle-discours-et-messages-vol 51–52: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 422: 2'
     tags: [name:de-gaulle-charles, name:norstad-lauris]
+  - id: cal.1962-12-20.european-community
+    when: Dec. 20
+    date: '1962-12-20'
+    thread: european-community
+    also: [africa]
+    c: The association agreement of the Common Market with 18 African states and Madagascar is initialled.
+    n: '[[w.aapd-1963]], no. 31, 98 n.5. Check: the place.'
+  - id: cal.1962-12-20.soviet-union-leadership
+    when: Dec. 20
+    date: '1962-12-20'
+    thread: soviet-union-leadership
+    also: [comecon]
+    c: The Central Committee forms a department for economic cooperation with the socialist countries.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 281 n.173 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1962-12-21.cuba
     when: Dec. 21
     date: '1962-12-21'
@@ -5994,6 +6124,17 @@ entries:
     c: 'De Gaulle to Macmillan on the Rambouillet visit: the subjects grave, treated frankly; agreed on many points, time will settle the rest.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 285. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Macmillan. Check: the place.'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:dorothy-macmillan]
+  - id: cal.1962-12-21.west-germany-3
+    when: Dec. 21
+    date: '1962-12-21'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    follows:
+      - cal.1962-12-19.east-germany
+    c: 'Krapf sends König''s letter to Globke and Thedieck: a new attempt, with a senior official of the GDR Foreign Ministry, to draw nearer to recognition, parallel to the effort to have Wandel accepted in the interzonal talks; in the Foreign Office''s view it should be refused like the proposal on Wandel.'
+    n: '[[w.aapd-1963]], no. 3, 9 n.3. Made public: [[w.aapd-1963]] (1994). To check: Krapf to Globke and Thedieck, Dec. 21, 1962, forwarding König''s letter (cited by [[w.aapd-1963]], no. 3, 9 n.3). Names: Krapf, Globke, Thedieck, König, Wandel. Check: the place.'
+    tags: [name:krapf-franz, name:globke-hans, name:thedieck-franz, name:johannes-konig, name:paul-wandel]
   - id: cal.1962-12-21.soviet-union
     when: Dec. 21
     date: '1962-12-21'
@@ -6010,6 +6151,24 @@ entries:
     c: '*Pravda* prints Averchenko''s feuilleton ''The Rat on a Tray'', mocking abstract art.'
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.4, 381 n.52. Names: Averchenko.'
     tags: [polity:ussr, name:averchenko]
+  - id: cal.1962-12-21.france
+    when: Dec. 21
+    date: '1962-12-21'
+    place: paris
+    thread: france
+    also: [west-germany]
+    c: La Documentation française publishes de Gaulle's speeches in Germany, "Visite officielle du général de Gaulle" (*Notes et études documentaires*, no. 2947).
+    n: '[[w.ddf-1962]], II, no. 67, 172 n.1. Names: de Gaulle. Check: the place.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-12-21.japan
+    when: Dec. 21
+    date: '1962-12-21'
+    place: paris
+    thread: japan
+    also: [france, trade]
+    c: French and Japanese delegations meet at the Quai Branly, opening talks on a new commerce treaty to replace the convention of Aug. 19, 1911, after the talks with Ohira and a visit by Ikeda shortly after them.
+    n: '[[w.ddf-1962]], II, no. 91, 253 n.2. Names: Ohira, Ikeda. Check: that the meeting took place, and the day of Ikeda''s visit.'
+    tags: [name:ohira-masayoshi, name:ikeda-hayato]
   - id: cal.1962-12-22.congo
     when: Dec. 22
     date: '1962-12-22'
@@ -7561,6 +7720,13 @@ entries:
     c: 'Ilyichev reports to Khrushchev on the meetings of Dec. 24 and 26: 140 invited, 24 spoke; most accept the criticism; Glazunov, Isaev, Kotov, Starikov, Surovtsev, Chivilikhin, Shchedrin and Khachaturyan spoke best, Yevtushenko better than at the reception; Aksenov, Kazakova and Rozhdestvensky approve; Neizvestny, Belyutin and Zhutovsky recant; Pavel Nikonov and, above all, Andronov persist; Akhmadulina and Okudzhava pit talent against mediocrity; fears of reprisals in the localities. Sends transcripts.'
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 382–383. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Khrushchev, Glazunov, Isaev, Kotov, Starikov, Surovtsev, Chivilikhin, Shchedrin, Khachaturyan, Yevtushenko, Neizvestny, Belyutin, Zhutovsky, Pavel Nikonov, Andronov, Akhmadulina, Okudzhava, Aksenov, Kazakova, Rozhdestvensky. Check: the place. Check: the day; the note is headed as not earlier than Dec. 26 (382).'
     tags: [polity:ussr, name:ilyichev, name:khrushchev-nikita-s, name:glazunov, name:isaev, name:kotov, name:starikov, name:surovtsev, name:chivilikhin, name:shchedrin, name:khachaturyan, name:yevtushenko, name:neizvestny, name:belyutin, name:zhutovsky, name:pavel-nikonov, name:andronov, name:akhmadulina, name:okudzhava, name:aksenov, name:kazakova, name:rozhdestvensky]
+  - id: cal.1962-12-26.soviet-union-leadership-2
+    when: Dec. 26
+    date: '1962-12-26'
+    thread: soviet-union-leadership
+    c: Kunaev is moved from first secretary of Kazakhstan's party to chairman of its Council of Ministers; Yusupov takes the first secretaryship.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 64 (the editors'' n.8). Names: Kunaev, Yusupov.'
+    tags: [name:kunaev, name:i-yu-yusupov, polity:ussr]
   - id: cal.1962-12-27.middle-east
     when: Dec. 27
     date: '1962-12-27'

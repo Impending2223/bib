@@ -55,4 +55,4 @@ How the list was made: each document's text, source note and footnotes were gone
 
 - Oct. 24 letter to the ICC: cal.1961-10-24.vietnam-5 dropped, frus-1961-11-5's cal.1961-10-24.vietnam-4 tells it; added to that entry (Colonel Nam, the cites). The routes and kinds of evidence moved to cal.1961-11-14.vietnam-5.
 - Phoumi's answer to Rusk: told in frus-1961-11-5's cal.1961-11-15.laos; added there, taken out of cal.1961-11-15.laos-2 (follows to set once that entry is in the tree).
-- "Colonel Nam" is Hoàng Thụy Nam (the calendar's Oct. 1-22 entries). "Sanchez": the calendar's General Sánchez (cal.1961-10-03.latin-america-dominican-republic and -7); the inference stands. "Sen" (XXIV, doc. 229): not identified, not tagged, the Check stays.
+- "Colonel Nam" is Hoàng Thụy Nam (the calendar's Oct. 1-22 entries). "Sanchez": the calendar's General Sánchez (cal.1961-10-03.latin-america-dominican-republic and -7); the inference stands. "Sen" (XXIV, doc. 229): the control commission's chairman of cal.1961-11-07.laos (row `sen`), settled at stage 2.

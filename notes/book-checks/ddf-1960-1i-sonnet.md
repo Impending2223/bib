@@ -45,13 +45,12 @@ How the list was made: every page and note of the eight documents was read, then
 | 636 n.2 | June 29 and Sept. 22, 1959 | BERCON-TRI-D-2 and D-2a | outside the span |
 | 637 n.1 | Apr. 9, June 18, July 24, Nov. 24, 1959 | the four airlift plans as first drawn (the Jan. 30, 1960 amendment is entered) | outside the span |
 | 589 n.1 | Feb. 4 and 13 | the Soviet statesman at Cuba and the trade and financial accord | already entered (cal.1960-02-04.cuba, cal.1960-02-13.cuba, cited) |
-| 586, 589 | Apr. 12–14 | the Washington working groups on the summit | already entered (cal.1960-04-12.berlin-and-vienna-2 and the Washington entries) |
 | 587 | Mar. 23–Apr. 3 | Khrushchev's visit to France and the incident at Reims | already entered (cited: cal.1960-03-29.soviet-union) |
 | 595 | Apr. 2 and 4 | the accords with Mali and Madagascar | already entered (cited) |
 | 602 | Apr. 13 | de Gaulle's letter to Macmillan | already entered (cited: cal.1960-04-13.europe-and-the-alliance) |
 | 623 | Apr. 25, May 5 | the Baku and Supreme Soviet speeches | already entered (cited) |
 | 623 n.3 | May 9, 11 | Herter's statement and Eisenhower's news conference | already entered (cited, words added) |
-| 630 n.1 | Mar. 16 | the Western disarmament plan | already entered (cal.1960-03-16.testing) |
+| 630 n.1 | Apr. 8 | the Eastern plan of disarmament principles (the row had it as the Western plan of Mar. 16) | cited in cal.1960-04-08.testing-2 (no. 219, 630 and n.1) |
 | 632 | May 9 | the U.S. paper on launch sites and air bases | already entered (cited: cal.1960-05-10.europe-and-the-alliance-france) |
 
 - Mentions the source does not date (the port and railway accord, 606 n.2; Le Monde on a Turkish visit, 601 n.1) are already in the tree's entry notes, cited in them.

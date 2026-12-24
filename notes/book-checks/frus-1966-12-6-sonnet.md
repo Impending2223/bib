@@ -2,11 +2,15 @@
 
 Copy: the full text with footnotes, `readers/texts/1966-12-6.txt`; no page offset; cited by volume, document and footnote. Read whole: all 22 documents of `notes/frus-reading/1966-12-6.tsv` (IV 354, 356; IX 341, 342, 343; X 160, 161, 162, 163; XVI 246; XVII 125; XVIII 374, 375; XXIV 32; XXVIII 271, 272; XXIX, pt. 2, 81; XXX 226; XXXIII 104, 105; XXXIV 91, 199). FRUS documents have no card; no notes-coverage run.
 
-Patch: `inbox/2026-12-23-frus-1966-12-6-sonnet.yaml` (109 adds, 23 other ops). Witnesses: `inbox/witnesses/2026-12-23-frus-1966-12-6-sonnet.yaml`.
+Patch: `inbox/2026-12-23-frus-1966-12-6-sonnet.yaml` (105 adds, 30 other ops, after the merger's preparation). Witnesses: `inbox/witnesses/2026-12-23-frus-1966-12-6-sonnet.yaml`.
 
 ## Second check, from the page (Dec. 23, 2026)
 
 Each of the 22 documents printed again whole beside its lines. Chief faults mended: X 160 offsetting costs, the $40 billion estimate and Chinese fatalities without ABM were missing; XXXIII 105 was compressed to a few lines; IV 356 had the world's demand about the trucks backwards; X 163 lacked the qualitative advantages and the allied talks; XXXIII 104 lacked European findings on measures and appropriations. All are now told.
+
+## Merger's preparation (Dec. 23, 2026)
+
+Folded: `cal.1966-12-02.defense-abm-2` into 12-1's `cal.1966-12-02.defense-abm`; `cal.1966-11-10.defense-abm` into 12-1's `cal.1966-11-09.defense-abm` (day as a Check); `cal.1964-02-13.defense-6` into 1964-02-4's `cal.1964-02-13.defense-3`; `cal.1966.defense-soviet-forces` (NIE 11-3-66) into 11-4's `cal.1966-11-17.defense-abm` and `.defense-soviet-forces-2`; the 1960 Nike-Zeus words into the tree's `cal.1960-01-18.defense-6`. Units a note held moved into `c`.
 
 ## Cites held up (C29)
 
@@ -23,7 +27,7 @@ Each of the 22 documents printed again whole beside its lines. Chief faults mend
 | cal.1964-01-21.testing | cite of the document |
 | cal.1964-10-18.soviet-union | cite of the document |
 | cal.1966-06-16.vietnam-congress | cite of the document |
-| cal.1960-01-18.economy | words and cite |
+| cal.1960-01-18.defense-6 | cite of the document |
 | cal.1966-01-24.economy | words and cite |
 | cal.1966-10-07.europe-and-the-alliance | words and cite |
 | cal.1966-07-26.transition-and-staff | words and cite |

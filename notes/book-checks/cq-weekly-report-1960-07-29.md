@@ -74,7 +74,7 @@ Each page printed from the OCR text beside the patch's lines that cite it (PDF 1
 
 Copy: /tmp/claude-0/s/923566633485/scratchpad/cq/ocr/1960-07-29/copy.pdf (a scan). PDF page = printed page less 1330 (PDF 24 = p. 1354, PDF 27 = p. 1357, PDF 31 = p. 1361); PDF 32 is p. iv.
 
-Pages read: PDF 24-32 (pp. 1354-1361, iv) on the page images. PDF 18-23 (pp. 1348-1353) continue the platform text (from p. 1344) and Eisenhower's speech (from p. 1334): articles begun before the first page, left to reader a by the assignment; reader a's patch cites pp. 1345-1353. The Nixon speech (pp. 1359-1361, begun p. 1338) is told by reader a's cal.1960-07-28.elections-1960-chicago-38; this patch adds only the points it leaves out (cal.1960-07-28.elections-1960-chicago-39).
+Pages read: PDF 24-32 (pp. 1354-1361, iv) on the page images. PDF 18-23 (pp. 1348-1353) continue the platform text (from p. 1344) and Eisenhower's speech (from p. 1334): articles begun before the first page, left to reader a by the assignment; reader a's patch cites pp. 1345-1353. The Nixon speech (pp. 1359-1361, begun p. 1338) is told by reader a's cal.1960-07-28.elections-1960-chicago-34; this patch adds only the points it leaves out (cal.1960-07-28.elections-1960-chicago-35).
 
 Also read (not the assigned source): Public Papers 1960-61, pp. 584-586 (PPP-1960-book1.pdf, deleted after), and Voteview's Senate roll calls, 86th Congress (roll 273, Apr. 4).
 

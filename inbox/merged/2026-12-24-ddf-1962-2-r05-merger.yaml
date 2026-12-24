@@ -1,0 +1,33 @@
+patch: ddf-1962-2-r05-merger
+by: merger of ddf-1962-2-r05, 2026-12-24 (w.ddf-1962, II)
+ops:
+- add-words:
+    id: cal.1962.france-3
+    after: end
+    words: Bohlen is to succeed General Gavin.
+    item: '[[w.ddf-1962]], II, no. 112, 318 n.1'
+- names:
+    id: cal.1962.france-3
+    add: [Gavin]
+    tags: [name:gavin-james-m]
+- check:
+    id: cal.1962-10-25.south-asia-2
+    text: 'Check: the day; the Mao and Zhou chronicles have Tawang taken by Oct. 24.'
+- edit:
+    id: cal.1962-10-23.south-asia-3
+    base: cba0a304
+    set: {thread: bhutan, also: [india]}
+- edit:
+    id: cal.1962-10-24.south-asia-12
+    base: a606bd6b
+    set: {thread: india, also: [nepal, pakistan, bhutan]}
+- edit:
+    id: cal.1962-10-01.vietnam
+    base: 1157f3e8
+    kind: reword
+    set:
+      c: Diệm's presidential message sets out ideas on which Nhu rests the hope of early victory.
+      n: '[[w.ddf-1962]], II, no. 100, 280. To check: the message; Lalouette''s telegram 1120 of Oct. 2 (cited by [[w.ddf-1962]], II, 280 and n.5). Names: Diệm, Nhu, Lalouette. Check: what the message says.'
+- also:
+    id: cal.1962-08-23.africa
+    add: [togo, dahomey]

@@ -281,7 +281,7 @@ def page_rows(lst):
             if e["id"].startswith(f"{lst.key}.thread."):
                 continue
             h = (calsplit.half_of_date(lst, loose.place_iso(e)) if loose.moves(e) and calsplit.cfg(lst)
-                 else (calsplit.half_of_section(lst, sec) or 1))
+                 else (calsplit.half_of_entry(lst, sec, e) or 1))
             by.setdefault(h, []).append(e)
     return [(h, e) for h in sorted(by) for e in chron.sort(lst, by[h])]
 

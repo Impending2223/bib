@@ -1,0 +1,34 @@
+patch: frus-1966-11-2-split
+by: 'merger of frus-1966-11-2, Dec. 24, 2026: a paragraph past 100 words split (C7); FRUS 1964-68, XXXIV, doc. 4'
+ops:
+- add:
+    entry:
+      id: cal.1966-09-19.europe-and-the-alliance-11
+      when: Sept. 19
+      date: '1966-09-19'
+      time: 1966-09-19T21:00Z
+      time_zone: America/New_York
+      place: new-york
+      thread: europe-and-the-alliance
+      also:
+      - italy
+      part_of: cal.1966-09-19.europe-and-the-alliance
+      c: 'The paper, Fanfani''s own to Rusk, from a study begun after their talk of June 5: the technological gap with the U.S. grows, threatening imbalance and weakening the West; a "new technological drive" in Western Europe and a "technological agreement" with the U.S., launched by a NATO declaration and conference; an international institution for a ten-year plan (computers, aircraft, space and boosters, satellites, atomic research, desalting, pollution control); joint projects such as planetary exploration, a great proton synchrotron and a hydrogen-oxygen booster; sector work in electronics; Eastern Europe and developing countries not shut out.'
+      n: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XXXIV, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v34/d4) (Tab A, II, and n.3). Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1966-09-19.europe-and-the-alliance]]. Names: Fanfani, Rusk.'
+      tags:
+      - name:fanfani-amintore
+      - name:rusk-dean
+- edit:
+    id: cal.1966-09-19.europe-and-the-alliance
+    base: 6c3824b1
+    kind: correct
+    set:
+      c: 'Rusk and Fanfani at the Waldorf, after a brief talk on an Italian paper on the technological gap. Rusk favors moving the NATO Council out of Paris by the Permanent Representatives'' decision, without ministers, and will sound Canada and Denmark: France has ended support of military budgets, limited coordination on its troops in Germany, ordered supplies out and given no assurance on the pipeline; de Gaulle wants to stand aside in a crisis. Better it move than be thrown out. Fanfani, never doubting that SHAPE and the Council belong together, had deferred to spare France bitterness, now past; he had wired Paris that the fourteen should propose to the ministers, would accept the Representatives deciding, and wants them out before December.{1}'
+      n: 'Memorandum of conversation US/MC/5, [FRUS 1964–68, XIII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v13/d205). Made public: FRUS 1964–68, XIII (1995). 5 p.m.; Part I of V. Ortona, Vinci and Fenoaltea present. Rusk recalls having at Brussels preferred keeping NAC and SHAPE together. To check: Department of State, Conference Files, Lot 67 D 586, CF 83 (Parts II–V) (cited by FRUS 1964–68, XIII, doc. 205 n.2). Names: Rusk, Fanfani, Ortona, Vinci, Fenoaltea, de Gaulle. Check: the French on military budgets; see Sept. 7.'
+    unset:
+    - src
+- edit:
+    id: cal.1966-09-22.europe-and-the-alliance
+    base: 15ac1697
+    set:
+      n: '[FRUS 1964–68, XXXIV, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v34/d4) (Tab A, I). Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1966-09-19.europe-and-the-alliance-11]]. Names: Mondello, Fanfani, Rusk.'

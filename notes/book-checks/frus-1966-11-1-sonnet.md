@@ -17,7 +17,7 @@ List made by printing each document again beside the lines written from it, and 
 - XVII, doc. 33 n.2, "April 22": airgram A-498 on the meeting with Traikov at the presentation of credentials; the meeting is already entered in cal.1966-10-26.bulgaria (the date is in Leads).
 - XXI, doc. 81 n.1, Nov. 4: Sober's drafting of the record: C10, covering apparatus.
 - XXII, doc. 180 n.1, Nov. 2: the repeat to Paris and Moscow: C10, transmission.
-- XXX, doc. 195 n.2, Nov. 4: Sisco's memorandum to Rusk covering the Nov. 3 memorandum: C10, a covering paper (registered).
+- XXX, doc. 195 n.2, Nov. 4: Sisco's memorandum to Rusk covering the Nov. 3 memorandum: C10, a covering paper (registered); the draft memorandum to Johnson it also carried is told by frus-1966-11-2 (doc. 200 n.1).
 - XXX, doc. 196 n.1, Nov. 3: the telegram's receipt at 6:27 a.m.: C10, transmission.
 - XXX, doc. 197 n.1, Nov. 7: the memorandum of conversation approved in the Under Secretary's office: C10, covering apparatus.
 

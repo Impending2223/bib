@@ -57,3 +57,8 @@ a-sani, m-jusuf, sudjono, e-tobing, michael-harriz, muhammad-al-ruaini, james-ga
 
 - The add cal.1966-08.south-asia told the Bunker–Dean report that cal.1966-08-23.south-asia (frus-1966-08-4) tells: now `add-words` on that entry (it waits in the deferred file if 08-4 is not yet merged); ledger claim released.
 - `south-asia` taken out of `also:` beside `pakistan` (six entries). cal.1966-11-08.latin-america-mexico rewritten from the Act itself (80 Stat. 1477, read), now cited first. Small mends from the text: India food (a week or two's gap; the choice put to Johnson), Chamizal date, Thanat, nigeria-2 names, McConaughy named, Venezuela (URD, press speculation), thailand's Oct. 13 recall (told by the XXVII, 329 reader; kept in the note).
+
+## Merged
+
+- Merged Dec. 23, 2026; 18 duplicate flags, each pair distinct, kept. `follows:` added: cal.1966-09-29.taiwan after cal.1966-09-19.taiwan (the talk answered); cal.1966-09-27.indonesia-4 after cal.1966-09-24.indonesia (Bundy's briefing for the call).
+- cal.1966-09-28.vietnam-pacification-4 (frus-1966-10-2) was folded into -3 by that list's merger; the two cites of -3 put in order, doc. 248 first.

@@ -456,7 +456,7 @@ The entries' Check lines carry them: the passage of J.R. 207 (p. 196), Lodge wat
 
 ### Merger (Dec. 24)
 
-Folded before the merge: the second July 29 Lodge add into the news conference; the Confidential add into cal.1960-07-11.elections-1960-los-angeles-24; the second Lungren add into cal.1960.elections-1960-nixon-15; Goldwater's 125 speeches into cal.1960-09.goldwater; the July 30 Hyannis Port add into cal.1960-07-31.elections-1960 (Check on the day). People rows joined: Ellis Slater, John Lungren, Al Otten. Where the run's add-words took a line well past 100 words, its words from this book were split into entries `part_of` the line (C9).
+Folded before the merge: the second July 29 Lodge add into the news conference; the Confidential add into cal.1960-07-11.elections-1960-los-angeles-28; the second Lungren add into cal.1960.elections-1960-nixon-15; Goldwater's 125 speeches into cal.1960-09.goldwater; the July 30 Hyannis Port add into cal.1960-07-31.elections-1960 (Check on the day). People rows joined: Ellis Slater, John Lungren, Al Otten. Where the run's add-words took a line well past 100 words, its words from this book were split into entries `part_of` the line (C9).
 
 ## Pp. 217–269
 

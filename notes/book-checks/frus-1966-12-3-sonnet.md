@@ -45,3 +45,9 @@ Recalled in the documents and told by their own entries, not told again: the Es 
 - The year of the Cessna loss to Canada (by "two years ago").
 - The date of State 98924 (printed as Dec. 2, though it answers Dec. 7).
 - Whether the Cabinet took up national reconciliation on Dec. 15, and the delegation reached India on Dec. 14.
+
+## Merger's preparation (Dec. 23, 2026)
+
+- Folded into entries of earlier runs, the patch's `add` dropped: Thompson-Dobrynin, Dec. 6 (into `cal.1966-12-06.defense-abm`, cite); McNamara's letter of Nov. 17 (into `cal.1966-11-17.defense`, add-words); Rapacki, Dec. 7 (into `cal.1966-12-07.vietnam-marigold-2`, cite). Harriman's talk with Bouteflika moved from `cal.1966-12-12.africa-algeria-morocco` into `cal.1966-12-09.vietnam-diplomacy-2` (add-words).
+- Split by C7: testing (Dec. 8), Europe (Dec. 9), Saudi Arabia (Dec. 8), Indian food (Dec. 8), Taiwan (Dec. 7), pacification (Dec. 9), Samu (Dec. 10, three), Saigon (Dec. 9).
+- Checks added: Aram in Baghdad against XXII, doc. 184; the day of the Congressional group's arrival in India against XXV, doc. 410.

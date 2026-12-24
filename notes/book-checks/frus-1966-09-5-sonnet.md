@@ -58,5 +58,11 @@ The list was made document by document: heading, text, enclosures, footnotes.
 - Rusk-Martin: the talk was Sept. 20, 5:30 p.m. (XXX, doc. 189), not the telegram's Sept. 21. Representation is told on frus-1966-09-4's `cal.1966-09-20.china-3` to `-5` (words and cites added); the fishing limits are `cal.1966-09-20.law-of-the-sea`, the NATO Council `cal.1966-09-20.europe-and-the-alliance-2`.
 - Told on waiting entries, the `add` taken out: South Africa July 15 (08-3); the Legal Subcommittee July 12 to Aug. 4 and Sept. 12-16 (08-2); Plaza's word to Chalmers (09-4); Brown's warning to Ball (09-3, `cal.1966-09-15.africa-2`).
 - XIV, doc. 174 cites taken over from the 09-2 patch.
-- Tags: `hase-karl-guenther-von` for von Hase. `bavis-jack` is the Air Line Pilots Association man, not the CIA's: tag removed. To do once `sources/people.yaml` is free: row `bavis: {name: Bavis, polity: us, apart: [bavis-jack]}`, tag `name:bavis` on `cal.1966-08-11.intelligence` and `cal.1966-09-08.intelligence`.
+- Tags: `hase-karl-guenther-von` for von Hase; `chalmers-rene`, `kusterer-hermann`, `yifru-ketema`, `nguyen-huu-an`, their rows out. `bavis-jack` is the Air Line Pilots Association man, not the CIA's: row `bavis` added, tagged on the two intelligence entries.
 - Long notes mended (no audit follows this reading): the substance in notes moved into `c`, checked against the documents. 20 parts split off under C7 and claimed (they include `cal.1966-09-22.defense-9` to `-11`, ids released and claimed again for other matter; the earlier three mostly repeated neighbouring notes). Each defense fact now stands once. The duplicate warnings patch-check gives between parts of one sitting are to be resolved `--take keep` at the merge.
+
+## Merge (Dec. 23, 2026)
+
+- 156 entries added. `cal.1963-12-28.poland` (the Gomułka Plan) combined into `cal.1963-12-28.testing`; 65 other duplicate flags kept as distinct units.
+- `follows:` added between the parts of the sittings of Sept. 21-25 to give the talk's order.
+- The `follows` of `cal.1966-09-24.ethiopia` on `cal.1966-09-24.africa` is in the tree.
