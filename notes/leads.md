@@ -4802,3 +4802,11 @@ Days and names to fix:
 - Humphrey with Maddox, the "big house" words (p. 298): day and place to find in the press of 1968.
 - Wallace's April 1968 Gallup share is 9 percent in the book (pp. 291, 304) and 10 in cal.1968-04-21.opinion.
 - The Dec. 4, 1967 press memorandum (p. 377): whose hand the marginal note is, and who "D.C." is (cal.1967-12-04.elections-1968-nixon).
+
+## Gellman, Campaign of the Century, pp. 217-269 (b18-gellman-c-3, merged Dec. 24, 2026)
+
+- Chapters 18-20 (pp. 270-323: the recount, fraud charges, Key Biscayne and after): not read; go on from p. 270.
+- cal.1960-10-01.elections-1960-kennedy-4: Gellman (p. 218) dates the Minneapolis questions four days after Sept. 26; the Public Papers have Oct. 1.
+- cal.1960-11-09.elections-1960-9 and -10: other words from Kennedy after Nixon's statement (p. 254), and Nixon's waking at 6:00, not 6:30 (p. 255).
+- cal.1960-10-24.opinion: Gellman's two sets of Harris figures for Texas (pp. 226, 259).
+- cal.1960-11-08.elections-1960-count-18: the agent called Robert Sherwood (p. 251) against Jack Sherwood in *Six Crises*.

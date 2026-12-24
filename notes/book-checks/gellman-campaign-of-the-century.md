@@ -457,3 +457,45 @@ The entries' Check lines carry them: the passage of J.R. 207 (p. 196), Lodge wat
 ### Merger (Dec. 24)
 
 Folded before the merge: the second July 29 Lodge add into the news conference; the Confidential add into cal.1960-07-11.elections-1960-los-angeles-24; the second Lungren add into cal.1960.elections-1960-nixon-15; Goldwater's 125 speeches into cal.1960-09.goldwater; the July 30 Hyannis Port add into cal.1960-07-31.elections-1960 (Check on the day). People rows joined: Ellis Slater, John Lungren, Al Otten. Where the run's add-words took a line well past 100 words, its words from this book were split into entries `part_of` the line (C9).
+
+## Pp. 217–269
+
+Readers b18-gellman-c-3 (Sonnet), Dec. 23-24, 2026. Copy: Drive 1HlZIAdBdh7aATvpoCaVTJO5-ExqnH78p, text layer; printed page = PDF page less 30 (checked pp. 217, 231, 249). Read: chapters 15-17 (pp. 217-269); each page set beside its lines. Later commentary is in glosses (C16). Not done: the day sheets were not printed; `follows:` is set only where the page shows the order.
+
+Witnesses: rows built from the note items by script, none read, not held; edges in sources/witnesses/by-work/gellman-campaign-of-the-century.yaml. Twenty rows of pp. 217-249 checked against the notes (items right, `agent` crude on interview, letter and memo rows); the note pages of pp. 250-269 checked against the text's markers.
+
+### Cites held up (C29), accounts that differ
+
+| entry | page | outcome |
+|---|---|---|
+| cal.1960-10-01.elections-1960-kennedy-4 | 218 | Gellman dates the questions four days after Sept. 26; Papers Oct. 1 (Check) |
+| cal.1960-11-09.elections-1960-9 | 254 | Gellman gives Kennedy other words after Nixon's statement (Check) |
+| cal.1960-11-09.elections-1960-10 | 255 | Nixon wakes at 6:00, not 6:30 (Check) |
+| cal.1960-03.economy | 267 | Gellman has Burns's warning in summer (Check) |
+| cal.1960-10-24.opinion | 226, 259 | Gellman gives two sets of Harris figures for Texas (Check) |
+
+The calendar had made no cite of this card before pp. 217-249 were read.
+
+### Passed over
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 218 | 1951 | Nixon signs a restrictive covenant on his house (told only as Powell's charge) | outside the span (C10, C3) |
+| 221 | 1955-57 | Little Rock statement (p. 217); Morrow and Bewley matters before 1960 (pp. 234, 240) | outside the span (C10, C3) |
+| 233 | 1952; summer 1959 | Reagan on Nixon; Reagan thanks Nixon after Moscow | outside the span (C10, C3) |
+| 234 | late 1958, 1959 | Morrow's memorandum to Nixon and leaders; his messages to Morton; his complaint at the end of 1959 | outside the span (C10, C3) |
+| 230 | 1945-1958 | Powell's pastorate and election; Eisenhower's civil-rights record (p. 233) | outside the span (C3) |
+| 240 | 1955-56 | Bewley's letters on Donald Nixon | outside the span (C10, C3) |
+| 257 | 1952, 1956 | southern returns and turnout; Kennedy's courting of the South from 1956 | outside the span (C10, C3) |
+| 260-261 | 1958 | California Republican defeat | outside the span (C10, C3) |
+| 264-266 | 1928-1956 | Catholic, Jewish and Negro votes before 1960 | outside the span (C10, C3) |
+| 268 | 1920-1956 | women's votes before 1960 | outside the span (C10, C3) |
+
+### Leads
+
+- Chapters 18-20 (pp. 270-323: the recount, fraud charges, Key Biscayne and after) not read; a reader goes on from p. 270.
+- The witness rows of the notes to pp. 217-269 are unread.
+
+### Merger (Dec. 24)
+
+Folded before the merge: eleven adds into entries the calendar already had; the Lodge-Sept. 9, Truman, Powell, Robinson and Goldwater units among them. After it, two more pairs were combined, double cites of the book joined, and words that took lines past 100 words split into entries of their own (patch b18-gellman-c-3-split). Five witness rows already in the registry were dropped from the pending file.
