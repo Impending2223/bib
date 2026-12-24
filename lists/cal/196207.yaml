@@ -7745,9 +7745,15 @@ entries:
     place: paris
     thread: tunisia
     also: [france]
-    c: 'De Gaulle receives Ladgham, Couve de Murville present. Bizerte must be weighed with the world''s state, not good, and defense: France, getting new weapons, is at a turning point and needs assurance that no hostile force would occupy the base in war; with a real nuclear force it would matter much less. He will fix an evacuation date as soon as he can, the forces then to leave very fast, so no conversion timetable.'
-    n: '[[w.ddf-1962]], II, no. 60, 154. 10 h. 30 to 11 h. 15. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Ladgham, Couve de Murville.'
+    c: 'De Gaulle receives Ladgham, Couve de Murville present. Bizerte must be weighed with the world''s state, not good, and defense: France, getting new weapons, is at a turning point and needs assurance that no hostile force would occupy the base in war; with a real nuclear force it would matter much less. He will fix an evacuation date as soon as he can, the forces then to leave very fast, so no conversion timetable.{1} By the Quai d''Orsay''s Tunisia section, the evacuation is to come within a reasonable time.{2}'
+    n: '[[w.ddf-1962]], II, no. 60, 154. 10 h. 30 to 11 h. 15. [[w.ddf-1962]], II, no. 214, 594. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Ladgham, Couve de Murville.'
+    src:
+      c: 322fb5e8
+      rows:
+        - 'w.ddf-1962 II, no. 60, 154. 10 h. 30 to 11 h. 15: 1'
+        - 'w.ddf-1962 II, no. 214, 594: 2'
     tags: [name:de-gaulle-charles, name:ladgham-bahi, name:couve-de-murville-maurice]
+    aliases: [cal.1962-07-19.tunisia-4]
     time_zone: Europe/Paris
   - id: cal.1962-07-19.tunisia-2
     when: July 19
@@ -7758,7 +7764,7 @@ entries:
     also: [france]
     part_of: cal.1962-07-19.tunisia
     c: Ladgham restates the Tunisian position, a timetable agreed now for evacuation, gives his government's view of Algeria, says ambassadorial relations are a problem without a Bizerte settlement and asks the return of the base's "outgrowths". Seeing him out, de Gaulle says restoring relations at ambassador level seems natural.
-    n: '[[w.ddf-1962]], II, no. 60, 154–55. 10 h. 30 to 11 h. 15. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-07-19.tunisia]]. Names: Ladgham, de Gaulle.'
+    n: '[[w.ddf-1962]], II, no. 60, 154–55. 10 h. 30 to 11 h. 15. [[w.ddf-1962]], II, no. 214, 594 (the outlying installations). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-07-19.tunisia]]. Names: Ladgham, de Gaulle.'
     tags: [name:ladgham-bahi, name:de-gaulle-charles]
     time_zone: Europe/Paris
   - id: cal.1962-07-19.tunisia-3
@@ -7771,7 +7777,7 @@ entries:
     follows:
       - cal.1962-07-19.tunisia
     c: 'Couve de Murville to Ladgham: de Gaulle does not mean to stay at Bizerte indefinitely and has given a firm assurance; 1963 would probably not pass without word on it. He suggests Tunis make the French position known and relations be restored. Ladgham will report to his government, and asks that Pompidou state the French position on relations and the base''s outgrowths.'
-    n: '[[w.ddf-1962]], II, no. 60, 155. At 15 h. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Ladgham, de Gaulle, Pompidou.'
+    n: '[[w.ddf-1962]], II, no. 60, 155. At 15 h. [[w.ddf-1962]], II, no. 214, 594 (Couve''s confirming of the position). Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Ladgham, de Gaulle, Pompidou.'
     tags: [name:couve-de-murville-maurice, name:ladgham-bahi, name:de-gaulle-charles, name:pompidou-georges-j-r]
     time_zone: Europe/Paris
   - id: cal.1962-07-19.vatican
@@ -8261,14 +8267,18 @@ entries:
     date: '1962-07-20'
     thread: tunisia
     also: [france]
-    c: France and Tunisia restore diplomatic relations.{1} At 16:30 Ladgham tells Couve de Murville that his government agrees to restore relations at once at ambassador level; on Bizerte it notes what was said and trusts de Gaulle.{2}
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.ddf-1962]], II, no. 60, 155. Names: Ladgham, Couve de Murville, de Gaulle.'
+    follows:
+      - cal.1962-07-19.tunisia
+    c: France and Tunisia restore diplomatic relations.{1} At 16:30 Ladgham tells Couve de Murville that his government agrees to restore relations at once at ambassador level; on Bizerte it notes what was said and trusts de Gaulle.{2} He no longer raises the outlying installations.{3}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.ddf-1962]], II, no. 60, 155. [[w.ddf-1962]], II, no. 214, 594. Names: Ladgham, Couve de Murville, de Gaulle.'
     src:
-      c: cfb03b13
+      c: 1cc68dbb
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 1'
         - 'w.ddf-1962 II, no. 60, 155: 2'
-    tags: [name:ladgham-bahi, name:couve-de-murville-maurice, name:de-gaulle-charles]
+        - 'w.ddf-1962 II, no. 214, 594: 3'
+    tags: [name:ladgham-bahi, name:couve-de-murville-maurice, name:de-gaulle-charles, ok:fields-place]
+    aliases: [cal.1962-07-20.tunisia-2]
   - id: cal.1962-07-20.west-germany
     when: July 20
     date: '1962-07-20'
@@ -8337,9 +8347,14 @@ entries:
     place: paris
     thread: tunisia
     also: [france]
-    c: Pompidou receives Ladgham; the same subjects.
-    n: '[[w.ddf-1962]], II, no. 60, 155. At 11 h. Made public: [[w.ddf-1962]] (1999). Names: Pompidou, Ladgham.'
-    tags: [name:pompidou-georges-j-r, name:ladgham-bahi]
+    c: Pompidou receives Ladgham; the same subjects.{1} By the Quai d'Orsay's Tunisia section, he confirms de Gaulle's position to him.{2}
+    n: '[[w.ddf-1962]], II, no. 60, 155. At 11 h. [[w.ddf-1962]], II, no. 214, 594. Made public: [[w.ddf-1962]] (1999). Names: Pompidou, Ladgham.'
+    src:
+      c: cec4e45b
+      rows:
+        - 'w.ddf-1962 II, no. 60, 155: 1'
+        - 'w.ddf-1962 II, no. 214, 594: 2'
+    tags: [name:pompidou-georges-j-r, name:ladgham-bahi, name:de-gaulle-charles]
     time_zone: Europe/Paris
   - id: cal.1962-07-20.european-community-2
     when: July 20–21
@@ -9572,7 +9587,7 @@ entries:
     place: geneva
     thread: laos
     c: Geneva.{1} Declaration on the Neutrality of Laos;{2} fourteen signatories.{3} The participating states' foreign ministers meet for the closing session July 21.{4} The conference of fourteen, opened July 2, ends on July 23.{5}
-    n: 'Statement by the President on the Signing of Agreements To End the Conflict in Laos, [1962 Pub. Papers 568](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=628) (July 23, 1962). [FRUS 1961–63, XXIV, doc. 411](https://history.state.gov/historicaldocuments/frus1961-63v24/d411). Declaration on the Neutrality of Laos (Viet. II.I.2). [[w.gibbons-u-s-government-and]], II, 117 (signed July 23; not the signatories); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 256 (the declaration, July 23); [[w.marolda-united-states-navy-and]], 84; [[w.anthony-war-in-northern-laos]], 71; [[w.asselin-hanois-road-to-the]], 124–25 (the agreement signed in July; Hanoi''s reading of it); [[w.zhai-china-and-the-vietnam]], 105; [[w.moyar-triumph-forsaken]], 164; [[w.sorensen-kennedy]], 647; [[w.fursenko-khrushchevs-cold-war]], 449 (the Geneva agreement, foreign forces to withdraw); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 256 (the statement of July 9 incorporated; 40 North Vietnamese counted out by the control commission in 75 days); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 237 (July 23, 1962; the enlarged Geneva conference on the peaceful settlement of the Laos question ends; the declaration on the neutrality of Laos and its protocol, adopted unanimously, take effect on signing; the fourteen signatories undertake to recognize and respect Laos''s sovereignty, independence, neutrality, unity and territorial integrity); [[w.macfarquhar-origins-of-the-cultural]], III, 273 (the Geneva conference concludes with agreements signed by both the Chinese Foreign Minister and the American Secretary of State, after fourteen months of negotiation); [[w.lich-su-khang-chien-chong-my]], III, 133 (July 23, 1962, the conference ends: the Americans to withdraw their 666 advisers from Laos; respect for Laos'' independence and territory); [[w.lich-su-khang-chien-chong-my]], III, 133 (July 23, 1962: the conference ends; the United States to withdraw its 666 advisers from Laos); [[w.khoo-collateral-damage]], 42 (the conference ends, July 1962: Laos declared neutral; foreign military personnel to withdraw); [[w.guan-vietnamese-communists-relations-with]], 226 (the Protocol and the Declaration of Neutrality, long after the six weeks the Russians had expected); [[w.moyar-triumph-forsaken]], 163 (Harriman''s settlement at Geneva: a coalition government and the withdrawal of all foreign forces); [[w.urquhart-hammarskjold]], 366 (the agreement on Laotian neutrality with which the Geneva conference ended on July 23, 1962; not the signatories); [[w.akten-zur-auswartigen-politik]], no. 275, 1225–26 n.17. [[w.rusk-as-i-saw-it-1990]], 429 (the accords; the concessions, by Rusk''s account); [[w.akten-zur-auswartigen-politik]], no. 275, 1226 n.17 (the declaration signed). [[w.ddf-1962]], II, no. 4, 27 n.2. [[w.ddf-1962]], II, no. 22, 80 n.1 (the signing, July 23). [[w.ddf-1962]], II, no. 101, 285 n.2. [[w.akten-zur-auswartigen-politik]], no. 329, 1440. [[w.ddf-1962]], II, no. 151, 417 n.1. [[w.ddf-1962]], II, no. 192, 509 n.1. To check: [[w.abramson-spanning-the-century]]; Chen Yi, statement of July 23, 1962, on the Geneva agreement on Laos, in [[w.lall-how-communist-china-negotiates]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 273 n.75a); [[w.lall-how-communist-china-negotiates]], 171–80 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 273 n.75b); [[w.sagar-major-political-events-in]], 54, 59 (cited by [[w.khoo-collateral-damage]], 42 n.221); [[w.modelski-international-conference-on-the]], 135–136, 140–143 (cited by [[w.guan-vietnamese-communists-relations-with]], 226 n.105). See [[cal.1961-03-23.laos]]. Names: Harriman.'
+    n: 'Statement by the President on the Signing of Agreements To End the Conflict in Laos, [1962 Pub. Papers 568](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=628) (July 23, 1962). [FRUS 1961–63, XXIV, doc. 411](https://history.state.gov/historicaldocuments/frus1961-63v24/d411). Declaration on the Neutrality of Laos (Viet. II.I.2). [[w.gibbons-u-s-government-and]], II, 117 (signed July 23; not the signatories); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 256 (the declaration, July 23); [[w.marolda-united-states-navy-and]], 84; [[w.anthony-war-in-northern-laos]], 71; [[w.asselin-hanois-road-to-the]], 124–25 (the agreement signed in July; Hanoi''s reading of it); [[w.zhai-china-and-the-vietnam]], 105; [[w.moyar-triumph-forsaken]], 164; [[w.sorensen-kennedy]], 647; [[w.fursenko-khrushchevs-cold-war]], 449 (the Geneva agreement, foreign forces to withdraw); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 256 (the statement of July 9 incorporated; 40 North Vietnamese counted out by the control commission in 75 days); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 237 (July 23, 1962; the enlarged Geneva conference on the peaceful settlement of the Laos question ends; the declaration on the neutrality of Laos and its protocol, adopted unanimously, take effect on signing; the fourteen signatories undertake to recognize and respect Laos''s sovereignty, independence, neutrality, unity and territorial integrity); [[w.macfarquhar-origins-of-the-cultural]], III, 273 (the Geneva conference concludes with agreements signed by both the Chinese Foreign Minister and the American Secretary of State, after fourteen months of negotiation); [[w.lich-su-khang-chien-chong-my]], III, 133 (July 23, 1962, the conference ends: the Americans to withdraw their 666 advisers from Laos; respect for Laos'' independence and territory); [[w.lich-su-khang-chien-chong-my]], III, 133 (July 23, 1962: the conference ends; the United States to withdraw its 666 advisers from Laos); [[w.khoo-collateral-damage]], 42 (the conference ends, July 1962: Laos declared neutral; foreign military personnel to withdraw); [[w.guan-vietnamese-communists-relations-with]], 226 (the Protocol and the Declaration of Neutrality, long after the six weeks the Russians had expected); [[w.moyar-triumph-forsaken]], 163 (Harriman''s settlement at Geneva: a coalition government and the withdrawal of all foreign forces); [[w.urquhart-hammarskjold]], 366 (the agreement on Laotian neutrality with which the Geneva conference ended on July 23, 1962; not the signatories); [[w.akten-zur-auswartigen-politik]], no. 275, 1225–26 n.17. [[w.rusk-as-i-saw-it-1990]], 429 (the accords; the concessions, by Rusk''s account); [[w.akten-zur-auswartigen-politik]], no. 275, 1226 n.17 (the declaration signed). [[w.ddf-1962]], II, no. 4, 27 n.2. [[w.ddf-1962]], II, no. 22, 80 n.1 (the signing, July 23). [[w.ddf-1962]], II, no. 101, 285 n.2. [[w.akten-zur-auswartigen-politik]], no. 329, 1440. [[w.ddf-1962]], II, no. 151, 417 n.1. [[w.ddf-1962]], II, no. 192, 509 n.1. [[w.ddf-1962]], II, no. 218, 610 n.1 (the signature). To check: [[w.abramson-spanning-the-century]]; Chen Yi, statement of July 23, 1962, on the Geneva agreement on Laos, in [[w.lall-how-communist-china-negotiates]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 273 n.75a); [[w.lall-how-communist-china-negotiates]], 171–80 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 273 n.75b); [[w.sagar-major-political-events-in]], 54, 59 (cited by [[w.khoo-collateral-damage]], 42 n.221); [[w.modelski-international-conference-on-the]], 135–136, 140–143 (cited by [[w.guan-vietnamese-communists-relations-with]], 226 n.105). See [[cal.1961-03-23.laos]]. Names: Harriman.'
     src:
       c: 28d4cb40
       rows:
@@ -9615,6 +9630,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 329, 1440: 2'
         - 'w.ddf-1962 II, no. 151, 417 n.1: 1, 2, 3, 4, 5'
         - 'w.ddf-1962 II, no. 192, 509 n.1: 1, 2, 3, 4, 5'
+        - 'w.ddf-1962 II, no. 218, 610 n.1: 2'
     tags: [name:harriman-w-averell, a:place:geneva, a:polity:la]
     short: the neutrality declaration
     time_range:
