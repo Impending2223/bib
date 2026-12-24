@@ -31,6 +31,13 @@ def test_a_clause_added_after_a_semicolon():
     assert got == BASE.replace("10.", "10; A, 1; B, 2.") and len(both) == 1
 
 
+def test_an_abbreviation_keeps_its_stop():
+    base = "[[w.cq]], July 1, 1960, ii (Apr. 25); [[w.cq]], Sept. 2, 1960, ii."
+    got, _ = S.merge_text(base, base[:-1] + "; [[w.cq]], June 3, 1960, 9.", base + " [[w.cq]], Sept. 16, 1960, ii.")
+    assert got == base[:-1] + "; [[w.cq]], June 3, 1960, 9. [[w.cq]], Sept. 16, 1960, ii."
+    assert S.words("(Apr. 25), no. 4. End") == ["(Apr.", " 25)", ",", " no.", " 4", ".", " End"]
+
+
 def test_src():
     b = {"c": "aa", "rows": ["w.a 1: 1", "w.b 2: 1"]}
     got = S.merge_src(b, {"c": "aa", "rows": ["w.a 1: 1", "w.b 2: 1", "w.c 3: ?"]}, {"c": "bb", "rows": ["w.b 2: 1", "w.d 4: 2"]})

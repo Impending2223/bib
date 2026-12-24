@@ -26,8 +26,13 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
+ABBREV = r"(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec|[Nn]os?|[Dd]ocs?|[Vv]ols?|pts?|pp?|n|ch|ed|Rept|Res|Rec|Cong|Pub|St|Mr|Mrs|Dr|Jr|[A-Z])"
+
+
 def words(s):
-    return re.findall(r"\s*\S+?(?=[.;,]?(?:\s|$))|[.;,]", s or "")
+    """The words, a closing stop, comma or semicolon apart; an abbreviation keeps its stop ("Sept. 2" cut at the stop let
+    a cite be put into the middle of a date)."""
+    return re.findall(rf"\s*(?<![^\s])\(?{ABBREV}\.(?=\s)|\s*\S+?(?=[.;,]?(?:\s|$))|[.;,]", s or "")
 
 
 def edits(base, new):
@@ -46,7 +51,13 @@ def one_piece(base, new):
             break
         if len(base) - k > len(os.path.commonprefix([base[::-1], new[::-1]])):
             return None
-    return (k, new[k:k + n]) if n > 0 and base[:k] + new[k:k + n] + base[k:] == new else None
+    if n <= 0 or base[:k] + new[k:k + n] + base[k:] != new:
+        return None
+    j = k                                       # the same piece one letter back, to the space it begins with, so that two
+    while j and not new[j].isspace() and new[j - 1] == new[j + n - 1]:    # pieces put in at one place have one place
+        j -= 1
+    k = j if new[j].isspace() else k
+    return k, new[k:k + n]
 
 
 def merge_text(base, ours, theirs):

@@ -943,12 +943,13 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 603, 604 (Dirksen), 625 (the vote; Democrats 38–19, Republicans 31–3; the President took no position). [[w.cq-weekly-report]], May 6, 1960, 771-772, 777; [[w.cq-weekly-report]], May 6, 1960, 769, 772. The order: after [[cal.1960-04-01.voting-rights-2]], a vote after its debate, the vote being on the amendment the Senators argue over ([[w.cq-weekly-report]], Apr. 8, 1960, 603, 606). Names: Carroll, Kefauver, Dirksen, Javits, Eisenhower. Check: the day of Dirksen''s words.'
+    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 603, 604 (Dirksen), 625 (the vote; Democrats 38–19, Republicans 31–3; the President took no position). [[w.cq-weekly-report]], May 6, 1960, 771-772, 777; [[w.cq-weekly-report]], May 6, 1960, 769, 772; [[w.cq-weekly-report]], Dec. 2, 1960, 1932. The order: after [[cal.1960-04-01.voting-rights-2]], a vote after its debate, the vote being on the amendment the Senators argue over ([[w.cq-weekly-report]], Apr. 8, 1960, 603, 606). Names: Carroll, Kefauver, Dirksen, Javits, Eisenhower. Check: the day of Dirksen''s words.'
     src:
       c: '71325109'
       rows:
         - 'w.cq-weekly-report May 6, 1960, 771-772, 777: 2'
         - 'w.cq-weekly-report May 6, 1960, 769, 772: 3'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1932: 3'
     gloss: 'Carroll''s substitute, 69–22. Nays: Butler (R Md.), Byrd (D Va.), Eastland (D Miss.), Ervin (D N.C.), Frear (D Del.), Gore (D Tenn.), Hill (D Ala.), Holland (D Fla.), Johnston (D S.C.), Jordan (D N.C.), Kefauver (D Tenn.), Long (D La.), McClellan (D Ark.), Robertson (D Va.), Russell (D Ga.), Smathers (D Fla.), Sparkman (D Ala.), Stennis (D Miss.), Talmadge (D Ga.), Thurmond (D S.C.), Williams (R Del.), Young (R N.D.). Paired or announced against: Ellender (D La.), Fulbright (D Ark.). Every other Senator voting was yea (Voteview, [RS0860271](https://voteview.com/rollcall/RS0860271)).'
     tags: [name:carroll-john-a, name:kefauver-estes, name:dirksen-everett, name:javits-jacob-k, name:eisenhower-dwight-d]
   - id: cal.1960-04-01.voting-rights-2
@@ -3163,23 +3164,6 @@ entries:
     c: Six Republican Representatives (Siler, Moore, Westland, Van Zandt, Fenton, Fulton) write Spence, Banking's chairman, to schedule hearings on the Administration's $50 million area redevelopment bill, H.R. 4278, since S. 722 has not even a "remote chance of becoming law."
     n: '[[w.cq-weekly-report]], Apr. 8, 1960, 609. Names: Siler, Moore, Westland, Van Zandt, Fenton, Fulton, Spence.'
     tags: [name:siler-eugene, name:moore-arch-a-jr, name:westland-alfred-j, name:van-zandt-james-e, name:fenton-ivor-d, name:fulton-james-g, name:spence-brent]
-  - id: cal.1960-04-04.elections-1960-nixon-2
-    when: Apr. 4
-    date: '1960-04-04'
-    place: washington
-    thread: elections-1960-nixon
-    also: [defense]
-    c: Eisenhower again endorses Nixon for the Republican nomination. To the Republican Women's National Conference, of the 1952 choice of Nixon, "None of us has ever regretted that choice"; Nixon "a credit to the administration, to our party, and to our country," with nearly eight years more of experience, "unmatched in the Nation's history." On defense, critics "individually" claim to be qualified; he has the "highest personal confidence" in the calculations; the U.S. is "the most powerful" nation, "and only the ignorant or the blind insist it to be otherwise."
-    n: 'Remarks at a Rally Sponsored by the Republican Women''s National Conference, [1960–61 Pub. Papers 332](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=384) (Apr. 4, 1960; Nixon, 333; defense, 334–35; CQ gives "greatest personal confidence"). [[w.cq-weekly-report]], Apr. 8, 1960, 610. [[w.cq-weekly-report]], Apr. 15, 1960, 642. [[w.cq-weekly-report]], Apr. 22, 1960, 681. Names: Eisenhower, Nixon.'
-    src:
-      c: bd9355da
-      rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=384: B-F'
-        - 'w.cq-weekly-report Apr. 8, 1960, 610: B-F'
-        - 'w.cq-weekly-report Apr. 15, 1960, 642: date'
-        - 'w.cq-weekly-report Apr. 22, 1960, 681: A'
-    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
-    aliases: [cal.1960-04-04.elections-1960-nixon]
   - id: cal.1960-04-04.democratic-party
     when: Apr. 4
     date: '1960-04-04'
@@ -3461,9 +3445,18 @@ entries:
     date: '1960-04-04'
     place: washington
     thread: elections-1960-nixon
-    c: 'Eisenhower, to the Republican Women''s National Conference in Washington: "Dick Nixon has been a credit to the administration, to our party, and to our country"; a tour of seasoning "unmatched in the Nation''s history" since 1952; "intelligent, mature, and uniquely knowledgeable" in world problems.'
-    n: 'Remarks at a Rally Sponsored by the Republican Women''s National Conference, [1960–61 Pub. Papers 333](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=385) (Apr. 4, 1960); [[w.cq-weekly-report]], Sept. 16, 1960, 1580 (dated Apr. 5 there). Names: Eisenhower, Nixon. Check: CQ dates the remarks Apr. 5.'
+    also: [defense]
+    c: Eisenhower again endorses Nixon for the Republican nomination. To the Republican Women's National Conference, of the 1952 choice of Nixon, "None of us has ever regretted that choice"; Nixon "a credit to the administration, to our party, and to our country," with nearly eight years more of experience, "unmatched in the Nation's history"; "intelligent, mature, and uniquely knowledgeable" in world problems. On defense, critics "individually" claim to be qualified; he has the "highest personal confidence" in the calculations; the U.S. is "the most powerful" nation, "and only the ignorant or the blind insist it to be otherwise."
+    n: 'Remarks at a Rally Sponsored by the Republican Women''s National Conference, [1960–61 Pub. Papers 332](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=384), [333](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=385) (Apr. 4, 1960; Nixon, 333; defense, 334–35; CQ gives "greatest personal confidence"). [[w.cq-weekly-report]], Apr. 8, 1960, 610. [[w.cq-weekly-report]], Apr. 15, 1960, 642. [[w.cq-weekly-report]], Apr. 22, 1960, 681. [[w.cq-weekly-report]], Sept. 16, 1960, 1580 (dated Apr. 5 there). Names: Eisenhower, Nixon. Check: CQ dates the remarks Apr. 5.'
+    src:
+      c: 7e6e9ae6
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=384: B-G'
+        - 'w.cq-weekly-report Apr. 8, 1960, 610: B, C, E-G'
+        - 'w.cq-weekly-report Apr. 15, 1960, 642: date'
+        - 'w.cq-weekly-report Apr. 22, 1960, 681: A'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:place:washington]
+    aliases: [cal.1960-04-04.elections-1960-nixon-2]
   - id: cal.1960-04-04.elections-1960-nomination
     when: Apr. 4
     date: '1960-04-04'
@@ -3497,14 +3490,13 @@ entries:
         - 'w.obrien-no-final-victories 65: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1959, 1961, 1972: 1, 2, 3, 4, 7'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
         - 'w.cq-weekly-report Apr. 8, 1960, 610: 6'
         - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
         - 'w.cq-weekly-report May 13, 1960, 845: 1'
         - 'w.cq-weekly-report June 24, 1960, 13: 2, 3, 7'
-        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1959, 1961: 1, 2, 3, 4'
+        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1959, 1961: 1, 2, 3, 4, 7'
         - 'w.gellman-campaign-of-the-century 66–67: 3, 7, 8, 9, 10'
         - 'w.gellman-campaign-of-the-century 174: 11'
     tags: [primary:1960-04-05, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, a:place:wisconsin]
@@ -4218,7 +4210,7 @@ entries:
     place: washington
     thread: voting-rights
     c: 'Senate rejects, 29–64, the Ervin–McClellan amendment requiring judges who hear Negroes'' applications for voting certificates to follow the Federal Rules of Civil Procedure, calling in opponents and holding adversary proceedings before deciding each case; and by voice Thurmond''s, that each Negro before a referee prove he had been discriminated against for race or color. Ervin: his rule would have the judge hear in open court; a decision otherwise a great hardship on fundamental constitutional principles. Javits: it would force more use of the referee, with "greater freedom of action than the court itself."'
-    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 605 (Thurmond), 606 (Ervin, Javits), 626 (Democrats 26–32, Republicans 3–32; the President took no position). Names: Ervin, McClellan, Thurmond, Javits.'
+    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 605 (Thurmond), 606 (Ervin, Javits), 626 (Democrats 26–32, Republicans 3–32; the President took no position); [[w.cq-weekly-report]], Dec. 2, 1960, 1932. Names: Ervin, McClellan, Thurmond, Javits.'
     gloss: 'Ervin–McClellan, 29–64. Yeas: Bible (D Nev.), Butler (R Md.), Byrd (D Va.), Cannon (D Nev.), Cooper (R Ky.), Eastland (D Miss.), Ellender (D La.), Ervin (D N.C.), Frear (D Del.), Fulbright (D Ark.), Gore (D Tenn.), Green (D R.I.), Hill (D Ala.), Holland (D Fla.), Johnston (D S.C.), Jordan (D N.C.), Kefauver (D Tenn.), Long (D Hawaii), Long (D La.), McClellan (D Ark.), Robertson (D Va.), Russell (D Ga.), Smathers (D Fla.), Sparkman (D Ala.), Stennis (D Miss.), Talmadge (D Ga.), Thurmond (D S.C.), Williams (R Del.), Young (D Ohio). Every other Senator voting was nay (Voteview, [RS0860277](https://voteview.com/rollcall/RS0860277)).'
     tags: [name:ervin-sam-j-jr, name:mcclellan-john-l, name:thurmond-strom, name:javits-jacob-k]
   - id: cal.1960-04-05.voting-rights-3
@@ -5945,7 +5937,7 @@ entries:
     place: washington
     thread: voting-rights
     c: 'Senate tables: Ervin''s amendment limiting the referee plan to congressional elections, on Kuchel''s motion, 72–16; Johnston''s, exempting primary and special elections from the 22-month keeping of records, on Dirksen''s, 68–18; Carroll''s, letting courts waive proof that a Negro tried to register with state officials and was refused, on Dirksen''s, 62–32. The Justice Department opposes Carroll''s.'
-    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 604 (the Justice Department), 626 (Democrats 40–16, 38–18, 34–26; Republicans 32–0, 30–0, 28–6; a yea on the second the President''s position, none on the others). Names: Ervin, Kuchel, Johnston, Dirksen, Carroll.'
+    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 604 (the Justice Department), 626 (Democrats 40–16, 38–18, 34–26; Republicans 32–0, 30–0, 28–6; a yea on the second the President''s position, none on the others); [[w.cq-weekly-report]], Dec. 2, 1960, 1932. Names: Ervin, Kuchel, Johnston, Dirksen, Carroll.'
     gloss: 'Tabling Ervin, 72–16. Nays: Byrd (D Va.), Eastland (D Miss.), Ervin (D N.C.), Fulbright (D Ark.), Hill (D Ala.), Holland (D Fla.), Johnston (D S.C.), Jordan (D N.C.), Long (D La.), McClellan (D Ark.), Robertson (D Va.), Russell (D Ga.), Sparkman (D Ala.), Stennis (D Miss.), Talmadge (D Ga.), Thurmond (D S.C.). Paired or announced against: Ellender (D La.), Smathers (D Fla.). Every other Senator voting was yea (Voteview, [RS0860278](https://voteview.com/rollcall/RS0860278)).
 
 
@@ -7250,11 +7242,11 @@ entries:
     place: washington
     thread: foreign-aid
     c: 'House Foreign Affairs reports the Mutual Security authorization, H.R. 11510.{1} CQ: it cuts $136.5 million from the part needing new authorization.{2} The report is H. Rept. 1464. Despite "a number of instances of waste" the program is attaining its major objectives; it has not caused the payments deficit or gold outflow and should rest on security and relations abroad; unexpended funds are fewer than at many agencies. It notes improvements made at Congress''s recommendation, but is disappointed in the Inspector General and Comptroller''s office set up in 1959, and will act further unless he proves it effective.{3}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept; [[w.cq-weekly-report]], Apr. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2. 15, 1960, 649. [[w.cq-weekly-report]], Apr. 15, 1960, 649. [[w.cq-weekly-report]], May 6, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, ii.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii; [[w.cq-weekly-report]], Apr. 15, 1960, 649. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2. [[w.cq-weekly-report]], May 6, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, ii.'
     src:
       c: 412600b6
       rows:
-        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1, 3'
         - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
         - 'w.cq-weekly-report July 8, 1960, ii: 1'
@@ -7262,8 +7254,6 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 2: 1, 2'
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1, 3'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report Apr. 15, 1960, 649: 1, 3'
         - 'w.cq-weekly-report May 6, 1960, ii: 1'
         - 'w.cq-weekly-report May 13, 1960, ii: date'
@@ -7278,11 +7268,12 @@ entries:
       '3': '1'
       '5': '2'
       '6': '2'
-    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 603 (the 12 nays from the liberal bloc), 626 (Democrats 41–18 and 52–8, Republicans 32–0 and 27–4; a yea on the tabling the President''s position, none on Dirksen''s amendment). [[w.cq-weekly-report]], May 6, 1960, 769. Names: Ellender, Dirksen.'
+    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 603 (the 12 nays from the liberal bloc), 626 (Democrats 41–18 and 52–8, Republicans 32–0 and 27–4; a yea on the tabling the President''s position, none on Dirksen''s amendment). [[w.cq-weekly-report]], May 6, 1960, 769; [[w.cq-weekly-report]], Dec. 2, 1960, 1932. Names: Ellender, Dirksen.'
     src:
       c: 8129b0b7
       rows:
         - 'w.cq-weekly-report May 6, 1960, 769: 6, 4'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1932: 5'
     gloss: 'Tabling Ellender, 73–18. Nays: Byrd (D Va.), Eastland (D Miss.), Ellender (D La.), Ervin (D N.C.), Fulbright (D Ark.), Hill (D Ala.), Holland (D Fla.), Johnston (D S.C.), Jordan (D N.C.), Long (D La.), McClellan (D Ark.), Robertson (D Va.), Russell (D Ga.), Smathers (D Fla.), Sparkman (D Ala.), Stennis (D Miss.), Talmadge (D Ga.), Thurmond (D S.C.). Every other Senator voting was yea (Voteview, [RS0860281](https://voteview.com/rollcall/RS0860281)).
 
 
@@ -7833,7 +7824,6 @@ entries:
         - 'w.cq-weekly-report Sept. 16, 1960, ii: 1, 2, 3, 4, 5, 6, 7, 8'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 17: 1'
         - 'w.cq-weekly-report Dec. 2, 1960, 1932: 1, 9'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report Apr. 8, 1960, 625: date'
         - 'w.cq-weekly-report Apr. 8, 1960, 604: 13'
         - 'w.cq-weekly-report Apr. 8, 1960, 605: 14'
@@ -10803,7 +10793,6 @@ entries:
         - 'w.cq-weekly-report Dec. 16, 1960, 1964: 6'
         - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1961: 2, 3, 4, 5'
         - 'w.gellman-campaign-of-the-century 68: 5'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1961, 1972: 2, 3, 4, 5'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
         - 'w.cq-weekly-report Apr. 15, 1960, 633: 4, 5'
@@ -18775,8 +18764,8 @@ entries:
     place: washington
     thread: foreign-aid
     also: [latin-america]
-    c: 'Senate Foreign Relations, voting on it since Apr. 11, orders reported S. 3058, mutual security, cutting $29.4 million from the $1,475,000,000 in new authorizations asked, $107.1 million above House Foreign Affairs: no roll call, Russell Long asking to be recorded against. It rejects Church''s $1.8 billion ceiling on military aid and Mansfield''s merger of the ICA into State, and caps military grant or credit aid to Latin America at $55 million.'
-    n: '[[w.cq-weekly-report]], Apr. 22, 1960, 658, 659 (Long). Names: Long, Church, Mansfield.'
+    c: 'Senate Foreign Relations, voting on it since Apr. 11, orders reported S. 3058, mutual security, cutting $29.4 million from the $1,454,900,000 in new authorizations asked, $107.1 million above House Foreign Affairs: no roll call, Russell Long asking to be recorded against. It rejects Church''s $1.8 billion ceiling on military aid and Mansfield''s merger of the ICA into State, and caps military grant or credit aid to Latin America at $55 million.'
+    n: '[[w.cq-weekly-report]], Apr. 22, 1960, 658, 659 (Long); [[w.cq-weekly-report]], Dec. 2, 1960, 1941 (the correction: the sum asked, printed $1,475,000,000). Names: Long, Church, Mansfield.'
     tags: [name:long-russell-b, name:church-frank, name:mansfield-mike]
   - id: cal.1960-04-20.foreign-aid-4
     when: Apr. 20
@@ -19439,7 +19428,6 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 2: 3'
         - 'w.cq-weekly-report Dec. 2, 1960, 1933: 1'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report Apr. 22, 1960, 657: 1, 4'
         - 'w.cq-weekly-report Apr. 22, 1960, 700: 3'
         - 'w.cq-weekly-report Apr. 29, 1960, 704: 5'
@@ -22267,7 +22255,7 @@ entries:
     place: washington
     thread: foreign-aid
     c: Senate Foreign Relations reports the Mutual Security authorization, H.R. 11510.{1} By CQ it votes to restore most of the House cuts.{2}
-    n: '[Daily Digest, D209](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=207) (S. Rept. 1286, reported Apr. 22 under prior authorization); [Daily Digest, D498](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=496) (H.R. 11510, reported to the Senate Apr. 22; the record dates the report). [[w.cq-weekly-report]], July 1, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 8, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 15, 1960, ii (Apr; [[w.cq-weekly-report]], May 6, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, ii. 25); [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2.'
+    n: '[Daily Digest, D209](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=207) (S. Rept. 1286, reported Apr. 22 under prior authorization); [Daily Digest, D498](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=496) (H.R. 11510, reported to the Senate Apr. 22; the record dates the report). [[w.cq-weekly-report]], July 1, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 8, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 15, 1960, ii (Apr. 25); [[w.cq-weekly-report]], May 6, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2.'
     src:
       c: 23a84288
       rows:
@@ -22277,8 +22265,8 @@ entries:
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 2: 1, 2'
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report May 6, 1960, ii: 1'
         - 'w.cq-weekly-report May 13, 1960, ii: date'
   - id: cal.1960-04-23.china-leadership
@@ -25072,7 +25060,6 @@ entries:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'https://archive.org/details/electionstatisti19591960mass/page/n110: 1'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1959, 1972: 1, 5'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
         - 'w.cq-weekly-report Apr. 29, 1960, 717: 3'
@@ -25081,7 +25068,7 @@ entries:
         - 'w.cq-weekly-report Oct. 7, 1960, 1679: 7'
         - 'w.cq-weekly-report Dec. 9, 1960, 1949–50: 8'
         - 'w.cq-weekly-report Dec. 16, 1960, 1976: 9'
-        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 1, 5'
         - 'w.gellman-campaign-of-the-century 68, 101: 1, 10, 11, 12'
     tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, a:place:massachusetts, a:place:pennsylvania, name:chester-c-hampton, name:stevenson-adlai-e, name:rockefeller-nelson, name:schweiker-richard-s, name:john-a-lafore-jr, state:pa, name:scott-hugh-d-jr, name:eisenhower-dwight-d, name:lodge-henry-cabot, name:goldwater-barry-m]
     time_range:
@@ -27115,11 +27102,11 @@ entries:
     thread: labor
     also: [congress]
     c: 'House committee reports the common-site picketing bill, H.R. 9070.{1} It would exempt building trades unions picketing a joint construction site from some Taft-Hartley bans on secondary boycotts; it gets no rule, before the convention recess or in August, and never reaches the floor.{2} The Rules Committee never gives it a rule, and it dies at adjournment.{3} The report (H. Rept. 1556) would let unions with a grievance against one employer picket the whole construction site. Chairman Barden: it could close any project, employers there not being partners. Kearns: a disservice to all, which would let some unions force racial discrimination.{4}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1212; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept; [[w.cq-weekly-report]], May 6, 1960, 805; [[w.cq-weekly-report]], May 13, 1960, ii. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, 1994. Names: Barden, Kearns.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1212; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505; [[w.cq-weekly-report]], May 6, 1960, 805; [[w.cq-weekly-report]], May 13, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, 1994. Names: Barden, Kearns.'
     src:
       c: e118d834
       rows:
-        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1, 4'
         - 'w.cq-weekly-report July 8, 1960, 1212: date'
         - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 2, 1960, 1505: 2'
@@ -27129,8 +27116,6 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, ii: 1, 2'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 1, 2'
         - 'w.cq-weekly-report Dec. 30, 1960, 1994: 3'
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1, 4'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report May 6, 1960, 805: 4'
         - 'w.cq-weekly-report May 13, 1960, ii: date'
     tags: [name:graham-a-barden, name:kearns-carroll-d]
@@ -27154,13 +27139,14 @@ entries:
     date: '1960-04-27'
     place: washington
     thread: foreign-aid
-    c: Senate takes up S. 3058, authorizing $1,425,500,000 for non-military mutual security, against $1,475,000,000 asked and $1,318,400,000 voted by the House; 1959 authorizations already cover the request's $2 billion military aid, $700 million Development Loan Fund and $20.1 million for other items, of $4,175,000,000 asked in all.
-    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 704. [[w.cq-weekly-report]], May 6, 1960, 781.'
+    c: Senate takes up S. 3058, authorizing $1,425,500,000 for non-military mutual security, against $1,454,900,000 asked and $1,318,400,000 voted by the House; 1959 authorizations already cover the request's $2 billion military aid, $700 million Development Loan Fund and $20.1 million for other items, of $4,175,000,000 asked in all.
+    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 704. [[w.cq-weekly-report]], May 6, 1960, 781; [[w.cq-weekly-report]], Dec. 2, 1960, 1941 (the correction: the sum asked, printed $1,475,000,000).'
     src:
-      c: 7d987e10
+      c: d792f600
       rows:
         - 'w.cq-weekly-report Apr. 29, 1960, 704: all'
         - 'w.cq-weekly-report May 6, 1960, 781: date'
+        - 'w.cq-weekly-report Dec. 2, 1960, 1941: all'
   - id: cal.1960-04-27.congress
     when: Apr. 27
     date: '1960-04-27'
@@ -28890,11 +28876,11 @@ entries:
       - cal.1960-04-28.cities-and-housing-2
       - cal.1960-04-28.cities-and-housing-3
     c: House passes the emergency housing bill, H.R. 10213.{1} The bill authorizes $1 billion in special assistance to buy federally insured mortgages on new houses of $13,500 or less. Passed 214–163; by party Democrats 201–40, Republicans 13–123.{2} CQ reads the vote as against the President's position. The $1 billion is for Fannie Mae, and the bill gives $50 million more for houses of $8,000 or less and $25 million for defense housing; requires purchase of any eligible mortgage for a year, at not under par; lowers FHA insurance and Fannie Mae fees; opens FHA insurance to individual lenders; and has FHA and VA told of discounts.{3}
-    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept; [[w.cq-weekly-report]], Apr. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Oct. 7, 1960, 1665. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 14. 29, 1960, 703, 746. [[w.cq-weekly-report]], May 6, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, 852. The order: after [[cal.1960-04-28.cities-and-housing-2]] and [[cal.1960-04-28.cities-and-housing-3]], [[w.cq-weekly-report]], Apr. 29, 1960, 703.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Apr. 29, 1960, 703, 746. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Oct. 7, 1960, 1665. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 14. [[w.cq-weekly-report]], May 6, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, 852. The order: after [[cal.1960-04-28.cities-and-housing-2]] and [[cal.1960-04-28.cities-and-housing-3]], [[w.cq-weekly-report]], Apr. 29, 1960, 703.'
     src:
       c: 35b1ee8d
       rows:
-        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1, 3'
         - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
@@ -28903,8 +28889,6 @@ entries:
         - 'w.cq-weekly-report July 22, 1960, ii: 1, 2'
         - 'w.cq-weekly-report July 29, 1960, ii: 1, 2'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 14: 1'
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1, 3'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report Apr. 29, 1960, 703, 746: 3'
         - 'w.cq-weekly-report May 6, 1960, ii: 1'
         - 'w.cq-weekly-report May 13, 1960, 852: date'
@@ -29406,8 +29390,8 @@ entries:
     place: texas
     thread: elections-1960-primaries
     also: [governors, congress]
-    c: 'Texas''s May 10 Democratic primary for Senator, Governor and the House: two incumbent Congressmen face serious opposition, the others are favored for renomination. Republicans nominate statewide candidates, if any, at their May 30 convention, and Congressional candidates at county or district conventions May 14 or 28.'
-    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 720. Check: the day.'
+    c: 'Texas''s May 7 Democratic primary for Senator, Governor and the House: two incumbent Congressmen face serious opposition, the others are favored for renomination. Republicans nominate statewide candidates, if any, at their May 30 convention, and Congressional candidates at county or district conventions May 14 or 28.'
+    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 720; [[w.cq-weekly-report]], Dec. 2, 1960, 1941 (the correction: the primary, printed May 10). Check: the day.'
   - id: cal.1960-04-29.elections-1960-primaries-8
     when: By Apr. 29
     date: '1960-04-29'
