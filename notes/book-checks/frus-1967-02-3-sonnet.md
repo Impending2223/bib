@@ -10,7 +10,7 @@ The 29 documents of notes/frus-reading/1967-02-3.tsv, whole, footnotes too: V, 5
 None made before this run: no calendar entry, in the tree or in an inbox patch, cited any of the 29. cal.1967-02-12.vietnam-sunflower gets words from V, 69 and the name Kosygin; cal.1967-02-10.vietnam-sunflower gets a follows link from V, 54 n.2.
 
 ## Names added to sources/people.yaml
-don-murray, economu-gouras, michael-halls, pedro-joaquin-chamorro, tsolakas, yates.
+donald-murray, economu-gouras, michael-halls, pedro-joaquin-chamorro, tsolakas, yates.
 
 ## Passed over
 The list was made by going through each document paragraph by paragraph, then its source note and footnotes, against the lines written from it.

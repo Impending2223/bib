@@ -3908,6 +3908,27 @@ entries:
         - 'via w.kang-sheng-nianpu 364 n.1787: 1'
         - 'w.kang-sheng-nianpu 365: 2, 3'
     tags: [polity:prc, name:kang-sheng, name:gong-weizhen, name:guo-moruo, ok:name-untagged, ok:fields-place]
+    conflict:
+      - field: src
+        ours:
+          c: 5732e609
+          rows:
+            - 'w.kang-sheng-nianpu 364: 1'
+            - 'via w.kang-sheng-nianpu 364 n.1787: 1'
+            - 'w.kang-sheng-nianpu 365: 2, 3'
+        theirs:
+          c: fc8e1d42
+          rows:
+            - 'w.kang-sheng-nianpu 364: 1'
+            - 'via w.kang-sheng-nianpu 364 n.1787: 1'
+            - 'w.kang-sheng-nianpu 365: 2, 3'
+        base:
+          c: 986f4bf2
+          rows:
+            - 'w.kang-sheng-nianpu 364: 1'
+            - 'via w.kang-sheng-nianpu 364 n.1787: 1'
+            - 'w.kang-sheng-nianpu 365: 2, 3'
+        from: git merge lists/cal/196504.yaml
     time_range:
       - 1965-04-10T14:00Z
       - 1965-04-10T16:00Z
@@ -4876,6 +4897,15 @@ entries:
         - 'w.kang-sheng-nianpu 364: all'
         - 'via w.kang-sheng-nianpu 364 n.1783: all'
     tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, name:ke-qingshi]
+  - id: cal.1965-04-13.middle-east
+    when: Apr. 13
+    date: '1965-04-13'
+    place: london
+    thread: middle-east
+    also: [britain]
+    c: 'Wilson in the Commons: the Tripartite Declaration of 1950 expressed British, French and U.S. policy at the time and has not been retracted; he recalls stating deep concern for Middle East peace and stability when, on Dec. 16, 1964, he endorsed Macmillan''s statement of May 14, 1963.'
+    n: '[FRUS 1964–68, XIX, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v19/d29) (Wilson''s words, read to Dean). To check: Hansard, Commons, Apr. 13, 1965. See [[cal.1963-05-14.middle-east-4]]. Names: Wilson, Macmillan.'
+    tags: [name:wilson-harold, name:macmillan-harold]
   - id: cal.1965-04-14.opinion
     when: Apr. 14
     date: '1965-04-14'

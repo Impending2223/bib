@@ -207,3 +207,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-03-10 | *The New York Times*, *The Washington Post* | reports | an agreement with Panama on relations and new-treaty talks is near | FRUS 1964-68, XXXI, doc. 397 | frus-1964-03-3
 1964-03 | Pakistani press | comment | constant attacks on the United States | FRUS 1964-68, XXV, doc. 23 | frus-1964-03-3
 1961-12-06 | *Pravda* | editorial | underplays the 22nd Congress, by Kennan's reading | [FRUS 1961–63, XIV, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v14/d246) | frus-1961-12-9
+1967-05-12 | UPI | news story | Fulbright's hearing suggestion that Iran is becoming ripe for revolution (the day is the Shah's complaint's; the story's not given) | FRUS 1964-68, XXII, doc. 195 (story not read) | frus-1967-05-4
+1967-05-15 | *Washington Post* (Childs) | column | "A Coup in Greece; A Bit of Blackmail," on alleged U.S. involvement | FRUS 1964-68, XVI, doc. 290, n.2 (not read) | frus-1967-05-4
+1967-05-19 | *New York Times* (Reston) | column | on De Gaulle's press conference of May 16 | FRUS 1964-68, XIII, doc. 253 (not read) | frus-1967-05-6
+1967-05-20 | *Al Ahram* | article | alleges a plot to set the UN Emergency Force on the Syrian frontier | FRUS 1964-68, XIX, doc. 26 (not read) | frus-1967-05-6
+1967-06-01 | Viet-Nam Press | Kỳ quoted | the 30 "introductions" required of candidates | FRUS 1964-68, V, doc. 192, para. 10 (not read) | frus-1967-06-4
+1967-06-03 | (Japanese correspondent, not named) | interview with Thiệu, cut from the Saigon weekend papers | the candidacies and the unity of the armed forces | FRUS 1964-68, V, doc. 192, para. 18 (not read) | frus-1967-06-4
+1967-06-04 | Viet-Nam Press | interview with Kỳ | censorship of election reporting | FRUS 1964-68, V, doc. 192, para. 18 (not read) | frus-1967-06-4
+1967-06-07 | *Washington Post* | news report | the U.S. Embassy in Cairo set on fire (denied in the President's Daily Brief) | FRUS 1964-68, XIX, doc. 186 (not read) | frus-1967-06-4
+1967-06-07 | (London press, papers not named) | reports | Nasser's position threatened | FRUS 1964-68, XIX, doc. 194, n.2 (not read) | frus-1967-06-4

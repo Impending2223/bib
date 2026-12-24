@@ -1,6 +1,6 @@
 # FRUS 1964–68, the documents of Mar. 1–5, 1967 (frus-1967-03-1, Sonnet reader, Dec. 23, 2026)
 
-Patch `inbox/2026-12-23-frus-1967-03-1-sonnet.yaml` (112 new entries; additions to four existing entries); witnesses `inbox/witnesses/2026-12-23-frus-1967-03-1-sonnet.yaml` (66 rows). List: `notes/frus-reading/1967-03-1.tsv`.
+Patch `inbox/2026-12-23-frus-1967-03-1-sonnet.yaml` (111 new entries; additions to five existing entries); witnesses `inbox/witnesses/2026-12-23-frus-1967-03-1-sonnet.yaml` (66 rows). List: `notes/frus-reading/1967-03-1.tsv`.
 
 ## Copy and offset
 
@@ -16,7 +16,7 @@ Words or cites added to existing entries: `cal.1967-02-25.vietnam-elections`, `c
 
 ## Rows added to sources/people.yaml
 
-edmond-dell, firubin, ian-sinclair, lawrence-hargrove, oji, paul-sweet.
+edmond-dell, ian-sinclair, lawrence-hargrove, oji, paul-sweet.
 
 ## Judgment calls
 
@@ -25,6 +25,8 @@ edmond-dell, firubin, ian-sinclair, lawrence-hargrove, oji, paul-sweet.
 - "Under Secretary" (XXXIII, doc. 412; XV, doc. 203) entered as Katzenbach, with "Check:".
 - XXXIV, doc. 284: Feb. 7 meeting of Rusk and Rockefeller from note 4; "Check:" that the Commission was discussed there.
 - patch-check warns of possible duplicates at the merge; each pair named was compared and is two acts (mostly units of one telegram, or unrelated events of one day). The merger resolves them with `--take keep`.
+
+Merger's preparation (Dec. 24, 2026): XI, doc. 189's Oral Note of Feb. 22 is told in `cal.1967-02-22.west-germany-5` (cited there, no new entry); SNIE 11-10-67's para. 27 made a part of `cal.1967-02-14.testing-missile-talks` (`-5`). XV, doc. 202's "press club" remarks: the volume says Feb. 11, but XIII, doc. 239 points to Kiesinger's Feb. 27 press conference (`cal.1967-02-27.west-germany`, in frus-1967-03-2): "Check:" on both entries; link them when that entry is in. The page of V, doc. 92 (read on history.state.gov) itself omits the discussion of defections, ports and military matters: nothing to add.
 
 ## Passed over
 
@@ -41,7 +43,7 @@ The list was made from the dates each document and its footnotes give. Every uni
 
 - Johnson's request to Rostow for a statement on no first use of chemical and biological weapons, after Hornig's recommendation (X, doc. 173): the document dates neither; X, doc. 154; `cal.1967-03-10.testing`.
 - McNamara's response to the draft statement: X, doc. 178, not read; `cal.1967-03-17.testing`.
-- SNIE 11-10-67 itself (X, doc. 169), not read; `cal.1967-02-14.defense-soviet-forces`.
+- SNIE 11-10-67 itself (X, doc. 169), not read; `cal.1967-02-14.testing-missile-talks-5`.
 
 ### Foreign
 
