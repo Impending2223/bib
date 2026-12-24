@@ -4952,3 +4952,11 @@ Undated in the book, for another source:
 - Ayub's letter on military aid to India (XIX, doc. 57); Galbraith's letter on Goa (XIX, doc. 70 n.3). cal.1961-12-12.pakistan, cal.1961-12-12.india-2.
 - 1962 Pub. Papers 91; the stockpile hearings and draft report; S. Rept. 1025 (IX, doc. 346). cal.1962-01-31.defense.
 - *American Foreign Policy: Current Documents, 1962*, 251-253 (IX, doc. 55). cal.1962-01-08.economy-gold.
+
+## frus-1961-12-7 (merged Dec. 23, 2026)
+
+- U Thant's letters of Dec. 14 to Nehru and Salazar: *Public Papers of the Secretaries-General*, VI, 74, not reached. cal.1961-12-14.united-nations.
+- *United States–Vietnam Relations*, book 11, 426: that it prints McNamara's memorandum of Dec. 18. cal.1961-12-18.vietnam-macv.
+- FRUS 1961–63, XII, doc. 333 (the Santo Domingo cable), not read. cal.1961-12-17.latin-america-dominican-republic.
+- The date of Sukarno's speech: XXIII, doc. 214 gives Dec. 9 and Dec. 19. cal.1961-12-17.west-new-guinea-5.
+- The persons meant by Alemán, Rodríguez, Ortiz Mena and Díaz Ordaz, given by surname alone (X–XII supp., doc. 186). cal.1961-12-17.latin-america-mexico-3.
