@@ -166,37 +166,16 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.aapd-1961]], no. 17, 73 n.16. See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.aapd-1961]], no. 17, 73 n.16; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 195. [[w.cq-weekly-report]], Mar. 10, 1961, 412 (the Feb. 1 revocation). See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower, McNamara.'
     src:
-      c: 90b1d5d9
+      c: da170073
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: all'
         - 'w.aapd-1961 no. 17, 73 n.16: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: 2, 3'
+        - 'w.cq-weekly-report Feb. 3, 1961, 169: 2, 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 195: 5'
+        - 'w.cq-weekly-report Mar. 10, 1961, 412: ?'
     tags: [name:gilpatric-roswell-l, name:kennedy-john-f, name:eisenhower-dwight-d, name:mcnamara-robert-s]
-    conflict:
-      - field: n
-        ours: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.aapd-1961]], no. 17, 73 n.16. See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower.'
-        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 195. [[w.cq-weekly-report]], Mar. 10, 1961, 412 (the Feb. 1 revocation). See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower, McNamara.'
-        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450. See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 90b1d5d9
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: all'
-            - 'w.aapd-1961 no. 17, 73 n.16: all'
-        theirs:
-          c: da170073
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: 2, 3'
-            - 'w.cq-weekly-report Feb. 3, 1961, 169: 2, 4'
-            - 'w.cq-weekly-report Feb. 3, 1961, 195: 5'
-            - 'w.cq-weekly-report Mar. 10, 1961, 412: ?'
-        base:
-          c: 90b1d5d9
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: all'
-        from: git merge lists/cal/196102.yaml
     time_range:
       - 1961-02-01T14:00Z
       - 1961-02-01T22:00Z
@@ -1548,9 +1527,9 @@ entries:
     thread: jobs-and-wages
     also: [welfare]
     c: Special message on economic recovery and growth.{1} Temporary unemployment benefits, aid to children of the unemployed, minimum wage, area redevelopment, housing, Social Security.{2} No tax cut yet.{3} Patterned closely on the Samuelson task force's report to him of Jan. 5.{4} Also output and the budget, credit, public works and highways, veterans' dividends, resources, tax incentives and labor-management policy.{5}
-    n: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397; [[w.cq-weekly-report]], Sept. 22, 1961, 1609. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
+    n: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397; [[w.cq-weekly-report]], Sept. 22, 1961, 1609; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 199–203. [[w.cq-weekly-report]], Feb. 24, 1961, 316. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
     src:
-      c: 00a05913
+      c: 754f1e3b
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99: 1, 2, 3'
         - 'w.stein-fiscal-revolution-in-america 386: 1'
@@ -1560,49 +1539,10 @@ entries:
         - 'w.sundquist-politics-and-policy 126: 2'
         - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3'
         - 'w.cq-weekly-report Sept. 22, 1961, 1609: date'
+        - 'w.cq-weekly-report Feb. 3, 1961, 169: 1, 4'
+        - 'w.cq-weekly-report Feb. 3, 1961, 199–203: 1, 5'
+        - 'w.cq-weekly-report Feb. 24, 1961, 316: 2'
     tags: [name:kennedy-john-f, name:heller-walter-w, name:tobin-james, name:gordon-kermit]
-    conflict:
-      - field: n
-        ours: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397; [[w.cq-weekly-report]], Sept. 22, 1961, 1609. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
-        theirs: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 199–203. [[w.cq-weekly-report]], Feb. 24, 1961, 316. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
-        base: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 00a05913
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99: 1, 2, 3'
-            - 'w.stein-fiscal-revolution-in-america 386: 1'
-            - 'w.stein-fiscal-revolution-in-america 391: 1, 2, 3'
-            - 'w.sorensen-kennedy 397: 1, 2, 3'
-            - 'w.sundquist-politics-and-policy 35: 1, 2, 3'
-            - 'w.sundquist-politics-and-policy 126: 2'
-            - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1609: date'
-        theirs:
-          c: 754f1e3b
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99: 1, 2, 3'
-            - 'w.stein-fiscal-revolution-in-america 386: 1'
-            - 'w.stein-fiscal-revolution-in-america 391: 1, 2, 3'
-            - 'w.sorensen-kennedy 397: 1, 2, 3'
-            - 'w.sundquist-politics-and-policy 35: 1, 2, 3'
-            - 'w.sundquist-politics-and-policy 126: 2'
-            - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3'
-            - 'w.cq-weekly-report Feb. 3, 1961, 169: 1, 4'
-            - 'w.cq-weekly-report Feb. 3, 1961, 199–203: 1, 5'
-            - 'w.cq-weekly-report Feb. 24, 1961, 316: 2'
-        base:
-          c: 00a05913
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99: 1, 2, 3'
-            - 'w.stein-fiscal-revolution-in-america 386: 1'
-            - 'w.stein-fiscal-revolution-in-america 391: 1, 2, 3'
-            - 'w.sorensen-kennedy 397: 1, 2, 3'
-            - 'w.sundquist-politics-and-policy 35: 1, 2, 3'
-            - 'w.sundquist-politics-and-policy 126: 2'
-            - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3'
-        from: git merge lists/cal/196102.yaml
     short: Recovery message
     to:
       - welfare
@@ -4482,13 +4422,13 @@ entries:
     when: Feb. 6
     date: '1961-02-06'
     thread: economy-gold
-    c: 'Special message on gold and the balance of payments deficit. The basic deficit about $1.5 billion in 1960, the over-all $3.8 billion; the gold reserve $17.5 billion.{1} "The United States official dollar price of gold can and will be maintained at $35 an ounce";{2} no exchange controls; the drawing rights in the Fund to be used "if and when appropriate"; the Treasury to study how the Fund may be strengthened.{3} It gives tasks to the Treasury, State, Defense, Commerce and Agriculture, the Bureau of the Budget and the Export-Import Bank, for export promotion, burden-sharing in defense and foreign aid, and restraints and incentives on foreign dollar investment.{4} In the GATT negotiations the United States will seek the fullest possible tariff reductions by other countries.{5} Among its suggestions is a smaller duty-free exemption for returning travelers.{6} "A return to protectionism is not a solution", it warns: it would provoke retaliation and could turn the balance of trade against the United States.{7}'
+    c: 'Special message on gold and the balance of payments deficit. The basic deficit about $1.5 billion in 1960, the over-all $3.8 billion; the gold reserve $17.5 billion.{1} "The United States official dollar price of gold can and will be maintained at $35 an ounce";{2} no exchange controls; the drawing rights in the Fund to be used "if and when appropriate"; the Treasury to study how the Fund may be strengthened.{3} It gives tasks to the Treasury, State, Defense, Commerce and Agriculture, the Bureau of the Budget and the Export-Import Bank, for export promotion, burden-sharing in defense and foreign aid, and restraints and incentives on foreign dollar investment.{4} In the GATT negotiations the United States will seek the fullest possible tariff reductions by other countries.{5} Among its suggestions is a smaller duty-free exemption for returning travelers.{6} "A return to protectionism is not a solution", it warns: it would provoke retaliation and could turn the balance of trade against the United States.{7} The deficit, Kennedy says, "justifies concern but not panic or alarm"; the message''s 18 points include several needing legislation, and CQ finds it follows the Sproul committee''s advice closely.{8} The OECD, whose convention Kennedy asks the Senate to act on early, would "provide a solid framework" for frequent consultation on financial and monetary policy.{9} He asks Commerce, State and Treasury to report by Apr. 1 on carrying out the travel program of S. 610.{10}'
     cut_from:
       '6': '1'
       '7': '1'
-    n: '[FRUS 1961–63, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v19/d16) (n.2). Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed); [[w.aapd-1961]], no. 53, 220 n.20. [[w.cq-weekly-report]], July 21, 1961, 1261; [[w.cq-weekly-report]], Aug. 4, 1961, 1347. [[w.cq-weekly-report]], Sept. 22, 1961, 1609. To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
+    n: '[FRUS 1961–63, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v19/d16) (n.2). Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed); [[w.aapd-1961]], no. 53, 220 n.20. [[w.cq-weekly-report]], July 21, 1961, 1261; [[w.cq-weekly-report]], Aug. 4, 1961, 1347. [[w.cq-weekly-report]], Sept. 22, 1961, 1609. [[w.cq-weekly-report]], Feb. 10, 1961, 217. [[w.cq-weekly-report]], Feb. 10, 1961, 245–248. [[w.cq-weekly-report]], Feb. 17, 1961, 265. [[w.cq-weekly-report]], Feb. 24, 1961, 314. To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
     src:
-      c: d09d36d6
+      c: 32834ce9
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 1, 2, 3'
         - 'w.meltzer-history-of-the-federal 342: 2'
@@ -4498,119 +4438,11 @@ entries:
         - 'w.cq-weekly-report July 21, 1961, 1261: 6'
         - 'w.cq-weekly-report Aug. 4, 1961, 1347: 7'
         - 'w.cq-weekly-report Sept. 22, 1961, 1609: date'
+        - 'w.cq-weekly-report Feb. 10, 1961, 217: 1, 8'
+        - 'w.cq-weekly-report Feb. 10, 1961, 245–248: 1'
+        - 'w.cq-weekly-report Feb. 17, 1961, 265: 9'
+        - 'w.cq-weekly-report Feb. 24, 1961, 314: 10'
     tags: [name:kennedy-john-f, a:polity:us]
-    conflict:
-      - field: c
-        ours: 'Special message on gold and the balance of payments deficit. The basic deficit about $1.5 billion in 1960, the over-all $3.8 billion; the gold reserve $17.5 billion. "The United States official dollar price of gold can and will be maintained at $35 an ounce"; no exchange controls; the drawing rights in the Fund to be used "if and when appropriate"; the Treasury to study how the Fund may be strengthened. It gives tasks to the Treasury, State, Defense, Commerce and Agriculture, the Bureau of the Budget and the Export-Import Bank, for export promotion, burden-sharing in defense and foreign aid, and restraints and incentives on foreign dollar investment. In the GATT negotiations the United States will seek the fullest possible tariff reductions by other countries. Among its suggestions is a smaller duty-free exemption for returning travelers. "A return to protectionism is not a solution", it warns: it would provoke retaliation and could turn the balance of trade against the United States.'
-        theirs: Special message on gold and the balance of payments deficit. The basic deficit about $1.5 billion in 1960, the over-all $3.8 billion; the gold reserve $17.5 billion. "The United States official dollar price of gold can and will be maintained at $35 an ounce"; no exchange controls; the drawing rights in the Fund to be used "if and when appropriate"; the Treasury to study how the Fund may be strengthened. It gives tasks to the Treasury, State, Defense, Commerce and Agriculture, the Bureau of the Budget and the Export-Import Bank, for export promotion, burden-sharing in defense and foreign aid, and restraints and incentives on foreign dollar investment. In the GATT negotiations the United States will seek the fullest possible tariff reductions by other countries. The deficit, Kennedy says, "justifies concern but not panic or alarm"; its 18 points include several needing legislation, and CQ finds it follows the Sproul committee's advice closely. The OECD, whose convention Kennedy asks the Senate to act on early, would "provide a solid framework" for frequent consultation on financial and monetary policy. He asks Commerce, State and Treasury to report by Apr. 1 on carrying out the travel program of S. 610.
-        base: Special message on gold and the balance of payments deficit. The basic deficit about $1.5 billion in 1960, the over-all $3.8 billion; the gold reserve $17.5 billion. "The United States official dollar price of gold can and will be maintained at $35 an ounce"; no exchange controls; the drawing rights in the Fund to be used "if and when appropriate"; the Treasury to study how the Fund may be strengthened. It gives tasks to the Treasury, State, Defense, Commerce and Agriculture, the Bureau of the Budget and the Export-Import Bank, for export promotion, burden-sharing in defense and foreign aid, and restraints and incentives on foreign dollar investment. In the GATT negotiations the United States will seek the fullest possible tariff reductions by other countries.
-        from: git merge lists/cal/196102.yaml
-      - field: cuts
-        ours:
-          -
-            - 165
-            - '1'
-          -
-            - 259
-            - '2'
-          -
-            - 406
-            - '3'
-          -
-            - 658
-            - '4'
-          -
-            - 770
-            - '5'
-          -
-            - 850
-            - '6'
-          -
-            - 999
-            - '7'
-        theirs:
-          -
-            - 60
-            - '6'
-          -
-            - 165
-            - '7'
-          -
-            - 259
-            - '2'
-          -
-            - 406
-            - '3'
-          -
-            - 658
-            - '4'
-          -
-            - 770
-            - '5'
-          -
-            - 955
-            - '8'
-          -
-            - 1117
-            - '9'
-          -
-            - 1220
-            - '10'
-        base:
-          -
-            - 165
-            - '1'
-          -
-            - 259
-            - '2'
-          -
-            - 406
-            - '3'
-          -
-            - 658
-            - '4'
-          -
-            - 770
-            - '5'
-        from: git merge lists/cal/196102.yaml
-      - field: n
-        ours: '[FRUS 1961–63, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v19/d16) (n.2). Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed); [[w.aapd-1961]], no. 53, 220 n.20. [[w.cq-weekly-report]], July 21, 1961, 1261; [[w.cq-weekly-report]], Aug. 4, 1961, 1347. [[w.cq-weekly-report]], Sept. 22, 1961, 1609. To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
-        theirs: '[FRUS 1961–63, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v19/d16) (n.2). Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed); [[w.aapd-1961]], no. 53, 220 n.20. [[w.cq-weekly-report]], Feb. 10, 1961, 217. [[w.cq-weekly-report]], Feb. 10, 1961, 245–248. [[w.cq-weekly-report]], Feb. 17, 1961, 265. [[w.cq-weekly-report]], Feb. 24, 1961, 314. To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
-        base: '[FRUS 1961–63, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v19/d16) (n.2). Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed); [[w.aapd-1961]], no. 53, 220 n.20. To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: d09d36d6
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 1, 2, 3'
-            - 'w.meltzer-history-of-the-federal 342: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d2: 4'
-            - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d208: 5'
-            - 'w.cq-weekly-report July 21, 1961, 1261: 6'
-            - 'w.cq-weekly-report Aug. 4, 1961, 1347: 7'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1609: date'
-        theirs:
-          c: 3c550666
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 6, 7, 2, 3'
-            - 'w.meltzer-history-of-the-federal 342: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d2: 4'
-            - 'w.aapd-1961 no. 53, 220 n.20: 6, 7, 2, 3, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d208: 5'
-            - 'w.cq-weekly-report Feb. 10, 1961, 217: 6, 8'
-            - 'w.cq-weekly-report Feb. 10, 1961, 245–248: 6'
-            - 'w.cq-weekly-report Feb. 17, 1961, 265: 9'
-            - 'w.cq-weekly-report Feb. 24, 1961, 314: 10'
-        base:
-          c: fc158fb6
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 1, 2, 3'
-            - 'w.meltzer-history-of-the-federal 342: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d2: 4'
-            - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d208: 5'
-        from: git merge lists/cal/196102.yaml
     time_range:
       - 1961-02-06T14:00Z
       - 1961-02-06T22:00Z
@@ -7996,19 +7828,13 @@ entries:
     place: washington
     thread: europe-and-the-alliance
     c: Kennedy states at his press conference that the United States keeps its forces in Europe, Norstad having had "effective forces" in the draft changed to "our forces".{1} He calls NATO "our central and most important defensive alliance", in which the United States means to stay a "full and energetic" partner, and has named Acheson to head an advisory group working with Rusk on U.S. policy in it.{2}
-    n: '[[w.aapd-1961]], no. 61, 269. [[w.aapd-1961]], no. 62, 278 n.12. Made public: [[w.aapd-1961]]. Names: Kennedy, Norstad.'
+    n: '[[w.aapd-1961]], no. 61, 269. [[w.aapd-1961]], no. 62, 278 n.12. [[w.cq-weekly-report]], Feb. 10, 1961, 215. Made public: [[w.aapd-1961]]. Names: Kennedy, Norstad, Acheson, Rusk.'
     src:
       c: 4e9ce793
       rows:
         - 'w.aapd-1961 no. 61, 269: 1'
         - 'w.cq-weekly-report Feb. 10, 1961, 215: 2, date'
     tags: [name:kennedy-john-f, name:norstad-lauris, name:acheson-dean-g, name:rusk-dean]
-    conflict:
-      - field: n
-        ours: '[[w.aapd-1961]], no. 61, 269. [[w.aapd-1961]], no. 62, 278 n.12. Made public: [[w.aapd-1961]]. Names: Kennedy, Norstad.'
-        theirs: '[[w.aapd-1961]], no. 61, 269. [[w.cq-weekly-report]], Feb. 10, 1961, 215. Made public: [[w.aapd-1961]]. Names: Kennedy, Norstad, Acheson, Rusk.'
-        base: '[[w.aapd-1961]], no. 61, 269. Made public: [[w.aapd-1961]]. Names: Kennedy, Norstad.'
-        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-08.china
     when: Feb. 8
     date: '1961-02-08'
@@ -8506,35 +8332,17 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Special Message to the Congress on Health and Hospital Care, [1961 Pub. Papers 77](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135) (Feb. 9, 1961). King–Anderson bill: H.R. 4222 and S. 909, 87th Cong., introduced Feb. 13. Gallup, May 17–22, 1961: 67 percent for raising the Social Security tax to pay for medical insurance for the aged (*The Gallup Poll*, III, 1721, K–J Cong. II.E). The release: [[cal.1961-06-09.opinion]]. [[w.cq-weekly-report]], Sept. 22, 1961, 1612. To check: [[w.marmor-politics-of-medicare]]; [[w.harris-sacred-trust]]; [[w.berkowitz-mr-social-security]]; [[w.anderson-outsider-in-the-senate]]; [[w.blumenthal-heart-of-power]]. Names: Cohen, Anderson, Mills, King.'
+    n: 'Special Message to the Congress on Health and Hospital Care, [1961 Pub. Papers 77](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135) (Feb. 9, 1961). King–Anderson bill: H.R. 4222 and S. 909, 87th Cong., introduced Feb. 13. Gallup, May 17–22, 1961: 67 percent for raising the Social Security tax to pay for medical insurance for the aged (*The Gallup Poll*, III, 1721, K–J Cong. II.E). The release: [[cal.1961-06-09.opinion]]. [[w.cq-weekly-report]], Sept. 22, 1961, 1612. [[w.cq-weekly-report]], Feb. 10, 1961, 216. [[w.cq-weekly-report]], Feb. 17, 1961, 289–291. [[w.cq-weekly-report]], Feb. 24, 1961, 316. [[w.cq-weekly-report]], Feb. 24, 1961, 328 (H.R. 4222 and S. 909, introduced Feb. 13). To check: [[w.marmor-politics-of-medicare]]; [[w.harris-sacred-trust]]; [[w.berkowitz-mr-social-security]]; [[w.anderson-outsider-in-the-senate]]; [[w.blumenthal-heart-of-power]]. Names: Cohen, Anderson, Mills, King.'
     src:
-      c: 135a567a
+      c: 42d16926
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135: all'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135: 2, 3'
         - 'w.cq-weekly-report Sept. 22, 1961, 1612: date'
+        - 'w.cq-weekly-report Feb. 10, 1961, 216: 2, 4'
+        - 'w.cq-weekly-report Feb. 17, 1961, 289–291: 5'
+        - 'w.cq-weekly-report Feb. 24, 1961, 316: date'
+        - 'w.cq-weekly-report Feb. 24, 1961, 328: date'
     tags: [name:king-cecil-r, name:anderson-clinton-p, name:kennedy-john-f, name:cohen-wilbur-j, name:mills-wilbur-d]
-    conflict:
-      - field: n
-        ours: 'Special Message to the Congress on Health and Hospital Care, [1961 Pub. Papers 77](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135) (Feb. 9, 1961). King–Anderson bill: H.R. 4222 and S. 909, 87th Cong., introduced Feb. 13. Gallup, May 17–22, 1961: 67 percent for raising the Social Security tax to pay for medical insurance for the aged (*The Gallup Poll*, III, 1721, K–J Cong. II.E). The release: [[cal.1961-06-09.opinion]]. [[w.cq-weekly-report]], Sept. 22, 1961, 1612. To check: [[w.marmor-politics-of-medicare]]; [[w.harris-sacred-trust]]; [[w.berkowitz-mr-social-security]]; [[w.anderson-outsider-in-the-senate]]; [[w.blumenthal-heart-of-power]]. Names: Cohen, Anderson, Mills, King.'
-        theirs: 'Special Message to the Congress on Health and Hospital Care, [1961 Pub. Papers 77](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135) (Feb. 9, 1961). King–Anderson bill: H.R. 4222 and S. 909, 87th Cong., introduced Feb. 13. Gallup, May 17–22, 1961: 67 percent for raising the Social Security tax to pay for medical insurance for the aged (*The Gallup Poll*, III, 1721, K–J Cong. II.E). The release: [[cal.1961-06-09.opinion]]. [[w.cq-weekly-report]], Feb. 10, 1961, 216. [[w.cq-weekly-report]], Feb. 17, 1961, 289–291. [[w.cq-weekly-report]], Feb. 24, 1961, 316. [[w.cq-weekly-report]], Feb. 24, 1961, 328 (H.R. 4222 and S. 909, introduced Feb. 13). To check: [[w.marmor-politics-of-medicare]]; [[w.harris-sacred-trust]]; [[w.berkowitz-mr-social-security]]; [[w.anderson-outsider-in-the-senate]]; [[w.blumenthal-heart-of-power]]. Names: Cohen, Anderson, Mills, King.'
-        base: 'Special Message to the Congress on Health and Hospital Care, [1961 Pub. Papers 77](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135) (Feb. 9, 1961). King–Anderson bill: H.R. 4222 and S. 909, 87th Cong., introduced Feb. 13. Gallup, May 17–22, 1961: 67 percent for raising the Social Security tax to pay for medical insurance for the aged (*The Gallup Poll*, III, 1721, K–J Cong. II.E). The release: [[cal.1961-06-09.opinion]]. To check: [[w.marmor-politics-of-medicare]]; [[w.harris-sacred-trust]]; [[w.berkowitz-mr-social-security]]; [[w.anderson-outsider-in-the-senate]]; [[w.blumenthal-heart-of-power]]. Names: Cohen, Anderson, Mills, King.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 135a567a
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135: all'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1612: date'
-        theirs:
-          c: 8577301e
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=135: 2, 3'
-            - 'w.cq-weekly-report Feb. 10, 1961, 216: 2, 4'
-            - 'w.cq-weekly-report Feb. 17, 1961, 289–291: 5'
-            - 'w.cq-weekly-report Feb. 24, 1961, 316: date'
-            - 'w.cq-weekly-report Feb. 24, 1961, 328: date'
-        base: null
-        from: git merge lists/cal/196102.yaml
     short: the message of 1961, King–Anderson
     time_range:
       - 1961-02-09T14:00Z
@@ -10111,7 +9919,7 @@ entries:
     date: '1961-02-10'
     thread: opinion
     c: 'Gallup''s first reading: 72 percent approve, 6 disapprove, 22 no opinion.{1} Eisenhower''s approval after a first month in office, 68 percent.{2}'
-    n: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961); [[w.hsca-final-report]], 24. American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. Check: [[w.hsca-final-report]], 24 gives 69 percent favorable at the time Kennedy took office. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris.'
+    n: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961); [[w.hsca-final-report]], 24; [[w.cq-weekly-report]], Mar. 10, 1961, 396. American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. Check: [[w.hsca-final-report]], 24 gives 69 percent favorable at the time Kennedy took office. [[w.cq-weekly-report]], Mar. 10, 1961, iv (72 percent approve). Check: CQ dates the report of these figures Feb. 28; the card gives a release of Mar. 1. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris, Eisenhower.'
     src:
       c: ca0dfd73
       rows:
@@ -10119,12 +9927,6 @@ entries:
         - 'w.cq-weekly-report Mar. 10, 1961, 396: 1, 2'
         - 'w.cq-weekly-report Mar. 10, 1961, iv: ?'
     tags: [name:kennedy-john-f, name:gallup-george-h, name:harris-louis, name:eisenhower-dwight-d]
-    conflict:
-      - field: n
-        ours: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961); [[w.hsca-final-report]], 24. American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. Check: [[w.hsca-final-report]], 24 gives 69 percent favorable at the time Kennedy took office. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris.'
-        theirs: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961); [[w.cq-weekly-report]], Mar. 10, 1961, 396. American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. [[w.cq-weekly-report]], Mar. 10, 1961, iv (72 percent approve). Check: CQ dates the report of these figures Feb. 28; the card gives a release of Mar. 1. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris, Eisenhower.'
-        base: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961). American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris.'
-        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-10.opinion-2
     when: Feb. 10
     date: '1961-02-10'
@@ -15450,80 +15252,19 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [foreign-aid]
-    c: The United States makes its statement to the North Atlantic Council on its basic position on NATO.{1} Kennedy's message binds the United States not to reduce its forces and military potential in Europe.{2} He is convinced U.S. military strength in Europe is essential to the Atlantic Community and the free world, and it must respond on every front.{3}
-    n: 'Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). [[w.aapd-1961]], no. 103, 476 n.6. [[w.aapd-1961]], no. 115, 530 and n.7. [[w.aapd-1961]], no. 62, 277-278 n.10. Made public: FRUS 1961–63, XIII (1994). To check: Public Papers, Kennedy 1961, 90 f. (cited by [[w.aapd-1961]], no. 62, 277 n.10). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Check: the place, the Council sitting at Paris; the Bulletin text not read. Names: Kennedy.'
+    c: The United States makes its statement to the North Atlantic Council on its basic position on NATO.{1} Kennedy's message binds the United States not to reduce its forces and military potential in Europe.{2} He is convinced U.S. military strength in Europe is essential to the Atlantic Community and the free world, and it must respond on every front.{3} Kennedy, in that message, is confident the other members will join the U.S. in aid for the growth of less developed countries; the partnership should rest "not merely on a common interest in economic growth, but on a common commitment to the principles of political freedom."{4}
+    n: 'Message to the Permanent Council of the North Atlantic Treaty Organization, [1961 Pub. Papers 90](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=148) (Feb. 15, 1961). Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). [[w.aapd-1961]], no. 103, 476 n.6. [[w.aapd-1961]], no. 115, 530 and n.7. [[w.aapd-1961]], no. 62, 277-278 n.10. [[w.cq-weekly-report]], Feb. 24, 1961, 322. Made public: FRUS 1961–63, XIII (1994). To check: Public Papers, Kennedy 1961, 90 f. (cited by [[w.aapd-1961]], no. 62, 277 n.10). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Check: the place, the Council sitting at Paris; the Bulletin text not read. Names: Kennedy.'
     src:
-      c: b7a8c834
+      c: e6c2ceae
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d94: 1'
         - 'w.aapd-1961 no. 103, 476 n.6: 1'
         - 'w.aapd-1961 no. 115, 530 and n.7: 2'
         - 'w.aapd-1961 no. 62, 277-278 n.10: 3'
+        - 'w.cq-weekly-report Feb. 24, 1961, 322: 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=148: 4'
     tags: [a:polity:us, name:kennedy-john-f]
     aliases: [cal.1961-02-15.europe-and-the-alliance-5]
-    conflict:
-      - field: c
-        ours: The United States makes its statement to the North Atlantic Council on its basic position on NATO. Kennedy's message binds the United States not to reduce its forces and military potential in Europe. He is convinced U.S. military strength in Europe is essential to the Atlantic Community and the free world, and it must respond on every front.
-        theirs: The United States makes its statement to the North Atlantic Council on its basic position on NATO. Kennedy's message binds the United States not to reduce its forces and military potential in Europe. Kennedy, in that message, is confident the other members will join the U.S. in aid for the growth of less developed countries; the partnership should rest "not merely on a common interest in economic growth, but on a common commitment to the principles of political freedom."
-        base: The United States makes its statement to the North Atlantic Council on its basic position on NATO. Kennedy's message binds the United States not to reduce its forces and military potential in Europe.
-        from: git merge lists/cal/196102.yaml
-      - field: cuts
-        ours:
-          -
-            - 98
-            - '1'
-          -
-            - 199
-            - '2'
-          -
-            - 343
-            - '3'
-        theirs:
-          -
-            - 98
-            - '1'
-          -
-            - 199
-            - '2'
-          -
-            - 475
-            - '3'
-        base:
-          -
-            - 98
-            - '1'
-          -
-            - 199
-            - '2'
-        from: git merge lists/cal/196102.yaml
-      - field: n
-        ours: 'Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). [[w.aapd-1961]], no. 103, 476 n.6. [[w.aapd-1961]], no. 115, 530 and n.7. [[w.aapd-1961]], no. 62, 277-278 n.10. Made public: FRUS 1961–63, XIII (1994). To check: Public Papers, Kennedy 1961, 90 f. (cited by [[w.aapd-1961]], no. 62, 277 n.10). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Check: the place, the Council sitting at Paris; the Bulletin text not read. Names: Kennedy.'
-        theirs: 'Message to the Permanent Council of the North Atlantic Treaty Organization, [1961 Pub. Papers 90](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=148) (Feb. 15, 1961). Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). [[w.aapd-1961]], no. 103, 476 n.6. [[w.aapd-1961]], no. 115, 530 and n.7. [[w.cq-weekly-report]], Feb. 24, 1961, 322. Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Check: the place, the Council sitting at Paris; the Bulletin text not read. Names: Kennedy.'
-        base: 'Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). [[w.aapd-1961]], no. 103, 476 n.6. [[w.aapd-1961]], no. 115, 530 and n.7. Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Check: the place, the Council sitting at Paris; the Bulletin text not read. Names: Kennedy.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: b7a8c834
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d94: 1'
-            - 'w.aapd-1961 no. 103, 476 n.6: 1'
-            - 'w.aapd-1961 no. 115, 530 and n.7: 2'
-            - 'w.aapd-1961 no. 62, 277-278 n.10: 3'
-        theirs:
-          c: 5caf02e9
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d94: 1'
-            - 'w.aapd-1961 no. 103, 476 n.6: 1'
-            - 'w.aapd-1961 no. 115, 530 and n.7: 2'
-            - 'w.cq-weekly-report Feb. 24, 1961, 322: 3'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=148: 3'
-        base:
-          c: 01a2ea8b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d94: 1'
-            - 'w.aapd-1961 no. 103, 476 n.6: 1'
-            - 'w.aapd-1961 no. 115, 530 and n.7: 2'
-        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-15.latin-america-2
     when: Feb. 15
     date: '1961-02-15'
@@ -17261,54 +17002,14 @@ entries:
     date: '1961-02-16'
     thread: trade
     c: Kennedy appoints members of his Cabinet to a committee to study the problems of the US textile industry and propose solutions, among them the Secretaries of the Treasury, Commerce, Agriculture and Labor and Under Secretary of State Ball.{2} Hodges is the committee's chairman.{3}
-    n: '[FRUS 1961–63, IX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v09/d209) n.1 (n.1; Current Economic Documents, no. 618, Feb. 2, 1961 [sic], pp. 1–4) Made public: FRUS 1961–63, IX (1995). [[w.cq-weekly-report]], Aug. 4, 1961, 1347–1348. See [[cal.1961-03-22.trade]]. The line is set from the text of doc. 209. Names: Kennedy, Ball. Check: the day Feb. 16 against the cited issue dated Feb. 2; the place.'
+    n: '[FRUS 1961–63, IX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v09/d209) n.1 (n.1; Current Economic Documents, no. 618, Feb. 2, 1961 [sic], pp. 1–4) Made public: FRUS 1961–63, IX (1995). [[w.cq-weekly-report]], Aug. 4, 1961, 1347–1348. [[w.cq-weekly-report]], Feb. 24, 1961, 322. See [[cal.1961-03-22.trade]]. The line is set from the text of doc. 209. Names: Kennedy, Ball, Hodges, Dillon, Goldberg, Freeman. Check: the day Feb. 16 against the cited issue dated Feb. 2; the place.'
     src:
       c: 092185a0
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d209: 2'
         - 'w.cq-weekly-report Aug. 4, 1961, 1347–1348: 2, 3'
+        - 'w.cq-weekly-report Feb. 24, 1961, 322: 3'
     tags: [name:kennedy-john-f, name:ball-george-w, name:hodges-luther-h, name:dillon-c-douglas, name:goldberg-arthur-j, name:freeman-orville-l]
-    conflict:
-      - field: c
-        ours: Kennedy appoints members of his Cabinet to a committee to study the problems of the US textile industry and propose solutions, among them the Secretaries of the Treasury, Commerce, Agriculture and Labor and Under Secretary of State Ball. Hodges is the committee's chairman.
-        theirs: Kennedy appoints members of his Cabinet to a committee to study the problems of the US textile industry and propose solutions, among them the Secretaries of the Treasury, Commerce, Agriculture and Labor and Under Secretary of State Ball. Hodges chairs it.
-        base: Kennedy appoints members of his Cabinet to a committee to study the problems of the US textile industry and propose solutions, among them the Secretaries of the Treasury, Commerce, Agriculture and Labor and Under Secretary of State Ball.
-        from: git merge lists/cal/196102.yaml
-      - field: cuts
-        ours:
-          -
-            - 237
-            - '2'
-          -
-            - 273
-            - '3'
-        theirs:
-          -
-            - 237
-            - '1'
-          -
-            - 255
-            - '2'
-        base: null
-        from: git merge lists/cal/196102.yaml
-      - field: n
-        ours: '[FRUS 1961–63, IX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v09/d209) n.1 (n.1; Current Economic Documents, no. 618, Feb. 2, 1961 [sic], pp. 1–4) Made public: FRUS 1961–63, IX (1995). [[w.cq-weekly-report]], Aug. 4, 1961, 1347–1348. See [[cal.1961-03-22.trade]]. The line is set from the text of doc. 209. Names: Kennedy, Ball. Check: the day Feb. 16 against the cited issue dated Feb. 2; the place.'
-        theirs: '[FRUS 1961–63, IX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v09/d209) n.1 (n.1; Current Economic Documents, no. 618, Feb. 2, 1961 [sic], pp. 1–4) Made public: FRUS 1961–63, IX (1995). [[w.cq-weekly-report]], Feb. 24, 1961, 322. See [[cal.1961-03-22.trade]]. The line is set from the text of doc. 209. Names: Kennedy, Ball, Hodges, Dillon, Goldberg, Freeman. Check: the day Feb. 16 against the cited issue dated Feb. 2; the place.'
-        base: '[FRUS 1961–63, IX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v09/d209) n.1 (n.1; Current Economic Documents, no. 618, Feb. 2, 1961 [sic], pp. 1–4) Made public: FRUS 1961–63, IX (1995). See [[cal.1961-03-22.trade]]. The line is set from the text of doc. 209. Names: Kennedy, Ball. Check: the day Feb. 16 against the cited issue dated Feb. 2; the place.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 092185a0
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d209: 2'
-            - 'w.cq-weekly-report Aug. 4, 1961, 1347–1348: 2, 3'
-        theirs:
-          c: 4d2ad0f1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d209: 1'
-            - 'w.cq-weekly-report Feb. 24, 1961, 322: 2'
-        base: null
-        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-16.indonesia
     when: Feb. 16
     date: '1961-02-16'
@@ -19209,7 +18910,7 @@ entries:
     date: '1961-02-18'
     thread: transition-and-staff
     c: Executive order abolishes Eisenhower's Operations Coordinating Board.{1} National security policy moves into Bundy's small staff.{2}
-    n: '[FRUS 1961–63, XXV, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v25/d455). [FRUS 1961–63, XXV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v25/d10) (the Executive Order of Feb. 18 abolishing the OCB). Editorial Note, [FRUS 1961–63, XXV, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v25/d8) (Executive Order 10920, 26 Fed. Reg. 1463). [Exec. Order No. 10,920](https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended), [26 Fed. Reg. 1463](https://www.govinfo.gov/app/details/FR-1961-02-21) (Feb. 18, 1961); [FRUS vol. 25](https://history.state.gov/historicaldocuments/frus1961-63v25). Statement by the President Upon Signing Order Abolishing the Operations Coordinating Board, [1961 Pub. Papers 104](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162) (Feb. 19, 1961) (the order). [[w.preston-war-council]], 40–41; [[w.jackson-allen-welsh-dulles-as]], 162 (Appendix C: Executive Order 10920, Feb. 18, 1961, abolishes the Operations Coordinating Board); [[w.jackson-allen-welsh-dulles-vol-1]], 106. Check: FRUS 1961–63, XVII, doc. 13 dates the executive order Feb. 19, 1961, with the President''s statement; Exec. Order 10920 and the Federal Register date it Feb. 18. To check: [[w.bird-color-of-truth]]. Names: Bundy, Rostow, Eisenhower.'
+    n: '[FRUS 1961–63, XXV, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v25/d455). [FRUS 1961–63, XXV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v25/d10) (the Executive Order of Feb. 18 abolishing the OCB). Editorial Note, [FRUS 1961–63, XXV, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v25/d8) (Executive Order 10920, 26 Fed. Reg. 1463). [Exec. Order No. 10,920](https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended), [26 Fed. Reg. 1463](https://www.govinfo.gov/app/details/FR-1961-02-21) (Feb. 18, 1961); [FRUS vol. 25](https://history.state.gov/historicaldocuments/frus1961-63v25). Statement by the President Upon Signing Order Abolishing the Operations Coordinating Board, [1961 Pub. Papers 104](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162) (Feb. 19, 1961) (the order). [[w.preston-war-council]], 40–41; [[w.jackson-allen-welsh-dulles-as]], 162 (Appendix C: Executive Order 10920, Feb. 18, 1961, abolishes the Operations Coordinating Board); [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.cq-weekly-report]], Feb. 24, 1961, iv. Check: FRUS 1961–63, XVII, doc. 13 dates the executive order Feb. 19, 1961, with the President''s statement; Exec. Order 10920 and the Federal Register date it Feb. 18. To check: [[w.bird-color-of-truth]]. Names: Bundy, Rostow, Eisenhower.'
     src:
       c: 6b4a4a6d
       rows:
@@ -19224,56 +18925,8 @@ entries:
         - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d10: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d455: 1'
+        - 'w.cq-weekly-report Feb. 24, 1961, iv: 1'
     tags: [name:eisenhower-dwight-d, name:bundy-mcgeorge, name:kennedy-john-f, name:rostow-walt-w]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XXV, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v25/d455). [FRUS 1961–63, XXV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v25/d10) (the Executive Order of Feb. 18 abolishing the OCB). Editorial Note, [FRUS 1961–63, XXV, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v25/d8) (Executive Order 10920, 26 Fed. Reg. 1463). [Exec. Order No. 10,920](https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended), [26 Fed. Reg. 1463](https://www.govinfo.gov/app/details/FR-1961-02-21) (Feb. 18, 1961); [FRUS vol. 25](https://history.state.gov/historicaldocuments/frus1961-63v25). Statement by the President Upon Signing Order Abolishing the Operations Coordinating Board, [1961 Pub. Papers 104](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162) (Feb. 19, 1961) (the order). [[w.preston-war-council]], 40–41; [[w.jackson-allen-welsh-dulles-as]], 162 (Appendix C: Executive Order 10920, Feb. 18, 1961, abolishes the Operations Coordinating Board); [[w.jackson-allen-welsh-dulles-vol-1]], 106. Check: FRUS 1961–63, XVII, doc. 13 dates the executive order Feb. 19, 1961, with the President''s statement; Exec. Order 10920 and the Federal Register date it Feb. 18. To check: [[w.bird-color-of-truth]]. Names: Bundy, Rostow, Eisenhower.'
-        theirs: '[FRUS 1961–63, XXV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v25/d10) (the Executive Order of Feb. 18 abolishing the OCB). Editorial Note, [FRUS 1961–63, XXV, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v25/d8) (Executive Order 10920, 26 Fed. Reg. 1463). [Exec. Order No. 10,920](https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended), [26 Fed. Reg. 1463](https://www.govinfo.gov/app/details/FR-1961-02-21) (Feb. 18, 1961); [FRUS vol. 25](https://history.state.gov/historicaldocuments/frus1961-63v25). Statement by the President Upon Signing Order Abolishing the Operations Coordinating Board, [1961 Pub. Papers 104](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162) (Feb. 19, 1961) (the order). [[w.preston-war-council]], 40–41; [[w.jackson-allen-welsh-dulles-as]], 162 (Appendix C: Executive Order 10920, Feb. 18, 1961, abolishes the Operations Coordinating Board); [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.cq-weekly-report]], Feb. 24, 1961, iv. Check: FRUS 1961–63, XVII, doc. 13 dates the executive order Feb. 19, 1961, with the President''s statement; Exec. Order 10920 and the Federal Register date it Feb. 18. To check: [[w.bird-color-of-truth]]. Names: Bundy, Rostow, Eisenhower.'
-        base: '[FRUS 1961–63, XXV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v25/d10) (the Executive Order of Feb. 18 abolishing the OCB). Editorial Note, [FRUS 1961–63, XXV, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v25/d8) (Executive Order 10920, 26 Fed. Reg. 1463). [Exec. Order No. 10,920](https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended), [26 Fed. Reg. 1463](https://www.govinfo.gov/app/details/FR-1961-02-21) (Feb. 18, 1961); [FRUS vol. 25](https://history.state.gov/historicaldocuments/frus1961-63v25). Statement by the President Upon Signing Order Abolishing the Operations Coordinating Board, [1961 Pub. Papers 104](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162) (Feb. 19, 1961) (the order). [[w.preston-war-council]], 40–41; [[w.jackson-allen-welsh-dulles-as]], 162 (Appendix C: Executive Order 10920, Feb. 18, 1961, abolishes the Operations Coordinating Board); [[w.jackson-allen-welsh-dulles-vol-1]], 106. Check: FRUS 1961–63, XVII, doc. 13 dates the executive order Feb. 19, 1961, with the President''s statement; Exec. Order 10920 and the Federal Register date it Feb. 18. To check: [[w.bird-color-of-truth]]. Names: Bundy, Rostow, Eisenhower.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 6b4a4a6d
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25: 1, 2'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162: 1'
-            - 'w.preston-war-council 40–41: 1, 2'
-            - 'via w.preston-war-council 40 n.9c: 1'
-            - 'via w.preston-war-council 40 n.9d: 1'
-            - 'w.jackson-allen-welsh-dulles-as 162: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d8: 1'
-            - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d10: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d455: 1'
-        theirs:
-          c: 6b4a4a6d
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25: 1, 2'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162: 1'
-            - 'w.preston-war-council 40–41: 1, 2'
-            - 'via w.preston-war-council 40 n.9c: 1'
-            - 'via w.preston-war-council 40 n.9d: 1'
-            - 'w.jackson-allen-welsh-dulles-as 162: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d8: 1'
-            - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d10: 1'
-            - 'w.cq-weekly-report Feb. 24, 1961, iv: 1'
-        base:
-          c: 6b4a4a6d
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/executive-order-10920-revoking-executive-order-no-10700-february-25-1957-amended: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25: 1, 2'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=162: 1'
-            - 'w.preston-war-council 40–41: 1, 2'
-            - 'via w.preston-war-council 40 n.9c: 1'
-            - 'via w.preston-war-council 40 n.9d: 1'
-            - 'w.jackson-allen-welsh-dulles-as 162: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d8: 1'
-            - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d10: 1'
-        from: git merge lists/cal/196102.yaml
     short: the OCB abolished
     time_range:
       - 1961-02-18T14:00Z
@@ -20048,9 +19701,9 @@ entries:
     date: '1961-02-20'
     thread: school-aid
     c: 'Education message: grants for school construction and teachers'' salaries, public schools only.{1} Cardinal Spellman and the bishops demand loans for parochial schools.{2} The message: $26 billion spent on education this year; nearly a million more pupils a year; over half a million on half-day sessions; 600,000 classrooms needed in ten years; 90,000 teachers short of full certification; a million more college students by fall 1966; a college building gap of $2.9 billion by 1965 and $5.2 billion by 1970; a third of the brightest graduates kept from college by money.{3} The message also asks Congress to revise the formulas for aid to impacted areas and cut federal commitments.{4}'
-    n: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20); [[w.cq-weekly-report]], Sept. 15, 1961, 1580. [[w.cq-weekly-report]], Sept. 22, 1961, 1612. To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
+    n: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20); [[w.cq-weekly-report]], Sept. 15, 1961, 1580. [[w.cq-weekly-report]], Sept. 22, 1961, 1612; [[w.cq-weekly-report]], Feb. 24, 1961, 308, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, iv. [[w.cq-weekly-report]], Mar. 10, 1961, 385. To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
     src:
-      c: c748123e
+      c: 0aa71bf7
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165: 1, 2'
         - 'w.sorensen-kennedy 360: 1, 2'
@@ -20058,42 +19711,11 @@ entries:
         - 'w.graham-uncertain-triumph 18, 20: 1, 2'
         - 'w.cq-weekly-report Sept. 15, 1961, 1580: 1'
         - 'w.cq-weekly-report Sept. 22, 1961, 1612: date'
+        - 'w.cq-weekly-report Feb. 24, 1961, 308, 319–20: 1, 2'
+        - 'w.cq-weekly-report Feb. 24, 1961, 319–20: 3'
+        - 'w.cq-weekly-report Feb. 24, 1961, iv: 1'
+        - 'w.cq-weekly-report Mar. 10, 1961, 385: 4'
     tags: [name:kennedy-john-f, name:spellman-francis, name:powell-adam-clayton-jr, name:delaney-james-j, name:ribicoff-abraham]
-    conflict:
-      - field: n
-        ours: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20); [[w.cq-weekly-report]], Sept. 15, 1961, 1580. [[w.cq-weekly-report]], Sept. 22, 1961, 1612. To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
-        theirs: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20); [[w.cq-weekly-report]], Feb. 24, 1961, 308, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, iv. [[w.cq-weekly-report]], Mar. 10, 1961, 385. To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
-        base: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20). To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: c748123e
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165: 1, 2'
-            - 'w.sorensen-kennedy 360: 1, 2'
-            - 'w.sundquist-politics-and-policy 188–91: 1'
-            - 'w.graham-uncertain-triumph 18, 20: 1, 2'
-            - 'w.cq-weekly-report Sept. 15, 1961, 1580: 1'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1612: date'
-        theirs:
-          c: 0aa71bf7
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165: 1, 2'
-            - 'w.sorensen-kennedy 360: 1, 2'
-            - 'w.sundquist-politics-and-policy 188–91: 1'
-            - 'w.graham-uncertain-triumph 18, 20: 1, 2'
-            - 'w.cq-weekly-report Feb. 24, 1961, 308, 319–20: 1, 2'
-            - 'w.cq-weekly-report Feb. 24, 1961, 319–20: 3'
-            - 'w.cq-weekly-report Feb. 24, 1961, iv: 1'
-            - 'w.cq-weekly-report Mar. 10, 1961, 385: 4'
-        base:
-          c: c748123e
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165: 1, 2'
-            - 'w.sorensen-kennedy 360: 1, 2'
-            - 'w.sundquist-politics-and-policy 188–91: 1'
-            - 'w.graham-uncertain-triumph 18, 20: 1, 2'
-        from: git merge lists/cal/196102.yaml
     short: the education message
     time_range:
       - 1961-02-20T14:00Z
@@ -21530,35 +21152,14 @@ entries:
     thread: program
     also: [school-aid]
     c: 'The President''s list of legislative priorities: aid to education seventh, aid to colleges ninth, after the antirecession and welfare measures, area redevelopment, the minimum wage and the feed-grain program.{1} He gives the Democratic leaders a 16-point list to pass "at the earliest opportunity": temporary unemployment extension, aid for children of unemployed fathers, Social Security, depressed areas, feed grains, minimum wage, school aid, health care for the aged, college aid, medical education and research, community health facilities, the Reorganization Act, OECD ratification, 59 judgeships, a travel office and easier trade with the Iron Curtain countries.{2} Salinger: a farm message, changes in Eisenhower''s budget and water and natural resources bills matter as much.{3}'
-    n: '[[w.graham-uncertain-triumph]], 18; [[w.cq-weekly-report]], Sept. 22, 1961, 1607. Names: Kennedy.'
+    n: '[[w.graham-uncertain-triumph]], 18; [[w.cq-weekly-report]], Sept. 22, 1961, 1607; [[w.cq-weekly-report]], Feb. 24, 1961, 307. Names: Kennedy, Salinger, Eisenhower.'
     src:
-      c: 2f23683f
+      c: 135584fc
       rows:
-        - 'w.graham-uncertain-triumph 18: all'
         - 'w.cq-weekly-report Sept. 22, 1961, 1607: date'
+        - 'w.graham-uncertain-triumph 18: 1'
+        - 'w.cq-weekly-report Feb. 24, 1961, 307: 2, 3'
     tags: [name:kennedy-john-f, name:salinger-pierre, name:eisenhower-dwight-d]
-    conflict:
-      - field: n
-        ours: '[[w.graham-uncertain-triumph]], 18; [[w.cq-weekly-report]], Sept. 22, 1961, 1607. Names: Kennedy.'
-        theirs: '[[w.graham-uncertain-triumph]], 18; [[w.cq-weekly-report]], Feb. 24, 1961, 307. Names: Kennedy, Salinger, Eisenhower.'
-        base: '[[w.graham-uncertain-triumph]], 18. Names: Kennedy.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 2f23683f
-          rows:
-            - 'w.graham-uncertain-triumph 18: all'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1607: date'
-        theirs:
-          c: 135584fc
-          rows:
-            - 'w.graham-uncertain-triumph 18: 1'
-            - 'w.cq-weekly-report Feb. 24, 1961, 307: 2, 3'
-        base:
-          c: 2f23683f
-          rows:
-            - 'w.graham-uncertain-triumph 18: all'
-        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-21.china-leadership-2
     when: Feb. 21
     date: '1961-02-21'
@@ -22523,106 +22124,22 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: 'Kennedy to Khrushchev, by letter, drafted at the White House the day before with Rusk, Thompson, Harriman, Bohlen, Kohler and Bundy: more use of diplomatic channels, "not in the sense of negotiations"; a meeting "before too long" for "an informal exchange of views." Thompson to discuss it. Mar. 9, outside Novosibirsk, Thompson gives Khrushchev the letter: early May, Vienna or Stockholm. Khrushchev inclined to agree; Vienna preferred. The White House announces that Ambassador Thompson has had extensive talks with Kennedy and will return to Russia with a personal message to Khrushchev, expressing confidence in Thompson and hope for better relations.'
-    cuts:
-      -
-        - 201
-        - '1'
-      -
-        - 266
-        - '4'
-      -
-        - 290
-        - '5'
-      -
-        - 437
-        - '3'
+    c: 'Kennedy to Khrushchev, by letter, drafted at the White House the day before with Rusk, Thompson, Harriman, Bohlen, Kohler and Bundy: more use of diplomatic channels, "not in the sense of negotiations";{1} a meeting "before too long" for "an informal exchange of views."{4} Thompson to discuss it.{5} Mar. 9, outside Novosibirsk, Thompson gives Khrushchev the letter: early May, Vienna or Stockholm. Khrushchev inclined to agree; Vienna preferred.{3} The White House announces that Ambassador Thompson has had extensive talks with Kennedy and will return to Russia with a personal message to Khrushchev, expressing confidence in Thompson and hope for better relations.{6}'
     cut_from:
       '4': '2'
       '5': '2'
-    n: 'Editorial Note, [FRUS 1961–63, V, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v05/d35) (Feb. 22, 1961: Kennedy hoped "it will be possible, before too long, for us to meet personally for an informal exchange of views" and asked Thompson to pursue the question; text in FRUS 1961–63, VI, 5–7). [[w.prezidium-tsk-kpss-1954]], I, 1088 n.5 (the editors). Made public: FRUS 1961–63, V (1998). FRUS 1961–63, VI, doc. [7](https://history.state.gov/historicaldocuments/frus1961-63v06/d7); V, docs. [41](https://history.state.gov/historicaldocuments/frus1961-63v05/d41), [42](https://history.state.gov/historicaldocuments/frus1961-63v05/d42) (Thompson, Mar. 10). [[w.reeves-president-kennedy]], 67–68 (the letter; Thompson to deliver it); [[w.sorensen-kennedy]], 542 (the letter, carried by Thompson, hoping for a meeting); [[w.aapd-1961]], no. 72, 326 n.23. Made public: in part, [[w.claflin-jfk-wants-to-know]], 50–51 (FRUS''s note, which cites it as *The President Wants To Know*); in full, FRUS 1961–63, VI (1996). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.thompson-kremlinologist]]. Names: Khrushchev, Rusk, Thompson, Harriman, Bohlen, Kohler, Bundy.'
+    n: 'Editorial Note, [FRUS 1961–63, V, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v05/d35) (Feb. 22, 1961: Kennedy hoped "it will be possible, before too long, for us to meet personally for an informal exchange of views" and asked Thompson to pursue the question; text in FRUS 1961–63, VI, 5–7). [[w.prezidium-tsk-kpss-1954]], I, 1088 n.5 (the editors). [[w.cq-weekly-report]], Mar. 3, 1961, 372. Made public: FRUS 1961–63, V (1998). FRUS 1961–63, VI, doc. [7](https://history.state.gov/historicaldocuments/frus1961-63v06/d7); V, docs. [41](https://history.state.gov/historicaldocuments/frus1961-63v05/d41), [42](https://history.state.gov/historicaldocuments/frus1961-63v05/d42) (Thompson, Mar. 10). [[w.reeves-president-kennedy]], 67–68 (the letter; Thompson to deliver it); [[w.sorensen-kennedy]], 542 (the letter, carried by Thompson, hoping for a meeting); [[w.aapd-1961]], no. 72, 326 n.23. Made public: in part, [[w.claflin-jfk-wants-to-know]], 50–51 (FRUS''s note, which cites it as *The President Wants To Know*); in full, FRUS 1961–63, VI (1996). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.thompson-kremlinologist]]. Names: Khrushchev, Rusk, Thompson, Harriman, Bohlen, Kohler, Bundy.'
     src:
-      c: ae80b8aa
+      c: 15cfac7b
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 4, 5, 3'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 4, 5, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 3, 4, 5'
         - 'w.reeves-president-kennedy 67–68: 4, 5'
         - 'w.sorensen-kennedy 542: 4, 5'
-        - 'w.aapd-1961 no. 72, 326 n.23: 1, 4, 5, 3'
+        - 'w.aapd-1961 no. 72, 326 n.23: 1, 3, 4, 5'
         - 'w.prezidium-tsk-kpss-1954 I, 1088 n.5: 1, 4'
+        - 'w.cq-weekly-report Mar. 3, 1961, 372: 1, 6'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:rusk-dean, name:thompson-llewellyn-e, name:harriman-w-averell, name:bohlen-charles-e, name:kohler-foy-d, name:bundy-mcgeorge, a:place:novosibirsk, a:place:vienna, a:place:stockholm]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 201
-            - '1'
-          -
-            - 266
-            - '4'
-          -
-            - 290
-            - '5'
-          -
-            - 437
-            - '3'
-        theirs:
-          -
-            - 201
-            - '1'
-          -
-            - 290
-            - '2'
-          -
-            - 437
-            - '3'
-          -
-            - 655
-            - '4'
-        base:
-          -
-            - 201
-            - '1'
-          -
-            - 290
-            - '2'
-          -
-            - 437
-            - '3'
-        from: git merge lists/cal/196102.yaml
-      - field: n
-        ours: 'Editorial Note, [FRUS 1961–63, V, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v05/d35) (Feb. 22, 1961: Kennedy hoped "it will be possible, before too long, for us to meet personally for an informal exchange of views" and asked Thompson to pursue the question; text in FRUS 1961–63, VI, 5–7). [[w.prezidium-tsk-kpss-1954]], I, 1088 n.5 (the editors). Made public: FRUS 1961–63, V (1998). FRUS 1961–63, VI, doc. [7](https://history.state.gov/historicaldocuments/frus1961-63v06/d7); V, docs. [41](https://history.state.gov/historicaldocuments/frus1961-63v05/d41), [42](https://history.state.gov/historicaldocuments/frus1961-63v05/d42) (Thompson, Mar. 10). [[w.reeves-president-kennedy]], 67–68 (the letter; Thompson to deliver it); [[w.sorensen-kennedy]], 542 (the letter, carried by Thompson, hoping for a meeting); [[w.aapd-1961]], no. 72, 326 n.23. Made public: in part, [[w.claflin-jfk-wants-to-know]], 50–51 (FRUS''s note, which cites it as *The President Wants To Know*); in full, FRUS 1961–63, VI (1996). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.thompson-kremlinologist]]. Names: Khrushchev, Rusk, Thompson, Harriman, Bohlen, Kohler, Bundy.'
-        theirs: 'Editorial Note, [FRUS 1961–63, V, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v05/d35) (Feb. 22, 1961: Kennedy hoped "it will be possible, before too long, for us to meet personally for an informal exchange of views" and asked Thompson to pursue the question; text in FRUS 1961–63, VI, 5–7). [[w.cq-weekly-report]], Mar. 3, 1961, 372. Made public: FRUS 1961–63, V (1998). FRUS 1961–63, VI, doc. [7](https://history.state.gov/historicaldocuments/frus1961-63v06/d7); V, docs. [41](https://history.state.gov/historicaldocuments/frus1961-63v05/d41), [42](https://history.state.gov/historicaldocuments/frus1961-63v05/d42) (Thompson, Mar. 10). [[w.reeves-president-kennedy]], 67–68 (the letter; Thompson to deliver it); [[w.sorensen-kennedy]], 542 (the letter, carried by Thompson, hoping for a meeting); [[w.aapd-1961]], no. 72, 326 n.23. Made public: in part, [[w.claflin-jfk-wants-to-know]], 50–51 (FRUS''s note, which cites it as *The President Wants To Know*); in full, FRUS 1961–63, VI (1996). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.thompson-kremlinologist]]. Names: Khrushchev, Rusk, Thompson, Harriman, Bohlen, Kohler, Bundy.'
-        base: 'Editorial Note, [FRUS 1961–63, V, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v05/d35) (Feb. 22, 1961: Kennedy hoped "it will be possible, before too long, for us to meet personally for an informal exchange of views" and asked Thompson to pursue the question; text in FRUS 1961–63, VI, 5–7). Made public: FRUS 1961–63, V (1998). FRUS 1961–63, VI, doc. [7](https://history.state.gov/historicaldocuments/frus1961-63v06/d7); V, docs. [41](https://history.state.gov/historicaldocuments/frus1961-63v05/d41), [42](https://history.state.gov/historicaldocuments/frus1961-63v05/d42) (Thompson, Mar. 10). [[w.reeves-president-kennedy]], 67–68 (the letter; Thompson to deliver it); [[w.sorensen-kennedy]], 542 (the letter, carried by Thompson, hoping for a meeting); [[w.aapd-1961]], no. 72, 326 n.23. Made public: in part, [[w.claflin-jfk-wants-to-know]], 50–51 (FRUS''s note, which cites it as *The President Wants To Know*); in full, FRUS 1961–63, VI (1996). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.thompson-kremlinologist]]. Names: Khrushchev, Rusk, Thompson, Harriman, Bohlen, Kohler, Bundy.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: ae80b8aa
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 4, 5, 3'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 4, 5, 3'
-            - 'w.reeves-president-kennedy 67–68: 4, 5'
-            - 'w.sorensen-kennedy 542: 4, 5'
-            - 'w.aapd-1961 no. 72, 326 n.23: 1, 4, 5, 3'
-            - 'w.prezidium-tsk-kpss-1954 I, 1088 n.5: 1, 4'
-        theirs:
-          c: 15cfac7b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 2, 3'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 2, 3'
-            - 'w.reeves-president-kennedy 67–68: 2'
-            - 'w.sorensen-kennedy 542: 2'
-            - 'w.aapd-1961 no. 72, 326 n.23: 1, 2, 3'
-            - 'w.cq-weekly-report Mar. 3, 1961, 372: 1, 4'
-        base:
-          c: ae80b8aa
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 2, 3'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 2, 3'
-            - 'w.reeves-president-kennedy 67–68: 2'
-            - 'w.sorensen-kennedy 542: 2'
-            - 'w.aapd-1961 no. 72, 326 n.23: 1, 2, 3'
-        from: git merge lists/cal/196102.yaml
     time_range:
       - 1961-02-22T14:00Z
       - 1961-02-22T22:00Z
@@ -23507,96 +23024,22 @@ entries:
     when: Feb. 23
     date: '1961-02-23'
     thread: conservation
-    c: Special message on natural resources. A wilderness bill on the lines of S. 174;{1} seashores at Cape Cod, Padre Island and Point Reyes; for water pollution, more for sewage plants, stronger federal enforcement, a unit in the Public Health Service, air pollution too; saline water research doubled; a survey for new parks, forests and seashores.{3} He urges Congress to authorize planning commissions to "develop comprehensive river basin plans".{5} Water use, 300 billion gallons a day, to double by 1980.{4}
+    c: 'Special message on natural resources. A wilderness bill on the lines of S. 174;{1} seashores at Cape Cod, Padre Island and Point Reyes; for water pollution, more for sewage plants, stronger federal enforcement, a unit in the Public Health Service, air pollution too; saline water research doubled; a survey for new parks, forests and seashores.{3} He urges Congress to authorize planning commissions to "develop comprehensive river basin plans".{5} Water use, 300 billion gallons a day, to double by 1980.{4} He brings the scattered, often conflicting federal resource policies into one statement: by 2000, with 300 million people, shortages loom, and water use doubles in 20 years.{6}'
     cut_from:
       '3': '2'
       '4': '2'
-    n: 'Special Message to the Congress on Natural Resources, [1961 Pub. Papers 114](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172) (Feb. 23, 1961). [[w.bernstein-guns-or-butter]], 276 (the bill backed by Freeman and Udall, opposed by the lumber, livestock, mining and oil and gas industries, the Chamber and the NAM); [[w.cq-weekly-report]], July 7, 1961, 1207; [[w.cq-weekly-report]], Sept. 22, 1961, 1613. To check: [[w.smith-john-kennedy-stewart-udall]]; [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]; [[w.milazzo-unlikely-environmentalists]].'
+    n: 'Special Message to the Congress on Natural Resources, [1961 Pub. Papers 114](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172) (Feb. 23, 1961). [[w.bernstein-guns-or-butter]], 276 (the bill backed by Freeman and Udall, opposed by the lumber, livestock, mining and oil and gas industries, the Chamber and the NAM); [[w.cq-weekly-report]], July 7, 1961, 1207; [[w.cq-weekly-report]], Sept. 22, 1961, 1613; [[w.cq-weekly-report]], Feb. 24, 1961, 307, 322–25. [[w.cq-weekly-report]], Feb. 24, 1961, 322. [[w.cq-weekly-report]], Feb. 24, 1961, iv. To check: [[w.smith-john-kennedy-stewart-udall]]; [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]; [[w.milazzo-unlikely-environmentalists]].'
     src:
-      c: b796a43a
+      c: 52ade764
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172: 1, 3, 4'
         - 'w.bernstein-guns-or-butter 276: 1'
         - 'w.cq-weekly-report July 7, 1961, 1207: 5'
         - 'w.cq-weekly-report Sept. 22, 1961, 1613: date'
+        - 'w.cq-weekly-report Feb. 24, 1961, 307, 322–25: 1, 3, 4'
+        - 'w.cq-weekly-report Feb. 24, 1961, 322: 6'
+        - 'w.cq-weekly-report Feb. 24, 1961, iv: 1'
     tags: [name:kennedy-john-f]
-    conflict:
-      - field: c
-        ours: Special message on natural resources. A wilderness bill on the lines of S. 174; seashores at Cape Cod, Padre Island and Point Reyes; for water pollution, more for sewage plants, stronger federal enforcement, a unit in the Public Health Service, air pollution too; saline water research doubled; a survey for new parks, forests and seashores. He urges Congress to authorize planning commissions to "develop comprehensive river basin plans". Water use, 300 billion gallons a day, to double by 1980.
-        theirs: 'Special message on natural resources. A wilderness bill on the lines of S. 174; seashores at Cape Cod, Padre Island and Point Reyes; for water pollution, more for sewage plants, stronger federal enforcement, a unit in the Public Health Service, air pollution too; saline water research doubled; a survey for new parks, forests and seashores. Water use, 300 billion gallons a day, to double by 1980. He brings the scattered, often conflicting federal resource policies into one statement: by 2000, with 300 million people, shortages loom, and water use doubles in 20 years.'
-        base: Special message on natural resources. A wilderness bill on the lines of S. 174; seashores at Cape Cod, Padre Island and Point Reyes; for water pollution, more for sewage plants, stronger federal enforcement, a unit in the Public Health Service, air pollution too; saline water research doubled; a survey for new parks, forests and seashores. Water use, 300 billion gallons a day, to double by 1980.
-        from: git merge lists/cal/196102.yaml
-      - field: cuts
-        ours:
-          -
-            - 79
-            - '1'
-          -
-            - 341
-            - '3'
-          -
-            - 439
-            - '5'
-          -
-            - 496
-            - '4'
-        theirs:
-          -
-            - 37
-            - '4'
-          -
-            - 79
-            - '5'
-          -
-            - 398
-            - '2'
-          -
-            - 572
-            - '3'
-        base:
-          -
-            - 79
-            - '1'
-          -
-            - 398
-            - '2'
-        from: git merge lists/cal/196102.yaml
-      - field: cut_from
-        ours:
-          '3': '2'
-          '4': '2'
-        theirs:
-          '4': '1'
-          '5': '1'
-        base: null
-        from: git merge lists/cal/196102.yaml
-      - field: n
-        ours: 'Special Message to the Congress on Natural Resources, [1961 Pub. Papers 114](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172) (Feb. 23, 1961). [[w.bernstein-guns-or-butter]], 276 (the bill backed by Freeman and Udall, opposed by the lumber, livestock, mining and oil and gas industries, the Chamber and the NAM); [[w.cq-weekly-report]], July 7, 1961, 1207; [[w.cq-weekly-report]], Sept. 22, 1961, 1613. To check: [[w.smith-john-kennedy-stewart-udall]]; [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]; [[w.milazzo-unlikely-environmentalists]].'
-        theirs: 'Special Message to the Congress on Natural Resources, [1961 Pub. Papers 114](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172) (Feb. 23, 1961). [[w.bernstein-guns-or-butter]], 276 (the bill backed by Freeman and Udall, opposed by the lumber, livestock, mining and oil and gas industries, the Chamber and the NAM); [[w.cq-weekly-report]], Feb. 24, 1961, 307, 322–25. [[w.cq-weekly-report]], Feb. 24, 1961, 322. [[w.cq-weekly-report]], Feb. 24, 1961, iv. To check: [[w.smith-john-kennedy-stewart-udall]]; [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]; [[w.milazzo-unlikely-environmentalists]].'
-        base: 'Special Message to the Congress on Natural Resources, [1961 Pub. Papers 114](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172) (Feb. 23, 1961). [[w.bernstein-guns-or-butter]], 276 (the bill backed by Freeman and Udall, opposed by the lumber, livestock, mining and oil and gas industries, the Chamber and the NAM). To check: [[w.smith-john-kennedy-stewart-udall]]; [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]; [[w.milazzo-unlikely-environmentalists]].'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: b796a43a
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172: 1, 3, 4'
-            - 'w.bernstein-guns-or-butter 276: 1'
-            - 'w.cq-weekly-report July 7, 1961, 1207: 5'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1613: date'
-        theirs:
-          c: 50ed6803
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172: 4, 5, 2'
-            - 'w.bernstein-guns-or-butter 276: 4, 5'
-            - 'w.cq-weekly-report Feb. 24, 1961, 307, 322–25: 4, 5, 2'
-            - 'w.cq-weekly-report Feb. 24, 1961, 322: 3'
-            - 'w.cq-weekly-report Feb. 24, 1961, iv: 4'
-        base:
-          c: 69fe66ec
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=172: 1, 2'
-            - 'w.bernstein-guns-or-butter 276: 1'
-        from: git merge lists/cal/196102.yaml
     short: the natural resources message
     time_range:
       - 1961-02-23T14:00Z
@@ -27039,76 +26482,19 @@ entries:
     when: Feb. 27
     date: '1961-02-27'
     thread: school-aid
-    c: 'The administration''s school bill sent to Congress. Title I: $2.3 billion over three years in grants for building or teachers'' salaries, public schools only, $15 a pupil, a 10 percent set-aside, a penalty for States that do not keep up their effort. Titles II and III: aid to impacted areas made permanent, at half its amount. Morse and Thompson introduce it as S. 1021 and H.R. 4970: $666 million in fiscal 1962, $766 million in 1963 and $866 million in 1964, by a formula favoring poorer States; the halving in impacted areas is of the federal share for children whose parents live or work on taxable property, eligibility tightens from 3 percent of pupils to 4, 5 and 6, cutting eligible districts from 3,900 to 2,900, and aid for children of private firms working under government contracts ends; Eisenhower sought like limits in vain in 1959 and 1960.'
-    cuts:
-      -
-        - 50
-        - '2'
-      -
-        - 325
-        - '3'
+    c: 'The administration''s school bill sent to Congress.{2} Title I: $2.3 billion over three years in grants for building or teachers'' salaries, public schools only, $15 a pupil, a 10 percent set-aside, a penalty for States that do not keep up their effort. Titles II and III: aid to impacted areas made permanent, at half its amount.{3} Morse and Thompson introduce it as S. 1021 and H.R. 4970: $666 million in fiscal 1962, $766 million in 1963 and $866 million in 1964, by a formula favoring poorer States; the halving in impacted areas is of the federal share for children whose parents live or work on taxable property, eligibility tightens from 3 percent of pupils to 4, 5 and 6, cutting eligible districts from 3,900 to 2,900, and aid for children of private firms working under government contracts ends; Eisenhower sought like limits in vain in 1959 and 1960.{4}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.graham-uncertain-triumph]], 19; [[w.cq-weekly-report]], Sept. 15, 1961, 1580.'
+    n: '[[w.graham-uncertain-triumph]], 19; [[w.cq-weekly-report]], Sept. 15, 1961, 1580; [[w.cq-weekly-report]], Mar. 3, 1961, 350. [[w.cq-weekly-report]], Mar. 3, 1961, iv. Check: CQ, Mar. 3, 1961, 350, dates the sending Feb. 28; page 373 lists S. 1021 (Morse, federal financial assistance for education) as introduced Feb. 20. Check: the line read $3.3 billion, citing [[w.graham-uncertain-triumph]], 19; the bill''s three authorizations in CQ, Mar. 3, 1961, 350, come to $2.3 billion. Names: Morse, Thompson, Eisenhower.'
     src:
-      c: 7b89d342
+      c: fc7c260d
       rows:
         - 'w.graham-uncertain-triumph 19: 2, 3'
         - 'w.cq-weekly-report Sept. 15, 1961, 1580: 2'
+        - 'w.cq-weekly-report Mar. 3, 1961, 350: 4'
+        - 'w.cq-weekly-report Mar. 3, 1961, iv: 2'
     tags: [name:morse-wayne, name:thompson-frank-jr, name:eisenhower-dwight-d]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 50
-            - '2'
-          -
-            - 325
-            - '3'
-        theirs:
-          -
-            - 50
-            - '3'
-          -
-            - 325
-            - '4'
-          -
-            - 855
-            - '2'
-        base: null
-        from: git merge lists/cal/196102.yaml
-      - field: cut_from
-        ours:
-          '2': '1'
-          '3': '1'
-        theirs:
-          '3': '1'
-          '4': '1'
-        base: null
-        from: git merge lists/cal/196102.yaml
-      - field: n
-        ours: '[[w.graham-uncertain-triumph]], 19; [[w.cq-weekly-report]], Sept. 15, 1961, 1580.'
-        theirs: '[[w.graham-uncertain-triumph]], 19; [[w.cq-weekly-report]], Mar. 3, 1961, 350. [[w.cq-weekly-report]], Mar. 3, 1961, iv. Check: CQ, Mar. 3, 1961, 350, dates the sending Feb. 28; page 373 lists S. 1021 (Morse, federal financial assistance for education) as introduced Feb. 20. Check: the line read $3.3 billion, citing [[w.graham-uncertain-triumph]], 19; the bill''s three authorizations in CQ, Mar. 3, 1961, 350, come to $2.3 billion. Names: Morse, Thompson, Eisenhower.'
-        base: '[[w.graham-uncertain-triumph]], 19.'
-        from: git merge lists/cal/196102.yaml
-      - field: src
-        ours:
-          c: 7b89d342
-          rows:
-            - 'w.graham-uncertain-triumph 19: 2, 3'
-            - 'w.cq-weekly-report Sept. 15, 1961, 1580: 2'
-        theirs:
-          c: fc7c260d
-          rows:
-            - 'w.graham-uncertain-triumph 19: 3, 4'
-            - 'w.cq-weekly-report Mar. 3, 1961, 350: 2'
-            - 'w.cq-weekly-report Mar. 3, 1961, iv: 3'
-        base:
-          c: 7b89d342
-          rows:
-            - 'w.graham-uncertain-triumph 19: all'
-        from: git merge lists/cal/196102.yaml
     time_range:
       - 1961-02-27T14:00Z
       - 1961-02-27T22:00Z
