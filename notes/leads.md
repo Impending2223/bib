@@ -5693,3 +5693,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The day of Seaton's dedication of the Freeport plant (cal.1960.conservation-4).
 - CQ, Dec. 23, 1960, 1989, calls the disputed Indiana seat the 6th District; its earlier issues and the calendar have the 5th (cal.1960-11-16.elections-1960-count, cal.1960-12-23.congress).
 - Whether the meetings listed ahead on p. ii were held.
+
+## CQ Weekly Report, Jan. 6, 1961 (cq-1961-01-06, two Sonnet readers)
+- The Congressional Record, Jan. 3-4, 1961 (GPO-CRECB-1961-pt1), unread for the organizing entries (cal.1961-01-03.congress-11, -12, -5 to -8, cal.1961-01-03.rules-2 to -5, cal.1961-01-04.rules-3); on cal.1961-01-03.rules-3, check Russell's remark and the order of Nixon's rulings.
+- The Landis report itself (cal.1960-12-26.transition-and-staff).
+- H. Rept. 2236 (86th Cong.) and the Special Committee's Dec. 15 hearings: unread (cal.1960-12-30.congress, cal.1960-12-15.press-and-broadcasting).
+- The Dec. 23 Palm Beach conference on Heller: CQ prints part of the transcript and gives no place (cal.1960-12-23.economy).

@@ -9,12 +9,17 @@ entries:
     place: palm-beach
     thread: jobs-and-wages
     also: [transition-and-staff]
-    c: 'Palm Beach. Douglas''s task force on area redevelopment, six of its members from West Virginia, reports to the President-elect: the area redevelopment bill first; more food distribution, longer unemployment benefits, wider public assistance; for Appalachia, access roads and a regional commission. The bill to go in on the opening day.'
-    n: '[[w.sundquist-politics-and-policy]], 84. Names: Douglas, Kennedy. Check: the day; Flood, 107 Cong. Rec. 100 (Jan. 4, 1961), has Kennedy receiving the report Jan. 2.'
+    c: 'Palm Beach. Douglas''s task force on area redevelopment, six of its members from West Virginia, reports to the President-elect: the area redevelopment bill first; more food distribution, longer unemployment benefits, wider public assistance; for Appalachia, access roads and a regional commission.{2} The bill to go in on the opening day.{3} Kennedy, at a press conference with Douglas, says depressed areas "deserve the most important domestic priority."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sundquist-politics-and-policy]], 84; [[w.cq-weekly-report]], Jan. 6, 1961, 6. [[w.cq-weekly-report]], Jan. 6, 1961, 9. Names: Douglas, Kennedy. Check: the day; Flood, 107 Cong. Rec. 100 (Jan. 4, 1961), has Kennedy receiving the report Jan. 2.'
     src:
-      c: b39e36ef
+      c: b96f5229
       rows:
-        - 'w.sundquist-politics-and-policy 84: all'
+        - 'w.sundquist-politics-and-policy 84: 2, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 6: 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, 9: 4'
     tags: [name:douglas-paul-h, name:kennedy-john-f, a:place:palm-beach, a:place:west-virginia]
     time_range:
       - 1961-01-01T14:00Z
@@ -373,6 +378,22 @@ entries:
     c: De Gaulle answers the New Year wishes of the diplomatic corps, given by Mgr Bertoli, the apostolic nuncio and its dean, who saw 1961 as perhaps bringing roughness between states. De Gaulle wants it believed that governments will smooth it away one after another; nothing is more necessary than that peace reign on earth, and France has no higher ambition than to serve and keep it.
     n: '[[w.gaulle-discours-et-messages-3]], 293–94. Names: de Gaulle, Bertoli.'
     tags: [name:de-gaulle-charles, name:paolo-bertoli]
+  - id: cal.1961-01-01.jobs-and-wages-2
+    when: Jan. 1
+    date: '1961-01-01'
+    thread: jobs-and-wages
+    part_of: cal.1961-01-01.jobs-and-wages
+    c: 'The Douglas report: depressed are the Labor Department''s substantial and persistent labor-surplus areas and 300 to 400 low-income rural and small urban areas; demand, resources, defense procurement and bases, decentralization, undiversified industry and technology are the causes. It urges more surplus food and a pilot food-stamp plan, emergency jobless benefits, general-assistance grants, public works, and an area-redevelopment bill with loans (35 percent non-federal money), facility grants and retraining.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 9. Names: Douglas.'
+    tags: [name:douglas-paul-h]
+  - id: cal.1961-01-01.jobs-and-wages-3
+    when: Jan. 1
+    date: '1961-01-01'
+    thread: jobs-and-wages
+    part_of: cal.1961-01-01.jobs-and-wages
+    c: 'Also from the Douglas report: defense orders to depressed areas; school and vocational aid; freer highway funds; faster forest, farm conservation and park work; a national fuels policy; a youth conservation corps; faster tax write-offs; regional programs for Appalachia, New England textiles, upper New York, the Great Lakes, the South, Southwest and West, southern Illinois and Indiana; an early-warning system, steel automation threatening new distress.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 9. Names: Douglas.'
+    tags: [name:douglas-paul-h, ok:fields-place]
   - id: cal.1961-01-02.laos
     when: Jan. 2–3
     date: '1961-01-02'
@@ -427,9 +448,18 @@ entries:
     when: Jan. 2
     date: '1961-01-02'
     thread: rules
-    c: 'Rayburn to a group of liberal Democrats: no restored twenty-one-day rule, and Smith has refused to enlarge the committee. He will recommend that the Democratic caucus remove Colmer and seat a loyal Democrat. By Albert''s account.'
-    n: '[[w.albert-little-giant-1990]], 240 ("On January 2, 1961"). See [[cal.1960-12-31.rules]]. Names: Rayburn, Smith, Colmer, Albert.'
-    tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:albert-carl]
+    c: 'Rayburn to a group of liberal Democrats: no restored twenty-one-day rule, and Smith has refused to enlarge the committee.{3} He will recommend that the Democratic caucus remove Colmer and seat a loyal Democrat.{4} By Albert''s account.{5} CQ: the delegation is Holifield, Thompson and Blatnik of the Study Group; it reports to a second Study Group meeting that Rayburn has a plan, kept unannounced at his request, and Holifield tells reporters: "I am optimistic that there will be a solution to the conservative roadback [sic] in the House Rules Committee."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.albert-little-giant-1990]], 240 ("On January 2, 1961"); [[w.cq-weekly-report]], Jan. 6, 1961, 4. See [[cal.1960-12-31.rules]]. Names: Rayburn, Smith, Colmer, Albert, Holifield, Thompson, Blatnik.'
+    src:
+      c: 51e5c5f8
+      rows:
+        - 'w.albert-little-giant-1990 240: ?'
+        - 'w.cq-weekly-report Jan. 6, 1961, 4: 4, 2'
+    tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:albert-carl, name:holifield-chet, name:thompson-frank-jr, name:blatnik-john-a]
   - id: cal.1961-01-02.china-leadership-2
     when: Jan. 2–9
     date: '1961-01-02'
@@ -885,6 +915,32 @@ entries:
     c: 'De Gaulle to Malraux, Minister for Cultural Affairs: the preface Malraux wrote for André Parrot''s *Sumer* lifted him to the highest point from which to see the subject, the divine "humanity" of art, consoling; the book very fine, and the newly found treasures a wonder.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 16. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Malraux, Parrot.'
     tags: [name:de-gaulle-charles, name:malraux-andre, name:andre-parrot]
+  - id: cal.1961-01-02.congress
+    when: Jan. 2
+    date: '1961-01-02'
+    place: washington
+    thread: congress
+    also: [democratic-party]
+    c: House Democrats in caucus nominate Rayburn unanimously for Speaker and re-elect McCormack majority leader and Albert whip; Ullman and James A. Burke take the Ways and Means vacancies of Forand and Metcalf, and so the Committee on Committees. Porter Hardy's motion to oust Clerk Roberts, urged by letter to every Democrat, loses on a voice vote.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Rayburn, McCormack, Albert, Ullman, Burke, Forand, Metcalf, Hardy, Roberts.'
+    tags: [name:rayburn-sam, name:mccormack-john-w, name:albert-carl, name:ullman-albert-c, name:burke-james-a, name:forand-aime-j, name:metcalf-lee-w, name:hardy-porter-jr, name:ralph-r-roberts, congress:87, ok:name-untagged]
+  - id: cal.1961-01-02.governors
+    when: Jan. 2
+    date: '1961-01-02'
+    place: wyoming
+    thread: governors
+    also: [congress, elections-1962]
+    c: Gov. Hickey (D Wyo.) resigns;{2} Secretary of State Gage succeeds him, to complete the term, and at once appoints Hickey to the Senate seat left vacant by Sen.-elect Thomson's death. As governor Hickey had worked chiefly at reorganizing state government, writing two volumes on it. Hickey is Roman Catholic, married to Winifred Espy, with two sons.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20, 22. [[w.cq-weekly-report]], Jan. 6, 1961, 14. Names: Hickey, Gage, Thomson.'
+    src:
+      c: 8f4c82d3
+      rows:
+        - 'w.cq-weekly-report Jan. 6, 1961, 20, 22: 2, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 14: 2'
+    tags: [name:hickey-john-j, name:gage-jack-r, name:thomson-keith, state:wy]
   - id: cal.1961-01-03.rules
     when: Jan. 3
     date: '1961-01-03'
@@ -893,23 +949,27 @@ entries:
     follows:
       - cal.1961-01-03.congress
       - cal.1961-01-03.republican-party-congress
-    c: 87th Congress convenes.{4} Senate 65 D–35 R, Hickey (D) appointed in Wyoming for Keith Thomson (R), elected and dead in December; House 263–174. Rayburn Speaker;{5} Mansfield and Humphrey lead the Senate Democrats, Dirksen and Kuchel the Republicans;{2} Halleck the House Republicans.{3}
+    c: 87th Congress convenes.{4} Senate 65 D–35 R, Hickey (D) appointed in Wyoming for Keith Thomson (R), elected and dead in December; House 263–174.{7} A Republican net gain of 21 House seats, with top Senate committee vacancies, forces a reshuffle of committee assignments that members, freshmen above all, watch closely.{9} Rayburn Speaker;{8} Mansfield and Humphrey lead the Senate Democrats, Dirksen and Kuchel the Republicans;{2} Halleck the House Republicans.{3} Hayden president pro tempore.{6}
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf) (1961); [House roll call 1](https://voteview.com/rollcall/RH0870001). [[w.mann-walls-of-jericho]], 295 (Humphrey whip, with Johnson''s help); [[w.cq-weekly-report]], Nov. 25, 1960, ii. The Senate sat from noon to 2:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=2). The House sat from noon to 2:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, ii (noon Jan. 3, and the rules debates to follow). The order: after [[cal.1961-01-03.congress]], [[w.ritchie-minutes-of-the-senate]], 577 (the Democratic Conference at 9:45 a.m.), and 107 Cong. Rec. 1 (the Senate called to order at noon). The order: after [[cal.1961-01-03.republican-party-congress]], [[w.wolff-minutes-of-the-senate]], 867, 871 (the Republican conference called to order at 10:12 a.m., adjourned at 11:45 a.m.; the Senate sat from noon, by the Daily Digest cited here). To check: [[w.hardeman-rayburn]]. See [[cal.1961-01-03.congress]] (the Democrats'' conference). Names: Hickey, Thomson, Rayburn, Mansfield, Humphrey, Dirksen, Kuchel, Halleck. Check: the page.'
+      '7': '5'
+      '8': '5'
+    n: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf) (1961); [House roll call 1](https://voteview.com/rollcall/RH0870001). [[w.mann-walls-of-jericho]], 295 (Humphrey whip, with Johnson''s help); [[w.cq-weekly-report]], Nov. 25, 1960, ii. The Senate sat from noon to 2:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=2). The House sat from noon to 2:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, ii (noon Jan. 3, and the rules debates to follow). [[w.cq-weekly-report]], Jan. 6, 1961, 1. [[w.cq-weekly-report]], Jan. 6, 1961, iv. The order: after [[cal.1961-01-03.congress]], [[w.ritchie-minutes-of-the-senate]], 577 (the Democratic Conference at 9:45 a.m.), and 107 Cong. Rec. 1 (the Senate called to order at noon). The order: after [[cal.1961-01-03.republican-party-congress]], [[w.wolff-minutes-of-the-senate]], 867, 871 (the Republican conference called to order at 10:12 a.m., adjourned at 11:45 a.m.; the Senate sat from noon, by the Daily Digest cited here). Check: CQ gives the House at convening as 262 Democrats, 174 Republicans and one seat in doubt. To check: [[w.hardeman-rayburn]]. See [[cal.1961-01-03.congress]] (the Democrats'' conference). Names: Hickey, Thomson, Rayburn, Mansfield, Humphrey, Dirksen, Kuchel, Halleck, Hayden. Check: the page.'
     src:
-      c: 92cd7e2f
+      c: b9efb945
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf: 4, 5, 2, 3'
-        - 'https://voteview.com/rollcall/RH0870001: 4, 5, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf: 4, 7, 8, 2, 3'
+        - 'https://voteview.com/rollcall/RH0870001: 4, 7, 8, 2, 3'
         - 'w.mann-walls-of-jericho 295: 2'
         - 'w.cq-weekly-report Nov. 25, 1960, ii: date'
         - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 4'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 4'
         - 'w.cq-weekly-report Dec. 30, 1960, ii: date'
-    tags: [congress:87, name:hickey-john-j, name:rayburn-sam, name:mansfield-mike, name:humphrey-hubert-h, name:thomson-keith, name:dirksen-everett, name:kuchel-thomas-h, name:halleck-charles-a, committees:87, a:place:wyoming]
+        - 'w.cq-weekly-report Jan. 6, 1961, 1: 4, 6'
+        - 'w.cq-weekly-report Jan. 6, 1961, iv: 9'
+    tags: [congress:87, name:hickey-john-j, name:rayburn-sam, name:mansfield-mike, name:humphrey-hubert-h, name:thomson-keith, name:dirksen-everett, name:kuchel-thomas-h, name:halleck-charles-a, committees:87, a:place:wyoming, name:hayden-carl]
     time_range:
       - 1961-01-03T17:00Z
       - 1961-01-03T19:44Z
@@ -918,10 +978,10 @@ entries:
     when: Jan. 3
     date: '1961-01-03'
     thread: cuba
-    c: 'Castro''s note of Jan. 2: each embassy cut to eleven persons, the Americans to leave in 48 hours.{1} Eisenhower breaks diplomatic and consular relations with Cuba.{2} The Swiss to keep American interests in Havana.{3} At the meeting that decides the break (Herter, Gates, Anderson, Dulles, Gray and others), by Barnes''s notes: the force to be enlarged, up to 1,500 trainees;{4} none trained on American soil; American forces if Cubans harm Americans or attack Guantanamo.{5} By Eisenhower''s account, Castro alleged the Embassy staff was 300, 80 percent of them spies; it was 87, over half of them Cubans.{6} Barnes''s notes have the meeting for rigorous action, not so far as to rupture the OAS, and further trainees perhaps trained in small cadres or in refugee camps.{7}'
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 263](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263) (Barnes, quoted). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v10/d8) (editorial note: the White House statement of Jan. 3). Statement by the President on Terminating Diplomatic Relations With Cuba, [1960–61 Pub. Papers 891](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=943). FRUS 1961–63, X, docs. [1](https://history.state.gov/historicaldocuments/frus1961-63v10/d1) (the note), [2](https://history.state.gov/historicaldocuments/frus1961-63v10/d2), [7](https://history.state.gov/historicaldocuments/frus1961-63v10/d7) (the American note). FRUS 1961–63, X, doc. [3](https://history.state.gov/historicaldocuments/frus1961-63v10/d3) (Barnes''s notes of the meeting). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 173 (the break); [[w.poole-joint-chiefs-of-staff]], 108 (the break); [[w.bissell-reflections-of-a-cold]], 161–62 (the meeting; Eisenhower present, by Bissell); [[w.paterson-contesting-castro]], 258 n.29 (Castro''s demand, the embassy a "nest of spies"; the break); [[w.pfeiffer-official-history-of-the]], III, 189 (the break); [[w.pfeiffer-official-history-of-the]], III, 190, and 190 n.28 (none trained on American soil; no direct intervention unless Cuba acts against Americans in Cuba or harms U.S. property, Guantánamo the instance); [[w.eisenhower-white-house-years]], 613 (Castro''s order of Jan. 2 to cut the Embassy staff to eleven in forty-eight hours; the break in relations at once); [[w.eisenhower-white-house-years]], 613. [[w.jones-bay-of-pigs]], 39–40 (the note; the break; the trainees doubled to 1,500). Check: Paterson dates Castro''s demand Jan. 3 (258). Check: the trainees; Pfeiffer has the increase ruled out until the training sites can take more ([[w.pfeiffer-official-history-of-the]], III, 190, and 190 n.28), against Barnes''s notes, up to 1,500. To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.leogrande-back-channel-to-cuba]]; "Termination of Diplomatic and Consular Relations Between the United States and Cuba," [[w.current-documents-1960]], 251–52 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 173 n.3); [[w.smith-closest-of-enemies]], 64 (cited by [[w.paterson-contesting-castro]], 258 n.29). Names: Castro, Eisenhower, Barnes, Dulles, Herter, Gates, Anderson, Gray. Check: Jones has Eisenhower approve the break and direct the enlargement (40); FRUS''s list of those present, from a CIA chronology of May 24, 1961, does not name him.'
+    c: 'Castro''s note of Jan. 2: each embassy cut to eleven persons, the Americans to leave in 48 hours.{1} The note reaches the chargé in the small hours.{9} Eisenhower breaks diplomatic and consular relations with Cuba.{2} Eisenhower: the note''s only purpose is to make normal relations impossible; "a limit" to what the United States can endure has been reached; the latest of a long series of harassments and vilification; friendship for the Cuban people stands, sympathy with them "suffering under the yoke of a dictator," and hope of normal relations again.{10} He calls Havana''s ultimatum the "limit to what the United States in self-respect can endure."{8} The Swiss to keep American interests in Havana.{3} At the meeting that decides the break (Herter, Gates, Anderson, Dulles, Gray and others), by Barnes''s notes: the force to be enlarged, up to 1,500 trainees;{4} none trained on American soil; American forces if Cubans harm Americans or attack Guantanamo.{5} By Eisenhower''s account, Castro alleged the Embassy staff was 300, 80 percent of them spies; it was 87, over half of them Cubans.{6} Barnes''s notes have the meeting for rigorous action, not so far as to rupture the OAS, and further trainees perhaps trained in small cadres or in refugee camps.{7}'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 263](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263) (Barnes, quoted). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v10/d8) (editorial note: the White House statement of Jan. 3). Statement by the President on Terminating Diplomatic Relations With Cuba, [1960–61 Pub. Papers 891](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=943). FRUS 1961–63, X, docs. [1](https://history.state.gov/historicaldocuments/frus1961-63v10/d1) (the note), [2](https://history.state.gov/historicaldocuments/frus1961-63v10/d2), [7](https://history.state.gov/historicaldocuments/frus1961-63v10/d7) (the American note). FRUS 1961–63, X, doc. [3](https://history.state.gov/historicaldocuments/frus1961-63v10/d3) (Barnes''s notes of the meeting). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 173 (the break); [[w.poole-joint-chiefs-of-staff]], 108 (the break); [[w.bissell-reflections-of-a-cold]], 161–62 (the meeting; Eisenhower present, by Bissell); [[w.paterson-contesting-castro]], 258 n.29 (Castro''s demand, the embassy a "nest of spies"; the break); [[w.pfeiffer-official-history-of-the]], III, 189 (the break); [[w.pfeiffer-official-history-of-the]], III, 190, and 190 n.28 (none trained on American soil; no direct intervention unless Cuba acts against Americans in Cuba or harms U.S. property, Guantánamo the instance); [[w.eisenhower-white-house-years]], 613 (Castro''s order of Jan. 2 to cut the Embassy staff to eleven in forty-eight hours; the break in relations at once); [[w.eisenhower-white-house-years]], 613; [[w.cq-weekly-report]], Jan. 6, 1961, 9. [[w.jones-bay-of-pigs]], 39–40 (the note; the break; the trainees doubled to 1,500); [[w.cq-weekly-report]], Jan. 6, 1961, 27 (between 1 and 2 a.m.). Check: Paterson dates Castro''s demand Jan. 3 (258). Check: the trainees; Pfeiffer has the increase ruled out until the training sites can take more ([[w.pfeiffer-official-history-of-the]], III, 190, and 190 n.28), against Barnes''s notes, up to 1,500. To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.leogrande-back-channel-to-cuba]]; "Termination of Diplomatic and Consular Relations Between the United States and Cuba," [[w.current-documents-1960]], 251–52 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 173 n.3); [[w.smith-closest-of-enemies]], 64 (cited by [[w.paterson-contesting-castro]], 258 n.29). Names: Castro, Eisenhower, Barnes, Dulles, Herter, Gates, Anderson, Gray. Check: Jones has Eisenhower approve the break and direct the enlargement (40); FRUS''s list of those present, from a CIA chronology of May 24, 1961, does not name him.'
     src:
-      c: e558e99d
+      c: c448a600
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=943: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d1: 1'
@@ -944,6 +1004,8 @@ entries:
         - 'w.eisenhower-white-house-years 613: 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d8: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263: 7'
+        - 'w.cq-weekly-report Jan. 6, 1961, 9: 8'
+        - 'w.cq-weekly-report Jan. 6, 1961, 27: 9, 10'
     tags: [name:eisenhower-dwight-d, name:castro-fidel, name:herter-christian-a, name:barnes-c-tracy, name:dulles-allen-w, name:gates-thomas-s-jr, name:anderson-robert-b, name:gray-gordon, a:polity:cu, a:place:havana]
     short: the break
     time_range:
@@ -959,10 +1021,10 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: 'Senate Democrats in caucus.{1} Mansfield, Johnson''s choice to succeed him as majority leader, moves that Johnson preside over the caucus as Vice President.{2} Gore against: "This caucus is not open to former senators."{3} Carried, 46–17, against loud protest.{4} Johnson never uses the role.{5}'
-    n: '[[w.dallek-flawed-giant]], 8 (the caucus, the motion, Gore, the vote); [[w.caro-passage-of-power]], 164–69 (the conference, the protest, the role unused; no count given); [[w.mann-walls-of-jericho]], 291–92 (the day; the motion; Gore and Clark against; Mansfield''s threat to resign; 46–17); [[w.shesol-mutual-contempt]], 63–64 (the conference, sixty-four Democrats; Mansfield''s motion; Clark and Gore against; 46 to 17, from *Time*); [[w.bernstein-guns-or-butter]], 8 (Clark, Gore, Anderson, Johnston and Robertson against); [[w.mcpherson-political-education]], 184 (the suggestion that Johnson chair the Democratic caucus; "immediate opposition ... from other members," so that he understood his guidance was not welcome). [[w.humphrey-education-of-a-public-1976]], 243 (Johnson presides at the caucus''s first meeting; Russell later tells him he cannot keep the power). [[w.ritchie-minutes-of-the-senate]], 577–81 (the Democratic Conference, Tuesday, Jan. 3, 1961, 9:45 a.m., Johnson in the chair; Mansfield elected majority leader, Humphrey whip, Smathers secretary, each by acclamation, 577; Mansfield "proposed that the Vice President-elect preside over future Conferences," Clark and Gore among those raising questions, 578; Kefauver''s motion to postpone a week lost, 18 yeas and 45 nays; Holland''s substitute, that the Majority Leader invite the Vice President to attend and ask him, the president pro tempore or any Democratic Senator to preside, agreed to, 46 yeas and 17 nays, 579; Hayden elected president pro tempore, 579; Johnson''s remarks, from the Johnson Library: he will take the oath for his new term and resign at once, 579–81; not Gore''s words as quoted; not the loud protest). Drew Pearson, *Washington Post*, Jan. 18, 1961 (cited by [[w.caro-passage-of-power]], 169). Names: Mansfield, Johnson, Gore. Check: Dallek gives Jan. 5, "seventeen days before taking office" (8), which would be Jan. 3. Check: Mann, 291, gives Gore''s words as "We might as well ask Jack [Kennedy] to come back up and take his turn at presiding," and Jan. 3. Check: Humphrey: Johnson "presided at the first meeting of the caucus" (243).'
+    c: 'Senate Democrats in caucus.{1} Mansfield, Johnson''s choice to succeed him as majority leader, moves that Johnson preside over the caucus as Vice President.{2} Gore against: "This caucus is not open to former senators."{3} Carried, 46–17, against loud protest.{4} Johnson never uses the role.{5} The caucus unanimously elects Mansfield leader, Humphrey whip and Smathers secretary; Kefauver''s motion to put off Mansfield''s proposal a week is lost, 18–45. Smathers'' election fills the Policy Committee vacancy left by Hennings'' death.{6}'
+    n: '[[w.dallek-flawed-giant]], 8 (the caucus, the motion, Gore, the vote); [[w.caro-passage-of-power]], 164–69 (the conference, the protest, the role unused; no count given); [[w.mann-walls-of-jericho]], 291–92 (the day; the motion; Gore and Clark against; Mansfield''s threat to resign; 46–17); [[w.shesol-mutual-contempt]], 63–64 (the conference, sixty-four Democrats; Mansfield''s motion; Clark and Gore against; 46 to 17, from *Time*); [[w.bernstein-guns-or-butter]], 8 (Clark, Gore, Anderson, Johnston and Robertson against); [[w.mcpherson-political-education]], 184 (the suggestion that Johnson chair the Democratic caucus; "immediate opposition ... from other members," so that he understood his guidance was not welcome); [[w.cq-weekly-report]], Jan. 6, 1961, 2. [[w.humphrey-education-of-a-public-1976]], 243 (Johnson presides at the caucus''s first meeting; Russell later tells him he cannot keep the power); [[w.cq-weekly-report]], Jan. 6, 1961, 23. [[w.ritchie-minutes-of-the-senate]], 577–81 (the Democratic Conference, Tuesday, Jan. 3, 1961, 9:45 a.m., Johnson in the chair; Mansfield elected majority leader, Humphrey whip, Smathers secretary, each by acclamation, 577; Mansfield "proposed that the Vice President-elect preside over future Conferences," Clark and Gore among those raising questions, 578; Kefauver''s motion to postpone a week lost, 18 yeas and 45 nays; Holland''s substitute, that the Majority Leader invite the Vice President to attend and ask him, the president pro tempore or any Democratic Senator to preside, agreed to, 46 yeas and 17 nays, 579; Hayden elected president pro tempore, 579; Johnson''s remarks, from the Johnson Library: he will take the oath for his new term and resign at once, 579–81; not Gore''s words as quoted; not the loud protest). Drew Pearson, *Washington Post*, Jan. 18, 1961 (cited by [[w.caro-passage-of-power]], 169). Names: Mansfield, Johnson, Gore, Humphrey, Smathers, Kefauver, Hennings. Check: Dallek gives Jan. 5, "seventeen days before taking office" (8), which would be Jan. 3. Check: Mann, 291, gives Gore''s words as "We might as well ask Jack [Kennedy] to come back up and take his turn at presiding," and Jan. 3. Check: Humphrey: Johnson "presided at the first meeting of the caucus" (243).'
     src:
-      c: 0946450e
+      c: ba4383c8
       rows:
         - 'w.caro-passage-of-power 168: 1, 2, 3'
         - 'w.caro-passage-of-power 169: 4, 5'
@@ -979,7 +1041,9 @@ entries:
         - 'w.mcpherson-political-education 184: 2, 3'
         - 'w.ritchie-minutes-of-the-senate 577–81: 1'
         - 'w.ritchie-minutes-of-the-senate 577–81: time'
-    tags: [name:mansfield-mike, name:johnson-lyndon-b, name:gore-albert-sr]
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 6'
+        - 'w.cq-weekly-report Jan. 6, 1961, 23: 2'
+    tags: [name:mansfield-mike, name:johnson-lyndon-b, name:gore-albert-sr, name:humphrey-hubert-h, name:smathers-george-a, name:kefauver-estes, name:hennings-thomas-c-jr]
     short: Mansfield majority leader
     time_zone: America/New_York
     variants:
@@ -991,6 +1055,10 @@ entries:
         witness: w.ritchie-minutes-of-the-senate
         reads: Mr. Mansfield emphasized that the proposal was his alone, not that of the Vice President-elect
         at: '578'
+      - unit: '2'
+        witness: w.cq-weekly-report
+        reads: Mansfield proposed that he be authorized to invite Johnson to preside over meetings of the Conference on occasion
+        at: '2'
   - id: cal.1961-01-03.defense
     when: Jan. 3
     date: '1961-01-03'
@@ -1011,9 +1079,19 @@ entries:
     time: 1961-01-03T15:12Z
     place: washington
     thread: republican-party-congress
-    c: 'Senate Republican conference organizes the 87th Congress, thirty-three present: Saltonstall chairman, Young secretary, Bridges Policy Committee chairman, Dirksen floor leader, Kuchel whip, each by unanimous ballot; Boggs and Miller introduced. Thruston Morton: research on the Cabinet nominees, the Policy Committee the focal point. Dirksen: no course of blind opposition, but modify where necessary.'
-    n: '[[w.wolff-minutes-of-the-senate]], 867–71 (the elections, 868–69; Morton, 870; Dirksen, 871). The hour: the conference "called to order at 10:12 a.m." ([[w.wolff-minutes-of-the-senate]], 867). See [[cal.1961-01.republican-party-congress]]. Names: Saltonstall, Young, Bridges, Dirksen, Kuchel, Boggs, Miller, Thruston Morton.'
-    tags: [name:saltonstall-leverett, name:young-milton-r, name:bridges-henry-s, name:dirksen-everett, name:kuchel-thomas-h, name:morton-thruston-b, name:boggs-james-c, name:miller-jack-r]
+    c: 'Senate Republican conference organizes the 87th Congress, thirty-three present: Saltonstall chairman, Young secretary, Bridges Policy Committee chairman, Dirksen floor leader, Kuchel whip, each by unanimous ballot;{5} Boggs and Miller introduced.{6} Javits asks for another caucus on Goldwater''s reappointment to head the Senatorial Campaign Committee, denying any liberal movement to oust him.{4} Thruston Morton: research on the Cabinet nominees, the Policy Committee the focal point. Dirksen: no course of blind opposition, but modify where necessary.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '5': '2'
+      '6': '2'
+    n: '[[w.wolff-minutes-of-the-senate]], 867–71 (the elections, 868–69; Morton, 870; Dirksen, 871); [[w.cq-weekly-report]], Jan. 6, 1961, 3. The hour: the conference "called to order at 10:12 a.m." ([[w.wolff-minutes-of-the-senate]], 867). See [[cal.1961-01.republican-party-congress]]. Names: Saltonstall, Young, Bridges, Dirksen, Kuchel, Boggs, Miller, Thruston Morton, Javits, Goldwater.'
+    src:
+      c: f78585d7
+      rows:
+        - 'w.wolff-minutes-of-the-senate 867–71: ?'
+        - 'w.cq-weekly-report Jan. 6, 1961, 3: 5, 4'
+    tags: [name:saltonstall-leverett, name:young-milton-r, name:bridges-henry-s, name:dirksen-everett, name:kuchel-thomas-h, name:morton-thruston-b, name:boggs-james-c, name:miller-jack-r, name:javits-jacob-k, name:goldwater-barry-m]
     time_zone: America/New_York
   - id: cal.1961-01-03.vietnam-hanoi
     when: Jan. 3
@@ -1291,7 +1369,7 @@ entries:
     thread: republican-party-congress
     also: [goldwater]
     c: Javits moves to put Goldwater out as chairman of the Republican Senatorial Campaign Committee.{1} Gaining in the conference, the effort fails under conservatives' protests.{2}
-    n: '[[w.perlstein-before-the-storm]], 138; [[w.goldberg-barry-goldwater]], 149 (re-elected chairman, his third term, over "scattered reservations" of the party''s liberals and Rockefeller''s admirers; 225 engagements to speak in 1961, 200 more in the first nine months of 1962; almost eight hundred speeches, January 1960 to November 1963); [[w.smith-on-his-own-terms]], 357 (Rockefeller leaned hard on Javits to drop his challenge to Goldwater); [[w.novak-agony-of-the-g]], 36–38 (the conference of Jan. 3 in the New Senate Office Building, Saltonstall presiding; Javits: Goldwater too rigidly conservative to distribute the campaign funds); [[w.wolff-minutes-of-the-senate]], 869–74 (the conference of Jan. 3, 1961: Javits asks when the nomination for chairman of the Senatorial Campaign Committee will come, "because he wishes to discuss the matter," 870; Jan. 5: his questions on the 1962 campaign and Goldwater''s reply, kept "on a friendly basis," 873–74, no words given; Goldwater named in the chairman''s nominations, approved unanimously, 874; no motion of Javits recorded). [[w.kabaservice-rule-and-ruin]], 62 (Javits''s effort to remove Goldwater from the committee). Check: Novak, 36–38, gives Jan. 3, Saltonstall adjourning the conference, and Javits dropping his opposition when it reconvened two days later, at Rockefeller''s telephoned request and on Goldwater''s pledge to stay out of States where he was not wanted. To check: Knowland, editorial, *Oakland Tribune*, Jan. 10, 1961 (cited by [[w.perlstein-before-the-storm]], 138 n.1). Names: Javits, Goldwater.'
+    n: '[[w.perlstein-before-the-storm]], 138; [[w.goldberg-barry-goldwater]], 149 (re-elected chairman, his third term, over "scattered reservations" of the party''s liberals and Rockefeller''s admirers; 225 engagements to speak in 1961, 200 more in the first nine months of 1962; almost eight hundred speeches, January 1960 to November 1963); [[w.smith-on-his-own-terms]], 357 (Rockefeller leaned hard on Javits to drop his challenge to Goldwater); [[w.novak-agony-of-the-g]], 36–38 (the conference of Jan. 3 in the New Senate Office Building, Saltonstall presiding; Javits: Goldwater too rigidly conservative to distribute the campaign funds); [[w.wolff-minutes-of-the-senate]], 869–74 (the conference of Jan. 3, 1961: Javits asks when the nomination for chairman of the Senatorial Campaign Committee will come, "because he wishes to discuss the matter," 870; Jan. 5: his questions on the 1962 campaign and Goldwater''s reply, kept "on a friendly basis," 873–74, no words given; Goldwater named in the chairman''s nominations, approved unanimously, 874; no motion of Javits recorded); [[w.cq-weekly-report]], Jan. 6, 1961, 2. [[w.kabaservice-rule-and-ruin]], 62 (Javits''s effort to remove Goldwater from the committee). Check: Novak, 36–38, gives Jan. 3, Saltonstall adjourning the conference, and Javits dropping his opposition when it reconvened two days later, at Rockefeller''s telephoned request and on Goldwater''s pledge to stay out of States where he was not wanted. To check: Knowland, editorial, *Oakland Tribune*, Jan. 10, 1961 (cited by [[w.perlstein-before-the-storm]], 138 n.1). Names: Javits, Goldwater.'
     src:
       c: d15f1997
       rows:
@@ -1303,6 +1381,7 @@ entries:
         - 'w.smith-on-his-own-terms 357: 1'
         - 'w.novak-agony-of-the-g 36–38: 1'
         - 'w.wolff-minutes-of-the-senate 869–74: ?'
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 1'
     tags: [name:javits-jacob-k, name:goldwater-barry-m]
     short: Javits against Goldwater at the Senatorial Committee
   - id: cal.1961-01-03.china-leadership-15
@@ -1779,6 +1858,154 @@ entries:
     c: Eisenhower reaffirms the general go-ahead for the Cuba project that he gave on Nov. 29.
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, par. 62). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Eisenhower. Check: the place.'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1961-01-03.congress-11
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: congress
+    follows:
+      - cal.1961-01-03.congress
+    c: 'The Senate convenes, Nixon presiding until Jan. 20: 33 newly elected Senators sworn, Johnson among them; Johnson resigns, and Blakley (D), Gov. Price Daniel''s appointee, is sworn to the vacancy, with the appointees Benjamin A. Smith (D Mass.) and Hickey (D Wyo.). Daniel''s appointment of Blakley, a former Senator, holds pending a 1961 special election; Smith serves until the November 1962 special election.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 1, 14. To check: 107 Cong. Rec. (1961). The order: after [[cal.1961-01-03.congress]], [[w.cq-weekly-report]], Jan. 6, 1961, 2. Names: Nixon, Johnson, Blakley, Daniel, Smith, Hickey.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:blakley-william-a, name:daniel-price, name:smith-benjamin-a-ii, name:hickey-john-j, congress:87]
+  - id: cal.1961-01-03.congress-12
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: congress
+    also: [rules]
+    follows:
+      - cal.1961-01-03.congress-11
+    c: 'Senate quorum call: all answer but Capehart, ill, and Fulbright, necessarily absent. Mansfield: by established practice no bills before the State of the Union message, due Jan. 12; committees to hear Kennedy''s Cabinet and other high-ranking designees from Jan. 9. The Senate turns to proposals to change its rules and adopts resolutions memorializing Hennings and Thomson.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 1. To check: 107 Cong. Rec. (1961). The order: after [[cal.1961-01-03.congress-11]], [[w.cq-weekly-report]], Jan. 6, 1961, 1. Names: Capehart, Fulbright, Mansfield, Kennedy, Hennings, Thomson.'
+    tags: [name:capehart-homer-e, name:fulbright-j-william, name:mansfield-mike, name:kennedy-john-f, name:hennings-thomas-c-jr, name:thomson-keith, congress:87]
+  - id: cal.1961-01-03.congress-5
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: congress
+    c: The House elects Rayburn Speaker for a tenth time, 258 Democrats to 170 Republicans for Halleck, a party-line vote;{2} both answer "present." Vinson swears Rayburn in; Rayburn swears 426 Members-elect together, three challenged Members-elect asked to stand aside.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 1. [[w.cq-weekly-report]], Jan. 6, 1961, 28. To check: 107 Cong. Rec. (1961). Names: Rayburn, Halleck, Vinson.'
+    src:
+      c: f854d29d
+      rows:
+        - 'w.cq-weekly-report Jan. 6, 1961, 1: 2, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 28: 2'
+    tags: [name:rayburn-sam, name:halleck-charles-a, name:vinson-carl, congress:87]
+  - id: cal.1961-01-03.congress-6
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: congress
+    also: [elections-1960]
+    follows:
+      - cal.1961-01-03.congress-5
+    c: 'Chambers (R Ind.), certified winner over the Democratic incumbent Roush, is challenged: Rep. Clifford Davis offers H. Res. 1 to bar both from the oath until House Administration has investigated the election. Davis moves the previous question, ordered 252–166; the resolution passes on a standing vote, 205–95.{1} The previous question was carried by 252 Democrats to 166 Republicans, no member crossing.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 1–2. [[w.cq-weekly-report]], Jan. 6, 1961, 28, 29. To check: 107 Cong. Rec. (1961). The order: after [[cal.1961-01-03.congress-5]], [[w.cq-weekly-report]], Jan. 6, 1961, 1. Names: Chambers, Roush, Davis.'
+    src:
+      c: c90d4e77
+      rows:
+        - 'w.cq-weekly-report Jan. 6, 1961, 1–2: 1'
+        - 'w.cq-weekly-report Jan. 6, 1961, 28, 29: 2'
+    tags: [name:george-o-chambers, name:roush-john-e, name:davis-clifford, state:in, congress:87]
+  - id: cal.1961-01-03.congress-7
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: congress
+    follows:
+      - cal.1961-01-03.congress-6
+    c: By voice the House adopts H. Res. 2 and 3, seating the challenged Members-elect Moulder (D Mo.) and Wickersham (D Okla.).{1} The challenge to Wickersham's election, by Republicans, was rejected.{2}
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 2. [[w.cq-weekly-report]], Jan. 6, 1961, 22. The order: after [[cal.1961-01-03.congress-6]], [[w.cq-weekly-report]], Jan. 6, 1961, 2. Names: Moulder, Wickersham.'
+    src:
+      c: 589fbe9d
+      rows:
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 1'
+        - 'w.cq-weekly-report Jan. 6, 1961, 22: 2'
+    tags: [name:moulder-morgan-m, name:wickersham-victor-e, congress:87, state:mo, state:ok]
+  - id: cal.1961-01-03.congress-8
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: congress
+    also: [rules]
+    follows:
+      - cal.1961-01-03.congress-7
+    c: Caucus re-elections of McCormack as majority leader, Albert as whip and Halleck as minority leader are announced to the House. It reappoints five officers, headed by Clerk Ralph R. Roberts (H. Res. 4); continues the 86th Congress's rules (H. Res. 8); lets the Speaker swear Utt, Grant and Rabaut, absent ill (H. Res. 11–13); elects 15 Democrats to Ways and Means (H. Res. 14); adopts S. Con. Res. 1, a Jan. 6 joint session to count the electoral vote; memorializes Rogers, Hennings and Thomson (H. Res. 18–20). Adjourns at 2:30 p.m.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 2. The order: after [[cal.1961-01-03.congress-7]], [[w.cq-weekly-report]], Jan. 6, 1961, 2. Names: McCormack, Albert, Halleck, Roberts, Utt, Grant, Rabaut, Rogers, Hennings, Thomson.'
+    tags: [name:mccormack-john-w, name:albert-carl, name:halleck-charles-a, name:ralph-r-roberts, name:utt-james-b, name:grant-george-m, name:rabaut-louis-c, name:edith-nourse-rogers, name:hennings-thomas-c-jr, name:thomson-keith, congress:87, ok:fields-time, ok:name-untagged]
+  - id: cal.1961-01-03.rules-2
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: rules
+    follows:
+      - cal.1961-01-03.congress-12
+    perhaps:
+      - cal.1961-01.rules-2
+    c: Senate liberals open their biennial effort to amend Rule XXII, which takes two-thirds of those present and voting to close debate. Mansfield stays neutral; Nixon reaffirms his 1957 informal ruling that the Senate, at a new Congress, may amend its rules unbound by the two-thirds. Liberals plan a vote on majority cloture first, then on three-fifths.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 3. The order: after [[cal.1961-01-03.congress-12]], [[w.cq-weekly-report]], Jan. 6, 1961, 1. Names: Mansfield, Nixon.'
+    tags: [name:mansfield-mike, name:nixon-richard-m, congress:87]
+  - id: cal.1961-01-03.rules-3
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: rules
+    follows:
+      - cal.1961-01-03.rules-2
+    c: 'Russell objects to taking up the changes at once, and their authors give notice. Nixon rules that the Senate must recess, not adjourn, to keep the right, then reverses: it may adjourn if it does no substantive business. Humphrey and Kuchel, with 21 others, offer majority cloture as an amendment to Anderson''s three-fifths; Nixon rules in turn on priority. Russell: with such rulings anyone would be hard put not to be pleased by some and "highly displeased" by others. All are informal, and Nixon assures him his points of order are unimpaired.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 3. The order: after [[cal.1961-01-03.rules-2]], [[w.cq-weekly-report]], Jan. 6, 1961, 3. Names: Russell, Nixon, Humphrey, Kuchel, Anderson. Check: the Record for the words of Russell and the order of the rulings.'
+    tags: [name:russell-richard-b, name:nixon-richard-m, name:humphrey-hubert-h, name:kuchel-thomas-h, name:anderson-clinton-p, congress:87]
+  - id: cal.1961-01-03.rules-4
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: rules
+    follows:
+      - cal.1961-01-03.rules-3
+    c: 'Both changes are put in again in modified form. Anderson''s S. Res. 4: a cloture motion signed by 16 carries within two days with three-fifths of those present and voting, then an hour each. Humphrey and Kuchel''s S. Res. 5 adds a section: a motion signed by 16 carries after 15 days with 51 votes, then an hour each.'
+    n: 'The order: after [[cal.1961-01-03.rules-3]], [[w.cq-weekly-report]], Jan. 6, 1961, 3. Names: Anderson, Humphrey, Kuchel.'
+    tags: [name:anderson-clinton-p, name:humphrey-hubert-h, name:kuchel-thomas-h, congress:87]
+  - id: cal.1961-01-03.republican-party-congress-2
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: republican-party-congress
+    c: House Republicans in caucus re-elect Halleck minority leader, Arends whip, Byrnes Policy chairman and Hoeven Conference chairman. On Byrnes's motion, a "pretty solid vote" by Curtis's account, they send to the Policy Committee a resolution of Curtis, Dwyer, Lindsay, Conte, Bass, Halpern and Cahill against any coalition with Southern Democrats opposing civil rights or other "constructive" legislation.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Halleck, Arends, Byrnes, Hoeven, Curtis, Dwyer, Lindsay, Conte, Bass, Halpern, Cahill.'
+    tags: [name:halleck-charles-a, name:arends-leslie-c, name:byrnes-john-w, name:hoeven-charles-b, name:curtis-thomas-b, name:dwyer-florence-p, name:lindsay-john-v, name:conte-silvio-o, name:bass-perkins, name:halpern-seymour, name:cahill-william-t, congress:87]
+  - id: cal.1961-01-03.rules-5
+    when: Jan. 3
+    date: '1961-01-03'
+    place: washington
+    thread: rules
+    c: 'Halleck: the Republican caucus has not considered the Rules Committee question. "How do I know what to do about it when they don''t even seem to know themselves?"'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Halleck.'
+    tags: [name:halleck-charles-a, congress:87]
+  - id: cal.1961-01-03.congress-9
+    when: Jan. 3
+    date: '1961-01-03'
+    thread: congress
+    c: 'Senate committee vacancies at the opening: Aeronautical 1 D (chairman), 1 R; Appropriations, Armed Services, Banking, District of Columbia and Finance 1 D each; Foreign Relations, Judiciary and Labor 2 D; Interior 2 D (chairman), 1 R; Public Works 1 D, 1 R; Rules 2 D (chairman), 1 R; none on Agriculture, Government Operations, Commerce, Post Office or Small Business.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 10. CQ also lists the subcommittee chairmanships left vacant.'
+    tags: [congress:87, ok:fields-place]
+  - id: cal.1961-01-03.republican-party-congress-3
+    when: Jan. 3
+    date: '1961-01-03'
+    thread: republican-party-congress
+    c: A Republican aide tells CQ the proposal drew too little reaction and was "left hanging"; leaders still hope to improve freshmen's assignments.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 11.'
+    tags: [congress:87]
+  - id: cal.1961-01-03.congress-10
+    when: Jan. 3
+    date: '1961-01-03'
+    thread: congress
+    c: 'The 87th Congress averages 53.2 years, Senators 57.0 and Representatives 52.2, the nine new Senators 49.2 and 62 new Representatives 44.5. Hayden, 83, is oldest in the Senate, Church, 36, youngest; Spence, 86, oldest in the House, Harding and Rousselot, 31, youngest. Lawyers are over half; business or banking nearly 31 percent; 99 percent of Senators and 88.5 of Representatives have served in politics or civil service; 62 and 61.7 percent are veterans. By party, Republicans to Democrats, the House has in agriculture 24 and 23, business or banking 70 and 64, civil service or politics 152 and 234, journalism 14 and 22, law 85 and 159, teaching 15 and 24, medicine or engineering 5 and 4, veterans 108 and 161. The Senate: average age 59.9 and 56.4; agriculture 10 and 8, business 14 and 17, civil service or politics 35 and 64, journalism 3 and 7, law 19 and 44, teaching 3 and 11, engineering or medicine 0 and 3, veterans 23 and 39. The House has 15 women and four ministers.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 15, 16–18. CQ also lists the oldest and youngest of each party and the professions by chamber. Names: Hayden, Church, Spence, Harding, Rousselot.'
+    tags: [name:hayden-carl, name:church-frank, name:spence-brent, name:harding-ralph-r, name:rousselot-john-h, congress:87]
   - id: cal.1961-01-04.cuba-bay-of-pigs
     when: Jan. 4
     date: '1961-01-04'
@@ -1927,9 +2154,14 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: 'Senate Democrats in conference, Mansfield in the chair, on Gore''s resolution that Policy and Steering Committee vacancies be filled by election. Mansfield''s resolution supersedes it: he names the members, after consulting the president pro tempore, whip and conference secretary, "as representative as possible of the geographic and philosophic composition of the Democratic Conference," subject to confirmation by the conference; voice vote. Pastore''s resolution that the Steering Committee assign Democrats to committees, voice vote. Proxmire takes the leaders'' assurance of periodic caucuses in place of a vote.'
-    n: '[[w.ritchie-minutes-of-the-senate]], 581–83 (10:10 a.m. to 12:58 p.m.; the resolution as printed, 583). Names: Mansfield, Gore, Pastore, Proxmire.'
-    tags: [name:mansfield-mike, name:gore-albert-sr, name:pastore-john-o, name:proxmire-william]
+    c: 'Senate Democrats in conference, Mansfield in the chair, on Gore''s resolution that Policy and Steering Committee vacancies be filled by election. Mansfield''s resolution supersedes it: he names the members, after consulting the president pro tempore, whip and conference secretary, "as representative as possible of the geographic and philosophic composition of the Democratic Conference," subject to confirmation by the conference; voice vote. Pastore''s resolution that the Steering Committee assign Democrats to committees, voice vote. Proxmire takes the leaders'' assurance of periodic caucuses in place of a vote.{1} CQ gives the resolution as Muskie''s, modified by Mansfield, and the liberals'' question of enlarging both committees as left undecided.{2}'
+    n: '[[w.ritchie-minutes-of-the-senate]], 581–83 (10:10 a.m. to 12:58 p.m.; the resolution as printed, 583); Names: Mansfield, Gore, Pastore, Proxmire, Muskie.'
+    src:
+      c: 1433d089
+      rows:
+        - 'w.ritchie-minutes-of-the-senate 581–83: ?'
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 2'
+    tags: [name:mansfield-mike, name:gore-albert-sr, name:pastore-john-o, name:proxmire-william, name:muskie-edmund-s]
     time_zone: America/New_York
   - id: cal.1961-01-04.china-leadership-2
     when: Jan. 4
@@ -2278,8 +2510,16 @@ entries:
     date: '1961-01-04'
     place: washington
     thread: cuba
-    c: 'Hagerty adds to the President''s statement of Jan. 3: ending diplomatic and consular relations with Cuba does not affect the status of the Guantánamo naval station; the treaty rights may not be abrogated without U.S. consent.'
-    n: '[FRUS 1961–63, X, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v10/d8) (editorial note). To check: [[w.department-of-state-bulletin]], Jan. 23, 1961, 104 (cited by FRUS 1961–63, X, doc. 8). See [[cal.1961-01-03.cuba]]. Names: Hagerty.'
+    c: 'Hagerty adds to the President''s statement of Jan. 3: ending diplomatic and consular relations with Cuba does not affect the status of the Guantánamo naval station;{2} the treaty rights may not be abrogated without U.S. consent.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, X, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v10/d8) (editorial note). [[w.cq-weekly-report]], Jan. 6, 1961, 9. To check: [[w.department-of-state-bulletin]], Jan. 23, 1961, 104 (cited by FRUS 1961–63, X, doc. 8). See [[cal.1961-01-03.cuba]]. Names: Hagerty.'
+    src:
+      c: d8d9aaff
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d8: 2, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 9: 2'
     tags: [name:hagerty-james-c, a:polity:cu, a:place:guantanamo]
   - id: cal.1961-01-04.latin-america-2
     when: Jan. 4
@@ -2480,6 +2720,45 @@ entries:
     part_of: cal.1961-01-04.latin-america-2
     c: 'The Task Force: U.S. diplomacy''s greatest task is to part Latin America''s inevitable social change from Communist power politics, which the Soviet and Chinese offensive has so far measurably turned against the U.S.; the U.S. has stated no clear philosophy and has no machinery to spread one. It cannot and should not check the ferment, only help channel it, within the OAS and UN; the challenge is like the Nazi-Fascist one, but more dangerous, and needs a bolder answer. The campaign raised high hopes; the Communist press inflates them, perhaps to sow disillusion.'
     n: '[FRUS 1961–63, XII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v12/d2). Made public: FRUS 1961–63, XII (1996). See [[cal.1961-01-04.latin-america-2]].'
+  - id: cal.1961-01-04.congress-3
+    when: Jan. 4
+    date: '1961-01-04'
+    place: washington
+    thread: congress
+    c: The Senate agrees by unanimous consent to Mansfield's request to let bills be introduced the next day, the President's message not coming until Jan. 12.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 1. To check: 107 Cong. Rec. (1961). Names: Mansfield.'
+    tags: [name:mansfield-mike, congress:87]
+  - id: cal.1961-01-04.rules
+    when: Jan. 4
+    date: '1961-01-04'
+    place: washington
+    thread: rules
+    c: S. Res. 5's sponsors explain that it keeps the two-day cloture vote and adds another way of voting after 15 days.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 3.'
+    tags: [congress:87]
+  - id: cal.1961-01-04.rules-2
+    when: Jan. 4–5
+    date: '1961-01-04'
+    place: washington
+    thread: rules
+    c: Debate on Rule XXII adds little; Keating, a co-sponsor of S. Res. 5, gives notice of an amendment to divide the time after cloture equally between the pending matter's proponents and opponents, not Senator by Senator.
+    n: 'Names: Keating. Check: the day of the notice.'
+    tags: [name:keating-kenneth-b, congress:87]
+  - id: cal.1961-01-04.rules-3
+    when: Jan. 4
+    date: '1961-01-04'
+    place: washington
+    thread: rules
+    c: 'Clark submits six more rules changes: conferees sympathetic to the Senate version (S. Res. 9); no bar by one Senator to committee meetings during sessions (S. Res. 10); Finance from 17 to 21, Judiciary from 15 to 17 (S. Res. 11); no lone demand to read the Journal (S. Res. 12); germaneness (S. Res. 13); a committee majority''s right to meet, take up business and end debate (S. Res. 14).'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 3. Names: Clark.'
+    tags: [name:clark-joseph-s, congress:87]
+  - id: cal.1961-01-04.cuba-4
+    when: Jan. 4
+    date: '1961-01-04'
+    thread: cuba
+    c: 'Kennedy: responsibility for Cuban relations "rests with the President (Eisenhower) until Jan. 20." His spokesmen say he was told of the Administration''s plans before the announcement.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 9. Names: Kennedy, Eisenhower.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d]
   - id: cal.1961-01-05.economy
     when: Jan. 5
     date: '1961-01-05'
@@ -2569,14 +2848,15 @@ entries:
     place: washington
     thread: republican-party-congress
     also: [goldwater]
-    c: 'The Senate Republican conference reconvenes.{1} Goldwater gives the press his remarks to it: "In light of the 1960 election results in New York, I think it is particularly inappropriate that a member of the Republican leadership of that state should seek to prescribe the pattern of political conduct of the party nationally."{2} Javits drops his opposition on Goldwater''s pledge to stay out of States where he is not wanted or would hurt the party''s candidates;{3} Goldwater re-elected chairman of the Senate campaign committee by the thirty-five Republican Senators, unanimously.{4}'
-    n: '[[w.novak-agony-of-the-g]], 37–38; [[w.wolff-minutes-of-the-senate]], 872–75 (the Senate Republican Conference, Thursday, Jan. 5, 1961, 10:07 a.m., thirty-two present; Mundt''s resolution praising Goldwater as chairman of the Senatorial Campaign Committee, unanimous with applause, 873; Javits on the 1962 campaign and Goldwater''s reply, 873–74, no words given; Saltonstall''s nominations, Goldwater chairman of the Campaign Committee, approved unanimously, 874, 877–78; not the press remarks, Goldwater''s pledge or Javits''s dropping his opposition). See [[cal.1961-01.republican-party-congress]]. Names: Goldwater, Javits. Check: the day; Novak, 37, gives "two days later" than the conference of Jan. 3.'
+    c: 'The Senate Republican conference reconvenes.{1} Goldwater gives the press his remarks to it: "In light of the 1960 election results in New York, I think it is particularly inappropriate that a member of the Republican leadership of that state should seek to prescribe the pattern of political conduct of the party nationally."{2} Javits drops his opposition on Goldwater''s pledge to stay out of States where he is not wanted or would hurt the party''s candidates;{3} Javits says the ground rules Goldwater laid down for 1962 are ones "with which I can go along";{5} Goldwater re-elected chairman of the Senate campaign committee by the thirty-five Republican Senators, unanimously.{4}'
+    n: '[[w.novak-agony-of-the-g]], 37–38; [[w.wolff-minutes-of-the-senate]], 872–75 (the Senate Republican Conference, Thursday, Jan. 5, 1961, 10:07 a.m., thirty-two present; Mundt''s resolution praising Goldwater as chairman of the Senatorial Campaign Committee, unanimous with applause, 873; Javits on the 1962 campaign and Goldwater''s reply, 873–74, no words given; Saltonstall''s nominations, Goldwater chairman of the Campaign Committee, approved unanimously, 874, 877–78; not the press remarks, Goldwater''s pledge or Javits''s dropping his opposition); [[w.cq-weekly-report]], Jan. 6, 1961, 2. See [[cal.1961-01.republican-party-congress]]. Names: Goldwater, Javits. Check: the day; Novak, 37, gives "two days later" than the conference of Jan. 3.'
     src:
-      c: 15ad766b
+      c: 95e07d2d
       rows:
         - 'w.novak-agony-of-the-g 37–38: 1, 2, 3, 4'
         - 'via x.1961-01-05.goldwater-remarks-senate-republican-conference: 2'
         - 'w.wolff-minutes-of-the-senate 872–75: 1'
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 3, 5'
     tags: [name:goldwater-barry-m, name:javits-jacob-k, a:place:new-york-city]
     time_range:
       - 1961-01-05T14:00Z
@@ -2634,8 +2914,17 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: Senate Democrats in conference, Mansfield in the chair, 10:10 to 10:50 a.m. Long (La.) offers a resolution that the author of a major amendment in conference be considered in choosing Senate conferees, and that the majority of them be "Senators who voted for the Senate position"; Mansfield promises to consult the committee chairmen; not voted. Clark puts off his rules proposals to Jan. 10.
-    n: '[[w.ritchie-minutes-of-the-senate]], 583–85 (the resolution as printed, 584). Names: Mansfield, Long, Clark.'
+    c: Senate Democrats in conference, Mansfield in the chair, 10:10 to 10:50 a.m. Long (La.) offers a resolution that the author of a major amendment in conference be considered in choosing Senate conferees, and that the majority of them be "Senators who voted for the Senate position"; Mansfield promises to consult the committee chairmen; not voted.{2} Long and Clark complain that Senate conferees often drop amendments the Senate added; another conference, on other rules proposals, is set for Jan. 10.{4} Clark puts off his rules proposals to Jan. 10.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.ritchie-minutes-of-the-senate]], 583–85 (the resolution as printed, 584); [[w.cq-weekly-report]], Jan. 6, 1961, 3. Names: Mansfield, Long, Clark.'
+    src:
+      c: bfa9f937
+      rows:
+        - 'w.ritchie-minutes-of-the-senate 583–85: ?'
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 2, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 3: 4'
     tags: [name:mansfield-mike, name:long-russell-b, name:clark-joseph-s]
     time_range:
       - 1961-01-05T15:10Z
@@ -3397,6 +3686,33 @@ entries:
     c: Deciry writes a note for the Secretariat General on the Franco-Yugoslav trade and payments agreements of Dec. 28, 1960.
     n: '[[w.ddf-1962]], II, no. 63, 162 n.3. Made public: [[w.ddf-1962]] (1999). Names: Deciry. Check: the place.'
     tags: [name:jean-deciry]
+  - id: cal.1961-01-05.republican-party-congress-2
+    when: Jan. 5
+    date: '1961-01-05'
+    place: washington
+    thread: republican-party-congress
+    also: [goldwater]
+    c: 'Senate Republicans name committees. Policy: Bridges chairman; Saltonstall, Young, Dirksen, Kuchel, Margaret Chase Smith, Aiken, Schoeppel, Goldwater and Cooper continue; Bennett, John M. Butler and Morton added. Campaign, under Goldwater: Beall, John J. Williams, Dworshak, Clifford Case, Mundt, Hruska, Hugh Scott, Prouty and Miller; Beall the only holdover.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 2. Names: Bridges, Saltonstall, Young, Dirksen, Kuchel, Margaret Chase Smith, Aiken, Schoeppel, Goldwater, Cooper, Bennett, Butler, Morton, Beall, Williams, Dworshak, Case, Mundt, Hruska, Scott, Prouty, Miller.'
+    tags: [name:bridges-henry-s, name:saltonstall-leverett, name:young-milton-r, name:dirksen-everett, name:kuchel-thomas-h, name:smith-margaret-chase, name:aiken-george-d, name:schoeppel-andrew-f, name:goldwater-barry-m, name:cooper-john-sherman, name:bennett-wallace-f, name:butler-john-m, name:morton-thruston-b, name:beall-james-g, name:williams-john-j, name:dworshak-henry-c, name:case-clifford-p, name:mundt-karl-e, name:hruska-roman-l, name:scott-hugh-d-jr, name:prouty-winston-l, name:miller-jack-r, congress:87]
+  - id: cal.1961-01-05.republican-party-congress-3
+    when: Jan. 5
+    date: '1961-01-05'
+    place: washington
+    thread: republican-party-congress
+    follows:
+      - cal.1961-01-05.republican-party-congress-2
+    c: 'Senate Republicans'' other committees: Committee on Committees, Schoeppel chairman, Javits, Allott, Hickenlooper and Francis Case reappointed, Keating, Fong, Curtis, Cotton, Bush, Carlson, Wiley and Boggs new; Personnel unchanged, Margaret Chase Smith chairman with Bridges and Butler; Calendar, Keating chairman, Fong continuing, Miller added.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 2. The order: after [[cal.1961-01-05.republican-party-congress-2]], [[w.cq-weekly-report]], Jan. 6, 1961, 2. Names: Schoeppel, Javits, Allott, Hickenlooper, Case, Keating, Fong, Curtis, Cotton, Bush, Carlson, Wiley, Boggs, Smith, Bridges, Butler, Miller.'
+    tags: [name:schoeppel-andrew-f, name:javits-jacob-k, name:allott-gordon-l, name:hickenlooper-bourke-b, name:case-francis-h, name:keating-kenneth-b, name:fong-hiram-l, name:curtis-carl-t, name:cotton-norris-h, name:bush-prescott-s, name:carlson-frank, name:wiley-alexander, name:boggs-james-c, name:smith-margaret-chase, name:bridges-henry-s, name:butler-john-m, name:miller-jack-r, congress:87]
+  - id: cal.1961-01-05.rules
+    when: Jan. 5
+    date: '1961-01-05'
+    place: washington
+    thread: rules
+    c: Liberals signal they will try next week to bring Rule XXII to a vote on Nixon's opinion that they may move the previous question, a House procedure the Senate lacks; Southerners say they will challenge the move.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Nixon.'
+    tags: [name:nixon-richard-m, congress:87]
   - id: cal.1961-01-06.berlin-and-vienna
     when: Jan. 6
     date: '1961-01-06'
@@ -3474,7 +3790,7 @@ entries:
     thread: republican-party
     also: [goldwater]
     c: 'Washington. The Republican National Committee in closed session, its first since the election.{1} Goldwater, asked by Thruston Morton to keep from controversy, against Keating''s proposed national policy board: "We do not need a fancy advisory group such as the Democrats have."{2} The Committee to be supreme in future campaigns, to heavy applause.{3} Morton names Bliss, Ohio''s chairman, to head a committee on the big-city vote: "tell us what steps have to be taken everywhere to erode the monolithic Democratic big city vote."{4} That night Nixon''s party for the Committee at the Columbia Country Club, Chevy Chase, Md.: three or four at a time stop to talk with him.{5}'
-    n: '[[w.novak-agony-of-the-g]], 38–39 & n.2 (the Keating proposal pigeonholed despite Morton''s support); [[w.novak-agony-of-the-g]], 49 (the date; the applause; the party); [[w.novak-agony-of-the-g]], 54 (Bliss''s committee, at "its first postelection meeting at Washington in January, 1961"); [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: the days; CQ lists the meeting for Jan. 6–7 at the Sheraton Park Hotel. Names: Goldwater, Thruston Morton, Keating, Bliss, Nixon. Check: Novak, 38, puts the address "the next day" after the conference''s reconvening.'
+    n: '[[w.novak-agony-of-the-g]], 38–39 & n.2 (the Keating proposal pigeonholed despite Morton''s support); [[w.novak-agony-of-the-g]], 49 (the date; the applause; the party); [[w.novak-agony-of-the-g]], 54 (Bliss''s committee, at "its first postelection meeting at Washington in January, 1961"); [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: the days; CQ lists the meeting for Jan. 6–7 at the Sheraton Park Hotel. Check: CQ (Jan. 6, 1961, 21) has the National Committee''s meeting in Washington Jan. 8-9. Names: Goldwater, Thruston Morton, Keating, Bliss, Nixon. Check: Novak, 38, puts the address "the next day" after the conference''s reconvening.'
     src:
       c: f1fadfe7
       rows:
@@ -3932,6 +4248,374 @@ entries:
     thread: soviet-union
     c: A U.S. note repeats the offers to abolish closed zones reciprocally, and changes the American zones in answer to the Soviet changes of August 1959.
     n: '[FRUS 1961–63, V, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v05/d75) (as recalled May 25). To check: the note''s text, *Department of State Bulletin*, Jan. 23, 1961, 119–120 (cited by FRUS 1961–63, V, doc. 75).'
+  - id: cal.1961-01-06.congress
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: congress
+    c: 'CQ: a Democrat in the White House with Democratic Houses ends six years of divided government; organization and efforts to clear a procedural path for Kennedy''s program mark the Congress''s first week.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 1. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f, congress:87]
+  - id: cal.1961-01-06.rules
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: rules
+    c: 'CQ: three days after the opening, with no vote taken, the Rule XXII issue is still in doubt.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 3. Check: the day.'
+    tags: [congress:87]
+  - id: cal.1961-01-06.rules-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: rules
+    c: 'CQ: the smooth opening belies the liberal-led fight to change the Rules Committee. Despite signs early in the week, Democratic leaders stay publicly silent; at week''s end maneuvering goes on behind the scenes, with much speculation. The parties traditionally do not interfere in each other''s committee choices; whether Republicans will join Southerners against a change is open.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Check: the day.'
+    tags: [congress:87]
+  - id: cal.1961-01-06.rules-3
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: rules
+    c: 'Press reports: Rayburn has settled on replacing Colmer, who openly opposed the Kennedy-Johnson ticket, with a less conservative Democrat, Howard Smith having rejected enlarging the committee from 12 to 15 (ten Democrats, five Republicans). It needs the Committee on Committees, the caucus and then the House. Another possibility, a nine-to-three ratio in place of eight to four, needs Halleck''s unlikely agreement.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Rayburn, Colmer, Smith, Halleck. Check: the day.'
+    tags: [name:rayburn-sam, name:colmer-william-m, name:smith-howard-w, name:halleck-charles-a, congress:87]
+  - id: cal.1961-01-06.rules-4
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: rules
+    c: 'CQ: re-adopting the old rules appears to end a bypass of the Rules Committee as the main remedy; any change in the rules, or a resolution to enlarge the committee, now needs unanimous consent, a two-thirds suspension or Rules'' own clearance, unlikely at week''s end. Some Southerners think the threat to remove Colmer is a club to win Smith and Colmer to Rayburn''s enlargement.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 4. Names: Colmer, Smith, Rayburn. Check: the day.'
+    tags: [name:colmer-william-m, name:smith-howard-w, name:rayburn-sam, congress:87]
+  - id: cal.1961-01-06.congress-4
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: congress
+    c: 'CQ on the 87th Congress: with the Senate 65–35 and the House 262–174, the stage is set for early welfare measures, but Eisenhower''s legacy, rising unemployment, the payments crisis and a tight budget, will restrict the new Administration.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 5. Names: Eisenhower. Check: the day.'
+    tags: [name:eisenhower-dwight-d, congress:87]
+  - id: cal.1961-01-06.economy
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: economy
+    also: [jobs-and-wages]
+    c: 'CQ''s indicators of recession: industrial production down from 110 in July to 105 in November; plant and equipment outlays falling from a $36.3 billion annual rate to an expected $34.9 billion; unemployment up 450,000 to 4 million, 6.3 percent, above 6 percent in 51 of 150 major labor areas, chiefly from cutbacks in durables, and expected to pass 5 million by February.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 5. Check: the day.'
+  - id: cal.1961-01-06.economy-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: economy
+    c: 'The incoming Administration is weighing pump-priming: faster highway and military procurement spending, easier mortgage credit and, last, tax cuts; CQ finds any of these almost sure to bring a fiscal 1961 deficit and to complicate stemming the gold outflow.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 5. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.economy-gold
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: economy-gold
+    c: 'CQ: confidence in the dollar wavers. The payments deficit passes $3 billion for a third year ($3.5 billion in 1958, $3.8 billion in 1959, a $4.1 billion rate in 1960''s third quarter) despite a trade surplus near $5 billion; almost $5 billion of gold lost in three years, the stock under $18 billion for the first time in 20 years, no end in sight.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 5. Check: the day.'
+  - id: cal.1961-01-06.economy-gold-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: economy-gold
+    c: 'CQ: pledged to more economic aid, a strong defense and liberal trade, the new Administration cannot lightly cut commitments abroad, the only quick cure; antidotes to recession, deficits and lower interest, threaten confidence in the dollar.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 5. Check: the day.'
+  - id: cal.1961-01-06.economy-3
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: economy
+    c: 'CQ: Eisenhower''s fiscal 1962 budget, due early in January, is expected near $82 billion with a small surplus and little room to cut; the fiscal 1961 surplus, projected at $4.2 billion a year ago and revised to $1.1 billion in October, is in doubt. Spending is likely to run higher under Kennedy''s program; the odds of a deficit are high.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 5. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1961-01-06.school-aid-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: school-aid
+    c: 'CQ: school construction and teachers'' salary grants lead Kennedy''s education agenda; the education committees may approve large construction grants, salary funds are uncertain, and a grant program is almost certain to pass in 1961. In 1960 the Senate passed such a bill, the House one for construction only, and Rules refused a conference.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.jobs-and-wages
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: jobs-and-wages
+    c: 'CQ: the Douglas committee''s report should bring early Banking and Currency approval of a bill on the lines of those before; enactment in 1961 appears assured.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Names: Douglas. Check: the day.'
+    tags: [name:douglas-paul-h]
+  - id: cal.1961-01-06.cities-and-housing
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: cities-and-housing
+    also: [economy]
+    c: 'CQ: an omnibus housing bill is certain in 1961; the new President may also ask an emergency measure to speed home building, with a lower FHA interest rate and larger FNMA mortgage purchases under discussion.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Check: the day.'
+  - id: cal.1961-01-06.medicare
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: medicare
+    c: CQ rates fairly good the chances of medical care for the aged through Social Security in 1961, financed by payroll taxes of a further quarter percent each on employers and employees; Ways and Means is reported ready to clear a bill the Administration can accept.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Check: the day.'
+    tags: [ok:name-untagged]
+  - id: cal.1961-01-06.jobs-and-wages-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: jobs-and-wages
+    c: 'CQ: the minimum-wage rise to $1.25, covering 4 million more, faces wide business opposition, especially in the South; what passes will likely fall short of what Kennedy and the AFL-CIO want.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.jobs-and-wages-3
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: jobs-and-wages
+    c: The incoming Administration is reported considering asking a new temporary unemployment compensation program like 1958's, which advanced $665 million to the States to lengthen benefits; early passage would all but ensure a fiscal 1961 deficit.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Check: the day.'
+  - id: cal.1961-01-06.defense
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: defense
+    c: 'Eisenhower''s fiscal 1962 budget is reported to ask $41.9 billion in new defense appropriations and estimate $42.9 billion in spending, both above 1961. CQ: Kennedy will likely revise the estimates, probably upward; passage before mid-year is unlikely, since from 1961 aircraft, missile and ship procurement needs prior authorization.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1961-01-06.defense-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: defense
+    c: 'CQ: a new defense reorganization law in 1961 appears doubtful; Kennedy is expected to use the 1958 authority to reorganize for efficiency.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.space
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: space
+    c: 'CQ: NASA spending should rise from $700 million in fiscal 1961 to $1 billion or more in 1962; the chief issue is reorganizing the civil and military halves. Johnson, as Vice President, is expected to have a major voice; the Air Force campaigns for a larger role at NASA''s expense, prospects obscure. In 1960 the Senate did not act on a House-passed bill sharpening the division, largely on Johnson''s objections.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 6. Names: Johnson. Check: the day.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1961-01-06.europe-and-the-alliance
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: europe-and-the-alliance
+    c: 'CQ: Kennedy has yet to take up or reject Eisenhower''s proposal of an independent NATO nuclear striking force, Polaris submarines put under NATO command; it would almost certainly need the Atomic Energy Act of 1954 amended and would complicate resuming disarmament talks with the Soviets.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Kennedy, Eisenhower. Check: the day.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1961-01-06.testing
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: testing
+    c: 'CQ: whether the Senate will be asked to ratify a U.S.-British-Soviet test ban in 1961 is open; Kennedy called for "one last try" at Geneva, but State, Defense and the AEC are divided, and failure in 1961 would raise pressure to resume underground testing.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f, ok:fields-place]
+  - id: cal.1961-01-06.foreign-aid
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: foreign-aid
+    c: 'CQ: all of Mutual Security but military aid needs new authorization in 1961; Kennedy will likely ask long-term financing and more for the Development Loan Fund, perhaps at the expense of military aid and defense support; Congress will also be asked for part of the $500 million authorized for Latin America and $60 million more for the International Development Association.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.trade-3
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: trade
+    also: [cuba, latin-america-dominican-republic]
+    c: 'CQ: Congress is expected to extend the Sugar Act and the President''s authority over Cuba''s quota before Mar. 31; whether Kennedy will renew the request to cut the Dominican Republic''s quota is open. No sugar is to come from Cuba in the first quarter. In 1960 Congress let Eisenhower cut Cuba''s quota, extended the Act only to Mar. 31, 1961, and did not grant his later request on the Dominican quota.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Kennedy, Eisenhower. Check: the day.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1961-01-06.trade-4
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: trade
+    c: 'CQ: the OECD treaty of Dec. 14 needs Senate ratification; no new tariff law is expected, but Congress is primed to challenge concessions in the coming GATT round, and industry pressure for protection could bring early action on trade adjustment aid.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Check: the day.'
+  - id: cal.1961-01-06.peace-corps
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: peace-corps
+    c: 'CQ: a Peace Corps of young Americans for work abroad, endorsed by Kennedy in the campaign, has much support among educators and students and has all but eclipsed the Senate''s 1959 Youth Conservation Corps; with government or private sponsorship in dispute, action in 1961 is uncertain.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.united-nations-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: united-nations
+    c: 'CQ: repeal of the Connally reservation on the World Court, proposed by Eisenhower and backed by the Democratic platform and the American Bar Association, was put off by Senate Foreign Relations in 1960; opponents ready repeal conditional on changes in the Court''s status; whether Kennedy presses it is uncertain.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1961-01-06.foreign-aid-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: foreign-aid
+    also: [economy]
+    c: 'CQ: the outlook is cloudy for reviving tax incentives for investment in underdeveloped countries, passed by the House but rejected by Senate Finance in 1960; Gore has called for repealing the foreign tax credit and the Western Hemisphere trade corporations'' 14-point reduction.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Names: Gore. Check: the day.'
+    tags: [name:gore-albert-sr]
+  - id: cal.1961-01-06.congress-5
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: congress
+    also: [program]
+    c: 'Laws to expire in 1961 unless extended, as CQ lists them: the Sugar Act and higher milk supports, Mar. 31; Mutual Security, the corporation and excise rates, the $8 billion debt-limit rise, impacted-area school grants, water pollution and airport grants, June 30; the added cent of gas tax, July 1; FHA home-improvement insurance, urban renewal and related housing powers, Oct. 1; the Civil Rights Commission, Nov. 8; P.L. 480 titles I and II, Dec. 31.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 7. Check: the day.'
+  - id: cal.1961-01-06.farm
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: farm
+    c: 'CQ: there is a fair chance that neither Kennedy nor Congress takes on the farm problem head-on in 1961, leaving major bills to 1962 for farm credit, REA and larger P.L. 480 surplus exports; too early to predict.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.civil-rights-bill
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: civil-rights-bill
+    c: 'CQ: Congress will more likely hold civil-rights bills to hearings in 1961, floor fights waiting for 1962, since Kennedy needs Southern votes for welfare measures and Justice can enforce existing law without a new struggle; an extension of the Civil Rights Commission may be asked.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.transportation
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: transportation
+    c: 'CQ: Congress took no action in 1960 to save the highway program from bankruptcy, pending Commerce studies due in January, expected to find higher user taxes needed; with the added cent of gas tax ending July 1, a new financing plan is expected in 1961.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Check: the day.'
+  - id: cal.1961-01-06.economy-4
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: economy
+    c: 'CQ: tax revision in 1961 is a large question; a major rewrite of the 1954 code would bring fights over depreciation, which business wants eased, and the dividend credit and depletion allowance, which liberals, Kennedy among them, want closed; revision may be put off.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.economy-debt-limit
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: economy-debt-limit
+    c: 'CQ: Congress will be asked to lift the debt ceiling, which falls back to $285 billion July 1, likely by another temporary rise, perhaps to $295 billion; the 4.25 percent ceiling on bond interest, which Eisenhower failed to remove in 1960, is unlikely to be pressed, though Congress and Dillon may differ on debt management.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Eisenhower, Dillon. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:dillon-c-douglas]
+  - id: cal.1961-01-06.jobs-and-wages-4
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: jobs-and-wages
+    c: 'CQ: Kennedy, long for federal minimum standards in unemployment pay, 39 weeks and wider coverage, may ask them in 1961, alone or with a temporary program, against strong opposition to higher employer payroll taxes; he may defer it to 1962.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-01-06.cities-and-housing-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: cities-and-housing
+    c: 'CQ: the cities look to the new Administration for a Cabinet Department of Urban Affairs, with growing support, for renewal of urban renewal, airport and water-pollution grants, and for the $100 million mass-transit loan fund the Senate passed in 1960.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Check: the day.'
+  - id: cal.1961-01-06.program
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: program
+    c: 'CQ: many of Landis''s proposals need new law and Congress is doubtful to give the President a free hand; with 10 of 38 seats on the CAB, FCC, FPC, FTC, ICC and SEC to fill, Kennedy is placed to bring the agencies under closer White House control.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Landis, Kennedy. Check: the day.'
+    tags: [name:landis-james-m, name:kennedy-john-f]
+  - id: cal.1961-01-06.court
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: court
+    c: 'CQ: Eisenhower''s drive for new federal judgeships stalled in 1960 on the prospect of a Democratic President''s filling them; Kennedy should have no trouble getting 25 or more created in 1961, choice patronage.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1961-01-06.electoral-college
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: electoral-college
+    c: 'CQ: the hairline popular plurality in November spurs demands to reform the electoral system, with shorter campaigns and a national primary; Congress is doubtful to take them up in 1961, but the pressure should grow.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Check: the day.'
+  - id: cal.1961-01-06.program-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: program
+    c: 'CQ: Democrats who ignored Eisenhower''s repeated requests for a $555 million postal-rate rise may get one from Kennedy, headed for long dispute over the classes of mail; business uniformly opposes higher rates on publications and direct mail.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 8. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1961-01-06.cuba-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: cuba
+    c: 'On the break with Cuba, Fulbright, Senate Foreign Relations chairman, and other Members support Eisenhower; Rep. Henry Reuss (D Wis.) dissents: the United States has played into Castro''s hands and let him "get our goat."'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 9. Names: Fulbright, Eisenhower, Reuss, Castro. Check: the day.'
+    tags: [name:fulbright-j-william, name:eisenhower-dwight-d, name:reuss-henry-s, name:castro-fidel]
+  - id: cal.1961-01-06.congress-6
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: congress
+    c: 'CQ: a 21-seat Republican House gain and Senate vacancies from deaths, retirements and defeats force a large committee reorganization, most drastic in the House (262–174, one seat in doubt, against 280–152 and five vacancies at adjournment); Senate party ratios are unlikely to shift much.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 10. Check: the day.'
+    tags: [congress:87]
+  - id: cal.1961-01-06.congress-7
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: congress
+    c: 'CQ on chairmanships: Kerr is expected to take Aeronautical and Space Sciences from Johnson, Anderson Interior from James Murray; Mansfield is likely to head Rules and Administration in Hennings''s place, or, if too busy, B. Everett Jordan; in the House only Education and Labor changes, from Barden, who did not run again, to Powell.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 11. Names: Kerr, Johnson, Anderson, Murray, Mansfield, Hennings, Jordan, Barden, Powell. Check: the day.'
+    tags: [name:kerr-robert-s, name:johnson-lyndon-b, name:anderson-clinton-p, name:james-e-murray, name:mansfield-mike, name:hennings-thomas-c-jr, name:jordan-benjamin-e, name:graham-a-barden, name:powell-adam-clayton-jr, congress:87]
+  - id: cal.1961-01-06.congress-8
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: congress
+    c: 'House Democrats'' informal formula, as CQ gives it: no other committee for a member of Appropriations, Ways and Means or Rules; else at most one committee in each of a group of ten and a group of seven.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 11. Check: the day.'
+    tags: [congress:87, ok:name-untagged]
+  - id: cal.1961-01-06.state-legislatures
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: state-legislatures
+    also: [governors, elections-1960]
+    c: 'CQ''s line-up of legislatures and governors as 1961 opens: party control changed in the 1960 election in 13 governorships (Del., Ill., Ind., Neb., N.D., R.I., W.Va. to Democrats; Iowa, Kan., Mass., Minn., N.M., S.D. to Republicans), in six senates (Idaho, Ind., Ohio, Pa., S.D., Utah) and in nine lower houses (Conn., Idaho, Ill., Ind., Mich., Mont., Ohio, Wis., Wyo.).'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20. CQ counts the legislative seats from preliminary returns and carry-overs, subject to recounts and challenges; Minnesota''s legislature is elected without party labels (Conservatives 45, Liberals 22 in the Senate; Liberals 72, Conservatives 59 in the House); Pennsylvania''s Senate is tied 25 to 25, the Democratic lieutenant governor voting on organization. Check: the day.'
+  - id: cal.1961-01-06.elections-1960-count
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: elections-1960-count
+    also: [elections-1960]
+    c: A correction in Wyoming's official count cuts Nixon to 77,451 from 77,551; CQ's national totals become Kennedy 34,221,531, Nixon 34,108,374.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Nixon, Kennedy. Check: the day.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, state:wy]
+  - id: cal.1961-01-06.specials
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: specials
+    also: [elections-1961, congress]
+    c: 'Texas''s special election for Johnson''s Senate seat: Blakley, its interim holder, Rep. Jim Wright, state Sen. Henry Gonzalez, Maury Maverick and John Tower, who lost to Johnson in 1960, have announced; Blakley, a Presbyterian, is a wealthy Dallas attorney and businessman with oil and real estate. Gov. Daniel must call it within 60 to 90 days, with a runoff 30 days later if no one has a majority.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Johnson, Blakley, Wright, Gonzalez, Maverick, Tower, Daniel. Check: the day.'
+    tags: [name:johnson-lyndon-b, name:blakley-william-a, name:wright-jim, name:gonzalez-henry-b, name:maury-maverick, name:tower-john-g, name:daniel-price, state:tx, ok:fields-place]
+  - id: cal.1961-01-06.elections-1962
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: elections-1962
+    also: [specials]
+    c: Hickey has not announced whether he will run at the November 1962 special election for the rest of the term, which runs through 1962.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 22. Names: Hickey. Check: the day.'
+    tags: [name:hickey-john-j, state:wy]
+  - id: cal.1961-01-06.congress-2
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: congress
+    also: [democratic-party]
+    c: 'CQ on Mansfield, now majority leader: a quiet-spoken, moderate liberal; expected to push early for his five programs and, from all signs, to keep giving freshmen a major committee; a frequent speaker on foreign affairs, a strong supporter of foreign aid and the United Nations, favoring extension of reciprocal trade; vice chairman of the Democratic National Committee since 1956; on Foreign Relations, chairing its State Department organization subcommittee, and on Rules and Administration. Catholic; married, with one daughter; lives in Missoula.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23. Names: Mansfield. Check: the day.'
+    tags: [name:mansfield-mike]
+  - id: cal.1961-01-06.congress-3
+    when: By Jan. 6
+    date: '1961-01-06'
+    thread: congress
+    also: [democratic-party]
+    c: 'CQ''s voting studies for Mansfield and Johnson while both sat in the Senate: Mansfield tended to vote more often with the Democratic majority against the Republican, to back the President less and oppose him more, and to back the Republican-Southern Democratic coalition less; on a larger federal role in the 86th Congress they matched.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23, 24. CQ''s table gives both Senators'' participation, party, President, coalition and federal-role scores, 83rd to 86th Congresses (24). Names: Mansfield, Johnson. Check: the day.'
+    tags: [name:mansfield-mike, name:johnson-lyndon-b, scores:1961-01-06]
   - id: cal.1961-01-07.cuba
     when: Jan. 7
     date: '1961-01-07'
@@ -4445,8 +5129,15 @@ entries:
     place: dallas
     thread: economy
     c: The National Swimming Pool Institute is to hold its fourth annual convention and exposition at Dallas, Jan. 7–10.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [state:tx, city:dallas]
+  - id: cal.1961-01-07.farm
+    when: Jan. 7–8
+    date: '1961-01-07'
+    place: new-orleans
+    thread: farm
+    c: The Agriculture Department's Farmer Cooperative Service is to hold its fifth national conference on fruit and vegetable bargaining cooperatives, at the Jung Hotel, New Orleans.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
   - id: cal.1961-01-08.opinion
     when: Jan. 8
     date: '1961-01-08'
@@ -4626,7 +5317,7 @@ entries:
     place: fort-lauderdale
     thread: economy
     c: The National Preservers Association is to hold its annual convention, Fort Lauderdale, Fla.{1} It is set for the Galt Ocean Mile Hotel.{2}
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     src:
       c: be309fdc
       rows:
@@ -4634,7 +5325,18 @@ entries:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 2'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1, 2'
     tags: [state:fl, city:fort-lauderdale]
+  - id: cal.1961-01-08.republican-party
+    when: Jan. 8–9
+    date: '1961-01-08'
+    place: washington
+    thread: republican-party
+    perhaps:
+      - cal.1961-01-06.republican-party
+    c: Thruston Morton is to confer with Republican National Committee members, at their Washington meeting, on when to resign as chairman.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. CQ gives the meeting as Jan. 8-9. Names: Thruston Morton. Check: that it took place as announced.'
+    tags: [name:morton-thruston-b, ok:fields-time]
   - id: cal.1961-01-09.desegregation-schools-uga
     when: Jan. 9
     date: '1961-01-09'
@@ -5226,7 +5928,7 @@ entries:
     place: washington
     thread: medicare
     c: A White House Conference on Aging is to meet at Washington, expected to recommend research and action for older people.{1}
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, 23. [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, 2014-2015 (the plan of the conference). Check: that it met on those days.'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, 23. [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, 2014-2015 (the plan of the conference). [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it met on those days.'
     src:
       c: c2592f48
       rows:
@@ -5236,6 +5938,7 @@ entries:
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: date'
         - 'w.cq-weekly-report Dec. 30, 1960, 2014-2015: date'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1'
   - id: cal.1961-01-09.republican-party
     when: Jan. 9
     date: '1961-01-09'
@@ -5288,13 +5991,14 @@ entries:
     thread: consumers
     also: [economy]
     c: CQ lists for these days the Northwest Canners and Freezers in Portland.{1} The annual meeting of the Northwest Canners and Freezers Association is set for the Multnomah Hotel.{2}
-    n: '[[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced. Check: CQ, Dec. 16, 1960, ii, prints the hotel ''Multonomah''.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced. Check: CQ, Dec. 16, 1960, ii, prints the hotel ''Multonomah''.'
     src:
       c: 0aad54fa
       rows:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 2'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1, 2'
     tags: [state:or, city:portland]
   - id: cal.1961-01-09.berlin-and-vienna-11
     when: Jan. 9
@@ -5329,7 +6033,7 @@ entries:
     place: new-orleans
     thread: farm
     c: The National Council of Farmer Cooperatives is to hold its annual meeting at the Jung Hotel, New Orleans, Jan. 9–12.
-    n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [state:la]
   - id: cal.1961-01-09.economy
     when: Jan. 9–12
@@ -5337,7 +6041,7 @@ entries:
     place: new-york-city
     thread: economy
     c: The National Retail Merchants Association is to hold its 50th annual convention at the Statler Hotel, New York, Jan. 9–12.
-    n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [state:ny]
   - id: cal.1961-01-10.legislatures
     when: Jan. 10
@@ -6123,7 +6827,7 @@ entries:
     place: washington
     thread: labor
     c: The Senate Government Operations Investigations Subcommittee is to hold hearings on control of Teamsters in New York City.
-    n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. See [[cal.1960-12-12.labor]]. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. See [[cal.1960-12-12.labor]]. Check: that it took place as announced.'
   - id: cal.1961-01-11.rules
     when: Jan. 11
     date: '1961-01-11'
@@ -7430,7 +8134,7 @@ entries:
     place: fort-lauderdale
     thread: economy
     c: The Association of Food Distributors is to hold its annual convention, Fort Lauderdale, Fla.{1} It is set for the Galt Ocean Mile Hotel.{2}
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     src:
       c: f1141865
       rows:
@@ -7438,6 +8142,7 @@ entries:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 2'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1, 2'
     tags: [state:fl, city:fort-lauderdale]
   - id: cal.1961-01-13.desegregation-schools-uga
     when: Jan. 13–16
@@ -10446,6 +11151,14 @@ entries:
     c: De Gaulle talks with President Houphouët-Boigny of Côte d'Ivoire at the Élysée, Jan. 17-23.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology). Names: de Gaulle, Houphouët-Boigny.'
     tags: [name:de-gaulle-charles, name:houphouet-boigny-felix, ok:name-untagged]
+  - id: cal.1961-01-17.governors
+    when: Jan. 17
+    date: '1961-01-17'
+    place: delaware
+    thread: governors
+    c: Gov.-elect Carvel (D Del.) is to be inaugurated, succeeding Buckson.
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20. Names: Carvel, Buckson. Check: that it took place as announced.'
+    tags: [name:carvel-elbert-n, name:davis-p-buckson, state:de, ok:fields-time]
   - id: cal.1961-01-18.economy
     when: Jan. 18
     date: '1961-01-18'
@@ -12139,8 +12852,16 @@ entries:
     place: chicago
     thread: transportation
     c: The Transportation Association of America is to hold a national transportation institute at the Conrad Hilton, Chicago.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [state:il, city:chicago]
+  - id: cal.1961-01-18.transition-and-staff-11
+    when: Jan. 18
+    date: '1961-01-18'
+    place: washington
+    thread: transition-and-staff
+    c: 'Inaugural program, as listed: reception for distinguished ladies at the National Gallery of Art, 3–6 p.m.; reception for Vice President-elect and Mrs. Johnson at the Statler-Hilton, 6–8 p.m.; Young Democrats'' reception and dance at the Mayflower Hotel, 8 p.m.–1 a.m.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. Names: Johnson. Check: that it took place as announced.'
+    tags: [name:johnson-lyndon-b, ok:fields-time]
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -12979,6 +13700,14 @@ entries:
     c: 'Kennedy, as President-elect, on the eve of his inauguration, as the press reports: the world must know the United States will fight for Berlin and never let the city come under communist influence; in standing for Berlin''s freedom it defends that of Paris and New York.'
     n: '[[w.aapd-1961]], no. 56, 243 n.33 (General-Anzeiger, Jan. 20: "Kennedy: Wir kämpfen um Berlin"). Names: Kennedy. Check: the words and where they were said.'
     tags: [name:kennedy-john-f, ok:fields-place]
+  - id: cal.1961-01-19.transition-and-staff-6
+    when: Jan. 19
+    date: '1961-01-19'
+    place: washington
+    thread: transition-and-staff
+    c: 'Inaugural program, as listed: Governors'' reception at the Sheraton Park Hotel, 3–6 p.m.; Inaugural Concert at Constitution Hall, 8:15 p.m.; Democratic Gala at the National Guard Armory, 8:45 p.m., $100 tickets against the Democratic National Committee''s campaign deficit.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
+    tags: [ok:fields-time]
   - id: cal.1961-01-20.transition-and-staff
     when: Jan. 20
     date: '1961-01-20'
@@ -13889,13 +14618,32 @@ entries:
         - 'w.gaulle-discours-et-messages-3 322 n.1: 1, 2'
     gloss: 'The editors (1970): the campaign for a "truly presidential" regime seems aimed at loosening the limits set in 1958 on members'' right of initiative ([[w.gaulle-discours-et-messages-3]], 322 n.1).'
     tags: [name:debre-michel, name:reynaud-paul, name:charles-hernu]
+  - id: cal.1961-01-20.transition-and-staff-7
+    when: Jan. 20
+    date: '1961-01-20'
+    place: washington
+    thread: transition-and-staff
+    c: 'Inaugural program, as listed: swearing-in and inaugural address at noon, East Front of the Capitol; parade on Pennsylvania Avenue, 2 p.m.; balls at the National Guard Armory, Mayflower and Sheraton Park, 9 p.m.–2 a.m.'
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
+    tags: [ok:fields-time]
   - id: cal.1961-01-21.governors-ct
     when: Jan. 21
     date: '1961-01-21'
     place: connecticut
     thread: governors
-    c: Connecticut. Ribicoff resigns as governor to be Secretary of Health, Education, and Welfare; Dempsey, the lieutenant governor, succeeds him.
-    n: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961); Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63). [Wikipedia, "John N. Dempsey"](https://en.wikipedia.org/wiki/John_N._Dempsey). To check: [[w.peirce-new-england-states]]. See [[cal.1961-01-20.transition-and-staff]]. Names: Ribicoff, Dempsey. Check: the page.'
+    c: Connecticut.{2} Ribicoff resigns as governor to be Secretary of Health, Education, and Welfare;{3} Dempsey, the lieutenant governor, succeeds him.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961); Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63). [Wikipedia, "John N. Dempsey"](https://en.wikipedia.org/wiki/John_N._Dempsey). [[w.cq-weekly-report]], Jan. 6, 1961, 20 (the resignation set for Jan. 21, Dempsey to complete the term). To check: [[w.peirce-new-england-states]]. See [[cal.1961-01-20.transition-and-staff]]. Names: Ribicoff, Dempsey. Check: the page.'
+    src:
+      c: 5000cd77
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf: 2, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63: 2, 3, 4'
+        - 'https://en.wikipedia.org/wiki/John_N._Dempsey: 2, 3, 4'
+        - 'w.cq-weekly-report Jan. 6, 1961, 20: 3'
     tags: [state:ct, name:ribicoff-abraham, name:dempsey-john-n, a:place:connecticut]
     time_range:
       - 1961-01-21T14:00Z
@@ -14442,6 +15190,19 @@ entries:
     c: 'De Gaulle to Courcel: Quebec''s project of a general agency in Paris very interesting, and France would be quite wrong to discourage it; French Canada has a very special character toward France, and closer relations with Quebec matter in culture, economy and mind; that they might displease Ottawa cannot turn France from them, and it is for Ottawa, if it sees fit, to stop Quebec.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 26. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Courcel. Check: the place.'
     tags: [name:de-gaulle-charles, name:de-courcel-geoffrey-chodron]
+  - id: cal.1961-01-21.democratic-party-2
+    when: Jan. 21
+    date: '1961-01-21'
+    place: washington
+    thread: democratic-party
+    c: The Democratic National Committee is to meet at the Mayflower Hotel, Washington, and choose its chairman.{1} Sen. Jackson is due to resign as national chairman there, and the Committee is expected to elect John M. Bailey, Connecticut's State chairman.{2}
+    n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. [[w.cq-weekly-report]], Jan. 6, 1961, 21. Check: that it took place as announced. Names: Jackson, Bailey.'
+    src:
+      c: 0da70174
+      rows:
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1'
+        - 'w.cq-weekly-report Jan. 6, 1961, 21: 2'
+    tags: [name:jackson-henry-m, name:john-m-bailey]
   - id: cal.1961-01-22.opinion
     when: Jan. 22
     date: '1961-01-22'
@@ -15314,7 +16075,7 @@ entries:
     place: chicago
     thread: farm
     c: The National Canners Association and Canning Machinery and Supplies Association are to hold their 54th annual conventions, Chicago.{1} They are set for the Conrad Hilton.{2}
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     src:
       c: 50ab6acf
       rows:
@@ -15322,6 +16083,7 @@ entries:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 2'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1, 2'
     tags: [state:il, city:chicago]
   - id: cal.1961-01-23.economy
     when: Jan. 23–26
@@ -15331,7 +16093,7 @@ entries:
       - chicago
     thread: economy
     c: The Industrial Heating Equipment Association is to hold its winter meeting at the Dearborn Inn, Dearborn, Michigan, Jan. 23–24; the Annual Plant Maintenance and Engineering Show is to be held at the International Amphitheatre, Chicago, Jan. 23–26.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that they took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that they took place as announced.'
     tags: [state:mi, city:dearborn, state:il, city:chicago]
   - id: cal.1961-01-24.states-and-cities-us
     when: Jan. 24
@@ -17250,7 +18012,7 @@ entries:
     place: salt-lake-city
     thread: farm
     c: The American National Cattlemen's Association is to hold its 64th annual convention, Salt Lake City.{1} It is set for the Hotel Utah.{2}
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, ii. CQ''s list of events ahead. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     src:
       c: da69fb86
       rows:
@@ -17258,6 +18020,7 @@ entries:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 2'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1, 2'
     tags: [state:ut, city:salt-lake-city]
   - id: cal.1961-01-26.economy
     when: Jan. 26
@@ -19626,13 +20389,14 @@ entries:
     thread: consumers
     also: [economy]
     c: CQ lists for these days the Super Market Institute in Miami Beach.{1} The Institute's mid-year conference is set for the Americana Hotel.{2}
-    n: '[[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     src:
       c: a8fa2a9c
       rows:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 2'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Jan. 6, 1961, ii: 1, 2'
     tags: [state:fl, city:miami-beach]
   - id: cal.1961-01-29.cities-and-housing
     when: Jan. 29–Feb. 2
@@ -19640,7 +20404,7 @@ entries:
     place: chicago
     thread: cities-and-housing
     c: The National Association of Home Builders is to hold its annual convention and exposition at the Exposition Center, Chicago, Jan. 29–Feb. 2.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [state:il, city:chicago]
   - id: cal.1961-01-30.program
     when: Jan. 30
@@ -20353,7 +21117,7 @@ entries:
     place: detroit
     thread: economy
     c: The National Concrete Masonry Association is to hold its annual convention and concrete industries exposition at Cobo Hall, Detroit, Jan. 30–Feb. 2.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [state:mi, city:detroit]
   - id: cal.1961-01-31.georgia-ga
     when: Jan. 31
@@ -20455,7 +21219,7 @@ entries:
     thread: republican-party-congress
     also: [rules, civil-rights-the-executive]
     c: 'Seven moderate House Republicans, Curtis of Missouri at their head, against Halleck''s arrangement with the Southern Democrats: "We repudiate any suggestion of a coalition of Southern Democrats ... based on opposition either to civil rights or to other constructive legislation";{1} it would give the party "an image which has consistently been rejected by the Republican Party and by the American people." The "Saintly Seven" bring other Republicans to vote to enlarge the Rules Committee.{2}'
-    n: '[[w.kabaservice-rule-and-ruin]], 43, 56. Check the day. To check: National Committee for an Effective Congress, "Congressional Report," July 10, 1961 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34a); Charles P. Taft to George Hecht, Mar. 24, 1961, Charles P. Taft Papers, Library of Congress, box 209 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34b). See [[cal.1961-01-31.rules]]. Names: Curtis, Halleck.'
+    n: '[[w.kabaservice-rule-and-ruin]], 43, 56; [[w.cq-weekly-report]], Jan. 6, 1961, 4. Check the day. To check: National Committee for an Effective Congress, "Congressional Report," July 10, 1961 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34a); Charles P. Taft to George Hecht, Mar. 24, 1961, Charles P. Taft Papers, Library of Congress, box 209 (cited by [[w.kabaservice-rule-and-ruin]], 43 n.34b). See [[cal.1961-01-31.rules]]. Names: Curtis, Halleck.'
     src:
       c: 3643d5dd
       rows:
@@ -20463,6 +21227,7 @@ entries:
         - 'w.kabaservice-rule-and-ruin 56: 1'
         - 'via w.kabaservice-rule-and-ruin 43 n.34a: 1'
         - 'via w.kabaservice-rule-and-ruin 43 n.34b: 1'
+        - 'w.cq-weekly-report Jan. 6, 1961, 4: date'
     tags: [name:curtis-thomas-b, name:halleck-charles-a, a:place:missouri]
   - id: cal.1961-01.transition-and-staff-2
     when: Jan., late
