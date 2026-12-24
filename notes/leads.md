@@ -4929,3 +4929,15 @@ Undated in the book, for another source:
 - cal.1964-03-14.defense: the day in 1961 on which Kennedy continued Eisenhower's nuclear instructions is not given.
 - `cal.1961-01-18.intelligence-15` (NSCID 1 revised, XXXIII, doc. 196 n.3) and `cal.1961-01-18.intelligence-14` (NSCID 1 issued; unmerged patch frus-1966-09-4) may tell one unit: the merger of that patch to compare.
 - FRUS 1961-63, XI, docs. 352-353 (June 25-26, 1963): the Cuban note on overflights, the MiG 21 approaches, the Swiss message, the procedures agreed and State and INR's reading are untold beyond `cal.1963-06.cuba-3`.
+## FRUS 1961-63, the documents of Dec. 7-9, 1961 (frus-1961-12-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-3-sonnet.md)
+### National
+- Defense: the Bissell task force report, "Elements of U.S. Strategy To Deal with 'Wars of National Liberation'" (FRUS 1961–63, VIII, supplement), and the Special Group's memorandum on it, not found. cal.1961-12-08.defense.
+- Defense: McNamara to Kennedy, Dec. 7, and Kaysen's second memorandum of Dec. 9 on the fiscal 1963 budget (Kennedy Library, NSF). cal.1961-12.defense.
+- Intelligence: the marked attachment to Rusk's memorandum on covert funding of private organizations, not printed (XXV, doc. 94); what U. Alexis Johnson did with it.
+- Law of the sea: FRUS 1961–63, XXV, docs. 490, 494 and 496.
+### Foreign
+- West New Guinea: the meetings at State of Dec. 8, of which no other record was found (XXIII, doc. 207 n.3).
+- Katanga: the enclosure with the Defense Department's views on U.N. operations (XX, doc. 153 n.4).
+### Names
+- Santos, Aytona, Cruz, Nable and Press reports' Rodriguez and Romualdez are named by surname only (FRUS 1961-63, XXIII, doc. 362; cal.1961-12-09.philippines, -3, -4): their given names from a source of the span.
+- The U.S. Ambassador at the Malacanang farewell dinner of Dec. 7 is not named (cal.1961-12-07.philippines-4).
