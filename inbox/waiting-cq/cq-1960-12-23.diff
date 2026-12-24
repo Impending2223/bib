@@ -1,0 +1,1488 @@
+diff --git a/inbox/2026-12-23-cq-1960-12-23-sonnet.yaml b/inbox/2026-12-23-cq-1960-12-23-sonnet.yaml
+new file mode 100644
+index 000000000..cf8d9b2a1
+--- /dev/null
++++ b/inbox/2026-12-23-cq-1960-12-23-sonnet.yaml
+@@ -0,0 +1,1218 @@
++patch: cq-1960-12-23-sonnet
++by: cq-1960-12-23-sonnet (Sonnet reader; w.cq-weekly-report, Dec. 23, 1960, pp. 2-17 of the PDF), Dec. 23, 2026
++ops:
++- add:
++    entry:
++      id: cal.1961-01-10.labor
++      when: Jan. 10
++      date: '1961-01-10'
++      thread: labor
++      c: The Senate Government Operations Investigations Subcommittee is to hold hearings on control of Teamsters in New York City.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: washington
++- add:
++    entry:
++      id: cal.1961-01-07.economy
++      when: Jan. 7–10
++      date: '1961-01-07'
++      thread: economy
++      c: The National Swimming Pool Institute is to hold its 4th annual convention and exposition at Dallas, Jan. 7–10.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: dallas
++      tags:
++      - state:tx
++- add:
++    entry:
++      id: cal.1961-01-08.farm
++      when: Jan. 8–10
++      date: '1961-01-08'
++      thread: farm
++      c: The National Preservers Association is to hold its annual convention at the Galt Ocean Mile Hotel, Fort Lauderdale, Jan. 8–10.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:fl
++      - ok:fields-place
++      place: fort-lauderdale
++- add:
++    entry:
++      id: cal.1961-01-09.farm
++      when: Jan. 9–12
++      date: '1961-01-09'
++      thread: farm
++      c: The Northwest Canners and Freezers Association (Multnomah Hotel, Portland, Oregon, Jan. 9–10) and the National Council of Farmer Cooperatives (Jung Hotel, New Orleans, Jan. 9–12) are to hold annual meetings.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that they took place as announced.'
++      tags:
++      - state:or
++      - state:la
++      place:
++      - portland
++      - new-orleans
++- add:
++    entry:
++      id: cal.1961-01-09.economy
++      when: Jan. 9–12
++      date: '1961-01-09'
++      thread: economy
++      c: The National Retail Merchants Association is to hold its 50th annual convention at the Statler Hotel, New York, Jan. 9–12.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: new-york-city
++      tags:
++      - state:ny
++- add:
++    entry:
++      id: cal.1961-01-12.farm
++      when: Jan. 12–15
++      date: '1961-01-12'
++      thread: farm
++      c: The Association of Food Distributors is to hold its annual convention at the Galt Ocean Mile Hotel, Fort Lauderdale, Jan. 12–15.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:fl
++      - ok:fields-place
++      place: fort-lauderdale
++- add:
++    entry:
++      id: cal.1961-01-16.economy-2
++      when: Jan. 16–19
++      date: '1961-01-16'
++      thread: economy
++      c: The National Limestone Institute is to hold its 16th annual convention at the Statler Hilton, Washington, Jan. 16–19; Senator Francis Case (R, S.D.) is to speak.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Names: Case. Check: that it took place as announced.'
++      place: washington
++      tags:
++      - name:case-francis-h
++- add:
++    entry:
++      id: cal.1961-01-18.transportation
++      when: Jan. 18
++      date: '1961-01-18'
++      thread: transportation
++      c: The Transportation Association of America is to hold its national transportation institute at the Conrad Hilton, Chicago.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: chicago
++      tags:
++      - state:il
++- add:
++    entry:
++      id: cal.1961-01-23.economy
++      when: Jan. 23–26
++      date: '1961-01-23'
++      thread: economy
++      c: The Industrial Heating Equipment Association is to hold its winter meeting at the Dearborn Inn, Dearborn, Michigan, Jan. 23–24; the Annual Plant Maintenance and Engineering Show is to be held at the International Amphitheatre, Chicago, Jan. 23–26.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that they took place as announced.'
++      tags:
++      - state:mi
++      - state:il
++      place:
++      - dearborn
++      - chicago
++- add:
++    entry:
++      id: cal.1961-01-23.farm
++      when: Jan. 23–26
++      date: '1961-01-23'
++      thread: farm
++      c: The National Canners Association and the Canning Machinery and Supplies Association are to hold their 54th annual conventions at the Conrad Hilton, Chicago, Jan. 23–26.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that they took place as announced.'
++      place: chicago
++      tags:
++      - state:il
++- add:
++    entry:
++      id: cal.1961-01-25.farm
++      when: Jan. 25–28
++      date: '1961-01-25'
++      thread: farm
++      c: The American National Cattlemen's Association is to hold its 64th annual convention at the Hotel Utah, Salt Lake City, Jan. 25–28.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:ut
++      place: salt-lake-city
++- add:
++    entry:
++      id: cal.1961-01-29.cities-and-housing
++      when: Jan. 29–Feb. 2
++      date: '1961-01-29'
++      thread: cities-and-housing
++      c: The National Association of Home Builders is to hold its annual convention and exposition at the Exposition Center, Chicago, Jan. 29–Feb. 2.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: chicago
++      tags:
++      - state:il
++- add:
++    entry:
++      id: cal.1961-01-29.economy-4
++      when: Jan. 29–Feb. 1
++      date: '1961-01-29'
++      thread: economy
++      c: The Super Market Institute is to hold its mid-year conference at the Americana Hotel, Miami Beach, Jan. 29–Feb. 1.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:fl
++      place: miami-beach
++- add:
++    entry:
++      id: cal.1961-01-30.economy
++      when: Jan. 30–Feb. 2
++      date: '1961-01-30'
++      thread: economy
++      c: The National Concrete Masonry Association is to hold its annual convention and concrete industries exposition at Cobo Hall, Detroit, Jan. 30–Feb. 2.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: detroit
++      tags:
++      - state:mi
++- add:
++    entry:
++      id: cal.1961-02-02.farm
++      when: Feb. 2–3
++      date: '1961-02-02'
++      thread: farm
++      c: The National Canners Association is to hold a statistical quality control and instrumentation workshop for the food industry at Cornell University, Ithaca, New York, Feb. 2–3.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:ny
++      place: ithaca
++- add:
++    entry:
++      id: cal.1961-02-02.transportation
++      when: Feb. 2–3
++      date: '1961-02-02'
++      thread: transportation
++      c: The Private Truck Council of America is to hold its annual convention at the Sheraton Hotel, Dallas, Feb. 2–3.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: dallas
++      tags:
++      - state:tx
++- add:
++    entry:
++      id: cal.1961-02-09.economy
++      when: Feb. 9–11
++      date: '1961-02-09'
++      thread: economy
++      c: The Home Improvement Products Show (New York Coliseum, Feb. 9–11) and the Air-Conditioning and Refrigeration Wholesalers' annual convention (Chicago, Feb. 10–11) are to be held.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that they took place as announced.'
++      tags:
++      - state:ny
++      - state:il
++      place:
++      - new-york-city
++      - chicago
++- add:
++    entry:
++      id: cal.1961-02-13.school-aid-2
++      when: Feb. 13–14
++      date: '1961-02-13'
++      thread: school-aid
++      c: Protestants and Other Americans United for Separation of Church and State are to hold a national conference at the First Baptist Church, Portland, Oregon, Feb. 13–14.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:or
++      - ok:name-untagged
++      place: portland
++- add:
++    entry:
++      id: cal.1961-02-13.farm
++      when: Feb. 13–16
++      date: '1961-02-13'
++      thread: farm
++      c: The National Rural Electric Cooperative Association is to hold its annual meeting at the Adolphus Hotel, Dallas, Feb. 13–16.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: dallas
++      tags:
++      - state:tx
++- add:
++    entry:
++      id: cal.1961-02-21.transportation
++      when: Feb. 21–22
++      date: '1961-02-21'
++      thread: transportation
++      c: The Special Industrial Radio Service Association is to hold its 9th annual meeting at Bakersfield, California, Feb. 21–22.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      tags:
++      - state:ca
++      place: bakersfield
++- add:
++    entry:
++      id: cal.1961-03-05.farm
++      when: Mar. 5–8
++      date: '1961-03-05'
++      thread: farm
++      c: The National Association of Frozen Food Packers is to hold its 20th annual convention at Dallas, Mar. 5–8.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: dallas
++      tags:
++      - state:tx
++- add:
++    entry:
++      id: cal.1961-03-05.republican-party
++      when: Mar. 5–7
++      date: '1961-03-05'
++      thread: republican-party
++      c: The ninth annual Republican Women's Conference is to meet at the Sheraton Park Hotel, Washington, Mar. 5–7.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: washington
++- add:
++    entry:
++      id: cal.1961-03-06.labor
++      when: Mar. 6
++      date: '1961-03-06'
++      thread: labor
++      c: The Glass Bottle Blowers Association of the United States and Canada (AFL-CIO) is to meet in convention at the Statler Hilton, Los Angeles.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: los-angeles
++      tags:
++      - state:ca
++- add:
++    entry:
++      id: cal.1961-03-13.labor
++      when: Mar. 13–18
++      date: '1961-03-13'
++      thread: labor
++      c: The Hotel and Restaurant Employees and Bartenders International Union (AFL-CIO) is to meet in convention at the Sheraton Hotel, Philadelphia, Mar. 13–18.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, ii. Check: that it took place as announced.'
++      place: philadelphia
++      tags:
++      - state:pa
++- cite:
++    id: cal.1961-01-03.rules
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, ii'
++    'on': 87th Congress convenes.
++- cite:
++    id: cal.1961-01-06.elections-1960
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, ii'
++    'on': date
++- cite:
++    id: cal.1961-01-09.medicare
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, ii'
++    'on': date
++- cite:
++    id: cal.1961-01-20.transition-and-staff
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, ii'
++    'on': Inauguration.
++- cite:
++    id: cal.1961-01-06.republican-party
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, ii'
++    'on': date
++- check:
++    id: cal.1961-01-06.republican-party
++    text: 'Check: the days; CQ lists the meeting for Jan. 6–7 at the Sheraton Park Hotel.'
++- add:
++    entry:
++      id: cal.1960-12-23.conservation
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: water is the nation''s chief conservation problem; the United States uses about 250 billion gallons a day, about 600 billion by 1980, and the supply is not always in the right place at the right time. Rainfall averages 30 inches a year, one-tenth put to use (21 inches go back to the air, much after watering crops and forests; 9 run to the sea or ground, 3 of them used, 1 of those evaporating); underground supply gives a quarter of the water drawn. To meet needs for 20 to 40 years all federal programs will have to expand.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1979. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-2
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: Water experts hold that less must be lost to evaporation, transpiration and pollution and more stored, and that usable supply could rise 10 to 15 percent by artificial rainfall, desalting and forest management, and that watersheds offer more by capturing runoff; projects take 10 to 15 years or longer, so begin as soon as possible.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1979. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-3
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: Homes with running water use 20 to 80 gallons a day a person. Industry's use rose sharply in the past decade; by 1975 farms' per capita use is predicted at 821 gallons and industry's at 1,193, municipal staying near 150. Population is to grow about 90 million in 15 years, to 272.6 million, straining city water systems. A home's washbasin takes 5 gallons, a bath 25, a shower 5 a minute, a flush 4, a load of laundry 6, with air conditioners, disposals and dishwashers taking much more.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1979. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-4
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: irrigation and industry each take 46 percent of water used, public use 8. Western irrigated land grew from about 7 million acres in 1900 to 25 million in 1950 and 30.5 million in 1958, a tenth of the cropland; 91 percent of irrigated land is in 17 reclamation states, and only one-fifth has been developed with federal funds. The 17 are Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington and Wyoming. By water region in 1958, in millions of acres: Pacific Northwest 4.6, Central Pacific 7.1, South Pacific 0.8, Upper Missouri 6.8, Upper Rio Grande 1.65, Upper Arkansas and Red 1.6, Western Gulf 3.1.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1979. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-5
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: six industries take most industrial water, 94 percent of it for cooling; their intake, 7,694 billion gallons in 1954 and 9,807 billion in 1959, is expected to reach 21,662 billion in 1980 and 40,204 billion in 2000, iron and steel falling from first. Municipal use per person, 147 gallons a day in 1954, is expected at 152 by 2000.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1979–80. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-6
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: the federal government is deep in water work, chiefly through the Army Engineers, the Bureau of Reclamation and agencies such as TVA; it planned to spend over $1 billion in fiscal 1961. Federal multipurpose dams often revive the federal-state fight over federal jurisdiction on navigable waters and over state water rights on reserved lands.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960.conservation
++      when: '1960'
++      date: '1960'
++      thread: conservation
++      c: The 86th Congress passes three major water bills in 1960, one vetoed. In 1959–60 it considers but does not act on bills to reverse or amend the Appalachian Power and Pelton Dam rulings and give states back control, wholly or partly, of non-navigable streams; nor does it act in 1960 on bills for a joint committee on water, a presidential commission or both, to review programs yearly and recommend laws.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980.'
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-7
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: Eisenhower has said water programs should as far as possible be the states'', and has approved federal projects only beyond single states and in cooperation with them, like San Luis, rejecting programs such as the 1960 water pollution bill; the Democratic Congress has for six years urged stronger federal leadership.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1983. Names: Eisenhower. Check: the day.'
++      tags:
++      - name:eisenhower-dwight-d
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-8
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: The Senate Select Committee divides the country into 22 water resource regions built on river basins and holds the multipurpose dam the key to developing them; experts generally agree. Chairman Kerr has called the multipurpose dam the pillar of the national water program. Edward A. Ackerman, in a report for the committee, holds the multipurpose surface reservoir the basic unit and basin-wide regulation the primary federal objective.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980–81. Names: Kerr, Ackerman. Check: the day.'
++      also:
++      - congress
++      tags:
++      - name:edward-a-ackerman
++      - name:kerr-robert-s
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-09-15.conservation
++      when: Sept. 15
++      date: '1960-09-15'
++      thread: conservation
++      c: The committee is to find the future water needs of industry, farms, pollution control, wildlife, power and navigation. A spokesman of the Senate Select Committee on National Water Resources says its background work is done and it is writing the final report, on more than 30 special projects and hearings over 24 months, for release in January 1961; the committee, set up Apr. 28, 1959, nears the end of its two-year study and ends Jan. 31, 1961.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980–81.'
++      also:
++      - congress
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-9
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: An Interior Department report to the Senate committee divides the water problem into supply, variability, distribution, quality, pollution and floods, each to be solved in some degree. Supply is critical chiefly in the Southwest, where nearly a third of reclamation projects run and consumption is high; experts hold it needs more water brought by channeling and storage, weather modification or desalting. Rain averages over 20 inches from the East coast to mid-Plains, 10 to 20 westward to the Pacific, less than 10 in places, least in the desert Southwest and Nevada.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1981. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-10
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'Cloud seeding with silver iodide: the Weather Bureau, running the experimental program, has said several years of research are needed before it is a reliable way to add water. Scientists find over six times as much water crosses the country in the air as in its major rivers, about 99 percent of it ready to condense.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1981. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-11
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: variability (demand, chiefly irrigation''s, outrunning supply for short periods in the Great Plains and parts of the Southwest) calls for more storage; distribution is most critical in the West, where large rivers are rare, and big cities bring water long distances, New York 125 miles from Schoharie Creek, Los Angeles 250 miles from the Colorado. San Francisco draws on the Tuolumne 150 miles off, New York also 110 miles from the Delaware; the Mississippi, Colorado and Sacramento are the great natural carriers. Irrigation''s demand is seasonal, public use nearly constant but for hot weather, industry''s follows output.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1982. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-12
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'Water experts expect quality to be troublesome: rain, rocks, soil and estuaries, which cannot be controlled, and man-made pollution (sewage, infectious agents, chemicals, sediments, radioactivity, heat), chiefly where industry and people concentrate. Poor water is worst in the Great Plains, Southwest, Great Basin, lower Mississippi and the Carolina, Virginia and Maryland Piedmont. They name better water re-use as one way to control pollution. Natural faults: chemicals and sediment, worst in the West outside the Pacific Northwest, northern California and upper Colorado; sea water in estuaries, as on the Gulf and East coasts; hardness in most States west of the Mississippi.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1982. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-13
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: The Public Health Service estimates that about 6,000 municipal sewage treatment plants are needed to catch up, about $600 million a year to meet the need by 1965.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1982. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-14
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: floods have struck every part of the country but the Southwest; experts hold complete protection against the worst not feasible, since it costs too much and ties up flood plain. Control combines channel work, levees and reservoirs.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1983. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-06-03.conservation
++      when: June 3
++      date: '1960-06-03'
++      thread: conservation
++      c: 'Eisenhower signs the San Luis bill (PL 86-488): Interior is to build the San Luis dam and reservoir of the Central Valley Project, alone (about $290 million, 1 million acre-feet) or sharing cost with California ($500 million, federal share slightly over half, 2.1 million acre-feet shared equally, about 500,000 acres irrigable). Eisenhower: a "unique achievement in the field of water development and conservation".'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980–81. Signing words also: consistent with the Administration''s "philosophy of partnership and teamwork". CQ: the site was the only one available, the state also needing it for its Feather River project. Names: Eisenhower.'
++      tags:
++      - name:eisenhower-dwight-d
++      - state:ca
++- add:
++    entry:
++      id: cal.1960-09-06.conservation
++      when: Sept. 6
++      date: '1960-09-06'
++      thread: conservation
++      c: 'TVA begins its 21st dam: a 1,072-foot concrete crest, 72,000 kilowatts, 38 miles more navigation up the Clinch River and a 44-mile lake for storage and floods. CQ: TVA has built 20 dams in 20 years, storing 22 million acre-feet, with 10.3 million kilowatts of hydro and steam capacity, now largely self-financing.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1981.'
++- add:
++    entry:
++      id: cal.1960.conservation-2
++      when: 1960, in the campaign
++      date: '1960'
++      thread: conservation
++      c: Kennedy proposes a comprehensive river development program, help for local communities with water pollution and more federal aid to improve watersheds, going further than Eisenhower in asking federal money; says the nation needs "more imaginative and creative thinking, more long-range planning, more decisive and responsible action in the entire area of public resource conservation." CQ takes this as the likely attitude of the new Administration.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1983. Names: Kennedy, Eisenhower.'
++      also:
++      - elections-1960-kennedy
++      at: before 1960-11-08
++      tags:
++      - name:kennedy-john-f
++      - name:eisenhower-dwight-d
++- add-words:
++    id: cal.1960-02-22.conservation
++    after: Water pollution "a uniquely local blight."
++    words: 'He said states, local governments and industry must take the major responsibility; the federal role: a national conference, power to act where pollution is beyond one state, modest aid to state and interstate agencies, and research. The veto left the 1956 program, $50 million a year in grants, in place to 1966.'
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1983'
++- check:
++    id: cal.1960-02-22.conservation
++    text: 'Check: CQ (Dec. 23, 1960, 1983) gives the veto as Feb. 23.'
++- check:
++    id: cal.1960-02-25.conservation
++    text: 'Check: CQ (Dec. 23, 1960, 1983) gives Feb. 23 for the House''s failure to override.'
++- cite:
++    id: cal.1960-07-14.conservation
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980'
++    'on': H.R. 7634, the rivers and harbors bill, signed.
++- check:
++    id: cal.1960-07-14.conservation
++    text: 'Check: CQ (Dec. 23, 1960, 1983) gives $1,445,694,300 for about 130 projects, $371,365,100 of it rivers and harbors and $1,073,829,200 flood control, the first flood control bill enacted since 1954 without a veto first; the act is PL 86-645.'
++- cite:
++    id: cal.1960-02-19.conservation-2
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1980'
++    'on': Western States claim
++- add-words:
++    id: cal.1960-09-22.elections-1960-kennedy-4
++    after: Theodore Roosevelt's conference of 52 years before.
++    words: 'Kennedy: "We will reverse the policy of ''no new starts'' ... immediately in January 1961," of water conservation projects.'
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1983'
++- cite:
++    id: cal.1960-02-19.conservation
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1979'
++    'on': national daily use up from 250 billion gallons in 1959 to 600 billion in 1980
++- add:
++    entry:
++      id: cal.1960-12-12.conservation
++      when: Dec. 12
++      date: '1960-12-12'
++      thread: conservation
++      c: 'A. L. Miller, director of the Interior Department''s saline water conversion program, stresses its urgency: the United States faces a widespread water shortage in about 15 years unless new supplies are found.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1984. Names: Miller.'
++      tags:
++      - name:a-l-miller
++- add:
++    entry:
++      id: cal.1960.conservation-3
++      when: '1960'
++      date: '1960'
++      thread: conservation
++      c: Early in 1960 Coalinga, California, puts into operation a brackish water conversion plant using electrodialysis, cutting its fresh water's cost from $9.35 a thousand gallons, when shipped 45 miles by rail, to $1.45. At Morro Bay the Pacific Gas and Electric Co. has for several years converted about 144,000 gallons of sea water a day, at about $2.60 a thousand.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1984.'
++      at: before 1960-03
++      tags:
++      - state:ca
++- add:
++    entry:
++      id: cal.1960-08-30.conservation
++      when: Aug. 30
++      date: '1960-08-30'
++      thread: conservation
++      c: 'Construction begins at Freeport, Texas, of the first demonstration saline water plant under the federal program: over 1 million gallons a day by long-tube vertical multiple-effect distillation, about $1 a thousand gallons, to run from spring 1961.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1981–82, 1984–85.'
++      tags:
++      - state:tx
++- add:
++    entry:
++      id: cal.1960.conservation-4
++      when: '1960'
++      date: '1960'
++      thread: conservation
++      c: Interior Secretary Fred A. Seaton, dedicating the Freeport plant, speculates that gas shot through water or boiling with radioisotopes will convert it, and foresees plants 20, 30 or 100 times its size for coastal cities, home units of $300 or less for brackish water and mobile units for floods and civil defense.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1985. Names: Seaton. Check: the day; CQ names no day for the dedication.'
++      tags:
++      - name:seaton-fred-a
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-15
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'Interior''s sites after Freeport: San Diego, 1 million gallons a day by flash distillation with heat from an AEC reactor, by summer 1961; Webster, South Dakota, 250,000 gallons by electrodialysis, about 50 cents a thousand gallons, late 1961; Roswell, New Mexico, 250,000 gallons by vapor compression, 1962; an East Coast freezing plant, 1962, at one of Port Orange or Key West, Florida; Wrightsville Beach, North Carolina; Virginia Beach, Virginia; Cape May, New Jersey; Greenport, New York; or Portsmouth, New Hampshire.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1982, 1985. The Office of Saline Water''s candidate East Coast sites: Port Orange and Key West, Fla.; Wrightsville Beach, N.C.; Virginia Beach, Va.; Cape May, N.J.; Greenport, N.Y.; Portsmouth, N.H. Check: the day.'
++      tags:
++      - ok:fields-place
++      - state:ca
++      - state:nm
++      - state:sd
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-16
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: Interior's Office of Saline Water expects conversion cost to fall, before the program ends, to about the commercial fresh water rate of 20 to 40 cents a thousand gallons; Interior experts predict plants producing within a few cents of it within two years.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1982, 1984. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-17
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: saline pilot plants run at Wrightsville Beach, North Carolina, and Battelle Memorial Institute, Columbus, Ohio; four electrodialysis units at the Bureau of Reclamation''s Denver laboratories; Carrier Corp. runs a freezing pilot plant at Syracuse, New York; three solar distillers are being developed at Daytona Beach, Florida.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1985. Check: the day.'
++      tags:
++      - ok:fields-place
++      - state:co
++      - state:fl
++      - state:nc
++      - state:ny
++      - state:oh
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-18
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: CQ counts 17 plants in 15 countries making over 100,000 gallons of fresh water a day from salt water, all but one, at Welkom, South Africa, by distillation, up to 3.5 million gallons a day; Welkom's electrodialysis converts 2.8 million gallons of salt water a day for industry. At least 10 foreign countries have built plants in arid areas, at about $3 a thousand gallons; distilled sea water costs sailors $5 to $10.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1984–85. The list of plants is CQ''s box "Existing Conversion Plants", 1985. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-19
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: The Office of Saline Water has experimented with distillation, where scale and corrosion on boilers is the major problem and long-tube vertical multiple-effect the most advanced form; freezing, where salt lodges in the ice, a better countercurrent washing now reported; and membrane processes, chiefly for brackish water. It has run on two $10 million authorizations, for research and for demonstration plants. Flash and solar distillation are also used. Brackish water holds 1,000 to 10,000 parts of dissolved salts a million, sea water to 35,000, brine more; the Public Health Service puts drinking water under 1,000.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1984–85. Check: the day.'
++      tags:
++      - ok:fields-place
++- add-words:
++    id: cal.1960-06-24.conservation
++    after: 'Senate passes by voice S. 3557, extending the saline-water conversion program through 1969: research and large-scale operations, loans for plants, $20 million.'
++    words: The loans, to 90 percent of a plant's cost or $1 million, repaid in 40 years, subject to a congressional veto; the bill dies in the House Interior Committee.
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1984'
++- add:
++    entry:
++      id: cal.1960-12-19.transition-and-staff
++      when: Dec. 19–20
++      date: '1960-12-19'
++      thread: transition-and-staff
++      c: At Palm Beach Kennedy meets Johnson, Speaker Rayburn and Senate Majority Whip Mansfield on the transition and the problems due before Congress early in 1961, unemployment and the lack of vigor in the economy among them.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. Names: Kennedy, Johnson, Rayburn, Mansfield.'
++      also:
++      - congress
++      place: palm-beach
++      tags:
++      - name:kennedy-john-f
++      - name:johnson-lyndon-b
++      - name:rayburn-sam
++      - name:mansfield-mike
++- add:
++    entry:
++      id: cal.1960-12-20.transition-and-staff-2
++      when: Dec. 20
++      date: '1960-12-20'
++      thread: transition-and-staff
++      c: 'Kennedy at a press conference: medical care for the aged, school aid, housing, the minimum wage and depressed areas matter particularly in the 87th Congress; unemployment concerns him; House and Senate procedure should "permit a majority of the Members to work their will. I think we are all in agreement on that." Johnson will chair the National Aeronautics and Space Council and the Government Contract Committee.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. The rules answer was to a question on changing the Senate''s limits on debate. Names: Kennedy, Johnson.'
++      also:
++      - congress
++      - rules
++      tags:
++      - name:kennedy-john-f
++      - name:johnson-lyndon-b
++- add:
++    entry:
++      id: cal.1960-12-15.transition-and-staff-cabinet-2
++      when: Dec. 15
++      date: '1960-12-15'
++      thread: transition-and-staff-cabinet
++      c: Kennedy says Representative William L. Dawson was offered Postmaster General and declined; Dawson would have been the first Negro in a Cabinet post.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Dawson.'
++      tags:
++      - name:kennedy-john-f
++      - name:dawson-william-l
++- add:
++    entry:
++      id: cal.1960-12-17.transition-and-staff
++      when: Dec. 17
++      date: '1960-12-17'
++      thread: transition-and-staff
++      c: Kennedy names H. W. Brawley, executive director of the Senate Post Office and Civil Service Committee, Deputy Postmaster General, and keeps George C. Lodge, son of the Republican vice presidential candidate, as Assistant Secretary of Labor for International Labor Affairs until June 1961, to finish his term as chairman of the International Labor Organization.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Brawley, Lodge.'
++      tags:
++      - name:kennedy-john-f
++      - name:brawley-h-w
++      - name:lodge-george-c
++- add:
++    entry:
++      id: cal.1960-12-19.transition-and-staff-2
++      when: Dec. 19
++      date: '1960-12-19'
++      thread: transition-and-staff
++      c: Kennedy keeps Elmer B. Staats, a career government employee, as Deputy Director of the Budget Bureau.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Staats.'
++      tags:
++      - name:kennedy-john-f
++      - name:staats-elmer-b
++- add:
++    entry:
++      id: cal.1960-12-21.transition-and-staff-3
++      when: Dec. 21
++      date: '1960-12-21'
++      thread: transition-and-staff
++      c: Kennedy names Roswell Gilpatric, a New York lawyer and Under Secretary of the Air Force 1951–53, Deputy Secretary of Defense.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Gilpatric.'
++      tags:
++      - name:kennedy-john-f
++      - name:gilpatric-roswell-l
++      - state:ny
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-17.cuba
++      when: Dec. 17
++      date: '1960-12-17'
++      thread: cuba
++      c: Cuba and East Germany sign a five-year trade agreement.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986.'
++      also:
++      - east-germany
++      tags:
++      - polity:cu
++      - polity:ddr
++- add:
++    entry:
++      id: cal.1960-12-20.cuba
++      when: Dec. 20
++      date: '1960-12-20'
++      thread: cuba
++      c: The Soviet Union and Cuba sign contracts, part of an estimated $168 million commercial pact; the Soviet Union agrees to buy 2.7 million tons of Cuban sugar if the United States keeps up its boycott.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986.'
++      also:
++      - soviet-union
++      - trade
++      tags:
++      - polity:cu
++      - polity:ussr
++- add-words:
++    id: cal.1960-12-17.transition-and-staff-cabinet
++    after: Day to the Post Office, the last of the cabinet.
++    words: Day is a vice president of the Prudential Insurance Co.
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv'
++- add-words:
++    id: cal.1960-12-14.trade
++    after: 'Convention on the Organisation for Economic Co-operation and Development signed at Paris, [12 U.S.T. 1728](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-12-2/lltreaties-12-2.pdf#page=536), [888 U.N.T.S. 179](https://treaties.un.org/doc/Publication/UNTS/Volume%20888/volume-888-I-12736-English.pdf): the OEEC remade, with the United States and Canada members.'
++    words: 'Non-binding at U.S. insistence, to win Senate approval: members pledge only to "cooperate closely and where appropriate take coordinated action". Behind the U.S. initiative: the payments deficit, wanting more European aid to developing areas, and fear the Six and Seven would hurt U.S. exports.'
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986'
++- cite:
++    id: cal.1960-12-14.foreign-aid
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv'
++    'on': The convention establishing the Organization for Economic Cooperation and Development is concluded;
++- cite:
++    id: cal.1960-01-10.european-community
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986'
++    'on': date
++- add-words:
++    id: cal.1960-12-16.cuba
++    after: Replacement sugar bought elsewhere, the Dominican Republic's share among it, as Congress required against his advice.
++    words: He says Cuba's government keeps up its deliberate hostility and has committed more sugar to Communist countries, an undependable supplier. Agriculture sets 1961 requirements at 10 million tons, 400,000 below 1960's, and allots the sales for Jan. 1 to Mar. 31.
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv'
++- cite:
++    id: cal.1960-07-06.cuba-2
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986'
++    'on': 'Eisenhower signs and proclaims the cut: 700,000 short tons, the rest of Cuba''s 1960 quota but 39,752.'
++- add:
++    entry:
++      id: cal.1960-12-09.consumers
++      when: Dec. 9
++      date: '1960-12-09'
++      thread: consumers
++      c: 'The Food and Drug Administration announces rules on the advertising and labelling of prescription drugs: injectables to list inactive ingredients; lot numbers; hazards and conditions for non-use on all physician literature; new-drug information as in the application; dated revisions. Approval may be refused a maker who bars inspection, or made conditional on it. Use rules take effect Mar. 9, 1961, other changes Jan. 8.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987, iv.'
++      also:
++      - health
++- add:
++    entry:
++      id: cal.1960-12-11.consumers
++      when: Dec. 11
++      date: '1960-12-11'
++      thread: consumers
++      c: Kefauver, chairman of the Senate antitrust subcommittee, commends the new drug rules, the need shown by eminent medical testimony, but says law is still needed against false or deceptive advertising; hearings on bills early in 1961. The drug price hearings ran through 1960.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987. Names: Kefauver.'
++      also:
++      - health
++      - congress
++      tags:
++      - name:kefauver-estes
++- add:
++    entry:
++      id: cal.1960-12-15.press-and-broadcasting
++      when: Dec. 15
++      date: '1960-12-15'
++      thread: press-and-broadcasting
++      c: 'The House Special Committee on Campaign Expenditures hears testimony on campaign spending, shorter presidential campaigns and the 1960 suspension of the equal-time rule of section 315 (S.J. Res. 207, PL 86-677). Chairman Clifford Davis: campaigns should be shortened by the pressure of public opinion, not law; on the debates, undecided, "Seriously, I got tired of them."'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987–88, iv. Names: Davis. Check: the place.'
++      also:
++      - elections-1960-debates
++      - congress
++      place: washington
++      tags:
++      - name:davis-clifford
++- add:
++    entry:
++      id: cal.1960-12-15.press-and-broadcasting-2
++      when: Dec. 15
++      date: '1960-12-15'
++      thread: press-and-broadcasting
++      c: 'Robert W. Sarnoff of NBC: suspending section 315 allowed the "great debates" and more air time in more formats; NBC''s paid political broadcasts, about $1,380,000, were some $50,000 below 1956. He proposes suspension for other races too and later conventions. Leonard H. Goldstein of ABC writes against any arbitrary time limit on campaigns. Frank Stanton of CBS, read by Edmund C. Bunker: television outmodes long campaigns; suspend section 315 for all offices and shorten them to cut spending.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987. Names: Sarnoff, Goldstein, Stanton, Bunker. Check: CQ prints ABC''s president as Leonard H. Goldstein. Check: the place.'
++      also:
++      - elections-1960-debates
++      - congress
++      place: washington
++      tags:
++      - name:robert-w-sarnoff
++      - name:leonard-h-goldstein
++      - name:stanton-frank
++      - name:edmund-c-bunker
++      part_of: cal.1960-12-15.press-and-broadcasting
++- add:
++    entry:
++      id: cal.1960-12-15.press-and-broadcasting-3
++      when: Dec. 15
++      date: '1960-12-15'
++      thread: press-and-broadcasting
++      c: 'Governor Hodges of North Carolina, Commerce Secretary-designate, writes against federal limits on campaign length, candidates avoiding a "saturation point", but for a spending ceiling and stringent laws on contributions and spending: they are "far too great" and reward wealth or dishonesty. Representative Thomas B. Curtis (R-Mo.): "free" publicity can outvalue whole budgets; hopes slanted columnists and reporters change but not by government rule; no dollar limit, strict public reporting.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987. Names: Hodges, Curtis. Check: the place.'
++      also:
++      - elections-1960-debates
++      - congress
++      place: washington
++      tags:
++      - name:hodges-luther-h
++      - name:curtis-thomas-b
++      part_of: cal.1960-12-15.press-and-broadcasting
++- add:
++    entry:
++      id: cal.1960-12-15.press-and-broadcasting-4
++      when: Dec. 15
++      date: '1960-12-15'
++      thread: press-and-broadcasting
++      c: 'Representative Monagan (D-Conn.): campaigns cost too much, run a "big top" and turn candidates into "physical wrecks"; backs his H.R. 9584, barring anyone nominated more than 60 days before the election, perhaps needing an amendment. Maurice Rosenblatt of the National Committee for an Effective Congress: Britain runs campaigns in three weeks; Congress should study shortening, require rapid disclosure and standard forms, and give tax inducements to small gifts. Charles P. Taft, read by R. C. Felknor: four weeks, by later conventions.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987–88. Names: Monagan, Rosenblatt, Taft, Felknor. Check: the place.'
++      also:
++      - elections-1960-debates
++      - congress
++      place: washington
++      tags:
++      - name:monagan-john-s
++      - name:maurice-rosenblatt
++      - name:taft-charles-p
++      - name:r-c-felknor
++      part_of: cal.1960-12-15.press-and-broadcasting
++- add:
++    entry:
++      id: cal.1960-12-07.crime-and-hijacking
++      when: Dec. 7
++      date: '1960-12-07'
++      thread: crime-and-hijacking
++      c: 'Senate antitrust subcommittee, on monopoly and the underworld in boxing. Jack Kearns, a manager, says the International Boxing Club paid him money, the amount uncertain; asked about testimony of $142,000 to insure a "free flow of fighters". Carmen Basilio, former welterweight champion: federal control would "clean boxing up a lot."'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Kearns, Basilio. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:jack-kearns
++      - name:carmen-basilio
++- add:
++    entry:
++      id: cal.1960-12-08.crime-and-hijacking
++      when: Dec. 8
++      date: '1960-12-08'
++      thread: crime-and-hijacking
++      c: 'John DeJohn and Joseph Netro, Basilio''s former co-managers, testify that title fights came once they paid Gabriel Genovese, a friend of Frankie Carbo, neither knowing the other paid; DeJohn says boxing needs cleaning up. James C. Norris, former International Boxing Club president, in executive testimony released that day: one had to have "a certain relationship" with Carbo; he put Mrs. Carbo on the club''s payroll, and Carbo helped arrange the second Marciano–Walcott and the Marciano–Matthews fights.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: DeJohn, Netro, Basilio, Genovese, Carbo, Norris, Marciano, Walcott, Matthews. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:john-dejohn
++      - name:joseph-netro
++      - name:carmen-basilio
++      - name:gabriel-genovese
++      - name:frankie-carbo
++      - name:james-c-norris
++      - name:rocky-marciano
++      - name:jersey-joe-walcott
++      - name:harry-matthews
++- add:
++    entry:
++      id: cal.1960-12-09.crime-and-hijacking
++      when: Dec. 9
++      date: '1960-12-09'
++      thread: crime-and-hijacking
++      c: 'Norris: Carbo helped get Basilio, Tony DeMarco, Willie Pep and Jake LaMotta for the club; Norris was "not very popular" with Carbo after offering J. Edgar Hoover its presidency in 1952 to "clean up boxing"; backs some federal clean-up and control. Joseph Kuda, a St. Louis police lieutenant: Carbo owns 52 percent of Sonny Liston''s contract, Frank Palermo and John J. Vitale the other interests; Liston''s only manager of record is Joseph Barone.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Norris, Carbo, Basilio, DeMarco, Pep, LaMotta, Hoover, Kuda, Liston, Palermo, Vitale, Barone. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:james-c-norris
++      - name:frankie-carbo
++      - name:carmen-basilio
++      - name:tony-demarco
++      - name:willie-pep
++      - name:jake-lamotta
++      - name:hoover-j-edgar
++      - name:joseph-kuda
++      - name:sonny-liston
++      - name:frank-palermo
++      - name:john-j-vitale
++      - name:joseph-barone
++- add:
++    entry:
++      id: cal.1960-12-09.crime-and-hijacking-2
++      when: Dec. 9
++      date: '1960-12-09'
++      thread: crime-and-hijacking
++      c: Vitale and Frank Mitchell, a St. Louis publisher and former manager of Liston, plead the Fifth on Liston's management; Kefauver will try to have them cited for contempt. Anthony Bernhard, a New York detective, testifies he overheard Carbo, Palermo and others in a Washington restaurant discussing bouts of fighters they did not manage of record.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Vitale, Mitchell, Liston, Kefauver, Bernhard, Carbo, Palermo. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:john-j-vitale
++      - name:frank-mitchell
++      - name:sonny-liston
++      - name:kefauver-estes
++      - name:anthony-bernhard
++      - name:frankie-carbo
++      - name:frank-palermo
++- add:
++    entry:
++      id: cal.1960-12-12.crime-and-hijacking
++      when: Dec. 12
++      date: '1960-12-12'
++      thread: crime-and-hijacking
++      c: 'Ike Williams, former lightweight champion: Palermo, his manager, relayed offers of over $180,000 to "throw" fights; managing himself, he was boycotted. Bernie Glickman, manager of former welterweight champion Virgil Akins and others, says his rise followed an association with Carbo, who he believed had influence with Norris.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Williams, Palermo, Glickman, Akins, Carbo, Norris. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:ike-williams
++      - name:frank-palermo
++      - name:bernie-glickman
++      - name:virgil-akins
++      - name:frankie-carbo
++      - name:james-c-norris
++- add:
++    entry:
++      id: cal.1960-12-13.crime-and-hijacking
++      when: Dec. 13
++      date: '1960-12-13'
++      thread: crime-and-hijacking
++      c: Palermo pleads the Fifth, citing his coming trial in federal court at Los Angeles for conspiracy to extort from fighter Don Jordan's winnings; Kefauver will seek a contempt citation. Liston says he did not know undercover managers took a share of his earnings.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Palermo, Jordan, Kefauver, Liston. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:frank-palermo
++      - name:don-jordan
++      - name:kefauver-estes
++      - name:sonny-liston
++- add:
++    entry:
++      id: cal.1960-12-14.crime-and-hijacking
++      when: Dec. 14
++      date: '1960-12-14'
++      thread: crime-and-hijacking
++      c: Carbo, brought from a New York prison where he serves two years for conspiracy and unlicensed managing, pleads the Fifth, under indictment in Los Angeles on Palermo's charge; Kefauver will recommend citing him. The hearings adjourn until January.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Carbo, Palermo, Kefauver. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:frankie-carbo
++      - name:frank-palermo
++      - name:kefauver-estes
++- add:
++    entry:
++      id: cal.1960-12-14.crime-and-hijacking-2
++      when: Dec. 14
++      date: '1960-12-14'
++      thread: crime-and-hijacking
++      c: 'Kefauver: testimony strongly indicates racketeers control licensed promoters, managers and boxers and hold a monopoly of most major contests, helped by uneven state licensing. In January he will propose a three-year federal boxing commission licensing all in interstate bouts, television matchmakers included, paid for by taxes on licences and promotions, federal crimes for unlicensed matches and bribe offers; the subcommittee will also weigh Wiley''s S. 3690 barring "racketeers" from licences.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Kefauver, Wiley. Check: the place.'
++      also:
++      - congress
++      place: washington
++      tags:
++      - name:kefauver-estes
++      - name:wiley-alexander
++- cite:
++    id: cal.1960-07-01.congress-9
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1987'
++    'on': 'Named to the House Special Committee to Investigate Campaign Expenditures: Clifford Davis, chairman, Robert E. Jones, Leo W. O''Brien, Cramer and Devine.'
++- add:
++    entry:
++      id: cal.1960-12-20.congress
++      when: Dec. 20
++      date: '1960-12-20'
++      thread: congress
++      c: Governor Furcolo announces he will appoint Benjamin A. Smith, 43, former mayor of Gloucester, box manufacturer and Kennedy's Harvard roommate, to Kennedy's seat, accepting Kennedy's suggestion "In the interest of promoting unity in the Democratic party"; Smith will serve two years and not run in 1962, when a special election fills the term to 1965. Kennedy, through Salinger, is pleased, also with the cooperation with Furcolo.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Furcolo, Smith, Kennedy, Salinger. Check: the day; the digit of Furcolo''s date is smudged, and Salinger''s remark is of Dec. 20.'
++      also:
++      - specials
++      - transition-and-staff
++      tags:
++      - name:furcolo-foster
++      - name:smith-benjamin-a-ii
++      - name:kennedy-john-f
++      - name:salinger-pierre
++      - state:ma
++- add:
++    entry:
++      id: cal.1960-12-22.congress-2
++      when: Dec. 22
++      date: '1960-12-22'
++      thread: congress
++      c: Governor J. J. Hickey of Wyoming (D) says he will resign so that Secretary of State Jack Gage (D), who succeeds him, can appoint him to the Senate seat of Senator-elect Keith Thomson (R), dead; the vacancy opens Jan. 3, when Senator O'Mahoney's term ends.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Hickey, Gage, Thomson, O''Mahoney.'
++      tags:
++      - name:hickey-john-j
++      - name:gage-jack-r
++      - name:thomson-keith
++      - name:omahoney-joseph-c
++      - state:wy
++- add:
++    entry:
++      id: cal.1960-12-15.elections-1960-count
++      when: Dec. 15
++      date: '1960-12-15'
++      thread: elections-1960-count
++      c: Oklahoma's election board certifies former Representative Victor Wickersham (D) in the 6th District by 76 votes after a recount; earlier returns gave Clyde Wheeler Jr. (R) a 188-vote plurality.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Wickersham, Wheeler.'
++      also:
++      - congress
++      tags:
++      - name:wickersham-victor-e
++      - name:wheeler-clyde-a-jr
++      - state:ok
++- add:
++    entry:
++      id: cal.1960-11-15.elections-1960-count
++      when: Nov. 15
++      date: '1960-11-15'
++      thread: elections-1960-count
++      c: Indiana's official certification gives George O. Chambers (R) the 6th District by 12 votes over Representative J. Edward Roush (D).
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Chambers, Roush.'
++      also:
++      - congress
++      tags:
++      - name:george-o-chambers
++      - name:roush-john-e
++      - state:in
++- add:
++    entry:
++      id: cal.1960-12-16.elections-1960-count
++      when: Dec. 16
++      date: '1960-12-16'
++      thread: elections-1960-count
++      c: The House Special Committee on Campaign Expenditures, unable to "fairly decide", recommends neither Chambers nor Roush be seated and a full recount. Corrected county returns cut Chambers's lead to 5 and its investigators' absentee recount took 7 more, leaving Roush apparently 2 ahead. The leadership is expected to ask Chambers not to take the oath; a recount by a special or the House Administration committee is expected.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Chambers, Roush.'
++      also:
++      - congress
++      tags:
++      - name:george-o-chambers
++      - name:roush-john-e
++      - state:in
++- add:
++    entry:
++      id: cal.1960-12-23.congress
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: congress
++      c: 'CQ''s line-up for the 87th Congress: Senate 65 Democrats, 35 Republicans, counting Hickey''s appointment and those succeeding Kennedy and Johnson; House 262 Democrats, 174 Republicans, one seat in doubt, Indiana''s 6th. A Senator-elect''s death and two apparent upsets of certified House winners on recounts have already changed it.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989, iv. Names: Hickey, Kennedy, Johnson. Check: the day.'
++      tags:
++      - name:hickey-john-j
++      - name:kennedy-john-f
++      - name:johnson-lyndon-b
++- follows:
++    id: cal.1960-12-27.congress
++    add:
++    - cal.1960-12-20.congress
++    basis: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989'
++- cite:
++    id: cal.1960-12-19.elections-1960
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989, iv'
++    'on': Kennedy 300, Nixon 219;
++- add-words:
++    id: cal.1960-12-19.elections-1960
++    after: Hawaii's two slates both vote, its recount unfinished.
++    words: The recount appears to turn Nixon's 114-vote lead into an 81-vote lead for Kennedy; Quinn will certify the winning slate when it ends.
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989'
++- check:
++    id: cal.1960-12-19.elections-1960
++    text: 'Check: CQ gives Nixon''s first Hawaii lead as 114 votes.'
++- names:
++    id: cal.1960-12-19.elections-1960
++    add:
++    - Quinn
++    tags:
++    - name:quinn-william-f
++- cite:
++    id: cal.1960-12-22.congress
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989'
++    'on': Kennedy resigns his Senate seat.
++- add:
++    entry:
++      id: cal.1960-08-27.conservation
++      when: Aug. 27
++      date: '1960-08-27'
++      thread: conservation
++      c: 'The Bureau of Land Management announces Project 2012 and Interior submits it to Congress: a 52-year, $4.1 billion conservation program for nearly 500 million acres of public land, with dams, fences, more forage and timber, over 15,000 miles of road, recreation and transfer of some land out of federal ownership. Planned for January 1960, it reaches Congress four days before adjournment, too late for committee study before the 87th.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990–91, iv.'
++      also:
++      - congress
++- add:
++    entry:
++      id: cal.1960-08-27.conservation-2
++      when: Aug. 27
++      date: '1960-08-27'
++      thread: conservation
++      c: 'Project 2012''s lands program: reclassify all Bureau lands in stages (1961–65 better management and staff training; 1966–80 investigation of all public lands; 1981–2012 transfers), seek jurisdiction over lands other agencies hold, and inventory mineral resources, demand rising with atomic power and rocket propulsion.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1991.'
++      part_of: cal.1960-08-27.conservation
++- add:
++    entry:
++      id: cal.1960-08-27.conservation-3
++      when: Aug. 27
++      date: '1960-08-27'
++      thread: conservation
++      c: 'Its other programs: range forage from 17 million animal-unit-months (1959) to 46 million (2012); timber harvest from 1.1 to 1.3 billion board feet and revenue from $32 million to $60 million, reforesting 152,000 acres in five years (the Bureau has 46 million acres of commercial and 114 million of non-commercial forest); recreation; surveys of 475 million acres and resurveys of 53 million.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1991.'
++      part_of: cal.1960-08-27.conservation
++- add:
++    entry:
++      id: cal.1960-08-27.conservation-4
++      when: Aug. 27
++      date: '1960-08-27'
++      thread: conservation
++      c: The Bureau says success needs new law, chiefly the Administration's H.R. 7042 on disposing of urban and suburban land, and repeal of unsuitable law; important too are H.R. 3965 (oil and gas leaseholds), H.R. 6290 (townsites), H.R. 9723 (brokers) and S. 3468 (auction of isolated tracts). It assumes the 1920 leasing and 1872 mining laws stay; the pace depends on demand.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990–91.'
++      also:
++      - congress
++      part_of: cal.1960-08-27.conservation
++- add:
++    entry:
++      id: cal.1960-04-21.conservation
++      when: Apr. 21
++      date: '1960-04-21'
++      thread: conservation
++      c: The House Public Lands Subcommittee, after hearings in 1959, shelves H.R. 7042, opposing sale of 1,280-acre tracts to brokers to subdivide and favoring federal subdivision and direct sale to users. The Senate Interior Committee has not considered Murray's companion S. 1905.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1991. Names: Murray.'
++      also:
++      - congress
++      tags:
++      - name:james-e-murray
++- add:
++    entry:
++      id: cal.1960-09-28.conservation
++      when: Sept. 28
++      date: '1960-09-28'
++      thread: conservation
++      c: Senator James E. Murray, chairman of Senate Interior, writes Secretary Seaton that Project 2012 is "late, but welcome", though "incomplete", omitting "the most important data needed to insure development of sound land management policies and programs", and asks its investment and operating costs and a State-by-State analysis, short and long term.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990. Names: Murray, Seaton.'
++      also:
++      - congress
++      tags:
++      - name:james-e-murray
++      - name:seaton-fred-a
++- add:
++    entry:
++      id: cal.1960-12-09.conservation
++      when: Dec. 9
++      date: '1960-12-09'
++      thread: conservation
++      c: The Interior Department agrees to give Murray the information he asked on Project 2012 by Jan. 31, 1961.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990. Names: Murray.'
++      also:
++      - congress
++      tags:
++      - name:james-e-murray
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-20
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: The Bureau of Land Management tells CQ that much of Project 2012's extra money would go to dams, fences and roads, so early requests would run higher, but declines to break it down by category or year. Its appropriation was $25.4 million for fiscal 1960, $26.3 million for 1961; spread evenly, $4.1 billion needs about $78.8 million a year.
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990. Check: the day.'
++      tags:
++      - ok:fields-place
++- add:
++    entry:
++      id: cal.1960-12-23.conservation-21
++      when: By Dec. 23
++      date: '1960-12-23'
++      thread: conservation
++      c: 'CQ: the Bureau manages about 477 million of the 800 million acres still federal, plus minerals under some 58 million private acres; nearly 300 million of its acres are in Alaska, about 177 million in 11 western States and 119,000 elsewhere. Project 2012 faces two obstacles, the need to triple the appropriation and key laws the 86th Congress rejected, and appears headed for trouble in Congress. Conservation is the work of each of Interior''s four operating offices where it acts, and the Bureau is to share jurisdiction where its work overlaps another''s, as with Fish and Wildlife preserves.'
++      n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990, iv. Check: the day.'
++      also:
++      - congress
++      tags:
++      - ok:fields-place
++- cite:
++    id: cal.1960-12-23.conservation
++    item: '[[w.cq-weekly-report]], Dec. 23, 1960, iv'
++    'on': 'CQ: water is the nation''s chief conservation problem; the United States uses about 250 billion gallons a day, about 600 billion by 1980, and the supply is not always in the right place at the right time.'
++- follows:
++    id: cal.1960-12-14.crime-and-hijacking-2
++    add:
++    - cal.1960-12-14.crime-and-hijacking
++    basis: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988 (the statement concludes the hearing)'
++- follows:
++    id: cal.1960-12-20.transition-and-staff-2
++    add:
++    - cal.1960-12-19.transition-and-staff
++    basis: '[[w.cq-weekly-report]], Dec. 23, 1960, iv (announced following the meeting of Dec. 19–20)'
+diff --git a/inbox/new-entries.tsv b/inbox/new-entries.tsv
+index 7e5dd0ea3..5e792714c 100644
+--- a/inbox/new-entries.tsv
++++ b/inbox/new-entries.tsv
+@@ -4922,3 +4922,92 @@
+ 1966-08-31	united-nations	cal.1966-08-31.united-nations-6	Same paper: Palestine refugees and Korea will bring heat and little progress; ch	frus-1966-08-5-sonnet
+ 1966-07-17	vietnam-diplomacy	cal.1966-07-17.vietnam-diplomacy-4	Khanh Y Bit Montagnards conciliation terms oath	frus-1966-07-4-sonnet
+ 1966-07-19	soviet-union	cal.1966-07-19.soviet-union-4	State harder course Bator doubts lunch questions	frus-1966-07-4-sonnet
++1961-01-10	labor	cal.1961-01-10.labor	The Senate Government Operations Investigations Subcommittee is to hold hearings on control of Teams	cq-1960-12-23-sonnet
++1961-01-07	economy	cal.1961-01-07.economy	The National Swimming Pool Institute is to hold its 4th annual convention and exposition at Dallas,	cq-1960-12-23-sonnet
++1961-01-08	farm	cal.1961-01-08.farm	The National Preservers Association is to hold its annual convention at the Galt Ocean Mile Hotel, F	cq-1960-12-23-sonnet
++1961-01-09	farm	cal.1961-01-09.farm	The Northwest Canners and Freezers Association (Multnomah Hotel, Portland, Oregon, Jan. 9–10) and th	cq-1960-12-23-sonnet
++1961-01-09	economy	cal.1961-01-09.economy	The National Retail Merchants Association is to hold its 50th annual convention at the Statler Hotel	cq-1960-12-23-sonnet
++1961-01-12	farm	cal.1961-01-12.farm	The Association of Food Distributors is to hold its annual convention at the Galt Ocean Mile Hotel,	cq-1960-12-23-sonnet
++1961-01-16	economy	cal.1961-01-16.economy-2	The National Limestone Institute is to hold its 16th annual convention at the Statler Hilton, Washin	cq-1960-12-23-sonnet
++1961-01-18	transportation	cal.1961-01-18.transportation	The Transportation Association of America is to hold its national transportation institute at the Co	cq-1960-12-23-sonnet
++1961-01-23	economy	cal.1961-01-23.economy	The Industrial Heating Equipment Association is to hold its winter meeting at the Dearborn Inn, Dear	cq-1960-12-23-sonnet
++1961-01-23	farm	cal.1961-01-23.farm	The National Canners Association and the Canning Machinery and Supplies Association are to hold thei	cq-1960-12-23-sonnet
++1961-01-25	farm	cal.1961-01-25.farm	The American National Cattlemen's Association is to hold its 64th annual convention at the Hotel Uta	cq-1960-12-23-sonnet
++1961-01-29	cities-and-housing	cal.1961-01-29.cities-and-housing	The National Association of Home Builders is to hold its annual convention and exposition at the Exp	cq-1960-12-23-sonnet
++1961-01-29	economy	cal.1961-01-29.economy-4	The Super Market Institute is to hold its mid-year conference at the Americana Hotel, Miami Beach, J	cq-1960-12-23-sonnet
++1961-01-30	economy	cal.1961-01-30.economy	The National Concrete Masonry Association is to hold its annual convention and concrete industries e	cq-1960-12-23-sonnet
++1961-02-02	farm	cal.1961-02-02.farm	The National Canners Association is to hold a statistical quality control and instrumentation worksh	cq-1960-12-23-sonnet
++1961-02-02	transportation	cal.1961-02-02.transportation	The Private Truck Council of America is to hold its annual convention at the Sheraton Hotel, Dallas,	cq-1960-12-23-sonnet
++1961-02-09	economy	cal.1961-02-09.economy	The Home Improvement Products Show (New York Coliseum, Feb. 9–11) and the Air-Conditioning and Refri	cq-1960-12-23-sonnet
++1961-02-13	school-aid	cal.1961-02-13.school-aid-2	Protestants and Other Americans United for Separation of Church and State are to hold a national con	cq-1960-12-23-sonnet
++1961-02-13	farm	cal.1961-02-13.farm	The National Rural Electric Cooperative Association is to hold its annual meeting at the Adolphus Ho	cq-1960-12-23-sonnet
++1961-02-21	transportation	cal.1961-02-21.transportation	The Special Industrial Radio Service Association is to hold its 9th annual meeting at Bakersfield, C	cq-1960-12-23-sonnet
++1961-03-05	farm	cal.1961-03-05.farm	The National Association of Frozen Food Packers is to hold its 20th annual convention at Dallas, Mar	cq-1960-12-23-sonnet
++1961-03-05	republican-party	cal.1961-03-05.republican-party	The ninth annual Republican Women's Conference is to meet at the Sheraton Park Hotel, Washington, Ma	cq-1960-12-23-sonnet
++1961-03-06	labor	cal.1961-03-06.labor	The Glass Bottle Blowers Association of the United States and Canada (AFL-CIO) is to meet in convent	cq-1960-12-23-sonnet
++1961-03-13	labor	cal.1961-03-13.labor	The Hotel and Restaurant Employees and Bartenders International Union (AFL-CIO) is to meet in conven	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation	CQ: water is the nation's chief conservation problem; the United States uses about 250 billion gallo	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-2	Water experts hold that less must be lost to evaporation, transpiration and pollution and more store	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-3	Homes with running water use 20 to 80 gallons a day a person. Industry's use rose sharply in the pas	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-4	CQ: irrigation and industry each take 46 percent of water used, public use 8. Western irrigated land	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-5	CQ: six industries take most industrial water, 94 percent of it for cooling; their intake, 7,694 bil	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-6	CQ: the federal government is deep in water work, chiefly through the Army Engineers, the Bureau of	cq-1960-12-23-sonnet
++1960	conservation	cal.1960.conservation	The 86th Congress considers but does not act on bills to reverse or amend the Appalachian Power and	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-7	CQ: Eisenhower has said water programs should as far as possible be the states', and has approved fe	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-8	The Senate Select Committee divides the country into 22 water resource regions built on river basins	cq-1960-12-23-sonnet
++1960-09-15	conservation	cal.1960-09-15.conservation	A spokesman of the Senate Select Committee on National Water Resources says its background work is d	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-9	An Interior Department report to the Senate committee divides the water problem into supply, variabi	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-10	Cloud seeding with silver iodide: the Weather Bureau, running the experimental program, has said sev	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-11	CQ: variability (demand, chiefly irrigation's, outrunning supply for short periods in the Great Plai	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-12	Water experts expect quality to be troublesome: rain, rocks, soil and estuaries, which cannot be con	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-13	The Public Health Service estimates that about 6,000 municipal sewage treatment plants are needed to	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-14	CQ: floods have struck every part of the country but the Southwest; experts hold complete protection	cq-1960-12-23-sonnet
++1960-06-03	conservation	cal.1960-06-03.conservation	Eisenhower signs the San Luis bill (PL 86-488): Interior is to build the San Luis dam and reservoir	cq-1960-12-23-sonnet
++1960-09-06	conservation	cal.1960-09-06.conservation	TVA begins its 21st dam: a 1,072-foot concrete crest, 72,000 kilowatts, 38 miles more navigation up	cq-1960-12-23-sonnet
++1960	conservation	cal.1960.conservation-2	Kennedy proposes a comprehensive river development program, help for local communities with water po	cq-1960-12-23-sonnet
++1960-12-12	conservation	cal.1960-12-12.conservation	A. L. Miller, director of the Interior Department's saline water conversion program, stresses its ur	cq-1960-12-23-sonnet
++1960	conservation	cal.1960.conservation-3	Coalinga, California, puts into operation a brackish water conversion plant using electrodialysis, c	cq-1960-12-23-sonnet
++1960-08-30	conservation	cal.1960-08-30.conservation	Construction begins at Freeport, Texas, of the first demonstration saline water plant under the fede	cq-1960-12-23-sonnet
++1960	conservation	cal.1960.conservation-4	Interior Secretary Fred A. Seaton, dedicating the Freeport plant, speculates that gas shot through w	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-15	Interior's sites after Freeport: San Diego, 1 million gallons a day by flash distillation with heat	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-16	Interior's Office of Saline Water expects conversion cost to fall, before the program ends, to about	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-17	CQ: saline pilot plants run at Wrightsville Beach, North Carolina, and Battelle Memorial Institute,	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-18	CQ counts 17 plants in 15 countries making over 100,000 gallons of fresh water a day from salt water	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-19	The Office of Saline Water has experimented with distillation, where scale and corrosion on boilers	cq-1960-12-23-sonnet
++1960-12-19	transition-and-staff	cal.1960-12-19.transition-and-staff	At Palm Beach Kennedy meets Johnson, Speaker Rayburn and Senate Majority Whip Mansfield on the trans	cq-1960-12-23-sonnet
++1960-12-20	transition-and-staff	cal.1960-12-20.transition-and-staff-2	Kennedy at a press conference: medical care for the aged, school aid, housing, the minimum wage and	cq-1960-12-23-sonnet
++1960-12-15	transition-and-staff-cabinet	cal.1960-12-15.transition-and-staff-cabinet-2	Kennedy says Representative William L. Dawson was offered Postmaster General and declined; Dawson wo	cq-1960-12-23-sonnet
++1960-12-17	transition-and-staff	cal.1960-12-17.transition-and-staff	Kennedy names H. W. Brawley, executive director of the Senate Post Office and Civil Service Committe	cq-1960-12-23-sonnet
++1960-12-19	transition-and-staff	cal.1960-12-19.transition-and-staff-2	Kennedy keeps Elmer B. Staats, a career government employee, as Deputy Director of the Budget Bureau	cq-1960-12-23-sonnet
++1960-12-21	transition-and-staff	cal.1960-12-21.transition-and-staff-3	Kennedy names Roswell Gilpatric, a New York lawyer and Under Secretary of the Air Force 1951–53, Dep	cq-1960-12-23-sonnet
++1960-12-17	cuba	cal.1960-12-17.cuba	Cuba and East Germany sign a five-year trade agreement.	cq-1960-12-23-sonnet
++1960-12-20	cuba	cal.1960-12-20.cuba	The Soviet Union and Cuba sign contracts, part of an estimated $168 million commercial pact; the Sov	cq-1960-12-23-sonnet
++1960-12-09	consumers	cal.1960-12-09.consumers	The Food and Drug Administration announces rules on the advertising and labelling of prescription dr	cq-1960-12-23-sonnet
++1960-12-11	consumers	cal.1960-12-11.consumers	Kefauver, chairman of the Senate antitrust subcommittee, commends the new drug rules, the need shown	cq-1960-12-23-sonnet
++1960-12-15	press-and-broadcasting	cal.1960-12-15.press-and-broadcasting	The House Special Committee on Campaign Expenditures hears testimony on campaign spending, shorter p	cq-1960-12-23-sonnet
++1960-12-15	press-and-broadcasting	cal.1960-12-15.press-and-broadcasting-2	Robert W. Sarnoff of NBC: suspending section 315 allowed the "great debates" and more air time in mo	cq-1960-12-23-sonnet
++1960-12-15	press-and-broadcasting	cal.1960-12-15.press-and-broadcasting-3	Governor Hodges of North Carolina, Commerce Secretary-designate, writes against federal limits on ca	cq-1960-12-23-sonnet
++1960-12-15	press-and-broadcasting	cal.1960-12-15.press-and-broadcasting-4	Representative Monagan (D-Conn.): campaigns cost too much, run a "big top" and turn candidates into	cq-1960-12-23-sonnet
++1960-12-07	crime-and-hijacking	cal.1960-12-07.crime-and-hijacking	Senate antitrust subcommittee, on monopoly and the underworld in boxing. Jack Kearns, a manager, say	cq-1960-12-23-sonnet
++1960-12-08	crime-and-hijacking	cal.1960-12-08.crime-and-hijacking	John DeJohn and Joseph Netro, Basilio's former co-managers, testify that title fights came once they	cq-1960-12-23-sonnet
++1960-12-09	crime-and-hijacking	cal.1960-12-09.crime-and-hijacking	Norris: Carbo helped get Basilio, Tony DeMarco, Willie Pep and Jake LaMotta for the club; Norris was	cq-1960-12-23-sonnet
++1960-12-09	crime-and-hijacking	cal.1960-12-09.crime-and-hijacking-2	Vitale and Frank Mitchell, a St. Louis publisher and former manager of Liston, plead the Fifth on Li	cq-1960-12-23-sonnet
++1960-12-12	crime-and-hijacking	cal.1960-12-12.crime-and-hijacking	Ike Williams, former lightweight champion: Palermo, his manager, relayed offers of over $180,000 to	cq-1960-12-23-sonnet
++1960-12-13	crime-and-hijacking	cal.1960-12-13.crime-and-hijacking	Palermo pleads the Fifth, citing his coming trial in federal court at Los Angeles for conspiracy to	cq-1960-12-23-sonnet
++1960-12-14	crime-and-hijacking	cal.1960-12-14.crime-and-hijacking	Carbo, brought from a New York prison where he serves two years for conspiracy and unlicensed managi	cq-1960-12-23-sonnet
++1960-12-14	crime-and-hijacking	cal.1960-12-14.crime-and-hijacking-2	Kefauver: testimony strongly indicates racketeers control licensed promoters, managers and boxers an	cq-1960-12-23-sonnet
++1960-12-20	congress	cal.1960-12-20.congress	Governor Furcolo announces he will appoint Benjamin A. Smith, 43, former mayor of Gloucester, box ma	cq-1960-12-23-sonnet
++1960-12-22	congress	cal.1960-12-22.congress-2	Governor J. J. Hickey of Wyoming (D) says he will resign so that Secretary of State Jack Gage (D), w	cq-1960-12-23-sonnet
++1960-12-15	elections-1960-count	cal.1960-12-15.elections-1960-count	Oklahoma's election board certifies former Representative Victor Wickersham (D) in the 6th District	cq-1960-12-23-sonnet
++1960-11-15	elections-1960-count	cal.1960-11-15.elections-1960-count	Indiana's official certification gives George O. Chambers (R) the 6th District by 12 votes over Repr	cq-1960-12-23-sonnet
++1960-12-16	elections-1960-count	cal.1960-12-16.elections-1960-count	The House Special Committee on Campaign Expenditures, unable to "fairly decide", recommends neither	cq-1960-12-23-sonnet
++1960-12-23	congress	cal.1960-12-23.congress	CQ's line-up for the 87th Congress: Senate 65 Democrats, 35 Republicans, counting Hickey's appointme	cq-1960-12-23-sonnet
++1960-08-27	conservation	cal.1960-08-27.conservation	The Bureau of Land Management announces Project 2012 and Interior submits it to Congress: a 52-year,	cq-1960-12-23-sonnet
++1960-08-27	conservation	cal.1960-08-27.conservation-2	Project 2012's lands program: reclassify all Bureau lands in stages (1961–65 better management and s	cq-1960-12-23-sonnet
++1960-08-27	conservation	cal.1960-08-27.conservation-3	Its other programs: range forage from 17 million animal-unit-months (1959) to 46 million (2012); tim	cq-1960-12-23-sonnet
++1960-08-27	conservation	cal.1960-08-27.conservation-4	The Bureau says success needs new law, chiefly the Administration's H.R. 7042 on disposing of urban	cq-1960-12-23-sonnet
++1960-04-21	conservation	cal.1960-04-21.conservation	The House Public Lands Subcommittee, after hearings in 1959, shelves H.R. 7042, opposing sale of 1,2	cq-1960-12-23-sonnet
++1960-09-28	conservation	cal.1960-09-28.conservation	Senator James E. Murray, chairman of Senate Interior, writes Secretary Seaton that Project 2012 is "	cq-1960-12-23-sonnet
++1960-12-09	conservation	cal.1960-12-09.conservation	The Interior Department agrees to give Murray the information he asked on Project 2012 by Jan. 31, 1	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-20	The Bureau of Land Management tells CQ that much of Project 2012's extra money would go to dams, fen	cq-1960-12-23-sonnet
++1960-12-23	conservation	cal.1960-12-23.conservation-21	CQ: the Bureau manages about 477 million of the 800 million acres still federal, plus minerals under	cq-1960-12-23-sonnet
+diff --git a/notes/book-checks/cq-weekly-report-cq-1960-12-23-sonnet.md b/notes/book-checks/cq-weekly-report-cq-1960-12-23-sonnet.md
+new file mode 100644
+index 000000000..f81ebc36f
+--- /dev/null
++++ b/notes/book-checks/cq-weekly-report-cq-1960-12-23-sonnet.md
+@@ -0,0 +1,73 @@
++# CQ Weekly Report, Dec. 23, 1960 (reader cq-1960-12-23-sonnet)
++
++Copy: /tmp/claude-0/s/923566633485/scratchpad/cq/ocr/1960-12-23/copy.pdf (scan, with text.txt beside it).
++Offset: PDF p. 3 = printed p. 1979, so printed = PDF + 1976 for PDF pp. 3-15. PDF p. 2 is printed "ii" (What's Ahead),
++PDF p. 16 printed "iv" (The Week in Congress), PDF p. 17 blank.
++Read: all of PDF pp. 2-17. No score or box-score table and no race preview in the issue.
++
++Patch: inbox/2026-12-23-cq-1960-12-23-sonnet.yaml (89 adds, 15 cites, 7 add-words, 5 checks, 3 follows, 1 names).
++The Dec. 16 reader, in another tree, has entries for some of the same meetings on p. ii; the merger joins them.
++
++## Pages, and what setting each beside the lines added or corrected
++
++- ii: 24 meetings listed, each an entry with "Check: that it took place"; cites on entries already in.
++- 1979: added the rainfall breakdown, household uses, the 17 reclamation States, irrigated acreage by region;
++  corrected a garbled clause on remedies and restored "Western" for the irrigated acreage.
++- 1980: reworded the line on the 86th Congress (three bills passed in 1960; other bills not acted on, 1959-60).
++- 1981: added the rainfall geography.
++- 1982: added San Francisco's and New York's sources, the great rivers, seasonal demand, the natural faults of water.
++- 1983: no change.
++- 1984: added the costs of distilled and foreign-plant water, the salinity classes and the PHS potability standard.
++- 1985: added the East Coast candidate sites, flash and solar distillation.
++- 1986-1988: added the boxing commission's taxes and the television matchmakers.
++- 1989: added Furcolo's words on party unity.
++- 1990-91: added forest acreage, the public domain's distribution, the offices' shared jurisdiction.
++- iv: summaries; its points are told from the stories and cited where it adds to them.
++- The list of 17 saline plants (box, p. 1985) is counted, not copied; the region map and rainfall map are not copied.
++
++Places: committee hearings on pp. 1987-88 carry place washington with "Check: the place". The Dec. 20 press
++conference has no place: CQ puts the meeting at Palm Beach and gives the conference none.
++
++## Cites checked (C29)
++
++None to this issue in the tree before this reading. Where CQ differs from lines already in, a Check is added:
++the veto of H.R. 3610 and the failed override (CQ Feb. 23; the entries Feb. 22 and 25); H.R. 7634's sum
++(CQ $1,445,694,300 at p. 1983, beside the $1,441,194,300 already noted); Nixon's first Hawaii lead (CQ 114);
++the Republican National Committee meeting of Jan. 6-7.
++
++## Passed over
++
++Made page by page from the images and text layer. Each row is outside the span (C3, C10: before Jan. 1, 1960).
++
++| page | date | unit | ground |
++|---|---|---|---|
++| 1980 | 1940 | Supreme Court, Appalachian Power | outside the span |
++| 1980 | 1955 | Supreme Court, Pelton Dam | outside the span |
++| 1980 | after 1955 | consumers' and State officials' criticism of the two rulings | outside the span |
++| 1981 | 1952, 1958 | saline water acts | outside the span |
++| 1981 | before 1959 | TVA first financed wholly by the federal government | outside the span |
++| 1983 | 1956 | water pollution act (PL 84-660); Eisenhower's opposition to its grants | outside the span |
++| 1983 | Jan. 1958, Jan. 1959 | budget messages asking an end to the grants | outside the span |
++| 1983 | 1927, 1936, 1937, 1948, 1951, 1955 | major floods and their damage | outside the span |
++| 1984 | 1952, 1955, 1958 | PL 82-448, PL 84-111, PL 85-883 | outside the span |
++| 1990 | June 16, 1958 | Senate Interior's report from the Resources for the Future study | outside the span |
++| 1990 | June 27, 1958 | Murray sends it to Interior, asking a program | outside the span |
++| 1990-91 | 1959 | committee and Interior staff confer on the format | outside the span |
++| 1991 | May 11, 1959 | H.R. 7042 and S. 1905 introduced (named in the Apr. 21, 1960 entry) | outside the span |
++
++The masthead and rights notice on p. ii and the running heads are page furniture.
++
++## Witnesses
++
++None new. The issue's cross-references are to its own earlier pages and to CQ Almanacs, not read.
++
++## People rows added (sources/people.yaml)
++
++edward-a-ackerman, a-l-miller, leonard-h-goldstein, edmund-c-bunker, maurice-rosenblatt, r-c-felknor, jack-kearns, carmen-basilio, john-dejohn, joseph-netro, gabriel-genovese, frankie-carbo, james-c-norris, joseph-kuda, sonny-liston, frank-palermo, john-j-vitale, joseph-barone, frank-mitchell, anthony-bernhard, ike-williams, bernie-glickman, virgil-akins, don-jordan, rocky-marciano, jersey-joe-walcott, harry-matthews, tony-demarco, willie-pep, jake-lamotta, george-o-chambers.
++
++## Leads
++
++### National
++- cal.1960-06-03.conservation: Eisenhower's statement on signing the San Luis bill, Public Papers, June 3, 1960.
++- cal.1960-12-15.press-and-broadcasting-2: CQ prints ABC's president as "Goldstein"; perhaps Leonard H. Goldenson (from memory, not checked).
++  Check the hearing record.
+diff --git a/notes/guide/cq-weekly.md b/notes/guide/cq-weekly.md
+new file mode 100644
+index 000000000..9a3ccc9a7
+--- /dev/null
++++ b/notes/guide/cq-weekly.md
+@@ -0,0 +1,43 @@
++# CQ Weekly Report: what becomes a table, what becomes entries
++
++Every assignment for an issue of *CQ Weekly Report* names this guide. It says in what form *CQ*'s standing features are set out. It adds no limit and no ground for passing over: what is told is in `rules/content.md` alone, and the rest of an issue is read as any other source. The owner's words are in `rules/owner-words/2026-12.md` (Dec. 23, 2026, the entries on *CQ*).
++
++## Tables
++
++A table stands beneath one calendar entry, on the issue's date, whose line says what the feature is and gives its totals. Its rows are kept in a data file of their own, not in the line. What each table looks like is settled in the code that draws it (the STYLE notes at the head of the file); a reader writes only the data. Copy the figures, dates and columns as *CQ* prints them, from the page image, in *CQ*'s order; leave a blank blank. Where *CQ* errs, keep its figure in the row and say in the file's `note` what is right, and by what source.
++
++- **Members' scores** (presidential support, party unity, Conservative Coalition, participation, and the like): `congress/scores/<key>.yaml`, the entry tagged `scores:<key>`; `tools/bib/scores.py`.
++- **Members' religion**: `congress/religion-<year>.yaml`; `tools/bib/religion.py` and `congress-opening.md`.
++- **The legislative box score** ("Congressional Boxscore: Major Legislation"): `congress/boxscores/<date>.yaml`, the entry tagged `boxscore:<date>` (the code that draws it waits on the owner's word on the mock-up of Dec. 23, 2026; the data files can be written before it). One table for each box score printed, a row a bill, shown open, never folded. The entry's line keeps the date, the party totals and vacancies, how many bills there are and how many are law, signed or vetoed, and what has changed since the last box score.
++- **A President's requests** ("Boxscore" of what was asked and approved): the same directory and tag, one row a subject, its columns *CQ*'s own.
++
++A table does not stand in for entries. Each dated step in a box score (reported, passed, signed, vetoed) is a unit of its own day: find its entry, or make it (C7). Its row then names that entry, and the table links to it.
++
++```yaml
++congress: 86
++date: '1960-07-01'                  # as of
++card: w.cq-weekly-report
++issue: '1960-07-01'
++page: ii
++parties: {Senate: [65, 35, 0], House: [280, 152, 5]}      # Democrats, Republicans, vacant
++rows:
++  - name: Depressed areas           # CQ's name for the bill, its abbreviations written out
++    bills: [S. 722]
++    house: [{what: Reported, date: '1959-05-14'}, {what: Passed, date: '1960-05-04', entry: cal.1960-05-04.jobs-and-wages}]
++    senate: [{what: Reported, date: '1959-03-18'}, {what: Passed, date: '1959-03-23'}]
++    status: {what: Vetoed, date: '1960-05-13', entry: cal.1960-05-13.jobs-and-wages}
++  - name: Postal rate increase
++    bills: [S. 3192, H.R. 11140]
++    house: [{what: Hearings completed}]
++note: 'CQ dates the veto of the pay raise June 29; the message is of June 30.'
++```
++
++## Entries
++
++- **Race previews and forecasts** (the candidates in each State, the ratings of each race): a parent entry for each State, and a subentry (`part_of:`) for each race in it, Senate, Governor, each House district. The parent states what is true of the State as a whole; the race's candidates, *CQ*'s account of them and its rating go in the subentry. Not a table. How parents and subentries are written: `entries.md`, "Standing conditions and subentries".
++- **Tables whose matter has a home already** (roll calls, committees, appropriations, primaries, returns): `committees.md`, `rosters-elections.md`, `budgets-bills.md`, `primaries.md`, `elections.md`, `governors.md` say where it goes.
++- Any other long table: set it out in entries, and say in the report that it might make a table.
++
++## Citing
++
++Give the page as printed. The box score is often on the inside of the front cover, which has no number of its own: the contents list calls it "ii", and so do we ("July 1, 1960, ii"), never the number before the issue's first page.
+diff --git a/sources/people.yaml b/sources/people.yaml
+index 1ff42c25a..5db89fad6 100644
+--- a/sources/people.yaml
++++ b/sources/people.yaml
+@@ -7209,3 +7209,34 @@ pham-phu-quoc: {name: Phạm Phú Quốc, polity: rvn}
+ phoui-souvannavong: {name: Phoui Souvannavong, polity: la}
+ emily-sears-lodge: {name: Emily Sears Lodge, polity: us}
+ martin-van-buren: {name: Martin Van Buren, polity: us}
++edward-a-ackerman: {name: Edward A. Ackerman, polity: us}
++a-l-miller: {name: A. L. Miller, polity: us}
++leonard-h-goldstein: {name: Leonard H. Goldstein, polity: us}
++edmund-c-bunker: {name: Edmund C. Bunker, polity: us}
++maurice-rosenblatt: {name: Maurice Rosenblatt, polity: us}
++r-c-felknor: {name: R. C. Felknor, polity: us}
++jack-kearns: {name: Jack Kearns, polity: us}
++carmen-basilio: {name: Carmen Basilio, polity: us}
++john-dejohn: {name: John DeJohn, polity: us}
++joseph-netro: {name: Joseph Netro, polity: us}
++gabriel-genovese: {name: Gabriel Genovese, polity: us}
++frankie-carbo: {name: Frankie Carbo, polity: us}
++james-c-norris: {name: James C. Norris, polity: us}
++joseph-kuda: {name: Joseph Kuda, polity: us}
++sonny-liston: {name: Sonny Liston, polity: us}
++frank-palermo: {name: Frank Palermo, polity: us}
++john-j-vitale: {name: John J. Vitale, polity: us}
++joseph-barone: {name: Joseph Barone, polity: us}
++frank-mitchell: {name: Frank Mitchell, polity: us}
++anthony-bernhard: {name: Anthony Bernhard, polity: us}
++ike-williams: {name: Ike Williams, polity: us}
++bernie-glickman: {name: Bernie Glickman, polity: us}
++virgil-akins: {name: Virgil Akins, polity: us}
++don-jordan: {name: Don Jordan, polity: us}
++rocky-marciano: {name: Rocky Marciano, polity: us}
++jersey-joe-walcott: {name: Jersey Joe Walcott, polity: us}
++harry-matthews: {name: Harry Matthews, polity: us, apart: [matthews-h-freeman, matthews-h-keith]}
++tony-demarco: {name: Tony DeMarco, polity: us}
++willie-pep: {name: Willie Pep, polity: us}
++jake-lamotta: {name: Jake LaMotta, polity: us}
++george-o-chambers: {name: George O. Chambers, polity: us}
