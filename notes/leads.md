@@ -4060,3 +4060,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Whether Lamrani of the Office chérifien des phosphates (no. 162) is Mohamed Karim-Lamrani, and is the Lamrani of Ibrahim's cabinet (no. 29), as the volume's index has it.
 ### Records not yet read
 - The unprinted Brussels, Léopoldville, Belgrade, Tunis, Addis Ababa, Conakry and Geneva telegrams and despatches, and the *Le Monde* issues of 1960 (rows in inbox/witnesses/2026-12-23-ddf-1960-1o2d-sonnet.yaml, none read).
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 34-63, those of order 2 (aapd-1961-o2b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-o2b-sonnet.md)
+
+### Records not yet read
+
+- AAPD 1962, vols. I and III: the documents on Samorè and Splett (cited by no. 42 n.8, p. 173); the entry of Aug. 21, 1962, rests on the 1961 volume's note. With [[cal.1962-08-21.west-germany]].
+- The U.S. draft memorandum of Jan. 11, 1961, on the balance of payments (p. 229 n.8, from no. 5): not in the series. With [[cal.1961-01-11.west-germany-2]].
+
+### Dates to check
+
+- Strauss against developing Blue Streak further (p. 156 n.10) is told "By Feb. 7"; the day he said it is open. With [[cal.1961-02-07.space-3]].
