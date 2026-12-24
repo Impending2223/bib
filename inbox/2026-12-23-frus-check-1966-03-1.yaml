@@ -1,0 +1,830 @@
+patch: frus-check-1966-03-1
+by: frus-check-1966-03-1, Sonnet
+ops:
+# doc. XXX 129
+- add:
+    entry:
+      id: cal.1966-03-01.china-4
+      when: Mar. 1
+      date: '1966-03-01'
+      place: washington
+      thread: china
+      also: [taiwan]
+      part_of: cal.1966-03-01.china
+      c: 'Thomson on why the flexible approach was neglected: bitterness over the "loss of China" and Korea, the Democrats feeling most exposed, Taiwan''s rival claim a brake; and Peking, above all since the Great Leap''s failure, would spurn any initiative, the U.S. its Public Enemy Number One, the USSR close second. Domestic objections now count far less. Aims: show the Chinese people no implacable hostility, rebut allies'' and neutrals'' view of obsessive, irrational Americans, put the onus on Peking; in time offer its leaders, successors and doubters other relations and break down China''s distorted view of the world.'
+      n: 'Memorandum from Thomson to Valenti, [FRUS 1964–68, XXX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v30/d129). Made public: FRUS 1964–68, XXX (1998). Names: Thomson.'
+      tags: [name:thomson-james-c-jr, polity:prc, a:polity:us]
+- edit:
+    id: cal.1966-03-01.china
+    base: 5861100b
+    kind: expand
+    set:
+      c: 'Thomson to Valenti, at his request, "Some Propositions on a China Strategy": help "domesticate" the Chinese revolution by deterring aggression, aiding China''s neighbors, and, neglected since Korea, flexible initiatives to erode the totalitarian state (contacts, travel, trade). Thomson lists ending the travel ban, inviting Chinese visitors, selling medicines and food, more trade, China in disarmament talks, seating Peking in the UN without ejecting Taipei, moving the Warsaw talks. All would be rejected for now, their effect at best marginal; low risk while firmness shows in Southeast Asia. Told apart: why neglected, and the aims.'
+- add-words:
+    id: cal.1965-12.china
+    after: end
+    words: By Thomson's account it drew wide press support and no criticism in Congress.
+    text: '[FRUS 1964–68, XXX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v30/d129)'
+# doc. XXXIII 163
+- edit:
+    id: cal.1966-03-01.transition-and-staff-nsc
+    base: ccc91d5b
+    kind: expand
+    set:
+      c: 'Valenti to Johnson, on replacing McGeorge Bundy: make Komer Acting Special Assistant within days, lest unfilled posts make stories; the staff would approve. Komer is tough and able, though petulant, emotional and perhaps uneasy at McNamara''s and Rusk''s level, faults Johnson''s confidence would cure. Name Walt Rostow the State Department''s equivalent of Ambassador Porter, on the peace operation, covering Rostow''s expected "hard line"; bring Goodpaster in as military adviser. Gather the bright young staff within a week or so to talk on Vietnam and the world. Valenti encloses a recent memorandum on the job. Told apart: the staff.'
+- edit:
+    id: cal.1966-03-01.transition-and-staff-nsc-2
+    base: af76d565
+    kind: correct
+    set:
+      c: 'Valenti on the staff: Hamilton, 27, an excellent writer, and Thomson, 34, rank one and two; Thomson, the most imaginative, is wanted back by Harvard but would likely stay if shown needed. Keep Haynes, a young Negro lawyer on Africa under Komer, among the smartest, and Bator, Komer''s fellow deputy, loyal and able. Outside: Farr of AID, Puhan of the German desk, Whiting of intelligence research, its chief Hughes ("one of the ablest men at the State Department"), and Klein. Keeny, on the staff for science, is well spoken of, Bundy having depended on Keeny.'
+      n: 'Memorandum from Valenti to Johnson, [FRUS 1964–68, XXXIII, doc. 163](https://history.state.gov/historicaldocuments/frus1964-68v33/d163). Made public: FRUS 1964–68, XXXIII (2004). Names: Valenti, Hamilton, Thomson, Haynes, Komer, Bator, Farr, Puhan, Whiting, Hughes, Klein, Keeny, Bundy. The Papers, XXXIII, doc. 163, put Keeny on Bundy''s staff.'
+- names:
+    id: cal.1966-03-01.transition-and-staff-nsc-2
+    add: [Komer]
+    tags: [name:komer-robert-w]
+# doc. XXXIII 164
+- add-words:
+    id: cal.1966-03-31.transition-and-staff
+    after: end
+    words: Asked whether Rostow takes over all or many of Bundy's duties, Johnson says that would be inaccurate.
+    text: '[FRUS 1964–68, XXXIII, doc. 164](https://history.state.gov/historicaldocuments/frus1964-68v33/d164)'
+# doc. XXXIII 55
+- add:
+    entry:
+      id: cal.1966-03-01.transition-and-staff-3
+      when: By Mar. 1
+      date: '1966-03-01'
+      place: washington
+      thread: transition-and-staff
+      part_of: cal.1966-03-01.transition-and-staff-2
+      c: 'State''s geographic bureaus to replace desk officers and office directors with "Country Directors", one senior officer for a country, or a few small ones, answering to the Assistant Secretary, cutting "layering" as Rusk wants. Ball, Crockett, Palmer, Read and U. Alexis Johnson worked out the change, Johnson taking it up with each geographic Assistant or Acting Assistant Secretary; all agree. Papers for Rusk''s approval are being prepared.'
+      n: 'Memorandum from Johnson to Rusk, [FRUS 1964–68, XXXIII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v33/d55). Made public: FRUS 1964–68, XXXIII (2004). "FSO 1 or 2"; directly responsible to the Assistant Secretary. Names: Ball, Crockett, Palmer, Read, Johnson, Rusk. Check: the day of the agreement.'
+      tags: [name:ball-george-w, name:crockett-william-j, name:palmer-joseph-ii, name:read-benjamin-h, name:johnson-u-alexis, name:rusk-dean]
+- edit:
+    id: cal.1966-03-01.transition-and-staff-2
+    base: ff4f20ab
+    kind: correct
+    set:
+      c: 'U. Alexis Johnson to Rusk: Taylor sends the President tomorrow the final draft of the overseas-direction directive, long negotiated and concurred in by McNamara, the Joint Chiefs, Bell, Raborn, Marks, Schultze and, for State, Johnson; compromised in places but workable. Taylor recommends telling Congressional leaders (Johnson adds Senator Jackson) and a launch by the President at a Cabinet meeting, despite Rusk''s reservations, then a Moyers statement, which Johnson is asked to draft. Johnson urges a departmental order, Rusk meeting the Assistant Secretaries, and a spokesman''s statement. Told apart: Country Directors.'
+      n: 'Memorandum from Johnson to Rusk, [FRUS 1964–68, XXXIII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v33/d55). The spokesman at the noon briefing, if the White House has spoken; approved by the President Mar. 2 (n.2). Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson, Rusk, Taylor, McNamara, Bell, Raborn, Marks, Schultze, Jackson, Moyers. The Papers, XXXIII, doc. 55, give Senator Jackson as Johnson''s suggestion.'
+      tags: [name:johnson-u-alexis, name:rusk-dean, name:taylor-maxwell, name:mcnamara-robert-s, name:bell-david-e, name:raborn-william-f-jr, name:marks-leonard-h, name:schultze-charles-l, name:jackson-henry-m, name:moyers-bill]
+# doc. IX 117
+- edit:
+    id: cal.1961-07-11.foreign-aid
+    base: 0c3046e4
+    kind: correct
+    set:
+      c: Tokyo. The meeting that makes the Development Assistance Group the Development Assistance Committee, Ball there. Between sessions Ball sounds the delegations, one by one, for Japan's membership in the OECD, and reviews with Japanese ministers the trade problems between the two governments. By Ball's account.{1} The Group, at its fifth meeting, also agrees to ask the OEEC Council to have its Fiscal Committee study fiscal incentives for private investment.{2}
+      n: '[FRUS 1964–68, IX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v09/d117) (para. 25). [[w.ball-past-has-another-pattern]], 195–97. See [[cal.1961-07-01.japan]]. Names: Ball. The Papers, IX, doc. 117, have the request go through the OEEC Council.'
+- add:
+    entry:
+      id: cal.1966-03-02.foreign-aid-4
+      when: Mar. 2
+      date: '1966-03-02'
+      place: paris
+      thread: foreign-aid
+      part_of: cal.1966-03-02.foreign-aid
+      c: 'The group''s report: official aid cannot meet all needs, and private capital brings enterprise and training. It urges better coordination of aid and private investors; a look at how official aid and firms share technical assistance and could more; later, a study of investment''s impact in selected countries; conferences only with the host''s full agreement; the World Bank to be asked to weigh private investment in consultative groups. Several delegations doubt general incentive studies, recipients'' own policies mattering most.'
+      n: 'Report by the Development Assistance Committee''s Ad Hoc Group on Private Investment (DAC(66)6), [FRUS 1964–68, IX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v09/d117) (paras. 2, 4, 9, 10, 13, 16, 24). Members taking part: Austria, Belgium, the EEC Commission, France, Germany, Japan, the Netherlands, Norway, Sweden, the United Kingdom and the United States (n.5). Made public: FRUS 1964–68, IX (1997).'
+- add-words:
+    id: cal.1966-03-02.foreign-aid
+    after: end
+    words: Austria, Belgium, the EEC Commission, France, Germany, Japan, the Netherlands, Norway, Sweden, Britain and the United States take part.
+    text: '[FRUS 1964–68, IX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v09/d117)'
+# doc. X 117
+- edit:
+    id: cal.1966-03-02.defense
+    base: 598b9d7a
+    kind: expand
+    set:
+      c: 'Enthoven to McNamara, enclosing tables: against the median, likelier Soviet threat (most earlier reckonings used the maximum plausible one), U.S. ability to hit the Sino-Soviet targets, Assured Destruction and Damage Limiting together, rises sharply 1966–71; by 1971 missiles alone, striking first, could destroy most of their strategic offensive forces, more with bombers. Targeting to minimize Soviet damage potential is being calculated. Enthoven expects to use the figures in the next strategic-forces memorandum for the President; the results "so striking," a table is in McNamara''s testimony book. McNamara is stamped as having seen it Apr. 6.'
+      n: 'Memorandum from Enthoven to McNamara, [FRUS 1964–68, X, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v10/d117). NIE 11–8–65 median estimates; SIOP-like targeting; no Soviet ABMs or very high hardened-missile numbers assumed; Minuteman I 800, 700, 400, 100 in 1966, 1967, 1969, 1971; Minuteman II 80, 300, 550, 600; Minuteman III 0, 0, 50, 300; Titan II 54 throughout; Polaris A2/A3 (66 percent at sea) 512, 656, 656, 656; reliability from Blue Lance; stamped Apr. 6, "Sec Def has seen". Made public: FRUS 1964–68, X (2001). Names: Enthoven, McNamara.'
+# doc. XI 121, 122
+- add:
+    entry:
+      id: cal.1966-02-22.testing-npt
+      when: Feb. 22–24
+      date: '1966-02-22'
+      place: moscow
+      thread: testing-npt
+      also: [britain, soviet-union-leadership]
+      part_of: cal.1966-02-22.soviet-union-leadership
+      c: 'As Chalfont tells NATO: Kosygin, harder than other Soviets, calls nuclear sharing the one "insuperable" obstacle to a non-proliferation treaty, impossible while NATO contemplates bringing West Germany closer to nuclear weapons, even by consultation, and rejects Britain''s view that nothing planned proliferates. Britain, eager to ban underground tests, offers to discuss how many on-site inspections; the Soviets allow only external monitoring, no variation, and would abolish delivery vehicles, not freeze them. Nuclear-free zones: agreed for Latin America and Africa, not Central Europe, where Britain requires a political settlement with German reunification.'
+      n: 'Telegrams from the Mission to NATO to the Department of State, [FRUS 1964–68, XI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v11/d121); [FRUS 1964–68, XI, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v11/d122). "Last week" (doc. 121, Mar. 2); the Soviets showed no interest in the Egyptian and Swedish suggestions of challenge inspections and called a freeze inspection without disarmament. Made public: FRUS 1964–68, XI (1997). Names: Chalfont, Kosygin. Check: the day.'
+      tags: [name:chalfont, name:kosygin-aleksei, polity:ussr, polity:uk]
+- edit:
+    id: cal.1966-02-22.soviet-union-leadership
+    base: 8e12f735
+    kind: correct
+    set:
+      c: Moscow. Wilson, Prime Minister of the United Kingdom. Brezhnev attends the lunch in the Granovitaya Palata Feb. 22, 1 to 4, and negotiates Feb. 23, 2 to 4 p.m. With him Gromyko, Smirnovsky, Roshchin, Sukhodrev and Kazanov; with Wilson Frank Cousins, Lord Chalfont, the ambassador Harrison, Sir Burke Trend and D. A. Greenhill.{1} Chalfont gives NATO on Mar. 2 an account of the talks with Kosygin on nuclear sharing, a test ban, delivery vehicles and nuclear-free zones, told apart.{2}
+      n: 'FRUS 1964–68, XI, docs. [121](https://history.state.gov/historicaldocuments/frus1964-68v11/d121), [122](https://history.state.gov/historicaldocuments/frus1964-68v11/d122). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 110 (Feb. 22–23). Telegram 4853 to London, [FRUS 1964–68, XI, doc. 119](https://history.state.gov/historicaldocuments/frus1964-68v11/d119) (n.2: Wilson and Chalfont in Moscow Feb. 22–24, talks with Kosygin and Brezhnev). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 110 (2016). Names: Brezhnev, Gromyko, Wilson, Smirnovsky, Roshchin, Sukhodrev, Kazanov, Cousins, Chalfont, Harrison, Trend, Greenhill, Kosygin. The account, FRUS 1964–68, XI, docs. 121 and 122, is set out in an entry of its own.'
+- edit:
+    id: cal.1966-03-01.testing-npt
+    base: be7e1f42
+    kind: correct
+    set:
+      c: Geneva. By Chalfont's account to NATO, Poland's representative at the Eighteen-Nation Disarmament Committee goes a step further than the Soviets, objecting "to any increased influence in the Western alliance by the FRG."
+      n: 'Telegram from the Mission to NATO to the Department of State, [FRUS 1964–68, XI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v11/d121) (Chalfont, to NATO, Mar. 2). See [[cal.1966-03-02.testing-npt]]. The telegram, doc. 121, gives this as Chalfont''s report.'
+- edit:
+    id: cal.1966-03-02.testing-npt
+    base: 6a3232eb
+    kind: correct
+    set:
+      c: 'North Atlantic Council. Chalfont briefs on the Moscow talks. The Soviets'' widening of proliferation, from ownership to access to "association" for West Germany, is a "moving target," Cleveland and Chalfont agree; Chalfont calls it untenable, for the U.S. to judge whether final, but thinks the Soviets serious, in time to accept arrangements shown not to proliferate, while exploiting alliance splits. To Alessandrini, Chalfont credits "political forms of proliferation" to Gromyko; the Soviets seem not to attack existing arrangements, a point Britain did not raise.{1} Cleveland would have Kosygin''s proposal called "unsatisfactory" at Geneva, lest the Soviets exploit it, and aim at a UN resolution.{2}'
+      n: 'Telegram from the Mission to NATO to the Department of State, [FRUS 1964–68, XI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v11/d121). "March 2"; [FRUS 1964–68, XI, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v11/d122) (n.3, Cleveland on Kosygin''s proposal; Geneva the best venue for further talks, NATO going on with Western security arrangements). Cabled 2116Z (doc. 121) and, Mar. 3, 1950Z (doc. 122). Chalfont: the Soviet position unnegotiable; an East-West agreement on what a treaty would bar is the urgent need, a matter for high-level political decision. Made public: FRUS 1964–68, XI (1997). To check: telegram 5416 from Paris, Mar. 2, 1966, Department of State, Central Files, DEF 18 (cited by FRUS 1964–68, XI, doc. 122 n.3). See [[cal.1966-02-01.testing-npt]]. Names: Chalfont, Alessandrini, Gromyko, Cleveland, Kosygin. The telegram, doc. 121, gives "moving target" as Cleveland''s and Chalfont''s.'
+- edit:
+    id: cal.1966-02-01.testing-npt
+    base: 9af34ec8
+    kind: correct
+    set:
+      c: Kosygin's message to the Eighteen-Nation Disarmament Committee proposes, among other things, a non-proliferation treaty clause banning the use of nuclear weapons against non-nuclear parties that have none on their territory.
+      n: 'Telegram from the Mission to NATO to the Department of State, [FRUS 1964–68, XI, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v11/d122) (n.3, quoting Documents on Disarmament, 1966, 9–13). To check: *Documents on Disarmament, 1966*, 9–13 (cited by FRUS 1964–68, XI, doc. 122 n.3). Names: Kosygin. Check: the place. Doc. 122 n.3 quotes the clause as on "use".'
+- names:
+    id: cal.1966-03-01.testing-npt
+    add: [Chalfont]
+    tags: [name:chalfont]
+# doc. XII 55
+- add-words:
+    id: cal.1966-03-02.france
+    after: end
+    words: 'Told apart: the reasons.'
+    text: '[FRUS 1964–68, XII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v12/d55)'
+- add:
+    entry:
+      id: cal.1966-03-02.france-4
+      when: Mar. 2
+      date: '1966-03-02'
+      place: washington
+      thread: france
+      also: [europe-and-the-alliance]
+      part_of: cal.1966-03-02.france
+      c: 'Rusk''s reasons: de Gaulle''s views, resting on a messianic belief in France''s glory, will not change, and attempts to propitiate would only raise de Gaulle''s demands; accommodation would mean giving up major U.S. aims, too high a price, the more as de Gaulle lacks majority support for many policies. Basic French views and interests, not de Gaulle''s predilections, to get due weight; dissuading or bargaining over withdrawal of U.S. forces unwise, though French caretaking of the supply line would help.'
+      n: 'Circular Telegram from the Department of State to All NATO Missions, [FRUS 1964–68, XII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v12/d55). The recent evidence is not named. Made public: FRUS 1964–68, XII (2001). Names: Rusk, de Gaulle.'
+      tags: [name:rusk-dean, name:de-gaulle-charles]
+# doc. XIII 134
+- edit:
+    id: cal.1965-09-09.european-community
+    base: '92477214'
+    kind: correct
+    set:
+      c: 'De Gaulle''s press conference: against the Commission and majority voting.{1} His themes also: the economic and social situation, international politics, the institutions and the President''s role.{2} By Ball''s later account, de Gaulle outlines to Ball that month the action against NATO now expected.{3}'
+      n: '[FRUS 1964–68, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v13/d134). [[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 9, 1965. Check: the record. Check: the day of de Gaulle''s talk with Ball. See [[cal.1965-06-30.european-community]]. Names: de Gaulle, Ball. Ball, XIII, doc. 134, says de Gaulle outlined it "to me".'
+    settles: ['Check: that Ball''s']
+- names:
+    id: cal.1965-09-09.european-community
+    add: [Ball]
+    tags: [name:ball-george-w]
+- edit:
+    id: cal.1966-03-02.france-2
+    base: d16c4408
+    kind: correct
+    set:
+      c: 'Ball to Johnson: the action against NATO that de Gaulle outlined to Ball in September seems about to come (contacts in the French government, de Leusse''s outline, a Reuters leak in Paris): presumably bilateral agreements denounced, above all on U.S. facilities; French personnel out of NATO establishments, SHAPE perhaps soon moved; French divisions to stay in Germany outside NATO. If called in first, Bohlen is to call this most serious and seek instructions, buying time; Bohlen and Cleveland probably home for consultation; Lucet to hear its gravity next morning.'
+      n: 'Memorandum from Ball to Johnson, [FRUS 1964–68, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v13/d134). Items 1–4, not printed: Rusk''s briefing of members of Congress on Vietnam, the briefing of the American Legion''s Foreign Relations Commission, testimony on Panama before Senate Foreign Relations, shipping to North Vietnam (headings told below). The instruction to Bohlen was sent at 8:28 p.m. (n.3). Made public: FRUS 1964–68, XIII (1995). To check: telegram 4249 to Paris, Mar. 2, 1966 (cited by FRUS 1964–68, XIII, doc. 134 n.3). Names: Ball, Johnson, de Gaulle, de Leusse, Bohlen, Cleveland, Lucet. Doc. 134 has de Gaulle outline the action to Ball.'
+# doc. XIV 153
+- edit:
+    id: cal.1966-03-02.soviet-union-culture
+    base: 5a9634af
+    kind: expand
+    set:
+      c: 'Washington. Talks open to renew the U.S.–Soviet exchanges agreement, from science to tourism, for 1966–67, the fifth since 1958. Rusk to Johnson: the Soviets, long slow to start, give a draft and want to finish in two weeks (1964–65''s talks took 46 days); the U.S. will cooperate promptly if old arguments stay closed, and insists on reciprocity: no Soviet performance without a firm contract for an American one, after "Hello, Dolly!"; distribution of *Amerika*; access for exhibits; no by-passing State with private groups. Told apart: the Soviet draft.'
+      n: 'Memorandum from Rusk to Johnson, [FRUS 1964–68, XIV, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v14/d153). Hard bargaining but no serious problems expected in scientific, technical, agricultural, medical, educational, film, cultural, sport and tourist fields. Made public: FRUS 1964–68, XIV (2001). Names: Rusk, Johnson.'
+- add:
+    entry:
+      id: cal.1966-03-02.soviet-union-culture-2
+      when: Mar. 2
+      date: '1966-03-02'
+      place: washington
+      thread: soviet-union-culture
+      also: [soviet-union]
+      part_of: cal.1966-03-02.soviet-union-culture
+      c: 'Rusk on the Soviet draft: it trims the exchanges somewhat, in keeping with the Vietnam atmosphere, and drops the words of earlier agreements implying a wish for friendlier relations; the Soviets may have seriously debated stopping the exchanges. The U.S. would stress expansion and better relations but not fight hard; the important thing is to keep the program going, on a fully equitable basis. Rusk will report again before the talks end.'
+      n: 'Memorandum from Rusk to Johnson, [FRUS 1964–68, XIV, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v14/d153). Made public: FRUS 1964–68, XIV (2001). Names: Rusk.'
+      tags: [name:rusk-dean]
+# doc. XXII 121
+- edit:
+    id: cal.1966-03-02.middle-east-iran-arms
+    base: e6e5783d
+    kind: expand
+    set:
+      c: 'Tehran. The Shah to the Majlis deputies: Iran booming, ten percent growth in the year, prices stable, reform paying off, by "the inborn Iranian genius"; foreign and domestic critics proved wrong, "We take no orders"; development and defense both, Khuzistan and the south to be defended though there were no oil; Iran cannot surrender its destiny to foreigners, even close friends; Iran keeps its importance for regional security.'
+      n: 'Telegram from the Embassy in Iran to the Department of State, [FRUS 1964–68, XXII, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v22/d121). Population up 2.5 percent; investment picking up, labor satisfied, farmers working harder; "various affronts to Iran''s position, status, dignity and interests" in the Gulf. To check: Embtel 1181, Mar. 2, 1966, Central Files, FN 16 IRAN (cited by FRUS 1964–68, XXII, doc. 121 n.2). Names: Pahlavi. Check: the day of the speech.'
+- add:
+    entry:
+      id: cal.1966-03-02.middle-east-iran-arms-3
+      when: Mar. 2
+      date: '1966-03-02'
+      place: tehran
+      thread: middle-east-iran-arms
+      also: [middle-east-iran-oil, iran]
+      part_of: cal.1966-03-02.middle-east-iran-arms-2
+      c: 'Meyer on the Shah''s grievances: privately against "Harvard economists", Iranians alone to decide what is best for Iran; American "papa knows best" on Iran''s arms an affront, Iran able to buy what it needs; U.S. balance-of-payments policy a threat to its progress; a public scene the best way with Uncle Sam. Pakistan''s crisis last fall still troubles the Shah, whose self-reliance Meyer reads as serving allies and peace, U.S. intervention risking a wider war, another Vietnam. An aide: the only way to get one''s way with Americans is to be difficult. The threats include buying Soviet arms.'
+      n: 'Telegram from the Embassy in Iran to the Department of State, [FRUS 1964–68, XXII, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v22/d121). The aide cites recent aid to the UAR and Turkey; the embassy keeps business as usual; conversations with American visitors show the campaign. Made public: FRUS 1964–68, XXII (1999). Names: Meyer, Pahlavi.'
+      tags: [name:meyer-armin-h, name:pahlavi-mohammed-reza, a:polity:us]
+- add-words:
+    id: cal.1966-03-02.middle-east-iran-arms-2
+    after: end
+    words: 'Told apart: the grievances.'
+    text: '[FRUS 1964–68, XXII, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v22/d121)'
+# doc. XXVI 327
+- edit:
+    id: cal.1966-03-02.philippines
+    base: f52d8134
+    kind: expand
+    set:
+      c: 'CIA to the 303 Committee: a proposal (partly withheld) to meet the Philippines'' political deterioration and insecurity with a movement channeling nationalism along Christian-Democratic lines, reform starting from peasants and Church. Land tenure a basic cause of rural poverty, backwardness and agrarian unrest; the 1963 Agricultural Land Reform Code adequate but too complex, in deference to interests, to be pressed.{1} A central flaw, the CIA says, has been reform by government decree rather than from a popular base.{2}'
+      n: 'Memorandum from the CIA to the 303 Committee, [FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327). Commonwealth-era land reform and purchase of the "friar" lands recalled; approved by telephone Apr. 11 (n.2). Made public: FRUS 1964–68, XXVI (2000).'
+- add:
+    entry:
+      id: cal.1966-03-02.philippines-2
+      when: Mar. 2
+      date: '1966-03-02'
+      place: washington
+      thread: philippines
+      also: [intelligence]
+      part_of: cal.1966-03-02.philippines
+      c: 'CIA on Philippine land reform: a fairly dramatic action is needed to teach peasants their rights, show politicians and vested interests the need, and push the government. The task is not to begin anew but to build on progress under Magsaysay, to some extent Garcia and lately Macapagal, moderate opposition and make peasants demand reform; without action, delay will go on. The army is heavily engaged in civic action.'
+      n: 'Memorandum from the CIA to the 303 Committee, [FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327). Made public: FRUS 1964–68, XXVI (2000). Names: Magsaysay, Garcia, Macapagal.'
+      tags: [name:magsaysay-ramon, name:garcia-carlos-p, name:macapagal-diosdado, a:polity:us]
+- add:
+    entry:
+      id: cal.1966-03-02.philippines-3
+      when: By Mar. 2
+      date: '1966-03-02'
+      thread: philippines
+      c: The Philippines' Presidential Assistant for Community Development and the private Philippine Rural Reconstruction Movement agree to coordinate their civic action and reform programs instead of competing.
+      n: 'Memorandum from the CIA to the 303 Committee, [FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327) ("recently"). Made public: FRUS 1964–68, XXVI (2000). See [[cal.1966-03-02.philippines]]. Check: the day.'
+# doc. XXVIII 227
+- edit:
+    id: cal.1966-03-14.laos
+    base: c9adba24
+    kind: correct
+    set:
+      c: Sullivan reports having twice let U.S. aircraft use napalm, at Lao request; MACV and the 2d Air Division want to use it in Tiger Hound and Steel Tiger, and General Ma in some operations. Sullivan sees no problem in Communist charges; the worry is a mistaken strike on a friendly village. Sullivan asks Washington to review it.
+      n: 'Telegram from the Department of State to the Embassy in Laos, [FRUS 1964–68, XXVIII, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v28/d227) (n.3; the Pathet Lao and North Vietnamese had already charged its use). Made public: FRUS 1964–68, XXVIII (1998). To check: Telegram 984 from Vientiane, Mar. 14, 1966 (cited by FRUS 1964–68, XXVIII, doc. 227 n.3). See [[cal.1966-03-23.laos]]. Names: Sullivan, Ma. The Papers, XXVIII, doc. 227 n.3, say where they want to use it.'
+- edit:
+    id: cal.1966-03-23.laos
+    base: 7ec15702
+    kind: expand
+    set:
+      c: 'State and Defense to Sullivan: napalm should make Panhandle strikes more effective and flexible. If Souvanna concurs, told every precaution is taken, use it on forward-controlled missions against validated Lao air force targets in Steel Tiger, and release it to that air force for General Ma''s use; not confined to the Shining Brass area, which would add another boundary; elsewhere, as before, with concurrence in emergency. Its use not to be publicly confirmed, though it may become known.'
+      n: 'Telegram from the Department of State to the Embassy in Laos, [FRUS 1964–68, XXVIII, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v28/d227). 7:23 p.m.; Steel Tiger areas D, E, F and G; 2d Air Division OPORD 433–66; rule against villages, inhabited areas, civilians and friendly troops; elsewhere also where an action under way would otherwise fail; repeated to Bangkok, Saigon, CINCPAC, MACV and 2d Air Division; "we must anticipate possibility that it may become matter of public knowledge". Made public: FRUS 1964–68, XXVIII (1998). Names: Sullivan, Souvanna, Ma.'
+# doc. XXXIII 57
+- edit:
+    id: cal.1966-03-01.vietnam-pacification
+    base: e3dde5d4
+    kind: expand
+    set:
+      c: 'Taylor to Johnson: a Director of Viet-Nam Programs can be designated consistently with the new interdepartmental organization Taylor proposes, but the two should be acted on together, Vietnam being the most important such activity abroad.'
+      n: 'Memorandum from Komer to Johnson, [FRUS 1964–68, XXXIII, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v33/d57) (n.2). Made public: FRUS 1964–68, XXXIII (2004). To check: Taylor to Johnson, Mar. 1, 1966, National Defense University, Taylor Papers, Box 63, Folder E (cited by FRUS 1964–68, XXXIII, doc. 57 n.2). See [[cal.1966-03-02.vietnam-pacification]]. Names: Taylor, Johnson. Check: the place.'
+- edit:
+    id: cal.1966-03-02.vietnam-pacification
+    base: bf4d0ea6
+    kind: expand
+    set:
+      c: 'Komer to Johnson: the Taylor plan just approved may clash with a Vietnam "czar": Taylor would put the director under the Senior Interdepartmental Group as an assistant secretary, and many at State would agree, an exception just now being bothersome; but the lower the civil czar, the harder to crack the whip and get talent. Taylor wants it decided before the directive is publicized; Komer doubts that reason to press, the answer turning on the calibre of man picked.{1} The director would rank level with William Bundy.{2}'
+# doc. XII 56
+- edit:
+    id: cal.1966-03-03.france
+    base: f778c6dc
+    kind: expand
+    set:
+      c: 'Bohlen to Rusk: "most serious reservations": the circular''s line is the policy Bohlen has backed, but the French moves against NATO change everything; de Gaulle means to wreck NATO while keeping its appearance, which the U.S. should not help. To "accede gracefully" would chill the opposition before the 1967 parliamentary elections, persuade the French de Gaulle is right, and shake the alliance. No polemics; say "French Government"; the line might "lay our entire European policy in ruins."{1} Washington should make no final judgment until de Gaulle''s moves are fully conveyed.{2}'
+      n: 'Telegram from the Embassy in France to the Department of State, [FRUS 1964–68, XII, doc. 56](https://history.state.gov/historicaldocuments/frus1964-68v12/d56). Cabled 1655Z. A high French official says there would be "panic" if Frenchmen thought the U.S. alliance undermined; repeated to Ankara, Athens, Bonn, Brussels, Copenhagen, Lisbon, London, Luxembourg, Oslo, Reykjavik, Rome and The Hague. Made public: FRUS 1964–68, XII (2001). See [[cal.1966-03-02.france]]. Names: Bohlen, Rusk, de Gaulle.'
+- names:
+    id: cal.1966-03-03.france
+    add: [de Gaulle]
+    tags: [name:de-gaulle-charles]
+# doc. XXIII 465
+- edit:
+    id: cal.1966-03-03.congo
+    base: d443a7a8
+    kind: expand
+    set:
+      c: 'Rusk to Leopoldville: the IMF''s discouraging view and a Lelyveld article raise the question of the Congo''s next months: the government seems to have lost headway, living day to day, dodging hard decisions; Mobutu sincere but unable to cope; the IMF despairs of Litho and sees little chance of reform. Dubois, the French counselor, thinks Mobutu cannot stay so ineffective and questions Belgian military advisers'' non-military role. Mobutu inept at Bukavu and Elisabethville; Mulamba sharp at Belgians'' attitudes. Rusk asks for an assessment of government, economy, provinces, survival, army cohesion and opposition plans.'
+      n: 'Telegram from the Department of State to the Embassy in the Congo, [FRUS 1964–68, XXIII, doc. 465](https://history.state.gov/historicaldocuments/frus1964-68v23/d465). 6:17 p.m.; the opposition to watch: Tshombe, Kasavubu, Nendaka; hopelessness, State says, not necessarily justified; repeated to Brussels. Made public: FRUS 1964–68, XXIII (2013). Names: Rusk, Mobutu, Litho, Dubois, Mulamba, Tshombe, Kasavubu, Nendaka.'
+# doc. XXIII 466
+- edit:
+    id: cal.1966-03-03.congo-2
+    base: 19280f32
+    kind: expand
+    set:
+      c: 'Fields to FitzGerald: formally end, as of June 30, the CIA''s political-action project in the Congo, which from July 1962 funded key moderates for stability. It ends by its success: large-scale political funding is no longer needed, the aims the same, the means now different. Commitments are settled; some assets kept for intelligence and a future stake, not political action; ending it carries no risk or special cost.'
+# doc. XXIV 259
+- edit:
+    id: cal.1966-03-03.africa
+    base: 9860b701
+    kind: correct
+    set:
+      c: 'Accra. Williams calls on Ankrah and stresses the coming relationship over the timing of recognition; Ankrah understands, expects U.S. recognition a day after Africans move, claims it from Liberia, Madagascar and West Germany, and sends Johnson word: Ghana "will never look east again." Soviet and Chinese missions may stay, hobbled; Russians teaching English was "crazy". Williams says the U.S. will "consider" named aid requests; Ankrah, disturbed to hear they await recognition, promises the first that day or next. Williams praises the orderly police and soldiers.'
+      n: 'Telegram from the Embassy in Ghana to the Department of State, [FRUS 1964–68, XXIV, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v24/d259). Cabled 1845Z, "this afternoon"; Nigeria and OCAM states expected to act soon, and no trouble once the OAU meeting at Addis is over; the Economic Committee asked two days earlier to send requests; "that darn Russian Ambassador was in Flagstaff House every five minutes". Made public: FRUS 1964–68, XXIV (1999). Names: Ankrah, Williams, Johnson. Doc. 259 says the Economic Committee was asked, not Williams'' government.'
+# doc. XXVII 177
+- edit:
+    id: cal.1966-03-03.cambodia
+    base: da15c630
+    kind: expand
+    set:
+      c: 'The Joint Chiefs to McNamara, on water-borne infiltration from Cambodia: intelligence too thin for full courses of action, but now: more Market Time shallow craft, GVN control of Phu Quoc under study; Game Warden river patrols once some 560 more men arrive; the GVN to use its legal powers on the Mekong and Bassac, put military men aboard international shipping to back ineffective customs, announce searches; planning in Saigon. If intelligence verifies Cambodian support, bar U.S.-financed cargo on ships calling at Cambodian ports. Effect only somewhat greater; enforce current controls better at once.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara (JCSM–141–66), [FRUS 1964–68, XXVII, doc. 177](https://history.state.gov/historicaldocuments/frus1964-68v27/d177). NSAM 340''s rule on North Vietnam commerce as the model; further recommendations as intelligence develops; a joint State–Defense message recommended (appendices not printed). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1965-12-29.cambodia]]. Names: McNamara.'
+# doc. IX 180
+- edit:
+    id: cal.1966-02-17.trade-6
+    base: 10b7ce6f
+    kind: expand
+    set:
+      c: Representative Hosmer asks State whether COCOM's recent decision on exporting nuclear power reactors to Soviet-bloc countries, moving them to Battle Act Category B, contravenes the Act's policy and lets the President keep aid to a selling country.
+- edit:
+    id: cal.1966-03-04.trade
+    base: 17630e12
+    kind: expand
+    set:
+      c: 'Solomon to Representative Hosmer: moving civil reactors and their fuel, under IAEA safeguards, from Battle Act Category A to B is lawful, safeguards removing their strategic character; it serves nonproliferation and peaceful uses, like earlier reported moves. Aid to a selling country is then the President''s choice, case by case. Solomon offers, with the AEC, to meet the Joint Committee''s members and staff, as before, informally and in letters to the chairman.{1} The Act, Solomon holds, aims at what would add to the bloc''s military capability, not at its industrial strength.{2}'
+- edit:
+    id: cal.1966-03-04.trade-2
+    base: e2905a46
+    kind: correct
+    set:
+      when: By Feb. 17
+      date: '1966-02-17'
+      c: COCOM decides on the export of nuclear power reactors to Soviet-bloc countries; the United States moves those under IAEA safeguards from Category A to Category B of the Battle Act's lists.
+      n: 'Letter from Solomon to Hosmer, [FRUS 1964–68, IX, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v09/d180) (The listing determination taken, by Solomon). See [[cal.1966-03-04.trade]]. Check: the day of the decision. Hosmer''s letter of Feb. 17, which IX, doc. 180 answers, already calls the decision recent.'
+- add-words:
+    id: cal.1966-03-02.philippines
+    after: end
+    words: 'Told apart: the case for action.'
+    text: '[FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327)'
+# doc. XVIII 278
+- edit:
+    id: cal.1966-03-04.syria
+    base: 4a0f6cf1
+    kind: expand
+    set:
+      c: 'Rusk to the posts: State plans to hand the Syrian chargé two routine circular notes Mar. 7, quietly accepting Syria''s view that no new recognition is needed and signifying continued recognition without highlighting it: given the government''s origin, uncertain nature and cloudy future, neither a sign of support nor of non-recognition. Damascus not to raise it; if Syrians do after delivery, cite the notes, low-key, as normal relations.'
+# doc. XXV 298
+- edit:
+    id: cal.1966-03-04.india-and-china-food
+    base: e8967a13
+    kind: expand
+    set:
+      c: 'Freeman to Johnson on India: foodgrain output still estimated at 76 million tons; procurement and belt-tightening slow. Press Mrs. Gandhi to find exchange for the agreed fertilizer, drawing her into farm policy to ease Subramaniam, weakened; failing that, have India seek about $100 million of fertilizer from West Germany, Japan and others; failing all, consider another $100 million loan. Les Brown goes before Mrs. Gandhi''s visit to see fertilizer plants, Rome pledges and shifting cotton land to grain.{1} India has more than matched the Dec. 10 loan with foreign exchange of its own, but falls far short of its fertilizer targets.{2}'
+- add-words:
+    id: cal.1966-03-04.india-and-china-food
+    after: end
+    words: 'Told apart: the outlook.'
+    text: '[FRUS 1964–68, XXV, doc. 298](https://history.state.gov/historicaldocuments/frus1964-68v25/d298)'
+- add:
+    entry:
+      id: cal.1966-03-04.india-and-china-food-3
+      when: Mar. 4
+      date: '1966-03-04'
+      place: washington
+      thread: india-and-china-food
+      also: [india]
+      part_of: cal.1966-03-04.india-and-china-food
+      c: 'Freeman on India''s 1966/67 crop: recovery after a monsoon failure is seldom complete, reservoirs and soils are short of water, and fertilizer will fall well below the Rome levels (nitrogen 700,000–800,000 tons against 1,000,000), with prices up, sulphur scarce and too little exchange for spare parts. A pound of fertilizer yields about ten of grain, cutting next year''s call on the U.S.; let India off now and targets will be hard to restore. Freeman has talked cotton over with industry and Congress members.'
+      n: 'Memorandum from Freeman to Johnson, [FRUS 1964–68, XXV, doc. 298](https://history.state.gov/historicaldocuments/frus1964-68v25/d298). Freeman will report when Brown returns. Made public: FRUS 1964–68, XXV (2000). Names: Freeman.'
+      tags: [name:freeman-orville-l]
+# doc. XXVI 198
+- edit:
+    id: cal.1966-03-04.indonesia
+    base: 13dcdc6f
+    kind: expand
+    set:
+      c: 'Djakarta embassy to State: the students, unable to topple the government, goad the army to move; some in the army would use them to heat things up and move on Subandrio, Sukarno not the target, but be ready to face Sukarno. Sukarno believes firmness will divide opponents and cow the army, but the old magic is failing. Army action to topple Sukarno soon is unlikely; removing Subandrio and other leftists, not much better than even, still a marked gain. The struggle will be protracted. Told apart: the balance, and the students'' effect.'
+      n: 'Telegram from the Embassy in Indonesia to the Department of State, [FRUS 1964–68, XXVI, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v26/d198). Cabled 0830Z, repeated to Bangkok, CINCPAC, Hong Kong for Ambassador Green, London and others; longer-run prospects far better than before. Made public: FRUS 1964–68, XXVI (2000). Names: Sukarno, Subandrio.'
+- add:
+    entry:
+      id: cal.1966-03-04.indonesia-3
+      when: Mar. 4
+      date: '1966-03-04'
+      place: jakarta
+      thread: indonesia
+      part_of: cal.1966-03-04.indonesia
+      c: 'Embassy on the balance: students know they must lead the army; younger officers are restless; petitions from the ranks, reportedly asked by Suharto to strengthen Suharto''s hand with Sukarno, could give activists more say than wanted; escalation could draw the army openly to the students. Against: Sukarno''s skill, as lately with NU and Muhammadiyah; the army''s muddled tactics, unwillingness to see Sukarno as the problem, reining in of students; a possible diversion, a Malaysia summit, stepped-up confrontation, Philippine trouble or a U.S. crisis.'
+      n: 'Telegram from the Embassy in Indonesia to the Department of State, [FRUS 1964–68, XXVI, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v26/d198). Made public: FRUS 1964–68, XXVI (2000). Names: Suharto, Sukarno.'
+      tags: [name:suharto, name:sukarno]
+- add:
+    entry:
+      id: cal.1966-03-04.indonesia-4
+      when: Mar. 4
+      date: '1966-03-04'
+      place: jakarta
+      thread: indonesia
+      also: [students]
+      part_of: cal.1966-03-04.indonesia
+      c: 'Embassy: the students have galvanized a disparate, passive opposition, retired Western-oriented intellectuals joining them in the streets, housewives feeding and clothing them, vendors giving food; most of Djakarta is with them. Orderly campaigns on prices and inept managers have broken the identification of Sukarno with the state. Even if the army holds back, a healthy reorientation has begun that can eventually bring down the regime.'
+      n: 'Telegram from the Embassy in Indonesia to the Department of State, [FRUS 1964–68, XXVI, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v26/d198). Made public: FRUS 1964–68, XXVI (2000). Names: Sukarno.'
+      tags: [name:sukarno]
+# doc. XXX 130
+- edit:
+    id: cal.1966-03-04.china
+    base: 10b17cc3
+    kind: expand
+    set:
+      c: 'Rusk to Gronouski: the Chinese charges of incidents at sea have been closely checked and McNamara will write; on Gronouski''s advice the idea of moving the China talks to the two embassies at Warsaw is dropped: the Chinese, surely aware of Polish microphones, may be talking to the Poles and Russians too, but the venue stays until their attitude changes. Instructions will come in time for Gronouski''s comment; no basic change expected, but it will be interesting whether Wang brings new attitudes from Peking.'
+      n: 'Letter from Rusk to Gronouski, [FRUS 1964–68, XXX, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v30/d130). Drafted by Dean and cleared for Defense by Cowherd. Made public: FRUS 1964–68, XXX (1998). Names: Rusk, Gronouski, McNamara, Wang. Check: the Chinese ambassador''s full name.'
+# doc. XXXIII 59
+- edit:
+    id: cal.1966-03-04.transition-and-staff-2
+    base: 01f91364
+    kind: expand
+    set:
+      c: 'Rusk and Ball with the Assistant Secretaries on NSAM 341, which makes explicit State''s direction of interdepartmental work abroad, through a Senior Interdepartmental Group chaired by Ball, regional groups under Assistant Secretaries and Country Directors, leaving others'' statutory duties intact. Ball: better exchange of ideas, not stifled dissent, a chance to "put up or shut up"; the chairmanship a challenge. Mann, U. Alexis Johnson, Crockett, Harriman, Hughes and Rostow attend. Told apart: Rusk''s charge.'
+- add:
+    entry:
+      id: cal.1966-03-04.transition-and-staff-7
+      when: Mar. 4
+      date: '1966-03-04'
+      place: washington
+      thread: transition-and-staff
+      part_of: cal.1966-03-04.transition-and-staff-2
+      c: 'Rusk to the Assistant Secretaries: lead by persuasion, deciding if need be, neither following majorities nor playing martinet, success resting on calibre; grasp the President''s whole concerns, help NASA, Commerce and other missions succeed, weigh their views and press national interests even at cost to good relations; lean on the functional bureaus; anticipate crises with Policy Planning; clear the decks for action. No one will be out of a job next Monday; Rusk''s relations with the Assistant Secretaries are unchanged.'
+      n: 'Notes of a Meeting, [FRUS 1964–68, XXXIII, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v33/d59). "Non-geographic bureaus"; Rusk hopes they will allay concern in their bureaus over the Country Director changes. Made public: FRUS 1964–68, XXXIII (2004). Names: Rusk.'
+      tags: [name:rusk-dean]
+- add:
+    entry:
+      id: cal.1966-03-04.transition-and-staff-8
+      when: Mar. 4
+      date: '1966-03-04'
+      place: washington
+      thread: transition-and-staff
+      part_of: cal.1966-03-04.transition-and-staff-2
+      c: 'Rusk: this dilutes nothing in NSAM 341. No longer can Bundy''s White House staff be counted on to catch errors, so drafting for the President and coordination must improve; where State is ready to lead, others are inclined to accept, but it must be earned over and over. Rusk has promised colleagues their ideas a welcome, and the President that the machinery will not hide issues or divergent views in lowest-common-denominator work.'
+      n: 'Notes of a Meeting, [FRUS 1964–68, XXXIII, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v33/d59). Made public: FRUS 1964–68, XXXIII (2004). Names: Rusk, Bundy.'
+      tags: [name:rusk-dean, name:bundy-mcgeorge]
+- add-words:
+    id: cal.1966-03-08.transition-and-staff
+    after: end
+    words: Schwartz prepares briefing material, with problems the bureaus suggest for the groups and guidelines, "Dos and Donts," for Assistant Secretaries.
+    text: '[FRUS 1964–68, XXXIII, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v33/d59)'
+- names:
+    id: cal.1966-03-08.transition-and-staff
+    add: [Schwartz]
+    tags: [name:schwartz-harry-h]
+# doc. XXXIII 60
+- add-words:
+    id: cal.1966-03-04.transition-and-staff-3
+    after: end
+    words: At the regional level, National Security Council staff represent the White House.
+    text: '[FRUS 1964–68, XXXIII, doc. 60](https://history.state.gov/historicaldocuments/frus1964-68v33/d60)'
+# doc. XXXIV 82
+- edit:
+    id: cal.1966-03-04.space
+    base: c7df5dff
+    kind: expand
+    set:
+      c: 'NSAM 342, signed by Bromley Smith: at Johnson''s direction, under the 1962 Communications Satellite Act, encourage chosen less-developed countries to build earth stations for the world satellite system, from their own resources, no special funds; the Director of Telecommunications Management to coordinate; State and AID to pick countries and U.S. steps, State reporting through the Director by July 1; government traffic to use the system where security, cost and management allow; a working group on information and educational uses.'
+      n: 'National Security Action Memorandum No. 342, [FRUS 1964–68, XXXIV, doc. 82](https://history.state.gov/historicaldocuments/frus1964-68v34/d82). Cater''s memorandum, Jan. 14, 1967, [FRUS 1964–68, XXXIV, doc. 92](https://history.state.gov/historicaldocuments/frus1964-68v34/d92) (the working group set up under it). [FRUS 1964–68, XXXIV, doc. 91](https://history.state.gov/historicaldocuments/frus1964-68v34/d91) (NSAM 342, as the report recites it). [FRUS 1964–68, XXXIV, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v34/d86) (the report under it). AID funding from FY 1966 appropriations or regular FY 1967 funds; the Executive Agent and Manager of the National Communications System among those directed. Made public: FRUS 1964–68, XXXIV (1999). Names: Smith, Johnson.'
+# doc. XXIV 207
+- add:
+    entry:
+      id: cal.1966-03-05.africa-2
+      when: Mar. 5
+      date: '1966-03-05'
+      place: washington
+      thread: africa
+      part_of: cal.1966-03-05.africa
+      c: 'Fredericks on why gains may not last: the new leaders cannot solve budgets, development or subversion at a stroke; frustrated hopes could swing power back, only away from the U.S., China''s long-range threat again immediate. They need outside help, face economic difficulties more realistically, take Western, World Bank and IMF advice more readily, remain African in outlook but are readier to cut Communist ties; less heat allows practical work with old metropoles and America.'
+      n: 'Memorandum from Fredericks to Rusk, [FRUS 1964–68, XXIV, doc. 207](https://history.state.gov/historicaldocuments/frus1964-68v24/d207). Made public: FRUS 1964–68, XXIV (1999). Names: Fredericks, Rusk. Check: Rusk as reader, by the initials.'
+      tags: [name:wayne-fredericks, name:rusk-dean]
+- add:
+    entry:
+      id: cal.1966-03-05.africa-3
+      when: Mar. 5
+      date: '1966-03-05'
+      place: washington
+      thread: africa
+      also: [foreign-aid]
+      part_of: cal.1966-03-05.africa
+      c: 'Fredericks asks the highest levels to recognize that an effective initiative will cost money, not for one agency or the U.S. alone: A.I.D. in public safety, transport, education and selected capital works; more Food for Peace for need and development; Europe "hit hard" for loans and grants; the Peace Corps, especially in Francophone states. A revised Strengthened African Program comes to Rusk soon; miss the chance and the atmosphere may go sour.'
+      n: 'Memorandum from Fredericks to Rusk, [FRUS 1964–68, XXIV, doc. 207](https://history.state.gov/historicaldocuments/frus1964-68v24/d207). Made public: FRUS 1964–68, XXIV (1999). Names: Fredericks, Rusk.'
+      tags: [name:wayne-fredericks, name:rusk-dean]
+- add-words:
+    id: cal.1966-03-05.africa
+    after: end
+    words: 'Told apart: the risks and the means.'
+    text: '[FRUS 1964–68, XXIV, doc. 207](https://history.state.gov/historicaldocuments/frus1964-68v24/d207)'
+# doc. XXVII 11
+- edit:
+    id: cal.1966-03-04.australia-new-zealand
+    base: 0e823b00
+    kind: expand
+    set:
+      c: 'Holt to Johnson, delivered to the White House: Australia to replace its 1,400 men with a task force of about 4,500 under Australian command (two infantry battalions, an SAS squadron, support, eight helicopters, the Caribou flight and 100 advisers kept), the limit of army capacity, judged the most effective help, given the stakes. To be announced Mar. 8, secret till then; the Chiefs'' chairman to take up arrangements with CINCPAC at once, Saigon to make a formal request. A Vietnam medal with New Zealand; Wilson and Holyoake being told.'
+      n: 'Memorandum of Conversation, [FRUS 1964–68, XXVII, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v27/d11). The battalion due for relief May–June; four of the helicopters from Malaysia. Made public: FRUS 1964–68, XXVII (2000). Names: Holt, Johnson, Wilson, Holyoake. Check: Holt''s letter is from Canberra; delivered in Washington.'
+- edit:
+    id: cal.1966-03-05.australia-new-zealand
+    base: 4e73e09b
+    kind: expand
+    set:
+      c: 'Furlonger leaves Rusk a copy of Holt''s letter. Rusk: very good news, the President will reply, the Mar. 8 announcement sure of a warm welcome; asks whether Parliament must act (it must, with no trouble expected). Conlon and Robertson attend. Told apart: Rusk on the war and the civilian side.'
+      n: 'Memorandum of Conversation, [FRUS 1964–68, XXVII, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v27/d11). Furlonger calls at his own request. Made public: FRUS 1964–68, XXVII (2000). See [[cal.1966-03-04.australia-new-zealand]]. Names: Furlonger, Rusk, Holt, Conlon, Robertson.'
+- add:
+    entry:
+      id: cal.1966-03-05.australia-new-zealand-2
+      when: Mar. 5
+      date: '1966-03-05'
+      place: washington
+      thread: australia-new-zealand
+      also: [vietnam]
+      part_of: cal.1966-03-05.australia-new-zealand
+      c: 'Rusk to Furlonger on the war: allied forces have seized the initiative and reach places untouched for years; the South Vietnamese do most fighting and dying, though the American press plays American operations; the VC lost in 1965 as many killed as the U.S. in all Korea, 30,000 casualties since Jan. 1; firepower mounting. The enemy must choose escalation or guerrilla war, which would shift the burden to the South Vietnamese. Westmoreland is quietly confident; the job remains tough.'
+      n: 'Memorandum of Conversation, [FRUS 1964–68, XXVII, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v27/d11). Binh Dinh and Quang Tri; more firepower by mid-1966 than in any month of World War II; signs the enemy is reluctant to risk keeping battalions in combat; Australia gets details through its Saigon embassy. Made public: FRUS 1964–68, XXVII (2000). Names: Rusk, Furlonger, Westmoreland.'
+      tags: [name:rusk-dean, name:robert-w-furlonger, name:westmoreland-william, a:polity:au]
+- add:
+    entry:
+      id: cal.1966-03-05.australia-new-zealand-3
+      when: Mar. 5
+      date: '1966-03-05'
+      place: washington
+      thread: australia-new-zealand
+      also: [vietnam-pacification]
+      part_of: cal.1966-03-05.australia-new-zealand
+      c: 'Rusk on the civilian side: Saigon now sees its importance, but its administration is hard put and trained people are tremendously short; Vung Tau sends teams of some 50 cadres into villages. International help, in health for one, may take up slack: Iran provides health workers for one province, the U.S. is urging Canada to take three and will approach New Zealand, and will use things in place of manpower.'
+      n: 'Memorandum of Conversation, [FRUS 1964–68, XXVII, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v27/d11). Made public: FRUS 1964–68, XXVII (2000). Names: Rusk.'
+      tags: [name:rusk-dean]
+- add-words:
+    id: cal.1966-03-06.australia-new-zealand
+    after: end
+    words: Johnson calls the commitment a real sacrifice.
+    text: '[FRUS 1964–68, XXVII, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v27/d11)'
+# doc. XXXI 87
+- edit:
+    id: cal.1966-03-05.latin-america-guatemala
+    base: 8ff07977
+    kind: expand
+    set:
+      c: 'Bowdler to Johnson, on Guatemala''s elections next day: calm or turmoil hangs on the returns and whether they are accepted; Peralta, despite pledges, has favored the PID''s Aguilar over Méndez of the PR and Ponciano of the MLN, who protest, and has wanted no OAS observers. No majority likely, Congress then choosing between two amid maneuvering and unrest; subversives and guerrillas wait to exploit disturbances. Guatemala, slow to take U.S. counter-insurgency help, has acted; its forces can probably cope.'
+# doc. IV 89
+- edit:
+    id: cal.1966-03-07.vietnam-force-levels
+    base: 6ea013e4
+    kind: expand
+    set:
+      c: 'Johnson and McNamara, with Vance, by telephone. McNamara: the big engagement favorable, progress better than expected, Viet Cong dying faster; North Vietnam''s army about 250,000 and expandable; no reserve call-up this year for some 350,000 men, though that fight goes on. Johnson: get more men in now, stop the services'' "belly-aching". McNamara: written orders today to speed movement, and calls to services that hold units back unless all can go. Johnson: cut lead time for Australians and Koreans.{1} Hasten them before the big bills come up at mid-year.{2}'
+# doc. X 118
+- edit:
+    id: cal.1966-03-07.defense
+    base: ce0ca075
+    kind: correct
+    set:
+      c: 'The Joint Chiefs to McNamara, over Wheeler: their military strategy for fiscal 1968–75, with tentative force-level issues, force levels to follow about mid-March; it should frame the force analyses and base McNamara''s memorandums to the President. It would prevent or defeat aggression wherever U.S. interests suffer, by a posture keeping the initiative, through deterrence, collective security and flexible response. Told apart: goals and forces, threat, China, the world, arms control, alliances.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara (JCSM–147–66), [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118). Signed by Wheeler; revised by decision, Mar. 7, with pages revised Mar. 1, 3 or 4 (n.1); JCSM–15–66 of Jan. 10 had told McNamara of changes in the JSOP''s procedure. Made public: FRUS 1964–68, X (2001). See [[cal.1966-01-10.defense]]. Names: McNamara, Wheeler. The Papers, X, doc. 118, send the tentative issues with the strategy.'
+- add:
+    entry:
+      id: cal.1966-03-07.defense-5
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: defense
+      part_of: cal.1966-03-07.defense
+      c: 'The Joint Chiefs on goals and forces: the armed forces are to deter or defeat attack and protect and project U.S. interests worldwide. National goals: deter aggression, draw industrial democracies closer, help poor countries modernize, build a world community under law, lower war''s risk and encourage nationalism and individualism in communist states. The forces'' objectives: defend the U.S. as a dominant power, support its interests and diplomacy, help friends against insurgency, stay ready and mobile, fighting at the lowest scale that serves.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, Appendix A, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118). Part I; the United States must shape a world compatible with freedom or yield that chance to the communists; goals as in a State pamphlet of 1962 and Commanders Digest of Feb. 12, 1966 (n.7). Made public: FRUS 1964–68, X (2001).'
+- edit:
+    id: cal.1966-03-07.defense-2
+    base: 51d34562
+    kind: correct
+    set:
+      c: 'The Joint Chiefs on the Soviet threat: its nuclear forces the most dangerous, but a first strike cannot yet stop retaliation; Moscow would hardly start one unless sure to emerge dominant, though escalation or pre-emption could. The balance favors the U.S., which needs superiority: equality falls short of parity given Soviet secrecy, fewer first-strike inhibitions and population distribution. The Soviets add ICBMs, harden sites, deploy missile defense and could field multiple warheads by 1970–75. Even without nuclear war, communists could isolate the U.S.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, Appendix A, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118). Part II, paras. 1–5, 14–16; the US and USSR to remain superior in strategic strength; Britain no competitor; France''s effort more political than military. Made public: FRUS 1964–68, X (2001). The Papers, X, doc. 118, give the third disparity as population distribution.'
+- edit:
+    id: cal.1966-03-07.china
+    base: 23b8d230
+    kind: expand
+    set:
+      c: 'The Joint Chiefs on China: its growing nuclear power, below France''s for a decade, a serious threat given militant, sometimes irrational leaders. Weapons from the 1964 device probably available in small numbers, bombers but no missiles; medium-range missiles first, able by 1970 to threaten neighbors; a limited threat to the U.S. and USSR perhaps by the early 1970s. China will exploit them and its large forces against neighbors and U.S. commitments without risking them.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, Appendix A, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118) (Part II, paras. 6–7; some work on ICBMs and missile submarines). Made public: FRUS 1964–68, X (2001).'
+- edit:
+    id: cal.1966-03-07.defense-3
+    base: a58f0264
+    kind: expand
+    set:
+      c: 'The Joint Chiefs: no monolithic communist bloc; the Sino-Soviet split, likely to persist, lessens the combined threat; US–Soviet relations steadying, reversibly; the contest moves to poor countries, "Wars of National Liberation" and "People''s Wars". General war least likely, low-level conflict almost certain, limited war possible among the poor, unlikely among the rich; whether the critical decade''s conflicts turn military hangs on Vietnam and Free World prevention. Superior U.S. power the chief deterrent; a Sino-Soviet accommodation would require reassessment.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, Appendix A, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118). Part II, paras. 1, 8–13. Made public: FRUS 1964–68, X (2001).'
+- edit:
+    id: cal.1966-03-07.testing-npt
+    base: 3603e474
+    kind: correct
+    set:
+      c: 'The Joint Chiefs on arms control: good only if it lessens war''s likelihood, verification in place first. A comprehensive or threshold test ban would deny knowledge needed while Soviet missile defense threatens the balance. India, Israel and Sweden are likeliest to go nuclear soon, West Germany and Japan later; the U.S. may be unable to stop it, and some sharing may be wise. The Soviets are not expected to arm space within ten years, though the U.S. needs countervailing space strength; they can wage large chemical warfare.'
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, Appendix A, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118). Part II, paras. 17–21; communists do not treat arms control as the West does; vigorous testing under the limited treaty needed; no Soviet orbital bombardment capability is believed to exist. Made public: FRUS 1964–68, X (2001). The Papers, X, doc. 118, name the three as likeliest, not certain, to acquire weapons.'
+# doc. XIII 138
+- edit:
+    id: cal.1966-03-07.france
+    base: 2a6be621
+    kind: expand
+    set:
+      c: 'Bator to Johnson on answering de Gaulle''s letter: the crux, de Gaulle''s split between the treaty''s duty to defend and the organization, on which advisers may differ. Reaffirm an integrated NATO with an empty chair, but neither reaffirm nor threaten to withdraw the guarantee: the threat is barely credible (defending Germany means defending France) and would cost allied support. State, irritated, will take a hard line unless told to set out all choices. Bator would pull nuclear support from French divisions in Germany once withdrawn from NATO command. Told apart: the hard line weighed.'
+      n: 'Memorandum from Bator to Johnson, [FRUS 1964–68, XIII, doc. 138](https://history.state.gov/historicaldocuments/frus1964-68v13/d138). 10:25 p.m.; like threatening to abandon Kentucky to Canada without Ohio; Johnson to hear both sides first, Bator proposes: speak to Rusk, or have Komer and Bator instruct State; no choice marked among the options. Made public: FRUS 1964–68, XIII (1995). Names: Bator, Johnson, de Gaulle, Rusk, Komer.'
+- names:
+    id: cal.1966-03-07.france
+    add: [Rusk, Komer]
+    tags: [name:rusk-dean, name:komer-robert-w]
+- add:
+    entry:
+      id: cal.1966-03-07.france-3
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: france
+      also: [europe-and-the-alliance]
+      part_of: cal.1966-03-07.france
+      c: 'Bator on the hard line, telling de Gaulle that outside the organization France loses the treaty''s protection: it satisfies elementary justice, might persuade sensible Frenchmen the General risks their security and answers critics at home. But a cool line, though it draws fire, is likely as safe politically as drumming France out on legally doubtful, militarily meaningless terms, inviting blame for destroying NATO. De Gaulle is not appeasable; outrageous conduct may yet force a hard line.'
+      n: 'Memorandum from Bator to Johnson, [FRUS 1964–68, XIII, doc. 138](https://history.state.gov/historicaldocuments/frus1964-68v13/d138). Made public: FRUS 1964–68, XIII (1995). Names: Bator, de Gaulle.'
+      tags: [name:bator-francis-m, name:de-gaulle-charles]
+# doc. XVI 225
+- edit:
+    id: cal.1963.greece-2
+    base: 9294cc13
+    kind: expand
+    set:
+      c: 'The rightist group divides: Stamatelopoulos feels Georgios Papadopoulos sacrifices competence and integrity to political expediency, placing favored officers in intelligence and command posts to answer political pressure and placate General Natsinas, then Papadopoulos''s superior, whom Papadopoulos uses, with Farmakis, a former ERE deputy, as links to rightist politicians. Stamatelopoulos''s faction would align with no party.'
+- add:
+    entry:
+      id: cal.1966-03-07.greece-2
+      when: Mar. 7
+      date: '1966-03-07'
+      place: athens
+      thread: greece
+      also: [intelligence]
+      part_of: cal.1966-03-07.greece
+      c: 'CIA Athens on the officers: both factions now mean to neutralize officers linked to Aspida, identifying those in secondary Athens commands, replacements to speed in March; Stamatelopoulos''s group favors retired Maj. Gen. Georgios Ballas as figurehead; Col. Lazaris, director of the army staff chief''s office, well thought of by the Palace and influenced by Stamatelopoulos, is key in placing officers; Spandidakis condones many transfers, thinking the group shares the view that the King would rule by martial law. Back or expected in Athens commands: Mexis, Ledis (heading military police), Ioannides, Patsouros, Roufogalis and Lekkas.'
+      n: 'Field Information Report, [FRUS 1964–68, XVI, doc. 225](https://history.state.gov/historicaldocuments/frus1964-68v16/d225). Paras. 2, 6 and n.3 (the source''s comment on Spandidakis). Made public: FRUS 1964–68, XVI (2000). Names: Stamatelopoulos, Ballas, Lazaris, Spandidakis, Mexis, Ledis, Ioannides, Patsouros, Roufogalis, Lekkas.'
+      tags: [name:stamatelopoulos-dimitrios, name:georgios-ballas, name:ioannis-lazaris, name:grigorios-spandidakis, name:roufogalis-michael, name:antonios-mexis, name:ioannis-ledis, name:dimitrios-ioannidis, name:theodoros-patsouros, name:antonios-lekkas]
+- add:
+    entry:
+      id: cal.1966-02-23.greece-2
+      when: By Feb. 23
+      date: '1966-02-23'
+      thread: greece
+      c: General Natsinas, retired chief of the Greek intelligence service, works hard to have a *Reader's Digest* article on Brazil, "The Country that Saved Itself", translated and widely distributed in Greece.
+      n: 'Field Information Report, [FRUS 1964–68, XVI, doc. 225](https://history.state.gov/historicaldocuments/frus1964-68v16/d225) (para. 5; information to Feb. 23). Made public: FRUS 1964–68, XVI (2000). See [[cal.1966-03-07.greece]]. Names: Natsinas. Check: the day.'
+      tags: [name:alexandros-natsinas]
+- add-words:
+    id: cal.1966-03-07.greece
+    after: end
+    words: 'Told apart: the officers and Aspida.'
+    text: '[FRUS 1964–68, XVI, doc. 225](https://history.state.gov/historicaldocuments/frus1964-68v16/d225)'
+# doc. XXII 122
+- edit:
+    id: cal.1966-02-26.middle-east-iran-arms
+    base: ff3196d7
+    kind: correct
+    settles: ['Check: the place; the Shah was in Austria.']
+    set:
+      place: tehran
+      c: 'The Shah to Johnson: aggression like that in Vietnam may engulf other areas unless forestalled, as long foreseen; disruptive Middle East elements threaten, and dangers gather on Iran''s western and southern borders. Iran''s stability serves the whole region but needs arms: with U.S. military aid shrinking, a growing population and oil output far below its needs, exchange is strained, so Iran must buy at a reasonable price from the U.S. or look to suppliers offering better terms.'
+      n: 'Telegram from the Department of State to the Embassy in Iran, [FRUS 1964–68, XXII, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v22/d122). Sent to Tehran Mar. 7, 3:18 p.m., "Reply in preparation"; recalls Johnson''s letter of Jan. 31, received in Austria from the ambassador there and acknowledged through Iran''s ambassador, and Harriman''s visit to Tehran. Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Johnson. Check: the place. The telegram, XXII, doc. 122, puts the stay in Austria at the receipt of Johnson''s letter, not at the writing.'
+- perhaps:
+    id: cal.1966-01-31.middle-east-iran-arms
+    add: [cal.1966-01-30.middle-east-iran-arms]
+# doc. XXXIII 61
+- edit:
+    id: cal.1966-03-07.transition-and-staff-2
+    base: 07b9371f
+    kind: correct
+    set:
+      c: 'Johnson and Rusk by telephone on the Africa post. Johnson leans to Palmer, cautious and loyal, over Fredericks, though Wilkins and others urge Fredericks and Diggs a Negro; Fredericks could have an embassy. Rusk: a close choice; Fredericks, waiting five years, would be lost without the post; Rusk will ask Ball and call back. Told apart: Johnson on Negroes; Rusk on Fredericks and Palmer.'
+      n: 'Telephone Conversation Between Johnson and Rusk, [FRUS 1964–68, XXXIII, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v33/d61). 3 p.m., recorded; names from Diggs''s wire: George Carter (Peace Corps), John Davis (American Society of African Culture), John Hope Franklin, Robert Kitchen, James Nabrit, James Robinson (Crossroads Africa, whom Rusk thinks "pretty far out"), George L-P Weaver; resignation of Abba Schwartz and Australia also discussed, not printed. Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson, Rusk, Palmer, Fredericks, Wilkins, Diggs, Ball. The Papers, XXXIII, doc. 61, have Johnson say Fredericks could be put in an embassy.'
+- add:
+    entry:
+      id: cal.1966-03-07.transition-and-staff-8
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: transition-and-staff
+      also: [africa, civil-rights-the-executive]
+      part_of: cal.1966-03-07.transition-and-staff-2
+      c: 'Johnson to Rusk: Johnson fears being hung with someone Negroes call an "Uncle Tom"; a Negro for this post Johnson assumes Rusk rules out, but none has been found in three years, and Negroes say none in five. Knox and Franklin Williams are said to be good, Williams with a chip on his shoulder at the U.N.; one might train under Hare, as Marshall and Weaver train for higher posts. Rusk: a Negro better in another area; Williams is doing well in a key post, Ghana.'
+      n: 'Telephone Conversation Between Johnson and Rusk, [FRUS 1964–68, XXXIII, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v33/d61). Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson, Rusk, Knox, Franklin Williams, Hare, Thurgood Marshall, Weaver.'
+      tags: [name:johnson-lyndon-b, name:rusk-dean, name:knox-clinton-e, name:williams-franklin-h, name:hare-raymond-a, name:marshall-thurgood, name:weaver-robert-c]
+- add:
+    entry:
+      id: cal.1966-03-07.transition-and-staff-9
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: transition-and-staff
+      also: [africa]
+      part_of: cal.1966-03-07.transition-and-staff-2
+      c: 'Johnson is inclined to name Palmer, if it raises no great row, for loyalty, experience, the Congo operation and caution. Rusk: Fredericks has less caution, is far out on the African side and has had to be wrestled with over U.S. interests; Palmer is much more solid, and with Africans to wrestle, State cannot wrestle its own assistant secretary and feed gossip that Rusk and Johnson block that officer. Bolton urged serious thought for Fredericks; Ball was once strong for Palmer.'
+      n: 'Telephone Conversation Between Johnson and Rusk, [FRUS 1964–68, XXXIII, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v33/d61). Made public: FRUS 1964–68, XXXIII (2004). Names: Johnson, Rusk, Palmer, Fredericks, Bolton, Ball.'
+      tags: [name:johnson-lyndon-b, name:rusk-dean, name:palmer-joseph-ii, name:wayne-fredericks, name:bolton-frances-p, name:ball-george-w]
+- add:
+    entry:
+      id: cal.1966-03-07.transition-and-staff-10
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: transition-and-staff
+      also: [africa, civil-rights-the-executive]
+      time_range: [1966-03-07T11:00Z, 1966-03-07T17:00Z]
+      time_band: morning
+      time_zone: America/New_York
+      c: 'Morning. Johnson talks with Palmer, who, by Johnson''s account, tells of a problem: seeking more Negro employees from Negro educators, Palmer spoke of a Negro colleague once called "chicken Charlie", which some took as derisive, though not so meant. Palmer also thinks Franklin Williams pretty good.'
+      n: 'Telephone Conversation Between Johnson and Rusk, [FRUS 1964–68, XXXIII, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v33/d61). "I talked to him this morning". Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1966-03-07.transition-and-staff-2]]. Names: Johnson, Palmer, Franklin Williams.'
+      tags: [name:johnson-lyndon-b, name:palmer-joseph-ii, name:williams-franklin-h]
+- add-words:
+    id: cal.1966-03-08.transition-and-staff-2
+    after: end
+    words: Komer has often had to badger G. Mennen Williams and Fredericks to be tougher.
+    text: '[FRUS 1964–68, XXXIII, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v33/d61)'
+- names:
+    id: cal.1966-03-08.transition-and-staff-2
+    add: [G. Mennen Williams]
+    tags: [name:williams-g-mennen]
+# doc. XXXIII 62
+- edit:
+    id: cal.1966-03-07.transition-and-staff-5
+    base: 557baadf
+    kind: expand
+    set:
+      c: 'Walt Rostow and Crockett to Rusk, on planning under NSAM 341: National Policy Papers done for 13 countries, six more in preparation, covering 42 percent of nonmilitary spending; speed them, issue interim papers and install the programming system, tried in 32 countries, region by region. Ask Rusk to endorse it to agencies and ambassadors and authorize Latin America, deciding by Mar. 11 for the 1968 budget. Told apart: the resistance; the answers.'
+      n: 'Memorandum from Rostow and Crockett to Rusk, [FRUS 1964–68, XXXIII, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v33/d62). Instructions of 1962; thirteen of the 32 countries in last year''s Executive Review of Overseas Programs; drafted with Barrett and Bonham; sent to Ball by Springsteen for a 3:30 p.m. meeting Mar. 7. Made public: FRUS 1964–68, XXXIII (2004). Names: Rostow, Crockett, Rusk.'
+- add:
+    entry:
+      id: cal.1966-03-07.transition-and-staff-11
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: transition-and-staff
+      part_of: cal.1966-03-07.transition-and-staff-5
+      c: 'Rostow and Crockett: working levels of every foreign affairs agency but Defense resist, AID and FAS fearing lost discretion and autonomy, the Budget Bureau''s more strongly, holding agency budgeting systems enough despite earlier agreement with Schultze. The President''s directive, they answer, has settled it: agency budgeting cannot tie resources to country and regional objectives, dilutes Ambassadors'' orchestration and retreats from the Pentagon''s method; a program must be built from each country up, under the Ambassador.'
+      n: 'Memorandum from Rostow and Crockett to Rusk, [FRUS 1964–68, XXXIII, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v33/d62). Budget Bureau Circular 66–3. Made public: FRUS 1964–68, XXXIII (2004). Names: Rostow, Crockett, Schultze.'
+      tags: [name:rostow-walt-w, name:crockett-william-j, name:schultze-charles-l]
+- add:
+    entry:
+      id: cal.1966-03-07.transition-and-staff-12
+      when: Mar. 7
+      date: '1966-03-07'
+      place: washington
+      thread: transition-and-staff
+      part_of: cal.1966-03-07.transition-and-staff-5
+      c: 'Rostow and Crockett answer the Bureau: the policy papers need not specify programs but relate resources to priorities, filling a gap seen in 1962; agency programs do compete, though no simple measure exists as in defense; last year''s review lacked a mechanism, which the new interdepartmental groups supply (Ambassadors sought cuts to the Travel Service, whose budget rose about $1.7 million). Cooperate with the Bureau; abandoning the effort would largely gut NSAM 341.'
+      n: 'Memorandum from Rostow and Crockett to Rusk, [FRUS 1964–68, XXXIII, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v33/d62). Trade fairs against a Travel Service office; Peace Corps against A.I.D. in rural development; support for local schools against study in the U.S.; "our ability to kill people" the defense measure; cuts of $350,100 asked by Ambassadors in four of eleven countries. Made public: FRUS 1964–68, XXXIII (2004). Names: Rostow, Crockett.'
+      tags: [name:rostow-walt-w, name:crockett-william-j]
+- add-words:
+    id: cal.1966-03-07.transition-and-staff-6
+    after: end
+    words: With it go draft messages from Rusk, to agency heads and to posts, announcing the expanded program, starting in Latin America.
+    text: '[FRUS 1964–68, XXXIII, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v33/d62)'
+- add-words:
+    id: cal.1966-03-08.transition-and-staff-3
+    after: end
+    words: Rostow later sends Crockett a Nodis telegram from Panama, at a conference.
+    text: '[FRUS 1964–68, XXXIII, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v33/d62)'
+# doc. XXXIII 63
+- edit:
+    id: cal.1966-03-07.transition-and-staff-7
+    base: e619f187
+    kind: expand
+    set:
+      c: 'Harriman to Ball, glad the Senior Interdepartmental Group takes over the counterinsurgency duties: except Vietnam things have gone relatively well, by U.S. foresight, local alertness and Communist heavy hand and split; Communists work through subversion into guerrilla war, and through popular fronts. Thailand the gravest threat, its political and psychological programs unready, Peking having announced a war of liberation before year''s end. Regional groups help, but training, police, labor and youth need top attention. Maechling hands papers to Schwartz. Harriman asks a talk this week.'
+      n: 'Memorandum from Harriman to Ball, [FRUS 1964–68, XXXIII, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v33/d63). Harriman chaired the group three years; much learned; military and police programs vital and attended to, but neither a government nor a U.S. program yet adequate to stop the spread; Maechling the only staff; the Committee of Assistants an effective body. Made public: FRUS 1964–68, XXXIII (2004). Names: Harriman, Ball, Maechling, Schwartz.'
+# doc. XVI 225 n.2
+- add-words:
+    id: cal.1966-02-23.greece
+    after: end
+    words: A Greek security official reports late in February that Roufogalis will act for Papadopoulos while Papadopoulos is at Larissa.
+    text: '[FRUS 1964–68, XVI, doc. 225](https://history.state.gov/historicaldocuments/frus1964-68v16/d225)'
+# doc. XXXIII 62, "your 1962 instructions"
+- add:
+    entry:
+      id: cal.1962.transition-and-staff-2
+      when: '1962'
+      date: '1962'
+      place: washington
+      thread: transition-and-staff
+      c: Rusk instructs Walt Rostow and Crockett to undertake National Policy Papers for selected countries, analyzing U.S. interests and setting out strategy, objectives and courses of action, as uncoordinated national policy papers multiply from the several agencies.
+      n: 'Memorandum from Rostow and Crockett to Rusk, [FRUS 1964–68, XXXIII, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v33/d62) (Mar. 7, 1966). Made public: FRUS 1964–68, XXXIII (2004). Names: Rusk, Rostow, Crockett. Check: the day and the instruction.'
+      tags: [name:rusk-dean, name:rostow-walt-w, name:crockett-william-j]
+# doc. X 118, n.1 and n.7
+- add:
+    entry:
+      id: cal.1962-09-24.defense
+      when: Sept. 24
+      date: '1962-09-24'
+      place: washington
+      thread: defense
+      c: The Department of State issues the pamphlet *Five Goals of U.S. Foreign Policy*.
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118) (n.7; Publication 7432). To check: *Department of State Bulletin*, Oct. 15, 1962, 547–558 (cited by FRUS 1964–68, X, doc. 118 n.7).'
+- add:
+    entry:
+      id: cal.1966-02-12.defense
+      when: Feb. 12
+      date: '1966-02-12'
+      place: washington
+      thread: defense
+      c: The Defense Department's *Commanders Digest* sets out the five goals of U.S. foreign policy.
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118) (n.7; not found by the editors). Check: that the goals are those the Joint Chiefs list.'
+- add:
+    entry:
+      id: cal.1966-02-28.defense
+      when: Feb. 28
+      date: '1966-02-28'
+      place: washington
+      thread: defense
+      c: The Joint Staff's J-5 reports to the Joint Chiefs on the military strategy for fiscal 1968–75, later revised, with pages revised by decision Mar. 1, 3, 4 and 7.
+      n: 'Memorandum from the Joint Chiefs of Staff to McNamara, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118) (n.1; JCS 2143/268–2). Made public: FRUS 1964–68, X (2001). See [[cal.1966-03-07.defense]].'
