@@ -314,6 +314,41 @@ entries:
     also: [france]
     c: Strikes in the public and private sectors in France.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Feb. 1, 1967.'
+  - id: cal.1967-02-01.soviet-union-leadership
+    when: Feb. 1
+    date: '1967-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    c: From 9:30 a.m. to 6 p.m. Brezhnev takes part in the plenum of the Komsomol's Central Committee and gives a report there.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
+    time_range:
+      - 1967-02-01T06:30Z
+      - 1967-02-01T15:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-01.cuba
+    when: Feb. 1
+    date: '1967-02-01'
+    place: moscow
+    thread: cuba
+    also: [soviet-union-leadership]
+    c: Brezhnev receives M. Font, Cuba's Minister of Foreign Trade, 8 to 10 p.m., with Patolichev and Cuba's ambassador in the USSR, S. Olivares.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev, M. Font, Patolichev, S. Olivares.'
+    tags: [polity:ussr, polity:cu, name:brezhnev-leonid, name:marcelo-fernandez-font, name:patolichev-nikolai-s, name:olivares-sanchez]
+    time_range:
+      - 1967-02-01T17:00Z
+      - 1967-02-01T19:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-01.soviet-union-leadership-2
+    when: Feb. 1
+    date: '1967-02-01'
+    time: 1967-02-01T19:30Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Suslov, Kosygin, Patolichev, Gromyko, Semichastny, Chervonenko, Chernenko and Pavlov. Telephoned him: Bodyul, L. N. Yefremov, Tikhonov, Ponomarev, Savinkin and Chegukin, a pensioner. He leaves at 10:30 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev, Suslov, Kosygin, Patolichev, Gromyko, Semichastny, Chervonenko, Chernenko, Pavlov, Bodyul, L. N. Yefremov, Tikhonov, Ponomarev, Savinkin, Chegukin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kosygin-aleksei, name:patolichev-nikolai-s, name:gromyko-andrei, name:semichastny, name:chervonenko-stepan-v, name:chernenko-konstantin-u, name:bodyul, name:l-n-yefremov, name:tikhonov, name:ponomarev-boris-n, name:savinkin, name:chegukin, vis:only:ussr, ok:name-untagged]
+    time_zone: Europe/Moscow
   - id: cal.1967-02-02.india-and-china
     when: Feb. 2
     date: '1967-02-02'
@@ -589,11 +624,21 @@ entries:
   - id: cal.1967-02-02.soviet-union-leadership
     when: Feb. 2
     date: '1967-02-02'
+    place: moscow
     thread: soviet-union-leadership
     also: [soviet-union-czechoslovakia]
-    c: The Politburo resolves that Brezhnev and Andropov visit Czechoslovakia, Feb. 4–6, and, without a protocol entry, that if Czechoslovakia again asks for more grain during the visit it be told yes.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 268 n.14, 270 n.34 (the editors: on Dec. 6, 1966 Prague had been told no more grain could be spared for 1967). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Andropov. Check: The editors give the visit Feb. 4–6; the secretaries'' record (II) gives Feb. 3–7.'
+    c: The Politburo resolves that Brezhnev and Andropov visit Czechoslovakia, Feb. 4–6, and, without a protocol entry, that if Czechoslovakia again asks for more grain during the visit it be told yes.{1} The sitting runs from 12 to 5.{2}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 268 n.14, 270 n.34 (the editors: on Dec. 6, 1966 Prague had been told no more grain could be spared for 1967); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Andropov. Check: The editors give the visit Feb. 4–6; the secretaries'' record (II) gives Feb. 3–7.'
+    src:
+      c: dc49fe20
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 268 n.14, 270 n.34: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 172: 2'
     tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, vis:only:ussr]
+    time_range:
+      - 1967-02-02T09:00Z
+      - 1967-02-02T14:00Z
+    time_zone: Europe/Moscow
   - id: cal.1967-02-02.soviet-union-leadership-2
     when: Feb. 2
     date: '1967-02-02'
@@ -610,6 +655,26 @@ entries:
     c: The Politburo resolves that a delegation of Soviet party workers go to Yugoslavia.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 274 n.88 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1967-02-02.soviet-union-leadership-4
+    when: Feb. 2
+    date: '1967-02-02'
+    place: moscow
+    thread: soviet-union-leadership
+    c: Brezhnev chairs the Politburo in the Kremlin from 12 to 5, receives Ustinov, Ponomarev, Chernenko and his aides, and at 6:35 p.m. leaves by train from the Kiev station on a trip.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev, Ustinov, Ponomarev, Chernenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:chernenko-konstantin-u, vis:only:ussr]
+    time_range:
+      - 1967-02-02T09:00Z
+      - 1967-02-02T14:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-02.soviet-union-leadership-5
+    when: Feb. 2
+    date: '1967-02-02'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Kosygin, Andropov, Solomentsev, Chernenko, G. S. Pavlov, Organov (Sofia), Semichastny and Shcherbitsky (Kiev). Telephoned him: Polyansky, Sizov, Bodyul (Kishinev), L. N. Yefremov (Stavropol), Shkolnikov, Dyagilev, Nuriyev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev, Kosygin, Andropov, Solomentsev, Chernenko, G. S. Pavlov, Organov, Semichastny, Shcherbitsky, Polyansky, Sizov, Bodyul, L. N. Yefremov, Shkolnikov, Dyagilev, Nuriyev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:andropov-yuriy-vladimirovich, name:solomentsev, name:chernenko-konstantin-u, name:g-s-pavlov, name:organov, name:semichastny, name:v-v-shcherbitsky, name:polyansky-dmitri-s, name:g-f-sizov, name:bodyul, name:l-n-yefremov, name:shkolnikov, name:m-v-dyagilev, name:nuriyev, vis:only:ussr]
   - id: cal.1967-02-03.robert-kennedy
     when: Feb. 3
     date: '1967-02-03'
@@ -689,7 +754,7 @@ entries:
     thread: soviet-union-leadership
     also: [comecon, czechoslovakia]
     c: Prague. Brezhnev in Czechoslovakia, Feb. 3 to 7, leaving Moscow by train Feb. 2, 6:35 p.m.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172–173 (Feb. 3–7). Made public: 2016. Names: Brezhnev. Check: The record gives the place and the dates only.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172–173 (Feb. 3–7); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173. Made public: 2016. Check: the secretaries'' sheet of Feb. 8 has him in Czechoslovakia Feb. 5 to 7, not from Feb. 3 (II, 173). Names: Brezhnev. Check: The record gives the place and the dates only.'
     tags: [name:brezhnev-leonid, polity:ussr, polity:cs, vis:only:ussr+cs, a:place:prague, a:polity:cs, a:place:moscow]
   - id: cal.1967-02-03.china-leadership
     when: Feb. 3
@@ -843,6 +908,13 @@ entries:
     c: The Politburo adopts the instructions to the Soviet ambassador in Mali, with the oral statement to President Keita.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 269 n.24 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Keita.'
     tags: [polity:ussr, name:keita-modibo, vis:only:ussr]
+  - id: cal.1967-02-03.soviet-union-leadership-3
+    when: Feb. 3
+    date: '1967-02-03'
+    thread: soviet-union-leadership
+    c: 'Brezhnev, in Czechoslovakia, telephones the reception room and speaks over the high-frequency line with Suslov. Telephoned him: Kazanets, Kulakov, Kapitonov, Rusakov, Tolkunov, Zimyanin, Gromyko, Savinkin, M. A. Ponomarev, G. S. Pavlov, Serbin, Chernenko, Barikov, Puzanov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev, Suslov, Kazanets, Kulakov, Kapitonov, Rusakov, Tolkunov, Zimyanin, Gromyko, Savinkin, M. A. Ponomarev, G. S. Pavlov, Serbin, Chernenko, Barikov, Puzanov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kazanets, name:kulakov, name:kapitonov, name:rusakov, name:l-n-tolkunov, name:zimyanin-mikhail-v, name:gromyko-andrei, name:savinkin, name:m-a-ponomarev, name:g-s-pavlov, name:serbin, name:chernenko-konstantin-u, name:puzanov, vis:only:ussr, ok:name-untagged]
   - id: cal.1967-02-04.robert-kennedy
     when: Feb. 4
     date: '1967-02-04'
@@ -1068,6 +1140,14 @@ entries:
     c: Chen Yi 陈毅 and Zhou Enlai 周恩来 cable all the staff of the Chinese embassy in the Soviet Union, who defended their country's dignity with their blood when the Soviet authorities' men attacked the embassy.
     n: '[[w.chen-yi-nianpu]], 1183. Made public: [[w.chen-yi-nianpu]], 1183 (1995; marking not seen). Names: Chen Yi, Zhou Enlai.'
     tags: [polity:prc, polity:ussr, name:chen-yi, name:zhou-enlai, ok:fields-place, a:polity:ussr]
+  - id: cal.1967-02-05.soviet-union-leadership
+    when: Feb. 5
+    date: '1967-02-05'
+    place: prague
+    thread: soviet-union-leadership
+    c: A. M. Aleksandrov telephones Brezhnev, in Prague.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 5). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: A. M. Aleksandrov, Brezhnev.'
+    tags: [polity:ussr, name:aleksandrov-agentov-andrei-m, name:brezhnev-leonid, vis:only:ussr]
   - id: cal.1967-02-06.crime-and-hijacking
     when: Feb. 6
     date: '1967-02-06'
@@ -1355,6 +1435,14 @@ entries:
     c: The Politburo approves the instructions to the Soviet ambassador in Bonn for handing over the reply note to the West German government's statement.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 272 n.56 (the editors: the note was printed Feb. 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
     tags: [polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1967-02-06.soviet-union-leadership-3
+    when: Feb. 6
+    date: '1967-02-06'
+    place: prague
+    thread: soviet-union-leadership
+    c: 'Telephoned Brezhnev, in Prague: Puzanov, Bodyul, Rusakov, Savinkin, Zimyanin, D. P. Goryunov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (Feb. 6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 172 (2016). Names: Brezhnev, Puzanov, Bodyul, Rusakov, Savinkin, Zimyanin, D. P. Goryunov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:puzanov, name:bodyul, name:rusakov, name:savinkin, name:zimyanin-mikhail-v, name:goryunov, vis:only:ussr]
   - id: cal.1967-02-07.soviet-union-consular
     when: Feb. 7
     date: '1967-02-07'
@@ -1554,6 +1642,13 @@ entries:
     c: 'De Gaulle to Lemnitzer, answering his letter of Jan. 31: French authorities, forces and people will keep the best memory of him; high esteem for the military qualities shown in his command, and sincere friendship; he will see him at the Élysée before he goes.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 7, 1967, to Lemnitzer. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). See [[cal.1967-01-31.europe-and-the-alliance]]. Names: de Gaulle, Lemnitzer.'
     tags: [name:de-gaulle-charles, name:lemnitzer-lyman-l]
+  - id: cal.1967-02-07.soviet-union-leadership
+    when: Feb. 7
+    date: '1967-02-07'
+    thread: soviet-union-leadership
+    c: Brezhnev is on the train to Moscow. A. M. Aleksandrov telephones from Uzhgorod and Lvov; Savinkin and Dyagilev telephone him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, A. M. Aleksandrov, Savinkin, Dyagilev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:aleksandrov-agentov-andrei-m, name:savinkin, name:m-v-dyagilev, vis:only:ussr, ok:fields-place]
   - id: cal.1967-02-08.vietnam
     when: Feb. 8
     date: '1967-02-08'
@@ -1809,6 +1904,24 @@ entries:
     c: Warsaw. The foreign ministers of the Warsaw Treaty states meet on European security (Feb. 8–10).
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 270 n.31, 275 n.101 (the editors; n.102 reports Ulbricht''s account of the move from Berlin).'
     tags: [polity:ussr]
+  - id: cal.1967-02-08.soviet-union-leadership-2
+    when: Feb. 8
+    date: '1967-02-08'
+    time: 1967-02-08T15:35Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: At 6:35 p.m. Brezhnev is back by train (Kiev station) from Czechoslovakia, where he was Feb. 5 to 7; at 7:30 he telephones the reception room. He speaks with Ustinov, Rusakov, Tsukanov and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Ustinov, Rusakov, Tsukanov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:rusakov, name:tsukanov, vis:only:ussr]
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-08.soviet-union-leadership-3
+    when: Feb. 8
+    date: '1967-02-08'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Telephoned Brezhnev: Ustinov, Kortunov, A. Ye. Biryukov, Puzanov, Savinkin, Zimyanin, Tolkunov, Yeshtokin (Kemerovo), Ligachev (Tomsk), K. A. Novikov (Arkhangelsk), Bodyul, Kazanets, Trapeznikov, Dyagilev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Ustinov, Kortunov, A. Ye. Biryukov, Puzanov, Savinkin, Zimyanin, Tolkunov, Yeshtokin, Ligachev, K. A. Novikov, Bodyul, Kazanets, Trapeznikov, Dyagilev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:kortunov, name:a-e-biryukov, name:puzanov, name:savinkin, name:zimyanin-mikhail-v, name:l-n-tolkunov, name:a-f-yeshtokin, name:ligachev, name:k-a-novikov, name:bodyul, name:kazanets, name:s-p-trapeznikov, name:m-v-dyagilev, vis:only:ussr]
   - id: cal.1967-02-09.foreign-aid
     when: Feb. 9
     date: '1967-02-09'
@@ -2022,11 +2135,20 @@ entries:
   - id: cal.1967-02-09.soviet-union-leadership
     when: Feb. 9
     date: '1967-02-09'
+    place: moscow
     thread: soviet-union-leadership
     also: [soviet-union-czechoslovakia, czechoslovakia]
-    c: 'The Politburo. Brezhnev reports on the visit to Czechoslovakia: the foreign ministers'' meeting, European security, the Chinese events, the state of the two parties and countries; the request for grain; an 18-ton truck doing 100 km an hour; his new car; a long-term agreement on consumer goods; assurances of unity; news of Tito''s and the Polish visits; an invitation to rest; the Czechoslovaks too will mark the fiftieth anniversary widely.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 186 (№ 42, the diary''s page of Feb. 1), 270 nn.31–37. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Tito. Check: The notes are on the diary page of Feb. 1; the editors call them his outline for the Feb. 9 Politburo meeting.'
+    c: 'The Politburo. Brezhnev reports on the visit to Czechoslovakia: the foreign ministers'' meeting, European security, the Chinese events, the state of the two parties and countries; the request for grain; an 18-ton truck doing 100 km an hour; his new car; a long-term agreement on consumer goods; assurances of unity; news of Tito''s and the Polish visits; an invitation to rest; the Czechoslovaks too will mark the fiftieth anniversary widely.{1} The sitting runs from 3 to 6:30 p.m.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 186 (№ 42, the diary''s page of Feb. 1), 270 nn.31–37. [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Tito. Check: The notes are on the diary page of Feb. 1; the editors call them his outline for the Feb. 9 Politburo meeting.'
+    src:
+      c: c42b7637
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 173: 2'
     tags: [polity:ussr, name:brezhnev-leonid, name:tito-josip-broz, vis:only:ussr]
+    time_range:
+      - 1967-02-09T12:00Z
+      - 1967-02-09T15:30Z
+    time_zone: Europe/Moscow
   - id: cal.1967-02-09.soviet-union-leadership-2
     when: Feb. 9
     date: '1967-02-09'
@@ -2044,6 +2166,26 @@ entries:
     c: Moscow. An all-union conference of workers in higher education sits (Feb. 9–11).
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 272 n.57 (the editors).'
     tags: [polity:ussr]
+  - id: cal.1967-02-09.soviet-union-leadership-4
+    when: Feb. 9
+    date: '1967-02-09'
+    place: moscow
+    thread: soviet-union-leadership
+    c: In the morning Brezhnev works on the materials for the Politburo sitting, which he chairs in the Kremlin from 3 to 6:30 p.m. He receives I. I. Bodyul and his aides, and leaves at 9:45 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, I. I. Bodyul.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:bodyul, vis:only:ussr]
+    time_range:
+      - 1967-02-09T12:00Z
+      - 1967-02-09T15:30Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-09.soviet-union-leadership-5
+    when: Feb. 9
+    date: '1967-02-09'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Suslov, Ponomarev, Andropov, Kapitonov, Gromyko (Warsaw), Savinkin, Yeshtokin (Kemerovo), Rusakov, Khutornenko and Kolodyazhny. Telephoned him: Demichev, Chernenko, A. Ye. Biryukov, Voronov (the Herzen sanatorium), Onika.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Suslov, Ponomarev, Andropov, Kapitonov, Gromyko, Savinkin, Yeshtokin, Rusakov, Khutornenko, Kolodyazhny, Demichev, Chernenko, A. Ye. Biryukov, Voronov, Onika.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:ponomarev-boris-n, name:andropov-yuriy-vladimirovich, name:kapitonov, name:gromyko-andrei, name:savinkin, name:a-f-yeshtokin, name:rusakov, name:m-s-khutornenko, name:kolodyazhny, name:demichev-pyotr-n, name:chernenko-konstantin-u, name:a-e-biryukov, name:voronov-gennady-i, name:onika, vis:only:ussr]
   - id: cal.1967-02-10.succession
     when: Feb. 10
     date: '1967-02-10'
@@ -2196,6 +2338,27 @@ entries:
     also: [britain]
     c: Grave disturbances at Aden.
     n: '[[w.gaulle-discours-et-messages-5]], 1967 n.10. Check: what happened.'
+  - id: cal.1967-02-10.mongolia
+    when: Feb. 10
+    date: '1967-02-10'
+    time: 1967-02-10T10:00Z
+    place: moscow
+    thread: mongolia
+    also: [soviet-union-leadership]
+    c: Brezhnev receives Tsedenbal in the morning, until 1 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Tsedenbal.'
+    tags: [polity:ussr, polity:mn, name:brezhnev-leonid, name:tsedenbal]
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-10.soviet-union-leadership
+    when: Feb. 10
+    date: '1967-02-10'
+    time: 1967-02-10T10:30Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'At 1:30 p.m. Brezhnev leaves on holiday. In the morning he speaks by telephone with Kosygin (London), Podgorny and Grechko. Telephoned him: Ustinov, Voronov, Grishin, Shkolnikov, Kapitonov, Mzhavanadze, Kulakov, Bakayev, V. N. Novikov, Novikov (Arkhangelsk), Kochinyan (Yerevan), Dyagilev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Kosygin, Podgorny, Grechko, Ustinov, Voronov, Grishin, Shkolnikov, Kapitonov, Mzhavanadze, Kulakov, Bakayev, V. N. Novikov, Kochinyan, Dyagilev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:grechko-andrei-a, name:ustinov-dmitriy-f, name:voronov-gennady-i, name:grishin, name:shkolnikov, name:kapitonov, name:mzhavanadze, name:kulakov, name:viktor-bakayev, name:v-n-novikov, name:a-ye-kochinyan, name:m-v-dyagilev, vis:only:ussr]
+    time_zone: Europe/Moscow
   - id: cal.1967-02-11.students-ca
     when: Feb. 11
     date: '1967-02-11'
@@ -2497,6 +2660,18 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XVIII, 465 n.3: all'
     tags: [name:ye-jianying, name:lin-biao, name:mao-zedong, polity:prc, vis:only:prc]
+  - id: cal.1967-02-11.soviet-union-leadership
+    when: Feb. 11
+    date: '1967-02-11'
+    thread: soviet-union-leadership
+    c: 'In the morning Brezhnev telephones the reception room and speaks with Tsukanov and Samoteikin. Telephoned him: Kochinyan (Yerevan), K. A. Novikov (Arkhangelsk), L. N. Yefremov (Stavropol), Kirilenko, Chernenko, Gromyko (Warsaw).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Tsukanov, Samoteikin, Kochinyan, K. A. Novikov, L. N. Yefremov, Kirilenko, Chernenko, Gromyko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, name:ye-m-samoteikin, name:a-ye-kochinyan, name:k-a-novikov, name:l-n-yefremov, name:kirilenko-andrei-p, name:chernenko-konstantin-u, name:gromyko-andrei, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1967-02-11T03:00Z
+      - 1967-02-11T09:00Z
+    time_band: morning
+    time_zone: Europe/Moscow
   - id: cal.1967-02-12.opinion
     when: Feb. 12
     date: '1967-02-12'
@@ -2658,6 +2833,14 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1987 Feb. 12, 1967, to Pompidou, on radio and television: 1, 2'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:giscard-destaing-valery, name:schumann-maurice, name:rene-capitant, name:mme-troizier, name:pierre-mazeaud]
+  - id: cal.1967-02-12.soviet-union-leadership
+    when: Feb. 12
+    date: '1967-02-12'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Zavidovo; the mail is sent to him. Telephoned: Tikhonov and Zimyanin.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Tikhonov, Zimyanin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tikhonov, name:zimyanin-mikhail-v, vis:only:ussr]
   - id: cal.1967-02-13.vietnam-sunflower
     when: Feb. 13
     date: '1967-02-13'
@@ -3068,6 +3251,14 @@ entries:
     c: The Politburo approves the text of instructions to the Soviet ambassador in Romania on the Romanian message about Soviet–Chinese relations.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 270 n.38 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1967-02-14.soviet-union-leadership-2
+    when: Feb. 14
+    date: '1967-02-14'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'At Zavidovo Brezhnev works on documents and speaks by telephone with Suslov, Kosygin, Ponomarev and others. Telephoned him: Ponomarev, N. A. Mikhailov, Sholokhov, G. T. Grigoryan, Kholostyakov, Kochetkov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (Feb. 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 173 (2016). Names: Brezhnev, Suslov, Kosygin, Ponomarev, N. A. Mikhailov, Sholokhov, G. T. Grigoryan, Kholostyakov, Kochetkov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kosygin-aleksei, name:ponomarev-boris-n, name:n-a-mikhailov, name:sholokhov, name:g-t-grigoryan, name:kholostyakov, name:m-a-kochetkov, vis:only:ussr]
   - id: cal.1967-02-15.vietnam
     when: Feb. 15
     date: '1967-02-15'
@@ -3291,6 +3482,16 @@ entries:
     c: Max Reimann writes to Chancellor Kiesinger proposing talks in Bonn on restoring the German Communist party's legality by stages.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 282 n.187 (the editors). Names: Reimann, Kiesinger.'
     tags: [polity:ussr, name:reimann-max, name:kiesinger-kurt-georg, ok:fields-place]
+  - id: cal.1967-02-15.soviet-union-leadership-3
+    when: Feb. 15
+    date: '1967-02-15'
+    time: 1967-02-15T15:00Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'At 6 p.m. Brezhnev is back in Moscow from Zavidovo; in the evening he telephones the reception room twice. Telephoned him: Sokolovsky, Savinkin, Ligachev (Tomsk), Gorodovikov (Elista).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Sokolovsky, Savinkin, Ligachev, Gorodovikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:sokolovsky, name:savinkin, name:ligachev, name:gorodovikov, vis:only:ussr]
+    time_zone: Europe/Moscow
   - id: cal.1967-02-16.consumers
     when: Feb. 16
     date: '1967-02-16'
@@ -3571,6 +3772,18 @@ entries:
     c: Reception at the Élysée for Princess Margrethe of Denmark.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Feb. 16, 1967. Names: Margrethe.'
     tags: [name:princess-margrethe-of-denmark]
+  - id: cal.1967-02-16.soviet-union-leadership
+    when: Feb. 16
+    date: '1967-02-16'
+    place: moscow
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kosygin, 9 to 2, and speaks by telephone with Kosygin, Podgorny, Suslov and Chazov (the Fourth Directorate). At 6:50 p.m. he leaves for the circus.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Kosygin, Podgorny, Suslov, Chazov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:e-i-chazov, vis:only:ussr]
+    time_range:
+      - 1967-02-16T06:00Z
+      - 1967-02-16T11:00Z
+    time_zone: Europe/Moscow
   - id: cal.1967-02-17.assassination
     when: Feb. 17
     date: '1967-02-17'
@@ -3865,6 +4078,26 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1987 Feb. 17, 1967, to Léon Noël, to André Philip and to Fernand Bourguignon: 1, 2'
     tags: [name:de-gaulle-charles, name:leon-noel, name:andre-philip, name:fernand-bourguignon]
+  - id: cal.1967-02-17.soviet-union-leadership
+    when: Feb. 17
+    date: '1967-02-17'
+    place: moscow
+    thread: soviet-union-leadership
+    c: Brezhnev chairs the Central Committee Secretariat, 9 to 12, receives A. Ye. Biryukov, Savinkin, Tsukanov, A. M. Aleksandrov and Yastrebov, and leaves at 2 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, A. Ye. Biryukov, Savinkin, Tsukanov, A. M. Aleksandrov, Yastrebov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-e-biryukov, name:savinkin, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:yastrebov, vis:only:ussr]
+    time_range:
+      - 1967-02-17T06:00Z
+      - 1967-02-17T09:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-17.soviet-union-leadership-2
+    when: Feb. 17
+    date: '1967-02-17'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Kosygin, Podgorny, Suslov, Kirilenko, A. Ye. Biryukov, Beshchev, Kovanov, Karavayev, Goldin, Tokarev (Kuibyshev), Khitrov (Voronezh), Sosnov and others. Telephoned him: Ligachev (Tomsk), Chernenko, Shelest (Kiev), Tolkunov, I. T. Novikov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Kosygin, Podgorny, Suslov, Kirilenko, A. Ye. Biryukov, Beshchev, Kovanov, Karavayev, Goldin, Tokarev, Khitrov, Sosnov, Ligachev, Chernenko, Shelest, Tolkunov, I. T. Novikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:a-e-biryukov, name:beshchev, name:kovanov, name:g-a-karavayev, name:n-v-goldin, name:a-m-tokarev, name:s-d-khitrov, name:i-d-sosnov, name:ligachev, name:chernenko-konstantin-u, name:shelest-petro-y, name:l-n-tolkunov, name:i-t-novikov, vis:only:ussr]
   - id: cal.1967-02-18.crime-and-hijacking
     when: Feb. 18
     date: '1967-02-18'
@@ -4109,6 +4342,14 @@ entries:
     c: The Central Committee Secretariat obliges republic and local bodies to take urgent measures on city passenger transport and has a commission under M. T. Yefremov draft a resolution.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 274 n.89 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Yefremov.'
     tags: [polity:ussr, name:m-t-yefremov, vis:only:ussr]
+  - id: cal.1967-02-18.soviet-union-leadership-2
+    when: Feb. 18
+    date: '1967-02-18'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Zavidovo; the mail is sent to him. Telephoned him: Samoteikin, V. S. Maksimov, Solomentsev, Ligachev (Tomsk).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 18). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Samoteikin, V. S. Maksimov, Solomentsev, Ligachev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ye-m-samoteikin, name:maksimov, name:solomentsev, name:ligachev, vis:only:ussr]
   - id: cal.1967-02-19.elections-1968
     when: Feb. 19
     date: '1967-02-19'
@@ -4414,6 +4655,14 @@ entries:
     c: 'De Gaulle to Henri Troyat on the close of *Les Eygletière*: as Balzac painted and marked his age, Troyat has ours.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 19, 1967, to Troyat. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Troyat.'
     tags: [name:de-gaulle-charles, name:henri-troyat]
+  - id: cal.1967-02-19.soviet-union-leadership
+    when: Feb. 19
+    date: '1967-02-19'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Zavidovo. Telephoned him: Kirilenko and Ponomarev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 19). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Kirilenko, Ponomarev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:ponomarev-boris-n, vis:only:ussr]
   - id: cal.1967-02-20.students
     when: Feb. 20
     date: '1967-02-20'
@@ -4636,6 +4885,14 @@ entries:
     c: The GDR adopts its law on citizenship.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 179 n.125 (the editors). Check: the place.'
     tags: [polity:ddr]
+  - id: cal.1967-02-20.soviet-union-leadership
+    when: Feb. 20
+    date: '1967-02-20'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Zavidovo; the mail is sent. Telephoned: Kochinyan, Dyagilev, Ryabenko.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Kochinyan, Dyagilev, Ryabenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-ye-kochinyan, name:m-v-dyagilev, name:a-ya-ryabenko, vis:only:ussr]
   - id: cal.1967-02-21.economy-debt-limit
     when: Feb. 21
     date: '1967-02-21'
@@ -4802,6 +5059,14 @@ entries:
     c: Hungary sends Bonn its short answer on establishing diplomatic relations; Kádár hands Brezhnev the text during their talks.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 273 n.76 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kádár, Brezhnev.'
     tags: [polity:ussr, name:kadar-janos, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
+  - id: cal.1967-02-21.soviet-union-leadership-3
+    when: Feb. 21
+    date: '1967-02-21'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Zavidovo; the mail is sent there. Telephoned him: Matskevich, Shitikov (Khabarovsk), Ustinov; Samoteikin and Ryabenko telephone from Zavidovo.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Matskevich, Shitikov, Ustinov, Samoteikin, Ryabenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:matskevich-vladimir-v, name:shitikov, name:ustinov-dmitriy-f, name:ye-m-samoteikin, name:a-ya-ryabenko, vis:only:ussr]
   - id: cal.1967-02-22.vietnam
     when: Feb. 22
     date: '1967-02-22'
@@ -4984,6 +5249,24 @@ entries:
     c: In Indonesia President Sukarno hands all his powers to General Suharto.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Feb. 22, 1967. Names: Sukarno, Suharto.'
     tags: [name:sukarno, name:suharto]
+  - id: cal.1967-02-22.soviet-union-leadership
+    when: Feb. 22
+    date: '1967-02-22'
+    time: 1967-02-22T15:00Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: At 6 p.m. Brezhnev is back in Moscow from Zavidovo and twice telephones the reception room. He speaks by telephone with Suslov, Podgorny, Kosygin, Solomentsev, Tsukanov, Ponomarev (Warsaw), Gromyko and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Suslov, Podgorny, Kosygin, Solomentsev, Tsukanov, Ponomarev, Gromyko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:podgorny-nikolai-v, name:kosygin-aleksei, name:solomentsev, name:tsukanov, name:ponomarev-boris-n, name:gromyko-andrei, vis:only:ussr]
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-22.soviet-union-leadership-2
+    when: Feb. 22
+    date: '1967-02-22'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Telephoned Brezhnev: Chernenko, G. T. Grigoryan, Churayev, Tolstikov, Dementyeva, Kulakov, Kapitonov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Chernenko, G. T. Grigoryan, Churayev, Tolstikov, Dementyeva, Kulakov, Kapitonov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, name:g-t-grigoryan, name:churaev, name:tolstikov, name:r-f-dementyeva, name:kulakov, name:kapitonov, vis:only:ussr]
   - id: cal.1967-02-23.congress-powell
     when: Feb. 23
     date: '1967-02-23'
@@ -5319,6 +5602,16 @@ entries:
     c: Novikov, Baibakov and Kuzmin submit to the Central Committee a note on making the Czechoslovak 18-ton Tatra truck in the Soviet Union.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 270 n.35 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Novikov, Baibakov, Kuz''min.'
     tags: [polity:ussr, name:v-n-novikov, name:baibakov-nikolai-k, name:kuzmin, vis:only:ussr]
+  - id: cal.1967-02-23.soviet-union-leadership-3
+    when: Feb. 23
+    date: '1967-02-23'
+    time: 1967-02-23T17:50Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: Brezhnev receives Shelepin, Ustinov, Demichev, Kulakov, Kapitonov, Chernenko and his aides, speaks by telephone with Gustov, Bazovsky, Andropov, Gromyko, Kosygin, Podgorny and Rashidov, is telephoned by Churayev and Kochinyan, and leaves at 8:50 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Shelepin, Ustinov, Demichev, Kulakov, Kapitonov, Chernenko, Gustov, Bazovsky, Andropov, Gromyko, Kosygin, Podgorny, Rashidov, Churayev, Kochinyan.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:shelepin-aleksandr-n, name:ustinov-dmitriy-f, name:demichev-pyotr-n, name:kulakov, name:kapitonov, name:chernenko-konstantin-u, name:i-s-gustov, name:v-n-bazovsky, name:andropov-yuriy-vladimirovich, name:gromyko-andrei, name:kosygin-aleksei, name:podgorny-nikolai-v, name:rashidov, name:churaev, name:a-ye-kochinyan, vis:only:ussr]
+    time_zone: Europe/Moscow
   - id: cal.1967-02-24.vietnam-congress
     when: Feb. 24
     date: '1967-02-24'
@@ -5404,11 +5697,11 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [comecon, czechoslovakia]
-    c: Moscow. Brezhnev receives Václav David, Czechoslovakia's Foreign Minister, 6 to 7:20 p.m.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, David.'
-    tags: [name:brezhnev-leonid, name:david-vaclav, polity:ussr, polity:cs, a:place:moscow, a:polity:cs]
+    c: Moscow. Brezhnev receives Václav David, Czechoslovakia's Foreign Minister, 6:45 to 7:20 p.m., with the ambassador Pavlovský, Gromyko and Chervonenko present.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, David, Pavlovský, Gromyko, Chervonenko. The secretaries'' log gives 6:45 to 7:20 (II, 175).'
+    tags: [name:brezhnev-leonid, name:david-vaclav, polity:ussr, polity:cs, a:place:moscow, a:polity:cs, name:oldrich-pavlovsky, name:gromyko-andrei, name:chervonenko-stepan-v]
     time_range:
-      - 1967-02-24T15:00Z
+      - 1967-02-24T15:45Z
       - 1967-02-24T16:20Z
     time_zone: Europe/Moscow
   - id: cal.1967-02-24.china-leadership
@@ -5489,9 +5782,23 @@ entries:
     time: 1967-02-24T12:00Z
     thread: soviet-union-leadership
     also: [britain, testing-npt, defense-abm, testing-missile-talks]
-    c: At 3 p.m. the Politburo hears Kosygin on his visit to Britain and makes remarks to him, telling him he should not have accepted Wilson's letter; it discusses a nonproliferation treaty and allows consultations, and approves Kosygin's letter to Johnson proposing to go on exchanging views on strategic missile arms and missile defense, taken together.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 187 (№ 42), 269 n.25, 271 nn.43–44 (the editors: the Foreign Ministry to consult the socialist countries'' parties on signing). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kosygin, Wilson, Johnson.'
+    c: At 3 p.m. the Politburo hears Kosygin on his visit to Britain and makes remarks to him, telling him he should not have accepted Wilson's letter; it discusses a nonproliferation treaty and allows consultations, and approves Kosygin's letter to Johnson proposing to go on exchanging views on strategic missile arms and missile defense, taken together.{1} The sitting in the Kremlin ran until 6:30 p.m.{2}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 187 (№ 42), 269 n.25, 271 nn.43–44 (the editors: the Foreign Ministry to consult the socialist countries'' parties on signing). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kosygin, Wilson, Johnson.'
+    src:
+      c: e1d3851b
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 175: 2'
     tags: [polity:ussr, name:kosygin-aleksei, name:wilson-harold, name:johnson-lyndon-b, vis:only:ussr]
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-24.soviet-union-leadership-3
+    when: Feb. 24
+    date: '1967-02-24'
+    time: 1967-02-24T18:00Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev receives Gromyko, Chernenko and his aides and speaks by telephone with Mazurov, Kapitonov, Kochinyan (Yerevan), G. T. Grigoryan and Shchelokov. Telephoned him: Voronov, I. T. Novikov, Yepishev, Ligachev, Onika, Dyagilev, L. N. Yefremov (Stavropol). He leaves at 9 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Gromyko, Chernenko, Mazurov, Kapitonov, Kochinyan, G. T. Grigoryan, Shchelokov, Voronov, I. T. Novikov, Yepishev, Ligachev, Onika, Dyagilev, L. N. Yefremov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gromyko-andrei, name:chernenko-konstantin-u, name:mazurov-kirill-t, name:kapitonov, name:a-ye-kochinyan, name:g-t-grigoryan, name:shchelokov, name:voronov-gennady-i, name:i-t-novikov, name:epishev, name:ligachev, name:onika, name:m-v-dyagilev, name:l-n-yefremov, vis:only:ussr]
     time_zone: Europe/Moscow
   - id: cal.1967-02-25.war-opposition
     when: Feb. 25
@@ -5612,13 +5919,13 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [comecon, hungary]
-    c: Moscow, Zavidovo. Kádár and the Hungarian party-government delegation. Brezhnev meets them at the Kiev station Feb. 25, 6:35 p.m.; negotiates with them at Zavidovo Feb. 26 and in the Politburo's hall Feb. 28, 10 to 2:30; a dinner for the delegation.{1} The Politburo on Feb. 24 charged Brezhnev, Kosygin, Andropov and Gromyko with meeting and negotiating with him, having resolved on the arrangements Feb. 23; Brezhnev's diary has the arrival at 6 p.m.{2}
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (Feb. 25–28); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 187, 271 n.46 (№ 42). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (2016). Names: Brezhnev, Kádár.'
+    c: Moscow, Zavidovo. Kádár and the Hungarian party-government delegation. Brezhnev meets them at the Kiev station Feb. 25, 6:35 p.m.; negotiates with them at Zavidovo Feb. 26 and in the Politburo's hall Feb. 28, 10 to 2:30; a dinner for the delegation.{1} The Politburo on Feb. 24 charged Brezhnev, Kosygin, Andropov and Gromyko with meeting and negotiating with him, having resolved on the arrangements Feb. 23; Brezhnev's diary has the arrival at 6 p.m.{2} By the secretaries' log Brezhnev left for Zavidovo at 9:30 on Feb. 26 and returned at 12:30 on Feb. 27.{3}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (Feb. 25–28); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 187, 271 n.46 (№ 42); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (2016). Split under C8: the Feb. 28 lunch, from [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176, is an entry of its own. Names: Brezhnev, Kádár.'
     src:
-      c: fa0f12a7
+      c: 5d8e269c
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 175–176: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 187, 271 n.46: 2'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 175–176: 3'
     tags: [name:brezhnev-leonid, name:kadar-janos, polity:ussr, polity:hu, a:place:moscow, a:place:zavidovo, a:place:kiev]
   - id: cal.1967-02-25.china
     when: Feb. 25
@@ -5781,9 +6088,46 @@ entries:
     date: '1967-02-25'
     thread: soviet-union-leadership
     also: [korea]
-    c: A North Korean delegation under Kim Ir, secretary of the Korean party's central committee and deputy premier, is received; after the work with them, Mazurov (by Brezhnev's note).
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 187 (№ 42), 271 n.45 (the editors: the delegation was in the Soviet Union Feb. 14 – Mar. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kim Ir, Mazurov, Brezhnev.'
+    c: 'A North Korean delegation under Kim Ir, secretary of the Korean party''s central committee and deputy premier, is received; after the work with them, Mazurov (by Brezhnev''s note).{1} Brezhnev receives it in his Central Committee office 10:30 to 12:30: Ri Dong Ok, O Jin U, O Dong Uk, Choe Dae U and Kim Chun Won with Kim Ir.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 187 (№ 42), 271 n.45 (the editors: the delegation was in the Soviet Union Feb. 14 – Mar. 3). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kim Ir, Mazurov, Brezhnev.'
+    src:
+      c: 0bb3bc94
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 175: 2'
     tags: [polity:ussr, polity:dprk, name:kim-ir, name:mazurov-kirill-t, name:brezhnev-leonid, vis:only:ussr+dprk]
+  - id: cal.1967-02-25.poland
+    when: Feb. 25
+    date: '1967-02-25'
+    place: moscow
+    thread: poland
+    also: [soviet-union-leadership]
+    c: Brezhnev receives Marshal Spychalski, Poland's Minister of Defense, and Marshal Grechko, with Mazurov, 12:30 to 1:35 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Spychalski, Grechko, Mazurov.'
+    tags: [polity:ussr, polity:pl, name:brezhnev-leonid, name:marian-spychalski, name:grechko-andrei-a, name:mazurov-kirill-t]
+    time_range:
+      - 1967-02-25T09:30Z
+      - 1967-02-25T10:35Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-25.soviet-union-leadership-4
+    when: Feb. 25
+    date: '1967-02-25'
+    place: moscow
+    thread: soviet-union-leadership
+    c: Brezhnev receives Andropov from 3:30 to 6:15 p.m., and also Chernenko, G. T. Grigoryan, Tsukanov and A. M. Aleksandrov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Andropov, Chernenko, G. T. Grigoryan, Tsukanov, A. M. Aleksandrov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:g-t-grigoryan, name:tsukanov, name:aleksandrov-agentov-andrei-m, vis:only:ussr]
+    time_range:
+      - 1967-02-25T12:30Z
+      - 1967-02-25T15:15Z
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-25.soviet-union-leadership-5
+    when: Feb. 25
+    date: '1967-02-25'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Mazurov, Andropov, Polyansky, Chernenko and Kochubei (Kherson). Telephoned him: I. T. Novikov, Alekseyevsky, Ligachev, Khitrov, Povaly, Onika, Dyagilev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Mazurov, Andropov, Polyansky, Chernenko, Kochubei, I. T. Novikov, Alekseyevsky, Ligachev, Khitrov, Povaly, Onika, Dyagilev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:mazurov-kirill-t, name:andropov-yuriy-vladimirovich, name:polyansky-dmitri-s, name:chernenko-konstantin-u, name:a-s-kochubey, name:i-t-novikov, name:alekseevsky, name:ligachev, name:s-d-khitrov, name:povaly, name:onika, name:m-v-dyagilev, vis:only:ussr]
   - id: cal.1967-02-26.opinion
     when: Feb. 26
     date: '1967-02-26'
@@ -5926,6 +6270,16 @@ entries:
     c: 'De Gaulle to Arlette Nivelle, who wrote to him: a precious encouragement; France owes Gen. Nivelle much, at Verdun''s victorious counter-offensive and, fifty years ago, as head of the army.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 26, 1967, to Arlette Nivelle, and 1967 n.28. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). The order: after [[cal.1967-02-26.africa-algeria-morocco]], the printed order alone ([[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 26, 1967). Names: de Gaulle, Arlette Nivelle, Nivelle.'
     tags: [name:de-gaulle-charles, name:arlette-nivelle, name:robert-nivelle]
+  - id: cal.1967-02-26.soviet-union-leadership
+    when: Feb. 26
+    date: '1967-02-26'
+    time: 1967-02-26T11:30Z
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is connected from Zavidovo with Ponomarev (Warsaw). Telephoned: Tikhonov and Maksimov. At 2:30 p.m. newspapers and a pencil sharpener are sent to him.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Ponomarev, Tikhonov, Maksimov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ponomarev-boris-n, name:tikhonov, vis:only:ussr, ok:name-untagged]
+    time_zone: Europe/Moscow
   - id: cal.1967-02-27.defense
     when: Feb. 27–28
     date: '1967-02-27'
@@ -6260,6 +6614,16 @@ entries:
     c: 'De Gaulle to Sihanouk: he saw yesterday, Feb. 26, the film Sihanouk sent of his reception in Cambodia, a great event for both countries; glad to have seen him again and talked of their relations and of peace; wishes for the Prince''s and Princess Monique''s journey.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 27, 1967, to Sihanouk. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Sihanouk, Monique.'
     tags: [name:de-gaulle-charles, name:norodom-sihanouk, name:monique-sihanouk]
+  - id: cal.1967-02-27.soviet-union-leadership
+    when: Feb. 27
+    date: '1967-02-27'
+    time: 1967-02-27T16:00Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Back from Zavidovo at 12:30, Brezhnev speaks by telephone with Podgorny, Mzhavanadze (Tbilisi), T. Zhivkov (Sofia), Andropov, Kapitonov, I. T. Novikov, Suslov, L. V. Smirnov and Chernenko, receives A. M. Aleksandrov and Tsukanov, and leaves at 7 p.m. Telephoned him: Yepishev, Khitrov, Dyagilev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (2016). Names: Brezhnev, Podgorny, Mzhavanadze, T. Zhivkov, Andropov, Kapitonov, I. T. Novikov, Suslov, L. V. Smirnov, Chernenko, A. M. Aleksandrov, Tsukanov, Yepishev, Khitrov, Dyagilev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:mzhavanadze, name:zhivkov-todor, name:andropov-yuriy-vladimirovich, name:kapitonov, name:i-t-novikov, name:suslov-mikhail-a, name:smirnov-leonid-vasilyevich, name:chernenko-konstantin-u, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:epishev, name:s-d-khitrov, name:m-v-dyagilev, vis:only:ussr]
+    time_zone: Europe/Moscow
   - id: cal.1967-02-28.court
     when: Feb. 28
     date: '1967-02-28'
@@ -7710,3 +8074,28 @@ entries:
     c: 'Brezhnev''s notes of the talk with Kádár: Rákosi; the World Federation of Trade Unions, perhaps to keep L. Saillant as president, the French proposing to make a secretary in Prague deputy general secretary, to be taken up with the French and Italian parties; his outline: the year since the congress, the January results, the December plenum, the invitation to the fiftieth anniversary, the friendship treaty, China (to dissociate), Vietnam, the Karlovy Vary conference, the stages toward an international meeting, our visits, European security and West Germany, the German paper on the Romanians, the Hungarian letter to Bonn silent on frontiers.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 192–94 (№ 47), 272–73 nn.63–76. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kádár, Rakosi, Saillant.'
     tags: [polity:ussr, polity:hu, name:brezhnev-leonid, name:kadar-janos, name:rakosi-matyas, name:saillant, vis:only:ussr+hu, ok:fields-place]
+  - id: cal.1967-02-28.soviet-union-leadership-2
+    when: Feb. 28
+    date: '1967-02-28'
+    time: 1967-02-28T18:00Z
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev receives Andropov, Chernenko, Tsukanov and A. M. Aleksandrov, and speaks by telephone with Podgorny, Kosygin, Mazurov, L. V. Smirnov, Kirilenko, Chernenko, Trapeznikov, Tolkunov, Andropov and others. Telephoned him: Khitrov, Masherov (Minsk), Klimushev and others. He leaves at 9 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 176 (Feb. 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 176 (2016). Names: Brezhnev, Andropov, Chernenko, Tsukanov, A. M. Aleksandrov, Podgorny, Kosygin, Mazurov, L. V. Smirnov, Kirilenko, Trapeznikov, Tolkunov, Khitrov, Masherov, Klimushev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:podgorny-nikolai-v, name:kosygin-aleksei, name:mazurov-kirill-t, name:smirnov-leonid-vasilyevich, name:kirilenko-andrei-p, name:s-p-trapeznikov, name:l-n-tolkunov, name:s-d-khitrov, name:masherov, name:v-ya-klimushev, vis:only:ussr]
+    time_zone: Europe/Moscow
+  - id: cal.1967-02-28.soviet-union-leadership-3
+    when: Feb. 28
+    date: '1967-02-28'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [hungary]
+    follows:
+      - cal.1967-02-25.soviet-union-leadership
+    c: The lunch for the Hungarian party-government delegation under Kádár in the Kremlin's Catherine Hall runs 2:30 to 5:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (Feb. 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (2016). See [[cal.1967-02-25.soviet-union-leadership]]. Names: Kádár.'
+    tags: [polity:ussr, polity:hu, name:kadar-janos, vis:only:ussr]
+    time_range:
+      - 1967-02-28T11:30Z
+      - 1967-02-28T14:30Z
+    time_zone: Europe/Moscow

@@ -4231,3 +4231,11 @@ Undated in the book, for another source:
 - Calendar entries taken from vols. I and II are worth checking for hours at 300 dpi: raised minutes are misread (30 as 20, 45 as 15, 57 as 52).
 - The volume's index of names: full names for the log's bare surnames still untagged; whether Silin and M. A. Silin, Afanasenko and Ye. I. Afanasenko are one person each.
 - sources/people.yaml holds two rows for some men: e-i-afanasenko and ye-i-afanasenko; alekseevsky and e-ye-alekseyevsky; gomulka-wladyslaw and gomu-ka-w-adys-aw.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 167-231 (brezh2e and brezh2f, Sonnet readers, merged Dec. 24, 2026)
+
+- The log's May 9 entry and cal.1967-05-09.soviet-union-leadership: the landing at Sofia, 11:07, by which clock is not said.
+- The records of talks the log only times: Pompidou (July 8), Arismendi (July 18), Hoveyda (July 19), Gollan (Sept. 13-14), Dang Quang Minh (Sept. 16), Lê Duẩn (Oct. 14, Nov. 27, Dec. 2), the Spanish and Syrian parties (Nov. 15).
+- The business of the Politburo and Secretariat sittings, which the log does not give.
+- The meeting of the Central Committee secretaries with the report drafters (Sept. 23) and the drafts Brezhnev worked on at Zavidovo.
+- The register's bare rows sokolov and mikhailov hold different men; s-l-sokolov and n-a-mikhailov are new beside them, and cal.1968-12-13 and 1969-01 tag S. L. Sokolov as sokolov.
