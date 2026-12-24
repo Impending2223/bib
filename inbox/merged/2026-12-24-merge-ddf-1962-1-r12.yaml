@@ -1,0 +1,193 @@
+patch: merge-ddf-1962-1-r12
+by: merger of ddf-1962-1-r12; DDF 1962, I
+ops:
+- add:
+    entry:
+      id: cal.1962.africa-6
+      when: '1962'
+      date: '1962'
+      thread: africa
+      also:
+      - tunisia
+      c: The conference of independent African states at Tunis, due in September 1962, is put off to January 1963.
+      n: '[[w.ddf-1962]], I, no. 100, 326 n.3. Made public: [[w.ddf-1962]] (1998). Check: the day.'
+      tags:
+      - ok:fields-place
+- edit:
+    id: cal.1962-01-24.africa-2
+    base: ad2101ee
+    set:
+      c: The Casablanca group (Ghana, Guinea, Mali, Morocco, the United Arab Republic) decides finally not to take part in the Lagos conference, its pretext that the GPRA was not invited; the African and Malagasy Union attends. By the French note, fear of being outnumbered, without a chance to manoeuvre the Black African partners, seems also to have decided it.
+      n: '[[w.ddf-1962]], I, no. 37, 92 n.5; [[w.ddf-1962]], I, no. 100, 324–25. Made public: [[w.ddf-1962]] (1998).'
+    unset:
+    - part_of
+    - place
+    kind: expand
+- edit:
+    id: cal.1962-02-14.africa-algeria-morocco
+    base: aaf98671
+    set:
+      also:
+      - morocco
+      - france
+      c: Balafrej asks Seydoux, for the King, to get Ben Bella and his companions freed before the ceasefire is proclaimed, saying he knows on good authority it was signed the night before or that morning, so nothing now bars returning the Aulnoy internees; Guedira has just asked the same of Couve in Paris. Seydoux has no word of a ceasefire and recalls de Gaulle's promise to send them to Morocco on a truce, and will pass it on.
+      n: '[[w.ddf-1962]], I, no. 52, 151–152; [[w.ddf-1962]], I, no. 73, 219 n.1 (the request, Guedira''s in Paris). Made public: [[w.ddf-1962]] (1998). To check: Seydoux, telegrams 614–615, Feb. 14 (cited by [[w.ddf-1962]], I, 219 n.1). Names: Balafrej, Seydoux, Ben Bella, Hassan II, Guedira, Couve de Murville, de Gaulle. Check: DDF: the ceasefire had not been signed (151 n.3).'
+    kind: expand
+- edit:
+    id: cal.1962-03-23.africa
+    base: a94127cc
+    set:
+      c: 'The French African and Malagasy Affairs Directorate''s second note on the Lagos conference: its unity may widen the gap between the Monrovia and Casablanca groups. Liberia''s draft, insisting on sovereignty, non-interference and territorial integrity, seems aimed at some Casablanca states; its resolutions oppose Eastward-leaning neutralism.'
+      n: '[[w.ddf-1962]], I, no. 100, 326; [[w.ddf-1962]], I, no. 37, 91 n.3. Made public: [[w.ddf-1962]] (1998).'
+    kind: expand
+    settles:
+    - 'Check: the place.'
+- edit:
+    id: cal.1962-04-28.european-community
+    base: e5d64a15
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1228 n.5; [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.4; [[w.ddf-1962]], I, no. 89, 255 n.6. Made public: [[w.ddf-1962]] (1998). Check: the place. Check: DDF dates the application May 2.'
+- edit:
+    id: cal.1962-01-25.africa-5
+    base: 612dc8ae
+    set:
+      c: Lagos also sets up an education and culture council and a convention exchanging information against epidemic diseases, and resolves for unified transport and an African road fund.
+      n: '[[w.ddf-1962]], I, no. 100, 325. Made public: [[w.ddf-1962]] (1998). Check: the days; the note dates the conference Jan. 23–30.'
+    unset:
+    - follows
+    kind: reword
+- edit:
+    id: cal.1962-01-25.africa-3
+    base: 7440f865
+    set:
+      c: The Lagos conference plans an Assembly, a Council of Ministers and a permanent general secretariat, provisional at Lagos meanwhile, in an African and Malagasy charter, after experts and governments study it; a permanent committee of economic ministers with a secretariat, to study among else what association with the Common Market would do to African economies; a distinct group at the United Nations, already backing Adoula against the Soviet Union. It claims Angola's independence and recommends sanctions against South Africa.
+      n: '[[w.ddf-1962]], I, no. 37, 93–94 and 94; [[w.ddf-1962]], I, no. 100, 325 (the organs; the provisional secretariat). Made public: [[w.ddf-1962]] (1998). Check: DDF no. 37 dates the conference Jan. 27–30 (91).'
+    kind: expand
+- edit:
+    id: cal.1962-01-25.africa-6
+    base: 6182e81c
+    set:
+      c: Lagos is unanimous on decolonization and disarmament; on Algeria it resolves more pressingly than Monrovia, urging France and the GPRA to agree quickly to end the war and hoping talks lead to Algeria's "total independence and integrity".
+      n: '[[w.ddf-1962]], I, no. 100, 326; [[w.ddf-1962]], I, no. 37, 93–94 (more pressing than Monrovia). Made public: [[w.ddf-1962]] (1998). Check: the days; the note dates the conference Jan. 23–30.'
+    kind: expand
+- edit:
+    id: cal.1961-12-15.european-community-3
+    base: 0e9a25fa
+    set:
+      when: By Dec. 22
+      date: '1961-12-22'
+      also:
+      - sweden
+      - austria
+      - switzerland
+      c: Erhard, president of the Community's Council, answers for the Six the requests of Austria, Sweden and Switzerland for association.
+      n: '[[w.ddf-1962]], I, no. 89, 255 n.5. Made public: [[w.ddf-1962]] (1998). To check: note no. 229/CE, Dec. 22, 1961 (cited by [[w.ddf-1962]], I, 255 n.5). See [[cal.1961-12-12.european-community]]; [[cal.1961-12-12.sweden]]; [[cal.1961-12-15.european-community-2]]. Names: Erhard. Check: the day.'
+    kind: correct
+    settles:
+    - 'Check: the date, which the note prints as Dec. 15, 1962.'
+- cite:
+    id: cal.1961-12-12.sweden
+    item: '[[w.ddf-1962]], I, no. 89, 255 (Sweden among those filing)'
+- check:
+    id: cal.1961-12-12.sweden
+    text: 'Check: DDF gives Dec. 15 for the three neutrals'' requests, printing the year 1962 ([[w.ddf-1962]], I, no. 89, 255).'
+- cite:
+    id: cal.1961-12-15.european-community-2
+    item: '[[w.ddf-1962]], I, no. 89, 255'
+- cite:
+    id: cal.1960-12-14.africa
+    item: '[[w.ddf-1962]], I, no. 63, 188 and n.1 (the vote recalled)'
+- edit:
+    id: cal.1962-02-19.united-nations-2
+    base: dc235086
+    set:
+      c: 'The directorate on the majority''s creed: anticolonialism the article of faith, the 1960 declaration, Soviet in origin and inspiration, its gospel in place of the Charter, inciting initiatives against classic international law; a new annexationism (Goa, New Guinea, Kuwait) throws over self-determination; Jakarta threatens daily to take its claim by arms, refusing even talks, and Mogadishu insists on uniting the five territories of "greater Somalia"; unconditional attachment to a strong, militant UN.'
+      n: '[[w.ddf-1962]], I, no. 63, 187–90; [[w.ddf-1962]], I, no. 63, 188 (the declaration). Made public: [[w.ddf-1962]] (1998).'
+    kind: expand
+- cite:
+    id: cal.1962-03-23.africa-2
+    item: '[[w.ddf-1962]], I, no. 100, 326 n.3 (the Tunis conference)'
+- edit:
+    id: cal.1962-02-22.european-community-5
+    base: f60aba4a
+    set:
+      when: Feb. 22–23
+- edit:
+    id: cal.1961-10.mauritania
+    base: c775a6d1
+    set:
+      n: '[[w.ddf-1962]], I, no. 63, 193–94 and 193 n.3. See [[cal.1961-10-27.mongolia]].'
+- edit:
+    id: cal.1962-03-20.soviet-union
+    base: 608f8dba
+    set:
+      n: '[[w.ddf-1962]], I, no. 94, 305. Made public: [[w.ddf-1962]] (1998). Sent at 19:10, Paris time. Names: Couve, Alphand, Khrushchev, Malenkov.'
+- edit:
+    id: cal.1962-03-18.tunisia
+    base: 55b3d57f
+    set:
+      n: '[[w.ddf-1962]], I, no. 92, 302. Made public: [[w.ddf-1962]] (1998). The time is the first day''s. Names: Ben Khedda.'
+- edit:
+    id: cal.1962-03-19.lebanon
+    base: 497f427c
+    set:
+      n: '[[w.ddf-1962]], I, no. 96, 311–12. Made public: [[w.ddf-1962]] (1998). The time is the first day''s. Names: Boisséson.'
+- edit:
+    id: cal.1961-10-26.africa-3
+    base: d0d84081
+    set:
+      thread: rwanda
+      also:
+      - belgium
+- edit:
+    id: cal.1962-03-07.africa
+    base: 71937f2d
+    set:
+      thread: burundi
+      also:
+      - france
+      - belgium
+- edit:
+    id: cal.1962-01-02.africa-2
+    base: efeafd75
+    set:
+      thread: rwanda
+      also:
+      - belgium
+      - burundi
+- edit:
+    id: cal.1962-02-27.africa
+    base: 7a00bd43
+    set:
+      thread: rwanda
+      also:
+      - france
+      - belgium
+      - burundi
+- edit:
+    id: cal.1962-03-13.africa-3
+    base: 854ba61b
+    set:
+      thread: rwanda
+      also:
+      - france
+      - belgium
+      - burundi
+- edit:
+    id: cal.1962-03-13.africa-2
+    base: 16b49db5
+    set:
+      thread: rwanda
+      also:
+      - france
+      - belgium
+      - burundi
+- edit:
+    id: cal.1962-06-07.africa
+    base: bad85aa1
+    set:
+      thread: rwanda
+      also:
+      - united-nations
+      - belgium
+      - burundi

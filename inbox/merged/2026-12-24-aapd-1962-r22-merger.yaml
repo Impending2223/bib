@@ -1,0 +1,202 @@
+patch: aapd-1962-r22-merger
+by: aapd-1962-r22 merger, 2026-12-24 (AAPD 1962)
+ops:
+- add:
+    entry:
+      id: cal.1961-12-15.turkey-4
+      when: Dec. 15
+      date: '1961-12-15'
+      place: paris
+      thread: turkey
+      also:
+      - greece
+      - europe-and-the-alliance
+      part_of: cal.1961-12-15.europe-and-the-alliance
+      c: The NATO ministers charge their finance experts on Greece and Turkey to report by April 1962 (communiqué, point 12).
+      n: '[[w.akten-zur-auswartigen-politik]], no. 40, 216 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+- edit:
+    id: cal.1961-05-08.turkey
+    base: 02c6ac70
+    set:
+      part_of: cal.1961-05-08.europe-and-the-alliance
+- edit:
+    id: cal.1961-12-13.greece
+    base: 04bf6c25
+    set:
+      part_of: cal.1961-12-13.europe-and-the-alliance
+- edit:
+    id: cal.1961-07-24.israel
+    base: d7a80f85
+    set:
+      part_of: cal.1961-07-24.european-community
+- edit:
+    id: cal.1962-02-05.turkey
+    base: a6705bc6
+    set:
+      part_of: cal.1962-02-05.trade-2
+- edit:
+    id: cal.1962-02-05.european-community-6
+    base: 663b31bd
+    set:
+      part_of: cal.1962-02-05.trade-2
+- edit:
+    id: cal.1962-03-05.european-community-2
+    base: '21876620'
+    set:
+      part_of: cal.1962-03-05.european-community
+- edit:
+    id: cal.1962-02-07.greece-2
+    base: 8fe85228
+    set:
+      part_of: cal.1962-02-07.greece
+- follows:
+    id: cal.1962-02-07.greece-2
+    remove:
+    - cal.1962-02-07.greece
+    why: a part of that entry, the same telegram (C8)
+- add-words:
+    id: cal.1961-05-08.europe-and-the-alliance
+    words: The ministers order a study of the Greek and Turkish economies.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 40, 216 n.12'
+- add-words:
+    id: cal.1961-07-24.european-community
+    words: The EEC Council holds trade talks with Israel premature.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 43, 229 n.9'
+- add-words:
+    id: cal.1962-02-05.trade-2
+    words: It also confirms an agreement with Turkey.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 52, 258–59 n.15'
+- add-words:
+    id: cal.1962-02-05.trade-2
+    words: It debates free trade with the associated African states.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 60, 285 n.4'
+- add-words:
+    id: cal.1962-03-05.european-community
+    words: It also takes up the African association.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 60, 288 n.11'
+- add-words:
+    id: cal.1962-01-29.syria
+    words: Dawalibi also raises talks with Moscow; Fechter urges quick promises.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 48, 246–47'
+- add-words:
+    id: cal.1962-02-07.greece
+    words: Pauls advises a NATO arrangement instead.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 58, 279–81'
+- also:
+    id: cal.1962-01-15.jewish-diaspora
+    add:
+    - israel
+- cite:
+    id: cal.1962-01-15.jewish-diaspora
+    item: '[[w.akten-zur-auswartigen-politik]], no. 43, 231 n.14'
+- follows:
+    id: cal.1962-01-24.turkey-3
+    add:
+    - cal.1962-01-24.turkey-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 40, 216)
+- follows:
+    id: cal.1962-01-24.turkey-4
+    add:
+    - cal.1962-01-24.turkey-3
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 40, 217)
+- follows:
+    id: cal.1962-01-24.turkey-5
+    add:
+    - cal.1962-01-24.turkey-4
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 40, 218)
+- follows:
+    id: cal.1962-01-19.israel-3
+    add:
+    - cal.1962-01-19.israel-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 43, 230)
+- follows:
+    id: cal.1962-01-29.syria-3
+    add:
+    - cal.1962-01-29.syria-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 48, 246)
+- follows:
+    id: cal.1962-02-06.european-community-4
+    add:
+    - cal.1962-02-06.european-community-3
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 60, 286)
+- follows:
+    id: cal.1962-01-25.west-germany-7
+    add:
+    - cal.1962-01-25.west-germany-6
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 42, 224)
+- follows:
+    id: cal.1962-01-25.west-germany-8
+    add:
+    - cal.1962-01-25.west-germany-7
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 42, 226)
+- follows:
+    id: cal.1962-02-01.turkey-2
+    add:
+    - cal.1962-02-01.turkey-3
+    basis: '[[w.akten-zur-auswartigen-politik]], no. 52, 258'
+- edit:
+    id: cal.1962-01-03.turkey-2
+    base: 9fa149ad
+    set:
+      place: ankara
+- edit:
+    id: cal.1961-12-02.turkey
+    base: 043ffda6
+    set:
+      place: ankara
+- edit:
+    id: cal.1962-01-27.syria
+    base: 515ee85b
+    set:
+      place: washington
+      n: '[[w.akten-zur-auswartigen-politik]], no. 48, 246. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Knight, Fechter. Check: the place.'
+- edit:
+    id: cal.1962-02-15.soviet-union-5
+    base: b2781407
+    set:
+      place: moscow
+      n: '[[w.akten-zur-auswartigen-politik]], no. 42, 223 n.8. To check: New York Times, International Edition, Feb. 16, 1962, 10, "Soviet Boycotts Hockey Tourney"; Die Welt, Feb. 21, 1962, 5, "Nur 14 Nationen in Colorado Springs" (cited by AAPD at 223 n.8). Check: the place.'
+- tag:
+    id: cal.1960-04-19.turkey
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1961-06-06.turkey
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1961-11-13.west-germany
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1962-02-10.soviet-union
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1962-01-19.west-germany-5
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1962-01-29.west-germany
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1961-06-30.israel
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1960-10-31.israel
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1961-07-05.syria
+    add:
+    - ok:fields-place
+- tag:
+    id: cal.1960.west-germany-4
+    add:
+    - ok:fields-place
+- cite:
+    id: cal.1961-11-29.europe-and-the-alliance
+    item: '[[w.akten-zur-auswartigen-politik]], no. 43, 230 n.13'
+    'on': It also announces a final restitution law.

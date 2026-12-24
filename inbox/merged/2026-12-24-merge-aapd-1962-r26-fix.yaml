@@ -1,0 +1,46 @@
+patch: 2026-12-24-merge-aapd-1962-r26-fix
+by: merger of aapd-1962-r26, 2026-12-24 (AAPD 1962)
+ops:
+- add:
+    entry:
+      id: cal.1962-04-05.portugal-2
+      when: 'Apr. 5–10'
+      date: '1962-04-05'
+      thread: portugal
+      also: [west-germany]
+      place: bonn
+      follows: [cal.1962-04-02.portugal]
+      c: 'The answer to Strauss on the Dornier aircraft: Hase sends the draft through Carstens to Schröder on Apr. 5; Carstens notes on Apr. 8 that it seems too long, pages 3, 4 and the first paragraph of 5 dispensable; Schröder has it on Apr. 9; on Apr. 10 Hase sends the fair copy through Carstens for signature.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 159, 756 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Strauss, Hase, Carstens, Schröder. Check: the place.'
+      tags: [name:strauss-franz-josef, name:karl-gunther-von-hase, name:carstens-karl, name:schroder-gerhard]
+- add-words:
+    id: cal.1962-01-25.africa-3
+    after: 'end'
+    words: 'It condemns Portugal''s colonial policy.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 159, 757–58 n.13 (a passage Carstens struck from a draft: twenty moderate African states, demanding Angola''s freedom)'
+- add-words:
+    id: cal.1962-02-16.testing-npt
+    after: 'end'
+    words: 'The letter answers U Thant''s circular inquiry.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 134, 640 and n.4'
+- add-words:
+    id: cal.1962-02-18.egypt
+    after: 'end'
+    words: 'The offer, for a yard at Alexandria, goes far to meet Egypt''s wishes.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 158, 751 and n.2'
+- cite: {id: cal.1962-02-21.egypt, item: '[[w.akten-zur-auswartigen-politik]], no. 158, 751 and n.3'}
+- cite: {id: cal.1961-12-12.sweden, item: '[[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3'}
+- cite: {id: cal.1961-12-15.european-community-2, item: '[[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3'}
+- cite: {id: cal.1961-11-29.european-community, item: '[[w.akten-zur-auswartigen-politik]], no. 162, 765 and n.7'}
+- cite: {id: cal.1961-08-16.portugal, item: '[[w.akten-zur-auswartigen-politik]], no. 159, 757 and n.12'}
+- check:
+    id: cal.1961-02-27.china-leadership-12
+    text: 'Check: the first name; [[w.akten-zur-auswartigen-politik]], 677 n.11 and the index of persons, have Omar Boucetta, acting Foreign Minister Mar.–May 1961.'
+- tag: {id: cal.1962-02-16.testing-npt, remove: [name:baron-von-platen]}
+- tag: {id: cal.1962-01-25.africa-3, remove: [name:carstens-karl]}
+- edit: {id: cal.1961-12-12.sweden, base: adfc8c2f, set: {also: [european-community]}}
+- edit: {id: cal.1962-03-15.european-community-2, base: 8b08848f, set: {part_of: cal.1962-03-15.european-community}}
+- edit: {id: cal.1962-03-19.europe-and-the-alliance-2, base: 938aa80a, set: {part_of: cal.1962-03-19.europe-and-the-alliance}, unset: [follows]}
+- edit: {id: cal.1962-03-28.morocco-2, base: 445960c2, set: {part_of: cal.1962-03-28.morocco}}
+- edit: {id: cal.1962-04-02.west-germany-4, base: 1a266d04, set: {place: rhodes}}
+- edit: {id: cal.1962-04-11.portugal, base: 2064f4e1, set: {follows: [cal.1962-04-02.portugal, cal.1962-04-05.portugal-2]}}

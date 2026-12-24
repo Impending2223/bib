@@ -185,6 +185,14 @@ entries:
     also: [soviet-union]
     c: The Soviet Government makes known that it will deliver arms to Cuba.
     n: '[[w.gaulle-discours-et-messages-vol]], xvii.'
+  - id: cal.1962-09-02.east-germany
+    when: Sept. 2–9
+    date: '1962-09-02'
+    place: leipzig
+    thread: east-germany
+    c: The Leipzig Autumn Fair is held.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 225, 1014 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [ok:fields-place]
   - id: cal.1962-09-03.china-leadership
     when: Sept. 3
     date: '1962-09-03'
@@ -520,6 +528,40 @@ entries:
         - 'w.ddf-1962 II, no. 95, 268: 1, 2'
         - 'w.aapd-1963 no. 6, 19 n.2: 1, 2'
     tags: [name:de-gaulle-charles, name:lubke-heinrich]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-vol]], 3; [[w.gaulle-lettres-notes-et-carnets-1986]], 418-419; [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.15 (the visit, Sept. 4–9). [[w.ddf-1962]], II, no. 4, 35 n.1. [[w.ddf-1962]], II, no. 95, 268; [[w.aapd-1963]], no. 6, 19 n.2. Names: de Gaulle, Lübke.'
+        theirs: '[[w.gaulle-discours-et-messages-vol]], 3; [[w.gaulle-lettres-notes-et-carnets-1986]], 418-419; [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.15 (the visit, Sept. 4–9). [[w.ddf-1962]], II, no. 4, 35 n.1. [[w.ddf-1962]], II, no. 95, 268. [[w.akten-zur-auswartigen-politik]], no. 291, 1299 n.15. Names: de Gaulle, Lübke.'
+        base: '[[w.gaulle-discours-et-messages-vol]], 3; [[w.gaulle-lettres-notes-et-carnets-1986]], 418-419; [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.15 (the visit, Sept. 4–9). [[w.ddf-1962]], II, no. 4, 35 n.1. [[w.ddf-1962]], II, no. 95, 268. Names: de Gaulle, Lübke.'
+        from: git merge lists/cal/196209.yaml
+      - field: src
+        ours:
+          c: e86e8eaa
+          rows:
+            - 'w.gaulle-discours-et-messages-vol 3: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418-419: 2'
+            - 'w.akten-zur-auswartigen-politik no. 276, 1230 n.15: ?'
+            - 'w.ddf-1962 II, no. 4, 35 n.1: 1, 2'
+            - 'w.ddf-1962 II, no. 95, 268: 1, 2'
+            - 'w.aapd-1963 no. 6, 19 n.2: 1, 2'
+        theirs:
+          c: e86e8eaa
+          rows:
+            - 'w.gaulle-discours-et-messages-vol 3: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418-419: 2'
+            - 'w.akten-zur-auswartigen-politik no. 276, 1230 n.15: ?'
+            - 'w.ddf-1962 II, no. 4, 35 n.1: 1, 2'
+            - 'w.ddf-1962 II, no. 95, 268: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 291, 1299 n.15: 1, 2'
+        base:
+          c: e86e8eaa
+          rows:
+            - 'w.gaulle-discours-et-messages-vol 3: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418-419: 2'
+            - 'w.akten-zur-auswartigen-politik no. 276, 1230 n.15: ?'
+            - 'w.ddf-1962 II, no. 4, 35 n.1: 1, 2'
+            - 'w.ddf-1962 II, no. 95, 268: 1, 2'
+        from: git merge lists/cal/196209.yaml
   - id: cal.1962-09-04.france-2
     when: Sept. 4
     date: '1962-09-04'
@@ -1274,6 +1316,14 @@ entries:
     c: The Republicans in Congress call for a resolution authorizing Kennedy to use force against the "Cuban menace".
     n: '[[w.ddf-1962]], II, no. 82, 222 n.1. Names: Kennedy.'
     tags: [name:kennedy-john-f]
+  - id: cal.1962-09-07.poland
+    when: Sept. 7
+    date: '1962-09-07'
+    place: bonn
+    thread: poland
+    also: [west-germany, trade]
+    c: The Cabinet decides to open talks with Poland on a trade agreement.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 223, 1010 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Kabinettsprotokolle 1962, 393 f. (cited there). Check: the place.'
   - id: cal.1962-09-07.defense
     when: Sept. 7
     date: '1962-09-07'
@@ -1516,7 +1566,8 @@ entries:
     thread: testing
     also: [united-nations]
     c: The eighteen-power conference adjourns to Nov. 12.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8. To check: *Documents on Disarmament 1962*, 865–71 (the interim report) (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8).'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. To check: *Documents on Disarmament 1962*, 865–71 (the interim report) (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8).'
+    aliases: [cal.1962-09-08.testing-2]
   - id: cal.1962-09-08.africa-algeria-morocco
     when: Sept. 8
     date: '1962-09-08'
@@ -1636,6 +1687,13 @@ entries:
         - 'w.gaulle-discours-et-messages-vol 15–18: 1, 2'
         - 'w.ddf-1962 II, no. 95, 272: ?'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-09-09.czechoslovakia
+    when: Sept. 9
+    date: '1962-09-09'
+    thread: czechoslovakia
+    also: [trade]
+    c: Czechoslovakia's international fair opens at Brno, to run to Sept. 23.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 24, 149 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The volume dates the fair Sept. 9–23.'
   - id: cal.1962-09-09.cuba-2
     when: Sept. 9
     date: '1962-09-09'
@@ -1839,7 +1897,7 @@ entries:
     thread: britain
     also: [european-community]
     c: At the Commonwealth conference, Sept. 10–12, Canada and New Zealand oppose Britain's entry into the Common Market.{1} The Commonwealth heads of government meet in London, Sept. 10–19.{2} The conference, the eleventh of the premiers, is set for Marlborough House, London.{3} The conference, at Marlborough House, fifteen independent states and seven colonial or semi-autonomous territories, runs to Sept. 19.{4}
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 419; [[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.17. [[w.ddf-1962]], II, no. 4, 38 n.2. [[w.ddf-1962]], II, no. 80, 217 n.2. Check: DDF 1962, II, no. 4, 38 n.2 gives it Sept. 10–17.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 419; [[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.17. [[w.ddf-1962]], II, no. 4, 38 n.2. [[w.ddf-1962]], II, no. 80, 217 n.2. [[w.ddf-1962]], I, no. 48, 144 n.1 (the meeting). [[w.akten-zur-auswartigen-politik]], no. 61, 314 n.116. [[w.ddf-1962]], I, no. 144, 467 n.9. Check: DDF 1962, II, no. 4, 38 n.2 gives it Sept. 10–17.'
     src:
       c: 2c671330
       rows:
@@ -1847,6 +1905,9 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 272, 1208 n.17: 2'
         - 'w.ddf-1962 II, no. 4, 38 n.2: 3'
         - 'w.ddf-1962 II, no. 80, 217 n.2: 4'
+        - 'w.ddf-1962 I, no. 48, 144 n.1: ?'
+        - 'w.akten-zur-auswartigen-politik no. 61, 314 n.116: 1, 2, 3, 4'
+        - 'w.ddf-1962 I, no. 144, 467 n.9: 1, 2, 3, 4'
   - id: cal.1962-09-10.soviet-union-leadership-5
     when: Sept. 10
     date: '1962-09-10'
@@ -2002,6 +2063,15 @@ entries:
     c: Libreville decides to ask the General Assembly to take up Angola, the Portuguese colonies, Spanish Guinea, Fernando Po and every dependent territory, and to propose expelling Portugal and South Africa, not Spain; backs the Thant plan for the Congo entirely; to vote against seating Peking in place of Taipei; and deplores the Irian settlement under U.N. auspices.
     n: '[[w.ddf-1962]], II, no. 94, 267–68. By report, the delegates are told to let Thant know that their support expects the Secretariat to take more account of the Union and give it wider representation (267). Couve: Spain is left out probably at Ould Daddah''s intervention (267). Made public: [[w.ddf-1962]] (1999). Names: Thant, Ould Daddah.'
     tags: [name:u-thant, name:daddah-moktar-ould]
+  - id: cal.1962-09-10.finland
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: finland
+    also: [european-community, west-germany, soviet-union]
+    c: Referat 200 recommends waiting until Finland approaches the EEC, which should then seek an arrangement of its own kind and do all to strengthen, not weaken, Finland's ties with free Europe, as inconspicuously as possible toward the Soviet Union.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1296 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [polity:fi, polity:de, polity:ussr]
   - id: cal.1962-09-11.missile-crisis
     when: Sept. 11
     date: '1962-09-11'
@@ -2463,6 +2533,13 @@ entries:
     c: Ayub Khan, on the second day of the Commonwealth conference in London, denounces the Common Market's highly protectionist policy and sees a new imperialism in it.
     n: '[[w.ddf-1962]], II, no. 79, 214 n.2. Names: Ayub Khan.'
     tags: [name:ayub-khan-mohammad]
+  - id: cal.1962-09-11.africa-rhodesia
+    when: Sept. 11
+    date: '1962-09-11'
+    thread: africa-rhodesia
+    also: [africa, britain]
+    c: Northern Rhodesia's new constitution is promulgated.
+    n: '[[w.ddf-1962]], I, no. 43, 109 n.1.'
   - id: cal.1962-09-12.space
     when: Sept. 12
     date: '1962-09-12'
@@ -2662,6 +2739,14 @@ entries:
     also: [france]
     c: Algiers telegraphs on the political crisis.
     n: '[[w.ddf-1962]], II, no. 72, 190 n.1. Made public: [[w.ddf-1962]] (1999).'
+  - id: cal.1962-09-12.yugoslavia
+    when: Sept. 12–16
+    date: '1962-09-12'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany, east-germany]
+    c: The European athletics championships at Belgrade.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 125, 608 n.5. See [[cal.1962-03-01.west-germany-5]].'
   - id: cal.1962-09-12.conservation
     when: Sept. 12
     date: '1962-09-12'
@@ -3801,6 +3886,15 @@ entries:
     c: Khrushchev talks with Pittermann, the Austrian Vice-Chancellor, one of the talks with Western statesmen in which he lets it be understood that the Berlin dialogue should be resumed.
     n: '[[w.ddf-1962]], II, no. 141, 374, 374 n.1. Made public: [[w.ddf-1962]] (1999). To check: Moscow telegram 3968-3971, Sept. 20, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Paris circular telegram, Sept. 21, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Moscow telegram 3996-4002, Sept. 22, 1962 (cited by [[w.ddf-1962]], II, 374 n.1). Names: Khrushchev, Pittermann.'
     tags: [name:khrushchev-nikita-s, name:bruno-pittermann, ok:fields-place]
+  - id: cal.1962-09-17.united-nations
+    when: Sept. 17
+    date: '1962-09-17'
+    place: bonn
+    thread: united-nations
+    also: [west-germany]
+    c: 'Puttkamer recommends subscribing the loan promised to U Thant: the House of Representatives has agreed by a large majority that America take up to 100 million dollars, and 48 states will by now buy 172 million.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 126, 616 n.23. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Puttkamer, U Thant. Check: the place.'
+    tags: [name:ellinor-von-puttkamer, name:u-thant]
   - id: cal.1962-09-18.elections-1962
     when: Sept. 18
     date: '1962-09-18'
@@ -4121,13 +4215,14 @@ entries:
     date: '1962-09-18'
     place: nyc
     thread: united-nations
-    c: The seventeenth session of the U.N. General Assembly is due to open, with a debate on Berlin expected.{1} It opens that day.{2}
-    n: '[[w.ddf-1962]], II, no. 41, 121 and n.1. [[w.ddf-1962]], II, no. 141, 374 n.3.'
+    c: The seventeenth session of the U.N. General Assembly is due to open, with a debate on Berlin expected.{1} It opens that day.{2} The session runs until Dec. 20.{3}
+    n: '[[w.ddf-1962]], II, no. 41, 121 and n.1. [[w.ddf-1962]], II, no. 141, 374 n.3. [[w.akten-zur-auswartigen-politik]], no. 239, 1070 n.12.'
     src:
-      c: b6ec7798
+      c: 3de74363
       rows:
         - 'w.ddf-1962 II, no. 41, 121 and n.1: 1'
         - 'w.ddf-1962 II, no. 141, 374 n.3: 2'
+        - 'w.akten-zur-auswartigen-politik no. 239, 1070 n.12: 3'
     tags: [polity:fr]
     aliases: [cal.1962-09-18.united-nations-2]
   - id: cal.1962-09-18.berlin-and-vienna-2
@@ -4510,6 +4605,17 @@ entries:
     c: 'De Gaulle asks Gavin to tell Kennedy of the German visit: an explosion of feeling, a people who feel threatened, over Berlin above all, and who have taken France''s hand, a gain for the whole free world. Gavin: Kennedy followed it with admiration; a year before, Washington perhaps thought France politically unstable and not truly wanting an Algerian settlement, ideas now gone.'
     n: '[[w.ddf-1962]], II, no. 84, 228. Made public: [[w.ddf-1962]] (1999). Names: Gavin, de Gaulle, Kennedy.'
     tags: [name:gavin-james-m, name:de-gaulle-charles, name:kennedy-john-f]
+  - id: cal.1962-09-19.canada
+    when: Sept. 19
+    date: '1962-09-19'
+    place: ottawa
+    thread: canada
+    also: [west-germany]
+    follows:
+      - cal.1962-06-21.west-germany-3
+    c: Hartlieb is posted to the embassy at Ottawa as the ambassador's deputy.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 79, 408 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Hartlieb.'
+    tags: [name:wilhelm-hartlieb]
   - id: cal.1962-09-20.school-aid
     when: Sept. 20
     date: '1962-09-20'
@@ -5061,6 +5167,16 @@ entries:
     c: Decree 62-561 sets up a national bureau for the protection and management of vacant property in Algeria.
     n: '[[w.ddf-1962]], II, no. 106, 304 n.1. Check: whose decree.'
     tags: [polity:dz]
+  - id: cal.1962-09-21.togo
+    when: Sept. 21
+    date: '1962-09-21'
+    place: bonn
+    thread: togo
+    also: [cameroon, west-germany]
+    follows:
+      - cal.1962-04-25.togo
+    c: The West German cabinet approves the proposed payments to former German servants in Togo and Cameroon.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 113, 553 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-04-25.togo]], the record''s sequence.'
   - id: cal.1962-09-22.civil-rights-the-executive
     when: Sept. 22
     date: '1962-09-22'

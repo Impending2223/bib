@@ -663,6 +663,21 @@ entries:
     c: Jones writes Rusk a memorandum on the reorganization of the State Department.
     n: '[FRUS 1961–63, XXV, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v25/d47) (editorial note: the memorandum listed; its substance not given). To check: Jones to Rusk, Dec. 1, 1961, RG 59, Central Files 110.10/12-161 (cited by FRUS 1961–63, XXV, doc. 47). Made public: FRUS 1961–63, XXV (2001). Names: Jones, Rusk. Check: the place, taken from the government.'
     tags: [name:jones-roger-w, name:rusk-dean]
+  - id: cal.1961-12-01.syria
+    when: Dec. 1–2
+    date: '1961-12-01'
+    thread: syria
+    c: Syria elects a parliament and votes at the same time on the provisional constitution proclaimed on Nov. 15.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 48, 245 n.6.'
+  - id: cal.1961-12-01.west-germany-3
+    when: Dec. 1
+    date: '1961-12-01'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union]
+    c: Hartlieb reports from Moscow, on instruction, that repatriations are over 100 a month again for the first time since last year, and that the staff left, after withdrawals by the Foreign Office, will just suffice.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 79, 408 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 110 (Referat Z B 1), Bd. 346 (cited there). Names: Hartlieb.'
+    tags: [name:wilhelm-hartlieb]
   - id: cal.1961-12-02.cuba
     when: Dec. 2
     date: '1961-12-02'
@@ -801,6 +816,32 @@ entries:
       - cal.1961-12-01.communist-parties-abroad
     c: L'Unità reprints an essay to convey the exact meaning of "the expression 'polycentrism'".
     n: '[[w.watt-survey-of-international-affairs]], 282. See [[cal.1961-12-01.communist-parties-abroad]].'
+  - id: cal.1961-12-02.turkey
+    when: Dec. 2
+    date: '1961-12-02'
+    place: ankara
+    thread: turkey
+    c: Inönü asks Ambassador Hare for $300 million in American support.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 40, 218 n.22. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Haas, telegram 17 of Jan. 10, 1962, B 26, Bd. 105 (cited by AAPD at 218 n.22). Names: Inönü, Hare.'
+    tags: [name:inonu-ismet, name:hare-raymond-a]
+  - id: cal.1961-12-02.israel
+    when: By Dec. 2
+    date: '1961-12-02'
+    place: tel-aviv
+    thread: israel
+    also: [west-germany]
+    c: Shinnar, head of the Israel Mission in Cologne, declares at Tel Aviv that he will go on representing his country in Germany until normal diplomatic relations are established (Deutsche Zeitung, Dec. 2–3).
+    n: '[[w.akten-zur-auswartigen-politik]], no. 43, 228 n.4. To check: Deutsche Zeitung, Dec. 2–3, 1961 (cited by AAPD at 228 n.4). Names: Shinnar. Check: the day.'
+    tags: [name:felix-elieser-shinnar]
+  - id: cal.1961-12-02.european-community
+    when: Dec. 2
+    date: '1961-12-02'
+    place: bonn
+    thread: european-community
+    also: [france, atomic-power]
+    c: 'Jansen notes that the Commission and France have long differed on controls over military plants: France holds its plutonium reactors, above all Marcoule, outside them; de Gaulle has taken a personal interest and apparently ordered strictly that they not come under them.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1304 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, de Gaulle.'
+    tags: [polity:fr, name:josef-jansen, name:de-gaulle-charles]
   - id: cal.1961-12-02.congo
     when: By Dec. 2
     date: '1961-12-02'
@@ -1123,6 +1164,52 @@ entries:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
     tags: [a:polity:ie, a:polity:se, a:polity:us, a:polity:ussr]
+    conflict:
+      - field: c
+        ours: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously. Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.'
+        theirs: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously. The United States votes for Ireland''s resolution.'
+        base: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.'
+        from: git merge lists/cal/196112.yaml
+      - field: cuts
+        ours:
+          -
+            - 356
+            - '1'
+          -
+            - 593
+            - '2'
+        theirs:
+          -
+            - 356
+            - '1'
+          -
+            - 406
+            - '2'
+        base: null
+        from: git merge lists/cal/196112.yaml
+      - field: n
+        ours: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
+        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. Check: the votes.'
+        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: 16936e44
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
+        theirs:
+          c: 4be2c5ce
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
+            - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1'
+            - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1'
+            - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 2'
+        base:
+          c: d5294405
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: all'
+        from: git merge lists/cal/196112.yaml
     time_range:
       - 1961-12-04T19:00Z
       - 1961-12-04T22:00Z
@@ -1175,12 +1262,14 @@ entries:
     thread: soviet-union
     also: [china-leadership, comecon, albania]
     c: The Soviet Union formally notifies Albania 阿尔巴尼亚 that it breaks off diplomatic relations, as the Albanian Embassy telephones Yang Shangkun 杨尚昆 on Dec. 5.
-    n: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit). Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
+    n: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
     src:
       c: c705e9fc
       rows:
         - 'w.yang-shangkun-riji II, 96: all'
         - 'w.guan-vietnamese-communists-relations-with 206: ?'
+        - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
+        - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
     tags: [polity:ussr, name:yang-shangkun, a:polity:ussr, a:polity:al]
   - id: cal.1961-12-04.china-leadership-4
     when: Dec. 4
@@ -1468,6 +1557,41 @@ entries:
     c: Marshall, in Europe for the GATT conference held at Geneva late in November, talks at Paris with Couve de Murville, Baumgartner, Wormser and Clapier on the Common Market and international trade.
     n: '[[w.ddf-1962]], II, no. 86, 234 n.2. Names: Marshall, Couve de Murville, Baumgartner, Wormser, Clapier.'
     tags: [name:couve-de-murville-maurice, name:wilfrid-s-baumgartner, name:wormser-olivier-b, name:bernard-clapier, name:john-r-marshall]
+  - id: cal.1961-12-04.africa
+    when: Dec. 4
+    date: '1961-12-04'
+    place: paris
+    thread: africa
+    also: [france, united-nations]
+    c: A second note of the Directorate on the European presence at the Economic Commission for Africa.
+    n: '[[w.ddf-1962]], I, no. 43, 115 n.3. Made public: [[w.ddf-1962]] (1998). To check: note of Dec. 4, 1961 (cited by [[w.ddf-1962]], I, 115 n.3). Check: the place.'
+  - id: cal.1961-12-04.west-germany
+    when: Dec. 4
+    date: '1961-12-04'
+    place: bonn
+    thread: west-germany
+    follows:
+      - cal.1961-11-09.west-germany
+    c: 'Carstens to the Bavarian Finance Ministry: official German support could be misread. As the manuscript is open in the National Archives and a sensational uncontrolled American edition threatens, the Foreign Office could accept a scholarly edition by a serious American publisher without official help, translating the institute''s introduction and apparatus but getting the manuscript itself; in other countries, where it is not public property, publication must not happen.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 76, 400 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5690 (V 5) (cited there). Names: Carstens. Check: the place.'
+    tags: [name:carstens-karl]
+  - id: cal.1961-12-04.west-germany-2
+    when: Dec. 4, 1961
+    date: '1961-12-04'
+    place: bonn
+    thread: west-germany
+    also: [economy]
+    c: Haeften notes that the Eisenhower government at times leaned to returning up to 10,000 dollars to individuals, and that the American Macomber plan of 1957 might have solved both the property and the private war claims against Germany; German speakers welcomed it only as a first step, and the talks ran into the sand.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 126, 615 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Haeften, Macomber, Eisenhower. Check: the place.'
+    tags: [name:gerrit-von-haeften, name:macomber-william-b-jr, name:eisenhower-dwight-d]
+  - id: cal.1961-12-04.ethiopia
+    when: Dec. 4
+    date: '1961-12-04'
+    place: addis-ababa
+    thread: ethiopia
+    also: [france]
+    c: The French embassy at Addis Ababa sends a dispatch on the matter of Ethiopia's note on French Somaliland.
+    n: '[[w.ddf-1962]], I, no. 102, 329 n.5. The editors cite it (dispatch 559/DAM, not printed) for the note of Dec. 14. Made public: [[w.ddf-1962]] (1998). Check: the dispatch is dated before the note.'
   - id: cal.1961-12-05.alabama-al
     when: Dec. 5
     date: '1961-12-05'
@@ -1542,6 +1666,12 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d148: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d149: 3'
     tags: [a:polity:us, name:achilles-theodore-c, name:admiral-wellings]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XX, doc. 149](https://history.state.gov/historicaldocuments/frus1961-63v20/d149) (n.2 (Achilles''s memorandum for the files and JCS telegram 2476)). [FRUS 1961–63, XX, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v20/d148) (n.2, n.3 (telegram 733 from Elisabethville, received 4:19 p.m.)). [[w.poole-joint-chiefs-of-staff]], 259. Names: Achilles, Wellings.'
+        theirs: '[[w.poole-joint-chiefs-of-staff]], 259. Check: [[w.akten-zur-auswartigen-politik]], no. 61, 294 n.29, dates the U.N. military action against Katanga from Dec. 14, 1961.'
+        base: '[[w.poole-joint-chiefs-of-staff]], 259.'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-05.latin-america
     when: Dec. 5
     date: '1961-12-05'
@@ -1698,6 +1828,24 @@ entries:
     c: McNamara writes to Strauss; Strauss answers on Dec. 8.
     n: '[[w.akten-zur-auswartigen-politik]], no. 35, 196 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: McNamara to Strauss, Dec. 5, 1961, and the reply of Dec. 8, VS-Bd. 8481 (Ministerbüro) (cited by [[w.akten-zur-auswartigen-politik]], no. 35, 196 n.13). Check: the content. Names: McNamara, Strauss.'
     tags: [name:mcnamara-robert-s, name:strauss-franz-josef]
+  - id: cal.1961-12-05.indonesia
+    when: Dec. 5
+    date: '1961-12-05'
+    place: paris
+    thread: indonesia
+    also: [west-germany, west-new-guinea]
+    c: 'Plehwe from Paris: the Dutch ask Bonn to stop export of 7.5 million carbine rounds to Indonesia; they also have doubts about planned radio teletype systems.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 41 n.61. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Plehwe.'
+    tags: [name:friedrich-karl-von-plehwe]
+  - id: cal.1961-12-05.ghana
+    when: Dec. 5
+    date: '1961-12-05'
+    place: accra
+    thread: ghana
+    also: [west-germany, east-germany]
+    c: 'Lüders: he no longer holds that Ghana will not soon recognize East Germany; in over 18 months the consortium has closed no deal and Ghana''s aid requests are undecided. Once Nkrumah believes Bonn will hardly give aid, no weighty interest will stop him recognizing the friendly eastern regime.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 15, 105 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lüders, Nkrumah.'
+    tags: [name:carl-heinz-luders, name:nkrumah-kwame]
   - id: cal.1961-12-05.china-tibet
     when: Dec. 5
     date: '1961-12-05'
@@ -1809,6 +1957,15 @@ entries:
     part_of: cal.1961-12-05.defense
     c: 'The draft on arms control, for a stable military balance: keep proposing phased general and complete disarmament that leaves nations free; press limited steps, first against war by accident, perhaps in a separate forum; against proliferation, no warheads into other countries'' custody and an end to fissile production; later, limits on missiles, stockpiles and arms in space. Total nuclear disarmament unlikely soon.'
     n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d248) (Part Two, ch. 2, II B). Made public: FRUS 1961–63, VIII (1996), in part; the whole, VII–IX, microfiche supplement (1997). See [[cal.1961-12-05.defense]]. Check: the place, taken from the government.'
+  - id: cal.1961-12-05.testing-4
+    when: Dec. 5
+    date: '1961-12-05'
+    place: bonn
+    thread: testing
+    also: [west-germany, berlin-and-vienna]
+    c: Balken notes that the Americans at first meant to tie the proposed four-power commission to the German and Berlin talks, changing on German and French objection; they want to use the Berlin tension and Soviet interest in security to breach Moscow's old stand on disarmament.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 101, 512 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 3571 (II 8) (cited there). Names: Balken. Check: the place.'
+    tags: [name:richard-balken]
   - id: cal.1961-12-05.europe-and-the-alliance-3
     when: Dec. 5
     date: '1961-12-05'
@@ -2618,6 +2775,41 @@ entries:
     c: 'De Gaulle''s note to Joxe: the 17 escaped detainees had been put under no special watch or guard by the authorities in Algeria, at Bône notably, though prison staff, riot police, doctors and police there are nearly all won to the insurrection; he demands sanctions not limited to a few underlings, the prefects often failing their duty.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 169. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Joxe. Check: the place.'
     tags: [name:de-gaulle-charles, name:louis-joxe]
+  - id: cal.1961-12-06.european-community
+    when: Dec. 6–7
+    date: '1961-12-06'
+    place: paris
+    thread: european-community
+    also: [africa, trade]
+    c: The EEC Council meets for the first time with the ministers of the associated African states and Madagascar, the Commission taking part, and words the principles and aims of the new association agreement, among them the associates' stronger economic independence and growing African cooperation and trade.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 60, 284 n.2; [[w.ddf-1962]], I, no. 44, 123 and n.6 (the stronger independence and African cooperation and trade). To check: Principles and aims document, B 20-200, Bd. 509 (cited by AAPD at 284 n.2).'
+    aliases: [cal.1961-12-06.european-community-2]
+  - id: cal.1961-12-06.africa-rhodesia
+    when: Dec. 6
+    date: '1961-12-06'
+    place: salisbury
+    thread: africa-rhodesia
+    also: [africa]
+    c: Southern Rhodesia's new constitution is promulgated, providing elections in October 1962 with a joint vote.
+    n: '[[w.ddf-1962]], I, no. 43, 109.'
+  - id: cal.1961-12-06.europe-and-the-alliance
+    when: Dec. 6
+    date: '1961-12-06'
+    place: chicago
+    thread: europe-and-the-alliance
+    also: [european-community]
+    c: 'Bundy in Chicago: the partnership of freedom now requires re-creating a great central political force in Western Europe; in prospect is a new Europe with the economic strength, military self-confidence and political unity of a true great power.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 299 n.60. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Bundy''s speech at Chicago, Dec. 6, 1961, [[w.department-of-state-bulletin]], 46, 423; Europa-Archiv 1962, D 43-52 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 299 n.60). Names: Bundy.'
+    tags: [name:bundy-mcgeorge]
+  - id: cal.1961-12-06.european-community-3
+    when: Dec. 6
+    date: '1961-12-06'
+    place: bonn
+    thread: european-community
+    also: [france, west-germany]
+    c: 'Jansen tells the Paris embassy that Gruson''s *New York Times* report that day, of German amendments to the French draft of a political union at the Dec. 15 foreign ministers'' meeting, is untrue: Bonn accepts the draft''s aim in principle and is ready to work on it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 68, 354 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlass Nr. 665, Dec. 6, 1961, Jansen to the Paris embassy, VS-Bd. 2220 (I A 1); B 150 (cited by [[w.akten-zur-auswartigen-politik]], no. 68, 354 n.10). Names: Jansen, Gruson.'
+    tags: [name:josef-jansen, name:sydney-gruson]
   - id: cal.1961-12-07.states-and-cities-nh
     when: Dec. 7
     date: '1961-12-07'
@@ -3118,20 +3310,78 @@ entries:
     n: '[[w.akten-zur-auswartigen-politik]], no. 95, 476 n.40; [FRUS 1961–63, XIV, doc. 235](https://history.state.gov/historicaldocuments/frus1961-63v14/d235) (n.3: the letter and the meeting with Smirnov, both Dec. 7). Made public: [[w.adenauer-briefe-1961-1963]] (2006). To check: [[w.adenauer-briefe-1961-1963]], 64 f; Presidential Correspondence, Lot 66 D 204, Adenauer to Kennedy, Dec. 7, 1961 (cited by FRUS 1961–63, XIV, doc. 235 n.3). Names: Adenauer, Smirnov, Kennedy. Check: the substance. Check: the place. Check: FRUS has the meeting with Smirnov on Dec. 7; whether it is that of Dec. 5.'
     tags: [name:adenauer-konrad, name:kennedy-john-f, name:smirnov-andrei-a]
     aliases: [cal.1961-12-07.west-germany]
+  - id: cal.1961-12-07.tunisia
+    when: Dec. 7–8
+    date: '1961-12-07'
+    place: rome
+    thread: tunisia
+    also: [france]
+    follows:
+      - cal.1961-11-28.tunisia
+    c: 'Rome, first phase of the talks (Dec. 7–8) between Guiringaud, director of Moroccan and Tunisian affairs, and Sahbani, secretary general of Tunisia''s Foreign Ministry. The two phases go over the French in Tunisia and their property and interests since Bizerte, Bizerte itself, the southern frontier, the earlier disputes and the possible restoring of diplomatic relations; to the Tunisians a Bizerte settlement conditions all the rest, and they ask the French forces'' evacuation on a calendar to be fixed. Also taken up: the base''s conversion, the Fort-Saint frontier and the French still held.'
+    n: '[[w.ddf-1962]], I, no. 9, 18–19. Made public: [[w.ddf-1962]] (1998). Names: Guiringaud, Sahbani. The line divided between this entry and [[cal.1961-12-07.tunisia-3]] from [[w.ddf-1962]], I, no. 9.'
+    tags: [name:guiringaud-louis-de, name:taieb-sahbani]
+  - id: cal.1961-12-07.tunisia-2
+    when: Dec. 7–8
+    date: '1961-12-07'
+    place: rome
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1961-12-07.tunisia
+    c: 'Rome talks: the Tunisians claim the region south of Fort-Saint and west of the Libyan frontier between markers 220 and 233 and ask French elements there to withdraw; France disputes the claim and proposes arbitration, unanswered. France presses for release of the French still held, saying Tunisia''s assurances about them have not been wholly kept, five arrested in connection with Bizerte being still held; Tunisia cites the delays since the contacts were agreed, which harmed the détente, and the far larger number of Tunisians held in France and Algeria, but promises to look again at the French cases.'
+    n: '[[w.ddf-1962]], I, no. 9, 19. Made public: [[w.ddf-1962]] (1998). Check: whether at the first phase or the second (Dec. 27–28).'
+  - id: cal.1961-12-07.tunisia-3
+    when: Dec. 7–8
+    date: '1961-12-07'
+    place: rome
+    thread: tunisia
+    also: [france]
+    part_of: cal.1961-12-07.tunisia
+    c: 'Rome talks: France accepts in principle the conversion of the whole Bizerte base. It will leave the south zone (Menzel-Bourguiba and the Sidi Abdallah arsenal) by July 1, 1962, and hand over the north zone (the Kébir underground works and radar, Sidi Ahmed airfield, the military port) step by step in due time, but cannot date it in the present dangerous period, with formulas looked at for keeping some facilities; the Tunisians are disappointed and hold to their demand.'
+    n: '[[w.ddf-1962]], I, no. 9, 18–19. Made public: [[w.ddf-1962]] (1998). Check: whether at the first phase or the second (Dec. 27–28).'
+  - id: cal.1961-12-07.israel
+    when: Dec. 7
+    date: '1961-12-07'
+    place: cairo
+    thread: israel
+    also: [west-germany, egypt]
+    follows:
+      - cal.1961-12-02.israel
+    c: Gnodtke from Cairo asks Voigt why an intention known but until now kept secret has been brought before the wide public.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 43, 228 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Gnodtke to Voigt, Dec. 7, 1961, B 12, Bd. 1020 (cited by AAPD at 228 n.4). Names: Gnodtke, Voigt, Shinnar.'
+    tags: [name:gunter-gnodtke, name:hermann-voigt, name:felix-elieser-shinnar]
+  - id: cal.1961-12-07.africa-rhodesia
+    when: Dec. 7
+    date: '1961-12-07'
+    place: salisbury
+    thread: africa-rhodesia
+    also: [africa]
+    c: Sir Edgar Whitehead's government bans the National Democratic Party, the chief African organisation, after Africans boycott the constitutional referendum.
+    n: '[[w.ddf-1962]], I, no. 48, 140 n.2. Names: Whitehead.'
+    tags: [name:edgar-whitehead]
+  - id: cal.1961-12-07.africa-2
+    when: Dec. 7
+    date: '1961-12-07'
+    place: paris
+    thread: africa
+    also: [european-community]
+    c: The communiqué of the meeting of the associated African states' and Madagascar's ministers with the EEC Council agrees that the association shall have institutions fitting the associated states' new standing in international law, with an Association Council to examine the general questions of the association on terms to be fixed by mutual consent.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 195, 889. Made public: the communiqué of Dec. 7, 1961.'
   - id: cal.1961-12-08.vietnam
     when: Dec. 8
     date: '1961-12-08'
     thread: vietnam
-    c: State's white paper on Hanoi's direction of the insurgency.{1}
-    n: '[FRUS 1961–63, I, doc. 315](https://history.state.gov/historicaldocuments/frus1961-63v01/d315). [[w.gibbons-u-s-government-and]], II, 103; [[w.selverstone-kennedy-withdrawal]], 48 (the State Department "White Paper," compiled by Jorden, released Dec. 8). To check: [[w.state-threat-to-the-peace]]. See [[cal.1961-01-28.vietnam]].'
+    c: 'State''s white paper on Hanoi''s direction of the insurgency.{1} Rusk: South Vietnam needs more help to defend itself, and the United States is taking steps to help it build the military, economic and social strength to keep its integrity.{2}'
+    n: '[FRUS 1961–63, I, doc. 315](https://history.state.gov/historicaldocuments/frus1961-63v01/d315). [[w.gibbons-u-s-government-and]], II, 103; [[w.selverstone-kennedy-withdrawal]], 48 (the State Department "White Paper," compiled by Jorden, released Dec. 8); [[w.akten-zur-auswartigen-politik]], no. 61, 294 n.28. To check: [[w.state-threat-to-the-peace]]. See [[cal.1961-01-28.vietnam]]. Names: Rusk.'
     src:
-      c: 5e546e13
+      c: fe68980e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d315: 1'
         - 'w.gibbons-u-s-government-and II, 103: 1'
         - 'via w.gibbons-u-s-government-and II, 103 n.66: 1'
         - 'w.selverstone-kennedy-withdrawal 48: 1'
-    tags: [a:place:hanoi]
+        - 'w.akten-zur-auswartigen-politik no. 61, 294 n.28: 2'
+    tags: [a:place:hanoi, name:rusk-dean]
   - id: cal.1961-12-08.opinion
     when: Dec. 8
     date: '1961-12-08'
@@ -3360,6 +3610,23 @@ entries:
     c: 'Elbrick, from Lisbon, against New Delhi''s case on Goa and Portugal: the issue is more Nehru''s making than the Goans'' wish; facing Chinese incursions, spring elections and his Belgrade pledge to the unaligned, he seeks a diversion, risking naked aggression now that Angola is quieter; strategic defense should come before his domestic troubles; the Azores matter, New Delhi unaware of their military worth, and Portugal counts in NATO for its position; no wish to depose the "aged dictator" without a successor as cooperative, with Spain and NATO at stake; the threatened move to "liberate Goa" passes over self-determination, Nehru having said in 1955 that he was prepared to "liberate" Goans whether they wished it or not.'
     n: '[FRUS 1961–63, XIII, doc. 332](https://history.state.gov/historicaldocuments/frus1961-63v13/d332) (telegram 617, 9 p.m.; Secret; "liberate Goa" and "liberate" as the telegram has them). Made public: FRUS 1961–63, XIII (1994). Names: Elbrick, Nehru.'
     tags: [name:elbrick-c-burke, name:nehru-jawaharlal]
+  - id: cal.1961-12-08.portugal-2
+    when: Dec. 8
+    date: '1961-12-08'
+    place: new-york
+    thread: portugal
+    also: [india]
+    c: Portugal takes India's threat to Goa to the Security Council, which takes the matter up again on Dec. 18.
+    n: '[[w.ddf-1962]], I, no. 63, 187 n.2.'
+  - id: cal.1961-12-08.china-polemic
+    when: Dec. 8 and 10
+    date: '1961-12-08'
+    place: peking
+    thread: china-polemic
+    also: [china-moscow]
+    c: Peking reprints Kennedy's *Izvestia* interview with a reply making clear that the Soviet leaders are guilty of "revisionism" and "opportunism", its attacks on the ideas Kennedy put forward for twenty years of peace aimed at those who, under "bourgeois" influence, "tremble before imperialism's nuclear blackmail", would check the world communist movement and put peace and war before colonialism. In this quarrel Peking paints the Democratic administration as "even more aggressive and adventurist" than the last.
+    n: '[[w.ddf-1962]], I, no. 161, 522 and n.1. Made public: [[w.ddf-1962]] (1998). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-12-08.greece
     when: Dec. 8
     date: '1961-12-08'
@@ -4042,6 +4309,21 @@ entries:
     c: 'De Gaulle to Youlou: the time has come to consider a new political expression of the ties between France and the African and Malagasy states with cooperation accords; only their heads together can settle it. He sends the letter to the other Community heads on Dec. 11.'
     n: '[[w.ddf-1962]], I, no. 98, 315. Made public: [[w.ddf-1962]] (1998). Names: de Gaulle, Youlou. Check: the place.'
     tags: [name:de-gaulle-charles, name:youlou]
+  - id: cal.1961-12-09.albania
+    when: Dec. 9
+    date: '1961-12-09'
+    place: tirana
+    thread: albania
+    also: [soviet-union]
+    c: Albania's note answering Moscow's break of relations is delivered to the Soviet embassy in Tirana.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6.'
+  - id: cal.1961-12-09.tanzania
+    when: Dec. 9
+    date: '1961-12-09'
+    thread: tanzania
+    also: [africa, britain]
+    c: Tanganyika's independence is proclaimed.
+    n: '[[w.ddf-1962]], I, no. 43, 111 n.1.'
   - id: cal.1961-12-10.albany
     when: Dec. 10–13
     date: '1961-12-10'
@@ -4163,7 +4445,7 @@ entries:
     thread: berlin-and-vienna
     also: [west-germany, france]
     c: 'The Four-Power Working Group on Germany and Berlin reports: the aim of any Berlin settlement, to secure the city''s freedom and viability, and, at paragraph 17, a pledge to respect the rules of locally competent authorities on access compatible with free access.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 119, 574 nn.5 and 7; [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.20. To check: Report of the Four-Power Working Group on Germany and Berlin, Dec. 10, 1961, Handakten Grewe, Bd. 80 (cited by AAPD at 772 n.20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 119, 574 nn.5 and 7; [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.20. [[w.akten-zur-auswartigen-politik]], no. 61, 289 n.6. [[w.akten-zur-auswartigen-politik]], no. 101, 510–511 n.14. [[w.akten-zur-auswartigen-politik]], no. 123, 595 n.8. To check: Report of the Four-Power Working Group on Germany and Berlin, Dec. 10, 1961, Handakten Grewe, Bd. 80 (cited by AAPD at 772 n.20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
     aliases: [cal.1961-12-10.berlin-and-vienna-2]
   - id: cal.1961-12-10.france
     when: Dec. 10
@@ -5005,21 +5287,27 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13; [[w.akten-zur-auswartigen-politik]], no. 56, 268 n.2. [[w.akten-zur-auswartigen-politik]], no. 237, 1062 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Handakten Grewe, vol. 80 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13). Names: Couve de Murville, Home, Rusk, Schröder.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13; [[w.akten-zur-auswartigen-politik]], no. 56, 268 n.2. [[w.akten-zur-auswartigen-politik]], no. 237, 1062 n.16. [[w.ddf-1962]], I, no. 195, 671 n.1 (the four-power project of a conference). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Handakten Grewe, vol. 80 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13). Names: Couve de Murville, Home, Rusk, Schröder.'
     src:
       c: 347f29b4
       rows:
         - 'w.akten-zur-auswartigen-politik no. 66, 348 n.13: 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 56, 268 n.2: 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 237, 1062 n.16: 3'
+        - 'w.ddf-1962 I, no. 195, 671 n.1: ?'
     tags: [name:couve-de-murville-maurice, name:douglas-home-alec, name:rusk-dean, name:schroder-gerhard]
   - id: cal.1961-12-11.africa-2
     when: Dec. 11–12
     date: '1961-12-11'
     thread: africa
     also: [france, congo-brazzaville]
-    c: 'Fort-Lamy, after two postponements: the four heads of former French Equatorial Africa meet under Youlou: 57 items, chiefly the 1962 budget of common bodies, and a joint resolution with Cameroon; only Congo-Léopoldville in the political communiqué. Youlou, who had put the Community question to Gabon, Chad and the Central African Republic, finds no support for reopening the Community ties.'
-    n: '[[w.ddf-1962]], I, no. 98, 314 and n.2. Made public: [[w.ddf-1962]] (1998). Names: Youlou. Check: the note''s text dates the conference Oct. 20 (314); its footnote, Dec. 11–12 (314 n.2).'
+    c: 'Fort-Lamy, after two postponements: the four heads of former French Equatorial Africa meet under Youlou: 57 items, chiefly the 1962 budget of common bodies, and a joint resolution with Cameroon; only Congo-Léopoldville in the political communiqué. Youlou, who had put the Community question to Gabon, Chad and the Central African Republic, finds no support for reopening the Community ties.{1} Youlou, who wants an end to the institutional Community, leaves for home after the first day; the four draw up counter-proposals to the American draft aid convention and refuse the tax and customs exemptions as out of proportion to the aid.{2}'
+    n: '[[w.ddf-1962]], I, no. 98, 314 and n.2. [[w.ddf-1962]], I, no. 43, 114 n.2. Made public: [[w.ddf-1962]] (1998). Names: Youlou. Check: the note''s text dates the conference Oct. 20 (314); its footnote, Dec. 11–12 (314 n.2).'
+    src:
+      c: 3e27daf8
+      rows:
+        - 'w.ddf-1962 I, no. 98, 314 and n.2: 1'
+        - 'w.ddf-1962 I, no. 43, 114 n.2: 2'
     tags: [name:youlou, ok:name-untagged]
   - id: cal.1961-12-11.south-asia-2
     when: Dec. 11
@@ -5041,6 +5329,31 @@ entries:
     c: 'French government communiqué on the Congo: its problems are for the Congolese, with the free world''s and African states'' help but no outside interference; France has held complete reserve to U.N. action, an intervention it holds suits neither the organization''s nature, charter nor composition, which should not exceed protecting persons and technical aid, and abstained on the Security Council resolution of Nov. 24 providing for force; it deplores the violence and would help a peaceful settlement.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 171 (and 170 n.1). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-11.italy
+    when: Dec. 11
+    date: '1961-12-11'
+    thread: italy
+    also: [albania]
+    c: Italy signs a trade agreement with Albania under which trade is to rise by 50 percent in 1962.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 123 and nn.26–27.'
+  - id: cal.1961-12-11.pakistan
+    when: Dec. 11, 1961
+    date: '1961-12-11'
+    place: bonn
+    thread: pakistan
+    also: [west-germany, foreign-aid]
+    c: Adenauer writes Ayub that he agrees with Pakistan's view that population alone should not decide German financial aid for South Asia; Jansen sends the letter by telegram to Karachi on Dec. 12.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 20, 135 and n.5 (Jansen, Drahterlass to Karachi, Dec. 12, 1961, B 61 (Referat 411), Bd. 216). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Ayub Khan, Jansen. Check: the place.'
+    tags: [name:adenauer-konrad, name:ayub-khan-mohammad, name:josef-jansen]
+  - id: cal.1961-12-11.morocco
+    when: Dec. 11
+    date: '1961-12-11'
+    place: rabat
+    thread: morocco
+    also: [spain]
+    c: 'Seydoux writes on Morocco''s relations with Spain, studied through an Al-Istiqlal editorial: the chief issues are Morocco''s territorial claims and the withdrawal of Spanish troops.'
+    n: '[[w.ddf-1962]], I, no. 109, 363 n.1. Dispatch 8080, not printed. Made public: [[w.ddf-1962]] (1998). Names: Seydoux.'
+    tags: [name:seydoux-de-clausonne-roger]
   - id: cal.1961-12-12.berlin-and-vienna
     when: Dec. 12
     date: '1961-12-12'
@@ -5161,7 +5474,7 @@ entries:
     place: washington
     thread: ghana
     c: Kennedy gives his final approval of the Volta project, the legal review he asked for done by State and Justice.
-    n: '[FRUS 1961–63, XXI, doc. 240](https://history.state.gov/historicaldocuments/frus1961-63v21/d240) (Bundy''s notes of the NSC of Dec. 5, drafted Dec. 18). See [[cal.1961-12-05.africa]]. Names: Kennedy.'
+    n: '[FRUS 1961–63, XXI, doc. 240](https://history.state.gov/historicaldocuments/frus1961-63v21/d240) (Bundy''s notes of the NSC of Dec. 5, drafted Dec. 18). [[w.ddf-1962]], I, no. 67, 204 n.3 (the commitment of $130 million in loans). See [[cal.1961-12-05.africa]]. Names: Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-12-12.africa-algeria-morocco
     when: Dec. 12
@@ -5800,9 +6113,24 @@ entries:
     place: vienna
     thread: austria
     also: [european-community, soviet-union]
-    c: Austria applies to negotiate association with the EEC; the same day Avilov, the Soviet Ambassador, hands it an aide-mémoire against it.
+    c: Austria applies to negotiate association with the EEC; the same day Avilov, the Soviet Ambassador, hands it an aide-mémoire against it.{1} Avilov's aide-mémoire recalls that membership would be incompatible with Article IV of the State Treaty, which forbids any political or economic union with Germany.{2}
     n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Names: Avilov.'
+    src:
+      c: 76c41235
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 3, 17 n.8: 1'
+        - 'w.akten-zur-auswartigen-politik no. 19, 134 n.25 and no. 21, 141 n.20: 1'
+        - 'w.ddf-1962 I, no. 89, 255: ?'
+        - 'w.akten-zur-auswartigen-politik no. 136, 646 n.1: 1'
+        - 'w.ddf-1962 I, no. 195, 666 n.2: 2'
+        - 'w.ddf-1962 I, no. 195, 665 n.2 and 666 n.1: ?'
     tags: [name:viktor-ivanovich-avilov]
+    conflict:
+      - field: n
+        ours: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Names: Avilov.'
+        theirs: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
+        base: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Names: Avilov.'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-12.congo
     when: Dec. 12
     date: '1961-12-12'
@@ -5819,6 +6147,78 @@ entries:
     c: 'Berger reports Fouchet, then France''s Ambassador at Copenhagen: by de Gaulle''s view whoever would negotiate on Berlin is ready for concessions, no better legal position being obtainable; talks could only mean meeting Moscow halfway, and their failure would be worse; a hard refusal surely also serves Adenauer''s intentions.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 183, 832 and n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Berger, Fouchet, de Gaulle, Adenauer. Check: the day of Fouchet''s remark.'
     tags: [name:hans-berger, name:fouchet-christian, name:de-gaulle-charles, name:adenauer-konrad]
+  - id: cal.1961-12-12.lebanon
+    when: Dec. 12
+    date: '1961-12-12'
+    place: bonn
+    thread: lebanon
+    also: [west-germany]
+    c: 'Stechow, on Endres of GEMCO: Takieddine wants above all the Cobra, a secret project not for non-NATO states, and other materiel, including old army stocks; Stechow again cites to Endres the war-weapons law and foreign-trade ordinance, Lebanon as Israel''s neighbor being an area of tension.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 45–46 n.85. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Endres, Stechow, Takieddine. Check: the place.'
+    tags: [name:johann-von-stechow, name:endres, name:mounir-takieddine]
+  - id: cal.1961-12-12.czechoslovakia
+    when: Dec. 12
+    date: '1961-12-12'
+    place: prague
+    thread: czechoslovakia
+    also: [albania, soviet-union]
+    c: Czechoslovakia recalls its ambassador Malik from Albania, keeps relations at chargé level and at Moscow's request takes over Soviet interests there; Nesho, Albania's ambassador in Prague, is declared persona non grata.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 120 n.7. Names: Malik, Nesho.'
+    tags: [name:frantisek-malik, name:gaqo-nesho]
+  - id: cal.1961-12-12.sweden
+    when: Dec. 12, 1961
+    date: '1961-12-12'
+    place: stockholm
+    thread: sweden
+    also: [european-community, sweden]
+    c: Sweden asks by letter, much as Austria, for negotiations with the EEC.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 21, 141 n.20 (DoDiS, 22, 76–77). [[w.ddf-1962]], I, no. 89, 255 (Sweden among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3. [[w.akten-zur-auswartigen-politik]], no. 291, 1295 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Check: DDF gives Dec. 15 for the three neutrals'' requests, printing the year 1962 ([[w.ddf-1962]], I, no. 89, 255). Check: [[w.ddf-1962]], I, no. 124, 412 n.5, dates the neutrals'' requests Dec. 15, 1961.'
+    aliases: [cal.1961-12-12.european-community-2]
+  - id: cal.1961-12-12.east-germany
+    when: Dec. 12, 1961
+    date: '1961-12-12'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, trade]
+    c: The German chambers' congress decides, and recommends to all 81 chambers of industry and commerce, West Berlin's included, that they issue no fair passes to exhibitors or visitors for the Leipzig spring fair.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 24, 148 n.2 (Hess, instruction of Jan. 9, 1962, VS-Bd. 5049 (III A 6)). Check: the place.'
+  - id: cal.1961-12-12.turkey
+    when: Dec. 12
+    date: '1961-12-12'
+    place: ankara
+    thread: turkey
+    also: [greece]
+    c: Assistants to NATO's finance experts for Turkey and Greece arrive in Ankara, staying to the 21st. State Minister Feyzioglu tells one that tying development aid to a long-term plan follows the new American guidelines, which would put long, cheap project credits (up to 50 years at 1 to 2 percent) in place of gifts.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 40, 217 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Haas, written report of Dec. 27, 1961, B 57, Bd. 299 (cited by AAPD at 217 n.20). Names: Feyzioglu.'
+    tags: [name:turhan-feyzioglu]
+  - id: cal.1961-12-12.syria
+    when: Dec. 12
+    date: '1961-12-12'
+    place: bonn
+    thread: syria
+    also: [west-germany]
+    c: Sawwaf and Traboulsi, for Syria's provisional government, set out at the Economics Ministry its aim of balancing the budget, cutting bank credit and freeing trade, needing a bridging credit of $40–50 million for two or three years. Bonn offers 40 percent, at most 65 million marks, for two years at about 6¼ percent, if other states give the rest.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 48, 245 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sante, record of Dec. 14, 1961, B 66, Bd. 288 (cited by AAPD at 245 n.4). Names: Sawwaf, Traboulsi.'
+    tags: [name:hosni-sawwaf, name:izzat-traboulsi]
+  - id: cal.1961-12-12.morocco
+    when: Dec. 12–28
+    date: '1961-12-12'
+    place: moscow
+    thread: morocco
+    also: [soviet-union]
+    c: Morocco's defense minister goes to Moscow to prepare Soviet arms shipments.
+    n: '[[w.ddf-1962]], I, no. 109, 364 and n.1. Seydoux: the travel worries Washington, which fears Moroccan commitments. Made public: [[w.ddf-1962]] (1998). Check: the minister''s name.'
+  - id: cal.1961-12-12.vietnam-diplomacy
+    when: Dec. 12
+    date: '1961-12-12'
+    place: paris
+    thread: vietnam-diplomacy
+    also: [france]
+    follows:
+      - cal.1961-10-28.vietnam-diplomacy
+    c: The Asia directorate approves some of Azérad's proposals, among them study grants in France for two North Vietnamese doctors.
+    n: '[[w.ddf-1962]], I, no. 181, 592 n.2. Made public: [[w.ddf-1962]] (1998). Names: Azérad. Check: the place.'
+    tags: [name:elie-azerad]
   - id: cal.1961-12-13.opinion
     when: Dec. 13
     date: '1961-12-13'
@@ -5852,6 +6252,60 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d119: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d120: 2'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:couve-de-murville-maurice, name:de-gaulle-charles, a:place:paris, name:strauss-franz-josef]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIII, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v13/d120). [FRUS 1961–63, XIII, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v13/d119). [FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723; [[w.aapd-1961]], no. 164, 739 n.20. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
+        theirs: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723. [[w.akten-zur-auswartigen-politik]], no. 61, 300 n.62. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
+        base: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: 5c5d9e4c
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
+            - 'w.sorensen-kennedy 597: 3'
+            - 'w.poole-joint-chiefs-of-staff 191: 1'
+            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
+            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
+            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
+            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
+            - 'w.aapd-1961 no. 164, 739 n.20: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d119: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d120: 2'
+        theirs:
+          c: 5c5d9e4c
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
+            - 'w.sorensen-kennedy 597: 3'
+            - 'w.poole-joint-chiefs-of-staff 191: 1'
+            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
+            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
+            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
+            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
+            - 'w.akten-zur-auswartigen-politik no. 61, 300 n.62: 1, 2, 3, 4, 5'
+        base:
+          c: 5c5d9e4c
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
+            - 'w.sorensen-kennedy 597: 3'
+            - 'w.poole-joint-chiefs-of-staff 191: 1'
+            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
+            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
+            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
+            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-13.china-leadership
     when: Dec. 13
     date: '1961-12-13'
@@ -5993,14 +6447,15 @@ entries:
     date: '1961-12-13'
     thread: guinea
     also: [soviet-union]
-    c: Touré expels the Soviet Ambassador, holding the embassy responsible for the subversion.
-    n: '[[w.friedman-shadow-cold-war]], 80; [[w.ddf-1962]], I, no. 11, 25 n.3. Names: Touré. Check: the day: Friedman has the expulsion "two days" after the speech of Dec. 11.'
+    c: Touré expels the Soviet Ambassador, holding the embassy responsible for the subversion.{1} Solod, asked that day at a reception to leave the diplomatic corps, leaves Guinea on Dec. 16.{2}
+    n: '[[w.friedman-shadow-cold-war]], 80; [[w.ddf-1962]], I, no. 11, 25 n.3. [[w.ddf-1962]], I, no. 138, 447 n.3. To check: Conakry dispatch 10/AL, Jan. 15, 1962 (cited by [[w.ddf-1962]], I, 447 n.3). Names: Touré, Solod. Check: the day: Friedman has the expulsion "two days" after the speech of Dec. 11.'
     src:
-      c: 539f1ff3
+      c: 5919e720
       rows:
-        - 'w.friedman-shadow-cold-war 80: all'
-        - 'w.ddf-1962 I, no. 11, 25 n.3: all'
-    tags: [polity:gn, polity:ussr, name:toure-ahmed-sekou]
+        - 'w.friedman-shadow-cold-war 80: 1'
+        - 'w.ddf-1962 I, no. 11, 25 n.3: 1'
+        - 'w.ddf-1962 I, no. 138, 447 n.3: 2'
+    tags: [polity:gn, polity:ussr, name:toure-ahmed-sekou, name:daniel-solod]
   - id: cal.1961-12-13.china-leadership-8
     when: Dec. 13
     date: '1961-12-13'
@@ -6026,10 +6481,24 @@ entries:
     place: new-york
     thread: testing
     also: [united-nations, soviet-union]
-    c: Stevenson and Zorin jointly present the First Committee a resolution creating an Eighteen-Nation disarmament committee of Western, communist and non-aligned states; the committee adopts it unanimously. It is to report an agreement on general and complete disarmament under effective international control once reached, and progress by June 1, 1962 at the latest. The agreement enlarges the Ten-Nation Disarmament Committee, its wording taking up paragraph 8 of the Zorin–McCloy joint statement, which makes partial measures a step toward an agreement on general disarmament.
+    c: Stevenson and Zorin jointly present the First Committee a resolution creating an Eighteen-Nation disarmament committee of Western, communist and non-aligned states; the committee adopts it unanimously. It is to report an agreement on general and complete disarmament under effective international control once reached, and progress by June 1, 1962 at the latest. The agreement enlarges the Ten-Nation Disarmament Committee, its wording taking up paragraph 8 of the Zorin–McCloy joint statement, which makes partial measures a step toward an agreement on general disarmament.{1} The eight new members are India, Burma, the United Arab Republic, Nigeria, Ethiopia, Mexico, Brazil and Sweden.{2}
     n: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.aapd-1963]], no. 5, 16 n.2. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
+    src:
+      c: 282c2b4f
+      rows:
+        - 'w.ddf-1962 I, no. 27, 63 n.3: 1'
+        - 'w.ddf-1962 I, no. 54, 154 n.2: 1'
+        - 'w.akten-zur-auswartigen-politik no. 62, 327–328 and n.18: 1'
+        - 'w.akten-zur-auswartigen-politik no. 77, 403 n.9: 1'
+        - 'w.ddf-1962 I, no. 16, 35: 2'
     tags: [name:stevenson-adlai-e, name:zorin-valerian, ok:name-untagged]
     aliases: [cal.1961-12-13.testing-2, cal.1961-12-13.testing-4, cal.1961-12-13.testing-5]
+    conflict:
+      - field: n
+        ours: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.aapd-1963]], no. 5, 16 n.2. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
+        theirs: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.ddf-1962]], I, no. 16, 35. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
+        base: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-13.soviet-union
     when: Dec. 13
     date: '1961-12-13'
@@ -6725,6 +7194,36 @@ entries:
     c: Rusk meets de Gaulle in Paris.
     n: '[[w.akten-zur-auswartigen-politik]], no. 100, 505 n.10. To check: [[w.ddf-1961]] II, 747–751 (cited there). Names: de Gaulle, Rusk.'
     tags: [name:rusk-dean, name:de-gaulle-charles]
+  - id: cal.1961-12-13.atomic-power
+    when: Dec. 13, 1961
+    date: '1961-12-13'
+    place: bonn
+    thread: atomic-power
+    also: [european-community, west-germany, france]
+    c: Voigt notes agreement with France that the EURATOM governments should shape the new research programme far more, in much greater detail, so as to tie the Commission's hands over research contracts, Germany having been disadvantaged under the first.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 39, 211 n.5 (B 20-200, Bd. 782 A). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Voigt. Check: the place.'
+    tags: [name:heinz-voigt]
+  - id: cal.1961-12-13.greece
+    when: Dec. 13–14
+    date: '1961-12-13'
+    place: paris
+    thread: greece
+    also: [europe-and-the-alliance]
+    part_of: cal.1961-12-13.europe-and-the-alliance
+    c: Papaligouras tells the NATO ministers that Greece gives a very high share of its national product to defense and depends on the allies' help, and proposes a common NATO defense fund.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 58, 279 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schröder, telegram 1345 of Dec. 14, 1961, VS-Bd. 547 (cited by AAPD at 279 n.4). Names: Papaligouras.'
+    tags: [name:panayotis-papaligouras]
+  - id: cal.1961-12-13.iran
+    when: Dec. 13
+    date: '1961-12-13'
+    place: tehran
+    thread: iran
+    also: [west-germany, trade]
+    follows:
+      - cal.1961-05-18.iran-3
+    c: 'Ungern-Sternberg: a settlement is taking shape between the three firms and the Imperial Arsenal, larger immediate payments, part of the rest deferred, all claims secured by Iranian state bank guarantees; nine more German firms are still owed seven to eight million marks.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 89, 440 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schriftbericht of Dec. 13, B 55/2 (Referat 403), Bd. 227 (cited there). Names: Ungern-Sternberg.'
+    tags: [name:reinhold-von-ungern-sternberg]
   - id: cal.1961-12-14.program
     when: Dec. 14
     date: '1961-12-14'
@@ -7073,7 +7572,7 @@ entries:
     also: [united-nations, africa]
     part_of: cal.1961-12-14.africa-algeria-morocco
     c: 'Ethiopia presents the 34-power draft as very moderate: invite both parties to resume talks for self-determination and independence in Algeria''s unity and integrity. France''s friends call it one-sided, without safeguards for Europeans. Bourguiba Jr. and Morocco''s Benhima answer that de Gaulle himself spoke of decolonization, that Algerian citizenship protects the minority, and that the term GPRA is current in France.{1} The draft goes to the First Committee on Dec. 15, two of its paragraphs exchanged, its words unchanged.{2} The draft''s preamble recalls the decolonization declaration and last year''s resolution, voices concern at the war, regrets the broken talks between France and the Provisional Government and notes both sides'' will for a peaceful solution; Mauritania, Senegal and Upper Volta are among its sponsors. Bourguiba Jr. adds that North Korea too, unrecognized by many, is named in U.N. documents.{3}'
-    n: '[FRUS 1961–63, XXI, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v21/d54). [[w.ddf-1962]], I, no. 13, 29–30. [[w.ddf-1962]], I, no. 13, 29–30. Names: Bourguiba Jr., Benhima, de Gaulle.'
+    n: '[FRUS 1961–63, XXI, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v21/d54). [[w.ddf-1962]], I, no. 13, 29–30. Names: Bourguiba Jr., Benhima, de Gaulle.'
     src:
       c: 0f1de32f
       rows:
@@ -7345,6 +7844,45 @@ entries:
     c: 'Strauss proposes to the NATO ministers, after Stikker''s call to carry the talk on strategy and nuclear weapons into the Council: members wishing to, send their ideas on MRBMs and control of nuclear weapons by a set date; a political-military group to study both.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 47, 240–41 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schröder, Drahtbericht Nr. 1345 from Paris, Dec. 14, 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 47, 241 n.2). Names: Strauss, Stikker.'
     tags: [name:strauss-franz-josef, name:stikker-dirk-u]
+  - id: cal.1961-12-14.syria
+    when: Dec. 14
+    date: '1961-12-14'
+    place: bonn
+    thread: syria
+    also: [west-germany]
+    follows:
+      - cal.1961-12-12.syria
+    c: 'Traboulsi to Sachs: the dam is the core problem of Syria''s economy and farming, of political weight not to be overrated. Sachs: the agreement must be adapted to Syria''s leaving the UAR; Bonn stays in favor; if 500 million marks falls short, an international consortium might be needed; water rights with Turkey and Iraq remain to be settled.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 48, 245 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sante, record of Dec. 15, 1961, B 66, Bd. 286 (cited by AAPD at 245 n.5). Names: Traboulsi, Sachs.'
+    tags: [name:izzat-traboulsi, name:hans-georg-sachs]
+  - id: cal.1961-12-14.iran
+    when: Dec. 14
+    date: '1961-12-14'
+    place: bonn
+    thread: iran
+    also: [west-germany, foreign-aid]
+    c: 'Keller of the Foreign Office on the delays in carrying out the 200 million mark aid protocol of Aug. 15: Iranian state bodies, the arsenal above all, have left some 100 to 110 million marks of German claims unpaid; the Kreditanstalt is still examining project papers that came only in mid-November, and doubts a clause letting loan repayments stay in Iran for new projects, which would make control hard or impossible.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 89, 441 n.22. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 66 (Referat 416), Bd. 285 (cited there). Names: Keller. Check: the place.'
+    tags: [name:dietrich-w-keller]
+  - id: cal.1961-12-14.middle-east-gulf
+    when: Dec. 14
+    date: '1961-12-14'
+    place: new-york
+    thread: middle-east-gulf
+    also: [united-nations, britain]
+    follows:
+      - cal.1961-11-28.middle-east-gulf
+    c: The Assembly rejects the draft on Oman's independence in plenary; the United States helped Britain bring it down.
+    n: '[[w.ddf-1962]], I, no. 63, 194–95 and 195 n.1.'
+  - id: cal.1961-12-14.ethiopia
+    when: Dec. 14
+    date: '1961-12-14'
+    place: paris
+    thread: ethiopia
+    also: [france, somalia]
+    c: Ethiopia hands France a note verbale criticizing the policy of the French authorities in French Somaliland, which the Quai d'Orsay calls clumsy. The Department tells Ethiopia's ambassador at Paris such interference is hardly admissible, notes that the consul at Djibouti, Demeke Retta, who has no exequatur, meddles openly in local politics with Afars and Issas, and says France will ask his recall unless Ethiopia moves him; he is still there on Mar. 23.
+    n: '[[w.ddf-1962]], I, no. 102, 329 and n.5. The note gives no day for the Department''s answer; the matter is to be taken up with the new ambassador. Made public: [[w.ddf-1962]] (1998). Names: Demeke Retta. Check: the text has the note given to the French ambassador, the editors have the Ethiopian embassy at Paris deliver it.'
+    tags: [name:demeke-retta]
   - id: cal.1961-12-15.vietnam
     when: Dec. 15
     date: '1961-12-15'
@@ -7668,8 +8206,14 @@ entries:
     also: [taiwan, china]
     follows:
       - cal.1961-12-01.united-nations
-    c: The General Assembly adopts it as Resolution 1668 (XVI), 61 to 34 with 7 abstentions.
-    n: '[FRUS 1961–63, XXII, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v22/d75) (text: American Foreign Policy: Current Documents, 1961, 145).'
+    c: The General Assembly adopts it as Resolution 1668 (XVI), 61 to 34 with 7 abstentions.{1} All Latin American states but Cuba follow Washington.{2}
+    n: '[FRUS 1961–63, XXII, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v22/d75) (text: American Foreign Policy: Current Documents, 1961, 145). [[w.ddf-1962]], I, no. 63, 192, 195 (Peking kept out). [[w.ddf-1962]], I, no. 63, 192.'
+    src:
+      c: 0255592f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d75: 1'
+        - 'w.ddf-1962 I, no. 63, 192, 195: ?'
+        - 'w.ddf-1962 I, no. 63, 192: 2'
   - id: cal.1961-12-15.berlin-and-vienna
     when: Dec. 15
     date: '1961-12-15'
@@ -7740,6 +8284,32 @@ entries:
     thread: poland
     c: The United States and Poland sign the PL 480 agricultural commodities agreement.
     n: '[FRUS 1961–63, XVI, doc. 51 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d51) (the editors'' note; 12 UST 3065). To check: 12 UST 3065 (cited by FRUS 1961–63, XVI, doc. 51 n.2). Check: the place.'
+  - id: cal.1961-12-15.poland-2
+    when: Dec. 15
+    date: '1961-12-15'
+    place: washington
+    thread: poland
+    also: [foreign-aid, farm]
+    c: The United States and Poland sign in Washington an agricultural commodities agreement giving Poland $46.6 million of surplus goods this year, against $130 million of American deliveries from July 1960 to July 1961; Washington had cut the aid it has given since 1957 after breaking off talks for months.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 16, 108 and n.3.'
+  - id: cal.1961-12-15.european-community-2
+    when: Dec. 15, 1961
+    date: '1961-12-15'
+    place: bern
+    thread: switzerland
+    also: [european-community]
+    c: Switzerland asks by letter, much as Austria, for negotiations with the EEC.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 21, 141 n.20 (DoDiS, 22, 76–77). [[w.ddf-1962]], I, no. 89, 255. [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3. [[w.ddf-1962]], I, no. 124, 412 n.5. [[w.ddf-1962]], I, no. 195, 666 n.1. [[w.akten-zur-auswartigen-politik]], no. 291, 1295 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Check: AAPD (no. 291, 1295 n.2) gives Dec. 12 and 15 for the three applications, printing the year 1962.'
+    aliases: [cal.1961-12-15.european-community-4]
+  - id: cal.1961-12-15.jewish-diaspora
+    when: Dec. 15, 1961
+    date: '1961-12-15'
+    place: bonn
+    thread: jewish-diaspora
+    also: [west-germany, france]
+    c: Haeften tells a French delegation that identifying the French dead at Bergen-Belsen would unavoidably mean digging up more or fewer remains of non-French deportees, Jews above all, which the Jewish side has so far firmly resisted; the Federal Republic is in a very awkward position.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 31, 177 n.6 (Haeften, memorandum of Dec. 21, 1961, B 24 (Referat 204), Bd. 465). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Haeften. Check: the place.'
+    tags: [name:gerrit-von-haeften]
   - id: cal.1961-12-15.defense
     when: Dec. 15
     date: '1961-12-15'
@@ -7840,6 +8410,15 @@ entries:
     c: 'Paris, 7:30 p.m. Sarper to Rusk: the government''s tasks are to put the army back "where it rightly belongs," heal the wounds of the trials and hangings, and impose austerity, which will be unpopular. Military aid is inadequate, above all in quality, for SACEUR''s tasks: $100 million more of it and $200 million more economic aid than in past years, with $126 million due on consolidated OEEC debts; he wants something encouraging for İnönü. The 1962 interim plan accepted, the 1963–68 plan written and being translated for the U.S. embassy; the IBRD to come in, Black hoped more cooperative. Rusk answers.'
     n: '[FRUS 1961–63, XVI, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v16/d374). Made public: FRUS 1961–63, XVI (1994). Names: Sarper, Rusk, Black, İnönü.'
     tags: [name:sarper-selim-r, name:rusk-dean, name:black-eugene-r, name:inonu-ismet]
+  - id: cal.1961-12-15.turkey-3
+    when: Dec. 15
+    date: '1961-12-15'
+    place: ankara
+    thread: turkey
+    also: [west-germany]
+    c: 'Haas from Ankara: on the Defense Ministry''s proposal the Turks say the new arrangement can be discussed once the munitions contract is carried out, which they undertake to do correctly, their economy needing it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 35 n.37. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Haas.'
+    tags: [name:walter-haas]
   - id: cal.1961-12-15.turkey-2
     when: Dec. 15
     date: '1961-12-15'
@@ -7851,6 +8430,32 @@ entries:
     c: 'Rusk: the large increases will be very hard, supporting assistance cut, military aid tight. Sarper: Egypt is to get $90 million in surplus food against Turkey''s $70 million, "Nasser gets more for being ''nasty''"; the United States needs the new government as much as Turkey does; aid to the revolutionary government helped the elections come out well. Rusk will name no figures lest they disappoint. He promises supporting assistance as possible, Development Loan Fund loans if planning is sound, immediate surplus-food talks, help through the OECD and others, military equipment; Hare the key man.'
     n: '[FRUS 1961–63, XVI, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v16/d374). Made public: FRUS 1961–63, XVI (1994). Names: Rusk, Sarper, Nasser, Hare.'
     tags: [name:rusk-dean, name:sarper-selim-r, name:nasser-gamal-abdel, name:hare-raymond-a]
+  - id: cal.1961-12-15.turkey-4
+    when: Dec. 15
+    date: '1961-12-15'
+    place: paris
+    thread: turkey
+    also: [greece, europe-and-the-alliance]
+    part_of: cal.1961-12-15.europe-and-the-alliance
+    c: The NATO ministers charge their finance experts on Greece and Turkey to report by April 1962 (communiqué, point 12).
+    n: '[[w.akten-zur-auswartigen-politik]], no. 40, 216 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1961-12-15.africa-2
+    when: Dec. 15
+    date: '1961-12-15'
+    place: bangui
+    thread: africa
+    also: [congo-brazzaville, france]
+    c: Barberot, French ambassador at Bangui, reports "Echoes of the Fort-Lamy conference".
+    n: '[[w.ddf-1962]], I, no. 43, 114 n.2. Made public: [[w.ddf-1962]] (1998). To check: Bangui dispatch no. 446/C.J., Dec. 15, 1961 (cited by [[w.ddf-1962]], I, 114 n.2). Names: Barberot.'
+    tags: [name:roger-barberot]
+  - id: cal.1961-12-15.european-community-5
+    when: Dec. 15
+    date: '1961-12-15'
+    place: brussels
+    thread: sweden
+    also: [european-community, austria]
+    c: Sweden hands the Common Market's representatives its formal application for association, after Switzerland's and before Austria's.
+    n: '[[w.ddf-1962]], I, no. 195, 666 n.1. Check: the day for Austria; the calendar has Dec. 12 (see [[cal.1961-12-12.european-community]]). Check: the place. See [[cal.1961-12-15.european-community-2]].'
   - id: cal.1961-12-15.latin-america-ecuador
     when: Dec. 15
     date: '1961-12-15'
@@ -8061,8 +8666,16 @@ entries:
     date: '1961-12-15'
     place: paris
     thread: european-community
-    c: The six foreign ministers (Couve de Murville, Luns, Schaus, Schröder, Segni and Spaak) agree at Paris that membership of the EEC should carry membership of the political union.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1347 and n.19. To check: DDF 1961, II, 768–70 (cited by [[w.akten-zur-auswartigen-politik]], no. 303, 1347 n.19). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Couve de Murville, Luns, Schaus, Schröder, Segni, Spaak.'
+    c: The six foreign ministers (Couve de Murville, Luns, Schaus, Schröder, Segni and Spaak) agree at Paris that membership of the EEC should carry membership of the political union.{1} Belgium and the Netherlands give up their demand that Britain join the talks and agree to keep London informed, the Dutch minister reserving proposals on how.{3} On Luns's proposal they also agree to meet again, to speak among other things of informing the United Kingdom.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1347 and n.19. [[w.ddf-1962]], I, no. 17, 37. [[w.akten-zur-auswartigen-politik]], no. 19, 128–29 and 132. [[w.akten-zur-auswartigen-politik]], no. 68, 354 n.10. [[w.ddf-1962]], I, no. 103, 330. To check: DDF 1961, II, 768–70 (cited by [[w.akten-zur-auswartigen-politik]], no. 303, 1347 n.19). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Couve de Murville, Luns, Schaus, Schröder, Segni, Spaak.'
+    src:
+      c: c68612ee
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 303, 1347 and n.19: 1'
+        - 'w.ddf-1962 I, no. 17, 37: 2'
+        - 'w.akten-zur-auswartigen-politik no. 19, 128–29 and 132: 3'
+        - 'w.akten-zur-auswartigen-politik no. 68, 354 n.10: 1, 3, 2'
+        - 'w.ddf-1962 I, no. 103, 330: 1, 3, 2'
     tags: [name:couve-de-murville-maurice, name:luns-joseph-m-a-h, name:eugene-schaus, name:schroder-gerhard, name:segni-antonio, name:spaak-paul-henri, polity:fr, polity:nl, polity:lu, polity:de, polity:it, polity:be]
   - id: cal.1961-12-16.latin-america
     when: Dec. 16–17
@@ -8336,6 +8949,15 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 73, 376 n.28: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d241: 2'
     tags: [name:reston-james, name:adenauer-konrad, name:dowling-walter-c]
+  - id: cal.1961-12-16.guinea
+    when: Dec. 16
+    date: '1961-12-16'
+    place: conakry
+    thread: guinea
+    also: [soviet-union]
+    c: Daniel Solod, Soviet ambassador at Conakry, leaves Guinea.
+    n: '[[w.ddf-1962]], I, no. 43, 120 n.2. Names: Solod.'
+    tags: [name:daniel-solod]
   - id: cal.1961-12-16.india
     when: Dec. 16
     date: '1961-12-16'
@@ -8711,6 +9333,14 @@ entries:
     c: 'Madrid. Rusk with Franco for over an hour and a half: the NATO meeting; East–West strength; the Soviet bloc; Latin America; Western unity, with its risk of division over Asia and Africa; Goa, Katanga, the colonies; the Arab world and Morocco. Rusk: no nuclear standoff, the United States far ahead. Franco, fearing time works against the West, thanks him; superiority the only way to peace; the struggle is mainly political, the Soviets winning countries with a solution, and the West, not split by lesser quarrels, must offer a better one. On NATO''s firmness on Berlin, only agreement.'
     n: '[FRUS 1961–63, XIII, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v13/d366) (McBride, from the memorandum of the talk, not yet cleared; over an hour and a half, ranging wide; the atmosphere cordial, Franco friendlier as it went). Made public: FRUS 1961–63, XIII (1994). To check: the memorandum, enclosure to despatch 348, Dec. 18, Central Files, 110.11–RU/12–1861 (cited by FRUS 1961–63, XIII, doc. 366 n.1). Names: Rusk, Franco.'
     tags: [name:rusk-dean, name:franco-y-bahamonde-francisco]
+  - id: cal.1961-12-16.spain-7
+    when: Dec. 16
+    date: '1961-12-16'
+    place: madrid
+    thread: spain
+    c: Rusk is in Spain.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 190, 859 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XIII, 994–96 (cited by AAPD, no. 190, 859 n.12). Names: Rusk. Check: the place.'
+    tags: [name:rusk-dean]
   - id: cal.1961-12-16.spain-2
     when: Dec. 16
     date: '1961-12-16'
@@ -8940,6 +9570,14 @@ entries:
       - 1961-12-17T06:00Z
     time_band: workday midday
     time_zone: Asia/Shanghai
+  - id: cal.1961-12-17.africa-rhodesia
+    when: Dec. 17
+    date: '1961-12-17'
+    thread: africa-rhodesia
+    also: [africa]
+    c: The Zimbabwe African People's Union is founded; it will wage a harder fight.
+    n: '[[w.ddf-1962]], I, no. 48, 140 n.2.'
+    tags: [ok:fields-place]
   - id: cal.1961-12-17.congo-2
     when: Dec. 17
     date: '1961-12-17'
@@ -9311,6 +9949,106 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d76: 5'
     tags: [name:stevenson-adlai-e, name:galbraith-john-kenneth, name:nehru-jawaharlal, a:polity:in, name:j-n-chaudhury]
+    conflict:
+      - field: c
+        ours: 'India takes Goa by force. Stevenson condemns it at the UN. Galbraith had asked Nehru to wait. India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th. A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations. At midnight, Dec. 17–18, some 30,000 troops under Lieutenant General J. N. Chaudhury march into Goa, Damão and Diu; the Portuguese, far outnumbered, surrender in all three on Dec. 19.'
+        theirs: 'India takes Goa by force. Stevenson condemns it at the UN. Galbraith had asked Nehru to wait. India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th. A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations. Ceylon, Liberia and the UAR table a draft calling on Portugal to end hostile action and help India liquidate its colonial holdings in India; Zorin says he will use the veto as often as decolonization requires.'
+        base: 'India takes Goa by force. Stevenson condemns it at the UN. Galbraith had asked Nehru to wait. India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th. A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations.'
+        from: git merge lists/cal/196112.yaml
+      - field: cuts
+        ours:
+          -
+            - 25
+            - '1'
+          -
+            - 93
+            - '2'
+          -
+            - 186
+            - '3'
+          -
+            - 386
+            - '4'
+          -
+            - 570
+            - '5'
+        theirs:
+          -
+            - 25
+            - '4'
+          -
+            - 93
+            - '5'
+          -
+            - 186
+            - '2'
+          -
+            - 386
+            - '3'
+          -
+            - 596
+            - '6'
+        base:
+          -
+            - 25
+            - '4'
+          -
+            - 93
+            - '5'
+          -
+            - 186
+            - '2'
+          -
+            - 386
+            - '3'
+        from: git merge lists/cal/196112.yaml
+      - field: n
+        ours: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
+        theirs: '[FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru.'
+        base: '[FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: f09b3ff2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 1, 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
+            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 3'
+            - 'w.ddf-1962 I, no. 55, 160 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 4'
+            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d76: 5'
+        theirs:
+          c: d296180b
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 4, 5'
+            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
+            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 2'
+            - 'w.ddf-1962 I, no. 55, 160 n.1: 4, 5, 2'
+            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 3'
+            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 297 n.46: 4, 5, 2, 3'
+            - 'w.ddf-1962 I, no. 63, 190–91: 6'
+            - 'w.ddf-1962 I, no. 63, 196: ?'
+        base:
+          c: f011c400
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 4, 5'
+            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
+            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 2'
+            - 'w.ddf-1962 I, no. 55, 160 n.1: 4, 5, 2'
+            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 3'
+            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+        from: git merge lists/cal/196112.yaml
     short: Goa
   - id: cal.1961-12-18.crime-and-hijacking-de
     when: Dec. 18
@@ -9599,6 +10337,48 @@ entries:
     n: '[FRUS 1961–63, I, doc. 327](https://history.state.gov/historicaldocuments/frus1961-63v01/d327) (n.2, from Rusk''s appointment books; no record of the meeting found). Made public: FRUS 1961–63, I (1988). To check: Johnson Library, Rusk Appointment Books (cited by FRUS 1961–63, I, doc. 327 n.2). Names: Rusk, McNamara.'
     tags: [name:rusk-dean, name:mcnamara-robert-s]
     time_zone: America/New_York
+  - id: cal.1961-12-18.europe-and-the-alliance-9
+    when: Dec. 18
+    date: '1961-12-18'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [soviet-union, oil]
+    c: 'Plehwe from Paris on General Piggott of SHAPE: for want of tank cars Soviet oil trains now supply only 100 divisions against NATO; with the pipeline network from 1965, 150 divisions and 15,000 aircraft in the north and as many divisions with 6,000 aircraft farther south, freeing 60 to 80 trains a day for other supplies.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 7, 53 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Piggott, Plehwe.'
+    tags: [name:friedrich-karl-von-plehwe, name:f-j-c-piggott]
+  - id: cal.1961-12-18.east-germany
+    when: Dec. 18
+    date: '1961-12-18'
+    place: berlin
+    thread: east-germany
+    also: [albania]
+    c: 'König tells Paze at East Berlin that Ambassador Kundermann is being recalled from Tirana, and asks Albania to recall Paze and cut its embassy staff: its curbs on the East German embassy make normal work impossible and its breaches of Warsaw Pact decisions are gross.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 120 n.7. Names: Kundermann, König, Paze.'
+    tags: [name:johannes-konig, name:gaqo-paze, name:anne-kundermann]
+  - id: cal.1961-12-18.hungary
+    when: Dec. 18
+    date: '1961-12-18'
+    thread: hungary
+    also: [albania]
+    c: Hungary delivers to Albania a like statement cutting relations to chargé level.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 120 n.7.'
+  - id: cal.1961-12-18.european-community
+    when: Dec. 18–22, 1961
+    date: '1961-12-18'
+    place: brussels
+    thread: european-community
+    also: [trade]
+    c: The EEC Council meets in Brussels on the move to the second stage, tied to decisions on competition, social policy and above all the common agricultural policy; on Dec. 19 it approves the regulation on restrictive practices, and these sessions and that of Dec. 29–30 decide on gradually equalizing men's and women's pay.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 21, 137 n.2, 139 and nn.11, 13 (Bulletin der EWG 1/1962, 8–10). Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1961-12-18.france
+    when: Dec. 18
+    date: '1961-12-18'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco]
+    c: 'Blankenhorn reports from the Élysée, Matignon and National Assembly: de Gaulle will use the recess to Apr. 24 for decisive steps on Algeria and French stability; after the talks and referendums, dissolution and elections about May or June, to give a majority backing the Algerian policy and checking the extremes.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 311 n.102. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Blankenhorn''s Drahtbericht Nr. 1409, Paris, Dec. 18, 1961, B 24 (Referat 204), Bd. 376 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 311 n.102); Blankenhorn''s Schriftbericht, Paris, Feb. 21, 1962, on Mollet''s view of new elections, VS-Bd. 2241 (I A 3); B 150 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 311 n.102). Names: Blankenhorn, de Gaulle.'
+    tags: [name:blankenhorn-herbert, name:de-gaulle-charles]
   - id: cal.1961-12-18.europe-and-the-alliance-3
     when: Dec. 18
     date: '1961-12-18'
@@ -9906,14 +10686,16 @@ entries:
     date: '1961-12-19'
     place: los-angeles
     thread: congo
-    c: 'Ball before the Town Hall at Los Angeles, "The Elements in Our Congo Policy": Congolese unity "perhaps the only really ''modern'' issue"; should Adoula fail to deal with Katanga''s secession, Gizenga would bid for the central government, and "our main objectives in central Africa would be drowned in blood." "There simply is no legal case, no political case, no economic case, and no moral case for Balkanizing the heart of Africa."'
-    n: 'Ball, "The Elements in Our Congo Policy," [[w.department-of-state-bulletin]], [Jan. 8, 1962, 43](https://archive.org/details/departmentofstat461962unit/page/43/mode/1up). [[w.ball-past-has-another-pattern]], 232–33. See [[cal.1961-12-14.congo]]. Names: Ball, Adoula, Gizenga.'
+    c: 'Ball before the Town Hall at Los Angeles, "The Elements in Our Congo Policy": Congolese unity "perhaps the only really ''modern'' issue"; should Adoula fail to deal with Katanga''s secession, Gizenga would bid for the central government, and "our main objectives in central Africa would be drowned in blood." "There simply is no legal case, no political case, no economic case, and no moral case for Balkanizing the heart of Africa."{1} Backing the U.N. force in the Congo, he says, was to avoid conflict, not promote it: it was the only alternative to big-power intervention.{2}'
+    n: 'Ball, "The Elements in Our Congo Policy," [[w.department-of-state-bulletin]], [Jan. 8, 1962, 43](https://archive.org/details/departmentofstat461962unit/page/43/mode/1up). [[w.ball-past-has-another-pattern]], 232–33; [[w.akten-zur-auswartigen-politik]], no. 61, 294 n.29. See [[cal.1961-12-14.congo]]. Names: Ball, Adoula, Gizenga.'
     src:
-      c: 4c42a73d
+      c: d8e8a4ca
       rows:
-        - 'https://archive.org/details/departmentofstat461962unit/page/43/mode/1up: all'
-        - 'w.ball-past-has-another-pattern 232–33: all'
-        - 'via w.ball-past-has-another-pattern 233 n.8: all'
+        - 'https://archive.org/details/departmentofstat461962unit/page/43/mode/1up: 1'
+        - 'w.ball-past-has-another-pattern 232–33: 1'
+        - 'via w.ball-past-has-another-pattern 233 n.8: 1'
+        - 'w.akten-zur-auswartigen-politik no. 61, 294 n.29: 2'
+        - 'w.akten-zur-auswartigen-politik no. 61, 294 n.29: 1, 2'
     tags: [name:ball-george-w, name:adoula-cyrille, name:gizenga-antoine, a:place:los-angeles, a:polity:zr]
   - id: cal.1961-12-19.congo-2
     when: Dec. 19
@@ -10132,6 +10914,24 @@ entries:
     c: Kennedy, at Palm Beach, sees Johnson's paper and apparently the covering memorandum.
     n: '[FRUS 1961–63, XXIII, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v23/d215) (n.0, a note on the paper). Made public: FRUS 1961–63, XXIII (1994). See [[cal.1961-12-18.west-new-guinea-5]]. Names: Kennedy, Johnson. Check: that the covering memorandum was seen.'
     tags: [name:kennedy-john-f, name:johnson-robert-h]
+  - id: cal.1961-12-19.west-new-guinea-4
+    when: Dec. 19
+    date: '1961-12-19'
+    place: jakarta
+    thread: west-new-guinea
+    also: [united-nations]
+    c: Sukarno, in a speech, claims West New Guinea, after India's attack on Goa; the Dutch government offers at once to negotiate, and the Secretary-General tries to mediate between the two.
+    n: '[[w.ddf-1962]], I, no. 63, 195 n.2. Names: Sukarno, U Thant.'
+    tags: [name:sukarno, name:u-thant]
+  - id: cal.1961-12-19.egypt-2
+    when: Dec. 19
+    date: '1961-12-19'
+    place: cairo
+    thread: egypt
+    also: [soviet-union, albania, west-germany]
+    c: 'Weber reports that Soviet interest in building a shipyard in Egypt comes not least from the break between Moscow and Tirana: the USSR wants at least in the long run a place to repair its ships in the eastern Mediterranean, even a naval base.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 158, 753 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Weber.'
+    tags: [name:walter-weber]
   - id: cal.1961-12-19.vietnam
     when: Dec. 19
     date: '1961-12-19'
@@ -10392,6 +11192,31 @@ entries:
     c: 'Komer to Dungan: we are leaning on State on all the Egyptian matters; State and the White House are considering packaging them in a major new policy initiative culminating in a Nasser visit; State can no longer be called dilatory, and differences with Badeau on tactics and timing are ironed out.'
     n: '[FRUS 1961–63, XVII, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v17/d151) (n.3, quoted). Made public: FRUS 1961–63, XVII (1994). To check: Komer to Dungan, Dec. 19, Kennedy Library, National Security Files, Country Series, United Arab Republic (cited by FRUS 1961–63, XVII, doc. 151 n.3). Names: Komer, Dungan, Badeau, Nasser. Check: the place.'
     tags: [name:komer-robert-w, name:dungan-ralph-a, name:badeau-john-s, name:nasser-gamal-abdel]
+  - id: cal.1961-12-19.egypt-3
+    when: Dec. 19
+    date: '1961-12-19'
+    place: cairo
+    thread: egypt
+    also: [west-germany, soviet-union]
+    c: 'Weber from Cairo: the Soviets are lately very keen to secure the shipyard order; Boghdadi is still determined to stall them, preferring Western firms chiefly on technical grounds, and the military-political case for a Western build stands.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 6, 51 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Boghdadi, Weber.'
+    tags: [name:walter-weber, name:baghdadi-abdel-latif]
+  - id: cal.1961-12-19.european-community
+    when: Dec. 19–21, 1961
+    date: '1961-12-19'
+    thread: european-community
+    also: [france]
+    c: 'The European Parliament debates the French draft of a treaty for a political union: every group approves it in principle, with three Dutch abstentions, provided its amendments and additions, largely those Bonn too thinks needed, are taken in; its resolution is of Dec. 21.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 19, 133 and n.21 (Europa-Archiv 1962, D 40–42 (the resolution of Dec. 21)). Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [ok:fields-place]
+  - id: cal.1961-12-19.west-germany-2
+    when: Dec. 19, 1961
+    date: '1961-12-19'
+    place: bonn
+    thread: west-germany
+    c: The Bonn public prosecutor drops the case against Stalmann, no sign of corruption having come out.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 33, 186 n.6 (Justice press office at the Bonn regional court, B 83 (Referat V 4), Bd. 62). Names: Stalmann.'
+    tags: [name:otto-stalmann]
   - id: cal.1961-12-19.west-new-guinea-3
     when: Dec. 19–20
     date: '1961-12-19'
@@ -10449,6 +11274,15 @@ entries:
       - 1961-12-19T11:00Z
     time_band: morning
     time_zone: Europe/Berlin
+  - id: cal.1961-12-19.indonesia
+    when: Dec. 19
+    date: '1961-12-19'
+    place: paris
+    thread: indonesia
+    also: [west-new-guinea]
+    c: 'Plehwe from Paris: the Dutch delegate to the Political Committee hopes that in the general crisis in Southeast Asia no NATO state delivers arms to Indonesia.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 41 n.61. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Plehwe.'
+    tags: [name:friedrich-karl-von-plehwe]
   - id: cal.1961-12-19.taiwan
     when: Dec. 19
     date: '1961-12-19'
@@ -10466,7 +11300,7 @@ entries:
     place: nyc
     thread: middle-east-johnson-plan
     c: 'General Assembly Resolution 1725 (XVI), the United States'' draft: the PCC to intensify its efforts under paragraph 11 of Resolution 194 (III); the Arab host governments and Israel urged to cooperate; the refugees'' property in Palestine to be identified and valued by Sept. 1, 1962. Amendments of Afghanistan, Indonesia and Pakistan, to enlarge the PCC to five and have it protect the refugees'' property, fail of two-thirds; the United States votes against them.'
-    n: '[A/RES/1725 (XVI)](https://documents.un.org/doc/RESOLUTION/GEN/NR0/167/78/PDF/NR016778.PDF) (1086th plenary meeting). FRUS 1961–63, XVII, doc. [153](https://history.state.gov/historicaldocuments/frus1961-63v17/d153), n. 2. See [[cal.1961-08-21.middle-east-johnson-plan]].'
+    n: '[A/RES/1725 (XVI)](https://documents.un.org/doc/RESOLUTION/GEN/NR0/167/78/PDF/NR016778.PDF) (1086th plenary meeting). FRUS 1961–63, XVII, doc. [153](https://history.state.gov/historicaldocuments/frus1961-63v17/d153), n. 2. [[w.ddf-1962]], I, no. 63, 194 (the Afro-Asian amendments defeated). See [[cal.1961-08-21.middle-east-johnson-plan]].'
     tags: [a:polity:us, a:polity:il, a:polity:af, a:polity:id, a:polity:pk]
     short: Resolution 1725
     time_range:
@@ -10723,13 +11557,14 @@ entries:
     follows:
       - cal.1961-12-19.africa-algeria-morocco
     c: 'The General Assembly adopts resolution 1724 (XVI) with 62 for, 38 abstaining, 4 absent, France among them; only Senegal, Ireland and Iceland explain their votes, for it. Over a third of members refuse the text; Niger, Senegal, Mauritania and Upper Volta vote for it, Sweden''s stand having obliged Norway and Denmark to follow.{1} Absent are France, Congo (Brazzaville), Honduras and South Africa; Iceland, absent in committee, votes for. Abstentions rise by a net four: El Salvador, Gabon, the Ivory Coast, Luxembourg and Paraguay, absent in committee, abstain, while Congo (Brazzaville), present there, is absent.{2} The Assembly adopts it without debate.{3}'
-    n: '[FRUS 1961–63, XXI, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v21/d54). [[w.ddf-1962]], I, no. 13, 31–32. To check: *American Foreign Policy: Current Documents, 1961*, 726–27; U.N. Doc. A/5070 (cited by FRUS 1961–63, XXI, doc. 54). [[w.ddf-1962]], I, no. 13, 31, lists the breakdown of the votes for it under the committee vote of Dec. 19.'
+    n: '[FRUS 1961–63, XXI, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v21/d54). [[w.ddf-1962]], I, no. 13, 31–32. [[w.ddf-1962]], I, no. 63, 193 (38 abstaining). To check: *American Foreign Policy: Current Documents, 1961*, 726–27; U.N. Doc. A/5070 (cited by FRUS 1961–63, XXI, doc. 54). [[w.ddf-1962]], I, no. 13, 31, lists the breakdown of the votes for it under the committee vote of Dec. 19.'
     src:
       c: a67034d9
       rows:
         - 'w.ddf-1962 I, no. 13, 31–32: 1'
         - 'w.ddf-1962 I, no. 13, 31: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d54: 3'
+        - 'w.ddf-1962 I, no. 63, 193: ?'
   - id: cal.1961-12-20.west-germany-2
     when: Dec. 20
     date: '1961-12-20'
@@ -10763,9 +11598,24 @@ entries:
     place: new-york
     thread: united-nations
     also: [congo]
-    c: The UN General Assembly authorizes U Thant to borrow 200 million dollars (res. 1739).
-    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 21 n.29. See Kennedy''s intention to take half (no. 3, 21 n.29). [[w.ddf-1962]], I, no. 190, 654 n.1 (the loan of 200 million dollars). Names: U Thant.'
+    c: 'The UN General Assembly authorizes U Thant to borrow 200 million dollars (res. 1739).{1} The initiative is American: bonds to cover the deficit and revive the Congo operation.{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 21 n.29. See Kennedy''s intention to take half (no. 3, 21 n.29). [[w.ddf-1962]], I, no. 190, 654 n.1 (the loan of 200 million dollars). [[w.ddf-1962]], I, no. 63, 195–96. Names: U Thant.'
+    src:
+      c: f1601c9e
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 3, 21 n.29: 1'
+        - 'w.ddf-1962 I, no. 190, 654 n.1: ?'
+        - 'w.ddf-1962 I, no. 63, 195–96: 2'
     tags: [name:u-thant]
+  - id: cal.1961-12-20.albania
+    when: Dec. 20
+    date: '1961-12-20'
+    place: bonn
+    thread: albania
+    also: [france]
+    c: 'Krapf records Froment-Meurice''s view for France: do not press aid on Albania, but if it asks, give it discreetly, without publicity.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 123 n.28. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Froment-Meurice, Krapf. Check: the place.'
+    tags: [name:froment-meurice-henri, name:krapf-franz]
   - id: cal.1961-12-20.testing
     when: Dec. 20
     date: '1961-12-20'
@@ -10776,6 +11626,18 @@ entries:
       - cal.1961-12-13.testing
     c: 'The General Assembly passes Resolution 1722 (XVI): an 18-member Disarmament Committee of Brazil, Bulgaria, Burma, Canada, Czechoslovakia, Ethiopia, France, India, Italy, Mexico, Nigeria, Poland, Romania, the Soviet Union, Sweden, the UAR, Britain and the United States, to report agreement on general and complete disarmament as soon as reached and, to the Disarmament Commission, progress by June 1, 1962.'
     n: '[FRUS 1961–63, VII, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v07/d103) (n.5). To check: *Documents on Disarmament, 1961*, 741–742 (cited there). See [[cal.1961-12-13.testing]].'
+  - id: cal.1961-12-20.testing-3
+    when: Dec. 20
+    date: '1961-12-20'
+    place: new-york
+    thread: testing
+    also: [united-nations, soviet-union]
+    follows:
+      - cal.1961-12-13.testing
+    c: The General Assembly accepts without a vote or objection, in resolution 1722, the American–Soviet agreement on the new committee of eighteen, adding Ethiopia, Burma, Brazil, India, Mexico, Nigeria, Sweden and the United Arab Republic, which is to meet at Geneva on Mar. 14.
+    n: '[[w.ddf-1962]], I, no. 16, 35. [[w.akten-zur-auswartigen-politik]], no. 61, 313 n.113. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Stevenson and Sorin on enlarging the disarmament committee, Dec. 13, 1961, Documents on Disarmament 1961, 722-728; General Assembly Resolution 1722, Dec. 20, 1961, United Nations Resolutions, Series I, vol. VIII, 239 f. (both cited by [[w.akten-zur-auswartigen-politik]], no. 61, 313 n.113). Check: the place.'
+    tags: [ok:fields-place]
+    aliases: [cal.1961-12-20.testing-2]
   - id: cal.1961-12-20.berlin-and-vienna
     when: Dec. 20
     date: '1961-12-20'
@@ -11081,6 +11943,21 @@ entries:
     c: 'Lemnitzer to Kennedy: the meeting the most useful of seven, above all the frank informal session, held since last December and again in April, likely to be the Committee''s main use; for the first time all Permanent Representatives sat with the Chiefs, he chairing since June after Mountbatten, Ruffner acting for the United States. The informal talk was on Berlin: the NATO and Soviet buildups, contingency planning and SACEUR''s nuclear capability. The Germans made three initiatives and proposed a study of biological and chemical warfare; expect them to press for full part in all NATO military activity.'
     n: '[FRUS 1961–63, XIII, doc. 121](https://history.state.gov/historicaldocuments/frus1961-63v13/d121). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-12-11.europe-and-the-alliance]]. Names: Lemnitzer, Kennedy, Mountbatten, Ruffner.'
     tags: [name:lemnitzer-lyman-l, name:kennedy-john-f, name:mountbatten-louis, name:ruffner-clark-l]
+  - id: cal.1961-12-20.europe-and-the-alliance-3
+    when: Dec. 20, 1961
+    date: '1961-12-20'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [east-germany]
+    c: The United States proposes in NATO that the allies stay away as far as they can from the Leipzig spring fair of Mar. 3–14, 1962.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 24, 148 n.5 (Walther, Drahtbericht Nr. 40, VS-Bd. 5049 (III A 6)). Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1961-12-20.morocco
+    when: Dec. 20
+    date: '1961-12-20'
+    place: rabat
+    thread: morocco
+    c: Staff of Morocco's Foreign Ministry join, against the government's express ban, a sympathy strike for the striking postal ministry; 68 are dismissed, most of the department heads among them, and the government uses the occasion to purge the ministry of left-leaning officials.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 142, 677 and n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the day of the dismissals, reported by the legation counselor Sanne on Dec. 29.'
   - id: cal.1961-12-20.european-community
     when: Dec. 20
     date: '1961-12-20'
@@ -11094,6 +11971,14 @@ entries:
     n: '[FRUS 1961–63, XIII, doc. 25](https://history.state.gov/historicaldocuments/frus1961-63v13/d25) (3:57 p.m.; drafted by Schaetzel). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-12-16.european-community]]. Names: Ball, Macmillan.'
     tags: [name:ball-george-w, name:macmillan-harold]
     time_zone: America/New_York
+  - id: cal.1961-12-20.european-community-3
+    when: Dec. 20
+    date: '1961-12-20'
+    place: paris
+    thread: european-community
+    also: [france]
+    c: Paris telegraphs several French missions about the ministers' conference of Dec. 15 on the political union.
+    n: '[[w.ddf-1962]], I, no. 17, 37 n.1. To check: [[w.ddf-1961]], II, no. 227 (cited by [[w.ddf-1962]], I, 37 n.1). Check: the content, which the volume gives only as the matter of the footnote.'
   - id: cal.1961-12-20.european-community-2
     when: Dec. 20
     date: '1961-12-20'
@@ -11222,6 +12107,104 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d175: 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d180: 7'
     tags: [name:gullion-edmund-a, name:tshombe-moise, a:place:kitona, name:adoula-cyrille, name:bunche-ralph-j]
+    conflict:
+      - field: c
+        ours: Kitona. Tshombe accepts the central government, Gullion mediating. Eight points agreed with Adoula, by Tshombe's letter to Bunche, settle the Loi Fondamentale, the Congo's unity and Katanga's part in constitution-making and Parliament, keep the gendarmerie under the President of the Republic and commit Tshombe on the UN resolutions. Repudiated within weeks. Check the repudiation. Tshombe undertakes to return his representatives to the Léopoldville parliament on Dec. 27 and join a constitutional review commission on Jan. 3.
+        theirs: Kitona. Tshombe accepts the central government, Gullion mediating. Repudiated within weeks. Check the repudiation. He recognizes the basic law of May 19, 1960, the Congo's indivisibility, Kasavubu and the central government's authority, puts the gendarmerie under Kasavubu, and undertakes to carry out U.N. resolutions and help draft a new constitution.
+        base: Kitona. Tshombe accepts the central government, Gullion mediating. Repudiated within weeks. Check the repudiation.
+        from: git merge lists/cal/196112.yaml
+      - field: cuts
+        ours:
+          -
+            - 7
+            - '4'
+          -
+            - 66
+            - '5'
+          -
+            - 334
+            - '6'
+          -
+            - 359
+            - '2'
+          -
+            - 382
+            - '3'
+          -
+            - 528
+            - '7'
+        theirs:
+          -
+            - 7
+            - '4'
+          -
+            - 66
+            - '5'
+          -
+            - 91
+            - '2'
+          -
+            - 114
+            - '3'
+          -
+            - 353
+            - '6'
+        base:
+          -
+            - 7
+            - '4'
+          -
+            - 66
+            - '5'
+          -
+            - 91
+            - '2'
+          -
+            - 114
+            - '3'
+        from: git merge lists/cal/196112.yaml
+      - field: n
+        ours: '[FRUS 1961–63, XX, doc. 180 (para. 2)](https://history.state.gov/historicaldocuments/frus1961-63v20/d180). [FRUS 1961–63, XX, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v20/d175). [FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
+        theirs: '[FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23); [[w.ddf-1962]], I, no. 43, 121 n.2 (the date). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). [[w.akten-zur-auswartigen-politik]], no. 61, 294–295 n.30. Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. Check: DDF dates the Kitona agreement Dec. 20 (I, 121 n.2). To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
+        base: '[FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: f49a868a
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
+            - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
+            - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
+            - 'w.ddf-1962 I, 225 n.3: 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d175: 6'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d180: 7'
+        theirs:
+          c: ee4a6f86
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
+            - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
+            - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
+            - 'w.ddf-1962 I, 225 n.3: 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+            - 'w.ddf-1962 I, no. 43, 121 n.2: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 294–295 n.30: 6'
+            - 'w.akten-zur-auswartigen-politik no. 61, 294–295 n.30: 4, 5, 2, 3, 6'
+        base:
+          c: 234b4f1b
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
+            - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
+            - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
+            - 'w.ddf-1962 I, 225 n.3: 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-21.europe-and-the-alliance
     when: Dec. 21–22
     date: '1961-12-21'
@@ -11245,6 +12228,51 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:de-gaulle-charles, a:place:bermuda, a:place:berlin, a:polity:uk, name:thompson-llewellyn-e, name:roberts-frank-l]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIII, doc. 387 (para. 3)](https://history.state.gov/historicaldocuments/frus1961-63v13/d387). [FRUS 1961–63, XXIII, doc. 214](https://history.state.gov/historicaldocuments/frus1961-63v23/d214). [FRUS 1961–63, VII, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v07/d95) n.3. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts, Kennedy.'
+        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). [[w.akten-zur-auswartigen-politik]], no. 61, 290 n.8. To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
+        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: f3f89380
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
+        theirs:
+          c: bebb526a
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
+        base:
+          c: bebb526a
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+        from: git merge lists/cal/196112.yaml
     short: Bermuda
   - id: cal.1961-12-21.robert-kennedy
     when: Dec. 21
@@ -11438,6 +12466,24 @@ entries:
     c: 'Senghor answers de Gaulle: a conference of France and the French-speaking African states to study new political ties after the Community is reshaped. His is the only suggestion so far.'
     n: '[[w.ddf-1962]], I, no. 98, 315. Made public: [[w.ddf-1962]] (1998). Names: Senghor, de Gaulle.'
     tags: [name:senghor-leopold-sedar, name:de-gaulle-charles]
+  - id: cal.1961-12-21.france
+    when: Dec. 21
+    date: '1961-12-21'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    c: 'Messmer''s visit to Bonn is put off: weather keeps his plane from landing.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 30–31 n.18. Names: Messmer. Check: the place.'
+    tags: [name:messmer-pierre-a]
+  - id: cal.1961-12-21.britain
+    when: Dec. 21
+    date: '1961-12-21'
+    place: london
+    thread: britain
+    also: [west-germany]
+    c: 'Caspari reports on four November by-elections: the Conservatives lost most votes, but Labour suffered a nearly heavier setback, losing part of its core vote in three seats to the Liberals or abstention.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 315 n.120. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Caspari''s Schriftbericht, London, Dec. 21, 1961, on the November by-elections, B 31 (Referat 304), Bd. 210 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 315 n.120). Names: Caspari.'
+    tags: [name:fritz-caspari]
   - id: cal.1961-12-21.congo-2
     when: Dec. 21
     date: '1961-12-21'
@@ -11649,6 +12695,22 @@ entries:
     c: 'Bermuda, on the Common Market, briefly: Macmillan says agriculture is the chief difficulty and the outcome cannot be predicted; with every problem solved, signature not before a year.'
     n: '[FRUS 1961–63, XIII, doc. 387](https://history.state.gov/historicaldocuments/frus1961-63v13/d387) (para. 3). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-12-21.europe-and-the-alliance]]. Names: Macmillan.'
     tags: [name:macmillan-harold, ok:fields-place]
+  - id: cal.1961-12-21.european-community-2
+    when: Dec. 21
+    date: '1961-12-21'
+    thread: european-community
+    also: [austria]
+    c: Erhard, acting President of the EEC Council, writes to Austria's Foreign Minister Kreisky and to Wahlen, head of the Swiss Federal Political Department, on their countries' applications for association; the Council does no more than acknowledge them.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 136, 647 and n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erhard, Kreisky, Wahlen. Check: the year of Erhard''s letter to Wahlen, which the note prints as 1962, plainly for 1961.'
+    tags: [name:erhard-ludwig, name:kreisky-bruno, name:friedrich-traugott-wahlen]
+  - id: cal.1961-12-21.oil
+    when: Dec. 21
+    date: '1961-12-21'
+    thread: oil
+    also: [west-germany, soviet-union]
+    c: Coblentz reports in the New York Herald Tribune talks between Soviet agencies, the Banque Commerciale pour l'Europe du Nord of Paris and the Garant insurance company of Vienna on a "mammoth" Russian oil refinery in Bavaria of 6.5 million tonnes a year, 51 per cent Soviet and 49 per cent German.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 199, 906 n.7. Made public: "Soviets Plan Big Refinery in Bavaria", *New York Herald Tribune*, Dec. 21, 1961. To check: that article, 11 (cited by AAPD, no. 199, 906 n.7). Names: Coblentz.'
+    tags: [ok:fields-place, name:gaston-coblentz]
   - id: cal.1961-12-21.laos
     when: Dec. 21
     date: '1961-12-21'
@@ -12066,6 +13128,57 @@ entries:
     c: Macmillan answers Khrushchev's letter of Dec. 13; by Kroll's account Macmillan told Bonn of the answer only after it had reached Khrushchev.
     n: '[[w.akten-zur-auswartigen-politik]], no. 64, 340 and n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Macmillan, *End*, 148–51 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 340 n.18). Names: Macmillan, Khrushchev, Kroll.'
     tags: [name:macmillan-harold, name:khrushchev-nikita-s, name:kroll-hans-s]
+  - id: cal.1961-12-22.europe-and-the-alliance
+    when: Dec. 22
+    date: '1961-12-22'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: 'Becker at the Foreign Office: Strauss''s November talks with McNamara centered on arms purchases, the exchange offset, the Starfighter and atomic weapons; Germany will buy no more delivery weapons without knowing how it stands with warheads, and positions have come nearer. The United States meant to make NATO the fourth atomic power, how being still unclear. Gilpatric has answered Strauss''s Oct. 31 letter, accepting it in essentials.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 36–37 nn.46, 49. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Becker, Gilpatric, McNamara, Strauss. Check: the place.'
+    tags: [name:herbert-becker, name:strauss-franz-josef, name:mcnamara-robert-s, name:gilpatric-roswell-l]
+  - id: cal.1961-12-22.west-germany
+    when: Dec. 22
+    date: '1961-12-22'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union, oil]
+    c: The Chancellery's state secretary writes the Foreign Office that Adenauer wishes to be informed about the Soviet pipeline system, its weight, and the NATO talks on a pipe embargo; Osterheld passes the wish to Simon.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 7, 52 and n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Osterheld, Simon. Check: the place.'
+    tags: [name:adenauer-konrad, name:osterheld-horst, name:klaus-simon]
+  - id: cal.1961-12-22.berlin-and-vienna-4
+    when: Dec. 22
+    date: '1961-12-22'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, testing]
+    c: 'Carstens to the Washington embassy: the American disarmament experts see the arms-control proposals for a Berlin settlement too theoretically and heed political problems too little; if carried out, the proposals would inevitably lead to limited zones, whose dangers Bonn has stressed for years.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 8, 55 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
+    tags: [name:carstens-karl]
+  - id: cal.1961-12-22.syria
+    when: Dec. 22
+    date: '1961-12-22'
+    thread: syria
+    c: Dawalibi takes office as Syria's prime minister.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 48, 245 n.6. Names: Dawalibi.'
+    tags: [name:marouf-dawalibi]
+  - id: cal.1961-12-22.africa
+    when: Dec. 22
+    date: '1961-12-22'
+    place: paris
+    thread: africa
+    also: [france, united-nations]
+    c: A third note of the Directorate on the European presence at the Economic Commission for Africa.
+    n: '[[w.ddf-1962]], I, no. 43, 115 n.3. Made public: [[w.ddf-1962]] (1998). To check: note of Dec. 22, 1961 (cited by [[w.ddf-1962]], I, 115 n.3). Check: the place.'
+  - id: cal.1961-12-15.european-community-3
+    when: By Dec. 22
+    date: '1961-12-22'
+    place: brussels
+    thread: european-community
+    also: [sweden, austria, switzerland]
+    c: Erhard, president of the Community's Council, answers for the Six the requests of Austria, Sweden and Switzerland for association.
+    n: '[[w.ddf-1962]], I, no. 89, 255 n.5. Made public: [[w.ddf-1962]] (1998). To check: note no. 229/CE, Dec. 22, 1961 (cited by [[w.ddf-1962]], I, 255 n.5). See [[cal.1961-12-12.european-community]]; [[cal.1961-12-12.sweden]]; [[cal.1961-12-15.european-community-2]]. Names: Erhard. Check: the day.'
+    tags: [name:erhard-ludwig]
   - id: cal.1961-12-23.china-leadership
     when: Dec. 23
     date: '1961-12-23'
@@ -12195,6 +13308,15 @@ entries:
     c: Adenauer writes Stikker asking him to visit.
     n: '[[w.akten-zur-auswartigen-politik]], no. 11, 71 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Stikker.'
     tags: [name:adenauer-konrad, name:stikker-dirk-u]
+  - id: cal.1961-12-23.testing
+    when: Dec. 23
+    date: '1961-12-23'
+    place: bonn
+    thread: testing
+    also: [west-germany]
+    c: Strauss writes that he views the American proposal for military missions favorably, but wants the missions at the Allied headquarters in Germany to continue if it is carried out.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 8, 55 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Strauss. Check: the place.'
+    tags: [name:strauss-franz-josef]
   - id: cal.1961-12-23.congo
     when: Dec. 23
     date: '1961-12-23'
@@ -12751,6 +13873,14 @@ entries:
     c: 'Moscow, a conference on ideological problems: Ilyichev''s report stresses Marxist-Leninist education against bourgeois ideology and the 22nd Congress as opening the way to communism, coexistence of states not meaning coexistence of ideologies; no blows at Marxism-Leninism under cover of fighting the cult''s consequences, no anti-Leninist trends back in the press. Khrushchev does not speak; Ponomarev''s very full report on the quarrel with Peking, which he seems to have given there, is not mentioned in the press; no resolution is published.'
     n: '[[w.ddf-1962]], I, no. 8, 16–17. Names: Ilyichev, Khrushchev, Ponomarev. [[w.ddf-1962]], I, no. 8, 16, says Ponomarev seems indeed to have given the report.'
     tags: [name:ilyichev, name:khrushchev-nikita-s, name:ponomarev-boris-n]
+  - id: cal.1961-12-25.vatican
+    when: Dec. 25, 1961
+    date: '1961-12-25'
+    place: vatican-city
+    thread: vatican
+    c: John XXIII formally announces the Second Vatican Council for the coming year by the constitution Humanae salutis.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 31, 181 n.21 (Acta Apostolicae Sedis, LIV, 5–13). Names: John XXIII.'
+    tags: [name:john-xxiii]
   - id: cal.1961-12-25.west-new-guinea
     when: Dec. 25
     date: '1961-12-25'
@@ -12937,8 +14067,13 @@ entries:
     place: cairo
     thread: egypt
     also: [soviet-union, czechoslovakia]
-    c: The Egyptian press announces that the Soviet Union and Czechoslovakia have just delivered naval units to Egypt, during Admiral Gorshkov's visit; Nasser is thought to hope for Soviet help in speeding the Aswan dam, almost at a standstill.
-    n: '[[w.ddf-1962]], I, no. 11, 25 n.1. Names: Gorshkov, Nasser.'
+    c: The Egyptian press announces that the Soviet Union and Czechoslovakia have just delivered naval units to Egypt, during Admiral Gorshkov's visit; Nasser is thought to hope for Soviet help in speeding the Aswan dam, almost at a standstill.{1} Gorshkov brings two destroyers, a submarine and several fast boats as a first gift of a new Soviet friendship offensive, Weber reports.{2}
+    n: '[[w.ddf-1962]], I, no. 11, 25 n.1. [[w.akten-zur-auswartigen-politik]], no. 158, 754 n.8. Names: Gorshkov, Nasser.'
+    src:
+      c: 3f49ff2f
+      rows:
+        - 'w.ddf-1962 I, no. 11, 25 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 158, 754 n.8: 2'
     tags: [name:gorshkov, name:nasser-gamal-abdel]
   - id: cal.1961-12-26.berlin-and-vienna
     when: Dec. 26
@@ -12956,7 +14091,7 @@ entries:
     thread: space
     also: [united-nations]
     c: The General Assembly unanimously adopts an amended version of the U.S. outer-space resolution as 1721 B (XVI).
-    n: '[FRUS 1961–63, XXV, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v25/d186) (n.4). Check: the date and the resolution''s letter, from the footnote.'
+    n: '[FRUS 1961–63, XXV, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v25/d186) (n.4). [[w.ddf-1962]], I, no. 63, 194 (the committee on the peaceful uses of outer space set up). Check: the date and the resolution''s letter, from the footnote.'
   - id: cal.1961-12-26.china
     when: Dec. 26
     date: '1961-12-26'
@@ -12964,6 +14099,13 @@ entries:
     thread: china
     c: State merges its offices of Chinese and Northeast Asian Affairs into an Office of East Asian Affairs, with sections for Japan, Korea, the Republic of China, and mainland China with Hong Kong and Macau.
     n: '[FRUS 1961–63, XXII, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v22/d76) (n.1). See [[cal.1961-10-26.china]].'
+  - id: cal.1961-12-26.albania
+    when: Dec. 26
+    date: '1961-12-26'
+    thread: albania
+    also: [china]
+    c: Albania and China conclude agreements on economic cooperation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 125 n.33.'
   - id: cal.1961-12-26.israel
     when: Dec. 26
     date: '1961-12-26'
@@ -13181,7 +14323,7 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, west-germany]
     c: 'Moscow. Ilyichev, director of German affairs at the Soviet Foreign Ministry, hands Kroll a long memorandum, by his word Khrushchev''s personal views. Parts: the opening, West''s designs, unity, Berlin, terms. By Kroll''s report it is given on Khrushchev''s personal instruction: 22 pages on the world situation, undated, unsigned and unaddressed, said to be for Kroll alone, to use as he likes.'
-    n: '[[w.ddf-1962]], I, no. 24, 52–53; [[w.akten-zur-auswartigen-politik]], no. 11, 73–74 and n.25 (Kroll''s report of Dec. 28, n.25; Adenauer''s account to Macmillan, 73). [[w.ddf-1962]], I, no. 55, 158 n.1; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.4, 374 n.14 (Bonn''s answer of Feb. 21). Printed: *La Documentation française*, Articles et documents, no. 01199, Feb. 1, 1962. [[w.akten-zur-auswartigen-politik]], no. 108, 534 n.7. [[w.ddf-1962]], II, no. 4, 31 n.1. Made public: *La Documentation française* (1962). To check: Washington telegrams 437–444 and 445–450, Jan. 18, and dispatch 187/EU, Jan. 23, 1962 (cited by [[w.ddf-1962]], I, no. 19, 44 n.2). See [[cal.1962-02-21.berlin-and-vienna]]. Names: Kroll, Khrushchev, Ilyichev.'
+    n: '[[w.ddf-1962]], I, no. 24, 52–53; [[w.akten-zur-auswartigen-politik]], no. 11, 73–74 and n.25 (Kroll''s report of Dec. 28, n.25; Adenauer''s account to Macmillan, 73). [[w.ddf-1962]], I, no. 55, 158 n.1; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.4, 374 n.14 (Bonn''s answer of Feb. 21). Printed: *La Documentation française*, Articles et documents, no. 01199, Feb. 1, 1962. [[w.akten-zur-auswartigen-politik]], no. 108, 534 n.7. [[w.ddf-1962]], II, no. 4, 31 n.1. [[w.ddf-1962]], I, no. 25, 57–58 (the last of the talks going since October 1960). Made public: *La Documentation française* (1962). To check: Washington telegrams 437–444 and 445–450, Jan. 18, and dispatch 187/EU, Jan. 23, 1962 (cited by [[w.ddf-1962]], I, no. 19, 44 n.2). See [[cal.1962-02-21.berlin-and-vienna]]. Names: Kroll, Khrushchev, Ilyichev.'
     gloss: 'Kroll, later: Khrushchev meant the paper as a working basis for their next talk and for Kroll alone, but Kroll took it for an official memorandum and sent it to Bonn (quoted at [[w.akten-zur-auswartigen-politik]], no. 2, 11 n.2, from the Lebenserinnerungen, 537 f.).'
     tags: [name:kroll-hans-s, name:khrushchev-nikita-s, name:ivan-i-ilyichev]
     aliases: [cal.1961-12-27.berlin-and-vienna-7, cal.1961-12-27.west-germany, cal.1961-12-27.berlin-and-vienna-9]
@@ -13193,7 +14335,7 @@ entries:
     also: [west-germany, france]
     part_of: cal.1961-12-27.berlin-and-vienna
     c: 'The memorandum: the Western powers want no accord on disarmament or a peace treaty, keeping tension to hold their allies; France means to hold control over the Federal Republic, Britain and the United States to weaken a competitor by arms spending, Eisenhower''s testimony invoked. NATO membership deepens Germany''s division; absorbing the GDR is as unreal as liquidating socialism by force; the economies are complementary.{1} France, it says, would also find in the Federal Republic a partner to strengthen it against the Anglo-Saxons. NATO gave Germany a strong army that some there prize, but by joining it and turning from disarmament Bonn raises the danger of war, which a mere accident could set off; it should turn to disarmament and better relations with the East.{2}'
-    n: '[[w.ddf-1962]], I, no. 24, 53–54. [[w.ddf-1962]], I, no. 24, 53–54. Made public: [[w.ddf-1962]] (1998). Names: Eisenhower.'
+    n: '[[w.ddf-1962]], I, no. 24, 53–54. Made public: [[w.ddf-1962]] (1998). Names: Eisenhower.'
     src:
       c: bc0655d4
       rows:
@@ -13207,7 +14349,7 @@ entries:
     also: [west-germany, soviet-union]
     part_of: cal.1961-12-27.berlin-and-vienna
     c: 'The memorandum: the essential is a peace treaty, a final German renunciation of atomic arms and an understanding of Bonn with the USSR and the socialist states; the Republic may stay in NATO if it wishes. The USSR will not meddle in the GDR''s internal affairs, the answer to Bonn''s asking its help for East Germans; on reunification, Bonn should apply to the GDR.{1} The Warsaw bloc would be no weaker for that; the USSR would accept whatever the two German states agree on reunification, but, Dejean observes, no link is drawn between neutrality, disarmament and reunification.{2}'
-    n: '[[w.ddf-1962]], I, no. 24, 54. [[w.ddf-1962]], I, no. 24, 54. Made public: [[w.ddf-1962]] (1998).'
+    n: '[[w.ddf-1962]], I, no. 24, 54. Made public: [[w.ddf-1962]] (1998).'
     src:
       c: 6dc332ed
       rows:
@@ -13239,7 +14381,7 @@ entries:
     also: [west-germany, soviet-union]
     part_of: cal.1961-12-27.berlin-and-vienna
     c: 'The memorandum''s close: German interest requires normal relations and mutual understanding with the USSR, needed even if a treaty is signed with the GDR alone, on peace and security in Europe; a path by stages if quick progress fails. Borders and nuclear arms are not named outright. For reorientation it offers no war danger, better relations and unlimited trade.{1} An understanding acceptable to both, minding other states'' interests, should precede or accompany any treaty, and peace turns largely on German–Soviet relations. To Moscow, Dejean writes, a settled territorial status and limits on German arms are the treaty''s essentials and the preconditions of the understanding.{2} The memorandum ends by saying the USSR does not think of war.{3}'
-    n: '[[w.ddf-1962]], I, no. 24, 55–56. [[w.ddf-1962]], I, no. 24, 55–56. [[w.ddf-1962]], I, no. 19, 44 n.2. Made public: [[w.ddf-1962]] (1998).'
+    n: '[[w.ddf-1962]], I, no. 24, 55–56. [[w.ddf-1962]], I, no. 19, 44 n.2. Made public: [[w.ddf-1962]] (1998).'
     src:
       c: 236d8feb
       rows:
@@ -13262,6 +14404,17 @@ entries:
     c: 'Lahr to the Embassy at Washington: the West must stress the Four Powers'' "understanding"; how it is imposed on the zone is the Soviets'' affair, and nothing may read as if the West would simply accept a separate treaty. The board of the access authority should not be raised.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 5, 47–48 nn.4, 7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr.'
     tags: [name:lahr-rolf]
+  - id: cal.1961-12-27.tunisia
+    when: Dec. 27–28
+    date: '1961-12-27'
+    place: rome
+    thread: tunisia
+    also: [france]
+    follows:
+      - cal.1961-12-07.tunisia
+    c: 'Rome, second phase (Dec. 27–28): little further study of the questions open, the Tunisian delegation, after a Council of Ministers held at Tunis on the morning of the 28th, insisting that the negotiation be raised to ministerial level.'
+    n: '[[w.ddf-1962]], I, no. 9, 19–20; [[w.ddf-1962]], I, no. 7, 13 n.1. Made public: [[w.ddf-1962]] (1998). Names: Guiringaud, Sahbani.'
+    tags: [name:guiringaud-louis-de, name:taieb-sahbani, ok:fields-time]
   - id: cal.1961-12-27.testing
     when: Dec. 27
     date: '1961-12-27'
@@ -13270,6 +14423,47 @@ entries:
     c: 'Kaysen, in a memorandum on Brown''s case: postponing atmospheric tests gives up an unknown but not very large part of the margin over the minimum surviving deterrent, the military weight of which is small while the right margin is in doubt.'
     n: '[FRUS 1961–63, VII, doc. 109](https://history.state.gov/historicaldocuments/frus1961-63v07/d109) (n.2). Made public: FRUS 1961–63, VII (1995). To check: National Security Files, Nuclear Weapons Tests, 12/21/61–1/8/62, Kennedy Library, Kaysen memorandum, Dec. 27, 1961 (cited by FRUS 1961–63, VII, doc. 109 n.2). Names: Kaysen, Brown. Check: the place.'
     tags: [name:kaysen-carl, name:brown-harold]
+  - id: cal.1961-12-27.testing-2
+    when: Dec. 27
+    date: '1961-12-27'
+    place: paris
+    thread: testing
+    also: [france]
+    c: 'The French Foreign Ministry sets out to the Washington embassy France''s reservations on the Eighteen-Nation Committee: it counsels prudence and fears large majorities on the use of the nuclear weapon, the denuclearization of Africa, a moratorium on nuclear tests, even partial measures of disarmament and proposals for general disarmament in Central Europe; the committee''s first task should be to define the general principles of control.'
+    n: '[[w.ddf-1962]], I, no. 16, 36 n.1. Made public: [[w.ddf-1962]] (1998). To check: Paris to Washington, telegrams 21352–21356, Dec. 27, 1961 (cited by [[w.ddf-1962]], I, 36 n.1).'
+  - id: cal.1961-12-27.jewish-diaspora
+    when: Dec. 27, 1961
+    date: '1961-12-27'
+    place: bonn
+    thread: jewish-diaspora
+    also: [west-germany]
+    c: Katzenstein, the Claims Conference's representative in West Germany, sends Born a paper of 52 proposals for the planned final restitution law.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 31, 178 n.11 (B 81 (Referat V 2), Bd. 313). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Katzenstein, Born. Check: the place.'
+    tags: [name:ernst-katzenstein, name:karl-hans-born]
+  - id: cal.1961-12-27.turkey
+    when: Dec. 27
+    date: '1961-12-27'
+    thread: turkey
+    also: [soviet-union]
+    c: Ryzhov talks with Inönü, and is said to offer a Soviet economic aid of $500 million; Turkey says no official offer was made.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 40, 213–14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ryzhov, Inönü.'
+    tags: [name:ryzhov, name:inonu-ismet]
+  - id: cal.1961-12-27.east-germany
+    when: Dec. 27
+    date: '1961-12-27'
+    place: east-berlin
+    thread: east-germany
+    c: East Germany's draft law on customs is put forward.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 291 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Balkow, Minister of Foreign Trade, on the draft customs law, Volkskammer, Jan. 24, 1962, DzD IV/8, 66-69 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 291 n.12). Check: the place.'
+  - id: cal.1961-12-27.iraq
+    when: Dec. 27
+    date: '1961-12-27'
+    place: baghdad
+    thread: iraq
+    also: [middle-east-kuwait]
+    c: Jawad states, as Bargen relays it, that some states with diplomatic missions in exchange with Iraq now tend to open relations with "the so-called state of Kuwait"; the act denies Iraqi rights and damages vital interests, and Iraq will have to review its relations with every state that takes up relations with Kuwait.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 226, 1018 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 396, B 12 (708), vol. 1093 (cited by [[w.akten-zur-auswartigen-politik]], 1018 n.7). Names: Jawad, Bargen. Check: the day of the statement.'
+    tags: [name:jawad-hashim, name:werner-von-bargen]
   - id: cal.1961-12-27.vietnam
     when: Dec. 27
     date: '1961-12-27'
@@ -14099,6 +15293,47 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
         - 'w.gaulle-discours-et-messages-3 397–99: 2'
     tags: [name:de-gaulle-charles]
+    conflict:
+      - field: c
+        ours: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French. France, by the institutions, has had one government nearly four years, against twenty-two cabinets in the eleven years before; strikes fell from 7 million working days a year to 1 million; the external balance has been in surplus since 1959; the country has found its balance and will keep it.
+        theirs: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French. Two divisions and several air units are soon to come home from Algeria.
+        base: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.
+        from: git merge lists/cal/196112.yaml
+      - field: cuts
+        ours:
+          -
+            - 149
+            - '1'
+          -
+            - 443
+            - '2'
+        theirs:
+          -
+            - 149
+            - '1'
+          -
+            - 221
+            - '2'
+        base: null
+        from: git merge lists/cal/196112.yaml
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.gaulle-discours-et-messages-3]], 397–99. Names: de Gaulle.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.akten-zur-auswartigen-politik]], no. 61, 308 n.89. Names: de Gaulle.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology). Names: de Gaulle.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: 5a697c7d
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+            - 'w.gaulle-discours-et-messages-3 397–99: 2'
+        theirs:
+          c: 0ce27007
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 308 n.89: 2'
+        base: null
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-29.europe-and-the-alliance
     when: Dec. 29
     date: '1961-12-29'
@@ -14108,6 +15343,32 @@ entries:
     c: 'Walther traces the American stand on MRBMs to fear that arming the shield widely would harm a negotiated Berlin settlement, and to Kennedy''s strategic concept being still unsettled: his advisers, McNamara, the Joint Chiefs and State differ, and he has not decided.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 29, 166 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, report on the American position on MRBMs, Dec. 29, 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 29, 166 n.9). Names: Walther, Kennedy, McNamara.'
     tags: [name:gebhard-von-walther, name:kennedy-john-f, name:mcnamara-robert-s]
+  - id: cal.1961-12-29.pakistan
+    when: Dec. 29, 1961
+    date: '1961-12-29'
+    place: bonn
+    thread: pakistan
+    also: [west-germany, foreign-aid]
+    c: Allardt argues for a further pledge of at least $75 million at the consortium. The departmental and section heads of Economics and Finance largely approve the Foreign Office's proposals; State Secretaries Hettlage (Finance), for the limited means, and Westrick (Economics), to keep the German pledge small so that the others, Britain above all, give more, do not.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 20, 136 n.7 (Allardt, memorandum, Dec. 29, 1961, B 61 (Referat 411), Bd. 216). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt, Hettlage, Westrick. Check: the place.'
+    tags: [name:helmut-allardt, name:hettlage, name:westrick-ludger]
+  - id: cal.1961-12-29.israel
+    when: Dec. 29, 1961
+    date: '1961-12-29'
+    place: jerusalem
+    thread: israel
+    also: [west-germany]
+    c: Ben Gurion writes Adenauer on the world situation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 37, 206 n.2 (VS-Bd. 4 (Büro Staatssekretär)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ben Gurion, Adenauer. Check: the place.'
+    tags: [name:ben-gurion-david, name:adenauer-konrad]
+  - id: cal.1961-12-29.dahomey
+    when: Dec. 29
+    date: '1961-12-29'
+    thread: dahomey
+    also: [togo, africa]
+    c: Maga pays a lightning visit to Olympio in Togo, on the eve of the Lagos conference.
+    n: '[[w.ddf-1962]], I, no. 43, 118 n.1. Names: Maga, Olympio. Check: the conference met Jan. 25–30.'
+    tags: [name:maga-hubert, name:olympio-sylvanus, ok:fields-place]
   - id: cal.1961-12-29.congo
     when: Dec. 29
     date: '1961-12-29'
@@ -14415,6 +15676,38 @@ entries:
     c: 'McGeorge Bundy sends Kennedy Schlesinger''s "really powerful paper" for a last effort to avoid atmospheric testing, announcing none unless the Soviets test in the air again: Kennedy should hear a better case against testing than from advisers nearly all for it; if he cares enough, he can carry Congress and the country, and Bundy believes it safe. Parts: the weighing and the covering note; April 1 and a meeting.'
     n: '[FRUS 1961–63, VII, doc. 114](https://history.state.gov/historicaldocuments/frus1961-63v07/d114) ("President saw" in hand; n.0, the covering note to Clifton). [FRUS 1961–63, V, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v05/d139) (editorial note). Made public: FRUS 1961–63, VII (1995). Names: McGeorge Bundy, Kennedy, Schlesinger.'
     tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:schlesinger-arthur-m-jr]
+  - id: cal.1961-12-30.testing-4
+    when: Dec. 30
+    date: '1961-12-30'
+    place: washington
+    thread: testing
+    also: [france, soviet-union]
+    c: The French embassy at Washington reports that the Soviets have fixed Mar. 14, 1962, for the opening of the committee's work; France's reaction is awaited.
+    n: '[[w.ddf-1962]], I, no. 16, 36 n.1. Made public: [[w.ddf-1962]] (1998). To check: Washington telegram 7128, Dec. 30, 1961 (cited by [[w.ddf-1962]], I, 36 n.1).'
+  - id: cal.1961-12-30.european-community
+    when: Dec. 30, 1961
+    date: '1961-12-30'
+    place: brussels
+    thread: european-community
+    also: [france]
+    c: France rejects a decision on the second stage until the agricultural market regulations before the Council are adopted; the Council decides to go on negotiating from Jan. 4 to Jan. 17 at the latest, until the regulations are adopted, and then to decide on the transition. Harkort reports it from Brussels.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 21, 137–38 n.2 (Harkort, Drahtbericht Nr. 1193, Dec. 30, 1961, B 20-200, Bd. 538). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Harkort.'
+    tags: [name:gunther-harkort]
+  - id: cal.1961-12-30.cameroon
+    when: Dec. 30
+    date: '1961-12-30'
+    thread: cameroon
+    also: [africa]
+    c: 'West Cameroon votes: Foncha and the reunification camp are strengthened, sanctioning Ahidjo''s attachment policy, as Limairac reads it.'
+    n: '[[w.ddf-1962]], I, no. 43, 112. Names: Foncha, Ahidjo, Limairac.'
+    tags: [name:john-ngu-foncha, name:ahmadou-ahidjo, name:hubert-de-limairac]
+  - id: cal.1961-12-30.italy
+    when: Dec. 30
+    date: '1961-12-30'
+    thread: italy
+    also: [libya, oil]
+    c: The *Süddeutsche Zeitung* reports the state oil group ENI building a European distribution network; ENI is also prospecting for oil in Libya, Morocco and Tunisia.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 317 n.128. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "ENI baut ein europäisches Vertriebsnetz auf", Süddeutsche Zeitung, Dec. 30/31, 1961/Jan. 1, 1962, 28 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 317 n.128).'
   - id: cal.1961-12-30.philippines
     when: Dec. 30
     date: '1961-12-30'
@@ -14610,7 +15903,7 @@ entries:
     date: '1961-12-31'
     thread: middle-east
     c: Lebanon. The Syrian National Party and a few junior officers attempt a coup at dawn; the army puts it down. Chehab suspects the Western powers, Britain most.
-    n: 'FRUS 1961–63, XVII, doc. [158](https://history.state.gov/historicaldocuments/frus1961-63v17/d158). To check: [[w.hudson-precarious-republic]]. Names: Chehab.'
+    n: 'FRUS 1961–63, XVII, doc. [158](https://history.state.gov/historicaldocuments/frus1961-63v17/d158). [[w.ddf-1962]], I, no. 30, 72 and n.3 (the Fertile Crescent attempt, limited to Beirut, organized by the Syrian Popular Party). To check: [[w.hudson-precarious-republic]]. Names: Chehab.'
     tags: [name:chehab-fuad, a:polity:lb, a:polity:uk]
     time_range:
       - 1961-12-31T02:00Z
@@ -15602,7 +16895,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1961–63, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1961-63v14/d250) (telegram 3655 to Paris, Jan. 1, 1962, eyes only for the Ambassador, the letter to be dated Dec. 31; drafted by Bundy and Beigel, approved by Rusk; Department of State, Central Files, 762.0221/1-162). [[w.ddf-1962]], I, no. 10, 20 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 267 n.12 (the exchange of letters). [[w.ddf-1962]], I, no. 137, 446 n.1. Made public: FRUS 1961–63, XIV (1993). De Gaulle''s reply: [[cal.1962-01-11.europe-and-the-alliance-france]]. Names: Kennedy, de Gaulle, Macmillan, Adenauer, Dillon, Harriman, Bundy, Rusk. Check: the day of delivery.'
+    n: '[FRUS 1961–63, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1961-63v14/d250) (telegram 3655 to Paris, Jan. 1, 1962, eyes only for the Ambassador, the letter to be dated Dec. 31; drafted by Bundy and Beigel, approved by Rusk; Department of State, Central Files, 762.0221/1-162). [[w.ddf-1962]], I, no. 10, 20 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 267 n.12 (the exchange of letters). [[w.ddf-1962]], I, no. 137, 446 n.1. [[w.akten-zur-auswartigen-politik]], no. 61, 308 n.86. Made public: FRUS 1961–63, XIV (1993). De Gaulle''s reply: [[cal.1962-01-11.europe-and-the-alliance-france]]. Names: Kennedy, de Gaulle, Macmillan, Adenauer, Dillon, Harriman, Bundy, Rusk. Check: the day of delivery.'
     src:
       c: 79cd9ae9
       rows:
@@ -15610,6 +16903,7 @@ entries:
         - 'w.ddf-1962 I, no. 10, 20 n.1: 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 55, 267 n.12: ?'
         - 'w.ddf-1962 I, no. 137, 446 n.1: 2'
+        - 'w.akten-zur-auswartigen-politik no. 61, 308 n.86: 2, 3'
     tags: [name:kennedy-john-f, name:de-gaulle-charles, name:macmillan-harold, name:adenauer-konrad, name:dillon-c-douglas, name:harriman-w-averell, name:bundy-mcgeorge, name:rusk-dean, ok:fields-place, a:place:berlin, a:polity:fr, a:polity:us, a:polity:la, a:polity:dz]
   - id: cal.1961-12-31.europe-and-the-alliance
     when: By Dec. 31
@@ -15714,9 +17008,14 @@ entries:
     date: 1961-12
     thread: guinea
     also: [soviet-union]
-    c: Guinea's secretary of state for foreign affairs is sent to Moscow to ask that the Guinean students in the Soviet Union be sent home at once.
-    n: '[[w.ddf-1962]], I, no. 11, 25 n.3. Check: the day. See [[cal.1961-12-13.africa]].'
-    tags: [ok:fields-place]
+    c: Guinea's secretary of state for foreign affairs is sent to Moscow to ask that the Guinean students in the Soviet Union be sent home at once.{1} Abdoulaye Diallo, there Dec. 16–20, sees Khrushchev and Gromyko among others.{2}
+    n: '[[w.ddf-1962]], I, no. 11, 25 n.3. [[w.ddf-1962]], I, no. 43, 120 n.3. Check: the day. See [[cal.1961-12-13.africa]]. Names: Diallo, Khrushchev, Gromyko.'
+    src:
+      c: ae8521f4
+      rows:
+        - 'w.ddf-1962 I, no. 11, 25 n.3: 1'
+        - 'w.ddf-1962 I, no. 43, 120 n.3: 2'
+    tags: [ok:fields-place, name:abdoulaye-diallo, name:khrushchev-nikita-s, name:gromyko-andrei]
   - id: cal.1961-12.vietnam-2
     when: Dec.
     date: 1961-12
@@ -15739,7 +17038,7 @@ entries:
     thread: turkey
     also: [soviet-union]
     c: An AFP report puts the Soviet credit offered Turkey at 500 million dollars.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 72 n.16. Check: the place; only one paper carried it by Jan. 3.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 72 n.16. [[w.akten-zur-auswartigen-politik]], no. 40, 213. Check: the place; only one paper carried it by Jan. 3.'
   - id: cal.1961-12.berlin-and-vienna
     when: Dec.
     date: 1961-12
@@ -15961,6 +17260,127 @@ entries:
     also: [united-nations, africa]
     c: Paris instructs its representatives in the capitals of the African and Malagasy Union to turn those states from voting for the Afro-Asian text on Algeria.
     n: '[[w.ddf-1962]], I, no. 13, 28 n.1. To check: [[w.ddf-1961]], II, no. 222 (cited by [[w.ddf-1962]], I, no. 13, 28 n.1). Check: the month and day.'
+  - id: cal.1961-12.norway
+    when: Dec., late
+    date: 1961-12
+    at: before 1961-12-21
+    thread: norway
+    also: [west-germany]
+    c: The contract for 15 German 350-ton submarines for Norway, built by Rheinstahl Nordseewerke, Emden, is concluded at the end of December, by press reports.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 29 and n.14.'
+  - id: cal.1961-12.yugoslavia
+    when: Dec., late
+    date: 1961-12
+    at: after 1961-12-20
+    place: belgrade
+    thread: yugoslavia
+    also: [albania]
+    c: Some Austrian and Italian newspapers report an approach toward normalization by the Albanian chargé at Belgrade; late in December the spokesman of the Yugoslav State Secretariat for Foreign Affairs flatly denies it.
+    n: '[[w.ddf-1962]], I, no. 3, 6. Made public: [[w.ddf-1962]] (1998). Check: the days; the newspapers'' reports came some weeks after the Congress.'
+  - id: cal.1961-12.pakistan
+    when: Dec.
+    date: 1961-12
+    place: bonn
+    thread: pakistan
+    also: [west-germany, foreign-aid]
+    c: German ministries first have in view a new credit pledge to Pakistan of $75 million to $80 million.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 20, 136. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+  - id: cal.1961-12.israel
+    when: Dec.
+    date: 1961-12
+    thread: israel
+    also: [european-community]
+    c: Israel hands the EEC Commission a memorandum stressing the need of association so strongly that, as Stempel notes on Feb. 20, it counts as a new push.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 43, 229 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Stempel, note of Feb. 20, 1962, B 20-200, Bd. 528 (cited by AAPD at 229 n.9). Names: Stempel.'
+    tags: [name:otto-von-stempel]
+  - id: cal.1961-12.morocco
+    when: Dec.
+    date: 1961-12
+    place: rabat
+    thread: morocco
+    also: [senegal]
+    c: Lamine Gueye visits Morocco and breaks off the stay for health.
+    n: '[[w.ddf-1962]], I, no. 109, 354 n.2. Made public: [[w.ddf-1962]] (1998). Names: Gueye. Check: the place.'
+    tags: [name:lamine-gueye]
+  - id: cal.1961-12.morocco-2
+    when: Dec.
+    date: 1961-12
+    place: rabat
+    thread: morocco
+    also: [rwanda]
+    c: Kigeri V, the exiled king of Ruanda-Urundi, visits Morocco.
+    n: '[[w.ddf-1962]], I, no. 109, 352. Made public: [[w.ddf-1962]] (1998). Names: Kigeri V. Check: the place.'
+    tags: [name:kigeri-v]
+  - id: cal.1961-12.morocco-3
+    when: Dec.
+    date: 1961-12
+    place: rabat
+    thread: morocco
+    also: [syria]
+    c: Morocco recognizes the new Syrian state.
+    n: '[[w.ddf-1962]], I, no. 109, 355. Made public: [[w.ddf-1962]] (1998). Check: the place.'
+  - id: cal.1961-12.morocco-4
+    when: Dec.
+    date: 1961-12
+    place: rabat
+    thread: morocco
+    also: [foreign-aid]
+    c: Balafrej, back from America, tells Seydoux there are useful visits, like the one to Paris, and less happy ones, not denying rumors of difficulties with Washington.
+    n: '[[w.ddf-1962]], I, no. 109, 363. Made public: [[w.ddf-1962]] (1998). Names: Balafrej, Seydoux. Check: the place.'
+    tags: [name:ahmed-balafrej, name:seydoux-de-clausonne-roger, ok:fields-place]
+  - id: cal.1961-12.spain
+    when: Dec.
+    date: 1961-12
+    thread: spain
+    c: At Christmas Franco has a hunting accident; Welck later judges that it moved him to work more energetically for a law on the organs of state.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 189, 853 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Franco, Welck.'
+    tags: [name:franco-y-bahamonde-francisco, name:wolfgang-freiherr-von-welck]
+  - id: cal.1961-12.china-moscow
+    when: Dec., late
+    date: 1961-12
+    at: before 1961-12-21
+    place: moscow
+    thread: china-moscow
+    also: [china-polemic]
+    c: The Chinese have a Russian-language brochure in memory of Stalin published and circulated in Moscow among journalists, some fifteen pages, chiefly quotations, articles and speeches in which leading figures of the movement praised Stalin's merits in his lifetime, presenting Stalin as the continuator of Marx, Engels and Lenin and the immediate forerunner of Mao, long hailed at Peking as "the greatest theoretician of Marxism-Leninism of the contemporary world".
+    n: '[[w.ddf-1962]], I, no. 161, 521 and n.2. Made public: [[w.ddf-1962]] (1998). To check: Moscow dispatch 445/EU, Mar. 31, 1962 (cited by [[w.ddf-1962]], I, 521 n.2). Names: Stalin, Mao.'
+    tags: [name:stalin-joseph, name:mao-zedong]
+  - id: cal.1961-12.china-polemic
+    when: Dec.
+    date: 1961-12
+    place: peking
+    thread: china-polemic
+    also: [china-moscow]
+    c: 'The *Renmin ribao* Observer, on Kennedy''s interview with *Izvestia*: to use the Western bourgeoisie''s words, asking the East European countries to "liberalize", "de-Stalinize" and "Europeanize" means asking them to drop the dictatorship of the proletariat and leave imperialism free to restart the Hungarian counter-revolution of 1956, restore capitalism and put them back under the old reactionary rod.'
+    n: '[[w.ddf-1962]], I, no. 161, 521 and nn.3–4. Made public: [[w.ddf-1962]] (1998). To check: the Kennedy-Adzhubei interview of Nov. 25, 1961 (cited by [[w.ddf-1962]], I, 521 n.3). Names: Kennedy. Check: the editors take the interview to be the one of Nov. 25, 1961, with Adzhubei.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-12.communist-parties-abroad-5
+    when: Dec.
+    date: 1961-12
+    place: rome
+    thread: communist-parties-abroad
+    also: [china-moscow, italy]
+    c: 'Italian Central Committee. Longo discloses that the first causes of the quarrel and of the struggle for supremacy are economic: the pace of China''s development. Peking, Longo holds, wants the developed socialist states to put their lead at the others'' disposal, at their own cost if need be, so all pass to communism together, as its Eighth Congress held that their internationalist duty is massive material aid.'
+    n: '[[w.ddf-1962]], I, no. 161, 522–523. Made public: [[w.ddf-1962]] (1998). Names: Longo. Check: the place.'
+    tags: [name:longo]
+  - id: cal.1961-12.communist-parties-abroad-6
+    when: Dec.
+    date: 1961-12
+    place: stockholm
+    thread: communist-parties-abroad
+    also: [italy, china-moscow]
+    part_of: cal.1961-12.communist-parties-abroad-4
+    c: 'On the priority of disarmament or the struggle against imperialism, to come up again at the July peace congress in Moscow, Chang Chih and Liu Ningyi bring in their theses with many hints at Khrushchev; the Chinese take the opposite line to the Soviets openly, in commissions and plenary, until, as the Italian Velio Spano puts it, a fundamental contrast separates the two lines. The Soviets give up a facade of unanimity: the Chinese, with some African and Asian delegations and a few Europeans, vote 24 against the Soviet-backed motion, which has 170.'
+    n: '[[w.ddf-1962]], I, no. 161, 524–525. Made public: [[w.ddf-1962]] (1998). Liu Ningyi 刘宁一. Check: the days; Chang Chih, as the French note prints the name. Names: Chang Chih, Liu Ningyi, Spano, Khrushchev.'
+    tags: [name:liu-ningyi, name:velio-spano, name:chang-chih, name:khrushchev-nikita-s]
+  - id: cal.1961-12.yugoslavia-2
+    when: Dec.
+    date: 1961-12
+    place: bonn
+    thread: yugoslavia
+    also: [west-germany]
+    c: An interdepartmental meeting decides Bonn's economic guidelines on Yugoslavia.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 210, 953 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5067 (III A 5) (cited there). Check: the day. Check: the place.'
   - id: cal.1961-12.transition-and-staff-nsc
     when: Dec., end
     date: 1961-12

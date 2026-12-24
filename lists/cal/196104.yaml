@@ -5229,6 +5229,14 @@ entries:
     c: 'Kroll reports Thompson''s reading: if the Soviets hold at Geneva to their three-man control commission the talks will fail, to the harm of the general disarmament talks set for August; even should those meet, no good prognosis.'
     n: '[[w.aapd-1961]], no. 105, 492 n.18. Made public: [[w.aapd-1961]]. To check: Drahtbericht Nr. 381 of Kroll from Moscow, VS-Bd. 2998 (704); B 150, PA/AA (cited by [[w.aapd-1961]], no. 105, 492 n.18). Names: Kroll, Thompson.'
     tags: [name:kroll-hans-s, name:thompson-llewellyn-e]
+  - id: cal.1961-04-10.turkey
+    when: Apr. 10
+    date: '1961-04-10'
+    place: brussels
+    thread: turkey
+    also: [european-community]
+    c: A round of EEC association talks with Turkey opens, to the 22nd; both delegations are then to report and get new directives.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 52, 256 n.3–257. To check: Bulletin der EWG 5/1961, 25 (cited by AAPD at 257).'
   - id: cal.1961-04-10.latin-america-3
     when: Apr. 10–14
     date: '1961-04-10'
@@ -6002,9 +6010,20 @@ entries:
     place: paris
     thread: france
     also: [africa-algeria-morocco, united-nations, europe-and-the-alliance]
-    c: 'De Gaulle''s news conference at the Élysée: Algeria, the United Nations, atomic arms, the Atlantic alliance, the Constitution and the Franco-African Community.'
+    c: 'De Gaulle''s news conference at the Élysée: Algeria, the United Nations, atomic arms, the Atlantic alliance, the Constitution and the Franco-African Community.{1} On Ben Bella: once a truce brings a ceasefire, he and his companions will not be kept in France but returned to Morocco, as Seydoux recalls it.{2}'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-discours-et-messages-3]], 307–08. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    src:
+      c: f0e0c483
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 409: ?'
+        - 'w.ddf-1962 I, no. 52, 151–152: 2'
+    tags: [name:de-gaulle-charles, name:ben-bella-ahmed, name:seydoux-de-clausonne-roger]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-discours-et-messages-3]], 307–08. Names: de Gaulle.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.ddf-1962]], I, no. 52, 151–152. Check: DDF dates the press conference Apr. 12 (I, 151). Names: de Gaulle, Ben Bella, Seydoux.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: de Gaulle.'
+        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-11.france-2
     when: Apr. 11
     date: '1961-04-11'
@@ -6018,16 +6037,70 @@ entries:
       rows:
         - 'w.aapd-1961 no. 147, 657–58: ?'
         - 'w.gaulle-discours-et-messages-3 320–21: 2'
-    tags: [name:de-gaulle-charles, name:ulrich-sahm]
+    tags: [name:de-gaulle-charles, name:ulrich-sahm, name:ben-bella-ahmed]
+    conflict:
+      - field: c
+        ours: 'De Gaulle, at a press conference, on NATO, by Sahm''s summary: the organization is necessary but must be changed; the continental European powers have the duty and the right to a national defense of their own; the use of the Western nuclear weapons and other arms must be settled; the danger of war is now worldwide and NATO must be directed to it, or lose the solidarity of its members. In his own words: it is the organization, not the alliance itself, that is in question; he will speak of it with Kennedy.'
+        theirs: 'De Gaulle, at a press conference, on NATO, by Sahm''s summary: the organization is necessary but must be changed; the continental European powers have the duty and the right to a national defense of their own; the use of the Western nuclear weapons and other arms must be settled; the danger of war is now worldwide and NATO must be directed to it, or lose the solidarity of its members. He declares that once a truce for a cease-fire is reached, Ben Bella and his companions will not be kept in France but sent back to Morocco.'
+        base: 'De Gaulle, at a press conference, on NATO, by Sahm''s summary: the organization is necessary but must be changed; the continental European powers have the duty and the right to a national defense of their own; the use of the Western nuclear weapons and other arms must be settled; the danger of war is now worldwide and NATO must be directed to it, or lose the solidarity of its members.'
+        from: git merge lists/cal/196104.yaml
+      - field: cuts
+        ours:
+          -
+            - 386
+            - '1'
+          -
+            - 508
+            - '2'
+        theirs:
+          -
+            - 386
+            - '1'
+          -
+            - 527
+            - '2'
+        base: null
+        from: git merge lists/cal/196104.yaml
+      - field: n
+        ours: '[[w.aapd-1961]], no. 147, 657–58 (given by Sahm as de Gaulle''s theses, stated most recently at the press conference of Apr. 11). [[w.gaulle-discours-et-messages-3]], 320–21. Names: de Gaulle, Sahm. Check: the place.'
+        theirs: '[[w.aapd-1961]], no. 147, 657–58 (given by Sahm as de Gaulle''s theses, stated most recently at the press conference of Apr. 11). [[w.ddf-1962]], I, no. 73, 219 n.1. To check: [[w.gaulle-discours-et-messages-3]], 299–300 (cited by [[w.aapd-1961]], no. 147, 657 n.7). Names: de Gaulle, Sahm, Ben Bella. Check: the place.'
+        base: '[[w.aapd-1961]], no. 147, 657–58 (given by Sahm as de Gaulle''s theses, stated most recently at the press conference of Apr. 11). To check: [[w.gaulle-discours-et-messages-3]], 299–300 (cited by [[w.aapd-1961]], no. 147, 657 n.7). Names: de Gaulle, Sahm. Check: the place.'
+        from: git merge lists/cal/196104.yaml
+      - field: src
+        ours:
+          c: 57f17b01
+          rows:
+            - 'w.aapd-1961 no. 147, 657–58: ?'
+            - 'w.gaulle-discours-et-messages-3 320–21: 2'
+        theirs:
+          c: b3685ddf
+          rows:
+            - 'w.aapd-1961 no. 147, 657–58: ?'
+            - 'w.ddf-1962 I, no. 73, 219 n.1: 2'
+        base: null
+        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-11.israel
     when: Apr. 11
     date: '1961-04-11'
     place: jerusalem
     thread: israel
     also: [jewish-diaspora]
-    c: The trial of Eichmann, former SS-Obersturmbannführer and head of the Jewish affairs desk of the Reich Security Main Office, abducted from Argentina by Israeli intelligence in 1960, opens in Jerusalem.
-    n: '[[w.aapd-1961]], no. 178, 789 n.13. Names: Eichmann.'
-    tags: [name:adolf-eichmann]
+    c: The trial of Eichmann, former SS-Obersturmbannführer and head of the Jewish affairs desk of the Reich Security Main Office, abducted from Argentina by Israeli intelligence in 1960, opens in Jerusalem.{1} Bonn sends a delegation under Gerhard von Preuschen to observe the trial.{2}
+    n: '[[w.aapd-1961]], no. 178, 789 n.13. [[w.akten-zur-auswartigen-politik]], no. 43, 228 n.6. Names: Eichmann, Preuschen.'
+    src:
+      c: 7b727f8a
+      rows:
+        - 'w.aapd-1961 no. 178, 789 n.13: 1'
+        - 'w.akten-zur-auswartigen-politik no. 43, 228 n.6: 2'
+    tags: [name:adolf-eichmann, name:gerhard-von-preuschen]
+  - id: cal.1961-04-11.austria
+    when: Apr. 11
+    date: '1961-04-11'
+    place: vienna
+    thread: austria
+    c: Raab, Austria's chancellor since May 1953, leaves office.
+    n: '[[w.ddf-1962]], I, no. 195, 673 n.2. Names: Raab. Check: the place.'
+    tags: [name:raab-julius]
   - id: cal.1961-04-11.africa-algeria-morocco
     when: Apr. 11
     date: '1961-04-11'
@@ -7146,8 +7219,13 @@ entries:
     date: '1961-04-12'
     thread: morocco
     also: [france]
-    c: 'De Gaulle to Hassan II, answering the message carried by Balafrej: the loyal friendship he had for Mohammed V passes to the King, whose authority and courage in taking up the task he admires; he noted the recent improvement in relations, wishes it further, and found Balafrej''s talks in Paris very useful.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 68-69. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Hassan II, Balafrej, Mohammed V.'
+    c: 'De Gaulle to Hassan II, answering the message carried by Balafrej: the loyal friendship he had for Mohammed V passes to the King, whose authority and courage in taking up the task he admires; he noted the recent improvement in relations, wishes it further, and found Balafrej''s talks in Paris very useful.{1} In Paris early that month Balafrej, the King''s personal representative, had spoken warmly of Franco-Moroccan cooperation.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 68-69; [[w.ddf-1962]], I, no. 109, 360. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Hassan II, Balafrej, Mohammed V.'
+    src:
+      c: c9d7280c
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 68-69: 1'
+        - 'w.ddf-1962 I, no. 109, 360: 2'
     tags: [name:de-gaulle-charles, name:hassan-ii, name:ahmed-balafrej, name:mohammed-v, ok:fields-place]
   - id: cal.1961-04-12.france-2
     when: Apr. 12–16
@@ -7933,6 +8011,14 @@ entries:
     c: Felt, CINCPAC, though jet training was approved in Washington over his military objections, backs delivering five T-37s with equipment, bringing the pilots home about Oct. 20 after some 100 hours of primary flying and sending four U.S. instructors, two staying 13 weeks, the basic course to be cancelled.
     n: 'Memorandum I–14127/61, May 10, 1961, [FRUS 1961–63, XXIII, doc. 69](https://history.state.gov/historicaldocuments/frus1961-63v23/d69) (Secret; CINCPAC 130318Z; not read). Made public: FRUS 1961–63, XXIII (1994). Names: Felt. Check: that Felt himself signed; the place.'
     tags: [name:felt-harry-d, ok:fields-place]
+  - id: cal.1961-04-13.angola
+    when: Apr. 13
+    date: '1961-04-13'
+    place: lisbon
+    thread: angola
+    also: [portugal]
+    c: Portugal orders partial mobilization in Angola and sends troops and war materiel; the state police there is strengthened and a volunteer corps founded.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 33 n.29. Check: the place.'
   - id: cal.1961-04-13.students
     when: Apr. 13
     date: '1961-04-13'
@@ -8689,6 +8775,15 @@ entries:
     c: 'Washington. McCloy and Shepard Stone tell Adenauer that the talks of Apr. 12 with Kennedy and Rusk seem to leave doubts on the American side: some in the State Department hold that Bonn in a serious Berlin conflict lacks the resolve a firm American course requires and shrinks from the last consequences, many in West Germany, especially the south, not willing to run too high a risk for Berlin; such views have reached the President and Rusk.'
     n: '[[w.aapd-1961]], no. 134, 594. Made public: [[w.aapd-1961]]. To check: [[w.grewe-ruckblenden-1951-1976]], 464–68 (cited by [[w.aapd-1961]], no. 134, 593 n.2). Names: McCloy, Stone, Adenauer, Kennedy, Rusk. Check: the edition dates McCloy''s meeting Apr. 12.'
     tags: [name:mccloy-john-j, name:shepard-stone, name:adenauer-konrad, name:kennedy-john-f, name:rusk-dean]
+  - id: cal.1961-04-14.india
+    when: Apr. 14
+    date: '1961-04-14'
+    place: washington
+    thread: india
+    also: [west-germany, foreign-aid]
+    c: 'Ball to Harkort in Washington: the United States means to give India $500 million a year in the first two years of the plan, and thinks $350 million and $300 million a fitting German share.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 12, 92 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ball, Harkort.'
+    tags: [name:ball-george-w, name:gunther-harkort]
   - id: cal.1961-04-14.conservation
     when: Apr. 14
     date: '1961-04-14'
@@ -9443,6 +9538,15 @@ entries:
     also: [intelligence]
     c: 'The Miami base and its sub-base have 160 persons: intelligence 10, counterintelligence 5, political action 2, propaganda 7, support 25, paramilitary 26, security 14, communications 68, miscellaneous 3.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. G, par. 14; sec. B, par. 69). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1961-04-15.west-germany
+    when: Apr. 15, 1961
+    date: '1961-04-15'
+    place: bonn
+    thread: west-germany
+    also: [poland]
+    c: Stalmann is arrested on suspicion of grave bribe-taking, after the Dutch agriculture minister Marijnen's information that he may have accepted payments of 9 million guilders from the Dutch fruit and vegetable producers; the warrant is lifted on Apr. 22.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 33, 186 n.6 (Justice press office at the Bonn regional court, B 83 (Referat V 4), Bd. 62). Names: Stalmann, Marijnen. Check: the place.'
+    tags: [name:otto-stalmann, name:victor-marijnen]
   - id: cal.1961-04-15.finland
     when: Apr. 15
     date: '1961-04-15'
@@ -12465,7 +12569,7 @@ entries:
     time_approx: true
     thread: cuba-bay-of-pigs
     c: 'The beachhead falls.{1} San Román''s last message, 2:32 p.m.: "Am destroying all equipment and communications. I have nothing left to fight with."{2} Resistance over by nightfall.{3} An evacuation convoy heading for the beach that afternoon turns back when the beachhead is known to have fallen.{4} By the survey the brigade counterattacks in vain that morning, ammunition running out, and in the last hours its commander sends: "We are out of ammo and fighting on the beach. Please send help. We cannot hold." "In water. Out of ammo. Enemy closing in. Help must arrive in next hour." "When your help will be here and with what?" "Why your help has not come?" His last goes on: "Tanks are in sight. ... Am taking to woods. I cannot repeat cannot wait for you."{5}'
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, par. 101). [FRUS 1961–63, X, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v10/d180). Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the last positions taken on the 19th, under heavy mortar and antitank fire, by Castro''s account). FRUS 1961–63, X, docs. [142](https://history.state.gov/historicaldocuments/frus1961-63v10/d142); [153](https://history.state.gov/historicaldocuments/frus1961-63v10/d153) (Clark to Dennison, 2:17 p.m.: Blue Beach lost); [231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 71. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 185–86 (the collapse, Apr. 19); [[w.poole-joint-chiefs-of-staff]], 116 (the beach held, the destroyers withdrawn); [[w.schulimson-joint-chiefs-of-staff]], 74 (the last message); [[w.sorensen-kennedy]], 307 (the beachhead falls); [[w.sorensen-kennedy]], 293 (Apr. 19, the invasion crushed). [[w.jones-bay-of-pigs]], 120–22 (the last messages; Blue Beach lost; the survivors by nightfall). To check: [[w.playa-giron]]. See [[cal.1961-04-15.cuba]]. Names: San Román. Check: Jones gives the last message "I have nothing to fight with" (121).'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, par. 101). [FRUS 1961–63, X, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v10/d180). Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the last positions taken on the 19th, under heavy mortar and antitank fire, by Castro''s account). FRUS 1961–63, X, docs. [142](https://history.state.gov/historicaldocuments/frus1961-63v10/d142); [153](https://history.state.gov/historicaldocuments/frus1961-63v10/d153) (Clark to Dennison, 2:17 p.m.: Blue Beach lost); [231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 71. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 185–86 (the collapse, Apr. 19); [[w.poole-joint-chiefs-of-staff]], 116 (the beach held, the destroyers withdrawn); [[w.schulimson-joint-chiefs-of-staff]], 74 (the last message); [[w.sorensen-kennedy]], 307 (the beachhead falls); [[w.sorensen-kennedy]], 293 (Apr. 19, the invasion crushed); [[w.akten-zur-auswartigen-politik]], no. 61, 294 n.27. [[w.jones-bay-of-pigs]], 120–22 (the last messages; Blue Beach lost; the survivors by nightfall). To check: [[w.playa-giron]]. See [[cal.1961-04-15.cuba]]. Names: San Román. Check: Jones gives the last message "I have nothing to fight with" (121).'
     src:
       c: a4bfe1b7
       rows:
@@ -12486,6 +12590,67 @@ entries:
         - 'https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4, 5'
     tags: [name:san-roman-jose-perez]
+    conflict:
+      - field: src
+        ours:
+          c: a4bfe1b7
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d142: 1, 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 185–86: 1, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 186 n.51: 1, 3'
+            - 'w.poole-joint-chiefs-of-staff 116: 1'
+            - 'via w.poole-joint-chiefs-of-staff 116 n.38: 1'
+            - 'w.schulimson-joint-chiefs-of-staff 74: 2'
+            - 'via w.schulimson-joint-chiefs-of-staff 74 n.50: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d153: 1'
+            - 'w.jones-bay-of-pigs 120–22: 1, 2, 3'
+            - 'via w.jones-bay-of-pigs 121 n.32a: 2'
+            - 'via w.jones-bay-of-pigs 121 n.33a: 1'
+            - 'w.sorensen-kennedy 307: 1'
+            - 'w.sorensen-kennedy 293: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3'
+            - 'https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4, 5'
+        theirs:
+          c: 1a8cef79
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d142: 1, 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 185–86: 1, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 186 n.51: 1, 3'
+            - 'w.poole-joint-chiefs-of-staff 116: 1'
+            - 'via w.poole-joint-chiefs-of-staff 116 n.38: 1'
+            - 'w.schulimson-joint-chiefs-of-staff 74: 2'
+            - 'via w.schulimson-joint-chiefs-of-staff 74 n.50: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d153: 1'
+            - 'w.jones-bay-of-pigs 120–22: 1, 2, 3'
+            - 'via w.jones-bay-of-pigs 121 n.32a: 2'
+            - 'via w.jones-bay-of-pigs 121 n.33a: 1'
+            - 'w.sorensen-kennedy 307: 1'
+            - 'w.sorensen-kennedy 293: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3'
+            - 'https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4'
+            - 'w.akten-zur-auswartigen-politik no. 61, 294 n.27: 1, 2, 3, 4'
+        base:
+          c: 1a8cef79
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d142: 1, 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 185–86: 1, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 186 n.51: 1, 3'
+            - 'w.poole-joint-chiefs-of-staff 116: 1'
+            - 'via w.poole-joint-chiefs-of-staff 116 n.38: 1'
+            - 'w.schulimson-joint-chiefs-of-staff 74: 2'
+            - 'via w.schulimson-joint-chiefs-of-staff 74 n.50: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d153: 1'
+            - 'w.jones-bay-of-pigs 120–22: 1, 2, 3'
+            - 'via w.jones-bay-of-pigs 121 n.32a: 2'
+            - 'via w.jones-bay-of-pigs 121 n.33a: 1'
+            - 'w.sorensen-kennedy 307: 1'
+            - 'w.sorensen-kennedy 293: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3'
+            - 'https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4'
+        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-19.cuba-3
     when: Apr. 19
     date: '1961-04-19'
@@ -14357,6 +14522,24 @@ entries:
     c: Etzdorf briefs the Bundestag's Foreign Affairs Committee on Africa and German policy there; Carlo Schmid, for the SPD, thanks him for an excellent report and congratulates the government on its basic stand, and Kopf joins for the whole committee.
     n: '[[w.aapd-1961]], no. 272, 1159 n.10. Made public: [[w.aapd-1961]] (2018). To check: Etzdorf''s report, B 130, Bd. 5160 A; *Auswärtiger Ausschuss 1957–1961*, 1183 (cited by [[w.aapd-1961]], no. 272, 1159 n.10). Names: Etzdorf, Schmid, Kopf.'
     tags: [name:hasse-von-etzdorf, name:schmid-carlo, name:hermann-kopf, ok:fields-place]
+  - id: cal.1961-04-20.west-germany-3
+    when: Apr. 20
+    date: '1961-04-20'
+    place: bonn
+    thread: west-germany
+    also: [europe-and-the-alliance, trade]
+    c: The War Weapons Control Act, carrying out Article 26(2) of the Basic Law.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 41 n.64. [[w.akten-zur-auswartigen-politik]], no. 30, 174 n.7 (Bundesgesetzblatt 1961, I, 444–50); [[w.akten-zur-auswartigen-politik]], no. 106, 528 n.8. To check: Kriegswaffenkontrollgesetz, Apr. 20, 1961, Bundesgesetzblatt 1961, I, 444–450. Check: the place.'
+    aliases: [cal.1961-04-20.west-germany-4, cal.1961-04-20.west-germany-5]
+  - id: cal.1961-04-20.albania
+    when: Apr. 20
+    date: '1961-04-20'
+    place: paris
+    thread: albania
+    also: [soviet-union]
+    c: Plehwe from Paris passes on information of Albanian authorities' chicanery against the Soviet troops at the naval base near Valona.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 120 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Plehwe.'
+    tags: [name:friedrich-karl-von-plehwe]
   - id: cal.1961-04-20.soviet-union-u2
     when: Apr. 20
     date: '1961-04-20'
@@ -15588,7 +15771,7 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     c: Stikker takes over as NATO Secretary General, with Acheson attending the Council.
-    n: '[[w.aapd-1961]], no. 115, 528 n.2. Made public: [[w.aapd-1961]]. Names: Stikker, Acheson.'
+    n: '[[w.aapd-1961]], no. 115, 528 n.2. [[w.akten-zur-auswartigen-politik]], no. 61, 319 n.133. Made public: [[w.aapd-1961]]. Names: Stikker, Acheson.'
     tags: [name:stikker-dirk-u, name:acheson-dean-g]
   - id: cal.1961-04-21.cuba-bay-of-pigs-25
     when: Apr. 21
@@ -16273,6 +16456,14 @@ entries:
     c: Philippe de Gaulle, commanding the *Picard*, arrives at Mers el-Kébir on the day of the generals' putsch for a maritime surveillance mission, starts the ship's periodic maintenance at once to stay in support of Admiral Querville, under strong pressure there, and so has his departure put off until Sunday Apr. 30.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 72 (72 n.1). Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: Philippe de Gaulle, Querville.'
     tags: [name:philippe-de-gaulle, name:admiral-querville]
+  - id: cal.1961-04-22.morocco
+    when: Apr. 22
+    date: '1961-04-22'
+    thread: morocco
+    also: [france]
+    c: Marshal Lyautey's ashes are transferred from Morocco, with perfect dignity and the help of the Moroccan government and royal armed forces.
+    n: '[[w.ddf-1962]], I, no. 109, 360. Made public: [[w.ddf-1962]] (1998). Names: Lyautey.'
+    tags: [name:hubert-lyautey]
   - id: cal.1961-04-22.economy
     when: Apr. 22–26
     date: '1961-04-22'
@@ -16483,7 +16674,7 @@ entries:
     thread: berlin-and-vienna
     also: [west-germany, soviet-union, east-germany]
     c: Kroll, West Germany's ambassador to Moscow, visits Khrushchev near Gagra on the Black Sea for three days; Khrushchev says he will sign a treaty with the GDR, but not until after the West German elections in September or perhaps after the Soviet party congress in October.{1} He insists on settling the issues during 1961 but would wait for the West German elections and possibly the party congress, barring unexpected Western moves such as a Bundestag meeting in Berlin, having given Kennedy more time; after a separate treaty the Western powers would have to deal with East Germany for access, and he would advise Ulbricht to abolish the air corridors; the West would not risk nuclear war, and sanctions or broken relations could be borne.{2} A showdown need not affect negotiations already begun with the U.S., whose outcome he doubts.{3}
-    n: '[FRUS 1961–63, XIV, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v14/d23) (the conversation as the ministers take it up). [FRUS 1961–63, V, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v05/d64) (Current Intelligence Weekly Review, May 4, on the talk of Apr. 24). [FRUS 1961–63, XIV, doc. 19](https://history.state.gov/historicaldocuments/frus1961-63v14/d19) (Editorial Note, from Kroll''s memoir). [[w.akten-zur-auswartigen-politik]], no. 9, 60 and n.8. [[w.akten-zur-auswartigen-politik]], no. 108, 533 n.3. [[w.aapd-1961]], no. 124, 562 (Apr. 24, his house near Gagra). Made public: FRUS 1961–63, XIV (1993). Kroll''s cable of Apr. 27 places the talk at Gagra ([[w.aapd-1961]], no. 124, 562). Check: the Current Intelligence Weekly Review of May 4 ([FRUS 1961–63, V, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v05/d64)) dates Kroll''s visit to Khrushchev Apr. 24, not Apr. 23. To check: [[w.hans-lebenserinnerungen-eines-botschafters]], 483–89 (cited by FRUS 1961–63, XIV, doc. 19). Names: Kroll, Khrushchev, Kennedy, Ulbricht.'
+    n: '[FRUS 1961–63, XIV, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v14/d23) (the conversation as the ministers take it up). [FRUS 1961–63, V, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v05/d64) (Current Intelligence Weekly Review, May 4, on the talk of Apr. 24). [FRUS 1961–63, XIV, doc. 19](https://history.state.gov/historicaldocuments/frus1961-63v14/d19) (Editorial Note, from Kroll''s memoir). [[w.akten-zur-auswartigen-politik]], no. 9, 60 and n.8. [[w.akten-zur-auswartigen-politik]], no. 108, 533 n.3. [[w.aapd-1961]], no. 124, 562 (Apr. 24, his house near Gagra). [[w.ddf-1962]], I, no. 25, 57–58 (Kroll at Gagra for two days, with bathing and walks by the sea, an invitation no other head of mission has had). Made public: FRUS 1961–63, XIV (1993). Kroll''s cable of Apr. 27 places the talk at Gagra ([[w.aapd-1961]], no. 124, 562). Check: the Current Intelligence Weekly Review of May 4 ([FRUS 1961–63, V, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v05/d64)) dates Kroll''s visit to Khrushchev Apr. 24, not Apr. 23. Check: [[w.ddf-1962]], I, no. 25, 57–58, puts Kroll''s Gagra stay in the summer. To check: [[w.hans-lebenserinnerungen-eines-botschafters]], 483–89 (cited by FRUS 1961–63, XIV, doc. 19). Names: Kroll, Khrushchev, Kennedy, Ulbricht.'
     src:
       c: a0e94d4b
       rows:
@@ -16493,6 +16684,34 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 108, 533 n.3: 1, 2'
         - 'w.aapd-1961 no. 124, 562: ?'
     tags: [name:kroll-hans-s, name:khrushchev-nikita-s, a:polity:de, a:polity:ddr, a:polity:ussr, ok:fields-place, name:kennedy-john-f, name:ulbricht-walter]
+    conflict:
+      - field: src
+        ours:
+          c: a0e94d4b
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d19: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d64: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 9, 60 and n.8: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 108, 533 n.3: 1, 2'
+            - 'w.aapd-1961 no. 124, 562: ?'
+        theirs:
+          c: fe9b02e6
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d19: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d64: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 9, 60 and n.8: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 108, 533 n.3: 1, 2'
+            - 'w.aapd-1961 no. 124, 562: ?'
+            - 'w.ddf-1962 I, no. 25, 57–58: ?'
+        base:
+          c: fe9b02e6
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d19: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d64: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 9, 60 and n.8: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 108, 533 n.3: 1, 2'
+            - 'w.aapd-1961 no. 124, 562: ?'
+        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-23.cuba-3
     when: Apr. 23
     date: '1961-04-23'
@@ -17179,7 +17398,7 @@ entries:
     also: [soviet-union, berlin-and-vienna]
     part_of: cal.1961-04-24.berlin-and-vienna-7
     c: Gagra, Khrushchev's country house. Kroll hands him Adenauer's reply on repatriation and speaks of German disappointment that, despite his promise, nothing has moved since their talk of Oct. 18, 1960. Ilyichev says most cases are Memel Lithuanians, not Reich Germans; Kroll contradicts sharply; Khrushchev sides with him and orders Ilyichev to tell Gromyko he wants the promise carried out, doubtful cases settled with Kroll. Kroll thinks the matter well on its way.
-    n: '[[w.aapd-1961]], no. 124, 562 (sent Apr. 27). Khrushchev read the letter at once and seemed favorably impressed by its conciliatory tone and political passages. Made public: [[w.aapd-1961]]. To check: Chruschtschows Westpolitik, III, 135–51; Kroll, Lebenserinnerungen, 483–87 (both cited by [[w.aapd-1961]], no. 124, 562 n.3). See [[cal.1961-04-23.berlin-and-vienna]]. Names: Kroll, Khrushchev, Adenauer, Ilyichev, Gromyko.'
+    n: '[[w.aapd-1961]], no. 124, 562 (sent Apr. 27). Khrushchev read the letter at once and seemed favorably impressed by its conciliatory tone and political passages. [[w.akten-zur-auswartigen-politik]], no. 61, 303 n.71. Made public: [[w.aapd-1961]]. To check: Chruschtschows Westpolitik, III, 135–51; Kroll, Lebenserinnerungen, 483–87 (both cited by [[w.aapd-1961]], no. 124, 562 n.3). See [[cal.1961-04-23.berlin-and-vienna]]. Names: Kroll, Khrushchev, Adenauer, Ilyichev, Gromyko.'
     tags: [name:kroll-hans-s, name:khrushchev-nikita-s, name:adenauer-konrad, name:ilyichev, name:gromyko-andrei]
   - id: cal.1961-04-24.soviet-union
     when: Apr. 24
@@ -17918,7 +18137,7 @@ entries:
     follows:
       - cal.1961-04-24.south-asia
     c: The thinking for Pakistan now $250 million, the figure and period hanging on its latest submission to the World Bank; Talbot has told Aziz Ahmed of a substantial pledge in June, no amount; the India Consortium begins meeting; the President's action is not to be announced.
-    n: '[FRUS 1961–63, XIX, doc. 17](https://history.state.gov/historicaldocuments/frus1961-63v19/d17) (10:20 p.m.). Made public: FRUS 1961–63, XIX (1996). Names: Talbot, Ahmed.'
+    n: '[FRUS 1961–63, XIX, doc. 17](https://history.state.gov/historicaldocuments/frus1961-63v19/d17) (10:20 p.m.). [[w.akten-zur-auswartigen-politik]], no. 12, 92 n.4. Made public: FRUS 1961–63, XIX (1996). Names: Talbot, Ahmed.'
     tags: [name:talbot-phillips, name:aziz-ahmed]
   - id: cal.1961-04-25.africa-algeria-morocco
     when: Apr. 25
@@ -18940,6 +19159,13 @@ entries:
     c: In the Bonn working group the French representative reports Soviet efforts to set up a trade mission in West Berlin.
     n: '[[w.aapd-1961]], no. 155, 698 n.4 (Balser''s note of Apr. 28). Made public: [[w.aapd-1961]] (2018). To check: Balser, note of Apr. 28, 1961 (VS-Bd. 3836 (700)).'
     tags: [ok:fields-place]
+  - id: cal.1961-04-26.britain
+    when: Apr. 26
+    date: '1961-04-26'
+    thread: britain
+    also: [west-germany]
+    c: The German-British working group on arms purchases in Britain meets for the first time.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 27 n.4.'
   - id: cal.1961-04-26.intelligence
     when: Apr. 26
     date: '1961-04-26'
@@ -19435,6 +19661,21 @@ entries:
     c: 'De Gaulle''s note for Debré and Couve on the May 19 meeting at Bonn: it must lead to something positive, the start of organization he proposed in Paris, a periodic concert of heads of state or government with a secretariat apart from and above the Communities, and it must take up Europe''s defense and its aid and attitude toward Africa; without guarantees from the ministers'' conference he would go to Bonn only to visit Adenauer.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 76. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Debré, Couve de Murville, Adenauer. Check: the place.'
     tags: [name:de-gaulle-charles, name:debre-michel, name:couve-de-murville-maurice, name:adenauer-konrad]
+  - id: cal.1961-04-27.oil
+    when: Apr. 27, 1961
+    date: '1961-04-27'
+    place: brussels
+    thread: oil
+    also: [european-community, soviet-union]
+    c: The EEC's oil experts submit their report on the Community's imports of oil and oil products from the Eastern bloc.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 25, 150 n.3 (B 52 (Referat 400), Bd. 85). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+  - id: cal.1961-04-27.morocco
+    when: Apr. 27
+    date: '1961-04-27'
+    place: casablanca
+    thread: morocco
+    c: The 17th International Fair opens at Casablanca.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 142, 677 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
   - id: cal.1961-04-27.africa-algeria-morocco-3
     when: Apr. 27
     date: '1961-04-27'
@@ -20232,7 +20473,7 @@ entries:
     thread: trade
     also: [west-germany]
     c: The Federal Republic's Foreign Trade Act; its ordinance follows Aug. 22.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 208, 944 n.10. To check: *Bundesgesetzblatt* 1961, I, 481–95 (cited by [[w.akten-zur-auswartigen-politik]], 944 n.10). Check: the date of the Act against the gazette. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 208, 944 n.10. [[w.akten-zur-auswartigen-politik]], no. 30, 174–75 nn.8–9. To check: *Bundesgesetzblatt* 1961, I, 481–95 (cited by [[w.akten-zur-auswartigen-politik]], 944 n.10). Check: the date of the Act against the gazette. Check: the place.'
   - id: cal.1961-04.africa
     when: Apr. 28
     date: '1961-04-28'
@@ -21984,7 +22225,7 @@ entries:
     thread: africa
     also: [egypt, morocco, tunisia]
     c: Cairo. The foreign ministers of the Casablanca states meet; Libya and Tunisia no longer take part.
-    n: '[[w.aapd-1961]], no. 138, 614 n.11. To check: Weber''s Drahtbericht Nr. 428 of May 5, B 12 (Referat 708), Bd. 700 (cited by [[w.aapd-1961]], no. 138, 614 n.11).'
+    n: '[[w.aapd-1961]], no. 138, 614 n.11. [[w.ddf-1962]], I, no. 109, 355. To check: Weber''s Drahtbericht Nr. 428 of May 5, B 12 (Referat 708), Bd. 700 (cited by [[w.aapd-1961]], no. 138, 614 n.11).'
   - id: cal.1961-04-30.africa-algeria-morocco-2
     when: Apr. 30
     date: '1961-04-30'
@@ -22063,6 +22304,52 @@ entries:
     also: [france]
     c: Repatriations from New Caledonia are suspended again, 1,637 of 5,000 applicants carried on three ships; talks with Saigon since have given nothing, Saigon hoping France will give repatriation up.
     n: '[[w.ddf-1962]], I, no. 165, 541 n.1.'
+  - id: cal.1961-04.morocco
+    when: Apr.
+    date: 1961-04
+    place: rabat
+    thread: morocco
+    also: [soviet-union]
+    c: Rabat announces an exchange of visits between Hassan II and Khrushchev.
+    n: '[[w.ddf-1962]], I, no. 109, 352. Made public: [[w.ddf-1962]] (1998). Names: Hassan II, Khrushchev.'
+    tags: [name:hassan-ii, name:khrushchev-nikita-s]
+  - id: cal.1961-04.morocco-2
+    when: Apr., early
+    date: 1961-04
+    at: before 1961-04-01
+    place: rabat
+    thread: morocco
+    also: [yugoslavia]
+    c: Tito makes an official visit to Morocco, his invitation not announced beforehand.
+    n: '[[w.ddf-1962]], I, no. 109, 352. Made public: [[w.ddf-1962]] (1998). Names: Tito. Check: the place.'
+    tags: [name:tito-josip-broz]
+  - id: cal.1961-04.morocco-3
+    when: Apr., early
+    date: 1961-04
+    at: before 1961-04-01
+    place: tunis
+    thread: morocco
+    also: [tunisia]
+    c: A Moroccan friendship mission goes to Tunis.
+    n: '[[w.ddf-1962]], I, no. 109, 356. Made public: [[w.ddf-1962]] (1998).'
+  - id: cal.1961-04.morocco-4
+    when: Apr.
+    date: 1961-04
+    place: rabat
+    thread: morocco
+    also: [france, africa-algeria-morocco]
+    c: During the Algiers putsch Seydoux keeps the royal armed forces, despite the King's decision already taken, from occupying the bases France still held in Morocco.
+    n: '[[w.ddf-1962]], I, no. 109, 361. Made public: [[w.ddf-1962]] (1998). Names: Seydoux, Hassan II. Check: the place.'
+    tags: [name:seydoux-de-clausonne-roger, name:hassan-ii, ok:fields-place]
+  - id: cal.1961-04.israel
+    when: Apr.
+    date: 1961-04
+    place: east-berlin
+    thread: israel
+    also: [east-germany, west-germany]
+    c: As the trial opens, East Germany circulates pamphlets, "The Case of Adolf Eichmann" and "Globke and the Extermination of the Jews", linking Globke to Eichmann's crimes, and sends the East Berlin lawyer Kaul to Israel; refused as a joint plaintiff, Kaul ties the two in remarks to the press.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 218, 981–82 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Deutsch-Israelischer Dialog, I/1, 175–84, 187–90 (cited there). Names: Eichmann, Globke, Kaul. Check: the days. Check: the place.'
+    tags: [name:adolf-eichmann, name:globke-hans, name:friedrich-karl-kaul]
   - id: cal.1961-04.cuba-bay-of-pigs-32
     when: Apr.
     date: 1961-04

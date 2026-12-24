@@ -6597,3 +6597,90 @@ Each awaits a source that gives its time; the book gives none.
 - Haldeman's diary of Apr. 28, 1969 (p. 372 n.3): the day record to read for Nixon's remarks.
 - Bremer's trial (p. 444, June 1972; cal.1972-06.assassination-2): chapter 13 n.19 cites the *New York Times* of Aug. 6, 1972; compare the trial's date.
 - The held January and February 1972 units (inbox/held/2026-12-23-carter2c-sonnet-janfeb.yaml): the calendar has no section before March 1972.
+## Akten zur Auswärtigen Politik 1962, the r10 set, nos. 246-270 (aapd-1962-r10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r10-sonnet.md)
+- cal.1962-06-14.europe-and-the-alliance-2 (Kennedy's explanations to Finletter, AAPD, no. 248, 1115 n.2): may be the instruction of June 13 (cal.1962-06-13.europe-and-the-alliance, from Poole); see FRUS 1961-63, XIII, 407-411.
+- The records the notes of nos. 246-270 name and the volume does not print (VS-Bd. files, FRUS, DDF 1962, I, 605-646, the press) are witness rows, unread.
+### Dates and names to settle
+- x.1962-06-18.carstens-smirnov-record (VS-Bd. 318 A) may be the record x.1962-06-18.carstens-smirnow-record (B 2, Bd. 85): one talk, two signatures.
+- cal.1962-05-23.berlin-and-vienna: the boy shot is 15 by AAPD, no. 267, 1182 n.4, and 13 by the French note (DDF 1962, I, no. 189, 651).
+## Akten zur Auswärtigen Politik 1962, the r20 set, nos. 4-18 (aapd-1962-r20, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r20-sonnet.md)
+- The FRUS 1961-63, XIV pages the notes cite on the Thompson-Gromyko talks, and XIX, 38-39, on Indian aid: check that the calendar holds them.
+- *Bulletin der EWG* 1962 and *Department of State Bulletin*, 46 (1962), 561-65, on the Dillon round (cal.1962-01-12.trade).
+- *Ost-Probleme* 1961-62 and *Albania and the Sino-Soviet Rift*, 280-83 and 303-18, printing the Albanian and Soviet notes and the *Zëri i Popullit* article (cal.1962-01-09.albania, cal.1961-12-09.albania).
+- *Aussenpolitik der DDR*, IX, 314, on East Germany's recall of its ambassador from Tirana (cal.1961-12-18.east-germany).
+## Documents diplomatiques français 1962, tome I, the r10 set, nos. 1-36 of order 1 (ddf-1962-1-r10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r10-sonnet.md)
+- Moscow dispatch 1239/EU, on Soviet support of African nationalisms (DDF, I, no. 20, 47 n.3): not printed, no day; a witness row only.
+- DDF, I, no. 30, 72 n.3 points to Moscow telegram 1576 of Apr. 2 (printed as no. 114): for the reader of that document.
+- *Journal officiel*, no. 64-101, July 1964: which of the French-Malian accords are of Feb. 2 and which of Mar. 9 (cal.1962-02-02.mali, cal.1962-03-09.mali; DDF, I, no. 34, 82 n.4).
+### Dates and names to settle
+- cal.1962-01-22.european-community: whether the ambassador Guyon (DDF, I, no. 22) is Édouard-Félix Guyon.
+- cal.1962-01-26.berlin-and-vienna-8, cal.1962-01-26.berlin-and-vienna-9: the days of the Barth and Shuckburgh talks (DDF, I, no. 36, 87 nn.3-4 give only the telegrams' day, Jan. 26).
+## Akten zur Auswärtigen Politik 1962, the r21 set, nos. 19-39 (aapd-1962-r21, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r21-sonnet.md)
+- Goldmann's Bonn visit of May 17-18, 1962 (cal.1962-05-17.jewish-diaspora): its content is at AAPD 1962, no. 224.
+- DDF 1961, II, 768-770, and DDF 1962, I, 36-39 and 60-63, for the Dec. 15 conference and the study commission's sittings of Jan. 18 and 25-26.
+- *Ben Gurion und Adenauer*, 330-344, for the New York meeting of Mar. 14, 1960 (cal.1960-03-14.israel-3).
+- Kabinettsprotokolle 1962, 99-101 (Jan. 17, Pakistan) and 187 (Mar. 16, the foundation).
+- The annexed country list and reasons to Allardt's arms paper (AAPD, no. 30) are not printed (VS-Bd. 5040).
+### Dates and names to settle
+- cal.1962-01-10.west-germany: the towns and days of Lübke's visit to Liberia, Guinea and Senegal (no place set).
+## Akten zur Auswärtigen Politik 1962, the r22 set, nos. 40, 42, 43, 48, 52, 53, 58, 60 (aapd-1962-r22, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r22-sonnet.md)
+- PA/AA, VS-Bd. 5079, 5108, 5167, 3522 and 5068, and B 12, B 20-200, B 66 and B 94: the records behind the notes, registered as witnesses, none held.
+- B 20-200, Bd. 608: the Turkish memorandum of Feb. 1, 1962, on association (cal.1962-02-01.turkey).
+- DDF 1962, I, 123-27: the French record of the EEC Council of Feb. 6, 1962, on the African association (cited at AAPD 284 n.3; cal.1962-02-05.european-community-6).
+## Documents diplomatiques français 1962, I, the r11 set, nos. 37, 41, 43, 44, 46-48, 51, 52, 58 (ddf-1962-1-r11, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r11-sonnet.md)
+- Alphand's separate telegram on Rusk's views of Cuba (DDF 1962, I, 179 n.3, not printed; cal.1962-02-17.cuba).
+### Dates and names to settle
+- The Abidjan, Brazzaville and Yaoundé conferences before Tananarive are named without dates (DDF 1962, I, 94 n.1).
+## Akten zur Auswärtigen Politik 1962, the r23 set, nos. 61, 67, 68, 71, 74, 75 (aapd-1962-r23, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r23-sonnet.md)
+### Dates and names to settle
+- cal.1961-11-28.testing (patch frus-1961-11-7, not yet merged): AAPD 1962, no. 61, 295 n.32, has the talks running from Nov. 28 to Dec. 21 without progress; add the cite there once merged.
+- cal.1961-12-05.congo: AAPD 1962, no. 61, 294 n.29, dates the U.N. military action against Katanga from Dec. 14 (Check written).
+- Keith Kyle's polity: the volume's index calls him an American journalist; the text calls him a former correspondent of the *Economist* (sources/people.yaml, left without polity).
+## Akten zur Auswärtigen Politik 1962, the r24 set, documents 76–104 (aapd-1962-r24, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r24-sonnet.md)
+- p. 507, the last note of document 100: de Gaulle to Gavin, Feb. 20, 1962, on a NATO nuclear force (DDF 1962, I, 199), for the reader of document 100.
+- AAPD 1962, no. 98, 496 n.39: Grewe's telegram 3413, VS-Bd. 4036, has the American draft paper on non-proliferation in full.
+## Akten zur Auswärtigen Politik 1962, the r25 set, documents 106–133 (aapd-1962-r25, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r25-sonnet.md)
+- Records the notes name, not opened: *Kabinettsprotokolle 1962* for Apr. 25 and Sept. 21 (back pay in Togo and Cameroon; cal.1962-04-25.togo, cal.1962-09-21.togo); FRUS 1961-63, Microfiche Supplement, doc. 296 (the Lausanne talk); DDF 1962, I, 245-47 (Jansen and Soutou), 330-35 (Luxembourg), 381-98 (Turin); Kroll, *Lebenserinnerungen*, 524-25, 556-57; Couve de Murville, *Politique étrangère*, 371-73; Spaak, *Memoiren*, 538-39.
+- cal.1961-07-11.austria: the *Süddeutsche Zeitung*'s article of Sept. 13, 1961, on the Kulturwerk, for the day of Ertl's press conference.
+- Ministerialrat Stelle (Transport Ministry) has no register row: the index of persons has another Stelle and gives no first name.
+## Akten zur Auswärtigen Politik 1962, the r26 set, nos. 134-162 in part (aapd-1962-r26, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r26-sonnet.md)
+- `cal.1961-02-27.china-leadership-12` calls Morocco's acting foreign minister "Ahmed Boucetta"; AAPD 1962's index of persons has Omar Boucetta as acting foreign minister Mar.-May 1961. Check added to the entry at the merge; check the record it rests on.
+- The participant list of the Vienna talk (AAPD 1962, no. 138, 651) has Louis Marquet; the index of persons has Alois Marquet.
+- Lübke's state visit to Austria ends Mar. 29 (no. 136, n.2) or Mar. 31 (no. 138, n.2).
+- Adenauer's statement on British entry is Apr. 9 in the text of no. 162 and Apr. 10 in its n.13 (Bundestag).
+- Erhard's letter to Wahlen is printed as Dec. 21, 1962 at no. 136, n.9; read as 1961.
+- To read: FRUS 1961-63, XIII, 370 (Taylor to Kennedy, Apr. 3, 1962); DDF 1962, I, 376 (de Leusse, Mar. 31).
+## Documents diplomatiques français 1962, tome I, nos. 102-127 in part (ddf-1962-1-r13, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r13-sonnet.md)
+- The day of Mohammed V's funeral (356, 359); cal.1961-02.morocco and -2 carry Checks. Where: *L'Année politique 1961*.
+- The day of La Pradelle's talk with Salah Nasr (345; cal.1962-03-26.egypt). Where: the records of the Levant service.
+- Ethiopia's note of Dec. 14, 1961, and Addis dispatch 559/DAM dated Dec. 4 (329 n.5): the order of the two (cal.1961-12-14.ethiopia, cal.1961-12-04.ethiopia). Where: the French diplomatic archives.
+- Records the notes name, not held: the witness rows of this run.
+## AAPD 1962, docs. 169-204 as assigned (aapd-1962-r27, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r27-sonnet.md)
+### Records to fetch
+- *Die Bundesrepublik Deutschland und Frankreich. Dokumente 1949 bis 1963*, Bd. 1, ed. Horst Möller and Klaus Hildebrand (1997), 879-881: prints Jansen's circular of Apr. 17, 1962 (AAPD, no. 174); not held. The patch dates "Made public" 1997 on the entries from the circular.
+- Krone, *Tagebücher*, II, 57 and 62-63; Osterheld, *Kanzlerjahre*, 110-11; Lahr, *Zeuge*, 360-61: the Cadenabbia talks around AAPD, nos. 176 and 188.
+### Points to verify
+- AAPD, no. 185, 838 n.5 dates the British application for the Coal and Steel Community Feb. 28, 1962, against cal.1962-03-02.britain.
+## Documents diplomatiques français 1962, tome I, nos. 138-162 in part (ddf-1962-1-r14, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r14-sonnet.md)
+- Wu Yu Chong's Peking speech of November 1961 on Stalin (521 n.1; perhaps Wu Yuzhang 吴玉章): the name and the day.
+- The day of the *Izvestia* issue printing the Apr. 16 Xinhua communiqué and the article on peaceful coexistence (529).
+- Records the notes name, not held: the witness rows of this run.
+## Akten zur Auswärtigen Politik 1962, the r28 set, documents 206-225 as assigned (aapd-1962-r28, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r28-sonnet.md)
+- The archive files and newspapers the notes cite are in the witness registry, none read. FRUS 1961-63, XV, 142-50, to be compared with the entries of May 12-15, 1962.
+### Dates and names to settle
+- `cal.1962-05-30.european-community-2` tells Adenauer "très fatigué" from AAPD no. 271; no. 222 has him "allmählich auch etwas müde". The reader of no. 271 to compare.
+- `cal.1962-05-26.european-community` (no. 222 n.5) has Cattani's wording handed to de Gaulle on May 26; n.4 has them meet on May 25 (`cal.1962-05-25.european-community`). DDF 1962, I, 551 f. should settle the day.
+- The 561 Walther pistols delivered to Portugal against end-use assurances (no. 219 n.17, pointing to no. 4 n.27, which has the date).
+## AAPD 1962, May 31 to June 16 (aapd-1962-r29, merged Dec. 24, 2026)
+- FRUS 1961-63, Western Europe; Berlin, microfiche supplement, doc. 347 (the amended draft principles of May 29, 1962; cal.1962-05-29.berlin-and-vienna).
+- FRUS 1961-63, XV, pp. 161-172 (Rusk and Dobrynin, May 30); XIII, pp. 708-718, and DDF 1962, I, pp. 542-544 and 581-584 (Rusk and Alphand).
+- *Bulletin of the EEC* 8/1962, pp. 15-17 (the ministerial meetings on Denmark and Norway; cal.1962-06-19.european-community-3, cal.1962-07-04.european-community-3).
+- *Kabinettsprotokolle* 1962, pp. 277-278 (the Cabinet of May 30 on East Germany's credit wishes; cal.1962-05-30.east-germany-3).
+## DDF 1962, I, nos. 166-195 in part (ddf-1962-1-r15, merged Dec. 24, 2026)
+- DDF 1962, I, no. 170, 551 (drafted June 1) calls Cattani's Paris visit recent and gives no day; DDF 1962, II, no. 4, 10 n.5 gives none either (`cal.1962-05-25.european-community`, May 25 by AAPD). The June 1 entry is combined into it.
+- The people register has two keys each for Cattani (`attilio-cattani`, `cattani-attilio`) and Raab (`raab-julius`, `julius-raab`).
+- DDF 1962, I, no. 200, 688 bears on the date of Dahomey's accords with Moscow (`cal.1962-06-23.senegal`, `cal.1962-06-28.dahomey`).
+## AAPD 1962, nos. 254-294 (aapd-1962-r30, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r30-sonnet.md)
+- Osterheld, *Kanzlerjahre*, pp. 138-139, on the cabinet committee on British entry that was not formed (no. 291, 1299 n.14; cal.1962-07-17.european-community-11).
+- *Ben Gurion und Adenauer*, pp. 330-344 (no. 268, 1185 n.9; cal.1960-03-14.israel-3).
+- Stiftung Bundeskanzler-Adenauer-Haus, III/61: Adenauer's talk with Modibo Keita, June 7, 1962 (no. 268, 1186 n.11; cal.1962-06-07.mali).
