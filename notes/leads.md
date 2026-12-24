@@ -4886,3 +4886,22 @@ Undated in the book, for another source:
 ### Records not yet read
 - *New York Times*, Dec. 8, 1961, front page, the analysis of the Soviet tests (FRUS VII, doc. 108; cal.1961-12-08.testing).
 - Balafrej's United Press interview, early December 1961 (FRUS XXI, doc. 126; cal.1961-12-05.morocco).
+## FRUS Mar. 4-5, 1964 (frus-1964-03-2, Sonnet reader, merged Dec. 24, 2026)
+- McCone's talk with Baker on the reconnaissance office (XXXIII, doc. 194 n.1; cal.1964-03-04.intelligence-2, cal.1964-03-12.intelligence): the day. CIA, DCI (McCone) Files, Job 80-B01285A, Transcripts, 18 Feb.-15 Apr. 64, box 7, or the Baker Panel's papers.
+- The NSC 523rd meeting's hour (cal.1964-03-05.vietnam-4): FRUS I, doc. 71 gives 4:30, XXXI, doc. 9, 4:55-5:30 from the President's Daily Diary (used). The Diary itself not reached (discoverlbj.org refused the request).
+- cal.1964-03-09.vietnam-4 (Forrestal to Bundy on Lodge's requests) and cal.1964-03-09.vietnam-2 ([[w.preston-war-council]], 139: Forrestal to Bundy, the same day, on French diplomacy) are perhaps one memorandum: Preston p. 139 and n.25; NSF, Vietnam Country File, vol. V; Declassified Documents, 1978, 128C.
+- Badeau's delivery of Kennedy's draft letter, Oct. 5, 1963 (cal.1963-10-05.egypt): FRUS 1961-63, XVIII, doc. 325's note has more of Nasser's answer (something along its lines "might be possible"; fear of propaganda from other Arab states; whether Israel would accept IAEA safeguards), from telegram 799 from Cairo, Oct. 8. Not told yet.
+- cal.1964-03.egypt (Talbot's visit, "Check: the days"): Talbot saw Nasser on Mar. 3 (FRUS 1964-68, XVIII, docs. 24-25).
+- XVII, doc. 140: the days of Petrescu's and Zhegalin's words: telegrams after 592 from Bucharest.
+- XV, doc. 15 n.2: the day of McGhee's talk with Erhard after de Gaulle's: telegram 2993 from Bonn.
+- XXXIII, docs. 479 and 480: whether they report one Yost-Bunche talk (cal.1964-03-05.cyprus-2).
+- XXXI, doc. 9: FitzGerald's account of Mar. 6 (CIA, DCI Files) may give more of the debate.
+- XVIII, doc. 25: the writing of Johnson's letter to Nasser (doc. 20); Mrs. Kennedy's letter not found.
+- XXVI, doc. 35: the fourth minister at Bangkok on Mar. 3 (Razak, Thanat, Lopez and Subandrio are named).
+## FRUS of Mar. 6-9, 1964 (frus-1964-03-3, Sonnet reader, merged Dec. 24, 2026)
+- Unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+- XXIV, 287 dates Khrushchev's circular on frontier disputes Dec. 21; the calendar has it at Dec. 31, 1963: the circular's own text would settle it (`cal.1964-03-06.ethiopia`).
+- XV, doc. 17 n.3 dates Bonn telegram 2513 Jan. 19, XV, doc. 5 gives Jan. 17: the telegram, Central Files, POL 32-4 GER (`cal.1964-01-19.west-germany`).
+- The Leyland bus contract and European sales to Cuba (XXXII, doc. 249), undated there: `cal.1964-03-06.cuba-5`.
+- The talk on Cuba and Vietnam in the Johnson-Russell call of Mar. 9, not printed (XXXI, doc. 396): Johnson Library, Tape F64.16, Side B, PNO 3 (`cal.1964-03-09.latin-america`).
+- Whether Komer's "UAR/Israeli Missile Problem" paper of Mar. 6 (XVIII, doc. 27 n.4) is the paper of that title at `cal.1964-02-15.israel`.
