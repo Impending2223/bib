@@ -6008,3 +6008,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Castro's letter to the U.N. Secretary-General and Khrushchev's April letter (FRUS XI): texts and dates.
 - cal.1964-05-06.latin-america-panama: the Panamanian Ambassador is not named.
 - cal.1964-05-04.cyprus-5: Khrushchev in *Izvestiia*, May 4, 1964, on Cyprus: read the Russian text.
+
+## FRUS of May 7-9, 1964 (frus-1964-05-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-05-3-sonnet.md)
+
+#### Foreign
+
+- cal.1964-05-07.egypt-4: the Ottawa speech of Douglas-Home that Nasser recalls (FRUS 1964–68, XXI, doc. 336): its day and words; look in the Prime Minister's February 1964 visit to Ottawa.
+- cal.1964-05-07.egypt-2: Adzhubei's statement in Paris on surface-to-surface missiles (FRUS 1964–68, XVIII, doc. 52): its day; the Paris press of spring 1964.
+- cal.1964-05-09.indonesia-2: the day of Adenauer's call to editors not to vilify Sukarno (FRUS 1964–68, XXVI, doc. 47).
+- cal.1964-05-07.testing-3: the day of a Soviet visit to the McMurdo reactor (FRUS 1964–68, XI, doc. 27).
+- cal.1964-05-07.united-nations-3: Barton's paper on a consolidated account (FRUS 1964–68, XXXIII, doc. 296 n.6, "not found").

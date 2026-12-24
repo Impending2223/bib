@@ -210,3 +210,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05-04 | *Izvestiia* | interview | Khrushchev supports Makarios on Cyprus | FRUS 1964-68, XVI, doc. 39 n.4 (not read) | frus-1964-05-2
 1964-05-05 | *New York Times* | article (Tad Szulc) | Moscoso's resignation; Latin American disillusionment with the Alliance | FRUS 1964-68, XXXI, doc. 12 n.2 | frus-1964-05-2
 1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
+1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
+1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3
