@@ -11066,7 +11066,7 @@ entries:
     thread: opinion
     also: [elections-1960]
     c: 'Gallup, July 30–Aug. 4: Nixon 50 percent, Kennedy 44.{1} Released Aug. 16; six percent undecided.{2}'
-    n: '[[w.kallina-kennedy-v-nixon]], 96, 104, 235 n.39; [[w.nixon-rn]], 217 (Gallup after the convention: Nixon-Lodge ahead); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. Check: Nixon, 217, gives Nixon-Lodge 53 percent to 47; of the two, 50 and 44 are 53.2 and 46.8. To check: [[w.gallup-poll]], III, 1681. Names: Nixon, Kennedy.'
+    n: '[[w.kallina-kennedy-v-nixon]], 96, 104, 235 n.39; [[w.nixon-rn]], 217 (Gallup after the convention: Nixon-Lodge ahead); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. [[w.farrell-richard-nixon]], 626 (n.: Nixon ahead 50 to 44 after the convention). Check: Nixon, 217, gives Nixon-Lodge 53 percent to 47; of the two, 50 and 44 are 53.2 and 46.8. To check: [[w.gallup-poll]], III, 1681. Names: Nixon, Kennedy.'
     src:
       c: 53a7b6f1
       rows:
@@ -11075,38 +11075,8 @@ entries:
         - 'w.ambrose-nixon-1987 560: 1'
         - 'w.cq-weekly-report Sept. 16, 1960, 1587: 2'
         - 'w.cq-weekly-report Nov. 4, 1960, 1832: 1'
+        - 'w.farrell-richard-nixon 626: ?'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
-    conflict:
-      - field: n
-        ours: '[[w.kallina-kennedy-v-nixon]], 96, 104, 235 n.39; [[w.nixon-rn]], 217 (Gallup after the convention: Nixon-Lodge ahead); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. Check: Nixon, 217, gives Nixon-Lodge 53 percent to 47; of the two, 50 and 44 are 53.2 and 46.8. To check: [[w.gallup-poll]], III, 1681. Names: Nixon, Kennedy.'
-        theirs: '[[w.kallina-kennedy-v-nixon]], 96, 104, 235 n.39; [[w.nixon-rn]], 217 (Gallup after the convention: Nixon-Lodge ahead); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.farrell-richard-nixon]], 626 (n.: Nixon ahead 50 to 44 after the convention). Check: Nixon, 217, gives Nixon-Lodge 53 percent to 47; of the two, 50 and 44 are 53.2 and 46.8. To check: [[w.gallup-poll]], III, 1681. Names: Nixon, Kennedy.'
-        base: '[[w.kallina-kennedy-v-nixon]], 96, 104, 235 n.39; [[w.nixon-rn]], 217 (Gallup after the convention: Nixon-Lodge ahead); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 16, 1960, 1587. Check: Nixon, 217, gives Nixon-Lodge 53 percent to 47; of the two, 50 and 44 are 53.2 and 46.8. To check: [[w.gallup-poll]], III, 1681. Names: Nixon, Kennedy.'
-        from: git merge lists/cal/196008.yaml
-      - field: src
-        ours:
-          c: 53a7b6f1
-          rows:
-            - 'w.kallina-kennedy-v-nixon 96: 1'
-            - 'w.nixon-rn 217: 1'
-            - 'w.ambrose-nixon-1987 560: 1'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1587: 2'
-            - 'w.cq-weekly-report Nov. 4, 1960, 1832: 1'
-        theirs:
-          c: 53a7b6f1
-          rows:
-            - 'w.kallina-kennedy-v-nixon 96: 1'
-            - 'w.nixon-rn 217: 1'
-            - 'w.ambrose-nixon-1987 560: 1'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1587: 2'
-            - 'w.farrell-richard-nixon 626: ?'
-        base:
-          c: 53a7b6f1
-          rows:
-            - 'w.kallina-kennedy-v-nixon 96: 1'
-            - 'w.nixon-rn 217: 1'
-            - 'w.ambrose-nixon-1987 560: 1'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1587: 2'
-        from: git merge lists/cal/196008.yaml
     variants:
       - unit: '1'
         witness: w.nixon-rn
@@ -21312,39 +21282,15 @@ entries:
     thread: elections-1960
     also: [opinion]
     c: A Gallup Poll released this day, its second trial heat since the conventions, has Nixon and Kennedy tied at 47 percent, 6 percent undecided; the first had Nixon 50, Kennedy 44.{1}
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1556. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. Names: Nixon, Kennedy.'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1556. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. [[w.farrell-richard-nixon]], 626 (n.: the Labor Day tie). Names: Nixon, Kennedy.'
     src:
       c: 6fbac669
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, 1556: 1'
         - 'w.cq-weekly-report Sept. 16, 1960, 1587: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, 1832: 1'
+        - 'w.farrell-richard-nixon 626: ?'
     tags: [name:nixon-richard-m, name:kennedy-john-f]
-    conflict:
-      - field: n
-        ours: '[[w.cq-weekly-report]], Sept. 9, 1960, 1556. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. Names: Nixon, Kennedy.'
-        theirs: '[[w.cq-weekly-report]], Sept. 9, 1960, 1556. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. [[w.farrell-richard-nixon]], 626 (n.: the Labor Day tie). Names: Nixon, Kennedy.'
-        base: '[[w.cq-weekly-report]], Sept. 9, 1960, 1556. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. Names: Nixon, Kennedy.'
-        from: git merge lists/cal/196008.yaml
-      - field: src
-        ours:
-          c: 6fbac669
-          rows:
-            - 'w.cq-weekly-report Sept. 9, 1960, 1556: 1'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1587: 1'
-            - 'w.cq-weekly-report Nov. 4, 1960, 1832: 1'
-        theirs:
-          c: 6fbac669
-          rows:
-            - 'w.cq-weekly-report Sept. 9, 1960, 1556: 1'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1587: 1'
-            - 'w.farrell-richard-nixon 626: ?'
-        base:
-          c: 6fbac669
-          rows:
-            - 'w.cq-weekly-report Sept. 9, 1960, 1556: 1'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1587: 1'
-        from: git merge lists/cal/196008.yaml
   - id: cal.1960-08-30.soviet-union
     when: Aug. 30
     date: '1960-08-30'
