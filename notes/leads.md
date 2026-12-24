@@ -5732,3 +5732,12 @@ Items the book gives no year for, with the entry concerned in brackets.
 - Reagan's "welfare queens" talk (p. 349), dated by no source read; look in coverage of the 1976 campaign.
 - An unnamed Defense official on LeMay's "screws loose" (p. 357), dated by no source read; look at the sources of notes 116-117.
 - The remarks on H. L. Hunt's wealth and private life (p. 336) and Kubrick's LeMay model (p. 357), dated by no source read.
+## Churchill and Vander Wall, *The COINTELPRO Papers*, pp. 91-164 (cointelb-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cointelb-sonnet.md)
+Each awaits a source that gives its time; the book gives none.
+- Brown's five-year sentence and Sellers's indictment (112, 126): a history of SNCC or the court records.
+- The Harlem Mau Mau on the target list (117): the source the book quotes there.
+- "If Obadele can be kept off the streets" (117): the memorandum quoted.
+- The coloring book the Sacramento infiltrator had printed (159): Book III, 210.
+- James A. Harrison's recruitment as informant (chapter notes): the suit's records.
+- The spurious letter to Cleaver, the US eviction, the Cleveland, Miss., chapter and the Florida program (149): told in one entry as of the year to May 1970; the Oct. 21, 1969 Moore memorandum should fix their days.
+- George Jackson's ten years served by 1970 (363 n.139): his sentencing, about 1960.

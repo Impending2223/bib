@@ -19,12 +19,12 @@ The pace (the owner, Dec. 23, evening, by the queue session): at most four reade
 |---|---|---|
 | `w.hsca-final-report` | 1-512, its whole body | merged |
 | S. Rep. 94-465 | 225-254, 281-349, and the units left out before | merged |
-| `w.churchill-cointelpro-papers` | to 90 | merged |
+| `w.churchill-cointelpro-papers` | to 164 | merged |
 | | 91-164 (cointelb) | being read |
 | | 165-230 (the New Left) | not begun |
 | | 231-327 (AIM, conclusion) | not begun: mostly after the span; skim for what falls in it |
 | `w.carter-politics-of-rage-1995` | 7-370 | merged (324-370 compared again with the pages by a second reader, `notes/book-checks/carter2b-check-sonnet.md`: the first left no note) |
-| | 371-468 (carter2c) | being read: 1969-70 and the primaries of 1972 and 1976 only |
+| | 371-468 (carter2c) | read, waiting for its merge (22 entries of Jan.-Feb. 1972 held: the calendar has no section for them): 1969-70 and the primaries of 1972 and 1976 only |
 
 `main` (40a2e127) was joined at f1206c70.
 
