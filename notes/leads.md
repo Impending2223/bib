@@ -5800,3 +5800,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The record of Pachachi's meeting with the President, June 1 (XIX, doc. 132 n.2): none found.
 - cal.1967-06-01.jordan: the day Jordan asked the training detachment out (Hoopes, June 1; XIX, doc. 137 n.5, May 31).
 - cal.1967-06-01.middle-east-six-day-war-13: 25 A-4Es in Walt Rostow's note against 24 in XIX, doc. 108.
+
+## FRUS of June 7, 1967 (frus-1967-06-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-4-sonnet.md)
+
+- cal.1967.korea: the day of Yu Chin-o's demands; whether the Embassy's finding on the irregularities is Airgram A-33 of July 20 (FRUS XXIX, pt. 1, doc. 118).
+- cal.1967-05.latin-america-dominican-republic: the day of BRUC's boycott decision, after May 5 (FRUS XXXII, doc. 203).
+- cal.1967-06-08.afghanistan: the day and terms of the loans' approval, by June 22, telegram 214155 to Kabul (FRUS XXV, doc. 544, n.3).
+- cal.1967-06-06.lebanon, cal.1967-06-07.tunisia: the Lebanese, Arab-state and Tunisian accounts of the June 6-7 meetings and breaks (FRUS XIX, docs. 177 and 200; XXIV, doc. 172).
