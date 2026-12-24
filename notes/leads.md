@@ -4918,3 +4918,14 @@ Undated in the book, for another source:
 - I, 76: no record of Johnson's meeting with Bohlen on Mar. 12.
 - XXXIII, 195: the statute H.R. 950 became, signed Mar. 26.
 - XXV, 26: FRUS's persons list gives Morarji Desai; the Desai of the talks is M. J. Desai, tagged so.
+
+## FRUS of Mar. 13-16, 1964 (frus-1964-03-5, Sonnet reader, merged Dec. 24, 2026)
+
+- cal.1964-03-16.laos: the CIA station chief in Saigon who reported Khiêm's call is not named in FRUS XXVIII, doc. 15.
+- cal.1964-04-06.space: which Karpov of the Soviet Embassy (Viktor P. Karpov has a register row; the document gives the surname alone; tagged mr-karpov).
+- cal.1964-03-12.angola-2: "Mr. Waller" of the Special Group minutes (tagged mr-waller; perhaps John Waller).
+- cal.1964-03-13.cambodia-2: "Spivack" signs the Phnom Penh telegram; tagged herb-spivack, whose row has no other use: whether it is the chargé.
+- cal.1964-03-17.vietnam-2, cal.1964-03-14.vietnam-5: Greene's and LeMay's papers are quoted only through the Joint Secretariat's history (FRUS I, doc. 82 n.3).
+- cal.1964-03-14.defense: the day in 1961 on which Kennedy continued Eisenhower's nuclear instructions is not given.
+- `cal.1961-01-18.intelligence-15` (NSCID 1 revised, XXXIII, doc. 196 n.3) and `cal.1961-01-18.intelligence-14` (NSCID 1 issued; unmerged patch frus-1966-09-4) may tell one unit: the merger of that patch to compare.
+- FRUS 1961-63, XI, docs. 352-353 (June 25-26, 1963): the Cuban note on overflights, the MiG 21 approaches, the Swiss message, the procedures agreed and State and INR's reading are untold beyond `cal.1963-06.cuba-3`.

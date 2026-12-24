@@ -18372,10 +18372,10 @@ entries:
     date: '1961-05-31'
     place: paris
     thread: berlin-and-vienna
-    c: Paris.{1} De Gaulle advises firmness on Berlin.{2} "I am the man who accompanied Jacqueline Kennedy to Paris."{3} De Gaulle also told Kennedy that he did not believe the U.S. could succeed in the course it was pursuing in Vietnam, by Bohlen's memorandum of Mar. 12, 1964.{4}
-    n: '[FRUS 1964–68, I, doc. 76](https://history.state.gov/historicaldocuments/frus1964-68v01/d76) (as Bohlen recalls). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 150 (the meeting; de Gaulle on Berlin); [[w.fursenko-khrushchevs-cold-war]], 359 ("It is annoying to both sides that Berlin should be located where it is"; sixty thousand tons of French meat); [[w.sorensen-kennedy]], 559–62. FRUS 1961–63, XIV, docs. [30](https://history.state.gov/historicaldocuments/frus1961-63v14/d30), [31](https://history.state.gov/historicaldocuments/frus1961-63v14/d31). [[w.schlesinger-thousand-days-1965]], 349–57. [[w.reeves-president-kennedy]], 144–55. To check: [[w.gaulle-memoires-despoir]]; *Time* correspondents'' dispatches: Elson, 1069 and 1075, London, June 2, 1961; Prendergast, 2368, Paris, June 1; Steele, 2368 and 2428, Paris, June 1–2, Time archives (cited by [[w.reeves-president-kennedy]], 148). Names: de Gaulle, Jacqueline Kennedy.'
+    c: 'Paris.{1} De Gaulle advises firmness on Berlin.{2} "I am the man who accompanied Jacqueline Kennedy to Paris."{3} At their meeting on June 1 de Gaulle told Kennedy the main reason for the force de frappe: one cannot be sure the Americans would use their nuclear weapons, for fear of exposing their own country to destruction.{4}'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 150 (the meeting; de Gaulle on Berlin); [[w.fursenko-khrushchevs-cold-war]], 359 ("It is annoying to both sides that Berlin should be located where it is"; sixty thousand tons of French meat); [[w.sorensen-kennedy]], 559–62; [[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology: Kennedy visit May 31-June 2); [[w.akten-zur-auswartigen-politik]], no. 70, 364 and n.22. FRUS 1961–63, XIV, docs. [30](https://history.state.gov/historicaldocuments/frus1961-63v14/d30), [31](https://history.state.gov/historicaldocuments/frus1961-63v14/d31). [[w.schlesinger-thousand-days-1965]], 349–57. [[w.reeves-president-kennedy]], 144–55. To check: [[w.gaulle-memoires-despoir]]; *Time* correspondents'' dispatches: Elson, 1069 and 1075, London, June 2, 1961; Prendergast, 2368, Paris, June 1; Steele, 2368 and 2428, Paris, June 1–2, Time archives (cited by [[w.reeves-president-kennedy]], 148). Names: de Gaulle, Jacqueline Kennedy.'
     src:
-      c: 9e91458b
+      c: 9001cfd2
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 150: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d30: 1, 2, 3'
@@ -18386,98 +18386,13 @@ entries:
         - 'via w.reeves-president-kennedy 148 n.the-two-presidents-talked-for-almost: 2'
         - 'w.fursenko-khrushchevs-cold-war 359: 1, 2, 3'
         - 'w.sorensen-kennedy 559–62: 1, 2'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d76: 4'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
+        - 'w.akten-zur-auswartigen-politik no. 70, 364 and n.22: 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Bohlen (1964): de Gaulle also told Kennedy that he did not believe the U.S. could succeed in the course it was pursuing in Vietnam (memorandum of Mar. 12, 1964, [FRUS 1964–68, I, doc. 76](https://history.state.gov/historicaldocuments/frus1964-68v01/d76)).'
     tags: [name:kennedy-jacqueline, name:de-gaulle-charles, name:kennedy-john-f, a:place:paris, a:place:berlin]
-    conflict:
-      - field: c
-        ours: Paris. De Gaulle advises firmness on Berlin. "I am the man who accompanied Jacqueline Kennedy to Paris." De Gaulle also told Kennedy that he did not believe the U.S. could succeed in the course it was pursuing in Vietnam, by Bohlen's memorandum of Mar. 12, 1964.
-        theirs: 'Paris. De Gaulle advises firmness on Berlin. "I am the man who accompanied Jacqueline Kennedy to Paris." At their meeting on June 1 de Gaulle told Kennedy the main reason for the force de frappe: one cannot be sure the Americans would use their nuclear weapons, for fear of exposing their own country to destruction.'
-        base: Paris. De Gaulle advises firmness on Berlin. "I am the man who accompanied Jacqueline Kennedy to Paris."
-        from: git merge lists/cal/196105.yaml
-      - field: cuts
-        ours:
-          -
-            - 6
-            - '1'
-          -
-            - 44
-            - '2'
-          -
-            - 104
-            - '3'
-          -
-            - 262
-            - '4'
-        theirs:
-          -
-            - 6
-            - '1'
-          -
-            - 44
-            - '2'
-          -
-            - 104
-            - '3'
-          -
-            - 316
-            - '4'
-        base:
-          -
-            - 6
-            - '1'
-          -
-            - 44
-            - '2'
-          -
-            - 104
-            - '3'
-        from: git merge lists/cal/196105.yaml
-      - field: n
-        ours: '[FRUS 1964–68, I, doc. 76](https://history.state.gov/historicaldocuments/frus1964-68v01/d76) (as Bohlen recalls). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 150 (the meeting; de Gaulle on Berlin); [[w.fursenko-khrushchevs-cold-war]], 359 ("It is annoying to both sides that Berlin should be located where it is"; sixty thousand tons of French meat); [[w.sorensen-kennedy]], 559–62. FRUS 1961–63, XIV, docs. [30](https://history.state.gov/historicaldocuments/frus1961-63v14/d30), [31](https://history.state.gov/historicaldocuments/frus1961-63v14/d31). [[w.schlesinger-thousand-days-1965]], 349–57. [[w.reeves-president-kennedy]], 144–55. To check: [[w.gaulle-memoires-despoir]]; *Time* correspondents'' dispatches: Elson, 1069 and 1075, London, June 2, 1961; Prendergast, 2368, Paris, June 1; Steele, 2368 and 2428, Paris, June 1–2, Time archives (cited by [[w.reeves-president-kennedy]], 148). Names: de Gaulle, Jacqueline Kennedy.'
-        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 150 (the meeting; de Gaulle on Berlin); [[w.fursenko-khrushchevs-cold-war]], 359 ("It is annoying to both sides that Berlin should be located where it is"; sixty thousand tons of French meat); [[w.sorensen-kennedy]], 559–62; [[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology: Kennedy visit May 31-June 2); [[w.akten-zur-auswartigen-politik]], no. 70, 364 and n.22. FRUS 1961–63, XIV, docs. [30](https://history.state.gov/historicaldocuments/frus1961-63v14/d30), [31](https://history.state.gov/historicaldocuments/frus1961-63v14/d31). [[w.schlesinger-thousand-days-1965]], 349–57. [[w.reeves-president-kennedy]], 144–55. To check: [[w.gaulle-memoires-despoir]]; *Time* correspondents'' dispatches: Elson, 1069 and 1075, London, June 2, 1961; Prendergast, 2368, Paris, June 1; Steele, 2368 and 2428, Paris, June 1–2, Time archives (cited by [[w.reeves-president-kennedy]], 148). Names: de Gaulle, Jacqueline Kennedy.'
-        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 150 (the meeting; de Gaulle on Berlin); [[w.fursenko-khrushchevs-cold-war]], 359 ("It is annoying to both sides that Berlin should be located where it is"; sixty thousand tons of French meat); [[w.sorensen-kennedy]], 559–62. FRUS 1961–63, XIV, docs. [30](https://history.state.gov/historicaldocuments/frus1961-63v14/d30), [31](https://history.state.gov/historicaldocuments/frus1961-63v14/d31). [[w.schlesinger-thousand-days-1965]], 349–57. [[w.reeves-president-kennedy]], 144–55. To check: [[w.gaulle-memoires-despoir]]; *Time* correspondents'' dispatches: Elson, 1069 and 1075, London, June 2, 1961; Prendergast, 2368, Paris, June 1; Steele, 2368 and 2428, Paris, June 1–2, Time archives (cited by [[w.reeves-president-kennedy]], 148). Names: de Gaulle, Jacqueline Kennedy.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: 9e91458b
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 150: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d30: 1, 2, 3'
-            - 'w.schlesinger-thousand-days-1965 349–56: 1, 2, 3'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 150 n.29a: 1, 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 150 n.29b: 1, 2'
-            - 'w.reeves-president-kennedy 144–55: 1, 2, 3'
-            - 'via w.reeves-president-kennedy 148 n.the-two-presidents-talked-for-almost: 2'
-            - 'w.fursenko-khrushchevs-cold-war 359: 1, 2, 3'
-            - 'w.sorensen-kennedy 559–62: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d76: 4'
-        theirs:
-          c: 9001cfd2
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 150: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d30: 1, 2, 3'
-            - 'w.schlesinger-thousand-days-1965 349–56: 1, 2, 3'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 150 n.29a: 1, 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 150 n.29b: 1, 2'
-            - 'w.reeves-president-kennedy 144–55: 1, 2, 3'
-            - 'via w.reeves-president-kennedy 148 n.the-two-presidents-talked-for-almost: 2'
-            - 'w.fursenko-khrushchevs-cold-war 359: 1, 2, 3'
-            - 'w.sorensen-kennedy 559–62: 1, 2'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
-            - 'w.akten-zur-auswartigen-politik no. 70, 364 and n.22: 4'
-        base:
-          c: 85c91de6
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 150: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d30: 1, 2, 3'
-            - 'w.schlesinger-thousand-days-1965 349–56: 1, 2, 3'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 150 n.29a: 1, 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 150 n.29b: 1, 2'
-            - 'w.reeves-president-kennedy 144–55: 1, 2, 3'
-            - 'via w.reeves-president-kennedy 148 n.the-two-presidents-talked-for-almost: 2'
-            - 'w.fursenko-khrushchevs-cold-war 359: 1, 2, 3'
-            - 'w.sorensen-kennedy 559–62: 1, 2'
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05.economy
     when: May
     date: 1961-05
