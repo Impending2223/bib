@@ -36,5 +36,5 @@ How the list was made: each document's text, source note and footnotes were gone
 ## Merger's changes before the merge
 
 - cal.1961-11-16.testing-3 and cal.1961-11-21.testing-3 dropped: the same two letters as frus-1961-11-6's cal.1961-11-16.testing and cal.1961-11-21.testing; doc. 69's matter goes to those by cite, to-check and add-words.
-- Lines running past 100 words split into parts: cal.1961-11-07.berlin-and-vienna-9, cal.1961-11-09.berlin-and-vienna-11, cal.1961-11-17.defense-3.
+- Lines running past 100 words split into parts: cal.1961-11-07.berlin-and-vienna-26, cal.1961-11-09.berlin-and-vienna-11, cal.1961-11-17.defense-3.
 - "Rodríguez Echavarría" as the tree writes it (FRUS has it without accents). name:callegos retagged name:gallegos.

@@ -4194,6 +4194,94 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The date of the governors' "Third Annual Conference" (Clark's list, 3344; Senate hearings, p. 287): cal.1964-04-08.civil-rights-bill-79.
 - The date of McCulloch's letter to Representative May (110 Cong. Rec. 2542; 3370).
 - Arthur Krock's New York Times column Fountain quotes (3368): date and text.
+## FRUS documents of Nov. 3-5, 1961 (frus-1961-11-2, Sonnet reader, merged Dec. 23, 2026)
+### Foreign
+- FRUS 1961-63, XIX, doc. 56: cites "Telegram 262 from Tunis" and Afghan and Pakistani telegrams unread (witnesses, "not held"; cal.1961-11-02.afghanistan-3).
+- Galbraith, *Ambassador's Journal*, 246-47 (cited by FRUS 1961-63, I, doc. 215): a work of the span with its own dated entries; whether the series holds it (cal.1961-11-06.south-asia).
+### National
+- Gromyko's answer to Thompson's approach, awaited by FRUS 1961-63, XIV, doc. 203 (cal.1961-11-03.berlin-and-vienna-5).
+## FRUS documents of Nov. 6-7, 1961 (frus-1961-11-3, Sonnet reader, merged Dec. 23, 2026)
+### Foreign
+- Kennedy's letter of Nov. 2 to Ayub (recalled in cal.1961-11-06.afghanistan): FRUS 1961-63, XIX, doc. 55; no calendar entry found under Nov. 2.
+- Galbraith, *Ambassador's Journal*, 248 (cited by FRUS 1961-63, I, doc. 218 n.1), on the Nehru talk (cal.1961-11-07.south-asia): not read.
+### National
+- The Mason report of 1960 (cal.1961-11-06.foreign-aid): its date and title.
+- "Jordan" at Rusk's meeting of Nov. 6, taken as William J. Jorden (cal.1961-11-06.vietnam-7): Rusk Appointment Book, Johnson Library.
+## FRUS documents of Nov. 8-9, 1961 (frus-1961-11-4, Sonnet reader, merged Dec. 23, 2026)
+### Foreign
+- Kroll, *Lebenserinnerungen*, 524-535, and Grewe, *Rückblenden*, 516-518: for what they add on Kroll's talk, Grewe's recall and the discussions at Bonn, whose days FRUS 1961-63, XIV, doc. 210 does not give; the AAPD for the day of the talk (cal.1961-11-09.berlin-and-vienna-8).
+### National
+- Lemnitzer's journal, L-419-71, for the State meeting of Nov. 7 (cal.1961-11-07.vietnam-15).
+- Taylor's account of the Norstad meeting and summaries of Norstad's Pentagon talks of Nov. 6-7, Taylor Papers, Box 37 (cal.1961-11-07.berlin-and-vienna-7).
+- The seven lines not declassified in FRUS 1961-63, XIV, doc. 205, item 4.
+- Bell's budget memorandum on atmospheric testing: not found by FRUS's editors (VII, doc. 94 n.1; cal.1961-11-09.testing).
+## FRUS documents of Nov. 10-13, 1961 (frus-1961-11-5, Sonnet reader, merged Dec. 23, 2026)
+- cal.1961-11-13.vietnam-15: Wheeler's memorandum to Lemnitzer on carrying out the draft, its date not given in the note (United States-Vietnam Relations, 1945-1967, Book 11, 368-99; FRUS I, doc. 247 n.3).
+- cal.1961-11-12.vietnam-2: the copy of SNIE 10-4-61 Rostow marked for Kennedy, not found (FRUS I, doc. 238 n.2).
+- cal.1961-11-10.afghanistan: Merchant's memorandum to Rusk of Nov. 11, not found (FRUS XIX, doc. 61 n.1).
+- cal.1961-11-13.japan: Tokyo's telegram 1349, its date (Oct. 29) only in the file number 411.9441/10-2961, on the delegation's major issues, not printed (FRUS IX, doc. 232 n.3).
+## FRUS Feb. 7-8, 1964 (frus-1964-02-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The telegrams, memoranda, recordings and letters the footnotes name, all unread: registered as witnesses and behind "To check:" in their entries.
+- Congressional Record, Feb. 7, 1964 (Senate): Mansfield on Guantánamo and Kuchel's support: `cal.1964-02-07.cuba-6`.
+- *Department of State Bulletin*, Mar. 23, 1964, 446-448: Khrushchev's letter on Cyprus and Johnson's reply, whose day no source read gives: `cal.1964-02-07.cyprus-5`.
+- Documents 228, 241 and 287 of the volumes, cross-referenced by XXXII, docs. 232, 238 and XXXIII, doc. 288, not in the copy read.
+- The French announcement of Feb. 7 of the truck deal with Cuba and its terms: `cal.1964-02-07.cuba-11`.
+- Britain's request on Aden in "recent US-UK talks" (XXI, doc. 52), not dated: `cal.1964-02-07.middle-east`.
+- Whether Ball's talk with Kyprianou of XVI, doc. 8, was on Feb. 8 or 9: `cal.1964-02-08.cyprus-6`, `cal.1964-02-09.cyprus`.
+- XXXIII, doc. 456, dates Sandys's talk with Kyprianou Feb. 5; the entry's other Check is open: `cal.1964-02-05.cyprus-3`.
+- Mau, Diem's old Foreign Minister "back in the same job" (I, doc. 37 and n.3): `cal.1964-02-07.vietnam-saigon`.
+### Names not settled
+- Oanh at Finance (I, doc. 37): `cal.1964-02-07.vietnam-saigon`.
+- "Howard", "Jackson", "Thomas" and John Kelly at the Sulky meeting (XI, doc. 6 n.3): `cal.1964-02-07.testing`.
+- Iraq's Prime Minister, not named (XXXIV, doc. 177): `cal.1964-02-07.iraq`.
+### Other
+- Mengzi (I, doc. 37) has no gazetteer key: `cal.1964-02-07.vietnam`.
+- Lowenfeld to Ball on Iraq petroleum, Oct. 24, no year given (XXXIV, doc. 177 n.4).
+## FRUS Feb. 13-14, 1964 (frus-1964-02-4, Sonnet reader, merged Dec. 23, 2026)
+- cal.1964-02-13.vietnam-congress (I, doc. 43) and cal.1964-02-14.vietnam-3 (doc. 44): the Policy Planning Council's draft report and table of contents, State, S/P Files, Lot 70 D 199, Vietnam. Rusk Appointment Book, Johnson Library, for the meeting of Feb. 14.
+- The U-235 entries of Feb. 11 to 14: Seaborg, Journal, VII, 363–400.
+- The Erhard entries of Feb. 13: McGhee, At the Creation of a New Germany, 138–39; telegrams 2883 and 2885 from Bonn.
+- The Kashmir entries of Feb. 13: telegrams 1529 and 1530 from Karachi, Feb. 14.
+- cal.1964-02-14.japan (Reischauer to Hilsman): two pages not declassified.
+- cal.1964-02-13.defense-3 (NSAM 283): the texts of NSAMs 131 and 163.
+### Names not settled
+- "Curtis" (with Timmons), "Davidson", Raymond's full name (XXXII, doc. 326); "Dean" with Rusk on Feb. 14 (XVI, doc. 14).
+## FRUS Feb. 15-19, 1964 (frus-1964-02-5, Sonnet reader, merged Dec. 23, 2026)
+- XXXIII, doc. 464: the questions and answers of Ball's background briefing, Feb. 18, not printed (cal.1964-02-18.cyprus).
+- XXXI, doc. 522: the estimate's last section, "The Outlook for the Leoni Administration," left out of the print, cited in the document (cal.1964-02-19.latin-america-venezuela).
+- *Department of State Bulletin*, Feb. 10 and Mar. 16, 1964: Alexis Johnson's Jan. 20 speech and Rusk's Feb. 27 news conference (cal.1964-01-20.middle-east-2, cal.1964-02-27.cuba).
+- Komer, "The UAR/Israeli Missile Problem," cited in XVIII, doc. 13 as attached, not printed (cal.1964-02-15.israel; witness row).
+- State's paper on Portuguese African Territories, cited in XII, doc. 149 n.2 (cal.1964-02-18.africa-3; witness row).
+- Tokyo telegrams 2390 and 2400 on the ROK-Japan settlement, cited in XXIX, pt. 1, doc. 337 n.3.
+### Names not settled
+- "WW", who opens the GATT agriculture committee at Geneva, Feb. 18; the telegram gives initials only (cal.1964-02-18.trade; FRUS 1964-68, VIII, doc. 228).
+## FRUS Feb. 20-21, 1964 (frus-1964-02-6, Sonnet reader, merged Dec. 23, 2026)
+- I, doc. 50: the CAS team's third appraisal, another reader's; compare its figures with Harkins's (cal.1964-02-21.vietnam-macv).
+- The discussion paper attached to the record of the Cuba meeting, not printed (Johnson Library, NSF, Country File, Cuba, OAS Resolution, Vol. II) (cal.1964-02-21.cuba-4).
+- FRUS 1961-63, XII, Microfiche Supplement, Mexico: the memorandum on Colorado River salinity, cited by XXXI, doc. 346 n.5 (cal.1962-06-29.latin-america).
+- *Public Papers* 1963-64, II, 1117-1122: Johnson at Chamizal, cited by XXXI, doc. 346 n.3 (cal.1964-09-25.latin-america).
+- *Public Papers* 1963-64, I, 81-83: the Johnson-Goulart letters, for their days and words (cal.1963-12.latin-america-brazil).
+- *Public Papers* 1963-64, I: Johnson's and López Mateos's remarks at Los Angeles, Feb. 21, beyond the Vietnam passage (cal.1964-02-21.vietnam).
+## FRUS Feb. 22-25, 1964 (frus-1964-02-7, Sonnet reader, merged Dec. 23, 2026)
+- The Saturday Evening Post column by Stewart Alsop saying Hilsman opposed attacks on the North (cal.1964-02-24.press-and-broadcasting): issue and day. Where to look: the magazine, Feb. 1964.
+- The Saigon stadium bombing in which Americans were killed and wounded (mentioned in I, 59): a search of February's entries for the stadium found none. Where to look: FRUS 1964-68, I; the Saigon press of Feb. 1964.
+- cal.1964-02-24.cyprus-5: what U.N. doc. S/5554 (Feb. 15) prints; FRUS calls it the Thant Plan's text, though cal.1964-02-15.cyprus has Britain going to the Council that day. Where to look: the Security Council's documents.
+- NSAM 256 is July 31, 1963 in XXVIII, 5 and July 30 in an existing witness row (x.1963-07-30.nsam-256-july-30-1963). Where to look: the NSAM itself.
+- cal.1964-02-21.syria: the day and words of Hafiz's statement on shelling Israeli installations. Where to look: the Damascus press and FBIS.
+- FRUS 1964-68, I, doc. 62 (an editorial note) prints the year of William Bundy's appointment as 1966.
+## FRUS Feb. 26 and 27, 1964 (frus-1964-02-8, Sonnet reader, merged Dec. 23, 2026)
+- FRUS 1961-63, XVI, docs. 15 (Davis's talking paper on Hungary) and 23 (Manescu and Rusk) (cal.1962-10.hungary, cal.1963.romania).
+- FRUS 1961-63, XX, pp. 95-98: Nkrumah and Kennedy (cal.1964-02-26.ghana-5).
+- FRUS 1961-63, IX, pp. 733-40: the Export Control Review Board (cal.1963-08-15.trade, cal.1963-09-19.trade).
+- FRUS 1964-68, XXIV, doc. 245: Ribeiro's call on Johnson (cal.1964-03-11.ghana).
+- Airgram A-212 from Bucharest, Feb. 28, 1964: Crawford's full report (cal.1964-02-24.romania).
+- *Documents on Disarmament, 1964*, pp. 53-55: the Polish plan (cal.1964-02-24.testing).
+- *Department of State Bulletin*, Mar. 16, 1964: Rusk's press conference of Feb. 27 (cal.1964-02-27.cuba).
+## FRUS Nov. 14-16, 1961 (frus-1961-11-6, Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- Clifton's memorandum of Dec. 14 to Lemnitzer (cal.1961-12-14.vietnam-2); the Special Group minutes of Nov. 22 (cal.1961-11-22.congo); Kennedy's reply of Nov. 21 to Macmillan, Lot 66 D 204 (cal.1961-11-21.testing).
+- *Department of State Bulletin*, Dec. 4, 1961, 918-22: Rusk's news conference of Nov. 17 (cal.1961-11-17.vietnam-3).
+- Salinger, *With Kennedy*, 199-200, on the Adzhubei interview (cal.1961-11-13.soviet-union).
 ## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 115-140 (aapd-1961-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
 ### Not held
 - Kroll, *Lebenserinnerungen*, 483-87, and *Chruschtschows Westpolitik*, III, 135-51 (the Gagra talk; [[w.aapd-1961]], no. 124, 562 n.3).
@@ -4222,7 +4310,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The House Appropriations defense subcommittee hearings, fiscal 1961, not read: `cal.1960-02-08.defense-2`, `cal.1960-02-08.defense-3`, `cal.1960-01-29.defense-3`.
 - The House Science and Astronautics Committee hearing, not read: `cal.1960-02-03.defense-7`.
 - The Committee on Un-American Activities' annual report, not read: `cal.1960-02-07.antisubversion`.
-### Names not settled
 - Chinese-only forms carried in pinyin with a Check (Wikipedia or Wikidata matching not done): Moorman, Bohannon (surgeon), Lessing, the Toronto and auto-contract names, the Burmese ministers and National United Front leaders.
 - `sources/people.yaml` and the tree hold both `sekou-toure` and `toure-ahmed-sekou` for one man: `cal.1960-01-30.guinea`.
 ## *Cankao xiaoxi*, Feb. 11 and 12, 1960 (patch `2026-12-23-ckxx-1960-02-11-sonnet`; merger's copy, Dec. 23, 2026)
@@ -4231,7 +4318,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Figures
 - The Secretary and Chief of Staff of the Air Force backing Power are not named (Feb. 11, 3; House testimony published Feb. 8): `cal.1960-02-08.defense-6`.
 - Nehru's Lok Sabha figures sum to about 1.2 million rupees against the headline's 120,000 (Feb. 12, 4; Lok Sabha debates, Feb. 9): `cal.1960-02-09.india-4`.
-### Names not settled
 - The author of the Senate Foreign Relations Committee's Africa study, not named on the page; the reader remembers, unchecked, that Northwestern's head of African studies was Melville Herskovits: `cal.1960-02-01.africa-3`.
 ## The Ideological Commissions book, printed pp. 222–383 (ideol-1, Dec. 23, 2026; [[w.ideologicheskiye-komissii-tsk-kpss]])
 - Unpublished speeches of the Dec. 24 and 26, 1962 sittings: Govorov (cal.1962-12-24.soviet-union), Starikov and Kazakova (cal.1962-12-26.soviet-union): RGANI f. 72, op. 1, d. 3, as the book's footnotes give the leaves.
@@ -4266,7 +4352,6 @@ Undated in the book, for another source:
 - Nixon's eulogy of Mar. 30, 1969, and Eisenhower's death: the Public Papers.
 - "Loyalists he knew were gay" (pp. 155-156), a trait with no date.
 ## FRUS Oct. 22-25, 1961 (frus-1961-10-8, Sonnet and Haiku readers, merged Dec. 23, 2026)
-### Sources not reached
 - The telegrams, memoranda and letters FRUS cites and no run has read are behind "To check:" in their entries and in the witness registry.
 - Libya's Prime Minister, not named (XXI, doc. 93): `cal.1961-10-20.africa`.
 - "Deputy Fleiderer" (XIV, doc. 188): `cal.1961-10-24.berlin-and-vienna-4`.
@@ -5085,3 +5170,45 @@ Undated in the book, for another source:
 - The day of the National States Rights Party's move to Birmingham (cal.1960-06.right-and-the-military): The Thunderbolt, 1960. The day of Gamble's statement on the retrial (cal.1965-08.alabama): Oakland Tribune, Aug. 1965.
 - The result of Murphy's revived suit against Rowe (part 12, PDF p. 86) and of the settlement proposed by Rowe's lawyer (p. 82); the Fifth Circuit appeal (pp. 52-54; part 13).
 - The Un-American Activities Committee's interview of Rowe set for Jan. 10, 1966 (part 12, PDF pp. 88-89); Reader's Digest, Jan. 1966, on the FBI's civil rights work, and the Cumberland editorial it answered (p. 60); the Birmingham News of Jan. 15, 1966, car advertisement (p. 98).
+## FRUS of Nov. 18-21, 1961 (frus-1961-11-8, merged Dec. 23, 2026)
+- The unprinted records behind the new entries (`sources/witnesses/1961.yaml`): the unedited draft of the Kennedy-Adenauer memorandum, the Adenauer briefing and the 5 p.m. memorandum (Lot 65 D 366, CF 1994); Telegram 1517 from Moscow (`cal.1961-11-20.berlin-and-vienna-4`); the Silver memorandum (`cal.1961-11-17.vietnam-9`).
+- The talks with Balaguer (FRUS 1961-63, XII, doc. 330, citing Martin, *Overtaken by Events*, 82-83): `cal.1961-11-20.latin-america-dominican-republic`.
+- Whether Rusk's "November 18 press statement" on Finland (FRUS 1961-63, XVI, doc. 201, n.1) is his press conference of Nov. 17 (*Department of State Bulletin*, Dec. 4, 1961, 924): `cal.1961-11-18.finland`, `cal.1961-11-17.latin-america-dominican-republic-5`.
+## FRUS Feb. 28 and 29, 1964 (frus-1964-02-9, Sonnet reader, merged Dec. 23, 2026)
+- The unread records the footnotes cite (witness rows of this patch), above all Moscow telegrams 2690 and 2693 (cal.1964-02-28.soviet-union).
+- FRUS 1964-68, XVI, docs. 15-20, on the Inonu-Papandreou plan (cal.1964-02-29.cyprus-2).
+- The day of McCloy's vague word from Nasser that the UAR planned no extensive missile force (XVIII, doc. 22): McCloy's missions to Cairo (cal.1964-02-29.egypt-3).
+- When CINCSTRIKE/USCINCMEAFSA was designated and CINCARIB redesignated USCINCSO; X, doc. 16 gives neither day (cal.1964.defense-2).
+- The day of Johnson's approval of Bundy's memorandum, XIV, doc. 13 (cal.1964-02-29.space).
+- cal.1963-10-17.space dates the General Assembly's resolution on weapons in orbit Oct. 17; XI, doc. 15 n.3 has Resolution 1884 adopted Oct. 18 (the identification "apparently"). Where to look: a third record.
+## FRUS Mar. 1-3, 1964 (frus-1964-03-1, Sonnet reader, merged Dec. 23, 2026)
+- The day of Wilson's talk with Rusk before Mar. 2 (XII, 227, n.5; `cal.1964-03-02.britain-3`): RG 59, Central Files 1964–66, POL 12 UK.
+- The day of the Ball–Bundy telephone conversation on the trade conference (XXXIII, 290, n.2; `cal.1964-03-03.trade`): Ball Papers, Johnson Library.
+- The day Stevenson made the statement on airlift for the Cyprus force (XXXIII, 475, n.3; `cal.1964-03-23.cyprus`): Department of State Bulletin, Mar. 23, 1964, 465–66.
+- The day of Johnson's talk with Makarios "last year" (XII, 227, n.4; `cal.1964-03-02.britain`): FRUS 1961–63, XVI, doc. 263, against `cal.1962-08-30.middle-east-johnson-trip`.
+- Who Chamberlain is at the Mar. 3 meeting (XI, 17; `cal.1964-03-03.testing`): Seaborg, Journal, vol. 8.
+- Whether "General Phouma" in Rusk's message is Phoumi Nosavan (I, 64; `cal.1964-03-01.laos`).
+- Telegram 870 from Phnom Penh is dated Mar. 3 in XXVII, 110, n.3, and Mar. 4 in XXVII, 111 (`cal.1964-03-03.cambodia-2`): Central Files, POL 27–13 CAMB.
+## FRUS of Nov. 22, 1961 (frus-1961-11-9, Sonnet reader, merged Dec. 23, 2026)
+- NSAM 56, on paramilitary requirements (named by FRUS 1961-63, VIII, doc. 59, as "Document 33"): `cal.1961-11-22.defense-4`.
+- The marginal notes on the NEA copy of the Talbot memorandum (XVII, doc. 144, n.0: Lot 64 D 40), content and date not given: `cal.1961-11-22.israel`.
+- The date of the draft Bethe Report (VII, doc. 96, cited by doc. 100): `cal.1961-11-22.testing-3`.
+- The Nov. 21 talks and military briefing, only recalled in XIV, doc. 221: `cal.1961-11-22.berlin-and-vienna-10`.
+- The 1965 median (340) of the Nov. 9 missile estimate lies above its range (250-325) in VIII, doc. 57, Annex I: `cal.1961-11-09.defense-soviet-forces`.
+## FRUS of Nov. 23-27, 1961 (frus-1961-11-10, Sonnet reader, merged Dec. 23, 2026)
+- The day and place of the Kekkonen-Khrushchev talks and luncheon, and the communiqué's text (New York Times, Nov. 26, 1961): `cal.1961-11-25.finland`.
+- The content of the Hong Kong Observer article of Nov. 8, 1961 that Diệm read from (FRUS 1961-63, I, doc. 278): `cal.1961-11-25.vietnam-7`.
+- Gilpatric's defoliant memorandum: Declassified Documents, 1978, p. 50B (FRUS 1961-63, I, doc. 275, n.2): `cal.1961-11-21.vietnam-2`.
+## FRUS of Nov. 28-29, 1961 (frus-1961-11-11, Sonnet reader, merged Dec. 23, 2026)
+- SNIE 13-3-61, Nov. 30, the Johnson Library's estimate, not read (FRUS 1961-63, XXIV, doc. 238): `cal.1961-11-30.china-2`.
+- Macmillan, *Pointing the Way*, 415-425: the Nov. 24-26 talks and the Nov. 27 letter (XIV, doc. 225, n.2): `cal.1961-11-24.france`, `cal.1961-11-27.britain`.
+- Lansdale's handwritten letter to Gen. Samuel T. Williams, Hoover Institution, Williams Papers (I, doc. 293): `cal.1961-11-28.vietnam-8`.
+- Telegram 927 and airgram A-391 from Warsaw, the 107th Beam-Wang talk (XXII, doc. 78, n.1): `cal.1961-11-28.china-3`.
+- The Collins of Lansdale's memorandum (XXIII, doc. 81), the drafter Wortzel (XVI, doc. 49) and the drafter Gatch (XIX, doc. 64): FRUS's lists of persons for these documents name none of them: `cal.1961-11-29.cambodia`, `cal.1961-11-29.poland`, `cal.1961-11-29.afghanistan`.
+## FRUS of Nov. 30, 1961 (frus-1961-11-12, Sonnet reader, merged Dec. 24, 2026)
+- The records behind each "To check:" of the run's entries (Central Files, Kennedy Library, DCI files, Bowles Papers, Seaborg's journal, Taylor Papers).
+- O'Brien, *To Katanga and Back*, 320-26, and Urquhart, *A Life in Peace and War*, 179-84, on the Nov. 29 incident at Elisabethville, no cards in the series: `cal.1961-11-29.congo-2`.
+- Whether FRUS's "Jerry Johnson" is Gerald W. Johnson (VII, doc. 104): `cal.1961-11-30.testing-4`.
+- The "Spender" whose plea swayed Rusk (XXIII, doc. 206): `cal.1961-11-30.west-new-guinea-3`. The Argentine Foreign Minister of XII, doc. 121, not named: `cal.1961-11-30.cuba-3`.
+- The year of McCone's talk with Kennedy on Tibet, "January 7" (XXII, doc. 79, n.5): `cal.1962-01-07.china-tibet`.
+- Duncan, Assistant Secretary of Agriculture, and the Secretariat's Mr. Chai, named by surname only: `cal.1961-11-30.trade`, `cal.1961-11-30.middle-east-johnson-plan-7`.

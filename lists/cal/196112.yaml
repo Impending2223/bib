@@ -58,12 +58,13 @@ entries:
     when: Dec. 1
     date: '1961-12-01'
     thread: defense
-    c: 'The second Hickey report: a controlled-response strategy not to be carried out before the late 1960s; a list of strategic targets and their growth over ten years, the planned weapons'' performance, the missiles needed.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 317–18. To check: Hitch to McNamara, "Review of the Hickey Study," Dec. 22, 1961, OSD Hist (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78); [[w.enthoven-how-much-is-enough]], 172–73 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78).'
+    c: 'The second Hickey report: a controlled-response strategy not to be carried out before the late 1960s; a list of strategic targets and their growth over ten years, the planned weapons'' performance, the missiles needed.{1} Needed weapons, Advanced Minuteman and a manned reconnaissance-strike aircraft among them, would not be ready until then.{2}'
+    n: '[FRUS 1961–63, VIII, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v08/d54) (n.5). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317–18. To check: Hitch to McNamara, "Review of the Hickey Study," Dec. 22, 1961, OSD Hist (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78); [[w.enthoven-how-much-is-enough]], 172–73 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78).'
     src:
-      c: 96dfe2be
+      c: d620aa78
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 317–18: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 317–18: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d54: 2'
     time_range:
       - 1961-12-01T14:00Z
       - 1961-12-01T22:00Z
@@ -230,6 +231,77 @@ entries:
     c: Grewe sends the American draft four-power position papers on setting up ground observation posts to lessen the danger of surprise attack and on arms control and Berlin negotiations.
     n: '[[w.akten-zur-auswartigen-politik]], no. 62, 327 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 3443, Dec. 1, 1961, VS-Bd. 3571 (II 8), B 150, Aktenkopien 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 327 n.15). Names: Grewe.'
     tags: [name:grewe-wilhelm]
+  - id: cal.1961-12-01.testing-3
+    when: Dec. 1
+    date: '1961-12-01'
+    thread: testing
+    follows:
+      - cal.1961-11-22.testing-2
+    c: 'NSAM 116: Kennedy approves Seaborg''s 27 atmospheric tests for preparations, the list to be reviewed to cut the number of tests, the length of the series and the fallout; he reserves judgment on resuming them.'
+    n: '[FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–253. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg.'
+    tags: [name:kennedy-john-f, name:seaborg-glenn-t]
+  - id: cal.1961-12-01.testing-2
+    when: Dec. 1
+    date: '1961-12-01'
+    place: washington
+    thread: testing
+    follows:
+      - cal.1961-11-30.testing-4
+    c: 'At the White House daily staff meeting Bundy says yesterday''s long discussion of atmospheric testing left the President carefully non-committal, though preparations go on; State is asked for public statements for use when a program is approved, probably from William Foster. No one test matters much, only the cumulative effect; a ban with some policing he implies has no value, Russian chicanery being likely, and the talk should move to something else. Ewell: Bundy has shifted from a hard line that since no test is important there should be none; the something else, he guesses, general disarmament.'
+    n: '[FRUS 1961–63, VII, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v07/d104) (editorial note, quoting Ewell''s account of the meeting). Made public: FRUS 1961–63, VII (1995). To check: Ewell''s record, Taylor Papers, Daily Staff Meetings, National Defense University (cited there). Check: Seaborg''s journal has the President conclude on Nov. 30 that testing should resume. See [[cal.1961-11-30.testing-4]]. Names: Bundy, Kennedy, William Foster, Ewell.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:foster-william-c, name:ewell-julian-j]
+  - id: cal.1961-12-01.trade
+    when: Dec. 1
+    date: '1961-12-01'
+    time: 1961-12-01T16:18Z
+    place: washington
+    thread: trade
+    follows:
+      - cal.1961-11-30.trade
+    c: The President meets Freeman, Petersen, Ball and others off the record, 11:18 a.m. to 12:17 p.m., the meeting set up on the tariff talks; no further record of it has been found.
+    n: '[FRUS 1961–63, IX, doc. 234](https://history.state.gov/historicaldocuments/frus1961-63v09/d234) (n.1, from the President''s Appointment Books). Made public: FRUS 1961–63, IX (1995). To check: President''s Appointment Books, Kennedy Library (cited there). Check: that the talk was of the tariff negotiations; the footnote says only that it was the meeting set up. See [[cal.1961-11-30.trade-2]]. Names: Kennedy, Freeman, Petersen, Ball.'
+    tags: [name:kennedy-john-f, name:freeman-orville-l, name:howard-c-petersen, name:ball-george-w]
+    time_zone: America/New_York
+  - id: cal.1961-12-01.cuba
+    when: Dec. 1
+    date: '1961-12-01'
+    place: washington
+    thread: cuba
+    also: [trade]
+    c: Kennedy's Proclamation 3440, under section 408(b) of the Sugar Act of 1948, sets Cuba's sugar quota for the first half of 1962 at zero.
+    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note). To check: Proclamation 3440, 26 Fed. Reg. 11714; *Department of State Bulletin*, Jan. 1, 1962, 34 (cited there). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-12-01.middle-east-johnson-plan
+    when: Dec. 1
+    date: '1961-12-01'
+    place: washington
+    thread: middle-east-johnson-plan
+    also: [united-nations, israel]
+    follows:
+      - cal.1961-11-30.middle-east-johnson-plan-3
+    c: State sends the mission the key points and lets it tell Meir for Rusk that the United States will go on opposing Arab proposals on custodianship, rebuilding the Conciliation Commission and recognizing the Palestine Arab Delegation; having weighed her comments, means to table a moderate draft backing practical moves; and will tell others it encourages no proposal from either side that would undercut Johnson's quiet diplomacy, while expecting Israel to pursue its tactics as it sees fit.
+    n: '[FRUS 1961–63, XVII, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v17/d146) (n.3, on telegram 1413). Made public: FRUS 1961–63, XVII (1994). To check: telegram 1413, Dec. 1, Central Files 325.84/12-161 (cited there). See [[cal.1961-11-30.middle-east-johnson-plan-3]]. Names: Meir, Rusk, Johnson.'
+    tags: [name:meir-golda, name:rusk-dean, name:johnson-joseph-e]
+  - id: cal.1961-12-01.congo-3
+    when: Dec. 1
+    date: '1961-12-01'
+    place: luanda
+    thread: congo
+    follows:
+      - cal.1961-11-30.congo-2
+    c: 'Dodd wires Kennedy from Luanda: there is a basis for rapprochement if Adoula and Tshombe can be brought to talk; Adoula insists on Léopoldville, where Tshombe fears for his safety but would meet him anywhere else.'
+    n: '[FRUS 1961–63, XX, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v20/d144) (n.5, unnumbered telegram from Luanda). Made public: FRUS 1961–63, XX (1994). To check: Dodd to Kennedy from Luanda, Dec. 1, Central Files 770G.00/12-161 (cited there). See [[cal.1961-11-30.congo-2]]. Names: Dodd, Kennedy, Adoula, Tshombe.'
+    tags: [name:dodd-thomas-j, name:kennedy-john-f, name:adoula-cyrille, name:tshombe-moise]
+  - id: cal.1961-12-01.congo-4
+    when: Dec. 1
+    date: '1961-12-01'
+    place: washington
+    thread: congo
+    follows:
+      - cal.1961-11-30.congo-2
+    c: 'Kennedy answers Dodd: the United States will keep urging calm and moderation on all sides by every appropriate channel, but "In the circumstances, I think it wiser not to intervene personally, as this kind of personal intervention must be used sparingly."'
+    n: '[FRUS 1961–63, XX, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v20/d144) (n.6, on telegram 119 to Luanda). Made public: FRUS 1961–63, XX (1994). To check: telegram 119 to Luanda, Dec. 1, Central Files 770G.00/12-161 (cited there). Check: whether it answers the message from Elisabethville alone. See [[cal.1961-11-30.congo-2]]. Names: Kennedy, Dodd.'
+    tags: [name:kennedy-john-f, name:dodd-thomas-j]
   - id: cal.1961-12-01.west-germany-2
     when: By Dec. 1, 1961
     date: '1961-12-01'
@@ -262,15 +334,22 @@ entries:
     when: Dec. 2
     date: '1961-12-02'
     thread: cuba
-    c: Castro declares himself a Marxist-Leninist.
-    n: '[FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist). Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). See [[cal.1961-04-15.cuba]]. Names: Castro.'
+    c: 'Castro declares himself a Marxist-Leninist.{1} The speech, to the Cuban people: "I am a Marxist-Leninist and I will continue to be a Marxist-Leninist until the last day of my life." The New York Times prints a translation on Dec. 3.{2}'
+    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note, dating it Dec. 1). [FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist). Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). Check: FRUS 1961–63, X, doc. 279 dates the speech Dec. 1. See [[cal.1961-04-15.cuba]]. Names: Castro.'
     src:
-      c: ede401b8
+      c: 0809df3e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: all'
-        - 'w.fursenko-one-hell-of-a 151: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
+        - 'w.fursenko-one-hell-of-a 151: 1'
         - 'w.friedman-shadow-cold-war 61: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
     tags: [name:castro-fidel]
+    variants:
+      - field: date
+        value: '1961-12-01'
+        witness: x.1961-11-30.frus-x-d279
+        reads: the same day (Dec. 1)
+        at: editorial note
   - id: cal.1961-12-02.oil
     when: Dec. 2
     date: '1961-12-02'
@@ -389,6 +468,35 @@ entries:
       - cal.1961-12-01.communist-parties-abroad
     c: L'Unità reprints an essay to convey the exact meaning of "the expression 'polycentrism'".
     n: '[[w.watt-survey-of-international-affairs]], 282. See [[cal.1961-12-01.communist-parties-abroad]].'
+  - id: cal.1961-12-02.congo
+    when: By Dec. 2
+    date: '1961-12-02'
+    place: leopoldville
+    thread: congo
+    c: 'Mobutu tells the station that U.S. policy is "equivocal": covert support against all-out public backing of the UN, which keeps the government leaning on Stanleyville and backs men like Gbenye; he could not have mounted the Sept. 14, 1960 coup without American help; the UN has done nothing for the economy or the army. He pleads for unilateral American aid.'
+    n: '[FRUS 1964–68, XXIII, doc. 103](https://history.state.gov/historicaldocuments/frus1964-68v23/d103) (editorial note, telegram 2533 of Dec. 2; a word withheld). Made public: FRUS 1964–68, XXIII (2013). Names: Mobutu, Gbenye. Check: the day of the meeting.'
+    tags: [name:mobutu-joseph-d, name:gbenye-christophe]
+  - id: cal.1961-12-02.afghanistan
+    when: Dec. 2
+    date: '1961-12-02'
+    place: karachi
+    thread: afghanistan
+    also: [pakistan]
+    follows:
+      - cal.1961-11-29.afghanistan
+    c: 'Rountree, on State''s steps: more pessimistic than Kabul; Ayub''s government holds Afghan agitation a threat to the state and will not easily shift, though its fear of Soviet power on the border may open a way.'
+    n: '[FRUS 1961–63, XIX, doc. 64 n.7](https://history.state.gov/historicaldocuments/frus1961-63v19/d64) (telegram 965 from Karachi, in the editors'' note). Made public: FRUS 1961–63, XIX (1996). To check: telegram 965 from Karachi, Dec. 2, Department of State, Central Files, 689.90D/12–261 (cited by FRUS 1961–63, XIX, doc. 64 n.7). Names: Rountree, Ayub.'
+    tags: [name:rountree-william-m, name:ayub-khan-mohammad]
+  - id: cal.1961-12-02.china-tibet
+    when: Dec. 2
+    date: '1961-12-02'
+    place: new-delhi
+    thread: china-tibet
+    follows:
+      - cal.1961-11-30.china-tibet
+    c: 'Galbraith sends Bundy a copy of the memorandum with a covering letter: "My intention is to deter but I do not wish to overkill."'
+    n: '[FRUS 1961–63, XXII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v22/d79) (n.3). Made public: FRUS 1961–63, XXII (1996). To check: Galbraith to Bundy, Dec. 2, National Security Files, Tibet, Kennedy Library (cited there). See [[cal.1961-11-30.china-tibet]]. Names: Galbraith, Bundy.'
+    tags: [name:galbraith-john-kenneth, name:bundy-mcgeorge]
   - id: cal.1961-12-02.soviet-union
     when: Dec. 2
     date: '1961-12-02'
@@ -508,12 +616,13 @@ entries:
     date: '1961-12-04'
     place: nyc
     thread: testing
-    c: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
+    c: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.{1} Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.{2}'
+    n: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
     src:
-      c: d5294405
+      c: 16936e44
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
     tags: [a:polity:ie, a:polity:se, a:polity:us, a:polity:ussr]
     time_range:
       - 1961-12-04T19:00Z
@@ -624,6 +733,16 @@ entries:
     c: Seydoux tells Carstens that de Gaulle is still against East-West talks on Berlin, fearing they end in a break or grave concessions at Germany's expense.
     n: '[[w.akten-zur-auswartigen-politik]], no. 11, 69 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, de Gaulle, Seydoux.'
     tags: [name:seydoux-de-clausonne-francois-fornier, name:carstens-karl, name:de-gaulle-charles]
+  - id: cal.1961-12-04.cuba
+    when: Dec. 4
+    date: '1961-12-04'
+    thread: cuba
+    also: [latin-america]
+    follows:
+      - cal.1961-12-02.cuba
+    c: Morrison tells the OAS Council that Castro's speech admits his true Communist colors and calls on the governments to protect the peoples of the hemisphere from "any extension of the treachery of Fidelismo."
+    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note). To check: *American Foreign Policy: Current Documents, 1961*, 320–323 (cited there). Check: the place. See [[cal.1961-12-02.cuba]]. Names: Morrison, Castro.'
+    tags: [name:morrison-delesseps-s, name:castro-fidel]
   - id: cal.1961-12-04.australia-new-zealand
     when: Dec. 4
     date: '1961-12-04'
@@ -861,6 +980,16 @@ entries:
     c: McNamara writes to Strauss; Strauss answers on Dec. 8.
     n: '[[w.akten-zur-auswartigen-politik]], no. 35, 196 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: McNamara to Strauss, Dec. 5, 1961, and the reply of Dec. 8, VS-Bd. 8481 (Ministerbüro) (cited by [[w.akten-zur-auswartigen-politik]], no. 35, 196 n.13). Check: the content. Names: McNamara, Strauss.'
     tags: [name:mcnamara-robert-s, name:strauss-franz-josef]
+  - id: cal.1961-12-05.china-tibet
+    when: Dec. 5
+    date: '1961-12-05'
+    place: washington
+    thread: china-tibet
+    follows:
+      - cal.1961-11-30.china-tibet
+    c: Bundy tells Galbraith that Kennedy has decided the operation [words withheld] should continue.
+    n: '[FRUS 1961–63, XXII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v22/d79) (n.5, on telegram 1913 to New Delhi). Made public: FRUS 1961–63, XXII (1996). To check: telegram 1913 to New Delhi, Dec. 5, Central Files 793B.00/12-561 (cited there). See [[cal.1961-11-30.china-tibet]]. Names: Bundy, Galbraith, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:galbraith-john-kenneth, name:kennedy-john-f]
   - id: cal.1961-12-06.economy
     when: Dec. 6
     date: '1961-12-06'
@@ -1068,6 +1197,36 @@ entries:
       text:
         - 'Yang Naizhi 杨乃智 (2000), who worked at Chen Yun''s side: many fell ill with dropsy in the hard years; Chen called nutrition experts together several times and judged the soybean the best remedy, 100 grams holding 36.3 of protein, 18.4 of fat and 25.3 of carbohydrate, and the Northeast grew them; the State Council later sent out a paper giving every cadre 3 jin of soybeans more a month. In the war, at the Taiyue 太岳 office in Yangcheng 阳城, Shanxi, cadres and troops ate millet and soybeans boiled in salt water three meals a day and never had dropsy; not long after Chen settled on beans, dropsy among cadres fell off ([[w.jin-chongji-chen-yun-zhuan]], III, 1246–47 and 1247 n.1).'
     tags: [polity:prc, name:chen-yun, name:zhou-enlai, name:li-fuchun, vis:only:prc, a:place:peking]
+  - id: cal.1961-12-06.middle-east-johnson-plan
+    when: Dec. 6
+    date: '1961-12-06'
+    place: washington
+    thread: middle-east-johnson-plan
+    follows:
+      - cal.1961-11-26.middle-east-johnson-plan
+    c: State sends Near Eastern, North African and European posts further guidance on the U.S. positions in the refugee debate.
+    n: '[FRUS 1961–63, XVII, doc. 145](https://history.state.gov/historicaldocuments/frus1961-63v17/d145) n.4. Made public: FRUS 1961–63, XVII (1994). To check: circular telegram 1072, Dec. 6, 1961, Central Files 325.84/12-661 (cited by FRUS 1961–63, XVII, doc. 145 n.4).'
+  - id: cal.1961-12-06.afghanistan
+    when: Dec. 6
+    date: '1961-12-06'
+    place: kabul
+    thread: afghanistan
+    also: [pakistan]
+    follows:
+      - cal.1961-11-29.afghanistan
+    c: The Kabul embassy largely concurs in State's steps and warns that easing the good-offices effort would open the door to Soviet exploitation.
+    n: '[FRUS 1961–63, XIX, doc. 64 n.6](https://history.state.gov/historicaldocuments/frus1961-63v19/d64) (telegram 390, in the editors'' note). Made public: FRUS 1961–63, XIX (1996). To check: telegram 390 from Kabul, Dec. 6, Department of State, Central Files, 689.90D/12–761 (cited by FRUS 1961–63, XIX, doc. 64 n.6).'
+  - id: cal.1961-12-06.cuba
+    when: Dec. 6
+    date: '1961-12-06'
+    place: washington
+    thread: cuba
+    also: [latin-america]
+    follows:
+      - cal.1961-12-04.cuba
+    c: State tells all Latin American posts to assess local reaction to Castro's speech and whether his admission helps to found stronger measures to isolate Cuba, reinforcing Morrison.
+    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note; circular telegram 1065). Made public: FRUS 1961–63, X (1997). To check: circular 1065, Dec. 6, Central Files 737.00/12-661 (cited there). See [[cal.1961-12-04.cuba]]. Names: Castro, Morrison.'
+    tags: [name:castro-fidel, name:morrison-delesseps-s]
   - id: cal.1961-12-06.africa-algeria-morocco
     when: Dec. 6
     date: '1961-12-06'
@@ -1275,6 +1434,16 @@ entries:
     also: [europe-and-the-alliance, west-germany]
     c: The Danish Folketing approves a Danish-German Baltic command within NATO.
     n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.7.'
+  - id: cal.1961-12-07.iran
+    when: Dec. 7
+    date: '1961-12-07'
+    place: tehran
+    thread: iran
+    also: [afghanistan]
+    follows:
+      - cal.1961-11-29.afghanistan
+    c: The Iranian government is anxious to help transship American aid supplies to Afghanistan.
+    n: '[FRUS 1961–63, XIX, doc. 64 n.9](https://history.state.gov/historicaldocuments/frus1961-63v19/d64) (telegram 430 from Tehran, in the editors'' note). Made public: FRUS 1961–63, XIX (1996). To check: telegram 430 from Tehran, Dec. 7, Department of State, Central Files, 689.90D/12–761 (cited by FRUS 1961–63, XIX, doc. 64 n.9).'
   - id: cal.1961-12-07.berlin-and-vienna
     when: Dec. 7, 1961
     date: '1961-12-07'
@@ -1449,6 +1618,16 @@ entries:
     c: Spaak protests to U Thant against the UN troops' renewed fighting in Katanga.
     n: '[[w.akten-zur-auswartigen-politik]], no. 35, 195 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Spaak, Thant.'
     tags: [name:spaak-paul-henri, name:u-thant]
+  - id: cal.1961-12-08.vietnam-2
+    when: Dec. 8
+    date: '1961-12-08'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1961-11-30.vietnam-6
+    c: 'U. Alexis Johnson answers Nolting: Ellender''s views on Vietnam are hardly surprising given his well-known views on other areas; he approves the handling and will bring the letter to the congressional-relations and Far Eastern bureaus. Everyone is most pleased with how Nolting has managed despite "most unhelpful leaks from here"; Johnson has made extraordinary efforts to run them down, thus far without result.'
+    n: '[FRUS 1961–63, I, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v01/d298) (n.3). Made public: FRUS 1961–63, I (1988). To check: Johnson''s reply, Dec. 8, Johnson Files (cited by the same document, n.3). See [[cal.1961-11-30.vietnam-6]]. Names: Johnson, Nolting, Ellender.'
+    tags: [name:johnson-u-alexis, name:nolting-frederick-e-jr, name:ellender-allen-j]
   - id: cal.1961-12-08.west-germany
     when: Dec. 8, 1961
     date: '1961-12-08'
@@ -1642,6 +1821,16 @@ entries:
       - 1961-12-09T11:00Z
     time_band: morning
     time_zone: Europe/Paris
+  - id: cal.1961-12-09.china-tibet
+    when: Dec. 9
+    date: '1961-12-09'
+    place: washington
+    thread: china-tibet
+    follows:
+      - cal.1961-12-05.china-tibet
+    c: Bundy sends Kennedy a memorandum on the Tibet operation, its recommendation not declassified.
+    n: '[FRUS 1961–63, XXII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v22/d79) (n.5). Made public: FRUS 1961–63, XXII (1996). To check: Bundy to Kennedy, Dec. 9, National Security Files, Tibet, Kennedy Library (cited there). See [[cal.1961-12-05.china-tibet]]. Names: Bundy, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f]
   - id: cal.1961-12-09.africa
     when: Dec. 9
     date: '1961-12-09'
@@ -2564,6 +2753,16 @@ entries:
     c: Carstens reports from Paris that after long talks the four Foreign Ministers agreed to propose contacts with Moscow to see whether a basis exists, a compromise from a Kennedy–de Gaulle telephone call, leaving unclear who will talk and instruct, the French having said they will not join and perhaps not even in the instructions.
     n: '[[w.akten-zur-auswartigen-politik]], no. 11, 70 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, de Gaulle, Kennedy.'
     tags: [name:carstens-karl, name:kennedy-john-f, name:de-gaulle-charles]
+  - id: cal.1961-12-13.saudi-arabia
+    when: Dec. 13
+    date: '1961-12-13'
+    place: jidda
+    thread: saudi-arabia
+    also: [afghanistan, pakistan]
+    follows:
+      - cal.1961-11-24.afghanistan
+    c: The Saudi government has not answered its ambassador's suggestion that it mediate between Afghanistan and Pakistan; the Jidda embassy thinks a yes unlikely, given its habit of avoiding foreign entanglements.
+    n: '[FRUS 1961–63, XIX, doc. 64 n.8](https://history.state.gov/historicaldocuments/frus1961-63v19/d64) (telegram 359 from Jidda, in the editors'' note). Made public: FRUS 1961–63, XIX (1996). To check: telegram 359 from Jidda, Dec. 13, Department of State, Central Files, 689.90D/12–1361 (cited by FRUS 1961–63, XIX, doc. 64 n.8).'
   - id: cal.1961-12-13.testing-3
     when: Dec. 13–17
     date: '1961-12-13'
@@ -2972,6 +3171,15 @@ entries:
     c: Luthuli, from Oslo, writes Kennedy his very sincere thanks for the President's most inspiring message.
     n: '[FRUS 1961–63, XXI, doc. 392](https://history.state.gov/historicaldocuments/frus1961-63v21/d392) (n.2; the draft message: moved by the award, congratulating his work for justice and brotherhood by peaceful means). Made public: FRUS 1961–63, XXI (1995). Names: Luthuli, Kennedy.'
     tags: [name:luthuli-albert-john, name:kennedy-john-f]
+  - id: cal.1961-12-14.vietnam-2
+    when: Dec. 14
+    date: '1961-12-14'
+    place: washington
+    thread: vietnam
+    also: [defense]
+    c: 'Clifton to Lemnitzer: he has briefed Kennedy on the Armalite from an Army logistics paper of Dec. 5 and, with the Army, shown him the M-1, M-14, Armalite and carbine; the President wants to hear the Joint Chiefs'' decision on CINCPAC''s call for more Armalites; asked by him, the Army is finding how many of 1,327,310 unserviceable carbines can be made serviceable; he thinks South Vietnam should get as many carbines as it can use.'
+    n: '[FRUS 1961–63, I, doc. 252](https://history.state.gov/historicaldocuments/frus1961-63v01/d252) (n.4: Clifton''s memorandum of Dec. 14, National Defense University, Lemnitzer Papers, Eyes Only Messages In; Clifton''s own words quoted). Made public: FRUS 1961–63, I (1988). To check: Clifton to Lemnitzer, Dec. 14, Lemnitzer Papers, National Defense University (cited by FRUS 1961–63, I, doc. 252 n.4). Names: Clifton, Lemnitzer, Kennedy. Check: the place; the memorandum''s own words read only in FRUS''s note.'
+    tags: [name:clifton-chester-v-jr, name:lemnitzer-lyman-l, name:kennedy-john-f]
   - id: cal.1961-12-14.europe-and-the-alliance
     when: Dec. 14
     date: '1961-12-14'
@@ -4233,6 +4441,16 @@ entries:
     c: South Africa's government decides to extend the missile tracking agreement for a temporary ninety days, Satterthwaite reports.
     n: '[FRUS 1961–63, XXI, doc. 390](https://history.state.gov/historicaldocuments/frus1961-63v21/d390) (n.3). Made public: FRUS 1961–63, XXI (1995). To check: telegram 507 from Pretoria, Dec. 19, 1961, Department of State, Central Files, 611.70X7/12-1961 (cited by FRUS 1961–63, XXI, doc. 390 n.3). See [[cal.1961-10-30.south-africa]]. Names: Satterthwaite. Check: the day of the decision.'
     tags: [name:satterthwaite-joseph-c]
+  - id: cal.1961-12-19.middle-east-johnson-plan
+    when: Dec. 19
+    date: '1961-12-19'
+    place: nyc
+    thread: middle-east-johnson-plan
+    also: [israel, united-nations]
+    follows:
+      - cal.1961-11-30.middle-east-johnson-plan-3
+    c: The Special Political Committee defeats a draft calling for direct negotiations between Israel and the Arab states, sponsored by 14 nations, most of them African.
+    n: '[FRUS 1961–63, XVII, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v17/d146) (n.1; A/SPC/L.80/Rev.1 and Corr.1). See [[cal.1961-11-30.middle-east-johnson-plan-4]].'
   - id: cal.1961-12-19.africa-algeria-morocco
     when: Dec. 19
     date: '1961-12-19'
@@ -4577,6 +4795,16 @@ entries:
     c: The UN General Assembly authorizes U Thant to borrow 200 million dollars (res. 1739).
     n: '[[w.akten-zur-auswartigen-politik]], no. 3, 21 n.29. See Kennedy''s intention to take half (no. 3, 21 n.29). [[w.ddf-1962]], I, no. 190, 654 n.1 (the loan of 200 million dollars). Names: U Thant.'
     tags: [name:u-thant]
+  - id: cal.1961-12-20.testing
+    when: Dec. 20
+    date: '1961-12-20'
+    place: new-york
+    thread: testing
+    also: [united-nations, soviet-union]
+    follows:
+      - cal.1961-12-13.testing
+    c: 'The General Assembly passes Resolution 1722 (XVI): an 18-member Disarmament Committee of Brazil, Bulgaria, Burma, Canada, Czechoslovakia, Ethiopia, France, India, Italy, Mexico, Nigeria, Poland, Romania, the Soviet Union, Sweden, the UAR, Britain and the United States, to report agreement on general and complete disarmament as soon as reached and, to the Disarmament Commission, progress by June 1, 1962.'
+    n: '[FRUS 1961–63, VII, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v07/d103) (n.5). To check: *Documents on Disarmament, 1961*, 741–742 (cited there). See [[cal.1961-12-13.testing]].'
   - id: cal.1961-12-21.congo
     when: Dec. 21
     date: '1961-12-21'
@@ -4618,6 +4846,42 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
         - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:de-gaulle-charles, a:place:bermuda, a:place:berlin, a:polity:uk, name:thompson-llewellyn-e, name:roberts-frank-l]
+    conflict:
+      - field: n
+        ours: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
+        theirs: '[FRUS 1961–63, VII, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v07/d95) n.3. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
+        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: bebb526a
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+        theirs:
+          c: bebb526a
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+        base:
+          c: bebb526a
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+        from: git merge lists/cal/196112.yaml
     short: Bermuda
   - id: cal.1961-12-21.robert-kennedy
     when: Dec. 21
@@ -5050,6 +5314,13 @@ entries:
     c: 'Grewe reports on the draft of a British supplement on maritime countermeasures if access is blocked, shown in confidence to the Americans: procedural concessions, the refusal in substance kept. By Carstens''s account the British questionnaire was withdrawn late in December on American representations and a British statement promised for early 1962.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 26, 154 and n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 3720 from Washington, Dec. 22, 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 26, 154 n.7). Names: Grewe, Carstens.'
     tags: [name:grewe-wilhelm, name:carstens-karl]
+  - id: cal.1961-12-22.defense
+    when: Dec. 22
+    date: '1961-12-22'
+    thread: defense
+    c: 'Hitch sends McNamara a 17-page evaluation of the Hickey report: it overstates what controlled response requires and understates its feasibility; a satisfactory posture can be had by 1964 if not sooner, without all its advanced capabilities before the "spasm war" concept is dropped; nothing changes the fiscal 1963 procurement decisions.'
+    n: '[FRUS 1961–63, VIII, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v08/d54) (n.5). Made public: FRUS 1961–63, VIII (1996). To check: Washington National Records Center, RG 330, FRC 65 A 3463, 381 Hickey Report. See [[cal.1961-12-01.defense-2]]. Names: Hitch, McNamara.'
+    tags: [name:hitch-charles-j, name:mcnamara-robert-s]
   - id: cal.1961-12-22.berlin-and-vienna-3
     when: Dec. 22
     date: '1961-12-22'
@@ -5644,6 +5915,15 @@ entries:
     thread: china
     c: State merges its offices of Chinese and Northeast Asian Affairs into an Office of East Asian Affairs, with sections for Japan, Korea, the Republic of China, and mainland China with Hong Kong and Macau.
     n: '[FRUS 1961–63, XXII, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v22/d76) (n.1). See [[cal.1961-10-26.china]].'
+  - id: cal.1961-12-26.israel
+    when: Dec. 26
+    date: '1961-12-26'
+    place: washington
+    thread: israel
+    also: [egypt, foreign-aid]
+    c: 'Hamilton to Rusk by telephone: Feldman says Kennedy has decided that, unless there is some crushing reason against, Israel gets as much as under the last administration; Hamilton, with Talbot and Gaud, sees nothing politically adverse; Rusk: go ahead, particularly as Nasser is making the noises he is.'
+    n: '[FRUS 1961–63, XVII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v17/d142) (n.2; Rusk Files, Lot 72 D 192, Telephone Conversations). Made public: FRUS 1961–63, XVII (1994). Names: Hamilton, Rusk, Feldman, Kennedy, Talbot, Gaud, Nasser.'
+    tags: [name:hamilton-fowler, name:rusk-dean, name:feldman-myer, name:kennedy-john-f, name:talbot-phillips, name:gaud-william-s, name:nasser-gamal-abdel]
   - id: cal.1961-12-27.china-leadership
     when: Dec. 27
     date: '1961-12-27'
@@ -7511,10 +7791,8 @@ entries:
     when: Dec.
     date: 1961-12
     thread: czechoslovakia
-    also: [africa-algeria-morocco]
     c: Czechoslovakia receives a permanent GPRA representative, Hadj Yala, going in this beyond the Soviet Union.
     n: '[[w.ddf-1962]], I, no. 78, 231. Made public: [[w.ddf-1962]] (1998). Names: Hadj Yala.'
-    tags: [name:hadj-yala, polity:cs, polity:dz]
   - id: cal.1961-12.czechoslovakia-3
     when: Dec.
     date: 1961-12
@@ -7529,6 +7807,14 @@ entries:
     c: Czechoslovakia releases the former Generals Toussaint and Schmidt and the former SS general Hitzegrad to the Federal Republic, in exchange for members of the Czechoslovak intelligence service.
     n: '[[w.aapd-1961]], no. 233, 1007 n.4. To check: Besondere Bemühungen, 39 f. (cited by [[w.aapd-1961]], no. 233, 1007 n.4). Names: Rudolf Toussaint, Richard Schmidt, Hitzegrad.'
     tags: [name:rudolf-toussaint, name:richard-schmidt, name:ernst-hitzegrad]
+  - id: cal.1961-12.czechoslovakia-4
+    when: Dec.
+    date: 1961-12
+    thread: czechoslovakia
+    also: [africa-algeria-morocco]
+    c: Czechoslovakia receives a permanent GPRA representative, Hadj Yala, going in this beyond the Soviet Union.
+    n: '[[w.ddf-1962]], I, no. 78, 231. Made public: [[w.ddf-1962]] (1998). Names: Hadj Yala.'
+    tags: [name:hadj-yala, polity:cs, polity:dz]
   - id: cal.1961-12.ghana
     when: Dec.
     date: 1961-12
