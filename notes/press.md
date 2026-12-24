@@ -174,3 +174,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
 1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
 1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
+1961-07-08 | *Newsday* | article, Hoffa interviewed | he would soon control the labor movement, then take over the party that loses in 1964 | [[w.cq-weekly-report]], July 14, 1961, 1237 | cq-1961-07-14

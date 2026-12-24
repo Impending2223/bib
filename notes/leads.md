@@ -4814,3 +4814,10 @@ Undated in the book, for another source:
 
 ## CQ Weekly Report, July 7, 1961 (Sonnet reader, merged Dec. 24, 2026)
 - CQ House roll calls 42-47 of 1961: a correction (CQ p. 1207) gives Ray (R, N.Y.), missing from the chart, as Y Y Y Y Y N (chart, p. 1055): the issue with that chart.
+
+## CQ Weekly Report, July 14, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-07-09.school-aid: the date of Kennedy's letter to Waterman, and the NSF report "Investing in Scientific Progress" itself (CQ p. 1251), not read.
+- cal.1961-07-10.program, cal.1961-07-11.program: CQ's story (pp. 1228–29) dates the Dirksen and Mundt votes June 10 and 12, its charts July: the *Congressional Record*.
+- cal.1961-07-09.labor: Hoffa on "Meet the Press", July 9, and the *Newsday* article of July 8 in the original (CQ p. 1237).
+- cal.1961-07-06.school-aid-3: H. Rept. 674, Part 2, the five members' views (CQ p. 1239), not read.
+- CQ House roll calls 42-47 of 1961: p. 1246 corrects the correction of p. 1207: Ray's (R, N.Y.) votes read YN YYYN (chart, p. 1055): the issue with that chart.
