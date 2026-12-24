@@ -5623,3 +5623,74 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
 - DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
 - DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.
+## *HSCA Final Report*, pp. 130-147 and 263-285 (hscab-sonnet and hscac-sonnet, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/hscab-sonnet.md, hscac-sonnet.md)
+- Taylor Branch and George Crile III, "The Kennedy Vendetta," *Harper's* (p. 132, note 26): its issue date is not in the pages read; no copy read. Concerns the 1961-62 anti-Castro entry.
+- *Miami Herald*, Dec. 30, 1962, on the Orange Bowl (note 22): no copy read. Concerns cal.1962-12-29.cuba.
+- "The Persecution of Clay Shaw," *Look*, Aug. 29, 1969: no copy read.
+- Mario Lazo, *Dagger in the Heart* (p. 131): the book's date of issue is not in the pages read; no copy read. Concerns cal.1961-04-21.cuba.
+### Sources not reached
+- The references' items marked "not held" or "closed archive" in the witness file (CRS studies, committee executive sessions and interviews, the *Los Angeles Times* and *Commercial Appeal* items, Billings and Greenya) were not reached; for `cal.1968-03-16.king`, `cal.1968-03-29.king-memphis-2`, `cal.1968-04-04.king`.
+### Unread pages
+- HSCA printed pp. 148-262 (the rest of section C4 on, hscab's span) and 286-374, with their notes (pp. 595 on for the latter). Later pages are with other runs.
+## Church Committee interim report, pp. 225-254 and 281-349 (church-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/church-sonnet.md)
+### Unread pages
+- The witness pass over the notes of pp. 225-254 and 281-349, beyond the rows the run's new words rest on (C30): not done; `./bib notes-coverage`. The reader's two other leads are already entered (`cal.1967.crime-and-hijacking-maheu`, `cal.1962-08-11.cuba`).
+## Churchill and Vander Wall, *The COINTELPRO Papers*, front matter to p. 90 (cointela-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cointela-sonnet.md)
+### Surveillance at home
+Items the book gives no year for, with the entry concerned in brackets.
+- The Philadelphia business agent called a "weak character", 47 facsimile, PH 100-49252 [cal.1968-03-22.intelligence]; find the memo's date in the FBI file.
+- Lori Paton's inquiry and the FBI visit, 51 [cal.1967.intelligence]; Scoutmaster Walter Elliott, East Orange, 51; see Ungar, *FBI*.
+- Will Reissner's supervisor, minister and landlord, and the petitions of 3,000 students and 250 professors for Starsky, 343 n.14; see Jayko and Perkus.
+- The FBI-made coloring book attributed to the Panthers, xvi; the black elected officials targeted and the Lawyers Guild coordinator's subpoena, xii-xv.
+- Mari Bras's deposit slips copied "for more than 20 years" and FUPI students arrested for marijuana, 81-82; see the FBI files on Mari Bras.
+### A thread to propose
+- `puerto-rico`: none exists, and some 40 entries of this patch bear on the independence movement; they are in `intelligence` and `students`.
+- Hearings on Intelligence Activities, vol. 6; Jayko, *FBI on Trial*; Perkus: the printed bases of most SWP entries.
+## *HSCA Final Report*, pp. 375-406 (hscad-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscad-sonnet.md)
+- Morris as an informant "for a brief period in the 1960's" (p. 383, in the gloss of the 1961 Morris entry): the years, from FBI headquarters file 157-166.
+- What Samuel Bowers was said to have said at John's Restaurant on Apr. 5, 1968 (p. 378): FBI files on the White Knights (the report's refs. 23).
+- What the Secret Service memorandum of Mar. 9, 1968 (CO-2-43,860) reports from Somersett (p. 402, n. 371).
+- The staff report on Ray's trip to New Orleans, HSCA-MLK hearings, appendix vol. XIII (p. 387 n.), not read.
+- The HSCA-MLK hearings appendixes IX and XI (interviews of Ray), not read.
+### Unread pages
+- Printed pp. 407-512 and their references (from p. 669, Section D, on).
+## *HSCA Final Report*, pp. 148-196 (hscae-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscae-sonnet.md)
+- The alleged strong-arm attempt by Ruby and Dolan on the "Bottoms Up" revue at the Adolphus Hotel, and the FBI's tie of Dolan to Pecora (p. 156): the appendix staff report may date them.
+- Ruby's ties to R. D. Matthews and Jack Todd (p. 173), and to Paul Dorfman and Yaras as Hoffa's associates (p. 178): the same.
+- The gain to organized crime from changes in Government policy after the assassination (p. 161), the committee's judgment naming no act: the Salerno report, ¶154-76.
+- Oswald's friendship with George de Mohrenschildt (p. 180): the committee's appendix on him.
+### Sources not reached
+- The book that first published the account of Marcello's threat, 1969 (p. 171).
+- The *Washington Post*, 1976, on Aleman (p. 174).
+## *HSCA Final Report*, pp. 286-330 (hscag-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscag-sonnet.md)
+### Events no read source dates
+- cal.1969-03-10.king: Ray's appeal of the 1959 robbery conviction failed (p. 323, ref. 261, Missouri court records, cause 1427-H); the appeal's dates are not given.
+- cal.1968.king-10: Jerry Ray's allegation that the FBI destroyed the Southern Motel records (p. 297 n.14) is dated only by his testimony.
+### Sources to reach
+- Ray's habeas record, Ray v. Rose (MLK documents 010005, 010039, 010042), and the Ray v. Foreman depositions (030197, 010050, 080055), for Foreman's investigation and the contracts.
+- Huie, *He Slew the Dreamer*, 3d ed. (1970), for the pages the committee cites (45, 83-84, 91).
+## *HSCA Final Report*, pp. 331-374 (hscah-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscah-sonnet.md)
+### Events no read source dates
+- Jerry Ray gives McMillan bank records he had falsified (p. 357, ref. 196); no date.
+- Jerry Ray's letter on "J. B. Stoner for United States Senator" stationery (p. 359, ref. 210): Stoner's race and the letter's year.
+- Sutherland inquires into membership of the National States Rights Party (p. 365 n. 61); St. Louis civil rights groups protest the Order of the Veiled Prophet (p. 366 n. 62); no dates.
+- Edward Fields on Jerry Ray as a strong Wallace supporter (p. 369, ref. 279); the statement's date.
+### Sources to reach
+- The references for notes 37-290 of Section II.B, missing from this copy.
+- The Supplemental Studies on motive and the New Orleans trip, XIII HSCA-MLK hearings, 241, 265.
+## *HSCA Final Report*, pp. 407-450 (hscai-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscai-sonnet.md)
+### Events no read source dates
+- cal.1968-04-18.king-2 and the COINTELPRO entries: p. 440-41 quotes the Senate committee (Book III, pp. 9, 48) that techniques likely to harm a target were weighed at headquarters and that the FBI knew false labeling of a target as an informant risked his murder; neither is dated. Where to look: Book III.
+- cal.1963-12.king: p. 408 n.2 says advisers to the President and congressional leaders knew in a general way of COINTELPRO against the Communist Party and white hate groups; no date.
+### Sources to reach
+- John L. Ray to George McMillan, May 28 (or June 13), 1972 (MLK Document 290033), for cal.1972-06-13.king's date.
+- MLK exhibits F-421 to F-522 (HSCA-MLK hearings VI-VII), for the Globe-Democrat editorial and the FBI memoranda behind it.
+## *HSCA Final Report*, pp. 451-512 (hscaj-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscaj-sonnet.md)
+- Nosenko's six-figure settlement and stipend of about $35,000 a year: the year is on no page read (p. 510); waits for a Sonnet reader of the Agency's record.
+- The King file's being left open: no year on the pages read (pp. 481-482); waits for a Sonnet reader of the Justice record.
+- King v. United States, 292 F. Supp. 767 (D. Colo. 1968), and 250 F. Supp. 410: not read.
+- 114 Cong. Rec., June 6, 1968, remarks of Pollak on title III (p. 453 n.145): not read.
+## *The Politics of Rage*, pp. 7-132 (cartera-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cartera-sonnet.md)
+- Undated, so not units under C1: the Joseph Epps case, a Morehouse pre-med applicant turned away by way of his mother's psychiatric record (131, n.74, Clark, The Schoolhouse Door, 124-25); LeMaistre's private talks with businessmen before he spoke out (129); Anita Smith's later confrontation of Lurleen Wallace over the threatened divorce (483 n.144).
+- Books cited with no card in the series: Sikora, The Judge; Taylor, and Harper, Me 'n' George; Greenhaw, Watch Out for George Wallace; Sherrill, Gothic Politics in the Deep South; Garrow ed., Birmingham, Alabama, 1956-1963; Powledge, Free at Last; Grafton, Big Mules and Branchheads.
+- Archive items to seek: Burke Marshall Papers, Box 17 (memoranda of Nov. 30, 1962, Mar. 19 and May 21, 1963); Salinger's memorandum of May 18, 1963; the tape of Apr. 25, 1963; Muse's memorandum of July 13, 1961 and report of Feb. 6, 1964.
