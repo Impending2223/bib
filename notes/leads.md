@@ -3944,3 +3944,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - E/CN.7/SR.466: whether the American estimates of illicit opium were given on May 1 (`cal.1961-05-01.narcotics`).
 - XXV, doc. 172: the tabs, not printed there; Stevenson's June 26 notes are in XXII, doc. 34, which another run reads.
 - XXI, doc. 117: JCSM-409-61, June 15, and the text Nitze recommended on July 27.
+
+## *Cankao xiaoxi*, Mar. 1 and 2, 1960 (patch `2026-12-23-ckxx-1960-03-01-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources not reached
+- The originals of the pieces the paper translates, for the primary cite: *Daily Mail* (Iddon), *Daily Telegraph*, *Daily Worker*, *Financial Times*, Feb. 24 to 26; *Wall Street Journal*, Feb. 15 and 16; Lippmann, *Washington Post*, Feb. 23; *Salzburger Volksblatt* (Schremke).
+- Nehru's statement of Feb. 29: Lok Sabha and Rajya Sabha Debates (`cal.1960-02-29.india-2`).
+- Khrushchev's Jakarta press conference of Feb. 29: the text, *Pravda* (`cal.1960-02-29.soviet-union`, `cal.1960-02-29.soviet-union-2`).
+
+### Names to settle
+- 沙佐诺 (Indonesian navy information chief), 小史密斯 (Inland Steel), 范海宁 (American Social Health Association), 宾逊 (*World-Telegram and Sun*), 韦佛 and 霍华德 (cancer research body), 泰罗 (London doctor), 根金斯, 董大成's own spelling: each entry carries a Check.
