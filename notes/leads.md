@@ -4005,3 +4005,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The UAR's "Foreign Minister Sabry": the page gives no given name; which Sabri led the Latin American mission is to be settled from a record (`cal.1960-03-07.egypt-4`).
 - Khrushchev's visit announced for Mar. 15-29: whether it was put off, from the public record of the visit (`cal.1960-03-10.france-4`).
 - Readings of the Japanese names (Iwanaga, Katayama, Yanase, Ikeda) want an authority (L5) (`cal.1960-03-08.china-bomb`, `cal.1960-01-06.japan-10`, `cal.1960-03-08.japan-2`).
+
+## *Cankao xiaoxi*, Mar. 13 and 15, 1960 (patch `2026-12-23-ckxx-1960-03-13-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Matters to check
+- Names the pages give only in Chinese, written in characters with a Check: 阿里松 (Uruguay), 比洛里亚 (Venezuela), 胡·哈第曼 and 布鲁格曼 (on Strong's book), 巴斯卡劳 (All India Radio), 乌马尔·甘尼 (Indonesian air force), 乌维略斯 (Uruguay), 克菲, 布哈韦亚, and the Argentine paper 修养报. Look in the originals or other reports of the days.
+- He Jufan and Zheng Riying (Taiwan): the Latin forms are pinyin from the characters; the spellings they used are not found.
+- Mar. 13, 4: living costs in Uruguay "1950", probably 1959; the issue of *El País*.
+- Mar. 13, 3: Reuters' New Hampshire totals (42,969; 65,077): the certified canvass.
