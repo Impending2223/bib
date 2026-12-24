@@ -20,6 +20,7 @@ why:
   fill: 'A split packs its parts to 70 percent of the budget: room to grow before the next split.'
   works: 'The owner, Nov. 19, 2026: "Do we need to split Works? ... I think we do." A page a letter, as Names.'
 exempt:
+  executive-1965-departments.html: 'one department, State, 5.2 MB (Dec. 24, 2026): no split between departments divides it; its size is the links to the calendar under each officer (Rusk''s row 0.7 MB); held until the queue''s item on those links'
   series.html: the one-page reader, all of the series by design; its days' blocks already load when opened (lazydays.py)
 works:
   by: letter
@@ -223,10 +224,14 @@ names:
     label: de Gaulle, Charles
     only: de-gaulle-charles
     years:
-    - page: names-degaullecharles-1960-62
+    - page: names-degaullecharles-1960-61
       from: 1960
+      to: 1961
+      label: de Gaulle, Charles, 1960–61
+    - page: names-degaullecharles-1962
+      from: 1962
       to: 1962
-      label: de Gaulle, Charles, 1960–62
+      label: de Gaulle, Charles, 1962
     - page: names-degaullecharles-1963-70
       from: 1963
       to: 1970
@@ -1967,7 +1972,10 @@ places:
     label: '1960'
   - page: places-paris-1961
     from: '1961-01-01'
-    label: 1961–1962
+    label: '1961'
+  - page: places-paris-1962
+    from: '1962-01-01'
+    label: '1962'
   - from: '1963-01-01'
     label: 1963–1969
     page: places-paris-1963
@@ -2634,6 +2642,7 @@ retired:
 - names-da-dengf
 - names-da-deo
 - names-degau-deo
+- names-degaullecharles-1960-62
 - names-dengi-dip
 - names-dengx-deng
 - names-dengx-dip
