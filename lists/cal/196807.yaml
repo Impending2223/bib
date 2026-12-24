@@ -1514,13 +1514,13 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, June 26–July 1, with Wallace as a third party''s candidate: Humphrey 40 percent, Nixon 35, Wallace 16, undecided 9.{1} South: Humphrey 33, Wallace 32, Nixon 29. Non-whites: Humphrey 83, Nixon 7.{2} Humphrey 36, Rockefeller 36, Wallace 21;{3} South, Wallace 39, Humphrey 33, Rockefeller 21.{4} Nixon at his low point, winning 27 percent of Catholics against Humphrey and 30 against McCarthy.{5}'
-    n: '[[w.gallup-poll]], III, 2139–43; [[w.cq-weekly-report]], July 26, 1968, 1994 (the national figures); [[w.buchanan-greatest-comeback]], 286 (Humphrey 40, Nixon 35). Names: Humphrey, Nixon, Wallace, Rockefeller, McCarthy.'
+    n: '[[w.gallup-poll]], III, 2139–43; [[w.cq-weekly-report]], July 26, 1968, 1994 (the national figures); [[w.buchanan-greatest-comeback]], 286, 292, 304 (286: Humphrey 40, Nixon 35; 292, 304: Wallace 16 percent; Humphrey 40, Nixon 35). Names: Humphrey, Nixon, Wallace, Rockefeller, McCarthy.'
     src:
       c: dc836ae5
       rows:
         - 'w.gallup-poll III, 2139–43: 1, 2, 3, 4'
         - 'w.cq-weekly-report July 26, 1968, 1994: 1, 3'
-        - 'w.buchanan-greatest-comeback 286: 5'
+        - 'w.buchanan-greatest-comeback 286, 292, 304: 5'
     gloss:
       title: Commentary
       text:
@@ -3077,17 +3077,18 @@ entries:
     date: '1968-07-18'
     place: washington
     thread: elections-1968-nixon
-    c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness"; a cameraman films it.{3}'
-    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22. To check: [[w.frank-ike-and-dick]]; [[w.ambrose-nixon]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon.'
+    c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness"; a cameraman films it.{3} "He''s had great experience over the years and he''s still quite a young man." Rockefeller: an embarrassment for Nixon not to get it, Eisenhower''s grandson about to marry Nixon''s daughter: "If my grandson was marrying Dick''s daughter, I think I''d endorse him myself."{4}'
+    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299. To check: [[w.frank-ike-and-dick]]; [[w.ambrose-nixon]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller.'
     src:
-      c: bacdaec5
+      c: 082b32e7
       rows:
         - 'w.nixon-rn 307: 1, 2'
         - 'via w.nixon-rn 307 n.text: 2'
         - 'w.cq-weekly-report July 26, 1968, 1991: 1, 2'
         - 'w.cq-weekly-report Aug. 16, 1968, 2189: ?'
         - 'w.witcover-resurrection-of-richard-nixon 321–22: 3'
-    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:polity:us]
+        - 'w.buchanan-greatest-comeback 299: 4'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:polity:us, name:rockefeller-nelson]
     time_range:
       - 1968-07-18T13:00Z
       - 1968-07-18T21:00Z
@@ -5300,6 +5301,14 @@ entries:
     time_band: evening
     time_zone: America/New_York
     range_basis: record
+  - id: cal.1968-07-25.opinion
+    when: July 25
+    date: '1968-07-25'
+    thread: opinion
+    also: [elections-1968]
+    c: 'Louis Harris: the "loser image" sticks with Nixon, 55 percent agreeing before he declared and 52 percent after the primaries that he has lost too many elections; Rockefeller is personally more popular, ahead on being independent, strong, coolheaded, straightforward and exciting, and among city, suburban, Jewish, Negro, union, college, independent and young voters. Nixon leads only among Republicans, Southerners, small-town and rural voters and those over fifty, and as too clever, old-fashioned, weak, dull and not his own man.'
+    n: '[[w.buchanan-greatest-comeback]], 305–306. The head-to-head figures: [[cal.1968-07-21.opinion-2]]. Names: Harris, Nixon, Rockefeller.'
+    tags: [name:harris-louis, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1968-07-26.cities-and-housing
     when: July 26
     date: '1968-07-26'
@@ -5961,6 +5970,36 @@ entries:
     c: 'De Gaulle to Mme Marie-Pierre Herzog on her article ''L''appel'', read when it appeared: an observation few commentators make, essential to explaining the times, and an encouragement to him; remembrance to Maurice Herzog.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 28, 1968, to Mme Herzog, and 1968 n.54. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Mme Herzog, Maurice Herzog.'
     tags: [name:marie-pierre-herzog, name:maurice-herzog]
+  - id: cal.1968-07-28.elections-1968-nixon
+    when: July 28
+    date: '1968-07-28'
+    thread: elections-1968-nixon
+    also: [czechoslovakia]
+    c: 'Allen to Nixon: if Moscow does not act against the Czechs, liberalization risks spreading through Eastern Europe and into the Soviet Union.'
+    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Allen, Nixon.'
+    tags: [name:allen-richard-v, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1968-07-28.elections-1968-nixon-2
+    when: July 28
+    date: '1968-07-28'
+    thread: elections-1968-nixon
+    also: [vietnam, elections-1968-miami]
+    c: Nixon has Whalen write the Vietnam statement for the platform committee. Whalen's fourth draft condemns Johnson for sending 500,000 troops, far beyond Eisenhower's and Kennedy's, pledges that the next administration reverses "a fundamental error" and "de-Americanizes" the war, refuses to promise "victory," and in an earlier draft calls the B-52 costly and irrelevant against a terrorist with a knife.
+    n: '[[w.buchanan-greatest-comeback]], 300–301. Made public: 2014 ([[w.buchanan-greatest-comeback]], 300–301). Names: Nixon, Whalen, Johnson, Eisenhower, Kennedy.'
+    tags: [name:nixon-richard-m, name:whalen-richard-j, name:johnson-lyndon-b, name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1968-07-28.elections-1968-nixon-3
+    when: July 28, or after
+    date: '1968-07-28'
+    thread: elections-1968-nixon
+    also: [vietnam, elections-1968-miami]
+    follows:
+      - cal.1968-07-28.elections-1968-nixon-2
+    c: 'Buchanan sends Nixon four pages against Whalen''s draft: it damns Johnson for an escalation Nixon urged and supported; "de-Americanizing" means to hawks and doves getting out, a Communist victory; the Communists are more responsible for the "ordeal" than the administration; ruling out victory is a "sop to the doves." He persuades Nixon to gut it.'
+    n: '[[w.buchanan-greatest-comeback]], 300–301. Made public: 2014 ([[w.buchanan-greatest-comeback]], 300–301). Names: Buchanan, Nixon, Whalen, Johnson. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): the draft and the March 30 speech showed Nixon''s advisers at odds on whether to fight on, and Nixon entertaining new options on the war, not lost on Moscow or Hanoi ([[w.buchanan-greatest-comeback]], 301).'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:whalen-richard-j, name:johnson-lyndon-b]
   - id: cal.1968-07-29.vietnam
     when: July 29
     date: '1968-07-29'
@@ -6906,7 +6945,7 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, July 18–23, with Wallace as a third party''s candidate: Nixon 40 percent, Humphrey 38, Wallace 16. Rockefeller 36, Humphrey 36, Wallace 21. Rockefeller 36, McCarthy 35, Wallace 20. Nixon 41, McCarthy 36, Wallace 16.{1} The *Miami Herald* prints it the morning of July 29, the platform committee''s first day.{2}'
-    n: '[[w.gallup-poll]], III, 2150–51; [[w.cq-weekly-report]], Aug. 9, 1968, 2107. [[w.cq-weekly-report]], Aug. 2, 1968, 2074 (the figures). [[w.witcover-resurrection-of-richard-nixon]], 328. Check: CQ''s Scoreboard heads these figures "July 23 (Gallup)," which its note calls the date released (2107); the joint statement of Aug. 1, a Gallup poll "conducted July 20–23" (2102). Check: CQ dates this Gallup poll''s release July 29 (2066, 2075); its Scoreboard heads the figures "July 23 (Gallup)," dates of release by its note (2074). Check: the day. Witcover has the Miami Herald print these Gallup figures on Monday morning, July 29 (328); this entry dates them July 31. Names: Nixon, Humphrey, Wallace, Rockefeller, McCarthy.'
+    n: '[[w.gallup-poll]], III, 2150–51; [[w.cq-weekly-report]], Aug. 9, 1968, 2107. [[w.cq-weekly-report]], Aug. 2, 1968, 2074 (the figures). [[w.witcover-resurrection-of-richard-nixon]], 328; [[w.buchanan-greatest-comeback]], 306 (Nixon 40, Humphrey 38, Wallace 16; Rockefeller 36, Humphrey 36, Wallace 21). Check: CQ''s Scoreboard heads these figures "July 23 (Gallup)," which its note calls the date released (2107); the joint statement of Aug. 1, a Gallup poll "conducted July 20–23" (2102). Check: CQ dates this Gallup poll''s release July 29 (2066, 2075); its Scoreboard heads the figures "July 23 (Gallup)," dates of release by its note (2074). Check: the day. Witcover has the Miami Herald print these Gallup figures on Monday morning, July 29 (328); this entry dates them July 31. Names: Nixon, Humphrey, Wallace, Rockefeller, McCarthy.'
     src:
       c: 2241eaab
       rows:
@@ -6914,6 +6953,7 @@ entries:
         - 'w.cq-weekly-report Aug. 9, 1968, 2107: 1'
         - 'w.cq-weekly-report Aug. 2, 1968, 2074: 1'
         - 'w.witcover-resurrection-of-richard-nixon 328: 2'
+        - 'w.buchanan-greatest-comeback 306: ?'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c, name:rockefeller-nelson, name:mccarthy-eugene-j]
   - id: cal.1968-07.economy-surcharge
     when: July
@@ -7111,12 +7151,13 @@ entries:
     date: '1968-07-31'
     thread: elections-1968-miami
     c: 'The Platform Committee''s third session. Chafee, for the Republican Governors Association: revenue sharing, block grants, the "over 400" federal programs consolidated. Lindsay: the Kerner Commission''s commitment, "scorned" by the administration; poverty "the root cause of most crime." Stans: less federal spending, "periodic tax cuts."{1} The war on crime "will not be solved by simplistic cries for law and order"; its root the poverty of over thirty million.{2} The committee receives Lindsay''s statement with marked coolness.{3}'
-    n: '[[w.cq-weekly-report]], Aug. 2, 1968, 2066, 2068. [[w.witcover-resurrection-of-richard-nixon]], 326–27. See [[cal.1968-07-29.elections-1968-miami]]. Names: Chafee, Lindsay, Stans.'
+    n: '[[w.cq-weekly-report]], Aug. 2, 1968, 2066, 2068. [[w.witcover-resurrection-of-richard-nixon]], 326–27; [[w.buchanan-greatest-comeback]], 309, 311 (Lindsay on poverty as the root cause of crime). See [[cal.1968-07-29.elections-1968-miami]]. Names: Chafee, Lindsay, Stans.'
     src:
       c: 7a795466
       rows:
         - 'w.cq-weekly-report Aug. 2, 1968, 2066, 2068: 1'
         - 'w.witcover-resurrection-of-richard-nixon 326–27: 2, 3'
+        - 'w.buchanan-greatest-comeback 309, 311: ?'
     tags: [name:chafee-john-h, name:lindsay-john-v, name:stans-maurice-h]
     time_range:
       - 1968-07-31T13:00Z
@@ -7130,14 +7171,15 @@ entries:
     time: 1968-07-31T13:13Z
     thread: elections-1968-miami
     also: [crime-and-hijacking]
-    c: 'Nixon''s written statement on crime, seven pages, submitted to the Platform Committee by Tower, 9:13 a.m.: "a crusade to protect society from criminals."{1} The people "want an end to government that acts out of a spirit of neutrality or beneficence or indulgence toward criminals"; no special immunities for breakers of public law, in the name of peace, civil rights, antipoverty or academic reform.{2}'
-    n: '[[w.cq-weekly-report]], Aug. 2, 1968, 2068. [[w.witcover-resurrection-of-richard-nixon]], 326. Names: Nixon, Tower.'
+    c: 'Nixon''s written statement on crime, seven pages, submitted to the Platform Committee by Tower, 9:13 a.m.: "a crusade to protect society from criminals."{1} The people "want an end to government that acts out of a spirit of neutrality or beneficence or indulgence toward criminals"; no special immunities for breakers of public law, in the name of peace, civil rights, antipoverty or academic reform.{2} Buchanan drafts it at Nixon''s asking, in the line of Nixon''s 1966 *U.S. News* and 1967 *Reader''s Digest* articles.{3}'
+    n: '[[w.cq-weekly-report]], Aug. 2, 1968, 2068. [[w.witcover-resurrection-of-richard-nixon]], 326; [[w.buchanan-greatest-comeback]], 302, 309, 311. Names: Nixon, Tower, Buchanan.'
     src:
-      c: b00a12a8
+      c: 38af28b3
       rows:
         - 'w.cq-weekly-report Aug. 2, 1968, 2068: 1'
         - 'w.witcover-resurrection-of-richard-nixon 326: 2'
-    tags: [name:nixon-richard-m, name:tower-john-g]
+        - 'w.buchanan-greatest-comeback 302, 309, 311: 3'
+    tags: [name:nixon-richard-m, name:tower-john-g, name:buchanan-patrick-j]
   - id: cal.1968-07-31.elections-1968-miami-5
     when: July 31
     date: '1968-07-31'
@@ -8129,7 +8171,7 @@ entries:
     at: before 1968-07-31
     thread: elections-1968-nixon
     c: 'Nixon''s staff argues the running mate: Price wants a Lindsay to win the Northern industrial States; Buchanan, much of the research staff and Sears want Reagan, to cut into Wallace in the South, Buchanan so writing Nixon; when the polls turn they drop it. Nixon wants no "superstars" to outshine him, a subordinate with domestic experience, preferably a governor. Polls of the prospects all lower Nixon''s pulling power. Gardner, Johnson''s former secretary of HEW, is recommended by William F. Buckley Jr. through Buchanan; Nixon: "Gardner? Buckley said that?"'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 351–52. Accounts given Witcover later. Check: the days. Names: Nixon, Price, Lindsay, Buchanan, Sears, Reagan, Wallace, John Gardner, Buckley, Johnson.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 351–52; [[w.buchanan-greatest-comeback]], 304 (Buckley names Gardner; Nixon astonished). Accounts given Witcover later. Check: the days. Check: Buchanan puts Buckley''s answer at Montauk, early August, Nixon''s words "Buckley said that!" (302, 304). Names: Nixon, Price, Lindsay, Buchanan, Sears, Reagan, Wallace, John Gardner, Buckley, Johnson.'
     tags: [name:nixon-richard-m, name:price-raymond-k-jr, name:lindsay-john-v, name:buchanan-patrick-j, name:sears-john-p, name:reagan-ronald, name:wallace-george-c, name:gardner-john-w, name:buckley-william-f-jr, name:johnson-lyndon-b]
   - id: cal.1968-07.press-and-broadcasting
     when: July
@@ -8236,3 +8278,20 @@ entries:
     c: Congo-Brazzaville. Massamba-Débat (the note spells him Massemba-Debat), President since Aug. 15, 1963, is overthrown by a movement that Major N'Gouabi and Captain Raoul try to control, ethnic rivalries at its root.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], 1968 n.71. Names: Massamba-Débat, N''Gouabi, Raoul. Check: the date; the note dates the overthrow July 31.'
     tags: [name:massamba-debat, name:marien-ngouabi, name:alfred-raoul]
+  - id: cal.1968-07.elections-1968-nixon-15
+    when: July
+    date: 1968-07
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: 'Buchanan, urgently, to Nixon: a two-front war, Wallace on the right and Humphrey in the center, which one candidate can hardly fight at once; Reagan on the ticket would lift "the burden of fighting Wallace"; "nothing bolder than to put the hero of Bedtime for Bonzo on the ticket." Richard Allen concludes the same: Establishment hostility blocks gains from Humphrey, and Reagan''s "old-time religion" is what is missing. Whalen wants a Vice President to "take the heat and lightning" for the President.'
+    n: '[[w.buchanan-greatest-comeback]], 295–296. Allen''s and Whalen''s by Whalen''s Catch the Falling Flag, as Buchanan gives it. Made public: 2014 ([[w.buchanan-greatest-comeback]], 295–296). Names: Buchanan, Nixon, Wallace, Humphrey, Reagan, Allen, Whalen. Check: the month.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:reagan-ronald, name:allen-richard-v, name:whalen-richard-j]
+  - id: cal.1968-07-31.elections-1968-miami-6
+    when: July 31
+    date: '1968-07-31'
+    thread: elections-1968-miami
+    also: [crime-and-hijacking]
+    part_of: cal.1968-07-31.elections-1968-miami-4
+    c: 'Nixon''s statement on crime, as Buchanan drafts it: "The great preventive of crime is respect for law and the rights of others," but "when the homes and schools and churches of a free society fail in their role as commissioned watchdogs of those standards, then the people must fall back for their safety upon police and prosecutors and courts," the "last defense of a free people."'
+    n: '[[w.buchanan-greatest-comeback]], 302. Check: the wording in the statement as filed. Names: Nixon, Buchanan.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-place]

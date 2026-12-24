@@ -4793,3 +4793,12 @@ Days and names to fix:
 - Nixon's claim, day unknown, that reporters' attitude toward him changed after 1962, "a guilt complex" (190). Place it from an interview that dates it.
 - Dates to settle, marked "Check:" in the entries: the month of Keene (229), of Romney's theme song (214), of the Currier readings (230), and of the Rockefeller reckoning after New Hampshire (252).
 - cal.1968-01.civil-rights-organizations: Witcover prints "Stokely Primary" (231); the Washington and Lee session's date and words in the local or national press of Jan. 1968.
+
+## Buchanan, The Greatest Comeback, pp. 289-380 (b18-buchanan-3, merged Dec. 24, 2026)
+
+- LeMay's remark that more were "scorched and boiled and baked to death" at Tokyo on Mar. 9-10, 1945, than at Hiroshima and Nagasaki (p. 350): the page does not say when he said it. Look in LeMay's own writings. Concerns cal.1968-10-03.elections-1968.
+- Agnew's attack on the networks and press (p. 367) is entered as 1969 with a Check for the day.
+- Johnson's "great beast" remark to George Ball (p. 332) is entered as 1968; look for the record of the remark (Ball's memoir).
+- Humphrey with Maddox, the "big house" words (p. 298): day and place to find in the press of 1968.
+- Wallace's April 1968 Gallup share is 9 percent in the book (pp. 291, 304) and 10 in cal.1968-04-21.opinion.
+- The Dec. 4, 1967 press memorandum (p. 377): whose hand the marginal note is, and who "D.C." is (cal.1967-12-04.elections-1968-nixon).

@@ -2124,8 +2124,15 @@ entries:
     date: '1968-05-12'
     thread: opinion
     also: [elections-1968-polls, robert-kennedy-campaign]
-    c: 'Gallup, May 2–7, with Wallace as a third party''s candidate: Nixon 39 percent, Humphrey 36, Wallace 14. Rockefeller 40, Humphrey 33, Wallace 16. Nixon 42, Robert Kennedy 32, Wallace 15. Rockefeller 42, Kennedy 28, Wallace 18. Nixon 39, McCarthy 37, Wallace 14. Rockefeller 40, McCarthy 31, Wallace 17.'
-    n: '[[w.gallup-poll]], III, 2126; [[w.witcover-resurrection-of-richard-nixon]], 319 (Nixon 39 percent, Humphrey 36; the May poll: Nixon 39, Humphrey 36; Rockefeller 40, Humphrey 33). Names: Nixon, Humphrey, Wallace, Rockefeller, Kennedy, McCarthy.'
+    c: 'Gallup, May 2–7, with Wallace as a third party''s candidate: Nixon 39 percent, Humphrey 36, Wallace 14. Rockefeller 40, Humphrey 33, Wallace 16. Nixon 42, Robert Kennedy 32, Wallace 15. Rockefeller 42, Kennedy 28, Wallace 18. Nixon 39, McCarthy 37, Wallace 14. Rockefeller 40, McCarthy 31, Wallace 17.{1} Nixon feels his presence at King''s funeral must have hurt.{2}'
+    n: '[[w.gallup-poll]], III, 2126; [[w.witcover-resurrection-of-richard-nixon]], 319 (Nixon 39 percent, Humphrey 36; the May poll: Nixon 39, Humphrey 36; Rockefeller 40, Humphrey 33); [[w.buchanan-greatest-comeback]], 303–304 (Nixon 39, Humphrey 36; Wallace 14; Nixon on the funeral). Names: Nixon, Humphrey, Wallace, Rockefeller, Kennedy, McCarthy.'
+    src:
+      c: 16c4ca47
+      rows:
+        - 'w.gallup-poll III, 2126: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 319: ?'
+        - 'w.buchanan-greatest-comeback 303–304: ?'
+        - 'w.buchanan-greatest-comeback 304: 2'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c, name:rockefeller-nelson, name:kennedy-robert-f, name:mccarthy-eugene-j]
   - id: cal.1968-05-12.vietnam-operations
     when: May 12
@@ -6084,6 +6091,14 @@ entries:
     c: 'Nixon to Witcover: of 1960, "Promising to go into all fifty states. We aren''t going to make that mistake again"; "We also tested techniques—the telethon, TV spots, press backgrounders, always with Q-and-A"; "more major speeches in 1968—breaking new ground—than in 1960 in the final"; "first-ballot strength" where no favorite son stands: "I won''t ask for commitments—but my people may."'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 302–03. See [[cal.1968-05-28.elections-1968-nixon]]. Names: Nixon, Witcover.'
     tags: [name:nixon-richard-m, name:witcover-jules]
+  - id: cal.1968-05-28.elections-1968-nixon-3
+    when: May 28
+    date: '1968-05-28'
+    thread: elections-1968-nixon
+    also: [czechoslovakia]
+    c: 'Buchanan sends Nixon C. L. Sulzberger''s column that the French May uprising is the distraction for Moscow to "slap down the Czechs": it is hard to see the Soviet empire surviving such a challenge as Czechoslovakia''s.'
+    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Buchanan, Nixon, Sulzberger.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sulzberger-c-l, ok:fields-place]
   - id: cal.1968-05-29.consumers
     when: May 29
     date: '1968-05-29'
@@ -7999,3 +8014,27 @@ entries:
     c: Olds, aghast at the print behind Nixon's office chair, a Southern mansion with a black servant holding a horse, orders Buchanan to remove it; Buchanan does and will tell Nixon that Olds ordered his "racist painting" removed.
     n: '[[w.buchanan-greatest-comeback]], 251–52. Names: Olds, Nixon, Buchanan. Check: the day.'
     tags: [name:glenn-olds, name:nixon-richard-m, name:buchanan-patrick-j]
+  - id: cal.1968-05.elections-1968-nixon-15
+    when: May, mid
+    date: 1968-05
+    at: before 1968-05-11
+    thread: elections-1968-nixon
+    c: Nixon, in a national radio speech Safire wrote, "A New Alignment for American Unity," names an "alliance of ideas" of the Republicans, the New Liberals, the New South, the Black Militant and the Silent Center. Reston calls it a canvas painted by Jackson Pollock; Rockefeller scoffs at merging "new Southern leadership and the new black militants" as "political fantasy." Buchanan, who had not seen it, cannot believe Nixon believes it.
+    n: '[[w.buchanan-greatest-comeback]], 294. Names: Nixon, Safire, Reston, Rockefeller, Buchanan.'
+    tags: [name:nixon-richard-m, name:safire-william, name:reston-james, name:rockefeller-nelson, name:buchanan-patrick-j]
+  - id: cal.1968-05.elections-1968-nixon-16
+    when: May
+    date: 1968-05
+    thread: elections-1968-nixon
+    also: [vietnam, press-and-broadcasting]
+    c: Buchanan memos Nixon that his old friend Phil Potter of the Baltimore *Sun* "seems to be quite a hawk"; Nixon reads Potter's speech at Johns Hopkins, praises him and asks for the full text.
+    n: '[[w.buchanan-greatest-comeback]], 348–349. Made public: 2014 ([[w.buchanan-greatest-comeback]], 348–349). Names: Buchanan, Nixon, Potter.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:philip-potter, ok:fields-place]
+  - id: cal.1968-05.elections-1968-nixon-17
+    when: May
+    date: 1968-05
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: In May the conservatives in writing and research begin to argue that Reagan may be the sine qua non; Whalen, Huston, Allen, Bell and Phillips judge the campaign must fight Wallace for Texas, Florida, the upper South and Catholic Democrats.
+    n: '[[w.buchanan-greatest-comeback]], 294–295, 304. Made public: 2014 ([[w.buchanan-greatest-comeback]], 294–295, 304). Names: Reagan, Whalen, Huston, Allen, Bell, Phillips, Wallace.'
+    tags: [name:reagan-ronald, name:whalen-richard-j, name:huston-tom-charles, name:allen-richard-v, name:jeffrey-bell, name:phillips-kevin-p, name:wallace-george-c, ok:fields-place]

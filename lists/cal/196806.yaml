@@ -75,7 +75,7 @@ entries:
     place: mississippi
     thread: elections-1968-state-conventions
     c: 'Mississippi''s Republican State convention: 20, uncommitted, the unit rule. Callaway, Nixon''s Southern manager, in the keynote: Wallace should be a Republican.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1983. Names: Callaway, Wallace, Walker.'
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1983; [[w.buchanan-greatest-comeback]], 296–297 (Callaway would welcome Wallace into the party). Names: Callaway, Wallace, Walker.'
     tags: [name:callaway-howard-h, name:wallace-george-c, name:walker-prentiss-l, state:ms, a:place:mississippi]
   - id: cal.1968-06-01.elections-1968-2
     when: June 1
@@ -3223,7 +3223,7 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, May 23–28, with Wallace as a third party''s candidate: Humphrey 42 percent, Nixon 36, Wallace 14, undecided 8. South: Humphrey 36, Nixon 29, Wallace 29. Independents: Nixon 39, Humphrey 26, Wallace 26. Humphrey 39, Rockefeller 36, Wallace 17; Republicans, Rockefeller 60, Humphrey 14, Wallace 17.'
-    n: '[[w.gallup-poll]], III, 2130–33; [[w.witcover-resurrection-of-richard-nixon]], 319 (Humphrey 42 percent, Nixon 36). Names: Humphrey, Nixon, Wallace, Rockefeller.'
+    n: '[[w.gallup-poll]], III, 2130–33; [[w.witcover-resurrection-of-richard-nixon]], 319 (Humphrey 42 percent, Nixon 36); [[w.buchanan-greatest-comeback]], 304 (Humphrey 42, Nixon 36). Names: Humphrey, Nixon, Wallace, Rockefeller.'
     tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, name:rockefeller-nelson]
   - id: cal.1968-06-12.elections-1968
     when: June 12
@@ -4100,9 +4100,13 @@ entries:
     date: '1968-06-17'
     thread: crime-and-hijacking
     also: [elections-1968-nixon]
-    c: 'Buchanan sends Nixon a 1,200-word Buchanan-Bell statement on Washington''s crime, expanded from Bell''s memo. Nixon: "Good"; see whether Safire has sharp phrases; release it when he is in Washington Saturday. Safire adds "D.C. should not stand for disorder and crime."'
-    n: '[[w.buchanan-greatest-comeback]], 272. Names: Buchanan, Nixon, Bell, Safire. Check: the day of Safire''s line. The statement''s references to Rome, Paris, St. Petersburg and Berlin are dropped in writing.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:jeffrey-bell, name:safire-william, ok:fields-place]
+    c: 'Buchanan sends Nixon a 1,200-word Buchanan-Bell statement on Washington''s crime, expanded from Bell''s memo. Nixon: "Good"; see whether Safire has sharp phrases; release it when he is in Washington Saturday. Safire adds "D.C. should not stand for disorder and crime."{1} It could serve for an editorial when there is a peg; Buchanan would hate to see Rockefeller pledge to "sweep crime from the streets of the American capital"; Hahn has been praised by the *Post* and the *Star* and sent his proposal across the country, and Rockefeller''s people, looking sharply, will find something in it.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 272, 379. Names: Buchanan, Nixon, Bell, Safire, Rockefeller, Hahn. Check: the day of Safire''s line. The statement''s references to Rome, Paris, St. Petersburg and Berlin are dropped in writing.'
+    src:
+      c: 31db9616
+      rows:
+        - 'w.buchanan-greatest-comeback 272, 379: 1, 2'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:jeffrey-bell, name:safire-william, ok:fields-place, name:rockefeller-nelson, name:hahn]
   - id: cal.1968-06-18.governors-in
     when: June 18
     date: '1968-06-18'
@@ -5475,12 +5479,13 @@ entries:
     date: '1968-06-24'
     thread: elections-1968
     c: 'Callaway stands by his words on Wallace; Rockefeller misquoted him. June 26, Nixon: Wallace''s appeal "in the direction of racist elements."{1} At Atlanta Rockefeller calls on Nixon to repudiate Callaway. Nixon at a New York airport: "I don''t want it"; Wallace''s support is in the direction of the racist element; Callaway meant that those wanting change should not waste their votes. Mitchell at one point wants Callaway fired; Nixon demurs.{2} At the airport Nixon also: "I have never had a racist in my organization"; a vote for Wallace is "a wasted move."{3}'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1983; [[w.witcover-resurrection-of-richard-nixon]], 320. Check: the day of the airport interview. Witcover gives it without a day, after the Callaway flap; this entry dates the "racist elements" remark June 26. Names: Callaway, Rockefeller, Nixon, Wallace, Mitchell.'
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1983; [[w.witcover-resurrection-of-richard-nixon]], 320; [[w.buchanan-greatest-comeback]], 297 (Rockefeller calls Wallace a racist and the strategy Southern, and demands repudiation). Check: the day of the airport interview. Witcover gives it without a day, after the Callaway flap; this entry dates the "racist elements" remark June 26. Names: Callaway, Rockefeller, Nixon, Wallace, Mitchell.'
     src:
       c: 2e29f5c3
       rows:
         - 'w.cq-weekly-report July 26, 1968, 1983: 1'
         - 'w.witcover-resurrection-of-richard-nixon 320: 2, 3'
+        - 'w.buchanan-greatest-comeback 297: ?'
     tags: [name:callaway-howard-h, name:rockefeller-nelson, name:nixon-richard-m, name:wallace-george-c, name:mitchell-john-n]
   - id: cal.1968-06-24.governors-ny
     when: June 24
@@ -7196,3 +7201,28 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 267: 1'
     tags: [name:rockefeller-nelson, name:kennedy-robert-f]
+  - id: cal.1968-06.elections-1968-nixon-3
+    when: June
+    date: 1968-06
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: 'Buchanan writes Nixon''s briefing-book answers after Callaway''s word on Wallace and Rockefeller''s attack: no "verbal swordplay" with Rockefeller; Callaway is "not a racist"; Nixon has not sought Wallace''s backing; the campaign writes off no state; he is no "one-man credentials committee"; a "gulf of difference" lies between him and Wallace on civil rights; he will not call Wallace a racist, but return to Lippmann''s "tradition of civility."'
+    n: '[[w.buchanan-greatest-comeback]], 297–298. Made public: 2014 ([[w.buchanan-greatest-comeback]], 297–298). Names: Buchanan, Nixon, Callaway, Rockefeller, Wallace, Lippmann. Check: the day the answers were written.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:callaway-howard-h, name:rockefeller-nelson, name:wallace-george-c, name:lippmann-walter]
+  - id: cal.1968-06.elections-1968-nixon-4
+    when: June, early
+    date: 1968-06
+    at: before 1968-06-01
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: 'Buchanan to Nixon on where to find Democrats for a majority: Negroes voted 94–6 for Johnson and are the Democrats'' most loyal, and tripling a 10 percent share would add only a million votes; Wallace has 12 million, more than twice the Negro electorate, and 8 percent of them would add a million: "Which is easier for RN to accomplish?"'
+    n: '[[w.buchanan-greatest-comeback]], 292. Made public: 2014 ([[w.buchanan-greatest-comeback]], 292). Names: Buchanan, Nixon, Wallace, Johnson, Humphrey.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:johnson-lyndon-b, name:humphrey-hubert-h]
+  - id: cal.1968-06.elections-1968-nixon-5
+    when: June
+    date: 1968-06
+    thread: elections-1968-nixon
+    also: [czechoslovakia]
+    c: Richard Allen predicts to Nixon, by memo, a Soviet invasion of Czechoslovakia.
+    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Allen, Nixon.'
+    tags: [name:allen-richard-v, name:nixon-richard-m]

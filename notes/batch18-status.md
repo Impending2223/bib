@@ -9,7 +9,7 @@ run | work | printed pages | offset | status
 b18-ambrose-1 | `w.ambrose-nixon-1987` | 535-674 (1960-62) | 20 | merged Dec. 23 (255 added)
 b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | merged Dec. 23 (288 added)
 b18-buchanan-2 | same | 162-288 | | merged Dec. 23 (200 added)
-b18-buchanan-3 | same | 289-end, with the postscript and appendix | | read, to merge
+b18-buchanan-3 | same | 289-end, with the postscript and appendix | | merged Dec. 23 (87 added); the book is whole
 b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | merged Dec. 23 (90 added)
 b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | whole book merged (171-254, Dec. 23, 126 added)
 b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
@@ -24,11 +24,15 @@ b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
 then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
-b18-white-knight-1 | `w.witcover-white-knight` | 1959 to about PDF p. 190 | | reading (one reader)
+b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | read, to merge; thread `maryland` approved
+b18-white-knight-2 | same | 116-235 | | reading
+b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | reading
 then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
 
 ## *CQ Weekly*
+
+**CQ is paused** (the owner, Dec. 23, 2026, about 7:51 p.m. Pacific, by the queue session: "I would like to pace ourselves by winding some sessions down to a pause. The third session, the AAPD/DDF sessions, the CQ readers ..."), until the owner says otherwise; this is not the working-hours pause. No new issue, no new OCR; the readers of Dec. 13 (second look), Dec. 20 and Dec. 27, 1963, finish the issue they are on; what is read is merged. Not begun: Jan. 3, 1964, on. The Nixon books go on, with no more readers than now.
 
 run | issues | printed pages | status
 --- | --- | --- | ---
@@ -38,8 +42,10 @@ cq-1963-11-c | Nov. 15, 1963, Part I, the special report on the 1964 candidates 
 cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merged Dec. 23 (382 added)
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
 cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
-cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | reading (one reader)
-cq-1963-12-b | Dec. 13, 1963 | 2147-2195 | reading (one reader)
+cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | read whole, to merge (two patches)
+cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | read; being compared again
+cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | reading
+cq-1963-12-d | Dec. 27, 1963 | 2241 on | reading
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
 
