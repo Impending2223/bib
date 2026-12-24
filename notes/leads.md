@@ -5820,3 +5820,25 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - Records named in the notes, not printed, registered as witnesses, unread: telegrams from Amman, Tel Aviv, Jerusalem, Rabat, Cairo, Jidda and Paris; the Castle chronology of June 15; Solomon's paper of June 9 (entries of June 7-9, 1967).
 - cal.1967-06-08.middle-east-six-day-war-38: the "Report of the JCS Fact Finding Team" on the Liberty (FRUS XIX, doc. 337, n.2).
+
+## FRUS of June 10-11, 1967 (frus-1967-06-7, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-7-sonnet.md)
+
+- cal.1967-06-10.middle-east-six-day-war-33: the separate telegram of comments on the Hawker-Hunters and Canberras (FRUS XIX, doc. 261), not printed or cited.
+- cal.1967-06-11.middle-east-six-day-war: McPherson, *A Political Education*, 413-417, on his days in Israel (FRUS XIX, doc. 263, n.1), not read for these entries.
+- cal.1967-06-10.middle-east-kuwait-6: telegram 210122 to Kuwait, "Not found" (FRUS XXXIV, doc. 238, n.2).
+- cal.1967-06-12.middle-east-six-day-war-aftermath-3: Barbour's telegram 4078 of June 12, not printed (FRUS XIX, doc. 265, n.2); Israeli records of the West Bank departures.
+
+## FRUS of June 12-13, 1967 (frus-1967-06-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-8-sonnet.md)
+
+- Telegram 4229 from Amman, June 11 (XIX doc. 268 n.2), summarized here.
+- Telegrams 20111 and 20112 from Paris, June 12, and telegram 210147 to Paris, June 10 (XIX doc. 271 nn.2–3).
+- Telegram 3988 and telegram 4065 from Tel Aviv (XIX doc. 272).
+- Telegram 0854 from the Defense Attaché, Tel Aviv, June 10, and the reference DIAAP–5 7657, not found (XIX doc. 276 n.2).
+- U.N. documents S/7951 and Revs. 1 and 2; Department of State *Bulletin*, July 3, 1967, p. 12 (XIX doc. 277 n.3).
+- 1967 *Public Papers*, Book I, p. 612, Johnson's June 13 news conference (XIX doc. 282 n.3).
+- Telegram 5272 from Jidda, June 12, Faisal's reply (XXI doc. 294 n.2); telegram 5260, June 12 (XXI doc. 295 n.2).
+- The unnumbered telegram from Tripoli, June 9, and telegram 114 of June 15 (XXIV doc. 85 nn.3–4).
+- Telegrams 27182 and 27982 from Saigon (V doc. 195 n.4).
+- *Europa-Archiv*, 1967, vol. 2, pp. 327–330 and 473–477, the Stoph–Kiesinger letters (XV doc. 216 n.2).
+- The Sisco paper, the Control Group memoranda and the draft telegram to Eban (XIX doc. 269 nn.2–7).
+- Checks left open: when the revised Israeli note (XIX doc. 383) was delivered; who identified the ship as Egyptian (XIX docs. 284, 285); the days of McCloy's meetings in Germany (VIII doc. 128).
