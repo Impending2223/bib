@@ -4152,12 +4152,13 @@ entries:
     date: 1969-01
     place: memphis
     thread: king
-    c: Ray's new attorney, Percy Foreman, who had entered the case about November 1968, contracts with the writer Huie; Ray's first attorney, Arthur Hanes Sr., had contracted with Huie on taking the suit.{1} By his account he withholds parts of what he knows from his lawyers, who are tied to Huie.{2}
-    n: '[[w.report-of-the-department]], 182. (Ray''s account, in his 1976 complaint, Exhibit 15.) Made public: [[w.report-of-the-department]] (1977). Names: Ray, Foreman, Huie, Hanes, Foreman.'
+    c: Ray's new attorney, Percy Foreman, who had entered the case about November 1968, contracts with the writer Huie; Ray's first attorney, Arthur Hanes Sr., had contracted with Huie on taking the suit.{1} By his account he withholds parts of what he knows from his lawyers, who are tied to Huie.{2} Foreman takes Hanes's rights without his $20,000 limit; his fee, by his testimony, is $165,000 plus expenses.{3}
+    n: '[[w.report-of-the-department]], 182; [[w.hsca-final-report]], 318. (Ray''s account, in his 1976 complaint, Exhibit 15.) Made public: [[w.report-of-the-department]] (1977). Names: Ray, Foreman, Huie, Hanes, Foreman.'
     src:
-      c: c42a3a01
+      c: 97dd5e39
       rows:
         - 'w.report-of-the-department 182: 1, 2'
+        - 'w.hsca-final-report 318: 3'
     tags: [name:percy-foreman, name:ray-james-earl, name:william-bradford-huie, name:arthur-hanes-sr]
   - id: cal.1969.king
     when: '1969'
@@ -4174,7 +4175,7 @@ entries:
     place: chicago
     thread: king
     c: After March, by Ray's account, his brother Jerry is pressed until he has to give up his job around Chicago, and the FBI then tries to frame him; his brother John is arrested in the St. Louis area, charged with aiding a bank robbery, convicted and given 18 years, the man alleged to have robbed the bank 10, whose conviction the Eighth Circuit reverses while letting John's stand.
-    n: '[[w.report-of-the-department]], 183–184 (Ray''s 1976 complaint, Exhibit 15). Made public: [[w.report-of-the-department]] (1977). Check: the years; the complaint gives none, only that these followed Jensen''s warning of March 1969. Names: Ray, Jerry Ray, John Ray.'
+    n: '[[w.report-of-the-department]], 183–184 (Ray''s 1976 complaint, Exhibit 15); [[w.hsca-final-report]], 323 (John Ray''s 18-year sentence for bank robbery). Made public: [[w.report-of-the-department]] (1977). Check: the years; the complaint gives none, only that these followed Jensen''s warning of March 1969. Names: Ray, Jerry Ray, John Ray.'
     tags: [name:ray-james-earl]
   - id: cal.1969.elections-1968-nixon
     when: 1969, early in the year
@@ -4406,3 +4407,33 @@ entries:
     c: The United Klans' board meets on its fund for arrested members, Shelton absent, Hanes and the secretary, Melvin Sexton, there; Hanes's defense of Klansmen in North Carolina for $12,500 is named; after Hanes leaves, Sexton speaks of the King killing and says he has a paper for Hanes on the Ray case, a source tells the FBI.
     n: '[[w.hsca-final-report]], 379–80. To check: FBI headquarters file, serial 157-370-4-575 (cited by [[w.hsca-final-report]], 380 n.37). Made public: [[w.hsca-final-report]] (1979). Names: Hanes, Sexton, Shelton, Ray, King.'
     tags: [name:arthur-hanes-sr, name:melvin-sexton, name:robert-shelton, name:ray-james-earl, name:king-martin-luther-jr]
+  - id: cal.1969.crime-and-hijacking
+    when: '1969'
+    date: '1969'
+    thread: crime-and-hijacking
+    also: [assassination]
+    follows:
+      - cal.1962-09.crime-and-hijacking
+    c: A book first publishes the story of Marcello's threat. The FBI had the informant's allegation more than a year and a half before, and information that he may have met Marcello in the fall of 1962, but never investigated it; Hoover and senior officials know agents are acting to discredit the informant, the originating office relying on derogatory information from an underworld figure; a memorandum to Hoover says another source is working to have the incident deleted from the book.
+    n: '[[w.hsca-final-report]], 171. Made public: [[w.hsca-final-report]] (1979). To check: HSCA appendix, vol. IX (organized crime), ¶376–98 (cited by [[w.hsca-final-report]], 171 n.286–90). Names: Marcello, Hoover. Check: the day of the book and the memorandum, which [[w.hsca-final-report]], 171 does not name.'
+    tags: [name:carlos-marcello, name:hoover-j-edgar]
+  - id: cal.1969.king-5
+    when: 1969, before Mar. 10
+    date: '1969'
+    at: before 1969-03
+    thread: king
+    c: By Ray's later charges, the FBI threatens to return his father to a prison he escaped 40 years before and burglarizes his sister Carol Pepper's home, and Foreman tells him Jerry Ray will be arrested for conspiracy unless he pleads and tries to get the family to persuade him. Ray later says he pleads chiefly to be rid of Foreman, trusting neither him nor the public defender.
+    n: '[[w.hsca-final-report]], 322–23. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Pepper, Foreman, Jerry Ray. Check: the days.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The House committee (1979): no evidence bears out the charges; Jerry Ray was the source of the story about the father, and Ray conceded Foreman only alluded to Jerry''s being picked up; the plea was knowing and voluntary ([[w.hsca-final-report]], 322–23).'
+    tags: [name:ray-james-earl, name:carol-pepper, name:percy-foreman, name:jerry-ray, ok:fields-place]
+  - id: cal.1969.king-6
+    when: 1969, before Mar. 10
+    date: '1969'
+    at: before 1969-03
+    thread: king
+    c: Ray later alleges Foreman told him to plead even if innocent, that John J. Hooker Jr., next Governor, would pardon him, that the prosecution would bribe a key witness, that Foreman would try less hard at a trial and that Battle would not let him change lawyers.
+    n: '[[w.hsca-final-report]], 321. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Foreman, Hooker, Battle. Check: the days; the district court, by the Sixth Circuit, found none proved.'
+    tags: [name:ray-james-earl, name:percy-foreman, name:john-j-hooker-jr, name:w-preston-battle, ok:fields-place]

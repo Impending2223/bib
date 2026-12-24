@@ -6254,14 +6254,18 @@ entries:
     place: nashville
     thread: robert-kennedy
     also: [crime-and-hijacking]
-    c: Nashville. Hoffa's trial opens under the Taft-Hartley Act, the Test Fleet case. Edward Partin, a Teamsters official from Baton Rouge, in Hoffa's hotel suite and company throughout, reports to Walter Sheridan, Robert Kennedy's investigator, on attempts to reach the jurors.{1}
-    n: '*Hoffa v. United States*, [385 U.S. 293](https://tile.loc.gov/storage-services/service/ll/usrep/usrep385/usrep385293/usrep385293.pdf), 294–96 (1966). [[w.schlesinger-robert-kennedy-and-his]], 279–80 (the trial; Partin to Sheridan; Baton Rouge not named); [[w.navasky-kennedy-justice]], 417, 419–20 (the trial, two months, Sheridan''s squad and the FBI; Partin in Hoffa''s suite, reporting to Sheridan). To check: [[w.sheridan-fall-and-rise-of]]; [[w.goldfarb-perfect-villains-imperfect-heroes]]; [[w.sloane-hoffa]]; [[w.kennedy-enemy-within]]. See [[cal.1961-09-13.crime-and-hijacking]]. Made public: Partin''s part, at the Chattanooga trial, 1964. Names: Hoffa, Partin, Sheridan, Robert Kennedy.'
+    c: Nashville. Hoffa's trial opens under the Taft-Hartley Act, the Test Fleet case.{2} Edward Partin, a Teamsters official from Baton Rouge, in Hoffa's hotel suite and company throughout, reports to Walter Sheridan, Robert Kennedy's investigator, on attempts to reach the jurors.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '*Hoffa v. United States*, [385 U.S. 293](https://tile.loc.gov/storage-services/service/ll/usrep/usrep385/usrep385293/usrep385293.pdf), 294–96 (1966). [[w.schlesinger-robert-kennedy-and-his]], 279–80 (the trial; Partin to Sheridan; Baton Rouge not named); [[w.navasky-kennedy-justice]], 417, 419–20 (the trial, two months, Sheridan''s squad and the FBI; Partin in Hoffa''s suite, reporting to Sheridan); [[w.hsca-final-report]], 178. To check: [[w.sheridan-fall-and-rise-of]]; [[w.goldfarb-perfect-villains-imperfect-heroes]]; [[w.sloane-hoffa]]; [[w.kennedy-enemy-within]]. See [[cal.1961-09-13.crime-and-hijacking]]. Made public: Partin''s part, at the Chattanooga trial, 1964. Names: Hoffa, Partin, Sheridan, Robert Kennedy.'
     src:
       c: 6146245d
       rows:
-        - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep385/usrep385293/usrep385293.pdf: 1'
-        - 'w.schlesinger-robert-kennedy-and-his 279–80: 1'
-        - 'w.navasky-kennedy-justice 417, 419–20: 1'
+        - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep385/usrep385293/usrep385293.pdf: 2, 3'
+        - 'w.schlesinger-robert-kennedy-and-his 279–80: 2, 3'
+        - 'w.navasky-kennedy-justice 417, 419–20: 2, 3'
+        - 'w.hsca-final-report 178: 3'
     tags: [name:kennedy-robert-f, name:hoffa-james-r, name:partin-edward-grady, name:sheridan-walter, a:place:nashville]
     short: Hoffa's Test Fleet trial
     time_range:
@@ -12995,3 +12999,14 @@ entries:
     c: At the time of the missile crisis Harvey and Rosselli agree that Rosselli is giving pure intelligence on Cuba. Through the whole of the plotting Rosselli paid for almost all expenses.
     n: '[[w.sen-church-alleged-assassination-plots]], 308 and n.1 (Baker''s additional views, on the testimony of the case officer, Maheu and Harvey). Made public: the Church Committee''s interim report, Nov. 20, 1975. Names: Harvey, Rosselli.'
     tags: [name:harvey-william-k, name:rosselli-john]
+  - id: cal.1962-10.crime-and-hijacking
+    when: Oct.
+    date: 1962-10
+    place: washington
+    thread: crime-and-hijacking
+    also: [robert-kennedy]
+    follows:
+      - cal.1962-07.crime-and-hijacking
+    c: Hoover, acting on Robert Kennedy's orders, authorizes a detailed polygraph of Partin; the FBI concludes he told the truth of Hoffa's proposal. The Justice Department then develops further evidence that Hoffa spoke of assassinating Kennedy more than once. Several memoranda to Kennedy and Hoover in the fall report the talk of killing him in a convertible.
+    n: '[[w.hsca-final-report]], 176–77. Made public: [[w.hsca-final-report]] (1979). To check: FBI files on Edward G. Partin, JFK Document 012218 (cited by [[w.hsca-final-report]], 176–77 n.332–34, n.341). See [[cal.1962-10-08.crime-and-hijacking]]. Names: Hoover, Robert Kennedy, Partin, Hoffa. Check: the place.'
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:partin-edward-grady, name:hoffa-james-r, ok:fields-at]

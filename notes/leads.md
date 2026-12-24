@@ -4774,3 +4774,21 @@ Items the book gives no year for, with the entry concerned in brackets.
 - The HSCA-MLK hearings appendixes IX and XI (interviews of Ray), not read.
 ### Unread pages
 - Printed pp. 407-512 and their references (from p. 669, Section D, on).
+
+## *HSCA Final Report*, pp. 148-196 (hscae-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscae-sonnet.md)
+### National
+- The alleged strong-arm attempt by Ruby and Dolan on the "Bottoms Up" revue at the Adolphus Hotel, and the FBI's tie of Dolan to Pecora (p. 156): the appendix staff report may date them.
+- Ruby's ties to R. D. Matthews and Jack Todd (p. 173), and to Paul Dorfman and Yaras as Hoffa's associates (p. 178): the same.
+- The gain to organized crime from changes in Government policy after the assassination (p. 161), the committee's judgment naming no act: the Salerno report, ¶154-76.
+- Oswald's friendship with George de Mohrenschildt (p. 180): the committee's appendix on him.
+### Sources not reached
+- The book that first published the account of Marcello's threat, 1969 (p. 171).
+- The *Washington Post*, 1976, on Aleman (p. 174).
+
+## *HSCA Final Report*, pp. 286-330 (hscag-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscag-sonnet.md)
+### Events no read source dates
+- cal.1969-03-10.king: Ray's appeal of the 1959 robbery conviction failed (p. 323, ref. 261, Missouri court records, cause 1427-H); the appeal's dates are not given.
+- cal.1968.king-10: Jerry Ray's allegation that the FBI destroyed the Southern Motel records (p. 297 n.14) is dated only by his testimony.
+### Sources to reach
+- Ray's habeas record, Ray v. Rose (MLK documents 010005, 010039, 010042), and the Ray v. Foreman depositions (030197, 010050, 080055), for Foreman's investigation and the contracts.
+- Huie, *He Slew the Dreamer*, 3d ed. (1970), for the pages the committee cites (45, 83-84, 91).

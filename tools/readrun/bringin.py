@@ -19,6 +19,7 @@ for d in ('inbox','inbox/witnesses','notes/book-checks'):
         if not mine(b): os.remove(f)
         elif '-edges' in b: edges[b]=open(f).read(); os.remove(f)
 subprocess.run([sys.executable,M+'tools/readrun/madefix.py']+glob.glob(N+f'/inbox/witnesses/*{src}*'),check=True)
+edges={b:re.sub(r'\bx\.\.(?=[a-z0-9])','x.undated.',t) for b,t in edges.items()}
 p=N+'/inbox/new-entries.tsv'; L=open(p).read().splitlines(True)
 base=set(subprocess.run(['git','-C',N,'show',m['commit']+':inbox/new-entries.tsv'],capture_output=True,text=True).stdout.splitlines(True))
 keep=[l for l in L if l in base or mine(l)]; open(p,'w').writelines(keep); print(len(L)-len(keep),'ledger rows of others left out')

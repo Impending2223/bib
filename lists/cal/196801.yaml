@@ -83,11 +83,12 @@ entries:
     place: los-angeles
     thread: king
     c: Ray says he visits Las Vegas on New Year's Day. He takes dancing lessons on Jan. 2 and 3, sees the Reverend Von Koss, a psychologist and hypnotist, on Jan. 4, and on Jan. 8 sends $15 to the Locksmithing Institute.{1} He is also said to have seen some seven other psychiatrists, hypnotists or scientologists.{2}
-    n: '[[w.report-of-the-department]], 74, 77 (Las Vegas and Von Koss from Huie, 96, 102). Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 74, 77); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 74, 77). Names: Ray, Von Koss.'
+    n: '[[w.report-of-the-department]], 74, 77 (Las Vegas and Von Koss from Huie, 96, 102); [[w.hsca-final-report]], 330 (Huie: no fewer than eight psychiatrists, hypnotists and scientologists). Made public: [[w.report-of-the-department]] (1977). Check: the House committee, 330, quotes Huie for no fewer than eight different psychiatrists, hypnotists and scientologists. To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 74, 77); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 74, 77). Names: Ray, Von Koss.'
     src:
       c: c087d500
       rows:
         - 'w.report-of-the-department 74, 77: 1, 2'
+        - 'w.hsca-final-report 330: ?'
     tags: [name:von-koss, name:ray-james-earl]
   - id: cal.1968-01-01.france
     when: Jan. 1
@@ -9028,9 +9029,14 @@ entries:
     when: '1968'
     date: '1968'
     thread: king
-    c: William Bradford Huie's *He Slew the Dreamer*, on Ray, is published by Delacorte. Huie also writes of Ray in *Look*; from one article the Bureau learns of Ray's job at Winnetka.
-    n: '[[w.report-of-the-department]], 99, 161 (the reading bibliography, Exhibit 6). Made public: [[w.report-of-the-department]] (1977). Check: the month; Ray''s 1976 complaint dates the book 1970 (p. 188). Check: Ray''s 1976 complaint (188) dates Huie''s book 1970. Names: Huie, Ray.'
-    tags: [name:ray-james-earl, name:william-bradford-huie]
+    c: William Bradford Huie's *He Slew the Dreamer*, on Ray, is published by Delacorte. Huie also writes of Ray in *Look*; from one article the Bureau learns of Ray's job at Winnetka.{1} In the book Raoul is a "red-haired French Canadian"; Huie reads Ray's dancing lessons as a fantasy of the rhumba in a South American country that would not extradite him, and argues he killed King for recognition, to "make the 'Top Ten'" and see his face on his favorite television show.{2}
+    n: '[[w.report-of-the-department]], 99, 161 (the reading bibliography, Exhibit 6); [[w.hsca-final-report]], 305, 330. Made public: [[w.report-of-the-department]] (1977). Check: the month; Ray''s 1976 complaint dates the book 1970 (p. 188). Check: Ray''s 1976 complaint (188) dates Huie''s book 1970. Check: the committee cites the 3d edition of 1970 for Huie''s argument. Names: Huie, Ray, Raoul, King.'
+    src:
+      c: e5a7c907
+      rows:
+        - 'w.report-of-the-department 99, 161: ?'
+        - 'w.hsca-final-report 305, 330: 2'
+    tags: [name:ray-james-earl, name:william-bradford-huie, name:raoul, name:king-martin-luther-jr]
   - id: cal.1968.king-3
     when: 1968, after Apr. 4
     date: '1968'
@@ -9609,3 +9615,54 @@ entries:
     c: Stoner apparently first meets Ray; they discuss a civil suit against Time Inc. to stop pretrial publicity.
     n: '[[w.hsca-final-report]], 382. Made public: [[w.hsca-final-report]] (1979). Names: Stoner, Ray.'
     tags: [name:j-b-stoner, name:ray-james-earl]
+  - id: cal.1968.assassination-2
+    when: '1968'
+    date: '1968'
+    thread: assassination
+    follows:
+      - cal.1963-11-17.assassination
+    c: Walter first alleges in public the warning teletype of 1963. The FBI investigates and finds no record of any such communication; none of more than 50 employees of its New Orleans office interviewed knows of one.
+    n: '[[w.hsca-final-report]], 192. To check: deposition of Walter, 30–36, exhibits 85–86 (cited by [[w.hsca-final-report]], 192 n.52–53). See [[cal.1963-11-22.assassination]]. Names: Walter. Check: the day.'
+    tags: [name:william-s-walter, ok:fields-place]
+  - id: cal.1968.king-7
+    when: 1968, summer–fall
+    date: '1968'
+    thread: king
+    c: Ray tells Arthur Hanes Sr., his lawyer, that about 6 p.m. on Apr. 4 he sat in his Mustang at 422½ South Main when Raoul ran out, got in the back, drew a white sheet over himself and told him to drive, and after a few blocks got out. Huie, working with Hanes, is given the story too and quotes it in *He Slew the Dreamer*.
+    n: '[[w.hsca-final-report]], 303. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Hanes, Raoul, Huie. Check: the month.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ray (1978): the "white sheet" story was a joke at the expense of Huie, who had an interest in the Ku Klux Klan ([[w.hsca-final-report]], 303).'
+    tags: [name:ray-james-earl, name:arthur-hanes-sr, name:raoul, name:william-bradford-huie, ok:fields-place, ok:fields-time, ok:fields-at]
+  - id: cal.1968.king-8
+    when: '1968'
+    date: '1968'
+    thread: king
+    c: The FBI, examining the bullet from King's body, finds it "not possible to determine" whether it was fired from the rifle found at Canipe's. The two latent prints of value on the rifle are Ray's.
+    n: '[[w.hsca-final-report]], 295, 309. Made public: [[w.hsca-final-report]] (1979). Names: Ray, King.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The House committee (1979): its firearms panel too could neither identify nor eliminate the rifle, but the shot could have been fired from it; Ray bought it, took it to Memphis, shot King and dropped it ([[w.hsca-final-report]], 296).'
+    tags: [name:ray-james-earl, name:king-martin-luther-jr, ok:fields-place, ok:name-untagged]
+  - id: cal.1968.king-9
+    when: 1968, late Apr.–May
+    date: '1968'
+    at: before 1968-05
+    place: memphis
+    thread: king
+    c: Memphis. A few weeks after the assassination Charles Stephens is taken into protective custody as a material witness; two police officers go everywhere with him.
+    n: '[[w.hsca-final-report]], 313. Made public: [[w.hsca-final-report]] (1979). Names: Stephens. Check: the day.'
+    tags: [name:charles-stephens]
+  - id: cal.1968.king-10
+    when: 1968, from Apr.
+    date: '1968'
+    thread: king
+    c: With Ray identified, the FBI's inquiry gathers inmates' word of his distaste for black prisoners, racial incidents in California and Mexico, and strong racism in his family, his brothers above all; some speculate, by George Edmondson, that he killed to matter; a lone, racially driven killer gains credit. FBI and Justice officials on the case, by their later word to the committee, hold him a loner driven by racial hatred. Robert G. Jensen, agent in charge at Memphis, supervises the local inquiry.
+    n: '[[w.hsca-final-report]], 312, 325, 330–31. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Edmondson, Jensen.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The House committee (1979): inmates'' testimony is inconclusive, and the two best-known stories of Ray''s racism do not hold; lack of sympathy for blacks let him do it, but the murder did not come from racism alone ([[w.hsca-final-report]], 328–30).'
+    tags: [name:ray-james-earl, name:george-ben-edmondson, name:robert-g-jensen, ok:fields-place, ok:fields-at]
