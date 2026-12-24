@@ -5879,3 +5879,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-10-18.middle-east-yemen: to read, FRUS 1961–63, XVIII, doc. 82.
 - cal.1964-05-07.middle-east-yemen: to read, FRUS 1964–68, XXI, doc. 336; cal.1964-04-29.canada: XII, doc. 319; cal.1964-04-28.vietnam-4: I, doc. 122.
 - cal.1964-04-22.vietnam-12: Public Papers 1963–64, pp. 519–20, Johnson's account on Apr. 23 of the breakfast (the reductions in nuclear materials).
+
+## FRUS of Apr. 29-30, 1964 (frus-1964-04-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-04-10-sonnet.md)
+
+#### Foreign
+
+- cal.1964-04-30.vietnam-5: Johnson's telegram 1791 to Lodge, Apr. 28 (FRUS 1964–68, I, doc. 129), which doc. 132 answers: no entry cites it.
+- cal.1964-06-18.transition-and-staff-nsc: Bromley K. Smith, *Organizational History of the National Security Council during the Kennedy and Johnson Administrations* (1988), cited by FRUS 1964–68, XXXIII, doc. 147.
