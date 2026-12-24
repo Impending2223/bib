@@ -125,13 +125,15 @@ issue | Drive id of the text
 
 ## Read
 
-Whole, by a Sonnet and three Haiku readers to Feb. 12, from Feb. 19 by one Sonnet reader who rereads, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to June 24, 1960, with the supplements of Apr. 1 and May 6; and July 7, 14, 21 and 28, Aug. 4, 11, 18 and 25 and Sept. 1, 8, 15 and 22, 1961.
+Whole, by a Sonnet and three Haiku readers to Feb. 12, from Feb. 19 by one Sonnet reader who rereads, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to June 24, 1960, with the supplements of Apr. 1 and May 6; and July 7, 14, 21 and 28, Aug. 4, 11, 18 and 25 and Sept. 1, 8, 15, 22 and 29, 1961.
 
 Whole, by two Sonnet and seven Haiku readers, each on a part, their findings in `cq-weekly-report-1960-07-01.md`: July 1, 1960. The session compared pp. 1124, 1132 and 1156 with the merged lines on the page images, and mended the June 23 and May 26 entries on the Treasury–Post Office bill from p. 1132.
 
 Whole, by one Sonnet reader a part, each part checked a second time with the pages printed again, their findings in `cq-weekly-report-<date>.md`: July 8 to 29, 1960; Aug. 12, 1960, supplement.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
+
+State at the pause of Dec. 24, 2026, at the owner's word, for the range Jan. to June 1960 and July 1961 to Oct. 1963: read and merged, Jan. 1 to June 24, 1960, and July 7 to Sept. 29, 1961; nothing read waits unmerged. Not begun: Oct. 6, 1961, to the end of October 1963.
 
 ## Cites checked (C29)
 

@@ -4881,3 +4881,7 @@ Undated in the book, for another source:
 - cal.1961-07-14.program: CQ (p. 1630) says H.R. 8666 passed the Senate July 14; which bill passed; the *Congressional Record*.
 - cal.1961-09-18.farm: the barley bill report's number, H. Rept. 1149 or 1194 (CQ p. 1618); the report.
 - cal.1961-09-15.testing: its map should be checked, and CQ's account of the announcement (p. 1643, in cal.1961-09-15.testing-5) joined to it if one event.
+
+## CQ Weekly Report, Sept. 29, 1961 (Sonnet reader, merged Dec. 24, 2026)
+
+- cal.1961-09-01.transportation-2: CQ gives both Sept. 1 (box score, p. ii) and Aug. 22 (p. 1679) for the Senate's passage of the airport bill, H.R. 8102; the Congressional Record would settle it.
