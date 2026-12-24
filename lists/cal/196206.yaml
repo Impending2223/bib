@@ -11905,55 +11905,15 @@ entries:
     also: [france]
     follows:
       - cal.1962-06-26.austria-2
-    c: 'Élysée: de Gaulle with Gorbach, Chancellor of Austria.{1} His toast: Vienna is one of Europe''s great capitals; France would help Austria adapt to the changes under way. Kreisky is at Gorbach''s side.{2}'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.gaulle-discours-et-messages-3]], 455–56. Names: de Gaulle, Gorbach, Kreisky.'
+    c: 'Élysée: de Gaulle with Gorbach, Chancellor of Austria.{1} His toast: Vienna is one of Europe''s great capitals; France would help Austria adapt to the changes under way. Kreisky is at Gorbach''s side.{2} 12:15 to 13:00, Fuchs, Austria''s ambassador, attending; Couve de Murville, Brouillet, Kreisky and Steiner join at 12:30; the talk closes at 13:05.{3}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.gaulle-discours-et-messages-3]], 455–56; [[w.ddf-1962]], I, no. 195, 675, 680. The order: after [[cal.1962-06-26.austria-2]], [[w.ddf-1962]], I, no. 195, 670 and 675 ("à 11 h.", "de 12 h. 15 à 13 h."). Names: de Gaulle, Gorbach, Kreisky, Fuchs, Couve de Murville, Brouillet, Kreisky, Steiner.'
     src:
-      c: '66088607'
+      c: 634d5f72
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 1'
         - 'w.gaulle-discours-et-messages-3 455–56: 2'
+        - 'w.ddf-1962 I, no. 195, 675, 680: 3'
     tags: [name:de-gaulle-charles, name:alfons-gorbach, name:kreisky-bruno, name:martin-fuchs, name:couve-de-murville-maurice, name:rene-brouillet, name:ludwig-steiner]
-    conflict:
-      - field: c
-        ours: 'Élysée: de Gaulle with Gorbach, Chancellor of Austria. His toast: Vienna is one of Europe''s great capitals; France would help Austria adapt to the changes under way. Kreisky is at Gorbach''s side.'
-        theirs: 'Élysée: de Gaulle with Gorbach, Chancellor of Austria. 12:15 to 13:00, Fuchs, Austria''s ambassador, attending; Couve de Murville, Brouillet, Kreisky and Steiner join at 12:30; the talk closes at 13:05.'
-        base: 'Élysée: de Gaulle with Gorbach, Chancellor of Austria.'
-        from: git merge lists/cal/196206.yaml
-      - field: cuts
-        ours:
-          -
-            - 54
-            - '1'
-          -
-            - 195
-            - '2'
-        theirs:
-          -
-            - 54
-            - '1'
-          -
-            - 201
-            - '2'
-        base: null
-        from: git merge lists/cal/196206.yaml
-      - field: n
-        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.gaulle-discours-et-messages-3]], 455–56. Names: de Gaulle, Gorbach, Kreisky.'
-        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.ddf-1962]], I, no. 195, 675, 680. The order: after [[cal.1962-06-26.austria-2]], [[w.ddf-1962]], I, no. 195, 670 and 675 ("à 11 h.", "de 12 h. 15 à 13 h."). Names: de Gaulle, Gorbach, Fuchs, Couve de Murville, Brouillet, Kreisky, Steiner.'
-        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418. Names: de Gaulle, Gorbach.'
-        from: git merge lists/cal/196206.yaml
-      - field: src
-        ours:
-          c: '66088607'
-          rows:
-            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 1'
-            - 'w.gaulle-discours-et-messages-3 455–56: 2'
-        theirs:
-          c: e43fb891
-          rows:
-            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 1'
-            - 'w.ddf-1962 I, no. 195, 675, 680: 2'
-        base: null
-        from: git merge lists/cal/196206.yaml
     time_zone: Europe/Paris
   - id: cal.1962-06-26.space
     when: June 26

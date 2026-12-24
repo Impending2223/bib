@@ -1156,60 +1156,17 @@ entries:
     date: '1961-12-04'
     place: nyc
     thread: testing
-    c: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.{1} Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.{2}'
-    n: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
+    c: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.{1} Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.{2} The United States votes for Ireland''s resolution.{3}'
+    n: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. Check: the votes.'
     src:
-      c: 16936e44
+      c: 8635e628
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
+        - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1'
+        - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1'
+        - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 3'
     tags: [a:polity:ie, a:polity:se, a:polity:us, a:polity:ussr]
-    conflict:
-      - field: c
-        ours: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously. Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.'
-        theirs: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously. The United States votes for Ireland''s resolution.'
-        base: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.'
-        from: git merge lists/cal/196112.yaml
-      - field: cuts
-        ours:
-          -
-            - 356
-            - '1'
-          -
-            - 593
-            - '2'
-        theirs:
-          -
-            - 356
-            - '1'
-          -
-            - 406
-            - '2'
-        base: null
-        from: git merge lists/cal/196112.yaml
-      - field: n
-        ours: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
-        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. Check: the votes.'
-        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). Check: the votes.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: 16936e44
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
-        theirs:
-          c: 4be2c5ce
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
-            - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1'
-            - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1'
-            - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 2'
-        base:
-          c: d5294405
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: all'
-        from: git merge lists/cal/196112.yaml
     time_range:
       - 1961-12-04T19:00Z
       - 1961-12-04T22:00Z
@@ -1658,7 +1615,7 @@ entries:
     date: '1961-12-05'
     thread: congo
     c: Fighting resumes in Katanga; the United States commits twenty-one more transport aircraft.{1} UN troops force a Katangan roadblock off the Elisabethville airport road, after incidents in the days before; the American consulate reports sporadic firing.{2} On a UN request to fly troops from Léopoldville, Achilles and Admiral Wellings agree by telephone that a standing order of the Joint Chiefs allows it if the European Command's representative finds no undue risk; the Chiefs direct the command to use U.S. aircraft for airlift within the Congo during the emergency.{3}
-    n: '[FRUS 1961–63, XX, doc. 149](https://history.state.gov/historicaldocuments/frus1961-63v20/d149) (n.2 (Achilles''s memorandum for the files and JCS telegram 2476)). [FRUS 1961–63, XX, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v20/d148) (n.2, n.3 (telegram 733 from Elisabethville, received 4:19 p.m.)). [[w.poole-joint-chiefs-of-staff]], 259. Names: Achilles, Wellings.'
+    n: '[FRUS 1961–63, XX, doc. 149](https://history.state.gov/historicaldocuments/frus1961-63v20/d149) (n.2 (Achilles''s memorandum for the files and JCS telegram 2476)). [FRUS 1961–63, XX, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v20/d148) (n.2, n.3 (telegram 733 from Elisabethville, received 4:19 p.m.)). [[w.poole-joint-chiefs-of-staff]], 259. Names: Achilles, Wellings. Check: [[w.akten-zur-auswartigen-politik]], no. 61, 294 n.29, dates the U.N. military action against Katanga from Dec. 14, 1961.'
     src:
       c: b4a85aca
       rows:
@@ -1666,12 +1623,6 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d148: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d149: 3'
     tags: [a:polity:us, name:achilles-theodore-c, name:admiral-wellings]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XX, doc. 149](https://history.state.gov/historicaldocuments/frus1961-63v20/d149) (n.2 (Achilles''s memorandum for the files and JCS telegram 2476)). [FRUS 1961–63, XX, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v20/d148) (n.2, n.3 (telegram 733 from Elisabethville, received 4:19 p.m.)). [[w.poole-joint-chiefs-of-staff]], 259. Names: Achilles, Wellings.'
-        theirs: '[[w.poole-joint-chiefs-of-staff]], 259. Check: [[w.akten-zur-auswartigen-politik]], no. 61, 294 n.29, dates the U.N. military action against Katanga from Dec. 14, 1961.'
-        base: '[[w.poole-joint-chiefs-of-staff]], 259.'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-05.latin-america
     when: Dec. 5
     date: '1961-12-05'
@@ -6114,7 +6065,7 @@ entries:
     thread: austria
     also: [european-community, soviet-union]
     c: Austria applies to negotiate association with the EEC; the same day Avilov, the Soviet Ambassador, hands it an aide-mémoire against it.{1} Avilov's aide-mémoire recalls that membership would be incompatible with Article IV of the State Treaty, which forbids any political or economic union with Germany.{2}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Names: Avilov.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
     src:
       c: 76c41235
       rows:
@@ -6125,12 +6076,6 @@ entries:
         - 'w.ddf-1962 I, no. 195, 666 n.2: 2'
         - 'w.ddf-1962 I, no. 195, 665 n.2 and 666 n.1: ?'
     tags: [name:viktor-ivanovich-avilov]
-    conflict:
-      - field: n
-        ours: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Names: Avilov.'
-        theirs: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
-        base: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Names: Avilov.'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-12.congo
     when: Dec. 12
     date: '1961-12-12'
@@ -6233,7 +6178,7 @@ entries:
     thread: europe-and-the-alliance
     also: [berlin-and-vienna]
     c: 'Paris, the NATO ministers.{1} Rusk and McNamara brief the allies on intelligence and strategy, by Rusk''s report to Kennedy "unprecedented in NATO experience."{2} Couve de Murville, by Rusk''s account, holds out against "negotiations" in the communiqué: "One does not telephone President de Gaulle."{3} McNamara holds that most nuclear weapons to defeat the Soviet forces and, if need be, destroy the Soviet Union must lie outside Europe, only tactical ones in Europe, none with a general-war task apart from those, and pledges to keep a tactical capacity in NATO forces. Strauss asks that the stationing of medium-range missiles be studied, and it is agreed.{4} McNamara, comparing forces in Central Europe, points to the nuclear forces that back the conventional units; Rusk calls a multilateral force an "extraordinarily complex" matter.{5}'
-    n: '[FRUS 1961–63, XIII, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v13/d120). [FRUS 1961–63, XIII, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v13/d119). [FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723; [[w.aapd-1961]], no. 164, 739 n.20. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
+    n: '[FRUS 1961–63, XIII, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v13/d120). [FRUS 1961–63, XIII, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v13/d119). [FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723; [[w.aapd-1961]], no. 164, 739 n.20. [[w.akten-zur-auswartigen-politik]], no. 61, 300 n.62. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
     src:
       c: 5c5d9e4c
       rows:
@@ -6251,61 +6196,8 @@ entries:
         - 'w.aapd-1961 no. 164, 739 n.20: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d119: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d120: 2'
+        - 'w.akten-zur-auswartigen-politik no. 61, 300 n.62: 1, 2, 3, 4, 5'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:couve-de-murville-maurice, name:de-gaulle-charles, a:place:paris, name:strauss-franz-josef]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XIII, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v13/d120). [FRUS 1961–63, XIII, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v13/d119). [FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723; [[w.aapd-1961]], no. 164, 739 n.20. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
-        theirs: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723. [[w.akten-zur-auswartigen-politik]], no. 61, 300 n.62. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
-        base: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: 5c5d9e4c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
-            - 'w.rusk-as-i-saw-it-1990 226: 3'
-            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
-            - 'w.sorensen-kennedy 597: 3'
-            - 'w.poole-joint-chiefs-of-staff 191: 1'
-            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
-            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
-            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
-            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
-            - 'w.aapd-1961 no. 164, 739 n.20: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d119: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d120: 2'
-        theirs:
-          c: 5c5d9e4c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
-            - 'w.rusk-as-i-saw-it-1990 226: 3'
-            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
-            - 'w.sorensen-kennedy 597: 3'
-            - 'w.poole-joint-chiefs-of-staff 191: 1'
-            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
-            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
-            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
-            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
-            - 'w.akten-zur-auswartigen-politik no. 61, 300 n.62: 1, 2, 3, 4, 5'
-        base:
-          c: 5c5d9e4c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
-            - 'w.rusk-as-i-saw-it-1990 226: 3'
-            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
-            - 'w.sorensen-kennedy 597: 3'
-            - 'w.poole-joint-chiefs-of-staff 191: 1'
-            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
-            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
-            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
-            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-13.china-leadership
     when: Dec. 13
     date: '1961-12-13'
@@ -6482,7 +6374,7 @@ entries:
     thread: testing
     also: [united-nations, soviet-union]
     c: Stevenson and Zorin jointly present the First Committee a resolution creating an Eighteen-Nation disarmament committee of Western, communist and non-aligned states; the committee adopts it unanimously. It is to report an agreement on general and complete disarmament under effective international control once reached, and progress by June 1, 1962 at the latest. The agreement enlarges the Ten-Nation Disarmament Committee, its wording taking up paragraph 8 of the Zorin–McCloy joint statement, which makes partial measures a step toward an agreement on general disarmament.{1} The eight new members are India, Burma, the United Arab Republic, Nigeria, Ethiopia, Mexico, Brazil and Sweden.{2}
-    n: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.aapd-1963]], no. 5, 16 n.2. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
+    n: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.aapd-1963]], no. 5, 16 n.2. [[w.ddf-1962]], I, no. 16, 35. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
     src:
       c: 282c2b4f
       rows:
@@ -6493,12 +6385,6 @@ entries:
         - 'w.ddf-1962 I, no. 16, 35: 2'
     tags: [name:stevenson-adlai-e, name:zorin-valerian, ok:name-untagged]
     aliases: [cal.1961-12-13.testing-2, cal.1961-12-13.testing-4, cal.1961-12-13.testing-5]
-    conflict:
-      - field: n
-        ours: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.aapd-1963]], no. 5, 16 n.2. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
-        theirs: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. [[w.ddf-1962]], I, no. 16, 35. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
-        base: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2; [[w.akten-zur-auswartigen-politik]], no. 62, 327–328 and n.18; [[w.akten-zur-auswartigen-politik]], no. 77, 403 n.9. Check: the day of the committee''s vote. Names: Stevenson, Zorin. Check: the place; the volume refers to its no. 61, not read.'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-13.soviet-union
     when: Dec. 13
     date: '1961-12-13'
@@ -9930,13 +9816,13 @@ entries:
     when: Dec. 18
     date: '1961-12-18'
     thread: india
-    c: 'India takes Goa by force.{1} Stevenson condemns it at the UN. Galbraith had asked Nehru to wait.{2} India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th.{3} A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations.{4} At midnight, Dec. 17–18, some 30,000 troops under Lieutenant General J. N. Chaudhury march into Goa, Damão and Diu; the Portuguese, far outnumbered, surrender in all three on Dec. 19.{5}'
+    c: 'India takes Goa by force.{1} Stevenson condemns it at the UN. Galbraith had asked Nehru to wait.{2} India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th.{3} A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations.{4} At midnight, Dec. 17–18, some 30,000 troops under Lieutenant General J. N. Chaudhury march into Goa, Damão and Diu; the Portuguese, far outnumbered, surrender in all three on Dec. 19.{5} Ceylon, Liberia and the UAR table a draft calling on Portugal to end hostile action and help India liquidate its colonial holdings in India; Zorin says he will use the veto as often as decolonization requires.{6}'
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
+    n: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
     src:
-      c: f09b3ff2
+      c: 8f720515
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
@@ -9948,107 +9834,10 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d76: 5'
+        - 'w.akten-zur-auswartigen-politik no. 61, 297 n.46: 1, 2, 3, 4'
+        - 'w.ddf-1962 I, no. 63, 190–91: 6'
+        - 'w.ddf-1962 I, no. 63, 196: ?'
     tags: [name:stevenson-adlai-e, name:galbraith-john-kenneth, name:nehru-jawaharlal, a:polity:in, name:j-n-chaudhury]
-    conflict:
-      - field: c
-        ours: 'India takes Goa by force. Stevenson condemns it at the UN. Galbraith had asked Nehru to wait. India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th. A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations. At midnight, Dec. 17–18, some 30,000 troops under Lieutenant General J. N. Chaudhury march into Goa, Damão and Diu; the Portuguese, far outnumbered, surrender in all three on Dec. 19.'
-        theirs: 'India takes Goa by force. Stevenson condemns it at the UN. Galbraith had asked Nehru to wait. India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th. A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations. Ceylon, Liberia and the UAR table a draft calling on Portugal to end hostile action and help India liquidate its colonial holdings in India; Zorin says he will use the veto as often as decolonization requires.'
-        base: 'India takes Goa by force. Stevenson condemns it at the UN. Galbraith had asked Nehru to wait. India takes Damão and Diu too, Dec. 18–19, and names a governor general for Goa on the 18th. A Security Council draft for a ceasefire, withdrawal to the lines of Dec. 17 and talks fails to a Soviet veto; Stevenson: the first act of a drama that could end with the death of the United Nations.'
-        from: git merge lists/cal/196112.yaml
-      - field: cuts
-        ours:
-          -
-            - 25
-            - '1'
-          -
-            - 93
-            - '2'
-          -
-            - 186
-            - '3'
-          -
-            - 386
-            - '4'
-          -
-            - 570
-            - '5'
-        theirs:
-          -
-            - 25
-            - '4'
-          -
-            - 93
-            - '5'
-          -
-            - 186
-            - '2'
-          -
-            - 386
-            - '3'
-          -
-            - 596
-            - '6'
-        base:
-          -
-            - 25
-            - '4'
-          -
-            - 93
-            - '5'
-          -
-            - 186
-            - '2'
-          -
-            - 386
-            - '3'
-        from: git merge lists/cal/196112.yaml
-      - field: n
-        ours: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
-        theirs: '[FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru.'
-        base: '[FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: f09b3ff2
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 1, 2'
-            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
-            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 3'
-            - 'w.ddf-1962 I, no. 55, 160 n.1: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 4'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d76: 5'
-        theirs:
-          c: d296180b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 4, 5'
-            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
-            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 2'
-            - 'w.ddf-1962 I, no. 55, 160 n.1: 4, 5, 2'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 3'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-            - 'w.akten-zur-auswartigen-politik no. 61, 297 n.46: 4, 5, 2, 3'
-            - 'w.ddf-1962 I, no. 63, 190–91: 6'
-            - 'w.ddf-1962 I, no. 63, 196: ?'
-        base:
-          c: f011c400
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 4, 5'
-            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
-            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 2'
-            - 'w.ddf-1962 I, no. 55, 160 n.1: 4, 5, 2'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 3'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-        from: git merge lists/cal/196112.yaml
     short: Goa
   - id: cal.1961-12-18.crime-and-hijacking-de
     when: Dec. 18
@@ -12093,118 +11882,22 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[FRUS 1961–63, XX, doc. 180 (para. 2)](https://history.state.gov/historicaldocuments/frus1961-63v20/d180). [FRUS 1961–63, XX, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v20/d175). [FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
+    n: '[FRUS 1961–63, XX, doc. 180 (para. 2)](https://history.state.gov/historicaldocuments/frus1961-63v20/d180). [FRUS 1961–63, XX, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v20/d175). [FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23); [[w.ddf-1962]], I, no. 43, 121 n.2 (the date). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). [[w.akten-zur-auswartigen-politik]], no. 61, 294–295 n.30. Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. Check: DDF dates the Kitona agreement Dec. 20 (I, 121 n.2). To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
     src:
       c: f49a868a
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
-        - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
+        - 'w.ball-past-has-another-pattern 257–58: 3, 4, 5'
         - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
         - 'w.ddf-1962 I, 225 n.3: 4'
         - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d175: 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d180: 7'
+        - 'w.ddf-1962 I, no. 43, 121 n.2: ?'
+        - 'w.akten-zur-auswartigen-politik no. 61, 294–295 n.30: 2, 3, 4, 5, 6'
     tags: [name:gullion-edmund-a, name:tshombe-moise, a:place:kitona, name:adoula-cyrille, name:bunche-ralph-j]
-    conflict:
-      - field: c
-        ours: Kitona. Tshombe accepts the central government, Gullion mediating. Eight points agreed with Adoula, by Tshombe's letter to Bunche, settle the Loi Fondamentale, the Congo's unity and Katanga's part in constitution-making and Parliament, keep the gendarmerie under the President of the Republic and commit Tshombe on the UN resolutions. Repudiated within weeks. Check the repudiation. Tshombe undertakes to return his representatives to the Léopoldville parliament on Dec. 27 and join a constitutional review commission on Jan. 3.
-        theirs: Kitona. Tshombe accepts the central government, Gullion mediating. Repudiated within weeks. Check the repudiation. He recognizes the basic law of May 19, 1960, the Congo's indivisibility, Kasavubu and the central government's authority, puts the gendarmerie under Kasavubu, and undertakes to carry out U.N. resolutions and help draft a new constitution.
-        base: Kitona. Tshombe accepts the central government, Gullion mediating. Repudiated within weeks. Check the repudiation.
-        from: git merge lists/cal/196112.yaml
-      - field: cuts
-        ours:
-          -
-            - 7
-            - '4'
-          -
-            - 66
-            - '5'
-          -
-            - 334
-            - '6'
-          -
-            - 359
-            - '2'
-          -
-            - 382
-            - '3'
-          -
-            - 528
-            - '7'
-        theirs:
-          -
-            - 7
-            - '4'
-          -
-            - 66
-            - '5'
-          -
-            - 91
-            - '2'
-          -
-            - 114
-            - '3'
-          -
-            - 353
-            - '6'
-        base:
-          -
-            - 7
-            - '4'
-          -
-            - 66
-            - '5'
-          -
-            - 91
-            - '2'
-          -
-            - 114
-            - '3'
-        from: git merge lists/cal/196112.yaml
-      - field: n
-        ours: '[FRUS 1961–63, XX, doc. 180 (para. 2)](https://history.state.gov/historicaldocuments/frus1961-63v20/d180). [FRUS 1961–63, XX, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v20/d175). [FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
-        theirs: '[FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23); [[w.ddf-1962]], I, no. 43, 121 n.2 (the date). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). [[w.akten-zur-auswartigen-politik]], no. 61, 294–295 n.30. Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. Check: DDF dates the Kitona agreement Dec. 20 (I, 121 n.2). To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
-        base: '[FRUS 1961–63, XX, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176) (Ball to Kennedy and Rusk at Bermuda: the terms; Tshombe''s escape, his cabinet and assembly). [[w.ball-past-has-another-pattern]], 257–58 (seventeen hours; the terms; Tshombe to the press at Kitona); [[w.rusk-as-i-saw-it-1990]], 278 (Tshombe accepts the central government); [[w.ddf-1962]], I, 225 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology, which lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23). [FRUS 1961–63, XX, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v20/d166); [doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v20/d174); [doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v20/d176); [doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v20/d181). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 414, lists Tshombe''s ceasefire and renunciation of secession under Nov. 20-23. To check: [[w.kalb-congo-cables]]. See [[cal.1961-02-13.congo]]. Names: Tshombe, Gullion.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: f49a868a
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
-            - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
-            - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
-            - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
-            - 'w.ddf-1962 I, 225 n.3: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d175: 6'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d180: 7'
-        theirs:
-          c: ee4a6f86
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
-            - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
-            - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
-            - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
-            - 'w.ddf-1962 I, 225 n.3: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
-            - 'w.ddf-1962 I, no. 43, 121 n.2: ?'
-            - 'w.akten-zur-auswartigen-politik no. 61, 294–295 n.30: 6'
-            - 'w.akten-zur-auswartigen-politik no. 61, 294–295 n.30: 4, 5, 2, 3, 6'
-        base:
-          c: 234b4f1b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d166: 4, 5, 2, 3'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d176: 4, 5'
-            - 'w.ball-past-has-another-pattern 257–58: 4, 5, 3'
-            - 'w.rusk-as-i-saw-it-1990 278: 4, 5'
-            - 'via x.1984.rusk-interviews-with-richard-rusk: 4, 5'
-            - 'w.ddf-1962 I, 225 n.3: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-21.europe-and-the-alliance
     when: Dec. 21–22
     date: '1961-12-21'
@@ -12212,7 +11905,7 @@ entries:
     thread: britain
     also: [european-community, berlin-and-vienna, testing]
     c: 'Kennedy and Macmillan at Bermuda.{1} Testing, Berlin, Britain''s Common Market application.{2} Their communiqué of Dec. 22 names Berlin, nuclear tests and the Congo as chiefly discussed, the talks to be the basis of continued cooperation; Thompson to make the first soundings in Moscow, Roberts, Britain''s ambassador, to support where useful.{3} West New Guinea is not a chief topic there.{5} Parts: Berlin, the Congo, the Common Market. Goa, West New Guinea and Vietnam come up briefly, without substantive decisions.{6}'
-    n: '[FRUS 1961–63, XIII, doc. 387 (para. 3)](https://history.state.gov/historicaldocuments/frus1961-63v13/d387). [FRUS 1961–63, XXIII, doc. 214](https://history.state.gov/historicaldocuments/frus1961-63v23/d214). [FRUS 1961–63, VII, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v07/d95) n.3. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts, Kennedy.'
+    n: '[FRUS 1961–63, XIII, doc. 387 (para. 3)](https://history.state.gov/historicaldocuments/frus1961-63v13/d387). [FRUS 1961–63, XXIII, doc. 214](https://history.state.gov/historicaldocuments/frus1961-63v23/d214). [FRUS 1961–63, VII, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v07/d95) n.3. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). [[w.akten-zur-auswartigen-politik]], no. 61, 290 n.8. To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts, Kennedy.'
     src:
       c: f3f89380
       rows:
@@ -12227,52 +11920,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
+        - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:de-gaulle-charles, a:place:bermuda, a:place:berlin, a:polity:uk, name:thompson-llewellyn-e, name:roberts-frank-l]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XIII, doc. 387 (para. 3)](https://history.state.gov/historicaldocuments/frus1961-63v13/d387). [FRUS 1961–63, XXIII, doc. 214](https://history.state.gov/historicaldocuments/frus1961-63v23/d214). [FRUS 1961–63, VII, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v07/d95) n.3. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts, Kennedy.'
-        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). [[w.akten-zur-auswartigen-politik]], no. 61, 290 n.8. To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
-        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the meeting; testing); [[w.akten-zur-auswartigen-politik]], no. 3, 16–17 nn.2, 10. FRUS 1961–63, VII, docs. [111](https://history.state.gov/historicaldocuments/frus1961-63v07/d111), [112](https://history.state.gov/historicaldocuments/frus1961-63v07/d112); XIV, docs. [243](https://history.state.gov/historicaldocuments/frus1961-63v14/d243), [244](https://history.state.gov/historicaldocuments/frus1961-63v14/d244). [[w.reeves-president-kennedy]], 272–73 (the meeting; Christmas Island for testing); [[w.ddf-1962]], I, no. 55, 161 n.1. [[w.akten-zur-auswartigen-politik]], no. 55, 266 and n.9 (the communiqué of Dec. 22). [[w.akten-zur-auswartigen-politik]], no. 109, 539 n.24 (Adenauer recalls its communiqué). To check: [[w.macmillan-at-the-end-of]]; [[w.trachtenberg-constructed-peace]]; [[w.zeiler-american-trade-and-power]]; [[w.neustadt-report-to-jfk]]; [[w.costigliola-failed-design]]. Names: Macmillan, de Gaulle, Thompson, Roberts.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: f3f89380
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
-            - 'w.reeves-president-kennedy 272–73: 1'
-            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
-            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
-            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
-        theirs:
-          c: bebb526a
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
-            - 'w.reeves-president-kennedy 272–73: 1'
-            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
-            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
-            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
-            - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
-        base:
-          c: bebb526a
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
-            - 'w.reeves-president-kennedy 272–73: 1'
-            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
-            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
-            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
-        from: git merge lists/cal/196112.yaml
     short: Bermuda
   - id: cal.1961-12-21.robert-kennedy
     when: Dec. 21
@@ -15285,55 +14934,15 @@ entries:
     date: '1961-12-29'
     place: paris
     thread: france
-    c: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.{1} France, by the institutions, has had one government nearly four years, against twenty-two cabinets in the eleven years before; strikes fell from 7 million working days a year to 1 million; the external balance has been in surplus since 1959; the country has found its balance and will keep it.{2}
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.gaulle-discours-et-messages-3]], 397–99. Names: de Gaulle.'
+    c: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.{1} France, by the institutions, has had one government nearly four years, against twenty-two cabinets in the eleven years before; strikes fell from 7 million working days a year to 1 million; the external balance has been in surplus since 1959; the country has found its balance and will keep it.{2} Two divisions and several air units are soon to come home from Algeria.{3}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.gaulle-discours-et-messages-3]], 397–99; [[w.akten-zur-auswartigen-politik]], no. 61, 308 n.89. Names: de Gaulle.'
     src:
-      c: 5a697c7d
+      c: c511bde8
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
         - 'w.gaulle-discours-et-messages-3 397–99: 2'
+        - 'w.akten-zur-auswartigen-politik no. 61, 308 n.89: 3'
     tags: [name:de-gaulle-charles]
-    conflict:
-      - field: c
-        ours: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French. France, by the institutions, has had one government nearly four years, against twenty-two cabinets in the eleven years before; strikes fell from 7 million working days a year to 1 million; the external balance has been in surplus since 1959; the country has found its balance and will keep it.
-        theirs: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French. Two divisions and several air units are soon to come home from Algeria.
-        base: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.
-        from: git merge lists/cal/196112.yaml
-      - field: cuts
-        ours:
-          -
-            - 149
-            - '1'
-          -
-            - 443
-            - '2'
-        theirs:
-          -
-            - 149
-            - '1'
-          -
-            - 221
-            - '2'
-        base: null
-        from: git merge lists/cal/196112.yaml
-      - field: n
-        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.gaulle-discours-et-messages-3]], 397–99. Names: de Gaulle.'
-        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.akten-zur-auswartigen-politik]], no. 61, 308 n.89. Names: de Gaulle.'
-        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology). Names: de Gaulle.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: 5a697c7d
-          rows:
-            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
-            - 'w.gaulle-discours-et-messages-3 397–99: 2'
-        theirs:
-          c: 0ce27007
-          rows:
-            - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
-            - 'w.akten-zur-auswartigen-politik no. 61, 308 n.89: 2'
-        base: null
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-29.europe-and-the-alliance
     when: Dec. 29
     date: '1961-12-29'
