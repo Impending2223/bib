@@ -4962,3 +4962,9 @@ Undated in the book, for another source:
 ### Points to verify
 
 - AAPD, no. 185, 838 n.5 dates the British application for the Coal and Steel Community Feb. 28, 1962, against cal.1962-03-02.britain.
+
+## Documents diplomatiques français 1962, tome I, nos. 138-162 in part (ddf-1962-1-r14, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r14-sonnet.md)
+
+- Wu Yu Chong's Peking speech of November 1961 on Stalin (521 n.1; perhaps Wu Yuzhang 吴玉章): the name and the day.
+- The day of the *Izvestia* issue printing the Apr. 16 Xinhua communiqué and the article on peaceful coexistence (529).
+- Records the notes name, not held: the witness rows of this run.

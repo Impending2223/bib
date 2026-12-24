@@ -1647,6 +1647,15 @@ entries:
     also: [india]
     c: Portugal takes India's threat to Goa to the Security Council, which takes the matter up again on Dec. 18.
     n: '[[w.ddf-1962]], I, no. 63, 187 n.2.'
+  - id: cal.1961-12-08.china-polemic
+    when: Dec. 8 and 10
+    date: '1961-12-08'
+    place: peking
+    thread: china-polemic
+    also: [china-moscow]
+    c: Peking reprints Kennedy's *Izvestia* interview with a reply making clear that the Soviet leaders are guilty of "revisionism" and "opportunism", its attacks on the ideas Kennedy put forward for twenty years of peace aimed at those who, under "bourgeois" influence, "tremble before imperialism's nuclear blackmail", would check the world communist movement and put peace and war before colonialism. In this quarrel Peking paints the Democratic administration as "even more aggressive and adventurist" than the last.
+    n: '[[w.ddf-1962]], I, no. 161, 522 and n.1. Made public: [[w.ddf-1962]] (1998). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-12-09.crime-and-hijacking
     when: Dec. 9
     date: '1961-12-09'
@@ -2745,14 +2754,15 @@ entries:
     date: '1961-12-13'
     thread: guinea
     also: [soviet-union]
-    c: Touré expels the Soviet Ambassador, holding the embassy responsible for the subversion.
-    n: '[[w.friedman-shadow-cold-war]], 80; [[w.ddf-1962]], I, no. 11, 25 n.3. Names: Touré. Check: the day: Friedman has the expulsion "two days" after the speech of Dec. 11.'
+    c: Touré expels the Soviet Ambassador, holding the embassy responsible for the subversion.{1} Solod, asked that day at a reception to leave the diplomatic corps, leaves Guinea on Dec. 16.{2}
+    n: '[[w.friedman-shadow-cold-war]], 80; [[w.ddf-1962]], I, no. 11, 25 n.3. [[w.ddf-1962]], I, no. 138, 447 n.3. To check: Conakry dispatch 10/AL, Jan. 15, 1962 (cited by [[w.ddf-1962]], I, 447 n.3). Names: Touré, Solod. Check: the day: Friedman has the expulsion "two days" after the speech of Dec. 11.'
     src:
-      c: 539f1ff3
+      c: 5919e720
       rows:
-        - 'w.friedman-shadow-cold-war 80: all'
-        - 'w.ddf-1962 I, no. 11, 25 n.3: all'
-    tags: [polity:gn, polity:ussr, name:toure-ahmed-sekou]
+        - 'w.friedman-shadow-cold-war 80: 1'
+        - 'w.ddf-1962 I, no. 11, 25 n.3: 1'
+        - 'w.ddf-1962 I, no. 138, 447 n.3: 2'
+    tags: [polity:gn, polity:ussr, name:toure-ahmed-sekou, name:daniel-solod]
   - id: cal.1961-12-13.china-leadership-8
     when: Dec. 13
     date: '1961-12-13'
@@ -8396,3 +8406,41 @@ entries:
     c: At Christmas Franco has a hunting accident; Welck later judges that it moved him to work more energetically for a law on the organs of state.
     n: '[[w.akten-zur-auswartigen-politik]], no. 189, 853 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Franco, Welck.'
     tags: [name:franco-y-bahamonde-francisco, name:wolfgang-freiherr-von-welck]
+  - id: cal.1961-12.china-moscow
+    when: Dec., late
+    date: 1961-12
+    at: before 1961-12-21
+    place: moscow
+    thread: china-moscow
+    also: [china-polemic]
+    c: The Chinese have a Russian-language brochure in memory of Stalin published and circulated in Moscow among journalists, some fifteen pages, chiefly quotations, articles and speeches in which leading figures of the movement praised Stalin's merits in his lifetime, presenting Stalin as the continuator of Marx, Engels and Lenin and the immediate forerunner of Mao, long hailed at Peking as "the greatest theoretician of Marxism-Leninism of the contemporary world".
+    n: '[[w.ddf-1962]], I, no. 161, 521 and n.2. Made public: [[w.ddf-1962]] (1998). To check: Moscow dispatch 445/EU, Mar. 31, 1962 (cited by [[w.ddf-1962]], I, 521 n.2). Names: Stalin, Mao.'
+    tags: [name:stalin-joseph, name:mao-zedong]
+  - id: cal.1961-12.china-polemic
+    when: Dec.
+    date: 1961-12
+    place: peking
+    thread: china-polemic
+    also: [china-moscow]
+    c: 'The *Renmin ribao* Observer, on Kennedy''s interview with *Izvestia*: to use the Western bourgeoisie''s words, asking the East European countries to "liberalize", "de-Stalinize" and "Europeanize" means asking them to drop the dictatorship of the proletariat and leave imperialism free to restart the Hungarian counter-revolution of 1956, restore capitalism and put them back under the old reactionary rod.'
+    n: '[[w.ddf-1962]], I, no. 161, 521 and nn.3–4. Made public: [[w.ddf-1962]] (1998). To check: the Kennedy-Adzhubei interview of Nov. 25, 1961 (cited by [[w.ddf-1962]], I, 521 n.3). Names: Kennedy. Check: the editors take the interview to be the one of Nov. 25, 1961, with Adzhubei.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-12.communist-parties-abroad-5
+    when: Dec.
+    date: 1961-12
+    place: rome
+    thread: communist-parties-abroad
+    also: [china-moscow, italy]
+    c: 'Italian Central Committee. Longo discloses that the first causes of the quarrel and of the struggle for supremacy are economic: the pace of China''s development. Peking, Longo holds, wants the developed socialist states to put their lead at the others'' disposal, at their own cost if need be, so all pass to communism together, as its Eighth Congress held that their internationalist duty is massive material aid.'
+    n: '[[w.ddf-1962]], I, no. 161, 522–523. Made public: [[w.ddf-1962]] (1998). Names: Longo. Check: the place.'
+    tags: [name:longo]
+  - id: cal.1961-12.communist-parties-abroad-6
+    when: Dec.
+    date: 1961-12
+    place: stockholm
+    thread: communist-parties-abroad
+    also: [italy, china-moscow]
+    part_of: cal.1961-12.communist-parties-abroad-4
+    c: 'On the priority of disarmament or the struggle against imperialism, to come up again at the July peace congress in Moscow, Chang Chih and Liu Ningyi bring in their theses with many hints at Khrushchev; the Chinese take the opposite line to the Soviets openly, in commissions and plenary, until, as the Italian Velio Spano puts it, a fundamental contrast separates the two lines. The Soviets give up a facade of unanimity: the Chinese, with some African and Asian delegations and a few Europeans, vote 24 against the Soviet-backed motion, which has 170.'
+    n: '[[w.ddf-1962]], I, no. 161, 524–525. Made public: [[w.ddf-1962]] (1998). Liu Ningyi 刘宁一. Check: the days; Chang Chih, as the French note prints the name. Names: Chang Chih, Liu Ningyi, Spano, Khrushchev.'
+    tags: [name:liu-ningyi, name:velio-spano, name:chang-chih, name:khrushchev-nikita-s]

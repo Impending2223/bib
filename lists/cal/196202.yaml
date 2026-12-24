@@ -660,14 +660,15 @@ entries:
     place: paris
     thread: yugoslavia
     also: [africa-algeria-morocco, france]
-    c: Paris. France's political director asks the Yugoslav ambassador, Cernej, to be recalled, citing Yugoslav measures toward the Algerian provisional government's mission.{1} Lucet, the director, tells Cernej that France does not mean to send an ambassador to Belgrade for now and holds it necessary that the French mission there and the Yugoslav one at Paris take the same form, both under chargés d'affaires; Cernej is to leave Paris on Feb. 7.{2}
-    n: '[[w.ddf-1962]], I, no. 38, 96–97 (as Mates and Arnaud recount the conversation). [[w.ddf-1962]], II, no. 63, 161. [[w.ddf-1962]], I, no. 32, 78 n.4. Made public: [[w.ddf-1962]] (1998). Names: Cernej, Lucet. Check: the director''s name.'
+    c: Paris. France's political director asks the Yugoslav ambassador, Cernej, to be recalled, citing Yugoslav measures toward the Algerian provisional government's mission.{1} Lucet, the director, tells Cernej that France does not mean to send an ambassador to Belgrade for now and holds it necessary that the French mission there and the Yugoslav one at Paris take the same form, both under chargés d'affaires; Cernej is to leave Paris on Feb. 7.{2} Tito's recognition had also led Paris to decide to send no new ambassador to Belgrade, both missions coming down to chargés.{3}
+    n: '[[w.ddf-1962]], I, no. 38, 96–97 (as Mates and Arnaud recount the conversation). [[w.ddf-1962]], II, no. 63, 161. [[w.ddf-1962]], I, no. 32, 78 n.4. [[w.ddf-1962]], I, no. 142, 465 n.1. Made public: [[w.ddf-1962]] (1998). Check: the day of the request for Cernej''s recall: the editors of [[w.ddf-1962]], I, 465 n.1 give Feb. 5. Names: Cernej, Lucet. Check: the director''s name.'
     src:
-      c: ac953fde
+      c: 7a6bff37
       rows:
         - 'w.ddf-1962 I, no. 38, 96–97: ?'
         - 'w.ddf-1962 II, no. 63, 161: 1'
         - 'w.ddf-1962 I, no. 32, 78 n.4: 2'
+        - 'w.ddf-1962 I, no. 142, 465 n.1: 3'
     tags: [name:darko-cernej, name:lucet-charles-e]
   - id: cal.1962-02-02.testing
     when: Feb. 2
@@ -1013,6 +1014,23 @@ entries:
     also: [west-germany]
     c: The Foreign Office's information service for its missions abroad carries Department 7's paper on the guidelines, somewhat shortened and revised.
     n: '[[w.akten-zur-auswartigen-politik]], no. 131, 630 and n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+  - id: cal.1962-02-02.guinea
+    when: Feb. 2
+    date: '1962-02-02'
+    place: washington
+    thread: guinea
+    c: Washington. Seydou Conté, Guinea's ambassador, hands Kennedy a message in which Sékou Touré asks to send an economic delegation to Washington.
+    n: '[[w.ddf-1962]], I, no. 138, 448 n.2. Made public: [[w.ddf-1962]] (1998). To check: Washington telegrams 809-810, Feb. 6, 1962 (cited by [[w.ddf-1962]], I, 448 n.2). Names: Conté, Kennedy, Touré.'
+    tags: [name:saidou-conte, name:kennedy-john-f, name:sekou-toure]
+  - id: cal.1962-02-02.guinea-2
+    when: Feb. 2
+    date: '1962-02-02'
+    thread: guinea
+    also: [foreign-aid]
+    follows:
+      - cal.1961-09-30.guinea
+    c: The talks on applying the Sept. 30, 1961 accord between the United States and Guinea, which have dragged, conclude, and the first of three 1962 protocols of credit between the two is signed; two more follow on May 9 and June 29.
+    n: '[[w.ddf-1962]], I, no. 138, 448 n.2. Made public: [[w.ddf-1962]] (1998). To check: Paul Blanc''s note of Mar. 2, 1962 (cited by [[w.ddf-1962]], I, 448 n.2).'
   - id: cal.1962-02-03.cuba
     when: Feb. 3
     date: '1962-02-03'
@@ -5512,7 +5530,7 @@ entries:
     thread: soviet-union
     also: [china-polemic]
     c: 'Moscow, the Chinese Embassy. Reception for the twelfth anniversary of the Sino-Soviet treaty, without Khrushchev or Mao: of the Soviet government only Gromyko, where a year before Khrushchev, Suslov, Mikoyan and Kosygin came; Ambassador Liu Xiao has stayed away from Moscow for months. The chargé, Zhang Dequn, says China holds high the three red banners and has overcome the natural calamities of three years.'
-    n: '[[w.ddf-1962]], I, no. 53, 152 n.1, 153. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Khrushchev, Suslov, Mikoyan, Kosygin, Liu Xiao 刘晓, Zhang Dequn 张德群. Check: that the volume''s "Tchang Te-tchoun" is Zhang Dequn.'
+    n: '[[w.ddf-1962]], I, no. 53, 152 n.1, 153. [[w.ddf-1962]], I, no. 161, 525. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Khrushchev, Suslov, Mikoyan, Kosygin, Liu Xiao 刘晓, Zhang Dequn 张德群. Check: that the volume''s "Tchang Te-tchoun" is Zhang Dequn.'
     tags: [name:gromyko-andrei, name:khrushchev-nikita-s, name:suslov-mikhail-a, name:mikoyan-anastas, name:kosygin-aleksei, name:liu-xiao, name:zhang-dequn]
   - id: cal.1962-02-13.europe-and-the-alliance
     when: Feb. 13
@@ -6219,6 +6237,14 @@ entries:
     c: 'Dohms notes what one of the eight journalists told of Kroll''s talk the evening before: Kroll''s plan, which he twice called the "Kroll-Plan", is no nuclear arming of the Bundeswehr, no American atomic weapons stored on German soil, the eastern border recognized and an arrangement with the zone short of diplomatic recognition; Khrushchev would insist that both German states join the UN, German help for the twenty-year plan might run to 10 billion, and Berlin''s security and liberalization in the zone could not be promised in writing.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 85, 424–425 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dohms, Kroll, Khrushchev. Check: the place.'
     tags: [name:kroll-hans-s, name:khrushchev-nikita-s, name:gerhard-dohms, ok:fields-time]
+  - id: cal.1962-02-14.china-moscow
+    when: Feb. 14
+    date: '1962-02-14'
+    place: peking
+    thread: china-moscow
+    also: [soviet-union, china-foreign]
+    c: The Sino-Soviet alliance's twelfth anniversary is marked coldly. At Peking 1,500 attend the public meeting, against 10,000 the year before.
+    n: '[[w.ddf-1962]], I, no. 161, 525. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-13.soviet-union-2]].'
   - id: cal.1962-02-15.vietnam-congress
     when: Feb. 15
     date: '1962-02-15'
@@ -9666,9 +9692,15 @@ entries:
     place: hanoi
     thread: vietnam-diplomacy
     also: [soviet-union]
-    c: Hanoi. The CPSU delegation under B. N. Ponomarev, secretary of the Central Committee, a return for Lê Đức Thọ's of July 1961; after Titov and Soviet health, trade-union and foreign-trade delegations. Ponomarev's speeches on the CPSU program; Soviet support promised.
-    n: '[[w.guan-vietnamese-communists-relations-with]], 218–219; [[w.ddf-1962]], I, no. 94, 306 n.1. Made public: [[w.guan-vietnamese-communists-relations-with]], 218–219 (1997). To check: FO 371/170153, DV 2231/1, Sept. 20, 1963, Foreign Office minutes (cited by [[w.guan-vietnamese-communists-relations-with]], 219 n.68). Names: Ponomarev, Lê Đức Thọ.'
-    tags: [polity:ussr, polity:drv, name:ponomarev-boris-n, name:le-duc-tho, a:place:hanoi]
+    c: Hanoi. The CPSU delegation under B. N. Ponomarev, secretary of the Central Committee, a return for Lê Đức Thọ's of July 1961; after Titov and Soviet health, trade-union and foreign-trade delegations. Ponomarev's speeches on the CPSU program; Soviet support promised.{1} Ponomarev, in North Vietnam Feb. 20 to Mar. 2, talks with Hồ Chí Minh and Lê Đức Thọ; the French Embassy at Moscow has had the impression more than once in recent years that Hồ Chí Minh seeks to mediate between Moscow and Peking.{2}
+    n: '[[w.guan-vietnamese-communists-relations-with]], 218–219; [[w.ddf-1962]], I, no. 94, 306 n.1. [[w.ddf-1962]], I, no. 161, 526 and n.1. Made public: [[w.guan-vietnamese-communists-relations-with]], 218–219 (1997). To check: FO 371/170153, DV 2231/1, Sept. 20, 1963, Foreign Office minutes (cited by [[w.guan-vietnamese-communists-relations-with]], 219 n.68). Names: Ponomarev, Lê Đức Thọ, Hồ Chí Minh.'
+    src:
+      c: 8cc433d6
+      rows:
+        - 'w.guan-vietnamese-communists-relations-with 218–219: 1'
+        - 'w.ddf-1962 I, no. 94, 306 n.1: 1'
+        - 'w.ddf-1962 I, no. 161, 526 and n.1: 2'
+    tags: [polity:ussr, polity:drv, name:ponomarev-boris-n, name:le-duc-tho, a:place:hanoi, name:ho-chi-minh]
   - id: cal.1962-02-21.china-leadership-7
     when: Feb. 21
     date: '1962-02-21'
@@ -9952,6 +9984,14 @@ entries:
     c: Overend of AID, responsible for the states concerned, is to leave on a tour, to be followed by a meeting at Madrid of AID's mission chiefs in Africa.
     n: '[[w.ddf-1962]], I, no. 67, 203–04. Made public: [[w.ddf-1962]] (1998). Names: Overend. Check: that they took place.'
     tags: [name:overend, ok:fields-place]
+  - id: cal.1962-02-21.africa
+    when: Feb. 21
+    date: '1962-02-21'
+    place: new-york
+    thread: rwanda
+    also: [belgium, united-nations, burundi]
+    c: New York. General Assembly Resolution 1743 (XVI) envisages independence for Ruanda and Burundi on July 1, 1962, the question to be studied again when the session resumes in June on the report of the commission now in the territory, which is to see Belgian forces withdrawn before independence, save the personnel found necessary.
+    n: '[[w.ddf-1962]], I, no. 141, 461. Made public: [[w.ddf-1962]] (1998). To check: telegram 272 of the French representative to NATO, Apr. 17, 1962 (cited by [[w.ddf-1962]], I, 461 n.2).'
   - id: cal.1962-02-22.robert-kennedy-trip
     when: Feb. 22–24
     date: '1962-02-22'
@@ -12798,7 +12838,7 @@ entries:
     thread: rwanda
     also: [france, belgium, burundi]
     c: 'The French consulate at Usumbura reports on Ruanda-Urundi: its geography, political evolution and parties, on the eve of independence.'
-    n: '[[w.ddf-1962]], I, no. 86, 248 n.2. Made public: [[w.ddf-1962]] (1998). To check: the consulate at Usumbura, "Le problème politique au Ruanda-Urundi", Feb. 27 (cited by [[w.ddf-1962]], I, 248 n.2). Check: the place.'
+    n: '[[w.ddf-1962]], I, no. 86, 248 n.2. [[w.ddf-1962]], I, no. 141, 461 n.2. Made public: [[w.ddf-1962]] (1998). To check: the consulate at Usumbura, "Le problème politique au Ruanda-Urundi", Feb. 27 (cited by [[w.ddf-1962]], I, 248 n.2). Check: the place.'
   - id: cal.1962-02-27.west-germany-6
     when: Feb. 27
     date: '1962-02-27'
@@ -13407,13 +13447,14 @@ entries:
     place: cairo
     thread: africa
     also: [china, soviet-union]
-    c: 'Cairo. The second Afro-Asian Writers'' Conference: two set lines. The Chinese: Afro-Asian countries can free themselves "operating on their own forces"; the Soviets discuss their differences with the Chinese openly, overwhelmed by the Chinese preparation, and can only moderate a resolution in effect written by the Chinese; perfunctory mentions of peaceful coexistence and disarmament.'
-    n: '[[w.friedman-shadow-cold-war]], 89–90. To check: Report of Tursun-Zade on Second Afro-Asian Writers’ Conference in Cairo to SCSCAA Presidium, February 22, 1962, GARF f.9540 o.1 d.110, 3–4 (cited by [[w.friedman-shadow-cold-war]], 89 n.133); Report of Tursun-Zade on Second Afro-Asian Writers’ Conference in Cairo to SCSCAA Presidium, February 22, 1962, GARF f.9540 o.1 d.110, 5–7 (cited by [[w.friedman-shadow-cold-war]], 89 n.134); Report of Tursun-Zade on Second Afro-Asian Writers’ Conference in Cairo to SCSCAA Presidium, February 22, 1962, GARF f.9540 o.1 d.110, 12 (cited by [[w.friedman-shadow-cold-war]], 90 n.135).'
+    c: 'Cairo. The second Afro-Asian Writers'' Conference: two set lines. The Chinese: Afro-Asian countries can free themselves "operating on their own forces"; the Soviets discuss their differences with the Chinese openly, overwhelmed by the Chinese preparation, and can only moderate a resolution in effect written by the Chinese; perfunctory mentions of peaceful coexistence and disarmament.{1} The conference, meeting at Cairo on Feb. 13, deals not at all with the writers'' problems of the two continents; in a witness''s words it is the "theater of a constant dispute between the U.S.S.R. and China".{2}'
+    n: '[[w.friedman-shadow-cold-war]], 89–90; [[w.ddf-1962]], I, no. 161, 525. To check: Report of Tursun-Zade on Second Afro-Asian Writers’ Conference in Cairo to SCSCAA Presidium, February 22, 1962, GARF f.9540 o.1 d.110, 3–4 (cited by [[w.friedman-shadow-cold-war]], 89 n.133); Report of Tursun-Zade on Second Afro-Asian Writers’ Conference in Cairo to SCSCAA Presidium, February 22, 1962, GARF f.9540 o.1 d.110, 5–7 (cited by [[w.friedman-shadow-cold-war]], 89 n.134); Report of Tursun-Zade on Second Afro-Asian Writers’ Conference in Cairo to SCSCAA Presidium, February 22, 1962, GARF f.9540 o.1 d.110, 12 (cited by [[w.friedman-shadow-cold-war]], 90 n.135).'
     src:
-      c: 5c50bca9
+      c: 9270b6f7
       rows:
-        - 'w.friedman-shadow-cold-war 89–90: all'
+        - 'w.friedman-shadow-cold-war 89–90: 1'
         - 'via x.1962-02-22.report-tursun-zade-second-afro-asian-writers: ?'
+        - 'w.ddf-1962 I, no. 161, 525: 2'
     tags: [polity:uar, polity:prc, polity:ussr, a:place:cairo]
   - id: cal.1962-02.vietnam-hanoi-3
     when: Feb.
@@ -14174,3 +14215,21 @@ entries:
     c: Morocco names an ambassador to Peking while the military mission studying arms supplies has barely returned from Moscow.
     n: '[[w.ddf-1962]], I, no. 109, 352. Made public: [[w.ddf-1962]] (1998). Check: the month of the appointment. Check: the place.'
     tags: [ok:fields-place]
+  - id: cal.1962-02.china-polemic
+    when: Feb.
+    date: 1962-02
+    thread: china-polemic
+    also: [china-moscow]
+    c: 'By Japanese back from China, propagandists wage a violent oral campaign against Khrushchev: they say Khrushchev came back from the United States laden with Eisenhower''s gifts, has made large deposits in West Germany and is ready to flee to the West. At a Shanghai public meeting speakers accuse the Soviet Union of breaking its international pledges, citing the neutrality pact with Japan at the war''s end; many reproach the Russians with extracting money from China to repay the costs of the Korean War, China being said at Peking to owe "two guns for one shell".'
+    n: '[[w.ddf-1962]], I, no. 161, 525. Made public: [[w.ddf-1962]] (1998). Names: Khrushchev, Eisenhower.'
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1962-02.communist-parties-abroad
+    when: Feb., late
+    date: 1962-02
+    at: before 1962-02-19
+    place: moscow
+    thread: communist-parties-abroad
+    also: [china-moscow]
+    c: 'Moscow. A prominent western communist who has long denied any problem says, before one of Beaumarchais''s staff: "A fortnight or three weeks ago I thought it was the break, but now I hope the worst can be avoided."'
+    n: '[[w.ddf-1962]], I, no. 161, 525–526. Made public: [[w.ddf-1962]] (1998). Names: Beaumarchais.'
+    tags: [name:beaumarchais-jacques-de]
