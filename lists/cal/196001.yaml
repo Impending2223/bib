@@ -3700,8 +3700,13 @@ entries:
     when: Jan. 4
     date: '1960-01-04'
     thread: lobbying
-    c: The Customs Brokers and Forwarders Association of America registers under the lobbying act on legislation to license foreign freight forwarders (HR 5068, S 2300).
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, 94.'
+    c: The Customs Brokers and Forwarders Association of America registers under the lobbying act on legislation to license foreign freight forwarders (HR 5068, S 2300).{1}
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, 94. [[w.cq-weekly-report]], Jan. 13, 1961, 47.'
+    src:
+      c: 28c13d8d
+      rows:
+        - 'w.cq-weekly-report Jan. 15, 1960, 94: 1'
+        - 'w.cq-weekly-report Jan. 13, 1961, 47: 1'
   - id: cal.1960-01-04.soviet-union-6
     when: Jan. 4
     date: '1960-01-04'
@@ -23802,12 +23807,16 @@ entries:
     date: '1960-01-15'
     place: washington
     thread: lobbying
-    c: 'Lobbying registrations filed: Hollis Seavey for Regional Broadcasters, for ratifying the North American and Mexican broadcasting agreements; Robert Klepinger for a group of officers seeking back pay after nominations left unconfirmed in 1922.{1} Klepinger''s bills are H.R. 4380 and S. 1823; the nominations are of March to June 1922.{2}'
-    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 196. Names: Seavey, Klepinger.'
+    c: 'Lobbying registrations filed: Hollis Seavey for Regional Broadcasters, for ratifying the North American and Mexican broadcasting agreements;{3} Robert Klepinger for a group of officers seeking back pay after nominations left unconfirmed in 1922.{4} Klepinger''s bills are H.R. 4380 and S. 1823; the nominations are of March to June 1922.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 196. [[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Seavey, Klepinger.'
     src:
       c: b635ffd7
       rows:
-        - 'w.cq-weekly-report Feb. 5, 1960, 196: 1, 2'
+        - 'w.cq-weekly-report Feb. 5, 1960, 196: 3, 4, 2'
+        - 'w.cq-weekly-report Jan. 13, 1961, 48: 3'
     tags: [name:hollis-mackay-seavey, name:robert-f-klepinger]
   - id: cal.1960-01-15.china-foreign
     when: Jan. 15

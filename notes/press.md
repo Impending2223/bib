@@ -195,3 +195,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
 1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
 1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6
+1960-10-07 | *Vision* | statement (Kennedy) | a consultative system among the Americas | [[w.cq-weekly-report]], Jan. 13, 1961, 35 (not read)
+1960-10-24 | *New York Times* | story (Kennedy quoted) | look beyond to abolishing the national origins quota system | [[w.cq-weekly-report]], Jan. 13, 1961, 33 (not read)
+1960-11 | *Washington Post* | editorials | "Operation Abolition" "a flagrant case of forgery by film" | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1960-11-24 | *The Reporter* | article (Paul Jacobs) | the film's editing and commentary distorted the San Francisco events | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1960-12 | *Washington Post* | letter (Walter) | the Committee did not distort the facts in the film | [[w.cq-weekly-report]], Jan. 13, 1961, 49–50
+1961-01-02 | a Washington newspaper (not named) | two-page advertisement | 346 petition the House to eliminate the Un-American Activities Committee | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1961-01-09 | *Wall Street Journal* | report | Surrey's tax task force proposals, its report not released | [[w.cq-weekly-report]], Jan. 13, 1961, 44

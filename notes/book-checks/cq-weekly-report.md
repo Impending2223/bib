@@ -129,7 +129,7 @@ Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-
 
 Whole, by two Sonnet and seven Haiku readers, each on a part, their findings in `cq-weekly-report-1960-07-01.md`: July 1, 1960. The session compared pp. 1124, 1132 and 1156 with the merged lines on the page images, and mended the June 23 and May 26 entries on the Treasury–Post Office bill from p. 1132.
 
-Whole, by one Sonnet reader a part, each part checked a second time with the pages printed again, their findings in `cq-weekly-report-<date>.md`: July 8 to 29, 1960; Aug. 12, 1960, supplement; Sept. 2, 9, 16, 23 (with pt. II), 30, 1960; Oct. 7, 14, 21, 28, 1960; Nov. 4, 11, 18, 25, 1960; Dec. 2, 9, 16, 23, 30, 1960; Jan. 6, 1961.
+Whole, by one Sonnet reader a part, each part checked a second time with the pages printed again, their findings in `cq-weekly-report-<date>.md`: July 8 to 29, 1960; Aug. 12, 1960, supplement; Sept. 2, 9, 16, 23 (with pt. II), 30, 1960; Oct. 7, 14, 21, 28, 1960; Nov. 4, 11, 18, 25, 1960; Dec. 2, 9, 16, 23, 30, 1960; Jan. 6, 13, 1961.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 

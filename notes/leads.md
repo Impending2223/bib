@@ -5699,3 +5699,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The Landis report itself (cal.1960-12-26.transition-and-staff).
 - H. Rept. 2236 (86th Cong.) and the Special Committee's Dec. 15 hearings: unread (cal.1960-12-30.congress, cal.1960-12-15.press-and-broadcasting).
 - The Dec. 23 Palm Beach conference on Heller: CQ prints part of the transcript and gives no place (cal.1960-12-23.economy).
+
+## CQ Weekly Report, Jan. 13, 1961 (cq-1961-01-13, two Sonnet readers, merged Dec. 24, 2026)
+- *Vision*, Oct. 7, 1960, quoted by CQ and not read (cal.1960-10-07.latin-america-6).
+- *New York Times*, Oct. 24, 1960, Kennedy on the national origins system, quoted by CQ and not read (cal.1960-10-23.immigration).
+- The Senate roll call of Jan. 11 on Mansfield's motion, Member by Member (CQ, 59): voteview's page is the link; no score table (cal.1961-01-11.rules).
+- The Mississippi Valley opinion (the reader gives 364 U.S. 520 from memory, not checked) and the NLRB v. Radio Engineers opinion: not read (cal.1961-01-09.court, cal.1961-01-09.court-2).
+- The Public Papers for the President's other statements of p. 58: not read; the entries cite CQ alone.
+- Fort Gordon, Ga., is not in the gazetteer: cal.1961-01-07.defense has no place.

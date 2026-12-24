@@ -1784,6 +1784,36 @@ entries:
     c: Celler says the Port Authority hearings will go on in 1961 to show the need for tighter control of it.
     n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1954. Names: Celler.'
     tags: [name:celler-emanuel, state:ny, state:nj]
+  - id: cal.1960-12-02.school-aid
+    when: Dec. 2
+    date: '1960-12-02'
+    thread: school-aid
+    c: The Internal Revenue Service rules (Ruling 60-370) on the tax treatment of gifts to colleges under life income trusts, which the President-elect's education task force asks it to rescind as discouraging private giving.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 45. See [[cal.1961-01.school-aid]].'
+  - id: cal.1960-12-02.transition-and-staff-3
+    when: Dec. 2
+    date: '1960-12-02'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of Gordon M. Tiffany as staff director of the Commission on Civil Rights, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Tiffany. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:tiffany-gordon-m, ok:fields-place]
+  - id: cal.1960-12-02.transportation
+    when: Dec. 2
+    date: '1960-12-02'
+    place: washington
+    thread: transportation
+    c: Eisenhower by executive order establishes the Interdepartmental Highway Safety Board.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-12-02.transition-and-staff-2
+    when: Dec. 2
+    date: '1960-12-02'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower by executive order authorizes the Secretary of State to make rules for the Foreign Service Retirement and Disability System.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
   - id: cal.1960-12-03.transition-and-staff-cabinet
     when: Dec. 3
     date: '1960-12-03'
@@ -5350,6 +5380,30 @@ entries:
     c: Ray Miller, Cleveland's first Roman Catholic mayor, tells CQ he long believed Kennedy "had the personality and charm and leadership to win elections over whatever prejudices might be left in America."
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2008. Names: Miller, Kennedy.'
     tags: [name:ray-t-miller, name:kennedy-john-f, state:oh, city:cleveland, ok:fields-place, ok:name-untagged]
+  - id: cal.1960-12-07.transition-and-staff
+    when: Dec. 7
+    date: '1960-12-07'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of George Cochran Doub as Assistant Attorney General, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Doub. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:doub-george-cochran, ok:fields-place]
+  - id: cal.1960-12-07.white-house
+    when: Dec. 7
+    date: '1960-12-07'
+    place: washington
+    thread: white-house
+    c: Eisenhower by proclamation invites "all of the people of our country to take a direct and active part in the Centennial of the Civil War."
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-12-07.latin-america-2
+    when: Dec. 7
+    date: '1960-12-07'
+    place: washington
+    thread: latin-america
+    c: 'Hagerty: the naval vessels and aircraft ordered Nov. 7 to patrol the Caribbean against "Communist directed" attacks, at Guatemala''s and Nicaragua''s request, are ordered back to normal operations, both countries saying the emergency has passed.'
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Hagerty. Check: the place.'
+    tags: [name:hagerty-james-c, ok:fields-place]
   - id: cal.1960-12-08.laos
     when: Dec. 8–9
     date: '1960-12-08'
@@ -6248,8 +6302,16 @@ entries:
     date: '1960-12-09'
     thread: cuba
     also: [immigration]
-    c: Eisenhower thanks Cardinal Spellman for $10,000 toward the Cuban refugees in Miami; $1 million already allotted from the President's funds, Tracy Voorhees in charge.
-    n: 'Letter to Cardinal Spellman Concerning Aid to Cuban Refugees, [1960–61 Pub. Papers 875](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=927). To check: [[w.garcia-havana-usa]]. Names: Eisenhower, Voorhees, Spellman.'
+    c: Eisenhower thanks Cardinal Spellman for $10,000 toward the Cuban refugees in Miami;{2} $1 million already allotted from the President's funds, Tracy Voorhees in charge.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Letter to Cardinal Spellman Concerning Aid to Cuban Refugees, [1960–61 Pub. Papers 875](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=927). [[w.cq-weekly-report]], Jan. 13, 1961, 58. To check: [[w.garcia-havana-usa]]. Names: Eisenhower, Voorhees, Spellman.'
+    src:
+      c: aeb78ce9
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=927: 2, 3'
+        - 'w.cq-weekly-report Jan. 13, 1961, 58: 2'
     tags: [name:eisenhower-dwight-d, name:spellman-francis, name:voorhees-tracy-s, a:place:miami]
     time_range:
       - 1960-12-09T14:00Z
@@ -10216,6 +10278,14 @@ entries:
     c: Clark calls on Kennedy and gets no commitment of support for a change in the rules.
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Clark, Kennedy.'
     tags: [name:clark-joseph-s, name:kennedy-john-f]
+  - id: cal.1960-12-13.transition-and-staff
+    when: Dec. 13
+    date: '1960-12-13'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of Amory Houghton as Ambassador to France, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Houghton. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:houghton-amory, ok:fields-place]
   - id: cal.1960-12-14.africa
     when: Dec. 14
     date: '1960-12-14'
@@ -11250,6 +11320,14 @@ entries:
     c: House Commerce subcommittee hearings on the Federal Aviation Agency's rule making and enforcement. Dec. 15, Administrator E. R. Quesada asks whether aviation groups' "destructive criticisms" are human frailty or calculated opposition and accuses the Aircraft Owners and Pilots Association of misrepresentation; his deputy James Pyle calls the Agency's setup the only way to meet safety needs early. The pilots' Kay McMurry would end the Administrator's "unbridled authority" to make rules without hearings or review, Thomas Lyne of the National Pilots Association doubts strict enforcement improves safety, and J. B. Hartranft of AOPA attacks one man's "absolute power".
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2016. Names: Quesada, Pyle, McMurry, Lyne, Hartranft.'
     tags: [name:quesada-elwood-r, name:pyle-james-t, name:kay-mcmurry, name:thomas-d-lyne, name:j-b-hartranft-jr]
+  - id: cal.1960-12-14.australia-new-zealand
+    when: Dec. 14
+    date: '1960-12-14'
+    place: washington
+    thread: australia-new-zealand
+    c: Eisenhower congratulates Prime Minister Holyoake of New Zealand on taking office Dec. 12 and reaffirms close cooperation.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Holyoake. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:holyoake-keith, ok:fields-place]
   - id: cal.1960-12-15.transition-and-staff-cabinet
     when: Dec. 15
     date: '1960-12-15'
@@ -12333,15 +12411,19 @@ entries:
     when: Dec. 16
     date: '1960-12-16'
     thread: cuba
-    c: Eisenhower fixes Cuba's sugar quota for the first quarter of 1961, to the Sugar Act's expiry, at zero. Replacement sugar bought elsewhere, the Dominican Republic's share among it, as Congress required against his advice.{1} He says Cuba's government keeps up its deliberate hostility and has committed more sugar to Communist countries, an undependable supplier. Agriculture sets 1961 requirements at 10 million tons, 400,000 below 1960's, and allots the sales for Jan. 1 to Mar. 31.{2}
-    n: '[FRUS 1958–60, V, microfiche supp., doc. DR–30](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d30) (Herter to Eisenhower, Dec. 8: purchases from the Dominican Republic legally required for the first quarter of 1961, about 28,000 tons under quota and some 200,000 extra-quota; Agriculture to estimate consumption within days). Statement by the President Upon Issuing Proclamation Fixing the Cuban Sugar Quota at Zero, [1960–61 Pub. Papers 877](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=929); [Proclamation 3383](https://www.presidency.ucsb.edu/documents/proclamation-3383-determination-cuban-sugar-quota-supplement-proclamation-no-3355). [[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. See [[cal.1960-07-06.cuba-2]]. Names: Eisenhower.'
+    c: Eisenhower fixes Cuba's sugar quota for the first quarter of 1961, to the Sugar Act's expiry, at zero.{3} Replacement sugar bought elsewhere, the Dominican Republic's share among it, as Congress required against his advice.{4} He says Cuba's government keeps up its deliberate hostility and has committed more sugar to Communist countries, an undependable supplier. Agriculture sets 1961 requirements at 10 million tons, 400,000 below 1960's, and allots the sales for Jan. 1 to Mar. 31.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, V, microfiche supp., doc. DR–30](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d30) (Herter to Eisenhower, Dec. 8: purchases from the Dominican Republic legally required for the first quarter of 1961, about 28,000 tons under quota and some 200,000 extra-quota; Agriculture to estimate consumption within days). Statement by the President Upon Issuing Proclamation Fixing the Cuban Sugar Quota at Zero, [1960–61 Pub. Papers 877](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=929); [Proclamation 3383](https://www.presidency.ucsb.edu/documents/proclamation-3383-determination-cuban-sugar-quota-supplement-proclamation-no-3355). [[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. [[w.cq-weekly-report]], Jan. 13, 1961, 58. See [[cal.1960-07-06.cuba-2]]. Names: Eisenhower.'
     src:
       c: 358f6abb
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d30: 1'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=929: 1'
-        - 'https://www.presidency.ucsb.edu/documents/proclamation-3383-determination-cuban-sugar-quota-supplement-proclamation-no-3355: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d30: 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=929: 3, 4'
+        - 'https://www.presidency.ucsb.edu/documents/proclamation-3383-determination-cuban-sugar-quota-supplement-proclamation-no-3355: 3, 4'
         - 'w.cq-weekly-report Dec. 23, 1960, 1986, iv: 2'
+        - 'w.cq-weekly-report Jan. 13, 1961, 58: 3'
     tags: [name:eisenhower-dwight-d, a:polity:cu, a:polity:do]
     time_range:
       - 1960-12-16T14:00Z
@@ -14456,6 +14538,13 @@ entries:
     c: 'The same subcommittee''s staff print on the aged in mental hospitals: one patient in three is 65 or over, the share of the aged in mental hospitals rising at "a disturbing rate" and their number in public ones estimated to be 34 percent higher in 1970 than in 1959, though much mental illness in age is reversible. McNamara asks investment in community mental health, research and training; the report asks better housing, work, care and security for the old.'
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2017. Names: McNamara.'
     tags: [name:mcnamara-patrick-v]
+  - id: cal.1960-12-17.medicare
+    when: Dec. 17
+    date: '1960-12-17'
+    thread: medicare
+    c: Wilbur J. Cohen, the President-elect's task force head on care for the aged and a consultant to the White House Conference on Aging, writes to Eisenhower that the conference seems about to be "manipulated by organized medicine."
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43 (made public Jan. 4). See [[cal.1961-01-04.medicare]]. Names: Cohen, Eisenhower.'
+    tags: [name:cohen-wilbur-j, name:eisenhower-dwight-d]
   - id: cal.1960-12-18.china-leadership
     when: Dec. 18
     date: '1960-12-18'
@@ -15645,6 +15734,22 @@ entries:
     c: 'The Joint Economic Committee releases a staff study by Julius Allen of the Legislative Reference Service on Federal subsidies, which Douglas calls a first step: they rose "fairly steadily" from $1,918 million in fiscal 1951 to an estimated $7,460 million in 1960, not counting veterans, mutual security or relief. Farm aid is $3,568 million, $5,359 million with surplus stocks and conservation, nearly three-fourths of the total; business $1,352 million, the postal deficit on business mail $525 million and air navigation aids $283 million; labor $327 million.'
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2018 (table). Names: Allen, Douglas.'
     tags: [name:julius-w-allen, name:douglas-paul-h]
+  - id: cal.1960-12-19.lobbying
+    when: Dec. 19
+    date: '1960-12-19'
+    thread: lobbying
+    also: [latin-america-dominican-republic]
+    c: 'Lobbying registrations filed: A. Wesley Barthelems for the Insurance Company of North America, on any insurance legislation, $22,500 a year; Mary Omen and Associates for the Delegation Ayuda Frente Interno Dominicano (anti-communist democratization of the Dominican Republic), $12,000 a year.'
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47–48. Names: Barthelems, Omen.'
+    tags: [name:a-wesley-barthelems, name:mary-omen]
+  - id: cal.1960-12-19.transition-and-staff-3
+    when: Dec. 19
+    date: '1960-12-19'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of James W. Barco as Deputy Representative to the United Nations, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Barco. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:barco-james-w, ok:fields-place]
   - id: cal.1960-12-20.vietnam
     when: Dec. 20
     date: '1960-12-20'
@@ -16518,6 +16623,22 @@ entries:
     c: 'Also at Palm Beach: neither Kennedy nor Johnson has set a date to leave the Senate; Kennedy thinks Morton is coming to feel Kennedy won; he has not considered Adenauer''s reported canceled visit or a European trip; balance-of-payments measures wait; congressional leaders to meet at the White House every Tuesday; Johnson will consult on space before offering suggestions.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 26. Kennedy on Morton: "He waged really in some ways a more vigorous fight between Nov. 8 and yesterday than he did before that." Asked of a European trip in three or four months, he said he had no such plan. Names: Kennedy, Johnson, Morton, Adenauer. The order: the order of the printed transcript, from which the preceding part is taken.'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:morton-thruston-b, name:adenauer-konrad, ok:fields-time]
+  - id: cal.1960-12-20.white-house
+    when: Dec. 20
+    date: '1960-12-20'
+    place: washington
+    thread: white-house
+    c: Eisenhower's citation accompanies the National Security Medal to Robert Murphy, Under Secretary of State for Political Affairs.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Murphy. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:murphy-robert-d, ok:fields-place]
+  - id: cal.1960-12-20.white-house-2
+    when: Dec. 20
+    date: '1960-12-20'
+    place: washington
+    thread: white-house
+    c: Eisenhower by letter authorizes Secretary of Commerce Mueller to take charge of the United States exhibit at the New York World's Fair and to organize an advisory group.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Mueller. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:mueller-frederick-h, ok:fields-place]
   - id: cal.1960-12-21.middle-east-dimona
     when: Dec. 21
     date: '1960-12-21'
@@ -17429,12 +17550,37 @@ entries:
     c: 'Landis''s 16 recommendations: renew the Reorganization Act of 1949, lapsed 1959, for two to four years, plans to stand unless both houses disapprove; plans making agency chairmen serve at the President''s pleasure and run administration, and delegating cases to panels and examiners; White House offices for transportation, communications and energy policy and for oversight of the agencies, replacing some Special Assistants, the Advisory Committee on Government Organization and the Office of Emergency Management; an executive order on ethics and ex parte approaches; and an Administrative Conference of the United States.'
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019-2020. Names: Landis.'
     tags: [name:landis-james-m]
+  - id: cal.1960-12-21.immigration
+    when: Dec. 21
+    date: '1960-12-21'
+    place: washington
+    thread: immigration
+    also: [africa]
+    c: Eisenhower by proclamation sets an immigration quota of 100 for the newly independent Islamic Republic of Mauritania.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-12-21.white-house
+    when: Dec. 21
+    date: '1960-12-21'
+    place: washington
+    thread: white-house
+    c: Eisenhower's citation honors James Forbis Brownlee.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Brownlee. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:james-forbis-brownlee, ok:fields-place]
   - id: cal.1960-12-22.railroads
     when: Dec. 22
     date: '1960-12-22'
     thread: railroads
-    c: Eisenhower names the Presidential Railroad Commission's fifteen members; Secretary of Labor Mitchell chairman, at both sides' request.
-    n: 'Statement by the President on Appointing the Presidential Railroad Commission, [1960–61 Pub. Papers 880](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=932). See [[cal.1960-11-01.railroads]]. Names: Eisenhower, Mitchell.'
+    c: Eisenhower names the Presidential Railroad Commission's fifteen members;{2} Secretary of Labor Mitchell chairman, at both sides' request.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Statement by the President on Appointing the Presidential Railroad Commission, [1960–61 Pub. Papers 880](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=932). [[w.cq-weekly-report]], Jan. 13, 1961, 58. See [[cal.1960-11-01.railroads]]. Names: Eisenhower, Mitchell.'
+    src:
+      c: d15a0bb8
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=932: 2, 3'
+        - 'w.cq-weekly-report Jan. 13, 1961, 58: 2'
     tags: [name:eisenhower-dwight-d, name:mitchell-james-p]
     time_range:
       - 1960-12-22T14:00Z
@@ -18055,6 +18201,21 @@ entries:
     c: 'Tipton, president of the Air Transport Association, proposes to Commerce Department officials, at the 35th of their meetings on export sales, a four-point plan to help the balance of payments: federal promotion of travel to the U.S.; visa waivers and simpler issue; help for air freight and export procedures; policies to strengthen U.S. carriers abroad.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19. The Commerce Department reported the proposal on Dec. 28. Names: Tipton.'
     tags: [name:tipton-stuart-g]
+  - id: cal.1960-12-22.lobbying
+    when: Dec. 22
+    date: '1960-12-22'
+    thread: lobbying
+    c: 'Lobbying registration filed: Jerome J. Madigan for the Home Manufacturers Association, on legislation affecting new military and public residential housing.'
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47. Names: Madigan.'
+    tags: [name:jerome-j-madigan]
+  - id: cal.1960-12-22.latin-america-brazil
+    when: Dec. 22
+    date: '1960-12-22'
+    place: washington
+    thread: latin-america-brazil
+    c: Eisenhower, by message to President Kubitschek, honors the Brazilians who died in the Second World War.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Kubitschek. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:kubitschek-juscelino, ok:fields-place]
   - id: cal.1960-12-23.foreign-aid
     when: Dec. 23
     date: '1960-12-23'
@@ -18684,18 +18845,35 @@ entries:
     c: 'Kennedy: interest rates are for discussion with the Federal Reserve, Treasury, Council and President, gold outflow among the considerations; he and Dillon agree, and he hopes Heller too, that the economy must grow faster than in the last five years, the techniques to be weighed after Jan. 20.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 27. Names: Kennedy, Dillon, Heller. The order: the order of the printed transcript, from which the preceding part is taken.'
     tags: [name:kennedy-john-f, name:dillon-c-douglas, name:heller-walter-w]
+  - id: cal.1960-12-23.transportation
+    when: Dec. 23
+    date: '1960-12-23'
+    place: washington
+    thread: transportation
+    c: Eisenhower by proclamation designates restricted waters under the Great Lakes Pilotage Act of 1960.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-12-23.white-house
+    when: Dec. 23
+    date: '1960-12-23'
+    place: washington
+    thread: white-house
+    c: Eisenhower speaks at the lighting of the National Christmas Tree.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
   - id: cal.1960-12-24.oil
     when: Dec. 24
     date: '1960-12-24'
     thread: oil
-    c: 'Eisenhower, Proclamation 3386: from Jan. 1, the import ceiling for Districts I–IV, 9 percent of the Bureau of Mines'' estimate of demand, raised or cut by 9 percent of the last period''s underestimate or overestimate. Districts I–IV: all but California, Oregon, Washington, Nevada, Arizona, Alaska, Hawaii and Puerto Rico.{1} Seaton urged the change; the State Department protested it.{2}'
-    n: '[FRUS 1958–60, V, microfiche supp., doc. VE–53](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d53) n.10 (the proposed amendment approved and issued Dec. 24 as Proclamation 3386); [FRUS 1958–60, V, doc. 351](https://history.state.gov/historicaldocuments/frus1958-60v05/d351) (editorial note on Venezuela; document VE–53 in the microfiche supplement); [Proclamation 3386](https://www.presidency.ucsb.edu/documents/proclamation-3386-modifying-proclamation-3279-march-10-1959-adjusting-imports-petroleum), [25 Fed. Reg. 13945](https://www.govinfo.gov/app/details/FR-1960-12-30); statement, [1960–61 Pub. Papers 886](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=938). See [[cal.1960-10-28.oil]]. Names: Eisenhower.'
+    c: 'Eisenhower, Proclamation 3386: from Jan. 1, the import ceiling for Districts I–IV, 9 percent of the Bureau of Mines'' estimate of demand, raised or cut by 9 percent of the last period''s underestimate or overestimate. Districts I–IV: all but California, Oregon, Washington, Nevada, Arizona, Alaska, Hawaii and Puerto Rico.{1} Seaton urged the change; the State Department protested it.{2} A White House statement: the mandatory crude import program is amended to have the Secretary of the Interior make corrective adjustments.{3}'
+    n: '[FRUS 1958–60, V, microfiche supp., doc. VE–53](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d53) n.10 (the proposed amendment approved and issued Dec. 24 as Proclamation 3386); [FRUS 1958–60, V, doc. 351](https://history.state.gov/historicaldocuments/frus1958-60v05/d351) (editorial note on Venezuela; document VE–53 in the microfiche supplement); [Proclamation 3386](https://www.presidency.ucsb.edu/documents/proclamation-3386-modifying-proclamation-3279-march-10-1959-adjusting-imports-petroleum), [25 Fed. Reg. 13945](https://www.govinfo.gov/app/details/FR-1960-12-30); statement, [1960–61 Pub. Papers 886](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=938). [[w.cq-weekly-report]], Jan. 13, 1961, 58. See [[cal.1960-10-28.oil]]. Names: Eisenhower.'
     src:
-      c: a990a329
+      c: 879772cd
       rows:
         - 'https://www.presidency.ucsb.edu/documents/proclamation-3386-modifying-proclamation-3279-march-10-1959-adjusting-imports-petroleum: 1'
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=938: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d351: 2'
+        - 'w.cq-weekly-report Jan. 13, 1961, 58: 3'
     tags: [name:eisenhower-dwight-d, a:place:california, a:place:oregon, a:place:nevada, a:place:arizona, a:place:alaska, a:place:hawaii, a:place:puerto-rico]
     short: the ceiling on demand
     time_range:
@@ -19107,6 +19285,22 @@ entries:
     c: 'Khamphan Panya says the Government declaration''s phrase on pacts of defense against every form of imperialism was drafted in his absence and accepted because it sounded well, and denies any intent to join SEATO or an Asian anti-communist league. On a Laos–Cambodia resolution for a neutral zone, he says it is Laos''s dream but impossible now: "We must first settle our internal affairs." Gaillard reads this as meaning the NLHX must be defeated before any neutral concept is entertained. Khamphan opposes reviving the international control commission.'
     n: 'Gaillard to the Secretary-General, Vientiane, Dec. 24, 1960, incoming code cable no. 597 (sent 0230Z; received 1106Z), [file p. 6](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=6) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-24.laos-2]]. Names: Khamphan Panya, Gaillard. Check: the day of the talk.'
     tags: [name:khamphan-panya, name:john-p-gaillard, a:polity:la, ok:fields-time]
+  - id: cal.1960-12-24.transition-and-staff
+    when: Dec. 24
+    date: '1960-12-24'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of Dempster McIntosh as Ambassador to Colombia, effective Dec. 31.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, McIntosh. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:mcintosh-dempster, ok:fields-place]
+  - id: cal.1960-12-24.latin-america-panama
+    when: Dec. 24
+    date: '1960-12-24'
+    place: washington
+    thread: latin-america-panama
+    c: Eisenhower tells Secretary of the Army Brucker that the Panama Canal Company's board should end the commercial operations of the Panama Line by Feb. 10.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Brucker. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:brucker-wilber-m, ok:fields-place]
   - id: cal.1960-12-25.china-leadership
     when: Dec. 25
     date: '1960-12-25'
@@ -20236,8 +20430,17 @@ entries:
     date: '1960-12-28'
     place: washington
     thread: trade
-    c: 'Eisenhower proclaims new duties on certain woolen and worsted fabrics from Jan. 1, 1961, Proclamation 3387: 38 percent ad valorem for most fabrics valued over $2 a pound; 76 cents a pound, at most 60 percent ad valorem, for cheaper ones. The specific duty of 37½ cents a pound stays. The White House releases it.'
-    n: '[*Department of State Bulletin*, Jan. 16, 1961, 87–90](https://archive.org/details/departmentofstat441961unit/page/87/mode/1up) (the White House announcement and Proclamation 3387, released Dec. 28); [FRUS 1958–60, IV, doc. 136](https://history.state.gov/historicaldocuments/frus1958-60v04/d136) n.1. See [[cal.1960-11-09.trade]]. Names: Eisenhower. Check: the day it was signed.'
+    c: 'Eisenhower proclaims new duties on certain woolen and worsted fabrics from Jan. 1, 1961, Proclamation 3387: 38 percent ad valorem for most fabrics valued over $2 a pound;{2} 76 cents a pound, at most 60 percent ad valorem, for cheaper ones. The specific duty of 37½ cents a pound stays. The White House releases it.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[*Department of State Bulletin*, Jan. 16, 1961, 87–90](https://archive.org/details/departmentofstat441961unit/page/87/mode/1up) (the White House announcement and Proclamation 3387, released Dec. 28); [FRUS 1958–60, IV, doc. 136](https://history.state.gov/historicaldocuments/frus1958-60v04/d136) n.1. [[w.cq-weekly-report]], Jan. 13, 1961, 58. See [[cal.1960-11-09.trade]]. Names: Eisenhower. Check: the day it was signed.'
+    src:
+      c: 1e2cf9ec
+      rows:
+        - 'https://archive.org/details/departmentofstat441961unit/page/87/mode/1up: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d136: 2, 3'
+        - 'w.cq-weekly-report Jan. 13, 1961, 58: 2'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-12-28.thailand
     when: Dec. 28
@@ -20600,6 +20803,14 @@ entries:
     c: 'Msgr. Higgins, director of the National Catholic Welfare Conference''s Social Action Department, to the Catholic Economic Association: government at all levels has left farm labor out of most social and labor law of 30 years; extend the minimum wage and the child-labor provisions to agriculture, register crew leaders, repeal or amend the Mexican labor law (Pub. L. 82-78).'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19. Higgins spoke of the migrant farm workers'' "miserable plight"; the Mexican farm labor law, passed in 1951, was extended in 1960 to Dec. 31, 1961. Names: Higgins. Check: the initial; CQ prints George C. Higgins.'
     tags: [name:george-c-higgins]
+  - id: cal.1960-12-28.transition-and-staff-2
+    when: Dec. 28
+    date: '1960-12-28'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of Lawrence E. Walsh as Deputy Attorney General, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Walsh. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:walsh-lawrence-e, ok:fields-place]
   - id: cal.1960-12-29.latin-america-dominican-republic
     when: Dec. 29
     date: '1960-12-29'
@@ -21391,6 +21602,14 @@ entries:
     c: 'Attorney General Rogers says indictments returned in Chicago charge two Democratic precinct workers with buying votes on Nov. 8: offers of dinners or pairs of stockings, or dollar bills, for Democratic votes. Justice says a federal grand jury in Cook County will continue to investigate irregularities.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Rogers.'
     tags: [name:rogers-william-p, state:il]
+  - id: cal.1960-12-29.transition-and-staff
+    when: Dec. 29
+    date: '1960-12-29'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of T. Keith Glennan as Administrator of the National Aeronautics and Space Administration, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Glennan. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:glennan-thomas-k-jr, ok:fields-place]
   - id: cal.1960-12-30.transition-and-staff
     when: Dec. 30
     date: '1960-12-30'
@@ -22607,6 +22826,20 @@ entries:
     c: Sen. Prescott Bush (R Conn.) announces he will run for re-election in 1962.
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Bush.'
     tags: [name:bush-prescott-s, state:ct]
+  - id: cal.1960-12-30.antisubversion
+    when: Dec. 30
+    date: '1960-12-30'
+    thread: antisubversion
+    c: 'The Un-American Activities Committee releases a Legislative Reference Service compilation of its recommendations since 1941: Congress had followed 35 in legislation; 52 bills and one House resolution on them were pending at the close of the 86th Congress.'
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 50.'
+  - id: cal.1960-12-30.transition-and-staff-3
+    when: Dec. 30
+    date: '1960-12-30'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignations, effective Jan. 20, of Sumner G. Whittier as Administrator of Veterans Affairs and Leo A. Hoegh as Director of the Office of Civil and Defense Mobilization.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Whittier, Hoegh. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:whittier-sumner-g, name:hoegh-leo-a, ok:fields-place]
   - id: cal.1960-12-31.laos
     when: Dec. 31
     date: '1960-12-31'
@@ -25073,3 +25306,27 @@ entries:
     c: Mansfield lists as Congress's major issues aid to depressed areas, medical care for the aged under Social Security, housing stimulants, a higher minimum wage and federal aid to education; in foreign affairs the Administration must reassess "to see what can be done to contain the situation in Africa, strengthen NATO, neutralize Laos" and reinforce the Latin American economic program authorized in 1960.
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23. Names: Mansfield.'
     tags: [name:mansfield-mike]
+  - id: cal.1960-12.antisubversion
+    when: Dec.
+    date: 1960-12
+    thread: antisubversion
+    also: [press-and-broadcasting]
+    c: Walter, chairman of the Un-American Activities Committee, answers critics of "Operation Abolition" in a letter to the *Washington Post*, quoting Hoover's report "Communist Target — Youth" as factual material on how the Communist party planned and carried out the San Francisco demonstrations; with the San Francisco police and newspapers, Walter says, it contradicts charges that the Committee distorted the facts.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49–50. Names: Walter, Hoover. Check: the day.'
+    tags: [ok:fields-place, name:walter-francis-e, name:hoover-j-edgar]
+  - id: cal.1960-12-31.antisubversion
+    when: Dec. 31
+    date: '1960-12-31'
+    thread: antisubversion
+    also: [congress]
+    c: 'Representative James Roosevelt, by letter to all House Members, urges a public hearing on the Un-American Activities Committee''s budget, to limit its power to embarrass the nation: its legislative output is "somewhere between minute and invisible"; it has squandered money and wasted time. For the present he has dropped his drive to abolish it, a direct vote being politically dangerous for many Members, after urging its end again in 1960. He says it staged the San Francisco affair and runs a propaganda effort to prove its opponents Communists.'
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Names: Roosevelt.'
+    tags: [ok:fields-place, name:roosevelt-james]
+  - id: cal.1960-12-31.transition-and-staff
+    when: Dec. 31
+    date: '1960-12-31'
+    place: washington
+    thread: transition-and-staff
+    c: Eisenhower accepts the resignation of John Hay Whitney as Ambassador to Great Britain, effective Jan. 20.
+    n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Whitney. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:whitney-john-h, ok:fields-place]
