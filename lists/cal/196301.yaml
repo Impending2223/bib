@@ -4084,50 +4084,15 @@ entries:
     date: '1963-01-15'
     thread: east-germany
     also: [comecon]
-    c: The Sixth Congress of the SED declares the "comprehensive building of socialism" the chief task and the transition from capitalism to socialism complete. Ulbricht calls for an economic reform, from which the New Economic System of Planning and Direction follows. The Congress adopts, unanimously, a party program, the first since the "Principles and Aims" of the Unity Congress of 1946, and a new statute.{1} Khrushchev assures the East German leadership of full Soviet support and calls on the Chinese party to end the polemic.{2}
+    c: The Sixth Congress of the SED declares the "comprehensive building of socialism" the chief task and the transition from capitalism to socialism complete. Ulbricht calls for an economic reform, from which the New Economic System of Planning and Direction follows. The Congress adopts, unanimously, a party program, the first since the "Principles and Aims" of the Unity Congress of 1946, and a new statute.{1} Khrushchev assures the East German leadership of full Soviet support and calls on the Chinese party to end the polemic.{2} Gomulka, the Polish party's First Secretary, attends.{3}
     n: '[[w.deutschland-chronik]], [Jan. 15–21, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131557/15-21-jan-1963/). [[w.khrushchev-dva-tsveta-vremeni]], II, 774 (VII, n.95). [[w.aapd-1963]], no. 29, 94 n.7. Names: Ulbricht, Gomulka. Check: the hour and the place; the Chronik gives the day only.'
     src:
-      c: 91ebce93
+      c: 8c2c4273
       rows:
         - 'w.deutschland-chronik [Jan. 15–21, 1963]: ?'
         - 'w.khrushchev-dva-tsveta-vremeni II, 774: 2'
+        - 'w.aapd-1963 no. 29, 94 n.7: 3'
     tags: [polity:ddr, name:ulbricht-walter, name:gomulka-wladyslaw]
-    conflict:
-      - field: c
-        ours: The Sixth Congress of the SED declares the "comprehensive building of socialism" the chief task and the transition from capitalism to socialism complete. Ulbricht calls for an economic reform, from which the New Economic System of Planning and Direction follows. The Congress adopts, unanimously, a party program, the first since the "Principles and Aims" of the Unity Congress of 1946, and a new statute. Khrushchev assures the East German leadership of full Soviet support and calls on the Chinese party to end the polemic.
-        theirs: The Sixth Congress of the SED declares the "comprehensive building of socialism" the chief task and the transition from capitalism to socialism complete. Ulbricht calls for an economic reform, from which the New Economic System of Planning and Direction follows. The Congress adopts, unanimously, a party program, the first since the "Principles and Aims" of the Unity Congress of 1946, and a new statute. Gomulka, the Polish party's First Secretary, attends.
-        base: The Sixth Congress of the SED declares the "comprehensive building of socialism" the chief task and the transition from capitalism to socialism complete. Ulbricht calls for an economic reform, from which the New Economic System of Planning and Direction follows. The Congress adopts, unanimously, a party program, the first since the "Principles and Aims" of the Unity Congress of 1946, and a new statute.
-        from: git merge lists/cal/196301.yaml
-      - field: cuts
-        ours:
-          -
-            - 405
-            - '1'
-          -
-            - 525
-            - '2'
-        theirs:
-          -
-            - 405
-            - '1'
-          -
-            - 459
-            - '2'
-        base: null
-        from: git merge lists/cal/196301.yaml
-      - field: src
-        ours:
-          c: 91ebce93
-          rows:
-            - 'w.deutschland-chronik [Jan. 15–21, 1963]: ?'
-            - 'w.khrushchev-dva-tsveta-vremeni II, 774: 2'
-        theirs:
-          c: 945b40d9
-          rows:
-            - 'w.deutschland-chronik [Jan. 15–21, 1963]: ?'
-            - 'w.aapd-1963 no. 29, 94 n.7: 2'
-        base: null
-        from: git merge lists/cal/196301.yaml
   - id: cal.1963-01-15.west-germany
     when: Jan. 15
     date: '1963-01-15'
