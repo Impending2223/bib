@@ -53,7 +53,8 @@ STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a b
     totals, a row a subject (requests, approved, the percentage to a tenth), counted from the list, each subject a link
     to its place in it; then the list, open, a row a request under its subject, the message that asked it beneath. A circle for
     favorable action, a cross for unfavorable (the owner, Dec. 23, 2026: "circles 〇 and crosses rather than
-    checkmarks"), drawn as shapes: 〤, the mate of 〇 in Unicode, is brushed, and × is small beside it.
+    checkmarks"; then "use ╳."): ◯ (U+25EF) and ╳ (U+2573), of one size and weight in Noto Sans JP, whose two
+    glyphs the style carries (SIL Open Font License), so that they look the same on every device and copy as text.
 """
 import os
 import re
@@ -81,7 +82,8 @@ STYLE_BLOCK = """<style id="bxstyle">
 .bl .bxp tbody tr.bxsub th{text-align:left;font-size:.84rem;font-weight:700;color:var(--ink);padding:1rem 0 .3rem}
 .bl .bxp tbody tr.bxund th{text-align:left;font-weight:600;color:var(--muted);padding:.5rem 0 .2rem}
 .bl .bxi{color:var(--muted)}
-.bl .bxm{width:.95em;height:.95em;vertical-align:-.12em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+@font-face{font-family:"bx marks";src:url(data:font/woff2;base64,d09GMgABAAAAAAPcABIAAAAAB7wAAAN7AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeGx4cQAZgP1NUQVQuAEQRCAqCGIF6CwoAATYCJAMOBCAFhGoHIAwHFyQYChtWBsgEHv7teu+bN7uO/DEfYGDOygFR8vS/zEkl9d7dCdj9LsTcc++4JZBP4a80G9c1x6JJHMja1oviTOKMUpBdC/QjjQg+FMEN+8k7qFgnTJqxgHbv1nUxSoPr/FFKQ3oiTHtUT+i0x/QNCUqxknJkdTmF7CCvwFHcA+k9WrlgC1LeIoFKZtmekZ3VlApDcA6lP2i0gjCPIOUkshfNy4Aa9gY8YW9gQ9jnT65LxhMECSc55ICZ1WVHHcRsmmOxDd5RjFoTcSWvVFBKs0N996vyhTiDBZRjyhJGMz2QEatoFBMjikvBVGlI7q98O6K3pB6YvTF2wrjZjEEr+SBT5hGqTT0itDVWYdugO1953R6t94L2FWJ/ryUHZXMwtEEkbgUJpyLOcNobZ4NUQH+G7eFUqRfcduzVaa1kfcmHdcujjPn+xekX47LmKoEwTXrt0ord4EzRbiNgK9FC+s8VVUope/fvv9DWxxoJ9vT7bVt6BQLW4NaAzymCAeHyB134/Gzfk06nncey2azYaxiG63gmkwkcS6fT7MlkMq7jhmGIvdls1ru5W+s+nTPy7I6Vd0eebay4v3zHyLMr7zaOPMuIO1sMwzBycgzDMHJyvJ9ihL5jzeSuPXu6Jq9Z0zV5z57JXWuyP/R47rKL4zZvHndx2bJxFzdvvjhuGaXY/X1QhPVy7peDq3uN+GaXsptK8epSYX5w6O1B74S/A/90u1K2m0TrmTI9vlSP/H8Hrit/B/577kqdJ2vSY6R9vIOxsLApryp2Fsw40nQ5WHeHRtXBeC+KFYlYMFhMECv0FK1iyRi+0z9S+wBiCxF8YivFjBH1pBm3WYi/f2wxfsIECbHBKd5Aik7q+H3r8bKOMCk2MFCrkXg2Ri1J1hGkjtlMYgazSLIB785HJ8F6pjGHGubhJ8hGYuisYxF+ge77epIEGo3UUk89zdQwhUaGExoBvU2wSeA1FNfSQAPtSMbRiTI0QXUAP1vwa9CC/lZaaKWeppXoNQE1gUgbM/v6xzKBccxm+G5GZCaaEcpprFgj1IOeh46gUWjXGIuPJJ49TCs/ddxs+WvRm7H2XI7HqaOCajQ2E74rdk+4/myTm/Dj43HSCXI2pGehEx99XxnzSbKRdXgBZYxGvjmjuZ8eZz66IsyDl9STiN6Ir//dz1totv5bPvLJgoAJWaUuBAAAAA==) format("woff2")}
+.bl .bxm{font-family:"bx marks","Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;font-weight:400}
 @media (max-width:600px){.bl .bxt td.bxb,.bl .bxt th:first-child{position:sticky;left:0;background:var(--bg);width:7.2rem;min-width:7.2rem;max-width:7.2rem}
 .bl .bxp td.bxa{width:1.5rem}.bl .bxp td.bxq{min-width:7.6rem}.bl .bxp td.bxa,.bl .bxp th+th,.bl .bxp tr+tr th{padding-left:.15rem;padding-right:.15rem}}
 </style>"""
@@ -141,13 +143,13 @@ def _chamber(steps, year):
     return f'<td class="bxs">{_step(a, year)}</td><td>{_step(b, year)}</td>'
 
 
-def _mark(shape, name):
-    """A circle or a cross, drawn, so that no typeface restyles it (STYLE 6)."""
-    return (f'<svg class="bxm" viewBox="0 0 20 20" role="img" aria-label="{name}">{shape}</svg>')
+def _mark(ch, name):
+    """◯ or ╳, in the two glyphs of Noto Sans JP that the style carries, so that no device's font redraws them (STYLE 6)."""
+    return f'<span class="bxm" role="img" aria-label="{name}">{ch}</span>'
 
 
-CIRCLE = _mark('<circle cx="10" cy="10" r="7.6"/>', "favorable action")
-CROSS = _mark('<path d="M4 4L16 16M16 4L4 16"/>', "unfavorable action")
+CIRCLE = _mark("◯", "favorable action")
+CROSS = _mark("╳", "unfavorable action")
 ACTS = {"y": (CIRCLE, "favorable action"), "x": (CROSS, "unfavorable action"), "h": ("H", "hearings held or under way"),
         "#": ("#", "inaction would be favorable"), ".": ("", "")}
 

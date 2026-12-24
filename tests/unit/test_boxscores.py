@@ -64,7 +64,7 @@ def test_a_presidents_requests_line_by_line(monkeypatch):
     assert "Agriculture</a></td><td>2</td><td>1</td><td>50.0</td>" in h          # counted from the list
     assert '<tr class="bxsum"><td>All</td><td>3</td><td>1</td><td>33.3</td>' in h
     assert 'Farm message, <a href="#cal.a">Feb.&nbsp;9</a>' in h and "Sent Jan. 20, 1959" in h
-    assert h.count("<circle") == 6 and h.count("<path") == 5 and "✓" not in h      # five and four, and the key's own
+    assert h.count("◯") == 6 and h.count("╳") == 5 and "✓" not in h      # five and four, and the key's own
     assert "Extend the Sugar Act*" in h and "Treaties" in h
     assert boxscores.title(k) == "Eisenhower’s requests of 1960: CQ’s box score"
 
