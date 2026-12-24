@@ -4911,7 +4911,7 @@ Undated in the book, for another source:
 
 ### National
 
-- Defense: the Bissell task force report, "Elements of U.S. Strategy To Deal with 'Wars of National Liberation'" (FRUS 1961–63, VIII, supplement), and the Special Group's memorandum on it, not found. cal.1961-12-08.defense.
+- Defense: the Special Group's memorandum on the Bissell task force report (printed, FRUS 1961–63, VII–IX supp., doc. 249), not found. cal.1961-12-08.defense.
 - Defense: McNamara to Kennedy, Dec. 7, and Kaysen's second memorandum of Dec. 9 on the fiscal 1963 budget (Kennedy Library, NSF). cal.1961-12.defense.
 - Intelligence: the marked attachment to Rusk's memorandum on covert funding of private organizations, not printed (XXV, doc. 94); what U. Alexis Johnson did with it.
 - Law of the sea: FRUS 1961–63, XXV, docs. 490, 494 and 496.
@@ -4920,8 +4920,15 @@ Undated in the book, for another source:
 
 - West New Guinea: the meetings at State of Dec. 8, of which no other record was found (XXIII, doc. 207 n.3).
 - Katanga: the enclosure with the Defense Department's views on U.N. operations (XX, doc. 153 n.4).
+- Berlin: Adenauer, *Erinnerungen, 1959–1963*, 118–133, on the Dec. 9, 1961 talk with de Gaulle and the communiqué (FRUS 1961–63, XIV, doc. 235 n.2). cal.1961-12-09.west-germany.
+- Berlin: *The New York Times*, Dec. 12, 1961, on Menshikov's speech (XIV, doc. 236 n.3). cal.1961-12-11.berlin-and-vienna.
+- Congo: *Public Papers of the Secretaries-General*, VI, 57–59, U Thant's statement of Dec. 10, 1961 (XX, doc. 154 n.3). cal.1961-12-10.congo.
+- Congo: *Department of State Bulletin*, Jan. 1, 1962, 12–13, Ball's briefing statement of Dec. 13 (XX, doc. 156 n.5). cal.1961-12-13.congo.
+- State: records of the Tuesday planning lunches, Bundy Files, Lot 85 D 240 (XXIII, doc. 212 n.1). cal.1961.transition-and-staff-4.
+- Ball Papers, Kennedy Library, telephone conversations of Oct. 2, Nov. 22 and Dec. 11, 1961. cal.1961-10-02.trade, cal.1961-11-22.trade, cal.1961-12-11.laos-3.
 
 ### Names
 
 - Santos, Aytona, Cruz, Nable and Press reports' Rodriguez and Romualdez are named by surname only (FRUS 1961-63, XXIII, doc. 362; cal.1961-12-09.philippines, -3, -4): their given names from a source of the span.
 - The U.S. Ambassador at the Malacanang farewell dinner of Dec. 7 is not named (cal.1961-12-07.philippines-4).
+- "Professor Schilling", Berlin's Senator for Economics after Hertz (XIV, doc. 237), probably Karl Schiller; not verified. cal.1961-12-12.berlin-and-vienna-13.
