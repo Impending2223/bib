@@ -4244,12 +4244,13 @@ entries:
     when: Sept. 19
     date: '1962-09-19'
     thread: middle-east-iran-arms
-    c: The Shah accepts a five-year military program, two patrol frigates added, ceiling $330 million, the equipment conditioned on cutting his forces to 160,000 in two or three years.
-    n: '[FRUS 1964–68, XXII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v22/d2) (n.2, the program as accepted; the Shah on Jan. 7, 1964, finds it inadequate). [[w.poole-joint-chiefs-of-staff]], 246. Names: Pahlavi.'
+    c: The Shah accepts a five-year military program, two patrol frigates added, ceiling $330 million, the equipment conditioned on cutting his forces to 160,000 in two or three years.{1} The two governments sign a Memorandum of Understanding on military assistance, for FY 1962–66.{2}
+    n: '[FRUS 1964–68, XXII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v22/d171) (para. 2, as cited in the 1966 amendment). [FRUS 1964–68, XXII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v22/d2) (n.2, the program as accepted; the Shah on Jan. 7, 1964, finds it inadequate). [[w.poole-joint-chiefs-of-staff]], 246. Names: Pahlavi.'
     src:
-      c: 075ee1fd
+      c: 4a448b43
       rows:
-        - 'w.poole-joint-chiefs-of-staff 246: all'
+        - 'w.poole-joint-chiefs-of-staff 246: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v22/d171: 2'
     tags: [name:pahlavi-mohammed-reza]
   - id: cal.1962-09-19.school-aid
     when: Sept. 19
@@ -6121,14 +6122,18 @@ entries:
     place: sanaa
     thread: middle-east-yemen
     also: [egypt]
-    c: Sanaa.{1} Army officers under Sallal shell the palace and proclaim the Yemen Arab Republic. Badr, Imam since his father's death a week before, escapes to the north. Egyptian troops from early October; Saudi Arabia and Jordan back the royalists. Washington withholds recognition.{2}
-    n: 'FRUS 1961–63, XVIII, docs. [58](https://history.state.gov/historicaldocuments/frus1961-63v18/d58), [59](https://history.state.gov/historicaldocuments/frus1961-63v18/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v18/d60). [[w.poole-joint-chiefs-of-staff]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (dates a rising fomented by Egypt Sept. 27). Check: the 1986 chronology of the *Lettres, notes et carnets* dates the Yemeni rising Sept. 27. To check: [[w.schmidt-yemen]]; [[w.kerr-arab-cold-war]]; [[w.badeau-middle-east-remembered]]; [[w.gerges-superpowers-and-the-middle]]; [[w.bass-support-any-friend]]; [[w.jones-britain-and-the-yemen]]; [[w.ferris-nassers-gamble]]; [[w.orkaby-beyond-the-arab-cold]]. Names: Sallal, al-Badr.'
+    c: Sanaa.{1} Army officers under Sallal shell the palace and proclaim the Yemen Arab Republic.{3} Badr, Imam since his father's death a week before, escapes to the north. Egyptian troops from early October; Saudi Arabia and Jordan back the royalists. Washington withholds recognition.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[FRUS 1964–68, XXI, doc. 270](https://history.state.gov/historicaldocuments/frus1964-68v21/d270) (the revolution, September 1962). FRUS 1961–63, XVIII, docs. [58](https://history.state.gov/historicaldocuments/frus1961-63v18/d58), [59](https://history.state.gov/historicaldocuments/frus1961-63v18/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v18/d60). [[w.poole-joint-chiefs-of-staff]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (dates a rising fomented by Egypt Sept. 27). Check: the 1986 chronology of the *Lettres, notes et carnets* dates the Yemeni rising Sept. 27. To check: [[w.schmidt-yemen]]; [[w.kerr-arab-cold-war]]; [[w.badeau-middle-east-remembered]]; [[w.gerges-superpowers-and-the-middle]]; [[w.bass-support-any-friend]]; [[w.jones-britain-and-the-yemen]]; [[w.ferris-nassers-gamble]]; [[w.orkaby-beyond-the-arab-cold]]. Names: Sallal, al-Badr.'
     src:
       c: a2932dfe
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d58: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d58: 1, 3, 4'
         - 'w.poole-joint-chiefs-of-staff 242: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 419: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d270: 3'
     tags: [name:sallal-abdullah-al, name:al-badr-mohammed, a:place:sanaa, a:polity:ye, a:polity:sa, a:polity:jo]
     short: the Yemen revolution and the Egyptian army
   - id: cal.1962-09-26.middle-east-johnson-plan
@@ -6930,6 +6935,20 @@ entries:
     c: The board of the Moscow branch of the RSFSR Writers' Union meets in plenum on the work of young writers.
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 379 n.14. Check: the place.'
     tags: [polity:ussr]
+  - id: cal.1962-09-28.trade
+    when: Sept. 28
+    date: '1962-09-28'
+    place: washington
+    thread: trade
+    c: 'Executive Order 11052, on cotton textiles and cotton textile products: the President''s Cabinet Textile Advisory Committee supervises the administration of the Long-Term Arrangement and advises the President on textile problems.'
+    n: '[FRUS 1964–68, IX, doc. 323](https://history.state.gov/historicaldocuments/frus1964-68v09/d323) (text and n.3). Made public: FRUS 1964–68, IX (1997). To check: Executive Order 11052, Sept. 28, 1962, Federal Register, vol. 27, p. 9691 (cited by FRUS 1964–68, IX, doc. 323 n.3). Check: the place.'
+  - id: cal.1962-09-28.trade-2
+    when: Sept. 28
+    date: '1962-09-28'
+    place: new-york-city
+    thread: trade
+    c: The International Coffee Agreement, 1962, is signed at New York.
+    n: 'Note to the letter from Katzenbach to Goldberg, [FRUS 1964–68, IX, doc. 341](https://history.state.gov/historicaldocuments/frus1964-68v09/d341) (n.3). To check: 14 UST 1911; FRUS 1961–63, IX, 807–808 (cited by FRUS 1964–68, IX, doc. 341 n.3).'
   - id: cal.1962-09-28.japan
     when: Sept. 28
     date: '1962-09-28'

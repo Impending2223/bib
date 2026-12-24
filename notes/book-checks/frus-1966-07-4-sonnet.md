@@ -21,7 +21,8 @@ No document of the list was cited in the calendar. Entries in the tree or pendin
 
 - Folded into pending lists' entries (ops that wait in `inbox/deferred.yaml` until they land): the DAC meeting (doc. 123) into `cal.1966-07-20.foreign-aid-4` and the communiqué into `cal.1966-07-21.foreign-aid-2` (frus-1966-07-5); the June 13 draft into `cal.1966-06-13.foreign-aid` (frus-1966-06-3); Le Van Truong's naming himself (doc. 179 n.3) into `cal.1966-07-27.vietnam-diplomacy-4` (frus-1966-07-6).
 - Split for length: `cal.1966-07-17.vietnam-diplomacy-4`, `cal.1966-07-19.soviet-union-4`. The Israel-Syria entries of July 13 to Aug. 3 moved to `syria`.
-- Held keys in place of new rows: Sanjines, Morris, Rufus Z. Smith, Beaulne, Wriggins.
+- Held keys in place of new rows: Sanjines, Morris, Rufus Z. Smith, Beaulne, Wriggins (the Smith and Beaulne rows stay while waiting patches of 11-1 and 11-5 tag them).
+- Merged Dec. 23, 2026: 34 duplicate flags, each two units, kept; Hallstein's entry renumbered `cal.1966-07-24.european-community-2`.
 
 ## Passed over (C31), with C10 grounds
 

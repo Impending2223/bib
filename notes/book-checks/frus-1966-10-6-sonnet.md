@@ -34,6 +34,10 @@ Transmission lines (repeats, "passed to the White House", copies sent) are not u
 
 IV, docs. 283-285; XXVII, docs. 197 and 335; XXX, doc. 194; XXXII, doc. 185; XXXIV, doc. 192; XI, docs. 163-164; and XVIII, doc. 330, which the first check had not printed again whole, were each printed again whole with their footnotes beside the lines. 14 entries mended and 3 added. Willie Morris is identified from XXXIV, doc. 193, the record of the Nov. 3 talks, and tagged with the key `morris-willie` (FRUS's lists give him as First Secretary of the British Embassy, 1955-60).
 
+## Merger
+
+Long lines split by C7 (second parts: Oct. 23 Thanom and Westmoreland, Oct. 24 Bross, Oct. 25 Consortium background, Bunker and Bosch, Korea, Taiwan, Oct. 26 McNaughton, Oct. 27 Soviet forces, Green, Haiti, the British paper, Oct. 28 Arab circular, Oct. 29 Martin's account); matter in notes moved into lines. Told and added: McConaughy's Oct. 12 telegram (XXX, doc. 193 par. 3C, n.3); State to Meyer, Oct. 24 (XXXIV, doc. 192 n.3); Hare's Oct. 27 memorandum (n.2, in the Rostow line).
+
 ## Leads
 
 ### Thailand

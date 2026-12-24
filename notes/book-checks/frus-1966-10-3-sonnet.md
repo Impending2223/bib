@@ -22,7 +22,7 @@ Made by going through each document and its footnotes against the entries writte
 
 ## Merger (Dec. 23, 2026)
 
-Notes' matter moved into the lines and long ones split (C7, C9, C20). Told on entries of list 1966-09-4 instead of new ones: the joint memorandum of XXVII, doc. 329 (words, name, thread and Check on `cal.1966-10-13.thailand`) and Johnson's June 1964 letter (cite on `cal.1964-06.thailand`). Owen's memorandum dated from `cal.1966-09-27.defense-abm` (list 1966-09-6).
+Notes' matter moved into the lines and long ones split (C7, C9, C20). Told on entries of list 1966-09-4 instead of new ones: the joint memorandum of XXVII, doc. 329 (words, name, thread and Check on `cal.1966-10-13.thailand`) and Johnson's June 1964 letter (cite on `cal.1964-06.thailand`). At the merge: the Saqqaf row keyed to `saqqaf-sayyid-omar`; the 34 duplicate flags compared pair by pair, all distinct. Owen's memorandum dated from `cal.1966-09-27.defense-abm` (list 1966-09-6).
 
 ## Leads
 

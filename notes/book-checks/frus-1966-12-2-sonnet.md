@@ -8,9 +8,17 @@ Cites held up (C29): none of these documents was cited in the tree before this p
 
 Added to lines already in: cal.1966-12-01.vietnam (Lewandowski's ten points, IV, doc. 331); cal.1966-11-11.foreign-aid (the statement regrets the Findley amendment, XVII, doc. 181 n.4); cal.1966-03-18.soviet-union (Rusk to Dobrynin on ABMs, XI, doc. 168). Check: cal.1966-03-18.testing (doc. 168 puts the Foster conversation on Mar. 17).
 
+## Merger's preparation (Dec. 23)
+
+Folded into waiting patches' ids: the Nov. 14 talk into 11-3's cal.1966-11-14.soviet-union-2 and -3, the Dec. 6 letter into cal.1966-12-06.soviet-union-5 (parts: cal.1966-12-06.vietnam-diplomacy, -2, -3, -4), the lunch as a part of 11-4's cal.1966-12-06.testing, the Cabinet Committee sitting into 12-1's cal.1966-12-05.economy, Rusk's departure into 12-1's cal.1966-12-04.europe-and-the-alliance.
+
+After those are merged: cal.1966-12-06.soviet-union-5's "To check: IV, doc. 330" and "Check: the place" are settled by doc. 330 (printed Washington), by an edit with its base.
+
+People rows to take out: ernest-k-lindley (ernest-lindley holds him).
+
 ## Passed over
 
-- The telegrams' and memoranda's drafting, clearance, approval, repeat and receipt lines, where not told in the entry: C10, covering apparatus of the documents entered (XXVII, doc. 82 n.1, approval Dec. 22; XIII, doc. 223 n.1; IX, doc. 183 n.1; and the like).
+- The telegrams' and memoranda's drafting, clearance, approval, repeat and receipt lines, where not told in the entry: C10, covering apparatus of the documents entered (XXVII, doc. 82 n.1, approval Dec. 22, XIII, doc. 223 n.1, IX, doc. 183 n.1, and the like).
 - XXXIV, doc. 158 n.3, Dec. 19: telegram 105317 transmitting the Dec. 1 conversation to Moscow: C10, a transmittal of the act entered as cal.1966-12-01.soviet-union-4.
 
 ## Leads
