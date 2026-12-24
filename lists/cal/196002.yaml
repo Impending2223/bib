@@ -3841,8 +3841,16 @@ entries:
     also: [welfare]
     follows: cal.1960-02-03.latin-america-panama-2
     part_of: cal.1960-02-03.defense
-    c: 'Eisenhower: a quarter-percent rise in Social Security taxes for more care of the aged is under consideration; the Administration has concluded nothing.'
-    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 204. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
+    c: 'Eisenhower: a quarter-percent rise in Social Security taxes for more care of the aged is under consideration;{2} the Administration has concluded nothing.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 204. [[w.cq-weekly-report]], May 6, 1960, 793. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
+    src:
+      c: 7c5334c1
+      rows:
+        - 'w.cq-weekly-report Feb. 5, 1960, 204: 2, 3'
+        - 'w.cq-weekly-report May 6, 1960, 793: 2'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-02-03.berlin-and-vienna-3
     when: Feb. 3
@@ -5594,7 +5602,12 @@ entries:
     place: washington
     thread: farm
     c: The House Agriculture Committee unanimously reports HR 9331 (H Rept 1245), raising the authorized expenditures for the school milk program, with amendments.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 245. The House passed the bill Feb. 8.'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 245. The House passed the bill Feb. 8. [[w.cq-weekly-report]], May 6, 1960, 812.'
+    src:
+      c: a3b993d2
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 245: all'
+        - 'w.cq-weekly-report May 6, 1960, 812: date'
   - id: cal.1960-02-04.economy-4
     when: Feb. 4
     date: '1960-02-04'
@@ -8897,13 +8910,14 @@ entries:
     follows:
       - cal.1960-02-04.farm-3
     c: The House passes by voice vote H.R. 9331, raising school milk authority to $85 million for fiscal 1960 and $85 million from CCC funds for 1961, with up to $15 million direct appropriation; without it the schools' reimbursement would fall a half cent a half-pint on Mar. 1.{1} The House version does not extend the program past June 30, 1961.{2} The House version makes no permanent program, which Agriculture does not favor.{3}
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 245. [[w.cq-weekly-report]], Feb. 26, 1960, 326. [[w.cq-weekly-report]], Apr. 1, 1960, 559. The order: after [[cal.1960-02-04.farm-3]], [[w.cq-weekly-report]], Feb. 12, 1960, 245 (reported Feb. 4, passed Feb. 8). Check: CQ, Feb. 26, 1960, 326, gives April 1, not Mar. 1, for the cut in reimbursement. Names: Johnson.'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 245. [[w.cq-weekly-report]], Feb. 26, 1960, 326. [[w.cq-weekly-report]], Apr. 1, 1960, 559. [[w.cq-weekly-report]], May 6, 1960, 812. The order: after [[cal.1960-02-04.farm-3]], [[w.cq-weekly-report]], Feb. 12, 1960, 245 (reported Feb. 4, passed Feb. 8). Check: CQ, Feb. 26, 1960, 326, gives April 1, not Mar. 1, for the cut in reimbursement. Names: Johnson.'
     src:
       c: 1406d761
       rows:
         - 'w.cq-weekly-report Feb. 12, 1960, 245: 1'
         - 'w.cq-weekly-report Feb. 26, 1960, 326: 2, date'
         - 'w.cq-weekly-report Apr. 1, 1960, 559: 3, date'
+        - 'w.cq-weekly-report May 6, 1960, 812: date'
     tags: [name:johnson-lester-r]
   - id: cal.1960-02-08.congress-3
     when: Feb. 8–9
@@ -18211,12 +18225,13 @@ entries:
     thread: farm
     also: [congress, school-aid]
     c: 'Senate Agriculture reports H.R. 9331 amended (S. Rept. 1095), raising school milk authority for fiscal 1960 by $4 million to $85 million, $95 million from 1961, and making the program permanent; the House version, passed Feb. 8, stops June 30, 1961. Demand had Agriculture set to cut school reimbursements by half a cent a half-pint on Apr. 1 without more money; it does not object to more funds but does not favor permanence.{1} CQ: without it the CCC, under an $81 million limit, would cut reimbursements a half cent a half-pint on May 1.{2}'
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 326. [[w.cq-weekly-report]], Apr. 1, 1960, 559. Check: CQ, Apr. 1, 1960, 559, gives May 1 for the cut; CQ, Feb. 26, 1960, 326, Apr. 1.'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 326. [[w.cq-weekly-report]], Apr. 1, 1960, 559. [[w.cq-weekly-report]], May 6, 1960, 812. Check: CQ, Apr. 1, 1960, 559, gives May 1 for the cut; CQ, Feb. 26, 1960, 326, Apr. 1.'
     src:
       c: 1c9f6133
       rows:
         - 'w.cq-weekly-report Feb. 26, 1960, 326: 1'
         - 'w.cq-weekly-report Apr. 1, 1960, 559: 2, date'
+        - 'w.cq-weekly-report May 6, 1960, 812: date'
   - id: cal.1960-02-18.canada
     when: Feb. 18
     date: '1960-02-18'
@@ -18283,12 +18298,13 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 321. [[w.cq-weekly-report]], Apr. 22, 1960, 681. To check: [[w.hamm-rebel-and-a-cause]]; [[w.brown-public-justice-private-mercy]]; [[w.rarick-california-rising]]; [[w.banner-death-penalty]]; [[w.mandery-wild-justice]]. Names: Brown, Chessman.'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 321. [[w.cq-weekly-report]], Apr. 22, 1960, 681. [[w.cq-weekly-report]], May 6, 1960, 792. To check: [[w.hamm-rebel-and-a-cause]]; [[w.brown-public-justice-private-mercy]]; [[w.rarick-california-rising]]; [[w.banner-death-penalty]]; [[w.mandery-wild-justice]]. Names: Brown, Chessman.'
     src:
       c: 5cc5c3c6
       rows:
         - 'w.cq-weekly-report Feb. 26, 1960, 321: 2, date'
         - 'w.cq-weekly-report Apr. 22, 1960, 681: 3'
+        - 'w.cq-weekly-report May 6, 1960, 792: date'
     tags: [state:ca, name:brown-edmund-g, name:chessman-caryl, a:place:san-quentin]
     short: Chessman's reprieve and execution
   - id: cal.1960-02-19.vietnam-hanoi
@@ -21713,6 +21729,14 @@ entries:
     c: Williams's House transportation and aeronautics subcommittee opens hearings on the abatement of airplane noise, to continue at intervals.
     n: '[[w.cq-weekly-report]], Apr. 22, 1960, 677. Names: Williams.'
     tags: [name:williams-john-b]
+  - id: cal.1960-02-23.american-indians
+    when: Feb. 23
+    date: '1960-02-23'
+    place: washington
+    thread: american-indians
+    also: [congress]
+    c: Senate Interior reports S. 2804, land to the Keweenaw Bay Indians, and S. 2877, on Muckleshoot tribal property.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 812.'
   - id: cal.1960-02-24.vietnam-hanoi
     when: Feb. 24
     date: '1960-02-24'

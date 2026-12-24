@@ -575,6 +575,8 @@ CQ Weekly Report, 1968-06-07:
 - New York's session laws of 1961 for the public authorities' bills (`cal.1961-04.states-and-cities`, Check). (Those of 1967 and 1965 are above, under Smith's earlier runs.)
 - Lefkowitz's nomination for mayor, 1961 (Smith 360, undated).
 - Wilm's resignation as conservation commissioner (Smith 389, undated).
+- St. Paul's mayoral election of 1960 (`cal.1960-05-06.mayors`; CQ, May 6, 1960, 792): the day and the vote, from the city's or county's canvass or the St. Paul papers.
+- Maryland's May 17, 1960 primary (`cal.1960-05-06.elections-1960-primaries-5`): the returns, from the State's canvass.
 
 ## National
 

@@ -980,13 +980,44 @@ ops:
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      c: 'South Dakota''s June 7 primaries: the Humphrey slate, entered before his May 11 withdrawal, is unopposed for Democratic delegates; an unpledged Republican slate, expected to back Nixon, is alone. Herseth (D) is unopposed for Governor and speaker of the house Archie Gubbrud is the Republican candidate; Mundt is unopposed for the Senate, and McGovern leaves the 1st District to oppose him.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Humphrey, Nixon, Herseth, Gubbrud, Mundt, McGovern. Check: the day.'
+      also:
+      - congress
+      - governors
+      c: 'South Dakota''s June 7 presidential, gubernatorial and congressional primaries: the Humphrey slate, entered before his May 11 withdrawal, is unopposed for Democratic delegates; an unpledged Republican slate, expected to back Nixon, is alone.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Humphrey, Nixon. Check: the day.'
       tags:
       - name:humphrey-hubert-h
       - name:nixon-richard-m
+      - state:sd
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.governors-3
+      when: By May 27
+      date: '1960-05-27'
+      thread: governors
+      also:
+      - elections-1960-primaries
+      part_of: cal.1960-05-27.elections-1960-primaries
+      c: 'South Dakota Governor: Ralph Herseth (D) is unopposed for renomination; the Republican candidate will be speaker of the house Archie Gubbrud of Alcester.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Herseth, Gubbrud. Check: the day.'
+      tags:
       - name:herseth-ralph
       - name:gubbrud-archie
+      - state:sd
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-11
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: &id001
+      - congress
+      part_of: cal.1960-05-27.elections-1960-primaries
+      c: 'South Dakota Senate: Karl Mundt (R) is unopposed for renomination; Rep. George McGovern (D), leaving his 1st District seat to run against him, has no primary opposition.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Mundt, McGovern. Check: the day.'
+      tags:
       - name:mundt-karl-e
       - name:mcgovern-george
       - state:sd
@@ -997,33 +1028,45 @@ ops:
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'South Dakota''s House primaries: in the 1st, Ray Fitzgerald, state secretary of agriculture, is favored over state Senator Robert Chamberlain for the Democratic nomination; polls put Ben Reifel, an Indian Service career man, half Sioux, ahead of Raymond Dana and Dan Stuelpnagel for the Republican; the seat was Republican until 1956. In the 2nd, E. Y. Berry (R) and W. H. Raff (D), a School of Mines professor, are unopposed.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Fitzgerald, Chamberlain, Reifel, Dana, Stuelpnagel, Berry, Raff. Check: the day.'
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries
+      c: 'South Dakota 1st District: Ray Fitzgerald, state secretary of agriculture, is favored over state Senator Robert Chamberlain for the Democratic nomination; polls put Ben Reifel, an Indian Service career man with a doctorate in administration, half Sioux, ahead for the Republican, against state legislator Raymond Dana and Dan Stuelpnagel, former mayor of Yankton. The seat was traditionally Republican until 1956.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Fitzgerald, Chamberlain, Reifel, Dana, Stuelpnagel. Check: the day.'
       tags:
       - name:ray-fitzgerald
       - name:robert-chamberlain
       - name:reifel-benjamin
       - name:raymond-e-dana
       - name:dan-stuelpnagel
+      - state:sd
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-12
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries
+      c: 'South Dakota 2nd District: E. Y. Berry (R) and W. H. Raff (D), a professor at the School of Mines, are unopposed.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 926. Names: Berry, Raff. Check: the day.'
+      tags:
       - name:berry-ellis-y
       - name:w-h-raff
       - state:sd
       - ok:fields-place
 - add:
     entry:
-      id: cal.1960-05-08.elections-1960-primaries-4
-      when: May 8
-      date: '1960-05-08'
+      id: cal.1960-05-27.elections-1960-primaries-13
+      when: By May 27
+      date: '1960-05-27'
       thread: elections-1960-primaries
       also:
       - congress
-      c: Senator James Murray, retiring, endorses ex-Gov. John Bonner for the Democratic Senate nomination in Montana.
-      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Murray, Bonner.'
+      - governors
+      c: 'Montana''s June 7 primaries for the Senate, Governor and the House: interest centers on the heated Democratic Senate contest.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Check: the day.'
       tags:
-      - name:james-e-murray
-      - name:john-w-bonner
       - state:mt
       - ok:fields-place
 - add:
@@ -1032,11 +1075,12 @@ ops:
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'Montana''s June 7 Senate primaries: Metcalf, LeRoy Anderson, Bonner and John Mahan, a former national commander of the VFW, contest the Democratic nomination; most observers see Metcalf and Bonner very close, the other two slightly behind. State representative Sumner Gerard leads six Republicans, seriously challenged by Wayne Montgomery, a Lima rancher; the others are Fred Martin, Orvin Fjare, L. A. Wilson and James Morrow.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Metcalf, Anderson, Bonner, Mahan, Gerard, Montgomery, Martin, Fjare, Wilson, Morrow. Check: the day.'
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-13
+      c: 'Montana Senate: for the retiring James Murray''s seat, Representatives Lee Metcalf and LeRoy Anderson, ex-Gov. John Bonner and John Mahan, a former national commander of the VFW, contest the Democratic nomination; most observers see Metcalf and Bonner very close, the other two slightly behind. State representative Sumner Gerard is favored among six Republicans, seriously challenged by Wayne Montgomery, a Lima rancher; the others are Fred Martin, Orvin Fjare, L. A. Wilson and James Morrow.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Murray, Metcalf, Anderson, Bonner, Mahan, Gerard, Montgomery, Martin, Fjare, Wilson, Morrow. Check: the day.'
       tags:
+      - name:james-e-murray
       - name:metcalf-lee-w
       - name:leroy-h-anderson
       - name:john-w-bonner
@@ -1057,7 +1101,8 @@ ops:
       thread: governors
       also:
       - elections-1960-primaries
-      c: 'Montana''s primaries for Governor: ex-Rep. Wesley D''Ewart, 70, is in a close race with Donald Nutter, former GOP state chairman; among Democrats Jack Toole is thought the front runner, Lt. Gov. Paul Cannon is reported gaining, and Mike Kuchera makes his 13th try for public office; John Nickey, Merrill Riddick and Willard Fraser also run.'
+      part_of: cal.1960-05-27.elections-1960-primaries-13
+      c: 'Montana Governor: ex-Rep. Wesley D''Ewart, 70, is in a close race with Donald Nutter, former GOP state chairman; among Democrats Jack Toole is thought the front runner, Lt. Gov. Paul Cannon is reported gaining, and Mike Kuchera makes his 13th try for public office; John Nickey, Merrill Riddick and Willard Fraser also run.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: D''Ewart, Nutter, Toole, Cannon, Kuchera, Nickey, Riddick, Fraser. Check: the day.'
       tags:
       - name:dewart-wesley-a
@@ -1076,11 +1121,12 @@ ops:
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'Montana''s House primaries: in the 1st, Arnold Olsen, a former state attorney general, is thought the likely Democratic winner over Milton Colvin, Maurice Hennessey and James Shea, and attorney George Sarsfield has a clear Republican edge over Eugene Corner and Tom Collins. In the 2nd, James Battin is unopposed for the Republicans; the leading Democrats are John Sheehy, thought the more liberal, and Leo Graybill Jr., the more conservative, with Norman Hauge, Dan O''Neill and Francis Arnett.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Olsen, Colvin, Hennessey, Shea, Sarsfield, Corner, Collins, Battin, Sheehy, Graybill, Hauge, O''Neill, Arnett. Check: the day.'
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-13
+      c: 'Montana 1st District, the seat Metcalf is leaving: Arnold Olsen, a former state attorney general, is thought the likely Democratic winner, though actively opposed by Professor Milton Colvin, county attorney Maurice Hennessey and James Shea, mayor of Walkerville; attorney George Sarsfield, with local organization support, has a clear Republican edge over Eugene Corner and Tom Collins.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Metcalf, Olsen, Colvin, Hennessey, Shea, Sarsfield, Corner, Collins. Check: the day.'
       tags:
+      - name:metcalf-lee-w
       - name:olsen-arnold
       - name:milton-colvin
       - name:maurice-f-hennessey
@@ -1088,6 +1134,21 @@ ops:
       - name:george-p-sarsfield
       - name:eugene-c-corner
       - name:tom-collins
+      - state:mt
+      - ok:fields-place
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-14
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-13
+      c: 'Montana 2nd District, Anderson''s seat: James Battin, a Billings attorney, is unopposed for the Republicans; the leading Democrats are John Sheehy, thought the more liberal, and Leo Graybill Jr., the more conservative, with Norman Hauge, Dan O''Neill and Francis Arnett also seeking the nomination.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Anderson, Battin, Sheehy, Graybill, Hauge, O''Neill, Arnett. Check: the day.'
+      tags:
+      - name:leroy-h-anderson
       - name:battin-james-f
       - name:john-c-sheehy
       - name:leo-graybill-jr
@@ -1096,16 +1157,27 @@ ops:
       - name:francis-j-arnett
       - state:mt
       - ok:fields-place
-      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-15
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      c: 'Idaho''s June 7 congressional primaries: the hottest contest is for the Democratic Senate nomination.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Check: the day.'
+      tags:
+      - state:id
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-05-27.elections-1960-primaries-5
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'Idaho''s June 7 primary: the hottest contest is for the Democratic Senate nomination against Dworshak, among state representative Gregg Potvin, ex-state chairman A. W. Brunt, Robert McLaughlin, Compton White and state representative Joseph Garry, a Coeur d''Alene Indian; no one is expected to pass 40 percent, which would force a June 28 runoff.'
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-15
+      c: 'Idaho Senate: to oppose Henry Dworshak (R), who is running again, state representative Gregg Potvin, ex-state chairman A. W. Brunt, Robert McLaughlin, a former Elmore County prosecutor, Compton White and state representative Joseph Garry, a Coeur d''Alene Indian, contest the Democratic nomination; no one is expected to pass 40 percent, which would force a June 28 runoff.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Dworshak, Potvin, Brunt, McLaughlin, White, Garry. Check: the day.'
       tags:
       - name:dworshak-henry-c
@@ -1122,18 +1194,47 @@ ops:
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'Idaho''s House primaries: Pfost is favored over Leslie McCarthy in the 1st, with Thomas Leupp unopposed for the Republicans; in the 2nd, Budge (R) and Ralph Harding (D) are unopposed.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Pfost, McCarthy, Leupp, Budge, Harding. Check: the day.'
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-15
+      c: 'Idaho 1st District: Gracie Pfost is favored over Leslie McCarthy for the Democratic nomination; Thomas Leupp is unopposed for the Republicans.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Pfost, McCarthy, Leupp. Check: the day.'
       tags:
       - name:pfost-gracie-b
       - name:leslie-t-mccarthy
       - name:thomas-a-leupp
+      - state:id
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-16
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-15
+      c: 'Idaho 2nd District: Hamer Budge (R) and Ralph Harding (D) are unopposed.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Budge, Harding. Check: the day.'
+      tags:
       - name:budge-hamer-h
       - name:harding-ralph-r
       - state:id
       - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-17
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      - governors
+      c: Iowa's June 6 primaries for Governor, the Senate and the House; Ben Jensen is the only incumbent Representative facing opposition.
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Jensen. Check: the day.'
+      tags:
+      - name:jensen-benton-f
+      - state:ia
+      - ok:fields-place
+      gloss: 'The record. CQ lists the candidates, Democrats and Republicans by district: 1st La Mar Foster, Walter J. Guenther; Fred Schwengel. 2nd Leonard G. Wolf; James E. Bromwell, Mark Buchheit. 3rd Edward J. Gallagher Jr., M. Douglas McMannes; H. R. Gross. 4th Ed Gilmour, Philip D. Horan, Frank J. Karpan; John H. Kyl. 5th Neal Smith; Floyd M. Burgeson, Albert M. Cloud. 6th Merwin Coad; Curtis G. Riehm. 7th Duane Orton, John P. Tinley; Ben F. Jensen, William H. Harbor. 8th Kenneth D. Livermore, Donald E. O''Brien; Charles B. Hoeven ([[w.cq-weekly-report]], May 27, 1960, 927).'
 - add:
     entry:
       id: cal.1960-05-27.governors-2
@@ -1142,7 +1243,8 @@ ops:
       thread: governors
       also:
       - elections-1960-primaries
-      c: 'Iowa''s June 6 primaries for Governor: Attorney General Norman Erbe and state Senator Jack Schroeder are close for the Republican nomination, ex-Lt. Gov. William Nicholas behind; Lt. Gov. Edward McManus is given a slight edge over Commerce Commissioner Harold Hughes for the Democratic.'
+      part_of: cal.1960-05-27.elections-1960-primaries-17
+      c: 'Iowa Governor: Attorney General Norman Erbe and state Senator Jack Schroeder are close for the Republican nomination, ex-Lt. Gov. William Nicholas behind; Lt. Gov. Edward McManus is given a slight edge over Commerce Commissioner Harold Hughes for the Democratic.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Erbe, Schroeder, Nicholas, McManus, Hughes. Check: the day.'
       tags:
       - name:erbe-norman-a
@@ -1160,7 +1262,8 @@ ops:
       thread: elections-1960-primaries
       also:
       - congress
-      c: 'Iowa''s Senate primaries: Thomas Martin is retiring; Gov. Loveless is unopposed for the Democratic nomination; state Senator Jack Miller, campaigning vigorously statewide, is favored among six Republicans, the others Kenneth Stringer, Rollo Bergeson, Dayton Countryman, Oliver Reeve and Ernest Seemann.'
+      part_of: cal.1960-05-27.elections-1960-primaries-17
+      c: 'Iowa Senate: Thomas Martin is retiring; Gov. Loveless is unopposed for the Democratic nomination; state Senator Jack Miller, campaigning vigorously statewide, is favored among six Republicans, the others Kenneth Stringer, Rollo Bergeson, Dayton Countryman, Oliver Reeve and Ernest Seemann.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Martin, Loveless, Miller, Stringer, Bergeson, Countryman, Reeve, Seemann. Check: the day.'
       tags:
       - name:thomas-e-martin
@@ -1175,38 +1278,171 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1960-05-27.elections-1960-primaries-8
+      id: cal.1960-05-27.elections-1960-primaries-18
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'Iowa''s House primaries: Jensen (7th) is the only incumbent opposed, favored over William Harbor; James Bromwell is favored in the 2nd, Democratic since 1958; Ed Gilmour in the 4th for another try against Kyl, who beat him in the December 1959 special; Dr. Floyd Burgeson in the 5th against Neal Smith.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Jensen, Harbor, Bromwell, Gilmour, Kyl, Burgeson, Smith. Check: the day.'
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-17
+      c: 'Iowa 2nd District: James Bromwell, a Cedar Rapids attorney, is favored for the Republican nomination for the seat that went Democratic in 1958.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Bromwell. Check: the day.'
       tags:
-      - name:jensen-benton-f
-      - name:william-h-harbor
       - name:bromwell-james-e
+      - state:ia
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-19
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-17
+      c: 'Iowa 4th District: Ed Gilmour is favored for the Democratic nomination for another try against John Kyl (R), who beat him in the December 1959 special election.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Gilmour, Kyl. Check: the day.'
+      tags:
       - name:ed-gilmour
       - name:kyl-john-h
+      - state:ia
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-20
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-17
+      c: 'Iowa 5th District: Floyd Burgeson, a Des Moines physician, is favored for the Republican nomination to oppose Neal Smith (D), who took the seat from a Republican in 1958.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Burgeson, Smith. Check: the day.'
+      tags:
       - name:floyd-m-burgeson
       - name:smith-neal-e
       - state:ia
       - ok:fields-place
-      gloss: 'The record. CQ lists the candidates, Democrats and Republicans by district: 1st La Mar Foster, Walter J. Guenther; Fred Schwengel. 2nd Leonard G. Wolf; James E. Bromwell, Mark Buchheit. 3rd Edward J. Gallagher Jr., M. Douglas McMannes; H. R. Gross. 4th Ed Gilmour, Philip D. Horan, Frank J. Karpan; John H. Kyl. 5th Neal Smith; Floyd M. Burgeson, Albert M. Cloud. 6th Merwin Coad; Curtis G. Riehm. 7th Duane Orton, John P. Tinley; Ben F. Jensen, William H. Harbor. 8th Kenneth D. Livermore, Donald E. O''Brien; Charles B. Hoeven ([[w.cq-weekly-report]], May 27, 1960, 927).'
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-8
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-17
+      c: 'Iowa 7th District: Ben Jensen is favored over state representative William Harbor for the Republican nomination.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Jensen, Harbor. Check: the day.'
+      tags:
+      - name:jensen-benton-f
+      - name:william-h-harbor
+      - state:ia
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-21
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      c: California's June 7 presidential and congressional primaries; of the incumbent Representatives only Doyle and Kasem face opposition.
+      n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Doyle, Kasem. Check: the day.'
+      tags:
+      - name:doyle-clyde-g
+      - name:george-a-kasem
+      - state:ca
+      - ok:fields-place
+      gloss: 'The record. CQ lists the candidates, Democrats; Republicans, by district: 1st Clem Miller; Fred G. Dupuis. 2nd Harold T. Johnson; Fredric H. Nagel Jr. 3rd John E. Moss. 4th Joseph L. Bortin, Phillips S. Davies, Angelo Rolando; William S. Mailliard. 5th John F. Shelley; Nick Verreos. 6th Douglas R. Page; John F. Baldwin. 7th Jeffery Cohelan; Lewis F. Sherman. 8th George P. Miller; William L. Bradbeer, Robert E. Hannon, Lew M. Warden Jr. 9th John D. Kaster, Edward C. Littleton; J. Arthur Younger. 10th Russell B. Bryan; Charles S. Gubser. 11th John J. McFall; Clifford B. Bull. 12th B. F. Sisk. 13th L. Boyd Finch; Charles M. Teague. 14th Harlan Hagen; G. Ray Arnett. 15th Tom Birch, James E. Campbell, Norman H. Martell, Emery S. Petty, Lloyd W. Taber, William H. Ware Jr.; Gordon L. McDonough. 16th Jerry Pacht; Alphonzo E. Bell Jr., Murray M. Chotiner, Jack Hagler, Anne F. Redfield Heaver. 17th Cecil R. King; Tom Coffee, Vincent Lee Isham. 18th D. Patrick Ahern, Wallace H. Moore; Craig Hosmer. 19th Chet Holifield; Gordon S. McWilliams. 20th Gareth W. Sadler; H. Allen Smith. 21st Mrs. Rudd Brown, John Henry Carter, W. C. Stethem; Edgar W. Hiestand. 22nd James C. Corman; Lemoine Blanchard, Robert F. Clifton, Lloyd F. Dunn, Malcolm Harper, Paul Hill, Eldon W. Keary, J. Manning Levinson, Gil Seton, Andrew M. Stodel, Emmett A. Schwartz. 23rd Clyde Doyle, James B. Rocke, John C. Strosky. 24th O. T. Fry, Norman Hass, George B. Jones; Glenard P. Lipscomb. 25th George A. Kasem, Jack Clair; William H. Johnson Jr., Mel Miller, John H. Rousselot, J. Noehl Schmitz, Howard Seelye. 26th James Roosevelt; William E. McIntyre. 27th Harry R. Sheppard; Robert M. Castle. 28th W. Earl Calhoun, Max E. Woods; James B. Utt. 29th D. S. Saund; Leonard M. Campbell, Charles H. Jameson, Red Kenyon. 30th Paul Gregg, Robert L. Stevenson, Walter Wencke; Bob Wilson ([[w.cq-weekly-report]], May 27, 1960, 928).'
 - add:
     entry:
       id: cal.1960-05-27.elections-1960-primaries-9
       when: By May 27
       date: '1960-05-27'
       thread: elections-1960-primaries
-      c: 'California''s June 7 presidential primary: a Nixon slate is unopposed and Republican organizations are reported trying to get out a large vote; the favorite-son slate of Gov. Brown is expected to win, against one entered by George McLain, head of the California Institute of Social Welfare, about 50,000 backers of high pensions, claiming wide support; Brown is reported to have stepped up his campaign against it. Some observers see a Brown–Nixon popularity contest, Brown favored by about a million more Democratic registrants.'
+      part_of: cal.1960-05-27.elections-1960-primaries-21
+      c: 'California presidential primary: a Nixon slate is unopposed and Republican organizations are reported trying to get out a large vote; the favorite-son slate of Gov. Brown is expected to win, against one entered by George McLain, head of the California Institute of Social Welfare, about 50,000 backers of high pensions, claiming wide support; Brown is reported to have stepped up his campaign against it. Some observers see a Brown–Nixon popularity contest, Brown favored by about a million more Democratic registrants.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Nixon, Brown, McLain. Check: the day.'
       tags:
       - name:nixon-richard-m
       - name:brown-edmund-g
       - name:george-mclain
       - state:ca
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-22
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-21
+      c: 'California 16th District, the seat Donald Jackson is leaving: Murray Chotiner, once Nixon''s campaign adviser, and Alphonzo Bell Jr., who has headed the California and Los Angeles County Republican committees, are in a tight race for the Republican nomination; attorney Jerry Pacht is unopposed for the Democrats.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Jackson, Chotiner, Bell, Nixon, Pacht. Check: the day.'
+      tags:
+      - name:jackson-donald-l
+      - name:chotiner-murray-m
+      - name:bell-alphonzo
+      - name:nixon-richard-m
+      - state:ca
+      - ok:fields-place
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-23
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-21
+      c: 'California 22nd District, the seat of the retiring Joe Holt: Los Angeles councilman Lemoine Blanchard is favored among nine Republicans; another councilman, James Corman, is unopposed for the Democrats.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Holt, Blanchard, Corman. Check: the day.'
+      tags:
+      - name:joseph-f-holt
+      - name:lemoine-blanchard
+      - name:corman-james-c
+      - state:ca
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-10
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-21
+      c: 'California 23rd District: John Strosky, backed by the AFL-CIO''s Committee on Political Education, opposes Clyde Doyle, who is attacked for his seat on the Un-American Activities Committee and for voting in 1959 for final passage and the conference report of the Landrum-Griffin bill, though he had opposed substituting it for a milder one and had voted to recommit it.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Strosky, Doyle. Check: the day.'
+      tags:
+      - name:john-c-strosky
+      - name:doyle-clyde-g
+      - state:ca
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-primaries-24
+      when: By May 27
+      date: '1960-05-27'
+      thread: elections-1960-primaries
+      also: *id001
+      part_of: cal.1960-05-27.elections-1960-primaries-21
+      c: 'California 25th District: George Kasem (D) is favored over Jack Clair, a plumbing contractor.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Kasem, Clair. Check: the day.'
+      tags:
+      - name:george-a-kasem
+      - name:jack-clair
+      - state:ca
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-08.elections-1960-primaries-4
+      when: May 8
+      date: '1960-05-08'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      c: Senator James Murray, retiring, endorses ex-Gov. John Bonner for the Democratic Senate nomination in Montana.
+      n: '[[w.cq-weekly-report]], May 27, 1960, 927. Names: Murray, Bonner.'
+      tags:
+      - name:james-e-murray
+      - name:john-w-bonner
+      - state:mt
       - ok:fields-place
 - add:
     entry:
@@ -1232,28 +1468,6 @@ ops:
       - name:brown-edmund-g
       - state:ca
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-05-27.elections-1960-primaries-10
-      when: By May 27
-      date: '1960-05-27'
-      thread: elections-1960-primaries
-      also:
-      - congress
-      c: 'California''s House primaries: only Doyle and Kasem of the incumbents face opposition. In the 23rd, John Strosky, backed by the AFL-CIO''s COPE, opposes Doyle, attacked for his seat on the Un-American Activities Committee and his 1959 votes for the Landrum-Griffin bill; Kasem is favored over Jack Clair. In the 22nd, councilman Lemoine Blanchard is favored among nine Republicans; in the 16th, Murray Chotiner, once Nixon''s campaign adviser, and Alphonzo Bell Jr. are close.'
-      n: '[[w.cq-weekly-report]], May 27, 1960, 928. Names: Doyle, Kasem, Strosky, Clair, Blanchard, Chotiner, Bell, Nixon. Check: the day.'
-      tags:
-      - name:doyle-clyde-g
-      - name:george-a-kasem
-      - name:john-c-strosky
-      - name:jack-clair
-      - name:lemoine-blanchard
-      - name:chotiner-murray-m
-      - name:bell-alphonzo
-      - name:nixon-richard-m
-      - state:ca
-      - ok:fields-place
-      gloss: 'The record. CQ lists the candidates, Democrats; Republicans, by district: 1st Clem Miller; Fred G. Dupuis. 2nd Harold T. Johnson; Fredric H. Nagel Jr. 3rd John E. Moss. 4th Joseph L. Bortin, Phillips S. Davies, Angelo Rolando; William S. Mailliard. 5th John F. Shelley; Nick Verreos. 6th Douglas R. Page; John F. Baldwin. 7th Jeffery Cohelan; Lewis F. Sherman. 8th George P. Miller; William L. Bradbeer, Robert E. Hannon, Lew M. Warden Jr. 9th John D. Kaster, Edward C. Littleton; J. Arthur Younger. 10th Russell B. Bryan; Charles S. Gubser. 11th John J. McFall; Clifford B. Bull. 12th B. F. Sisk. 13th L. Boyd Finch; Charles M. Teague. 14th Harlan Hagen; G. Ray Arnett. 15th Tom Birch, James E. Campbell, Norman H. Martell, Emery S. Petty, Lloyd W. Taber, William H. Ware Jr.; Gordon L. McDonough. 16th Jerry Pacht; Alphonzo E. Bell Jr., Murray M. Chotiner, Jack Hagler, Anne F. Redfield Heaver. 17th Cecil R. King; Tom Coffee, Vincent Lee Isham. 18th D. Patrick Ahern, Wallace H. Moore; Craig Hosmer. 19th Chet Holifield; Gordon S. McWilliams. 20th Gareth W. Sadler; H. Allen Smith. 21st Mrs. Rudd Brown, John Henry Carter, W. C. Stethem; Edgar W. Hiestand. 22nd James C. Corman; Lemoine Blanchard, Robert F. Clifton, Lloyd F. Dunn, Malcolm Harper, Paul Hill, Eldon W. Keary, J. Manning Levinson, Gil Seton, Andrew M. Stodel, Emmett A. Schwartz. 23rd Clyde Doyle, James B. Rocke, John C. Strosky. 24th O. T. Fry, Norman Hass, George B. Jones; Glenard P. Lipscomb. 25th George A. Kasem, Jack Clair; William H. Johnson Jr., Mel Miller, John H. Rousselot, J. Noehl Schmitz, Howard Seelye. 26th James Roosevelt; William E. McIntyre. 27th Harry R. Sheppard; Robert M. Castle. 28th W. Earl Calhoun, Max E. Woods; James B. Utt. 29th D. S. Saund; Leonard M. Campbell, Charles H. Jameson, Red Kenyon. 30th Paul Gregg, Robert L. Stevenson, Walter Wencke; Bob Wilson ([[w.cq-weekly-report]], May 27, 1960, 928).'
 - cite:
     id: cal.1960-05-25.elections-1960-2
     item: '[[w.cq-weekly-report]], May 27, 1960, 929'
@@ -1455,7 +1669,7 @@ ops:
       thread: democratic-party
       also:
       - economy
-      c: 'The Democratic Advisory Council issues "The Democrats: Profile of the Popular Party," by a special committee of its economic policy committee under John Kenneth Galbraith: Democrats the "party of popular aspiration," Republicans "of the more privileged groups and of business power," a press mostly part of established business; government a constructive force, its services paid by taxes; equality of opportunity a duty.'
+      c: 'The Democratic Advisory Council issues "The Democrats: Profile of the Popular Party," by a special committee of its economic policy committee under John Kenneth Galbraith: Democrats the "party of popular aspiration," Republicans "of the more privileged groups and of business power," a large section of the press part of established business; government a constructive force, its services paid by taxes; equality of opportunity a duty.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 930. Names: Galbraith.'
       tags:
       - name:galbraith-john-kenneth
@@ -1469,10 +1683,10 @@ ops:
       also:
       - economy
       - foreign-aid
-      c: 'The Council''s pamphlet on policy: both parties seek price stability and growth, but Democrats are more committed to avoiding depression; inflation is not always serious for big business; Roosevelt''s and Truman''s aid to poorer countries came from compassion as well as interest; under the Republicans aid makes recipients feel "pawns in the cold war," "perilously close to being a proclaimed bribe."'
+      c: 'The same pamphlet on policy: both parties seek price stability and growth, but Democrats are more committed to avoiding depression; inflation is not always serious for big business; Roosevelt''s and Truman''s aid to poorer countries came from compassion as well as interest; under the Republicans, it says, those aided were made to feel "pawns in the cold war," and the aid was "perilously close to being a proclaimed bribe."'
       n: '[[w.cq-weekly-report]], May 27, 1960, 930. Names: Roosevelt, Truman.'
       tags:
-      - name:roosevelt-franklin-d-jr
+      - name:franklin-d-roosevelt
       - name:truman-harry-s
       - ok:fields-place
 - add-words:
@@ -1486,7 +1700,7 @@ ops:
 - add-words:
     id: cal.1960-03-20.sit-ins-fl
     after: end
-    words: He announces a biracial commission on race relations, urges local communities to form committees and calls for moderation; CQ says the speech was well received in Florida and the nation, several communities followed, and the commission is at work.
+    words: CQ says the speech, in which he also calls for moderation, was well received in Florida and the nation, that several communities have followed his call for committees, and that the State commission is at work.
     item: '[[w.cq-weekly-report]], May 27, 1960, 932'
 - add:
     entry:
@@ -2507,7 +2721,7 @@ ops:
       also:
       - trade
       place: washington
-      c: 'Bills introduced: Gathings, H.R. 12292, requiring cotton bartered or exchanged for Commodity Credit cotton to be matched by equal exports of substitute cotton; McGovern, H.R. 12295, like H.R. 12261.'
+      c: 'Bills introduced: Gathings, H.R. 12292, requiring that when cotton is bartered or exchanged, either the cotton got from Commodity Credit or an equal quantity of substitute cotton be exported; McGovern, H.R. 12295, like H.R. 12261.'
       n: '[[w.cq-weekly-report]], May 27, 1960, 939. Names: Gathings, McGovern.'
       tags:
       - name:gathings-ezekiel-c
@@ -3082,7 +3296,7 @@ ops:
       also:
       - defense
       place: washington
-      c: Vernon Johnson of Lockheed tells the subcommittee a supersonic transport could make $2 billion of new business and serve as tanker, reconnaissance and troop plane; the country, given priority, can beat foreign competitors, and Congress should fund it. General White, Air Force Chief of Staff, says the B-70 could lead to the "most advanced possible bombardment aircraft" and to a supersonic civil transport.
+      c: Vernon Johnson of Lockheed tells the subcommittee a supersonic transport could make as much as $2 billion of new business and serve as tanker, reconnaissance, cargo and troop plane; the country, given priority, can beat foreign competitors, and Congress should fund it. General White, Air Force Chief of Staff, says the B-70 could lead to the "most advanced possible bombardment aircraft" and to a supersonic civil transport.
       n: '[[w.cq-weekly-report]], May 27, 1960, 945. Names: Johnson, White. Check: the day of White''s testimony; CQ gives it after May 24.'
       tags:
       - name:vernon-a-johnson
@@ -3105,7 +3319,7 @@ ops:
       date: '1960-05-19'
       thread: congress
       place: washington
-      c: At the baseball bill hearings (May 19–20) Branch Rickey, president of the new Continental League due in 1961, says its success depends on the bill, which would let it get players held by the major leagues; lawyer William Shea calls the 16 clubs' owners "the absolute dictators of organized baseball"; former Colorado Governor Edwin Johnson backs it. Commissioner Ford Frick says it would wreck the minors and perhaps let "gamblers or gangsters" start a third league.
+      c: At the baseball bill hearings (May 19–20) Branch Rickey, president of the new Continental League due in 1961, says its success depends largely on the bill, which would let it get players held by the major leagues; lawyer William Shea calls the 16 clubs' owners "the absolute dictators of organized baseball"; former Colorado Governor Edwin Johnson backs it. Commissioner Ford Frick says it would wreck the minors and perhaps let "gamblers or gangsters" start a third league.
       n: '[[w.cq-weekly-report]], May 27, 1960, 945. Names: Rickey, Shea, Johnson, Frick, Kefauver.'
       tags:
       - name:branch-rickey
@@ -3522,7 +3736,7 @@ ops:
       date: '1960-05-24'
       thread: transportation
       place: washington
-      c: Senate Commerce reports S. 2584 (S. Rept. 1415), raising the ceiling on ship construction subsidies from 50 to 55 percent for contracts signed within two years and keels laid after June 30, 1959; Lausche calls the subsidy inflationary.
+      c: Senate Commerce reports S. 2584 (S. Rept. 1415), raising the ceiling on ship construction subsidies from 50 to 55 percent for contracts signed within two years of enactment, reaching back to keels laid after June 30, 1959; Lausche calls the subsidy inflationary.
       n: '[[w.cq-weekly-report]], May 27, 1960, 949. Names: Lausche.'
       tags:
       - name:lausche-frank-j
@@ -3701,7 +3915,7 @@ ops:
     id: cal.1960-05-18.jobs-and-wages
     after: end
     words: Bush, Beall, Keating, Morton and Javits join Dirksen on S. 3569.
-    item: '[[w.cq-weekly-report]], May 27, 1960, 939'
+    item: '[[w.cq-weekly-report]], May 27, 1960, 940'
 - names:
     id: cal.1960-05-18.jobs-and-wages
     add: Bush, Beall, Keating, Morton, Javits

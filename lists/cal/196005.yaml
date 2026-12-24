@@ -538,6 +538,22 @@ entries:
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:ak, state:ny]
+  - id: cal.1960-05-01.governors
+    when: May 1
+    date: '1960-05-01'
+    place: florida
+    thread: governors
+    also: [sit-ins, press-and-broadcasting]
+    c: 'The *St. Petersburg Times* reports Bryant and Carlton the top spenders for governor, their chief difference the sit-ins: it calls Bryant a "militant segregationist"; Carlton gives qualified support to Gov. LeRoy Collins''s moderate racial policy and backed him in the legislature. Other reports call Carlton Collins''s heir.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 788. Names: Bryant, Carlton, Collins.'
+    tags: [name:bryant-farris, name:carlton-doyle-e-jr, name:collins-leroy, state:fl]
+  - id: cal.1960-05-01.elections-1960-nixon
+    when: May 1
+    date: '1960-05-01'
+    thread: elections-1960-nixon
+    c: Nixon, in an interview, means to build on farm and city problems and other areas and present "my own program for the future at the same time I defend the policies of the past."
+    n: '[[w.cq-weekly-report]], May 6, 1960, 791. Names: Nixon.'
+    tags: [name:nixon-richard-m]
   - id: cal.1960-05-02.crime-and-hijacking-ca
     when: May 2
     date: '1960-05-02'
@@ -545,7 +561,11 @@ entries:
     thread: crime-and-hijacking-chessman
     also: [states-and-cities]
     c: Chessman executed in the gas chamber at San Quentin, his appeals refused.
-    n: 'See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Chessman.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Chessman.'
+    src:
+      c: 7d4545a7
+      rows:
+        - 'w.cq-weekly-report May 6, 1960, 792: date'
     tags: [state:ca, name:chessman-caryl]
   - id: cal.1960-05-02.elections-1960-rockefeller
     when: May 2
@@ -899,8 +919,16 @@ entries:
     thread: europe-and-the-alliance
     also: [turkey]
     part_of: cal.1960-05-02.europe-and-the-alliance
-    c: The ministerial meeting opens at 10 a.m. Zorlu, the Turkish Foreign Minister, gives the welcome, and Lange, the Council's Chairman, a speech. Herter opens the morning session, on disarmament, by reading a message from Eisenhower.
-    n: '[FRUS 1958–60, VII, pt. 1, doc. 255](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d255) (editorial note; Conference Files: Lot 64 D 559, CF 1650–1661) (Secto 53, May 2; Central Files, 396.1–IS/5–260; texts in CF 1655). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-05-02.europe-and-the-alliance]]; [[cal.1960-05-02.testing-2]]. Names: Zorlu, Lange, Herter, Eisenhower.'
+    c: The ministerial meeting opens at 10 a.m. Zorlu, the Turkish Foreign Minister, gives the welcome, and Lange, the Council's Chairman, a speech.{2} Herter opens the morning session, on disarmament, by reading a message from Eisenhower.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VII, pt. 1, doc. 255](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d255) (editorial note; Conference Files: Lot 64 D 559, CF 1650–1661) (Secto 53, May 2; Central Files, 396.1–IS/5–260; texts in CF 1655). [[w.cq-weekly-report]], May 6, 1960, 811. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-05-02.europe-and-the-alliance]]; [[cal.1960-05-02.testing-2]]. Names: Zorlu, Lange, Herter, Eisenhower.'
+    src:
+      c: fdb37f86
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d255: 2, 3'
+        - 'w.cq-weekly-report May 6, 1960, 811: 3'
     tags: [name:zorlu-fatin-rustu, name:lange-halvard-m, name:herter-christian-a, name:eisenhower-dwight-d]
     time_zone: Europe/Istanbul
   - id: cal.1960-05-02.testing-3
@@ -963,8 +991,17 @@ entries:
     place: washington
     thread: foreign-aid
     also: [trade, economy]
-    c: 'Eisenhower to the U.S. Chamber of Commerce at Constitution Hall, on three subjects its resolutions have supported: reciprocal trade, mutual security, and prudence in the nation''s finances. Without liberal trade four or five million Americans would lose their jobs. On mutual security, "one of the great programs through which the United States can lead toward world peace," he says he will speak more fully that night. The people must end talk of "give-away." On fiscal affairs: the dollar''s soundness matters to the world; appropriations of billions do not solve a problem by passage.'
-    n: '*Remarks at the Annual Meeting of the U.S. Chamber of Commerce*, [1960–61 Pub. Papers 374](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=426) (May 2, 1960); [FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note). Names: Eisenhower.'
+    c: 'Eisenhower to the U.S. Chamber of Commerce at Constitution Hall, on three subjects its resolutions have supported: reciprocal trade, mutual security, and prudence in the nation''s finances.{2} Without liberal trade four or five million Americans would lose their jobs. On mutual security, "one of the great programs through which the United States can lead toward world peace," he says he will speak more fully that night. The people must end talk of "give-away." On fiscal affairs: the dollar''s soundness matters to the world; appropriations of billions do not solve a problem by passage.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '*Remarks at the Annual Meeting of the U.S. Chamber of Commerce*, [1960–61 Pub. Papers 374](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=426) (May 2, 1960); [FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note). [[w.cq-weekly-report]], May 6, 1960, 787. Names: Eisenhower.'
+    src:
+      c: e4a7ab15
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=426: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d256: 2, 3'
+        - 'w.cq-weekly-report May 6, 1960, 787: 2'
     tags: [name:eisenhower-dwight-d, a:polity:us]
   - id: cal.1960-05-02.foreign-aid-3
     when: May 2
@@ -975,8 +1012,19 @@ entries:
     also: [congress]
     follows:
       - cal.1960-05-02.foreign-aid-2
-    c: 'Eisenhower, at a dinner of the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom, for mutual security. He asked $4.175 billion, a twentieth of the budget, a tenth of defense; Fulbright and Dirksen told him that evening the Senate had acted constructively on the authorizing bill. Others in Congress mean to cut the appropriation by more than a billion, a quarter or more: a crushing defeat in the struggle with communism. The program is bipartisan, begun under Truman, first enacted by the Republican 80th Congress, pledged in both 1956 platforms. It saved Greece, rescued Turkey, helps 42 nations'' forces; in the International Development Association others put up three dollars to two.'
-    n: '*Address at a Dinner Sponsored by the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom*, [1960–61 Pub. Papers 378](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=430) (May 2, 1960; spoken at 10:30 p.m. at the Statler Hilton Hotel); [FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note). The order: after [[cal.1960-05-02.foreign-aid-2]], the Public Papers (the Chamber remarks put the mutual security address "tonight"). See [[cal.1960-05-02.foreign-aid-2]]. Names: Eisenhower, Fulbright, Dirksen.'
+    c: 'Eisenhower, at a dinner of the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom, for mutual security.{2} He asked $4.175 billion, a twentieth of the budget, a tenth of defense;{3} Fulbright and Dirksen told him that evening the Senate had acted constructively on the authorizing bill. Others in Congress mean to cut the appropriation by more than a billion, a quarter or more: a crushing defeat in the struggle with communism. The program is bipartisan, begun under Truman, first enacted by the Republican 80th Congress, pledged in both 1956 platforms. It saved Greece, rescued Turkey, helps 42 nations'' forces; in the International Development Association others put up three dollars to two.{4} Adding to American arms at the cost of allied strength, he warns, could end only in a "militarized America".{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '*Address at a Dinner Sponsored by the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom*, [1960–61 Pub. Papers 378](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=430) (May 2, 1960; spoken at 10:30 p.m. at the Statler Hilton Hotel); [FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note). [[w.cq-weekly-report]], May 6, 1960, 787; [[w.cq-weekly-report]], May 6, 1960, 811. The order: after [[cal.1960-05-02.foreign-aid-2]], the Public Papers (the Chamber remarks put the mutual security address "tonight"). See [[cal.1960-05-02.foreign-aid-2]]. Names: Eisenhower, Fulbright, Dirksen.'
+    src:
+      c: 7d030df6
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=430: 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d256: 2, 3, 4'
+        - 'w.cq-weekly-report May 6, 1960, 787: 3'
+        - 'w.cq-weekly-report May 6, 1960, 811: 5'
     tags: [name:eisenhower-dwight-d, name:fulbright-j-william, name:dirksen-everett, a:polity:gr, a:polity:tr]
     time_zone: America/New_York
   - id: cal.1960-05-02.foreign-aid-4
@@ -985,8 +1033,13 @@ entries:
     place: washington
     thread: foreign-aid
     also: [congress]
-    c: Eisenhower sends Congress the report on the Mutual Security Program for the first half of fiscal 1960.
-    n: '[FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note) (Department of State Publication 6950). See [[cal.1960-05-02.foreign-aid-3]]. Names: Eisenhower.'
+    c: Eisenhower sends Congress the report on the Mutual Security Program for the first half of fiscal 1960.{1} Unless the West helps underdeveloped nations, "whole continents" will fall to Communism; he has ordered the International Cooperation Administration to study for 18 months how to improve the Point Four program (H. Doc. 373).{2}
+    n: '[FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note) (Department of State Publication 6950). [[w.cq-weekly-report]], May 6, 1960, 787. See [[cal.1960-05-02.foreign-aid-3]]. Names: Eisenhower.'
+    src:
+      c: 42bd1275
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d256: 1'
+        - 'w.cq-weekly-report May 6, 1960, 787: 2'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-05-02.europe-and-the-alliance-turkey-2
     when: May 2
@@ -1031,15 +1084,36 @@ entries:
     date: '1960-05-02'
     place: washington
     thread: farm
-    c: Senate committee reports the wheat bill, S. 2759.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    also: [congress]
+    c: 'Senate committee reports the wheat bill, S. 2759.{1} Senate Agriculture, which approved it Apr. 27, reports it amended (S. Rept. 1306), to cut wheat stocks without cutting growers'' income: for 1961–63, supports at 80 percent of parity and a fifth off the wheat acreage, now about 55 million, with payments in Government wheat worth half the crop given up. The report puts the 1960 crop at about 1.2 billion bushels, the fifth largest, and the carryover of July 1, 1960, at 1.3 billion, likely to grow.{2}'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], May 6, 1960, 802.'
+    src:
+      c: 0b8825ef
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report May 6, 1960, 802: 2'
+    gloss:
+      title: S. 2759
+      text:
+        - Compliance enforced by denying support and payments to farmers who grow another crop or graze the retired land; more payments in kind past 30 percent of acreage retired for conservation; exempt plantings cut from 15 to 12 acres; no support on other crops for wheat growers out of compliance; acreage history kept; if more than a third of growers reject the 1961 marketing quota, quotas and allotments end and support falls to 50 percent of parity ([[w.cq-weekly-report]], May 6, 1960, 802).
   - id: cal.1960-05-02.foreign-aid-5
     when: May 2
     date: '1960-05-02'
     place: washington
     thread: foreign-aid
-    c: Senate passes the Mutual Security authorization, H.R. 11510. Church votes for it.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1146 (Church). Names: Church.'
+    also: [congress]
+    follows:
+      - cal.1960-05-02.foreign-aid-6
+      - cal.1960-05-02.foreign-aid-7
+      - cal.1960-05-02.foreign-aid-8
+    c: 'Senate passes the Mutual Security authorization, H.R. 11510. Church votes for it.{1} The vote 60–25, after 20 roll calls from Apr. 27; the amended bill, S. 3058''s provisions put into it, goes to conference, authorizing $1,405,500,000 for non-military aid in fiscal 1961: defense support $700,000,000, technical cooperation $206,500,000, special assistance $260,000,000, other programs $84,000,000, the President''s contingency fund $155,000,000, against $1,454,900,000 asked and $1,318,000,000 voted by the House on Apr. 21.{2}'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1146 (Church); [[w.cq-weekly-report]], May 6, 1960, 781. The order: after [[cal.1960-05-02.foreign-aid-6]] and [[cal.1960-05-02.foreign-aid-7]] and [[cal.1960-05-02.foreign-aid-8]], the amendments are to the bill before its passage ([[w.cq-weekly-report]], May 6, 1960, 781). Names: Church.'
+    src:
+      c: dd71f3f7
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, 1146: ?'
+        - 'w.cq-weekly-report May 6, 1960, 781: 2'
     tags: [name:church-frank]
   - id: cal.1960-05-02.economy
     when: May 2–3
@@ -1047,8 +1121,9 @@ entries:
     place: washington
     thread: economy
     also: [congress, trade]
-    c: Senate Commerce is to hold hearings on S. 3102, for an international travel and tourism office.
-    n: '[[w.cq-weekly-report]], Apr. 8, 1960, iii. Check: that it took place as announced.'
+    c: 'Senate Commerce hears on S. 3102, for an international travel and tourism office. Assistant Commerce Secretary Bradley Fisk tells it the government has only lately encouraged travel to the U.S., postwar policy having favored dollars going abroad; Eisenhower''s 1960 "Visit the United States of America Year" began the first concentrated effort. May 2–3: travel, transport, hotel and advertising spokesmen back the principles of Magnuson''s bill, a Commerce office of travel and tourism with up to $5 million a year.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 804; [[w.cq-weekly-report]], Apr. 8, 1960, iii (the hearing set). Names: Fisk, Eisenhower, Magnuson.'
+    tags: [name:bradley-fisk, name:eisenhower-dwight-d, name:magnuson-warren-g]
   - id: cal.1960-05-02.health
     when: May 2–6
     date: '1960-05-02'
@@ -1056,21 +1131,219 @@ entries:
     thread: health
     c: The American Nurses' Association is to hold its convention at Miami Beach.
     n: '[[w.cq-weekly-report]], Apr. 8, 1960, iii. Check: that it took place as announced.'
+  - id: cal.1960-05-02.foreign-aid-6
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress, middle-east]
+    follows:
+      - cal.1960-05-02.foreign-aid
+    c: The Senate tables, 45–39, Fulbright's amendment to excuse the President from applying freedom of navigation where it would be partiality against a country the United Nations' efforts concern, after he reads Dillon's letter that the Apr. 28 Suez amendment might have "harmful repercussions" on American interests in the Middle East.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 781-782. Names: Fulbright, Dillon.'
+    tags: [name:fulbright-j-william, name:dillon-c-douglas]
+  - id: cal.1960-05-02.foreign-aid-7
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Senate amendments carried on the Mutual Security bill: Ellender''s, amended by Francis Case, to drop surplus farm grants for development (45–38); Long''s to cut the contingency fund from $175 million to $155 million (48–40); Ellender''s on the value of excess equipment for Latin America and on six supergrade jobs; Hickenlooper''s on foreign currencies for health and education; Lausche''s on Nile monument costs; Gruening''s for country-by-country military force objectives.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 781-782. CQ p. 781 says the contingency cut passed by a standing vote; p. 782 gives Long''s amendment by roll call, 48–40. Check: the vote on the contingency cut. Names: Ellender, Case, Long, Hickenlooper, Lausche, Gruening.'
+    tags: [name:ellender-allen-j, name:case-francis-h, name:long-russell-b, name:hickenlooper-bourke-b, name:lausche-frank-j, name:gruening-ernest]
+  - id: cal.1960-05-02.foreign-aid-8
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Senate amendments refused: Gruening''s for U.S. standards on non-military public works (40–45), separate authorization of projects of $1 million or more (32–52) and a detailed budget within 90 days (29–54); Ellender''s against reuse of goods taken as repayment (28–57), limiting the contingency fund to unforeseen needs (43–43, reconsideration tabled 45–44 on Nixon''s tie vote), capping the U.N. Emergency Force share and against a higher ceiling for quarters abroad (38–49); Olin Johnston''s 35 percent purchases at home; Lausche''s against Latin American pilot housing (26–60) and the Nile monuments (40–44).'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 781-782. Ellender''s amendments on the U.N. Emergency Force and Johnston''s fell on voice and standing votes. Names: Gruening, Ellender, Nixon, Johnston, Lausche.'
+    tags: [name:gruening-ernest, name:ellender-allen-j, name:nixon-richard-m, name:johnston-olin-d, name:lausche-frank-j]
+  - id: cal.1960-05-02.foreign-aid-9
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress, middle-east]
+    c: 'The Senate''s Mutual Security bill as passed: aid under the Act and the 1954 farm-surplus law to give effect to freedom of navigation, its purposes "negated" when aided countries wage economic warfare on others aided, the President to report the measures taken; American part in the Indus Basin program, with waivers of fiscal rules and of half-in-American-ships; Congress''s committees to report travel funds yearly; a $55 million annual ceiling on military aid to Latin America; country-by-country force objectives yearly.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 781-782.'
+  - id: cal.1960-05-02.foreign-aid-10
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress, latin-america]
+    c: 'The same bill: Development Loan Fund guarantees and capital for self-liquidating pilot housing and savings-and-loan bodies in Latin America; local currencies abroad for health and education and language teachers, and up to a third of an international program to save Upper Nile monuments, with Congress''s approval; Palestine refugee ration cards only on eligibility certified after July 1, 1960, and a fiscal 1962 plan for repatriation, resettlement and a smaller American share; a study of coordinating foreign economic agencies; up to $1 million a year, $100 a student, to colleges for foreign students.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 781-782.'
+  - id: cal.1960-05-02.foreign-aid-11
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: The same bill also lets ambassadors pay staff in local currencies against black markets; asks a private study of a Point Four Youth Corps; sets up a Center for Cultural and Technical Interchange in Hawaii; has the Secretary of State plan a hemisphere cultural center in Puerto Rico by Jan. 3, 1961; pays overland shipping of relief to landlocked countries; eases barter by reusing goods taken as repayment; and rewords the Development Loan Fund's purposes toward farm development, private investment and free economic institutions.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 781-782.'
+    tags: [state:hi]
+  - id: cal.1960-05-02.foreign-aid-12
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: foreign-aid
+    also: [congress, middle-east]
+    c: 'Senators on the Suez amendment. Keating: pressure groups have won "effective and worthwhile actions" through American history; "I yield to no man in my admiration for the State of Israel". Francis Case: the Senate has made the Act a "weapon of unilateral economic sanctions" instead of United Nations action, "such a theory of dollar diplomacy". Morse: the Arab countries must learn "we are not going to be blackmailed by them any longer".'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 782-783. Names: Keating, Case, Morse.'
+    tags: [name:keating-kenneth-b, name:case-francis-h, name:morse-wayne]
+  - id: cal.1960-05-02.europe-and-the-alliance-6
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [congress, soviet-union]
+    c: 'The House Foreign Affairs Committee reports (H. Rept. 1562), and the House adopts 277–0, H. Con. Res. 633, Zablocki''s: the hope that Eisenhower will "pursue energetically" at the summit restoration of the freedoms and rights of the captive nations of Eastern and Central Europe, peace being "inconceivable without" them. State approved once "urging" the President became an "expression of hope", urging tending "to circumscribe" him.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 783. Nearly 50 other Representatives sponsored similar measures. Names: Zablocki, Eisenhower.'
+    tags: [name:zablocki-clement-j, name:eisenhower-dwight-d]
+  - id: cal.1960-05-02.conservation-3
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'The House passes by voice and sends to the Senate the amended helium bill, H.R. 10548, technical amendments to the Helium Act of 1937. Walter Rogers in debate: "Unless remedial action is taken without delay" the nation''s helium will be gone within 25 years.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 783. Names: Rogers.'
+    tags: [name:rogers-walter-e]
+  - id: cal.1960-05-02.court
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: court
+    also: [farm]
+    c: '*Maryland and Virginia Milk Producers*: the Supreme Court holds, unanimously, that farm cooperatives can be prosecuted under provisions of the Sherman and Clayton Acts: the government may proceed under Sherman section 2 (a charge since 1930, dismissed below), and the cooperative''s 1954 purchase of Embassy Dairy violated Clayton section 7 and Sherman section 3.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 787.'
+  - id: cal.1960-05-02.confirmations
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: confirmations
+    c: Eisenhower sends the Senate the nominations of Thomas J. Donegan of New York, an independent, and Paul A. Sweeney of Maryland, a Republican, to the Federal Power Commission, and Vice Adm. Ralph E. Wilson of Maryland to the Federal Maritime Board.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 787. Check: CQ calls Sweeney a Republican on p. 787 and a Democrat on p. 806. Names: Donegan, Sweeney, Wilson, Eisenhower.'
+    tags: [name:donegan-thomas-j, name:sweeney-paul-a, name:wilson-ralph-e, name:eisenhower-dwight-d]
+  - id: cal.1960-05-02.elections-1960-religion
+    when: May 2
+    date: '1960-05-02'
+    thread: elections-1960-religion
+    c: The general assembly of the Southern Presbyterian Church rejects a resolution officially opposing a Roman Catholic as President and adopts one urging Presbyterians to "determine the basic issues in any campaign, (which are) more important than (a candidates') denominational or party affiliations."
+    n: '[[w.cq-weekly-report]], May 6, 1960, 791. CQ prints the bracketed words so. Check: the place.'
+  - id: cal.1960-05-02.elections-1960-nixon
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: elections-1960-nixon
+    also: [white-house]
+    c: Robert K. Gray, secretary to the Cabinet, says Nixon has presided at over 11 percent of all Cabinet and National Security Council meetings since 1953.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 791. Names: Gray, Nixon.'
+    tags: [name:gray-robert-k, name:nixon-richard-m]
+  - id: cal.1960-05-02.democratic-party
+    when: May 2
+    date: '1960-05-02'
+    place: atlanta
+    thread: democratic-party
+    also: [georgia, elections-1960]
+    c: James H. Gray, Georgia Democratic chairman, says the State organization will pay its debt to the National Committee. His predecessor, John Sammons Bell, had criticized Paul Butler and refused the dues while Butler headed the party; he has lately taken a judgeship.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. Names: Gray, Bell, Butler. Check: the place.'
+    tags: [name:james-h-gray, name:john-s-bell, name:paul-m-butler, state:ga]
+  - id: cal.1960-05-02.congress-4
+    when: May 2
+    date: '1960-05-02'
+    thread: congress
+    also: [elections-1960]
+    c: Representative Paul Brown, Democrat of Georgia's 10th District, 80, announces he will retire after his 14th term for reasons of health, the ninth House Democrat retiring.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. Names: Brown.'
+    tags: [name:paul-brown, state:ga]
+  - id: cal.1960-05-02.elections-1960-nomination
+    when: May 2
+    date: '1960-05-02'
+    thread: elections-1960-nomination
+    also: [democratic-party]
+    c: Missouri's Democratic convention names Truman a national convention delegate and binds all delegates by the unit rule to support Symington, read partly as a reply to Truman.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. Names: Truman, Symington.'
+    tags: [name:truman-harry-s, name:symington-william-s, state:mo]
+  - id: cal.1960-05-02.press-and-broadcasting
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: press-and-broadcasting
+    also: [congress]
+    c: 'The subcommittee releases closed testimony of the record men George Paxton and George Goldner: they gave Clark''s publishing firms full copyrights without charge, understanding it would help promotion; Goldner says Clark''s firm asked and Clark then played all but about one of those records.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 803. Names: Paxton, Goldner, Clark.'
+    tags: [name:george-paxton, name:george-goldner, name:dick-clark]
+  - id: cal.1960-05-02.health-2
+    when: May 2
+    date: '1960-05-02'
+    thread: health
+    also: [congress]
+    c: James Moss of the Georgetown diabetic clinic writes Kefauver that Henry Dolger's "careless testimony" of Apr. 27 on Diabinese has made diabetics anxious and some quit the drug, and that Kefauver would answer for the harm; only the examining physician can decide. Dirksen puts the letter in the Record.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 803. Names: Moss, Kefauver, Dolger, Dirksen.'
+    tags: [name:james-m-moss, name:kefauver-estes, name:henry-dolger, name:dirksen-everett, ok:fields-place]
+  - id: cal.1960-05-02.congress-5
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: congress
+    also: [states-and-cities]
+    c: 'House Interior reports H.R. 11602 (H. Rept. 1564), the Hawaii Omnibus Act, ordered reported April 4: equal terms in grant programs, public assistance by per capita income (about $215,000 a year more) and $6 million to the University of Hawaii as under the Morrill Act. The sugar law, expiring at year''s end, is left out.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 805.'
+  - id: cal.1960-05-02.congress-3
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: congress
+    also: [oil]
+    c: Tennessee Gas Transmission's annual report to the Power Commission shows Corcoran received $102,203 in 1959 from it and Midwestern Gas, over $408,110 in six years, though he did not appear as attorney of record in their cases there.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 806. Names: Corcoran.'
+    tags: [name:corcoran-thomas-j]
+  - id: cal.1960-05-02.conservation-2
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: A Senate Interior subcommittee amends H.R. 3375, the coal research bill the House passed Feb. 15, to set up an Interior office to do the research rather than a study, and sends it to the full committee.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 806.'
+  - id: cal.1960-05-02.labor
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: labor
+    also: [court]
+    c: The court of appeals, 2-1, puts off the civil trial to remove Hoffa from the Teamsters' presidency on corruption charges, due to open May 3, until it rules on other motions and appeals, to be taken up May 9.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 815. Federal Judge Joseph R. Jackson had refused his lawyers a delay April 27. The charges are the union monitors'', whom Hoffa''s lawyers accuse of overstepping their authority. Names: Hoffa, Jackson.'
+    tags: [name:hoffa-james-r, name:joseph-r-jackson]
+  - id: cal.1960-05-02.veterans-2
+    when: May 2
+    date: '1960-05-02'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: The House passes, 266–0, H.R. 10596, raising aid to the 33 State homes for disabled veterans from $700 a veteran a year to $2.50 a day, at most $912.50.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 820.'
   - id: cal.1960-05-03.elections-1960
     when: May 3
     date: '1960-05-03'
     thread: elections-1960-primaries
-    c: 'Primaries in the District of Columbia, Indiana and Ohio.{1} Republican: unpledged delegates in the District; Nixon in Indiana and Ohio. Democratic: Humphrey in the District;{2} Kennedy in Indiana;{3} DiSalle in Ohio.{4}'
-    n: 'CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 147 (Indiana); [[w.obrien-no-final-victories]], 77 (Indiana, May 3: Kennedy about eighty per cent, Lar Daly and another the rest; Eddie King telephones O''Brien the result on election night; not the District or Ohio); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 564. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon, DiSalle.'
+    c: 'Primaries in the District of Columbia, Indiana and Ohio.{1} Republican: unpledged delegates in the District; Nixon in Indiana and Ohio. Democratic: Humphrey in the District;{2} Kennedy in Indiana;{3} DiSalle in Ohio.{4} Kennedy and Nixon get all of Ohio''s delegates, the only contests being for the seats: DiSalle''s slate takes every at-large seat and all but eight district seats, 56 of the 64 convention votes to 8 for Ray T. Miller''s rival Kennedy slate in Cleveland, five of them in Cuyahoga and three, unexpectedly, outside it; George W. Bender loses a delegate-at-large seat and his precinct committee seat.{5} In the District of Columbia Humphrey beats Morse, 7,831 to 5,866, 57.2 percent; the delegation is bound to the winner, 9 votes, though Humphrey''s slate wins 14 of 16 delegate places and Morse''s the other two; a Stevenson slate, entered against his wishes, runs third. Morse and Humphrey campaigned in the District, Stevenson did not. District Republicans defeat George P. Lamb, an independent, and elect the state committee''s slate, expected to back Nixon.{6} Indiana, unofficial, 4,284 of 4,299 precincts: Kennedy 350,096, John Hugh Latham 43,127, Lar Daly 40,492, Kennedy 80.7 percent, Latham 9.9, Daly 9.3; Nixon 401,208, Frank Beckwith, an Indianapolis lawyer, 18,853, Nixon 95.5 percent; of all votes Nixon 47.0 percent, Kennedy 41.0. Kennedy''s opposition takes a surprising share.{7}'
+    n: 'CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 147 (Indiana); [[w.obrien-no-final-victories]], 77 (Indiana, May 3: Kennedy about eighty per cent, Lar Daly and another the rest; Eddie King telephones O''Brien the result on election night; not the District or Ohio); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], May 6, 1960, 788; [[w.cq-weekly-report]], May 6, 1960, 789. Check: CQ (May 6, 1960, 789) prints the Indianapolis lawyer''s name as "Beckwirth". See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon, DiSalle, Miller, Bender, Morse, Stevenson, Lamb, Latham, Daly, Beckwith.'
     src:
-      c: '66744701'
+      c: '81569025'
       rows:
         - 'w.sorensen-kennedy 147: 1, 3'
         - 'w.obrien-no-final-victories 77: 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
-    tags: [primary:1960-05-03, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, name:disalle-michael-v, a:place:indiana, a:place:ohio]
+        - 'w.cq-weekly-report May 6, 1960, 788: 5, 6'
+        - 'w.cq-weekly-report May 6, 1960, 789: 7'
+    tags: [primary:1960-05-03, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, name:disalle-michael-v, a:place:indiana, a:place:ohio, name:ray-t-miller, name:george-h-bender, name:morse-wayne, name:stevenson-adlai-e, name:george-p-lamb, name:john-hugh-latham, name:lar-daly, name:frank-beckwith]
     time_range:
       - 1960-05-03T22:30Z
       - 1960-05-04T08:00Z
@@ -1082,12 +1355,17 @@ entries:
     when: May 3
     date: '1960-05-03'
     thread: program
-    c: Special message on the legislative program, two months left in the session. Mutual security; wheat; sugar, with authority to adjust quotas; the 4¼ percent ceiling on bonds lifted; a gasoline tax for the highways; immigration; school construction by debt service; medical care for the aged without compulsion; a moderate rise in the minimum wage; a balanced budget.
-    n: '[FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note) (the special message of May 3 asks action on the fiscal 1961 Mutual Security appropriation; the authorizing bill, H.R. 11510, was in conference). Special Message to the Congress on the Legislative Program, [1960–61 Pub. Papers 385](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=437) (May 3, 1960). To check: [[w.morgan-eisenhower-versus-the-spenders]]; [[w.pach-presidency-of-dwight-d]]. Names: Eisenhower.'
+    c: Special message on the legislative program, two months left in the session.{2} Mutual security; wheat; sugar, with authority to adjust quotas; the 4¼ percent ceiling on bonds lifted; a gasoline tax for the highways; immigration; school construction by debt service; medical care for the aged without compulsion; a moderate rise in the minimum wage; a balanced budget.{3} It counts civil rights the session's one major accomplishment so far, asks some 40 new judgeships, higher postal rates, excise and aviation fuel taxes, refugee legislation, presidential office space and reorganization power, $53 million for distressed areas and conservation bills, and warns against overspending.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note) (the special message of May 3 asks action on the fiscal 1961 Mutual Security appropriation; the authorizing bill, H.R. 11510, was in conference). Special Message to the Congress on the Legislative Program, [1960–61 Pub. Papers 385](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=437) (May 3, 1960). [[w.cq-weekly-report]], May 6, 1960, 787; [[w.cq-weekly-report]], May 6, 1960, 807-809. To check: [[w.morgan-eisenhower-versus-the-spenders]]; [[w.pach-presidency-of-dwight-d]]. Names: Eisenhower.'
     src:
-      c: bb6c493f
+      c: a152c50c
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=437: all'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=437: 2, 3'
+        - 'w.cq-weekly-report May 6, 1960, 787: 2'
+        - 'w.cq-weekly-report May 6, 1960, 807-809: 4'
     tags: [name:eisenhower-dwight-d]
     short: the legislative program message
     time_range:
@@ -1102,15 +1380,16 @@ entries:
     place: alabama
     thread: alabama
     also: [elections-1960, electoral-college]
-    c: 'Alabama''s Democratic primary for presidential electors, eleven places, the electors to go on the November ballot as the party''s: a slate of unpledged electors against a slate loyal to the national ticket. One place filled outright, by an unpledged elector, 166,119 votes; the next, unpledged, 153,865; the first of the loyalists third, 150,550. Runoff for the other ten places May 31.'
-    n: '[*Alabama Official and Statistical Register, 1963* (Ala. Dept. of Archives and History), 637](https://archive.org/details/alabama-official-statistical-register-1963/page/n636). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Apr. 1, 1960, 564. To check: [[w.bartley-southern-politics-and-the]]. See [[cal.1960-11-08.elections-1960]].'
+    c: 'Alabama''s Democratic primary for presidential electors, eleven places, the electors to go on the November ballot as the party''s: a slate of unpledged electors against a slate loyal to the national ticket. One place filled outright, by an unpledged elector, 166,119 votes; the next, unpledged, 153,865; the first of the loyalists third, 150,550. Runoff for the other ten places May 31.{1} By nearly complete returns three "independent" electors, among them former Gov. Frank M. Dixon, are elected; they have pledged to withhold support from the national Democratic nominee if they find his policies against Alabama''s wishes. Senators Sparkman and Hill and Representatives Roberts, Rains, Selden, Carl Elliott, Robert E. Jones and Huddleston worked for the loyalists; Boykin, Grant and Andrews took no public position; the press was divided.{2}'
+    n: '[*Alabama Official and Statistical Register, 1963* (Ala. Dept. of Archives and History), 637](https://archive.org/details/alabama-official-statistical-register-1963/page/n636). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], May 6, 1960, 789. Check: CQ counts three independent electors elected and eight in the runoff; the Register one elected outright. To check: [[w.bartley-southern-politics-and-the]]. See [[cal.1960-11-08.elections-1960]]. Names: Dixon, Sparkman, Hill, Roberts, Rains, Selden, Elliott, Jones, Huddleston, Boykin, Grant, Andrews.'
     src:
-      c: eafdbd36
+      c: c1d2a18b
       rows:
-        - 'https://archive.org/details/alabama-official-statistical-register-1963/page/n636: all'
+        - 'https://archive.org/details/alabama-official-statistical-register-1963/page/n636: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
-    tags: [state:al, ok:result-form, a:place:alabama]
+        - 'w.cq-weekly-report May 6, 1960, 789: 2'
+    tags: [state:al, ok:result-form, a:place:alabama, name:frank-m-dixon, name:sparkman-john, name:hill-lister, name:roberts-kenneth-a, name:rains-albert-m, name:selden-armistead-i-jr, name:elliott-carl-a, name:jones-robert-e-jr, name:huddleston-george-jr, name:boykin-frank-w, name:grant-george-m, name:andrews-george-w]
     time_range:
       - 1960-05-04T01:00Z
       - 1960-05-04T08:00Z
@@ -1123,16 +1402,17 @@ entries:
     place: florida
     thread: governors
     also: [elections-1960]
-    c: Florida's Democratic primary for governor. Bryant, a former State representative, over Carlton, a State senator, 193,507 to 186,228, 20.7 percent; Burns, mayor of Jacksonville, 166,352, 17.8 percent; seven others. Runoff between Bryant and Carlton.
-    n: '[Fla. Secretary of State, *Tabulation of Official Vote, Florida Primary Elections*, May 3 and May 24, 1960, 5](https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n4); the figures as [Wikipedia](https://en.wikipedia.org/wiki/1960_Florida_gubernatorial_election) gives them. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Apr. 1, 1960, 564. To check: [[w.colburn-floridas-gubernatorial-politics-in]]; [[w.bartley-southern-elections]]; [[w.black-southern-governors-and-civil]]. Names: Bryant, W. Haydon Burns, Carlton.'
+    c: Florida's Democratic primary for governor. Bryant, a former State representative, over Carlton, a State senator, 193,507 to 186,228, 20.7 percent; Burns, mayor of Jacksonville, 166,352, 17.8 percent; seven others. Runoff between Bryant and Carlton.{1} Carlton, 37, of Wauchula and Bryant, 45, of Ocala, a former House speaker, meet in a runoff May 24. In the Republican primary George Peterson of Fort Lauderdale beats Emerson Rupert of St. Petersburg.{2}
+    n: '[Fla. Secretary of State, *Tabulation of Official Vote, Florida Primary Elections*, May 3 and May 24, 1960, 5](https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n4); the figures as [Wikipedia](https://en.wikipedia.org/wiki/1960_Florida_gubernatorial_election) gives them. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], May 6, 1960, 788. To check: [[w.colburn-floridas-gubernatorial-politics-in]]; [[w.bartley-southern-elections]]; [[w.black-southern-governors-and-civil]]. Names: Bryant, W. Haydon Burns, Carlton, Peterson, Rupert.'
     src:
-      c: b854d033
+      c: 77f8ae8a
       rows:
-        - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n4: all'
-        - 'https://en.wikipedia.org/wiki/1960_Florida_gubernatorial_election: all'
+        - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n4: 1'
+        - 'https://en.wikipedia.org/wiki/1960_Florida_gubernatorial_election: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
-    tags: [name:bryant-farris, name:carlton-doyle-e-jr, name:burns-w-haydon, state:fl, a:place:florida, a:place:jacksonville]
+        - 'w.cq-weekly-report May 6, 1960, 788: 2'
+    tags: [name:bryant-farris, name:carlton-doyle-e-jr, name:burns-w-haydon, state:fl, a:place:florida, a:place:jacksonville, name:george-peterson, name:emerson-rupert]
     time_range:
       - 1960-05-04T01:00Z
       - 1960-05-04T08:00Z
@@ -1706,6 +1986,215 @@ entries:
     c: Alabama's primary is to choose Democratic delegates to the national convention.
     n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
     tags: [state:al]
+  - id: cal.1960-05-03.space-3
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: space
+    also: [congress]
+    c: The Senate passes, 78–0, H.R. 10809 authorizing $970 million for NASA in fiscal 1961 (salaries and expenses $170,760,000, research and development $621,453,000, construction and equipment $122,787,000), $50 million above the House, the extra $50 million for breakthroughs and an extra $5 million for unforeseen building, and without the House's 30 more supergrade jobs; Cooper offers, then withdraws, their restoration on assurance that the Space Act amendments will take them up.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 783. Names: Cooper.'
+    tags: [name:cooper-john-sherman]
+  - id: cal.1960-05-03.elections-1960-4
+    when: May 3
+    date: '1960-05-03'
+    place: yakima
+    thread: elections-1960
+    also: [space, republican-party]
+    c: 'Representative William E. Miller of New York, chairman of the Republican Congressional Committee, at Yakima, Wash.: American space achievements "have wiped out another campaign issue for this fall"; the Democrats "are no longer looking to the skies for campaign issues, because they see too many Republican satellites up there".'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 783. Names: Miller.'
+    tags: [name:miller-william-e, state:wa]
+  - id: cal.1960-05-03.defense-5
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: The House begins debate on H.R. 11998, the fiscal 1961 Defense appropriation, the argument centring on the dropped BOMARC money and new carrier.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 785.'
+  - id: cal.1960-05-03.middle-east
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: middle-east
+    also: [labor-disputes, trade]
+    c: The State Department announces that American lines have diverted 10 vessels to non-Arab ports, some with surplus grain for the United Arab Republic.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 787.'
+  - id: cal.1960-05-03.elections-1960-primaries
+    when: May 3
+    date: '1960-05-03'
+    place: florida
+    thread: elections-1960-primaries
+    c: 'Florida''s Congressional primary: every incumbent is unopposed. James M. McEwen beats Robert W. Baker for the Democratic nomination against William C. Cramer, the one Republican, in the 1st District; in the 4th James W. Dickey is disqualified, leaving Hugh M. Tartaglia; in the 6th John D. Kruse beats Richard Milne for the Republican nomination.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 788. Names: McEwen, Baker, Cramer, Dickey, Tartaglia, Kruse, Milne.'
+    gloss:
+      title: Nominees
+      text:
+        - 1st, McEwen (D), Cramer (R); 2nd, Bennett (D), J. Edward Musser (R); 3rd, Sikes (D), no Republican; 4th, Fascell (D), Tartaglia (R); 5th, Herlong (D), D. M. Ladd (R); 6th, Paul G. Rogers (D), Kruse (R); 7th, Haley (D), Henry S. Bartholomew (R); 8th, D. R. (Billy) Matthews (D), no Republican ([[w.cq-weekly-report]], May 6, 1960, 788).
+    tags: [name:james-m-mcewen, name:robert-w-baker, name:cramer-william-c, name:james-w-dickey, name:hugh-m-tartaglia, name:john-d-kruse, name:richard-milne, state:fl]
+  - id: cal.1960-05-03.elections-1960-primaries-2
+    when: May 3
+    date: '1960-05-03'
+    place: ohio
+    thread: elections-1960-primaries
+    c: 'Ohio''s Congressional primary: every incumbent is renominated; in the 10th District Oakley C. Collins of Ironton beats Homer E. Abele, who lost the seat to Walter H. Moeller in 1958, for the Republican nomination.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 788. Names: Collins, Abele, Moeller.'
+    gloss:
+      title: Nominees
+      text:
+        - 'Democrats and Republicans by district, 1 to 23: Osborne, Scherer; Sand, Clancy; Patterson, Schenck; Murphy, McCulloch; McRitchie, Latta; Frank E. Smith, Harsha; Sullivan, Clarence J. Brown; Gase, Betts; Ashley, Clifford; Moeller, Oakley Collins; Cook, Dennison; Liming, Devine; McCray, Mosher; Milhaly, Ayres; Herbert U. Smith, Moorehead; John G. Freedom, Bow; Levering, Ashbrook; Hays, Hunston; Kirwan, Stevens; Feighan, Richter; Vanik, William O. Walker; Chat Paterson, Bolton; Daniel Winston, Minshall ([[w.cq-weekly-report]], May 6, 1960, 788).'
+    tags: [name:oakley-c-collins, name:abele-homer-e, name:moeller-walter-h, state:oh]
+  - id: cal.1960-05-03.democratic-party
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: democratic-party
+    also: [elections-1960]
+    c: District of Columbia Democrats elect Humphrey's side to 25 of 26 seats on the Central Committee and Frank D. Reeves, a Humphrey man and the first Negro elected a Democratic National Committeeman, over J. C. Turner, whom Morse backed. W. John Kenney is expected to succeed A. L. Wheeler, a Morse backer, as the Central Committee's chairman.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 789. CQ notes two Negro Democratic National Committeewomen, from Wisconsin and the Virgin Islands. Names: Humphrey, Reeves, Turner, Kenney, Wheeler, Morse. Check: that Kenney succeeded.'
+    tags: [name:humphrey-hubert-h, name:reeves-frank-d, name:j-c-turner, name:w-john-kenney, name:a-l-wheeler, name:morse-wayne]
+  - id: cal.1960-05-03.elections-1960-5
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: elections-1960
+    c: 'District of Columbia voters favor change overwhelmingly: Republicans vote 3,640 to 114 (incomplete returns) that residents should vote in national elections, Democrats 16,866 to 1,052 for local self-government.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 788-789.'
+    tags: [ok:result-form]
+  - id: cal.1960-05-03.alabama
+    when: May 3
+    date: '1960-05-03'
+    place: alabama
+    thread: alabama
+    also: [elections-1960]
+    c: Alabama's Democratic "loyalists" argue that the "independents", helping the Republicans directly or indirectly, endanger the State's weight in Congress, where Sparkman and Hill head Senate committees and every House member but Huddleston heads a subcommittee.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 789. Names: Sparkman, Hill, Huddleston. Check: the day.'
+    tags: [name:sparkman-john, name:hill-lister, name:huddleston-george-jr]
+  - id: cal.1960-05-03.elections-1960-primaries-3
+    when: May 3
+    date: '1960-05-03'
+    place: alabama
+    thread: elections-1960-primaries
+    c: Sparkman wins the Democratic Senate nomination easily over two, one of them John G. Crommelin, running as "the White Man's Candidate"; Representatives Boykin and Grant, the two incumbents opposed, win easily. Republican nominees, if any, are to be made by State convention; the Democratic nomination is tantamount to election.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 789. Names: Sparkman, Crommelin, Boykin, Grant.'
+    tags: [name:sparkman-john, name:john-g-crommelin, name:boykin-frank-w, name:grant-george-m, state:al]
+  - id: cal.1960-05-03.elections-1960-primaries-4
+    when: May 3
+    date: '1960-05-03'
+    place: indiana
+    thread: elections-1960-primaries
+    c: 'Indiana''s Congressional primary: every incumbent is renominated. Ralph Harvey runs well ahead of Joel Rhodes for the Republican 10th District nomination; George H. Bowers wins the right to meet Halleck again in the 2nd (Halleck 52.2 percent in 1958); Thomas C. Cravens, without organization backing, wins the 7th from a field of four; Randall S. Harmon holds the 10th against seven.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 789. Names: Harvey, Rhodes, Bowers, Halleck, Cravens, Harmon.'
+    gloss:
+      title: Nominees
+      text:
+        - 'Democrats and Republicans by district, 1 to 11: Madden, Parker; Bowers, Halleck; Brademas, Nimtz; McCammon, Adair; Roush, Chambers; Wampler, Roudebush; Cravens, Bray; Denton, Burch; Hogan, Earl Wilson; Harmon, Harvey; Barr, Bruce ([[w.cq-weekly-report]], May 6, 1960, 789).'
+    tags: [name:harvey-ralph, name:joel-rhodes, name:george-h-bowers, name:halleck-charles-a, name:thomas-c-cravens, name:randall-s-harmon, state:in]
+  - id: cal.1960-05-03.elections-1960-6
+    when: May 3
+    date: '1960-05-03'
+    thread: elections-1960
+    c: A Gallup poll has Kennedy widening his lead over Nixon, 54 to 46 percent, after a 50–50 tie in March and 53 to 47 in April.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 789. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-05-03.democratic-party-2
+    when: May 3
+    date: '1960-05-03'
+    thread: democratic-party
+    also: [georgia, elections-1960]
+    c: 'Lt. Gov. Garland T. Byrd tells CQ that Butler''s threat of poorer seats and hotels at the convention for States behind in dues had nothing to do with it: "We just decided it was a just debt."'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. Names: Byrd, Butler.'
+    tags: [name:byrd-garland, name:paul-m-butler, state:ga]
+  - id: cal.1960-05-03.elections-1960-nomination
+    when: May 3
+    date: '1960-05-03'
+    thread: elections-1960-nomination
+    also: [democratic-party]
+    c: 'Truman, told of the instruction: "I made it perfectly clear to them that I would not be bound by the unit rule" and that he would not come under it, though the rest of the delegation might.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. Names: Truman.'
+    tags: [name:truman-harry-s, state:mo]
+  - id: cal.1960-05-03.labor
+    when: May 3
+    date: '1960-05-03'
+    thread: labor
+    also: [congress]
+    c: 'The AFL-CIO Executive Council calls the 86th Congress''s record "a record of failure": in four months only a civil rights bill "so feeble and so limited in scope that its value is dubious". It asks Social Security health benefits, a $1.25 minimum wage, school and depressed-area grants, more housing, common-site picketing and a federal pay raise, among others.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 801.'
+    gloss:
+      title: The Council's asks
+      text:
+        - Social Security health benefits for the aged; a $1.25 minimum wage; federal school-construction grants; grants to depressed areas; more housing starts; broader public housing, slum clearance and urban redevelopment and a middle-income program; common-site picketing; a federal pay raise; an end to the decline in farm income; minimum federal standards for State unemployment compensation ([[w.cq-weekly-report]], May 6, 1960, 801).
+  - id: cal.1960-05-03.space-2
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: space
+    also: [congress]
+    c: 'House Science and Astronautics brings in a clean bill, H.R. 10249, revising the Space Act as Eisenhower asked: NASA alone runs the nonmilitary program; the President''s planning duties and the Space Council go; he decides whether NASA or Defense develops each new launch vehicle; the government may take a royalty-free license to inventions of NASA''s contractors. Against his request a civilian-military coordinating board replaces the liaison committee.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 802. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-05-03.foreign-aid-3
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Senate Foreign Relations puts off for two weeks S. 3074, joining the International Development Association with a first subscription of $320,290,000, at Aiken''s request: he is having it studied whether "there is the need for this new agency" beside the World Bank, the Loan Fund and the Export-Import Bank.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 802. Names: Aiken.'
+    tags: [name:aiken-george-d]
+  - id: cal.1960-05-03.press-and-broadcasting
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: press-and-broadcasting
+    also: [congress]
+    c: 'WABC manager Ben Hoberman testifies Allan Freed, fired for refusing a payola affidavit, had to pay the station $10,000 for plugging each of three theater shows he sponsored; ABC president Goldenson calls the payments proper and says Clark got no preference over Freed. The subcommittee''s mail survey: 130 distributors paid $263,244 in two years to 207 disc jockeys and others and 12 stations.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 803-804. Names: Hoberman, Freed, Goldenson, Clark. Check: the survey figures'' day of release.'
+    tags: [name:ben-hoberman, name:allan-j-freed, name:leonard-h-goldenson, name:dick-clark]
+  - id: cal.1960-05-03.health
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: health
+    also: [congress, consumers]
+    c: Samuel Loube, once president of the capital's Diabetic Society, calls Diabinese "valuable" for some patients but capable of serious side effects, and wishes drug advertising more restrained. Dirksen again forces a recess; Kefauver says he "misunderstands the issue", which is whether the makers claimed too much.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 803. Names: Loube, Dirksen, Kefauver.'
+    tags: [name:samuel-d-loube, name:dirksen-everett, name:kefauver-estes]
+  - id: cal.1960-05-03.jobs-and-wages-3
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: House Post Office and Civil Service, on H.R. 9883, rejects a 10 percent federal pay raise 10-12 and a 6 percent one 2-20.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 805.'
+  - id: cal.1960-05-03.jobs-and-wages-2
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'William C. Doherty of the Letter Carriers, to Senate Post Office: postal workers are underpaid and should not wait on the government survey, which leaves them out; four other studies in seven years were ignored and "semi-suppressed", presumably for not giving the results the Administration wanted.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 805. Names: Doherty.'
+    tags: [name:doherty-william-c]
+  - id: cal.1960-05-03.confirmations
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: confirmations
+    also: [congress]
+    c: 'Dodd says he will "see that the record is made clear" on why Connole, regarded as the consumers'' protector on the Federal Power Commission, was not reappointed; Proxmire also asks an explanation. May 4: Dodd urges holding Donegan''s confirmation until Eisenhower gives one, and Monroney says he thinks Nixon and Rogers chose Donegan and Sweeney.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 806. Eisenhower told his Apr. 27 news conference: "I think I can get a better man." Hagerty, announcing the names May 2, said the President was dropping the practice of naming consumer, oil or gas representatives. Names: Dodd, Connole, Proxmire, Donegan, Monroney, Nixon, Rogers, Sweeney, Hagerty, Eisenhower.'
+    tags: [name:dodd-thomas-j, name:connole-william-r, name:proxmire-william, name:donegan-thomas-j, name:monroney-almer-s, name:nixon-richard-m, name:rogers-william-p, name:sweeney-paul-a, name:hagerty-james-c, name:eisenhower-dwight-d]
+  - id: cal.1960-05-03.economy-3
+    when: May 3
+    date: '1960-05-03'
+    place: washington
+    thread: economy
+    also: [congress, cities-and-housing]
+    c: 'The six Democrats of the Senate unemployment committee bring in S. 3471, $3 billion against recessions: $1 billion each to speed federal works, lend for State and local works and buy FHA and VA mortgages on cheaper homes, started when unemployment has risen six months and passed 5 percent, and ended at will below 5.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 815. Co-sponsors: Clark, McCarthy, McNamara, Randolph, Hartke, McGee. Names: Clark, McCarthy, McNamara, Randolph, Hartke, McGee.'
+    tags: [name:clark-joseph-s, name:mccarthy-eugene-j, name:mcnamara-patrick-v, name:randolph-jennings, name:hartke-rupert-v, name:mcgee-gale-w]
   - id: cal.1960-05-04.elections-1960
     when: May 4
     date: '1960-05-04'
@@ -1724,12 +2213,13 @@ entries:
     when: May 4
     date: '1960-05-04'
     thread: medicare
-    c: 'Flemming''s plan, "medicare": for those over sixty-five with incomes under $2,500 ($3,800 a couple), a fee of $24 a year; after the first $250 of costs ($400 a couple), 80 percent of 180 days in hospital, nursing homes and most other costs. Run by the States; federal and State governments $600 million each, the federal share from general revenues.'
-    n: '[[w.sundquist-politics-and-policy]], 304. See [[cal.1960-03-31.medicare]]. Names: Flemming.'
+    c: 'Flemming''s plan, "medicare": for those over sixty-five with incomes under $2,500 ($3,800 a couple), a fee of $24 a year; after the first $250 of costs ($400 a couple), 80 percent of 180 days in hospital, nursing homes and most other costs. Run by the States; federal and State governments $600 million each, the federal share from general revenues.{1} Flemming puts it to Ways and Means; under it the States, with federal approval, pay 80 percent (all for public assistance) of 180 days of hospital care, 365 of nursing home and home care, surgery, X-ray and laboratory to $200, physicians, dentists, drugs to $350, private nurses and restoration; recipients of public assistance pay no fee. The other choice is a half subsidy of a private policy, up to $60. The federal share runs from a third to two thirds, 50 percent on average; public assistance grants may rise $100 million a year; about 12 million of 16 million aged qualify. He tells the Committee that about 49 percent of the 16 million aged have some health insurance, but "only a comparatively small percentage" against long illnesses, and that federal money would come from general revenues, not a payroll tax on earnings under $4,800, to "concentrate governmental assistance" for the "most effective and most responsible use of federal and state funds".{2}'
+    n: '[[w.sundquist-politics-and-policy]], 304; [[w.cq-weekly-report]], May 6, 1960, 793-795. Check: CQ p. 793 gives Mar. 4 for Flemming''s announcement, a slip for May 4. See [[cal.1960-03-31.medicare]]. Names: Flemming.'
     src:
-      c: e2e4668d
+      c: 878373af
       rows:
-        - 'w.sundquist-politics-and-policy 304: all'
+        - 'w.sundquist-politics-and-policy 304: 1'
+        - 'w.cq-weekly-report May 6, 1960, 793-795: 2'
     tags: [name:flemming-arthur-s]
     time_range:
       - 1960-05-04T13:00Z
@@ -2192,8 +2682,18 @@ entries:
     date: '1960-05-04'
     place: washington
     thread: jobs-and-wages
-    c: House passes the area redevelopment bill, S. 722.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    also: [congress]
+    follows:
+      - cal.1960-05-04.jobs-and-wages-8
+      - cal.1960-05-04.jobs-and-wages-4
+    c: House passes the area redevelopment bill, S. 722.{1} Spence moves the Banking committee's $251 million measure in place of the Senate's $389.5 million bill, passed 49–46 on Mar. 23, 1959; Haley forces a 30-minute reading; Widnall offers the Administration's $50 million loan fund and $3 million of technical aid, refused 77–152 though Halleck raises a veto. McDonough's motion to recommit fails, 162–223; the House passes, 202–184, the one large amendment tightening the bar against moving industry from the East.{2}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], May 6, 1960, 784. The order: after [[cal.1960-05-04.jobs-and-wages-8]] and [[cal.1960-05-04.jobs-and-wages-4]], the roll calls on procedure and the amendments come before passage ([[w.cq-weekly-report]], May 6, 1960, 784). Names: Spence, Haley, Widnall, Halleck, McDonough.'
+    src:
+      c: bbca691d
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report May 6, 1960, 784: 2'
+    tags: [name:spence-brent, name:haley-james-a, name:widnall-william-b, name:halleck-charles-a, name:mcdonough-gordon-l]
   - id: cal.1960-05-04.transportation
     when: May 4
     date: '1960-05-04'
@@ -2201,6 +2701,128 @@ entries:
     thread: transportation
     c: Senate passes S. 3189, on rebuilt vessels in the coastwise trade.
     n: '[[w.cq-weekly-report]], July 1, 1960, 1131.'
+  - id: cal.1960-05-04.space
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: space
+    also: [democratic-party]
+    c: 'The Democratic Advisory Council''s Committee on Science and Technology calls the Administration''s space effort "faltering and uncertain": "We must seize the initiative (from Russia) by imaginatively defining, soundly organizing and adequately financing America''s future in space."'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 783. Check: the place.'
+  - id: cal.1960-05-04.jobs-and-wages-8
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'By the rare Calendar Wednesday rule, after the Rules Committee held it for a year, the House takes up S. 722, area redevelopment. James C. Davis of Georgia forces eight record votes and a reading of the Journal, more than five hours of delay: his motions to table McCormack''s motions to dispense with further proceedings fail, 167–222 and 152–231; McCormack''s to end debate on that and to dispense carry, 223–164, 222–160, 235–153, 237–151, 238–148 and 238–150. Halleck demands a test vote and the House takes it up 221–171.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 784; 820-822 (the roll calls). McCormack''s motion to dispense with the quorum call began the delay. Last use of the rule Feb. 15, 1950, on the Fair Employment Practices bill. Names: Davis, McCormack, Halleck, Spence, Rayburn.'
+    tags: [name:davis-james-c, name:mccormack-john-w, name:halleck-charles-a, name:spence-brent, name:rayburn-sam]
+    aliases: [cal.1960-05-04.jobs-and-wages-7]
+  - id: cal.1960-05-04.jobs-and-wages-10
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    follows:
+      - cal.1960-05-04.jobs-and-wages
+    c: 'S. 722 as the House passed it: an Area Redevelopment Administration with a cabinet board and public committee; industrial areas of 6 percent unemployment or more, with long joblessness, and rural areas of low farm income; two $75 million revolving loan funds, $50 million in loans and $35 million in grants for public facilities, $4.5 million a year for technical aid, $1.5 million for training and $10 million in trainees'' pay; federal share up to 65 percent, loans up to 30 years at half a point above the Treasury rate; wage-and-hour law on projects; urban renewal money for commercial and industrial redevelopment.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 784-785.'
+  - id: cal.1960-05-04.jobs-and-wages-4
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'House amendments to S. 722: Halpern''s, no money to move an industry where unemployment would rise in the area left, and Flood''s, at least 6 percent unemployment when aid is sought, carry. Saylor''s for $150 million in the Widnall loans, Conte''s to drop the $35 million in facility grants (67–135) and his $200 million loan substitute, and Van Zandt''s $158 million substitute fail.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 785. Names: Halpern, Flood, Saylor, Conte, Van Zandt, Widnall.'
+    tags: [name:halpern-seymour, name:flood-daniel-j, name:saylor-john-p, name:conte-silvio-o, name:van-zandt-james-e, name:widnall-william-b]
+  - id: cal.1960-05-04.jobs-and-wages-5
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'House debate on S. 722. Perkins Bass: it fails "to identify the really hard-core depressed areas" and would "entice industry away" from one area to another. Flood: "not a handout bill" but jobs and hope for young people at home. McDonough: it would aid unsuccessful competitors against those without government backing. Patman: "an effort to help our own people" as other countries are now helped.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 785. Names: Bass, Flood, McDonough, Patman.'
+    tags: [name:bass-perkins, name:flood-daniel-j, name:mcdonough-gordon-l, name:patman-wright]
+  - id: cal.1960-05-04.congress-powell
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: congress-powell
+    also: [congress, elections-1960]
+    c: The Senate, 56–16, sends to Rules and Administration John J. Williams's S. Res. 285 (offered Mar. 8) to investigate charged political deals involving Representative Adam C. Powell, on Lyndon Johnson's motion, for anticipated quiet burial. Johnson sees "no reason why the Senate should be snooping around" to judge House members; Williams answers that improper activity in a national election is under either house's jurisdiction. Powell's name is not spoken; Williams reads Drew Pearson's columns on deals with both parties in 1956 and 1958 into the Record.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 786. Names: Williams, Powell, Johnson, Pearson.'
+    tags: [name:williams-john-j, name:powell-adam-clayton-jr, name:johnson-lyndon-b, name:pearson-drew]
+  - id: cal.1960-05-04.congress-3
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: congress
+    c: Congress sends the President H.R. 10234, Commerce and related agencies for fiscal 1961, $729,624,375. The Senate, 38–46, refuses to stand on John J. Williams's amendment barring free or cut-rate travel for government officials on American-flag ships, then recedes by voice; the House conferees Preston, Albert Thomas, Cannon, Bow and Taber would not take it.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 786. Names: Williams, Preston, Thomas, Cannon, Bow, Taber.'
+    tags: [name:williams-john-j, name:prince-h-preston, name:thomas-albert, name:cannon-clarence, name:bow-frank-t, name:taber-john]
+  - id: cal.1960-05-04.labor-disputes
+    when: May 4
+    date: '1960-05-04'
+    place: new-york
+    thread: labor-disputes
+    also: [middle-east, court]
+    c: A federal court of appeals refuses an injunction against the picketing of the *Cleopatra* in New York harbor, begun Apr. 13 by the Seafarers over the blacklisting of American ships that call at Israeli ports, upholding the district court.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 787.'
+  - id: cal.1960-05-04.labor-disputes-2
+    when: May 4
+    date: '1960-05-04'
+    thread: labor-disputes
+    also: [middle-east]
+    c: Meany, after meeting State and Labor Department officials, declines to call off the pickets of the *Cleopatra*.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 787. Names: Meany.'
+    tags: [name:meany-george]
+  - id: cal.1960-05-04.elections-1960-rockefeller
+    when: May 4
+    date: '1960-05-04'
+    thread: elections-1960-rockefeller
+    also: [elections-1960-nixon, republican-party]
+    c: 'Nixon: Rockefeller has "tremendous support throughout the country for national office among the Republicans"; asked if he should be the Vice Presidential nominee, "That question should be put to Governor Rockefeller." Rockefeller: this changes his position against the Vice Presidency not "in the slightest."'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 791. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson]
+  - id: cal.1960-05-04.health
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: health
+    also: [congress, consumers]
+    c: Kefauver submits a Food and Drug Administration report that Pfizer's October 1958 letter to every doctor on Diabinese "contained misleading comparisons" and that the agency "strongly rebuked" Pfizer for it and for not clearing it; McKeen denies it misled, puts the omission to a misunderstanding and says an approved letter followed.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 803. Names: Kefauver, McKeen.'
+    tags: [name:kefauver-estes, name:john-e-mckeen]
+  - id: cal.1960-05-04.jobs-and-wages-6
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'House Post Office and Civil Service rejects 7.5 percent 9-13, then orders reported H.R. 9883 amended, 16-4: 9 percent from July 1 for 1.6 million federal workers, at least $350 a year, about $810 million a year; the 1958 postal 2.5 percent, due to expire Jan. 29, 1961, is made permanent, there and in H.R. 9890.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 805. Chairman Tom Murray, Rees, Gross and Johansen reportedly voted no. The 1.6 million take in 960,000 classified and 550,000 postal workers. Names: Murray, Rees, Gross, Johansen.'
+    tags: [name:tom-murray, name:edward-h-rees, name:gross-h-r, name:johansen-august-e]
+  - id: cal.1960-05-04.economy-5
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'House Interior orders reported H.R. 8860 amended: when lead falls below 17 cents a pound or zinc below 14.5, small producers (no more than 2,000 tons of either a year) get the difference, up to $4,840,000 a year until Dec. 31, 1965.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 806.'
+  - id: cal.1960-05-04.confirmations
+    when: May 4
+    date: '1960-05-04'
+    place: washington
+    thread: confirmations
+    also: [congress]
+    c: Senate Commerce hears Timothy J. Murphy, nominated to the Interstate Commerce Commission, a Democrat who seconded Nixon at the 1956 Republican convention and believes Nixon had no part in his choice, and Earl Kintner, renamed to head the Trade Commission, who says with self-regulation and FTC policing "we need no more restrictive legislation".
+    n: '[[w.cq-weekly-report]], May 6, 1960, 806. Names: Murphy, Nixon, Kintner.'
+    tags: [name:timothy-j-murphy, name:nixon-richard-m, name:kintner-earl-w]
   - id: cal.1960-05-05.soviet-union
     when: May 5–7
     date: '1960-05-05'
@@ -3078,6 +3700,74 @@ entries:
     c: De Gaulle congratulates Robert Abdesselam, deputy for Algiers, on the coolness by which he escaped an odious attack, and wishes him a quick recovery.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 354. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Abdesselam. Check: the day of the attack.'
     tags: [name:de-gaulle-charles, name:robert-abdesselam, ok:fields-place]
+  - id: cal.1960-05-05.defense-9
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: defense
+    also: [congress]
+    follows:
+      - cal.1960-05-05.defense-8
+    c: 'The House passes, 377–3, and sends the Senate H.R. 11998, $39,337,867,000 for Defense in fiscal 1961, the committee''s total, $121,967,000 above the revised request: military personnel $11,818,760,000, operation and maintenance $10,353,092,000, procurement $12,948,627,000, research $4,217,388,000; Army $9,403,440,000, Navy $11,900,675,000, Air Force $16,843,752,000, Secretary''s office $1,190,000,000. It drops the Navy''s $293 million conventional carrier and cuts BOMARC, adding fighters, $250 million of airlift, Polaris, anti-submarine war and an airborne alert.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 785. No amendment sought to restore BOMARC or the carrier.'
+  - id: cal.1960-05-05.defense-10
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'The Defense bill as passed: a $660 million ceiling on travel; $80 million of Military Air Transport Service funds only for commercial airlift; flight pay for 97,546 officers, reserve officers aside; $150 million transferable among appropriations.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 785.'
+  - id: cal.1960-05-05.defense-8
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'The House refuses amendments to the Defense bill: Broyhill''s on administration ceilings and $20 million for the Secretary''s office; McDowell''s on inventions the United States does not own (37–104); Santangelo''s to bar payment to contractors who hire retired officers as salesmen within two years (53–89); Baldwin''s to end the $80 million commercial airlift rule; O''Hara''s on low bidders and private facilities.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 785-786. Names: Broyhill, McDowell, Santangelo, Baldwin, O''Hara.'
+    tags: [name:broyhill-joel-t, name:mcdowell-harris-b-jr, name:santangelo-alfred-e, name:baldwin-john-f-jr, name:ohara-james-g]
+  - id: cal.1960-05-05.congress-4
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: congress
+    c: Herman T. Schneebeli and Douglas H. Elliott, Republicans of Pennsylvania's 17th and 18th Districts, are sworn into the House, making it 280 Democrats, 153 Republicans and 4 vacancies.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 787. Names: Schneebeli, Elliott.'
+    tags: [name:schneebeli-herman-t, name:elliott-douglas-h, state:pa]
+  - id: cal.1960-05-05.medicare
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: medicare
+    c: 'The Administration plan meets opposition in both parties, chiefly for its cost and its need of State legislatures'' action and money. Flemming: Texas and possibly one or two others may have to amend their constitutions to take part.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: Flemming.'
+    tags: [name:flemming-arthur-s]
+  - id: cal.1960-05-05.medicare-2
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: medicare
+    also: [republican-party]
+    c: 'Goldwater on the Administration plan: "It can be dressed up, painted, pictured as voluntary, but any way it is put," it "is socialized medicine."'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: Goldwater.'
+    tags: [name:goldwater-barry-m]
+  - id: cal.1960-05-05.medicare-3
+    when: May 5
+    date: '1960-05-05'
+    thread: medicare
+    also: [labor]
+    c: 'Meany: the plan "has evidently been shaped to meet the political demands of an election year"; labor wants one on "the proven, sound principle of social insurance", a worker insuring his retirement health benefits by payments while he works.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: Meany.'
+    tags: [name:meany-george]
+  - id: cal.1960-05-05.economy-2
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: House Banking and Currency orders reported S. 2611, freeing small business investment companies to make any form of equity investment and ending the rule that borrowers buy their shares.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 804.'
   - id: cal.1960-05-06.voting-rights
     when: May 6
     date: '1960-05-06'
@@ -3506,6 +4196,277 @@ entries:
     c: Rhode Island's Democratic State convention is to choose national delegates.
     n: '[[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: whether it met as announced.'
     tags: [state:ri]
+  - id: cal.1960-05-06.jobs-and-wages-5
+    when: May 6
+    date: '1960-05-06'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'The Senate, 45–32, sends the President the House''s S. 722, $251 million of grants and loans for chronically depressed industrial and rural areas; the Administration''s $53 million plan for industrial areas is defeated. CQ: a victory for the Democratic liberals over delaying Republicans and Southern Democrats.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 784. CQ gives the Senate vote as May 6 in an issue closing that week.'
+  - id: cal.1960-05-06.elections-1960-primaries-5
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    c: 'CQ previews Maryland''s May 17 primary: the Presidential preference vote and the contests for the House.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Check: the day.'
+    gloss:
+      title: Candidates
+      text:
+        - '1st: Thomas F. Johnson (D); Miller, William H. Lloyd (R). 2nd: Brewster (D); Fife Symington (R). 3rd: Garmatz, Bertorelli, Maurice J. O''Connell, Edward R. Milanicz (D); Robert J. Gerstung (R). 4th: Fallon, Dippel (D); Melvin R. Kenney (R). 5th: Lankford, Green, Ray Martin (D); Lancaster, Frank W. Vanderhoof, Clifton L. Clevenger, Robert E. Ennis, Henry J. Laque Jr., William E. Smith (R). 6th: Foley, Claude A. Taylor (D); Mathias, R. Byng Duvall, James A. Buchanan IV (R). 7th: Friedel, Herbert R. O''Conor Jr., Morris Dvoskin, Raymond Faby, John Francis Nee (D); Sarah McNicol Bendann, David M. Blum, David Halley (R) ([[w.cq-weekly-report]], May 6, 1960, 790).'
+    tags: [state:md]
+  - id: cal.1960-05-06.elections-1960-primaries-9
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: 'CQ: Kennedy is almost sure to win Maryland''s May 17 primary but may not hold all its delegates past the first ballot the law binds. Morse hopes for 35 to 49 percent; Lar Daly and Andrew J. Easter also run; no Republican is entered, the delegation expected for Nixon. Torbert Macdonald, Kennedy''s Harvard roommate, runs an organization reaching every county and, reportedly, the precincts; Kennedy plans several days there.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: Kennedy, Morse, Daly, Easter, Nixon, Macdonald.'
+    tags: [name:kennedy-john-f, name:morse-wayne, name:lar-daly, name:andrew-j-easter, name:nixon-richard-m, name:macdonald-torbert-h, state:md]
+  - id: cal.1960-05-06.elections-1960-primaries-2
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: Several of Gov. Tawes's administration have endorsed Kennedy; Tawes has not, despite reports he might, wanting a free hand as head of the delegation, his attitude "cool but impeccable hospitality" by Maryland reporters; he may lead it to another man after the first ballot. Several prominent Maryland Democrats reportedly favor Symington or Stevenson.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: Tawes, Kennedy, Symington, Stevenson. Check: the day.'
+    tags: [name:tawes-j-millard, name:kennedy-john-f, name:symington-william-s, name:stevenson-adlai-e, state:md]
+  - id: cal.1960-05-06.elections-1960-primaries-3
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: 'Maryland''s 1st District: former Representative Edward T. Miller is favored for the Republican nomination to oppose Representative Thomas F. Johnson, who unseated him in 1958.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: Miller, Johnson. Check: the day.'
+    tags: [name:edward-t-miller, name:johnson-thomas-f, state:md]
+  - id: cal.1960-05-06.elections-1960-primaries-4
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: In Maryland's 7th District Herbert R. O'Conor Jr. accuses Samuel N. Friedel of "flip-flop" votes on the Landrum-Griffin law; Friedel charges O'Conor "categorically compounded his fiscal immaturity" by backing a Republican measure to lift the ceiling on long-term bond interest.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: O''Conor, Friedel. Check: the day.'
+    tags: [name:herbert-r-oconor-jr, name:friedel-samuel-n, state:md]
+  - id: cal.1960-05-06.mayors
+    when: By May 6
+    date: '1960-05-06'
+    place: st-paul
+    thread: mayors
+    also: [republican-party]
+    c: In St. Paul's nominally nonpartisan mayoralty election George Vavoulis, a Republican-backed florist, beats City Commissioner Adrian P. Winkel, backed by the Democratic-Farmer-Labor party, on mostly local issues; State Republicans take it as a cheering sign.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 792. Names: Vavoulis, Winkel. Check: the day of the election.'
+    tags: [name:george-vavoulis, name:adrian-p-winkel, state:mn]
+  - id: cal.1960-05-06.medicare-17
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [congress]
+    c: 'CQ: two approaches divide the parties, compulsory insurance through Social Security (H.R. 4700, for 15.6 million, taxes a quarter percent more on each side) and a choice between subsidized care and private insurance. Both sides seem agreed the aged need help and that private carriers alone cannot give it cheaply enough; a veto is forecast for any bill straying far from the Administration''s guidelines.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 793. Check: the day. HEW figures for 1958: individual policies returned 48.6 cents of the premium dollar, nonprofit group plans 94.7.'
+  - id: cal.1960-05-06.medicare-18
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [congress, elections-1960]
+    c: Democrats look for Ways and Means to approve a revised Forand plan the second week of May, and McNamara, chairman of the Senate subcommittee on the aged, is expected to bring in a new Senate version then, reportedly adding direct federal grants for those Social Security does not cover. Advocates of a compromise reportedly urge dropping the survivors and dependents, about 4 million.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 793-794. Names: McNamara, Forand. Check: the day; that the bills came.'
+    tags: [name:mcnamara-patrick-v, name:forand-aime-j]
+  - id: cal.1960-05-06.medicare-19
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    c: Forand tells CQ his plan would free insurers to concentrate on younger people and strengthen their cover.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 793. Names: Forand. Check: the day.'
+    tags: [name:forand-aime-j]
+  - id: cal.1960-05-06.medicare-4
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    also: [congress]
+    c: 'CQ on the Forand bill: unlike Britain''s service it insures, with free choice of hospitals and surgeons and no government control of medicine; many critics call it a wedge for socialized medicine and predict pressure to extend it to all workers, a contention CQ finds could be used against parts of the Administration plan too.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 794. It estimates the 1960 cost at $1.12 billion, .53 percent of taxable payroll, .73 percent over the long term; the Kennedy bill adds some 640,000 disabled. Check: the day.'
+  - id: cal.1960-05-06.medicare-5
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    also: [congress]
+    c: 'Representative Burr P. Harrison calls the plan a "Townsend plan-Rube Goldberg scheme", "more socialistic and more unsound and ultimately more expensive" than any Democratic proposal. Gov. Rockefeller says it could bring "a very serious fiscal situation, very high costs and cumbersome administration" and backs cover under Social Security. Gov. Meyner: it "sounds absolutely stupid to me."'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: Harrison, Rockefeller, Meyner. Check: the day.'
+    tags: [name:harrison-burr-p, name:rockefeller-nelson, name:robert-b-meyner]
+  - id: cal.1960-05-06.medicare-6
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [republican-party, congress]
+    c: Halleck finds it "the most fair and comprehensive plan yet offered" against illness that would wipe out the savings of the aged; the ten Republicans on Ways and Means ask "careful and earnest consideration" and call it testimony to the party's diligence.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: Halleck. Check: the day.'
+    tags: [name:halleck-charles-a]
+  - id: cal.1960-05-06.medicare-7
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [democratic-party, congress]
+    c: McNamara calls the plan "confusing and inefficient", the Administration's contortions to placate those who want little or no insurance for the elderly, its use of private companies "compulsory subsidization" by taxpayers. Lyndon Johnson says it needs careful study, shows the need is recognized, so a solution can be found, leaves details to the Democratic Congress and credits those who brought the matter to public view.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: McNamara, Johnson. Check: the day.'
+    tags: [name:mcnamara-patrick-v, name:johnson-lyndon-b]
+  - id: cal.1960-05-06.medicare-8
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [congress]
+    c: 'Javits, sponsor of the private insurance bill: the essential point is that all sides now recognize a need and that appreciable federal money will be required.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 795. Names: Javits. Check: the day.'
+    tags: [name:javits-jacob-k]
+  - id: cal.1960-05-06.medicare-9
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    also: [lobbying, elections-1960]
+    c: 'CQ: health insurance for the aged is a dominant issue of the session, its force in November immense, many Democrats believing it wins if the Administration seems not to care; nearly every major pressure group in Washington has taken a side.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 796. Check: the day.'
+    tags: [ok:fields-place]
+  - id: cal.1960-05-06.lobbying
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: lobbying
+    also: [medicare, congress]
+    c: 'CQ: a spot check of congressional offices finds 60 to 75 percent of the Forand mail in favor, mostly form letters and postcards; the opposing mail, many members say, is largely original letters. The AMA and its allies argue a few thoughtful letters outweigh many forms, and that pro-Forand mail has fallen since the Ways and Means vote of Mar. 31.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 797. Check: the day.'
+    tags: [ok:name-untagged]
+  - id: cal.1960-05-06.medicare-10
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    also: [lobbying]
+    c: The American Medical Association lists the national organizations opposed to Forand-type legislation, among them the Farm Bureau, the bar, the Chamber of Commerce, the manufacturers, the Grange and the insurers.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 797. CQ: the American Nurses Association favors the bill; the American Hospital Association, though allied with the AMA, said in 1958 that Social Security funds "may be necessary ultimately". Check: the day.'
+    gloss:
+      title: Opponents
+      text:
+        - 'The AMA''s list: American Farm Bureau Federation, American Bar Association, National Retail Merchants Association, Chamber of Commerce of the U.S., National Association of Retail Druggists, American Medical Association, American Hospital Association, American Association of Retired Persons, National Retired Teachers Association, American Academy of General Practice, American College of Radiology, American Dental Association, American Hotel Association, American Life Convention, American Mutual Insurance Alliance, American Nursing Home Association, American Pharmaceutical Association, American Society of Internal Medicine, Association of American Physicians and Surgeons, Blue Shield Medical Care Plans, College of American Pathologists, Council of State Chambers of Commerce, Health Insurance Association of America, Insurance Economics Society of America, International Association of Accident and Health Underwriters, National Association of Insurance Brokers, Life Insurance Association of America, National Association of Life Underwriters, National Association of Manufacturers, National Federation of Independent Business, National Grange, National Taxpayers Conference ([[w.cq-weekly-report]], May 6, 1960, 797).'
+  - id: cal.1960-05-06.medicare-11
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [lobbying, congress]
+    c: Representative Thomas B. Curtis, who voted against the Forand bill, says the AFL-CIO's grass-roots campaign, made its top goal early in the year, has failed, the issue "synthetic" and not caught on with the rank and file, the huge mail mostly forms; he calls the Auto Workers' postcard's verse, a plea to God, "blasphemous" out of context, and says unions use emotion, not argument.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 797-798. Names: Curtis. Check: the day.'
+    tags: [name:curtis-thomas-b]
+  - id: cal.1960-05-06.medicare-12
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [lobbying, congress]
+    c: 'Representative Machrowicz: the AFL-CIO has been "tremendously effective"; forms are no measure, but almost 90 percent of the bona fide letters from his district favor the bill; the Detroit rally shows the Forand bill the day''s most important issue at the grass roots; much opposing mail comes from outside, a large bloc to him and other Ways and Means members from Omaha, seat of the Mutual Life Insurance Co. of Omaha.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 798. Names: Machrowicz. Check: the day.'
+    tags: [name:machrowicz-thaddeus-m, state:mi]
+  - id: cal.1960-05-06.medicare-13
+    when: By May 6
+    date: '1960-05-06'
+    place: washington
+    thread: medicare
+    also: [lobbying, congress]
+    c: 'Representatives Herlong and Betts of the Ways and Means subcommittee: labor succeeded by keeping the issue in view, but much of the mail is from older people answering union pamphlets who do not understand the bill, many of them, Herlong says, ineligible for Social Security or complaining of medicine costs it would not cover. Betts: unions unfairly paint opponents as against any aid to the aged.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 798. Names: Herlong, Betts. Check: the day.'
+    tags: [name:herlong-a-sydney-jr, name:betts-jackson-e]
+  - id: cal.1960-05-06.medicare-14
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    also: [lobbying]
+    c: 'The AMA''s latest objections to the Forand bill: poorer care and crowded hospitals; "socialized medicine", limited for now, with federal control of funds, benefits and standards; next, lower ages and wider cover; rising cost; a break with cash benefits that curbs how the aged spend and is inflationary; no help to the poorest on public assistance; private insurance advancing, the insurers'' association expecting 60 percent of those who want it covered by the end of 1960 and 90 percent of the aged by 1970; less room to experiment; limited choice of doctor and hospital; harm to the doctor-patient tie.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 799. Check: the day.'
+  - id: cal.1960-05-06.medicare-15
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    also: [elections-1960, congress]
+    c: 'CQ: 1960 may be the first year Forand-type plans, before Congress almost yearly since the late 1930s, play a decisive part in a national election, the 16 million aged and their children a sizable bloc; Democrats seek to own the issue, Morse, Humphrey and Kennedy with bills (S. 881, 1151, 2915) and Symington endorsing, against an Administration opposed to Social Security financing; many observers expect Democrats to pass such a bill and defy the President to veto it.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 799. Facts: 15.8 million were 65 or over on Jan. 1, 1960, 40 percent with private plans (798). Names: Morse, Humphrey, Kennedy, Symington. Check: the day.'
+    tags: [name:morse-wayne, name:humphrey-hubert-h, name:kennedy-john-f, name:symington-william-s]
+  - id: cal.1960-05-06.medicare-16
+    when: By May 6
+    date: '1960-05-06'
+    thread: medicare
+    c: 'Curtis notes the 1959 law guaranteeing loans for private nursing homes: over 2,000 inquiries already, with almost no publicity. Opponents say federal aid already covers the neediest aged.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 799. Names: Curtis. Check: the day.'
+    tags: [name:curtis-thomas-b]
+  - id: cal.1960-05-06.congress-3
+    when: May 6
+    date: '1960-05-06'
+    thread: congress
+    c: 'CQ''s box score of major legislation, 86th Congress, as of May 6: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 153 Republicans, 4 vacancies. Of 25 bills one, civil rights, is signed and the Mutual Security bill is in conference; none is vetoed. Dated since Apr. 29: the Senate passes Mutual Security and reports the wheat bill, May 2; the House passes depressed areas, May 4; civil rights is signed, May 6.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, ii.'
+    tags: [boxscore:1960-05-06]
+  - id: cal.1960-05-06.elections-1960-2
+    when: By May 6
+    date: '1960-05-06'
+    place: indiana
+    thread: elections-1960
+    c: Analysts of both parties are pleased with Indiana, setting the totals against Eisenhower's 351,903 and Kefauver's 242,842 in the 1956 primary and the six of 11 House districts the Democrats took in 1958. Senator Capehart, a supporter of Rockefeller's candidacy, had aided Nixon's Indiana campaign. Frank Beckwith said he knew of no other Negro who had run for President.
+    n: '[[w.cq-weekly-report]], May 6, 1960, 789. Names: Capehart, Rockefeller, Nixon, Beckwith, Kefauver. Check: the day. CQ prints "Beckwirth".'
+    tags: [name:kefauver-estes, name:capehart-homer-e, name:rockefeller-nelson, name:nixon-richard-m, name:frank-beckwith]
+  - id: cal.1960-05-06.congress-4
+    when: May 6
+    date: '1960-05-06'
+    place: washington
+    thread: congress
+    c: 'Appropriations of the 86th Congress''s second session as of May 6: Commerce, the District of Columbia, Interior and the 1960 supplementals final; Treasury-Post Office passed by both houses; Executive Offices, Independent Offices, Labor-HEW and State-Justice-Judiciary passed by the House alone; Defense reported in the House.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 811. CQ''s table leaves Agriculture, Legislative, Public Works and Mutual Security blank. Check: the table''s Defense row does not yet show the House passage of May 5 (785).'
+    gloss:
+      title: Appropriations, requested, then as passed or final (CQ, p. 811)
+      text:
+        - 'Commerce (H.R. 10234): requested $799,615,000; House $760,522,235; Senate $738,388,300; final $729,624,375.'
+        - 'Defense (H.R. 11998): requested $39,335,000,000; House committee $39,337,867,000.'
+        - 'District of Columbia (H.R. 10233), federal payment: requested $34,533,000; House $27,533,000; Senate $28,533,000; final $27,533,000. District payment: requested $242,403,000; House $237,118,276; Senate $240,089,152; final $239,470,433.'
+        - 'Executive Offices (H.R. 11389): requested $14,302,500; House $13,787,500.'
+        - 'Independent Offices (H.R. 11776): requested $8,416,897,000; House committee $8,146,167,400; passed $8,182,067,400.'
+        - 'Interior (H.R. 10401): requested $550,330,300; House $543,375,600; Senate committee $586,259,500; Senate passed $589,212,625; final $557,667,600.'
+        - 'Labor-HEW (H.R. 11390): requested $4,000,083,981; House $4,184,022,731.'
+        - 'State-Justice-Judiciary (H.R. 11666): requested $708,173,755; House committee $676,579,807; passed $676,564,807.'
+        - 'Treasury-Post Office (H.R. 10569): requested $4,897,853,000; House $4,795,414,000; Senate $4,877,014,000.'
+        - 'Supplementals, 1960: requested $1,041,504,888; House committee $252,175,864; House passed $260,505,864; Senate committee $1,002,987,103; Senate passed $1,018,570,103; final $978,449,003.'
+  - id: cal.1960-05-06.elections-1960-primaries-6
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: 'Maryland''s 3rd District: Representative Edward A. Garmatz is in a bitter, close fight for the Democratic nomination with State Senator Joseph A. Bertorelli.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: Garmatz, Bertorelli. Check: the day.'
+    tags: [name:garmatz-edward-a, name:joseph-a-bertorelli, state:md]
+  - id: cal.1960-05-06.elections-1960-primaries-7
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: 'Maryland''s 5th District: Representative Richard E. Lankford, refused the Prince Georges County organization''s endorsement, faces Walter L. Green, given an outside chance; Carlyle J. Lancaster leads six Republicans.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: Lankford, Green, Lancaster. Check: the day.'
+    tags: [name:lankford-richard-e, name:walter-l-green, name:carlyle-j-lancaster, state:md]
+  - id: cal.1960-05-06.elections-1960-primaries-8
+    when: By May 6
+    date: '1960-05-06'
+    place: maryland
+    thread: elections-1960-primaries
+    part_of: cal.1960-05-06.elections-1960-primaries-5
+    c: 'Maryland''s 6th District: John R. Foley is favored; Charles McC. Mathias Jr. is the likely Republican.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790. Names: Foley, Mathias. Check: the day.'
+    tags: [name:john-r-foley, name:mathias-charles-mcc-jr, state:md]
   - id: cal.1960-05-07.governors-tx
     when: May 7
     date: '1960-05-07'
@@ -20236,3 +21197,11 @@ entries:
     c: The Secretariat adopts the resolution on the state of the book trade and measures to improve it (protocol 151); an account appears in *Partiinaya zhizn'* no. 12.
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236 n., 243 n.2. Made public: 1960, in summary (*Partiinaya zhizn''* no. 12). Check: the year of the Secretariat decree, which the note on p. 236 prints as 1961. Check: the place.'
     tags: [polity:ussr]
+  - id: cal.1960-05.elections-1960-religion-2
+    when: May
+    date: 1960-05
+    thread: elections-1960-religion
+    also: [labor]
+    c: 'Meany, a Catholic, writes in the *American Federationist*: "There is no place in the labor movement for ''balanced tickets'' or rotation of office based upon religion, race or national origin."'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 791. Names: Meany.'
+    tags: [name:meany-george]
