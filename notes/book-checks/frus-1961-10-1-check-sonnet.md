@@ -55,7 +55,7 @@ The 32 documents of notes/frus-reading/1961-10-1.tsv (273a left to another) set 
 | cal.1961-10-02.taiwan-4 (added) | XXII, 64 | substance not told |
 | cal.1961-10-02.law-of-the-sea-2 (added) | XXV, 456 | substance not told |
 | cal.1961-10-03.latin-america-dominican-republic-9 (added) | XII, 323 | substance not told |
-| cal.1961-10-03.berlin-and-vienna-7 (added) | XIV, 168 | substance not told |
+| cal.1961-10-03.berlin-and-vienna-8 (added) | XIV, 168 | substance not told |
 | cal.1961-10-03.thailand-3 (added) | XXIII, 420 | substance not told |
 | cal.1961-10-04.foreign-aid-4 (added) | IX, 118 | substance not told |
 | cal.1961-10-04.trade-4 (added) | IX, 227 | substance not told |

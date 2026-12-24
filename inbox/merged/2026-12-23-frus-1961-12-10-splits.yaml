@@ -1,0 +1,56 @@
+patch: frus-1961-12-10-splits
+by: 'the merger of frus-1961-12-10: three lines split at C9, no new source'
+ops:
+- add:
+    entry:
+      id: cal.1961-12-16.vietnam-5
+      when: Dec. 16
+      date: '1961-12-16'
+      place: honolulu
+      thread: vietnam-macv
+      part_of: cal.1961-12-16.vietnam
+      c: Honolulu. Nolting discusses command organization with McNamara, William Bundy and Felt; Bundy shows him State's draft reply to McNamara's Dec. 7 letter.
+      n: '[FRUS 1961–63, I, doc. 330](https://history.state.gov/historicaldocuments/frus1961-63v01/d330). Made public: FRUS 1961–63, I (1988). See [[cal.1961-12-16.vietnam]]. Names: Nolting, McNamara, William Bundy, Felt.'
+      tags:
+      - name:nolting-frederick-e-jr
+      - name:mcnamara-robert-s
+      - name:bundy-william
+      - name:felt-harry-d
+- add:
+    entry:
+      id: cal.1961-12-22.testing-2
+      when: Dec. 22
+      date: '1961-12-22'
+      place: bermuda
+      thread: testing
+      also:
+      - britain
+      - berlin-and-vienna
+      follows:
+      - cal.1961-12-21.europe-and-the-alliance
+      c: 'Bermuda. Home asks Kennedy if he means to link atmospheric testing to Berlin; Kennedy says yes, privately: a really good Berlin settlement would make not testing easier; Rusk says the two will never be linked formally with the Soviets.'
+      n: '[FRUS 1961–63, V, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v05/d139) (editorial note, from the memorandum of conversation). Made public: FRUS 1961–63, V (1998). To check: memorandum of the conversation, FRUS 1961–63, VII, 278–281 (cited by FRUS 1961–63, V, doc. 139). See [[cal.1961-12-21.europe-and-the-alliance]]. Names: Home, Kennedy, Rusk.'
+      tags:
+      - name:douglas-home-alec
+      - name:kennedy-john-f
+      - name:rusk-dean
+- add:
+    entry:
+      id: cal.1961-12-27.berlin-and-vienna-10
+      when: Dec. 27
+      date: '1961-12-27'
+      place: moscow
+      thread: berlin-and-vienna
+      also:
+      - soviet-union
+      - west-germany
+      part_of: cal.1961-12-27.berlin-and-vienna
+      c: 'The memorandum''s opening: the USSR and the Federal Republic are Europe''s two greatest states; the Republic should take to neutrality, renounce nuclear arms and the arms race and trade with the East, though neither neutrality nor leaving NATO is clearly demanded.'
+      n: '[[w.ddf-1962]], I, no. 24, 52–53; [[w.akten-zur-auswartigen-politik]], no. 11, 73–74. Made public: *La Documentation française* (1962). See [[cal.1961-12-27.berlin-and-vienna]].'
+      tags: []
+- edit:
+    id: cal.1961-12-27.berlin-and-vienna
+    base: 5d8da895
+    kind: reword
+    set:
+      c: 'Moscow. Ilyichev, director of German affairs at the Soviet Foreign Ministry, hands Kroll a long memorandum, by his word Khrushchev''s personal views. Parts: the opening, West''s designs, unity, Berlin, terms. By Kroll''s report it is given on Khrushchev''s personal instruction: 22 pages on the world situation, undated, unsigned and unaddressed, said to be for Kroll alone, to use as he likes.'

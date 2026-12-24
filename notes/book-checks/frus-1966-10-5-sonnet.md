@@ -44,3 +44,13 @@ How the list was made: each document and footnote set beside its lines; what no 
 - General Bond at Udorn, Kristianson and Reuter: given names.
 - A register row for the Lao General La.
 - The Romanian ambassador in Rome and the Italian official of Oct. 20 (cal.1966-10-20.vietnam-diplomacy).
+
+## Merger, before the merge (Dec. 23, 2026)
+
+- Johnson's message to Wilson of Oct. 18 is one unit with cal.1966-10-18.africa-rhodesia (frus-1966-10-1): its words, cite, names and thread go there; cal.1966-10-18.africa-rhodesia-2 is now the Vorster half, `part_of` it. After the merge: take out that entry's "Check: what the answer says." (`edit` with base, `settles`).
+- Long lines split: cal.1966-10-20.africa-rhodesia-2, cal.1966-10-19.foreign-aid-2, cal.1966-10-19.trade-2, cal.1966-10-21.vietnam-barrier-3, cal.1966-10-20.west-germany-3, cal.1966-10-21.vietnam-asian-trip-5, cal.1966-10-21.pakistan-3.
+- For the merger of frus-1966-11-3: its cal.1966-10-17.nigeria-2 is the same talk as this run's cal.1966-10-17.nigeria.
+
+### Names and identifications
+- "Bounphone" (XXVIII, docs. 262, 266) and "Bounpone" (doc. 264): whether Boupone Makthepharak of the register (cal.1966-10-21.laos).
+- "Roberts", NATO Deputy Secretary General (XIII, doc. 213), and "Waters" of AID (IX, doc. 125): tagged with the plain keys `roberts`, `waters`; given names not read in the lines' sources except Herbert J. Waters in the clearance line of IX, doc. 125.

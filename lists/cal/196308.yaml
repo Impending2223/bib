@@ -461,16 +461,20 @@ entries:
     date: '1963-08-02'
     place: washington
     thread: civil-rights-bill
-    c: 'Subcommittee No. 5 ends its public hearings: twenty-two days, 1,742 printed pages. Celler: the bill to be marked up in private.{1} Celler later: over 170 civil rights bills had been offered by Members.{2}'
-    n: '[[w.whalen-longest-debate]], 22; [[w.purdum-idea-whose-time-has-2014]], 124 (twenty-two days of hearings and some 1,700 pages; Purdum''s figure is rounded, not the 1,742); [[w.hr-rep-88-914]], 17, 44; [[w.civil-rights-rules-hearings-hr-7152]], 96. Check: Meader counts 101 witnesses, three volumes and 2,649 printed pages ([[w.hr-rep-88-914]], 44). To check: Subcomm. No. 5 hearings, Aug. 2, 1963 (cited by [[w.whalen-longest-debate]], 247). Names: Celler.'
+    c: 'Subcommittee No. 5 ends its public hearings: twenty-two days, 1,742 printed pages.{3} Celler: the bill to be marked up in private.{4} Celler later: over 170 civil rights bills had been offered by Members.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.whalen-longest-debate]], 22; [[w.purdum-idea-whose-time-has-2014]], 124 (twenty-two days of hearings and some 1,700 pages; Purdum''s figure is rounded, not the 1,742); [[w.hr-rep-88-914]], 17, 44; [[w.civil-rights-rules-hearings-hr-7152]], 96; [[w.legislative-history-of-titles]], 10. Check: Meader counts 101 witnesses, three volumes and 2,649 printed pages ([[w.hr-rep-88-914]], 44). To check: Subcomm. No. 5 hearings, Aug. 2, 1963 (cited by [[w.whalen-longest-debate]], 247). Names: Celler.'
     src:
       c: 14df260f
       rows:
-        - 'w.whalen-longest-debate 22: 1'
-        - 'via x.1963-08-02.subcommittee-5-hearings-close: 1'
+        - 'w.whalen-longest-debate 22: 3, 4'
+        - 'via x.1963-08-02.subcommittee-5-hearings-close: 3, 4'
         - 'w.purdum-idea-whose-time-has-2014 124: ?'
-        - 'w.hr-rep-88-914 17, 44: 1'
+        - 'w.hr-rep-88-914 17, 44: 3, 4'
         - 'w.civil-rights-rules-hearings-hr-7152 96: 2'
+        - 'w.legislative-history-of-titles 10: 3'
     tags: [name:celler-emanuel]
     time_range:
       - 1963-08-02T13:00Z
@@ -3887,6 +3891,15 @@ entries:
     c: Brazzaville. Captain Mouzabakani, a senior Army officer, announces Youlou's resignation, appeals for calm and a return to work, says power is entrusted to the Congolese Army pending a new constitution and government, and declares the National Assembly dissolved. Youlou leaves the palace later in the day for military custody at Camp Fulbert Youlou outside the city. Though suspended from priestly office for entering politics, he had still worn the soutane and used the title Abbé.
     n: '[[w.keesings-contemporary-archives]], 19659 (Youlou''s biography at 18149 B); [[w.gaulle-lettres-notes-et-carnets-1986]], 425. See [[cal.1963-08-15.africa-3]]; [[cal.1963-08-16.africa]] (the provisional government). Names: Mouzabakani, Youlou.'
     tags: [name:mouzabakani, name:youlou]
+  - id: cal.1963-08-15.trade
+    when: Aug. 15, 1963
+    date: '1963-08-15'
+    place: washington
+    thread: trade
+    also: [soviet-union]
+    c: 'The Export Control Review Board to Kennedy: a longer-range program for a wider trade agreement with the Soviets, discussed among the departments last year, its recommendation approved by him in August.'
+    n: '[FRUS 1964–68, IX, doc. 150](https://history.state.gov/historicaldocuments/frus1964-68v09/d150) (n.3). Made public: FRUS 1964–68, IX (1997). To check: the memorandum, FRUS 1961–63, IX, 733–37 (cited by FRUS 1964–68, IX, doc. 150 n.3). Names: Kennedy. Check: Hodges writes that a recommendation "was made by President Kennedy and approved by him", evidently to him.'
+    tags: [name:kennedy-john-f]
   - id: cal.1963-08-15.jobs-and-wages-farm-workers
     when: Aug. 15
     date: '1963-08-15'
@@ -3894,6 +3907,14 @@ entries:
     thread: jobs-and-wages-farm-workers
     c: 'Senate passes S 1703, a one-year extension of PL 78, with a Labor Department amendment: a farmer who wants braceros must first offer domestic workers transportation, housing, work-period guarantees and occupational insurance like those the Mexicans have. Adopted, 44–43; opposed by bracero users.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1893. See [[cal.1963-10-31.jobs-and-wages-farm-workers]].'
+  - id: cal.1963-08-15.civil-rights-bill
+    when: Aug. 15
+    date: '1963-08-15'
+    place: washington
+    thread: civil-rights-bill
+    c: 'Katzenbach, Deputy Attorney General, answering Clark''s request of July 25 for the Justice Department''s views: the commerce clause authorizes fair employment practices legislation; due process is no bar to reasonable rules on hiring and discharge; unions may be barred from discriminating by race, religion or national origin. The bills before Clark''s subcommittee are constitutional.'
+    n: 'Katzenbach to Clark, Aug. 15, 1963, 110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3078–79. Made public: Congressional Record, Apr. 8, 1964. Names: Katzenbach, Clark.'
+    tags: [name:katzenbach-nicholas, name:clark-joseph-s]
   - id: cal.1963-08-15.intelligence
     when: Aug. 15
     date: '1963-08-15'
@@ -3911,15 +3932,6 @@ entries:
     c: As of Aug. 15, 31 jurisdictions have enacted laws for the Kerr–Mills program for the medically indigent; Georgia, Nebraska, Nevada and New Mexico have no effective date, Kansas, Minnesota and Virginia begin in 1964, and Indiana's and Missouri's governors vetoed theirs. The AMA has eight to ten field men pressing the states.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1993.'
     tags: [ok:name-untagged]
-  - id: cal.1963-08-15.trade
-    when: Aug. 15, 1963
-    date: '1963-08-15'
-    place: washington
-    thread: trade
-    also: [soviet-union]
-    c: 'The Export Control Review Board to Kennedy: a longer-range program for a wider trade agreement with the Soviets, discussed among the departments last year, its recommendation approved by him in August.'
-    n: '[FRUS 1964–68, IX, doc. 150](https://history.state.gov/historicaldocuments/frus1964-68v09/d150) (n.3). Made public: FRUS 1964–68, IX (1997). To check: the memorandum, FRUS 1961–63, IX, 733–37 (cited by FRUS 1964–68, IX, doc. 150 n.3). Names: Kennedy. Check: Hodges writes that a recommendation "was made by President Kennedy and approved by him", evidently to him.'
-    tags: [name:kennedy-john-f]
   - id: cal.1963-08-16.opinion
     when: Aug. 16
     date: '1963-08-16'
@@ -4245,6 +4257,33 @@ entries:
     c: 'De Gaulle to Pompidou, Pisani and Giscard d''Estaing: part of the southern wine is unmarketable and will not keep; the trade should, and the government must, make it disappear, not buy bad wine dear and distil it into unsaleable alcohol under threat of disorder; a surplus of at least 30 million hectolitres for 1963-64 means distilling 2 million restores nothing.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 361. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Pisani, Giscard d''Estaing. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:edgard-pisani, name:giscard-destaing-valery]
+  - id: cal.1963-08-17.civil-rights-bill
+    when: Aug. 17
+    date: '1963-08-17'
+    place: washington
+    thread: civil-rights-bill
+    c: 'Wirtz sends Clark a memorandum of Labor''s Solicitor: that Congress may, under the commerce clause, forbid job discrimination by race, religion, color, national origin or ancestry is ''abundantly clear''. The Supreme Court''s decision of Apr. 22, upholding Colorado''s law in the case of a Negro refused pilot training by Continental Air Lines, implies, it argues, that Congress may legislate there too.'
+    n: 'Wirtz memorandum, Aug. 17, 1963, 110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3079–84. Made public: Congressional Record, Apr. 8, 1964. Names: Wirtz, Clark.'
+    tags: [name:wirtz-w-willard, name:clark-joseph-s]
+  - id: cal.1963-08-17.civil-rights-bill-2
+    when: Aug. 17
+    date: '1963-08-17'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-08-17.civil-rights-bill
+    c: 'The memorandum: the commerce power reaches intrastate acts that affect commerce, as in Darby, in any amount not trivial, to retail sales of goods that have crossed State lines; Congress has used it widely, the 1961 wage amendments taking in some retailers; whether discrimination affects commerce is for Congress''s practical judgment.'
+    n: '110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3079-80. The order: after [[cal.1963-08-17.civil-rights-bill]], the printed order ([[w.legislative-history-of-titles]], 3079).'
+  - id: cal.1963-08-17.civil-rights-bill-3
+    when: Aug. 17
+    date: '1963-08-17'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-08-17.civil-rights-bill-2
+    c: 'It adds: Corsi upheld New York''s ban on unions excluding by race; Steele bars a bargaining union from discriminating by race, as Syres does under the National Labor Relations Act; that Act and the Fair Labor Standards Act already forbid discrimination for union membership or complaints, wage-act prosecutions such as Goldberg v. Bama Mfg. Corp. not having been successfully challenged; so Congress may forbid job discrimination by race, color, religion or national origin.'
+    n: '110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3080-83. The order: after [[cal.1963-08-17.civil-rights-bill-2]], the printed order ([[w.legislative-history-of-titles]], 3080).'
+    tags: [ok:name-untagged]
   - id: cal.1963-08-18.opinion-5
     when: Aug. 18
     date: '1963-08-18'
@@ -5286,6 +5325,15 @@ entries:
     c: 'De Gaulle to Pompidou, after their talks and the Council of the day before: the time has come to restore economic, financial and monetary stability; he will hold a Council on Aug. 30 with the finance, foreign, transport, industry, agriculture and labour ministers, the budget secretary, the Plan commissioner and the Bank of France''s governor, and asks for the drafts beforehand.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 362–63. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1963-08-22.portugal
+    when: Aug. 22, 1963
+    date: '1963-08-22'
+    thread: portugal
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1963-05-02.portugal
+    c: The Army Materiel Command's military sales office approves the sale of bazooka ammunition to Portugal.
+    n: '[FRUS 1964–68, XXIV, doc. 440](https://history.state.gov/historicaldocuments/frus1964-68v24/d440) (para. 2). Made public: FRUS 1964–68, XXIV (1999).'
   - id: cal.1963-08-22.medicare
     when: Aug. 22
     date: '1963-08-22'
@@ -6503,7 +6551,7 @@ entries:
     place: washington
     thread: railroads
     c: Senate passes S.J. Res. 102, [90–2](https://voteview.com/rollcall/RS0880116), Morse and Tower against;{1} the House, 286–66, standing, Aug. 28.{2} Signed that day, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf), before the strike set for 12:01 a.m.{3} Aug. 29. The firemen and crew-consist issues to a board of seven, two named by each side and three neutral; no strike or lockout meanwhile.{4}
-    n: 'The Senate sat from noon to 8:06 p.m.: [Daily Digest, D416](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=414). [109 Cong. Rec. Senate, Aug. 27, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf); [109 Cong. Rec. House, Aug. 28, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf). Statement by the President Upon Signing Bill To Avert the Nationwide Railroad Shutdown, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 28, 1963). [[w.sorensen-kennedy]], 443 (the law, compulsory arbitration); [[w.cq-weekly-report]], Nov. 1, 1963, 1870 (Senate and House passage, Public Law 88-108). The time is the first day''s. To check: [[w.kaufman-railroad-labor-dispute]]; [[w.comment-ad-hoc-compulsory-arbitration]]. See [[cal.1963-07-09.railroads]]. Names: Morse, Tower.'
+    n: 'The Senate sat from noon to 8:06 p.m.: [Daily Digest, D416](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=414). [109 Cong. Rec. Senate, Aug. 27, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf); [109 Cong. Rec. House, Aug. 28, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf). Statement by the President Upon Signing Bill To Avert the Nationwide Railroad Shutdown, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 28, 1963). [[w.sorensen-kennedy]], 443 (the law, compulsory arbitration); [[w.cq-weekly-report]], Nov. 1, 1963, 1870 (Senate and House passage, Public Law 88-108, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf)). The time is the first day''s. To check: [[w.kaufman-railroad-labor-dispute]]; [[w.comment-ad-hoc-compulsory-arbitration]]. See [[cal.1963-07-09.railroads]]. Names: Morse, Tower.'
     src:
       c: 3c34656e
       rows:
@@ -7719,7 +7767,7 @@ entries:
         - 'w.ball-past-has-another-pattern 277–78: 1, 2'
         - 'w.poole-joint-chiefs-of-staff 254: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d417: 3'
-    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:kennedy-john-f, name:holden-roberto, polity:zr, a:place:lisbon, a:polity:pt, a:polity:zr]
+    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:kennedy-john-f, polity:zr, a:place:lisbon, a:polity:pt, a:polity:zr, name:holden-roberto]
   - id: cal.1963-08-30.south-asia
     when: Aug. 30
     date: '1963-08-30'

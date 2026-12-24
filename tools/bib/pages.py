@@ -1255,7 +1255,7 @@ def threads_proposal(out, rows, fam="threads"):
             continue
         i = next(k for k, p in enumerate(old) if f"{p['page']}.html" == name)
         sub = threads.plan_parts(slug, sizes, target - rest, start=str(old[i]["from"]) if i else None,
-                                 page=f"{fam}-{slug}")
+                                 page=f"{fam}-{slug}", stop=str(old[i + 1]["from"]) if i + 1 < len(old) else None)
         if len(sub) < 2:
             continue
         if i:
@@ -1266,7 +1266,11 @@ def threads_proposal(out, rows, fam="threads"):
             while q["page"] in seen:
                 q["page"] += "x"
             seen.add(q["page"])
-        props[slug] = cut
+        props[slug] = threads.tidy(cut)
+    for slug in (conf().get(fam) or {}):                     # the parts not planned again: their labels true too
+        old = threads_parts(slug, fam)
+        if old and slug not in props and threads.tidy(old) != [dict(p) for p in old]:
+            props[slug] = threads.tidy(old)
     return props
 
 

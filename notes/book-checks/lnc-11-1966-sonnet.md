@@ -30,7 +30,6 @@ The list was made by going through the account heading the 1966 pages, every let
 | n.10 | Aug. 1972 | Oufkir dies after a coup attempt against Hassan II | outside the span (C3: of 1972, only the primary season) |
 | n.36 | 1973 | Charles-Roux marries Defferre | outside the span |
 | n.36 | 1941, 1943 | Ambassador Charles-Roux, de Gaulle's aide in London and Algiers, as the note has it | outside the span |
-| letter of Sept. 24, to Vanier | 1960 | de Gaulle's official visit to Canada | already entered, cal.1960-04-18.canada |
 | letter of Oct. 3 and n.30 | 1945 | Bonneval becomes aide-de-camp | outside the span |
 
 ## Leads

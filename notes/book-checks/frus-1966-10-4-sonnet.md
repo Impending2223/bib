@@ -24,7 +24,7 @@ mortimer-d-goldstein, grinstein, hagan, morrice-james, richard-cohen, shirley-fi
 - The letter of June 22, 1964 is words on cal.1964-06.thailand (09-4), not an entry of its own.
 - Thai military aid of $81 million in 1962: already entered in cal.1966-10-14.thailand-2 and cal.1966-10-13.thailand-6 (10-3).
 - cal.1965-01-11.foreign-aid rewritten from the Public Papers item (1965 Pub. Papers 22), which settles the footnote's "1966"; Sept. 3 and Nov. 8, 1966 cite their Public Papers items.
-- cal.1966-10-14.europe-and-the-alliance (10-3) follows cal.1966-10-14.soviet-union, the Johnson-Brown meeting.
+- After the merge: cal.1966-10-14.europe-and-the-alliance (10-3) is a part of cal.1966-10-14.testing-npt; the 10-1 rubber and May IBRD entries are combined into malaya-2 and 1966-05.malaya-2; cal.1964-06.thailand is dated June 22.
 - Held keys: davies-rodger-p, wriggins-w-howard, abdirazak-hagi-hussein (spelled Hussein in the lines; the document has Hussen), wolf-joseph-j.
 
 ## Passed over

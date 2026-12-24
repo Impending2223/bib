@@ -1,6 +1,6 @@
 # FRUS documents of July 1-7, 1966 (`notes/frus-reading/1966-07-1.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1966-07-1-sonnet.yaml`: 110 new entries, 1 place key (dortmund), edits of 2 entries, words added to 2. Witnesses `inbox/witnesses/2026-12-23-frus-1966-07-1-sonnet.yaml` (46 rows: 43 "not held", 3 "not found"). New rows in `sources/people.yaml`: virginia-rusk, attarbashi, adnan-abd-al-jalil, ricardo-illia, rabanal, al-friendly, robert-j-fluker, hashimoto.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1966-07-1-sonnet.yaml`: 110 new entries, 1 place key (dortmund), edits of 2 entries, words added to 2. Witnesses `inbox/witnesses/2026-12-23-frus-1966-07-1-sonnet.yaml` (46 rows: 43 "not held", 3 "not found"). New rows in `sources/people.yaml`: virginia-rusk, attarbashi, adnan-abd-al-jalil, ricardo-illia, rabanal, alfred-friendly, robert-j-fluker, hashimoto.
 
 ## The copy
 
@@ -25,6 +25,10 @@ The entries these documents bear on that were already in the tree:
 ## Merger's preparation (Dec. 23, 2026)
 
 The seven Argentine entries moved to `latin-america-argentina`, ids renamed. Four lines split (cal.1966-06-30.taiwan-4, cal.1966-07-03.taiwan-5, cal.1966-07-02.middle-east-iran-arms-3, cal.1966-07-07.middle-east-iran-arms-4): 114 new entries. cal.1966-06-30.vietnam: Gibbons's reading (flight back from Omaha, speech July 7) kept as a Check.
+
+## Merged (Dec. 23, 2026)
+
+135 entries added, 4 changed. 06-6's cal.1966-07-06.vietnam-marigold-3 combined into cal.1966-07-06.vietnam-marigold-2. Renumbered or refiled: cal.1966-07-05.france-2, cal.1966-06-29.seato. Press key alfred-friendly.
 
 ## Passed over
 

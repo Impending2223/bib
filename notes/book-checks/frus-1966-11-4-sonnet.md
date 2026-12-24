@@ -18,19 +18,13 @@ Places and days not on the record are marked "Check:".
 
 ## Passed over
 
-The list was made from the 40 documents and their footnotes, read again against the entries.
+The list was made from the 40 documents and their footnotes, read again against the entries. The merger (Dec. 23) told the units the reader had passed over as "content not given": Deptel 85204 (Nov. 15), Jidda 1871 (Nov. 16), Greene to Unger (Nov. 12), Stoner's request (Nov. 16), the earlier Warner-Kirnassovsky talk and Rusk's letter (in the entries of Nov. 14 and 17).
 
 | Where | Date | Unit | Ground |
 |---|---|---|---|
-| XXI, 82 para 1 | Nov. 15, 1966 | Deptel 85204 outlines views on South Arabia; content not given | C10, nothing beyond the fact of a message |
-| XXI, 417 n.3 | Nov. 16, 1966 | telegram 1871 from Jidda, content not given | C10; kept behind "To check:" |
-| XXVIII, 269 para 6 | early Nov. 1966 | the earlier Warner–Kirnassovsky conversation, content not given | C10 |
-| IV, 314 n.3 | Nov. 12, 1966 | Greene's memorandum to Unger, apparently the analysis; content not given | C10; kept behind "To check:" |
-| IV, 314 para 3 and n.5 | undated | the Secretary's letter, not further identified | C10, content only as Unger recalls it, told in that entry |
-| IX, 336 n.1 | Nov. 16, 1966 | Stoner's memorandum asking that Rostow approve Circular 175 authority | C10, covering paper; the grant is told |
-| IX, 336 n.2 | undated | Executive Order 11052 | C10, only named |
-| XXI, 83 para 3–4 | 1950; 1890s | the Tripartite Declaration; the Protestant mission's founding | outside the span |
-| XXIX pt. 1, 101 n.5 | Feb. 1966 | Brown's Hong Kong telegram 1489 | C10, what it says is Brown's recollection, told in that entry |
+| IX, 336 n.2 | Sept. 28, 1962 | Executive Order 11052 | told: cal.1962-09 entry on the order (IX, doc. 323) |
+| XXIX pt. 1, 101 n.5 | Feb. 1966 | Brown's Hong Kong telegram 1489 | told: cal.1966-02-13.japan-and-korea-korean-troops (XXIX pt. 1, doc. 79) |
+| XXI, 83 para 3-4 | 1950; 1890s | the Tripartite Declaration; the Protestant mission's founding | C10, outside the span (C3) |
 
 ## Leads (C32)
 
@@ -38,3 +32,7 @@ The list was made from the 40 documents and their footnotes, read again against 
 
 - Unprinted records named by the volumes are the witness rows and the "To check:" notes: among them Greene to Unger, Nov. 12 (IV, 314 n.3); Jidda 1871 (XXI, 417 n.3); Taipei 1484, the fuller report of Shen's notice (XXX, 210 n.2); London 4272 (XIII, 219 n.4); Hong Kong 1489 (XXIX pt. 1, 101 n.5).
 - XXIX pt. 1, 101 n.1: Jorden's memorandum to Rostow is undated.
+
+## Merger's preparation (Dec. 23)
+
+Folded into entries of other patches: d82's private talk (10-4), d417 n.4 (11-2), d314 paras 1-2 (11-3), d211-212 on Wei and Chow (11-3, 11-2), d212 on Canada (11-2). Added: cal.1966-11-15.middle-east-south-arabia, cal.1966-11-16.middle-east-yemen, cal.1966-11-12.vietnam-diplomacy, cal.1966-11-16.trade.

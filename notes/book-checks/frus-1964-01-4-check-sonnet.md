@@ -80,8 +80,8 @@ The 35 documents read again beside their lines. One row an entry mended or added
 | cal.1963.soviet-union-5 | X, 6 | told wrongly (told, not hinted) |
 | cal.1960-08-11.space | X, 6 | told wrongly: FRUS dates the first Keyhole recovery, not Discoverer XIII's (note) |
 | cal.1964-01-17.foreign-aid-3 | IX, 2 | substance not told (added): aid cuts firm promises 1965 reviews |
-| cal.1964-01-17.soviet-union-4 | XIV, 7 | substance not told (added): MacArthur Soviet squeeze trade |
-| cal.1964-01-17.soviet-union-5 | XIV, 7 | substance not told (added): bombers nuclear free zones caution Laos |
+| cal.1964-01-17.soviet-union-8 | XIV, 7 | substance not told (added): MacArthur Soviet squeeze trade |
+| cal.1964-01-17.soviet-union-9 | XIV, 7 | substance not told (added): bombers nuclear free zones caution Laos |
 | cal.1964-01-17.africa-4 | XXIV, 414 | substance not told (added): Chinese view self-determination statement talks |
 | cal.1964-01-17.africa-5 | XXIV, 414 | substance not told (added): Cabinda Security Council commission |
 | cal.1964-01-17.south-asia-2 | XXV, 6 | substance not told (added): Ayub Foreign Affairs China ties feeler prestige |
@@ -96,5 +96,5 @@ The 35 documents read again beside their lines. One row an entry mended or added
 | cal.1964-01-21.india-and-china-kashmir-6 | XXV, 9 | substance not told (added): Ahmed Azad Kashmir annexation Harriman pressures |
 | cal.1963-10-15.defense | XXVIII, 1 | substance not told (added): Taylor memorandum paramilitary assistance |
 | cal.1963-10-03.latin-america-chile | XXXI, 246 | substance not told (added): NIE 94-63 Chile estimate election |
-| cal.1964-01-17.soviet-union-6 | XV, 5 | substance not told (added): Moscow Embassy Soviet economic implications profound |
+| cal.1964-01-17.soviet-union-10 | XV, 5 | substance not told (added): Moscow Embassy Soviet economic implications profound |
 | cal.1964-01-17.west-germany | XV, 5 | substance not told (added): Bonn Embassy analysis German proposal |

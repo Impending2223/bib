@@ -18,8 +18,15 @@ The list was made document by document, from the heading, body, source note and 
 | XXXIII, doc. 402 n.1 | Nov. 7 | A copy of Davis's memorandum to Bator | C9, a document's transmission goes in the cite |
 | XXXIII, doc. 102 n.1 | Nov. 25 | The report forwarded to Helms under a covering memorandum | C10, covering paper |
 | XXIX, pt. 1, doc. 99 n.2 | Nov. 17 | Airgram A-199 as the cover for the memoranda of conversation | C10, covering paper (cited behind "To check:") |
-| XXXIV, doc. 4 n.3 | June 5 | The Rusk-Fanfani talk from which the study came | already in the tree, pending: cal.1966-06-05.europe-and-the-alliance-3 (frus-1966-06-1-sonnet) |
-| XXX, doc. 204 n.2 | June 30 | Chiang's intimation to McConaughy | already in the tree, pending: cal.1966-06-30.taiwan-5 (frus-1966-07-1-sonnet) |
+| XXXIV, doc. 4 n.3 | June 5 | The Rusk-Fanfani talk from which the study came | already in the tree, cited there: cal.1966-06-05.europe-and-the-alliance-6 |
+| XXX, doc. 204 n.2 | June 30 | Chiang's intimation to McConaughy | already in the tree, cited there: cal.1966-06-30.taiwan-5 |
+| XXI, doc. 416 paras. 1e, 1f | mid-Oct. | The Najran bombing and the caution to Cairo | already in the tree, cited there: cal.1966-10-14.middle-east-yemen, cal.1966-10-17.middle-east-yemen |
+
+## Merger (Dec. 24, 2026)
+
+Merged. cal.1966-09-19.europe-and-the-alliance split: the Italian paper is cal.1966-09-19.europe-and-the-alliance-11. The Najran bombing add became cites on cal.1966-10-14 and -17.middle-east-yemen. 35 duplicate flags, all distinct, kept.
+
+Sisco's Nov. 4 memorandum folded into cal.1966-11-03.china (frus-1966-11-1); long lines split into twelve parts; tags on held keys (parker-richard-b); two witnesses given the ids other readers gave them.
 
 ## Leads (C32)
 

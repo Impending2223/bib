@@ -1,0 +1,132 @@
+# FRUS 1961-03, lists 5 and 6: the closing check from the page
+
+Each printed document (32 in list 5, 33 in list 6) read once against the calendar lines under it. Patches: `inbox/2026-12-23-frus-1961-03-5-recheck.yaml` and `-6-recheck.yaml`; neither merged.
+
+Left: cal.1961-03-30.berlin-and-vienna, cal.1961-03-22.indonesia-2, cal.1961-03.congo and cal.1961-03-31.indonesia run well past C9's length and carry cut marks and a claim map, so were not divided. A few other lines run 100 to 130 words and were left whole. The "(one event?)" and "a duplicate of" warnings of patch-check are for the merger; the new entries are meant as distinct.
+
+## List 5
+
+- cal.1961-03-20.foreign-aid-5: qualifier -- Weiss's open-mind judgment given its hedge (doc. 371 para. 3).
+- cal.1961-03-21.foreign-aid: substance -- Bell's planned talk with Marshall added (doc. 371 para. 4).
+- cal.1961-03-20.cuba-bay-of-pigs-4: qualifier -- DCI recognizes many points are already being considered; no "perhaps".
+- cal.1961-03-21.cuba-bay-of-pigs: plan or possibility told as fact -- the DCI's questions and suggestions were told as measures (doc. 249).
+- cal.1961-03-21.latin-america: substance -- the Finance Minister visit added (doc. 206).
+- cal.1961-03-21.latin-america-4: actor or speaker -- Berle dropped: Cabot and Berle made the willingness known (doc. 206).
+- cal.1961-03-21.latin-america-2: qualifier -- boycott threat: "highly unlikely" restored; Bloc relations as the estimate has them (SNIE 87.2-61, paras. 8, 11); line over C9 length -- divided: the boycott threat and the colony after independence made a part (C8, C9).
+- cal.1961-03-21.europe-and-the-alliance-britain: qualifier -- "Our principal objectives might be to" (doc. 380); line over C9 length -- divided: possible U.S. objectives made a part (C8, C9).
+- cal.1961-03-21.korea: qualifier -- army called "in an extreme situation" (SNIE 42-61, para. 6); line over C9 length -- divided: grievances and unification made a part (C8, C9).
+- cal.1961-03-21.korea-7: substance -- police unable to cope with mass riots (para. 6).
+- cal.1961-03-21.laos-5: qualifier -- the "complete commitment" is for a Communist attack on Thailand arising from the cooperation (doc. 398 para. D.4); line over C9 length -- divided: support for Laos and anti-aircraft talks made a part (C8, C9).
+- cal.1961-03-21.laos-9: qualifier -- the fear of a conference was that it "might" bring recriminations; "Line:" garble (doc. 37); line over C9 length -- divided: the Phnom Penh talks and the airlift made a part (C8, C9).
+- cal.1961-03-21.laos-8: substance -- SEATO unity, timing of the appeal and rallying of morale added (telegram 992, 1.e, 2); line over C9 length -- divided: what to tell the King and Phoumi made a part (C8, C9).
+- cal.1961-03-21.space: qualifier -- "unless reversed" dropped from Webb's forecast (doc. 359); line over C9 length -- divided: boosters, funds and spacecraft made a part (C8, C9).
+- cal.1961-03-22.foreign-aid-4: qualifier -- "perhaps" dropped from the adjustment for exchange rates (doc. 372, 1.D).
+- cal.1961-03-22.trade: qualifier -- the European cause of the rise is only "seems attributable in part" (doc. 209); line over C9 length -- divided: the pressure from U.S. industry made a part (C8, C9).
+- cal.1961-02-16.trade: qualifier -- the listed members are those the note says were "included" (doc. 209 n.1).
+- cal.1961-03-20.cuba-bay-of-pigs-3: qualifier -- "it appears" and "probably" dropped from Miró's words (doc. 70 item 3).
+- cal.1961-03-22.cuba-bay-of-pigs-3: actor or speaker -- Artime's growing power is the source's own statement, the two pillars the rivals' claim; "is supposed to" restored (doc. 70 item 2).
+- cal.1961-03-22.cuba-bay-of-pigs-5: actor or speaker -- the unnamed source's report was told as plain fact (C27).
+- cal.1961-03-22.cuba-bay-of-pigs-6: actor or speaker -- the unnamed source's report was told as plain fact (C27).
+- cal.1961-03-22.cuba-bay-of-pigs-7: actor or speaker -- the unnamed source's report was told as plain fact (C27).
+- cal.1961-03-22.cuba-bay-of-pigs-8: actor or speaker -- the unnamed source's report was told as plain fact (C27).
+- cal.1961-03-13.cuba-bay-of-pigs-2: actor or speaker -- the unnamed source's report was told as plain fact (C27).
+- cal.1960-08.latin-america-dominican-republic-5: date or figure -- the reporting preceded and underlay the August sanctions argument, not "from August" (doc. 304).
+- cal.1961-03-22.latin-america-dominican-republic: qualifier -- Consulate "believes" on the Communists, "at least since August"; the choice is working with him at arm's length (doc. 304); line over C9 length -- divided: the choice before the United States made a part (C8, C9).
+- cal.1961-03-21.yugoslavia: qualifier -- "seemed" to support; correction under present leaders "not out of the question"; Kennan "feared" (doc. 89).
+- cal.1960-09-23.south-asia-5: substance -- the Afghan force against dissident tribes was a consequence of the Bajaur operations (doc. 11).
+- cal.1961-03-20.south-asia-2: substance -- US and Pakistan need each other; US losing its leadership (telegram 1622).
+- cal.1961-03-20.south-asia-3: qualifier -- brigades are what Ayub "thought"; Harriman's concern and hope for restraint and Ayub's answer added (telegram 1622); line over C9 length -- divided: U.S. aircraft in the tribal region and aid made a part (C8, C9).
+- cal.1961-03-22.congo: actor or speaker -- the "day or two" for Kasavubu's reply governs McKeown's notice; the Council follows without a decision in "the next few days" (doc. 51); line over C9 length -- divided: the proposed march to Matadi made a part (C8, C9).
+- cal.1961-03-22.congo-3: substance -- the last point of Wieschhoff's briefing added (telegram 2573).
+- cal.1961-03-22.foreign-aid-6: qualifier -- the high distinction is the assignment, not its selection; Iran view is an impression from economists' intelligence (doc. 9); line over C9 length -- divided: members he names, and Iran made a part (C8, C9).
+- cal.1961-03-23.soviet-union-4: substance -- other Soviet languages and periodicals added (telegram 1457, point 5).
+- cal.1961-03-23.latin-america: substance -- Lleras's plea for trust and the balance-of-payments use added (memcon); line over C9 length -- divided: the $70 million line of credit made a part (C8, C9).
+- cal.1961-03-23.latin-america-2: substance -- Newbegin's willingness, and his judgment that it is the less dangerous course (doc. 365); line over C9 length -- divided: Newbegin's view of the choice made a part (C8, C9).
+- cal.1961-03-24.european-community: qualifier -- "now appear" for the Dutch; the UK reaction "may" weaken their position (telegram 1459); line over C9 length -- divided: where the Department stands made a part (C8, C9).
+- cal.1961-03-30.berlin-and-vienna: qualifier -- "unlikely that any" proposal is negotiable, not "few"; the sweetening merits further thought; para. 6 added (doc. 12).
+- cal.1961-03-23.south-asia-3: qualifier -- Khrushchev's difficulty and wish for peace are Nehru's opinion; the alliance forecast added (telegram 2157); line over C9 length -- divided: disarmament, Berlin and the China boundary made a part (C8, C9).
+- cal.1961-03-23.south-asia-4: substance -- Iran aid, Soviet Congo attempt and Pathet Lao point added (telegram 2157).
+- cal.1961-03-24.congo: substance -- Abbas's effect and Belgian advisers added (telegram 1825); line over C9 length -- divided: Belgium and the U.N. authority made a part (C8, C9).
+- cal.1961-03-24.united-nations-2: actor or speaker -- the statement and its draft are Gromyko's, not Stevenson's (telegram 2626).
+- cal.1961-03-23.cuba-bay-of-pigs-3: qualifier -- "if any" dropped from the disclosures task (enclosure A 1.d).
+- cal.1961-03-23.cuba-bay-of-pigs-5: substance -- the alternative to the Isle of Pines commander added (enclosure A 3.h).
+- cal.1961-03-23.cuba-bay-of-pigs-6: substance -- Defense aid-support plans and the Post-Recognition Phase added (enclosures B, C); line over C9 length -- divided: the pre-D-Day schedule made a part (C8, C9).
+- cal.1961-03-21.latin-america-12: new: the estimate on the PPP and the campaign.
+- cal.1961-03-21.latin-america-13: new: the estimate on Jagan in office.
+- cal.1961-03-21.britain-2: new: the paper's reading of Britain.
+- cal.1961-03-21.britain-3: new: the paper on Macmillan and the manner of the talks.
+- cal.1961-03-21.korea-17: new: the estimate on the government.
+- cal.1961-03-21.korea-18: new: the estimate on the economy and the long term.
+- cal.1961-03-21.laos-11: new: talking points (paras. C, D) the line leaves out.
+- cal.1961-03-21.laos-12: new: points of telegram 2579 the line leaves out.
+- cal.1961-03-21.space-2: new: the rest of Webb's case.
+- cal.1961-03-22.latin-america-dominican-republic-2: new: the airgram on the opposition, left out for length.
+- cal.1961-03-20.south-asia-13: new: two points the parts leave out.
+- cal.1961-03-22.congo-13: new: the three courses and the French answer, left out.
+- cal.1961-03-22.foreign-aid-10: new: the diagnosis, left out.
+- cal.1961-03-24.european-community-3: new: points of telegram 1459 left out for length.
+- cal.1961-03-21.latin-america-british-guiana: new part of cal.1961-03-21.latin-america-2: the boycott threat and the colony after independence.
+- cal.1961-03-21.britain-4: new part of cal.1961-03-21.europe-and-the-alliance-britain: possible U.S. objectives.
+- cal.1961-03-21.korea-19: new part of cal.1961-03-21.korea: grievances and unification.
+- cal.1961-03-21.laos-13: new part of cal.1961-03-21.laos-5: support for Laos and anti-aircraft talks.
+- cal.1961-03-21.laos-14: new part of cal.1961-03-21.laos-9: the Phnom Penh talks and the airlift.
+- cal.1961-03-21.laos-15: new part of cal.1961-03-21.laos-8: what to tell the King and Phoumi.
+- cal.1961-03-21.space-3: new part of cal.1961-03-21.space: boosters, funds and spacecraft.
+- cal.1961-03-22.trade-7: new part of cal.1961-03-22.trade: the pressure from U.S. industry.
+- cal.1961-03-22.latin-america-dominican-republic-3: new part of cal.1961-03-22.latin-america-dominican-republic: the choice before the United States.
+- cal.1961-03-20.pakistan: new part of cal.1961-03-20.south-asia-3: U.S. aircraft in the tribal region and aid.
+- cal.1961-03-22.congo-14: new part of cal.1961-03-22.congo: the proposed march to Matadi.
+- cal.1961-03-22.foreign-aid-11: new part of cal.1961-03-22.foreign-aid-6: members he names, and Iran.
+- cal.1961-03-23.latin-america-colombia: new part of cal.1961-03-23.latin-america: the $70 million line of credit.
+- cal.1961-03-23.latin-america-haiti: new part of cal.1961-03-23.latin-america-2: Newbegin's view of the choice.
+- cal.1961-03-24.european-community-4: new part of cal.1961-03-24.european-community: where the Department stands.
+- cal.1961-03-23.india: new part of cal.1961-03-23.south-asia-3: disarmament, Berlin and the China boundary.
+- cal.1961-03-24.congo-5: new part of cal.1961-03-24.congo: Belgium and the U.N. authority.
+- cal.1961-03-23.cuba-bay-of-pigs-7: new part of cal.1961-03-23.cuba-bay-of-pigs-6: the pre-D-Day schedule.
+
+## List 6
+
+- cal.1961-03-26.laos-2: substance -- Kennedy's reading of the British approach added (doc. 40).
+- cal.1961-03-26.laos-3: substance -- French acceptance of no conference before a cease-fire, French refusal of SEATO and the hope of no military action added (doc. 40).
+- cal.1961-03-26.laos-4: qualifier -- the British bridgehead is if the situation deteriorates; France's reservation does not rule out considering action (doc. 40).
+- cal.1961-03-27.laos-3: qualifier -- "believe" restored to the forecast of the SEATO vote (Secto 9).
+- cal.1961-03-27.vietnam-4: qualifier -- Saigon "did not know how" to pay 1962, not that it cannot (doc. 21).
+- cal.1961-03-27.vietnam-5: qualifier -- the Viet Cong bases are "growing reports"; the aid dispute carries its condition (doc. 21).
+- cal.1961-03-27.vietnam-7: plan or possibility told as fact -- the reforms were to be in effect by Apr. 15, not in effect (doc. 21).
+- cal.1961-03-27.middle-east-2: substance -- the development cut at stake and Harriman's view that influence can bring reform (doc. 26).
+- cal.1961-03-27.middle-east-3: plan or possibility told as fact -- the oil-share and pledge sentences garbled; reduced tensions, equipment and frankness added (doc. 26).
+- cal.1961-02-11.middle-east-2: qualifier -- "could probably" win a fair plebiscite (doc. 27).
+- cal.1961-02-11.middle-east-3: qualifier -- nationalism among junior officers is "probably" growing (doc. 27).
+- cal.1961-02-11.middle-east-4: qualifier -- corruption "probably" falling; arrests and limits on assembly dropped; the Shah capable of switching (doc. 27).
+- cal.1961-02-11.middle-east-5: qualifier -- "would probably" drive him toward Moscow; the Mosaddeqist coup judged not worth its cost (doc. 27).
+- cal.1961-03-20.middle-east-3: qualifier -- "almost certain" and the condition on the class's leadership taking power restored (doc. 27).
+- cal.1961-03-22.indonesia-2: actor or speaker -- "It would then take over" hung on the Sukarno estimate; it is the Communists, after Guided Democracy; dissidents "virtually" finished (doc. 155).
+- cal.1961-03-22.indonesia-3: qualifier -- the irredentism is "likely"; Sukarno unlikely to accept trusteeship without US firmness, not that it helps only then (doc. 155).
+- cal.1961-03-22.indonesia-4: substance -- the conditional offers and the exclusion of intervention added (doc. 155, paras. 9-10).
+- cal.1961-03-27.indonesia-2: substance -- Komer's rejection of the paper's premises added (doc. 156).
+- cal.1961-03-28.laos-4: substance -- Rusk's judgment of the text and the Asians' view of "neutral" added (doc. 3).
+- cal.1961-05-23.vietnam-johnson-asia: qualifier -- "at this time" and "probably never" restored; the open-attack point added (doc. 4).
+- cal.1961-03-28.laos-6: plan or possibility told as fact -- Pathet Lao victories and army collapse only probable or likelier; temptation to neutrality, not drive (NIE 50-61).
+- cal.1961-03-28.vietnam-2: qualifier -- the coup is "odds favor"; neutralist swing and Diem's steps added (NIE 50-61, paras. 3, 8).
+- cal.1961-03-27.foreign-aid-2: actor or speaker -- the Netherlands sided with Canada on the one percent goal; Germany opposed examining defense (doc. 101).
+- cal.1961-03-28.transition-and-staff-nsc: plan or possibility told as fact -- State's offer to lead is conditional on Bundy's agreement (doc. 10).
+- cal.1961-03.congo: substance -- the immediate financial aid promise and the two-month radio station added (doc. 79).
+- cal.1961-03-27.foreign-aid-3: qualifier -- Sadrin: coordination "could be even more important" (doc. 102).
+- cal.1961-03-27.foreign-aid-4: substance -- Rickett's answer on the two chairmanships added (doc. 102).
+- cal.1961-03-30.middle-east-dimona: qualifier -- the judgments are the Department's belief and "probably" (doc. 28).
+- cal.1961-03-30.congo: qualifier -- the offer of another Indian was conditional on Nehru wishing to replace Dayal (doc. 54).
+- cal.1961-03-30.laos-3: substance -- the suspicion on entering over the British formula added (Secto 29).
+- cal.1961-02-23.transition-and-staff-nsc: qualifier -- State's civil aviation role was "subject to further discussion" (doc. 11).
+- cal.1961-03-30.transition-and-staff-nsc: qualifier -- additional assignments not "required at this time", not "not wanted" (doc. 11).
+- cal.1961-03-31.latin-america: qualifier -- democracies "can" founder while plans are worked out (doc. 213).
+- cal.1961-03-31.middle-east: qualifier -- the cities only "appeared" free of Communists; security forces and the Shah's not wavering added (doc. 29).
+- cal.1961-03-31.middle-east-2: plan or possibility told as fact -- Bowles's economic-aid substitute was a "might"; Lemnitzer's concern (doc. 29).
+- cal.1961-03-31.africa-algeria-morocco-3: qualifier -- the warning to the provisional government is only if its reply is intractable, at the Embassy's discretion (telegram 994).
+- cal.1961-01.indonesia: qualifier -- "apparently" dropped from Aidit's purpose (doc. 157).
+- cal.1961-03-31.indonesia: plan or possibility told as fact -- Rostow's was a possible strategy put to Pauker; Kahin accepts with three reservations; Pauker's reason added (doc. 157).
+- cal.1961-03-29.burma: qualifier -- "at least" 500 on Burmese army sources; the total is what Barrington thought (telegram 774).
+- cal.1961-03-29.burma-2: substance -- Barrington's admission that SEATO meant Thailand and the Burma Army's part in the riot added (telegram 774).
+- cal.1961-03-25.laos-4: plan or possibility told as fact -- the protest is Lemnitzer's recommendation (doc. 45).
+- cal.1961-03-31.laos-2: qualifier -- "probably willing" to include Communists; Rostow's B-26 question and the border reason added (doc. 45).
+- cal.1961-03-31.united-nations: substance -- Schnyder's idea of an Asian or African consultant who might become Deputy added (doc. 310).
+- cal.1961-03-27.laos-7: new: points of the White House talk the lines leave out.

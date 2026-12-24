@@ -18,6 +18,8 @@ Near matches compared in full: the Komer entry of Dec. 1, the Marigold entries o
 
 saville-garner, rinaldo-petrignani, john-wilton, len-maynard, bob-oakley, ev-baumgardner, general-tri, amin-al-husayni, foreign-minister-muller, joseph-rosa, hart-of-the-cia, governor-gibbs, vladimir-komarov, schlosser-braun (sources/people.yaml).
 
+Merger, before the merge: NIE 11–12–66 joined to cal.1966-12-01.china-moscow, and the Dec. 2 action memorandum on the space paper to cal.1966-12-02.space (both entries of lists merged before this one). General Tri tagged nguyen-bao-tri, as other readings tag him (the row general-tri to come out). Likewise oakley-robert-b, muller-hilgard and hart-john-l for bob-oakley, foreign-minister-muller and hart-of-the-cia.
+
 ## Passed over
 
 Made by setting each document and its footnotes beside the lines.
@@ -37,6 +39,6 @@ Made by setting each document and its footnotes beside the lines.
 
 ### Records to read
 - Saigon telegram 11814 (IV, doc. 316), Tri on reconciliation: in another reader's list (cal.1966-12-02.vietnam-2).
-- NIE 11–12–66 body and NIE 11–3–66 (X, doc. 146), the estimates behind cal.1966-12-01.china-moscow-10 and defense-soviet-forces.
+- NIE 11–12–66 body and NIE 11–3–66 (X, doc. 146), the estimates behind cal.1966-12-01.china-moscow and defense-soviet-forces.
 - The attachments to IV, doc. 318 and 319, Komer's prognosis and Bundy's paper (cal.1966-11-29.vietnam).
 - The Johnson Library's Charles E. Johnson Files, box 16, for the post-Apollo papers (cal.1967-05-26.space).

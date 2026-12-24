@@ -123,6 +123,13 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
 1960-07-12 | *Detroit News* | story | McNamara's July 11 operation was for cancer; his office will not comment | CQ Weekly Report, July 22, 1960, 1308 | cq-1960-07-22
 1960-07-15 | Cowles Newspapers, Washington Bureau | copyright story by Fletcher Knebel | Kennedy, interviewed, plans no White House jobs for his family | CQ Weekly Report, July 29, 1960, 1341 | cq-1960-07-29
+1960-07-18 | *Pravda* | report, "Unity, cordiality, creative inspiration" | the meeting of July 17 with cultural figures | [[w.khrushchev-dva-tsveta-vremeni]], II, 771 n.67 | dva-2c
+1961-06 | *Izvestia*, *Pravda* | reports | the Moscow currency traders' trial | [[w.khrushchev-dva-tsveta-vremeni]], II, 393 | dva-2b
+1961-09-19 | *Literaturnaya gazeta* | poem, Yevtushenko, "Babi Yar" | first printing | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.71 | dva-2c
+1962-12-02 | *Pravda* | article, "The high calling of Soviet art" | the leaders at the Manège exhibition; the abstractionists criticized | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72 | dva-2c
+1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
+1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
+1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
 
 1961-12-20 | *Stuttgarter Zeitung* | article, p. 4 | Smirnov threatens new measures in Berlin; attacks on Heusinger | AAPD 1962, no. 1, 5 n.8 | aapd-1962-r01
 1961-12-21 | *Stuttgarter Zeitung* | article, p. 1 | Bonn consternation at Smirnov | AAPD 1962, no. 1, 5 nn.5, 8 | aapd-1962-r01
@@ -179,9 +186,24 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
 1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
 1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
+1961-11-22 | *New York Herald Tribune* | article (Joseph Newman) | the United States mouse-trapped on the test talks | FRUS 1961-63, VII, doc. 98 | frus-1961-11-9
+1961-11-22 | a morning paper (not named) | column (Alsop) | de Gaulle, as Kennedy and Adenauer discuss it | FRUS 1961-63, XIV, doc. 221 | frus-1961-11-9
+1961-11-24 | *Washington Evening Star* | article (Earl Voss) | the United States urges Diệm to broaden his government | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Washington Post* | interview (Vũ Văn Thái) | critical of Diệm | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Thoi Bao* (Saigon) | editorial | Nolting's démarche infringes sovereignty | FRUS 1961-63, I, doc. 276, n.2 | frus-1961-11-10
+1966-06-11 | *New York Times* | article, European Saturday-Sunday edition, under a Reuters byline | Erhard's statement on American troops and the offset | FRUS 1964-68, XV, doc. 153, para. 2 (article not read) | frus-1966-06-3
+1966-06-14 | *Die Welt* | lead article | "McNamara's heavy hand" | FRUS 1964-68, XV, doc. 153, para. 5 (headline only) | frus-1966-06-3
+1966-09-01 | Hearst papers (Kingsbury Smith) | interview, expected | McGhee is told Smith is to report an interview in which Adenauer spoke of Erhard in like terms | FRUS 1964-68, XV, doc. 166, Comment (not read) | frus-1966-09-1
+1966-09-04 | Radio Sanaa and the Yemeni newspapers | broadcasts and articles | attacks on the United States | FRUS 1964-68, XXI, doc. 408 | frus-1966-09-1
+1966-06-06 | *Liberation Army Daily* (Jiefangjun bao) | article | Chiang Kai-shek will return if the Cultural Revolution fails | FRUS 1964-68, XXX, doc. 186 (article not read) | frus-1966-09-4
+1966-09 | (American reporter, not named) | interview with Chiang Ching-kuo | now is the time to return to the mainland | FRUS 1964-68, XXX, doc. 186 (not read) | frus-1966-09-4
+1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
+1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
+1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6
 1964-03-02 | *Pravda* | article | a story on the Romanian leaders' visit to China | FRUS 1964-68, XVII, doc. 140 n.3 | frus-1964-03-2
 1964-03 | Romanian press | reports | first talks in Peking held in a "friendly atmosphere"; the sightseeing after | FRUS 1964-68, XVII, doc. 140 | frus-1964-03-2
 1964-03 | Madrid press | dispatches | on Spain's trade with Cuba, referred to by Alexis Johnson | FRUS 1964-68, XII, doc. 178 | frus-1964-03-2
 1964-03-19 | *The New York Times* | article (Tad Szulc) | Mann at a closed session of the ambassadors' conference; Humphrey's and Morse's reported reaction | FRUS 1964-68, XXXI, doc. 10 | frus-1964-03-2
 1964-03-10 | *The New York Times*, *The Washington Post* | reports | an agreement with Panama on relations and new-treaty talks is near | FRUS 1964-68, XXXI, doc. 397 | frus-1964-03-3
 1964-03 | Pakistani press | comment | constant attacks on the United States | FRUS 1964-68, XXV, doc. 23 | frus-1964-03-3
+1961-12-06 | *Pravda* | editorial | underplays the 22nd Congress, by Kennan's reading | [FRUS 1961–63, XIV, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v14/d246) | frus-1961-12-9

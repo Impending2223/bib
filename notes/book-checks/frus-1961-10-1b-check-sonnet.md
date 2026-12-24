@@ -112,7 +112,7 @@ FRUS 1961-63, X-XII, microfiche supp., doc. 273a (the Inspector General's survey
 | cal.1961-04.cuba-bay-of-pigs-30 | X-XII supp., 273a | substance: added (Clandestine Services divisions, staffs and other units draw ...) |
 | cal.1961-05.cuba-bay-of-pigs-7 | X-XII supp., 273a | substance: added (A further $5,000,000 is requested for the project, to meet o...) |
 | cal.1961-01-03.cuba-bay-of-pigs-3 | X-XII supp., 273a | substance: added (Eisenhower reaffirms the general go-ahead for the Cuba proje...) |
-| cal.1960-11-30.cuba-bay-of-pigs-2 | X-XII supp., 273a | substance: added (A U.S. Intelligence Board report, "The Military Buildup in C...) |
+| cal.1960-11-30.cuba-bay-of-pigs-3 | X-XII supp., 273a | substance: added (A U.S. Intelligence Board report, "The Military Buildup in C...) |
 | cal.1961-02-09.cuba-bay-of-pigs-11 | X-XII supp., 273a | substance: added (A second U.S. Intelligence Board report on "The Military Bui...) |
 | cal.1960-03-16.cuba-bay-of-pigs-3 | X-XII supp., 273a | substance: added (The paper also: keep improving the U.S. capability to act in...) |
 | cal.1961-02-17.cuba-bay-of-pigs-5 | X-XII supp., 273a | substance: added (The paper also: a left-of-center government-in-exile soon to...) |
