@@ -504,23 +504,6 @@ ops:
       - name:strauss-franz-josef
 - add:
     entry:
-      id: cal.1967-01.india-and-china-food
-      when: Jan.
-      date: 1967-01
-      thread: india-and-china-food
-      also:
-      - india
-      - foreign-aid
-      place: new-delhi
-      c: 'In New Delhi the talks with the Indians are positive despite doubts Ambassador Nehru''s stance suggested: the ministers are wholly satisfied and will take responsibility for the American position; their chief concern, with the election, is a public interim allocation; the allocation enough to assure minimal supplies for the year; rations in Bihar and Uttar Pradesh are to fall to 700 calories a day. Over drinks at the Ambassador''s house, what would probably be the U.S. share goes to Subramaniam and Jha alone: one million tons "fell like a stone"; it would be exploited in the election ("those candidates have relied on the Americans, and this is all they could get"). Subramaniam: the pipeline runs out in March, with nothing in sight but what Washington does now and Canada later.'
-      n: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418). By Rostow''s report of Jan. 27. Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-01-16.india-and-china-food-3]]. Names: Rostow, Nehru, Subramaniam, Jha. Check: the day, between Jan. 16 and 25.'
-      tags:
-      - name:rostow-eugene
-      - name:nehru-braj-kumar
-      - name:subramaniam-chidambara
-      - name:jha-lakshmi-kant
-- add:
-    entry:
       id: cal.1967-01-27.india-and-china-food-2
       when: Jan. 27
       date: '1967-01-27'
@@ -1503,8 +1486,6 @@ ops:
       - vietnam-elections
       place: washington
       part_of: cal.1967-01-30.vietnam-saigon-2
-      follows:
-      - cal.1967-01-30.vietnam-saigon-2
       c: 'Roche asks Johnson to take "coup insurance": have the Ambassador and Westmoreland tell the Vietnamese privately no coup will be permitted, with plans to block one; only that will they take seriously.'
       n: '[FRUS 1964–68, V, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v05/d31) (and nn.2–3). A copy went to Rostow. Made public: FRUS 1964–68, V (2002). See [[cal.1966-11-04.vietnam-saigon-2]]. Names: Roche, Johnson, Westmoreland. Check: the place.'
       tags:
@@ -1806,21 +1787,6 @@ ops:
       place: washington
       c: The Foreign Service inspectors make partial inspections of the European, African, Latin American and Near East bureaus, on how the Country Director system manages foreign affairs within the Department and how the SIG-IRG-Country Director machinery coordinates policy among agencies.
       n: '[FRUS 1964–68, XXXIII, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v33/d116). Made public: FRUS 1964–68, XXXIII (2004). Check: the place.'
-- add:
-    entry:
-      id: cal.1967-01-12.india-and-china-food-7
-      when: Jan. 12
-      date: '1967-01-12'
-      thread: india-and-china-food
-      also:
-      - foreign-aid
-      - india
-      place: washington
-      c: At a meeting with Walt Rostow, Johnson prefers an interim allocation of 1 million tons of food grain for India.
-      n: '[FRUS 1964–68, XXV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v25/d419). Made public: FRUS 1964–68, XXV (2000). Names: Johnson, Rostow. Check: the place; who else was at the meeting.'
-      tags:
-      - name:johnson-lyndon-b
-      - name:rostow-walt-w
 - follows:
     id: cal.1967-01-27.space
     add:
@@ -1862,3 +1828,28 @@ ops:
     add:
     - cal.1967-01-09.vietnam-2
     basis: the letter of Jan. 9 announced the trip, which began Jan. 20 ([FRUS 1964–68, V, doc. 30](https://history.state.gov/historicaldocuments/frus1964-68v05/d30) (n.2))
+- add-words:
+    id: cal.1967-01-19.india-and-china-food
+    after: end
+    words: 'By Eugene Rostow''s report, the talks are positive: the ministers are wholly satisfied with the explanations and will take full responsibility for the American position, though the doubts Ambassador Nehru''s stance suggested show; their chief concern, with the election, is a public interim allocation enough to assure minimal food supplies for the year.'
+    item: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418) (Jan. 27)'
+- names:
+    id: cal.1967-01-19.india-and-china-food
+    add: [Nehru]
+    tags: [name:nehru-braj-kumar]
+- add-words:
+    id: cal.1967-01-19.india-and-china-food-3
+    after: end
+    words: 'Over drinks at the Ambassador''s house a 1 million ton interim allocation "fell like a stone": it would be exploited in the election ("those candidates have relied on the Americans, and this is all they could get"). Subramaniam: the pipeline runs out in March, with nothing in sight but what Washington does now and Canada later.'
+    item: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418)'
+- check:
+    id: cal.1967-01-19.india-and-china-food-4
+    text: 'Check: Rostow''s report of Jan. 27 (FRUS 1964–68, XXV, doc. 418) gives the 700-calorie rations as in Bihar and Uttar Pradesh.'
+- add-words:
+    id: cal.1967-01-12.india-and-china-food-4
+    after: end
+    words: 'Johnson prefers an interim allocation of 1 million tons, as Walt Rostow recalls to him on Jan. 27.'
+    item: '[FRUS 1964–68, XXV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v25/d419)'
+- check:
+    id: cal.1967-01-12.india-and-china-food-4
+    text: 'Check: that the "meeting on 12 January" of Walt Rostow''s Jan. 27 memorandum (FRUS 1964–68, XXV, doc. 419) is this one.'

@@ -4552,3 +4552,28 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1965-11-12.cambodia: JCSM-812-65, Nov. 12, 1965 (FRUS 1964-68, XXVII, doc. 159), known here from the recital in doc. 198.
 - cal.1966-12-14.vietnam-marigold: Herring, ed., The Secret Diplomacy of the Vietnam War, 300-302 and 305-306 (State's telegrams of Dec. 14), and 311 (Gronouski's of Dec. 21).
 - The records the footnotes cite and the volumes do not print are registered as witnesses, unread.
+
+## FRUS documents of Jan. 1-9, 1967 (frus-1967-01-1, Dec. 24, 2026)
+
+
+### Units to settle
+- XXX, doc. 228: paragraphs 2-26 of the guidance for the 132nd Warsaw meeting are not printed; the record in RG 59, POL CHICOM-US.
+- XXX, doc. 227: which Chiang put Bundy under fire; the other subjects of the meeting are not printed.
+- VIII, doc. 111: the day of the earlier Cabinet Committee meeting at which E. V. Rostow took the same position, and of the announcement of the Commerce program.
+- XXIV, doc. 630: the day of the "previous carrier incidents" (USS Independence).
+- XXV, doc. 409: Freeman's matching date is printed "calendar 1968", evidently 1967.
+
+### Sources not reached
+- The unread records registered in the witnesses file, among them V, doc. 4's Tab B draft account of Marigold and the Marigold briefing reports, XXV, doc. 405, and Cairo telegrams 3744 and 3752.
+
+## FRUS documents of Jan. 10-13, 1967 (frus-1967-01-2, Dec. 24, 2026)
+
+### Days, places and names to find
+- cal.1967-01-12.syria: Sammarai's statement on the Iraq Petroleum Company, attacked by the Syrian press, its day and words not given (FRUS 1964-68, XXXIV, doc. 200); Damascus telegrams, PET 18-1 IRAQ-SYR.
+- cal.1967-01-10.vietnam-diplomacy and cal.1967-01-06.india-and-china-food: the full names of Kaul, the Indian head of the ICC (V, doc. 14), and of Minister Kaul, whom Schnittker met (XXV, doc. 410). ICC records.
+
+### Units to settle
+- XXV, doc. 413 names cirtel 101529 on the December appeal for India's food (doc. 401, another list): see that it is entered.
+
+### Sources not reached
+- The unprinted records the footnotes name are in the witness file and the entries' "To check".

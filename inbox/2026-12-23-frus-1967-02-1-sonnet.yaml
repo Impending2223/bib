@@ -51,7 +51,7 @@ ops:
       tags:
       - name:rusk-dean
       - name:rossides-zenon-g
-      - name:wood
+      - name:wood-chalmers-b
 - add:
     entry:
       id: cal.1967-02-01.cyprus-4
@@ -104,8 +104,8 @@ ops:
       - jordan
       - oil
       place: cairo
-      c: 'Bergus and Parker with UAR Vice President Mohieddin for 70 minutes, "somber"; he is very well briefed, charming and quietly determined. Mohieddin sums up their earlier talks with officials; he is not optimistic on relations. The UAR has done much to contain the Arab–Israel dispute, shown itself truly nonaligned, wants stability and does not "export revolution" (a point, the Embassy notes, he and others are touchy on), and welcomed American oil interests, needing American capital, know-how and Western markets for "many years at least." Washington, he says, has not recognized the forces of change: it aligns itself with Hussein and, much more, Feisal, who resist change; Feisal is promoting a U.S.–UAR confrontation, apparently with success, and both think the time come to work openly and otherwise to cripple or destroy the UAR regime; the United States, willy-nilly, has let itself become party to their efforts.'
-      n: 'Telegram 4279 from the Embassy in the United Arab Republic, [FRUS 1964–68, XVIII, doc. 386](https://history.state.gov/historicaldocuments/frus1964-68v18/d386), sent Feb. 1; the talk "evening Jan 31." Made public: FRUS 1964–68, XVIII (2000). Names: Bergus, Parker, Mohieddin, Hussein, Feisal.'
+      c: Bergus and Parker with UAR Vice President Mohieddin for 70 minutes, "somber"; he is very well briefed, charming and quietly determined. Mohieddin sums up their earlier talks with officials; he is not optimistic on relations. The UAR has done much to contain the Arab–Israel dispute, shown itself truly nonaligned, wants stability and does not "export revolution" (a point, the Embassy notes, he and others are touchy on), and welcomed American oil interests, needing American capital, know-how and Western markets for "many years at least."
+      n: 'Telegram 4279 from the Embassy in the United Arab Republic, [FRUS 1964–68, XVIII, doc. 386](https://history.state.gov/historicaldocuments/frus1964-68v18/d386), paras. 1–2, sent Feb. 1; the talk "evening Jan 31." Made public: FRUS 1964–68, XVIII (2000). Names: Bergus, Parker, Mohieddin.'
       time_range:
       - 1967-01-31T15:00Z
       - 1967-01-31T21:00Z
@@ -114,10 +114,32 @@ ops:
       range_basis: record
       tags:
       - name:bergus-donald-c
-      - name:richard-b-parker
+      - name:parker-richard-b
+      - name:mohieddin-zakaria
+- add:
+    entry:
+      id: cal.1967-01-31.egypt-4
+      when: Jan. 31
+      date: '1967-01-31'
+      thread: egypt
+      also:
+      - saudi-arabia
+      - jordan
+      - oil
+      place: cairo
+      c: 'Mohieddin: Washington has not recognized the forces of change: it aligns itself with Hussein and, much more, Feisal, who resist change; Feisal is promoting a U.S.–UAR confrontation, apparently with success, and both think the time come to work openly and otherwise to cripple or destroy the UAR regime; the United States, willy-nilly, has let itself become party to their efforts.'
+      n: 'At Bergus and Parker''s talk with Mohieddin, [FRUS 1964–68, XVIII, doc. 386](https://history.state.gov/historicaldocuments/frus1964-68v18/d386), para. 3. Made public: FRUS 1964–68, XVIII (2000). Names: Mohieddin, Hussein, Feisal.'
+      time_range:
+      - 1967-01-31T15:00Z
+      - 1967-01-31T21:00Z
+      time_band: evening
+      time_zone: Africa/Cairo
+      range_basis: record
+      tags:
       - name:mohieddin-zakaria
       - name:hussein-ibn-talal
       - name:faisal-ibn-abd-al-aziz-al-saud
+      part_of: cal.1967-01-31.egypt
 - add:
     entry:
       id: cal.1967-01-31.egypt-2
@@ -141,7 +163,7 @@ ops:
       - name:mohieddin-zakaria
       - name:faisal-ibn-abd-al-aziz-al-saud
       - name:bergus-donald-c
-      - name:richard-b-parker
+      - name:parker-richard-b
       - name:nasser-gamal-abdel
 - add:
     entry:
@@ -162,22 +184,11 @@ ops:
       tags:
       - name:mohieddin-zakaria
       - name:bergus-donald-c
-      - name:richard-b-parker
+      - name:parker-richard-b
       - name:rusk-dean
       - name:kamel-mustafa
       - name:battle-lucius-d
       - name:fawzi-mahmoud
-- add:
-    entry:
-      id: cal.1967-01-27.middle-east-yemen-2
-      when: Jan. 27–28
-      date: '1967-01-27'
-      thread: middle-east-yemen
-      also:
-      - saudi-arabia
-      - egypt
-      c: UAR aircraft bomb the Saudi town of Najran, a few miles from the Yemen border, on Jan. 27 and 28. The Saudis invoke American assurances of support against unprovoked attack.
-      n: '[FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426) (the Jan. 27 strike; the appeal); [FRUS 1964–68, XVIII, doc. 386](https://history.state.gov/historicaldocuments/frus1964-68v18/d386), para. 4 (the Jan. 27–28 bombings, by Mohieddin). Made public: FRUS 1964–68, XXI (2000). Check: the day of the Saudi appeal.'
 - add:
     entry:
       id: cal.1967-01.iraq
@@ -190,21 +201,6 @@ ops:
       place: baghdad
       c: Iraqi Prime Minister Talib, the country losing $630,000 a day in the oil dispute, broadcasts a vague warning to the Iraq Petroleum Company to have oil flowing across Syria again by Jan. 26, the alternative not named. Loose talk of seizing or nationalizing parts of its concession areas alarms the American partners, who take their concern to the Department.
       n: 'Handley to Rusk, Feb. 1, [FRUS 1964–68, XXXIV, doc. 202](https://history.state.gov/historicaldocuments/frus1964-68v34/d202) ("Early last week"). Made public: FRUS 1964–68, XXXIV (1999). Names: Talib. Check: the day of the broadcast.'
-      at: after 1967-01-22
-      tags:
-      - name:talib-naji
-- add:
-    entry:
-      id: cal.1967-01.iraq-2
-      when: Jan., late
-      date: 1967-01
-      thread: iraq
-      also:
-      - syria
-      - oil
-      place: baghdad
-      c: Talib summons the American ambassador and asks Washington to press the American shareholders of the Iraq Petroleum Company for a quick settlement with Syria, to get Iraq out of its predicament.
-      n: 'Handley to Rusk, Feb. 1, [FRUS 1964–68, XXXIV, doc. 202](https://history.state.gov/historicaldocuments/frus1964-68v34/d202) (dated only as following the broadcast). Made public: FRUS 1964–68, XXXIV (1999). Names: Talib. Check: the day.'
       at: after 1967-01-22
       tags:
       - name:talib-naji
@@ -448,11 +444,21 @@ ops:
       date: '1967-02-02'
       thread: iran
       place: washington
-      c: 'Rusk approves the National Policy Paper on Iran, all agencies with major responsibilities concurring. Interests: strategic location and defense facilities, bilateral and CENTO; over the longer term a modernizing Iran able to foil insurgents (Tudeh, Kurds, Arabs, Fedayan Islam); $225 million in commercial investment. Differences with the Shah are of emphasis more than essence; he is the only figure who can lead, and support for him and his reforms is the basis for two to five years. Objectives: independent and self-reliant, free of foreign domination, frustrating Soviet subversion and expansion toward Suez and the Gulf, open to Western forces and overflight in a conflict, friendlier with its non-communist neighbors; a new mutual relationship; an effective government supported more widely, by intellectuals and provincial leaders above all; growth balancing military and development spending; orderly transfer of power; Western oil and American markets.'
+      c: 'Rusk approves the National Policy Paper on Iran, all agencies with major responsibilities concurring. Interests: strategic location and defense facilities, bilateral and CENTO; over the longer term a modernizing Iran able to foil insurgents (Tudeh, Kurds, Arabs, Fedayan Islam); $225 million in commercial investment. Differences with the Shah are of emphasis more than essence; he is the only figure who can lead, and support for him and his reforms is the basis for two to five years.'
       n: 'National Policy Paper, Iran, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), Part One, sec. I; Sec. II not printed there. Made public: FRUS 1964–68, XXII (1999). Names: Rusk, Mohammad Reza Pahlavi.'
       tags:
       - name:rusk-dean
       - name:pahlavi-mohammed-reza
+- add:
+    entry:
+      id: cal.1967-02-02.iran-9
+      when: Feb. 2
+      date: '1967-02-02'
+      thread: iran
+      place: washington
+      c: 'The paper''s objectives: an Iran independent and self-reliant, free of foreign domination, frustrating Soviet subversion and expansion toward Suez and the Gulf, open to Western forces and overflight in a conflict, friendlier with its non-communist neighbors; a new mutual relationship; an effective government supported more widely, by intellectuals and provincial leaders above all; growth balancing military and development spending; orderly transfer of power; Western oil and American markets.'
+      n: 'National Policy Paper, Iran, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), Part One, sec. I. Made public: FRUS 1964–68, XXII (1999).'
+      part_of: cal.1967-02-02.iran
 - add:
     entry:
       id: cal.1967-02-02.iran-2
@@ -463,12 +469,23 @@ ops:
       - middle-east-iran-oil
       - foreign-aid
       place: washington
-      c: 'The paper: the Shah''s concentrated power and oil income, giving him relative financial independence, limit American maneuver. Answer his drive for an independent posture positively where the security arrangements allow: keep phasing out AID, keep moving military aid from grant to credit sales on fairly hard terms, restrain unjustified equipment, though the days of dictating Iran''s forces are over; the Shah can buy elsewhere, but the tie rests much on American training and supply. Iran is determined to show independence, with more offers of finance from others. Aid totaled $1,453.5 million through fiscal 1966 ($706 million economic, $757.5 million military); budget support ended in 1961, project lending went to the Export-Import Bank in fiscal 1966, development grants will end and the transition close in fiscal 1968, effort going to power and agriculture; advisers have been cut over three years and food aid moved to dollar credit. Some 500 experts from communist countries now
-        serve in Iran.'
-      n: 'The paper, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), sec. III.A–C. The text prints "$1,453.5 [sic] million." Made public: FRUS 1964–68, XXII (1999). Names: Mohammad Reza Pahlavi.'
+      c: 'The paper: the Shah''s concentrated power and oil income, giving him relative financial independence, limit American maneuver. Answer his drive for an independent posture positively where the security arrangements allow: keep phasing out AID, keep moving military aid from grant to credit sales on fairly hard terms, restrain unjustified equipment, though the days of dictating Iran''s forces are over; the Shah can buy elsewhere, but the tie rests much on American training and supply. Iran is determined to show independence, with more offers of finance from others.'
+      n: 'The paper, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), sec. III.A–C. Made public: FRUS 1964–68, XXII (1999). Names: Mohammad Reza Pahlavi.'
       part_of: cal.1967-02-02.iran
       tags:
       - name:pahlavi-mohammed-reza
+- add:
+    entry:
+      id: cal.1967-02-02.iran-10
+      when: Feb. 2
+      date: '1967-02-02'
+      thread: iran
+      also:
+      - foreign-aid
+      place: washington
+      c: 'The paper: aid to Iran totaled $1,453.5 million through fiscal 1966 ($706 million economic, $757.5 million military); budget support ended in 1961, project lending went to the Export-Import Bank in fiscal 1966, development grants will end and the transition close in fiscal 1968, effort going to power and agriculture; advisers have been cut over three years and food aid moved to dollar credit. Some 500 experts from communist countries now serve in Iran.'
+      n: 'The paper, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), sec. III.A–C. The text prints "$1,453.5 [sic] million." Made public: FRUS 1964–68, XXII (1999).'
+      part_of: cal.1967-02-02.iran
 - add:
     entry:
       id: cal.1967-02-02.iran-3
@@ -535,11 +552,21 @@ ops:
       - pakistan
       - britain
       place: washington
-      c: 'The paper: the Shah increasingly fears Arab attack on southern oil and military installations, from the American response to Pakistan in the war with India and UAR penetration after an expected British withdrawal from the Gulf, and means to arm against it. Do not strain confidence by dissuading what he holds real needs; Washington too has an interest in the Gulf''s security against UAR pressure; the Shah exaggerates, but if a real threat develops, American interest lies nearer Iran than the UAR. No serious internal threat now, but potential insurgency among Kurds, Arabs and urban opposition: police and Gendarmerie aid (police communications, vehicles and records much improved), counterinsurgency training, Special Forces teams instructing the army, a battalion-sized Special Forces Group, and persuasion away from repression; the other programs too chip at the roots of disaffection.'
-      n: 'The paper, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), sec. IV.B.1–2. Made public: FRUS 1964–68, XXII (1999). Names: Mohammad Reza Pahlavi.'
+      c: 'The paper: the Shah increasingly fears Arab attack on southern oil and military installations, from the American response to Pakistan in the war with India and UAR penetration after an expected British withdrawal from the Gulf, and means to arm against it. Do not strain confidence by dissuading what he holds real needs; Washington too has an interest in the Gulf''s security against UAR pressure; the Shah exaggerates, but if a real threat develops, American interest lies nearer Iran than the UAR.'
+      n: 'The paper, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), sec. IV.B.1. Made public: FRUS 1964–68, XXII (1999). Names: Mohammad Reza Pahlavi.'
       part_of: cal.1967-02-02.iran
       tags:
       - name:pahlavi-mohammed-reza
+- add:
+    entry:
+      id: cal.1967-02-02.iran-11
+      when: Feb. 2
+      date: '1967-02-02'
+      thread: iran
+      place: washington
+      c: 'The paper: no serious internal threat now, but potential insurgency among Kurds, Arabs and urban opposition: police and Gendarmerie aid (police communications, vehicles and records much improved), counterinsurgency training, Special Forces teams instructing the army, a battalion-sized Special Forces Group, and persuasion away from repression; the other programs too chip at the roots of disaffection.'
+      n: 'The paper, [FRUS 1964–68, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v22/d186), sec. IV.B.2. Made public: FRUS 1964–68, XXII (1999).'
+      part_of: cal.1967-02-02.iran
 - add:
     entry:
       id: cal.1967-02-02.iran-8
@@ -700,12 +727,27 @@ ops:
       - india
       - pakistan
       place: washington
-      c: 'Solomon''s case, which he says Congress will find persuasive: IDA puts $60 of others'' money, grants, beside each $40 American, against 60 percent of free-world aid carried alone; IDA''s standards are exacting and the Bank respected, and Eisenhower''s administration founded it in 1960; free-world aid has stalled near $6 billion since 1961 while needs rise with population and debt service; the war on hunger will be a skirmish without more; India and Pakistan need at least $450 million in the coming year, having had 75 percent of commitments, Indonesia needs concessional help and the Korry Report looks to IDA for Africa; Woods asked $1 billion a year for three years, and what IDA lacks must come bilaterally; the sums are small and the threefold rise more apparent than real, commitments having reached $500 million in the past year; U.S. spending rises slowly, from about $120 million in fiscal 1968 to perhaps $150 million in 1969 and $175 million in 1970.'
-      n: 'The same memorandum, [FRUS 1964–68, IX, doc. 135](https://history.state.gov/historicaldocuments/frus1964-68v09/d135), para. 3. Made public: FRUS 1964–68, IX (1997). Names: Solomon, Eisenhower.'
+      c: 'Solomon''s case, which he says Congress will find persuasive: IDA puts $60 of others'' money, grants, beside each $40 American, against 60 percent of free-world aid carried alone; IDA''s standards are exacting and the Bank respected, and Eisenhower''s administration founded it in 1960; free-world aid has stalled near $6 billion since 1961 while needs rise with population and debt service; the war on hunger will be a skirmish without more; India and Pakistan need at least $450 million in the coming year, having had 75 percent of commitments, Indonesia needs concessional help and the Korry Report looks to IDA for Africa.'
+      n: 'The same memorandum, [FRUS 1964–68, IX, doc. 135](https://history.state.gov/historicaldocuments/frus1964-68v09/d135), para. 3a–c. Made public: FRUS 1964–68, IX (1997). Names: Solomon, Eisenhower.'
       part_of: cal.1967-02-03.foreign-aid
       tags:
       - name:solomon-anthony-m
       - name:eisenhower-dwight-d
+- add:
+    entry:
+      id: cal.1967-02-03.foreign-aid-5
+      when: Feb. 3
+      date: '1967-02-03'
+      thread: foreign-aid
+      also:
+      - economy
+      place: washington
+      c: 'Solomon further: Woods asked $1 billion a year for three years, and what IDA lacks must come bilaterally; the sums are small and the threefold rise more apparent than real, commitments having reached $500 million in the past year; U.S. spending rises slowly, from about $120 million in fiscal 1968 to perhaps $150 million in 1969 and $175 million in 1970.'
+      n: 'The same memorandum, [FRUS 1964–68, IX, doc. 135](https://history.state.gov/historicaldocuments/frus1964-68v09/d135), para. 3c(v), 3e. Made public: FRUS 1964–68, IX (1997). Names: Solomon, Woods.'
+      part_of: cal.1967-02-03.foreign-aid
+      tags:
+      - name:solomon-anthony-m
+      - name:woods-george-d
 - add:
     entry:
       id: cal.1967-02-03.foreign-aid-3
@@ -945,7 +987,9 @@ ops:
       - west-germany
       place: bucharest
       c: The Romanian press announces agreement with the Federal Republic of Germany to establish diplomatic relations.
-      n: 'As Davis comments in Airgram A-208, [FRUS 1964–68, XVII, doc. 155](https://history.state.gov/historicaldocuments/frus1964-68v17/d155). Made public: FRUS 1964–68, XVII (1996). Check: the date of the agreement itself.'
+      n: 'As Davis comments in Airgram A-208, [FRUS 1964–68, XVII, doc. 155](https://history.state.gov/historicaldocuments/frus1964-68v17/d155). Made public: FRUS 1964–68, XVII (1996). See [[cal.1967-01-31.west-germany]].'
+      follows:
+      - cal.1967-01-31.west-germany
 - add:
     entry:
       id: cal.1967-01-22.middle-east-yemen
@@ -1098,7 +1142,6 @@ ops:
       thread: china
       also:
       - soviet-union
-      - china-leadership
       place: washington
       c: 'State''s China panel meets, Feb. 1–2, with government officers. No one foresaw a year ago the breakdown of authority and chaos, or could foresee China a year on; experts and officials broadly agree on events; failed policies, Mao''s fear of revisionism and opposition to the Cultural Revolution''s excesses have become basically a struggle over who runs China. Running problems: thin resources, keeping élan in failure, the Soviet split, and how to govern and modernize.'
       n: 'Jenkins to Rostow, Feb. 3, [FRUS 1964–68, XXX, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v30/d236), paras. 1–4; records in EA Files, Lot 73 D 8. Made public: FRUS 1964–68, XXX (1998). To check: the panel''s records, Central Files, EA Files, Lot 73 D 8 (cited by FRUS 1964–68, XXX, doc. 236 n.2). Names: Mao Zedong.'
@@ -1111,7 +1154,6 @@ ops:
       date: '1967-02-01'
       thread: china
       also:
-      - china-leadership
       - soviet-union
       place: washington
       c: 'The panel on outcomes: a Mao–Lin recovery, hard to envisage without the army, opinion evenly split, and short-lived in any case; a compromise under Zhou Enlai, if the Revolution is moderated and nationhood asserts itself against breakup; the party apparatus winning the army, thought most likely by many, some expecting Mao-Lin to win the first round and Mao kicked up, some thinking his prestige could become a liability; or a breakup into military regions, a "Nasser," or peripheral areas under Soviet sway. They differ also on which outcome is best for the United States. Washington could not much affect the outcome; trying would be useless or dangerous.'
@@ -1279,7 +1321,7 @@ ops:
       place: moscow
       time: 1967-02-06T10:00Z
       c: 'Moscow, 1 p.m., 35 minutes: Guthrie gives Lê Trang, in writing, the answer to his question of Feb. 2: the reference to Hanoi''s public broadcast of the Jan. 27 message meant its essence, as in Trinh''s statement and the Nhân Dân article; Egypt and India have passed the same cessation formula. He quotes the last paragraph of the Feb. 2 message and asks urgent reaction. Asked to repeat his added statement, he does; he reports that the Estabrook story in the Washington Post came from Polish sources and that Washington will be silent on it. Lê Trang comments on neither.'
-      n: 'Telegram 3375 from Moscow, [FRUS 1964–68, V, doc. 36](https://history.state.gov/historicaldocuments/frus1964-68v05/d36), paras. 2–5, Thompson; the instructions, telegram 131591 (n.2). Made public: FRUS 1964–68, V (2002). To check: telegrams 131591, 131700 and 131734 (cited by FRUS 1964–68, V, doc. 36 n.2, 5, 6). See [[cal.1967-02-02.vietnam-sunflower]]. Names: Guthrie, Lê Trang, Trinh, Estabrook. Check: the date of the story, Feb. 5 in the telegram, Feb. 3 in n.5.'
+      n: 'Telegram 3375 from Moscow, [FRUS 1964–68, V, doc. 36](https://history.state.gov/historicaldocuments/frus1964-68v05/d36), paras. 2–5, Thompson; the instructions, telegram 131591 (n.2). Made public: FRUS 1964–68, V (2002). To check: telegrams 131591, 131700 and 131734 (cited by FRUS 1964–68, V, doc. 36 n.2, 5, 6). See [[cal.1967-02-02.vietnam-sunflower]]. Names: Guthrie, Lê Trang, Trinh, Estabrook. Check: the date of the story, Feb. 5 in the telegram, Feb. 3 in n.5; [[cal.1967-02-02.vietnam-marigold]] has the report on Feb. 2.'
       follows:
       - cal.1967-02-06.vietnam-sunflower-4
       tags:
@@ -1411,7 +1453,7 @@ ops:
       - soviet-union
       place: london
       c: After the formal meeting Wilson and Kosygin meet; Wilson presses for a firm commitment that Hanoi would negotiate if bombing stopped. Kosygin later says he called Hanoi and got it; he presses Wilson to join him in asking Washington to stop bombing the North in return for Hanoi's entering talks. Wilson refuses; Kosygin says he will table such a draft at 4 p.m. London time the next day, and that the Russians are ready to underwrite Hanoi's commitment.
-      n: 'Walsh''s secure-telephone report from Cooper, in [FRUS 1964–68, V, doc. 39](https://history.state.gov/historicaldocuments/frus1964-68v05/d39), paras. 1–2 and 4. Made public: FRUS 1964–68, V (2002). Names: Wilson, Kosygin, Cooper, Walsh.'
+      n: 'Walsh''s secure-telephone report from Cooper, in [FRUS 1964–68, V, doc. 39](https://history.state.gov/historicaldocuments/frus1964-68v05/d39), paras. 1–2 and 4. Made public: FRUS 1964–68, V (2002). See [[cal.1967-02-06.vietnam]]. Names: Wilson, Kosygin, Cooper, Walsh.'
       tags:
       - name:wilson-harold
       - name:kosygin-aleksei
@@ -1580,29 +1622,12 @@ ops:
       - middle-east-yemen
       - egypt
       place: washington
-      c: 'Davies to Rusk: after Najran the United States has worked mainly by diplomacy, Katzenbach''s representations on Jan. 28 to the UAR ambassador and Rusk''s letter to Kuwait; it has turned down a Saudi request for two Army-manned Hawk batteries near Najran. The Saudis still urge it to "do something"; doing nothing would badly undermine their faith. It has let up to three officers of the 235-man training mission advise briefly on air defense on the border, visiting Najran Feb. 8 with low visibility and no operational part, and approved in principle Sidewinders for four F-86s, delivery perhaps delayed for mounts.'
-      n: 'Information memorandum, [FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426) (Rusk read it). Made public: FRUS 1964–68, XXI (2000). Names: Davies, Rusk, Katzenbach. Check: that the officers visited Feb. 8; the document names the Under Secretary by office.'
+      c: 'Davies to Rusk: after Najran the United States has worked mainly by diplomacy, Katzenbach''s representations on Jan. 28 to the UAR ambassador and Rusk''s letter to Kuwait; it has turned down a Saudi request for two Army-manned Hawk batteries near Najran. The Saudis still urge it to "do something"; doing nothing would badly undermine their faith. It has approved in principle Sidewinders for four F-86s, delivery perhaps delayed for mounts.'
+      n: 'Information memorandum, [FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426) (Rusk read it). Made public: FRUS 1964–68, XXI (2000). Names: Davies, Rusk, Katzenbach.'
       tags:
       - name:davies-rodger-p
       - name:rusk-dean
       - name:katzenbach-nicholas
-- add:
-    entry:
-      id: cal.1967-01-28.saudi-arabia
-      when: Jan. 28
-      date: '1967-01-28'
-      thread: saudi-arabia
-      also:
-      - egypt
-      - middle-east-yemen
-      place: washington
-      c: Under Secretary Katzenbach makes representations to UAR Ambassador Kamel on the Najran strikes.
-      n: '[FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426). Made public: FRUS 1964–68, XXI (2000). Names: Katzenbach, Kamel. Check: the document names the offices only.'
-      follows:
-      - cal.1967-01-27.middle-east-yemen-2
-      tags:
-      - name:katzenbach-nicholas
-      - name:kamel-mustafa
 - add:
     entry:
       id: cal.1967-02-06.saudi-arabia-2
@@ -1630,7 +1655,7 @@ ops:
       c: The American defense attaché at Jidda visits Najran to survey the damage from the UAR strikes, and has just returned.
       n: '[FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426), para. 2 ("has just returned"). Made public: FRUS 1964–68, XXI (2000). Check: the day.'
       follows:
-      - cal.1967-01-27.middle-east-yemen-2
+      - cal.1967-01-27.middle-east-yemen
 - add:
     entry:
       id: cal.1967-02-06.latin-america-argentina
@@ -1673,8 +1698,6 @@ ops:
       when: July 15
       date: '1966-07-15'
       thread: latin-america-argentina
-      also:
-      - latin-america
       place: washington
       c: The United States resumes relations with Argentina's government.
       n: '[FRUS 1964–68, XXXI, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v31/d144). Made public: FRUS 1964–68, XXXI (2004).'
@@ -1834,20 +1857,6 @@ ops:
       tags:
       - name:gustav-ranis
       - name:gaud-william-s
-- add:
-    entry:
-      id: cal.1966-12-31.foreign-aid-2
-      when: Dec. 31
-      date: '1966-12-31'
-      thread: foreign-aid
-      also:
-      - economy
-      place: washington
-      c: Fowler recommends to Johnson that the United States support replenishing the International Development Association at $600, $800 and $1,000 million for fiscal 1969-71, its share not over 40 percent and with balance-of-payments safeguards.
-      n: 'As [FRUS 1964–68, IX, doc. 135](https://history.state.gov/historicaldocuments/frus1964-68v09/d135), para. 1 and n.2, gives it. Made public: FRUS 1964–68, IX (1997). To check: Fowler to Johnson, Dec. 31, 1966 (cited by FRUS 1964–68, IX, doc. 135 n.2). Names: Fowler, Johnson.'
-      tags:
-      - name:fowler-henry-h
-      - name:johnson-lyndon-b
 - add-words:
     id: cal.1967-01-31.vietnam-diplomacy
     after: end
@@ -1868,3 +1877,29 @@ ops:
     after: end
     words: McNamara, as Goldberg understands him, tells the Cabinet that suspending the sorties against targets unrelated to infiltration would be about 5 percent of those in the North.
     text: '[FRUS 1964–68, V, doc. 35](https://history.state.gov/historicaldocuments/frus1964-68v05/d35) (Goldberg, USUN 3848)'
+- add-words:
+    id: cal.1967-01-27.middle-east-yemen
+    after: end
+    words: Saudi Arabia invokes American assurances of support in case of unprovoked attack.
+    text: '[FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426)'
+- primary:
+    id: cal.1967-01-28.middle-east-yemen
+    text: '[FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426) (the Under Secretary''s representations of Jan. 28).'
+- add-words:
+    id: cal.1967-01-23.iraq
+    after: end
+    words: By Handley's account he asks Washington to press the American shareholders for a quick settlement with Syria, to get Iraq out of its predicament.
+    text: '[FRUS 1964–68, XXXIV, doc. 202](https://history.state.gov/historicaldocuments/frus1964-68v34/d202)'
+- add-words:
+    id: cal.1966-12-31.foreign-aid
+    after: end
+    words: He recommends that the United States support replenishment at $600, $800 and $1,000 million for fiscal 1969–71, its share not over 40 percent and with balance-of-payments safeguards.
+    text: '[FRUS 1964–68, IX, doc. 135](https://history.state.gov/historicaldocuments/frus1964-68v09/d135)'
+- add-words:
+    id: cal.1967-01-31.middle-east-yemen-5
+    after: end
+    words: No more than three officers of the 235-man mission, instructed to keep visibility low and avoid operations; they are to visit Najran Feb. 8.
+    text: '[FRUS 1964–68, XXI, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v21/d426)'
+- check:
+    id: cal.1967-01-31.middle-east-yemen-5
+    text: 'Check: that the officers visited Najran Feb. 8.'

@@ -21,7 +21,8 @@ alexander-eckstein, christopoulos, coskun, george-e-taylor, gustav-ranis, hugh-m
 - XVI, doc. 252: the talk is dated Feb. 1 though the telegram says Feb. 2; it was sent Feb. 1 at 9:18 p.m. "Check:" on the entry.
 - XXXIV, doc. 283: the list gives Feb. 2, the letter is headed Feb. 21; entered Feb. 21. The signature is printed "Cicsquani."
 - V, doc. 36: the telegram dates Estabrook's story Feb. 5, n.5 Feb. 3. "Check:" on the entry.
-- "Under Secretary" (XXI, doc. 426) entered as Katzenbach, with "Check:".
+- "Under Secretary" (XXI, doc. 426) entered as Katzenbach.
+- Merger (before the merge): `add`s telling a unit of an earlier list made words or a cite on its entry (XXI, doc. 426, the Najran strikes and Katzenbach's representations; XXXIV, doc. 202, Talib's request; IX, doc. 135, Fowler's recommendation; the officers to Najran); long lines split (XVIII, doc. 386; XXII, doc. 186; IX, doc. 135). "Wood" (XVI, doc. 252) is Chalmers Wood, Director of the Office of Cyprus Affairs (the volume's persons list): tagged wood-chalmers-b, the row `wood` taken out. Richard B. Parker tagged parker-richard-b; the row `richard-b-parker` repeats that key.
 
 ## Passed over (C31)
 
