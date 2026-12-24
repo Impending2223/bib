@@ -5822,3 +5822,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-01-18.berlin-and-vienna-10: the day and channel of Robert Kennedy's word to Khrushchev that the President was discouraged are not given in VI, doc. 30 (n.1 does not identify it). Look in the Bolshakov accounts and Robert Kennedy's papers.
 - cal.1961-12-29.south-asia: the Rountree-Galbraith conversations with Ayub that the telegram recalls are given no day in XIX, doc. 80; for a reader of XIX, docs. 40-77.
 - cal.1961-12-30.laos-6: Vientiane's telegram 901 of Dec. 29 on the secretaries of state (XXIV, doc. 250 n.2) is not read; its composition of the center is told only in that line. Central Files, 751J.00/12-2961, no copy.
+
+## FRUS of Apr. 10-13, 1964 (frus-1964-04-4, merged Dec. 24, 2026)
+
+- SEATO: no observers attended the Council's last meeting, at Paris (FRUS 1964–68, XXVII, doc. 46); the day of the Paris meeting wants a record of it.
+- The record of the Rusk–Couve discussion of October 1963 (FRUS 1964–68, I, doc. 113 n.2), Department of State, Secretary's Memoranda of Conversation, Lot 65 D 330: the day (cal.1963-10.vietnam-diplomacy).
+- *American Foreign Policy: Current Documents, 1964*, 835–839 (FRUS 1964–68, XII, doc. 29 n.2): Rusk's SEATO statement and the communiqué (cal.1964-04-13.vietnam-diplomacy).
+- Turkey's abrogation of the 1930 treaty and Makarios's denunciation of the alliance treaties: the days (cal.1964-04-10.cyprus-7, -8).
