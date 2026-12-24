@@ -20,12 +20,17 @@ STYLE
     carry (the owner, Nov. 27, 2026: "Drop the threadlines from the bottom of the web entries ... Keep the threadlines
     on the ebook"), are put back here from the data, by the same function and renderer the pages used, in the place
     they had: after the entry's note and its To/From line, before its gloss (thread_lines).
+ 8. One page's tree in memory at a time: each day's text is kept compressed, its inner links as marks, and a file is put
+    together as the book takes it (packed, linked). The whole calendar's trees at once took 6 GB, and GitHub's machine
+    stopped the build for want of memory (Dec. 24, 2026).
 """
 import datetime
 import os
 import re
 import sys
 import uuid
+import zlib
+from collections import namedtuple
 
 import lxml.etree as LET
 import lxml.html as LH
@@ -39,6 +44,10 @@ PART = 700 * 1024
 MONTHS = ebooks.MONTHS
 DROP_TAGS = {"script", "style", "details", "figure", "button", "select", "input", "label", "svg", "form", "noscript"}
 DROP_CLASSES = {"pl", "tba", "tbt", "seam", "dtog", "cg", "cgmaps", "vnm"}
+LINK = re.compile("\ue000(\\d+)\ue001")             # an inner link's mark in the packed text: its number in the list
+LINK_ATTR = re.compile("[&<>\"\n\r\t]")
+ATTR = {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "\n": "&#10;", "\r": "&#13;", "\t": "&#9;"}
+Piece = namedtuple("Piece", "size week id title text")   # an element: its length, a week heading or not, its id and words
 KEEP_ATTRS = {"class", "id", "href", "title", "colspan", "rowspan", "lang", "dir", "scope"}
 
 
@@ -170,13 +179,37 @@ def put_lines(el, lines, page):
             li.append(tn)
 
 
+def packed(e, key, n, ids, links):
+    """The element as a Piece: a second id of the same name dropped (inner links take the first), ids given its number n,
+    each inner link a mark and its (page, fragment, the element's page) added to links (STYLE 4, 8)."""
+    size, page = len(LET.tostring(e, encoding="unicode")), key if e.get("id") else ""
+    for x in e.iter():
+        if not isinstance(x.tag, str):
+            continue
+        if x.get("id"):
+            size += len(f' data-page="{key}"')    # the length a part is measured by, as it was when the trees were kept
+            if x.get("id") in ids:
+                del x.attrib["id"]
+            else:
+                ids[x.get("id")] = n
+        h = x.get("href") if x.tag == "a" else None
+        if h and not h.startswith(("http:", "https:", "mailto:")):
+            f, _, frag = h.partition("#")
+            links.append((f, frag, page))
+            x.set("href", f"\ue000{len(links) - 1}\ue001")
+    week = e.tag == "h3"
+    return Piece(size, week, e.get("id"), e.text_content().strip() if week else "",
+                 zlib.compress(LET.tostring(e, encoding="unicode", method="xml").encode("utf-8"), 1))
+
+
 def build(out=OUT, series=None):
     keys = page_keys()
     if series is None:
         series = store.Series()
     lines = thread_lines(series)
-    files, nav, ids, css = [], [], {}, None
-    chunks = []                                   # (month, [xhtml strings])
+    nav, ids, css, count = [], {}, None, 0
+    links = []                                    # the inner links, each a (page, fragment, the element's page)
+    chunks = []                                   # (month, [one element's (size, week id, week title, packed text)])
     for key in keys:
         path = os.path.join(BUILD, key + ".html")
         if not os.path.exists(path):
@@ -203,14 +236,14 @@ def build(out=OUT, series=None):
         for e, m in zip(els, months):
             clean(e)
             put_lines(e, lines, key)
-            for x in e.iter():
-                if isinstance(x.tag, str) and x.get("id"):
-                    x.set("data-page", key)
             if not chunks or chunks[-1][0] != m:
                 chunks.append([m, []])
-            chunks[-1][1].append(e)
+            chunks[-1][1].append(packed(e, key, count, ids, links))
+            count += 1
+            e.clear()                             # STYLE 8: the page's tree goes as its text is packed
+        del root, main, els, raw
     # files: a month, or parts at week headings
-    spine = []
+    spine, where = [], []                         # where: an element's number -> its file's name
     for m, els in chunks:
         y, mo = int(m[:4]), int(m[5:])
         label = f"{MONTHS[mo - 1]} {y}"
@@ -218,12 +251,11 @@ def build(out=OUT, series=None):
         fn = f"m{m}.xhtml"
         groups = []
         for e in els:
-            s = len(LET.tostring(e, encoding="unicode"))
-            if cur and size + s > PART and e.tag == "h3":
+            if cur and size + e.size > PART and e.week:
                 groups.append(cur)
                 cur, size = [], 0
             cur.append(e)
-            size += s
+            size += e.size
         if cur:
             groups.append(cur)
         weeks = []
@@ -231,41 +263,26 @@ def build(out=OUT, series=None):
             name = fn if gi == 0 else f"m{m}-{gi + 1}.xhtml"
             spine.append((name, m, label, g, gi == 0))
             for e in g:
-                for x in e.iter():
-                    if isinstance(x.tag, str) and x.get("id"):
-                        i = x.get("id")
-                        if i in ids:              # a second id of the same name: dropped (inner links take the first)
-                            del x.attrib["id"]
-                        else:
-                            ids[i] = (name, x.get("data-page"))
-                if e.tag == "h3" and e.get("id"):
-                    weeks.append((name, e.get("id"), e.text_content().strip()))
+                where.append(name)
+                if e.week and e.id:
+                    weeks.append((name, e.id, e.title))
         nav.append((y, m, label, fn, weeks))
-    # links (STYLE 4) and serialisation
-    body_files = []
-    for name, m, label, g, first in spine:
-        out_parts = []
-        if first:
-            out_parts.append(f'<h2 class="mo" id="mo{m}">{ebooks.esc(label)}</h2>')
-        for e in g:
-            for a in e.iter("a"):
-                h = a.get("href")
-                if not h:
-                    continue
-                if h.startswith(("http:", "https:", "mailto:")):
-                    continue
-                f, _, frag = h.partition("#")
-                if frag and frag in ids and (not f or f.endswith(".html")):
-                    tgt, _pg = ids[frag]
-                    a.set("href", ("" if tgt == name else tgt) + "#" + frag)
-                else:
-                    pg = f or e.get("data-page") or ""
-                    a.set("href", SITE + pg + (("#" + frag) if frag else ""))
-            for x in e.iter():
-                if isinstance(x.tag, str) and "data-page" in x.attrib:
-                    del x.attrib["data-page"]
-            out_parts.append(LET.tostring(e, encoding="unicode", method="xml"))
-        body_files.append((name, label, "\n".join(out_parts)))
+
+    def linked(name, text):                       # STYLE 4: each inner link put where its anchor went
+        def one(hit):
+            f, frag, pg = links[int(hit.group(1))]
+            if frag and frag in ids and (not f or f.endswith(".html")):
+                tgt = where[ids[frag]]
+                h = ("" if tgt == name else tgt) + "#" + frag
+            else:
+                h = SITE + (f or pg) + (("#" + frag) if frag else "")
+            return LINK_ATTR.sub(lambda c: ATTR[c.group()], h)
+        return LINK.sub(one, text)
+
+    def body(name, m, label, g, first):
+        out_parts = [f'<h2 class="mo" id="mo{m}">{ebooks.esc(label)}</h2>'] if first else []
+        out_parts += [linked(name, zlib.decompress(e.text).decode("utf-8")) for e in g]
+        return "\n".join(out_parts)
     # the book
     built = datetime.datetime.now(datetime.timezone.utc)
     stamp = built.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -295,7 +312,7 @@ def build(out=OUT, series=None):
              '<item id="css" href="style.css" media-type="text/css"/>',
              '<item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>']
     refs = ['<itemref idref="title"/>', '<itemref idref="nav"/>']
-    for k, (name, label, _) in enumerate(body_files):
+    for k, (name, *_) in enumerate(spine):
         items.append(f'<item id="f{k}" href="{name}" media-type="application/xhtml+xml"/>')
         refs.append(f'<itemref idref="f{k}"/>')
     opf = ('<?xml version="1.0" encoding="utf-8"?>\n'
@@ -322,11 +339,20 @@ def build(out=OUT, series=None):
     files = [("META-INF/container.xml", container), ("OEBPS/content.opf", opf), ("OEBPS/toc.ncx", ncx),
              ("OEBPS/style.css", css or ""), ("OEBPS/title.xhtml", ebooks.page(title, tp)),
              ("OEBPS/nav.xhtml", ebooks.page("Contents", navx))]
-    files += [(f"OEBPS/{n}", ebooks.page(lab, b)) for n, lab, b in body_files]
+    raw = 0
+
+    def each_file():                              # a file's text made as the book takes it (STYLE 8)
+        nonlocal raw
+        for name, text in files:
+            raw += len(text.encode("utf-8"))
+            yield name, text
+        for name, m, label, g, first in spine:
+            text = ebooks.page(label, body(name, m, label, g, first)).encode("utf-8")
+            raw += len(text)
+            yield f"OEBPS/{name}", text
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    ebooks.write_epub(out, files)
-    raw = sum(len(b.encode()) if isinstance(b, str) else len(b) for _, b in files)
-    return out, raw, len(body_files)
+    ebooks.write_epub(out, each_file())
+    return out, raw, len(spine)
 
 
 if __name__ == "__main__":
