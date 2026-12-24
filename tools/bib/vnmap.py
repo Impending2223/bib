@@ -185,7 +185,7 @@ def _put(rel, data):
     path = os.path.join(OUT, rel)
     if not os.path.exists(path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        tmp = path + ".tmp"
+        tmp = f"{path}.{os.getpid()}.tmp"
         open(tmp, "wb").write(data)
         os.replace(tmp, path)
     return rel
