@@ -43,6 +43,10 @@
   name: Addis Ababa
   zone: Africa/Addis_Ababa
   in: et
+- key: agadir
+  name: Agadir
+  zone: Africa/Casablanca
+  in: ma
 - key: agra
   name: Agra
   zone: Asia/Kolkata
@@ -158,7 +162,11 @@
   name: Ambala
   zone: Asia/Kolkata
   in: in
-  region: punjab
+  region:
+    - key: punjab-india
+      until: '1966-10-31'
+    - key: haryana
+      from: '1966-11-01'
 - key: amboise
   name: Amboise
   zone: Europe/Paris
@@ -5033,6 +5041,10 @@
   name: Kunshan
   zone: Asia/Shanghai
   in: prc
+- key: kurnool
+  name: Kurnool
+  zone: Asia/Kolkata
+  in: in
 - key: kuwait
   name: Kuwait
   zone: Asia/Kuwait
@@ -7169,6 +7181,10 @@
   name: Palmer, Alaska
   zone: America/Anchorage
   st: AK
+- key: palo-alto
+  name: Palo Alto
+  zone: America/Los_Angeles
+  st: CA
 - key: palomares
   name: Palomares
   zone: Europe/Madrid

@@ -3962,3 +3962,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Mar. 3, 1 (`cal.1960-02-29.india-12` and following): the originals of *Le Monde*, *L'Aurore*, the *Gazette de Lausanne*, the *Birmingham Post* and the Indian papers are not held.
 - Names the pages give only in Chinese, each with a Check on its entry: 团结报, 亨利·彭纳泽, 阿布吉达里, 布兰肯海麦尔, 汉弗莱斯, 科琴斯, 萨雷, 佐林, 戴维·威尔斯, 奥迪斯, 衣越艾卡.
 - Mar. 4, 4 (`cal.1960-03-04.taiwan`): the *Mainichi* correspondent's article is called only recent on the page; the Japanese original would give its day.
+## Cankao xiaoxi, Mar. 5 and 6, 1960 (cankao-xiaoxi-1960-03-05, Sonnet reader, merged Dec. 24, 2026)
+### Foreign
+- Mar. 6, 1: the Nepalese delegation's names are read from Chinese (`cal.1960-02-28.nepal`; Kathmandu, *Indian Express*, Feb. 28): look in the Gorkhapatra or the joint communiqué in March.
+- Mar. 5, 3: the Paris weekly 听众: its title and the article of Feb. 19.
+- Mar. 6, 2: the Indonesian papers 印度尼西亚火炬报, 独立报, 永恒日报 and 印度尼西亚群岛报, to be identified.
+- Mar. 5, 2: the Iraqi writer 艾明·阿瓦尔 in *al-Nida'* (`cal.1960-02-15.iraq-2`).
+### National
+- Mar. 5, 4: whether the Berkeley announcement of Jan. 2 (Reynolds, the Richardton meteorite) is of 1960 (`cal.1960-01-02.space`).
