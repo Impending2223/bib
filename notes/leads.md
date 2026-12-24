@@ -4013,3 +4013,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - He Jufan and Zheng Riying (Taiwan): the Latin forms are pinyin from the characters; the spellings they used are not found.
 - Mar. 13, 4: living costs in Uruguay "1950", probably 1959; the issue of *El País*.
 - Mar. 13, 3: Reuters' New Hampshire totals (42,969; 65,077): the certified canvass.
+
+## *Cankao xiaoxi*, Mar. 16 and 17, 1960 (patch `2026-12-23-ckxx-1960-03-16-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Mar. 17, 4: the Algerian Provisional Government's statement of Mar. 14 at Tunis is known here only through reactions; its text is the primary witness.
+- Mar. 17, 1: Raghu Vira's Rajya Sabha speech on a coming Chinese bomb test in Xinjiang ("last week"): the Rajya Sabha debates.
+- Mar. 17, 2: *Yomiuri* and *Nihon Keizai* of Mar. 14 on the Yoshida-Sato-Ikeda meeting; FRUS 1958-60, XVIII, doc. 151.
+- Mar. 17, 4: Ibrahim's resignation was unconfirmed at Rabat; the date of its announcement is to be found.
+- Mar. 17, 1: Chen Cheng's report to the National Assembly: the Central Daily News text.
