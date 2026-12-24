@@ -4194,3 +4194,13 @@ Undated in the book, for another source:
 - *Pravda*, Apr. 28, 1962 (III, 1011 n.16: a bare reference, at the Soviet proposal for general disarmament).
 - S. A. Mikoyan, *Anatomiya Karibskogo krizisa* (2006): letters and instructions the notes name.
 - Preparatory material: III, 1007 n.4 (P58/III), 1008 n.6 (P58/IV), 1010 n.14 (P60/IV), 1012 n.26 (P61/VI), 1013 nn.9, 11 (P63/I, II), 1016 n.3 (P70/I), 1017 nn.3, 8 (P75/I, III). Where to look: RGANI, f. 3.
+
+## Presidium TsK KPSS, vol. I, pp. 700-880 (prez-2c, 2i and 2k, Sonnet readers, merged Dec. 24, 2026)
+
+- cal.1963-05-25.cuba: the text of the May 23 Soviet-Cuban statement, *Pravda*, May 25, 1963, not read.
+- P 125/XVII (Cambodia), P 140/V and P 145/I: printed by the editors' reference only, not read.
+- Kunaev made First Secretary of Kazakhstan after Khrushchev's removal, day not given (I, 1180 n.10); Sel'khoztekhnika reorganized after it (I, 1169 n.37).
+- Sakharov's memoirs on Khrushchev and the test ban (I, 1183 n.55): not read.
+- Gomułka's complaint on Czechoslovak deliveries, its time not given (I, 1176 n.13).
+- The texts in *Pravda* of Aug. 17, 21, 25 and 31 and Sept. 2, 6 and 10, 1964, cited by the editors, not read.
+- The works the editors cite (Bernov, Adzhubei, Khrushchev's memoirs, *Pravda* texts, the Kennedy letters): witnesses registered, not read.

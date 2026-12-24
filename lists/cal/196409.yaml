@@ -445,13 +445,29 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china]
-    c: '*Pravda* prints a long article rebutting Mao''s remarks of July 10 on the territories the Soviet Union holds.'
-    n: '[[w.jian-zhou-enlai]], 509–510. To check: [[w.pravda]], Sept. 2, 1964 (cited by [[w.jian-zhou-enlai]], 510 n.63). See [[cal.1964-07-10.china-leadership-3]]. Names: Mao Zedong.'
+    c: '*Pravda* prints a long article rebutting Mao''s remarks of July 10 on the territories the Soviet Union holds.{1} *Pravda* calls the claims a cover for expansion, the "intermediate zone" theory wrong and the Kurils bid an alignment with the class enemy; the claims on the Far East, Kazakhstan and Kirghizia untenable; north of the Khingan never China''s; the Aigun and Peking treaties stand; more than 1.5 million square kilometers are at stake.{2}'
+    n: '[[w.jian-zhou-enlai]], 509–510; [[w.prezidium-tsk-kpss-1954]], I, 1172–73 nn.47–48; [[w.prezidium-tsk-kpss-1954]], I, 1171 n.44. To check: [[w.pravda]], Sept. 2, 1964 (cited by [[w.jian-zhou-enlai]], 510 n.63). See [[cal.1964-07-10.china-leadership-3]]. Names: Mao Zedong.'
     src:
-      c: 689cc350
+      c: c296814f
       rows:
-        - 'w.jian-zhou-enlai 509–510: all'
+        - 'w.jian-zhou-enlai 509–510: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 1172–73 nn.47–48: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: ?'
     tags: [polity:ussr, name:mao-zedong, a:polity:ussr]
+  - id: cal.1964-09-02.soviet-union-2
+    when: Sept. 2
+    date: '1964-09-02'
+    place: moscow
+    thread: soviet-union
+    also: [china]
+    part_of: cal.1964-09-02.soviet-union
+    c: '*Pravda*''s article: It rebuts Mao on Mongolia: in 1954 the Chinese, wishing to make it a province, proposed an agreement, and were told its people decide its fate in Ulan Bator.{1}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1171 n.44. See [[cal.1964-09-02.soviet-union]]. Names: Mao Zedong.'
+    src:
+      c: 06990c01
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: 1'
+    tags: [polity:ussr, name:mao-zedong]
   - id: cal.1964-09-02.china-leadership
     when: Sept. 2
     date: '1964-09-02'
@@ -524,6 +540,14 @@ entries:
       - 1964-09-02T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-09-02.soviet-union-agriculture
+    when: Sept. 2
+    date: '1964-09-02'
+    place: moscow
+    thread: soviet-union-agriculture
+    c: '*Pravda* ("From field to counter") reports that 18 Moscow vegetable shops have passed to large specialized state farms of the Moscow region.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1169 n.34 (the editors'' note).'
+    tags: [polity:ussr]
   - id: cal.1964-09-03.conservation
     when: Sept. 3
     date: '1964-09-03'
@@ -1240,8 +1264,13 @@ entries:
     when: By Sept. 5
     date: '1964-09-05'
     thread: soviet-union-agriculture
-    c: A decree of the Central Committee and the Council of Ministers organizes egg and poultry-meat production on an industrial basis, with a new body, Gosptitseprom of the USSR, to be set up.
-    n: '[[w.khrushchev-1964-stenogrammy]], 454–55 nn.63–64 (Pravda, Sept. 5, 1964). To check: the decree, Pravda, Sept. 5, 1964. Check: the day of the decree.'
+    c: A decree of the Central Committee and the Council of Ministers organizes egg and poultry-meat production on an industrial basis, with a new body, Gosptitseprom of the USSR, to be set up.{1} More than half the output is to come from state deliveries; Gosptitseprom is set up to run it.{2}
+    n: '[[w.khrushchev-1964-stenogrammy]], 454–55 nn.63–64 (Pravda, Sept. 5, 1964); [[w.prezidium-tsk-kpss-1954]], I, 1168 nn.22–24. To check: the decree, Pravda, Sept. 5, 1964. Check: the day of the decree.'
+    src:
+      c: 2c080314
+      rows:
+        - 'w.khrushchev-1964-stenogrammy 454–55 nn.63–64: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1168 nn.22–24: 2'
     tags: [polity:ussr, ok:fields-place]
   - id: cal.1964-09-05.alabama
     when: Sept. 5
@@ -2379,11 +2408,12 @@ entries:
     thread: soviet-union-leadership
     also: [comecon, czechoslovakia]
     c: 'The Presidium, stenographed, on Khrushchev''s trip to Czechoslovakia and his note: Husák''s applause at Banská Bystrica, the Czech–Slovak question; Czech, Polish, Bulgarian and Romanian capital for Soviet copper, nickel and chemicals, "Наш Госплан не понимает этих вопросов" (our Gosplan does not understand these questions); Tito, in Leningrad: "меня не слушают" (they do not listen to me). Approved;{1} a confederation of Czechoslovakia and the USSR not to be raised for now.{2}'
-    n: 'Protocol 158, item I. [[w.prezidium-tsk-kpss-1954]], I, 852–53 (doc. 315, Malin''s notes), 853–57 (doc. 316, the stenogram); III, 729–35 (P 158/I and Khrushchev''s note on economic cooperation). [[w.khrushchev-1964-stenogrammy]], 108–12 (doc. 15, the unedited stenogram; doc. 16, P 158/I, approving the delegation and sending the note to Ustinov, Lesechko and Lomako). Made public: 2003. Names: Khrushchev, Husák, Tito.'
+    n: 'Protocol 158, item I. [[w.prezidium-tsk-kpss-1954]], I, 852–53 (doc. 315, Malin''s notes), 853–57 (doc. 316, the stenogram); III, 729–35 (P 158/I and Khrushchev''s note on economic cooperation). [[w.khrushchev-1964-stenogrammy]], 108–12 (doc. 15, the unedited stenogram; doc. 16, P 158/I, approving the delegation and sending the note to Ustinov, Lesechko and Lomako); [[w.prezidium-tsk-kpss-1954]], I, 853–57. Made public: 2003. Check: the editors give Koucký for the printed "Koutsky" (I, 857 n.a). Names: Khrushchev, Husák, Tito.'
     src:
       c: 615cf6ea
       rows:
         - 'w.khrushchev-1964-stenogrammy 108–12: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 853–57: 1, 2'
     tags: [name:khrushchev-nikita-s, name:tito-josip-broz, polity:ussr, polity:cs, polity:pl, polity:ro, polity:yu, name:husak-gustav, a:polity:cs, a:place:banska-bystrica, a:place:leningrad]
   - id: cal.1964-09-10.china-leadership
     when: Sept. 10
@@ -2483,6 +2513,82 @@ entries:
     c: '*Pravda* reprints, without comment and by Suslov''s order as it appears, Togliatti''s memorandum, written at Yalta days before his death: no solemn excommunication of the Chinese; no silence on crises in the socialist states and Western parties; the origin of Stalin''s cult unsettled. By Longo''s account Brezhnev had learned at the funeral of the plan to publish it.'
     n: '[[w.khrushchev-1964-stenogrammy]], 480 n.23. Names: Suslov, Togliatti, Longo, Brezhnev.'
     tags: [name:suslov-mikhail-a, name:togliatti-palmiro, name:longo, name:brezhnev-leonid, ok:fields-place]
+  - id: cal.1964-09-10.soviet-union-czechoslovakia-2
+    when: Sept. 10
+    date: '1964-09-10'
+    place: moscow
+    thread: soviet-union-czechoslovakia
+    part_of: cal.1964-09-10.soviet-union-leadership
+    c: 'Khrushchev: the talks were very good and crowds waited late; he had been warned that Husák might seek a talk with him, but none came. Industry has recovered; Novotný told of Hungarian speculators buying up cheap goods until agreement stopped it. Their housing is good and finishing splendid, but all-glass buildings are hot in summer and cold in winter.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 853–54 (doc. 316). Made public: 2003. Names: Khrushchev, Husák, Novotný.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:husak-gustav, name:novotny-antonin]
+  - id: cal.1964-09-10.soviet-union-czechoslovakia-3
+    when: Sept. 10
+    date: '1964-09-10'
+    place: moscow
+    thread: soviet-union-czechoslovakia
+    follows:
+      - cal.1964-09-10.soviet-union-czechoslovakia-2
+    part_of: cal.1964-09-10.soviet-union-leadership
+    c: 'Khrushchev: shallow, rich copper and nickel found, as Lomako reported, could supply all socialist states; Gomułka too proposes Czech capital for Poland''s deep copper, and the Yugoslavs draw the Czechs. Offer partners a guaranteed share for capital in Soviet ore, no concession: the Czechs and probably Hungarians would join, the Poles perhaps not. Economic ties outlast political ones amid the camp''s disarray, an element of restraint. Ustinov: potash with Poland too.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 854 (doc. 316). The order: after [[cal.1964-09-10.soviet-union-czechoslovakia-2]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 854). Made public: 2003. Names: Khrushchev, Gomułka, Ustinov, Lomako.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:gomulka-wladyslaw, name:ustinov-dmitriy-f, name:lomako]
+  - id: cal.1964-09-10.soviet-union-czechoslovakia-4
+    when: Sept. 10
+    date: '1964-09-10'
+    place: moscow
+    thread: soviet-union-czechoslovakia
+    follows:
+      - cal.1964-09-10.soviet-union-czechoslovakia-3
+    part_of: cal.1964-09-10.soviet-union-leadership
+    c: 'Khrushchev: Yugoslav policy is unsteady, do not rely much on it; Tito does not either, he said in Leningrad, as youth is reared on Western culture and, in the quarrel years, on anti-Soviet matter. Siberian coal for PVC and power, partners paid in product. Mikoyan: the Poles did not take up cotton. Khrushchev: show Gomułka, a sceptic, the profit.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 855 (doc. 316). The order: after [[cal.1964-09-10.soviet-union-czechoslovakia-3]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 855). Made public: 2003. Names: Khrushchev, Tito, Mikoyan, Gomułka.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:tito-josip-broz, name:mikoyan-anastas, name:gomulka-wladyslaw]
+  - id: cal.1964-09-10.soviet-union-czechoslovakia-5
+    when: Sept. 10
+    date: '1964-09-10'
+    place: moscow
+    thread: soviet-union-czechoslovakia
+    follows:
+      - cal.1964-09-10.soviet-union-czechoslovakia-4
+    part_of: cal.1964-09-10.soviet-union-leadership
+    c: 'Khrushchev: a kopeck''s haggling wastes goodwill; Novotný would join on copper at once but is sent away. Czechoslovakia cannot develop without hard-currency exports, so help, not hinder; it offers to make Antonov''s small plane. Ustinov: better to sell it. Khrushchev: the Czechs should narrow their range, as Novotný said; they have lost the market; Lesechko understands but must go to Gosplan.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 856 (doc. 316). The order: after [[cal.1964-09-10.soviet-union-czechoslovakia-4]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 856). Made public: 2003. Names: Khrushchev, Novotný, Ustinov, Lesechko.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:novotny-antonin, name:ustinov-dmitriy-f, name:lesechko]
+  - id: cal.1964-09-10.soviet-union-czechoslovakia-6
+    when: Sept. 10
+    date: '1964-09-10'
+    place: moscow
+    thread: soviet-union-czechoslovakia
+    follows:
+      - cal.1964-09-10.soviet-union-czechoslovakia-5
+    part_of: cal.1964-09-10.soviet-union-leadership
+    c: 'Khrushchev: Novotný spoke of a sixteenth republic; he told him Zhivkov had urged the same, but in today''s disarray it would not strengthen the camp. A confederation? Novotný, in Hungary late in September, would talk with Kádár; Khrushchev agreed, then fearing the opposite, means to dissuade him.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 856–57 (doc. 316). The order: after [[cal.1964-09-10.soviet-union-czechoslovakia-5]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 856–57). Made public: 2003. Names: Khrushchev, Novotný, Zhivkov, Kádár.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:novotny-antonin, name:zhivkov-todor, name:kadar-janos]
+  - id: cal.1964-09-10.soviet-union-czechoslovakia-7
+    when: Sept. 10
+    date: '1964-09-10'
+    place: moscow
+    thread: soviet-union-czechoslovakia
+    follows:
+      - cal.1964-09-10.soviet-union-czechoslovakia-6
+    part_of: cal.1964-09-10.soviet-union-leadership
+    c: 'Khrushchev: Novotný asked him to hunt hare in December, their royal tradition; he only promised to think, and then heard that Novotný''s birthday falls that month; Gromyko had it from Koutsky and Zimyanin. Polyansky: your note speaks of grain. Khrushchev: they did not ask; it was his view that they will fall well short, and he hesitates. Mikoyan: we gave what they asked. The trip useful; Lesechko to work out the questions.{1} The December hunt did not take place, Khrushchev having been removed (the editors).{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 857 (doc. 316); [[w.prezidium-tsk-kpss-1954]], I, 1177 n.19. The order: after [[cal.1964-09-10.soviet-union-czechoslovakia-6]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 857). Made public: 2003. Names: Khrushchev, Novotný, Gromyko, Koutsky, Zimyanin, Polyansky, Mikoyan, Lesechko.'
+    src:
+      c: 2b31f404
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 857: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1177 n.19: 2'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:novotny-antonin, name:gromyko-andrei, name:koucky, name:zimyanin-mikhail-v, name:polyansky-dmitri-s, name:mikoyan-anastas, name:lesechko]
+  - id: cal.1964-09-10.mongolia
+    when: Sept. 10
+    date: '1964-09-10'
+    thread: mongolia
+    also: [china-polemic]
+    c: '*Pravda* prints the Mongolian telegraph agency''s statement calling China''s version of 1954 a "shameless slander" and saying Soviet leaders had rebuffed Chinese designs on Mongolian sovereignty.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1172 n.44 (the editors'' note). The editors give ''Pravda, 1954, Sept. 10''. Check: the year, which the context makes 1964.'
   - id: cal.1964-09-11.vietnam
     when: Sept. 11
     date: '1964-09-11'
@@ -3416,7 +3522,7 @@ entries:
     thread: japan
     also: [soviet-union]
     c: Khrushchev and Mikoyan receive the Japanese Diet delegation of Fukunaga Kenji on its tour of the Soviet Union (Sept. 4–16); Khrushchev recalls on Oct. 3 that he had inspected ground weapons the day before.
-    n: '[[w.khrushchev-1964-stenogrammy]], 175 (Khrushchev, Oct. 3), and nn.36, 46 (the delegation; the talk of Sept. 15). Names: Khrushchev, Mikoyan, Fukunaga. Check: the record of the talk; whether the press printed it at the time.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 175 (Khrushchev, Oct. 3), and nn.36, 46 (the delegation; the talk of Sept. 15). [[w.prezidium-tsk-kpss-1954]], I, 1182 n.34. Names: Khrushchev, Mikoyan, Fukunaga. Check: the record of the talk; whether the press printed it at the time.'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:fukunaga-kenji, polity:ussr, polity:jp, ok:fields-place]
   - id: cal.1964-09-15.france
     when: Sept. 15
@@ -3640,14 +3746,27 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     c: 'The Presidium.{1} Khrushchev for breaking up the Timiryazev Academy, Volovchenko for keeping it: moved to the Voronovo state farm, nothing built. No chemical plant of backward technology to be built; vinol bought from Japan. Documents to go by one channel, none to the long sick, Kozlov.{2} Nasriddinova''s talk on Furtseva: "Неровная" (uneven); younger women to be put forward. The congress at the end of 1965 or early 1966;{3} the Presidium in three tiers, young, middle and old.{4} Mikoyan perhaps to Finland, a decoration for Kekkonen.{5}'
-    n: 'Protocol 159, items IV, XXVII, XXIX and others. [[w.prezidium-tsk-kpss-1954]], I, 857–58 (doc. 317, Malin''s notes); III, 735–41 (P 159/42, by poll, on Finland''s twentieth anniversary out of the war, with the instructions to Zakharov and Gromyko''s note; P 159/IV, XXVII with Khrushchev''s remarks, XXIX). [[w.khrushchev-1964-stenogrammy]], 112–14 (doc. 17, Malin''s notes, Protocol 159, items IV, XXIX, XXVII); [[w.schattenberg-brezhnev]], 167 (Khrushchev to remake the Presidium after his holiday; by Sergei Khrushchev''s book, 167 n.414). Made public: 2003. Names: Khrushchev, Volovchenko, Kozlov, Nasriddinova, Furtseva, Mikoyan, Kekkonen.'
+    n: 'Protocol 159, items IV, XXVII, XXIX and others. [[w.prezidium-tsk-kpss-1954]], I, 857–58 (doc. 317, Malin''s notes); III, 735–41 (P 159/42, by poll, on Finland''s twentieth anniversary out of the war, with the instructions to Zakharov and Gromyko''s note; P 159/IV, XXVII with Khrushchev''s remarks, XXIX). [[w.khrushchev-1964-stenogrammy]], 112–14 (doc. 17, Malin''s notes, Protocol 159, items IV, XXIX, XXVII); [[w.schattenberg-brezhnev]], 167 (Khrushchev to remake the Presidium after his holiday; by Sergei Khrushchev''s book, 167 n.414); [[w.prezidium-tsk-kpss-1954]], I, 857–58. Made public: 2003. Names: Khrushchev, Volovchenko, Kozlov, Nasriddinova, Furtseva, Mikoyan, Kekkonen.'
     src:
       c: ddd8efa0
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 857–58: ?'
         - 'w.khrushchev-1964-stenogrammy 112–14: 2, 4, 5'
         - 'w.schattenberg-brezhnev 167: 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 857–58: 1, 2, 3, 4, 5'
     tags: [name:khrushchev-nikita-s, name:kozlov-frol-r, name:furtseva-yekaterina-a, name:mikoyan-anastas, polity:ussr, polity:jp, name:kekkonen-urho, name:nasriddinova, name:volovchenko, a:polity:jp, a:polity:fi]
+  - id: cal.1964-09-17.soviet-union-leadership-4
+    when: Sept. 17
+    date: '1964-09-17'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1964-09-17.soviet-union-leadership
+    c: 'The Presidium: The Timiryazev question goes to the same commission. Many of the Presidium, it is noted, take two months'' leave.{1}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 857–58. See [[cal.1964-09-17.soviet-union-leadership]]. Made public: 2003.'
+    src:
+      c: 376dd48d
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 857–58: 1'
+    tags: [polity:ussr]
   - id: cal.1964-09-17.vietnam-hanoi
     when: Sept. 17
     date: '1964-09-17'
@@ -3749,6 +3868,15 @@ entries:
     c: 'Detroit. Probation notes: Sept. 17 Liuzzo, a Wayne State sophomore in English not attending this quarter, lives with her husband and three children, two others away. Sept. 21 she reports with daughter Sally and rambles: probably above average intellectually, the officer writes, but "quite disturbed".'
     n: '[[w.fbi-liuzzo-file]], part 4, PDF pp. 57–58; [[w.fbi-liuzzo-file]], part 7a, PDF pp. 65–66. Made public: Check. Names: Liuzzo.'
     tags: [name:liuzzo-viola]
+  - id: cal.1964-09-17.soviet-union
+    when: Sept. 17
+    date: '1964-09-17'
+    place: moscow
+    thread: soviet-union
+    part_of: cal.1964-09-17.soviet-union-leadership
+    c: 'On chemical works, to Ustinov and Rudakov: a new list of plants with their technical level, capacity, site, share of useful substance, granules and samples; where there are none, buy a plant and license and make them lead works. Leningrad seems about to have its own vinol; but buy it from Japan. Fertilizers: Ustinov, Polyansky and Polyakov to work out.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 858 (doc. 317). Made public: 2003. Names: Khrushchev, Ustinov, Rudakov, Polyansky, Polyakov.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:ustinov-dmitriy-f, name:a-p-rudakov, name:polyansky-dmitri-s, name:v-i-polyakov]
   - id: cal.1964-09-18.vietnam
     when: Sept. 18–19
     date: '1964-09-18'
@@ -5678,15 +5806,17 @@ entries:
     thread: soviet-union-leadership
     also: [china, cuba, defense]
     c: 'The Presidium.{1} A telegram from Peking: caution, nothing heated; "The Chinese do not want a conflict, I think," border clashes possible; perhaps mobile units, the sources checked; Malinovsky to look, not overdo it. Whether Chen Yi''s word of Romanian territorial claims on the Soviet Union is true. The delegation to Peking for the anniversary: party and government. Dobrynin''s telegram: agreed, he to talk with Thompson on Cuba. The missiles: no more money for the UR-200, the R-36 in production, Chelomei on the UR-100 and UR-500. Malinovsky and Biryuzov''s note on Cuba read.{2}'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 859–61 (Protocol 160, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 741–50 (the delegation to Peking for the fifteenth anniversary, its letter, the instructions to Chervonenko and its directives; P 160/III, Dobrynin''s telegram of Sept. 21 agreed in principle, the Foreign Ministry to draft the answer; Gromyko''s telegram to Chen Yi; the headings of the Romanian delegation in China, Malinovsky and Biryuzov''s note of Sept. 22 on Cuba, grain for the Czechs, Goreglyad''s report on the seven-year plan); [[w.khrushchev-1964-stenogrammy]], 140–42 (doc. 20, Malin''s notes, Protocol 160 of Sept. 25); [[w.schattenberg-brezhnev]], 169 (the session, Sept. 25–26, without incident; 169 n.441). Made public: 2003. Check: the working record of the session is headed Sept. 25–26 ([[w.khrushchev-1964-stenogrammy]], 140, doc. 20); [[w.schattenberg-brezhnev]], 169, the same. Names: Malinovsky, Dobrynin, Thompson, Chen Yi.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 859–61 (Protocol 160, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 741–50 (the delegation to Peking for the fifteenth anniversary, its letter, the instructions to Chervonenko and its directives; P 160/III, Dobrynin''s telegram of Sept. 21 agreed in principle, the Foreign Ministry to draft the answer; Gromyko''s telegram to Chen Yi; the headings of the Romanian delegation in China, Malinovsky and Biryuzov''s note of Sept. 22 on Cuba, grain for the Czechs, Goreglyad''s report on the seven-year plan); [[w.khrushchev-1964-stenogrammy]], 140–42 (doc. 20, Malin''s notes, Protocol 160 of Sept. 25); [[w.schattenberg-brezhnev]], 169 (the session, Sept. 25–26, without incident; 169 n.441); [[w.prezidium-tsk-kpss-1954]], I, 859–61; [[w.prezidium-tsk-kpss-1954]], I, 859; [[w.prezidium-tsk-kpss-1954]], I, 861. Made public: 2003. Check: the working record of the session is headed Sept. 25–26 ([[w.khrushchev-1964-stenogrammy]], 140, doc. 20); [[w.schattenberg-brezhnev]], 169, the same. Names: Malinovsky, Dobrynin, Thompson, Chen Yi.'
     src:
       c: bea3cd79
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 859–61: 1, 2'
         - 'via x.1964-09-25.presidium-protocol-160: 1, 2'
-        - 'w.prezidium-tsk-kpss-1954 III, 741–50: ?'
         - 'w.khrushchev-1964-stenogrammy 140–42: 1, 2'
         - 'w.schattenberg-brezhnev 169: 1'
+        - 'w.prezidium-tsk-kpss-1954 III, 741–50: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 859: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 861: ?'
     tags: [name:malinovsky-rodion-y, name:dobrynin-anatoly, name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:chen-yi, a:place:peking, a:polity:ussr, a:polity:cu]
     time_range:
       - 1964-09-25T06:00Z
@@ -5694,6 +5824,19 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Moscow
     range_basis: kind
+  - id: cal.1964-09-25.soviet-union-leadership-3
+    when: Sept. 25
+    date: '1964-09-25'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1964-09-25.soviet-union
+    c: 'The Presidium is told: Nkrumah has refused to come.{1} The Czechs to be given grain.{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 859, 861. See [[cal.1964-09-25.soviet-union]]. Made public: 2003.'
+    src:
+      c: 3c6fdaf2
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 859: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 861: 2'
   - id: cal.1964-09-25.vietnam-hanoi
     when: Sept. 25
     date: '1964-09-25'
@@ -5781,6 +5924,25 @@ entries:
       - 1964-09-25T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1964-09-25.soviet-union-leadership-2
+    when: Sept. 25
+    date: '1964-09-25'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [china-polemic]
+    part_of: cal.1964-09-25.soviet-union
+    c: 'On the delegation to China, Mikoyan asks what to call it; Khrushchev: perhaps send none; Suslov: if the Chinese stage "concerts", it can leave; Podgorny: they may do something nasty; Polyansky: not all will write that it is not at the highest level. '
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 859 (doc. 318). Made public: 2003. Names: Mikoyan, Khrushchev, Suslov, Podgorny, Polyansky.'
+    tags: [polity:ussr, name:mikoyan-anastas, name:khrushchev-nikita-s, name:suslov-mikhail-a, name:podgorny-nikolai-v, name:polyansky-dmitri-s]
+  - id: cal.1964-09-25.defense-soviet-forces
+    when: Sept. 25
+    date: '1964-09-25'
+    place: moscow
+    thread: defense-soviet-forces
+    part_of: cal.1964-09-25.soviet-union
+    c: 'On the trip to the test range: whether to load Chelomei with developing the UR-200b to be studied again; data on all rockets and their traits wanted; "no better than the UR-200"; the range''s facilities are scattered, each rocket with its own, millions of needless cost. Speakers: Khrushchev, Malinovsky, Mikoyan, Brezhnev, Podgorny, Ustinov, Smirnov. The note names no one for any line.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 860 (doc. 318). Made public: 2003. Names: Khrushchev, Malinovsky, Mikoyan, Brezhnev, Podgorny, Ustinov, Smirnov, Chelomei.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:malinovsky-rodion-y, name:mikoyan-anastas, name:brezhnev-leonid, name:podgorny-nikolai-v, name:ustinov-dmitriy-f, name:smirnov-leonid-vasilyevich, name:chelomei]
   - id: cal.1964-09-26.states-and-cities
     when: Sept. 26
     date: '1964-09-26'
@@ -5863,13 +6025,28 @@ entries:
     date: '1964-09-26'
     thread: soviet-union-leadership
     c: 'Khrushchev''s outline for a speech on planning, discussed with Kosygin, Ustinov, Rudakov, Goreglyad, Lebedev and Troyanovsky: give up five-year plans for longer ones, since the big works no longer fit five years; the Program leaves fifteen years to 1980, to be cut into eight and seven. Kosygin: ten years, five of operating plan and five of forecast. Khrushchev: eight, since ten would show the miscalculations sooner.{1} The seven-year plan, he says, is being fulfilled and overfulfilled, and the 1964–65 plan has already turned yearly planning into a rolling one, the second year corrected and the next projected.{2}'
-    n: '[[w.khrushchev-1964-stenogrammy]], 142–50 (doc. 21, the unedited stenogram; the Presidium''s record of the same morning, p. 142, Goreglyad''s report on the draft plan); [[w.khrushchev-dva-tsveta-vremeni]], II, 747–54 (VIII, doc. 24, the outline). Made public: 2007. See [[cal.1964-09-25.soviet-union]]. Names: Khrushchev, Kosygin, Ustinov, Goreglyad.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 142–50 (doc. 21, the unedited stenogram; the Presidium''s record of the same morning, p. 142, Goreglyad''s report on the draft plan); [[w.khrushchev-dva-tsveta-vremeni]], II, 747–54 (VIII, doc. 24, the outline); [[w.prezidium-tsk-kpss-1954]], I, 860–61; [[w.prezidium-tsk-kpss-1954]], I, 1178 n.11. Made public: 2007. See [[cal.1964-09-25.soviet-union]]. Names: Khrushchev, Kosygin, Ustinov, Goreglyad.'
     src:
       c: 572adcc4
       rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 860–61: 1, 2'
         - 'w.khrushchev-1964-stenogrammy 142–50: ?'
         - 'w.khrushchev-dva-tsveta-vremeni II, 747–54: ?'
-    tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr, name:a-a-goreglyad]
+        - 'w.prezidium-tsk-kpss-1954 I, 1178 n.11: ?'
+    tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr, name:a-a-goreglyad, ok:fields-time]
+  - id: cal.1964-09-26.soviet-union-leadership-7
+    when: Sept. 26
+    date: '1964-09-26'
+    thread: soviet-union-leadership
+    part_of: cal.1964-09-26.soviet-union-leadership
+    c: 'Vol. I''s notes: difficulties with the Program''s indicators; take eight years; set means of production for consumer goods; ask the institutes; aim at the world level, else it is the road to autarky. Ponomarev and Polyansky also speak.{1} Some 400 join the sitting on the plan, Goreglyad reporting; Khrushchev proposes seven- and eight-year plans without winning agreement (the editors).{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 860–61, 1178 n.11. See [[cal.1964-09-26.soviet-union-leadership]]. Made public: 2003. Names: Khrushchev, Ponomarev, Polyansky, Goreglyad.'
+    src:
+      c: 1722c27b
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 860–61: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 1178 n.11: 2'
+    tags: [polity:ussr, vis:only:ussr, name:khrushchev-nikita-s, name:ponomarev-boris-n, name:polyansky-dmitri-s, name:a-a-goreglyad]
   - id: cal.1964-09-26.china-leadership
     when: Sept. 26
     date: '1964-09-26'
@@ -5980,8 +6157,14 @@ entries:
     follows:
       - cal.1964-09-26.soviet-union-leadership-2
     part_of: cal.1964-09-26.soviet-union-leadership
-    c: 'Khrushchev: capitalist firms put up a plant in two years, the Soviet Union in five or more; regional committees of pensioned engineers to watch equipment; make buying whole foreign equipment without redesign a law; show the parts the Izhevsk plant makes with little machining.'
-    n: '[[w.khrushchev-1964-stenogrammy]], 146–49 (doc. 21); [[w.khrushchev-dva-tsveta-vremeni]], II, 751–53 (VIII, doc. 24, the same text). Made public: 2007. Names: Khrushchev.'
+    c: 'Khrushchev: capitalist firms put up a plant in two years, the Soviet Union in five or more; regional committees of pensioned engineers to watch equipment; make buying whole foreign equipment without redesign a law; show the parts the Izhevsk plant makes with little machining.{1} Khrushchev expects 4,200 million poods of grain procured; how we sometimes wish the country good and do it irreparable harm; pensioners should watch equipment deliveries, though they are sometimes brushed off.{2}'
+    n: '[[w.khrushchev-1964-stenogrammy]], 146–49 (doc. 21); [[w.khrushchev-dva-tsveta-vremeni]], II, 751–53 (VIII, doc. 24, the same text); [[w.prezidium-tsk-kpss-1954]], I, 861. Made public: 2007. Check: vol. I heads these pages as the sittings of Sept. 25–26 at 11 a.m.; the grain figure stands under Goreglyad''s report. Names: Khrushchev.'
+    src:
+      c: 235d96eb
+      rows:
+        - 'w.khrushchev-1964-stenogrammy 146–49: ?'
+        - 'w.khrushchev-dva-tsveta-vremeni II, 751–53: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 861: 2'
     tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1964-09-26.soviet-union-leadership-5
     when: Sept. 26
@@ -6846,6 +7029,15 @@ entries:
     c: 'Detroit. Anthony Liuzzo telephones the probation office: Viola Liuzzo has gone into Detroit Memorial Hospital with a nervous breakdown. The note adds that she talks on confusedly of her children and the school system.'
     n: '[[w.fbi-liuzzo-file]], part 4, PDF p. 58; [[w.fbi-liuzzo-file]], part 7a, PDF p. 66. Made public: Check. Names: Anthony Liuzzo, Viola Liuzzo.'
     tags: [name:liuzzo-viola, name:anthony-j-liuzzo]
+  - id: cal.1964-09-28.czechoslovakia
+    when: Sept. 28
+    date: '1964-09-28'
+    place: budapest
+    thread: czechoslovakia
+    also: [hungary]
+    c: A Czechoslovak party and government delegation under Novotný arrives in Budapest.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1177 n.18 (the editors'' note). Names: Novotný.'
+    tags: [name:novotny-antonin]
   - id: cal.1964-09-29.legislatures-pa
     when: Sept. 29
     date: '1964-09-29'
@@ -8648,3 +8840,26 @@ entries:
     c: 'Detroit. Probation notes: Liuzzo says she meant to get in trouble by her school protest, and once stole a microscope at Parkside General to expose a doctor she thought incompetent. The officer finds her confused, emotionally unstable, near a serious breakdown. She professes belief in good conduct, no formal religion; calls the marriage good, though her husband does not understand children; says she once spent a week at Wayne County General seeking help with her family.'
     n: '[[w.fbi-liuzzo-file]], part 4, PDF pp. 54–57 (the Recorder''s Court file''s "sketchy notes", to an FBI agent, Mar. 31, 1965); [[w.fbi-liuzzo-file]], part 7a, PDF pp. 62–65. Made public: Check. Names: Liuzzo. Check: the date of the notes.'
     tags: [name:liuzzo-viola, ok:fields-place]
+  - id: cal.1964-09.soviet-union-culture
+    when: Sept.
+    date: 1964-09
+    thread: soviet-union-culture
+    c: The Presidium refuses a book edition of Ehrenburg's memoirs.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1151 n.2 (the editors'' note); [[w.prezidium-tsk-kpss-1954]], I, 1121 n.9. Made public: 2003. Names: Ehrenburg.'
+    tags: [name:ehrenburg, polity:ussr]
+  - id: cal.1964-09.japan
+    when: Sept.
+    date: 1964-09
+    thread: japan
+    also: [soviet-union]
+    c: A plenum of the Japanese Communist Party, at its end, expels the central committee members who backed Shiga and Suzuki, after one in late August had imposed penalties.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1163 n.9 (the editors'' note). Names: Suzuki.'
+    tags: [name:suzuki-ichizo, polity:ussr, polity:jp]
+  - id: cal.1964-09.soviet-union-3
+    when: Sept.
+    date: 1964-09
+    thread: soviet-union
+    also: [yugoslavia]
+    c: Yugoslavia steps up its participation in the bodies of the Council for Mutual Economic Assistance.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1175 n.7 (the editors'' note).'
+    tags: [polity:ussr]
