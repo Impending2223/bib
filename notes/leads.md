@@ -4954,3 +4954,10 @@ Undated in the book, for another source:
 - The day Laos and South Vietnam resumed relations (XXVIII, 17; `cal.1964-03-19.laos`): the press of Mar. 1964.
 - The day of Haikal's statement that the UAR knows war is impossible (XVIII, 31; `cal.1964-03-19.middle-east-dimona-2`): *al-Ahram*.
 - Who General Adams and McCafferty are as printed (XXII, 8; XXVI, 40): FRUS persons lists; McCafferty's memorandum, Johnson Library.
+
+## From the reading of FRUS, Mar. 21-24, 1964 (1964-03-8, Dec. 23, 2026)
+
+- cal.1964-03-21.iraq: the days of Talbot's visit (the airgram's "Friday and Saturday" against Mar. 21-22); the enclosed memoranda of conversation (NARA, RG 59, Central Files 1964-66, ORG 7 NEA).
+- cal.1964-03-23.ghana-3: which Wilson Harriman meant; telegrams 793 and 794 from Accra.
+- cal.1964-03-24.latin-america-panama-2: the recording of Johnson and Bundy, Mar. 25, 7:32 p.m. (LBJ Library, tape F64.20).
+- cal.1964-03.cambodia, cal.1963-12.cambodia, cal.1964-01-28.cambodia: the days, and the records, of the early-March suggestion of an emissary, of the Paris session and of Butler's Jan. 28 position.
