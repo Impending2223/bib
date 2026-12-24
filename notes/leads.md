@@ -5032,3 +5032,9 @@ Undated in the book, for another source:
 - cal.1964-04-02.soviet-union-5: the day and place of Khrushchev's goulash speech in Hungary (Pravda, early April 1964).
 - cal.1964-03-31.ethiopia: the end of the Khartoum talks between Ethiopia and Somalia and the day of the Hargeisa raid (FRUS 1964-68, XXIV, doc. 291 gives neither).
 - cal.1964-03-23.foreign-aid-4: McNamara's day before the House Foreign Affairs Committee (the hearings on H.R. 10502).
+
+## FRUS 1964-68, early April 1964 (frus-1964-04-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-04-2-sonnet.md)
+
+- Records not yet read: each entry's "To check:" (a witness row each), chief among them cable 1484 of Mar. 20 (FRUS 1964–68, I, doc. 92) and the telegrams behind FRUS 1964–68, XVIII, docs. 36–37, and XXXI, doc. 209.
+- The CENTO communiqué of Apr. 29, 1964: *American Foreign Policy: Current Documents, 1964*, 683–685 (`cal.1964-04-28.middle-east`).
+- The day the House rejected the coffee agreement bill in 1964 (`cal.1964.trade-2`, "Check: the day"): the *Congressional Record*.
