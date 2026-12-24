@@ -426,7 +426,7 @@ def write_epub(path, files):
             zi.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(zi, body.encode("utf-8") if isinstance(body, str) else body, compresslevel=6)
     data = buf.getvalue()
-    tmp = path + ".tmp"
+    tmp = f"{path}.{os.getpid()}.tmp"
     with open(tmp, "wb") as f:
         f.write(data)
     os.replace(tmp, path)
