@@ -4469,3 +4469,17 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 
 - cal.1966-11-22.japan-and-korea-korean-troops-3: the day of Jorden's memorandum to Rostow (FRUS XXIX pt. 1, doc. 101 n.1).
+
+## FRUS documents of Nov. 23-25, 1966 (frus-1966-11-5, Dec. 24, 2026)
+
+### Sources not reached
+
+- The records behind "To check:" on the entries of Nov. 23-25 are rows of the witness registry, XXXIV, doc. 55 (the space goals study) among them.
+
+### Days, places and names to find
+
+- cal.1966-11-23.middle-east-samu: the day of Johnson's approval of the plane sale to Jordan, which Wriggins recalls (FRUS 1964-68, XVIII, doc. 346).
+- cal.1966-11-23.taiwan: the day of Black's recent visit to Taipei (XXX, doc. 213).
+- cal.1966-11-25.canada-4: "UK" in the memorandum where the United States seems meant; the day of Martin's talk with Kosygin (XII, doc. 338).
+- cal.1966-11-23.cambodia: which Goldschmidt (XXVII, doc. 81).
+- cal.1966-11-25.foreign-aid-6, -13: the British delegate printed "Abie"; whether "O'Colla" is George Colley (IX, doc. 131).
