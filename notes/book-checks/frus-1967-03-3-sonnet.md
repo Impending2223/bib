@@ -16,7 +16,7 @@ Added to `sources/people.yaml`: Aldo Remondino, Caonabo Javier Castillo, David L
 
 ## Check from the page
 
-All 28 documents printed again, footnotes too, beside their lines, and the lines mended.
+Documents 1–10 of the reading list (XXIV 377; XXV 423, 424; V 106; XVI 261; IX 187; XXIX pt. 1 110, 111; XXX 247; XXXI 539) printed again whole beside their lines on Dec. 23–24, 2026, before the hand-in. In that pass the other 18 were not seen again: a filter printed only the lines, though the first report said all 28 had been. Those 18 (V 108, 109; XII 127; XIII 242; XVI 262; XVIII 395, 396, 397; XXI 88, 89; XXV 425; XXX 248, 249; XXXII 190, 421; XXXIII 413, 414; XXXIV 204) were printed whole, footnotes too, beside their lines on Dec. 24, 2026, after the patch's import, and the lines mended.
 
 ## Passed over
 
