@@ -5012,3 +5012,9 @@ Undated in the book, for another source:
 - No. 304, 1359 n.19, dates the Swedish, Austrian and Swiss applications Dec. 12 and 15, 1962, a misprint for 1961; check against the Bulletin of the EEC (cal.1961-12-15.european-community-5, cal.1961-12-15.european-community-2).
 - The intelligence reports on Goercke, Pilz and Krug are undated (cal.1961-07-22.egypt); doc. 4, nn.74 and 76, may date them.
 - Norstad on the submarine limit, Sept. 10, 1962 (doc. 402; cal.1962-09-10.europe-and-the-alliance-2).
+
+## AAPD 1962, nos. 320-346 in part (aapd-1962-r13, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r13-sonnet.md)
+
+- `cal.1962-08.berlin-and-vienna` (armored carriers, August) may tell the same as `cal.1962-08-23.berlin-and-vienna-8` (marked "perhaps").
+- `cal.1963-04-28.italy`: the AAPD (no. 346, 1497 n.20) gives Apr. 30; the days to be checked against the returns.
+- The records the entries cite (B 12, B 150, VS-Bd. and the printed collections) are in the witness registry, none read.

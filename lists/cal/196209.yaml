@@ -168,6 +168,15 @@ entries:
     c: Troops loyal to Ben Bella march on Algiers, while secret talks go on.
     n: '[[w.ddf-1962]], II, no. 72, 190 n.1. Names: Ben Bella.'
     tags: [name:ben-bella-ahmed, ok:fields-place]
+  - id: cal.1962-09-01.west-germany
+    when: Sept. 1
+    date: '1962-09-01'
+    place: bonn
+    thread: west-germany
+    also: [italy]
+    c: Adenauer talks with Cardinal Testa.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Bulletin* 1962, 1388 (cited there). Names: Adenauer, Testa. Check: the place.'
+    tags: [name:adenauer-konrad, name:gustavo-testa]
   - id: cal.1962-09-02.press-and-broadcasting
     when: Sept. 2
     date: '1962-09-02'
@@ -335,6 +344,23 @@ entries:
     c: 'Adenauer to the press: Franco-German understanding is an end in itself and the first condition of a European and world policy; the friendship is aimed at no one, and France and Germany will not cut themselves off from the world.'
     n: '[[w.ddf-1962]], II, no. 67, 174 and 174 n.1. Le Monde, Sept. 4 and 5 (the same note). Names: Adenauer.'
     tags: [name:adenauer-konrad]
+  - id: cal.1962-09-03.berlin-and-vienna
+    when: Sept. 3
+    date: '1962-09-03'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [east-germany]
+    c: An International Committee communique records talks, with its mediation, between the Berlin branch of the German Red Cross and the East German Red Cross and an agreement; the East German side could not give a prepared statement on aid at future Wall incidents.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 335, 1460 n.4 (Ritter''s note of Sept. 7). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 12 (AB 7), Bd. 1682; *DzD* IV/8, 1006–1007 (cited there). See [[cal.1962-08-20.berlin-and-vienna-7]]. Check: the place.'
+  - id: cal.1962-09-03.testing-npt
+    when: Sept. 3
+    date: '1962-09-03'
+    place: bonn
+    thread: testing-npt
+    also: [west-germany, europe-and-the-alliance]
+    c: 'Werz gives Bonn''s answer: no objection to nuclear powers passing nothing to single states, if power groups in Rusk''s multilateral sense are untouched; non-nuclear states'' renunciation acceptable if universal, but Bonn will not repeat its WEU waiver to the Soviets, giving them grounds to intervene; a bar on indirect transfer acceptable if multilateral possession stays, Rusk''s naming only sea-based missiles possibly narrowing, land-based wanted too.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 345, 1491–92 (to the Washington embassy, asked for by the American arms control agency). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 4036 (II 8) (cited there). See [[cal.1962-08-23.testing-npt]]. Names: Werz, Rusk.'
+    tags: [name:luitpold-werz, name:rusk-dean]
   - id: cal.1962-09-04.missile-crisis
     when: Sept. 4
     date: '1962-09-04'
@@ -685,9 +711,15 @@ entries:
     place: bonn
     thread: france
     also: [west-germany, european-community, britain]
-    c: 'De Gaulle and Adenauer. Adenauer thanks him for his speech of the day before; Lübke was timid from temper and want of knowledge, and the chancellor, not the president, sets policy. De Gaulle: the crowds show success; Lübke and others thought Britain''s entry decided, which he does not; it would make another world than the Six; France prefers the Six.'
-    n: '[[w.ddf-1962]], II, no. 67, 175–76. 9 h. 35 to 11 h. 25 (181). Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Adenauer, Lübke.'
-    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:lubke-heinrich]
+    c: 'De Gaulle and Adenauer. Adenauer thanks him for his speech of the day before; Lübke was timid from temper and want of knowledge, and the chancellor, not the president, sets policy. De Gaulle: the crowds show success; Lübke and others thought Britain''s entry decided, which he does not; it would make another world than the Six; France prefers the Six.{1} Adenauer is sure the people along the roads share de Gaulle''s views.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 175–76. 9 h. 35 to 11 h. 25 (181). [[w.akten-zur-auswartigen-politik]], no. 346, 1493. Made public: [[w.ddf-1962]] (1999). Check: the AAPD gives 9.30 to 11.30. To check: Adenauer, *Erinnerungen 1959–1963*, 177–81 (cited by [[w.akten-zur-auswartigen-politik]], no. 346, 1493 n.3). Names: de Gaulle, Adenauer, Lübke.'
+    src:
+      c: 26ad943c
+      rows:
+        - 'w.ddf-1962 II, no. 67, 175–76. 9 h. 35 to 11 h. 25: ?'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1493: 2'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:lubke-heinrich, name:hermann-kusterer]
+    aliases: [cal.1962-09-05.west-germany]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-4
     when: Sept. 5
@@ -695,11 +727,17 @@ entries:
     time: 1962-09-05T08:35Z
     place: bonn
     thread: france
-    also: [west-germany, european-community, britain]
+    also: [west-germany, european-community, britain, berlin-and-vienna]
     part_of: cal.1962-09-05.france-3
-    c: 'Adenauer: the policy is dictated by the Russian threat; the two must raise a political barrier to communism. Britain''s admission is not decided, too much for the Commission; a serious bid will be seriously studied, firmly, keeping the EEC apart from political union. De Gaulle: with Britain in, political union will probably not be made; on Berlin no common policy with it is possible.'
-    n: '[[w.ddf-1962]], II, no. 67, 176–77. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle.'
-    tags: [name:adenauer-konrad, name:de-gaulle-charles]
+    c: 'Adenauer: the policy is dictated by the Russian threat; the two must raise a political barrier to communism. Britain''s admission is not decided, too much for the Commission; a serious bid will be seriously studied, firmly, keeping the EEC apart from political union. De Gaulle: with Britain in, political union will probably not be made; on Berlin no common policy with it is possible.{1} Luns, Spaak, Fanfani, many Germans and some French, de Gaulle says, would press all day for Britain.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 176–77. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1496–97. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Luns, Spaak, Fanfani.'
+    src:
+      c: 96cb9683
+      rows:
+        - 'w.ddf-1962 II, no. 67, 176–77. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1496–97: 2'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:luns-joseph-m-a-h, name:spaak-paul-henri, name:fanfani-amintore]
+    aliases: [cal.1962-09-05.west-germany-6]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-5
     when: Sept. 5
@@ -707,11 +745,17 @@ entries:
     time: 1962-09-05T08:35Z
     place: bonn
     thread: france
-    also: [west-germany, european-community]
+    also: [west-germany, european-community, britain, press-and-broadcasting]
     part_of: cal.1962-09-05.france-3
-    c: 'Adenauer: Britain''s press work has surprised some Germans; with eleven members, many of the newcomers would side with Britain; Italy uncertain, the Pope without clear influence, Belgium for neutrality, the Netherlands unsure, Luns perhaps to go. He wants first a private gentlemen''s agreement between the two; de Gaulle: it exists, and more can be done: diplomacy on Berlin and the East, defense, Africa, youth exchanges by the million, universities and each other''s language.'
-    n: '[[w.ddf-1962]], II, no. 67, 177–78. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Luns.'
+    c: 'Adenauer: Britain''s press work has surprised some Germans; with eleven members, many of the newcomers would side with Britain; Italy uncertain, the Pope without clear influence, Belgium for neutrality, the Netherlands unsure, Luns perhaps to go. He wants first a private gentlemen''s agreement between the two; de Gaulle: it exists, and more can be done: diplomacy on Berlin and the East, defense, Africa, youth exchanges by the million, universities and each other''s language.{1} Adenauer wants a precise, firm agreement binding the two peoples, a hundred million with one policy, toward the East too.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 177–78. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1497. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Luns.'
+    src:
+      c: 23fb79b7
+      rows:
+        - 'w.ddf-1962 II, no. 67, 177–78. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1497: 2'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:luns-joseph-m-a-h]
+    aliases: [cal.1962-09-05.west-germany-7]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-6
     when: Sept. 5
@@ -719,11 +763,17 @@ entries:
     time: 1962-09-05T08:35Z
     place: bonn
     thread: france
-    also: [west-germany]
+    also: [west-germany, europe-and-the-alliance]
     part_of: cal.1962-09-05.france-3
-    c: 'Adenauer is ready for a union with France in all fields, military and diplomatic too, fixed by letters or the record of the talk, then a small committee; a writing to outlast the men. Personal matters: de Gaulle finds Blankenhorn a good ambassador, loyal to the chancellor; Adenauer praises Margerie and wants both ambassadors to work more with the press. De Gaulle: Le Figaro, Le Monde and L''Aurore resent France''s new course and will try to hinder the cooperation.'
-    n: '[[w.ddf-1962]], II, no. 67, 178–79. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Blankenhorn, Margerie.'
+    c: 'Adenauer is ready for a union with France in all fields, military and diplomatic too, fixed by letters or the record of the talk, then a small committee; a writing to outlast the men. Personal matters: de Gaulle finds Blankenhorn a good ambassador, loyal to the chancellor; Adenauer praises Margerie and wants both ambassadors to work more with the press. De Gaulle: Le Figaro, Le Monde and L''Aurore resent France''s new course and will try to hinder the cooperation.{1} De Gaulle sees no need of a solemn treaty with bells and fireworks.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 178–79. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1497–99. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Blankenhorn, Margerie.'
+    src:
+      c: c31c2f45
+      rows:
+        - 'w.ddf-1962 II, no. 67, 178–79. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1497–99: 2'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:blankenhorn-herbert, name:jacquin-de-margerie-roland]
+    aliases: [cal.1962-09-05.west-germany-9, cal.1962-09-05.west-germany-12]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-7
     when: Sept. 5
@@ -733,9 +783,15 @@ entries:
     thread: france
     also: [west-germany, britain]
     part_of: cal.1962-09-05.france-3
-    c: 'Adenauer: British and American embassies sway the German press, the Americans paying well for lectures. Strauss means well, is not always prudent; de Gaulle: he seems bound to satisfy the Americans, yet works with Messmer where they do not object. Alphand is very good; Grewe has left for NATO, the chancellor never having wanted him in Washington; Knappstein will follow another line, with instructions to take the same positions as Alphand. Roberts, new British ambassador at Bonn, is cleverer and more dangerous than Steel.'
-    n: '[[w.ddf-1962]], II, no. 67, 179. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Strauss, Messmer, Alphand, Grewe, Knappstein, Roberts, Steel.'
-    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:strauss-franz-josef, name:messmer-pierre-a, name:alphand-herve, name:grewe-wilhelm, name:knappstein-heinrich-k, name:frank-k-roberts, name:steel-christopher-e]
+    c: 'Adenauer: British and American embassies sway the German press, the Americans paying well for lectures. Strauss means well, is not always prudent; de Gaulle: he seems bound to satisfy the Americans, yet works with Messmer where they do not object. Alphand is very good; Grewe has left for NATO, the chancellor never having wanted him in Washington; Knappstein will follow another line, with instructions to take the same positions as Alphand. Roberts, new British ambassador at Bonn, is cleverer and more dangerous than Steel.{1} The British embassy, Adenauer says, has in effect bought the whole Springer group by supplying news.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 179. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1499. Made public: [[w.ddf-1962]] (1999). Check: the AAPD gives the remark on the paid American lectures to de Gaulle, speaking of the French press. See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Strauss, Messmer, Alphand, Grewe, Knappstein, Roberts, Steel.'
+    src:
+      c: 057b57c0
+      rows:
+        - 'w.ddf-1962 II, no. 67, 179. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1499: 2'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:strauss-franz-josef, name:messmer-pierre-a, name:alphand-herve, name:grewe-wilhelm, name:knappstein-heinrich-k, name:frank-k-roberts, name:steel-christopher-e, name:blankenhorn-herbert]
+    aliases: [cal.1962-09-05.press-and-broadcasting, cal.1962-09-05.defense]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-8
     when: Sept. 5
@@ -745,9 +801,15 @@ entries:
     thread: france
     also: [west-germany, european-community, britain]
     part_of: cal.1962-09-05.france-3
-    c: 'Adenauer: Hallstein says Couve de Murville did good work at Brussels on Britain''s bid but, it seems, would have settled farm questions with the British against Germany; Germany can take French wheat, not Britain''s and the Commonwealth''s too, or its farmer voters would object. De Gaulle: Couve did not support the British; there is a Franco-German farm problem, France wanting the Community to eat French and German wheat. Adenauer: it will settle.'
-    n: '[[w.ddf-1962]], II, no. 67, 180. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Hallstein, Couve de Murville.'
+    c: 'Adenauer: Hallstein says Couve de Murville did good work at Brussels on Britain''s bid but, it seems, would have settled farm questions with the British against Germany; Germany can take French wheat, not Britain''s and the Commonwealth''s too, or its farmer voters would object. De Gaulle: Couve did not support the British; there is a Franco-German farm problem, France wanting the Community to eat French and German wheat. Adenauer: it will settle.{1} Hallstein, Adenauer says, also told him that only Couve and the Commission defend the interests of the Six, the others siding with the English.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 180. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1501. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Hallstein, Couve de Murville.'
+    src:
+      c: 939a1b4b
+      rows:
+        - 'w.ddf-1962 II, no. 67, 180. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1501: 2'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:hallstein-walter, name:couve-de-murville-maurice]
+    aliases: [cal.1962-09-05.west-germany-16]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-9
     when: Sept. 5
@@ -757,9 +819,15 @@ entries:
     thread: france
     also: [west-germany, european-community]
     part_of: cal.1962-09-05.france-3
-    c: 'Adenauer asks de Gaulle to tell Margerie that Globke, under Communist attack, has his full trust; he thinks of Krone, a Catholic, as his successor; Lübke does not want re-election and his successor will be Protestant. De Gaulle: a statesman must think of succession, though Adenauer''s is not for tomorrow. Adenauer wants the Franco-German accord written and the British candidacy not decided "at a gallop"; de Gaulle: the British stay vague, Hallstein is serious.'
-    n: '[[w.ddf-1962]], II, no. 67, 180. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Margerie, Globke, Krone, Lübke, Hallstein.'
+    c: 'Adenauer asks de Gaulle to tell Margerie that Globke, under Communist attack, has his full trust; he thinks of Krone, a Catholic, as his successor; Lübke does not want re-election and his successor will be Protestant. De Gaulle: a statesman must think of succession, though Adenauer''s is not for tomorrow. Adenauer wants the Franco-German accord written and the British candidacy not decided "at a gallop"; de Gaulle: the British stay vague, Hallstein is serious.{1} Adenauer calls Krone reliable and wholly of his policy; de Gaulle, who knows him little, has a good impression.{2}'
+    n: '[[w.ddf-1962]], II, no. 67, 180. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1500. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Margerie, Globke, Krone, Lübke, Hallstein.'
+    src:
+      c: 5dda955c
+      rows:
+        - 'w.ddf-1962 II, no. 67, 180. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1500: 2'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:jacquin-de-margerie-roland, name:globke-hans, name:krone-heinrich, name:lubke-heinrich, name:hallstein-walter]
+    aliases: [cal.1962-09-05.west-germany-14]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.france-10
     when: Sept. 5
@@ -769,8 +837,13 @@ entries:
     thread: france
     also: [west-germany]
     part_of: cal.1962-09-05.france-3
-    c: They agree on a memorandum of the talks confirmed by letters, the foreign ministers to set the details, further contacts of Messmer with Strauss and of Sudreau and Herzog with their counterparts, Couve de Murville having drafted a note as a basis; de Gaulle will send a "Franco-German program" from Paris, not to be published. Adenauer does not wholly trust Schröder; Norstad reportedly finds Lemnitzer too soft toward Washington; John XXIII a good pope, the Council very important.
-    n: '[[w.ddf-1962]], II, no. 67, 181. 9 h. 35 to 11 h. 25. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Adenauer, Messmer, Strauss, Sudreau, Herzog, Couve de Murville, Schröder, Lemnitzer, Norstad, John XXIII.'
+    c: They agree on a memorandum of the talks confirmed by letters, the foreign ministers to set the details, further contacts of Messmer with Strauss and of Sudreau and Herzog with their counterparts, Couve de Murville having drafted a note as a basis; de Gaulle will send a "Franco-German program" from Paris, not to be published. Adenauer does not wholly trust Schröder; Norstad reportedly finds Lemnitzer too soft toward Washington; John XXIII a good pope, the Council very important.{1} The defense, culture and youth ministers are also to meet.{2}
+    n: '[[w.ddf-1962]], II, no. 67, 181. 9 h. 35 to 11 h. 25. [[w.akten-zur-auswartigen-politik]], no. 346, 1501–02. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Adenauer, Messmer, Strauss, Sudreau, Herzog, Couve de Murville, Schröder, Lemnitzer, Norstad, John XXIII.'
+    src:
+      c: 953cfb6b
+      rows:
+        - 'w.ddf-1962 II, no. 67, 181. 9 h. 35 to 11 h. 25: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1501–02: 2'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, name:messmer-pierre-a, name:strauss-franz-josef, name:pierre-sudreau, name:maurice-herzog, name:couve-de-murville-maurice, name:schroder-gerhard, name:lemnitzer-lyman-l, name:norstad-lauris, name:john-xxiii]
     time_zone: Europe/Berlin
   - id: cal.1962-09-05.cuba
@@ -799,6 +872,179 @@ entries:
     c: 'The Soviet government answers the Western notes of Aug. 24: it rejects the four-power meeting, puts the blame for the incidents on the West and says the situation must be radically cleared up by a German peace treaty and the normalizing of West Berlin on that basis.'
     n: '[[w.ddf-1962]], II, no. 80, 218 n.1.'
     tags: [ok:fields-place]
+  - id: cal.1962-09-05.east-germany
+    when: Sept. 5
+    date: '1962-09-05'
+    place: east-berlin
+    thread: east-germany
+    also: [berlin-and-vienna]
+    c: The East German Red Cross makes a statement on the International Committee's communique on the Wall.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 335, 1460 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *DzD* IV/8, 1014 (cited there). See [[cal.1962-09-03.berlin-and-vienna]]. Check: the place.'
+  - id: cal.1962-09-05.berlin-and-vienna-2
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, east-germany]
+    c: 'Carstens: what would a short shift of Berlin traffic to the air gain, and how justify the return to the ground? Economic counter-measures are needed, selective at first and comprehensive as far as hindrances occur.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 343, 1486 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 3509 (AB 700) (cited there). Names: Carstens.'
+    tags: [name:carstens-karl]
+  - id: cal.1962-09-05.west-germany-3
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, european-community, britain, soviet-union]
+    follows:
+      - cal.1962-09-04.west-germany
+    part_of: cal.1962-09-05.france-3
+    c: 'Adenauer: Schuman and Monnet, very open with him, proposed coal and steel so that no worry or danger could again arise between France and Germany; Schuman himself proposed British entry, and Britain declined. The EEC has borne bitter fruit too and become, in many eyes, a political instrument. His misgivings on British entry: farming, coal and mining, textiles, votes, and an apparatus of over five thousand growing too big for the Commission.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1494–96. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-04.west-germany]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, Schuman, Monnet.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:robert-schuman, name:monnet-jean]
+    aliases: [cal.1962-09-05.west-germany-2]
+  - id: cal.1962-09-05.west-germany-4
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, european-community]
+    follows:
+      - cal.1962-09-05.west-germany-3
+    part_of: cal.1962-09-05.france-3
+    c: Adenauer says political union matters as much or more; since de Gaulle's proposal and the Fouchet commission, Spaak's sudden refusal to do it without Britain has left it suspended, and unless de Gaulle persuades him otherwise it should stay so. Franco-German relations must be settled, the more so as the threat from the East grows; he has reread de Gaulle's Brühl speech and agrees.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-3]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Spaak, Fouchet.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:spaak-paul-henri, name:fouchet-christian]
+  - id: cal.1962-09-05.west-germany-5
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, european-community, britain]
+    follows:
+      - cal.1962-09-05.west-germany-4
+    part_of: cal.1962-09-05.france-3
+    c: Adenauer says he does not know whether Britain will ever drop its insular outlook or get a Labour government, Labour being against entry; Germany should let things run calmly, not make advances to Britain after years of no interest, negotiate sharply and judge by its own interest, not Britain's.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-4]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer.'
+    tags: [name:adenauer-konrad]
+  - id: cal.1962-09-05.west-germany-8
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, italy, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-05.west-germany-5
+    part_of: cal.1962-09-05.france-3
+    c: 'Adenauer: Cardinal Testa, with him last week, thinks Italy''s situation serious; he expects Christian Democracy to fall apart at the next elections and Italy to move further left, a view the Pope shares; Stikker told him Belgium leans to neutrality. France and Germany must go on, the willing will follow, and on Britain they should wait calmly.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-5]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, Testa, Stikker, John XXIII.'
+    tags: [name:adenauer-konrad, name:gustavo-testa, name:john-xxiii, name:stikker-dirk-u]
+  - id: cal.1962-09-05.west-germany-10
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, europe-and-the-alliance, defense]
+    follows:
+      - cal.1962-09-05.west-germany-8
+    part_of: cal.1962-09-05.france-3
+    c: 'De Gaulle: more immediately threatened than Britain or America, France and Germany need, within the Atlantic alliance, which must be kept, their own plans, armaments and cooperation between their forces; development policy too belongs to their diplomatic concert.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497–98. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-8]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
+  - id: cal.1962-09-05.west-germany-11
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france]
+    follows:
+      - cal.1962-09-05.west-germany-10
+    part_of: cal.1962-09-05.france-3
+    c: 'De Gaulle: yesterday''s welcome showed friendship already an accomplished fact in Germany, the French more reserved after the occupation; organizing it, with equivalent diplomas and training, is perhaps the most important policy of all; France is ready.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1498. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-10]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-09-05.west-germany-13
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, european-community, farm]
+    follows:
+      - cal.1962-09-05.west-germany-11
+    part_of: cal.1962-09-05.france-3
+    c: Adenauer asks de Gaulle to speak to Strauss at Hamburg on joint arms production.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1499–1500. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-11]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Strauss.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:knappstein-heinrich-k, name:couve-de-murville-maurice, name:strauss-franz-josef]
+  - id: cal.1962-09-05.farm
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: farm
+    also: [france, european-community]
+    follows:
+      - cal.1962-09-05.west-germany-13
+    part_of: cal.1962-09-05.france-3
+    c: 'De Gaulle: the grain question is chiefly Canadian wheat and price: Germany pays its farmers high for social reasons and imports cheap wheat, France pays less and imports none; German and French grain should perhaps sell at one price, none from outside, and German negotiators seem to have wanted imports to hold their price. Adenauer: the agriculture minister hopes for a solution, not easy.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1500. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-13]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Adenauer, Schwarz.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:couve-de-murville-maurice, name:schwarz]
+  - id: cal.1962-09-05.west-germany-15
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, european-community, britain]
+    follows:
+      - cal.1962-09-05.farm
+    part_of: cal.1962-09-05.france-3
+    c: 'Adenauer would let the matter of the Six rest for now, not to suffer a small state''s refusal; Germany has not yet tackled the Brussels talks, which must be serious. De Gaulle: Britain has in effect led them, the Six always on the defensive and setting no clear conditions.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.farm]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:hallstein-walter]
+  - id: cal.1962-09-05.europe-and-the-alliance
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, defense]
+    follows:
+      - cal.1962-09-05.west-germany-15
+    part_of: cal.1962-09-05.france-3
+    c: Adenauer supposes Eisenhower spoke to de Gaulle of Lemnitzer, and approves his wish to see him before agreeing to the appointment; Norstad had told him how odd it felt to introduce Lemnitzer to de Gaulle. De Gaulle says Lemnitzer came alone, but the Americans arranged for Norstad to summon him to Paris, de Gaulle having held he could not agree without seeing him.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-15]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Eisenhower, Lemnitzer, Norstad.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:eisenhower-dwight-d, name:lemnitzer-lyman-l, name:norstad-lauris]
+  - id: cal.1962-09-05.west-germany-17
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, europe-and-the-alliance, defense]
+    follows:
+      - cal.1962-09-05.europe-and-the-alliance
+    part_of: cal.1962-09-05.france-3
+    c: 'De Gaulle: sounding Lemnitzer, he said he understood Washington''s uncertainty over using nuclear weapons, and Lemnitzer must understand it obliges Europeans to provide their own; Lemnitzer answered: "Je suis d''accord."'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1502. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.europe-and-the-alliance]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Lemnitzer.'
+    tags: [name:de-gaulle-charles, name:lemnitzer-lyman-l]
+  - id: cal.1962-09-05.europe-and-the-alliance-2
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, defense]
+    follows:
+      - cal.1962-09-05.west-germany-17
+    part_of: cal.1962-09-05.france-3
+    c: 'Adenauer: Eisenhower and Norstad praised Lemnitzer as a good general. De Gaulle remarks that the softness toward Washington Norstad found in him is why Kennedy put him there.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1502. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-17]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Lemnitzer, Eisenhower, Norstad, Kennedy.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:lemnitzer-lyman-l, name:norstad-lauris, name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1962-09-04.west-germany
+    when: Sept. 5
+    date: '1962-09-05'
+    place: bonn
+    thread: west-germany
+    also: [france, european-community, britain]
+    part_of: cal.1962-09-05.france-3
+    c: 'De Gaulle, recounting his talk of Sept. 4 with Lübke: Lübke, of his own accord, feared so demonstrative a friendship would push aside or frighten Italy, Belgium, the Netherlands and Luxembourg; he answered that it would not, and that an arrangement with Britain, Norway, Ireland, Iceland and Denmark, later the Commonwealth and America, would be another policy, to which France must adapt; nothing is yet decided, though a decision may now be needed.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1493–94 (de Gaulle''s account to Adenauer). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-09-04.france-3]]. See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Lübke, Adenauer.'
+    tags: [name:de-gaulle-charles, name:lubke-heinrich, name:adenauer-konrad]
+    aliases: [cal.1962-09-04.west-germany-2]
   - id: cal.1962-09-06.soviet-union
     when: Sept. 6
     date: '1962-09-06'
@@ -904,7 +1150,7 @@ entries:
     thread: france
     also: [west-germany]
     c: 'Düsseldorf, before the Land premier''s palace. De Gaulle, in German, to the crowd: the city shows that friendship is what its reason and feeling want, and makes him surer and firmer in working for common prosperity, freedom and security.'
-    n: '[[w.gaulle-discours-et-messages-vol]], 9–10. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 9–10; [[w.akten-zur-auswartigen-politik]], no. 346, 1493 n.2 (the visit of Sept. 4–9). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-09-06.france-2
     when: Sept. 6
@@ -1186,8 +1432,13 @@ entries:
     place: hamburg
     thread: france
     also: [west-germany]
-    c: 'Hamburg, the Federal Army''s war college. De Gaulle to its officers, in French: the duel was absurd; the Atlantic alliance holds only if French and Germans agree; organic cooperation of the two armies for one defense; arms made by pooling resources, better still with their European neighbors''.'
-    n: '[[w.gaulle-discours-et-messages-vol]], 12–13. Names: de Gaulle.'
+    c: 'Hamburg, the Federal Army''s war college. De Gaulle to its officers, in French: the duel was absurd; the Atlantic alliance holds only if French and Germans agree; organic cooperation of the two armies for one defense; arms made by pooling resources, better still with their European neighbors''.{1} Defense Minister Strauss meets him there.{2}'
+    n: '[[w.gaulle-discours-et-messages-vol]], 12–13; [[w.akten-zur-auswartigen-politik]], no. 346, 1500 n.23. Names: de Gaulle.'
+    src:
+      c: ce921e45
+      rows:
+        - 'w.gaulle-discours-et-messages-vol 12–13: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1500 n.23: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-09-07.crime-and-hijacking
     when: Sept. 7
@@ -2011,6 +2262,14 @@ entries:
     c: Norstad recommends to Goffin, WEU's secretary general, that the Federal Republic be allowed the higher tonnage limit for submarines.
     n: '[[w.akten-zur-auswartigen-politik]], no. 312, 1383 n.7. Names: Norstad, Goffin. Check: the place.'
     tags: [name:norstad-lauris, name:louis-goffin]
+  - id: cal.1962-09-10.soviet-union-agriculture
+    when: Sept. 10
+    date: '1962-09-10'
+    thread: soviet-union-agriculture
+    also: [farm]
+    c: Pysin, the Soviet Agriculture Minister, begins a four-week tour of the United States.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 320, 1408 n.13 (the visit announced by Aug. 9). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Department of State Bulletin* 47 (1962), 380 (cited there). Names: Pysin.'
+    tags: [name:pysin-konstantin-g]
   - id: cal.1962-09-11.missile-crisis
     when: Sept. 11
     date: '1962-09-11'
@@ -4152,13 +4411,14 @@ entries:
     place: nyc
     thread: united-nations
     c: The seventeenth session of the U.N. General Assembly is due to open, with a debate on Berlin expected.{1} It opens that day.{2} The session runs until Dec. 20.{3}
-    n: '[[w.ddf-1962]], II, no. 41, 121 and n.1. [[w.ddf-1962]], II, no. 141, 374 n.3. [[w.akten-zur-auswartigen-politik]], no. 239, 1070 n.12.'
+    n: '[[w.ddf-1962]], II, no. 41, 121 and n.1. [[w.ddf-1962]], II, no. 141, 374 n.3. [[w.akten-zur-auswartigen-politik]], no. 239, 1070 n.12. [[w.akten-zur-auswartigen-politik]], no. 320, 1407 n.9 (the session, Sept. 18 to Dec. 20).'
     src:
       c: 3de74363
       rows:
         - 'w.ddf-1962 II, no. 41, 121 and n.1: 1'
         - 'w.ddf-1962 II, no. 141, 374 n.3: 2'
         - 'w.akten-zur-auswartigen-politik no. 239, 1070 n.12: 3'
+        - 'w.akten-zur-auswartigen-politik no. 320, 1407 n.9: ?'
     tags: [polity:fr]
     aliases: [cal.1962-09-18.united-nations-2]
   - id: cal.1962-09-18.berlin-and-vienna-2
@@ -4434,9 +4694,15 @@ entries:
     also: [west-germany]
     follows:
       - cal.1962-09-05.france-3
-    c: De Gaulle sends Adenauer a memorandum on Franco-German cooperation.
-    n: '[[w.ddf-1962]], II, no. 67, 178 n.1. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Adenauer.'
+    c: De Gaulle sends Adenauer a memorandum on Franco-German cooperation.{1} It is handed over on Sept. 24.{2}
+    n: '[[w.ddf-1962]], II, no. 67, 178 n.1. [[w.akten-zur-auswartigen-politik]], no. 346, 1501 n.27. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Adenauer.'
+    src:
+      c: 9aead54e
+      rows:
+        - 'w.ddf-1962 II, no. 67, 178 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1501 n.27: 2'
     tags: [name:de-gaulle-charles, name:adenauer-konrad]
+    aliases: [cal.1962-09-19.west-germany]
   - id: cal.1962-09-19.africa-algeria-morocco
     when: Sept. 19
     date: '1962-09-19'

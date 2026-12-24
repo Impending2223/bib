@@ -27,9 +27,10 @@ No calendar entry cited any of these documents before this run (searched `lists/
 The list was made from the editors' footnotes while writing each document, then by a search of the assigned pages for every full date of 1961–74 that no new entry carries, and for earlier dates.
 
 - Routing and handling marks ("Hat ... vorgelegen", forwarding directions, "Durchdruck", "Paraphe", the interpreter's or clerk's making of a record, and the later routing of Sept.–Oct. 1962 in nos. 335 and 343): covering papers (C10), adding nothing to the paper they stand on.
-- Outside the brief (C10, span C3): the Basic Law (May 23, 1949); the Schuman Plan (May 7, 1950); Laos relations from 1955; Schweinitz's circular of Oct. 8, 1959; Dumke to Bangkok (Apr. 6, 1960); de Gaulle's proposals at Rambouillet (July 29–30, 1960); the interzonal trade agreement in its form of Aug. 16, 1960; Taylor as commandant in Berlin, 1949–51.
-- Bare back-references to acts the calendar or another document tells, which add nothing and are not cited again: the Study Commission on the French drafts of Oct. 19, 1961 and Jan. 18, 1962; the Baden-Baden talks of Feb. 15, 1962; Schröder's handing of the Mar. 11 paper to Rusk; Adenauer's visit to France, July 2–8; Norstad's resignation of July 20; the Rusk–Gromyko talks of July 21–24; the XVII General Assembly (Sept. 18 to Dec. 20); the Vatican Council of Oct. 11; de Gaulle's visit to the cities, Sept. 6–9.
-- Adenauer's talk with Norstad of Aug. 16 and the Sept. 6 talk with de Gaulle: documents 326 and 347 of this volume, other readers' units.
+- Outside the span (C3): the Basic Law (May 23, 1949); the Schuman Plan (May 7, 1950); Laos relations from 1955; Schweinitz's circular of Oct. 8, 1959; Taylor as commandant in Berlin, 1949–51.
+- Adenauer's talk with de Gaulle of Sept. 6 (no. 347): another reader's document.
+
+At the merge (Dec. 24, 2026): the three acts of 1960 are inside the span and are told or cited (Dumke, the Rambouillet proposals, the interzonal trade agreement); the bare back-references (the study commission, Baden-Baden, the July visit to France, Schröder's handing of the Mar. 11 paper, Rusk and Gromyko at Geneva, the XVII General Assembly, the visit of Sept. 4–9) are cited on their standing entries; Norstad's resignation was already cited. Not cited: the Vatican Council of Oct. 11 (no line of these documents found for it). The Sept. 5 talk and de Gaulle's account of Sept. 4 are folded into the DDF entries (parent cal.1962-09-05.france-3), with parts only for what they lacked; other entries telling a standing unit were combined into it.
 
 ## Leads
 
