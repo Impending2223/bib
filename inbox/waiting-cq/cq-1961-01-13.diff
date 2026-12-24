@@ -1,0 +1,2099 @@
+diff --git a/inbox/2026-12-23-cq-1961-01-13-a-sonnet.yaml b/inbox/2026-12-23-cq-1961-01-13-a-sonnet.yaml
+new file mode 100644
+index 000000000..0f553f3a5
+--- /dev/null
++++ b/inbox/2026-12-23-cq-1961-01-13-a-sonnet.yaml
+@@ -0,0 +1,680 @@
++patch: cq-1961-01-13-a-sonnet
++by: cq-1961-01-13-a-sonnet (Sonnet reader; w.cq-weekly-report, Jan. 13, 1961, pp. 2-17 of the PDF), Dec. 23, 2026
++ops:
++  # printed p. ii (PDF 2)
++  - add:
++      entry:
++        id: cal.1961-01-12.congress
++        when: By Jan. 12
++        date: '1961-01-12'
++        place: washington
++        thread: congress
++        c: 'In the first ten days of the session, Jan. 3–12, the House numbers 3,013 bills and resolutions (2,690 public and private bills, 136 joint, 82 concurrent, 105 simple resolutions), the Senate 440 (376, 28, 6, 30). Many repeat, almost word for word, measures of earlier Congresses; comparatively few take up proposals of the President-elect''s task forces.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii.'
++  - add:
++      entry:
++        id: cal.1961-01-12.congress-2
++        when: By Jan. 12
++        date: '1961-01-12'
++        place: washington
++        thread: congress
++        c: 'Senate measures with large blocs of sponsors, Jan. 3–12: Sparkman and 24, S. 2, small-business reinvestment deductions; McClellan and 21, S. 3, against federal preemption of state law; saline water (S. 22, 100, 109; 16); school milk (S. 146; 27); obscene materials commission (S. 162; 22); natural resources policy (S. 239; 31); Joint Committee on National Fuels Policy (S. Con. Res. 4; 26); Dirksen and 18, S. J. Res. 25, import study; urban mass transit loans, $100 million (S. 345; 19); Great White Fleet of hospital ships (S. 324; 28); wilderness (S. 174; 15); GI Bill to 1955–63 service (S. 349; 31). Republican area-redevelopment bills: Dirksen and nine, S. 56; Scott, S. 59.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii. S. 1, Douglas''s area redevelopment bill: [[cal.1961-01-04.jobs-and-wages]]. Names: Sparkman, McClellan, Dirksen, Scott.'
++        tags: [name:sparkman-john, name:mcclellan-john-l, name:dirksen-everett, name:scott-hugh-d-jr]
++  - add:
++      entry:
++        id: cal.1961-01-12.congress-3
++        when: By Jan. 12
++        date: '1961-01-12'
++        place: washington
++        thread: congress
++        c: 'House bills introduced in numbers, Jan. 3–12, in at least 21 categories: water and reclamation; anti-preemption (H.R. 3); income-tax exemption above $600; educational deductions; new judgeships; national-debt reduction; Social Security; veterans; housing; import protection; small business; civil service and railroad employees; obscene literature; school aid; minimum wage; farm credit; fuels policy study; Coal Mine Safety Act coverage; Great White Fleet; Youth Conservation Corps; civil rights.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii.'
++  - cite:
++      id: cal.1961-01-04.jobs-and-wages
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, ii'
++  - check:
++      id: cal.1961-01-04.jobs-and-wages
++      text: 'Check: CQ, Jan. 13, 1961, ii, gives S. 1 $379.5 million and 41 cosponsors.'
++  # printed p. 31 (PDF 3)
++  - edit:
++      id: cal.1961-01.rules-2
++      base: 4e660de5
++      set:
++        when: Jan. 3
++        date: '1961-01-03'
++        place: washington
++        n: '[[w.mcpherson-political-education]], 185; [[w.cq-weekly-report]], Jan. 13, 1961, 31 (Nixon''s reaffirmation at the outset of the debate that opened Jan. 3; the previous question). See [[cal.1961-01-03.rules]]. Names: Nixon, Johnson, Anderson, Humphrey, Kuchel.'
++        tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:anderson-clinton-p, name:humphrey-hubert-h, name:kuchel-thomas-h]
++      settles: ['Check: the day; the book gives none.']
++  - add-words:
++      id: cal.1961-01.rules-2
++      after: 'Nixon, presiding in the Senate in his last ruling before Johnson takes the chair: the Senate may adopt new rules at the opening of each Congress without regard to the two-thirds for cloture.'
++      words: 'Nixon reaffirms the advisory opinion of 1957, repeated in 1959, and suggests moving the previous question. With Johnson soon to take the chair, liberals seek immediate action on S. Res. 4 (Anderson, three-fifths) and S. Res. 5 (Humphrey and Kuchel, majority), saying delay would bar change for two or four years; they are sure a majority would accept at least three-fifths.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
++  - add:
++      entry:
++        id: cal.1961-01-10.rules
++        when: Jan. 10
++        date: '1961-01-10'
++        place: washington
++        thread: rules
++        c: 'Mansfield moves to refer the rules changes to the Rules and Administration Committee, which he is to head. Anderson''s three-fifths proposal is "desirable," but possible rulings of far-reaching consequence by the presiding officer have never been considered in committee; "I shall leave no stone unturned" to report a measure in line with S. Res. 4 later and bring it to a vote.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 31 (the motion of Mansfield and Dirksen, the Majority and Minority Leaders). See [[cal.1961-01-11.rules]]. Names: Mansfield, Dirksen, Anderson.'
++        tags: [name:mansfield-mike, name:dirksen-everett, name:anderson-clinton-p]
++  - cite:
++      id: cal.1961-01-11.rules
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
++  - add-words:
++      id: cal.1961-01-11.rules
++      after: end
++      words: 'Javits, before the vote: the motion is "tantamount to a motion to kill"; a yea gives up the power to pass effective civil rights legislation. Democrats split 32–31. Also referred, by voice vote, eight other resolutions, among them S. Res. 5, Case''s S. Res. 6 (germaneness) and Clark''s S. Res. 9–14.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
++  - check:
++      id: cal.1961-01-11.rules
++      text: 'Check: CQ, 31, prints "Republicans 18-55"; 18–15 by the 50–46 total.'
++  - names:
++      id: cal.1961-01-11.rules
++      names: [Javits, Case, Clark]
++      tags: [name:javits-jacob-k, name:case-francis-h, name:clark-joseph-s]
++  - add:
++      entry:
++        id: cal.1961-01-11.rules-2
++        when: Jan. 11
++        date: '1961-01-11'
++        place: washington
++        thread: rules
++        c: 'Rayburn, to a news conference: he will enlarge the Rules Committee from 12 to 15, ten Democrats to five Republicans, rather than remove a member, "painless" and "a way to embarrass no one"; a Democratic caucus next week is to direct its Rules members to bring the resolution to the floor. Democrats added must have backed Kennedy, one perhaps a "moderate Southerner -- like myself." Earlier that day Smith, the chairman, says he opposes any plan to "pack" the committee.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 31 (the sitting members reappointed). Names: Rayburn, Smith, Kennedy.'
++        tags: [name:rayburn-sam, name:smith-howard-w, name:kennedy-john-f]
++  - cite:
++      id: cal.1961-01-12.program
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
++      on: 'Eisenhower''s last State of the Union, in writing, read in the House. The eight years reviewed.'
++  - add-words:
++      id: cal.1961-01-12.program
++      after: 'The eight years reviewed.'
++      words: 'America is strong, but the continuing Communist menace abroad leaves "little room for complacency," and problems, unlike administrations, rarely have terminal dates. A new economic vitality without inflation; spending raised to meet duties abroad and at home; for the first time in peacetime, forces sufficient to deter and if need be destroy predatory forces. The second time in eight years not delivered in person.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
++  - cite:
++      id: cal.1960-10-09.testing
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
++      on: 'If elected he will not be the first to test in the atmosphere, will direct "vigorous negotiation" at Geneva, set a time limit, and have the AEC prepare for underground tests;'
++  - add-words:
++      id: cal.1960-10-09.testing
++      after: 'end'
++      words: 'If the Geneva talks have ended before Jan. 20, he will at once invite Britain, France and the Soviet Union to a new conference, and he would invite the industrial nations able to make nuclear weapons to seek international control of weapons-grade material and weapons.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
++  - check:
++      id: cal.1960-10-09.testing
++      text: 'Check: CQ, 32, dates the letter to Murray Oct. 10.'
++  - add-words:
++      id: cal.1960-10-23.elections-1960-kennedy-5
++      after: 'end'
++      words: 'He promises an arms control research institute under the President, planning to turn the economy from war to peace, and disarmament as the President''s own concern.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
++  - add-words:
++      id: cal.1960-09-20.elections-1960-kennedy
++      after: 'end'
++      words: 'He says the next President must send Congress at once a special message asking funds for a nuclear retaliatory power second to none, and ask the NATO allies, perhaps Japan too, to join in approaching each underdeveloped region for U.N. development plans.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–33'
++  - add-words:
++      id: cal.1960-09-14.elections-1960-kennedy
++      after: 'end'
++      words: 'Unless the United States takes the lead in the U.N. and channels more ideas, programs and delegable power to it, its last hope for peace may be lost.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
++  - add-words:
++      id: cal.1960-10-21.elections-1960
++      after: 'end'
++      words: 'He would not go to a summit until a meeting of minds on Berlin, outer space or disarmament, nuclear testing included, seems possible.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
++  - add-words:
++      id: cal.1960-10-18.elections-1960-3
++      after: 'end'
++      words: 'He promises to rebuild the diplomatic corps with skilled men chosen for ability, not the size of their campaign contributions.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
++  - cite:
++      id: cal.1960-08-06.immigration
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
++      on: '"I shall insist that this pledge be given high priority."'
++  - cite:
++      id: cal.1960-10-07.elections-1960
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++      on: 'questions on any subject. Quemoy and Matsu: Kennedy would draw the line at Formosa and not risk war for islands "not strategically defensible"; Nixon "completely" disagrees. Kennedy calls Quemoy and Matsu militarily worthless and, lying in a mainland harbor, indefensible;'
++  - add-words:
++      id: cal.1960-10-07.elections-1960
++      after: 'end'
++      words: 'He would not withdraw from Quemoy and Matsu at the point of Communist guns but consult the Nationalists on a line at Formosa, and would strengthen the Development Loan Fund.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33–34'
++  - add-words:
++      id: cal.1960-10-08.elections-1960-kennedy-2
++      after: 'end'
++      words: 'He sets out a five-part program for Africa: ally with its nationalism; make the U.N. the central instrument there, cooperating fully in its aid, sending first-rate men to the U.S. Mission and encouraging Americans into the Secretariat; bring many more African students; a multination education fund; send experts and educators; a multilateral development loan fund borne by the Western allies; and private investment, helped by more consular services.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33–34'
++  - add-words:
++      id: cal.1960-09-21.africa
++      after: 'end'
++      words: 'He would convene experts in January to work out an African educational system.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++  - add-words:
++      id: cal.1960-10-12.elections-1960-kennedy
++      after: 'end'
++      words: 'He would use surpluses and farm technology against African famine and train African farmers, and would wipe out discrimination against Negroes at home, African diplomats'' trouble finding homes in Washington included.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++  - add-words:
++      id: cal.1960-10-13.elections-1960
++      after: 'end'
++      words: 'Kennedy says the United States must meet its commitments in Berlin; that an attack on Formosa and the Pescadores, or action indicating one, means war under the treaty; and that all depletion allowances, oil''s included, should be gone over and loopholes closed.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34, 40–41'
++  - cite:
++      id: cal.1960-10-06.cuba
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++      on: 'he has "no basic disagreement with the President''s policies of recent months," would work through the OAS, and would defend Guantanamo "under all circumstances."'
++  - add-words:
++      id: cal.1960-10-06.cuba
++      after: 'end'
++      words: 'He would resist further Communist encroachment through a stronger OAS, encourage those Cubans resisting Castro, and keep seeking reparation for seized American property.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++  - add-words:
++      id: cal.1960-10-15.cuba
++      after: 'end'
++      words: 'He calls for a major broadcast program for Cuba, and says the exiles and rebels are its real voice and should not be handicapped by the immigration and Justice authorities.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++  - cite:
++      id: cal.1960-10-20.cuba
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
++      on: 'Kennedy''s statement on Cuba. The embargo too little and too late. "We must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro." The embargo is "a dramatic but almost empty gesture" that will only increase Castro''s dependence on the Soviets;'
++  - add-words:
++      id: cal.1960-10-18.latin-america
++      after: 'end'
++      words: 'He promises constant consultation with Latin America; support for democracy, free elections and the OAS Human Rights Commission and an end to warm backing of dictators; long-term development loans, planned with the states and financed also from their revenue; stable commodity prices; aid to land reform; private investment, with agreements to protect it; more technical assistance and student exchange; more Voice of America broadcasts in Spanish and Portuguese; an arms control agreement for South America; a stronger OAS; and Latin American policy flowing from the President and Secretary of State.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34–35'
++  - cite:
++      id: cal.1960-08-26.middle-east
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35'
++      on: 'The new President to reaffirm friendship for all the peoples of the Middle East, to guarantee the tripartite declaration of 1950 against any aggressor, and to call the leaders of Israel and the Arab States into conference.'
++  - add-words:
++      id: cal.1960-08-26.middle-east
++      after: 'end'
++      words: 'He says the White House must lead the maritime powers to end all discrimination at the Suez Canal, and that he will waste no time in calling the conference.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35'
++  - check:
++      id: cal.1960-08-26.middle-east
++      text: 'Check: CQ, 35, dates the New York speech Aug. 25.'
++  - cite:
++      id: cal.1960-10-01.elections-1960-kennedy-3
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35–36'
++      on: 'The excerpts printed set out seven points, among them his Battle Act amendment (lost by one vote in the 85th Congress, passed by the Senate in the 86th, dead in the House), no recognition of Soviet domination, and the frozen zlotys to rebuild the Warsaw Castle.'
++  - add-words:
++      id: cal.1960-10-01.elections-1960-kennedy-3
++      after: 'end'
++      words: 'His points also include more trade, tourism, investment and refuge for Poles; exchanges of students, teachers and technicians; Eastern Europe''s return to all-European projects; ending Poland''s fear of the West, of Germany above all, by settling disputes peacefully; and a national library.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35–36'
++  - cite:
++      id: cal.1960-11-02.peace-corps
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-11-04.elections-1960-kennedy
++      after: 'end'
++      words: 'He proposes a peace corps of men and women of every age, trained in the language and customs of the nations they help.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-09-05.elections-1960-kennedy-3
++      after: 'end'
++      words: 'He promises prompt action on automation: a conference of industry, unions and government; technical aid to firms converting; a wider U.S. Employment Service; much larger job training, with full unemployment pay during it; and full employment restored as a national priority.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-09-19.elections-1960-kennedy
++      after: 'end'
++      words: 'He reaffirms that within 60 days of election he would send Congress a program to revive West Virginia and other neglected areas, and promises special attention to hard-hit industries like coal.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36, 39–40'
++  - check:
++      id: cal.1960-09-19.elections-1960-kennedy
++      text: 'Check: CQ, 36, dates the coal pledge Sept. 20.'
++  - add-words:
++      id: cal.1960-10-09.elections-1960-kennedy
++      after: 'end'
++      words: 'He says the next Democratic administration will address the steel problem seriously.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-10-30.elections-1960-kennedy
++      after: 'end'
++      words: 'He pledges himself and the party to seek 82 million jobs by 1968.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-09-19.labor-2
++      after: 'end'
++      words: 'He would replace Taft-Hartley''s emergency-dispute provisions: critical industries to set their own settlement procedures in advance, the President to have a free choice of measures if they fail, compulsory arbitration rejected.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-08-30.jobs-and-wages
++      after: 'end'
++      words: 'He says he will take to the people his goal of a $1.25 minimum wage.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-09-26.elections-1960-debates-11
++      after: 'end'
++      words: 'Kennedy is not satisfied that men like Jimmy Hoffa, at the head of the largest union, are still free.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
++  - add-words:
++      id: cal.1960-11-01.elections-1960-kennedy-3
++      after: 'end'
++      words: 'He pledges that medical care for the aged through Social Security will head his agenda, and be sent to Congress within 30 days of his taking office.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36–37'
++  - add-words:
++      id: cal.1960-08-14.medicare
++      after: 'end'
++      words: 'His points also include higher Social Security benefits keeping ahead of prices, a higher earnings limit, a program to use older people''s skills, housing for the aged, fewer left needing assistance, research on the chronic diseases of age, and more for widows and children.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - add-words:
++      id: cal.1960-09-16.elections-1960-kennedy-2
++      after: 'end'
++      words: 'He would provide rehabilitation as well as care for those in institutions.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - add-words:
++      id: cal.1960-10-24.elections-1960-kennedy
++      after: 'end'
++      words: 'He would have community facilities for early detection of the diseases of the aged, and federal help to local home, nutrition and health services.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - cite:
++      id: cal.1960-10-18.elections-1960-kennedy-5
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - add-words:
++      id: cal.1960-10-18.elections-1960-kennedy-5
++      after: 'end'
++      words: 'He also calls for federal leadership against juvenile delinquency and a wider child welfare program.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - add-words:
++      id: cal.1960-11-02.elections-1960-4
++      after: 'end'
++      words: 'He says a Democratic Congress will pass school construction and teachers'' salary bills in 1961, and proposes an educational extension service in HEW and a federal student loan insurance act on the Massachusetts model.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - cite:
++      id: cal.1960-09-07.elections-1960-kennedy-5
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++      on: 'Kennedy, to a crowd of more than 5,000: emergency action on education, a massive construction program for public schools and colleges, Federal aid to raise teachers'' salaries, a scholarship program and more support of basic research;'
++  - add-words:
++      id: cal.1960-09-07.elections-1960-kennedy-5
++      after: 'end'
++      words: 'He would give loans and matching grants for college dormitories, classrooms, libraries and laboratories, and restore the federal-state scholarships dropped from the National Defense Education Act, for at least 20,000 students.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++  - cite:
++      id: cal.1960-10-16.elections-1960-kennedy-6
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
++      on: 'Statement on Federal aid for vocational education: Kennedy favors the full authorized appropriations, with grants-in-aid through State boards;'
++  - add-words:
++      id: cal.1960-10-10.elections-1960-kennedy-2
++      after: 'end'
++      words: 'He promises federal grants to medical, dental and public health schools, loans and scholarships for medical students, a world health center, grants to renovate hospitals, more medical research and a larger rehabilitation effort, 2 million disabled who could be rehabilitated against 88,000 provided for.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37–38'
++  - add-words:
++      id: cal.1960-10-23.elections-1960-kennedy-4
++      after: 'end'
++      words: 'If elected he will give the farm problem top priority in the opening weeks; his program, he says, will bring no significant rise in food prices next year.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
++  - add-words:
++      id: cal.1960-09-22.farm-2
++      after: 'end'
++      words: 'He promises parity of income mainly through supply management worked out with producers, full school lunches, food stamps and food distribution, an expanded Food for Peace program from 1961, and soil conservation run by local farmers.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
++  - add-words:
++      id: cal.1960-08-21.elections-1960-kennedy
++      after: 'end'
++      words: 'He says the farm program must include a long-range program for low-income farms, credit, research and new rural industries.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
++  - add-words:
++      id: cal.1960-09-06.farm
++      after: 'end'
++      words: 'The program must cut wheat output below consumption by bushel and acreage controls, lower support and storage costs, protect other crops and other wheat countries, and raise farm income.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
++  - add-words:
++      id: cal.1960-09-17.elections-1960-kennedy
++      after: 'end'
++      words: 'He pledges to continue the tobacco program and to widen tobacco markets abroad.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
++  - add-words:
++      id: cal.1960-11-03.elections-1960-kennedy-6
++      after: 'end'
++      words: 'He says the Democratic farm program will give parity of income, raise farm income in the 1961–62 marketing year and save the Treasury about $1 billion a year.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38–39'
++  - cite:
++      id: cal.1960-09-22.elections-1960-kennedy-4
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++      on: 'Kennedy proposes "a nine-point program" for resource development, to begin in January 1961;'
++  - add-words:
++      id: cal.1960-09-22.elections-1960-kennedy-4
++      after: 'end'
++      words: 'The points: reverse "no new starts" at once; authorize the Paradise-Knowles project; put public-interest men in the FPC, Interior and REA; a Council of Resources and Conservation Advisors; capital budgeting; restore the REA; fight water pollution; regain the lead in atomic development; apply science to evaporation, weather, snow packs and desalting.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - add-words:
++      id: cal.1960-09-03.elections-1960-kennedy-5
++      after: 'end'
++      words: 'He sees the greatest dam in the free world at Rampart Canyon.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - add-words:
++      id: cal.1960-09-07.elections-1960-kennedy-2
++      after: 'end'
++      words: 'He says a Democratic timber and housing program will be in action in 1961: more forest management and access roads; price reports, fire insurance, advice, quality standards and small-lot timber sales for small owners and loggers; and FHA mortgage insurance reformed to build housing at all incomes.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - add-words:
++      id: cal.1960-09-08.elections-1960-kennedy
++      after: 'end'
++      words: 'He would reassert public rights in the public domain, keep the public preference clause and defend the TVA, the Columbia Basin and the Central Valley.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - add-words:
++      id: cal.1960-09-13.elections-1960-kennedy-8
++      after: 'end'
++      words: 'He promises to give the green light to developing the Red River Valley.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - add-words:
++      id: cal.1960-09-21.elections-1960-kennedy-3
++      after: 'end'
++      words: 'He backs the Cordell Hull and Barkley dams, approved but unstarted, and the Percy Priest dam, awaiting a cost ratio.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - cite:
++      id: cal.1960-10-10.cities-and-housing
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35, 39'
++      on: 'Kennedy proposes a "10-year Federal-local action program" on urban renewal, housing, mass transportation, pollution and recreation, and a Cabinet department for urban development: "The cities and suburbs of America deserve a seat at the Cabinet table."'
++  - add-words:
++      id: cal.1960-10-10.cities-and-housing
++      after: 'end'
++      words: 'He also calls for long-term federal commitment to urban renewal, half again as many new homes a year, middle-income, elderly and minority housing, and unified transportation planning as a condition of aid.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
++  - add-words:
++      id: cal.1960-09-28.elections-1960-kennedy-5
++      after: 'end'
++      words: 'For depressed areas he would spur national growth, give idle areas priority in federal procurement and pass and sign the twice-vetoed depressed areas bill.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - add-words:
++      id: cal.1960-10-28.elections-1960-kennedy-6
++      after: 'end'
++      words: 'For depressed areas he would set up an agency to buy industrial mortgages, order all agencies to give them priority, back a Youth Conservation Corps, and join Pennsylvania against mine flooding and subsidence.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - add-words:
++      id: cal.1960-09-15.elections-1960-kennedy-8
++      after: 'end'
++      words: 'He would reverse tight money and high interest rates and make the public investments on which private investment rests.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - add-words:
++      id: cal.1960-10-12.economy
++      after: 'end'
++      words: 'He would run surpluses in boom times and deficits when unemployment is high, keep the Federal Reserve''s constitution, and have the President lead for price stability without controls.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - add-words:
++      id: cal.1960-10-14.elections-1960-kennedy-11
++      after: 'end'
++      words: 'He would set up a committee of industry, labor and scholars on national economic goals.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - check:
++      id: cal.1960-10-14.elections-1960-kennedy-11
++      text: 'Check: CQ, 40, dates the Saginaw pledge Oct. 15.'
++  - add-words:
++      id: cal.1960-10-17.elections-1960-kennedy-4
++      after: 'end'
++      words: 'He says monetary policy must be geared to production and foreign policy to balance payments, the country unable to afford a gold drain forever.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - cite:
++      id: cal.1960-10-31.economy
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++      on: 'Kennedy on the balance of payments, at Philadelphia: "If elected President I shall not devalue the dollar from the present rate."'
++  - add-words:
++      id: cal.1960-10-31.economy
++      after: 'end'
++      words: 'He also promises negotiations against barriers to American goods and foreign capital, asks Western Europe to share free-world burdens, would economize in Defense procurement and accounting, work with labor and management on wages and prices, and speed depreciation and tax revision for plant investment.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - add-words:
++      id: cal.1960-11-05.elections-1960-kennedy-3
++      after: 'end'
++      words: 'He announces he will appoint a consumer counsel in the Office of the President.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
++  - add-words:
++      id: cal.1960-11-05.elections-1960-kennedy-11
++      after: 'end'
++      words: 'He will get the country to work, not ignore party leadership, keep the people''s confidence, act and take responsibility, work full time, fight for his legislation, and give 1,000 days of exacting leadership, not only 100.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - add-words:
++      id: cal.1960-10-17.elections-1960-5
++      after: 'end'
++      words: 'He would restore moral leadership; send Congress one conflict-of-interest code; reform the regulatory agencies; bar officials'' private gain, gifts and dealings with those they regulate, unrefusable gifts going to the Smithsonian or agencies; bar ex parte contacts off the record; be the consumer''s lobbyist; appoint by ability without regard to race, creed or sex; fill State and Defense posts from both parties and career men, who will not campaign; and prefer men who will stay.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - add-words:
++      id: cal.1960-08-30.elections-1960-kennedy
++      after: 'end'
++      words: 'He says the test for key national security posts should be talent and dedication, not party.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - check:
++      id: cal.1960-08-30.elections-1960-kennedy
++      text: 'Check: CQ, 41, dates these words to a Washington press conference of Aug. 20.'
++  - add-words:
++      id: cal.1960-10-14.elections-1960-kennedy-7
++      after: 'end'
++      words: 'He says the next President should use Eisenhower''s talents for world peace.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - add-words:
++      id: cal.1960-09-08.elections-1960
++      after: 'end'
++      words: 'He says the President must draft civil rights bills, send them and fight for them: a stronger Civil Rights Commission, Attorney General power over all rights, no poll taxes or literacy tests, anti-bombing and anti-lynching laws; an order against discrimination in federally assisted housing, the government contracts committee revived, and no office barred by color.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
++  - check:
++      id: cal.1960-09-08.elections-1960
++      text: 'Check: CQ, 42, dates the Los Angeles speech Sept. 10.'
++  - cite:
++      id: cal.1960-09-09.elections-1960-kennedy-10
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
++      on: 'Message to the Chinese-American Businessmen''s Committee dinner, Chicago, from Kennedy, who cannot attend: the Democratic platform on discrimination in housing, jobs and education, and a Federal Bureau of Intergroup Relations.'
++  - add-words:
++      id: cal.1960-10-12.elections-1960-2
++      after: 'end'
++      words: 'He calls the conference the first of a long series and promises presidential leadership to bring compliance with school desegregation.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
++  - cite:
++      id: cal.1960-10-21.women
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
++      on: 'He will interpret the Democratic platform to bring about, "through concrete actions including the adoption of the equal rights for women amendment, the full equality for women."'
++  - add-words:
++      id: cal.1960-10-16.elections-1960-kennedy-7
++      after: 'end'
++      words: 'He says the Executive has full power to provide the right to vote, and that a major effort in 1961 should make sure everyone has it.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
++  - add-words:
++      id: cal.1960-09-11.elections-1960-kennedy-2
++      after: 'end'
++      words: 'He says only a policy that keeps America the strongest country, not one of ceilings set at the Budget Bureau or a balanced budget, will convince Khrushchev.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
++  - check:
++      id: cal.1960-09-11.elections-1960-kennedy-2
++      text: 'Check: CQ, 32, dates the San Diego words Sept. 12; APP''s advance text of the U.S. Grant Hotel remarks, Sept. 11, has them.'
++  - add-words:
++      id: cal.1960-09-06.elections-1960
++      after: 'end'
++      words: 'He pledges an administration that will get the country moving again.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - add-words:
++      id: cal.1960-09-08.elections-1960-kennedy-3
++      after: 'end'
++      words: 'He assures them that if successful "we are going to move again," in the valley and around the globe.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - add-words:
++      id: cal.1960-09-02.elections-1960-kennedy-3
++      after: 'end'
++      words: 'He says the world around the country cannot be parted from efforts at home to move ahead.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
++  - add:
++      entry:
++        id: cal.1960-09-14.defense-3
++        when: 'Sept. 14'
++        date: '1960-09-14'
++        place: nyc
++        thread: defense
++        also: [elections-1960-kennedy]
++        c: 'Kennedy, by CQ''s list, at New York: a continuous airborne alert, Hound Dog missiles, Atlas bases and crash programs for Polaris and Minuteman; more mobile conventional forces, the airlift carrying only one division and the M-1 rifle and M-48 tank old; a reorganized Defense Department with the Joint Chiefs made a defense-level staff; and no cut in present commitments to freedom: "I have never believed in retreating under fire."'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–33. Check: APP''s advance text of the American Legion speech at Miami Beach, Oct. 18, has these words ([APP](https://www.presidency.ucsb.edu/documents/excerpts-speech-senator-john-f-kennedy-american-legion-convention-miami-beach-fl-advance)). Names: Kennedy.'
++        tags: [name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1960-10-24.immigration
++        when: 'Oct. 24'
++        date: '1960-10-24'
++        thread: immigration
++        also: [elections-1960-kennedy]
++        c: 'Kennedy, as the *New York Times* quotes him: the country should look beyond to abolishing the national origins quota system and replacing it with a fairer method of regulating immigration.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 33. To check: *New York Times*, Oct. 24, 1960. Names: Kennedy.'
++        tags: [name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1960-10-09.farm
++        when: 'Oct. 9'
++        date: '1960-10-09'
++        thread: farm
++        also: [elections-1960-kennedy]
++        c: 'Kennedy''s pamphlet *Agricultural Policy for the New Frontier*: a yearly report to Congress on the world''s food deficiency and the U.S. share of meeting it, with a plan; a second International Conference on Food and Agriculture; a review of family-farm and cooperative credit; a second Magna Carta for cooperatives against punitive taxation.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 38. The day: [APP](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-agricultural-policy-for-the-new-frontier) (dated Oct. 9, 1960). Names: Kennedy.'
++        tags: [name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1960-10-10.economy-2
++        when: 'Oct. 10'
++        date: '1960-10-10'
++        thread: economy
++        also: [elections-1960-kennedy]
++        c: 'Kennedy, in a statement: small business should get more of the new techniques and ideas from government research, and a more active Small Business Administration to ease its present strains.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 40. [APP](https://www.presidency.ucsb.edu/documents/senator-john-f-kennedys-views-business-problems) (his views on business problems, Oct. 10, 1960). Names: Kennedy.'
++        tags: [name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1960-09-09.states-and-cities
++        when: 'Sept. 9'
++        date: '1960-09-09'
++        thread: states-and-cities
++        also: [elections-1960-kennedy]
++        c: 'Kennedy to W. John Kenny, chairman of the District Democratic Central Committee: if elected he will use the full power of the executive branch to assure early enactment of District home rule.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 42. [APP](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-letter-w-john-kenney-chairman-the-democratic-central) (the statement of the letter, Kennedy and Johnson pledging). Names: Kennedy, Kenny.'
++        tags: [name:kennedy-john-f, name:w-john-kenny]
++  - add:
++      entry:
++        id: cal.1960-10-07.latin-america-6
++        when: 'Oct. 7'
++        date: '1960-10-07'
++        thread: latin-america
++        also: [elections-1960-kennedy]
++        c: 'Kennedy, in *Vision*: the Americas should consider a consultative system on all important hemispheric problems, meeting often on questions the OAS does not cover.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 35 (the list of committees and agencies proposed; not among the numbered promises). To check: *Vision*, Oct. 7, 1960. Names: Kennedy.'
++        tags: [name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1961-01-13.transition-and-staff-2
++        when: 'Jan. 13'
++        date: '1961-01-13'
++        place: washington
++        thread: transition-and-staff
++        also: [elections-1960-kennedy]
++        c: 'CQ lists 220 policy statements Kennedy made from his acceptance speech of July 15 to the eve of the election that he implicitly or explicitly promised to carry out: National Security 15, Foreign Policy 54, Labor and Welfare 41, Agriculture 21, Natural Resources 24, Commerce 14, Economic Policy 16, General Government and Judiciary 35. It sets apart seven priorities: farm, care for the aged within 30 days, school construction, naturalized citizens, retaliatory power, an African education conference and West Virginia.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–42 (the list; priorities, 33). Each statement is told at its day. Names: Kennedy.'
++        tags: [name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1960-12-17.medicare
++        when: 'Dec. 17'
++        date: '1960-12-17'
++        thread: medicare
++        c: 'Wilbur J. Cohen, the President-elect''s task force head on care for the aged and a consultant to the White House Conference on Aging, writes to Eisenhower that the conference seems about to be "manipulated by organized medicine."'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43 (made public Jan. 4). See [[cal.1961-01-04.medicare]]. Names: Cohen, Eisenhower.'
++        tags: [name:cohen-wilbur-j, name:eisenhower-dwight-d]
++  - add:
++      entry:
++        id: cal.1961-01-04.medicare
++        when: 'Jan. 4'
++        date: '1961-01-04'
++        thread: medicare
++        c: 'Cohen announces he will not attend the Conference on Aging and makes his letter to Eisenhower public; Askey, president of the American Medical Association, answers that the charges are false and calls him "an exponent of socialized medicine."'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43. See [[cal.1960-12-17.medicare]]. Names: Cohen, Askey, Eisenhower.'
++        tags: [name:cohen-wilbur-j, name:e-vincent-askey, name:eisenhower-dwight-d]
++  - add:
++      entry:
++        id: cal.1961-01-09.medicare-2
++        when: 'Jan. 9'
++        date: '1961-01-09'
++        place: washington
++        thread: medicare
++        c: 'The White House Conference on Aging opens, 2,600 delegates. Eisenhower, who in 1960 opposed the Social Security approach, takes issue with those who say there should be no conference because others attend. Pat McNamara: AMA delegates are placed to make the conference seem against care tied to Social Security. Folsom, in a work group, backs it under Social Security as "the logical plan"; Arthur Larson too, for "maximum individual freedom." Meany: the AMA has spent two years in "negative and hostile criticism"; Ludwig of the AMA calls Meany''s campaign "smear and hostility," some labor leaders more interested in socialized medicine than in helping the old.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43. See [[cal.1961-01-09.medicare]]. Names: Eisenhower, McNamara, Folsom, Larson, Meany, Ludwig. Check: the days of the Folsom, Larson, Meany and Ludwig words, told under Jan. 9.'
++        tags: [name:eisenhower-dwight-d, name:mcnamara-patrick-v, name:folsom-marion-b, name:larson-arthur, name:meany-george, name:j-lafe-ludwig]
++  - add:
++      entry:
++        id: cal.1961-01-10.medicare
++        when: 'Jan. 10'
++        date: '1961-01-10'
++        place: washington
++        thread: medicare
++        c: 'The seven work groups of the conference''s Income Maintenance Section, the only ones allowed to recommend on financing care, together back medical aid tied to Social Security, 96–77.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43. See [[cal.1961-01-09.medicare]].'
++  - add:
++      entry:
++        id: cal.1961-01-11.medicare
++        when: 'Jan. 11'
++        date: '1961-01-11'
++        place: washington
++        thread: medicare
++        c: 'The Income Maintenance Section, chaired by Schottland, accepts the work groups'' recommendation, 170–99, making it conference policy. The Health and Medical Care Section, under AMA president-elect Leonard Larson, then votes 165–122 that care under Social Security is "unnecessary and undesirable"; Kean, chairman of the conference''s advisory committee, after meeting Larson and Schottland rules that financing is the Income Maintenance Section''s alone, and the dissent is struck.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43 (which prints "Shottland"). See [[cal.1961-01-09.medicare]]. Names: Schottland, Larson, Kean. Check: CQ spells Schottland "Shottland".'
++        tags: [name:schottland-charles-i, name:leonard-w-larson, name:robert-w-kean]
++  - add:
++      entry:
++        id: cal.1961-01-09.economy
++        when: 'Jan. 9'
++        date: '1961-01-09'
++        thread: economy
++        c: 'Surrey''s task force gives the President-elect its report "Tax Policy for 1961," not released. By the *Wall Street Journal*, it proposes an investment credit rather than faster depreciation, repeal of loopholes such as the 4 percent dividend credit, and withholding on dividends and interest.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 44. Names: Surrey, Kennedy.'
++        tags: [name:surrey-stanley-s, name:kennedy-john-f]
++  - add:
++      entry:
++        id: cal.1961-01-05.economy-2
++        when: 'Jan. 5'
++        date: '1961-01-05'
++        place: washington
++        thread: economy
++        c: 'Commerce releases family income figures: up 78.3 percent from 1947 to 1959, from $3,031 to $5,417 a year, or 35 percent, about $4,000 to $5,400, in 1959 dollars. Of 45 million families, 5.5 million had $10,000 or more in 1959, 19.5 million $5,000 to $10,000, 10 million $3,000 to $5,000 and 10 million less than $3,000. White families rose from $3,157 to $5,643 (79 percent), non-white from $1,614 to $2,917 (81 percent).'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 42.'
++  - add:
++      entry:
++        id: cal.1960-12-02.school-aid
++        when: 'Dec. 2'
++        date: '1960-12-02'
++        thread: school-aid
++        c: 'The Internal Revenue Service rules (Ruling 60-370) on the tax treatment of gifts to colleges under life income trusts, which the President-elect''s education task force asks it to rescind as discouraging private giving.'
++        n: '[[w.cq-weekly-report]], Jan. 13, 1961, 45. See [[cal.1961-01.school-aid]].'
++  - edit:
++      id: cal.1961-01-09.medicare
++      base: e44cd52f
++      set:
++        n: '[[w.cq-weekly-report]], Jan. 1, 1960, 23; [[w.cq-weekly-report]], Jan. 13, 1961, 43.'
++      settles: ['Check: that it met on those days.']
++  - add-words:
++      id: cal.1961-01-09.medicare
++      after: 'end'
++      words: 'It meets Jan. 9–12 and, unexpectedly, declares Social Security should be the basic means of financing health care for the aged. It also asks benefits that follow prices, wages and productivity; a looser retirement and earnings test; more public housing for the aged; a commission on aging in each State; grants for rehabilitation; housing loans raised from $20 million to $100 million a year; more public assistance, nursing-home and hospital funds; nursing-home standards; and an end to age discrimination in government contracts.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 43'
++  - add-words:
++      id: cal.1961-01-05.economy
++      after: 'end'
++      words: 'Its report, "Prospects and Policies for the 1961 American Economy": a recession, curable within 1961 with government action, unemployment about 6 percent at best and possibly beyond 7.5; spend $3 billion to $5 billion more in fiscal 1962 on defense procurement, foreign aid, schools, urban renewal, health and welfare, unemployment pay, public works and highways, area and resource development, and ease mortgage rates, with no massive make-work program; monetary policy constrained by the gold drain; if the slump deepens, a temporary tax cut of 3 or 4 points.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 44'
++  - cite:
++      id: cal.1961-01.school-aid
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 45'
++      on: 'Hovde and members of his task force on education give the President-elect their report;'
++  - add-words:
++      id: cal.1961-01.school-aid
++      after: 'end'
++      words: 'Also asked: fellowships, loans and a guaranteed loan program under the National Defense Education Act, its disclaimer affidavit (not the loyalty oath) dropped; loans and grants of at least $500 million the first year for college buildings and more college housing loans; aid for educational television; a presidential advisory committee on education; the Internal Revenue ruling on gifts to colleges rescinded; research contracts that do not cost colleges money. No national scholarships. The members: Hovde, John Gardner, Alvin Eurich, Francis Keppel, Benjamin Willis, Russell Thackrey. Kennedy says the report "illuminated various areas that need consideration by Congress"; CQ calls the urban aid the first such proposal.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 45'
++  - names:
++      id: cal.1961-01.school-aid
++      names: [Hovde, Gardner, Eurich, Keppel, Willis, Thackrey]
++      tags: [name:frederick-hovde, name:gardner-john-w, name:alvin-eurich, name:keppel-francis, name:willis-benjamin-c, name:russell-thackrey]
++  - add-words:
++      id: cal.1961-01-09.transition-and-staff
++      after: 'end'
++      words: 'History, he says, will judge officeholders by four questions, of courage, judgment, integrity and dedication; he hopes these will mark the government''s conduct "in the four stormy years that lie ahead," and asks help and prayers. A government, he says, cannot be chosen merely on color, creed or party, nor do competence, loyalty and stature alone suffice; of those to whom much is given, much is required.'
++      item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
+diff --git a/inbox/2026-12-23-cq-1961-01-13-b-sonnet.yaml b/inbox/2026-12-23-cq-1961-01-13-b-sonnet.yaml
+new file mode 100644
+index 000000000..08d55b292
+--- /dev/null
++++ b/inbox/2026-12-23-cq-1961-01-13-b-sonnet.yaml
+@@ -0,0 +1,1079 @@
++patch: cq-1961-01-13-b-sonnet
++by: cq-1961-01-13-b-sonnet (Sonnet reader; w.cq-weekly-report, Jan. 13, 1961, pp. 18-33 of the PDF), Dec. 23, 2026
++ops:
++# PDF p. 18 (printed 46)
++- add:
++    entry:
++      id: cal.1961-01-09.court
++      when: Jan. 9
++      date: '1961-01-09'
++      thread: court
++      place: washington
++      c: 'The Supreme Court rules 6–3 (*U.S. v. Mississippi Valley Generating Co.*) that Wenzell''s conflict of interest voids the Dixon-Yates contract for a power plant at West Memphis, Arkansas: no $1,867,545 in damages, reversing the Court of Claims. Warren: Wenzell seemed more preoccupied with First Boston or Dixon-Yates than with the Government. Harlan, dissenting with Whittaker and Stewart: the possibility of benefit was wholly speculative.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 46 (Black, Frankfurter, Douglas, Clark and Brennan joined Warren; Budget Bureau officials'' knowledge of Wenzell''s dual role irrelevant, since they could not exempt him from the law; Harlan: Wenzell had finished his work for the Government before First Boston and the combine arranged the financing). See [[cal.1960-01-19.court]]. Names: Wenzell, Warren, Harlan, Whittaker, Stewart, Black, Frankfurter, Douglas, Clark, Brennan.'
++      tags: [name:adolphe-h-wenzell, name:warren-earl, name:harlan-john-marshall, name:whittaker-charles-e, name:stewart-potter, name:black-hugo-l, name:frankfurter-felix, name:douglas-william-o, name:clark-tom-c, name:brennan-william-j-jr, state:ar, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-09.court-2
++      when: Jan. 9
++      date: '1961-01-09'
++      thread: court
++      also: [labor-disputes]
++      place: washington
++      c: 'The Supreme Court rules unanimously that the National Labor Relations Board, hearing an unfair labor practice charge from a jurisdictional dispute between two unions, must decide which is entitled to the work: here the Electrical Workers and the Theatrical Stage Employes, over lighting a Columbia Broadcasting System show.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 46 (both AFL-CIO; both claimed the job in 1957; the Board found the Electrical Workers could not force CBS to give it to them over the stagehands, and said it was not assigning the work).'
++- add:
++    entry:
++      id: cal.1961-01-09.desegregation-schools
++      when: Jan. 9
++      date: '1961-01-09'
++      thread: desegregation-schools
++      also: [court]
++      place: washington
++      c: 'The Supreme Court refuses to review the Third Circuit''s rejection of Delaware''s grade-a-year school integration plan as too slow.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 46. Check: the day; CQ gives it with the decisions of Jan. 9.'
++      tags: [state:de]
++- add:
++    entry:
++      id: cal.1961-01-05.farm
++      when: Jan. 5
++      date: '1961-01-05'
++      thread: farm
++      also: [transition-and-staff]
++      place: new-york-city
++      c: 'The President-elect meets leaders of national farm organizations in New York on farm policy, with Johnson, Freeman, Poage and Casso for Ellender. Freeman: agreed, an all-day conference at the Agriculture Department on Jan. 26, each major group''s head to file a paper on goals, emergency and long-term measures, and their effects on consumers, the needy, the economy and foreign policy.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 46 (the Farm Bureau, the Farmers Union, the Grange, the Council of Farmer Cooperatives, the Wheat Growers, the Feed Grains Council, the Cotton Producers, the Milk Producers, the National Farmers Organization, the Dairymen and the Plains Cotton Growers). Names: Kennedy, Johnson, Freeman, Poage, Casso, Ellender. Check: CQ says nine organizations and names eleven; that the Jan. 26 conference was held.'
++      tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:freeman-orville-l, name:poage-william-r, name:henry-casso, name:ellender-allen-j]
++- add:
++    entry:
++      id: cal.1960-11-18.lobbying
++      when: Nov. 18
++      date: '1960-11-18'
++      thread: lobbying
++      c: 'Lobbying registration filed: Paul G. Collins, director of information of the American Bankers Association, for the Association, on legislation affecting banking; $950 a year.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 46. Names: Collins.'
++      tags: [name:paul-g-collins]
++- add:
++    entry:
++      id: cal.1961-01-04.lobbying
++      when: Jan. 4
++      date: '1961-01-04'
++      thread: lobbying
++      c: 'Lobbying registrations filed: Drew Martin for the American Hotel Association; D. L. Manion, vice president for operations, for the American Short Line Railroad Association; James G. Donovan for the Custom Brokers and Forwarders Association, on regulating and licensing foreign freight forwarders, $5,000 a year; William R. Veal and John M. Sprague for Humble Oil. Among 26 registrations CQ counts as made public Sept. 16, 1960–Jan. 10, 1961.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 46–47. Names: Martin, Manion, Donovan, Veal, Sprague. Check: the list prints more than 26 registrants.'
++      tags: [name:drew-martin, name:d-l-manion, name:james-g-donovan, name:william-r-veal, name:john-m-sprague]
++# PDF pp. 19-20 (printed 47-48)
++- add:
++    entry:
++      id: cal.1960-09-08.lobbying
++      when: Sept. 8
++      date: '1960-09-08'
++      thread: lobbying
++      c: 'Lobbying registrations filed: Manufacturing Jewelers and Silversmiths of America for itself, and George R. Frankovich, on legislation affecting jewelry and silverware manufacturing: against excise taxes and the Silver Purchase Act, for amending the Reciprocal Trade Agreements Act for more domestic-industry safeguards.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47. Names: Frankovich.'
++      tags: [name:george-r-frankovich]
++- add:
++    entry:
++      id: cal.1960-09-14.lobbying
++      when: Sept. 14
++      date: '1960-09-14'
++      thread: lobbying
++      c: 'Lobbying registrations filed: Richard L. Shook for Magnavox, to exclude local advertising charges from manufacturers'' sales (H.R. 12536, 86th Congress); Myron G. Ehrlich for Marjory Hendricks, against S. 3381 and H.R. 11871 as they apply to the Watergate Inn.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47–48. Names: Shook, Ehrlich, Hendricks.'
++      tags: [name:richard-l-shook, name:myron-g-ehrlich, name:marjory-hendricks]
++- add:
++    entry:
++      id: cal.1960-09-26.lobbying
++      when: Sept. 26
++      date: '1960-09-26'
++      thread: lobbying
++      c: 'Lobbying registration filed: Barbara Roads for the International Airline Stewards and Stewardesses Association, on airline legislation: bills to prohibit alcoholic drinks on domestic flights (H.R. 169, 1075, 3716, 86th Congress) and to certify flight attendants and set federal emergency-training rules.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Roads.'
++      tags: [name:barbara-roads]
++- add:
++    entry:
++      id: cal.1960-10-11.lobbying
++      when: Oct. 11
++      date: '1960-10-11'
++      thread: lobbying
++      c: 'Lobbying registration filed: Louis H. Renfrow for the National Coal Policy Conference, on bills for a national fuels policy; $2,083.33 a month.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Renfrow.'
++      tags: [name:renfrow-louis-h]
++- add:
++    entry:
++      id: cal.1960-10-12.lobbying
++      when: Oct. 12
++      date: '1960-10-12'
++      thread: lobbying
++      c: 'Lobbying registration filed: the Committee to Support U.S. Congress Bill Creating a Commission on Obscene Matters and Materials, Old Bridge, N.J., for itself.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48.'
++      tags: [state:nj]
++- add:
++    entry:
++      id: cal.1960-10-14.lobbying
++      when: Oct. 14
++      date: '1960-10-14'
++      thread: lobbying
++      c: 'Lobbying registration filed: Florence Broadwell, secretary-treasurer of the National Federation of Federal Employees, on legislation affecting federal employees; $10,000 a year.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Broadwell.'
++      tags: [name:florence-broadwell]
++- add:
++    entry:
++      id: cal.1960-10-24.lobbying
++      when: Oct. 24
++      date: '1960-10-24'
++      thread: lobbying
++      c: 'Lobbying registration filed: Ralph D. Pittman for National Associated Businessmen, for H.R. 7123 and related bills. Pittman had registered in 1960 for Pinkerton''s National Detective Agency.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47. Names: Pittman.'
++      tags: [name:ralph-d-pittman]
++- add:
++    entry:
++      id: cal.1960-11-02.lobbying
++      when: Nov. 2
++      date: '1960-11-02'
++      thread: lobbying
++      c: 'Lobbying registration filed: John D. Fagan, assistant legislative director, for the Veterans of Foreign Wars, on veterans, national security, immigration and naturalization, combating subversion and foreign policy; $7,000 a year.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Fagan.'
++      tags: [name:john-d-fagan]
++- add:
++    entry:
++      id: cal.1960-11-08.lobbying
++      when: Nov. 8
++      date: '1960-11-08'
++      thread: lobbying
++      c: 'Lobbying registration filed: Frank B. Hand Jr. for the National Agricultural Transportation League, interested only in Interstate Commerce Act amendments before the House transportation study group and favoring regulation of the now-exempt truckers; $100 a month.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47. Names: Hand.'
++      tags: [name:frank-b-hand-jr]
++- add:
++    entry:
++      id: cal.1960-11-17.lobbying
++      when: Nov. 17
++      date: '1960-11-17'
++      thread: lobbying
++      c: 'Lobbying registration filed: Kominers and Fort for the Atlantic, Gulf and Great Lakes Shipbuilding Association, for H.R. 8093, amending Section 502 of the Merchant Marine Act to end the differential favoring the Pacific Coast. The Association had registered in 1960.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47.'
++- add:
++    entry:
++      id: cal.1960-11-23.lobbying
++      when: Nov. 23
++      date: '1960-11-23'
++      thread: lobbying
++      c: 'Lobbying registration filed: Luther C. Steward, assistant to the president of the National Federation of Federal Employees, on legislation affecting federal employees; $10,635 a year.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Steward.'
++      tags: [name:luther-c-steward]
++- add:
++    entry:
++      id: cal.1960-11-28.lobbying
++      when: Nov. 28
++      date: '1960-11-28'
++      thread: lobbying
++      also: [latin-america]
++      c: 'Lobbying registration filed: I. Irving Davidson for the Government of Ecuador, on raising Ecuador''s sugar quota; $1,250 a month.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Davidson.'
++      tags: [name:i-irving-davidson]
++- add:
++    entry:
++      id: cal.1960-12-19.lobbying
++      when: Dec. 19
++      date: '1960-12-19'
++      thread: lobbying
++      also: [latin-america-dominican-republic]
++      c: 'Lobbying registrations filed: A. Wesley Barthelems for the Insurance Company of North America, on any insurance legislation, $22,500 a year; Mary Omen and Associates for the Delegation Ayuda Frente Interno Dominicano (anti-communist democratization of the Dominican Republic), $12,000 a year.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47–48. Names: Barthelems, Omen.'
++      tags: [name:a-wesley-barthelems, name:mary-omen]
++- add:
++    entry:
++      id: cal.1960-12-22.lobbying
++      when: Dec. 22
++      date: '1960-12-22'
++      thread: lobbying
++      c: 'Lobbying registration filed: Jerome J. Madigan for the Home Manufacturers Association, on legislation affecting new military and public residential housing.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47. Names: Madigan.'
++      tags: [name:jerome-j-madigan]
++- add:
++    entry:
++      id: cal.1961-01-03.lobbying
++      when: Jan. 3
++      date: '1961-01-03'
++      thread: lobbying
++      c: 'Lobbying registrations filed: Harlan V. Hadley, secretary of the Automobile Manufacturers Association''s tax committee, on automotive excise taxes; William J. McSorley Jr., for the Building and Construction Trades Department, on measures affecting the industry and its workers.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47–48. Names: Hadley, McSorley.'
++      tags: [name:harlan-v-hadley, name:william-j-mcsorley-jr]
++- add:
++    entry:
++      id: cal.1961-01-05.lobbying
++      when: Jan. 5
++      date: '1961-01-05'
++      thread: lobbying
++      c: 'Lobbying registrations filed: Richard J. Riddick for the Freight Forwarders Institute, $10,000 a year; Paul D. Lagomarcino for the Independent Bankers Association, for federal tax equality among commercial banks, savings and loans and mutual savings banks, $10,200 a year.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 47. Names: Riddick, Lagomarcino.'
++      tags: [name:richard-j-riddick, name:paul-d-lagomarcino]
++- add:
++    entry:
++      id: cal.1961-01-10.lobbying
++      when: By Jan. 10
++      date: '1961-01-10'
++      thread: lobbying
++      c: 'Lobbying registration filed: Hollis M. Seavey for the National Association of Broadcasters, on radio and television broadcasting. Seavey had registered in 1960 for the Home Town Free Television Association.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 48. Names: Seavey. Check: the day; CQ prints no filing date (made public by Jan. 10).'
++      tags: [name:hollis-mackay-seavey]
++- cite:
++    id: cal.1960-01-04.lobby-9
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 47'
++- cite:
++    id: cal.1960-01-15.congress-4
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 48'
++    on: 'Lobbying registrations filed: Hollis Seavey for Regional Broadcasters, for ratifying the North American and Mexican broadcasting agreements;'
++# PDF pp. 21-22 (printed 49-50)
++- add:
++    entry:
++      id: cal.1960-11-24.antisubversion
++      when: 'Nov. 24'
++      date: '1960-11-24'
++      thread: antisubversion
++      also: [press-and-broadcasting, students]
++      c: 'Paul Jacobs, in *The Reporter*: "Operation Abolition," the film of the May 1960 San Francisco riots released late in 1960, was made by Washington Video Productions with the active help of the Un-American Activities Committee; editing and commentary "deliberately distorted" events to suggest the demonstrations were Communist-inspired and led. Made an official House document, advertised by the Committee, it was selling at $100 a print.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Names: Jacobs. See [[cal.1960-05-12.students]].'
++      tags: [ok:fields-place, name:paul-jacobs]
++- add:
++    entry:
++      id: cal.1960-11.antisubversion
++      when: 'Nov.–Dec.'
++      date: '1960-11'
++      thread: antisubversion
++      also: [press-and-broadcasting]
++      c: '*Washington Post* editorials call "Operation Abolition" "a flagrant case of forgery by film," protest its reported showing to Health, Education, and Welfare and other Government employees, and say diligent inquiry finds the charge of Communist backing for the riot "wholly unjustified"; the film "makes a dirty joke of the congressional investigating power."'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Check: the days of the editorials.'
++      tags: [ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12.antisubversion
++      when: 'Dec.'
++      date: '1960-12'
++      thread: antisubversion
++      also: [press-and-broadcasting]
++      c: 'Walter, chairman of the Un-American Activities Committee, answers critics of "Operation Abolition" in a letter to the *Washington Post*, quoting Hoover''s report "Communist Target — Youth" as factual material on how the Communist party planned and carried out the San Francisco demonstrations; with the San Francisco police and newspapers, Walter says, it contradicts charges that the Committee distorted the facts.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49–50. Names: Walter, Hoover. Check: the day.'
++      tags: [ok:fields-place, name:walter-francis-e, name:hoover-j-edgar]
++- add:
++    entry:
++      id: cal.1960-12-30.antisubversion
++      when: 'Dec. 30'
++      date: '1960-12-30'
++      thread: antisubversion
++      c: 'The Un-American Activities Committee releases a Legislative Reference Service compilation of its recommendations since 1941: Congress had followed 35 in legislation; 52 bills and one House resolution on them were pending at the close of the 86th Congress.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 50.'
++- add:
++    entry:
++      id: cal.1960-12-31.antisubversion
++      when: 'Dec. 31'
++      date: '1960-12-31'
++      thread: antisubversion
++      also: [congress]
++      c: 'Representative James Roosevelt, by letter to all House Members, urges a public hearing on the Un-American Activities Committee''s budget, to limit its power to embarrass the nation: its legislative output is "somewhere between minute and invisible"; it has squandered money and wasted time. For the present he has dropped his drive to abolish it, a direct vote being politically dangerous for many Members, after urging its end again in 1960. He says it staged the San Francisco affair and runs a propaganda effort to prove its opponents Communists.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Names: Roosevelt.'
++      tags: [ok:fields-place, name:roosevelt-james]
++- add:
++    entry:
++      id: cal.1961-01-02.antisubversion
++      when: 'Jan. 2'
++      date: '1961-01-02'
++      thread: antisubversion
++      c: 'The Un-American Activities Committee''s annual report for 1960: considerable evidence that Communists now favor more rioting and mob violence; "increasingly open ties" between the American party and the Kremlin, neglected by the press; the party''s success depends much on Congress, which can counter the new tactics. Its year-end reports stress "the crying need" to close security weaknesses and vow to repeat the recommendations until they are.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49–50 (the year-end quotations are from the two 1960 reports).'
++- add:
++    entry:
++      id: cal.1961-01-02.antisubversion-2
++      when: 'Jan. 2'
++      date: '1961-01-02'
++      thread: antisubversion
++      also: [court]
++      part_of: cal.1961-01-02.antisubversion
++      c: 'The same report asks power for the Secretary of State to deny passports to those travelling to advance Communism; punishment of misbehaving witnesses, with broader contempt; a wider meaning of "organize" in the Smith Act against *Yates*; security procedures for all federal employees against the *Cole* ruling (74 risks still employed in April 1959); authority for industrial clearance, Executive Order 10865 being doubtful alone after *Greene*; and Subversive Activities Control Act amendments on ships and waterfronts, federal jobs, propaganda registration and station licensing.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 50.'
++- add:
++    entry:
++      id: cal.1961-01-02.antisubversion-3
++      when: 'Jan. 2'
++      date: '1961-01-02'
++      thread: antisubversion
++      part_of: cal.1961-01-02.antisubversion
++      c: 'Walter, foreword to the Committee''s annual report: the Communist challenge, disguised and mainly nonmilitary, is greater and more dangerous than any before; many Americans are "unwitting assistants" of its growth; Congress cannot "let the Executive do it," and the people cannot stand aside; study, dedication and patriotism are needed from millions.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 50. Names: Walter.'
++      tags: [name:walter-francis-e]
++- add:
++    entry:
++      id: cal.1961-01-02.antisubversion-4
++      when: 'Jan. 2'
++      date: '1961-01-02'
++      thread: antisubversion
++      also: [press-and-broadcasting]
++      place: washington
++      c: 'A two-page advertisement in a Washington newspaper: 346 educators, ministers, civic leaders and people of the arts petition the House to eliminate the Un-American Activities Committee, which "has habitually misused its mandate in unconstitutional ways for political purposes."'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49.'
++- add:
++    entry:
++      id: cal.1961-01-05.antisubversion
++      when: 'Jan. 5'
++      date: '1961-01-05'
++      thread: antisubversion
++      c: 'A spokesman for Washington Video Productions tells *Congressional Quarterly* about 600 prints of "Operation Abolition" have been sold; no Congressional money went into it, the company financing it on its own.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Check: who the spokesman was.'
++      tags: [ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-06.antisubversion
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: antisubversion
++      also: [congress]
++      c: 'Representative Paul G. Rogers says he will oppose any move to eliminate the Un-American Activities Committee.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Names: Rogers.'
++      tags: [name:rogers-paul-g]
++- add:
++    entry:
++      id: cal.1961-01-07.antisubversion
++      when: 'Jan. 7'
++      date: '1961-01-07'
++      thread: antisubversion
++      also: [congress]
++      c: 'Representative Ralph Harvey strongly opposes efforts of "extreme liberals" to abolish the Committee, which he believes has done much valuable work.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Names: Harvey.'
++      tags: [name:harvey-ralph]
++- add:
++    entry:
++      id: cal.1961-01-13.antisubversion
++      when: 'By Jan. 13'
++      date: '1961-01-13'
++      thread: antisubversion
++      also: [congress]
++      c: 'CQ: the long controversy over the Un-American Activities Committee''s methods and powers looks likely to go on in the 87th Congress, groups and individuals renewing demands to abolish or curb it while the Committee seeks more legislative backing; on Capitol Hill the demands have met only slight, and negative, reaction in the session''s first days.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 49. Check: the day.'
++- add-words:
++    id: cal.1961-01-02.conservative-movement
++    after: 'Young Americans for Freedom''s first public act: a picket at the White House gates for the House Un-American Activities Committee, against those who would abolish it, whom they outnumber two to one.'
++    words: 'CQ: several hundred from college groups had picketed there to abolish it.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 49'
++- check:
++    id: cal.1961-01-02.conservative-movement
++    text: 'Check: CQ does not name the counter-pickets.'
++# PDF p. 23 (printed 51)
++- add:
++    entry:
++      id: cal.1961-01-10.congress-2
++      when: 'Jan. 10'
++      date: '1961-01-10'
++      thread: congress
++      also: [democratic-party]
++      place: washington
++      c: 'The Democratic Steering Committee rejects Clark''s two proposals to change the Finance and Judiciary Committees: four more seats on Finance and two on Judiciary, or barring Byrd and Eastland from renaming as their chairmen. Clark fails, 9–7, to win a Foreign Relations seat.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 51. Names: Clark, Byrd, Eastland.'
++      tags: [name:clark-joseph-s, name:byrd-harry-f, name:eastland-james-o]
++- add:
++    entry:
++      id: cal.1961-01-11.congress
++      when: 'Jan. 11'
++      date: '1961-01-11'
++      thread: congress
++      follows: [cal.1961-01-11.congress-4]
++      also: [democratic-party]
++      place: washington
++      c: 'The Senate adopts S. Res. 29, the Democratic standing committee rosters, over liberals'' complaints about Finance and Judiciary, and S. Res. 30, the unchanged Small Business roster. Major posts for every Democrat; vacancies on Appropriations, Finance and Foreign Relations go only to veterans: Fulbright to Frear''s Finance seat, which Proxmire had sought, ending liberal hopes against the conservative majority; Symington and Dodd to Foreign Relations; Humphrey to Appropriations. New chairmen: Kerr, Space; Anderson, Interior; Mansfield, Rules.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 51 (Dodd and Symington had backed Johnson for President; Pell, Kefauver and Clark also wanted Foreign Relations; Dodd had held hearings on Communist infiltration in the Caribbean). Names: Fulbright, Frear, Proxmire, Symington, Dodd, Humphrey, Kerr, Anderson, Mansfield. Check: the dates of the Finance and Foreign Relations choices.'
++      tags: [name:fulbright-j-william, name:frear-j-allen-jr, name:proxmire-william, name:symington-stuart-s, name:dodd-thomas-j, name:humphrey-hubert-h, name:kerr-robert-s, name:anderson-clinton-p, name:mansfield-mike]
++- add:
++    entry:
++      id: cal.1961-01-11.congress-2
++      when: 'Jan. 11'
++      date: '1961-01-11'
++      thread: congress
++      also: [democratic-party]
++      place: washington
++      part_of: cal.1961-01-11.congress
++      c: 'Senate Democratic switches: Robert Byrd from Banking to Armed Services; Holland added to Space; McCarthy from Public Works to Agriculture; Humphrey and Symington give up Agriculture. Freshmen: Blakley and Long (Mo.) to Banking and Judiciary; Hickey to Interior and Rules; Metcalf to Interior and Public Works; Neuberger to Agriculture and Banking; Pell to Labor and Rules; Smith (Mass.) to the District of Columbia, Labor and Public Works.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 51. Names: Byrd, Holland, McCarthy, Humphrey, Symington, Blakley, Long, Hickey, Metcalf, Neuberger, Pell, Smith.'
++      tags: [name:byrd-robert-c, name:holland-spessard-l, name:mccarthy-eugene-j, name:humphrey-hubert-h, name:symington-stuart-s, name:blakley-william-a, name:long-edward-v, name:hickey-john-j, name:metcalf-lee-w, name:neuberger-maurine-b, name:pell-claiborne-d, name:smith-benjamin-a-ii]
++- add:
++    entry:
++      id: cal.1961-01-11.congress-3
++      when: 'Jan. 11'
++      date: '1961-01-11'
++      thread: congress
++      place: washington
++      c: 'Clark in the Senate: the Finance and Judiciary proposals were made because "a bipartisan majority in both of those Committees" would make it difficult, if not impossible, to bring some measures of the Kennedy Administration to the floor in recognizable form. Douglas supports him.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 51. Names: Clark, Douglas.'
++      tags: [name:clark-joseph-s, name:douglas-paul-h]
++- add:
++    entry:
++      id: cal.1961-01-11.congress-4
++      when: 'Jan. 11'
++      date: '1961-01-11'
++      thread: congress
++      place: washington
++      c: 'Before S. Res. 29 passes, Republican John J. Williams asks a separate standing vote on Byrd''s chairmanship; Williams, Goldwater, Bush, Dirksen and Saltonstall pay Byrd tribute.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 51. Names: Williams, Byrd, Goldwater, Bush, Dirksen, Saltonstall.'
++      tags: [name:williams-john-j, name:byrd-harry-f, name:goldwater-barry-m, name:bush-prescott-s, name:dirksen-everett, name:saltonstall-leverett]
++- add-words:
++    id: cal.1961-01-10.congress
++    after: 'None of Clark''s rules proposals is voted.'
++    words: 'The conference approves the Democratic committee assignments; Engle stays chairman of the Calendar Committee, with Bartlett and Hart. Whether the six ex officio members of the Policy Committee (Humphrey, Smathers and the Calendar Committee) may vote there is left unresolved; Mansfield: a technicality, the Committee never having held up legislation over some members'' opposition.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 51'
++- names:
++    id: cal.1961-01-10.congress
++    add: [Engle, Bartlett, Hart, Humphrey, Smathers]
++    tags: [name:engle-clair, name:bartlett-edward-l, name:hart-philip-a, name:humphrey-hubert-h, name:smathers-george-a]
++- check:
++    id: cal.1961-01-10.congress
++    text: 'Check: CQ, 51, gives Jan. 9 for Clark''s appointment to the Steering Committee.'
++- cite:
++    id: cal.1961-01-10.congress
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 51'
++    on: 'Mansfield names Dodd, Williams (N.J.) and Clark to the Steering Committee; confirmed.'
++# PDF p. 24 (printed 52)
++- add:
++    entry:
++      id: cal.1961-01-06.republican-party-2
++      when: 'Jan. 6–7'
++      date: '1961-01-06'
++      thread: republican-party
++      place: washington
++      c: 'The Republican National Committee unanimously asks Morton to remain chairman, on Hinman''s resolution seconded from Arizona, California, Illinois, Kentucky and Ohio; Morton will, not saying how long. In a prepared speech: the loss certified, like a winning touchdown in a questionable goal-line play; the record not repudiated and the party in good shape; no clear Democratic mandate; no new Mackinac conference needed; strengthen for 1962, or the 1964 nomination is hardly worth having. The Committee ratifies Theodore S. Ryan of Sharon, Conn., to replace Alcorn on it. Morton''s Senate seat in Kentucky is up in 1962.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Morton, Hinman, Ryan, Alcorn.'
++      tags: [name:morton-thruston-b, name:hinman-george-l, name:theodore-s-ryan, name:alcorn-h-meade]
++- add:
++    entry:
++      id: cal.1961-01-06.republican-party-3
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: republican-party
++      place: washington
++      c: 'Morton names Fred C. Scribner Jr., retiring Under Secretary of the Treasury, general counsel of the Republican National Committee, to replace Meade Alcorn, who resigned Dec. 31.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Morton, Scribner, Alcorn.'
++      tags: [name:morton-thruston-b, name:scribner-fred-c-jr, name:alcorn-h-meade]
++- add:
++    entry:
++      id: cal.1961-01-07.republican-party
++      when: 'Jan. 7'
++      date: '1961-01-07'
++      thread: republican-party
++      place: washington
++      c: 'Morton: weekly party policy talks with Dirksen and Halleck for the Republicans in Congress and Morton for the National Committee, Nixon and Eisenhower brought in from time to time. The Committee lets "coast for awhile" Keating''s All-Republican Committee; the party must avoid the Democratic Advisory Council''s cross-purposes with its Congressional leadership.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Morton, Dirksen, Halleck, Nixon, Eisenhower, Keating.'
++      tags: [name:morton-thruston-b, name:dirksen-everett, name:halleck-charles-a, name:nixon-richard-m, name:eisenhower-dwight-d, name:keating-kenneth-b]
++- add:
++    entry:
++      id: cal.1961-01-07.republican-party-2
++      when: 'Jan. 7'
++      date: '1961-01-07'
++      thread: republican-party
++      also: [elections-1962]
++      place: washington
++      c: 'Morton orders four Republican special committees: big-city campaigns, under Bliss; precinct security programs for election day, under Shanley; state election laws and a model law of full equality, under Markham; voter registration, under Ione F. Harrington.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Morton, Bliss, Shanley, Markham, Harrington. Check: Novak tells Blisss naming with the closed session of Jan. 6.'
++      tags: [name:morton-thruston-b, name:bliss-ray-c, name:shanley-bernard-m, name:harley-b-markham, name:ione-f-harrington]
++- add-words:
++    id: cal.1961-01-06.elections-1960
++    after: 'Kennedy and Johnson declared elected.'
++    words: 'Nixon: no more striking example of the stability of the constitutional system, since however close an election, losers accept the verdict and support the winners; "heartfelt best wishes" to Kennedy and Johnson in a cause bigger than any man or party.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 52'
++- add:
++    entry:
++      id: cal.1961-01-09.electoral-college
++      when: 'Jan. 9'
++      date: '1961-01-09'
++      thread: electoral-college
++      also: [congress]
++      place: washington
++      c: 'Mansfield proposes S.J. Res. 23, electing the President and Vice President by direct national vote on a single ballot, the inauguration moved up to Dec. 1; S. 227, $1,000,000 to each major party for campaign radio and television if it holds its convention on or after Sept. 1, with delegates equal to each state''s Senators and Representatives; and S. 228, federal aid to states for presidential primaries.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Mansfield.'
++      tags: [name:mansfield-mike]
++- add:
++    entry:
++      id: cal.1961-01-06.press-and-broadcasting
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: press-and-broadcasting
++      also: [congress]
++      place: washington
++      c: 'Magnuson, chairman of Senate Commerce, introduces S. 204 to revoke for good the equal time requirement of section 315(a) of the Communications Act for candidates for President and Vice President.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Magnuson.'
++      tags: [name:magnuson-warren-g]
++# PDF pp. 25-29 (printed 53-57)
++- add:
++    entry:
++      id: cal.1961-01-12.program-2
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [soviet-union]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'Eisenhower''s message, on the world since 1953: Communism exploits the wish for freedom; peace since the Korean armistice; the UN backed over Suez, forces sent to and withdrawn from Lebanon; Quemoy''s bombardment met with support for the Republic of China; Communist penetration of Cuba a serious threat; Guatemala and Iran freed, Austria and Trieste settled, West Berlin free; SEATO, a stronger NATO and OAS, the Anzus and Japan treaties, CENTO; Atoms for Peace, inspection and test suspension pursued; the UN''s condemnations on Tibet and Hungary and its Congo actions backed; the Antarctic treaty; a better information agency; Soviet exchanges.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 53. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-3
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [china-foreign, foreign-aid]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On China, aid and travel: recognition of Communist China withheld and its admission to the UN opposed, a belligerent and unrepentant nation yet to show itself peace-loving; World Bank capital doubled, the Monetary Fund''s raised by half, the Development Loan Fund, International Development Association and Inter-American Development Bank set up; the success of his, Nixon''s, Dulles''s and Herter''s travels a significant factor in the Soviet wrecking of the 1960 summit. The programs must continue, with collective security, deterrence, law and self-enforcing agreements the cornerstone.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 53–54. See [[cal.1961-01-12.program]]. Names: Eisenhower, Nixon, Dulles, Herter.'
++      tags: [name:nixon-richard-m, name:dulles-john-foster, name:herter-christian-a, name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-4
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [defense]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On defense: Atlas operational, Polaris since last fall, Titan due this year, Minuteman next year, more than a year early; Thor and Jupiter based forward; 49 nuclear warships authorized, 14 commissioned, three of them Polaris submarines; Ready Reserve over 2.5 million; Allies with five million men and 25,000 aircraft, whose military aid should continue. Guard against overspending as against underspending; no return to crash programs: the bomber gap was always a fiction, and the missile gap shows every sign of being the same.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 54–55. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-5
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [economy, labor, transportation, trade]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On the economy: national product past half a trillion dollars early in 1960; the average family''s income $6,520 in 1959; Landrum-Griffin helps labor and fights racketeers; unemployment insurance extended; safety standards; antitrust enforced, the Small Business Administration''s loans over $1 billion; the Seaway, the Aviation Agency, a quarter of the 41,000-mile Interstate system open; exports $20 billion in 1960. Recent downturns moderate, but unemployment higher than anyone would like, pockets chronic: little room for complacency.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 54–55. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-6
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [economy]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On finance and government: the inflation of 1946–52 has all but ceased; the 1954 tax cut $7.4 billion; a balanced budget for fiscal 1962 comes next week, since deficits in prosperous times erode the dollar; 2,000 commercial installations ended and 550 curtailed, surplus property sold; the drift to centralized power resisted; new agencies, the postal service modernized and to be self-financing; federal civilian employment down over 250,000; Alaska and Hawaii admitted.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 55. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-7
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [farm, foreign-aid]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On agriculture: assets about $200 billion, farm ownership at a record; Food for Peace, exports about $4.5 billion in 1960, with the largest wheat sale in history, to India; rural development in 39 States; 97 percent of farms electrified; research appropriations up 171 percent. But the surplus is grave, wheat stocks 1.3 billion bushels: Congress must legislate to move wheat and other commodities into regular marketing with price protection.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 55–56. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-8
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [conservation, space, school-aid]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On resources, schools and science: 633,000 park acres added, 35 wildlife refuges; over 50 reclamation projects, the Columbia River agreement with Canada, its treaty soon to the Senate; salt-water conversion cheaper; the National Defense Education Act a milestone, broad classroom aid proposed repeatedly; 91 percent of reservation children in school; NASA''s Tiros, Echo I and Van Allen findings, the space organization adequate with last year''s revisions; orbital flight and a moon landing of instruments ahead.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 56. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-9
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [civil-rights-the-executive]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On civil rights: the 1957 and 1960 Acts the first consequential ones in 85 years; a Civil Rights Division enforcing voting rights; equal job opportunity in federal and contractor employment; the Commission''s surveys; segregation ended in the armed forces, veterans'' hospitals, federal employment and the District. The work must go on, discrimination being morally wrong and its effect world-wide.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 56. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-10
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [health, social-security, cities-and-housing, immigration, veterans]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'On health, welfare, housing and immigration: medical research up fourfold since 1954; food additives proved safe; new care for the needy aged, a major expansion recommended; Social Security reaching 11 million more; over nine million houses built, urban renewal; over 32,000 Hungarian refugees taken in and Cubans being helped; immigration restrictions should be eased, the nation a haven for the oppressed; better veterans'' benefits and a $900 million hospital program.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 57. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-12.program-11
++      when: 'Jan. 12'
++      date: '1961-01-12'
++      thread: program
++      also: [berlin-and-vienna, laos, cuba, africa]
++      place: washington
++      part_of: cal.1961-01-12.program
++      c: 'The close: not all is well. The Communist threat to Berlin, an explosive Laos, the penetration of Cuba and the new African nations need delicate handling; at home, unemployment, steady growth, the balance of payments, farm surpluses, health and education. Abroad and at home, leaders should keep the nation strong and at peace.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 57. See [[cal.1961-01-12.program]].'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add-words:
++    id: cal.1961-01-12.program
++    after: 'The eight years reviewed.'
++    words: 'He thanks Congress and his administration and extends good wishes to the new President, whose proposals will follow; this time, he says, he lays out no course of his own.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 53'
++# PDF p. 30 (printed 58)
++- add:
++    entry:
++      id: cal.1960-12-02.transition-and-staff
++      when: 'Dec. 2'
++      date: '1960-12-02'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Gordon M. Tiffany as staff director of the Commission on Civil Rights, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Tiffany. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:tiffany-gordon-m, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-07.transition-and-staff
++      when: 'Dec. 7'
++      date: '1960-12-07'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of George Cochran Doub as Assistant Attorney General, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Doub. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:doub-george-cochran, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-13.transition-and-staff
++      when: 'Dec. 13'
++      date: '1960-12-13'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Amory Houghton as Ambassador to France, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Houghton. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:houghton-amory, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-19.transition-and-staff
++      when: 'Dec. 19'
++      date: '1960-12-19'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of James W. Barco as Deputy Representative to the United Nations, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Barco. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:barco-james-w, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-24.transition-and-staff
++      when: 'Dec. 24'
++      date: '1960-12-24'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Dempster McIntosh as Ambassador to Colombia, effective Dec. 31.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, McIntosh. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:mcintosh-dempster, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-28.transition-and-staff
++      when: 'Dec. 28'
++      date: '1960-12-28'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Lawrence E. Walsh as Deputy Attorney General, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Walsh. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:walsh-lawrence-e, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-29.transition-and-staff
++      when: 'Dec. 29'
++      date: '1960-12-29'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of T. Keith Glennan as Administrator of the National Aeronautics and Space Administration, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Glennan. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:glennan-thomas-k-jr, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-30.transition-and-staff-2
++      when: 'Dec. 30'
++      date: '1960-12-30'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignations, effective Jan. 20, of Sumner G. Whittier as Administrator of Veterans Affairs and Leo A. Hoegh as Director of the Office of Civil and Defense Mobilization.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Whittier, Hoegh. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:whittier-sumner-g, name:hoegh-leo-a, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-31.transition-and-staff
++      when: 'Dec. 31'
++      date: '1960-12-31'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of John Hay Whitney as Ambassador to Great Britain, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Whitney. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:whitney-john-h, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-01.transition-and-staff
++      when: 'Jan. 1'
++      date: '1961-01-01'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Arthur E. Summerfield as Postmaster General, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Summerfield. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:summerfield-arthur-e, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-02.transition-and-staff-2
++      when: 'Jan. 2'
++      date: '1961-01-02'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Frederick H. Mueller as Secretary of Commerce, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Mueller. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:mueller-frederick-h, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-03.transition-and-staff-2
++      when: 'Jan. 3'
++      date: '1961-01-03'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignations of George W. Beadle of the Science Advisory Committee and George M. Moore, Assistant Postmaster General, both effective Dec. 31, and, effective Jan. 20, of Vance Brand, Development Loan Fund; Bertha Adkins and Parke M. Banta, Under Secretary and General Counsel of Health, Education, and Welfare; Philip McCallum, Small Business Administration; and Perkins McGuire, Assistant Secretary of Defense.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Beadle, Moore, Brand, Adkins, Banta, McCallum, McGuire. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:george-w-beadle, name:moore-george-m, name:brand-vance, name:adkins-bertha-s, name:banta-parke-m, name:mccallum-philip, name:mcguire-e-perkins, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-04.transition-and-staff
++      when: 'Jan. 4'
++      date: '1961-01-04'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignations of Douglas Dillon as Under Secretary of State, effective Jan. 4, and Franklin Floete as Administrator of General Services, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Dillon, Floete. Check: the place.'
++      tags: [ok:name-untagged, name:eisenhower-dwight-d, name:dillon-c-douglas, name:floete-franklin-g, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-05.transition-and-staff
++      when: 'Jan. 5'
++      date: '1961-01-05'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignations, effective Jan. 20, of John A. McCone as chairman of the Atomic Energy Commission and Ezra Taft Benson as Secretary of Agriculture.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, McCone, Benson. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:mccone-john-a, name:benson-ezra-taft, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-06.transition-and-staff-2
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignations, effective Jan. 20, of George T. Moore, Assistant Secretary of Commerce; Philip A. Ray, Under Secretary of Commerce; John J. Allen Jr., Under Secretary of Commerce for Transportation; and Glenn L. Emmons, Commissioner of Indian Affairs.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Moore, Ray, Allen, Emmons. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:moore-george-t, name:ray-philip-a, name:allen-john-j-jr, name:emmons-glenn-l, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-08.transition-and-staff
++      when: 'Jan. 8'
++      date: '1961-01-08'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignation of Thomas S. Gates as Secretary of Defense, effective Jan. 20.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Gates. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:gates-thomas-s-jr, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-09.transition-and-staff-4
++      when: 'Jan. 9'
++      date: '1961-01-09'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower accepts the resignations, effective Jan. 20, of James P. Mitchell, Secretary of Labor; James C. Hagerty, White House Press Secretary; Eric H. Hagar, State Department Legal Adviser; Gerard C. Smith, Assistant Secretary of State for Policy Planning; and George B. Kistiakowsky, Special Assistant for Science and Technology.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Mitchell, Hagerty, Hagar, Smith, Kistiakowsky. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:mitchell-james-p, name:hagerty-james-c, name:eric-h-hagar, name:smith-gerard-c, name:kistiakowsky-george-b, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-02.transportation
++      when: 'Dec. 2'
++      date: '1960-12-02'
++      thread: transportation
++      place: washington
++      c: 'Eisenhower by executive order establishes the Interdepartmental Highway Safety Board.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-02.transition-and-staff-2
++      when: 'Dec. 2'
++      date: '1960-12-02'
++      thread: transition-and-staff
++      place: washington
++      c: 'Eisenhower by executive order authorizes the Secretary of State to make rules for the Foreign Service Retirement and Disability System.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-07.white-house
++      when: 'Dec. 7'
++      date: '1960-12-07'
++      thread: white-house
++      place: washington
++      c: 'Eisenhower by proclamation invites "all of the people of our country to take a direct and active part in the Centennial of the Civil War."'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-07.latin-america-2
++      when: 'Dec. 7'
++      date: '1960-12-07'
++      thread: latin-america
++      place: washington
++      c: 'Hagerty: the naval vessels and aircraft ordered Nov. 7 to patrol the Caribbean against "Communist directed" attacks, at Guatemala''s and Nicaragua''s request, are ordered back to normal operations, both countries saying the emergency has passed.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Hagerty. Check: the place.'
++      tags: [name:hagerty-james-c, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-14.australia-new-zealand
++      when: 'Dec. 14'
++      date: '1960-12-14'
++      thread: australia-new-zealand
++      place: washington
++      c: 'Eisenhower congratulates Prime Minister Holyoake of New Zealand on taking office Dec. 12 and reaffirms close cooperation.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Holyoake. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:holyoake-keith, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-20.white-house
++      when: 'Dec. 20'
++      date: '1960-12-20'
++      thread: white-house
++      place: washington
++      c: 'Eisenhower''s citation accompanies the National Security Medal to Robert Murphy, Under Secretary of State for Political Affairs.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Murphy. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:murphy-robert-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-20.white-house-2
++      when: 'Dec. 20'
++      date: '1960-12-20'
++      thread: white-house
++      place: washington
++      c: 'Eisenhower by letter authorizes Secretary of Commerce Mueller to take charge of the United States exhibit at the New York World''s Fair and to organize an advisory group.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Mueller. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:mueller-frederick-h, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-21.immigration
++      when: 'Dec. 21'
++      date: '1960-12-21'
++      thread: immigration
++      also: [africa]
++      place: washington
++      c: 'Eisenhower by proclamation sets an immigration quota of 100 for the newly independent Islamic Republic of Mauritania.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-21.white-house
++      when: 'Dec. 21'
++      date: '1960-12-21'
++      thread: white-house
++      place: washington
++      c: 'Eisenhower''s citation honors James Forbis Brownlee.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Brownlee. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:james-forbis-brownlee, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-22.latin-america-brazil
++      when: 'Dec. 22'
++      date: '1960-12-22'
++      thread: latin-america-brazil
++      place: washington
++      c: 'Eisenhower, by message to President Kubitschek, honors the Brazilians who died in the Second World War.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Kubitschek. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:kubitschek-juscelino, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-23.transportation
++      when: 'Dec. 23'
++      date: '1960-12-23'
++      thread: transportation
++      place: washington
++      c: 'Eisenhower by proclamation designates restricted waters under the Great Lakes Pilotage Act of 1960.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-23.white-house
++      when: 'Dec. 23'
++      date: '1960-12-23'
++      thread: white-house
++      place: washington
++      c: 'Eisenhower speaks at the lighting of the National Christmas Tree.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1960-12-24.latin-america-panama
++      when: 'Dec. 24'
++      date: '1960-12-24'
++      thread: latin-america-panama
++      place: washington
++      c: 'Eisenhower tells Secretary of the Army Brucker that the Panama Canal Company''s board should end the commercial operations of the Panama Line by Feb. 10.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Brucker. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:brucker-wilber-m, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-01.space
++      when: 'Jan. 1'
++      date: '1961-01-01'
++      thread: space
++      place: washington
++      c: 'The White House: Eisenhower has directed NASA to lead the Executive Branch in developing communications satellites for commercial civil needs.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-03.white-house
++      when: 'Jan. 3'
++      date: '1961-01-03'
++      thread: white-house
++      place: washington
++      c: 'The White House announces the President''s Award for Distinguished Federal Civilian Service for Bert B. Barnes (Post Office), Wilbur S. Hinman Jr. (Diamond Ordnance Fuze Laboratories), Frederick J. Lawton (Civil Service Commission), Richard E. McArdle (Forest Service) and William R. McCauley (Employees'' Compensation).'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Barnes, Hinman, Lawton, McArdle, McCauley. Check: the place.'
++      tags: [name:barnes-bert-b, name:wilbur-s-hinman-jr, name:lawton-frederick-j, name:mcardle-richard-e, name:william-r-mccauley, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-04.malaya
++      when: 'Jan. 4'
++      date: '1961-01-04'
++      thread: malaya
++      place: washington
++      c: 'Eisenhower congratulates Tuanku Syed Putra on his installation as head of state of the Federation of Malaya and reaffirms friendship.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Putra. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:tuanku-syed-putra, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-05.white-house
++      when: 'Jan. 5'
++      date: '1961-01-05'
++      thread: white-house
++      place: washington
++      c: 'A White House statement marks the opening of the Civil War Centennial on Jan. 8.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-06.foreign-aid
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: foreign-aid
++      also: [farm]
++      place: washington
++      c: 'Eisenhower by executive order provides for the administration of the Agricultural Trade Development and Assistance Act of 1954, as amended.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower. Check: the place.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-06.republican-party-4
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: republican-party
++      place: washington
++      c: 'Eisenhower speaks at a Republican National Committee luncheon in Washington.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower.'
++      tags: [name:eisenhower-dwight-d, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-06.white-house
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: white-house
++      place: washington
++      c: 'Eisenhower, by letter to Alan T. Waterman, Director of the National Science Foundation, pays tribute to "the effective job" of the Foundation.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Waterman. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:waterman-alan-t, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-06.civil-rights-the-executive
++      when: 'Jan. 6'
++      date: '1961-01-06'
++      thread: civil-rights-the-executive
++      place: washington
++      c: 'Eisenhower writes to Archibald J. Carey, chairman of the Committee on Government Employment Policy, his appreciation and admiration for a committee report.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Carey. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:archibald-j-carey, ok:fields-place]
++- add:
++    entry:
++      id: cal.1961-01-07.defense
++      when: 'Jan. 7'
++      date: '1961-01-07'
++      thread: defense
++      c: 'Eisenhower speaks at troop review ceremonies at Fort Gordon, Ga.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower.'
++      tags: [name:eisenhower-dwight-d, state:ga]
++- add:
++    entry:
++      id: cal.1961-01-09.turkey
++      when: 'Jan. 9'
++      date: '1961-01-09'
++      thread: turkey
++      place: washington
++      c: 'Eisenhower sends Cemal Gursel, chief of state, a message on the opening of the Turkish Constituent Assembly.'
++      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Gursel. Check: the place.'
++      tags: [name:eisenhower-dwight-d, name:gursel-cemal, ok:fields-place]
++- cite:
++    id: cal.1960-12-09.cuba
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++- cite:
++    id: cal.1960-12-16.cuba
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++- cite:
++    id: cal.1960-12-22.railroads
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++- cite:
++    id: cal.1960-12-28.trade
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++- cite:
++    id: cal.1961-01-04.cuba-2
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++- add-words:
++    id: cal.1960-12-24.oil
++    after: end
++    words: 'A White House statement: the mandatory crude import program is amended to have the Secretary of the Interior make corrective adjustments.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++- cite:
++    id: cal.1960-12-24.oil
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 58'
++    on: date
++# PDF p. 31 (printed 59)
++- cite:
++    id: cal.1961-01-11.rules
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 59 (the roll call, 50–46)'
++- check:
++    id: cal.1961-01-11.rules
++    text: 'Check: CQ, 59, dates the roll call Jan. 11, 1960; 1961 is meant.'
++# PDF p. 32 (printed iv)
++- add-words:
++    id: cal.1961-01-12.program
++    after: end
++    words: 'CQ: the second time in the eight years he does not deliver it in person, as in 1956 after his heart attack.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, iv'
++- add-words:
++    id: cal.1961-01-11.rules
++    after: end
++    words: 'CQ: the liberals freely predict that no reform is likely under Johnson; the fight to change the House Rules Committee remains at a standstill.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, iv'
++# PDF p. 22 (printed 50), earlier units recalled
++- add-words:
++    id: cal.1960-02-02.antisubversion-2
++    after: end
++    words: 'CQ: the Senate did not act on it in 1960.'
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 50'
++- cite:
++    id: cal.1960-02-20.antisubversion-3
++    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 50 (the Order and *Greene*)'
+diff --git a/inbox/new-entries.tsv b/inbox/new-entries.tsv
+index 7e5dd0ea3..8f054abb0 100644
+--- a/inbox/new-entries.tsv
++++ b/inbox/new-entries.tsv
+@@ -4922,3 +4922,120 @@
+ 1966-08-31	united-nations	cal.1966-08-31.united-nations-6	Same paper: Palestine refugees and Korea will bring heat and little progress; ch	frus-1966-08-5-sonnet
+ 1966-07-17	vietnam-diplomacy	cal.1966-07-17.vietnam-diplomacy-4	Khanh Y Bit Montagnards conciliation terms oath	frus-1966-07-4-sonnet
+ 1966-07-19	soviet-union	cal.1966-07-19.soviet-union-4	State harder course Bator doubts lunch questions	frus-1966-07-4-sonnet
++1961-01-10	rules	cal.1961-01-10.rules	Mansfield moves to refer rules changes to committee	cq-1961-01-13-a-sonnet
++1961-01-11	rules	cal.1961-01-11.rules-2	Rayburn news conference: Rules Committee 12 to 15; Smith opposes packing	cq-1961-01-13-a-sonnet
++1961-01-12	congress	cal.1961-01-12.congress	Bills received Jan. 3-12: House 3,013, Senate 440	cq-1961-01-13-a-sonnet
++1961-01-12	congress	cal.1961-01-12.congress-2	Senate bills with blocs of cosponsors Jan. 3-12	cq-1961-01-13-a-sonnet
++1961-01-12	congress	cal.1961-01-12.congress-3	House bill categories Jan. 3-12	cq-1961-01-13-a-sonnet
++1961-01-09	court	cal.1961-01-09.court	Mississippi Valley (Dixon-Yates) ruling 6-3	cq-1961-01-13-b-sonnet
++1961-01-09	court	cal.1961-01-09.court-2	NLRB must decide jurisdictional dispute ruling	cq-1961-01-13-b-sonnet
++1961-01-09	desegregation-schools	cal.1961-01-09.desegregation-schools	Supreme Court refuses Delaware grade-a-year plan review	cq-1961-01-13-b-sonnet
++1961-01-05	farm	cal.1961-01-05.farm	Kennedy meets farm organization leaders in New York	cq-1961-01-13-b-sonnet
++1960-11-18	lobbying	cal.1960-11-18.lobbying	ABA registers Collins	cq-1961-01-13-b-sonnet
++1961-01-04	lobbying	cal.1961-01-04.lobbying	Hotel and short line railroad registrations	cq-1961-01-13-b-sonnet
++1960-09-08	lobbying	cal.1960-09-08.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-09-14	lobbying	cal.1960-09-14.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-09-26	lobbying	cal.1960-09-26.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-10-11	lobbying	cal.1960-10-11.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-10-12	lobbying	cal.1960-10-12.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-10-14	lobbying	cal.1960-10-14.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-10-24	lobbying	cal.1960-10-24.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11-02	lobbying	cal.1960-11-02.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11-08	lobbying	cal.1960-11-08.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11-17	lobbying	cal.1960-11-17.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11-23	lobbying	cal.1960-11-23.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11-28	lobbying	cal.1960-11-28.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-12-19	lobbying	cal.1960-12-19.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-12-22	lobbying	cal.1960-12-22.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-03	lobbying	cal.1961-01-03.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-05	lobbying	cal.1961-01-05.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-10	lobbying	cal.1961-01-10.lobbying	lobbying registrations CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11-24	antisubversion	cal.1960-11-24.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-11	antisubversion	cal.1960-11.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-12	antisubversion	cal.1960-12.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-12-30	antisubversion	cal.1960-12-30.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-12-31	antisubversion	cal.1960-12-31.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-02	antisubversion	cal.1961-01-02.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-05	antisubversion	cal.1961-01-05.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-06	antisubversion	cal.1961-01-06.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-07	antisubversion	cal.1961-01-07.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-13	antisubversion	cal.1961-01-13.antisubversion	HUAC debate, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-02	antisubversion	cal.1961-01-02.antisubversion-2	HUAC report/petition, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-02	antisubversion	cal.1961-01-02.antisubversion-3	HUAC report/petition, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1961-01-02	antisubversion	cal.1961-01-02.antisubversion-4	HUAC report/petition, CQ Jan 13 1961	cq-1961-01-13-b-sonnet
++1960-09-14	defense	cal.1960-09-14.defense-3	Kennedy, by CQs list, at New York: a continuous airborne alert, Hound	cq-1961-01-13-a-sonnet
++1960-10-24	immigration	cal.1960-10-24.immigration	Kennedy, as the New York Times quotes him: the country should look b	cq-1961-01-13-a-sonnet
++1960-10-09	farm	cal.1960-10-09.farm	Kennedys pamphlet Agricultural Policy for the New Frontier: a yearl	cq-1961-01-13-a-sonnet
++1960-10-10	economy	cal.1960-10-10.economy-2	Kennedy, in a statement: small business should get more of the new tec	cq-1961-01-13-a-sonnet
++1960-09-09	states-and-cities	cal.1960-09-09.states-and-cities	Kennedy to W. John Kenny, chairman of the District Democratic Central	cq-1961-01-13-a-sonnet
++1960-10-07	latin-america	cal.1960-10-07.latin-america-6	Kennedy, in Vision: the Americas should consider a consultative syst	cq-1961-01-13-a-sonnet
++1961-01-13	transition-and-staff	cal.1961-01-13.transition-and-staff-2	CQ lists 220 policy statements Kennedy made from his acceptance speech	cq-1961-01-13-a-sonnet
++1960-12-17	medicare	cal.1960-12-17.medicare	Wilbur J. Cohen, the President-elects task force head on care for the	cq-1961-01-13-a-sonnet
++1961-01-04	medicare	cal.1961-01-04.medicare	Cohen announces he will not attend the Conference on Aging and makes h	cq-1961-01-13-a-sonnet
++1961-01-09	medicare	cal.1961-01-09.medicare-2	The White House Conference on Aging opens, 2,600 delegates. Eisenhower	cq-1961-01-13-a-sonnet
++1961-01-10	medicare	cal.1961-01-10.medicare	The seven work groups of the conferences Income Maintenance Section,	cq-1961-01-13-a-sonnet
++1961-01-11	medicare	cal.1961-01-11.medicare	The Income Maintenance Section, chaired by Schottland, accepts the wor	cq-1961-01-13-a-sonnet
++1961-01-09	economy	cal.1961-01-09.economy	Surreys task force gives the President-elect its report Tax Policy f	cq-1961-01-13-a-sonnet
++1961-01-05	economy	cal.1961-01-05.economy-2	Commerce releases family income figures: up 78.3 percent from 1947 to	cq-1961-01-13-a-sonnet
++1960-12-02	school-aid	cal.1960-12-02.school-aid	The Internal Revenue Service rules (Ruling 60-370) on the tax treatmen	cq-1961-01-13-a-sonnet
++1961-01-10	congress	cal.1961-01-10.congress-2	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-11	congress	cal.1961-01-11.congress	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-11	congress	cal.1961-01-11.congress-2	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-11	congress	cal.1961-01-11.congress-3	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-11	congress	cal.1961-01-11.congress-4	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-06	republican-party	cal.1961-01-06.republican-party-2	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-06	republican-party	cal.1961-01-06.republican-party-3	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-07	republican-party	cal.1961-01-07.republican-party	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-07	republican-party	cal.1961-01-07.republican-party-2	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-09	electoral-college	cal.1961-01-09.electoral-college	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-06	press-and-broadcasting	cal.1961-01-06.press-and-broadcasting	CQ Jan 13 1961 pp.51-52	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-2	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-3	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-4	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-5	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-6	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-7	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-8	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-9	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-10	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1961-01-12	program	cal.1961-01-12.program-11	State of the Union part, CQ	cq-1961-01-13-b-sonnet
++1960-12-02	transition-and-staff	cal.1960-12-02.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-07	transition-and-staff	cal.1960-12-07.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-13	transition-and-staff	cal.1960-12-13.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-19	transition-and-staff	cal.1960-12-19.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-24	transition-and-staff	cal.1960-12-24.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-28	transition-and-staff	cal.1960-12-28.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-29	transition-and-staff	cal.1960-12-29.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-30	transition-and-staff	cal.1960-12-30.transition-and-staff-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-31	transition-and-staff	cal.1960-12-31.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-01	transition-and-staff	cal.1961-01-01.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-02	transition-and-staff	cal.1961-01-02.transition-and-staff-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-03	transition-and-staff	cal.1961-01-03.transition-and-staff-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-04	transition-and-staff	cal.1961-01-04.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-05	transition-and-staff	cal.1961-01-05.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-06	transition-and-staff	cal.1961-01-06.transition-and-staff-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-08	transition-and-staff	cal.1961-01-08.transition-and-staff	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-09	transition-and-staff	cal.1961-01-09.transition-and-staff-4	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-02	transportation	cal.1960-12-02.transportation	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-02	transition-and-staff	cal.1960-12-02.transition-and-staff-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-07	white-house	cal.1960-12-07.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-07	latin-america	cal.1960-12-07.latin-america-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-14	australia-new-zealand	cal.1960-12-14.australia-new-zealand	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-20	white-house	cal.1960-12-20.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-20	white-house	cal.1960-12-20.white-house-2	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-21	immigration	cal.1960-12-21.immigration	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-21	white-house	cal.1960-12-21.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-22	latin-america-brazil	cal.1960-12-22.latin-america-brazil	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-23	transportation	cal.1960-12-23.transportation	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-23	white-house	cal.1960-12-23.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1960-12-24	latin-america-panama	cal.1960-12-24.latin-america-panama	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-01	space	cal.1961-01-01.space	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-03	white-house	cal.1961-01-03.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-04	malaya	cal.1961-01-04.malaya	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-05	white-house	cal.1961-01-05.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-06	foreign-aid	cal.1961-01-06.foreign-aid	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-06	republican-party	cal.1961-01-06.republican-party-4	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-06	white-house	cal.1961-01-06.white-house	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-06	civil-rights-the-executive	cal.1961-01-06.civil-rights-the-executive	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-07	defense	cal.1961-01-07.defense	CQ Other Statements	cq-1961-01-13-b-sonnet
++1961-01-09	turkey	cal.1961-01-09.turkey	CQ Other Statements	cq-1961-01-13-b-sonnet
+diff --git a/notes/book-checks/cq-weekly-report-cq-1961-01-13-a-sonnet.md b/notes/book-checks/cq-weekly-report-cq-1961-01-13-a-sonnet.md
+new file mode 100644
+index 000000000..8dcaa1f3e
+--- /dev/null
++++ b/notes/book-checks/cq-weekly-report-cq-1961-01-13-a-sonnet.md
+@@ -0,0 +1,43 @@
++# CQ Weekly Report, Jan. 13, 1961: reader cq-1961-01-13-a-sonnet
++
++Copy: /tmp/claude-0/s/923566633485/scratchpad/cq/ocr/1961-01-13/copy.pdf (with text.txt). Offset: PDF p. 2 prints ii; PDF p. 3 prints 31 (printed = PDF + 28 from p. 3). Patch: inbox/2026-12-23-cq-1961-01-13-a-sonnet.yaml.
++
++## State
++
++PDF pp. 2-17 (ii, 31-45) read and written. For pp. 32-42 each page image was opened and its declarations listed by page; the ops were then written speech by speech, a speech often running over a page.
++
++## Page by page
++
++- ii: three report entries (bill counts; Senate bills with blocs of sponsors; House categories); cite and Check on cal.1961-01-04.jobs-and-wages (S. 1).
++- 31: cal.1961-01.rules-2 dated Jan. 3 and expanded; new cal.1961-01-10.rules and cal.1961-01-11.rules-2; adds to cal.1961-01-11.rules and cal.1961-01-12.program. Check: CQ prints "Republicans 18-55".
++- 32-33: the list entry (cal.1961-01-13.transition-and-staff-2); declarations 1-19 to their days; new cal.1960-09-14.defense-3 and cal.1960-10-24.immigration. Check: the Sept. 14 words stand in APP's Miami Beach advance text of Oct. 18.
++- 34-37: declarations 20-97 added or cited at their entries; new cal.1960-10-07.latin-america-6 (the box on p. 35, not a numbered declaration).
++- 38-41: declarations 98-204 likewise; new cal.1960-10-09.farm (pamphlet) and cal.1960-10-10.economy-2.
++- 42: declarations 205-220; new cal.1960-09-09.states-and-cities; adds to cal.1961-01-09.transition-and-staff (Massachusetts speech); new cal.1961-01-05.economy-2 (family income).
++- 43: cal.1961-01-09.medicare given its days and recommendations (its Check settled); new entries Dec. 17, Jan. 4, 9, 10, 11.
++- 44: adds to cal.1961-01-05.economy (Samuelson report); new cal.1961-01-09.economy (Surrey task force).
++- 45: cite and adds on cal.1961-01.school-aid; new cal.1960-12-02.school-aid (the Internal Revenue ruling).
++
++No "follows:" links: CQ shows no order within a day between entries.
++
++## The 220 declarations
++
++209 at entries the calendar already had (a cite, the promise added where the entry lacked it). 11 at new entries: 10, 11, 12 (cal.1960-09-14.defense-3); 17 (cal.1960-10-24.immigration); 117, 118, 121, 122, 123 (cal.1960-10-09.farm); 184 (cal.1960-10-10.economy-2); 220 (cal.1960-09-09.states-and-cities). The priorities and committees boxes repeat numbered declarations.
++
++## Cites already made (C29)
++
++./bib works show w.cq-weekly-report showed no cite of the Jan. 13, 1961 issue before this patch.
++
++## Passed over
++
++Made by setting each page beside the lines written from it.
++
++| page | date | unit | ground |
++|---|---|---|---|
++| 43 | 1939-59, 1953-58, 1956-57 | former offices of Kean, Folsom and Larson, given to identify them | outside the span (C3) |
++| 45 | 1958 | the scholarship program struck from the bill that became the National Defense Education Act | outside the span (C3) |
++
++## Leads
++
++- To check: *Vision*, Oct. 7, 1960, and *New York Times*, Oct. 24, 1960 (cal.1960-10-07.latin-america-6, cal.1960-10-24.immigration): quoted by CQ, not read.
++- Roll call on Mansfield's motion, Jan. 11 (cal.1961-01-11.rules): chart at p. 59, outside this reader's pages.
+diff --git a/notes/book-checks/cq-weekly-report-cq-1961-01-13-b-sonnet.md b/notes/book-checks/cq-weekly-report-cq-1961-01-13-b-sonnet.md
+new file mode 100644
+index 000000000..b5f034ff7
+--- /dev/null
++++ b/notes/book-checks/cq-weekly-report-cq-1961-01-13-b-sonnet.md
+@@ -0,0 +1,47 @@
++# *CQ Weekly Report*, Jan. 13, 1961 (reader cq-1961-01-13-b-sonnet)
++
++Copy: `scratchpad/cq/ocr/1961-01-13/copy.pdf` (scan). Offset: PDF page + 28 = printed page (PDF 18 = p. 46) to p. 59 (PDF 31); PDF 32 is page iv, PDF 33 is blank. All of PDF 18-33 read on the page image.
++
++## Cites held up (C29)
++
++The calendar made no cite to this issue on these pages before this run (the other reader's patch cites p. 31).
++
++## Errors in CQ
++
++- p. 48 footer prints "Jan. 13, 1960".
++- p. 59 dates the Rule 22 roll call Jan. 11, 1960 (Check on cal.1961-01-11.rules).
++- p. 46 says nine farm organizations and names eleven.
++- p. 46-48: 26 registrations said to be made public; 28 registrants are printed.
++- p. iv says the message warned that the Communist menace abroad left "little room for complacency"; the text (p. 55) says it of the economy. The calendar line follows the text.
++
++## Page by page (the check of lines against the image)
++
++- p. 46: Mississippi Valley, NLRB, Delaware, farm meeting, three registrations. Added West Memphis to the ruling.
++- pp. 47-48: registrations by filing day; earlier 1960 registrations recalled in the lines; cites on cal.1960-01-04.lobby-9 and cal.1960-01-15.congress-4.
++- pp. 49-50: the Un-American Activities debate and reports, one add-words on the Jan. 2 picket; apostrophes restored in several lines; cites on the 1960 House bill and Executive Order 10865.
++- p. 51: Steering Committee, S. Res. 29, switches and freshmen, Clark, Williams; add-words on the Jan. 10 conference.
++- p. 52: Republican National Committee (added Morton's seat), electoral count words, Mansfield's three measures, Magnuson.
++- pp. 53-57: State of the Union, ten parts.
++- p. 58: Other Statements; the petroleum proclamation was already in (cal.1960-12-24.oil), its duplicate dropped.
++- p. 59 and iv: the roll call cite; add-words from the summary.
++
++## Passed over (C31)
++
++List made page by page from the images; every unit of the span is told. What follows is outside the span.
++
++- p. 46: 1954 Dixon-Yates contract, 1955 cancellation, 1957 claims on the CBS lighting job: outside the span (1954-57).
++- pp. 47-48: earlier registrations in the 1947-1959 Almanacs: outside the span.
++- p. 49: Roosevelt's 1959 resolution H. Res. 63, Walter's chairmanship since 1955: outside the span (the second is a standing term).
++- p. 50: the 1956 Cole, 1957 Yates and 1959 Greene rulings, the 1959 House passport and Smith Act bills and security bills: outside the span (1956-59).
++- p. 52: the 1861 declaration of Lincoln's election and the 1940s Mackinac Island conference: outside the span.
++
++## Leads
++
++- The Mississippi Valley opinion (364 U.S. 520, from memory, not checked) and the Radio Engineers opinion: primary records not read; cal.1961-01-09.court and court-2.
++- The Public Papers for the Other Statements of p. 58 (not read); the entries cite CQ alone.
++- Fort Gordon, Ga., is not in the gazetteer: cal.1961-01-07.defense has no place.
++- p. 59 (PDF 31): Senate roll call on Rule 22, Member by Member, a table for the scores agent.
++
++## Rows added to sources/people.yaml
++
++henry-casso, paul-g-collins, drew-martin, d-l-manion, george-r-frankovich, richard-l-shook, myron-g-ehrlich, marjory-hendricks, barbara-roads, florence-broadwell, ralph-d-pittman, john-d-fagan, frank-b-hand-jr, luther-c-steward, i-irving-davidson, a-wesley-barthelems, mary-omen, jerome-j-madigan, harlan-v-hadley, william-j-mcsorley-jr, richard-j-riddick, paul-d-lagomarcino, james-g-donovan, william-r-veal, john-m-sprague, paul-jacobs, theodore-s-ryan, harley-b-markham, ione-f-harrington, george-w-beadle, eric-h-hagar, james-forbis-brownlee, william-r-mccauley, wilbur-s-hinman-jr, archibald-j-carey, tuanku-syed-putra.
+diff --git a/notes/guide/cq-weekly.md b/notes/guide/cq-weekly.md
+new file mode 100644
+index 000000000..9a3ccc9a7
+--- /dev/null
++++ b/notes/guide/cq-weekly.md
+@@ -0,0 +1,43 @@
++# CQ Weekly Report: what becomes a table, what becomes entries
++
++Every assignment for an issue of *CQ Weekly Report* names this guide. It says in what form *CQ*'s standing features are set out. It adds no limit and no ground for passing over: what is told is in `rules/content.md` alone, and the rest of an issue is read as any other source. The owner's words are in `rules/owner-words/2026-12.md` (Dec. 23, 2026, the entries on *CQ*).
++
++## Tables
++
++A table stands beneath one calendar entry, on the issue's date, whose line says what the feature is and gives its totals. Its rows are kept in a data file of their own, not in the line. What each table looks like is settled in the code that draws it (the STYLE notes at the head of the file); a reader writes only the data. Copy the figures, dates and columns as *CQ* prints them, from the page image, in *CQ*'s order; leave a blank blank. Where *CQ* errs, keep its figure in the row and say in the file's `note` what is right, and by what source.
++
++- **Members' scores** (presidential support, party unity, Conservative Coalition, participation, and the like): `congress/scores/<key>.yaml`, the entry tagged `scores:<key>`; `tools/bib/scores.py`.
++- **Members' religion**: `congress/religion-<year>.yaml`; `tools/bib/religion.py` and `congress-opening.md`.
++- **The legislative box score** ("Congressional Boxscore: Major Legislation"): `congress/boxscores/<date>.yaml`, the entry tagged `boxscore:<date>` (the code that draws it waits on the owner's word on the mock-up of Dec. 23, 2026; the data files can be written before it). One table for each box score printed, a row a bill, shown open, never folded. The entry's line keeps the date, the party totals and vacancies, how many bills there are and how many are law, signed or vetoed, and what has changed since the last box score.
++- **A President's requests** ("Boxscore" of what was asked and approved): the same directory and tag, one row a subject, its columns *CQ*'s own.
++
++A table does not stand in for entries. Each dated step in a box score (reported, passed, signed, vetoed) is a unit of its own day: find its entry, or make it (C7). Its row then names that entry, and the table links to it.
++
++```yaml
++congress: 86
++date: '1960-07-01'                  # as of
++card: w.cq-weekly-report
++issue: '1960-07-01'
++page: ii
++parties: {Senate: [65, 35, 0], House: [280, 152, 5]}      # Democrats, Republicans, vacant
++rows:
++  - name: Depressed areas           # CQ's name for the bill, its abbreviations written out
++    bills: [S. 722]
++    house: [{what: Reported, date: '1959-05-14'}, {what: Passed, date: '1960-05-04', entry: cal.1960-05-04.jobs-and-wages}]
++    senate: [{what: Reported, date: '1959-03-18'}, {what: Passed, date: '1959-03-23'}]
++    status: {what: Vetoed, date: '1960-05-13', entry: cal.1960-05-13.jobs-and-wages}
++  - name: Postal rate increase
++    bills: [S. 3192, H.R. 11140]
++    house: [{what: Hearings completed}]
++note: 'CQ dates the veto of the pay raise June 29; the message is of June 30.'
++```
++
++## Entries
++
++- **Race previews and forecasts** (the candidates in each State, the ratings of each race): a parent entry for each State, and a subentry (`part_of:`) for each race in it, Senate, Governor, each House district. The parent states what is true of the State as a whole; the race's candidates, *CQ*'s account of them and its rating go in the subentry. Not a table. How parents and subentries are written: `entries.md`, "Standing conditions and subentries".
++- **Tables whose matter has a home already** (roll calls, committees, appropriations, primaries, returns): `committees.md`, `rosters-elections.md`, `budgets-bills.md`, `primaries.md`, `elections.md`, `governors.md` say where it goes.
++- Any other long table: set it out in entries, and say in the report that it might make a table.
++
++## Citing
++
++Give the page as printed. The box score is often on the inside of the front cover, which has no number of its own: the contents list calls it "ii", and so do we ("July 1, 1960, ii"), never the number before the issue's first page.
+diff --git a/sources/people.yaml b/sources/people.yaml
+index 1ff42c25a..30c35bc4b 100644
+--- a/sources/people.yaml
++++ b/sources/people.yaml
+@@ -7209,3 +7209,47 @@ pham-phu-quoc: {name: Phạm Phú Quốc, polity: rvn}
+ phoui-souvannavong: {name: Phoui Souvannavong, polity: la}
+ emily-sears-lodge: {name: Emily Sears Lodge, polity: us}
+ martin-van-buren: {name: Martin Van Buren, polity: us}
++henry-casso: {name: Henry Casso, polity: us}
++paul-g-collins: {name: Paul G. Collins, polity: us}
++drew-martin: {name: Drew Martin, polity: us}
++d-l-manion: {name: D. L. Manion, polity: us}
++george-r-frankovich: {name: George R. Frankovich, polity: us}
++richard-l-shook: {name: Richard L. Shook, polity: us}
++myron-g-ehrlich: {name: Myron G. Ehrlich, polity: us}
++marjory-hendricks: {name: Marjory Hendricks, polity: us}
++barbara-roads: {name: Barbara Roads, polity: us}
++florence-broadwell: {name: Florence Broadwell, polity: us}
++ralph-d-pittman: {name: Ralph D. Pittman, polity: us}
++john-d-fagan: {name: John D. Fagan, polity: us}
++frank-b-hand-jr: {name: Frank B. Hand Jr., polity: us}
++luther-c-steward: {name: Luther C. Steward, polity: us}
++i-irving-davidson: {name: I. Irving Davidson, polity: us}
++a-wesley-barthelems: {name: A. Wesley Barthelems, polity: us}
++mary-omen: {name: Mary Omen, polity: us}
++jerome-j-madigan: {name: Jerome J. Madigan, polity: us}
++harlan-v-hadley: {name: Harlan V. Hadley, polity: us}
++william-j-mcsorley-jr: {name: William J. McSorley Jr., polity: us}
++richard-j-riddick: {name: Richard J. Riddick, polity: us}
++paul-d-lagomarcino: {name: Paul D. Lagomarcino, polity: us}
++james-g-donovan: {name: James G. Donovan, polity: us}
++william-r-veal: {name: William R. Veal, polity: us}
++john-m-sprague: {name: John M. Sprague, polity: us}
++paul-jacobs: {name: Paul Jacobs, polity: us}
++e-vincent-askey: {name: E. Vincent Askey, polity: us}
++j-lafe-ludwig: {name: J. Lafe Ludwig, polity: us}
++robert-w-kean: {name: Robert W. Kean, polity: us}
++leonard-w-larson: {name: Leonard W. Larson, polity: us}
++frederick-hovde: {name: Frederick Hovde, polity: us}
++alvin-eurich: {name: Alvin Eurich, polity: us}
++russell-thackrey: {name: Russell Thackrey, polity: us}
++w-john-kenny: {name: W. John Kenny, polity: us}
++theodore-s-ryan: {name: Theodore S. Ryan, polity: us}
++harley-b-markham: {name: Harley B. Markham, polity: us}
++ione-f-harrington: {name: Ione F. Harrington, polity: us}
++george-w-beadle: {name: George W. Beadle, polity: us}
++eric-h-hagar: {name: Eric H. Hagar, polity: us}
++james-forbis-brownlee: {name: James Forbis Brownlee, polity: us}
++william-r-mccauley: {name: William R. McCauley, polity: us}
++wilbur-s-hinman-jr: {name: Wilbur S. Hinman Jr., polity: us}
++archibald-j-carey: {name: Archibald J. Carey, polity: us}
++tuanku-syed-putra: {name: Tuanku Syed Putra, polity: my}
