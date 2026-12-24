@@ -6835,3 +6835,30 @@ Each awaits a source that gives its time; the book gives none.
 - Kulikov (p. 335) is taken as I. I. Kulikov from the volume's index; in that company V. G. Kulikov might be expected.
 - The original of the log, a working journal: RGANI f. 80, op. 1, d. 339, ll. 1-185 (II, 381).
 - Records of talks the log only times: Bashev (July 25), Hoffmann (Nov. 27), the East German delegation (Dec. 2), Pak Song-chol (Dec. 9), Sadat (Dec. 10), Lê Duẩn (Dec. 30), Sunay (Nov. 20).
+## FRUS documents of Aug. 16-22, 1961 (`notes/frus-reading/1961-08-6.tsv`; frus-1961-08-6-sonnet, merged Dec. 2026; notes/book-checks/frus-1961-08-6-sonnet.md)
+- Dean's memorandum of Aug. 4 (FRUS 1961-63, VII, doc. 56 n.2) and Seaborg's of Aug. 23 (n.8), in the Supplement: cal.1961-08-17.testing-14, cal.1961-08-18.testing.
+- *Declassified Documents*, 1979, 44 A (Robert Kennedy's memorandum of Aug. 17), 1981, 407 A (the Eisenhower briefing), 1986, 1867 (the tripartite statement): cal.1961-08-17.berlin-and-vienna-39, cal.1961-08-20.berlin-and-vienna-2.
+- Taylor's oral history, Kennedy Library (XIV, doc. 118 n.2): cal.1961-08-17.berlin-and-vienna-2.
+- XXIV, doc. 159 n.6 and Rostow's earlier memorandum on Thai border control (XXIV, doc. 163 n.1).
+- *Documents on Disarmament, 1961*, 292-302 (Dean at Geneva, Aug. 28): cal.1961-08-28.testing-2.
+- XX, doc. 97: telegram 253 is printed as to "Laos"; Lagos is read, to be checked against the file (cal.1961-08-17.congo-7).
+## FRUS documents of Aug. 22-25, 1961 (`notes/frus-reading/1961-08-7.tsv`; frus-1961-08-7-sonnet, merged Dec. 2026; notes/book-checks/frus-1961-08-7-sonnet.md)
+### Foreign
+- XXV, doc. 180: the Security Council meeting on membership expected about Aug. 28 is to be looked for (cal.1961-08-24.taiwan-5).
+- XXIII, doc. 183 has B. G. Dexter of the Australian Embassy; the FRUS name lists offer another Dexter.
+### National
+- XII, doc. 320 names Barnes of the CIA with part of the line not declassified; left untagged (cal.1961-08-28.latin-america).
+- XXIV, doc. 167 puts the Southeast Asia Task Force of Aug. 23 in the evening, doc. 165 at 5:30 (cal.1961-08-23.laos-7, "Check").
+## FRUS documents of Aug. 25-29, 1961 (`notes/frus-reading/1961-08-8.tsv`; frus-1961-08-8-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-8-sonnet.md)
+### Foreign
+- Wilhelm Grewe, *Rückblenden*, 494-495, on the Aug. 26 talk with Rusk (not held): cal.1961-08-26.berlin-and-vienna-29.
+- Conor Cruise O'Brien, *To Katanga and Back*, 214-215 (not held): cal.1961-08-26.congo.
+- *Declassified Documents*, 1986, 912, prints part of Kennedy's memorandum of Aug. 28: cal.1961-08-28.berlin-and-vienna-14.
+### National
+- Who "Harry" is in the Ball-McConaughy telephone talk on Indonesian oil and the road (FRUS 1961-63, XXIII, doc. 184; cal.1961-08-25.indonesia-2).
+- The State meeting of Thursday, Aug. 24, and the Steeves Plan draft behind the Southeast Asia talk (FRUS 1961-63, XXIV, doc. 168; cal.1961-08-25.laos-2): see docs. 165 and 167.
+## FRUS of Aug. 29-31, 1961 (frus-1961-08-9, merged Dec. 24, 2026)
+- `cal.1961-08-30.testing-6`: the day Washington recalled Arthur Dean from Geneva; Popović's remark gives only "by Aug. 31". Look in the Geneva delegation's telegrams, Central Files 397.5611-GE.
+- `cal.1961.vietnam-force-levels-3`: what Nolting means by the "CF agreement last spring"; look in FRUS I for April-June 1961.
+- `cal.1961-07-28.testing-13`: India's memorandum of July 28 itself; only the sentences quoted by the FRUS volume were read.
+- `cal.1961-08-30.berlin-and-vienna-20`: Grewe's own account, *Rückblenden*, 496, not reached.
