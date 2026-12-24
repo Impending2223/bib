@@ -4988,3 +4988,9 @@ Undated in the book, for another source:
 - FRUS 1961-63, XV, pp. 161-172 (Rusk and Dobrynin, May 30); XIII, pp. 708-718, and DDF 1962, I, pp. 542-544 and 581-584 (Rusk and Alphand).
 - *Bulletin of the EEC* 8/1962, pp. 15-17 (the ministerial meetings on Denmark and Norway; cal.1962-06-19.european-community-3, cal.1962-07-04.european-community-3).
 - *Kabinettsprotokolle* 1962, pp. 277-278 (the Cabinet of May 30 on East Germany's credit wishes; cal.1962-05-30.east-germany-3).
+
+## DDF 1962, I, nos. 166-195 in part (ddf-1962-1-r15, merged Dec. 24, 2026)
+
+- DDF 1962, I, no. 170, 551 (drafted June 1) calls Cattani's Paris visit recent and gives no day; DDF 1962, II, no. 4, 10 n.5 gives none either (`cal.1962-05-25.european-community`, May 25 by AAPD). The June 1 entry is combined into it.
+- The people register has two keys each for Cattani (`attilio-cattani`, `cattani-attilio`) and Raab (`raab-julius`, `julius-raab`).
+- DDF 1962, I, no. 200, 688 bears on the date of Dahomey's accords with Moscow (`cal.1962-06-23.senegal`, `cal.1962-06-28.dahomey`).

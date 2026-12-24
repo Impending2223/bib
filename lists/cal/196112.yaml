@@ -2258,13 +2258,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13; [[w.akten-zur-auswartigen-politik]], no. 56, 268 n.2. [[w.akten-zur-auswartigen-politik]], no. 237, 1062 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Handakten Grewe, vol. 80 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13). Names: Couve de Murville, Home, Rusk, Schröder.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13; [[w.akten-zur-auswartigen-politik]], no. 56, 268 n.2. [[w.akten-zur-auswartigen-politik]], no. 237, 1062 n.16. [[w.ddf-1962]], I, no. 195, 671 n.1 (the four-power project of a conference). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Handakten Grewe, vol. 80 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 348 n.13). Names: Couve de Murville, Home, Rusk, Schröder.'
     src:
       c: 347f29b4
       rows:
         - 'w.akten-zur-auswartigen-politik no. 66, 348 n.13: 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 56, 268 n.2: 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 237, 1062 n.16: 3'
+        - 'w.ddf-1962 I, no. 195, 671 n.1: ?'
     tags: [name:couve-de-murville-maurice, name:douglas-home-alec, name:rusk-dean, name:schroder-gerhard]
   - id: cal.1961-12-11.africa-2
     when: Dec. 11–12
@@ -2503,8 +2504,17 @@ entries:
     place: vienna
     thread: austria
     also: [european-community, soviet-union]
-    c: Austria applies to negotiate association with the EEC; the same day Avilov, the Soviet Ambassador, hands it an aide-mémoire against it.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
+    c: Austria applies to negotiate association with the EEC; the same day Avilov, the Soviet Ambassador, hands it an aide-mémoire against it.{1} Avilov's aide-mémoire recalls that membership would be incompatible with Article IV of the State Treaty, which forbids any political or economic union with Germany.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
+    src:
+      c: 76c41235
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 3, 17 n.8: 1'
+        - 'w.akten-zur-auswartigen-politik no. 19, 134 n.25 and no. 21, 141 n.20: 1'
+        - 'w.ddf-1962 I, no. 89, 255: ?'
+        - 'w.akten-zur-auswartigen-politik no. 136, 646 n.1: 1'
+        - 'w.ddf-1962 I, no. 195, 666 n.2: 2'
+        - 'w.ddf-1962 I, no. 195, 665 n.2 and 666 n.1: ?'
     tags: [name:viktor-ivanovich-avilov]
   - id: cal.1961-12-12.congo
     when: Dec. 12
@@ -2583,6 +2593,17 @@ entries:
     also: [soviet-union]
     c: Morocco's defense minister goes to Moscow to prepare Soviet arms shipments.
     n: '[[w.ddf-1962]], I, no. 109, 364 and n.1. Seydoux: the travel worries Washington, which fears Moroccan commitments. Made public: [[w.ddf-1962]] (1998). Check: the minister''s name.'
+  - id: cal.1961-12-12.vietnam-diplomacy
+    when: Dec. 12
+    date: '1961-12-12'
+    place: paris
+    thread: vietnam-diplomacy
+    also: [france]
+    follows:
+      - cal.1961-10-28.vietnam-diplomacy
+    c: The Asia directorate approves some of Azérad's proposals, among them study grants in France for two North Vietnamese doctors.
+    n: '[[w.ddf-1962]], I, no. 181, 592 n.2. Made public: [[w.ddf-1962]] (1998). Names: Azérad. Check: the place.'
+    tags: [name:elie-azerad]
   - id: cal.1961-12-13.opinion
     when: Dec. 13
     date: '1961-12-13'
@@ -3735,7 +3756,7 @@ entries:
     thread: switzerland
     also: [european-community]
     c: Switzerland asks by letter, much as Austria, for negotiations with the EEC.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 21, 141 n.20 (DoDiS, 22, 76–77). [[w.ddf-1962]], I, no. 89, 255. [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3. [[w.ddf-1962]], I, no. 124, 412 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 21, 141 n.20 (DoDiS, 22, 76–77). [[w.ddf-1962]], I, no. 89, 255. [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3. [[w.ddf-1962]], I, no. 124, 412 n.5. [[w.ddf-1962]], I, no. 195, 666 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
     aliases: [cal.1961-12-15.european-community-4]
   - id: cal.1961-12-15.jewish-diaspora
     when: Dec. 15, 1961
@@ -3764,6 +3785,14 @@ entries:
     c: Barberot, French ambassador at Bangui, reports "Echoes of the Fort-Lamy conference".
     n: '[[w.ddf-1962]], I, no. 43, 114 n.2. Made public: [[w.ddf-1962]] (1998). To check: Bangui dispatch no. 446/C.J., Dec. 15, 1961 (cited by [[w.ddf-1962]], I, 114 n.2). Names: Barberot.'
     tags: [name:roger-barberot]
+  - id: cal.1961-12-15.european-community-5
+    when: Dec. 15
+    date: '1961-12-15'
+    place: brussels
+    thread: sweden
+    also: [european-community, austria]
+    c: 'Sweden hands the Common Market''s representatives its formal application for association, after Switzerland''s and before Austria''s.'
+    n: '[[w.ddf-1962]], I, no. 195, 666 n.1. Check: the day for Austria; the calendar has Dec. 12 (see [[cal.1961-12-12.european-community]]). Check: the place. See [[cal.1961-12-15.european-community-2]].'
   - id: cal.1961-12-16.latin-america
     when: Dec. 16–17
     date: '1961-12-16'
