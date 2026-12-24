@@ -5837,3 +5837,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1964-04-08.portugal: the texts of Johnson's and Garin's remarks, not found (FRUS XII, doc. 150 n.4).
 - cal.1964-04-16.vietnam-6: no record found of the Apr. 18 meeting with McNamara (FRUS I, doc. 117 n.4).
 - cal.1963-03-20.intelligence: the year of Bundy's memorandum (FRUS X, doc. 27 prints 1963 beside a March 12 memorandum of 1964).
+
+## FRUS of Apr. 17-20, 1964 (frus-1964-04-6, merged Dec. 24, 2026)
+
+- cal.1963-11-04.berlin-and-vienna: East German stops of American truck convoys on Nov. 1 and 5, 1963 (FRUS 1964–68, XV, doc. 27 n.3) against the calendar's Nov. 4–5; *American Foreign Policy: Current Documents, 1963*, 548–555.
+- cal.1964-04-19.laos-4: the separate instruction on the word to Hanoi and Peking, not found (FRUS XXVIII, doc. 24 n.3).
+- cal.1964-04-17.indonesia: no record found of the meeting Forrestal proposed (FRUS XXVI, doc. 44 n.3).
