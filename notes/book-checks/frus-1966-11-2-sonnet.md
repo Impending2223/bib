@@ -20,8 +20,9 @@ The list was made document by document, from the heading, body, source note and 
 | XXIX, pt. 1, doc. 99 n.2 | Nov. 17 | Airgram A-199 as the cover for the memoranda of conversation | C10, covering paper (cited behind "To check:") |
 | XXXIV, doc. 4 n.3 | June 5 | The Rusk-Fanfani talk from which the study came | already in the tree, cited there: cal.1966-06-05.europe-and-the-alliance-6 |
 | XXX, doc. 204 n.2 | June 30 | Chiang's intimation to McConaughy | already in the tree, cited there: cal.1966-06-30.taiwan-5 |
+| XXI, doc. 416 paras. 1e, 1f | mid-Oct. | The Najran bombing and the caution to Cairo | already in the tree, cited there: cal.1966-10-14.middle-east-yemen, cal.1966-10-17.middle-east-yemen |
 
-## Merger (prepared, not merged; Dec. 23, 2026)
+## Merger (Dec. 24, 2026)
 
 Sisco's Nov. 4 memorandum folded into cal.1966-11-03.china (frus-1966-11-1); long lines split into twelve parts; tags on held keys (parker-richard-b); two witnesses given the ids other readers gave them.
 

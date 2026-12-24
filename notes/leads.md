@@ -4422,3 +4422,14 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1966-10-25.europe-and-the-alliance: the day of Rusk's meeting with Couve de Murville. RG 59, Central Files 1964-66, NATO 17-1.
 - cal.1966-10-24.intelligence-2: which Reynolds and Roosevelt chaired committees of the Intelligence Board.
 - cal.1966-10-31.israel-2: the day of Israel's complaint to the Security Council (17 days before Oct. 31). U.N. documents.
+
+## FRUS documents of Nov. 1-5, 1966 (frus-1966-11-1, Dec. 24, 2026)
+
+### Sources not reached
+
+- cal.1966-11-04.vietnam-saigon: the days of Roche's three-day visit to Saigon after Manila are not in FRUS IV, doc. 291. Look in Roche's papers and the Daily Diary.
+- cal.1966-11-04.congo: the day Mobutu asked for Godley's departure is not given in FRUS XXIII, doc. 485. Look in XXIII, docs. 480-484.
+
+### Days, places and names to find
+
+- cal.1966-10-26.bulgaria: FRUS XVII, doc. 33 n.2 dates McSweeney's airgram A-498 on the meeting with Traikov "April 22", though he presented credentials Oct. 26, 1966; perhaps April 1967 and a later meeting. Look in Central Files, POL 17-1 US-BUL.
