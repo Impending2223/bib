@@ -4857,3 +4857,15 @@ Undated in the book, for another source:
 - The apostolic delegate (p. 1834, unnamed): cal.1960-10-27.elections-1960-religion.
 - Whether the Sept. 19 meeting Booras addressed is the Nationalities for Nixon-Lodge conference (cal.1960-09-19.elections-1960-9).
 - Whether Kennedy's Nov. 1 statement on Indians is the release of his Oct. 28 letter to La Farge (cal.1960-11-01.american-indians).
+
+## CQ Weekly Report, Sept. 23, 1960, pt. II (cq-1960-09-23-2, one Sonnet reader, merged Dec. 24, 2026)
+
+### Seen at the merge, not told
+
+- Units of pt. II that only patches not yet merged in this tree tell, so no cite or words went in: the House's passage of H.R. 10959, retired officers (p. 20); Lusk sworn (p. 22); Mueller's transport study (p. 15); Rayburn's putting off the bond-interest bill (p. 9); the cabaret tax cut (p. 10); the Nixon committee's report on price stability (p. 11). Russell V. Mack's death (p. iv): cal.1960.congress-5 has the cite and CQ's day, Mar. 28; combine it with cal.1960-03-28.congress when that lands.
+- The cite of p. 18 (the House's passage of the equal-time suspension) on cal.1960-08-24.press-and-broadcasting: its claim map is stale; map it again, then cite.
+- The cite of p. 18 on cal.1960-06-14.states-and-cities: a claim-map row names "w.cq-weekly-report Sept. 23, 1960, pt. II, 18: 3", which the note does not print; add the item to the note or mend the row.
+
+### Names and facts not settled
+
+- p. 27, footnote: CQ gives Edith Nourse Rogers as "R Pa."; she sat for Massachusetts (cal.1960-09-10.congress has it right).

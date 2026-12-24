@@ -959,12 +959,17 @@ entries:
     place: washington
     thread: congress
     also: [economy]
-    c: 'Congress clears H.R. 11776, $8,311,893,400 for 17 agencies and civil defense, $105,503,600 under the request (House, April 20, $8,182,067,400; Senate, June 22, $8,459,412,900). The June 30 conference gives NASA its full $915 million, $20 million in loans for housing the elderly, for which the Administration asked nothing, and half the Senate''s $12 million for State civil defense; the Veterans Administration gets $5,363,302,000, pensions $40 million below the request, medical research $4.5 million above.{1} By agency: Civil and Defense Mobilization $60,125,000, the Civil Aeronautics Board $72,392,500, the Civil Service Commission $70,950,000, the Federal Aviation Agency $690,494,000, the Federal Communications Commission $13,085,000, the Federal Power Commission $7,663,500, the Federal Trade Commission $7,507,500, the General Accounting Office $41,150,000, General Services $483,629,000, Housing and Home Finance $343,377,000, the Interstate Commerce Commission $20,138,500, NASA $915,000,000, the National Capital Housing Authority $40,000, the National Science Foundation $175,800,000, the Renegotiation Board $2,870,000, the Securities and Exchange Commission $8,912,500, Selective Service $31,528,400 and the Veterans Administration $5,363,302,000.{2}'
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1189.'
+    c: 'Congress clears H.R. 11776, $8,311,893,400 for 17 agencies and civil defense, $105,503,600 under the request (House, April 20, $8,182,067,400; Senate, June 22, $8,459,412,900).{3} The June 30 conference gives NASA its full $915 million, $20 million in loans for housing the elderly, for which the Administration asked nothing, and half the Senate''s $12 million for State civil defense;{4} the Veterans Administration gets $5,363,302,000, pensions $40 million below the request, medical research $4.5 million above.{5} By agency: Civil and Defense Mobilization $60,125,000, the Civil Aeronautics Board $72,392,500, the Civil Service Commission $70,950,000, the Federal Aviation Agency $690,494,000, the Federal Communications Commission $13,085,000, the Federal Power Commission $7,663,500, the Federal Trade Commission $7,507,500, the General Accounting Office $41,150,000, General Services $483,629,000, Housing and Home Finance $343,377,000, the Interstate Commerce Commission $20,138,500, NASA $915,000,000, the National Capital Housing Authority $40,000, the National Science Foundation $175,800,000, the Renegotiation Board $2,870,000, the Securities and Exchange Commission $8,912,500, Selective Service $31,528,400 and the Veterans Administration $5,363,302,000.{2} CQ: NASA''s $915 million is $391 million over fiscal 1960, foreshadowing a further jump in fiscal 1962.{6}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1189; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 7.'
     src:
-      c: 0e411b18
+      c: c80524ab
       rows:
-        - 'w.cq-weekly-report July 8, 1960, 1189: 1, 2'
+        - 'w.cq-weekly-report July 8, 1960, 1189: 3, 4, 5, 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 7: 4, 6'
   - id: cal.1960-07-01.congress-2
     when: By July 1
     date: '1960-07-01'
@@ -994,26 +999,30 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1190.'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1190; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 7.'
     src:
       c: f7b40ccf
       rows:
         - 'w.cq-weekly-report July 8, 1960, 1190: 2, 4, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 7: 2'
   - id: cal.1960-07-01.economy-2
     when: July 1
     date: '1960-07-01'
     place: washington
     thread: economy
     also: [congress]
-    c: Senate passes by voice H.R. 11207, raising the Small Business Administration's loan authority $75 million to $650 million, half the House's June 6 increase, with Proxmire saying the agency finds that satisfactory. It also provides a small-business subcontracting program, binding on holders of contracts over $1 million and subcontracts over $500,000, daily publication of proposed procurement and Sparkman's $5,000 threshold for civilian agencies.{2} It also has the Attorney General survey Government activities that would injure small business, and the agency report yearly instead of twice a year.{4} Senate Banking reported a new text June 27.{3}
+    c: 'Senate passes by voice H.R. 11207, raising the Small Business Administration''s loan authority $75 million to $650 million, half the House''s June 6 increase, with Proxmire saying the agency finds that satisfactory.{5} It also provides a small-business subcontracting program, binding on holders of contracts over $1 million and subcontracts over $500,000, daily publication of proposed procurement and Sparkman''s $5,000 threshold for civilian agencies.{6} It also has the Attorney General survey Government activities that would injure small business, and the agency report yearly instead of twice a year.{4} Senate Banking reported a new text June 27.{3} CQ: conferees fail to compose the House''s $150 million and the Senate''s $75 million increases over $575 million.{7}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1192. Names: Proxmire, Sparkman.'
+      '5': '2'
+      '6': '2'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1192; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 15. Names: Proxmire, Sparkman.'
     src:
-      c: 169c997f
+      c: 154d78eb
       rows:
-        - 'w.cq-weekly-report July 8, 1960, 1192: 2, 4, 3'
+        - 'w.cq-weekly-report July 8, 1960, 1192: 5, 6, 4, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 15: 5, 7'
     tags: [name:proxmire-william, name:sparkman-john]
   - id: cal.1960-07-01.congress-8
     when: July 1
@@ -1157,7 +1166,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1255; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii.'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1255; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 20.'
     src:
       c: 8984c742
       rows:
@@ -1168,6 +1177,7 @@ entries:
         - 'w.cq-weekly-report July 15, 1960, ii: 2, 3'
         - 'w.cq-weekly-report July 22, 1960, ii: 2, 3'
         - 'w.cq-weekly-report July 29, 1960, ii: 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 20: 2'
   - id: cal.1960-07-01.consumers
     when: July 1
     date: '1960-07-01'
@@ -1581,7 +1591,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1, 20. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], July 8, 1960, 1181; [[w.cq-weekly-report]], July 8, 1960, 1219; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii. Check: CQ''s Boxscore (July 29, 1960, ii) gives July 1 for the Senate report on H.R. 12311. Check: CQ, 1504, gives the Senate committee''s report as July 1. Check: CQ''s Boxscore, p. 1576, dates the Senate committee''s report of H.R. 12311 July 1. To check: 106 Cong. Rec. (1960), the day''s pages. Reply: [[cal.1960-07-02.cuba-2]]. See [[cal.1960-06-29.cuba]].'
+    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1, 20. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], July 8, 1960, 1181; [[w.cq-weekly-report]], July 8, 1960, 1219; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. Check: CQ''s Boxscore (July 29, 1960, ii) gives July 1 for the Senate report on H.R. 12311. Check: CQ, 1504, gives the Senate committee''s report as July 1. Check: CQ''s Boxscore, p. 1576, dates the Senate committee''s report of H.R. 12311 July 1. To check: 106 Cong. Rec. (1960), the day''s pages. Reply: [[cal.1960-07-02.cuba-2]]. See [[cal.1960-06-29.cuba]].'
     src:
       c: ab2645a9
       rows:
@@ -1595,6 +1605,7 @@ entries:
         - 'w.cq-weekly-report July 15, 1960, ii: 3, 4, 2, 5, 6'
         - 'w.cq-weekly-report July 22, 1960, ii: 3, 4, 2, 5, 6'
         - 'w.cq-weekly-report July 29, 1960, ii: 3, 4, 2, 5, 6'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 4'
     tags: [a:polity:cu]
   - id: cal.1960-07-02.cuba-2
     when: July 2
@@ -1607,12 +1618,13 @@ entries:
     follows:
       - cal.1960-07-02.cuba
     c: House, reconvened about 10 p.m., by a unanimous shouting vote sends the Senate's sugar resolution back, unconstitutional, revenue measures the House's to originate.{1} The House adopts H. Res. 598, calling S.J. Res. 217 an infringement of its privileges.{2}
-    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 20. [[w.cq-weekly-report]], July 8, 1960, 1182. To check: 106 Cong. Rec. (1960), the day''s pages. See [[cal.1960-07-02.cuba]].'
+    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 20. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. To check: 106 Cong. Rec. (1960), the day''s pages. See [[cal.1960-07-02.cuba]].'
     src:
       c: '47847356'
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 1'
         - 'w.cq-weekly-report July 8, 1960, 1182: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
     time_zone: America/New_York
   - id: cal.1960-07-02.confirmations
     when: July 2
@@ -1650,31 +1662,36 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '"Loan Fund Voted," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). [[w.cq-weekly-report]], July 8, 1960, 1193. Check: CQ gives 127–100 standing and $73,666,700 ([[w.cq-weekly-report]], July 8, 1960, 1193). The order: after [[cal.1960-07-02.foreign-aid-4]], the Republicans'' opposition to the motion before its vote ([[w.cq-weekly-report]], July 8, 1960, 1193). To check: 106 Cong. Rec. (1960), the day''s pages. Names: Anderson.'
+    n: '"Loan Fund Voted," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). [[w.cq-weekly-report]], July 8, 1960, 1193; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. Check: CQ gives 127–100 standing and $73,666,700 ([[w.cq-weekly-report]], July 8, 1960, 1193). The order: after [[cal.1960-07-02.foreign-aid-4]], the Republicans'' opposition to the motion before its vote ([[w.cq-weekly-report]], July 8, 1960, 1193). Check: CQ (Sept. 23, 1960, pt. II, 4) gives the initial payment as $73,666,700, in a supplemental approved July 2. To check: 106 Cong. Rec. (1960), the day''s pages. Names: Anderson.'
     src:
       c: 08d623a7
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 2, 3'
         - 'w.cq-weekly-report July 8, 1960, 1193: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 2'
     tags: [ok:name-untagged, name:anderson-robert-b]
   - id: cal.1960-07-02.immigration
     when: July 2
     date: '1960-07-02'
     place: washington
     thread: immigration
-    c: Congress completes the compromise refugee bill, Senate then House;{3} to the White House. European refugees up to a quarter of those the thirty-eight other nations resettle; the conferees drop the Senate's 4,500 from the Middle East and the Far East.{4} Walter, the chief House figure on immigration, opposes admitting the Middle and Far Eastern refugees.{2} The report is H. Rept. 2088 on H.J. Res. 397; the parole is for refugee-escapees under the High Commissioner's mandate, 500 of them handicapped, to July 1, 1962. Walter calls Fong's amendment "totally unrelated", and Fong will press it again in 1961.{5} Fong notes that House Immigration Subcommittee members are to study the refugee situation in the Far East before the 87th Congress assembles.{7} As sent, it also bars or deports aliens for possessing marijuana, lets nonimmigrants become permanent residents without leaving, adds 500 visas for Azores Portuguese and 3,136 for Netherlands nationals from Indonesia to June 30, 1962, and extends orphan admissions to June 30, 1961; either chamber may end the refugee program early.{6}
+    c: Congress completes the compromise refugee bill, Senate then House;{3} to the White House.{8} European refugees up to a quarter of those the thirty-eight other nations resettle;{9} the conferees drop the Senate's 4,500 from the Middle East and the Far East.{10} Walter, the chief House figure on immigration, opposes admitting the Middle and Far Eastern refugees.{2} The report is H. Rept. 2088 on H.J. Res. 397; the parole is for refugee-escapees under the High Commissioner's mandate, 500 of them handicapped, to July 1, 1962. Walter calls Fong's amendment "totally unrelated", and Fong will press it again in 1961.{5} Fong notes that House Immigration Subcommittee members are to study the refugee situation in the Far East before the 87th Congress assembles.{7} As sent, it also bars or deports aliens for possessing marijuana, lets nonimmigrants become permanent residents without leaving, adds 500 visas for Azores Portuguese and 3,136 for Netherlands nationals from Indonesia to June 30, 1962, and extends orphan admissions to June 30, 1961; either chamber may end the refugee program early.{6}
     cut_from:
       '3': '1'
       '4': '1'
-    n: '"Congress Passes Cuba Sugar Bill," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. "Immigration Bill Voted," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 20. [[w.cq-weekly-report]], July 8, 1960, 1188; [[w.cq-weekly-report]], July 8, 1960, 1188–89; [[w.cq-weekly-report]], July 8, 1960, 1189. To check: the bill''s number; 106 Cong. Rec. (1960). Names: Walter, Fong.'
+      '8': '4'
+      '9': '4'
+      '10': '4'
+    n: '"Congress Passes Cuba Sugar Bill," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. "Immigration Bill Voted," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 20. [[w.cq-weekly-report]], July 8, 1960, 1188; [[w.cq-weekly-report]], July 8, 1960, 1188–89; [[w.cq-weekly-report]], July 8, 1960, 1189; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 5. To check: the bill''s number; 106 Cong. Rec. (1960). Names: Walter, Fong.'
     src:
       c: ede32773
       rows:
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 3, 4'
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 3, 4, 2'
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 3, 8, 9, 10'
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 3, 8, 9, 10, 2'
         - 'w.cq-weekly-report July 8, 1960, 1188–89: 5'
         - 'w.cq-weekly-report July 8, 1960, 1188: 3, 6'
         - 'w.cq-weekly-report July 8, 1960, 1189: 7'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 5: 3, 9'
     tags: [name:walter-francis-e, name:fong-hiram-l]
   - id: cal.1960-07-02.testing
     when: July 2
@@ -2443,13 +2460,17 @@ entries:
     date: '1960-07-02'
     place: washington
     thread: congress
-    c: 'Senate lays aside the bill for the self-employed''s tax-deductible pension funds; Smathers, for it, says it cannot pass before the recess.{1} By *CQ Weekly*''s 1963 profile: Smathers is married, with two sons; on Finance and Foreign Relations.{2}'
-    n: '"Pension Plan Delayed," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). [[w.cq-weekly-report]], Nov. 15, 1963, 1943. Names: Smathers.'
+    c: 'Senate lays aside the bill for the self-employed''s tax-deductible pension funds;{3} Smathers, for it, says it cannot pass before the recess.{4} By *CQ Weekly*''s 1963 profile: Smathers is married, with two sons; on Finance and Foreign Relations.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '"Pension Plan Delayed," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). [[w.cq-weekly-report]], Nov. 15, 1963, 1943. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 10. Names: Smathers.'
     src:
       c: 634614a9
       rows:
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 1'
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 3, 4'
         - 'w.cq-weekly-report Nov. 15, 1963, 1943: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 10: 3'
     tags: [name:smathers-george-a]
   - id: cal.1960-07-02.desegregation-schools
     when: July 2
@@ -2956,8 +2977,16 @@ entries:
     also: [congress]
     follows:
       - cal.1960-07-02.transportation-2
-    c: Congress clears H.R. 10495, $2,089,500,000 for federal and federally aided roads in fiscal 1962–63, by voice on the July 1 conference report. Senate conferees give up $100 million a year in special matching grants for depressed areas and 300 more Interstate miles; the House takes $3.5 million for public lands roads in fiscal 1962 and the rest of the Senate's amendments.
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1184.'
+    c: Congress clears H.R. 10495, $2,089,500,000 for federal and federally aided roads in fiscal 1962–63, by voice on the July 1 conference report.{2} Senate conferees give up $100 million a year in special matching grants for depressed areas and 300 more Interstate miles; the House takes $3.5 million for public lands roads in fiscal 1962 and the rest of the Senate's amendments.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1184; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 15.'
+    src:
+      c: d8bdcde3
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1184: 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 15: 2'
   - id: cal.1960-07-02.transportation-2
     when: July 2
     date: '1960-07-02'
@@ -2973,16 +3002,29 @@ entries:
     place: washington
     thread: transportation
     also: [congress]
-    c: 'Senate passes by voice H.R. 5436, clearing it: Commerce to keep a register of drivers whose licences were revoked for drunken driving or a violation involving death.'
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1190.'
+    c: 'Senate passes by voice H.R. 5436, clearing it: Commerce to keep a register of drivers whose licences were revoked for drunken driving or a violation involving death.{1}'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1190; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 20.'
+    src:
+      c: be7c675e
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1190: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 20: 1'
   - id: cal.1960-07-02.transportation-4
     when: July 2
     date: '1960-07-02'
     place: washington
     thread: transportation
     also: [congress]
-    c: 'Mail airlift debate. Moulder: it costs the railroads $11.5 million a year and is rapidly being expanded to 18 routes in "direct disregard of the Congress"; Barry: only about 1 percent of the mail the railroads are paid $325 million a year to carry is airlifted, and at times trains cannot do it without circuitous routes; Lindsay: the bill comes of "pique" at the Postmaster General; Pucinski: businessmen skip airmail stamps, knowing 4 cents buys the same service, one reason for the deficit. Backers call the experiment a master plan to replace rail carriage, unauthorized and expanded against Congress''s recommendations.'
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1190–91. See [[cal.1960-07-03.congress-3]]. Names: Moulder, Barry, Lindsay, Pucinski.'
+    c: 'Mail airlift debate.{2} Moulder: it costs the railroads $11.5 million a year and is rapidly being expanded to 18 routes in "direct disregard of the Congress"; Barry: only about 1 percent of the mail the railroads are paid $325 million a year to carry is airlifted, and at times trains cannot do it without circuitous routes; Lindsay: the bill comes of "pique" at the Postmaster General; Pucinski: businessmen skip airmail stamps, knowing 4 cents buys the same service, one reason for the deficit. Backers call the experiment a master plan to replace rail carriage, unauthorized and expanded against Congress''s recommendations.{3} CQ: hearings in May and June having failed to settle the costs of the classes of mail, the House passes the bill against airlifting letter mail; the Senate does not act.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1190–91; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 10. See [[cal.1960-07-03.congress-3]]. Names: Moulder, Barry, Lindsay, Pucinski.'
+    src:
+      c: d290dc72
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1190–91: 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 10: 2, 4'
     tags: [name:moulder-morgan-m, name:barry-robert-r, name:lindsay-john-v, name:pucinski-roman-c]
   - id: cal.1960-07-02.transportation-5
     when: July 2
@@ -3028,8 +3070,13 @@ entries:
     date: '1960-07-02'
     place: washington
     thread: congress
-    c: Roy A. Taylor of Black Mountain, North Carolina, sworn in to the House, which stands at 281 Democrats and 152 Republicans with four vacancies.
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1197. See [[cal.1960-06-25.specials]]. Names: Taylor.'
+    c: Roy A. Taylor of Black Mountain, North Carolina, sworn in to the House, which stands at 281 Democrats and 152 Republicans with four vacancies.{1}
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1197; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 27. See [[cal.1960-06-25.specials]]. Names: Taylor.'
+    src:
+      c: 2b9aa8d0
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1197: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 27: 1'
     tags: [name:taylor-roy-a]
   - id: cal.1960-07-02.elections-1960-nomination-16
     when: July 2
@@ -3215,7 +3262,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], July 8, 1960, 1219; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. Check: the test vote''s question; the *Times* of July 4. Check: CQ prints the House bill passed "early June 3", and its own sequence has July 3. To check: 106 Cong. Rec. (1960), the day''s pages. See [[cal.1960-07-02.cuba-2]]. Law: [[cal.1960-07-06.cuba-2]]. Names: Anderson, Morse.'
+    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], July 8, 1960, 1219; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. Check: the test vote''s question; the *Times* of July 4. Check: CQ prints the House bill passed "early June 3", and its own sequence has July 3. To check: 106 Cong. Rec. (1960), the day''s pages. See [[cal.1960-07-02.cuba-2]]. Law: [[cal.1960-07-06.cuba-2]]. Names: Anderson, Morse.'
     src:
       c: 26db3e4d
       rows:
@@ -3228,6 +3275,7 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, ii: 3, 4, 2, 5'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 3, 4, 2, 5'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: 3, 4, 2, 5'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 3'
     tags: [a:polity:cu, a:polity:pa, a:polity:nl, a:polity:ph, a:polity:cr, a:polity:roc, name:anderson-clinton-p, name:morse-wayne]
     time_zone: America/New_York
   - id: cal.1960-07-03.cuba-2
@@ -3270,12 +3318,13 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '"Congress Passes Cuba Sugar Bill; Quits till August," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 1. Pending: aid to schools, minimum wage, medical aid for the aged, housing, the size of the foreign aid appropriation. [[w.cq-weekly-report]], July 8, 1960, 1179. See [[cal.1960-06-29.congress]].'
+    n: '"Congress Passes Cuba Sugar Bill; Quits till August," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 1. Pending: aid to schools, minimum wage, medical aid for the aged, housing, the size of the foreign aid appropriation. [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 1. See [[cal.1960-06-29.congress]].'
     src:
       c: 6a52960b
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 2, 3'
         - 'w.cq-weekly-report July 8, 1960, 1179: 3, 4'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 1: 2'
     time_range:
       - 1960-07-03T12:33Z
       - 1960-07-03T12:51Z
@@ -3285,12 +3334,16 @@ entries:
     date: '1960-07-03'
     place: washington
     thread: congress
-    c: Congress passes the Senate's version of Summerfield's bill against obscene mail. Post Office may stop an addressee's mail only by a court order on probable cause.{1} The Post Office had asked forty-five-day stop orders, and the House had passed the bill so; the compromise passes the Senate without objection.{2}
-    n: '"Congress Passes Cuba Sugar Bill," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. Check: the hour and the bill''s number. Names: Summerfield.'
+    c: Congress passes the Senate's version of Summerfield's bill against obscene mail.{3} Post Office may stop an addressee's mail only by a court order on probable cause.{4} The Post Office had asked forty-five-day stop orders, and the House had passed the bill so; the compromise passes the Senate without objection.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '"Congress Passes Cuba Sugar Bill," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 20. Check: the hour and the bill''s number. Check: CQ (Sept. 23, 1960, pt. II, 20) has Congress completing action July 2. Names: Summerfield.'
     src:
       c: 134e8a7c
       rows:
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 1, 2'
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 3, 4, 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 20: 3'
     tags: [name:summerfield-arthur-e]
   - id: cal.1960-07-03.elections-1960-rockefeller
     when: July 3
@@ -5104,13 +5157,17 @@ entries:
     date: '1960-07-05'
     thread: congo
     also: [belgium]
-    c: The Force Publique's Congolese soldiers mutiny against their Belgian officers. Belgium asks to send in troops; Lumumba refuses.{1} The troops protest the Belgians kept as officers and low pay, then loot and terrorize white residents.{2}
-    n: '[[w.bissell-reflections-of-a-cold]], 143; [[w.cq-weekly-report]], July 15, 1960, 1252. To check: [[w.lefever-crisis-in-the-congo]], 4–5, 8–9, 11–12 (cited by [[w.bissell-reflections-of-a-cold]], 143 n.2). See [[cal.1960-06-30.congo]]. Names: Lumumba.'
+    c: The Force Publique's Congolese soldiers mutiny against their Belgian officers.{3} Belgium asks to send in troops; Lumumba refuses.{4} The troops protest the Belgians kept as officers and low pay, then loot and terrorize white residents.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.bissell-reflections-of-a-cold]], 143; [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2. To check: [[w.lefever-crisis-in-the-congo]], 4–5, 8–9, 11–12 (cited by [[w.bissell-reflections-of-a-cold]], 143 n.2). See [[cal.1960-06-30.congo]]. Names: Lumumba.'
     src:
       c: 9d6b7533
       rows:
-        - 'w.bissell-reflections-of-a-cold 143: 1'
+        - 'w.bissell-reflections-of-a-cold 143: 3, 4'
         - 'w.cq-weekly-report July 15, 1960, 1252: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 2: 3'
     tags: [name:lumumba-patrice, a:polity:be]
   - id: cal.1960-07-05.china-leadership
     when: July 5
@@ -6684,7 +6741,7 @@ entries:
     date: '1960-07-06'
     thread: cuba
     c: 'Sugar Act extended to Mar. 31, 1961, [74 Stat. 330](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg330-2.pdf), the President given Cuba''s quota to fix.{1} Eisenhower signs and proclaims the cut: 700,000 short tons, the rest of Cuba''s 1960 quota but 39,752.{2} Cuba also denied 156,000 tons, its share of the Puerto Rican and Hawaiian deficit, and its share of any rise in U.S. consumption, about 150,000 tons: in all, a cut of 1 million tons.{3} Eisenhower says Cuba has embarked on committing ever more of its crop to trade with the Communist bloc, making its future supply to the United States ever more uncertain.{4} The President''s statement gives his power to set Cuba''s quota as running for the balance of 1960 and to Mar. 31, 1961; the deficit to be bought from other free world suppliers; Cuba, about a third of U.S. sugar, follows a deliberate policy of hostility and has committed itself to Soviet goods paid in sugar below U.S. prices; he regrets the change and looks to renewed friendship with the Cuban people, whose cane and mill workers above all have gained from an assured market at prices well above the world''s.{5}'
-    n: '[FRUS 1958–60, IV, doc. 308](https://history.state.gov/historicaldocuments/frus1958-60v04/d308) (editorial note: Eisenhower announces July 6 the reduction of the quota from 739,752 to 39,752 short tons; his proclamation, *American Foreign Policy: Current Documents, 1960*, 205–06); [FRUS 1958–60, V, microfiche supp., doc. PE–41](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d41) (editorial note) (Public Law 86–592, approved July 6). Statement by the President Upon Signing Bill and Proclamation Relating to the Cuban Sugar Quota, [1960–61 Pub. Papers 562](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=614); [Proclamation 3355](https://www.presidency.ucsb.edu/documents/proclamation-3355-determination-cuban-sugar-quota), [25 Fed. Reg. 6414](https://www.govinfo.gov/app/details/FR-1960-07-08). Senate, July 2: the President''s resolution, [84–0](https://voteview.com/rollcall/RS0860384); July 3, the conference report, [32–24](https://voteview.com/rollcall/RS0860387). FRUS 1958–60, VI, docs. [543](https://history.state.gov/historicaldocuments/frus1958-60v06/d543), [544](https://history.state.gov/historicaldocuments/frus1958-60v06/d544) (the meeting with the President, July 6). [[w.fursenko-one-hell-of-a]], 50 (the cut); [[w.paterson-contesting-castro]], 258 (the quota suspended in July); [[w.cq-weekly-report]], July 8, 1960, 1181; [[w.cq-weekly-report]], July 8, 1960, 1217; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, 1252 (the sugar cut of July 6); [[w.cq-weekly-report]], July 22, 1960, 1325; [[w.cq-weekly-report]], Sept. 2, 1960, 1508. Havana''s Law 851 of the same day is entered on its own (the *Times* of July 6, 1960, at 1, 3). [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. The Act (74 Stat. 330) puts Mar. 31, 1961 for Dec. 31, 1960 as the end of the powers, as CQ prints (July 8, 1960, 1181); not a year. To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.morley-imperial-state-and-revolution]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.leogrande-back-channel-to-cuba]]. Names: Eisenhower. Check: Fursenko and Naftali have Congress cut the rest of the quota from 744,000 to 44,000 short tons, July 3 (50), citing FRUS 1958–60, VI, doc. 544.'
+    n: '[FRUS 1958–60, IV, doc. 308](https://history.state.gov/historicaldocuments/frus1958-60v04/d308) (editorial note: Eisenhower announces July 6 the reduction of the quota from 739,752 to 39,752 short tons; his proclamation, *American Foreign Policy: Current Documents, 1960*, 205–06); [FRUS 1958–60, V, microfiche supp., doc. PE–41](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d41) (editorial note) (Public Law 86–592, approved July 6). Statement by the President Upon Signing Bill and Proclamation Relating to the Cuban Sugar Quota, [1960–61 Pub. Papers 562](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=614); [Proclamation 3355](https://www.presidency.ucsb.edu/documents/proclamation-3355-determination-cuban-sugar-quota), [25 Fed. Reg. 6414](https://www.govinfo.gov/app/details/FR-1960-07-08). Senate, July 2: the President''s resolution, [84–0](https://voteview.com/rollcall/RS0860384); July 3, the conference report, [32–24](https://voteview.com/rollcall/RS0860387). FRUS 1958–60, VI, docs. [543](https://history.state.gov/historicaldocuments/frus1958-60v06/d543), [544](https://history.state.gov/historicaldocuments/frus1958-60v06/d544) (the meeting with the President, July 6). [[w.fursenko-one-hell-of-a]], 50 (the cut); [[w.paterson-contesting-castro]], 258 (the quota suspended in July); [[w.cq-weekly-report]], July 8, 1960, 1181; [[w.cq-weekly-report]], July 8, 1960, 1217; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, 1252 (the sugar cut of July 6); [[w.cq-weekly-report]], July 22, 1960, 1325; [[w.cq-weekly-report]], Sept. 2, 1960, 1508. Havana''s Law 851 of the same day is entered on its own (the *Times* of July 6, 1960, at 1, 3). [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. The Act (74 Stat. 330) puts Mar. 31, 1961 for Dec. 31, 1960 as the end of the powers, as CQ prints (July 8, 1960, 1181); not a year. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.morley-imperial-state-and-revolution]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.leogrande-back-channel-to-cuba]]. Names: Eisenhower. Check: Fursenko and Naftali have Congress cut the rest of the quota from 744,000 to 44,000 short tons, July 3 (50), citing FRUS 1958–60, VI, doc. 544.'
     src:
       c: 3780336d
       rows:
@@ -6709,6 +6766,7 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3, 4, 5'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 1, 2, 3, 4, 5'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: 1, 2, 3, 4, 5'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 2'
     tags: [name:eisenhower-dwight-d, a:polity:cu]
     short: the sugar quota cut
     time_range:
@@ -7953,6 +8011,22 @@ entries:
     c: 'Judd to CQ: he supports Chiang not from attachment to him but because U.S. and free-world interests require it; China is the key to Asia as Germany is to Europe, and without a strong, free China there can be no stability there "except in slavery"; if the United States recognizes Communist China and lets it into the U.N., "all of Asia will fall into the Communists'' hands." He says he always opposed U.S. combat troops in China but warned of war in the Far East if China went Communist, and favored full aid to Chiang''s government, which instead got five years of vilification from Washington (1945-50).'
     n: '[[w.cq-weekly-report]], July 15, 1960, 1267. Names: Judd, Chiang. Check: which of these Judd told CQ July 7 and which CQ gives as his standing views.'
     tags: [name:judd-walter-h, name:chiang-kai-shek, ok:fields-place]
+  - id: cal.1960-07-07.conservation
+    when: July 7
+    date: '1960-07-07'
+    thread: conservation
+    also: [congress]
+    c: Eisenhower signs a $2 million Interior Department program of research on better ways of mining and using coal; the industry has failed to get a joint committee on a national fuels policy.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 16. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-07-07.transportation
+    when: July 7
+    date: '1960-07-07'
+    thread: transportation
+    also: [congress]
+    c: Eisenhower signs the law raising for two years the ceiling on ship-construction subsidies from 50 to 55 percent and banning free or cut-rate passage for anyone on the government payroll, an 'anti-junket' provision John Williams has urged since 1954.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 15. Names: Eisenhower, Williams.'
+    tags: [name:eisenhower-dwight-d, name:williams-john-j]
   - id: cal.1960-07-08.elections-1960
     when: July 8
     date: '1960-07-08'
@@ -8734,8 +8808,16 @@ entries:
     when: By July 8
     date: '1960-07-08'
     thread: congress
-    c: 'CQ: Williams, Republican of Delaware, wins three victories over House opposition in the session''s last days, each against abuses of privilege: public itemizing of dollar and foreign-currency funds spent by travelling Members and staff (June 27), no free or cut-rate passage for Members and other officials on merchant ships, which the House had three times rejected (June 24), and the House''s yielding, 235–164, to Senate opposition he led on "Occupant" franked mail, after he twice had the Senate overrule its Appropriations Committee (June 23). Twice before, House conferees had watered down like itemizing amendments of his on mutual security bills.'
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1179. Names: Williams. Check: the day.'
+    c: 'CQ: Williams, Republican of Delaware, wins three victories over House opposition in the session''s last days, each against abuses of privilege: public itemizing of dollar and foreign-currency funds spent by travelling Members and staff (June 27), no free or cut-rate passage for Members and other officials on merchant ships, which the House had three times rejected (June 24), and the House''s yielding, 235–164, to Senate opposition he led on "Occupant" franked mail, after he twice had the Senate overrule its Appropriations Committee (June 23).{2} Twice before, House conferees had watered down like itemizing amendments of his on mutual security bills.{3} CQ: news of free spending by junketing Members helped him, the travel accounting written into the fiscal 1961 legislative appropriation and the passage ban into a ship subsidy bill.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, iv. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, iv. Names: Williams. Check: the day.'
+    src:
+      c: 414c3f3e
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1179: 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, iv: 2, 4'
     tags: [name:williams-john-j]
   - id: cal.1960-07-08.congress-2
     when: By July 8
@@ -8943,7 +9025,7 @@ entries:
     thread: cuba
     also: [soviet-union]
     c: 'Khrushchev, in Moscow: "Figuratively speaking, if need be, Soviet artillerymen can support the Cuban people with their rocket fire" if the Pentagon intervenes.{1} The United States "now obviously plans perfidious criminal steps against the Cuban people"; the Soviet Union will "do everything" to support them; Rockefeller has advised an economic blockade, "a prelude to an intervention"; "we are not alone" in speaking of the failures of American foreign policy, prominent Americans, Fulbright among them, "frankly speak about them."{2}'
-    n: 'Statement by the President Concerning Premier Khrushchev''s Announcement of Support for the Castro Regime in Cuba, [1960–61 Pub. Papers 567](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619). [FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549), quoting Khrushchev to the All-Russian Teachers'' Congress. [[w.fursenko-one-hell-of-a]], 52; [[w.fursenko-khrushchevs-cold-war]], 305–6 ("Soviet artillerymen can support the Cuban people with their rocket fire"; to Soviet teachers); [[w.cq-weekly-report]], July 15, 1960, 1251. The Papers date it July 9 and place Khrushchev''s address in Moscow, to a group of teachers from the Russian S.F.S.R. Split under R17: Eisenhower''s reply, released at Newport the same day, is [[cal.1960-07-09.cuba-2]]. See [[cal.1960-07-06.cuba-2]]. [[w.fursenko-khrushchevs-cold-war]], 306, opens the sentence "Figuratively speaking, if need be". Names: Khrushchev, Eisenhower, Rockefeller, Fulbright.'
+    n: 'Statement by the President Concerning Premier Khrushchev''s Announcement of Support for the Castro Regime in Cuba, [1960–61 Pub. Papers 567](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619). [FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549), quoting Khrushchev to the All-Russian Teachers'' Congress. [[w.fursenko-one-hell-of-a]], 52; [[w.fursenko-khrushchevs-cold-war]], 305–6 ("Soviet artillerymen can support the Cuban people with their rocket fire"; to Soviet teachers); [[w.cq-weekly-report]], July 15, 1960, 1251; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. The Papers date it July 9 and place Khrushchev''s address in Moscow, to a group of teachers from the Russian S.F.S.R. Split under R17: Eisenhower''s reply, released at Newport the same day, is [[cal.1960-07-09.cuba-2]]. See [[cal.1960-07-06.cuba-2]]. [[w.fursenko-khrushchevs-cold-war]], 306, opens the sentence "Figuratively speaking, if need be". Names: Khrushchev, Eisenhower, Rockefeller, Fulbright.'
     src:
       c: 099277d2
       rows:
@@ -8952,6 +9034,7 @@ entries:
         - 'w.fursenko-one-hell-of-a 52: 1'
         - 'w.fursenko-khrushchevs-cold-war 305–6: 1'
         - 'w.cq-weekly-report July 15, 1960, 1251: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: date'
     tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:moscow, name:rockefeller-nelson, name:fulbright-j-william]
   - id: cal.1960-07-09.elections-1960-3
     when: July 9
@@ -9143,7 +9226,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: 'Statement by the President Concerning Premier Khrushchev''s Announcement of Support for the Castro Regime in Cuba, [1960–61 Pub. Papers 567](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619) (released at the U.S. Naval Base, Newport). [FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549) ("Later that day, President Eisenhower, who was in Newport, Rhode Island, issued the following statement"). [[w.cq-weekly-report]], July 15, 1960, 1260; [[w.cq-weekly-report]], July 15, 1960, 1251. The order: after [[cal.1960-07-09.cuba-3]], the calls on "the text of this statement" (FRUS, doc. 549). See [[cal.1960-07-09.cuba]]. Names: Eisenhower, Khrushchev.'
+    n: 'Statement by the President Concerning Premier Khrushchev''s Announcement of Support for the Castro Regime in Cuba, [1960–61 Pub. Papers 567](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619) (released at the U.S. Naval Base, Newport). [FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549) ("Later that day, President Eisenhower, who was in Newport, Rhode Island, issued the following statement"). [[w.cq-weekly-report]], July 15, 1960, 1260; [[w.cq-weekly-report]], July 15, 1960, 1251; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. The order: after [[cal.1960-07-09.cuba-3]], the calls on "the text of this statement" (FRUS, doc. 549). See [[cal.1960-07-09.cuba]]. Names: Eisenhower, Khrushchev.'
     src:
       c: fcb9b51e
       rows:
@@ -9151,6 +9234,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d549: 3, 4'
         - 'w.cq-weekly-report July 15, 1960, 1260: 2'
         - 'w.cq-weekly-report July 15, 1960, 1251: 4'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 4'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:newport, a:polity:cu, a:polity:us]
   - id: cal.1960-07-09.cuba-3
     when: July 9
@@ -10581,14 +10665,18 @@ entries:
     when: July 11
     date: '1960-07-11'
     thread: soviet-union
-    c: 'Soviet note: an RB-47 shot down July 1 in Soviet airspace over the Barents Sea; two of its six crew alive and held, Captains Olmstead and McKone.{1} By the note, the plane, missing since July 1, was shot down that day by a Soviet fighter over Soviet waters in the Arctic near Archangel; two of the crew captured, four missing; the flight had taken off from England; it proves, the note says, "aggressive" and "deliberately provocative" espionage despite Eisenhower''s alleged order to stop overflights after the U-2, and allies who permit American bases are "inviting a great danger."{2} At Newport, on the note''s publication, aides say Eisenhower has asked State and Defense for a full report and no official will comment meanwhile.{3}'
-    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (the notes, the Council), [158](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d158). [[w.beschloss-crisis-years]], on the fliers'' release, Jan. 1961. [[w.cq-weekly-report]], July 15, 1960, 1251. To check: [[w.beschloss-mayday]]; [[w.taubman-khrushchev]]. Names: Olmstead, McKone.'
+    c: 'Soviet note: an RB-47 shot down July 1 in Soviet airspace over the Barents Sea;{4} two of its six crew alive and held, Captains Olmstead and McKone.{5} By the note, the plane, missing since July 1, was shot down that day by a Soviet fighter over Soviet waters in the Arctic near Archangel; two of the crew captured, four missing; the flight had taken off from England; it proves, the note says, "aggressive" and "deliberately provocative" espionage despite Eisenhower''s alleged order to stop overflights after the U-2, and allies who permit American bases are "inviting a great danger."{2} At Newport, on the note''s publication, aides say Eisenhower has asked State and Defense for a full report and no official will comment meanwhile.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (the notes, the Council), [158](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d158). [[w.beschloss-crisis-years]], on the fliers'' release, Jan. 1961. [[w.cq-weekly-report]], July 15, 1960, 1251; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. To check: [[w.beschloss-mayday]]; [[w.taubman-khrushchev]]. Names: Olmstead, McKone.'
     src:
       c: dfa2a05b
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157: 1'
-        - 'w.beschloss-crisis-years on the fliers'' release, Jan. 1961: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157: 4, 5'
+        - 'w.beschloss-crisis-years on the fliers'' release, Jan. 1961: 4, 5'
         - 'w.cq-weekly-report July 15, 1960, 1251: 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 4'
     tags: [name:olmstead-freeman-b, name:mckone-john-r, name:eisenhower-dwight-d]
     time_range:
       - 1960-07-11T06:00Z
@@ -11539,7 +11627,7 @@ entries:
     date: '1960-07-12'
     thread: congo
     c: 'The Congo''s cabinet asks for American troops;{1} Eisenhower declines and points to the UN.{2} Kasavubu and Lumumba appeal to the UN.{3} The request is for a 3,000-man armed force, the United States having about 2,000 residents there, mainly missionaries; Hagerty: it would be better for the Congo if no troops came from "any of the large Western nations."{4}'
-    n: 'FRUS 1958–60, XIV, doc. [119](https://history.state.gov/historicaldocuments/frus1958-60v14/d119) (Herter to Timberlake, telegram 63, 9:34 p.m.: "Congo proposal to send US troops" taken up by the Secretary with Defense; the Kasavubu–Lumumba request to the UN, n.3, UN doc. S/4382). FRUS 1958–60, XIV, docs. [116](https://history.state.gov/historicaldocuments/frus1958-60v14/d116) (Timberlake on the request), [117](https://history.state.gov/historicaldocuments/frus1958-60v14/d117) (Eisenhower and Herter). [[w.fursenko-khrushchevs-cold-war]], 307–8 (the appeal to the UN, troops from neutral countries); [[w.watson-into-the-missile-age]], 761 (Hagerty: no troops from a major Western nation); [[w.cq-weekly-report]], July 15, 1960, 1252. See [[cal.1960-06-30.congo]]. Names: Eisenhower, Kasavubu, Lumumba, Hagerty.'
+    n: 'FRUS 1958–60, XIV, doc. [119](https://history.state.gov/historicaldocuments/frus1958-60v14/d119) (Herter to Timberlake, telegram 63, 9:34 p.m.: "Congo proposal to send US troops" taken up by the Secretary with Defense; the Kasavubu–Lumumba request to the UN, n.3, UN doc. S/4382). FRUS 1958–60, XIV, docs. [116](https://history.state.gov/historicaldocuments/frus1958-60v14/d116) (Timberlake on the request), [117](https://history.state.gov/historicaldocuments/frus1958-60v14/d117) (Eisenhower and Herter). [[w.fursenko-khrushchevs-cold-war]], 307–8 (the appeal to the UN, troops from neutral countries); [[w.watson-into-the-missile-age]], 761 (Hagerty: no troops from a major Western nation); [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2. See [[cal.1960-06-30.congo]]. Names: Eisenhower, Kasavubu, Lumumba, Hagerty.'
     src:
       c: de0b252a
       rows:
@@ -11548,6 +11636,7 @@ entries:
         - 'w.watson-into-the-missile-age 761: 2'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d119: 1, 3'
         - 'w.cq-weekly-report July 15, 1960, 1252: 4'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 2: 1, 2'
     tags: [name:kasavubu-joseph, name:lumumba-patrice, name:eisenhower-dwight-d, name:herter-christian-a, a:polity:zr, name:hagerty-james-c]
   - id: cal.1960-07-12.soviet-union
     when: July 12–13
@@ -11571,7 +11660,7 @@ entries:
     follows:
       - cal.1960-07-12.elections-1960-los-angeles-38
     c: 'Democratic platform adopted, the civil rights plank as written;{1} the South''s minority report refused.{2} "The peaceful demonstrations for first-class citizenship" a signal. Medical care for the aged "as part of the time-tested Social Security insurance system." Growth at 5 percent a year.{3} CQ: adopted at 9:43 p.m. after 2 hours and 12 minutes of debate.{4} Southern dissatisfaction congeals on the plank.{5} The platform calls for deleting the self-judging reservation on the World Court''s jurisdiction.{6} CQ: the platform, about 20,000 words.{7}'
-    n: '[1960 Democratic Party Platform](https://www.presidency.ucsb.edu/documents/1960-democratic-party-platform). [[w.schlesinger-robert-kennedy-and-his]], 215–16 (the civil rights plank); [[w.mann-walls-of-jericho]], 272–74 (the civil rights plank; the minority report refused by voice vote, the South asking no roll call); [[w.wofford-of-kennedys-and-kings]], 51–52 (the plank the fullest of the drafts Wofford, Hughes and Chayes wrote for Bowles, adopted by the platform committee "with only minor modifications"; not the convention''s vote); [[w.committee-official-report-of-the]], 97–98 (the platform adopted by voice vote after Ervin''s motion to strike the civil rights section was refused; the Proceedings print the proposed platform as Bowles presented it, 64–73, its civil rights section at 72–73); [[w.committee-official-report-of-the]], 79–80, 97 (Ervin''s motion to strike the civil rights portions, for the minority report, refused by voice vote, "the Noes have it"); [[w.cq-weekly-report]], July 15, 1960, 1226; [[w.cq-weekly-report]], July 15, 1960, 1227; [[w.cq-weekly-report]], Sept. 2, 1960, 1522. The convention: [[w.white-making-of-the-president]]; [[w.caro-passage-of-power]], 98–108 (the convention; not the platform). [[w.kallina-kennedy-v-nixon]], 139–40 (the civil rights plank); [[w.cq-weekly-report]], Sept. 9, 1960, 1574. [[w.branch-parting-the-waters]], 318–19 (the plank pressed by the Kennedy workers; the minority report voted down); [[w.cq-weekly-report]], July 15, 1960, 1226. Check: Mann, 274, from CQ''s Weekly Report of July 15, 1960, has the minority report refused by voice vote. To check: [[w.mailer-superman-comes-to-the]]; [[w.pietrusza-1960]]; [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.casey-making-of-a-catholic]]; [[w.dallek-lone-star-rising]]; [[w.odonnell-johnny-we-hardly-knew]].'
+    n: '[1960 Democratic Party Platform](https://www.presidency.ucsb.edu/documents/1960-democratic-party-platform). [[w.schlesinger-robert-kennedy-and-his]], 215–16 (the civil rights plank); [[w.mann-walls-of-jericho]], 272–74 (the civil rights plank; the minority report refused by voice vote, the South asking no roll call); [[w.wofford-of-kennedys-and-kings]], 51–52 (the plank the fullest of the drafts Wofford, Hughes and Chayes wrote for Bowles, adopted by the platform committee "with only minor modifications"; not the convention''s vote); [[w.committee-official-report-of-the]], 97–98 (the platform adopted by voice vote after Ervin''s motion to strike the civil rights section was refused; the Proceedings print the proposed platform as Bowles presented it, 64–73, its civil rights section at 72–73); [[w.committee-official-report-of-the]], 79–80, 97 (Ervin''s motion to strike the civil rights portions, for the minority report, refused by voice vote, "the Noes have it"); [[w.cq-weekly-report]], July 15, 1960, 1226; [[w.cq-weekly-report]], July 15, 1960, 1227; [[w.cq-weekly-report]], Sept. 2, 1960, 1522. The convention: [[w.white-making-of-the-president]]; [[w.caro-passage-of-power]], 98–108 (the convention; not the platform). [[w.kallina-kennedy-v-nixon]], 139–40 (the civil rights plank); [[w.cq-weekly-report]], Sept. 9, 1960, 1574. [[w.branch-parting-the-waters]], 318–19 (the plank pressed by the Kennedy workers; the minority report voted down). Check: Mann, 274, from CQ''s Weekly Report of July 15, 1960, has the minority report refused by voice vote. To check: [[w.mailer-superman-comes-to-the]]; [[w.pietrusza-1960]]; [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.casey-making-of-a-catholic]]; [[w.dallek-lone-star-rising]]; [[w.odonnell-johnny-we-hardly-knew]].'
     src:
       c: af53242e
       rows:
@@ -13448,8 +13537,13 @@ entries:
     date: '1960-07-12'
     place: washington
     thread: congress
-    c: The Federal Hazardous Substances Labeling Act becomes law, its violations open to restraint by injunction.
-    n: '[[w.hr-rep-88-914]], 49. To check: Public Law 86-613, 74 Stat. 378 (cited by [[w.hr-rep-88-914]], 49).'
+    c: The Federal Hazardous Substances Labeling Act becomes law, its violations open to restraint by injunction.{1}
+    n: '[[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 20. To check: Public Law 86-613, 74 Stat. 378 (cited by [[w.hr-rep-88-914]], 49).'
+    src:
+      c: 200bf94d
+      rows:
+        - 'w.hr-rep-88-914 49: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 20: 1'
   - id: cal.1960-07-12.africa-3
     when: July 12
     date: '1960-07-12'
@@ -13630,13 +13724,17 @@ entries:
     thread: elections-1960
     also: [medicare, health, welfare]
     part_of: cal.1960-07-12.elections-1960
-    c: 'The platform, on health and age: medical care for the aged under Social Security, no "pauper''s oath"; aid to medical schools, hospitals and research; a White House conference on heart disease and cancer; retirement benefits raised, the minimum from $33 to $50 a month; disability without the age-50 test. Those never eligible for Social Security get matching benefits from general revenue; it would expand Hill-Burton and mental health aid, raise the $1,200 earnings limit and bar age discrimination by government contractors.{1} For the aged it also promises direct housing loans and higher nursing-home standards.{2}'
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1242, 1243; [[w.cq-weekly-report]], July 15, 1960, 1243.'
+    c: 'The platform, on health and age: medical care for the aged under Social Security, no "pauper''s oath";{3} aid to medical schools, hospitals and research; a White House conference on heart disease and cancer; retirement benefits raised, the minimum from $33 to $50 a month; disability without the age-50 test. Those never eligible for Social Security get matching benefits from general revenue; it would expand Hill-Burton and mental health aid, raise the $1,200 earnings limit and bar age discrimination by government contractors.{4} For the aged it also promises direct housing loans and higher nursing-home standards.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1242, 1243; [[w.cq-weekly-report]], July 15, 1960, 1243; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12.'
     src:
       c: c05da9b9
       rows:
-        - 'w.cq-weekly-report July 15, 1960, 1242, 1243: 1'
+        - 'w.cq-weekly-report July 15, 1960, 1242, 1243: 3, 4'
         - 'w.cq-weekly-report July 15, 1960, 1243: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 12: 3'
     tags: [city:los-angeles, state:ca]
   - id: cal.1960-07-12.elections-1960-23
     when: July 12
@@ -13788,7 +13886,7 @@ entries:
     follows:
       - cal.1960-07-13.congo-6
     c: 'Security Council, overnight: a UN force for the Congo, Belgium to withdraw its troops;{1} 8–0, China, France, Britain abstaining.{2} An attempt to adjourn about 11 p.m. fails, Lodge resisting it. Three Soviet amendments fail: to condemn Belgian "armed aggression" and to call for "immediate" withdrawal, each 7 to 2, 2 abstaining; and to draw the force wholly from African states, 5 to 4, 2 abstaining. Lodge votes for the resolution, though not liking its paragraph on the Belgians, and says the United States reads the withdrawal as coming only as the UN arrives, as in Gaza. The session ends about 3:45 a.m.{3} The Council agrees to speed a stop-gap UN force drawn mostly from African nations. Sobolev charges the American Ambassador to the Congo with intervening, and says the United States is using Ralph Bunche, the UN under secretary in the Congo, to broaden plans for Western intervention; Lodge: "outrageous and untrue."{4}'
-    n: 'FRUS 1958–60, XIV, doc. [124](https://history.state.gov/historicaldocuments/frus1958-60v14/d124) (Lodge''s account to Herter, July 14, 9:05 a.m.; the resolution, n.2: 8 votes to 0, China, France and the United Kingdom abstaining; the Soviet amendments, n.3); [S.C. Res. 143](https://docs.un.org/S/RES/143%281960%29). FRUS 1958–60, XIV, doc. [122](https://history.state.gov/historicaldocuments/frus1958-60v14/d122) (the instructions to Lodge). [[w.fursenko-khrushchevs-cold-war]], 308 (the Soviet delegate instructed to support it; 8–0); [[w.poole-joint-chiefs-of-staff]], 256; [[w.bissell-reflections-of-a-cold]], 143 (the UN asks Belgium to withdraw and sends a force); [[w.ball-past-has-another-pattern]], 227 (the Security Council''s resolution, July 13, 1960, calling on Belgium to withdraw and authorizing the Secretary-General to give military assistance; Hammarskjöld approves a UN force; not the vote or the abstentions); [[w.watson-into-the-missile-age]], 761 (the Security Council "on 14 July authorized Secretary General Dag Hammarskjöld to provide military assistance"; a force of troops from African nations, Sweden and Ireland; not Belgium''s withdrawal, the vote or the abstentions); [[w.cq-weekly-report]], July 15, 1960, 1252. The time is the first day''s. Check: Poole, 256, dates the resolution July 14. The order: after [[cal.1960-07-13.congo-6]], FRUS 1958–60, XIV, doc. [123](https://history.state.gov/historicaldocuments/frus1958-60v14/d123) ("Just prior to opening of SC meeting tonight"). Check: the time range, which opens July 12; the session ended about 3:45 a.m. July 14 (FRUS 1958–60, XIV, doc. [124](https://history.state.gov/historicaldocuments/frus1958-60v14/d124)). To check: UN doc. S/PV.873; [[w.current-documents-1960]], 525–528 (Hammarskjöld''s and Lodge''s statements; cited by FRUS 1958–60, XIV, doc. [124](https://history.state.gov/historicaldocuments/frus1958-60v14/d124) n.1). See [[cal.1960-06-30.congo]]. Names: Sobolev, Bunche.'
+    n: 'FRUS 1958–60, XIV, doc. [124](https://history.state.gov/historicaldocuments/frus1958-60v14/d124) (Lodge''s account to Herter, July 14, 9:05 a.m.; the resolution, n.2: 8 votes to 0, China, France and the United Kingdom abstaining; the Soviet amendments, n.3); [S.C. Res. 143](https://docs.un.org/S/RES/143%281960%29). FRUS 1958–60, XIV, doc. [122](https://history.state.gov/historicaldocuments/frus1958-60v14/d122) (the instructions to Lodge). [[w.fursenko-khrushchevs-cold-war]], 308 (the Soviet delegate instructed to support it; 8–0); [[w.poole-joint-chiefs-of-staff]], 256; [[w.bissell-reflections-of-a-cold]], 143 (the UN asks Belgium to withdraw and sends a force); [[w.ball-past-has-another-pattern]], 227 (the Security Council''s resolution, July 13, 1960, calling on Belgium to withdraw and authorizing the Secretary-General to give military assistance; Hammarskjöld approves a UN force; not the vote or the abstentions); [[w.watson-into-the-missile-age]], 761 (the Security Council "on 14 July authorized Secretary General Dag Hammarskjöld to provide military assistance"; a force of troops from African nations, Sweden and Ireland; not Belgium''s withdrawal, the vote or the abstentions); [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 2. The time is the first day''s. Check: Poole, 256, dates the resolution July 14. The order: after [[cal.1960-07-13.congo-6]], FRUS 1958–60, XIV, doc. [123](https://history.state.gov/historicaldocuments/frus1958-60v14/d123) ("Just prior to opening of SC meeting tonight"). Check: the time range, which opens July 12; the session ended about 3:45 a.m. July 14 (FRUS 1958–60, XIV, doc. [124](https://history.state.gov/historicaldocuments/frus1958-60v14/d124)). To check: UN doc. S/PV.873; [[w.current-documents-1960]], 525–528 (Hammarskjöld''s and Lodge''s statements; cited by FRUS 1958–60, XIV, doc. [124](https://history.state.gov/historicaldocuments/frus1958-60v14/d124) n.1). See [[cal.1960-06-30.congo]]. Names: Sobolev, Bunche.'
     src:
       c: ac5bdf65
       rows:
@@ -13801,6 +13899,7 @@ entries:
         - 'w.watson-into-the-missile-age 761: ?'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d124: 3'
         - 'w.cq-weekly-report July 15, 1960, 1252: 4'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 2: 1'
     tags: [name:lodge-henry-cabot, a:polity:zr, a:polity:be, a:polity:prc, a:polity:fr, a:polity:uk, a:polity:us, a:place:gaza, name:sobolev-arkady-n, name:bunche-ralph-j]
     time_range:
       - 1960-07-12T22:00Z
@@ -18553,10 +18652,10 @@ entries:
     thread: conservation
     follows:
       - cal.1960-07-01.conservation
-    c: H.R. 7634, the rivers and harbors bill, signed.{1} A $1.4 million water-projects authorization, like bills he vetoed in 1956 and 1958.{2} It is Pub. L. 86-645.{3}
-    n: '[[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 2, 1960, ii. CQ''s Boxscore gives the day. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii. Check: the place. Check: CQ (1252) prints ''$1.4-million''; H.R. 7634 as cleared is $1,441,194,300 ([[cal.1960-07-01.conservation]]). The order: after [[cal.1960-07-01.conservation]], [[w.cq-weekly-report]], July 15, 1960, 1252 (the signing of H.R. 7634 after it cleared).'
+    c: 'H.R. 7634, the rivers and harbors bill, signed.{1} A $1.4 million water-projects authorization, like bills he vetoed in 1956 and 1958.{2} It is Pub. L. 86-645.{3} CQ: more than $1.4 billion for 130 projects, signed ''without a murmur'' though Dirksen had hinted at a veto when the Senate added over 80 projects worth $925 million, the largest, $115 million for Illinois Waterway locks, dropped in conference; Eisenhower also took a public works appropriation with 55 new water projects, 23 added over his requests.{4}'
+    n: '[[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 2, 1960, ii. CQ''s Boxscore gives the day. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 16. Check: the place. Check: CQ (1252) prints ''$1.4-million''; H.R. 7634 as cleared is $1,441,194,300 ([[cal.1960-07-01.conservation]]). The order: after [[cal.1960-07-01.conservation]], [[w.cq-weekly-report]], July 15, 1960, 1252 (the signing of H.R. 7634 after it cleared). Names: Dirksen.'
     src:
-      c: '46003054'
+      c: 92a13c94
       rows:
         - 'w.cq-weekly-report July 15, 1960, ii: 1'
         - 'w.cq-weekly-report July 15, 1960, 1252: 2'
@@ -18564,6 +18663,8 @@ entries:
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, ii: 1, 2, 3'
         - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 16: 1, 4'
+    tags: [name:dirksen-everett]
   - id: cal.1960-07-14.latin-america-5
     when: July 14
     date: '1960-07-14'
@@ -18582,8 +18683,13 @@ entries:
     thread: cities-and-housing
     follows:
       - cal.1960-06-30.cities-and-housing
-    c: Eisenhower signs H.R. 7903, extending for two years the veterans' home-loan guarantee and direct-loan programs, which the Administration had opposed before passage.
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1252. Check: [[cal.1960-07-07.congress]] has Eisenhower announce he intends to pocket veto a bill extending the veterans'' home loan program. The order: after [[cal.1960-06-30.cities-and-housing]], [[w.cq-weekly-report]], July 15, 1960, 1252 (the signing of H.R. 7903 after its passage). Names: Eisenhower.'
+    c: Eisenhower signs H.R. 7903, extending for two years the veterans' home-loan guarantee and direct-loan programs, which the Administration had opposed before passage.{1}
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 14. Check: [[cal.1960-07-07.congress]] has Eisenhower announce he intends to pocket veto a bill extending the veterans'' home loan program. The order: after [[cal.1960-06-30.cities-and-housing]], [[w.cq-weekly-report]], July 15, 1960, 1252 (the signing of H.R. 7903 after its passage). Names: Eisenhower.'
+    src:
+      c: e877b3f9
+      rows:
+        - 'w.cq-weekly-report July 15, 1960, 1252: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 14: 1'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-07-14.congress
     when: July 14
@@ -18618,6 +18724,14 @@ entries:
     c: Eisenhower proclaims that the Secretary of State may invite foreign nations to the 1960 Pacific Festival at San Francisco, Sept. 9–18.
     n: '[[w.cq-weekly-report]], July 22, 1960, 1325. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d, city:san-francisco, ok:fields-place]
+  - id: cal.1960-07-14.transportation
+    when: July 14
+    date: '1960-07-14'
+    thread: transportation
+    also: [congress]
+    c: Eisenhower signs the highway bill, H.R. 10495, raising the fiscal 1962 and 1963 authorizations for the ABC (primary, secondary and urban) roads, which have first claim on the Highway Trust Fund, from $900 million to $925 million.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 15. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-07-15.elections-1960
     when: July 15
     date: '1960-07-15'
@@ -22706,7 +22820,7 @@ entries:
     date: '1960-07-20'
     thread: economy
     c: 'Fiscal 1960 closes with a surplus of $1.1 billion: receipts $78.4 billion, expenditures $77.3 billion.{1} Fiscal 1959''s deficit near $12.5 billion.{2} Eisenhower says the surplus shows "fiscal responsibility": $851.6 million above the $216.5 million predicted Jan. 18. The Treasury puts it to less spending than expected, notably farm subsidies, veterans'' benefits, Export-Import Bank payments and foreign military aid. Expenditures $77,299,441,235, receipts $78,367,542,589; January''s estimates, $78,383,481,000 and $78.6 billion.{3} His statement does not refer to the $4.2 billion surplus he predicted in January for fiscal 1961.{4}'
-    n: 'Statement by the President on the Budget Surplus for Fiscal Year 1960, [1960–61 Pub. Papers 583](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=635). [[w.stein-fiscal-revolution-in-america]], 346, 371 (the swing to surplus; fiscal 1959''s deficit); [[w.cq-weekly-report]], July 22, 1960, 1305; [[w.cq-weekly-report]], July 22, 1960, iv; [[w.cq-weekly-report]], July 29, 1960, 1343. To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower.'
+    n: 'Statement by the President on the Budget Surplus for Fiscal Year 1960, [1960–61 Pub. Papers 583](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=635). [[w.stein-fiscal-revolution-in-america]], 346, 371 (the swing to surplus; fiscal 1959''s deficit); [[w.cq-weekly-report]], July 22, 1960, 1305; [[w.cq-weekly-report]], July 22, 1960, iv; [[w.cq-weekly-report]], July 29, 1960, 1343; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 8. To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower.'
     src:
       c: b570f852
       rows:
@@ -22716,6 +22830,7 @@ entries:
         - 'w.cq-weekly-report July 22, 1960, 1305: 3, 4'
         - 'w.cq-weekly-report July 22, 1960, iv: 1'
         - 'w.cq-weekly-report July 29, 1960, 1343: date'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 8: 1'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-07-20.elections-1960
     when: July 20
@@ -24877,8 +24992,16 @@ entries:
     when: July 22
     date: '1960-07-22'
     thread: program
-    c: Eisenhower receives a progress report of the Committee on National Goals from its chairman, Henry M. Wriston, who tells reporters the final report will wait until after the November elections, to keep it apart from partisan politics; under study, among other matters, birth control, labor legislation and medical care for the aged.
-    n: '[[w.cq-weekly-report]], July 29, 1960, 1343. Names: Eisenhower, Wriston.'
+    c: Eisenhower receives a progress report of the Committee on National Goals from its chairman, Henry M. Wriston, who tells reporters the final report will wait until after the November elections, to keep it apart from partisan politics;{2} under study, among other matters, birth control, labor legislation and medical care for the aged.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 29, 1960, 1343; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 28. Names: Eisenhower, Wriston.'
+    src:
+      c: 45496ada
+      rows:
+        - 'w.cq-weekly-report July 29, 1960, 1343: 2, 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 28: 2'
     tags: [name:eisenhower-dwight-d, name:wriston-henry-m]
   - id: cal.1960-07-22.health
     when: July 22
@@ -28448,8 +28571,14 @@ entries:
     date: '1960-07-26'
     place: nyc
     thread: soviet-union
-    c: 'Security Council on the RB-47: the Soviet complaint rejected, 2–9; the American resolution for an inquiry, and an Italian one for the Red Cross, vetoed.'
-    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (editorial note), [161](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d161) (Eisenhower, July 19). The Council met at 3 p.m. and rose at 9.25 p.m.: [S/PV.883](https://undocs.org/S/PV.883). Check: the day; FRUS 1958–60, II, doc. 196 n.4 puts the votes on the U.S. and Italian resolutions, and the Soviet vetoes, on July 29 (S/PV.883 and Add.1). See [[cal.1960-07-11.soviet-union]].'
+    c: 'Security Council on the RB-47: the Soviet complaint rejected, 2–9;{1} the American resolution for an inquiry, and an Italian one for the Red Cross, vetoed.{2}'
+    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (editorial note), [161](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d161) (Eisenhower, July 19). The Council met at 3 p.m. and rose at 9.25 p.m.: [S/PV.883](https://undocs.org/S/PV.883). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. Check: the day; FRUS 1958–60, II, doc. 196 n.4 puts the votes on the U.S. and Italian resolutions, and the Soviet vetoes, on July 29 (S/PV.883 and Add.1). See [[cal.1960-07-11.soviet-union]].'
+    src:
+      c: db6256bf
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157: 1, 2'
+        - 'https://undocs.org/S/PV.883: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 1'
     time_range:
       - 1960-07-26T19:00Z
       - 1960-07-27T01:25Z
@@ -34602,3 +34731,10 @@ entries:
     also: [intelligence]
     c: 'The air training program gets under way: Cuban pilot recruits are screened, 12 AD-5s negotiated with Defense and 75 instructors and maintenance men asked of the Navy.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, par. 30). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1960-07.economy-3
+    when: July, late
+    date: 1960-07
+    at: before 1960-07-31
+    thread: economy
+    c: By the end of July the yield on three-month Treasury bills is down to 2.3 percent and on Treasury bonds to 3.87, the urgency of lifting the interest ceiling diminishing week by week.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 9.'
