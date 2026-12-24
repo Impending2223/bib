@@ -4990,3 +4990,11 @@ Undated in the book, for another source:
 #### Records
 
 - Whether Khrushchev's secret journey to Rumania (XVII, 2: cal.1963.soviet-union-leadership-2) is the Bucharest meeting of cal.1963.soviet-union (the Presidium set it for June 24, 1963), against the report's note putting it in August: the Romanian and Presidium records.
+
+## FRUS 1964-68, April 1-2, 1964 (frus-1964-04-1, merged Dec. 23, 2026)
+
+- cal.1964-04-01.latin-america-2: the text of Ball's 3 a.m. telegram, which FRUS 1964-68, XXXI, doc. 204 says has not been found.
+- cal.1964-03-19.soviet-union (the RB-66): whether Khrushchev's account of Rusk's assurances is of that talk; FRUS 1964-68, XIV, docs. 9 and 16.
+- cal.1964-04-02.soviet-union-5: the day and place of Khrushchev's goulash speech in Hungary (Pravda, early April 1964).
+- cal.1964-03-31.ethiopia: the end of the Khartoum talks between Ethiopia and Somalia and the day of the Hargeisa raid (FRUS 1964-68, XXIV, doc. 291 gives neither).
+- cal.1964-03-23.foreign-aid-4: McNamara's day before the House Foreign Affairs Committee (the hearings on H.R. 10502).
