@@ -1,0 +1,117 @@
+patch: frus-merge-check-1966-04-2
+by: 'merger of frus-check-1966-04-2 (Sonnet): parts named, two splits, and a clause of XXII, doc. 128'
+ops:
+- add:
+    entry:
+      id: cal.1966-04-11.laos-4
+      when: Apr. 11
+      date: '1966-04-11'
+      place: washington
+      thread: laos
+      also:
+      - cambodia
+      follows:
+      - cal.1966-04-09.laos
+      c: Aldrich of State's legal office on the draft rules for firing into Laos, suggests a flat ban on attacking villages or occupied areas, JCS approval in advance save in emergencies, and self-defense only.
+      n: '[FRUS 1964–68, XXVIII, doc. 230](https://history.state.gov/historicaldocuments/frus1964-68v28/d230) (n.3). Made public: FRUS 1964–68, XXVIII (1998). To check: Aldrich to Miller, Apr. 11, 1966, Central Files, POL 27 VIET S (cited by FRUS 1964–68, XXVIII, doc. 230 n.3). Names: Aldrich.'
+      tags:
+      - name:aldrich-george-h
+- edit:
+    id: cal.1966-04-09.laos-2
+    base: 18ef2d16
+    set:
+      c: 'Bowman: letting troops fire into and maneuver in Laos is what is new, Laos having already authorized bombing enemy-held areas; the Laotians would want it kept secret, and it is likelier than air action to be seen and reported, their political reaction perhaps more serious. He doubts Souvanna would much mind an occasional self-defense action coming out, but Souvanna minds attacks on villages, which the draft would allow where a U.S. commander thought it needed to save his force; sound out the Laotians first, or rule them all out. Very few villages lie along the border, Bowman notes.{1}'
+      n: '[FRUS 1964–68, XXVIII, doc. 230](https://history.state.gov/historicaldocuments/frus1964-68v28/d230). Made public: FRUS 1964–68, XXVIII (1998). Aldrich''s Apr. 11 suggestion (n.3) is told apart, under its own day. Names: Bowman, Souvanna Phouma.'
+      src:
+        c: f5684cf0
+        rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d230: 1'
+    kind: correct
+- tag:
+    id: cal.1966-04-09.laos-2
+    remove:
+    - name:aldrich-george-h
+- add:
+    entry:
+      id: cal.1966-04-17.middle-east-iran-arms-4
+      when: Apr. 17
+      date: '1966-04-17'
+      place: tehran
+      thread: middle-east-iran-arms
+      part_of: cal.1966-04-17.middle-east-iran-arms
+      c: The Shah, to Hare, wants no foreign intervention, even American, save against Soviet aggression, which is unlikely; Moscow would leapfrog Iran into the Middle East, its penetration of the UAR and the Red Sea well advanced; Iran must protect Khuzistan; disarmament is possible only if the Arab military are controlled.
+      n: '[FRUS 1964–68, XXII, doc. 131](https://history.state.gov/historicaldocuments/frus1964-68v22/d131) (para. 2). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Hare.'
+      tags:
+      - name:pahlavi-mohammed-reza
+      - name:hare-raymond-a
+- edit:
+    id: cal.1966-04-17.middle-east-iran-arms
+    base: da1430ef
+    set:
+      c: 'Hare with the Shah, an hour and a half, also on arms and the Gulf: Iraq unpredictable and Arabs ready tools of the Communists, so Iran must be able to meet regional threats; Soviet aims unchanged, the West''s oil supply in view, arms pouring into Egypt, Iraq and Syria. Hare brings Rusk''s greetings, notes Iraq fresh from there, discounts alarm, praises reforms, promises attention and stresses development with security.{1} On leaving, the Shah sends Johnson and Rusk his best wishes. Told apart: intervention; arms; CENTO.{2}'
+      n: '[FRUS 1964–68, XXII, doc. 137] (para. 2h and n.4: Hare''s visit of late April and early May). [FRUS 1964–68, XXII, doc. 131](https://history.state.gov/historicaldocuments/frus1964-68v22/d131) (telegram 1397, sent Apr. 18, 0745Z, paras. 1–2 and 5; the Shah on intervention is told apart). Made public: FRUS 1964–68, XXII (1999). The telegram settles how Iran would meet threats. Names: Hare, Pahlavi, Rusk, Johnson.'
+      src:
+        c: 9133eda3
+        rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v22/d131: 1, 2'
+    kind: correct
+- edit:
+    id: cal.1966-04-11.europe-and-the-alliance
+    base: 3bdf2178
+    set:
+      c: 'Rusk to Johnson: France''s defection will raise nuclear sharing; the Dutch ambassador has called to urge taking it up, and Erhard raised it with Ball in Germany about ten days ago. Settle rather than postpone, for delay keeps the "hardware" quarrel open, stalls any solution, helps Soviet propaganda and breeds a British–German issue; Holifield believes the NATO crisis lets their differences be bridged with less trouble in Congress. The choice need not be posed as hardware against consultation only.{1} Rusk suggests talking it over with McNamara, Ball and Acheson when Johnson is back, to get his guidance. Told apart: why it has stayed unresolved; tripartite talks; a plan.{2}'
+    kind: reword
+- edit:
+    id: cal.1966-04-11.australia-new-zealand
+    base: d8d605d4
+    set:
+      c: 'Rusk, with William Bundy and Conlon, and Hasluck, Plimsoll and Waller, noon, on Britain east of Suez. Rusk: in January Healey gave no sign the British mean to stay in mainland Southeast Asia, and both parties vied to rule out Vietnam; a retreat from Singapore to Perth holds no interest. Hasluck: Australia wants them on the mainland and in Singapore; Healey said they cannot stay for ever, the choice Australia or beyond Suez; the government is divided, pressure must go on. Rusk: if they are itching to leave, little squeezing will do it. Told apart: why Britain should stay; joint planning and commands; Britain''s intentions and Singapore; Australia''s bases; Australia''s memorandum.'
+    kind: reword
+- edit:
+    id: cal.1966-04-13.vietnam-pacification
+    base: 32722adb
+    set:
+      c: 'Komer to Johnson, preliminary views after a week in Vietnam, on pacification, manpower and ports: working relations set with Lodge, Porter and Westmoreland; McNamara and Porter urge periodic visits. The civil program, lagging behind the military as Vance reported, must now have priority, above all for manpower. First cadres, police and anti-inflation; he and Porter will submit a directive. He got in and out with almost no press notice.{1} Westmoreland, agreeing in principle, is less eager; the civil side may be trying to do too much and doing nothing well, and some programs may wait; Komer and Porter also have recommendations on new program emphases.{2} Komer and Porter: the "gut problem" is "a scattergun rather than a rifle approach." Told apart: why the civil side comes first; manpower and ports; the war, Saigon''s politics and staff.{3}'
+    kind: expand
+- edit:
+    id: cal.1966-04-13.west-germany
+    base: a1048fa4
+    set:
+      c: 'Barzel, majority leader in the Bundestag, with Knappstein and Lilienfeld, to Rusk and Puhan: Germany must do something on reunification amid dismay over relations with France; its peace note of Mar. 25 was useful, and the 1962 and 1963 proposals might be dusted off; he thanks for the advice to Gerstenmaier on a Bundestag sitting in Berlin but wants it looked at again; passes and prisoner releases show some progress, more is needed. If Moscow asks what a united Germany would look like, the Allies must say; the 1945 agreements promised Allies and Germans a settlement of borders, and at the table frontiers can be agreed. Told apart: Rusk''s replies.'
+    kind: expand
+- edit:
+    id: cal.1966-04-12.vietnam-3
+    base: 8b99c511
+    set:
+      c: 'McNamara, with McNaughton, and Hasluck, with Plimsoll, Hicks and Waller, 4:30–5:15: the war goes well militarily, the politics discouraging; Kỳ may not survive; the army could fragment; Americans ask why die for people who cannot discipline themselves. Hasluck suggests a reshuffle or civilian rule. McNamara: bombs fall at three times the Korean War rate, and by I and II Corps reports ground operations are off 25–40 percent from March; 200,000 men there, 20,000 coming, 385,000 planned by year''s end, all reversed should Australia drop its commitment. Hasluck: Australia will go on; Vietnam will be the December election issue; plan closely. Told apart: four-power talks; Japan and India; the Indian Ocean; leaving Vietnam; Asians'' share.'
+    kind: reword
+- edit:
+    id: cal.1966-04-14.latin-america
+    base: 29d259f0
+    set:
+      c: 'Johnson flies by helicopter from the Ranch to Randolph Field, San Antonio, and by Air Force One to Mexico City, landing 5:30 p.m. President Díaz Ordaz greets him with an abrazo; Johnson speaks at the airport. The two ride in an open limousine the fourteen kilometers to Los Pinos, nearly three hours through almost three million people. By Valenti''s account.{1} On the visit he dedicates a statue of Abraham Lincoln at Mexico City. Told apart: cotton; new exchanges; Mexico''s economy; the Dominican Republic; sulphur.{2}'
+    kind: expand
+- edit:
+    id: cal.1966-04-14.latin-america-mexico
+    base: b28cbd64
+    set:
+      c: Johnson and Díaz Ordaz at Los Pinos, the evening of the 14th and the morning of the 15th, on cotton. On cotton Díaz Ordaz tells of Mexico's losses from falling prices, blames Soviet resale at low prices and wants a world agreement, the U.S. and Latin producers holding over half the market; he praises U.S. restraint and the new International Cotton Institute under Rodríguez Adame; Johnson will keep studying ways to stabilize prices, warning synthetics would gain from too high a price.
+      n: '[FRUS 1964–68, XXXI, doc. 358] (the agreements of Apr. 15 with Díaz Ordaz, followed up). [FRUS 1964–68, XXXI, doc. 356](https://history.state.gov/historicaldocuments/frus1964-68v31/d356) (drafted by Barnes, Apr. 27; n.1, private session Apr. 14, 9:30–10:15 p.m., and with advisers Apr. 15, 9:20–10:37 a.m., by the Daily Diary; n.3, a joint statement). Made public: FRUS 1964–68, XXXI (2004). To check: Johnson''s Daily Diary, Apr. 14–15, 1966, LBJ Library; [1966 Pub. Papers 416–424](https://www.govinfo.gov/content/pkg/PPP-1966-book1/pdf/PPP-1966-book1.pdf#page=492) (the joint statement, 422–424). The memorandum settles the price study; its sulphur talk is told apart. See [[cal.1966-04-14.latin-america]]. Names: Johnson, Díaz Ordaz, Rodríguez Adame.'
+    kind: correct
+- edit:
+    id: cal.1966-04-11.laos-2
+    base: f8aa4c46
+    set:
+      c: 'Sullivan, on hot pursuit and saying so: Lao officials, unlike Cambodian, would not object to hot pursuit of the Viet Cong across the ill-defined border, only to a public claim of it; self-defense should not be hindered, but secrecy will not hold. Best, though Washington will not take it: new rules widely published, highly classified, a leak flatly denied. Most practical: hold them eyes-only with named officers at COMUSMACV, answering a leak "We do not answer hypothetical questions", a real case "no comment"; or decide in Washington and change the rules in the field only when a case arises. Told apart: claiming authority.'
+      n: '[FRUS 1964–68, XXVIII, doc. 231](https://history.state.gov/historicaldocuments/frus1964-68v28/d231) (telegram 1076, sent 0515Z). Made public: FRUS 1964–68, XXVIII (1998). Names: Sullivan.'
+    kind: expand
+    settles:
+    - 'Check: the sentence on discussing it with the Lao government'
+- check:
+    id: cal.1966-04-11.laos-3
+    text: 'Check: the sentence on discussing it with the Lao government, which reads oddly as printed ("I would feel it improvement to discuss this matter with RLG").'
+- add-words:
+    id: cal.1966-04-07.middle-east-iran-arms-2
+    after: end
+    words: Meanwhile, Rostow adds, most of Iran's resources go on to development.
+    text: '[FRUS 1964–68, XXII, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v22/d128)'

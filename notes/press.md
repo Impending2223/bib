@@ -195,3 +195,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
 1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
 1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6
+1967-05-12 | UPI | news story | Fulbright's hearing suggestion that Iran is becoming ripe for revolution (the day is the Shah's complaint's; the story's not given) | FRUS 1964-68, XXII, doc. 195 (story not read) | frus-1967-05-4
+1967-05-15 | *Washington Post* (Childs) | column | "A Coup in Greece; A Bit of Blackmail," on alleged U.S. involvement | FRUS 1964-68, XVI, doc. 290, n.2 (not read) | frus-1967-05-4
+1967-05-19 | *New York Times* (Reston) | column | on De Gaulle's press conference of May 16 | FRUS 1964-68, XIII, doc. 253 (not read) | frus-1967-05-6
+1967-05-20 | *Al Ahram* | article | alleges a plot to set the UN Emergency Force on the Syrian frontier | FRUS 1964-68, XIX, doc. 26 (not read) | frus-1967-05-6

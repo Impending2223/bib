@@ -5623,3 +5623,125 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
 - DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
 - DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.
+## FRUS documents of Feb. 15-17, 1967 (frus-1967-02-5, Dec. 24, 2026)
+- Who Meg is and which Congressmen's letter Johnson means (FRUS 1964-68, V, doc. 83; `cal.1967-02-15.intelligence`).
+- Who "Dick" is, who wrote to Johnson of the Frenchman (V, doc. 83; `cal.1967-02-15.robert-kennedy`).
+- The Washington Star editorial on Robert Kennedy (V, doc. 83; `cal.1967-02-15.robert-kennedy-4`): the Star, by Feb. 15.
+- The number and day of the special estimate State cites (XI, doc. 181 n.6; `cal.1967-02-14.testing-missile-talks`).
+- Whether Lê Trang is the transcript's "Le Chang" (V, doc. 83; `cal.1967-02-15.vietnam-sunflower-4`).
+- Who Ambassador Bell and Admiral Blackburn are (XXII, doc. 187; `cal.1967-02-15.middle-east-iran-arms`).
+- The Nationalist irregulars on the Thai-Lao-Burmese border (XXX, doc. 239; `cal.1967-02-17.taiwan`) may want a thread of their own.
+## FRUS documents of Mar. 1967 (frus-1967-03-2, Dec. 24, 2026)
+- The day of Representative Resnick's meeting with Ojukwu (FRUS 1964-68, XXIV, doc. 376, para. 2; `cal.1967-03-10.nigeria`).
+- Telegram of Mar. 4 and Enugu 434 of Mar. 7 (XXIV, doc. 376, nn.3-4): contents not given.
+- Telegrams 7113 and 7117 from London, McCloy's talks with Thomson and Duckwitz, Mar. 3 and 4 (XIII, doc. 239, n.3; `cal.1967-03-03.europe-and-the-alliance`).
+- McCloy's meetings with the President and the talk with Brandt, for which the editors found no record (XIII, doc. 239, nn.4-5).
+- Dinsmore's telegrams 1231 and 1236 from Taiz (XXI, doc. 87, nn.2-3; `cal.1967-03-09.middle-east-south-arabia-3`, `cal.1967-03-11.middle-east-south-arabia`).
+## FRUS documents of Feb. 24-28, 1967 (frus-1967-02-7, Dec. 24, 2026)
+- The body of Komer's paper of Feb. 28 is not printed and its list of action recommendations was not found (FRUS 1964-68, V, doc. 91 n.3; `cal.1967-02-28.vietnam`): Washington National Records Center, RG 330, FRC 77-0075.
+- Whether and when the MSQ-77 at Site 85 was approved (XXVIII, doc. 278; `cal.1967-02-24.laos-4`): the later documents of XXVIII.
+- Rusk's answer to McGhee's proposals of Feb. 25 (XV, doc. 201; `cal.1967-02-25.west-germany`): XV, after doc. 201.
+- The day of the Czech note on the gold (Prague telegram 1393, not reached; `cal.1967-02-24.czechoslovakia`).
+## FRUS documents of Feb. 18-23, 1967 (frus-1967-02-6, Dec. 24, 2026)
+- Bulletin, Mar. 20, 1967, 473-76: the resolution of the Eleventh Meeting of Consultation and the final act of the Third Special Inter-American Conference; their dates (`cal.1967-02-27.latin-america`).
+- Current Digest of the Soviet Press, Mar. 1, 1967, 3-5, and Keesing's 1967-68, 21881: Kosygin's London press conference and Guildhall speech, with their day (`cal.1967-02.soviet-union`).
+- FRUS XI, docs. 178 and 181, and XV, doc. 200 n.7 (Public Papers 1967, 210-12).
+- NSAM 338 (Revised), FRUS XXXIV, doc. 96; O'Connell's memorandum to the President, doc. 93 (not on this list).
+- Whether Saqqaf went to Kuwait on Feb. 21 (`cal.1967-02-18.middle-east-yemen-2`), and whether the Amsterdam meeting of Feb. 23-24 took place (`cal.1967-02-23.indonesia-2`).
+## FRUS documents of Mar. 1-5, 1967 (frus-1967-03-1, Dec. 24, 2026)
+- The day of Johnson's request to Rostow for a statement on no first use of chemical and biological weapons (X, docs. 154, 173; `cal.1967-03-10.testing`), and McNamara's response (X, doc. 178, not read; `cal.1967-03-17.testing`).
+- SNIE 11-10-67 itself (X, doc. 169; `cal.1967-02-14.testing-missile-talks-5`), its para. 27 here from doc. 172.
+- McGhee's analysis of relations with the Germans, which Rusk answers (XV, doc. 201, not read; `cal.1967-03-01.west-germany`).
+- The country of the Mar. 5 INR summary (XXIV, doc. 332; `cal.1967-03-05.africa`).
+- The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
+## FRUS documents of Mar. 11-17, 1967 (frus-1967-03-3, Dec. 24, 2026)
+- The Chung-Rusk and Kim-McNamara memoranda of Mar. 15 (XXIX, pt. 1, doc. 111, an editorial note; `cal.1967-03-15.korea`, `cal.1967-03-15.japan-and-korea-korean-troops-2`), not read.
+- The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
+## FRUS documents of Mar. 25-31, 1967 (frus-1967-03-5, Dec. 24, 2026)
+- The barrier's code names (Prairie Fire, Muscle Shoals, Dye Marker) and the first site in northeastern Quang Tri, as the volume quotes the Joint Chiefs' history (V, doc. 121): a later account to weigh as a gloss on `cal.1967-03-13.vietnam-barrier`.
+- Jidda telegrams 3391 (Feb. 20) and 3473 (Feb. 25), RG 59, POL 27 YEMEN (XXI, doc. 429 nn.3-4): their content is not given (`cal.1967-03-28.middle-east-yemen-2`).
+- Ten lines not declassified in McConaughy's account of the talk with Wei (XXX, doc. 346 para. 6; `cal.1967-03-29.mongolia-2`).
+- The unprinted records behind "To check:" in the entries of the run, each in the witness registry; none read.
+## FRUS documents of Mar. 18-24, 1967 (frus-1967-03-4, Dec. 24, 2026)
+- Helms's enclosed article by "Sherman", "written some time back" (X, doc. 175; not found by the editors; `cal.1967-03-18.testing-missile-talks`): no date even to the year. CIA, Studies in Intelligence.
+- The DOD paper "for use on the Hill" and the AID/W memorandum Martin answers (XXVII, doc. 343): not identified (`cal.1967-03-23.thailand`).
+- EKN 1398 (XVI, doc. 263): not found (`cal.1967-03-21.cyprus-3`).
+- Polansky of the Berlin mission (XV, doc. 204; `cal.1967-03-17.west-germany`): first name not given; perhaps Sol Polansky.
+- The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
+## FRUS documents of Apr. 1-6, 1967 (frus-1967-04-1, Dec. 24, 2026)
+- XXXIV, doc. 286: the day Title X was enacted is not given; whether the six points come from the July 13, 1968 circular ("Ibid."): Check on `cal.1968-07-13.foreign-aid`.
+- V, doc. 130: the discussion of China, NATO, Cyprus and Iran is not printed; Goodpaster's memorandum is in the Johnson Library, NSF, Name File, Eisenhower.
+- XXXIII, doc. 175: Bator's notes on the White House staff are in XXXIII, doc. 118, part III.
+- XXXIII, doc. 174: a minor administrative matter is not printed.
+- The run's other documents: the unprinted records behind "To check:" in the entries (Saigon 22404 and 25837, Prague, Warsaw, Baghdad, Rawalpindi, Jidda and Cairo telegrams, Talbot's letter of Mar. 31, not found, among them), each in the witness registry; none read.
+## FRUS documents of Apr. 17-20, 1967 (frus-1967-04-4, Dec. 24, 2026)
+- XXXIII, doc. 266: revisions of NSC 5412 were seriously considered at least twice before; the occasions are not given (`cal.1967-04-17.intelligence-5`). Its Tabs B and C are not printed.
+- XXVIII, doc. 280, the Soviet memorandum on Laos that Dobrynin handed Kohler: not on this list, not read (`cal.1967-04-17.laos`).
+- XXVI, doc. 348 nn.1-2: the cover of the Huk study and the CIA weekly review of Feb. 24, 1967, not read (`cal.1967-04-19.philippines`).
+- XXV, doc. 439 nn.2, 4: Pakistan's aide-mémoire of Apr. 15 and Locke's letter of May 1, not read (`cal.1967-04-15.pakistan`).
+- XVIII, doc. 409 nn.3, 5: Beirut telegrams 9452 and 10510, not read (`cal.1967-04-17.lebanon`).
+- XXV, doc. 440 n.2: the Soviet draft declaration of assurances to non-nuclear states, April 1967, not read (`cal.1967-04-19.testing-npt`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+## FRUS documents of Apr. 13-15, 1967 (frus-1967-04-3, Dec. 24, 2026)
+- *American Foreign Policy: Current Documents, 1967*, 911-14, 924-25: Canada's peace proposal of Apr. 11 and the truce statements, not read (`cal.1967-04-11.vietnam-diplomacy`, `cal.1967-04-28.vietnam-diplomacy`). The 1966 volume, 583-87: Goldberg's and Nabrit's statements on South West Africa, not read (`cal.1966-10-12.south-africa`, `cal.1966-10-27.south-africa`).
+- V, doc. 133 n.8, Harriman's memorandum of Apr. 13 to Rusk and Johnson (Harriman Papers), and XXV, doc. 438 n.3, Rostow's memorandum of the talk with Jha (Johnson Library), not read (`cal.1967-04-13.vietnam-diplomacy-3`, `cal.1967-04-15.testing-npt`).
+- XXXIII, docs. 127 and 175 (the Heineman task force's report; Bator's testimony), not on this list (`cal.1967-10.transition-and-staff`, `cal.1967-04-15.transition-and-staff-nsc`).
+## FRUS documents of Apr. 21, 1967 (frus-1967-04-5, Dec. 24, 2026)
+- The coup entry (`cal.1967-04-21.europe-and-the-alliance`) is filed under europe-and-the-alliance though the greece thread exists: for whoever refiles older entries.
+- XVI, doc. 275 n.2: telegram 4794 from Athens, Apr. 22 (the King's account of the coup), not read (`cal.1967-04-21.greece`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+## FRUS documents of Apr. 7-12, 1967 (frus-1967-04-2, Dec. 24, 2026)
+- XXXII, doc. 191 n.4: the 303 Committee's reversal of its objection to the student-election proposal, in doc. 200, not read (`cal.1967-04-07.latin-america-dominican-republic`).
+- XVIII, doc. 401: Johnson's final decisions on aid to Israel, in docs. 406 and 416 n.6, not read (`cal.1967-04-07.israel-5`).
+- XXX, doc. 251 n.2: the Freeman-Gaud memorandum on Taiwan, attached and not printed (`cal.1967-04-08.taiwan`).
+- XIII, doc. 246: the record read gives no place for the Nuclear Planning Group's meeting of Apr. 6-7 (`cal.1967-04-06.europe-and-the-alliance-6`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+## FRUS documents of Apr. 22-26, 1967 (frus-1967-04-6, Dec. 24, 2026)
+- VIII, doc. 120 n.12: no record of Johnson's private talk with Kiesinger on Apr. 26 (`cal.1967-04-24.europe-and-the-alliance`).
+- XXVII, doc. 344 n.2: no record of the East Asia group's meeting with Ambassador Martin set for Apr. 27 (`cal.1967-04-26.thailand`).
+- V, doc. 148 n.3: FVS 14,196 and 14,920, on the run-off, not found (`cal.1967-04-26.vietnam-elections`).
+- VIII, doc. 120 n.7, XXVI, doc. 234 n.2 and XXVII, doc. 344 n.6: Fowler's letter to Colombo, Berger's letter of Mar. 31 and the Thai Working Group's report of Sept. 2, 1966, not found (`cal.1967-04-22.economy-3`, `cal.1967-03-31.indonesia`, `cal.1967-04-26.thailand-3`).
+- XXXII, doc. 313: the date of Rusk's talk with Carrillo Flores on Cuba, "many months ago", not given (`cal.1967-04-22.cuba`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+## FRUS reading list 1967-05-2 (frus-1967-05-2, merged Dec. 24, 2026)
+- FRUS 1964-68, V, doc. 177: the May 19 draft Presidential memorandum, which the drafts in V 161 lead to (cal.1967-05-06.vietnam-program-5).
+- FRUS 1964-68, XXXII, doc. 196: the Dominican CASP paper taken up May 8 (cal.1967-05-05.latin-america-dominican-republic-2).
+- FRUS 1964-68, XXIII, doc. 496: parts II-IV of the Rusk-Adoula talk, not in this list (cal.1967-05-05.congo-2).
+- Embassy Athens telegrams 5000 (Apr. 27), 5047 (May 1) and 5066 (May 3), POL GREECE files (cal.1967-05-05.greece).
+- Embassy Saigon telegrams 24733, 25083, 25233 and airgram A-638 (cal.1967-05-09.vietnam-elections).
+- Johnson's May 23 lunch: President's Daily Diary (cal.1967-05-23.israel).
+## FRUS documents of Apr. 27-30, 1967 (frus-1967-04-7, Dec. 24, 2026)
+- XXIV, doc. 637 n.2: Department telegram 153195, Mar. 10, 1967, on the South West Africa dialogue; only its number and date are given (`cal.1967-04-20.south-africa`).
+- XXIV, doc. 334: the body of NIE 75/76-67 is not printed (CIA, Job 79-R01012A).
+- XXI, doc. 438: State telegrams 181932 and 182453 (doc. 436), Washington's comments on the Yemen mediation.
+- XXXI, doc. 145 n.3: doc. 51, the Ecuadorean President's statements.
+## FRUS documents of May 1-3, 1967 (frus-1967-05-1, Dec. 24, 2026)
+- XIV, 212 n.6 dates Rusk's talk with Dobrynin Jan. 5, 1967; cal.1967-01-04.vietnam has a Rusk–Dobrynin talk of Jan. 4. See V, doc. 7 n.2.
+- XXX, 256: McConaughy dates his talk with Chiang Ching-kuo Apr. 20, the note (n.3) Apr. 28; see Taipei telegram 3390 (cal.1967-05-02.taiwan).
+- XXIX, pt. 1, 116: date the Samsong (Samsung) saccharin scandal.
+- XXIX, pt. 1, 116: identify "George Paek" and "Madam Pak" (their rows in `sources/people.yaml` carry the letter's forms only); "KCP" may be Kim Jong-pil's initials (from memory, unchecked).
+- V, 158 and XXVII, 205: the parts FRUS does not print are in Pike, The Bunker Papers, 1–7 ([[w.bunker-papers]]), and in Central Files, POL 27 VIET S.
+## FRUS documents of May 9-11, 1967 (frus-1967-05-3, Dec. 24, 2026)
+- VIII, 352, n.4: Roth's personal note to Sir Richard Powell has not been found (cal.1967-05-11.trade-4).
+- VIII, 122, n.3: the communique of the EEC Finance Ministers at Munich has not been found (cal.1967-04-24.economy-2).
+- XXX, 259, n.2: the records of Yen Chia-kan's talks with Rusk and Humphrey on May 10 are unprinted (Visit Files, Lot 67 D 587, V-31; Johnson Library, NSF, Country File, China, Visit of C.K. Yen) (cal.1967-05-10.taiwan, cal.1967-05-10.taiwan-6).
+- Other unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+## FRUS documents of May 12-15, 1967 (frus-1967-05-4, Dec. 24, 2026)
+- XIX, 4, n.9: two Americans of the AID mission jailed at Taiz in April; cal.1967-04-26.middle-east-yemen-2 gives one Bureau of Public Roads official arrested. Settle from XXI and XVIII, doc. 417 (cal.1967-05-17.middle-east-yemen).
+- XXII, 195: the day of Fulbright's hearing remark on Iran (before May 12; Senate Foreign Relations), and of Rusk's visit to Tehran at which he warned the Shah (cal.1967-05-12.iran, cal.1967-05-12.iran-4).
+- XXXI, 331: the dead and wounded of the Duran strike, and its day (cal.1967-05-12.latin-america-ecuador-2).
+- XIV, 214, n.1: the day the Walker was scraped (early May); Navy records (cal.1967-05.soviet-union-2).
+- VIII, 354, n.5: the file of George Brown's May 13 message, given as "ibid." (cal.1967-05-13.trade-3).
+- Other unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+## FRUS documents of May 19-20, 1967 (frus-1967-05-6, Dec. 24, 2026)
+- V, 175: Tab C, Bundy's revision of the Rostow draft of the Kosygin letter, not found (n.6) (cal.1967-05-19.vietnam-diplomacy).
+- XIV, 215, n.5: Thompson's telegram 5125 of May 25 and Rusk's May 28 message to Gromyko are only named; the mergers of frus-1967-05-8 to 05-11, which read XIX for those days, compare the thin entries (cal.1967-05-25.soviet-union, cal.1967-05-28.soviet-union).
+- V, 175, n.5: the lunch "the next day" after May 19, against telegram 5016 of May 19 (XIX, 15, n.2) (cal.1967-05-19.soviet-union-3).
+- XIX, 25: Eshkol's remarks on the Sixth Fleet, day not given (Israeli press, May 1967) (cal.1967-05-20.middle-east-six-day-war-6).
+- XIX, 26: the Al Ahram article of May 20, not read (cal.1967-05-20.middle-east-six-day-war-11).
+## FRUS documents of May 16-18, 1967 (frus-1967-05-5, Dec. 24, 2026)
+- XI, 197: U.S. Defense Nuclear Agency, *Operations Crosstie and Bowline* (DNA 6322F, 1985), and Seaborg's journal, vols. 14 and 15, for the Crosstie approvals (cal.1967-06-02.testing).
+- XIX, 10, n.6: U Thant's report of May 18, 1967, quoting the aide-memoire to the UAR, *Public Papers of the Secretaries-General*, VII, 424-33 (cal.1967-05-17.middle-east-six-day-war-3).
+- VIII, 124, nn.7-8: Margaret de Vries, *The International Monetary Fund, 1966-1971*, I, 132-33, and II, 15-29, the two outlines of Feb. 1967 (cal.1967-02-28.economy-gold).
+- XXX, 262, n.3: "Hong Kong: Guidelines for Policy and Operations," Nov. 1962, Policy Guidelines, Lot 67 D 396 (cal.1962-11.hong-kong).
+- XII, 131, n.3: 18 UST 1268, the U.S.-Italian science agreement of June 19, 1967 (cal.1967-06-19.italy).
