@@ -1,0 +1,7 @@
+patch: merge-cq-1960-09-30-order3
+by: 'merger of cq-1960-09-30 (order), Dec. 23, 2026'
+ops:
+- follows:
+    id: cal.1960-05-04.jobs-and-wages
+    remove: [cal.1960-05-04.jobs-and-wages-2]
+    why: the second is a subentry of the first

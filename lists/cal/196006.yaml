@@ -678,6 +678,30 @@ entries:
     c: Eisenhower speaks at the Boy Scouts of America's fiftieth anniversary dinner.
     n: '[[w.cq-weekly-report]], July 8, 1960, 1217. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-06-01.farm
+    when: June 1
+    date: '1960-06-01'
+    thread: farm
+    also: [latin-america]
+    c: Eisenhower writes Senator Bennett, asking authority for the President to adjust sugar quotas to assure an adequate supply for the country.
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1549-1550. Names: Eisenhower, Bennett.'
+    tags: [name:eisenhower-dwight-d, name:bennett-wallace-f]
+  - id: cal.1960-06-01.economy
+    when: June 1
+    date: '1960-06-01'
+    thread: economy
+    follows:
+      - cal.1960-06-01.economy-2
+    c: 'The Senate passes H.R. 10087 amended: the choice of limit changes only with Treasury consent, the five-year free change struck, and unused credits carry only to a year under the same limit.'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1571.'
+  - id: cal.1960-06-01.economy-2
+    when: June 1
+    date: '1960-06-01'
+    place: washington
+    thread: economy
+    c: Senate rejects, [24–58](https://voteview.com/rollcall/RS0860323), Gore's motion to recommit H.R. 10087, letting firms with foreign holdings credit taxes paid abroad against U.S. taxes, country by country or all together. Southern Democrats 5–15, Northern Democrats 17–10, Republicans 2–33.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, 1629. Names: Gore.'
+    tags: [name:gore-albert-sr]
   - id: cal.1960-06-02.economy
     when: June 2
     date: '1960-06-02'
@@ -1427,13 +1451,15 @@ entries:
     thread: foreign-aid
     follows:
       - cal.1960-06-02.foreign-aid
-    c: Senate passes S. 3074, for U.S. membership in the International Development Association.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224. The order: after [[cal.1960-06-02.foreign-aid]], [[w.cq-weekly-report]], July 1, 1960, 1116 (the passage June 2; the leaders discuss the bill before the Senate takes it up).'
+    c: Senate passes S. 3074, for U.S. membership in the International Development Association.{1} Williams's amendment barring gifts of U.S.-owned foreign currencies to the Association without Congress's approval adopted, [39–33](https://voteview.com/rollcall/RS0860325) (Southern Democrats 11–9, Northern Democrats 9–12, Republicans 19–12).{2}
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 30, 1960, 1629. The order: after [[cal.1960-06-02.foreign-aid]], [[w.cq-weekly-report]], July 1, 1960, ii (the passage June 2; the leaders discuss the bill before the Senate takes it up). Names: Williams.'
     src:
-      c: fe70513a
+      c: c00cfcb5
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1629: 1, 2'
+    tags: [name:williams-john-j]
   - id: cal.1960-06-02.economy-2
     when: June 2
     date: '1960-06-02'
@@ -2118,6 +2144,25 @@ entries:
     thread: white-house
     c: Proclamation naming Sept. 13, 1960 General of the Armies John J. Pershing Centennial Day.
     n: '[[w.cq-weekly-report]], July 8, 1960, 1217. Check: the place.'
+  - id: cal.1960-06-03.jobs-and-wages
+    when: June 3
+    date: '1960-06-03'
+    thread: jobs-and-wages
+    c: Eisenhower vetoes an unemployment tax bill, asking instead legislation, not retroactive, to keep unemployment taxes from being raised in certain changes of business ownership.{1} The bill is H.R. 6482.{2}
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1552. [[w.cq-weekly-report]], Sept. 23, 1960, 1613. Names: Eisenhower.'
+    src:
+      c: be7199b4
+      rows:
+        - 'w.cq-weekly-report Sept. 9, 1960, 1549, 1552: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1613: 2'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-06-03.congress
+    when: June 3
+    date: '1960-06-03'
+    thread: congress
+    c: Eisenhower vetoes H.R. 6779, on income tax deductions for gifts to charities.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, 1613. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-06-04.china-leadership
     when: June 4–6
     date: '1960-06-04'
@@ -2608,8 +2653,16 @@ entries:
     date: '1960-06-04'
     thread: governors
     also: [elections-1960]
-    c: Minnesota's Republican state convention picks P. Kenneth Peterson, mayor of Minneapolis, to oppose Humphrey for the Senate, and Elmer L. Anderson, a former state senator of St. Paul, for Governor; both had sought the governorship. Peterson, elected mayor June 11, 1957, was the first Republican to win the post since before Humphrey took it in 1945.
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1202. Names: Peterson, Humphrey, Anderson. CQ writes Anderson; Check: the spelling.'
+    c: Minnesota's Republican state convention picks P. Kenneth Peterson, mayor of Minneapolis, to oppose Humphrey for the Senate, and Elmer L. Anderson, a former state senator of St. Paul, for Governor;{2} both had sought the governorship. Peterson, elected mayor June 11, 1957, was the first Republican to win the post since before Humphrey took it in 1945.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Sept. 2, 1960, 1538. Names: Peterson, Humphrey, Anderson. CQ writes Anderson; Check: the spelling.'
+    src:
+      c: 4a824618
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1202: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1538: 2'
     tags: [name:peterson-p-kenneth, name:humphrey-hubert-h, name:andersen-elmer-l, state:mn, ok:fields-place]
   - id: cal.1960-06-04.republican-party
     when: June 4
@@ -3446,13 +3499,14 @@ entries:
     thread: cuba
     also: [trade]
     c: 'House Agriculture reports H.R. 12311: the Sugar Act a year longer, the Secretary of Agriculture to cut and redistribute quotas, no authority to the President to cut in the "national interest."'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1182.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: da358b60
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1171: all'
-        - 'w.cq-weekly-report July 1, 1960, 1116: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: date'
         - 'w.cq-weekly-report July 8, 1960, 1182: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-06.congress
     when: June 6
     date: '1960-06-06'
@@ -3467,12 +3521,14 @@ entries:
     place: washington
     thread: conservation
     c: Senate committee reports the rivers and harbors bill, H.R. 7634.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: b35632be
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: all'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-06.press-and-broadcasting
     when: June 6
     date: '1960-06-06'
@@ -3493,6 +3549,18 @@ entries:
     c: 'Radford, former chairman of the Joint Chiefs, to Jackson''s subcommittee in secret: State–Defense liaison good, no special politico-military service needed; no long-range cold war plans possible, the Communists seeking to dominate the world, the U.S. to be let alone, and so probably often caught off guard; programming the military by annual appropriations inefficient and hard on allies; the Joint Chiefs perhaps not to be made up of service chiefs; civilian service heads to stay three or four years; the U.S. with great advantages of geography and forward bases; the NSC cannot plan military programs, duplicate State''s planning or review Defense''s.'
     n: '[[w.cq-weekly-report]], July 8, 1960, 1210. To check: Radford''s testimony of June 6, 1960, as released (cited by [[w.cq-weekly-report]], July 8, 1960, 1210). Names: Radford, Jackson. Made public: the Subcommittee''s release, June 28, 1960 ([[w.cq-weekly-report]], July 8, 1960, 1210).'
     tags: [name:radford-arthur-w, name:jackson-henry-m]
+  - id: cal.1960-06-06.elections-2
+    when: June 6
+    date: '1960-06-06'
+    thread: elections-1960
+    c: 'The American Heritage Foundation, with the Advertising Council, announces, as at each election since 1952, a national advertising campaign: register and vote, give money to parties and candidates, learn the issues and work. To mid-September the slogan is "Don''t Pass the Buck -- Give Your Bucks to the Party of Your Choice," later "VOTE!" Space and time worth $12 million are given free.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1531.'
+  - id: cal.1960-06-06.health
+    when: June 6–7
+    date: '1960-06-06'
+    thread: health
+    c: House Interstate and Foreign Commerce hearings on H.R. 10341, grants for health research to institutions; the Administration backs it.
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1572.'
   - id: cal.1960-06-07.elections-1960
     when: June 7
     date: '1960-06-07'
@@ -4285,17 +4353,19 @@ entries:
     date: '1960-06-08'
     place: washington
     thread: economy-debt-limit
-    c: 'House passes the Public Debt and Tax Rate Extension Act, H.R. 12381: the debt limit $8 billion over the permanent $285 billion for fiscal 1961; the corporate rate and the excises extended a year. Closed rule, [204–181](https://voteview.com/rollcall/RH0860143); passed, [223–174](https://voteview.com/rollcall/RH0860144).'
-    n: '[106 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-9-2.pdf) (1960). The thirteen acts, 1960–69: [OMB, *Historical Tables*, Table 7.3](https://www.govinfo.gov/content/pkg/BUDGET-2025-TAB/xls/BUDGET-2025-TAB-8-3.xlsx). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224. To check: [[w.morgan-eisenhower-versus-the-spenders]]; [[w.morgan-deficit-government]]. Check: the page.'
+    c: 'House passes the Public Debt and Tax Rate Extension Act, H.R. 12381: the debt limit $8 billion over the permanent $285 billion for fiscal 1961; the corporate rate and the excises extended a year.{1} Closed rule, [204–181](https://voteview.com/rollcall/RH0860143);{2} passed, [223–174](https://voteview.com/rollcall/RH0860144).{3} The rule, H. Res. 550: Southern Democrats 56–38, Northern Democrats 56–95, Republicans 92–48. CQ counts the President for the rule.{4} CQ: 112 Democrats join a majority of Republicans to restrict debate; the 133 other Democrats wanted it open for amendments (the rule, D 112–133, R 92–48).{5}'
+    n: '[106 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-9-2.pdf) (1960). The thirteen acts, 1960–69: [OMB, *Historical Tables*, Table 7.3](https://www.govinfo.gov/content/pkg/BUDGET-2025-TAB/xls/BUDGET-2025-TAB-8-3.xlsx). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 21, 1960, 1723. To check: [[w.morgan-eisenhower-versus-the-spenders]]; [[w.morgan-deficit-government]]. Check: the page.'
     src:
-      c: cb7273b2
+      c: 03c19a8b
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-9-2.pdf: all'
-        - 'https://www.govinfo.gov/content/pkg/BUDGET-2025-TAB/xls/BUDGET-2025-TAB-8-3.xlsx: all'
-        - 'https://voteview.com/rollcall/RH0860143: C'
-        - 'https://voteview.com/rollcall/RH0860144: D'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-9-2.pdf: 1, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/BUDGET-2025-TAB/xls/BUDGET-2025-TAB-8-3.xlsx: 1, 2, 3'
+        - 'https://voteview.com/rollcall/RH0860143: 2'
+        - 'https://voteview.com/rollcall/RH0860144: 3'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1630: 2, 4'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1723: 5'
     tags: [debt-limits]
     time_range:
       - 1960-06-08T18:00Z
@@ -4661,12 +4731,13 @@ entries:
     thread: cuba
     also: [congress]
     c: The sugar legislation is reported out of committee, in what Dillon calls unsatisfactory shape.{1} CQ has H.R. 12311, the Sugar Act extension, reported in the House June 6.{2}
-    n: '[FRUS 1958–60, VI, doc. 528](https://history.state.gov/historicaldocuments/frus1958-60v06/d528) (Dillon). [[w.cq-weekly-report]], July 15, 1960, 1224. Names: Dillon. Check: which committee, and the day.'
+    n: '[FRUS 1958–60, VI, doc. 528](https://history.state.gov/historicaldocuments/frus1958-60v06/d528) (Dillon). [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. Check: CQ, 1504, gives the report as June 6. Names: Dillon. Check: which committee, and the day.'
     src:
       c: 2f7bbf4e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d528: 1'
-        - 'w.cq-weekly-report July 15, 1960, 1224: 1, 2'
+        - 'w.cq-weekly-report July 15, 1960, ii: 1, 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
     tags: [name:dillon-c-douglas]
   - id: cal.1960-06-08.cuba
     when: By June 8
@@ -5168,12 +5239,13 @@ entries:
     place: washington
     thread: foreign-aid
     c: House Banking reports the International Development Association bill, H.R. 11001.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: 8a05ffc3
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: all'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-08.conservation
     when: June 8
     date: '1960-06-08'
@@ -5861,14 +5933,19 @@ entries:
     date: '1960-06-09'
     place: washington
     thread: farm
-    c: Senate passes the wheat bill, S. 2759.{1} It keeps price supports at 75 percent of parity.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    c: Senate passes the wheat bill, S. 2759.{1} It keeps price supports at 75 percent of parity.{2} Kennedy opposed it.{3} Ellender's amendment for supports at 75 percent in 1961, 70 in 1962 and 65 in 1963, acreage cut 20 percent, agreed [45–41](https://voteview.com/rollcall/RS0860332) (Southern Democrats 11–9, Northern Democrats 14–19, Republicans 20–13), is later reconsidered and rejected; his for 75 percent of parity through 1961–63, the same cut and payments in kind of 50 percent of potential production on retired land, agreed [48–34](https://voteview.com/rollcall/RS0860336) (11–8, 13–20, 24–6). CQ counts the President for both of Ellender's amendments.{4} A motion to reconsider Ellender's first amendment is refused the same day, 39–46 (Democrats 18–34, Republicans 21–12), as is Hickenlooper's extension of the Conservation Reserve through 1963, to 60 million acres, 32–59 (Democrats 4–53, Republicans 28–6).{5}
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1629. [[w.cq-weekly-report]], Oct. 7, 1960, 1662. Check: CQ, Sept. 30, 1960, 1639, has the committee bill (Apr. 27) already at 80 percent of parity and the Senate passing it after raising supports from 75 to 80 percent. Check: CQ, Oct. 7, 1960, 1662, has the reconsideration of Ellender''s first amendment refused; the line has the amendment later reconsidered and rejected. Names: Kennedy, Ellender, Hickenlooper.'
     src:
-      c: 9820ee50
+      c: 5b1b7dd8
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 8, 1960, 1180: 2'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 3'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1629: 1, 4'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1662: 5'
+    tags: [name:kennedy-john-f, name:ellender-allen-j, name:hickenlooper-bourke-b]
   - id: cal.1960-06-09.latin-america-4
     when: June 9
     date: '1960-06-09'
@@ -5902,6 +5979,30 @@ entries:
     c: Morton expects Rockefeller's name to be placed in nomination at the convention; earlier he had indicated that the strongest ticket would be Nixon and Rockefeller, without saying which should lead it.
     n: '[[w.cq-weekly-report]], July 15, 1960, 1265. Names: Morton, Rockefeller, Nixon.'
     tags: [name:morton-thruston-b, name:rockefeller-nelson, name:nixon-richard-m]
+  - id: cal.1960-06-09.space
+    when: June 9
+    date: '1960-06-09'
+    place: washington
+    thread: space
+    follows:
+      - cal.1960-06-09.space-2
+    c: 'The House passes H.R. 12049, amending the Space Act of 1958 as Eisenhower asked early in 1960, save that it keeps the Civilian-Military Liaison Committee: NASA the full civilian program, the Space Council abolished, the President to assign each new launch vehicle. The Senate does not act.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1507. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-06-09.space-2
+    when: June 9
+    date: '1960-06-09'
+    place: washington
+    thread: space
+    c: House rejects, [120–270](https://voteview.com/rollcall/RH0860145), Sisk's motion to recommit H.R. 12049, amending the Space Act, to strike the section giving up Government ownership of patents under NASA research contracts.{1} Southern Democrats 17–79, Northern Democrats 103–50, Republicans 0–141.{2}
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, 1630. The bill''s number: [Voteview, RH0860145](https://voteview.com/rollcall/RH0860145). [[w.cq-weekly-report]], Oct. 7, 1960, 1665 (120–270). Names: Sisk. Check: CQ, Sept. 30, 1960, 1630, prints H.R. 10249.'
+    src:
+      c: 764b48a8
+      rows:
+        - 'w.cq-weekly-report Sept. 30, 1960, 1630: 1, 2'
+        - 'https://voteview.com/rollcall/RH0860145: 1'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1665: 2'
+    tags: [name:sisk-bernice-f]
   - id: cal.1960-06-10.japan-and-korea
     when: June 10
     date: '1960-06-10'
@@ -7055,8 +7156,13 @@ entries:
     date: '1960-06-11'
     place: washington
     thread: foreign-aid
-    c: 'Eisenhower, the day before he leaves for the Philippines, China, Okinawa and Korea, sends 15 key Republican and Democratic representatives a message against the House Appropriations Subcommittee''s cuts: military assistance down $400 million and defense support $75 million. They jeopardize U.S. security and the defense of the free world; the military cut would fall heavily on force modernization and compel withholding equipment from allies in NATO and the Far East.'
-    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258). To check: the message, Eisenhower Library, White House Office Files, OF 133–L, 1960 (4) (cited by FRUS 1958–60, IV, doc. 258). Names: Eisenhower.'
+    c: 'Eisenhower, the day before he leaves for the Philippines, China, Okinawa and Korea, sends 15 key Republican and Democratic representatives a message against the House Appropriations Subcommittee''s cuts: military assistance down $400 million and defense support $75 million. They jeopardize U.S. security and the defense of the free world; the military cut would fall heavily on force modernization and compel withholding equipment from allies in NATO and the Far East.{1} By CQ the requests stood at $2 billion for military assistance and $724 million for defense support.{2}'
+    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258). [[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1551. To check: the message, Eisenhower Library, White House Office Files, OF 133–L, 1960 (4) (cited by FRUS 1958–60, IV, doc. 258). Names: Eisenhower.'
+    src:
+      c: f5fdd52c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d258: 1'
+        - 'w.cq-weekly-report Sept. 9, 1960, 1549, 1551: 2, date'
     tags: [name:eisenhower-dwight-d, a:polity:ph, a:polity:prc, a:place:okinawa]
   - id: cal.1960-06-11.laos
     when: June 11
@@ -7176,6 +7282,13 @@ entries:
     c: 'Nixon: the President was justified in aerial surveillance against surprise attack, and Americans of either party can be thankful he put security first, so that there was no intelligence gap; some say he should have saved the summit by apologizing, but it is Khrushchev who should apologize, to the President and the whole world, for blocking the road to peace.'
     n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1405. Names: Nixon, Eisenhower, Khrushchev.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960-06-11.congress-4
+    when: June 11
+    date: '1960-06-11'
+    thread: congress
+    c: Eisenhower vetoes H.R. 7577, relieving Government drivers of personal liability in certain claims.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, 1613. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-06-11.economy
     when: June 11
     date: '1960-06-11'
@@ -7589,8 +7702,16 @@ entries:
     date: '1960-06-12'
     place: washington
     thread: transportation
-    c: 'Eisenhower signs P.L. 86-518: H.R. 10646, Bonner''s bill extending the life of certain merchant vessels from 20 to 25 years. Introduced Feb. 25; reported June 2, passed by the House June 6 and, amended, by the Senate June 6; the House agreed June 8.'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1162. Names: Eisenhower, Bonner.'
+    c: 'Eisenhower signs P.L. 86-518: H.R. 10646, Bonner''s bill extending the life of certain merchant vessels from 20 to 25 years.{2} Introduced Feb. 25; reported June 2, passed by the House June 6 and, amended, by the Senate June 6; the House agreed June 8.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1162; [[w.cq-weekly-report]], Sept. 30, 1960, 1642. Names: Eisenhower, Bonner.'
+    src:
+      c: f6485718
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1162: 2, 3'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1642: 2'
     tags: [name:eisenhower-dwight-d, name:bonner-herbert-c]
   - id: cal.1960-06-12.court
     when: June 12
@@ -8004,14 +8125,15 @@ entries:
     place: washington
     thread: foreign-aid
     c: The House Appropriations Committee reports the Mutual Security appropriation bill, H.R. 12619, cutting $790.5 million from the President's request.{1} Ford and three other Republicans of its Foreign Operations subcommittee call the cuts denying funds for the Indus Basin development project "unconscionable", a weakening of U.S. determination and leadership to hold together the free world.{3} Passman introduces the bill that day.{2}
-    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258) (editorial note; H. Rept. 1798, 86th Cong., 2d Sess.). [[w.cq-weekly-report]], July 1, 1960, 1163; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1320. Check: the day of the Republicans'' criticism, which CQ does not give. Names: Ford.'
+    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258) (editorial note; H. Rept. 1798, 86th Cong., 2d Sess.). [[w.cq-weekly-report]], July 1, 1960, 1163; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1320; [[w.cq-weekly-report]], Sept. 2, 1960, ii. Check: the day of the Republicans'' criticism, which CQ does not give. Names: Ford.'
     src:
       c: da8883d3
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d258: 1'
         - 'w.cq-weekly-report July 1, 1960, 1163: 2'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, 1320: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
     tags: [name:ford-gerald-r]
   - id: cal.1960-06-13.china-economy
     when: June 13
@@ -8110,20 +8232,28 @@ entries:
     date: '1960-06-13'
     place: washington
     thread: medicare
-    c: House Ways and Means reports the Social Security amendments, H.R. 12580.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    c: House Ways and Means reports the Social Security amendments, H.R. 12580.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1622.'
     src:
       c: 5b7a788e
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
   - id: cal.1960-06-13.press-and-broadcasting
     when: June 13
     date: '1960-06-13'
     place: washington
     thread: press-and-broadcasting
-    c: House Commerce reports S. 1898, the Communications Act amendments.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1118.'
+    c: House Commerce reports S. 1898, the Communications Act amendments.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1118; [[w.cq-weekly-report]], Sept. 23, 1960, 1621.'
+    src:
+      c: b0d03c69
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1118: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1621: 1'
   - id: cal.1960-06-13.defense
     when: June 13
     date: '1960-06-13'
@@ -8159,6 +8289,13 @@ entries:
     c: Eisenhower accepts Don C. Bliss's resignation as Ambassador to Ethiopia.
     n: '[[w.cq-weekly-report]], July 8, 1960, 1217. Names: Eisenhower, Bliss. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:bliss-don-c]
+  - id: cal.1960-06-13.economy-3
+    when: June 13
+    date: '1960-06-13'
+    thread: economy
+    also: [foreign-aid]
+    c: Senate Finance hears H.R. 5, deferring tax on U.S. foreign business corporations' profits reinvested in underdeveloped countries; a Treasury spokesman neither opposes nor endorses it outright. H.R. 10087's credit provisions were first a section of it.
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1571.'
   - id: cal.1960-06-14.elections-1960
     when: June 14
     date: '1960-06-14'
@@ -8703,12 +8840,14 @@ entries:
     place: washington
     thread: cities-and-housing
     c: Senate Banking reports the omnibus housing bill, S. 3670.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: 26bdd960
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: all'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-14.consumers-2
     when: June 14
     date: '1960-06-14'
@@ -9341,8 +9480,13 @@ entries:
     date: '1960-06-15'
     place: washington
     thread: europe-and-the-alliance
-    c: Senate passes S. J. Res. 170, Church its chief sponsor, for a private U.S. Citizens Commission on NATO, 51–44.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1146. Names: Church.'
+    c: Senate passes S. J. Res. 170, Church its chief sponsor, for a private U.S. Citizens Commission on NATO, 51–44.{1} Southern Democrats 10–14, Northern Democrats 30–9, Republicans 11–21; $300,000 for the Commission's expenses.{2}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1146; [[w.cq-weekly-report]], Sept. 30, 1960, 1629. Names: Church.'
+    src:
+      c: fd460299
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1146: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1629: 1, 2'
     tags: [name:church-frank]
   - id: cal.1960-06-15.elections-1960-nomination
     when: June 15
@@ -9356,26 +9500,33 @@ entries:
     date: '1960-06-15'
     place: washington
     thread: school-aid
-    c: Senate passes S. 2929, on the student loyalty affidavit and disclaimer.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224. Check: CQ''s Boxscore (July 29, 1960, inside cover) gives June 16 for the Senate''s passage.'
+    c: Senate passes S. 2929, on the student loyalty affidavit and disclaimer.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii (June 16). Check: CQ''s Boxscore (July 29, 1960, ii) gives June 16 for the Senate''s passage. Check: CQ''s Boxscore of Sept. 2, 1960 (1504) also gives June 16.'
     src:
       c: a002c4ec
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: 1'
   - id: cal.1960-06-15.jobs-and-wages
     when: June 15
     date: '1960-06-15'
     place: washington
     thread: jobs-and-wages
-    c: House passes the federal pay raise bill, H.R. 9883; the Senate committee reports its own, S. 3672.{1} The House vote is 378–40.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    c: House passes the federal pay raise bill, H.R. 9883;{3} the Senate committee reports its own, S. 3672.{4} The House vote is 378–40.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: 1b2357f3
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 3, 4'
         - 'w.cq-weekly-report July 8, 1960, 1187: 2'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 3'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-15.court
     when: June 15
     date: '1960-06-15'
@@ -9920,15 +10071,23 @@ entries:
     date: '1960-06-16'
     place: washington
     thread: cities-and-housing
-    c: Senate passes the omnibus housing bill, S. 3670.{1} It extends the guaranteed-loan program to Feb. 1, 1965, and the direct-loan program to July 25, 1961, with $150 million more.{2} The bill is $1.2 billion.{3}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1125; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    c: Senate passes the omnibus housing bill, S. 3670.{1} It extends the guaranteed-loan program to Feb. 1, 1965, and the direct-loan program to July 25, 1961, with $150 million more.{2} The bill is $1.2 billion.{3} It carries a number of provisions the President opposes.{4} Clark's 37,000 public housing units rejected, [38–42](https://voteview.com/rollcall/RS0860340) (Southern Democrats 6–14, Northern Democrats 25–5, Republicans 7–23);{6} his 25,000 agreed, [42–39](https://voteview.com/rollcall/RS0860341) (6–14, 29–2, 7–23); Bennett's striking the President's annual estimate of housing needs agreed, [44–37](https://voteview.com/rollcall/RS0860342) (11–9, 5–26, 28–2). CQ counts the President against both of Clark's amendments.{7}
+    cut_from:
+      '6': '5'
+      '7': '5'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 1, 1960, 1125; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1629. [[w.cq-weekly-report]], Oct. 7, 1960, 1662. Names: Clark, Bennett.'
     src:
-      c: 24b6bc02
+      c: d2621c3f
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 1, 1960, 1125: 2'
         - 'w.cq-weekly-report July 8, 1960, 1180: 3'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 4'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1629: 6, 7'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1662: 6'
+    tags: [name:clark-joseph-s, name:bennett-wallace-f]
   - id: cal.1960-06-16.economy
     when: June 16
     date: '1960-06-16'
@@ -9936,12 +10095,14 @@ entries:
     thread: economy
     also: [economy-debt-limit]
     c: Senate Finance reports H.R. 12381, extending the corporate and excise taxes.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: ea5300f6
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: all'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-16.press-and-broadcasting
     when: June 16
     date: '1960-06-16'
@@ -10255,14 +10416,15 @@ entries:
     place: washington
     thread: foreign-aid
     c: The House passes the Mutual Security appropriation bill with amendments.{1} Authorization for the Indus Basin project's funds is restored in debate.{2}
-    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1320. Check: the bill''s number; FRUS 1958–60, IV, doc. 258 prints H.R. 12619 for the committee''s bill and H.R. 12169 for the one passed.'
+    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1320; [[w.cq-weekly-report]], Sept. 2, 1960, ii. Check: the bill''s number; FRUS 1958–60, IV, doc. 258 prints H.R. 12619 for the committee''s bill and H.R. 12169 for the one passed.'
     src:
       c: 7d89bfc6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d258: 1'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, 1320: 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
   - id: cal.1960-06-17.europe-and-the-alliance
     when: June 17
     date: '1960-06-17'
@@ -10404,8 +10566,16 @@ entries:
     place: massachusetts
     thread: governors
     also: [elections-1960]
-    c: 'Massachusetts, Democratic pre-primary convention: endorses Secretary of State Ward for governor and Governor Furcolo for the Senate over Mayor O''Connor of Springfield. Lieutenant Governor Robert F. Murphy, Treasurer John F. Kennedy and, possibly, Endicott Peabody to run in the Sept. 20 primary; O''Connor to appeal.'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1139. Names: Ward, Furcolo, O''Connor, Murphy, John F. Kennedy, Peabody.'
+    c: 'Massachusetts, Democratic pre-primary convention: endorses Secretary of State Ward for governor and Governor Furcolo for the Senate over Mayor O''Connor of Springfield.{2} Lieutenant Governor Robert F. Murphy, Treasurer John F. Kennedy and, possibly, Endicott Peabody to run in the Sept. 20 primary; O''Connor to appeal.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], Sept. 2, 1960, 1536. Names: Ward, Furcolo, O''Connor, Murphy, John F. Kennedy, Peabody.'
+    src:
+      c: 9ff1aff7
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1139: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1536: 2'
     tags: [name:ward-joseph-d, name:furcolo-foster, name:oconnor-thomas-j-jr, name:robert-f-murphy, name:john-f-kennedy-2, name:peabody-endicott, state:ma]
   - id: cal.1960-06-17.jobs-and-wages
     when: June 17
@@ -10413,27 +10583,31 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: Senate passes the federal pay raise bill, H.R. 9883.{1} 62–17, more than the two-thirds a veto override needs.{2} The Senate first rejects an amendment to make the raise 6 percent.{3}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: c50fb461
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 1, 1960, 1117: 2'
         - 'w.cq-weekly-report July 8, 1960, 1187: 3'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-17.conservation
     when: June 17
     date: '1960-06-17'
     place: washington
     thread: conservation
     c: Senate passes the rivers and harbors bill, H.R. 7634.{1} The Senate raises it to $1,583,768,352.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1194; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1194; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
     src:
       c: c6937f13
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 8, 1960, 1194: 2'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-17.congress
     when: June 17
     date: '1960-06-17'
@@ -10485,6 +10659,15 @@ entries:
     c: Rockefeller reveals that he has declined an "unofficial" invitation to second Nixon's nomination.
     n: '[[w.cq-weekly-report]], July 22, 1960, 1312. Names: Rockefeller, Nixon.'
     tags: [name:rockefeller-nelson, name:nixon-richard-m]
+  - id: cal.1960-06-17.health-2
+    when: June 17
+    date: '1960-06-17'
+    place: washington
+    thread: health
+    also: [welfare]
+    c: 'The Senate passes H.R. 11390, the Labor and Health, Education and Welfare appropriations. Dirksen, Senate Minority Leader, says he will ask the President to veto it: too many programs are increased.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1519. Names: Dirksen.'
+    tags: [name:dirksen-everett]
   - id: cal.1960-06-18.japan-and-korea-far-east
     when: June 18–19
     date: '1960-06-18'
@@ -10944,6 +11127,14 @@ entries:
     c: 'A federal appeals court upholds six men''s convictions for contempt of Congress (Shelton, Price, Liveright, Gojack, Russell, Deutch), relying on *Barenblatt*, all having pleaded the First Amendment rather than the Fifth before the Senate Internal Security or House Un-American committees; it reverses Mary Knowles''s and Goldie Watson''s, since neither was told the questions'' basis or pertinency. The sentences: Shelton six months and $500, Price and Liveright three months and $500, Gojack nine months and $200, Russell 30 days and $500, Deutch three months and $100; Knowles''s had been four months and $500, Watson''s three months, suspended, and $1,000.'
     n: '[[w.cq-weekly-report]], July 8, 1960, 1198. Names: Shelton, Price, Liveright, Gojack, Russell, Deutch, Knowles, Watson.'
     tags: [name:robert-shelton, name:william-a-price, name:herman-liveright, name:john-t-gojack, name:norton-anthony-russell, name:bernhard-deutch, name:mary-knowles, name:goldie-watson]
+  - id: cal.1960-06-18.economy-debt-limit
+    when: June 18
+    date: '1960-06-18'
+    place: washington
+    thread: economy-debt-limit
+    c: Senate tables, [39–26](https://voteview.com/rollcall/RS0860354), on Johnson's motion, Gore's amendment adding to the Finance Committee's repeal of the telephone and transportation taxes, in H.R. 12381, a limit on excessive depletion deductions on certain minerals. Southern Democrats 11–6, Northern Democrats 9–19, Republicans 19–1.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, 1629. Names: Johnson, Gore.'
+    tags: [name:johnson-lyndon-b, name:gore-albert-sr]
   - id: cal.1960-06-19.japan-and-korea-far-east
     when: June 19–20
     date: '1960-06-19'
@@ -11167,10 +11358,10 @@ entries:
     date: '1960-06-20'
     place: washington
     thread: economy-debt-limit
-    c: Senate passes H.R. 12381, [84–0](https://voteview.com/rollcall/RS0860364).{1} The Finance Committee's amendments repealing the 10 percent taxes on local telephone service and on passenger transportation rejected, [30–54](https://voteview.com/rollcall/RS0860355), [29–55](https://voteview.com/rollcall/RS0860356);{2} McCarthy's, repealing the 4 percent dividend credit, adopted, [42–41](https://voteview.com/rollcall/RS0860357).{3} Johnson had Robert C. Byrd and Frear switch from nay to yea on McCarthy's amendment, which McCarthy put at about $350 million a year; Clark's on business entertainment expenses passes 45–32, Gore's on depletion 87–0.{4}
-    n: '[106 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt10/pdf/GPO-CRECB-1960-pt10-6-1.pdf) (1960). The Senate sat from noon to 11:58 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D371](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=369). [[w.cq-weekly-report]], July 1, 1960, 1120; [[w.cq-weekly-report]], July 15, 1960, 1234; [[w.cq-weekly-report]], July 15, 1960, 1224. See [[cal.1960-06-08.economy-debt-limit]]. Names: McCarthy, Byrd, Frear, Clark, Gore, Johnson. Check: the page.'
+    c: 'Senate passes H.R. 12381, [84–0](https://voteview.com/rollcall/RS0860364).{1} The Finance Committee''s amendments repealing the 10 percent taxes on local telephone service and on passenger transportation rejected, [30–54](https://voteview.com/rollcall/RS0860355), [29–55](https://voteview.com/rollcall/RS0860356);{2} McCarthy''s, repealing the 4 percent dividend credit, adopted, [42–41](https://voteview.com/rollcall/RS0860357).{3} Johnson had Robert C. Byrd and Frear switch from nay to yea on McCarthy''s amendment, which McCarthy put at about $350 million a year; Clark''s on business entertainment expenses passes [45–39](https://voteview.com/rollcall/RS0860360), Gore''s on depletion 87–0.{4} Proxmire''s 20 percent withholding on interest and dividends rejected, [24–62](https://voteview.com/rollcall/RS0860359) (Southern Democrats 3–18, Northern Democrats 19–13, Republicans 2–31); Douglas''s graduated cut of the 27.5 percent oil and gas depletion allowance (27.5 percent under $1 million a year, 21 from $1 to $5 million, 15 above) rejected, [30–56](https://voteview.com/rollcall/RS0860362) (4–17, 18–14, 8–25).{5} By CQ, McCarthy''s amendment: Southern Democrats 9–10, Northern Democrats 30–2, Republicans 3–29; the passenger-tax repeal 6–15, 18–15, 5–25; Clark''s 8–13, 28–3, 9–23. CQ counts the President against Proxmire''s withholding, McCarthy''s amendment and the passenger-tax repeal.{6}'
+    n: '[106 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt10/pdf/GPO-CRECB-1960-pt10-6-1.pdf) (1960). The Senate sat from noon to 11:58 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D371](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=369). [[w.cq-weekly-report]], July 1, 1960, 1120; [[w.cq-weekly-report]], July 15, 1960, 1234; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 30, 1960, 1629. Clark''s amendment, 45–39: [Voteview, RS0860360](https://voteview.com/rollcall/RS0860360). [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (42–41). See [[cal.1960-06-08.economy-debt-limit]]. Names: McCarthy, Byrd, Frear, Clark, Gore, Johnson, Proxmire, Douglas. Check: the page. Check: CQ, July 1, 1960, 1120, gives 45–32 on Clark''s amendment.'
     src:
-      c: fbb0bdd8
+      c: 18f1d8f8
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt10/pdf/GPO-CRECB-1960-pt10-6-1.pdf: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
@@ -11180,8 +11371,10 @@ entries:
         - 'https://voteview.com/rollcall/RS0860357: 3'
         - 'w.cq-weekly-report July 1, 1960, 1120: 3, 4'
         - 'w.cq-weekly-report July 15, 1960, 1234: 3'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
-    tags: [name:mccarthy-eugene-j, name:byrd-robert-c, name:frear-j-allen-jr, name:clark-joseph-s, name:gore-albert-sr, name:johnson-lyndon-b]
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1629: 2, 5, 6'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1662: 3'
+    tags: [name:mccarthy-eugene-j, name:byrd-robert-c, name:frear-j-allen-jr, name:clark-joseph-s, name:gore-albert-sr, name:johnson-lyndon-b, name:proxmire-william, name:douglas-paul-h]
     time_range:
       - 1960-06-20T16:00Z
       - 1960-06-21T03:58Z
@@ -11943,15 +12136,17 @@ entries:
     date: '1960-06-20'
     place: washington
     thread: cities-and-housing
-    c: 'House Banking reports H.R. 12603, $1.4 billion more for housing, blaming "high-interest-rate, tight-money" policies for a 22 percent fall in starts. All Republicans but Fino, Dwyer and Halpern: it weakens sound programs, adds unasked authority and would let a $13,500 house be bought with no down payment.{1} The bill would insure one-family mortgages to $25,000 (from $22,500), require 10 percent down on houses of $13,500 to $20,000 and 25 percent above, cut the premium from one-half to one-quarter percent, create a $100 million Home Mortgage Corporation and extend hospital construction to June 30, 1962.{2} It is like the Senate''s S. 3670.{3}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1170; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224. Names: Fino, Dwyer, Halpern.'
+    c: 'House Banking reports H.R. 12603, $1.4 billion more for housing, blaming "high-interest-rate, tight-money" policies for a 22 percent fall in starts. All Republicans but Fino, Dwyer and Halpern: it weakens sound programs, adds unasked authority and would let a $13,500 house be bought with no down payment.{1} The bill would insure one-family mortgages to $25,000 (from $22,500), require 10 percent down on houses of $13,500 to $20,000 and 25 percent above, cut the premium from one-half to one-quarter percent, create a $100 million Home Mortgage Corporation and extend hospital construction to June 30, 1962.{2} It is like the Senate''s S. 3670.{3} The House Rules Committee denies it a rule, and it dies with the session.{4}'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1170; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1506. [[w.cq-weekly-report]], Sept. 16, 1960, ii. Names: Fino, Dwyer, Halpern.'
     src:
-      c: 4a3f5147
+      c: 1c620738
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: date'
         - 'w.cq-weekly-report July 1, 1960, 1170: 1, 2'
         - 'w.cq-weekly-report July 8, 1960, 1180: 3'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506: 4'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
     tags: [name:fino-paul-a, name:dwyer-florence-p, name:halpern-seymour]
   - id: cal.1960-06-20.cuba-2
     when: June 20
@@ -12131,6 +12326,14 @@ entries:
     thread: farm
     c: 'Nixon: government is partly responsible for the farmer''s troubles and must share the cost of getting him out: fight inflation against the cost-price squeeze; set aside a year''s food against atomic attack; more research on commercial uses of farm products; give surplus food to the United Nations for a multilateral program for hungry nations.'
     n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1415. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1960-06-20.farm-3
+    when: June 20
+    date: '1960-06-20'
+    thread: farm
+    also: [elections-1960-nixon]
+    c: Nixon says the farm problem may well prove "the most difficult domestic issue confronting the American people in this campaign".
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1739. Names: Nixon.'
     tags: [name:nixon-richard-m]
   - id: cal.1960-06-21.latin-america-dominican-republic
     when: June 21
@@ -12775,8 +12978,13 @@ entries:
     place: washington
     thread: farm
     also: [latin-america]
-    c: House Agriculture reports the bracero bill, H.R. 12759, dropping H.R. 12176's joint authority for the Labor and Agriculture Secretaries, which Secretary Mitchell opposed.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1122. Names: Mitchell.'
+    c: House Agriculture reports the bracero bill, H.R. 12759, dropping H.R. 12176's joint authority for the Labor and Agriculture Secretaries, which Secretary Mitchell opposed.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], Sept. 23, 1960, 1622. Check: CQ, Sept. 23, 1960, 1622, gives June 22 for the report of H.R. 12759. Names: Mitchell.'
+    src:
+      c: 42ed289f
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1122: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
     tags: [name:mitchell-james-p]
   - id: cal.1960-06-21.transportation
     when: June 21
@@ -12839,6 +13047,13 @@ entries:
     c: 'Tax and tariff bills introduced, as CQ lists them. June 21: Boggs, H.R. 12742, the small business corporation definition; Herlong, H.R. 12756, clinical thermometers in the Tariff Act; Philbin, H.R. 12758, letting tax-exempt bodies act to influence legislation directly relevant to their exempt purposes without losing certain benefits. June 22: Farbstein, H.R. 12770, deducting earnings lost to jury duty; Clark of Pennsylvania, H.R. 12778, the 1954 code''s section 481 on 1939-code years.'
     n: '[[w.cq-weekly-report]], July 22, 1960, 1329. Names: Boggs, Herlong, Philbin, Farbstein, Clark.'
     tags: [name:boggs-hale, name:herlong-a-sydney-jr, name:philbin-philip-j, name:farbstein-leonard, name:clark-frank-m]
+  - id: cal.1960-06-21.congress-2
+    when: June 21
+    date: '1960-06-21'
+    place: washington
+    thread: congress
+    c: The House Post Office and Civil Service Committee meets on H.R. 11140, the Administration's postal rate increase, and takes no action.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1507.'
   - id: cal.1960-06-22.japan-and-korea
     when: June 22–23
     date: '1960-06-22'
@@ -13486,17 +13701,22 @@ entries:
     date: '1960-06-22'
     place: washington
     thread: jobs-and-wages
-    c: 'House Education and Labor reports H.R. 12677: $1.25, and 3.5 million more covered. James Roosevelt: coverage "long overdue"; Dent: "only a beginning."{1} Coverage is of minimum wage and overtime, the $1.25 reached by stages.{2} Kearns and five other Republicans: covering activities "affecting" commerce is a "sharp" departure from the interstate commerce principle and would "work harm on many marginal employees"; Goodell and Frelinghuysen: $1.25 "can result in extensive curtailment of employment"; Hiestand and Hoffman: "bad legislation."{3} The added workers are in retail and service enterprises of over $1 million in sales; the bill is patterned on James Roosevelt''s, which the A.F.L.-C.I.O. backs.{4}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1170–71; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, 1224. Names: Roosevelt, Dent, Kearns, Goodell, Frelinghuysen, Hiestand, Hoffman.'
+    c: 'House Education and Labor reports H.R. 12677: $1.25, and 3.5 million more covered.{5} James Roosevelt: coverage "long overdue"; Dent: "only a beginning."{6} Coverage is of minimum wage and overtime, the $1.25 reached by stages.{2} Kearns and five other Republicans: covering activities "affecting" commerce is a "sharp" departure from the interstate commerce principle and would "work harm on many marginal employees"; Goodell and Frelinghuysen: $1.25 "can result in extensive curtailment of employment"; Hiestand and Hoffman: "bad legislation."{3} The added workers are in retail and service enterprises of over $1 million in sales; the bill is patterned on James Roosevelt''s, which the A.F.L.-C.I.O. backs.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1170–71; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. Names: Roosevelt, Dent, Kearns, Goodell, Frelinghuysen, Hiestand, Hoffman.'
     src:
       c: a2a23afb
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1170–71: 1'
-        - 'w.cq-weekly-report July 1, 1960, 1116: date'
+        - 'w.cq-weekly-report July 1, 1960, 1170–71: 5, 6'
+        - 'w.cq-weekly-report July 1, 1960, ii: date'
         - 'w.cq-weekly-report July 1, 1960, 1122: 2'
         - 'w.cq-weekly-report July 1, 1960, 1171: 3'
         - 'w.cq-weekly-report July 8, 1960, 1185: 4'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 5'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
     tags: [name:roosevelt-james, name:dent-john-h, name:kearns-carroll-d, name:goodell-charles-e, name:frelinghuysen-peter-h-jr, name:hiestand-edgar-w, name:hoffman-clare-e]
   - id: cal.1960-06-22.jobs-and-wages-2
     when: June 22
@@ -13533,11 +13753,12 @@ entries:
     thread: conservation
     also: [oil]
     c: Senate passes by voice H.R. 10455, amending the Mineral Leasing Act (ten-year leases, 50-cent rent), with tar and oil sands brought under it, to conference.{1} As passed by both houses, the distinction between option and lease is removed, and tar and oil sands leasing limited to 7,680 acres a person in any one State.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1132. To check: the *Congressional Record* for the day, June 22.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1132; [[w.cq-weekly-report]], Sept. 2, 1960, 1520. To check: the *Congressional Record* for the day, June 22.'
     src:
       c: 55961d75
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1132: 1, 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1520: 1'
   - id: cal.1960-06-22.elections-1960-nomination
     when: June 22
     date: '1960-06-22'
@@ -13551,7 +13772,7 @@ entries:
     place: washington
     thread: congress
     c: House committee approves H.R. 12731, on regulatory agency rules.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii.'
   - id: cal.1960-06-22.transportation
     when: June 22
     date: '1960-06-22'
@@ -13628,21 +13849,31 @@ entries:
     c: 'Highway measures introduced, as CQ lists them. June 22: Baring, H. Res. 567, and Thompson of New Jersey, H. Res. 568, the House''s sense on the Commerce Secretary''s running of federal-aid highways.'
     n: '[[w.cq-weekly-report]], July 22, 1960, 1329. Names: Baring, Thompson.'
     tags: [name:baring-walter-s-jr, name:thompson-frank-jr]
+  - id: cal.1960-06-22.desegregation-public-places
+    when: June 22
+    date: '1960-06-22'
+    place: washington
+    thread: desegregation-public-places
+    also: [transportation]
+    c: Senate tables, [58–29](https://voteview.com/rollcall/RS0860368), on Magnuson's motion, Javits's amendment to the independent offices appropriation, H.R. 11776, barring funds for airport facilities with segregated parts. Southern Democrats 21–0, Northern Democrats 14–19, Republicans 23–10.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, 1629. Names: Magnuson, Javits.'
+    tags: [name:magnuson-warren-g, name:javits-jacob-k]
   - id: cal.1960-06-23.medicare
     when: June 23
     date: '1960-06-23'
     place: washington
     thread: medicare
     c: 'House passes the Social Security amendments, H.R. 12580, [381–23](https://voteview.com/rollcall/RH0860150).{1} Mills''s plan: federal grants to the States for medical care of the needy aged; no insurance under Social Security.{2} Curtis of Missouri votes for it.{3}'
-    n: 'The House sat from noon to 7:23 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D390](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=388). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323. See [[cal.1960-03-31.medicare]]. Names: Mills, Curtis.'
+    n: 'The House sat from noon to 7:23 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D390](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=388). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 23, 1960, 1622. See [[cal.1960-03-31.medicare]]. Names: Mills, Curtis.'
     src:
       c: 6a942bc8
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2: 1'
         - 'https://voteview.com/rollcall/RH0860150: 1'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, 1323: 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
     tags: [name:mills-wilbur-d, name:curtis-thomas-b]
     time_range:
       - 1960-06-23T16:00Z
@@ -14340,8 +14571,13 @@ entries:
     date: '1960-06-23'
     thread: elections-1960-kennedy
     also: [elections-1960-nomination]
-    c: Kennedy tells New York's Liberal Party he expects Johnson to take nearly all Southern delegates, hopes to win without the South and would then act freely on civil rights; party leaders assure him of support if nominated.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1140. Names: Kennedy, Johnson.'
+    c: Kennedy tells New York's Liberal Party he expects Johnson to take nearly all Southern delegates, hopes to win without the South and would then act freely on civil rights; party leaders assure him of support if nominated.{1} As newspapers report him, the remarks inflame Southern antagonism toward him.{2}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1140; [[w.cq-weekly-report]], Sept. 2, 1960, 1522. Check: CQ (Sept. 2, 1960, 1522) gives the words from newspaper reports. Names: Kennedy, Johnson.'
+    src:
+      c: 681ed8d4
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1140: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1522: 2'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1960-06-23.democratic-party
     when: June 23
@@ -14364,14 +14600,19 @@ entries:
     date: '1960-06-23'
     place: washington
     thread: farm
-    c: House rejects the wheat bill, H.R. 12261.{1} The House also rejects the Senate's S. 2759.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    c: 'House rejects the wheat bill, H.R. 12261.{1} The House also rejects the Senate''s S. 2759.{2} The vote 171–236, after a shout down of the Farm Bureau wheat plan; the existing program, supports at 75 percent of parity, about $1.77 a bushel, stands for the 1961 crop.{3} The bill offered wheat growers higher supports with acreage cuts or lower supports with unlimited production. By party the vote was Democrats 162–100, Republicans 9–136.{4} CQ: the Democratic leadership backed the wheat bill, which would probably have raised price supports; of 52 Democrats voting from Chicago, Albany, New York, Schenectady, Buffalo, Philadelphia and urban Connecticut, New Jersey, Massachusetts and Rhode Island, 42 voted no.{5}'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1639. [[w.cq-weekly-report]], Oct. 7, 1960, 1665. [[w.cq-weekly-report]], Oct. 21, 1960, 1745.'
     src:
-      c: 8bc0e19b
+      c: 28965bec
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 8, 1960, 1180: 2'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 1'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1639: 3'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1665: 4'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1745: 5'
   - id: cal.1960-06-23.latin-america-3
     when: June 23
     date: '1960-06-23'
@@ -14481,8 +14722,16 @@ entries:
     date: '1960-06-24'
     place: fort-meade
     thread: intelligence
-    c: Fort Meade, Md. Bernon F. Mitchell and William H. Martin, mathematicians in statistical research at the National Security Agency, go on summer leave together, telling fellow employees they may visit their parents in Eureka, Calif., and Ellensburg, Wash. They hint that if they are not back by July 11 they will take another week, returning July 18.
-    n: 'Lansdale to Douglas, memorandum, "Missing NSA Personnel," Aug. 1, 1960, at 1 (Office of the Secretary of Defense; Dwight D. Eisenhower Library, declassified with deletions May 23, 2002, MR 99-57: the leave from June 24, the words to fellow employees, the hint of a third week; the two "not missed until after 18 July"). [[w.mowry-betrayers-of-the-trust]], 2 (the application for leave, June 24 to July 11, to visit their parents; not the hint of a third week). Made public: the leave, in the Defense Department''s announcement of Aug. 1, 1960 ([[w.huac-security-practices-nsa]], 1–2); the memorandum, declassified 2002.'
+    c: Fort Meade, Md. Bernon F. Mitchell and William H. Martin, mathematicians in statistical research at the National Security Agency, go on summer leave together, telling fellow employees they may visit their parents in Eureka, Calif., and Ellensburg, Wash.{2} They hint that if they are not back by July 11 they will take another week, returning July 18.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Lansdale to Douglas, memorandum, "Missing NSA Personnel," Aug. 1, 1960, at 1 (Office of the Secretary of Defense; Dwight D. Eisenhower Library, declassified with deletions May 23, 2002, MR 99-57: the leave from June 24, the words to fellow employees, the hint of a third week; the two "not missed until after 18 July"). [[w.mowry-betrayers-of-the-trust]], 2 (the application for leave, June 24 to July 11, to visit their parents; not the hint of a third week); [[w.cq-weekly-report]], Sept. 2, 1960, 1539. Made public: the leave, in the Defense Department''s announcement of Aug. 1, 1960 ([[w.huac-security-practices-nsa]], 1–2); the memorandum, declassified 2002.'
+    src:
+      c: 3536b0fe
+      rows:
+        - 'w.mowry-betrayers-of-the-trust 2: ?'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1539: 2'
     tags: [state:md, city:fort-meade, vis:from:ussr:1959-12-01, a:place:fort-meade, a:place:ellensburg]
   - id: cal.1960-06-24.soviet-union
     when: June 24
@@ -15654,13 +15903,14 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[N.C. *Manual*, 1961, p. 246](https://archive.org/details/northcarolinaman1961nort/page/n259). Shares: Wikipedia. Votes: the Manual, 246. [[w.cq-weekly-report]], July 1, 1960, 1140; [[w.cq-weekly-report]], July 8, 1960, 1197. Check: the day. CQ says the special was called concurrent with the Democratic runoff, which it dates June 28 ([[w.cq-weekly-report]], July 1, 1960, 1140). See [[cal.1960-03-08.specials]]. Names: Taylor, Rollman, Hodges.'
+    n: '[N.C. *Manual*, 1961, p. 246](https://archive.org/details/northcarolinaman1961nort/page/n259). Shares: Wikipedia. Votes: the Manual, 246. [[w.cq-weekly-report]], July 1, 1960, 1140; [[w.cq-weekly-report]], July 8, 1960, 1197; [[w.cq-weekly-report]], Oct. 14, 1960, 1694. Check: the day. CQ says the special was called concurrent with the Democratic runoff, which it dates June 28 ([[w.cq-weekly-report]], July 1, 1960, 1140). See [[cal.1960-03-08.specials]]. Names: Taylor, Rollman, Hodges.'
     src:
       c: cf1813ce
       rows:
         - 'https://archive.org/details/northcarolinaman1961nort/page/n259: 4, 5'
         - 'w.cq-weekly-report July 1, 1960, 1140: 2, 3'
         - 'w.cq-weekly-report July 8, 1960, 1197: 5'
+        - 'w.cq-weekly-report Oct. 14, 1960, 1694: 5'
     tags: [special:1960-06-25-h-NC-12, name:taylor-roy-a, a:place:north-carolina, name:heinz-rollman, name:hodges-luther-h]
     short: Taylor on write-ins
     time_range:
@@ -15700,7 +15950,7 @@ entries:
       - mexico-city
     thread: intelligence
     c: Washington National Airport. Mitchell and Martin, each with a single suitcase, buy one-way tickets to Mexico City on Eastern Airlines and fly there, arriving the same day.
-    n: 'Lansdale to Douglas, memorandum, "Missing NSA Personnel," Aug. 1, 1960 (in full at [[cal.1960-06-24.intelligence]]), at 1–2 (the taxi to the airport, the single suitcases, the one-way tickets on Eastern Airlines, arrival the same day; the memo gives June 25 for the taxi and the hotel in Mexico City). [[w.mowry-betrayers-of-the-trust]], 2 (Eastern Airlines Flight 305 from National Airport, June 25). Made public: the one-way tickets to Mexico City, "in the days immediately following" Aug. 1, 1960 ([[w.huac-security-practices-nsa]], 1); the memorandum, declassified 2002.'
+    n: 'Lansdale to Douglas, memorandum, "Missing NSA Personnel," Aug. 1, 1960 (in full at [[cal.1960-06-24.intelligence]]), at 1–2 (the taxi to the airport, the single suitcases, the one-way tickets on Eastern Airlines, arrival the same day; the memo gives June 25 for the taxi and the hotel in Mexico City). [[w.mowry-betrayers-of-the-trust]], 2 (Eastern Airlines Flight 305 from National Airport, June 25). Made public: the one-way tickets to Mexico City, "in the days immediately following" Aug. 1, 1960 ([[w.huac-security-practices-nsa]], 1); the memorandum, declassified 2002. Check: CQ has Mitchell and Martin leave their jobs on vacation June 24 ([[w.cq-weekly-report]], Sept. 9, 1960, 1573).'
     tags: [vis:from:us:1960-08-01, vis:from:ussr:1959-12-01, a:place:washington, a:place:mexico-city]
   - id: cal.1960-06-25.china-leadership
     when: June 25
@@ -16194,6 +16444,13 @@ entries:
     c: Ayub says Pakistanis are "beginning to doubt" that American government machinery, "cumbersome, sluggish and a clumsy juggernaut," can meet the nuclear age; that is the greatest danger to the free world.
     n: '[[w.cq-weekly-report]], July 8, 1960, 1211. Names: Ayub.'
     tags: [name:ayub-khan-mohammad, polity:pk]
+  - id: cal.1960-06-25.health
+    when: June 25
+    date: '1960-06-25'
+    place: washington
+    thread: health
+    c: The House passes H.R. 6871, to expand graduate public health training, by voice vote.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520.'
   - id: cal.1960-06-26.soviet-union-2
     when: June 26
     date: '1960-06-26'
@@ -17413,13 +17670,15 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: 'Senate Labor reports S. 3725: $1.25, and coverage for some 5 million more; the economy can absorb it. Dirksen, Goldwater and Brunsdale: minimums are for the States; keep $1 and present coverage; the bill would be inflationary.{1} The committee: the $1 minimum has "fallen far behind the upward movement of wages"; the minority: the coverage exemptions are "nothing but a delusion."{2}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1170; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180. Check: CQ''s Boxscore (July 29, 1960, inside cover) numbers the Senate bill reported June 27 S. 3758. Names: Dirksen, Goldwater, Brunsdale.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1170; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. Check: CQ''s Boxscore (July 29, 1960, ii) numbers the Senate bill reported June 27 S. 3758. Names: Dirksen, Goldwater, Brunsdale.'
     src:
       c: 135bd5f8
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: date'
         - 'w.cq-weekly-report July 1, 1960, 1170: 1, 2'
         - 'w.cq-weekly-report July 8, 1960, 1180: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
     tags: [name:dirksen-everett, name:goldwater-barry-m, name:c-norman-brunsdale]
   - id: cal.1960-06-27.cuba-22
     when: June 27
@@ -17468,13 +17727,14 @@ entries:
     thread: trade
     also: [economy]
     c: The House passes lead and zinc subsidies, H.R. 8860, [197–192](https://voteview.com/rollcall/RH0860157).{1} The subsidy stabilizes lead at 17 and zinc at 14½ cents a pound, up to $4,840,000 a year to 1965; Administration officials hold the 1958 import quotas adequate.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1174; [[w.cq-weekly-report]], July 1, 1960, 1127.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1174; [[w.cq-weekly-report]], July 1, 1960, 1127; [[w.cq-weekly-report]], Sept. 9, 1960, 1573.'
     src:
       c: e95b020d
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1174: 1'
         - 'https://voteview.com/rollcall/RH0860157: 1'
         - 'w.cq-weekly-report July 1, 1960, 1127: 2, date'
+        - 'w.cq-weekly-report Sept. 9, 1960, 1573: date'
   - id: cal.1960-06-27.cities-and-housing
     when: June 27
     date: '1960-06-27'
@@ -17657,15 +17917,23 @@ entries:
     c: 'Eisenhower signs: more District laws. H.R. 10183, fire, marine and casualty insurance (Ayres, Feb. 4; committee Mar. 2, House Mar. 28, Senate committee June 6, Senate June 8, agreed June 13); H.R. 10684, mortality tables (Matthews, Feb. 25; committee May 24, House Mar. 28, Senate committee June 6, Senate June 8, agreed June 13); H.R. 10761, representation of indigents in the courts (McMillan, Feb. 29; committee Mar. 9, House Mar. 28, Senate committee June 6, Senate June 8, agreed June 13).'
     n: '[[w.cq-weekly-report]], July 22, 1960, 1329–30. Names: Eisenhower, Ayres, Matthews, McMillan. Check: H.R. 10684''s committee day; CQ prints May 24, after the House passed it Mar. 28.'
     tags: [name:eisenhower-dwight-d, name:ayres-william-h, name:matthews-donald-r, name:mcmillan-john-l]
+  - id: cal.1960-06-27.confirmations
+    when: June 27
+    date: '1960-06-27'
+    place: washington
+    thread: confirmations
+    c: Eisenhower nominates Charles H. King (R) to the Federal Communications Commission. It is not confirmed in the 1960 session.
+    n: '[[w.cq-weekly-report]], Sept. 16, 1960, 1593. Names: Eisenhower, King. Check: the place.'
+    tags: [name:eisenhower-dwight-d, name:king-charles-h]
   - id: cal.1960-06-28.specials
     when: June 28
     date: '1960-06-28'
     place: north-dakota
     thread: specials
-    c: North Dakota, Senate, special, for Langer's seat. Burdick (D) over Governor John E. Davis (R), 104,593 to 103,475, 49.7 percent, a 1,118-vote margin.{1} The State Canvassing Board is to certify the count by July 18, the *New York Times* reports.{2} Burdick's strength was rural, read as farm protest against Secretary Benson's policies, which Davis repudiated; with 2,310 of 2,313 precincts the unofficial count was 104,375 to 103,422.{3} The board confirms the count July 18, Burdick 50.3 percent, Davis 49.7; after Davis certifies it, Burdick is to be sworn in when the Senate reconvenes Aug. 8.{4}
-    n: '[N.D. *Official Abstract*, June 28, 1960, p. 3](https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06-28-special.pdf). "Burdick Lead Grows," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html), at 20 (unofficial, forty-six counties: Burdick 104,492, Davis 103,382). [[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], July 22, 1960, 1308. [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], Jan. 8, 1960, 45 (the special election set for June 28). See [[cal.1960-03-08.specials]]. Names: Burdick, Davis, Benson.'
+    c: 'North Dakota, Senate, special, for Langer''s seat. Burdick (D) over Governor John E. Davis (R), 104,593 to 103,475, 49.7 percent, a 1,118-vote margin.{1} The State Canvassing Board is to certify the count by July 18, the *New York Times* reports.{2} Burdick''s strength was rural, read as farm protest against Secretary Benson''s policies, which Davis repudiated; with 2,310 of 2,313 precincts the unofficial count was 104,375 to 103,422.{3} The board confirms the count July 18, Burdick 50.3 percent, Davis 49.7; after Davis certifies it, Burdick is to be sworn in when the Senate reconvenes Aug. 8.{4} CQ: Burdick''s slogan was "Beat Benson With Burdick."{5}'
+    n: '[N.D. *Official Abstract*, June 28, 1960, p. 3](https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06-28-special.pdf). "Burdick Lead Grows," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html), at 20 (unofficial, forty-six counties: Burdick 104,492, Davis 103,382). [[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], July 22, 1960, 1308; [[w.cq-weekly-report]], Oct. 21, 1960, 1735. [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], Jan. 8, 1960, 45 (the special election set for June 28). See [[cal.1960-03-08.specials]]. Names: Burdick, Davis, Benson.'
     src:
-      c: 1df2d227
+      c: 8ea596c2
       rows:
         - 'https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06-28-special.pdf: 1'
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html: 2'
@@ -17673,6 +17941,7 @@ entries:
         - 'w.cq-weekly-report Jan. 1, 1960, 1: date'
         - 'w.cq-weekly-report Jan. 8, 1960, 45: date'
         - 'w.cq-weekly-report July 22, 1960, 1308: 4'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1735: 5'
     tags: [special:1960-06-28-s-ND-1, name:burdick-quentin-n, name:davis-john-e, a:place:north-dakota, name:benson-ezra-taft]
     short: Burdick for Langer, by 1,118 votes
     time_range:
@@ -17726,10 +17995,10 @@ entries:
     date: '1960-06-28'
     place: washington
     thread: economy-debt-limit
-    c: 'Senate adopts the conference report on H.R. 12381, [61–32](https://voteview.com/rollcall/RS0860375).{1} Harry F. Byrd defends the conference and reads Revenue Commissioner Latham''s letter against Clark''s amendment; Douglas says the conferees, of like views, come back "overpowered by the House"; most of the nays are Democrats who wanted McCarthy''s and Clark''s amendments.{2} Latham: the Revenue Service has begun scrutinizing claimed entertainment expenses, which should curb abuses; the report the compromise requires should show "improvement."{3}'
-    n: '[106 Cong. Rec. 14,700–11](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-5-1.pdf#page=44) (1960) (Senate, June 28, 1960; the conference report taken up at 14,700, the roll call, 61 to 32, at 14,711). The Senate sat from noon to 8:05 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D408](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=406). [[w.cq-weekly-report]], July 1, 1960, 1172; [[w.cq-weekly-report]], July 1, 1960, 1120; [[w.cq-weekly-report]], July 15, 1960, 1234. See [[cal.1960-06-08.economy-debt-limit]]. Names: Harry F. Byrd, Latham, Douglas, McCarthy, Clark.'
+    c: 'Senate adopts the conference report on H.R. 12381, [61–32](https://voteview.com/rollcall/RS0860375).{1} Harry F. Byrd defends the conference and reads Revenue Commissioner Latham''s letter against Clark''s amendment; Douglas says the conferees, of like views, come back "overpowered by the House"; most of the nays are Democrats who wanted McCarthy''s and Clark''s amendments.{2} Latham: the Revenue Service has begun scrutinizing claimed entertainment expenses, which should curb abuses; the report the compromise requires should show "improvement."{3} By CQ, Southern Democrats 17–5, Northern Democrats 10–27, Republicans 34–0. CQ counts the President for adoption.{4}'
+    n: '[106 Cong. Rec. 14,700–11](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-5-1.pdf#page=44) (1960) (Senate, June 28, 1960; the conference report taken up at 14,700, the roll call, 61 to 32, at 14,711). The Senate sat from noon to 8:05 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D408](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=406). [[w.cq-weekly-report]], July 1, 1960, 1172; [[w.cq-weekly-report]], July 1, 1960, 1120; [[w.cq-weekly-report]], July 15, 1960, 1234; [[w.cq-weekly-report]], Sept. 30, 1960, 1629. See [[cal.1960-06-08.economy-debt-limit]]. Names: Harry F. Byrd, Latham, Douglas, McCarthy, Clark.'
     src:
-      c: 6d181ce3
+      c: bd7df571
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-5-1.pdf#page=44: 1'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
@@ -17737,6 +18006,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1172: 1'
         - 'w.cq-weekly-report July 1, 1960, 1120: 1, 2, 3'
         - 'w.cq-weekly-report July 15, 1960, 1234: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1629: 1, 4'
     tags: [name:byrd-harry-f, name:latham-dana, name:douglas-paul-h, name:mccarthy-eugene-j, name:clark-joseph-s]
     time_range:
       - 1960-06-28T16:00Z
@@ -18457,14 +18727,19 @@ entries:
     thread: press-and-broadcasting
     follows:
       - cal.1960-06-28.press-and-broadcasting-2
-    c: 'House passes and returns S. 1898, the Communications Act Amendments, on radio and television payola and quiz rigging, 208–15 standing, after four days'' debate: payments for broadcast matter announced, rigging a contest a federal crime, licenses suspended up to 10 days and $1,000 a day forfeited. Bennett''s motion to recommit with H.R. 11340, licensing the networks, fails 35–149.{1} Stations must be told of such payments in advance; violating the announcement or contest rules carries up to $10,000 and a year; payoffs to drop a license application barred; FCC members'' honorariums repealed. Opponents call the dual sanctions "tyrannical" and "oppressive"; proponents say the FCC has promised no dual penalties.{2} Harris introduced H.R. 11340 in March; Harris opposes Bennett''s amendment as not "the proper time or the proper place."{3}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1118; [[w.cq-weekly-report]], July 1, 1960, 1118–19; [[w.cq-weekly-report]], July 8, 1960, 1180. The order: after [[cal.1960-06-28.press-and-broadcasting-2]], the votes on the amendments precede the passage ([[w.cq-weekly-report]], July 1, 1960, 1118–19). To check: the *Congressional Record* for the day, June 28. Names: Bennett, Harris.'
+    c: 'House passes and returns S. 1898, the Communications Act Amendments, on radio and television payola and quiz rigging, 208–15 standing, after four days'' debate: payments for broadcast matter announced, rigging a contest a federal crime, licenses suspended up to 10 days and $1,000 a day forfeited.{5} Bennett''s motion to recommit with H.R. 11340, licensing the networks, fails 35–149.{6} Stations must be told of such payments in advance; violating the announcement or contest rules carries up to $10,000 and a year; payoffs to drop a license application barred; FCC members'' honorariums repealed. Opponents call the dual sanctions "tyrannical" and "oppressive"; proponents say the FCC has promised no dual penalties.{2} Harris introduced H.R. 11340 in March; Harris opposes Bennett''s amendment as not "the proper time or the proper place."{3} The House had added the anti-payola and anti-rigging provisions after its Legislative Oversight Subcommittee''s hearings on abuses in broadcasting.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1118; [[w.cq-weekly-report]], July 1, 1960, 1118–19; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 2, 1960, 1511. [[w.cq-weekly-report]], Sept. 23, 1960, 1621. The order: after [[cal.1960-06-28.press-and-broadcasting-2]], the votes on the amendments precede the passage ([[w.cq-weekly-report]], July 1, 1960, 1118–19). To check: the *Congressional Record* for the day, June 28. Names: Bennett, Harris.'
     src:
-      c: 76ec33f9
+      c: 01ac638c
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1118–19: 2'
-        - 'w.cq-weekly-report July 1, 1960, 1118: 1, 3'
+        - 'w.cq-weekly-report July 1, 1960, 1118: 5, 6, 3'
         - 'w.cq-weekly-report July 8, 1960, 1180: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1511: 4'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1621: 5'
     tags: [name:bennett-john-b, name:harris-oren]
   - id: cal.1960-06-28.press-and-broadcasting-2
     when: June 28
@@ -18710,10 +18985,10 @@ entries:
     place: washington
     thread: congress
     also: [elections-1960]
-    c: Johnson and Rayburn announce that Congress will recess, not adjourn, before the conventions and return Aug. 8.{1} Johnson says there was not time, with mutual-security funds, medical care for the aged, school aid and the minimum wage unfinished, and the session may run to Labor Day; Senators object, citing 1948's special session; Dirksen endorses the recess; Pelly and Morton say it serves Johnson's candidacy, which Johnson denies.{3} The bills left pending over the delegates.{2} The recess bars a pocket veto while Congress is away, and would hold House members and senators up for reelection in Washington through August while their opponents campaign; Frear, Douglas, Humphrey, Randolph, Allott, Dworshak, Schoeppel, Cooper, Margaret Smith, Curtis and Case are named as in close races.{4} Metcalf is expected to be delayed in his Montana Senate campaign; Thomson faces a Wyoming Republican primary for the Senate Aug. 16.{5} Johnson names work still needed on aid to the aged, education, the minimum wage, housing, the foreign-investment tax bill, saline water, small business loans and the Antarctic Treaty.{6}
-    n: 'Russell Baker, "Congress Moves into Campaign," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html) (the recess and the return after the conventions). [106 Cong. Rec. 14,871–72](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-6-1.pdf#page=25) (1960) (Johnson in the Senate, June 29: a resolution to recess until Aug. 8 to be offered, the Speaker of the same mind; the bills not to be finished). [[w.caro-passage-of-power]], 94 (the announcement and its purpose; Bolling''s account of Rayburn''s reluctance); [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 8, 1960, 1179–80. [[w.nixon-six-crises]], 312 (the recess, by Nixon''s account Johnson''s, to hold the Vice President in Washington for tie votes). Check: the concurrent resolution and its day. See [[cal.1960-01-06.congress]]. Names: Johnson, Rayburn, Dirksen, Pelly, Morton, Frear, Douglas, Humphrey, Randolph, Allott, Dworshak, Schoeppel, Cooper, Margaret Smith, Curtis, Case, Metcalf, Thomson.'
+    c: 'Johnson and Rayburn announce that Congress will recess, not adjourn, before the conventions and return Aug. 8.{1} Johnson says there was not time, with mutual-security funds, medical care for the aged, school aid and the minimum wage unfinished, and the session may run to Labor Day; Senators object, citing 1948''s special session; Dirksen endorses the recess; Pelly and Morton say it serves Johnson''s candidacy, which Johnson denies.{3} The bills left pending over the delegates.{2} The recess bars a pocket veto while Congress is away, and would hold House members and senators up for reelection in Washington through August while their opponents campaign; Frear, Douglas, Humphrey, Randolph, Allott, Dworshak, Schoeppel, Cooper, Margaret Smith, Curtis and Case are named as in close races.{4} Metcalf is expected to be delayed in his Montana Senate campaign; Thomson faces a Wyoming Republican primary for the Senate Aug. 16.{5} Johnson names work still needed on aid to the aged, education, the minimum wage, housing, the foreign-investment tax bill, saline water, small business loans and the Antarctic Treaty.{6} Johnson: the extra session is needed because time before the conventions is short. Many observers believe he sees advantages in it for his own candidacy and the Democratic campaign.{7}'
+    n: 'Russell Baker, "Congress Moves into Campaign," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html) (the recess and the return after the conventions). [106 Cong. Rec. 14,871–72](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-6-1.pdf#page=25) (1960) (Johnson in the Senate, June 29: a resolution to recess until Aug. 8 to be offered, the Speaker of the same mind; the bills not to be finished). [[w.caro-passage-of-power]], 94 (the announcement and its purpose; Bolling''s account of Rayburn''s reluctance); [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 8, 1960, 1179–80; [[w.cq-weekly-report]], Sept. 9, 1960, 1547. [[w.nixon-six-crises]], 312 (the recess, by Nixon''s account Johnson''s, to hold the Vice President in Washington for tie votes). Check: the concurrent resolution and its day. See [[cal.1960-01-06.congress]]. Names: Johnson, Rayburn, Dirksen, Pelly, Morton, Frear, Douglas, Humphrey, Randolph, Allott, Dworshak, Schoeppel, Cooper, Margaret Smith, Curtis, Case, Metcalf, Thomson.'
     src:
-      c: 3a266223
+      c: 97e6a1ca
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-6-1.pdf#page=25: 1, 2'
         - 'w.caro-passage-of-power 94: 1, 2'
@@ -18722,6 +18997,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1117: 1, 3, 4, 5'
         - 'w.cq-weekly-report July 8, 1960, 1179: 1'
         - 'w.cq-weekly-report July 8, 1960, 1179–80: 6'
+        - 'w.cq-weekly-report Sept. 9, 1960, 1547: 7'
     tags: [name:johnson-lyndon-b, name:rayburn-sam, name:dirksen-everett, name:pelly-thomas-m, name:morton-thruston-b, name:frear-j-allen-jr, name:douglas-paul-h, name:humphrey-hubert-h, name:randolph-jennings, name:allott-gordon-l, name:dworshak-henry-c, name:schoeppel-andrew-f, name:cooper-john-sherman, name:smith-margaret-chase, name:curtis-carl-t, name:case-clifford-p, name:metcalf-lee-w, name:thomson-keith]
     time_range:
       - 1960-06-29T13:00Z
@@ -19196,15 +19472,20 @@ entries:
     date: '1960-06-29'
     place: washington
     thread: foreign-aid
-    c: The House passes the International Development Association bill, H.R. 11001, a $320,290,000 subscription, [249–158](https://voteview.com/rollcall/RH0860159).{1} The Senate by voice takes the House bill in place of S. 3074, clearing it; Bow's point of order had struck a U.S. agency's "loans or other financing" to the association.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1119; [[w.cq-weekly-report]], July 15, 1960, 1224. Names: Bow, Fulbright.'
+    c: The House passes the International Development Association bill, H.R. 11001, a $320,290,000 subscription, [249–158](https://voteview.com/rollcall/RH0860159).{1} The Senate by voice takes the House bill in place of S. 3074, clearing it;{3} Bow's point of order had struck a U.S. agency's "loans or other financing" to the association.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1119; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. Names: Bow, Fulbright.'
     src:
       c: 8cb9f60e
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1176: 1'
         - 'https://voteview.com/rollcall/RH0860159: 1'
-        - 'w.cq-weekly-report July 1, 1960, 1119: 2, date'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 1, 1960, 1119: 3, 4, date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 3'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
     tags: [name:bow-frank-t, name:fulbright-j-william]
   - id: cal.1960-06-29.cities-and-housing
     when: June 29
@@ -19243,8 +19524,17 @@ entries:
     also: [latin-america]
     follows:
       - cal.1960-06-29.farm-2
-    c: House passes by voice H.R. 12759, extending the Mexican farm-labor (bracero) program two years, to June 30, 1963. Fogarty's amendment giving the Labor Secretary authority over migrants' conditions refused, 51–138 standing; Santangelo's, 33–122; Shelley's one-year limit by voice.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1122. The order: after [[cal.1960-06-29.farm-2]], the debate on the bill precedes its passage ([[w.cq-weekly-report]], July 1, 1960, 1122). To check: the *Congressional Record* for the day, June 29. Names: Fogarty, Santangelo, Shelley.'
+    c: House passes by voice H.R. 12759, extending the Mexican farm-labor (bracero) program two years, to June 30, 1963.{2} Fogarty's amendment giving the Labor Secretary authority over migrants' conditions refused, 51–138 standing; Santangelo's, 33–122; Shelley's one-year limit by voice.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], Sept. 2, 1960, 1509. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. The order: after [[cal.1960-06-29.farm-2]], the debate on the bill precedes its passage ([[w.cq-weekly-report]], July 1, 1960, 1122). To check: the *Congressional Record* for the day, June 29. Names: Fogarty, Santangelo, Shelley.'
+    src:
+      c: 8e168107
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1122: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1509: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 2'
     tags: [name:fogarty-john-e, name:santangelo-alfred-e, name:shelley-john-f]
   - id: cal.1960-06-29.farm-2
     when: June 29
@@ -19482,10 +19772,13 @@ entries:
     follows:
       - cal.1960-06-30.congress
       - cal.1960-06-30.jobs-and-wages-3
-    c: 'House passes a minimum wage bill, H.R. 12677, [341–72](https://voteview.com/rollcall/RH0860163), after taking Kitchin''s narrower substitute, [211–203](https://voteview.com/rollcall/RH0860162): $1.15 an hour for those covered;{1} interstate retail chains brought in at $1, without overtime.{2} Curtis of Missouri votes for the amendment cutting coverage and pay increases.{7} The substitute, Kitchin''s, is taken first 197–141 standing; the committee''s broader bill, reported June 22, had raised coverage to about 3.5 million and the wage to $1.25 by stages.{3} Kitchin counts 1.4 million newly covered retail workers, the Labor Department later only 500,000 with Smith''s amendment; his substitute is Ayres''s H.R. 12822 of June 25, in line with Secretary Mitchell, who had signalled a veto of any rise above $1.15.{4} The substitute also brings in only retail chains of five or more stores in two or more States, exempts more cigar tobacco and seafood processors and, from overtime, broadcasting staff in towns under 100,000, and takes effect Jan. 1, 1961.{5} The substitute carries 197–141 standing before the roll call, the Republican–Southern Democratic coalition decisive. In Puerto Rico, the Virgin Islands and American Samoa the Secretary of Labor sets the chains'' minimum on a special industry committee''s advice; where contracts made more than 30 days before enactment conflict, coverage waits their expiry, Jan. 1, 1962 at the latest.{6}'
-    n: '[106 Cong. Rec. 15,226](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-7-2.pdf#page=65) (1960) (House, June 30, 1960; the roll call on passage, 341 to 72). The House sat from noon to 8:14 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D422](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=420). [[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323. The order: after [[cal.1960-06-30.congress]], 106 Cong. Rec. 15,187–88 (Smith on the rule), 15,226 (the passage). Names: Kitchin, Ayres, Mitchell, Frank E. Smith, Curtis.'
+    c: 'House passes a minimum wage bill, H.R. 12677, [341–72](https://voteview.com/rollcall/RH0860163), after taking Kitchin''s narrower substitute, [211–203](https://voteview.com/rollcall/RH0860162): $1.15 an hour for those covered;{1} interstate retail chains brought in at $1, without overtime.{2} Curtis of Missouri votes for the amendment cutting coverage and pay increases.{7} The substitute, Kitchin''s, is taken first 197–141 standing; the committee''s broader bill, reported June 22, had raised coverage to about 3.5 million and the wage to $1.25 by stages.{3} Kitchin counts 1.4 million newly covered retail workers, the Labor Department later only 500,000 with Smith''s amendment; his substitute is Ayres''s H.R. 12822 of June 25, in line with Secretary Mitchell, who had signalled a veto of any rise above $1.15.{4} The substitute also brings in only retail chains of five or more stores in two or more States, exempts more cigar tobacco and seafood processors and, from overtime, broadcasting staff in towns under 100,000, and takes effect Jan. 1, 1961.{5} The substitute carries 197–141 standing before the roll call, the Republican–Southern Democratic coalition decisive. In Puerto Rico, the Virgin Islands and American Samoa the Secretary of Labor sets the chains'' minimum on a special industry committee''s advice; where contracts made more than 30 days before enactment conflict, coverage waits their expiry, Jan. 1, 1962 at the latest.{6} The $1.15 is for some 23 million workers already covered by the Fair Labor Standards Act.{8} Kitchin''s substitute: Southern Democrats 84–18, Northern Democrats 6–158, Republicans 121–27.{10} CQ counts the President for it.{11}'
+    cut_from:
+      '10': '9'
+      '11': '9'
+    n: '[106 Cong. Rec. 15,226](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-7-2.pdf#page=65) (1960) (House, June 30, 1960; the roll call on passage, 341 to 72). The House sat from noon to 8:14 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D422](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=420). [[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1665 (211–203). The order: after [[cal.1960-06-30.congress]], 106 Cong. Rec. 15,187–88 (Smith on the rule), 15,226 (the passage). Names: Kitchin, Ayres, Mitchell, Frank E. Smith, Curtis.'
     src:
-      c: '50348667'
+      c: 229337c0
       rows:
         - 'https://voteview.com/rollcall/RH0860163: 1'
         - 'https://voteview.com/rollcall/RH0860162: 1'
@@ -19493,8 +19786,11 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1176: 1'
         - 'w.cq-weekly-report July 1, 1960, 1122: 1, 3'
         - 'w.cq-weekly-report July 8, 1960, 1185: 1, 4, 5, 6'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, 1323: 7'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 8'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1630: 1, 10, 11'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1665: 10'
     tags: [name:kitchin-alvin-p, name:ayres-william-h, name:mitchell-james-p, name:smith-frank-e, name:curtis-thomas-b]
     time_range:
       - 1960-06-30T16:00Z
@@ -19504,10 +19800,13 @@ entries:
     when: June 30–July 1
     date: '1960-06-30'
     thread: jobs-and-wages
-    c: 'Veto of the federal pay raise, H.R. 9883: "indefensible by any light"; three-quarters of a billion dollars a year.{1} It is Eisenhower''s 169th veto, the 12th of the session: the 7½ percent raise for 1.6 million ignores comparability, a Labor Department study due in September, and lifts the postal deficit $248 million to $851 million; the postal unions'' pressure is "disturbing" and "shocking."{6} The bill ignores comparability with private pay and would add $248 million a year to Post Office costs with no offsetting revenue.{3} Overridden July 1: House [345–69](https://voteview.com/rollcall/RH0860165), Senate [74–24](https://voteview.com/rollcall/RS0860382).{2} Morrison''s bill of Jan. 25, reported May 23; Senate Post Office reported S. 3672 June 15; the House passed it June 15, the Senate June 17.{11} He would approve a "modest increase" in line with consumer prices, with new postal revenue to cover it; asks that the 2½ percent temporary postal increase be made permanent; and says postal field employees put pressure on Members "flagrantly and in concert."{4} Only one of his 168 previous vetoes has been overridden.{5} Prices have risen 2.1 percent since June 1958; the two general raises since January 1953 lifted average salaries 17½ to 20 percent, prices under 11.{7} It would raise most the salaries already above private rates; the 2½ percent postal raise, of 1958, is to expire in January 1961; the postal field employees, he is informed, are led by a few and plan to resume their pressure.{8} It is only the second veto of Eisenhower''s overridden. The 7.5 percent for 1.6 million classified and postal workers (P.L. 86-568) takes effect at once, with administrative extension expected to some 50,000 others; the Budget Bureau is expected to restrict filling vacancies.{9} The override by party: Senate, 66 needed, Democrats 55–9, Republicans 19–15; House, 276 needed, Democrats 256–13, Republicans 89–56.{10}'
-    n: 'Veto of a Bill To Increase the Salaries of Federal Employees, [1960–61 Pub. Papers 544](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596) (June 30, 1960). [[w.cq-weekly-report]], July 1, 1960, 1161; [[w.cq-weekly-report]], July 1, 1960, iv; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 8, 1960, 1218, 1220; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 5 for S. 3672''s report; June 15 in the issue of July 1, 1116); [[w.cq-weekly-report]], July 29, 1960, ii. Pub. L. 86–568, [74 Stat. 296](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg296.pdf). Check: CQ''s Boxscore gives the veto as June 29 ([[w.cq-weekly-report]], July 1, 1960, 1116). To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower, Morrison.'
+    c: 'Veto of the federal pay raise, H.R. 9883: "indefensible by any light"; three-quarters of a billion dollars a year.{1} It is Eisenhower''s 169th veto, the 12th of the session: the 7½ percent raise for 1.6 million ignores comparability, a Labor Department study due in September, and lifts the postal deficit $248 million to $851 million; the postal unions'' pressure is "disturbing" and "shocking."{6} The bill ignores comparability with private pay and would add $248 million a year to Post Office costs with no offsetting revenue.{3} Overridden July 1: House [345–69](https://voteview.com/rollcall/RH0860165), Senate [74–24](https://voteview.com/rollcall/RS0860382).{2} Morrison''s bill of Jan. 25, reported May 23; Senate Post Office reported S. 3672 June 15; the House passed it June 15, the Senate June 17.{11} He would approve a "modest increase" in line with consumer prices, with new postal revenue to cover it; asks that the 2½ percent temporary postal increase be made permanent; and says postal field employees put pressure on Members "flagrantly and in concert."{4} Only one of his 168 previous vetoes has been overridden.{5} Prices have risen 2.1 percent since June 1958; the two general raises since January 1953 lifted average salaries 17½ to 20 percent, prices under 11.{7} It would raise most the salaries already above private rates; the 2½ percent postal raise, of 1958, is to expire in January 1961; the postal field employees, he is informed, are led by a few and plan to resume their pressure.{8} It is only the second veto of Eisenhower''s overridden. The 7.5 percent for 1.6 million classified and postal workers (P.L. 86-568) takes effect at once, with administrative extension expected to some 50,000 others; the Budget Bureau is expected to restrict filling vacancies.{9} The override by party: Senate, 66 needed, Democrats 55–9, Republicans 19–15;{15} House, 276 needed, Democrats 256–13, Republicans 89–56.{16} By CQ he asks no general raise before a comprehensive federal pay policy is drawn, and the 1958 Post Office raise made permanent.{12} Enacted over the veto July 1 as Public Law 86-568.{13} Eisenhower was disturbed and shocked at the "intensive and unconcealed political pressure" of postal employee unions for the 7.5 percent raise.{14}'
+    cut_from:
+      '15': '10'
+      '16': '10'
+    n: 'Veto of a Bill To Increase the Salaries of Federal Employees, [1960–61 Pub. Papers 544](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596) (June 30, 1960). [[w.cq-weekly-report]], July 1, 1960, 1161; [[w.cq-weekly-report]], July 1, 1960, iv; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 8, 1960, 1218, 1220; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 5 for S. 3672''s report; June 15 in the issue of July 1, 1116); [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. Pub. L. 86–568, [74 Stat. 296](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg296.pdf). [[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1553. [[w.cq-weekly-report]], Sept. 9, 1960, 1575. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1613. [[w.cq-weekly-report]], Sept. 30, 1960, 1641. [[w.cq-weekly-report]], Oct. 7, 1960, 1662, 1665. Check: CQ''s Boxscore gives the veto as June 29 ([[w.cq-weekly-report]], July 1, 1960, ii). To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower, Morrison.'
     src:
-      c: b12cf958
+      c: ed9f7fe0
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596: 1, 2'
         - 'https://voteview.com/rollcall/RH0860165: 2'
@@ -19516,8 +19815,15 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1117: 6, 2'
         - 'w.cq-weekly-report July 1, 1960, 1161: 1, 3, 4, 7, 8'
         - 'w.cq-weekly-report July 8, 1960, 1187: 2, 9'
-        - 'w.cq-weekly-report July 8, 1960, 1218, 1220: 10'
+        - 'w.cq-weekly-report July 8, 1960, 1218, 1220: 15, 16'
         - 'w.cq-weekly-report July 22, 1960, 1331: 11'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 9, 1960, 1549, 1553: 12, date'
+        - 'w.cq-weekly-report Sept. 9, 1960, 1575: 13, 14'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: 13'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1613: 2'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1641: 2'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1662, 1665: 15'
     tags: [name:eisenhower-dwight-d, name:morrison-james-h]
     aliases: [cal.1960-07-01.jobs-and-wages-4]
     short: the federal pay veto
@@ -19526,15 +19832,16 @@ entries:
     date: '1960-06-30'
     thread: economy-debt-limit
     c: 'Public Debt and Tax Rate Extension Act signed, [74 Stat. 290](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg290.pdf): the debt limit raised $8 billion for fiscal 1961;{1} the corporate rate and the excises extended a year.{2} Mills''s bill of May 25, reported by Ways and Means May 31 and by Senate Finance June 16; the House agreed to the conference report June 27.{3}'
-    n: 'Statute (K–J Cong. II.J.2). [[w.cq-weekly-report]], July 1, 1960, 1120; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1331. See [[cal.1960-06-08.economy-debt-limit]]. Names: Eisenhower, Mills.'
+    n: 'Statute (K–J Cong. II.J.2). [[w.cq-weekly-report]], July 1, 1960, 1120; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1331; [[w.cq-weekly-report]], Sept. 2, 1960, ii. See [[cal.1960-06-08.economy-debt-limit]]. Names: Eisenhower, Mills.'
     src:
       c: 3bc0c8e5
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg290.pdf: 1'
         - 'w.cq-weekly-report July 1, 1960, 1120: 1'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, 1331: 1, 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
     tags: [name:eisenhower-dwight-d, name:mills-wilbur-d]
     time_range:
       - 1960-06-30T13:00Z
@@ -20684,16 +20991,18 @@ entries:
     date: '1960-06-30'
     thread: foreign-aid
     c: 'Eisenhower signs the International Development Association Act, [74 Stat. 293](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf): the President may accept U.S. membership in the Association.{1} Spence''s bill of Mar. 9, reported June 8 and passed by the House June 29; Senate Foreign Relations reported S. 3074 May 13; the Senate passed the bill June 29.{2}'
-    n: '[74 Stat. 293](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf) (Pub. L. 86–565); [FRUS 1958–60, IV, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v04/d204) n.1. [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 9 for the House''s vote; the roll call is of June 29, [[cal.1960-06-29.foreign-aid]]). Names: Eisenhower, Spence.'
+    n: '[74 Stat. 293](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf) (Pub. L. 86–565); [FRUS 1958–60, IV, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v04/d204) n.1. [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 9 for the House''s vote; the roll call is of June 29, [[cal.1960-06-29.foreign-aid]]); [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1638. Names: Eisenhower, Spence.'
     src:
-      c: f0f14fa4
+      c: f8e6f217
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d204: 1'
-        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
-        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 15, 1960, ii: date'
         - 'w.cq-weekly-report July 22, 1960, 1331: 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1638: 1'
     tags: [name:eisenhower-dwight-d, name:spence-brent]
   - id: cal.1960-06.latin-america-panama
     when: June
@@ -21732,14 +22041,16 @@ entries:
     follows:
       - cal.1960-06-30.cuba-9
     c: The House passes the sugar bill, H.R. 12311, [396–0](https://voteview.com/rollcall/RH0860164), with the committee amendment, under a closed rule.{1} The rule, H. Res. 588, allows one hour's debate and only the committee's amendments, adopted by voice.{2} By party, Democrats 252–0, Republicans 143–0, a yea as the President wished.{3}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1220. Check: CQ gives 395–0. The order: after [[cal.1960-06-30.cuba-9]], the debate before the vote ([[w.cq-weekly-report]], July 8, 1960, 1182).'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1220; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. Check: CQ gives 395–0. The order: after [[cal.1960-06-30.cuba-9]], the debate before the vote ([[w.cq-weekly-report]], July 8, 1960, 1182).'
     src:
       c: 3f69b0f6
       rows:
         - 'https://voteview.com/rollcall/RH0860164: 1'
-        - 'w.cq-weekly-report July 1, 1960, 1116: date'
+        - 'w.cq-weekly-report July 1, 1960, ii: date'
         - 'w.cq-weekly-report July 1, 1960, 1171: 1, 2'
         - 'w.cq-weekly-report July 8, 1960, 1220: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
   - id: cal.1960-06-30.congress-2
     when: June 30
     date: '1960-06-30'
@@ -21970,8 +22281,13 @@ entries:
     place: washington
     thread: antisubversion
     also: [congress]
-    c: 'Senate Judiciary reports S. 1689 (S. Rept. 1812), a Freedom Commission of six members and a chairman, Senate-confirmed, to run a Freedom Academy training Government personnel and private citizens, foreign students among them, in cold-war research and methods, with an information center: $10 million the first year, $20 million the second, $35 million after. The committee: after 15 years of cold war the agencies still have no adequate development and training program for total political war, and it is not impressed by the Justice and State Departments'' view that existing agencies could do the work. The Justice Department opposed the bill May 18, 1959.'
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1256.'
+    c: 'Senate Judiciary reports S. 1689 (S. Rept. 1812), a Freedom Commission of six members and a chairman, Senate-confirmed, to run a Freedom Academy training Government personnel and private citizens, foreign students among them, in cold-war research and methods, with an information center: $10 million the first year, $20 million the second, $35 million after. The committee: after 15 years of cold war the agencies still have no adequate development and training program for total political war, and it is not impressed by the Justice and State Departments'' view that existing agencies could do the work. The Justice Department opposed the bill May 18, 1959.{1} The committee deleted a joint congressional committee to oversee it.{2}'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1256; [[w.cq-weekly-report]], Sept. 2, 1960, 1510.'
+    src:
+      c: cf9581b3
+      rows:
+        - 'w.cq-weekly-report July 15, 1960, 1256: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1510: 2'
   - id: cal.1960-06-30.elections-1960-nixon
     when: June 30
     date: '1960-06-30'
@@ -22031,3 +22347,22 @@ entries:
     c: 'Lodge: the United Nations rests more realistically than the League, which could put a country''s troops into combat (the rock it foundered on, the United States never joining), as the United Nations cannot without consent; one can go no farther now but must go this far, and if there were none one would be trying to invent it. Violations of racial minorities'' civil rights are the greatest American weakness abroad, one press story of a Negro brutally treated doing more harm than all the distortions of Soviet propaganda.'
     n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1420. Names: Lodge.'
     tags: [name:lodge-henry-cabot]
+  - id: cal.1960-06-30.health-2
+    when: June 30
+    date: '1960-06-30'
+    place: washington
+    thread: health
+    c: The Senate Labor and Public Welfare Committee reports H.R. 6871, graduate public health training, without a written report.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520.'
+  - id: cal.1960-06-30.conservation
+    when: June 30
+    date: '1960-06-30'
+    thread: conservation
+    c: Senate Interior reports H.R. 10548 with a substitute (S. Rept. 1814).
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1572. To check: S. Rept. 86-1814 (cited by [[w.cq-weekly-report]], Sept. 9, 1960, 1572).'
+  - id: cal.1960-06-30.farm-2
+    when: June 30
+    date: '1960-06-30'
+    thread: farm
+    c: Farmers Home Administration loans outstanding stand at $939 million, with $161 million of private loans guaranteed; Rural Electrification Administration loans at $3.2 billion.
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1741.'

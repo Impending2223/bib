@@ -1,0 +1,22 @@
+patch: merge-cq-1960-09-30-order2
+by: merger of cq-1960-09-30 (order; a bill number by Voteview), Dec. 23, 2026
+ops:
+- edit:
+    id: cal.1960-06-09.space-2
+    base: ca35690b
+    kind: correct
+    set:
+      c: House rejects, [120–270](https://voteview.com/rollcall/RH0860145), Sisk's motion to recommit H.R. 12049, amending the Space Act, to strike the section giving up Government ownership of patents under NASA research contracts. Southern Democrats 17–79, Northern Democrats 103–50, Republicans 0–141.
+      n: '[[w.cq-weekly-report]], Sept. 30, 1960, 1630. The bill''s number: [Voteview, RH0860145](https://voteview.com/rollcall/RH0860145). Names: Sisk. Check: CQ, Sept. 30, 1960, 1630, prints H.R. 10249.'
+- follows:
+    id: cal.1960-06-09.space
+    add:
+    - cal.1960-06-09.space-2
+- follows:
+    id: cal.1960-06-01.economy
+    add:
+    - cal.1960-06-01.economy-2
+- follows:
+    id: cal.1960-05-04.jobs-and-wages
+    add:
+    - cal.1960-05-04.jobs-and-wages-2
