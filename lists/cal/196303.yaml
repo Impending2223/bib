@@ -1833,50 +1833,15 @@ entries:
     date: '1963-03-07'
     thread: west-germany
     also: [poland]
-    c: The Federal Republic and Poland sign a three-year trade agreement, on the exchange of goods and on shipping. Each government is to be represented by a trade mission; a West German mission is to open at Warsaw, a Polish one already stands at Cologne.{1} Poland's Deputy Foreign Trade Minister Modrzewski settles the inclusion of Berlin by a confidential letter to Allardt, who confirms it the same day.{2}
+    c: The Federal Republic and Poland sign a three-year trade agreement, on the exchange of goods and on shipping. Each government is to be represented by a trade mission; a West German mission is to open at Warsaw, a Polish one already stands at Cologne.{1} Poland's Deputy Foreign Trade Minister Modrzewski settles the inclusion of Berlin by a confidential letter to Allardt, who confirms it the same day.{2} The trade missions are unofficial, their staff with diplomatic privileges, cipher and bag.{3}
     n: '[[w.deutschland-chronik]], [Mar. 7, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131615/7-maerz-1963/). [[w.aapd-1963]], no. 29, 94 n.6. [[w.ddf-1962]], II, no. 201, 554 n.2. Check: the hour and the place; the Chronik gives the day only. To check: Referat V 1, note of Apr. 22, 1963, on the letters of Mar. 7 (cited by [[w.aapd-1963]], no. 29, 94 n.6). Names: Modrzewski, Allardt.'
     src:
-      c: 0bd960bb
+      c: ecd30683
       rows:
         - 'w.deutschland-chronik [Mar. 7, 1963]: ?'
         - 'w.aapd-1963 no. 29, 94 n.6: 2'
+        - 'w.ddf-1962 II, no. 201, 554 n.2: 3'
     tags: [polity:de, polity:pl, ok:fields-place, a:polity:de, a:polity:pl, a:place:warsaw, name:franciszek-modrzewski, name:helmut-allardt]
-    conflict:
-      - field: c
-        ours: The Federal Republic and Poland sign a three-year trade agreement, on the exchange of goods and on shipping. Each government is to be represented by a trade mission; a West German mission is to open at Warsaw, a Polish one already stands at Cologne. Poland's Deputy Foreign Trade Minister Modrzewski settles the inclusion of Berlin by a confidential letter to Allardt, who confirms it the same day.
-        theirs: The Federal Republic and Poland sign a three-year trade agreement, on the exchange of goods and on shipping. Each government is to be represented by a trade mission; a West German mission is to open at Warsaw, a Polish one already stands at Cologne. The trade missions are unofficial, their staff with diplomatic privileges, cipher and bag.
-        base: The Federal Republic and Poland sign a three-year trade agreement, on the exchange of goods and on shipping. Each government is to be represented by a trade mission; a West German mission is to open at Warsaw, a Polish one already stands at Cologne.
-        from: git merge lists/cal/196303.yaml
-      - field: cuts
-        ours:
-          -
-            - 249
-            - '1'
-          -
-            - 398
-            - '2'
-        theirs:
-          -
-            - 249
-            - '1'
-          -
-            - 340
-            - '2'
-        base: null
-        from: git merge lists/cal/196303.yaml
-      - field: src
-        ours:
-          c: 0bd960bb
-          rows:
-            - 'w.deutschland-chronik [Mar. 7, 1963]: ?'
-            - 'w.aapd-1963 no. 29, 94 n.6: 2'
-        theirs:
-          c: 8453cbeb
-          rows:
-            - 'w.deutschland-chronik [Mar. 7, 1963]: ?'
-            - 'w.ddf-1962 II, no. 201, 554 n.2: 2'
-        base: null
-        from: git merge lists/cal/196303.yaml
   - id: cal.1963-03-07.thailand
     when: Mar. 7
     date: '1963-03-07'
