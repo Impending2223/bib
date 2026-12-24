@@ -513,7 +513,9 @@ def year_opened(lst, sec):
             if y and y not in firsts:
                 firsts[y] = s
         _YEARS[id(lst)] = (key, {y: s for y, s in firsts.items() if y in own})
-    return int(lo[:4]) if _YEARS[id(lst)][1].get(lo[:4]) is sec else None
+    whole = getattr(sec, "cut_of", None)       # a month in thirds: the first opens the year (calsplit.py, STYLE 17)
+    sec = sec if whole is None else whole if whole.id == sec.id else None
+    return int(lo[:4]) if sec is not None and _YEARS[id(lst)][1].get(lo[:4]) is sec else None
 
 
 def year_heading(lst, sec, year, prefix=""):
@@ -532,8 +534,7 @@ def ix_id(day, slot, n=1):
 def ix_anchors(lst, sec):
     """The anchors of the intercalary days section_days lays out in sec (its entries and guests, less those shown
     away): the split map's, by the data (calsplit.anchors), for a build that has not made the calendar's pages."""
-    guests, away = loose.hosts(lst)
-    keys = {loose.order_key(e) for e in [e for e in sec.entries if e.get("id") not in away] + guests.get(sec.id, [])
+    keys = {loose.order_key(e) for e in loose.shown(lst, sec)
             if "when" in e and len(str(e.get("date", ""))) != 10}
     seen, out = {}, []
     for day, slot, _, _ in sorted(k for k in keys if k[1] in (-1.5, 0, 2)):
@@ -584,8 +585,7 @@ def section_days(lst, sec, entry_li, thread_name, prefix=""):
     lead = []
     out = ['<p class="dtog"><button type="button" data-docs="1">Expand all</button>'
            '<button type="button" data-docs="0">Collapse all</button> <span>the day\'s documents and other records</span></p>']
-    guests, away = loose.hosts(lst)  # a year's block, the month's, the intercalary days (loose.py, STYLE 1-2, 5)
-    ents = [e for e in sec.entries if e.get("id") not in away] + guests.get(sec.id, [])
+    ents = loose.shown(lst, sec)     # a year's block, the month's, the intercalary days (loose.py, STYLE 1-2, 5)
     undated, year_only, ix = [], [], {}
     dated = {}
     running = {}
@@ -599,7 +599,11 @@ def section_days(lst, sec, entry_li, thread_name, prefix=""):
             year_only += rows
         else:
             undated += rows
-    for d, rows in dated.items():           # "Continuing", in the same order
+    before = {}                             # a later third of a month: the days of those before it, on their own pages
+    if getattr(sec, "cut_of", None) is not None:       # (calsplit.py, STYLE 17), for "Continuing"
+        early = [e for e in loose.shown(lst, sec.cut_of) if len(loose.date_of(e)) == 10 and loose.date_of(e) < lo.isoformat()]
+        before = {k[0]: rows for k, rows in chron.groups(lst, early)}
+    for d, rows in [*before.items(), *dated.items()]:           # "Continuing", in the same order
         for e, _ in rows:
             k = d + datetime.timedelta(days=1)
             while k <= min(end_of(e), hi):

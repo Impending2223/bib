@@ -22,7 +22,9 @@ The 1968 series: a calendar, a bibliography and a set of reference tables for Am
 <!-- calendar-pages:start -->
 | page | contents |
 |------|----------|
-| [January 1960](https://impending2223.github.io/bib/cal1960-01.html) | The 86th Congress's second session |
+| [Early January 1960](https://impending2223.github.io/bib/cal1960-01-early.html) | The 86th Congress's second session |
+| [Mid-January 1960](https://impending2223.github.io/bib/cal1960-01-mid.html) | The 86th Congress's second session |
+| [Late January 1960](https://impending2223.github.io/bib/cal1960-01-late.html) | The 86th Congress's second session |
 | [February 1960](https://impending2223.github.io/bib/cal1960-02.html) | The 86th Congress's second session |
 | [March 1960](https://impending2223.github.io/bib/cal1960-03.html) | The 86th Congress's second session |
 | [April 1960](https://impending2223.github.io/bib/cal1960-04.html) | The 86th Congress's second session |
@@ -34,7 +36,9 @@ The 1968 series: a calendar, a bibliography and a set of reference tables for Am
 | [October 1960](https://impending2223.github.io/bib/cal1960-10.html) | The 86th Congress's second session |
 | [November 1960](https://impending2223.github.io/bib/cal1960-11.html) | The 86th Congress's second session |
 | [December 1960](https://impending2223.github.io/bib/cal1960-12.html) | The 86th Congress's second session |
-| [January 1961](https://impending2223.github.io/bib/cal1961-01.html) | The 87th Congress's first session |
+| [Early January 1961](https://impending2223.github.io/bib/cal1961-01-early.html) | The 87th Congress's first session |
+| [Mid-January 1961](https://impending2223.github.io/bib/cal1961-01-mid.html) | The 87th Congress's first session |
+| [Late January 1961](https://impending2223.github.io/bib/cal1961-01-late.html) | The 87th Congress's first session |
 | [February 1961](https://impending2223.github.io/bib/cal1961-02.html) | The 87th Congress's first session |
 | [March 1961](https://impending2223.github.io/bib/cal1961-03.html) | The 87th Congress's first session |
 | [April 1961](https://impending2223.github.io/bib/cal1961-04.html) | The 87th Congress's first session |

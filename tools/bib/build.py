@@ -651,9 +651,10 @@ def headings(lst, sec, idfmt):
     alias = f'<span id="{sid[:-len(attr(sec.id))]}{attr(old)}"></span>' if old and sid.endswith(attr(sec.id)) else ""
     crumb = ""
     if cal:                               # the top bar's form for a month: "1963 / October" (the owner, Nov. 12, 2026)
-        m = re.fullmatch(r"([A-Z][a-z]+) (\d{4})", plain(sec.title))
+        bar = getattr(sec, "bar", None)   # a third of a month: "Jan. 中, 1960" (calsplit.py, STYLE 17)
+        m = re.fullmatch(r"(.+), (\d{4})", bar) if bar else re.fullmatch(r"([A-Z][a-z]+) (\d{4})", plain(sec.title))
         if m:
-            crumb = f' data-crumb="{m.group(2)} / {m.group(1)}"'
+            crumb = f' data-crumb="{attr(bar)}"' if bar else f' data-crumb="{m.group(2)} / {m.group(1)}"'
             # the year in the top bar goes to its year's first month (on its own page where the year is split; the
             # owner, Nov. 18, 2026: "clicking '1960' would navigate to the first calendar entry in 1960")
             from . import contents
@@ -831,7 +832,7 @@ def build_list(series, key, linker=None, half=None):
     text_html = list_text_html(series, key, linker)
 
     data = page_text(lst, half)
-    main = [f"<h1>{esc(data['h1'])}</h1>"]
+    main = [f"<h1>{calsplit.zh_marked(esc(data['h1'])) if lst.kind == 'calendar' else esc(data['h1'])}</h1>"]
     if data.get("lede"):
         main.append(f'<p class="lede">{calsplit.other_link(lst, text_html(data["lede"], "lede"))}</p>')
     for p in store.as_list(data.get("logic")):
@@ -852,6 +853,8 @@ def build_list(series, key, linker=None, half=None):
         main.extend(section_body(series, lst, s, lambda sec: attr(sec.id), text_html))
     page = open(os.path.join(TEMPLATES, "list.html"), encoding="utf-8").read()
     page = page.replace("{{page_title}}", esc(data["page_title"])).replace("{{main}}", vispage.fill("\n".join(main)))
+    if lst.kind == "calendar":
+        page = calsplit.top_bar(lst, half, page)
     return page.replace("<head>", "<head>\n" + source_note(series, f"lists/{key}/"), 1)
 
 
@@ -1419,7 +1422,7 @@ def build_series(series):
                          "span": p.get("span", m.get("span", "")), "group": m.get("group", "")}
             order.append(key)
             calsplit.CUR["half"] = half
-            out = [f'<section class="list" id="L-{key}" data-key="{key}" hidden><h1 id="{key}--top">{esc(data["h1"])}</h1>']
+            out = [f'<section class="list" id="L-{key}" data-key="{key}" hidden><h1 id="{key}--top">{calsplit.zh_marked(esc(data["h1"]))}</h1>']
             prose = linker.text_html(lst, None, None)
             if data.get("lede"):
                 out.append(f'<p class="lede">{calsplit.other_link(lst, prose(data["lede"], "lede"))}</p>')
