@@ -4904,3 +4904,13 @@ Undated in the book, for another source:
 - PA/AA, VS-Bd. 5079, 5108, 5167, 3522 and 5068, and B 12, B 20-200, B 66 and B 94: the records behind the notes, registered as witnesses, none held.
 - B 20-200, Bd. 608: the Turkish memorandum of Feb. 1, 1962, on association (cal.1962-02-01.turkey).
 - DDF 1962, I, 123-27: the French record of the EEC Council of Feb. 6, 1962, on the African association (cited at AAPD 284 n.3; cal.1962-02-05.european-community-5).
+
+## Documents diplomatiques français 1962, I, the r11 set, nos. 37, 41, 43, 44, 46-48, 51, 52, 58 (ddf-1962-1-r11, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r11-sonnet.md)
+
+### Sources not reached
+
+- Alphand's separate telegram on Rusk's views of Cuba (DDF 1962, I, 179 n.3, not printed; cal.1962-02-17.cuba).
+
+### Dates and names to settle
+
+- The Abidjan, Brazzaville and Yaoundé conferences before Tananarive are named without dates (DDF 1962, I, 94 n.1).

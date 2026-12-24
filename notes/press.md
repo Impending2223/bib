@@ -174,3 +174,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
 1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
 1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
+1962-03-09 | *Le Monde* | article, p. 16 | the accord of the Six's ministers at Brussels, Mar. 5-7 | DDF 1962, I, 127 n.1 | ddf-1962-1-r11
