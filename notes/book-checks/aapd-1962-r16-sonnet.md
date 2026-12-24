@@ -36,7 +36,6 @@ The footnotes' recapitulations of acts already in the tree (nos. 419 and 431, 17
 | --- | --- | --- | --- |
 | 1766-1835 | 1962-10 to 1963-01 | marks of drafting, of who saw and passed on each paper, resubmission marks (1824 n.7, Jan. 15-16, 1963) and textual corrections, with no words on the matter | C10, covering paper |
 | 1768-1835 | 1962-10 to 1962-11 | cross-references to other documents of the volume with no dated act of their own | C10, covering paper |
-| 1776 | undated | numbers of Jupiters in Italy and Turkey | C10, a state of things with no act or date |
 | 1784 | 1903-02 | the Guantánamo lease agreements | outside the span |
 | 1786 | 1955-09 | the Soviet giving up of Porkkala, as the editors date it | outside the span |
 | 1787 | 1949-04-04; 1954-10-23; 1955-05 | the NATO treaty and the Federal Republic's entry | outside the span |

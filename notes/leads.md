@@ -5030,3 +5030,13 @@ Undated in the book, for another source:
 
 - `cal.1962-10-17.missile-crisis`: the Rusk-Gromyko dinner moved to Oct. 18 (AAPD no. 408, 1761 n.7; DDF II no. 141); Rusk's memoir has Oct. 17.
 - Scheyven's report of Khrushchev's remarks (AAPD nos. 385 n.4, 398 n.4): its day is in Dok. 370 or 373, which this run did not read.
+
+## AAPD 1962, nos. 410-431 in part (aapd-1962-r16, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r16-sonnet.md)
+
+- cal.1962-10-24.missile-crisis-3, cal.1962-10-25.missile-crisis-5 and the new entries of Oct. 26-28: FRUS 1961-63, XI, 180-81, 213, 233, 267, 276, as the editors cite it.
+- cal.1962-10-22.missile-crisis-7: DoDiS, vol. 22, 232-33, the Swiss record of Rusk's talk with the neutral ambassadors.
+- cal.1962-11-09.japan-2: DDF 1962, II, 382-97, Ikeda with de Gaulle, Pompidou and Couve de Murville.
+- cal.1962-10-26.missile-crisis-diplomacy-9: DDF 1962, II, 335-36.
+- The Dowling talk of Oct. 28: Osterheld, *Kanzlerjahre*, 151-53.
+- The entries of May 24 and 28 on Matsumura and Yoshida: no. 347 of this volume (another run).
+- Adenauer's letters of Oct. 31 and Nov. 1: *Briefe 1961-1963*, 177-79.

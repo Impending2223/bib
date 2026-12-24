@@ -2151,6 +2151,14 @@ entries:
     c: Lilienfeld tells Kohler Bonn thinks the four Western foreign ministers should agree, before the next UN session, on tactics should Berlin come before the General Assembly.
     n: '[[w.akten-zur-auswartigen-politik]], no. 330, 1443 n.4 (Lilienfeld, telegram 2257). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, telegram 2257, Aug. 7, 1962, VS-Bd. 317 (Büro Staatssekretär) (cited there). Names: Lilienfeld, Kohler.'
     tags: [name:lilienfeld-georg-von, name:kohler-foy-d]
+  - id: cal.1962-08-07.congo-2
+    when: Aug. 7
+    date: '1962-08-07'
+    place: leopoldville
+    thread: congo
+    c: 'Munzel, the German ambassador: Adoula''s first year looks mostly negative (debt 7.9 to 18.9 billion francs, living costs up to 159 of 100 in June 1960), but Adoula has split the Lumumbist opposition, reorganized the army and largely pacified Orientale and Kivu.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 416, 1788 n.3 (Schriftbericht Nr. 640; notes and coin 8.6 to 11.1 billion; wholesale prices 118.7 to 151). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Munzel, Adoula.'
+    tags: [name:kurt-munzel, name:adoula-cyrille, polity:de, polity:zr]
   - id: cal.1962-08-08.georgia-albany
     when: Aug. 8
     date: '1962-08-08'
@@ -5936,9 +5944,15 @@ entries:
     place: nyc
     thread: congo
     also: [united-nations]
-    c: U Thant, the Acting Secretary-General, puts to the Security Council a plan for a federal Congo, meant to give hope of reintegrating Katanga in national life.
-    n: '[[w.ddf-1962]], II, no. 94, 267 n.4. To check: L''Année politique 1962, 513–14 (cited by [[w.ddf-1962]], II, 267 n.4). Names: Thant.'
-    tags: [name:u-thant]
+    c: 'U Thant, the Acting Secretary-General, puts to the Security Council a plan for a federal Congo, meant to give hope of reintegrating Katanga in national life.{1} Developed by Belgium, the United States and Britain, and published by the UN the same day: a federal constitution, Katanga''s revenues split half and half, transport reopened, its forces merged into the central ones, its foreign ministry closed, Katanga in the central government; on refusal, pressure up to cutting all relations and a boycott of copper and cobalt.{2}'
+    n: '[[w.ddf-1962]], II, no. 94, 267 n.4. [[w.akten-zur-auswartigen-politik]], no. 416, 1789 n.6. To check: L''Année politique 1962, 513–14 (cited by [[w.ddf-1962]], II, 267 n.4); *Documents on International Affairs 1962*, 866–71 (cited by [[w.akten-zur-auswartigen-politik]], no. 416, 1789 n.6). Names: Thant.'
+    src:
+      c: 08b8aa61
+      rows:
+        - 'w.ddf-1962 II, no. 94, 267 n.4: 1'
+        - 'w.akten-zur-auswartigen-politik no. 416, 1789 n.6: 2'
+    tags: [name:u-thant, polity:zr, polity:us, polity:uk, polity:be, ok:fields-place]
+    aliases: [cal.1962-08-20.congo-3]
   - id: cal.1962-08-20.berlin-and-vienna-9
     when: By Aug. 20
     date: '1962-08-20'
@@ -7566,6 +7580,17 @@ entries:
     c: The Americans, Hood backing them, doubt in the Ambassadorial Group that identical letters to the four heads of government do justice to the Soviet Union's being the only one resisting an understanding, and suggest the letters to the three Western leaders differ from that to Khrushchev.
     n: '[[w.akten-zur-auswartigen-politik]], no. 338, 1473 n.3 (Grewe, telegram 2463). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, telegram 2463, VS-Bd. 3504 (AB 700) (cited there). Names: Hood, Khrushchev, Grewe.'
     tags: [name:hood-samuel, name:khrushchev-nikita-s, name:grewe-wilhelm]
+  - id: cal.1962-08-25.congo
+    when: Aug. 25
+    date: '1962-08-25'
+    place: leopoldville
+    thread: congo
+    also: [united-nations]
+    follows:
+      - cal.1962-08-20.congo-2
+    c: Adoula accepts U Thant's plan.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 416, 1789 n.6. Check: the place. Names: Adoula, U Thant.'
+    tags: [name:adoula-cyrille, name:u-thant, polity:zr]
   - id: cal.1962-08-26.china-leadership
     when: Aug. 26
     date: '1962-08-26'
@@ -8031,6 +8056,15 @@ entries:
     c: 'Falin of the Soviet Foreign Ministry asks, and Kroll cables it, for data on Groepper''s war work: an assurance that he was neither in the Rosenberg office nor in the administration of the occupied eastern territories.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 353, 1526 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Kroll, Drahtbericht Nr. 704, VS-Bd. 8893 A (Abteilung 1), B 150. Names: Falin, Kroll, Groepper.'
     tags: [name:falin-valentin-m, name:kroll-hans-s, name:groepper-horst, polity:ussr, polity:de]
+  - id: cal.1962-08-27.congo
+    when: Aug. 27
+    date: '1962-08-27'
+    place: bonn
+    thread: congo
+    also: [west-germany, united-nations]
+    c: Bonn states publicly that it backs U Thant's plan.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 416, 1789 (and n.7: the text, *Bulletin* 1962, 1349). Names: U Thant. Check: the place.'
+    tags: [name:u-thant, polity:de, polity:zr]
   - id: cal.1962-08-28.court
     when: Aug. 28
     date: '1962-08-28'
@@ -8208,6 +8242,14 @@ entries:
     c: 'Buch answers Kroll: the government examined the questions raised before asking the agrément and found nothing to justify the Soviet inquiry.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 353, 1526 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 353 to the Moscow embassy, VS-Bd. 8893 A, B 150. Names: Buch, Kroll. Check: the place.'
     tags: [name:friedrich-buch, name:kroll-hans-s, polity:de]
+  - id: cal.1962-08-28.congo
+    when: Aug. 28
+    date: '1962-08-28'
+    thread: congo
+    also: [united-nations]
+    c: American, Belgian and British envoys jointly urge Tshombe to accept U Thant's plan, saying the German and Italian governments also support it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 416, 1789 n.8 (Grewe, Washington, on Aug. 29, from the State Department). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Tshombe, U Thant, Grewe.'
+    tags: [name:tshombe-moise, name:u-thant, name:grewe-wilhelm, polity:zr, polity:us, polity:be, polity:uk, polity:de, polity:it]
   - id: cal.1962-08-29.missile-crisis
     when: Aug. 29
     date: '1962-08-29'
