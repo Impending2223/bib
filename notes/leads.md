@@ -5896,3 +5896,17 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - "Nazir" (cal.1964-05-01.oil) and "Blitgen" (cal.1964-05-02.europe-and-the-alliance, -3): untagged, the documents give the surname alone; the series holds nazir-hisham and blitgen-glenn-e, to be confirmed. "Mr. Johnson" at the May 2 NATO meeting: likely U. Alexis Johnson.
 - Whether the Cabinet Committee met with the President on May 4, 1964 (cal.1964-05-01.economy-10; FRUS 1964–68, VIII, doc. 4).
 - cal.1964-05-19.portugal: when the last F-86s left Guinea (the reader saw December).
+
+## FRUS of May 5-6, 1964 (frus-1964-05-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-05-2-sonnet.md)
+
+#### National
+
+- Records the footnotes cite and do not print stand under "To check:" and, in the witnesses, unread; USUN telegram 3689 (Apr. 24), Cairo telegrams 2572 and 2586 and State telegram 744 to Tehran: FRUS gives little or none of their content.
+- *American Foreign Policy: Current Documents, 1964*, 715-19 (cal.1964-04-09.middle-east-south-arabia, cal.1964-05-11.middle-east-south-arabia): not read.
+- cal.1964-05-04.latin-america-chile-4: who FitzGerald and Gomez are (FRUS 1964-68, XXXI, doc. 254).
+
+#### Foreign
+
+- Castro's letter to the U.N. Secretary-General and Khrushchev's April letter (FRUS XI): texts and dates.
+- cal.1964-05-06.latin-america-panama: the Panamanian Ambassador is not named.
+- cal.1964-05-04.cyprus-5: Khrushchev in *Izvestiia*, May 4, 1964, on Cyprus: read the Russian text.

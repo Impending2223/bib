@@ -207,3 +207,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-03-10 | *The New York Times*, *The Washington Post* | reports | an agreement with Panama on relations and new-treaty talks is near | FRUS 1964-68, XXXI, doc. 397 | frus-1964-03-3
 1964-03 | Pakistani press | comment | constant attacks on the United States | FRUS 1964-68, XXV, doc. 23 | frus-1964-03-3
 1961-12-06 | *Pravda* | editorial | underplays the 22nd Congress, by Kennan's reading | [FRUS 1961–63, XIV, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v14/d246) | frus-1961-12-9
+1964-05-04 | *Izvestiia* | interview | Khrushchev supports Makarios on Cyprus | FRUS 1964-68, XVI, doc. 39 n.4 (not read) | frus-1964-05-2
+1964-05-05 | *New York Times* | article (Tad Szulc) | Moscoso's resignation; Latin American disillusionment with the Alliance | FRUS 1964-68, XXXI, doc. 12 n.2 | frus-1964-05-2
+1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
