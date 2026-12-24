@@ -3297,17 +3297,18 @@ entries:
     when: June 7
     date: '1960-06-07'
     thread: elections-1960-primaries
-    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.{3}'
-    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass.'
+    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.{3} In California Brown polls 1,354,031 to 646,387 for George McLain, an old-age pension advocate, and Nixon, unopposed, 1,517,652; in the 16th District Republican primary Alphonzo E. Bell beats Murray Chotiner, 33,551 to 12,225; in the 6th, Baldwin draws 7,465 Democratic write-ins.{4}'
+    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Oct. 28, 1960, 1769–70. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass, McLain, Bell, Chotiner, Baldwin.'
     src:
-      c: 164d1c6f
+      c: 68ddfb77
       rows:
         - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
         - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
         - 'w.cq-weekly-report July 1, 1960, 1141: 2'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report July 8, 1960, 1202: 3'
-    tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:norman-h-martell, name:norman-hass]
+        - 'w.cq-weekly-report Oct. 28, 1960, 1769–70: 4'
+    tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:norman-h-martell, name:norman-hass, name:george-mclain, name:bell-alphonzo, name:chotiner-murray-m, name:baldwin-john-f-jr]
     time_range:
       - 1960-06-08T02:00Z
       - 1960-06-08T09:00Z
@@ -4028,6 +4029,22 @@ entries:
     c: 'Nixon: the government has unequivocally backed freedom of transit through the Suez Canal for all nations, Israel included; effective freedom of the seas and of international waterways must be pressed; the United States should use every suitable occasion, in and out of the United Nations, for a mutually acceptable Arab–Israel settlement resting on amity and recognition of each other''s existence and independence.'
     n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1407. Names: Nixon.'
     tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-06-07.elections-1960-4
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [congress]
+    c: 'Montana primaries for Senator. Republican: Orvin B. Fjare, 38.5 percent of six. Democratic: Rep. Lee Metcalf, 35.2 percent of four, over Rep. LeRoy H. Anderson and two others. Of all votes, Fjare 13.2 percent, Metcalf 23.1; Democrats outpoll Republicans almost two to one.'
+    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1786–1787. Names: Fjare, Metcalf, Anderson.'
+    tags: [name:orvin-b-fjare, name:metcalf-lee-w, name:leroy-h-anderson, state:mt]
+  - id: cal.1960-06-07.elections-1960-5
+    when: June 7
+    date: '1960-06-07'
+    thread: elections-1960
+    also: [congress]
+    c: 'Idaho Democratic primary for Senator: Robert F. McLaughlin second in a field of five.'
+    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1781. Names: McLaughlin.'
+    tags: [name:robert-mclaughlin, state:id]
   - id: cal.1960-06-08.elections-1960
     when: June 8
     date: '1960-06-08'
@@ -5638,10 +5655,10 @@ entries:
     date: '1960-06-09'
     place: washington
     thread: farm
-    c: Senate passes the wheat bill, S. 2759.{1} It keeps price supports at 75 percent of parity.{2} Kennedy opposed it.{3} Ellender's amendment for supports at 75 percent in 1961, 70 in 1962 and 65 in 1963, acreage cut 20 percent, agreed [45–41](https://voteview.com/rollcall/RS0860332) (Southern Democrats 11–9, Northern Democrats 14–19, Republicans 20–13), is later reconsidered and rejected; his for 75 percent of parity through 1961–63, the same cut and payments in kind of 50 percent of potential production on retired land, agreed [48–34](https://voteview.com/rollcall/RS0860336) (11–8, 13–20, 24–6). CQ counts the President for both of Ellender's amendments.{4} A motion to reconsider Ellender's first amendment is refused the same day, 39–46 (Democrats 18–34, Republicans 21–12), as is Hickenlooper's extension of the Conservation Reserve through 1963, to 60 million acres, 32–59 (Democrats 4–53, Republicans 28–6).{5}
-    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1629. [[w.cq-weekly-report]], Oct. 7, 1960, 1662. Check: CQ, Sept. 30, 1960, 1639, has the committee bill (Apr. 27) already at 80 percent of parity and the Senate passing it after raising supports from 75 to 80 percent. Check: CQ, Oct. 7, 1960, 1662, has the reconsideration of Ellender''s first amendment refused; the line has the amendment later reconsidered and rejected. Names: Kennedy, Ellender, Hickenlooper.'
+    c: Senate passes the wheat bill, S. 2759.{1} It keeps price supports at 75 percent of parity.{2} Kennedy opposed it.{3} Ellender's amendment for supports at 75 percent in 1961, 70 in 1962 and 65 in 1963, acreage cut 20 percent, agreed [45–41](https://voteview.com/rollcall/RS0860332) (Southern Democrats 11–9, Northern Democrats 14–19, Republicans 20–13), is later reconsidered and rejected; his for 75 percent of parity through 1961–63, the same cut and payments in kind of 50 percent of potential production on retired land, agreed [48–34](https://voteview.com/rollcall/RS0860336) (11–8, 13–20, 24–6). CQ counts the President for both of Ellender's amendments.{4} A motion to reconsider Ellender's first amendment is refused the same day, 39–46 (Democrats 18–34, Republicans 21–12), as is Hickenlooper's extension of the Conservation Reserve through 1963, to 60 million acres, 32–59 (Democrats 4–53, Republicans 28–6).{5} An amendment cutting price supports to 65 percent by 1963, against the committee bill's 80 percent with a 20 percent acreage cut, is first agreed, 45–41 (Democrats 25–28, Republicans 20–13), and later rejected on reconsideration.{6}
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1629. [[w.cq-weekly-report]], Oct. 7, 1960, 1662. [[w.cq-weekly-report]], Oct. 28, 1960, 1763. Check: CQ, Sept. 30, 1960, 1639, has the committee bill (Apr. 27) already at 80 percent of parity and the Senate passing it after raising supports from 75 to 80 percent. Check: CQ, Oct. 7, 1960, 1662, has the reconsideration of Ellender''s first amendment refused; the line has the amendment later reconsidered and rejected. Names: Kennedy, Ellender, Hickenlooper.'
     src:
-      c: 5b1b7dd8
+      c: 8e8f46c2
       rows:
         - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 8, 1960, 1180: 2'
@@ -5650,6 +5667,7 @@ entries:
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 30, 1960, 1629: 1, 4'
         - 'w.cq-weekly-report Oct. 7, 1960, 1662: 5'
+        - 'w.cq-weekly-report Oct. 28, 1960, 1763: 6'
     tags: [name:kennedy-john-f, name:ellender-allen-j, name:hickenlooper-bourke-b]
   - id: cal.1960-06-09.latin-america-4
     when: June 9
@@ -5708,6 +5726,14 @@ entries:
         - 'https://voteview.com/rollcall/RH0860145: 1'
         - 'w.cq-weekly-report Oct. 7, 1960, 1665: 2'
     tags: [name:sisk-bernice-f]
+  - id: cal.1960-06-09.elections-1960-4
+    when: June 9
+    date: '1960-06-09'
+    thread: elections-1960
+    also: [farm]
+    c: 'McGovern: "If Nixon is elected with men like Mundt who support him," the family farm is doomed as an institution "and corporate agriculture will sweep the country."'
+    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1791. Names: McGovern, Nixon, Mundt.'
+    tags: [name:mcgovern-george, name:nixon-richard-m, name:mundt-karl-e, state:sd]
   - id: cal.1960-06-10.japan-and-korea
     when: June 10
     date: '1960-06-10'
@@ -14138,10 +14164,13 @@ entries:
     date: '1960-06-23'
     place: washington
     thread: farm
-    c: 'House rejects the wheat bill, H.R. 12261.{1} The House also rejects the Senate''s S. 2759.{2} The vote 171–236, after a shout down of the Farm Bureau wheat plan; the existing program, supports at 75 percent of parity, about $1.77 a bushel, stands for the 1961 crop.{3} The bill offered wheat growers higher supports with acreage cuts or lower supports with unlimited production. By party the vote was Democrats 162–100, Republicans 9–136.{4} CQ: the Democratic leadership backed the wheat bill, which would probably have raised price supports; of 52 Democrats voting from Chicago, Albany, New York, Schenectady, Buffalo, Philadelphia and urban Connecticut, New Jersey, Massachusetts and Rhode Island, 42 voted no.{5}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1639. [[w.cq-weekly-report]], Oct. 7, 1960, 1665. [[w.cq-weekly-report]], Oct. 21, 1960, 1745.'
+    c: 'House rejects the wheat bill, H.R. 12261.{1} The House also rejects the Senate''s S. 2759.{2} The vote 171–236, after a shout down of the Farm Bureau wheat plan; the existing program, supports at 75 percent of parity, about $1.77 a bushel, stands for the 1961 crop.{3} The bill offered wheat growers higher supports with acreage cuts or lower supports with unlimited production.{6} The higher course was a 25 percent acreage cut with supports raised from 75 to 85 percent of parity, the other unrestricted production at about 60; since no one expected growers to take the low supports, the bill was generally regarded as a high-support measure.{8} By party the vote was Democrats 162–100, Republicans 9–136.{7} CQ: the Democratic leadership backed the wheat bill, which would probably have raised price supports; of 52 Democrats voting from Chicago, Albany, New York, Schenectady, Buffalo, Philadelphia and urban Connecticut, New Jersey, Massachusetts and Rhode Island, 42 voted no.{5}'
+    cut_from:
+      '6': '4'
+      '7': '4'
+    n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1639. [[w.cq-weekly-report]], Oct. 7, 1960, 1665. [[w.cq-weekly-report]], Oct. 21, 1960, 1745. [[w.cq-weekly-report]], Oct. 28, 1960, 1764.'
     src:
-      c: 28965bec
+      c: 2cf8322e
       rows:
         - 'w.cq-weekly-report July 1, 1960, ii: 1'
         - 'w.cq-weekly-report July 8, 1960, 1180: 2'
@@ -14149,8 +14178,9 @@ entries:
         - 'w.cq-weekly-report Sept. 2, 1960, 1505: 1'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 30, 1960, 1639: 3'
-        - 'w.cq-weekly-report Oct. 7, 1960, 1665: 4'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1665: 6, 7'
         - 'w.cq-weekly-report Oct. 21, 1960, 1745: 5'
+        - 'w.cq-weekly-report Oct. 28, 1960, 1764: 8'
   - id: cal.1960-06-23.latin-america-3
     when: June 23
     date: '1960-06-23'
@@ -16295,17 +16325,18 @@ entries:
     place: glacier-national-park
     thread: states-and-cities
     also: [medicare]
-    c: 'Governors'' Conference at Glacier National Park, Mont. Eisenhower''s recorded message, June 27.{1} June 29: a resolution for health insurance for the aged "financed principally through" Social Security, adopted 30–13;{2} Rockefeller and Brown for, Hollings against.{3} Rockefeller and Fannin are the only Republican governors not to sign a petition for Nixon on June 27, Arizona being pledged to Goldwater; Rockefeller says June 29, on Furcolo''s suggestion: "I am a Republican and have no intention of bolting." The vote on health insurance was Democrats 25–3, Republicans 5–10. The governors also urge highway building without raising the 3-cent gasoline tax, fallout shelters in building specifications and highway-safety research.{4} June 28: Rockefeller, chairman of the Governors'' Civil Defense Committee, tells the Conference the country is more than ever "exposed to fatal danger" and recommends $500 million more for federal civil defense.{5}'
-    n: 'Remarks Recorded for the Governors Conference at Glacier National Park, Montana, [1960–61 Pub. Papers 526](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578) (June 27, 1960). [*Proceedings of the Governors'' Conference, 1960*, 156–157](https://www.nga.org/wp-content/uploads/2026/03/1960_Annual_Meeting-compressed.pdf#page=171). [[w.sundquist-politics-and-policy]], 305 (the resolution; six of the thirteen Republican governors voting, Rockefeller first, with the Democrats; not the count, which Sundquist gives as 30–11); [[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], July 22, 1960, 1312. Check: the number of Republican governors voting. CQ says Rockefeller was one of five GOP Governors voting for the resolution (vote 30–13: D 25–3; R 5–10), where the note above gives six ([[w.cq-weekly-report]], July 1, 1960, 1139). To check: [[w.david-with-dignity]]. See [[cal.1960-06-23.medicare]]. Names: Eisenhower, Rockefeller, Brown, Hollings, Fannin, Goldwater, Nixon, Furcolo.'
+    c: 'Governors'' Conference at Glacier National Park, Mont. Eisenhower''s recorded message, June 27.{1} June 29: a resolution for health insurance for the aged "financed principally through" Social Security, adopted 30–13;{2} Rockefeller and Brown for, Hollings against.{3} Rockefeller and Fannin are the only Republican governors not to sign a petition for Nixon on June 27, Arizona being pledged to Goldwater; Rockefeller says June 29, on Furcolo''s suggestion: "I am a Republican and have no intention of bolting." The vote on health insurance was Democrats 25–3, Republicans 5–10. The governors also urge highway building without raising the 3-cent gasoline tax, fallout shelters in building specifications and highway-safety research.{4} June 28: Rockefeller, chairman of the Governors'' Civil Defense Committee, tells the Conference the country is more than ever "exposed to fatal danger" and recommends $500 million more for federal civil defense.{5} Gov. Underwood of West Virginia is among the 13 against.{6}'
+    n: 'Remarks Recorded for the Governors Conference at Glacier National Park, Montana, [1960–61 Pub. Papers 526](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578) (June 27, 1960). [*Proceedings of the Governors'' Conference, 1960*, 156–157](https://www.nga.org/wp-content/uploads/2026/03/1960_Annual_Meeting-compressed.pdf#page=171). [[w.sundquist-politics-and-policy]], 305 (the resolution; six of the thirteen Republican governors voting, Rockefeller first, with the Democrats; not the count, which Sundquist gives as 30–11); [[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], July 22, 1960, 1312; [[w.cq-weekly-report]], Oct. 28, 1960, 1792. Check: the number of Republican governors voting. CQ says Rockefeller was one of five GOP Governors voting for the resolution (vote 30–13: D 25–3; R 5–10), where the note above gives six ([[w.cq-weekly-report]], July 1, 1960, 1139). To check: [[w.david-with-dignity]]. See [[cal.1960-06-23.medicare]]. Names: Eisenhower, Rockefeller, Brown, Hollings, Fannin, Goldwater, Nixon, Furcolo, Underwood.'
     src:
-      c: 71f75c6d
+      c: e72b79cf
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578: 1, 2, 3'
         - 'https://www.nga.org/wp-content/uploads/2026/03/1960_Annual_Meeting-compressed.pdf#page=171: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 305: 2'
         - 'w.cq-weekly-report July 1, 1960, 1139: 2, 4'
         - 'w.cq-weekly-report July 22, 1960, 1312: 5'
-    tags: [name:eisenhower-dwight-d, name:rockefeller-nelson, name:brown-edmund-g, name:hollings-ernest-f, a:place:glacier-national-park, name:fannin-paul-j, name:goldwater-barry-m, name:nixon-richard-m, name:furcolo-foster]
+        - 'w.cq-weekly-report Oct. 28, 1960, 1792: 6'
+    tags: [name:eisenhower-dwight-d, name:rockefeller-nelson, name:brown-edmund-g, name:hollings-ernest-f, a:place:glacier-national-park, name:fannin-paul-j, name:goldwater-barry-m, name:nixon-richard-m, name:furcolo-foster, name:underwood-cecil-h]
     short: the Governors' Conference
   - id: cal.1960-06-27.elections-1960
     when: June 27
@@ -17233,15 +17264,16 @@ entries:
     place: washington
     thread: trade
     also: [economy]
-    c: The House passes lead and zinc subsidies, H.R. 8860, [197–192](https://voteview.com/rollcall/RH0860157).{1} The subsidy stabilizes lead at 17 and zinc at 14½ cents a pound, up to $4,840,000 a year to 1965; Administration officials hold the 1958 import quotas adequate.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1174; [[w.cq-weekly-report]], July 1, 1960, 1127; [[w.cq-weekly-report]], Sept. 9, 1960, 1573.'
+    c: The House passes lead and zinc subsidies, H.R. 8860, [197–192](https://voteview.com/rollcall/RH0860157).{1} The subsidy stabilizes lead at 17 and zinc at 14½ cents a pound, up to $4,840,000 a year to 1965; Administration officials hold the 1958 import quotas adequate.{2} By party, passage was Democrats 173–70, Republicans 24–122.{3}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1174; [[w.cq-weekly-report]], July 1, 1960, 1127; [[w.cq-weekly-report]], Sept. 9, 1960, 1573. [[w.cq-weekly-report]], Oct. 28, 1960, 1764.'
     src:
-      c: e95b020d
+      c: 03708e9c
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1174: 1'
         - 'https://voteview.com/rollcall/RH0860157: 1'
         - 'w.cq-weekly-report July 1, 1960, 1127: 2, date'
         - 'w.cq-weekly-report Sept. 9, 1960, 1573: date'
+        - 'w.cq-weekly-report Oct. 28, 1960, 1764: 3'
   - id: cal.1960-06-27.cities-and-housing
     when: June 27
     date: '1960-06-27'
@@ -18359,11 +18391,12 @@ entries:
     place: idaho
     thread: elections-1960
     c: 'Idaho, Democratic runoff for the Senate: McLaughlin of Mountain Home over State Representative Potvin, 12,943 to 12,071, 51.7 percent (870 of 886 precincts), to face Dworshak.{1} McLaughlin is 39, an attorney; Potvin has 48.3 percent.{2}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1141. Check: the final count. Names: McLaughlin, Potvin, Dworshak.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], Oct. 28, 1960, 1781. Check: the final count. Names: McLaughlin, Potvin, Dworshak.'
     src:
       c: acd03f27
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1141: 1, 2'
+        - 'w.cq-weekly-report Oct. 28, 1960, 1781: 1'
     tags: [name:robert-mclaughlin, name:gregg-potvin, name:dworshak-henry-c, state:id]
   - id: cal.1960-06-28.elections-1960-nomination-2
     when: June 28
@@ -19268,13 +19301,13 @@ entries:
     follows:
       - cal.1960-06-30.congress
       - cal.1960-06-30.jobs-and-wages-3
-    c: 'House passes a minimum wage bill, H.R. 12677, [341–72](https://voteview.com/rollcall/RH0860163), after taking Kitchin''s narrower substitute, [211–203](https://voteview.com/rollcall/RH0860162): $1.15 an hour for those covered;{1} interstate retail chains brought in at $1, without overtime.{2} Curtis of Missouri votes for the amendment cutting coverage and pay increases.{7} The substitute, Kitchin''s, is taken first 197–141 standing; the committee''s broader bill, reported June 22, had raised coverage to about 3.5 million and the wage to $1.25 by stages.{3} Kitchin counts 1.4 million newly covered retail workers, the Labor Department later only 500,000 with Smith''s amendment; his substitute is Ayres''s H.R. 12822 of June 25, in line with Secretary Mitchell, who had signalled a veto of any rise above $1.15.{4} The substitute also brings in only retail chains of five or more stores in two or more States, exempts more cigar tobacco and seafood processors and, from overtime, broadcasting staff in towns under 100,000, and takes effect Jan. 1, 1961.{5} The substitute carries 197–141 standing before the roll call, the Republican–Southern Democratic coalition decisive. In Puerto Rico, the Virgin Islands and American Samoa the Secretary of Labor sets the chains'' minimum on a special industry committee''s advice; where contracts made more than 30 days before enactment conflict, coverage waits their expiry, Jan. 1, 1962 at the latest.{6} The $1.15 is for some 23 million workers already covered by the Fair Labor Standards Act.{8} Kitchin''s substitute: Southern Democrats 84–18, Northern Democrats 6–158, Republicans 121–27.{10} CQ counts the President for it.{11}'
+    c: 'House passes a minimum wage bill, H.R. 12677, [341–72](https://voteview.com/rollcall/RH0860163), after taking Kitchin''s narrower substitute, [211–203](https://voteview.com/rollcall/RH0860162): $1.15 an hour for those covered;{1} interstate retail chains brought in at $1, without overtime.{2} Curtis of Missouri votes for the amendment cutting coverage and pay increases.{7} The substitute, Kitchin''s, is taken first 197–141 standing; the committee''s broader bill, reported June 22, had raised coverage to about 3.5 million and the wage to $1.25 by stages.{3} Kitchin counts 1.4 million newly covered retail workers, the Labor Department later only 500,000 with Smith''s amendment; his substitute is Ayres''s H.R. 12822 of June 25, in line with Secretary Mitchell, who had signalled a veto of any rise above $1.15.{4} The substitute also brings in only retail chains of five or more stores in two or more States, exempts more cigar tobacco and seafood processors and, from overtime, broadcasting staff in towns under 100,000, and takes effect Jan. 1, 1961.{5} The substitute carries 197–141 standing before the roll call, the Republican–Southern Democratic coalition decisive. In Puerto Rico, the Virgin Islands and American Samoa the Secretary of Labor sets the chains'' minimum on a special industry committee''s advice; where contracts made more than 30 days before enactment conflict, coverage waits their expiry, Jan. 1, 1962 at the latest.{6} The $1.15 is for some 23 million workers already covered by the Fair Labor Standards Act.{8} Kitchin''s substitute: Southern Democrats 84–18, Northern Democrats 6–158, Republicans 121–27.{10} CQ counts the President for it.{11} The substitute passed Democrats 90–176, Republicans 121–27.{12}'
     cut_from:
       '10': '9'
       '11': '9'
-    n: '[106 Cong. Rec. 15,226](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-7-2.pdf#page=65) (1960) (House, June 30, 1960; the roll call on passage, 341 to 72). The House sat from noon to 8:14 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D422](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=420). [[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1665 (211–203). The order: after [[cal.1960-06-30.congress]], 106 Cong. Rec. 15,187–88 (Smith on the rule), 15,226 (the passage). Names: Kitchin, Ayres, Mitchell, Frank E. Smith, Curtis.'
+    n: '[106 Cong. Rec. 15,226](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-7-2.pdf#page=65) (1960) (House, June 30, 1960; the roll call on passage, 341 to 72). The House sat from noon to 8:14 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D422](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=420). [[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1665 (211–203). [[w.cq-weekly-report]], Oct. 28, 1960, 1764. The order: after [[cal.1960-06-30.congress]], 106 Cong. Rec. 15,187–88 (Smith on the rule), 15,226 (the passage). Check: CQ (Oct. 28, 1960, 1764) gives about 1.5 million more retail workers newly covered by the substitute. Names: Kitchin, Ayres, Mitchell, Frank E. Smith, Curtis.'
     src:
-      c: 229337c0
+      c: 6718b8df
       rows:
         - 'https://voteview.com/rollcall/RH0860163: 1'
         - 'https://voteview.com/rollcall/RH0860162: 1'
@@ -19287,6 +19320,7 @@ entries:
         - 'w.cq-weekly-report Sept. 2, 1960, 1505: 8'
         - 'w.cq-weekly-report Sept. 30, 1960, 1630: 1, 10, 11'
         - 'w.cq-weekly-report Oct. 7, 1960, 1665: 10'
+        - 'w.cq-weekly-report Oct. 28, 1960, 1764: 12'
     tags: [name:kitchin-alvin-p, name:ayres-william-h, name:mitchell-james-p, name:smith-frank-e, name:curtis-thomas-b]
     time_range:
       - 1960-06-30T16:00Z
