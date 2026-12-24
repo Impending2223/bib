@@ -5079,3 +5079,10 @@ Undated in the book, for another source:
 - DDF 1962, II, 535-49 and 549-53: the French record of Rambouillet and the Home-Couve talk ([[cal.1962-12-16.britain]]).
 - Adenauer, Briefe 1961-1963, 208-16: the letters to Kennedy (Dec. 24) and to Schroeder (Dec. 31) in full ([[cal.1962-12-24.west-germany-2]], [[cal.1962-12-31.west-germany]]).
 - AAPD 1963, I, no. 12: Schroeder's Chequers talk of Jan. 8, 1963 ([[cal.1963-01-08.britain]]).
+
+## DDF 1962, II, nos. 198-208 in part (ddf-1962-2-r09, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r09-sonnet.md)
+
+- No. 204 (II, 576-77, Delfra, Dec. 20) gives the hour of the association convention's initialling (12:30 p.m.) and Couve's initials: for [[cal.1962-12-20.european-community]].
+- II, 581 n.4 gives Selwyn Lloyd as Chancellor in December 1962; Maudling held the office.
+- II, 549: Macmillan is minuted as saying Eisenhower had the McMahon Act passed (the Act is of 1946).
+- New Delhi telegram 1870 (cited for British and American moves on Kashmir) is a wrong reference by the editors: look in the French New Delhi series of early December 1962.
