@@ -5892,3 +5892,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Records behind FRUS 1961-63 notes, registered as witnesses, not read: the memoranda of the Rusk-Chen Cheng breakfast and 4 p.m. talk (Central Files 611.93/8-161, 303/8-161; `cal.1961-08-01.taiwan`, `-2`); CW-1777, the Taiping proposal (`cal.1961-08-25.taiwan`); the Special Group minutes of Aug. 3 and Parrott's memorandum of Aug. 4 (`cal.1961-08-03.cuba`, `cal.1961-08-04.cuba`); the Working Group report (Conference Files, CF 1945); Kohler's telegrams (762.00/7-2861 to 8-461); Chayes's oral history (Kennedy Library); Djakarta telegrams 127, 234, 239 (`cal.1961-08-03.west-new-guinea`, `cal.1961-08-08.west-new-guinea`).
 - FRUS 1961-63, X-XII, microfiche supp.: the July 17 CIA paper on Cuba.
 - FRUS 1961-63, XIV, 309-316, 333-334, 347-349, 352-389: the records behind the editorial notes V, docs. 111 and 112.
+
+## FRUS documents of Aug. 3-7, 1961 (`notes/frus-reading/1961-08-2.tsv`; frus-1961-08-2-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-2-sonnet.md)
+
+### Foreign
+
+- cal.1961-08-06.vietnam: Kennedy's letter to Diệm, FRUS 1961-63, I, doc. 114, is in the same text file but on no list read here.
+- cal.1961-04-16.china-leadership-2: Bowles's "U Nu's April visit to Peking" (FRUS 1961-63, XXIII, doc. 48, n.1); the calendar has U Nu in Yunnan that April. Check the visit meant; no cite added.
+- cal.1961-07-26.berlin-and-vienna: Dean refers to a McCloy-Khrushchev conversation on testing (FRUS 1961-63, VII-IX, microfiche supp., doc. 24); McCloy's record of the Black Sea talks would show whether it is that one.
+
+### National
+
+- cal.1961-08-05.testing: the McCloy draft of July 28 on disarmament (FRUS 1961-63, XXV, doc. 177, n.4, "presumably"); FRUS 1961-63, VII, for the text.
+- cal.1961-08-05.berlin-and-vienna-11: the Acheson report on Berlin strategy, FRUS 1961-63, XIV, doc. 89 (XXV, doc. 177, n.8), and Secto 18 of Aug. 7, 762.00/8-761 (n.7), not read.
