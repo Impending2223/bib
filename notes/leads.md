@@ -4171,3 +4171,14 @@ Undated in the book, for another source:
 - "Rubakin" for "Rubakhin" (I, 527; 1092 n.15) is the editors' supposition.
 - I, 418: whom Mikoyan found not energetic, Puzikov or Yenyutin, the page does not say.
 - The editors' dates left as Checks: the Romanian congress June 18-25 (cal.1960-06-20.soviet-union); the UN closing the Congo airports Sept. 6 (cal.1960-09-05.congo: UN doc. S/4531); the Vlora withdrawal printed as May 1963 (cal.1961-05.soviet-union).
+
+## Presidium TsK KPSS, vols. I and III (prez-2b and 2e, Sonnet readers, merged Dec. 24, 2026)
+
+- cal.1962-10-25.south-asia: the *Pravda* article of Oct. 25, 1962, is known here through the editors (I, 1107 n.3). To check: the paper.
+- cal.1963-03-30.soviet-union-culture: "Куда ведет хлестаковщина", *Komsomol'skaya pravda*, Mar. 30, 1963; Yevtushenko's answer. To check: the article; Eggeling, *Politika i kul'tura*, 141-142 (cited at I, 1121 n.8).
+- cal.1963-02.soviet-union-culture: B. Runin, *Voprosy literatury*, 1963, no. 2. To check: the article.
+- cal.1961-12-02.soviet-union-2: the year of the Stroibank decree (*Vedomosti*, no. 49, st. 495).
+- cal.1962.soviet-union-7: the unit of the coal figures (I, 1101 n.2 prints thousands of tons).
+- *Apparat TsK KPSS i kul'tura, 1958-1964* (2005), 415, 426-27: the days of Grossman's talks with Kozhevnikov, Markov, Sartakov and Shchipachev (III, 995 n.10); entry cal.1962-02-23.soviet-union-culture-2.
+- *Pravda*, May 3 and 23, June 9, July 23 and 25, 1962: the texts named in III, 995-1004.
+- III, 994 cites *Pravda* of Mar. 18 for the joint statement it dates Mar. 27; cal.1962-03-27.berlin-and-vienna.

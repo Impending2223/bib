@@ -409,8 +409,13 @@ entries:
     date: '1962-08-02'
     place: moscow
     thread: soviet-union-leadership
-    c: 'The Presidium on Ishkov''s note: the fisheries'' work centralized by sea basin, the State Committee reckoning, on Khrushchev''s instructions, to give the ocean fleet of Karelia and Arkhangelsk to the Baltic and the Azov–Black Sea basins. Mikoyan: "Не возражаю. Но отрываем от республик" (I do not object. But we take it from the republics). Adopted with amendments.'
-    n: 'Protocol 44, item VI. [[w.prezidium-tsk-kpss-1954]], I, 574 (doc. 258, Malin''s notes); III, 312–17 (P 44/VI, the draft decree and Ishkov''s note of July 25). Made public: 2003. Names: Ishkov, Mikoyan.'
+    c: 'The Presidium on Ishkov''s note: the fisheries'' work centralized by sea basin, the State Committee reckoning, on Khrushchev''s instructions, to give the ocean fleet of Karelia and Arkhangelsk to the Baltic and the Azov–Black Sea basins. Mikoyan: "Не возражаю. Но отрываем от республик" (I do not object. But we take it from the republics). Adopted with amendments.{1} The basin staffs sit within the republics''; point 2 is struck; fishery boards at Riga, Astrakhan and Sevastopol.{2}'
+    n: 'Protocol 44, item VI. [[w.prezidium-tsk-kpss-1954]], I, 574, 1105 n.2 (doc. 258, Malin''s notes); III, 312–17 (P 44/VI, the draft decree and Ishkov''s note of July 25). Made public: 2003. Names: Ishkov, Mikoyan.'
+    src:
+      c: c9d47743
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 574: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 574, 1105 n.2: 2'
     tags: [name:mikoyan-anastas, polity:ussr, name:ishkov]
   - id: cal.1962-08-02.antisubversion
     when: Aug. 2
@@ -610,6 +615,23 @@ entries:
       - 1962-08-02T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1962-08-02.soviet-union-leadership-2
+    when: Aug. 2
+    date: '1962-08-02'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1962-08-02.soviet-union-leadership
+    c: 'Present: Voronov, Kirilenko, Mikoyan and the secretaries Ponomarev and Shelepin; Khrushchev presides (the editors).'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1105 n.1 (the editors). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1105 n.1 (2003). Names: Voronov, Kirilenko, Mikoyan, Ponomarev, Shelepin, Khrushchev.'
+    tags: [name:voronov-gennady-i, name:kirilenko-andrei-p, name:mikoyan-anastas, name:ponomarev-boris-n, name:shelepin-aleksandr-n, name:khrushchev-nikita-s, vis:only:ussr]
+  - id: cal.1962-08-02.soviet-union-agriculture
+    when: Aug. 2
+    date: '1962-08-02'
+    place: moscow
+    thread: soviet-union-agriculture
+    part_of: cal.1962-08-02.soviet-union-leadership
+    c: 'The draft decree: basin administrations at Riga under Latvia, at Astrakhan under the Russian Federation and at Sevastopol under Ukraine, with a sovnarkhoz''s rights and councils of the republics'' planners to coordinate the fleets; central staffs of 170, 140 and 120; enterprises to pass to them as of Jan. 1, 1962, their pay and privileges kept.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 313–15 (doc. 258.0.1). Made public: 2008.'
   - id: cal.1962-08-03.legislatures-ok
     when: Aug. 3
     date: '1962-08-03'
@@ -3083,6 +3105,15 @@ entries:
     c: 'De Gaulle to André-Paul Antoine, on *Antoine, père et fils*: his memories of their dramatic times are vivid and tear no one; praise for the Théâtre libre of André Antoine.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 258-259. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Antoine.'
     tags: [name:de-gaulle-charles, name:andre-paul-antoine]
+  - id: cal.1962-08-15.hungary
+    when: Aug. 15
+    date: '1962-08-15'
+    place: budapest
+    thread: hungary
+    also: [soviet-union]
+    c: The Hungarian party's Central Committee closes its discussion of the breaches of legality in the cult years, naming Rákosi the chief author of many political trials, and asks Moscow to move him, then in Krasnodar with a four-room flat and 500 rubles a month, to a quieter place.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1106 n.7 (the editors). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1106 (2003). Names: Rákosi.'
+    tags: [name:rakosi-matyas]
   - id: cal.1962-08-16.conservation
     when: Aug. 16–18
     date: '1962-08-16'
@@ -3963,6 +3994,15 @@ entries:
     c: 'Beidaihe 北戴河. Zhu De 朱德 writes in his notebook his views on the economy and policy: the organs'' production not to be written off for its embezzlers, who are to be dealt with by Party policy and the law; prices a tangled question not yet worked out; the Sixty Articles on agriculture 农业六十条 and the Seventy Articles on industry 工业七十条, once adopted, to be carried out, some works not doing so; the relations of state, collective and individual to be settled: with no house, food or family, how can the collective hold?; in foreign trade, imports to feed exports works; the "three guarantees" 三包 to the group workable in some areas; China a semi-feudal base where capitalism never grew, so the transition slower; seek truth from facts and suit each place, a single national rule, like a national maize campaign, not; for settled lives and work, main work and sidelines both, families to be made.'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1848. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:beidaihe, a:polity:prc]
+  - id: cal.1962-08-20.soviet-union-leadership-2
+    when: Aug. 20
+    date: '1962-08-20'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1962-08-20.soviet-union-leadership
+    c: 'The Presidium cites Yastrebov''s note and Fedorov''s chemistry committee: the tire decision is failing; without the party it cannot be done; state control to be tied into the Constitution; trusts like the Lvov firms.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 575 (Malin''s notes and the editors). Made public: [[w.prezidium-tsk-kpss-1954]], I, 575 (2003). Names: Yastrebov, Fedorov.'
+    tags: [vis:only:ussr, a:place:moscow, name:yastrebov, name:v-s-fedorov]
   - id: cal.1962-08-21.economy
     when: Aug. 21
     date: '1962-08-21'
@@ -5744,6 +5784,15 @@ entries:
     n: '[[w.lich-su-khang-chien-chong-my]], III, 180–82. Check: the American record not read; losses as the history gives them.'
     tags: [polity:drv, a:place:quang-ngai, a:place:na-nieu, a:place:tra-bong]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1962-08-30.hungary
+    when: Aug. 30
+    date: '1962-08-30'
+    place: moscow
+    thread: hungary
+    also: [soviet-union]
+    c: The Central Committee orders Rákosi moved from Krasnodar to Tokmak, in the Kirghiz SSR, on 200 rubles a month from the local budget.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1106 n.7 (the editors: he stayed there until 1970). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1106 (2003). Names: Rákosi.'
+    tags: [name:rakosi-matyas]
   - id: cal.1962-08-31.missile-crisis
     when: Aug. 31
     date: '1962-08-31'

@@ -66,5 +66,5 @@ How the list was made: the dated items in the notes that are not in an entry or 
 - cal.1962-10-25.south-asia: the *Pravda* article of Oct. 25, 1962, is known here through the editors (I, 1107 n.3). To check: the paper.
 - cal.1963-03-30.soviet-union-culture: "Куда ведет хлестаковщина", *Komsomol'skaya pravda*, Mar. 30, 1963; Yevtushenko's answer. To check: the article; Eggeling, *Politika i kul'tura*, 141-142 (cited at I, 1121 n.8).
 - cal.1963-02.soviet-union-culture: B. Runin, *Voprosy literatury*, 1963, no. 2. To check: the article.
-- cal.1961-12-02.soviet-union: the year of the Stroibank decree (*Vedomosti*, no. 49, st. 495).
+- cal.1961-12-02.soviet-union-2: the year of the Stroibank decree (*Vedomosti*, no. 49, st. 495).
 - cal.1962.soviet-union-7: the unit of the coal figures (I, 1101 n.2 prints thousands of tons).

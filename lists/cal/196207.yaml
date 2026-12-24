@@ -30,20 +30,43 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, missile-crisis, defense]
     part_of: cal.1962-07-01.soviet-union-leadership-2
-    c: 'The Presidium, Mikoyan absent, before Raúl Castro''s visit.{1} Khrushchev renews the push on West Berlin: on a peace treaty the Western garrisons halved, under the UN flag;{2} in two years replaced by non-Western UN troops;{3} in six, all out; "An international organ is unacceptable"; even by "aggravating things."{4} Against McNamara''s Ann Arbor speech: "Not targeting cities—how aggressive! . . . To get the population used to the idea that nuclear war will take place."{5} The UN to take up Germany in a crisis once the missiles are in Cuba in November.{6} The Soviet–Cuban defense agreement approved; Anadyr shipped by Nov. 1.{7}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 440–43; [[w.prezidium-tsk-kpss-1954]], I, 569–70 (Protocol 39); [[w.prezidium-tsk-kpss-1954]], III, 284–85 (P 39/II and III: Khrushchev''s view on further proposals on Berlin agreed; the proposals for the talks with the Cubans approved; not their terms); [[w.poole-joint-chiefs-of-staff]], 31–32 (Khrushchev on McNamara''s Ann Arbor speech; see [[cal.1962-06-16.defense]]). Made public: [[w.prezidium-tsk-kpss-1954]], I, 569–70 (2003). Check: the protocol (I, 569) lists Mikoyan present; it has nothing of the UN taking up Germany once the missiles are in Cuba. Check: the protocol (I, 569) lists Mikoyan among those present at the session of July 1; "Mikoyan absent" is Fursenko and Naftali''s (441). The protocol has the Western troops replaced after two years by UN troops, not by non-Western ones. Check: the protocol''s Berlin item (I, 569) gives the halving and the UN flag as proposals to be prepared, with nothing of a peace treaty. See [[cal.1962-06-10.missile-crisis]]. Names: Mikoyan, Khrushchev, McNamara, Raúl Castro.'
+    c: 'The Presidium, Mikoyan absent, before Raúl Castro''s visit.{1} Khrushchev renews the push on West Berlin: on a peace treaty the Western garrisons halved, under the UN flag;{2} in two years replaced by non-Western UN troops;{3} in six, all out; "An international organ is unacceptable"; even by "aggravating things."{4} The UN to take up Germany in a crisis once the missiles are in Cuba in November.{6} The Soviet–Cuban defense agreement approved; Anadyr shipped by Nov. 1.{7} Apart: Khrushchev on McNamara''s Ann Arbor speech.{8}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 440–43; [[w.prezidium-tsk-kpss-1954]], I, 569–70 (Protocol 39); [[w.prezidium-tsk-kpss-1954]], III, 284–85 (P 39/II and III: Khrushchev''s view on further proposals on Berlin agreed; the proposals for the talks with the Cubans approved; not their terms); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.4 (in the summer the Soviet side proposes replacing the great powers'' troops in West Berlin, step by step, with small states'', NATO members among them, under the UN). Made public: [[w.prezidium-tsk-kpss-1954]], I, 569–70 (2003). Check: the protocol (I, 569) lists Mikoyan present; it has nothing of the UN taking up Germany once the missiles are in Cuba. Check: the protocol (I, 569) lists Mikoyan among those present at the session of July 1; "Mikoyan absent" is Fursenko and Naftali''s (441). The protocol has the Western troops replaced after two years by UN troops, not by non-Western ones. Check: the protocol''s Berlin item (I, 569) gives the halving and the UN flag as proposals to be prepared, with nothing of a peace treaty. See [[cal.1962-06-10.missile-crisis]]. Names: Mikoyan, Khrushchev, Raúl Castro.'
     src:
-      c: f23606d8
+      c: 57ea81d0
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 440–43: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.fursenko-khrushchevs-cold-war 440–43: 1, 2, 3, 4, 6, 7'
         - 'via w.fursenko-khrushchevs-cold-war 441 n.6: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 442 n.12: 3'
-        - 'w.prezidium-tsk-kpss-1954 I, 569–70: 2, 3, 4, 5, 7'
-        - 'via x.1962-07-01.presidium-protocol-39: 2, 3, 4, 5, 7'
+        - 'w.prezidium-tsk-kpss-1954 I, 569–70: 2, 3, 4, 7'
+        - 'via x.1962-07-01.presidium-protocol-39: 2, 3, 4, 7'
         - 'w.prezidium-tsk-kpss-1954 III, 284–85: ?'
-        - 'w.poole-joint-chiefs-of-staff 31–32: 5'
+        - 'w.prezidium-tsk-kpss-1954 III, 1002 n.4: 3'
     tags: [name:mikoyan-anastas, name:khrushchev-nikita-s, name:mcnamara-robert-s, name:castro-raul, vis:only:ussr, a:place:west-berlin, a:place:ann-arbor, a:polity:cu, a:polity:de]
     aliases: [cal.1962-07-01.soviet-union]
+    time_range:
+      - 1962-07-01T06:00Z
+      - 1962-07-01T14:00Z
+    time_band: workday daytime
+    time_zone: Europe/Moscow
+    range_basis: kind
+  - id: cal.1962-07-01.defense
+    when: July 1
+    date: '1962-07-01'
+    place: ogarevo
+    thread: defense
+    also: [soviet-union, missile-crisis]
+    part_of: cal.1962-07-01.berlin-and-vienna
+    c: 'The Presidium, Khrushchev against McNamara''s Ann Arbor speech: "Not targeting cities—how aggressive! . . . To get the population used to the idea that nuclear war will take place."{5}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 440–43; [[w.prezidium-tsk-kpss-1954]], I, 569–70 (Protocol 39); [[w.poole-joint-chiefs-of-staff]], 31–32 (Khrushchev on McNamara''s Ann Arbor speech; see [[cal.1962-06-16.defense]]). Made public: [[w.prezidium-tsk-kpss-1954]], I, 569–70 (2003). Names: Khrushchev, McNamara.'
+    src:
+      c: c604f521
+      rows:
+        - 'w.fursenko-khrushchevs-cold-war 440–43: 5'
+        - 'w.prezidium-tsk-kpss-1954 I, 569–70: 5'
+        - 'via x.1962-07-01.presidium-protocol-39: 5'
+        - 'w.poole-joint-chiefs-of-staff 31–32: 5'
+    tags: [name:khrushchev-nikita-s, name:mcnamara-robert-s, vis:only:ussr]
     time_range:
       - 1962-07-01T06:00Z
       - 1962-07-01T14:00Z
@@ -81,8 +104,13 @@ entries:
     follows:
       - cal.1962-07-01.berlin-and-vienna
     part_of: cal.1962-07-01.soviet-union-leadership-2
-    c: 'The Presidium at Ogarevo, the same session as Berlin and Cuba, on the KGB''s note of June 26: Moskalenko to be called in and dressed down before the marshals; Colonel Yuferov to be tried in closed court. The Leningrad party''s and sovnarkhoz''s note on the leading works and design bureaus: Brezhnev and Kirilenko to look into it.'
-    n: 'Protocol 39, items XIII and XVII. [[w.prezidium-tsk-kpss-1954]], I, 570 (doc. 254, Malin''s notes); III, 285–87 (doc. 254.2, the KGB''s note, not printed; P 39/XVII and the note of Tolstikov and Antonov). The order: Malin''s notes of the session, all in his hand in one ink, put the Berlin and Cuba items before items XIII and XVII; the item numbers were added later in pencil and do not follow the notes (the McNamara item, numbered I, stands inside item II), so the order is that of the notes as written ([[w.prezidium-tsk-kpss-1954]], I, 569–70). The weakest kind of basis, a note-taker''s order alone. See [[cal.1962-07-01.berlin-and-vienna]], [[cal.1962-07-01.berlin-and-vienna]]. Made public: 2003. Names: Moskalenko, Yuferov, Brezhnev, Kirilenko.'
+    c: 'The Presidium at Ogarevo, the same session as Berlin and Cuba, on the KGB''s note of June 26: Moskalenko to be called in and dressed down before the marshals; Colonel Yuferov to be tried in closed court. The Leningrad party''s and sovnarkhoz''s note on the leading works and design bureaus: Brezhnev and Kirilenko to look into it.{1} The KGB''s note goes to Kozlov, Brezhnev, Shelepin and Malinovsky. The Leningrad note says state committee heads were asked for leading works and design bureaus, which its authors call wrong.{2}'
+    n: 'Protocol 39, items XIII and XVII. [[w.prezidium-tsk-kpss-1954]], I, 570, 1103 n.5 (doc. 254, Malin''s notes); III, 285–87 (doc. 254.2, the KGB''s note, not printed; P 39/XVII and the note of Tolstikov and Antonov). The order: Malin''s notes of the session, all in his hand in one ink, put the Berlin and Cuba items before items XIII and XVII; the item numbers were added later in pencil and do not follow the notes (the McNamara item, numbered I, stands inside item II), so the order is that of the notes as written ([[w.prezidium-tsk-kpss-1954]], I, 569–70). The weakest kind of basis, a note-taker''s order alone. See [[cal.1962-07-01.berlin-and-vienna]], [[cal.1962-07-01.berlin-and-vienna]]. Made public: 2003. Names: Moskalenko, Yuferov, Brezhnev, Kirilenko.'
+    src:
+      c: eae15ced
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 570: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 570, 1103 n.5: 2'
     tags: [name:brezhnev-leonid, name:kirilenko-andrei-p, polity:ussr, name:moskalenko, name:yuferov, a:place:ogarevo, a:place:berlin, a:polity:cu, a:place:leningrad]
   - id: cal.1962-07-01.soviet-union-leadership-2
     when: July 1
@@ -283,6 +311,16 @@ entries:
     c: Algeria votes for independence in referendum, 99 percent of votes cast; most Europeans abstain.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 180, 418.'
     gloss: 'The editor of the 1986 volume: at the end of a war of seven years and eight months, the French army a little over 550,000 strong, its evacuation lasting to mid-1964; some 180,000 Muslim lives lost counting both sides, and about 55,000 Europeans killed, nearly 25,000 of them in accidents; almost all the 850,000 Europeans left, often in panic, and 138,000 Muslim *harkis* chose France, about 650,000 people with families; thousands of *harkis* and families left behind fell victim to the new state''s upheavals. Mers el-Kébir kept, in fact, to 1968 ([[w.gaulle-lettres-notes-et-carnets-1986]], 180-182).'
+  - id: cal.1962-07-01.missile-crisis
+    when: July 1
+    date: '1962-07-01'
+    place: moscow
+    thread: missile-crisis
+    also: [cuba, berlin-and-vienna]
+    part_of: cal.1962-07-01.soviet-union-leadership-2
+    c: 'The Presidium, on Raúl Castro''s talks: Khrushchev, Malinovsky and Gromyko to conduct them; Cuba shipments to run to Nov. 1; overflights of Soviet ships to be called a hindrance to shipping. Gromyko to make ready to go to Geneva; on Germany, a UN debate would favor Moscow but sharpen things.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 569–70 (Protocol 39, Malin''s notes). Made public: [[w.prezidium-tsk-kpss-1954]], I, 569–70 (2003). Names: Raúl Castro, Khrushchev, Malinovsky, Gromyko.'
+    tags: [name:castro-raul, name:khrushchev-nikita-s, name:malinovsky-rodion-y, name:gromyko-andrei, vis:only:ussr, a:polity:cu]
   - id: cal.1962-07-02.republican-party
     when: July 2
     date: '1962-07-02'
@@ -503,12 +541,13 @@ entries:
     place: moscow
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
-    c: Moscow. Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail. General Dement'yev, head of the Soviet military mission, raises again the U-2s.
-    n: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed). Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
+    c: Moscow. Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail. General Dement'yev, head of the Soviet military mission, raises again the U-2s.{1} He arrived July 2 on a two-week working visit.{2}
+    n: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
     src:
-      c: 39084bab
+      c: d4adc5b0
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 444: all'
+        - 'w.fursenko-khrushchevs-cold-war 444: 1'
+        - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
     tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow, a:polity:cu]
     time_range:
       - 1962-07-03T06:00Z
@@ -980,9 +1019,14 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     part_of: cal.1962-07-06.soviet-union-leadership-2
-    c: 'The Presidium, the same session as Cuba, on research in biology, Khrushchev, Keldysh and Ol''shansky speaking: the direction right; the draft to be thoroughly redone, "abroad" and "if only" thrown out; Zhebrak published an article in the United States against Lysenko; not to be drafted bureaucratically. A commission, Lysenko on it, to bring new proposals.'
-    n: 'Protocol 40, item III. [[w.prezidium-tsk-kpss-1954]], I, 570 (doc. 255, Malin''s notes); III, 287–310 (P 40/III, the drafts and the Yelyutin commission''s note). See [[cal.1962-07-06.missile-crisis]]. Made public: 2003. Names: Keldysh, Ol''shansky, Khrushchev, Zhebrak, Lysenko.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, polity:us, name:keldysh-mstislav-v, name:lysenko, name:olshansky, name:zhebrak, a:polity:cu, a:polity:us]
+    c: 'The Presidium, the same session as Cuba, on research in biology, Khrushchev, Keldysh and Ol''shansky speaking: the direction right; the draft to be thoroughly redone, "abroad" and "if only" thrown out; Zhebrak published an article in the United States against Lysenko; not to be drafted bureaucratically. A commission, Lysenko on it, to bring new proposals.{1} Ol''shansky, Lysenko, Kurashov and Blokhin join the commission; Suslov to gather biologists; the appendix on the oppressed a poor addition; practical questions to be taken up.{2} The commission: Prokofyev, Keldysh, Kirillin, Polyakov, Rudnev, Stoletov, Chekharin, Olshansky, Lysenko, Kurashov and Blokhin.{3}'
+    n: 'Protocol 40, item III. [[w.prezidium-tsk-kpss-1954]], I, 570 (doc. 255, Malin''s notes); III, 287–310 (P 40/III, the drafts and the Yelyutin commission''s note). [[w.prezidium-tsk-kpss-1954]], III, 287 (P 40/III). See [[cal.1962-07-06.missile-crisis]]. Made public: 2003. Names: Keldysh, Ol''shansky, Khrushchev, Zhebrak, Lysenko, Prokofyev, Kirillin, Polyakov, Rudnev, Stoletov, Chekharin, Kurashov, Blokhin.'
+    src:
+      c: 49019bad
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 570: 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 287: 3'
+    tags: [name:khrushchev-nikita-s, polity:ussr, polity:us, name:keldysh-mstislav-v, name:lysenko, name:olshansky, name:zhebrak, a:polity:cu, a:polity:us, name:m-a-prokofyev, name:kirillin, name:v-polyakov, name:rudnev, name:v-stoletov, name:e-m-chekharin, name:kurashov, name:blokhin]
   - id: cal.1962-07-06.soviet-union-leadership-2
     when: July 6
     date: '1962-07-06'
@@ -1191,6 +1235,16 @@ entries:
     c: Jiang Qing sees Wu Han's new historical play *Hai Rui Dismissed from Office*, takes it for a grave political problem and reports to Mao that it should be criticized. Mao pays no heed.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 379 (1962年7月6日，她觀看了吳晗的新編歷史劇《海瑞罷官》，立即認為有「嚴重政治問題」，向毛澤東報告，說應該批判。但當時毛澤東並沒在意); [[w.qian-xiangli-lishi-de-bianju]], 412 (江青曾向毛澤東進讒言，但當時毛沒表態); [[w.qian-xiangli-lishi-de-bianju]], 276 (before Aug. 5 she tells Mao to his face, 當面向毛澤東告狀, and asks that the play be criticized; Mao neither assents nor refuses, 未置可否). Made public: 2008 ([[w.qian-xiangli-lishi-de-bianju]]; marking not seen). See [[cal.1962-07.china-leadership-11]]. Names: Jiang Qing, Wu Han, Mao Zedong. Check: whether the ''reports'' of 379, the ''slander'' of 412 and the ''tells to his face'' of 276 are one act; the place.'
     tags: [polity:prc, vis:only:prc, name:jiang-qing, name:wu-han, name:mao-zedong]
+  - id: cal.1962-07-06.missile-crisis-2
+    when: July 6
+    date: '1962-07-06'
+    place: moscow
+    thread: missile-crisis
+    also: [cuba, defense]
+    part_of: cal.1962-07-06.soviet-union-leadership-2
+    c: Besides the order of shipments, the Presidium on Cuba has Pliyev as commander; answers Kennedy and Rusk's Independence Day speeches with criticism; has designs of monuments looked at; and makes the republics answerable for metro, metal and tires. Khrushchev and Brezhnev speak. A draft instruction to Pliyev on using his weapons is, the editors think, then discussed.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 571 (doc. 255, Malin''s notes). [[w.prezidium-tsk-kpss-1954]], I, 1103–04 nn.3–4 (the editors: Pliyev, of the North Caucasus district; the draft instruction, with its terms for nuclear weapons). Made public: [[w.prezidium-tsk-kpss-1954]], I, 571 (2003). Names: Pliyev, Kennedy, Rusk, Khrushchev, Brezhnev.'
+    tags: [name:pliyev-issa-a, name:kennedy-john-f, name:rusk-dean, name:khrushchev-nikita-s, name:brezhnev-leonid, vis:only:ussr, a:polity:cu]
   - id: cal.1962-07-07.missile-crisis
     when: July 7
     date: '1962-07-07'
@@ -1501,17 +1555,32 @@ entries:
     place: moscow
     thread: china
     also: [soviet-union]
-    c: Mao Dun, chairman of the Chinese Writers' Association, speaks at the World Congress for General Disarmament and Peace at Moscow.{1} Defend world peace, oppose imperialist aggression and keep imperialism from a new world war. U.S. imperialism pursues aggression and war, speeds arms and war preparation and makes tension in Asia, Latin America, Africa and Europe. The great unity of all the world's peoples is the surest guarantee of the cause of peace and general disarmament.{2} He quotes the old saying that harmony is precious, and says the Chinese long for peace as the drought for rain. China seeks peaceful coexistence of different social systems under the Five Principles, would settle all international disputes by negotiation and not by force, and is willing to sit down and talk with the Americans; friendship with the Soviet Union and the socialist countries is its highest international duty.{3}
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 235 (July 9, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 271–72 (Mao Dun heads the Chinese delegation to the congress, July 9–14; both sides restrained); [[w.friedman-shadow-cold-war]], 91 (the "World Disarmament Conference" at Moscow, July 1962, organized by the World Peace Council and the Soviet Peace Committee; Soviet propaganda through the summer on peaceful coexistence and disarmament); [[w.qian-xiangli-lishi-de-bianju]], 263–64. Made public: [[w.dallin-diversity-in-international-communism]], 652 (1963). Check: Mao Dun is not tagged: no name entry. To check: [[w.dallin-diversity-in-international-communism]], 652 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.62c). Check: whether [[w.dallin-diversity-in-international-communism]] prints the act; if not, the next in line is [[w.macfarquhar-origins-of-the-cultural]], III, 271–72 (1974).'
+    c: 'Mao Dun, chairman of the Chinese Writers'' Association, speaks at the World Congress for General Disarmament and Peace at Moscow.{1} Defend world peace, oppose imperialist aggression and keep imperialism from a new world war. U.S. imperialism pursues aggression and war, speeds arms and war preparation and makes tension in Asia, Latin America, Africa and Europe. The great unity of all the world''s peoples is the surest guarantee of the cause of peace and general disarmament.{2} Apart: China''s wish for coexistence and talks.{4}'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 235 (July 9, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 271–72 (Mao Dun heads the Chinese delegation to the congress, July 9–14; both sides restrained); [[w.friedman-shadow-cold-war]], 91 (the "World Disarmament Conference" at Moscow, July 1962, organized by the World Peace Council and the Soviet Peace Committee; Soviet propaganda through the summer on peaceful coexistence and disarmament); [[w.qian-xiangli-lishi-de-bianju]], 263–64; [[w.prezidium-tsk-kpss-1954]], III, 999 n.26 (the congress, July 9–14). Made public: [[w.dallin-diversity-in-international-communism]], 652 (1963). Check: Mao Dun is not tagged: no name entry. To check: [[w.dallin-diversity-in-international-communism]], 652 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.62c). Check: whether [[w.dallin-diversity-in-international-communism]] prints the act; if not, the next in line is [[w.macfarquhar-origins-of-the-cultural]], III, 271–72 (1974).'
     src:
-      c: c5a98e25
+      c: 4fd81afe
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 235: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 271–72: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.62c: 1'
         - 'w.friedman-shadow-cold-war 91: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 263–64: 1, 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 263–64: 1, 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 999 n.26: 1'
     tags: [polity:prc, polity:ussr, polity:us, a:place:moscow, a:polity:prc, a:polity:ussr]
+  - id: cal.1962-07-09.china-3
+    when: July 9
+    date: '1962-07-09'
+    place: moscow
+    thread: china
+    also: [soviet-union]
+    part_of: cal.1962-07-09.china
+    c: Mao Dun at the World Congress for General Disarmament and Peace in Moscow. He quotes the old saying that harmony is precious, and says the Chinese long for peace as the drought for rain. China seeks peaceful coexistence of different social systems under the Five Principles, would settle all international disputes by negotiation and not by force, and is willing to sit down and talk with the Americans; friendship with the Soviet Union and the socialist countries is its highest international duty.{3}
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 235 (July 9, 1962); [[w.qian-xiangli-lishi-de-bianju]], 263–64. Made public: [[w.dallin-diversity-in-international-communism]], 652 (1963).'
+    src:
+      c: 6b90fe93
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 263–64: 3'
+    tags: [polity:prc, polity:ussr, polity:us]
   - id: cal.1962-07-09.china-2
     when: July 9
     date: '1962-07-09'
@@ -2453,14 +2522,15 @@ entries:
     thread: cuba
     also: [soviet-union]
     part_of: cal.1962-07-12.soviet-union-leadership-2
-    c: 'The Presidium sends Cuba a group of economic advisers, not under the ambassador, from Central Asia. Khrushchev: "Outrageous" to give the Cubans a tractor and no farm machines; more advisers; perhaps a hundred or two of the best ships for fishing, five sent. Mikoyan, Rashidov and Shelepin to prepare it.'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 572 (Protocol 41, item II, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 311 (P 41/II, "О командировании на Кубу группы советников по экономическим вопросам" (on sending a group of economic advisers to Cuba): Mikoyan, Rashidov and Shelepin to prepare proposals on the exchange of views; not the advisers'' terms). Made public: 2003. Check: the sending; P 41/II of July 12 asks only for proposals, and the resolution sending the advisers was adopted by poll July 27, 1962 (III, 1003 n.5). See [[cal.1962-07-06.missile-crisis]]. Names: Khrushchev, Mikoyan, Shelepin, Rashidov.'
+    c: 'The Presidium sends Cuba a group of economic advisers, not under the ambassador, from Central Asia. Khrushchev: "Outrageous" to give the Cubans a tractor and no farm machines; more advisers; perhaps a hundred or two of the best ships for fishing, five sent. Mikoyan, Rashidov and Shelepin to prepare it.{1} Nineteen advisers under F. Ye. Titov, second secretary of Uzbekistan, are sent.{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 572, 1104 n.4 (Protocol 41, item II, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 311 (P 41/II, "О командировании на Кубу группы советников по экономическим вопросам" (on sending a group of economic advisers to Cuba): Mikoyan, Rashidov and Shelepin to prepare proposals on the exchange of views; not the advisers'' terms). Made public: 2003. Check: the sending; P 41/II of July 12 asks only for proposals, and the resolution sending the advisers was adopted by poll July 27, 1962 (III, 1003 n.5). See [[cal.1962-07-06.missile-crisis]]. Names: Khrushchev, Mikoyan, Shelepin, Rashidov.'
     src:
-      c: 66d6b2b7
+      c: 83e81292
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 572: all'
-        - 'via x.1962-07-12.presidium-protocol-41: all'
+        - 'w.prezidium-tsk-kpss-1954 I, 572: 1'
+        - 'via x.1962-07-12.presidium-protocol-41: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 311: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1104 n.4: 2'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:shelepin-aleksandr-n, name:rashidov, a:polity:cu]
     time_range:
       - 1962-07-12T06:00Z
@@ -2474,8 +2544,12 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     part_of: cal.1962-07-12.soviet-union-leadership-2
-    c: 'The Presidium, the same session as the advisers for Cuba, on the correctives of the plan for 1963–65, Zasyad''ko, Khrushchev, Dymshits, Korovushkin and Mikoyan speaking: the cuts in meat and milk procurement against the plenum''s decision to be explained; wages and pensions raised without thought; reserves; "Против необдуманных скачков" (against ill-considered leaps); perhaps a ten-year plan; a ministry of power. The draft adopted in the main, to go to the republics.'
-    n: 'Protocol 41, item I. [[w.prezidium-tsk-kpss-1954]], I, 571–72 (doc. 256, Malin''s notes); III, 310 (P 41/I). See [[cal.1962-07-12.cuba]]. Made public: 2003. Names: Zasyad''ko, Khrushchev, Dymshits, Korovushkin, Mikoyan.'
+    c: 'The Presidium, the same session as the advisers for Cuba, on the correctives of the plan for 1963–65, Zasyad''ko, Khrushchev, Dymshits, Korovushkin and Mikoyan speaking: the cuts in meat and milk procurement against the plenum''s decision to be explained; wages and pensions raised without thought; reserves; "Против необдуманных скачков" (against ill-considered leaps); perhaps a ten-year plan; a ministry of power. The draft adopted in the main, to go to the republics.{1} The State Economic Council is to send the draft to the republics and ministries, which pass preliminary targets to sovnarkhozy, enterprises and building sites.{2}'
+    n: 'Protocol 41, item I. [[w.prezidium-tsk-kpss-1954]], I, 571–72 (doc. 256, Malin''s notes); III, 310 (P 41/I). [[w.prezidium-tsk-kpss-1954]], III, 310 (P 41/I). See [[cal.1962-07-12.cuba]]. Made public: 2003. Names: Zasyad''ko, Khrushchev, Dymshits, Korovushkin, Mikoyan.'
+    src:
+      c: 6384bb9e
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 III, 310: 2'
     tags: [name:dymshits-veniamin-e, name:mikoyan-anastas, name:khrushchev-nikita-s, polity:ussr, name:korovushkin, name:zasyadko, a:polity:cu]
   - id: cal.1962-07-12.soviet-union-leadership-2
     when: July 12
@@ -2483,7 +2557,7 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     c: 'The Presidium in session, Protocol 41, Khrushchev presiding. Present: Kirilenko, Mikoyan, Suslov, Grishin; the secretaries Demichev, Ilyichev, Ponomarev, Shelepin.'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 571–72 (Protocol 41, Malin''s notes); I, 1104 n.1 (those present); III, 310–11 (P 41/I and II); III, 1003 nn.1, 5 (those present; the advisers sent by poll, July 27). Made public: [[w.prezidium-tsk-kpss-1954]], I, 571–72 (2003). Names: Khrushchev, Kirilenko, Mikoyan, Suslov, Demichev, Ponomarev, Shelepin, Grishin, Ilyichev.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 571–72, 1104 n.1 (Protocol 41, Malin''s notes); I, 1104 n.1 (those present); III, 310–11 (P 41/I and II); III, 1003 nn.1, 5 (those present; the advisers sent by poll, July 27). Made public: [[w.prezidium-tsk-kpss-1954]], I, 571–72 (2003). Names: Khrushchev, Kirilenko, Mikoyan, Suslov, Demichev, Ponomarev, Shelepin, Grishin, Ilyichev.'
     tags: [name:khrushchev-nikita-s, name:kirilenko-andrei-p, name:mikoyan-anastas, name:suslov-mikhail-a, name:demichev-pyotr-n, name:ponomarev-boris-n, name:shelepin-aleksandr-n, name:grishin, name:ilyichev]
     time_range:
       - 1962-07-12T06:00Z
@@ -2601,6 +2675,24 @@ entries:
       - 1962-07-12T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1962-07-12.soviet-union-leadership-3
+    when: July 12
+    date: '1962-07-12'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union]
+    c: The Presidium approves the model draft of the Supreme Soviet decree on seizing, without compensation, houses and dachas got with unearned income (decision П 41/V).
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1103 n.2 (the editors). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1103 (2003). See [[cal.1962-06-21.soviet-union-leadership]].'
+    tags: [vis:only:ussr]
+  - id: cal.1962-07-12.soviet-union
+    when: July 12
+    date: '1962-07-12'
+    place: moscow
+    thread: soviet-union
+    part_of: cal.1962-07-12.soviet-union-leadership-2
+    c: 'Malin''s notes on the 1963–65 correctives add: finishing materials, sanitary fittings, specialization and three shifts; a light and food industry committee. On industry, many plants make their own television sets, while at Valletta''s in Italy 80 percent of parts interchange; centralize turbine and diesel design bureaus and give them calculating and copying machines; perhaps specialists'' conferences, sovnarkhoz meetings or a plenum.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 571–72 (doc. 256, Malin''s notes). Made public: [[w.prezidium-tsk-kpss-1954]], I, 571–72 (2003). Check: Malin''s notes name no speaker for these points. Names: Valletta.'
+    tags: [name:vittorio-valletta, vis:only:ussr]
   - id: cal.1962-07-13.laos
     when: July 13
     date: '1962-07-13'
@@ -3334,6 +3426,14 @@ entries:
     c: 'Komer to Kennedy: whether Amini has resigned is not yet known, but Iran faces a major financial crisis; Amini cannot balance the budget, the military budget being the Shah''s. Iran to dig itself out: cut the budget, cover the rest by deficit financing and oil revenues diverted from development; no repeat of last year''s $15 million budget support. Press the Shah to keep Amini and cut the military budget.'
     n: 'FRUS 1961–63, XVIII, doc. [4](https://history.state.gov/historicaldocuments/frus1961-63v18/d4) (July 16, 1962). See [[cal.1962-07-04.middle-east]]. Names: Komer, Kennedy, Amini, Pahlavi.'
     tags: [name:komer-robert-w, name:kennedy-john-f, name:amini-ali, name:pahlavi-mohammed-reza, a:polity:ir]
+  - id: cal.1962-07-16.testing
+    when: July 16
+    date: '1962-07-16'
+    place: geneva
+    thread: testing
+    also: [berlin-and-vienna]
+    c: The Eighteen-Nation Disarmament Committee resumes at Geneva, where Soviet and American delegates are to discuss a German peace settlement among other questions.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 1002 n.5.'
   - id: cal.1962-07-17.medicare
     when: July 17
     date: '1962-07-17'
@@ -4278,6 +4378,14 @@ entries:
     c: Khrushchev, with Ustinov, Malinovsky, Gorshkov and Yepishev, tours the Kola peninsula, Murmansk and Arkhangelsk oblasts, Severomorsk, and ships and bases of the Northern Fleet. On the way he stops at Petrozavodsk, whose leaders say Karelia's boats fish from Murmansk; at Murmansk he visits the trawler *Kotlas*, the floating base *Pechenga* and the fish combine.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 657–59 (VIII, doc. 4: the stops), 776 (VIII, comments, n.11, the editors'' note). The trip had been set by a Presidium resolution of July 1. Made public: 2009. See [[cal.1962-07-01.soviet-union-leadership-2]]. Names: Khrushchev, Ustinov, Malinovsky, Gorshkov, Yepishev.'
     tags: [name:khrushchev-nikita-s, name:ustinov-dmitriy-f, name:malinovsky-rodion-y, name:gorshkov, name:yepishev-a-a, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1962-07-19.indonesia
+    when: July 19–25
+    date: '1962-07-19'
+    thread: indonesia
+    also: [soviet-union, india]
+    c: Mikoyan visits Indonesia on a goodwill mission, July 19–25, stopping in Burma and India; he speaks at Jakarta July 22, and a joint communiqué is published July 25.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 1004 n.7. The speech: *Pravda*, July 23; the communiqué, July 25. Names: Mikoyan.'
+    tags: [name:mikoyan-anastas, ok:fields-place]
   - id: cal.1962-07-20.albany
     when: July 20
     date: '1962-07-20'
@@ -5888,6 +5996,15 @@ entries:
     c: 'Communism is abundance won by labour: the twenty-year Programme will be made by hands, not tongues, and loafers are to be exposed, without fear of kinship or cronyism. A girl called a rejector should be called a quality inspector. He praises the combine and its secretary, Novikov, as gold miners. Stalin, grown old, drove people to dig gold at three or four times the world price; some such works are closed; Lenin would use gold for public lavatories, as he once told American capitalists who asked for it in trade.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 408 (VI, doc. 24). Made public: 2009. Names: Khrushchev, Novikov, Stalin, Lenin.'
     tags: [name:khrushchev-nikita-s, name:novikov, name:stalin-joseph, name:lenin, polity:ussr]
+  - id: cal.1962-07-23.soviet-union-culture
+    when: July 23
+    date: '1962-07-23'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-publishing, soviet-union-leadership]
+    c: 'Suslov receives Grossman, for about three hours: on his readers'' opinion, publishing *Life and Fate* would harm communism and Soviet power, and returning the manuscript the KGB took is out of the question. Grossman writes the talk down from memory.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 995 n.8. To check: Lipkin, *Zhizn'' i sud''ba Vasiliya Grossmana* (Moscow: Kniga, 1990), 68 (cited by the note); the record given by Grossman''s widow to the state literature archive. Made public: 2008. Names: Suslov, Grossman.'
+    tags: [name:suslov-mikhail-a, name:vasily-grossman]
   - id: cal.1962-07-24.georgia-albany
     when: July 24
     date: '1962-07-24'
@@ -6566,6 +6683,14 @@ entries:
     c: 'De Gaulle to Debré, at Montlouis: good that he has been to England and may go elsewhere; "integration" is disintegrating, in NATO and in Europe; he expects to leave Paris the next week for some twenty days.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 253-254. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Debré.'
     tags: [name:de-gaulle-charles, name:debre-michel, ok:fields-place]
+  - id: cal.1962-07-25.soviet-union-agriculture
+    when: July 25
+    date: '1962-07-25'
+    place: moscow
+    thread: soviet-union-agriculture
+    c: 'Ishkov, state fisheries chairman, proposes, on Khrushchev''s instruction and after the June 2 decree on the fleet, Western, Caspian and Azov–Black Sea basin administrations, the Far Eastern kept: one for six on the Caspian, one for ten in the south; fleets assigned from Newfoundland to the Indian Ocean; republics'' party bodies answer for ships based in their ports. Agreed with Podgorny, Polyansky and seven others.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 315–17 (doc. 258.0.2). Made public: 2008. Names: Ishkov, Khrushchev, Podgorny, Polyansky.'
+    tags: [name:ishkov, name:khrushchev-nikita-s, name:podgorny-nikolai-v, name:polyansky-dmitri-s]
   - id: cal.1962-07-26.economy
     when: July 26
     date: '1962-07-26'
@@ -6684,8 +6809,14 @@ entries:
     date: '1962-07-26'
     place: moscow
     thread: soviet-union-leadership
-    c: 'The Presidium. Khrushchev on the apparatus: the state committees work like the old ministries; specialization, trusts by branch, perhaps for the plenum; the Constitution, the state''s structure to be reorganized. The universities: fewer in the capitals, more in the provinces, too many lawyers and actors; Ilyichev, Demichev and Rudnev to bring proposals. Mikoyan''s trip to Indonesia, Burma and India approved, "useful."'
-    n: 'Protocol 43, items I–III. [[w.prezidium-tsk-kpss-1954]], I, 573–74 (doc. 257, Malin''s notes); III, 311–12 (P 43/I–III). Made public: 2003. Names: Khrushchev, Ilyichev, Demichev, Rudnev, Mikoyan.'
+    c: 'The Presidium. Khrushchev on the apparatus: the state committees work like the old ministries; specialization, trusts by branch, perhaps for the plenum; the Constitution, the state''s structure to be reorganized. The universities: fewer in the capitals, more in the provinces, too many lawyers and actors; Ilyichev, Demichev and Rudnev to bring proposals. Mikoyan''s trip to Indonesia, Burma and India approved, "useful."{1} After Mikoyan''s trip, instructions go to the ambassadors in India and Indonesia.{2}'
+    n: 'Protocol 43, items I–III. [[w.prezidium-tsk-kpss-1954]], I, 573–74, 1104 n.6, 1104 n.1 (doc. 257, Malin''s notes); III, 311–12 (P 43/I–III). Made public: 2003. Names: Khrushchev, Ilyichev, Demichev, Rudnev, Mikoyan.'
+    src:
+      c: c75b992c
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 573–74: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1104 n.6: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 1104 n.1: 1, 2'
     tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, name:mikoyan-anastas, polity:ussr, polity:id, polity:in, polity:bu, name:ilyichev, name:rudnev, a:polity:id, a:polity:bu, a:polity:in]
   - id: cal.1962-07-26.china-leadership
     when: July 26
@@ -6858,6 +6989,34 @@ entries:
     c: 'Élysée: de Gaulle with Senghor.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418. Names: de Gaulle, Senghor.'
     tags: [name:de-gaulle-charles, name:senghor-leopold-sedar]
+  - id: cal.1962-07-26.soviet-union
+    when: July 26
+    date: '1962-07-26'
+    place: moscow
+    thread: soviet-union
+    also: [soviet-union-leadership]
+    part_of: cal.1962-07-26.soviet-union-leadership
+    c: 'Khrushchev further: Kostousov does nothing; design and research organizations belong to legislation, specialized trusts to technical policy, management to territory; ''liquidate the kulak farms'' and socialize; many plants design their own tractors, wrongly, while in Italy 80 percent of tractor parts interchange; unify radio and television making; break national borders. Perhaps disperse the Timiryazev academy; pick artists from amateur troupes, which the weakly led Culture Ministry neglects; the Secretariat, and Rudnev, to look into it.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 573–74 (doc. 257, Malin''s notes). Made public: [[w.prezidium-tsk-kpss-1954]], I, 573–74 (2003). Names: Khrushchev, Kostousov, Rudnev.'
+    tags: [name:khrushchev-nikita-s, name:kostousov, name:rudnev, vis:only:ussr]
+  - id: cal.1962-07-26.soviet-union-leadership-2
+    when: July 26
+    date: '1962-07-26'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union]
+    part_of: cal.1962-07-26.soviet-union-leadership
+    c: The resolution on the apparatus charges Dymshits, to convene, Zasyadko, Novikov, Rudnev, Ustinov, Frolov, Rudakov, Serbin and Abyzov to propose better management and specialization of the design and construction organizations of machine building, construction and other branches.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 311 (P 43/I). Made public: 2008. Names: Dymshits, Zasyadko, Novikov, Rudnev, Ustinov, Frolov, Rudakov, Serbin, Abyzov.'
+    tags: [name:dymshits-veniamin-e, name:zasyadko, name:v-n-novikov, name:rudnev, name:ustinov-dmitriy-f, name:frolov, name:a-p-rudakov, name:serbin, name:abyzov]
+  - id: cal.1962-07-26.soviet-union-2
+    when: July 26
+    date: '1962-07-26'
+    place: moscow
+    thread: soviet-union
+    c: The Presidium of the Russian Federation's Supreme Soviet passes the act on confiscating without compensation houses and dachas built or bought with unearned income, the act prepared on Kosygin's proposals and on those of public bodies, work collectives and citizens.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 1001 n.3. Approved at the Supreme Soviet''s session of Dec. 19–20, 1962. Names: Kosygin.'
+    tags: [name:kosygin-aleksei]
   - id: cal.1962-07-27.albany
     when: July 27
     date: '1962-07-27'
@@ -7111,6 +7270,17 @@ entries:
     c: 'De Gaulle''s letters: to Jules Moch, on his wife''s death, recalling her letter when the de Gaulles'' daughter Anne died; to Dr. Roger Parlier, saying he would be glad if Parlier would look after the health of "the old man I am", Dr. Lichtwitz''s file being with Professor de Sèze.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 255. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: Lichtwitz, de Gaulle, Moch, Parlier, de Sèze.'
     tags: [name:de-gaulle-charles, name:moch-jules, name:roger-parlier, name:de-seze, name:andre-lichtwitz]
+  - id: cal.1962-07-27.cuba
+    when: July 27
+    date: '1962-07-27'
+    place: moscow
+    thread: cuba
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-12.soviet-union-leadership-2
+    c: The Presidium by poll resolves to send advisers on economic development to Cuba, after Mikoyan's, Rashidov's and Shelepin's notes of July 18 and 26 proposing 19 under Uzbekistan's second secretary; Kirilenko, Kozlov, Mikoyan and Khrushchev vote for it.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 1003 n.5 (to P 41/II). Made public: 2008. Names: Mikoyan, Rashidov, Shelepin, Kirilenko, Kozlov, Khrushchev.'
+    tags: [name:mikoyan-anastas, name:rashidov, name:shelepin-aleksandr-n, name:kirilenko-andrei-p, name:kozlov-frol-r, name:khrushchev-nikita-s]
   - id: cal.1962-07-28.georgia-albany
     when: July 28
     date: '1962-07-28'
