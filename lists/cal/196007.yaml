@@ -6689,12 +6689,13 @@ entries:
     date: '1960-07-06'
     thread: opinion
     also: [elections-1960]
-    c: 'Gallup, June 16–21: Kennedy 50 percent, Nixon 46, 4 undecided.'
-    n: '[[w.kallina-kennedy-v-nixon]], 96, 235 n.39. To check: [[w.gallup-poll]], III, 1675–76. Names: Kennedy, Nixon.'
+    c: 'Gallup, June 16–21: Kennedy 50 percent, Nixon 46, 4 undecided.{1} Released July 5 as Kennedy 52 percent, Nixon 48.{2}'
+    n: '[[w.kallina-kennedy-v-nixon]], 96, 235 n.39; [[w.cq-weekly-report]], Nov. 4, 1960, 1832. To check: [[w.gallup-poll]], III, 1675–76. Names: Kennedy, Nixon.'
     src:
-      c: 476911b3
+      c: 737c9826
       rows:
-        - 'w.kallina-kennedy-v-nixon 96: all'
+        - 'w.kallina-kennedy-v-nixon 96: 1'
+        - 'w.cq-weekly-report Nov. 4, 1960, 1832: 2'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-07-06.defense
     when: July 6
@@ -20018,6 +20019,13 @@ entries:
     c: 'Hoffa, long a foe of John and Robert Kennedy: the Teamsters will wait until the Republican convention is over to set their campaign course; he doubts he will endorse a candidate himself: "I think that should be left to the various joint councils of our union."'
     n: '[[w.cq-weekly-report]], July 29, 1960, 1341. Names: Hoffa, John Kennedy, Robert Kennedy.'
     tags: [name:hoffa-james-r, name:kennedy-john-f, name:kennedy-robert-f]
+  - id: cal.1960-07-15.elections-1960-kennedy-3
+    when: July 15
+    date: '1960-07-15'
+    thread: elections-1960-kennedy
+    c: Kennedy announces the Viva Kennedy–Johnson club movement, Senator Chavez and Representative Montoya of New Mexico its national chairmen.
+    n: '[[w.cq-weekly-report]], Nov. 4, 1960, 1843. Names: Kennedy, Chavez, Montoya.'
+    tags: [name:kennedy-john-f, name:chavez-dennis, name:montoya-joseph-m]
   - id: cal.1960-07-16.democratic-party
     when: July 16
     date: '1960-07-16'

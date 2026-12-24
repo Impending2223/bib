@@ -2694,7 +2694,12 @@ entries:
     thread: elections-1960
     also: [opinion]
     c: A Gallup poll released this day has Kennedy level with Nixon, 50 percent each, for the first time since August 1959; in January and November Nixon led 53 to 47.
-    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 415. Names: Kennedy, Nixon.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 415. [[w.cq-weekly-report]], Nov. 4, 1960, 1832. Names: Kennedy, Nixon.'
+    src:
+      c: 1c6dff96
+      rows:
+        - 'w.cq-weekly-report Mar. 11, 1960, 415: all'
+        - 'w.cq-weekly-report Nov. 4, 1960, 1832: date'
     tags: [name:kennedy-john-f, name:nixon-richard-m, ok:fields-place]
   - id: cal.1960-03-03.farm
     when: Mar. 3
@@ -4267,12 +4272,13 @@ entries:
     place: manchester
     thread: elections-1960-primaries
     c: 'Manchester, N.H., election eve. Governor Wesley Powell, Nixon''s New Hampshire manager, on his way to a television station to repeat that Kennedy is "soft" on communism. Boutin, Salinger and O''Brien buy the fifteen minutes right after Powell, $75; Boutin answers him, Salinger writing the pages as he speaks. Powell to O''Brien: "I''ll see you in Wisconsin." O''Brien: "I''ll be happy to buy your plane ticket." By O''Brien''s account.{1} Powell says Kennedy "has demonstrated a softness on Communism which the people of our state do not want to see in the White House," took no position on the McCarthy issue and has advocated trade with Red China. Kennedy calls on Nixon to repudiate it; Nixon''s office the same day says that whatever their differences, the two "have always been in complete agreement in their unalterable opposition to Communism at home and abroad"; in Concord, Powell will not withdraw it. Nixon says New Hampshire will be watched closely, having had "tremendous impact on the nominees of both parties in 1952."{2}'
-    n: '[[w.obrien-no-final-victories]], 64; [[w.cq-weekly-report]], Mar. 11, 1960, 414. Names: Powell, Boutin, Salinger, O''Brien, Kennedy, Nixon.'
+    n: '[[w.obrien-no-final-victories]], 64; [[w.cq-weekly-report]], Mar. 11, 1960, 414. [[w.cq-weekly-report]], Nov. 4, 1960, 1823. Check: CQ (Nov. 4, 1960, 1823) has Nixon repudiate the charge. Names: Powell, Boutin, Salinger, O''Brien, Kennedy, Nixon.'
     src:
       c: a8d5486c
       rows:
         - 'w.obrien-no-final-victories 64: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, 414: 2'
+        - 'w.cq-weekly-report Nov. 4, 1960, 1823: date'
     tags: [name:powell-wesley, name:boutin-bernard-l, name:salinger-pierre, name:obrien-lawrence-f, name:kennedy-john-f, name:nixon-richard-m, state:nh, city:manchester, a:place:manchester, a:place:new-hampshire, a:place:wisconsin]
   - id: cal.1960-03-07.vietnam-hanoi
     when: Mar. 7
@@ -4978,12 +4984,16 @@ entries:
     date: '1960-03-08'
     place: nyc
     thread: specials
-    c: New York 23d, special, in the Bronx. Jacob H. Gilbert (D) holds the seat over Koenig (R), 4,594 to 574, 82.3 percent.{1} Unofficial complete returns give Gilbert 4,579, Koenig 575 and the Liberal Hector J. Mathew 411; Isidore Dollinger left the seat to be Bronx district attorney.{2}
-    n: 'Shares: Wikipedia. [[w.cq-weekly-report]], Mar. 11, 1960, 414. Bibliography: [[cal.1961-04-04.states-and-cities]]. Votes: CQ Guide 6th (2010) 1264. Names: Gilbert, Koenig, Mathew, Dollinger.'
+    c: New York 23d, special, in the Bronx.{3} Jacob H. Gilbert (D) holds the seat over Koenig (R), 4,594 to 574, 82.3 percent.{4} Unofficial complete returns give Gilbert 4,579, Koenig 575 and the Liberal Hector J. Mathew 411; Isidore Dollinger left the seat to be Bronx district attorney.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'Shares: Wikipedia. [[w.cq-weekly-report]], Mar. 11, 1960, 414. [[w.cq-weekly-report]], Nov. 4, 1960, 1829. Bibliography: [[cal.1961-04-04.states-and-cities]]. Votes: CQ Guide 6th (2010) 1264. Names: Gilbert, Koenig, Mathew, Dollinger.'
     src:
       c: 6b2d3dda
       rows:
         - 'w.cq-weekly-report Mar. 11, 1960, 414: 2'
+        - 'w.cq-weekly-report Nov. 4, 1960, 1829: 4'
     tags: [ok:thread-first, special:1960-03-08-h-NY-23, name:gilbert-jacob-h, a:place:new-york-city, name:simon-m-koenig, name:hector-j-mathew, name:isidore-dollinger]
     short: Gilbert in the Bronx
     time_range:
@@ -22701,3 +22711,11 @@ entries:
     thread: berlin-and-vienna
     c: The Washington paper BERCON TRI-D-11, on a Soviet withdrawal from the Berlin Air Safety Center, agreed by the American, British and French governments.
     n: '[[w.ddf-1960]], I, no. 220, 636 n.3. Made public: [[w.ddf-1960]] (1995). The paper is not printed. Check: the day of the agreement; the note dates the paper.'
+  - id: cal.1960-03-31.opinion
+    when: Mar. 31
+    date: '1960-03-31'
+    thread: opinion
+    also: [elections-1960]
+    c: Gallup releases Kennedy 53 percent, Nixon 47.
+    n: '[[w.cq-weekly-report]], Nov. 4, 1960, 1832. Names: Kennedy, Nixon. '
+    tags: [name:kennedy-john-f, name:nixon-richard-m]

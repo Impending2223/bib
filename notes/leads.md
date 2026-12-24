@@ -4838,3 +4838,22 @@ Undated in the book, for another source:
 ### Threads
 
 - Veterans' benefits has no thread; the Tax Foundation study is filed under economy.
+
+## CQ Weekly Report, Nov. 4, 1960 (cq-1960-11-04, four Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- CQ's Nov. 2 Fact Sheet on the Eastern States' outlook (cited p. 1816): for the elections-1960 entries.
+- CQ Weekly Report p. 1685 (Members absent for illness, 1960) and p. 1549 (Eisenhower boxscore): for CQ's study of 1960 support (cal.1960-11-04.congress).
+- The Executive order of Oct. 5 on the Alaska and Hawaii omnibus acts (p. 1837): number and text in the Federal Register (cal.1960-10-05.states-and-cities).
+- The reports the Public Papers items of Oct. 6 and Oct. 14 name (Mitchell's of Oct. 1; the Rural Development Fifth Annual Report).
+- The Wilmington *News* statewide poll (p. 1820, undated): the newspaper.
+- The Springfield taxpayers' march on city hall (p. 1822, "recently"): the Springfield press (told without a day).
+
+### Names and facts not settled
+
+- Rep. Russell V. Mack's death (p. 1832, "late"): the day not in these pages; CQ issues of spring 1960.
+- Rep. Bowles's withdrawal from the Connecticut 2nd District race (p. 1820, undated): the Connecticut convention or CQ issues of summer 1960.
+- The apostolic delegate (p. 1834, unnamed): cal.1960-10-27.elections-1960-religion.
+- Whether the Sept. 19 meeting Booras addressed is the Nationalities for Nixon-Lodge conference (cal.1960-09-19.elections-1960-9).
+- Whether Kennedy's Nov. 1 statement on Indians is the release of his Oct. 28 letter to La Farge (cal.1960-11-01.american-indians).
