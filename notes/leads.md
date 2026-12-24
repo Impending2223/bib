@@ -5691,3 +5691,7 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Washington Post, Dec. 8, 1963, Lucius Wilmerding Jr.'s article; New York Times, Dec. 9, McCormack interview (pp. 2165-2167).
 - S. Rept. 758 (S. 1534, lead and zinc); H. Rept. 1002 (S. 1153, airport aid); S. Rept. 523 and 568 (S. 927, S. 2100).
 - CQ's errata (p. 2168): p. 2111 col. 1 reads "raw-cotton cost-disadvantage", col. 2 "the full cost of the cotton used as the payment in kind"; p. 2114 "its own recommendations for changes and any recommendations submitted by other federal agencies". They touch entries from the Nov. 29 and Dec. 6 issues.
+
+## CQ Weekly Report, Dec. 20, 1963, printed ii, 2195-2239 (cq-1963-12-c, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+
+- Thornberry's swearing as Federal judge, El Paso, Dec. 21, 1963 (p. 2216), entered as planned (cal.1963-12-21.congress): a later issue or the El Paso press for whether it took place.

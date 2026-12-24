@@ -17,10 +17,10 @@ b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | read (163 adds), to merge
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | read (126 adds), to merge
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
-b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | 59 adds; the pages left and the witnesses reading
-b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 275 read (3 adds, 35 other ops); 276-350 reading
-b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
-b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
+b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | read (60 adds), to merge
+b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 293 read (33 adds); 294-350 reading
+b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | reading; cited by chapter and note
+b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1 reading
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
 then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
@@ -28,7 +28,7 @@ b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 a
 b18-white-knight-2 | same | 116-235 | | merged Dec. 23 (316 added)
 b18-white-knight-3 | same | 234-284 | | read to 285 (113 adds), to merge
 b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | read (141 adds), to merge
-b18-rarick-2 | same | 255-384 | | to 340 read (221 adds); 341-384 reading
+b18-rarick-2 | same | 255-384 | | read to the end (309 adds), to merge
 b18-hosang | `w.hosang-racial-propositions` | 24-130, the 1960s | | read (104 adds), to merge
 then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
@@ -47,7 +47,7 @@ cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
 cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | merged Dec. 24 (402 added)
 cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | merged Dec. 24 (334 added)
-cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | read whole and compared, to merge
+cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | merged Dec. 24 (212 added)
 cq-1963-12-d | Dec. 27, 1963 | 2241 on | read whole and compared, to merge; the last issue read before the CQ pause
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.

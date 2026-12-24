@@ -465,3 +465,38 @@ Rows from reading the pages against the patch.
 
 - Told already, folded: the 1960 Calendar Wednesday passage of area redevelopment (cal.1960-05-04.jobs-and-wages; cal.1961-08-30.school-aid cited); H. Res. 574 (cal.1963-11-27.civil-rights-bill-3); the Dec. 6 issue's line on the Appropriations report (cal.1963-12-06.congress-5, now an alias of cal.1963-12-05.congress; its military construction words in the note of cal.1963-12-05.defense).
 - Figures and a remark the reader had in note brackets moved into lines; new entries for those too long: cal.1963-12-05.congress-7, -09.defense-3, -06.foreign-aid-14, -10.congress-10, -10.congress-11.
+
+## Dec. 20, 1963
+
+Reader cq-1963-12-c (Sonnet, Dec. 23-24, 2026). Copy: Drive id 13b4cJ1P3bUP88yv2ZcamypEqocMmxBnH. Printed page = PDF page + 2192, except PDF 42-45, which stand out of order (PDF 42 = p. 2235, 43 = 2234, 44 = 2237, 45 = 2236); PDF 2 = p. ii. Pages read: ii, 2195-2239, all.
+
+Cites held up (C29): the calendar had no cite of this issue before the patch.
+
+Box score: congress/boxscores/1963-12-20.yaml (p. ii), entry tagged boxscore:1963-12-20.
+
+Witnesses: 13 edges in sources/witnesses/by-work/cq-weekly-report.yaml; 12 committee and conference reports registered, none read; H. Rept. 896 was registered already.
+
+CQ errata noted: p. 2199 dates H.R. 7406's postponement "Jan. 14,1963"; p. 2204 prints H.R. 7063's committee figure as $1,821,283; p. 2226 corrects the Dec. 12 votes on H.R. 4955 (Halpern) and H.R. 9140 (McMillan), and, on p. 2031 col. 2 of an earlier issue, $4,485,000 should be $3,480,000; p. 2232 prints H.R. 4933 for the vocational act (H.R. 4955).
+
+Second look: each page printed again beside the lines entered from it, figures and quotations tested against the page text by script and by the page images.
+
+### Passed over
+
+- p. ii and pp. iii-iv: masthead, staff list, contents and The Week in Congress, a summary of items entered from their own pages: C10.
+- 2196, the table of foreign aid authorization and appropriation: its figures are in the entries made from the pages; the history of cuts is told in cal.1963-12-20.foreign-aid-4.
+- 2219-2226, the Key Votes charts of Members' votes (assignment: the vote and party split are told): C10.
+- 2233, Status of Appropriations, a running table of amounts whose home is congress/appropriations.yaml: C10.
+- 2233, "Other statements" already in the calendar and only cited: LULAC remarks, the commission and Thanksgiving items as given: already entered.
+- 2235-2239, the roll-call charts of Members' votes: C10.
+- 2216, Thornberry to be sworn as judge in El Paso Dec. 21: announced for a later day, no act within the issue; see Leads.
+- 2207-2211, "BACKGROUND" recaps of passages already entered: already entered.
+
+### Leads
+
+- CQ p. 2031 col. 2 correction ($3,480,000 for $4,485,000), printed at p. 2226: the entry from that page (cal.1963-12-05.defense) already has $3,480,000.
+
+### At the merge (Dec. 24, 2026)
+
+- Folded: the second entries for H.R. 7063's report, the June 18 franking step, the Youngblood award and Baker's Nov. 21 matter went onto the entries that stood (cal.1963-12-06.congress-4, cal.1963-06-18.congress-3, cal.1963-12-04.assassination, cal.1963-11-21.congress-7). The Dec. 6 issue dates the H.R. 7063 report Dec. 6, this one Dec. 5: a Check says so.
+- Thornberry's swearing at El Paso, a lead of the reading, entered as planned (cal.1963-12-21.congress), with a Check that it took place.
+- The entries flagged as possible duplicates were compared and are distinct.
