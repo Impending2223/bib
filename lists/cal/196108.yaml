@@ -19919,10 +19919,10 @@ entries:
     place: washington
     thread: berlin-and-vienna
     part_of: cal.1961-08-30.press-and-broadcasting
-    c: Clay named the President's personal representative in Berlin.{1} He is to take up the post on Sept. 15, with the rank of ambassador.{2}
+    c: Clay named the President's personal representative in Berlin.{1} He is to take up the post on Sept. 15, with the rank of ambassador.{2} Kennedy's letter of the day sets out Clay's place in the military and political chain of command in Berlin.{3}
     n: '[FRUS 1961–63, XIV, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v14/d133) (n.4). [1961 Pub. Papers 572](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=630), at 573 (Aug. 30, 1961; the third announcement). The words: 4:10 o''clock (580, the note). [[w.reeves-president-kennedy]], 223; [[w.shesol-mutual-contempt]], 74 (Clay''s condition: never to work with Robert Kennedy); [[w.sorensen-kennedy]], 594–95 (Clay''s return as the President''s emissary); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 159 (Clay effective Sept. 15; Lemnitzer and McNamara had recommended him as chief of mission); [[w.aapd-1961]], no. 310, 1298 n.15. The Soviet announcement (a TASS broadcast, 7 p.m. EDT) came after the news conference and is entered on its own; the conference''s fifteenth question asks of "the Soviet reaction to our latest proposals" (572–80) and shows no announcement known. See [[cal.1961-08-19.berlin-and-vienna]]. Names: Clay.'
     src:
-      c: 460a8d22
+      c: 90462f5b
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=630: 1'
         - 'w.reeves-president-kennedy 223: 1'
@@ -19930,61 +19930,8 @@ entries:
         - 'w.sorensen-kennedy 594–95: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 159: 1'
         - 'w.aapd-1961 no. 310, 1298 n.15: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d133: 3'
     tags: [name:kennedy-john-f, name:clay-lucius-d, a:place:berlin]
-    conflict:
-      - field: c
-        ours: Clay named the President's personal representative in Berlin. He is to take up the post on Sept. 15, with the rank of ambassador.
-        theirs: Clay named the President's personal representative in Berlin. Kennedy's letter of the day sets out Clay's place in the military and political chain of command in Berlin.
-        base: Clay named the President's personal representative in Berlin.
-        from: git merge lists/cal/196108.yaml
-      - field: cuts
-        ours:
-          -
-            - 61
-            - '1'
-          -
-            - 129
-            - '2'
-        theirs:
-          -
-            - 61
-            - '1'
-          -
-            - 169
-            - '2'
-        base:
-          -
-            - 61
-            - '1'
-        from: git merge lists/cal/196108.yaml
-      - field: src
-        ours:
-          c: 460a8d22
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=630: 1'
-            - 'w.reeves-president-kennedy 223: 1'
-            - 'w.shesol-mutual-contempt 74: 1'
-            - 'w.sorensen-kennedy 594–95: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 159: 1'
-            - 'w.aapd-1961 no. 310, 1298 n.15: 1, 2'
-        theirs:
-          c: 7594a580
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=630: 1'
-            - 'w.reeves-president-kennedy 223: 1'
-            - 'w.shesol-mutual-contempt 74: 1'
-            - 'w.sorensen-kennedy 594–95: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 159: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d133: 2'
-        base:
-          c: a2c3f1d2
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=630: 1'
-            - 'w.reeves-president-kennedy 223: 1'
-            - 'w.shesol-mutual-contempt 74: 1'
-            - 'w.sorensen-kennedy 594–95: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 159: 1'
-        from: git merge lists/cal/196108.yaml
     time_zone: America/New_York
   - id: cal.1961-08-30.testing
     when: Aug. 30
