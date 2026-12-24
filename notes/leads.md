@@ -4634,7 +4634,6 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ## FRUS documents of Feb. 7-9, 1967 (frus-1967-02-2, Dec. 24, 2026)
 
 - Which Bundy sat with Wheeler on Feb. 9 (FRUS 1964-68, V, doc. 47 n.2; `cal.1967-02-09.vietnam-air-war-3`).
-- Murray's first name, at Brown's residence and the Feb. 9 talks (V, docs. 46, 49).
 - Who "Jack Fisher" is (XVII, doc. 126; `cal.1967-02-09.poland-4`).
 - Whether the advisers' Near East policy review of Feb. 10-11 met (XXI, doc. 18; `cal.1967-02-08.middle-east-2`).
 - Goldberg's Howard University speech, Feb. 10, 1967: text to be read, Department of State Bulletin, Feb. 27, 1967, 310-316 (XXXIII, docs. 408 n.2, 409 n.3; `cal.1967-02-10.vietnam`).
@@ -4646,3 +4645,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The day of the Greek Crown Council that committed party leaders to the Toumbas-Caglayangil protocol (XVI, doc. 256).
 - The day Haile Selassie arrived in Washington (the Rusk and Rostow memoranda of Feb. 11 give Feb. 13).
 - The scientists' petition and letter on chemical and biological weapons (X, doc. 170 n.2): not found by the editors; The New York Times, Feb. 15, 1967, pp. 1, 16.
+
+## FRUS documents of Feb. 10-12, 1967 (frus-1967-02-3, Dec. 24, 2026)
+
+- No notes of the meetings with Johnson of Feb. 10 and Feb. 11 (V, docs. 54 n.2, 57 n.5; `cal.1967-02-10.vietnam-sunflower-10`, `cal.1967-02-11.vietnam-sunflower-13`): the Johnson Library, Tom Johnson's and Jim Jones's notes.
+- No other record of Wheeler's talk with McNamara (V, doc. 62 n.2; `cal.1967-02-11.vietnam-air-war-6`).
+- The action program and the overt suggestions Talbot says follow: not declassified or not found (XVI, doc. 255; `cal.1967-02-11.greece`); Papakhelas, The Rape of Greek Democracy, pp. 276-281, not read.
