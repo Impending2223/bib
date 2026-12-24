@@ -24,7 +24,7 @@ ROWS = ("inbox/new-entries.tsv", "rules/owner-words/", "sources/witnesses/",
 KEYED = ("sources/people.yaml", "sources/polities.yaml", "sources/provenance.yaml")
 OURS = ("notes/threads.md", "work/", "notes/proposals/frus-survey.tsv")
 MARK = re.compile(r"(?ms)^<<<<<<< [^\n]*\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]*\n")
-WID = re.compile(r"(?m)^- id: (\S+)")
+RID = re.compile(r"(?m)^(?:- |  )id: (\S+)")
 
 
 def git(*a):
@@ -40,9 +40,9 @@ def both(f, s):
         if f.startswith("rules/"):
             return a.rstrip("\n") + "\n\n" + b.lstrip("\n")
         if f.startswith("sources/witnesses/") and "/by-work/" not in f:
-            have = set(WID.findall(s[:m.start()] + a + s[m.end():]))
-            parts = [p for p in re.split(r"(?m)^(?=- id: )", b) if p]
-            return a + "".join(p for p in parts if not (WID.match(p) and WID.match(p)[1] in have))
+            have = set(RID.findall(s[:m.start()] + a + s[m.end():]))
+            parts = [p for p in re.split(r"(?m)^(?=- )", b) if p]
+            return a + "".join(p for p in parts if not (RID.search(p) and RID.search(p)[1] in have))
         if f in KEYED:
             have = {x.split(": ")[0] for x in (s[:m.start()] + a + s[m.end():]).split("\n")}
             return a + "".join(x + "\n" for x in b.rstrip("\n").split("\n") if x and x.split(": ")[0] not in have)
@@ -67,8 +67,8 @@ def rows_whole(merged, base, ours, theirs):
     """The merged register of witnesses with each row whole (STYLE 1): one side's row where only that side has it or
     changed it; where both did, ours, a field theirs alone changed taken from it, and a field either has kept."""
     def rows(s):
-        ps = re.split(r"(?m)^(?=- id: )", s)
-        return ps[0], {WID.match(p)[1]: p.rstrip("\n") + "\n" for p in ps[1:]}
+        ps = re.split(r"(?m)^(?=- )", s)                 # a row's `id` is not always its first field
+        return ps[0], {RID.search(p)[1]: p.rstrip("\n") + "\n" for p in ps[1:]}
     head, m = rows(merged)
     b, o, t = (rows(x)[1] for x in (base, ours, theirs))
     for i in [*o, *t]:                                   # one git's lines lost altogether

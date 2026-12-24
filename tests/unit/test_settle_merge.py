@@ -46,3 +46,10 @@ def test_a_row_both_changed_takes_each_sides_change():
 def test_a_row_one_side_took_away_stays_away():
     base = row("a", "A") + row("b", "B")
     assert "x.b" not in S.rows_whole(row("a", "A"), base, row("a", "A"), base)
+
+
+def test_a_row_whose_id_is_not_first_is_a_row(tmp_path):
+    odd = "- where: Beijing\n  made: contemporaneous\n  open: not held\n  read: false\n  id: x.odd\n  what: O\n"
+    base = row("a", "A") + odd
+    m, got = joined(tmp_path, base, row("a", "A") + row("m", "M") + odd, row("a", "A") + row("k", "K") + odd)
+    assert {r["id"]: r.get("what") for r in yaml.safe_load(got)} == {"x.a": "A", "x.m": "M", "x.k": "K", "x.odd": "O"}
