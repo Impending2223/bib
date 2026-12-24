@@ -4144,3 +4144,7 @@ Undated in the book, for another source:
 - *L'Année politique* 1962 and *Le Monde*, July 3-12, 1962: de Gaulle and Adenauer's visit.
 - cal.1961.comecon: DDF 1962, II, no. 3, 7 nn.2-3 puts the Romanian Central Committee session in December 1961 (Check entered); the Bucharest telegrams of Dec. 8 and 12, 1961.
 - cal.1962-06-06.comecon: the close, June 9 by DDF 1962, II, no. 3, 6 n.2 (Check entered); the communiqué in *Articles et documents*, no. 01257.
+
+## DDF 1962, II, nos. 20-47, part (ddf-1962-2-r02, merged Dec. 24, 2026)
+
+- Nos. 44-46 (Aug. 9 credentials, Aug. 11 audience: Mauritania, frontiers; pp. 132-134) were not assigned to this run: unless another run has them, they are untold.
