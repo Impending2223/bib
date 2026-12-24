@@ -12,7 +12,9 @@
 # 5. Left alone and reported: a number in a quotation, in "To check:" (a source not read), or in a run of laws ("P.L. 88-138
 #    to 88-147"); a number that is no law of 1958-74; an act rewritten since, whose Code sections must be looked up; a
 #    work's card; a section the edition of the day has no chapter for.
-# 6. Reported, never written: an entry that tells a signing by the bill's number alone, with the law it became.
+# 6. A calendar entry that tells a signing by the bill's number alone gets the page of the law it became: "S. 1358, [74
+#    Stat. 219](…), a headquarters site" (the owner, Dec. 23, 2026). The bill is looked up in its own Congress, and the
+#    law must be of the entry's month. Where the entry tells one day and the Statutes another, it is reported too.
 # Running it twice changes nothing the second time.
 """
 import collections, os, re, sys
@@ -25,7 +27,7 @@ RUN = re.compile(r'\s*(?:(?:to|through|and|,)\s+(?:\d{2}[-–])?\d{2,3}\b(?! Sta
 AFTER = re.compile(r'(?:, (§ ?\d+[^,\]]{0,12}))?, (?:[A-Z][a-z]+\.? \d{1,2}, \d{4}, )?(\d{2}) Stat\. (\d+)([-–]\d+)?(?:, (\d+))?')
 LAWLINK = re.compile(r'\[(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(?:(§ ?\d+[^,\]]{0,12}), )?(\d{2}) Stat\. (\d+)[^\]]*\]\((https://www\.govinfo\.gov/content/pkg/STATUTE[^)]*)\)')
 SIGN = re.compile(r'\b(?:signs?|signed|signing|approves|becomes law|become law|enacted)\b')
-BILL = re.compile(r'\b(H\.R\.|S\.|H\.J\. Res\.|S\.J\. Res\.) (\d{1,5})\b')
+BILL = re.compile(r'(?<![\w.])(H\.R\.|S\.|H\.J\. Res\.|S\.J\. Res\.) (\d{1,5})\b')
 
 
 def quoted(t, i):
@@ -120,6 +122,30 @@ def bills():
     return out
 
 
+def signings(e, c, byb, cited, say):
+    """Rule 6: [(from, to, new words)] for the bills an entry's line tells signed, by their numbers alone."""
+    out, day = [], str(e['date'])
+    if not SIGN.search(c):
+        return out
+    links = [(m.start(), m.end()) for m in re.finditer(r'\[[^\]]*\]\([^)]*\)', c)]
+    for m in BILL.finditer(c):
+        pl = byb.get((congress(day), re.sub(r'\W', '', m[0]).upper()))
+        if not pl or pl in cited or any(a <= m.start() < b for a, b in links):
+            continue
+        law = publaw.data()['laws'][pl]
+        if law[0][:7] != day[:7]:
+            continue
+        if quoted(c, m.start()):
+            say('a signed bill in a quotation', f'{m[0]}: {pl}')
+            continue
+        if len(day) == 10 and law[0] != day:
+            say('the Statutes give another day', f'{m[0]} is Pub. L. {pl}, approved {law[0]}; the entry {e.get("when")}')
+        t = ', ' + publaw.stat(pl)
+        out.append((m.end(), m.end(), t + (',' if re.match(r' [a-z]', c[m.end():]) else '')))
+        cited.add(pl)
+    return out
+
+
 def congress(day):
     y = int(day[:4])
     return str((y - 1787) // 2 if day[5:] >= '01-03' else (y - 1788) // 2)
@@ -136,12 +162,8 @@ def main():
         for sec, e in lst.entries():
             say = lambda why, what, e=e: report[why].append(f"{e['id']}: {what}")
             c, note = str(e.get('c') or ''), str(e.get('n') or '')
-            if 'Stat.' not in c + note and not PL.search(c + note):
-                if cal and SIGN.search(c):
-                    for b in BILL.finditer(c):
-                        pl = byb.get((congress(str(e['date'])), re.sub(r'\W', '', b[0]).upper()))
-                        if pl and publaw.data()['laws'][pl][0][:7] == str(e['date'])[:7]:
-                            say('a signing told by its bill alone', f'{b[0]} is Pub. L. {pl}, {publaw.stat(pl).split("]")[0][1:]}')
+            told = cal and SIGN.search(c) and BILL.search(c)
+            if 'Stat.' not in c + note and not PL.search(c + note) and not told:
                 continue
             if e.get('work'):
                 if any(edits(x, 'n', False, lambda *a: None) for x in (c, note)):
@@ -151,6 +173,8 @@ def main():
             newc = put(c, ec)
             cited = {m[1] or publaw.at(m[3], m[4], m[5]) for m in LAWLINK.finditer(newc)} \
                 | {f'{m[1]}-{int(m[2])}' for m in PL.finditer(c)}
+            if told:
+                ec += signings(e, c, byb, cited, say)
             en = edits(note, 'n', not cal, say, cited)
             if not ec and not en:
                 continue

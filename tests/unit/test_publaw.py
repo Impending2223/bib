@@ -114,3 +114,21 @@ def test_a_block_note_opens_with_the_code():
     two = {"c": f"Signed: {link('88-365')} and {link('88-352')}."}
     assert plain(publaw.with_code(two, "")).startswith("78 Stat. 302 codified at [49 U.S.C. §§ 1601–1611] (1964); 78 Stat. 241 at [42 ")
     assert publaw.with_code({"c": f"Tonkin, {link('88-408')}."}, "A note.") == "A note."
+
+
+def test_a_signing_by_the_bills_number_gets_its_laws_page():
+    cite_laws = script("cite_laws")
+    byb, said = cite_laws.bills(), []
+    say = lambda why, what: said.append(why)
+    e = {'date': '1960-06-27', 'when': 'June 27'}
+    c = "Eisenhower signs: S. 1358, a headquarters site; S. 1185 (agreed June 10)."
+    assert plain(cite_laws.put(c, cite_laws.signings(e, c, byb, set(), say))) == \
+        "Eisenhower signs: S. 1358, [74 Stat. 219], a headquarters site; S. 1185, [74 Stat. 220] (agreed June 10)."
+    assert cite_laws.signings(e, c, byb, {'86-521', '86-523'}, say) == []      # cited already
+    assert cite_laws.signings(e, c.replace('signs', 'studies'), byb, set(), say) == []
+    e = {'date': '1968-10-08', 'when': 'Oct. 8'}
+    assert cite_laws.signings(e, "The agreement signed, 672 U.N.T.S. 119.", byb, set(), say) == []     # a treaty series
+    assert not said
+    e = {'date': '1968-08-12', 'when': 'Aug. 12'}
+    assert len(cite_laws.signings(e, "Johnson signs H.R. 10864.", byb, set(), say)) == 1
+    assert said == ['the Statutes give another day']
