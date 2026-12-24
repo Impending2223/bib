@@ -5031,3 +5031,10 @@ Undated in the book, for another source:
 - cal.1961-12-27.berlin-and-vienna: the Soviet memorandum's text (Europa Archiv 3/1962, D59-70; Moskau Bonn, 876-877) and Kroll, Lebenserinnerungen eines Botschafters, 537 ff., cited by XIV 247; not read.
 - cal.1961-12-21.europe-and-the-alliance: the Bermuda communiqué (American Foreign Policy: Current Documents, 1961, 547-548) and Macmillan, At the End of the Day, 145-148, cited by XIII 387 n.1; not read.
 - cal.1961-12-27.vietnam: Lansdale's memorandum also printed in United States-Vietnam Relations, 1945-1967, Book 11, 427; not read.
+
+## FRUS 1961-63, the documents of Dec. 28-31, 1961 (frus-1961-12-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-10-sonnet.md)
+### Foreign
+
+- cal.1962-01-18.berlin-and-vienna-10: the day and channel of Robert Kennedy's word to Khrushchev that the President was discouraged are not given in VI, doc. 30 (n.1 does not identify it). Look in the Bolshakov accounts and Robert Kennedy's papers.
+- cal.1961-12-29.south-asia: the Rountree-Galbraith conversations with Ayub that the telegram recalls are given no day in XIX, doc. 80; for a reader of XIX, docs. 40-77.
+- cal.1961-12-30.laos-6: Vientiane's telegram 901 of Dec. 29 on the secretaries of state (XXIV, doc. 250 n.2) is not read; its composition of the center is told only in that line. Central Files, 751J.00/12-2961, no copy.
