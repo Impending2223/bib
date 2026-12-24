@@ -21,6 +21,8 @@ Words or records added to entries already in (all from the list's documents):
 | cal.1967-05-25.middle-east | primary | XIX, doc. 64 |
 | cal.1966-12-10.health | words: Japan's Prime Minister declines | XXXIV, doc. 289 |
 | cal.1966-12-09.health | words: Rusk had advised deferral | XXXIV, doc. 289 |
+| cal.1967-05-18.middle-east-south-arabia-6 | cite (merger: the assessment, not told twice) | XXI, doc. 95 |
+| cal.1967-05-25.soviet-union | line expanded from the telegram read (merger) | XIX, doc. 59 |
 
 ## Witnesses
 
