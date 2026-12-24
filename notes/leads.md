@@ -4882,3 +4882,17 @@ Undated in the book, for another source:
 
 - cal.1962-01-22.european-community: whether the ambassador Guyon (DDF, I, no. 22) is Édouard-Félix Guyon.
 - cal.1962-01-26.berlin-and-vienna-8, cal.1962-01-26.berlin-and-vienna-9: the days of the Barth and Shuckburgh talks (DDF, I, no. 36, 87 nn.3-4 give only the telegrams' day, Jan. 26).
+
+## Akten zur Auswärtigen Politik 1962, the r21 set, nos. 19-39 (aapd-1962-r21, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r21-sonnet.md)
+
+### Sources not reached
+
+- Goldmann's Bonn visit of May 17-18, 1962 (cal.1962-05-17.jewish-diaspora): its content is at AAPD 1962, no. 224.
+- DDF 1961, II, 768-770, and DDF 1962, I, 36-39 and 60-63, for the Dec. 15 conference and the study commission's sittings of Jan. 18 and 25-26.
+- *Ben Gurion und Adenauer*, 330-344, for the New York meeting of Mar. 14, 1960 (cal.1960-03-14.israel).
+- Kabinettsprotokolle 1962, 99-101 (Jan. 17, Pakistan) and 187 (Mar. 16, the foundation).
+- The annexed country list and reasons to Allardt's arms paper (AAPD, no. 30) are not printed (VS-Bd. 5040).
+
+### Dates and names to settle
+
+- cal.1962-01-10.west-germany: the towns and days of Lübke's visit to Liberia, Guinea and Senegal (no place set).

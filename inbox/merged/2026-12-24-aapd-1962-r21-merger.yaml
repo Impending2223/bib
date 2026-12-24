@@ -1,0 +1,148 @@
+patch: 2026-12-24-aapd-1962-r21-merger
+by: merger of aapd-1962-r21 (AAPD 1962, docs. 19-39)
+ops:
+- add:
+    entry:
+      id: cal.1962-01-05.west-germany-2
+      when: Jan. 5
+      date: '1962-01-05'
+      thread: west-germany
+      c: Adenauer's eighty-sixth birthday.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 37, 206 n.5. Names: Adenauer.'
+      tags:
+      - name:adenauer-konrad
+- add-words:
+    id: cal.1962-01-22.israel
+    after: end
+    words: ' He thanks Ben Gurion for his birthday good wishes.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 37, 206 and n.5'
+- add-words:
+    id: cal.1961-11-27.austria
+    after: end
+    words: ' It also covers losses of expellees and resettlers and other financial and social matters.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 31, 181 n.20 (Bundesgesetzblatt 1962, II, 1041–63)'
+- cite:
+    id: cal.1962-01-10.west-germany
+    item: '[[w.akten-zur-auswartigen-politik]], no. 31, 176 n.3'
+- edit:
+    id: cal.1962-01-10.west-germany
+    base: 7de4ad42
+    unset:
+    - place
+- cite:
+    id: cal.1961-04-20.west-germany-3
+    item: '[[w.akten-zur-auswartigen-politik]], no. 30, 174 n.7 (Bundesgesetzblatt 1961, I, 444–50)'
+- add-words:
+    id: cal.1962-02-16.east-germany
+    after: end
+    words: ' NATO''s Political Committee notes: no official or semi-official part; private attendance discouraged as far as governments deem possible; no charter flights or special trains where they can stop them; all to apply these alike; review if things worsen.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 24, 150 n.9 (Ritter, Runderlass Nr. 599, VS-Bd. 5049 (III A 6))'
+- check:
+    id: cal.1962-02-16.east-germany
+    text: 'Check: the day of the committee''s note: Ritter''s circular of Feb. 16 reports it.'
+- edit:
+    id: cal.1962-02-16.east-germany
+    base: 81f3f99b
+    set:
+      also:
+      - europe-and-the-alliance
+      - trade
+- edit:
+    id: cal.1960-12.space-2
+    base: 0990eeda
+    set:
+      c: Britain's initiative for a European satellite launcher, meant, Referat 202 later notes, to give the Blue Streak rocket, no longer usable for its military purpose, a civil use. Britain is chief mover in the founding of the European Launcher Development Organization.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 34, 190–91 n.2 (Referat 202, undated memorandum, VS-Bd. 579 (II 7)). [FRUS 1964–68, XXXIV, doc. 45](https://history.state.gov/historicaldocuments/frus1964-68v34/d45) (background). Made public: FRUS 1964–68, XXXIV (1999). Check: the place. Check: the year and the founding instrument.'
+    kind: expand
+- edit:
+    id: cal.1962-01-18.european-community-15
+    base: 83d00286
+    set:
+      c: Jansen reports the other five refusing the Dutch wish for regular seven-power consultations, ready only to inform London, the Six to agree first among themselves. Luxembourg, and Italy, say Britain itself wishes to comment once a full text exists, before the Six decide. Belgium holds that each government informing London alone would not do, the Six needing a common formula.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 36, 199–200. The Dutch delegate was Vos van Steenwijk (199 n.7), Luxembourg''s Pescatore. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-01-18.european-community-2]]. Names: Pescatore, Vos van Steenwijk. Check: [[w.ddf-1962]], I, no. 17, 36–37, has Belgium and Italy agree that the time of bilateral contacts is over, and Jansen come round to regular contacts.'
+      part_of: cal.1962-01-18.european-community-2
+      tags:
+      - name:pierre-pescatore
+      - name:jan-arent-godert-de-vos-van-steenwijk
+      - name:josef-jansen
+    unset:
+    - follows
+    kind: correct
+- cite:
+    id: cal.1962-01-18.european-community-9
+    item: '[[w.akten-zur-auswartigen-politik]], no. 36, 199–200'
+- check:
+    id: cal.1962-01-18.european-community-8
+    text: 'Check: Jansen has the other five refuse regular seven-power consultations, [[cal.1962-01-18.european-community-15]].'
+- edit:
+    id: cal.1962-01-18.european-community-13
+    base: f99e73c3
+    set:
+      c: France answers, weakly in Jansen's report, giving no reason for the draft, calling the differences minor and the text only a working paper. As the others will not work on it, Luxembourg proposes that the next meeting first discuss aims, tasks and structure, a working group then drafting from a synopsis France prepares.
+    kind: reword
+- edit:
+    id: cal.1962-01-26.european-community-2
+    base: 71b90097
+    set:
+      part_of: cal.1962-01-26.european-community
+      n: '[[w.akten-zur-auswartigen-politik]], no. 36, 202–03 n.25 (Jansen, memorandum of Jan. 30, 1962, VS-Bd. 2098 (I A 1)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-01-26.european-community]]. Names: Jansen.'
+- edit:
+    id: cal.1962-01-18.oil
+    base: 5879a055
+    set:
+      c: 'Allardt writes on Soviet oil and on the American pipe embargo. On oil: the advisers'' recommendations are what Western policy should be and stronger steps are not yet needed, Soviet oil being 6.3 percent of NATO''s consumption and 7.4 percent of Germany''s in 1960; they have not gone to the Council for want of Italy''s agreement, Italy fearing it must consult NATO before new Soviet deals; Stikker insists on unanimity. Wait; then weigh adopting them without Italy and pressing it over re-exports.'
+    kind: reword
+- edit:
+    id: cal.1962-01-18.oil-2
+    base: 3d073628
+    set:
+      part_of: cal.1962-01-18.oil
+      n: '[[w.akten-zur-auswartigen-politik]], no. 25, 152–53. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-01-18.oil]]. Names: Allardt. Check: the place.'
+- add-words:
+    id: cal.1962-01-09.india-3
+    after: end
+    words: ' The paper also sets out the ministries'' differing figures for new aid to Pakistan.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 20, 136'
+- edit:
+    id: cal.1962-01-09.pakistan
+    base: 1fdfc7b2
+    set:
+      part_of: cal.1962-01-09.india-3
+      n: '[[w.akten-zur-auswartigen-politik]], no. 20, 136 (the Cabinet paper, B 61 (Referat 411), Bd. 234). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-01-09.india-3]]. Check: the place.'
+- add-words:
+    id: cal.1961-11-29.europe-and-the-alliance
+    after: end
+    words: ' It also announces a final restitution law.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 31, 176 n.4'
+- edit:
+    id: cal.1961-11-29.jewish-diaspora
+    base: ed7d336b
+    set:
+      part_of: cal.1961-11-29.europe-and-the-alliance
+      n: '[[w.akten-zur-auswartigen-politik]], no. 31, 176 n.4 (BT Stenographische Berichte, vol. 50, p. 29). See [[cal.1961-11-29.europe-and-the-alliance]]. Names: Erhard.'
+- add-words:
+    id: cal.1961-07-20.europe-and-the-alliance-2
+    after: end
+    words: ' Britain proposes there to stop re-export of Soviet oil.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 25, 152 n.9'
+- edit:
+    id: cal.1961-07-20.oil
+    base: 706f0d17
+    set:
+      part_of: cal.1961-07-20.europe-and-the-alliance-2
+      n: '[[w.akten-zur-auswartigen-politik]], no. 25, 152 n.9 (Gemünd, memorandum of July 31, 1961, B 52 (Referat 400), Bd. 52). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1961-07-20.europe-and-the-alliance-2]]. Names: Gemünd.'
+- edit:
+    id: cal.1962-09-09.czechoslovakia
+    base: e0ddac84
+    set:
+      when: Sept. 9
+      c: Czechoslovakia's international fair opens at Brno, to run to Sept. 23.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 24, 149 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The volume dates the fair Sept. 9–23.'
+    kind: correct
+- edit:
+    id: cal.1961-12-15.european-community-2
+    base: 7b0fe9d4
+    set:
+      thread: switzerland
+      also:
+      - european-community

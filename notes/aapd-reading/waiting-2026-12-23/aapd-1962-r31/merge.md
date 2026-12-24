@@ -1,6 +1,6 @@
-# Assignment: merge aapd-1962-r21
+# Assignment: merge aapd-1962-r31
 
-- **Patches**, in `/home/user/bib`, in merge order: `inbox/2026-12-23-aapd-1962-r21-sonnet.yaml`. Their notes: `notes/book-checks/aapd-1962-r21-sonnet.md`.
+- **Patches**, in `/home/user/bib`, in merge order: `inbox/2026-12-23-aapd-1962-r31-sonnet.yaml`. Their notes: `notes/book-checks/aapd-1962-r31-sonnet.md`.
 - **Readers**: one Sonnet reader.
 - **Others at work**: readers of the neighbouring runs, in trees of their own; nobody else writes in this tree. Hold the lock for each merge (`tools/withlock.sh`).
 
