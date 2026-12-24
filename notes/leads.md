@@ -5025,3 +5025,8 @@ Undated in the book, for another source:
 - Footnotes of this run tell units of other documents of the volume, which those documents' readers may tell again.
 - DDF 1962, II, no. 67 and AAPD no. 347 record the talk of Sept. 6 and differ on the eleven Yellow River works: dams or power plants (cal.1962-09-06.france-7).
 - Gavin's farewell call on de Gaulle: Sept. 19 (DDF) or 20 (AAPD's editors) (cal.1962-09-19.france-3).
+
+## AAPD 1962, nos. 377-409 in part (aapd-1962-r15, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r15-sonnet.md)
+
+- `cal.1962-10-17.missile-crisis`: the Rusk-Gromyko dinner moved to Oct. 18 (AAPD no. 408, 1761 n.7; DDF II no. 141); Rusk's memoir has Oct. 17.
+- Scheyven's report of Khrushchev's remarks (AAPD nos. 385 n.4, 398 n.4): its day is in Dok. 370 or 373, which this run did not read.

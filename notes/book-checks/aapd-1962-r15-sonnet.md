@@ -31,13 +31,11 @@ Units already told by the calendar or by another entry of the patch are cited or
 | 1662–63 n.23 (end of no. 384), 1670 (no. 387), 1731 (no. 401) | | other documents on shared pages | outside the brief (C10) |
 | 1629 n.1 and the other head notes | Oct. 1962 to Jan. 1963 | routing marks ("Hat ... vorgelegen", paraphes, drafter lines); a mark with words of its own is told | C10, covering papers |
 | 1630 n.6, 1635–36 nn.4, 14, 1666–69 nn.5–23, 1722–26 nn. | | underlinings, strikings and handwritten word changes in the documents | C10, covering papers |
-| 1635 n.7 | June 3–4, 1961 | Vienna meeting, a pointer | already entered |
-| 1668 n.20 | Feb. 1, 1962 | Thompson's access-authority summary, a pointer to Dok. 56 | already entered |
 | 1694 n.6 | May 4, 1949 | Jessup–Malik agreement | outside the span (C3) |
 | 1703 n.10 | Sept. 6, 1951 | East German road toll ordinance | outside the span (C3) |
-| 1707 n.15 | Nov. 18 and 25, 1962 | French election dates, a pointer | already entered |
-| 1716 n.18 | Oct. 11, 1962 | Trade Expansion Act, a pointer | already entered |
 | 1754 n.17 | May 23, 1949 | Basic Law, Art. 10 | outside the span (C3) |
+
+At the merge (Dec. 24, 2026) the rows for pp. 1635 n.7, 1668 n.20, 1707 n.15 and 1716 n.18, passed over as already entered, were taken out: the standing entries now cite the pages, as they do p. 1635 n.6.
 
 ## Leads
 
