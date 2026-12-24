@@ -3970,3 +3970,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Mar. 5, 2: the Iraqi writer 艾明·阿瓦尔 in *al-Nida'* (`cal.1960-02-15.iraq-2`).
 ### National
 - Mar. 5, 4: whether the Berkeley announcement of Jan. 2 (Reynolds, the Richardton meteorite) is of 1960 (`cal.1960-01-02.space`).
+
+## *Cankao xiaoxi*, Mar. 8, 1960 (patch `2026-12-23-ckxx-1960-03-07-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources to read
+
+- The originals the paper digests, each a primary witness of its entry, none read: the Sunday Times, Mar. 6 (Fergusson's interview with Nehru); the Canadian Tribune, Mar. 7 (Gordon); the Daily Telegraph, Feb. 25; the New York Herald Tribune and the Scotsman, about Mar. 3 to 5 (Qassim); Newsweek, Feb. 15 (Montgomery); Al-Ahram, Jan. 30; Komunist, Feb. 25 and Mar. 3; Borba, Jan. 19; Politika, Feb. 5; Volksstimme, Jan. 26; Zhen Bao, Feb. 23; the Sunday Times, Feb. 21 (Hughes).
+- The People's Daily of about Mar. 4 (the article on United States China policy) and of Mar. 6 (the editorial on Khrushchev's tour).
+
+### Matters to check
+
+- The English titles of Boyd-Orr and Townsend's book, Montgomery's book and the Tibet Society booklets; the Spanish title of Magnien's book.
