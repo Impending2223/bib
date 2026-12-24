@@ -4385,3 +4385,40 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 - National: whether the four powers' ambassadors saw Eshkol on Oct. 11 (`cal.1966-10-11.israel-3`).
 
+
+## FRUS documents of Oct. 18-22, 1966 (frus-1966-10-5, Dec. 23, 2026)
+
+### Sources not reached
+- The Central Files telegrams and airgrams, SNIE 40/50-66, the Kissinger-Davidson paper and Kent's covering memorandum behind "To check:" in this run's entries (`notes/book-checks/frus-1966-10-5-sonnet.md`).
+- Willy Brandt, *My Life in Politics*, 159-161: the Abrasimov meetings (`cal.1966-10-12.west-germany`).
+- Sullivan's answer to State 6070 on the barrier; whether `cal.1966-10.vietnam-barrier` is it (`cal.1966-10-21.vietnam-barrier`).
+- McCloy's report, telegram 4832 from Bonn (`cal.1966-10-20.europe-and-the-alliance`).
+
+### Days, places and names to find
+- "General Tri", Minister of Information and Chieu Hoi, taken as Nguyễn Bảo Trị (`cal.1966-10-19.vietnam-saigon`).
+- Given names of General Bond at Udorn, Kristianson and Reuter; the Lao General La, who has no register row (`cal.1966-10-21.laos`).
+- "Bounphone" (FRUS XXVIII, docs. 262, 266) and "Bounpone" (doc. 264): whether Boupone Makthepharak (`cal.1966-10-21.laos`).
+- The Romanian ambassador in Rome and the Italian official of Oct. 20 (`cal.1966-10-20.vietnam-diplomacy`).
+
+## FRUS documents of Oct. 14-17, 1966 (frus-1966-10-4, Dec. 23, 2026)
+
+### Sources not reached
+- NIE 30-1-66 (FRUS XXI, doc. 77), IRG/NEA 66-34 and its State paper on South Arabia (`cal.1966-10-05.middle-east-south-arabia`).
+- Memorandum of the Negotiations Committee meeting, Oct. 14, Central Files, POL 7 PHIL (`cal.1966-10-14.vietnam-diplomacy`).
+- Rusk's proposed memorandum to the President on the nonproliferation treaty, and Rostow's of Oct. 18, NSF Rostow Files (`cal.1966-10-18.testing-npt-2`).
+- Recordings of Johnson with McNamara and Rusk, Oct. 16, Tape F66.29, Johnson Library (`cal.1966-10-16.testing-npt`).
+- McNaughton's views on Thai military policy, not attached and not found (`cal.1966-10-17.thailand`).
+
+## FRUS documents of Oct. 23-31, 1966 (frus-1966-10-6, Dec. 23, 2026)
+
+### Records to read
+- McNaughton's memorandum of Oct. 26 (FRUS 1964-68, IV, doc. 284): the volume prints it without its paragraph on Thailand. Warnke Papers, McNaughton Files, VNS 2. cal.1966-10-23.vietnam-air-war.
+
+### Sources not reached
+- cal.1966-10-26.thailand-3: the day and substance of Pote Sarasin's National Press Club remarks in Washington. The press.
+- cal.1966-10-27.middle-east-iran-oil-3: the Shah's speech of Oct. 26. Tehran press.
+
+### Days, places and names to find
+- cal.1966-10-25.europe-and-the-alliance: the day of Rusk's meeting with Couve de Murville. RG 59, Central Files 1964-66, NATO 17-1.
+- cal.1966-10-24.intelligence-2: which Reynolds and Roosevelt chaired committees of the Intelligence Board.
+- cal.1966-10-31.israel-2: the day of Israel's complaint to the Security Council (17 days before Oct. 31). U.N. documents.

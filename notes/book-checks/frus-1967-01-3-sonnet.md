@@ -15,12 +15,12 @@ The calendar made no earlier cite to these documents.
 The list was made from the headnotes and footnotes of the 24 documents, unit by unit.
 
 - V-XXXIV, the editors' bare cross-references to other documents and volumes (C10: no act or fact of their own; taken as leads below).
-- XI, 173; IX, 133; XXXIII, 113: matter the editors omitted from the printed text (no copy of it in this volume; a page not yet read).
 
 ## Leads
 
 ### FRUS documents of Jan. 14-18, 1967
 
+- XI, 173; IX, 133; XXXIII, 113: matter the editors omitted from the printed text (no copy of it in this volume; a page not yet read).
 - FRUS 1964-68, XXI, doc. 284 (the Jidda telegram that 285 answers); XVIII, doc. 378 (Rusk with Kamel).
 - FRUS 1964-68, V, doc. 8 (the Jan. 10 message); IV, docs. 351 and 355 (cited by V, doc. 17).
 - FRUS 1964-68, IX, docs. 181 and 192 (East-West trade); XIV, doc. 194 (Hoover and the Consular Convention).
@@ -32,4 +32,8 @@ The list was made from the headnotes and footnotes of the 24 documents, unit by 
 
 ## People rows added (sources/people.yaml)
 
-francis-lambert, geba, harold-v-hendrix, john-adams (apart from the other John Adamses), warren-wooster.
+francis-lambert, geba, harold-v-hendrix, john-adams (the merger: the same man as john-j-adams; the row is to come out), warren-wooster.
+
+## Merger
+
+Folded into entries of earlier lists, as words, cites and checks: the reader's adds cal.1966-12-02.defense-abm-3 (into cal.1966-12-02.defense-abm), cal.1966.defense (into cal.1966-01-24.economy and cal.1966.defense-abm), cal.1967-01-25.defense-2 (into cal.1967-01-25.defense), cal.1966-10.transition-and-staff-4 (into cal.1966-10.transition-and-staff-2).

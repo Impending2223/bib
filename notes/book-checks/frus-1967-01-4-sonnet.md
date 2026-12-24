@@ -10,7 +10,9 @@ No calendar entry cited any of the 27 documents before this patch, so there was 
 
 ## Patch
 
-`inbox/2026-12-23-frus-1967-01-4-sonnet.yaml`: one thread (latin-america-nicaragua); 124 new entries; 30 other operations. New witnesses in `inbox/witnesses/2026-12-23-frus-1967-01-4-sonnet.yaml`; ten rows in `sources/people.yaml`.
+`inbox/2026-12-23-frus-1967-01-4-sonnet.yaml`: one thread (latin-america-nicaragua); 123 new entries; 32 other operations. New witnesses in `inbox/witnesses/2026-12-23-frus-1967-01-4-sonnet.yaml`; ten rows in `sources/people.yaml`.
+
+Merger (Dec. 23, 2026): the Nov. 22, 1966 Korean-troops entry folded into cal.1966-11-22.japan-and-korea-korean-troops-3 (frus-1966-11-4) as a primary cite; `follows:` added to cal.1966-12-21.tunisia.
 
 ## Passed over
 

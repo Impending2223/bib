@@ -136,3 +136,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-09 | (American reporter, not named) | interview with Chiang Ching-kuo | now is the time to return to the mainland | FRUS 1964-68, XXX, doc. 186 (not read) | frus-1966-09-4
 1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
 1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
+1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6

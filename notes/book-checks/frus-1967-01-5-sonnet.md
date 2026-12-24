@@ -10,6 +10,10 @@ None: no document of the list was cited in the calendar.
 
 cal.1966-10-25.china-leadership and -5, cal.1966-12-27.china-leadership-4, cal.1967-01-04.china-leadership-2 and -9 (the CIA report of Jan. 19 in XXX 232), cal.1963-03-27.africa (Rusk's words at the station, as Laraki recalls them); primary cites from XXX 232 on four China entries. New thread: cal.thread.latin-america-nicaragua-2.
 
+## Merger
+
+Folded into the telling of list 1967-01-4: the memorandum of Mar. 8, 1965 (cal.1965-03-08.vietnam-commitments), Meeker's of Jan. 20 (cal.1967-01-20.vietnam-commitments), the Managua events of Jan. 22 (cal.1967-01-22.latin-america-nicaragua-3) and the agreement of Jan. 23 (-4; the evening exit stands alone). The Czech arms' arrival and Greek steps (cal.1966-12-13.cyprus, cal.1967-01-18.cyprus) taken out of cal.1967-01-24.cyprus; cyprus-3 split (-4).
+
 ## Check from the page
 
 All 21 documents printed again, footnotes too, beside their lines, and the lines mended.

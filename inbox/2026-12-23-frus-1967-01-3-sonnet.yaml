@@ -20,7 +20,7 @@ ops:
       time: 1967-01-13T00:30Z
       time_zone: America/New_York
       c: 'Cabinet Room, 7:30 p.m., Johnson with Freeman, Katzenbach, Walt Rostow, Eugene Rostow, Gaud, Macomber and Wriggins on Indian food. Agreed, by Rostow''s understanding: George Woods''s India consortium to take on food aid; plan on 10 million tons of Indian imports in calendar 1967, the U.S. perhaps 6 million (amounts already allocated included), no commitment before Congress reviews; press hard for 50-50 sharing by May or June, though perhaps not on a regular basis.'
-      n: 'Rostow''s memorandum, Jan. 14, to Freeman, Katzenbach and Gaud, [FRUS 1964–68, XXV, doc. 412](https://history.state.gov/historicaldocuments/frus1964-68v25/d412) (n.1: sent under a Jan. 13 cover memorandum; by the Daily Diary the meeting at 7:30 p.m. in the Cabinet Room with those named). Made public: FRUS 1964–68, XXV (2000). Names: Johnson, Freeman, Katzenbach, Walt Rostow, Eugene Rostow, Gaud, Macomber, Wriggins, George Woods.'
+      n: 'Rostow''s memorandum, Jan. 14, to Freeman, Katzenbach and Gaud, [FRUS 1964–68, XXV, doc. 412](https://history.state.gov/historicaldocuments/frus1964-68v25/d412) (n.1: sent under a Jan. 13 cover memorandum; by the Daily Diary the meeting at 7:30 p.m. in the Cabinet Room with those named). Made public: FRUS 1964–68, XXV (2000). Names: Johnson, Freeman, Katzenbach, Walt Rostow, Eugene Rostow, Gaud, Macomber, Wriggins, George Woods. Check: the memorandum is dated Jan. 14, its cover Jan. 13, and it calls the meeting "last evening''s."'
       tags:
       - name:johnson-lyndon-b
       - name:freeman-orville-l
@@ -37,7 +37,7 @@ ops:
       when: Jan. 12
       date: '1967-01-12'
       thread: india-and-china-food
-      also: &id001
+      also:
       - foreign-aid
       - farm
       - india
@@ -51,7 +51,10 @@ ops:
       when: Jan. 12
       date: '1967-01-12'
       thread: india-and-china-food
-      also: *id001
+      also:
+      - foreign-aid
+      - farm
+      - india
       place: washington
       part_of: cal.1967-01-12.india-and-china-food-4
       c: Katzenbach and Freeman to sound leaders and Ford, Mahon, Rooney, Russell and Ellender again. Jan. 13, Rostow asks Katzenbach, Freeman, Eugene Rostow and Gaud to tell Wriggins whether it is their understanding too, and welcomes suggestions.
@@ -68,8 +71,6 @@ ops:
       - name:rostow-eugene
       - name:gaud-william-s
       - name:wriggins-w-howard
-      follows:
-      - cal.1967-01-12.india-and-china-food-5
 - add:
     entry:
       id: cal.1967-01-14.india-and-china-food
@@ -111,7 +112,7 @@ ops:
       when: Jan. 14
       date: '1967-01-14'
       thread: india-and-china-food
-      also: &id002
+      also:
       - foreign-aid
       - farm
       - india
@@ -119,22 +120,22 @@ ops:
       place: washington
       part_of: cal.1967-01-14.india-and-china-food
       c: 'The instructions, on sharing: from the second half of 1967 the U.S. to give no more than half of India''s concessional food aid, others matching it in food, fertilizer or cash, over their consortium pledges and IDA, the other aid shares not to change. Second aim: the most added aid possible, estimated, and how soon a full 50-50 split can come.'
-      n: '[FRUS 1964–68, XXV, doc. 414](https://history.state.gov/historicaldocuments/frus1964-68v25/d414) (V to IX; n.4, Johnson underlined "might" and changed the text to "5 or 6 million tons" from 6 million). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-01-14.india-and-china-food]].'
-      follows:
-      - cal.1967-01-14.india-and-china-food-2
+      n: '[FRUS 1964–68, XXV, doc. 414](https://history.state.gov/historicaldocuments/frus1964-68v25/d414) (V). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-01-14.india-and-china-food]].'
 - add:
     entry:
       id: cal.1967-01-14.india-and-china-food-4
       when: Jan. 14
       date: '1967-01-14'
       thread: india-and-china-food
-      also: *id002
+      also:
+      - foreign-aid
+      - farm
+      - india
+      - west-germany
       place: washington
       part_of: cal.1967-01-14.india-and-china-food
       c: India now estimates 10 million tons for 1967; the U.S. might, with Congress, give 5 or 6 million, 1.6 million already approved, planning figures only, provided others do their fair share, without commitment if that helps bargaining. Report from each capital; final advice for a message about Jan. 23; offset instructions for Bonn to follow; no early publicity, a U.S. statement soon after his return.
-      n: '[FRUS 1964–68, XXV, doc. 414](https://history.state.gov/historicaldocuments/frus1964-68v25/d414) (V to IX; n.4, Johnson underlined "might" and changed the text to "5 or 6 million tons" from 6 million). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-01-14.india-and-china-food-3]].'
-      follows:
-      - cal.1967-01-14.india-and-china-food-3
+      n: '[FRUS 1964–68, XXV, doc. 414](https://history.state.gov/historicaldocuments/frus1964-68v25/d414) (VI to IX; n.4, Johnson underlined "might" and changed the text to "5 or 6 million tons" from 6 million). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-01-14.india-and-china-food-3]].'
 - add:
     entry:
       id: cal.1967-01-14.space
@@ -164,7 +165,7 @@ ops:
       place: bonn
       follows:
       - cal.1967-01-13.france
-      c: 'Kiesinger, first day back, asks McGhee in: the first government he reports to on de Gaulle (Jan. 13–14). To revive the treaty without "twilight" uncertainty. De Gaulle respects the U.S., but it is so powerful it cannot help "dominating"; France will not submit, keeping ties and alliance and an independent policy; Germany too "obedient," "even Adenauer." Kiesinger: the U.S. has its own interests; Germany will keep NATO integrated and U.S. troops, though Europe must do more to mold its fate. De Gaulle admits the difference ("for the time being," Kiesinger tells McGhee); the treaty need not suffer.'
+      c: 'Kiesinger, first day back, asks McGhee in: the first government he reports to on de Gaulle (Jan. 13–14). To revive the treaty without "twilight" uncertainty. De Gaulle respects the U.S., but it is so powerful it cannot help "dominating"; France will not submit even to a "friendly" domination, keeping ties and alliance and an independent policy; Germany too "obedient," "even Adenauer." De Gaulle admits Germany''s position differs ("for the time being," Kiesinger tells McGhee, de Gaulle expecting it to come round); both hold the treaty need not suffer.'
       n: 'McGhee to State, [FRUS 1964–68, XV, doc. 195](https://history.state.gov/historicaldocuments/frus1964-68v15/d195) (repeated to Paris, London and Moscow; passed to the White House and USIA; telegram 8250 from Bonn, Jan. 17, on other matters, not printed). Made public: FRUS 1964–68, XV (1999). The order: after [[cal.1967-01-13.france]], the meeting reported ("Jan 13–14"). Names: Kiesinger, McGhee, de Gaulle, Adenauer.'
       tags:
       - name:kiesinger-kurt-georg
@@ -191,8 +192,6 @@ ops:
       - name:mcghee-george-c
       - name:de-gaulle-charles
       - name:wilson-harold
-      follows:
-      - cal.1967-01-16.west-germany-5
 - add:
     entry:
       id: cal.1967-01-16.west-germany-3
@@ -392,8 +391,6 @@ ops:
       n: '[FRUS 1964–68, XVIII, doc. 380](https://history.state.gov/historicaldocuments/frus1964-68v18/d380) (n.5: the text in telegram 3582 from USUN, Jan. 15). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1967-01-16.israel]]. Names: U Thant.'
       tags:
       - name:u-thant
-      follows:
-      - cal.1967-01-15.israel
 - add:
     entry:
       id: cal.1967-01-17.israel
@@ -488,7 +485,7 @@ ops:
       when: Jan. 16
       date: '1967-01-16'
       thread: saudi-arabia
-      also: &id003
+      also:
       - middle-east-yemen
       - middle-east-south-arabia
       - soviet-union
@@ -504,7 +501,10 @@ ops:
       when: Jan. 16
       date: '1967-01-16'
       thread: saudi-arabia
-      also: *id003
+      also:
+      - middle-east-yemen
+      - middle-east-south-arabia
+      - soviet-union
       place: washington
       part_of: cal.1967-01-16.saudi-arabia
       c: Soviet and Chinese imperialism concern the U.S. as much as the Saudis; Communism's appeal is countered by work for development, economic, social and political, which regional quarrels, Yemen among them, hold back. It deals with Republican Yemen to keep a Western presence against Communists first brought in under the royalists at then-Prince Badr's behest. The June talks, Pharaoun among the Saudis, showed U.S. concern for South Arabia; it hopes the powers welcome its freedom from foreign control and help it stay viable. Mali aid apart.
@@ -513,15 +513,13 @@ ops:
       - name:al-badr-mohammed
       - name:pharaon-rashad
       - ok:name-untagged
-      follows:
-      - cal.1967-01-16.saudi-arabia-2
 - add:
     entry:
       id: cal.1967-01-16.india-and-china-food
       when: Jan. 16
       date: '1967-01-16'
       thread: india-and-china-food
-      also: &id004
+      also:
       - foreign-aid
       - farm
       - india
@@ -541,7 +539,10 @@ ops:
       when: Jan. 16
       date: '1967-01-16'
       thread: india-and-china-food
-      also: *id004
+      also:
+      - foreign-aid
+      - farm
+      - india
       place: washington
       time_zone: America/New_York
       c: 'Johnson to Gandhi: India is to be an example of what a determined people can do and to dramatize the problem''s depth, and to press its case in other capitals, with U.S. support, on its own responsibility; India cannot solve it alone, joint effort needed to avert "a human tragedy"; deeply concerned aid come in time and enough; the problem the international community''s. Eugene Rostow to arrive in New Delhi as his personal representative. He hopes 1967 brings progress. The U.S. does not mean to release the letter and assumes India will not.'
@@ -610,8 +611,6 @@ ops:
       when: Jan. 17
       date: '1967-01-17'
       thread: vietnam-sunflower
-      also: &id005
-      - vietnam
       place: washington
       part_of: cal.1967-01-17.vietnam-sunflower-3
       c: 'Rostow''s terms to propose in secret: principles of a settlement; de-escalation on both sides, A–B if Hanoi wishes, once principles are agreed and announced; principles both would urge on their South Vietnamese for peace in the South; the Geneva Accords of 1954 and 1962 restored. Speed for secrecy and the Tet stand-down, perhaps agreed principles and a mutual stand-down in two weeks.'
@@ -624,7 +623,6 @@ ops:
       when: Jan. 17
       date: '1967-01-17'
       thread: vietnam-sunflower
-      also: *id005
       place: washington
       part_of: cal.1967-01-17.vietnam-sunflower-3
       c: 'Rostow reacts strongly: an opportunity not to miss; when an insight opens up, back your play. Hanoi may want swift negotiation and announced principles. It could be fun and games: keep to principles, not sell out South Vietnam''s constitutional process; the chance owed to Johnson''s decisions, the State of the Union among them, and the men in the field.'
@@ -632,8 +630,6 @@ ops:
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
-      follows:
-      - cal.1967-01-17.vietnam-sunflower-4
 - add:
     entry:
       id: cal.1967-01-16.vietnam-diplomacy-2
@@ -686,7 +682,7 @@ ops:
       - trade
       place: nyc
       c: 'The General Assembly unanimously gives the U.N. Industrial Development Organization, set up in 1965, its charter, the United States having played a leading part and gained most of its aims: an autonomous body to speed developing countries'' industry, its administration from the U.N. budget, operations from voluntary contributions and the U.N. Development Program; the U.S. hopes the latter the main source and would give through it.'
-      n: '[G.A. Res. 2152 (XXI)](https://undocs.org/A/RES/2152(XXI)) (Nov. 17, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.3).'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.3). To check: [G.A. Res. 2152 (XXI)](https://undocs.org/A/RES/2152(XXI)) (Nov. 17, 1966) (cited by FRUS 1964–68, IX, doc. 133, n.3).'
 - add:
     entry:
       id: cal.1966-11-25.united-nations
@@ -698,7 +694,7 @@ ops:
       - oil
       place: nyc
       c: The General Assembly adopts, 104–0, a resolution of developing and Bloc states on permanent sovereignty over natural resources; the U.S. abstains, among six, having toned it down in committee but failed on a passage giving a "right" to a greater share in the running and profits of foreign-financed firms, readable as barring diplomatic support for investors; it sought four alternatives in vain, unwilling to accept so blatant an anti-foreign bias.
-      n: '[G.A. Res. 2158 (XXI)](https://undocs.org/A/RES/2158(XXI)) (Nov. 25, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.6).'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.6). To check: [G.A. Res. 2158 (XXI)](https://undocs.org/A/RES/2158(XXI)) (Nov. 25, 1966) (cited by FRUS 1964–68, IX, doc. 133, n.6).'
 - add:
     entry:
       id: cal.1966-12-06.united-nations
@@ -709,7 +705,7 @@ ops:
       - law-of-the-sea
       place: nyc
       c: On U.S. initiative the General Assembly asks the Secretary-General for a comprehensive survey of marine science and resources, mineral and living, to propose wider international cooperation and better marine education, with a small expert group to help; a second resolution on non-fishery resource technology may be combined with it.
-      n: '[G.A. Res. 2172 (XXI)](https://undocs.org/A/RES/2172(XXI)) (Dec. 6, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.7; n.9, Res. 2173).'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.7; n.9, Res. 2173). To check: [G.A. Res. 2172 (XXI)](https://undocs.org/A/RES/2172(XXI)) (Dec. 6, 1966) (cited by FRUS 1964–68, IX, doc. 133, n.7; n.9, Res. 2173).'
 - add:
     entry:
       id: cal.1966-12-13.united-nations
@@ -720,7 +716,7 @@ ops:
       - foreign-aid
       place: nyc
       c: Over U.S. objection the General Assembly votes, 76–19 with 14 abstentions, a U.N. Capital Development Fund for grants and loans to developing states, operations from an annual pledging conference, administration from the regular budget ($335,000 in 1968, the Secretariat estimates). The U.S. and most Western developed states and Japan against, the Bloc and a few others abstaining; a bid to require two-thirds for the budget charge fails; no World Bank weighted voting. The U.S. and other big donors say they will give nothing. The U.S. held to its old objection to a fund beside the IBRD, IDA and regional banks, and to its charge on the budget.
-      n: '[G.A. Res. 2186 (XXI)](https://undocs.org/A/RES/2186(XXI)) (Dec. 13, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.2), which calls the likely result an expensive empty shell.'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.2), which calls the likely result an expensive empty shell. To check: [G.A. Res. 2186 (XXI)](https://undocs.org/A/RES/2186(XXI)) (Dec. 13, 1966) (cited by FRUS 1964–68, IX, doc. 133, n.2).'
 - add:
     entry:
       id: cal.1966-12-17.united-nations-3
@@ -732,7 +728,7 @@ ops:
       - foreign-aid
       place: nyc
       c: The General Assembly unanimously sets the second UNCTAD for Feb. 1 to Mar. 25, 1968, at New Delhi, on a few fundamental subjects for practical results; presses members to carry out UNCTAD's recommendations; on cocoa deplores the breakdown of the talks and singles out consuming states for the greater effort, the U.S. abstaining alone; asks UNCTAD's Secretary-General to consult the IMF on monetary reform, developing states wishing to share to be represented, and to report to the Trade and Development Board's fifth session.
-      n: '[G.A. Res. 2206 (XXI)](https://undocs.org/A/RES/2206(XXI)) (Dec. 17, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (nn.5, 11, 12; Res. 2209, 2210).'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (nn.5, 11, 12; Res. 2209, 2210). To check: [G.A. Res. 2206 (XXI)](https://undocs.org/A/RES/2206(XXI)) (Dec. 17, 1966) (cited by FRUS 1964–68, IX, doc. 133, nn.5, 11, 12; Res. 2209, 2210).'
 - add:
     entry:
       id: cal.1966-12-17.united-nations-4
@@ -744,7 +740,7 @@ ops:
       - foreign-aid
       place: nyc
       c: The General Assembly sets up a U.N. Commission on International Trade Law, asks ECOSOC and other bodies to help strengthen population training and research, and chooses Vienna for UNIDO's seat, the U.S.'s third choice after New York and Geneva, which were never in contention, and against Paris. Abdel-Rahman is named UNIDO's Executive Director and the U.S. elected to its 45-member board (days not given).
-      n: '[G.A. Res. 2212 (XXI)](https://undocs.org/A/RES/2212(XXI)) (Dec. 17, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.4; n.13, Res. 2205; n.15, Res. 2211). Names: Abdel-Rahman. Check: the day of the appointment and the election.'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.4; n.13, Res. 2205; n.15, Res. 2211). To check: [G.A. Res. 2212 (XXI)](https://undocs.org/A/RES/2212(XXI)) (Dec. 17, 1966) (cited by FRUS 1964–68, IX, doc. 133, n.4; n.13, Res. 2205; n.15, Res. 2211). Names: Abdel-Rahman. Check: the day of the appointment and the election.'
       tags:
       - name:abdel-rahman-ibrahim-h
 - add:
@@ -757,7 +753,7 @@ ops:
       - foreign-aid
       place: nyc
       c: The General Assembly asks the Commission for Social Development for a draft Declaration on Social Development and the Secretary-General for a preliminary framework of an international development strategy for the 1970s. Dec. 20, the 21st session ends.
-      n: '[G.A. Res. 2215 (XXI)](https://undocs.org/A/RES/2215(XXI)) (Dec. 19, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.14; n.16, Res. 2218).'
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.14; n.16, Res. 2218). To check: [G.A. Res. 2215 (XXI)](https://undocs.org/A/RES/2215(XXI)) (Dec. 19, 1966) (cited by FRUS 1964–68, IX, doc. 133, n.14; n.16, Res. 2218).'
 - add:
     entry:
       id: cal.1967-01-17.united-nations
@@ -766,7 +762,7 @@ ops:
       thread: united-nations
       also:
       - law-of-the-sea
-      place: washington
+      place: nyc
       c: The U.S. Mission has proposed eminent experts to the Secretary-General for the marine survey, several named, and Warren Wooster, the American oceanographer (Scripps), as its principal Secretariat professional for 1967–68. The new National Council on Marine Resources and Engineering Development leads a U.S. survey of the subject.
       n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26). Made public: FRUS 1964–68, IX (1997). See [[cal.1966-12-06.united-nations]] and [[cal.1966-06-17.law-of-the-sea]]. Names: Wooster. Check: the day of the proposal.'
       tags:
@@ -781,7 +777,7 @@ ops:
       - law-of-the-sea
       place: nyc
       c: ECOSOC, at its 40th session, asks the Secretary-General to survey technological know-how for developing resources other than fisheries.
-      n: ECOSOC Res. 1113 (XL) (Mar. 7, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.8). See [[cal.1967-01-17.united-nations]].
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.8). To check: ECOSOC Res. 1113 (XL) (Mar. 7, 1966) (cited by FRUS 1964–68, IX, doc. 133 n.8). See [[cal.1967-01-17.united-nations]].'
 - add:
     entry:
       id: cal.1966-06-17.law-of-the-sea
@@ -790,7 +786,7 @@ ops:
       thread: law-of-the-sea
       place: washington
       c: The Marine Resources and Engineering Development Act approved, P.L. 89-454, setting up a National Council on Marine Resources and Engineering Development.
-      n: P.L. 89-454, 80 Stat. 203 (June 17, 1966). [FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.10). See [[cal.1967-01-17.united-nations]].
+      n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26) (n.10). To check: P.L. 89-454, 80 Stat. 203 (June 17, 1966) (cited by FRUS 1964–68, IX, doc. 133 n.10). See [[cal.1967-01-17.united-nations]].'
 - add:
     entry:
       id: cal.1965.united-nations-7
@@ -847,47 +843,6 @@ ops:
       n: '[FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173). Made public: FRUS 1964–68, XI (1997). See [[cal.1967-01-17.defense-abm]]. Names: McNamara.'
       tags:
       - name:mcnamara-robert-s
-      follows:
-      - cal.1967-01-17.defense-abm-2
-- add:
-    entry:
-      id: cal.1966-12-02.defense-abm-3
-      when: Dec. 2
-      date: '1966-12-02'
-      thread: defense-abm
-      also:
-      - soviet-union
-      place: washington
-      c: The Joint Chiefs, JCSM-742-66, reaffirm their recommendation that deployment of Nike-X be decided now, operational first in fiscal 1972, with area defense of the continental United States and local defense of 25 cities against a "low" Soviet threat.
-      n: 'Cited in McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (n.4). To check: JCSM-742-66, Dec. 2, 1966 (cited by FRUS 1964–68, XI, doc. 173 n.4). Made public: FRUS 1964–68, XI (1997). See [[cal.1966-12-06.defense]].'
-- add:
-    entry:
-      id: cal.1966.defense
-      when: '1966'
-      date: '1966'
-      thread: defense
-      also:
-      - soviet-union
-      - congress
-      c: 'By McNamara''s account, as a hedge against a higher-than-expected Soviet threat the fiscal 1967 budget proposed, and Congress supported: Poseidon sped, with area penetration aids, to be operational perhaps in summer 1970; Minuteman III with three MK-12 independently aimed warheads; the MK-17 for Minuteman II, a better kill against 300 psi targets; all Minuteman I replaced by fiscal 1972; engineering of new penetration aids for all Minuteman and a terminal package for Minuteman III. Congress also, first since 1959, funded preparation of an ABM system.'
-      n: '[FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (n.5; the body, on the appropriation). Made public: FRUS 1964–68, XI (1997). Names: McNamara. Check: the days of the budget''s submission and the acts; the MK-17 figures, not declassified.'
-      tags:
-      - name:mcnamara-robert-s
-      - ok:fields-at
-- add:
-    entry:
-      id: cal.1967-01-25.defense-2
-      when: Jan. 25
-      date: '1967-01-25'
-      thread: defense
-      also:
-      - defense-abm
-      - congress
-      place: washington
-      c: McNamara's Military Posture Statement to the Senate Armed Services Committee and the Appropriations Committee's Defense Subcommittee; among it, what "Assured Destruction" means.
-      n: '[FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (n.6, naming the statement and an extract). To check: the extract in *Documents on Disarmament, 1967*, 5–24 (cited by FRUS 1964–68, XI, doc. 173 n.6). Names: McNamara.'
-      tags:
-      - name:mcnamara-robert-s
 - add:
     entry:
       id: cal.1967-01-14.egypt
@@ -899,11 +854,10 @@ ops:
       - soviet-union
       place: washington
       c: 'By Saunders''s account, Walt Rostow to Ambassador Kamel: stop calling Cairo''s acceptance of Soviet wheat a threat to the United States; it is a threat to the UAR. Kamel proposes a mission to Cairo like Edward Mason''s.'
-      n: 'Saunders''s memorandum of conversation, Jan. 17, [FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381) ("Saturday"; n.3: a brief memorandum of the Rostow meeting in the Johnson Library). Made public: FRUS 1964–68, XVIII (2000). To check: memorandum, Kamel with Rostow, Jan. 14, Country File, UAR, Vol. V (cited by FRUS 1964–68, XVIII, doc. 381 n.3). Names: Walt Rostow, Kamel, Mason.'
+      n: 'Saunders''s memorandum of conversation, Jan. 17, [FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381) ("Saturday"; n.3: a brief memorandum of the Rostow meeting in the Johnson Library). Made public: FRUS 1964–68, XVIII (2000). To check: memorandum, Kamel with Rostow, Jan. 14, Country File, UAR, Vol. V (cited by FRUS 1964–68, XVIII, doc. 381 n.3). Names: Walt Rostow, Kamel.'
       tags:
       - name:rostow-walt-w
       - name:kamel-mustafa
-      - name:mason-edward-s
       - ok:name-untagged
 - add:
     entry:
@@ -942,13 +896,13 @@ ops:
       - israel
       place: washington
       part_of: cal.1967-01-17.egypt
-      c: 'Kamel again proposes a Mason-type mission, sure he could sell new food aid to Nasser; Saunders: useful if the UAR adopts more pragmatic economics. Delay is not political but the world food problem, newly reviewed. Kamel says he cabled Nasser Jan. 16 to restrain Syria, the UAR responsible on Israel, Saunders agreeing it has been better than some neighbors; Saunders fears another Israeli strike, especially after another death, and asks Cairo to do all it can. He leaves two USDA books; Kamel, composed but more emphatic than ever, repeats "within 10 days."'
-      n: '[FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1967-01-17.egypt]]. Names: Kamel, Saunders, Mason, Nasser.'
+      c: 'Kamel again proposes a Mason-type mission, sure he could sell new food aid to Nasser; Saunders: useful if the UAR adopts more pragmatic economics. Delay is not political but the world food problem, newly reviewed. Kamel says he cabled Nasser Jan. 16 to restrain Syria, the UAR responsible on Israel, Saunders agreeing it has been better than some neighbors; Saunders fears another Israeli strike, especially after another death, and asks Cairo to do all it can. Saunders leaves him two USDA books; Kamel, composed but more emphatic than ever, repeats "within 10 days."'
+      n: '[FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1967-01-17.egypt]]. Names: Kamel, Saunders, Nasser.'
       tags:
       - name:kamel-mustafa
       - name:saunders-harold-h
-      - name:mason-edward-s
       - name:nasser-gamal-abdel
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1962-03.egypt
@@ -959,7 +913,7 @@ ops:
       - foreign-aid
       place: cairo
       c: Economist Edward Mason visits the UAR.
-      n: '[FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381) (n.5). To check: the summary of Mason''s report, FRUS 1961–63, XVII, doc. 230 (cited by FRUS 1964–68, XVIII, doc. 381 n.5). See [[cal.1967-01-14.egypt]]. Names: Mason.'
+      n: '[FRUS 1964–68, XVIII, doc. 381](https://history.state.gov/historicaldocuments/frus1964-68v18/d381) (n.5). To check: the summary of Mason''s report, FRUS 1961–63, XVII, doc. 230 (cited by FRUS 1964–68, XVIII, doc. 381 n.5). See [[cal.1967-01-14.egypt]]. Names: Mason. Check: the place.'
       tags:
       - name:mason-edward-s
 - add:
@@ -983,8 +937,6 @@ ops:
       when: Jan. 17
       date: '1967-01-17'
       thread: latin-america
-      also: &id006
-      - latin-america-trip
       place: washington
       part_of: cal.1967-01-17.latin-america
       c: 'Bowdler''s remedies: the summit and trip above all; a trip by Lynda later in the year; taped interviews with well-known Latin newsmen, in the President''s office with a tour of the White House, perhaps for the First Lady too, Marks to arrange.'
@@ -999,7 +951,6 @@ ops:
       when: Jan. 17
       date: '1967-01-17'
       thread: latin-america
-      also: *id006
       place: washington
       part_of: cal.1967-01-17.latin-america
       c: Bowdler would also have an Alliance coordinator apart from the Assistant Secretary, a figure of prestige near the President, to travel, confer and enthuse the rank and file, the Assistant Secretary too busy, the Alliance's economics in good hands but needing a spiritual leader to mirror the President; the change in ARA the chance (Gordon leaving for the presidency of Johns Hopkins); Marks to have USIA weave in Johnson's image; AID and USIA directors gathered in Venezuela after the trip for a pep talk. Rostow tells Bowdler to talk it over with Marks, noted done Mar. 4.
@@ -1010,8 +961,6 @@ ops:
       - name:gordon-lincoln
       - name:marks-leonard-h
       - name:johnson-lyndon-b
-      follows:
-      - cal.1967-01-17.latin-america-2
 - add:
     entry:
       id: cal.1967-01-20.latin-america
@@ -1038,7 +987,6 @@ ops:
       thread: latin-america
       also:
       - transition-and-staff
-      - latin-america-colombia
       place: washington
       c: Johnson announces the nomination of Covey T. Oliver, Ambassador to Colombia, to be Assistant Secretary of State for Inter-American Affairs.
       n: '[FRUS 1964–68, XXXI, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v31/d43) (n.3). Names: Johnson, Oliver.'
@@ -1084,7 +1032,7 @@ ops:
       also:
       - foreign-aid
       place: washington
-      c: 'Mosher''s report on planning, programming and budgeting for foreign affairs: nothing lets all U.S. undertakings in a country or region be evaluated together; each budget runs a year and a half to two years as one agency''s extension; agency planning is rarely related; ambassadors are told to "take charge" but the system breeds parochial views. Developing countries with big aid programs have more unity, country-team and ambassadorial leadership, output concern and openness to program budgeting; Europe''s posts, and Mexico, are the developed kind.'
+      c: 'Mosher''s report on planning, programming and budgeting for foreign affairs: nothing lets all U.S. undertakings in a country or region be evaluated together; each budget runs a year and a half to two years as one agency''s extension; agency planning is rarely related; ambassadors are told to "take charge" but the system breeds parochial views.'
       n: 'Mosher, "Planning, Programming, and Budgeting for Foreign Affairs," [FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (no classification; Introduction and balance omitted). Made public: FRUS 1964–68, XXXIII (2004). Names: Mosher.'
       tags:
       - name:frederick-mosher
@@ -1102,8 +1050,6 @@ ops:
       n: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (III; Hitch Committee recommendation cited for the budget tie). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1967-01-17.transition-and-staff]]. Names: Mosher.'
       tags:
       - name:frederick-mosher
-      follows:
-      - cal.1967-01-17.transition-and-staff-5
 - add:
     entry:
       id: cal.1967-01-17.transition-and-staff-3
@@ -1111,18 +1057,15 @@ ops:
       date: '1967-01-17'
       thread: transition-and-staff
       also:
-      - transition-and-staff-nsc
       - foreign-aid
       place: washington
       part_of: cal.1967-01-17.transition-and-staff
-      c: 'Mosher on State: field distrust of headquarters is usual, but cynicism on management runs deeper; few credit NSAM 341, on paper momentous, and agencies expect State not to act on it; an Ambassador found Eisenhower''s and Kennedy''s letters changed nothing. Program budgeting from the top through the regional bureaus would give it muscle, not as an efficiency exercise. SIG and IRGs are advisory, chairmen deciding, meeting seldom; each chairman needs a small expert staff, country directors to negotiate; the Under Secretary has little time, the SIG idle since March 1966.'
+      c: 'Mosher on State: field distrust of headquarters is usual, but cynicism on management runs deeper; few credit NSAM 341, on paper momentous, and agencies expect State not to act on it; an Ambassador found Eisenhower''s and Kennedy''s letters changed nothing, most not agreeing, though most had read them narrowly. Program budgeting from the top through the regional bureaus would give it muscle, not as an efficiency exercise. SIG and IRGs are advisory, chairmen deciding, meeting seldom; each chairman needs a small expert staff, country directors to negotiate; the Under Secretary has little time, the SIG idle since March 1966.'
       n: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (IV; quoting the Herter Committee, 1962). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1967-01-17.transition-and-staff]], [[cal.1966-03-02.transition-and-staff]] and [[cal.1962.transition-and-staff]]. Names: Mosher, Eisenhower, Kennedy.'
       tags:
       - name:frederick-mosher
       - name:eisenhower-dwight-d
       - name:kennedy-john-f
-      follows:
-      - cal.1967-01-17.transition-and-staff-6
 - add:
     entry:
       id: cal.1967-01-17.transition-and-staff-4
@@ -1137,21 +1080,6 @@ ops:
       n: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (V; the balance omitted). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1967-01-17.transition-and-staff]]. Names: Mosher.'
       tags:
       - name:frederick-mosher
-      follows:
-      - cal.1967-01-17.transition-and-staff-3
-- add:
-    entry:
-      id: cal.1966-10.transition-and-staff-4
-      when: Oct.–Nov.
-      date: 1966-10
-      thread: transition-and-staff
-      also:
-      - foreign-aid
-      c: Mosher, a State consultant that summer and of the Hitch Committee, interviews at the U.S. missions in Germany, France, Britain, Guatemala, Brazil, Chile and Mexico with John Adams, and officials of State, Defense, Agriculture, AID, USIA, the Budget Bureau and the Peace Corps.
-      n: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (n.1, from the report''s introduction). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1967-01-17.transition-and-staff]]. Names: Mosher, John Adams. Check: whether the officials'' interviews fell in Oct.–Nov. too.'
-      tags:
-      - name:frederick-mosher
-      - name:john-adams
 - add:
     entry:
       id: cal.1967-01-19.transition-and-staff-2
@@ -1309,7 +1237,7 @@ ops:
       - czechoslovakia
       place: nyc
       c: U Thant reports that Cyprus has confirmed importing arms from Czechoslovakia for its police. Makarios later agrees to delay issuing them two months (day not given).
-      n: '[FRUS 1964–68, XVI, doc. 247](https://history.state.gov/historicaldocuments/frus1964-68v16/d247) (n.2). To check: U.N. Doc. S/7611/Add.1 (cited by FRUS 1964–68, XVI, doc. 247 n.2). Names: U Thant, Makarios.'
+      n: '[FRUS 1964–68, XVI, doc. 247](https://history.state.gov/historicaldocuments/frus1964-68v16/d247) (n.2). Made public: FRUS 1964–68, XVI (2000) (the delay). To check: U.N. Doc. S/7611/Add.1 (cited by FRUS 1964–68, XVI, doc. 247 n.2). Names: U Thant, Makarios.'
       tags:
       - name:u-thant
       - name:makarios-iii
@@ -1333,13 +1261,14 @@ ops:
       thread: somalia
       also:
       - ethiopia
+      - kenya
       place: washington
       c: 'Somali Ambassador Adan, dismayed at a press announcement of the Emperor''s coming visit, unwarned, asks its purpose; Mogadishu will read sinister motives before French Somaliland''s vote. A State officer: informal visits are not discussed until announced; Somalia did not tell of President Aden''s Moscow and Peking visits; faults lie on all sides, but its irredentism and guerrillas, provocative and dangerous, drive neighbors to the U.S. and undercut calming Ethiopia and Kenya; a modus vivendi must be sought; arms spending in poor states hurts development; Abdirazak told Palmer there could be no peace until Somalis were reunited.'
       n: 'State to Mogadishu, Jan. 18, 6:49 p.m., [FRUS 1964–68, XXIV, doc. 324](https://history.state.gov/historicaldocuments/frus1964-68v24/d324) (repeated to Addis Ababa and Nairobi). Made public: FRUS 1964–68, XXIV (1999). Names: Adan, Aden, Abdirazak, Palmer. Check: that the ambassador is Ahmed Mohamed Adan of the register.'
       tags:
       - name:ahmed-mohamed-adan
       - name:aden-abdullah-osman
-      - name:abdirazak-hagi-hussen
+      - name:abdirazak-hagi-hussein
       - name:palmer-joseph-ii
       - ok:fields-place
 - add:
@@ -1351,6 +1280,7 @@ ops:
       also:
       - ethiopia
       - soviet-union
+      - kenya
       place: washington
       part_of: cal.1967-01-17.somalia
       c: 'Adan: dialogue is needed and Somalia ready, but Ethiopians and Kenyans refuse; it has no choice under popular pressure. The officer: nothing to discuss if Somalia means to take a third of Ethiopia and of Kenya; Ethiopia says the same. Adan: Aden did not go to Moscow for more arms, the Soviets giving only what was promised; the officer asks why he went, noting arriving equipment. The visit is long planned; French Somaliland likely raised, not chief; U.S. policy, peaceful settlement and no arms race.'
@@ -1366,6 +1296,7 @@ ops:
       thread: africa
       also:
       - united-nations
+      - portugal
       place: washington
       c: 'McNaughton to McNamara, on April''s U.N. return to Southern Africa: with active U.S. support, the last session ended South Africa''s mandate over South West Africa (a committee to plan U.N. rule toward self-determination) and the Security Council made selected sanctions on Rhodesia mandatory, neither likely to work while South Africa and Portugal hold out; April may bring calls for sanctions on South Africa and Portugal''s territories, a blockade or intervention in Rhodesia.'
       n: '[FRUS 1964–68, XXIV, doc. 406](https://history.state.gov/historicaldocuments/frus1964-68v24/d406) (I-20291/67; drafted by Bader and Lang, Jan. 15; attachment not printed). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1966-10-27.africa]] and [[cal.1966-12-16.africa-rhodesia]]. Names: McNaughton, McNamara.'
@@ -1382,6 +1313,7 @@ ops:
       - united-nations
       - britain
       - defense
+      - portugal
       place: washington
       part_of: cal.1967-01-18.africa
       c: 'McNaughton: sanctions on South Africa would cost the U.S. $250–300 million a year and Britain, by its estimates, some $840 million, with $3 billion of British investment at risk, probably keeping Britain out; even with it they would fail, South Africa self-sufficient and able to hold back its gold (about 70 percent of the West''s output). A blockade, by the Chiefs, needs four carrier task forces (4 carriers, 24 destroyers, 3 submarines), thrice that past six months, more with the Portuguese lands and a NATO ally; with Vietnam, impossible without call-ups.'
@@ -1416,7 +1348,7 @@ ops:
       - europe-and-the-alliance
       place: bonn
       part_of: cal.1967-01-16.west-germany
-      c: 'Kiesinger to McGhee, answering de Gaulle: the U.S. would be "stupid" not to act on its own interests; the question is how far they can coincide with Europe''s and each country''s. At the cold war''s peak they matched very closely; perhaps they differ now, and we should talk. Germany will cooperate with the U.S. to keep NATO integrated and troops in Europe. Little dispute or long discussion; de Gaulle would not submit even to a "friendly" domination.'
+      c: 'Kiesinger, answering de Gaulle: the U.S. naturally has its own interests and would be "stupid" not to act on them; the question is how far they can coincide with Europe''s and each country''s. At the cold war''s peak they matched very closely; perhaps they differ now, and we should talk. Germany''s position is not France''s: it keeps integrated NATO and U.S. troops in Europe and will cooperate with the U.S. to those ends, though Europe must do more to mold its fate. Little dispute or long discussion.'
       n: '[FRUS 1964–68, XV, doc. 195](https://history.state.gov/historicaldocuments/frus1964-68v15/d195) (1). Made public: FRUS 1964–68, XV (1999). See [[cal.1967-01-16.west-germany]]. Names: Kiesinger, McGhee, de Gaulle.'
       tags:
       - name:kiesinger-kurt-georg
@@ -1449,7 +1381,7 @@ ops:
       - foreign-aid
       place: washington
       part_of: cal.1967-01-17.transition-and-staff
-      c: 'Mosher: developing countries with big aid programs show more unity of purpose, a stronger country team and ambassadorial leadership, more easily packaged programs and more concern with results; developed ones see more programs as extensions of domestic ones, loosely tied to foreign policy. Effectiveness is never compared across agencies; State''s stated objectives are mostly too general to guide programs.'
+      c: 'Mosher: developing countries with big aid programs show more unity of purpose, a stronger country team and ambassadorial leadership, more easily packaged programs, more concern with results and more openness to program budgeting; developed ones, Europe''s posts and Mexico among them, see more programs as extensions of domestic ones, loosely tied to foreign policy. Effectiveness is never compared across agencies; State''s stated objectives are mostly too general to guide programs.'
       n: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (I, II). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1967-01-17.transition-and-staff]]. Names: Mosher.'
       tags:
       - name:frederick-mosher
@@ -1467,8 +1399,6 @@ ops:
       n: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (III). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1967-01-17.transition-and-staff-2]]. Names: Mosher.'
       tags:
       - name:frederick-mosher
-      follows:
-      - cal.1967-01-17.transition-and-staff-2
 - add:
     entry:
       id: cal.1967-01-14.defense-abm
@@ -1492,7 +1422,7 @@ ops:
       also:
       - soviet-union
       c: McGeorge Bundy talks with Dobrynin on an East-West institute.
-      n: 'Memorandum of the conversation, attached to Kohler to Bundy, Mar. 25, cited in [FRUS 1964–68, XIV, doc. 191](https://history.state.gov/historicaldocuments/frus1964-68v14/d191) (n.3). To check: memorandum, Bundy with Dobrynin, Feb. 25, 1967, RG 59, Central Files, POL 1 US-USSR (cited by FRUS 1964–68, XIV, doc. 191 n.3). See [[cal.1966-11-30.europe-and-the-alliance]]. Names: McGeorge Bundy, Dobrynin.'
+      n: 'Memorandum of the conversation, attached to Kohler to Bundy, Mar. 25, cited in [FRUS 1964–68, XIV, doc. 191](https://history.state.gov/historicaldocuments/frus1964-68v14/d191) (n.3). Made public: FRUS 1964–68, XIV (2001). To check: memorandum, Bundy with Dobrynin, Feb. 25, 1967, RG 59, Central Files, POL 1 US-USSR (cited by FRUS 1964–68, XIV, doc. 191 n.3). See [[cal.1966-11-30.europe-and-the-alliance]]. Names: McGeorge Bundy, Dobrynin.'
       tags:
       - name:bundy-mcgeorge
       - name:dobrynin-anatoly
@@ -1558,3 +1488,47 @@ ops:
 - primary:
     id: cal.1965-07-21.china-leadership-4
     text: State to Mogadishu, Jan. 18, 1967, [FRUS 1964–68, XXIV, doc. 324](https://history.state.gov/historicaldocuments/frus1964-68v24/d324) (mention of President Aden's visit to Peking).
+- add-words:
+    id: cal.1966-12-02.defense-abm
+    after: end
+    words: 'As McNamara reports it, the Nike-X urged: area defense of the continental United States and local defense of 25 cities against a "low" Soviet threat.'
+    text: McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (the body and n.4; printed 1997)
+- add-words:
+    id: cal.1966-01-24.economy
+    after: end
+    words: 'McNamara''s further particulars: Poseidon with area penetration aids, operational perhaps in summer 1970; Minuteman III''s warheads MK-12s, independently aimed; the MK-17 a better kill against 300 psi targets; new penetration aids in engineering development, a terminal package for Minuteman III among them.'
+    text: McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (n.5)
+- names:
+    id: cal.1966-01-24.economy
+    add:
+    - McNamara
+    tags:
+    - name:mcnamara-robert-s
+- add-words:
+    id: cal.1966.defense-abm
+    after: end
+    words: By McNamara's account the first funds Congress has voted since 1959 to prepare an ABM system.
+    text: McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (6)
+- names:
+    id: cal.1966.defense-abm
+    add:
+    - McNamara
+    tags:
+    - name:mcnamara-robert-s
+- add-words:
+    id: cal.1967-01-25.defense
+    after: end
+    words: His Military Posture Statement, to the Senate Armed Services Committee and the Appropriations Committee's Defense subcommittee, explains "Assured Destruction."
+    text: McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (n.6)
+- also:
+    id: cal.1967-01-25.defense
+    add:
+    - congress
+- add-words:
+    id: cal.1966-10.transition-and-staff-2
+    after: end
+    words: Mosher, a State consultant that summer and of the Hitch Committee, also draws on interviews with officials of State, Defense, Agriculture, AID, USIA, the Budget Bureau and the Peace Corps.
+    text: '[FRUS 1964–68, XXXIII, doc. 113](https://history.state.gov/historicaldocuments/frus1964-68v33/d113) (n.1, from the report''s introduction)'
+- check:
+    id: cal.1966-10.transition-and-staff-2
+    text: 'Check: Mosher''s report (FRUS 1964–68, XXXIII, doc. 113 n.1) has John Adams with him at the missions in Germany, France, Britain, Guatemala, Brazil, Chile and Mexico. Check: whether the officials'' interviews fell in Oct.–Nov.'

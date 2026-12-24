@@ -8348,6 +8348,13 @@ entries:
     c: 'Bryant, of Emergency Planning, to McNamara: as the office turns to limited war, a draft Resource Mobilization Plan, circulated in May, provides an Office of Defense Resources to be activated by the President, recognizes industry''s part, and burdens the departments.'
     n: 'Editorial note, [FRUS 1964–68, X, doc. 138](https://history.state.gov/historicaldocuments/frus1964-68v10/d138) (Bryant''s letter of May 20). Made public: FRUS 1964–68, X (2001). To check: Bryant to McNamara, May 20, 1966, OSD Files, 381 National Resources (cited by FRUS 1964–68, X, doc. 138). Names: Bryant, McNamara.'
     tags: [name:bryant-farris, name:mcnamara-robert-s]
+  - id: cal.1966-05-20.bulgaria
+    when: May 20
+    date: '1966-05-20'
+    thread: bulgaria
+    c: Nathaniel Davis leaves his post as U.S. Minister at Sofia.
+    n: '[FRUS 1964–68, XVII, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v17/d33) (n.1). Names: Davis.'
+    tags: [name:davis-nathaniel, ok:fields-place]
   - id: cal.1966-05-21.mississippi-ms
     when: May 21
     date: '1966-05-21'
@@ -11462,12 +11469,6 @@ entries:
     c: A PL 480 agreement with India is signed, written in dollars; by October's prices it would not cover the tonnage Johnson authorized.
     n: '[FRUS 1964–68, XXV, doc. 380](https://history.state.gov/historicaldocuments/frus1964-68v25/d380) ("the 27 May agreement"). Made public: FRUS 1964–68, XXV (2000). Names: Johnson. Check: that it was signed that day, and the place.'
     tags: [name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-05-27.transition-and-staff
-          - cal.1966-05-27.intelligence
-        from: frus-1966-10-4-sonnet
   - id: cal.1966-05-28.vietnam
     when: May 28
     date: '1966-05-28'
@@ -13839,22 +13840,16 @@ entries:
     c: Rostow sends Johnson Frankel's first report on stepping up cultural exchange with Mexico.
     n: '[FRUS 1964–68, XXXI, doc. 358](https://history.state.gov/historicaldocuments/frus1964-68v31/d358) (Rostow to Johnson, Sept. 29: "last May"). Made public: FRUS 1964–68, XXXI (2004). Names: Rostow, Johnson, Frankel.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:frankel-charles]
-  - id: cal.1966-05.malaya
-    when: May
-    date: 1966-05
-    thread: malaya
-    also: [foreign-aid]
-    c: The United States joins twelve other nations to discuss aid to Malaysia.
-    n: '[FRUS 1964–68, XXVI, doc. 273](https://history.state.gov/historicaldocuments/frus1964-68v26/d273) (recounted in the Rostow memorandum of Oct. 4). Made public: FRUS 1964–68, XXVI (2000). Check: the day and place.'
   - id: cal.1966-05.malaya-2
     when: May
     date: 1966-05
     thread: malaya
     also: [foreign-aid]
-    c: 'An IBRD consultative group on Malaysia''s five-year plan: the United States outlines Food for Peace, AID and Export-Import Bank help of about $100 million over five years; Malaysia is disappointed to get no bilateral AID loans or grants.'
-    n: '[FRUS 1964–68, XXVI, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v26/d274) (and n.4). Made public: FRUS 1964–68, XXVI (2000). Check: the day and the place.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-05.malaya
-        from: frus-1966-10-4-sonnet
+    c: 'An IBRD consultative group on Malaysia''s five-year plan: the United States outlines Food for Peace, AID and Export-Import Bank help of about $100 million over five years; Malaysia is disappointed to get no bilateral AID loans or grants.{1} The United States joins twelve other nations in the talks.{2}'
+    n: '[FRUS 1964–68, XXVI, doc. 273](https://history.state.gov/historicaldocuments/frus1964-68v26/d273) (recounted in the Rostow memorandum of Oct. 4). [FRUS 1964–68, XXVI, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v26/d274) (and n.4). Made public: FRUS 1964–68, XXVI (2000). Check: the day and the place.'
+    src:
+      c: 556c340e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v26/d274: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v26/d273: 2'
+    aliases: [cal.1966-05.malaya]
