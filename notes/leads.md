@@ -4730,3 +4730,111 @@ Undated in the book, for another source:
 ### Dates and facts to settle
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
+
+
+## CQ Weekly Report, Sept. 2, 1960 (cq-1960-09-02, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The appropriations table's House figures for Labor-HEW carry no passage day here (p. 1510): see CQ pp. 561, 1079.
+- Where the House Rules Committee's refusal of a school-aid conference has its day (p. 1505 gives none; CQ p. 1373).
+- Weekly Report 1960, p. 569: the Southern States' laws on independent electors; p. 571: dues owed to Butler's committee.
+- S. Rept. 1139, Part II (Kohler), H. Rept. 2163 (Latin American aid), H. Rept. 2186 (coal mine safety).
+- David, Goldman and Bain, The Politics of National Party Conventions (Brookings, 1960).
+- The State Department memorandum on Halperin, made public by Keating; McCormack's letter to Walter; the Committee on Political Education's voting analysis (Aug. 1960).
+- Voteview rolls for Senate votes 198-207 and House votes 92-93, not linked.
+
+## CQ Weekly Report, Sept. 9, 1960 (cq-1960-09-09, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The texts of Eisenhower's requests of Mar. 11 (postal rates), June 1 (to Senator Bennett) and June 3 (veto of an unemployment tax bill), told from CQ's Boxscore Key alone (cal.1960-03-11.congress, cal.1960-06-01.farm, cal.1960-06-03.jobs-and-wages): the *Public Papers* 1960; CQ Weekly Report 1960, pp. 445, 1012.
+- The President's minor statements of Aug. 8-Sept. 6 (pp. 1561-62), CQ's one-line summaries: texts in the *Public Papers* 1960.
+- Where Kennedy said what Khrushchev quotes (p. 1555).
+- Whether the American claims bill the House passed about two weeks before Mar. 15 (cal.1960-03-01.congress) is H.R. 6464 (cal.1960-03-01.congress-2): the Congressional Record, Mar. 1, 1960.
+- S. Rept. 86-1919, 86-1921, 86-1814, H. Rept. 86-2174, 86-2199; Wilkins's telegram (NAACP papers); the State memorandum on Halperin; the American Bar Association committee's study.
+- The Sept. 8 news story on Hays that CQ quotes (p. 1573) names no paper.
+
+## CQ Weekly Report, Sept. 16, 1960 (cq-1960-09-16, a Sonnet reader, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The State-by-State estimates under the new medical care program (p. 1590), for State finance (cal.1960-09-14.medicare-2).
+- The sending dates of 1960 nominations and recess appointments the calendar tells by their outcome alone: the Congressional Record; CQ's earlier issues.
+- Which of CQ's figures for the Sept. 13 Massachusetts and Washington primaries stand (cal.1960-09-13.governors-ma, cal.1960-09-13.governors-wa): the States' canvasses.
+- The Senate's passage of S. 1806, which CQ dates Sept. 9, 1960, after a report of Sept. 3, 1959 (cal.1960-09-06.transportation): the Congressional Record.
+
+## CQ Weekly Report, Sept. 23, 1960 (cq-1960-09-23, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The Weekly Report pages these pages refer back to (pp. 840, 1048, 1253, 1522, 1523, 1530, 1556, 1557, 1582, 1584-1587; 1959, p. 1063).
+- *New York Times*, Sept. 20, 1960, on free television time (cal.1960-09-20.press-and-broadcasting); *Charleston Post*, Sept. 14, 1960 (cal.1960-09-14.elections-1960-6).
+- The number and text of the order of Sept. 6, 1960, suspending the flag-officer limit (cal.1960-09-06.defense-2): the Federal Register.
+- The signing day of P.L. 86-762, and the Statutes at Large for P.L. 86-740 to 86-800 (74 Stat.).
+- The days of the private vetoes CQ lists by number only (H.R. 6023, 7933, 1456, 8417, 5150): the Public Papers, 1960-61.
+
+### Dates and facts not settled
+
+- Marjorie McKenzie Lawson: CQ, Sept. 23, has her as Wofford's assistant; the Aug. 2 statement as director of the section (cal.1960-09-23.elections-1960-kennedy-25, cal.1960-08-02.elections-1960).
+- Whether the "What's Ahead" meetings of p. ii took place: a later issue or the press.
+
+## CQ Weekly Report, Sept. 30, 1960 (cq-1960-09-30, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- cal.1960-09-28.oil: the FPC's Sept. 28 statement and Phillips Petroleum opinion (FPC reports) not read.
+- cal.1960-09-24.immigration: the proclamation of Sept. 24 (Public Papers or Federal Register) not read.
+- cal.1960-09-24.white-house, cal.1960-09-23.latin-america-2: the White House releases (Public Papers) not read.
+- The laws the lobby article names without a day (PL 86-389, 86-446, 86-449, 86-463, 86-566, 86-575, 86-599, 86-607, 86-665, 86-671, 86-700, 86-703, 86-779, 86-799, 86-542): their signing days are cited in no entry read here; the Statutes at Large, 74 Stat.
+- cal.1960-09-30 (lobbies): the *ADA World*, ABA newsletter and Conference of Mayors' *Legislative Digest* for their days.
+- H. Rept. 2069, 86th Congress, behind "To check:" on cal.1960-07-01 (civil defense); so are the NYT of Sept. 11, the *Arizona Republic* of Sept. 8, the *Post-Dispatch* of Sept. 22 and *Editor and Publisher* of Sept. 15.
+
+### Threads
+
+- Public power (the APPA and NRECA entries) has no thread; filed under conservation. A thread for power and river projects is proposed.
+- Veterans (the American Legion entry) has no thread; filed under congress.
+
+## CQ Weekly Report, Oct. 14, 1960 (cq-1960-10-14, three Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- cal.1960-10-14.elections-1960-60, -61 (Preston, McSween and the Georgia and Louisiana primaries): the days of the primaries and of Earl Long's death are in the returns and in CQ's issues of Aug.-Sept. 1960.
+- cal.1960-10-11.europe-and-the-alliance: the King and Queen of Denmark's itinerary (CQ lists Oct. 15-17).
+
+### Dates and facts not settled
+
+- pp. 1687-1689: CQ's chart of four scores for each Senator and Representative is cited for the highs, lows and summary figures and is not set out member by member; p. 1686: of the House members at 100 percent On the Record, only the counts and those also at 100 percent participation are named. The score tables hold the rest.
+
+## CQ Weekly Report, Oct. 21, 1960 (cq-1960-10-21, three Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- The polls and reports CQ names (cal.1960-07-06.governors, cal.1960-10-09.elections-1960-2, cal.1960-10-10.elections-1960-5, cal.1960-10-11.elections-1960-3, cal.1960-10-13.elections-1960-4, cal.1960-08-24.elections-1960-5): the newspapers of those days.
+- CQ's 1960 Almanac, for cal.1960-10-21.congress-2: p. 1723's text gives 36 House Republican losses on Party Unity roll calls, its scoreboard 35 Democratic wins.
+
+### Names and facts not settled
+
+- The Tampa Klan head Kennedy calls "Mr. Griffin, I believe" (third debate); which Wilmington Nixon visited Oct. 19; whether the SEC appointee Daniel J. McCauley is the roster's Daniel J. McCauley Jr. (keyed mccauley-daniel-j-jr).
+- p. 1741 gives wool payments $94 million, p. 1742 $92 million (cal.1960.farm-3, Check).
+- CQ dates Nixon's letter to Cooper Sept. 7; the calendar's entry is Sept. 8, the day headquarters issued it (Check on the entry).
+- Illinois 20th District: CQ's outlook gives no rating and its Nov. 4 summary does not list the race.
+- Ohio 6th: elections/1960.yaml has also a contest of Gladys E. Davis (D) and Ward Miller (R), apparently for the unexpired term, which CQ's pages read do not list.
+- Missouri 8th: the outlook names Karl Schupp as the Republican, the list and returns Curtis Tindel (Check on the entry).
+
+## CQ Weekly Report, Oct. 28, 1960 (cq-1960-10-28, four Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- CQ Weekly Report, Supplement to April 1, 1960, *Elections of 1960* (named p. 1768; biographies pp. 510-555, the House outlook p. 519): incumbents' biographies and votes.
+- Newspapers and journals CQ names, to cite first: *Montgomery Advertiser*, Sept. 18 (Elgin); *St. Louis Globe-Democrat*, Apr. 6 (Witwer); *Harvard Law Review*, Oct. 6, as CQ prints the name (O'Connor); *Great Falls Leader*, Sept. 26 (Fjare); *Hutchinson News*, the undated editorial on Theis.
+- The network heads' telegram to Kennedy and Nixon, Oct. 25 (cal.1960-10-25.elections-1960-debates): the text.
+- The Tax Foundation's study of veterans' benefits (cal.1960-10-25.economy-2); the AFL-CIO's tax study (cal.1960-10-23.economy); the Chamber of Commerce's *Washington Report* (cal.1960-10-14.medicare); the Curtis Publishing newsletter (cal.1960-10-21.trade).
+
+### Seen at the merge, not told
+
+- APP, Eisenhower's Commonwealth Club address, Oct. 20, note 1 (cal.1960-10-20.united-nations-3): the White House the same day made public a statement by Mansfield D. Sprague, chairman of the President's Committee on Information Activities Abroad, denying that the Committee had reached conclusions on U.S. prestige.
+
+### Threads
+
+- Veterans' benefits has no thread; the Tax Foundation study is filed under economy.
