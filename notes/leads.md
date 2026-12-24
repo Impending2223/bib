@@ -4049,3 +4049,7 @@ Undated in the book, for another source:
 ## CQ Weekly Report, May 13, 1960 (Sonnet reader, merged Dec. 24, 2026)
 - Reports the pages name, not read: H. Rept. 1549, 1558, 1571, 1589, 1592 and 1593; S. Rept. 1270, 1275, 1279, 1287, 1289 and 1302; the Joint Atomic Energy Committee's May 8 summary analysis of its test-detection hearings; the Feb. 9 Defense report on the Military Air Transport Service; the Berkner Panel report.
 - The May 10 Nebraska primary (CQ p. 840): its partial figures and its May 3 dates, against the canvass.
+
+## CQ Weekly Report, May 20, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- The National Academy of Sciences report on radiation (CQ p. 879; cal.1960-05-05.atomic-power-2 and the entries of its parts): the report itself, not read.
+- The Public Papers texts of the President's May statements that CQ reports (among them cal.1960-05-11.trade-2 and cal.1960-05-14.japan): not read.

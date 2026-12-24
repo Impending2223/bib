@@ -3015,6 +3015,14 @@ entries:
     thread: congress
     c: House District of Columbia reports S. 1159, D.C. property.
     n: '[[w.cq-weekly-report]], Apr. 15, 1960, 643.'
+  - id: cal.1960-03-03.elections-1960-2
+    when: Mar. 3
+    date: '1960-03-03'
+    thread: elections-1960
+    also: [republican-party]
+    c: University of Nebraska students organize a Nixon–Seaton Club and later try to start others at other colleges.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 893. Names: Nixon, Seaton.'
+    tags: [name:nixon-richard-m, name:seaton-fred-a, state:ne]
   - id: cal.1960-03-04.cuba
     when: Mar. 4–5
     date: '1960-03-04'
@@ -5333,6 +5341,14 @@ entries:
     thread: american-indians
     c: The House passes H.R. 6329, the Navajo land bill.
     n: '[[w.cq-weekly-report]], Apr. 22, 1960, 690.'
+  - id: cal.1960-03-07.economy-4
+    when: Mar. 7–11
+    date: '1960-03-07'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: House Banking Subcommittee No. 3 holds hearings on S. 2611, amending the Small Business Investment Act, on Mar. 7, 9, 10 and 11.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 876.'
   - id: cal.1960-03-08.cuba
     when: Mar. 8
     date: '1960-03-08'
@@ -6782,16 +6798,17 @@ entries:
     also: [economy]
     follows:
       - cal.1960-03-08.trade
-    c: 'The House puts off indefinitely H.R. 5, Hale Boggs''s bill to defer U.S. taxes on earnings that firms'' foreign business corporations reinvest abroad: opposition is so strong its sponsors will not bring it to a vote.{2} Speaker Rayburn says it will be taken up later, probably changed to make it more acceptable.{3}'
+    c: 'The House puts off indefinitely H.R. 5, Hale Boggs''s bill to defer U.S. taxes on earnings that firms'' foreign business corporations reinvest abroad: opposition is so strong its sponsors will not bring it to a vote.{2} Speaker Rayburn says it will be taken up later, probably changed to make it more acceptable.{3} The bill goes back to Ways and Means.{4}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 400. [[w.cq-weekly-report]], Apr. 22, 1960, 662. Names: Boggs, Rayburn.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 400. [[w.cq-weekly-report]], Apr. 22, 1960, 662. [[w.cq-weekly-report]], May 20, 1960, 873 (the putting off and the return to Ways and Means, not the day or the Speaker). Names: Boggs, Rayburn.'
     src:
-      c: 49904fbf
+      c: 9cf38984
       rows:
         - 'w.cq-weekly-report Mar. 11, 1960, 400: 2, 3'
         - 'w.cq-weekly-report Apr. 22, 1960, 662: 2'
+        - 'w.cq-weekly-report May 20, 1960, 873: 2, 4'
     tags: [name:boggs-hale, name:rayburn-sam]
   - id: cal.1960-03-09.defense-2
     when: Mar. 9
@@ -12288,8 +12305,13 @@ entries:
     place: washington
     thread: congress
     also: [jobs-and-wages]
-    c: The House Post Office Committee, opening hearings on H.R. 9883 and like pay bills for 500,000 postal and 1,000,000 other federal workers (about 22 percent for most postal workers, 12 for high-level staff), hears by letter that Budget Director Stans sees "no justification" for a raise and that Civil Service chairman Roger W. Jones expects it to widen the imbalance among pay plans. William C. Doherty of the letter carriers asks action on pay before postal rates.
-    n: '[[w.cq-weekly-report]], Mar. 18, 1960, 458. Names: Stans, Jones, Doherty.'
+    c: The House Post Office Committee, opening hearings on H.R. 9883 and like pay bills for 500,000 postal and 1,000,000 other federal workers (about 22 percent for most postal workers, 12 for high-level staff), hears by letter that Budget Director Stans sees "no justification" for a raise and that Civil Service chairman Roger W. Jones expects it to widen the imbalance among pay plans. William C. Doherty of the letter carriers asks action on pay before postal rates.{1} Employee spokesmen answer that the Administration should use "the same yardstick" as in settling the steel strike.{2}
+    n: '[[w.cq-weekly-report]], Mar. 18, 1960, 458. [[w.cq-weekly-report]], May 20, 1960, 898. Names: Stans, Jones, Doherty.'
+    src:
+      c: 6f543e18
+      rows:
+        - 'w.cq-weekly-report Mar. 18, 1960, 458: 1'
+        - 'w.cq-weekly-report May 20, 1960, 898: 2'
     tags: [name:stans-maurice-h, name:jones-roger-w, name:doherty-william-c]
   - id: cal.1960-03-15.middle-east-3
     when: Mar. 15
@@ -19632,6 +19654,22 @@ entries:
     c: 'Kennedy on housing for the sixties: reverse the high interest rate policies, clear slums and renew cities, fit federal mortgage insurance to middle- and low-income needs, encourage cooperative and public housing, and research new building techniques, which "might save us millions of housing dollars".'
     n: '[[w.cq-weekly-report]], May 13, 1960, 851. Names: Kennedy. Check: the place.'
     tags: [name:kennedy-john-f, ok:fields-place]
+  - id: cal.1960-03-22.elections-1960
+    when: Mar. 22
+    date: '1960-03-22'
+    thread: elections-1960
+    also: [republican-party]
+    c: Emery W. Graunke, Nevada's Republican State chairman, says he is "very much interested" in Seaton for Vice President and feels the State would support him.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 893. Seaton was then due to keynote the Nevada convention on May 6. Names: Graunke, Seaton.'
+    tags: [name:emery-w-graunke, name:seaton-fred-a, state:nv]
+  - id: cal.1960-03-22.republican-party
+    when: Mar. 22
+    date: '1960-03-22'
+    thread: republican-party
+    also: [elections-1960]
+    c: Carl Curtis tells CQ the Republicans "must win back the bulk of the Missouri Basin states and the Midwest" to keep the White House and take the House; Karl Mundt and Milton Young agree.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 894. Names: Curtis, Mundt, Young.'
+    tags: [name:curtis-carl-t, name:mundt-karl-e, name:young-milton-r]
   - id: cal.1960-03-24.voting-rights
     when: Mar. 23–24
     date: '1960-03-23'
@@ -20819,8 +20857,13 @@ entries:
     place: washington
     thread: congress
     also: [states-and-cities]
-    c: 'House Judiciary Subcommittee No. 2 approves Celler''s anti-gerrymander bill, H.R. 73: no at-large seats except in one-member States, compact contiguous districts, no district more than 20 percent from the State average, and suits by citizens in federal court to enforce it.'
-    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 592. Names: Celler.'
+    c: 'House Judiciary Subcommittee No. 2 approves Celler''s anti-gerrymander bill, H.R. 73: no at-large seats except in one-member States, compact contiguous districts, no district more than 20 percent from the State average, and suits by citizens in federal court to enforce it.{1}'
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 592. [[w.cq-weekly-report]], May 20, 1960, 888. Names: Celler.'
+    src:
+      c: dc9cc6bb
+      rows:
+        - 'w.cq-weekly-report Apr. 1, 1960, 592: 1'
+        - 'w.cq-weekly-report May 20, 1960, 888: 1'
     tags: [name:celler-emanuel]
   - id: cal.1960-03-23.school-aid
     when: Mar. 23–25
@@ -25335,6 +25378,22 @@ entries:
     thread: conservation
     c: The Senate passes S.J. Res. 150, Wyoming water deliveries.
     n: '[[w.cq-weekly-report]], May 13, 1960, 865. See [[cal.1960-01-18.conservation-3]].'
+  - id: cal.1960-03-28.elections-2
+    when: Mar. 28
+    date: '1960-03-28'
+    thread: elections-1960
+    also: [republican-party]
+    c: Nebraska's Republican State convention, with Nixon its keynoter, endorses Seaton as "the Vice Presidential candidate of the Republican party in 1960", after all but one of the State's delegate candidates have announced for him. Nixon calls agriculture "the area of greatest disappointment" to the Administration.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 893–894. Names: Nixon, Seaton. Check: CQ, 896, gives Nixon''s praise of Seaton to the convention "on Feb. 28".'
+    tags: [name:nixon-richard-m, name:seaton-fred-a, state:ne]
+  - id: cal.1960-03-28.elections-1960-2
+    when: Mar. 28
+    date: '1960-03-28'
+    thread: elections-1960
+    also: [republican-party]
+    c: Mundt expects South Dakota's delegation to favor Seaton for second place on the ticket.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 893. Names: Mundt, Seaton.'
+    tags: [name:mundt-karl-e, name:seaton-fred-a, state:sd]
   - id: cal.1960-03-29.king
     when: Mar. 29
     date: '1960-03-29'
@@ -26162,8 +26221,13 @@ entries:
     place: washington
     thread: congress
     also: [states-and-cities]
-    c: House Judiciary begins to consider H.R. 73, Celler's anti-gerrymander bill, ahead of the redistricting of 1961.
-    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 592. Names: Celler.'
+    c: House Judiciary begins to consider H.R. 73, Celler's anti-gerrymander bill, ahead of the redistricting of 1961.{1}
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 592. [[w.cq-weekly-report]], May 20, 1960, 888. Names: Celler.'
+    src:
+      c: ee44f911
+      rows:
+        - 'w.cq-weekly-report Apr. 1, 1960, 592: 1'
+        - 'w.cq-weekly-report May 20, 1960, 888: 1'
     tags: [name:celler-emanuel]
   - id: cal.1960-03-29.labor-2
     when: Mar. 29
@@ -28439,6 +28503,14 @@ entries:
     thread: congress
     c: House Administration reports, and the House passes, S.J. Res. 128.
     n: '[[w.cq-weekly-report]], Apr. 15, 1960, 643.'
+  - id: cal.1960-03-30.elections-1960-11
+    when: Mar. 30
+    date: '1960-03-30'
+    thread: elections-1960
+    also: [republican-party]
+    c: North Dakota Republicans, after Seaton keynotes their convention, endorse him for Vice President and ask Nixon to consider him carefully, for his knowledge of reclamation and agriculture and his career.
+    n: '[[w.cq-weekly-report]], May 20, 1960, 893. Names: Seaton, Nixon.'
+    tags: [name:seaton-fred-a, name:nixon-richard-m, state:nd]
   - id: cal.1960-03-31.medicare
     when: Mar. 31
     date: '1960-03-31'
