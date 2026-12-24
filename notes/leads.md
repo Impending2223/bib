@@ -5803,3 +5803,17 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - `cal.1961-07-11.vietnam-3`: FRUS 1961-63, I, doc. 90.
 - `cal.1961-07-10.law-of-the-sea`: the closing day of the Canberra Meeting.
 - `cal.1960-03-29.defense-soviet-forces`: NIE 11-3-60 itself not read.
+
+## FRUS documents of July 13-17, 1961 (`notes/frus-reading/1961-07-4.tsv`; frus-1961-07-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-4-sonnet.md)
+
+### Sources not reached or unread
+- cal.1961-07-14.philippines-2: Dungan's note to Rostow and Edwards's letter to Dungan are not found (XXIII 355 n.1).
+- cal.1961-07-17.philippines: no account of the MacArthur lunch of July 20 found (XXIII 354 n.0).
+- cal.1961-07-14.latin-america-brazil: Quadros's letter not found (XII 211 n.3).
+- cal.1961-07-12.berlin-and-vienna-13 and cal.1961-07-17.berlin-and-vienna-4: Bowles's memorandum (762.0221/7-1261) and Rostow's (Kennedy Library; The Diffusion of Power, 230) unread.
+- cal.1961-07-14.congo-2: the Nyerere-Rusk memorandum (planned for FRUS 1961-63, XXI).
+- cal.1961-07-14.soviet-union-2: Rusk's statement to the Senate Foreign Relations Committee (FRUS XXV 124 n.4) not read here.
+
+### Figures and facts to check
+- cal.1961-07-14.berlin-and-vienna-12: the day of the Coordinating Group meeting (XIV 69 n.2) and which Johnson chaired.
+- cal.1961-08-06.soviet-union-2: the day of the Bureau of Economic Affairs memorandum (V 106).
