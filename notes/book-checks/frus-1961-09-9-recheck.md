@@ -84,7 +84,7 @@ Each printed document was read once against the lines under it. Copy: the printe
 - cal.1961-09-30.middle-east-syria-5: 'probably' and 'perhaps' dropped; the net-effect argument divided into its own entry. Done: line corrected.
 - cal.1961-09-29.soviet-union: substance left out: the emissary's pretext and Kennedy's choice. Done: substance added.
 - cal.1961-09-29.testing-3: technical findings told thin and the recommendations over length; divided. Done: line corrected.
-- cal.1961-09-29.testing-7 (new, part of cal.1961-09-29.testing-3): matter divided out of a line that would have run over. Done: added after `./bib dupes`.
+- cal.1961-09-29.testing-6 (new, part of cal.1961-09-29.testing-3): matter divided out of a line that would have run over. Done: added after `./bib dupes`.
 - cal.1961-09-29.berlin-and-vienna-5 (new, part of cal.1961-09-29.soviet-union): matter divided out of a line that would have run over. Done: added after `./bib dupes`.
 - cal.1961-09-30.middle-east-syria-10 (new, part of cal.1961-09-30.middle-east-syria-3): matter divided out of a line that would have run over. Done: added after `./bib dupes`.
 - cal.1961-09-30.middle-east-syria-11 (new, part of cal.1961-09-30.middle-east-syria-5): matter divided out of a line that would have run over. Done: added after `./bib dupes`.

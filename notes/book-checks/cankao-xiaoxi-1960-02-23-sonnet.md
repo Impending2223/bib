@@ -36,7 +36,7 @@ The list was made by taking every item of the eight pages that has no line, from
 - cal.1960-02-19.china-2 to china-5 (Parsons at Milwaukee): the address in full, to be read in the Department of State Bulletin; Cankao prints a digest.
 - cal.1960-02-22.india (Nehru in the Lok Sabha): the Lok Sabha Debates of Feb. 22, 1960.
 - cal.1960-02-19.taiwan (the joint warning): the United Commentary 联合评论 of Kowloon, Feb. 19, 1960, for the full text and all the signers.
-- cal.1960-02-08.defense-8 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
+- cal.1960-02-08.defense-13 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
 
 ### National
 

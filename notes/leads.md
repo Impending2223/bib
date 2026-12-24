@@ -3324,7 +3324,7 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1960-02-16.tunisia-2`, `cal.1960-02-25.tunisia-2`: the date of French note 401 (Feb. 5 in the Tunisian note, Feb. 3 in the reply, Feb. 4 at no. 51).
 - `cal.1960-02-13.tunisia`, `cal.1960-02-23.tunisia`: the names of Tunisia's ambassadors at Paris and The Hague.
 - Full names not given: Belle (ambassador at Djakarta), Ben Ammar (Tunisia, Bonn), Dr. Frank (Auswärtiges Amt), de la Chevalerie (chargé at Tunis).
-- `cal.1960-03-10.west-germany-3`: which Sulzberger (*New York Times*).
+- `cal.1960-03-10.west-germany`: which Sulzberger (*New York Times*).
 - `cal.1960-03-08.berlin-and-vienna-3`: the tripartite document of Apr. 4, 1959 (no. 102 n.2), not held.
 - *Le Monde*, Jan. 5, Feb. 16-19 and 26, Mar. 6-7 and 12, 1960: cited by the volume, not read.
 
@@ -3375,7 +3375,7 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ## Documents diplomatiques français 1960, tome I, nos. 109-139 (ddf-1960-1d, merged Dec. 23, 2026)
 - `cal.1960-03-19.africa-7`: Potekhin's recent interview on Africa; the two *Kommunist* numbers Dejean quotes (no. 3, Feb. 1960, and no. 4, Mar. 1960; `cal.1960-02.soviet-union-4`, `cal.1960-03.soviet-union-2`).
 - `cal.1960-03-19.africa-8`: the General Staff studies on Soviet penetration of Ethiopia (Apr. 4) and Guinea (Apr. 12, 1960), not printed (no. 121 nn.).
-- `cal.1960-03-15.britain-4`: Tiné's account of Rambouillet on Zulueta's indications, the second record of Mar. 12-13 (no. 128 n.2, not in the file).
+- `cal.1960-03-15.britain`: Tiné's account of Rambouillet on Zulueta's indications, the second record of Mar. 12-13 (no. 128 n.2, not in the file).
 - `cal.1960-03-24.berlin-and-vienna-5`, `cal.1960-03-24.europe-and-the-alliance-3`: the day of Chauvel's talk with Lloyd (nos. 128, 131: "the other day"); Lloyd's or Chauvel's papers.
 - `cal.1960-02-11.europe-and-the-alliance-2`: Norstad's letter of Feb. 11 itself, known here from no. 131 n.1.
 - `cal.1960-03-09.europe-and-the-alliance`: London telegrams 849-852 of Mar. 10, not printed.
@@ -4552,8 +4552,8 @@ Undated in the book, for another source:
 ## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 209-232 (aapd-1961-7, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-7-sonnet.md)
 ### Records not yet read
 - AAPD 1961, no. 175: Rusk's information to the NATO Council, June 5 (p. 898 n.3; cal.1961-06-05.berlin-and-vienna-4).
-- FRUS 1961-63, XIII, docs. 108 and 110: Stikker in Washington, June 14-16 (p. 902 n.17; cal.1961-06-14.europe-and-the-alliance-5).
-- DzD IV/6, 1227-30: the West German answer of July 12 (p. 918 n.2; cal.1961-07-12.berlin-and-vienna-8).
+- FRUS 1961-63, XIII, docs. 108 and 110: Stikker in Washington, June 14-16 (p. 902 n.17; cal.1961-06-14.europe-and-the-alliance).
+- DzD IV/6, 1227-30: the West German answer of July 12 (p. 918 n.2; cal.1961-07-12.berlin-and-vienna-3).
 - The American memorandum on Berlin policy of July 21, and Grewe, *Rückblenden*, 484-86 (p. 979 n.3; cal.1961-07-21.berlin-and-vienna-2).
 - FRUS 1961-63, XIV, doc. 89, "Berlin: A Political Program": its day in July not given by the volume (p. 980 n.8; cal.1961-07.berlin-and-vienna-5).
 - Baring, *Außenpolitik in Adenauers Kanzlerdemokratie*, and Bundestag, Stenographische Berichte, XLIX, 9766 (p. 990 n.30).
@@ -5123,7 +5123,7 @@ Undated in the book, for another source:
 - cal.1960-02-19.china-2 to china-5 (Parsons at Milwaukee): the address in full, to be read in the Department of State Bulletin; Cankao prints a digest.
 - cal.1960-02-22.india (Nehru in the Lok Sabha): the Lok Sabha Debates of Feb. 22, 1960.
 - cal.1960-02-19.taiwan (the joint warning): the United Commentary 联合评论 of Kowloon, Feb. 19, 1960, for the full text and all the signers.
-- cal.1960-02-08.defense-8 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
+- cal.1960-02-08.defense-13 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
 - cal.1960-01-16.congress-3 and -4: the Harvard study "Ideology and Foreign Affairs" in the Senate Foreign Relations Committee's print.
 
 ## FRUS, June 12-15, 1961 (patch `2026-12-22-frus-1961-06-4-sonnet`; merger's copy, Dec. 24, 2026)
@@ -5184,7 +5184,7 @@ Undated in the book, for another source:
 - XVII, doc. 69: the appendix to the Joint Chiefs' memorandum on Iran: `cal.1961-06-28.iran`.
 - XXIII, doc. 414: the telegram to Bangkok as sent (another reading list's document): `cal.1961-06-26.thailand`.
 - IX, doc. 301: the Commerce press release of June 22 (not found by FRUS); Polto 1758 of June 26, content not given: `cal.1961-06-22.trade-3`, `cal.1961-06-28.trade`.
-- *Newsweek*, July 3, 1961: `cal.1961-06.press-and-broadcasting`, `cal.1961-06-27.berlin-and-vienna-3`.
+- *Newsweek*, July 3, 1961: `cal.1961-06.press-and-broadcasting`, `cal.1961-06-27.berlin-and-vienna-13`.
 
 ### To check
 
@@ -5781,3 +5781,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
 - DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
 - DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.
+## FRUS documents of July 1-5, 1961 (`notes/frus-reading/1961-07-1.tsv`; frus-1961-07-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-1-sonnet.md)
+- cal.1960-04-13.vietnam-pacification: Thompson's report was not found by FRUS; Wood's summary (dated April 4, no year) is in the Viet-Nam Working Group files, Lot 66 D 193.
+- The talk of Rostow and Wood (I, 80) has no determined day.
+- Kissinger's talk with Adenauer of May 18: airgram G–1278, May 19, Central Files, 375/5–1961.
+- De Gaulle's reply of July 6 to Kennedy (XIII, 232 n.2): Mémoires d'espoir, Le Renouveau, p. 272.
+- Krulak's visit (III, 207): the days of the places visited are not given; the Military Assistance Command's answers were not found.

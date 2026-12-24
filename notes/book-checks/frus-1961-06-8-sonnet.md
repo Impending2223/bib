@@ -41,7 +41,7 @@ Source, classification, drafting, clearance and distribution notes (copies of XI
 - XVII, doc. 69: the appendix to the Chiefs' memorandum on Iran.
 - XXIII, doc. 414: the telegram to Bangkok as sent (another list's document), for cal.1961-06-26.thailand.
 - IX, doc. 301: the Commerce press release of June 22 (not found by FRUS); Polto 1758 of June 26, content not given.
-- Newsweek, July 3, 1961, for cal.1961-06.press-and-broadcasting and cal.1961-06-27.berlin-and-vienna-3.
+- Newsweek, July 3, 1961, for cal.1961-06.press-and-broadcasting and cal.1961-06-27.berlin-and-vienna-13.
 
 ### To check
 

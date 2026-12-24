@@ -278,7 +278,7 @@ Reader: Haiku reader, assignment cq-1960-02-12-c-haiku. Card: w.cq-weekly-report
 ### Conflicts and dates
 
 - Celler and the civil rights referees: CQ Feb. 12 (p. 242) gives the House Judiciary Committee's hearing of Feb. 16; an earlier CQ entry (Jan. 22) gives Celler's HR 9486 on Jan. 11 where Feb. 12 gives Jan. 7. Entered `cal.1960-01-07.press-and-broadcasting-6` with "Check: the day" and `perhaps: [cal.1960-01-11.economy]`, not joined.
-- `cal.1960-02-02.defense-2` (Power's testimony, a Feb. 2 entry of the cq-1960-02-05-c-haiku patch) is not in this reader's tree and its words are truncated in the ledger; `cal.1960-02-12.defense-8` names it only in `perhaps:`. Not checked here.
+- `cal.1960-02-02.defense-2` (Power's testimony, a Feb. 2 entry of the cq-1960-02-05-c-haiku patch) is not in this reader's tree and its words are truncated in the ledger; `cal.1960-02-12.defense-7` names it only in `perhaps:`. Not checked here.
 
 ### Witnesses (C30)
 
