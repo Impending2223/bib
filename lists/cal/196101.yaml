@@ -378,6 +378,18 @@ entries:
     c: De Gaulle answers the New Year wishes of the diplomatic corps, given by Mgr Bertoli, the apostolic nuncio and its dean, who saw 1961 as perhaps bringing roughness between states. De Gaulle wants it believed that governments will smooth it away one after another; nothing is more necessary than that peace reign on earth, and France has no higher ambition than to serve and keep it.
     n: '[[w.gaulle-discours-et-messages-3]], 293–94. Names: de Gaulle, Bertoli.'
     tags: [name:de-gaulle-charles, name:paolo-bertoli]
+  - id: cal.1961-01-01.press-and-broadcasting-2
+    when: Jan. 1
+    date: '1961-01-01'
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: Fletcher Knebel reports on the front page of the *Minneapolis Tribune* that Nixon has told friends "a pro-Kennedy attitude by reporters" gave Kennedy his narrow margin; he resents a number of Washington correspondents, though he and his wife "had gone out of their way" to be friendly, and once "blew his stack" at their "double standard"; he made a list of remarks overheard from reporters and of what they wrote.{1} Nixon holds that the press attacked his speeches and put hostile questions while treating Kennedy much more kindly.{2}
+    n: '[[w.gellman-campaign-of-the-century]], 312. Names: Knebel, Nixon, Pat Nixon, Kennedy.'
+    src:
+      c: 520b0dce
+      rows:
+        - 'w.gellman-campaign-of-the-century 312: 1, 2'
+    tags: [name:fletcher-knebel, name:nixon-richard-m, name:nixon-pat, name:kennedy-john-f, ok:fields-place]
   - id: cal.1961-01-01.jobs-and-wages-2
     when: Jan. 1
     date: '1961-01-01'
@@ -1032,7 +1044,111 @@ entries:
         - 'w.cq-weekly-report Dec. 30, 1960, ii: date'
         - 'w.cq-weekly-report Jan. 6, 1961, 1: 4, 6'
         - 'w.cq-weekly-report Jan. 6, 1961, iv: 9'
-    tags: [congress:87, name:hickey-john-j, name:rayburn-sam, name:mansfield-mike, name:humphrey-hubert-h, name:thomson-keith, name:dirksen-everett, name:kuchel-thomas-h, name:halleck-charles-a, committees:87, a:place:wyoming, name:hayden-carl]
+    tags: [congress:87, name:hickey-john-j, name:rayburn-sam, name:mansfield-mike, name:humphrey-hubert-h, name:thomson-keith, name:dirksen-everett, name:kuchel-thomas-h, name:halleck-charles-a, committees:87, a:place:wyoming, name:hayden-carl, name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b]
+    conflict:
+      - field: c
+        ours: 87th Congress convenes. Senate 65 D–35 R, Hickey (D) appointed in Wyoming for Keith Thomson (R), elected and dead in December; House 263–174. A Republican net gain of 21 House seats, with top Senate committee vacancies, forces a reshuffle of committee assignments that members, freshmen above all, watch closely. Rayburn Speaker; Mansfield and Humphrey lead the Senate Democrats, Dirksen and Kuchel the Republicans; Halleck the House Republicans. Hayden president pro tempore.
+        theirs: 87th Congress convenes. Senate 65 D–35 R, Hickey (D) appointed in Wyoming for Keith Thomson (R), elected and dead in December; House 263–174. Rayburn Speaker; Mansfield and Humphrey lead the Senate Democrats, Dirksen and Kuchel the Republicans; Halleck the House Republicans. Nixon, convening the Senate at noon, swears in the new senators, announces the resignations of Kennedy and Johnson and presides over debate on cutting the votes needed to end a filibuster. It is Rayburn's twenty-fifth term in the House and his tenth as Speaker.
+        base: 87th Congress convenes. Senate 65 D–35 R, Hickey (D) appointed in Wyoming for Keith Thomson (R), elected and dead in December; House 263–174. Rayburn Speaker; Mansfield and Humphrey lead the Senate Democrats, Dirksen and Kuchel the Republicans; Halleck the House Republicans.
+        from: git merge lists/cal/196101.yaml
+      - field: cuts
+        ours:
+          -
+            - 23
+            - '4'
+          -
+            - 141
+            - '7'
+          -
+            - 312
+            - '9'
+          -
+            - 329
+            - '8'
+          -
+            - 415
+            - '2'
+          -
+            - 446
+            - '3'
+          -
+            - 476
+            - '6'
+        theirs:
+          -
+            - 23
+            - '4'
+          -
+            - 158
+            - '5'
+          -
+            - 244
+            - '2'
+          -
+            - 275
+            - '3'
+          -
+            - 464
+            - '6'
+          -
+            - 537
+            - '7'
+        base:
+          -
+            - 158
+            - '1'
+          -
+            - 244
+            - '2'
+          -
+            - 275
+            - '3'
+        from: git merge lists/cal/196101.yaml
+      - field: cut_from
+        ours:
+          '4': '1'
+          '5': '1'
+          '7': '5'
+          '8': '5'
+        theirs:
+          '4': '1'
+          '5': '1'
+        base: null
+        from: git merge lists/cal/196101.yaml
+      - field: n
+        ours: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf) (1961); [House roll call 1](https://voteview.com/rollcall/RH0870001). [[w.mann-walls-of-jericho]], 295 (Humphrey whip, with Johnson''s help); [[w.cq-weekly-report]], Nov. 25, 1960, ii. The Senate sat from noon to 2:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=2). The House sat from noon to 2:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, ii (noon Jan. 3, and the rules debates to follow). [[w.cq-weekly-report]], Jan. 6, 1961, 1. [[w.cq-weekly-report]], Jan. 6, 1961, iv. The order: after [[cal.1961-01-03.congress]], [[w.ritchie-minutes-of-the-senate]], 577 (the Democratic Conference at 9:45 a.m.), and 107 Cong. Rec. 1 (the Senate called to order at noon). The order: after [[cal.1961-01-03.republican-party-congress]], [[w.wolff-minutes-of-the-senate]], 867, 871 (the Republican conference called to order at 10:12 a.m., adjourned at 11:45 a.m.; the Senate sat from noon, by the Daily Digest cited here). Check: CQ gives the House at convening as 262 Democrats, 174 Republicans and one seat in doubt. To check: [[w.hardeman-rayburn]]. See [[cal.1961-01-03.congress]] (the Democrats'' conference). Names: Hickey, Thomson, Rayburn, Mansfield, Humphrey, Dirksen, Kuchel, Halleck, Hayden. Check: the page.'
+        theirs: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf) (1961); [House roll call 1](https://voteview.com/rollcall/RH0870001). [[w.mann-walls-of-jericho]], 295 (Humphrey whip, with Johnson''s help); [[w.gellman-campaign-of-the-century]], ix, 301. The Senate sat from noon to 2:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=2). The House sat from noon to 2:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). The order: after [[cal.1961-01-03.congress]], [[w.ritchie-minutes-of-the-senate]], 577 (the Democratic Conference at 9:45 a.m.), and 107 Cong. Rec. 1 (the Senate called to order at noon). The order: after [[cal.1961-01-03.republican-party-congress]], [[w.wolff-minutes-of-the-senate]], 867, 871 (the Republican conference called to order at 10:12 a.m., adjourned at 11:45 a.m.; the Senate sat from noon, by the Daily Digest cited here). To check: [[w.hardeman-rayburn]]. See [[cal.1961-01-03.congress]] (the Democrats'' conference). Names: Hickey, Thomson, Rayburn, Mansfield, Humphrey, Dirksen, Kuchel, Halleck, Nixon, Kennedy, Johnson. Check: the page.'
+        base: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf) (1961); [House roll call 1](https://voteview.com/rollcall/RH0870001). [[w.mann-walls-of-jericho]], 295 (Humphrey whip, with Johnson''s help). The Senate sat from noon to 2:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=2). The House sat from noon to 2:30 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D6](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=4). The order: after [[cal.1961-01-03.congress]], [[w.ritchie-minutes-of-the-senate]], 577 (the Democratic Conference at 9:45 a.m.), and 107 Cong. Rec. 1 (the Senate called to order at noon). The order: after [[cal.1961-01-03.republican-party-congress]], [[w.wolff-minutes-of-the-senate]], 867, 871 (the Republican conference called to order at 10:12 a.m., adjourned at 11:45 a.m.; the Senate sat from noon, by the Daily Digest cited here). To check: [[w.hardeman-rayburn]]. See [[cal.1961-01-03.congress]] (the Democrats'' conference). Names: Hickey, Thomson, Rayburn, Mansfield, Humphrey, Dirksen, Kuchel, Halleck. Check: the page.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: b9efb945
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf: 4, 7, 8, 2, 3'
+            - 'https://voteview.com/rollcall/RH0870001: 4, 7, 8, 2, 3'
+            - 'w.mann-walls-of-jericho 295: 2'
+            - 'w.cq-weekly-report Nov. 25, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 16, 1960, ii: 4'
+            - 'w.cq-weekly-report Dec. 23, 1960, ii: 4'
+            - 'w.cq-weekly-report Dec. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Jan. 6, 1961, 1: 4, 6'
+            - 'w.cq-weekly-report Jan. 6, 1961, iv: 9'
+        theirs:
+          c: 4b7aeee4
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf: 4, 5, 2, 3'
+            - 'https://voteview.com/rollcall/RH0870001: 4, 5, 2, 3'
+            - 'w.mann-walls-of-jericho 295: 2'
+            - 'w.gellman-campaign-of-the-century ix: 4, 6'
+            - 'w.gellman-campaign-of-the-century 301: 7'
+        base:
+          c: 92cd7e2f
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-1-1.pdf: 1, 2, 3'
+            - 'https://voteview.com/rollcall/RH0870001: 1, 2, 3'
+            - 'w.mann-walls-of-jericho 295: 2'
+        from: git merge lists/cal/196101.yaml
     time_range:
       - 1961-01-03T17:00Z
       - 1961-01-03T19:44Z
@@ -1107,6 +1223,136 @@ entries:
         - 'w.cq-weekly-report Jan. 6, 1961, 2: 6'
         - 'w.cq-weekly-report Jan. 6, 1961, 23: 2'
     tags: [name:mansfield-mike, name:johnson-lyndon-b, name:gore-albert-sr, name:humphrey-hubert-h, name:smathers-george-a, name:kefauver-estes, name:hennings-thomas-c-jr]
+    conflict:
+      - field: c
+        ours: 'Senate Democrats in caucus. Mansfield, Johnson''s choice to succeed him as majority leader, moves that Johnson preside over the caucus as Vice President. Gore against: "This caucus is not open to former senators." Carried, 46–17, against loud protest. Johnson never uses the role. The caucus unanimously elects Mansfield leader, Humphrey whip and Smathers secretary; Kefauver''s motion to put off Mansfield''s proposal a week is lost, 18–45. Smathers'' election fills the Policy Committee vacancy left by Hennings'' death.'
+        theirs: 'Senate Democrats in caucus. Mansfield, Johnson''s choice to succeed him as majority leader, moves that Johnson preside over the caucus as Vice President. Gore against: "This caucus is not open to former senators." Carried, 46–17, against loud protest. Johnson never uses the role. The liberals'' motion to postpone is first rejected, 18–45; the revolt precludes any large overt role for Johnson in the conference. Mansfield and Humphrey are Johnson''s close allies; against the tradition that only Senators have a voice in the Senate''s business, Mansfield: "Lyndon will be invited to sit in on steering and policy committees and to preside over caucuses."'
+        base: 'Senate Democrats in caucus. Mansfield, Johnson''s choice to succeed him as majority leader, moves that Johnson preside over the caucus as Vice President. Gore against: "This caucus is not open to former senators." Carried, 46–17, against loud protest. Johnson never uses the role.'
+        from: git merge lists/cal/196101.yaml
+      - field: cuts
+        ours:
+          -
+            - 27
+            - '1'
+          -
+            - 152
+            - '2'
+          -
+            - 212
+            - '3'
+          -
+            - 250
+            - '4'
+          -
+            - 279
+            - '5'
+          -
+            - 517
+            - '6'
+        theirs:
+          -
+            - 27
+            - '1'
+          -
+            - 152
+            - '2'
+          -
+            - 212
+            - '3'
+          -
+            - 250
+            - '4'
+          -
+            - 279
+            - '5'
+          -
+            - 411
+            - '6'
+          -
+            - 652
+            - '7'
+        base:
+          -
+            - 27
+            - '1'
+          -
+            - 152
+            - '2'
+          -
+            - 212
+            - '3'
+          -
+            - 250
+            - '4'
+          -
+            - 279
+            - '5'
+        from: git merge lists/cal/196101.yaml
+      - field: n
+        ours: '[[w.dallek-flawed-giant]], 8 (the caucus, the motion, Gore, the vote); [[w.caro-passage-of-power]], 164–69 (the conference, the protest, the role unused; no count given); [[w.mann-walls-of-jericho]], 291–92 (the day; the motion; Gore and Clark against; Mansfield''s threat to resign; 46–17); [[w.shesol-mutual-contempt]], 63–64 (the conference, sixty-four Democrats; Mansfield''s motion; Clark and Gore against; 46 to 17, from *Time*); [[w.bernstein-guns-or-butter]], 8 (Clark, Gore, Anderson, Johnston and Robertson against); [[w.mcpherson-political-education]], 184 (the suggestion that Johnson chair the Democratic caucus; "immediate opposition ... from other members," so that he understood his guidance was not welcome); [[w.cq-weekly-report]], Jan. 6, 1961, 2. [[w.humphrey-education-of-a-public-1976]], 243 (Johnson presides at the caucus''s first meeting; Russell later tells him he cannot keep the power); [[w.cq-weekly-report]], Jan. 6, 1961, 23. [[w.ritchie-minutes-of-the-senate]], 577–81 (the Democratic Conference, Tuesday, Jan. 3, 1961, 9:45 a.m., Johnson in the chair; Mansfield elected majority leader, Humphrey whip, Smathers secretary, each by acclamation, 577; Mansfield "proposed that the Vice President-elect preside over future Conferences," Clark and Gore among those raising questions, 578; Kefauver''s motion to postpone a week lost, 18 yeas and 45 nays; Holland''s substitute, that the Majority Leader invite the Vice President to attend and ask him, the president pro tempore or any Democratic Senator to preside, agreed to, 46 yeas and 17 nays, 579; Hayden elected president pro tempore, 579; Johnson''s remarks, from the Johnson Library: he will take the oath for his new term and resign at once, 579–81; not Gore''s words as quoted; not the loud protest). Drew Pearson, *Washington Post*, Jan. 18, 1961 (cited by [[w.caro-passage-of-power]], 169). Names: Mansfield, Johnson, Gore, Humphrey, Smathers, Kefauver, Hennings. Check: Dallek gives Jan. 5, "seventeen days before taking office" (8), which would be Jan. 3. Check: Mann, 291, gives Gore''s words as "We might as well ask Jack [Kennedy] to come back up and take his turn at presiding," and Jan. 3. Check: Humphrey: Johnson "presided at the first meeting of the caucus" (243).'
+        theirs: '[[w.dallek-flawed-giant]], 8 (the caucus, the motion, Gore, the vote); [[w.caro-passage-of-power]], 164–69 (the conference, the protest, the role unused; no count given); [[w.mann-walls-of-jericho]], 291–92 (the day; the motion; Gore and Clark against; Mansfield''s threat to resign; 46–17); [[w.shesol-mutual-contempt]], 63–64 (the conference, sixty-four Democrats; Mansfield''s motion; Clark and Gore against; 46 to 17, from *Time*); [[w.bernstein-guns-or-butter]], 8 (Clark, Gore, Anderson, Johnston and Robertson against); [[w.mcpherson-political-education]], 184 (the suggestion that Johnson chair the Democratic caucus; "immediate opposition ... from other members," so that he understood his guidance was not welcome); [[w.cq-weekly-report]], Nov. 29, 1963, 2076. [[w.humphrey-education-of-a-public-1976]], 243 (Johnson presides at the caucus''s first meeting; Russell later tells him he cannot keep the power); [[w.gellman-campaign-of-the-century]], 296–97. [[w.ritchie-minutes-of-the-senate]], 577–81 (the Democratic Conference, Tuesday, Jan. 3, 1961, 9:45 a.m., Johnson in the chair; Mansfield elected majority leader, Humphrey whip, Smathers secretary, each by acclamation, 577; Mansfield "proposed that the Vice President-elect preside over future Conferences," Clark and Gore among those raising questions, 578; Kefauver''s motion to postpone a week lost, 18 yeas and 45 nays; Holland''s substitute, that the Majority Leader invite the Vice President to attend and ask him, the president pro tempore or any Democratic Senator to preside, agreed to, 46 yeas and 17 nays, 579; Hayden elected president pro tempore, 579; Johnson''s remarks, from the Johnson Library: he will take the oath for his new term and resign at once, 579–81; not Gore''s words as quoted; not the loud protest). Drew Pearson, *Washington Post*, Jan. 18, 1961 (cited by [[w.caro-passage-of-power]], 169). Names: Mansfield, Johnson, Gore, Humphrey. Check: Dallek gives Jan. 5, "seventeen days before taking office" (8), which would be Jan. 3. Check: Mann, 291, gives Gore''s words as "We might as well ask Jack [Kennedy] to come back up and take his turn at presiding," and Jan. 3. Check: Humphrey: Johnson "presided at the first meeting of the caucus" (243).'
+        base: '[[w.dallek-flawed-giant]], 8 (the caucus, the motion, Gore, the vote); [[w.caro-passage-of-power]], 164–69 (the conference, the protest, the role unused; no count given); [[w.mann-walls-of-jericho]], 291–92 (the day; the motion; Gore and Clark against; Mansfield''s threat to resign; 46–17); [[w.shesol-mutual-contempt]], 63–64 (the conference, sixty-four Democrats; Mansfield''s motion; Clark and Gore against; 46 to 17, from *Time*); [[w.bernstein-guns-or-butter]], 8 (Clark, Gore, Anderson, Johnston and Robertson against); [[w.mcpherson-political-education]], 184 (the suggestion that Johnson chair the Democratic caucus; "immediate opposition ... from other members," so that he understood his guidance was not welcome). [[w.humphrey-education-of-a-public-1976]], 243 (Johnson presides at the caucus''s first meeting; Russell later tells him he cannot keep the power). [[w.ritchie-minutes-of-the-senate]], 577–81 (the Democratic Conference, Tuesday, Jan. 3, 1961, 9:45 a.m., Johnson in the chair; Mansfield elected majority leader, Humphrey whip, Smathers secretary, each by acclamation, 577; Mansfield "proposed that the Vice President-elect preside over future Conferences," Clark and Gore among those raising questions, 578; Kefauver''s motion to postpone a week lost, 18 yeas and 45 nays; Holland''s substitute, that the Majority Leader invite the Vice President to attend and ask him, the president pro tempore or any Democratic Senator to preside, agreed to, 46 yeas and 17 nays, 579; Hayden elected president pro tempore, 579; Johnson''s remarks, from the Johnson Library: he will take the oath for his new term and resign at once, 579–81; not Gore''s words as quoted; not the loud protest). Drew Pearson, *Washington Post*, Jan. 18, 1961 (cited by [[w.caro-passage-of-power]], 169). Names: Mansfield, Johnson, Gore. Check: Dallek gives Jan. 5, "seventeen days before taking office" (8), which would be Jan. 3. Check: Mann, 291, gives Gore''s words as "We might as well ask Jack [Kennedy] to come back up and take his turn at presiding," and Jan. 3. Check: Humphrey: Johnson "presided at the first meeting of the caucus" (243).'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: ba4383c8
+          rows:
+            - 'w.caro-passage-of-power 168: 1, 2, 3'
+            - 'w.caro-passage-of-power 169: 4, 5'
+            - 'via w.caro-passage-of-power 169 n.the-next-days.a: 5'
+            - 'via w.caro-passage-of-power 169 n.the-next-days.b: 5'
+            - 'w.dallek-flawed-giant 8: 1, 2, 3, 4'
+            - 'w.humphrey-education-of-a-public-1976 243: 1, 2'
+            - 'w.mann-walls-of-jericho 291–92: 1, 2, 4'
+            - 'via w.mann-walls-of-jericho 291 n.on-january-3-1961: 1, 2, 4'
+            - 'via w.mann-walls-of-jericho 292 n.the-smattering-of-vehement-opposition: 4'
+            - 'w.shesol-mutual-contempt 63–64: 1, 2, 4'
+            - 'w.bernstein-guns-or-butter 8: 1, 2, 4'
+            - 'via w.bernstein-guns-or-butter 8 n.3b: 1, 2, 4'
+            - 'w.mcpherson-political-education 184: 2, 3'
+            - 'w.ritchie-minutes-of-the-senate 577–81: 1'
+            - 'w.ritchie-minutes-of-the-senate 577–81: time'
+            - 'w.cq-weekly-report Jan. 6, 1961, 2: 6'
+            - 'w.cq-weekly-report Jan. 6, 1961, 23: 2'
+        theirs:
+          c: 9eea193a
+          rows:
+            - 'w.caro-passage-of-power 168: 1, 2, 3'
+            - 'w.caro-passage-of-power 169: 4, 5'
+            - 'via w.caro-passage-of-power 169 n.the-next-days.a: 5'
+            - 'via w.caro-passage-of-power 169 n.the-next-days.b: 5'
+            - 'w.dallek-flawed-giant 8: 1, 2, 3, 4'
+            - 'w.humphrey-education-of-a-public-1976 243: 1, 2'
+            - 'w.mann-walls-of-jericho 291–92: 1, 2, 4'
+            - 'via w.mann-walls-of-jericho 291 n.on-january-3-1961: 1, 2, 4'
+            - 'via w.mann-walls-of-jericho 292 n.the-smattering-of-vehement-opposition: 4'
+            - 'w.shesol-mutual-contempt 63–64: 1, 2, 4'
+            - 'w.bernstein-guns-or-butter 8: 1, 2, 4'
+            - 'via w.bernstein-guns-or-butter 8 n.3b: 1, 2, 4'
+            - 'w.mcpherson-political-education 184: 2, 3'
+            - 'w.ritchie-minutes-of-the-senate 577–81: 1'
+            - 'w.ritchie-minutes-of-the-senate 577–81: time'
+            - 'w.cq-weekly-report Nov. 29, 1963, 2076: 6'
+            - 'w.gellman-campaign-of-the-century 296–97: 7'
+        base:
+          c: 0946450e
+          rows:
+            - 'w.caro-passage-of-power 168: 1, 2, 3'
+            - 'w.caro-passage-of-power 169: 4, 5'
+            - 'via w.caro-passage-of-power 169 n.the-next-days.a: 5'
+            - 'via w.caro-passage-of-power 169 n.the-next-days.b: 5'
+            - 'w.dallek-flawed-giant 8: 1, 2, 3, 4'
+            - 'w.humphrey-education-of-a-public-1976 243: 1, 2'
+            - 'w.mann-walls-of-jericho 291–92: 1, 2, 4'
+            - 'via w.mann-walls-of-jericho 291 n.on-january-3-1961: 1, 2, 4'
+            - 'via w.mann-walls-of-jericho 292 n.the-smattering-of-vehement-opposition: 4'
+            - 'w.shesol-mutual-contempt 63–64: 1, 2, 4'
+            - 'w.bernstein-guns-or-butter 8: 1, 2, 4'
+            - 'via w.bernstein-guns-or-butter 8 n.3b: 1, 2, 4'
+            - 'w.mcpherson-political-education 184: 2, 3'
+            - 'w.ritchie-minutes-of-the-senate 577–81: 1'
+            - 'w.ritchie-minutes-of-the-senate 577–81: time'
+        from: git merge lists/cal/196101.yaml
     short: Mansfield majority leader
     time_zone: America/New_York
     variants:
@@ -2839,6 +3085,13 @@ entries:
     c: Eisenhower accepts the resignations of Douglas Dillon as Under Secretary of State, effective Jan. 4, and Franklin Floete as Administrator of General Services, effective Jan. 20.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Dillon, Floete. Check: the place.'
     tags: [ok:name-untagged, name:eisenhower-dwight-d, name:dillon-c-douglas, name:floete-franklin-g, ok:fields-place]
+  - id: cal.1961-01-04.transition-and-staff-2
+    when: Jan. 4
+    date: '1961-01-04'
+    thread: transition-and-staff
+    c: Eisenhower, disappointed but not angry, accepts Dillon's resignation; Nixon, who thinks Dillon unwise to take the new post, sends him a warm letter.
+    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Eisenhower, Dillon, Nixon. Check: the day of Nixon''s letter.'
+    tags: [name:eisenhower-dwight-d, name:dillon-c-douglas, name:nixon-richard-m]
   - id: cal.1961-01-04.malaya
     when: Jan. 4
     date: '1961-01-04'
@@ -2981,6 +3234,34 @@ entries:
         - 'w.wolff-minutes-of-the-senate 872–75: 1'
         - 'w.cq-weekly-report Jan. 6, 1961, 2: 3, 5'
     tags: [name:goldwater-barry-m, name:javits-jacob-k, a:place:new-york-city]
+    conflict:
+      - field: n
+        ours: '[[w.novak-agony-of-the-g]], 37–38; [[w.wolff-minutes-of-the-senate]], 872–75 (the Senate Republican Conference, Thursday, Jan. 5, 1961, 10:07 a.m., thirty-two present; Mundt''s resolution praising Goldwater as chairman of the Senatorial Campaign Committee, unanimous with applause, 873; Javits on the 1962 campaign and Goldwater''s reply, 873–74, no words given; Saltonstall''s nominations, Goldwater chairman of the Campaign Committee, approved unanimously, 874, 877–78; not the press remarks, Goldwater''s pledge or Javits''s dropping his opposition); [[w.cq-weekly-report]], Jan. 6, 1961, 2. See [[cal.1961-01.republican-party-congress]]. Names: Goldwater, Javits. Check: the day; Novak, 37, gives "two days later" than the conference of Jan. 3.'
+        theirs: '[[w.novak-agony-of-the-g]], 37–38; [[w.wolff-minutes-of-the-senate]], 872–75 (the Senate Republican Conference, Thursday, Jan. 5, 1961, 10:07 a.m., thirty-two present; Mundt''s resolution praising Goldwater as chairman of the Senatorial Campaign Committee, unanimous with applause, 873; Javits on the 1962 campaign and Goldwater''s reply, 873–74, no words given; Saltonstall''s nominations, Goldwater chairman of the Campaign Committee, approved unanimously, 874, 877–78; not the press remarks, Goldwater''s pledge or Javits''s dropping his opposition); [[w.gellman-campaign-of-the-century]], 300. See [[cal.1961-01.republican-party-congress]]. Names: Goldwater, Javits. Check: the day; Novak, 37, gives "two days later" than the conference of Jan. 3.'
+        base: '[[w.novak-agony-of-the-g]], 37–38; [[w.wolff-minutes-of-the-senate]], 872–75 (the Senate Republican Conference, Thursday, Jan. 5, 1961, 10:07 a.m., thirty-two present; Mundt''s resolution praising Goldwater as chairman of the Senatorial Campaign Committee, unanimous with applause, 873; Javits on the 1962 campaign and Goldwater''s reply, 873–74, no words given; Saltonstall''s nominations, Goldwater chairman of the Campaign Committee, approved unanimously, 874, 877–78; not the press remarks, Goldwater''s pledge or Javits''s dropping his opposition). See [[cal.1961-01.republican-party-congress]]. Names: Goldwater, Javits. Check: the day; Novak, 37, gives "two days later" than the conference of Jan. 3.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: 95e07d2d
+          rows:
+            - 'w.novak-agony-of-the-g 37–38: 1, 2, 3, 4'
+            - 'via x.1961-01-05.goldwater-remarks-senate-republican-conference: 2'
+            - 'w.wolff-minutes-of-the-senate 872–75: 1'
+            - 'w.cq-weekly-report Jan. 6, 1961, 2: 3, 5'
+        theirs:
+          c: 15ad766b
+          rows:
+            - 'w.novak-agony-of-the-g 37–38: 1, 2, 3, 4'
+            - 'via x.1961-01-05.goldwater-remarks-senate-republican-conference: 2'
+            - 'w.wolff-minutes-of-the-senate 872–75: 1'
+            - 'w.gellman-campaign-of-the-century 300: 1, 2, 3, 4'
+        base:
+          c: 15ad766b
+          rows:
+            - 'w.novak-agony-of-the-g 37–38: 1, 2, 3, 4'
+            - 'via x.1961-01-05.goldwater-remarks-senate-republican-conference: 2'
+            - 'w.wolff-minutes-of-the-senate 872–75: 1'
+        from: git merge lists/cal/196101.yaml
     time_range:
       - 1961-01-05T14:00Z
       - 1961-01-05T22:00Z
@@ -3818,6 +4099,16 @@ entries:
     c: 'Senate Republicans name committees. Policy: Bridges chairman; Saltonstall, Young, Dirksen, Kuchel, Margaret Chase Smith, Aiken, Schoeppel, Goldwater and Cooper continue; Bennett, John M. Butler and Morton added. Campaign, under Goldwater: Beall, John J. Williams, Dworshak, Clifford Case, Mundt, Hruska, Hugh Scott, Prouty and Miller; Beall the only holdover.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 2. Names: Bridges, Saltonstall, Young, Dirksen, Kuchel, Margaret Chase Smith, Aiken, Schoeppel, Goldwater, Cooper, Bennett, Butler, Morton, Beall, Williams, Dworshak, Case, Mundt, Hruska, Scott, Prouty, Miller.'
     tags: [name:bridges-henry-s, name:saltonstall-leverett, name:young-milton-r, name:dirksen-everett, name:kuchel-thomas-h, name:smith-margaret-chase, name:aiken-george-d, name:schoeppel-andrew-f, name:goldwater-barry-m, name:cooper-john-sherman, name:bennett-wallace-f, name:butler-john-m, name:morton-thruston-b, name:beall-james-g, name:williams-john-j, name:dworshak-henry-c, name:case-clifford-p, name:mundt-karl-e, name:hruska-roman-l, name:scott-hugh-d-jr, name:prouty-winston-l, name:miller-jack-r, congress:87]
+  - id: cal.1961-01-05.republican-party-congress-4
+    when: Jan. 5
+    date: '1961-01-05'
+    place: washington
+    thread: republican-party-congress
+    also: [goldwater]
+    part_of: cal.1961-01-05.republican-party-congress
+    c: 'Goldwater observes that Republicans did well in the West but the ticket lost decisively in New York, the Governor''s fault; possibly meaning Rockefeller''s character, he says: "We cannot afford and we will not gloss over any attempts which ambitious men make to tear down, as an aid to their own careers," the President, Vice President or other leaders.'
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Goldwater, Rockefeller.'
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson]
   - id: cal.1961-01-05.republican-party-congress-3
     when: Jan. 5
     date: '1961-01-05'
@@ -3949,7 +4240,125 @@ entries:
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: date'
         - 'w.cq-weekly-report Jan. 13, 1961, 52: 7'
-    tags: [name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b, name:lodge-henry-cabot, name:byrd-harry-f, name:thurmond-strom, name:goldwater-barry-m, name:quinn-william-f, a:place:hawaii]
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b, name:lodge-henry-cabot, name:byrd-harry-f, name:thurmond-strom, name:goldwater-barry-m, name:quinn-william-f, a:place:hawaii, name:rayburn-sam, name:mansfield-mike, name:humphrey-hubert-h, name:earl-mazo]
+    conflict:
+      - field: c
+        ours: 'Electoral votes counted in joint session, Nixon presiding. Hawaii''s three certificates: on Nixon''s proposal, without objection, Governor Quinn''s of the Kennedy electors, after the recount. Kennedy 303, Nixon 219, Harry Byrd 15. For Vice President, Johnson 303, Lodge 219, Thurmond 14, Goldwater 1. Nixon: "This is the first time in 100 years that a candidate for the Presidency announced the result of an election in which he was defeated and announced the victory of his opponent." Kennedy and Johnson declared elected. Nixon: no more striking example of the stability of the constitutional system, since however close an election, losers accept the verdict and support the winners; "heartfelt best wishes" to Kennedy and Johnson in a cause bigger than any man or party.'
+        theirs: 'Electoral votes counted in joint session, Nixon presiding. Hawaii''s three certificates: on Nixon''s proposal, without objection, Governor Quinn''s of the Kennedy electors, after the recount. Kennedy 303, Nixon 219, Harry Byrd 15. For Vice President, Johnson 303, Lodge 219, Thurmond 14, Goldwater 1. Nixon: "This is the first time in 100 years that a candidate for the Presidency announced the result of an election in which he was defeated and announced the victory of his opponent." Kennedy and Johnson declared elected. Rayburn gavels the session to order at 12:55 p.m.; Nixon puts an arm round his shoulder and wishes him a happy seventy-ninth birthday, and, announcing Alabama''s votes, remarks, "The gentleman from Virginia is now in the lead for the Presidency." The chamber gives Nixon a long ovation and Rayburn, who never applauded a speech there, claps. Mansfield: "What a way to go ... with dignity and with head held high"; Humphrey calls the remarks "one of the truly historic messages ... gracious"; *Time* writes of an ovation "to a good loser who makes a gracious gesture." Nixon calls his defeat and Kennedy''s victory an "eloquent example of the stability of our constitutional system." Nixon asks Rayburn''s leave to speak in an "unprecedented situation," Earl Mazo having warned him that some in the press gallery mean to write against his conduct; he speaks of fourteen years in office and a hard campaign, congratulates the winners, and declares Kennedy and Johnson elected "in that spirit."'
+        base: 'Electoral votes counted in joint session, Nixon presiding. Hawaii''s three certificates: on Nixon''s proposal, without objection, Governor Quinn''s of the Kennedy electors, after the recount. Kennedy 303, Nixon 219, Harry Byrd 15. For Vice President, Johnson 303, Lodge 219, Thurmond 14, Goldwater 1. Nixon: "This is the first time in 100 years that a candidate for the Presidency announced the result of an election in which he was defeated and announced the victory of his opponent." Kennedy and Johnson declared elected.'
+        from: git merge lists/cal/196101.yaml
+      - field: cuts
+        ours:
+          -
+            - 58
+            - '1'
+          -
+            - 188
+            - '2'
+          -
+            - 227
+            - '3'
+          -
+            - 297
+            - '4'
+          -
+            - 482
+            - '5'
+          -
+            - 520
+            - '6'
+          -
+            - 771
+            - '7'
+        theirs:
+          -
+            - 58
+            - '1'
+          -
+            - 188
+            - '2'
+          -
+            - 227
+            - '3'
+          -
+            - 297
+            - '4'
+          -
+            - 482
+            - '5'
+          -
+            - 520
+            - '6'
+          -
+            - 766
+            - '7'
+          -
+            - 1087
+            - '8'
+          -
+            - 1201
+            - '9'
+          -
+            - 1509
+            - '10'
+        base:
+          -
+            - 58
+            - '1'
+          -
+            - 188
+            - '2'
+          -
+            - 227
+            - '3'
+          -
+            - 297
+            - '4'
+          -
+            - 482
+            - '5'
+          -
+            - 520
+            - '6'
+        from: git merge lists/cal/196101.yaml
+      - field: n
+        ours: '[107 Cong. Rec. 288–291](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-4-2.pdf#page=2) (1961). Byrd''s fifteen: Mississippi''s eight and six of Alabama''s eleven, unpledged electors; one Oklahoma elector, Republican, who gave Goldwater his vote for Vice President. [[w.kallina-kennedy-v-nixon]], 188–89 (the session; Hawaii''s certificates; Nixon''s declaration); [[w.ambrose-nixon-1987]], 608 (the count); [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.nixon-six-crises]], 415–16 (the count; Nixon''s statement, at Mazo''s suggestion; Rayburn''s thanks); [[w.cq-weekly-report]], Dec. 2, 1960, ii. The Senate sat from noon to 3:51 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D8](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=6). The House sat from noon to 1:58 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D8](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=6). [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Jan. 13, 1961, 52. See [[cal.1960-11-08.elections-1960]]. Names: Nixon, Johnson, Lodge, Byrd, Thurmond, Goldwater, Quinn.'
+        theirs: '[107 Cong. Rec. 288–291](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-4-2.pdf#page=2) (1961). Byrd''s fifteen: Mississippi''s eight and six of Alabama''s eleven, unpledged electors; one Oklahoma elector, Republican, who gave Goldwater his vote for Vice President. [[w.kallina-kennedy-v-nixon]], 188–89 (the session; Hawaii''s certificates; Nixon''s declaration); [[w.ambrose-nixon-1987]], 608 (the count); [[w.gellman-campaign-of-the-century]], ix–xi, 289. [[w.nixon-six-crises]], 415–16 (the count; Nixon''s statement, at Mazo''s suggestion; Rayburn''s thanks). The Senate sat from noon to 3:51 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D8](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=6). The House sat from noon to 1:58 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D8](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=6). See [[cal.1960-11-08.elections-1960]]. Names: Nixon, Johnson, Lodge, Byrd, Thurmond, Goldwater, Quinn, Mansfield, Humphrey, Mazo.'
+        base: '[107 Cong. Rec. 288–291](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-4-2.pdf#page=2) (1961). Byrd''s fifteen: Mississippi''s eight and six of Alabama''s eleven, unpledged electors; one Oklahoma elector, Republican, who gave Goldwater his vote for Vice President. [[w.kallina-kennedy-v-nixon]], 188–89 (the session; Hawaii''s certificates; Nixon''s declaration); [[w.ambrose-nixon-1987]], 608 (the count). [[w.nixon-six-crises]], 415–16 (the count; Nixon''s statement, at Mazo''s suggestion; Rayburn''s thanks). The Senate sat from noon to 3:51 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D8](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=6). The House sat from noon to 1:58 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D8](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=6). See [[cal.1960-11-08.elections-1960]]. Names: Nixon, Johnson, Lodge, Byrd, Thurmond, Goldwater, Quinn.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: b914e941
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-4-2.pdf#page=2: 1, 2, 3, 4, 5, 6'
+            - 'w.kallina-kennedy-v-nixon 188–89: 1, 2, 6'
+            - 'w.nixon-six-crises 415–16: 1, 3, 5, 6'
+            - 'via w.nixon-six-crises 416 n.text: 5'
+            - 'w.ambrose-nixon-1987 608: ?'
+            - 'w.cq-weekly-report Nov. 25, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
+            - 'w.cq-weekly-report Dec. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Jan. 13, 1961, 52: 7'
+        theirs:
+          c: e62dafc1
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-4-2.pdf#page=2: 1, 2, 3, 4, 5, 6'
+            - 'w.kallina-kennedy-v-nixon 188–89: 1, 2, 6'
+            - 'w.nixon-six-crises 415–16: 1, 3, 5, 6'
+            - 'via w.nixon-six-crises 416 n.text: 5'
+            - 'w.ambrose-nixon-1987 608: ?'
+            - 'w.gellman-campaign-of-the-century ix–xi: 3, 7, 8, 9, 10'
+            - 'w.gellman-campaign-of-the-century 289: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10'
+        base:
+          c: 919d415a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-4-2.pdf#page=2: 1, 2, 3, 4, 5, 6'
+            - 'w.kallina-kennedy-v-nixon 188–89: 1, 2, 6'
+            - 'w.nixon-six-crises 415–16: 1, 3, 5, 6'
+            - 'via w.nixon-six-crises 416 n.text: 5'
+            - 'w.ambrose-nixon-1987 608: ?'
+        from: git merge lists/cal/196101.yaml
     time_range:
       - 1961-01-06T17:00Z
       - 1961-01-06T20:51Z
@@ -4809,6 +5218,16 @@ entries:
     c: 'The Republican National Committee unanimously asks Morton to remain chairman, on Hinman''s resolution seconded from Arizona, California, Illinois, Kentucky and Ohio; Morton will, not saying how long. In a prepared speech: the loss certified, like a winning touchdown in a questionable goal-line play; the record not repudiated and the party in good shape; no clear Democratic mandate; no new Mackinac conference needed; strengthen for 1962, or the 1964 nomination is hardly worth having. The Committee ratifies Theodore S. Ryan of Sharon, Conn., to replace Alcorn on it. Morton''s Senate seat in Kentucky is up in 1962.'
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Morton, Hinman, Ryan, Alcorn.'
     tags: [name:morton-thruston-b, name:hinman-george-l, name:theodore-s-ryan, name:alcorn-h-meade]
+  - id: cal.1961-01-06.republican-party-5
+    when: Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: republican-party
+    also: [goldwater]
+    part_of: cal.1961-01-06.republican-party
+    c: 'At the Committee''s luncheon Eisenhower notes that the party has failed to win Congress from 1954 through 1960: "no matter how hard we have worked, we can still do better"; work to regain it in 1962.'
+    n: '[[w.gellman-campaign-of-the-century]], 303. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1961-01-06.republican-party-3
     when: Jan. 6
     date: '1961-01-06'
@@ -4826,6 +5245,15 @@ entries:
     c: Magnuson, chairman of Senate Commerce, introduces S. 204 to revoke for good the equal time requirement of section 315(a) of the Communications Act for candidates for President and Vice President.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 52. Names: Magnuson.'
     tags: [name:magnuson-warren-g]
+  - id: cal.1961-01-06.press-and-broadcasting-3
+    when: Jan. 6
+    date: '1961-01-06'
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    part_of: cal.1961-01-06.press-and-broadcasting-2
+    c: 'Assignment to Nixon, he says, was to them "a penalty." His examples: Remo''s welcome and an editor who sent a young reporter to Nixon only once sure he was a Kennedy fan. Against the gossip that Nixon ran "a me-too campaign," he says Nixon attacked Kennedy regularly but voters did not hear it; "slanted reporting . . . demands exposure."'
+    n: '[[w.gellman-campaign-of-the-century]], 312–13. Names: Edwards, Remo, Nixon, Kennedy.'
+    tags: [name:willard-edwards, name:mario-remo, name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1961-01-06.transition-and-staff-2
     when: Jan. 6
     date: '1961-01-06'
@@ -4834,6 +5262,36 @@ entries:
     c: Eisenhower accepts the resignations, effective Jan. 20, of George T. Moore, Assistant Secretary of Commerce; Philip A. Ray, Under Secretary of Commerce; John J. Allen Jr., Under Secretary of Commerce for Transportation; and Glenn L. Emmons, Commissioner of Indian Affairs.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Moore, Ray, Allen, Emmons. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:moore-george-t, name:ray-philip-a, name:allen-john-j-jr, name:emmons-glenn-l, ok:fields-place]
+  - id: cal.1961-01-06.transition-and-staff-3
+    when: Jan. 6
+    date: '1961-01-06'
+    thread: transition-and-staff
+    c: Eisenhower writes to Nixon that he is sorry he cannot address him as "Mr. President."
+    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Eisenhower, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
+  - id: cal.1961-01-06.press-and-broadcasting-2
+    when: Jan. 6
+    date: '1961-01-06'
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: 'Willard Edwards of the *Chicago Tribune*, who followed Nixon from late July, speaks on "Did Biased Reporters Cost Nixon the Election?": of one hundred correspondents he polled, half favored Kennedy, and of those, "outspoken in their hatred and contempt" for Nixon, "They regarded service with Kennedy as a lover regards a honeymoon."{1} He holds Nixon has "a prima facie case for the charge that animosity for Nixon . . . did creep into dispatches."{2}'
+    n: '[[w.gellman-campaign-of-the-century]], 312–13. Names: Edwards, Nixon, Kennedy.'
+    src:
+      c: 261e14f3
+      rows:
+        - 'w.gellman-campaign-of-the-century 312: 1'
+        - 'w.gellman-campaign-of-the-century 313: 2'
+    tags: [name:willard-edwards, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1961-01-06.elections-1960-2
+    when: Jan. 6
+    date: '1961-01-06'
+    place: washington
+    thread: elections-1960
+    also: [electoral-college]
+    part_of: cal.1961-01-06.elections-1960
+    c: 'Nixon: "Those who lose accept the verdict and support those who win"; he offers Kennedy and Johnson his "heartfelt best wishes."'
+    n: '[[w.gellman-campaign-of-the-century]], 301. Names: Nixon, Kennedy, Johnson.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b]
   - id: cal.1961-01-06.foreign-aid-3
     when: Jan. 6
     date: '1961-01-06'
@@ -5711,7 +6169,75 @@ entries:
         - 'w.sorensen-counselor 219–20: ?'
         - 'w.sorensen-counselor 219: 5'
         - 'w.cq-weekly-report Jan. 13, 1961, 42: 6'
-    tags: [name:kennedy-john-f, name:sorensen-theodore-c, state:ma, a:place:massachusetts]
+    tags: [name:kennedy-john-f, name:sorensen-theodore-c, state:ma, a:place:massachusetts, name:nathan-m-pusey]
+    conflict:
+      - field: c
+        ours: The President-elect to the Massachusetts Legislature and the Harvard Overseers. The address is his "Farewell to Massachusetts," drafted by Sorensen. History, he says, will judge officeholders by four questions, of courage, judgment, integrity and dedication; he hopes these will mark the government's conduct "in the four stormy years that lie ahead," and asks help and prayers. A government, he says, cannot be chosen merely on color, creed or party, nor do competence, loyalty and stature alone suffice; of those to whom much is given, much is required.
+        theirs: 'The President-elect to the Massachusetts Legislature and the Harvard Overseers. The address is his "Farewell to Massachusetts," drafted by Sorensen. At Harvard, mobbed by students, he jokes that he has come to review their grades with President Nathan Pusey and will protect their interests; to the Legislature he promises courage, integrity and dedication: "These are the qualities which, with God''s help, this son of Massachusetts hopes will characterize our government''s conduct in the four stormy years that lie ahead."'
+        base: The President-elect to the Massachusetts Legislature and the Harvard Overseers. The address is his "Farewell to Massachusetts," drafted by Sorensen.
+        from: git merge lists/cal/196101.yaml
+      - field: cuts
+        ours:
+          -
+            - 79
+            - '2'
+          -
+            - 148
+            - '5'
+          -
+            - 555
+            - '6'
+        theirs:
+          -
+            - 79
+            - '2'
+          -
+            - 148
+            - '5'
+          -
+            - 523
+            - '6'
+        base:
+          -
+            - 79
+            - '2'
+          -
+            - 148
+            - '5'
+        from: git merge lists/cal/196101.yaml
+      - field: n
+        ours: '[[w.schlesinger-thousand-days-1965]], 162 (Kennedy "came to Cambridge to address the Massachusetts Legislature and attend a meeting of the Harvard Board of Overseers," then, "After luncheon," to Schlesinger''s house); [[w.odonnell-johnny-we-hardly-knew]], 274 (the Massachusetts legislature, the Harvard Overseers, then the meeting at Schlesinger''s house); [[w.sorensen-kennedy]], 233–34 (the legislature; the Overseers); [[w.sorensen-counselor]], 219–20 (Kennedy''s "Farewell to Massachusetts," delivered Jan. 9, drafted by Sorensen at the height of the transition; the "city upon a hill" from Winthrop and questions on integrity borrowed from Roosevelt; Kennedy''s parents thought it should have been kept for the inaugural; not Cambridge, the Overseers or the other business of the day); [[w.schlesinger-journals]], 102 (the afternoon at 109 Irving Street, arrival about 2:20, departure "shortly after 5"; not the Legislature or the Overseers); [[w.sorensen-counselor]], 219; [[w.cq-weekly-report]], Jan. 13, 1961, 42. Split under R25b: the afternoon at Schlesinger''s house is [[cal.1961-01-09.transition-and-staff-2]]; no page read gives an hour for the address or the Overseers ([[w.odonnell-johnny-we-hardly-knew]], 274; [[w.schlesinger-thousand-days-1965]], 162, has them before "luncheon"). See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Sorensen. Check: the address''s text.'
+        theirs: '[[w.schlesinger-thousand-days-1965]], 162 (Kennedy "came to Cambridge to address the Massachusetts Legislature and attend a meeting of the Harvard Board of Overseers," then, "After luncheon," to Schlesinger''s house); [[w.odonnell-johnny-we-hardly-knew]], 274 (the Massachusetts legislature, the Harvard Overseers, then the meeting at Schlesinger''s house); [[w.sorensen-kennedy]], 233–34 (the legislature; the Overseers); [[w.sorensen-counselor]], 219–20 (Kennedy''s "Farewell to Massachusetts," delivered Jan. 9, drafted by Sorensen at the height of the transition; the "city upon a hill" from Winthrop and questions on integrity borrowed from Roosevelt; Kennedy''s parents thought it should have been kept for the inaugural; not Cambridge, the Overseers or the other business of the day); [[w.schlesinger-journals]], 102 (the afternoon at 109 Irving Street, arrival about 2:20, departure "shortly after 5"; not the Legislature or the Overseers); [[w.sorensen-counselor]], 219; [[w.gellman-campaign-of-the-century]], 300–301. Split under R25b: the afternoon at Schlesinger''s house is [[cal.1961-01-09.transition-and-staff-2]]; no page read gives an hour for the address or the Overseers ([[w.odonnell-johnny-we-hardly-knew]], 274; [[w.schlesinger-thousand-days-1965]], 162, has them before "luncheon"). See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Sorensen, Pusey. Check: the address''s text.'
+        base: '[[w.schlesinger-thousand-days-1965]], 162 (Kennedy "came to Cambridge to address the Massachusetts Legislature and attend a meeting of the Harvard Board of Overseers," then, "After luncheon," to Schlesinger''s house); [[w.odonnell-johnny-we-hardly-knew]], 274 (the Massachusetts legislature, the Harvard Overseers, then the meeting at Schlesinger''s house); [[w.sorensen-kennedy]], 233–34 (the legislature; the Overseers); [[w.sorensen-counselor]], 219–20 (Kennedy''s "Farewell to Massachusetts," delivered Jan. 9, drafted by Sorensen at the height of the transition; the "city upon a hill" from Winthrop and questions on integrity borrowed from Roosevelt; Kennedy''s parents thought it should have been kept for the inaugural; not Cambridge, the Overseers or the other business of the day); [[w.schlesinger-journals]], 102 (the afternoon at 109 Irving Street, arrival about 2:20, departure "shortly after 5"; not the Legislature or the Overseers); [[w.sorensen-counselor]], 219. Split under R25b: the afternoon at Schlesinger''s house is [[cal.1961-01-09.transition-and-staff-2]]; no page read gives an hour for the address or the Overseers ([[w.odonnell-johnny-we-hardly-knew]], 274; [[w.schlesinger-thousand-days-1965]], 162, has them before "luncheon"). See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Sorensen. Check: the address''s text.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: f12aee05
+          rows:
+            - 'w.schlesinger-thousand-days-1965 162: 2'
+            - 'w.sorensen-kennedy 233–34: 2'
+            - 'w.odonnell-johnny-we-hardly-knew 274: 2'
+            - 'w.sorensen-counselor 219–20: ?'
+            - 'w.sorensen-counselor 219: 5'
+            - 'w.cq-weekly-report Jan. 13, 1961, 42: 6'
+        theirs:
+          c: a6f16ec7
+          rows:
+            - 'w.schlesinger-thousand-days-1965 162: 2'
+            - 'w.sorensen-kennedy 233–34: 2'
+            - 'w.odonnell-johnny-we-hardly-knew 274: 2'
+            - 'w.sorensen-counselor 219–20: ?'
+            - 'w.sorensen-counselor 219: 5'
+            - 'w.gellman-campaign-of-the-century 300–301: 6'
+        base:
+          c: 45c76fe3
+          rows:
+            - 'w.schlesinger-thousand-days-1965 162: 2'
+            - 'w.sorensen-kennedy 233–34: 2'
+            - 'w.odonnell-johnny-we-hardly-knew 274: 2'
+            - 'w.sorensen-counselor 219–20: ?'
+            - 'w.sorensen-counselor 219: 5'
+        from: git merge lists/cal/196101.yaml
   - id: cal.1961-01-09.laos
     when: Jan. 9
     date: '1961-01-09'
@@ -6384,6 +6910,37 @@ entries:
     c: 'Dulles further: he concurred in the 1960 comments; the Inspection and Review Staff abolished, planning revised, area divisions given one operations staff in place of separate intelligence, counterintelligence and covert action sections, the Special Staffs delimited. Reviews have pointed to more authority for the field, scientific collection, political action in underdeveloped areas and "covert limited warfare."'
     n: '[FRUS 1961–63, XXV, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v25/d83). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-01-09.intelligence]]. Names: Dulles.'
     tags: [name:dulles-allen-w]
+  - id: cal.1961-01-09.republican-party-2
+    when: Jan. 9
+    date: '1961-01-09'
+    thread: republican-party
+    c: Eisenhower, principal speaker at a dinner for Nixon's forty-eighth birthday, though he meant to leave after the first course, stays the whole evening to pay "tribute to one who has served his country well, and certainly in these long 8 years has been one of the mainstays of the Republican administration and to me personally has been not only an invaluable associate in Government but a warm friend."
+    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Eisenhower, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
+    time_range:
+      - 1961-01-09T23:00Z
+      - 1961-01-10T03:00Z
+    time_band: evening
+    time_zone: America/New_York
+  - id: cal.1961-01-09.republican-party-3
+    when: Jan. 9
+    date: '1961-01-09'
+    thread: republican-party
+    c: 'Eisenhower breakfasts privately with Goldwater, chairman of the Senate campaign committee, who with Representative William Miller, absent, wants his help in raising money and a speech to their groups that summer; he agrees. Goldwater, for party unity: if Republicans do not win the 1962 elections, the "presidential nomination might not mean much to anyone."'
+    n: '[[w.gellman-campaign-of-the-century]], 303. Names: Eisenhower, Goldwater, Miller.'
+    tags: [name:eisenhower-dwight-d, name:goldwater-barry-m, name:miller-william-e]
+  - id: cal.1961-01-09.republican-party-4
+    when: Jan. 9
+    date: '1961-01-09'
+    thread: republican-party
+    also: [elections-1960]
+    c: W. N. Ethridge, an Oxford, Miss., attorney, writes Nixon that the campaign has made Mississippi a two-party State; Republicans must stop "trying to reduce the Southern white man and woman to the second class citizenship the negroes admit they rate," and join the conservative white South, or a third party will soon arise.{1} Nixon ignores the advice.{2}
+    n: '[[w.gellman-campaign-of-the-century]], 322. Names: Ethridge, Nixon.'
+    src:
+      c: 4062f51a
+      rows:
+        - 'w.gellman-campaign-of-the-century 322: 1, 2'
+    tags: [name:w-n-ethridge, name:nixon-richard-m, ok:fields-place]
   - id: cal.1961-01-09.farm
     when: Jan. 9–12
     date: '1961-01-09'
@@ -8067,7 +8624,81 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 31: 1, 2, 3'
         - 'w.cq-weekly-report Jan. 13, 1961, 53: 4'
         - 'w.cq-weekly-report Jan. 13, 1961, iv: 5'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): the message answered the Democrats'' charge of a "do-nothing president" who would rather golf than run the country, and challenged the incoming government to match its record ([[w.gellman-campaign-of-the-century]], 304).'
     tags: [name:eisenhower-dwight-d]
+    conflict:
+      - field: c
+        ours: 'Eisenhower''s last State of the Union, in writing, read in the House. The eight years reviewed. He thanks Congress and his administration and extends good wishes to the new President, whose proposals will follow; this time, he says, he lays out no course of his own. America is strong, but the continuing Communist menace abroad leaves "little room for complacency," and problems, unlike administrations, rarely have terminal dates. A new economic vitality without inflation; spending raised to meet duties abroad and at home; for the first time in peacetime, forces sufficient to deter and if need be destroy predatory forces. The second time in eight years not delivered in person. CQ: the other time was in 1956, after his heart attack.'
+        theirs: 'Eisenhower''s last State of the Union, in writing, read in the House. The eight years reviewed. Among them: the Korean War ended; crises at Suez, in Lebanon, over Quemoy and Matsu and Cuba met without military intervention; deterrents of missiles, aircraft and nuclear-powered vessels adequate, Kennedy''s "bomber gap" and "missile gap" "fiction"; the St. Lawrence Seaway and interstate highways; taxes cut, the budget balanced; Alaska and Hawaii admitted.'
+        base: Eisenhower's last State of the Union, in writing, read in the House. The eight years reviewed.
+        from: git merge lists/cal/196101.yaml
+      - field: cuts
+        ours:
+          -
+            - 68
+            - '1'
+          -
+            - 94
+            - '2'
+          -
+            - 265
+            - '4'
+          -
+            - 682
+            - '3'
+          -
+            - 738
+            - '5'
+        theirs:
+          -
+            - 68
+            - '1'
+          -
+            - 94
+            - '2'
+          -
+            - 454
+            - '3'
+        base:
+          -
+            - 68
+            - '1'
+          -
+            - 94
+            - '2'
+        from: git merge lists/cal/196101.yaml
+      - field: n
+        ours: 'Annual Message to the Congress on the State of the Union, [1960–61 Pub. Papers 913](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=965) (Jan. 12, 1961). H. Doc. No. 1, 87th Cong.: [107 Cong. Rec. 644](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-8-1.pdf) (1961). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 53 (the bomber gap "always a fiction"; the missile gap "the same"); [[w.cq-weekly-report]], Jan. 13, 1961, 31. The House sat from noon to 12:48 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D12](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=10). [[w.cq-weekly-report]], Jan. 13, 1961, 53. [[w.cq-weekly-report]], Jan. 13, 1961, iv. Check: CQ, Jan. 13, 1961, 31 and iv, applies "little room for complacency" to the Communist menace abroad; its text of the message (55) says it of the economy. See [[cal.1960-01-07.program]]. Names: Eisenhower.'
+        theirs: 'Annual Message to the Congress on the State of the Union, [1960–61 Pub. Papers 913](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=965) (Jan. 12, 1961). H. Doc. No. 1, 87th Cong.: [107 Cong. Rec. 644](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-8-1.pdf) (1961). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 53 (the bomber gap "always a fiction"; the missile gap "the same"); [[w.gellman-campaign-of-the-century]], 303. The House sat from noon to 12:48 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D12](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=10). See [[cal.1960-01-07.program]]. Names: Eisenhower.'
+        base: 'Annual Message to the Congress on the State of the Union, [1960–61 Pub. Papers 913](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=965) (Jan. 12, 1961). H. Doc. No. 1, 87th Cong.: [107 Cong. Rec. 644](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-8-1.pdf) (1961). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 53 (the bomber gap "always a fiction"; the missile gap "the same"). The House sat from noon to 12:48 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D12](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=10). See [[cal.1960-01-07.program]]. Names: Eisenhower.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: 992e0480
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=965: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-8-1.pdf: 1, 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 53: 1'
+            - 'w.cq-weekly-report Jan. 13, 1961, 31: 1, 2, 3'
+            - 'w.cq-weekly-report Jan. 13, 1961, 53: 4'
+            - 'w.cq-weekly-report Jan. 13, 1961, iv: 5'
+        theirs:
+          c: a23cb1f0
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=965: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-8-1.pdf: 1, 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 53: 1'
+            - 'w.gellman-campaign-of-the-century 303: 3'
+        base:
+          c: a7a607b3
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=965: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-8-1.pdf: 1, 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 53: 1'
+        from: git merge lists/cal/196101.yaml
     short: Eisenhower's last State of the Union
     time_range:
       - 1961-01-12T17:00Z
@@ -8902,6 +9533,14 @@ entries:
     c: 'De Gaulle to General Crépin, commander in chief in Algeria: the forces'' conduct through the recent weeks, in operations, order and protection of the referendum, exemplary; he understands how the transformation of Algeria is felt in soldiers'' hearts, but France must take the solution the world of today commands. Its army has again proved the army of France, and order must succeed everywhere in Algeria, after six years of effort.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 20-21. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Crépin.'
     tags: [name:de-gaulle-charles, name:jean-crepin]
+  - id: cal.1961-01-12.press-and-broadcasting
+    when: Jan. 12
+    date: '1961-01-12'
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: 'Klein answers Knebel: neither Nixon nor his staff has a "vendetta against the press" or has named biased reporting as the cause of defeat, and there is no "little list" or "black list"; Nixon heard that Republican Congressmen were about to attack newsmen and dismissed the rumor.'
+    n: '[[w.gellman-campaign-of-the-century]], 312. Names: Klein, Nixon, Knebel. Check: the day, from the date of the letter in Gellman''s note.'
+    tags: [name:klein-herbert-g, name:nixon-richard-m, name:fletcher-knebel]
   - id: cal.1961-01-12.economy
     when: Jan. 12–15
     date: '1961-01-12'
@@ -8950,6 +9589,15 @@ entries:
     c: 'Eisenhower''s message, on the world since 1953: Communism exploits the wish for freedom; peace since the Korean armistice; the UN backed over Suez, forces sent to and withdrawn from Lebanon; Quemoy''s bombardment met with support for the Republic of China; Communist penetration of Cuba a serious threat; Guatemala and Iran freed, Austria and Trieste settled, West Berlin free; SEATO, a stronger NATO and OAS, the Anzus and Japan treaties, CENTO; Atoms for Peace, inspection and test suspension pursued; the UN''s condemnations on Tibet and Hungary and its Congo actions backed; the Antarctic treaty; a better information agency; Soviet exchanges.'
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 53. See [[cal.1961-01-12.program]].'
     tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1961-01-12.program-12
+    when: Jan. 12
+    date: '1961-01-12'
+    place: washington
+    thread: program
+    part_of: cal.1961-01-12.program
+    c: He claims farm improvements with more needed; the National Defense Education Act; NASA; the Civil Rights Acts of 1957 and 1960; care for the aged and veterans; urban renewal; peace through preparedness. But the communists have advanced in Laos, Cuba and Africa, Berlin stays explosive, and growth and jobs are needed at home.
+    n: '[[w.gellman-campaign-of-the-century]], 303–4. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1961-01-12.program-3
     when: Jan. 12
     date: '1961-01-12'
@@ -9530,6 +10178,14 @@ entries:
     c: 'CQ lists 220 policy statements Kennedy made from his acceptance speech of July 15 to the eve of the election that he implicitly or explicitly promised to carry out: National Security 15, Foreign Policy 54, Labor and Welfare 41, Agriculture 21, Natural Resources 24, Commerce 14, Economic Policy 16, General Government and Judiciary 35. It sets apart seven priorities: farm, care for the aged within 30 days, school construction, naturalized citizens, retaliatory power, an African education conference and West Virginia.'
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–42 (the list; priorities, 33). Each statement is told at its day. Names: Kennedy.'
     tags: [name:kennedy-john-f]
+  - id: cal.1961-01-13.transition-and-staff-4
+    when: Jan. 13
+    date: '1961-01-13'
+    thread: transition-and-staff
+    also: [transition-and-staff-cabinet]
+    c: 'At the last Cabinet meeting, a farewell, Eisenhower, by Snyder, is "sputtering like mad" at not getting away early to Camp David: Mamie, their son having learned of the President''s high blood pressure, wants Snyder to take it again and call her with the reading; Snyder refuses.'
+    n: '[[w.gellman-campaign-of-the-century]], 304. Names: Eisenhower, Snyder, Mamie Eisenhower, John Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:snyder-howard-mcc, name:mamie-eisenhower, name:eisenhower-john-s-d, ok:fields-place]
   - id: cal.1961-01-13.antisubversion
     when: By Jan. 13
     date: '1961-01-13'
@@ -10195,6 +10851,14 @@ entries:
     c: Eisenhower accepts the resignations, effective Jan. 20, of Perry W. Morton as Assistant Attorney General, Edward Foss Wilson as Assistant Secretary of Health, Education and Welfare, and Karl Harr Jr. as Special Assistant for Security Operations Coordination.
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, 105 (resignations listed as effective Jan. 20). Names: Eisenhower, Morton, Wilson, Harr. Check: the place (the capital of the government whose act it is).'
     tags: [name:morton-perry-w, name:wilson-edward-foss, name:harr-karl-g-jr, name:eisenhower-dwight-d]
+  - id: cal.1961-01-14.transition-and-staff-3
+    when: Jan. 14–15
+    date: '1961-01-14'
+    place: camp-david
+    thread: transition-and-staff
+    c: Eisenhower spends the last weekend of his term at Camp David on a speech he has been contemplating for many months.
+    n: '[[w.gellman-campaign-of-the-century]], 304. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1961-01-15.goldwater
     when: Jan. 15
     date: '1961-01-15'
@@ -10447,7 +11111,7 @@ entries:
     thread: transition-and-staff
     also: [republican-party]
     c: 'Nixon to Eisenhower: "the verdict of history will be that the country has never had an administration which set a higher standard for honesty, efficiency and dedication"; the American people "have enjoyed the best eight years in their history"; "never in this nation''s history has one man in public owed so much to another as I owe to you."'
-    n: '[[w.ambrose-nixon-1987]], 628. To check: RN to DE, Jan. 15, 1961, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 628 n.10). Names: Nixon, Eisenhower.'
+    n: '[[w.ambrose-nixon-1987]], 628; [[w.gellman-campaign-of-the-century]], 302–3 (Nixon''s thanks). To check: RN to DE, Jan. 15, 1961, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 628 n.10). Names: Nixon, Eisenhower.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1961-01-15.france
     when: Jan. 15
@@ -11056,6 +11720,23 @@ entries:
     thread: africa-algeria-morocco
     c: The rebellion's provisional government (G.P.R.A.) says it is ready to open negotiations with the French government.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology).'
+  - id: cal.1961-01-16.elections-1960-kennedy
+    when: Jan. 16
+    date: '1961-01-16'
+    thread: elections-1960-kennedy
+    also: [elections-1960-religion]
+    c: 'Kennedy and Billy Graham meet, then hold a press conference. Graham: Kennedy has promoted a better understanding between Catholics and Protestants, and his victory has reduced the chance of religion being an issue in later presidential elections; he "will become the most prayed-for man in the world." The meeting is widely reported; Graham assures Nixon his "loyalty" is "undiminished."'
+    n: '[[w.gellman-campaign-of-the-century]], 301. Names: Kennedy, Graham, Nixon. Check: the day of the assurance to Nixon.'
+    tags: [name:kennedy-john-f, name:graham-billy, name:nixon-richard-m]
+  - id: cal.1961-01-16.press-and-broadcasting
+    when: Jan. 16
+    date: '1961-01-16'
+    thread: press-and-broadcasting
+    perhaps:
+      - cal.1961-01-18.press-and-broadcasting-6
+    c: 'At the White House correspondents'' dinner a reporter remarks that Eisenhower seemed to get along well with Kennedy on Dec. 6; Eisenhower: "I don''t know whether you could put it that way. . . . But I could see that he was willing to learn."'
+    n: '[[w.gellman-campaign-of-the-century]], 306–7. Names: Eisenhower, Kennedy. Check: the day; Gellman says four days before the inauguration.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
   - id: cal.1961-01-16.economy-2
     when: Jan. 16–19
     date: '1961-01-16'
@@ -11331,6 +12012,96 @@ entries:
       text:
         - 'Eisenhower (1965): the passage on the military-industrial complex "the most quoted section of the speech," the most challenging message he could leave ([[w.eisenhower-white-house-years]], 616).'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+    conflict:
+      - field: c
+        ours: 'Eisenhower''s farewell address, on radio and television. Guard against "unwarranted influence, whether sought or unsought, by the military-industrial complex"; against public policy become "the captive of a scientific-technological elite." By Eisenhower''s account, he had felt more and more uneasy over the years at the effect of tremendous peacetime military spending, and chose the last address to warn of it. He thanks the people for the chance of public service and wishes Kennedy "Godspeed." He calls the immense military establishment joined to a large arms industry new in American experience: three and a half million men and women in defense, and more spent yearly on military security than the net income of all U.S. corporations. Research has become central; a government contract becomes virtually a substitute for intellectual curiosity.'
+        theirs: Eisenhower's farewell address, on radio and television. Guard against "unwarranted influence, whether sought or unsought, by the military-industrial complex"; against public policy become "the captive of a scientific-technological elite." By Eisenhower's account, he had felt more and more uneasy over the years at the effect of tremendous peacetime military spending, and chose the last address to warn of it. He wishes his successor "Godspeed" and urges him to govern in a cooperative, not a partisan, spirit.
+        base: Eisenhower's farewell address, on radio and television. Guard against "unwarranted influence, whether sought or unsought, by the military-industrial complex"; against public policy become "the captive of a scientific-technological elite." By Eisenhower's account, he had felt more and more uneasy over the years at the effect of tremendous peacetime military spending, and chose the last address to warn of it.
+        from: git merge lists/cal/196101.yaml
+      - field: cuts
+        ours:
+          -
+            - 55
+            - '3'
+          -
+            - 158
+            - '4'
+          -
+            - 238
+            - '2'
+          -
+            - 410
+            - '5'
+          -
+            - 495
+            - '6'
+          -
+            - 849
+            - '7'
+        theirs:
+          -
+            - 55
+            - '3'
+          -
+            - 158
+            - '4'
+          -
+            - 238
+            - '2'
+          -
+            - 410
+            - '5'
+          -
+            - 511
+            - '6'
+        base:
+          -
+            - 55
+            - '3'
+          -
+            - 158
+            - '4'
+          -
+            - 238
+            - '2'
+          -
+            - 410
+            - '5'
+        from: git merge lists/cal/196101.yaml
+      - field: n
+        ours: 'Farewell Radio and Television Address to the American People, [1960–61 Pub. Papers 1035](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087). [[w.peirce-great-plains-states-of]], 144 n.† (the address, January 1961, and its warning; Malcolm Moos its principal architect); [[w.eisenhower-white-house-years]], 614 (the address, the evening of Jan. 17; its opening words only); [[w.eisenhower-white-house-years]], 616; [[w.eisenhower-white-house-years]], 614–16; [[w.cq-weekly-report]], Jan. 20, 1961, 70. [[w.cq-weekly-report]], Jan. 20, 1961, 104–105. To check: [[w.ledbetter-unwarranted-influence]]; [[w.ambrose-eisenhower]]. Names: Eisenhower.'
+        theirs: 'Farewell Radio and Television Address to the American People, [1960–61 Pub. Papers 1035](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087). [[w.peirce-great-plains-states-of]], 144 n.† (the address, January 1961, and its warning; Malcolm Moos its principal architect); [[w.eisenhower-white-house-years]], 614 (the address, the evening of Jan. 17; its opening words only); [[w.eisenhower-white-house-years]], 616; [[w.eisenhower-white-house-years]], 614–16; [[w.gellman-campaign-of-the-century]], 304. To check: [[w.ledbetter-unwarranted-influence]]; [[w.ambrose-eisenhower]]. Names: Eisenhower, Kennedy.'
+        base: 'Farewell Radio and Television Address to the American People, [1960–61 Pub. Papers 1035](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087). [[w.peirce-great-plains-states-of]], 144 n.† (the address, January 1961, and its warning; Malcolm Moos its principal architect); [[w.eisenhower-white-house-years]], 614 (the address, the evening of Jan. 17; its opening words only); [[w.eisenhower-white-house-years]], 616; [[w.eisenhower-white-house-years]], 614–16. To check: [[w.ledbetter-unwarranted-influence]]; [[w.ambrose-eisenhower]]. Names: Eisenhower.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: 8884b1a7
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087: 3, 4, 2'
+            - 'w.peirce-great-plains-states-of 144 n.†: 3, 4'
+            - 'w.eisenhower-white-house-years 614: ?'
+            - 'w.eisenhower-white-house-years 616: 4'
+            - 'w.eisenhower-white-house-years 614–16: 5'
+            - 'w.cq-weekly-report Jan. 20, 1961, 70: 6'
+            - 'w.cq-weekly-report Jan. 20, 1961, 104–105: 3, 7'
+        theirs:
+          c: d2811784
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087: 3, 4, 2'
+            - 'w.peirce-great-plains-states-of 144 n.†: 3, 4'
+            - 'w.eisenhower-white-house-years 614: ?'
+            - 'w.eisenhower-white-house-years 616: 4'
+            - 'w.eisenhower-white-house-years 614–16: 5'
+            - 'w.gellman-campaign-of-the-century 304: 6'
+        base:
+          c: 2233f65a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087: 3, 4, 2'
+            - 'w.peirce-great-plains-states-of 144 n.†: 3, 4'
+            - 'w.eisenhower-white-house-years 614: ?'
+            - 'w.eisenhower-white-house-years 616: 4'
+            - 'w.eisenhower-white-house-years 614–16: 5'
+        from: git merge lists/cal/196101.yaml
     short: Eisenhower's farewell address
   - id: cal.1961-01-17.oil
     when: Jan. 17
@@ -12410,6 +13181,13 @@ entries:
     c: De Gaulle talks with President Houphouët-Boigny of Côte d'Ivoire at the Élysée, Jan. 17-23.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology). Names: de Gaulle, Houphouët-Boigny.'
     tags: [name:de-gaulle-charles, name:houphouet-boigny-felix, ok:name-untagged]
+  - id: cal.1961-01-17.republican-party
+    when: Jan. 17
+    date: '1961-01-17'
+    thread: republican-party
+    c: Eisenhower meets Javits, of the liberal wing, who urges him to stay active in Republican politics. Eisenhower notes Javits's view that the party courts "the dangers of returning to isolationism and turning hard right in domestic political philosophy"; he dislikes the labels "liberal" and "conservative" ("Let's be just Republicans") and resolves to stay active to "save the Party from these twin threats," the party to be "a balanced Party committed to balanced National programs."
+    n: '[[w.gellman-campaign-of-the-century]], 303. Names: Eisenhower, Javits. Check: that the meeting is Jan. 17; Gellman says eight days after Jan. 9.'
+    tags: [name:eisenhower-dwight-d, name:javits-jacob-k]
   - id: cal.1961-01-17.governors
     when: Jan. 17
     date: '1961-01-17'
@@ -13032,6 +13810,37 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101: 6'
         - 'w.cq-weekly-report Jan. 20, 1961, 101–104: 7'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:polity:us, a:polity:jp, a:polity:la, a:polity:kh]
+    conflict:
+      - field: n
+        ours: '[1960–61 Pub. Papers 1049](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101). The President''s News Conference of January 18, 1961, [1960–61 Pub. Papers 1040](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092) (Jan. 18, 1961; the Executive Office Building, 10 to 10:29 a.m.). [[w.eisenhower-white-house-years]], 616–17; [[w.keesings-contemporary-archives]], 17979 (Laos: the Commission''s revival "might serve a useful purpose" if the Soviet Union recognized "the Boun Oum Government"; Keesing''s calls it the first public statement by the United States Government for the revival); [[w.cq-weekly-report]], Jan. 20, 1961, 101–104. Check: Keesing''s (17979) has the Commission''s revival serve a useful purpose if the Soviet Union recognized the Boun Oum Government; the Papers (1049) have it serve if "the government of Phoumi," approved by the Parliament, were recognized as the proper government, and name no Soviet recognition. See [[cal.1961-01-17.defense]]. Names: Eisenhower, Khrushchev.'
+        theirs: '[1960–61 Pub. Papers 1049](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101). The President''s News Conference of January 18, 1961, [1960–61 Pub. Papers 1040](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092) (Jan. 18, 1961; the Executive Office Building, 10 to 10:29 a.m.). [[w.eisenhower-white-house-years]], 616–17; [[w.keesings-contemporary-archives]], 17979 (Laos: the Commission''s revival "might serve a useful purpose" if the Soviet Union recognized "the Boun Oum Government"; Keesing''s calls it the first public statement by the United States Government for the revival); [[w.gellman-campaign-of-the-century]], 304–5. Check: Keesing''s (17979) has the Commission''s revival serve a useful purpose if the Soviet Union recognized the Boun Oum Government; the Papers (1049) have it serve if "the government of Phoumi," approved by the Parliament, were recognized as the proper government, and name no Soviet recognition. See [[cal.1961-01-17.defense]]. Names: Eisenhower, Khrushchev.'
+        base: '[1960–61 Pub. Papers 1049](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101). The President''s News Conference of January 18, 1961, [1960–61 Pub. Papers 1040](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092) (Jan. 18, 1961; the Executive Office Building, 10 to 10:29 a.m.). [[w.eisenhower-white-house-years]], 616–17; [[w.keesings-contemporary-archives]], 17979 (Laos: the Commission''s revival "might serve a useful purpose" if the Soviet Union recognized "the Boun Oum Government"; Keesing''s calls it the first public statement by the United States Government for the revival). Check: Keesing''s (17979) has the Commission''s revival serve a useful purpose if the Soviet Union recognized the Boun Oum Government; the Papers (1049) have it serve if "the government of Phoumi," approved by the Parliament, were recognized as the proper government, and name no Soviet recognition. See [[cal.1961-01-17.defense]]. Names: Eisenhower, Khrushchev.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: 359f24d0
+          rows:
+            - 'w.eisenhower-white-house-years 616–17: 7, 8'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092: 3, 4, 5'
+            - 'w.keesings-contemporary-archives 17979: 4'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101: 6'
+            - 'w.cq-weekly-report Jan. 20, 1961, 101–104: 7'
+        theirs:
+          c: 359f24d0
+          rows:
+            - 'w.eisenhower-white-house-years 616–17: 1'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092: 3, 4, 5'
+            - 'w.keesings-contemporary-archives 17979: 4'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101: 6'
+            - 'w.gellman-campaign-of-the-century 304–5: 1, 3, 4, 6, 5'
+        base:
+          c: 359f24d0
+          rows:
+            - 'w.eisenhower-white-house-years 616–17: 1'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092: 3, 4, 5'
+            - 'w.keesings-contemporary-archives 17979: 4'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1101: 6'
+        from: git merge lists/cal/196101.yaml
     time_range:
       - 1961-01-18T15:00Z
       - 1961-01-18T15:29Z
@@ -14208,6 +15017,18 @@ entries:
     c: 'At the Élysée de Gaulle toasts Amory Houghton, leaving after four years as American ambassador: few have seen and shared in so many diplomatic events of such reach in peacetime; he owed his success too to Eisenhower, "my friend of long standing", and to the ties of the two countries.'
     n: '[[w.gaulle-discours-et-messages-3]], 298–99. Names: de Gaulle, Houghton, Eisenhower.'
     tags: [name:de-gaulle-charles, name:houghton-amory, name:eisenhower-dwight-d]
+  - id: cal.1961-01-18.press-and-broadcasting-8
+    when: Jan. 18
+    date: '1961-01-18'
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: Klein, Nixon's press secretary, says he cannot put the loss on any one factor, certainly not on the press coverage, and calls his experience with the press "pleasant"; Nixon is not "hot mad" at reporters and entertained many of them in the campaign's last month. He saw some bias but cannot say how much.
+    n: '[[w.gellman-campaign-of-the-century]], 311. Names: Klein, Nixon. Check: the day and addressee; Gellman''s note cites Klein to Leake, Jan. 18, 1961.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Klein, later, in his memoirs: Kennedy wooed the press while Nixon let "himself to be needled by reporters and lost his perspective"; he had no doubt that press bias damaged Nixon ([[w.gellman-campaign-of-the-century]], 312).'
+    tags: [name:klein-herbert-g, name:nixon-richard-m]
   - id: cal.1961-01-18.transportation
     when: Jan. 18
     date: '1961-01-18'
@@ -14224,6 +15045,16 @@ entries:
     c: 'Inaugural program, as listed: reception for distinguished ladies at the National Gallery of Art, 3–6 p.m.; reception for Vice President-elect and Mrs. Johnson at the Statler-Hilton, 6–8 p.m.; Young Democrats'' reception and dance at the Mayflower Hotel, 8 p.m.–1 a.m.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. Names: Johnson. Check: that it took place as announced.'
     tags: [name:johnson-lyndon-b, ok:fields-time]
+  - id: cal.1961-01-18.transition-and-staff-12
+    when: Jan. 18
+    date: '1961-01-18'
+    place: washington
+    thread: transition-and-staff
+    also: [laos, republican-party]
+    part_of: cal.1961-01-18.transition-and-staff-3
+    c: 'More than three hundred reporters attend; May Craig of the Portland (Maine) *Press Herald* asks his successes and failures: no "real disarmament," but pride that he has avoided war despite serious communist threats. Lillian Levy of Science Service asks about the scientific-technological elite; William Eaton of UPI and Ray Scherer of NBC ask about the transition.'
+    n: '[[w.gellman-campaign-of-the-century]], 304–5. Names: Eisenhower, Craig, Levy, Eaton, Scherer.'
+    tags: [name:eisenhower-dwight-d, name:may-craig, name:lillian-levy, name:william-j-eaton, name:ray-scherer]
   - id: cal.1961-01-18.economy-6
     when: Jan. 18
     date: '1961-01-18'
@@ -14285,7 +15116,7 @@ entries:
     c: 'Eisenhower–Kennedy transition meeting, the two alone, then with the outgoing and incoming secretaries.{1} By Kennedy''s notes, the two from 9 a.m.;{6} at 9:45, in the Cabinet Room, the six Cabinet members.{7} Laos, called the key to Southeast Asia: intervention under SEATO, the forces, and what Eisenhower advised, on which the accounts conflict.{18} Cuba: help the anti-Castro guerrillas "to the utmost";{4} the training in Guatemala continued and accelerated.{5} By McNamara''s memorandum, Eisenhower: in the long run the United States cannot allow Castro''s government to continue.{13} Eisenhower briefs Kennedy on the emergency orders of the Commander-in-Chief.{14}'
     cut_from:
       '18': '2'
-    n: 'FRUS 1961–63, XXIV, docs. [7](https://history.state.gov/historicaldocuments/frus1961-63v24/d7) (Kennedy''s notes, dictated), [8](https://history.state.gov/historicaldocuments/frus1961-63v24/d8) (Persons), [9](https://history.state.gov/historicaldocuments/frus1961-63v24/d9) (Herter), [11](https://history.state.gov/historicaldocuments/frus1961-63v24/d11) (McNamara''s, Jan. 24: "If Laos is lost ... we will lose all of Southeast Asia"); X, doc. [22](https://history.state.gov/historicaldocuments/frus1961-63v10/d22) (Clifford''s and McNamara''s memoranda, on Cuba). [[w.gibbons-u-s-government-and]], II, 9 (the meeting, Laos at the top of the agenda; Laos the "key to the whole area," by Clifford''s memorandum); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174, 231 (Laos, by McNamara''s account; the training in Guatemala); [[w.marolda-united-states-navy-and]], 98 (Eisenhower on Laos); [[w.schulimson-joint-chiefs-of-staff]], 29 (the meeting; Laos the key); [[w.clifford-counsel-to-the-president-2]], 342–45 (the meeting with the secretaries in the Cabinet Room; Laos, Herter for intervening alone if need be, a division in twelve to seventeen days by Gates; Cuba, "to the utmost," the training in Guatemala; China, by Clifford''s account); [[w.fursenko-one-hell-of-a]], 77–78 ("To the utmost"); [[w.jones-bay-of-pigs]], 44 (Eisenhower''s recommendation to speed the training); [[w.rusk-as-i-saw-it-1990]], 428 (the meeting; Eisenhower''s advice, by Rusk''s account); [[w.sorensen-kennedy]], 231, 640 (the meeting; Laos); [[w.fursenko-khrushchevs-cold-war]], 336–37 ("It is the cork in the bottle"); [[w.mcnamara-in-retrospect]], ch. 2 at nn.5–9 (the meeting, its emphasis on Laos; the accounts: Clifford''s memorandum, Eisenhower "willing, ''as a last desperate hope, to intervene unilaterally''"; McNamara''s, "President Eisenhower advised against unilateral action by the United States in connection with Laos"). [[w.schlesinger-thousand-days-1965]], 163–64; [[w.moyar-triumph-forsaken]], 125–26 (the meeting; Herter on SEATO and Laos); [[w.poole-joint-chiefs-of-staff]], 124; [[w.reeves-president-kennedy]], 29–33 (the meeting; Laos the "cork in the bottle"; "To the utmost"); [[w.wofford-of-kennedys-and-kings]], 98 (Eisenhower to Kennedy the day before the inauguration: Laos "the key to all Southeast Asia"; Cuba, "helping train anti-Castro forces in Guatemala," aid the guerrillas "to the utmost," the effort "continued and accelerated"); [[w.ball-past-has-another-pattern]], 361 (Eisenhower tells Kennedy "just before the inauguration" that Laos is the key to Southeast Asia, "unbelievable pressure" on Thailand, Cambodia and South Vietnam; "as a last desperate hope, to intervene unilaterally," n.2; not the day or the place); [[w.schlesinger-robert-kennedy-and-his]], 702 (Eisenhower''s pre-inaugural briefing of Kennedy: he ignored Vietnam and called Laos the "present key to the entire area"; by Clark Clifford''s record of the meeting, he would be willing "to intervene unilaterally" if others could not be persuaded to act; not the Cuba talk, those present or the day); [[w.mann-grand-delusion]], 228–29 (the meeting of Jan. 19: Herter, the outgoing Secretary of State, argues the United States duty-bound to intervene if Laos asks under SEATO, "the cork in the bottle"; Eisenhower "felt we should intervene," by Kennedy''s record that day; Clifford, present, recalls Eisenhower willing "as a last desperate hope, to intervene unilaterally"; not the order of the meeting or the Cuba talk); [[w.odonnell-johnny-we-hardly-knew]], 275–76 (the morning briefing at the White House with Eisenhower and the outgoing secretaries; Cuba, Berlin, Africa, the balance of payments and Laos in the Cabinet Room; Eisenhower "urged him to keep on supporting this plan to overthrow Castro" and talked mostly of Laos, American combat troops possibly alone there; not the two alone; the date printed "January 19, 1960" is an error for 1961); [[w.guan-vietnamese-communists-relations-with]], 164, 177 (by Eisenhower, some sign that the Soviet Union was concerned at the Communist pressure in Laos and Southeast Asia from China and North Vietnam; Laos the key to all Southeast Asia, its fall to bring South Vietnam, Cambodia, Thailand and Burma after it; Vietnam less critical); [[w.eisenhower-white-house-years]], 617; [[w.rust-before-the-quagmire]], 256–258 (the two meetings, Herter''s review, Eisenhower''s advice on Laos); [[w.rust-before-the-quagmire]], 258; [[w.rust-before-the-quagmire]], 257; [[w.rust-before-the-quagmire]], 256–58 (the Laos discussion only; not the Cuba items or the briefing on procedures); [[w.rust-before-the-quagmire]], 257–58 n.6. The time is the first act''s: Kennedy "visited E. this morning at 9:00 o''clock," the two alone (FRUS 1961–63, XXIV, doc. 7); the Cabinet Room meeting began "at approximately 9:45 a.m." (docs. 7, 8). Check: Rusk names those with Eisenhower as Kennedy, McNamara, Clifford and himself and gives two pieces of advice: no recognition of Communist China; troops into Laos, "with others if possible, alone if necessary" (428; also 283). To check: [[w.greenstein-what-did-eisenhower-tell]] (compares the five accounts); Clifford to Kennedy, memorandum of the conference of Jan. 19, 1961, on Laos, *U.S.–Vietnam Relations*, bk. 10, 1360–64 (cited by [[w.schulimson-joint-chiefs-of-staff]], 29 n.147); Clifford''s memorandum for Johnson (1969), *Pentagon Papers*, Gravel ed., II, 635–37, and Clifford to Kennedy, Jan. 24, 1961, POF, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 9 n.19); [[w.united-states-vietnam-relations]], 1360–1364 (memorandum of the Eisenhower–Kennedy conference of Jan. 19, 1961, on Laos) (cited by [[w.guan-vietnamese-communists-relations-with]], 164 n.45); [[w.pentagon-papers]], II, 635–637 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 177 n.112b). Check: the Taylor report, [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), 578–79 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174 n.8), read: it gives no account of Jan. 19; its "continuation and accentuation" of the CIA''s activities is the President''s authorization of Jan. 28. See [[cal.1961-01-02.laos]]. Names: Eisenhower, Herter, Gates, Persons, Chiang Kai-shek, McNamara, Castro, Kennedy, Clifford.'
+    n: 'FRUS 1961–63, XXIV, docs. [7](https://history.state.gov/historicaldocuments/frus1961-63v24/d7) (Kennedy''s notes, dictated), [8](https://history.state.gov/historicaldocuments/frus1961-63v24/d8) (Persons), [9](https://history.state.gov/historicaldocuments/frus1961-63v24/d9) (Herter), [11](https://history.state.gov/historicaldocuments/frus1961-63v24/d11) (McNamara''s, Jan. 24: "If Laos is lost ... we will lose all of Southeast Asia"); X, doc. [22](https://history.state.gov/historicaldocuments/frus1961-63v10/d22) (Clifford''s and McNamara''s memoranda, on Cuba). [[w.gibbons-u-s-government-and]], II, 9 (the meeting, Laos at the top of the agenda; Laos the "key to the whole area," by Clifford''s memorandum); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174, 231 (Laos, by McNamara''s account; the training in Guatemala); [[w.marolda-united-states-navy-and]], 98 (Eisenhower on Laos); [[w.schulimson-joint-chiefs-of-staff]], 29 (the meeting; Laos the key); [[w.clifford-counsel-to-the-president-2]], 342–45 (the meeting with the secretaries in the Cabinet Room; Laos, Herter for intervening alone if need be, a division in twelve to seventeen days by Gates; Cuba, "to the utmost," the training in Guatemala; China, by Clifford''s account); [[w.fursenko-one-hell-of-a]], 77–78 ("To the utmost"); [[w.jones-bay-of-pigs]], 44 (Eisenhower''s recommendation to speed the training); [[w.rusk-as-i-saw-it-1990]], 428 (the meeting; Eisenhower''s advice, by Rusk''s account); [[w.sorensen-kennedy]], 231, 640 (the meeting; Laos); [[w.fursenko-khrushchevs-cold-war]], 336–37 ("It is the cork in the bottle"); [[w.mcnamara-in-retrospect]], ch. 2 at nn.5–9 (the meeting, its emphasis on Laos; the accounts: Clifford''s memorandum, Eisenhower "willing, ''as a last desperate hope, to intervene unilaterally''"; McNamara''s, "President Eisenhower advised against unilateral action by the United States in connection with Laos"). [[w.schlesinger-thousand-days-1965]], 163–64; [[w.moyar-triumph-forsaken]], 125–26 (the meeting; Herter on SEATO and Laos); [[w.poole-joint-chiefs-of-staff]], 124; [[w.reeves-president-kennedy]], 29–33 (the meeting; Laos the "cork in the bottle"; "To the utmost"); [[w.wofford-of-kennedys-and-kings]], 98 (Eisenhower to Kennedy the day before the inauguration: Laos "the key to all Southeast Asia"; Cuba, "helping train anti-Castro forces in Guatemala," aid the guerrillas "to the utmost," the effort "continued and accelerated"); [[w.ball-past-has-another-pattern]], 361 (Eisenhower tells Kennedy "just before the inauguration" that Laos is the key to Southeast Asia, "unbelievable pressure" on Thailand, Cambodia and South Vietnam; "as a last desperate hope, to intervene unilaterally," n.2; not the day or the place); [[w.schlesinger-robert-kennedy-and-his]], 702 (Eisenhower''s pre-inaugural briefing of Kennedy: he ignored Vietnam and called Laos the "present key to the entire area"; by Clark Clifford''s record of the meeting, he would be willing "to intervene unilaterally" if others could not be persuaded to act; not the Cuba talk, those present or the day); [[w.mann-grand-delusion]], 228–29 (the meeting of Jan. 19: Herter, the outgoing Secretary of State, argues the United States duty-bound to intervene if Laos asks under SEATO, "the cork in the bottle"; Eisenhower "felt we should intervene," by Kennedy''s record that day; Clifford, present, recalls Eisenhower willing "as a last desperate hope, to intervene unilaterally"; not the order of the meeting or the Cuba talk); [[w.odonnell-johnny-we-hardly-knew]], 275–76 (the morning briefing at the White House with Eisenhower and the outgoing secretaries; Cuba, Berlin, Africa, the balance of payments and Laos in the Cabinet Room; Eisenhower "urged him to keep on supporting this plan to overthrow Castro" and talked mostly of Laos, American combat troops possibly alone there; not the two alone; the date printed "January 19, 1960" is an error for 1961); [[w.guan-vietnamese-communists-relations-with]], 164, 177 (by Eisenhower, some sign that the Soviet Union was concerned at the Communist pressure in Laos and Southeast Asia from China and North Vietnam; Laos the key to all Southeast Asia, its fall to bring South Vietnam, Cambodia, Thailand and Burma after it; Vietnam less critical); [[w.eisenhower-white-house-years]], 617; [[w.rust-before-the-quagmire]], 256–258 (the two meetings, Herter''s review, Eisenhower''s advice on Laos); [[w.rust-before-the-quagmire]], 258; [[w.rust-before-the-quagmire]], 257; [[w.rust-before-the-quagmire]], 256–58 (the Laos discussion only; not the Cuba items or the briefing on procedures); [[w.rust-before-the-quagmire]], 257–58 n.6; [[w.gellman-campaign-of-the-century]], 305. The time is the first act''s: Kennedy "visited E. this morning at 9:00 o''clock," the two alone (FRUS 1961–63, XXIV, doc. 7); the Cabinet Room meeting began "at approximately 9:45 a.m." (docs. 7, 8). Check: Rusk names those with Eisenhower as Kennedy, McNamara, Clifford and himself and gives two pieces of advice: no recognition of Communist China; troops into Laos, "with others if possible, alone if necessary" (428; also 283). To check: [[w.greenstein-what-did-eisenhower-tell]] (compares the five accounts); Clifford to Kennedy, memorandum of the conference of Jan. 19, 1961, on Laos, *U.S.–Vietnam Relations*, bk. 10, 1360–64 (cited by [[w.schulimson-joint-chiefs-of-staff]], 29 n.147); Clifford''s memorandum for Johnson (1969), *Pentagon Papers*, Gravel ed., II, 635–37, and Clifford to Kennedy, Jan. 24, 1961, POF, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 9 n.19); [[w.united-states-vietnam-relations]], 1360–1364 (memorandum of the Eisenhower–Kennedy conference of Jan. 19, 1961, on Laos) (cited by [[w.guan-vietnamese-communists-relations-with]], 164 n.45); [[w.pentagon-papers]], II, 635–637 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 177 n.112b). Check: the Taylor report, [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), 578–79 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174 n.8), read: it gives no account of Jan. 19; its "continuation and accentuation" of the CIA''s activities is the President''s authorization of Jan. 28. See [[cal.1961-01-02.laos]]. Names: Eisenhower, Herter, Gates, Persons, Chiang Kai-shek, McNamara, Castro, Kennedy, Clifford.'
     src:
       c: aa169f13
       rows:
@@ -14334,6 +15165,7 @@ entries:
         - 'w.eisenhower-white-house-years 617: 14'
         - 'w.rust-before-the-quagmire 256–258: ?'
         - 'w.rust-before-the-quagmire 256–58: ?'
+        - 'w.gellman-campaign-of-the-century 305: 1, 6, 7, 18, 4, 5, 13, 14'
     gloss:
       - 'Rusk (1990): Eisenhower advised Kennedy to "put American troops in Laos, ''with others if possible, alone if necessary''" ([[w.rust-before-the-quagmire]], 258).'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:herter-christian-a, name:persons-wilton-b, name:gates-thomas-s-jr, name:chiang-kai-shek, name:castro-fidel, name:mcnamara-robert-s, a:polity:la, a:polity:cu, a:polity:gt, a:polity:th, a:polity:ph, a:polity:us, name:clifford-clark]
@@ -14343,10 +15175,10 @@ entries:
     when: Jan. 19–20
     date: '1961-01-19'
     thread: civil-rights-the-executive
-    c: 'The inaugural address, the last revisions, thirty-one in the last hours.{1} Wofford: "There''s an equal rights struggle here at home, too."{2} Kennedy writes in "at home": the rights "to which we are committed today at home and around the world."{3}'
-    n: '[[w.reeves-president-kennedy]], 39; [[w.mann-walls-of-jericho]], 299 (Wofford''s protest, Jan. 19; "at home" added); [[w.wofford-of-kennedys-and-kings]], 98–99 (the draft Wofford saw the day before; "at home" added "almost at the last moment"; not Wofford''s words); [[w.sorensen-counselor]], 221 (the inaugural''s one domestic reference, added on the final day on the suggestion of Wofford and Louis Martin, the words "at home and around the world" after "those human rights to which this nation has been committed, and to which we are committed today"; Sorensen''s proposed question to the audience was not used; Sorensen does not say who wrote the words in). [[w.sorensen-kennedy]], 243 (the last revisions; Kennedy adds "at home and around the world"). Check: the day of the change. See [[cal.1961-01-20.transition-and-staff]]. Names: Wofford, Kennedy. Check: Mann, 299, gives Wofford''s words as "You have to say something about it."'
+    c: 'The inaugural address, the last revisions, thirty-one in the last hours.{1} Wofford: "There''s an equal rights struggle here at home, too."{2} Kennedy writes in "at home": the rights "to which we are committed today at home and around the world."{3} Sorensen began the draft in November and finishes it only now.{4}'
+    n: '[[w.reeves-president-kennedy]], 39; [[w.mann-walls-of-jericho]], 299 (Wofford''s protest, Jan. 19; "at home" added); [[w.wofford-of-kennedys-and-kings]], 98–99 (the draft Wofford saw the day before; "at home" added "almost at the last moment"; not Wofford''s words); [[w.sorensen-counselor]], 221 (the inaugural''s one domestic reference, added on the final day on the suggestion of Wofford and Louis Martin, the words "at home and around the world" after "those human rights to which this nation has been committed, and to which we are committed today"; Sorensen''s proposed question to the audience was not used; Sorensen does not say who wrote the words in); [[w.gellman-campaign-of-the-century]], 306. [[w.sorensen-kennedy]], 243 (the last revisions; Kennedy adds "at home and around the world"). Check: the day of the change. See [[cal.1961-01-20.transition-and-staff]]. Names: Wofford, Kennedy, Sorensen. Check: Mann, 299, gives Wofford''s words as "You have to say something about it."'
     src:
-      c: 1638f89d
+      c: 727165f4
       rows:
         - 'w.reeves-president-kennedy 39: 1, 2, 3'
         - 'via w.reeves-president-kennedy 39 n.you-cant-do-this: 1, 2, 3'
@@ -14355,7 +15187,8 @@ entries:
         - 'w.mann-walls-of-jericho 299: 3'
         - 'w.wofford-of-kennedys-and-kings 98–99: 1, 3'
         - 'w.sorensen-counselor 221: ?'
-    tags: [name:wofford-harris, name:kennedy-john-f]
+        - 'w.gellman-campaign-of-the-century 306: 4'
+    tags: [name:wofford-harris, name:kennedy-john-f, name:sorensen-theodore-c]
   - id: cal.1961-01-19.republican-party
     when: Jan. 19
     date: '1961-01-19'
@@ -14575,9 +15408,14 @@ entries:
     date: '1961-01-19'
     place: washington
     thread: transition-and-staff
-    c: A deluge of snow falls on Washington the evening before the inauguration. For the first time in eight years many of the White House staff cannot go home; some spend the night in the shelter in the White House basement.
-    n: '[[w.eisenhower-white-house-years]], 617. See [[cal.1961-01-19.laos]]. Check: the hour; Eisenhower says "the evening of January 19".'
-    tags: [a:place:washington]
+    c: A deluge of snow falls on Washington the evening before the inauguration. For the first time in eight years many of the White House staff cannot go home; some spend the night in the shelter in the White House basement.{1} Snow begins as Kennedy leaves the White House; by evening traffic stands still and thousands of cars are abandoned. Dr. Snyder takes the storm as "evidence that supernatural powers are not in sympathy with the action taken by the populace on November 8, 1960."{2} The Eisenhowers are confined to the White House.{3}
+    n: '[[w.eisenhower-white-house-years]], 617; [[w.gellman-campaign-of-the-century]], 305. See [[cal.1961-01-19.laos]]. Check: the hour; Eisenhower says "the evening of January 19". Names: Snyder.'
+    src:
+      c: 58784bb3
+      rows:
+        - 'w.eisenhower-white-house-years 617: 1'
+        - 'w.gellman-campaign-of-the-century 305: 2, 3'
+    tags: [a:place:washington, name:snyder-howard-mcc]
     time_range:
       - 1961-01-20T00:00Z
       - 1961-01-20T03:00Z
@@ -15113,6 +15951,16 @@ entries:
     c: 'Kennedy, as President-elect, on the eve of his inauguration, as the press reports: the world must know the United States will fight for Berlin and never let the city come under communist influence; in standing for Berlin''s freedom it defends that of Paris and New York.'
     n: '[[w.aapd-1961]], no. 56, 243 n.33 (General-Anzeiger, Jan. 20: "Kennedy: Wir kämpfen um Berlin"). Names: Kennedy. Check: the words and where they were said.'
     tags: [name:kennedy-john-f, ok:fields-place]
+  - id: cal.1961-01-19.laos-8
+    when: Jan. 19
+    date: '1961-01-19'
+    place: washington
+    thread: laos
+    also: [cuba-bay-of-pigs]
+    part_of: cal.1961-01-19.laos
+    c: Eisenhower wants plans for the continuity of government in an emergency, nuclear weapons and Anglo-American cooperation among them. Intervention alone in Laos only as a last resort, but no further Southeast Asian nation to be lost, the region going with Laos; on Cuba, no unilateral action, open support for Castro's removal, silence on the Guatemala training. The Congo, the Dominican Republic and limited war come up; Kennedy, well briefed on Algeria, Berlin and the test ban, raises none. Kennedy and Clifford thank him "for the very fine cooperation and assistance during the transition period"; he promises that he and his staff will be available.
+    n: '[[w.gellman-campaign-of-the-century]], 305. Names: Eisenhower, Kennedy, Clifford, Castro. Check: Gellman, 305, has Eisenhower caution against unilateral action on Cuba and say nothing of the training in Guatemala.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:clifford-clark, name:castro-fidel]
   - id: cal.1961-01-19.transition-and-staff-6
     when: Jan. 19
     date: '1961-01-19'
@@ -15128,7 +15976,7 @@ entries:
     place: washington
     thread: transition-and-staff
     also: [robert-kennedy]
-    c: 'Inauguration.{1} The cabinet confirmed and sworn in over two days: Rusk, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff.{2} Stevenson to the UN.{3} McGovern to Food for Peace.{4}'
+    c: 'Inauguration.{1} The cabinet confirmed and sworn in over two days: Rusk, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff.{2} Stevenson to the UN.{3} McGovern to Food for Peace.{4} Nixons and Johnsons join for coffee at the White House; the outgoing and incoming Presidents ride to the Capitol in a bubble-top limousine, Johnson and Nixon in the car behind.{5} When the balls end Kennedy stops at Alsop''s Georgetown house for champagne.{6}'
     n: 'The hearings: *Nomination of Arthur J. Goldberg to Be Secretary of Labor: Hearing Before the S. Comm. on Labor and Public Welfare*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64361)), 1 (Goldberg, Jan. 13); *Interior Nomination: Hearing Before the S. Comm. on Interior and Insular Affairs*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64523)), 2 (Udall, Jan. 13); *Nomination of Robert S. McNamara: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64577)), 2 (McNamara, Jan. 17); *Nomination of Luther Hartwell Hodges to Be Secretary of Commerce: Hearing Before the S. Comm. on Interstate and Foreign Commerce*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64550)), 3 (Hodges, Jan. 18); *Proposed Nomination of Adlai E. Stevenson as United States Representative to the United Nations: Hearing Before the S. Comm. on Foreign Relations*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64525)), 1 (Stevenson, Jan. 18). Inaugural Address, [1961 Pub. Papers 1](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961). Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63) (Jan. 21, 1961). [[w.reeves-president-kennedy]], 34–41 (the inauguration); [[w.thomas-robert-kennedy]], 111 (Robert Kennedy sworn in the next morning, at a family ceremony in the residence); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 11 (McNamara confirmed by voice vote, Jan. 20); [[w.dallek-flawed-giant]], 3 (the inauguration; Rayburn gives Johnson the oath, 12:40); [[w.schlesinger-robert-kennedy-and-his]], 236 (Robert Kennedy confirmed a week after the Judiciary Committee reported him unanimously, Gordon Allott of Colorado alone speaking against; the day not given); [[w.ball-past-has-another-pattern]], 180 (the inaugural address heard from the steps of the Capitol, in twenty-degree weather, by Ball and his wife; Ball''s quotations from it; not the cabinet); [[w.whalen-longest-debate]], xvii (the inaugural address, quoted: "Let the word go forth ... the torch has passed to a new generation"; not the cabinet); [[w.rusk-as-i-saw-it-1990]], 205 (Rusk''s confirmation "by voice vote"; not the day, the others or the swearing-in); [[w.sorensen-counselor]], 222–23 (revisions of the inaugural: "liberty" restored in the torch; "cooperative ventures" for Galbraith''s "joint ventures"; "oppose aggression" for "prevent aggression ... in the Americas"; "those nations who would make themselves our adversary" for "enemy," a few days earlier at Lippmann''s suggestion; the delivery, the first applause a third of the way through; not the other business of the day); [[w.dommen-conflict-in-laos-1964]], 170 (the inauguration, "the next day in Washington"; the cabinet and the rest of the line are not on the page); [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.aapd-1961]], no. 13, 56 n.15 (the day of the inauguration). Recording: inaugural (K–J Adm. II.I). [[w.schlesinger-thousand-days-1965]], 1–5, 165–66, 170 (the inauguration; McGovern, 170); [[w.akten-zur-auswartigen-politik]], no. 35, 194 n.10. [[w.sorensen-kennedy]], 243–48 (the inauguration); [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. To check: [[w.clarke-ask-not]]; [[w.preparing-to-be-president]]; Records of the 1961 Presidential Inaugural Committee, 1960–61, Record Group 274, National Archives; *Life*, Jan. 27, 1961; *New York Times*, Jan. 20–21, 1961; *Washington Post*, Jan. 20–21, 1961; *Washington Star*, Jan. 20, 1961 (cited by [[w.reeves-president-kennedy]], 34); [[w.baker-johnson-eclipse]], 3–9; [[w.sorensen-kennedy]], 273–75 (1966 ed.) (cited by [[w.dallek-flawed-giant]], 3 n.1). Names: Rusk, Stevenson, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff, McGovern. Check: the page.'
     src:
       c: df3fcbf1
@@ -15159,7 +16007,100 @@ entries:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 23, 1960, ii: 1'
-    tags: [executive:1961-01-20, name:kennedy-john-f, name:johnson-lyndon-b, name:rusk-dean, name:dillon-c-douglas, name:mcnamara-robert-s, name:kennedy-robert-f, name:day-j-edward, name:udall-stewart-l, name:freeman-orville-l, name:hodges-luther-h, name:goldberg-arthur-j, name:ribicoff-abraham, name:stevenson-adlai-e, name:mcgovern-george]
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, more than two decades later: Kennedy delivered the address "very, very well. It had a great impact," and he "could just hear Eisenhower''s teeth . . . grating" at the pledge to fight any place, any time; he was certain Eisenhower was thinking of Kennedy''s suggestion that he apologize to Khrushchev over the U-2 and abandon Quemoy and Matsu if China attacked ([[w.gellman-campaign-of-the-century]], 306).'
+    tags: [executive:1961-01-20, name:kennedy-john-f, name:johnson-lyndon-b, name:rusk-dean, name:dillon-c-douglas, name:mcnamara-robert-s, name:kennedy-robert-f, name:day-j-edward, name:udall-stewart-l, name:freeman-orville-l, name:hodges-luther-h, name:goldberg-arthur-j, name:ribicoff-abraham, name:stevenson-adlai-e, name:mcgovern-george, name:alsop-joseph]
+    conflict:
+      - field: n
+        ours: 'The hearings: *Nomination of Arthur J. Goldberg to Be Secretary of Labor: Hearing Before the S. Comm. on Labor and Public Welfare*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64361)), 1 (Goldberg, Jan. 13); *Interior Nomination: Hearing Before the S. Comm. on Interior and Insular Affairs*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64523)), 2 (Udall, Jan. 13); *Nomination of Robert S. McNamara: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64577)), 2 (McNamara, Jan. 17); *Nomination of Luther Hartwell Hodges to Be Secretary of Commerce: Hearing Before the S. Comm. on Interstate and Foreign Commerce*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64550)), 3 (Hodges, Jan. 18); *Proposed Nomination of Adlai E. Stevenson as United States Representative to the United Nations: Hearing Before the S. Comm. on Foreign Relations*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64525)), 1 (Stevenson, Jan. 18). Inaugural Address, [1961 Pub. Papers 1](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961). Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63) (Jan. 21, 1961). [[w.reeves-president-kennedy]], 34–41 (the inauguration); [[w.thomas-robert-kennedy]], 111 (Robert Kennedy sworn in the next morning, at a family ceremony in the residence); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 11 (McNamara confirmed by voice vote, Jan. 20); [[w.dallek-flawed-giant]], 3 (the inauguration; Rayburn gives Johnson the oath, 12:40); [[w.schlesinger-robert-kennedy-and-his]], 236 (Robert Kennedy confirmed a week after the Judiciary Committee reported him unanimously, Gordon Allott of Colorado alone speaking against; the day not given); [[w.ball-past-has-another-pattern]], 180 (the inaugural address heard from the steps of the Capitol, in twenty-degree weather, by Ball and his wife; Ball''s quotations from it; not the cabinet); [[w.whalen-longest-debate]], xvii (the inaugural address, quoted: "Let the word go forth ... the torch has passed to a new generation"; not the cabinet); [[w.rusk-as-i-saw-it-1990]], 205 (Rusk''s confirmation "by voice vote"; not the day, the others or the swearing-in); [[w.sorensen-counselor]], 222–23 (revisions of the inaugural: "liberty" restored in the torch; "cooperative ventures" for Galbraith''s "joint ventures"; "oppose aggression" for "prevent aggression ... in the Americas"; "those nations who would make themselves our adversary" for "enemy," a few days earlier at Lippmann''s suggestion; the delivery, the first applause a third of the way through; not the other business of the day); [[w.dommen-conflict-in-laos-1964]], 170 (the inauguration, "the next day in Washington"; the cabinet and the rest of the line are not on the page); [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.aapd-1961]], no. 13, 56 n.15 (the day of the inauguration). Recording: inaugural (K–J Adm. II.I). [[w.schlesinger-thousand-days-1965]], 1–5, 165–66, 170 (the inauguration; McGovern, 170); [[w.akten-zur-auswartigen-politik]], no. 35, 194 n.10. [[w.sorensen-kennedy]], 243–48 (the inauguration); [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. To check: [[w.clarke-ask-not]]; [[w.preparing-to-be-president]]; Records of the 1961 Presidential Inaugural Committee, 1960–61, Record Group 274, National Archives; *Life*, Jan. 27, 1961; *New York Times*, Jan. 20–21, 1961; *Washington Post*, Jan. 20–21, 1961; *Washington Star*, Jan. 20, 1961 (cited by [[w.reeves-president-kennedy]], 34); [[w.baker-johnson-eclipse]], 3–9; [[w.sorensen-kennedy]], 273–75 (1966 ed.) (cited by [[w.dallek-flawed-giant]], 3 n.1). Names: Rusk, Stevenson, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff, McGovern. Check: the page.'
+        theirs: 'The hearings: *Nomination of Arthur J. Goldberg to Be Secretary of Labor: Hearing Before the S. Comm. on Labor and Public Welfare*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64361)), 1 (Goldberg, Jan. 13); *Interior Nomination: Hearing Before the S. Comm. on Interior and Insular Affairs*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64523)), 2 (Udall, Jan. 13); *Nomination of Robert S. McNamara: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64577)), 2 (McNamara, Jan. 17); *Nomination of Luther Hartwell Hodges to Be Secretary of Commerce: Hearing Before the S. Comm. on Interstate and Foreign Commerce*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64550)), 3 (Hodges, Jan. 18); *Proposed Nomination of Adlai E. Stevenson as United States Representative to the United Nations: Hearing Before the S. Comm. on Foreign Relations*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64525)), 1 (Stevenson, Jan. 18). Inaugural Address, [1961 Pub. Papers 1](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961). Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63) (Jan. 21, 1961). [[w.reeves-president-kennedy]], 34–41 (the inauguration); [[w.thomas-robert-kennedy]], 111 (Robert Kennedy sworn in the next morning, at a family ceremony in the residence); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 11 (McNamara confirmed by voice vote, Jan. 20); [[w.dallek-flawed-giant]], 3 (the inauguration; Rayburn gives Johnson the oath, 12:40); [[w.schlesinger-robert-kennedy-and-his]], 236 (Robert Kennedy confirmed a week after the Judiciary Committee reported him unanimously, Gordon Allott of Colorado alone speaking against; the day not given); [[w.ball-past-has-another-pattern]], 180 (the inaugural address heard from the steps of the Capitol, in twenty-degree weather, by Ball and his wife; Ball''s quotations from it; not the cabinet); [[w.whalen-longest-debate]], xvii (the inaugural address, quoted: "Let the word go forth ... the torch has passed to a new generation"; not the cabinet); [[w.rusk-as-i-saw-it-1990]], 205 (Rusk''s confirmation "by voice vote"; not the day, the others or the swearing-in); [[w.sorensen-counselor]], 222–23 (revisions of the inaugural: "liberty" restored in the torch; "cooperative ventures" for Galbraith''s "joint ventures"; "oppose aggression" for "prevent aggression ... in the Americas"; "those nations who would make themselves our adversary" for "enemy," a few days earlier at Lippmann''s suggestion; the delivery, the first applause a third of the way through; not the other business of the day); [[w.dommen-conflict-in-laos-1964]], 170 (the inauguration, "the next day in Washington"; the cabinet and the rest of the line are not on the page); [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.aapd-1961]], no. 13, 56 n.15 (the day of the inauguration). Recording: inaugural (K–J Adm. II.I). [[w.schlesinger-thousand-days-1965]], 1–5, 165–66, 170 (the inauguration; McGovern, 170); [[w.akten-zur-auswartigen-politik]], no. 35, 194 n.10. [[w.sorensen-kennedy]], 243–48 (the inauguration); [[w.gellman-campaign-of-the-century]], 306, 314. To check: [[w.clarke-ask-not]]; [[w.preparing-to-be-president]]; Records of the 1961 Presidential Inaugural Committee, 1960–61, Record Group 274, National Archives; *Life*, Jan. 27, 1961; *New York Times*, Jan. 20–21, 1961; *Washington Post*, Jan. 20–21, 1961; *Washington Star*, Jan. 20, 1961 (cited by [[w.reeves-president-kennedy]], 34); [[w.baker-johnson-eclipse]], 3–9; [[w.sorensen-kennedy]], 273–75 (1966 ed.) (cited by [[w.dallek-flawed-giant]], 3 n.1). Names: Rusk, Stevenson, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff, McGovern, Kennedy, Alsop. Check: the page.'
+        base: 'The hearings: *Nomination of Arthur J. Goldberg to Be Secretary of Labor: Hearing Before the S. Comm. on Labor and Public Welfare*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64361)), 1 (Goldberg, Jan. 13); *Interior Nomination: Hearing Before the S. Comm. on Interior and Insular Affairs*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64523)), 2 (Udall, Jan. 13); *Nomination of Robert S. McNamara: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64577)), 2 (McNamara, Jan. 17); *Nomination of Luther Hartwell Hodges to Be Secretary of Commerce: Hearing Before the S. Comm. on Interstate and Foreign Commerce*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64550)), 3 (Hodges, Jan. 18); *Proposed Nomination of Adlai E. Stevenson as United States Representative to the United Nations: Hearing Before the S. Comm. on Foreign Relations*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64525)), 1 (Stevenson, Jan. 18). Inaugural Address, [1961 Pub. Papers 1](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961). Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63) (Jan. 21, 1961). [[w.reeves-president-kennedy]], 34–41 (the inauguration); [[w.thomas-robert-kennedy]], 111 (Robert Kennedy sworn in the next morning, at a family ceremony in the residence); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 11 (McNamara confirmed by voice vote, Jan. 20); [[w.dallek-flawed-giant]], 3 (the inauguration; Rayburn gives Johnson the oath, 12:40); [[w.schlesinger-robert-kennedy-and-his]], 236 (Robert Kennedy confirmed a week after the Judiciary Committee reported him unanimously, Gordon Allott of Colorado alone speaking against; the day not given); [[w.ball-past-has-another-pattern]], 180 (the inaugural address heard from the steps of the Capitol, in twenty-degree weather, by Ball and his wife; Ball''s quotations from it; not the cabinet); [[w.whalen-longest-debate]], xvii (the inaugural address, quoted: "Let the word go forth ... the torch has passed to a new generation"; not the cabinet); [[w.rusk-as-i-saw-it-1990]], 205 (Rusk''s confirmation "by voice vote"; not the day, the others or the swearing-in); [[w.sorensen-counselor]], 222–23 (revisions of the inaugural: "liberty" restored in the torch; "cooperative ventures" for Galbraith''s "joint ventures"; "oppose aggression" for "prevent aggression ... in the Americas"; "those nations who would make themselves our adversary" for "enemy," a few days earlier at Lippmann''s suggestion; the delivery, the first applause a third of the way through; not the other business of the day); [[w.dommen-conflict-in-laos-1964]], 170 (the inauguration, "the next day in Washington"; the cabinet and the rest of the line are not on the page); [[w.jackson-allen-welsh-dulles-vol-1]], 106; [[w.aapd-1961]], no. 13, 56 n.15 (the day of the inauguration). Recording: inaugural (K–J Adm. II.I). [[w.schlesinger-thousand-days-1965]], 1–5, 165–66, 170 (the inauguration; McGovern, 170); [[w.akten-zur-auswartigen-politik]], no. 35, 194 n.10. [[w.sorensen-kennedy]], 243–48 (the inauguration). To check: [[w.clarke-ask-not]]; [[w.preparing-to-be-president]]; Records of the 1961 Presidential Inaugural Committee, 1960–61, Record Group 274, National Archives; *Life*, Jan. 27, 1961; *New York Times*, Jan. 20–21, 1961; *Washington Post*, Jan. 20–21, 1961; *Washington Star*, Jan. 20, 1961 (cited by [[w.reeves-president-kennedy]], 34); [[w.baker-johnson-eclipse]], 3–9; [[w.sorensen-kennedy]], 273–75 (1966 ed.) (cited by [[w.dallek-flawed-giant]], 3 n.1). Names: Rusk, Stevenson, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff, McGovern. Check: the page.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: df3fcbf1
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59: 1, 2, 3, 4'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf: 1, 2, 3, 4'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63: 1, 2, 3, 4'
+            - 'w.schlesinger-thousand-days-1965 1–5, 165–66: 1'
+            - 'w.schlesinger-thousand-days-1965 170: 4'
+            - 'w.reeves-president-kennedy 34–41: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.a: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.b: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.c: 1'
+            - 'w.sorensen-kennedy 243–48: 1'
+            - 'w.thomas-robert-kennedy 111: 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 11: 2'
+            - 'w.dallek-flawed-giant 3: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 236: 2'
+            - 'w.ball-past-has-another-pattern 180: ?'
+            - 'w.whalen-longest-debate xvii: ?'
+            - 'w.rusk-as-i-saw-it-1990 205: ?'
+            - 'w.sorensen-counselor 222–23: 1'
+            - 'w.dommen-conflict-in-laos-1964 170: 1'
+            - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
+            - 'w.aapd-1961 no. 13, 56 n.15: ?'
+            - 'w.akten-zur-auswartigen-politik no. 35, 194 n.10: 1'
+            - 'w.cq-weekly-report Nov. 25, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
+            - 'w.cq-weekly-report Dec. 23, 1960, ii: 1'
+        theirs:
+          c: a21f28e0
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59: 1, 2, 3, 4'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf: 1, 2, 3, 4'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63: 1, 2, 3, 4'
+            - 'w.schlesinger-thousand-days-1965 1–5, 165–66: 1'
+            - 'w.schlesinger-thousand-days-1965 170: 4'
+            - 'w.reeves-president-kennedy 34–41: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.a: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.b: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.c: 1'
+            - 'w.sorensen-kennedy 243–48: 1'
+            - 'w.thomas-robert-kennedy 111: 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 11: 2'
+            - 'w.dallek-flawed-giant 3: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 236: 2'
+            - 'w.ball-past-has-another-pattern 180: ?'
+            - 'w.whalen-longest-debate xvii: ?'
+            - 'w.rusk-as-i-saw-it-1990 205: ?'
+            - 'w.sorensen-counselor 222–23: 1'
+            - 'w.dommen-conflict-in-laos-1964 170: 1'
+            - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
+            - 'w.aapd-1961 no. 13, 56 n.15: ?'
+            - 'w.akten-zur-auswartigen-politik no. 35, 194 n.10: 1'
+            - 'w.gellman-campaign-of-the-century 306: 5'
+            - 'w.gellman-campaign-of-the-century 314: 6'
+        base:
+          c: df3fcbf1
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59: 1, 2, 3, 4'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf: 1, 2, 3, 4'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63: 1, 2, 3, 4'
+            - 'w.schlesinger-thousand-days-1965 1–5, 165–66: 1'
+            - 'w.schlesinger-thousand-days-1965 170: 4'
+            - 'w.reeves-president-kennedy 34–41: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.a: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.b: 1'
+            - 'via w.reeves-president-kennedy 34 n.then-he-paused.c: 1'
+            - 'w.sorensen-kennedy 243–48: 1'
+            - 'w.thomas-robert-kennedy 111: 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 11: 2'
+            - 'w.dallek-flawed-giant 3: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 236: 2'
+            - 'w.ball-past-has-another-pattern 180: ?'
+            - 'w.whalen-longest-debate xvii: ?'
+            - 'w.rusk-as-i-saw-it-1990 205: ?'
+            - 'w.sorensen-counselor 222–23: 1'
+            - 'w.dommen-conflict-in-laos-1964 170: 1'
+            - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
+            - 'w.aapd-1961 no. 13, 56 n.15: ?'
+            - 'w.akten-zur-auswartigen-politik no. 35, 194 n.10: 1'
+        from: git merge lists/cal/196101.yaml
   - id: cal.1961-01-20.soviet-union
     when: Jan. 20–21
     date: '1961-01-20'
@@ -15884,8 +16825,13 @@ entries:
     thread: transition-and-staff
     follows:
       - cal.1961-01-20.transition-and-staff-2
-    c: Washington, the evening of the inauguration. Nixon has his driver take him around the snowbound city, past the White House and to the Capitol, walks past the Senate Chamber to the Rotunda and looks out over Washington from a balcony, thinking that someday he will be back.
-    n: '[[w.ambrose-nixon-1987]], 608. The order: after [[cal.1961-01-20.transition-and-staff-2]], [[w.ambrose-nixon-1987]], 608 (the lunch, then "During that evening"). To check: [[w.nixon-rn]], 227–28 (cited by [[w.ambrose-nixon-1987]], 608 n.70). Names: Nixon.'
+    c: Washington, the evening of the inauguration. Nixon has his driver take him around the snowbound city, past the White House and to the Capitol, walks past the Senate Chamber to the Rotunda and looks out over Washington from a balcony, thinking that someday he will be back.{1} He passes women in ball gowns and men in white tie on their way to the balls, and stands some five minutes on the balcony.{2}
+    n: '[[w.ambrose-nixon-1987]], 608; [[w.gellman-campaign-of-the-century]], 307. The order: after [[cal.1961-01-20.transition-and-staff-2]], [[w.ambrose-nixon-1987]], 608 (the lunch, then "During that evening"). To check: [[w.nixon-rn]], 227–28 (cited by [[w.ambrose-nixon-1987]], 608 n.70). Names: Nixon.'
+    src:
+      c: 9f2ea16a
+      rows:
+        - 'w.ambrose-nixon-1987 608: 1'
+        - 'w.gellman-campaign-of-the-century 307: 2'
     tags: [name:nixon-richard-m, ok:fields-time]
   - id: cal.1961-01-20.berlin-and-vienna
     when: Jan. 20
@@ -16039,6 +16985,15 @@ entries:
     c: 'Inaugural program, as listed: swearing-in and inaugural address at noon, East Front of the Capitol; parade on Pennsylvania Avenue, 2 p.m.; balls at the National Guard Armory, Mayflower and Sheraton Park, 9 p.m.–2 a.m.'
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, ii. Check: that it took place as announced.'
     tags: [ok:fields-time]
+  - id: cal.1961-01-20.transition-and-staff-11
+    when: Jan. 20
+    date: '1961-01-20'
+    thread: transition-and-staff
+    follows:
+      - cal.1961-01-20.transition-and-staff
+    c: Nixon, hiding his feelings about the address, is among the first to congratulate Kennedy and Johnson; Republican Representatives and Senators cheer him and his wife to their car. After the Strauss luncheon he dines at home with his daughters, who want to talk only about election fraud.
+    n: '[[w.gellman-campaign-of-the-century]], 307. The order: after [[cal.1961-01-20.transition-and-staff]], [[w.gellman-campaign-of-the-century]], 307. Names: Nixon, Kennedy, Johnson, Pat Nixon.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-pat]
   - id: cal.1961-01-20.economy-2
     when: By Jan. 20
     date: '1961-01-20'
@@ -16211,6 +17166,18 @@ entries:
     c: 'On taking office Kennedy gains party and chairmanship control of all but two of the seven major regulatory agencies, through vacancies, some filled by Eisenhower''s recess appointments, which Kennedy can withdraw; once filled, Democrats will lead every commission but the Federal Power and Federal Communications Commissions. Vacancies: Civil Aeronautics Board 1, FCC 1, FPC 1, Federal Trade Commission 2, Interstate Commerce Commission 2, Securities and Exchange Commission 2; one on the Atomic Energy Commission.'
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, 82 (the party split of each: CAB two Democrats, two Republicans; FCC two, three and one independent; FPC one and three; FTC two and one; ICC four and five; SEC one and two); [[w.cq-weekly-report]], Jan. 20, 1961, 87 (the AEC); [[w.cq-weekly-report]], Jan. 20, 1961, 88 (an FCC member serves on a recess appointment). Names: Kennedy, Eisenhower. Check: CQ, 90, gives the SEC one vacancy and one commissioner on a recess appointment. Check: the day.'
     tags: [name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1961-01-20.transition-and-staff-12
+    when: Jan. 20
+    date: '1961-01-20'
+    time: 1961-01-20T17:41Z
+    place: washington
+    thread: transition-and-staff
+    also: [robert-kennedy]
+    part_of: cal.1961-01-20.transition-and-staff
+    c: 'Plows clear about eight inches of snow; it is 22 degrees. The *Washington Post* heads: "Best Prepared President in History Takes Oath Today." Eisenhower telephones to suggest the Kennedys come half an hour early. Rayburn swears in Johnson at 12:41 p.m., Warren Kennedy ten minutes later; Kennedy speaks without hat or topcoat.'
+    n: '[[w.gellman-campaign-of-the-century]], 305–6. Names: Eisenhower, Kennedy, Rayburn, Johnson, Warren.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:rayburn-sam, name:johnson-lyndon-b, name:warren-earl]
+    time_zone: America/New_York
   - id: cal.1961-01-20.transition-and-staff-9
     when: By Jan. 20
     date: '1961-01-20'
@@ -16218,6 +17185,16 @@ entries:
     c: Of the 91 ambassadors, 60 are career Foreign Service officers, who presumably get other assignments if Kennedy accepts their routine resignations, or, if eligible, can be asked to retire.
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, 84 (ambassadors paid $20,000 to $27,000; all named by the President with Senate consent). Names: Kennedy. Check: the day.'
     tags: [name:kennedy-john-f]
+  - id: cal.1961-01-20.transition-and-staff-13
+    when: Jan. 20
+    date: '1961-01-20'
+    place: washington
+    thread: transition-and-staff
+    also: [robert-kennedy]
+    part_of: cal.1961-01-20.transition-and-staff
+    c: 'Kennedy: "a celebration of freedom," "the torch has been passed to a new generation of Americans," "we shall pay any price, bear any burden . . . to assure the survival and the success of liberty"; adversaries are asked to cooperate for a peaceful world; "Ask not what your country can do for you: ask what you can do for your country." Ben Bradlee: a day so cold no one could have survived without special precautions.'
+    n: '[[w.gellman-campaign-of-the-century]], 305–6. Names: Kennedy, Bradlee.'
+    tags: [name:kennedy-john-f, name:bradlee-benjamin-c]
   - id: cal.1961-01-20.latin-america-panama
     when: By Jan. 20
     date: '1961-01-20'
@@ -22791,6 +23768,13 @@ entries:
     also: [senegal]
     c: African and Malagasy heads of state meet at Dakar, the second stage, after Brazzaville, toward the organization of economic cooperation set up at Yaoundé.
     n: '[[w.gaulle-discours-et-messages-3]], 325 n.1. Check: the parties.'
+  - id: cal.1961-01-30.conservation
+    when: Jan. 30
+    date: '1961-01-30'
+    place: washington
+    thread: conservation
+    c: 'The Senate Select Committee on National Water Resources, in its final report: severe water shortages within 50 years without coordinated, comprehensive development; five major recommendations on water research and planning.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114.'
   - id: cal.1961-01-30.economy
     when: Jan. 30–Feb. 2
     date: '1961-01-30'
@@ -22827,10 +23811,9 @@ entries:
     date: '1961-01-31'
     place: washington
     thread: rules
-    c: House enlarges the Rules Committee from twelve to fifteen, [217–212](https://voteview.com/rollcall/RH0870003).{1} Rayburn's last great fight.{2} Smith and Colmer lose their veto.{3}
-    n: 'H.R. Res. 127, 87th Cong. [[w.obrien-no-final-victories]], for the White House whip count. The vote divided about 195 Democrats and 22 Republicans against 64 Democrats and 148 Republicans. [[w.reeves-president-kennedy]], 55–57 (the vote; Smith and Colmer); [[w.sorensen-kennedy]], 340–41; [[w.albert-little-giant-1990]], 240–43 (the House vote, 217 to 212, Rayburn announcing it, for a fifteen-member Rules Committee against twelve, p. 240; not Rayburn''s "last" fight or the veto; the page prints the day "December 31, 1961," a slip for Jan. 31); [[w.obrien-no-final-victories]], 106–07 (the White House whip count, which first showed a loss by seven votes, with Bolling and other House allies helping; Kennedy''s one call, to Cooley, dean of the North Carolina delegation, urging him to reconvene it, with no vote changed; the vote 217 to 212 with twenty-two Republicans and thirty-four Southern Democrats); [[w.legislative-history-of-titles]], 8–9. [[w.kabaservice-rule-and-ruin]], 43 (twenty-two Republicans the margin). The House sat from noon to 2:33 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D29](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=27). To check: [[w.cummings-decision-to-enlarge-the]]; [[w.robinson-house-rules-committee]]; [[w.schickler-disjointed-pluralism]]; [[w.hardeman-rayburn]]; [[w.dierenfield-keeper-of-the-rules]]. Names: Rayburn, Smith, Colmer, Bolling, Halleck.'
+    c: House enlarges the Rules Committee from twelve to fifteen, [217–212](https://voteview.com/rollcall/RH0870003).{1} Rayburn's last great fight.{2} Smith and Colmer lose their veto.{3} Johnson, by report, extremely active in pressing House Democrats who might oppose the enlargement.{4}
+    n: 'H.R. Res. 127, 87th Cong. [[w.obrien-no-final-victories]], for the White House whip count. The vote divided about 195 Democrats and 22 Republicans against 64 Democrats and 148 Republicans. [[w.reeves-president-kennedy]], 55–57 (the vote; Smith and Colmer); [[w.sorensen-kennedy]], 340–41; [[w.albert-little-giant-1990]], 240–43 (the House vote, 217 to 212, Rayburn announcing it, for a fifteen-member Rules Committee against twelve, p. 240; not Rayburn''s "last" fight or the veto; the page prints the day "December 31, 1961," a slip for Jan. 31); [[w.obrien-no-final-victories]], 106–07 (the White House whip count, which first showed a loss by seven votes, with Bolling and other House allies helping; Kennedy''s one call, to Cooley, dean of the North Carolina delegation, urging him to reconvene it, with no vote changed; the vote 217 to 212 with twenty-two Republicans and thirty-four Southern Democrats); [[w.cq-weekly-report]], Nov. 29, 1963, 2077; [[w.legislative-history-of-titles]], 8–9. [[w.kabaservice-rule-and-ruin]], 43 (twenty-two Republicans the margin). The House sat from noon to 2:33 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D29](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=27). To check: [[w.cummings-decision-to-enlarge-the]]; [[w.robinson-house-rules-committee]]; [[w.schickler-disjointed-pluralism]]; [[w.hardeman-rayburn]]; [[w.dierenfield-keeper-of-the-rules]]. Names: Rayburn, Smith, Colmer, Bolling, Halleck, Johnson.'
     src:
-      c: ce24dc4e
       rows:
         - 'https://voteview.com/rollcall/RH0870003: 1'
         - 'w.reeves-president-kennedy 55–57: 1, 3'
@@ -22841,7 +23824,8 @@ entries:
         - 'w.albert-little-giant-1990 240–43: 1'
         - 'w.obrien-no-final-victories 106–07: ?'
         - 'w.legislative-history-of-titles 8–9: 1'
-    tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:bolling-richard, name:halleck-charles-a]
+        - 'w.cq-weekly-report Nov. 29, 1963, 2077: 1, 2, 3, 4'
+    tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:bolling-richard, name:halleck-charles-a, name:johnson-lyndon-b]
     short: the Rules Committee enlarged
     time_range:
       - 1961-01-31T17:00Z
@@ -28898,7 +29882,7 @@ entries:
     when: '1961'
     date: '1961'
     thread: sit-ins
-    also: [civil-rights-organizations, desegregation-public-places]
+    also: [civil-rights-organizations, desegregation-public-places, maryland]
     c: The American Veterans Committee's members picket Glen Echo Amusement Park in Maryland against its refusal to admit Negroes; the park then opens to all without conflict.
     n: '[[w.civil-rights-commission-hearings-1963]], 278. By Cooke in 1963, who dates it "year before last".'
     tags: [state:md]
@@ -29420,7 +30404,7 @@ entries:
     date: '1961'
     thread: economy
     c: Proxmire's amendment to the Small Business Investment Act limits an investment company's loan to one small business to $500,000.
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1984. Names: Proxmire.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1984. [[w.cq-weekly-report]], Nov. 29, 1963, 2104. Names: Proxmire.'
     tags: [name:proxmire-william]
   - id: cal.1961.medicare
     when: 1961, early
@@ -29580,6 +30564,20 @@ entries:
     c: '*Washington Star* publishes Haynes Johnson''s series "The Negro in Washington": the poorest feel cut off from society and from many of their own race, classes complicated; money and education set status, professionals and officials at top, a workers'' and ministers'' middle, unskilled below.'
     n: '110 Cong. Rec. 2553–55 (Feb. 8, 1964), reprinted in [[w.legislative-history-of-titles]], 3193–96. Abernethy: published "about 3 years ago" ([[w.legislative-history-of-titles]], 3193). Check: the year and the days. Names: Johnson.'
     tags: [name:haynes-johnson]
+  - id: cal.1961-01.elections-1960-debates
+    when: Jan.
+    date: 1961-01
+    thread: elections-1960-debates
+    c: The Schwerin Research Corporation, which polls widely and has tested more than fifty thousand commercials, concludes in its bulletin that the debates were "the cornerstone" of Kennedy's victory.
+    n: '[[w.gellman-campaign-of-the-century]], 216. To check: Schwerin Research Corporation, *Bulletin*, Jan. 1961, vol. 9, no. 1, Gellman mss. (cited by [[w.gellman-campaign-of-the-century]], 216 n.103). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961.press-and-broadcasting-6
+    when: '1961'
+    date: '1961'
+    thread: press-and-broadcasting
+    c: Nixon remarks that William Lawrence "never missed an opportunity to knife us during his career."
+    n: '[[w.gellman-campaign-of-the-century]], 227. Check: the day; the note cites Nixon to Zweng, July 21, 1961. Names: Nixon, Lawrence.'
+    tags: [name:nixon-richard-m, name:william-h-lawrence]
   - id: cal.1961.press-and-broadcasting-3
     when: '1961'
     date: '1961'
@@ -29589,6 +30587,203 @@ entries:
     c: 'Johnson''s series: color prejudice among Negroes lingers, though less: light skin once made a caste and some old families resented integration; a woman disliked how black Louis Armstrong looked; Howard students call Negroid portraits "terrible"; a businessman denounces a smug "new Negro"; on the far-Northwest "Gold Coast," residents guard against neighborhood deterioration.'
     n: '110 Cong. Rec. 2553–55 (Feb. 8, 1964), reprinted in [[w.legislative-history-of-titles]], 3193–96. Names: Johnson.'
     tags: [name:haynes-johnson]
+  - id: cal.1961-01.press-and-broadcasting-4
+    when: Jan.
+    date: 1961-01
+    thread: press-and-broadcasting
+    also: [elections-1960-nixon]
+    c: Nixon writes that Hearst made its front pages "fair and objective," and that had all supporting publishers done as well "we would have won."
+    n: '[[w.gellman-campaign-of-the-century]], 248. Check: the day; the note cites Nixon''s letters of Jan. 1961. Names: Nixon, Hearst.'
+    tags: [name:nixon-richard-m, name:william-randolph-hearst-jr]
+  - id: cal.1961-01.press-and-broadcasting-5
+    when: Jan.
+    date: 1961-01
+    thread: press-and-broadcasting
+    also: [elections-1960-nixon]
+    c: 'Publishers tell Nixon no unfavorable word on Kennedy went without a strong complaint from high in his campaign; Nixon: some reporters'' attitude kept his positions from the voters.'
+    n: '[[w.gellman-campaign-of-the-century]], 248. Check: the days. Names: Nixon, Kennedy.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1961-01.elections-1960
+    when: Jan.
+    date: 1961-01
+    thread: elections-1960
+    c: Hawaii's Senator Long and Representative Inouye stand ready for a floor fight on Jan. 6 if Nixon rejects the Democratic electors.
+    n: '[[w.gellman-campaign-of-the-century]], 262. Names: Long, Inouye, Nixon. Check: the day.'
+    tags: [name:long-oren-e, name:inouye-daniel-k, name:nixon-richard-m]
+  - id: cal.1961.economy-4
+    when: '1961'
+    date: '1961'
+    thread: economy
+    c: Kennedy tells his economic advisers that the recession "ruined Nixon . . . in the major industrial states."
+    n: '[[w.gellman-campaign-of-the-century]], 267. Names: Kennedy, Nixon. Check: the day; after he entered the White House.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1961.elections-1960-religion
+    when: '1961'
+    date: '1961'
+    thread: elections-1960-religion
+    c: Moley, months after the campaign, cannot understand why so many prominent Jews credit the Republicans with being "anti-Israeli—or, for that matter, pro-Arab"; the Eisenhower Middle East policy should have ended the myths.
+    n: '[[w.gellman-campaign-of-the-century]], 265. Names: Moley, Eisenhower. Check: the day.'
+    tags: [name:raymond-moley, name:eisenhower-dwight-d]
+  - id: cal.1961-01.maryland
+    when: Jan.
+    date: 1961-01
+    place: towson
+    thread: maryland
+    c: Baltimore County. Word goes out that the Democrats, who won all seven council seats, will replace Agnew on the board of appeals when his term ends in March. Agnew rallies the Loch Raven Kiwanis, P.T.A. friends and the Republicans; petitions bombard the council; he writes the papers that they are "afraid they can't control me" and that a minority appointment means nothing if the minority is ignored. The *Sun* takes up his fight.
+    n: '[[w.witcover-white-knight]], 61. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1961.maryland
+    when: '1961'
+    date: '1961'
+    at: after 1961-02-16
+    place: baltimore-county-md
+    thread: maryland
+    also: [elections-1962]
+    c: 'Baltimore County. Agnew tells Scott Moore he wants to run for Congress, a year before the election. J. Fife Symington, who has run twice and lost, is furious, and, leaving the country, tells Moore to get Agnew out: Congress is no place for a young lawyer with a family.'
+    n: '[[w.witcover-white-knight]], 63. Names: Agnew, E. Scott Moore, Symington.'
+    tags: [name:agnew-spiro-t, name:e-scott-moore, name:symington-j-fife-jr, state:md]
+  - id: cal.1961.maryland-2
+    when: '1961'
+    date: '1961'
+    at: after 1961-02-16
+    place: baltimore-county-md
+    thread: maryland
+    c: 'While Symington is away, Moore meets fifteen or twenty county Republican leaders, Osborne Beall and Agnew''s law partner Sam Kimmel among them: Agnew''s honesty on the board and his ouster are political chips to be cashed; with Symington set on Congress, county executive is the other race.'
+    n: '[[w.witcover-white-knight]], 63. Names: E. Scott Moore, Beall, Kimmel, Agnew, Symington.'
+    tags: [name:e-scott-moore, name:osborne-beall, name:sam-kimmel, name:agnew-spiro-t, state:md, name:symington-j-fife-jr]
+  - id: cal.1961.elections-1960-nixon
+    when: '1961'
+    date: '1961'
+    place: chicago
+    thread: elections-1960-nixon
+    also: [elections-1960-count]
+    c: 'Spring. Nixon, to a Chicago audience: the Illinois returns swayed him to concede on election night; he did not contest, a recount taking a year and a half and "administrative chaos"; "a big lesson": stealing is to be stopped before and on election day, and from now on every precinct must be manned.'
+    n: '[[w.gellman-campaign-of-the-century]], 289. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1961-01.congress-2
+    when: Jan.
+    date: 1961-01
+    thread: congress
+    c: Mansfield, to succeed Johnson as majority leader, takes Johnson's front-row aisle seat but leaves Johnson the palatial majority leader's office; Johnson also takes the Vice President's ornate ceremonial office.
+    n: '[[w.gellman-campaign-of-the-century]], 296–97. Names: Mansfield, Johnson. Check: the day of the arrangement.'
+    tags: [name:mansfield-mike, name:johnson-lyndon-b]
+  - id: cal.1961-01.elections-1960-2
+    when: Jan.–Feb.
+    date: 1961-01
+    thread: elections-1960
+    c: Lodge and Nixon exchange letters of admiration after the election, their disagreements in the campaign leaving, Lodge says, no personal friction. Lodge calls Nixon "a strong man" and "a generous man" who lost "an election" but won "the battle for life"; Nixon answers that Lodge made a "tremendous contribution" and that he "was always proud to appear with my running-mate in any state in the nation."
+    n: '[[w.gellman-campaign-of-the-century]], 299. Names: Lodge, Nixon. Check: the days of the letters.'
+    tags: [name:lodge-henry-cabot, name:nixon-richard-m]
+  - id: cal.1961-01.congress-3
+    when: Jan., before the 20th
+    date: 1961-01
+    at: before 1961-01-20
+    thread: congress
+    c: 'Eisenhower, born in Rayburn''s district and his acquaintance for decades, wishes him a happy seventy-ninth birthday; shortly before Eisenhower leaves office Rayburn, who always called him "Captain Eisenhower," sends him a parting message: "I am glad I can at last call you ''Captain Eisenhower'' again."'
+    n: '[[w.gellman-campaign-of-the-century]], 301. Names: Eisenhower, Rayburn. Check: the days.'
+    tags: [name:eisenhower-dwight-d, name:rayburn-sam]
+  - id: cal.1961-01.transition-and-staff-6
+    when: Jan.
+    date: 1961-01
+    thread: transition-and-staff
+    c: 'Eisenhower writes to Robert Woodruff, marked "Top Secret Personal Confidential Eyes Only," of his "complete lack of enthusiasm for the majority of the recent appointments," Rusk, his colleague of the war, excepted: the State Department nominees "a menagerie . . . comprising one individual who is no less than a crackpot, another noted for his indecisiveness, and still another of demonstrated stupidity, and, finally one famous only for his ability to break the treasury of a great state."'
+    n: '[[w.gellman-campaign-of-the-century]], 301–2. Names: Eisenhower, Woodruff, Rusk. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:robert-w-woodruff, name:rusk-dean]
+  - id: cal.1961-01.republican-party-3
+    when: Jan.
+    date: 1961-01
+    thread: republican-party
+    also: [transition-and-staff]
+    c: At breakfasts with Republican Senators and Representatives Eisenhower calls the party "necessary" to the country's future and says he will "be available" for consultation.
+    n: '[[w.gellman-campaign-of-the-century]], 303. Names: Eisenhower. Check: the days.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1961-01.transition-and-staff-7
+    when: Jan.
+    date: 1961-01
+    thread: transition-and-staff
+    c: Many liberals and partisans are excited at Kennedy's promise of a new era. He has run behind his party, and the great majority of Democrats who served with him in Congress think him mediocre at best and owe him no political debt.
+    n: '[[w.gellman-campaign-of-the-century]], 308. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961.white-house
+    when: '1961'
+    date: '1961'
+    thread: white-house
+    c: Johnson, one of the most powerful politicians in the Senate, finds his influence much diluted as Vice President, outside Kennedy's tight circle; Kennedy does not significantly enlarge his authority.
+    n: '[[w.gellman-campaign-of-the-century]], 308. Names: Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
+  - id: cal.1961-01.press-and-broadcasting-8
+    when: Jan., mid
+    date: 1961-01
+    at: after 1961-01-10
+    thread: press-and-broadcasting
+    c: Paul Niven of CBS writes Nixon that as "a reformed 'Nixon-hater'" he still differs "on most political issues" but values his eight years and will "always remember with admiration the enormous ability and dedication you brought to every aspect of your work."
+    n: '[[w.gellman-campaign-of-the-century]], 313. Names: Niven, Nixon. Check: the day; Gellman''s note dates the letter Jan. 13.'
+    tags: [name:paul-niven, name:nixon-richard-m]
+  - id: cal.1961-01.elections-1960-4
+    when: Jan.
+    date: 1961-01
+    thread: elections-1960
+    also: [king]
+    c: 'In the *Crisis* Gloster Current, "Why Nixon Lost the Negro Vote": the Gallup report shows Kennedy gaining seven points among Negroes on 1956.'
+    n: '[[w.gellman-campaign-of-the-century]], 319. Names: Current, Kennedy, Nixon.'
+    tags: [name:gloster-current, name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1961-01.elections-1960-5
+    when: Jan.
+    date: 1961-01
+    thread: elections-1960
+    also: [king]
+    c: Booker predicts in *Ebony* that the Kennedy era will "become the most hopeful, the most encouraging period for racial progress in U.S. history."
+    n: '[[w.gellman-campaign-of-the-century]], 320. Names: Booker, Kennedy.'
+    tags: [name:simeon-booker, name:kennedy-john-f]
+  - id: cal.1961.elections-1960-nixon-2
+    when: '1961'
+    date: '1961'
+    thread: elections-1960-nixon
+    also: [king]
+    c: 'Booker quotes Nixon, who has "great respect" for King: the Democrats "unethically" used the King case to woo Negro voters and paint "my unconcern" in the big cities; weak locally, eight years of racial progress were erased; Negroes, Nixon believed, "would examine our record and not be swayed by one particular thing." Nixon, Booker holds, missed how well Democrats pushed the case and that silence could swing an election.'
+    n: '[[w.gellman-campaign-of-the-century]], 320. Names: Booker, Nixon, King. Check: the date of Booker''s article, "What Republicans Must Do".'
+    tags: [name:simeon-booker, name:nixon-richard-m, name:king-martin-luther-jr]
+  - id: cal.1961.trade
+    when: '1961'
+    date: '1961'
+    thread: trade
+    also: [farm]
+    c: Kennedy, to forestall protectionist votes against his trade bill, invites the cotton textile industry to ask the Tariff Commission for an equalization fee on the cotton content of imported textiles, and directs State to negotiate an agreement with exporting and importing nations allowing U.S. restrictions on cotton textile imports.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2112. The trade bill: the Trade Expansion Act of 1962. See [[cal.1961-05-02.trade]]. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961.conservation-2
+    when: '1961'
+    date: '1961'
+    thread: conservation
+    c: Kennedy asks Congress to enact the Select Committee’s basic requests on water. The Administration bills, H.R. 8177 and S. 2246, get no action in 1961-62, on state fears of federal encroachment on water rights.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2114. Names: Kennedy. See [[cal.1961-02-23.conservation]]. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961.labor-2
+    when: '1961'
+    date: '1961'
+    thread: labor
+    c: Congress considers bills to end the exemption of small coal mines from the 1952 Federal Coal Mine Safety Act, as on numerous earlier occasions; none becomes law.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119.'
+  - id: cal.1961.congress-6
+    when: '1961'
+    date: '1961'
+    thread: congress
+    c: Harold O. Lovre registers under the lobbying act for the American Football League.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2125. CQ cites the 1961 Almanac. Check: the year of filing. Names: Lovre.'
+    tags: [name:harold-o-lovre]
+  - id: cal.1961.congress-3
+    when: '1961'
+    date: '1961'
+    thread: congress
+    c: Byron Skelton registers under the lobbying act for the Chanslor-Western Oil Development Co.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2125. CQ cites the 1961 Almanac. Check: the year of filing. Names: Skelton.'
+    tags: [name:byron-skelton]
+  - id: cal.1961.congress-4
+    when: 1961-62
+    date: '1961'
+    thread: congress
+    c: The 87th Congress files six discharge petitions and discharges no bill.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2130.'
   - id: cal.1961.press-and-broadcasting-4
     when: '1961'
     date: '1961'
@@ -29622,6 +30817,14 @@ entries:
     c: Collie Leroy Wilkins Jr. is arrested at Midfield, Ala., for driving while intoxicated.
     n: '[[w.fbi-liuzzo-file]], part 2, PDF p. 38 (Birmingham report, description of Wilkins, prior arrests). Made public: Check. Names: Wilkins. Check: the year and day.'
     tags: [name:wilkins-collie-leroy-jr]
+  - id: cal.1961.press-and-broadcasting-7
+    when: 1961, early
+    date: '1961'
+    at: before 1961-01
+    thread: press-and-broadcasting
+    c: Eisenhower writes that Ralph McGill was once "one of the ablest and keenest newspaper men" he knew, and regrets "a constant deterioration" in his tone in the *Atlanta Constitution*.
+    n: '[[w.gellman-campaign-of-the-century]], 247. Check: the day. Names: Eisenhower, McGill.'
+    tags: [name:eisenhower-dwight-d, name:mcgill-ralph]
   - id: cal.1961.spain
     when: '1961'
     date: '1961'
@@ -29828,6 +31031,29 @@ entries:
     also: [africa-algeria-morocco, france]
     c: Pakistan makes an approach to Algeria's provisional government that France thinks unjustified, a recognition.
     n: '[[w.ddf-1962]], II, no. 79, 215. De Gaulle calls it "a year before", Sept. 1962; the approach amounts to recognition by the same sentence. Check: the day and the form.'
+  - id: cal.1961.states-and-cities-2
+    when: '1961'
+    date: '1961'
+    thread: states-and-cities
+    c: Governor Price Daniel appoints William A. Blakley, a strong conservative Democrat, to Johnson's Senate seat as interim Senator; Johnson has declined his re-election.
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071. Names: Blakley, Daniel, Johnson. Check: the day.'
+    tags: [name:blakley-william-a, name:daniel-price, name:johnson-lyndon-b]
+  - id: cal.1961.school-aid-2
+    when: 1961–62
+    date: '1961'
+    thread: school-aid
+    c: McCormack does not push the Kennedy-backed aid to education bill, committing himself to aid for private schools considered with the administration bill or before it.
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097. Names: McCormack, Kennedy.'
+    tags: [name:mccormack-john-w, name:kennedy-john-f]
+  - id: cal.1961.press-and-broadcasting-5
+    when: 1961, after July
+    date: '1961'
+    at: before 1961-08
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: 'Victor Lasky, a Nixon defender, in a letter sent to several publications, charges that White describes events that never happened: Nixon watched Kennedy''s acceptance not at home but at a friend''s dinner, said none of what White gives him, expected Kennedy and Johnson before the convention, and foresaw a close election.'
+    n: '[[w.gellman-campaign-of-the-century]], xiv–xv. Names: Lasky, White, Nixon, Kennedy, Johnson. The book: most likely on information from Nixon. Check: the day.'
+    tags: [name:lasky-victor, name:white-theodore-h, name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b]
   - id: cal.1961-01.civil-rights-the-executive-2
     when: Jan., early
     date: 1961-01

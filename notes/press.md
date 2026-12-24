@@ -223,3 +223,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1960-12 | *Washington Post* | letter (Walter) | the Committee did not distort the facts in the film | [[w.cq-weekly-report]], Jan. 13, 1961, 49–50
 1961-01-02 | a Washington newspaper (not named) | two-page advertisement | 346 petition the House to eliminate the Un-American Activities Committee | [[w.cq-weekly-report]], Jan. 13, 1961, 49
 1961-01-09 | *Wall Street Journal* | report | Surrey's tax task force proposals, its report not released | [[w.cq-weekly-report]], Jan. 13, 1961, 44
+1963-12-07 | *Saturday Evening Post* | article by Eisenhower | on the order of presidential succession | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
+1963-12-08 | *Washington Post* | article by Lucius Wilmerding Jr. | declare the 1947 succession law void | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
+1963-12-09 | *New York Times* | interview with McCormack | on the succession law and his health | CQ Weekly Report, Dec. 13, 1963, 2165-2167 (interview not read) | cq-1963-12-b

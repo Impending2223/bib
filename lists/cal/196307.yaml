@@ -910,13 +910,16 @@ entries:
     date: '1963-07-04'
     place: maryland
     thread: desegregation-public-places
-    c: Gwynn Oak Amusement Park, outside Baltimore. Eugene Carson Blake, the United Presbyterian Church's stated clerk, and a dozen clergy with some 270 lay people arrested protesting the park's segregation.
-    n: '[[w.branch-pillar-of-fire]], 124.'
+    also: [maryland]
+    c: Gwynn Oak Amusement Park, outside Baltimore. Eugene Carson Blake, the United Presbyterian Church's stated clerk, and a dozen clergy with some 270 lay people arrested protesting the park's segregation.{1} Sympathizers come from all over Maryland and beyond after the owners let a July 4 deadline pass; 275 are removed, many white clergy among them, in an orderly procedure prearranged between Eugene King Sr. and County Police Chief Robert J. Lally.{2}
+    n: '[[w.branch-pillar-of-fire]], 124; [[w.witcover-white-knight]], 75–77. Names: King, Lally.'
     src:
-      c: b302fb13
+      c: f8d4e02f
       rows:
-        - 'w.branch-pillar-of-fire 124: all'
-    tags: [state:md, a:place:baltimore]
+        - 'w.branch-pillar-of-fire 124: 1'
+        - 'w.witcover-white-knight 76–77: 2'
+        - 'w.witcover-white-knight 75–77: 1, 2'
+    tags: [state:md, a:place:baltimore, name:eugene-l-king-sr, name:robert-j-lally]
   - id: cal.1963-07-04.civil-rights-organizations
     when: July 4
     date: '1963-07-04'
@@ -1957,6 +1960,17 @@ entries:
       - 1963-07-07T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-07-07.maryland
+    when: July 7
+    date: '1963-07-07'
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland
+    c: Gwynn Oak. Demonstrators march a second time, despite the new commission; about 100 are arrested and a woman is hurt.
+    n: '[[w.witcover-white-knight]], 77.'
+    tags: [state:md]
   - id: cal.1963-07-08.elections-1964
     when: July 8
     date: '1963-07-08'
@@ -2188,6 +2202,21 @@ entries:
     c: Dryden writes Blagonravov on the cooperative space agreement.
     n: '[FRUS 1961–63, XXV, doc. 400](https://history.state.gov/historicaldocuments/frus1961-63v25/d400) (the Editorial Note gives the date only). Made public: FRUS 1961–63, XXV (2001). To check: Department of State Bulletin, Sept. 9, 1963, 405 (cited by FRUS 1961–63, XXV, doc. 400). Names: Dryden, Blagonravov.'
     tags: [name:dryden-hugh-l, name:blagonravov-anatoli-a]
+  - id: cal.1963-07-08.states-and-cities
+    when: July 8
+    date: '1963-07-08'
+    place: washington
+    thread: states-and-cities
+    c: House Appropriations reports the fiscal 1964 District of Columbia appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1963-07-08.economy
+    when: July 8
+    date: '1963-07-08'
+    place: washington
+    thread: economy
+    c: Patman introduces H.R. 7405, letting the U.S. governor of the World Bank vote for an increase in its authorized capital stock.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Names: Patman.'
+    tags: [name:patman-wright]
   - id: cal.1963-07-09.railroads
     when: July 9
     date: '1963-07-09'
@@ -2428,6 +2457,36 @@ entries:
     thread: congress
     c: Senate passes S. 1064, making the candela the unit of luminous intensity.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-03-14.congress]].'
+  - id: cal.1963-07-09.maryland
+    when: July 9
+    date: '1963-07-09'
+    place: towson
+    thread: maryland
+    follows:
+      - cal.1963-07-07.maryland
+    c: 'Towson. Agnew names the eleven members of the human relations commission: of 21 names the two civil-rights groups that helped write the bill had sent, only King''s. He names his law partner Gus Hennegan, G. Gordon Power, Michael G. Holofcener of a good-government group and others, with Edgar Feingold, a former *Sun* reporter, executive director.'
+    n: '[[w.witcover-white-knight]], 77–78. Names: Agnew, King, Hennegan, Power, Holofcener, Feingold. Check: the day; "On Tuesday".'
+    tags: [name:agnew-spiro-t, name:eugene-l-king-sr, name:gus-hennegan, name:g-gordon-power, name:michael-g-holofcener, name:edgar-feingold, state:md]
+  - id: cal.1963-07-09.maryland-2
+    when: July 9
+    date: '1963-07-09'
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07-09.maryland
+    c: 'Agnew: the July 4 demonstration served "some useful purposes" and sped his actions; the July 7 marchers, after the council acted, lost sight of their responsibility, burdened the county police, wasted taxpayers'' money and gave way to "ill-advised haste and emotional self-hypnosis."'
+    n: '[[w.witcover-white-knight]], 78. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1963-07-09.amendments
+    when: July 9
+    date: '1963-07-09'
+    place: washington
+    thread: amendments
+    also: [congress]
+    c: Becker of New York files a petition to discharge from Judiciary a constitutional amendment (H. Res. 407) to overturn the Supreme Court’s 1962 school prayer decision; 110 signatures.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2129. Names: Becker.'
+    tags: [name:becker-frank-j]
   - id: cal.1963-07-09.vietnam
     when: July 9
     date: '1963-07-09'
@@ -2698,6 +2757,13 @@ entries:
     c: Grunitzky, now Togo's President, signs important cooperation agreements with France.
     n: '[[w.gaulle-discours-et-messages-vol]], 187 n.2. Names: Grunitzky.'
     tags: [name:nicolas-grunitzky]
+  - id: cal.1963-07-10.transportation-auto-safety
+    when: July 10
+    date: '1963-07-10'
+    place: washington
+    thread: transportation-auto-safety
+    c: The House passes H.R. 134, the seat belt standards bill, by voice vote.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2117.'
   - id: cal.1963-07-11.desegregation-schools-okc
     when: July 11
     date: '1963-07-11'
@@ -2937,6 +3003,14 @@ entries:
     thread: transportation
     c: House Public Works reports H.R. 7195, the highway amendments.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-07-11.states-and-cities
+    when: July 11
+    date: '1963-07-11'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: House passes H.R. 7431, the District of Columbia appropriation, before the authorization raising the federal payment and loan.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2030. [[w.cq-weekly-report]], Dec. 6, 1963, 2134 (the passage).'
   - id: cal.1963-07-11.defense
     when: July 11
     date: '1963-07-11'
@@ -4658,10 +4732,10 @@ entries:
     when: July 18
     date: '1963-07-18'
     thread: economy
-    c: Balance of payments message.{1} An interest equalization tax on Americans' purchases of foreign securities, 2.75 to 15 percent, from that day through 1965.{2} A $500 million IMF standby.{3} Federal spending abroad to fall about $1 billion by 1965.{4} The Fed has raised the discount rate from 3 to 3½ percent.{5}
-    n: '[FRUS 1961–63, IX: Foreign Economic Policy, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v09/d29) (editorial note). Special Message to the Congress on Balance of Payments, [1963 Pub. Papers 574](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=632) (July 18, 1963). [[w.gavin-gold-dollars-and-power]], 103 (the tax and the drawing on the Fund prepared); [[w.meltzer-history-of-the-federal]], 418 & n.255 (the message; the tax on securities of three years or more, 2.75 to 15 percent); [[w.meltzer-history-of-the-federal]], 417 (the discount rate, effective July 17). [[w.sorensen-kennedy]], 409 (the interest equalization tax). To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.eichengreen-globalizing-capital]]; [[w.kunz-butter-and-guns]]. See [[cal.1961-01-05.economy]].'
+    c: 'Balance of payments message.{1} An interest equalization tax on Americans'' purchases of foreign securities, 2.75 to 15 percent, from that day through 1965.{2} A $500 million IMF standby.{3} Federal spending abroad to fall about $1 billion by 1965.{4} The Fed has raised the discount rate from 3 to 3½ percent.{5} The argument: capital flows out for America''s developed markets and low rates, and the tax, temporary, raises foreigners'' cost by about 1 percent a year on bonds.{6}'
+    n: '[FRUS 1961–63, IX: Foreign Economic Policy, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v09/d29) (editorial note). Special Message to the Congress on Balance of Payments, [1963 Pub. Papers 574](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=632) (July 18, 1963). [[w.gavin-gold-dollars-and-power]], 103 (the tax and the drawing on the Fund prepared); [[w.meltzer-history-of-the-federal]], 418 & n.255 (the message; the tax on securities of three years or more, 2.75 to 15 percent); [[w.meltzer-history-of-the-federal]], 417 (the discount rate, effective July 17); [[w.cq-weekly-report]], Dec. 20, 1963, 2213. [[w.sorensen-kennedy]], 409 (the interest equalization tax). To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.eichengreen-globalizing-capital]]; [[w.kunz-butter-and-guns]]. See [[cal.1961-01-05.economy]].'
     src:
-      c: 455f7566
+      c: 0d137ff8
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=632: 1, 2, 3, 4, 5'
         - 'w.gavin-gold-dollars-and-power 103: 2, 3'
@@ -4670,6 +4744,7 @@ entries:
         - 'w.meltzer-history-of-the-federal 418 & n.255: 1, 2'
         - 'w.meltzer-history-of-the-federal 417: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d29: 1, 2, 3, 4'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2213: 6'
     tags: [name:kennedy-john-f]
     time_range:
       - 1963-07-18T13:00Z
@@ -4681,8 +4756,16 @@ entries:
     when: July 18
     date: '1963-07-18'
     thread: latin-america-mexico
-    c: Chamizal settled with Mexico, the 1911 arbitral award given effect. Convention, [15 U.S.T. 21](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-15-1/lltreaties-15-1.pdf#page=29), [505 U.N.T.S. 185](https://treaties.un.org/doc/Publication/UNTS/Volume%20505/volume-505-I-7374-English.pdf), signed in Mexico City, Aug. 29.
-    n: '[FRUS 1964–68, XXXI, doc. 346](https://history.state.gov/historicaldocuments/frus1964-68v31/d346). Statement by the President on the Solution of the Chamizal Border Dispute With Mexico, [1963 Pub. Papers 584](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=642) (July 18, 1963). Convention for the Solution of the Problem of the Chamizal (K–J Cong. II.J.2). To check: [[w.liss-century-of-disagreement]]; [[w.lamborn-statecraft-domestic-politics-and]]. See [[cal.1962-06-29.latin-america]].'
+    c: 'Chamizal settled with Mexico, the 1911 arbitral award given effect.{1} Convention, [15 U.S.T. 21](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-15-1/lltreaties-15-1.pdf#page=29), [505 U.N.T.S. 185](https://treaties.un.org/doc/Publication/UNTS/Volume%20505/volume-505-I-7374-English.pdf), signed in Mexico City, Aug. 29.{2} Terms: 366 acres of the zone and an exchange at Córdova Island to Mexico, 437 acres net, the 1911 award; a concrete-lined channel; some 4,500 U.S. citizens moved and paid; U.S. costs at most $39.4 million.{3}'
+    n: '[FRUS 1964–68, XXXI, doc. 346](https://history.state.gov/historicaldocuments/frus1964-68v31/d346). Statement by the President on the Solution of the Chamizal Border Dispute With Mexico, [1963 Pub. Papers 584](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=642) (July 18, 1963). Convention for the Solution of the Problem of the Chamizal (K–J Cong. II.J.2). [[w.cq-weekly-report]], Dec. 20, 1963, 2210. To check: [[w.liss-century-of-disagreement]]; [[w.lamborn-statecraft-domestic-politics-and]]. See [[cal.1962-06-29.latin-america]].'
+    src:
+      c: 3222b7e1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d346: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=642: 1, 2'
+        - 'https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-15-1/lltreaties-15-1.pdf#page=29: 2'
+        - 'https://treaties.un.org/doc/Publication/UNTS/Volume%20505/volume-505-I-7374-English.pdf: 2'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2210: 3'
     tags: [name:kennedy-john-f, a:polity:mx, a:place:mexico-city]
     short: Chamizal
     time_range:
@@ -5192,6 +5275,21 @@ entries:
     c: 'Khrushchev there: the country now has the skilled people; draw in workers, unions and retired engineers to check title lists, against the legacy of Stalin, who kept party, unions and workers from planning. Gosplan and the statistics board are to report capacity installed first and spending second, by machine and in one place, with codes for secrecy; the Supreme Council, Gosplan, Gosstroi and others are to propose moving fast to planning by project.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 728–29 (VIII, doc. 17; RGANI, f. 52, op. 1, d. 359, ll. 140–50). Made public: 2009. Names: Khrushchev, Stalin.'
     tags: [name:khrushchev-nikita-s, name:stalin-joseph, polity:ussr, vis:only:ussr]
+  - id: cal.1963-07-18.conservation
+    when: July 18
+    date: '1963-07-18'
+    place: washington
+    thread: conservation
+    c: Congress clears for the President the fiscal 1964 Interior appropriation.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134–2135.'
+  - id: cal.1963-07-18.trade
+    when: July 18
+    date: '1963-07-18'
+    place: washington
+    thread: trade
+    c: The Senate passes H.R. 2513 with an amendment, sponsored by Magnuson, that sawed lumber may not be exempted from marking; Magnuson calls it a more "equitable" footing for U.S. lumber. State holds it breaks lumber agreements with Canada and would provoke retaliation.
+    n: '[[w.cq-weekly-report]], Dec. 20, 1963, 2211. Names: Magnuson. Check: the day of Magnuson''s and State''s words.'
+    tags: [name:magnuson-warren-g]
   - id: cal.1963-07-19.opinion
     when: July 19
     date: '1963-07-19'
@@ -6283,7 +6381,7 @@ entries:
     date: '1963-07-23'
     place: washington
     thread: civil-rights-the-executive
-    also: [states-and-cities, robert-kennedy]
+    also: [states-and-cities, robert-kennedy, maryland]
     c: 'Cambridge, Md., under the Guard since June.{1} At Justice, Robert Kennedy brings Gloria Richardson and the city''s and State''s officers to an agreement: schools and accommodations desegregated, public housing, a human relations commission;{2} demonstrations to stop. The city then puts accommodations to a referendum.{3}'
     n: '[[w.navasky-kennedy-justice]], 207 (an FHA housing project reported promised for Cambridge''s Negroes); [[w.schlesinger-robert-kennedy-and-his]], 345 (the meeting Kennedy called in his office on Cambridge, by John Lewis''s account: "Before the meeting was over, people were talking to one another"; neither the terms nor the day). To check: [[w.levy-civil-war-on-race]]; [[w.fitzgerald-struggle-is-eternal]]; [[w.brauer-john-f-kennedy-and]]; John Lewis, recorded interview by Jean Stein, Sept. 9, 1968, 1–3, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 345 n.7). Names: Robert F. Kennedy, Richardson.'
     src:
@@ -6336,13 +6434,14 @@ entries:
     place: miami-beach
     thread: civil-rights-bill
     also: [succession]
-    c: 'Johnson to the Governors'' Conference at Miami Beach, against the White House''s wish that he tone it down, Busby adding more: "We must strip away slogans such as ''states'' rights.'' ... We must attack the ''wrongs'' in our society": segregated schools and public places, discrimination in jobs, the vote denied.'
-    n: '[[w.kotz-judgment-days]], 63. To check: "Speech to National Governor''s Conference," July 23, 1963, Vice Presidential Papers, box 83, LBJ Library (cited by [[w.kotz-judgment-days]], 63 n.59). See [[cal.1963-07-21.states-and-cities-us]]. Names: Johnson, Busby.'
+    c: 'Johnson to the Governors'' Conference at Miami Beach, against the White House''s wish that he tone it down, Busby adding more: "We must strip away slogans such as ''states'' rights.'' ... We must attack the ''wrongs'' in our society": segregated schools and public places, discrimination in jobs, the vote denied.{1} It is wrong, he says, that Americans who bear arms and vote find no bed or meals along the highways, or cannot work, wash, eat, win promotion and send children to school beside those they fight beside; no valid right is weakened by correcting these wrongs, and human and property rights are both strengthened.{2}'
+    n: '[[w.kotz-judgment-days]], 63; [[w.cq-weekly-report]], Nov. 29, 1963, 2080. To check: "Speech to National Governor''s Conference," July 23, 1963, Vice Presidential Papers, box 83, LBJ Library (cited by [[w.kotz-judgment-days]], 63 n.59). See [[cal.1963-07-21.states-and-cities-us]]. Names: Johnson, Busby.'
     src:
-      c: c4b93cd6
+      c: 45ee7a83
       rows:
-        - 'w.kotz-judgment-days 63: all'
-        - 'via x.1963-07-23.johnson-speech-governors-conference: all'
+        - 'w.kotz-judgment-days 63: 1'
+        - 'via x.1963-07-23.johnson-speech-governors-conference: 1'
+        - 'w.cq-weekly-report Nov. 29, 1963, 2080: 2'
     tags: [name:johnson-lyndon-b, name:busby-horace, a:place:miami-beach]
   - id: cal.1963-07-23.china
     when: July 23
@@ -6643,6 +6742,48 @@ entries:
     c: Wang Zilin writes that Kang Sheng and Cao Yiou came to the China Bookstore to see Guo Moruo's horizontal couplet and Minister Qi Yanming's writing; no books to show, and Kang returned a little over 18 yuan on the Tianjin calligraphy-stele papers.
     n: '[[w.kang-sheng-nianpu]], 324. Made public: 2006 (Wang Zilin''s writings, as cited by [[w.kang-sheng-nianpu]], 324 n.1494). To check: Wang Yu 王雨, Wang Zilin guji banbenxue wenji, III, 81 (cited by [[w.kang-sheng-nianpu]], 324 n.1494). Names: Kang Sheng 康生, Cao Yiou 曹轶欧, Wang Zilin 王子霖, Qi Yanming 齐燕铭, Guo Moruo 郭沫若.'
     tags: [polity:prc, name:kang-sheng, name:cao-yiou, name:wang-zilin, name:qi-yanming, name:guo-moruo, ok:fields-place]
+  - id: cal.1963-07-23.defense
+    when: July 23
+    date: '1963-07-23'
+    place: miami-beach
+    thread: defense
+    also: [space]
+    part_of: cal.1963-07-23.civil-rights-bill
+    c: 'Johnson to the Governors'' Conference: no one can responsibly imply the millennium in East-West relations is at hand, or shut the opening door; the U.S. is far ahead in practical uses of space, the Soviets lead in heavy launches; since 1961, alert-force warheads up 100 percent, fleet construction and conversion 100, counter-guerrilla forces 200, airlift 60, combat-ready divisions 45, tactical air squadrons perhaps 30; economic advances.'
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Johnson.'
+    tags: [name:johnson-lyndon-b, a:place:miami-beach]
+  - id: cal.1963-07-23.intelligence
+    when: July 23–25
+    date: '1963-07-23'
+    place: washington
+    thread: intelligence
+    c: 'Rivers’s Armed Services subcommittee hears the CIA on H.R. 7216. Lt. Gen. Marshall S. Carter, Deputy Director: strain, hardship abroad, flagging motivation and shifting missions leave officers surplus; managed attrition works only with fair early annuities; the system, modeled on the Foreign Service’s, would cover those mostly in foreign intelligence, probably a quarter of personnel.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2136-2137. Names: Rivers, Carter. CQ dates the hearings July 23, 24, 25 and Sept. 11 and does not give the day of each statement. Check: the day.'
+    tags: [name:rivers-l-mendel, name:carter-marshall-s]
+  - id: cal.1963-07-23.intelligence-2
+    when: July 23–25
+    date: '1963-07-23'
+    place: washington
+    thread: intelligence
+    c: 'Carter: of 191 officers found potentially surplus in two years, 12 were kept in their career service, 44 reassigned and 125 to be separated, 37 of them GS-14 and 15; of these 125, 26 found other government work, 20 jobs in industry or teaching, 64 left. Employers are reluctant to hire former intelligence officers, who cannot describe their work.{1} Of the 37, nine were 60 or over, 19 in their 50s, nine in their 40s; of the other 88, 10, 19 and 39, and 20 from 30 to 40. Employers, he says, fear foreign officials’ reaction.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2137. Names: Carter. Carter: "they were just surplus to our needs". CQ: the figures are the transcript’s and do not add up. Check: the day.'
+    src:
+      c: 1c56e7d6
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2137: 1, 2'
+    tags: [name:carter-marshall-s]
+  - id: cal.1963-07-23.intelligence-3
+    when: July 23–25
+    date: '1963-07-23'
+    place: washington
+    thread: intelligence
+    c: 'The proposed annuities: retirement at 50 after 20 years’ service on 2 percent of the highest five-year salary a year; on involuntary separation, an immediate annuity at any age for GS-14 and above, or severance pay and an annuity at 60 for GS-13 and below. Huddleston: involuntary retirement through selection out is the "crux". Members approve the intent but question the Director’s unlimited discretion.{1} Severance pay is a month’s salary per year of service, up to a year’s.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2137. Names: Huddleston. Check: the day.'
+    src:
+      c: 994b73cb
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2137: 1, 2'
+    tags: [name:huddleston-george-jr]
   - id: cal.1963-07-24.opinion-5
     when: July 24
     date: '1963-07-24'
@@ -6890,7 +7031,7 @@ entries:
     place: washington
     thread: economy
     c: S. 1642, amending the securities laws, is reported to the Senate.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-07-24.civil-rights-bill
     when: July 24
     date: '1963-07-24'
@@ -7061,7 +7202,14 @@ entries:
     thread: health
     also: [conservation]
     c: 'House passes H.R. 6518, air pollution control: $85 million over fiscal 1965–67, grants to the states and, at a Governor''s request, federal technical help in court.'
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1983–84.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1983–84. [[w.cq-weekly-report]], Dec. 13, 1963, 2161.'
+  - id: cal.1963-07-24.farm
+    when: July 24
+    date: '1963-07-24'
+    place: washington
+    thread: farm
+    c: The House Rules Committee clears the cotton bill, H.R. 6196; it does not reach the floor until Dec. 3.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2112.'
   - id: cal.1963-07-25.testing
     when: July 25
     date: '1963-07-25'
@@ -8635,14 +8783,15 @@ entries:
     when: July 29
     date: '1963-07-29'
     thread: elections-1964
-    also: [republican-party]
-    c: 'Agnew, Baltimore County''s executive, by press release: Kuchel for the Republican nomination for President.'
-    n: '[[w.kabaservice-rule-and-ruin]], 244. To check: Spiro T. Agnew, press release, July 29, 1963, Spiro T. Agnew Papers, University of Maryland, I-SS1.1-1 (cited by [[w.kabaservice-rule-and-ruin]], 244 n.93). Names: Agnew, Kuchel.'
+    also: [republican-party, maryland]
+    c: 'Agnew, Baltimore County''s executive, by press release: Kuchel for the Republican nomination for President.{1} The statement, about six weeks after his visit to Kuchel: "He''s terrific," "He talks like I think"; Goldwater and Rockefeller would pull the party apart unless a middle road is found; Kuchel is "the courageous enemy of all political extremists" and leads Eisenhower''s moderate view. By the Moores, Agnew never raises it with Kuchel again.{2}'
+    n: '[[w.kabaservice-rule-and-ruin]], 244; [[w.witcover-white-knight]], 117. To check: Spiro T. Agnew, press release, July 29, 1963, Spiro T. Agnew Papers, University of Maryland, I-SS1.1-1 (cited by [[w.kabaservice-rule-and-ruin]], 244 n.93). Names: Agnew, Kuchel.'
     src:
-      c: 37affeda
+      c: dffe804f
       rows:
-        - 'w.kabaservice-rule-and-ruin 244: all'
-        - 'via w.kabaservice-rule-and-ruin 244 n.93: all'
+        - 'w.kabaservice-rule-and-ruin 244: 1'
+        - 'via w.kabaservice-rule-and-ruin 244 n.93: 1'
+        - 'w.witcover-white-knight 117: 2'
     tags: [name:agnew-spiro-t, name:kuchel-thomas-h, state:md, a:place:baltimore]
     time_range:
       - 1963-07-29T13:00Z
@@ -9169,7 +9318,7 @@ entries:
     place: washington
     thread: economy
     c: Senate passes S. 1642, amending the securities laws.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-07-30.civil-rights-bill
     when: July 30
     date: '1963-07-30'
@@ -9306,6 +9455,20 @@ entries:
     thread: congress
     c: House Public Works reports H.R. 1696, on reservoirs.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-07-30.conservation
+    when: July 30
+    date: '1963-07-30'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Senate passes H.R. 6016 amended: $609,547,000 for fiscal 1964 for eight basins and nine new reservoir and flood projects, dropping the Missouri (Army Engineers), Upper Mississippi and West Branch Susquehanna basins.{1} House opposition to the added federal power projects keeps the bill from conference.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107. [[w.cq-weekly-report]], Dec. 6, 1963, 2113. [[w.cq-weekly-report]], Dec. 20, 1963, 2206–07.'
+    src:
+      c: 3da4ae3c
+      rows:
+        - 'w.cq-weekly-report Nov. 29, 1963, 2107: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2113: 2'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2206–07: 1, 2'
   - id: cal.1963-07-31.opinion-5
     when: July 31
     date: '1963-07-31'
@@ -10510,7 +10673,7 @@ entries:
     place: washington
     thread: program
     c: S. 1321, for a National Service Corps, is reported to the Senate.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-07-31.civil-rights-bill-2
     when: July 31
     date: '1963-07-31'
@@ -10676,6 +10839,94 @@ entries:
     c: Wang Li, deputy secretary-general of the International Liaison Department, and Fan Ruoyu, vice-president of the Central Party School, take on the post of deputy editor-in-chief of *Hongqi*.
     n: '[[w.kang-sheng-nianpu]], 314 n.1438, n.1439. Made public: 2023 ([[w.kang-sheng-nianpu]]). Names: Wang Li 王力, Fan Ruoyu 范若愚.'
     tags: [polity:prc, name:wang-li, name:fan-ruoyu]
+  - id: cal.1963-07.maryland
+    when: July, early
+    date: 1963-07
+    at: after 1963-07-04
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07-04.desegregation-public-places
+    c: Towson. After the July 4 arrests Agnew calls the county council into session and urges it to finish the human relations commission bill; the council passes it.
+    n: '[[w.witcover-white-knight]], 77. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1963-07.maryland-2
+    when: July, about the 11th
+    date: 1963-07
+    at: after 1963-07-10
+    place: towson
+    thread: maryland
+    follows:
+      - cal.1963-07-09.maryland
+    c: Towson. The new commission organizes and elects Holofcener, who says he knew nothing of civil rights but wanted leadership, chairman over Hennegan, Power and King; its first task from Agnew is Gwynn Oak.
+    n: '[[w.witcover-white-knight]], 79. Names: Holofcener, Hennegan, Power, King, Agnew.'
+    tags: [name:michael-g-holofcener, name:gus-hennegan, name:g-gordon-power, name:eugene-l-king-sr, name:agnew-spiro-t, state:md]
+  - id: cal.1963-07.maryland-3
+    when: July, about the 12th
+    date: 1963-07
+    at: after 1963-07-11
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-2
+    c: 'The commission proposes that demonstrations end and that the Prices integrate Gwynn Oak July 26: the demonstrators, led by CORE, agree, the owners not. It then proposes a pledge to integrate by the next spring: the owners agree, the demonstrators, fearing a promise made void in months, do not.'
+    n: '[[w.witcover-white-knight]], 79–80.'
+    tags: [state:md]
+  - id: cal.1963-07.maryland-4
+    when: July, mid
+    date: 1963-07
+    at: after 1963-07-10
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-3
+    c: 'Agnew, having stayed out, urges the integration groups to accept the 1964-season proposal, "clearly a substantial victory for civil rights." The Reverend Robert T. Newbold Jr., an integration spokesman: "We are shocked"; it is untimely and seems to take the dispute from the commission.'
+    n: '[[w.witcover-white-knight]], 80. Names: Agnew, Newbold.'
+    tags: [name:agnew-spiro-t, name:robert-t-newbold-jr, state:md]
+  - id: cal.1963-07.maryland-5
+    when: July, mid
+    date: 1963-07
+    at: after 1963-07-10
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-4
+    c: 'Holofcener tells Agnew publicly to stay out: statements "will be prejudicial to our mediation efforts"; more harm than good is likely. The talks go on; Agnew says nothing to it.'
+    n: '[[w.witcover-white-knight]], 80–81. Names: Holofcener, Agnew.'
+    tags: [name:michael-g-holofcener, name:agnew-spiro-t, state:md]
+  - id: cal.1963-07.maryland-6
+    when: July, late
+    date: 1963-07
+    at: after 1963-07-20
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    c: 'An offshoot group plans another weekend protest at Gwynn Oak. The commission presses the owners until past 4 a.m.; they fear losses, want "undesirables" out, and by Holofcener''s account would bar Ralph Bunche. The Prices offer Sept. 1; the integrationists, moving July 26 to Aug. 26, reject it; Rabbi Abraham Shusterman of the commission calls the offer a "trick to the Negro." David Price: "We are in the business of selling entertainment, not holocaust."'
+    n: '[[w.witcover-white-knight]], 81–82. Names: Holofcener, David Price, Shusterman, Bunche.'
+    tags: [ok:fields-time, name:michael-g-holofcener, name:david-price, name:abraham-shusterman, name:bunche-ralph-j, state:md]
+  - id: cal.1963-07.maryland-7
+    when: July, late
+    date: 1963-07
+    at: after 1963-07-20
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-6
+    c: 'Agnew, without telling Holofcener, meets the Price brothers and the demonstration leaders and closes a settlement: Gwynn Oak to be integrated Aug. 28. He calls Holofcener in triumph and announces it with him.'
+    n: '[[w.witcover-white-knight]], 82. Names: Agnew, Holofcener, David Price. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Eugene King (later): Agnew showed only irritation at the integrationists until six days divided the sides and once called them "a bunch of cranks"; "Ted wasn''t all that het up on integration," a negotiator who wanted an answer. ([[w.witcover-white-knight]], 82).'
+        - 'Agnew (later): the criticism a "rather cruel attempt" to take from him an accomplishment; no settlement was possible until he got in, and everybody wanted him to. ([[w.witcover-white-knight]], 82–83).'
+        - 'Scott Moore (later): Agnew set up the commission mainly "to get the heat off his back." ([[w.witcover-white-knight]], 83).'
+        - 'Feingold (later): Agnew resented deadlines and threats and "ordinarism" made any departure in dress, grooming, speech or tactics offend him. ([[w.witcover-white-knight]], 78–79).'
+    tags: [name:agnew-spiro-t, name:michael-g-holofcener, name:david-price, state:md]
   - id: cal.1963-07.comecon
     when: July
     date: 1963-07

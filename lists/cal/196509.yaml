@@ -3377,12 +3377,13 @@ entries:
     date: '1965-09-12'
     thread: republican-party
     also: [vietnam]
-    c: '*Meet the Press*, NBC. Nixon, back from four days in Saigon: Johnson''s talk of negotiation "has the effect of prolonging the war"; the objective "a free and independent South Vietnam with no reward and no appeasement of aggressors"; more air and sea power against the North.'
-    n: '[[w.nixon-rn]], 271. See [[cal.1965-01-26.vietnam]]. Names: Nixon, Johnson. Check: the day; Nixon puts the program after his return from Saigon in September, and the Library of Congress''s inventory of the program has him on Sept. 12 and Nov. 21.'
+    c: '*Meet the Press*, NBC. Nixon, back from four days in Saigon: Johnson''s talk of negotiation "has the effect of prolonging the war"; the objective "a free and independent South Vietnam with no reward and no appeasement of aggressors"; more air and sea power against the North.{1} Asked whether he still wants to be President: "I am a very practical man"; the Presidency seeks the man; whoever is chosen in 1968, "very probably ... not going to be me," must be able to win; he feels responsible for the loss of 1960 and the party''s weakness, and works to build it up.{2}'
+    n: '[[w.nixon-rn]], 271; [[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-01-26.vietnam]]. Names: Nixon, Johnson. Check: the day; Nixon puts the program after his return from Saigon in September, and the Library of Congress''s inventory of the program has him on Sept. 12 and Nov. 21.'
     src:
-      c: 631da6ac
+      c: 2f9237d8
       rows:
-        - 'w.nixon-rn 271: all'
+        - 'w.nixon-rn 271: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 115: 1, 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:saigon, a:polity:rvn]
   - id: cal.1965-09-12.vietnam-force-levels
     when: Sept. 12
@@ -9321,3 +9322,40 @@ entries:
     c: Katzenbach dismisses Thomas Coleman's acquittal at Hayneville as "the price you have to pay for the jury system," adding that he does not consider it "too high."
     n: '[[w.fbi-liuzzo-file]], part 10, PDF p. 56 (a letter of Bert H. Cooper Jr., *Washington Evening Star*, stamped Oct. 20, 1965, quoting him). Check: the day and the occasion. See [[cal.1965-09-30.alabama]]. Names: Katzenbach, Coleman.'
     tags: [name:katzenbach-nicholas, name:coleman-thomas-l]
+  - id: cal.1965-09.vietnam-3
+    when: Sept.
+    date: 1965-09
+    place: tokyo
+    thread: vietnam
+    also: [elections-1968-nixon]
+    c: 'Tokyo and Saigon. Nixon in Tokyo, taking in Johnson by inference: "constant repetition by the United States of a desire to negotiate prolongs the war in Vietnam"; in Saigon he calls peace overtures "loose talk."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-09-12.republican-party]]. Names: Nixon, Johnson. Check: the days.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1965-09.maryland
+    when: Sept.
+    date: 1965-09
+    place: towson
+    thread: maryland
+    c: 'Steinbock charges that in 1963 Agnew telephoned him, and then had an associate telephone, to grant a Pikesville apartment-house rezoning for the party''s good; that his denial, upheld on appeal, infuriated Agnew; and that this cost him his seat. Agnew, who once represented the petitioner, flatly denies it as "character assassination"; nothing further is done. The *Sun* had reported that in the ouster fight Agnew conceded calling him, only to learn future hearing dates; Steinbock: no need to telephone him at home at midnight for that.'
+    n: '[[w.witcover-white-knight]], 111–112. Names: Steinbock, Agnew.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Steinbock (after Agnew became Vice President) would not discuss it: "Ted and I have agreed to call it a closed case." ([[w.witcover-white-knight]], 112).'
+    tags: [name:agnew-spiro-t, name:charles-steinbock-jr, state:md, ok:fields-time]
+  - id: cal.1965-09.maryland-3
+    when: Sept.
+    date: 1965-09
+    thread: maryland
+    follows:
+      - cal.1965.maryland-10
+    c: 'Kovens buys a share of the Charles Town, W. Va., race track; skeptics later see his backing of Agnew as a bid to keep Maryland racing dates clear of it. Kovens denies it: Charles Town races at night, Maryland flats by day.'
+    n: '[[w.witcover-white-knight]], 122. Names: Kovens, Agnew.'
+    tags: [name:irvin-kovens, ok:fields-time, name:agnew-spiro-t]
+  - id: cal.1965-09.maryland-2
+    when: Sept.
+    date: 1965-09
+    thread: maryland
+    c: 'Republican leaders meeting assure Agnew of party endorsement, nearly by default, if he runs for governor. To the press: he will "seriously consider" it if a Democratic primary fight looks imminent in early 1966, holding himself open also for county executive or nothing.'
+    n: '[[w.witcover-white-knight]], 123. Names: Agnew.'
+    tags: [name:agnew-spiro-t]

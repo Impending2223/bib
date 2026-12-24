@@ -580,6 +580,15 @@ entries:
     c: Élysée, de Gaulle receives President Houphouët-Boigny of the Ivory Coast.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 3, 1968. Names: de Gaulle, Houphouët-Boigny.'
     tags: [name:de-gaulle-charles, name:houphouet-boigny-felix, ok:name-untagged]
+  - id: cal.1968-05-03.elections-1968-nixon-2
+    when: May 3
+    date: '1968-05-03'
+    place: annapolis
+    thread: elections-1968-nixon
+    also: [maryland]
+    c: Asked, Agnew says he has "no personal ambitions on the national scene" and is not "stand-by equipment" for second place, a height of temerity from a State that never had a Vice-President possibility.
+    n: '[[w.witcover-white-knight]], 207. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
   - id: cal.1968-05-04.governors-nc
     when: May 4
     date: '1968-05-04'
@@ -2162,8 +2171,15 @@ entries:
     date: '1968-05-12'
     thread: opinion
     also: [elections-1968-polls, robert-kennedy-campaign]
-    c: 'Gallup, May 2–7, with Wallace as a third party''s candidate: Nixon 39 percent, Humphrey 36, Wallace 14. Rockefeller 40, Humphrey 33, Wallace 16. Nixon 42, Robert Kennedy 32, Wallace 15. Rockefeller 42, Kennedy 28, Wallace 18. Nixon 39, McCarthy 37, Wallace 14. Rockefeller 40, McCarthy 31, Wallace 17.'
-    n: '[[w.gallup-poll]], III, 2126; [[w.witcover-resurrection-of-richard-nixon]], 319 (Nixon 39 percent, Humphrey 36; the May poll: Nixon 39, Humphrey 36; Rockefeller 40, Humphrey 33). Names: Nixon, Humphrey, Wallace, Rockefeller, Kennedy, McCarthy.'
+    c: 'Gallup, May 2–7, with Wallace as a third party''s candidate: Nixon 39 percent, Humphrey 36, Wallace 14. Rockefeller 40, Humphrey 33, Wallace 16. Nixon 42, Robert Kennedy 32, Wallace 15. Rockefeller 42, Kennedy 28, Wallace 18. Nixon 39, McCarthy 37, Wallace 14. Rockefeller 40, McCarthy 31, Wallace 17.{1} Nixon feels his presence at King''s funeral must have hurt.{2}'
+    n: '[[w.gallup-poll]], III, 2126; [[w.witcover-resurrection-of-richard-nixon]], 319 (Nixon 39 percent, Humphrey 36; the May poll: Nixon 39, Humphrey 36; Rockefeller 40, Humphrey 33); [[w.buchanan-greatest-comeback]], 303–304 (Nixon 39, Humphrey 36; Wallace 14; Nixon on the funeral). Names: Nixon, Humphrey, Wallace, Rockefeller, Kennedy, McCarthy.'
+    src:
+      c: 16c4ca47
+      rows:
+        - 'w.gallup-poll III, 2126: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 319: ?'
+        - 'w.buchanan-greatest-comeback 303–304: ?'
+        - 'w.buchanan-greatest-comeback 304: 2'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c, name:rockefeller-nelson, name:kennedy-robert-f, name:mccarthy-eugene-j]
   - id: cal.1968-05-12.vietnam-operations
     when: May 12
@@ -2468,9 +2484,9 @@ entries:
     date: '1968-05-14'
     place: maryland
     thread: state-constitutions
-    also: [elections-1968]
+    also: [elections-1968, maryland]
     c: Maryland's voters reject the convention's constitution, 284,033 to 367,101, 43.6 percent. The constitution of 1867 stands.
-    n: '[Md. *Manual*, 1973–74, 50](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000176/html/am176--50.html) (Archives of Maryland, vol. 176). Check: the State Administrative Board of Election Laws'' returns, by county. To check: [[w.callcott-maryland-and-america-1940]]. See [[cal.1968-01-10.state-constitutions-md]].'
+    n: '[Md. *Manual*, 1973–74, 50](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000176/html/am176--50.html) (Archives of Maryland, vol. 176). [[w.witcover-white-knight]], 155. Check: the State Administrative Board of Election Laws'' returns, by county. To check: [[w.callcott-maryland-and-america-1940]]. See [[cal.1968-01-10.state-constitutions-md]].'
     tags: [state:md, a:place:maryland]
     short: Maryland's constitution refused
     time_range:
@@ -6242,6 +6258,14 @@ entries:
     c: 'Nixon to Witcover: of 1960, "Promising to go into all fifty states. We aren''t going to make that mistake again"; "We also tested techniques—the telethon, TV spots, press backgrounders, always with Q-and-A"; "more major speeches in 1968—breaking new ground—than in 1960 in the final"; "first-ballot strength" where no favorite son stands: "I won''t ask for commitments—but my people may."'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 302–03. See [[cal.1968-05-28.elections-1968-nixon]]. Names: Nixon, Witcover.'
     tags: [name:nixon-richard-m, name:witcover-jules]
+  - id: cal.1968-05-28.elections-1968-nixon-3
+    when: May 28
+    date: '1968-05-28'
+    thread: elections-1968-nixon
+    also: [czechoslovakia]
+    c: 'Buchanan sends Nixon C. L. Sulzberger''s column that the French May uprising is the distraction for Moscow to "slap down the Czechs": it is hard to see the Soviet empire surviving such a challenge as Czechoslovakia''s.'
+    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Buchanan, Nixon, Sulzberger.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sulzberger-c-l, ok:fields-place]
   - id: cal.1968-05-29.consumers
     when: May 29
     date: '1968-05-29'
@@ -7255,13 +7279,15 @@ entries:
     date: 1968-05
     place: salisbury-md
     thread: civil-disorders
-    c: A major riot at Salisbury, Md.
-    n: '[[w.drea-mcnamara-clifford-and-the-2011]], 287.'
+    also: [maryland]
+    c: A major riot at Salisbury, Md.{1} A white policeman shoots a 22-year-old Black deaf-mute as a burglary suspect; two days of violence; Agnew declares a "public crisis, emergency and civil disturbance" and calls in state police and the Guard.{2}
+    n: '[[w.drea-mcnamara-clifford-and-the-2011]], 287; [[w.witcover-white-knight]], 211. Check: the days; some two weeks before Robert Kennedy''s death. Names: Agnew.'
     src:
-      c: 479dde14
+      c: 11b09612
       rows:
-        - 'w.drea-mcnamara-clifford-and-the-2011 287: all'
-    tags: [state:md, a:place:salisbury-md]
+        - 'w.drea-mcnamara-clifford-and-the-2011 287: 1'
+        - 'w.witcover-white-knight 211: 2'
+    tags: [state:md, a:place:salisbury-md, name:agnew-spiro-t]
   - id: cal.1968-05.cities-and-housing
     when: May
     date: 1968-05
@@ -8187,3 +8213,119 @@ entries:
     c: Olds, aghast at the print behind Nixon's office chair, a Southern mansion with a black servant holding a horse, orders Buchanan to remove it; Buchanan does and will tell Nixon that Olds ordered his "racist painting" removed.
     n: '[[w.buchanan-greatest-comeback]], 251–52. Names: Olds, Nixon, Buchanan. Check: the day.'
     tags: [name:glenn-olds, name:nixon-richard-m, name:buchanan-patrick-j]
+  - id: cal.1968-05.elections-1968-nixon-15
+    when: May, mid
+    date: 1968-05
+    at: before 1968-05-11
+    thread: elections-1968-nixon
+    c: Nixon, in a national radio speech Safire wrote, "A New Alignment for American Unity," names an "alliance of ideas" of the Republicans, the New Liberals, the New South, the Black Militant and the Silent Center. Reston calls it a canvas painted by Jackson Pollock; Rockefeller scoffs at merging "new Southern leadership and the new black militants" as "political fantasy." Buchanan, who had not seen it, cannot believe Nixon believes it.
+    n: '[[w.buchanan-greatest-comeback]], 294. Names: Nixon, Safire, Reston, Rockefeller, Buchanan.'
+    tags: [name:nixon-richard-m, name:safire-william, name:reston-james, name:rockefeller-nelson, name:buchanan-patrick-j]
+  - id: cal.1968-05.elections-1968-nixon-16
+    when: May
+    date: 1968-05
+    thread: elections-1968-nixon
+    also: [vietnam, press-and-broadcasting]
+    c: Buchanan memos Nixon that his old friend Phil Potter of the Baltimore *Sun* "seems to be quite a hawk"; Nixon reads Potter's speech at Johns Hopkins, praises him and asks for the full text.
+    n: '[[w.buchanan-greatest-comeback]], 348–349. Made public: 2014 ([[w.buchanan-greatest-comeback]], 348–349). Names: Buchanan, Nixon, Potter.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:philip-potter, ok:fields-place]
+  - id: cal.1968-05.elections-1968-nixon-17
+    when: May
+    date: 1968-05
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: In May the conservatives in writing and research begin to argue that Reagan may be the sine qua non; Whalen, Huston, Allen, Bell and Phillips judge the campaign must fight Wallace for Texas, Florida, the upper South and Catholic Democrats.
+    n: '[[w.buchanan-greatest-comeback]], 294–295, 304. Made public: 2014 ([[w.buchanan-greatest-comeback]], 294–295, 304). Names: Reagan, Whalen, Huston, Allen, Bell, Phillips, Wallace.'
+    tags: [name:reagan-ronald, name:whalen-richard-j, name:huston-tom-charles, name:allen-richard-v, name:jeffrey-bell, name:phillips-kevin-p, name:wallace-george-c, ok:fields-place]
+  - id: cal.1968-05.students-3
+    when: May, a month after
+    date: 1968-05
+    at: after 1968-05-01
+    place: princess-anne
+    thread: students
+    also: [maryland, desegregation-public-places]
+    c: 'Maryland State College, Princess Anne, predominantly black: demonstrations break out over a town restaurant''s discrimination against students and soon broaden.'
+    n: '[[w.witcover-white-knight]], 172. Check: the month.'
+    tags: [ok:name-untagged]
+  - id: cal.1968-05.students-4
+    when: May
+    date: 1968-05
+    place: annapolis
+    thread: students
+    also: [maryland]
+    follows:
+      - cal.1968-05.students-3
+    c: Agnew at once invites students to Annapolis, sends his human relations aide Gilbert Ware, not Bresler, and tells the president; to reporters, "this meeting is at my own initiative," hoping attitudes have not so crystallized as to bar dispassionate talk.
+    n: '[[w.witcover-white-knight]], 172. Names: Agnew, Ware, Bresler.'
+    tags: [name:agnew-spiro-t, name:gilbert-ware, name:charles-bresler]
+  - id: cal.1968-05.students-5
+    when: May
+    date: 1968-05
+    place: annapolis
+    thread: students
+    also: [maryland]
+    follows:
+      - cal.1968-05.students-4
+    c: 'Agnew: not a Bowie situation at this stage, set off by an off-campus incident, no demand on the governor; having had good talks with the college''s alumni and student leaders, he makes an overture and offers transportation.'
+    n: '[[w.witcover-white-knight]], 173. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1968-05.students-6
+    when: May
+    date: 1968-05
+    place: annapolis
+    thread: students
+    also: [maryland]
+    follows:
+      - cal.1968-05.students-4
+    c: 'Agnew, asked whether he has second thoughts on Bowie: "Not at all," he would do the same again; if violence brings demands for meetings at Maryland State, he "will not respond to them at all."'
+    n: '[[w.witcover-white-knight]], 173. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1968-05.elections-1968-nixon-19
+    when: May
+    date: 1968-05
+    thread: elections-1968-nixon
+    c: 'Nixon''s strategy: leading State figures not ready to declare tie up their delegations as favorite sons, to fall in line once he sweeps the primaries; some, like Senator John Tower, are in early, waiting the proper time.'
+    n: '[[w.witcover-white-knight]], 206–207. Names: Nixon, Tower.'
+    tags: [name:nixon-richard-m, name:tower-john-g]
+  - id: cal.1968-05.elections-1968-nixon-20
+    when: May
+    date: 1968-05
+    place: annapolis
+    thread: elections-1968-nixon
+    also: [maryland]
+    c: 'Agnew: the past month has made "very dramatic changes," and he feels compelled to look very carefully at the candidates'' statements before deciding where to throw his influence.'
+    n: '[[w.witcover-white-knight]], 207. Names: Agnew. Check: the day.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1968-05.elections-1968-nixon-21
+    when: May, mid to late
+    date: 1968-05
+    at: after 1968-05-17
+    place: annapolis
+    thread: elections-1968-nixon
+    also: [maryland]
+    c: Agnew, "very flattered," has telephoned Nixon to say so and says he will definitely be Maryland's favorite son; asked to disclaim like Governor Godwin, he calls the Vice-Presidency "a very high office and a great challenge in itself."
+    n: '[[w.witcover-white-knight]], 207–208. See [[cal.1968-05-16.elections-1968-nixon]]. Names: Agnew, Nixon, Godwin. Check: the day.'
+    tags: [name:agnew-spiro-t, name:nixon-richard-m, name:godwin-mills-e-jr]
+  - id: cal.1968-05.elections-1968-nixon-18
+    when: May
+    date: 1968-05
+    thread: elections-1968-nixon
+    also: [maryland]
+    c: 'Agnew speaks for Nixon''s "black capitalism," riots coming "not just by evil conditions but by evil men": "Our solution is not black power, but green power."'
+    n: '[[w.witcover-white-knight]], 208. See [[cal.1968-05-16.elections-1968-nixon]]. Names: Agnew. Check: the day and place.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1968-05.elections-1968-republican-nomination-11
+    when: May
+    date: 1968-05
+    thread: elections-1968-republican-nomination
+    also: [maryland]
+    c: Senator Mathias has Kingdon Gould give Maryland Republicans a reception for Rockefeller; Agnew keeps to the back rooms, Rockefeller pleads for forgiveness from the back lawn, Agnew answers in generalities.
+    n: '[[w.witcover-white-knight]], 208–209. Names: Rockefeller, Agnew, Mathias, Gould. Check: the day.'
+    tags: [name:rockefeller-nelson, name:agnew-spiro-t, name:mathias-charles-mcc-jr, name:gould-kingdon-jr]
+  - id: cal.1968-05.elections-1968-republican-nomination-12
+    when: May
+    date: 1968-05
+    thread: elections-1968-republican-nomination
+    c: 'Rockefeller on ABC''s "Issues and Answers": he does not blame Agnew; he was trying to pick the right timing "and I think I did"; in Maryland "we are beginning to re-establish the ties again."'
+    n: '[[w.witcover-white-knight]], 209. Names: Rockefeller, Agnew. Check: the day.'
+    tags: [name:rockefeller-nelson, name:agnew-spiro-t]

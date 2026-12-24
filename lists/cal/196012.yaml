@@ -884,6 +884,20 @@ entries:
     c: Rockefeller says he thinks Nixon is "titular head", but the party needs "collective leadership".
     n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1951. The order: after [[cal.1960-11-29.republican-party]], [[w.cq-weekly-report]], Dec. 9, 1960, 1951 ("a follow-up" to the Nov. 29 announcement). Names: Rockefeller, Nixon.'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, state:ny]
+  - id: cal.1960-12-01.republican-party-2
+    when: Dec. 1
+    date: '1960-12-01'
+    thread: republican-party
+    perhaps:
+      - cal.1960-12.republican-party-2
+    c: Rockefeller meets Eisenhower privately; in the evening, at a formal White House farewell dinner for the Administration with Nixon, Rockefeller and Lodge, Eisenhower toasts Nixon as the leader of the Republican Party for the next four years, and Rockefeller sits expressionless.
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Rockefeller, Eisenhower, Nixon, Lodge.'
+    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, name:nixon-richard-m, name:lodge-henry-cabot]
+    time_range:
+      - 1960-12-01T23:00Z
+      - 1960-12-02T03:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1960-12-01.states-and-cities
     when: Dec. 1
     date: '1960-12-01'
@@ -1669,6 +1683,24 @@ entries:
     c: The Yugoslav Federal Assembly appoints a constitutional commission headed by Kardelj, a Vice-President of the Federal Executive Council, to prepare a completely new Constitution.
     n: '[[w.keesings-contemporary-archives]], 19677 (item A, weekly issue Oct. 12–19, 1963). Names: Kardelj.'
     tags: [name:kardelj-edvard]
+  - id: cal.1960-12-02.republican-party
+    when: Dec. 2
+    date: '1960-12-02'
+    thread: republican-party
+    follows:
+      - cal.1960-12-02.republican-party-2
+    c: 'Eisenhower, to several friends, flatters himself on his toast and rehearses Rockefeller''s refusal to accept Nixon as head of the party: "No one should use the Party for personal aggrandizement. . . . The Party should seek the man for the office, not the man seek the office."'
+    n: '[[w.gellman-campaign-of-the-century]], 300. The order: after [[cal.1960-12-02.republican-party-2]], [[w.gellman-campaign-of-the-century]], 300 ("Earlier that day"). Names: Eisenhower, Rockefeller, Nixon. Check: the day of the talk relative to the dinner; Gellman says Friday afternoon.'
+    tags: [name:eisenhower-dwight-d, name:rockefeller-nelson, name:nixon-richard-m]
+  - id: cal.1960-12-02.republican-party-2
+    when: Dec. 2
+    date: '1960-12-02'
+    thread: republican-party
+    follows:
+      - cal.1960-12-01.republican-party-2
+    c: Rockefeller and Nixon breakfast; to reporters Nixon says little, and Rockefeller insists there will be no power struggle, they will have the "closest cooperation."
+    n: '[[w.gellman-campaign-of-the-century]], 300. The order: after [[cal.1960-12-01.republican-party-2]], [[w.gellman-campaign-of-the-century]], 300. Names: Rockefeller, Nixon.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m]
   - id: cal.1960-12-02.democratic-party
     when: By Dec. 2
     date: '1960-12-02'
@@ -2532,15 +2564,16 @@ entries:
     date: '1960-12-04'
     place: nyc
     thread: elections-1960-count
-    c: 'Earl Mazo''s four articles in the New York Herald Tribune, carried in other papers across the country: massive fraud in the election, in Texas and Illinois above all.{1} Nixon asks him to cut the series short.{2}'
-    n: '[[w.kallina-kennedy-v-nixon]], 185, 208; [[w.cohen-american-pharaoh]], 267–68. The time is the first day''s. To check: *New York Herald Tribune*, Dec. 4–7, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 208 n.16). Names: Nixon. Check: the day Nixon asked Mazo to stop; Kallina gives none (185).'
+    c: 'Earl Mazo''s four articles in the New York Herald Tribune, carried in other papers across the country: massive fraud in the election, in Texas and Illinois above all.{1} Nixon asks him to cut the series short.{2} Mazo means to write twelve. Nixon calls him to his office after the fourth, calls the series "interesting" and says: "No one steals the presidency of the United States." Mazo at first thinks he jokes.{3} Nixon: "The country can''t afford the agony of a constitutional crisis," and he will not be party to one "just to become President."{4}'
+    n: '[[w.kallina-kennedy-v-nixon]], 185, 208; [[w.cohen-american-pharaoh]], 267–68; [[w.gellman-campaign-of-the-century]], 286. The time is the first day''s. To check: *New York Herald Tribune*, Dec. 4–7, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 208 n.16). Names: Nixon. Check: the day Nixon asked Mazo to stop; Kallina gives none (185).'
     src:
-      c: a3261a82
+      c: 5aeefb6a
       rows:
         - 'w.kallina-kennedy-v-nixon 208: 1'
         - 'w.kallina-kennedy-v-nixon 185: 2'
         - 'via w.kallina-kennedy-v-nixon 208 n.16: 1, 2'
         - 'w.cohen-american-pharaoh 267–68: 1'
+        - 'w.gellman-campaign-of-the-century 286: 3, 4'
     tags: [name:nixon-richard-m, a:place:new-york-city, a:place:texas, a:place:illinois]
     time_range:
       - 1960-12-04T10:00Z
@@ -3332,6 +3365,36 @@ entries:
       c: '48141252'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 1, 2'
+  - id: cal.1960-12-05.elections-1960-chicago
+    when: Dec. 5
+    date: '1960-12-05'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    c: 'Harold Leventhal, general counsel of the Kennedy campaign, in an internal memorandum: James Ronan, the Illinois Democratic chairman, tells him Republicans committed no significant fraud downstate.{1} Leventhal reckons that if the State board certified no electors from Illinois, the majority needed would be reduced.{2} That is, from 269 to 259; under the Twelfth Amendment Kennedy would still be elected.{3} The downstate recounts include the fifteenth congressional district. Ronan publicly echoes Daley that Republican "errors" downstate balance Democratic ones in Chicago.{4}'
+    n: '[[w.gellman-campaign-of-the-century]], 277–78, 288–89, 291. Names: Leventhal, Ronan, Daley.'
+    src:
+      c: c5dcd275
+      rows:
+        - 'w.gellman-campaign-of-the-century 277–78: 1'
+        - 'w.gellman-campaign-of-the-century 288: 2'
+        - 'w.gellman-campaign-of-the-century 288–89: 3'
+        - 'w.gellman-campaign-of-the-century 288, 291: 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): Larry Sabato holds that downstate Republicans "stole thousands of votes, too, and Nixon knew" that pursuing it would expose his allies ([[w.gellman-campaign-of-the-century]], 277).'
+    tags: [name:harold-leventhal, name:james-a-ronan, name:daley-richard-j]
+  - id: cal.1960-12-05.elections-1960-chicago-2
+    when: Dec. 5
+    date: '1960-12-05'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    part_of: cal.1960-12-05.elections-1960-chicago
+    c: 'The four pages go to Robert Kennedy: the Nixon committee''s "wild claims" of ten votes a precinct yield meager gains and no proof; of the downstate recounts Democrats asked, "no pattern of fraud"; Adamowski concedes publicly that recounting will not undo his own defeat.'
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Robert Kennedy, Adamowski.'
+    tags: [name:kennedy-robert-f, name:adamowski-benjamin-s]
   - id: cal.1960-12-05.farm
     when: Dec. 5–6
     date: '1960-12-05'
@@ -3450,6 +3513,103 @@ entries:
         - 'w.eisenhower-white-house-years 712–716: 2, 3, 8, 9, 10'
         - 'w.cq-weekly-report Dec. 9, 1960, 1953: 1, 11, 12'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:herter-christian-a, name:gates-thomas-s-jr, name:anderson-robert-b, name:persons-wilton-b, name:clifford-clark, name:khrushchev-nikita-s, name:dulles-allen-w, name:gray-gordon, name:macmillan-harold, name:de-gaulle-charles, name:adenauer-konrad, name:goodpaster-andrew-j, a:place:berlin, a:polity:cu]
+    conflict:
+      - field: n
+        ours: '[FRUS 1958–60, III, doc. 129](https://history.state.gov/historicaldocuments/frus1958-60v03/d129) (item 2, Eisenhower to the Council, Dec. 8). Made public: FRUS 1958–60, III (1996). [FRUS 1958–60, IX, doc. 238](https://history.state.gov/historicaldocuments/frus1958-60v09/d238) (editorial note; Eisenhower Library, Whitman File, Presidential Transition Series). Made public: FRUS 1958–60, IX (1993). [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: Anderson discusses the balance of payments with Kennedy; the balance of payments only). Joint Statement by the President and President-Elect Kennedy, [1960–61 Pub. Papers 872](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=924). FRUS 1958–60, III, doc. [128](https://history.state.gov/historicaldocuments/frus1958-60v03/d128); IV, doc. [62](https://history.state.gov/historicaldocuments/frus1958-60v04/d62) (Anderson''s record). Eisenhower''s account: [[w.eisenhower-white-house-years]], 712–716. [[w.schlesinger-thousand-days-1965]], 126; [[w.sorensen-kennedy]], 231 (the meeting; the secretaries); [[w.pfeiffer-official-history-of-the]], III, 176 n.*; [[w.eisenhower-white-house-years]], 603 (the meeting at the White House; organization, NATO, the imbalance of payments); [[w.eisenhower-white-house-years]], 603; [[w.eisenhower-white-house-years]], 712–716; [[w.cq-weekly-report]], Dec. 9, 1960, 1953 (not Persons or Clifford). [[w.kallina-kennedy-v-nixon]], 187–88. [[w.gavin-gold-dollars-and-power]], 55–56, 62 (the balance of payments). [[w.reeves-president-kennedy]], 22–23 (the talk alone and with the Cabinet members after; Eisenhower''s advice). [[w.clifford-counsel-to-the-president-2]], 341–42 (the meeting alone, an hour and forty-five minutes, then with the secretaries; Anderson on the gold; Eisenhower willing to serve, not to travel). Check: the day of the talk on carriers: Eisenhower told the NSC of it Dec. 8 (FRUS 1958–60, III, doc. 129), naming no day; taken as this meeting. See [[cal.1960-11-09.transition-and-staff]]. Names: Eisenhower, Herter, Gates, Anderson, Persons, Kennedy, Clifford, Khrushchev, Dulles, Gray, Macmillan, De Gaulle, Adenauer, Goodpaster.'
+        theirs: '[FRUS 1958–60, III, doc. 129](https://history.state.gov/historicaldocuments/frus1958-60v03/d129) (item 2, Eisenhower to the Council, Dec. 8). Made public: FRUS 1958–60, III (1996). [FRUS 1958–60, IX, doc. 238](https://history.state.gov/historicaldocuments/frus1958-60v09/d238) (editorial note; Eisenhower Library, Whitman File, Presidential Transition Series). Made public: FRUS 1958–60, IX (1993). [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: Anderson discusses the balance of payments with Kennedy; the balance of payments only). Joint Statement by the President and President-Elect Kennedy, [1960–61 Pub. Papers 872](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=924). FRUS 1958–60, III, doc. [128](https://history.state.gov/historicaldocuments/frus1958-60v03/d128); IV, doc. [62](https://history.state.gov/historicaldocuments/frus1958-60v04/d62) (Anderson''s record). Eisenhower''s account: [[w.eisenhower-white-house-years]], 712–716. [[w.schlesinger-thousand-days-1965]], 126; [[w.sorensen-kennedy]], 231 (the meeting; the secretaries); [[w.pfeiffer-official-history-of-the]], III, 176 n.*; [[w.eisenhower-white-house-years]], 603 (the meeting at the White House; organization, NATO, the imbalance of payments); [[w.eisenhower-white-house-years]], 603; [[w.eisenhower-white-house-years]], 712–716; [[w.gellman-campaign-of-the-century]], 295–96. [[w.kallina-kennedy-v-nixon]], 187–88. [[w.gavin-gold-dollars-and-power]], 55–56, 62 (the balance of payments). [[w.reeves-president-kennedy]], 22–23 (the talk alone and with the Cabinet members after; Eisenhower''s advice). [[w.clifford-counsel-to-the-president-2]], 341–42 (the meeting alone, an hour and forty-five minutes, then with the secretaries; Anderson on the gold; Eisenhower willing to serve, not to travel). Check: the day of the talk on carriers: Eisenhower told the NSC of it Dec. 8 (FRUS 1958–60, III, doc. 129), naming no day; taken as this meeting. See [[cal.1960-11-09.transition-and-staff]]. Names: Eisenhower, Herter, Gates, Anderson, Persons, Kennedy, Clifford, Khrushchev, Dulles, Gray, Macmillan, De Gaulle, Adenauer, Goodpaster.'
+        base: '[FRUS 1958–60, III, doc. 129](https://history.state.gov/historicaldocuments/frus1958-60v03/d129) (item 2, Eisenhower to the Council, Dec. 8). Made public: FRUS 1958–60, III (1996). [FRUS 1958–60, IX, doc. 238](https://history.state.gov/historicaldocuments/frus1958-60v09/d238) (editorial note; Eisenhower Library, Whitman File, Presidential Transition Series). Made public: FRUS 1958–60, IX (1993). [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: Anderson discusses the balance of payments with Kennedy; the balance of payments only). Joint Statement by the President and President-Elect Kennedy, [1960–61 Pub. Papers 872](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=924). FRUS 1958–60, III, doc. [128](https://history.state.gov/historicaldocuments/frus1958-60v03/d128); IV, doc. [62](https://history.state.gov/historicaldocuments/frus1958-60v04/d62) (Anderson''s record). Eisenhower''s account: [[w.eisenhower-white-house-years]], 712–716. [[w.schlesinger-thousand-days-1965]], 126; [[w.sorensen-kennedy]], 231 (the meeting; the secretaries); [[w.pfeiffer-official-history-of-the]], III, 176 n.*; [[w.eisenhower-white-house-years]], 603 (the meeting at the White House; organization, NATO, the imbalance of payments); [[w.eisenhower-white-house-years]], 603; [[w.eisenhower-white-house-years]], 712–716. [[w.kallina-kennedy-v-nixon]], 187–88. [[w.gavin-gold-dollars-and-power]], 55–56, 62 (the balance of payments). [[w.reeves-president-kennedy]], 22–23 (the talk alone and with the Cabinet members after; Eisenhower''s advice). [[w.clifford-counsel-to-the-president-2]], 341–42 (the meeting alone, an hour and forty-five minutes, then with the secretaries; Anderson on the gold; Eisenhower willing to serve, not to travel). Check: the day of the talk on carriers: Eisenhower told the NSC of it Dec. 8 (FRUS 1958–60, III, doc. 129), naming no day; taken as this meeting. See [[cal.1960-11-09.transition-and-staff]]. Names: Eisenhower, Herter, Gates, Anderson, Persons, Kennedy, Clifford, Khrushchev, Dulles, Gray, Macmillan, De Gaulle, Adenauer, Goodpaster.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: 1a4c3a84
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=924: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d128: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d62: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 126: 1'
+            - 'w.kallina-kennedy-v-nixon 187–88: 1'
+            - 'w.gavin-gold-dollars-and-power 55–56: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 62: 1, 2'
+            - 'via w.gavin-gold-dollars-and-power 56 n.65: 1, 2'
+            - 'w.reeves-president-kennedy 22–23: 2, 3'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.a: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.b: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.c: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.d: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.e: 2, 3'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.f: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.g: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.h: 2'
+            - 'via w.reeves-president-kennedy 23 n.the-two-men-had-impressed-each: 3'
+            - 'w.clifford-counsel-to-the-president-2 341–42: 1, 2'
+            - 'w.sorensen-kennedy 231: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d29: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d238: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d129: 5'
+            - 'w.pfeiffer-official-history-of-the III, 176 n.*: 8, 9'
+            - 'w.eisenhower-white-house-years 603: 7'
+            - 'w.eisenhower-white-house-years 712–716: 2, 3, 8, 9, 10'
+            - 'w.cq-weekly-report Dec. 9, 1960, 1953: 1, 11, 12'
+        theirs:
+          c: 8bee8bb1
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=924: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d128: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d62: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 126: 1'
+            - 'w.kallina-kennedy-v-nixon 187–88: 1'
+            - 'w.gavin-gold-dollars-and-power 55–56: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 62: 1, 2'
+            - 'via w.gavin-gold-dollars-and-power 56 n.65: 1, 2'
+            - 'w.reeves-president-kennedy 22–23: 2, 3'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.a: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.b: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.c: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.d: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.e: 2, 3'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.f: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.g: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.h: 2'
+            - 'via w.reeves-president-kennedy 23 n.the-two-men-had-impressed-each: 3'
+            - 'w.clifford-counsel-to-the-president-2 341–42: 1, 2'
+            - 'w.sorensen-kennedy 231: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d29: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d238: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d129: 5'
+            - 'w.pfeiffer-official-history-of-the III, 176 n.*: 8, 9'
+            - 'w.eisenhower-white-house-years 603: 7'
+            - 'w.eisenhower-white-house-years 712–716: 2, 3, 8, 9, 10'
+            - 'w.gellman-campaign-of-the-century 295–96: 1, 2, 3, 4, 5, 8, 9, 7, 10'
+        base:
+          c: 8bee8bb1
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=924: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d128: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d62: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 126: 1'
+            - 'w.kallina-kennedy-v-nixon 187–88: 1'
+            - 'w.gavin-gold-dollars-and-power 55–56: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 62: 1, 2'
+            - 'via w.gavin-gold-dollars-and-power 56 n.65: 1, 2'
+            - 'w.reeves-president-kennedy 22–23: 2, 3'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.a: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.b: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.c: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.d: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.e: 2, 3'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.f: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.g: 2'
+            - 'via w.reeves-president-kennedy 22 n.their-meeting-on-december-6.h: 2'
+            - 'via w.reeves-president-kennedy 23 n.the-two-men-had-impressed-each: 3'
+            - 'w.clifford-counsel-to-the-president-2 341–42: 1, 2'
+            - 'w.sorensen-kennedy 231: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d29: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d238: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d129: 5'
+            - 'w.pfeiffer-official-history-of-the III, 176 n.*: 8, 9'
+            - 'w.eisenhower-white-house-years 603: 7'
+            - 'w.eisenhower-white-house-years 712–716: 2, 3, 8, 9, 10'
+        from: git merge lists/cal/196012.yaml
     time_range:
       - 1960-12-06T14:00Z
       - 1960-12-06T22:00Z
@@ -4523,6 +4683,16 @@ entries:
     c: Beitz, of the Krupp firm, travels in Poland, Dec. 6-13.
     n: '[[w.aapd-1961]], no. 53, 219 n.16. [[w.aapd-1961]], no. 178, 790 n.19. Names: Beitz. Check: the places.'
     tags: [name:berthold-beitz]
+  - id: cal.1960-12-06.transition-and-staff-4
+    when: Dec. 6
+    date: '1960-12-06'
+    place: washington
+    thread: transition-and-staff
+    also: [cuba-bay-of-pigs]
+    part_of: cal.1960-12-06.transition-and-staff
+    c: 'The Marine Band plays "The Stars and Stripes Forever"; the talk alone lasts almost two hours, the Cabinet Room session an hour. Kennedy asks about the National Security Council; Eisenhower calls its weekly meeting his most important, no votes taken, all asked for frank opinions. Their joint statement: an "informal personal meeting on continuing problems"; Eisenhower keeps absolute control of operations until the inauguration, both working toward an "orderly transfer of Executive responsibility."'
+    n: '[[w.gellman-campaign-of-the-century]], 295–96. Names: Eisenhower, Kennedy.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
   - id: cal.1960-12-06.republican-party-congress
     when: Dec. 6
     date: '1960-12-06'
@@ -5333,6 +5503,34 @@ entries:
     c: A government declaration on Algerian policy in the National Assembly draws sharp attacks on the prospect of an "Algerian Republic" that de Gaulle mentioned on Nov. 4.
     n: '[[w.gaulle-discours-et-messages-3]], 282 (the editors'' headnote). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1960-12-07.elections-1960
+    when: Dec. 7
+    date: '1960-12-07'
+    thread: elections-1960
+    c: 'Harold Leventhal, counsel to the Kennedy campaign, to Robert Kennedy: he doubts any abuse in California, Nixon''s lead the late Orange County count; no court action, but ask the Senate committee to send an investigator, to "put a little scare into the Nixon camp."'
+    n: '[[w.gellman-campaign-of-the-century]], 261. Names: Leventhal, Robert Kennedy, Nixon.'
+    tags: [name:harold-leventhal, name:kennedy-robert-f, name:nixon-richard-m]
+  - id: cal.1960-12-07.elections-1960-count
+    when: Dec. 7
+    date: '1960-12-07'
+    time: 1960-12-08T01:00Z
+    time_approx: true
+    place: houston
+    thread: elections-1960-count
+    follows:
+      - cal.1960-11-29.elections-1960-count-2
+    c: Houston, evening. Republicans having sued in federal district court, Judge Ben Connally being out of reach, Judge Joe Ingraham restrains the canvassing board from certifying the Kennedy–Johnson victory. Johnson tells Jaworski, in Austin, who cannot believe it without a hearing; Ingraham, at home, says he acted "to preserve the status quo."
+    n: '[[w.gellman-campaign-of-the-century]], 287. The order: after [[cal.1960-11-29.elections-1960-count-2]], [[w.gellman-campaign-of-the-century]], 287. Names: Connally, Ingraham, Kennedy, Johnson, Jaworski.'
+    tags: [name:connally-ben-c, name:ingraham-joe-mcdonald, name:kennedy-john-f, name:johnson-lyndon-b, name:jaworski-leon]
+    time_zone: America/Chicago
+  - id: cal.1960-12-07.press-and-broadcasting
+    when: Dec. 7
+    date: '1960-12-07'
+    thread: press-and-broadcasting
+    also: [elections-1960-kennedy]
+    c: 'Drew Pearson''s column: Kennedy has "spent two hours with a mysterious friend in the Waldorf Tower—probably a woman." A correspondent asks Salinger, who answers: "It''s purely personal." Reporters do not follow up.'
+    n: '[[w.gellman-campaign-of-the-century]], 296. Names: Pearson, Kennedy, Salinger. Check: the day of the question to Salinger.'
+    tags: [name:pearson-drew, name:kennedy-john-f, name:salinger-pierre]
   - id: cal.1960-12-07.transportation
     when: Dec. 7
     date: '1960-12-07'
@@ -6241,6 +6439,15 @@ entries:
     c: 'Von Nostitz, consul general at Algiers: with de Gaulle''s visit ahead and FLN terror rising again up to near Algiers, the mood in the departments is nervous and tense.'
     n: '[[w.aapd-1961]], no. 25, 106 n.4. Made public: [[w.aapd-1961]]. To check: Nostitz, Drahtbericht Nr. 63 from Algiers, Dec. 8, 1960, B 24 (Referat 204), Bd. 375, PA/AA (cited by [[w.aapd-1961]], no. 25, 106 n.4). Names: von Nostitz, de Gaulle.'
     tags: [name:siegfried-von-nostitz, name:de-gaulle-charles]
+  - id: cal.1960-12-08.elections-1960-count
+    when: Dec. 8
+    date: '1960-12-08'
+    place: austin
+    thread: elections-1960-count
+    follows:
+      - cal.1960-12-07.elections-1960-count
+    c: Austin. Republicans press the canvassing board to act; it refuses, the restraining order putting it in contempt if it rules.
+    n: '[[w.gellman-campaign-of-the-century]], 287. The order: after [[cal.1960-12-07.elections-1960-count]], [[w.gellman-campaign-of-the-century]], 287.'
   - id: cal.1960-12-08.labor
     when: Dec. 8
     date: '1960-12-08'
@@ -6369,13 +6576,14 @@ entries:
     place: chicago
     thread: elections-1960-count
     also: [states-and-cities]
-    c: Chicago. The recount of the State's Attorney's race, which Adamowski asked and the Republicans meant as a test of the presidential count, ends.{1} A county judge had ordered twenty-five teams of counters and every race on the ballots counted. Errors of ten votes or more in Kennedy's favor in 3.1 percent of the precincts recounted, in Nixon's 2.6. Ward's election stands; Adamowski wins a second recount in 1961, his race alone.{2}
-    n: '[[w.kallina-courthouse-over-white-house]], 114–117; [[w.cohen-american-pharaoh]], 268–69 (the recanvass, ended Dec. 9: Nixon 943 votes, Adamowski 6,186 by the board''s count). Check: Cohen and Taylor give the Republicans'' count of the recanvass: 4,500 for Nixon, 13,000 for Adamowski (269). See [[cal.1960-11-08.governors-il]]; [[cal.1960-12-19.elections-1960]]. Names: Adamowski, Ward, Kennedy, Nixon.'
+    c: Chicago. The recount of the State's Attorney's race, which Adamowski asked and the Republicans meant as a test of the presidential count, ends.{1} A county judge had ordered twenty-five teams of counters and every race on the ballots counted. Errors of ten votes or more in Kennedy's favor in 3.1 percent of the precincts recounted, in Nixon's 2.6. Ward's election stands; Adamowski wins a second recount in 1961, his race alone.{2} Over four days the Chicago election board recounts the paper ballots of 863 precincts, Republicans complaining of massive irregularities, Democrats of "honest errors"; on Dec. 9 it rejects the fraud allegations, four to one.{3}
+    n: '[[w.kallina-courthouse-over-white-house]], 114–117; [[w.cohen-american-pharaoh]], 268–69 (the recanvass, ended Dec. 9: Nixon 943 votes, Adamowski 6,186 by the board''s count); [[w.gellman-campaign-of-the-century]], 289. Check: Cohen and Taylor give the Republicans'' count of the recanvass: 4,500 for Nixon, 13,000 for Adamowski (269). See [[cal.1960-11-08.governors-il]]; [[cal.1960-12-19.elections-1960]]. Names: Adamowski, Ward, Kennedy, Nixon.'
     src:
-      c: d7237f6c
+      c: 89af789d
       rows:
         - 'w.kallina-courthouse-over-white-house 114–117: 1, 2'
         - 'w.cohen-american-pharaoh 268–69: 1'
+        - 'w.gellman-campaign-of-the-century 289: 3'
     tags: [state:il, city:chicago, name:adamowski-benjamin-s, name:ward-daniel-p, name:kennedy-john-f, name:nixon-richard-m, ok:result-form, a:place:chicago]
   - id: cal.1960-12-09.transition-and-staff
     when: Dec. 9
@@ -7608,6 +7816,16 @@ entries:
     c: De Gaulle visits Algeria; demonstrations and riots leave people injured.
     n: '[[w.aapd-1961]], no. 25, 106 n.4. Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1960-12-09.elections-1960-count
+    when: Dec. 9
+    date: '1960-12-09'
+    place: houston
+    thread: elections-1960-count
+    follows:
+      - cal.1960-12-08.elections-1960-count
+    c: Houston. Judge Connally holds a three-and-a-half-hour pretrial conference; Jaworski argues that he has no jurisdiction.
+    n: '[[w.gellman-campaign-of-the-century]], 287. The order: after [[cal.1960-12-08.elections-1960-count]], [[w.gellman-campaign-of-the-century]], 287. Names: Connally, Jaworski.'
+    tags: [name:connally-ben-c, name:jaworski-leon]
   - id: cal.1960-12-09.congress
     when: By Dec. 9
     date: '1960-12-09'
@@ -9255,6 +9473,19 @@ entries:
     c: Jackson, Miss. Mississippi's eight and Alabama's six unpledged electors agree to vote for Senator Byrd to stop Kennedy. Their 8,400-word statement says Byrd's election turns on whether Southerners dedicated to constitutional government and a State's right to decide segregation and freedom of association are sincere; urges other Southern electors to join, since a Kennedy defeat in the college would send the choice among the top three to the House, where Southern delegations and Republicans would elect Byrd; Johnson or Lodge would be chosen by the Senate.
     n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1971. [[w.cq-weekly-report]], Dec. 16, 1960, iii (the fourteen and their choice). Names: Byrd, Kennedy, Johnson, Lodge.'
     tags: [name:byrd-harry-f, name:kennedy-john-f, name:johnson-lyndon-b, name:lodge-henry-cabot, state:ms, state:al]
+  - id: cal.1960-12-12.elections-1960-count-4
+    when: Dec. 12
+    date: '1960-12-12'
+    time: 1960-12-13T01:00Z
+    time_approx: true
+    place: houston
+    thread: elections-1960-count
+    follows:
+      - cal.1960-12-09.elections-1960-count
+    c: Houston. After another three and a half hours Connally dismisses the suit, finding no sufficient evidence of civil rights violations that would change the outcome and no jurisdiction, and dissolves the order. That evening Johnson praises Jaworski; Jaworski jokes that Johnson should run up to Washington and get inaugurated.
+    n: '[[w.gellman-campaign-of-the-century]], 287. The order: after [[cal.1960-12-09.elections-1960-count]], [[w.gellman-campaign-of-the-century]], 287. Names: Connally, Johnson, Jaworski.'
+    tags: [name:connally-ben-c, name:johnson-lyndon-b, name:jaworski-leon]
+    time_zone: America/Chicago
   - id: cal.1960-12-12.elections-1960-count-2
     when: Dec. 12
     date: '1960-12-12'
@@ -9264,6 +9495,27 @@ entries:
     c: 'Federal Judge Connally at Houston denies Republicans'' petition to withhold certification of the Democratic electors and recount Texas''s 1,277,184 paper ballots: no impaired right to vote shown, a contest outside federal jurisdiction. Within the hour the all-Democratic State canvassing board certifies 24 electors for Kennedy and Johnson, plurality 46,233 of 2,311,845. Republicans had claimed over 100,000 ballots uncounted and thousands of illegal ones counted, up to 40 percent thrown out in some Republican precincts, almost none in heavily Kennedy areas; the right to vote, they argued, includes an honest count.'
     n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1971. Names: Connally, Kennedy, Johnson.'
     tags: [name:connally-ben-c, name:kennedy-john-f, name:johnson-lyndon-b, state:tx]
+  - id: cal.1960-12-12.elections-1960-count-5
+    when: Dec. 12
+    date: '1960-12-12'
+    place: austin
+    thread: elections-1960-count
+    follows:
+      - cal.1960-12-12.elections-1960-count-4
+    c: Austin. The canvassing board, no Republican present, says it has no authority under State law to order a recount and that no allegation, if true, would change the outcome, and certifies the Kennedy–Johnson ticket.
+    n: '[[w.gellman-campaign-of-the-century]], 287–88. The order: after [[cal.1960-12-12.elections-1960-count-4]], [[w.gellman-campaign-of-the-century]], 287. Names: Kennedy, Johnson.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b]
+  - id: cal.1960-12-12.transition-and-staff
+    when: Dec. 12
+    date: '1960-12-12'
+    thread: transition-and-staff
+    c: Eisenhower, deeply resenting Kennedy's campaign attacks though they have moderated since the election, meets Mansfield Sprague, who has completed a study of "the psychological aspects" of American foreign policy and security that Eisenhower commissioned expecting Nixon to succeed him; he "did not want to provide them with a vehicle to make unfounded charges against the present administration at a time when it would no longer have a voice."
+    n: '[[w.gellman-campaign-of-the-century]], 296. Names: Eisenhower, Kennedy, Sprague, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - Eisenhower recalled the transition as smooth and without "unpleasantness" ([[w.gellman-campaign-of-the-century]], 296).
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:sprague-mansfield-d, name:nixon-richard-m]
   - id: cal.1960-12-12.elections-1960-count-3
     when: Dec. 12
     date: '1960-12-12'
@@ -10259,6 +10511,23 @@ entries:
     c: Imru, then Ethiopia's ambassador, has by now called on Satterthwaite on the Somali question.
     n: '[FRUS 1961–63, XXI, doc. 273](https://history.state.gov/historicaldocuments/frus1961-63v21/d273) (n.1: the Department''s telegram 429 to Addis, Dec. 13, 1960; 877.00/12–1360). Made public: FRUS 1961–63, XXI (1995). To check: Telegram 429 to Addis Ababa, Dec. 13, 1960, 877.00/12–1360 (cited by FRUS 1961–63, XXI, doc. 273 n.1). Names: Imru, Satterthwaite. Check: the day of the call and its substance.'
     tags: [name:mikael-imru, name:satterthwaite-joseph-c]
+  - id: cal.1960-12-13.elections-1960-king
+    when: Dec. 13
+    date: '1960-12-13'
+    place: washington
+    thread: elections-1960-king
+    c: 'Eisenhower to industrial leaders at the White House: a "couple of phone calls" helped the Democrats'' totals though his administration had worked on voting rights, school integration and Washington''s desegregation; his civil-rights legislation moved less than 2 percent of the Negro vote from Democrats to Republicans between 1952 and 1956.'
+    n: '[[w.gellman-campaign-of-the-century]], 221–22. Check: the day; the note cites the *New York Times*, Dec. 14. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-12-13.elections-1960-count
+    when: Dec. 13
+    date: '1960-12-13'
+    thread: elections-1960-count
+    also: [republican-party]
+    follows:
+      - cal.1960-12-12.elections-1960-count-5
+    c: The Republican Party announces it drops its fight for a Texas recount and will concentrate on legislation against a recurrence.
+    n: '[[w.gellman-campaign-of-the-century]], 288. The order: after [[cal.1960-12-12.elections-1960-count-5]], [[w.gellman-campaign-of-the-century]], 288.'
   - id: cal.1960-12-13.labor
     when: Dec. 13
     date: '1960-12-13'
@@ -10405,7 +10674,82 @@ entries:
         - 'via w.kallina-kennedy-v-nixon 211 n.19: 1, 3, 4'
         - 'w.cohen-american-pharaoh 269–70: 3, 4'
         - 'w.cq-weekly-report Dec. 16, 1960, 1972: 4, 5'
+    gloss:
+      title: Commentary
+      text:
+        - 'Schlesinger, of Illinois: "one party stole as many votes as the other"; Sorensen (memoir): fraud downstate "as large-scale or worse"; O''Brien (memoir): some downstate "vote-stealing," and no evidence, reporters found, that Daley stole the election, and Republican watchers covering the Chicago polls "like a blanket" (Gellman: the Democrats held most precincts and Republican watchers were few) ([[w.gellman-campaign-of-the-century]], 290).'
+        - 'Stratton, twenty-six years later: he briefly delayed certifying "until Nixon asked him to validate Kennedy''s victory" ([[w.gellman-campaign-of-the-century]], 289).'
+        - 'Gary Donaldson (2007): "strong evidence" of a downstate Republican fraud; Herbert Block held Nixon''s claim a lie ([[w.gellman-campaign-of-the-century]], 290).'
+        - 'Oliphant and Wilkie: Nixon could have stopped Morton and was "tacitly complicit"; Texas fraud anecdotal, Chicago''s evidence "far from conclusive"; Nixon conceded that Kennedy had won legitimately ([[w.gellman-campaign-of-the-century]], 292).'
+        - 'Gellman (2021): James Ronan privately told the Kennedy campaign on Dec. 5 there was no downstate fraud while publicly matching Daley; John Jackson, Herb Russell and David Kenney know of no concrete evidence of it ([[w.gellman-campaign-of-the-century]], 291).'
+        - 'Gellman (2021): Oliphant and Wilkie''s account is seriously flawed: Nixon could not stop thousands of party officials; Eisenhower weighed a challenge only late in November; Finch opposed any recount ([[w.gellman-campaign-of-the-century]], 292).'
+        - 'Edward Foley (2016): Chicago and Texas voting was manipulated for Kennedy, "a failure of American government"; William Safire: "We wuz robbed" ([[w.gellman-campaign-of-the-century]], 293).'
     tags: [name:stratton-william-g, name:lohman-joseph-d, name:kennedy-john-f, state:il, a:place:illinois, name:nixon-richard-m]
+    conflict:
+      - field: c
+        ours: Illinois's State Electoral Board, four Republicans, Governor Stratton among them, and one Democrat, Lohman. Connell and George Dapples, for the Cook County Republicans, ask it not to certify Kennedy's electors, on charges of fraud. The board certifies them, unanimously. Stratton says he would have withheld certification on a "showing of overwhelming fraud", but "I don't feel this show has been made here (before the board) today." Kennedy carries Illinois by 8,858; a Republican-forced recheck of 863 paper-ballot precincts in Cook County had gained Nixon only 973.
+        theirs: Illinois's State Electoral Board, four Republicans, Governor Stratton among them, and one Democrat, Lohman. Connell and George Dapples, for the Cook County Republicans, ask it not to certify Kennedy's electors, on charges of fraud. The board certifies them, unanimously. At Springfield Stratton says there is no "showing of overwhelming fraud" in Cook County and "not sufficient evidence to change the canvass."
+        base: Illinois's State Electoral Board, four Republicans, Governor Stratton among them, and one Democrat, Lohman. Connell and George Dapples, for the Cook County Republicans, ask it not to certify Kennedy's electors, on charges of fraud. The board certifies them, unanimously.
+        from: git merge lists/cal/196012.yaml
+      - field: cuts
+        ours:
+          -
+            - 107
+            - '1'
+          -
+            - 231
+            - '3'
+          -
+            - 270
+            - '4'
+          -
+            - 568
+            - '5'
+        theirs:
+          -
+            - 107
+            - '1'
+          -
+            - 270
+            - '2'
+          -
+            - 411
+            - '3'
+        base:
+          -
+            - 107
+            - '1'
+          -
+            - 270
+            - '2'
+        from: git merge lists/cal/196012.yaml
+      - field: n
+        ours: '[[w.kallina-kennedy-v-nixon]], 211; [[w.cohen-american-pharaoh]], 269–70 (Daley before the board: "come up with the evidence"); [[w.cq-weekly-report]], Dec. 16, 1960, 1972. To check: *Chicago Tribune*, Dec. 15, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 211 n.19); [[w.kallina-courthouse-over-white-house]], 138–44. See [[cal.1960-11-13.elections-1960]]. Names: Stratton, Lohman, Kennedy, Nixon.'
+        theirs: '[[w.kallina-kennedy-v-nixon]], 211; [[w.cohen-american-pharaoh]], 269–70 (Daley before the board: "come up with the evidence"); [[w.gellman-campaign-of-the-century]], 289. To check: *Chicago Tribune*, Dec. 15, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 211 n.19); [[w.kallina-courthouse-over-white-house]], 138–44. See [[cal.1960-11-13.elections-1960]]. Names: Stratton, Lohman, Kennedy.'
+        base: '[[w.kallina-kennedy-v-nixon]], 211; [[w.cohen-american-pharaoh]], 269–70 (Daley before the board: "come up with the evidence"). To check: *Chicago Tribune*, Dec. 15, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 211 n.19); [[w.kallina-courthouse-over-white-house]], 138–44. See [[cal.1960-11-13.elections-1960]]. Names: Stratton, Lohman, Kennedy.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: c32c93f1
+          rows:
+            - 'w.kallina-kennedy-v-nixon 211: 1, 3, 4'
+            - 'via w.kallina-kennedy-v-nixon 211 n.19: 1, 3, 4'
+            - 'w.cohen-american-pharaoh 269–70: 3, 4'
+            - 'w.cq-weekly-report Dec. 16, 1960, 1972: 4, 5'
+        theirs:
+          c: cf2a00de
+          rows:
+            - 'w.kallina-kennedy-v-nixon 211: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 211 n.19: 1, 2'
+            - 'w.cohen-american-pharaoh 269–70: 2'
+            - 'w.gellman-campaign-of-the-century 289: 3'
+        base:
+          c: 8be88544
+          rows:
+            - 'w.kallina-kennedy-v-nixon 211: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 211 n.19: 1, 2'
+            - 'w.cohen-american-pharaoh 269–70: 2'
+        from: git merge lists/cal/196012.yaml
     time_range:
       - 1960-12-14T15:00Z
       - 1960-12-14T23:00Z
@@ -12542,6 +12886,67 @@ entries:
         - 'w.odonnell-johnny-we-hardly-knew 273: 3'
         - 'w.cq-weekly-report Dec. 16, 1960, 1961: 1, 2'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:dillon-c-douglas, name:white-byron-r, name:goldberg-arthur-j]
+    conflict:
+      - field: n
+        ours: '[[w.schlesinger-robert-kennedy-and-his]], 229–33, 237 (the appointment, its day not given; White, 237); [[w.navasky-kennedy-justice]], 4 (his taking the office, after consulting McClellan, Douglas, Rogers and Hoover; not the day, Dillon or White); [[w.robert-kennedy-in-his]], 73–74 (his reservations; Ribicoff offered the post first, in Florida; his father for it; not the day, Dillon or White); [[w.thomas-robert-kennedy]], 109–11 (his father''s insistence; the appointment; White his number two); [[w.gavin-gold-dollars-and-power]], 62 (Dillon chosen for the Treasury, for the dollar''s sake); [[w.odonnell-johnny-we-hardly-knew]], 273 (the announcement of Robert Kennedy as Attorney General "along with that of Douglas Dillon as Secretary of the Treasury" on the front steps at N Street; Goldberg, named Labor "the day before," with Robert; "Bobby, ... would you mind combing your hair?"; not White); [[w.odonnell-johnny-we-hardly-knew]], 273; [[w.cq-weekly-report]], Dec. 16, 1960, 1961. The cabinet: [[cal.1960-12-01.transition-and-staff]]. [[w.schlesinger-thousand-days-1965]], 135–36, 141–42. [[w.clifford-counsel-to-the-president-2]], 336–38 (Clifford against the appointment; his errand to Joseph Kennedy; the President-elect''s thought of his brother at Defense; Dec. 16). To check: [[w.guthman-we-band-of-brothers]]. Names: Kennedy, Robert Kennedy, Dillon, White, Goldberg.'
+        theirs: '[[w.schlesinger-robert-kennedy-and-his]], 229–33, 237 (the appointment, its day not given; White, 237); [[w.navasky-kennedy-justice]], 4 (his taking the office, after consulting McClellan, Douglas, Rogers and Hoover; not the day, Dillon or White); [[w.robert-kennedy-in-his]], 73–74 (his reservations; Ribicoff offered the post first, in Florida; his father for it; not the day, Dillon or White); [[w.thomas-robert-kennedy]], 109–11 (his father''s insistence; the appointment; White his number two); [[w.gavin-gold-dollars-and-power]], 62 (Dillon chosen for the Treasury, for the dollar''s sake); [[w.odonnell-johnny-we-hardly-knew]], 273 (the announcement of Robert Kennedy as Attorney General "along with that of Douglas Dillon as Secretary of the Treasury" on the front steps at N Street; Goldberg, named Labor "the day before," with Robert; "Bobby, ... would you mind combing your hair?"; not White); [[w.odonnell-johnny-we-hardly-knew]], 273; [[w.gellman-campaign-of-the-century]], 296 (the most controversial appointment). The cabinet: [[cal.1960-12-01.transition-and-staff]]. [[w.schlesinger-thousand-days-1965]], 135–36, 141–42. [[w.clifford-counsel-to-the-president-2]], 336–38 (Clifford against the appointment; his errand to Joseph Kennedy; the President-elect''s thought of his brother at Defense; Dec. 16). To check: [[w.guthman-we-band-of-brothers]]. Names: Kennedy, Robert Kennedy, Dillon, White, Goldberg.'
+        base: '[[w.schlesinger-robert-kennedy-and-his]], 229–33, 237 (the appointment, its day not given; White, 237); [[w.navasky-kennedy-justice]], 4 (his taking the office, after consulting McClellan, Douglas, Rogers and Hoover; not the day, Dillon or White); [[w.robert-kennedy-in-his]], 73–74 (his reservations; Ribicoff offered the post first, in Florida; his father for it; not the day, Dillon or White); [[w.thomas-robert-kennedy]], 109–11 (his father''s insistence; the appointment; White his number two); [[w.gavin-gold-dollars-and-power]], 62 (Dillon chosen for the Treasury, for the dollar''s sake); [[w.odonnell-johnny-we-hardly-knew]], 273 (the announcement of Robert Kennedy as Attorney General "along with that of Douglas Dillon as Secretary of the Treasury" on the front steps at N Street; Goldberg, named Labor "the day before," with Robert; "Bobby, ... would you mind combing your hair?"; not White); [[w.odonnell-johnny-we-hardly-knew]], 273. The cabinet: [[cal.1960-12-01.transition-and-staff]]. [[w.schlesinger-thousand-days-1965]], 135–36, 141–42. [[w.clifford-counsel-to-the-president-2]], 336–38 (Clifford against the appointment; his errand to Joseph Kennedy; the President-elect''s thought of his brother at Defense; Dec. 16). To check: [[w.guthman-we-band-of-brothers]]. Names: Kennedy, Robert Kennedy, Dillon, White, Goldberg.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: 18428ad0
+          rows:
+            - 'w.schlesinger-thousand-days-1965 135–36, 141–42: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 229–33: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 237: 2'
+            - 'via w.schlesinger-robert-kennedy-and-his 232 n.41: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 232 n.43: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 233 n.46: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 237 n.63: 2'
+            - 'w.clifford-counsel-to-the-president-2 336–38: 1'
+            - 'w.navasky-kennedy-justice 4: 1'
+            - 'w.robert-kennedy-in-his 73–74: 1'
+            - 'via x.1964-12-04.rfk-oral-history-lewis-sessions: 1'
+            - 'w.thomas-robert-kennedy 109–11: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 62: 1'
+            - 'w.odonnell-johnny-we-hardly-knew 273: 3'
+            - 'w.cq-weekly-report Dec. 16, 1960, 1961: 1, 2'
+        theirs:
+          c: 18428ad0
+          rows:
+            - 'w.schlesinger-thousand-days-1965 135–36, 141–42: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 229–33: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 237: 2'
+            - 'via w.schlesinger-robert-kennedy-and-his 232 n.41: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 232 n.43: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 233 n.46: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 237 n.63: 2'
+            - 'w.clifford-counsel-to-the-president-2 336–38: 1'
+            - 'w.navasky-kennedy-justice 4: 1'
+            - 'w.robert-kennedy-in-his 73–74: 1'
+            - 'via x.1964-12-04.rfk-oral-history-lewis-sessions: 1'
+            - 'w.thomas-robert-kennedy 109–11: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 62: 1'
+            - 'w.odonnell-johnny-we-hardly-knew 273: 3'
+            - 'w.gellman-campaign-of-the-century 296: ?'
+        base:
+          c: 18428ad0
+          rows:
+            - 'w.schlesinger-thousand-days-1965 135–36, 141–42: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 229–33: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 237: 2'
+            - 'via w.schlesinger-robert-kennedy-and-his 232 n.41: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 232 n.43: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 233 n.46: 1'
+            - 'via w.schlesinger-robert-kennedy-and-his 237 n.63: 2'
+            - 'w.clifford-counsel-to-the-president-2 336–38: 1'
+            - 'w.navasky-kennedy-justice 4: 1'
+            - 'w.robert-kennedy-in-his 73–74: 1'
+            - 'via x.1964-12-04.rfk-oral-history-lewis-sessions: 1'
+            - 'w.thomas-robert-kennedy 109–11: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 62: 1'
+            - 'w.odonnell-johnny-we-hardly-knew 273: 3'
+        from: git merge lists/cal/196012.yaml
     short: named Attorney General
     time_range:
       - 1960-12-16T11:00Z
@@ -14554,6 +14959,13 @@ entries:
     c: Averoff, Greece's foreign minister, speaks to the NATO ministers in Paris, proposing a small, highly qualified group on the problem of psychological warfare and propaganda.
     n: '[[w.aapd-1961]], no. 140, 622 and n.2. Names: Averoff. Check: that the day''s words are the proposal he recalls on May 8, 1961.'
     tags: [name:averoff-tossizza-evangelos]
+  - id: cal.1960-12-17.republican-party
+    when: Dec. 17
+    date: '1960-12-17'
+    thread: republican-party
+    c: 'Eisenhower meets Representative John Byrnes of Wisconsin on party unity: Nixon''s defeat means he will "have to remain more active politically than he had planned"; he tells of periodic meetings of party leaders, and Byrnes urges the President''s weekly Republican leadership meetings be continued with Morton as chairman.'
+    n: '[[w.gellman-campaign-of-the-century]], 298. Names: Eisenhower, Byrnes, Nixon, Morton.'
+    tags: [name:eisenhower-dwight-d, name:byrnes-john-w, name:nixon-richard-m, name:morton-thruston-b]
   - id: cal.1960-12-17.conservation
     when: Dec. 17
     date: '1960-12-17'
@@ -14970,7 +15382,114 @@ entries:
         - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
         - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
         - 'w.cq-weekly-report Dec. 23, 1960, 1989, iv: 2, 6'
+    gloss:
+      title: Commentary
+      text:
+        - 'Henry Irwin, later, to CBS: he "could not stomach" Nixon and tried to make "a conservative coalition" that would reject both Nixon and Kennedy ([[w.gellman-campaign-of-the-century]], 260).'
+        - 'Gellman (2021): biographers of Daley (Kallina, Biles, O''Connor, Royko) say his machine committed fraud in Illinois, and Caro and Dugger that Johnson won Texas by it; Woods and Dallek, in his life of Johnson, pass over 1960, though Dallek, in his life of Kennedy, holds that Daley''s machine "probably stole Illinois from Nixon." Nixon could have challenged, at the risk of a constitutional crisis; he privately held that fraud had beaten him, "and he may well have been right," and publicly accepted defeat ([[w.gellman-campaign-of-the-century]], 317–18, 323).'
+        - Greenberg (2000) wrote that there was "no conclusive evidence, or historical consensus, that the election was stolen," and faulted Nixon's conduct; Gellman answers that the archives had not then been examined and finds errors in his account ([[w.gellman-campaign-of-the-century]], 317–18).
+        - 'Gellman: Kennedy ran behind his party, taking 84 percent of Democrats; he finds no rigorous study of religion''s effect, and no convincing evidence that the debates turned the election ([[w.gellman-campaign-of-the-century]], 316–17, 322–24).'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:byrd-harry-f, name:goldwater-barry-m, name:thurmond-strom, a:place:mississippi, a:place:alabama, a:place:oklahoma, a:place:hawaii, name:quinn-william-f]
+    conflict:
+      - field: c
+        ours: 'The electors vote in the State capitals. Kennedy 300, Nixon 219; Harry Byrd 15: Mississippi''s eight unpledged electors, six of Alabama''s eleven, and one Oklahoma Republican, who gives Goldwater his vote for Vice President; Thurmond 14. Hawaii''s two slates both vote, its recount unfinished. The recount appears to turn Nixon''s 114-vote lead into an 81-vote lead for Kennedy; Quinn will certify the winning slate when it ends.'
+        theirs: 'The electors vote in the State capitals. Kennedy 300, Nixon 219; Harry Byrd 15: Mississippi''s eight unpledged electors, six of Alabama''s eleven, and one Oklahoma Republican, who gives Goldwater his vote for Vice President; Thurmond 14. Hawaii''s two slates both vote, its recount unfinished. Henry Irwin of Oklahoma had telegraphed the Republican electors that with enough southern Democrats defecting from the "Socialist labor nominee," Byrd might be made President and Goldwater Vice President. Texas''s electors, in the Senate chamber at Austin, take forty-four minutes to cast their votes for the Democratic ticket. Illinois certifies its twenty-seven electors for Kennedy.'
+        base: 'The electors vote in the State capitals. Kennedy 300, Nixon 219; Harry Byrd 15: Mississippi''s eight unpledged electors, six of Alabama''s eleven, and one Oklahoma Republican, who gives Goldwater his vote for Vice President; Thurmond 14. Hawaii''s two slates both vote, its recount unfinished.'
+        from: git merge lists/cal/196012.yaml
+      - field: cuts
+        ours:
+          -
+            - 40
+            - '1'
+          -
+            - 64
+            - '2'
+          -
+            - 222
+            - '3'
+          -
+            - 235
+            - '4'
+          -
+            - 290
+            - '5'
+          -
+            - 425
+            - '6'
+        theirs:
+          -
+            - 40
+            - '1'
+          -
+            - 64
+            - '2'
+          -
+            - 222
+            - '3'
+          -
+            - 235
+            - '4'
+          -
+            - 290
+            - '5'
+          -
+            - 495
+            - '6'
+          -
+            - 617
+            - '7'
+          -
+            - 675
+            - '8'
+        base:
+          -
+            - 40
+            - '1'
+          -
+            - 64
+            - '2'
+          -
+            - 222
+            - '3'
+          -
+            - 235
+            - '4'
+          -
+            - 290
+            - '5'
+        from: git merge lists/cal/196012.yaml
+      - field: n
+        ours: '[The 1960 certificates](https://www.archives.gov/electoral-college/1960) (National Archives). Illinois, the Chicago recount, and the Republicans'' challenges: [[w.kallina-courthouse-over-white-house]]. [[w.kallina-kennedy-v-nixon]], 188 (the electors'' day; Byrd''s fifteen; Irwin; Hawaii); [[w.caro-passage-of-power]], 154 (the Electoral College meets Dec. 19, in passing; not the vote); [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, 1989, iv. Check: CQ gives Nixon''s first Hawaii lead as 114 votes; the entry of Dec. 28 gives 141. See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Byrd, Thurmond, Goldwater, Quinn. Check: Kallina, 188, counts Hawaii both ways, Kennedy 303 and Nixon 222.'
+        theirs: '[The 1960 certificates](https://www.archives.gov/electoral-college/1960) (National Archives). Illinois, the Chicago recount, and the Republicans'' challenges: [[w.kallina-courthouse-over-white-house]]. [[w.kallina-kennedy-v-nixon]], 188 (the electors'' day; Byrd''s fifteen; Irwin; Hawaii); [[w.caro-passage-of-power]], 154 (the Electoral College meets Dec. 19, in passing; not the vote); [[w.gellman-campaign-of-the-century]], 260, 288–89. Check: Gellman, 289, gives Kennedy 303 electoral votes on Dec. 19, against its own 300 at 275. See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Byrd, Thurmond, Goldwater. Check: Kallina, 188, counts Hawaii both ways, Kennedy 303 and Nixon 222.'
+        base: '[The 1960 certificates](https://www.archives.gov/electoral-college/1960) (National Archives). Illinois, the Chicago recount, and the Republicans'' challenges: [[w.kallina-courthouse-over-white-house]]. [[w.kallina-kennedy-v-nixon]], 188 (the electors'' day; Byrd''s fifteen; Irwin; Hawaii); [[w.caro-passage-of-power]], 154 (the Electoral College meets Dec. 19, in passing; not the vote). See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Byrd, Thurmond, Goldwater. Check: Kallina, 188, counts Hawaii both ways, Kennedy 303 and Nixon 222.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: 5378b972
+          rows:
+            - 'https://www.archives.gov/electoral-college/1960: 1, 2, 3, 4, 5'
+            - 'w.kallina-kennedy-v-nixon 188: 1, 3, 5'
+            - 'w.caro-passage-of-power 154: 1'
+            - 'w.cq-weekly-report Nov. 25, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Dec. 16, 1960, ii: 1'
+            - 'w.cq-weekly-report Dec. 23, 1960, 1989, iv: 2, 6'
+        theirs:
+          c: cfcea2db
+          rows:
+            - 'https://www.archives.gov/electoral-college/1960: 1, 2, 3, 4, 5'
+            - 'w.kallina-kennedy-v-nixon 188: 1, 3, 5'
+            - 'w.caro-passage-of-power 154: 1'
+            - 'w.gellman-campaign-of-the-century 260: 6'
+            - 'w.gellman-campaign-of-the-century 288: 7'
+            - 'w.gellman-campaign-of-the-century 289: 8'
+        base:
+          c: 8c2df986
+          rows:
+            - 'https://www.archives.gov/electoral-college/1960: 1, 2, 3, 4, 5'
+            - 'w.kallina-kennedy-v-nixon 188: 1, 3, 5'
+            - 'w.caro-passage-of-power 154: 1'
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12-19.crime-and-hijacking
     when: Dec. 19
     date: '1960-12-19'
@@ -16554,6 +17073,13 @@ entries:
         - 'w.cq-weekly-report Jan. 6, 1961, 6: 3'
         - 'w.cq-weekly-report Jan. 6, 1961, 25: 5'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:rayburn-sam, name:mansfield-mike, name:mccormack-john-w]
+  - id: cal.1960-12-20.transition-and-staff-4
+    when: Dec. 20
+    date: '1960-12-20'
+    thread: transition-and-staff
+    c: 'Kennedy, at a joint news conference with Johnson: asks Johnson to take the chairmanships of the Space Council and the government contract compliance committee.'
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076. Names: Johnson, Kennedy. Check: the place.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
   - id: cal.1960-12-20.cuba
     when: Dec. 20
     date: '1960-12-20'
@@ -17562,6 +18088,13 @@ entries:
     c: Kennedy names Roswell Gilpatric, a New York lawyer and Under Secretary of the Air Force 1951–53, Deputy Secretary of Defense.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Gilpatric.'
     tags: [name:kennedy-john-f, name:gilpatric-roswell-l, state:ny, ok:fields-place]
+  - id: cal.1960-12-21.transition-and-staff-7
+    when: Dec. 21
+    date: '1960-12-21'
+    thread: transition-and-staff
+    c: Dillon, who had meant to stay to the end of the term, offers Eisenhower his resignation, Eisenhower disapproving of his accepting Kennedy's Treasury.
+    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Dillon, Eisenhower, Kennedy.'
+    tags: [name:dillon-c-douglas, name:eisenhower-dwight-d, name:kennedy-john-f]
   - id: cal.1960-12-21.press-and-broadcasting
     when: Dec. 21
     date: '1960-12-21'
@@ -20308,21 +20841,85 @@ entries:
         - 'via w.kallina-kennedy-v-nixon 182 n.14b: 3, 4'
         - 'w.cq-weekly-report Dec. 30, 1960, ii.: 2'
         - 'w.cq-weekly-report Jan. 6, 1961, 21: 3'
-    tags: [name:kennedy-john-f, name:nixon-richard-m, name:jamieson-ronald-b, a:place:hawaii]
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:jamieson-ronald-b, a:place:hawaii, name:quinn-william-f]
+    conflict:
+      - field: c
+        ours: 'Hawaii''s recount, ordered by Judge Jamieson, ends: Kennedy over Nixon, 92,410 to 92,295, 50.0 percent, a 115-vote margin, where the first count gave Nixon 141. Jamieson declares the Kennedy electors appointed, Dec. 30. With Hawaii''s three, CQ gives Kennedy 303 electoral votes, Nixon 219 and Byrd 15, and the popular vote as 34,221,531 to 34,108,374.'
+        theirs: 'Hawaii''s recount, ordered by Judge Jamieson, ends: Kennedy over Nixon, 92,410 to 92,295, 50.0 percent, a 115-vote margin, where the first count gave Nixon 141. Jamieson declares the Kennedy electors appointed, Dec. 30. The counting ran past the Dec. 19 deadline, three Republican electors certifying Nixon and three Democrats Kennedy; Judge Jamieson rules for Kennedy Dec. 30, and Governor Quinn accepts and, Jan. 4, signs for Kennedy''s electors.'
+        base: 'Hawaii''s recount, ordered by Judge Jamieson, ends: Kennedy over Nixon, 92,410 to 92,295, 50.0 percent, a 115-vote margin, where the first count gave Nixon 141. Jamieson declares the Kennedy electors appointed, Dec. 30.'
+        from: git merge lists/cal/196012.yaml
+      - field: cuts
+        ours:
+          -
+            - 159
+            - '3'
+          -
+            - 218
+            - '4'
+          -
+            - 350
+            - '2'
+        theirs:
+          -
+            - 218
+            - '1'
+          -
+            - 446
+            - '2'
+        base:
+          -
+            - 218
+            - '1'
+        from: git merge lists/cal/196012.yaml
+      - field: n
+        ours: 'Haw. *Result of Votes Cast, General Election*, Nov. 8, 1960, ["Result of Recount"](https://archive.org/download/HI-hist/1960_General.pdf#page=23), [totals](https://archive.org/download/HI-hist/1960_General.pdf#page=28). Votes: [Clerk of the House, *Statistics of the Presidential and Congressional Election of November 8, 1960*, 11](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 181–82 (the recount, Dec. 13–30, and its figures); [[w.cq-weekly-report]], Dec. 30, 1960, ii.. [[w.cq-weekly-report]], Jan. 6, 1961, 21 (the 115-vote margin, reversing Nixon''s certified 141). Check: CQ dates the completed recount Dec. 29, with Kennedy at 303 electoral votes, Nixon 219 and Byrd 15. To check: A. A. Smyser, "How Kennedy Won 1960 Recount in Hawaii," *Honolulu Star-Bulletin*, June 8, 1963; Ronald B. Jamieson Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.14). See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Jamieson.'
+        theirs: 'Haw. *Result of Votes Cast, General Election*, Nov. 8, 1960, ["Result of Recount"](https://archive.org/download/HI-hist/1960_General.pdf#page=23), [totals](https://archive.org/download/HI-hist/1960_General.pdf#page=28). Votes: [Clerk of the House, *Statistics of the Presidential and Congressional Election of November 8, 1960*, 11](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 181–82 (the recount, Dec. 13–30, and its figures); [[w.gellman-campaign-of-the-century]], 262. To check: A. A. Smyser, "How Kennedy Won 1960 Recount in Hawaii," *Honolulu Star-Bulletin*, June 8, 1963; Ronald B. Jamieson Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.14). See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Jamieson, Quinn.'
+        base: 'Haw. *Result of Votes Cast, General Election*, Nov. 8, 1960, ["Result of Recount"](https://archive.org/download/HI-hist/1960_General.pdf#page=23), [totals](https://archive.org/download/HI-hist/1960_General.pdf#page=28). Votes: [Clerk of the House, *Statistics of the Presidential and Congressional Election of November 8, 1960*, 11](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 181–82 (the recount, Dec. 13–30, and its figures). To check: A. A. Smyser, "How Kennedy Won 1960 Recount in Hawaii," *Honolulu Star-Bulletin*, June 8, 1963; Ronald B. Jamieson Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.14). See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Jamieson.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: a76acd28
+          rows:
+            - 'https://archive.org/download/HI-hist/1960_General.pdf#page=23: 3, 4'
+            - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 3, 4'
+            - 'w.kallina-kennedy-v-nixon 181–82: 3, 4'
+            - 'via w.kallina-kennedy-v-nixon 182 n.14a: 3, 4'
+            - 'via w.kallina-kennedy-v-nixon 182 n.14b: 3, 4'
+            - 'w.cq-weekly-report Dec. 30, 1960, ii.: 2'
+            - 'w.cq-weekly-report Jan. 6, 1961, 21: 3'
+        theirs:
+          c: ccb5978b
+          rows:
+            - 'https://archive.org/download/HI-hist/1960_General.pdf#page=23: 1'
+            - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1'
+            - 'w.kallina-kennedy-v-nixon 181–82: 1'
+            - 'via w.kallina-kennedy-v-nixon 182 n.14a: 1'
+            - 'via w.kallina-kennedy-v-nixon 182 n.14b: 1'
+            - 'w.gellman-campaign-of-the-century 262: 2'
+        base:
+          c: 0d748492
+          rows:
+            - 'https://archive.org/download/HI-hist/1960_General.pdf#page=23: 1'
+            - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1'
+            - 'w.kallina-kennedy-v-nixon 181–82: 1'
+            - 'via w.kallina-kennedy-v-nixon 182 n.14a: 1'
+            - 'via w.kallina-kennedy-v-nixon 182 n.14b: 1'
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12-28.elections-1960-2
     when: Dec. 28
     date: '1960-12-28'
     thread: elections-1960-count
     also: [republican-party]
-    c: 'Eisenhower meets Nixon, Thruston Morton, Persons and others. Eisenhower: "we have made civil rights a main part of our effort these past eight years but have lost Negro support instead of increasing it."'
-    n: '[[w.kallina-kennedy-v-nixon]], 151–52. To check: Bryce Harlow, memorandum for the record of a meeting among Eisenhower, Nixon, Thruston Morton, General Persons and others, Dec. 28, 1960, Eisenhower Library; Claude Robinson to Nixon, Hall, Finch, Oct. 21, 1960, "Campaign Evaluation as of October 14, 1960," p. 12, Nixon Library (cited by [[w.kallina-kennedy-v-nixon]], 152 n.45). Names: Eisenhower, Nixon, Thruston Morton, Persons. Check: the day, from Kallina''s note (246 n.45); his text has the remark "after the election."'
+    c: 'Eisenhower meets Nixon, Thruston Morton, Persons and others. Eisenhower: "we have made civil rights a main part of our effort these past eight years but have lost Negro support instead of increasing it."{1} Eisenhower: no one was "more sincere" about "bettering opportunities" for Negroes, "but to rely entirely upon law for remedies of this problem is entirely wrong"; Nixon lost the Carolinas because "Negroes ''just do not give a damn.''" Nixon: Lodge''s promise of a Negro in the cabinet "just killed us in the south"; a few more Negro votes than in 1952 were "a bought vote, and it isn''t bought by civil rights." Morton: "The hell with them."{2}'
+    n: '[[w.kallina-kennedy-v-nixon]], 151–52; [[w.gellman-campaign-of-the-century]], 320–21. Check: the day: Gellman holds the meeting was Dec. 15 in the Oval Office, the memorandum only dated Dec. 28 (p. 320 and n.47). To check: Bryce Harlow, memorandum for the record of a meeting among Eisenhower, Nixon, Thruston Morton, General Persons and others, Dec. 28, 1960, Eisenhower Library; Claude Robinson to Nixon, Hall, Finch, Oct. 21, 1960, "Campaign Evaluation as of October 14, 1960," p. 12, Nixon Library (cited by [[w.kallina-kennedy-v-nixon]], 152 n.45). Names: Eisenhower, Nixon, Thruston Morton, Persons, Lodge. Check: the day, from Kallina''s note (246 n.45); his text has the remark "after the election."'
     src:
-      c: 02ef453e
+      c: 2b84f80f
       rows:
-        - 'w.kallina-kennedy-v-nixon 151–52: all'
-        - 'via w.kallina-kennedy-v-nixon 152 n.45a: all'
-        - 'via w.kallina-kennedy-v-nixon 152 n.45b: all'
-    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:morton-thruston-b, name:persons-wilton-b]
+        - 'w.kallina-kennedy-v-nixon 151–52: 1'
+        - 'via w.kallina-kennedy-v-nixon 152 n.45a: 1'
+        - 'via w.kallina-kennedy-v-nixon 152 n.45b: 1'
+        - 'w.gellman-campaign-of-the-century 320–21: 2'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:morton-thruston-b, name:persons-wilton-b, name:lodge-henry-cabot]
     time_range:
       - 1960-12-28T14:00Z
       - 1960-12-28T22:00Z
@@ -20845,6 +21442,16 @@ entries:
     also: [france, trade]
     c: 'Paris. France and Yugoslavia sign a trade agreement giving Yugoslavia the GATT liberalizations, though it was not yet a member: imports without limit of goods freed to GATT members, quotas for the rest.'
     n: '[[w.ddf-1962]], II, no. 63, 162 and 162 n.3. Check: the text gives the accord as of Dec. 18, the note as signed Dec. 28.'
+  - id: cal.1960-12-28.elections-1960-count
+    when: Dec. 28
+    date: '1960-12-28'
+    place: washington
+    thread: elections-1960-count
+    also: [republican-party]
+    part_of: cal.1960-12-28.elections-1960-2
+    c: At the meeting, an hour of strategy with Nixon, Morton and party operatives, Eisenhower holds forth on the Republican Party's future, Dirksen and Halleck not heeding him, the party dividing between Goldwater's conservatives and Rockefeller's liberals. He will not "allow the Party to lose control of the middle of the road in the American public"; those for a consensus "without an axe to grind don't have an adequate platform," and he will give one, offering informal gatherings at his Gettysburg farm several times a year with Nixon and other centrists.
+    n: '[[w.gellman-campaign-of-the-century]], 297. Names: Eisenhower, Nixon, Morton, Dirksen, Halleck, Goldwater, Rockefeller. Check: the day; Gellman, 297, dates the session Dec. 15 (320 n.47: the memorandum is dated Dec. 28, the meeting was Dec. 15).'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:morton-thruston-b, name:dirksen-everett, name:halleck-charles-a, name:goldwater-barry-m, name:rockefeller-nelson]
   - id: cal.1960-12-28.rules
     when: Dec. 28
     date: '1960-12-28'
@@ -22990,6 +23597,56 @@ entries:
         - 'w.cohen-american-pharaoh 268: 1'
         - 'w.cq-weekly-report Dec. 2, 1960, 1934: 2'
     tags: [name:morton-thruston-b, state:il, city:chicago, a:place:chicago, name:eisenhower-dwight-d, name:nixon-richard-m]
+    conflict:
+      - field: c
+        ours: 'Early December. Thruston Morton in Chicago: at a press conference he charges Democratic fraud and announces a National Recount and Fair Elections Committee. The committee is to "demand an honest count" and track down "irregularities and fraud . . . which constitute a national disgrace," Illinois a likely case, on reports from Republican investigators in some States; Morton says he has Eisenhower''s support and told Nixon, who "realized it was my responsibility."'
+        theirs: 'Early December. Thruston Morton in Chicago: at a press conference he charges Democratic fraud and announces a National Recount and Fair Elections Committee. Morton holds that evidence shows "shocking irregularities and fraud"; after a few days in Chicago he grants that Nixon''s being declared the winner is "so remote I don''t think it is in the realm of consideration," but still will not concede: Republicans will challenge Texas and Illinois in the courts, though it takes years.'
+        base: 'Early December. Thruston Morton in Chicago: at a press conference he charges Democratic fraud and announces a National Recount and Fair Elections Committee.'
+        from: git merge lists/cal/196012.yaml
+      - field: cuts
+        ours:
+          -
+            - 156
+            - '1'
+          -
+            - 465
+            - '2'
+        theirs:
+          -
+            - 156
+            - '1'
+          -
+            - 481
+            - '2'
+        base:
+          -
+            - 156
+            - '1'
+        from: git merge lists/cal/196012.yaml
+      - field: n
+        ours: '[[w.kallina-kennedy-v-nixon]], 184; [[w.cohen-american-pharaoh]], 268; [[w.cq-weekly-report]], Dec. 2, 1960, 1934. Check: CQ, Dec. 2, 1960, 1934 dates the announcement Dec. 1. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-10.elections-1960]]. Names: Thruston Morton, Eisenhower, Nixon. Check: the day.'
+        theirs: '[[w.kallina-kennedy-v-nixon]], 184; [[w.cohen-american-pharaoh]], 268; [[w.gellman-campaign-of-the-century]], 286. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-10.elections-1960]]. Names: Thruston Morton. Check: the day.'
+        base: '[[w.kallina-kennedy-v-nixon]], 184; [[w.cohen-american-pharaoh]], 268. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-10.elections-1960]]. Names: Thruston Morton. Check: the day.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: a445cf8c
+          rows:
+            - 'w.kallina-kennedy-v-nixon 184: 1'
+            - 'w.cohen-american-pharaoh 268: 1'
+            - 'w.cq-weekly-report Dec. 2, 1960, 1934: 2'
+        theirs:
+          c: a55b92f2
+          rows:
+            - 'w.kallina-kennedy-v-nixon 184: 1'
+            - 'w.cohen-american-pharaoh 268: 1'
+            - 'w.gellman-campaign-of-the-century 286: 2'
+        base:
+          c: dc9714fe
+          rows:
+            - 'w.kallina-kennedy-v-nixon 184: 1'
+            - 'w.cohen-american-pharaoh 268: 1'
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12.transition-and-staff-cabinet
     when: Dec.
     date: 1960-12
@@ -23436,11 +24093,12 @@ entries:
     place: nyc
     thread: republican-party
     c: New York, the Christmas holidays, by Nixon's account. Nixon, his wife and daughters, guests of Walter and Jeanne Thayer at *Fiorello!*; recognized entering the Broadhurst Theatre, they are applauded, and the whole audience rises.
-    n: '[[w.nixon-six-crises]], 414–15. Check: the day. Names: Nixon, Pat Nixon.'
+    n: '[[w.nixon-six-crises]], 414–15; [[w.gellman-campaign-of-the-century]], 298 (the Broadway evening and applause). Check: the day. Names: Nixon, Pat Nixon.'
     src:
+      c: 66467b89
       rows:
         - 'w.nixon-six-crises 414–15: all'
-      c: 66467b89
+        - 'w.gellman-campaign-of-the-century 298: ?'
     tags: [name:nixon-richard-m, name:nixon-pat, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1960-12.republican-party-2
     when: Dec.–Jan.
@@ -23448,13 +24106,14 @@ entries:
     place: washington
     thread: republican-party
     also: [transition-and-staff]
-    c: 'Two White House dinners, Mrs. Eisenhower presiding, by Nixon''s account.{1} At each Eisenhower toasts Nixon and his wife for their part in his Administration and the campaign.{2} At one, by Nixon''s account elsewhere, Nixon beside Mrs. Eisenhower: she urges him to write the story of his trips to South America and Russia.{3}'
-    n: '[[w.nixon-six-crises]], 415; xi (Mrs. Eisenhower, "shortly after the election"). Check: the days. Names: Eisenhower, Nixon, Pat Nixon.'
+    c: 'Two White House dinners, Mrs. Eisenhower presiding, by Nixon''s account.{1} At each Eisenhower toasts Nixon and his wife for their part in his Administration and the campaign.{2} At one, by Nixon''s account elsewhere, Nixon beside Mrs. Eisenhower: she urges him to write the story of his trips to South America and Russia.{3} The first dinner is Nov. 30; Eisenhower''s toast: "The Vice President will be the head of the Republican Party for the next four years, and he will have my support and the support of all those who are here tonight."{4}'
+    n: '[[w.nixon-six-crises]], 415; xi (Mrs. Eisenhower, "shortly after the election"). [[w.gellman-campaign-of-the-century]], 275–76. Check: the days. Check: Gellman, 275, puts the first of the two white-tie dinners on Nov. 30. Names: Eisenhower, Nixon, Pat Nixon.'
     src:
+      c: b329fe24
       rows:
         - 'w.nixon-six-crises 415: 1'
         - 'w.nixon-six-crises xi: 2'
-      c: 3f5e0924
+        - 'w.gellman-campaign-of-the-century 275–76: 4'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:nixon-pat, a:polity:ussr]
   - id: cal.1960-12.republican-party-3
     when: Dec.–Jan.
@@ -24634,7 +25293,7 @@ entries:
     at: before 1960-12-16
     thread: transition-and-staff
     c: Eisenhower, after Dillon has been invited to be Secretary of the Treasury, talks with him several times to discourage him. He opposes Republicans' serving in the new administration, particularly those who might be destined for party leadership.
-    n: '[[w.eisenhower-white-house-years]], 603. Made public: [[w.eisenhower-white-house-years]] (1965). See [[cal.1960-11-13.elections-1960-2]]. Names: Eisenhower, Dillon. Check: the days; Eisenhower gives none, nor the day of the invitation. The talks, meant to dissuade Dillon, are placed before the announcement of his appointment on Dec. 16 ([[cal.1960-12-16.robert-kennedy]]); they may have begun in late November ([[cal.1960-11-28.transition-and-staff]]).'
+    n: '[[w.eisenhower-white-house-years]], 603; [[w.gellman-campaign-of-the-century]], 302. Made public: [[w.eisenhower-white-house-years]] (1965). See [[cal.1960-11-13.elections-1960-2]]. Names: Eisenhower, Dillon. Check: the days; Eisenhower gives none, nor the day of the invitation. The talks, meant to dissuade Dillon, are placed before the announcement of his appointment on Dec. 16 ([[cal.1960-12-16.robert-kennedy]]); they may have begun in late November ([[cal.1960-11-28.transition-and-staff]]).'
     tags: [name:eisenhower-dwight-d, name:dillon-c-douglas]
   - id: cal.1960-12.transition-and-staff-9
     when: Dec.
@@ -25345,6 +26004,50 @@ entries:
     also: [japan]
     c: Late in 1960, Japanese general-staff experts remark that France took 14 years and 3 months from its first experimental reactor to its first bomb; even halved by Soviet aid, China, whose first reactor began working in 1955 by their account, might show a test explosion only during 1962.
     n: '[[w.ddf-1962]], I, no. 106, 343. Made public: [[w.ddf-1962]] (1998). Check: the day.'
+  - id: cal.1960-12-31.elections-1960-los-angeles
+    when: Dec. 31
+    date: '1960-12-31'
+    thread: elections-1960-los-angeles
+    also: [democratic-party]
+    c: 'Bowles, in "Some observations": Johnson''s selection a "shock to everyone [that] greatly unnerved the liberals in general"; the Kennedy people, he complained, showed "almost no interest" in the platform.'
+    n: '[[w.gellman-campaign-of-the-century]], 86, 88. Names: Bowles, Johnson, Kennedy.'
+    tags: [name:bowles-chester, name:johnson-lyndon-b, name:kennedy-john-f]
+  - id: cal.1960-12.elections-1960-king
+    when: Dec., early
+    date: 1960-12
+    at: before 1960-12-08
+    thread: elections-1960-king
+    c: John Morsell of the NAACP writes to at least forty leaders asking how each Negro precinct voted for president, Congress and governor, and what Negroes were elected; the results are not released.
+    n: '[[w.gellman-campaign-of-the-century]], 266–67. Names: Morsell.'
+    tags: [name:john-morsell]
+  - id: cal.1960-12.opinion
+    when: Dec., second week
+    date: 1960-12
+    at: after 1960-12-07
+    thread: opinion
+    also: [elections-1960-king]
+    c: 'Gallup''s "post-election analysis" of the Negro vote: Kennedy 68 percent, Nixon 32.{1} Negro voters are far more than in 1952 and 1956, but nowhere near the 4.5 million claimed.{2}'
+    n: '[[w.gellman-campaign-of-the-century]], 267. Names: Kennedy, Nixon.'
+    src:
+      c: bcf208aa
+      rows:
+        - 'w.gellman-campaign-of-the-century 267: 1, 2'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-12.opinion-2
+    when: Dec., late
+    date: 1960-12
+    at: before 1960-12-21
+    thread: opinion
+    c: A Gallup Poll ranks Eisenhower the world's "most admired man"; in an earlier poll 58 percent approve his performance, 99 percent of Republicans, 38 percent of Democrats and 62 percent of independents. He goes on working on the budget, the balance of payments and policy on the Soviet Union, Cuba and Laos.
+    n: '[[w.gellman-campaign-of-the-century]], 297. Names: Eisenhower. Check: the day of each poll, and whether the 99 percent is of Republicans as printed.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-12.republican-party-4
+    when: Dec.
+    date: 1960-12
+    thread: republican-party
+    c: Nixon holds that the congressional leaders will be outspoken at first but soon see their limited constituency and need "the president" for his national following, and that Kennedy, who will try to seize the middle of the road, must be stopped from doing so; he urges Morton to bring in young Republican activists. Morton wants to leave the chairmanship to run for the Senate in 1962 but has no successor, and will name an executive committee of "vigorous, forward-looking Republican leaders" for the 1962 races.
+    n: '[[w.gellman-campaign-of-the-century]], 297–98. Names: Nixon, Kennedy, Morton. Check: the day; and whom Gellman means by "the president" whom the leaders will need.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:morton-thruston-b]
   - id: cal.1960-12.desegregation-schools-2
     when: Dec.
     date: 1960-12
@@ -25421,3 +26124,18 @@ entries:
     also: [congress]
     c: The Senate Post Office and Civil Service Committee releases "United States Government Policy and Supporting Positions," a 141-page list of every executive job exempt from career merit systems, with its place, holder, salary, status and manner of appointment, and of judicial vacancies and the legislative jobs the President fills.
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, 80. Check: the place (the capital of the government whose act it is).'
+  - id: cal.1960-12.transition-and-staff-13
+    when: Dec.
+    date: 1960-12
+    thread: transition-and-staff
+    c: Eisenhower tells Nixon and Morton that McNamara "took the job . . . because he knows nothing about the problems of the Defense Department"; he also cannot understand how Kennedy "let Frank Sinatra and Sammy Davis, Jr. become so prominent in his pre-election activities."
+    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:morton-thruston-b, name:mcnamara-robert-s, name:frank-sinatra, name:sammy-davis-jr]
+  - id: cal.1960-12.transition-and-staff-12
+    when: Dec.
+    date: 1960-12
+    thread: transition-and-staff
+    part_of: cal.1960-12.transition-and-staff-8
+    c: Shriver, in charge of the talent hunt, has recommended Dillon, acceptable to the financial community, who gave no active part to the campaign but $12,000 to Nixon. Eisenhower at first approves, thinking Dillon will prevent a gold drain and protect the dollar, then reverses, fearing that Kennedy will blame Republicans for any mismanagement of the economy; Nixon disapproves likewise. By Dillon, Eisenhower calls Kennedy "so radical and he'll ruin the country and he just wants you to save face," and Nixon says Kennedy wants "some Republicans in some meaningless jobs." Many on Kennedy's team think Dillon too conservative.
+    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Shriver, Dillon, Eisenhower, Nixon, Kennedy. Check: Gellman, 302, gives Dillon''s gift to Nixon as $12,000; Gore, as in [[cal.1960-12.transition-and-staff-cabinet]], $30,000.'
+    tags: [name:shriver-r-sargent, name:dillon-c-douglas, name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f]

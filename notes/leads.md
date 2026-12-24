@@ -4814,6 +4814,60 @@ Undated in the book, for another source:
 - Not followed: Knight Newspapers on Kefauver's drug stocks, Nov. 10 (p. 1998); Christian Science Monitor, Eisenhower, Nov. 5 (p. 2003); Washington Star and others, Goldwater, Nov. 3 (p. 2002); the Battin subcommittee report, Cong. Rec., Nov. 7 (p. 1997); Rusk's press conference of Nov. 8 (p. 1974).
 - p. 2004: the junior-college figures for Connecticut and Indiana, as scanned, do not add to the printed totals.
 - A veterans thread may be wanted: the veterans bills of pp. 2007-2014 are filed under welfare.
+
+## CQ Weekly Report, Nov. 22, 1963 (cq-1963-11-e, merged Dec. 23, 2026)
+
+- `cal.1963-11-13.medicare`: the President's statement of Nov. 14 on the committee's report, 1963 Pub. Papers 853, not read.
+- Rhetorical illustrations in Kennedy's addresses of Nov. 15-18 and courtesies to hosts (pp. 2051-2058), not yet told.
+
+## CQ Weekly Report, Nov. 29, 1963 (cq-1963-11-f, merged Dec. 23, 2026)
+
+- Public Papers cites for the Austin speech of Nov. 22, the Nov. 23 mourning proclamation and Kennedy's Sept. 23 letter to Albert Thomas: not read.
+- `cal.1963-11-21.trade-2`: the day the Borisov mission arrived (CQ: Oct. 21); read Ball, 202, 310.
+
+## Gellman, Campaign of the Century, preface and pp. 1-118 (b18-gellman-c-1, merged Dec. 23, 2026)
+
+- p. xv, the book does not date it (vice presidency): Baker's own manner toward Nixon.
+- p. xv, written later, the book does not date it: Baker on Potter's and reporters' loss of skepticism: the writing itself (the remarks are told).
+- p. 32, the book does not date it (Burke, O'Donnell, Salinger, Jacqueline Kennedy): his crutches and brace; the recollections.
+- p. 49, the book does not date it (Reedy, Rowe, Hagerty, Case oral histories): their views of Johnson and Nixon.
+- p. 49, the book does not date it (Nixon oral histories): Johnson as legislative leader and drinker.
+
+- Recollections on pp. 3-59 that the book gives without a date (Sutton, Arnold, Longworth as recalled by Nixon, Saltonstall, Hébert, Trohan, Reedy, Rowe, Hagerty, Case, Nixon's oral histories): tell each once its interview or publication date is read from the source named in the note.
+
+- Nixon's trip (cal.1960-06-20.elections-1960-nixon, -2): Gellman gives June 20 for both North Dakota and St. Louis; the *New York Times* of June 21 and 22, 1960.
+- cal.1960-06-07.elections-1960-rockefeller: Gellman's "Monday, June 7" (June 7 was a Tuesday); the telephone messages, June 7, 1960, Eisenhower Diary, R 26.
+- cal.1960-01-17.elections-1960-nixon-2: the Miami Beach remarks on Kennedy; the note cites a news conference of Jan. 16.
+- cal.1960-06-29.elections-1960-nixon: Robinson's dinner with Nixon and meeting with Kennedy on one day; the schedule of June 29, 1960.
+- cal.1960-06.elections-1960-4: whether Gellman's Sunday-school speech is the Buffalo one; *New York Times*, June 22, 1960.
+
+- Elections of 1960 (cal.1960-05.elections-1960-13): the day of the West Virginia television debate, May 4 by Gellman; the newspapers of May 5, 1960.
+- cal.1961-04-20.republican-party: Gellman dates Kennedy's invitation May 1961; Six Crises 406.
+
+### Gellman, *Campaign of the Century*, pp. 119–216 (batch 18, Dec. 24, 2026; notes/book-checks/gellman-campaign-of-the-century.md)
+
+- Hoover's and the Boston and Washington agents' standing with Joseph Kennedy (p. 140): no date on the page. Look in the FBI's Official and Confidential file 96 (Jones to DeLoach, July 13, 1960).
+- The speeches of 1960 quoted from *Freedom of Communications*, I (pp. 132-33, 135-36): not read.
+- The poll of Nixon 49.9, Kennedy 43.9 percent after the second debate (p. 210): no pollster or day on the page. Look in the memorandum of Oct. 13 and the voting intentions of Oct. 14-15 (p. 210 n.81).
+- Kennedy's Cuba statement as Gellman quotes it, "direct aid to the rebel forces in and out of Cuba" (p. 215): compare the text on APP.
+- Reporters often asking Nixon about Graham, and Graham's picture of politics as God against communism (p. 179): no date. Look in the press of 1960.
+- Graham's three-hour talk with Kennedy at Georgetown as King gave it (p. 180) against the New York meeting of June 23: look in Graham papers, Collection 685.
+- Cliff Roberts's view of Eisenhower on Stevenson ("a pretty little fellow, not too much depth", p. 144, oral history OH 226): no date. Look in the oral history.
+- To settle the dates of two entries (Gallup "enthusiasm quotients", Rowland Evans on Lodge, p. 144): look at note 5's *New York Herald Tribune*, Aug. 19 and 24, 1960.
+
+- U.S. News, Aug. 1, 1960, 68-72 (p. 171 n.1) may print the Bailey Report: the page does not say; look in the issue.
+
+## Witcover, pp. 83-170
+
+Sources to reach:
+- Jaycees' 46th convention, Detroit, June 1966: the dates would fix the days of the swing (Detroit, Flint, Bay City, Tulsa, Birmingham, Roanoke; pp. 133-148), now dated "June, late". Where: *Detroit Free Press*, *New York Times*.
+- *Wall Street Journal*, early Nov. 1966, on Nixon at Boise (p. 159): `cal.1966-10.elections-1968-nixon-3`.
+- Bassett's column, *Los Angeles Times*, July 14, 1964 (p. 96); Kempton's column, *New York Post*, Sept. 1966 (p. 156).
+- Nixon's letter to the *New York Times*, late Oct. 1965 (p. 118), and the page-one interview about a week after the 1964 election (p. 105): days to fix.
+
+Days and names to fix:
+- The Nixon-Goldwater-Eisenhower meeting in New York after the governors' resolution, Dec. 1964 (p. 107).
+- The aide and date of "he hardly knew the fellow" on Bobby Baker (p. 167): `cal.1964.press-and-broadcasting-2`.
 ## Documents diplomatiques français, 1962, I, run r02 (ddf-1962-1-r02, a Sonnet reader, merged Dec. 23, 2026)
 ### Sources not reached
 - *La Documentation française*, Articles et documents, nos. 01125, 01199, 01209, 01210, 01211 (the Bonn declaration, the Soviet memorandum, the Khrushchev correspondence, the German reply): unread.
@@ -5007,11 +5061,48 @@ Undated in the book, for another source:
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
 
+## Witcover, pp. 171–254
 
+(*The Resurrection of Richard Nixon*; patch `2026-12-23-b18-witcover-res-2b-sonnet`, merged Dec. 24, 2026.)
+
+- Nixon to Witcover, day unknown: a favorable remark about the opposition is "a device, of course, to show I'm fair-minded" (211). Would be a unit of 1966-67 if dated; Witcover's articles.
+- Nixon's claim, day unknown, that reporters' attitude toward him changed after 1962, "a guilt complex" (190). Place it from an interview that dates it.
+- Dates to settle, marked "Check:" in the entries: the month of Keene (229), of Romney's theme song (214), of the Currier readings (230), and of the Rockefeller reckoning after New Hampshire (252).
+- cal.1968-01.civil-rights-organizations: Witcover prints "Stokely Primary" (231); the Washington and Lee session's date and words in the local or national press of Jan. 1968.
+
+## Buchanan, The Greatest Comeback, pp. 289-380 (b18-buchanan-3, merged Dec. 24, 2026)
+
+- LeMay's remark that more were "scorched and boiled and baked to death" at Tokyo on Mar. 9-10, 1945, than at Hiroshima and Nagasaki (p. 350): the page does not say when he said it. Look in LeMay's own writings. Concerns cal.1968-10-03.elections-1968.
+- Agnew's attack on the networks and press (p. 367) is entered as 1969 with a Check for the day.
+- Johnson's "great beast" remark to George Ball (p. 332) is entered as 1968; look for the record of the remark (Ball's memoir).
+- Humphrey with Maddox, the "big house" words (p. 298): day and place to find in the press of 1968.
+- Wallace's April 1968 Gallup share is 9 percent in the book (pp. 291, 304) and 10 in cal.1968-04-21.opinion.
+- The Dec. 4, 1967 press memorandum (p. 377): whose hand the marginal note is, and who "D.C." is (cal.1967-12-04.elections-1968-nixon).
+
+## Gellman, Campaign of the Century, pp. 217-269 (b18-gellman-c-3, merged Dec. 24, 2026)
+
+- Chapters 18-20 (pp. 270-323: the recount, fraud charges, Key Biscayne and after): not read; go on from p. 270.
+- cal.1960-10-01.elections-1960-kennedy-4: Gellman (p. 218) dates the Minneapolis questions four days after Sept. 26; the Public Papers have Oct. 1.
+- cal.1960-11-09.elections-1960-9 and -10: other words from Kennedy after Nixon's statement (p. 254), and Nixon's waking at 6:00, not 6:30 (p. 255).
+- cal.1960-10-24.opinion: Gellman's two sets of Harris figures for Texas (pp. 226, 259).
+- cal.1960-11-08.elections-1960-count-27: the agent called Robert Sherwood (p. 251) against Jack Sherwood in *Six Crises*.
+
+## Witcover, White Knight, pp. 3-115 (b18-white-knight-1, merged Dec. 24, 2026)
+
+- Baltimore *Sun* accounts of the Steinbock ouster and telephone call (1964, September 1965), of the brokers of record (1965) and of the Holofcener affair (Nov.–Dec. 1963).
+- Court record of State v. Grogg and the Maryland Court of Appeals decision (voir dire question); the federal habeas decision.
+- The Supreme Court reversal of the Gwynn Oak disorderly-conduct convictions.
+- The Baltimore County Human Relations Commission minutes, 1963–65.
+- Gene Oishi's *Sun* interview with Agnew, April 1968.
+
+## Witcover, White Knight, pp. 116-233 (b18-white-knight-2, merged Dec. 24, 2026)
+
+- The vote for Agnew for Vice President (cal.1968-08-08.elections-1968-miami-15): Witcover 1,120, CQ 1,119.
+- The date of the Order of Ahepa dinner, Mar. 1968 (cal.1968-03.elections-1968-republican-nomination-4), and whether Maryland's caucus was Aug. 3 or Aug. 5 (cal.1968-08-03.elections-1968-miami-8, cal.1968-08-05.elections-1968-miami-8): the press.
+- The inauguration day of Jan. 1967 (cal.1967-01.maryland-3) and the day H. Rap Brown was freed on bond (cal.1967-07.civil-disorders-2): the Baltimore *Sun*.
+- Agnew's news conferences of 1968 (the *Sun*, the Baltimore *News-American*) and the Gallup release of July 29, 1968.
 ## CQ Weekly Report, Sept. 2, 1960 (cq-1960-09-02, two Sonnet readers, merged Dec. 23, 2026)
-
 ### Sources not yet read
-
 - The appropriations table's House figures for Labor-HEW carry no passage day here (p. 1510): see CQ pp. 561, 1079.
 - Where the House Rules Committee's refusal of a school-aid conference has its day (p. 1505 gives none; CQ p. 1373).
 - Weekly Report 1960, p. 569: the Southern States' laws on independent electors; p. 571: dues owed to Butler's committee.
@@ -5019,100 +5110,67 @@ Undated in the book, for another source:
 - David, Goldman and Bain, The Politics of National Party Conventions (Brookings, 1960).
 - The State Department memorandum on Halperin, made public by Keating; McCormack's letter to Walter; the Committee on Political Education's voting analysis (Aug. 1960).
 - Voteview rolls for Senate votes 198-207 and House votes 92-93, not linked.
-
 ## CQ Weekly Report, Sept. 9, 1960 (cq-1960-09-09, two Sonnet readers, merged Dec. 23, 2026)
-
 ### Sources not yet read
-
 - The texts of Eisenhower's requests of Mar. 11 (postal rates), June 1 (to Senator Bennett) and June 3 (veto of an unemployment tax bill), told from CQ's Boxscore Key alone (cal.1960-03-11.congress, cal.1960-06-01.farm, cal.1960-06-03.jobs-and-wages): the *Public Papers* 1960; CQ Weekly Report 1960, pp. 445, 1012.
 - The President's minor statements of Aug. 8-Sept. 6 (pp. 1561-62), CQ's one-line summaries: texts in the *Public Papers* 1960.
 - Where Kennedy said what Khrushchev quotes (p. 1555).
 - Whether the American claims bill the House passed about two weeks before Mar. 15 (cal.1960-03-01.congress) is H.R. 6464 (cal.1960-03-01.congress-2): the Congressional Record, Mar. 1, 1960.
 - S. Rept. 86-1919, 86-1921, 86-1814, H. Rept. 86-2174, 86-2199; Wilkins's telegram (NAACP papers); the State memorandum on Halperin; the American Bar Association committee's study.
 - The Sept. 8 news story on Hays that CQ quotes (p. 1573) names no paper.
-
 ## CQ Weekly Report, Sept. 16, 1960 (cq-1960-09-16, a Sonnet reader, merged Dec. 23, 2026)
-
 ### Sources not yet read
-
 - The State-by-State estimates under the new medical care program (p. 1590), for State finance (cal.1960-09-14.medicare-2).
 - The sending dates of 1960 nominations and recess appointments the calendar tells by their outcome alone: the Congressional Record; CQ's earlier issues.
 - Which of CQ's figures for the Sept. 13 Massachusetts and Washington primaries stand (cal.1960-09-13.governors-ma, cal.1960-09-13.governors-wa): the States' canvasses.
 - The Senate's passage of S. 1806, which CQ dates Sept. 9, 1960, after a report of Sept. 3, 1959 (cal.1960-09-06.transportation): the Congressional Record.
-
 ## CQ Weekly Report, Sept. 23, 1960 (cq-1960-09-23, two Sonnet readers, merged Dec. 23, 2026)
-
 ### Sources not yet read
-
 - The Weekly Report pages these pages refer back to (pp. 840, 1048, 1253, 1522, 1523, 1530, 1556, 1557, 1582, 1584-1587; 1959, p. 1063).
 - *New York Times*, Sept. 20, 1960, on free television time (cal.1960-09-20.press-and-broadcasting); *Charleston Post*, Sept. 14, 1960 (cal.1960-09-14.elections-1960-6).
 - The number and text of the order of Sept. 6, 1960, suspending the flag-officer limit (cal.1960-09-06.defense-2): the Federal Register.
 - The signing day of P.L. 86-762, and the Statutes at Large for P.L. 86-740 to 86-800 (74 Stat.).
 - The days of the private vetoes CQ lists by number only (H.R. 6023, 7933, 1456, 8417, 5150): the Public Papers, 1960-61.
-
 ### Dates and facts not settled
-
 - Marjorie McKenzie Lawson: CQ, Sept. 23, has her as Wofford's assistant; the Aug. 2 statement as director of the section (cal.1960-09-23.elections-1960-kennedy-25, cal.1960-08-02.elections-1960).
 - Whether the "What's Ahead" meetings of p. ii took place: a later issue or the press.
-
 ## CQ Weekly Report, Sept. 30, 1960 (cq-1960-09-30, two Sonnet readers, merged Dec. 23, 2026)
-
 ### Sources not yet read
-
 - cal.1960-09-28.oil: the FPC's Sept. 28 statement and Phillips Petroleum opinion (FPC reports) not read.
 - cal.1960-09-24.immigration: the proclamation of Sept. 24 (Public Papers or Federal Register) not read.
 - cal.1960-09-24.white-house, cal.1960-09-23.latin-america-2: the White House releases (Public Papers) not read.
 - The laws the lobby article names without a day (PL 86-389, 86-446, 86-449, 86-463, 86-566, 86-575, 86-599, 86-607, 86-665, 86-671, 86-700, 86-703, 86-779, 86-799, 86-542): their signing days are cited in no entry read here; the Statutes at Large, 74 Stat.
 - cal.1960-09-30 (lobbies): the *ADA World*, ABA newsletter and Conference of Mayors' *Legislative Digest* for their days.
 - H. Rept. 2069, 86th Congress, behind "To check:" on cal.1960-07-01 (civil defense); so are the NYT of Sept. 11, the *Arizona Republic* of Sept. 8, the *Post-Dispatch* of Sept. 22 and *Editor and Publisher* of Sept. 15.
-
 ### Threads
-
 - Public power (the APPA and NRECA entries) has no thread; filed under conservation. A thread for power and river projects is proposed.
 - Veterans (the American Legion entry) has no thread; filed under congress.
-
 ## CQ Weekly Report, Oct. 14, 1960 (cq-1960-10-14, three Sonnet readers, merged Dec. 24, 2026)
-
 ### Sources to fetch or find
-
 - cal.1960-10-14.elections-1960-60, -61 (Preston, McSween and the Georgia and Louisiana primaries): the days of the primaries and of Earl Long's death are in the returns and in CQ's issues of Aug.-Sept. 1960.
 - cal.1960-10-11.europe-and-the-alliance: the King and Queen of Denmark's itinerary (CQ lists Oct. 15-17).
-
 ### Dates and facts not settled
-
 - pp. 1687-1689: CQ's chart of four scores for each Senator and Representative is cited for the highs, lows and summary figures and is not set out member by member; p. 1686: of the House members at 100 percent On the Record, only the counts and those also at 100 percent participation are named. The score tables hold the rest.
-
 ## CQ Weekly Report, Oct. 21, 1960 (cq-1960-10-21, three Sonnet readers, merged Dec. 24, 2026)
-
 ### Sources to fetch or find
-
 - The polls and reports CQ names (cal.1960-07-06.governors, cal.1960-10-09.elections-1960-2, cal.1960-10-10.elections-1960-5, cal.1960-10-11.elections-1960-3, cal.1960-10-13.elections-1960-4, cal.1960-08-24.elections-1960-5): the newspapers of those days.
 - CQ's 1960 Almanac, for cal.1960-10-21.congress-2: p. 1723's text gives 36 House Republican losses on Party Unity roll calls, its scoreboard 35 Democratic wins.
-
 ### Names and facts not settled
-
 - The Tampa Klan head Kennedy calls "Mr. Griffin, I believe" (third debate); which Wilmington Nixon visited Oct. 19; whether the SEC appointee Daniel J. McCauley is the roster's Daniel J. McCauley Jr. (keyed mccauley-daniel-j-jr).
 - p. 1741 gives wool payments $94 million, p. 1742 $92 million (cal.1960.farm-3, Check).
 - CQ dates Nixon's letter to Cooper Sept. 7; the calendar's entry is Sept. 8, the day headquarters issued it (Check on the entry).
 - Illinois 20th District: CQ's outlook gives no rating and its Nov. 4 summary does not list the race.
 - Ohio 6th: elections/1960.yaml has also a contest of Gladys E. Davis (D) and Ward Miller (R), apparently for the unexpired term, which CQ's pages read do not list.
 - Missouri 8th: the outlook names Karl Schupp as the Republican, the list and returns Curtis Tindel (Check on the entry).
-
 ## CQ Weekly Report, Oct. 28, 1960 (cq-1960-10-28, four Sonnet readers, merged Dec. 24, 2026)
-
 ### Sources to fetch or find
-
 - CQ Weekly Report, Supplement to April 1, 1960, *Elections of 1960* (named p. 1768; biographies pp. 510-555, the House outlook p. 519): incumbents' biographies and votes.
 - Newspapers and journals CQ names, to cite first: *Montgomery Advertiser*, Sept. 18 (Elgin); *St. Louis Globe-Democrat*, Apr. 6 (Witwer); *Harvard Law Review*, Oct. 6, as CQ prints the name (O'Connor); *Great Falls Leader*, Sept. 26 (Fjare); *Hutchinson News*, the undated editorial on Theis.
 - The network heads' telegram to Kennedy and Nixon, Oct. 25 (cal.1960-10-25.elections-1960-debates): the text.
 - The Tax Foundation's study of veterans' benefits (cal.1960-10-25.economy-2); the AFL-CIO's tax study (cal.1960-10-23.economy); the Chamber of Commerce's *Washington Report* (cal.1960-10-14.medicare); the Curtis Publishing newsletter (cal.1960-10-21.trade).
-
 ### Seen at the merge, not told
-
 - APP, Eisenhower's Commonwealth Club address, Oct. 20, note 1 (cal.1960-10-20.united-nations-3): the White House the same day made public a statement by Mansfield D. Sprague, chairman of the President's Committee on Information Activities Abroad, denying that the Committee had reached conclusions on U.S. prestige.
-
 ### Threads
-
 - Veterans' benefits has no thread; the Tax Foundation study is filed under economy.
 ## Documents diplomatiques français 1962, tome II, nos. 50-72, run 3 (ddf-1962-2-r03, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r03-sonnet.md)
 ### Not reached
@@ -6405,3 +6463,18 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1960-12-21.transition-and-staff-6 (Landis report): check the added words on the Oversight Office against the report itself or the 1960 Weekly Report, p. 2020.
 - cal.1961-01-17.farm and cal.1961-01-17.italy: texts in the Public Papers not checked.
 - Documents named but not read: H. Rept. 2238; *Pattern for Progress*; the task force reports; the Civil Rights Commission's higher education report.
+## Gellman, Campaign of the Century, pp. 270-324 (b18-gellman-c-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/gellman-campaign-of-the-century.md)
+- Books not yet read that the pages rest on: Kallina, *Courthouse over White House*; the Jaworski oral memoir; White, *In Search of History*, 454-525; Klein, *Making It Perfectly Clear*, 85-86, 372-75.
+## CQ Weekly Report, Dec. 6, 1963, printed 2109-2147 (cq-1963-12-a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+- The CIA fact sheet (pp. 2136-2138) dates Carter's and members' statements only to the hearings of July 23-25 and Sept. 11: the printed hearings give the days (cal.1963-07-23.intelligence).
+- H.R. 5244: CQ (p. 2143) dates the Senate committee report Sept. 25, before the House acted.
+- S. 912: CQ gives Moss as D Calif.
+- Gerald Johnson of the Military Liaison Committee has a register row apart from johnson-gerald-w: whether they are one man is not settled.
+- The errata of p. 2124 correct pages of the September-November issues (pp. 1630, 1781, 1883, 1927, 1928 among them).
+## CQ Weekly Report, Dec. 13, 1963, printed ii, 2147-2194 (cq-1963-12-b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+- Saturday Evening Post, Dec. 7, 1963, Eisenhower's article on presidential succession (p. 2165).
+- Washington Post, Dec. 8, 1963, Lucius Wilmerding Jr.'s article; New York Times, Dec. 9, McCormack interview (pp. 2165-2167).
+- S. Rept. 758 (S. 1534, lead and zinc); H. Rept. 1002 (S. 1153, airport aid); S. Rept. 523 and 568 (S. 927, S. 2100).
+- CQ's errata (p. 2168): p. 2111 col. 1 reads "raw-cotton cost-disadvantage", col. 2 "the full cost of the cotton used as the payment in kind"; p. 2114 "its own recommendations for changes and any recommendations submitted by other federal agencies". They touch entries from the Nov. 29 and Dec. 6 issues.
+## CQ Weekly Report, Dec. 20, 1963, printed ii, 2195-2239 (cq-1963-12-c, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+- Thornberry's swearing as Federal judge, El Paso, Dec. 21, 1963 (p. 2216), entered as planned (cal.1963-12-21.congress): a later issue or the El Paso press for whether it took place.

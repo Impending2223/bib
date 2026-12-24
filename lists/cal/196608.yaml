@@ -10839,13 +10839,14 @@ entries:
     thread: republican-party
     also: [elections-1968, conservative-movement]
     c: Nixon meets leaders of the conservative groups, Huston of Young Americans for Freedom among them, while he campaigns for Republicans of every wing.{1} At the Shoreham, arranged by Huston and Buchanan, the leaders of Young Americans for Freedom, Americans for Constitutional Action, the Free Society Association, the American Conservative Union, the National Right to Work Committee and the American Security Council, conservative columnists and editors, National Review, Human Events and McCaffrey of the Conservative Book Club.{2}
-    n: '[[w.kabaservice-rule-and-ruin]], 175; [[w.buchanan-greatest-comeback]], 42–43. Check the day; Broder reports it Aug. 25. To check: David S. Broder, "Nixon Consults Leaders of Conservative Groups," *New York Herald Tribune*, European ed., Aug. 25, 1966, 1 (cited by [[w.kabaservice-rule-and-ruin]], 175 n.73). Names: Nixon, Huston, Buchanan, McCaffrey.'
+    n: '[[w.kabaservice-rule-and-ruin]], 175; [[w.buchanan-greatest-comeback]], 42–43; [[w.witcover-resurrection-of-richard-nixon]], 154–55. Check the day; Broder reports it Aug. 25. To check: David S. Broder, "Nixon Consults Leaders of Conservative Groups," *New York Herald Tribune*, European ed., Aug. 25, 1966, 1 (cited by [[w.kabaservice-rule-and-ruin]], 175 n.73). Names: Nixon, Huston, Buchanan, McCaffrey.'
     src:
       c: 8d43f1d4
       rows:
         - 'w.kabaservice-rule-and-ruin 175: 1'
         - 'via w.kabaservice-rule-and-ruin 175 n.73: 1'
         - 'w.buchanan-greatest-comeback 42–43: 1, 2'
+        - 'w.witcover-resurrection-of-richard-nixon 154–55: 1, 2'
     tags: [name:nixon-richard-m, name:huston-tom-charles, name:buchanan-patrick-j, name:neil-mccaffrey]
   - id: cal.1966-08-24.vietnam-air-war
     when: Aug. 24
@@ -11297,6 +11298,16 @@ entries:
     c: 'Irwin briefs Senate Foreign Relations on the canal talks, Fulbright, Hickenlooper, Gore, Lausche, Carlson and McGee present; they are interested, full of questions and appreciative. Fulbright: he would vote against a sea-level canal treaty without multilateral operation.'
     n: '[FRUS 1964–68, XXXI, doc. 433](https://history.state.gov/historicaldocuments/frus1964-68v31/d433) (seen by the President). Made public: FRUS 1964–68, XXXI (2004). Names: Irwin, Fulbright, Hickenlooper, Gore, Lausche, Carlson, McGee.'
     tags: [name:irwin-john-n-ii, name:fulbright-j-william, name:hickenlooper-bourke-b, name:gore-albert-sr, name:lausche-frank-j, name:carlson-frank, name:mcgee-gale-w]
+  - id: cal.1966-08-24.republican-party-2
+    when: Aug. 24
+    date: '1966-08-24'
+    place: washington
+    thread: republican-party
+    also: [elections-1968, conservative-movement]
+    part_of: cal.1966-08-24.republican-party
+    c: 'The Shoreham meeting: some twenty leaders, Ashbrook, Bruce, McManus, Mote and Rusher among them. By one, no word of 1968 but "lines of communication were opened"; by another, Nixon predicted 25 to 30 conservatives elected to the House and "responsible conservatism" respectable again by 1968.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 154–55. See [[cal.1966-08-24.republican-party]]. Names: Ashbrook, Bruce, McManus, Mote, Rusher, Nixon. Check: Witcover, 154–55, gives the night of Aug. 23.'
+    tags: [name:ashbrook-john-m, name:bruce-donald-c, name:charles-mcmanus, name:lynn-mote, name:rusher-william-a, name:nixon-richard-m]
   - id: cal.1966-08-25.civil-rights-the-executive
     when: Aug. 25
     date: '1966-08-25'
@@ -17011,3 +17022,59 @@ entries:
     c: Loginov asks the Central Committee to raise the civil aviation minister's deputies from four to six and to revive the Aviation Gazette. The paper is not decided.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 147 (№ 34, "Просит газету и двух заместителей" (asks for a paper and two deputies)), 177 n.88. Made public: 2016. Names: Loginov.'
     tags: [polity:ussr, name:ye-f-loginov, vis:only:ussr]
+  - id: cal.1966-08.vietnam
+    when: Aug.
+    date: 1966-08
+    thread: vietnam
+    also: [elections-1966, elections-1968-nixon]
+    c: Passing through Saigon on a round-the-world tour, Nixon says he gathers information and denies meaning to use it against the Democrats; leaving, calls for "not just a marginal number" of troops "but more than enough, because the more power we have concentrated, the sooner this war can be brought to a conclusion."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 155. Names: Nixon. Check: the days.'
+    tags: [name:nixon-richard-m, city:saigon, ok:fields-place]
+  - id: cal.1966-08.maryland
+    when: Aug.
+    date: 1966-08
+    thread: maryland
+    also: [elections-1966, crime-and-hijacking]
+    c: A story alleges that slot-machine interests offered Mahoney a huge bribe; Mahoney at once denies it.
+    n: '[[w.witcover-white-knight]], 129–130. Names: Mahoney.'
+    tags: [name:mahoney-george-p]
+  - id: cal.1966-08.maryland-2
+    when: Aug.
+    date: 1966-08
+    thread: maryland
+    also: [elections-1966, crime-and-hijacking]
+    follows:
+      - cal.1966-08.maryland
+    c: Agnew says in an interview that slot-machine interests thrice offered him campaign money, $20,000, then $75,000, then $200,000 within two weeks, if he would not veto an act extending the machines; he told them he did not even want to talk to the slot people.
+    n: '[[w.witcover-white-knight]], 130. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1966-08.maryland-3
+    when: Aug.
+    date: 1966-08
+    place: towson
+    thread: maryland
+    also: [elections-1966, crime-and-hijacking]
+    follows:
+      - cal.1966-08.maryland-2
+    c: 'Newell, the county state''s attorney: Agnew has a public duty to give the facts; a genuine offer is attempted bribery, and silence compounds it. Agnew has no intention of naming anyone: no crime without a definite offer by the briber; his approach came second or third hand through an innocent intermediary; hundreds make such suggestions.'
+    n: '[[w.witcover-white-knight]], 130. Names: Newell, Agnew.'
+    tags: [name:frank-h-newell-iii, name:agnew-spiro-t]
+  - id: cal.1966-08.maryland-4
+    when: Aug.
+    date: 1966-08
+    place: towson
+    thread: maryland
+    also: [elections-1966, crime-and-hijacking]
+    follows:
+      - cal.1966-08.maryland-3
+    c: 'Agnew agrees to see Newell but will name no one unless shown a crime: "Nobody sat down in front of me with a suitcase full of money." He renews the pinball war: the slot people are discriminated against, pinballs, carrying a federal gambling stamp, "live a charmed life." He never discloses the name.'
+    n: '[[w.witcover-white-knight]], 130–131. Names: Agnew, Newell.'
+    tags: [name:agnew-spiro-t, name:frank-h-newell-iii]
+  - id: cal.1966-08.maryland-5
+    when: Aug.
+    date: 1966-08
+    thread: maryland
+    also: [elections-1966]
+    c: 'Agnew to a black audience, deplores candidates'' silence on civil rights: "Let there be no mistake on this: I am your friend."'
+    n: '[[w.witcover-white-knight]], 138. Names: Agnew.'
+    tags: [name:agnew-spiro-t]

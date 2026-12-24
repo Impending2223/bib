@@ -1399,17 +1399,18 @@ entries:
     place: michigan
     thread: governors
     also: [elections-1962]
-    c: Michigan.{2} Romney (R) over Governor Swainson (D), 1,420,086 to 1,339,513, 51.4 percent, the first Republican elected governor since 1946.{3}
+    c: Michigan.{2} Romney (R) over Governor Swainson (D), 1,420,086 to 1,339,513, 51.4 percent, the first Republican elected governor since 1946.{3} The idea of the Presidency has crossed Romney's mind as early as this win.{4}
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Votes: [Wikipedia, "1962 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1962_Michigan_gubernatorial_election), from the [*Michigan Manual 1963–1964*, pp. 416–417](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179249&view=1up&seq=457) (Check: not read here). Three debates, Oct. 10, 18 and 27 (texts, *Detroit News*). [[w.novak-agony-of-the-g]], 93 (in doubt till the small hours; 75,000 votes; the Democrats take the other statewide races, the Congressman at large among them); [[w.cq-weekly-report]], Nov. 15, 1963, 1938. To check: [[w.harris-romneys-way]]; [[w.mollenhoff-george-romney]]; [[w.glazer-wounded-warrior]]; [[w.peirce-megastates-of-america]]. See [[cal.1962-02-10.governors-mi]]; [[cal.1962-11-06.elections-1962]]. Names: Romney, Swainson.'
+    n: 'Votes: [Wikipedia, "1962 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1962_Michigan_gubernatorial_election), from the [*Michigan Manual 1963–1964*, pp. 416–417](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179249&view=1up&seq=457) (Check: not read here). Three debates, Oct. 10, 18 and 27 (texts, *Detroit News*). [[w.novak-agony-of-the-g]], 93 (in doubt till the small hours; 75,000 votes; the Democrats take the other statewide races, the Congressman at large among them); [[w.cq-weekly-report]], Nov. 15, 1963, 1938. [[w.witcover-resurrection-of-richard-nixon]], 180 (the Presidency). To check: [[w.harris-romneys-way]]; [[w.mollenhoff-george-romney]]; [[w.glazer-wounded-warrior]]; [[w.peirce-megastates-of-america]]. See [[cal.1962-02-10.governors-mi]]; [[cal.1962-11-06.elections-1962]]. Names: Romney, Swainson.'
     src:
-      c: 197c6154
+      c: c45bf226
       rows:
         - 'https://en.wikipedia.org/wiki/1962_Michigan_gubernatorial_election: 2, 3'
         - 'w.novak-agony-of-the-g 93: 2, 3'
         - 'w.cq-weekly-report Nov. 15, 1963, 1938: 2, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 180: 4'
     tags: [state:mi, name:romney-george-w, name:swainson-john-b, a:place:michigan]
     time_range:
       - 1962-11-07T02:00Z
@@ -1678,7 +1679,7 @@ entries:
     date: '1962-11-06'
     place: maryland
     thread: state-constitutions
-    also: [legislatures, state-legislatures]
+    also: [legislatures, state-legislatures, maryland]
     c: 'Maryland. Amendments: legislators'' pay from $1,800 to $3,000 rejected, 124,323 to 212,608, 36.9 percent; more signers needed to refer an act to the voters, 193,840 to 124,600, 60.9 percent; a decree for an illegitimate child''s support enforceable by imprisonment, 280,651 to 59,329, 82.5 percent; quick-taking of land in Baltimore City and Montgomery County. Referenda: the act of 1961 redrawing the congressional districts for an eighth seat rejected, 115,557 to 211,904, 35.3 percent, the eighth elected at large; the unemployment insurance act of 1961 approved, 242,895 to 185,010, 56.8 percent.'
     n: '*Maryland Manual*, 1963–64, [pp. 459–63](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000171/html/am171--459.html), [238](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000171/html/am171--238.html), [244](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000171/html/am171--244.html). To check: [[w.callcott-maryland-and-america-1940]]. See [[cal.1960-11-08.state-constitutions-md]].'
     tags: [state:md, city:baltimore, a:place:maryland, a:place:baltimore]
@@ -2294,6 +2295,15 @@ entries:
     c: 'Senate, 1962: Clark re-elected in Pennsylvania despite a Republican state sweep; Javits in New York by 983,094 votes, Rockefeller''s plurality 529,169; Kuchel in California by 727,644, Nixon losing for governor by 296,758; Magnuson in Washington by 45,161.'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940–49. Names: Clark, Javits, Rockefeller, Kuchel, Nixon, Magnuson.'
     tags: [name:clark-joseph-s, name:javits-jacob-k, name:rockefeller-nelson, name:kuchel-thomas-h, name:nixon-richard-m, name:magnuson-warren-g, ok:fields-place]
+  - id: cal.1962-11-06.maryland
+    when: Nov. 6
+    date: '1962-11-06'
+    place: baltimore-county-md
+    thread: maryland
+    also: [elections-1962]
+    c: Baltimore County. Agnew, county executive, nearly 79,000 votes to about 61,000 for Birmingham; Symington and Power lose, leaving Agnew the undisputed county Republican leader and the State party's highest officeholder.
+    n: '[[w.witcover-white-knight]], 72–73. Names: Agnew, Birmingham, Symington, Power. Check: the day.'
+    tags: [name:agnew-spiro-t, name:michael-j-birmingham, name:symington-j-fife-jr, name:g-gordon-power, state:md]
   - id: cal.1962-11-07.middle-east-yemen
     when: Nov. 7
     date: '1962-11-07'
@@ -2384,7 +2394,7 @@ entries:
     date: '1962-11-07'
     place: washington
     thread: court
-    also: [desegregation-public-places]
+    also: [desegregation-public-places, maryland]
     c: 'The Glen Echo sit-in case argued. Cox for the United States: the Court need not reach the broad question; the park''s guard a deputized sheriff, so the expulsion was state action.'
     n: '[[w.navasky-kennedy-justice]], 290 (the argument; Marshall and Greenberg''s visit to Cox in September; his memorandum to Robert Kennedy, "undetermined"). Names: Cox, Marshall, Robert Kennedy. Check: the case (*Griffin v. Maryland*) and the day of argument (the Court''s journal).'
     src:
