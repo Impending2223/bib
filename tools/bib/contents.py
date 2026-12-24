@@ -626,6 +626,7 @@ table.tocg td.tbi{font-size:.9rem;padding:.1rem 0;line-height:1.35}
 table.tocg.dayg{margin:1.3em 0}
 table.tocg.dayg td,table.tocg.dayg th.wd{text-align:center}
 table.tocg.dayg th.wd{color:var(--muted);font-weight:400}
+@media (max-width:600px){table.tocg.dayg td{vertical-align:top}.tocc table.dayg td a.rc{display:block;margin:0;line-height:1.1}}
 .tocc a:hover{color:var(--accent);text-decoration:underline}
 #drawer .tocc a.cur{padding:0 .15rem}
 </style>"""
