@@ -25,3 +25,4 @@ What the readers leave you:
 - "Made public: 2003" belongs only to an act done in private that nothing printed before the volume told (C28). An act open when it was done (a visit, an election, a decree in the *Vedomosti*, a printed speech, an appointment announced) has none. Look at it in every entry of these patches.
 
 - `./bib fields` on the entries the merge touched: mend what it flags.
+- k's `cal.1963-04-25.testing-6` needs its day order set against c's testing entries.

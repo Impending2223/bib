@@ -1,9 +1,10 @@
 by: prez-2k (Sonnet reader), Dec. 24, 2026; w.prezidium-tsk-kpss-1954, vol. I, printed pp. 700-827, notes 1130-1165, second pass
+patch: 2026-12-24-prez-2k-sonnet
 ops:
 - add:
     entry:
       id: cal.1962-10.soviet-union-culture
-      when: Mid-Oct.
+      when: Oct., mid
       date: 1962-10
       thread: soviet-union-culture
       c: The Presidium decides to publish Solzhenitsyn's *One Day in the Life of Ivan Denisovich*, which Khrushchev backed; the novel *In the First Circle* was never permitted.
@@ -37,6 +38,7 @@ ops:
       - name:kennedy-john-f
       - name:fedorenko-nikolai-t
       - name:tsarapkin-semen-k
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-02-12.testing-2
@@ -48,6 +50,7 @@ ops:
       tags:
       - polity:ussr
       - polity:us
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-04-20.testing-2
@@ -58,7 +61,7 @@ ops:
       n: '[[w.prezidium-tsk-kpss-1954]], I, 1133 n.4 (the editors'' note). Names: Khrushchev, Pietra. Check: the note gives the figures as the position at the time, not as words of the interview.'
       tags:
       - name:khrushchev-nikita-s
-      - name:i-pietra
+      - name:pietra
 - add:
     entry:
       id: cal.1964.soviet-union-culture
@@ -70,7 +73,7 @@ ops:
       tags:
       - polity:ussr
       - name:leonov
-      - name:v-petrov-director
+      - name:v-petrov
 - add:
     entry:
       id: cal.1964.soviet-union-leadership-2
@@ -152,13 +155,13 @@ ops:
       thread: comecon
       c: Cuban representatives are invited as observers to some Comecon meetings held in Prague.
       n: '[[w.prezidium-tsk-kpss-1954]], I, 1151 n.4 (the editors'' note). The note says "from about 1963".'
+      place: prague
       tags:
       - polity:cu
-      - polity:ussr
 - add:
     entry:
       id: cal.1964-03.romania
-      when: Late 1963 and Mar.
+      when: Mar.
       date: 1964-03
       thread: romania
       c: Gheorghiu-Dej and those around him set out their differences with Moscow in letters to the CPSU Central Committee, at the end of 1963 and in Mar. 1964, refusing to side plainly with it against Peking.
@@ -166,6 +169,7 @@ ops:
       tags:
       - polity:ro
       - name:gheorghiu-dej-gheorghe
+      - ok:fields-place
 - add:
     entry:
       id: cal.1964.romania
@@ -176,6 +180,7 @@ ops:
       n: '[[w.prezidium-tsk-kpss-1954]], I, 1139 n.5 (the editors'' note).'
       tags:
       - polity:ro
+      - ok:fields-place
 - add:
     entry:
       id: cal.1965-01-04.romania
@@ -187,6 +192,7 @@ ops:
       tags:
       - polity:ro
       - polity:ussr
+      - ok:fields-place
 - add:
     entry:
       id: cal.1965.romania
@@ -199,6 +205,7 @@ ops:
       - polity:ro
       - polity:ussr
       - name:ceausescu-nicolae
+      - ok:fields-place
 - add:
     entry:
       id: cal.1961-08-14.japan
@@ -207,6 +214,7 @@ ops:
       thread: japan
       c: Mikoyan, First Deputy Chairman of the Council of Ministers, is in Japan for the opening of the Soviet trade and industrial exhibition at Tokyo and meets government and business representatives.
       n: '[[w.prezidium-tsk-kpss-1954]], I, 1156 n.3 (the editors'' note). Names: Mikoyan.'
+      place: tokyo
       tags:
       - polity:ussr
       - name:mikoyan-anastas
@@ -229,6 +237,7 @@ ops:
       thread: egypt
       c: 'Khrushchev at Aswan corrects the slogan ''Arabs, unite!'': the national bourgeoisie may join the fight on imperialism and colonialism, but in the next stage workers must unite on class, not national, lines; exploiters may be sent to Aswan to earn their bread. *Pravda* prints it May 18.'
       n: '[[w.prezidium-tsk-kpss-1954]], I, 1161 n.3 (the editors'' note). Names: Khrushchev. Check: the day; the note says the October 1964 plenum criticized the speech.'
+      place: aswan
       tags:
       - polity:uar
       - polity:ussr
@@ -259,7 +268,7 @@ ops:
 - add:
     entry:
       id: cal.1960.romania
-      when: Early 1960s
+      when: '1960'
       date: '1960'
       thread: romania
       c: 'Romania takes its own line in Comecon and the Warsaw Treaty: fearing to become the farm annex of the more developed members, Gheorghiu-Dej''s leadership shows no interest in Comecon''s division of labor and turns to autarky; it refuses large joint maneuvers, agreeing only to staff exercises; Khrushchev recalls Grechko reporting clashes with the Romanian defense minister at staff conferences.'
@@ -269,6 +278,7 @@ ops:
       - name:gheorghiu-dej-gheorghe
       - name:khrushchev-nikita-s
       - name:grechko-andrei-a
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-04-25.testing-6
@@ -283,6 +293,111 @@ ops:
       - name:gromyko-andrei
       - name:kennedy-john-f
       - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1963-07.africa
+      when: July
+      date: 1963-07
+      thread: africa
+      c: Shermarke, Prime Minister of Somalia, visits the Soviet Union.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1157 n.20 (the editors'' note). Names: Shermarke.'
+      tags:
+      - polity:ussr
+      - polity:so
+      - name:abdirashid-ali-shermarke
+- add:
+    entry:
+      id: cal.1963-03.soviet-union-agriculture
+      when: Mar.
+      date: 1963-03
+      thread: soviet-union-agriculture
+      c: In Moscow secretaries of party committees and heads of production administrations of the Russian Federation meet; mineral fertilizer's part in raising farm output comes up, as in many of Khrushchev's speeches.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1152 n.9 (the editors'' note). Names: Khrushchev.'
+      place: moscow
+      tags:
+      - polity:ussr
+      - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1963-09.soviet-union-agriculture
+      when: Sept.
+      date: 1963-09
+      thread: soviet-union-agriculture
+      c: At Krasnodar a meeting of farm workers of the North Caucasus; mineral fertilizers are again Khrushchev's theme.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1152 n.9 (the editors'' note). Names: Khrushchev.'
+      place: krasnodar
+      tags:
+      - polity:ussr
+      - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1963-11-17.soviet-union-agriculture
+      when: Nov. 17
+      date: '1963-11-17'
+      thread: soviet-union-agriculture
+      c: '*Pravda* prints a letter of scientists to the Central Committee approving its measures for farm output and mineral fertilizer, and suggesting that better use and storage could let smaller volumes of fertilizer do.'
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1149 n.22 (the editors'' note).'
+      tags:
+      - polity:ussr
+- add:
+    entry:
+      id: cal.1963-11-07.china-polemic
+      when: Nov. 7
+      date: '1963-11-07'
+      thread: china-polemic
+      c: Khrushchev, in remarks published in the press, again proposes to the Chinese leaders that the public polemic be dropped, as he did on Oct. 25.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1149 n.23 (the editors'' note). Names: Khrushchev.'
+      tags:
+      - polity:ussr
+      - polity:prc
+      - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1964-06-02.south-asia
+      when: June 2
+      date: '1964-06-02'
+      thread: south-asia
+      c: The Indian National Congress's parliamentary party chooses Lal Bahadur Shastri as its leader and Prime Minister.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1164 n.13 (the editors'' note). Names: Lal Bahadur Shastri.'
+      tags:
+      - polity:in
+      - name:shastri-lal-bahadur
+- add:
+    entry:
+      id: cal.1963-07-23.testing-4
+      when: July 23
+      date: '1963-07-23'
+      thread: testing
+      c: The Presidium hears Gromyko read the draft test-ban treaty; it is not to be tied directly to a nonaggression pact, though an effort to reach one between NATO and the Warsaw Pact is to be undertaken; the draft communiqué is approved with amendments.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 734 (Protocol 107, Malin''s notes). Made public: 2003. Names: Gromyko.'
+      place: moscow
+      tags:
+      - polity:ussr
+      - name:gromyko-andrei
+- add:
+    entry:
+      id: cal.1963-07-23.soviet-union-leadership-2
+      when: July 23
+      date: '1963-07-23'
+      thread: soviet-union-leadership
+      c: The Presidium charges Ustinov with chairing the sittings of the Council of Ministers' Presidium.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 734 (Protocol 107, Malin''s notes). Made public: 2003. Names: Ustinov.'
+      place: moscow
+      follows: cal.1963-07-23.testing-4
+      tags:
+      - polity:ussr
+      - name:ustinov-dmitriy-f
+- add:
+    entry:
+      id: cal.1968-08-21.romania
+      when: Aug. 21
+      date: '1968-08-21'
+      thread: romania
+      c: Romania refuses to take part in the Warsaw Treaty states' joint military action in Czechoslovakia, the most open form of the boycott it began under Ceaușescu.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1140 n.5 (the editors'' note). Names: Ceaușescu.'
+      tags:
+      - polity:ro
+      - name:ceausescu-nicolae
 - add-words:
     id: cal.1963-03-09.china-leadership-5
     after: end
@@ -368,7 +483,7 @@ ops:
     id: cal.1963-04-26.cuba
     after: end
     words: The official visit runs from Apr. 27 to May 24, unofficially to June 3; besides Moscow he sees Leningrad, Kiev, Tashkent, Samarkand, Volgograd, Sverdlovsk, Irkutsk, Bratsk, Tbilisi and Murmansk, rests near Moscow in early May and on the Black Sea at the end of May, and visits strategic military installations.
-    item: '[[w.prezidium-tsk-kpss-1954]], I, 1137 n.1; I, 1138 nn.6, 11'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1137 n.1, 1138 nn.6, 11'
 - names:
     id: cal.1963-04-26.cuba
     add:
@@ -494,7 +609,7 @@ ops:
     id: cal.1963-08-01.soviet-union
     after: end
     words: 'Present: Brezhnev, Kirilenko; secretaries Andropov, Ilyichev, Polyakov, Ponomarev, Rudakov; Khrushchev presiding. The jury''s award is not disowned: Khrushchev, having seen the film, finds it without ideas but safe for Soviet viewers, and Romanov keeps his post.'
-    item: '[[w.prezidium-tsk-kpss-1954]], I, 1144 nn.1–2, 4; I, 1145 n.4'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1144 nn.1–2, 4, 1145 n.4'
 - names:
     id: cal.1963-08-01.soviet-union
     add:
@@ -759,15 +874,15 @@ ops:
     - Volovchenko
     tags:
     - name:volovchenko
-- edit:
+- add-words:
     id: cal.1963-06-10.soviet-union
-    base: 6c44a80f
-    kind: correct
-    c: 'The Presidium. Khrushchev on Algeria: Ben Bella''s agrarian line righter than the answers Ponomarev gave Bukhali. To Romania June 24, Khrushchev, Kosygin, Podgorny and Andropov. The answer to the Chinese note on nonproliferation to go before the two parties'' delegations meet, July 5. Thirty thousand tons of meat lent to Poland. The Italian Communists'' delegation for September or October.'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 732 (Protocol 101, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 536–43 (the protocol dated June 13: P 101/29, June 12, the trip to Bucharest of Khrushchev, Brezhnev, Kosygin, Podgorny and Andropov, and the instructions to Zhegalin; P 101/32, June 13, 30,000 tons of meat lent to Poland for July and August, to be returned in January–April 1964, and Khrushchev''s letter to Gomułka; the headings of the Algerian, Chinese and Italian items). Made public: 2003. I, 732 gives the answers as Ponomarev''s to Bukhali. Names: Khrushchev, Ben Bella, Ponomarev, Kosygin, Podgorny, Andropov, Bukhali.'
+    after: end
+    words: The answers of Ponomarev's that he faults were answers to Bukhali.
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 732'
 - names:
     id: cal.1963-06-10.soviet-union
-    add: []
+    add:
+    - Bukhali
     tags:
     - name:bukhali
 - add-words:
@@ -783,6 +898,68 @@ ops:
     tags:
     - name:mikoyan-anastas
     - name:polyansky-dmitri-s
+- check:
+    id: cal.1964-05-26.soviet-union
+    text: 'Check: vol. I, 823 records a thought that Moscow might mediate for Barzani and Nasser for Aref, not that Nasser was ready to help with Aref.'
+- check:
+    id: cal.1964-10-14.soviet-union
+    text: 'Check: Mikoyan''s ''In general, I was right'' (from Fursenko) stands on Malin''s card ([[w.prezidium-tsk-kpss-1954]], I, 869) as ''В общем правильно'', after his words on Suez and Berlin, apparently of the policy and not of himself.'
+- add-words:
+    id: cal.1963-08-01.soviet-union
+    after: end
+    words: He calls Romanov a philistine, not the root the leadership meant to lean on; Brezhnev, Ilyichev and Andropov also speak.
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 734–35'
+- names:
+    id: cal.1963-08-01.soviet-union
+    add:
+    - Romanov
+    - Brezhnev
+    - Ilyichev
+    - Andropov
+    tags:
+    - name:romanov
+    - name:brezhnev-leonid
+    - name:ilyichev
+    - name:andropov-yuriy-vladimirovich
+- add-words:
+    id: cal.1963-09-04.soviet-union
+    after: end
+    words: Khrushchev's reception of Erroll is not to be recorded, and takes place if he can manage it.
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 737'
+- add-words:
+    id: cal.1963-09-10.soviet-union-leadership
+    after: end
+    words: 'A note in the margin: no record, Suslov to lead; another, of Sept. 12, says Kosygin reported the work already under way.'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 739'
+- names:
+    id: cal.1963-09-10.soviet-union-leadership
+    add:
+    - Suslov
+    - Kosygin
+    tags:
+    - name:suslov-mikhail-a
+    - name:kosygin-aleksei
+- add-words:
+    id: cal.1963-10-21.soviet-union-leadership
+    after: end
+    words: 'On the correspondent''s telegram about an R-9 explosion: look into it, perhaps give up the R-9; the Barzani telegram is already answered.'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 761'
+- names:
+    id: cal.1963-10-21.soviet-union-leadership
+    add:
+    - Barzani
+    tags: []
+- add-words:
+    id: cal.1964-10-27.soviet-union-leadership
+    after: end
+    words: Shuisky is to be looked at for other work, perhaps as a sector head; whether the embassy in the UAR asked the library for Khrushchev's speeches is asked.
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 874–75'
+- names:
+    id: cal.1964-10-27.soviet-union-leadership
+    add:
+    - Shuisky
+    tags:
+    - name:shuisky
 - cite:
     id: cal.1963-03-09.china-leadership-5
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1130 n.5'
@@ -797,7 +974,7 @@ ops:
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1130 n.5'
 - cite:
     id: cal.1963-07-05.china
-    item: '[[w.prezidium-tsk-kpss-1954]], I, 1131 n.7; I, 1143 n.4'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1131 n.7, 1143 n.4'
 - cite:
     id: cal.1963-02-06.testing
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1132 n.1'
@@ -809,7 +986,7 @@ ops:
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1133 n.1'
 - cite:
     id: cal.1963-08-05.testing
-    item: '[[w.prezidium-tsk-kpss-1954]], I, 1133 n.2; I, 1134 n.4; I, 1144 nn.2, 4'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1133 n.2, 1134 n.4, 1144 nn.2, 4'
 - cite:
     id: cal.1962-12-20.soviet-union-culture
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1133 n.4'
@@ -888,10 +1065,14 @@ ops:
 - cite:
     id: cal.1963-10-21.soviet-union-leadership
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1151 n.3'
+- cite:
+    id: cal.1961-10-17.berlin-and-vienna
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1141 n.4, 1162 n.6'
 - edit:
     id: cal.1963-09-04.soviet-union
     base: 5e0cc530
-    gloss:
-      title: Commentary
-      text:
-      - 'Bernov (1995): the visit left Khrushchev so taken with the Yugoslav model of socialism that he pressed for its study with a view to bringing it into the Soviet Union; Andropov, skeptical of self-management socialism, did not hurry, and with Khrushchev''s fall the order lapsed ([[w.prezidium-tsk-kpss-1954]], I, 1145 n.2).'
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Bernov (1995): the visit left Khrushchev so taken with the Yugoslav model of socialism that he pressed for its study with a view to bringing it into the Soviet Union; Andropov, skeptical of self-management socialism, did not hurry, and with Khrushchev''s fall the order lapsed ([[w.prezidium-tsk-kpss-1954]], I, 1145 n.2).'
