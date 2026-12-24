@@ -4494,3 +4494,24 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 
 - cal.1966-11-30.latin-america: "$200,000" as FRUS XXXI, doc. 42 prints it; a figure in millions is likely meant; check the library's copy.
+
+## FRUS documents of Dec. 6-7, 1966 (frus-1966-12-2, Dec. 24, 2026)
+
+### Sources not reached
+
+- The records behind "To check:" on these entries are rows of the witness registry.
+- cal.1966-12-07.narcotics: Bangkok's airgram A-629 of Jan. 21, 1966, on opium in northern Thailand, not printed (Central Files, SOC 11-5 THAI).
+
+### Days, places and names to find
+
+- cal.1967-03-28.soviet-union: the days of Kohler's agreement to try, of Udall's letter to Dobrynin and of the refusal (FRUS XXXIV, doc. 158 n.4; Central Files, E-11 Water Resources).
+- cal.1966-12-07.trade-5: the day of the French action against "Frehauf" (likely Fruehauf; FRUS IX, docs. 180-182, and XII).
+- cal.1966-12-06.yugoslavia: the days of Elbrick's talks with Nikezic and Tito (Belgrade 1589 and 1623; Central Files, POL US-YUGO).
+
+## FRUS documents of Dec. 1-5, 1966 (frus-1966-12-1, Dec. 24, 2026)
+
+### Records to read
+- cal.1966-12-02.vietnam-2: Saigon telegram 11814 (FRUS IV, doc. 316), Tri on reconciliation.
+- cal.1966-12-01.china-moscow, cal.1966-12-01.defense-soviet-forces: the estimate NIE 11-3-66 (FRUS X, doc. 146).
+- cal.1966-11-29.vietnam: the attachments to FRUS IV, docs. 318 and 319 (Komer's prognosis, Bundy's paper).
+- cal.1967-05-26.space: the Johnson Library's Charles E. Johnson Files, box 16, for the post-Apollo papers.
