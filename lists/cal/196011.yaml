@@ -8227,8 +8227,16 @@ entries:
     date: '1960-11-08'
     thread: governors
     also: [elections-1960]
-    c: 'Twenty-seven governors elected: Democrats 15, Republicans 12. Each party took six or seven States from the other. Kerner (D) over Governor Stratton in Illinois; Volpe (R) in Massachusetts; Sanford (D) in North Carolina; Andersen (R) over Freeman in Minnesota. Governorships after the election: Democrats 34, Republicans 16.'
-    n: '[Wikipedia, "1960 United States gubernatorial elections"](https://en.wikipedia.org/wiki/1960_United_States_gubernatorial_elections); each race''s figures as its article gives them, with the source it cites (the table). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1960-11-08.elections-1960]]. Names: Kerner, Stratton, Sanford, Andersen, Volpe, Freeman.'
+    c: 'Twenty-seven governors elected: Democrats 15, Republicans 12.{2} Each party took six or seven States from the other. Kerner (D) over Governor Stratton in Illinois; Volpe (R) in Massachusetts; Sanford (D) in North Carolina; Andersen (R) over Freeman in Minnesota. Governorships after the election: Democrats 34, Republicans 16.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[Wikipedia, "1960 United States gubernatorial elections"](https://en.wikipedia.org/wiki/1960_United_States_gubernatorial_elections); each race''s figures as its article gives them, with the source it cites (the table). [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (the 27 races, unofficial). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1960-11-08.elections-1960]]. Names: Kerner, Stratton, Sanford, Andersen, Volpe, Freeman.'
+    src:
+      c: 0b4798b9
+      rows:
+        - 'https://en.wikipedia.org/wiki/1960_United_States_gubernatorial_elections: 2, 3'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 2'
     tags: [governors:1960-11-08, name:kerner-otto, name:volpe-john-a, name:sanford-terry, name:freeman-orville-l, name:stratton-william-g, name:andersen-elmer-l, a:place:illinois, a:place:massachusetts, a:place:north-carolina, a:place:minnesota]
     short: Kerner, Volpe, Andersen
     time_range:
@@ -8243,17 +8251,18 @@ entries:
     place: mississippi
     thread: mississippi
     also: [elections-1960, voting-rights, state-constitutions, electoral-college]
-    c: 'Mississippi.{1} The unpledged Democratic electors over the Democratic electors pledged to Kennedy, 116,248 to 108,362, 39.0 percent; Nixon 73,561, 24.7 percent.{2} The eight unpledged electors to vote for Harry Byrd.{3} The same day, Section 241-A ratified: an applicant for registration to be of "good moral character."{4}'
-    n: '[*Statistics of the Presidential and Congressional Election of November 8, 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Clerk of the House, 1961), 25. Section 241-A: *United States v. Mississippi*, [380 U.S. 128](https://tile.loc.gov/storage-services/service/ll/usrep/usrep380/usrep380128/usrep380128.pdf) (1965), n.7. [[w.white-making-of-the-president]], 350, 387 (the unpledged slate''s 116,248, the Kennedy electors second, Nixon''s third; the eight for Byrd); [[w.cq-weekly-report]], Nov. 15, 1963, 1969 (the electors'' vote in Mississippi). Check: the amendment''s vote and date (the Secretary of State''s proclamation, Nov. 23). To check: [[w.crespino-in-search-of-another]]; [[w.lawson-black-ballots]]. See [[cal.1960-11-08.elections-1960]]; [[cal.1960-12-19.elections-1960]]. Names: Kennedy, Nixon, Byrd.'
+    c: 'Mississippi.{1} The unpledged Democratic electors over the Democratic electors pledged to Kennedy, 116,248 to 108,362, 39.0 percent; Nixon 73,561, 24.7 percent.{2} The eight unpledged electors to vote for Harry Byrd.{3} The same day, Section 241-A ratified: an applicant for registration to be of "good moral character."{4} Governor Barnett had backed it to "help protect our way of life," former Governor Coleman opposed it; circuit clerks to judge who is fit. Also adopted, an amendment ending the duty to provide free public schools, so the legislature may close any school under an integration order.{5}'
+    n: '[*Statistics of the Presidential and Congressional Election of November 8, 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Clerk of the House, 1961), 25. Section 241-A: *United States v. Mississippi*, [380 U.S. 128](https://tile.loc.gov/storage-services/service/ll/usrep/usrep380/usrep380128/usrep380128.pdf) (1965), n.7. [[w.white-making-of-the-president]], 350, 387 (the unpledged slate''s 116,248, the Kennedy electors second, Nixon''s third; the eight for Byrd); [[w.cq-weekly-report]], Nov. 15, 1963, 1969 (the electors'' vote in Mississippi). [[w.cq-weekly-report]], Nov. 18, 1960, 1906. Check: the amendment''s vote and date (the Secretary of State''s proclamation, Nov. 23). To check: [[w.crespino-in-search-of-another]]; [[w.lawson-black-ballots]]. See [[cal.1960-11-08.elections-1960]]; [[cal.1960-12-19.elections-1960]]. Names: Kennedy, Nixon, Byrd, Barnett, Coleman.'
     src:
-      c: 1828c491
+      c: dd1dcdfe
       rows:
         - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1, 2, 3, 4'
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep380/usrep380128/usrep380128.pdf: 1, 2, 3, 4'
         - 'w.white-making-of-the-president 387: 2, 3'
         - 'w.white-making-of-the-president 350: 3'
         - 'w.cq-weekly-report Nov. 15, 1963, 1969: ?'
-    tags: [state:ms, name:kennedy-john-f, name:nixon-richard-m, name:byrd-harry-f, a:place:mississippi]
+        - 'w.cq-weekly-report Nov. 18, 1960, 1906: 5'
+    tags: [state:ms, name:kennedy-john-f, name:nixon-richard-m, name:byrd-harry-f, a:place:mississippi, name:barnett-ross-r, name:coleman-j-p]
     short: the unpledged electors
     time_range:
       - 1960-11-09T02:00Z
@@ -8267,14 +8276,18 @@ entries:
     place: illinois
     thread: governors
     also: [elections-1960]
-    c: 'Illinois. Kerner (D) over Stratton (R), 2,594,731 to 2,070,479, 55.5 percent;{1} Kennedy carries the State, 2,377,846 to 2,368,988, 50.0 percent, an 8,858-vote margin. Cook County. Ward (D) over State''s Attorney Adamowski (R).{2} CQ: Daley''s organization helped Kennedy squeak to his close Illinois plurality.{3}'
-    n: 'Votes: [Ill. *Official Vote*, 1960, p. 16](https://archive.org/details/officialvote1960illi/page/n17); the State''s Attorney''s race is the county''s, not in the volume. The presidential vote: the Clerk''s *Statistics*, 1960 (Elections, 1960). [[w.cohen-american-pharaoh]], 265–66 (Kennedy''s margin, 8,858 of 4,657,394; his edge in Chicago, 456,312; Ward over Adamowski by 25,000); [[w.cq-weekly-report]], Nov. 15, 1963, 1941, 1969 (the presidential vote in Illinois). To check: [[w.barnhart-kerner]]; [[w.kenney-political-passage]]; [[w.kallina-courthouse-over-white-house]]; [[w.peirce-megastates-of-america]]. See [[cal.1960-04-12.governors-il]]; [[cal.1960-11-08.elections-1960]]. Names: Kerner, Stratton, Adamowski, Kennedy, Ward.'
+    c: 'Illinois.{4} Kerner (D) over Stratton (R), 2,594,731 to 2,070,479, 55.5 percent;{5} Kennedy carries the State, 2,377,846 to 2,368,988, 50.0 percent, an 8,858-vote margin. Cook County. Ward (D) over State''s Attorney Adamowski (R).{2} CQ: Daley''s organization helped Kennedy squeak to his close Illinois plurality.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: 'Votes: [Ill. *Official Vote*, 1960, p. 16](https://archive.org/details/officialvote1960illi/page/n17); the State''s Attorney''s race is the county''s, not in the volume. The presidential vote: the Clerk''s *Statistics*, 1960 (Elections, 1960). [[w.cohen-american-pharaoh]], 265–66 (Kennedy''s margin, 8,858 of 4,657,394; his edge in Chicago, 456,312; Ward over Adamowski by 25,000); [[w.cq-weekly-report]], Nov. 15, 1963, 1941, 1969 (the presidential vote in Illinois). [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 2,569,345 to 2,059,137, 55.5 percent). To check: [[w.barnhart-kerner]]; [[w.kenney-political-passage]]; [[w.kallina-courthouse-over-white-house]]; [[w.peirce-megastates-of-america]]. See [[cal.1960-04-12.governors-il]]; [[cal.1960-11-08.elections-1960]]. Names: Kerner, Stratton, Adamowski, Kennedy, Ward.'
     src:
       c: fcbe6940
       rows:
-        - 'https://archive.org/details/officialvote1960illi/page/n17: 1, 2'
+        - 'https://archive.org/details/officialvote1960illi/page/n17: 4, 5, 2'
         - 'w.cohen-american-pharaoh 265–66: 2'
         - 'w.cq-weekly-report Nov. 15, 1963, 1941, 1969: 3'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 5'
     tags: [state:il, city:chicago, name:kerner-otto, name:stratton-william-g, name:kennedy-john-f, name:ward-daniel-p, name:adamowski-benjamin-s, a:place:illinois]
     time_range:
       - 1960-11-09T00:00Z
@@ -8288,9 +8301,14 @@ entries:
     date: '1960-11-08'
     place: michigan
     thread: state-constitutions
-    c: 'Michigan. Proposal 3, an amendment changing the way a constitutional convention is called, adopted, 1,312,215 to 959,527, 57.8 percent: the question to go to the voters in April 1961, a majority of those voting on it to carry it. Also adopted, Proposal 2, raising the sales tax limit, 1,250,264 to 1,230,001, 50.4 percent.'
-    n: 'Votes: [Wikipedia, "List of Michigan ballot proposals"](https://en.wikipedia.org/wiki/List_of_Michigan_ballot_proposals), from the *Michigan Manual* (Check the terms and the figures). To check: [[w.sturm-constitution-making-in-michigan]].'
-    tags: [state:mi, a:place:michigan]
+    c: 'Michigan.{1} Proposal 3, an amendment changing the way a constitutional convention is called, adopted, 1,312,215 to 959,527, 57.8 percent: the question to go to the voters in April 1961, a majority of those voting on it to carry it. Also adopted, Proposal 2, raising the sales tax limit, 1,250,264 to 1,230,001, 50.4 percent.{2} Governor-elect John Swainson had opposed the raise, from 3 to 4 percent, and is expected to act against it in office; legislation is needed before it takes effect.{3}'
+    n: 'Votes: [Wikipedia, "List of Michigan ballot proposals"](https://en.wikipedia.org/wiki/List_of_Michigan_ballot_proposals), from the *Michigan Manual* (Check the terms and the figures). [[w.cq-weekly-report]], Nov. 18, 1960, 1906. To check: [[w.sturm-constitution-making-in-michigan]]. Names: Swainson.'
+    src:
+      c: fd1bc8d9
+      rows:
+        - 'https://en.wikipedia.org/wiki/List_of_Michigan_ballot_proposals: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1906: 3'
+    tags: [state:mi, a:place:michigan, name:swainson-john-b]
     time_range:
       - 1960-11-09T02:00Z
       - 1960-11-09T08:00Z
@@ -8333,14 +8351,18 @@ entries:
     place: new-mexico
     thread: governors
     also: [elections-1960]
-    c: New Mexico. Mechem (R) governor over Burroughs (D), 153,765 to 151,777, 50.3 percent, a 1,988-vote margin;{1} Bolack (R) lieutenant governor, a 279-vote margin, as Kennedy carries the State.{2}
-    n: 'Votes: [Wikipedia, "1960 New Mexico gubernatorial election"](https://en.wikipedia.org/wiki/1960_New_Mexico_gubernatorial_election); [Wikipedia, "Tom Bolack"](https://en.wikipedia.org/wiki/Tom_Bolack); Check: N.M., *Canvass of Returns of General Election Held November 8, 1960*. [[w.peirce-mountain-states-of-america]], 28 (Kennedy carries the State). Check: Bolack''s count and percentage. See [[cal.1960-05-10.governors-nm]]; [[cal.1960-11-08.elections-1960]]. Names: Mechem, Burroughs, Bolack, Kennedy.'
+    c: New Mexico.{3} Mechem (R) governor over Burroughs (D), 153,765 to 151,777, 50.3 percent, a 1,988-vote margin;{4} Bolack (R) lieutenant governor, a 279-vote margin, as Kennedy carries the State.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'Votes: [Wikipedia, "1960 New Mexico gubernatorial election"](https://en.wikipedia.org/wiki/1960_New_Mexico_gubernatorial_election); [Wikipedia, "Tom Bolack"](https://en.wikipedia.org/wiki/Tom_Bolack); Check: N.M., *Canvass of Returns of General Election Held November 8, 1960*. [[w.peirce-mountain-states-of-america]], 28 (Kennedy carries the State); [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 163,506 to 151,204, 52.0 percent). Check: Bolack''s count and percentage. See [[cal.1960-05-10.governors-nm]]; [[cal.1960-11-08.elections-1960]]. Names: Mechem, Burroughs, Bolack, Kennedy.'
     src:
       c: 8570a263
       rows:
-        - 'https://en.wikipedia.org/wiki/1960_New_Mexico_gubernatorial_election: 1, 2'
-        - 'https://en.wikipedia.org/wiki/Tom_Bolack: 1, 2'
+        - 'https://en.wikipedia.org/wiki/1960_New_Mexico_gubernatorial_election: 3, 4, 2'
+        - 'https://en.wikipedia.org/wiki/Tom_Bolack: 3, 4, 2'
         - 'w.peirce-mountain-states-of-america 28: 2'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 4'
     tags: [state:nm, name:mechem-edwin-l, name:burroughs-john, name:bolack-tom, name:kennedy-john-f, a:place:new-mexico]
     time_range:
       - 1960-11-09T03:00Z
@@ -8370,9 +8392,15 @@ entries:
     place: california
     thread: state-constitutions
     also: [state-and-city-finance, conservation, elections-1960]
-    c: 'California. Proposition 1, the Water Resources Development Bond Act of 1959 (Burns–Porter), carries, 3,008,328 to 2,834,384, 51.5 percent: $1.75 billion in bonds for the State Water Project, Feather River water to the San Joaquin Valley and Southern California.'
-    n: 'Votes: [Cal. *Statement of Vote*, Nov. 8, 1960, p. 23](https://archive.org/details/stateofcaliforn195262cali/page/n348). Measure: [UC Law SF, California Ballot Propositions, 1960](https://repository.uclawsf.edu/ca_ballot_props/606/). To check: [[w.hundley-great-thirst]]; [[w.rarick-california-rising]]. Names: Burns, Porter.'
-    tags: [state:ca, name:burns-hugh-m, name:porter-carley-v, a:place:california]
+    c: 'California.{1} Proposition 1, the Water Resources Development Bond Act of 1959 (Burns–Porter), carries, 3,008,328 to 2,834,384, 51.5 percent: $1.75 billion in bonds for the State Water Project, Feather River water to the San Joaquin Valley and Southern California.{2} Governor Brown backed it, credited with bringing it to a working stage.{3}'
+    n: 'Votes: [Cal. *Statement of Vote*, Nov. 8, 1960, p. 23](https://archive.org/details/stateofcaliforn195262cali/page/n348). Measure: [UC Law SF, California Ballot Propositions, 1960](https://repository.uclawsf.edu/ca_ballot_props/606/). [[w.cq-weekly-report]], Nov. 18, 1960, 1906. To check: [[w.hundley-great-thirst]]; [[w.rarick-california-rising]]. Names: Burns, Porter, Brown.'
+    src:
+      c: 776e853d
+      rows:
+        - 'https://archive.org/details/stateofcaliforn195262cali/page/n348: 1'
+        - 'https://repository.uclawsf.edu/ca_ballot_props/606/: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1906: 3'
+    tags: [state:ca, name:burns-hugh-m, name:porter-carley-v, a:place:california, name:brown-edmund-g]
     time_range:
       - 1960-11-09T03:00Z
       - 1960-11-09T10:00Z
@@ -8386,8 +8414,14 @@ entries:
     place: california
     thread: legislatures
     also: [state-constitutions, elections-1960]
-    c: California. Proposition 15, an initiative to redraw the State Senate's forty districts, no county more than seven, twenty given to named counties, every senator elected in 1962, fails, 1,876,185 to 3,408,090, 35.5 percent. The Senate stays on the "federal plan" of 1926, Los Angeles County's six million with one senator.
-    n: 'Votes: [Cal. *Statement of Vote*, Nov. 8, 1960, p. 30](https://archive.org/details/stateofcaliforn195262cali/page/n355). Measure: [UC Law SF, California Ballot Propositions, 1960](https://repository.uclawsf.edu/ca_ballot_props/623/). To check: [[w.dixon-democratic-representation]]; [[w.hill-dancing-bear]].'
+    c: California.{1} Proposition 15, an initiative to redraw the State Senate's forty districts, no county more than seven, twenty given to named counties, every senator elected in 1962, fails, 1,876,185 to 3,408,090, 35.5 percent. The Senate stays on the "federal plan" of 1926, Los Angeles County's six million with one senator.{2} It would have given Los Angeles County seven senators and the southern part half the forty seats, against ten now.{3}
+    n: 'Votes: [Cal. *Statement of Vote*, Nov. 8, 1960, p. 30](https://archive.org/details/stateofcaliforn195262cali/page/n355). Measure: [UC Law SF, California Ballot Propositions, 1960](https://repository.uclawsf.edu/ca_ballot_props/623/). [[w.cq-weekly-report]], Nov. 18, 1960, 1906. To check: [[w.dixon-democratic-representation]]; [[w.hill-dancing-bear]].'
+    src:
+      c: c23ef412
+      rows:
+        - 'https://archive.org/details/stateofcaliforn195262cali/page/n355: 1'
+        - 'https://repository.uclawsf.edu/ca_ballot_props/623/: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1906: 3'
     tags: [state:ca, city:los-angeles, a:place:california, a:place:los-angeles]
     short: California's plan refused at the polls
     time_range:
@@ -8420,12 +8454,13 @@ entries:
     thread: governors
     also: [elections-1960]
     c: Minnesota.{1} Andersen (R) over Governor Freeman (DFL), 783,813 to 760,934, 50.6 percent.{2}
-    n: '[*Report of the State Canvassing Board, General Election, November 8, 1960*](https://www.lrl.mn.gov/docs/2023/Other/232070/1960.pdf). [[w.humphrey-education-of-a-public-1976]], 233–34 (Freeman, seeking a fourth term, beaten by about twenty-two thousand). See [[cal.1960-09-13.governors-mn]]; [[cal.1960-11-08.governors]]. Freeman to Agriculture: [[cal.1960-12-15.transition-and-staff-cabinet]]. Names: Freeman, Andersen.'
+    n: '[*Report of the State Canvassing Board, General Election, November 8, 1960*](https://www.lrl.mn.gov/docs/2023/Other/232070/1960.pdf). [[w.humphrey-education-of-a-public-1976]], 233–34 (Freeman, seeking a fourth term, beaten by about twenty-two thousand); [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 778,042 to 747,538, 51.0 percent). See [[cal.1960-09-13.governors-mn]]; [[cal.1960-11-08.governors]]. Freeman to Agriculture: [[cal.1960-12-15.transition-and-staff-cabinet]]. Names: Freeman, Andersen.'
     src:
       c: 2f733e0b
       rows:
         - 'https://www.lrl.mn.gov/docs/2023/Other/232070/1960.pdf: 1, 2'
         - 'w.humphrey-education-of-a-public-1976 233–34: 2'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 2'
     tags: [state:mn, name:andersen-elmer-l, name:freeman-orville-l, a:place:minnesota]
     time_range:
       - 1960-11-09T02:00Z
@@ -8454,8 +8489,16 @@ entries:
     place: kansas
     thread: governors
     also: [elections-1960]
-    c: Kansas. Anderson (R) over Governor Docking (D), 511,534 to 402,261, 55.4 percent.
-    n: 'Votes: Kan. Secretary of State, [*Election Statistics, 1960*, 67–68](https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=67); Steele (Prohibition) 8,727. See [[cal.1960-08-02.governors-ks]]; [[cal.1960-11-08.governors]]. Names: Anderson, George Docking.'
+    c: Kansas.{2} Anderson (R) over Governor Docking (D), 511,534 to 402,261, 55.4 percent.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Votes: Kan. Secretary of State, [*Election Statistics, 1960*, 67–68](https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=67); Steele (Prohibition) 8,727. [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 501,279 to 394,007, 56.0 percent). See [[cal.1960-08-02.governors-ks]]; [[cal.1960-11-08.governors]]. Names: Anderson, George Docking.'
+    src:
+      c: 051d9a79
+      rows:
+        - 'https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=67: 2, 3'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 3'
     tags: [state:ks, name:anderson-john-jr, name:docking-george, a:place:kansas]
     time_range:
       - 1960-11-09T02:00Z
@@ -8471,13 +8514,14 @@ entries:
     thread: governors
     also: [elections-1960]
     c: South Dakota.{1} Gubbrud (R) over Governor Herseth (D), 154,530 to 150,095, 50.7 percent.{2}
-    n: '[*Official Election Returns by Counties, General Election, November 8, 1960*](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960G.pdf); figures from [Wikipedia, "1960 South Dakota gubernatorial election"](https://en.wikipedia.org/wiki/1960_South_Dakota_gubernatorial_election) (Check: the figures). [[w.peirce-great-plains-states-of]], 182–83 (Gubbrud a governor of the 1960s; Herseth elected in 1958 for a single two-year term; the Democrats'' reverse of 1960). See [[cal.1960-11-08.governors]]. Names: Gubbrud, Herseth.'
+    n: '[*Official Election Returns by Counties, General Election, November 8, 1960*](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960G.pdf); figures from [Wikipedia, "1960 South Dakota gubernatorial election"](https://en.wikipedia.org/wiki/1960_South_Dakota_gubernatorial_election) (Check: the figures). [[w.peirce-great-plains-states-of]], 182–83 (Gubbrud a governor of the 1960s; Herseth elected in 1958 for a single two-year term; the Democrats'' reverse of 1960); [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 146,899 to 141,467, 50.9 percent). See [[cal.1960-11-08.governors]]. Names: Gubbrud, Herseth.'
     src:
       c: ca4b7ade
       rows:
         - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960G.pdf: 1, 2'
         - 'https://en.wikipedia.org/wiki/1960_South_Dakota_gubernatorial_election: 1, 2'
         - 'w.peirce-great-plains-states-of 182–83: 2'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 2'
     tags: [state:sd, name:gubbrud-archie, name:herseth-ralph, a:place:south-dakota]
     time_range:
       - 1960-11-09T03:00Z
@@ -8490,8 +8534,17 @@ entries:
     date: '1960-11-08'
     thread: state-legislatures
     also: [elections-1960]
-    c: The State legislatures. Republicans gain some 270 lower-house seats and 14 senate seats. They take the lower houses of Connecticut, Idaho, Illinois, Indiana, Michigan (tied before), Montana, Ohio, Wisconsin and Wyoming, and the senates of Idaho, Ohio and South Dakota; Democrats the senates of Indiana and Utah; Pennsylvania's senate tied. At the 1961 sessions Democrats control 27 legislatures, Republicans 14, eight divided or tied (30, 7 and 12 before); Nebraska's nonpartisan.
-    n: '[[w.klarner-state-partisan-balance-data]]: the sessions of 1960 and 1961 (Check against the Council of State Governments'' *Book of the States*, 1960–61 and 1962–63). See [[cal.1960-11-08.elections-1960]].'
+    c: 'The State legislatures. Republicans gain some 270 lower-house seats and 14 senate seats. They take the lower houses of Connecticut, Idaho, Illinois, Indiana, Michigan (tied before), Montana, Ohio, Wisconsin and Wyoming, and the senates of Idaho, Ohio and South Dakota; Democrats the senates of Indiana and Utah;{2} Pennsylvania''s senate tied.{3} At the 1961 sessions Democrats control 27 legislatures, Republicans 14, eight divided or tied (30, 7 and 12 before); Nebraska''s nonpartisan.{4} By CQ''s count the Democratic lieutenant governor breaks Pennsylvania''s senate tie; Rhode Island seats wait on absentee ballots and six Washington house races are in doubt, Democratic control assured in each; New Jersey and Virginia elect in 1961.{5} Of CQ''s 14 all-Republican States, Illinois, Michigan, North Dakota and Wisconsin elect Democratic governors and Ohio and Wyoming keep theirs; Arizona, Massachusetts, New Mexico and Utah, all-Democratic, elect Republican governors. CQ''s count: Republicans hold both houses in 14 States (seven before); Democrats all of 23 newly chosen legislatures, 28 in all (30 before); split in Connecticut, Indiana, Montana and Nevada, as in Hawaii and New Jersey. Seats, partial returns: Senates, Republicans 616 from 604, Democrats 1,179; Houses, Democrats 3,491 from 3,745, Republicans 2,233 from 1,942.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.klarner-state-partisan-balance-data]]: the sessions of 1960 and 1961 (Check against the Council of State Governments'' *Book of the States*, 1960–61 and 1962–63). [[w.cq-weekly-report]], Nov. 18, 1960, 1884. [[w.cq-weekly-report]], Nov. 18, 1960, 1906. Check: CQ and Klarner differ on the count of Democratic legislatures and on Pennsylvania''s senate (tied, or Democratic); CQ counts Minnesota with Nebraska as nonpartisan. See [[cal.1960-11-08.elections-1960]].'
+    src:
+      c: 809ba1e5
+      rows:
+        - 'w.cq-weekly-report Nov. 18, 1960, 1884: 3, 5'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1906: 6'
     tags: [legislatures:1961, state:pa, state:sd, state:ct, state:wi, state:il, state:mi, state:ne, state:in, state:mt, state:wy, state:id, state:oh, state:ut, a:place:connecticut, a:place:idaho, a:place:illinois, a:place:indiana, a:place:michigan, a:place:montana, a:place:ohio, a:place:wisconsin, a:place:wyoming, a:place:south-dakota, a:place:utah, a:place:pennsylvania, a:place:nebraska]
     short: the Republicans' gains
     time_range:
@@ -8506,8 +8559,13 @@ entries:
     place: massachusetts
     thread: governors
     also: [elections-1960]
-    c: Massachusetts. Volpe (R), once Eisenhower's Federal Highway Administrator, governor over Ward (D), 1,269,295 to 1,130,810, 52.5 percent, while Kennedy carries the State.
-    n: '[Mass. *Election Statistics*, 1960 (P.D. 43), p. 5](https://archive.org/details/electionstatisti19591960mass/page/n72). See [[cal.1960-09-13.governors-ma]]; [[cal.1960-11-08.governors]]. Names: Volpe, Ward, Kennedy, Eisenhower.'
+    c: Massachusetts. Volpe (R), once Eisenhower's Federal Highway Administrator, governor over Ward (D), 1,269,295 to 1,130,810, 52.5 percent, while Kennedy carries the State.{1}
+    n: '[Mass. *Election Statistics*, 1960 (P.D. 43), p. 5](https://archive.org/details/electionstatisti19591960mass/page/n72). [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 1,268,439 to 1,130,328, 52.9 percent). See [[cal.1960-09-13.governors-ma]]; [[cal.1960-11-08.governors]]. Names: Volpe, Ward, Kennedy, Eisenhower.'
+    src:
+      c: 235a0a5e
+      rows:
+        - 'https://archive.org/details/electionstatisti19591960mass/page/n72: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 1'
     tags: [state:ma, name:volpe-john-a, name:ward-joseph-d, name:kennedy-john-f, name:eisenhower-dwight-d, a:place:massachusetts]
     time_range:
       - 1960-11-09T01:00Z
@@ -8522,8 +8580,13 @@ entries:
     place: rhode-island
     thread: governors
     also: [elections-1960]
-    c: Rhode Island. Notte (D) over Del Sesto (R), the governor, 227,318 to 174,044, 56.6 percent.
-    n: '[R.I. Board of Elections, *Official Count*, 1960, p. 30](https://elections.ri.gov/sites/g/files/xkgbur756/files/publications/Election_Publications/Countbooks/1960-Count-Book.pdf#page=30). See [[cal.1960-09-28.governors-ri]]; [[cal.1960-11-08.governors]]. Names: Notte, Del Sesto.'
+    c: Rhode Island. Notte (D) over Del Sesto (R), the governor, 227,318 to 174,044, 56.6 percent.{1}
+    n: '[R.I. Board of Elections, *Official Count*, 1960, p. 30](https://elections.ri.gov/sites/g/files/xkgbur756/files/publications/Election_Publications/Countbooks/1960-Count-Book.pdf#page=30). [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 221,329 to 167,450, 56.9 percent). See [[cal.1960-09-28.governors-ri]]; [[cal.1960-11-08.governors]]. Names: Notte, Del Sesto.'
+    src:
+      c: '19667212'
+      rows:
+        - 'https://elections.ri.gov/sites/g/files/xkgbur756/files/publications/Election_Publications/Countbooks/1960-Count-Book.pdf#page=30: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 1'
     tags: [state:ri, name:notte-john-a-jr, name:del-sesto-christopher, a:place:rhode-island]
     time_range:
       - 1960-11-09T01:00Z
@@ -8537,15 +8600,16 @@ entries:
     place: maine
     thread: governors
     also: [elections-1960]
-    c: Maine, a special election for the two years left of Clauson's term. Reed (R), president of the Maine Senate, governor since Clauson's death, Dec. 30, 1959, over Coffin (D), U.S. Representative, 219,768 to 197,447, 52.7 percent.
-    n: '[Maine, "1960 General Election: Governor"](https://digitalmaine.com/tabulations_for_elections_1960s/8); [Wikipedia, "1960 Maine gubernatorial special election"](https://en.wikipedia.org/wiki/1960_Maine_gubernatorial_special_election). [[w.cq-weekly-report]], Jan. 1, 1960, 36. [[w.cq-weekly-report]], Jan. 8, 1960, 48 (the Nov. 8 election for the two years left of Clauson''s term). To check: [[w.palmer-maine-politics-and-government]]; [[w.peirce-new-england-states]]. See [[cal.1960-11-08.governors]]. Names: Clauson, Reed, Coffin.'
+    c: Maine, a special election for the two years left of Clauson's term. Reed (R), president of the Maine Senate, governor since Clauson's death, Dec. 30, 1959, over Coffin (D), U.S. Representative, 219,768 to 197,447, 52.7 percent.{1}
+    n: '[Maine, "1960 General Election: Governor"](https://digitalmaine.com/tabulations_for_elections_1960s/8); [Wikipedia, "1960 Maine gubernatorial special election"](https://en.wikipedia.org/wiki/1960_Maine_gubernatorial_special_election). [[w.cq-weekly-report]], Jan. 1, 1960, 36. [[w.cq-weekly-report]], Jan. 8, 1960, 48 (the Nov. 8 election for the two years left of Clauson''s term). [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 219,801 to 197,090, 52.7 percent). To check: [[w.palmer-maine-politics-and-government]]; [[w.peirce-new-england-states]]. See [[cal.1960-11-08.governors]]. Names: Clauson, Reed, Coffin.'
     src:
       c: 6f7705e6
       rows:
-        - 'https://digitalmaine.com/tabulations_for_elections_1960s/8: all'
-        - 'https://en.wikipedia.org/wiki/1960_Maine_gubernatorial_special_election: all'
-        - 'w.cq-weekly-report Jan. 1, 1960, 36: all'
+        - 'https://digitalmaine.com/tabulations_for_elections_1960s/8: 1'
+        - 'https://en.wikipedia.org/wiki/1960_Maine_gubernatorial_special_election: 1'
+        - 'w.cq-weekly-report Jan. 1, 1960, 36: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 48: date'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 1'
     tags: [state:me, name:reed-john-h, name:coffin-frank-m, name:clauson-clinton-a, a:place:maine]
   - id: cal.1960-11-08.elections-1960-2
     when: Nov. 8
@@ -8708,12 +8772,13 @@ entries:
     thread: governors
     also: [elections-1960]
     c: Montana.{1} Nutter (R) governor over Paul Cannon (D), 154,230 to 125,651, 55.1 percent.{2}
-    n: 'Votes: [*Official Montana General Election Returns, November 8, 1960*](https://archive.org/stream/officialmontanag1960montrich#page/n1/mode/2up), as the series'' returns of the governors give it; Check: the page. [[w.peirce-mountain-states-of-america]], 116 (Nutter elected). See [[cal.1960-06-07.governors-mt]]. Names: Nutter, Paul Cannon.'
+    n: 'Votes: [*Official Montana General Election Returns, November 8, 1960*](https://archive.org/stream/officialmontanag1960montrich#page/n1/mode/2up), as the series'' returns of the governors give it; Check: the page. [[w.peirce-mountain-states-of-america]], 116 (Nutter elected); [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 154,122 to 125,438, 55.1 percent). See [[cal.1960-06-07.governors-mt]]. Names: Nutter, Paul Cannon.'
     src:
       c: d54653d9
       rows:
         - 'https://archive.org/stream/officialmontanag1960montrich#page/n1/mode/2up: 1, 2'
         - 'w.peirce-mountain-states-of-america 116: 2'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 2'
     tags: [state:mt, name:nutter-donald-g, name:cannon-paul, a:place:montana]
     time_range:
       - 1960-11-09T03:00Z
@@ -8742,14 +8807,18 @@ entries:
     date: '1960-11-08'
     place: minnesota
     thread: elections-1960
-    c: Minnesota.{1} Humphrey (DFL) re-elected to the Senate over Peterson (R), 884,168 to 648,586, 57.5 percent. For the State's electors, Kennedy (D) over Nixon (R), 779,933 to 757,915, 50.6 percent, a 22,018-vote margin.{2}
-    n: 'Returns: [Clerk of the House, *Statistics of the Presidential and Congressional Election of 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf), 24. [[w.humphrey-education-of-a-public-1976]], 233–34 (Humphrey re-elected, by his figure a plurality of 240,000; Kennedy carries the State by twenty-two thousand); [[w.cq-weekly-report]], Nov. 15, 1963, 1969 (the presidential vote in Minnesota). Check: CQ prints Kennedy''s Minnesota vote 779,993 on 1969, its plurality 22,018 agreeing with 779,933. See [[cal.1960-10.elections-1960-14]]; [[cal.1960-11-08.elections-1960]]. Names: Humphrey, Peterson, Kennedy, Nixon.'
+    c: Minnesota.{1} Humphrey (DFL) re-elected to the Senate over Peterson (R), 884,168 to 648,586, 57.5 percent.{3} For the State's electors, Kennedy (D) over Nixon (R), 779,933 to 757,915, 50.6 percent, a 22,018-vote margin.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: 'Returns: [Clerk of the House, *Statistics of the Presidential and Congressional Election of 1960*](https://clerk.house.gov/member_info/electionInfo/1960election.pdf), 24. [[w.humphrey-education-of-a-public-1976]], 233–34 (Humphrey re-elected, by his figure a plurality of 240,000; Kennedy carries the State by twenty-two thousand); [[w.cq-weekly-report]], Nov. 15, 1963, 1969 (the presidential vote in Minnesota). [[w.cq-weekly-report]], Nov. 18, 1960, 1899 (winner and loser; its unofficial count 873,265 to 643,714, 55.5 percent). Check: CQ prints Kennedy''s Minnesota vote 779,993 on 1969, its plurality 22,018 agreeing with 779,933. See [[cal.1960-10.elections-1960-14]]; [[cal.1960-11-08.elections-1960]]. Names: Humphrey, Peterson, Kennedy, Nixon.'
     src:
       c: 7ce67cff
       rows:
-        - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1, 2'
-        - 'w.humphrey-education-of-a-public-1976 233–34: 2'
+        - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1, 3, 4'
+        - 'w.humphrey-education-of-a-public-1976 233–34: 3, 4'
         - 'w.cq-weekly-report Nov. 15, 1963, 1969: ?'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1899: 3'
     tags: [state:mn, name:humphrey-hubert-h, name:peterson-p-kenneth, name:kennedy-john-f, name:nixon-richard-m, a:place:minnesota]
     time_range:
       - 1960-11-09T02:00Z
@@ -9567,15 +9636,48 @@ entries:
     thread: elections-1960
     c: 'CQ: in the final days the candidates bring forth no new major issues, but keep to peace, experience and the economy.'
     n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1875. Check: the days.'
+  - id: cal.1960-11-08.legislatures
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: legislatures
+    also: [elections-1960]
+    c: 'CQ: the elections change party control little where the largest redistricting fights are due. Republicans keep New York, Democrats strengthen in California. Illinois Republicans lose the governorship but take the whole legislature; Massachusetts Democrats keep the legislature and lose the governorship; in Ohio Republicans take both houses under a Democratic governor; in Pennsylvania Democrats take both houses.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1885. Check: Pennsylvania''s senate tied 25 to 25, the Democratic lieutenant governor''s vote deciding (Chart II, 1884). See [[cal.1960-11-08.legislatures-us]].'
+    tags: [state:ny, state:ca, state:il, state:ma, state:oh, state:pa, ok:fields-place]
+  - id: cal.1960-11-08.state-constitutions
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: state-constitutions
+    also: [state-and-city-finance, elections-1960]
+    c: 'State referenda: bond issues of some $3 billion approved, the largest California''s $1.75 billion for water; at least eleven States (Idaho, Kansas, Maine, Minnesota, Missouri, Nebraska, New Hampshire, New Mexico, Oregon, South Carolina, Utah) authorize some provision for the continuity of State government after enemy attack.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1906. See [[cal.1960-11-08.state-constitutions-mo]]; [[cal.1960-11-08.state-constitutions-ca]].'
+    tags: [state:ca, state:id, state:ks, state:me, state:mn, state:mo, state:ne, state:nh, state:nm, state:or, state:sc, state:ut]
+  - id: cal.1960-11-08.state-constitutions-2
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: state-constitutions
+    also: [voting-rights, elections-1960]
+    c: Idaho's voters refuse to lower the voting age from 21 to 19; Washington's refuse to let aliens own land.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1906.'
+    tags: [state:id, state:wa, ok:fields-place]
+  - id: cal.1960-11-08.desegregation-schools
+    when: Nov. 8
+    date: '1960-11-08'
+    place: arkansas
+    thread: desegregation-schools
+    also: [state-constitutions, elections-1960]
+    c: Arkansas voters reject an amendment Governor Faubus endorsed, to let school districts vote to close schools and pay tuition grants from school money, easing opposition to integration orders; Faubus is returned by a large margin.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1906. Names: Faubus.'
+    tags: [name:faubus-orval-e, state:ar]
   - id: cal.1960-11-09.transition-and-staff
     when: Nov. 9–10
     date: '1960-11-09'
     place: hyannis-port
     thread: transition-and-staff
-    c: 'The President-elect''s first appointments, from Hyannis Port: Allen Dulles kept at the CIA and Hoover at the FBI;{1} Salinger press secretary, Sorensen counsel, O''Donnell appointments secretary.{2} Clifford to deal with the White House for him, Persons for Eisenhower.{3} Clifford''s memorandum on the transition delivered.{4}'
-    n: 'Clifford''s memorandum, Nov. 9 (JFK Library, Clifford Papers; Check). [[w.branch-parting-the-waters]], 379 (Dulles and Hoover kept, announced the morning after a family dinner of Nov. 9); [[w.clifford-counsel-to-the-president-2]], 326–27, 330–32 (the memorandum, thirty-one pages, sent to Hyannis Port Nov. 9; Kennedy''s call of Nov. 10: Clifford for the White House, Sorensen counsel, Dulles and Hoover kept, announced together); [[w.sorensen-kennedy]], 229–30; [[w.white-making-of-the-president]], 349 n.2 (Hoover and Dulles announced the next day); [[w.wofford-of-kennedys-and-kings]], 67 (Dulles to stay at the CIA and Hoover for his thirty-seventh year at the FBI, in "his first press statement as President-elect"; not the day or the other appointments); [[w.schlesinger-robert-kennedy-and-his]], 254 (Kennedy announced "immediately after the election" that he would keep Hoover on, along with Dulles of the CIA; not the day, the place or the other appointments); [[w.sorensen-counselor]], 198–99 (a day or two after the election, Kennedy begins the first staff meeting at Hyannis Port by saying he wants Sorensen for the post of principal adviser on domestic policy, and announces it that afternoon to the press: "He will begin work immediately to assist me in preparing for a new administration, having worked with me on policy matters during the past eight years"; Clifford''s and Neustadt''s reports; not the other posts or the day); [[w.salinger-with-kennedy]], 51 (Kennedy to Salinger, on the walk to the staff meeting at his father''s house the next morning: "I want you to stay on as my Press Secretary"; Hatcher his second; Clifford waiting at Ambassador Kennedy''s with copies of a thick handbook for the transition; not the other appointments); [[w.jackson-allen-welsh-dulles-vol-1]], 106 (Dulles to remain); [[w.cq-weekly-report]], Nov. 15, 1963, 1942. Check: which appointments Nov. 9, which Nov. 10; Schlesinger has Clifford''s memorandum delivered and Clifford named the day after the election, Hoover and Dulles kept in the next morning''s papers after a dinner of Nov. 9, and O''Donnell a Special Assistant. Neustadt''s memoranda of Sept. 15 and Oct. 30 on organizing the transition: [[w.preparing-to-be-president]]. [[w.schlesinger-thousand-days-1965]], 124–25, 127 (Clifford''s memorandum; Clifford named; Hoover and Dulles; Sorensen and Salinger); [[w.cq-weekly-report]], Nov. 11, 1960, 1876. Check: Jackson (vol. 1, 106) dates the announcement that Dulles will remain Nov. 10. To check: [[w.brauer-presidential-transitions]]; [[w.parmet-jfk]]; [[w.grose-gentleman-spy]]; [[w.gage-g-man]]. Names: Kennedy, Salinger, Sorensen, O''Donnell, Dulles, Hoover, Clifford, Persons, Eisenhower. Check: Clifford, 330–32, has his assignment, Sorensen''s and the keeping of Dulles and Hoover settled in Kennedy''s call "just before noon" on Thursday, Nov. 10.'
+    c: 'The President-elect''s first appointments, from Hyannis Port: Allen Dulles kept at the CIA and Hoover at the FBI;{1} Salinger press secretary, Sorensen counsel, O''Donnell appointments secretary.{2} Clifford to deal with the White House for him, Persons for Eisenhower.{3} Clifford''s memorandum on the transition delivered.{4} Announced Nov. 10: O''Donnell to be special assistant to the President, Hatcher associate press secretary.{5}'
+    n: 'Clifford''s memorandum, Nov. 9 (JFK Library, Clifford Papers; Check). [[w.branch-parting-the-waters]], 379 (Dulles and Hoover kept, announced the morning after a family dinner of Nov. 9); [[w.clifford-counsel-to-the-president-2]], 326–27, 330–32 (the memorandum, thirty-one pages, sent to Hyannis Port Nov. 9; Kennedy''s call of Nov. 10: Clifford for the White House, Sorensen counsel, Dulles and Hoover kept, announced together); [[w.sorensen-kennedy]], 229–30; [[w.white-making-of-the-president]], 349 n.2 (Hoover and Dulles announced the next day); [[w.wofford-of-kennedys-and-kings]], 67 (Dulles to stay at the CIA and Hoover for his thirty-seventh year at the FBI, in "his first press statement as President-elect"; not the day or the other appointments); [[w.schlesinger-robert-kennedy-and-his]], 254 (Kennedy announced "immediately after the election" that he would keep Hoover on, along with Dulles of the CIA; not the day, the place or the other appointments); [[w.sorensen-counselor]], 198–99 (a day or two after the election, Kennedy begins the first staff meeting at Hyannis Port by saying he wants Sorensen for the post of principal adviser on domestic policy, and announces it that afternoon to the press: "He will begin work immediately to assist me in preparing for a new administration, having worked with me on policy matters during the past eight years"; Clifford''s and Neustadt''s reports; not the other posts or the day); [[w.salinger-with-kennedy]], 51 (Kennedy to Salinger, on the walk to the staff meeting at his father''s house the next morning: "I want you to stay on as my Press Secretary"; Hatcher his second; Clifford waiting at Ambassador Kennedy''s with copies of a thick handbook for the transition; not the other appointments); [[w.jackson-allen-welsh-dulles-vol-1]], 106 (Dulles to remain); [[w.cq-weekly-report]], Nov. 15, 1963, 1942. [[w.cq-weekly-report]], Nov. 18, 1960, 1902, 1909. Check: which appointments Nov. 9, which Nov. 10; Schlesinger has Clifford''s memorandum delivered and Clifford named the day after the election, Hoover and Dulles kept in the next morning''s papers after a dinner of Nov. 9, and O''Donnell a Special Assistant. Neustadt''s memoranda of Sept. 15 and Oct. 30 on organizing the transition: [[w.preparing-to-be-president]]. [[w.schlesinger-thousand-days-1965]], 124–25, 127 (Clifford''s memorandum; Clifford named; Hoover and Dulles; Sorensen and Salinger); [[w.cq-weekly-report]], Nov. 11, 1960, 1876. Check: Jackson (vol. 1, 106) dates the announcement that Dulles will remain Nov. 10. Check: CQ and Kennedy''s announcement name O''Donnell special assistant; CQ, 1902, has Hatcher assistant press secretary. To check: [[w.brauer-presidential-transitions]]; [[w.parmet-jfk]]; [[w.grose-gentleman-spy]]; [[w.gage-g-man]]. Names: Kennedy, Salinger, Sorensen, O''Donnell, Dulles, Hoover, Clifford, Persons, Eisenhower, Hatcher. Check: Clifford, 330–32, has his assignment, Sorensen''s and the keeping of Dulles and Hoover settled in Kennedy''s call "just before noon" on Thursday, Nov. 10.'
     src:
-      c: 503edb7e
+      c: f185bc9b
       rows:
         - 'w.schlesinger-thousand-days-1965 124: 3, 4'
         - 'w.schlesinger-thousand-days-1965 125: 1, 3'
@@ -9592,7 +9694,8 @@ entries:
         - 'w.jackson-allen-welsh-dulles-vol-1 106: ?'
         - 'w.cq-weekly-report Nov. 15, 1963, 1942: 2'
         - 'w.cq-weekly-report Nov. 11, 1960, 1876: date'
-    tags: [name:kennedy-john-f, name:dulles-allen-w, name:hoover-j-edgar, name:salinger-pierre, name:sorensen-theodore-c, name:odonnell-kenneth-p, name:clifford-clark, name:persons-wilton-b, name:eisenhower-dwight-d, a:place:hyannis-port]
+        - 'w.cq-weekly-report Nov. 18, 1960, 1902, 1909: 1, 5'
+    tags: [name:kennedy-john-f, name:dulles-allen-w, name:hoover-j-edgar, name:salinger-pierre, name:sorensen-theodore-c, name:odonnell-kenneth-p, name:clifford-clark, name:persons-wilton-b, name:eisenhower-dwight-d, a:place:hyannis-port, name:hatcher-andrew-t]
     short: the first appointments
   - id: cal.1960-11-09.soviet-union
     when: Nov. 9–10
@@ -9600,15 +9703,16 @@ entries:
     place: moscow
     thread: soviet-union
     also: [berlin-and-vienna]
-    c: 'Khrushchev congratulates the President-elect: relations to go back to the line of Roosevelt''s time; ready to go on with disarmament and to settle the German question by a peace treaty.{1} Kennedy''s reply, Nov. 10, two sentences of thanks.{2}'
-    n: 'FRUS 1961–63, VI, docs. [1](https://history.state.gov/historicaldocuments/frus1961-63v06/d1), [2](https://history.state.gov/historicaldocuments/frus1961-63v06/d2). [[w.sorensen-kennedy]], 231 (Kennedy''s reply); [[w.white-making-of-the-president]], 349 (at dinner that night Kennedy and the Bradlees discuss "quite warily and seriously the first note of congratulations from Mr. Khrushchev"; not its terms or Kennedy''s reply); [[w.cq-weekly-report]], Nov. 11, 1960, 1876. Made public: [[w.white-making-of-the-president]], 349 (1961). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.taubman-khrushchev]]. Names: Khrushchev, Kennedy.'
+    c: 'Khrushchev congratulates the President-elect: relations to go back to the line of Roosevelt''s time; ready to go on with disarmament and to settle the German question by a peace treaty.{1} Kennedy''s reply, Nov. 10, two sentences of thanks.{2} The reply: a just and lasting peace remains a fundamental goal of the nation and a major task of its President.{3}'
+    n: 'FRUS 1961–63, VI, docs. [1](https://history.state.gov/historicaldocuments/frus1961-63v06/d1), [2](https://history.state.gov/historicaldocuments/frus1961-63v06/d2). [[w.sorensen-kennedy]], 231 (Kennedy''s reply); [[w.white-making-of-the-president]], 349 (at dinner that night Kennedy and the Bradlees discuss "quite warily and seriously the first note of congratulations from Mr. Khrushchev"; not its terms or Kennedy''s reply); [[w.cq-weekly-report]], Nov. 11, 1960, 1876. [[w.cq-weekly-report]], Nov. 18, 1960, 1909. Made public: [[w.white-making-of-the-president]], 349 (1961). To check: [[w.beschloss-crisis-years]]; [[w.fursenko-khrushchevs-cold-war]]; [[w.taubman-khrushchev]]. Names: Khrushchev, Kennedy.'
     src:
-      c: 2a2f16d9
+      c: 9135b456
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d1: 1, 2'
         - 'w.sorensen-kennedy 231: 2'
         - 'w.white-making-of-the-president 349: ?'
         - 'w.cq-weekly-report Nov. 11, 1960, 1876: date'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1909: 3'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1960-11-09.elections-1960
     when: Nov. 9
@@ -9715,16 +9819,17 @@ entries:
     date: '1960-11-09'
     thread: goldwater
     also: [republican-party, conservative-movement]
-    c: 'Goldwater''s statement on the election: those who hold the traditional American philosophy of government, "clearly identified with the conservative cause, might very well decide the nation would benefit from a realignment of the parties and a more frank disclosure of the philosophy of each group."{1}'
-    n: '[[w.gifford-center-cannot-hold]], 197; [[w.goldberg-barry-goldwater]], 147 (the election a replay of 1940, 1944 and 1948, the voters "offered ... insufficient choices with a ''me-too'' candidate"). Check: Goldberg, 147, has Goldwater to reporters (the [*New York Times*, Nov. 10, 1960](https://timesmachine.nytimes.com/timesmachine/1960/11/10/issue.html), at 38): "I want to figure in 1964, not necessarily as the top candidate. But I don''t want Rockefeller in that spot.". To check: "Post-Election Statement by Barry Goldwater," Nov. 9, 1960, Barry Goldwater Papers, Speeches, vol. II, Arizona Historical Foundation (cited by [[w.gifford-center-cannot-hold]], 197 n.1). Names: Goldwater.'
+    c: 'Goldwater''s statement on the election: those who hold the traditional American philosophy of government, "clearly identified with the conservative cause, might very well decide the nation would benefit from a realignment of the parties and a more frank disclosure of the philosophy of each group."{1} The voters were offered "insufficient choice with a me-too candidate"; more conservatives nominated, the Republicans would win. He was the focus of conservative ambitions at the July convention. He wants to figure in 1964, not necessarily as the top candidate, but will not have Rockefeller there.{2}'
+    n: '[[w.gifford-center-cannot-hold]], 197; [[w.goldberg-barry-goldwater]], 147 (the election a replay of 1940, 1944 and 1948, the voters "offered ... insufficient choices with a ''me-too'' candidate"); [[w.cq-weekly-report]], Nov. 18, 1960, 1903. Check: Goldberg, 147, has Goldwater to reporters (the [*New York Times*, Nov. 10, 1960](https://timesmachine.nytimes.com/timesmachine/1960/11/10/issue.html), at 38): "I want to figure in 1964, not necessarily as the top candidate. But I don''t want Rockefeller in that spot.". To check: "Post-Election Statement by Barry Goldwater," Nov. 9, 1960, Barry Goldwater Papers, Speeches, vol. II, Arizona Historical Foundation (cited by [[w.gifford-center-cannot-hold]], 197 n.1). Names: Goldwater, Rockefeller.'
     src:
-      c: 050901f6
+      c: 481d692e
       rows:
         - 'w.gifford-center-cannot-hold 197: 1'
         - 'via w.gifford-center-cannot-hold 197 n.1: 1'
         - 'w.goldberg-barry-goldwater 147: 1'
         - 'via w.goldberg-barry-goldwater 147 n.168: 1'
-    tags: [name:goldwater-barry-m]
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903: 2'
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson]
     short: the statement on the election
     time_range:
       - 1960-11-09T14:00Z
@@ -9737,13 +9842,14 @@ entries:
     date: '1960-11-09'
     thread: republican-party
     also: [elections-1960]
-    c: 'Thruston Morton, the Republican national chairman, the day after the election: the party took the Negro vote too much for granted.'
-    n: '[[w.branch-parting-the-waters]], 375. To check: The Crisis, Jan. 1961, 7 ("Why Nixon Lost the Negro Vote"; the note''s "Ibid., p. 7") (cited by [[w.branch-parting-the-waters]], 375 n.1). Names: Thruston Morton.'
+    c: 'Thruston Morton, the Republican national chairman, the day after the election: the party took the Negro vote too much for granted.{1} The religious issue a large factor, "on balance" against the Republicans.{2}'
+    n: '[[w.branch-parting-the-waters]], 375; [[w.cq-weekly-report]], Nov. 18, 1960, 1903. To check: The Crisis, Jan. 1961, 7 ("Why Nixon Lost the Negro Vote"; the note''s "Ibid., p. 7") (cited by [[w.branch-parting-the-waters]], 375 n.1). Names: Thruston Morton.'
     src:
-      c: 0c21815f
+      c: 6bcd42dc
       rows:
-        - 'w.branch-parting-the-waters 375: all'
-        - 'via w.branch-parting-the-waters 375 n.1: all'
+        - 'w.branch-parting-the-waters 375: 1'
+        - 'via w.branch-parting-the-waters 375 n.1: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903: 1, 2'
     tags: [name:morton-thruston-b]
     time_range:
       - 1960-11-09T14:00Z
@@ -11081,19 +11187,44 @@ entries:
     c: 'Eisenhower''s second telegram: ready to meet Kennedy at a mutually convenient time on continuity and an orderly transfer, and urging that Kennedy consult Herter on foreign-policy work needing continuity.'
     n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1876. Names: Eisenhower, Kennedy, Herter. The order: after [[cal.1960-11-09.transition-and-staff-5]], "Later in the day" ([[w.cq-weekly-report]], Nov. 11, 1960, 1876).'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:herter-christian-a]
+  - id: cal.1960-11-09.republican-party-3
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: republican-party
+    also: [elections-1960]
+    c: 'Rockefeller: "deeply disappointed" by Nixon''s defeat.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Rockefeller, Nixon.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m]
+  - id: cal.1960-11-09.elections-1960-15
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: elections-1960
+    also: [elections-1960-debates]
+    c: 'Robert Kennedy, his brother''s campaign manager: Rockefeller would have been harder to beat than Nixon; the television debates were an important part of the campaign, which Kennedy could not have won without.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Robert Kennedy, Rockefeller, Nixon, Kennedy.'
+    tags: [name:kennedy-robert-f, name:rockefeller-nelson, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11-09.congress
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: congress
+    also: [elections-1960]
+    c: Maurine Neuberger (D, Ore.), elected to a short and a six-year term, goes on the Senate payroll; her seniority runs from this day, as Edward Long's (D, Mo., appointed Sept. 23, elected Nov. 8) from that, ahead of the five new Senators whose terms begin Jan. 3; neither is a Senator until sworn in open session.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1906. Names: Neuberger, Long.'
+    tags: [name:neuberger-maurine-b, name:long-edward-v, state:or, state:mo]
   - id: cal.1960-11-10.elections-1960
     when: Nov. 10–11
     date: '1960-11-10'
     thread: elections-1960
     also: [republican-party]
-    c: 'Thruston Morton, the Republican chairman, meets on the charges of fraud coming in and wires the party''s leaders in eleven States to judge whether recounts are practical. Their answers mostly discouraging. Hall, Nixon''s campaign chairman: too late to do anything.{1} The Republican National Committee announces Nov. 10 that Morton has asked State and county chairmen to look into alleged irregularities; a spokesman: many complaints of fraud, payment of money and more, mostly from Texas, North and South Carolina, Illinois, Michigan and New Jersey.{2}'
-    n: '[[w.kallina-kennedy-v-nixon]], 184; [[w.cq-weekly-report]], Nov. 11, 1960, 1848. To check: [[w.kallina-courthouse-over-white-house]], 96–144; Republican National Committee announcement, Nov. 10 (cited by [[w.cq-weekly-report]], Nov. 11, 1960, 1848). Names: Thruston Morton, Nixon.'
+    c: 'Thruston Morton, the Republican chairman, meets on the charges of fraud coming in and wires the party''s leaders in eleven States to judge whether recounts are practical. Their answers mostly discouraging. Hall, Nixon''s campaign chairman: too late to do anything.{1} The Republican National Committee announces Nov. 10 that Morton has asked State and county chairmen to look into alleged irregularities; a spokesman: many complaints of fraud, payment of money and more, mostly from Texas, North and South Carolina, Illinois, Michigan and New Jersey.{2} The eleven: Delaware, Illinois, Michigan, Minnesota, Missouri, Nevada, New Mexico, New Jersey, Pennsylvania, South Carolina and Texas; the committee "flooded" with complaints. Morton does not think the investigations will change the result.{3}'
+    n: '[[w.kallina-kennedy-v-nixon]], 184; [[w.cq-weekly-report]], Nov. 11, 1960, 1848. [[w.cq-weekly-report]], Nov. 18, 1960, 1903–1904. To check: [[w.kallina-courthouse-over-white-house]], 96–144; Republican National Committee announcement, Nov. 10 (cited by [[w.cq-weekly-report]], Nov. 11, 1960, 1848). Names: Thruston Morton, Nixon.'
     src:
-      c: 8120038b
+      c: db5dc70c
       rows:
         - 'w.kallina-kennedy-v-nixon 184: 1'
         - 'w.cq-weekly-report Nov. 11, 1960, 1848: 2'
-    tags: [name:morton-thruston-b, name:nixon-richard-m]
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903–1904: 3'
+    tags: [name:morton-thruston-b, name:nixon-richard-m, state:de, state:il, state:mi, state:mn, state:mo, state:nv, state:nm, state:nj, state:pa, state:sc, state:tx]
     short: the fraud charges
   - id: cal.1960-11-10.europe-and-the-alliance-france
     when: Nov. 10
@@ -12142,8 +12273,13 @@ entries:
     date: '1960-11-10'
     thread: congress
     also: [transition-and-staff]
-    c: Kennedy says he plans to resign his Senate seat during December.
-    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1873. Names: Kennedy.'
+    c: Kennedy says he plans to resign his Senate seat during December.{1} Filling it is the Governor's responsibility, and he hopes to talk with the Governor about the matter.{2}
+    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1873. [[w.cq-weekly-report]], Nov. 18, 1960, 1910. Names: Kennedy.'
+    src:
+      c: cb1464b5
+      rows:
+        - 'w.cq-weekly-report Nov. 11, 1960, 1873: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1910: 2'
     tags: [name:kennedy-john-f, state:ma]
   - id: cal.1960-11-10.transportation
     when: Nov. 10
@@ -12153,6 +12289,78 @@ entries:
     c: The House Commerce transportation and aeronautics subcommittee announces hearings Dec. 14–16 on the Federal Aviation Agency's making and enforcing of safety rules; chairman John Bell Williams says a review is due, the agency nearly two years old.
     n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1877. Names: Williams.'
     tags: [name:williams-john-b]
+  - id: cal.1960-11-10.transition-and-staff-2
+    when: Nov. 10
+    date: '1960-11-10'
+    thread: transition-and-staff
+    c: 'The White House: a meeting of Eisenhower and the President-elect probably over the Thanksgiving weekend, Nov. 24–27.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1902. Names: Eisenhower, Kennedy. Check: the place; that it took place as said.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1960-11-10.transition-and-staff-3
+    when: Nov. 10
+    date: '1960-11-10'
+    place: hyannis-port
+    thread: transition-and-staff
+    c: Hyannis Port armory, the President-elect's press conference. He reads his wire to Eisenhower, naming Clifford to meet Persons and arrange all meetings of department heads with the next Administration's men, and his reply to Khrushchev; announces the first appointments. A long telephone talk that morning with Johnson, at Johnson City, on the next session of Congress; he will visit him in Texas late next week, then take a few more days in Florida and be in Washington within two weeks. Questions follow on appointments, the election, meetings abroad, his health and the House Rules Committee.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1909–1911. CQ prints the whole text. He goes to Florida the next afternoon. See [[cal.1960-11-09.transition-and-staff]]; [[cal.1960-11-09.soviet-union]]. Names: Kennedy, Eisenhower, Clifford, Persons, Khrushchev, Johnson.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:clifford-clark, name:persons-wilton-b, name:khrushchev-nikita-s, name:johnson-lyndon-b, state:ma, state:tx, state:fl, ok:fields-time]
+  - id: cal.1960-11-10.transition-and-staff-4
+    when: Nov. 10
+    date: '1960-11-10'
+    place: hyannis-port
+    thread: transition-and-staff
+    part_of: cal.1960-11-10.transition-and-staff-3
+    c: 'Press conference, on appointments. He talked with Clifford that morning and will see him next weekend, with Professor Richard Neustadt of Columbia, on the transition, which Clifford and a Nixon representative studied with the Brookings Institution in the fall; Clifford has said he would like 200 posts filled by Dec. 1. No other appointments before his return; he hopes all the Cabinet nominated in late November or early December; his brothers'' roles not discussed with them; He talked with Stevenson the day before and will postpone roles until he is back. Mansfield is quoted as hoping he will use Nixon''s abilities: he has not talked with Nixon but hopes to see him before Jan. 20.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1909–1910. Names: Kennedy, Clifford, Neustadt, Nixon, Stevenson, Mansfield. Check: CQ prints Neustadt''s name Neustat.'
+    tags: [name:kennedy-john-f, name:clifford-clark, name:neustadt-richard-e, name:nixon-richard-m, name:stevenson-adlai-e, name:mansfield-mike, state:ma, ok:fields-time]
+  - id: cal.1960-11-10.elections-1960-2
+    when: Nov. 10
+    date: '1960-11-10'
+    place: hyannis-port
+    thread: elections-1960
+    also: [electoral-college, elections-1960-debates]
+    part_of: cal.1960-11-10.transition-and-staff-3
+    c: 'Press conference, on the election: close, closer than he thought, though he knew from the start it would be a hard fight; asked whether it handicaps his program, confident Congress will meet its responsibilities, the country''s problems in the Sixties great and both candidates in October for a great national effort. No repudiation of Nixon, Eisenhower or the Republicans (a questioner: Nixon several times said in the campaign his defeat would be one): an alternative was chosen; the margin narrow, the responsibility clear. The Electoral College to be considered, though no major overhaul and no sure better plan; electors'' freedom to vote as they like "somewhat of an anachronism." He could not have won without the debates. Johnson''s part in the victory most important, a major role ahead.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1910–1911. Names: Kennedy, Nixon, Eisenhower, Johnson.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:eisenhower-dwight-d, name:johnson-lyndon-b]
+  - id: cal.1960-11-10.transition-and-staff-5
+    when: Nov. 10
+    date: '1960-11-10'
+    place: hyannis-port
+    thread: transition-and-staff
+    also: [defense, europe-and-the-alliance, west-germany, foreign-aid]
+    part_of: cal.1960-11-10.transition-and-staff-3
+    c: 'Press conference, on meetings and policy. No date with Eisenhower, probably some time in November; delighted to see Spaak, no appointment (stories from Europe speak of Nov. 21 in New York); the mid-December NATO meeting not considered; Adenauer is said to say flatly they meet in February, but no message has come, and he hopes to see him. No trips planned; goodwill trips of limited use. Aid to underdeveloped countries: no answer yet. Defense, a high priority he promised in the campaign: to talk with Symington, preparing a report on reorganizing the Defense Department, and Nitze, studying national security. Some thoughts on using Eisenhower''s experience. Thanksgiving at Hyannis Port if his wife can travel.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1909–1911. Names: Kennedy, Eisenhower, Spaak, Adenauer, Symington, Nitze, Jacqueline Kennedy.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:spaak-paul-henri, name:adenauer-konrad, name:symington-stuart-s, name:nitze-paul, name:kennedy-jacqueline]
+  - id: cal.1960-11-10.transition-and-staff-6
+    when: Nov. 10
+    date: '1960-11-10'
+    place: hyannis-port
+    thread: transition-and-staff
+    also: [health]
+    part_of: cal.1960-11-10.transition-and-staff-3
+    c: 'Press conference, on his health: the back trouble cleared up in 1955; he has never had Addison''s disease; a press statement in mid-July explained; health excellent.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1909. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-11-10.rules
+    when: Nov. 10
+    date: '1960-11-10'
+    place: hyannis-port
+    thread: rules
+    also: [congress]
+    part_of: cal.1960-11-10.transition-and-staff-3
+    c: 'Press conference, on Congress. The House Rules Committee, by a questioner an obstacle to his program in the August session, where liberal Democrats hope for change: the rules are for the Members to judge and will, he is sure, permit legislation a majority supports. Legislation with the urgency of Roosevelt''s: the Democratic majorities differ from 1933''s, but he expects a majority of House and Senate and the Administration to work together.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1910–1911. Names: Kennedy, Roosevelt.'
+    tags: [name:kennedy-john-f, name:franklin-d-roosevelt]
+  - id: cal.1960-11-10.desegregation-schools
+    when: Nov. 10
+    date: '1960-11-10'
+    place: louisiana
+    thread: desegregation-schools
+    c: 'New Orleans schools: Judge Wright enjoins Governor Davis and State officials from interfering with desegregation, voiding laws enacted Nov. 8 against it and the legislature''s committee to take over the school system; the Orleans Parish School Board, formerly opposed, votes to carry out his order.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Wright, Davis.'
+    tags: [name:wright-j-skelly, name:davis-jimmie-h, state:la, city:new-orleans]
   - id: cal.1960-11-11.vietnam
     when: Nov. 11–12
     date: '1960-11-11'
@@ -12240,13 +12448,14 @@ entries:
     when: Nov. 11
     date: '1960-11-11'
     thread: elections-1960-count
-    c: 'Herbert Klein, Nixon''s press secretary: "The Vice-President ran the race and accepts the decision of the voters. The decision made on Tuesday stands."'
-    n: '[[w.cohen-american-pharaoh]], 267. Names: Klein, Nixon.'
+    c: 'Herbert Klein, Nixon''s press secretary: "The Vice-President ran the race and accepts the decision of the voters. The decision made on Tuesday stands."{1} Two Nixon aides the same day: "standing on the vote as it came in. We have no grand design at all" to reverse it; Nixon had not conferred with Morton, who asked for the fraud investigations on his own.{2}'
+    n: '[[w.cohen-american-pharaoh]], 267; [[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Klein, Nixon, Morton.'
     src:
-      c: 74c18fed
+      c: 9a21473a
       rows:
-        - 'w.cohen-american-pharaoh 267: all'
-    tags: [name:klein-herbert-g, name:nixon-richard-m]
+        - 'w.cohen-american-pharaoh 267: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903: 2'
+    tags: [name:klein-herbert-g, name:nixon-richard-m, name:morton-thruston-b]
     time_range:
       - 1960-11-11T14:00Z
       - 1960-11-11T22:00Z
@@ -13305,9 +13514,17 @@ entries:
     date: '1960-11-11'
     thread: elections-1960
     also: [republican-party, democratic-party]
-    c: Asked for one important reason for the outcome, Thruston Morton, the Republican chairman, points to an apparently low vote for Nixon among Negroes; Henry Jackson, the Democratic chairman, to the four television debates.
-    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1848. Names: Thruston Morton, Jackson, Nixon. Check: the day. See [[cal.1960-11-09.republican-party]].'
-    tags: [name:morton-thruston-b, name:jackson-henry-m, name:nixon-richard-m, election:1960]
+    c: 'Asked for one important reason for the outcome, Thruston Morton, the Republican chairman, points to an apparently low vote for Nixon among Negroes;{3} Henry Jackson, the Democratic chairman, to the four television debates.{4} Jackson, Nov. 9: Kennedy would have lost had he not met the religious issue head-on; voters of all faiths helped him, but religion blunted the farm issue in the Midwest.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1848. [[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Thruston Morton, Jackson, Nixon, Kennedy. Check: the day. See [[cal.1960-11-09.republican-party]].'
+    src:
+      c: 0e3bfce3
+      rows:
+        - 'w.cq-weekly-report Nov. 11, 1960, 1848: 3, 4'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903: 4, 2'
+    tags: [name:morton-thruston-b, name:jackson-henry-m, name:nixon-richard-m, election:1960, name:kennedy-john-f]
   - id: cal.1960-11-11.congress
     when: By Nov. 11
     date: '1960-11-11'
@@ -13508,6 +13725,51 @@ entries:
     c: 'The Labor Department: October unemployment 6.4 percent, up from 5.7; unemployed 3,579,000, up 191,000; employed 67,490,000, down 277,000, against the usual October fall of 200,000 in unemployment and rise of 400,000 in employment. Wolfbein, the department''s manpower statistics chief: lower business activity and steel''s failure to lift output above little more than half of capacity.'
     n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1877. Names: Wolfbein.'
     tags: [name:seymour-wolfbein]
+  - id: cal.1960-11-11.europe-and-the-alliance
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: europe-and-the-alliance
+    also: [transition-and-staff]
+    c: Johnson, the Vice President-elect, says he will attend the NATO parliamentarians' conference in Paris beginning Nov. 21, to which he was invited before the election as Senate Majority Leader.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1902. See [[cal.1960-11-21.europe-and-the-alliance]]. Names: Johnson. Check: Kennedy, Nov. 10, calls the meeting Johnson leaves for on Nov. 20 the Inter-Parliamentary Union''s (CQ, 1909).'
+    tags: [name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1960-11-11.elections-1960-nixon
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: elections-1960-nixon
+    also: [republican-party, elections-1960]
+    c: 'Finch and Klein, Nixon''s campaign manager and press secretary, on the defeat: no fault with the basic strategy; Eisenhower''s campaigning, brought in at the end on Nixon''s decision, terribly effective; Negroes "voted their pocket books," not civil rights; the debates not critical; religion not of paramount weight in South or Midwest. Lost to Democratic statehouses and big-city machines, Johnson''s work with Southern leaders and the unions'' registration and turnout; Ohio won by the state chairman Ray Bliss''s organization; Kennedy did well to keep saying he was the Democratic candidate. Asked of New York and Rockefeller, Finch would let the vote speak for itself. Nixon undecided on his future but sure to be a force in the party.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1902–1903. Names: Finch, Klein, Nixon, Eisenhower, Johnson, Bliss, Rockefeller, Kennedy.'
+    tags: [name:finch-robert-h, name:klein-herbert-g, name:nixon-richard-m, name:eisenhower-dwight-d, name:johnson-lyndon-b, name:bliss-ray-c, name:rockefeller-nelson, name:kennedy-john-f, state:oh, state:ny, ok:fields-place]
+  - id: cal.1960-11-11.elections-1960-count-2
+    when: Nov. 11
+    date: '1960-11-11'
+    place: washington
+    thread: elections-1960-count
+    c: 'A Justice Department spokesman: every complaint of vote fraud that appears to have substance will be promptly investigated.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1904. Check: the place.'
+  - id: cal.1960-11-11.democratic-party
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: democratic-party
+    also: [elections-1960]
+    c: Jackson says he stays Democratic national chairman until some time in the spring, not leaving before Congress meets in January as he had hoped on taking the post in July, because of a campaign deficit that might run to $2 million.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Jackson.'
+    tags: [name:jackson-henry-m]
+  - id: cal.1960-11-11.republican-party-2
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: republican-party
+    c: Thruston Morton says he will stay Republican national chairman, at the request of Eisenhower, Nixon and many friends in the party, if the National Committee wishes; he is calling it to Washington Dec. 9–10 to begin work for 1962.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. See [[cal.1960-11-11.republican-party]]. Names: Thruston Morton, Eisenhower, Nixon.'
+    tags: [name:morton-thruston-b, name:eisenhower-dwight-d, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-11-11.transition-and-staff-2
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: transition-and-staff
+    c: 'The White House announces resignations: George V. Allen, Director of the U.S. Information Agency since Oct. 16, 1957, to leave Dec. 1 for private industry; Assistant Secretary of Labor Newell Brown; Robert Hill, Ambassador to Mexico; Wilson Flake, Ambassador to Ghana.'
+    n: 'Letter accepting Allen''s resignation, listed [1960–61 Pub. Papers, App. A](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1132); [[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Allen, Brown, Hill, Flake.'
+    tags: [name:allen-george-v, name:newell-c-brown, name:hill-robert-c, name:flake-wilson-c, polity:mx, polity:gh]
   - id: cal.1960-11-12.transition-and-staff
     when: Nov. 12
     date: '1960-11-12'
@@ -14226,6 +14488,30 @@ entries:
     c: Zellweger cables that such action as the battalion's at Luang Prabang was not unexpected, given the known uncertainty of Ouane's and other officers' loyalty; it is a serious setback for Souvanna Phouma, and no facts are yet available on what the factions intend in the new situation.
     n: 'Zellweger to the Secretary-General, Vientiane, Nov. 12, 1960, incoming code cable no. 508 (sent 1010Z; received 1821Z), [file p. 26](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=26) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-11-11.laos]]. Names: Zellweger, Ouane, Souvanna Phouma.'
     tags: [name:zellweger, name:ouane-rattikone, name:souvanna-phouma, a:place:luang-prabang, ok:fields-time]
+  - id: cal.1960-11-12.elections-1960-count
+    when: Nov. 12
+    date: '1960-11-12'
+    thread: elections-1960-count
+    also: [congress, elections-1960]
+    c: Senator Theodore Francis Green (D, R.I.), chairman of the Rules Committee's Privileges and Elections Subcommittee, asks the Justice Department to inform it of any evidence of election fraud, the subcommittee having clear authority to investigate frauds affecting federal elections.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1904. Names: Green.'
+    tags: [name:green-theodore-f, state:ri]
+  - id: cal.1960-11-12.elections-1960-kennedy
+    when: Nov. 12–13
+    date: '1960-11-12'
+    thread: elections-1960-kennedy
+    also: [elections-1960]
+    c: 'Kennedy''s advisers, in interviews: Nixon lost by holding no one campaign line, bringing Eisenhower in late as if worried, campaigning in the South instead of the industrial North and letting Negroes and Spanish-Americans go by default, not stressing early his closeness to the President, and entering the debates. Kennedy won by intensive organization, early initiative and Johnson, who helped more than Lodge did his ticket, over handicaps of religion and a late surge of Republican advertising that swung votes to the Republicans in the last days.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Nixon, Eisenhower, Kennedy, Johnson, Lodge. Check: the days; the advisers.'
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:kennedy-john-f, name:johnson-lyndon-b, name:lodge-henry-cabot]
+  - id: cal.1960-11-12.desegregation-schools
+    when: Nov. 12
+    date: '1960-11-12'
+    place: washington
+    thread: desegregation-schools
+    c: The Justice Department indicates unofficially, at Wright's request, that it will enter the New Orleans cases as friend of the court, and warns Louisiana officials not to interfere with the decree and to see that no violence or serious disorder follows.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. The suits: *Bush v. Orleans Parish School Board*; *Williams v. Davis* (CQ). Names: Wright. Check: the place.'
+    tags: [name:wright-j-skelly, state:la, city:new-orleans]
   - id: cal.1960-11-13.elections-1960
     when: Nov. 13
     date: '1960-11-13'
@@ -14769,27 +15055,51 @@ entries:
     thread: school-aid
     c: The American Association of Land-Grant Colleges and State Universities is to hold its annual meeting at the Statler-Hilton, Washington.
     n: '[[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-13.transition-and-staff-cabinet
+    when: Nov. 13
+    date: '1960-11-13'
+    thread: transition-and-staff-cabinet
+    c: 'The *New York Times*, from Kennedy''s Florida vacation site: Kennedy plans to name Governor Luther Hodges of North Carolina Secretary of Commerce; Hodges, barred by law, cannot run again.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1902. To check: *New York Times*, Nov. 13, 1960 (cited by [[w.cq-weekly-report]], Nov. 18, 1960, 1902). See [[cal.1960-12-03.transition-and-staff-cabinet]]. Names: Kennedy, Hodges.'
+    tags: [name:kennedy-john-f, name:hodges-luther-h, state:nc, state:fl]
+  - id: cal.1960-11-13.desegregation-schools
+    when: Nov. 13
+    date: '1960-11-13'
+    place: louisiana
+    thread: desegregation-schools
+    c: The Louisiana legislature votes to take over the New Orleans schools, fire the superintendent and the board's attorney, back State Superintendent Shelby Jackson's Nov. 14 "school holiday," bar student transfers without its leave and clear the way for sergeants at arms to stop integration. The school board votes to ignore the holiday and open on schedule; Wright cites Jackson for contempt.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Jackson, Wright.'
+    tags: [name:shelby-m-jackson, name:wright-j-skelly, state:la, city:new-orleans]
   - id: cal.1960-11-14.desegregation-schools
     when: Nov. 14–16
     date: '1960-11-14'
     place: louisiana
     thread: desegregation-schools
-    c: 'New Orleans, under Judge Wright''s order. Four Black first-graders enter two white schools with federal marshals: Ruby Bridges at William Frantz, three at McDonogh No. 19.{1} White parents withdraw their children; crowds of women at Frantz. The legislature, in special session, passes act after act to stop it; Wright enjoins them. Nov. 16, after a Citizens'' Council rally, white youths riot downtown.{2}'
-    n: 'The case: *Bush v. Orleans Parish School Board*; the three-judge court''s decision of Aug. 27, [187 F. Supp. 42](https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf) (E.D. La. 1960). [[w.young-easy-burden]], 116 (four little girls, federal marshals, the Frantz School). To check: [[w.bass-unlikely-heroes]] (on Wright); [[w.steinbeck-travels-with-charley]] (the women at Frantz); [[w.fairclough-race-and-democracy]]; [[w.baker-second-battle-of-new]]; [[w.mcmillen-citizens-council]]; [[w.coles-children-of-crisis]]; [[w.bridges-through-my-eyes]]. See [[cal.1960-11-04.desegregation-schools-la]]. Names: Wright, Bridges.'
+    c: 'New Orleans, under Judge Wright''s order. Four Black first-graders enter two white schools with federal marshals: Ruby Bridges at William Frantz, three at McDonogh No. 19.{1} White parents withdraw their children; crowds of women at Frantz. The legislature, in special session, passes act after act to stop it; Wright enjoins them. Nov. 16, after a Citizens'' Council rally, white youths riot downtown.{2} Nov. 14 the legislature votes out of office the board''s president, Lloyd Rittiner, and three of its four members. Nov. 15–17 the girls keep attending; white enrollment falls to a few dozen; mobs harass, with some violence.{3}'
+    n: 'The case: *Bush v. Orleans Parish School Board*; the three-judge court''s decision of Aug. 27, [187 F. Supp. 42](https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf) (E.D. La. 1960). [[w.young-easy-burden]], 116 (four little girls, federal marshals, the Frantz School); [[w.cq-weekly-report]], Nov. 18, 1960, 1908. To check: [[w.bass-unlikely-heroes]] (on Wright); [[w.steinbeck-travels-with-charley]] (the women at Frantz); [[w.fairclough-race-and-democracy]]; [[w.baker-second-battle-of-new]]; [[w.mcmillen-citizens-council]]; [[w.coles-children-of-crisis]]; [[w.bridges-through-my-eyes]]. See [[cal.1960-11-04.desegregation-schools-la]]. Names: Wright, Bridges, Rittiner.'
     src:
-      c: 46a5c90c
+      c: 14824a83
       rows:
         - 'https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf: 1, 2'
         - 'w.young-easy-burden 116: 1'
-    tags: [name:wright-j-skelly, name:bridges-ruby, state:la, city:new-orleans, a:place:new-orleans]
+        - 'w.cq-weekly-report Nov. 18, 1960, 1908: 3'
+    tags: [name:wright-j-skelly, name:bridges-ruby, state:la, city:new-orleans, a:place:new-orleans, name:lloyd-j-rittiner]
   - id: cal.1960-11-14.court
     when: Nov. 14
     date: '1960-11-14'
     place: washington
     thread: court
     also: [voting-rights, legislatures]
-    c: '*Gomillion v. Lightfoot*, [364 U.S. 339](https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364339/usrep364339.pdf). Alabama''s act redrawing Tuskegee, Ala., from a square to a figure of 28 sides, alleged to remove all but four or five of its 400 Black voters and no white one: the complaint states a claim under the Fifteenth Amendment, its dismissal reversed. Unanimous; Frankfurter for the Court, Whittaker concurring on equal protection.'
-    n: 'Cases: K–J Cong. II.J.1. To check: [[w.taper-gomillion-versus-lightfoot]]; [[w.norrell-reaping-the-whirlwind]]; [[w.schwartz-super-chief]]; [[w.powe-warren-court-and-american]].'
+    c: '*Gomillion v. Lightfoot*, [364 U.S. 339](https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364339/usrep364339.pdf).{1} Alabama''s act redrawing Tuskegee, Ala., from a square to a figure of 28 sides, alleged to remove all but four or five of its 400 Black voters and no white one: the complaint states a claim under the Fifteenth Amendment, its dismissal reversed.{4} Unanimous; Frankfurter for the Court, Whittaker concurring on equal protection.{5} The case goes back for retrial.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: 'Cases: K–J Cong. II.J.1. [[w.cq-weekly-report]], Nov. 18, 1960, 1907. To check: [[w.taper-gomillion-versus-lightfoot]]; [[w.norrell-reaping-the-whirlwind]]; [[w.schwartz-super-chief]]; [[w.powe-warren-court-and-american]].'
+    src:
+      c: f2b2bc75
+      rows:
+        - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364339/usrep364339.pdf: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1907: 4, 3'
     tags: [state:al, city:tuskegee, state:al, a:place:alabama, a:place:tuskegee]
     short: '*Gomillion*'
     time_range:
@@ -14805,10 +15115,10 @@ entries:
     thread: transition-and-staff
     follows:
       - cal.1960-11-14.transition-and-staff-2
-    c: 'Kennedy flies from Palm Beach to see Nixon at Key Biscayne, Fla.;{1} they talk alone.{2} By Nixon''s account, about an hour: Nixon for a new agency, apart from the CIA, for covert paramilitary operations, and against seating Communist China in the UN; Kennedy asks whether he would take a post abroad after a few months; Nixon declines.{3} In Washington, Clifford and Persons meet and set the President''s meeting with his successor for Dec. 6.{4}'
-    n: '[[w.schlesinger-thousand-days-1965]], 125 (Clifford and Persons); [[w.nixon-six-crises]], 406–10 (the meeting and its matter, by Nixon''s account); [[w.sorensen-kennedy]], 231–32 (Kennedy and Nixon at Key Biscayne); [[w.odonnell-johnny-we-hardly-knew]], 258 (the helicopter to Key Biscayne on Monday, at the suggestion of Herbert Hoover and the Ambassador; "Nixon did most of the talking"; Kennedy on the way: "Maybe I''ll ask him how he won in Ohio"; not the agency, China or the post abroad). [[w.kallina-kennedy-v-nixon]], 187 (the meeting, by Nixon''s account). [[w.clifford-counsel-to-the-president-2]], 332–33 (Clifford and Persons: the meeting of the Presidents early in December; no press; intelligence briefings for the President-elect; clearances; undated there). To check: [[w.matthews-kennedy-and-nixon]]. See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Nixon, Persons, Clifford.'
+    c: 'Kennedy flies from Palm Beach to see Nixon at Key Biscayne, Fla.;{1} they talk alone.{2} By Nixon''s account, about an hour: Nixon for a new agency, apart from the CIA, for covert paramilitary operations, and against seating Communist China in the UN; Kennedy asks whether he would take a post abroad after a few months; Nixon declines.{3} In Washington, Clifford and Persons meet and set the President''s meeting with his successor for Dec. 6.{4} Reportedly they talk of Republicans in top posts of the Administration; they agree to meet again in Washington in December.{5}'
+    n: '[[w.schlesinger-thousand-days-1965]], 125 (Clifford and Persons); [[w.nixon-six-crises]], 406–10 (the meeting and its matter, by Nixon''s account); [[w.sorensen-kennedy]], 231–32 (Kennedy and Nixon at Key Biscayne); [[w.odonnell-johnny-we-hardly-knew]], 258 (the helicopter to Key Biscayne on Monday, at the suggestion of Herbert Hoover and the Ambassador; "Nixon did most of the talking"; Kennedy on the way: "Maybe I''ll ask him how he won in Ohio"; not the agency, China or the post abroad); [[w.cq-weekly-report]], Nov. 18, 1960, 1902. [[w.kallina-kennedy-v-nixon]], 187 (the meeting, by Nixon''s account). [[w.clifford-counsel-to-the-president-2]], 332–33 (Clifford and Persons: the meeting of the Presidents early in December; no press; intelligence briefings for the President-elect; clearances; undated there). To check: [[w.matthews-kennedy-and-nixon]]. See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Nixon, Persons, Clifford.'
     src:
-      c: 5effb41a
+      c: '60041636'
       rows:
         - 'w.kallina-kennedy-v-nixon 187: 1'
         - 'w.nixon-six-crises 406–10: 1, 2, 3'
@@ -14816,6 +15126,7 @@ entries:
         - 'w.schlesinger-thousand-days-1965 125: 4'
         - 'w.clifford-counsel-to-the-president-2 332–33: 4'
         - 'w.odonnell-johnny-we-hardly-knew 258: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1902: 4, 5'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:clifford-clark, name:persons-wilton-b, a:place:palm-beach, a:place:key-biscayne, a:polity:prc, a:place:washington]
     short: Key Biscayne
     time_range:
@@ -15712,6 +16023,97 @@ entries:
       rows:
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+  - id: cal.1960-11-14.transition-and-staff-5
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: transition-and-staff
+    also: [republican-party]
+    follows:
+      - cal.1960-11-14.transition-and-staff
+    c: 'Key Biscayne, after seeing Nixon, the President-elect''s press conference: a very cordial talk; they came to Congress the same day fourteen years ago and both sat on the House Labor Committee. They talked of the transition and of problems at home and abroad; Nixon very cooperative; they meet again, probably in Washington, early in December, useful in a changeable and hazardous time. Kennedy decided Saturday to ask for the meeting. Nixon leads the opposition; both parties respect bipartisanship on national security, though this is no bipartisan support of Kennedy''s foreign policies. The campaign came up professionally: he asked Nixon how he took Ohio and got no answer.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1911–1912. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, state:fl, state:oh]
+  - id: cal.1960-11-14.transition-and-staff-6
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: transition-and-staff
+    also: [cuba, electoral-college]
+    part_of: cal.1960-11-14.transition-and-staff-5
+    c: 'Same conference. No post for Nixon discussed, nor the Electoral College or the Republicans'' recounts; many problems talked of (asked of Cuba); he will not say whether Republicans for posts or Cabinet choices came up, or whether he would use Nixon; Nixon did not say if he would run in 1964. To see Eisenhower before the inauguration, probably early December; no plan or message for a Macmillan meeting. He has not seen Governor Patterson of Alabama; Smathers and Symington come to him Saturday. Three long reports received in a day to read. On Time''s word of personalities in the campaign: his coming speaks for him. No possible trip to Augusta discussed with the President; no Orange Bowl plans; he goes by helicopter to the airport and on to Palm Beach.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1912. Names: Kennedy, Nixon, Eisenhower, Macmillan, Patterson, Smathers, Symington.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:eisenhower-dwight-d, name:macmillan-harold, name:patterson-john, name:smathers-george-a, name:symington-stuart-s, state:al, state:fl]
+  - id: cal.1960-11-14.transition-and-staff-7
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: transition-and-staff
+    also: [republican-party]
+    follows:
+      - cal.1960-11-14.transition-and-staff-5
+    c: 'Key Biscayne, Nixon''s press conference after the meeting: a frank and cordial talk of the transition and foreign problems; Kennedy''s coming a very gracious act, notice to the world that their differences will be of principle, not persons. As leader of the opposition he will back what serves the nation and oppose the rest vigorously, and Kennedy agrees this is its proper role. The Republicans did rather well, with almost half the votes, and their record over four years will set their role. Not surprised by the invitation, having known Kennedy fourteen years; a constructive act. On Ohio: the winner needs no tips.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1912–1913. Names: Nixon, Kennedy. The order: after [[cal.1960-11-14.transition-and-staff-5]], Nixon beginning "As Senator Kennedy indicated" (1912).'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, state:fl, state:oh]
+  - id: cal.1960-11-14.republican-party
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: republican-party
+    also: [elections-1960]
+    part_of: cal.1960-11-14.transition-and-staff-7
+    c: 'Same conference. Nixon declines to say whether he might serve in the Administration, to comment on Republicans in it or on changes in the party''s hierarchy; the next meeting a follow-up on the transition and foreign policy. Recounts: he stands by his campaign people''s answer. He will report the talk to Eisenhower by telephone that afternoon and consult him on whatever he does before leaving office. A week on the beach; no plans yet for 1961, for 1962 in California or for 1964, or after January; the next meeting''s date is Kennedy''s to choose. On Herbert Hoover''s and Joseph Kennedy''s hand in arranging the meeting, he stands on Kennedy''s account.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1913. See [[cal.1960-11-13.elections-1960-2]]. Names: Nixon, Eisenhower, Herbert Hoover, Joseph Kennedy, Kennedy. Check: that he reported by telephone.'
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:herbert-hoover, name:kennedy-joseph-p, name:kennedy-john-f, state:ca, state:fl, ok:fields-time]
+  - id: cal.1960-11-14.court-2
+    when: Nov. 14
+    date: '1960-11-14'
+    place: washington
+    thread: court
+    also: [antisubversion]
+    c: '*Uphaus v. Wyman*: the Supreme Court dismisses, 5 to 4, the new appeal of Willard Uphaus, held in contempt for refusing New Hampshire''s Attorney General the names of guests at his summer camp and sentenced to a year, the state judgment resting on a non-federal ground.'
+    n: '[364 U.S. 388](https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364388/usrep364388.pdf) (Nov. 14, 1960; per curiam; Black, with the Chief Justice and Douglas, dissenting); [[w.cq-weekly-report]], Nov. 18, 1960, 1907. Names: Uphaus. Check: the Reports have him committed until he complied.'
+    tags: [name:willard-uphaus, state:nh]
+  - id: cal.1960-11-14.court-3
+    when: Nov. 14
+    date: '1960-11-14'
+    place: washington
+    thread: court
+    also: [antisubversion]
+    c: '*McPhaul v. United States*: the Court affirms, 5 to 4, Arthur McPhaul''s contempt of Congress conviction for refusing the House Un-American Activities Committee the records of the Civil Rights Congress; his privilege does not cover records held as its officer. Whittaker for the Court; Douglas, with the Chief Justice, Black and Brennan, dissenting.'
+    n: '[364 U.S. 372](https://tile.loc.gov/storage-services/service/ll/usrep/usrep364/usrep364372/usrep364372.pdf) (argued Oct. 13, decided Nov. 14, 1960); [[w.cq-weekly-report]], Nov. 18, 1960, 1907. Names: McPhaul, Whittaker, Douglas, Warren, Black, Brennan. Check: CQ dates the conviction 1952; the Reports have him before the subcommittee Feb. 26, 1952, and indicted July 29, 1954.'
+    tags: [name:arthur-m-mcphaul, name:whittaker-charles-e, name:douglas-william-o, name:warren-earl, name:black-hugo-l, name:brennan-william-j-jr]
+  - id: cal.1960-11-14.court-4
+    when: Nov. 14
+    date: '1960-11-14'
+    place: washington
+    thread: court
+    also: [antisubversion, press-and-broadcasting]
+    c: The Supreme Court declines to review a ruling that the Federal Communications Commission may refuse a radio operator's license to an applicant, Borrow, who would not answer questions on alleged past membership in the Communist Party.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1907. The case: *Borrow v. FCC* (CQ).'
+  - id: cal.1960-11-14.farm
+    when: Nov. 14
+    date: '1960-11-14'
+    place: washington
+    thread: farm
+    c: 'The Agriculture Department: farm wealth, at a record $179.3 billion early in 1960, will have fallen to $173.6 billion by Jan. 1, 1961, and decline through 1961; net farm income about $11.4 billion, unchanged.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Check: the place.'
+  - id: cal.1960-11-14.states-and-cities
+    when: Nov. 14
+    date: '1960-11-14'
+    thread: states-and-cities
+    also: [state-legislatures, congress]
+    c: The National Conference of State Legislative Leaders criticizes federal interference in State and local government, above all Congress's claim of control over interstate compacts (the House's contempt citations of Aug. 23 against three Port of New York Authority officials), and asks the President to name a federal-state liaison officer.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. See [[cal.1960-08-23.states-and-cities]].'
+    tags: [state:ny, ok:fields-place]
+  - id: cal.1960-11-14.cuba
+    when: Nov. 14
+    date: '1960-11-14'
+    thread: cuba
+    also: [economy]
+    c: Cuba withdraws from the World Bank, a Bank official saying Nov. 15 that written notice had come; its holding $700,000 and 613 million pesos in non-interest-bearing notes; the Bank's members fall to 67.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908.'
+    tags: [polity:cu]
   - id: cal.1960-11-15.defense
     when: Nov. 15
     date: '1960-11-15'
@@ -15734,8 +16136,17 @@ entries:
     when: Nov. 15
     date: '1960-11-15'
     thread: legislatures
-    c: 'Census Bureau, final counts: 179,323,175 for the fifty States and the District, up 28 million from 1950. Its apportionment of 435 seats: nine States to gain, sixteen to lose. California to gain eight, Florida four; Pennsylvania to lose three, Massachusetts, New York and Arkansas two.'
-    n: '[*1960 Census of Population, Advance Reports: Final Population Counts*, PC(A1)-1, United States](https://www2.census.gov/library/publications/decennial/1960/population-pc-a1/15611126ch1.pdf) (Nov. 15, 1960), table 3. See [[cal.1960-03-15.legislatures]].'
+    c: 'Census Bureau, final counts: 179,323,175 for the fifty States and the District, up 28 million from 1950.{2} Its apportionment of 435 seats: nine States to gain, sixteen to lose. California to gain eight, Florida four; Pennsylvania to lose three, Massachusetts, New York and Arkansas two.{3} Arizona, Hawaii, Maryland, Michigan, New Jersey, Ohio and Texas to gain one; Alabama, Illinois, Iowa, Kansas, Kentucky, Maine, Minnesota, Mississippi, Missouri, Nebraska, North Carolina and West Virginia to lose one. Unless Congress acts, it takes effect at the 1962 elections, the House returning from 437 to 435 seats in 1963 and the electoral votes of 1964 and 1968 following it.{4} The population is up 18.5 percent.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[*1960 Census of Population, Advance Reports: Final Population Counts*, PC(A1)-1, United States](https://www2.census.gov/library/publications/decennial/1960/population-pc-a1/15611126ch1.pdf) (Nov. 15, 1960), table 3. [[w.cq-weekly-report]], Nov. 18, 1960, 1881–1883. [[w.cq-weekly-report]], Nov. 18, 1960, iv. See [[cal.1960-03-15.legislatures]].'
+    src:
+      c: b4e8f75e
+      rows:
+        - 'https://www2.census.gov/library/publications/decennial/1960/population-pc-a1/15611126ch1.pdf: 2, 3'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1881–1883: 2, 4'
+        - 'w.cq-weekly-report Nov. 18, 1960, iv: 5'
     tags: [state:ca, state:fl, state:az, state:hi, state:md, state:mi, state:nj, state:oh, state:tx, state:pa, state:ar, state:ma, state:ny, state:al, state:il, state:ia, state:ks, state:ky, state:me, state:mn, state:ms, state:mo, state:ne, state:nc, state:wv, a:place:california, a:place:florida, a:place:pennsylvania, a:place:massachusetts, a:place:new-york-city, a:place:arkansas]
   - id: cal.1960-11-15.transition-and-staff
     when: Nov. 15
@@ -16903,15 +17314,59 @@ entries:
     thread: transportation
     c: House Commerce's Transportation and Aeronautics Subcommittee is to hold hearings on the Electra and the Oct. 4 Boston accident.
     n: '[[w.cq-weekly-report]], Nov. 4, 1960, ii. Check: whether it met.'
+  - id: cal.1960-11-15.legislatures-2
+    when: Nov. 15
+    date: '1960-11-15'
+    place: washington
+    thread: legislatures
+    part_of: cal.1960-11-15.legislatures
+    c: 'Census Bureau: an estimated 680,000 Armed Forces abroad, with dependents, officials and businessmen, would take the total well past 180 million. The West grows 38.9 percent, the South 16.5 (still the most populous), the North Central 16.1, the Northeast 13.2. The 28 million rise is the largest of any decade, the 13th in percentage. Without Alaska and Hawaii, the Bureau tells CQ, Massachusetts, Missouri and Pennsylvania would each have lost one seat fewer.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1881–1882. Regions, divisions and the 1790–1960 series: the tables at 1881; apportionments since 1789: Chart III, 1886. Check: the place.'
+    tags: [state:ak, state:hi, state:ma, state:mo, state:pa]
+  - id: cal.1960-11-15.legislatures-3
+    when: Nov. 15
+    date: '1960-11-15'
+    place: washington
+    thread: legislatures
+    part_of: cal.1960-11-15.legislatures
+    c: 'Census Bureau, the States: New York stays the most populous, Alaska the least. California gains most, 5.1 million, then Florida, 2.2 million and 78.7 percent, from 20th in size to 10th; Nevada, Alaska and Arizona grow over 70 percent. Sixteen States make four-fifths of the rise; Arkansas, West Virginia and the District of Columbia lose; Mississippi stands still.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, ii (the State table), 1881. Check: the place.'
+    tags: [state:ny, state:ak, state:ca, state:fl, state:nv, state:az, state:ar, state:wv, state:ms]
+  - id: cal.1960-11-15.economy-gold
+    when: Nov. 15
+    date: '1960-11-15'
+    place: washington
+    thread: economy-gold
+    also: [economy]
+    c: 'The Commerce Department: gold left the United States in July–September at a rate of $4.3 billion a year, up from $2.9 billion the quarter before; at that rate the 1960 deficit would be $3.5 billion.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1907. Check: the place.'
+  - id: cal.1960-11-15.soviet-union-2
+    when: Nov. 15
+    date: '1960-11-15'
+    place: moscow
+    thread: soviet-union
+    also: [economy]
+    c: The Soviet Union raises, from Jan. 1, 1961, the official rate of the ruble from four to the dollar to one ruble for $1.11, and its gold content from .22 to .98 gram, recalling old rubles for a "heavy" ruble worth ten. The U.S. Treasury sees no international monetary significance, Soviet trade being in other currencies and the gold content mattering only at home; some officials think it meant to present the ruble as worth more than the dollar without exposing it to world markets.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1907. Check: the ruble''s rate.'
+    tags: [polity:ussr]
+  - id: cal.1960-11-15.jobs-and-wages-farm-workers
+    when: Nov. 15
+    date: '1960-11-15'
+    place: augusta-ga
+    thread: jobs-and-wages-farm-workers
+    also: [farm]
+    c: 'Eisenhower establishes the President''s Committee on Migratory Labor, making permanent the temporary one of Aug. 26, 1954, the Secretary of Labor chairman, with Agriculture, Interior, HEW and the Housing and Home Finance Agency, to coordinate programs for low-paid migrant farm workers. Its second report: most lack adequate employment, education, health and welfare, with low wages, poor housing and sometimes unsafe transport; since 1956, Social Security for many, transport safety rules and more State migrant housing laws.'
+    n: 'Executive Order 10894, listed [1960–61 Pub. Papers, App. B](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1141) (25 F.R. 10913); [[w.cq-weekly-report]], Nov. 18, 1960, 1907–1908. Names: Eisenhower. Check: the place.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-11-16.economy
     when: Nov. 16
     date: '1960-11-16'
     place: augusta-ga
     thread: economy
-    c: 'Eisenhower''s directive on the balance of payments, issued at Augusta.{1} Dependents abroad, military and civilian, to be held to 200,000 at most, cut by 15,000 a month from Jan. 1, 1961; planned foreign procurement for 1961 cut by "a very substantial amount."{6} Fewer dependents abroad, of the services'' half million;{2} less buying abroad;{3} aid loans and grants to pay for American goods.{4} The gold stock $18.1 billion, Nov. 9.{5} To ICA through Herter: emphasize financing U.S. goods and services in all its activities, put a ceiling on operations that do not finance direct procurement of them, and cut commodity purchases abroad as far as possible. The Development Loan Fund''s directors get like orders.{7} On trade: keep pressing other countries, the economically strong above all, to cut tariffs, ease quotas, and drop restrictions on U.S. exports and internal taxes that curb their buying of U.S. goods; and push exports by every responsible means, easier export financing among them.{8}'
-    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: the directive "dated November 16", released Nov. 17; *American Foreign Policy: Current Documents, 1960*, 786–792); [FRUS 1958–60, IV, doc. 269](https://history.state.gov/historicaldocuments/frus1958-60v04/d269) (editorial note: the statement of Nov. 16 released Nov. 17 at Augusta); [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: the directive of Nov. 16; fewer dependents abroad, less buying abroad, aid to finance American goods). The President''s News Conference at Augusta, Georgia, [1960–61 Pub. Papers 861](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=913). FRUS 1958–60, IV, docs. [57](https://history.state.gov/historicaldocuments/frus1958-60v04/d57) (Anderson on gold, Nov. 9), [58](https://history.state.gov/historicaldocuments/frus1958-60v04/d58), [59](https://history.state.gov/historicaldocuments/frus1958-60v04/d59) (the directive; its text in [[w.current-documents-1960]], 786–792). [[w.gavin-gold-dollars-and-power]], 48–49 (the meeting of Nov. 9; the decision at Augusta, Nov. 15); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 449 (the order of Nov. 16, at Anderson''s insistence: fewer civilian employees and dependents abroad); [[w.watson-into-the-missile-age]], 749 (the directive released Nov. 16: the number of military and civilian dependents abroad to be reduced to "not more than 200,000 at any one time," by 15,000 a month from Jan. 1, 1961; procurement abroad to be cut by "a very substantial amount"; the military dependents estimated at 500,000; not Augusta, aid loans or the gold stock); [[w.watson-into-the-missile-age]], 749. Check: the day: FRUS 1958–60, IV, doc. 138, has the White House releasing the directive on Nov. 17, dated Nov. 16. To check: [[w.zimmermann-money-and-security]]; [[w.kunz-butter-and-guns]]. Names: Eisenhower, Herter.'
+    c: 'Eisenhower''s directive on the balance of payments, issued at Augusta.{1} Dependents abroad, military and civilian, to be held to 200,000 at most, cut by 15,000 a month from Jan. 1, 1961; planned foreign procurement for 1961 cut by "a very substantial amount."{6} Fewer dependents abroad, of the services'' half million;{2} less buying abroad;{3} aid loans and grants to pay for American goods.{4} The gold stock $18.1 billion, Nov. 9.{5} To ICA through Herter: emphasize financing U.S. goods and services in all its activities, put a ceiling on operations that do not finance direct procurement of them, and cut commodity purchases abroad as far as possible. The Development Loan Fund''s directors get like orders.{7} On trade: keep pressing other countries, the economically strong above all, to cut tariffs, ease quotas, and drop restrictions on U.S. exports and internal taxes that curb their buying of U.S. goods; and push exports by every responsible means, easier export financing among them.{8} Military dependents abroad to fall from 484,000 to 200,000 between Jan. 1, 1961, and Aug. 1, 1962; officials estimate about $1 billion a year saved abroad, nearly $500 million from dependents. Also ordered: fewer foreign goods in post exchanges and commissaries, less foreign military equipment, surplus farm sales abroad not to cut cash sales.{9}'
+    n: '[FRUS 1958–60, IV, doc. 138](https://history.state.gov/historicaldocuments/frus1958-60v04/d138) (editorial note: the directive "dated November 16", released Nov. 17; *American Foreign Policy: Current Documents, 1960*, 786–792); [FRUS 1958–60, IV, doc. 269](https://history.state.gov/historicaldocuments/frus1958-60v04/d269) (editorial note: the statement of Nov. 16 released Nov. 17 at Augusta); [FRUS 1958–60, IV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v04/d29) (editorial note: the directive of Nov. 16; fewer dependents abroad, less buying abroad, aid to finance American goods). The President''s News Conference at Augusta, Georgia, [1960–61 Pub. Papers 861](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=913). FRUS 1958–60, IV, docs. [57](https://history.state.gov/historicaldocuments/frus1958-60v04/d57) (Anderson on gold, Nov. 9), [58](https://history.state.gov/historicaldocuments/frus1958-60v04/d58), [59](https://history.state.gov/historicaldocuments/frus1958-60v04/d59) (the directive; its text in [[w.current-documents-1960]], 786–792). [[w.gavin-gold-dollars-and-power]], 48–49 (the meeting of Nov. 9; the decision at Augusta, Nov. 15); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 449 (the order of Nov. 16, at Anderson''s insistence: fewer civilian employees and dependents abroad); [[w.watson-into-the-missile-age]], 749 (the directive released Nov. 16: the number of military and civilian dependents abroad to be reduced to "not more than 200,000 at any one time," by 15,000 a month from Jan. 1, 1961; procurement abroad to be cut by "a very substantial amount"; the military dependents estimated at 500,000; not Augusta, aid loans or the gold stock); [[w.watson-into-the-missile-age]], 749; [[w.cq-weekly-report]], Nov. 18, 1960, 1907. Check: the day: FRUS 1958–60, IV, doc. 138, has the White House releasing the directive on Nov. 17, dated Nov. 16. To check: [[w.zimmermann-money-and-security]]; [[w.kunz-butter-and-guns]]. Names: Eisenhower, Herter.'
     src:
-      c: e68bcae8
+      c: 139368c6
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=913: 1, 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d57: 1, 2, 3, 4, 5'
@@ -16925,6 +17380,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d29: 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d269: 1, 7'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d138: 8'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1907: 9'
     tags: [name:eisenhower-dwight-d, name:herter-christian-a]
     short: the balance-of-payments directive
     time_range:
@@ -16959,13 +17415,14 @@ entries:
     date: '1960-11-16'
     place: california
     thread: elections-1960-count
-    c: California. With its absentee ballots counted, Nixon takes the lead. Kennedy had led by some 37,000 on Nov. 10, by less than 20,000 on Nov. 14, by less than 14,000 on Nov. 15.
-    n: '[[w.kallina-kennedy-v-nixon]], 181. To check: *Los Angeles Times*, Nov. 11–22, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 181 n.12). Names: Nixon, Kennedy.'
+    c: California. With its absentee ballots counted, Nixon takes the lead. Kennedy had led by some 37,000 on Nov. 10, by less than 20,000 on Nov. 14, by less than 14,000 on Nov. 15.{1} The absentee ballots, some 230,000, are nearly all counted Nov. 16.{2}
+    n: '[[w.kallina-kennedy-v-nixon]], 181; [[w.cq-weekly-report]], Nov. 18, 1960, 1903. To check: *Los Angeles Times*, Nov. 11–22, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 181 n.12). Names: Nixon, Kennedy.'
     src:
-      c: 51a9dbd7
+      c: 86166b39
       rows:
-        - 'w.kallina-kennedy-v-nixon 181: all'
-        - 'via w.kallina-kennedy-v-nixon 181 n.12: all'
+        - 'w.kallina-kennedy-v-nixon 181: 1'
+        - 'via w.kallina-kennedy-v-nixon 181 n.12: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1903: 2'
     tags: [name:nixon-richard-m, name:kennedy-john-f, state:ca, a:place:california]
   - id: cal.1960-11-16.program
     when: Nov. 16
@@ -17775,6 +18232,24 @@ entries:
       rows:
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+  - id: cal.1960-11-16.elections-1960-count
+    when: Nov. 16
+    date: '1960-11-16'
+    place: indiana
+    thread: elections-1960-count
+    also: [elections-1960]
+    c: 'Indiana''s 5th District: the Democratic district leaders decide to ask for an examination of the votes; the final official count gives George Chambers (R) the seat over Rep. Edward Roush (D) by 10 votes.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1905. Names: Chambers, Roush.'
+    tags: [name:george-o-chambers, name:roush-john-e, state:in]
+  - id: cal.1960-11-16.desegregation-schools
+    when: Nov. 16
+    date: '1960-11-16'
+    place: louisiana
+    thread: desegregation-schools
+    also: [congress]
+    c: Senator Russell Long and Representatives Brooks, Hébert, Willis and McSween, Louisiana Democrats, confer with State officials on the desegregation of the New Orleans schools.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1908. Names: Long, Brooks, Hébert, Willis, McSween.'
+    tags: [name:long-russell-b, name:brooks-overton, name:hebert-felix-e, name:willis-edwin-e, name:mcsween-harold-b, state:la, city:new-orleans]
   - id: cal.1960-11-17.latin-america
     when: Nov. 17
     date: '1960-11-17'
@@ -18394,6 +18869,23 @@ entries:
       rows:
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
         - 'w.cq-weekly-report Nov. 4, 1960, ii: 1'
+  - id: cal.1960-11-17.elections-1960-count
+    when: Nov. 17
+    date: '1960-11-17'
+    place: california
+    thread: elections-1960-count
+    also: [elections-1960]
+    c: Roger Kent, California's Democratic chairman, concedes the State's 32 electoral votes to Nixon; a nearly complete count of some 230,000 absentee ballots has put Nixon ahead, Kennedy having led in the regular balloting.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Kent, Nixon, Kennedy.'
+    tags: [name:roger-kent, name:nixon-richard-m, name:kennedy-john-f, state:ca]
+  - id: cal.1960-11-17.elections-1960-2
+    when: Nov. 17
+    date: '1960-11-17'
+    thread: elections-1960
+    also: [elections-1960-count, congress]
+    c: 'Returns: 260 Democrats and 176 Republicans in the new House, Washington''s 7th undecided, Rep. Don Magnuson (D) closely behind John Stender (R) with absentee ballots due Nov. 21–22; 30 seats to the Republicans, 8 to the Democrats, a net 22; 63 freshmen, four of them former Members, and 373 re-elected. Delegations: 29 with Democratic majorities, 17 Republican, four tied, weighty if the House chose the President; all 13 Southern delegations Democratic. Late results: Burke (D, Ky.) and Moulder (D, Mo.) re-elected; Clyde Wheeler (R) beats ex-Rep. Wickersham in Oklahoma; Blaine Peterson (D) takes Utah''s 1st.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1904–1905. CQ''s chart of the delegations by State and of the lineup in all offices: 1904–1905. Names: Don Magnuson, Stender, Burke, Moulder, Wheeler, Wickersham, Peterson.'
+    tags: [name:don-magnuson, name:stender-john-h, name:burke-frank-w, name:moulder-morgan-m, name:wheeler-clyde-a-jr, name:wickersham-victor-e, name:peterson-morris-b, state:wa, state:ky, state:mo, state:ok, state:ut, ok:fields-place]
   - id: cal.1960-11-18.cuba
     when: Nov. 18
     date: '1960-11-18'
@@ -19109,6 +19601,74 @@ entries:
     c: Four thousand U.S. marines landed in the Dominican Republic "at a critical moment in the affairs of that country's Government", by Roa's account.
     n: 'U.N. doc. [A/4581](https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf), 2 (Roa''s letter of Nov. 18, 1960). Names: Roa. Check: the day; Roa gives none, and the landing may lie before the calendar''s span.'
     tags: [name:roa-y-garcia-raul, ok:fields-place, a:polity:do]
+  - id: cal.1960-11-18.legislatures
+    when: By Nov. 18
+    date: '1960-11-18'
+    thread: legislatures
+    c: 'CQ: some observers expect pressure to enlarge the House past 435; sparing every State a loss would take 547 seats, New York 51, California 48, Pennsylvania 35. Congress may change the number at any time but would have to act in 1961 for 1962 (primaries begin April 1962). Many older Representatives are expected to retire rather than fight redrawn districts. Bills to require contiguous, roughly equal districts are proposed from time to time, and might be hard to enforce. A party in full control may gerrymander without restraint; divided control makes radical redistricting unlikely, with stalemate or compromise.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1882–1883, 1885. Check: the day. Check: CQ here gives 13 States scheduled to lose seats, elsewhere 16.'
+    tags: [ok:fields-place]
+  - id: cal.1960-11-18.legislatures-4
+    when: By Nov. 18
+    date: '1960-11-18'
+    thread: legislatures
+    c: 'CQ on the apportionment procedure: the Census Bureau gives the President the figures before Dec. 1; he sends the new apportionment to Congress in the first week of the January session, and within 15 days the Clerk of the House tells each State its number. At one seat per 30,000 people, the constitutional limit, the 1960 count would allow 5,977 Representatives. A State whose number does not change need not redistrict.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1882–1883. Check: the day.'
+  - id: cal.1960-11-18.legislatures-2
+    when: By Nov. 18
+    date: '1960-11-18'
+    thread: legislatures
+    c: 'CQ on the 16 States losing seats: each must redistrict before 1962 or elect all at large. Twelve are under one party: Alabama, Arkansas, Kentucky, Mississippi, Missouri, North Carolina, Pennsylvania and West Virginia Democratic (all but Alabama and Arkansas with Republican Representatives who might be endangered); Iowa, Kansas, Maine and New York Republican. Republicans look most exposed in Pennsylvania, though Democrats are not expected to deal roughly; Republicans are expected to cut the Democrats'' 22–21 edge in New York. Compromise likely in divided Massachusetts, Illinois, Nebraska and Minnesota.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1883, 1885. Party control by State: Chart II, 1884. Check: the day.'
+    tags: [state:al, state:ar, state:ky, state:ms, state:mo, state:nc, state:pa, state:wv, state:ia, state:ks, state:me, state:ny, state:ma, state:il, state:ne, state:mn, ok:fields-place]
+  - id: cal.1960-11-18.legislatures-3
+    when: By Nov. 18
+    date: '1960-11-18'
+    thread: legislatures
+    c: 'CQ on the nine States gaining: a new seat runs at large unless the legislature redistricts. Some States have run one new member at large rather than disturb old districts. In California Democrats plan to repay what they called Republican gerrymandering after 1950 and hope for two-thirds of 38 seats; Republican pockets may add Florida Republicans; Democrats look sure of the new Maryland and Texas seats. Arizona''s 1947 law would likely yield a Democratic seat. Hawaii faces a fight over at large or the Neighbor Islands. Democratic governors can veto in Ohio and Michigan; New Jersey''s Republican senate may force compromise.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1883, 1885. Check: the day.'
+    tags: [state:ca, state:fl, state:md, state:tx, state:az, state:hi, state:oh, state:mi, state:nj, ok:fields-place]
+  - id: cal.1960-11-18.elections-1960-2
+    when: Nov. 18
+    date: '1960-11-18'
+    place: washington
+    thread: elections-1960
+    c: '*Congressional Quarterly*''s unofficial returns as of Nov. 18: House, the 34 Senate races and 27 governorships, with winners'' percentages back to 1952; it marks as changing parties the Senate seats of Delaware (Boggs over Frear), Iowa and Wyoming (Thomson over Whitaker), and the governorships of Delaware, Illinois, Indiana, Iowa, Kansas, Massachusetts, Minnesota, New Mexico, North Dakota, Rhode Island, South Dakota and West Virginia.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1887–1899 (returns), 1900 (Senators'' percentages). Tables: House popular vote, 1887–1893, asterisks for districts that switched; Representatives'' percentages 1952–60, 1893–1898; Senate and governors, 1899; Senators'' percentages, 1900. Names: Boggs, Frear, Thomson, Whitaker. Check: Iowa''s seat was a Republican hold (Martin to Miller).'
+    tags: [state:de, state:ia, state:wy, state:il, state:in, state:ks, state:ma, state:mn, state:nm, state:nd, state:ri, state:sd, state:wv, name:boggs-james-c, name:frear-j-allen-jr, name:thomson-keith, name:raymond-b-whitaker]
+  - id: cal.1960-11-18.electoral-college-3
+    when: By Nov. 18
+    date: '1960-11-18'
+    thread: electoral-college
+    also: [succession, elections-1960]
+    c: 'CQ, from a 1956 Legislative Reference Service study by Mollie Z. Margolin: no President- or Vice President-elect has died before inauguration. Before the electors vote on Dec. 19 they may choose anyone for a dead nominee ("anything could happen"), logic perhaps favoring the running mate; votes scattered for lack of a party choice might throw the election to the House. After Dec. 19 Congress would still count a dead President-elect''s votes, and the Vice President-elect becomes President, the Vice Presidency staying empty; whether disability or refusal would make him President or acting President would be for the courts.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1901. Check: the day.'
+    tags: [ok:name-untagged]
+  - id: cal.1960-11-18.elections-1960-count
+    when: Nov. 18
+    date: '1960-11-18'
+    thread: elections-1960-count
+    also: [elections-1960, electoral-college]
+    c: 'Unofficial returns from 164,529 of the 166,078 voting units, as CQ has them: Kennedy 33,869,208 (50.1 percent) and 300 electoral votes, Nixon 33,684,561 (49.9) and 223; a plurality of 184,647; 269 electoral votes needed.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1903. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-18.electoral-college-2
+    when: By Nov. 18
+    date: '1960-11-18'
+    thread: electoral-college
+    also: [elections-1960-count, elections-1960]
+    c: With California lost to Kennedy, speculation that Southern electors might unite to withhold, or threaten to withhold, votes from him to win concessions; CQ thinks it unlikely but possible. Of his 81 Southern electors, 47 joining the Republicans would elect Nixon, and 32 voting for a third man or not at all would throw the election to the House, where each State delegation has one vote, a divided one none, the choice among the top three in electoral votes, with two-thirds of the States a quorum and a majority of all required. Electors may vote for whom they wish. Independent electors, proposed in a number of Southern States early in the year, came only in Mississippi (eight) and Alabama (six of eleven). Of the thirteen Southern States, six voted for Kennedy electors, five for Nixon, Alabama for six unpledged and five pledged, Mississippi for unpledged.
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1904. Names: Kennedy, Nixon. Check: the day.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, state:al, state:ms, state:ar, state:ga, state:la, state:nc, state:sc, state:tx, state:fl, state:ky, state:ok, state:tn, state:va, state:ca]
+  - id: cal.1960-11-18.elections-1960-count-2
+    when: By Nov. 18
+    date: '1960-11-18'
+    place: utah
+    thread: elections-1960-count
+    also: [elections-1960]
+    c: 'Utah''s 1st District: A. Walter Stevenson (R) and Republican officials announce they will try to force a recount by proving irregularities in court; the final official count gives Blaine Peterson (D) the seat by 64 votes.'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1905. Names: Stevenson, Peterson. Check: the day.'
+    tags: [name:a-walter-stevenson, name:peterson-morris-b, state:ut]
   - id: cal.1960-11-19.economy
     when: Nov. 19–22
     date: '1960-11-19'
@@ -27681,8 +28241,16 @@ entries:
     when: Nov.
     date: 1960-11
     thread: transition-and-staff
-    c: Kennedy, shortly after his election, asks Landis to study the regulatory agencies; Landis's 16-point report recommends an administrative conference.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1901. Names: Kennedy, Landis. Check: the day; the date of the report.'
+    c: 'Kennedy, shortly after his election, asks Landis to study the regulatory agencies;{3} Landis''s 16-point report recommends an administrative conference.{4} Announced Nov. 10: Landis, with a preliminary report due Dec. 15.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1901. [[w.cq-weekly-report]], Nov. 18, 1960, 1902, 1909. Names: Kennedy, Landis. Check: the day; the date of the report.'
+    src:
+      c: 3247a8a5
+      rows:
+        - 'w.cq-weekly-report Nov. 8, 1963, 1901: 3, 4'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1902, 1909: 2, 3'
     tags: [name:kennedy-john-f, name:landis-james-m, ok:fields-at]
   - id: cal.1960-11-30.cuba-bay-of-pigs-2
     when: Nov. 30

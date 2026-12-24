@@ -4877,3 +4877,20 @@ Undated in the book, for another source:
 - Mansfield's 1960 votes (cal.1960.congress-7): the roll calls' days, in the Congressional Record.
 - Mrs. Neuberger's Aug. 8 remark (cal.1960-08-08.elections-1960): the year, not given (New York Times index or Oregon papers).
 - cal.1960-08-02.governors-mo tells Long's renomination twice in its line (parts 3 and 4): an earlier merge's repeat, for an audit.
+
+## CQ Weekly Report, Nov. 18, 1960 (cq-1960-11-18, two Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- CQ's "additions" to the House returns (p. 1923) and correction on Maine (p. 1951), pencilled on the copy (pp. 1887, 1899): the later issues.
+- *New York Times*, Nov. 13, 1960, on Kennedy and Hodges (cal.1960-11-13.transition-and-staff-cabinet).
+- The Justice Department's statement of Nov. 11 and Green's letter of Nov. 12 (cal.1960-11-11.elections-1960-count-2, cal.1960-11-12.elections-1960-count); the Commerce report of Nov. 15 and the Agriculture report of Nov. 14 (cal.1960-11-15.economy-gold, cal.1960-11-14.farm); the U.S. Reports' order list for Borrow v. FCC (cal.1960-11-14.court-4); Executive Order 10894 at 25 F.R. 10913 (cal.1960-11-15.jobs-and-wages-farm-workers).
+- The *Time* item on Kennedy's turn to personalities late in the campaign (CQ, 1912): find the issue.
+
+### Dates and facts not settled
+
+- cal.1960-08.legislatures: the August preliminary report's 179,000,000 against CQ's June 16 preliminary total, about 1.5 million under 179,323,175 (CQ Weekly Report, p. 1437).
+
+### Names and facts not settled
+
+- The issue's masthead prints "Stephen Chatrnuck"; the row `stephen-chotrnuck` added to sources/people.yaml by this run is a misreading that no entry tags.
