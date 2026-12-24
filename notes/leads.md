@@ -4223,3 +4223,10 @@ Undated in the book, for another source:
 - The "Spender" whose plea swayed Rusk (XXIII, doc. 206): `cal.1961-11-30.west-new-guinea-3`. The Argentine Foreign Minister of XII, doc. 121, not named: `cal.1961-11-30.cuba-3`.
 - The year of McCone's talk with Kennedy on Tibet, "January 7" (XXII, doc. 79, n.5): `cal.1962-01-07.china-tibet`.
 - Duncan, Assistant Secretary of Agriculture, and the Secretariat's Mr. Chai, named by surname only: `cal.1961-11-30.trade`, `cal.1961-11-30.middle-east-johnson-plan-7`.
+
+## FRUS of Dec. 1-4, 1961 (frus-1961-12-1, Sonnet reader, merged Dec. 24, 2026)
+- The Bermuda memorandum of Dec. 22 (FRUS 1961-63, VII, 278-281), Schlesinger's paper (282-287) and Kaysen's (297-306), for the volume's readers: `cal.1961-12-21.europe-and-the-alliance`, `cal.1961-12-30.testing`, `cal.1962-01-17.testing`.
+- Telegrams 1520, 1840, 1651 and 1932, the first Thompson-Gromyko talks (FRUS 1961-63, XIV, 709-751): `cal.1961-12-28.berlin-and-vienna-3`.
+- Gilpatric to the Joint Chiefs, Dec. 1 (RG 330); Rostow's record of Kamel, Dec. 6 (Kennedy Library); Bagley to Taylor, Dec. 1 (Taylor Papers, T-185-69), unread: `cal.1961-12-01.testing-5`, `cal.1961-12-06.egypt-4`, `cal.1961-12-01.vietnam-macv-3`.
+- Verhaegen, *Congo 1961*, 565-569: Gizenga's speech of Nov. 29: `cal.1961-11-29.congo-5`.
+- Adenauer's letter to Kennedy after the Dec. 9 talk with de Gaulle (FRUS 1961-63, XIV, doc. 229): `cal.1961-12-09.west-germany`.
