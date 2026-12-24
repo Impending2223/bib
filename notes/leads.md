@@ -3886,3 +3886,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Time and Tide's "Africa" is dated "Feb. 30" by the page.
 - Readings of several of the Taiwan motion's sponsors, of Kagawa, Anami and Hayashi, and of the Latin American visitors and the Libyan minister named in the Taipei dispatches.
 - The originals behind the paper's digests (*Canadian Tribune*, *Avenir*, *Dagong bao*, *Yomiuri*, *Nihon Keizai*, *Knjizevne novine*, *Borba*, *Politika*) were not read.
+
+## *Cankao xiaoxi*, Feb. 27-28, 1960 (patch `2026-12-23-ckxx-1960-02-27-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Latin forms not confirmed, each with a Check or written as the page suggests: Akatsu, Ogihara Hisao, Goray, Teng Chuan-kai, Tang Tsung, Pelikán, Errázuriz, Galamno, Torres (given name), Beal and Butler (given names). Look in the national name authorities.
+- Feb. 27, 2: the Thai papers' names; the Sudanese premier 阿希德, tagged as Abboud with a Check.
+- Feb. 28, 4, item 1: the headline says the United States once allotted money for an armed conquest of Cuba; the body does not say so, and the entry leaves it out. UPI's English dispatch of Feb. 23 would settle it.
+- Feb. 28, 4, item 10: the headline says the Puerto Rico Communist Party; the dispatch is about the court at San Juan, Argentina, and the entry follows the dispatch.
