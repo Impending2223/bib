@@ -46,3 +46,7 @@ Made by reading each document again against its lines. Cross-references, source 
 - Fowler's letter to Colombo (VIII, doc. 120, n.7), Berger's letter of Mar. 31 (XXVI, doc. 234, n.2) and the Thai Working Group's report of Sept. 2, 1966 (XXVII, doc. 344, n.6): not found.
 - The date of Rusk's talk with Carrillo Flores on Cuba, "many months ago" (XXXII, doc. 313): not given.
 - The unprinted telegrams and memoranda behind "To check:" in the patch, registered in the witnesses file; none was read.
+
+## Merger, prepared (Dec. 24, 2026)
+
+Changes to the patch, not yet merged: the Apr. 14 letter (VIII, doc. 120, n.6) and Heller's three hours (Attachment A) went as words onto `cal.1967-04-11.economy-gold` and `cal.1967-04-10.economy-gold` (the add of `cal.1967-04-14.economy` dropped; `cal.1967-04-22.economy-3` keeps Colombo and van Lennep); `cal.1967-04-25.trade`, `cal.1967-04-23.greece-2` and `cal.1967-04-25.indonesia` split, each a new `-6`; held keys retagged (Burin des Roziers, Valdés, Nolte, Powell, Masters, Widman); `also: defense-abm` on `cal.1967-04-24.soviet-union`.
