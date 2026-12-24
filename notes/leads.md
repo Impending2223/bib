@@ -5686,3 +5686,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The meeting chart (p. 1958) and the desegregation chart by State (p. 1963) might make tables.
 - p. 1976's corrections with no entry to carry them to: p. 822, Vote 30, Republican yeas 41, not 44 (the vote not identified); p. 965, a "retired" Marine Corps nominee of a minor party (the party and man not named).
 - S. 743 (coal mine safety, small mines): CQ's correction has it not passed by the House; check the Congressional Record, Aug. 31, 1960 (cal.1960-08-31.labor, cal.1960-09-30.labor-4).
+
+## CQ Weekly Report, Dec. 23, 1960 (cq-1960-12-23, one Sonnet reader, merged Dec. 24, 2026)
+- Eisenhower's statement on signing the San Luis bill: Public Papers, June 3, 1960 (cal.1960-06-03.conservation).
+- CQ prints ABC's president as "Leonard H. Goldstein" (p. 1987); perhaps Leonard H. Goldenson (from memory, not checked). Check the hearing record (cal.1960-12-15.press-and-broadcasting-2).
+- The day of Seaton's dedication of the Freeport plant (cal.1960.conservation-4).
+- CQ, Dec. 23, 1960, 1989, calls the disputed Indiana seat the 6th District; its earlier issues and the calendar have the 5th (cal.1960-11-16.elections-1960-count, cal.1960-12-23.congress).
+- Whether the meetings listed ahead on p. ii were held.
