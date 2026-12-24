@@ -11917,36 +11917,15 @@ entries:
     date: 1964-10
     thread: elections-1964-goldwater
     c: 'Nixon, campaigning for Goldwater: Humphrey "a very dedicated radical."{1} Through the fall he gives more than 150 speeches for Republican candidates in 36 States, always stressing support for Goldwater while keeping apart from the more extreme positions. By the count of the votes he holds a great many chits from conservative and moderate Republicans.{2}'
-    n: '[[w.debenedetti-american-ordeal]], 98–99; [[w.carter-politics-of-rage-1995]], 325. Check: the month; DeBenedetti: during the campaign. Names: Nixon, Humphrey.'
+    n: '[[w.debenedetti-american-ordeal]], 98–99; [[w.carter-politics-of-rage-1995]], 325; [[w.ambrose-nixon]], vol. 2, 56. [[w.gellman-president-and-the-apprentice]], 568 (his campaigning for Goldwater). Check: the month; DeBenedetti: during the campaign. Names: Nixon, Humphrey.'
     src:
       c: f3e63e1e
       rows:
         - 'w.debenedetti-american-ordeal 98–99: 1'
         - 'w.carter-politics-of-rage-1995 325: 2'
+        - 'w.ambrose-nixon vol. 2, 56: all'
+        - 'w.gellman-president-and-the-apprentice 568: ?'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h]
-    conflict:
-      - field: n
-        ours: '[[w.debenedetti-american-ordeal]], 98–99; [[w.carter-politics-of-rage-1995]], 325. Check: the month; DeBenedetti: during the campaign. Names: Nixon, Humphrey.'
-        theirs: '[[w.debenedetti-american-ordeal]], 98–99; [[w.ambrose-nixon]], vol. 2, 56. [[w.gellman-president-and-the-apprentice]], 568 (his campaigning for Goldwater). Check: the month; DeBenedetti: during the campaign. Names: Nixon, Humphrey.'
-        base: '[[w.debenedetti-american-ordeal]], 98–99. Check: the month; DeBenedetti: during the campaign. Names: Nixon, Humphrey.'
-        from: git merge lists/cal/196410.yaml
-      - field: src
-        ours:
-          c: f3e63e1e
-          rows:
-            - 'w.debenedetti-american-ordeal 98–99: 1'
-            - 'w.carter-politics-of-rage-1995 325: 2'
-        theirs:
-          c: 387ab63f
-          rows:
-            - 'w.debenedetti-american-ordeal 98–99: all'
-            - 'w.ambrose-nixon vol. 2, 56: all'
-            - 'w.gellman-president-and-the-apprentice 568: ?'
-        base:
-          c: 387ab63f
-          rows:
-            - 'w.debenedetti-american-ordeal 98–99: all'
-        from: git merge lists/cal/196410.yaml
   - id: cal.1964-10.king
     when: Oct.
     date: 1964-10

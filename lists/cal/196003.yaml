@@ -893,55 +893,15 @@ entries:
     date: '1960-03-01'
     thread: elections-1960-primaries
     also: [california]
-    c: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.{1} He says he will respect Brown's favorite-son status in the interests of party unity.{2}
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.cq-weekly-report]], May 27, 1960, 928. Names: Kennedy, Brown. Check: the day; CQ has Mar. 1 at 347, Mar. 2 at 363 and 928.'
+    c: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.{1} He says he will respect Brown's favorite-son status in the interests of party unity.{2} On Mar. 2 he goes over California with Sorensen, declares himself satisfied and hours later announces he will skip its primary.{3}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.rarick-california-rising]], 193. Check: Rarick dates the announcement Mar. 2. [[w.cq-weekly-report]], May 27, 1960, 928. Names: Kennedy, Brown. Check: the day; CQ has Mar. 1 at 347, Mar. 2 at 363 and 928.'
     src:
-      c: 5c4fe641
+      c: 69db2a0c
       rows:
         - 'w.cq-weekly-report Mar. 4, 1960, 347: 1'
         - 'w.cq-weekly-report May 27, 1960, 928: 2'
+        - 'w.rarick-california-rising 193: 3'
     tags: [name:kennedy-john-f, name:brown-edmund-g, state:ca]
-    conflict:
-      - field: c
-        ours: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered. He says he will respect Brown's favorite-son status in the interests of party unity.
-        theirs: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered. On Mar. 2 he goes over California with Sorensen, declares himself satisfied and hours later announces he will skip its primary.
-        base: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.
-        from: git merge lists/cal/196003.yaml
-      - field: cuts
-        ours:
-          -
-            - 113
-            - '1'
-          -
-            - 198
-            - '2'
-        theirs:
-          -
-            - 113
-            - '1'
-          -
-            - 241
-            - '2'
-        base: null
-        from: git merge lists/cal/196003.yaml
-      - field: n
-        ours: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.cq-weekly-report]], May 27, 1960, 928. Names: Kennedy, Brown. Check: the day; CQ has Mar. 1 at 347, Mar. 2 at 363 and 928.'
-        theirs: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.rarick-california-rising]], 193. Check: Rarick dates the announcement Mar. 2. Names: Kennedy, Brown. Check: CQ, 363, says he announced it on Mar. 2.'
-        base: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. Names: Kennedy, Brown. Check: CQ, 363, says he announced it on Mar. 2.'
-        from: git merge lists/cal/196003.yaml
-      - field: src
-        ours:
-          c: 5c4fe641
-          rows:
-            - 'w.cq-weekly-report Mar. 4, 1960, 347: 1'
-            - 'w.cq-weekly-report May 27, 1960, 928: 2'
-        theirs:
-          c: 7f939729
-          rows:
-            - 'w.cq-weekly-report Mar. 4, 1960, 347: 1'
-            - 'w.rarick-california-rising 193: 2'
-        base: null
-        from: git merge lists/cal/196003.yaml
   - id: cal.1960-03-01.elections-1960
     when: Mar. 1
     date: '1960-03-01'
@@ -8482,14 +8442,14 @@ entries:
     date: '1960-03-08'
     place: washington
     thread: voting-rights
-    c: 'Johnson ends the Senate''s round-the-clock sessions, Mar. 8.{1} Mar. 10: cloture on the Douglas–Javits motion refused, [42–53](https://voteview.com/rollcall/RS0860249).{2} Humphrey and Church vote for cloture.{5} Case''s amendment, letting the Attorney General sue to protect any civil right, tabled, [55–38](https://voteview.com/rollcall/RS0860250).{3} The House takes up its bill, H.R. 8601, under an open rule, [314–93](https://voteview.com/rollcall/RH0860098).{4} Since Feb. 29 most of the time has gone to filibuster tactics and procedural roll calls; adjourning technically into a new legislative day Mar. 8, the Senate gives the Northerners rest while the Journal is read. Mar. 10, cloture fails with four of 99 absent, 22 short of the 64 needed, the first cloture vote since 1954. Johnson says nothing in his vote against cloture "forecloses another stand under other circumstances"; Dirksen, that voting against ending debate on his own bill "may seem a little awkward...but with me it''s a matter of time."{7} By party: cloture, Democrats 30–33, Republicans 12–20; the tabling, 34–28 and 21–10; the rule for H.R. 8601, 177–84 and 137–9.{6} By CQ, Southern Democrats, Northern Democrats: cloture 0–24, 30–9;{8} the tabling of Case''s amendment 24–0, 10–28.{9} CQ counts the President for tabling Case''s amendment.{10} CQ: the continuous session from Feb. 29 to Mar. 9 took 50 quorum calls.{11} CQ, a key vote: the tabling first attested Senate leaders'' resolve to limit the scope of the 1960 civil rights bill.{12} On Mar. 8 the Senate again directs the Sergeant at Arms to request absent Senators'' attendance, on Johnson''s motion, 53–3.{13} Johnson votes to table Case''s amendment.{14} Dirksen, opposing cloture on Mar. 10, urges the Senate to wait for a House-passed bill.{15} Symington, one of 31 senators of both parties who signed the Mar. 8 petition forcing the cloture vote, votes for cloture and against tabling Case''s amendment.{16}'
+    c: 'Johnson ends the Senate''s round-the-clock sessions, Mar. 8.{1} Mar. 10: cloture on the Douglas–Javits motion refused, [42–53](https://voteview.com/rollcall/RS0860249).{2} Humphrey and Church vote for cloture.{5} Case''s amendment, letting the Attorney General sue to protect any civil right, tabled, [55–38](https://voteview.com/rollcall/RS0860250).{3} The House takes up its bill, H.R. 8601, under an open rule, [314–93](https://voteview.com/rollcall/RH0860098).{4} Since Feb. 29 most of the time has gone to filibuster tactics and procedural roll calls; adjourning technically into a new legislative day Mar. 8, the Senate gives the Northerners rest while the Journal is read. Mar. 10, cloture fails with four of 99 absent, 22 short of the 64 needed, the first cloture vote since 1954. Johnson says nothing in his vote against cloture "forecloses another stand under other circumstances"; Dirksen, that voting against ending debate on his own bill "may seem a little awkward...but with me it''s a matter of time."{7} By party: cloture, Democrats 30–33, Republicans 12–20; the tabling, 34–28 and 21–10; the rule for H.R. 8601, 177–84 and 137–9.{6} By CQ, Southern Democrats, Northern Democrats: cloture 0–24, 30–9;{8} the tabling of Case''s amendment 24–0, 10–28.{9} CQ counts the President for tabling Case''s amendment.{10} CQ: the continuous session from Feb. 29 to Mar. 9 took 50 quorum calls.{11} CQ, a key vote: the tabling first attested Senate leaders'' resolve to limit the scope of the 1960 civil rights bill.{12} On Mar. 8 the Senate again directs the Sergeant at Arms to request absent Senators'' attendance, on Johnson''s motion, 53–3.{13} Johnson votes to table Case''s amendment.{14} Dirksen, opposing cloture on Mar. 10, urges the Senate to wait for a House-passed bill.{15} Symington, one of 31 senators of both parties who signed the Mar. 8 petition forcing the cloture vote, votes for cloture and against tabling Case''s amendment.{16} Russell organizes the filibuster; Talmadge says the South has "gotten the message loud and clear" that the President means to enforce civil rights laws.{17}'
     cut_from:
       '8': '7'
       '9': '7'
       '10': '7'
-    n: '[106 Cong. Rec. 5181–82](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100) (1960) (Mar. 10, 1960; the motion to table the Case amendment, 55–38); [106 Cong. Rec. 5118](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37) (1960) (Mar. 10, 1960; the cloture vote, 42–53); [106 Cong. Rec. 4933–34](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105) (1960) (Mar. 8, 1960; Johnson on ending the round-the-clock sessions). [[w.sundquist-politics-and-policy]], 248–49 (cloture refused, 42–53; Part III beaten, 55–38); [[w.mann-walls-of-jericho]], 257–58 (the session''s end; cloture refused; Case''s amendment tabled); [[w.cq-weekly-report]], Nov. 29, 1963, 2082; [[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], July 1, 1960, 1146; [[w.cq-weekly-report]], Mar. 11, 1960, 399–400. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434 (the votes by party); [[w.cq-weekly-report]], July 15, 1960, 1235; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (55–38). [[w.cq-weekly-report]], Oct. 28, 1960, 1763. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 17. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 22. [[w.cq-weekly-report]], Dec. 2, 1960, 1932. [[w.cq-weekly-report]], Dec. 2, 1960, 1933. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. [[w.cq-weekly-report]], Mar. 25, 1960, 490. [[w.cq-weekly-report]], Apr. 15, 1960, 629. [[w.cq-weekly-report]], May 6, 1960, 765, 768, 772, 777; [[w.cq-weekly-report]], May 13, 1960, 849; [[w.cq-weekly-report]], June 10, 1960, 1003, 1006; [[w.cq-weekly-report]], June 24, 1960, 1097. See [[cal.1960-02-15.voting-rights]]. Names: Johnson, Douglas, Javits, Francis Case, Humphrey, Church, Dirksen, Symington.'
+    n: '[106 Cong. Rec. 5181–82](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100) (1960) (Mar. 10, 1960; the motion to table the Case amendment, 55–38); [106 Cong. Rec. 5118](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37) (1960) (Mar. 10, 1960; the cloture vote, 42–53); [106 Cong. Rec. 4933–34](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105) (1960) (Mar. 8, 1960; Johnson on ending the round-the-clock sessions). [[w.sundquist-politics-and-policy]], 248–49 (cloture refused, 42–53; Part III beaten, 55–38); [[w.mann-walls-of-jericho]], 257–58 (the session''s end; cloture refused; Case''s amendment tabled); [[w.cq-weekly-report]], Nov. 29, 1963, 2082; [[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], July 1, 1960, 1146; [[w.cq-weekly-report]], Mar. 11, 1960, 399–400. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434 (the votes by party); [[w.cq-weekly-report]], July 15, 1960, 1235; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (55–38). [[w.cq-weekly-report]], Oct. 28, 1960, 1763. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 17. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 22. [[w.cq-weekly-report]], Dec. 2, 1960, 1932. [[w.cq-weekly-report]], Dec. 2, 1960, 1933. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. [[w.cq-weekly-report]], Mar. 25, 1960, 490. [[w.cq-weekly-report]], Apr. 15, 1960, 629. [[w.cq-weekly-report]], May 6, 1960, 765, 768, 772, 777; [[w.cq-weekly-report]], May 13, 1960, 849; [[w.cq-weekly-report]], June 10, 1960, 1003, 1006; [[w.cq-weekly-report]], June 24, 1960, 1097. [[w.gellman-president-and-the-apprentice]], 420–21 (the round-the-clock sessions, the cloture vote, Russell and Talmadge). Check: Gellman, 420, gives Talmadge''s words without a day. See [[cal.1960-02-15.voting-rights]]. Names: Johnson, Douglas, Javits, Francis Case, Humphrey, Church, Dirksen, Symington, Russell, Talmadge.'
     src:
-      c: 50ac9dff
+      c: 23230e04
       rows:
         - 'https://voteview.com/rollcall/RS0860249: 2'
         - 'https://voteview.com/rollcall/RS0860250: 3'
@@ -8524,229 +8484,8 @@ entries:
         - 'w.cq-weekly-report May 13, 1960, 849: 3'
         - 'w.cq-weekly-report June 10, 1960, 1003, 1006: 16'
         - 'w.cq-weekly-report June 24, 1960, 1097: 14'
+        - 'w.gellman-president-and-the-apprentice 420–21: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 17'
     tags: [name:johnson-lyndon-b, name:douglas-paul-h, name:javits-jacob-k, name:case-francis-h, name:humphrey-hubert-h, name:church-frank, name:dirksen-everett, name:symington-william-s, name:russell-richard-b, name:talmadge-herman-e]
-    conflict:
-      - field: c
-        ours: 'Johnson ends the Senate''s round-the-clock sessions, Mar. 8. Mar. 10: cloture on the Douglas–Javits motion refused, [42–53](https://voteview.com/rollcall/RS0860249). Humphrey and Church vote for cloture. Case''s amendment, letting the Attorney General sue to protect any civil right, tabled, [55–38](https://voteview.com/rollcall/RS0860250). The House takes up its bill, H.R. 8601, under an open rule, [314–93](https://voteview.com/rollcall/RH0860098). Since Feb. 29 most of the time has gone to filibuster tactics and procedural roll calls; adjourning technically into a new legislative day Mar. 8, the Senate gives the Northerners rest while the Journal is read. Mar. 10, cloture fails with four of 99 absent, 22 short of the 64 needed, the first cloture vote since 1954. Johnson says nothing in his vote against cloture "forecloses another stand under other circumstances"; Dirksen, that voting against ending debate on his own bill "may seem a little awkward...but with me it''s a matter of time." By party: cloture, Democrats 30–33, Republicans 12–20; the tabling, 34–28 and 21–10; the rule for H.R. 8601, 177–84 and 137–9. By CQ, Southern Democrats, Northern Democrats: cloture 0–24, 30–9; the tabling of Case''s amendment 24–0, 10–28. CQ counts the President for tabling Case''s amendment. CQ: the continuous session from Feb. 29 to Mar. 9 took 50 quorum calls. CQ, a key vote: the tabling first attested Senate leaders'' resolve to limit the scope of the 1960 civil rights bill. On Mar. 8 the Senate again directs the Sergeant at Arms to request absent Senators'' attendance, on Johnson''s motion, 53–3. Johnson votes to table Case''s amendment. Dirksen, opposing cloture on Mar. 10, urges the Senate to wait for a House-passed bill. Symington, one of 31 senators of both parties who signed the Mar. 8 petition forcing the cloture vote, votes for cloture and against tabling Case''s amendment.'
-        theirs: 'Johnson ends the Senate''s round-the-clock sessions, Mar. 8. Mar. 10: cloture on the Douglas–Javits motion refused, [42–53](https://voteview.com/rollcall/RS0860249). Humphrey and Church vote for cloture. Case''s amendment, letting the Attorney General sue to protect any civil right, tabled, [55–38](https://voteview.com/rollcall/RS0860250). The House takes up its bill, H.R. 8601, under an open rule, [314–93](https://voteview.com/rollcall/RH0860098). Since Feb. 29 most of the time has gone to filibuster tactics and procedural roll calls; adjourning technically into a new legislative day Mar. 8, the Senate gives the Northerners rest while the Journal is read. Mar. 10, cloture fails with four of 99 absent, 22 short of the 64 needed, the first cloture vote since 1954. Johnson says nothing in his vote against cloture "forecloses another stand under other circumstances"; Dirksen, that voting against ending debate on his own bill "may seem a little awkward...but with me it''s a matter of time." By party: cloture, Democrats 30–33, Republicans 12–20; the tabling, 34–28 and 21–10; the rule for H.R. 8601, 177–84 and 137–9. By CQ, Southern Democrats, Northern Democrats: cloture 0–24, 30–9; the tabling of Case''s amendment 24–0, 10–28. CQ counts the President for tabling Case''s amendment. Johnson votes to table Case''s amendment. Russell organizes the filibuster; Talmadge says the South has "gotten the message loud and clear" that the President means to enforce civil rights laws.'
-        base: 'Johnson ends the Senate''s round-the-clock sessions, Mar. 8. Mar. 10: cloture on the Douglas–Javits motion refused, [42–53](https://voteview.com/rollcall/RS0860249). Humphrey and Church vote for cloture. Case''s amendment, letting the Attorney General sue to protect any civil right, tabled, [55–38](https://voteview.com/rollcall/RS0860250). The House takes up its bill, H.R. 8601, under an open rule, [314–93](https://voteview.com/rollcall/RH0860098). Since Feb. 29 most of the time has gone to filibuster tactics and procedural roll calls; adjourning technically into a new legislative day Mar. 8, the Senate gives the Northerners rest while the Journal is read. Mar. 10, cloture fails with four of 99 absent, 22 short of the 64 needed, the first cloture vote since 1954. Johnson says nothing in his vote against cloture "forecloses another stand under other circumstances"; Dirksen, that voting against ending debate on his own bill "may seem a little awkward...but with me it''s a matter of time." By party: cloture, Democrats 30–33, Republicans 12–20; the tabling, 34–28 and 21–10; the rule for H.R. 8601, 177–84 and 137–9. By CQ, Southern Democrats, Northern Democrats: cloture 0–24, 30–9; the tabling of Case''s amendment 24–0, 10–28. CQ counts the President for tabling Case''s amendment. Johnson votes to table Case''s amendment.'
-        from: git merge lists/cal/196003.yaml
-      - field: cuts
-        ours:
-          -
-            - 59
-            - '1'
-          -
-            - 164
-            - '2'
-          -
-            - 202
-            - '5'
-          -
-            - 339
-            - '3'
-          -
-            - 450
-            - '4'
-          -
-            - 998
-            - '7'
-          -
-            - 1125
-            - '6'
-          -
-            - 1192
-            - '8'
-          -
-            - 1237
-            - '9'
-          -
-            - 1291
-            - '10'
-          -
-            - 1363
-            - '11'
-          -
-            - 1480
-            - '12'
-          -
-            - 1603
-            - '13'
-          -
-            - 1644
-            - '14'
-          -
-            - 1732
-            - '15'
-          -
-            - 1891
-            - '16'
-        theirs:
-          -
-            - 59
-            - '1'
-          -
-            - 164
-            - '2'
-          -
-            - 202
-            - '5'
-          -
-            - 339
-            - '3'
-          -
-            - 450
-            - '4'
-          -
-            - 998
-            - '7'
-          -
-            - 1125
-            - '6'
-          -
-            - 1192
-            - '8'
-          -
-            - 1237
-            - '9'
-          -
-            - 1291
-            - '10'
-          -
-            - 1332
-            - '11'
-          -
-            - 1485
-            - '12'
-        base:
-          -
-            - 59
-            - '1'
-          -
-            - 164
-            - '2'
-          -
-            - 202
-            - '5'
-          -
-            - 339
-            - '3'
-          -
-            - 450
-            - '4'
-          -
-            - 998
-            - '7'
-          -
-            - 1125
-            - '6'
-          -
-            - 1192
-            - '8'
-          -
-            - 1237
-            - '9'
-          -
-            - 1291
-            - '10'
-          -
-            - 1332
-            - '11'
-        from: git merge lists/cal/196003.yaml
-      - field: n
-        ours: '[106 Cong. Rec. 5181–82](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100) (1960) (Mar. 10, 1960; the motion to table the Case amendment, 55–38); [106 Cong. Rec. 5118](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37) (1960) (Mar. 10, 1960; the cloture vote, 42–53); [106 Cong. Rec. 4933–34](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105) (1960) (Mar. 8, 1960; Johnson on ending the round-the-clock sessions). [[w.sundquist-politics-and-policy]], 248–49 (cloture refused, 42–53; Part III beaten, 55–38); [[w.mann-walls-of-jericho]], 257–58 (the session''s end; cloture refused; Case''s amendment tabled); [[w.cq-weekly-report]], Nov. 29, 1963, 2082; [[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], July 1, 1960, 1146; [[w.cq-weekly-report]], Mar. 11, 1960, 399–400. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434 (the votes by party); [[w.cq-weekly-report]], July 15, 1960, 1235; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (55–38). [[w.cq-weekly-report]], Oct. 28, 1960, 1763. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 17. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 22. [[w.cq-weekly-report]], Dec. 2, 1960, 1932. [[w.cq-weekly-report]], Dec. 2, 1960, 1933. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. [[w.cq-weekly-report]], Mar. 25, 1960, 490. [[w.cq-weekly-report]], Apr. 15, 1960, 629. [[w.cq-weekly-report]], May 6, 1960, 765, 768, 772, 777; [[w.cq-weekly-report]], May 13, 1960, 849; [[w.cq-weekly-report]], June 10, 1960, 1003, 1006; [[w.cq-weekly-report]], June 24, 1960, 1097. See [[cal.1960-02-15.voting-rights]]. Names: Johnson, Douglas, Javits, Francis Case, Humphrey, Church, Dirksen, Symington.'
-        theirs: '[106 Cong. Rec. 5181–82](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100) (1960) (Mar. 10, 1960; the motion to table the Case amendment, 55–38); [106 Cong. Rec. 5118](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37) (1960) (Mar. 10, 1960; the cloture vote, 42–53); [106 Cong. Rec. 4933–34](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105) (1960) (Mar. 8, 1960; Johnson on ending the round-the-clock sessions). [[w.sundquist-politics-and-policy]], 248–49 (cloture refused, 42–53; Part III beaten, 55–38); [[w.mann-walls-of-jericho]], 257–58 (the session''s end; cloture refused; Case''s amendment tabled); [[w.cq-weekly-report]], Nov. 29, 1963, 2082; [[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], July 1, 1960, 1146; [[w.cq-weekly-report]], Mar. 11, 1960, 399–400. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434 (the votes by party); [[w.cq-weekly-report]], July 15, 1960, 1235; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (55–38). [[w.cq-weekly-report]], Oct. 28, 1960, 1763. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. [[w.gellman-president-and-the-apprentice]], 420–21 (the round-the-clock sessions, the cloture vote, Russell and Talmadge). Check: Gellman, 420, gives Talmadge''s words without a day. See [[cal.1960-02-15.voting-rights]]. Names: Johnson, Douglas, Javits, Francis Case, Humphrey, Church, Dirksen, Russell, Talmadge.'
-        base: '[106 Cong. Rec. 5181–82](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100) (1960) (Mar. 10, 1960; the motion to table the Case amendment, 55–38); [106 Cong. Rec. 5118](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37) (1960) (Mar. 10, 1960; the cloture vote, 42–53); [106 Cong. Rec. 4933–34](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105) (1960) (Mar. 8, 1960; Johnson on ending the round-the-clock sessions). [[w.sundquist-politics-and-policy]], 248–49 (cloture refused, 42–53; Part III beaten, 55–38); [[w.mann-walls-of-jericho]], 257–58 (the session''s end; cloture refused; Case''s amendment tabled); [[w.cq-weekly-report]], Nov. 29, 1963, 2082; [[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], July 1, 1960, 1146; [[w.cq-weekly-report]], Mar. 11, 1960, 399–400. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434. [[w.cq-weekly-report]], Mar. 11, 1960, 432, 434 (the votes by party); [[w.cq-weekly-report]], July 15, 1960, 1235; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (55–38). [[w.cq-weekly-report]], Oct. 28, 1960, 1763. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. See [[cal.1960-02-15.voting-rights]]. Names: Johnson, Douglas, Javits, Francis Case, Humphrey, Church, Dirksen.'
-        from: git merge lists/cal/196003.yaml
-      - field: src
-        ours:
-          c: 50ac9dff
-          rows:
-            - 'https://voteview.com/rollcall/RS0860249: 2'
-            - 'https://voteview.com/rollcall/RS0860250: 3'
-            - 'https://voteview.com/rollcall/RH0860098: 4'
-            - 'w.sundquist-politics-and-policy 248–49: 2, 3'
-            - 'w.mann-walls-of-jericho 257–58: 1, 2, 3'
-            - 'via w.mann-walls-of-jericho 257 n.a-partial-southern-victory-seemed-assured.a: 1'
-            - 'via w.mann-walls-of-jericho 257 n.a-partial-southern-victory-seemed-assured.b: 2, 3'
-            - 'via w.mann-walls-of-jericho 258 n.the-first-on-cloture-since-1954.a: 2'
-            - 'via w.mann-walls-of-jericho 258 n.the-first-on-cloture-since-1954.b: 2'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105: 1'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37: 2'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100: 3'
-            - 'w.cq-weekly-report July 1, 1960, 1146: 2'
-            - 'w.cq-weekly-report July 1, 1960, 1144: 5, 6'
-            - 'w.cq-weekly-report Mar. 11, 1960, 399–400: 6, 7'
-            - 'w.cq-weekly-report Mar. 11, 1960, 432, 434: 2, 6'
-            - 'w.cq-weekly-report July 15, 1960, 1235: 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1628: 2, 3, 5, 8, 9, 10'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1662: 9'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1763: 6'
-            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 17: 1, 11'
-            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 21: 3, 12'
-            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 22: 3'
-            - 'w.cq-weekly-report Dec. 2, 1960, 1932: 13'
-            - 'w.cq-weekly-report Dec. 2, 1960, 1933: 4'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2082: 14'
-            - 'w.cq-weekly-report Dec. 13, 1963, 2174, 2178: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14'
-            - 'w.cq-weekly-report Mar. 25, 1960, 490: 6, date'
-            - 'w.cq-weekly-report Apr. 15, 1960, 629: 1'
-            - 'w.cq-weekly-report May 6, 1960, 765, 768, 772, 777: 2'
-            - 'w.cq-weekly-report May 13, 1960, 849: 3'
-            - 'w.cq-weekly-report June 10, 1960, 1003, 1006: 16'
-            - 'w.cq-weekly-report June 24, 1960, 1097: 14'
-        theirs:
-          c: f745f3bb
-          rows:
-            - 'https://voteview.com/rollcall/RS0860249: 2'
-            - 'https://voteview.com/rollcall/RS0860250: 3'
-            - 'https://voteview.com/rollcall/RH0860098: 4'
-            - 'w.sundquist-politics-and-policy 248–49: 2, 3'
-            - 'w.mann-walls-of-jericho 257–58: 1, 2, 3'
-            - 'via w.mann-walls-of-jericho 257 n.a-partial-southern-victory-seemed-assured.a: 1'
-            - 'via w.mann-walls-of-jericho 257 n.a-partial-southern-victory-seemed-assured.b: 2, 3'
-            - 'via w.mann-walls-of-jericho 258 n.the-first-on-cloture-since-1954.a: 2'
-            - 'via w.mann-walls-of-jericho 258 n.the-first-on-cloture-since-1954.b: 2'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105: 1'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37: 2'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100: 3'
-            - 'w.cq-weekly-report July 1, 1960, 1146: 2'
-            - 'w.cq-weekly-report July 1, 1960, 1144: 5, 6'
-            - 'w.cq-weekly-report Mar. 11, 1960, 399–400: 7'
-            - 'w.cq-weekly-report Mar. 11, 1960, 432, 434: 2, 6'
-            - 'w.cq-weekly-report July 15, 1960, 1235: 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1628: 2, 5, 3, 8, 9, 10'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1662: 9'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1763: 6'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2082: 11'
-            - 'w.cq-weekly-report Dec. 13, 1963, 2174, 2178: 1, 2, 5, 3, 4, 7, 6, 8, 9, 10, 11'
-            - 'w.gellman-president-and-the-apprentice 420–21: 1, 2, 5, 3, 4, 7, 6, 8, 9, 10, 11, 12'
-        base:
-          c: bef9a3b9
-          rows:
-            - 'https://voteview.com/rollcall/RS0860249: 2'
-            - 'https://voteview.com/rollcall/RS0860250: 3'
-            - 'https://voteview.com/rollcall/RH0860098: 4'
-            - 'w.sundquist-politics-and-policy 248–49: 2, 3'
-            - 'w.mann-walls-of-jericho 257–58: 1, 2, 3'
-            - 'via w.mann-walls-of-jericho 257 n.a-partial-southern-victory-seemed-assured.a: 1'
-            - 'via w.mann-walls-of-jericho 257 n.a-partial-southern-victory-seemed-assured.b: 2, 3'
-            - 'via w.mann-walls-of-jericho 258 n.the-first-on-cloture-since-1954.a: 2'
-            - 'via w.mann-walls-of-jericho 258 n.the-first-on-cloture-since-1954.b: 2'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-6-1.pdf#page=105: 1'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=37: 2'
-            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-8-1.pdf#page=100: 3'
-            - 'w.cq-weekly-report July 1, 1960, 1146: 2'
-            - 'w.cq-weekly-report July 1, 1960, 1144: 5, 6'
-            - 'w.cq-weekly-report Mar. 11, 1960, 399–400: 7'
-            - 'w.cq-weekly-report Mar. 11, 1960, 432, 434: 2, 6'
-            - 'w.cq-weekly-report July 15, 1960, 1235: 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1628: 2, 5, 3, 8, 9, 10'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1662: 9'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1763: 6'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2082: 11'
-            - 'w.cq-weekly-report Dec. 13, 1963, 2174, 2178: 1, 2, 5, 3, 4, 7, 6, 8, 9, 10, 11'
-        from: git merge lists/cal/196003.yaml
     short: cloture refused
   - id: cal.1960-03-08.elections-1960
     when: Mar. 8
@@ -19305,7 +19044,7 @@ entries:
     cut_from:
       '8': '4'
       '9': '4'
-    n: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 300–301 (the bill). [[w.sundquist-politics-and-policy]], 246 (a "moderate" bill); [[w.cq-weekly-report]], Mar. 18, 1960, 437, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 437, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 448. [[w.cq-weekly-report]], May 6, 1960, 761 (biracial conferences; orderly assembly constitutional). To check: [[w.burk-eisenhower-administration-and-black]]; [[w.nichols-matter-of-justice]]. Check: Sundquist, 246 n.82, prints the page 93. See [[cal.1960-02-01.sit-ins]]. Names: Eisenhower.'
+    n: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 300–301 (the bill). [[w.sundquist-politics-and-policy]], 246 (a "moderate" bill); [[w.cq-weekly-report]], Mar. 18, 1960, 437, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 437, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 448. [[w.cq-weekly-report]], May 6, 1960, 761 (biracial conferences; orderly assembly constitutional); [[w.gellman-president-and-the-apprentice]], 420–21 (sympathy with the sit-ins; moderation). To check: [[w.burk-eisenhower-administration-and-black]]; [[w.nichols-matter-of-justice]]. Check: Sundquist, 246 n.82, prints the page 93. See [[cal.1960-02-01.sit-ins]]. Names: Eisenhower.'
     src:
       c: 779484dd
       rows:
@@ -19316,36 +19055,8 @@ entries:
         - 'w.cq-weekly-report Mar. 18, 1960, 448: 7'
         - 'w.cq-weekly-report May 6, 1960, 761: 8'
         - 'w.cq-weekly-report May 6, 1960, 761 (biracial conferences; orderly assembly constitutional): 3'
+        - 'w.gellman-president-and-the-apprentice 420–21: ?'
     tags: [name:eisenhower-dwight-d]
-    conflict:
-      - field: n
-        ours: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 300–301 (the bill). [[w.sundquist-politics-and-policy]], 246 (a "moderate" bill); [[w.cq-weekly-report]], Mar. 18, 1960, 437, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 437, 450. [[w.cq-weekly-report]], Mar. 18, 1960, 448. [[w.cq-weekly-report]], May 6, 1960, 761 (biracial conferences; orderly assembly constitutional). To check: [[w.burk-eisenhower-administration-and-black]]; [[w.nichols-matter-of-justice]]. Check: Sundquist, 246 n.82, prints the page 93. See [[cal.1960-02-01.sit-ins]]. Names: Eisenhower.'
-        theirs: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 300–301 (the bill). [[w.sundquist-politics-and-policy]], 246 (a "moderate" bill); [[w.gellman-president-and-the-apprentice]], 420–21 (sympathy with the sit-ins; moderation). To check: [[w.burk-eisenhower-administration-and-black]]; [[w.nichols-matter-of-justice]]. Check: Sundquist, 246 n.82, prints the page 93. See [[cal.1960-02-01.sit-ins]]. Names: Eisenhower.'
-        base: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 300–301 (the bill). [[w.sundquist-politics-and-policy]], 246 (a "moderate" bill). To check: [[w.burk-eisenhower-administration-and-black]]; [[w.nichols-matter-of-justice]]. Check: Sundquist, 246 n.82, prints the page 93. See [[cal.1960-02-01.sit-ins]]. Names: Eisenhower.'
-        from: git merge lists/cal/196003.yaml
-      - field: src
-        ours:
-          c: 779484dd
-          rows:
-            - 'w.sundquist-politics-and-policy 246: 2'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345: 1, 2, 8, 9'
-            - 'w.cq-weekly-report Mar. 18, 1960, 450: 5'
-            - 'w.cq-weekly-report Mar. 18, 1960, 437, 450: 3, 6'
-            - 'w.cq-weekly-report Mar. 18, 1960, 448: 7'
-            - 'w.cq-weekly-report May 6, 1960, 761: 8'
-            - 'w.cq-weekly-report May 6, 1960, 761 (biracial conferences; orderly assembly constitutional): 3'
-        theirs:
-          c: 111c1a6e
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345: 1, 2'
-            - 'w.sundquist-politics-and-policy 246: 2'
-            - 'w.gellman-president-and-the-apprentice 420–21: ?'
-        base:
-          c: 111c1a6e
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345: 1, 2'
-            - 'w.sundquist-politics-and-policy 246: 2'
-        from: git merge lists/cal/196003.yaml
     short: Eisenhower asked
     time_range:
       - 1960-03-16T15:30Z
@@ -21023,9 +20734,9 @@ entries:
       '10': '9'
       '11': '9'
       '12': '9'
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 15, 19). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved); [[w.ambrose-nixon-1987]], 550; [[w.hsca-final-report]], 131 (a covert program sanctioned by Eisenhower, then Kennedy, carried out chiefly by the CIA); [[w.hsca-final-report]], 25; [[w.hsca-final-report]], 105. [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50); Nixon, "Cuba, Castro and John F. Kennedy," 288 (cited by [[w.ambrose-nixon-1987]], 550 n.54); [[w.ambrose-eisenhower]], II, 557 (cited by [[w.ambrose-nixon-1987]], 550 n.55). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 15, 19). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved); [[w.ambrose-nixon-1987]], 550; [[w.hsca-final-report]], 131 (a covert program sanctioned by Eisenhower, then Kennedy, carried out chiefly by the CIA); [[w.hsca-final-report]], 25; [[w.hsca-final-report]], 105; [[w.gellman-president-and-the-apprentice]], 548 (the proposals, six to eight months, the budget, the training of some 300 in Guatemala to follow; the papers taken away, Swan Island, the drops and raids). [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50); Nixon, "Cuba, Castro and John F. Kennedy," 288 (cited by [[w.ambrose-nixon-1987]], 550 n.54); [[w.ambrose-eisenhower]], II, 557 (cited by [[w.ambrose-nixon-1987]], 550 n.55). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
     src:
-      c: 569368cb
+      c: 2703c650
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
@@ -21060,6 +20771,7 @@ entries:
         - 'w.hsca-final-report 131: 1'
         - 'w.hsca-final-report 25: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
         - 'w.hsca-final-report 105: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+        - 'w.gellman-president-and-the-apprentice 548: 16'
     gloss:
       title: Commentary
       text:
@@ -21068,117 +20780,6 @@ entries:
         - 'Jackson (1973): Gray, present at the meeting, made it clear that the President approved no more than planning and preparation, then or later, and did not approve the carrying out of the invasion before the end of his administration ([[w.jackson-allen-welsh-dulles-as]], 118).'
         - 'Poole (2011): the plan "patterned after" the effort that drove the Arbenz regime from Guatemala in 1954 ([[w.poole-joint-chiefs-of-staff]], 108).'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:herter-christian-a, name:dulles-allen-w, name:bissell-richard-m-jr, name:castro-fidel, name:anderson-robert-b, name:rubottom-roy-r-jr, name:gray-gordon, a:polity:cu]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 15, 19). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved); [[w.ambrose-nixon-1987]], 550; [[w.hsca-final-report]], 131 (a covert program sanctioned by Eisenhower, then Kennedy, carried out chiefly by the CIA); [[w.hsca-final-report]], 25; [[w.hsca-final-report]], 105. [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50); Nixon, "Cuba, Castro and John F. Kennedy," 288 (cited by [[w.ambrose-nixon-1987]], 550 n.54); [[w.ambrose-eisenhower]], II, 557 (cited by [[w.ambrose-nixon-1987]], 550 n.55). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
-        theirs: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 15, 19). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved); [[w.ambrose-nixon-1987]], 550; [[w.gellman-president-and-the-apprentice]], 548 (the proposals, six to eight months, the budget, the training of some 300 in Guatemala to follow; the papers taken away, Swan Island, the drops and raids). [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50); Nixon, "Cuba, Castro and John F. Kennedy," 288 (cited by [[w.ambrose-nixon-1987]], 550 n.54); [[w.ambrose-eisenhower]], II, 557 (cited by [[w.ambrose-nixon-1987]], 550 n.55). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
-        base: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 15, 19). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved); [[w.ambrose-nixon-1987]], 550. [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50); Nixon, "Cuba, Castro and John F. Kennedy," 288 (cited by [[w.ambrose-nixon-1987]], 550 n.54); [[w.ambrose-eisenhower]], II, 557 (cited by [[w.ambrose-nixon-1987]], 550 n.55). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
-        from: git merge lists/cal/196003.yaml
-      - field: src
-        ours:
-          c: 569368cb
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
-            - 'w.watson-into-the-missile-age 764: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147a: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147b: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147c: 1'
-            - 'via w.watson-into-the-missile-age 764 n.147d: 1'
-            - 'w.nixon-rn 203: 1, 5, 7'
-            - 'w.fursenko-one-hell-of-a 43–44: 1, 2, 4, 5, 6'
-            - 'via w.fursenko-one-hell-of-a 44 n.35: 1, 5, 6'
-            - 'w.jones-bay-of-pigs 19: 1, 2, 3, 4, 5'
-            - 'via w.jones-bay-of-pigs 19 n.24c: 1, 2, 3, 4, 5'
-            - 'via w.jones-bay-of-pigs 19 n.24d: 1, 2, 3, 4, 5'
-            - 'w.bissell-reflections-of-a-cold 153: 1, 2, 3, 6, 7'
-            - 'w.nixon-six-crises 352: 1, 5'
-            - 'w.paterson-contesting-castro 258: 1, 5'
-            - 'w.fursenko-khrushchevs-cold-war 304: 1, 2'
-            - 'w.poole-joint-chiefs-of-staff 108: 1, 5, date'
-            - 'w.pfeiffer-official-history-of-the III, 72–74: ?'
-            - 'w.pfeiffer-official-history-of-the III, 75–76: 8'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d486: 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, date, place, time'
-            - 'w.pfeiffer-official-history-of-the III, 73–74: 10, 11, 12'
-            - 'w.pfeiffer-official-history-of-the III, 207: 1'
-            - 'w.pfeiffer-official-history-of-the III, 248–49, 249 n.7: 11'
-            - 'w.jackson-allen-welsh-dulles-as 118: 13'
-            - 'w.eisenhower-white-house-years 533: date'
-            - 'w.rust-before-the-quagmire 159 n.5: ?'
-            - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
-            - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 14, 15'
-            - 'w.hsca-final-report 131: 1'
-            - 'w.hsca-final-report 25: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
-            - 'w.hsca-final-report 105: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
-        theirs:
-          c: 2703c650
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
-            - 'w.watson-into-the-missile-age 764: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147a: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147b: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147c: 1'
-            - 'via w.watson-into-the-missile-age 764 n.147d: 1'
-            - 'w.nixon-rn 203: 1, 5, 7'
-            - 'w.fursenko-one-hell-of-a 43–44: 1, 2, 4, 5, 6'
-            - 'via w.fursenko-one-hell-of-a 44 n.35: 1, 5, 6'
-            - 'w.jones-bay-of-pigs 19: 1, 2, 3, 4, 5'
-            - 'via w.jones-bay-of-pigs 19 n.24c: 1, 2, 3, 4, 5'
-            - 'via w.jones-bay-of-pigs 19 n.24d: 1, 2, 3, 4, 5'
-            - 'w.bissell-reflections-of-a-cold 153: 1, 2, 3, 6, 7'
-            - 'w.nixon-six-crises 352: 1, 5'
-            - 'w.paterson-contesting-castro 258: 1, 5'
-            - 'w.fursenko-khrushchevs-cold-war 304: 1, 2'
-            - 'w.poole-joint-chiefs-of-staff 108: 1, 5, date'
-            - 'w.pfeiffer-official-history-of-the III, 72–74: ?'
-            - 'w.pfeiffer-official-history-of-the III, 75–76: 8'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d486: 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, date, place, time'
-            - 'w.pfeiffer-official-history-of-the III, 73–74: 10, 11, 12'
-            - 'w.pfeiffer-official-history-of-the III, 207: 1'
-            - 'w.pfeiffer-official-history-of-the III, 248–49, 249 n.7: 11'
-            - 'w.jackson-allen-welsh-dulles-as 118: 13'
-            - 'w.eisenhower-white-house-years 533: date'
-            - 'w.rust-before-the-quagmire 159 n.5: ?'
-            - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
-            - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 14, 15'
-            - 'w.gellman-president-and-the-apprentice 548: 16'
-        base:
-          c: 569368cb
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
-            - 'w.watson-into-the-missile-age 764: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147a: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147b: 1, 2, 4, 5'
-            - 'via w.watson-into-the-missile-age 764 n.147c: 1'
-            - 'via w.watson-into-the-missile-age 764 n.147d: 1'
-            - 'w.nixon-rn 203: 1, 5, 7'
-            - 'w.fursenko-one-hell-of-a 43–44: 1, 2, 4, 5, 6'
-            - 'via w.fursenko-one-hell-of-a 44 n.35: 1, 5, 6'
-            - 'w.jones-bay-of-pigs 19: 1, 2, 3, 4, 5'
-            - 'via w.jones-bay-of-pigs 19 n.24c: 1, 2, 3, 4, 5'
-            - 'via w.jones-bay-of-pigs 19 n.24d: 1, 2, 3, 4, 5'
-            - 'w.bissell-reflections-of-a-cold 153: 1, 2, 3, 6, 7'
-            - 'w.nixon-six-crises 352: 1, 5'
-            - 'w.paterson-contesting-castro 258: 1, 5'
-            - 'w.fursenko-khrushchevs-cold-war 304: 1, 2'
-            - 'w.poole-joint-chiefs-of-staff 108: 1, 5, date'
-            - 'w.pfeiffer-official-history-of-the III, 72–74: ?'
-            - 'w.pfeiffer-official-history-of-the III, 75–76: 8'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d486: 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, date, place, time'
-            - 'w.pfeiffer-official-history-of-the III, 73–74: 10, 11, 12'
-            - 'w.pfeiffer-official-history-of-the III, 207: 1'
-            - 'w.pfeiffer-official-history-of-the III, 248–49, 249 n.7: 11'
-            - 'w.jackson-allen-welsh-dulles-as 118: 13'
-            - 'w.eisenhower-white-house-years 533: date'
-            - 'w.rust-before-the-quagmire 159 n.5: ?'
-            - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
-            - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 14, 15'
-        from: git merge lists/cal/196003.yaml
     short: the program of Mar. 17
     time_zone: America/New_York
   - id: cal.1960-03-17.vietnam
@@ -29567,7 +29168,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (51–43; D 27–35, R 24–8). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 17. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 22. [[w.cq-weekly-report]], Nov. 29, 1963, 2082. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178; [[w.cq-weekly-report]], Mar. 25, 1960, 468. [[w.cq-weekly-report]], Mar. 25, 1960, 468. [[w.cq-weekly-report]], May 6, 1960, 770, 771; [[w.cq-weekly-report]], May 13, 1960, 849; [[w.cq-weekly-report]], June 10, 1960, 1006; [[w.cq-weekly-report]], June 24, 1960, 1097. Names: Humphrey, Morse, Javits, Clark, Eisenhower, Johnson, Morse, Javits, Clark, Rogers, Dirksen, Symington.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (51–43; D 27–35, R 24–8). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 17. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 22. [[w.cq-weekly-report]], Nov. 29, 1963, 2082. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178; [[w.cq-weekly-report]], Mar. 25, 1960, 468. [[w.cq-weekly-report]], Mar. 25, 1960, 468. [[w.cq-weekly-report]], May 6, 1960, 770, 771; [[w.cq-weekly-report]], May 13, 1960, 849; [[w.cq-weekly-report]], June 10, 1960, 1006; [[w.cq-weekly-report]], June 24, 1960, 1097. [[w.gellman-president-and-the-apprentice]], 420 (the referee proposal). Names: Humphrey, Morse, Javits, Clark, Eisenhower, Johnson, Morse, Javits, Clark, Rogers, Dirksen, Symington.'
     src:
       c: 714e96b8
       rows:
@@ -29584,49 +29185,9 @@ entries:
         - 'w.cq-weekly-report May 13, 1960, 849: 3'
         - 'w.cq-weekly-report June 10, 1960, 1006: 8'
         - 'w.cq-weekly-report June 24, 1960, 1097: 3, 5'
+        - 'w.gellman-president-and-the-apprentice 420: ?'
     tags: [name:humphrey-hubert-h, name:morse-wayne, name:javits-jacob-k, name:clark-joseph-s, name:eisenhower-dwight-d, name:johnson-lyndon-b, name:rogers-william-p, name:dirksen-everett, name:symington-william-s]
     aliases: [cal.1960-03-24.voting-rights-4]
-    conflict:
-      - field: n
-        ours: '[[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (51–43; D 27–35, R 24–8). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 17. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 22. [[w.cq-weekly-report]], Nov. 29, 1963, 2082. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178; [[w.cq-weekly-report]], Mar. 25, 1960, 468. [[w.cq-weekly-report]], Mar. 25, 1960, 468. [[w.cq-weekly-report]], May 6, 1960, 770, 771; [[w.cq-weekly-report]], May 13, 1960, 849; [[w.cq-weekly-report]], June 10, 1960, 1006; [[w.cq-weekly-report]], June 24, 1960, 1097. Names: Humphrey, Morse, Javits, Clark, Eisenhower, Johnson, Morse, Javits, Clark, Rogers, Dirksen, Symington.'
-        theirs: '[[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (51–43; D 27–35, R 24–8). [[w.cq-weekly-report]], Nov. 29, 1963, 2082. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. [[w.gellman-president-and-the-apprentice]], 420 (the referee proposal). Names: Humphrey, Morse, Javits, Clark, Johnson.'
-        base: '[[w.cq-weekly-report]], July 1, 1960, 1144; [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (51–43; D 27–35, R 24–8). [[w.cq-weekly-report]], Nov. 29, 1963, 2082. [[w.cq-weekly-report]], Dec. 13, 1963, 2174, 2178. Names: Humphrey, Morse, Javits, Clark, Johnson.'
-        from: git merge lists/cal/196003.yaml
-      - field: src
-        ours:
-          c: 714e96b8
-          rows:
-            - 'w.cq-weekly-report July 1, 1960, 1144: 2, 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1628: 3, 5'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1662: 2'
-            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 17: 3'
-            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 21: 3, 6'
-            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 22: 3'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2082: 2, 5'
-            - 'w.cq-weekly-report Dec. 13, 1963, 2174, 2178: 2, 3, 4, 5'
-            - 'w.cq-weekly-report Mar. 25, 1960, 468: 3, 7'
-            - 'w.cq-weekly-report May 6, 1960, 770, 771: 3'
-            - 'w.cq-weekly-report May 13, 1960, 849: 3'
-            - 'w.cq-weekly-report June 10, 1960, 1006: 8'
-            - 'w.cq-weekly-report June 24, 1960, 1097: 3, 5'
-        theirs:
-          c: cbf725e2
-          rows:
-            - 'w.cq-weekly-report July 1, 1960, 1144: 3, 4, 2'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1628: 3, 5'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1662: 2'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2082: 2, 5'
-            - 'w.cq-weekly-report Dec. 13, 1963, 2174, 2178: 3, 4, 2, 5'
-            - 'w.gellman-president-and-the-apprentice 420: ?'
-        base:
-          c: cbf725e2
-          rows:
-            - 'w.cq-weekly-report July 1, 1960, 1144: 3, 4, 2'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1628: 3, 5'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1662: 2'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2082: 2, 5'
-            - 'w.cq-weekly-report Dec. 13, 1963, 2174, 2178: 3, 4, 2, 5'
-        from: git merge lists/cal/196003.yaml
   - id: cal.1960-03-24.transportation
     when: Mar. 24
     date: '1960-03-24'
