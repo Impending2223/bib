@@ -5761,3 +5761,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XIX, 63: Eban, *An Autobiography*, 348-350, and *Personal Witness*, 382-383, for the talk with Rusk at 5 p.m. May 25.
 - XIX, 64: the memoranda of the working dinner and of Eban's private talk with Eugene Rostow are not printed (RG 59, POL ISR-US; NSF, Middle East Crisis, Vol. II).
 - XXXIV, 289: the list of the further 25 countries asked to sign the Declaration (Tab C, not printed).
+
+## FRUS documents of May 27-30, 1967 (frus-1967-05-10, Dec. 24, 2026)
+
+- XIX, 100, n.3: the Department's circular 202592 to area posts, its date not given (XIX, 60, n.6) (cal.1967-05-30.middle-east-six-day-war-2).
+- XII, 272: Wilson, *The Chariot of Israel*, 346-347, on his talks with Johnson, not held (cal.1967-06-02.middle-east).
+- XIX, 90, n.3: Eshkol's May 28 broadcast, *Israel's Foreign Relations: Selected Documents, 1947-1974*, 773-774, not held; FRUS only says "apparently" (cal.1967-05-28.middle-east-six-day-war-4).
+
+## FRUS of May 31, 1967 (frus-1967-05-11, merged Dec. 24, 2026)
+
+- `cal.1967.greece`: the days of Talbot's meetings with Kollias, Pattakos, Makarezos, Spandidakis and Papadopoulos, and of his return: Greek Desk Files, Lot 69 D 553.
+- `cal.1967-05-31.middle-east-six-day-war`: the day and hour of the *Intrepid*'s passage of Suez: the ship's log or the Sixth Fleet record.
+- `cal.1967-05-31.middle-east-six-day-war-17`: XIX doc. 113 prints S/7919 for both the U.S. and the UAR resolutions; the UAR resolution's number is in the U.N. documents.
+- `cal.1967-05-31.australia-new-zealand`: Rostow's memoranda to Johnson of May 31 (the equalization tax) and May 26 (Whitlam), LBJ Library (XXVII doc. 23 nn.4, 6).

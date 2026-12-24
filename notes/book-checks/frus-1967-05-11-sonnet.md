@@ -22,7 +22,7 @@ No calendar entry cited any of the 17 documents before this patch. One existing 
 
 ## Register rows added (`sources/people.yaml`)
 
-john-tsouderos, mohammed-bin-faisal, owens (apart from the three Owens already held). Tagged with held keys instead, the reader's rows to come out at the merge: pinchas-sapir (sapir-pinhas), gough-whitlam (whitlam-gough), donald-a-wehmeyer (wehmeyer-donald-a), yuli-daniel (daniel). "Walsh" (initialed for Rusk, XIX docs. 111, 112) is not tagged: XIX's list of persons has John C. Walsh, Deputy Executive Secretary; the series' key is walsh-john-p.
+john-tsouderos, mohammed-bin-faisal, owens (apart from the three Owens already held). Tagged with held keys instead, the reader's rows to come out at the merge: pinchas-sapir (sapir-pinhas), gough-whitlam (whitlam-gough), donald-a-wehmeyer (wehmeyer-donald-a), yuli-daniel (daniel). "Walsh" (initialed for Rusk, XIX docs. 111, 112) is tagged walsh-john-p, the office being in the Executive Secretariat: XIX's list of persons prints John C. Walsh, Deputy Executive Secretary (Check on the entry).
 
 ## Merger (before the merge)
 

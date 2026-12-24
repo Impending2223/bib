@@ -22,13 +22,13 @@ The list was made by going through each document and its footnotes beside the li
 
 | Where | Date | Unit | Ground |
 |---|---|---|---|
-| Source notes of the 27 documents | 1967 | drafting, clearance, approval, distribution, repeat and receipt lines | C9, the handling of the record (in the notes where useful) |
+| Source notes of the 27 documents | 1967 | drafting, clearance, approval, distribution, repeat and receipt lines | C10, covering papers: the record's own handling, nothing of its own (C9; in the notes where useful) |
 
 ## Leads (C32)
 
 ### National
 
-- V, 192: Nguyễn Văn Kiểu's name is given its marks without a page that prints them ("Check:" in the entry).
+- V, 192: Nguyen Van Kieu is given without marks, no register or Vietnamese source read having them ("Check:" in the entry); the people row prints them.
 - XXIX, pt. 1, 118: the day of Yu Chin-o's demands is not given; the Embassy's finding on the irregularities may or may not be Airgram A-33 of July 20 ("Check:").
 - XXXII, 203: the day of BRUC's boycott decision, after May 5, is not given.
 - XXV, 544, n.3: "See me" is the box checked on both loans; the day and terms of the approval, by June 22, are in telegram 214155 to Kabul.
