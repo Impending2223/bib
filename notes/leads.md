@@ -4071,3 +4071,33 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Dates to check
 
 - Strauss against developing Blue Streak further (p. 156 n.10) is told "By Feb. 7"; the day he said it is open. With [[cal.1961-02-07.space-3]].
+
+## Documents diplomatiques français 1960, tome II, nos. 1-15 (ddf-1960-2a, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-2a-sonnet.md)
+
+### Unsourced or undated (no source read dates them)
+
+- Novotný's and Fierlinger's visits to China, where Czech leaders showed sympathy for Peking's theses (nos. 2-3). With [[cal.1960-07-02.china-moscow-1960]].
+- Contacts with Pompidou and others at the time of the early 1960 approaches (no. 7, p. 23 n.1, citing Lacouture, III, 107). With [[cal.1960-02.france-2]].
+- A note of the Syndicat national des éditeurs of Nov. 21 on French books in Yugoslavia, the year not given (no. 13, p. 47 n.3). With [[cal.1960-06.yugoslavia-2]].
+
+### Dates to check
+
+- Khrushchev's speech at Bucharest: June 23 (no. 10, p. 41 n.2) or June 21 (tome I). With [[cal.1960-06-20.soviet-union]].
+- The speech of May 28 that no. 11, p. 43, calls one to the Supreme Soviet: whether it is that of [[cal.1960-05-28.soviet-union-2]].
+- The days of Aoueini's talk with Boisséson and of Lon Nol's talk with General Chase. With [[cal.1960-04-01.lebanon]] and [[cal.1960-07-06.cambodia-2]].
+
+### Records not yet read
+
+- The other version of the instructions to Moris (no. 7, p. 20 n.1). With [[cal.1960-06-20.france-8]].
+- Debré, *Gouverner 1958-1962*, 253-258, and Tricot, *Les sentiers de la paix*, 187-190, on Melun (no. 7, p. 13 n.1). With [[cal.1960-06-25.europe-and-the-alliance-france]].
+
+## Documents diplomatiques français 1960, tome II, nos. 16-32 (ddf-1960-2b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-2b-sonnet.md)
+
+### Records not yet read
+
+- II, no. 33 (a tripartite meeting on the Congo, Paris, July 18), from p. 117, outside the run; its notes give Yawa's resignation of July 17. With [[cal.1960-07-18.congo-8]].
+- The unpublished telegrams behind the notes' statements, at the French diplomatic archives (the run's entries flagged "To check").
+
+### Dates to check
+
+- Khrushchev's press conference in Austria on West Germany and Berlin: July 7 (II, no. 32, p. 107 n.1) or the farewell conference of July 8 (FRUS 1958–60, IX, doc. 327). With [[cal.1960-07-07.soviet-union]] and [[cal.1960-07-08.berlin-and-vienna]].
