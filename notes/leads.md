@@ -4869,3 +4869,16 @@ Undated in the book, for another source:
 - *Bulletin der EWG* 1962 and *Department of State Bulletin*, 46 (1962), 561-65, on the Dillon round (cal.1962-01-12.trade).
 - *Ost-Probleme* 1961-62 and *Albania and the Sino-Soviet Rift*, 280-83 and 303-18, printing the Albanian and Soviet notes and the *Zëri i Popullit* article (cal.1962-01-09.albania, cal.1961-12-09.albania).
 - *Aussenpolitik der DDR*, IX, 314, on East Germany's recall of its ambassador from Tirana (cal.1961-12-18.east-germany).
+
+## Documents diplomatiques français 1962, tome I, the r10 set, nos. 1-36 of order 1 (ddf-1962-1-r10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r10-sonnet.md)
+
+### Sources not reached
+
+- Moscow dispatch 1239/EU, on Soviet support of African nationalisms (DDF, I, no. 20, 47 n.3): not printed, no day; a witness row only.
+- DDF, I, no. 30, 72 n.3 points to Moscow telegram 1576 of Apr. 2 (printed as no. 114): for the reader of that document.
+- *Journal officiel*, no. 64-101, July 1964: which of the French-Malian accords are of Feb. 2 and which of Mar. 9 (cal.1962-02-02.mali, cal.1962-03-09.mali; DDF, I, no. 34, 82 n.4).
+
+### Dates and names to settle
+
+- cal.1962-01-22.european-community: whether the ambassador Guyon (DDF, I, no. 22) is Édouard-Félix Guyon.
+- cal.1962-01-26.berlin-and-vienna-8, cal.1962-01-26.berlin-and-vienna-9: the days of the Barth and Shuckburgh talks (DDF, I, no. 36, 87 nn.3-4 give only the telegrams' day, Jan. 26).

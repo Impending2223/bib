@@ -1,6 +1,6 @@
-# Assignment: merge ddf-1962-1-r10
+# Assignment: merge aapd-1962-r30
 
-- **Patches**, in `/home/user/bib`, in merge order: `inbox/2026-12-23-ddf-1962-1-r10-sonnet.yaml`. Their notes: `notes/book-checks/ddf-1962-1-r10-sonnet.md`.
+- **Patches**, in `/home/user/bib`, in merge order: `inbox/2026-12-23-aapd-1962-r30-sonnet.yaml`. Their notes: `notes/book-checks/aapd-1962-r30-sonnet.md`.
 - **Readers**: one Sonnet reader.
 - **Others at work**: readers of the neighbouring runs, in trees of their own; nobody else writes in this tree. Hold the lock for each merge (`tools/withlock.sh`).
 
@@ -18,4 +18,3 @@ How it goes, from earlier runs:
 - Copy the run's leads into `notes/leads.md`. Fold the run's witnesses: `tools/witnesses/fold.py`, for this run's witness file alone (run bare it folds every pending file of other runs too: read its help first) (an edge's `at:` is always `PAGE n.NOTE`, never a bare page; its rows' ids must not repeat one in the registry; use the standing row where it is the same record).
 - `./bib conflicts` to 0. No commit, no push, no `./bib check`, no build. Never use `pkill` or `killall`.
 - "Already entered" or "already told" is no ground for passing a unit over: work out each such row of the Passed over list from the page (cite, or add-words). The calendar begins with 1960: a row of 1960 called outside the span is worked out the same way.
-- Eighteen of the run's lines are over 120 words: bring each to about 100 (C9), or split it where it tells two acts, dropping no fact that matters.

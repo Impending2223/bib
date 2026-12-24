@@ -1,0 +1,1615 @@
+# aapd-1962-r30 (Sonnet reader), 2026-12-23: witnesses behind nos. 254-294 (the 18 documents of its list) of w.akten-zur-auswartigen-politik.
+# Edges for the merger (sources/witnesses/by-work/akten-zur-auswartigen-politik.yaml):
+#   - {at: '1130 n.2', of: x.1962-06-15.stechow-guinea-wishes, kind: citation}
+#   - {at: '1130 n.3', of: x.undated.bulletin-1962-guinea-agreements, kind: citation}
+#   - {at: '1131 n.4', of: x.1962-06-16.wever-117-keita-disappointment, kind: citation}
+#   - {at: '1131 n.5', of: x.1962-03-06.schmidt-182-guinea-credit, kind: citation}
+#   - {at: '1131 n.5', of: x.1962-05-14.erdmann-hecht-wagons, kind: citation}
+#   - {at: '1132 n.6', of: x.1962-07-09.allardt-97-guinea-equipment-aid, kind: citation}
+#   - {at: '1137 n.1', of: x.1962-06-01.krapf-note-beitz-budapest, kind: citation}
+#   - {at: '1138 n.3', of: x.undated.bulletin-ewg-5-1962-trade-memorandum, kind: citation}
+#   - {at: '1138 n.5', of: x.1962-06-28.krapf-note-hungary-mission, kind: citation}
+#   - {at: '1138 n.5', of: x.1962-07-05.groepper-note-buzas, kind: citation}
+#   - {at: '1139 n.3', of: x.1962-06-14.schmoller-schrifterlass-spain-eec, kind: citation}
+#   - {at: '1139 n.4', of: x.1962-06-18.heibach-note-munich-congress, kind: citation}
+#   - {at: '1139 n.5', of: x.1962-06-12.welck-106-munich-meeting, kind: citation}
+#   - {at: '1140 n.6', of: x.1962-06-16.welck-schriftbericht-decree-residence, kind: citation}
+#   - {at: '1140 n.7', of: x.1962-06-06.breuer-schriftbericht-strike, kind: citation}
+#   - {at: '1141 n.9', of: x.1962-06-06.breuer-schriftbericht-strike, kind: citation}
+#   - {at: '1156 n.3', of: x.1962-06-19.bargen-254-jawad-talk, kind: citation}
+#   - {at: '1156 n.4', of: x.1962-06-29.schenck-schirmer-baghdad-report, kind: citation}
+#   - {at: '1156 n.6', of: x.1962-06-04.welt-bonn-klare-antwort-bagdad, kind: citation}
+#   - {at: '1157 n.8', of: x.1962-06-04.faz-bonner-beauftragter-bagdad, kind: citation}
+#   - {at: '1157 n.15', of: x.1958.europa-archiv-1958-iraq-revolution, kind: citation}
+#   - {at: '1157 n.17', of: x.1962-06-19.krapf-135-suleyman, kind: citation}
+#   - {at: '1158 n.18', of: x.1962-06-19.industriekurier-ohrfeige-bonn, kind: citation}
+#   - {at: '1158 n.20', of: x.1962-06-26.carstens-143-bargen, kind: citation}
+#   - {at: '1159 n.21', of: x.1962-07-05.krapf-runderlass-2339-jawad, kind: citation}
+#   - {at: '1161 n.6', of: x.1962-06-25.bock-schriftbericht-6-arnaud, kind: citation}
+#   - {at: '1162 n.9', of: x.1962-06-06.bock-schriftbericht-489-yugoslav-note, kind: citation}
+#   - {at: '1163 n.10', of: x.1962-06-23.bock-schriftbericht-5-trade-policy, kind: citation}
+#   - {at: '1163 n.11', of: x.1962-06-23.bock-schriftbericht-5-trade-policy, kind: citation}
+#   - {at: '1163 n.12', of: x.1962-10-25.krapf-privatdienstschreiben-bock, kind: citation}
+#   - {at: '1175 n.1', of: x.1962-06-30.begleitvermerk-krapf-nonrecognition, kind: citation}
+#   - {at: '1175 n.4', of: x.undated.dokumente-geteiltes-deutschland-london-1954, kind: citation}
+#   - {at: '1175 n.4', of: x.undated.nato-final-communiques-1955, kind: citation}
+#   - {at: '1177 n.11', of: x.1962-07-04.jesser-schriftbericht-iraq, kind: citation}
+#   - {at: '1180 n.2', of: x.1962-06-04.carstens-drahterlass-weber-abusir, kind: citation}
+#   - {at: '1180 n.3', of: x.1962-06-20.allardt-281-weber-abusir, kind: citation}
+#   - {at: '1180 n.5', of: x.1962-06-02.ruyter-schriftbericht-190-ezzat, kind: citation}
+#   - {at: '1181 n.6', of: x.1962-11-09.gnodtke-857-naval-base, kind: citation}
+#   - {at: '1181 n.7', of: x.1962-01-02.egypt-embassy-stockholm-denial, kind: citation}
+#   - {at: '1181 n.7', of: x.1962-01-03.egypt-embassy-bern-bulletin, kind: citation}
+#   - {at: '1181 n.9', of: x.1962-05-10.sante-note-boghdadi-agreement, kind: citation}
+#   - {at: '1184 n.2', of: x.1960-09-27.un-ga-15-nasser-speech, kind: citation}
+#   - {at: '1184 n.4', of: x.1961-06-29.bundespraesidialamt-boghdadi-invitation, kind: citation}
+#   - {at: '1184 n.5', of: x.1961-07-25.nasser-letter-adenauer-translation, kind: citation}
+#   - {at: '1184 n.5', of: x.1961-09-18.adenauer-drahterlass-462-nasser, kind: citation}
+#   - {at: '1185 n.5', of: x.1961-09-27.weber-948-sabri-letter, kind: citation}
+#   - {at: '1185 n.6', of: x.1962-08-02.tannstein-schriftbericht-1145-nasser-italy, kind: citation}
+#   - {at: '1185 n.8', of: x.1962-04-17.gnodtke-schriftbericht-egypt-france, kind: citation}
+#   - {at: '1185 n.8', of: x.1963.europa-archiv-1963-france-uar, kind: citation}
+#   - {at: '1185 n.9', of: x.undated.ben-gurion-und-adenauer, kind: citation}
+#   - {at: '1185 n.10', of: x.1961-08-25.haeften-note-jordan-water, kind: citation}
+#   - {at: '1185 n.10', of: x.1962-02-16.fechter-chiffrierbrief-dawalibi, kind: citation}
+#   - {at: '1185 n.10', of: x.1962-03-06.schwarzmann-schriftbericht-268-jordan, kind: citation}
+#   - {at: '1186 n.11', of: x.1962-06-07.adenauer-keita-talk, kind: citation}
+#   - {at: '1187 n.14', of: x.1962-07-11.groepper-chiffrierbrief-nasser-invitation, kind: citation}
+#   - {at: '1188 n.1', of: x.1962-07-03.begleitvermerk-krapf-splett, kind: citation}
+#   - {at: '1188 n.4', of: x.1962-07-23.jansen-note-bafile-danzig, kind: citation}
+#   - {at: '1188 n.4', of: x.1962-07-27.groepper-proposal-bafile, kind: citation}
+#   - {at: '1189 n.5', of: x.1962-06-25.limbourg-56-62-hlond, kind: citation}
+#   - {at: '1240 n.2', of: x.1962-07-18.jansen-runderlass-2503-heath-ecsc, kind: citation}
+#   - {at: '1240 n.3', of: x.1962-07-04.harkort-761-euratom-opening, kind: citation}
+#   - {at: '1304 n.6', of: x.1962-07-04.harkort-761-euratom-opening, kind: citation}
+#   - {at: '1240 n.4', of: x.1962-06-15.stempel-coal-competition, kind: citation}
+#   - {at: '1241 n.5', of: x.1962-06-12.westrick-lahr-ruhr-coal, kind: citation}
+#   - {at: '1241 n.6', of: x.1962-06-15.carstens-note-coal-social-insurance, kind: citation}
+#   - {at: '1241 n.8', of: x.1957.euratom-treaty-chapter-vii, kind: citation}
+#   - {at: '1242 n.9', of: x.1962-05-21.harkort-560-krekeler-research, kind: citation}
+#   - {at: '1242 n.11', of: x.1962-07-25.carstens-note-steel-aide-memoire, kind: citation}
+#   - {at: '1242 n.12', of: x.1962-08-23.allardt-note-grain-price, kind: citation}
+#   - {at: '1242 n.13', of: x.1957.eec-treaty-art-108, kind: citation}
+#   - {at: '1242 n.14', of: x.1962-07-10.lahr-note-sterling-block, kind: citation}
+#   - {at: '1243 n.15', of: x.1952.ecsc-treaty-art-28, kind: citation}
+#   - {at: '1243 n.16', of: x.1957.eec-euratom-voting-articles, kind: citation}
+#   - {at: '1243 n.17', of: x.1962-07-25.carstens-note-adenauer-meeting, kind: citation}
+#   - {at: '1249 n.1', of: x.1962-07-09.begleitvermerk-krapf-zone-credit, kind: citation}
+#   - {at: '1250 n.3', of: x.1962-06-29.woratz-note-leopold-behrendt, kind: citation}
+#   - {at: '1251 n.10', of: x.1961-02-15.bundesanzeiger-32-1961-berlin-agreement, kind: citation}
+#   - {at: '1252 n.12', of: x.1962-07-11.ritter-note-western-envoys, kind: citation}
+#   - {at: '1252 n.13', of: x.1962-07-11.ritter-note-adenauer-cabinet, kind: citation}
+#   - {at: '1252 n.14', of: x.1962-07-16.ritter-note-williamson, kind: citation}
+#   - {at: '1252 n.14', of: x.1962-07-16.ritter-note-rose, kind: citation}
+#   - {at: '1275 n.1', of: x.1962-07-18.begleitvermerk-scherpenberg-council-jews, kind: citation}
+#   - {at: '1275 n.3', of: x.1962-06-28.limbourg-schriftbericht-central-commission-jun28, kind: citation}
+#   - {at: '1275 n.3', of: x.1962-07-05.limbourg-schriftbericht-central-commission-jul5, kind: citation}
+#   - {at: '1276 n.4', of: x.1962-02-27.goldmann-letter-bea, kind: citation}
+#   - {at: '1276 n.5', of: x.1962-08-03.federer-schriftbericht-ajc-wjc, kind: citation}
+#   - {at: '1284 n.1', of: x.1962-07-19.eec-council-proposal-african-association, kind: citation}
+#   - {at: '1285 n.2', of: x.1962-01-21.bulletin-1962-senegal-communique, kind: citation}
+#   - {at: '1285 n.3', of: x.1962-06-26.jansen-tariff-concessions, kind: citation}
+#   - {at: '1285 n.4', of: x.1962-07-17.reichhold-schriftbericht-437, kind: citation}
+#   - {at: '1286 n.8', of: x.1962-07-17.reichhold-schriftbericht-437, kind: citation}
+#   - {at: '1285 n.5', of: x.1962-06-02.reichhold-schriftbericht-345-dia-tour, kind: citation}
+#   - {at: '1285 n.5', of: x.1962-06-05.reichhold-120-soviet-system, kind: citation}
+#   - {at: '1286 n.7', of: x.1962-03.jansen-runderlass-march-association, kind: citation}
+#   - {at: '1286 n.8', of: x.1962-07-16.jansen-91-dakar-association, kind: citation}
+#   - {at: '1290 n.3', of: x.1952.ecsc-treaty-text, kind: citation}
+#   - {at: '1290 n.3', of: x.1957.rome-treaties-text, kind: citation}
+#   - {at: '1292 n.1', of: x.1962-06-26.keller-runderlass-2211-agriculture, kind: citation}
+#   - {at: '1292 n.1', of: x.1962.amtsblatt-1962-farm-regulations, kind: citation}
+#   - {at: '1292 n.2', of: x.1962-05-23.muller-armack-letter-hallstein-quotas, kind: citation}
+#   - {at: '1293 n.3', of: x.1962-05-29.eec-commission-proposal-quotas, kind: citation}
+#   - {at: '1293 n.5', of: x.1962-06-09.harkort-650-french-quotas, kind: citation}
+#   - {at: '1293 n.5', of: x.1962-07-13.harkort-801-italian-draft, kind: citation}
+#   - {at: '1294 n.6', of: x.1960-06-15.bundesanzeiger-113-1960-poland, kind: citation}
+#   - {at: '1294 n.9', of: x.1962-07-22.carstens-468-couve-quotas, kind: citation}
+#   - {at: '1295 n.9', of: x.1962-07-22.carstens-468-couve-quotas, kind: citation}
+#   - {at: '1295 n.9', of: x.1962-07-27.harkort-883-quotas-compromise, kind: citation}
+#   - {at: '1295 n.9', of: x.1962-07-28.permanent-representatives-decision-quotas, kind: citation}
+#   - {at: '1295 n.2', of: x.1962-02-09.castiella-letter-couve-eec, kind: citation}
+#   - {at: '1295 n.3', of: x.1962.bulletin-ewg-7-1962-portugal, kind: citation}
+#   - {at: '1295 n.5', of: x.1962-09-10.referat-200-note-finland, kind: citation}
+#   - {at: '1296 n.5', of: x.1962-09-10.referat-200-note-finland, kind: citation}
+#   - {at: '1296 n.7', of: x.1962-06-14.neumann-note-association-council, kind: citation}
+#   - {at: '1296 n.7', of: x.1962-07-20.jansen-note-henry-aid, kind: citation}
+#   - {at: '1296 n.7', of: x.1962-07-26.harkort-874-french-proposal, kind: citation}
+#   - {at: '1297 n.8', of: x.1957.eec-treaty-art-237, kind: citation}
+#   - {at: '1299 n.13', of: x.1962-07-12.lahr-note-schroeder-cabinet-committee, kind: citation}
+#   - {at: '1299 n.14', of: x.1962-07-17.lahr-note-schroeder-secretaries, kind: citation}
+#   - {at: '1299 n.14', of: x.undated.osterheld-kanzlerjahre-138, kind: citation}
+#   - {at: '1303 n.1', of: x.1962-07-24.begleitvermerk-jansen-euratom, kind: citation}
+#   - {at: '1304 n.3', of: x.1961-12-02.jansen-note-military-controls, kind: citation}
+#   - {at: '1304 n.5', of: x.1956-09-19.bdfd-i-note-sept-1956, kind: citation}
+#   - {at: '1304 n.5', of: x.1956-10-19.bdfd-i-aa-oct-1956, kind: citation}
+#   - {at: '1306 n.8', of: x.1962-08-09.atomministerium-letter-british-plants, kind: citation}
+#   - {at: '1306 n.9', of: x.1959.oeec-nuclear-safeguards-convention, kind: citation}
+#   - {at: '1306 n.10', of: x.1961-03-30.infcirc-26-safeguards, kind: citation}
+#   - {at: '1306 n.11', of: x.1957.euratom-treaty-art-8, kind: citation}
+#   - {at: '1306 n.12', of: x.1959.euratom-us-agreement-1958, kind: citation}
+#   - {at: '1306 n.12', of: x.1961.euratom-us-additional-1960, kind: citation}
+#   - {at: '1306 n.12', of: x.1962.euratom-us-amendment-1962, kind: citation}
+#   - {at: '1307 n.13', of: x.1962-07-09.krekeler-letter-schroeder-equality, kind: citation}
+#   - {at: '1307 n.15', of: x.1962-07-09.justice-ministry-secret-patents, kind: citation}
+#   - {at: '1307 n.16', of: x.1957.euratom-treaty-chapter-vi, kind: citation}
+#   - {at: '1308 n.17', of: x.1957.euratom-treaty-arts-106-29-34, kind: citation}
+#   - {at: '1308 n.18', of: x.1957.euratom-treaty-arts-106-29-34, kind: citation}
+#   - {at: '1308 n.19', of: x.1957.euratom-treaty-arts-106-29-34, kind: citation}
+#   - {at: '1309 n.2', of: x.1962-05-18.carstens-note-reorganization, kind: citation}
+#   - {at: '1309 n.2', of: x.1962-06-08.schroeder-message-reorganization, kind: citation}
+#   - {at: '1309 n.3', of: x.1962-06-30.carstens-reorganization-proposal, kind: citation}
+#   - {at: '1310 n.3', of: x.1962-07-11.lahr-reorganization-proposal, kind: citation}
+#   - {at: '1310 n.3', of: x.1962-07-07.raab-reorganization-proposal, kind: citation}
+#   - {at: '1310 n.5', of: x.1962-07-07.raab-reorganization-proposal, kind: citation}
+#   - {at: '1310 n.6', of: x.1962-07-07.raab-reorganization-proposal, kind: citation}
+#   - {at: '1311 n.7', of: x.1962-07-07.raab-reorganization-proposal, kind: citation}
+#   - {at: '1310 n.4', of: x.1962-06-25.krapf-eastern-department-proposal, kind: citation}
+#   - {at: '1311 n.8', of: x.1962-07-27.raab-revised-proposal, kind: citation}
+#   - {at: '1311 n.8', of: x.1962-10-10.raab-further-draft, kind: citation}
+#   - {at: '1311 n.8', of: x.1963-01-11.hauserlass-new-organization, kind: citation}
+- id: x.1962-06-15.stechow-guinea-wishes
+  what: Stechow (Referat 406), letter of June 15, 1962, on the Guinean delegation's equipment wishes of June 2
+  kind: letter
+  date: '1962-06-15'
+  agent:
+  - name:johann-von-stechow
+  where: VS-Bd. 5038 (III A 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.undated.bulletin-1962-guinea-agreements
+  what: '*Bulletin* 1962, 659 (the agreements with Guinea of Apr. 19, 1962)'
+  kind: other
+  date: null
+  agent:
+  - Bulletin des Presse- und Informationsamtes der Bundesregierung
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-16.wever-117-keita-disappointment
+  what: Wever, Conakry, Drahtbericht no. 117, on Keïta's disappointment
+  kind: telegram
+  date: '1962-06-16'
+  agent:
+  - name:karl-heinz-wever
+  where: VS-Bd. 8817 (III B 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-03-06.schmidt-182-guinea-credit
+  what: Schmidt, Conakry, Schriftbericht no. 182, on Guinea's capital-aid ceiling
+  kind: report
+  date: '1962-03-06'
+  agent:
+  - name:michael-schmidt
+  where: B 68 (Referat III B 5), Bd. 239, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-05-14.erdmann-hecht-wagons
+  what: Erdmann, Economics Ministry, letter to Hecht of the steel construction association on wagon deliveries to Guinea
+  kind: letter
+  date: '1962-05-14'
+  agent:
+  - name:erdmann
+  where: B 68 (Referat III B 5), Bd. 239, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-09.allardt-97-guinea-equipment-aid
+  what: Allardt, Drahterlaß no. 97 to Conakry, on equipment aid of about DM 10 million
+  kind: telegram
+  date: '1962-07-09'
+  agent:
+  - name:helmut-allardt
+  where: VS-Bd. 5038 (III A 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-01.krapf-note-beitz-budapest
+  what: Krapf, note on Beitz's report of the Hungarian proposal of a trade mission
+  kind: memorandum
+  date: '1962-06-01'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 3933 (II 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.undated.bulletin-ewg-5-1962-trade-memorandum
+  what: '*Bulletin der EWG* 5/1962, 23–25 (the Commission''s second memorandum on commercial policy, Mar. 24, 1962)'
+  kind: other
+  date: null
+  agent:
+  - Bulletin der Europäischen Wirtschaftsgemeinschaft
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-28.krapf-note-hungary-mission
+  what: Krapf, note of June 28 on the meeting of June 27 on a trade mission in Budapest
+  kind: memorandum
+  date: '1962-06-28'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 3082 (II A 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-05.groepper-note-buzas
+  what: Groepper, note of July 5 on Krapf's statement to Buzás
+  kind: memorandum
+  date: '1962-07-05'
+  agent:
+  - name:groepper-horst
+  where: VS-Bd. 3082 (II 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-14.schmoller-schrifterlass-spain-eec
+  what: Schmoller, Schrifterlaß to the permanent mission at the Council of Europe on Spain's application to the EEC
+  kind: other
+  date: '1962-06-14'
+  agent:
+  - name:gustav-von-schmoller
+  where: B 26 (Referat 206), Bd. 167, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-18.heibach-note-munich-congress
+  what: Heibach, account of June 18 of the European Movement's Munich congress
+  kind: memorandum
+  date: '1962-06-18'
+  agent:
+  - Heibach
+  where: B 26 (Referat 206), Bd. 161, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-12.welck-106-munich-meeting
+  what: Welck, Madrid, Drahtbericht no. 106, on the meeting of exiles and opposition at Munich
+  kind: telegram
+  date: '1962-06-12'
+  agent:
+  - name:wolfgang-freiherr-von-welck
+  where: B 26 (Referat 206), Bd. 161, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-16.welck-schriftbericht-decree-residence
+  what: Welck, Madrid, Schriftbericht on the decree of June 8 suspending freedom of residence
+  kind: report
+  date: '1962-06-16'
+  agent:
+  - name:wolfgang-freiherr-von-welck
+  where: B 26 (Referat 206), Bd. 161, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-06.breuer-schriftbericht-strike
+  what: Breuer, Madrid, Schriftbericht on the Spanish strike and the quarrel of church and state
+  kind: report
+  date: '1962-06-06'
+  agent:
+  - name:richard-breuer
+  where: B 26 (Referat 206), Bd. 161, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-19.bargen-254-jawad-talk
+  what: Bargen, Baghdad, Drahtbericht no. 254, on not seeing Jawad before Schirmer and Schenck left
+  kind: telegram
+  date: '1962-06-19'
+  agent:
+  - name:werner-von-bargen
+  where: VS-Bd. 2196 (I B 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-29.schenck-schirmer-baghdad-report
+  what: Schenck and Schirmer, report on their stay in Baghdad, June 9–20
+  kind: report
+  date: '1962-06-29'
+  agent:
+  - name:dedo-von-schenck
+  - name:hans-schirmer
+  where: VS-Bd. 2196 (I B 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-04.welt-bonn-klare-antwort-bagdad
+  what: '"Bonn will klare Antwort von Bagdad," *Die Welt*, June 4, 1962, 1'
+  kind: press
+  date: '1962-06-04'
+  agent:
+  - Die Welt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-04.faz-bonner-beauftragter-bagdad
+  what: '"Bonner Beauftragter nach Bagdad," *Frankfurter Allgemeine Zeitung*, June 4, 1962, 1'
+  kind: press
+  date: '1962-06-04'
+  agent:
+  - Frankfurter Allgemeine Zeitung
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1958.europa-archiv-1958-iraq-revolution
+  what: '*Europa-Archiv* 1958, 11043 and 11235 (the Iraqi revolution)'
+  kind: press
+  date: '1958'
+  agent:
+  - Europa-Archiv
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-19.krapf-135-suleyman
+  what: Krapf, Drahterlaß no. 135 to Baghdad, on summoning Suleyman
+  kind: telegram
+  date: '1962-06-19'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 2196 (I B 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-19.industriekurier-ohrfeige-bonn
+  what: '"Ohrfeige für Bonn," *Industriekurier*, June 19, 1962, 2'
+  kind: press
+  date: '1962-06-19'
+  agent:
+  - Industriekurier
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-26.carstens-143-bargen
+  what: Carstens, Drahterlaß no. 143 to Bargen
+  kind: telegram
+  date: '1962-06-26'
+  agent:
+  - name:carstens-karl
+  where: VS-Bd. 319 A (Büro Staatssekretär); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-05.krapf-runderlass-2339-jawad
+  what: Krapf, Runderlaß no. 2339 to missions on Jawad's assurances
+  kind: other
+  date: '1962-07-05'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 2196 (I B 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-25.bock-schriftbericht-6-arnaud
+  what: Bock, Vienna, Schriftbericht no. 6, on the French embassy's protecting function
+  kind: report
+  date: '1962-06-25'
+  agent:
+  - name:bock
+  where: VS-Bd. 3076 (II 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-06.bock-schriftbericht-489-yugoslav-note
+  what: Bock, Belgrade, Schriftbericht no. 489, sending the Yugoslav note on the trade protocol
+  kind: report
+  date: '1962-06-06'
+  agent:
+  - name:bock
+  where: VS-Bd. 5067 (III A 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-23.bock-schriftbericht-5-trade-policy
+  what: Bock, Schriftbericht no. 5, on answering the Yugoslav note (and its short version)
+  kind: report
+  date: '1962-06-23'
+  agent:
+  - name:bock
+  where: VS-Bd. 3076 (II 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-10-25.krapf-privatdienstschreiben-bock
+  what: Krapf, private official letter to Bock
+  kind: letter
+  date: '1962-10-25'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 3076 (II 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-30.begleitvermerk-krapf-nonrecognition
+  what: Covering note to Krapf's paper on non-recognition, with Carstens's remark of June 30
+  kind: notes
+  date: '1962-06-30'
+  agent:
+  - name:carstens-karl
+  where: VS-Bd. 3690 (AB 700); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.undated.dokumente-geteiltes-deutschland-london-1954
+  what: '*Dokumente des geteilten Deutschland*, I, 246 f. (the Three Powers'' declaration of Oct. 3, 1954)'
+  kind: other
+  date: null
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.undated.nato-final-communiques-1955
+  what: '*NATO Final Communiques*, 96, and DzD III/1, 781 (the communiqué of Dec. 15–16, 1955)'
+  kind: other
+  date: null
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-04.jesser-schriftbericht-iraq
+  what: Jesser, Baghdad, Schriftbericht on discontent with Qassim's government
+  kind: report
+  date: '1962-07-04'
+  agent:
+  - name:walter-jesser
+  where: B 12 (Referat 708), Bd. 940, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-04.carstens-drahterlass-weber-abusir
+  what: Carstens, Drahterlaß to Weber on Abusir, drafted June 4
+  kind: telegram
+  date: '1962-06-04'
+  agent:
+  - name:carstens-karl
+  where: VS-Bd. 5077 (III B 5/III B 6); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-20.allardt-281-weber-abusir
+  what: Allardt, Drahterlaß no. 281 to Weber on Abusir
+  kind: telegram
+  date: '1962-06-20'
+  agent:
+  - name:helmut-allardt
+  where: VS-Bd. 5077 (III B 5/III B 6); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-02.ruyter-schriftbericht-190-ezzat
+  what: Ruyter, Alexandria, Schriftbericht no. 190, on Ezzat's remarks
+  kind: report
+  date: '1962-06-02'
+  agent:
+  - name:hans-michael-ruyter
+  where: B 12 (Referat 709), Bd. 904, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-11-09.gnodtke-857-naval-base
+  what: Gnodtke, Cairo, Drahtbericht no. 857, on the war harbor's transfer
+  kind: telegram
+  date: '1962-11-09'
+  agent:
+  - name:gunter-gnodtke
+  where: VS-Bd. 5077 (III B 5/III B 6); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-01-02.egypt-embassy-stockholm-denial
+  what: The Egyptian embassy at Stockholm's denial of Soviet naval bases
+  kind: statement
+  date: '1962-01-02'
+  agent:
+  - Egyptian embassy, Stockholm
+  where: B 12 (Referat 709), Bd. 883, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-01-03.egypt-embassy-bern-bulletin
+  what: Bulletin of the Egyptian embassy at Bern denying a Soviet naval base
+  kind: statement
+  date: '1962-01-03'
+  agent:
+  - Egyptian embassy, Bern
+  where: B 12 (Referat 709), Bd. 904, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-05-10.sante-note-boghdadi-agreement
+  what: Sante, note on Egyptian wishes to adapt the Boghdadi agreement
+  kind: memorandum
+  date: '1962-05-10'
+  agent:
+  - name:hans-heinrich-sante
+  where: B 12 (Referat 708), Bd. 867, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1960-09-27.un-ga-15-nasser-speech
+  what: UN General Assembly, 15th session, plenary meetings, 145–53 (Nasser, Sept. 27, 1960)
+  kind: speech
+  date: '1960-09-27'
+  agent:
+  - name:nasser-gamal-abdel
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1961-06-29.bundespraesidialamt-boghdadi-invitation
+  what: Federal President's Office, communication on Boghdadi's invitation to Lübke
+  kind: memorandum
+  date: '1961-06-29'
+  agent:
+  - Bundespräsidialamt
+  where: B 12 (Referat 708), Bd. 874, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1961-07-25.nasser-letter-adenauer-translation
+  what: Nasser to Adenauer, July 25, 1961, translation
+  kind: letter
+  date: '1961-07-25'
+  agent:
+  - name:nasser-gamal-abdel
+  where: VS-Bd. 8447 (Ministerbüro), PA/AA
+  made: contemporaneous
+  form: translation
+  read: false
+  open: not held
+- id: x.1961-09-18.adenauer-drahterlass-462-nasser
+  what: Adenauer to Nasser, sent as Drahterlaß no. 462
+  kind: letter
+  date: '1961-09-18'
+  agent:
+  - name:adenauer-konrad
+  where: VS-Bd. 8447 (Ministerbüro); B 150, Aktenkopien 1961, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1961-09-27.weber-948-sabri-letter
+  what: Weber, Cairo, Drahtbericht no. 948, on handing Adenauer's letter to Sabri
+  kind: telegram
+  date: '1961-09-27'
+  agent:
+  - name:walter-weber
+  where: VS-Bd. 8447 (Ministerbüro); B 150, Aktenkopien 1961, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-08-02.tannstein-schriftbericht-1145-nasser-italy
+  what: Tannstein, Rome, Schriftbericht no. 1145, on a reported visit of Nasser to Italy
+  kind: report
+  date: '1962-08-02'
+  agent:
+  - name:kurt-von-tannstein
+  where: B 12 (Referat 708), Bd. 889, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-04-17.gnodtke-schriftbericht-egypt-france
+  what: Gnodtke, Cairo, Schriftbericht on Egypt's courting of France
+  kind: report
+  date: '1962-04-17'
+  agent:
+  - name:gunter-gnodtke
+  where: B 12 (Referat 708), Bd. 889, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1963.europa-archiv-1963-france-uar
+  what: '*Europa-Archiv* 1963, Z 94 (relations resumed Apr. 4, 1963)'
+  kind: press
+  date: '1963'
+  agent:
+  - Europa-Archiv
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.undated.ben-gurion-und-adenauer
+  what: '*Ben Gurion und Adenauer*, 330–44 (the talk of Mar. 14, 1960)'
+  kind: study
+  date: null
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1961-08-25.haeften-note-jordan-water
+  what: Haeften, note on Israeli plans to divert Jordan water
+  kind: memorandum
+  date: '1961-08-25'
+  agent:
+  - Haeften
+  where: VS-Bd. 2972 (Abteilung 7); B 150, Aktenkopien 1961, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-02-16.fechter-chiffrierbrief-dawalibi
+  what: Fechter, Damascus, cipher letter on Dawalibi's information about Israeli water diversion
+  kind: letter
+  date: '1962-02-16'
+  agent:
+  - name:rudolf-fechter
+  where: B 12 (Referat 708), Bd. 1046, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-03-06.schwarzmann-schriftbericht-268-jordan
+  what: Schwarzmann, Beirut, Schriftbericht no. 268, on the Lebanese press and the Jordan
+  kind: report
+  date: '1962-03-06'
+  agent:
+  - name:hans-schwarzmann
+  where: B 12 (Referat 708), Bd. 1046, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-07.adenauer-keita-talk
+  what: Record of Adenauer's talk with Modibo Keïta, June 7, 1962
+  kind: minutes
+  date: '1962-06-07'
+  agent:
+  - name:adenauer-konrad
+  - name:keita-modibo
+  where: Stiftung Bundeskanzler-Adenauer-Haus, Bestand III/61
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-11.groepper-chiffrierbrief-nasser-invitation
+  what: Groepper, cipher letter to Cairo on an invitation to Nasser
+  kind: letter
+  date: '1962-07-11'
+  agent:
+  - name:groepper-horst
+  where: VS-Bd. 2306 (I B 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-03.begleitvermerk-krapf-splett
+  what: Krapf's covering note on Limbourg's report on Bishop Splett
+  kind: notes
+  date: '1962-07-03'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 3918 (II 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-23.jansen-note-bafile-danzig
+  what: Jansen, note of July 23 on Nuncio Bafile's statement on Danzig
+  kind: memorandum
+  date: '1962-07-23'
+  agent:
+  - name:josef-jansen
+  where: VS-Bd. 3918 (II 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-27.groepper-proposal-bafile
+  what: Groepper, proposal of an aide-memoire for Bafile
+  kind: memorandum
+  date: '1962-07-27'
+  agent:
+  - name:groepper-horst
+  where: VS-Bd. 3918 (II 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-25.limbourg-56-62-hlond
+  what: Limbourg, Bericht no. 56/62 on the powers of Cardinal Hlond
+  kind: report
+  date: '1962-06-25'
+  agent:
+  - name:peter-limbourg
+  where: VS-Bd. 3918 (II 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-18.jansen-runderlass-2503-heath-ecsc
+  what: Jansen, Runderlaß no. 2503 on Heath at the ECSC Council
+  kind: other
+  date: '1962-07-18'
+  agent:
+  - name:josef-jansen
+  where: B 20-200, Bd. 1049, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-04.harkort-761-euratom-opening
+  what: Harkort, Brussels, Drahtbericht no. 761, on Heath's opening of the Euratom talks
+  kind: telegram
+  date: '1962-07-04'
+  agent:
+  - name:gunther-harkort
+  where: B 20-200, Bd. 838, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-15.stempel-coal-competition
+  what: Stempel, note on British coal and German mining
+  kind: memorandum
+  date: '1962-06-15'
+  agent:
+  - name:otto-von-stempel
+  where: B 31 (Referat 304), Bd. 234, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-12.westrick-lahr-ruhr-coal
+  what: Westrick to Lahr on a joint organization of the Ruhr
+  kind: letter
+  date: '1962-06-12'
+  agent:
+  - name:westrick-ludger
+  where: B 2 (Büro Staatssekretär), Bd. 74, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-15.carstens-note-coal-social-insurance
+  what: Carstens, note on social insurance charges on German coal
+  kind: memorandum
+  date: '1962-06-15'
+  agent:
+  - name:carstens-karl
+  where: B 2 (Büro Staatssekretär), Bd. 74, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1957.euratom-treaty-chapter-vii
+  what: Euratom Treaty of Mar. 25, 1957, chapter VII, *Bundesgesetzblatt* 1957, II, 1068
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-05-21.harkort-560-krekeler-research
+  what: Harkort, Brussels, Drahtbericht no. 560, on Krekeler on research results
+  kind: telegram
+  date: '1962-05-21'
+  agent:
+  - name:gunther-harkort
+  where: VS-Bd. 2236 (I A 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-25.carstens-note-steel-aide-memoire
+  what: Carstens, note on Steel's handing over of Heath's aide-memoire
+  kind: memorandum
+  date: '1962-07-25'
+  agent:
+  - name:carstens-karl
+  where: B 2 (Büro Staatssekretär), Bd. 74, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-08-23.allardt-note-grain-price
+  what: Allardt, note of Aug. 23 on farm and industrial incomes and the grain price
+  kind: memorandum
+  date: '1962-08-23'
+  agent:
+  - name:helmut-allardt
+  where: B 53-401, Bd. 376, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1957.eec-treaty-art-108
+  what: EEC Treaty of Mar. 25, 1957, art. 108, *Bundesgesetzblatt* 1957, II, 840–42
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-10.lahr-note-sterling-block
+  what: Lahr, note on the sterling bloc and the EEC
+  kind: memorandum
+  date: '1962-07-10'
+  agent:
+  - name:lahr-rolf
+  where: B 2 (Büro Staatssekretär), Bd. 74, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1952.ecsc-treaty-art-28
+  what: ECSC Treaty of Apr. 18, 1951, art. 28, *Bundesgesetzblatt* 1952, II, 454
+  kind: other
+  date: '1952'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1957.eec-euratom-voting-articles
+  what: EEC art. 148 and Euratom art. 118, *Bundesgesetzblatt* 1957, II, 862 and 1082
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-25.carstens-note-adenauer-meeting
+  what: Carstens, note of July 25 on the meeting with Adenauer on British entry
+  kind: memorandum
+  date: '1962-07-25'
+  agent:
+  - name:carstens-karl
+  where: B 2 (Büro Staatssekretär), Bd. 284, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-09.begleitvermerk-krapf-zone-credit
+  what: Covering note to Krapf's paper on the zone's credit proposals
+  kind: notes
+  date: '1962-07-09'
+  agent:
+  - name:krapf-franz
+  where: VS-Bd. 3496 (AB 700); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-29.woratz-note-leopold-behrendt
+  what: Woratz, note sent June 29 on Leopold's talk with Behrendt of June 21
+  kind: memorandum
+  date: '1962-06-29'
+  agent:
+  - name:gerhard-woratz
+  where: B 12 (AB 7), Bd. 1680, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1961-02-15.bundesanzeiger-32-1961-berlin-agreement
+  what: '*Bundesanzeiger*, no. 32 (Feb. 15, 1961), supplement, 2 (the interzonal trade swing)'
+  kind: other
+  date: '1961-02-15'
+  agent:
+  - Bundesanzeiger
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-11.ritter-note-western-envoys
+  what: Ritter, note of July 11 on informing the French, British and American representatives
+  kind: memorandum
+  date: '1962-07-11'
+  agent:
+  - name:joachim-friedrich-ritter
+  where: VS-Bd. 3496 A (AB 700); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-11.ritter-note-adenauer-cabinet
+  what: Ritter, note of July 11 on Adenauer and the credit wishes after cabinet
+  kind: memorandum
+  date: '1962-07-11'
+  agent:
+  - name:joachim-friedrich-ritter
+  where: VS-Bd. 3496 A (AB 700); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-16.ritter-note-williamson
+  what: Ritter, note of July 16 on Williamson's statement
+  kind: memorandum
+  date: '1962-07-16'
+  agent:
+  - name:joachim-friedrich-ritter
+  where: VS-Bd. 3496 A (AB 700); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-16.ritter-note-rose
+  what: Ritter, note of July 16 on Rose's statement
+  kind: memorandum
+  date: '1962-07-16'
+  agent:
+  - name:joachim-friedrich-ritter
+  where: VS-Bd. 3496 A (AB 700); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-18.begleitvermerk-scherpenberg-council-jews
+  what: Covering note to Scherpenberg's report, with the remarks of Schmoller, Voigt and Carstens
+  kind: notes
+  date: '1962-07-18'
+  agent:
+  - name:gustav-von-schmoller
+  where: VS-Bd. 2257 (I A 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-28.limbourg-schriftbericht-central-commission-jun28
+  what: Limbourg, Vatican, Schriftbericht of June 28 on the Central Preparatory Commission
+  kind: report
+  date: '1962-06-28'
+  agent:
+  - name:peter-limbourg
+  where: B 26 (Referat 206), Bd. 143, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-05.limbourg-schriftbericht-central-commission-jul5
+  what: Limbourg, Vatican, Schriftbericht of July 5 on the Central Preparatory Commission
+  kind: report
+  date: '1962-07-05'
+  agent:
+  - name:peter-limbourg
+  where: B 26 (Referat 206), Bd. 143, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-02-27.goldmann-letter-bea
+  what: Nahum Goldmann to Cardinal Bea, Feb. 27, 1962, a copy enclosed
+  kind: letter
+  date: '1962-02-27'
+  agent:
+  - name:goldmann-nahum
+  where: VS-Bd. 2257 (I A 4), PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-08-03.federer-schriftbericht-ajc-wjc
+  what: Federer, New York, Schriftbericht on the American Jewish Committee, Goldmann and Wardi
+  kind: report
+  date: '1962-08-03'
+  agent:
+  - name:georg-federer
+  where: VS-Bd. 2154 (I A 4); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-19.eec-council-proposal-african-association
+  what: Proposal sent by the EEC Council on July 19 on the new association
+  kind: other
+  date: '1962-07-19'
+  agent:
+  - EEC Council
+  where: B 20-200, Bd. 591a, PA/AA
+  made: contemporaneous
+  form: original
+  read: false
+  open: not held
+- id: x.1962-01-21.bulletin-1962-senegal-communique
+  what: '*Bulletin* 1962, 123 (the German–Senegalese communiqué of Jan. 21)'
+  kind: statement
+  date: '1962-01-21'
+  agent:
+  - Bulletin des Presse- und Informationsamtes der Bundesregierung
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-26.jansen-tariff-concessions
+  what: Jansen's explanation of June 26 of the German concessions on tropical tariffs
+  kind: memorandum
+  date: '1962-06-26'
+  agent:
+  - name:josef-jansen
+  where: B 20-200, Bd. 591, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-17.reichhold-schriftbericht-437
+  what: Reichhold, Dakar, note sent with Schriftbericht no. 437, on Senghor and de Gaulle
+  kind: report
+  date: '1962-07-17'
+  agent:
+  - name:walter-reichhold
+  where: B 34 (Referat 307), Bd. 382, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-02.reichhold-schriftbericht-345-dia-tour
+  what: Reichhold, Dakar, Schriftbericht no. 345, on Dia's tour
+  kind: report
+  date: '1962-06-02'
+  agent:
+  - name:walter-reichhold
+  where: B 34 (Referat 307), Bd. 382, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-05.reichhold-120-soviet-system
+  what: Reichhold, Dakar, Drahtbericht no. 120, on the fear of a glorification of the Soviet system
+  kind: telegram
+  date: '1962-06-05'
+  agent:
+  - name:walter-reichhold
+  where: B 34 (Referat 307), Bd. 382, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-03.jansen-runderlass-march-association
+  what: Jansen, Runderlaß on the EEC Council of Mar. 5–7
+  kind: other
+  date: 1962-03
+  agent:
+  - name:josef-jansen
+  where: B 20-200, Bd. 590, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-16.jansen-91-dakar-association
+  what: Jansen, Drahterlaß no. 91 to Dakar
+  kind: telegram
+  date: '1962-07-16'
+  agent:
+  - name:josef-jansen
+  where: VS-Bd. 2235 (I A 1/I A 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1952.ecsc-treaty-text
+  what: ECSC Treaty of Apr. 18, 1951, *Bundesgesetzblatt* 1952, II, 447–504
+  kind: other
+  date: '1952'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1957.rome-treaties-text
+  what: Treaties of Rome, *Bundesgesetzblatt* 1957, II, 753–1223
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-06-26.keller-runderlass-2211-agriculture
+  what: Keller, Runderlaß no. 2211 on the agricultural council of June 20
+  kind: other
+  date: '1962-06-26'
+  agent:
+  - name:dietrich-w-keller
+  where: B 53-401, Bd. 236, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962.amtsblatt-1962-farm-regulations
+  what: '*Amtsblatt der Europäischen Gemeinschaften* 1962, 933–65 (regulations nos. 19–22)'
+  kind: other
+  date: '1962'
+  agent:
+  - Amtsblatt der Europäischen Gemeinschaften
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-05-23.muller-armack-letter-hallstein-quotas
+  what: Müller-Armack to Hallstein on keeping quotas on farm imports from state traders
+  kind: letter
+  date: '1962-05-23'
+  agent:
+  - name:alfred-muller-armack
+  where: B 53-401, Bd. 384, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-05-29.eec-commission-proposal-quotas
+  what: EEC Commission, proposal on quotas against Eastern bloc states
+  kind: other
+  date: '1962-05-29'
+  agent:
+  - EEC Commission
+  where: B 53-401, Bd. 384, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-09.harkort-650-french-quotas
+  what: Harkort, Brussels, Drahtbericht no. 650, on the French statement of June 7
+  kind: telegram
+  date: '1962-06-09'
+  agent:
+  - name:gunther-harkort
+  where: B 53-401, Bd. 384, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-13.harkort-801-italian-draft
+  what: Harkort, Brussels, Drahtbericht no. 801, on the meeting of July 11
+  kind: telegram
+  date: '1962-07-13'
+  agent:
+  - name:gunther-harkort
+  where: B 53-401, Bd. 382, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1960-06-15.bundesanzeiger-113-1960-poland
+  what: '*Bundesanzeiger*, no. 113 (June 15, 1960), 1 (the agreement with Poland of Apr. 13, 1960)'
+  kind: other
+  date: '1960-06-15'
+  agent:
+  - Bundesanzeiger
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-22.carstens-468-couve-quotas
+  what: Carstens, Geneva, Drahtbericht no. 468, on Schröder's talk with Couve
+  kind: telegram
+  date: '1962-07-22'
+  agent:
+  - name:carstens-karl
+  where: VS-Bd. 3078 (II 5); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-27.harkort-883-quotas-compromise
+  what: Harkort, Brussels, Drahtbericht no. 883, on France's agreement to keep quotas
+  kind: telegram
+  date: '1962-07-27'
+  agent:
+  - name:gunther-harkort
+  where: B 53-401, Bd. 382, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-28.permanent-representatives-decision-quotas
+  what: Decision of the permanent representatives, text
+  kind: other
+  date: '1962-07-28'
+  agent:
+  - EEC Council
+  where: B 53-401, Bd. 382, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-02-09.castiella-letter-couve-eec
+  what: Castiella to Couve de Murville, Feb. 9, 1962, on association
+  kind: letter
+  date: '1962-02-09'
+  agent:
+  - name:castiella-y-maiz-fernando-maria
+  where: B 20-200, Bd. 642, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962.bulletin-ewg-7-1962-portugal
+  what: '*Bulletin der EWG* 7/1962, 22 (Portugal''s letter of May 28)'
+  kind: other
+  date: '1962'
+  agent:
+  - Bulletin der Europäischen Wirtschaftsgemeinschaft
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-09-10.referat-200-note-finland
+  what: Referat 200, note on Finland and the EEC
+  kind: memorandum
+  date: '1962-09-10'
+  agent:
+  - Auswärtiges Amt
+  where: B 53-401, Bd. 366, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-14.neumann-note-association-council
+  what: Neumann, note on the EEC Council of June 5
+  kind: memorandum
+  date: '1962-06-14'
+  agent:
+  - name:franz-joseph-neumann
+  where: B 20-200, Bd. 591, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-20.jansen-note-henry-aid
+  what: Jansen, note on Henry's request to raise the aid
+  kind: memorandum
+  date: '1962-07-20'
+  agent:
+  - name:josef-jansen
+  where: B 20-200, Bd. 591A, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-26.harkort-874-french-proposal
+  what: Harkort, Brussels, Drahtbericht no. 874, on the EEC Council of July 24
+  kind: telegram
+  date: '1962-07-26'
+  agent:
+  - name:gunther-harkort
+  where: B 53-401, Bd. 205, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1957.eec-treaty-art-237
+  what: EEC Treaty, art. 237, *Bundesgesetzblatt* 1957, II, 898
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-12.lahr-note-schroeder-cabinet-committee
+  what: Lahr, note to Schröder on Globke and the cabinet committee
+  kind: memorandum
+  date: '1962-07-12'
+  agent:
+  - name:lahr-rolf
+  where: B 2 (Büro Staatssekretär), Bd. 74, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-17.lahr-note-schroeder-secretaries
+  what: Lahr, note to Schröder on the state secretaries' body
+  kind: memorandum
+  date: '1962-07-17'
+  agent:
+  - name:lahr-rolf
+  where: B 2 (Büro Staatssekretär), Bd. 74, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.undated.osterheld-kanzlerjahre-138
+  what: Osterheld, *Kanzlerjahre*, 138 f.
+  kind: study
+  date: null
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-24.begleitvermerk-jansen-euratom
+  what: Covering note to the record of July 18, with Jansen's transmittal and the remarks of Lahr and Carstens
+  kind: notes
+  date: '1962-07-24'
+  agent:
+  - name:josef-jansen
+  where: VS-Bd. 2239 (I A 2); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1961-12-02.jansen-note-military-controls
+  what: Jansen, note on Euratom controls of military plants
+  kind: memorandum
+  date: '1961-12-02'
+  agent:
+  - name:josef-jansen
+  where: VS-Bd. 2240 (I A 2); B 150, Aktenkopien 1961, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1956-09-19.bdfd-i-note-sept-1956
+  what: BDFD, I, 678 (the note of Sept. 19, 1956)
+  kind: memorandum
+  date: '1956-09-19'
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1956-10-19.bdfd-i-aa-oct-1956
+  what: BDFD, I, 612 (the Foreign Office, Oct. 19, 1956)
+  kind: memorandum
+  date: '1956-10-19'
+  agent:
+  - Auswärtiges Amt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-08-09.atomministerium-letter-british-plants
+  what: Federal Atomic Energy Ministry, letter of Aug. 9 on British atomic plants
+  kind: letter
+  date: '1962-08-09'
+  agent:
+  - Bundesministerium für Atomkernenergie
+  where: B 20-200, Bd. 838, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1959.oeec-nuclear-safeguards-convention
+  what: OEEC convention of Dec. 20, 1957, *Bundesgesetzblatt* 1959, II, 586–620
+  kind: other
+  date: '1959'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1961-03-30.infcirc-26-safeguards
+  what: IAEA, "The Agency's Safeguards," INFCIRC/26, Mar. 30, 1961
+  kind: other
+  date: '1961-03-30'
+  agent:
+  - International Atomic Energy Agency
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1957.euratom-treaty-art-8
+  what: Euratom Treaty, art. 8, *Bundesgesetzblatt* 1957, II, 1024
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1959.euratom-us-agreement-1958
+  what: Euratom–United States agreement of Nov. 8, 1958, *Bundesgesetzblatt* 1959, II, 1153–64
+  kind: other
+  date: '1959'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1961.euratom-us-additional-1960
+  what: Additional agreement of June 11, 1960, *Bundesgesetzblatt* 1961, II, 547–52
+  kind: other
+  date: '1961'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962.euratom-us-amendment-1962
+  what: Amendment of May 21–22, 1962, *Bundesgesetzblatt* 1962, II, 1494–1503
+  kind: other
+  date: '1962'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-07-09.krekeler-letter-schroeder-equality
+  what: Krekeler to Schröder on equality in Euratom
+  kind: letter
+  date: '1962-07-09'
+  agent:
+  - name:krekeler-heinz-l
+  where: B 20-200, Bd. 838, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-09.justice-ministry-secret-patents
+  what: Federal Justice Ministry on secret inventions in Britain
+  kind: memorandum
+  date: '1962-07-09'
+  agent:
+  - Bundesministerium der Justiz
+  where: B 20-200, Bd. 838, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1957.euratom-treaty-chapter-vi
+  what: Euratom Treaty, chapter VI, *Bundesgesetzblatt* 1957, II, 1050–62
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1957.euratom-treaty-arts-106-29-34
+  what: Euratom Treaty, arts. 29, 34, 103 and 106, *Bundesgesetzblatt* 1957, II, 1040–78
+  kind: other
+  date: '1957'
+  agent:
+  - Bundesgesetzblatt
+  made: contemporaneous
+  form: print
+  read: false
+  open: not held
+- id: x.1962-05-18.carstens-note-reorganization
+  what: Carstens, note on reorganizing the Foreign Office
+  kind: memorandum
+  date: '1962-05-18'
+  agent:
+  - name:carstens-karl
+  where: VS-Bd. 6013 (Abteilung Z); B 150, Aktenkopien 1962, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-08.schroeder-message-reorganization
+  what: Schröder to Carstens, Lahr and Raab, asking for written sketches
+  kind: memorandum
+  date: '1962-06-08'
+  agent:
+  - name:schroder-gerhard
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-30.carstens-reorganization-proposal
+  what: Carstens, proposal of June 30 to reorganize the Foreign Office, with the planning staff addition of July 9
+  kind: memorandum
+  date: '1962-06-30'
+  agent:
+  - name:carstens-karl
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-11.lahr-reorganization-proposal
+  what: Lahr, proposal on reorganizing the Foreign Office
+  kind: memorandum
+  date: '1962-07-11'
+  agent:
+  - name:lahr-rolf
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-07.raab-reorganization-proposal
+  what: Raab, proposal of July 7 on reorganizing the Foreign Office
+  kind: memorandum
+  date: '1962-07-07'
+  agent:
+  - name:paul-raab
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-06-25.krapf-eastern-department-proposal
+  what: Krapf, proposal for a new Eastern department
+  kind: memorandum
+  date: '1962-06-25'
+  agent:
+  - name:krapf-franz
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-07-27.raab-revised-proposal
+  what: Raab, revised proposal of July 27, with the comments of Carstens (Aug. 20) and Lahr (Aug. 21)
+  kind: memorandum
+  date: '1962-07-27'
+  agent:
+  - name:paul-raab
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1962-10-10.raab-further-draft
+  what: Raab, further draft of Oct. 10, with the comments of Carstens (Oct. 12) and Lahr (Oct. 16)
+  kind: memorandum
+  date: '1962-10-10'
+  agent:
+  - name:paul-raab
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: copy
+  read: false
+  open: not held
+- id: x.1963-01-11.hauserlass-new-organization
+  what: Schröder, internal order of Jan. 11, 1963, on the new organization plan
+  kind: other
+  date: '1963-01-11'
+  agent:
+  - name:schroder-gerhard
+  where: B 1 (Ministerbüro), Bd. 204, PA/AA
+  made: contemporaneous
+  form: original
+  read: false
+  open: not held
