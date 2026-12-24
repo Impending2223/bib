@@ -1,0 +1,98 @@
+patch: frus-1964-04-6-merge-order
+by: merger of frus-1964-04-6, the order of the day (C15)
+ops:
+- follows:
+    id: cal.1964-04-15.indonesia-3
+    add:
+    - cal.1964-04-15.indonesia-2
+    basis: the printed order alone ([FRUS 1964–68, XXVI, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v26/d43))
+- follows:
+    id: cal.1964-04-15.indonesia-4
+    add:
+    - cal.1964-04-15.indonesia-3
+    basis: the printed order alone ([FRUS 1964–68, XXVI, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v26/d43))
+- follows:
+    id: cal.1964-04-17.soviet-union-5
+    add:
+    - cal.1964-04-17.soviet-union-4
+    basis: the printed order alone ([FRUS 1964–68, XIV, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v14/d27))
+- follows:
+    id: cal.1964-04-17.testing-5
+    add:
+    - cal.1964-04-17.soviet-union-5
+    basis: the printed order alone ([FRUS 1964–68, XIV, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v14/d27))
+- follows:
+    id: cal.1964-04-17.soviet-union-6
+    add:
+    - cal.1964-04-17.testing-5
+    basis: the printed order alone ([FRUS 1964–68, XIV, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v14/d27))
+- follows:
+    id: cal.1964-04-17.soviet-union
+    add:
+    - cal.1964-04-17.soviet-union-8
+    basis: the letter marked to be given to Dobrynin at the meeting ([FRUS 1964–68, XV, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v15/d27))
+- follows:
+    id: cal.1964-04-17.soviet-union
+    add:
+    - cal.1964-04-17.testing-2
+    basis: Dobrynin having just received the reply ([FRUS 1964–68, XIV, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v14/d27))
+- follows:
+    id: cal.1964-04-17.soviet-union-leadership-4
+    add:
+    - cal.1964-04-17.soviet-union-leadership-3
+    basis: the printed order alone ([FRUS 1964–68, XIV, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v14/d26))
+- follows:
+    id: cal.1964-04-17.soviet-union-2
+    add:
+    - cal.1964-04-17.soviet-union-leadership-4
+    basis: the printed order alone ([FRUS 1964–68, XIV, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v14/d26))
+- follows:
+    id: cal.1964-04-17.soviet-union-3
+    add:
+    - cal.1964-04-17.soviet-union-2
+    basis: the printed order alone ([FRUS 1964–68, XIV, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v14/d26))
+- follows:
+    id: cal.1964-04-19.vietnam-3
+    add:
+    - cal.1964-04-19.vietnam-2
+    basis: the printed order alone ([FRUS 1964–68, I, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v01/d120))
+- follows:
+    id: cal.1964-04-19.vietnam-4
+    add:
+    - cal.1964-04-19.vietnam-3
+    basis: the printed order alone ([FRUS 1964–68, I, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v01/d120))
+- follows:
+    id: cal.1964-04-19.vietnam-5
+    add:
+    - cal.1964-04-19.vietnam-4
+    basis: the printed order alone ([FRUS 1964–68, I, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v01/d120))
+- follows:
+    id: cal.1964-04-19.vietnam-7
+    add:
+    - cal.1964-04-19.vietnam-5
+    basis: the printed order alone ([FRUS 1964–68, I, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v01/d120))
+- follows:
+    id: cal.1964-04-19.vietnam-6
+    add:
+    - cal.1964-04-19.vietnam-7
+    basis: the printed order alone ([FRUS 1964–68, I, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v01/d120))
+- follows:
+    id: cal.1964-04-19.laos-3
+    add:
+    - cal.1964-04-19.laos-13
+    basis: what was said before the President arrived and after ([FRUS 1964–68, XXVIII, doc. 23](https://history.state.gov/historicaldocuments/frus1964-68v28/d23))
+- follows:
+    id: cal.1964-04-19.laos-12
+    add:
+    - cal.1964-04-19.laos-11
+    basis: the printed order alone ([FRUS 1964–68, XXVIII, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v28/d27))
+- follows:
+    id: cal.1964-04-16.taiwan
+    add:
+    - cal.1964-04-16.taiwan-15
+    basis: the end of the talk ([FRUS 1964–68, XXX, doc. 28](https://history.state.gov/historicaldocuments/frus1964-68v30/d28))
+- edit:
+    id: cal.1964-04-16.taiwan
+    base: e7e26d52
+    set:
+      time_zone: Asia/Taipei
