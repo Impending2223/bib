@@ -3893,3 +3893,17 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Feb. 27, 2: the Thai papers' names; the Sudanese premier 阿希德, tagged as Abboud with a Check.
 - Feb. 28, 4, item 1: the headline says the United States once allotted money for an armed conquest of Cuba; the body does not say so, and the entry leaves it out. UPI's English dispatch of Feb. 23 would settle it.
 - Feb. 28, 4, item 10: the headline says the Puerto Rico Communist Party; the dispatch is about the court at San Juan, Argentina, and the entry follows the dispatch.
+
+## FRUS, June 20-22, 1961 (patch `2026-12-22-frus-1961-06-6-sonnet`; merger's copy, Dec. 24, 2026)
+
+### The calendar
+
+- `cal.1961-06-20.transition-and-staff` cites FRUS 1961–63, XXII, doc. 330 (the June 20 White House meeting with Ikeda, with its note on China), but does not tell its substance; doc. 330 was not on the run's list. Read it and join it to the sitting.
+- `cal.1961-06-20.japan-4`: Kennedy's remarks to the Japanese Economic Mission, as recalled by Rusk (XXII, doc. 332); their date is wanted from the Public Papers or the Appointment Book.
+- `cal.1961-06-21.laos`: the date of Couve de Murville's "recent visit" to Geneva, as Harriman recalls it (XXIV, doc. 115).
+- `cal.1961-06-23.trade`: who "Jacques" is in the Feldman talk of June 23-24 (IX, doc. 219 n.2); the memorandum is in the IX supplement, not read.
+- VIII, doc. 31's planning schedule and Annex A are "not found attached": Kennedy Library, NSF, Meetings and Memoranda, NSC Organization and Administration.
+
+### Names
+
+- `sources/people.yaml` `liao-wenyi` (Thomas Liao) carries polity prc, though FRUS 1961–63, XXII, doc. 32 n.1 shows him an exile in Japan: check the row.
