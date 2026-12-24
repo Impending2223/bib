@@ -4661,3 +4661,26 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Whether Lê Trang is the transcript's "Le Chang" (V, doc. 83; `cal.1967-02-15.vietnam-sunflower-4`).
 - Who Ambassador Bell and Admiral Blackburn are (XXII, doc. 187; `cal.1967-02-15.middle-east-iran-arms`).
 - The Nationalist irregulars on the Thai-Lao-Burmese border (XXX, doc. 239; `cal.1967-02-17.taiwan`) may want a thread of their own.
+
+## FRUS documents of Mar. 1967 (frus-1967-03-2, Dec. 24, 2026)
+
+- The day of Representative Resnick's meeting with Ojukwu (FRUS 1964-68, XXIV, doc. 376, para. 2; `cal.1967-03-10.nigeria`).
+- Telegram of Mar. 4 and Enugu 434 of Mar. 7 (XXIV, doc. 376, nn.3-4): contents not given.
+- Telegrams 7113 and 7117 from London, McCloy's talks with Thomson and Duckwitz, Mar. 3 and 4 (XIII, doc. 239, n.3; `cal.1967-03-03.europe-and-the-alliance`).
+- McCloy's meetings with the President and the talk with Brandt, for which the editors found no record (XIII, doc. 239, nn.4-5).
+- Dinsmore's telegrams 1231 and 1236 from Taiz (XXI, doc. 87, nn.2-3; `cal.1967-03-09.middle-east-south-arabia-3`, `cal.1967-03-11.middle-east-south-arabia`).
+
+## FRUS documents of Feb. 24-28, 1967 (frus-1967-02-7, Dec. 24, 2026)
+
+- The body of Komer's paper of Feb. 28 is not printed and its list of action recommendations was not found (FRUS 1964-68, V, doc. 91 n.3; `cal.1967-02-28.vietnam`): Washington National Records Center, RG 330, FRC 77-0075.
+- Whether and when the MSQ-77 at Site 85 was approved (XXVIII, doc. 278; `cal.1967-02-24.laos-4`): the later documents of XXVIII.
+- Rusk's answer to McGhee's proposals of Feb. 25 (XV, doc. 201; `cal.1967-02-25.west-germany`): XV, after doc. 201.
+- The day of the Czech note on the gold (Prague telegram 1393, not reached; `cal.1967-02-24.czechoslovakia`).
+
+## FRUS documents of Feb. 18-23, 1967 (frus-1967-02-6, Dec. 24, 2026)
+
+- Bulletin, Mar. 20, 1967, 473-76: the resolution of the Eleventh Meeting of Consultation and the final act of the Third Special Inter-American Conference; their dates (`cal.1967-02-27.latin-america`).
+- Current Digest of the Soviet Press, Mar. 1, 1967, 3-5, and Keesing's 1967-68, 21881: Kosygin's London press conference and Guildhall speech, with their day (`cal.1967-02.soviet-union`).
+- FRUS XI, docs. 178 and 181, and XV, doc. 200 n.7 (Public Papers 1967, 210-12).
+- NSAM 338 (Revised), FRUS XXXIV, doc. 96; O'Connell's memorandum to the President, doc. 93 (not on this list).
+- Whether Saqqaf went to Kuwait on Feb. 21 (`cal.1967-02-18.middle-east-yemen-2`), and whether the Amsterdam meeting of Feb. 23-24 took place (`cal.1967-02-23.indonesia-2`).
