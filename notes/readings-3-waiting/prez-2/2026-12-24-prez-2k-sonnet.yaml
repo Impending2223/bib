@@ -279,6 +279,7 @@ ops:
       - name:khrushchev-nikita-s
       - name:grechko-andrei-a
       - ok:fields-place
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-04-25.testing-6
@@ -398,6 +399,49 @@ ops:
       tags:
       - polity:ro
       - name:ceausescu-nicolae
+- add:
+    entry:
+      id: cal.1960.defense-soviet-forces-2
+      when: '1960'
+      date: '1960'
+      thread: defense-soviet-forces
+      c: V. I. Chuikov, Marshal of the Soviet Union, takes the post of commander-in-chief of the ground forces, which he holds until 1964; by the editors, he in much did not share Khrushchev's views on reforming the army.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1145 n.7 (the editors'' note). Names: Chuikov, Khrushchev.'
+      tags:
+      - polity:ussr
+      - name:v-i-chuikov
+      - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1960.defense-soviet-forces-3
+      when: '1960'
+      date: '1960'
+      thread: defense-soviet-forces
+      c: Marshal A. A. Grechko takes the post of commander-in-chief of the Warsaw Treaty's joint armed forces, which he holds until 1967.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1139 n.5 (the editors'' note). Names: Grechko.'
+      tags:
+      - polity:ussr
+      - name:grechko-andrei-a
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960.egypt
+      when: '1960'
+      date: '1960'
+      thread: egypt
+      c: At the turn of the 1950s and 1960s Khrushchev's relations with Nasser cool for a time, over the persecution of communists in Egypt; they later improve.
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1162 n.6 (the editors'' note). Names: Khrushchev, Nasser.'
+      tags:
+      - polity:ussr
+      - polity:uar
+      - name:khrushchev-nikita-s
+      - name:nasser-gamal-abdel
+      - ok:fields-place
+- add-words:
+    id: cal.1960-12-01.soviet-union
+    after: end
+    words: '*Pravda* prints the Statement on Dec. 6.'
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1163 n.4'
 - add-words:
     id: cal.1963-03-09.china-leadership-5
     after: end
@@ -960,6 +1004,9 @@ ops:
     - Shuisky
     tags:
     - name:shuisky
+- cite:
+    id: cal.1960-07-01.ghana
+    item: '[[w.prezidium-tsk-kpss-1954]], I, 1148 n.19'
 - cite:
     id: cal.1963-03-09.china-leadership-5
     item: '[[w.prezidium-tsk-kpss-1954]], I, 1130 n.5'

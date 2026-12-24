@@ -4182,3 +4182,15 @@ Undated in the book, for another source:
 - *Apparat TsK KPSS i kul'tura, 1958-1964* (2005), 415, 426-27: the days of Grossman's talks with Kozhevnikov, Markov, Sartakov and Shchipachev (III, 995 n.10); entry cal.1962-02-23.soviet-union-culture-2.
 - *Pravda*, May 3 and 23, June 9, July 23 and 25, 1962: the texts named in III, 995-1004.
 - III, 994 cites *Pravda* of Mar. 18 for the joint statement it dates Mar. 27; cal.1962-03-27.berlin-and-vienna.
+
+## Presidium TsK KPSS, vol. III, pp. 71-232, 318-421 and nos. 222.0.1, 228.0.1-3 (prez-2d, 2j and 2h, Sonnet readers, merged Dec. 24, 2026)
+
+- cal.1961-03-23.albania: Kozlov commission's draft and economic proposals, RGANI f. 3, op. 12, d. 883, ll. 9-19.
+- cal.1961-05-13.berlin-and-vienna: the two Foreign Ministry memoranda, RGANI f. 3, op. 12, d. 911, ll. 17-89.
+- cal.1961-04-26.albania and cal.1961-05-15.china-foreign: texts not found by the editors.
+- The Bucharest, Albania and China papers cited at Salonika (KPSS i formirovanie sovetskoi politiki na Balkanakh, 2003): no copy in hand.
+- cal.1960-04-07.soviet-union-leadership: draft press statement on the tax law, RGANI f. 3, op. 12, d. 662, ll. 70-76.
+- cal.1961-02-16.soviet-union-agriculture-8: annexes 1-4 to the draft decree (apparatus, model structures, district model farms), RGANI f. 3, op. 12, d. 851, ll. 35-43, not printed.
+- *Pravda*, Apr. 28, 1962 (III, 1011 n.16: a bare reference, at the Soviet proposal for general disarmament).
+- S. A. Mikoyan, *Anatomiya Karibskogo krizisa* (2006): letters and instructions the notes name.
+- Preparatory material: III, 1007 n.4 (P58/III), 1008 n.6 (P58/IV), 1010 n.14 (P60/IV), 1012 n.26 (P61/VI), 1013 nn.9, 11 (P63/I, II), 1016 n.3 (P70/I), 1017 nn.3, 8 (P75/I, III). Where to look: RGANI, f. 3.
