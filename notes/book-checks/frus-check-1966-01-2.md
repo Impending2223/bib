@@ -2,6 +2,8 @@
 
 All 41 documents of `notes/frus-reading/1966-01-2.tsv` printed whole, with notes, beside the calendar's entries, and compared line by line. Patch: `inbox/2026-12-23-frus-check-1966-01-2.yaml` (59 entries corrected or expanded, 38 added, names tags; patch-check 0 errors).
 
+v31/d36 (document 8) was first printed in one call with documents 5 to 7 (`frus_beside.py ... 5 6 7 8`), and again alone on a second look: its whole text is the heading "36. Editorial Note" and "[text not declassified]", with no footnote; no calendar entry cites it; no change to the patch.
+
 ## Graver faults
 
 - v28/d219 (Jan. 13): Harriman "returns to Bangkok", the line had him leaving Vientiane for it.
