@@ -4951,3 +4951,14 @@ Undated in the book, for another source:
 - The day of La Pradelle's talk with Salah Nasr (345; cal.1962-03-26.egypt). Where: the records of the Levant service.
 - Ethiopia's note of Dec. 14, 1961, and Addis dispatch 559/DAM dated Dec. 4 (329 n.5): the order of the two (cal.1961-12-14.ethiopia, cal.1961-12-04.ethiopia). Where: the French diplomatic archives.
 - Records the notes name, not held: the witness rows of this run.
+
+## AAPD 1962, docs. 169-204 as assigned (aapd-1962-r27, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r27-sonnet.md)
+
+### Records to fetch
+
+- *Die Bundesrepublik Deutschland und Frankreich. Dokumente 1949 bis 1963*, Bd. 1, ed. Horst Möller and Klaus Hildebrand (1997), 879-881: prints Jansen's circular of Apr. 17, 1962 (AAPD, no. 174); not held. The patch dates "Made public" 1997 on the entries from the circular.
+- Krone, *Tagebücher*, II, 57 and 62-63; Osterheld, *Kanzlerjahre*, 110-11; Lahr, *Zeuge*, 360-61: the Cadenabbia talks around AAPD, nos. 176 and 188.
+
+### Points to verify
+
+- AAPD, no. 185, 838 n.5 dates the British application for the Coal and Steel Community Feb. 28, 1962, against cal.1962-03-02.britain.
