@@ -315,3 +315,145 @@ Ground for every row: "outside the span" unless the row says otherwise. The span
 - The Humphrey declaration: p. 17 gives July 1959, p. 60 Dec. 30, 1959.
 - Whether Gellman's account of the FBI memoranda (File No. 96) has an earlier printing than his (p. 73).
 - The Kater account rests on *Thunderbolt*, May 1963, a segregationist paper (note 64), and Pearson's diary (note 65): neither read.
+
+## Pp. 119–216
+
+### Copy and offset
+
+Card `w.gellman-campaign-of-the-century`. Copy: `books/gellman-campaign` in the session's scratchpad (Drive id `1HlZIAdBdh7aATvpoCaVTJO5-ExqnH78p`; PDF with a text layer, 504 pp.). Printed page = PDF page less 22 up to p. 170; PDF pp. 193-200 are plates, so from p. 171 printed page = PDF page less 30 (checked PDF pp. 180, 201, 208: printed 158, 171, 178). Text read in the text layer; page images not rendered.
+
+Pages read: 158-178 (ch. 12 'Starting the Contest', printed 158-170, and ch. 13 'The Catholic Candidate' from 171), with their notes (pp. 365-370), by a third reader; 119-142 (chs. 9 "One of Us" and 10 "Mending Fences"), with their notes (pp. 357-362); 143-157 (ch. 11, "Uniting Republicans"), with their notes (pp. 362-365), by a second reader. Pages 179-193 (the rest of ch. 13 'The Catholic Candidate'), with their notes 37-103 (pp. 370-372), by a fourth reader (PDF page = printed + 30, checked PDF pp. 209, 221, 223). Pages 194-216 (ch. 14 'The Great Debates'), with their notes (PDF pp. 403-408), by a fifth reader (PDF page = printed + 30).
+
+Cites already made (C29): the calendar had none to this card.
+
+People rows added to `sources/people.yaml`: `robert-healy`, `reinhold-niebuhr`, `henry-p-van-dusen`. Witness rows: `inbox/witnesses/2026-12-23-b18-gellman-c-2-sonnet.yaml`; edges: `sources/witnesses/by-work/gellman-campaign-of-the-century.yaml` (the run on pp. 1-118 may make a file of the same name: join the rows).
+
+People rows added by the fifth reader (pp. 194-216): `don-hewitt`, `j-leonard-reinsch`, `william-p-wilson`, `ben-javits`, `james-stahlman`, `frances-arnold`, `everett-hart`, `everett-irwin`, `thomas-ross`, `joseph-costa`, `russell-baker`, `carroll-kilpatrick`, `dudley-swim`, `pat-fergurson`, `allen-otten`, `murray-fromson`, `paul-corbin`, `stan-lawrence`, `arthur-hays-sulzberger`, `david-o-mckay`, `morlan`, `charles-von-fremd`, `david-wise`, `frank-singiser`.
+
+Readings the merger or an auditor should know: p. 123 has Nixon reach Chicago on Sunday, July 24, against the other works' Monday (Check added); p. 121 has Eisenhower telephone Hauge where Kallina has Hauge telephone (Check); p. 135 has Ribicoff telephone Truman where Clifford sends him to Independence (Check); p. 122 puts Goldwater's speech to the Federation two days after the 23rd (Check).
+
+Readings in pp. 143-157 the merger should know: p. 149-50, the Reno speech is dated Aug. 2 (note 31; the Papers), though Gellman has Reno declare Aug. 1 Pat Nixon Day (Check); pp. 152 and 155 date the Paar broadcast to different evenings (Check); p. 154 gives Eisenhower's "do almost anything" words to a call of Aug. 19, where the calendar has them in July from Ambrose (Check added); p. 155 has Eisenhower apologize the day after Aug. 24, Nixon a call that afternoon (Check); p. 145 dates the Kistiakowsky discourse Oct. 11 (Check added to the Ambrose entry).
+
+Cards made: slater-ike-i-knew, eisenhower-president-is-calling, sevareid-this-is-eric-sevareid, pruden-conditional-partners, filipink-dwight-eisenhower-and-american, schapsmeier-ezra-taft-benson-and, presidential-election-and-transition, mazo-richard-nixon, witcover-making-of-an-ink, hess-bit-player. People rows added by the second reader: ellis-d-slater, clifford-roberts, robert-spinell, jack-paar, jack-bell (apart from bell-j-raymond), pete-jones.
+
+Check before handing in (pp. 143-157): each page printed again beside its lines.
+
+Cuts in the patch's words: each add-words cites this book for its own words alone.
+
+### Cites held up (C29)
+
+The calendar had no cite to this card on these pages before the run (the first part, pp. 1–118, was merged just before it); the fourth reader's added cites to other works' entries all support. Merger: the reader's notes above and below name no other case.
+
+### Passed over
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 119 | 1947 | Reagan a Democrat, president of the Screen Actors Guild; Nixon to Perry that he be called before HUAC | outside the span |
+| 119 | 1950, 1952 | Reagan's radio spots for Douglas; vote for Eisenhower; his words against Nixon | outside the span |
+| 119-20 | June 1959 | Reagan's speeches for General Electric | outside the span |
+| 125 | 1949-59 | Ford and Nixon: car pool, Chowder and Marching Club, support in 1956, a $500 contribution in 1958, Nixon to Moley (Dec. 30, 1959) | outside the span |
+| 125 | about 2007 | Ford to DeFrank: "longtime close friends" | outside the span |
+| 125-26 | 1924-52 | Lodge's career | outside the span |
+| 126 | 1952, 1957-59 | Lodge and Eisenhower: the New Hampshire entry, Eisenhower's letter and press conference, the ticket settled | outside the span |
+| 127 | 1952, 1956, 1959 | Lodge to Nixon after 1956; Nixon asks Lodge for speech ideas | outside the span |
+| 128 | before 1960 | Bricker and Lodge friends for years | outside the span |
+| 131 | 1946-58 | Kennedy's House and Senate races | outside the span |
+| 133 | before July | Stevenson's refusal to yield to the Kennedy staff's pressure, recalled | outside the span |
+| 136 | 1956, 1958 | Hoover's file on Johnson; complaints to the FBI of election law violations | outside the span |
+| 136 | 1959 | Texas law letting Johnson run for both offices (passed by the legislature; the page gives no year) | outside the span |
+| 137 | 1940 | Joseph Kennedy's break with Roosevelt and the charges against him, told in the *Newsweek* entry as its matter | outside the span |
+| 139 | 1946-60 | Kennedy's record in Congress (in the gloss) | outside the span |
+| 140 | 1953-58 | Hoover's "Dear Joe" correspondence, autographed books, congratulations; agents on first-name terms; Sinatra cultivating Lawford for the 1958 campaign | outside the span |
+| 140-41 | 1943, 1955 | Gunilla von Post; Inga Arvad | outside the span |
+| 143 | 1953-60 | Lodge ambassador to the UN since 1953, his exposure on television | outside the span (in the gloss as background) |
+| 144 | 1956 | Eisenhower on Stevenson after the acceptance speech: "a bigger faker" | outside the span |
+| 147 | 1958 | Burns and Nixon argue for tax cuts in the recession; Eisenhower refuses | outside the span |
+| 147 | early 1950s to spring 1959 | Nixon meets Finch, Finch's House races and county chairmanship, Finch and Klein join the staff | outside the span (recalled in a clause) |
+| 148 | 1956 | Haldeman an advance man | outside the span |
+| 151 | 1956 | Eisenhower barely loses North Carolina | outside the span (recalled in a clause) |
+| 153 | 1946 | a California NAACP chapter makes Nixon an honorary member | outside the span (told in the note) |
+| 154 | 1952-56 | Eisenhower's own campaign committees; why he ran again (told in the Aug. 19 entry as the call's words) | outside the span |
+| 156 | 1952, 1956, 1958 | Stassen against Nixon on the ticket; Knowland's and Knight's 1958 defeats | outside the span (recalled in a clause) |
+
+The list was made by reading each paragraph of pp. 119-142, and of pp. 143-157, against the patch.
+
+
+Notes of the third reader (pp. 158-178): cards made: baughman-secret-service-chief, donovan-confidential-secretary, lungren-healing-richard-nixon. People rows added: raymond-scalettar, virginia-murchison, clint-murchison, robert-lehman, david-mcclosky, james-powell, james-blundell, claude-robinson, john-c-lungren, jack-golden, augustus-means, james-w-wine-jr, eugene-carson-blake, mickey-johnson, bill-buskirk, betty-mcvey, ray-scherer, edward-p-morgan, kenneth-scheibel, rose-kennedy. Places left unset where the page gives none; times set only for the Abington evening and the White House morning (Sept. 6, 7).
+
+Readings the merger or an auditor should know (pp. 158-178): p. 166 has the Sept. letter with the "Gromyko" words to Henry Luce, where the calendar has Clare Boothe Luce (Check added); pp. 176-77 date Truman's "front door" words Aug. 5, the calendar Sept. 5 at Marion (Check added); p. 162 opens Kennedy's campaign in New Hampshire before Maine (Check added); p. 164 gives 100,000 along Johnson's Boston route, the calendar Furcolo's 40,000 (Check added); p. 168 dates Lodge's Massachusetts swing Sept. 7-8 (Check added); p. 171 says nothing of the span. Other: cal.1960-09-03.elections-1960 and cal.1960-09-04.elections-1960-nixon both tell the opening of Lodge and Rockefeller's New York campaign (for an auditor).
+
+Passed over, pp. 158-178:
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 160 | July 1955 | Johnson's heart attack and Eisenhower's and Nixon's visits (told in the Sept. 2 entry as Johnson's words) | outside the span |
+| 163 | 1955 | Nixon did not take advantage of Kennedy's absence from the Senate for back surgery | outside the span |
+| 166-67 | 1952-59 | Lodge's letters to Goldwater (1958) and Rockefeller (1958-59); Lodge's ease with the liberal wing, drawn from them | outside the span |
+| 167 | 1958, 1959 | Bunche in Lebanon and Laos (named in Lodge's speech) | outside the span |
+| 169 | 1952 | Eisenhower's campaign opened in Abilene in a storm (told in the Sept. 12 entry as his words) | outside the span |
+| 171 | 1946-52 | Kennedy's House and Senate races without a religious issue | outside the span |
+| 171-72 | 1956 | The Bailey Report and Sorensen's authorship; Kennedy's vice-presidential try | outside the span |
+| 171-72 | 1928 | Slayton's account of Smith's defeat | outside the span |
+| 172 | 1952-58 | Catholic voting in 1952, 1956, 1958 | outside the span |
+| 172 | before 1960 | Nixon's Quaker upbringing, his "Back to God" address (1953), the spiritual conference (1955), his churches; his reflection, decades later, on not using "God" in public about those years | outside the span |
+| 172-73 | 1947-59 | Cronin's advice; Hesburgh; Notre Dame (1954); Spellman, Cushing (1955, 1959) | outside the span |
+| 173 | 1950s | Half the population attends church, 90 percent believe in God (Gallup) | outside the span |
+| 173 | 1958, Mar. 1959 | Catholic governors and senators; Gallup on knowledge of Kennedy's faith; Knebel's article and Kennedy's words in it | outside the span |
+| 174 | 1959 | The Catholic press on the article; Newsweek's survey of Dec. 21, 1959 | outside the span |
+| 176 | early 1958, 1959 | Mickey Johnson's letter (told in the Aug. 22 entry); Joseph Kennedy's anger at the Pope and vow to end gifts | outside the span |
+| 177 | 1953-59 | Eisenhower's prayer, baptism, prayer breakfast, motto, Catholic appointees, the 1959 papal audience; Keller's reading | outside the span |
+| 178 | Oct. 1958, 1959 | Nixon on Kennedy's religion and the Catholic vote | outside the span |
+
+The list was made by reading each paragraph of pp. 158-178 against the patch.
+
+Notes of the fourth reader (pp. 179-193): no new cards; people rows added: dennis-cardinal-dougherty, bela-kornitzer, bruce-felknor, ramsey-pollard, herbert-kaplow, lord-beaverbrook, wilford-wiley, robert-kahn, tim-trammell. Places left unset where the page gives none, except Charleston (p. 182). Glosses: Vinz and Martin on fundamentalists (p. 182, on the Felknor entry), Nixon's later words on Peale (p. 186), Flanigan (p. 192), Sorensen and Gellman against Williams, Casey and Dallek (pp. 192-93, on cal.1960.elections-1960-religion-2).
+
+Readings the merger or an auditor should know (pp. 179-193): pp. 178-79's question on Graham in the Cabinet is told on its own, `perhaps:` the July 29 conference; p. 180 has King tell Graham of three hours at Georgetown, against the New York breakfast of June 23 (Check on cal.1960-06.congress-powell); p. 182 dates Kennedy's refusal of the interfaith dinner 1950, its note 1947 (Check); p. 185 gives the "dubious morals" words as Niebuhr's, p. 141 as Van Dusen's (Check); p. 186 calls Luce "then" ambassador to Italy, which Luce was not in 1960, and its note 75 dates Nixon's letter Sept. 9 against Ambrose's Sept. 7 (Checks); p. 190 has Truman's "go to hell" at San Antonio (added to cal.1960-10-10.elections-1960-3, Check). Cites added to entries of other works (C29 rows: none, all support): Ambrose entries of Sept. 7 (the Luce letter), Sept. 11, Sept. 24; O'Donnell entry of Sept. 9; Kennedy's Texas stops of Sept. 12; the Al Smith dinner; the Puerto Rico bishops (which had no day; Gellman gives Oct. 20).
+
+Check before handing in (pp. 179-193): each page printed again beside its lines; added: the neutrality and Baptist organizing after Houston (p. 188), Niebuhr on Catholics in office and the Kennedys (p. 185), Peale's sermons and *Guideposts* (p. 181), Poling's mayoral race and Kennedy's cancellation (p. 183).
+
+Passed over, pp. 179-193:
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 179 | 1950s | Graham's meeting with Eisenhower in Paris, the prayer breakfasts, their view of civil rights, Graham on Eisenhower as greatest President | outside the span |
+| 179 | Mar. 1959 | Graham to Eisenhower on standing up to the Russians and the just war | outside the span |
+| 180 | early 1950s-1959 | Graham and Nixon: the lunch with Hoey, Graham's view of Nixon (1955), Yankee Stadium (1957), advice of late 1957 and Nov. 1959 | outside the span |
+| 182 | 1952, 1956 | Peale's advice to ministers; first letter to Nixon | outside the span |
+| 183 | 1943, 1950 | the Dorchester and Kennedy's cancelled Poling dinner (told in a clause) | outside the span |
+| 190 | 1956, 1958 | Catholic votes (recalled) | outside the span |
+| 190 | mid-1930s-1950s | Spellman and Joseph Kennedy's relationship, Spellman and McCarthy | outside the span |
+| 191 | Oct. 1959 | New Yorkers for Nixon founded (told in the Flanigan entry) | outside the span |
+
+The list was made by reading each paragraph of pp. 179-193 against the patch.
+
+Pages 194-216. Later commentary on the debates (pp. 194-195, 199, 201, 203-205, 210, 215-216) is told in the entries' glosses (C16).
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 195 | 1946, 1947 | Nixon's five debates with Voorhis; Nixon and Kennedy debate Taft-Hartley at McKeesport | outside the span |
+| 195 | 1952 | Kennedy on television with Lodge | outside the span |
+| 207 | 1858 | some twenty thousand attend the Lincoln-Douglas debate at Galesburg | outside the span |
+
+Check before handing in (pp. 194-216): each page printed again beside its lines; p. 196 was found never to have reached the patch and was entered then.
+
+### Readings in pp. 194-216
+
+The entries' Check lines carry them: the passage of J.R. 207 (p. 196), Lodge watching in a hotel room (p. 204), Eisenhower and the General Assembly (p. 205), Byrnes called governor (p. 210), Hagerty's Sunday dated Oct. 15, which was a Saturday (p. 213).
+
+### Leads
+
+- Hoover's and the Boston and Washington agents' standing with Joseph Kennedy (p. 140): no date on the page. Look in the FBI's Official and Confidential file 96 (Jones to DeLoach, July 13, 1960).
+- The speeches of 1960 quoted from *Freedom of Communications*, I (pp. 132-33, 135-36): not read.
+- The poll of Nixon 49.9, Kennedy 43.9 percent after the second debate (p. 210): no pollster or day on the page. Look in the memorandum of Oct. 13 and the voting intentions of Oct. 14-15 (p. 210 n.81).
+- Kennedy's Cuba statement as Gellman quotes it, "direct aid to the rebel forces in and out of Cuba" (p. 215): compare the text on APP.
+- Reporters often asking Nixon about Graham, and Graham's picture of politics as God against communism (p. 179): no date. Look in the press of 1960.
+- Graham's three-hour talk with Kennedy at Georgetown as King gave it (p. 180) against the New York meeting of June 23: look in Graham papers, Collection 685.
+- Cliff Roberts's view of Eisenhower on Stevenson ("a pretty little fellow, not too much depth", p. 144, oral history OH 226): no date. Look in the oral history.
+- To settle the dates of two entries (Gallup "enthusiasm quotients", Rowland Evans on Lodge, p. 144): look at note 5's *New York Herald Tribune*, Aug. 19 and 24, 1960.
+
+- U.S. News, Aug. 1, 1960, 68-72 (p. 171 n.1) may print the Bailey Report: the page does not say; look in the issue.
+
+### Merger (Dec. 24)
+
+Folded before the merge: the second July 29 Lodge add into the news conference; the Confidential add into cal.1960-07-11.elections-1960-los-angeles-24; the second Lungren add into cal.1960.elections-1960-nixon-15; Goldwater's 125 speeches into cal.1960-09.goldwater; the July 30 Hyannis Port add into cal.1960-07-31.elections-1960 (Check on the day). People rows joined: Ellis Slater, John Lungren, Al Otten. Where the run's add-words took a line well past 100 words, its words from this book were split into entries `part_of` the line (C9).

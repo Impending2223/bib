@@ -3514,3 +3514,16 @@ Undated in the book, for another source:
 
 - Elections of 1960 (cal.1960-05.elections-1960-13): the day of the West Virginia television debate, May 4 by Gellman; the newspapers of May 5, 1960.
 - cal.1961-04-20.republican-party: Gellman dates Kennedy's invitation May 1961; Six Crises 406.
+
+### Gellman, *Campaign of the Century*, pp. 119–216 (batch 18, Dec. 24, 2026; notes/book-checks/gellman-campaign-of-the-century.md)
+
+- Hoover's and the Boston and Washington agents' standing with Joseph Kennedy (p. 140): no date on the page. Look in the FBI's Official and Confidential file 96 (Jones to DeLoach, July 13, 1960).
+- The speeches of 1960 quoted from *Freedom of Communications*, I (pp. 132-33, 135-36): not read.
+- The poll of Nixon 49.9, Kennedy 43.9 percent after the second debate (p. 210): no pollster or day on the page. Look in the memorandum of Oct. 13 and the voting intentions of Oct. 14-15 (p. 210 n.81).
+- Kennedy's Cuba statement as Gellman quotes it, "direct aid to the rebel forces in and out of Cuba" (p. 215): compare the text on APP.
+- Reporters often asking Nixon about Graham, and Graham's picture of politics as God against communism (p. 179): no date. Look in the press of 1960.
+- Graham's three-hour talk with Kennedy at Georgetown as King gave it (p. 180) against the New York meeting of June 23: look in Graham papers, Collection 685.
+- Cliff Roberts's view of Eisenhower on Stevenson ("a pretty little fellow, not too much depth", p. 144, oral history OH 226): no date. Look in the oral history.
+- To settle the dates of two entries (Gallup "enthusiasm quotients", Rowland Evans on Lodge, p. 144): look at note 5's *New York Herald Tribune*, Aug. 19 and 24, 1960.
+
+- U.S. News, Aug. 1, 1960, 68-72 (p. 171 n.1) may print the Bailey Report: the page does not say; look in the issue.

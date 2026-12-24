@@ -16,7 +16,7 @@ b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
 b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 |
-b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 merged Dec. 23 (236 added); -2 merging; -3 read to 249
+b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 read to 249
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 21, 37 |
 b18-farrell | `w.farrell-richard-nixon` | 1960 to the inauguration | 16, 32, 48 |
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
