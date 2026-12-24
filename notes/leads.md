@@ -5881,3 +5881,15 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1965-01-27.greece: FRUS 1964-68, XVI, doc. 173 n.2 has Tsirimokos at Interior from February 1964, at odds with the telegram of Jan. 21, 1965; a Greek record for the day.
 - cal.1965-01-28.morocco: which Benhima (the telegram has him leaving New York); the persons list of FRUS XXIV.
 - cal.1965-01-29.congo: the Burundi king and premiers Tshombe means are not named (FRUS 1964-68, XXIII, doc. 393).
+
+## FRUS 1964-68, reading list 1965-02-1 (frus-1965-02-1-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-02-1-sonnet.md)
+
+### Foreign
+- `cal.1965-02-01.cyprus`: the form of the name "Satouchin" and the days of the Bernardes and Makarios talks (XVI, 174).
+- `cal.1965-02-01.soviet-union`: XI, 68 and XIV, 90 differ on "concepts which have been/have not been in the field of view earlier"; the Russian text has not been read.
+- `cal.1965-02-02.soviet-union`: McGeorge Bundy's covering memorandum of Feb. 2 (XIV, 89 n.4; 90 n.1) has not been read.
+- `cal.1965-02-04.vietnam-saigon`: II, 68 (the contacts' results) is cited and not read here.
+- `cal.1965-02-03.testing`: XI, 70 (the aide-mémoire's final text) is cited and not read here.
+- `cal.1965-02-01.jordan`: whether Talbot saw Hussein as planned; what Vance's "A-3 planes" are (XVIII, 130).
+- `cal.1965-02-02.latin-america-dominican-republic-3`: whether Mann's meeting of Feb. 10 on Bosch was held (XXXII, 18).
+- `cal.1965-02-01.congo`: the parties to the station's meeting are not declassified (XXIII, 394).
