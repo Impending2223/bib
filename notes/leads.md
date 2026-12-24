@@ -4869,3 +4869,11 @@ Undated in the book, for another source:
 ### Names and facts not settled
 
 - p. 27, footnote: CQ gives Edith Nourse Rogers as "R Pa."; she sat for Massachusetts (cal.1960-09-10.congress has it right).
+
+## CQ Weekly Report, Nov. 11, 1960 (cq-1960-11-11, two Sonnet readers, merged Dec. 24, 2026)
+
+- AFL-CIO COPE's voting study of the 86th Congress (p. 1856; the votes chosen, *Weekly Report* p. 1665) and the labor groups' spending reports filed with the Clerk (p. 1857): cal.1960-11-08.labor, cal.1960-11-11.labor; not read. CQ's studies at pp. 1625, 1665, 1761 of the *Weekly Report*.
+- Deaths of Hennings, Richard Neuberger and Earl Long: CQ's issue gives no day; the calendar's entries have them (Sept. 13, Mar. 9, Sept. 5).
+- Mansfield's 1960 votes (cal.1960.congress-7): the roll calls' days, in the Congressional Record.
+- Mrs. Neuberger's Aug. 8 remark (cal.1960-08-08.elections-1960): the year, not given (New York Times index or Oregon papers).
+- cal.1960-08-02.governors-mo tells Long's renomination twice in its line (parts 3 and 4): an earlier merge's repeat, for an audit.

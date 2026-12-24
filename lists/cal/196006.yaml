@@ -3013,16 +3013,17 @@ entries:
     place: iowa
     thread: governors
     also: [elections-1960]
-    c: 'Iowa, governor;{1} Loveless running for the Senate.{2} Republican primary: Erbe, the attorney general, over Schroeder, 81,869 to 75,599, 36.3 percent; Nicholas 68,037, 30.2 percent.{3} Democratic: Lieutenant Governor McManus over Hughes, of the Commerce Commission, 74,990 to 46,542, 61.7 percent.{4}'
-    n: '[*Summary of Official Canvass of Votes Cast in Iowa Primary Election, June 6, 1960*](https://sos.iowa.gov/elections/pdf/results/60s/1960primcanv.pdf); figures for Schroeder, Nicholas and Hughes from [Wikipedia, "1960 Iowa gubernatorial election"](https://en.wikipedia.org/wiki/1960_Iowa_gubernatorial_election). Erbe''s and McManus''s votes: the same article. [[w.peirce-great-plains-states-of]], 94 (Loveless for the Senate; Hughes beaten for the nomination); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). To check: [[w.larew-party-reborn]]; [[w.hughes-man-from-ida-grove]]. Names: Erbe, Loveless, Harold Hughes, Jack Schroeder, Nicholas, McManus.'
+    c: 'Iowa, governor;{1} Loveless running for the Senate.{2} Republican primary: Erbe, the attorney general, over Schroeder, 81,869 to 75,599, 36.3 percent; Nicholas 68,037, 30.2 percent.{3} Democratic: Lieutenant Governor McManus over Hughes, of the Commerce Commission, 74,990 to 46,542, 61.7 percent.{4} Senate, Republican: Miller leads five others, 30.8 percent, under the 35 needed; the State convention to choose.{5}'
+    n: '[*Summary of Official Canvass of Votes Cast in Iowa Primary Election, June 6, 1960*](https://sos.iowa.gov/elections/pdf/results/60s/1960primcanv.pdf); figures for Schroeder, Nicholas and Hughes from [Wikipedia, "1960 Iowa gubernatorial election"](https://en.wikipedia.org/wiki/1960_Iowa_gubernatorial_election). Erbe''s and McManus''s votes: the same article. [[w.peirce-great-plains-states-of]], 94 (Loveless for the Senate; Hughes beaten for the nomination); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Nov. 11, 1960, 1869. To check: [[w.larew-party-reborn]]; [[w.hughes-man-from-ida-grove]]. Names: Erbe, Loveless, Harold Hughes, Jack Schroeder, Nicholas, McManus, Miller.'
     src:
-      c: 7db5d43d
+      c: 5f5d234e
       rows:
         - 'https://sos.iowa.gov/elections/pdf/results/60s/1960primcanv.pdf: 1, 2, 3, 4'
         - 'https://en.wikipedia.org/wiki/1960_Iowa_gubernatorial_election: 1, 2, 3, 4'
         - 'w.peirce-great-plains-states-of 94: 2, 4'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
-    tags: [state:ia, name:erbe-norman-a, name:schroeder-jack, name:nicholas-william-h, name:mcmanus-edward-j, name:hughes-harold-e, name:loveless-herschel-c, a:place:iowa]
+        - 'w.cq-weekly-report Nov. 11, 1960, 1869: 5'
+    tags: [state:ia, name:erbe-norman-a, name:schroeder-jack, name:nicholas-william-h, name:mcmanus-edward-j, name:hughes-harold-e, name:loveless-herschel-c, a:place:iowa, name:miller-jack-r]
     time_range:
       - 1960-06-07T01:00Z
       - 1960-06-07T08:00Z
@@ -4379,8 +4380,17 @@ entries:
     date: '1960-06-07'
     thread: elections-1960
     also: [congress]
-    c: 'Montana primaries for Senator. Republican: Orvin B. Fjare, 38.5 percent of six. Democratic: Rep. Lee Metcalf, 35.2 percent of four, over Rep. LeRoy H. Anderson and two others. Of all votes, Fjare 13.2 percent, Metcalf 23.1; Democrats outpoll Republicans almost two to one.'
-    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1786–1787. Names: Fjare, Metcalf, Anderson.'
+    c: 'Montana primaries for Senator. Republican: Orvin B. Fjare, 38.5 percent of six.{2} Democratic: Rep. Lee Metcalf, 35.2 percent of four, over Rep. LeRoy H. Anderson and two others.{3} Of all votes, Fjare 13.2 percent, Metcalf 23.1; Democrats outpoll Republicans almost two to one.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1786–1787. [[w.cq-weekly-report]], Nov. 11, 1960, 1870. Names: Fjare, Metcalf, Anderson.'
+    src:
+      c: ea114d38
+      rows:
+        - 'w.cq-weekly-report Oct. 28, 1960, 1786–1787: 2, 3, 4'
+        - 'w.cq-weekly-report Nov. 11, 1960, 1870: 3'
     tags: [name:orvin-b-fjare, name:metcalf-lee-w, name:leroy-h-anderson, state:mt]
   - id: cal.1960-06-07.elections-1960-5
     when: June 7
@@ -15004,6 +15014,14 @@ entries:
     c: 'Immigration bill introduced, as CQ lists it. June 23: Henderson, H.R. 12786, the Attorney General to deny nonquota or preference status to certain aliens claiming it by marriage to a citizen or a permanent resident.'
     n: '[[w.cq-weekly-report]], July 22, 1960, 1327. Names: Henderson.'
     tags: [name:john-e-henderson]
+  - id: cal.1960-06-23.congress-3
+    when: June 23
+    date: '1960-06-23'
+    thread: congress
+    also: [soviet-union-u2]
+    c: 'Mansfield, a speech: "Something has gone wrong." The U-2, the collapsed summit, the withdrawn invitation to the President to visit Russia, the cancelled visit to Japan. Eleven suggestions on Administration operations and responsibility in foreign policy (consolidation in State, fewer personnel, firmer executive control of public statements) and nine changes or advances in the policy itself.'
+    n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1868. To check: the Congressional Record of June 23. Names: Mansfield.'
+    tags: [name:mansfield-mike]
   - id: cal.1960-06-24.latin-america
     when: June 24
     date: '1960-06-24'
