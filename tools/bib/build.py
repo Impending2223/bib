@@ -893,6 +893,24 @@ def names_tokens(body):
     return out
 
 
+@functools.lru_cache(maxsize=None)
+def token_words(token):
+    """A 'Names:' token's words, folded, a part in parentheses dropped (Linker._token_fits). Not to be changed."""
+    return [w.strip(".") for w in store.fold(re.sub(r"\s*\([^)]*\)", "", token).strip()).split()]
+
+
+@functools.lru_cache(maxsize=None)
+def name_words(name):
+    """A name's words, folded, for Linker._token_fits: (its words, None, None, None) for a name in its own order;
+    else (None, the surname's, the given names', the suffix's). Not to be changed."""
+    if "," not in name:
+        return store.fold(name).split(), None, None, None
+    sur, _, given = name.partition(",")
+    gw = [w.strip(".") for w in store.fold(given).split()]
+    suf = [w for w in gw if w in ("jr", "sr", "ii", "iii", "iv")]
+    return None, store.fold(sur).split(), [w for w in gw if w not in suf], suf
+
+
 class Linker:
     """Turns the prose conventions into links for the compiled reader."""
 
@@ -1137,20 +1155,15 @@ class Linker:
     def _token_fits(token, name):
         """Whether a 'Names:' token can name a person written `name`: a name in its own order whole or by its first or
         last word; else the token's last words the surname, any given names before them agreeing (an initial for a
-        name) and any suffix the same."""
-        tok = re.sub(r"\s*\([^)]*\)", "", token).strip()
-        words = [w.strip(".") for w in store.fold(tok).split()]
+        name) and any suffix the same. Asked millions of times a run of the same names: each is taken apart once
+        (token_words, name_words)."""
+        words = token_words(token)
         if not words:
             return False
-        if "," not in name:
-            f = store.fold(name).split()
+        f, sw, gw, suf = name_words(name)
+        if sw is None:
             return words == f or (len(words) == 1 and words[0] in (f[0], f[-1])) or f[:len(words)] == words
-        sur, _, given = name.partition(",")
-        sw = store.fold(sur).split()
-        gw = [w.strip(".") for w in store.fold(given).split()]
-        suf = [w for w in gw if w in ("jr", "sr", "ii", "iii", "iv")]
-        gw = [w for w in gw if w not in suf]
-        if words and words[-1] in ("jr", "sr", "ii", "iii", "iv"):
+        if words[-1] in ("jr", "sr", "ii", "iii", "iv"):
             if [words[-1]] != suf:
                 return False
             words = words[:-1]

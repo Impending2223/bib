@@ -200,3 +200,12 @@ def test_names_written_as_plain_text():
     e = {"id": "cal.1960-08-09.laos-23", "c": "x", "n": "[[w.a]], 1. Names: Kong Le."}
     new, err = addops.names(e, {"add": "Souvanna Phouma, Kong Le", "tags": "name:kong-le"})
     assert err is None and new["n"].endswith("Names: Kong Le, Souvanna Phouma.") and new["tags"] == ["name:kong-le"]
+
+
+def test_primary_adds_a_record_whose_address_opens_another():
+    base = "https://history.state.gov/historicaldocuments/frus1964-68v14/"
+    e = {"id": "cal.1964-04-02.x", "c": "A line.", "n": f"FRUS, 1964–68, XIV, [doc. 323]({base}d323)."}
+    out, err = addops.primary(e, {"text": f"FRUS, 1964–68, XIV, [doc. 3]({base}d3)."})
+    assert err is None and f"({base}d3)" in out["n"]
+    again, err = addops.primary(out, {"text": f"FRUS, 1964–68, XIV, [doc. 3]({base}d3)."})
+    assert err is None and again["n"] == out["n"]

@@ -9,7 +9,8 @@ STYLE (keep it):
  2. One id given on the two branches to two events (an entry whose line is in conflict and has no base): both stand.
     Ours keeps the id; theirs takes the next number no id or alias has, and what their branch wrote to that id (links, `follows:`,
     witnesses, patches, notes) is changed with it. A flagged pair may still be one event: `./bib dupes` tells.
-    A thread made on both is one thread, our row standing.
+    A thread made on both is one thread, our row standing. Ours is the side main is on: its ids are published and
+    never move, so a join that brings main into a branch without it is refused (`wrong_side`); it is made from main.
  3. An entry both sides changed (its conflict has a base) is left for a person.
 """
 import glob
@@ -155,10 +156,20 @@ def split_ids(theirs):
             print(f"  {f}: {x.strip()[:100]}")
 
 
+def wrong_side(ours, theirs, main="origin/main"):
+    """Theirs brings a main that ours lacks: ours would keep its ids and main's published ones would move."""
+    def holds(c):
+        return subprocess.run(["git", "merge-base", "--is-ancestor", main, c], capture_output=True).returncode == 0
+    return bool(git("rev-parse", "-q", "--verify", main).strip()) and holds(theirs) and not holds(ours)
+
+
 def main():
     theirs = git("rev-parse", "-q", "--verify", "MERGE_HEAD").strip()
     if not theirs:
         sys.exit("no merge is open")
+    if wrong_side("HEAD", theirs):
+        sys.exit("main is the side merged in, and its published ids would be renumbered (STYLE 2). Join from main:\n"
+                 "  git merge --abort; git checkout --detach origin/main; git merge BRANCH; python3 tools/settle_merge.py")
     left = 0
     for f in filter(None, git("diff", "--name-only", "--diff-filter=U").split("\n")):
         if not f.startswith(ROWS + KEYED + OURS):
