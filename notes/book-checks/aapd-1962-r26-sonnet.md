@@ -24,7 +24,7 @@ The list was made from each document and its notes, taking every dated unit that
 
 | Page | Date | Unit | Ground |
 |---|---|---|---|
-| 639-767 | 1962-03 to 1962-04 | Routing marks, initials, reading receipts and filing notes on the papers, the draft steps of no. 159 (Apr. 5-10) among them | C10: private routine |
+| 639-767 | 1962-03 to 1962-04 | Routing marks, initials, reading receipts and filing notes on the papers (the draft steps of no. 159, Apr. 5-10, told at the merge: cal.1962-04-05.portugal-2) | C10: private routine |
 | 639-767 | 1962-03 to 1962-04 | Covering and transmittal notes that add no act beyond the paper they carry | C10: private routine |
 | 640 | 1954-10-23 | Protocol III to the WEU Treaty on arms production | outside the span |
 | 641 | 1946-11-03 | Japan's constitution, art. 9 | outside the span |

@@ -4933,3 +4933,14 @@ Undated in the book, for another source:
 - Records the notes name, not opened: *Kabinettsprotokolle 1962* for Apr. 25 and Sept. 21 (back pay in Togo and Cameroon; cal.1962-04-25.togo, cal.1962-09-21.togo); FRUS 1961-63, Microfiche Supplement, doc. 296 (the Lausanne talk); DDF 1962, I, 245-47 (Jansen and Soutou), 330-35 (Luxembourg), 381-98 (Turin); Kroll, *Lebenserinnerungen*, 524-25, 556-57; Couve de Murville, *Politique étrangère*, 371-73; Spaak, *Memoiren*, 538-39.
 - cal.1961-07-11.austria: the *Süddeutsche Zeitung*'s article of Sept. 13, 1961, on the Kulturwerk, for the day of Ertl's press conference.
 - Ministerialrat Stelle (Transport Ministry) has no register row: the index of persons has another Stelle and gives no first name.
+
+## Akten zur Auswärtigen Politik 1962, the r26 set, nos. 134-162 in part (aapd-1962-r26, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r26-sonnet.md)
+
+### Foreign
+
+- `cal.1961-02-27.china-leadership-12` calls Morocco's acting foreign minister "Ahmed Boucetta"; AAPD 1962's index of persons has Omar Boucetta as acting foreign minister Mar.-May 1961. Check added to the entry at the merge; check the record it rests on.
+- The participant list of the Vienna talk (AAPD 1962, no. 138, 651) has Louis Marquet; the index of persons has Alois Marquet.
+- Lübke's state visit to Austria ends Mar. 29 (no. 136, n.2) or Mar. 31 (no. 138, n.2).
+- Adenauer's statement on British entry is Apr. 9 in the text of no. 162 and Apr. 10 in its n.13 (Bundestag).
+- Erhard's letter to Wahlen is printed as Dec. 21, 1962 at no. 136, n.9; read as 1961.
+- To read: FRUS 1961-63, XIII, 370 (Taylor to Kennedy, Apr. 3, 1962); DDF 1962, I, 376 (de Leusse, Mar. 31).
