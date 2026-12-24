@@ -4070,3 +4070,8 @@ Undated in the book, for another source:
 - The Alabama runoff's elector places (CQ p. 964; cal.1960-05-31.alabama-al): the State's returns.
 - The day of Bonsal's return (CQ p. 968 gives Mar. 21; cal.1960-03-20.cuba): the record.
 - CQ spells one Kansas City grain man both "Thies" and "Theis" (p. 980; cal.1960-05-26.farm-2): the hearing for the spelling.
+
+## CQ Weekly Report, June 10, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1960-06-03.congress-6: CQ heads the pay discharge list D 173, R 46, its marks give 47 Republicans: the *Congressional Record*'s list.
+- cal.1960-06-03.congress-3: CQ prints H.J. Res. 756 "similar to H J Res 625" (p. 1014); 725 is likely meant: the *Congressional Record*.
+- cal.1960-05-30.alabama: the date of the *Times* advertisement, Mar. 24 (CQ, p. 1007) or Mar. 29: the advertisement itself.

@@ -1,28 +1,32 @@
-# *Congressional Quarterly Weekly Report*, 1960-06-10: the reader's findings
+# *Congressional Quarterly Weekly Report*, 1960-06-10: the readers' findings, by reader
 
 ## Reader sonnet
 
-## CQ Weekly Report, June 10, 1960 (w.cq-weekly-report): reading of cq-1960-06-10 (Sonnet), Dec. 23, 2026
+## *Congressional Quarterly Weekly Report*, 1960-06-10: the reader's findings
+
+### Reader sonnet
+
+### CQ Weekly Report, June 10, 1960 (w.cq-weekly-report): reading of cq-1960-06-10 (Sonnet), Dec. 23, 2026
 
 Copy: Drive id 1fIZqKx9NbHhKUVZFr6_UiumSl1PueFJy, 49 PDF pages; printed page = PDF + 984 (PDF 3 is p. 987; PDF 2 is printed ii; PDF 48 iv; PDF 1 cover, PDF 49 blank). Dates, names, figures and quotations checked on the page images.
 Pages read: all 49. Second pass: PDF 2-48 (ii, pp. 987-1031, iv) each opened again and set beside the lines written from it.
 Patch: inbox/2026-12-23-cq-1960-06-10-sonnet.yaml (225 adds, 18 add-words, 34 cites, 7 name ops, 5 checks, 7 follows, 1 also). Witnesses: none.
 
-### Cites held up (C29)
+#### Cites held up (C29)
 
 No calendar entry in the tree cited this issue before the patch; the cites below are of existing entries.
 
 - Confirmed (entry: page): cal.1960-06-08.economy-debt-limit (990, 1028), cal.1960-06-08.elections-1960 (993-994), cal.1960-04-25.congress-5 (991 (the franked-mail strike)), cal.1960-06-07.mississippi-ms (995), cal.1960-03-24.elections-1960 (1002), cal.1960-05.elections-1960-9 (1002), cal.1960-01-27.defense (1005), cal.1960-02-17.defense (1005), cal.1960-02-19.defense (1005), cal.1960-01-20.farm-3 (1003), cal.1960-03-23.labor (1004), cal.1960-05-28.king (1007), cal.1960-02-17.transportation (1009), cal.1960-03-02.consumers (1016), cal.1960-01-26.consumers-2 (1016), cal.1960-04-27.congress (1017), cal.1960-06-07.japan-and-korea-far-east-2 (1020), cal.1960-05-15.soviet-union (1020), cal.1960-06-03.soviet-union (1020), cal.1960-03-09.court (1022), cal.1960-03-06.consumers (1016), cal.1960-04-21.elections-1960-los-angeles (998), cal.1960-04-01.economy-4 (1026), cal.1960-01-19.japan-and-korea (1020), cal.1960-03-10.japan-and-korea-treaty (1020), cal.1960-01-18.court (1022), cal.1960-01-18.economy (1009), cal.1960-05-26.school-aid (988), cal.1960-05-13.jobs-and-wages (ii), cal.1960-05-14.foreign-aid (ii), cal.1960-05-06.voting-rights (ii).
 - Differs (Check written): cal.1960-05-30.alabama (CQ, 1007, dates the Times advertisement Mar. 24; the entry has Mar. 29); cal.1960-06-06.governors-ia (CQ, 995, later unofficial totals); cal.1960-06-07.governors-mt (CQ, 996, figures at 964 of 1,080 precincts); cal.1960-08-23.elections-1960-2 and cal.1960-09-13.elections-1960-2 (CQ, 995, corrects its own Mississippi dates: the primary was June 7).
 
-### How the issue was told
+#### How the issue was told
 
 - Day order (C15): follows set from the roll-call numbering and the source's own sequence; forecasts, listings and bill introductions carry no order. Remarks the issue does not date carry the issue's day and "Check: the day".
 - Threads new to the calendar's recent patches and used here: veterans, social-security, atomic-power.
 - New rows in sources/people.yaml: walter-b-jones (apart jones-walter-b-sr), john-w-bonner, orvin-b-fjare, george-p-sarsfield, leo-graybill-jr, george-h-mclain, india-edwards, john-p-mcgrath, elizabeth-e-heffelfinger, ralph-j-radwan, herbert-h-lehman, edwin-l-weisl (apart weisl-edwin-l-jr), leslie-t-mccarthy, thomas-a-leupp, ray-fitzgerald, w-h-raff, harry-v-booth, blanche-long, mrs-jimmie-davis, stanley-h-fuld, gideon-nachumi, barbara-moulton, ernest-king, henry-welch.
 - Dupes (C7): 1001 candidates listed for the new ids, 572 not my own, those read whole; two duplicates found and turned into cites and add-words. Three adds made after that run (H.R. 11998, the May 17 telegram, Welch) have 101 more, 100 not my own, read to their first 600 characters and searched whole for the names and the bill: none tells the unit. The patch-check warnings "a duplicate of" and "one event?" are distinct matters of the same day or thread: settle with --take keep.
 
-### Passed over (each row: a unit dated by the issue outside the span)
+#### Passed over (each row: a unit dated by the issue outside the span)
 
 The list was made by searching every page's text for years before 1960 and reading the hits; the units of 1960 on those pages are told or cited.
 
@@ -61,9 +65,9 @@ The list was made by searching every page's text for years before 1960 and readi
 
 PDF 48 (p. iv) summarizes the issue; what it adds (the religion judgment, Symington still a leading contender, the counterpart average) is in the entries.
 
-## Leads (C32)
+### Leads (C32)
 
-### National
+#### National
 
 - cal.1960-06-03.congress-6: CQ heads the pay discharge list D 173, R 46, its marks give 47 Republicans; the Record's list would settle it.
 - cal.1960-06-03.congress-3: CQ prints H.J. Res. 756 "similar to H J Res 625"; 725 is likely meant; the Record would settle it.
