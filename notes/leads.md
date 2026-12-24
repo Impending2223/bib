@@ -4204,3 +4204,11 @@ Undated in the book, for another source:
 - Gomułka's complaint on Czechoslovak deliveries, its time not given (I, 1176 n.13).
 - The texts in *Pravda* of Aug. 17, 21, 25 and 31 and Sept. 2, 6 and 10, 1964, cited by the editors, not read.
 - The works the editors cite (Bernov, Adzhubei, Khrushchev's memoirs, *Pravda* texts, the Kennedy letters): witnesses registered, not read.
+
+## Presidium TsK KPSS, vol. III, pp. 422-775 (prez-2f and 2g, Sonnet readers, merged Dec. 24, 2026)
+
+- The days of John XXIII's audience for Adzhubei and of Slipyj's release in 1963 (III, 1027 nn.8-9), each entered with a Check.
+- The month of the 1969 meeting of parties (III, 1022 n.9) and the day of *Renmin ribao*'s comment on the CPC's ninth plenum (III, 1022 n.6, quoting Kulik, 306).
+- Closed or missing and not seen: Ustinov's draft of Feb. 9 and Serbin's note of Mar. 19, 1963 (III, 1024 n.3); Lesechko's note of May 29 (III, 1031 n.3); Semichastny's note of May 27 on Zhukov (III, 1031 n.5; printed in Karpov, *Marshal Zhukov*, 1999, 608-10, not read).
+- Presidium resolutions and annexes the editors say are closed (III, 1048 n.5, 1049, 1050 nn.15, 17, 1052 n.4, 1054 n.10).
+- Gomułka's reaction to Khrushchev's fall: A. S. Stykalin's publication of the Brezhnev-Andropov note (III, 1057 n.4).

@@ -3,11 +3,11 @@ patch: 2026-12-23-prez-2g-sonnet
 ops:
 - edit:
     id: cal.1964-03-05.soviet-union-leadership
-    base: a348ce28
+    base: d4f5e8a1
     kind: correct
     set:
-      c: The Presidium, Brezhnev presiding, on a question from a Central Committee department, Andropov reporting, on a telegram on Castro's Feb. 24 Reuters interview and the Sino-Soviet split. A telegram to the Soviet Ambassador in Cuba held back, on Khrushchev's order.
-      n: 'Protocol 135, additional item 9 (P 337). [[w.prezidium-tsk-kpss-1954]], I, 820 (doc. 307, Malin''s notes and the marks on them: "Отправка телеграммы совпослу на Кубе задержана (по указанию т. Хрущева Н.С.)"); I, 1159 n.1 (present); III, 643 (the heading), 1047 n.2 (the editors: Andropov prepared and reported it, not Ponomarev and Brezhnev as I says). Made public: 2003. Names: Brezhnev, Andropov, Khrushchev, Castro.'
+      c: 'The Presidium, Brezhnev presiding, on a question from a Central Committee department, Andropov reporting, on a telegram to Alekseyev about Castro''s Feb. 24 Reuters interview on the Sino-Soviet split. A telegram to the Soviet Ambassador in Cuba held back, on Khrushchev''s order.{1} Present: Voronov, Kirilenko, Kosygin, Suslov, Shvernik, Grishin, Yefremov; secretaries Demichev, Ilyichev, Ponomarev, Rudakov, Titov; Brezhnev presiding.{2}'
+      n: 'Protocol 135, additional item 9 (P 337). [[w.prezidium-tsk-kpss-1954]], I, 820 (doc. 307, Malin''s notes and the marks on them: "Отправка телеграммы совпослу на Кубе задержана (по указанию т. Хрущева Н.С.)"); I, 1159 n.1 (present); III, 643 (the heading), 1047 n.2 (Andropov prepared and reported the question, not Ponomarev and Brezhnev as vol. I has it). [[w.prezidium-tsk-kpss-1954]], I, 1159 n.1. Made public: 2003. Names: Brezhnev, Andropov, Khrushchev, Castro, Alekseyev, Ponomarev, Voronov, Kirilenko, Kosygin, Suslov, Shvernik, Grishin, Yefremov, Demichev, Ilyichev, Rudakov, Titov.'
     settles: []
 - names:
     id: cal.1964-03-05.soviet-union-leadership
@@ -205,7 +205,7 @@ ops:
       - name:brezhnev-leonid
       - name:rudnev
       - name:kazanets
-      - name:v-v-yermilov
+      - name:ermilov
       - name:dementeva
       - name:i-m-semenov
       - name:l-n-tolkunov
@@ -317,7 +317,7 @@ ops:
       - name:khrushchev-nikita-s
 - add:
     entry:
-      id: cal.1963-12-20.cuba
+      id: cal.1963-12-20.cuba-4
       when: Dec. 20
       date: '1963-12-20'
       thread: cuba
@@ -942,7 +942,7 @@ ops:
       - name:gromyko-andrei
       - name:khrushchev-nikita-s
       - name:kekkonen-urho
-      - name:paasikivi
+      - name:juho-kusti-paasikivi
       - name:pessi
       - polity:ussr
       - polity:fi
@@ -1302,7 +1302,7 @@ ops:
       - cal.1964-10-08.communist-parties-abroad
 - add:
     entry:
-      id: cal.1964-10-14.soviet-union-leadership-16
+      id: cal.1964-10-14.soviet-union-leadership-31
       when: Oct. 14
       date: '1964-10-14'
       thread: soviet-union-leadership
@@ -1318,7 +1318,7 @@ ops:
       - name:podgorny-nikolai-v
 - add:
     entry:
-      id: cal.1964-10-14.soviet-union-leadership-17
+      id: cal.1964-10-14.soviet-union-leadership-32
       when: Oct. 14
       date: '1964-10-14'
       thread: soviet-union-leadership
@@ -1763,7 +1763,7 @@ ops:
       - polity:cs
 - add:
     entry:
-      id: cal.1964-10-29.soviet-union-leadership-3
+      id: cal.1964-10-29.soviet-union-leadership-4
       when: Oct. 29
       date: '1964-10-29'
       thread: soviet-union-leadership
@@ -1817,7 +1817,7 @@ ops:
       - name:ustinov-dmitriy-f
       - name:grishin
       - name:lomako
-      - name:v-f-zhigalin
+      - name:zhigalin
       - name:m-r-kuzmin
       - name:miroshnichenko
       - name:n-n-mesyatsev
@@ -2204,7 +2204,7 @@ ops:
       - polity:ussr
 - add:
     entry:
-      id: cal.1964-10-13.soviet-union-leadership-29
+      id: cal.1964-10-13.soviet-union-leadership-43
       when: Oct. 13
       date: '1964-10-13'
       thread: soviet-union-leadership
@@ -2239,7 +2239,7 @@ ops:
       - name:a-p-rudakov
 - add:
     entry:
-      id: cal.1964-10-22.soviet-union-leadership-2
+      id: cal.1964-10-22.soviet-union-leadership-7
       when: Oct. 22
       date: '1964-10-22'
       thread: soviet-union-leadership
@@ -2402,7 +2402,7 @@ ops:
       - polity:ussr
 - add:
     entry:
-      id: cal.1964-10-22.soviet-union-leadership-3
+      id: cal.1964-10-22.soviet-union-leadership-8
       when: Oct. 22
       date: '1964-10-22'
       thread: soviet-union-leadership
@@ -2476,7 +2476,7 @@ ops:
       date: '1963-12-20'
       thread: cuba
       place: moscow
-      part_of: cal.1963-12-20.cuba
+      part_of: cal.1963-12-20.cuba-4
       c: 'Voted by poll on Dec. 23, brought in by Andropov and Kuznetsov: for, Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan with a proposal, Podgorny, Polyansky, Shvernik. Mikoyan wrote on his copy in blue pencil that within three or four days the press should make Podgorny''s delegation known.'
       n: '[[w.prezidium-tsk-kpss-1954]], III, 628 n.a. Made public: 2008. Names: Andropov, Kuznetsov, Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Podgorny, Polyansky, Shvernik.'
       tags:
@@ -2498,7 +2498,7 @@ ops:
       date: '1963-12-20'
       thread: cuba
       place: moscow
-      part_of: cal.1963-12-20.cuba
+      part_of: cal.1963-12-20.cuba-4
       c: 'Drafting: Stepanov and Bugayev were added; initials of Zhuravleva and Krasikova corrected; ''with the amendment adopted at the Presidium sitting'' inserted; the telegram, first from the Central Committee, Supreme Soviet Presidium and Council of Ministers, is now over Khrushchev''s and Brezhnev''s signatures.'
       n: '[[w.prezidium-tsk-kpss-1954]], III, 626 nn.. Made public: 2008. Names: Stepanov, Bugayev, Zhuravleva, Krasikova, Khrushchev, Brezhnev.'
       tags:
