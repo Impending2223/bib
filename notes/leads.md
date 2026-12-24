@@ -7379,3 +7379,49 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1964-05-09.indonesia-2: the day of Adenauer's call to editors not to vilify Sukarno (FRUS 1964–68, XXVI, doc. 47).
 - cal.1964-05-07.testing-3: the day of a Soviet visit to the McMurdo reactor (FRUS 1964–68, XI, doc. 27).
 - cal.1964-05-07.united-nations-3: Barton's paper on a consolidated account (FRUS 1964–68, XXXIII, doc. 296 n.6, "not found").
+## AAPD 1962, nos. 295-324 in part (aapd-1962-r31, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r31-sonnet.md)
+### Records to fetch
+- The instruction itself on the Egyptian rockets, VS-Bd. 577: whether the line of doc. 316, 1395, is the telegram of July 27 (doc. 306) or an earlier circular (cal.1962-07.egypt).
+- FRUS 1961-63, XIII, 435-438 (Rusk, July 19) and XV, 262-266 (Rusk and Dobrynin, Aug. 8), cited by the footnotes: read them against the entries.
+### Points to verify
+- No. 304, 1359 n.19, dates the Swedish, Austrian and Swiss applications Dec. 12 and 15, 1962, a misprint for 1961; check against the Bulletin of the EEC (cal.1961-12-15.european-community-5, cal.1961-12-15.european-community-2).
+- The intelligence reports on Goercke, Pilz and Krug are undated (cal.1961-07-22.egypt); doc. 4, nn.74 and 76, may date them.
+- Norstad on the submarine limit, Sept. 10, 1962 (doc. 402; cal.1962-09-10.europe-and-the-alliance-2).
+## AAPD 1962, nos. 320-346 in part (aapd-1962-r13, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r13-sonnet.md)
+- `cal.1962-08.berlin-and-vienna` (armored carriers, August) may tell the same as `cal.1962-08-23.berlin-and-vienna-8` (marked "perhaps").
+- `cal.1963-04-28.italy`: the AAPD (no. 346, 1497 n.20) gives Apr. 30; the days to be checked against the returns.
+- The records the entries cite (B 12, B 150, VS-Bd. and the printed collections) are in the witness registry, none read.
+## AAPD 1962, docs. 347-376 in part (aapd-1962-r14, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r14-sonnet.md)
+- AAPD (no. 358, 1541 n.7) dates the House's approval of the trade bill Sept. 13, a slip: the House passed it June 28, the Senate Sept. 19 (cal.1962-06-28.trade).
+- Footnotes of this run tell units of other documents of the volume, which those documents' readers may tell again.
+- DDF 1962, II, no. 67 and AAPD no. 347 record the talk of Sept. 6 and differ on the eleven Yellow River works: dams or power plants (cal.1962-09-06.france-7).
+- Gavin's farewell call on de Gaulle: Sept. 19 (DDF) or 20 (AAPD's editors) (cal.1962-09-19.france-3).
+## AAPD 1962, nos. 377-409 in part (aapd-1962-r15, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r15-sonnet.md)
+- `cal.1962-10-17.missile-crisis`: the Rusk-Gromyko dinner moved to Oct. 18 (AAPD no. 408, 1761 n.7; DDF II no. 141); Rusk's memoir has Oct. 17.
+- Scheyven's report of Khrushchev's remarks (AAPD nos. 385 n.4, 398 n.4): its day is in Dok. 370 or 373, which this run did not read.
+## AAPD 1962, nos. 410-431 in part (aapd-1962-r16, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r16-sonnet.md)
+- cal.1962-10-24.missile-crisis-3, cal.1962-10-25.missile-crisis-5 and the new entries of Oct. 26-28: FRUS 1961-63, XI, 180-81, 213, 233, 267, 276, as the editors cite it.
+- cal.1962-10-22.missile-crisis-7: DoDiS, vol. 22, 232-33, the Swiss record of Rusk's talk with the neutral ambassadors.
+- cal.1962-11-09.japan-2: DDF 1962, II, 382-97, Ikeda with de Gaulle, Pompidou and Couve de Murville.
+- cal.1962-10-26.missile-crisis-diplomacy-9: DDF 1962, II, 335-36.
+- The Dowling talk of Oct. 28: Osterheld, *Kanzlerjahre*, 151-53.
+- The entries of May 24 and 28 on Matsumura and Yoshida: no. 347 of this volume (another run).
+- Adenauer's letters of Oct. 31 and Nov. 1: *Briefe 1961-1963*, 177-79.
+## AAPD 1962, nos. 434-440, 445-447, 450 (aapd-1962-r17, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r17-sonnet.md)
+- The new entries of this run, as the editors cite for their units, not read: *Frankfurter Allgemeine Zeitung*, Sept. 17 and 19, Oct. 30, Nov. 9, 1962.
+- cal.1962-11-09.berlin-and-vienna-2 and its parts: Brandt, *Berliner Ausgabe*, III, 391-96.
+- cal.1962-11-14.europe-and-the-alliance-7: Stikker, *Bausteine*, 448-50.
+- cal.1962-11-12.west-germany-2: Adenauer, *Teegespräche 1961-1963*, 290.
+- cal.1962-11-14.france: Adenauer, *Erinnerungen 1959-1963*, 23-28; FRUS 1958-60, IX (the Paris meeting of Dec. 1959).
+## DDF 1962, II, nos. 149-153, 155-156, 161-174 (ddf-1962-2-r07, merged Dec. 23, 2026; notes/book-checks/ddf-1962-2-r07-sonnet.md)
+- The French records the notes of these numbers name are witness rows, none read; the Dejean, Courcel, Alphand and Falaize telegrams are the chief ones.
+- The consuls' note (II, 451 n.1, 455 n.2) and the Tirana minister's report on 1960-62 (459 n.1) are not printed here; their entries stand on "To check".
+- DDF 1962, II, 411 n.2: the Évian texts are printed in *L'Année politique 1962*, 631-646.
+- `cal.1962-11-28.china-leadership-2`: the DDF editors date Zhou's letter to Nehru Nov. 27 (II, 453 n.1); the Chinese records Nov. 28.
+- II, 458 n.1: extracts of the Vlora speeches are in Tirana dispatch 366/EU of Dec. 3, not printed (`cal.1962-11-26.albania-2`).
+- II, 460 n.3: whether Hoxha attacked Themistocles or Sophocles Venizelos (`cal.1962-11-26.albania-3`).
+- `cal.1962-06-18.berlin-and-vienna-2` and its part: the DDF editors date the Rusk-Dobrynin talk June 19 (II, 418 n.4).
+## AAPD 1962, nos. 451-475 in part (aapd-1962-r18, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r18-sonnet.md)
+- No. 469, 2019 n.20: Khrushchev's remarks to Kroll, Udall and Pittermann are given only by reference (docs. 353, 370 n.69, 373 n.5), which belong to their readers.
+- No. 469, 2023: Alsop's account of a false Soviet assurance to Kennedy before the crisis, which Grewe cites and Tyler confirms; the column is not given (`cal.1962-11-30.europe-and-the-alliance-6`).
+- Notes of nos. 451-475: printed texts the editors give for wording (FRUS 1961-63, VI and XI; Kabinettsprotokolle 1962; AAPD 1963, I, doc. 11; Spaak, *Memoiren*) stand behind "To check:" on the entries concerned.

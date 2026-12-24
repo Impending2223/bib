@@ -1712,6 +1712,14 @@ entries:
     c: The Yugoslav Federal Assembly appoints a constitutional commission headed by Kardelj, a Vice-President of the Federal Executive Council, to prepare a completely new Constitution.
     n: '[[w.keesings-contemporary-archives]], 19677 (item A, weekly issue Oct. 12–19, 1963). Names: Kardelj.'
     tags: [name:kardelj-edvard]
+  - id: cal.1960-12-02.egypt
+    when: Dec. 2
+    date: '1960-12-02'
+    thread: egypt
+    also: [west-germany, foreign-aid]
+    c: The Federal Republic and the UAR conclude an agreement, carrying out a promise of Oct. 30, 1959, on a polytechnic at Heluan for 3,000 students to train architects and specialists in building, machine and electrical engineering.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 298, 1326 n.8 (from Hess''s note of Dec. 1, 1960, B 66, Bd. 296). Names: Hess. Check: the day, Hess''s note being dated Dec. 1.'
+    tags: [name:walther-hess]
   - id: cal.1960-12-02.greece
     when: Dec. 2
     date: '1960-12-02'
@@ -22793,6 +22801,43 @@ entries:
         - 'w.aapd-1961 no. 84, 397 n.8: 1'
         - 'w.aapd-1961 no. 6, 28-30: 2'
     tags: [name:leopold-kurt, name:behrendt-heinz]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 197
+            - '1'
+          -
+            - 703
+            - '2'
+        theirs:
+          -
+            - 197
+            - '1'
+        base: null
+        from: git merge lists/cal/196012.yaml
+      - field: n
+        ours: '[[w.aapd-1961]], no. 52, 211 n.3; [[w.aapd-1961]], no. 51, 208 n.9. [[w.aapd-1961]], no. 84, 397 n.8. [[w.aapd-1961]], no. 6, 28-30. Names: Leopold, Behrendt. Check: the place.'
+        theirs: '[[w.aapd-1961]], no. 52, 211 n.3; [[w.aapd-1961]], no. 51, 208 n.9. [[w.aapd-1961]], no. 84, 397 n.8. [[w.akten-zur-auswartigen-politik]], no. 439, 1872 n.17 (the editors quote Ritter on the revocation clause agreed). Names: Leopold, Behrendt. Check: the place.'
+        base: '[[w.aapd-1961]], no. 52, 211 n.3; [[w.aapd-1961]], no. 51, 208 n.9. [[w.aapd-1961]], no. 84, 397 n.8. Names: Leopold, Behrendt. Check: the place.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          c: 0bef44f3
+          rows:
+            - 'w.aapd-1961 no. 52, 211 n.3: 1'
+            - 'w.aapd-1961 no. 51, 208 n.9: 1'
+            - 'w.aapd-1961 no. 84, 397 n.8: 1'
+            - 'w.aapd-1961 no. 6, 28-30: 2'
+        theirs:
+          c: c1c84062
+          rows:
+            - 'w.aapd-1961 no. 52, 211 n.3: 1'
+            - 'w.aapd-1961 no. 51, 208 n.9: 1'
+            - 'w.aapd-1961 no. 84, 397 n.8: 1'
+            - 'w.akten-zur-auswartigen-politik no. 439, 1872 n.17: 1'
+        base: null
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12-29.soviet-union-agriculture
     when: Dec. 29
     date: '1960-12-29'
@@ -26642,6 +26687,14 @@ entries:
     c: Britain's initiative for a European satellite launcher, meant, Referat 202 later notes, to give the Blue Streak rocket, no longer usable for its military purpose, a civil use. Britain is chief mover in the founding of the European Launcher Development Organization.
     n: '[[w.akten-zur-auswartigen-politik]], no. 34, 190–91 n.2 (Referat 202, undated memorandum, VS-Bd. 579 (II 7)). [FRUS 1964–68, XXXIV, doc. 45](https://history.state.gov/historicaldocuments/frus1964-68v34/d45) (background). Made public: FRUS 1964–68, XXXIV (1999). Check: the place. Check: the year and the founding instrument.'
     aliases: [cal.1960.space-2]
+  - id: cal.1960-12.india
+    when: Dec.
+    date: 1960-12
+    thread: india
+    also: [china]
+    c: The Indian and Chinese expert groups on the boundary, set after Nehru's talks with Zhou at New Delhi in April, end without result; Peking at once, as Bach reports, claims some 5,000 square kilometers more of Indian territory.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 422, 1808 n.7. See [[cal.1960-04-25.china-leadership-2]]. Names: Nehru, Zhou, Bach.'
+    tags: [name:nehru-jawaharlal, name:zhou-enlai, name:franz-josef-bach, polity:in, polity:prc, ok:fields-place]
   - id: cal.1960-12.congo-lumumba
     when: Dec., late
     date: 1960-12

@@ -1,0 +1,302 @@
+patch: aapd-1962-r18-merger
+by: merger of aapd-1962-r18, 2026-12-24
+ops:
+- add:
+    entry:
+      id: cal.1962-11-24.west-germany-4
+      when: Nov. 24
+      date: '1962-11-24'
+      thread: west-germany
+      also:
+      - europe-and-the-alliance
+      part_of: cal.1962-11-24.west-germany-2
+      place: washington
+      c: Kennedy's letter to Adenauer calls the build-up of the German forces critical to NATO, warns that failure would sway the European allies and the Soviet view of German and NATO firmness, and asks that the ban on new orders be lifted at once, long-lead equipment above all, and the 1962 and 1963 budgets raised enough to pay what is owed.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 473, 2034 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-24.west-germany-2]]. Names: Kennedy, Adenauer. Check: the place.'
+      tags:
+      - polity:us
+      - polity:de
+      - name:kennedy-john-f
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1962-11-20.west-germany-6
+      when: Nov. 20
+      date: '1962-11-20'
+      thread: west-germany
+      place: bonn
+      part_of: cal.1962-11-20.europe-and-the-alliance-federal-republic
+      c: 'Carstens reports of the Cabinet: the FDP ministers stayed away though the President had not yet accepted their resignations; the Finance Ministry was not represented at all; Adenauer said the government''s capacity to act was impaired and that he would write the President about the whole matter.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 456, 1965. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-20.europe-and-the-alliance-federal-republic]]. Names: Carstens, Adenauer.'
+      tags:
+      - polity:de
+      - name:carstens-karl
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1962-11-12.soviet-union-2
+      when: Nov. 12
+      date: '1962-11-12'
+      thread: soviet-union
+      also:
+      - berlin-and-vienna
+      place: moscow
+      part_of: cal.1962-11-12.soviet-union
+      c: 'Khrushchev to Roberts: on Berlin the only open point is the stationing of troops; the Western forces could stay for a time under the U.N. flag, their NATO character removed.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 453, 1951. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-12.soviet-union]]. Names: Khrushchev, Roberts.'
+      tags:
+      - polity:ussr
+      - polity:uk
+      - name:khrushchev-nikita-s
+      - name:roberts-frank-l
+- add-words:
+    id: cal.1962-10-27.west-germany-7
+    after: end
+    words: Reif finds Oster about 1 a.m. at a party of press attaché Koester and passes on the summons.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 461, 1979'
+- names:
+    id: cal.1962-10-27.west-germany-7
+    add:
+    - Koester
+    tags:
+    - name:hans-koester
+- add-words:
+    id: cal.1962-10-27.west-germany-3
+    after: end
+    words: By Oster the call is about 2:30; Breuer asks whether the police have acted, presses for the warrant and raises no objection.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 461, 1982'
+- edit:
+    id: cal.1962-10-27.west-germany-9
+    base: e2baad66
+    set:
+      part_of: cal.1962-10-27.west-germany-8
+      time: 1962-10-27T00:25Z
+      c: 'Oster''s account of the call, placed at 1:25: Strauss asks whether he lodged Ahlers in Spain; Oster denies preparing the trip or finding rooms, though he saw the Ahlerses the week before, and puts him at Tangier or Torremolinos. Strauss calls it an official order, on the Chancellor''s instruction, to ask Muñoz Grandes, the "little Spanish friend", if need be; told it will be hard without papers, he has Hopf confirm that the warrant is out.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 461, 1979–80 (Oster to Welck, Nov. 27). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Told on Nov. 27: [[cal.1962-11-27.west-germany-3]]. See [[cal.1962-10-27.west-germany-8]]. Names: Strauss, Oster, Ahlers, Muñoz Grandes, Hopf. Check: Breuer''s telegram 210 puts the call about 1:15. The line as [[w.akten-zur-auswartigen-politik]], no. 461, 1979–83, gives it.'
+    unset:
+    - time_range
+    kind: correct
+- edit:
+    id: cal.1962-10-27.west-germany-10
+    base: 90a3afbe
+    set:
+      part_of: cal.1962-10-27.west-germany-3
+      time_range:
+      - 1962-10-27T01:00Z
+      - 1962-10-27T02:00Z
+      c: 'Oster''s account: Feit, struck by Reif''s word that Strauss spoke for the Foreign Minister too, takes it that the highest level has decided; Kunz, an old friend of Pozo''s, puts the case. Oster still takes it for an inquiry when Pozo gives the order, and Feit and Kunz get him only to leave the Spanish to choose between surrounding the house till dawn and arrest. About 3 a.m. Oster tells Strauss''s adjutant, and briefly Strauss, that the steps are under way.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 461, 1981–82 (Oster to Welck, Nov. 27). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-10-27.west-germany-3]]. Names: Oster, Feit, Kunz, Pozo, Strauss. The line as [[w.akten-zur-auswartigen-politik]], no. 461, 1979–83, gives it.'
+      tags:
+      - polity:de
+      - polity:es
+      - name:militarattache-oster
+      - name:christian-feit
+      - name:kunz
+      - name:pozo-gonzales
+      - name:strauss-franz-josef
+      - name:reif
+    kind: correct
+- edit:
+    id: cal.1962-10-27.west-germany-11
+    base: fc76290e
+    set:
+      part_of: cal.1962-10-27.west-germany-4
+      c: 'Oster''s account: about 5 a.m. the embassy''s consular section phones that Ahlers is held, and Oster passes it to Strauss''s flat. At 9:30 he asks Strauss''s adjutant for the Interpol request, which the Spanish have sought since 7; Captain von Wichman of Spanish intelligence takes him to Muñoz Grandes, the deputy premier, who sends Strauss greetings and at noon says the embassy must make an official approach. About 11:30, for Breuer, Oster rings the Defense Ministry and hands Hopf to Breuer.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 461, 1982–83 (Oster to Welck, Nov. 27). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-10-27.west-germany-4]]. Names: Oster, Ahlers, Strauss, Muñoz Grandes, Wichman, Hopf, Breuer. The line as [[w.akten-zur-auswartigen-politik]], no. 461, 1979–83, gives it.'
+      tags:
+      - polity:de
+      - polity:es
+      - name:militarattache-oster
+      - name:ahlers-conrad
+      - name:strauss-franz-josef
+      - name:munoz-grandes
+      - name:hopf-volkmar
+      - name:richard-breuer
+      - name:von-wichman
+    kind: correct
+- names:
+    id: cal.1962-11-27.west-germany-3
+    add: []
+    tags:
+    - name:reif
+- names:
+    id: cal.1962-11-07.west-germany-19
+    add: []
+    tags:
+    - name:christian-feit
+- cite:
+    id: cal.1962-09-28.trade-3
+    item: '[[w.akten-zur-auswartigen-politik]], no. 451, 1942 n.12'
+- to-check:
+    id: cal.1962-09-28.trade-3
+    add: Bundesgesetzblatt 1963, II, 915–89 (the text, cited by [[w.akten-zur-auswartigen-politik]], 1942 n.12)
+- edit:
+    id: cal.1962-09-28.trade-3
+    base: e504d2e6
+    set:
+      c: The U.N. International Coffee Conference adopts the draft of an International Coffee Agreement.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 296, 1318 n.5. Check: the place of adoption. The line as [[w.akten-zur-auswartigen-politik]], no. 451, 1942 n.12, gives it.'
+    kind: correct
+- cite:
+    id: cal.1962-06-15.europe-and-the-alliance-3
+    item: '[[w.akten-zur-auswartigen-politik]], no. 468, 2009 and n.7 (Finletter: no pressing military need for medium-range missiles in Europe)'
+- add-words:
+    id: cal.1962-09-14.west-germany-2
+    after: end
+    words: They agree, in talks on Sept. 14 and 15, on a memorandum of understanding for 1963 and 1964.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 451, 1941 n.11'
+- check:
+    id: cal.1962-09-14.west-germany-2
+    text: 'Check: FRUS 1961–63, IX, doc. 65, n.1, has Gilpatric and Strauss signing a second memorandum of understanding on Sept. 24; its text not found.'
+- add-words:
+    id: cal.1962-10-22.europe-and-the-alliance-2
+    after: end
+    words: The studies lay out a force of 200 missiles of a new type, of 3,200 km range, on 25 converted merchant ships under the NATO flag, with multinational crews.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 468, 2010'
+- add-words:
+    id: cal.1962-10-31.europe-and-the-alliance-4
+    after: end
+    words: They are Norstad's contingency plans for Berlin, on land and at sea.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 469, 2023 n.29'
+- add-words:
+    id: cal.1962-11-30.europe-and-the-alliance-2
+    after: end
+    words: Mason of Britain speaks to the Council too.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 469, 2014–15 n.2'
+- names:
+    id: cal.1962-11-30.europe-and-the-alliance-2
+    add:
+    - Mason
+    tags:
+    - name:paul-mason
+- edit:
+    id: cal.1962-11-30.europe-and-the-alliance-7
+    base: 6d43f3b9
+    set:
+      part_of: cal.1962-11-30.europe-and-the-alliance-2
+- add-words:
+    id: cal.1962-11-15.india-2
+    after: end
+    words: 'Conditions there, Dillon says, are unbelievable until seen, the crowds above all, and very concrete development work is being done. Schröder: Lübke, now in Pakistan, goes to Thailand first and then back to India, so as not to wound Indian feelings.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 451, 1944–45'
+- names:
+    id: cal.1962-11-15.india-2
+    add:
+    - Lübke
+    tags: []
+- edit:
+    id: cal.1962-11-28.soviet-union
+    base: a8f1340e
+    set:
+      thread: china-moscow
+      also:
+      - soviet-union
+      - cuba
+      c: Rusk, interviewed by CBS's Washington correspondent Schoenbrun on television, says the West for now gains neither advantage nor disadvantage from the Sino-Soviet strains.
+      place: washington
+      n: '[[w.akten-zur-auswartigen-politik]], no. 469, 2016 and n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Department of State Bulletin, vol. 47 (1962), 907–17 (the text, cited there). Check: the place. By Tyler, Rusk has also spoken plainly against calling Cuba a turning point (AAPD, 2016). Names: Rusk, Schoenbrun.'
+    kind: reword
+- edit:
+    id: cal.1962-02-02.west-germany-4
+    base: b6f15bc9
+    set:
+      place:
+      - bonn
+      - washington
+      n: '[FRUS 1961–63, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1961-63v09/d65), 157–59, 159 and n.1; [[w.akten-zur-auswartigen-politik]], no. 451, 1940 n.7 (Strauss to Gilpatric, Feb. 2, 1962). Made public: [FRUS 1961–63, IX](https://history.state.gov/historicaldocuments/frus1961-63v09/d65) (1995), 159. To check: the letter, VS-Bd. 1684 (201), B 150 (cited there); telegrams 1774, 1789 and 1796 from Bonn (cited by FRUS 1961–63, IX, doc. 65, n.1). See [[cal.1961-10-24.economy]]. Names: Strauss, Gilpatric. Check: the place.'
+- edit:
+    id: cal.1962-09-14.west-germany-11
+    base: 95a2e1ea
+    set:
+      place: washington
+      c: Dillon talks with Erhard, West Germany's Economics Minister, in the United States Sept. 14–20, about funds for the International Development Association before American views on it are clear, Black having only just raised it.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 451, 1941 and n.10 (the visit, Sept. 14–20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erhard, Dillon, Black. Check: the days of the talk. Check: the place. The line as [[w.akten-zur-auswartigen-politik]], no. 451, 1941 and n.10, gives it.'
+    kind: correct
+- edit:
+    id: cal.1962-11-19.trade
+    base: 0c10ed55
+    set:
+      place: bonn
+- edit:
+    id: cal.1962-10-29.west-germany
+    base: 1073ec98
+    set:
+      place: entebbe
+- edit:
+    id: cal.1962-11-15.west-germany-3
+    base: cbf8dabc
+    set:
+      place:
+      - rawalpindi
+      - bangkok
+      n: '[[w.akten-zur-auswartigen-politik]], no. 451, 1944 n.17. Schröder says Lübke goes to Thailand first and returns to India later so as not to wound Indian feelings (AAPD, 1944). See [[cal.1962-11-26.west-germany-2]]. Names: Lübke, Schröder. Check: the place.'
+- edit:
+    id: cal.1962-11-15.missile-crisis-settlement-2
+    base: ec59751e
+    set:
+      place: havana
+- edit:
+    id: cal.1962-12-18.east-germany-2
+    base: cb93d96d
+    set:
+      place: bonn
+      n: '[[w.akten-zur-auswartigen-politik]], no. 456, 1965–66 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Krapf, Behrendt, Leopold, Wandel. Check: the day of the talk, and the place. Check: the place.'
+- edit:
+    id: cal.1962-11-21.pakistan
+    base: aed48389
+    set:
+      place: rawalpindi
+- edit:
+    id: cal.1962-10-01.berlin-and-vienna-3
+    base: 2935d96a
+    set:
+      place: west-berlin
+      n: '[[w.akten-zur-auswartigen-politik]], no. 464, 1995 n.13 (reported Oct. 1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Brandt, Braun. Check: the day of the talk, and the place. Check: the place.'
+- edit:
+    id: cal.1962-09-22.testing
+    base: cdd0a5b8
+    set:
+      place: new-york-city
+- edit:
+    id: cal.1962-10-15.west-germany-3
+    base: fd82070c
+    set:
+      place: bonn
+- edit:
+    id: cal.1962-12-03.west-germany
+    base: 46131f58
+    set:
+      place: bonn
+- edit:
+    id: cal.1962-12-14.west-germany
+    base: 96e03ca4
+    set:
+      place: bonn
+      n: '[[w.akten-zur-auswartigen-politik]], no. 474, 2038 n.13 (instruction 856). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The Cabinet took it up again on Jan. 9, 1963. Names: Carstens, Schröder. Check: the day of the decision, not later than Dec. 14. Check: the place.'
+- edit:
+    id: cal.1962-11-17.togo
+    base: fb974d92
+    set:
+      place: lome
+- edit:
+    id: cal.1962-11-29.india-4
+    base: 7abfaa8a
+    set:
+      place:
+      - new-delhi
+      - rawalpindi
+- edit:
+    id: cal.1962-11-21.missile-crisis-settlement-3
+    base: d65d0a33
+    set:
+      place: washington
+- edit:
+    id: cal.1962-11-23.missile-crisis-settlement
+    base: 7d09be5e
+    set:
+      place: washington
+- edit:
+    id: cal.1961-09-21.berlin-and-vienna-9
+    base: d63c629e
+    set:
+      place: brussels

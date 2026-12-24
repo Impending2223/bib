@@ -1,0 +1,454 @@
+patch: merge-aapd-1962-r13
+by: merger of aapd-1962-r13 (AAPD 1962, nos. 320-346)
+ops:
+- add:
+    entry:
+      id: cal.1963-04-28.italy
+      when: Apr. 28–29
+      date: '1963-04-28'
+      thread: italy
+      c: Italy elects its parliament.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The AAPD gives Apr. 30. Check: the days against the returns.'
+      tags:
+      - polity:it
+- edit:
+    id: cal.1962-08-07.east-germany
+    base: c812aedc
+    set:
+      also:
+      - west-germany
+      - press-and-broadcasting
+      - berlin-and-vienna
+      tags:
+      - name:erwin-siemer
+      - name:leopold-kurt
+- edit:
+    id: cal.1962-08-22.berlin-and-vienna
+    base: da0cd07b
+    set:
+      also:
+      - soviet-union
+- edit:
+    id: cal.1962-09-19.france
+    base: 7e29b9ac
+    set:
+      also:
+      - west-germany
+- edit:
+    id: cal.1962-11-02.europe-and-the-alliance
+    base: 00093594
+    set:
+      also:
+      - west-germany
+- edit:
+    id: cal.1962-09-05.france-3
+    base: '42729245'
+    set:
+      also:
+      - west-germany
+      - european-community
+      - britain
+- edit:
+    id: cal.1962-09-05.france-4
+    base: 0c6aaa1d
+    set:
+      also:
+      - west-germany
+      - european-community
+      - britain
+      - berlin-and-vienna
+    unset:
+    - follows
+- edit:
+    id: cal.1962-09-05.france-5
+    base: 9131af4a
+    set:
+      also:
+      - west-germany
+      - european-community
+      - britain
+      - press-and-broadcasting
+    unset:
+    - follows
+- edit:
+    id: cal.1962-09-05.france-6
+    base: bf2de68a
+    set:
+      also:
+      - west-germany
+      - europe-and-the-alliance
+    unset:
+    - follows
+- edit:
+    id: cal.1962-09-05.france-7
+    base: 557eacbf
+    set:
+      also:
+      - west-germany
+      - britain
+    unset:
+    - follows
+- edit:
+    id: cal.1962-09-05.france-8
+    base: 514f94d2
+    set:
+      also:
+      - west-germany
+      - european-community
+      - britain
+    unset:
+    - follows
+- edit:
+    id: cal.1962-09-05.france-9
+    base: 02c901c5
+    set:
+      also:
+      - west-germany
+      - european-community
+    unset:
+    - follows
+- edit:
+    id: cal.1962-07-17.european-community-2
+    base: 9de8311c
+    set:
+      also:
+      - britain
+- cite:
+    id: cal.1962-08-07.east-germany
+    item: '[[w.akten-zur-auswartigen-politik]], no. 320, 1407 n.6 (Leopold''s talk that day with Behrendt or his deputy Siemer)'
+- add-words:
+    id: cal.1962-08-10.berlin-and-vienna
+    after: end
+    words: 'It names "new serious provocations": fascist elements repeatedly trying to blow up East German border installations with impunity, bombings costing lives, border guards among them, and leaflets smuggled in calling for subversion.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 337, 1468 n.10'
+- add-words:
+    id: cal.1962-08-20.berlin-and-vienna
+    after: end
+    words: It goes back to the American command by courier, and the American military mission issues a statement.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 333, 1453–54 and n.7'
+- add-words:
+    id: cal.1962-08-19.berlin-and-vienna
+    after: end
+    words: The American commandant Watson writes at 1 a.m. on Aug. 20, with the French and British, proposing four-power talks on the incidents and the tensions and lifting the American bar on the Soviet commandant for their time; the letter is published in Berlin, and no Soviet appears at the 4 p.m. meeting.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 333, 1453 and nn.2–5'
+- names:
+    id: cal.1962-08-19.berlin-and-vienna
+    add:
+    - Watson
+    tags:
+    - name:albert-watson
+- edit:
+    id: cal.1962-08-20.berlin-and-vienna
+    base: d43ecf01
+    set:
+      tags:
+      - name:siganov
+- edit:
+    id: cal.1962-08-23.berlin-and-vienna-5
+    base: '52277310'
+    set:
+      n: '[[w.ddf-1962]], II, no. 64, 164 n.2. Check: the body gives the killings as of Aug. 18 and 23; the note gives Fechter''s as Aug. 17. Names: Wesa, Pervukhin.'
+- add-words:
+    id: cal.1962-08-23.berlin-and-vienna-5
+    after: end
+    words: He is Hans-Dieter Wesa, a transport policeman in flight, shot dead about 8 p.m.; the French representative in Berlin proposes a very strong protest to Pervukhin.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 337, 1470–71 and n.18'
+- cite:
+    id: cal.1962-08-24.berlin-and-vienna-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 337, 1468 n.11'
+- follows:
+    id: cal.1962-08-24.berlin-and-vienna-2
+    add:
+    - cal.1962-08-21.berlin-and-vienna-4
+    basis: '[[w.akten-zur-auswartigen-politik]], no. 337, 1468 n.11 (the draft, in the end adopted)'
+- add-words:
+    id: cal.1962-08-24.berlin-and-vienna-3
+    after: end
+    words: 'Margerie writes: "I protest energetically against so cruel a deed, committed with intent and in disregard of all rules of humanity".'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 337, 1471 n.18 ("Margerie an die Sowjets", *Die Welt*, Aug. 25, 1962, 4)'
+- cite:
+    id: cal.1962-08-28.berlin-and-vienna
+    item: '[[w.akten-zur-auswartigen-politik]], no. 338, 1473 n.3'
+- check:
+    id: cal.1962-08-28.berlin-and-vienna
+    text: 'Check: the AAPD has Adenauer write to Khrushchev alone and send the three Western leaders copies with a covering letter.'
+- add-words:
+    id: cal.1962-08-28.berlin-and-vienna-2
+    after: end
+    words: Britain, he says by press reports, wants to join the EEC but hesitates over a European political union, citing Macmillan's July 17 statement in the Commons.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 344, 1490 n.17'
+- names:
+    id: cal.1962-08-28.berlin-and-vienna-2
+    add:
+    - Macmillan
+    tags:
+    - name:macmillan-harold
+- edit:
+    id: cal.1962-08-20.west-germany
+    base: 7ab5a723
+    set:
+      c: 7.15 p.m., Osterheld present, Adenauer receives Dowling, who hands him a letter from Kennedy on American general policy and the interest in good relations with the Federal Republic; Adenauer is "extraordinarily glad". He first tells Dowling of a Reuter report that de Gaulle has called a special cabinet on the Soviet space flights' call for European unity, and says nothing can be done without the United States, though one cannot at present know it is always there. He telephones Brentano, with Dowling's consent, to pass on the news.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 332, 1447–50 (the talk ends shortly before 8 p.m.; the Reuter report, Dowling: "an interesting report, surely good" for the Chancellor); [[w.ddf-1962]], II, no. 67, 182 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-08-20.west-germany-3]], [[w.akten-zur-auswartigen-politik]], no. 332, 1448–49 (Adenauer just back from the group''s meeting). Names: Adenauer, Dowling, Osterheld, Kennedy, de Gaulle, Brentano.'
+    kind: expand
+- edit:
+    id: cal.1962-08-31.west-germany
+    base: 5a6bbfa0
+    set:
+      c: Morning, Grewe's farewell call on Kennedy, about 35 minutes, before he leaves the United States on Sept. 8. Kennedy, glad Grewe goes to Paris, says he sent Finletter there to mark NATO's weight; on fears at Norstad's leaving he insists there has never been a doubt that American and European security are one and Europe defended with every weapon, nuclear too; the French apparently spread the doubts for their own nuclear policy. He is very pleased with Adenauer's Aug. 22 letter.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 344, 1487–88 (Grewe answers along the line of Werz''s circular of Aug. 17; he praises Walther and Finletter''s work together and proposes more personal contacts, as between Rusk and Schröder, McNamara and Strauss; the President seemed bent on a harmonious end); [[w.ddf-1962]], II, no. 67, 183 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 3590 (AB 7). Names: Grewe, Kennedy, Finletter, Norstad, Walther, Adenauer, Rusk, Schröder, McNamara, Strauss.'
+    kind: expand
+- cite:
+    id: cal.1962-11-02.europe-and-the-alliance
+    item: '[[w.akten-zur-auswartigen-politik]], no. 344, 1487 n.3'
+- add-words:
+    id: cal.1962-09-19.france
+    after: end
+    words: It is handed over on Sept. 24.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501 n.27'
+- cite:
+    id: cal.1962-08-02.europe-and-the-alliance
+    item: '[[w.akten-zur-auswartigen-politik]], no. 332, 1451 n.17'
+- cite:
+    id: cal.1962-07-12.berlin-and-vienna-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 337, 1471 n.20'
+- cite:
+    id: cal.1962-07-17.european-community-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 344, 1490 n.17'
+- cite:
+    id: cal.1962-08-22.berlin-and-vienna
+    item: '[[w.akten-zur-auswartigen-politik]], no. 337, 1467 n.2 and 1470 (Poppe a major general, named by the defense ministry city commandant of "the capital of the GDR")'
+- add-words:
+    id: cal.1962-09-05.france-3
+    after: end
+    words: Adenauer is sure the people along the roads share de Gaulle's views.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1493'
+- check:
+    id: cal.1962-09-05.france-3
+    text: 'Check: the AAPD gives 9.30 to 11.30.'
+- add-words:
+    id: cal.1962-09-05.france-4
+    after: end
+    words: Luns, Spaak, Fanfani, many Germans and some French, de Gaulle says, would press all day for Britain.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496–97'
+- names:
+    id: cal.1962-09-05.france-4
+    add:
+    - Luns
+    - Spaak
+    - Fanfani
+    tags:
+    - name:luns-joseph-m-a-h
+    - name:spaak-paul-henri
+    - name:fanfani-amintore
+- add-words:
+    id: cal.1962-09-05.france-5
+    after: end
+    words: Adenauer wants a precise, firm agreement binding the two peoples, a hundred million with one policy, toward the East too.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497'
+- add-words:
+    id: cal.1962-09-05.france-6
+    after: end
+    words: De Gaulle sees no need of a solemn treaty with bells and fireworks.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497–99'
+- add-words:
+    id: cal.1962-09-05.france-7
+    after: end
+    words: The British embassy, Adenauer says, has in effect bought the whole Springer group by supplying news.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1499'
+- check:
+    id: cal.1962-09-05.france-7
+    text: 'Check: the AAPD gives the remark on the paid American lectures to de Gaulle, speaking of the French press.'
+- add-words:
+    id: cal.1962-09-05.france-8
+    after: end
+    words: Hallstein, Adenauer says, also told him that only Couve and the Commission defend the interests of the Six, the others siding with the English.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501'
+- add-words:
+    id: cal.1962-09-05.france-9
+    after: end
+    words: Adenauer calls Krone reliable and wholly of his policy; de Gaulle, who knows him little, has a good impression.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1500'
+- add-words:
+    id: cal.1962-09-05.france-10
+    after: end
+    words: The defense, culture and youth ministers are also to meet.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501–02'
+- edit:
+    id: cal.1962-09-04.west-germany
+    base: 43a98b3b
+    set:
+      part_of: cal.1962-09-05.france-3
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1493–94 (de Gaulle''s account to Adenauer). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-09-04.france-3]]. See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Lübke, Adenauer.'
+      date: '1962-09-05'
+      when: Sept. 5
+      also:
+      - france
+      - european-community
+      - britain
+    unset:
+    - follows
+- edit:
+    id: cal.1962-09-05.west-germany-3
+    base: f0828f5e
+    set:
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-04.west-germany
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1494–96. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-04.west-germany]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, Schuman, Monnet.'
+- edit:
+    id: cal.1962-09-05.west-germany-4
+    base: 2bc518ae
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-3]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Spaak, Fouchet.'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-3
+- edit:
+    id: cal.1962-09-05.west-germany-5
+    base: 5033e5a6
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-4]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer.'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-4
+- edit:
+    id: cal.1962-09-05.west-germany-8
+    base: 437d1e7b
+    set:
+      c: 'Adenauer: Cardinal Testa, with him last week, thinks Italy''s situation serious; he expects Christian Democracy to fall apart at the next elections and Italy to move further left, a view the Pope shares; Stikker told him Belgium leans to neutrality. France and Germany must go on, the willing will follow, and on Britain they should wait calmly.'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-5
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-5]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, Testa, Stikker, John XXIII.'
+    kind: reword
+- edit:
+    id: cal.1962-09-05.west-germany-10
+    base: 1fb65cce
+    set:
+      c: 'De Gaulle: more immediately threatened than Britain or America, France and Germany need, within the Atlantic alliance, which must be kept, their own plans, armaments and cooperation between their forces; development policy too belongs to their diplomatic concert.'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-8
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497–98. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-8]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle.'
+    kind: reword
+- edit:
+    id: cal.1962-09-05.west-germany-11
+    base: b4d29afc
+    set:
+      c: 'De Gaulle: yesterday''s welcome showed friendship already an accomplished fact in Germany, the French more reserved after the occupation; organizing it, with equivalent diplomas and training, is perhaps the most important policy of all; France is ready.'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-10
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1498. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-10]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle.'
+    kind: reword
+- edit:
+    id: cal.1962-09-05.west-germany-13
+    base: ba3af8fc
+    set:
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-11
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1499–1500. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-11]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Strauss.'
+- edit:
+    id: cal.1962-09-05.farm
+    base: f5dfadfd
+    set:
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-13
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1500. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-13]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Adenauer, Schwarz.'
+      also:
+      - france
+      - european-community
+- edit:
+    id: cal.1962-09-05.west-germany-15
+    base: d00a6706
+    set:
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.farm
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.farm]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle.'
+- edit:
+    id: cal.1962-09-05.europe-and-the-alliance
+    base: f16814e2
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1501. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-15]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Eisenhower, Lemnitzer, Norstad.'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-15
+- edit:
+    id: cal.1962-09-05.west-germany-17
+    base: b798b1e9
+    set:
+      c: 'De Gaulle: sounding Lemnitzer, he said he understood Washington''s uncertainty over using nuclear weapons, and Lemnitzer must understand it obliges Europeans to provide their own; Lemnitzer answered: "Je suis d''accord."'
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.europe-and-the-alliance
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1502. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.europe-and-the-alliance]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: de Gaulle, Lemnitzer.'
+    kind: reword
+- edit:
+    id: cal.1962-09-05.europe-and-the-alliance-2
+    base: 3fc7c98b
+    set:
+      part_of: cal.1962-09-05.france-3
+      follows:
+      - cal.1962-09-05.west-germany-17
+      n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1502. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-09-05.west-germany-17]], [[w.akten-zur-auswartigen-politik]], no. 346, 1493–1502 (the printed order alone). See [[cal.1962-09-05.france-3]]. Names: Adenauer, de Gaulle, Lemnitzer, Eisenhower, Norstad, Kennedy.'
+- edit:
+    id: cal.1962-08-30.west-germany
+    base: c5f17c12
+    set:
+      part_of: cal.1962-08-30.berlin-and-vienna-4
+- edit:
+    id: cal.1962-08.berlin-and-vienna
+    base: 86ede395
+    set:
+      perhaps:
+      - cal.1962-08-23.berlin-and-vienna-8
+- cite:
+    id: cal.1962-08.berlin-and-vienna
+    item: '[[w.akten-zur-auswartigen-politik]], no. 344, 1488 n.8 (the Soviet guard taken to the memorial in armored carriers after the demonstrations over Fechter''s death)'
+- cite:
+    id: cal.1960-07-29.europe-and-the-alliance-france
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496 n.16'
+- cite:
+    id: cal.1961-10-19.european-community
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496 n.17'
+- cite:
+    id: cal.1962-01-18.european-community-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496 n.17'
+- cite:
+    id: cal.1962-02-15.european-community
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1496 n.17'
+- cite:
+    id: cal.1962-07-03.european-community
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1498 n.22 (the visit of July 2–8)'
+- cite:
+    id: cal.1962-09-06.france
+    item: '[[w.akten-zur-auswartigen-politik]], no. 346, 1493 n.2 (the visit of Sept. 4–9)'
+- cite:
+    id: cal.1962-03-11.testing-3
+    item: '[[w.akten-zur-auswartigen-politik]], no. 345, 1492 n.5'
+- cite:
+    id: cal.1962-07-21.berlin-and-vienna
+    item: '[[w.akten-zur-auswartigen-politik]], no. 320, 1407 n.7'
+- cite:
+    id: cal.1962-09-18.united-nations
+    item: '[[w.akten-zur-auswartigen-politik]], no. 320, 1407 n.9 (the session, Sept. 18 to Dec. 20)'
+- delete:
+    id: cal.1963-04-30.italy
+    base: 85065f9e
+- edit:
+    id: cal.1962-08-20.west-germany-2
+    base: 35050a3a
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 332, 1448, 1450 (Washington about ten days before; a longer talk with the President; Dowling on the Shirer book: no worry for the Federal Republic''s standing). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-20.west-germany]]. Names: Dowling, Kennedy, Adenauer, Taylor, Rusk, McNamara, Strauss, Sulzberger, Shirer.'
+    unset:
+    - follows
+- edit:
+    id: cal.1962-08-31.berlin-and-vienna-8
+    base: 3de284e1
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 344, 1488. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-31.west-germany]]. Names: Kennedy, Grewe.'
+    unset:
+    - follows
