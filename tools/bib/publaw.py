@@ -27,6 +27,10 @@ then-current U.S. Code pincites (positive law or otherwise)")
     chapter first appears in that printing of the Code; where it made no new chapter, it has no cite and is named. So
     too one more than a quarter of whose sections the edition of the day does not hold (the Clean Air Amendments).
  6. An act with no row (an appropriation, a private concern, land) has no Code cite: it was not codified.
+ 7. On a page, a law the entry's line cites by its Statutes page has its Code cite from the build, stored nowhere: in the
+    statute's footnote ("(codified at …)", footnotes.py, STYLE 9), or, where the note is one block, as the block's first
+    sentence: "Codified at [22 U.S.C. §§ 2151–2406](…) (1958 Supp. III)."; for several laws, each by its page: "82 Stat.
+    906 codified at …; 82 Stat. 919 at …".
 """
 import json
 import os
@@ -289,3 +293,27 @@ def code(pl, sec=None):
         ts = sorted(set(rest), key=lambda t: (int(re.match(r"\d+", t)[0]), t))
         cites.append(f"scattered sections of {_and(ts)} U.S.C.")
     return f"{_and(cites)} {label(*edition(data()['laws'][pl][0]))}"
+
+
+LINE = re.compile(r"\[(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(\d+) Stat\. (\d+)((?:, \d+)?)\]\((https://www\.govinfo\.gov/[^)]*STATUTE[^)]*)\)")
+
+
+def with_code(e, n):
+    """A note printed as one block, with the Code cites of the laws the entry's line cites first (STYLE 7)."""
+    c = e.get("c")
+    if not isinstance(c, str) or "Stat." not in c or "U.S.C." in (n or ""):
+        return n
+    got = []
+    for m in LINE.finditer(c):
+        pl = at(m[2], m[3], m[5]) or m[1]
+        x = code(pl, section_at(c[:m.start()]) if m[4] else None) if pl else None
+        x = x and ("in " if x.startswith("scattered") else "at ") + x
+        if x and (m[2], m[3], x) not in got:
+            got.append((m[2], m[3], x))
+    if not got:
+        return n
+    if len(got) == 1 and len(LINE.findall(c)) == 1:
+        first = "Codified " + got[0][2]
+    else:
+        first = "; ".join(f"{v} Stat. {p} {'codified ' if not k else ''}{x}" for k, (v, p, x) in enumerate(got))
+    return f"{first}. {n}" if n else first + "."

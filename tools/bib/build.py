@@ -485,6 +485,9 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         n = footnotes.with_unread(series, e, n)
     if lst.kind == "calendar" and not is_thread:   # "See" both ways for `follows:` (tools/bib/dayorder.py, STYLE 8)
         n = dayorder.with_see(lst, e, n or "")
+        if not fns:                     # the Code of the day, for a law the line cites (publaw.py, STYLE 7)
+            from . import publaw
+            n = publaw.with_code(e, n)
     n = year_qualified(series, n, year)
     fn_html = None
     printed = frozenset()               # the characters the block's full cites print (cjk.py, STYLE 3)

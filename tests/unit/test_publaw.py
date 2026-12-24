@@ -100,3 +100,12 @@ def test_a_reference_list_takes_the_code_once():
     once = m.put(t, m.edits(t, "c", True, lambda *a: None))
     assert " (1972) (codified in scattered sections of " in once
     assert m.edits(once, "c", True, lambda *a: None) == []
+
+
+def test_a_block_note_opens_with_the_code():
+    link = lambda pl: publaw.stat(pl)
+    one = {"c": f"Voting Rights Act signed, {link('89-110')}."}
+    assert plain(publaw.with_code(one, "A note.")) == "Codified at [42 U.S.C. §§ 1971, 1973–1973p] (1964 Supp. I). A note."
+    two = {"c": f"Signed: {link('88-365')} and {link('88-352')}."}
+    assert plain(publaw.with_code(two, "")).startswith("78 Stat. 302 codified at [49 U.S.C. §§ 1601–1611] (1964); 78 Stat. 241 at [42 ")
+    assert publaw.with_code({"c": f"Tonkin, {link('88-408')}."}, "A note.") == "A note."
