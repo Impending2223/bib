@@ -5048,3 +5048,13 @@ Undated in the book, for another source:
 - cal.1962-11-14.europe-and-the-alliance-7: Stikker, *Bausteine*, 448-50.
 - cal.1962-11-12.west-germany-2: Adenauer, *Teegespräche 1961-1963*, 290.
 - cal.1962-11-14.france: Adenauer, *Erinnerungen 1959-1963*, 23-28; FRUS 1958-60, IX (the Paris meeting of Dec. 1959).
+
+## DDF 1962, II, nos. 149-153, 155-156, 161-174 (ddf-1962-2-r07, merged Dec. 23, 2026; notes/book-checks/ddf-1962-2-r07-sonnet.md)
+
+- The French records the notes of these numbers name are witness rows, none read; the Dejean, Courcel, Alphand and Falaize telegrams are the chief ones.
+- The consuls' note (II, 451 n.1, 455 n.2) and the Tirana minister's report on 1960-62 (459 n.1) are not printed here; their entries stand on "To check".
+- DDF 1962, II, 411 n.2: the Évian texts are printed in *L'Année politique 1962*, 631-646.
+- `cal.1962-11-28.china-leadership-2`: the DDF editors date Zhou's letter to Nehru Nov. 27 (II, 453 n.1); the Chinese records Nov. 28.
+- II, 458 n.1: extracts of the Vlora speeches are in Tirana dispatch 366/EU of Dec. 3, not printed (`cal.1962-11-26.albania-2`).
+- II, 460 n.3: whether Hoxha attacked Themistocles or Sophocles Venizelos (`cal.1962-11-26.albania-3`).
+- `cal.1962-06-18.berlin-and-vienna-2` and its part: the DDF editors date the Rusk-Dobrynin talk June 19 (II, 418 n.4).
