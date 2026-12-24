@@ -3992,55 +3992,15 @@ entries:
     place: paris
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Élysée: de Gaulle opens the Algerian self-determination referendum campaign with a radio and television address.{1} In 23 days, he says, the Algerians will ratify the Évian accords; Europeans, Muslim leaders and France have their parts. In 1958 the state had collapsed and civil war threatened; the army''s mastery, self-determination, the Constantine plan and the institutions carried the affair through, against foreign pressure and plots, the barricades, April 1961 and terrorism. His direct accord with the people is now essential to the Republic, which must by universal suffrage, at the right moment, be kept strong beyond the men who pass.{2}'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.gaulle-discours-et-messages-3]], 449–51. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle opens the Algerian self-determination referendum campaign with a radio and television address.{1} In 23 days, he says, the Algerians will ratify the Évian accords; Europeans, Muslim leaders and France have their parts. In 1958 the state had collapsed and civil war threatened; the army''s mastery, self-determination, the Constantine plan and the institutions carried the affair through, against foreign pressure and plots, the barricades, April 1961 and terrorism. His direct accord with the people is now essential to the Republic, which must by universal suffrage, at the right moment, be kept strong beyond the men who pass.{2} Knoke, from Paris, later reports that the speech stresses the fitness of the general referendum.{3}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.gaulle-discours-et-messages-3]], 449–51; [[w.akten-zur-auswartigen-politik]], no. 350, 1518 n.11. Names: de Gaulle.'
     src:
-      c: 2b9dcd0f
+      c: f73b411a
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 417: 1'
         - 'w.gaulle-discours-et-messages-3 449–51: 2'
+        - 'w.akten-zur-auswartigen-politik no. 350, 1518 n.11: 3'
     tags: [name:de-gaulle-charles]
-    conflict:
-      - field: c
-        ours: 'Élysée: de Gaulle opens the Algerian self-determination referendum campaign with a radio and television address. In 23 days, he says, the Algerians will ratify the Évian accords; Europeans, Muslim leaders and France have their parts. In 1958 the state had collapsed and civil war threatened; the army''s mastery, self-determination, the Constantine plan and the institutions carried the affair through, against foreign pressure and plots, the barricades, April 1961 and terrorism. His direct accord with the people is now essential to the Republic, which must by universal suffrage, at the right moment, be kept strong beyond the men who pass.'
-        theirs: 'Élysée: de Gaulle opens the Algerian self-determination referendum campaign with a radio and television address. Knoke, from Paris, later reports that the speech stresses the fitness of the general referendum.'
-        base: 'Élysée: de Gaulle opens the Algerian self-determination referendum campaign with a radio and television address.'
-        from: git merge lists/cal/196206.yaml
-      - field: cuts
-        ours:
-          -
-            - 112
-            - '1'
-          -
-            - 642
-            - '2'
-        theirs:
-          -
-            - 112
-            - '1'
-          -
-            - 209
-            - '2'
-        base: null
-        from: git merge lists/cal/196206.yaml
-      - field: n
-        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.gaulle-discours-et-messages-3]], 449–51. Names: de Gaulle.'
-        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.akten-zur-auswartigen-politik]], no. 350, 1518 n.11. Names: de Gaulle.'
-        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417. Names: de Gaulle.'
-        from: git merge lists/cal/196206.yaml
-      - field: src
-        ours:
-          c: 2b9dcd0f
-          rows:
-            - 'w.gaulle-lettres-notes-et-carnets-1986 417: 1'
-            - 'w.gaulle-discours-et-messages-3 449–51: 2'
-        theirs:
-          c: 7e000b55
-          rows:
-            - 'w.gaulle-lettres-notes-et-carnets-1986 417: 1'
-            - 'w.akten-zur-auswartigen-politik no. 350, 1518 n.11: 2'
-        base: null
-        from: git merge lists/cal/196206.yaml
   - id: cal.1962-06-08.european-community
     when: By June 8
     date: '1962-06-08'
@@ -4692,44 +4652,8 @@ entries:
         - 'via x.1962-06-10.presidium-protocol-35: 1, 2, 5'
         - 'w.prezidium-tsk-kpss-1954 I, 1102 n.4: 3, 4'
         - 'w.prezidium-tsk-kpss-1954 I, 568: 1, 2, 5, 6'
+        - 'w.akten-zur-auswartigen-politik no. 435, 1852 n.9: 1'
     tags: [name:gromyko-andrei, name:malinovsky-rodion-y, name:castro-fidel, vis:only:ussr, name:rashidov]
-    conflict:
-      - field: src
-        ours:
-          c: fd34f5af
-          rows:
-            - 'w.fursenko-one-hell-of-a 187–89: 1, 2, 3, 4, 5'
-            - 'via w.fursenko-one-hell-of-a 187 n.13: 1, 2, 3, 4, 5'
-            - 'w.fursenko-khrushchevs-cold-war 439–40: 1, 2, 3, 4, 5'
-            - 'via w.fursenko-khrushchevs-cold-war 440 n.5: 1, 2, 3, 4, 5'
-            - 'w.poole-joint-chiefs-of-staff 161: 1, 3'
-            - 'via x.1962-06-10.presidium-protocol-35: 1, 2, 5'
-            - 'w.prezidium-tsk-kpss-1954 I, 1102 n.4: 3, 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 568: 1, 2, 5, 6'
-        theirs:
-          c: e6c554f1
-          rows:
-            - 'w.fursenko-one-hell-of-a 187–89: 1, 2, 3, 4, 5'
-            - 'via w.fursenko-one-hell-of-a 187 n.13: 1, 2, 3, 4, 5'
-            - 'w.fursenko-khrushchevs-cold-war 439–40: 1, 2, 3, 4, 5'
-            - 'via w.fursenko-khrushchevs-cold-war 440 n.5: 1, 2, 3, 4, 5'
-            - 'w.poole-joint-chiefs-of-staff 161: 1, 3'
-            - 'w.prezidium-tsk-kpss-1954 I, 568: 1, 2, 5'
-            - 'via x.1962-06-10.presidium-protocol-35: 1, 2, 5'
-            - 'w.prezidium-tsk-kpss-1954 I, 1102 n.4: 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 435, 1852 n.9: 1'
-        base:
-          c: e6c554f1
-          rows:
-            - 'w.fursenko-one-hell-of-a 187–89: 1, 2, 3, 4, 5'
-            - 'via w.fursenko-one-hell-of-a 187 n.13: 1, 2, 3, 4, 5'
-            - 'w.fursenko-khrushchevs-cold-war 439–40: 1, 2, 3, 4, 5'
-            - 'via w.fursenko-khrushchevs-cold-war 440 n.5: 1, 2, 3, 4, 5'
-            - 'w.poole-joint-chiefs-of-staff 161: 1, 3'
-            - 'w.prezidium-tsk-kpss-1954 I, 568: 1, 2, 5'
-            - 'via x.1962-06-10.presidium-protocol-35: 1, 2, 5'
-            - 'w.prezidium-tsk-kpss-1954 I, 1102 n.4: 3, 4'
-        from: git merge lists/cal/196206.yaml
     time_zone: Europe/Moscow
   - id: cal.1962-06-10.soviet-union-leadership
     when: June 10

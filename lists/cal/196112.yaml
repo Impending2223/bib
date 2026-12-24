@@ -692,7 +692,7 @@ entries:
     date: '1961-12-02'
     thread: cuba
     c: 'Castro declares himself a Marxist-Leninist.{1} The speech, to the Cuban people: "I am a Marxist-Leninist and I will continue to be a Marxist-Leninist until the last day of my life." The New York Times prints a translation on Dec. 3.{2}'
-    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note, dating it Dec. 1). [FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist). Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). Check: FRUS 1961–63, X, doc. 279 dates the speech Dec. 1. See [[cal.1961-04-15.cuba]]. Names: Castro.'
+    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note, dating it Dec. 1). [FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist); [[w.ddf-1962]], II, no. 156, 427. Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). Check: FRUS 1961–63, X, doc. 279 dates the speech Dec. 1. See [[cal.1961-04-15.cuba]]. Names: Castro.'
     src:
       c: 0809df3e
       rows:
@@ -700,35 +700,8 @@ entries:
         - 'w.fursenko-one-hell-of-a 151: 1'
         - 'w.friedman-shadow-cold-war 61: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
+        - 'w.ddf-1962 II, no. 156, 427: all'
     tags: [name:castro-fidel]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note, dating it Dec. 1). [FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist). Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). Check: FRUS 1961–63, X, doc. 279 dates the speech Dec. 1. See [[cal.1961-04-15.cuba]]. Names: Castro.'
-        theirs: '[FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist); [[w.ddf-1962]], II, no. 156, 427. Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). See [[cal.1961-04-15.cuba]]. Names: Castro.'
-        base: '[FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist). Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). See [[cal.1961-04-15.cuba]]. Names: Castro.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: 0809df3e
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
-            - 'w.fursenko-one-hell-of-a 151: 1'
-            - 'w.friedman-shadow-cold-war 61: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
-        theirs:
-          c: ede401b8
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: all'
-            - 'w.fursenko-one-hell-of-a 151: all'
-            - 'w.friedman-shadow-cold-war 61: ?'
-            - 'w.ddf-1962 II, no. 156, 427: all'
-        base:
-          c: ede401b8
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: all'
-            - 'w.fursenko-one-hell-of-a 151: all'
-            - 'w.friedman-shadow-cold-war 61: ?'
-        from: git merge lists/cal/196112.yaml
     variants:
       - field: date
         value: '1961-12-01'
@@ -1241,80 +1214,21 @@ entries:
     date: '1961-12-04'
     place: nyc
     thread: testing
-    c: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them. Ireland''s passes unanimously.{1} Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.{2} The United States votes for Ireland''s resolution.{3}'
+    c: 'The UN General Assembly: Ireland''s resolution, an international agreement with inspection and control under which the nuclear powers would not transfer the weapons to others. The same day Sweden''s, opposed by the United States, accepted by the Soviet Union, on the conditions under which non-nuclear nations might refuse them.{1} Ireland''s passes unanimously.{4} Sweden''s, Resolution 1664, passes 57 to 12, 32 abstaining, the NATO powers against but for Canada, Denmark, Iceland and Norway; the NATO Council had discussed it several times, and USUN had final instructions by Nov. 29 to vote against.{2} The United States votes for Ireland''s resolution.{3}'
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. Check: the votes.'
+    n: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. [[w.akten-zur-auswartigen-politik]], no. 320, 1406 n.3. Check: the votes.'
     src:
       c: 8635e628
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1, 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
-        - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1'
-        - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1'
+        - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1, 4'
+        - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1, 4'
         - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 3'
+        - 'w.akten-zur-auswartigen-politik no. 320, 1406 n.3: 4'
     tags: [a:polity:ie, a:polity:se, a:polity:us, a:polity:ussr]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 356
-            - '1'
-          -
-            - 593
-            - '2'
-          -
-            - 643
-            - '3'
-        theirs:
-          -
-            - 326
-            - '3'
-          -
-            - 356
-            - '4'
-          -
-            - 406
-            - '2'
-        base:
-          -
-            - 356
-            - '1'
-          -
-            - 406
-            - '2'
-        from: git merge lists/cal/196112.yaml
-      - field: n
-        ours: '[FRUS 1961–63, VII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v07/d97). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. Check: the votes.'
-        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. [[w.akten-zur-auswartigen-politik]], no. 320, 1406 n.3. Check: the votes.'
-        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 333; [[w.akten-zur-auswartigen-politik]], no. 98, 495 n.35 and 496 n.40. [FRUS 1961–63, VII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v07/d83) (n.4). [[w.akten-zur-auswartigen-politik]], no. 143, 680 n.4. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.15. Check: the votes.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: 8635e628
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d97: 2'
-            - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1'
-            - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1'
-            - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 3'
-        theirs:
-          c: 4be2c5ce
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 2'
-            - 'w.akten-zur-auswartigen-politik no. 320, 1406 n.3: 4'
-        base:
-          c: 4be2c5ce
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 333: 1'
-            - 'w.akten-zur-auswartigen-politik no. 98, 495 n.35 and 496 n.40: 1'
-            - 'w.akten-zur-auswartigen-politik no. 143, 680 n.4: 1'
-            - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.15: 2'
-        from: git merge lists/cal/196112.yaml
     time_range:
       - 1961-12-04T19:00Z
       - 1961-12-04T22:00Z
@@ -1368,7 +1282,7 @@ entries:
     thread: soviet-union
     also: [china-leadership, comecon, albania]
     c: The Soviet Union formally notifies Albania 阿尔巴尼亚 that it breaks off diplomatic relations, as the Albanian Embassy telephones Yang Shangkun 杨尚昆 on Dec. 5.{1} By the editors' account, Moscow that month withdraws its whole embassy and trade mission from Albania and demands that all Albania's embassy and trade staff leave the USSR.{2}
-    n: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). [[w.prezidium-tsk-kpss-1954]], III, 989 n.12 (the editors). Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
+    n: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). [[w.prezidium-tsk-kpss-1954]], III, 989 n.12 (the editors). [[w.ddf-1962]], II, no. 172, 459 n.1. Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Check: the DDF editors give Dec. 10 for the break, and the withdrawal of all Soviet and East European technicians after it, Tirana blaming Comecon integration and the Soviet-American rapprochement. Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
     src:
       c: f64d9f77
       rows:
@@ -1377,38 +1291,8 @@ entries:
         - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
         - 'w.yang-shangkun-riji II, 96: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+        - 'w.ddf-1962 II, no. 172, 459 n.1: all'
     tags: [polity:ussr, name:yang-shangkun, a:polity:ussr, a:polity:al]
-    conflict:
-      - field: n
-        ours: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). [[w.prezidium-tsk-kpss-1954]], III, 989 n.12 (the editors). Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
-        theirs: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). [[w.ddf-1962]], II, no. 172, 459 n.1. Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Check: the DDF editors give Dec. 10 for the break, and the withdrawal of all Soviet and East European technicians after it, Tirana blaming Comecon integration and the Soviet-American rapprochement. Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
-        base: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: f64d9f77
-          rows:
-            - 'w.guan-vietnamese-communists-relations-with 206: ?'
-            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
-            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
-            - 'w.yang-shangkun-riji II, 96: 1'
-            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
-        theirs:
-          c: c705e9fc
-          rows:
-            - 'w.yang-shangkun-riji II, 96: all'
-            - 'w.guan-vietnamese-communists-relations-with 206: ?'
-            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
-            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
-            - 'w.ddf-1962 II, no. 172, 459 n.1: all'
-        base:
-          c: c705e9fc
-          rows:
-            - 'w.yang-shangkun-riji II, 96: all'
-            - 'w.guan-vietnamese-communists-relations-with 206: ?'
-            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
-            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-04.china-leadership-4
     when: Dec. 4
     date: '1961-12-04'
@@ -4184,56 +4068,16 @@ entries:
     place: paris
     thread: west-germany
     also: [france, berlin-and-vienna, europe-and-the-alliance]
-    c: 'Adenauer and de Gaulle talk in Paris, alone in the morning and afternoon: by Adenauer''s account he said the West must stand united before Khrushchev and a Berlin conference was needed lest Berliners lose hope, and France could not stay an observer; after lunch de Gaulle agreed, taking part again, with Alphand active, but wanting diplomatic soundings first. De Gaulle speaks of Russia and China and says he gets nothing from the American ambassador.{1} By Adenauer to Kennedy, each sitting ran about two hours; they spoke of European and NATO affairs too and parted in close understanding.{2}'
-    n: '[FRUS 1961–63, XIV, doc. 235](https://history.state.gov/historicaldocuments/frus1961-63v14/d235). [[w.akten-zur-auswartigen-politik]], no. 11, 69–70 and no. 3, 16; no. 73, 375 (de Gaulle: the same policy), 376 (the talk on China); no. 95, 473–74 (Adenauer''s account to Robert Kennedy). De Gaulle said no word against America or Britain, only that the tactic was wrong. Made public: [[w.ddf-1961]] (1998). To check: DDF 1961, II, 694–708; [[w.adenauer-erinnerungen-1959-1963]], 119–33 (cited by [[w.akten-zur-auswartigen-politik]], no. 73, 375 n.18). Names: Adenauer, Alphand, de Gaulle, Khrushchev, Gavin. Check: that DDF prints the remarks as Adenauer recalls them.'
+    c: 'Adenauer and de Gaulle talk in Paris, alone in the morning and afternoon: by Adenauer''s account he said the West must stand united before Khrushchev and a Berlin conference was needed lest Berliners lose hope, and France could not stay an observer; after lunch de Gaulle agreed, taking part again, with Alphand active, but wanting diplomatic soundings first. De Gaulle speaks of Russia and China and says he gets nothing from the American ambassador.{1} By Adenauer to Kennedy, each sitting ran about two hours; they spoke of European and NATO affairs too and parted in close understanding.{2} They also speak of a possible British entry into the EEC.{3}'
+    n: '[FRUS 1961–63, XIV, doc. 235](https://history.state.gov/historicaldocuments/frus1961-63v14/d235). [[w.akten-zur-auswartigen-politik]], no. 11, 69–70 and no. 3, 16; no. 73, 375 (de Gaulle: the same policy), 376 (the talk on China); no. 95, 473–74 (Adenauer''s account to Robert Kennedy). De Gaulle said no word against America or Britain, only that the tactic was wrong. [[w.akten-zur-auswartigen-politik]], no. 346, 1496 n.15. Made public: [[w.ddf-1961]] (1998). To check: DDF 1961, II, 694–708; [[w.adenauer-erinnerungen-1959-1963]], 119–33 (cited by [[w.akten-zur-auswartigen-politik]], no. 73, 375 n.18). Names: Adenauer, Alphand, de Gaulle, Khrushchev, Gavin. Check: that DDF prints the remarks as Adenauer recalls them.'
     src:
-      c: fe8f689a
+      c: 5158045b
       rows:
         - 'w.akten-zur-auswartigen-politik no. 11, 69–70 and no. 3, 16: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d235: 2'
+        - 'w.akten-zur-auswartigen-politik no. 346, 1496 n.15: 3'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:khrushchev-nikita-s, name:alphand-herve, name:gavin-james-m]
     aliases: [cal.1961-12-09.europe-and-the-alliance-2]
-    conflict:
-      - field: c
-        ours: 'Adenauer and de Gaulle talk in Paris, alone in the morning and afternoon: by Adenauer''s account he said the West must stand united before Khrushchev and a Berlin conference was needed lest Berliners lose hope, and France could not stay an observer; after lunch de Gaulle agreed, taking part again, with Alphand active, but wanting diplomatic soundings first. De Gaulle speaks of Russia and China and says he gets nothing from the American ambassador. By Adenauer to Kennedy, each sitting ran about two hours; they spoke of European and NATO affairs too and parted in close understanding.'
-        theirs: 'Adenauer and de Gaulle talk in Paris, alone in the morning and afternoon: by Adenauer''s account he said the West must stand united before Khrushchev and a Berlin conference was needed lest Berliners lose hope, and France could not stay an observer; after lunch de Gaulle agreed, taking part again, with Alphand active, but wanting diplomatic soundings first. De Gaulle speaks of Russia and China and says he gets nothing from the American ambassador. They also speak of a possible British entry into the EEC.'
-        base: 'Adenauer and de Gaulle talk in Paris, alone in the morning and afternoon: by Adenauer''s account he said the West must stand united before Khrushchev and a Berlin conference was needed lest Berliners lose hope, and France could not stay an observer; after lunch de Gaulle agreed, taking part again, with Alphand active, but wanting diplomatic soundings first. De Gaulle speaks of Russia and China and says he gets nothing from the American ambassador.'
-        from: git merge lists/cal/196112.yaml
-      - field: cuts
-        ours:
-          -
-            - 450
-            - '1'
-          -
-            - 587
-            - '2'
-        theirs:
-          -
-            - 450
-            - '1'
-          -
-            - 508
-            - '2'
-        base: null
-        from: git merge lists/cal/196112.yaml
-      - field: n
-        ours: '[FRUS 1961–63, XIV, doc. 235](https://history.state.gov/historicaldocuments/frus1961-63v14/d235). [[w.akten-zur-auswartigen-politik]], no. 11, 69–70 and no. 3, 16; no. 73, 375 (de Gaulle: the same policy), 376 (the talk on China); no. 95, 473–74 (Adenauer''s account to Robert Kennedy). De Gaulle said no word against America or Britain, only that the tactic was wrong. Made public: [[w.ddf-1961]] (1998). To check: DDF 1961, II, 694–708; [[w.adenauer-erinnerungen-1959-1963]], 119–33 (cited by [[w.akten-zur-auswartigen-politik]], no. 73, 375 n.18). Names: Adenauer, Alphand, de Gaulle, Khrushchev, Gavin. Check: that DDF prints the remarks as Adenauer recalls them.'
-        theirs: '[[w.akten-zur-auswartigen-politik]], no. 11, 69–70 and no. 3, 16; no. 73, 375 (de Gaulle: the same policy), 376 (the talk on China); no. 95, 473–74 (Adenauer''s account to Robert Kennedy). De Gaulle said no word against America or Britain, only that the tactic was wrong. [[w.akten-zur-auswartigen-politik]], no. 346, 1496 n.15. Made public: [[w.ddf-1961]] (1998). To check: DDF 1961, II, 694–708; [[w.adenauer-erinnerungen-1959-1963]], 119–33 (cited by [[w.akten-zur-auswartigen-politik]], no. 73, 375 n.18). Names: Adenauer, Alphand, de Gaulle, Khrushchev, Gavin. Check: that DDF prints the remarks as Adenauer recalls them.'
-        base: '[[w.akten-zur-auswartigen-politik]], no. 11, 69–70 and no. 3, 16; no. 73, 375 (de Gaulle: the same policy), 376 (the talk on China); no. 95, 473–74 (Adenauer''s account to Robert Kennedy). De Gaulle said no word against America or Britain, only that the tactic was wrong. Made public: [[w.ddf-1961]] (1998). To check: DDF 1961, II, 694–708; [[w.adenauer-erinnerungen-1959-1963]], 119–33 (cited by [[w.akten-zur-auswartigen-politik]], no. 73, 375 n.18). Names: Adenauer, Alphand, de Gaulle, Khrushchev, Gavin. Check: that DDF prints the remarks as Adenauer recalls them.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: fe8f689a
-          rows:
-            - 'w.akten-zur-auswartigen-politik no. 11, 69–70 and no. 3, 16: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d235: 2'
-        theirs:
-          c: 9deb8d8b
-          rows:
-            - 'w.akten-zur-auswartigen-politik no. 11, 69–70 and no. 3, 16: 1'
-            - 'w.akten-zur-auswartigen-politik no. 346, 1496 n.15: 2'
-        base: null
-        from: git merge lists/cal/196112.yaml
     time_range:
       - 1961-12-09T05:00Z
       - 1961-12-09T11:00Z
@@ -6306,7 +6150,7 @@ entries:
     thread: austria
     also: [european-community, soviet-union]
     c: Austria applies to negotiate association with the EEC; the same day Avilov, the Soviet Ambassador, hands it an aide-mémoire against it.{1} Avilov's aide-mémoire recalls that membership would be incompatible with Article IV of the State Treaty, which forbids any political or economic union with Germany.{2}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). [[w.akten-zur-auswartigen-politik]], no. 304, 1359 n.19. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
     src:
       c: 76c41235
       rows:
@@ -6318,12 +6162,6 @@ entries:
         - 'w.ddf-1962 I, no. 195, 665 n.2 and 666 n.1: ?'
         - 'w.akten-zur-auswartigen-politik no. 304, 1359 n.19: 1, 2'
     tags: [name:viktor-ivanovich-avilov]
-    conflict:
-      - field: n
-        ours: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [FRUS 1961–63, XVI, doc. 166 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d166) dates the application Dec. 15. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
-        theirs: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). [[w.akten-zur-auswartigen-politik]], no. 304, 1359 n.19. Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
-        base: '[[w.akten-zur-auswartigen-politik]], no. 3, 17 n.8. [[w.akten-zur-auswartigen-politik]], no. 19, 134 n.25 and no. 21, 141 n.20. [[w.ddf-1962]], I, no. 89, 255 (Austria among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.1. [[w.ddf-1962]], I, no. 195, 666 n.2. [[w.ddf-1962]], I, no. 195, 665 n.2 and 666 n.1 (the application). Check: [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.5, dates the applications of Sweden, Austria and Switzerland Dec. 12 and 15, 1962, though this entry has Austria''s on Dec. 12, 1961. Check: [[w.ddf-1962]], I, 255, gives Dec. 15 for the three neutrals'' requests, printing the year 1962. Names: Avilov.'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-12.congo
     when: Dec. 12
     date: '1961-12-12'
@@ -10103,7 +9941,7 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. [[w.prezidium-tsk-kpss-1954]], I, 1095 n.3. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
+    n: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). [[w.akten-zur-auswartigen-politik]], no. 438, 1869 n.10 (the editors'' note on Goa). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. [[w.prezidium-tsk-kpss-1954]], I, 1095 n.3. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
     src:
       c: 8f720515
       rows:
@@ -10121,63 +9959,8 @@ entries:
         - 'w.ddf-1962 I, no. 63, 190–91: 6'
         - 'w.ddf-1962 I, no. 63, 196: ?'
         - 'w.prezidium-tsk-kpss-1954 I, 1095 n.3: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 438, 1869 n.10: 4'
     tags: [name:stevenson-adlai-e, name:galbraith-john-kenneth, name:nehru-jawaharlal, a:polity:in, name:j-n-chaudhury]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XIX, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v19/d76). [FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. [[w.prezidium-tsk-kpss-1954]], I, 1095 n.3. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru, Chaudhury.'
-        theirs: '[FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). [[w.akten-zur-auswartigen-politik]], no. 438, 1869 n.10 (the editors'' note on Goa). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru.'
-        base: '[FRUS vol. 19](https://history.state.gov/historicaldocuments/frus1961-63v19). [[w.macfarquhar-origins-of-the-cultural]], III, 299 (the swift victory in the takeover of the Portuguese colony of Goa produces a false euphoria in which it is easy to gloss over the military inadequacies exposed by that relatively simple operation); [[w.akten-zur-auswartigen-politik]], no. 3, 20–21 n.27; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology, which lists Goa under Nov. 17). [[w.akten-zur-auswartigen-politik]], no. 61, 297 n.46. [[w.ddf-1962]], I, no. 63, 190–91. [[w.ddf-1962]], I, no. 63, 196 (Stevenson''s words after Goa, affliction and severity). Check: the chronology of [[w.gaulle-lettres-notes-et-carnets-1986]], 413, lists India''s occupation of Goa under Nov. 17. [[w.ddf-1962]], I, no. 55, 160 n.1. [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.16. [[w.akten-zur-auswartigen-politik]], no. 275, 1223 n.9. To check: [[w.galbraith-ambassadors-journal]]; [[w.martin-adlai-stevenson-and-the]]; [[w.maxwell-indias-china-war]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.palit-war-in-high-himalaya]], 111–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12a); [[w.bo-1962]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.12b). Names: Galbraith, Stevenson, Nehru.'
-        from: git merge lists/cal/196112.yaml
-      - field: src
-        ours:
-          c: 8f720515
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 1, 2'
-            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
-            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 3'
-            - 'w.ddf-1962 I, no. 55, 160 n.1: 1, 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 4'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d76: 5'
-            - 'w.akten-zur-auswartigen-politik no. 61, 297 n.46: 1, 2, 3, 4'
-            - 'w.ddf-1962 I, no. 63, 190–91: 6'
-            - 'w.ddf-1962 I, no. 63, 196: ?'
-            - 'w.prezidium-tsk-kpss-1954 I, 1095 n.3: 1, 2'
-        theirs:
-          c: d296180b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 4, 5'
-            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
-            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 2'
-            - 'w.ddf-1962 I, no. 55, 160 n.1: 4, 5, 2'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 3'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-            - 'w.akten-zur-auswartigen-politik no. 61, 297 n.46: 4, 5, 2, 3'
-            - 'w.ddf-1962 I, no. 63, 190–91: 6'
-            - 'w.ddf-1962 I, no. 63, 196: ?'
-            - 'w.akten-zur-auswartigen-politik no. 438, 1869 n.10: 4'
-        base:
-          c: d296180b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v19: 4, 5'
-            - 'w.macfarquhar-origins-of-the-cultural III, 299: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12a: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.12b: ?'
-            - 'w.akten-zur-auswartigen-politik no. 3, 20–21 n.27: 2'
-            - 'w.ddf-1962 I, no. 55, 160 n.1: 4, 5, 2'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.16: 3'
-            - 'w.akten-zur-auswartigen-politik no. 275, 1223 n.9: 4'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-            - 'w.akten-zur-auswartigen-politik no. 61, 297 n.46: 4, 5, 2, 3'
-            - 'w.ddf-1962 I, no. 63, 190–91: 6'
-            - 'w.ddf-1962 I, no. 63, 196: ?'
-        from: git merge lists/cal/196112.yaml
     short: Goa
   - id: cal.1961-12-18.crime-and-hijacking-de
     when: Dec. 18
