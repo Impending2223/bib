@@ -2491,15 +2491,16 @@ entries:
     date: 1966-01
     thread: elections-1966
     also: [elections-1968]
-    c: Buchanan, an editorial writer of the *St. Louis Globe-Democrat*, joins Nixon's staff, a researcher and speechwriter.{1}
-    n: '[[w.nixon-rn]], 271; [[w.cq-weekly-report]], June 21, 1968, 1533 (the month; a personal aide, from the *Globe-Democrat*); [[w.buchanan-greatest-comeback]], 27. Check: Buchanan, 20, has him arrive at Nixon, Mudge in December 1965. Names: Buchanan, Nixon.'
+    c: Buchanan, an editorial writer of the *St. Louis Globe-Democrat*, joins Nixon's staff, a researcher and speechwriter.{1} Nixon arranges with Amberg a year's leave for Buchanan, who never goes back and, after the 1968 election, becomes a special assistant to the President.{2}
+    n: '[[w.nixon-rn]], 271; [[w.cq-weekly-report]], June 21, 1968, 1533 (the month; a personal aide, from the *Globe-Democrat*); [[w.buchanan-greatest-comeback]], 27; [[w.witcover-resurrection-of-richard-nixon]], 123. Check: Buchanan, 20, has him arrive at Nixon, Mudge in December 1965. Names: Buchanan, Nixon, Amberg.'
     src:
-      c: 7d36104c
+      c: 4466cf21
       rows:
         - 'w.nixon-rn 271: 1'
         - 'w.cq-weekly-report June 21, 1968, 1533: 1'
         - 'w.buchanan-greatest-comeback 27: 1'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m]
+        - 'w.witcover-resurrection-of-richard-nixon 123: 1, 2'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:richard-h-amberg]
     short: Buchanan to Nixon's staff
   - id: cal.1966-01.republican-party
     when: Jan.
@@ -6128,7 +6129,7 @@ entries:
     thread: elections-1966
     also: [elections-1968-nixon, press-and-broadcasting]
     c: 'Nixon campaigns like an athlete in training: three or four appearances a day, a breakfast, a luncheon speech, a press conference and dinner or rally, then a flight to the next State. He drinks little, naps, and sips half a glass of beer at day''s end; to a reporter: "When I''m campaigning, I live like a Spartan." Events go well, the press is impressed; asked the time they take, the staff invoke the "McWhorter Rule": anything planned for less than sixty days is a spontaneous rally.'
-    n: '[[w.buchanan-greatest-comeback]], 61, 63. Names: Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 61, 63; [[w.witcover-resurrection-of-richard-nixon]], 139 (the Spartan words, to Witcover). Names: Nixon.'
     tags: [name:nixon-richard-m, ok:fields-place]
   - id: cal.1966.elections-1966-4
     when: 1966, the fall campaign
@@ -6221,7 +6222,7 @@ entries:
     follows:
       - cal.1965.congress
     c: Nixon's campaign seizes on "my Congress," calling Congress "the people's house" and daily a "toothless old lap dog" and a rubber stamp, its role like that of Johnson's beagles, whom Johnson hoisted by their ears for photographers; Republican researchers grade all 295 Democratic Representatives on voting Johnson's line, most 90 to 100 percent, and Buchanan gives Nixon each district's figure.
-    n: '[[w.buchanan-greatest-comeback]], 79. Names: Nixon, Buchanan, Johnson.'
+    n: '[[w.buchanan-greatest-comeback]], 79; [[w.witcover-resurrection-of-richard-nixon]], 157 ("a toothless old lapdog"). Names: Nixon, Buchanan, Johnson.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:johnson-lyndon-b]
   - id: cal.1966.elections-1966-11
     when: 1966, the fall campaign
@@ -6285,9 +6286,15 @@ entries:
     when: '1966'
     date: '1966'
     thread: elections-1968-nixon
-    c: 'Nixon''s 1966 helpers: Garment, Tom Evans and Sears of the law firm, part-time volunteers; Whitaker schedules; Ruwe and Goodearle train the advance men; Hillings and McWhorter travel to see the politicians Nixon cannot and collect names in each district of those who would join him in 1968. Hillings and McWhorter return to their jobs after the election.'
-    n: '[[w.buchanan-greatest-comeback]], 109. Made public: 2014 ([[w.buchanan-greatest-comeback]], 109). Names: Garment, Evans, Sears, Whitaker, Ruwe, Goodearle, Hillings, McWhorter, Nixon.'
-    tags: [name:garment-leonard, name:tom-evans, name:sears-john-p, name:whitaker-john-c, name:nick-ruwe, name:roy-goodearle, name:hillings-patrick-j, name:nixon-richard-m, name:charlie-mcwhorter]
+    c: 'Nixon''s 1966 helpers: Garment, Tom Evans and Sears of the law firm, part-time volunteers; Whitaker schedules; Ruwe and Goodearle train the advance men; Hillings and McWhorter travel to see the politicians Nixon cannot and collect names in each district of those who would join him in 1968. Hillings and McWhorter return to their jobs after the election.{1} Before the campaign the advance men come to New York for an informal school: Ehrlichman, Whitaker, Ruwe, Goodearle, Morgan, Grubb and Chapin among them.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 109; [[w.witcover-resurrection-of-richard-nixon]], 124–25; [[w.witcover-resurrection-of-richard-nixon]], 124. Made public: 2014 ([[w.buchanan-greatest-comeback]], 109). Names: Garment, Evans, Sears, Whitaker, Ruwe, Goodearle, Hillings, McWhorter, Nixon, Ehrlichman, Morgan, Grubb, Chapin.'
+    src:
+      c: 7591e6a4
+      rows:
+        - 'w.buchanan-greatest-comeback 109: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 124–25: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 124: 2'
+    tags: [name:garment-leonard, name:tom-evans, name:sears-john-p, name:whitaker-john-c, name:nick-ruwe, name:roy-goodearle, name:hillings-patrick-j, name:nixon-richard-m, name:charlie-mcwhorter, name:ehrlichman-john-d, name:ed-morgan, name:dale-grubb, name:chapin-dwight-l]
   - id: cal.1966.press-and-broadcasting-6
     when: 1966, after the moratorium
     date: '1966'
@@ -6367,3 +6374,64 @@ entries:
     c: 'James Reston: if Kennedy did not know of the wiretaps, either he was not doing his job or Hoover went beyond his instructions; if he did, "he was condoning what he now condemns."'
     n: '[[w.buchanan-greatest-comeback]], 263. Names: Reston, Robert Kennedy, Hoover. Check: the day.'
     tags: [name:reston-james, name:kennedy-robert-f, name:hoover-j-edgar]
+  - id: cal.1966.elections-1966-17
+    when: '1966'
+    date: '1966'
+    thread: elections-1966
+    also: [elections-1968-nixon]
+    c: 'Evans and Novak report the fund''s large givers, of a conservative tinge: Bobst $5,000, Salvatori $2,000, the oilmen Gordon Reed and John G. Pew $2,000 each, Millbank Sr., a Draft Goldwater founder, $5,000, DeWitt and Lila Wallace of *Reader''s Digest* $8,500, the Milwaukee industrialist Harnischfeger $1,000.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 123 n. (Evans and Novak). Names: Bobst, Salvatori, Reed, Pew, Millbank, DeWitt Wallace, Lila Wallace, Harnischfeger, Evans, Novak.'
+    tags: [name:elmer-bobst, name:henry-salvatori, name:gordon-reed, name:john-g-pew, name:jeremiah-millbank-sr, name:dewitt-wallace, name:lila-wallace, name:walter-harnischfeger, name:evans-rowland-jr, name:novak-robert-d]
+  - id: cal.1966.elections-1966-18
+    when: '1966'
+    date: '1966'
+    thread: elections-1966
+    also: [elections-1968-nixon]
+    c: The Flanigan-Stans group raises $60,000 for Nixon's political travel and Wilson's committee adds $30,000; before November Nixon covers 30,000 miles and 86 Congressional districts in 35 states, Buchanan the only full-time paid political aide, some thirty "Nixon men" of past years ready to help.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 124. Names: Flanigan, Stans, Nixon, Wilson, Buchanan.'
+    tags: [name:flanigan-peter-m, name:stans-maurice-h, name:nixon-richard-m, name:wilson-bob, name:buchanan-patrick-j]
+  - id: cal.1966.elections-1966-15
+    when: 1966, early
+    date: '1966'
+    at: before 1966-03
+    thread: elections-1966
+    also: [vietnam]
+    c: 'ABC, *Issues and Answers*. Nixon: Republicans will go on supporting the President on the war but make an issue of Democrats "who have taken the soft line, the appeasement line," the "well-intentioned but mistaken" who favor a retreat to coastal enclaves and indefinite suspension of the bombing of the North.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 125–26. Names: Nixon. Check: the day.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1966.court
+    when: 1966, spring
+    date: '1966'
+    at: before 1966-03
+    thread: court
+    also: [elections-1968-nixon]
+    c: Time Incorporated appealing, Nixon takes Hill's case for the Supreme Court, chiefly, by one member of the firm, to lift the cloud the Genovese case left over his views on individual freedom, in a forum sure of national notice; the case also bears on limits on the press, a matter close to Nixon since the 1962 "last press conference."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 127–28. Names: Nixon, Hill, Genovese.'
+    tags: [name:nixon-richard-m, name:james-j-hill, name:genovese-eugene-d]
+  - id: cal.1966.elections-1966-19
+    when: 1966, spring
+    date: '1966'
+    at: before 1966-03
+    thread: elections-1966
+    also: [elections-1968-nixon]
+    c: 'Nixon spends much of the spring''s speaking in the South, cultivating the growing Republican party there, largely in the hands of Goldwater''s men: the eleven Confederate states, with their 1964 bonus delegates, would have nearly half of the 667 needed to nominate in 1968.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 129. Names: Nixon, Goldwater.'
+    tags: [name:nixon-richard-m, name:goldwater-barry-m]
+  - id: cal.1966.alabama
+    when: '1966'
+    date: '1966'
+    place: alabama
+    thread: alabama
+    also: [elections-1966]
+    c: 'Alabama. George Wallace stumps beside Lurleen, his ailing wife and candidate: her election is vital if "the movement" is to spread. "I enjoy bein'' on national TV and lookin'' all them slick-haired boys in the face."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 131. See [[cal.1966-02-24.elections-1966]]. Names: George Wallace, Lurleen Wallace.'
+    tags: [name:wallace-george-c, name:wallace-lurleen-b, state:al]
+  - id: cal.1966.alabama-2
+    when: '1966'
+    date: '1966'
+    place: alabama
+    thread: alabama
+    also: [elections-1966, elections-1968-wallace]
+    c: 'Wallace''s campaign speech: put Johnson, Humphrey, Robert Kennedy, "Richard Milhous Nixon who with Eisenhower put bayonets" in Little Rock''s backs, Warren, Rockefeller, Romney, Case, Scranton and Javits in a sack, shake, and the first that falls out is to be dropped back: "not a dime''s worth of difference." Nixon''s strategists hope it too crude for a national campaign.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 131–32. Names: Wallace, Johnson, Humphrey, Robert Kennedy, Nixon, Eisenhower, Warren, Rockefeller, Romney, Case, Scranton, Javits.'
+    tags: [name:wallace-george-c, name:johnson-lyndon-b, name:humphrey-hubert-h, name:kennedy-robert-f, name:nixon-richard-m, name:eisenhower-dwight-d, name:warren-earl, name:rockefeller-nelson, name:romney-george-w, name:case-clifford-p, name:scranton-william-w, name:javits-jacob-k, state:al]

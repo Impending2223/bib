@@ -11,7 +11,7 @@ b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | 
 b18-buchanan-2 | same | 162-288 | | merged Dec. 23 (200 added)
 b18-buchanan-3 | same | 289-end, with the postscript and appendix | | read, to merge
 b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | merged Dec. 23 (90 added)
-b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | all read; to merge in two parts (83-170, 171-254)
+b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | 83-170 merged Dec. 23 (123 added); 171-254 to merge
 b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
 b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
@@ -24,6 +24,7 @@ b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
 then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
+b18-white-knight-1 | `w.witcover-white-knight` | 1959 to about PDF p. 190 | | reading (one reader)
 then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
 
@@ -38,6 +39,7 @@ cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merged Dec. 23 (382
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
 cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | reading (one reader)
+cq-1963-12-b | Dec. 13, 1963 | 2147-2195 | reading (one reader)
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
 

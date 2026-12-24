@@ -40,6 +40,47 @@ The Sonnet reader's page-by-page pass against its patch; the Haiku reader's list
 - The Jan. 1964 Minnesota Poll and Harris Survey (70): the polls' own releases.
 - Not read: U.S. News & World Report's interview (56), the Saturday Evening Post article (75), the Dallas Morning News of Nov. 22, 1963; Wise and Ross, *The Invisible Government* (48 n.).
 
+## Pp. 83-170
+
+Chapters 4 to 7, June 1964 to November 1966. Read by one reader of batch 18 (b18-witcover-res-2, Sonnet, Dec. 23, 2026), who reread the pages against the patch; merged Dec. 24, 2026.
+
+### The copy and its offset
+
+The Drive scan (PDF with an OCR text layer). PDF page = printed page plus 4, checked against the running heads; pp. 83, 104 and 154 are chapter openings without a folio, placed by sequence.
+
+### Pages read
+
+Printed pp. 83 to 170, all. The book has no endnotes; its footnotes on pp. 94, 99, 123 and 130 were read. Witnesses: `inbox/witnesses/2026-12-23-b18-witcover-res-2-sonnet.yaml` and the card's by-work file (text-named sources anchored "PAGE n.text-...").
+
+### Cites held up (C29)
+
+No entry cited this card at a page from 83 to 170 before this patch; none to check.
+
+### Passed over (C31)
+
+The list was made by setting each page's text beside the lines written and the entries already in. Witcover's judgments are not units; some are in an entry's commentary.
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 93 | 1956 | Stassen's effort to drop Nixon from the ticket, recalled by way of Goldwater's quip | outside the span |
+| 122 | 1950s | Buchanan, a Georgetown student, once caddied for Nixon at Burning Tree | outside the span |
+| 127 | 1952 | The Hill family held by escaped convicts near Philadelphia | outside the span |
+| 127 | 1953 | The *Life* picture story on the play (told only within the 1963 award's line) | outside the span |
+| 130 n. | 1969-70 | Witcover's comment on Nixon's school desegregation policy and the Haynsworth and Carswell nominations | C16, the author's later commentary; the nominations are acts the calendar tells from their records |
+| 158 | 1956 | Hungary and Suez rallying support to Eisenhower (told within Nixon's apprehension) | outside the span |
+
+### Leads (C32)
+
+Sources to reach:
+- Jaycees' 46th convention, Detroit, June 1966: the dates would fix the days of the swing (Detroit, Flint, Bay City, Tulsa, Birmingham, Roanoke; pp. 133-148), now dated "June, late". Where: *Detroit Free Press*, *New York Times*.
+- *Wall Street Journal*, early Nov. 1966, on Nixon at Boise (p. 159): `cal.1966-10.elections-1968-nixon-3`.
+- Bassett's column, *Los Angeles Times*, July 14, 1964 (p. 96); Kempton's column, *New York Post*, Sept. 1966 (p. 156).
+- Nixon's letter to the *New York Times*, late Oct. 1965 (p. 118), and the page-one interview about a week after the 1964 election (p. 105): days to fix.
+
+Days and names to fix:
+- The Nixon-Goldwater-Eisenhower meeting in New York after the governors' resolution, Dec. 1964 (p. 107).
+- The aide and date of "he hardly knew the fellow" on Bobby Baker (p. 167): `cal.1964.press-and-broadcasting-2`.
+
 ## Pp. 255-360
 
 Chapters 11-14, January to August 1968. Read by two readers of batch 18 (b18-witcover-res-3, Sonnet and Haiku, Dec. 22-23, 2026) and merged Dec. 23, 2026.

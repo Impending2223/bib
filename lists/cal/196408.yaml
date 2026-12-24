@@ -2494,12 +2494,17 @@ entries:
     place: gettysburg
     thread: elections-1964-goldwater
     also: [goldwater, republican-party]
-    c: 'Gettysburg, Eisenhower''s office in town: Eisenhower and Nixon with Goldwater, at Nixon''s suggestion, by Nixon''s account. Eisenhower: Goldwater to stop shooting from the hip; a speech on the charges of extremism, owning that his acceptance may have encouraged them. Goldwater conciliatory on the whole.'
-    n: '[[w.nixon-rn]], 260–62. See [[cal.1964-07-17.goldwater]]. Names: Eisenhower, Nixon, Goldwater.'
+    c: 'Gettysburg, Eisenhower''s office in town: Eisenhower and Nixon with Goldwater, at Nixon''s suggestion, by Nixon''s account. Eisenhower: Goldwater to stop shooting from the hip; a speech on the charges of extremism, owning that his acceptance may have encouraged them. Goldwater conciliatory on the whole.{1} They discuss Nixon''s idea of a unity meeting at Hershey the next week. By a transcript, Goldwater seeks to "read no one out of this party" but "make room for all."{2}'
+    n: '[[w.nixon-rn]], 260–62; [[w.witcover-resurrection-of-richard-nixon]], 100. See [[cal.1964-07-17.goldwater]]. Names: Eisenhower, Nixon, Goldwater.'
     src:
-      c: 543e79ee
+      c: 22dcefb3
       rows:
-        - 'w.nixon-rn 260–62: all'
+        - 'w.nixon-rn 260–62: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 100: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Goldwater (to Witcover, later): the Hershey meeting "didn''t change any minds"; "the usual double-talk from Rockefeller and Romney. But Dick thought it was a good idea" ([[w.witcover-resurrection-of-richard-nixon]], 100).'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:goldwater-barry-m, a:place:gettysburg]
     time_range:
       - 1964-08-06T13:00Z
@@ -3282,12 +3287,13 @@ entries:
     thread: goldwater
     also: [elections-1964]
     c: 'Goldwater to Nixon, by letter, answering Nixon''s, drafted at Kitchel''s prompting, asking him to "clear the air once and for all" on extremism: "If I were to paraphrase the two sentences in question . . . I would do it by saying that wholehearted devotion to liberty is unassailable and that half-hearted devotion to justice is indefensible."'
-    n: '[[w.goldberg-barry-goldwater]], 220. To check: Denison Kitchel to Richard Nixon (draft), undated, and Barry Goldwater to Richard Nixon, Aug. 7, 1964, Box 3, Kitchel Papers, Hoover Institution Archives (cited by [[w.goldberg-barry-goldwater]], 220 n.46). See [[cal.1964-07-16.elections-1964]]. Names: Goldwater, Nixon, Kitchel.'
+    n: '[[w.goldberg-barry-goldwater]], 220; [[w.witcover-resurrection-of-richard-nixon]], 99–100. To check: Denison Kitchel to Richard Nixon (draft), undated, and Barry Goldwater to Richard Nixon, Aug. 7, 1964, Box 3, Kitchel Papers, Hoover Institution Archives (cited by [[w.goldberg-barry-goldwater]], 220 n.46). See [[cal.1964-07-16.elections-1964]]. Names: Goldwater, Nixon, Kitchel.'
     src:
       c: 2afc43cb
       rows:
         - 'w.goldberg-barry-goldwater 220: all'
         - 'via w.goldberg-barry-goldwater 220 n.46: all'
+        - 'w.witcover-resurrection-of-richard-nixon 99–100: all'
     tags: [name:goldwater-barry-m, name:nixon-richard-m, name:kitchel-denison]
   - id: cal.1964-08-07.poverty-3
     when: Aug. 7
@@ -4885,6 +4891,13 @@ entries:
     c: Beidaihe 北戴河. Zhu De 朱德, with Mao Zedong 毛泽东, Kang Sheng 康生, Bo Yibo 薄一波, Ulanhu 乌兰夫, Yang Shangkun 杨尚昆 and others, sees the Zibo 淄博 and Qingdao 青岛 Peking opera companies 京剧团 of Shandong 山东省 in the modern Peking opera 现代京剧 *The Red Sister-in-law* 《红嫂》.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1916. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1916 (2016; marking not seen). Names: Zhu De, Mao Zedong, Kang Sheng, Bo Yibo, Ulanhu, Yang Shangkun.'
     tags: [polity:prc, name:zhu-de, name:mao-zedong, name:kang-sheng, name:bo-yibo, name:ulanhu, name:yang-shangkun, a:place:beidaihe, a:place:zibo, a:place:qingdao, a:place:peking, a:place:shandong]
+  - id: cal.1964-08-12.elections-1964-goldwater-2
+    when: Aug. 12
+    date: '1964-08-12'
+    thread: elections-1964-goldwater
+    c: 'Hershey. Nixon, the meeting''s moderator, introducing Goldwater: in some states "a Goldwater position isn''t the best position" for a candidate, and Goldwater will be first to say take it; "in diversity there is also strength," the party to expand, not contract; he will campaign as readily for a liberal Republican in New York as a conservative in Texas. Summing up, he reserves five weeks before Nov. 3 to campaign in states the candidates cannot reach.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 100–101. See [[cal.1964-08-12.elections-1964]]. Names: Nixon, Goldwater.'
+    tags: [name:nixon-richard-m, name:goldwater-barry-m, state:pa]
   - id: cal.1964-08-13.transportation
     when: Aug. 13
     date: '1964-08-13'
@@ -11579,3 +11592,11 @@ entries:
       text:
         - 'Buchanan (2014): "Goldwater''s bitterness was understandable, as even Ike said he had done all he had been asked to do." ([[w.buchanan-greatest-comeback]], 105).'
     tags: [name:goldwater-barry-m, name:romney-george-w, name:eisenhower-dwight-d]
+  - id: cal.1964-08.elections-1964-6
+    when: Aug.
+    date: 1964-08
+    thread: elections-1964
+    also: [vietnam]
+    c: 'Nixon, on the raids after the Gulf of Tonkin attack: "The Chinese Communists or the North Vietnamese are being aggressive to test the United States during the election period"; it is "doubly important to overcompensate with firm action." The "war party" issue should not be raised against Johnson: "If it''s good politics to show strength, then I''m for it." "I think we should have been strong all along."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 110. Names: Nixon, Johnson. Check: the day.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b]

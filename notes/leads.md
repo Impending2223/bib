@@ -3527,3 +3527,15 @@ Undated in the book, for another source:
 - To settle the dates of two entries (Gallup "enthusiasm quotients", Rowland Evans on Lodge, p. 144): look at note 5's *New York Herald Tribune*, Aug. 19 and 24, 1960.
 
 - U.S. News, Aug. 1, 1960, 68-72 (p. 171 n.1) may print the Bailey Report: the page does not say; look in the issue.
+
+## Witcover, pp. 83-170
+
+Sources to reach:
+- Jaycees' 46th convention, Detroit, June 1966: the dates would fix the days of the swing (Detroit, Flint, Bay City, Tulsa, Birmingham, Roanoke; pp. 133-148), now dated "June, late". Where: *Detroit Free Press*, *New York Times*.
+- *Wall Street Journal*, early Nov. 1966, on Nixon at Boise (p. 159): `cal.1966-10.elections-1968-nixon-3`.
+- Bassett's column, *Los Angeles Times*, July 14, 1964 (p. 96); Kempton's column, *New York Post*, Sept. 1966 (p. 156).
+- Nixon's letter to the *New York Times*, late Oct. 1965 (p. 118), and the page-one interview about a week after the 1964 election (p. 105): days to fix.
+
+Days and names to fix:
+- The Nixon-Goldwater-Eisenhower meeting in New York after the governors' resolution, Dec. 1964 (p. 107).
+- The aide and date of "he hardly knew the fellow" on Bobby Baker (p. 167): `cal.1964.press-and-broadcasting-2`.
