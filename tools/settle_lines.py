@@ -158,7 +158,7 @@ def main(argv):
         if keep:
             new["conflict"] = keep
         merge._replace(sec, e, store.normalize_entry(new))
-        secs[id(sec)] = sec
+        secs[sec.lst.key + sec.file] = sec
     for sec in secs.values():                               # a section saves only when all its lines fit their cuts
         series.save_section(sec)
     print(len(todo), "lines")

@@ -6891,24 +6891,18 @@ entries:
     thread: states-and-cities
     c: The House passes the fiscal 1962 District of Columbia appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
-    src:
-      c: c26263d2
-      rows:
-        - 'w.cq-weekly-report July 14, 1961, 1229: all'
-        - 'w.cq-weekly-report Sept. 22, 1961, 1622: date'
-    conflict:
-      - field: n
-        ours: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
-        theirs: '[[w.cq-weekly-report]], July 14, 1961, 1229; [[w.cq-weekly-report]], Sept. 22, 1961, 1622. Names: Kennedy, Rabaut.'
-        base: '[[w.cq-weekly-report]], July 14, 1961, 1229. Names: Kennedy, Rabaut.'
-        from: git merge lists/cal/196107.yaml
   - id: cal.1961-07-12.states-and-cities-5
     when: July 12
     date: '1961-07-12'
     place: washington
     thread: states-and-cities
     c: 'The House passes the District budget, H.R. 8072, $268,122,400, 52 to 8 on a standing vote: federal payment $32,753,000, $30 million of it to the general fund against the $37 million Kennedy asked. On Rabaut''s motion $50,000 for the Board of Trade to draw tourists is struck.'
-    n: '[[w.cq-weekly-report]], July 14, 1961, 1229. Names: Kennedy, Rabaut.'
+    n: '[[w.cq-weekly-report]], July 14, 1961, 1229; [[w.cq-weekly-report]], Sept. 22, 1961, 1622. Names: Kennedy, Rabaut.'
+    src:
+      c: c26263d2
+      rows:
+        - 'w.cq-weekly-report July 14, 1961, 1229: all'
+        - 'w.cq-weekly-report Sept. 22, 1961, 1622: date'
     tags: [city:washington, name:rabaut-louis-c, name:kennedy-john-f]
   - id: cal.1961-07-12.voting-rights
     when: July 12
@@ -14504,7 +14498,7 @@ entries:
     thread: defense
     also: [conservation]
     c: Civil defense moved from the Office of Civil and Defense Mobilization to the Pentagon.{1} Water pollution amendments signed, [75 Stat. 204](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg204.pdf).{2} Meader notes that the water pollution amendments let the Attorney General sue to abate pollution.{3} The water pollution act (H.R. 6441, P.L. 87-88) gives $570 million in sewage-plant construction grants through June 30, 1967, with larger annual authorizations.{4} Signing the water pollution act, Kennedy calls pollution a vital national problem that only an intensified attack by communities, States and the national government can meet, and asks governors, mayors and industrial leaders to cooperate.{5} The water pollution law also raises yearly grants to the States for running pollution control programs from $3 million to $5 million, through June 30, 1968.{6}
-    n: '[Exec. Order No. 10,952](https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and), [26 Fed. Reg. 6577](https://www.govinfo.gov/app/details/FR-1961-07-22). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 30 (the order); [[w.sorensen-kennedy]], 614 (all civil defense functions moved to Defense; the OCDM reorganized); [[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], July 21, 1961, 1258; [[w.cq-weekly-report]], July 28, 1961, 1303, 1323, 1324; [[w.cq-weekly-report]], July 28, 1961, 1323; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. Check: the FRUS Editorial Note (IX, doc. 341) dates Executive Order 10952 Aug. 9 and cites 26 Fed. Reg. 5918. To check: [[w.milazzo-unlikely-environmentalists]].'
+    n: '[Exec. Order No. 10,952](https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and), [26 Fed. Reg. 6577](https://www.govinfo.gov/app/details/FR-1961-07-22). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 30 (the order); [[w.sorensen-kennedy]], 614 (all civil defense functions moved to Defense; the OCDM reorganized); [[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], July 21, 1961, 1258; [[w.cq-weekly-report]], July 28, 1961, 1303, 1323, 1324; [[w.cq-weekly-report]], July 28, 1961, 1323; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. Check: the FRUS Editorial Note (IX, doc. 341) dates Executive Order 10952 Aug. 9 and cites 26 Fed. Reg. 5918. [[w.cq-weekly-report]], Aug. 25, 1961, ii. [[w.cq-weekly-report]], Sept. 1, 1961, ii. [[w.cq-weekly-report]], Sept. 8, 1961, ii. [[w.cq-weekly-report]], Sept. 15, 1961, ii. [[w.cq-weekly-report]], Sept. 22, 1961, 1609. [[w.cq-weekly-report]], Sept. 22, 1961, ii. To check: [[w.milazzo-unlikely-environmentalists]].'
     src:
       c: ef94763b
       rows:
@@ -14526,12 +14520,6 @@ entries:
         - 'w.cq-weekly-report Sept. 22, 1961, 1609: 6'
         - 'w.cq-weekly-report Sept. 22, 1961, ii: date'
     tags: [name:kennedy-john-f]
-    conflict:
-      - field: n
-        ours: '[Exec. Order No. 10,952](https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and), [26 Fed. Reg. 6577](https://www.govinfo.gov/app/details/FR-1961-07-22). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 30 (the order); [[w.sorensen-kennedy]], 614 (all civil defense functions moved to Defense; the OCDM reorganized); [[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], July 21, 1961, 1258; [[w.cq-weekly-report]], July 28, 1961, 1303, 1323, 1324; [[w.cq-weekly-report]], July 28, 1961, 1323; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. Check: the FRUS Editorial Note (IX, doc. 341) dates Executive Order 10952 Aug. 9 and cites 26 Fed. Reg. 5918. To check: [[w.milazzo-unlikely-environmentalists]].'
-        theirs: '[Exec. Order No. 10,952](https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and), [26 Fed. Reg. 6577](https://www.govinfo.gov/app/details/FR-1961-07-22). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 30 (the order); [[w.sorensen-kennedy]], 614 (all civil defense functions moved to Defense; the OCDM reorganized); [[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], July 21, 1961, 1258; [[w.cq-weekly-report]], July 28, 1961, 1303, 1323, 1324; [[w.cq-weekly-report]], July 28, 1961, 1323; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. [[w.cq-weekly-report]], Aug. 25, 1961, ii. [[w.cq-weekly-report]], Sept. 1, 1961, ii. [[w.cq-weekly-report]], Sept. 8, 1961, ii. [[w.cq-weekly-report]], Sept. 15, 1961, ii. [[w.cq-weekly-report]], Sept. 22, 1961, 1609. [[w.cq-weekly-report]], Sept. 22, 1961, ii. To check: [[w.milazzo-unlikely-environmentalists]].'
-        base: '[Exec. Order No. 10,952](https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and), [26 Fed. Reg. 6577](https://www.govinfo.gov/app/details/FR-1961-07-22). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 30 (the order); [[w.sorensen-kennedy]], 614 (all civil defense functions moved to Defense; the OCDM reorganized); [[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], July 21, 1961, 1258; [[w.cq-weekly-report]], July 28, 1961, 1303, 1323, 1324; [[w.cq-weekly-report]], July 28, 1961, 1323; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. To check: [[w.milazzo-unlikely-environmentalists]].'
-        from: git merge lists/cal/196107.yaml
     short: civil defense to the Pentagon
   - id: cal.1961-07-20.testing
     when: July 20
@@ -18211,7 +18199,7 @@ entries:
     place: washington
     thread: space
     c: 'Kennedy, in a statement on communication satellite policy, again invites all nations to take part in a system, "in the interest of world peace and closer brotherhood among peoples throughout the world." Private ownership and operation of the U.S. portion favored, on conditions: the earliest service, global coverage, foreign participation, non-discriminatory access, competition, antitrust compliance and economical rates; the government to keep research, international agreements and launches.{1} The Space Council to coordinate the policy; the best role for the United Nations, the International Telecommunication Union included, to be examined with other countries.{2}'
-    n: '[FRUS 1961–63, XXV, doc. 367](https://history.state.gov/historicaldocuments/frus1961-63v25/d367), the Vice President''s account. [FRUS 1961–63, XXV, doc. 177](https://history.state.gov/historicaldocuments/frus1961-63v25/d177) (the President''s policy statement of July 24, with n.3). [FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the statement as a basis of American objectives). Statement by the President on Communication Satellite Policy, [1961 Pub. Papers 529–31](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=587) (July 24, 1961). [FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the attachment''s background; n.3 cites the statement). Names: Kennedy.'
+    n: '[FRUS 1961–63, XXV, doc. 367](https://history.state.gov/historicaldocuments/frus1961-63v25/d367), the Vice President''s account. [FRUS 1961–63, XXV, doc. 177](https://history.state.gov/historicaldocuments/frus1961-63v25/d177) (the President''s policy statement of July 24, with n.3). [FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the statement as a basis of American objectives). Statement by the President on Communication Satellite Policy, [1961 Pub. Papers 529–31](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=587) (July 24, 1961). [FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the attachment''s background; n.3 cites the statement). [[w.cq-weekly-report]], Aug. 25, 1961, 1488. [[w.cq-weekly-report]], Sept. 1, 1961, 1519. Names: Kennedy.'
     src:
       c: f888e417
       rows:
@@ -18221,12 +18209,6 @@ entries:
         - 'w.cq-weekly-report Aug. 25, 1961, 1488: 2'
         - 'w.cq-weekly-report Sept. 1, 1961, 1519: date'
     tags: [name:kennedy-john-f]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XXV, doc. 367](https://history.state.gov/historicaldocuments/frus1961-63v25/d367), the Vice President''s account. [FRUS 1961–63, XXV, doc. 177](https://history.state.gov/historicaldocuments/frus1961-63v25/d177) (the President''s policy statement of July 24, with n.3). [FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the statement as a basis of American objectives). Statement by the President on Communication Satellite Policy, [1961 Pub. Papers 529–31](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=587) (July 24, 1961). [FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the attachment''s background; n.3 cites the statement). Names: Kennedy.'
-        theirs: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the statement as a basis of American objectives). Statement by the President on Communication Satellite Policy, [1961 Pub. Papers 529–31](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=587) (July 24, 1961). [FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the attachment''s background; n.3 cites the statement). [[w.cq-weekly-report]], Aug. 25, 1961, 1488. [[w.cq-weekly-report]], Sept. 1, 1961, 1519. Names: Kennedy.'
-        base: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the statement as a basis of American objectives). Statement by the President on Communication Satellite Policy, [1961 Pub. Papers 529–31](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=587) (July 24, 1961). [FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417) (the attachment''s background; n.3 cites the statement). Names: Kennedy.'
-        from: git merge lists/cal/196107.yaml
   - id: cal.1961-07-24.africa
     when: July 24
     date: '1961-07-24'
@@ -19029,7 +19011,7 @@ entries:
     thread: berlin-and-vienna
     also: [defense, economy]
     c: 'Report to the nation on Berlin. $3.25 billion more for defense;{1} reserves to be called;{2} draft calls tripled;{3} fallout shelters.{4} No new taxes: a temporary increase, which Kennedy had favored, dropped after Heller and Samuelson argued it would choke the recovery.{5} No direct challenge to the Soviet zone.{6} The U.S. "cannot and will not permit the Communists to drive us out of Berlin"; six military steps.{7} Ready to discuss Berlin; he stresses what the Soviet challenge means for the Atlantic community.{8} Kennedy calls for 217,000 more men in uniform.{9}'
-    n: '[FRUS 1961–63, XIV, doc. 81](https://history.state.gov/historicaldocuments/frus1961-63v14/d81) (editorial note; 10 p.m.; the Public Papers, 533–40; Sorensen, 590–92, on the drafting). [FRUS 1961–63, V, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v05/d103) (editorial note). Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials); [[w.aapd-1961]], no. 239, 1024 n.4. The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38; [[w.hsca-final-report]], 26; [[w.akten-zur-auswartigen-politik]], no. 61, 311 n.103; [[w.cq-weekly-report]], July 28, 1961, 1303, 1319–1321; [[w.cq-weekly-report]], July 28, 1961, 1319–1321. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
+    n: '[FRUS 1961–63, XIV, doc. 81](https://history.state.gov/historicaldocuments/frus1961-63v14/d81) (editorial note; 10 p.m.; the Public Papers, 533–40; Sorensen, 590–92, on the drafting). [FRUS 1961–63, V, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v05/d103) (editorial note). Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials); [[w.aapd-1961]], no. 239, 1024 n.4. The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38; [[w.hsca-final-report]], 26; [[w.akten-zur-auswartigen-politik]], no. 61, 311 n.103; [[w.cq-weekly-report]], July 28, 1961, 1303, 1319–1321; [[w.cq-weekly-report]], July 28, 1961, 1319–1321; [[w.cq-weekly-report]], Sept. 22, 1961, 1608. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
     src:
       c: 31d8b3b0
       rows:
@@ -19055,82 +19037,9 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 61, 311 n.103: 1, 2, 3, 4, 5, 6'
         - 'w.cq-weekly-report July 28, 1961, 1303, 1319–1321: 1'
         - 'w.cq-weekly-report July 28, 1961, 1319–1321: 7'
+        - 'w.cq-weekly-report Sept. 22, 1961, 1608: date'
     tags: [name:kennedy-john-f, name:nitze-paul, name:acheson-dean-g, name:heller-walter-w, name:samuelson-paul-a, a:place:berlin]
     aliases: [cal.1961-07-25.economy]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XIV, doc. 81](https://history.state.gov/historicaldocuments/frus1961-63v14/d81) (editorial note; 10 p.m.; the Public Papers, 533–40; Sorensen, 590–92, on the drafting). [FRUS 1961–63, V, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v05/d103) (editorial note). Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials); [[w.aapd-1961]], no. 239, 1024 n.4. The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38; [[w.hsca-final-report]], 26; [[w.akten-zur-auswartigen-politik]], no. 61, 311 n.103; [[w.cq-weekly-report]], July 28, 1961, 1303, 1319–1321; [[w.cq-weekly-report]], July 28, 1961, 1319–1321. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
-        theirs: 'Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials). The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38; [[w.cq-weekly-report]], July 28, 1961, 1303, 1319–1321; [[w.cq-weekly-report]], July 28, 1961, 1319–1321; [[w.cq-weekly-report]], Sept. 22, 1961, 1608. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
-        base: 'Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials). The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38; [[w.cq-weekly-report]], July 28, 1961, 1303, 1319–1321; [[w.cq-weekly-report]], July 28, 1961, 1319–1321. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
-        from: git merge lists/cal/196107.yaml
-      - field: src
-        ours:
-          c: 31d8b3b0
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591: 1, 2, 3, 4, 5, 6'
-            - 'w.schlesinger-thousand-days-1965 391–92: 1, 2, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d77: 1, 2, 3, 4, 5, 6'
-            - 'w.stein-fiscal-revolution-in-america 391: 5'
-            - 'w.stein-fiscal-revolution-in-america 403: 5'
-            - 'w.fursenko-one-hell-of-a 137–38: 1, 2, 3'
-            - 'w.sorensen-kennedy 399–400, 591: 1, 5'
-            - 'w.sundquist-politics-and-policy 39: 5'
-            - 'w.fursenko-khrushchevs-cold-war 372, 376–77: 1, 2, 3, 4, 5, 6'
-            - 'w.sorensen-kennedy 590–92: 1, 2, 3'
-            - 'w.sorensen-kennedy 614: 4'
-            - 'w.poole-joint-chiefs-of-staff 66: 1'
-            - 'w.reeves-president-kennedy 199: 1'
-            - 'w.poole-joint-chiefs-of-staff 147: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d103: 7'
-            - 'w.akten-zur-auswartigen-politik no. 146, 692 n.6: ?'
-            - 'w.aapd-1961 no. 239, 1024 n.4: 1, 2, 3, 4, 5, 6'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d81: 8'
-            - 'w.hsca-final-report 26: 9'
-            - 'w.akten-zur-auswartigen-politik no. 61, 311 n.103: 1, 2, 3, 4, 5, 6'
-            - 'w.cq-weekly-report July 28, 1961, 1303, 1319–1321: 1'
-            - 'w.cq-weekly-report July 28, 1961, 1319–1321: 7'
-        theirs:
-          c: 3fc0e4af
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591: 1, 2, 3, 4, 5, 6'
-            - 'w.schlesinger-thousand-days-1965 391–92: 1, 2, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d77: 1, 2, 3, 4, 5, 6'
-            - 'w.stein-fiscal-revolution-in-america 391: 5'
-            - 'w.stein-fiscal-revolution-in-america 403: 5'
-            - 'w.fursenko-one-hell-of-a 137–38: 1, 2, 3'
-            - 'w.sorensen-kennedy 399–400, 591: 1, 5'
-            - 'w.sundquist-politics-and-policy 39: 5'
-            - 'w.fursenko-khrushchevs-cold-war 372, 376–77: 1, 2, 3, 4, 5, 6'
-            - 'w.sorensen-kennedy 590–92: 1, 2, 3'
-            - 'w.sorensen-kennedy 614: 4'
-            - 'w.poole-joint-chiefs-of-staff 66: 1'
-            - 'w.reeves-president-kennedy 199: 1'
-            - 'w.poole-joint-chiefs-of-staff 147: ?'
-            - 'w.akten-zur-auswartigen-politik no. 146, 692 n.6: ?'
-            - 'w.cq-weekly-report July 28, 1961, 1303, 1319–1321: 1'
-            - 'w.cq-weekly-report July 28, 1961, 1319–1321: 7'
-            - 'w.cq-weekly-report Sept. 22, 1961, 1608: date'
-        base:
-          c: 3fc0e4af
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591: 1, 2, 3, 4, 5, 6'
-            - 'w.schlesinger-thousand-days-1965 391–92: 1, 2, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d77: 1, 2, 3, 4, 5, 6'
-            - 'w.stein-fiscal-revolution-in-america 391: 5'
-            - 'w.stein-fiscal-revolution-in-america 403: 5'
-            - 'w.fursenko-one-hell-of-a 137–38: 1, 2, 3'
-            - 'w.sorensen-kennedy 399–400, 591: 1, 5'
-            - 'w.sundquist-politics-and-policy 39: 5'
-            - 'w.fursenko-khrushchevs-cold-war 372, 376–77: 1, 2, 3, 4, 5, 6'
-            - 'w.sorensen-kennedy 590–92: 1, 2, 3'
-            - 'w.sorensen-kennedy 614: 4'
-            - 'w.poole-joint-chiefs-of-staff 66: 1'
-            - 'w.reeves-president-kennedy 199: 1'
-            - 'w.poole-joint-chiefs-of-staff 147: ?'
-            - 'w.akten-zur-auswartigen-politik no. 146, 692 n.6: ?'
-            - 'w.cq-weekly-report July 28, 1961, 1303, 1319–1321: 1'
-            - 'w.cq-weekly-report July 28, 1961, 1319–1321: 7'
-        from: git merge lists/cal/196107.yaml
   - id: cal.1961-07-25.press-and-broadcasting
     when: July 25
     date: '1961-07-25'

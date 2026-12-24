@@ -186,7 +186,7 @@ def main(dry):
                 del new["conflict"]
             if not dry:
                 merge._replace(sec, e, store.normalize_entry(new))
-                secs[id(sec)] = sec
+                secs[sec.lst.key + sec.file] = sec
             print(f"settled: {eid}, {len(e['conflict']) - len(keep)} of {len(e['conflict'])}")
     for sec in secs.values():                                              # each section written once, when all is settled
         series.save_section(sec)
