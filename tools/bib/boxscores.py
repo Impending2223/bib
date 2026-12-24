@@ -51,7 +51,9 @@ STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a b
  5. On a narrow screen the table scrolls within itself, the bills' names staying in place.
  6. The President's requests (the owner, Dec. 23, 2026: "I do want to see all 183 line item requests."): first the
     totals, a row a subject (requests, approved, the percentage to a tenth), counted from the list, each subject a link
-    to its place in it; then the list, open, a row a request under its subject, the message that asked it beneath.
+    to its place in it; then the list, open, a row a request under its subject, the message that asked it beneath. A circle for
+    favorable action, a cross for unfavorable (the owner, Dec. 23, 2026: "circles 〇 and crosses rather than
+    checkmarks"), drawn as shapes: 〤, the mate of 〇 in Unicode, is brushed, and × is small beside it.
 """
 import os
 import re
@@ -79,6 +81,7 @@ STYLE_BLOCK = """<style id="bxstyle">
 .bl .bxp tbody tr.bxsub th{text-align:left;font-size:.84rem;font-weight:700;color:var(--ink);padding:1rem 0 .3rem}
 .bl .bxp tbody tr.bxund th{text-align:left;font-weight:600;color:var(--muted);padding:.5rem 0 .2rem}
 .bl .bxi{color:var(--muted)}
+.bl .bxm{width:.95em;height:.95em;vertical-align:-.12em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
 @media (max-width:600px){.bl .bxt td.bxb,.bl .bxt th:first-child{position:sticky;left:0;background:var(--bg);width:7.2rem;min-width:7.2rem;max-width:7.2rem}
 .bl .bxp td.bxa{width:1.5rem}.bl .bxp td.bxq{min-width:7.6rem}.bl .bxp td.bxa,.bl .bxp th+th,.bl .bxp tr+tr th{padding-left:.15rem;padding-right:.15rem}}
 </style>"""
@@ -138,7 +141,14 @@ def _chamber(steps, year):
     return f'<td class="bxs">{_step(a, year)}</td><td>{_step(b, year)}</td>'
 
 
-ACTS = {"y": ("✓", "favorable action"), "x": ("✗", "unfavorable action"), "h": ("H", "hearings held or under way"),
+def _mark(shape, name):
+    """A circle or a cross, drawn, so that no typeface restyles it (STYLE 6)."""
+    return (f'<svg class="bxm" viewBox="0 0 20 20" role="img" aria-label="{name}">{shape}</svg>')
+
+
+CIRCLE = _mark('<circle cx="10" cy="10" r="7.6"/>', "favorable action")
+CROSS = _mark('<path d="M4 4L16 16M16 4L4 16"/>', "unfavorable action")
+ACTS = {"y": (CIRCLE, "favorable action"), "x": (CROSS, "unfavorable action"), "h": ("H", "hearings held or under way"),
         "#": ("#", "inaction would be favorable"), ".": ("", "")}
 
 
@@ -183,7 +193,7 @@ def _requests(key, D):
     note = f'<p class="bln">{esc(smarten(D["note"].rstrip()))}</p>' if D.get("note") else ""
     return ('<div class="bl"><div class="blw"><table class="bxr"><thead><tr><th>Subject</th><th>Requests</th><th>Approved</th>'
             f'<th>Percent</th></tr></thead><tbody>{tops}</tbody></table></div>'
-            '<p class="bln">✓ favorable action; ✗ unfavorable; H hearings held or under way; # inaction would be favorable; '
+            f'<p class="bln">{CIRCLE} favorable action; {CROSS} unfavorable; H hearings held or under way; # inaction would be favorable; '
             '* asked before and denied.</p>'
             '<div class="blw"><table class="bxp"><thead><tr><th rowspan="2">Request</th><th colspan="2">House</th>'
             '<th colspan="2">Senate</th><th rowspan="2">Out­come</th><th rowspan="2">Pub. L.</th></tr>'
