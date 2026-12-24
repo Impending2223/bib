@@ -4792,3 +4792,38 @@ Items the book gives no year for, with the entry concerned in brackets.
 ### Sources to reach
 - Ray's habeas record, Ray v. Rose (MLK documents 010005, 010039, 010042), and the Ray v. Foreman depositions (030197, 010050, 080055), for Foreman's investigation and the contracts.
 - Huie, *He Slew the Dreamer*, 3d ed. (1970), for the pages the committee cites (45, 83-84, 91).
+
+## *HSCA Final Report*, pp. 331-374 (hscah-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscah-sonnet.md)
+### Events no read source dates
+
+- Jerry Ray gives McMillan bank records he had falsified (p. 357, ref. 196); no date.
+- Jerry Ray's letter on "J. B. Stoner for United States Senator" stationery (p. 359, ref. 210): Stoner's race and the letter's year.
+- Sutherland inquires into membership of the National States Rights Party (p. 365 n. 61); St. Louis civil rights groups protest the Order of the Veiled Prophet (p. 366 n. 62); no dates.
+- Edward Fields on Jerry Ray as a strong Wallace supporter (p. 369, ref. 279); the statement's date.
+
+### Sources to reach
+
+- The references for notes 37-290 of Section II.B, missing from this copy.
+- The Supplemental Studies on motive and the New Orleans trip, XIII HSCA-MLK hearings, 241, 265.
+
+## *HSCA Final Report*, pp. 407-450 (hscai-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscai-sonnet.md)
+### Events no read source dates
+
+- cal.1968-04-18.king-2 and the COINTELPRO entries: p. 440-41 quotes the Senate committee (Book III, pp. 9, 48) that techniques likely to harm a target were weighed at headquarters and that the FBI knew false labeling of a target as an informant risked his murder; neither is dated. Where to look: Book III.
+- cal.1963-12.king: p. 408 n.2 says advisers to the President and congressional leaders knew in a general way of COINTELPRO against the Communist Party and white hate groups; no date.
+
+### Sources to reach
+
+- John L. Ray to George McMillan, May 28 (or June 13), 1972 (MLK Document 290033), for cal.1972-06-13.king's date.
+- MLK exhibits F-421 to F-522 (HSCA-MLK hearings VI-VII), for the Globe-Democrat editorial and the FBI memoranda behind it.
+
+## *HSCA Final Report*, pp. 451-512 (hscaj-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscaj-sonnet.md)
+- Nosenko's six-figure settlement and stipend of about $35,000 a year: the year is on no page read (p. 510); waits for a Sonnet reader of the Agency's record.
+- The King file's being left open: no year on the pages read (pp. 481-482); waits for a Sonnet reader of the Justice record.
+- King v. United States, 292 F. Supp. 767 (D. Colo. 1968), and 250 F. Supp. 410: not read.
+- 114 Cong. Rec., June 6, 1968, remarks of Pollak on title III (p. 453 n.145): not read.
+
+## *The Politics of Rage*, pp. 7-132 (cartera-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cartera-sonnet.md)
+- Undated, so not units under C1: the Joseph Epps case, a Morehouse pre-med applicant turned away by way of his mother's psychiatric record (131, n.74, Clark, The Schoolhouse Door, 124-25); LeMaistre's private talks with businessmen before he spoke out (129); Anita Smith's later confrontation of Lurleen Wallace over the threatened divorce (483 n.144).
+- Books cited with no card in the series: Sikora, The Judge; Taylor, and Harper, Me 'n' George; Greenhaw, Watch Out for George Wallace; Sherrill, Gothic Politics in the Deep South; Garrow ed., Birmingham, Alabama, 1956-1963; Powledge, Free at Last; Grafton, Big Mules and Branchheads.
+- Archive items to seek: Burke Marshall Papers, Box 17 (memoranda of Nov. 30, 1962, Mar. 19 and May 21, 1963); Salinger's memorandum of May 18, 1963; the tape of Apr. 25, 1963; Muse's memorandum of July 13, 1961 and report of Feb. 6, 1964.
