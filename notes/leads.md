@@ -3954,3 +3954,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Names to settle
 - 沙佐诺 (Indonesian navy information chief), 小史密斯 (Inland Steel), 范海宁 (American Social Health Association), 宾逊 (*World-Telegram and Sun*), 韦佛 and 霍华德 (cancer research body), 泰罗 (London doctor), 根金斯, 董大成's own spelling: each entry carries a Check.
+
+## *Cankao xiaoxi*, Mar. 3-4, 1960 (patch `2026-12-23-ckxx-1960-03-03-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Foreign
+- Santiago, Feb. 29-Mar. 1 (`cal.1960-02-29.latin-america-trip-8`, `cal.1960-02-29.latin-america-trip-7`, `cal.1960-03-01.latin-america-trip-7`): the reception, banquet and cultural institute remarks are known only from dispatches; look in the Public Papers, 1960-61.
+- Mar. 3, 1 (`cal.1960-02-29.india-12` and following): the originals of *Le Monde*, *L'Aurore*, the *Gazette de Lausanne*, the *Birmingham Post* and the Indian papers are not held.
+- Names the pages give only in Chinese, each with a Check on its entry: 团结报, 亨利·彭纳泽, 阿布吉达里, 布兰肯海麦尔, 汉弗莱斯, 科琴斯, 萨雷, 佐林, 戴维·威尔斯, 奥迪斯, 衣越艾卡.
+- Mar. 4, 4 (`cal.1960-03-04.taiwan`): the *Mainichi* correspondent's article is called only recent on the page; the Japanese original would give its day.
