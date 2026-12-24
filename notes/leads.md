@@ -5942,3 +5942,14 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXIV, doc. 159 n.6 and Rostow's earlier memorandum on Thai border control (XXIV, doc. 163 n.1).
 - *Documents on Disarmament, 1961*, 292-302 (Dean at Geneva, Aug. 28): cal.1961-08-28.testing-2.
 - XX, doc. 97: telegram 253 is printed as to "Laos"; Lagos is read, to be checked against the file (cal.1961-08-17.congo-7).
+
+## FRUS documents of Aug. 22-25, 1961 (`notes/frus-reading/1961-08-7.tsv`; frus-1961-08-7-sonnet, merged Dec. 2026; notes/book-checks/frus-1961-08-7-sonnet.md)
+
+### Foreign
+- XXV, doc. 180: the Security Council meeting on membership expected about Aug. 28 is to be looked for (cal.1961-08-24.taiwan-5).
+- XXIII, doc. 183 has B. G. Dexter of the Australian Embassy; the FRUS name lists offer another Dexter.
+
+### National
+- Unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+- XII, doc. 320 names Barnes of the CIA with part of the line not declassified; left untagged (cal.1961-08-28.latin-america).
+- XXIV, doc. 167 puts the Southeast Asia Task Force of Aug. 23 in the evening, doc. 165 at 5:30 (cal.1961-08-23.laos-7, "Check").
