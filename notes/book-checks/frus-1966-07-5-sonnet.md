@@ -50,3 +50,21 @@ The list was made by going through each document and its footnotes against the l
 ## Check against the page (Dec. 23, 2026)
 
 After the import into the main tree, each of the 26 documents was printed again beside its lines and compared point by point. The patch was mended where a line missed substance, a qualifier or a reason, or told it wrongly; three long lines were split (`cal.1966-07-23.vietnam-diplomacy-8`, `cal.1966-07-24.vietnam-marigold-7`, `cal.1966-07-25.india-3`).
+
+## Merger's preparation (Dec. 23, 2026)
+
+Done in the patch: six long lines split (new parts `vietnam-diplomacy-9`, `china-5`, `foreign-aid-5`, `middle-east-iran-arms-11` of July 23, `middle-east-iran-arms-4` of July 26; the party test of `vietnam-saigon-3` moved into `-4`); `cal.1966-07-24.india` refiled as `cal.1966-07-24.south-asia`; keys `dang-van-sung`, `la-thanh-nghe` (on FRUS IV doc. 193, read by frus-1966-07-6), `khatami-mohammad`, `birgi-m-nuri`.
+
+Rows of `sources/people.yaml` to take out: `sung`, `nghe`, `khatemi`.
+
+To do once the earlier patches are in the tree (same unit, so words and a cite on the entry there, the `add` taken out, its ledger row dropped, links repointed):
+- `cal.1966-07-09.vietnam-marigold-3` into `cal.1966-07-09.vietnam-marigold` (07-1): D'Orlandi present, the channel's first meeting, FRUS IV doc. 189; Check: doc. 189 gives three questions, doc. 173 four points. Repoint the `follows` of `cal.1966-07-24.vietnam-marigold`.
+- `cal.1966-06-17.testing-5` into `cal.1966-06-17.testing` (06-4): the agency's suggestion of a presidential treaty proposal, no consensus, FRUS XI doc. 141. Repoint `follows` of `cal.1966-06-29.testing`.
+- `cal.1966-06-16.testing-2`: both comments told by `cal.1966-06-16.testing` and `cal.1966-06-17.testing-4` (06-4); cite doc. 141 n.3 on each. Repoint `follows` of `cal.1966-06-29.testing`.
+- DAC: `cal.1966-07-20.foreign-aid-4` and `cal.1966-07-21.foreign-aid`, `-2`, `-4` become `part_of: cal.1966-07-20.foreign-aid` (07-4), which tells the meeting.
+- `cal.1966-07-22.china-2` is the lunch of `cal.1966-07-22.law-of-the-sea` (07-4), another subject: both stand.
+
+For the mergers of later lists (their `add`s, same unit as one here):
+- 07-6: `vietnam-elections-2` of July 22 (slates approved; `vietnam-elections-3` here); `latin-america-panama` July 25 and `-`, `-2` July 26 (`-2` of July 25 and `-3` of July 26 here); `space` July 24 (FRUS XXXIV docs. 51, 52; `space-2` here).
+- 08-1: `indonesia-3` of July 25 (`indonesia` here); `testing` of July 25 (`india` July 25 here).
+- 08-3: `south-africa-2` of July 27 (`south-africa` here).

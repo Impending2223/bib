@@ -84,7 +84,7 @@ The page cross-references to earlier Weekly Reports are CQ citing itself and are
 ### Leads
 
 #### Sources to read
-- cal.1960-02-09.defense: the words of the Republican leaders after meeting Eisenhower on Feb. 9 (the *New York Times*, Feb. 10).
+- cal.1960-02-09.defense-6: the words of the Republican leaders after meeting Eisenhower on Feb. 9 (the *New York Times*, Feb. 10).
 - The state conventions of pp. 225 entered as planned: whether each met as announced (later Weekly Reports).
 
 #### Conflicts for the merger

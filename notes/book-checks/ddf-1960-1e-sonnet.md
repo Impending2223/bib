@@ -58,3 +58,9 @@ The list was made while reading each document with its notes: every dated act ou
 - The day of the Guinean money reform and of the Community states' protest on coffee (no. 146, 391; "a month ago", "a few days ago").
 - The book on Khrushchev's visit to France and its title (no. 148, 406 n.2).
 - `cal.1960-03-28.europe-and-the-alliance-france` and its sister ("no meeting of minds in the first conversation" on Germany): the French record has no Germany talk on Mar. 23, so the "first conversation" on Germany is Mar. 24's.
+
+## Lines checked against the printed page (S11), Sonnet reader, 2026-12-23
+
+76 entries citing these documents and the passages of nos. 109 and 122 were set beside pp. 341-344, 356-403 and 406-409 (text, notes included; images of 401, 402, 409). Patch `inbox/2026-12-23-ddf-1960-1eb-sonnet.yaml`: 52 entries mended (47 lines edited, 4 given words only, 1 given a Check), none added.
+
+Faults: substance left out (C9, the commonest); wrong actor or speaker (the French, not Zhukov, offered the draft text; Khrushchev's Ho Chi Minh remark and Morocco comparison garbled; "new protectors, as Morocco did"); plans and possibilities told as done (joint atomic study, exchange of instruments, the tanker order without its condition); qualifiers and wording changed (the Soviet economy "needs nothing from France"; "all vehicles" for Moch's proposal; the Aggressor quarrel at Reims; "strike" factories for control); the order of two exchanges (summit question, Algerian casualties); `cal.1960-03-24.berlin-and-vienna-9` cut to what its parent does not tell.

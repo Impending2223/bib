@@ -38,6 +38,6 @@ Told as one unit without each cell: the State shares of the three water-pollutio
 ### Leads
 
 - People: rows added to `sources/people.yaml`: theodore-m-schad, james-a-wechsler, h-j-porter, james-a-farley, irving-ferman, seymour-harris, louis-m-orr, george-b-fritz, birkett-l-williams, albert-m-greenfield, thomas-dixon, j-taylor-soop, o-r-lundborg, burkett-van-kirk, j-c-peacock, mitchell-j-cooper, robert-f-jones, w-o-reed, don-byrne, joe-t-dickerson, john-r-lewis, charles-e-potter, colonel-thompson, prince-h-preston, randall-s-harmon, cecil-steen, jack-gould, donald-r-keelan, gordon-j-dinerstein, h-f-dunkelberger-jr, paul-gerden, thomas-p-carney, o-garth-fitzhugh, tom-connally, john-b-medaris, douglas-macarthur, erwin-d-canham, crawford-h-greenewalt, learned-hand, harry-s-traynor, john-m-willems, homer-thornberry, ben-f-jensen.
-- Church's letter of Jan. 8 to Herter on a test ban (cal.1960-01-08.testing-2): not read; FRUS 1958-60, III, or the Church papers.
+- Church's letter of Jan. 8 to Herter on a test ban (cal.1960-01-08.testing-4): not read; FRUS 1958-60, III, or the Church papers.
 - Hennings's memorandum to Senate Rules on the law professors' views (cal.1960-02-19.voting-rights-7): the committee's hearings.
 - Blatnik's table of water-pollution grants: *Congressional Record*, Feb. 1960.

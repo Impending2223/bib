@@ -35,8 +35,8 @@ How made: each of the 83 headlines of the two issues and its text set against C1
 ## Leads (C32)
 
 ### Records not read
-- cal.1960-02-08.white-house-2: Eisenhower's remarks at the VFW building, Public Papers 1960-61.
-- cal.1960-02-08.defense-8, -3 and cal.1960-01-29.defense-3: the House Appropriations defense subcommittee hearings, fiscal 1961.
+- cal.1960-02-08.white-house: Eisenhower's remarks at the VFW building, Public Papers 1960-61.
+- cal.1960-02-08.defense-2, -3 and cal.1960-01-29.defense-3: the House Appropriations defense subcommittee hearings, fiscal 1961.
 - cal.1960-02-03.defense-7: the House Science and Astronautics hearing.
 - cal.1960-02-07.antisubversion: the Committee on Un-American Activities' annual report.
 

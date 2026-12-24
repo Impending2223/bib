@@ -47,4 +47,4 @@ Made from the pages as read and a search of each page's text for years before 19
 
 ### Leads
 
-- *Public Papers, 1960-61*: the export message and Eisenhower's other statements CQ reports at pp. 491-492 (cal.1960-03-17.trade-3 and its day) were not read in the volume; cite there.
+- *Public Papers, 1960-61*: the export message and Eisenhower's other statements CQ reports at pp. 491-492 (cal.1960-03-17.trade and its day) were not read in the volume; cite there.

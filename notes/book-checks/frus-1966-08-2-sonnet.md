@@ -50,3 +50,19 @@ Rows are in `inbox/witnesses/2026-12-23-frus-1966-08-2-sonnet.yaml`: 25 read (th
 - The Aug. 18, 1965, exchange of notes with Iran, not found by the FRUS editors (XXII, doc. 171 n.3).
 - Kuwait's telegram 79 of Aug. 2, 1966 (XXI, doc. 406 n.2), its contents not given.
 - The DCM's two talks with Andreas Papandreou, of which no record was found (XVI, doc. 236 n.3).
+
+## Merger's preparation (Dec. 23, 2026)
+
+Done in the patch: India and Pakistan taken out of `also:` under `south-asia`, `testing-npt` out under `testing`; the Harrison story filed under `pakistan` (`cal.1966-07-29.pakistan`); long lines split into parts (ids claimed in the ledger); the time of `cal.1966-08-13.vietnam` corrected to 00:24Z Aug. 14 (6:24 p.m. at the Ranch, standard time); `w-thomas-johnson` retagged to the FRUS key `johnson-tom`.
+
+Row of `sources/people.yaml` to take out: `w-thomas-johnson` (FRUS holds `johnson-tom`). The name-untagged warning on `cal.1966-08-13.vietnam` rests on that row.
+
+Gazetteer: if `aden` is in the tree when this merges (05-3 adds it, `in: uk`), take this patch's `place-key` for `aden` out; `nuqub` stays.
+
+To do once the earlier patches are in the tree:
+- `cal.1966-07-06.middle-east-yemen-4` (Faisal on exile before withdrawal) is the talk `cal.1966-07-06.middle-east-yemen-2` (07-1) tells: add-words there "State's retelling (Jidda 67): exile of the Hamid al-Din before the UAR had gone would reduce the royalist forces to a tribal rabble and give Nasser sole mastery", citing XXI, doc. 406; the `add` taken out, its ledger row dropped.
+- `cal.1966-08-03.middle-east-yemen-2` (al-Aini with a Department officer) may be the call in `cal.1966-08-03.middle-east-yemen-3` (08-1: Rusk receives al-Aini, 11:05 a.m.; XXI, doc. 405): neither text settles it, so `perhaps:`.
+
+For the mergers of later lists:
+- 08-3: `cal.1966-08-11.philippines` and `-2` (XXVI, doc. 336, Rostow's views at a White House meeting of Aug. 11) are likely the 3 p.m. meeting `cal.1966-08-11.philippines-5` tells as planned (doc. 334 n.1, which gives doc. 335 as its summary).
+- 08-4: `cal.1966-08-01.south-asia-2` (XXV, doc. 370 n.2, the joint memorandum) is the unit of `cal.1966-08-01.south-asia` here (XXV, doc. 365).

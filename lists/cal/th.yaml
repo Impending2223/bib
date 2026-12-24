@@ -16,6 +16,14 @@ entries:
     s: Angola
     c: 'Angola: the rising and the war there, the nationalist movements, and what other governments did about them.'
     parent: africa
+  - id: cal.thread.libya
+    s: Libya
+    c: 'Libya: the monarchy, its defense and dealings abroad.'
+    parent: africa
+  - id: cal.thread.morocco
+    s: Morocco
+    c: 'Morocco: the King, his governments and their opponents, and their dealings abroad.'
+    parent: africa
   - id: cal.thread.somalia
     s: Somalia
     c: 'Somalia: its government, its claims on its neighbors, its arms, and its dealings abroad.'
@@ -23,6 +31,10 @@ entries:
   - id: cal.thread.south-africa
     s: South Africa
     c: 'South Africa: the government, apartheid and its opponents, South West Africa, and their dealings abroad.'
+    parent: africa
+  - id: cal.thread.tunisia
+    s: Tunisia
+    c: 'Tunisia: Bourguiba and his government, Bizerte and the frontier, and their dealings abroad.'
     parent: africa
   - id: cal.thread.africa-rhodesia
     s: Rhodesia
@@ -54,16 +66,6 @@ entries:
   - id: cal.thread.antisubversion
     s: 'U.S.: Antisubversion'
     c: 'The committees, laws, oaths and prosecutions against subversion: the States'' committees and acts, the Subversive Activities Control Board, the Bureau''s lists. {{1960-06|Mississippi''s Sovereignty Commission and the Citizens'' Council.}} {{1961-05|The Burns committee''s report.}} {{1962-05..1962-10|King on the Bureau''s emergency list; its investigation of King and the SCLC.}} {{1963-05-21..1963-10|Alabama''s Commission to Preserve the Peace; Alabama''s Sovereignty Commission.}} {{1964-01|The Johns Committee''s report.}} {{1965-07-01..1965-11-17|The Johns Committee''s end; the Speaker Ban amended.}} {{1967-10-17..1967-12-21|Robert Kennedy against the Board; the Board kept, registration dropped; California''s disclaimer oath struck.}} {{1968-01-16..1968-10-01|*Schneider v. Smith*; the Ichord subcommittee on the Chicago convention.}}'
-  - id: cal.thread.lobbying
-    s: 'U.S.: Lobbying'
-    c: 'Lobbying: the registrations of lobbyists and what they are for, the spending reported, and the law on lobbyists and its enforcement.'
-    see_also:
-      - congress
-  - id: cal.thread.social-security
-    s: 'U.S.: Social Security'
-    c: 'Old-age, survivors and disability insurance: benefits, the tax and the trust funds. Public assistance is in the welfare thread.'
-    see_also:
-      - welfare
   - id: cal.thread.testing
     s: Arms control and testing
     c: Arms control and nuclear testing. {{1961-09-05..1961-10-30|American tests underground; the fifty megatons.}} {{1962-03-02..1962-12-19|Atmospheric tests resumed; Starfish Prime; Khrushchev's inspection offer.}} {{1963-05-06..1963-09-24|NSAM 239; American University; the hot line; Moscow; the treaty, the hearings, the Senate's consent.}} {{1964-01-21..1964-10-16|The Geneva proposals; the cut in fissionable material; China's test.}} {{1965-01-21..1965-06-28|The Gilpatric committee on proliferation; NSAM 335.}} {{1966-05-17|China's third test.}} {{1967-06-17..1967-08-24|China's hydrogen bomb; the nonproliferation drafts at Geneva.}} {{1968-04-26..1968-11-25|Boxcar; the nonproliferation treaty commended, signed, sent to the Senate; MIRV tested; the talks put off by Czechoslovakia; France's hydrogen bomb; the Senate's delay; Johnson to Nixon on the talks.}}
@@ -116,6 +118,14 @@ entries:
   - id: cal.thread.cambodia
     s: Cambodia
     c: 'Cambodia: Sihanouk, the government, its neutrality and its neighbors.'
+  - id: cal.thread.cameroon
+    s: Cameroon
+    c: 'Cameroon: its government, its independence and its dealings abroad.'
+    parent: africa
+  - id: cal.thread.madagascar
+    s: Madagascar
+    c: Madagascar's government, economy and dealings abroad.
+    parent: africa
   - id: cal.thread.canada
     s: Canada
     c: 'Canada: the federal government and the provinces.'
@@ -822,35 +832,31 @@ entries:
     s: Ghana
     c: 'Ghana: Nkrumah and the government, the Volta dam, and their dealings abroad.'
     parent: africa
-  - id: cal.thread.guinea
-    s: Guinea
-    c: 'Guinea: Sékou Touré and his government, and their dealings with France, the West and the Communist states.'
-    parent: africa
   - id: cal.thread.ivory-coast
     s: Ivory Coast
     c: 'Ivory Coast: Houphouët-Boigny and the government, and their dealings abroad.'
     parent: africa
   - id: cal.thread.congo-brazzaville
     s: Congo (Brazzaville)
-    c: 'Congo (Brazzaville): the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Congo (Brazzaville): Youlou''s government and those after it, its part in the affairs of the other Congo, and its ties with France, the Community and the Communist states.'
   - id: cal.thread.dahomey
     s: Dahomey
-    c: 'Dahomey: the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Dahomey: its governments, and its dealings with France and its neighbors.'
   - id: cal.thread.mali
     s: Mali
-    c: 'Mali: the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Mali: Keita''s government, its dealings with France, Algeria, the Soviet Union and China, and its neighbors.'
   - id: cal.thread.mauritania
     s: Mauritania
-    c: 'Mauritania: the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Mauritania: its government, Morocco''s claim to it, and its dealings with France and its neighbors.'
   - id: cal.thread.niger
     s: Niger
-    c: 'Niger: the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Niger: Diori''s government, and its dealings with France and its neighbors.'
   - id: cal.thread.senegal
     s: Senegal
-    c: 'Senegal: the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Senegal: Senghor''s and Dia''s governments, and its dealings with France, the Community and its neighbors.'
   - id: cal.thread.togo
     s: Togo
-    c: 'Togo: the government, and its dealings with France, its neighbors and the powers.'
+    c: 'Togo: its governments, and its dealings with France and its neighbors.'
   - id: cal.thread.kenya
     s: Kenya
     c: 'Kenya: Kenyatta and the government, and their dealings abroad.'
@@ -867,17 +873,9 @@ entries:
     s: Zambia
     c: 'Zambia: Kaunda and the government, and their dealings abroad.'
     parent: africa
-  - id: cal.thread.libya
-    s: Libya
-    c: 'Libya: the monarchy, its defense and dealings abroad.'
-    parent: africa
-  - id: cal.thread.morocco
-    s: Morocco
-    c: 'Morocco: the King, his governments and their opponents, and their dealings abroad.'
-    parent: africa
-  - id: cal.thread.tunisia
-    s: Tunisia
-    c: 'Tunisia: Bourguiba and his government, Bizerte and the frontier, and their dealings abroad.'
+  - id: cal.thread.guinea
+    s: Guinea
+    c: 'Guinea: Sékou Touré and his government, and their dealings with France, the West and the Communist states.'
     parent: africa
   - id: cal.thread.goldwater
     s: 'U.S.: Goldwater'
@@ -894,6 +892,9 @@ entries:
   - id: cal.thread.health
     s: 'U.S.: Health'
     c: 'Health policy other than Medicare: drugs, tobacco, mental health, the health professions, Medicaid, birth control and abortion. {{1966-03..1966-11|The health planning and allied health acts.}} {{1968-01..1968-10|Cohen to HEW.}}'
+  - id: cal.thread.lobbying
+    s: 'U.S.: Lobbying'
+    c: 'Lobbyists: their registrations, their spending and the law on them.'
   - id: cal.thread.hungary
     s: Hungary
     c: 'Hungary: the party, the government and the police, and their dealings abroad.'
@@ -904,11 +905,6 @@ entries:
     s: Indonesia
     c: 'Indonesia: Sukarno, the confrontation of Malaysia, the army. {{1964-01|Robert Kennedy''s mission on the confrontation, the cease-fire.}}'
     aliases: [cal.thread.india-and-china-indonesia]
-  - id: cal.thread.veterans
-    s: 'U.S.: Veterans'
-    c: 'Veterans: pensions, compensation, the G.I. bills, housing loans, hospitals and the Veterans Administration.'
-    see_also:
-      - defense
   - id: cal.thread.west-new-guinea
     s: West New Guinea
     c: 'The dispute over West New Guinea between the Netherlands and Indonesia: the proposals for a trusteeship, and the Dutch and Indonesian positions.'
@@ -1031,6 +1027,22 @@ entries:
     s: Chile
     c: 'Chile: the government, its development plans and its dealings with the United States.'
     parent: latin-america
+  - id: cal.thread.latin-america-colombia
+    s: Colombia
+    c: 'Colombia: the government, the violence in the countryside, its quarrels with its neighbors and its dealings with the United States.'
+    parent: latin-america
+  - id: cal.thread.latin-america-ecuador
+    s: Ecuador
+    c: 'Ecuador: the government and its dealings with the United States and the inter-American system.'
+    parent: latin-america
+  - id: cal.thread.latin-america-bolivia
+    s: Bolivia
+    c: 'Bolivia: the government, its mines, railways and oil, and American aid.'
+    parent: latin-america
+  - id: cal.thread.latin-america-brazil
+    s: Brazil
+    c: 'Brazil: its governments, parties and armed forces, and their dealings abroad.'
+    parent: latin-america
   - id: cal.thread.latin-america-costa-rica
     s: Costa Rica
     c: 'Costa Rica''s government and its dealings with the United States: loans, arms, the Embassy, and the Figueres opposition.'
@@ -1050,20 +1062,16 @@ entries:
     s: Haiti
     c: 'Haiti under Duvalier: the government, the exiles and U.S. contingency plans.'
     parent: latin-america
-  - id: cal.thread.latin-america-ecuador
-    s: Ecuador
-    c: 'Ecuador: the government and its dealings with the United States and the inter-American system.'
-    parent: latin-america
-  - id: cal.thread.latin-america-colombia
-    s: Colombia
-    c: 'Colombia: the government, the violence in the countryside, its quarrels with its neighbors and its dealings with the United States.'
-    parent: latin-america
   - id: cal.thread.latin-america-trip
     s: Eisenhower in South America
     parent: latin-america
   - id: cal.thread.latin-america-honduras
     s: Honduras
     c: 'Honduras: the government, its parties and army, and Cuba.'
+    parent: latin-america
+  - id: cal.thread.latin-america-nicaragua
+    s: Nicaragua
+    c: 'Nicaragua: the Somozas, their opponents and elections, and the United States there.'
     parent: latin-america
   - id: cal.thread.latin-america-el-salvador
     s: El Salvador
@@ -1091,14 +1099,6 @@ entries:
     s: Venezuela
     c: 'Venezuela: its government, its oil and its dealings with the United States.'
     parent: latin-america
-  - id: cal.thread.latin-america-bolivia
-    s: Bolivia
-    c: 'Bolivia: the government, its mines, railways and oil, and American aid.'
-    parent: latin-america
-  - id: cal.thread.latin-america-brazil
-    s: Brazil
-    c: 'Brazil: its governments, parties and armed forces, and their dealings abroad.'
-    parent: latin-america
   - id: cal.thread.law-of-the-sea
     s: Law of the sea
     c: 'The breadth of the territorial sea, fishing limits, the continental shelf and the seabed: the conferences at Geneva, the fishery disputes and seizures, the claims of 12 and 200 miles, the seabed at the UN. {{1960-03..1960-04|The second Geneva conference.}} {{1967-11..|Pardo at the UN; the seabed committee.}}'
@@ -1124,6 +1124,10 @@ entries:
     c: Iran and CENTO, the Arab East and Israel, the peninsula and the Gulf, the oil.
   - id: cal.thread.middle-east-dimona
     s: Dimona
+    parent: middle-east
+  - id: cal.thread.middle-east-gulf
+    s: The Gulf states
+    c: 'The lower Gulf: Bahrain, Qatar, the Trucial States, and Muscat and Oman, their rulers and governments, and Britain''s place there.'
     parent: middle-east
   - id: cal.thread.middle-east-iran-arms
     s: Iran's arms
@@ -1178,6 +1182,10 @@ entries:
   - id: cal.thread.jordan
     s: Jordan
     c: 'Jordan: King Hussein, his government and their dealings abroad.'
+    parent: middle-east
+  - id: cal.thread.lebanon
+    s: Lebanon
+    c: 'Lebanon: its government, its economy and its dealings abroad.'
     parent: middle-east
   - id: cal.thread.saudi-arabia
     s: Saudi Arabia
@@ -1345,6 +1353,9 @@ entries:
   - id: cal.thread.spain
     s: Spain
     c: 'Spain: Franco''s government.'
+  - id: cal.thread.sweden
+    s: Sweden
+    c: 'Sweden: its government and its dealings abroad.'
   - id: cal.thread.specials-old-place
     s: Special elections
     see: specials
@@ -1602,6 +1613,12 @@ entries:
   - id: cal.thread.welfare
     s: 'U.S.: Welfare'
     c: Public assistance and Social Security. {{1960-08-26..1960-08-29|Kerr–Mills.}} {{1961-02-02|Aid to children of the unemployed.}} {{1961-06-30|The Social Security Amendments of 1961.}} {{1962-11-06|Texas's ceiling on aid raised.}} {{1963-11-09|Texas's ceiling raised again.}} {{1965-03-23..1965-11-02|The Howard University address; Gallup on a guaranteed income; Texas joins the federal programs.}} {{1966-03-31..1966-04|New York's Medicaid law.}} {{1967-11-20|*Morris v. Williams*.}} {{1968-06-18|Gallup on a guaranteed income.}}
+  - id: cal.thread.social-security
+    s: 'U.S.: Social Security'
+    c: 'Social Security: old-age, survivors and disability insurance, its benefits and its taxes.'
+  - id: cal.thread.veterans
+    s: 'U.S.: Veterans'
+    c: 'Veterans: their pensions, benefits and hospitals, and their organizations.'
   - id: cal.thread.west-germany
     s: West Germany
     c: 'The West German government: the Chancellor, the Cabinet, the Bundestag and the parties.'
@@ -1612,6 +1629,9 @@ entries:
   - id: cal.thread.denmark
     s: Denmark
     c: 'Denmark: its governments, the alliance, its neighbors.'
+  - id: cal.thread.vatican
+    s: Vatican
+    c: The Pope and the Holy See as a government, and its dealings abroad.
   - id: cal.thread.white-house
     s: 'U.S.: White House restoration'
     c: The restoration of the White House's public rooms under Jacqueline Kennedy and its continuance under Lady Bird Johnson; the Fine Arts Committee, the White House Historical Association, the guidebook.

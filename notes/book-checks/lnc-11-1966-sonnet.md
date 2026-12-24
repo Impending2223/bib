@@ -48,3 +48,7 @@ adrien-dansette, albert-merglen, andre-bergeret, arthur-conte, bernard-ducamin, 
 ## Witnesses
 
 x.1966-11.clarac-telegram-on-kong-le-asylum (n.22): not read, open (not held).
+
+## The lines against the text (S11), lnc-11-1966b
+
+Made after the merge: the account heading the 1966 pages, every letter and note of July to December, the chronology and the editor's notes, printed again a stretch at a time beside the entries citing them. Compared: 132 entries. Mended: 31 (9 told wrongly: a dropped verb or qualifier, a plan or a word told as more or other than it was, a remark placed in the wrong part of a talk; 22 given substance the lines had not carried). Added: 1 (cal.1966.africa, the African presidents' visits in the account heading the pages). Patch inbox/2026-12-23-lnc-11-1966b-sonnet.yaml.

@@ -59,7 +59,7 @@ Made from a search of the text of the pages read for years before 1960, and from
 ### Checks
 
 - cal.1961-02.africa-algeria-morocco-2 (the Cairo meeting preparing Belgrade): the volume's note gives February; from memory, unchecked, the preparatory meeting was at Cairo in June 1961. Look in DDF 1961, II, nos. 98-99.
-- cal.1961-01.africa-3 (Dar es Salaam, Jan. 1961): the volume's list alone gives this conference; check place and month against a record of the All-African Peoples' conferences.
+- cal.1961-01.africa-4 (Dar es Salaam, Jan. 1961): the volume's list alone gives this conference; check place and month against a record of the All-African Peoples' conferences.
 
 ### Sources to reach
 

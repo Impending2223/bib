@@ -43,8 +43,8 @@ The list was made by going through each document paragraph by paragraph against 
 - XXIX, pt. 2, doc. 67 (Reischauer to Rusk): three pages not declassified.
 
 ### Threads
-- Colombia: cal.1966-04-30.latin-america and cal.1966-05-01.latin-america are filed under `latin-america-colombia` (merger).
+- Colombia: cal.1966-04-30.latin-america-colombia and cal.1966-05-01.latin-america-colombia are filed under `latin-america-colombia` (merger).
 
 ## Merger (Dec. 23, 2026)
 
-Tags moved to the keys FRUS holds: tell-wasfi, lleras-restrepo-carlos-a, valencia-guillermo-leon, rojas-pinilla-gustavo, wright-oliver, ahmed-ghulam, d-aguiar-peter-s, hase-karl-guenther-von. The register rows this run added for the first seven (wasfi-tell, carlos-lleras-restrepo, guillermo-leon-valencia, gustavo-rojas-pinilla, oliver-wright, ghulam-ahmed, peter-daguiar) are to be dropped; `von-hase`, an older row, is still tagged in 1963.
+Tags moved to the keys FRUS holds: tell-wasfi, lleras-restrepo-carlos-a, valencia-guillermo-leon, rojas-pinilla-gustavo, wright-oliver, ahmed-ghulam, d-aguiar-peter-s, hase-karl-guenther-von. Register rows: those no entry tags are dropped (ghulam-ahmed; others already gone); `von-hase`'s two tags moved to hase-karl-guenther-von and the row dropped. `gustavo-rojas-pinilla` is kept: an entry of Oct. 1961 tags it.

@@ -1,0 +1,1112 @@
+patch: discours-4-1965-sonnet
+by: discours-4-1965 (Sonnet reader), 2026-12-23
+ops:
+- edit:
+    id: cal.1965-07-01.europe-and-the-alliance
+    base: 39af8d0d
+    kind: correct
+    set:
+      n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 1, 1965. Names: de
+        Gaulle, Douglas-Home. Check: the place.'
+    settles:
+    - 'Check: which Klaus.'
+- edit:
+    id: cal.1965-12-17.elections-1965
+    base: 4a1e61ed
+    kind: correct
+    set:
+      n: '[[w.gaulle-lettres-notes-et-carnets-2]], the editor''s note to the draft plan of Dec. 9, 1965.
+        The order: after [[cal.1965-12-09.elections-1965]], the editor: the draft of Dec. 9 is the address
+        delivered Dec. 17. Names: de Gaulle. Check: the place.'
+    settles:
+    - 'Check: that and when it was given; the chronology gives broadcasts of Dec. 11 and interviews of
+      Dec. 13 to 15.'
+- add:
+    entry:
+      id: cal.1965-01-01.france
+      when: Jan. 1
+      date: '1965-01-01'
+      thread: france
+      c: 'Parodi, vice-president of the Council of State, gives the constituted bodies'' New Year wishes.
+        De Gaulle: in 1964 Government and Parliament prescribed a very considerable work of national renovation,
+        the country freed of hopeless ventures abroad; now apply the decrees and laws; 1965 must bring
+        what was begun to flower and set the rest to work; the administrative, judicial, financial, diplomatic,
+        university, military, economic, social and moral bodies to show competence, order, initiative
+        and devotion.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 323–24. Names: de Gaulle, Parodi.'
+      tags:
+      - name:de-gaulle-charles
+      - name:alexandre-parodi
+- add:
+    entry:
+      id: cal.1965-01-01.france-2
+      when: Jan. 1
+      date: '1965-01-01'
+      thread: france
+      also:
+      - united-nations
+      follows:
+      - cal.1965-01-01.france
+      c: 'Msgr. Bertoli, apostolic nuncio, gives the diplomatic corps''s New Year wishes. De Gaulle: France
+        wishes its relations with every state to be the best; peace never more necessary, the means of
+        destruction being all but unlimited, and above all to new states, which must run their own affairs
+        apart from outside interests and ideologies; human solidarity the only way, as Paul VI teaches;
+        respects to the pope, wishes to the ambassadors'' sovereigns and heads of state.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 324–25. The order: after [[cal.1965-01-01.france]], the
+        order the volume prints them. Names: de Gaulle, Bertoli, Paul VI.'
+      tags:
+      - name:de-gaulle-charles
+      - name:paolo-bertoli
+      - name:paul-vi
+- add:
+    entry:
+      id: cal.1965-02-04.economy
+      when: Feb. 4
+      date: '1965-02-04'
+      place: paris
+      thread: france
+      also:
+      - economy
+      - jobs-and-wages
+      part_of: cal.1965-02-04.europe-and-the-alliance-france
+      c: 'Press conference, on incomes policy: the state must guide the economy, neither laissez-faire
+        nor communism; the Plan sets objectives; national income to be divided among consumption, investment,
+        public spending, equipment, debts and aid, never beyond what is earned; every category (profits,
+        wages, farm incomes, services, social benefits) to advance with the whole, stability having ended
+        inflation; Government and Parliament decide, after consulting the Plan Commissions, the Economic
+        and Social Council and the regional commissions.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 326–30. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-02-04.economy-gold
+      when: Feb. 4
+      date: '1965-02-04'
+      place: paris
+      thread: economy-gold
+      also:
+      - france
+      - european-community
+      part_of: cal.1965-02-04.europe-and-the-alliance-france
+      follows:
+      - cal.1965-02-04.economy
+      c: 'Press conference, on money: the gold exchange standard, begun at Genoa in 1922, no longer fits;
+        the Six''s gold equals the American; America runs into debt for nothing, paying with dollars it
+        alone issues, its yearly deficit sending capital abroad and taking over firms in some countries.
+        Exchange to rest on gold, each monetary zone balancing its payments in metal; the change to be
+        worked out in the IMF and the Committee of Ten, the Six framing a system of their own. France
+        ready to take an active part.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 330–34. The order: after [[cal.1965-02-04.economy]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-02-04.united-nations
+      when: Feb. 4
+      date: '1965-02-04'
+      place: paris
+      thread: united-nations
+      also:
+      - france
+      - congo
+      part_of: cal.1965-02-04.europe-and-the-alliance-france
+      follows:
+      - cal.1965-02-04.economy-gold
+      c: 'Press conference, on the United Nations'' crisis: the Charter gave the right to act to the Security
+        Council alone; under Korea, Suez, Hungary and Soviet vetoes the Assembly took the power to use
+        force in 1950, the then Secretary-General was led to set himself up as a higher authority, and
+        the organization meddled in the Congo at great cost, as a great power wished. France will not
+        pay. Return to the Charter: Washington, Moscow, London, Peking and Paris to agree, best at Geneva;
+        France ready.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 334–37. The order: after [[cal.1965-02-04.economy-gold]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-02-04.europe-and-the-alliance-2
+      when: Feb. 4
+      date: '1965-02-04'
+      place: paris
+      thread: europe-and-the-alliance
+      also:
+      - france
+      - west-germany
+      - soviet-union
+      part_of: cal.1965-02-04.europe-and-the-alliance-france
+      follows:
+      - cal.1965-02-04.united-nations
+      c: 'Press conference, on Germany: the European problem above all. France''s three questions: that
+        Germany be a sure factor of progress and peace; on that condition, reunification; by what way.
+        Neither camp''s ideology or force will settle it, only the European peoples, who would examine,
+        settle and guarantee it: Russia to leave totalitarian constraint, its satellites to play their
+        part, Germany to accept frontiers and arms agreed with all its neighbors, the Six to organize
+        politically and in defense; Europe from the Atlantic to the Urals.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 338–42. The order: after [[cal.1965-02-04.united-nations]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add-words:
+    id: cal.1965-02-04.europe-and-the-alliance-france
+    after: end
+    words: He calls North Africa's relations with France very favorable and the Middle East's promising;
+      he was satisfied by his meeting in London with Wilson, whom he hopes to receive in Paris, and says
+      a tunnel would bring England much nearer.
+    item: '[[w.gaulle-discours-et-messages-vol]], 342–43'
+- names:
+    id: cal.1965-02-04.europe-and-the-alliance-france
+    add:
+    - Wilson
+    tags:
+    - name:wilson-harold
+- cite:
+    id: cal.1965-01-30.europe-and-the-alliance
+    item: '[[w.gaulle-discours-et-messages-vol]], 342 n.1'
+- add-words:
+    id: cal.1965-01-19.west-germany
+    after: end
+    words: 'De Gaulle, Feb. 4: the talks set up a contact marked by friendly trust, and the German problem
+      was considered.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 338'
+- cite:
+    id: cal.1964-03-20.france-2
+    item: '[[w.gaulle-discours-et-messages-vol]], 330 n.1'
+- add:
+    entry:
+      id: cal.1965-12.economy-gold
+      when: Dec., late
+      date: 1965-12
+      thread: economy-gold
+      also:
+      - france
+      c: France's gold share of its reserves raised since 1964, the dollar's share, once 27.5 percent,
+        brought down to 15 percent by the end of 1965.
+      n: '[[w.gaulle-discours-et-messages-vol]], 330 n.3.'
+      at: after 1965-12-20
+- add:
+    entry:
+      id: cal.1964-09.economy-gold
+      when: Sept.
+      date: 1964-09
+      place: tokyo
+      thread: economy-gold
+      also:
+      - france
+      c: Tokyo, the annual meeting of the International Monetary Fund. Giscard d'Estaing, France's finance
+        minister, sets out France's monetary views; Treasury Secretary Dillon sharply criticizes them
+        at a press conference.
+      n: '[[w.gaulle-discours-et-messages-vol]], 333 n.2. Names: Giscard d''Estaing, Dillon.'
+      tags:
+      - name:giscard-destaing-valery
+      - name:dillon-c-douglas
+- add:
+    entry:
+      id: cal.1964-12.united-nations
+      when: Dec., late
+      date: 1964-12
+      thread: united-nations
+      also:
+      - france
+      c: 'United Nations: to avoid a clash over the United States'' idea of taking the Soviet Union''s
+        vote for unpaid peacekeeping costs (Cyprus, the Congo; France too refuses them), a compromise:
+        the General Assembly holds no votes.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 334 n.1.'
+      at: after 1964-12-20
+- add:
+    entry:
+      id: cal.1965-08.united-nations
+      when: Aug.
+      date: 1965-08
+      thread: united-nations
+      c: The United States drops its demand that the Soviet Union lose its vote in the General Assembly;
+        the United Nations' deficit is later covered by voluntary contributions.
+      n: '[[w.gaulle-discours-et-messages-vol]], 334 n.1.'
+- add:
+    entry:
+      id: cal.1965-11.united-nations
+      when: Nov.
+      date: 1965-11
+      thread: united-nations
+      also:
+      - france
+      c: 'United Nations: France has a committee of experts set up to reorganize the organization''s finances.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 334 n.1.'
+- add-words:
+    id: cal.1965-02-15.defense
+    after: end
+    words: 'At the Naval School, Feb. 15: the navy is for war, to strike any enemy from the sea with the
+      most powerful weapons, without reserve; nuclear arms put it, for the first time in French history,
+      in the front rank of the country''s war power. At Saint-Cyr, Feb. 16: the nuclear weapon, a new
+      revolution after the motor, lets a country armed as it should be strike any state from its own soil;
+      officers to adapt themselves and their men to it.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 343–47'
+- add:
+    entry:
+      id: cal.1965-03-23.soviet-union
+      when: Mar. 23
+      date: '1965-03-23'
+      place: paris
+      thread: soviet-union
+      also:
+      - france
+      follows:
+      - cal.1965-03-22.soviet-union
+      c: 'De Gaulle''s toast at an Élysée reception for Soviet Ambassador Vinogradov, leaving after twelve
+        years in Paris: regret; the two governments now share a growing area of understanding and cooperation,
+        and one conviction of the need for coexistence and peace; the technical accord on television Vinogradov
+        has just signed crowns the mission.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 348–49. The order: after [[cal.1965-03-22.soviet-union]],
+        the toast speaks of the accord just signed ([[w.gaulle-discours-et-messages-vol]], 349). Names:
+        de Gaulle, Vinogradov.'
+      tags:
+      - name:de-gaulle-charles
+      - name:vinogradov-sergei-aleksandrovich
+- add-words:
+    id: cal.1965-03-22.soviet-union
+    after: end
+    words: 'A Franco-Soviet communiqué: Moscow and Paris will propose a single color-television system
+      for Europe on the SECAM process at the international conference about to open at Vienna; an industrial
+      accord between the Compagnie française de télévision and Soviet bodies follows.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 349 n.1, 357 n.4'
+- add-words:
+    id: cal.1965-04-02.britain
+    after: end
+    words: 'De Gaulle''s toast, Apr. 2: glad to have Wilson and Foreign Secretary Stewart, whose talks
+      on all world questions go in frankness and cordiality; history shows the harm of the two countries''
+      estrangement.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 349–50'
+- names:
+    id: cal.1965-04-02.britain
+    add:
+    - Stewart
+    tags:
+    - name:stewart-michael-n-f
+- add-words:
+    id: cal.1965-04-05.europe-and-the-alliance
+    after: end
+    words: 'De Gaulle welcomes the king and queen at Orly, Apr. 5: Denmark, friend and often ally. His
+      toast that evening: no conflict ever between them; reason seems to be rising in Europe, and Denmark,
+      placed at a crucial point of danger or contact, has its part in a rapprochement of East and West,
+      perhaps one day a union.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 350–54'
+- names:
+    id: cal.1965-04-05.europe-and-the-alliance
+    add:
+    - de Gaulle
+    tags:
+    - name:de-gaulle-charles
+- add-words:
+    id: cal.1965-04-27.france
+    after: end
+    words: France, he says, has chosen independence against those who would have bound it to Moscow or
+      merged it in an Atlantic system and an integrated Europe; no hegemony or intervention, no ban on
+      any state's relations (an allusion, the volume says, to American efforts to stop states recognizing
+      Communist China); its own nuclear deterrent; its industry under French direction; dollars changed
+      into gold; Mont Blanc, the Moselle, Concorde and color television with partners; disapproval of
+      the war spreading in Asia, favor for Latin American liberation, aid to new African states, ties
+      with China; a balance other than two hegemonies since Yalta.
+    item: '[[w.gaulle-discours-et-messages-vol]], 354–58'
+- add-words:
+    id: cal.1965-05-05.middle-east-2
+    after: end
+    words: 'De Gaulle welcomes Hélou at Orly, May 5: Lebanon, free and independent in a region in ferment.
+      At the Élysée that day he toasts Hélou and the government head, Oueini: no state has done as much
+      for Lebanon''s independence; he recalls Lebanon''s support in the last war and offers closer cooperation
+      and concert in the crises that modern imperialisms bring.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 358–61'
+- names:
+    id: cal.1965-05-05.middle-east-2
+    add:
+    - de Gaulle
+    - Oueini
+    tags:
+    - name:de-gaulle-charles
+    - name:oueini-hussein
+- add-words:
+    id: cal.1965-06-01.south-asia
+    after: end
+    words: 'De Gaulle welcomes the king and queen at Orly, June 1: a proud, brave and friendly people.
+      His toast: ties begun by culture, with Alfred Foucher''s archaeologists, now call for closer cooperation;
+      Afghanistan may wish France''s help in its economic and social transformation, which France can
+      give; no grievance divides them.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 361–63'
+- names:
+    id: cal.1965-06-01.south-asia
+    add:
+    - de Gaulle
+    - Foucher
+    - Homaira
+    tags:
+    - name:de-gaulle-charles
+    - name:alfred-foucher
+    - name:queen-homaira
+- add-words:
+    id: cal.1965-07-01.europe-and-the-alliance
+    after: end
+    words: 'Klaus is Austria''s chancellor, J. Klaus, with Foreign Minister Kreisky and State Secretary
+      Bobleter; de Gaulle''s toast: each country''s independence is essential to Europe and each must
+      help the other defend or regain it; the talks served progress, balance and peace; greetings to President
+      Jonas.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 364–65'
+- names:
+    id: cal.1965-07-01.europe-and-the-alliance
+    add:
+    - Klaus
+    - Kreisky
+    - Bobleter
+    - Jonas
+    tags:
+    - name:josef-klaus
+    - name:kreisky-bruno
+    - name:carl-bobleter
+    - name:franz-jonas
+- add-words:
+    id: cal.1965-07-07.latin-america
+    after: end
+    words: 'De Gaulle welcomes Frei at Orly, July 7, and toasts him at the Élysée: France was the first
+      European state to recognize Chile, 134 years ago; after his own visit last autumn the two will cooperate
+      regularly and in an organized way; Latin America''s rise is essential to balance and peace; Chile,
+      under Frei, is achieving an exemplary national success.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 366–69'
+- names:
+    id: cal.1965-07-07.latin-america
+    add:
+    - de Gaulle
+    tags:
+    - name:de-gaulle-charles
+- add-words:
+    id: cal.1965-07-16.italy
+    after: end
+    words: 'At Courmayeur, de Gaulle: the tunnel, the world''s longest road tunnel, six years'' work and
+      eighteen workers dead, built by an Italian and a French company with both governments'' help; a
+      technical, economic and political event, binding the two peoples twenty years after the fighting
+      in the Alps; Moselle canal, a Channel tunnel to come and a Rhine-Rhône-Danube link show Europe''s
+      peace; an understanding of the whole of Europe may make it a chief element of development.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 370–72'
+- add:
+    entry:
+      id: cal.1965-07.elections-1965
+      when: 1965, summer
+      date: '1965'
+      thread: elections-1965
+      also:
+      - france
+      c: Tixier-Vignancour, candidate for President since 1964, tours French beaches in a propaganda campaign.
+      n: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote). Names: Tixier-Vignancour.'
+      tags:
+      - name:jean-louis-tixier-vignancour
+      at: before 1965-06-21
+- add-words:
+    id: cal.1965-09-09.european-community
+    after: end
+    words: 'Asked whether he will stand on Dec. 5, he answers that they will know within two months. On
+      India and Pakistan: the conflict deplorable; the Secretary-General, on the spot, may bring a cease-fire,
+      a provisional solution only. His answers, each told apart, cover the economy and the Fifth Plan,
+      the Common Market, independence and NATO, cooperation abroad, Southeast Asia and the institutions.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 373'
+- add:
+    entry:
+      id: cal.1965-09-09.economy-3
+      when: Sept. 9
+      date: '1965-09-09'
+      place: paris
+      thread: france
+      also:
+      - economy
+      part_of: cal.1965-09-09.european-community
+      c: 'Press conference, on the economy: the Fifth Plan (1966–70) prepared more thoroughly than ever;
+        France, choosing open competition with precautions, to make its productive apparatus competitive
+        by a vast investment: research, communications, technical and vocational training, motorways and
+        telephones first; savings, not consumption, to be encouraged, enterprises concentrated; three
+        High Committees of a very few members to be set up when the Plan begins.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 374–76. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-09-09.european-community-2
+      when: Sept. 9
+      date: '1965-09-09'
+      place: paris
+      thread: european-community
+      also:
+      - france
+      - farm
+      part_of: cal.1965-09-09.european-community
+      follows:
+      - cal.1965-09-09.economy-3
+      c: 'Press conference, on the Common Market crisis: at Brussels June 30 the partners balked on the
+        farm financing regulation they had pledged; the Commission had sought a budget of its own of up
+        to 20 billion new francs; majority voting from Jan. 1 and irremovable commissioners would override
+        French sovereignty. France will join talks and may resume the negotiation once agriculture truly
+        enters and supranational claims end; it opposes a federation, offering cooperating states toward
+        a confederation.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 377–81. The order: after [[cal.1965-09-09.economy-3]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-09-09.europe-and-the-alliance
+      when: Sept. 9
+      date: '1965-09-09'
+      place: paris
+      thread: europe-and-the-alliance
+      also:
+      - france
+      - economy-gold
+      - united-nations
+      part_of: cal.1965-09-09.european-community
+      follows:
+      - cal.1965-09-09.european-community-2
+      c: 'Press conference, on independence: the Atlantic alliance kept while Europe''s defense needs
+        it, but NATO''s "integration", which puts France''s fate in foreign hands, to end for France by
+        1969 at the latest; the Six united without losing free will; no currency privileged over gold;
+        no armed U.N. action France disapproves to bind it. Those who would submit France to Moscow or
+        merge it in an "Atlantic" federation are wrong; France is a people rising.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 382–84. The order: after [[cal.1965-09-09.european-community-2]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-09-09.france-2
+      when: Sept. 9
+      date: '1965-09-09'
+      place: paris
+      thread: france
+      also:
+      - europe-and-the-alliance
+      - foreign-aid
+      - africa
+      part_of: cal.1965-09-09.european-community
+      follows:
+      - cal.1965-09-09.europe-and-the-alliance
+      c: 'Press conference, on cooperation: France, free of its colonial holds, champions it, with accords
+        with African states, Ruanda, Congo-Léopoldville, Cambodia and Laos, the latest Algeria''s oil;
+        with Latin America, Mexico and Chile joining; with the East from Istanbul to Addis Ababa and Cairo
+        to Kabul; the German treaty still largely virtual; ties with the East, Russia above all, and Romania''s
+        Maurer visit; Poland''s Cyrankiewicz awaited; Europe from the Atlantic to the Urals to settle
+        its problems, Germany first.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 384–86. The order: after [[cal.1965-09-09.europe-and-the-alliance]],
+        the order of the questions as the volume prints them. Names: de Gaulle, Maurer, Cyrankiewicz.'
+      tags:
+      - name:de-gaulle-charles
+      - name:maurer-ion-gheorghe
+      - name:cyrankiewicz-jozef
+- add:
+    entry:
+      id: cal.1965-09-09.vietnam-diplomacy
+      when: Sept. 9
+      date: '1965-09-09'
+      place: paris
+      thread: vietnam-diplomacy
+      also:
+      - france
+      - united-nations
+      - china
+      part_of: cal.1965-09-09.european-community
+      follows:
+      - cal.1965-09-09.france-2
+      c: 'Press conference, on Asia: the fighting will end only by relations, negotiation and a modus
+        vivendi among China, France, America, Russia and Britain, after all foreign intervention ends
+        and the zone is neutralized under control; not the way things go, so talk of French mediation
+        is moonshine. The same five, founders of the United Nations and atomic powers, could make it the
+        frame for developing the earth, though no chance now; France would help.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 386–87. The order: after [[cal.1965-09-09.france-2]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-09-09.france-3
+      when: Sept. 9
+      date: '1965-09-09'
+      place: paris
+      thread: france
+      also:
+      - elections-1965
+      part_of: cal.1965-09-09.european-community
+      follows:
+      - cal.1965-09-09.vietnam-diplomacy
+      c: 'Press conference, on the institutions: the President, chosen by the whole people, keystone of
+        the regime, the parties'' system gone; "personal power" means he takes the decisions that fall
+        to him, after consulting widely (302 Councils of Ministers, 420 restricted councils, about 600
+        hours with foreign leaders), and has used four referendums, one dissolution and Article 16; he
+        has broadcast 30 addresses, held 12 press conferences and seen at least 15 million French. Within
+        three months the country will say whether the new regime goes on.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 388–92. The order: after [[cal.1965-09-09.vietnam-diplomacy]],
+        the order of the questions as the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add-words:
+    id: cal.1965-09-09.france
+    after: end
+    words: His candidacy has the support of the Communist, Socialist, Radical and Unified Socialist parties
+      and of the Convention of Republican Institutions, of which he is president.
+    item: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote)'
+- cite:
+    id: cal.1965-06-30.european-community
+    item: '[[w.gaulle-discours-et-messages-vol]], 377 n.1'
+- check:
+    id: cal.1965-06-30.european-community
+    text: 'Check: the volume''s note dates the Commission''s political initiatives June 1965 ([[w.gaulle-discours-et-messages-vol]],
+      378 n.1); the line gives Mar. 31.'
+- cite:
+    id: cal.1962-04-17.european-community
+    item: '[[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2'
+- cite:
+    id: cal.1965-07-29.africa-algeria-morocco
+    item: '[[w.gaulle-discours-et-messages-vol]], 385 n.1'
+- cite:
+    id: cal.1964-07-27.comecon
+    item: '[[w.gaulle-discours-et-messages-vol]], 386 n.1'
+- cite:
+    id: cal.1964-11-11.middle-east
+    item: '[[w.gaulle-discours-et-messages-vol]], 385'
+- add:
+    entry:
+      id: cal.1965-09-06.india-and-china-kashmir
+      when: Sept. 6
+      date: '1965-09-06'
+      thread: india-and-china-kashmir
+      also:
+      - france
+      - united-nations
+      c: France joins a Security Council vote asking the Secretary-General to go to India and Pakistan
+        to try to end the war.
+      n: '[[w.gaulle-discours-et-messages-vol]], 373 n.1.'
+- cite:
+    id: cal.1965-09-22.india-and-china-kashmir-3
+    item: '[[w.gaulle-discours-et-messages-vol]], 373 n.1'
+- add-words:
+    id: cal.1965-09.france
+    after: end
+    words: 'De Gaulle''s toast, Sept. 11: whatever the difference of systems, France and Poland see each
+      other as they are; France ready to develop their cooperation now and later, for Europe and world
+      peace.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 393–94'
+- names:
+    id: cal.1965-09.france
+    add:
+    - de Gaulle
+    tags:
+    - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-10-02.france-2
+      when: Oct. 2
+      date: '1965-10-02'
+      place: paris
+      thread: jobs-and-wages
+      also:
+      - france
+      c: 'Porte de Versailles: de Gaulle opens the 9th National Labor Exhibition, answering its president,
+        Paul Minot. In an age of mass, assembly-line production, work well made by one person, as Péguy
+        put it, compensates; honor to France''s best craftsmen.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 394–95. Names: de Gaulle, Minot.'
+      tags:
+      - name:de-gaulle-charles
+      - name:paul-minot
+- add-words:
+    id: cal.1965-10-12.middle-east
+    after: end
+    words: 'His toast: Tappouni, of the Council of Presidents of the Ecumenical Council now closing, heads
+      a community that keeps its own character while joined to Rome; a great friend of France, whose advice
+      de Gaulle had in the last war; the Syrian and Lebanese ambassadors present.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 395–96'
+- add-words:
+    id: cal.1965-10-16.middle-east
+    after: end
+    words: 'His toast: the first official visit to France by a leading Egyptian statesman in thirty-eight
+      years, after gravely harmful changes in the two countries'' relations; he praises the United Arab
+      Republic''s independence, development and Nasser, and wants cultural, economic, technical and scientific
+      exchanges.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 397–99'
+- names:
+    id: cal.1965-10-16.middle-east
+    add:
+    - Nasser
+    tags:
+    - name:nasser-gamal-abdel
+- add-words:
+    id: cal.1965-10-21.middle-east
+    after: end
+    words: 'His toast, with the Cardinal-Archbishop of Paris present: the Melkite community, kept through
+      the worst ordeals, sometimes under French protection; Maximos IV''s happy influence in the Ecumenical
+      Council.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 399–400'
+- add-words:
+    id: cal.1965-11-04.france
+    after: end
+    words: 'He says he must be ready to go on: a massive "yes" would assure the new Republic''s future;
+      otherwise it would collapse at once into a worse confusion than before; the election on Dec. 5,
+      the first under the 1962 law, will ratify or undo its work abroad.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 401–03'
+- add-words:
+    id: cal.1965-10-19.france
+    after: end
+    words: He is president of the MRP until that day; he gets its support, that of the National Center
+      of Independents and Peasants and of the Democrats' Liaison Committee.
+    item: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote)'
+- cite:
+    id: cal.1965-04-25.france
+    item: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote)'
+- cite:
+    id: cal.1965-06-25.france
+    item: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote)'
+- cite:
+    id: cal.1964-04-20.france
+    item: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote)'
+- cite:
+    id: cal.1963-12-18.france
+    item: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote)'
+- add:
+    entry:
+      id: cal.1965-11-19.elections-1965
+      when: Nov. 19
+      date: '1965-11-19'
+      thread: elections-1965
+      also:
+      - france
+      c: The official campaign for the first ballot opens; Marcel Barbu joins the candidates at the last
+        moment.
+      n: '[[w.gaulle-discours-et-messages-vol]], 403 (headnote). Names: Barbu. Check: the day Barbu became
+        a candidate.'
+      tags:
+      - name:marcel-barbu
+- add-words:
+    id: cal.1965-11-30.elections-1965
+    after: end
+    words: He is the man of the whole nation, asking confidence; five oppositions offer five candidates
+      whose voices are the old parties', agreeing only that he go; he claims liberation, social security,
+      stability, decolonization, planned growth and work for peace, above all in Asia, where an absurd
+      war rages; the new Republic wants a President who is a real head, a subordination to no ally, nuclear
+      arms, a fair Common Market. The other candidates use all two hours a week; he speaks only twice.
+    item: '[[w.gaulle-discours-et-messages-vol]], 403–06'
+- add-words:
+    id: cal.1965-12-03.elections-1965
+    after: end
+    words: 'The vote engages the country''s fate, surely for good. Five problems are settled: institutions,
+      decolonization, peace, inflation and independence; next, the Fifth Plan, law of social progress;
+      abroad, the Six''s economic union, later widened, and rapprochement with the East.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 406–08'
+- cite:
+    id: cal.1965-12.france-3
+    item: '[[w.gaulle-discours-et-messages-vol]], 407 n.1'
+- check:
+    id: cal.1965-12.france-3
+    text: 'Check: the volume''s note has the Fifth Plan approved in November by a law the Senate opposed,
+      adopted by the National Assembly with its constitutional last word ([[w.gaulle-discours-et-messages-vol]],
+      407 n.1).'
+- add-words:
+    id: cal.1965-12-05.france
+    after: end
+    words: De Gaulle 10,821,521 votes (44.64 percent), Mitterrand 7,694,005 (31.72), Lecanuet 3,777,120
+      (15.57), Tixier-Vignancour 1,260,208 (5.19), Marcilhacy 415,017 (1.71), Barbu 279,885 (1.15). No
+      absolute majority; the runoff Dec. 19 between the first two.
+    item: '[[w.gaulle-discours-et-messages-vol]], 409 (headnote)'
+- names:
+    id: cal.1965-12-05.france
+    add:
+    - Mitterrand
+    - Lecanuet
+    - Tixier-Vignancour
+    - Marcilhacy
+    - Barbu
+    tags:
+    - name:mitterrand-francois
+    - name:lecanuet-jean
+    - name:jean-louis-tixier-vignancour
+    - name:pierre-marcilhacy
+    - name:marcel-barbu
+- add-words:
+    id: cal.1965-12-11.elections-1965
+    after: end
+    words: Against the parties' "muddy flood of demagogy" he sets progress (output up 4.9 percent a year
+      since 1958, to grow 5 percent; real living standards 3.7 percent a year, 4 to 1970), independence,
+      subordinated neither to America nor to Russia, and peace, France fighting no war and offering to
+      help settle that in Asia.
+    item: '[[w.gaulle-discours-et-messages-vol]], 409–12'
+- add-words:
+    id: cal.1965-12-13.elections-1965
+    after: end
+    words: 'De Gaulle uses the whole airtime, as the other candidate does, in three interviews: Dec. 13
+      on France and the French, the economy and daily life; Dec. 14 on France and the world; Dec. 15 on
+      the Republic and the institutions.'
+    item: '[[w.gaulle-discours-et-messages-vol]], 412 (headnote)'
+- add:
+    entry:
+      id: cal.1965-12-13.france
+      when: Dec. 13
+      date: '1965-12-13'
+      thread: france
+      also:
+      - economy
+      part_of: cal.1965-12-13.elections-1965
+      c: First Droit interview. France, a certain idea, needs its French in national solidarity to play
+        its part; prosperity is his chief care and all important economic and social work since the Liberation
+        his government's. Living standards up 3.7 percent a year for seven years, to 4 under the Fifth
+        Plan, doubled by 1976; prices up 2.5 percent a year against 10 before 1958, to rise no more than
+        1.5 percent next year.
+      n: '[[w.gaulle-discours-et-messages-vol]], 412–16. Names: de Gaulle, Droit.'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add:
+    entry:
+      id: cal.1965-12-13.farm
+      when: Dec. 13
+      date: '1965-12-13'
+      thread: farm
+      also:
+      - france
+      part_of: cal.1965-12-13.elections-1965
+      follows:
+      - cal.1965-12-13.france
+      c: 'First Droit interview, on the peasants'' discontent: rural French fallen from two-thirds at
+        the century''s start to 20 percent; industrialization moves people off the land; state market
+        support up from 500 million to 2 billion new francs, farm social spending from 1.4 to 7 billion;
+        the Common Market must open; the Plan sets farm incomes to rise most in five years; more agricultural
+        teachers in 1965 than pupils in 1957.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 416–19. The order: after [[cal.1965-12-13.france]], the
+        order of the interview as the volume prints it. Names: de Gaulle, Droit.'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add:
+    entry:
+      id: cal.1965-12-13.france-2
+      when: Dec. 13
+      date: '1965-12-13'
+      thread: france
+      also:
+      - school-aid
+      - cities-and-housing
+      - transportation
+      part_of: cal.1965-12-13.elections-1965
+      follows:
+      - cal.1965-12-13.farm
+      c: 'First Droit interview: education''s share of spending up from 9 to 17 percent since 1958; 210,000
+        telephones added in 1965 against 114,000 in 1957; 522 km of motorway against 77 on his return,
+        1,800 more planned; 2,400,000 dwellings built since his return, 1,370,000 in the seven years before,
+        now 400,000 a year, to 500,000 in one to three years; public research up from 2 to 6 percent of
+        the budget.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 419–21. The order: after [[cal.1965-12-13.farm]], the
+        order of the interview as the volume prints it. Names: de Gaulle, Droit.'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add:
+    entry:
+      id: cal.1965-12-14.european-community
+      when: Dec. 14
+      date: '1965-12-14'
+      thread: european-community
+      also:
+      - france
+      - farm
+      c: 'Second Droit interview, on the Common Market: necessary among neighbors, Britain and Spain perhaps
+        one day; the Treaty of Rome precise on industry, vague on agriculture, which France must have
+        in; France had the partners admit it (January 1963, by his account); on June 30 the financing
+        regulation failed; France ready to resume, to conclude, and without political conditions.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 422–25. Names: de Gaulle, Droit. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1965-12-14.europe-and-the-alliance-2
+      when: Dec. 14
+      date: '1965-12-14'
+      thread: europe-and-the-alliance
+      also:
+      - france
+      - european-community
+      follows:
+      - cal.1965-12-14.european-community
+      c: 'Second Droit interview, on Europe: he wants the West European states organized; no use hopping
+        about crying "Europe!"; he never said "Europe of homelands", but cooperation of states; the Six''s
+        defense solidarity can and must be organized; joint action harder, German ambitions and British
+        entanglements not being France''s; after the Common Market, take up the 1961 proposal of political
+        cooperation, England likely to join, a confederation perhaps later.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 425–28. The order: after [[cal.1965-12-14.european-community]],
+        the order of the interview as the volume prints it. Names: de Gaulle, Droit. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add:
+    entry:
+      id: cal.1965-12-14.defense
+      when: Dec. 14
+      date: '1965-12-14'
+      thread: defense
+      also:
+      - france
+      - europe-and-the-alliance
+      follows:
+      - cal.1965-12-14.europe-and-the-alliance-2
+      c: 'Second Droit interview: he is not anti-American for not always going with the Americans, as
+        in Asia; in war France would be America''s best ally. The army cost 30 percent of the budget when
+        he came, a modern atomic one now 21, with military service nearly halved; a conventional army
+        would cost far more and deter less.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 428–30. The order: after [[cal.1965-12-14.europe-and-the-alliance-2]],
+        the order of the interview as the volume prints it. Names: de Gaulle, Droit. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add:
+    entry:
+      id: cal.1965-12-14.france
+      when: Dec. 14
+      date: '1965-12-14'
+      thread: france
+      also:
+      - foreign-aid
+      - europe-and-the-alliance
+      follows:
+      - cal.1965-12-14.defense
+      c: 'Second Droit interview: aid to developing countries, about 2 billion new francs, keeps cultural,
+        political and trade ties and is a good investment. The world changing (China, Russia, America
+        turned interventionist, a Germany whose ambitions are unknown), France is friend and ally of America
+        while a threat from the East remains, ties with the East, China, Latin America, Africa, India
+        and Japan, and is alone in touch with everyone.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 430–32. The order: after [[cal.1965-12-14.defense]],
+        the order of the interview as the volume prints it. Names: de Gaulle, Droit. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add:
+    entry:
+      id: cal.1965-12-15.elections-1965
+      when: Dec. 15
+      date: '1965-12-15'
+      thread: elections-1965
+      also:
+      - france
+      c: 'Third Droit interview: if the parties retake the state through the election, the Constitution
+        of 1958 is nothing; Mitterrand is candidate of the left and also of the right, of the parties,
+        all agreed that de Gaulle go; France is neither left nor right; the parties, from before 1914
+        to the Popular Front, led to disaster in 1940, then 23 crises after 1945.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 432–37. Names: de Gaulle, Droit, Mitterrand. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+      - name:mitterrand-francois
+- add:
+    entry:
+      id: cal.1965-12-15.france
+      when: Dec. 15
+      date: '1965-12-15'
+      thread: france
+      follows:
+      - cal.1965-12-15.elections-1965
+      c: 'Third Droit interview: Droit reports that Mitterrand said, the other day, that de Gaulle, elected
+        on the 19th, would tighten the screws on liberties. De Gaulle: "personal power" is bad faith,
+        with a government and a parliament; he restored liberties in 1944 and press freedom on June 1,
+        1958; nearly all the press is against him and he does not stop it. Droit quotes a quip: no dictator
+        was ever seen in a runoff.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 437–38. The order: after [[cal.1965-12-15.elections-1965]],
+        the order of the interview as the volume prints it. Names: de Gaulle, Droit, Mitterrand. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+      - name:mitterrand-francois
+- add:
+    entry:
+      id: cal.1965-12-15.elections-1965-2
+      when: Dec. 15
+      date: '1965-12-15'
+      thread: elections-1965
+      also:
+      - france
+      follows:
+      - cal.1965-12-15.france
+      c: 'Third Droit interview, on "me or chaos": he said neither; if France rejects him, the parties''
+        return would be a great misfortune; his succession is not open unless the people open it; a successor
+        who belongs to no one but France could carry the Republic on; to the young: keep clear of the
+        parties'' intrigues.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 438–40. The order: after [[cal.1965-12-15.france]], the
+        order of the interview as the volume prints it. Names: de Gaulle, Droit. See [[cal.1965-12-13.elections-1965]].'
+      tags:
+      - name:de-gaulle-charles
+      - name:michel-droit
+- add-words:
+    id: cal.1965-12-17.elections-1965
+    after: end
+    words: The choice between the old regime of the parties, whose candidate has no standing but through
+      them, and the new Republic, which has given stability, peace, sound money and growth; the two rival
+      powers would turn the old confusion into their theater; he is ready to take on the office again.
+    item: '[[w.gaulle-discours-et-messages-vol]], 441–43'
+- add-words:
+    id: cal.1965-12-19.france
+    after: end
+    words: The volume gives 13,085,407 votes (55.2 percent) to 10,623,247 for Mitterrand.
+    item: '[[w.gaulle-discours-et-messages-vol]], 443 (headnote)'
+- names:
+    id: cal.1965-12-19.france
+    add:
+    - Mitterrand
+    tags:
+    - name:mitterrand-francois
+- check:
+    id: cal.1965-12-19.france
+    text: 'Check: the share: 54.49 percent here, 55.2 percent in the volume''s headnote ([[w.gaulle-discours-et-messages-vol]],
+      443).'
+- add:
+    entry:
+      id: cal.1965-12-06.elections-1965
+      when: Dec. 6
+      date: '1965-12-06'
+      thread: elections-1965
+      also:
+      - france
+      c: The day after the first ballot Tixier-Vignancour, candidate of the far right, calls on his voters
+        to vote for Mitterrand in the runoff.
+      n: '[[w.gaulle-discours-et-messages-vol]], 436 n.2. Names: Tixier-Vignancour, Mitterrand.'
+      tags:
+      - name:jean-louis-tixier-vignancour
+      - name:mitterrand-francois
+- add:
+    entry:
+      id: cal.1965-12-08.elections-1965
+      when: Dec. 8
+      date: '1965-12-08'
+      thread: elections-1965
+      also:
+      - france
+      c: Lecanuet asks his voters to vote "for a united Europe".
+      n: '[[w.gaulle-discours-et-messages-vol]], 436 n.2. Names: Lecanuet.'
+      tags:
+      - name:lecanuet-jean
+- add:
+    entry:
+      id: cal.1965-12-15.elections-1965-3
+      when: Dec. 15
+      date: '1965-12-15'
+      thread: elections-1965
+      also:
+      - france
+      follows:
+      - cal.1965-12-08.elections-1965
+      c: Lecanuet asks his voters not to vote for de Gaulle, without saying clearly whether to vote for
+        Mitterrand or cast a blank ballot.
+      n: '[[w.gaulle-discours-et-messages-vol]], 436 n.2. The order: after [[cal.1965-12-08.elections-1965]],
+        the note''s dates. Names: Lecanuet, de Gaulle, Mitterrand.'
+      tags:
+      - name:lecanuet-jean
+      - name:de-gaulle-charles
+      - name:mitterrand-francois
+- add:
+    entry:
+      id: cal.1965-12.elections-1965-2
+      when: Dec.
+      date: 1965-12
+      thread: elections-1965
+      also:
+      - france
+      c: Marcilhacy, at Mitterrand's request, agrees to chair a commission to watch over the regularity
+        of the vote, in effect backing him.
+      n: '[[w.gaulle-discours-et-messages-vol]], 436 n.2. Names: Marcilhacy, Mitterrand. Check: the day.'
+      tags:
+      - name:pierre-marcilhacy
+      - name:mitterrand-francois
+- add:
+    entry:
+      id: cal.1965-12-31.france
+      when: Dec. 31
+      date: '1965-12-31'
+      place: paris
+      thread: france
+      also:
+      - vietnam-diplomacy
+      - economy
+      c: 'De Gaulle''s New Year broadcast: 1966 to be a year of serenity, confidence and ardor. No war
+        engages France, four of the five world powers being involved; in 1965 the Diamant rocket, first
+        satellites, French color television ranked first, 410,000 dwellings, 210,000 telephones, 176 km
+        of motorway, some 500 new plants; living standards to rise 4 percent; resume the Common Market
+        on fair terms, expand ties with the East and with China.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 443–45. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1965-12-31.defense
+      when: Dec. 31
+      date: '1965-12-31'
+      thread: defense
+      also:
+      - france
+      follows:
+      - cal.1965-12-31.france
+      c: 'De Gaulle''s New Year wishes to the armed forces: 1966 will see them grow materially and morally;
+        their mission to watch over the country''s security and prepare its defense.'
+      n: '[[w.gaulle-discours-et-messages-vol]], 446. The order: after [[cal.1965-12-31.france]], the
+        order the volume prints them. Names: de Gaulle.'
+      tags:
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1964-12.britain
+      when: Dec.
+      date: 1964-12
+      thread: britain
+      also:
+      - france
+      - transportation
+      c: Britain's new Labour government seems to want to reopen the Concorde agreement of Nov. 29, 1962;
+        the French government does not lend itself to giving up the project.
+      n: '[[w.gaulle-discours-et-messages-vol]], 357 n.3.'
+- add:
+    entry:
+      id: cal.1965-01-20.britain
+      when: Jan. 20
+      date: '1965-01-20'
+      thread: britain
+      also:
+      - france
+      - transportation
+      follows:
+      - cal.1964-12.britain
+      c: The Labour government makes known its agreement to go on with the Concorde.
+      n: '[[w.gaulle-discours-et-messages-vol]], 357 n.3. The order: after [[cal.1964-12.britain]], the
+        note''s order.'
+- cite:
+    id: cal.1962-11-29.britain
+    item: '[[w.gaulle-discours-et-messages-vol]], 357 n.3'
+- add:
+    entry:
+      id: cal.1965-03.latin-america-chile
+      when: Mar.
+      date: 1965-03
+      thread: latin-america-chile
+      c: Chile's congressional elections a success for the Christian Democratic party of President Frei.
+      n: '[[w.gaulle-discours-et-messages-vol]], 369 n.1. Names: Frei. Check: the day; the volume''s note
+        gives Mar. 11.'
+      tags:
+      - name:frei-montalva-eduardo
+- cite:
+    id: cal.1964-10-16.china-leadership-8
+    item: '[[w.gaulle-discours-et-messages-vol]], 387 n.1'
+- cite:
+    id: cal.1965-05-14.china-bomb
+    item: '[[w.gaulle-discours-et-messages-vol]], 387 n.1'
+- cite:
+    id: cal.1965-11-11.europe-and-the-alliance
+    item: '[[w.gaulle-discours-et-messages-vol]], 427 n.1'
+- cite:
+    id: cal.1960-08-05.france
+    item: '[[w.gaulle-discours-et-messages-vol]], 418 n.1'
+- cite:
+    id: cal.1962-08-08.france
+    item: '[[w.gaulle-discours-et-messages-vol]], 418 n.2'
+- cite:
+    id: cal.1965-07-12.european-community
+    item: '[[w.gaulle-discours-et-messages-vol]], 422 n.1'
+- check:
+    id: cal.1965-02-07.vietnam
+    text: 'Check: the volume''s note has the United States bombing North Vietnam since Feb. 6 ([[w.gaulle-discours-et-messages-vol]],
+      356 n.2).'

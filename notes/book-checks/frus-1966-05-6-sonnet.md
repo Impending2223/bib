@@ -49,3 +49,8 @@ Drafting, clearance, distribution and transmission lines, and archive descriptio
 - Settled from the FRUS persons lists: the Chargé at Léopoldville, Robert O. Blake; Williams (deputy director) and Morris (director), Office of Bolivian-Chilean Affairs; the acting Chairman, Gen. Harold K. Johnson.
 - Haiku differs on the devaluation (surcharges with 120); the text gives them with the lesser rate, 80.
 - Its passed-over row and leads stand; the May 21 message of its leads is the letter the calendar has at May 20 (FRUS XIII, doc. 168).
+- At the merge no id was taken in the tree and no add told a tree entry's unit. Sixteen possible duplicates flagged, each a distinct unit, kept.
+- Five long entries split, the new parts `cal.1966-05-30.middle-east-4` and `-5`, `cal.1966-05-31.defense-abm-2`, `cal.1966-05-31.latin-america-bolivia-3`, `cal.1966-05-30.vietnam-pacification-4`.
+- XXXIV, doc. 147 (the Haiku reader's "May 30") is Rusk's memorandum of May 21, in the calendar at `cal.1966-05-21.israel-2`.
+- The order of May 26 to 31 reviewed: no link added; the clock times and the links the two patches carry give what the sources show.
+- Press: no dated item of routine coverage in the 22 documents.
