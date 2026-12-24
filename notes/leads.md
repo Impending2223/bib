@@ -5764,3 +5764,10 @@ Each awaits a source that gives its time; the book gives none.
 - P. 139 n. 239: in another city, where hotel-room coverage of King was wanted, the FBI gave newsmen "lead" information; no city, year or act.
 - P. 144 (cal.1964-11-10.king-2): the foreign leader King might meet is unnamed; perhaps cal.1964-11.king-2 (the British).
 - P. 145: whether the information on King's book was ever used; the files do not show.
+## S. Rep. 94-755, Book III, the COINTELPRO chapter, pp. 1-77 (churchca-sonnet and churchcb-sonnet, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/churchca-sonnet.md, churchcb-sonnet.md)
+- The day and memorandum for the information given a newsman on the SANE march (p. 17), the clippings sent to Jewish members and supporters (p. 34) and the Crime Records Division's lists (p. 35): entered with loose dates.
+- Which Attorneys General, Presidential advisers and Appropriations members were told of the Communist Party and White Hate programs, and when (p. 11).
+- The words on the "liberal press": p. 7 n. 22 gives DeLoach to Mohr, Aug. 29, 1964; p. 25 n. 107 headquarters to Chicago, Aug. 28, 1968.
+- The twelve-actions letter is dated July 6 (p. 26); *The COINTELPRO Papers* have July 5 (cal.1968-07-05.intelligence).
+- Undated, wait for the documents: the American Legion's and VFW's printing of Bureau pamphlets on SDS and the DuBois Clubs (p. 49); letters to parents on communes and roommates, an actress's pregnancy sent to a gossip columnist, a law partner's affair (p. 51 n. 213); anonymous letters on an activist professor to a state investigating committee's chairman (p. 60).
+- Dates not known: Hoover's oral briefings of Attorneys General and Presidents (p. 69); the three-man White Hate "COINTELPRO unit" (p. 62 n. 252).

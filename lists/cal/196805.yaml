@@ -1928,8 +1928,12 @@ entries:
     place: washington
     thread: intelligence
     also: [students, war-opposition]
-    c: C. D. Brennan to W. C. Sullivan recommends a counterintelligence program to expose, disrupt and "neutralize the New Left and the Key Activists," who "urge revolution in America" and the "defeat of the United States in Vietnam" and attack the Director and Bureau; all offices to report possible operations by June 1, each then every 90 days, every action approved at headquarters.
-    n: 'C. D. Brennan to W. C. Sullivan, May 9, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 177–178. Made public: *Intelligence Activities and the Rights of Americans*, Book III (1976), which quotes it at length, as [[w.churchill-cointelpro-papers]], 373 n.74, says. Names: Charles D. Brennan, Sullivan. Check: the place.'
+    c: C. D. Brennan to W. C. Sullivan recommends a counterintelligence program to expose, disrupt and "neutralize the New Left and the Key Activists," who "urge revolution in America" and the "defeat of the United States in Vietnam" and attack the Director and Bureau; all offices to report possible operations by June 1, each then every 90 days, every action approved at headquarters.{1} The activists "continually and falsely allege police brutality" and use unlawful acts, and seek to drive the Bureau off the campuses; the Columbia disturbance helps prompt the program.{2}
+    n: 'C. D. Brennan to W. C. Sullivan, May 9, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 177–178. [[w.sen-church-final-report-book-iii]], 23-24. Made public: *Intelligence Activities and the Rights of Americans*, Book III (1976), which quotes it at length, as [[w.churchill-cointelpro-papers]], 373 n.74, says. Names: Charles D. Brennan, Sullivan. Check: the place.'
+    src:
+      c: fd7a9fff
+      rows:
+        - 'w.sen-church-final-report-book-iii 23-24: 1, 2'
     tags: [name:charles-d-brennan, name:sullivan-william-c, city:washington]
   - id: cal.1968-05-10.vietnam-operations
     when: May 10
@@ -2171,8 +2175,22 @@ entries:
     date: '1968-05-10'
     thread: intelligence
     also: [students, war-opposition]
-    c: Hoover instructs all offices to send a detailed analysis of possible action against New Left organizations and Key Activists in their territory, with specific proposals and facts.
-    n: '[[w.churchill-cointelpro-papers]], 180, as the Bureau''s June 10 letter to Newark recites it. Names: Hoover.'
+    follows:
+      - cal.1968-05-09.intelligence
+    c: Hoover instructs all offices to send a detailed analysis of possible action against New Left organizations and Key Activists in their territory, with specific proposals and facts.{1} The program is to "expose, disrupt, and otherwise neutralize" the New Left, its leaders and Key Activists, "the moving forces"; "anarchist activities of a few can paralyze institutions of learning, induction centers, cripple traffic, and tie the arms of law enforcement officials."{2}
+    n: '[[w.churchill-cointelpro-papers]], 180, as the Bureau''s June 10 letter to Newark recites it; [[w.sen-church-final-report-book-iii]], 23, 25; [[w.sen-church-final-report-book-iii]], 23. Check: the Church Committee''s report (bk. III, 23, 25) does not date the originating letter it quotes; it is taken here as this one by its request for suggestions. The order: after [[cal.1968-05-09.intelligence]], [[w.sen-church-final-report-book-iii]], 23-24 (the memorandum "recommending the program"). Names: Hoover.'
+    src:
+      c: 536f00d3
+      rows:
+        - 'w.churchill-cointelpro-papers 180, as the Bureau''s June 10 letter to Newark recites it: 1'
+        - 'w.sen-church-final-report-book-iii 23, 25: 1'
+        - 'w.sen-church-final-report-book-iii 23: 2'
+    gloss:
+      title: Commentary
+      text:
+        - The New Left program's supervisor (1975) recalled public, government and press pressure to blunt the campus protests, and called it his impression that some government leaders, in the hysteria, looked to the Bureau ([[w.sen-church-final-report-book-iii]], 23).
+        - 'The Church Committee (1976): no Bureau witness it deposed thought the New Left program generally effective, in part for its imprecise targeting ([[w.sen-church-final-report-book-iii]], 27).'
+        - 'The New Left supervisor (1975): nonviolent antiwar groups were targeted as lending aid and comfort to violent ones, which could use their respectability; professors, whether violent or merely protesting, for doing the same ([[w.sen-church-final-report-book-iii]], 26 n.111).'
     tags: [name:hoover-j-edgar]
   - id: cal.1968-05-11.elections-1968-state-conventions
     when: May 11
@@ -4990,6 +5008,15 @@ entries:
     c: Czechoslovakia. Kosygin meets Dubček and Černík at Karlovy Vary May 23; Svoboda receives him May 24.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 341 n.69 (the editors). Names: Kosygin, Dubček, Černík, Svoboda.'
     tags: [polity:ussr, polity:cs, name:kosygin-aleksei, name:dubcek-alexander, name:cernik, name:svoboda-ludvik]
+  - id: cal.1968-05-23.intelligence
+    when: May 23
+    date: '1968-05-23'
+    place: washington
+    thread: intelligence
+    also: [students, war-opposition]
+    c: 'Headquarters directs all participating offices to gather three kinds of information on the New Left: on police brutality, to counter charges after clashes of students and police; on immorality, "scurrilous and depraved" habits and living conditions; on administrators taking a firm stand, and on faculty members giving aid and encouragement. "Every avenue of possible embarrassment must be vigorously and enthusiastically explored."'
+    n: 'FBI Headquarters to all SACs, May 23, 1968, as in [[w.sen-church-final-report-book-iii]], 24 and n.102. Made public: the Church Committee''s final report, bk. III, Apr. 1976. See [[cal.1968-05-09.intelligence]]. Check: the place.'
+    tags: [city:washington]
   - id: cal.1968-05-24.elections-1968
     when: May 24
     date: '1968-05-24'
@@ -7562,7 +7589,7 @@ entries:
     thread: intelligence
     also: [war-opposition]
     c: 'The FBI''s Counterintelligence Program against the New Left: to "expose, disrupt, and otherwise neutralize" it and its allies.{1} The Bureau counts 290 separate actions between the start in mid-1968 and the end in April 1971, some 40 percent to keep activists from speaking, teaching, writing or publishing.{2}'
-    n: '[[w.debenedetti-american-ordeal]], 225; [[w.churchill-cointelpro-papers]], 229; [[w.churchill-cointelpro-papers]], 176, 373 n.74 (the May 9 memorandum); [[w.churchill-cointelpro-papers]], 176. Check: the day. Check: the day; the proposing memorandum is dated May 9, 1968 (446 n.76), and the launch may be later. To check: C. D. Brennan to W. C. Sullivan, May 9, 1968, Socialist Workers Party National Security Studies records, CNSS (cited by [[w.debenedetti-american-ordeal]], 446 n.76).'
+    n: '[[w.debenedetti-american-ordeal]], 225; [[w.churchill-cointelpro-papers]], 229; [[w.churchill-cointelpro-papers]], 176, 373 n.74 (the May 9 memorandum); [[w.churchill-cointelpro-papers]], 176; [[w.sen-church-final-report-book-iii]], 23. Check: the day. Check: the day; the proposing memorandum is dated May 9, 1968 (446 n.76), and the launch may be later. Check: the Church Committee''s report (bk. III, 23) gives Oct. 28, 1968, as the day the program started. To check: C. D. Brennan to W. C. Sullivan, May 9, 1968, Socialist Workers Party National Security Studies records, CNSS (cited by [[w.debenedetti-american-ordeal]], 446 n.76).'
     src:
       c: 4405b027
       rows:
@@ -7570,6 +7597,7 @@ entries:
         - 'w.churchill-cointelpro-papers 229: 2'
         - 'w.churchill-cointelpro-papers 176, 373 n.74: ?'
         - 'w.churchill-cointelpro-papers 176: 1, 2'
+        - 'w.sen-church-final-report-book-iii 23: 1, 2'
     gloss:
       title: Commentary
       text:
