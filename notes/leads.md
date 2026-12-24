@@ -5802,3 +5802,14 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-01-18.berlin-and-vienna-10: the day and channel of Robert Kennedy's word to Khrushchev that the President was discouraged are not given in VI, doc. 30 (n.1 does not identify it). Look in the Bolshakov accounts and Robert Kennedy's papers.
 - cal.1961-12-29.south-asia: the Rountree-Galbraith conversations with Ayub that the telegram recalls are given no day in XIX, doc. 80; for a reader of XIX, docs. 40-77.
 - cal.1961-12-30.laos-6: Vientiane's telegram 901 of Dec. 29 on the secretaries of state (XXIV, doc. 250 n.2) is not read; its composition of the center is told only in that line. Central Files, 751J.00/12-2961, no copy.
+
+## FRUS 1964-68, reading list 1965-01-1 (frus-1965-01-1-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-01-1-sonnet.md)
+
+### FRUS documents the footnotes point to, not on this list
+
+- II, doc. 6 (record of the Jan. 5 meeting); IV, doc. 6 (Lodge's telegram 2399); I, docs. 448, 451, 477, 479; XIII, docs. 65-66; XV, docs. 73-77; XVIII, doc. 113 (Deptel 492, the Dimona instructions); XXI, doc. 236 (Johnson's message to Faisal, Deptel 304); XXIV, doc. 190 (Lee White's memorandum); XXXIII, doc. 328; IX, docs. 165, 167, 169-176 (Miller's early talks, NSAM 324, Kohler's comments, the Trezise-Mann recommendations, Meany, Miller on early release, the follow-up): acts of the Miller Committee without dates here.
+
+### Records not printed
+
+- The telegrams, memoranda and files behind "To check:" on the new entries, each with a witness row; Burnham's aid letter of Dec. 29, 1964 and the DIA memorandum of Dec. 31 on Barrel Roll are marked not found by FRUS.
+- XVII, doc. 147: the Romanian consular talks to open Jan. 12, 1965.
