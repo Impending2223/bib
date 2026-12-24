@@ -4394,6 +4394,15 @@ entries:
     c: 'Walter E. Thomas, business manager, swears Congressional Quarterly Weekly Report''s statement of ownership before the notary William E. Naughton: Weare publisher, Henrietta Poynter editor, Schroth executive editor; owner Congressional Quarterly, Inc., with the Times Publishing Company of St. Petersburg also named; average paid circulation 1,900; no bondholders.'
     n: '[[w.cq-weekly-report]], Oct. 14, 1960, 1713. Names: Naughton, Poynter, Schroth, Thomas, Weare.'
     tags: [name:walter-e-thomas, name:william-e-naughton, name:buel-f-weare, name:henrietta-poynter, name:thomas-n-schroth]
+  - id: cal.1960-10-05.elections-1960-kennedy-9
+    when: Oct. 5
+    date: '1960-10-05'
+    place: washington
+    thread: elections-1960-kennedy
+    also: [california]
+    c: Washington. Brown, East for Kennedy, tells a news conference he has come because Rockefeller campaigned for Nixon in California, and that California's Republicans neither like nor trust Nixon.
+    n: '[[w.rarick-california-rising]], 219 and n. 37. To check: "Brown, in NY, Recalls Rocky''s Defense Attack," Sacramento Bee, Oct. 6, 1960, 2 (cited by [[w.rarick-california-rising]], 219 n.37). Names: Brown, Kennedy, Rockefeller, Nixon. Check: the day.'
+    tags: [state:ca, name:brown-edmund-g, name:kennedy-john-f, name:rockefeller-nelson, name:nixon-richard-m]
   - id: cal.1960-10-05.states-and-cities
     when: Oct. 5
     date: '1960-10-05'
@@ -4534,6 +4543,37 @@ entries:
         - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 3, 4'
     tags: [name:kennedy-john-f, name:castro-fidel, name:batista-y-zaldivar-fulgencio, name:smith-earl-e-t, name:gardner-arthur, state:oh, city:cincinnati, a:place:cincinnati, a:polity:cu]
+    conflict:
+      - field: n
+        ours: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–516; [[w.buchanan-greatest-comeback]], 8 (Kennedy''s harder line on Cuba); [[w.cq-weekly-report]], Oct. 14, 1960, 1715 (Niven: "last night"). [[w.cq-weekly-report]], Jan. 13, 1961, 34. The order: after [[cal.1960-10-06.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 508–10). The hour: "I want to talk with you tonight" ([[w.communications-freedom-of-communications-part]], 510): the evening. Names: Kennedy, Castro, Batista, Gardner, Smith.'
+        theirs: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–516; [[w.buchanan-greatest-comeback]], 8 (Kennedy''s harder line on Cuba); [[w.cq-weekly-report]], Oct. 14, 1960, 1715 (Niven: "last night"). [[w.gellman-president-and-the-apprentice]], 552 ("glaring failure"; the policies that turned the neighbors). The order: after [[cal.1960-10-06.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 508–10). The hour: "I want to talk with you tonight" ([[w.communications-freedom-of-communications-part]], 510): the evening. Names: Kennedy, Castro, Batista, Gardner, Smith.'
+        base: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–516; [[w.buchanan-greatest-comeback]], 8 (Kennedy''s harder line on Cuba); [[w.cq-weekly-report]], Oct. 14, 1960, 1715 (Niven: "last night"). The order: after [[cal.1960-10-06.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 508–10). The hour: "I want to talk with you tonight" ([[w.communications-freedom-of-communications-part]], 510): the evening. Names: Kennedy, Castro, Batista, Gardner, Smith.'
+        from: git merge lists/cal/196010.yaml
+      - field: src
+        ours:
+          c: db6732ad
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 2, 3'
+            - 'w.communications-freedom-of-communications-part 510–516: 2, 3'
+            - 'w.buchanan-greatest-comeback 8: ?'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
+            - 'w.cq-weekly-report Jan. 13, 1961, 34: 3, 4'
+        theirs:
+          c: 96ef991b
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: all'
+            - 'w.communications-freedom-of-communications-part 510–516: all'
+            - 'w.buchanan-greatest-comeback 8: ?'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
+            - 'w.gellman-president-and-the-apprentice 552: ?'
+        base:
+          c: 96ef991b
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: all'
+            - 'w.communications-freedom-of-communications-part 510–516: all'
+            - 'w.buchanan-greatest-comeback 8: ?'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
+        from: git merge lists/cal/196010.yaml
     time_band: evening
     time_range:
       - 1960-10-06T23:00Z
@@ -8662,6 +8702,15 @@ entries:
     c: Lodge, on *Face the Nation*, approves a Negro in the Cabinet but will not take it up with Nixon before the election; Bunche is "one of the three or four greatest living Americans."
     n: '[[w.gellman-campaign-of-the-century]], 237. Names: Lodge, Nixon, Bunche.'
     tags: [name:lodge-henry-cabot, name:nixon-richard-m, name:bunche-ralph-j]
+  - id: cal.1960-10-09.elections-1960-kennedy-8
+    when: Oct. 9
+    date: '1960-10-09'
+    place: newark
+    thread: elections-1960-kennedy
+    also: [california]
+    c: 'Newark, N.J. Brown: Nixon campaigns with "the same adroit cynicism, the same ruthless ambition" of his early Red-baiting in California; "California remembers too well our fellow Californian" and will not vote for him again.'
+    n: '[[w.rarick-california-rising]], 219 and n. 38. To check: "Brown Terms Nixon ''Same Adroit Cynic,''" Sacramento Bee, Oct. 10, 1960, 2 (cited by [[w.rarick-california-rising]], 219 n.38). Names: Brown, Nixon.'
+    tags: [state:ca, name:brown-edmund-g, name:nixon-richard-m]
   - id: cal.1960-10-09.farm
     when: Oct. 9
     date: '1960-10-09'
@@ -15700,6 +15749,12 @@ entries:
         - 'w.communications-freedom-of-communications-part 607–609: 1'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 2'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:castro-fidel, name:khrushchev-nikita-s, state:pa, a:place:johnstown-pa, a:place:berlin, a:polity:cu]
+    conflict:
+      - field: n
+        ours: '[Excerpts of Remarks by Senator John F. Kennedy, Johnstown, PA](https://www.presidency.ucsb.edu/documents/excerpts-remarks-senator-john-f-kennedy-johnstown-pa) (Oct. 15, 1960). [[w.communications-freedom-of-communications-part]], 607–609; [[w.cq-weekly-report]], Jan. 13, 1961, 34. The order: after [[cal.1960-10-15.elections-1960-kennedy-6]], the printed order alone ([[w.communications-freedom-of-communications-part]], 604–07). Names: Kennedy, Nixon, Castro, Khrushchev.'
+        theirs: '[Excerpts of Remarks by Senator John F. Kennedy, Johnstown, PA](https://www.presidency.ucsb.edu/documents/excerpts-remarks-senator-john-f-kennedy-johnstown-pa) (Oct. 15, 1960). [[w.communications-freedom-of-communications-part]], 607–609; [[w.gellman-president-and-the-apprentice]], 552 (the Johnstown mockery of Nixon). The order: after [[cal.1960-10-15.elections-1960-kennedy-6]], the printed order alone ([[w.communications-freedom-of-communications-part]], 604–07). Names: Kennedy, Nixon, Castro, Khrushchev.'
+        base: '[Excerpts of Remarks by Senator John F. Kennedy, Johnstown, PA](https://www.presidency.ucsb.edu/documents/excerpts-remarks-senator-john-f-kennedy-johnstown-pa) (Oct. 15, 1960). [[w.communications-freedom-of-communications-part]], 607–609. The order: after [[cal.1960-10-15.elections-1960-kennedy-6]], the printed order alone ([[w.communications-freedom-of-communications-part]], 604–07). Names: Kennedy, Nixon, Castro, Khrushchev.'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-15.china-leadership
     when: Oct. 15
     date: '1960-10-15'
@@ -16395,6 +16450,15 @@ entries:
     c: The Republican National Committee and Nixon-Lodge Volunteers begin large advertisements in 90 daily and 160 weekly foreign-language newspapers and 1,000 five-minute spots on 450 foreign-language stations; the party aims at ten states (New York, Pennsylvania, California, New Jersey, Massachusetts, Connecticut, Ohio, Michigan, Illinois, Indiana); Nixon buttons go out in 13 languages.
     n: '[[w.cq-weekly-report]], Nov. 4, 1960, 1843. See [[cal.1960-10-28.elections-1960-nixon]].'
     tags: [ok:fields-place]
+  - id: cal.1960-10-15.california
+    when: By Oct. 15
+    date: '1960-10-15'
+    place: california
+    thread: california
+    also: [conservation]
+    c: 'California. Brown, before the consultants'' final reports, says the water will be needed, so the project must be built: "I know we will never be able to do it cheaper than we can now. Whatever the cost of the program may be, it has to be paid for."'
+    n: '[[w.rarick-california-rising]], 221 and n. 43. To check: "Brown Hopeful on Water Bond Study," San Francisco Chronicle, Oct. 15, 1960, 4 (cited by [[w.rarick-california-rising]], 221 n.43); "Gov. Brown Pledges High Oroville Dam Priority Despite Talk of Delay," Sacramento Bee, Oct. 28, 1960, C1 (cited by [[w.rarick-california-rising]], 221 n.43). Names: Brown. Check: the day.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1960-10-15.elections-1960-nixon-2
     when: Oct. 15
     date: '1960-10-15'
@@ -17024,14 +17088,15 @@ entries:
     when: Oct. 17
     date: '1960-10-17'
     thread: cuba
-    c: Eisenhower, with Harr, Goodpaster and Gordon Gray, approves interim guidance on "immediate pursuit" of Cuban aircraft, subject to review.
-    n: '[FRUS 1958–60, VI: Cuba, doc. 609](https://history.state.gov/historicaldocuments/frus1958-60v06/d609), n.3. [[w.watson-into-the-missile-age]], 765 (the President agrees to the Chiefs'' rules and to further review). To check: Harr''s memorandum for the record, Oct. 17, 1960, Project "Clean Up," Eisenhower Library (cited by [[w.watson-into-the-missile-age]], 765 n.153, and FRUS 1958–60, VI, doc. 609 n.3). See [[cal.1960-10-16.cuba]]. Names: Eisenhower, Harr, Goodpaster, Gray.'
+    c: Eisenhower, with Harr, Goodpaster and Gordon Gray, approves interim guidance on "immediate pursuit" of Cuban aircraft, subject to review.{1} The Joint Chiefs ask for further clarification; Eisenhower insists that only the best pilots be used, their planes carrying cameras to record any attack, and extends the order to naval vessels.{2}
+    n: '[FRUS 1958–60, VI: Cuba, doc. 609](https://history.state.gov/historicaldocuments/frus1958-60v06/d609), n.3. [[w.watson-into-the-missile-age]], 765 (the President agrees to the Chiefs'' rules and to further review); [[w.gellman-president-and-the-apprentice]], 549 (the pursuit doctrine and Eisenhower''s conditions). To check: Harr''s memorandum for the record, Oct. 17, 1960, Project "Clean Up," Eisenhower Library (cited by [[w.watson-into-the-missile-age]], 765 n.153, and FRUS 1958–60, VI, doc. 609 n.3). See [[cal.1960-10-16.cuba]]. Names: Eisenhower, Harr, Goodpaster, Gray.'
     src:
-      c: a8afe276
+      c: a7850ba1
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d609: all'
-        - 'w.watson-into-the-missile-age 765: all'
-        - 'via x.1960-10-17.harr-memrcd-immediate-pursuit: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d609: 1'
+        - 'w.watson-into-the-missile-age 765: 1'
+        - 'via x.1960-10-17.harr-memrcd-immediate-pursuit: 1'
+        - 'w.gellman-president-and-the-apprentice 549: 2'
     tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:gray-gordon, name:harr-karl-g-jr]
     time_range:
       - 1960-10-17T13:00Z
@@ -17769,6 +17834,14 @@ entries:
     c: 'Graham to Nixon: the election will turn on Cuba, on halting Communist advance and on showing that Democrats use religion to "solidify the Catholic vote" and "split the Protestants"; speak more of spiritual revitalization, dependence on God and prayer; stress that Kennedy would repudiate Eisenhower''s agenda; Eisenhower should campaign in Texas, Pennsylvania, Ohio and California; thousands of prayer meetings are organized.'
     n: '[[w.gellman-campaign-of-the-century]], 232. Names: Graham, Nixon, Kennedy, Eisenhower.'
     tags: [name:graham-billy, name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d]
+  - id: cal.1960-10-17.california
+    when: Oct. 17
+    date: '1960-10-17'
+    thread: california
+    also: [students]
+    c: '*Time* puts Clark Kerr, president of the University of California, on its cover, "Master Planner": on the University''s 25,877 acres "a man can freeze or fry without leaving the premises."'
+    n: '[[w.rarick-california-rising]], 141 and n. 18. To check: "Master Planner," Time, Oct. 17, 1960, 58-69 (cited by [[w.rarick-california-rising]], 141 n.18). Names: Kerr.'
+    tags: [state:ca, name:kerr-clark]
   - id: cal.1960-10-17.opinion
     when: Oct. 17
     date: '1960-10-17'
@@ -20516,6 +20589,15 @@ entries:
     also: [elections-1960]
     c: A Gallup Poll finds that many voters lack enthusiasm.
     n: '[[w.gellman-campaign-of-the-century]], 215. To check: *Washington Post*, Oct. 19, 1960; Thompson, *Proud Highway*, 234–35; [[w.presidential-election-and-transition]], 80; Mazo and others, *Great Debates*, 4–5 (cited by [[w.gellman-campaign-of-the-century]], 215 n.97).'
+  - id: cal.1960-10-19.california
+    when: Oct. 19
+    date: '1960-10-19'
+    place: california
+    thread: california
+    also: [conservation]
+    c: 'California. Brown to Franklin Payne, a newspaper publisher, of opponents of the water project: "What are we to do? Build barriers around California and say nobody else can come in because we don''t have enough water to go around?"'
+    n: '[[w.rarick-california-rising]], 210 and n. 12. To check: Brown to Franklin Payne, EGB Papers, Bancroft Library, carton 419 (cited by [[w.rarick-california-rising]], 210 n.12). Names: Brown, Payne.'
+    tags: [state:ca, name:brown-edmund-g, name:franklin-payne]
   - id: cal.1960-10-19.canada
     when: Oct. 19
     date: '1960-10-19'
@@ -20548,7 +20630,23 @@ entries:
     also: [elections-1960]
     follows:
       - cal.1960-10-20.elections-1960-kennedy-8
-    c: 'Kennedy''s statement on Cuba.{1} The embargo too little and too late.{2} "We must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro."{3} The embargo is "a dramatic but almost empty gesture" that will only increase Castro''s dependence on the Soviets;{5} instead stronger sanctions and an aid program for Latin America. Of the anti-Batista democratic exiles: "Thus far, these fighters for freedom have had virtually no support from the government."{6}'
+    c: 'Kennedy''s statement on Cuba. The embargo too little and too late. "We must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro." The embargo is "a dramatic but almost empty gesture" that will only increase Castro''s dependence on the Soviets; instead stronger sanctions and an aid program for Latin America. Of the anti-Batista democratic exiles: "Thus far, these fighters for freedom have had virtually no support from the government." Nothing done about Cuba since the start of the presidency, "two years of inaction" since Castro came to power; the OAS and the European allies should be mobilized against the spread of communism in the Caribbean.'
+    cuts:
+      -
+        - 28
+        - '1'
+      -
+        - 65
+        - '2'
+      -
+        - 221
+        - '3'
+      -
+        - 334
+        - '5'
+      -
+        - 528
+        - '6'
     cut_from:
       '5': '4'
       '6': '4'
@@ -20575,6 +20673,122 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
         - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4'
     tags: [name:kennedy-john-f, name:castro-fidel, a:polity:cu]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 28
+            - '1'
+          -
+            - 65
+            - '2'
+          -
+            - 221
+            - '3'
+          -
+            - 334
+            - '5'
+          -
+            - 528
+            - '6'
+        theirs:
+          -
+            - 28
+            - '1'
+          -
+            - 65
+            - '2'
+          -
+            - 221
+            - '3'
+          -
+            - 528
+            - '4'
+          -
+            - 741
+            - '5'
+        base:
+          -
+            - 28
+            - '1'
+          -
+            - 65
+            - '2'
+          -
+            - 221
+            - '3'
+          -
+            - 528
+            - '4'
+        from: git merge lists/cal/196010.yaml
+      - field: n
+        ours: '[Statement on Cuba by Senator John F. Kennedy](https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy) (Oct. 20, 1960). [[w.kallina-kennedy-v-nixon]], 128–29 (the statement and its words); [[w.nixon-rn]], 220 (the statement, in the papers the day before the fourth debate); [[w.nixon-six-crises]], 353–54 (the statement and its words, in the afternoon papers the day before the fourth debate); [[w.sorensen-kennedy]], 205; [[w.schlesinger-thousand-days-1965]], 72 (the statement and its words, in the afternoon papers); [[w.wofford-of-kennedys-and-kings]], 64 (the day after King''s arrest Kennedy "seemed to commit himself to support the armed overthrow of Castro"; not the words); [[w.communications-freedom-of-communications-part]], 679–81 (the text of the statement, Oct. 20; the sentence is the third of four steps, "Third, we must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"); [[w.schlesinger-journals]], 90 (Schlesinger read in the evening papers a "jingoistic Kennedy statement on Cuba, promising support to the fighters for freedom" after hearing Kennedy''s views that action be multilateral; "I later learned from Jack that Dick Goodwin had put this statement out without clearing with him"; the page does not give the statement''s words); [[w.goodwin-remembering-america]], 125–26 (the statement Goodwin drafted, its third point: "We must attempt to strengthen the non-Batista, democratic, anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"; released for the morning papers unread by Kennedy; Nixon''s answer the next day; Reston''s column "the following Sunday"; not the embargo); [[w.pfeiffer-official-history-of-the]], III, 270, and 270 n.25 (the sentence; Pfeiffer places it in the fourth debate); [[w.witcover-resurrection-of-richard-nixon]], 45 (the words, placed at the American Legion convention in Miami Beach); [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 28, 1960, 1779. [[w.cq-weekly-report]], Jan. 13, 1961, 34. The order: after [[cal.1960-10-20.elections-1960-kennedy-8]], the printed order alone ([[w.communications-freedom-of-communications-part]], 674–79, 679–81, its order on the pages). Check: Gellman, 215, quotes the statement as calling for "direct aid to the rebel forces in and out of Cuba"; compare the statement''s own words. To check: [[w.rasenberger-brilliant-disaster]]. Names: Kennedy, Castro.'
+        theirs: '[Statement on Cuba by Senator John F. Kennedy](https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy) (Oct. 20, 1960). [[w.kallina-kennedy-v-nixon]], 128–29 (the statement and its words); [[w.nixon-rn]], 220 (the statement, in the papers the day before the fourth debate); [[w.nixon-six-crises]], 353–54 (the statement and its words, in the afternoon papers the day before the fourth debate); [[w.sorensen-kennedy]], 205; [[w.schlesinger-thousand-days-1965]], 72 (the statement and its words, in the afternoon papers); [[w.wofford-of-kennedys-and-kings]], 64 (the day after King''s arrest Kennedy "seemed to commit himself to support the armed overthrow of Castro"; not the words); [[w.communications-freedom-of-communications-part]], 679–81 (the text of the statement, Oct. 20; the sentence is the third of four steps, "Third, we must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"); [[w.schlesinger-journals]], 90 (Schlesinger read in the evening papers a "jingoistic Kennedy statement on Cuba, promising support to the fighters for freedom" after hearing Kennedy''s views that action be multilateral; "I later learned from Jack that Dick Goodwin had put this statement out without clearing with him"; the page does not give the statement''s words); [[w.goodwin-remembering-america]], 125–26 (the statement Goodwin drafted, its third point: "We must attempt to strengthen the non-Batista, democratic, anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"; released for the morning papers unread by Kennedy; Nixon''s answer the next day; Reston''s column "the following Sunday"; not the embargo); [[w.pfeiffer-official-history-of-the]], III, 270, and 270 n.25 (the sentence; Pfeiffer places it in the fourth debate); [[w.witcover-resurrection-of-richard-nixon]], 45 (the words, placed at the American Legion convention in Miami Beach); [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 28, 1960, 1779. [[w.gellman-president-and-the-apprentice]], 552. The order: after [[cal.1960-10-20.elections-1960-kennedy-8]], the printed order alone ([[w.communications-freedom-of-communications-part]], 674–79, 679–81, its order on the pages). Check: Gellman, 215, quotes the statement as calling for "direct aid to the rebel forces in and out of Cuba"; compare the statement''s own words. To check: [[w.rasenberger-brilliant-disaster]]. Names: Kennedy, Castro.'
+        base: '[Statement on Cuba by Senator John F. Kennedy](https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy) (Oct. 20, 1960). [[w.kallina-kennedy-v-nixon]], 128–29 (the statement and its words); [[w.nixon-rn]], 220 (the statement, in the papers the day before the fourth debate); [[w.nixon-six-crises]], 353–54 (the statement and its words, in the afternoon papers the day before the fourth debate); [[w.sorensen-kennedy]], 205; [[w.schlesinger-thousand-days-1965]], 72 (the statement and its words, in the afternoon papers); [[w.wofford-of-kennedys-and-kings]], 64 (the day after King''s arrest Kennedy "seemed to commit himself to support the armed overthrow of Castro"; not the words); [[w.communications-freedom-of-communications-part]], 679–81 (the text of the statement, Oct. 20; the sentence is the third of four steps, "Third, we must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"); [[w.schlesinger-journals]], 90 (Schlesinger read in the evening papers a "jingoistic Kennedy statement on Cuba, promising support to the fighters for freedom" after hearing Kennedy''s views that action be multilateral; "I later learned from Jack that Dick Goodwin had put this statement out without clearing with him"; the page does not give the statement''s words); [[w.goodwin-remembering-america]], 125–26 (the statement Goodwin drafted, its third point: "We must attempt to strengthen the non-Batista, democratic, anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"; released for the morning papers unread by Kennedy; Nixon''s answer the next day; Reston''s column "the following Sunday"; not the embargo); [[w.pfeiffer-official-history-of-the]], III, 270, and 270 n.25 (the sentence; Pfeiffer places it in the fourth debate); [[w.witcover-resurrection-of-richard-nixon]], 45 (the words, placed at the American Legion convention in Miami Beach); [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 28, 1960, 1779. The order: after [[cal.1960-10-20.elections-1960-kennedy-8]], the printed order alone ([[w.communications-freedom-of-communications-part]], 674–79, 679–81, its order on the pages). Check: Gellman, 215, quotes the statement as calling for "direct aid to the rebel forces in and out of Cuba"; compare the statement''s own words. To check: [[w.rasenberger-brilliant-disaster]]. Names: Kennedy, Castro.'
+        from: git merge lists/cal/196010.yaml
+      - field: src
+        ours:
+          c: null
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
+            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
+            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
+            - 'w.nixon-rn 220: 1'
+            - 'w.nixon-six-crises 353–54: 1, 3'
+            - 'via w.nixon-six-crises 353 n.text-b: 3'
+            - 'w.sorensen-kennedy 205: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
+            - 'w.schlesinger-journals 90: 1'
+            - 'w.goodwin-remembering-america 125–26: 1, 3'
+            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
+            - 'w.ambrose-nixon-1987 591: 5, 6'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
+            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4'
+        theirs:
+          c: 3e8a16ed
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
+            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
+            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
+            - 'w.nixon-rn 220: 1'
+            - 'w.nixon-six-crises 353–54: 1, 3'
+            - 'via w.nixon-six-crises 353 n.text-b: 3'
+            - 'w.sorensen-kennedy 205: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
+            - 'w.schlesinger-journals 90: 1'
+            - 'w.goodwin-remembering-america 125–26: 1, 3'
+            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
+            - 'w.ambrose-nixon-1987 591: 4'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4'
+            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 4, 5'
+        base:
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
+            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
+            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
+            - 'w.nixon-rn 220: 1'
+            - 'w.nixon-six-crises 353–54: 1, 3'
+            - 'via w.nixon-six-crises 353 n.text-b: 3'
+            - 'w.sorensen-kennedy 205: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
+            - 'w.schlesinger-journals 90: 1'
+            - 'w.goodwin-remembering-america 125–26: 1, 3'
+            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
+            - 'w.ambrose-nixon-1987 591: 4'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4'
+        from: git merge lists/cal/196010.yaml
     time_range:
       - 1960-10-20T13:00Z
       - 1960-10-20T21:00Z
@@ -24467,6 +24681,15 @@ entries:
     c: 'San Diego: with Sigurd Larmon, Robert Montgomery and W. Alton Jones, Eisenhower plans an election-eve television program on the administration, with his endorsement, paid apart from the campaign; with Jones and Larmon listening he telephones Nixon, "spoke fairly firmly," and Nixon agrees to do anything to help what is "generally regarded as Dick''s lost cause, but in his own way."'
     n: '[[w.gellman-campaign-of-the-century]], 242. The words from Dr. Snyder''s diary. Names: Eisenhower, Larmon, Montgomery, Jones, Nixon.'
     tags: [name:eisenhower-dwight-d, name:sigurd-larmon, name:robert-montgomery, name:w-alton-jones, name:nixon-richard-m]
+  - id: cal.1960-10-21.california
+    when: Oct. 21
+    date: '1960-10-21'
+    place: california
+    thread: california
+    also: [conservation]
+    c: California. The Metropolitan Water District, fighting Arizona over Colorado River water and wanting no rival supply, opposes the bonds, though some directors now back them. Brown, shown a day early an attack on the plan by its chairman, Joseph Jensen, denounces it before release as "a striking demonstration of bad faith."
+    n: '[[w.rarick-california-rising]], 220 and nn. 39, 40. To check: Governor''s office press release, Oct. 21, 1960, EGB Papers, Bancroft Library, carton 419 (cited by [[w.rarick-california-rising]], 220 n.40); "Brown Charges MWD Head with Bad Faith," Sacramento Bee, Oct. 22, 1960, 4 (cited by [[w.rarick-california-rising]], 220 n.40); "MWD Chief Bares Water Plan Blast Hit by Brown," Sacramento Bee, Oct. 23, 1960, 15 (cited by [[w.rarick-california-rising]], 220 n.40). Names: Brown, Jensen.'
+    tags: [state:ca, name:brown-edmund-g, name:joseph-jensen]
   - id: cal.1960-10-21.elections-1960-debates-3
     when: Oct. 21
     date: '1960-10-21'
@@ -29917,6 +30140,12 @@ entries:
         - 'w.cq-weekly-report Nov. 11, 1960, 1877: date'
         - 'w.gellman-campaign-of-the-century 243–44: 1, 6'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:place:pennsylvania, a:place:philadelphia, name:kennedy-john-f]
+    conflict:
+      - field: n
+        ours: 'Address in Philadelphia at a Rally of the Nixon for President Committee of Pennsylvania, [1960–61 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867) (Oct. 28, 1960). [[w.ambrose-nixon-1987]], 600; [[w.cq-weekly-report]], Nov. 4, 1960, 1835. [[w.cq-weekly-report]], Nov. 11, 1960, 1877; [[w.gellman-campaign-of-the-century]], 243–44. To check: [[w.gellman-president-and-the-apprentice]]; [[w.frank-ike-and-dick]]; [[w.ambrose-eisenhower]]. Names: Eisenhower, Nixon, Kennedy.'
+        theirs: 'Address in Philadelphia at a Rally of the Nixon for President Committee of Pennsylvania, [1960–61 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867) (Oct. 28, 1960). [[w.ambrose-nixon-1987]], 600; [[w.gellman-campaign-of-the-century]], 243–44. To check: [[w.frank-ike-and-dick]]; [[w.ambrose-eisenhower]]. Names: Eisenhower, Nixon, Kennedy.'
+        base: 'Address in Philadelphia at a Rally of the Nixon for President Committee of Pennsylvania, [1960–61 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867) (Oct. 28, 1960). [[w.ambrose-nixon-1987]], 600; [[w.gellman-campaign-of-the-century]], 243–44. To check: [[w.gellman-president-and-the-apprentice]]; [[w.frank-ike-and-dick]]; [[w.ambrose-eisenhower]]. Names: Eisenhower, Nixon, Kennedy.'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-28.oil
     when: Oct. 28
     date: '1960-10-28'
@@ -36172,6 +36401,24 @@ entries:
     c: 'After an evening rally in St. Louis near the campaign''s end, by Klein''s assistant Richard Bean, a White House correspondent sits beside a local reporter newly on the Nixon press bus, calls Nixon an incompetent campaigner and demeans Pat Nixon: "an out-and-out attempt" to enlist the newcomer. Some reporters support the Nixons, "but they were sorely outnumbered."'
     n: '[[w.gellman-campaign-of-the-century]], 313–14. Names: Bean, Nixon, Pat Nixon, Klein. Check: the month; Bean wrote of it in 1994.'
     tags: [name:richard-l-bean, name:nixon-richard-m, name:nixon-pat, name:klein-herbert-g, ok:fields-time]
+  - id: cal.1960-10.california
+    when: Oct.
+    date: 1960-10
+    place: california
+    thread: california
+    also: [conservation]
+    c: 'California. The two consultants'' reports, final: the engineering sound, the water needed, the bonds repayable, but the costs figured without inflation, so more money will be wanted. *Los Angeles Times*: a "sound rating"; *San Francisco Chronicle*: the plan "called impossible."'
+    n: '[[w.rarick-california-rising]], 221 and n. 42. Check: the day, less than two weeks before Nov. 8.'
+    tags: [state:ca]
+  - id: cal.1960-10.california-2
+    when: Oct.
+    date: 1960-10
+    place: california
+    thread: california
+    also: [conservation]
+    c: 'California. The day after the final reports, Brown takes the optimistic side at a news conference: vote the bonds; the dam will be built as soon as possible.'
+    n: '[[w.rarick-california-rising]], 221 and n. 43. To check: "Brown Hopeful on Water Bond Study," San Francisco Chronicle, Oct. 15, 1960, 4 (cited by [[w.rarick-california-rising]], 221 n.43); "Gov. Brown Pledges High Oroville Dam Priority Despite Talk of Delay," Sacramento Bee, Oct. 28, 1960, C1 (cited by [[w.rarick-california-rising]], 221 n.43). Names: Brown. Check: the day.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1960-10-31.transportation
     when: Oct. 31
     date: '1960-10-31'

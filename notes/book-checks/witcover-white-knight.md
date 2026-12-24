@@ -71,3 +71,47 @@ Folded at the merge into entries already in (part 1's, the Resurrection's and ot
 - The inauguration day of January 1967, and the day Brown was released on bond.
 - Agnew's news conferences of 1968, the Baltimore *Sun* and *News-American* accounts, and the Gallup release of July 29, 1968.
 - Rockefeller's New York programs in civil rights and labor (181): no act or time given.
+
+## Pp. 234–285
+
+Third run (b18-white-knight-3, Sonnet reader, Dec. 23, 2026), merged Dec. 24, 2026.
+
+Copy: PDF scan with OCR, 484 pp. (Drive id 1H_BEe0iMMDdTb_Svmpb7UWLoYMedvBl2). Offset: printed page = PDF page minus 14 (checked on the images at printed 234, 256 and 284).
+
+Read: printed pp. 234-285 (PDF 248-299): chapters 12-14 and the opening of chapter 15. Left: p. 286 on. The resignation of Jan. 7, 1969 is not in these pages. No source notes; the interviews the text names are witnesses (7 interview rows and 6 press rows, folded; no by-work edges).
+
+### Cites held up (C29)
+
+
+- cal.1968-09.elections-1968 ("To check:"): pinned to 241 and 247; supports the Washington and Chicago quotations. The "Polack" words differ (247: "there's a Negro, there's an Italian, and there's a Greek and there's a Polack"); noted on the new Sept. 13 entry.
+- cal.1968-08-08.elections-1968-miami ("To check:"): settled by the second run's patch; not touched.
+- cal.1969-01-07.governors-md ("To check:"): not settled; pp. 234-285 do not treat the resignation.
+- cal.1968-09.elections-1968-nixon-10: conflicts (the remark was made Sept. 20 just west of Carson City, not on the flight to Hawaii). Settled at the merge: line, date and place follow White Knight, 253 (with its witnesses), and a Check gives The Resurrection's plane to Hawaii.
+- cal.1968-09.elections-1968-nixon-12: the "certain slang" words are in the Maui speech (260): "Check:" added.
+- cal.1968.elections-1968-nixon-19: the "one city slum" words are placed in Detroit, Oct. 18 (265-266): "Check:" added.
+- cal.1968-09.elections-1968-nixon-13: Quinn "of ABC" at 267, "of NBC" at 255: "Check:".
+- cal.1968-10-16.vietnam-paris (269), cal.1968-11-05.elections-1968 (282, 302 and 45 electoral votes): "Check:".
+
+### Merged
+
+Lines at the limit take the patch's words in entries of their own (the Sept. 10 press conferences, Sears on the plane, the Pittsburgh "non-day", the telethon's second hour, the oath of Jan. 20, Nixon's long fear of a halt). The Rochester press conference's points are parts of cal.1968-09.elections-1968-nixon-9 (dated Sept. 12) and the Maui speech's of -nixon-11 (dated Sept. 23). Points the reader had in notes (reporters at Rochester, the *Times* editorial's verdict and stock charge, the Tawes certificate, Nixon's 43 percent, the year's diligence) put into lines. Matsunaga's floor speech dated after Sept. 22.
+
+### Passed over
+
+List made page by page against the printed images. Later-day units on pp. 234-285 dated within the span are entered (p. 246, cited on cal.1969-06-08.vietnam-force-levels; pp. 284-285, two entries of 1969).
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 242, 243 | 1940s-1952 | Nixon's charges against Acheson, Truman and Stevenson; the 1952 fund | outside the span |
+| 245 | before 1960 | Agnew's work in Devereux's campaigns | outside the span |
+| 276 | Mar. 1970, Oct. 1970 | the appeals board's reversal of the rezoning and the circuit court's ruling (named in a note) | outside the span |
+| 284 | before 1960 | Dooley, Garner, Barkley and Wilson on the office | outside the span |
+
+The author's own judgments, where no act, word or sign of a person is reported (p. 235, that the "clarification" did little), are not units (C5).
+
+### Leads (C32)
+
+- Agnew's pride and loyalty, as his friends give them (p. 236): no source dates it.
+- The first "dump Agnew" stories (p. 243) and the Spiro Agnew watch, sweat shirts, dolls and toys (p. 285): dated only to "later, as Vice-President" and "in time", no year. The reader of pp. 286 on, or the press.
+- Days not given: the Ware resignation and the Maryland Democrats' suit (p. 238, and the suit's court and outcome); Agnew's San Francisco war-plan claim and Cleaver remarks (pp. 254, 262); the Fort Worth speech (p. 250); Matsunaga's floor speech (p. 258); the Staunton statement and the third *Times* editorial (pp. 274-275). The Congressional Record, the *Times* and the Baltimore *Sun* would give them.
+- The *Times* items of Oct. 22 to Nov. 4 and Homan's Post story of Sept. 22 are registered as witnesses, not read.

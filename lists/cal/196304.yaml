@@ -278,13 +278,15 @@ entries:
     date: '1963-04-02'
     place: berkeley
     thread: open-housing
-    also: [state-constitutions]
-    c: Berkeley.{1} The city's fair housing ordinance, passed by the council, repealed by the voters at referendum.{2} Check the council's date and the vote.{3}
-    n: '[[w.white-making-of-the-president-1965]], 239 n.6 (the open-housing ordinance repealed at referendum, 22,720 to 20,325). To check: [[w.hosang-racial-propositions]]; [[w.rorabaugh-berkeley-at-war]]; [[w.brilliant-color-of-america-has]].'
+    also: [state-constitutions, california]
+    c: Berkeley.{1} The city's fair housing ordinance, passed by the council, repealed by the voters at referendum.{2} Check the council's date and the vote.{3} The National Association of Real Estate Boards backs the repeal.{4} Opponents argued it infringed private property rights; during the campaign a cross was burned on the lawn of a prominent black man.{5}
+    n: '[[w.white-making-of-the-president-1965]], 239 n.6 (the open-housing ordinance repealed at referendum, 22,720 to 20,325); [[w.hosang-racial-propositions]], 63 n.48; [[w.rarick-california-rising]], 261-262 and n. 27. To check: [[w.rorabaugh-berkeley-at-war]]; [[w.brilliant-color-of-america-has]]; Edward Rutledge memorandum on Proposition 14 (cited by [[w.hosang-racial-propositions]], 63 n.48).'
     src:
-      c: 059518ae
+      c: ced0e112
       rows:
         - 'w.white-making-of-the-president-1965 239 n.6: 2'
+        - 'w.hosang-racial-propositions 63 n.48: 4'
+        - 'w.rarick-california-rising 261-262 and n. 27: 1, 2, 3, 4, 5'
     tags: [state:ca, city:berkeley, a:place:berkeley]
     short: Berkeley's ordinance repealed
   - id: cal.1963-04-02.mississippi
@@ -2346,10 +2348,10 @@ entries:
     date: '1963-04-10'
     place: washington
     thread: jobs-and-wages
-    c: 'Senate passes the Youth Employment Act, [50–34](https://voteview.com/rollcall/RS0880033).{1} A Youth Conservation Corps and hometown youth work.{2} Same day, a National Service Corps proposed, for volunteers at home.{3} Split on S. 1: Democrats 43–14, Republicans 7–20.{4}'
-    n: 'The Senate sat from noon to 10:50 p.m.: [Daily Digest, D138](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=136). Letter to the President of the Senate and to the Speaker of the House Proposing the Establishment of a National Service Corps, [1963 Pub. Papers 320](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=378) (Apr. 10, 1963). [[w.sundquist-politics-and-policy]], 134 (the Senate''s vote; the corps); [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate passage). [[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the passage of S. 1). [[w.cq-weekly-report]], Dec. 20, 1963, 2219. See [[cal.1962-01-11.program]].'
+    c: 'Senate passes the Youth Employment Act, [50–34](https://voteview.com/rollcall/RS0880033).{1} A Youth Conservation Corps and hometown youth work.{2} Same day, a National Service Corps proposed, for volunteers at home.{3} Thompson introduces H.R. 5625 and Williams S. 1321 for it: up to 1,000 corpsmen the first year, 5,000 by the third, $5 million rising to $20 million a year.{5} Split on S. 1: Democrats 43–14, Republicans 7–20.{4}'
+    n: 'The Senate sat from noon to 10:50 p.m.: [Daily Digest, D138](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=136). Letter to the President of the Senate and to the Speaker of the House Proposing the Establishment of a National Service Corps, [1963 Pub. Papers 320](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=378) (Apr. 10, 1963). [[w.sundquist-politics-and-policy]], 134 (the Senate''s vote; the corps); [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate passage). [[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the passage of S. 1). [[w.cq-weekly-report]], Dec. 20, 1963, 2219. [[w.cq-weekly-report]], Dec. 27, 1963, 2256. [[w.cq-weekly-report]], Dec. 27, 1963, 2256. Check: the day of the bill; CQ dates its transmittal and introduction April 11. See [[cal.1962-01-11.program]]. Names: Thompson, Williams.'
     src:
-      c: 35d89113
+      c: 2769f5df
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=378: 1, 2, 3'
         - 'https://voteview.com/rollcall/RS0880033: 1'
@@ -2357,7 +2359,8 @@ entries:
         - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
         - 'w.cq-weekly-report Nov. 29, 1963, 2067: ?'
         - 'w.cq-weekly-report Dec. 20, 1963, 2219: 4'
-    tags: [name:kennedy-john-f]
+        - 'w.cq-weekly-report Dec. 27, 1963, 2256: 1, 2, 3, 5, 4'
+    tags: [name:kennedy-john-f, name:thompson-frank-jr, name:williams-harrison-a-jr]
     time_range:
       - 1963-04-10T17:00Z
       - 1963-04-11T03:50Z
@@ -2639,6 +2642,15 @@ entries:
     c: House votes $450 million more for accelerated public works, 228–184 (Democrats 208–33, Republicans 20–151), by Boland's amendment to H.R. 5517, though its Appropriations Committee rejected the whole $500 million asked; the Senate agrees to the same sum.
     n: '[[w.cq-weekly-report]], Dec. 20, 1963, 2219. Names: Boland.'
     tags: [name:boland-edward-p]
+  - id: cal.1963-04-10.mississippi
+    when: Apr. 10
+    date: '1963-04-10'
+    place: sacramento
+    thread: mississippi
+    also: [california]
+    c: 'Brown to Barnett, thanking him for the call about his son: "Although you and I disagree vehemently on certain things, I am quite confident that we both are trying to carry on the traditions of our great country."'
+    n: '[[w.rarick-california-rising]], 262 and n. 28. To check: Brown to Barnett, Apr. 10, 1963, EGB Papers, carton 664, folder 5 (cited by [[w.rarick-california-rising]], 262 n.28). Names: Brown, Barnett, Jerry Brown.'
+    tags: [state:ca, name:brown-edmund-g, name:barnett-ross-r, name:jerry-brown]
   - id: cal.1963-04-11.steel
     when: Apr. 11
     date: '1963-04-11'
@@ -5020,16 +5032,17 @@ entries:
     date: '1963-04-20'
     place: washington
     thread: republican-party
-    c: 'Nixon to the American Society of Newspaper Editors: a self-deprecating aside on his "last press conference."{1} A Santa Monica paper sends the speech out in bulk as a "Freedom Doctrine for the Americas."{2} The editors, mostly Republican, applaud lustily; of 1962: "I felt like returning for sixteen minutes some of the heat I had been taking for sixteen years"; with Truman, "if you can''t take the heat, stay out of the kitchen," and he got out of the kitchen.{3}'
-    n: '[[w.perlstein-before-the-storm]], 198; [[w.chang-friends-and-enemies]], 282–83 (the United States could not "take too much comfort" in the Sino-Soviet dispute; "victory" over communism, a "free China"; coexistence "another word for creeping surrender"; dated Apr. 20, 1963, Washington, by Chang''s Sources); [[w.witcover-resurrection-of-richard-nixon]], 48. To check: the packaging of the speech, F. Clifton White Papers, box 19/California (cited by [[w.perlstein-before-the-storm]], 198 n.3). Names: Nixon, Truman.'
+    c: 'Nixon to the American Society of Newspaper Editors: a self-deprecating aside on his "last press conference."{1} A Santa Monica paper sends the speech out in bulk as a "Freedom Doctrine for the Americas."{2} The editors, mostly Republican, applaud lustily; of 1962: "I felt like returning for sixteen minutes some of the heat I had been taking for sixteen years"; with Truman, "if you can''t take the heat, stay out of the kitchen," and he got out of the kitchen.{3} Nixon says he will not ask for the release of the polls on the decline of American prestige, "we have enough troubles abroad," nor charge that the Administration appeases Khrushchev.{4}'
+    n: '[[w.perlstein-before-the-storm]], 198; [[w.chang-friends-and-enemies]], 282–83 (the United States could not "take too much comfort" in the Sino-Soviet dispute; "victory" over communism, a "free China"; coexistence "another word for creeping surrender"; dated Apr. 20, 1963, Washington, by Chang''s Sources); [[w.witcover-resurrection-of-richard-nixon]], 48; [[w.ambrose-nixon]], vol. 2, 19–20. To check: the packaging of the speech, F. Clifton White Papers, box 19/California (cited by [[w.perlstein-before-the-storm]], 198 n.3). Names: Nixon, Truman, Khrushchev.'
     src:
-      c: f6ccef7e
+      c: 92c379ae
       rows:
         - 'w.perlstein-before-the-storm 198: 1, 2'
         - 'via w.perlstein-before-the-storm 198 n.3: 2'
         - 'w.chang-friends-and-enemies 282–83: ?'
         - 'w.witcover-resurrection-of-richard-nixon 48: 1, 2, 3'
-    tags: [name:nixon-richard-m, a:place:santa-monica, name:truman-harry-s]
+        - 'w.ambrose-nixon vol. 2, 19–20: 4'
+    tags: [name:nixon-richard-m, a:place:santa-monica, name:truman-harry-s, name:khrushchev-nikita-s]
   - id: cal.1963-04-20.china-leadership-12
     when: Apr. 20
     date: '1963-04-20'
@@ -8166,13 +8179,14 @@ entries:
     thread: republican-party
     also: [cuba]
     c: 'Nixon on Kennedy''s Cuba policy: "we have goofed an invasion, paid tribute to Castro for the prisoners, then given the Soviets squatters'' rights in our backyard"; he asks a "command decision" to get the Russians out; he puts the case to the American Society of Newspaper Editors.{1}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 540; [[w.witcover-resurrection-of-richard-nixon]], 44–45. To check: the [*New York Times*, Apr. 21, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/21/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 540 n.27). Check: the day and the occasion. Names: Nixon, Kennedy, Castro.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 540; [[w.witcover-resurrection-of-richard-nixon]], 44–45; [[w.ambrose-nixon]], vol. 2, 19–20. To check: the [*New York Times*, Apr. 21, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/21/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 540 n.27). Check: the day and the occasion. Names: Nixon, Kennedy, Castro.'
     src:
-      c: 6d5ff334
+      c: 0c03012e
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 540: 1'
-        - 'via w.schlesinger-robert-kennedy-and-his 540 n.27: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 44–45: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 540: all'
+        - 'via w.schlesinger-robert-kennedy-and-his 540 n.27: all'
+        - 'w.witcover-resurrection-of-richard-nixon 44–45: all'
+        - 'w.ambrose-nixon vol. 2, 19–20: all'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel, a:polity:cu]
   - id: cal.1963-04.republican-party-5
     when: Apr.
@@ -9747,7 +9761,7 @@ entries:
     thread: republican-party
     also: [press-and-broadcasting]
     c: 'Washington, the Madison Hotel, the day before the address to the American Society of Newspaper Editors: from eleven at night till four in the morning Nixon works over his research, John C. Whitaker typing, and again from seven till noon. To Hess: "It may be the last time I''m ever asked to give a speech to such a group."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 43–44. Names: Nixon, Whitaker, Hess.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 43–44; [[w.ambrose-nixon]], vol. 2, 19. Names: Nixon, Whitaker, Hess.'
     tags: [name:nixon-richard-m, name:whitaker-john-c, name:hess-stephen, ok:fields-time]
   - id: cal.1963-04.press-and-broadcasting
     when: Apr., about the 20th
@@ -9977,3 +9991,47 @@ entries:
     thread: congress
     c: Senate Government Operations reports S. 876, conveying land to the Red Cross.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143.'
+  - id: cal.1963-04.press-and-broadcasting-2
+    when: Apr.
+    date: 1963-04
+    thread: press-and-broadcasting
+    also: [crime-and-hijacking]
+    c: 'Hanson Baldwin, military analyst of the *New York Times*, in the *Atlantic*: the Administration uses the FBI to investigate leaks and intimidate reporters, by methods that "have smacked of totalitarianism", to protect the Administration, not national security. The FBI wiretaps Baldwin''s home and office. Washington rumor has it that Justice, through the FBI, bugs and taps reporters, opponents and businessmen.'
+    n: '[[w.ambrose-nixon]], vol. 2, 28–29. To check: Baldwin, "Managed News", *Atlantic*, Apr. 1963, 54 (cited by [[w.ambrose-nixon]], vol. 2, 29 n.52). Names: Baldwin. Check: the day of the taps.'
+    tags: [ok:fields-place, name:baldwin-hanson-w]
+  - id: cal.1963-04.republican-party-9
+    when: Apr., Easter
+    date: 1963-04
+    place: new-york-city
+    thread: republican-party
+    c: 'At Easter the Nixons find a ten-room apartment on the fifth floor at 62nd Street and Fifth Avenue, over Central Park, run down; Nixon: "Pat can make anything look good." They sell the Trousdale Estates house for $183,000. The building belongs to Mary Clark Rockefeller, by her divorce, and Governor Rockefeller lives on the twelfth floor.'
+    n: '[[w.ambrose-nixon]], vol. 2, 21–22. Names: Nixon, Mary Clark Rockefeller. Check: [[cal.1963.republican-party-5]] has a thirteen-room apartment.'
+    src:
+      c: 66c3b547
+      rows:
+        - 'w.ambrose-nixon vol. 2, 21–22: all'
+  - id: cal.1963-04.republican-party-6
+    when: Apr.
+    date: 1963-04
+    thread: republican-party
+    also: [cuba]
+    part_of: cal.1963-04.republican-party
+    c: 'He calls for a strategy of victory over containment, which "is doomed to failure," rejects coexistence as "another word for creeping surrender," and ends on "a free Russia, a free China, a free Eastern Europe and a free Cuba." Questioned, he is not calling for "an invasion immediately with maximum power," thinks Kennedy can be beaten in 1964, and quips a Goldwater–Rockefeller ticket: "If Jack and Lyndon could get together, Barry and Nelson can."{1} The *New York Times* reprints the text; the speech makes front pages and editorials, and letters pour in from Republicans glad someone has laid into Kennedy on Cuba.{2}'
+    n: '[[w.ambrose-nixon]], vol. 2, 19–20, 21. Names: Kennedy, Goldwater, Rockefeller.'
+    src:
+      c: 6d20aa8e
+      rows:
+        - 'w.ambrose-nixon vol. 2, 20: 1'
+        - 'w.ambrose-nixon vol. 2, 21: 2'
+        - 'w.ambrose-nixon vol. 2, 19–20: 1, 2'
+    tags: [name:kennedy-john-f, name:goldwater-barry-m, name:rockefeller-nelson]
+  - id: cal.1963-04.mississippi
+    when: Apr., early
+    date: 1963-04
+    at: before 1963-04-10
+    place: mississippi
+    thread: mississippi
+    also: [california]
+    c: Mississippi. Jerry Brown, at Yale Law School, traveling with a lawyer who organizes student volunteers, gets a meeting with Governor Barnett and urges that Dewey Greene Jr., a black student, be enrolled at the University of Mississippi; Barnett telephones Pat Brown that his son is in the wrong crowd. Jerry leaves safely within days; Pat and Bernice are worried.
+    n: '[[w.rarick-california-rising]], 262 and n. 28. To check: "Brown''s Son Paid a Call on Barnett," San Francisco Chronicle, Apr. 26, 1963, 1 (cited by [[w.rarick-california-rising]], 262 n.28); "Governor Brown''s Boy," *Esquire*, Nov. 1974, 113 (cited by [[w.rarick-california-rising]], 262 n.28); Pack, *Jerry Brown*, 31-32 (cited by [[w.rarick-california-rising]], 262 n.28); Rapoport, *California Dreaming*, 76-79 (cited by [[w.rarick-california-rising]], 262 n.28). Names: Jerry Brown, Barnett, Greene, Brown, Bernice Brown. Check: the day; before Brown''s letter of Apr. 10.'
+    tags: [state:ca, name:jerry-brown, name:barnett-ross-r, name:dewey-greene-jr, name:bernice-brown, name:brown-edmund-g]

@@ -7144,13 +7144,14 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.gallup-poll]], III, 2059; [[w.buchanan-greatest-comeback]], 108 (the county chairmen, four to one; the South, twelve to one); [[w.witcover-resurrection-of-richard-nixon]], 197 (the county chairmen). Names: Nixon, Romney, Reagan, Percy, Rockefeller, Rhodes, Thruston Morton, Hatfield, Brooke, Lindsay.'
+    n: '[[w.gallup-poll]], III, 2059; [[w.buchanan-greatest-comeback]], 108 (the county chairmen, four to one; the South, twelve to one); [[w.witcover-resurrection-of-richard-nixon]], 197 (the county chairmen); [[w.ambrose-nixon]], vol. 2, 120. Names: Nixon, Romney, Reagan, Percy, Rockefeller, Rhodes, Thruston Morton, Hatfield, Brooke, Lindsay.'
     src:
       c: 0f6c710a
       rows:
         - 'w.gallup-poll III, 2059: 2, 3, 4'
         - 'w.buchanan-greatest-comeback 108: ?'
         - 'w.witcover-resurrection-of-richard-nixon 197: 5'
+        - 'w.ambrose-nixon vol. 2, 120: 2, 3, 4, 5'
     tags: [name:nixon-richard-m, name:romney-george-w, name:reagan-ronald, name:percy-charles-h, name:rockefeller-nelson, name:rhodes-james-a, name:morton-thruston-b, name:hatfield-mark-o, name:brooke-edward-w, name:lindsay-john-v]
     variants:
       - unit: '3'
@@ -7336,14 +7337,21 @@ entries:
     c: 'Nixon in Saigon: political leaders who criticize the war, Mansfield and Robert Kennedy among them, are "prolonging the war";{1} the defeat of the Communist forces in the South "inevitable. The only question is, how soon?"{2} It is a "monstrous delusion," he says, that more than 15 or 20 percent of the American public wants negotiation on the war; he underlines Johnson''s failure to unite his own party.{3}'
     n: '[[w.gibbons-u-s-government-and]], IV, 698; [[w.nixon-rn]], 282–83 (Nixon in Vietnam in April, by his account); [[w.zaroulis-who-spoke-up]], 123–24 (April, during the Spring Mobilization: Nixon in Vietnam; Communist defeat "inevitable"; the only question when); [[w.witcover-resurrection-of-richard-nixon]], 195 (Saigon). Check: the day: Lodge''s telegram of Apr. 15 (FRUS 1964–68, V, doc. 134) reports Nixon''s call on Kỳ as past. To check: [*New York Times*, Apr. 18, 1967](https://timesmachine.nytimes.com/timesmachine/1967/04/18/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 698 n.78). Names: Nixon, Mansfield, Robert Kennedy, Johnson.'
     src:
-      c: 899fe0f3
+      c: 51ae7acc
       rows:
         - 'w.gibbons-u-s-government-and IV, 698: 1, 2'
         - 'via w.gibbons-u-s-government-and IV, 698 n.78: 1, 2'
         - 'w.nixon-rn 282–83: 1'
         - 'w.zaroulis-who-spoke-up 123–24: 2'
         - 'w.witcover-resurrection-of-richard-nixon 195: 3'
+        - 'w.ambrose-nixon vol. 2, 109–110: 1, 2, 3'
     tags: [name:nixon-richard-m, name:mansfield-mike, name:kennedy-robert-f, a:place:saigon, name:johnson-lyndon-b]
+    conflict:
+      - field: n
+        ours: '[[w.gibbons-u-s-government-and]], IV, 698; [[w.nixon-rn]], 282–83 (Nixon in Vietnam in April, by his account); [[w.zaroulis-who-spoke-up]], 123–24 (April, during the Spring Mobilization: Nixon in Vietnam; Communist defeat "inevitable"; the only question when); [[w.witcover-resurrection-of-richard-nixon]], 195 (Saigon). Check: the day: Lodge''s telegram of Apr. 15 (FRUS 1964–68, V, doc. 134) reports Nixon''s call on Kỳ as past. To check: [*New York Times*, Apr. 18, 1967](https://timesmachine.nytimes.com/timesmachine/1967/04/18/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 698 n.78). Names: Nixon, Mansfield, Robert Kennedy, Johnson.'
+        theirs: '[[w.gibbons-u-s-government-and]], IV, 698; [[w.nixon-rn]], 282–83 (Nixon in Vietnam in April, by his account); [[w.zaroulis-who-spoke-up]], 123–24 (April, during the Spring Mobilization: Nixon in Vietnam; Communist defeat "inevitable"; the only question when); [[w.witcover-resurrection-of-richard-nixon]], 195 (Saigon); [[w.ambrose-nixon]], vol. 2, 109–110. To check: [*New York Times*, Apr. 18, 1967](https://timesmachine.nytimes.com/timesmachine/1967/04/18/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 698 n.78). Names: Nixon, Mansfield, Robert Kennedy, Johnson.'
+        base: '[[w.gibbons-u-s-government-and]], IV, 698; [[w.nixon-rn]], 282–83 (Nixon in Vietnam in April, by his account); [[w.zaroulis-who-spoke-up]], 123–24 (April, during the Spring Mobilization: Nixon in Vietnam; Communist defeat "inevitable"; the only question when); [[w.witcover-resurrection-of-richard-nixon]], 195 (Saigon). To check: [*New York Times*, Apr. 18, 1967](https://timesmachine.nytimes.com/timesmachine/1967/04/18/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 698 n.78). Names: Nixon, Mansfield, Robert Kennedy, Johnson.'
+        from: git merge lists/cal/196704.yaml
     time_range:
       - 1967-04-17T01:00Z
       - 1967-04-17T09:00Z
@@ -7722,6 +7730,25 @@ entries:
     c: The Politburo confirms B. A. Viktorov deputy minister for the protection of public order.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 271 n.53 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Viktorov.'
     tags: [polity:ussr, name:viktorov, vis:only:ussr]
+  - id: cal.1967-04-17.vietnam-3
+    when: Apr. 17
+    date: '1967-04-17'
+    place: saigon
+    thread: vietnam
+    also: [elections-1968]
+    part_of: cal.1967-04-17.vietnam
+    c: Nixon asks Democratic critics for "a moratorium on the kind of criticism that gives aid and comfort to the enemy," calls the antiwar movement the major factor prolonging the conflict, says the Communist Party is stimulating it, calls King's criticism "very unfortunate" and the young "dazzled by the beguiling rhetoric of the intellectual community," and Mansfield and Robert Kennedy "misinformed but well intentioned."{1} Nixon calls for more air strikes, on a day when a Haiphong power plant has been knocked out, and for mining the North's harbors.{2} Nixon writes later that on this visit Nixon concluded that "continuation of the administration's policy of fighting a defensive war of attrition would inevitably lead to defeat."{3}
+    n: '[[w.ambrose-nixon]], vol. 2, 109–110. Names: Nixon, Mansfield, Robert Kennedy, King.'
+    src:
+      c: 79c1be9a
+      rows:
+        - 'w.ambrose-nixon vol. 2, 109: 1'
+        - 'w.ambrose-nixon vol. 2, 109–110: 2'
+        - 'w.ambrose-nixon vol. 2, 110: 3'
+    tags: [name:nixon-richard-m, name:mansfield-mike, name:kennedy-robert-f, name:king-martin-luther-jr]
+    time_range:
+      - 1967-04-17T01:00Z
+      - 1967-04-17T09:00Z
   - id: cal.1967-04-18.vietnam-2
     when: Apr. 18–21
     date: '1967-04-18'
@@ -12990,7 +13017,7 @@ entries:
     place: washington
     thread: vietnam-program-5
     c: 'Westmoreland with Johnson and his advisers: without the 2⅓ divisions and five squadrons asked, 565,000 men in all, "it will be nip and tuck";{1} another 2⅓ divisions, about 100,000 men, probably in fiscal 1969;{2} "a war of attrition";{3} "frankly dismayed at even the thought of stopping the bombing."{4} Rusk, McNamara, Katzenbach, Vance, Komer, Rostow and Wheeler are present; Christian takes the notes. The sessions run 10:35 to 11:50 a.m. and 4:45 to 6:30 p.m.{5} Westmoreland: the enemy totals 285,000 and the crossover point was reached last month; on the present program of 470,000 men, "a meat grinder," the war could go on five years; with 565,000, three; with 665,000, two. Johnson: "When we add divisions, can''t the enemy add divisions? If so, where does it all end?"{6} Wheeler: the bombing will soon have struck all worthwhile fixed targets but the ports; without the added divisions "the momentum will die."{7} By Westmoreland''s account, asked by McNamara how long to wind down: with the optimum force about three years, with the minimum at least five.{8}'
-    n: 'FRUS 1964–68, V, doc. [149](https://history.state.gov/historicaldocuments/frus1964-68v05/d149) (Christian''s notes). [[w.westmoreland-soldier-reports]], 227–28 (the two meetings in the Cabinet Room; the "minimum essential" and the "optimum" forces; asked by McNamara, the time "to wind down our involvement": "With the optimum force, about three years; with the minimum force, at least five"); [[w.mcnamara-in-retrospect]], ch. 9 at nn.30–31 (Westmoreland''s estimates: two, three or five years with 200,000 more, 100,000 more, or 470,000; Wheeler: all worthwhile fixed targets but the ports soon struck). Made public: FRUS 1964–68, V (2002). [[w.gibbons-u-s-government-and]], IV, 613–16 (the hours, 10:35 to 11:50 a.m. and 4:45 to 6:30 p.m.; Rostow''s proposal of a landing near Vinh, by his notes); [[w.herring-lbj-and-vietnam]], 52, 54 (Wheeler and Westmoreland with Johnson; the war might go on five years; Johnson: "When we add divisions can''t the enemy add divisions," "If so, where does it all end?"); [[w.berman-lyndon-johnsons-war]], 34–36 ("nip and tuck"; another 2⅓ divisions, 100,000 men, probably in fiscal 1969; "a war of attrition"; the enemy 285,000, the crossover reached; "a meat grinder"; with 565,000 men three years, with 665,000 two; Wheeler on an invasion of the North and the ports); [[w.drea-mcnamara-clifford-and-the-2011]], 137 (the crossover reached but in the northern provinces; five years with his present forces); [[w.drea-mcnamara-clifford-and-the-2011]], 207 (Wheeler: nearly all the worthwhile fixed targets but the ports soon struck); [[w.barrett-uncertain-warriors]], 81–82 (Westmoreland, Wheeler and Rostow with Johnson in April, no day: Westmoreland "dismayed at even the thought of stopping the bombing program"; Johnson on the 2⅓ divisions); [[w.westmoreland-soldier-reports]], 228. See [[cal.1967-03-18.vietnam]]. To check: McNaughton''s notes, Apr. 27, 1967, Warnke Papers, McNaughton Files, and Rostow''s notes, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 613 n.24; by [[w.herring-lbj-and-vietnam]], 54 n.111); Westmoreland''s historical briefing, Apr. 27, 1967, Westmoreland Papers, U.S. Army Military History Institute (cited by [[w.herring-lbj-and-vietnam]], 54 n.111). Names: Westmoreland, Johnson, McNamara, Rusk, Katzenbach, Vance, Komer, Rostow, Wheeler, Christian. Check: Gibbons quotes the notes as McNaughton''s (IV, 613 n.24); FRUS, as a typed version of Christian''s. Check: Westmoreland gives the minimum essential force as 80,500 more men, 550,500 in all (227).'
+    n: 'FRUS 1964–68, V, doc. [149](https://history.state.gov/historicaldocuments/frus1964-68v05/d149) (Christian''s notes). [[w.westmoreland-soldier-reports]], 227–28 (the two meetings in the Cabinet Room; the "minimum essential" and the "optimum" forces; asked by McNamara, the time "to wind down our involvement": "With the optimum force, about three years; with the minimum force, at least five"); [[w.mcnamara-in-retrospect]], ch. 9 at nn.30–31 (Westmoreland''s estimates: two, three or five years with 200,000 more, 100,000 more, or 470,000; Wheeler: all worthwhile fixed targets but the ports soon struck). Made public: FRUS 1964–68, V (2002). [[w.gibbons-u-s-government-and]], IV, 613–16 (the hours, 10:35 to 11:50 a.m. and 4:45 to 6:30 p.m.; Rostow''s proposal of a landing near Vinh, by his notes); [[w.herring-lbj-and-vietnam]], 52, 54 (Wheeler and Westmoreland with Johnson; the war might go on five years; Johnson: "When we add divisions can''t the enemy add divisions," "If so, where does it all end?"); [[w.berman-lyndon-johnsons-war]], 34–36 ("nip and tuck"; another 2⅓ divisions, 100,000 men, probably in fiscal 1969; "a war of attrition"; the enemy 285,000, the crossover reached; "a meat grinder"; with 565,000 men three years, with 665,000 two; Wheeler on an invasion of the North and the ports); [[w.drea-mcnamara-clifford-and-the-2011]], 137 (the crossover reached but in the northern provinces; five years with his present forces); [[w.drea-mcnamara-clifford-and-the-2011]], 207 (Wheeler: nearly all the worthwhile fixed targets but the ports soon struck); [[w.barrett-uncertain-warriors]], 81–82 (Westmoreland, Wheeler and Rostow with Johnson in April, no day: Westmoreland "dismayed at even the thought of stopping the bombing program"; Johnson on the 2⅓ divisions); [[w.westmoreland-soldier-reports]], 228; [[w.ambrose-nixon]], vol. 2, 103. Check: [[w.ambrose-nixon]], vol. 2, 103, dates Westmoreland''s request for 100,000 more men, 565,000 in all, to late July. See [[cal.1967-03-18.vietnam]]. To check: McNaughton''s notes, Apr. 27, 1967, Warnke Papers, McNaughton Files, and Rostow''s notes, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 613 n.24; by [[w.herring-lbj-and-vietnam]], 54 n.111); Westmoreland''s historical briefing, Apr. 27, 1967, Westmoreland Papers, U.S. Army Military History Institute (cited by [[w.herring-lbj-and-vietnam]], 54 n.111). Names: Westmoreland, Johnson, McNamara, Rusk, Katzenbach, Vance, Komer, Rostow, Wheeler, Christian. Check: Gibbons quotes the notes as McNaughton''s (IV, 613 n.24); FRUS, as a typed version of Christian''s. Check: Westmoreland gives the minimum essential force as 80,500 more men, 550,500 in all (227).'
     src:
       c: 2f116295
       rows:
@@ -13009,6 +13036,7 @@ entries:
         - 'w.barrett-uncertain-warriors 81–82: 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d149: 1, 2, 3, 4, 5, 6, 7'
         - 'w.westmoreland-soldier-reports 228: 8'
+        - 'w.ambrose-nixon vol. 2, 103: 1, 2, 3, 4, 5, 6, 7, 8'
     tags: [name:westmoreland-william, name:johnson-lyndon-b, name:mcnamara-robert-s, name:rusk-dean, name:katzenbach-nicholas, name:vance-cyrus, name:komer-robert-w, name:rostow-walt-w, name:wheeler-earle, name:christian-george]
     time_zone: America/New_York
   - id: cal.1967-04-27.congress
@@ -14333,11 +14361,12 @@ entries:
     thread: china
     also: [elections-1968]
     c: 'Taiwan, a lake resort. Chiang to Nixon, by Nixon''s account: American support for a return to the mainland, an invasion to end the threat of a Chinese bomb, China''s support of the war, and the chance of a Sino-Soviet rapprochement.'
-    n: '[[w.nixon-rn]], 282. Names: Chiang Kai-shek, Nixon. Check: the day.'
+    n: '[[w.nixon-rn]], 282; [[w.ambrose-nixon]], vol. 2, 108. Names: Chiang Kai-shek, Nixon. Check: the day.'
     src:
       c: dc5ea17e
       rows:
         - 'w.nixon-rn 282: all'
+        - 'w.ambrose-nixon vol. 2, 108: all'
     tags: [name:chiang-kai-shek, name:nixon-richard-m, a:polity:roc, a:polity:prc]
     short: Nixon with Chiang
   - id: cal.1967-04.republican-party-congress
@@ -14722,13 +14751,15 @@ entries:
     date: 1967-04
     thread: japan
     also: [elections-1968-nixon]
-    c: 'Japan, on Nixon''s Asian trip, by Nixon''s account. Nixon with Satō, Kishi and other Japanese officials: the United States must stay in Asia and help defend South Vietnam; Japan''s leadership limited by the memory of the war; regional cooperation against the Communist challenge.'
-    n: '[[w.nixon-rn]], 282. See [[cal.1967-04.china]]. Check: the day. Names: Nixon, Satō, Kishi.'
+    c: 'Japan, on Nixon''s Asian trip, by Nixon''s account. Nixon with Satō, Kishi and other Japanese officials: the United States must stay in Asia and help defend South Vietnam; Japan''s leadership limited by the memory of the war; regional cooperation against the Communist challenge.{1} In Tokyo, after three days in the embassy residence, Nixon thanks the maids, butlers, cooks and laundress one by one, telling Price: "They don''t vote, but it means a lot to them."{2}'
+    n: '[[w.nixon-rn]], 282; [[w.ambrose-nixon]], vol. 2, 108, 109. See [[cal.1967-04.china]]. Check: the day. Names: Nixon, Satō, Kishi, Price.'
     src:
-      c: e071895f
+      c: 7982b9be
       rows:
-        - 'w.nixon-rn 282: all'
-    tags: [name:nixon-richard-m, name:sato-eisaku, name:kishi-nobusuke, a:polity:jp, a:polity:us, a:polity:rvn]
+        - 'w.nixon-rn 282: 1'
+        - 'w.ambrose-nixon vol. 2, 108: 1'
+        - 'w.ambrose-nixon vol. 2, 109: 2'
+    tags: [name:nixon-richard-m, name:sato-eisaku, name:kishi-nobusuke, a:polity:jp, a:polity:us, a:polity:rvn, name:price-raymond-k-jr]
   - id: cal.1967-04-30.china-leadership
     when: Apr. 30
     date: '1967-04-30'
@@ -15295,8 +15326,14 @@ entries:
     date: 1967-04
     thread: elections-1968-nixon
     also: [japan, vietnam]
-    c: Nixon tours the Far East, with Price; on the trip Nixon firms his idea of Asian regionalism to guarantee the peace after the war.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 195. With Price the idea later became "Asia After Vietnam," *Foreign Affairs*, an article that impressed serious students of foreign policy (195). See [[cal.1967-04.japan]]. Names: Nixon, Price.'
+    c: 'Nixon tours the Far East, with Price; on the trip Nixon firms his idea of Asian regionalism to guarantee the peace after the war.{1} Price on Nixon''s way: on the plane Price sits on the aisle as a buffer while Nixon, the briefcase on the knee, dips into papers and stares out the window; no real need of briefing on countries or leaders; with leaders mutual deference and little small talk, turning to the world picture and the roles of China, the Soviet Union and the United States; toasts always extemporaneous and sensitive to the host.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 195; [[w.ambrose-nixon]], vol. 2, 108–109. With Price the idea later became "Asia After Vietnam," *Foreign Affairs*, an article that impressed serious students of foreign policy (195). See [[cal.1967-04.japan]]. Names: Nixon, Price.'
+    src:
+      c: 9ff94ed1
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 195: 1'
+        - 'w.ambrose-nixon vol. 2, 108: 1'
+        - 'w.ambrose-nixon vol. 2, 108–109: 2'
     tags: [name:nixon-richard-m, name:price-raymond-k-jr]
   - id: cal.1967-04.vietnam-2
     when: Apr., early

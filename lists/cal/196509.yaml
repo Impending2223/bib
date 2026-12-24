@@ -1727,6 +1727,14 @@ entries:
     also: [france, united-nations]
     c: France joins a Security Council vote asking the Secretary-General to go to India and Pakistan to try to end the war.
     n: '[[w.gaulle-discours-et-messages-vol]], 373 n.1.'
+  - id: cal.1965-09-06.conservation
+    when: Sept. 6
+    date: '1965-09-06'
+    thread: conservation
+    also: [press-and-broadcasting, california]
+    c: '*Newsweek*, "Overcrowd," on Dasmann''s book: with it California''s "self-congratulations turned to agonizing criticism."'
+    n: '[[w.rarick-california-rising]], 349–350 and n. 27. To check: "Overcrowd," Newsweek, Sept. 6, 1965, 67 (cited by [[w.rarick-california-rising]], 350 n.27). Names: Dasmann.'
+    tags: [state:ca, name:raymond-dasmann]
   - id: cal.1965-09-07.state-constitutions-tx
     when: Sept. 7
     date: '1965-09-07'
@@ -3198,8 +3206,13 @@ entries:
     when: Sept. 10
     date: '1965-09-10'
     thread: cuba-bay-of-pigs
-    c: 'Eisenhower, in a *Newsday* interview: "no tactical or operational plan" was even discussed when he turned the presidency over to Kennedy. The paper reports that he stressed there was no decision on how the Cuban forces would be used, if at all; he made no commitments that might bind the new President; the armed refugee group was so small and unprepared that it could easily have been disbanded. He felt Kennedy shared his judgment that the new administration need not rush a decision.'
-    n: '[[w.pfeiffer-official-history-of-the]], III, 200–01, 200 n.43, and 201 n.44. To check: [[w.newsday-1965-09-10]], 50–51 (cited by [[w.pfeiffer-official-history-of-the]], III, 200 n.43, 201 n.44). See [[cal.1960-12.cuba-bay-of-pigs-5]]. Names: Eisenhower, Kennedy. Check: the day of the interview; Pfeiffer says it was held Sept. 10, 1965, the day of the paper he cites.'
+    c: 'Eisenhower, in a *Newsday* interview: "no tactical or operational plan" was even discussed when he turned the presidency over to Kennedy. The paper reports that he stressed there was no decision on how the Cuban forces would be used, if at all; he made no commitments that might bind the new President; the armed refugee group was so small and unprepared that it could easily have been disbanded. He felt Kennedy shared his judgment that the new administration need not rush a decision.{1} Titled "Ike Speaks Out: Bay of Pigs Was All JFK''s"; other leading papers carry it. He had nothing to do with the failure; the attacks on the Chiefs and CIA are "a perversion of history" and a disservice to Kennedy, "who accepted responsibility for the fiasco." Riding to the inauguration he had told Kennedy: "You people will have to decide what to do."{2}'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 200–01, 200 n.43, and 201 n.44; [[w.gellman-president-and-the-apprentice]], 562 (*Newsday*''s "Ike Speaks Out: Bay of Pigs Was All JFK''s"; the article and the ride to the inaugural). To check: [[w.newsday-1965-09-10]], 50–51 (cited by [[w.pfeiffer-official-history-of-the]], III, 200 n.43, 201 n.44). See [[cal.1960-12.cuba-bay-of-pigs-5]]. Names: Eisenhower, Kennedy. Check: the day of the interview; Pfeiffer says it was held Sept. 10, 1965, the day of the paper he cites.'
+    src:
+      c: ba4a2680
+      rows:
+        - 'w.pfeiffer-official-history-of-the III, 200–01, 200 n.43, and 201 n.44: 1'
+        - 'w.gellman-president-and-the-apprentice 562: 2'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
   - id: cal.1965-09-10.latin-america
     when: Sept. 10
@@ -3609,13 +3622,13 @@ entries:
     thread: republican-party
     also: [vietnam]
     c: '*Meet the Press*, NBC. Nixon, back from four days in Saigon: Johnson''s talk of negotiation "has the effect of prolonging the war"; the objective "a free and independent South Vietnam with no reward and no appeasement of aggressors"; more air and sea power against the North.{1} Asked whether he still wants to be President: "I am a very practical man"; the Presidency seeks the man; whoever is chosen in 1968, "very probably ... not going to be me," must be able to win; he feels responsible for the loss of 1960 and the party''s weakness, and works to build it up.{2}'
-    n: '[[w.nixon-rn]], 271; [[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-01-26.vietnam]]. Names: Nixon, Johnson. Check: the day; Nixon puts the program after his return from Saigon in September, and the Library of Congress''s inventory of the program has him on Sept. 12 and Nov. 21.'
+    n: '[[w.nixon-rn]], 271; [[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-01-26.vietnam]]. Names: Nixon, Johnson, Chotiner. Check: the day; Nixon puts the program after his return from Saigon in September, and the Library of Congress''s inventory of the program has him on Sept. 12 and Nov. 21.'
     src:
       c: 2f9237d8
       rows:
         - 'w.nixon-rn 271: 1'
         - 'w.witcover-resurrection-of-richard-nixon 115: 1, 2'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:saigon, a:polity:rvn]
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:saigon, a:polity:rvn, name:chotiner-murray-m]
   - id: cal.1965-09-12.vietnam-force-levels
     when: Sept. 12
     date: '1965-09-12'
@@ -3746,6 +3759,19 @@ entries:
     c: The Central Committee's managing office proposes dachas for retired first secretaries and other leading party workers, and a month's salary of material aid to all first secretaries of obkoms, krai committees and republics' central committees.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 127–28 (the editors'' nn.103–104). Made public: 2016. Check: the place.'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1965-09-12.republican-party-2
+    when: Sept. 12
+    date: '1965-09-12'
+    thread: republican-party
+    also: [vietnam]
+    part_of: cal.1965-09-12.republican-party
+    c: 'On *Meet the Press*: Nixon is more optimistic than eighteen months ago, foreseeing military victory in "two or three years of intensive activity"; asks bombing of military targets around Hanoi, a naval blockade of Haiphong and perhaps 200,000 men; "victory" a settlement like Korea''s in 1953, South Vietnam independent and secure, no "liberation" of the North.'
+    n: '[[w.ambrose-nixon]], vol. 2, 69. See [[cal.1965-09-12.republican-party]]. Names: Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Chotiner, later: Nixon felt the party had been good to him and had to help it as a national leader; that it helped Nixon politically was "a calculated risk he''d have to take" ([[w.ambrose-nixon]], vol. 2, 69).'
+    tags: [name:nixon-richard-m]
   - id: cal.1965-09-12.soviet-union-leadership-2
     when: Sept. 12
     date: '1965-09-12'
@@ -8797,6 +8823,14 @@ entries:
     c: Hu Qiaomu's 胡乔木 twenty-six poems appear in the Renmin ribao, Sept. 29, and Hongqi no. 11, Oct. 1.
     n: '[[w.kang-sheng-nianpu]], 373. The order: after [[cal.1965-09-15.china-leadership-5]], [[w.kang-sheng-nianpu]], 372–373. See [[cal.1965-09-15.china-leadership-5]]. To check: [[w.zedong-jianguo-yilai-mao-zedong]], 11, 450 (cited by [[w.kang-sheng-nianpu]], 373 n.1855). Names: Hu Qiaomu.'
     tags: [polity:prc, name:hu-qiaomu]
+  - id: cal.1965-09-29.california
+    when: Sept. 29
+    date: '1965-09-29'
+    thread: california
+    also: [civil-disorders-watts]
+    c: A man writes Brown that he has sent the NAACP $1 so that Brown may count himself an "honorary Negro."
+    n: '[[w.rarick-california-rising]], 338 and n. 89. To check: Jim Alexander to Winslow Christian, memorandum, Sept. 29, 1965, EGB Papers, carton 754, folder 6 (cited by [[w.rarick-california-rising]], 338 n.89). Names: Brown. Check: that the memorandum is the letter''s source and date.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1965-09-30.alabama
     when: Sept. 30
     date: '1965-09-30'
@@ -9958,8 +9992,13 @@ entries:
     place: tokyo
     thread: vietnam
     also: [elections-1968-nixon]
-    c: 'Tokyo and Saigon. Nixon in Tokyo, taking in Johnson by inference: "constant repetition by the United States of a desire to negotiate prolongs the war in Vietnam"; in Saigon he calls peace overtures "loose talk."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-09-12.republican-party]]. Names: Nixon, Johnson. Check: the days.'
+    c: 'Tokyo and Saigon. Nixon in Tokyo, taking in Johnson by inference: "constant repetition by the United States of a desire to negotiate prolongs the war in Vietnam"; in Saigon he calls peace overtures "loose talk."{1} Antiwar demonstrators in the United States "create grave miscalculations in North Vietnam and Communist China as to the will and to the unity of the United States"; the President''s willingness to negotiate is "a sign of weakness that has actually prolonged the war."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 115; [[w.ambrose-nixon]], vol. 2, 68. See [[cal.1965-09-12.republican-party]]. Names: Nixon, Johnson. Check: the days.'
+    src:
+      c: d0f78443
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 115: 1'
+        - 'w.ambrose-nixon vol. 2, 68: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1965-09.maryland
     when: Sept.
@@ -9989,3 +10028,34 @@ entries:
     c: 'Republican leaders meeting assure Agnew of party endorsement, nearly by default, if he runs for governor. To the press: he will "seriously consider" it if a Democratic primary fight looks imminent in early 1966, holding himself open also for county executive or nothing.'
     n: '[[w.witcover-white-knight]], 123. Names: Agnew.'
     tags: [name:agnew-spiro-t]
+  - id: cal.1965-09.press-and-broadcasting-4
+    when: Sept.
+    date: 1965-09
+    thread: press-and-broadcasting
+    also: [vietnam]
+    c: 'The *New York Times*, an editorial: Nixon is "off base" in opposing a settlement with concessions by both sides, chases the "illusion of unconditional surrender by North Vietnam", and the remarks are "tragically harmful."'
+    n: '[[w.ambrose-nixon]], vol. 2, 69. To check: *New York Times*, Sept. 8, 1965 (cited by [[w.ambrose-nixon]], vol. 2, 69 n.30). Names: Nixon. Check: the day.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1965-09.vietnam-4
+    when: Sept.
+    date: 1965-09
+    thread: vietnam
+    part_of: cal.1965-09.vietnam-3
+    c: Saigon. Nixon, after talks with American and South Vietnamese officials in three days in South Vietnam, says talk of "negotiations that would reward aggression" encourages the enemy, discourages friends and confuses neutrals; 125,000 troops will be enough; calls again for more bombing and predicts two or three more years of war.
+    n: '[[w.ambrose-nixon]], vol. 2, 69. See [[cal.1965-09.vietnam-3]]. Names: Nixon, Johnson. Check: the day.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b]
+  - id: cal.1965-09.civil-disorders-watts
+    when: Sept.
+    date: 1965-09
+    thread: civil-disorders-watts
+    also: [california]
+    c: 'A month after the riots, at a cocktail party in a northern California suburb, Brown hears fear: one guest boasts of a new Smith & Wesson, another says her pistol fits in her purse, a third that rioters should be shot.'
+    n: '[[w.rarick-california-rising]], 335-336 and n. 79. To check: Brown, *Reagan and Reality*, 116-117 (cited by [[w.rarick-california-rising]], 336 n.79). Names: Brown.'
+    tags: [state:ca, name:brown-edmund-g]
+  - id: cal.1965-09.cuba-bay-of-pigs
+    when: Sept.
+    date: 1965-09
+    thread: cuba-bay-of-pigs
+    c: Eisenhower writes Guggenheim, on receiving a copy of the published article, that it is "accurate" and he hopes it will "help settle some misapprehensions."
+    n: '[[w.gellman-president-and-the-apprentice]], 562. To check: Eisenhower to Guggenheim, Sept. 13 and Oct. 23, 1965, B 30, 1965 Principal File, DDE (cited by [[w.gellman-president-and-the-apprentice]], 562). Names: Eisenhower, Guggenheim. Check: which of the two letters.'
+    tags: [name:eisenhower-dwight-d, name:harry-guggenheim]

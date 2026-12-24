@@ -5022,14 +5022,12 @@ Days and names to fix:
 - cal.1962-07-13.europe-and-the-alliance-3 and cal.1962-07-13.west-germany-2: whether telegram 2454 (AAPD 1962, no. 286, 1284 n.8) is also the answer to Lilienfeld on the Berlin plans (no. 281, 1259 n.27).
 
 ## DDF 1962, II, nos. 1-18, part (ddf-1962-2-r01, merged Dec. 24, 2026)
-
 - French telegrams and despatches the notes of DDF 1962, II, nos. 1, 3, 4, 8, 12, 14 and 18 name: registered as witnesses, none read.
 - *L'Année politique* 1962 and *Le Monde*, July 3-12, 1962: de Gaulle and Adenauer's visit.
 - cal.1961.comecon: DDF 1962, II, no. 3, 7 nn.2-3 puts the Romanian Central Committee session in December 1961 (Check entered); the Bucharest telegrams of Dec. 8 and 12, 1961.
 - cal.1962-06-06.comecon: the close, June 9 by DDF 1962, II, no. 3, 6 n.2 (Check entered); the communiqué in *Articles et documents*, no. 01257.
 
 ## DDF 1962, II, nos. 20-47, part (ddf-1962-2-r02, merged Dec. 24, 2026)
-
 - Nos. 44-46 (Aug. 9 credentials, Aug. 11 audience: Mauritania, frontiers; pp. 132-134) were not assigned to this run: unless another run has them, they are untold.
 ## Dva tsveta vremeni, vol. II, pp. 165-231, 386-439, 514-576 (dva-2a, 2b, 2c, Sonnet readers, merged Dec. 23, 2026)
 ### The Soviet Union
@@ -5094,7 +5092,6 @@ Days and names to fix:
 - cal.1968-01.civil-rights-organizations: Witcover prints "Stokely Primary" (231); the Washington and Lee session's date and words in the local or national press of Jan. 1968.
 
 ## Buchanan, The Greatest Comeback, pp. 289-380 (b18-buchanan-3, merged Dec. 24, 2026)
-
 - LeMay's remark that more were "scorched and boiled and baked to death" at Tokyo on Mar. 9-10, 1945, than at Hiroshima and Nagasaki (p. 350): the page does not say when he said it. Look in LeMay's own writings. Concerns cal.1968-10-03.elections-1968.
 - Agnew's attack on the networks and press (p. 367) is entered as 1969 with a Check for the day.
 - Johnson's "great beast" remark to George Ball (p. 332) is entered as 1968; look for the record of the remark (Ball's memoir).
@@ -5103,7 +5100,6 @@ Days and names to fix:
 - The Dec. 4, 1967 press memorandum (p. 377): whose hand the marginal note is, and who "D.C." is (cal.1967-12-04.elections-1968-nixon).
 
 ## Gellman, Campaign of the Century, pp. 217-269 (b18-gellman-c-3, merged Dec. 24, 2026)
-
 - Chapters 18-20 (pp. 270-323: the recount, fraud charges, Key Biscayne and after): not read; go on from p. 270.
 - cal.1960-10-01.elections-1960-kennedy-4: Gellman (p. 218) dates the Minneapolis questions four days after Sept. 26; the Public Papers have Oct. 1.
 - cal.1960-11-09.elections-1960-9 and -10: other words from Kennedy after Nixon's statement (p. 254), and Nixon's waking at 6:00, not 6:30 (p. 255).
@@ -5111,7 +5107,6 @@ Days and names to fix:
 - cal.1960-11-08.elections-1960-count-27: the agent called Robert Sherwood (p. 251) against Jack Sherwood in *Six Crises*.
 
 ## Witcover, White Knight, pp. 3-115 (b18-white-knight-1, merged Dec. 24, 2026)
-
 - Baltimore *Sun* accounts of the Steinbock ouster and telephone call (1964, September 1965), of the brokers of record (1965) and of the Holofcener affair (Nov.–Dec. 1963).
 - Court record of State v. Grogg and the Maryland Court of Appeals decision (voir dire question); the federal habeas decision.
 - The Supreme Court reversal of the Gwynn Oak disorderly-conduct convictions.
@@ -5119,7 +5114,6 @@ Days and names to fix:
 - Gene Oishi's *Sun* interview with Agnew, April 1968.
 
 ## Witcover, White Knight, pp. 116-233 (b18-white-knight-2, merged Dec. 24, 2026)
-
 - The vote for Agnew for Vice President (cal.1968-08-08.elections-1968-miami-15): Witcover 1,120, CQ 1,119.
 - The date of the Order of Ahepa dinner, Mar. 1968 (cal.1968-03.elections-1968-republican-nomination-4), and whether Maryland's caucus was Aug. 3 or Aug. 5 (cal.1968-08-03.elections-1968-miami-8, cal.1968-08-05.elections-1968-miami-8): the press.
 - The inauguration day of Jan. 1967 (cal.1967-01.maryland-3) and the day H. Rap Brown was freed on bond (cal.1967-07.civil-disorders-2): the Baltimore *Sun*.
@@ -7178,3 +7172,53 @@ Each awaits a source that gives its time; the book gives none.
 - The nine pages of the CIA report on Vang Pao's forces not printed (XXVIII, doc. 303; cal.1967-07-29.laos-6).
 - No record of the Aug. 1 luncheon found by FRUS: Tom Johnson's and Christian's notes (cal.1967-08-01.middle-east-six-day-war-aftermath-2).
 - Eshkol's letter of June 5 to Johnson itself (quoted in XIX, doc. 396; cal.1967-06-05.middle-east-six-day-war-51).
+## Witcover, White Knight, pp. 234-285 (b18-white-knight-3, merged Dec. 24, 2026)
+- Agnew's pride and loyalty, as his friends give them (p. 236): no source dates it.
+- The first "dump Agnew" stories (p. 243) and the Spiro Agnew watch, sweat shirts, dolls and toys (p. 285): dated only to "later, as Vice-President" and "in time", no year. The reader of pp. 286 on, or the press.
+- Days not given: the Ware resignation and the Maryland Democrats' suit (p. 238, and the suit's court and outcome); Agnew's San Francisco war-plan claim and Cleaver remarks (pp. 254, 262); the Fort Worth speech (p. 250); Matsunaga's floor speech (p. 258); the Staunton statement and the third *Times* editorial (pp. 274-275). The Congressional Record, the *Times* and the Baltimore *Sun* would give them.
+- The *Times* items of Oct. 22 to Nov. 4 and Homan's Post story of Sept. 22 are registered as witnesses, not read.
+## Rarick, California Rising, pp. 1-6, 113-254 (b18-rarick-1, merged Dec. 24, 2026; notes/book-checks/rarick-california-rising.md)
+- Undated in the book, the oral histories to date them: Brown's "Damned attractive fellow" of Kennedy to Bart Lytton (p. 190); Ribicoff's question at a San Francisco dinner (p. 203); the stair-stepped water price with a surcharge on big landowners (p. 226); Abbott Goldberg on water and birth control (p. 227).
+- Sacramento, Bakersfield and San Francisco newspapers, Brown's diary, news conference transcripts and the UC and Brown papers named in the notes: not read (witness rows, `open`).
+- The day of the Master Plan special session's opening (1960): 1960 First Extraordinary Session journals.
+- The Journal of the Senate for the Mar. 9-10 vote on the abolition bill (cal.1960-03-10.crime-and-hijacking-chessman).
+- cal.1960-05-15.states-and-cities: whether the Western Governors' Conference met at Olympia or Bainbridge Island.
+## HoSang, *Racial Propositions* (b18-hosang, merged Dec. 24, 2026)
+- cal.1960.open-housing-5, cal.1968.desegregation-schools-3: the years, and the Richmond and Pasadena opposition; look in the school boards' records.
+- cal.1966.elections-1966-21: the year and occasion of Reagan's South Carolina remark; Boyarsky, *Rise of Ronald Reagan*, 205.
+- [[w.hosang-racial-propositions]], 24-37 and parts of 105-129: searched, not read.
+## Ambrose, Nixon, vol. 2, pp. 11-132 (b18-ambrose-2, merged Dec. 24, 2026; notes/book-checks/ambrose-nixon.md)
+- The Nixon Vice-Presidential Papers, Eisenhower Library, Seaton Papers and Mundt Papers items the notes name (registered as witnesses).
+- Third reader: Cannon, *Reagan*, Ewald, *Eisenhower the President*, and Ambrose, *Nixon: The Education of a Politician*, have no card; registered as witnesses, not held (pp. 119-127 notes, p. 116 n.31).
+- The letters and press items of the notes to chapters four to six are registered as witnesses, none read.
+- cal.1966-02.elections-1966-2: Ambrose (vol. 2, 61) gives "They don't like me, but they tolerate me" without a date (cited on the entry).
+- cal.1965.vietnam-2: the date and source of Johnson's San Francisco warning and Fulbright's "piss-ant country" (vol. 2, 78).
+- cal.1965.vietnam-3: the date of Rusk's Munich likeness (vol. 2, 78).
+- cal.1962-11-09.republican-party: Smathers on Nixon and Rebozo (p. 14); Hess's words (p. 14); Klein on the receiving lines (p. 15).
+- cal.1963-10-31.antisubversion: the date of Otepka's refusal to clear Walt Rostow (p. 29); Gill, *The Ordeal of Otto Otepka*.
+- cal.1967-12-20.elections-1968-nixon: the day and paper of Nixon's words on open housing (p. 124).
+- cal.1968-01.elections-1968-nixon-4: the date of David Eisenhower's letter (p. 131).
+- cal.1963-11.assassination-15: Marina Oswald's testimony, for the date; the calendar has nothing of it under April 1963.
+## Ambrose, Nixon, vol. 2, pp. 133-245 (b18-ambrose-3, merged Dec. 24, 2026; notes/book-checks/ambrose-nixon.md)
+- The New York Times issues, the Nixon-Davis and Eisenhower-Nixon letters, the Haldeman, Rostow and Finch interviews and the Hammond study cited in the notes of chapters 7 and 8: witness rows registered, none read. Entries cited at those notes.
+- cal.1968-02-13 and cal.1968-03-11: Ambrose's 206,000 against the series' 205,000 (p. 144).
+- cal.1961.robert-kennedy: vol. 2, 172, on the purpose of the Hughes-loan inquiry against vol. 1, 599; the dates of the IRS audit.
+- cal.1968-03-04.vietnam: the day of Clifford's "more men, more bombs, and more killing" (p. 147); where to look: Clifford, Counsel to the President.
+- Johnson's and Nixon's "I'm not going to be the first President to lose a war" (p. 231, also p. 195): the book gives no date, so it waits for a source that does; not yet read, the Public Papers and Nixon's speeches.
+- Ambrose's vote figures (p. 220) differ from the official count; a Check is set.
+- Ambrose puts the B'nai B'rith speech in Chicago (p. 188); a Check is set.
+- p. 203: "four days after" Oct. 25 for the Texas speech against note 10's New York Times of Nov. 2; a Check is set.
+- p. 209: the "fastest, loosest tongue" attack dated Oct. 23 against the series' Oct. 24; a Check is set.
+- The newspaper issues, Johnson Library memoranda, Eisenhower Library letters and interviews of notes 672-675: registered, none read.
+## Rarick, California Rising, pp. 255-384 (b18-rarick-2, merged Dec. 24, 2026; notes/book-checks/rarick-california-rising.md)
+- cal.1964-02-05.california-4: the petitions' filing about Feb. 4 against HoSang's signature gathering from February and filing in March; where: Sacramento Bee, Feb. 5, 1964; the Secretary of State's certification.
+- cal.1962-10.california: the note cited for the mid-October declaration is dated Jan. 7, 1962; where: San Francisco Chronicle, Jan. 7, 1962 and 1963.
+- cal.1964-04-06.elections-1964-primaries: p. 280 n. 30 prints the tape's year as 1994, n. 32 gives Apr. 6, 1964; where: LBJ tape WH6404.03.
+- cal.1963.consumers: the publication date of Mitford, The American Way of Death.
+- Weinberg's "no one over thirty" (p. 299): no day or year; where: San Francisco Chronicle, late 1964.
+- Undated: Brown's "married to a beautiful shrew" (p. 341); the Santa Barbara News-Press editor's Pulitzer (p. 342); Unruh's "President" and Yorty's "rather give a speech than eat" (p. 347); Ida Brown's Social Security filing (p. 353).
+## Gellman, *The President and the Apprentice*, pp. 402-570 (b18-gellman-a, merged Dec. 24, 2026)
+### A unit whose year is not given
+- p. 492 (Roy Rubottom, oral history, JFD OH: Dulles and Herter compared) and p. 518 (Robert Cushman, oral history: the classified briefcases): the book gives no interview date. Find the dates of the interviews; p. 411's A. Philip Randolph oral history (LBJ Library) the same.
+- p. 432: Squire Behrens's oral history (CCOH) on Knowland in 1958: no interview date.
+- p. 533: Earl Mazo, returning to the Warsaw ghetto "several years later" than 1959, sees the monument built; the year of the return is for Mazo's own account (note 83).
