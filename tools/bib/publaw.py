@@ -18,7 +18,7 @@ then-current U.S. Code pincites (positive law or otherwise)")
  4. Which sections: those the act's own sections went to, by the Library's chapters. A run of new sections, one following
     another, is given by its ends ("42 U.S.C. §§ 2000a–2000h-6"), with up to two stray sections of the chapter before
     or after it; else up to three sections are listed (six where the act touched one chapter alone). Past three groups,
-    only the runs are given, up to three, and the rest are "scattered sections of 5 and 28 U.S.C."; an act that only
+    only the runs are given, up to three, each at least a sixth of what the act touched, and the rest are "scattered sections of 5 and 28 U.S.C."; an act that only
     amends, here and there, as a tax act does, is scattered sections altogether. A note under a section ("§ 1101 note")
     is given only where the act has nothing else. The edition is given once, at the end.
  5. An act since rewritten whole (the Elementary and Secondary Education Act) stands in Table III by its present text
@@ -247,6 +247,16 @@ def _spell(g, most):
     return (_parts(g), False) if len(g) <= most else (None, False)
 
 
+def _weight(g):
+    """How many sections: '1651-1656' is six."""
+    return sum(max(1, key(l)[0] - key(f)[0] + 1) for f, _, l in g)
+
+
+def held(t):
+    """§ kept with its number at a line's end, on the page only."""
+    return t.replace("§ ", "§\u00a0")
+
+
 def _parts(g):
     g = sorted(g, key=lambda x: key(x[0]))
     xs = [(f if l == f else f"{f}–{l}") + (" note" if n else "") for f, n, l in g]
@@ -278,11 +288,12 @@ def code(pl, sec=None):
     for (t, url), g in groups.items():
         text, run = _spell(g, 6 if len(groups) == 1 else 3)
         if text:
-            done.append((run, len(g), t, url, text))
+            done.append((run, _weight(g), t, url, text))
         else:
             rest.append(t)
     if len(groups) > 3:
-        runs = sorted((x for x in done if x[0]), key=lambda x: -x[1])[:3]
+        least = sum(map(_weight, groups.values())) / 6
+        runs = sorted((x for x in done if x[0] and x[1] >= least), key=lambda x: -x[1])[:3]
         rest += [x[2] for x in done if x not in runs]
         done = runs
     cites = []
@@ -316,4 +327,4 @@ def with_code(e, n):
         first = "Codified " + got[0][2]
     else:
         first = "; ".join(f"{v} Stat. {p} {'codified ' if not k else ''}{x}" for k, (v, p, x) in enumerate(got))
-    return f"{first}. {n}" if n else first + "."
+    return held(first) + (f". {n}" if n else ".")

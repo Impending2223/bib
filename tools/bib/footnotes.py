@@ -182,6 +182,7 @@ def _line(series, e, unit, lk):
         law = publaw.at(vol, page, url)
         code = publaw.code(law, publaw.section_at(before) if pin else None) if law else None
         if code:
+            code = publaw.held(code)
             full += f" (codified at {code})" if not code.startswith("scattered") else f" (codified in {code})"
         short = f"{pls}[{vol} Stat. at {pin[2:] or page}]({url})"
         return dict(kind="line", key=f"stat:{vol}:{page}", pin="", paren="", text=full, full=full, short=short,

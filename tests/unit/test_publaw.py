@@ -27,7 +27,7 @@ def script(name):
 
 def plain(x):
     import re
-    return re.sub(r"\]\([^)]*\)", "]", x)
+    return re.sub(r"\]\([^)]*\)", "]", x).replace("\u00a0", " ")
 
 
 @pytest.mark.parametrize("day, want", [("1958-08-23", "(1958)"), ("1960-07-06", "(1958 Supp. II)"), ("1963-12-31", "(1958 Supp. V)"),
@@ -49,6 +49,11 @@ def test_a_new_chapter_is_a_run_and_moved_sections_go_back():
     assert plain(publaw.code("88-352")).startswith("[42 U.S.C. §§ 2000a–2000h-6]")
     assert plain(publaw.code("88-365")) == "[49 U.S.C. §§ 1601–1611] (1964)"
     assert "uscode1964-009042021" in publaw.code("88-352")
+
+
+def test_the_acts_own_chapter_leads():
+    assert plain(publaw.code("89-670")).startswith("[49 U.S.C. §§ 1651–1659]")     # the Transportation Act
+    assert plain(publaw.code("88-272")) == "scattered sections of 26 and 42 U.S.C. (1964)"      # a tax act amends
 
 
 def test_a_section_is_pinned():
