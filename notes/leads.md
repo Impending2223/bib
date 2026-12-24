@@ -3907,3 +3907,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Names
 
 - `sources/people.yaml` `liao-wenyi` (Thomas Liao) carries polity prc, though FRUS 1961–63, XXII, doc. 32 n.1 shows him an exile in Japan: check the row.
+
+## FRUS, June 22-26, 1961 (patch `2026-12-22-frus-1961-06-7-sonnet`; merger's copy, Dec. 24, 2026)
+
+### The calendar
+
+- `cal.1961-06-23.trade`: answers the June 20-22 lead: "Jacques" is S. B. Jacques (E/OR), by FRUS VII-IX microfiche supp., doc. 447. "Vincent" read as Carl Vinson and "Dorn" as W. J. Bryan Dorn: confirm.
+- The documents named in FRUS's notes and not held stand behind "To check:" on their entries and as witness rows (Confe 210 and 279 and 751J.00 telegrams; Stevenson's memorandum of June 27 and letter of July 3; Battle's June 30 and Rusk's July 9 memoranda; JCSM-431-61; telegram 557 from Conakry; Lleras's June 21 memorandum, Mudd Library).
+- `cal.1961-06-24.thailand-4`: the days of the evacuation of the Chinese Nationalist irregulars from Burma, Laos and Thailand (XXIII, doc. 5) are wanted from another source.
+- `cal.1961-06-24.testing`: the date of Galbraith's memorandum to the President on resuming tests (XXV, doc. 125 quotes it).
+- `cal.1961-06-30.cuba-2`: who "Joe" is, writer of the July 5 note to Hilsman (X-XII microfiche supp., doc. 266).
+- State circular 2042 (June 17), USUN 1275 (June 19) and 1304 (June 30) on the disarmament talks are in the VII-IX microfiche supplement: for that volume's reading.
