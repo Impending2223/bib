@@ -5064,3 +5064,11 @@ Undated in the book, for another source:
 - No. 469, 2019 n.20: Khrushchev's remarks to Kroll, Udall and Pittermann are given only by reference (docs. 353, 370 n.69, 373 n.5), which belong to their readers.
 - No. 469, 2023: Alsop's account of a false Soviet assurance to Kennedy before the crisis, which Grewe cites and Tyler confirms; the column is not given (`cal.1962-11-30.europe-and-the-alliance-6`).
 - Notes of nos. 451-475: printed texts the editors give for wording (FRUS 1961-63, VI and XI; Kabinettsprotokolle 1962; AAPD 1963, I, doc. 11; Spaak, *Memoiren*) stand behind "To check:" on the entries concerned.
+
+## DDF 1962, II, nos. 175-197 in part (ddf-1962-2-r08, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r08-sonnet.md)
+
+- The French records the notes name and do not print are witness rows, none read (closed archive).
+- *L'Année politique 1962* is cited by these notes for the Franco-Algerian talks, Algerian immigration, the Congo, Berlin, the NATO session and the French elections; not held.
+- II, 515 n.1: the Live Oak plan, D.D.F. 1960, I, no. 102 (for that volume's reader).
+- `cal.1962-12-14.cuba-6`: whether the New York speech the DDF editors quote on Cuba is the Economic Club address (`cal.1962-12-14.economy`); 1962 Pub. Papers 875.
+- `cal.1962-08-15.africa-algeria-morocco-9`: whether Jeanneney's Aug. 15 intervention (II, 487) is the dinner talk of II, no. 50 (`cal.1962-08-15.africa-algeria-morocco-5`).
