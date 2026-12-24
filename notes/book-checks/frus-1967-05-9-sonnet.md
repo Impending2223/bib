@@ -34,3 +34,5 @@ The list was made by going through each document and its footnotes beside the li
 All 78 adds and the rewrite set beside the text of the 21 documents. Mended in the patch: wording and substance in about 35 entries; the held keys ansary-hushang, geva-joseph, parker-richard-b; "Johnson" as printed restored in XIX, 69 and 81; the parts of the rewritten line that only Drea gives named on its cite; XII, 341 n.5 (the House vote of Aug. 30, 1966) cited on cal.1966-08-30.transportation.
 
 At the merge: cal.1967-05-25.middle-east-six-day-war (Eugene Rostow and Eban) is told by frus-1967-05-8's entry on the dinner and private talk after Rusk (XIX, 64 n.2); make the add a cite there and drop its ledger row. leaveouts.py, fold.py and the people rows to follow.
+
+Merged (Dec. 24): the Rostow-Eban talk is cited on cal.1967-05-25.middle-east-six-day-war-26; the undated memorandum is cal.1967-05.middle-east-six-day-war-5. The two "Records not reached" rows below are settled by frus-1967-05-8; no lead or press line to carry over.

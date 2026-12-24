@@ -34,24 +34,19 @@ ops:
       thread: middle-east-six-day-war
       also:
       - syria
-      c: Smythe, from Damascus, argues that the only U.S. commitment to the area is to oppose aggression from any source, and that this should include an "aggressive act reopen Straits of Tiran."
+      c: Smythe, from Damascus, argues that the only U.S. commitment to the area is to oppose aggression from any source, and that such aggression should include an "aggressive act reopen Straits of Tiran."
       n: '[FRUS 1964–68, XIX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v19/d117) (n.4; telegram 1200). Made public: FRUS 1964–68, XIX (2004). To check: telegram 1200 from Damascus, May 29 (cited by FRUS 1964–68, XIX, doc. 117 n.4). Names: Smythe.'
       tags:
       - name:smythe-hugh-h
-- add:
-    entry:
-      id: cal.1967-05-31.middle-east-six-day-war-36
-      when: May 31
-      date: '1967-05-31'
-      place: washington
-      thread: middle-east-six-day-war
-      also:
-      - israel
-      c: 'Harman calls on Eugene Rostow, at Harman''s request, and reads the joint maritime declaration: he dislikes its reference to the Security Council, which could stall the whole problem there indefinitely, asks why it omits the 1958 Law of the Sea convention, and doubts the French would join the naval exercise, whatever they sign. Rostow: the U.S. seeks first to resolve it through the UN; many states have not signed the convention; the last paragraph, setting the issue in the context of 1957, matters more.'
-      n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). The call is told May 31 in the telegram of June 1, sent to Tel Aviv. Names: Harman, Eugene Rostow.'
-      tags:
-      - name:harman-avraham
-      - name:rostow-eugene
+- add-words:
+    id: cal.1967-05-31.middle-east-six-day-war-13
+    after: end
+    words: 'Harman, calling at his own request that afternoon, dislikes the declaration''s reference to the Security Council, which could conceivably stall the whole problem there indefinitely, asks why it omits the 1958 Law of the Sea convention, and doubts the French would join the naval exercise, whatever they sign. Rostow: the U.S. seeks first to resolve it through the UN; many states have not signed the convention; the last paragraph, setting the issue in the context of 1957, matters more.'
+    item: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108) (telegram of June 1, the call of May 31)'
+- also:
+    id: cal.1967-05-31.middle-east-six-day-war-13
+    add:
+    - israel
 - add:
     entry:
       id: cal.1967-05-31.middle-east-six-day-war-37
@@ -62,15 +57,42 @@ ops:
       also:
       - israel
       - britain
-      part_of: cal.1967-05-31.middle-east-six-day-war-36
-      c: 'Harman asks what the U.S. does next, how long the Council action will drag, and when and by what test the Strait will be forced. Rostow: Goldberg presses for disposition of his motion, the U.S. firm on paragraph 14 of the Secretary-General''s report, on belligerency; Nasser, if he can hold his victory at Sharm al-Sheikh, would in his view be inclined to keep what he has, risk no more and turn on the moderate Arab states rather than Israel; testing the announced blockade is crucial to the status quo ante. Two plans are under study, an unescorted ship and an escorted one; force is a difficult question, who uses it first and how shaping the outcome; measured response applies, and this is being studied very carefully. U.S. policy, still ad referendum: the international community takes up the Gulf of Aqaba apart from the Arab-Israeli conflict; Israel should not strike first. The U.S. joins Britain in proposing the declaration overnight and moves ahead on consulting Congress.'
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'Harman asks what the U.S. does next, how long the Council action will drag, and when and by what test the Strait will be forced. Rostow: Goldberg presses for disposition of his motion, the U.S. firm on paragraph 14 of the Secretary-General''s report, on belligerency; Nasser, if he can hold his victory at Sharm al-Sheikh, would in his view be inclined to keep what he has, risk no more and turn on the moderate Arab states rather than Israel; testing the announced blockade is crucial to getting back to the status quo ante.'
       n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Eugene Rostow, Goldberg, Nasser.'
       tags:
+      - ok:fields-time
       - name:harman-avraham
       - name:rostow-eugene
       - name:goldberg-arthur-j
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1967-05-31.middle-east-six-day-war-43
+      when: May 31
+      date: '1967-05-31'
+      place: washington
+      thread: middle-east-six-day-war
+      also:
+      - israel
+      - britain
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'Rostow to Harman: two plans are under study, an unescorted ship and an escorted one; force is a difficult question, who uses it first and how shaping the outcome; this is being studied very carefully, and in all planning measured response applies. U.S. policy, still ad referendum: the international community takes up the Gulf of Aqaba apart from the Arab-Israeli conflict; Israel should not strike first. The U.S. joins Britain in proposing the declaration overnight and moves ahead on consulting Congress.'
+      n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Eugene Rostow.'
+      tags:
       - ok:fields-time
+      - name:harman-avraham
+      - name:rostow-eugene
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-05-31.middle-east-six-day-war-38
@@ -81,13 +103,39 @@ ops:
       also:
       - israel
       - jordan
-      part_of: cal.1967-05-31.middle-east-six-day-war-36
-      c: 'After talk on Jordan, Harman: Israel understands the planes the U.S. gave Jordan are for training and defense against Syria, not for use against Israel, and now expects them withdrawn. Nasser might refrain from attacking Israel and turn to oil and the moderate Arabs, but none should underestimate the irrational passion sweeping the Arab world; the military position worsens daily. Since May 22 Washington has asked Israel not to act alone, when from Israel''s view it would have been logical to test the blockade quickly and use self-defense; Israel gave the U.S. ten days and only today heard of a final decision on the draft declaration. To Israel blockade is belligerence, and nothing shows Nasser means to stay where he is. Nasser spoke first of the status quo ante 1956, to Israel terrorist attacks and blockade, then of that before 1948; he has a pact with Jordan; Iraqis move into Jordan and are airlifted to Egypt, all of strategic significance. Israel is not reassured by a view taken thousands of miles away: nobody can be sure what Nasser will do.'
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'After talk on Jordan, Harman: Israel understands the planes the U.S. gave Jordan are for training and defense against Syria, not for use against Israel, and now expects them withdrawn. Nasser might rationally refrain from attacking Israel and turn to oil and the moderate Arabs, but none should underestimate the irrational passion sweeping the Arab world; the military position worsens daily and Israel faces a mounting array of force. Since May 22 Washington has asked Israel not to act alone, when from Israel''s view it would have been logical to test the blockade quickly and use self-defense; Israel gave the U.S. ten days and only today heard of a final decision on the draft declaration.'
       n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Eugene Rostow, Nasser.'
       tags:
       - name:harman-avraham
       - name:rostow-eugene
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1967-05-31.middle-east-six-day-war-44
+      when: May 31
+      date: '1967-05-31'
+      place: washington
+      thread: middle-east-six-day-war
+      also:
+      - israel
+      - jordan
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'Harman: to Israel blockade is belligerence, and nothing shows Nasser means to stay where he is. More alarming, Nasser spoke first of the status quo ante 1956, to Israel terrorist attacks and blockade, then of that before 1948; he has a pact with Jordan; Iraqis move into Jordan and are airlifted to Egypt, all of strategic significance. Israel is not reassured by a view taken thousands of miles away: nobody can be sure what Nasser will do.'
+      n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Nasser.'
+      tags:
+      - name:harman-avraham
+      - name:nasser-gamal-abdel
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-05-31.middle-east-six-day-war-39
@@ -97,14 +145,19 @@ ops:
       thread: middle-east-six-day-war
       also:
       - israel
-      part_of: cal.1967-05-31.middle-east-six-day-war-36
-      c: 'Rostow reminds Harman the U.S. assured Eban three times that if Israel did not act alone it would not be alone; the question is what Nasser is doing, and nothing yet shows him bent on enforcing the announced blockade. Harman: no ship has come through to Eilat since May 23. Rostow: by U.S. information at least two have recently; he asks Harman to check.'
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'Rostow reminds Harman the U.S. assured Eban three times that if Israel did not act alone it would not be alone; the question is what Nasser is doing, and nothing yet shows him bent on enforcing the announced blockade. Harman: there is a simple explanation, no ship has come through to Eilat since May 23. Rostow: by U.S. information at least two have recently; he asks Harman to check.'
       n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108) (n.3: the President''s statement to Eban). Made public: FRUS 1964–68, XIX (2004). Names: Eugene Rostow, Harman, Eban, Nasser.'
       tags:
       - name:rostow-eugene
       - name:harman-avraham
       - name:eban-abba-s
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-05-31.middle-east-six-day-war-40
@@ -114,8 +167,8 @@ ops:
       thread: middle-east-six-day-war
       also:
       - israel
-      part_of: cal.1967-05-31.middle-east-six-day-war-36
-      c: 'Harman raises liaison between the two militaries: a strike would be quick, perhaps only 5 or 6 minutes'' flying between the air forces; the U.S. still talks of an ad referendum scenario while Israel could be attacked at any moment; by clear indications Nasser was disappointed Israel did not strike first last week; Israel has no telephone number, plane-recognition code or way to reach the Sixth Fleet. On instructions he again asks a military liaison, to be kept secret, as the Prime Minister''s recent letter to the President proposed. Israel grows more and more nervous with the daily build-up; Harman must convey its real sense of urgency. Rostow says the U.S. is conscious of its responsibilities and will raise liaison.'
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'Harman raises liaison between the two militaries: if Nasser decided to strike it would be quick, perhaps only 5 or 6 minutes'' flying between the air forces; the U.S. still talks of an ad referendum scenario while Israel could be attacked at any moment; by clear indications Nasser was disappointed Israel did not strike first last week; Israel has no telephone number, plane-recognition code or way to reach the Sixth Fleet. On instructions he again asks a military liaison, which could be kept secret, as the Prime Minister''s recent letter to the President proposed. Israel grows more and more nervous with the daily build-up; Harman must convey its real sense of urgency. Rostow says the U.S. is conscious of its responsibilities and will raise liaison.'
       n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Eugene Rostow, Nasser, Eshkol, Johnson.'
       tags:
       - name:harman-avraham
@@ -123,6 +176,11 @@ ops:
       - name:nasser-gamal-abdel
       - name:eshkol-levi
       - name:johnson-lyndon-b
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-05-31.middle-east-six-day-war-41
@@ -132,12 +190,17 @@ ops:
       thread: middle-east-six-day-war
       also:
       - israel
-      part_of: cal.1967-05-31.middle-east-six-day-war-36
-      c: Harman asks at once one Hawk battery and 100 missiles by air, 140 M60 tanks (the 140 M-48A1s bought before need another year's upgrading), 24 A-4E Skyhawks with ground equipment, armament and parts for 5,000 flying hours, and 10 chief petty officers for a crash training program. Rostow will tell Defense; the requests would be presented in detail in the normal way.
+      part_of: cal.1967-05-31.middle-east-six-day-war-13
+      c: 'Harman says he will make three immediate requests: one Hawk battery and 100 missiles by air, 140 M60 tanks (the 140 M-48A1s bought before need another year''s upgrading), 24 A-4E Skyhawks for immediate delivery with ground equipment, armament and parts for 5,000 flying hours, and 10 chief petty officers for a crash training program. Rostow will tell Defense; the requests would of course be presented in detail in the normal way.'
       n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Eugene Rostow.'
       tags:
       - name:harman-avraham
       - name:rostow-eugene
+      time_range:
+      - 1967-05-31T16:00Z
+      - 1967-05-31T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-05-31.middle-east-six-day-war-42
@@ -173,7 +236,7 @@ ops:
       date: '1967-05-31'
       place: washington
       thread: middle-east-six-day-war
-      c: The Military Contingency Working Group considers testing the UAR blockade by unescorted ships, and decides to go on with military supply shipments to Near East countries under existing commitments and to make no new ones.
+      c: The Military Contingency Working Group considers the feasibility of testing the UAR blockade by unescorted ships, and decides to go on with military supply shipments to Near East countries under existing commitments and to make no new ones.
       n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (n.2: recorded in Hoopes''s memorandum of June 1 to the Control Group). Made public: FRUS 1964–68, XIX (2004). To check: Hoopes to the Middle East Control Group, June 1, 1967 (cited by FRUS 1964–68, XIX, doc. 137 n.2). Check: the place.'
 - add:
     entry:
@@ -184,7 +247,7 @@ ops:
       thread: middle-east-six-day-war
       also:
       - egypt
-      c: 'A CIA report: UAR forces would let a U.S. ship escorted by a U.S. warship through the Strait under protest, ignoring challenges; Cairo, it believes, wants no direct encounter with U.S. power and may see such a challenge as serving its interests, accusing the U.S. of acting as Israel''s ally in aggression, widening propaganda and diplomacy against U.S. positions, harassing U.S. oil operations and urging nationalization of U.S. oil in Saudi Arabia, Iraq, Kuwait and Libya. In the present climate U.S. interests would almost certainly suffer considerably.'
+      c: 'A CIA report: UAR forces would under protest let through the Strait a U.S. ship that ignored all challenges under U.S. warship escort; Cairo, it believes, wants no direct encounter with U.S. power and may see such a challenge as serving its interests; it would formally accuse the U.S. of acting as Israel''s military ally to commit aggression, widen propaganda and diplomacy against U.S. positions, seek to harass U.S. oil operations and urge nationalization of U.S. oil in Saudi Arabia, Iraq, Kuwait and Libya. In the present climate U.S. interests would almost certainly suffer considerably.'
       n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (n.4, quoted in Hoopes''s memorandum of June 1; the report not found). Made public: FRUS 1964–68, XIX (2004). To check: CIA report, May 31, 1967 (cited by FRUS 1964–68, XIX, doc. 137 n.4). Check: the place.'
 - add:
     entry:
@@ -200,6 +263,7 @@ ops:
       tags:
       - name:hussein-ibn-talal
       - name:burns-findley-jr
+      part_of: cal.1967-05-31.middle-east-six-day-war-5
 - add:
     entry:
       id: cal.1967-05-31.iran
@@ -210,7 +274,7 @@ ops:
       also:
       - middle-east-six-day-war
       c: Iran's government states support for "the legitimate rights of Moslem peoples", holds "as necessary the securing of the legitimate rights of the Palestinian people as mentioned in the U.N. resolutions" and hopes for a peaceful solution.
-      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205) (Battle to Harriman, June 2). Check: the place.'
+      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205) (Battle to Harriman, June 2). Made public: FRUS 1964–68, XXII (1999). Check: the place.'
 - add:
     entry:
       id: cal.1967-05.iran
@@ -220,7 +284,7 @@ ops:
       also:
       - middle-east-six-day-war
       - egypt
-      c: When Nasser calls for UNEF's evacuation he also publicly asks Jordan and Saudi Arabia to intervene with the Shah to stop Iranian oil sales to Israel, supplied since 1957 by tanker through the Gulf of Aqaba. Iran officially denies selling oil to Israel, technically true as the sales go through third parties, and grows concerned at its isolation among the Islamic nations and the effect of its Israel ties on closer relations with the moderate Arabs.
+      c: When Nasser calls for UNEF's evacuation he also publicly asks Jordan and Saudi Arabia to intervene with the Shah to stop Iranian oil sales to Israel, supplied since 1957 by tanker through the Gulf of Aqaba. Iran officially denies selling oil to Israel, technically true as the sales go through third parties, and grows concerned at its isolation among the Islamic nations and the effect of its Israel ties on its efforts for closer relations with the moderate Arabs.
       n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205). Made public: FRUS 1964–68, XXII (1999), for Iran''s concern. Check: the days. Names: Nasser, the Shah.'
       tags:
       - name:nasser-gamal-abdel
@@ -234,7 +298,7 @@ ops:
       thread: middle-east-six-day-war
       also:
       - lebanon
-      c: Anderson, three days in Beirut before Cairo, sees Saudis, Kuwaitis, Iraqis and Lebanese; generally moderate and apt to oppose Nasser, by his account, they all now applaud Nasser, insist on closing the Gulf of Aqaba and hold that the U.S. backs a minority for political ends.
+      c: Anderson, three days in Beirut before Cairo, sees Saudis, Kuwaitis, Iraqis and Lebanese; generally moderate and apt to oppose Nasser, by his account, they all now applaud Nasser, insist on closing the Gulf of Aqaba and hold that the U.S. backs a minority for political ends; the quality of those saying so strikes him more than the saying.
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (para. 17). Made public: FRUS 1964–68, XIX (2004). Check: the days. Names: Anderson, Nasser.'
       tags:
       - name:anderson-robert-b
@@ -249,12 +313,17 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-05-31.middle-east
-      c: 'Nasser, as Anderson reports him: speeches and intelligence of Israeli mobilization, shared with Syria, 13 brigades near Syria, made him fear attack; he would not repeat 1956, when slow to move troops to Sinai he was caught between the Israelis and the British at Port Said, so he mobilized, sent troops to Sinai and asked UN forces out, which Anderson believes surprised him by their speed; he called them a token force. He would not begin a fight but would await Israel''s move; he did not know what Syria would do, had worried all day it might start something in anger at his pact with Hussein, and did not control the radical refugee organizations bent on conflict.'
+      c: 'Nasser, as Anderson reports him: speeches and intelligence of Israeli mobilization, shared with Syria, 13 brigades near Syria, made him fear attack; he would not repeat 1956, when, reluctant to believe an attack had begun, he was slow to move troops to Sinai and was caught between the Israelis and the British at Port Said, so he mobilized, sent troops to Sinai and asked UN forces out, and Anderson, though Nasser did not say so, believes their speed surprised him, as he called them a token force, no real obstacle. He would not begin a fight but would await Israel''s move; he did not know what Syria would do, had worried all day it might start something in anger at his pact with Hussein, and did not control the radical refugee organizations bent on conflict.'
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Anderson, Hussein.'
       tags:
       - name:nasser-gamal-abdel
       - name:anderson-robert-b
       - name:hussein-ibn-talal
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
 - add:
     entry:
       id: cal.1967-05-31.egypt-2
@@ -267,11 +336,16 @@ ops:
       - syria
       - jordan
       part_of: cal.1967-05-31.middle-east
-      c: 'Nasser: a conflict begun by Syria against his wishes, or in Jordan, would bring his response. Anderson puts it that Israel, feeling virtually alone, might strike first, and so long as it felt it had friends might hold back; Nasser accepts the risk, expects the main thrust against Egypt and Cairo, says plans for instant retaliation are elaborate and is confident; Jordanian troops, as to Israel, are under UAR command, as are Iraqi and Algerian arrivals, by Anderson''s understanding not Syria''s. He is not and will not be a Communist; this time, he says, his targets are prepared and he will be ready. Anderson believes he would treat an effort to open the Straits as hostile, and that any aggression, from Israel or from Syrian terrorist groups'' doings, would bring a response; relaxed, in sport clothes, confident of intelligence and arms.'
+      c: 'Nasser: a conflict begun by Syria against his wishes, or in Jordan, would bring his response. Anderson puts it that Israel, feeling virtually alone, might strike first, and so long as it felt it had friends might hold back; Nasser accepts the risk, expects the main thrust against Egypt and Cairo, says plans for instant retaliation are elaborate and is confident; Jordanian troops, as to Israel, are under UAR command, as are Iraqi and Algerian arrivals, by Anderson''s understanding not Syria''s, whose acting alone to force a confrontation Anderson thinks troubles him. He is not and will not be a Communist; this time, he says, his targets are prepared and he will be ready. Anderson believes he would treat an effort to open the Straits as hostile, and that any aggression, from Israel or from Syrian terrorist groups'' doings, would bring a response; relaxed, in sport clothes, confident of intelligence and arms.'
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (paras. 5, 15, 17 and 19). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Anderson.'
       tags:
       - name:nasser-gamal-abdel
       - name:anderson-robert-b
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
 - add:
     entry:
       id: cal.1967-05-31.egypt-3
@@ -289,6 +363,11 @@ ops:
       - name:nasser-gamal-abdel
       - name:hussein-ibn-talal
       - name:faisal-ibn-abd-al-aziz-al-saud
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
 - add:
     entry:
       id: cal.1967-05-31.egypt-4
@@ -300,11 +379,37 @@ ops:
       - middle-east-six-day-war
       - law-of-the-sea
       part_of: cal.1967-05-31.middle-east
-      c: 'Nasser on Aqaba: the Straits were closed to Israel for eight years after 1948, opened only by the illegal act of Israel, France and England; he proposes to return to 1956, which all nations at least tolerated eight years, the U.S. itself having deplored and opposed the act of 1956 that changed it; the navigable three miles are plainly territorial waters. Barred: Israeli ships, oil and its products, arms for Israel; others claim wider waters, and at war with Israel since 1948, with only an armistice, he may assert jurisdiction. He will not take it to the UN, whose resolutions against Israel it treats as "pieces of paper"; on the World Court he would consult his lawyers, though not a course taking "years", and Arab allies would oppose any other course. Anderson: adamant, yet a speedy Court review not ruled out; he thinks Nasser will stay firm for now.'
-      n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (paras. 7-9). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Anderson.'
+      c: 'Nasser on Aqaba: the Straits were closed to Israel for eight years after 1948, opened only by the illegal act of Israel, France and England; he proposes to return to 1956, which all nations at least tolerated eight years, the U.S. itself having deplored and opposed the act of 1956 that changed it; the navigable three miles are plainly territorial waters, a position he means to hold. Barred: Israeli ships, oil and its products, arms for Israel; others claim wider waters, and at war with Israel since 1948, with only an armistice, he says he is entitled to assert jurisdiction.'
+      n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (paras. 7-8). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Anderson.'
       tags:
       - name:nasser-gamal-abdel
       - name:anderson-robert-b
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
+- add:
+    entry:
+      id: cal.1967-05-31.egypt-7
+      when: May 31
+      date: '1967-05-31'
+      place: cairo
+      thread: egypt
+      also:
+      - middle-east-six-day-war
+      - law-of-the-sea
+      part_of: cal.1967-05-31.middle-east
+      c: 'Nasser on Aqaba: he will not take it to the UN, since Israel treats UN resolutions unfavorable to it as "pieces of paper"; on the World Court he would consult his lawyers, though not a course taking "years", and Arab allies would oppose any other course. Anderson: adamant, yet a speedy Court review not ruled out; he thinks Nasser will stay firm for now.'
+      n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (paras. 8-9). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Anderson.'
+      tags:
+      - name:nasser-gamal-abdel
+      - name:anderson-robert-b
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
 - add:
     entry:
       id: cal.1967-05-31.egypt-5
@@ -316,10 +421,15 @@ ops:
       - middle-east-six-day-war
       - israel
       part_of: cal.1967-05-31.middle-east
-      c: Asked to accept Israel as a fact, Nasser says stable, lasting peace needs the refugee problem disposed of; compensation and limited return would not do, nearly all would return if let and the paid would agitate on; were a million let back beside two million Israelis, that would be true "living together." He believes the U.S. leads peace efforts oriented to Israel, not the Arab view; he will not start a war, is not responsible for all groups and would intervene in any conflict begun. He discoursed long on how Arabs feel for the place of their birth and rearing.
+      c: Asked to accept Israel as a fact, Nasser says stable, lasting peace needs the refugee problem disposed of; asked about compensation and some return, he thinks practically all would return if let and even the compensated would agitate on; were a million let back beside two million Israelis, that would be true "living together." He believes the U.S. leads peace efforts oriented to Israel, not the Arab view; he will not start a war, is not responsible for all groups and would intervene in any conflict begun. He discoursed long on how Arabs feel for the place of their birth and rearing.
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (paras. 10, 14 and 15). Made public: FRUS 1964–68, XIX (2004). Names: Nasser.'
       tags:
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
 - add:
     entry:
       id: cal.1967-05-31.egypt-6
@@ -330,13 +440,18 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-05-31.middle-east
-      c: 'Nasser: he had been ready to sign with the Monetary Fund but a letter just said it wished to review relations; he is glad he had not, its terms unreasonable and inflexible, and wants no economic pressure; he is told that neither the Fund nor American banks are pressing, being bound by their rules. Nasser keenly wants American friendship, holds U.S. policy moved largely by the Jewish vote, which the government would be reluctant to oppose, and notes Eisenhower''s stand in 1956 did not hurt him; with Arab states from Morocco to Pakistan, and now Pakistan and India, behind him, he does not see how a minority could sway U.S. policy against them. He is told the government is moved by peace and states'' integrity, not politics. Nasser hopes the U.S. takes the long view and hears Mohieddin.'
+      c: 'Nasser: he had been ready to sign with the Monetary Fund but a letter just said it wished to review relations; he is glad he had not, the Fund unreasonable and leaving him no flexibility, and wants no economic pressure; he is told that neither the Fund nor the local American banks are pressing, being bound by their rules. Nasser keenly wants American friendship, holds U.S. policy moved largely by the Jewish vote, which the government would be reluctant to oppose, and notes Eisenhower''s stand in 1956 did not hurt him; with Arab countries stretching from Morocco to Pakistan, and now even Pakistan and India behind him, he does not see how a minority could sway U.S. policy against them. He is told the government is moved by peace and states'' integrity, not politics. Nasser hopes the U.S. takes the long view and hears Mohieddin.'
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (paras. 11-13). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Anderson, Eisenhower, Mohieddin.'
       tags:
       - name:nasser-gamal-abdel
       - name:anderson-robert-b
       - name:eisenhower-dwight-d
       - name:mohieddin-zakaria
+      time_range:
+      - 1967-05-31T19:00Z
+      - 1967-05-31T21:00Z
+      time_band: night
+      time_zone: Africa/Cairo
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-27
@@ -386,7 +501,7 @@ ops:
       thread: syria
       also:
       - middle-east-six-day-war
-      c: Smythe, from Damascus, concurs "with dismay" that the shape of U.S. policy diverges sharply from the views of area posts, field assessments appearing to have played no part, and, without repeating their eloquent and consistent argument, endorses Beirut, Baghdad, Amman, Jidda, Cairo, Kuwait, Algiers and others, in effect "hands off" the confrontation. By consensus of the best area experts, policy so far directly opposes U.S. national interests, short and especially long term, and is on a collision course with a monolithic Arab nation led by Nasser; the position has worsened so fast that he believes few alternatives remain beside mounting a salvage mission.
+      c: Smythe, from Damascus, concurs "with dismay" that the shape of U.S. policy diverges sharply from the views of area posts, field assessments appearing to have played no part, and, without repeating their eloquent and consistent argument, endorses Beirut, Baghdad, Amman, Jidda, Cairo, Kuwait, Algiers and others, in effect "hands off" the confrontation. There appears a consensus among the best area experts that policy so far directly opposes U.S. national interests, short and especially long term, and is on a collision course with a monolithic Arab nation led by Nasser; the position has worsened so fast that he believes few alternatives remain beside mounting a salvage mission.
       n: '[FRUS 1964–68, XIX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v19/d117) (sent 1346Z). Made public: FRUS 1964–68, XIX (2004). Names: Smythe, Nasser.'
       tags:
       - name:smythe-hugh-h
@@ -402,7 +517,7 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-06-01.syria
-      c: 'Smythe: the plan to isolate the UAR from America''s Arab friends is a feeble hope, more so after Hussein''s flight to Cairo; keeping the Straits open by the UN or by a joint operation of maritime powers seems foredoomed, the cards stacked against UN action given signs of substantial support for the UAR and ambivalence among Council members and others, and a maritime operation would be thinly veiled U.S.-British intervention bound to bring perilous confrontation. Arabs see "evenhanded" policy as fraud, a belief U.S. actions in this crisis have confirmed, and their friends plead that the U.S. take its "even-hand" off; the nebulous Tiran commitments must be weighed against the consequences in the area of honoring them; informed consensus says pushing the Tiran claim, jointly or alone, means disaster.'
+      c: 'Smythe: the plan to isolate the UAR from America''s Arab friends is a feeble if not ridiculous hope, more so after Hussein''s flight to Cairo and with all Arab leaders well disposed to the U.S. solid against its stance; keeping the Straits open by the UN or by a joint operation of maritime powers seems foredoomed, the cards stacked against UN action given signs of substantial support for the UAR and ambivalence among Council members and others, and a maritime operation would be thinly veiled U.S.-British intervention bound to bring perilous confrontation. Arabs see "evenhanded" policy as fraud, a belief U.S. actions in this crisis have confirmed, and their friends plead that the U.S. take its "even-hand" off; the nebulous Tiran commitments must be weighed against the consequences in the area of honoring them; informed consensus says pushing the Tiran claim, jointly or alone, means disaster.'
       n: '[FRUS 1964–68, XIX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v19/d117). Made public: FRUS 1964–68, XIX (2004). Names: Smythe, Hussein.'
       tags:
       - name:smythe-hugh-h
@@ -467,7 +582,7 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-06-01.egypt
-      c: 'Yost: the crisis could probably be defused by putting Aqaba on ice a few weeks, which presumably needs the UAR to let oil pass or Israel to accept its exclusion, and Nasser, he doubts, could not tolerate the first without loss of face; then, barring accidents or provocations, a modus vivendi, UN observers on the frontier among it, could probably be worked out, passions cooling and traditional Arab diversity likely reasserting itself. He assumes, inclined to believe but unable to vouch, that Nasser will be satisfied with substantial restoration of 1956 and not claim further gains; the longer the crisis, the greater the danger of raised bids on both sides.'
+      c: 'Yost: the crisis could probably be defused by putting Aqaba on ice a few weeks, which presumably needs the UAR to let oil pass for a time or Israel for a time to accept its exclusion, and he doubts Nasser could tolerate the first without unacceptable loss of face; then, barring accidents or provocations, a modus vivendi, UN observers on the frontier among it, could probably be worked out, passions cooling and traditional Arab diversity likely reasserting itself. He assumes, inclined to believe but unable to vouch, that Nasser will be satisfied at this juncture with substantial restoration of 1956 and not claim further gains at Israel''s expense; the longer the crisis, the greater the danger of raised bids on both sides.'
       n: '[FRUS 1964–68, XIX, doc. 119](https://history.state.gov/historicaldocuments/frus1964-68v19/d119). Made public: FRUS 1964–68, XIX (2004). Names: Yost, Nasser.'
       tags:
       - name:yost-charles-w
@@ -483,8 +598,8 @@ ops:
       also:
       - united-nations
       - israel
-      c: 'Goldberg, shortly after noon, tells Rafael he has probed, on a personal and confidential basis, Iraqi Foreign Minister Pachachi (at breakfast) and Yugoslav representative Lekic (in the morning) on getting Nasser to back down enough for a breathing spell in which crude would keep passing to Eilat; Rafael neither demurs nor approves, but is negative on prolonging the UN debate. Goldberg: the U.S. is not ready for a showdown vote on its draft June 2; he should anticipate that action will probably be put off to June 5.'
-      n: '[FRUS 1964–68, XIX, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v19/d120) (and nn.2-3). Made public: FRUS 1964–68, XIX (2004). Names: Goldberg, Rafael, Pachachi, Lekic, Nasser.'
+      c: 'Goldberg, shortly after noon, tells Rafael he has probed, on a personal and confidential basis, Iraqi Foreign Minister Pachachi (at breakfast) and Yugoslav representative Lekić (in the morning) on getting Nasser to back down enough for a breathing spell in which crude would keep passing to Eilat; Rafael neither demurs nor approves, but is negative on prolonging the UN debate. Goldberg: the U.S. is not ready for a showdown vote on its draft June 2; he should anticipate that action will probably be put off to June 5.'
+      n: '[FRUS 1964–68, XIX, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v19/d120) (and nn.2-3). Made public: FRUS 1964–68, XIX (2004). Names: Goldberg, Rafael, Pachachi, Lekić, Nasser.'
       tags:
       - name:goldberg-arthur-j
       - name:gideon-rafael
@@ -501,7 +616,7 @@ ops:
       thread: middle-east-six-day-war
       also:
       - congress
-      c: 'At noon in the Rayburn Building, as instructed, Walt Rostow calls on Celler and Morgan, who are leading the House together on the crisis. Celler, Morgan confirming each point: most of the House is pro-Israel and feels Nasser is pushing Israel around; time is building Egyptian forces in Sinai and straining Israel''s economy; the U.S. will in the end have to "do something" to open Aqaba, multilaterally or otherwise; they do not believe the Soviets would confront the U.S. directly if it did so, but would react indirectly.'
+      c: 'At noon in the Rayburn Building, as instructed, Walt Rostow calls on Celler and Morgan, who are leading the House together on the crisis. Celler, Morgan confirming each point: most of the House is pro-Israel and feels Nasser is pushing Israel around; they worry what passing time does to Israel, with the Egyptian build-up in Sinai and the strain on its economy; the U.S. will in the end have to "do something" to open Aqaba, multilaterally or otherwise; they do not believe the Soviets would confront the U.S. directly if it did so, but would react indirectly.'
       n: '[FRUS 1964–68, XIX, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v19/d121) (Rostow to Johnson, 1 p.m.; received 1:25 p.m.). Made public: FRUS 1964–68, XIX (2004). Names: Walt Rostow, Celler, Morgan, Nasser, Johnson.'
       tags:
       - name:rostow-walt-w
@@ -535,7 +650,7 @@ ops:
       time: 1967-06-01T20:30Z
       place: washington
       thread: middle-east-six-day-war
-      c: 'Saunders to Walt Rostow, before the 4:30 Control Group: State now has Battle''s task force funnelling recommendations to that group. Hoopes''s subcommittee''s test probe of the Straits needs 15 to 18 days to gather charter vessels; Israel may move sooner, Eshkol not sounding able to wait that long, so something sooner may be needed. Israeli aid requests are best met by military credit or the Export-Import Bank, with care about visibly moving heavy equipment in now.'
+      c: 'Saunders to Walt Rostow, before the 4:30 Control Group: State now has Battle''s task force funnelling recommendations to that group. Hoopes''s subcommittee''s test probe of the Straits needs 15 to 18 days to gather charter vessels; Israel may well be assembling its own group to move sooner, so he wonders whether there is that much time, Eshkol not sounding able to wait that long, and whether something sooner is needed. Israeli aid requests are best met by military credit or the Export-Import Bank, with care about visibly moving heavy equipment in now.'
       n: '[FRUS 1964–68, XIX, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v19/d122) (the meeting''s agenda not printed). Made public: FRUS 1964–68, XIX (2004). Names: Saunders, Walt Rostow, Battle, Hoopes, Eshkol.'
       tags:
       - name:saunders-harold-h
@@ -575,7 +690,7 @@ ops:
       - iran
       follows:
       - cal.1967-06-01.middle-east-six-day-war-9
-      c: The Control Group, Rostow, Vance and Kohler, takes up tailoring traffic through the Strait. Walter Levy, State's oil consultant, strongly advises not pressing the Shah to put his oil in a test tanker but finding oil elsewhere, perhaps Indonesia, doubting Iran can politically go on supplying Israel; the judgment is challenged, and moves to keep Iran firm are to be made through Meyer in Tehran and Harriman, who will see the Shah in Europe that weekend.
+      c: The Control Group, Rostow, Vance and Kohler, takes up tailoring traffic through the Strait. Walter Levy, State's oil consultant, strongly advises not pressing the Shah to put his oil in a test tanker but finding oil elsewhere, perhaps Indonesia, doubting Iran can politically go on supplying Israel; the judgment is challenged, and moves to keep Iran firm are to be made quickly through Meyer in Tehran and Harriman, who is to see the Shah in Europe that weekend.
       n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (paragraph 2). Made public: FRUS 1964–68, XIX (2004). Check: which Rostow; Eugene Rostow chairs the group. Names: Eugene Rostow, Vance, Kohler, Walter Levy, the Shah, Meyer, Harriman.'
       tags:
       - name:rostow-eugene
@@ -592,10 +707,11 @@ ops:
       date: '1967-06-01'
       place: washington
       thread: middle-east-six-day-war
-      c: 'Hoopes''s paper to the Control Group: the basic difficulty of a controlled series of probes is want of shipping; only tankers test the case, and they will be hard to get unless the U.S. charters or otherwise arranges them; Israel cannot permit even the peaceful refusal of an Israeli-owned ship without immediate military retaliation. Even an unescorted U.S. tanker getting through would set Cairo''s propaganda denouncing the U.S. as the Arabs'' enemy and Israel''s protector; by the Working Group, given Arab and Soviet propaganda a Western blockade run, escorted especially, could not pass as simply asserting a recognized international right, and a naval task force would bring a damaging political polarization.'
-      n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (the paper as Hoopes restates it June 2; n.2). Made public: FRUS 1964–68, XIX (2004). To check: Hoopes to the Middle East Control Group, June 1, 1967 (cited by FRUS 1964–68, XIX, doc. 137 n.2). Check: the place. Names: Hoopes.'
+      c: 'Hoopes''s paper to the Control Group, a copy to McNamara: the basic difficulty of a controlled series of probes is want of shipping; only tankers test the case, and they will be hard to get unless the U.S. charters or otherwise arranges them; Israel cannot permit even the peaceful refusal of an Israeli-owned ship without immediate military retaliation. Even an unescorted U.S. tanker getting through would set Cairo''s propaganda denouncing the U.S. as the Arabs'' enemy and Israel''s protector; by the Working Group, given Arab and Soviet propaganda a Western blockade run, escorted especially, could not pass as simply asserting a recognized international right, and on that judgment, Hoopes adds June 2, a naval task force could not avoid damaging political polarization.'
+      n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (the paper as Hoopes restates it June 2; n.2). Made public: FRUS 1964–68, XIX (2004). To check: Hoopes to the Middle East Control Group, June 1, 1967 (cited by FRUS 1964–68, XIX, doc. 137 n.2). Check: the place. Names: Hoopes, McNamara.'
       tags:
       - name:hoopes-townsend-w
+      - name:mcnamara-robert-s
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-13
@@ -606,7 +722,7 @@ ops:
       also:
       - israel
       follows:
-      - cal.1967-05-31.middle-east-six-day-war-36
+      - cal.1967-05-31.middle-east-six-day-war-13
       c: Harman puts Israel's arms requests formally in a note to Rusk; Walt Rostow notes them by hand on Saunders's memorandum, one Hawk battery, 25 A-4Es, 140 M-60 tanks, and "No extras."
       n: '[FRUS 1964–68, XIX, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v19/d122) (n.5). Made public: FRUS 1964–68, XIX (2004). To check: Harman''s note to Rusk, June 1, Central Files, DEF 19-8 US-ISR (cited by FRUS 1964–68, XIX, doc. 122 n.5). Check: 25 A-4Es, against the 24 of doc. 108. Names: Harman, Rusk, Walt Rostow, Saunders.'
       tags:
@@ -624,11 +740,26 @@ ops:
       thread: middle-east-six-day-war
       also:
       - syria
-      c: 'Rusk to Syria and posts in the other Arab states and further, to be put to the foreign minister or higher, the posts free to draw on circular 204952 and other cables: the U.S. rests on two principles applying across the board. It supports the territorial integrity and political independence of all Middle East countries, affirmed by four Presidents and invoked to protect Egypt against Israel in 1956, and wishes friendly Arab governments to understand this was invoked for them; for the posts'' own information, not to be passed on: Libya against UAR subversion in 1956, Lebanon 1958, recognition of Kuwait in 1961 at the Baghdad embassy''s expense, generous aid. It defends freedom of the seas and innocent passage through international straits, as to Tiran since 1957, when Eisenhower declared the Gulf of Aqaba international waters that no nation may close and the U.S. ready to exercise that right.'
+      c: 'Rusk to Syria and posts in the other Arab states and further, to be put to the foreign minister or higher, the posts free to draw on circular 204952 and other cables: the U.S. rests on two principles applying across the board. It supports the territorial integrity and political independence of all Middle East countries, affirmed by four Presidents and invoked to protect Egypt against Israel in 1956, has strongly backed other Arab states through difficult periods, and wishes friendly Arab governments to understand this was invoked for them; for the posts'' own information, not to be passed on: Libya against UAR subversion in 1956, Lebanon 1958, recognition of Kuwait in 1961 at the Baghdad embassy''s expense, generous aid.'
+      n: '[FRUS 1964–68, XIX, doc. 125](https://history.state.gov/historicaldocuments/frus1964-68v19/d125) (circular 206179, 5:49 p.m.; also to Beirut, Baghdad, Cairo, Amman and others). Made public: FRUS 1964–68, XIX (2004). Names: Rusk.'
+      tags:
+      - name:rusk-dean
+- add:
+    entry:
+      id: cal.1967-06-01.middle-east-six-day-war-30
+      when: June 1
+      date: '1967-06-01'
+      time: 1967-06-01T21:49Z
+      place: washington
+      thread: middle-east-six-day-war
+      also:
+      - syria
+      c: 'Rusk, in the same circular: the U.S. defends freedom of the seas and innocent passage through international straits, as to Tiran since 1957, when Eisenhower declared the Gulf of Aqaba international waters that no nation may close and the U.S. ready to exercise that right and to join others to win general recognition of it.'
       n: '[FRUS 1964–68, XIX, doc. 125](https://history.state.gov/historicaldocuments/frus1964-68v19/d125) (circular 206179, 5:49 p.m.; also to Beirut, Baghdad, Cairo, Amman and others). Made public: FRUS 1964–68, XIX (2004). Names: Rusk, Eisenhower.'
       tags:
       - name:rusk-dean
       - name:eisenhower-dwight-d
+      part_of: cal.1967-06-01.middle-east-six-day-war-14
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-15
@@ -640,7 +771,7 @@ ops:
       also:
       - syria
       part_of: cal.1967-06-01.middle-east-six-day-war-14
-      c: 'Rusk: Eisenhower got Israel to leave Sharm al-Sheikh, with UN forces stationed there, for this assurance among others; Israel then said it would treat armed violation as a hostile act justifying retaliation under Article 51, of which the U.S. "took note", and lately reaffirmed passage a vital national interest. The U.S. is seriously concerned at the UAR ending a ten-year regime sanctioned by law and the Geneva Convention; wishing friendly terms with all Arab states, it is concerned at developments that threaten those ties and the very integrity and well-being of some states; fearing the devastation of war, it has thus far successfully urged restraint, but its capabilities are limited; it backs the Secretary-General''s breathing spell and free passage, aims to keep peace, keep relations of mutual respect with all and honor its responsibilities, and seeks understanding and support for a peaceful solution.'
+      c: 'Rusk: Eisenhower got Israel to leave Sharm al-Sheikh, with UN forces stationed there as observers, for this assurance among others; Israel then said it would treat armed violation as a hostile act justifying retaliation under Article 51, of which the U.S. "took note", and lately reaffirmed passage a vital national interest. The U.S. is seriously concerned at the UAR ending a ten-year regime sanctioned by law and the Geneva Convention; wishing friendly terms with all Arab states, it is concerned at developments that threaten those ties and the very integrity and well-being of some states; fearing the devastation of war, it has thus far successfully urged restraint, but its capabilities are limited; it backs the Secretary-General''s breathing spell and free passage, aims to keep peace, keep relations of mutual respect with all and honor its responsibilities, and seeks understanding and support for a peaceful solution.'
       n: '[FRUS 1964–68, XIX, doc. 125](https://history.state.gov/historicaldocuments/frus1964-68v19/d125). Made public: FRUS 1964–68, XIX (2004). Names: Rusk, Eisenhower.'
       tags:
       - name:rusk-dean
@@ -652,7 +783,7 @@ ops:
       date: '1967-06-01'
       place: washington
       thread: middle-east-six-day-war
-      c: 'The Board of National Estimates, to Helms, sent the President with Helms''s word that it is the estimate he told him the day before he would have today: the crisis has already done considerable damage to the U.S. in the Arab world, where most believe it Israel''s staunch ally able to control it; forcing the Strait would win no sympathy, not forcing it no gratitude, though many of Nasser''s Arab adversaries hardly welcome the victory he would gain; even Hussein and Faisal feel increasingly compelled to move into camp with him and reassess their U.S. ties. Nasser, resisting or not, would use it to discredit the U.S., and might find in it release from the danger of Israeli attack with most of his gains. Reactions in non-Arab Muslim states would be much less intense.'
+      c: 'The Board of National Estimates, to Helms, sent the President with Helms''s word that it is the estimate he told him the day before he would have today: the crisis has already done considerable damage to the U.S. in the Arab world, where most believe it Israel''s staunch ally able to control it; forcing the Strait would win no sympathy, not forcing it no gratitude, though many of Nasser''s Arab adversaries hardly welcome the victory he would gain; even Hussein and Faisal feel increasingly compelled to move into camp with him and reassess their U.S. ties. Nasser, resisting or not, would use it to discredit the U.S., and might find in it release from the danger of Israeli attack and a way out of his dilemma with most of his gains. Reactions in non-Arab Muslim states would be much less intense.'
       n: '[FRUS 1964–68, XIX, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v19/d126) (signed Sherman Kent). Made public: FRUS 1964–68, XIX (2004). Names: Kent, Helms, Johnson, Nasser, Hussein, Faisal.'
       tags:
       - name:kent-sherman
@@ -669,7 +800,7 @@ ops:
       place: washington
       thread: middle-east-six-day-war
       part_of: cal.1967-06-01.middle-east-six-day-war-16
-      c: 'Board of National Estimates: U.S. facilities in Turkey, Iran and Pakistan probably little affected, though Turkey would be unlikely to let its soil stage operations against an Arab state; a lasting trend to Soviet and Egyptian influence might lead them to adjust. Arabs would see a multilateral force as a U.S. tool; anti-U.S. demonstrations almost certain, maybe violent, worse if shooting. Every Arab government would feel bound to gesture or act against the U.S.: the UAR probably closing Suez to U.S. warships, perhaps at the height to other U.S.-flag vessels, tankers especially; Jordan, the only eastern Arab state with significant U.S. economic aid, cutting ties, Hussein politically at the UAR''s mercy and economically dependent on other Arab states; Faisal probably accommodating him without a break; Libya perhaps compelled to end the Wheelus base; communications and air rights perhaps withdrawn or struck at.'
+      c: 'Board of National Estimates: U.S. military and intelligence facilities in Turkey, Iran and Pakistan probably little affected, though Turkey would be unlikely to let its soil stage operations against an Arab state; over the longer term a lasting trend to Soviet and Egyptian influence set off by the action might lead them to adjust. Arabs would see a multilateral force as a U.S. tool; anti-U.S. demonstrations almost certain, maybe violent, worse if shooting. Every Arab government would feel bound to gesture or act against the U.S.: the UAR probably closing Suez to U.S. warships, perhaps at the height to other U.S.-flag vessels, tankers especially; Jordan, the only eastern Arab state with significant U.S. economic aid, cutting ties, Hussein politically at the UAR''s mercy and economically dependent on other Arab states; Faisal probably accommodating him without a break; Libya perhaps compelled to end the Wheelus base; communications and air rights perhaps withdrawn or struck at.'
       n: '[FRUS 1964–68, XIX, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v19/d126). Made public: FRUS 1964–68, XIX (2004). Names: Hussein, Faisal, Nasser.'
       tags:
       - name:hussein-ibn-talal
@@ -685,7 +816,7 @@ ops:
       also:
       - oil
       part_of: cal.1967-06-01.middle-east-six-day-war-16
-      c: 'Board of National Estimates: oil would be the main target; all U.S. operations harassed, sabotage likely in all Arab countries, strikes with rioting likely to tie up output, perhaps at the cost of American lives; IPC and Aramco lines across Syria might be cut; Persian Gulf sheikhdoms less; Iran could raise output, its willingness in doubt; French-run Algerian oil would probably flow. Saudi Arabia, Kuwait and Libya under heavy pressure to retaliate, but minding their own revenues, maybe only temporarily halting U.S. firms; Libya perhaps boycotting contributors to the force; nationalization unlikely at first, even in the UAR. Acts would slacken once the Strait was settled without major fighting; producers hope not to upset the profitable flow Egypt depends heavily on the West to process and market oil, and any nationalization might prove more token than definitive.'
+      c: 'Board of National Estimates: oil would be the main target; all U.S. operations harassed, sabotage likely in all Arab countries, strikes with rioting likely to tie up output, perhaps at the cost of American lives; IPC and Aramco lines across Syria might be cut; Persian Gulf sheikhdoms less; Iran could raise output, its willingness in doubt; French-run Algerian oil would probably flow. Saudi Arabia, Kuwait and Libya under heavy pressure to retaliate, but minding their own revenues, maybe only temporarily halting U.S. firms; Libya perhaps boycotting contributors to the force; nationalization unlikely at first, even in the UAR. Once the Strait was settled one way or another, without major fighting, many acts would slacken; the chief producers almost certainly hope not to upset the profitable flow of oil; Egypt itself depends heavily on the West to process and market it; and any nationalization might prove more token than definitive.'
       n: '[FRUS 1964–68, XIX, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v19/d126). Made public: FRUS 1964–68, XIX (2004).'
 - add:
     entry:
@@ -697,8 +828,10 @@ ops:
       also:
       - israel
       part_of: cal.1967-06-01.middle-east-six-day-war-16
-      c: 'Board of National Estimates: unless the blockade is resolved in a way Israel can bear, odds at least even that sooner or later it takes some military action; its government is under severe domestic attack for not acting a week ago and its military almost certainly pressing for a move. Acquiescence, Israelis hold and the Board finds well grounded, would mean more trouble, so the temptation to fight, while forces are mobilized and supporters rallied, is great even at high cost; it probably could not repeat the smashing defeat of 1956 but would be inclined to accept the risks.'
+      c: 'Board of National Estimates: unless the blockade is resolved in a way Israel can bear, odds at least even that sooner or later it takes some military action; its government is under severe domestic attack for not promptly countering Nasser''s move of a week ago and its military almost certainly pressing for a move. Acquiescence, Israelis hold and the Board finds well grounded, would mean more trouble, so the temptation to fight, while forces are mobilized and supporters rallied, is great even at high cost; it probably could not repeat the smashing defeat of 1956 but would be inclined to accept the risks.'
       n: '[FRUS 1964–68, XIX, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v19/d126). Made public: FRUS 1964–68, XIX (2004).'
+      tags:
+      - name:nasser-gamal-abdel
 - add:
     entry:
       id: cal.1967-06-01.angola
@@ -709,7 +842,7 @@ ops:
       also:
       - congo
       - portugal
-      c: 'Brown, State''s director for Central Africa, to McBride, ambassador to the Congo, who asked guidance: the National Policy Paper on Portugal''s word to "further develop and maintain unobtrusive but useful contacts with Portuguese African nationalist leaders in Africa", with extreme discretion, should govern the Embassy''s dealings with Holden Roberto; contacts in the DCM''s office, limited to him and the Chief of the Political Section, the DCM coordinating other agencies'' contacts with Roberto and other nationalists in the Congo.'
+      c: 'Brown, State''s director for Central Africa, to McBride, ambassador to the Congo, who asked guidance: the National Policy Paper on Portugal''s call to "further develop and maintain unobtrusive but useful contacts with Portuguese African nationalist leaders in Africa", with extreme discretion, should govern the Embassy''s dealings with Holden Roberto; contacts, it seems appropriate, to center in the DCM''s office, limited to him and the Chief of the Political Section, the DCM coordinating other agencies'' contacts with Roberto and other nationalists in the Congo. Palmer approves the letter, sent him by Brown May 29.'
       n: '[FRUS 1964–68, XXIV, doc. 445](https://history.state.gov/historicaldocuments/frus1964-68v24/d445) (drafted May 26; nn.1-2; Palmer initialed approval on Brown''s May 29 transmittal). Made public: FRUS 1964–68, XXIV (1999). Names: Brown, McBride, Roberto, Palmer.'
       tags:
       - name:brown-l-dean
@@ -747,11 +880,27 @@ ops:
       also:
       - britain
       part_of: cal.1967-06-01.australia-new-zealand-6
-      c: 'Rusk shows Holt a London cable just in, from a protected source in the British government: the Cabinet has decided on keeping "for the foreseeable future, a military capability for use in the area" East of Suez and is split on announcing it. Rusk: grave danger, it might be read to mean no bases, only an earmarked force with air transport at home. Holt agrees it probably would, much as outright withdrawal from the bases; will see Wilson June 13, who has promised no decision before; he will avoid detail on reductions, knock down the British argument that "white faces" are no longer welcome and get no firm statement of complete withdrawal. Rusk: seeking no firm statement might miss the point, as a decision would certainly leak, so urge none, as his latest message to George Brown did; Holt sees the distinction and seems ready to say the same to Wilson. Holt: a British decision or announcement would be gross breach of faith; he will press on withdrawal, not reductions. Rusk notes what others do matters to Congress.'
-      n: '[FRUS 1964–68, XXVII, doc. 24](https://history.state.gov/historicaldocuments/frus1964-68v27/d24). Made public: FRUS 1964–68, XXVII (2000). Names: Rusk, Holt, Wilson, George Brown.'
+      c: 'Rusk draws Holt''s attention to a London cable just in, from a protected source in the British government: the Cabinet has decided on a formula, "Britain would maintain, for the foreseeable future, a military capability for use in the area" East of Suez, and is split on announcing it. Rusk: grave danger, it might be read to mean no bases, only an earmarked force with some air transport at home.'
+      n: '[FRUS 1964–68, XXVII, doc. 24](https://history.state.gov/historicaldocuments/frus1964-68v27/d24). Made public: FRUS 1964–68, XXVII (2000). Names: Rusk, Holt.'
       tags:
       - name:rusk-dean
       - name:holt-harold-e
+- add:
+    entry:
+      id: cal.1967-06-01.australia-new-zealand-7
+      when: June 1
+      date: '1967-06-01'
+      time: 1967-06-01T20:10Z
+      place: washington
+      thread: australia-new-zealand
+      also:
+      - britain
+      part_of: cal.1967-06-01.australia-new-zealand-6
+      c: 'Holt, on the London formula: it would probably be so read, much as outright withdrawal from the bases; he will see Wilson June 13, who has promised no decision before; he will avoid detail on reductions, knock down the British argument that "white faces" are no longer welcome and get no firm statement of complete withdrawal. Rusk: seeking no firm statement might miss the point, as a decision would certainly leak, so urge none, as his latest message to George Brown did; Holt sees the distinction and seems ready to say the same to Wilson. Holt: a British decision or announcement would be a gross breach of faith, given repeated British assurances to Australia; he will not press hard on reductions but focus on withdrawal. Rusk notes what others do matters to Congress.'
+      n: '[FRUS 1964–68, XXVII, doc. 24](https://history.state.gov/historicaldocuments/frus1964-68v27/d24). Made public: FRUS 1964–68, XXVII (2000). Names: Holt, Rusk, Wilson, George Brown.'
+      tags:
+      - name:holt-harold-e
+      - name:rusk-dean
       - name:wilson-harold
       - name:brown-george-a
 - add:
@@ -782,7 +931,7 @@ ops:
       also:
       - trade
       part_of: cal.1967-06-01.australia-new-zealand-6
-      c: Holt asks a $50 million exemption from the interest equalization tax and a wool tariff cut for a tobacco concession, arguing both at length, and raises dairy, a larger sugar quota if Britain joins the Common Market and the British-Australian sugar deal fails, the harm of a proposed quarterly-variable lead and zinc quota, and meat restrictions, which he argues do not hurt U.S. producers. Rusk will look into all before Holt's return; the tobacco concession, the U.S. understands, was not substantial enough.
+      c: Holt asks a $50 million exemption from the interest equalization tax and a wool tariff cut for a tobacco concession, arguing both at length, and raises dairy, a larger sugar quota, particularly if Britain joins the Common Market and the British-Australian sugar deal fails, the disastrous effect of a proposed quarterly-variable lead and zinc quota, and restrictions on Australian meat, the lower grades above all, meat that he argues does not hurt U.S. producers. Rusk will look into all before Holt's return; the tobacco concession, the U.S. understands, was not substantial enough.
       n: '[FRUS 1964–68, XXVII, doc. 24](https://history.state.gov/historicaldocuments/frus1964-68v27/d24). Made public: FRUS 1964–68, XXVII (2000). Names: Holt, Rusk.'
       tags:
       - name:holt-harold-e
@@ -811,8 +960,8 @@ ops:
       thread: latin-america-venezuela
       also:
       - cuba
-      c: Venezuela asks an early Meeting of Foreign Ministers, under the OAS Charter, not the Rio Treaty, on its complaint against Cuba; the Council meets June 5 to act, to convoke it first at ambassadorial level and name a committee to examine the evidence in Venezuela and other countries with cases against Cuba, the ministers meeting after its report.
-      n: '[FRUS 1964–68, XXXI, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v31/d57) (Walt Rostow to Johnson; a notation shows the President saw it). Made public: FRUS 1964–68, XXXI (2004).'
+      c: Venezuela asks an early Meeting of Foreign Ministers, under the OAS Charter, not the Rio Treaty, on its complaint against Cuba; the Council is to meet June 5 to act, to convoke it first at ambassadorial level and name a committee to examine the evidence in Venezuela and other countries with cases against Cuba, the ministers to meet after its report.
+      n: '[FRUS 1964–68, XXXI, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v31/d57) (Walt Rostow to Johnson; a notation shows the President saw it). Made public: FRUS 1964–68, XXXI (2004). Check: that it took place as announced.'
 - add:
     entry:
       id: cal.1967-06-01.latin-america-venezuela-2
@@ -823,7 +972,7 @@ ops:
       also:
       - cuba
       part_of: cal.1967-06-01.latin-america-venezuela-3
-      c: 'Walt Rostow to Johnson: a Charter meeting can only recommend, a Treaty meeting normally orders; Venezuela chose the Charter because it can count on near-unanimous support for convoking, as not under the Rio Treaty. It has no clear picture what to ask: little more can effectively be done against Castro short of force, out of the question, and the larger Latin states will not add economic pressure on Cuba''s trading partners. State is sorting it out; the Latins should feel Cuban subversion a common problem and lead in publicizing it, pressing West Europeans to curtail trade, making the Soviet bloc define itself and strengthening security forces against guerrillas at the start. The U.S. will try to move them that way, with its shield against overt Cuban military action and help with security.'
+      c: 'Walt Rostow to Johnson: a Charter meeting can only recommend, a Treaty meeting normally orders; Venezuela chose the Charter because it can count on near-unanimous support for convoking, as not under the Rio Treaty. It has no clear picture what to ask: little more can effectively be done against Castro short of force, out of the question, and the larger Latin states are unwilling to add economic pressure on Cuba''s trading partners. State is sorting it out; the Latins should feel Cuban subversion a common problem and lead in publicizing it, pressing West Europeans to curtail trade, making the Soviet bloc define itself and strengthening security forces against guerrillas at the start. The U.S. will try to move them that way, with its shield against overt Cuban military action and help with security.'
       n: '[FRUS 1964–68, XXXI, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v31/d57). Made public: FRUS 1964–68, XXXI (2004). Names: Walt Rostow, Johnson, Castro.'
       tags:
       - name:rostow-walt-w
@@ -853,6 +1002,11 @@ ops:
       - name:rostow-eugene
       - name:pachachi-adnan-m
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-06-01T16:00Z
+      - 1967-06-01T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-22
@@ -863,11 +1017,16 @@ ops:
       also:
       - iraq
       part_of: cal.1967-06-01.middle-east-six-day-war-21
-      c: 'Rostow: passage through Tiran rests on 1957''s arrangements, when Israel left Sinai assured that the U.S. and other maritime nations would support the waters'' international character; Israel then declared it would treat armed violation as hostile, justifying retaliation under Article 51, of which the U.S. "took note", and lately reaffirmed passage a vital interest. The U.S. had held Israel, which felt entitled, back from a strike by maximum diplomatic pressure, not easily, buying time for a peaceful settlement; it is encouraging that Nasser has announced the closing but not yet used force.'
+      c: 'Rostow: passage through Tiran is bound up with 1957''s arrangements, when Israel left Sinai assured that the U.S. and other maritime nations would support the waters'' international character; Israel then declared it would treat armed violation as hostile, justifying retaliation under Article 51, of which the U.S. "took note", and lately reaffirmed passage a vital interest. The U.S. had held Israel, which felt entitled, back from a strike by maximum diplomatic pressure, not easily, buying time for a peaceful settlement; it is encouraging that Nasser has announced the closing but not yet used force.'
       n: '[FRUS 1964–68, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v21/d193). Made public: FRUS 1964–68, XXI (2000). Names: Eugene Rostow, Nasser.'
       tags:
       - name:rostow-eugene
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-06-01T16:00Z
+      - 1967-06-01T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-23
@@ -885,6 +1044,11 @@ ops:
       - name:pachachi-adnan-m
       - name:u-thant
       - name:nasser-gamal-abdel
+      time_range:
+      - 1967-06-01T16:00Z
+      - 1967-06-01T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-24
@@ -895,12 +1059,18 @@ ops:
       also:
       - iraq
       part_of: cal.1967-06-01.middle-east-six-day-war-21
-      c: 'Rostow: passage is the nub and the U.S. firm; any force against it could be the first shot of a war disastrous to all; the U.S. and Britain agree Israel would win and win hard, and it is that war the U.S. seeks to prevent; all, the UAR specifically, must agree not to use force in the breathing spell, then settle by agreement or at the International Court. Pachachi: Rostow differs from Goldberg, who spoke of belligerent rights; a resolution on neither side using force, with private understandings on ships'' movements, might work. Rostow knows no difference: war is a grave risk unless the UAR agrees not to use force to close the Strait.'
-      n: '[FRUS 1964–68, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v21/d193). Made public: FRUS 1964–68, XXI (2000). Names: Eugene Rostow, Pachachi, Goldberg.'
+      c: 'Rostow: passage is the nub and the U.S. firm; any force against it could be the first shot of a war disastrous to all; the U.S. and Britain agree Israel would win and win hard, and it is that war the U.S. seeks to prevent; all, the UAR specifically, must agree not to use force in the breathing spell; on that footing, leaving things as before Nasser''s announcement, agreement could settle it or the UAR go to the International Court. Pachachi: Rostow differs from Goldberg, who spoke of belligerent rights; a resolution on neither side using force, with private understandings on ships'' movements, might work. Rostow knows no difference: given Israel''s stand on Article 51 and the support it would draw, war is a grave risk unless the UAR agrees not to use force to close the Strait.'
+      n: '[FRUS 1964–68, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v21/d193). Made public: FRUS 1964–68, XXI (2000). Names: Eugene Rostow, Pachachi, Goldberg, Nasser.'
       tags:
       - name:rostow-eugene
       - name:pachachi-adnan-m
       - name:goldberg-arthur-j
+      - name:nasser-gamal-abdel
+      time_range:
+      - 1967-06-01T16:00Z
+      - 1967-06-01T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-25
@@ -912,11 +1082,16 @@ ops:
       - iraq
       - egypt
       part_of: cal.1967-06-01.middle-east-six-day-war-21
-      c: 'Pachachi: either Egypt is asked to restore the position before May 22, surrendering wholly to Israel, or the present is frozen with a tacit understanding on traffic while a lasting solution is sought. Rostow: the U.S. does not ask Egyptian troops withdrawn or wish to humiliate the UAR, admits grounds to discuss whether the Secretary-General acted properly, and asks no surrender of principle, only no war; speaking personally, he would go along with any public or private words that did it. The strength of the U.S. position should not be underestimated; it is against aggression and the first shot and will stay loyal to its commitments; no Israeli vessel is due through for two weeks.'
+      c: 'Pachachi: either Egypt is asked to restore the position before May 22, surrendering wholly to Israel, or the present is frozen with a tacit understanding on traffic while a lasting solution is sought. Rostow: the U.S. does not ask Egyptian troops withdrawn or wish to humiliate the UAR, admits grounds to discuss whether the Secretary-General acted properly, and asks no surrender of principle, only no war; speaking personally, he would go along with any public or private words that did it and kept things as they were. The strength of the U.S. position should not be underestimated; it is against aggression and the first shot and will stay loyal to its commitments; no Israeli vessel is due through for two weeks, and if force is not used to curtail passage a breathing spell acceptable to all might be worked out.'
       n: '[FRUS 1964–68, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v21/d193). Made public: FRUS 1964–68, XXI (2000). Names: Eugene Rostow, Pachachi.'
       tags:
       - name:rostow-eugene
       - name:pachachi-adnan-m
+      time_range:
+      - 1967-06-01T16:00Z
+      - 1967-06-01T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-06-01.middle-east-six-day-war-26
@@ -928,13 +1103,18 @@ ops:
       - iraq
       follows:
       - cal.1967-06-01.middle-east-six-day-war-21
-      c: Pachachi covers much the same with Rusk, stressing a two-week breathing spell on practical terms, principles held in abeyance without prejudice; Rusk stresses freedom of passage, which the U.S. defends the world over. Pachachi seems to back from the hint given Eugene Rostow that oil shipments might be accepted as "economically necessary." He then meets the President.
-      n: '[FRUS 1964–68, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v21/d193). Made public: FRUS 1964–68, XXI (2000). No record of the talk with the President has been found ([FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132) n.2). Names: Pachachi, Rusk, Eugene Rostow, Johnson.'
+      c: Pachachi covers much the same with Rusk, stressing a two-week breathing spell on practical terms, to explore a longer arrangement, principles held in abeyance without prejudice; Rusk stresses freedom of passage, which the U.S. defends the world over. Pachachi seems to back from the hint given Eugene Rostow that oil shipments might be accepted as "economically necessary." He then meets the President.
+      n: '[FRUS 1964–68, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v21/d193). Made public: FRUS 1964–68, XXI (2000). No record of the talk with the President has been found ([FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132) n.2). See [[cal.1967-06-01.iraq]]. Names: Pachachi, Rusk, Eugene Rostow, Johnson.'
       tags:
       - name:pachachi-adnan-m
       - name:rusk-dean
       - name:rostow-eugene
       - name:johnson-lyndon-b
+      time_range:
+      - 1967-06-01T16:00Z
+      - 1967-06-01T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1967-06-01.saudi-arabia-2
@@ -947,7 +1127,7 @@ ops:
       c: 'Prince Muhammad ibn Faisal, the King''s son, in a brief call on Davies: Saudi Arabia had to support the UAR, and Faisal, like Hussein, might have to go to Cairo if things worsened; U.S. action on Aqaba should rest plainly on law for all the world, not support of Israel, and be clear, quick and effective; the Saudis would have "to do everything we can" oppose such action. Davies: the U.S. supports every state''s integrity and free traffic through international waterways. The prince: its actions so far have seemed unduly one-sided for Israel; stress the worldwide policy more.'
       n: '[FRUS 1964–68, XXI, doc. 289](https://history.state.gov/historicaldocuments/frus1964-68v21/d289). Made public: FRUS 1964–68, XXI (2000). Names: Muhammad ibn Faisal, Faisal, Hussein, Davies.'
       tags:
-      - name:muhammad-ibn-faisal
+      - name:mohammed-bin-faisal
       - name:faisal-ibn-abd-al-aziz-al-saud
       - name:hussein-ibn-talal
       - name:davies-rodger-p
@@ -961,7 +1141,7 @@ ops:
       also:
       - africa-wheelus
       - middle-east-six-day-war
-      c: 'Al-Ghannai, Libya''s Foreign Ministry under secretary, tells the Embassy he has information that C-130s have been seen leaving Wheelus, movements open to misreading by the Libyan public and "other non-Libyans who are watching Wheelus movements very closely", and asks discretion at the base, nothing to be taken as proof it supplies Israel. The Embassy: this reinforces the effort to lower the base''s visibility.'
+      c: 'Al-Ghannai, Libya''s Foreign Ministry under secretary, tells the Embassy he has information that C-130s have been seen leaving Wheelus, movements open to misreading by the Libyan public and "other non-Libyans who are watching Wheelus movements very closely", and asks discretion at the base, nothing to be taken as proof it supplies Israel. The Embassy: this reinforces the need to increase the effort to lower the base''s visibility.'
       n: '[FRUS 1964–68, XXIV, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v24/d83) (nn.2 and 5; telegrams 4108 and 4105 from Tripoli). Made public: FRUS 1964–68, XXIV (1999). To check: telegrams 4105 and 4108 from Tripoli, June 1, 1967 (cited by FRUS 1964–68, XXIV, doc. 83 nn.2, 5). Names: Al-Ghannai.'
       tags:
       - name:al-ghannai
@@ -994,8 +1174,8 @@ ops:
       thread: jordan
       also:
       - middle-east-six-day-war
-      c: 'Jordan asks withdrawal of the five U.S. F-104s too, soon after the request on the training detachment; in the evening Hussein makes known he withdraws the Jordanian aviation cadets from pilot training in the U.S. Hoopes: the full implications are not clear, but Nasser has evidently required Hussein at least to limit sharply politico-military ties with the U.S. for their new pact; UAR-Jordan amity remains very fragile.'
-      n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (Hoopes to McNamara, June 2; n.5: circular 206650, June 1). Made public: FRUS 1964–68, XIX (2004). Check: Hoopes dates the detachment request June 1, n.5 May 31. Names: Hussein, Hoopes, Nasser.'
+      c: 'Hussein asks withdrawal of the five U.S. F-104s too, soon after the request on the training detachment; in the evening Hussein makes known he withdraws the Jordanian aviation cadets from pilot training in the U.S. Hoopes: the full implications are not clear, but it seems evident that Nasser has required Hussein at least to limit sharply politico-military ties with the U.S. for their new pact; UAR-Jordan amity remains very fragile.'
+      n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137) (Hoopes to McNamara, June 2; n.5: circular 206650, June 1). Made public: FRUS 1964–68, XIX (2004). Check: Hoopes dates the detachment request June 1, n.5 May 31. Names: Hussein, Hoopes, Nasser. Check: the place.'
       tags:
       - name:hussein-ibn-talal
       - name:hoopes-townsend-w
@@ -1005,6 +1185,7 @@ ops:
       - 1967-06-01T20:00Z
       time_band: evening
       time_zone: Asia/Amman
+      place: amman
 - add:
     entry:
       id: cal.1967-06-01.economy-gold-2
@@ -1051,7 +1232,7 @@ ops:
       - italy
       - european-community
       part_of: cal.1967-06-01.economy-gold
-      c: 'Fowler: the U.S. plan would let debtors generally start unguided transfers more widely, but not so as to cut a surplus country''s holdings of the new asset, waiving the reserve-loss test for neither side, lest massive, destabilizing shifts move between dollars and new assets, the world seem split into a dollar bloc and a new-asset bloc, and holding limits be used up on shifts instead of payments imbalances; later more freedom could be allowed. Members could convert their own currency balances. He hopes the EEC keeps the Ossola Group''s basic rule and that the two plans for Ministers differ little or not at all.'
+      c: 'Fowler: the U.S. plan would give unguided transfers wider scope, generally at the debtor''s initiative, but not so as to cut a surplus country''s holdings of the new asset, waiving the reserve-loss test for neither side, lest massive, destabilizing shifts move between dollars and new assets, the world seem split into a dollar bloc and a new-asset bloc, and holding limits be used up on shifts instead of payments imbalances; later more freedom could be allowed. Members could convert their own currency balances, within the reserve test and acceptance limits. He hopes the EEC keeps the Ossola Group''s basic rule and that the two plans for Ministers differ little or not at all.'
       n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126). Made public: FRUS 1964–68, VIII (1998). Names: Fowler, Colombo.'
       tags:
       - name:fowler-henry-h
@@ -1068,7 +1249,7 @@ ops:
       - france
       - european-community
       part_of: cal.1967-06-01.economy-gold
-      c: 'Fowler: on reconstitution nearly all agree the asset is money, so it should have none beyond what liquidity and nations'' wish to restore reserves require, though issues (c) and (d) seem highly likely to go to Ministers; French insistence on a numerical formula and advance word on "persistent users" is hard to square with that; he hopes it is kept open, even in the EEC, where he senses considerable nuances; the U.S. goes no further than its drafts, as an asset central banks might not count as reserves would not give stability.'
+      c: 'Fowler: on reconstitution nearly all agree the asset should be like money and so have none beyond what liquidity and nations'' wish to restore reserves require, though reconstitution and the deciding of creation seem highly likely to go to Ministers; French insistence on a numerical formula for forced reconstitution and advance word on "persistent users" is hard to square with that; he hopes it is kept open, even in the EEC, where he senses considerable nuances; the U.S. goes no further than its drafts, as an asset central banks might not count as reserves would not give stability.'
       n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126). Made public: FRUS 1964–68, VIII (1998). Names: Fowler.'
       tags:
       - name:fowler-henry-h
@@ -1084,7 +1265,7 @@ ops:
       - france
       - european-community
       part_of: cal.1967-06-01.economy-gold
-      c: 'Fowler: on deciding creation, assumed clearly a matter for Ministers, three formulas: 80 percent of weighted votes, as for IMF quotas; the EEC''s tentative 85 percent with a unit-vote supplement, either perhaps with extra weight for creditors; the U.S. band. All recognize that a plan must take in most or all Free World countries, the major ones above all, with wide consensus. No unit-vote proposal can be negotiated, every Executive Director outside the EEC having opposed it strongly, and a veto for very few countries cannot be justified.'
+      c: 'Fowler: on deciding creation, assumed clearly a matter for Ministers, three formulas: 80 percent of weighted votes, as for IMF quotas; the EEC''s tentative 85 percent with a unit-vote supplement, either perhaps with extra weight for creditors; the U.S. band. All recognize that a plan must take in most or all Free World countries, the major ones above all, with wide consensus. No unit-vote proposal can be negotiated, every Executive Director outside the EEC having opposed it strongly, and an abnormally high weighted vote giving very few countries a veto cannot really be justified.'
       n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126). Made public: FRUS 1964–68, VIII (1998). Names: Fowler.'
       tags:
       - name:fowler-henry-h
@@ -1100,7 +1281,7 @@ ops:
       - france
       - european-community
       part_of: cal.1967-06-01.economy-gold
-      c: 'Fowler: he very much hopes EEC changes to IMF voting and procedures will not be part of the exercise; disturbed at a possibility implied, not clearly expressed, that France will ask some parallel change in regular IMF voting before September, he says the U.S. would strongly resist: a new idea to be taken separately, there being no time for both, and he hopes other EEC members will not let agreement founder on it. The need is a new asset with the character of money, a conviction Colombo shares; the exchange and gold markets show anew the need to move fast, and it would help against renewed agitation over a gold shortage. Avoiding disaccord matters, provided the plan is good and meaningful; the U.S. cannot afford one that will not do the job. He looks to Colombo''s Washington visit, June 7-9 or 13-14.'
+      c: 'Fowler: he very much hopes EEC changes to IMF voting and procedures will not be part of the exercise; disturbed at a possibility implied, not clearly expressed, that France will ask some parallel change in regular IMF voting before approving a plan in September, he says the U.S. would strongly resist: a new idea to be taken separately, there being no time for both, and he hopes other EEC members will not let agreement founder on it. The need is a new asset with the character of money, a conviction Colombo shares; the exchange and gold markets show anew the need to move fast, and it would help against renewed agitation over a gold shortage. Avoiding disaccord matters, provided the plan is good and meaningful; the U.S. cannot afford one that will not do the job. He looks to Colombo''s visit to Washington and proposes talking June 7-9 or 13-14.'
       n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126). Made public: FRUS 1964–68, VIII (1998). Check: that the visit took place. Names: Fowler, Colombo.'
       tags:
       - name:fowler-henry-h
@@ -1114,7 +1295,7 @@ ops:
       thread: economy-gold
       also:
       - italy
-      c: Colombo writes Fowler, suggesting that the time is approaching when the EEC will have to take a common position in the monetary talks.
+      c: Colombo writes Fowler, suggesting that the time is approaching when the EEC will have to take a common position in the monetary talks, and that it is important to avoid disaccord in the negotiations.
       n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126) (Fowler''s reply; the message not found, n.2). Made public: FRUS 1964–68, VIII (1998). Names: Colombo, Fowler.'
       tags:
       - name:colombo-emilio
@@ -1128,10 +1309,8 @@ ops:
       also:
       - italy
       - european-community
-      c: The Italian delegation at the EEC Monetary Committee is instructed to keep holding that new reserve assets should have the qualities of international money.
-      n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126) (Fowler to Colombo, June 1, who says he is very glad to hear it). Made public: FRUS 1964–68, VIII (1998). Check: the place. Names: Colombo.'
-      tags:
-      - name:colombo-emilio
+      c: The Italian delegation at the EEC Monetary Committee is instructed to hold to keeping the Community's position open on important points of the new reserve asset.
+      n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126) (Fowler to Colombo, June 1, who says he is very glad to hear it). Made public: FRUS 1964–68, VIII (1998). Check: the place.'
 - add:
     entry:
       id: cal.1966-11.economy-gold
@@ -1141,7 +1320,7 @@ ops:
       c: The Group of Ten creates a Working Party on Provisions to Ensure Acceptability of a New Reserve Asset, the Ossola Working Group, after its chairman, Rinaldo Ossola of the Bank of Italy.
       n: '[FRUS 1964–68, VIII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v08/d126) (n.4). Made public: FRUS 1964–68, VIII (1998). To check: The International Monetary Fund, 1966-1971, vol. I, p. 115 (cited by FRUS 1964–68, VIII, doc. 126 n.4). Names: Ossola.'
       tags:
-      - name:rinaldo-ossola
+      - name:ossola-rinaldo
       at: before 1966-11-21
 - add:
     entry:
@@ -1152,10 +1331,11 @@ ops:
       also:
       - middle-east-six-day-war
       c: Johnson writes Nasser on the crisis, urging that the past be put aside and the Middle East, or rather the whole human community, be saved by avoiding hostilities, and that conflicts of the time cannot be solved by crossing frontiers with arms and men.
-      n: '[FRUS 1964–68, XIX, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v19/d134) (as Nasser''s reply recounts it). Made public: FRUS 1964–68, XIX (2004). Check: the day. Names: Johnson, Nasser.'
+      n: '[FRUS 1964–68, XIX, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v19/d134) (as Nasser''s reply recounts it). Made public: FRUS 1964–68, XIX (2004). Check: the day. Check: the place. Names: Johnson, Nasser.'
       tags:
       - name:johnson-lyndon-b
       - name:nasser-gamal-abdel
+      place: washington
 - add:
     entry:
       id: cal.1967-06-02.egypt-2
@@ -1168,7 +1348,7 @@ ops:
       - syria
       follows:
       - cal.1967-06-02.egypt
-      c: 'Nasser to Johnson (the UAR Foreign Office''s unofficial translation): he welcomes the initiative; far apart as they seem, a joint effort at understanding might help dispel clouds that paint the exercise of right as sin and defence as aggression. Before the UAR acted, Israel had made a dangerously aggressive situation toward Syria, its leaders threatening and its troops massed for aggression; the UAR took measures to defend and deter, moved its forces to the border to foil a premeditated invasion, found it imperative, out of concern for UNEF, that it withdraw, now its final position, and occupied its positions, Sharm el Sheikh among them, exercising sovereign rights on the Straits and Gulf. He recalls with appreciation America''s stand against the tripartite aggression.'
+      c: 'Nasser to Johnson (the UAR Foreign Office''s unofficial translation): he welcomes the initiative; far apart as they seem, a joint effort at understanding might help dispel some of the artificial clouds that paint the exercise of right as sin and defence as aggression. Before the UAR acted, Israel had made a dangerously aggressive situation toward Syria, its leaders threatening and its troops massed for aggression; the UAR took measures to defend and deter, moved its forces to the border to foil a premeditated invasion, found it imperative, out of concern for UNEF, that it withdraw, now its final position, and occupied its positions, Sharm el Sheikh among them, exercising sovereign rights on the Straits and Gulf. He recalls with appreciation America''s stand against the tripartite aggression.'
       n: '[FRUS 1964–68, XIX, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v19/d134) (the Cairo embassy''s telegram 8397 carries the text). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Johnson.'
       tags:
       - name:nasser-gamal-abdel
@@ -1184,7 +1364,7 @@ ops:
       - middle-east-six-day-war
       - law-of-the-sea
       part_of: cal.1967-06-02.egypt-2
-      c: 'Nasser: before that aggression the UAR exercised legal rights on Israeli shipping; with UNEF gone, Israeli shipping and strategic materials for Israel cannot be let pass, rights indisputable, removing the last vestige of the tripartite aggression, no aggressor rewarded. The UAR will defend against any aggression with all its means and keep allowing innocent passage of foreign shipping; none has ground to make a climate of crisis or a psychological campaign.'
+      c: 'Nasser: before that aggression the UAR exercised legal rights on Israeli shipping; with UNEF gone, Israeli shipping and strategic materials for Israel cannot be let pass, rights indisputable, removing the last vestige of the tripartite aggression, no aggressor rewarded. The UAR will defend against any aggression with all its means and keep allowing innocent passage of foreign shipping in its territorial waters; none has ground to make a climate of crisis or a psychological campaign.'
       n: '[FRUS 1964–68, XIX, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v19/d134). Made public: FRUS 1964–68, XIX (2004). Names: Nasser.'
       tags:
       - name:nasser-gamal-abdel
@@ -1213,7 +1393,7 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-06-02.egypt-2
-      c: 'Nasser, on Johnson''s two points: the UAR works for world peace, but its measures were forced by aggression and its conceit; its forces began no aggressive act and will resist any against it or any Arab state. He agrees frontiers should not be crossed with arms, but if Johnson means crossings by some Palestinians, he asks how far a government can govern the feelings of over a million whom the international community has for twenty years failed to send home; the crossings are anger, a right the General Assembly confirms at every session, and the root their return. He will welcome Humphrey at any time and is ready to send Vice President Mohieddin to Washington at once.'
+      c: 'Nasser, on Johnson''s two points: the UAR takes a positive part for world peace, but its measures were forced by aggression and its conceit; its forces began no aggressive act and will resist any against it or any Arab state. He agrees frontiers should not be crossed with arms, but if Johnson means crossings by some Palestinians, he asks how far a government can govern the feelings of over a million whom the international community has for twenty years failed to send home; the General Assembly merely confirms their right of return at every session, the crossings are only anger at its denial by the international community and Israel''s backers, and the root is return. He will welcome Humphrey at any time and is ready to send Vice President Mohieddin to Washington at once.'
       n: '[FRUS 1964–68, XIX, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v19/d134). Made public: FRUS 1964–68, XIX (2004). Names: Nasser, Johnson, Humphrey, Mohieddin.'
       tags:
       - name:nasser-gamal-abdel
@@ -1247,7 +1427,7 @@ ops:
       thread: egypt
       also:
       - middle-east-six-day-war
-      c: 'Yost, from Cairo, for Battle: the observers he has seen are unanimous that the UAR cannot and will not ease the closure of Tiran except under overwhelming force, and Arab opinion elsewhere seems practically unanimous behind it; what may look aggression in the U.S. is seen as a legitimate restoration of 1956, and with UAR "belligerency" the legal case is at least open to doubt. He has reluctantly concluded mobilizing maritime powers cannot succeed short of force out of proportion to U.S. interests and most damaging to its Arab position, and fears a dead end like Britain''s and France''s in 1956. A declaration or a naval show would not move the UAR and would raise agitation and unity; enough force could presumably open the Straits but would have to stay indefinitely.'
+      c: 'Yost, from Cairo, for Battle: the observers he has seen are unanimous that the UAR cannot and will not ease the closure of Tiran except under overwhelming force, and Arab opinion elsewhere seems practically unanimous behind it; what may look aggression in the U.S. is seen as a legitimate restoration of 1956, and with UAR "belligerency" the legal case is at least open to doubt. He has reluctantly concluded mobilizing maritime powers cannot succeed short of force out of proportion to U.S. interests and most damaging to its Arab position, and fears a dead end like Britain''s and France''s in 1956. A declaration or a naval show would not move the UAR and would raise agitation and unity; enough force could presumably open the Straits but would have to stay indefinitely, at the same political cost.'
       n: '[FRUS 1964–68, XIX, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v19/d128) (sent 1038Z; passed to the White House 9:17 a.m.). Made public: FRUS 1964–68, XIX (2004). Names: Yost, Battle.'
       tags:
       - name:yost-charles-w
@@ -1264,7 +1444,7 @@ ops:
       - middle-east-six-day-war
       - israel
       part_of: cal.1967-06-02.egypt-7
-      c: 'Yost: he cannot believe open Straits vital to Israel''s existence, closed as they were before 1957; Nasser''s gain will be unfortunate and troublesome, but reversing it after the fact would more likely prolong than end his lead of the Arab world. Better limit damage, chiefly by means acceptable to both of strengthening UNTSO along all of Israel''s frontiers, above all the UAR''s; take Tiran to the ICJ if action is needed, supply Israel with oil through other ports, and, he presumes, Israel would expect and should get renewed assurances of support if its existence or integrity is threatened. Keep contact with the UAR: fleet movements or blocked IMF action and bank credits would push it to the Soviets and make attack on Israel likelier.'
+      c: 'Yost: he cannot believe open Straits vital to Israel''s existence, closed as they were before 1957; Nasser''s gain will be unfortunate and troublesome, but reversing it after the fact would more likely prolong than end his lead of the Arab world. Better limit damage, chiefly by means acceptable to both of strengthening UNTSO along all of Israel''s frontiers, above all the UAR''s; take Tiran to the ICJ if action is needed, supply Israel with oil through other ports, and, he presumes, Israel would expect and should get renewed assurances of support if its existence or integrity is threatened. Keep contact and, within reason, some cooperation with the UAR: fleet movements or blocked IMF action and bank credits would push it to the Soviets and make attack on Israel likelier.'
       n: '[FRUS 1964–68, XIX, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v19/d128). Made public: FRUS 1964–68, XIX (2004). Names: Yost, Nasser.'
       tags:
       - name:yost-charles-w
@@ -1280,7 +1460,7 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-06-02.egypt-7
-      c: 'Yost: no assurance Arab appetites, whetted by the show of unity, will not soon demand more, despite Riad''s statement the UAR has no such present intention; a plainer threat to Israel than the closure would find better world and even some Arab support; overt or covert sanctions now would more likely provoke than discourage a more aggressive Arab policy. Unless State wants him to negotiate, he might return in two or three days to report, seeing Riad once more, Nolte having easy access to Riad and fully able to carry on.'
+      c: 'Yost: there can be no assurance Arab appetites, whetted by the show of unity, will not soon demand more, despite Riad''s statement the UAR has no such present intention; against a plainer, more brutal threat to Israel''s security than the closure the U.S. would have much better prospect of world and perhaps even some Arab support; overt or covert sanctions now would more likely provoke than discourage a more aggressive Arab policy. Unless State wants him to negotiate, he might return in two or three days to report, seeing Riad once more, Nolte having easy access to Riad and fully able to carry on.'
       n: '[FRUS 1964–68, XIX, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v19/d128) (paras. 8 and 9). Made public: FRUS 1964–68, XIX (2004). Names: Yost, Riad, Nolte.'
       tags:
       - name:yost-charles-w
@@ -1315,7 +1495,7 @@ ops:
       - egypt
       follows:
       - cal.1967-06-01.middle-east-six-day-war-28
-      c: 'Anderson, from Lisbon, sends Johnson and Rusk his summary of Nasser''s views, with advice: whatever international arrangements are chosen, another country should take the initiative and the U.S. support, not lead, lest it seem to favor Israel. He has sent word through the Cairo embassy that should bring Mohieddin to New York presumably June 4 or early next week; he returns to New York June 3 and can come to Washington June 4 or after.'
+      c: 'Anderson, from Lisbon, sends Johnson and Rusk his summary of Nasser''s views, with advice: whatever international arrangements are chosen, it would seem desirable that another country take the initiative and the U.S. support, not lead, lest it seem to favor Israel. He has sent word through the Cairo embassy that should bring Mohieddin to New York presumably June 4 or early next week; he returns to New York June 3 and can come to Washington June 4 or after.'
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (sent 1030Z). Made public: FRUS 1964–68, XIX (2004). Names: Anderson, Johnson, Rusk, Nasser, Mohieddin.'
       tags:
       - name:anderson-robert-b
@@ -1336,7 +1516,7 @@ ops:
       - israel
       follows:
       - cal.1967-06-02.middle-east-six-day-war-7
-      c: 'Walt Rostow sends Johnson Anderson''s summary at 12:40 p.m.: "It is urgent that we decide whether we should inform the Israelis of this visit"; he guesses their intelligence will pick it up and that Rusk should tell Harman; in light of this picture of Nasser''s mind the talks with Mohieddin must be most carefully worked out.'
+      c: 'Walt Rostow sends Johnson Anderson''s summary at 12:40 p.m.: "It is urgent that we decide whether we should inform the Israelis of this visit"; he guesses their intelligence will pick it up and that it would be wise for Rusk to tell Harman; in light of this picture of Nasser''s mind the talks with Mohieddin must be most carefully worked out.'
       n: '[FRUS 1964–68, XIX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v19/d129) (n.1). Made public: FRUS 1964–68, XIX (2004). Names: Walt Rostow, Johnson, Anderson, Rusk, Harman, Nasser, Mohieddin.'
       tags:
       - name:rostow-walt-w
@@ -1356,7 +1536,7 @@ ops:
       thread: middle-east-six-day-war
       also:
       - israel
-      c: 'Harman, with Evron, leaving within hours for consultations in Israel, asks Rusk what he can tell his government of U.S. assurances; Rusk: nothing beyond what the President told Eshkol. On the Maritime Declaration Rusk hopes for at least 14 adherents: the Dutch and Belgians seem aboard, Costa Rica and other Latin states are hoped for, Bonn was encouraging; Israel might work on the lagging French and Canadians. Harman: reports of Portuguese support embarrass before the Africans; the timetable matters, the Council action should be closed off soon, the "breathing spell" already breeding rumours of "deals". Rusk: the U.S. position has apparently been completely misrepresented from briefings in Congress; publish once the Council can do nothing.'
+      c: 'Harman, with Evron, leaving within hours for consultations in Israel, asks Rusk what he can tell his government of U.S. assurances; Rusk: nothing at this juncture beyond what the President told Eshkol. On the Maritime Declaration Rusk hopes for at least 14 adherents: the Dutch and Belgians seem aboard, Costa Rica and other Latin states are hoped for, Bonn was encouraging; Israel might work on the lagging French and Canadians. Harman: reports of Portuguese support embarrass before the Africans; the timetable matters, the Council action should be closed off soon, the "breathing spell" already breeding rumours of "deals". Rusk: the U.S. position has apparently been completely misrepresented from briefings in Congress; publication might ease it, but not before other governments have discussed it, and he hopes for it once the Council is clearly unable to act.'
       n: '[FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132) (Davies''s memorandum, 3:47-4:45 p.m.). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Evron, Rusk, Eugene Rostow, Davies, Eshkol, Johnson.'
       tags:
       - name:harman-avraham
@@ -1378,7 +1558,7 @@ ops:
       - israel
       - united-nations
       part_of: cal.1967-06-02.middle-east-six-day-war-9
-      c: 'Rusk: the key is return to the status quo ante on the Gulf, Nasser firm, whether movable anybody''s question; the Declaration may give the Secretary-General a "handle"; no word from the Soviets on the Strait. Asked if Harman can report the U.S. insists on that return, with no "deal": this is what the U.S. seeks; the Soviets would veto any call to forego belligerency; eight Council votes, perhaps nine. Pachachi showed no "give", though Eugene Rostow saw a little more flexibility, his authority questionable.'
+      c: 'Rusk: the key is return to the status quo ante on the Gulf, Nasser firm, whether movable anybody''s question; the Declaration may give the Secretary-General a "handle" for further action; no word from the Soviets on the Strait. Asked if Harman can report the U.S. insists on that return, with no "deal": this is what the U.S. seeks; the Soviets would veto any call to forego belligerency; eight Council votes, perhaps nine. Pachachi showed no "give", though Eugene Rostow saw a little more flexibility, his authority questionable.'
       n: '[FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132). Made public: FRUS 1964–68, XIX (2004). Names: Rusk, Harman, Nasser, Pachachi, Eugene Rostow.'
       tags:
       - name:rusk-dean
@@ -1397,7 +1577,7 @@ ops:
       also:
       - israel
       part_of: cal.1967-06-02.middle-east-six-day-war-9
-      c: 'Harman stresses the naval task force timetable. Rusk: all contingencies go ahead, joint consultations will start shortly; no multilateral context yet, of great importance to Congress; the Dutch would join, the Canadians unsure; half a dozen or so are needed before timing; no final decisions, on which President and Prime Minister must be in touch.'
+      c: 'Harman stresses that the timetable for the naval task force and next steps is of supreme importance. Rusk: all contingencies go ahead, joint consultations will start shortly; no multilateral context yet, of great importance to Congress; the U.S. believes the Dutch would join, the Canadians unsure; half a dozen or so are needed before timing; no final decisions, on which President and Prime Minister must be in touch.'
       n: '[FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Rusk.'
       tags:
       - name:harman-avraham
@@ -1413,7 +1593,7 @@ ops:
       also:
       - israel
       part_of: cal.1967-06-02.middle-east-six-day-war-9
-      c: 'Harman: the military position deteriorates fast, with Hussein''s accord, Arab coordination, Iraqis to the UAR and Jordan, Saudis to the Aqaba area, a big Syrian build-up, Lebanon caving on the PLA, PLA units on all frontiers. It is time to resist Nasser, whose talk of 1956 now threatens 1948; 100,000 reservists are mobilized; Israel must know how the U.S. commitment would work. A rapid show of strength at Tiran could affect the whole, delay raising danger; ripples reach the West''s position against the Soviets, and Turkey and Iran. What is the U.S. attitude on the Strait and generally, and what would it do if hostilities began?'
+      c: 'Harman: the military position deteriorates fast, with Hussein''s accord, Arab coordination, Iraqis to the UAR and Jordan, Saudis to the Aqaba area, a big Syrian build-up, Lebanon caving on the PLA, PLA units on all frontiers. It is time to resist Nasser, whose talk of 1956 now threatens 1948; 100,000 reservists are mobilized besides the regulars; Israel must know how the U.S. commitment would work. A rapid show of strength at Tiran could affect the whole, delay raising danger; ripples reach the West''s position against the Soviets, and Turkey and Iran. What is the U.S. attitude on the Strait and generally, and what would it do if hostilities began?'
       n: '[FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132). Made public: FRUS 1964–68, XIX (2004). Names: Harman, Nasser, Hussein.'
       tags:
       - name:harman-avraham
@@ -1448,7 +1628,7 @@ ops:
       - israel
       - soviet-union
       part_of: cal.1967-06-02.middle-east-six-day-war-9
-      c: 'Rusk: none can say what the Soviets would do; if Arabs raise a jihad mood and do not attack, how long can it last? A stalemate could work against Nasser. Evron: a build-up starts a chain likely to end in military action. Rusk: the U.S. is told categorically Egypt will not attack; with such assurance from the Soviets on its own security it would not rush into confrontation. Harman: the Soviets differ from the Arabs, playing a rational brinkmanship; their influence in Cairo, Rusk asks: a Soviet weakness through which restraint could be neutralized; Israel must assume Nasser deadly earnest. Had it acted May 23 against U.S. advice, the situation would differ; it was at a disadvantage.'
+      c: 'Rusk: none can say what the Soviets would do; if Arabs raise a jihad mood and do not attack, how long can it last? A stalemate could work against Nasser. Evron: a build-up starts a chain likely to end in military action. Rusk: the U.S. is told categorically Egypt will not attack; with such assurance from the Soviets on its own security it would not rush into confrontation. Harman: the Soviets differ from the Arabs, playing a rational brinkmanship; asked by Rusk how much influence they have in Cairo, he calls it a weakness through which their restraint could be neutralized; Israel must assume Nasser deadly earnest. Harman, by the sense: had Israel acted May 23 against U.S. advice, the situation would differ; it was at a disadvantage.'
       n: '[FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132). Made public: FRUS 1964–68, XIX (2004). Check: the last two sentences'' speaker, Harman by the sense. Names: Rusk, Harman, Evron, Nasser.'
       tags:
       - name:rusk-dean
@@ -1466,7 +1646,7 @@ ops:
       also:
       - israel
       part_of: cal.1967-06-02.middle-east-six-day-war-9
-      c: 'Rusk: Nasser is sending Mohieddin to Washington this weekend; anything significant will reach Israel. Harman: the Soviets seem to be gaining time and confirming the new status quo, and will not, Israel strongly feels, seek confrontation; what would the U.S. do to help? Rusk: it depends partly on who begins. Harman: what must Israel take under threat of genocide? The closure is aggression and Israel is convinced attack is inevitable; a quick, strong challenge to Nasser might stop the conflict growing; Nasser has moved fast since May 16; Israel flies from five airfields and air power decides, losing at first it has had it. It disagrees with McNamara''s and Wheeler''s estimate that it could absorb a first strike; it seeks no hostilities, but Nasser plays "for broke"; the Council farce must end.'
+      c: 'Rusk: Nasser is sending Mohieddin to Washington this weekend; anything significant will reach Israel. Harman: the Soviets seem to be gaining time and confirming the new status quo, and will not, Israel strongly feels, seek confrontation; what would the U.S. do to help? Rusk: it depends partly on who begins. Harman: what must Israel take under threat of genocide? The closure is aggression and Israel is convinced attack is inevitable; a quick, strong challenge to Nasser might stop the conflict growing; Nasser, cast in a role that leaves him no other course, has moved fast since May 16; Israel flies from five airfields and air power decides, losing at first it has had it. It disagrees with McNamara''s and Wheeler''s estimate that it could absorb a first strike; it seeks no hostilities, but Nasser plays "for broke"; the Council farce must end.'
       n: '[FRUS 1964–68, XIX, doc. 132](https://history.state.gov/historicaldocuments/frus1964-68v19/d132). Made public: FRUS 1964–68, XIX (2004). Names: Rusk, Harman, Nasser, Mohieddin, McNamara, Wheeler.'
       tags:
       - name:rusk-dean
@@ -1522,7 +1702,7 @@ ops:
       also:
       - middle-east-six-day-war
       - soviet-union
-      c: Bohlen sees Couve de Murville at 5 p.m. for half an hour, asked by Rusk on June 1 to review the British proposal for a Maritime Declaration and urge French cooperation. Couve agrees war would be disastrous and that Israel holds the blockade of highest national importance; Soviet conduct is far from clear, and he does not question that they have shown no inclination to act responsibly; their refusal of a four-power meeting, May 28, was courteous, not categorical; their part in starting the crisis cannot be excluded but is overtaken; their ultimate aim, he agrees, is to put Soviet influence for Western in the Middle East.
+      c: Bohlen sees Couve de Murville at 5 p.m. for half an hour, asked by Rusk on June 1 to review the British proposal for a Maritime Declaration and urge French cooperation. Couve agrees war would be disastrous and that Israel holds the blockade of highest national importance; Soviet conduct is far from clear, and he does not question that they have shown no inclination to act responsibly; their refusal of a four-power meeting, May 28, was courteous, not categorical; what started the crisis cannot be told, and some Soviet responsibility is not wholly excluded but is overtaken; their ultimate aim, he agrees, is to put Soviet influence for Western in the Middle East.
       n: '[FRUS 1964–68, XIX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v19/d133) (sent 1910Z; n.2: Rusk''s instruction, telegram 206658). Made public: FRUS 1964–68, XIX (2004). Names: Bohlen, Couve de Murville, Rusk.'
       tags:
       - name:bohlen-charles-e
@@ -1538,7 +1718,7 @@ ops:
       also:
       - middle-east-six-day-war
       - israel
-      c: 'Couve, telling Bohlen what he said to Israel''s ambassador Eytan this afternoon: the Soviet attitude is still uncertain, though Fedorenko in New York shows a wish to keep contact with the Western powers singly and none to poison the air. Two ways: war, which would be folly, since even an Israeli victory lays no groundwork for the accommodation that must come some time, or negotiation on Aqaba and on military matters, terrorism among them; neither side would get all, a compromise would probably be needed, and to France it should include passage of civilian goods; Egypt''s view of oil as strategic stays unclear. No direct talks now, but intermediaries, great powers among them; he believes in U.S. good will and needs a like sign from the USSR. Eytan made no comment; Couve pressed that apart from war the only way out is negotiation.'
+      c: 'Couve, telling Bohlen what he said to Israel''s ambassador Eytan this afternoon: the Soviet attitude is still uncertain, though Fedorenko in New York shows a wish to keep contact with the Western powers singly and none to poison the air. Two ways: war, which would be folly, since even an Israeli victory lays no groundwork for the accommodation that must come some time, or negotiation on Aqaba and on military matters, terrorism among them; neither side would get all, a compromise would probably be needed, and to France it should include passage of civilian goods; Egypt''s view of oil as strategic stays unclear. No direct talks now, but intermediaries, great powers among them; he believes in U.S. good will and needs a like sign from the USSR. Eytan asked how talks could take place and on the rest made no comment; Couve pressed that apart from war the only way out is negotiation.'
       n: '[FRUS 1964–68, XIX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v19/d133) (para. 2). Made public: FRUS 1964–68, XIX (2004). Names: Couve de Murville, Bohlen, Eytan, Fedorenko.'
       tags:
       - name:couve-de-murville-maurice
@@ -1562,12 +1742,13 @@ ops:
       - middle-east-six-day-war
       - united-nations
       part_of: cal.1967-06-02.france-2
-      c: 'Couve: neither the U.S. resolution nor the Indian one ("of course Egyptian inspired", in Bohlen''s cable) can get all Council votes, so Seydoux is told to say so and suggest a resolution merely urging calm on the states directly involved, which might; the Russians show no sign of willingness to meet as four. Asked about the Cabinet''s line that whoever fires first gets no French support or arms: an Egyptian shot at a ship would undoubtedly fall within it, a forcible stoppage perhaps not; meanwhile it is prudent that no ship pass the Straits.'
-      n: '[FRUS 1964–68, XIX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v19/d133) (paras. 2-3; n.4: State asked, June 2, to check De Gaulle''s reported remark). Made public: FRUS 1964–68, XIX (2004). Names: Couve de Murville, Bohlen, Seydoux.'
+      c: 'Couve: neither the U.S. resolution nor the Indian one ("of course Egyptian inspired", in Bohlen''s cable) can get all Council votes, so Seydoux is told to say so and suggest a resolution merely urging calm on the states directly involved, which might; the Russians show no sign of willingness to meet as four. Asked about the Cabinet''s line that whoever fires first gets no French support or arms: an Egyptian shot at a ship would undoubtedly fall within it, whether a forcible stoppage would is not at all clear; meanwhile it is prudent that no ship pass the Straits. State, June 2, asks the Embassy to check news reports that de Gaulle said whoever shot first would not have French support.'
+      n: '[FRUS 1964–68, XIX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v19/d133) (paras. 2-3; n.4: telegram 206752 to Paris, June 2). Made public: FRUS 1964–68, XIX (2004). Names: Couve de Murville, Bohlen, Seydoux, de Gaulle.'
       tags:
       - name:couve-de-murville-maurice
       - name:bohlen-charles-e
       - name:seydoux-de-clausonne-roger
+      - name:de-gaulle-charles
 - add:
     entry:
       id: cal.1967-06-02.france-5
@@ -1596,7 +1777,7 @@ ops:
       - britain
       - france
       part_of: cal.1967-06-02.middle-east-six-day-war
-      c: 'In the Cabinet Room, the same sitting: Bator raises Britain and the EEC. Trend has nothing beyond the press on the Six''s Rome summit; the Five seem more serious, and he is less pessimistic than some over de Gaulle''s defensive-seeming negative remarks at his press conference. Rusk: the second application, simple and clean, would be harder to resist; Leddy thought de Gaulle would not be able to veto the opening of negotiations against the Five''s strong support but could spin them out; Trend wonders how long. Rusk asks if the U.S. should stay quiet in public about its support: Trend: yes. Rusk understands Britain may have to "cock a snoot" at the U.S.; Fowler: "but don''t sell us out on the liquidity problem."'
+      c: 'In the Cabinet Room: Bator raises Britain and the EEC. Trend has nothing beyond the press on the Six''s Rome summit; the Five seem more serious, and he is less pessimistic than some over de Gaulle''s defensive-seeming negative remarks at his press conference. Rusk: the second application, simple and clean, would be harder to resist; Leddy thought de Gaulle would not be able to veto the opening of negotiations against the Five''s strong support but could spin them out; Trend wonders how long. Rusk asks if the U.S. should stay quiet in public about its support: Trend: yes. Rusk understands Britain may have to "cock a snoot" at the U.S.; Fowler: "but don''t sell us out on the liquidity problem."'
       n: '[FRUS 1964–68, XIII, doc. 255](https://history.state.gov/historicaldocuments/frus1964-68v13/d255) (Leddy''s memorandum, part IV of IV; approved June 14). Made public: FRUS 1964–68, XIII (1995). Names: Bator, Trend, Rusk, Leddy, Fowler, de Gaulle.'
       tags:
       - name:bator-francis-m
@@ -1617,7 +1798,7 @@ ops:
       - britain
       - west-germany
       part_of: cal.1967-06-02.middle-east-six-day-war
-      c: 'Walt Rostow: Strauss, the German finance minister, was impressed that British membership would bring a great technological contribution, perhaps Britain''s strongest card; the British: that only restates the advantages of a large market; Zuckerman: a recent Commerce Department article on "Innovation" is powerfully reinforcing the Common Market idea in Europe.'
+      c: 'Walt Rostow: Strauss, the German finance minister, was impressed by the argument that British membership would bring a great technological contribution, perhaps Britain''s strongest card; the British: that only restates the advantages of a large market; Zuckerman: a recent Commerce Department article on "Innovation" is powerfully reinforcing the Common Market idea in Europe.'
       n: '[FRUS 1964–68, XIII, doc. 255](https://history.state.gov/historicaldocuments/frus1964-68v13/d255). Made public: FRUS 1964–68, XIII (1995). Names: Walt Rostow, Strauss, Zuckerman.'
       tags:
       - name:rostow-walt-w
@@ -1653,7 +1834,7 @@ ops:
       thread: soviet-union
       also:
       - middle-east-six-day-war
-      c: 'Davis to Walt Rostow, a "scenario" of the Soviet role, a guess about as probable as any: the understandings of Gromyko''s late-March trip were probably general, not an attack plan; in early May Soviet agents probably picked up intelligence of a planned Israeli raid into Syria, perhaps at least partly true, and may have exaggerated its scale; the Soviets apparently warned Syria, perhaps with some deliberate exaggeration but not necessarily calculated incitement, and advised restraint; Syria and the UAR were quite ready to exaggerate what was said and feed on their own fears and ambitions. There is still no evidence Nasser consulted them or got their agreement to close the straits, on which they have taken no position.'
+      c: 'Davis to Walt Rostow, a "scenario" of the Soviet role, a guess about as probable as any: the understandings of Gromyko''s late-March trip were probably general, not an attack plan; in early May Soviet agents probably picked up intelligence of a planned Israeli raid into Syria, perhaps at least partly true, Israel having made such raids under heavy provocation and keeping its secrets well, and, perhaps not knowing its scale, may have exaggerated its scope and purpose; the Soviets apparently warned Syria, perhaps with some deliberate exaggeration but not necessarily calculated incitement, and advised restraint; Syria and the UAR were quite ready to exaggerate what was said and feed on their own fears and ambitions. There is still no evidence Nasser consulted them or got their agreement to close the straits, on which they have taken no position.'
       n: '[FRUS 1964–68, XIX, doc. 136](https://history.state.gov/historicaldocuments/frus1964-68v19/d136). Made public: FRUS 1964–68, XIX (2004). Names: Davis, Walt Rostow, Gromyko, Nasser.'
       tags:
       - name:davis-nathaniel
@@ -1688,12 +1869,13 @@ ops:
       - france
       - canada
       part_of: cal.1967-06-02.middle-east-six-day-war-4
-      c: 'Hoopes: he is pessimistic of the number and quality of adherents to a maritime declaration, many now believing it would bring serious Arab discrimination against their interests, a sign of Nasser''s power; the French are extremely cool to declaration and escort, the Canadians will not join a naval force and will adhere only with several others and a "balanced program" without violence; the British Cabinet is softening, mindful of oil revenues, Suez and Saudi and Kuwaiti deposits, two-thirds of the sterling balance. He calls the CIA judgment highly relevant: if true, Nasser could severely damage the U.S. and Western Europe without firing a shot.'
-      n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137). Made public: FRUS 1964–68, XIX (2004). Names: Hoopes, McNamara, Nasser.'
+      c: 'Hoopes: he is pessimistic of the number and quality of adherents to a maritime declaration, many now believing it would bring serious Arab discrimination against their interests, a sign of Nasser''s power; the French are extremely cool to declaration and escort, the Canadians will not join a naval force and will adhere only with several others and a "balanced program" without violence; the British Cabinet is softening, mindful of oil revenues, Suez and Saudi and Kuwaiti deposits, two-thirds of the sterling balance. If Levy reflects Iranian reality, even an unescorted probe is further narrowed and delayed. He calls the CIA judgment highly relevant: if true, Nasser could severely damage the U.S. and Western Europe, politically and economically, without firing a shot.'
+      n: '[FRUS 1964–68, XIX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v19/d137). Made public: FRUS 1964–68, XIX (2004). Names: Hoopes, McNamara, Nasser, Walter Levy.'
       tags:
       - name:hoopes-townsend-w
       - name:mcnamara-robert-s
       - name:nasser-gamal-abdel
+      - name:walter-levy
 - add:
     entry:
       id: cal.1967-06-02.iran
@@ -1703,7 +1885,7 @@ ops:
       thread: iran
       also:
       - middle-east-six-day-war
-      c: Battle recommends that Harriman, in Paris, meet the Shah on the crisis and win understanding and support for U.S. policy. Iran's officials have hoped for a firm U.S. line to keep the Gulf open; the Shah undoubtedly believes the U.S. bears much of the blame for not acting against Nasser long since; some worry the U.S. may resume aid to Nasser to end the crisis; the Iranian press has from the first attacked Nasser for starting it. Hussein's flight to Cairo has likely sharpened Iran's concern for its ties with moderate Arabs, and Faisal, still in Europe, may yet gesture to Nasser.
+      c: Battle recommends that Harriman, in Paris, meet the Shah on the crisis and win understanding and support for U.S. policy. Iran's officials have hoped for a firm U.S. line to keep the Gulf of Aqaba open; the Shah undoubtedly believes the U.S. bears much of the blame for not acting against Nasser long since; some worry the U.S. may resume aid to Nasser to end the crisis; the Iranian press has from the first attacked Nasser for starting it. Hussein's flight to Cairo has no doubt sharpened Iran's concern for its ties with moderate Arabs, and Faisal, still in Europe, may yet gesture to Nasser.
       n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205) (action memorandum, drafted by Bergus). Made public: FRUS 1964–68, XXII (1999). Names: Battle, Harriman, the Shah, Nasser, Hussein, Faisal.'
       tags:
       - name:battle-lucius-d
@@ -1722,11 +1904,13 @@ ops:
       also:
       - middle-east-six-day-war
       part_of: cal.1967-06-02.iran
-      c: 'Suggested talking points for the Shah: the U.S. urges restraint on all; Nasser does not wish to shoot first, against his interest; an expert, if malevolent, at exploiting events, he has drawn out the Arabs'' anti-Israel feeling; for six months to a year he has convinced himself the U.S. means to destroy him; he has consistently tied the U.S. publicly to Israel and believes both now face the painful choice of accepting his "victory" or committing "aggression", hoping for the first, and that if destroyed he can take many Western interests with him, which he counts a deterrent; there is speculation he seeks renewed U.S. aid, which the U.S. has told Iran it will not give in the foreseeable future.'
-      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205). Made public: FRUS 1964–68, XXII (1999). Names: the Shah, Nasser.'
+      c: 'Suggested talking points for the Shah: the crisis is grave and highly dangerous; the U.S. urges restraint on all; Nasser does not wish to shoot first, against his interest; an expert, if malevolent, at exploiting events, he has drawn out the Arabs'' anti-Israel feeling; for six months to a year he has convinced himself the U.S. means to destroy him and humiliate Egypt, reading so the end of aid, his failure in Yemen, Faisal''s and Hussein''s resistance and good U.S.-Iranian relations; he has consistently tied the U.S. publicly to Israel and believes both now face the painful choice of accepting his "victory" or committing "aggression", hoping for the first, and that if destroyed he can take many Western interests with him, which he counts a deterrent; there is speculation he seeks renewed U.S. aid, which the U.S. has told Iran it will not give in the foreseeable future.'
+      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205). Made public: FRUS 1964–68, XXII (1999). Names: the Shah, Nasser, Faisal, Hussein.'
       tags:
       - name:pahlavi-mohammed-reza
       - name:nasser-gamal-abdel
+      - name:faisal-ibn-abd-al-aziz-al-saud
+      - name:hussein-ibn-talal
 - add:
     entry:
       id: cal.1967-06-02.iran-3
@@ -1738,12 +1922,28 @@ ops:
       - middle-east-six-day-war
       - soviet-union
       part_of: cal.1967-06-02.iran
-      c: 'Points for the Shah: there is good reason to believe the Soviets may have been instrumental in setting off the crisis by floating in mid-May in Damascus and Cairo a report of an imminent massive Israeli attack on Syria, then pressed propaganda of Israel as aggressor with U.S. support; they seem surprised by the closure and support Egypt''s claim to the waters only generally. The U.S. does not approve Hussein''s early capitulation; Hussein assures that it was insurance and his attitude unchanged, though whether he can hold is uncertain. The Shah might tell Israel his attitude is unchanged and counsel military restraint; the U.S. would hope Iran takes no step to interrupt the oil; he should tell Faisal and Hussein the crisis should not impair relations. Per the May 23 statement the U.S. supports all states'' independence, opposes aggression, holds Aqaba international and a blockade of Israeli shipping illegal and potentially disastrous, and seeks UN and maritime action.'
-      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205). Made public: FRUS 1964–68, XXII (1999). Names: the Shah, Hussein, Faisal, Johnson.'
+      c: 'Points for the Shah: there is good reason to believe the Soviets may have been instrumental in setting off the crisis by floating in mid-May in Damascus and Cairo a report of an imminent massive Israeli attack on Syria, then pressed propaganda of Israel as aggressor with U.S. support, themselves as the Arabs'' protector, and hope of peace if only the U.S. restrains Israel; they seem surprised by the closure and support Egypt''s claim to the waters only generally. The U.S. does not approve Hussein''s early capitulation; Hussein assures that it was insurance and his attitude unchanged, though whether he can hold is uncertain.'
+      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205). Made public: FRUS 1964–68, XXII (1999). Names: the Shah, Hussein.'
       tags:
       - name:pahlavi-mohammed-reza
       - name:hussein-ibn-talal
+- add:
+    entry:
+      id: cal.1967-06-02.iran-4
+      when: June 2
+      date: '1967-06-02'
+      place: washington
+      thread: iran
+      also:
+      - middle-east-six-day-war
+      - soviet-union
+      part_of: cal.1967-06-02.iran
+      c: 'Points for the Shah: he might tell Israel his attitude is unchanged and counsel military restraint; the U.S. would hope Iran takes no step to interrupt the oil; he should tell Faisal and Hussein the crisis should not impair relations. Per the May 23 statement the U.S. supports all states'' independence, opposes aggression, holds Aqaba international and a blockade of Israeli shipping illegal and potentially disastrous, and seeks UN and maritime action.'
+      n: '[FRUS 1964–68, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v22/d205). Made public: FRUS 1964–68, XXII (1999). Names: the Shah, Faisal, Hussein, Johnson.'
+      tags:
+      - name:pahlavi-mohammed-reza
       - name:faisal-ibn-abd-al-aziz-al-saud
+      - name:hussein-ibn-talal
       - name:johnson-lyndon-b
 - add:
     entry:
@@ -1775,7 +1975,7 @@ ops:
       c: 'State, on Muhammad''s words: they add up to a suggestion that the U.S. act strongly against Nasser and accept consequences from Arab states, Saudi Arabia among them, which by implication would not be of the gravest character; it doubts the Saudis could in extremity so limit their response. Arabs will equate the U.S. stand on straits with support of Israel, but posts should draw the distinction; a circular on the legal position is planned.'
       n: '[FRUS 1964–68, XXI, doc. 289](https://history.state.gov/historicaldocuments/frus1964-68v21/d289) (the telegram''s comment, 11:23 a.m.). Made public: FRUS 1964–68, XXI (2000). Names: Muhammad ibn Faisal, Nasser.'
       tags:
-      - name:muhammad-ibn-faisal
+      - name:mohammed-bin-faisal
       - name:nasser-gamal-abdel
 - add:
     entry:
@@ -1823,7 +2023,7 @@ ops:
       also:
       - cuba
       part_of: cal.1967-06-02.latin-america-venezuela
-      c: 'Bernbaum outlines a program discussed the previous evening by Linowitz, Ward Allen and others, and described that morning to Sayre: a strong OAS denunciation of Cuban aggression; criticism of Soviet responsibility and an appeal to it; an appeal to friendly countries not to trade with Cuba; a committee, perhaps of foreign ministers, to visit the European countries concerned and perhaps the USSR and report back, Canada and Japan among those whose ambassadors are called in and the Chiefs of State perhaps calling them in behind the scenes; if the mission fails, punitive steps, U.S. ship restrictions made general and pressure on Spain to end flights to Cuba. Kohler agrees, above all to show the Soviets the OAS feeling, the Latins having been far too weak and delicate with them, and on wide publicity.'
+      c: 'Bernbaum outlines a program discussed the previous evening by Linowitz, Ward Allen and others, and described that morning to Sayre: a strong OAS denunciation of Cuban aggression; criticism of Soviet responsibility and an appeal to it; an appeal to friendly countries not to trade with Cuba; a committee, perhaps of foreign ministers, to visit the European countries concerned and perhaps the USSR and report back, Canada and Japan among those whose ambassadors are called in and the Chiefs of State perhaps calling them in behind the scenes; if the mission fails, punitive steps would be taken up, U.S. ship restrictions made general and pressure on Spain to end flights to Cuba. Kohler agrees, above all to show the Soviets the OAS feeling, the Latins having been far too weak and delicate with them, who are more sensitive to pressure than the Latins seem to think, and on wide publicity.'
       n: '[FRUS 1964–68, XXXI, doc. 58](https://history.state.gov/historicaldocuments/frus1964-68v31/d58). Made public: FRUS 1964–68, XXXI (2004). Names: Bernbaum, Linowitz, Ward Allen, Sayre, Kohler.'
       tags:
       - name:bernbaum-maurice-m
@@ -1842,7 +2042,7 @@ ops:
       also:
       - cuba
       part_of: cal.1967-06-02.latin-america-venezuela
-      c: 'Rusk thinks the program, the committee included, useful, but not to look like a big punitive program against Cuba, with too many problems now; perhaps after a few more Cuban crises. The Chiefs of State''s part, Bernbaum says, is best kept behind the scenes, their ambassadors called in one by one; Rusk, it involving the President, will consult him first, wondering if the wording "the highest feasible levels" could exempt him. Bernbaum: Latin foreign ministers lack the Secretary of State''s weight, so Chiefs of State should do it, leaving the way open for Rusk to do it in Washington; laughter.'
+      c: 'Rusk thinks the program, the committee included, useful, but not to look like a big punitive program against Cuba, with too many problems now; perhaps after a few more Cuban crises. The Chiefs of State''s part, Bernbaum says, is best kept behind the scenes, their ambassadors called in one by one; Rusk, it involving the President, will consult him first, wondering if the wording "the highest feasible levels" could exempt the President. Bernbaum: Latin foreign ministers lack the Secretary of State''s weight, so Chiefs of State should do it, leaving the way open for Rusk to do it in Washington; laughter.'
       n: '[FRUS 1964–68, XXXI, doc. 58](https://history.state.gov/historicaldocuments/frus1964-68v31/d58). Made public: FRUS 1964–68, XXXI (2004). Names: Rusk, Bernbaum, Johnson.'
       tags:
       - name:rusk-dean
@@ -1903,7 +2103,7 @@ ops:
       - vietnam-air-war
       follows:
       - cal.1967-06-03.laos
-      c: 'Sullivan discusses the MSQ-77 hypothetically with Souvanna, who is cautious but generally positive: any installation must be without his knowledge, the technicians civilians or military with civilian papers, the site camouflaged physically and electronically, with demolition units for emergency use.'
+      c: 'Sullivan discusses the MSQ-77 hypothetically with Souvanna, who is cautious but generally positive: he suggests that any installation be done without his knowledge; if it goes in, the technicians to be civilians or military with civilian papers, the site camouflaged physically and electronically, with demolition units for emergency use.'
       n: '[FRUS 1964–68, XXVIII, doc. 290](https://history.state.gov/historicaldocuments/frus1964-68v28/d290) (n.3; telegram 7712 from Vientiane). Made public: FRUS 1964–68, XXVIII (1998). To check: telegram 7712 from Vientiane, June 14, 1967 (cited by FRUS 1964–68, XXVIII, doc. 290 n.3). Names: Sullivan, Souvanna Phouma.'
       tags:
       - name:sullivan-william-h
@@ -1957,7 +2157,7 @@ ops:
       place: washington
       thread: middle-east-six-day-war
       follows:
-      - cal.1967-05-31.middle-east-six-day-war-36
+      - cal.1967-05-31.middle-east-six-day-war-13
       c: The Control Group discusses Harman's request for military liaison and agrees to keep it under daily review.
       n: '[FRUS 1964–68, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v19/d108) (n.4). Made public: FRUS 1964–68, XIX (2004). To check: Minutes/Decisions of the Control Group, June 3, 1967 (cited by FRUS 1964–68, XIX, doc. 108 n.4). Check: the place. Names: Harman.'
       tags:
@@ -1965,7 +2165,7 @@ ops:
 - add-words:
     id: cal.1967-05-31.middle-east
     after: end
-    words: They talk more than two hours. Anderson raises Amer or Mohieddin coming to the UN on a routine visit and going secretly with him to see the President and Rusk; Nasser cannot spare Amer for the crisis but would much like to send Mohieddin, to be in Washington June 4 or 5 on Anderson's word that he may see the President privately and put all Nasser's views; asked whether this had been explored, Anderson says it had.
+    words: They talk more than two hours. Anderson raises Amer or Mohieddin coming to the UN on a routine visit and going secretly with him to see the President and Rusk; Nasser cannot spare Amer for the crisis but would much like to send Mohieddin, to have him there June 4 or 5 on Anderson's word that he may see the President privately and put all Nasser's views; asked whether this had been explored, Anderson says it had.
     text: '[FRUS 1964–68, XIX, doc. 123](https://history.state.gov/historicaldocuments/frus1964-68v19/d123) (Anderson''s report of June 1: "Wednesday night")'
 - names:
     id: cal.1967-05-31.middle-east
@@ -1978,7 +2178,7 @@ ops:
 - add-words:
     id: cal.1967-06-01.middle-east-six-day-war
     after: end
-    words: 'The Joint Chiefs ask Lemnitzer to sail her: leave Rota June 2; transit June 2-8 by Gibraltar and the North African coast to 32-00N, 33-00E, keeping 3 miles off Morocco and Malta, 7 off Spain, Tunisia, Sardinia, Sicily and Crete, and 13 off Algeria, Libya and the UAR; work June 9-30 south of 32-00N between 33 and 34 East, coming to 12.5 miles of the UAR and 6.5 of Israel. The Director of the National Security Agency had asked May 29 that she operate there, third of five proposed areas, the actual one to be adjusted as safety required. The Joint Chiefs are to be copied on movement, daily situation and incident reports; procedures for July''s schedule are to follow.'
+    words: 'The Joint Chiefs ask Lemnitzer to sail her, when ready for sea, on this schedule: leave Rota June 2; transit June 2-8 by Gibraltar and the North African coast to 32-00N, 33-00E, keeping 3 miles off Morocco and Malta, 7 off Spain, Tunisia, Sardinia, Sicily and Crete, and 13 off Algeria, Libya and the UAR; work June 9-30 south of 32-00N between 33 and 34 East, coming to 12.5 miles of the UAR and 6.5 of Israel. The Director of the National Security Agency had asked May 29 that she operate there, third of five proposed areas, the actual one to be adjusted as safety required. The Joint Chiefs are to be copied on movement, daily situation and incident reports; procedures for July''s schedule are to follow.'
     text: '[FRUS 1964–68, XIX, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v19/d118) (the Joint Chiefs'' telegram, 1545Z; n.3 on DIRNSA ADP/242-67)'
 - add-words:
     id: cal.1967-06-02.middle-east-six-day-war
