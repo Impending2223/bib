@@ -5762,3 +5762,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - CQ counts 21 lobby registrations made public Feb. 17-27; its pages name 20 (353-354).
 - The box score marks House judgeship hearings completed; page 345 has them begun Mar. 1 (congress/boxscores/1961-03-03.yaml).
 - The number of the administration school bill against Morse's S. 1021 of Feb. 20 (cal.1961-02-27.school-aid): the Congressional Record, Feb. 20 and 28.
+
+## CQ Weekly Report, Mar. 10, 1961 (cq-1961-03-10, two Sonnet readers, merged Dec. 24, 2026)
+### Sources to fetch or find
+- cal.1961-03-03.trade-2: the Senate Internal Security Subcommittee's print of Mar. 3 on the machine tool license.
+- cal.1961-03-06.economy: the Council of Economic Advisers' 56-page report, in the Joint Economic Committee hearings.
+- The entries from p. 401 on (Feb. 23 to Mar. 6): 1961 Pub. Papers for those days and the Feb. 24 letters; the Federal Register for Exec. Orders 10922 and 10923 and the proclamations of Feb. 26 and Mar. 6.
+- cal.1960-07-21.labor: the court of appeals ruling of July 21, 1960, on the Teamster monitors.
+### Dates and facts not settled
+- cal.1961-02-21.defense-9: the Permanent Investigations hearings on MSTS; officials still to be called.
+- cal.1961-03-02.confirmations: the date of Patterson's endorsement of Kennedy.

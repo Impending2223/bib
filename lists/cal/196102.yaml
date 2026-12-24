@@ -166,13 +166,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 195. See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower, McNamara.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 450; [[w.cq-weekly-report]], Feb. 3, 1961, 169. [[w.cq-weekly-report]], Feb. 3, 1961, 195. [[w.cq-weekly-report]], Mar. 10, 1961, 412 (the Feb. 1 revocation). See [[cal.1960-11-16.economy]]. Names: Gilpatric, Kennedy, Eisenhower, McNamara.'
     src:
       c: da170073
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: 2, 3'
         - 'w.cq-weekly-report Feb. 3, 1961, 169: 2, 4'
         - 'w.cq-weekly-report Feb. 3, 1961, 195: 5'
+        - 'w.cq-weekly-report Mar. 10, 1961, 412: ?'
     tags: [name:gilpatric-roswell-l, name:kennedy-john-f, name:eisenhower-dwight-d, name:mcnamara-robert-s]
     time_range:
       - 1961-02-01T14:00Z
@@ -5397,13 +5398,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], Feb. 10, 1961, 219. [[w.cq-weekly-report]], Feb. 24, 1961, ii. [[w.cq-weekly-report]], Feb. 24, 1961, iv. Names: Kennedy.'
+    n: '[[w.cq-weekly-report]], Feb. 10, 1961, 219. [[w.cq-weekly-report]], Feb. 24, 1961, ii. [[w.cq-weekly-report]], Feb. 24, 1961, iv. [[w.cq-weekly-report]], Mar. 10, 1961, ii. Names: Kennedy.'
     src:
       c: 59c9bc4e
       rows:
         - 'w.cq-weekly-report Feb. 10, 1961, 219: 2, 3'
         - 'w.cq-weekly-report Feb. 24, 1961, ii: 2'
         - 'w.cq-weekly-report Feb. 24, 1961, iv: 4'
+        - 'w.cq-weekly-report Mar. 10, 1961, ii: date'
     tags: [name:kennedy-john-f]
   - id: cal.1961-02-06.congress-3
     when: Feb. 6
@@ -9328,9 +9330,15 @@ entries:
     when: Feb. 10–15
     date: '1961-02-10'
     thread: opinion
-    c: 'Gallup''s first reading: 72 percent approve, 6 disapprove, 22 no opinion.'
-    n: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961). American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris.'
-    tags: [name:kennedy-john-f, name:gallup-george-h, name:harris-louis]
+    c: 'Gallup''s first reading: 72 percent approve, 6 disapprove, 22 no opinion.{1} Eisenhower''s approval after a first month in office, 68 percent.{2}'
+    n: '[[w.gallup-poll]], III, 1707 (released Mar. 1, 1961); [[w.cq-weekly-report]], Mar. 10, 1961, 396. American Presidency Project approval tables (K–J Adm. II.K). Roper Center iPoll for question wording and field dates (K–J Cong. II.L). Kennedy''s own polling: [[w.jacobs-issues-candidate-image-and]]. [[w.cq-weekly-report]], Mar. 10, 1961, iv (72 percent approve). Check: CQ dates the report of these figures Feb. 28; the card gives a release of Mar. 1. To check: [[w.mueller-presidential-popularity-from-truman]]; [[w.kernell-explaining-presidential-popularity]]; [[w.brody-assessing-the-president]]; [[w.jacobs-rise-of-presidential-polling]]. Names: Gallup, Harris, Eisenhower.'
+    src:
+      c: ca0dfd73
+      rows:
+        - 'w.gallup-poll III, 1707: ?'
+        - 'w.cq-weekly-report Mar. 10, 1961, 396: 1, 2'
+        - 'w.cq-weekly-report Mar. 10, 1961, iv: ?'
+    tags: [name:kennedy-john-f, name:gallup-george-h, name:harris-louis, name:eisenhower-dwight-d]
   - id: cal.1961-02-10.opinion-2
     when: Feb. 10
     date: '1961-02-10'
@@ -14025,7 +14033,7 @@ entries:
     thread: economy
     part_of: cal.1961-02-14.jobs-and-wages
     c: 'Hodges: his Business Advisory Council is to decide whether Ralph J. Cordiner of General Electric stays its chairman, GE being one of 29 firms a federal court fined the week before for price fixing.'
-    n: '[[w.cq-weekly-report]], Feb. 17, 1961, 261. Names: Cordiner, Hodges.'
+    n: '[[w.cq-weekly-report]], Feb. 17, 1961, 261. [[w.cq-weekly-report]], Mar. 10, 1961, 412. Names: Cordiner, Hodges.'
     tags: [name:hodges-luther-h, name:ralph-j-cordiner]
   - id: cal.1961-02-14.conservation
     when: Feb. 14
@@ -14143,6 +14151,13 @@ entries:
     c: 'Lobbying registrations filed: Irvin A. Hoff for the United States Cane Sugar Refiners'' Association, on sugar; Suzanne MacLean for the United States-Japan Trade Council, on U.S.-Japan trade.'
     n: '[[w.cq-weekly-report]], Mar. 3, 1961, 353–354. Names: Hoff, MacLean.'
     tags: [name:irvin-a-hoff, name:suzanne-maclean]
+  - id: cal.1961-02-14.republican-party
+    when: Feb. 14
+    date: '1961-02-14'
+    thread: republican-party
+    c: Morton names Courtney Burton, a Cleveland industrialist and Ohio Republican finance chairman since 1954, chairman of the Republican National Finance Committee, succeeding Folger.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 396. Names: Morton, Courtney Burton, Folger.'
+    tags: [name:morton-thruston-b, name:courtney-burton, name:folger-john-c, state:oh, ok:fields-place]
   - id: cal.1961-02-15.latin-america
     when: Feb. 15
     date: '1961-02-15'
@@ -18162,10 +18177,10 @@ entries:
     when: Feb. 20
     date: '1961-02-20'
     thread: school-aid
-    c: 'Education message: grants for school construction and teachers'' salaries, public schools only.{1} Cardinal Spellman and the bishops demand loans for parochial schools.{2} The message: $26 billion spent on education this year; nearly a million more pupils a year; over half a million on half-day sessions; 600,000 classrooms needed in ten years; 90,000 teachers short of full certification; a million more college students by fall 1966; a college building gap of $2.9 billion by 1965 and $5.2 billion by 1970; a third of the brightest graduates kept from college by money.{3}'
-    n: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20); [[w.cq-weekly-report]], Feb. 24, 1961, 308, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, iv. To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
+    c: 'Education message: grants for school construction and teachers'' salaries, public schools only.{1} Cardinal Spellman and the bishops demand loans for parochial schools.{2} The message: $26 billion spent on education this year; nearly a million more pupils a year; over half a million on half-day sessions; 600,000 classrooms needed in ten years; 90,000 teachers short of full certification; a million more college students by fall 1966; a college building gap of $2.9 billion by 1965 and $5.2 billion by 1970; a third of the brightest graduates kept from college by money.{3} The message also asks Congress to revise the formulas for aid to impacted areas and cut federal commitments.{4}'
+    n: 'Special Message to the Congress on Education, [1961 Pub. Papers 107](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165) (Feb. 20, 1961). [[w.sorensen-kennedy]], 360; [[w.sundquist-politics-and-policy]], 188–91 (the message, public schools only); [[w.graham-uncertain-triumph]], 18, 20 (the message, public schools only, 18; the bishops'' demand for loans, 20); [[w.cq-weekly-report]], Feb. 24, 1961, 308, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, 319–20. [[w.cq-weekly-report]], Feb. 24, 1961, iv. [[w.cq-weekly-report]], Mar. 10, 1961, 385. To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. Names: Powell, Delaney, Ribicoff, Spellman. Check: Sundquist, 189, dates Spellman''s statement Jan. 17, against the task force''s report, and the bishops'', the National Catholic Welfare Conference''s, by Archbishop Alter, Mar. 1.'
     src:
-      c: b453ceeb
+      c: 0aa71bf7
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=165: 1, 2'
         - 'w.sorensen-kennedy 360: 1, 2'
@@ -18174,6 +18189,7 @@ entries:
         - 'w.cq-weekly-report Feb. 24, 1961, 308, 319–20: 1, 2'
         - 'w.cq-weekly-report Feb. 24, 1961, 319–20: 3'
         - 'w.cq-weekly-report Feb. 24, 1961, iv: 1'
+        - 'w.cq-weekly-report Mar. 10, 1961, 385: 4'
     tags: [name:kennedy-john-f, name:spellman-francis, name:powell-adam-clayton-jr, name:delaney-james-j, name:ribicoff-abraham]
     short: the education message
     time_range:
@@ -18200,8 +18216,17 @@ entries:
     when: Feb. 20
     date: '1961-02-20'
     thread: economy
-    c: 'The Federal Reserve announces it will buy longer-term Treasury securities. The end of "bills only" in practice: Operation Twist, short rates held up for the dollar, long rates pressed down for investment.'
-    n: 'Federal Open Market Committee, minutes, [Feb. 7](https://www.federalreserve.gov/monetarypolicy/files/fomchistmin19610207.pdf) and [Mar. 7, 1961](https://www.federalreserve.gov/monetarypolicy/files/fomchistmin19610307.pdf). [[w.garbade-after-the-accord]], ch. 19. Martin''s papers on FRASER (K–J Adm. II.J). To check: [[w.swanson-lets-twist-again]]; [[w.meltzer-history-of-the-federal]]; [[w.bremner-chairman-of-the-fed]] (K–J Adm. II.B). Names: Martin, Roosa.'
+    c: 'The Federal Reserve announces it will buy longer-term Treasury securities.{2} The end of "bills only" in practice: Operation Twist, short rates held up for the dollar, long rates pressed down for investment.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Federal Open Market Committee, minutes, [Feb. 7](https://www.federalreserve.gov/monetarypolicy/files/fomchistmin19610207.pdf) and [Mar. 7, 1961](https://www.federalreserve.gov/monetarypolicy/files/fomchistmin19610307.pdf). [[w.garbade-after-the-accord]], ch. 19. Martin''s papers on FRASER (K–J Adm. II.J). [[w.cq-weekly-report]], Mar. 10, 1961, 387. To check: [[w.swanson-lets-twist-again]]; [[w.meltzer-history-of-the-federal]]; [[w.bremner-chairman-of-the-fed]] (K–J Adm. II.B). Names: Martin, Roosa.'
+    src:
+      c: 19edac28
+      rows:
+        - 'https://www.federalreserve.gov/monetarypolicy/files/fomchistmin19610207.pdf: 2, 3'
+        - 'w.garbade-after-the-accord ch. 19: 2, 3'
+        - 'w.cq-weekly-report Mar. 10, 1961, 387: 2'
     tags: [name:martin-william-mcchesney-jr, name:roosa-robert-v]
     short: the Fed's long rates
     time_range:
@@ -20411,6 +20436,38 @@ entries:
     c: 'Tax bills introduced, Feb. 21 to 24, as CQ lists them. Feb. 21: Cramer, H.R. 4664, all medicine and drug costs of those 65 and over to count in the medical deduction; Kelly, H.R. 4679, the deduction for care of certain dependents; Kelly, H.R. 4681, like H.R. 424; Passman, H.R. 4690, like H.R. 346. Feb. 22: Davis, H.R. 4732, like H.R. 346; O’Brien, H.R. 4755, no tax credit for maritime employers in States not meeting section 3305(f); Schneebeli, H.R. 4761, like H.R. 346. Feb. 23: Curtis, H.R. 4816, averaging of taxable income; Frazier, H.R. 4822, like H.R. 346; Philbin, H.R. 4837, certain tax-exempt organizations to do some legislative work without losing benefits; Riehlman, H.R. 4840, tax help for small and independent business; Rogers, H.R. 4842, taxpayers to set the useful life of property acquired after Dec. 31, 1960; Wilson, H.R. 4850, releasing frozen capital into medium-term low-interest government bonds; Chamberlain, H.R. 4857, tuition payments as charitable contributions. Feb. 24: Gore, S. 1052, real property abroad in the gross estate.'
     n: '[[w.cq-weekly-report]], Mar. 3, 1961, 379. Names: Cramer, Kelly, Passman, Davis, O’Brien, Schneebeli, Curtis, Frazier, Philbin, Riehlman, Rogers, Wilson, Chamberlain, Gore.'
     tags: [name:cramer-william-c, name:kelly-edna-f, name:passman-otto-e, name:davis-clifford, name:obrien-leo-w, name:schneebeli-herman-t, name:curtis-thomas-b, name:frazier-james-b-jr, name:philbin-philip-j, name:riehlman-roy-w, name:rogers-paul-g, name:wilson-earl, name:chamberlain-charles-e, name:gore-albert-sr]
+  - id: cal.1961-02-21.defense-9
+    when: Feb. 21
+    date: '1961-02-21'
+    place: washington
+    thread: defense
+    also: [crime-and-hijacking]
+    c: 'Senate Investigations hearings on bribery in the Military Sea Transportation Service at Brooklyn: the contractor Pehel takes the Fifth Amendment 39 times; the investigator Balaban puts Pehel Industries'' Navy and MSTS repair contracts, 1953–58, at $6,164,950.72, and gifts, mostly to MSTS staff, 1953–60, at $146,316.34.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 389. A morning meeting. Names: Pehel, Balaban.'
+    tags: [name:sigmund-j-pehel, name:jack-balaban]
+    time_range:
+      - 1961-02-21T13:00Z
+      - 1961-02-21T17:00Z
+    time_zone: America/New_York
+  - id: cal.1961-02-21.defense-10
+    when: Feb. 21
+    date: '1961-02-21'
+    place: washington
+    thread: defense
+    also: [crime-and-hijacking]
+    part_of: cal.1961-02-21.defense-9
+    c: 'Leonard Harris, Pehel''s former accountant, refuses to answer on a $3,000 check that Balaban says Harris reported giving an Internal Revenue employee; McClellan: it went to a Pehel tax dispute settled Dec. 19, 1957, three days later, and was booked as fees and "Christmas expenses".'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 389. Names: Harris, Pehel, Balaban, McClellan.'
+    tags: [name:leonard-harris, name:sigmund-j-pehel, name:jack-balaban, name:mcclellan-john-l]
+  - id: cal.1961-02-21.trade-3
+    when: Feb. 21
+    date: '1961-02-21'
+    place: washington
+    thread: trade
+    also: [foreign-aid]
+    c: Kennedy sends Congress a draft amending the Battle Act (Mutual Defense Assistance Control Act of 1951) to let the President give aid important to national security to a nation that does not embargo arms to communist countries. A like amendment Kennedy sponsored in the last Congress passed the Senate, not taken up by the House.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 390. [[w.cq-weekly-report]], Mar. 10, 1961, iv (the draft amending the Battle Act). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-02-22.berlin-and-vienna
     when: Feb. 22
     date: '1961-02-22'
@@ -21170,6 +21227,15 @@ entries:
     c: 'Feed grain hearings. The American Farm Bureau Federation, the American Soybean Association and the National Grain Trade Council oppose; Charles B. Shuman of the Farm Bureau: farmers call it "a pig in a poke" giving the Secretary a blank check at a cost of billions. The National Farmers Union and Missouri Farmers Association support it.'
     n: '[Daily Digest, D50](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=48) (Feb. 22, 1961); [[w.cq-weekly-report]], Feb. 24, 1961, 313. See [[cal.1961-02-16.farm]]. Names: Shuman.'
     tags: [name:charles-b-shuman]
+  - id: cal.1961-02-22.defense
+    when: Feb. 22
+    date: '1961-02-22'
+    place: washington
+    thread: defense
+    also: [crime-and-hijacking]
+    c: The subcommittee's counsel O'Donnell says Pehel set up Metro Marine Industries to pay $60,000 of Pehel Industries' debts; Henry Wood of MSTS says he lent Pehel $3,500 in 1960, never repaid, unaware of the new firm, and his daughter went to work there weeks later; Pehel takes the Fifth on whether the loan bought an interest.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 389. Names: O''Donnell, Pehel, Henry Wood.'
+    tags: [name:donald-odonnell, name:sigmund-j-pehel, name:henry-t-wood]
   - id: cal.1961-02-23.conservation
     when: Feb. 23
     date: '1961-02-23'
@@ -21247,11 +21313,12 @@ entries:
     date: '1961-02-23'
     thread: white-house
     c: 'Jacqueline Kennedy announces the Fine Arts Committee for the White House: to locate "authentic furniture of the date of the building of the White House" and raise funds to buy it as gifts. She its honorary chairman, Clifford its legal adviser. Some 75,000 letters offering gifts or sales within weeks.'
-    n: '[[w.clifford-counsel-to-the-president-2]], 364. Names: Jacqueline Kennedy, Clifford.'
+    n: '[[w.clifford-counsel-to-the-president-2]], 364; [[w.cq-weekly-report]], Mar. 10, 1961, 401 (the committee, to locate furniture and raise funds). Names: Jacqueline Kennedy, Clifford.'
     src:
+      c: 6cc393bc
       rows:
         - 'w.clifford-counsel-to-the-president-2 364: all'
-      c: 6cc393bc
+        - 'w.cq-weekly-report Mar. 10, 1961, 401: ?'
     tags: [name:kennedy-jacqueline, name:clifford-clark]
   - id: cal.1961-02-23.china-leadership
     when: Feb. 23–25
@@ -22188,6 +22255,14 @@ entries:
     c: 'Commerce bills introduced in the House, as CQ lists them. Feb. 23: Montoya, H.R. 4835, stabilizing lead and zinc mining.'
     n: '[[w.cq-weekly-report]], Mar. 3, 1961, 379. Names: Montoya.'
     tags: [name:montoya-joseph-m]
+  - id: cal.1961-02-23.jobs-and-wages-airlines-2
+    when: Feb. 23
+    date: '1961-02-23'
+    place: washington
+    thread: jobs-and-wages-airlines
+    c: Kennedy, by executive order, authorizes a commission to investigate the dispute between Western Airlines and its flight engineers.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401 (Executive Order No. 10922). Names: Kennedy. Check: the place.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-02-24.crime-and-hijacking
     when: Feb. 24
     date: '1961-02-24'
@@ -22845,8 +22920,13 @@ entries:
     also: [australia-new-zealand, united-nations]
     follows:
       - cal.1961-02-24.china-2
-    c: 'Kennedy and Rusk with Menzies, Beale and Parsons at the White House; the source records only China. Menzies, going to the Commonwealth Conference, finds the moratorium no longer useful on Chinese U.N. representation and fears British Foreign Office disregard of the Nationalists; Kennedy and Rusk, citing recent public statements, notably Lord Home''s, intimate that it would help if the British refrained as far as possible from public statements before consulting the U.S. Menzies: Formosa must not be abandoned, and the U.S. must not suffer defeat and isolation on this.'
-    n: 'Memorandum of Conversation, [FRUS 1961–63, XXII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v22/d6) (Feb. 24, 1961; Presidential Memoranda of Conversation, Lot 66 D 149; drafted by Parsons, approved Mar. 27). Made public: FRUS 1961–63, XXII (1996). To check: The memorandum of the whole conversation, filed with Stoessel to Dungan, Mar. 2 (Central Files 033.4311/3–261; cited by FRUS 1961–63, XXII, doc. 6). Names: Kennedy, Rusk, Menzies, Beale, Parsons, Home. Corrected from the page: FRUS 1961–63, XXII, doc. 6.'
+    c: 'Kennedy and Rusk with Menzies, Beale and Parsons at the White House; the source records only China. Menzies, going to the Commonwealth Conference, finds the moratorium no longer useful on Chinese U.N. representation and fears British Foreign Office disregard of the Nationalists; Kennedy and Rusk, citing recent public statements, notably Lord Home''s, intimate that it would help if the British refrained as far as possible from public statements before consulting the U.S. Menzies: Formosa must not be abandoned, and the U.S. must not suffer defeat and isolation on this.{1} A joint statement of the White House and the Australian Embassy says Kennedy and Menzies met for informal discussion of international problems.{2}'
+    n: 'Memorandum of Conversation, [FRUS 1961–63, XXII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v22/d6) (Feb. 24, 1961; Presidential Memoranda of Conversation, Lot 66 D 149; drafted by Parsons, approved Mar. 27). [[w.cq-weekly-report]], Mar. 10, 1961, 401. Made public: FRUS 1961–63, XXII (1996). To check: The memorandum of the whole conversation, filed with Stoessel to Dungan, Mar. 2 (Central Files 033.4311/3–261; cited by FRUS 1961–63, XXII, doc. 6). Names: Kennedy, Rusk, Menzies, Beale, Parsons, Home. Corrected from the page: FRUS 1961–63, XXII, doc. 6.'
+    src:
+      c: 468aa869
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d6: 1'
+        - 'w.cq-weekly-report Mar. 10, 1961, 401: 2'
     tags: [name:kennedy-john-f, name:rusk-dean, name:menzies-robert-g, name:beale-howard, name:parsons-j-graham, name:douglas-home-alec, ok:fields-time, a:polity:prc, a:polity:roc]
     time_range:
       - 1961-02-24T18:00Z
@@ -23183,8 +23263,13 @@ entries:
     place: washington
     thread: economy-gold
     also: [congress]
-    c: Kennedy sends Speaker Rayburn the two tax changes against the gold outflow that he first asked in his message of Feb. 6.
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 349. See [[cal.1961-02-06.economy-gold]]. Names: Kennedy, Rayburn.'
+    c: Kennedy sends Speaker Rayburn the two tax changes against the gold outflow that he first asked in his message of Feb. 6.{1} One returns travelers' duty-free allowance to the historic $100 for four years, to allow reappraisal; the other exempts foreign central banks from tax on interest from U.S. government obligations held for noncommercial activities. The allowance, $100 since 1897, was raised by $300 in 1948 and $100 in 1949 to $500, "not presently warranted", Kennedy writes; many foreign central banks are already exempt, as parts of their governments, by tax conventions, or on time deposits and bankers' acceptances.{2}
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 349. [[w.cq-weekly-report]], Mar. 10, 1961, 401. See [[cal.1961-02-06.economy-gold]]. Names: Kennedy, Rayburn.'
+    src:
+      c: 1b92d98e
+      rows:
+        - 'w.cq-weekly-report Mar. 3, 1961, 349: 1'
+        - 'w.cq-weekly-report Mar. 10, 1961, 401: 2'
     tags: [name:kennedy-john-f, name:rayburn-sam]
   - id: cal.1961-02-24.health
     when: Feb. 24
@@ -23211,6 +23296,22 @@ entries:
     thread: congress
     c: 'In the 87th Congress to date, Senate: 1,241 measures (1,075 bills, 55 joint, 15 concurrent and 96 simple resolutions); House: 5,501 (4,883, 260, 171 and 187). CQ lists no public law, and no appropriations or atomic energy and space bills among those of the week.'
     n: '[[w.cq-weekly-report]], Mar. 3, 1961, 373. CQ''s tally runs from Jan. 3 through Feb. 24. Check: the period of "no public laws".'
+  - id: cal.1961-02-24.desegregation-schools
+    when: Feb. 24
+    date: '1961-02-24'
+    place: washington
+    thread: desegregation-schools
+    c: 'Kennedy telegraphs the Civil Rights Commission''s school conference at Williamsburg: tribute to the educators, New Orleans''s among them, and to children and parents of both races; "no time for schools to close", least of all in the name of racial discrimination.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 400. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-24.jobs-and-wages-airlines
+    when: Feb. 24
+    date: '1961-02-24'
+    place: washington
+    thread: jobs-and-wages-airlines
+    c: Kennedy, by executive order, creates an emergency board to investigate disputes between Northwest Airlines and its employees represented by the International Association of Machinists.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401 (Executive Order No. 10923). Names: Kennedy. Check: the place.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-02-25.vietnam
     when: Feb. 25
     date: '1961-02-25'
@@ -23776,7 +23877,12 @@ entries:
     place: williamsburg-va
     thread: desegregation-schools
     c: Commission on Civil Rights' conference on schools in transition, called its third, at Williamsburg, Va.; its hearings printed.
-    n: '[[w.civil-rights-commission-hearings-1963]], 358. Check: the year and the order, the second being dated Mar. 1961.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 358; [[w.cq-weekly-report]], Mar. 10, 1961, 400. Check: the year and the order, the second being dated Mar. 1961.'
+    src:
+      c: c6f7af72
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 358: all'
+        - 'w.cq-weekly-report Mar. 10, 1961, 400: date'
   - id: cal.1961-02-25.jobs-and-wages
     when: Feb. 25
     date: '1961-02-25'
@@ -23786,7 +23892,12 @@ entries:
     follows:
       - cal.1961-02-23.jobs-and-wages
     c: 'Ways and Means reports H.R. 4806 (H. Rept. 27): extension is justified because most States have not dealt with protracted, high unemployment. Utt and Alger, in minority views, call the extended payments a "preferential dole."'
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 345. To check: H. Rept. 27 (87th Cong.). Names: Utt, Alger.'
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 345. [[w.cq-weekly-report]], Mar. 10, 1961, ii. To check: H. Rept. 27 (87th Cong.). Names: Utt, Alger.'
+    src:
+      c: 09fddd5f
+      rows:
+        - 'w.cq-weekly-report Mar. 3, 1961, 345: all'
+        - 'w.cq-weekly-report Mar. 10, 1961, ii: date'
     tags: [name:utt-james-b, name:alger-bruce-r]
   - id: cal.1961-02-25.congress
     when: Feb. 25
@@ -23805,6 +23916,33 @@ entries:
         - 'w.cq-weekly-report Mar. 3, 1961, 355: 2, 3'
         - 'w.cq-weekly-report Mar. 3, 1961, iv: 2'
     tags: [name:mumma-walter-m, state:pa, ok:name-untagged]
+  - id: cal.1961-02-25.greece
+    when: Feb. 25
+    date: '1961-02-25'
+    place: washington
+    thread: greece
+    c: The White House announces that Greek Prime Minister Constantine Karamanlis will make an official visit to the United States beginning Apr. 17, in Washington.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. CQ spells the name Caramanlis. Names: Karamanlis. Check: that the visit took place as announced.'
+    tags: [name:karamanlis-constantine-g]
+  - id: cal.1961-02-25.europe-and-the-alliance
+    when: Feb. 25
+    date: '1961-02-25'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [britain, france, west-germany, italy]
+    follows:
+      - cal.1961-02-23.europe-and-the-alliance-3
+    c: The White House announces that Harriman, ambassador at large, leaves Feb. 26 to visit Britain's Prime Minister Macmillan, France's President de Gaulle, West Germany's Chancellor Adenauer and Italy's Prime Minister Fanfani.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Harriman, Macmillan, de Gaulle, Adenauer, Fanfani.'
+    tags: [name:harriman-w-averell, name:macmillan-harold, name:de-gaulle-charles, name:adenauer-konrad, name:fanfani-amintore]
+  - id: cal.1961-02-25.transition-and-staff-nsc
+    when: Feb. 25
+    date: '1961-02-25'
+    place: washington
+    thread: transition-and-staff-nsc
+    c: Kennedy accepts James S. Lay Jr.'s resignation as executive secretary of the National Security Council, effective Mar. 12.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy, Lay. Check: the place.'
+    tags: [name:kennedy-john-f, name:lay-james-s-jr]
   - id: cal.1961-02-26.africa
     when: Feb. 26
     date: '1961-02-26'
@@ -24372,6 +24510,14 @@ entries:
     also: [lobbying]
     c: The Inland Daily Press Association is to meet at the Drake Hotel, Chicago.
     n: '[[w.cq-weekly-report]], Feb. 10, 1961, ii. Check: that it took place as announced.'
+  - id: cal.1961-02-26.trade-3
+    when: Feb. 26
+    date: '1961-02-26'
+    place: washington
+    thread: trade
+    c: Kennedy proclaims new tariff rates for bicycles and pineapples.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy. Check: the place.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-02-27.robert-kennedy
     when: Feb. 27
     date: '1961-02-27'
@@ -25031,7 +25177,12 @@ entries:
     thread: welfare
     also: [congress, jobs-and-wages]
     c: 'Ways and Means approves by voice and reports (H. Rept. 28) H.R. 4884, Mills''s clean bill introduced that day in place of the Administration''s H.R. 3865: federal grants to aid needy children of the unemployed, Apr. 1, 1961 to June 30, 1962, $350 million for 750,000 children and 250,000 adults if every State joins; aid ends where a parent refuses without good cause a job the State employment service offers.'
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 347. The federal share $14 a child a month and the State''s $3, up to $13 more at 50 to 65 percent federal. Not to replace State and local relief; States to cooperate with employment offices. To check: H. Rept. 28 (87th Cong.). See [[cal.1961-02-02.program]]. Names: Mills.'
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 347. The federal share $14 a child a month and the State''s $3, up to $13 more at 50 to 65 percent federal. Not to replace State and local relief; States to cooperate with employment offices. [[w.cq-weekly-report]], Mar. 10, 1961, ii. To check: H. Rept. 28 (87th Cong.). See [[cal.1961-02-02.program]]. Names: Mills.'
+    src:
+      c: 51c66bf1
+      rows:
+        - 'w.cq-weekly-report Mar. 3, 1961, 347: all'
+        - 'w.cq-weekly-report Mar. 10, 1961, ii: date'
     tags: [name:mills-wilbur-d]
   - id: cal.1961-02-27.welfare-2
     when: Feb. 27
@@ -25050,7 +25201,12 @@ entries:
     thread: farm
     also: [congress]
     c: 'House Agriculture reports H.R. 4510 (H. Rept. 29), the emergency feed-grain bill for 1961, amended: corn supports above 65 percent of parity, grain sorghums, barley, oats and rye to match; to get them, corn and sorghum acreage cut 20 percent from 1959–60, soybeans and oilseeds added by the Committee; up to $500 million in cash for land retired to conservation.'
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 348. Small farmers may cut 20 percent or 20 acres; a further 20 percent may be retired for payment in kind at 60 percent of production lost; yields on eligible acres capped at 1959–60 averages (the Committee''s addition); government stocks may be sold down to 17 percent below support to nonparticipants'' detriment. To check: H. Rept. 29 (87th Cong.).'
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 348. Small farmers may cut 20 percent or 20 acres; a further 20 percent may be retired for payment in kind at 60 percent of production lost; yields on eligible acres capped at 1959–60 averages (the Committee''s addition); government stocks may be sold down to 17 percent below support to nonparticipants'' detriment. [[w.cq-weekly-report]], Mar. 10, 1961, ii. To check: H. Rept. 29 (87th Cong.).'
+    src:
+      c: 329943fe
+      rows:
+        - 'w.cq-weekly-report Mar. 3, 1961, 348: all'
+        - 'w.cq-weekly-report Mar. 10, 1961, ii: date'
   - id: cal.1961-02-27.farm-2
     when: Feb. 27
     date: '1961-02-27'
@@ -25136,6 +25292,200 @@ entries:
     c: 'CQ: Michael A. Feighan, first-ranking Democrat under Walter on the immigration subcommittee and more liberal on immigration, is its likeliest next chairman.'
     n: '[[w.cq-weekly-report]], Mar. 3, 1961, 355. Names: Feighan, Walter. Check: the day of CQ''s judgment, dated by the issue.'
     tags: [name:feighan-michael-a, name:walter-francis-e]
+  - id: cal.1961-02-27.social-security
+    when: Feb. 27
+    date: '1961-02-27'
+    place: washington
+    thread: social-security
+    c: The White House announces that Kennedy has met Anthony A. Oeding, the 15 millionth beneficiary of the Social Security program.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy, Oeding. Check: the day of the meeting.'
+    tags: [name:kennedy-john-f, name:anthony-a-oeding]
+  - id: cal.1961-02-27.alabama
+    when: Feb. 27
+    date: '1961-02-27'
+    place: washington
+    thread: alabama
+    c: Kennedy telegraphs Alabama Governor John M. Patterson that he has declared a "major disaster" in the areas of Alabama affected by floods.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy, Patterson. Check: the place.'
+    tags: [name:kennedy-john-f, name:patterson-john, state:al]
+  - id: cal.1961-02-27.foreign-aid-2
+    when: Feb. 27
+    date: '1961-02-27'
+    place: washington
+    thread: foreign-aid
+    c: Kennedy tells the Board of Foreign Scholarships and the U.S. Advisory Commission on Educational Exchange he intends to unify government foreign scholarship policies and programs.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy. Check: the place.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-27.farm-4
+    when: Feb. 27–Mar. 1
+    date: '1961-02-27'
+    place: washington
+    thread: farm
+    c: 'House agriculture bills introduced, as CQ lists them. Feb. 27: Breeding, H.R. 4889, to extend and increase the children''s special milk program; Breeding, H.R. 4890, to make the veterans'' and Armed Forces dairy program permanent; Clem Miller, H.R. 4915, like H.R. 4889; Siler, H.R. 4934, to let the Secretary of Agriculture modify leases for recreation facilities in reservoir areas; Vinson, H.R. 4939, to convey U.S. land in Jasper County, Ga., to the county board of education; Findley, H.R. 4944, to sell surplus feed grains without harming feed grain and livestock producers'' income. Feb. 28: Anfuso, H.R. 4973, to extend the Sugar Act of 1948; Hagen, H.R. 4997, to adjust the funds for farm operating loans; Johnson (Calif.), H.R. 5008, to exempt Tulelake-area durum wheat from allotments and quotas; Johnson (Wis.), H.R. 5011; Kastenmeier, H.R. 5012, like H.R. 4890; McIntire, H.R. 5023, to amend the Perishable Agricultural Commodities Act on marketing; Moss (Calif.), H.R. 5033, to set up a National Irrigation Research Laboratory at Davis, Calif.; Stubblefield, H.R. 5045, to amend tobacco acreage law. Mar. 1: Rains, H.R. 5098, to allow temporary release and reapportionment of pooled acreage allotments.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 405. Names: Breeding, Clem Miller, Siler, Vinson, Findley, Anfuso, Hagen, Johnson (Calif.), Johnson (Wis.), Kastenmeier, McIntire, Moss (Calif.), Stubblefield, Rains.'
+    tags: [name:breeding-james-f, name:miller-clement-w, name:siler-eugene, name:vinson-carl, name:findley-paul, name:anfuso-victor-l, name:hagen-harlan-f, name:johnson-harold-t, name:johnson-lester-r, name:kastenmeier-robert-w, name:mcintire-clifford-g, name:moss-john-e, name:stubblefield-frank-a, name:rains-albert-m]
+  - id: cal.1961-02-27.school-aid-2
+    when: Feb. 27–Mar. 1
+    date: '1961-02-27'
+    place: washington
+    thread: school-aid
+    c: 'House education bills introduced, as CQ lists them. Feb. 27: King (Utah), H.R. 4910, like H.R. 3543; Powell, H.R. 4930, to amend the National Defense Education Act on loans to medical and dental students and interns. Feb. 28: Thompson (N.J.), H.R. 4970, to start a three-year program of federal aid to public elementary and secondary schools and amend Public Laws 81-815 and 81-874; Church (Ill.), H.R. 4978, to promote education; Wilson (Calif.), H.R. 5047, to make the temporary federally-affected-areas school provisions permanent. Mar. 1: Bennett (Fla.), H.R. 5080, to found a Franklin Delano Roosevelt Institute, a graduate school in American government; Rogers (Colo.), H.R. 5099, like H.R. 132 (matching grants for educational television).'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 406. [[w.cq-weekly-report]], Jan. 27, 1961, 140 (H.R. 132). Names: King (Utah), Powell, Thompson (N.J.), Church (Ill.), Wilson (Calif.), Bennett (Fla.), Rogers (Colo.).'
+    tags: [name:king-david-s, name:powell-adam-clayton-jr, name:thompson-frank-jr, name:church-marguerite-s, name:wilson-bob, name:bennett-charles-e, name:rogers-byron-g]
+  - id: cal.1961-02-27.health
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: health
+    c: 'Health bills introduced, as CQ lists them. Feb. 27: O''Neill, H.R. 4921, like H.R. 4222. Feb. 28: Williams (N.J.) with Hill, Yarborough, Javits, Smith (Mass.), Clark (Pa.), S. 1130, to grant for domestic migrant farm workers'' health services and conditions; MacGregor, H.R. 5024, to protect the public from unsanitary milk and milk products; Peterson, H.R. 5036, like H.R. 909 (health and safety inspections of metal and nonmetal mines and quarries). Mar. 2: Humphrey, S. 1158, to lend to voluntary non-profit prepaid health associations for facilities and equipment.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 406. [[w.cq-weekly-report]], Jan. 27, 1961, 140–41 (H.R. 909). Names: O''Neill, Williams (N.J.), Hill, Yarborough, Javits, Smith (Mass.), Clark (Pa.), MacGregor, Peterson, Humphrey.'
+    tags: [name:oneill-thomas-p-jr, name:williams-harrison-a-jr, name:hill-lister, name:yarborough-ralph, name:javits-jacob-k, name:smith-benjamin-a-ii, name:clark-joseph-s, name:macgregor-clark, name:peterson-morris-b, name:humphrey-hubert-h]
+  - id: cal.1961-02-27.social-security-2
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: social-security
+    c: 'House social security bills introduced, as CQ lists them. Feb. 27: Berry, H.R. 4888, like H.R. 3865 (Feb. 7); Knox, H.R. 4911, to pay old-age benefits to all at 70 and raise the minimum benefit; O''Neill, H.R. 4920, like H.R. 4178 (more railroad unemployment benefits for those who exhaust their rights); Perkins, H.R. 4927, like H.R. 3034 (letting the President, in acute unemployment, allow full Social Security benefits at 60); Roberts, H.R. 4936, like H.R. 3523 (Feb. 2); Dingell, H.R. 4942, to raise minimum and aged widows'' benefits under OASDI and widen eligibility. Feb. 28: Fulton, H.R. 4995, to cover all federal officers and employees under OASDI; Holland (Pa.), H.R. 5004, like H.R. 110 (a Youth Conservation Corps); Jennings, H.R. 5007, like H.R. 25 (the Federal Coal Mine Safety Act); King (Calif.), H.R. 5014, to set equal minimum monthly state aid to the blind; King (Calif.), H.R. 5015, to amend Title X on a blind person''s relatives'' ability to support; King (Calif.), H.R. 5016, to raise federal aid to the blind; King (Calif.), H.R. 5017, to bar states from requiring the blind to encumber or give up property to get aid; King (Calif.), H.R. 5018, to loosen property limits for aid to the blind; Machrowicz, H.R. 5026, to cover physicians under Title II. Mar. 1: Utt, H.R. 5102, like H.R. 10 (voluntary pension plans for the self-employed); Beckworth, H.R. 5104, to raise federal matching of state old-age assistance; Beckworth, H.R. 5106, to amend the disability freeze on four quarters of coverage; Beckworth, H.R. 5107, like H.R. 3068 (widow''s benefits at any age for a permanently and totally disabled woman). Mar. 2: Boggs (La.), H.R. 5145, like H.R. 10; Rostenkowski, H.R. 5167, like H.R. 110; Rostenkowski, H.R. 5169, like H.R. 4807 (children''s benefits to continue after 18 while in high school or college); Rostenkowski, H.R. 5170, to drop age requirements for wives'' and widows'' benefits and the reduction of women''s benefits taken before 65.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 406. [[w.cq-weekly-report]], Feb. 24, 1961, 329–330 (H.R. 3865, H.R. 4178, H.R. 3523). [[w.cq-weekly-report]], Feb. 17, 1961, 298 (H.R. 3034, H.R. 3068). [[w.cq-weekly-report]], Jan. 27, 1961, 141 (H.R. 110, H.R. 25, H.R. 10). [[w.cq-weekly-report]], Mar. 3, 1961, 374 (H.R. 4807). Names: Berry, Knox, O''Neill, Perkins, Roberts, Dingell, Fulton, Holland (Pa.), Jennings, King (Calif.), Machrowicz, Utt, Beckworth, Boggs (La.), Rostenkowski.'
+    tags: [name:berry-ellis-y, name:knox-victor-a, name:oneill-thomas-p-jr, name:perkins-carl-d, name:roberts-kenneth-a, name:dingell-john-d, name:fulton-james-g, name:holland-elmer-j, name:jennings-william-p, name:king-cecil-r, name:machrowicz-thaddeus-m, name:utt-james-b, name:beckworth-lindley-g-sr, name:boggs-hale, name:rostenkowski-daniel-d]
+  - id: cal.1961-02-27.cities-and-housing
+    when: Feb. 27–Mar. 1
+    date: '1961-02-27'
+    place: washington
+    thread: cities-and-housing
+    c: 'Housing bills introduced, as CQ lists them. Feb. 27: Rains, H.R. 4931, to give a year''s moratorium, the government paying, on FHA-insured and other mortgages of the jobless in areas of substantial unemployment. Feb. 28: Williams (N.J.) with Javits, Clark (Pa.), S. 1127, to help house domestic farm labor. Mar. 1: Holland (Pa.), H.R. 5090, to give a year''s moratorium on principal for jobless holders of FHA and VA mortgages; Multer, H.R. 5121, to put the Home Loan Bank Board''s chartering of savings and loans under the Administrative Procedure Act; Rains, H.R. 5124, to widen savings and loans'' lending to finance home trade-ins; Rains, H.R. 5125, to let savings and loans join in housing for the aging; Rains, H.R. 5126, to let savings and loans invest in urban renewal investment trusts.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 407. Names: Rains, Williams (N.J.), Javits, Clark (Pa.), Holland (Pa.), Multer.'
+    tags: [name:rains-albert-m, name:williams-harrison-a-jr, name:javits-jacob-k, name:clark-joseph-s, name:holland-elmer-j, name:multer-abraham-j]
+  - id: cal.1961-02-27.veterans
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: veterans
+    c: 'House veterans'' bills introduced, as CQ lists them. Feb. 27: Flynt, H.R. 4901, to pay burial allowances where a dishonorable discharge was changed after death; Kee, H.R. 4904, to give training, education and loan guarantees to veterans since Jan. 31, 1955; Kee, H.R. 4905, to lend to veterans who cannot get housing credit; Kee, H.R. 4906, to waive premiums and pay disability income on service life insurance for the totally disabled before 65; Kee, H.R. 4907, like H.R. 848 (vocational rehabilitation for disabilities from service between and after the wars); Kee, H.R. 4908, like H.R. 4011 (a 7 percent rise in disability compensation); Kee, H.R. 4909, like H.R. 2872 (by request, to let some partly disabled veterans buy more disability income insurance); Olsen, H.R. 4918, to raise wartime disability compensation substantially; Perkins, H.R. 4928, like H.R. 209 (pensions for World War I veterans); Rains, H.R. 4932, to ease marriage-date rules for pensions to Civil War widows; Perkins, H.J. Res. 264, like H.J. Res. 134 (status of Philippine Insurrection service for service in the Moro Province and Visayas after July 4, 1902). Feb. 28: Hays, H.R. 5002, to let WWII and Korea veterans pass unused education entitlement to their children; Kowalski, H.R. 5021, like H.R. 209; Morris, H.R. 5031, to count as service-connected the disabilities of veterans held two years or more by Japan; Moss (Calif.), H.R. 5034, to build a 500-bed VA hospital at Sacramento; Wilson (Ind.), H.R. 5048, to pension all honorably discharged World War I veterans with 90 days'' service at $100 a month. Mar. 1: Dulski, H.R. 5084, to preserve total disability ratings in force 15 years; Herlong, H.R. 5089, to presume injury or disease in line of duty; Zelenko, H.R. 5103, like H.R. 209; Beckworth, H.R. 5109, to end the time limit on outpatient dental treatment for service-connected disability; Beckworth, H.R. 5110, to open educational benefits to all veterans, wartime or not; Beckworth, H.R. 5111, like H.R. 271 (benefits for service in Mexico from May 9, 1916, to Apr. 6, 1917); Bray, H.R. 5112, to not count dud-shell deaths as willful misconduct; Curtis (Mass.), H.R. 5113, to let the VA give space to state veterans'' agencies; Staggers, H.R. 5128, to end the income limit on widows'' pensions. Mar. 2: Denton, H.R. 5152, to leave social security, annuities and up to $10,000 of life insurance out of pension income; Price, H.R. 5164, like H.R. 209.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 407. [[w.cq-weekly-report]], Jan. 27, 1961, 145 (H.R. 848). [[w.cq-weekly-report]], Feb. 24, 1961, 330–331 (H.R. 4011). [[w.cq-weekly-report]], Feb. 10, 1961, 254 (H.R. 2872). [[w.cq-weekly-report]], Jan. 27, 1961, 144 (H.R. 209, H.R. 271). [[w.cq-weekly-report]], Feb. 3, 1961, 206 (H.J. Res. 134). Names: Flynt, Kee, Olsen, Perkins, Rains, Hays, Kowalski, Morris, Moss (Calif.), Wilson (Ind.), Dulski, Herlong, Zelenko, Beckworth, Bray, Curtis (Mass.), Staggers, Denton, Price.'
+    tags: [name:flynt-john-j-jr, name:kee-maude-e, name:olsen-arnold, name:perkins-carl-d, name:rains-albert-m, name:hays-wayne-l, name:kowalski-frank, name:morris-thomas-g, name:moss-john-e, name:wilson-earl, name:dulski-thaddeus-j, name:herlong-a-sydney-jr, name:zelenko-herbert, name:beckworth-lindley-g-sr, name:bray-william-g, name:curtis-laurence, name:staggers-harley-o, name:denton-winfield-k, name:price-charles-m]
+  - id: cal.1961-02-27.foreign-aid-3
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: foreign-aid
+    c: 'International affairs bills introduced, as CQ lists them. Feb. 27: Dooley, H.R. 4943, to repay states and localities taxes lost on foreign governments'' exempt property. Feb. 28: Chavez, S. 1080, to give annuities to widows of certain Foreign Service officers retired before the 1954 group life insurance act; Dooley, H.R. 4991; Johnson (Md.), H.R. 5010, like H.R. 2033 (the Battle Monuments Commission to maintain the Iwo Jima memorial on Mount Suribachi); Mack, H.R. 5028, to pay under the Trading With the Enemy Act for needy victims of Nazi persecution. Mar. 1: Flood, H.R. 5086, to create an International Trade Commission for expositions, trade fairs and trade marts; Glenn, H.R. 5116, like H.R. 1950 (an Office of International Travel and a Travel Advisory Board). Mar. 2: Fulbright, S. 1154, to strengthen international relations through educational and cultural exchange; Rostenkowski, H.R. 5168, to set up an Office of International Travel and Tourism.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 407. [[w.cq-weekly-report]], Jan. 27, 1961, 146 (H.R. 2033, H.R. 1950). Names: Dooley, Chavez, Johnson (Md.), Mack, Flood, Glenn, Fulbright, Rostenkowski.'
+    tags: [name:dooley-edwin-b, name:chavez-dennis, name:johnson-thomas-f, name:mack-peter-f-jr, name:flood-daniel-j, name:glenn-milton-w, name:fulbright-j-william, name:rostenkowski-daniel-d]
+  - id: cal.1961-02-27.congress-5
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: congress
+    c: 'Bills and resolutions on Congress introduced, as CQ lists them. Feb. 27: Pelly, H.R. 4922, like H.R. 341 (recorded votes on final passage of appropriation bills); Pelly, H.R. 4923, like H.R. 648 (evaluation of executive agencies'' fiscal requirements); Pelly, H. Con. Res. 178, to provide one general expenditure authorization act a fiscal year; Pelly, H. Con. Res. 179, on presidential veto of items in certain bills; McMillan, H. Res. 189, to fund the District of Columbia Committee; Morse (Mass.), H. Res. 190, to create a select committee on the problems of urban areas; Pelly, H. Res. 191, to create a select committee on Congress''s fiscal organization and procedures; McMillan, H. Res. 192, on U.S. fiscal policies. Feb. 28: Gubser, H. Res. 198, to direct an Agriculture subcommittee to hold field hearings; King (Calif.), H. Res. 199, to have Interstate and Foreign Commerce study jet noise; Spence, H. Res. 200, to fund the Banking and Currency Committee; Walter, H. Res. 201, to print more copies of "The House Committee on Un-American Activities, What It Is -- What It Does". Mar. 1: Pelly, H. Res. 202, like H.R. 192. Mar. 2: Celler, H. Res. 204, to give the Judiciary Committee more funds.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 408. [[w.cq-weekly-report]], Jan. 27, 1961, 147 (H.R. 341, H.R. 648). Names: Pelly, McMillan, Morse (Mass.), Gubser, King (Calif.), Spence, Walter, Celler.'
+    tags: [name:pelly-thomas-m, name:mcmillan-john-l, name:morse-frank-b, name:gubser-charles-s, name:king-cecil-r, name:spence-brent, name:walter-francis-e, name:celler-emanuel]
+  - id: cal.1961-02-27.amendments
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: amendments
+    also: [congress]
+    c: 'Constitution and civil liberties resolutions introduced, as CQ lists them. Feb. 27: Huddleston, H.J. Res. 262; Sheppard, H.J. Res. 266; Sibal, H.J. Res. 267, like H.J. Res. 4 (an equal-rights amendment for men and women); Pelly, H.J. Res. 263, like H.J. Res. 11 (an amendment on balancing the budget). Feb. 28: Holland (Fla.) with Kefauver, Long (La.), Smathers, Yarborough, Humphrey, Kuchel, S.J. Res. 58, to amend the Constitution on electors'' qualifications; Brewster, H.J. Res. 268; Church (Ill.), H.J. Res. 269; Hagen, H.J. Res. 270; Johnson (Calif.), H.J. Res. 272; Johnson (Md.), H.J. Res. 273; Matthews, H.J. Res. 275; Saund, H.J. Res. 276; Shipley, H.J. Res. 277, like H.J. Res. 4; MacGregor, H.J. Res. 274, like H.J. Res. 25 (an amendment on electing the President and Vice President). Mar. 1: Granahan, H.J. Res. 280, like H.J. Res. 4. Mar. 2: Moss (Calif.), H.J. Res. 281, like H.J. Res. 4.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 408. [[w.cq-weekly-report]], Jan. 27, 1961, 150 (H.J. Res. 4, H.J. Res. 11, H.J. Res. 25). Names: Huddleston, Pelly, Sheppard, Sibal, Holland (Fla.), Kefauver, Long (La.), Smathers, Yarborough, Humphrey, Kuchel, Brewster, Church (Ill.), Hagen, Johnson (Calif.), Johnson (Md.), MacGregor, Matthews, Saund, Shipley, Granahan, Moss (Calif.).'
+    tags: [name:huddleston-george-jr, name:pelly-thomas-m, name:sheppard-harry-r, name:sibal-abner-w, name:holland-spessard-l, name:kefauver-estes, name:long-russell-b, name:smathers-george-a, name:yarborough-ralph, name:humphrey-hubert-h, name:kuchel-thomas-h, name:brewster-daniel-b, name:church-marguerite-s, name:hagen-harlan-f, name:johnson-harold-t, name:johnson-thomas-f, name:macgregor-clark, name:matthews-donald-r, name:saund-dalip-s, name:shipley-george-e, name:granahan-kathryn-ohay, name:moss-john-e]
+  - id: cal.1961-02-27.transition-and-staff
+    when: Feb. 27–Mar. 3
+    date: '1961-02-27'
+    place: washington
+    thread: transition-and-staff
+    c: 'Government operations bills introduced, as CQ lists them. Feb. 27: Utt, H.R. 4938, to make municipalities eligible for donated surplus personal property. Feb. 28: Sparkman, S. 1118, to dispose of all or part of Ellis Island for the public interest; Young (N.D.), S. 1136, to allow surplus property to 4-H Club educational extension; Holland (Pa.), H.R. 5005, to pay sums in lieu of taxes for certain U.S.-owned industrial plants. Mar. 1: Monagan, H.R. 5096, like H.R. 4135 (state distribution agencies'' use of surplus personal property); Dent, H.J. Res. 278, to set up a Department of Rural and Suburban Government. Mar. 3: Sparkman, S. 1198, like S. 1118.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 408. [[w.cq-weekly-report]], Feb. 24, 1961, 333 (H.R. 4135). Names: Utt, Sparkman, Young (N.D.), Holland (Pa.), Monagan, Dent.'
+    tags: [name:utt-james-b, name:sparkman-john, name:young-milton-r, name:holland-elmer-j, name:monagan-john-s, name:dent-john-h]
+  - id: cal.1961-02-27.congress-6
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: congress
+    c: 'Post office and civil service bills introduced, as CQ lists them. Feb. 27: Derwinski, H.R. 4893, like H.R. 751 (to end the Postal Savings System); Derwinski, H.R. 4894, like H.R. 933 (to amend the obscene-mail law); Dominick, H.R. 4899, to adjust inequities in civil service retirement (by request); Holifield, H.R. 4902, to transfer civil service retirement credit to OASDI; Perkins, H.R. 4926, like H.R. 119 (annuities for employees in hazardous duties). Feb. 28: Javits, S. 1103, to regulate employment and pay of retired military in civilian posts; Barry, H.R. 4975, to give school publications second-class mail; Cramer, H.R. 4987, like H.R. 62 (to make permanent the civil service annuity increases); Cramer, H.R. 4988, to end the annuity reduction where a designated spouse predeceases the retiree; Cramer, H.R. 4989, to apply the 1956 retirement amendments to certain earlier automatic separations; Edmondson, H.R. 4993, like H.R. 119; Rivers (S.C.), H.R. 5038, to define "military service" in the Civil Service Retirement Act; Rivers (S.C.), H.R. 5040, to give civil service reservists up to 15 days'' military leave a year. Mar. 1: Baring, H.R. 5079, to pay unused sick leave at separation; Broyhill, H.R. 5081, to drop the health benefits provisions on nondependent husbands of married women employees. Mar. 2: Butler, S. 1149, to raise the retirement multiplier to 2.5 percent for certain hazardous-duty employees; Morrison, H.R. 5162, to give an added unit of federal group life insurance.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 408. [[w.cq-weekly-report]], Jan. 27, 1961, 151–152 (H.R. 751, H.R. 933). [[w.cq-weekly-report]], Jan. 27, 1961, 151–153 (H.R. 119, H.R. 62). Names: Derwinski, Dominick, Holifield, Perkins, Javits, Barry, Cramer, Edmondson, Rivers (S.C.), Baring, Broyhill, Butler, Morrison.'
+    tags: [name:derwinski-edward-j, name:dominick-peter-h, name:holifield-chet, name:perkins-carl-d, name:javits-jacob-k, name:barry-robert-r, name:cramer-william-c, name:edmondson-edmond-a, name:rivers-l-mendel, name:baring-walter-s-jr, name:broyhill-joel-t, name:butler-john-m, name:morrison-james-h]
+  - id: cal.1961-02-27.states-and-cities
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: states-and-cities
+    also: [american-indians]
+    c: 'Indian, District of Columbia and territorial bills introduced, as CQ lists them. Feb. 27: James C. Davis, H.R. 4892, to amend the District fire department''s workweek law; McCormack, H.R. 4913, to raise and extend hospital construction grants in the District, with funds to George Washington University Hospital; Hansen, H.R. 4945, to set aside Washington lands for Quinault Indians. Feb. 28: Young (N.D.), S. 1137, to amend the 1954 Indian health transfer act. Mar. 1: O''Brien (N.Y.), H.R. 5122, to give American Samoa a Deputy in the House. Mar. 2: Burdick with Young (N.D.), S. 1161, to let the Three Affiliated Tribes of Fort Berthold use Garrison Dam project lands; Abernethy, H.R. 5143, to amend the District''s 1901 code of law (by request); Berry, H.R. 5144, to pay for and rehabilitate Lower Brule Sioux lands taken for Big Bend Dam; Reifel, H.R. 5165, to pay for and rehabilitate Crow Creek Sioux lands taken for Big Bend Dam.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 408–409. Names: James C. Davis, McCormack, Hansen, Young (N.D.), O''Brien (N.Y.), Burdick, Abernethy, Berry, Reifel.'
+    tags: [name:davis-james-c, name:mccormack-john-w, name:hansen-julia-b, name:young-milton-r, name:obrien-leo-w, name:burdick-quentin-n, name:abernethy-thomas-g, name:berry-ellis-y, name:reifel-benjamin]
+  - id: cal.1961-02-27.congress-4
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: congress
+    c: 'Commemorative bills and resolutions introduced, as CQ lists them. Feb. 27: Becker, H.R. 4887, to issue a stamp in memory of Dr. Thomas A. Dooley; Hebert, H.J. Res. 261, to set up a Battle of New Orleans sesquicentennial commission and buy land for Chalmette park. Feb. 28: Hruska with Curtis (Neb.), S. 1113, to issue stamps for the telegraph line''s centennial and for Edward Creighton; Wiley, S.J. Res. 56, to make Apr. 30 to May 6, 1961, National Invest-in-America Week; Javits with Humphrey, S.J. Res. 57, to raise a memorial to Albert Einstein in the District; Holtzman, H.J. Res. 271, to make the fourth Sunday of September Interfaith Day; Berry, H. Res. 196, to observe the Dakota Territorial Centennial. Mar. 1: Glenn, H.J. Res. 279, like H.J. Res. 164 (a commission to plan a Woodrow Wilson memorial in Washington, to House Administration); Reifel, H. Res. 203, to give recognition to the Dakota Territory centennial. Mar. 2: Long (La.) with Ellender, S.J. Res. 60, to set up a Battle of New Orleans sesquicentennial commission and buy land for Chalmette park; Humphrey, S.J. Res. 61, to name 1961 "Bible Anniversary Year"; Eastland, S.J. Res. 62, to make May 1 Law Day.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 409. [[w.cq-weekly-report]], Feb. 17, 1961, 302 (H.J. Res. 164). Names: Becker, Hebert, Hruska, Curtis (Neb.), Wiley, Javits, Humphrey, Holtzman, Berry, Glenn, Reifel, Long (La.), Ellender, Eastland, Dooley.'
+    tags: [name:becker-frank-j, name:hebert-felix-e, name:hruska-roman-l, name:curtis-carl-t, name:wiley-alexander, name:javits-jacob-k, name:humphrey-hubert-h, name:holtzman-lester, name:berry-ellis-y, name:glenn-milton-w, name:reifel-benjamin, name:long-russell-b, name:ellender-allen-j, name:eastland-james-o, name:thomas-a-dooley]
+  - id: cal.1961-02-27.defense-2
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: defense
+    c: 'House armed services and defense bills introduced, as CQ lists them. Feb. 27: Broyhill, H.R. 4891, like H.R. 131 (retired pay recomputed at 1958 pay rates); O''Neill, H.R. 4919, to bar certain duties for members of the Armed Forces; Perkins, H.R. 4924, to award the Good Conduct Medal to certain World War I veterans; Perkins, H.R. 4925, to let qualified World War I veterans wear unit citations and combat badges. Feb. 28: Vinson, H.R. 5000, to authorize construction at military installations; Rivers (S.C.), H.R. 5039, to support state defense forces under title 32; Rivers (S.C.), H.R. 5041, to give a uniform and flag for dead National Guardsmen; Rivers (S.C.), H.R. 5042, to investigate certain military air accidents and allow the reports in damage suits. Mar. 2: Celler, H.R. 5148, to encourage competition in procurement; Philbin, H.R. 5163, to exempt certain foreign contracts from the examination-of-records clause.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 409. [[w.cq-weekly-report]], Jan. 27, 1961, 156–157 (H.R. 131). Names: Broyhill, O''Neill, Perkins, Vinson, Rivers (S.C.), Celler, Philbin.'
+    tags: [name:broyhill-joel-t, name:oneill-thomas-p-jr, name:perkins-carl-d, name:vinson-carl, name:rivers-l-mendel, name:celler-emanuel, name:philbin-philip-j]
+  - id: cal.1961-02-27.conservation-3
+    when: Feb. 27–28
+    date: '1961-02-27'
+    place: washington
+    thread: conservation
+    c: 'Public lands bills introduced, as CQ lists them. Feb. 27: O''Brien (N.Y.), H.R. 4917, to relieve Albany County, N.Y.; Sheppard, H.R. 4933, to relieve the Mill School District of San Bernardino County, Calif.; Rhodes (Ariz.), H.J. Res. 265, to set up a commission to study the nonmineral public land laws. Feb. 28: McGee with Hickey, S. 1085, to dispose of federal property on the Minidoka, Shoshone and Yakima projects; Long (Hawaii), S. 1087, to transfer federal property to the government of American Samoa; Kuchel with Engle, S. 1108, to convey San Diego property to the University of California regents; Young (N.D.), S. 1138, to consent to a North Dakota-Minnesota boundary agreement; Philbin, H.R. 5037, to repay Lancaster, Mass., taxes lost on property taken for military use; Saund, H.R. 5043, to extend the 1960 act allowing the leasing of certain California Indian land.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 409–410. Names: O''Brien (N.Y.), Sheppard, Rhodes (Ariz.), McGee, Hickey, Long (Hawaii), Kuchel, Engle, Young (N.D.), Philbin, Saund.'
+    tags: [name:obrien-leo-w, name:sheppard-harry-r, name:rhodes-john-j, name:mcgee-gale-w, name:hickey-john-j, name:long-oren-e, name:kuchel-thomas-h, name:engle-clair, name:young-milton-r, name:philbin-philip-j, name:saund-dalip-s]
+  - id: cal.1961-02-27.conservation-2
+    when: Feb. 27–Mar. 1
+    date: '1961-02-27'
+    place: washington
+    thread: conservation
+    c: 'House resources and public works bills introduced, as CQ lists them. Feb. 27: Avery, H.R. 4885, to set up a Prairie National Park in Kansas; Flynt, H.R. 4900, to set up a $25 million emergency flood control fund. Feb. 28: Albert, H.R. 4972, like H.R. 2960 (forest development roads and trails on Forest Service lands); Horan, H.R. 5006, like H.R. 3524 (comprehensive operation of federal hydroelectric power); Kilgore, H.R. 5013, to preserve part of the undeveloped Texas seashore; McFall, H.R. 5022, to provide flood control, navigation and recreation works in the Sacramento-San Joaquin delta; Thompson (La.), H.R. 5046, like H.R. 4036; Young (Texas), H.R. 5049, like H.R. 5013. Mar. 1: Aspinall, H.R. 5078, to harmonize federal and state administration of water and strengthen water rights under state law; Saylor, H.R. 5100, like H.R. 5078; Conte, H.R. 5083, like H.R. 66 (Cape Cod National Seashore); Clifford Davis, H.R. 5114, to amend the law on advertising along the Interstate System; Smith (Va.), H.R. 5127, like H.R. 5114.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 410. [[w.cq-weekly-report]], Feb. 10, 1961, 257 (H.R. 2960). [[w.cq-weekly-report]], Feb. 24, 1961, 337–339 (H.R. 3524). [[w.cq-weekly-report]], Jan. 27, 1961, 158–160 (H.R. 66). Names: Avery, Flynt, Albert, Horan, Kilgore, McFall, Thompson (La.), Young (Texas), Aspinall, Saylor, Conte, Clifford Davis, Smith (Va.).'
+    tags: [name:avery-william-h, name:flynt-john-j-jr, name:albert-carl, name:horan-walter-f, name:kilgore-joe-m, name:mcfall-john-j, name:thompson-theo-a, name:young-john-a, name:aspinall-wayne-n, name:saylor-john-p, name:conte-silvio-o, name:davis-clifford, name:smith-howard-w]
+  - id: cal.1961-02-27.economy-2
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: economy
+    c: 'Economic policy, regulation and commerce bills introduced, as CQ lists them. Feb. 27: Derwinski, H.R. 4896, like H.R. 83 (retirement of the public debt); Pelly, H. Con. Res. 177, like H. Con. Res. 6 (the sense of Congress on paying the national debt). Feb. 28: Yarborough, S. 1089, to make certain discriminatory rates and practices in interstate commerce unlawful; Neuberger, S. 1117, to amend the Investment Company Act of 1940; McClellan, S. 1084, to set national policy on patents from publicly funded inventions; King (Calif.), H.R. 5020, to set a 3,000-foot minimum altitude for aircraft over certain populated and landing areas; Spence, H.R. 5044, to amend sections 10 and 3 of the Federal Reserve Act; Morris, H.R. 5032, to stabilize lead and zinc mining. Mar. 1: McSween, H.R. 5092, to keep small business set-asides out of construction contracts; Derwinski, H.R. 5115, to let banks build special reserves to protect savings depositors; Multer, H.R. 5120, to amend the Small Business Act. Mar. 2: Smathers, S. 1145, to amend section 22 of the Interstate Commerce Act; Smathers, S. 1146, to extend the Interstate Commerce Commission''s loan guaranty authority two years; Long (La.), S. 1176, to set national policy on patent rights in publicly funded inventions and a Federal Inventions Administration; Javits, S. 1181, to set up a National Productivity Council and local and industry labor-management councils; Celler, H.R. 5149, to let a bankruptcy court reexamine attorney fees on its own motion; Saylor, H.R. 5171, to assure fair competition between domestic industries under the Fair Labor Standards Act and foreign suppliers; Magnuson (Wash.) with Pastore, S. 1186, to protect buyers of gold and silver goods from false quality claims; Kee, H.R. 5156, to amend the Small Business Investment Act of 1958.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 410. [[w.cq-weekly-report]], Jan. 27, 1961, 160–162 (H.R. 83). [[w.cq-weekly-report]], Jan. 27, 1961, 161–162 (H. Con. Res. 6). Names: Derwinski, Pelly, Yarborough, Neuberger, McClellan, King (Calif.), Spence, Morris, McSween, Multer, Smathers, Long (La.), Javits, Celler, Saylor, Magnuson (Wash.), Pastore, Kee. CQ prints 3/28/61 for H.R. 5020, told with the Feb. 28 bills. Check: the day of H.R. 5020.'
+    tags: [name:derwinski-edward-j, name:pelly-thomas-m, name:yarborough-ralph, name:neuberger-maurine-b, name:mcclellan-john-l, name:king-cecil-r, name:spence-brent, name:morris-thomas-g, name:mcsween-harold-b, name:multer-abraham-j, name:smathers-george-a, name:long-russell-b, name:javits-jacob-k, name:celler-emanuel, name:saylor-john-p, name:magnuson-warren-g, name:pastore-john-o, name:kee-maude-e]
+  - id: cal.1961-02-27.jobs-and-wages
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: jobs-and-wages
+    also: [labor]
+    c: 'Labor bills introduced, as CQ lists them. Feb. 27: Kowalski, H.R. 4912, to make it an unfair labor practice for a relocating employer in certain cases to refuse jobs to former employees; Powell, H.R. 4929, to amend enforcement and add sanctions under the Welfare and Pension Plans Disclosure Act. Feb. 28: Javits with Aiken, S. 1114, to amend the national and railway labor acts on emergency disputes; Williams (N.J.) with Clark (Pa.), S. 1122, to set minimum wages for certain farm workers; Williams (N.J.) with Javits, Clark (Pa.), S. 1123, to end farm workers'' exemption from the child labor provisions; Williams (N.J.) with Clark (Pa.), S. 1128, to apply the National Labor Relations Act to agriculture; Williams (N.J.) with Clark (Pa.), S. 1129, to improve recruiting, transport and distribution of farm workers; Williams (N.J.) with Javits, Clark (Pa.), S. 1132, to set up a National Citizens Council on Migratory Labor; Fogarty, H.R. 4994, to amend the Davis-Bacon Act; Holland (Pa.), H.R. 5003, to repeal section 14(b) of the National Labor Relations Act. Mar. 1: Powell, H.R. 5123, to cut the maximum work week under the Fair Labor Standards Act to 35 hours. Mar. 2: McNamara with Clark (Pa.), Randolph, S. 1166, to end age discrimination by federal contractors and subcontractors; Kitchin, H.R. 5158, to cover interstate retail employees and raise the minimum wage to $1.15.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 410–411. Names: Kowalski, Powell, Javits, Aiken, Williams (N.J.), Clark (Pa.), Fogarty, Holland (Pa.), McNamara, Randolph, Kitchin.'
+    tags: [name:kowalski-frank, name:powell-adam-clayton-jr, name:javits-jacob-k, name:aiken-george-d, name:williams-harrison-a-jr, name:clark-joseph-s, name:fogarty-john-e, name:holland-elmer-j, name:mcnamara-patrick-v, name:randolph-jennings, name:kitchin-alvin-p]
+  - id: cal.1961-02-27.economy-3
+    when: Feb. 27–Mar. 2
+    date: '1961-02-27'
+    place: washington
+    thread: economy
+    c: 'House tax bills introduced, as CQ lists them. Feb. 27: Avery, H.R. 4886, to aid small and independent business through the tax code; Derwinski, H.R. 4895; McCulloch, H.R. 4914; Moore, H.R. 4916; Smith (Calif.), H.R. 4935; Robison, H.R. 4937, like H.R. 4886; Derwinski, H.R. 4897, to limit bad-debt reserve deductions to savings and loans with no holding-company-owned stock; Derwinski, H.R. 4898, to treat certain tuition as charitable gifts; Ikard, H.R. 4903, like H.R. 2879 (to exempt some gasoline sold for nonfuel use); Winstead, H.R. 4941, like H.R. 346 (to repeal the excise on communications). Feb. 28: Barry, H.R. 4976, to deduct tuition for the taxpayer, spouse or dependents; Battin, H.R. 4977, like H.R. 142 (to repeal the tax on passenger travel); Cramer, H.R. 4990, to exempt civil service retirement annuities from income tax; Johnson (Calif.), H.R. 5009, to amend the excise tax on matches; King (Calif.), H.R. 5019, to add an exemption for a blind dependent; MacGregor, H.R. 5025, to deduct college tuition, fees and books; Ostertag, H.R. 5035, to deduct higher education tuition and certain expenses. Mar. 1: Casey, H.R. 5082, to deduct home repairs and improvements and speed write-offs for rental housing rehabilitation; Green (Pa.), H.R. 5087, on certain cities'' withholding of income tax from federal employees; McDonough, H.R. 5091, like H.R. 1923 (the retirement credit equalized); Beckworth, H.R. 5105, like H.R. 139 (exemptions raised to $1,000); Beckworth, H.R. 5108, to deduct college tuition and expenses; Morrison, H.R. 5119, like H.R. 346. Mar. 2: Bolton, H.R. 5146, to deduct higher education tuition; Dent, H.R. 5151, to tax owners of 10 percent or more of foreign corporations on their share of income and repeal the foreign tax credit; Dwyer, H.R. 5153, to raise the federal estate tax credit for state estate taxes; Fino, H.R. 5154, to add an exemption for a dependent 65 or older or blind; Fountain, H.R. 5155, like H.R. 5153; Kee, H.R. 5157, to amend the tax treatment of small business investment companies; Milliken, H.R. 5160, like H.R. 86 (a 30 percent credit for college tuition); Monagan, H.R. 5161, to allow reinvestment depreciation deductions for replacing obsolete machinery; Robison, H.R. 5166, to not tax gain on a home sale in certain cases without reinvestment; Sikes, H.R. 5172, to raise the personal exemption from $600 to $800.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 411. [[w.cq-weekly-report]], Feb. 10, 1961, 258 (H.R. 2879). [[w.cq-weekly-report]], Jan. 27, 1961, 164–167 (H.R. 346, H.R. 142, H.R. 139, H.R. 86). [[w.cq-weekly-report]], Jan. 27, 1961, 164, 167 (H.R. 1923). Names: Avery, Derwinski, Ikard, McCulloch, Moore, Smith (Calif.), Robison, Winstead, Barry, Battin, Cramer, Johnson (Calif.), King (Calif.), MacGregor, Ostertag, Casey, Green (Pa.), McDonough, Beckworth, Morrison, Bolton, Dent, Dwyer, Fino, Fountain, Kee, Milliken, Monagan, Sikes.'
+    tags: [name:avery-william-h, name:derwinski-edward-j, name:ikard-frank-n, name:mcculloch-william-m, name:moore-arch-a-jr, name:smith-h-allen, name:robison-howard-w, name:winstead-william-a, name:barry-robert-r, name:battin-james-f, name:cramer-william-c, name:johnson-harold-t, name:king-cecil-r, name:macgregor-clark, name:ostertag-harold-c, name:casey-robert-r, name:green-william-j-jr, name:mcdonough-gordon-l, name:beckworth-lindley-g-sr, name:morrison-james-h, name:bolton-frances-p, name:dent-john-h, name:dwyer-florence-p, name:fino-paul-a, name:fountain-lawrence-h, name:kee-maude-e, name:milliken-william-h-jr, name:monagan-john-s, name:sikes-robert-l]
+  - id: cal.1961-02-27.trade
+    when: Feb. 27–Mar. 1
+    date: '1961-02-27'
+    place: washington
+    thread: trade
+    c: 'Tariff bills and resolutions introduced, as CQ lists them. Feb. 27: Watts, H.R. 4940, on duty-free imports of Philippine tobacco; Ashmore, H. Con. Res. 172; Huddleston, H. Con. Res. 173; Kee, H. Con. Res. 174; King (Utah), H. Con. Res. 175; Knox, H. Con. Res. 176; Siler, H. Con. Res. 180, like H. Con. Res. 4 (no more tariff cuts while the Trade Agreements Act runs). Feb. 28: Harrison (Va.), H.R. 5001, to define "articles" in a paragraph of the Tariff Act of 1930; Bray, H. Con. Res. 181; Goodell, H. Con. Res. 182, like H. Con. Res. 4. Mar. 1: Mills, H.R. 5076, to tax certain income of foreign central banks and change the tariff treatment of articles returning residents acquire abroad; Byrnes, H.R. 5077, like H.R. 5076; Mason, H.R. 5118, to amend the Tariff Act on marking imports; Miller (N.Y.), H.R. 5130, to let containers of petroleum products enter temporarily duty-free.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 412. [[w.cq-weekly-report]], Jan. 27, 1961, 167 (H. Con. Res. 4). Names: Watts, Ashmore, Huddleston, Kee, King (Utah), Knox, Siler, Harrison (Va.), Bray, Goodell, Mills, Byrnes, Mason, Miller (N.Y.).'
+    tags: [name:watts-john-c, name:ashmore-robert-t, name:huddleston-george-jr, name:kee-maude-e, name:king-david-s, name:knox-victor-a, name:siler-eugene, name:harrison-burr-p, name:bray-william-g, name:goodell-charles-e, name:mills-wilbur-d, name:byrnes-john-w, name:mason-noah-m, name:miller-william-e]
+  - id: cal.1961-02-27.economy-4
+    when: Feb. 27
+    date: '1961-02-27'
+    thread: economy
+    c: Cordiner announces he will resign as chairman of the Business Advisory Council, counsel to the Secretary of Commerce, to give General Electric his full attention, though Council members had urged him to stay.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 412. See [[cal.1961-02-14.economy]]. Names: Cordiner.'
+    tags: [name:ralph-j-cordiner]
   - id: cal.1961-02-28.open-housing-pa
     when: Feb. 28
     date: '1961-02-28'
@@ -27269,7 +27619,12 @@ entries:
     follows:
       - cal.1961-02-27.court
     c: 'Senate Judiciary reports S. 912 (S. Rept. 55), adding ten district judgeships to the Administration''s 59: one each in Arkansas, Northern California, Western Missouri, North Carolina, Oklahoma, Rhode Island, Northern Texas and Washington, two in Southern California. With nine circuit judgeships, 69 in all; a new Middle District in Florida, and three temporary judgeships made permanent.'
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 345. Nine circuit: the 2nd circuit 3, 4th 2, 5th 2, 7th 1, 10th 1. District: 54 permanent in existing districts, four temporary (Eastern New York 2, Southern Ohio 1, Middle Pennsylvania 1) and two in the new Middle District of Florida; made permanent: Middle Georgia, Western Pennsylvania, New Mexico. To check: S. Rept. 55 (87th Cong.).'
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 345. Nine circuit: the 2nd circuit 3, 4th 2, 5th 2, 7th 1, 10th 1. District: 54 permanent in existing districts, four temporary (Eastern New York 2, Southern Ohio 1, Middle Pennsylvania 1) and two in the new Middle District of Florida; made permanent: Middle Georgia, Western Pennsylvania, New Mexico. [[w.cq-weekly-report]], Mar. 10, 1961, ii. To check: S. Rept. 55 (87th Cong.).'
+    src:
+      c: 55c401e2
+      rows:
+        - 'w.cq-weekly-report Mar. 3, 1961, 345: all'
+        - 'w.cq-weekly-report Mar. 10, 1961, ii: date'
   - id: cal.1961-02-28.antisubversion
     when: Feb. 28
     date: '1961-02-28'
@@ -27285,7 +27640,12 @@ entries:
     thread: jobs-and-wages
     also: [congress]
     c: 'The House Education and Labor Special Labor Subcommittee orders H.R. 3935 reported: the minimum from $1 to $1.25 over two years, not the Administration''s three, for workers covered now; about 4 million more covered, against its 4.3 million, phased to $1.25 by 1964; restaurants and hotels left out. James Roosevelt: the jump to $1.25 in 1962 will harm no business and save the Labor Department paperwork.'
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 347. The $1.20 second-year step is dropped: $1.15 the first year, $1.25 a year later; newly covered workers $1 first, $1.05 in 1962, $1.15 in 1963, $1.25 in 1964. See [[cal.1961-02-02.program]]. Names: Roosevelt.'
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 347. The $1.20 second-year step is dropped: $1.15 the first year, $1.25 a year later; newly covered workers $1 first, $1.05 in 1962, $1.15 in 1963, $1.25 in 1964. [[w.cq-weekly-report]], Mar. 10, 1961, 388. See [[cal.1961-02-02.program]]. Names: Roosevelt.'
+    src:
+      c: 11443dcf
+      rows:
+        - 'w.cq-weekly-report Mar. 3, 1961, 347: all'
+        - 'w.cq-weekly-report Mar. 10, 1961, 388: date'
     tags: [name:roosevelt-james]
   - id: cal.1961-02-28.jobs-and-wages-2
     when: Feb. 28
@@ -27357,13 +27717,14 @@ entries:
       '3': '1'
       '4': '3'
       '5': '3'
-    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 351. Tires, tubes and tread rubber are now taxed at 8, 9 and 3 cents. [[w.cq-weekly-report]], Mar. 3, 1961, 365–66. [[w.cq-weekly-report]], Mar. 3, 1961, iv. To check: the message in the Public Papers, 1961. See [[cal.1961-01-12.transportation]]. Names: Kennedy.'
+    n: '[[w.cq-weekly-report]], Mar. 3, 1961, 351. Tires, tubes and tread rubber are now taxed at 8, 9 and 3 cents. [[w.cq-weekly-report]], Mar. 3, 1961, 365–66. [[w.cq-weekly-report]], Mar. 3, 1961, iv. [[w.cq-weekly-report]], Mar. 10, 1961, 395. To check: the message in the Public Papers, 1961. See [[cal.1961-01-12.transportation]]. Names: Kennedy.'
     src:
       c: 33550f89
       rows:
         - 'w.cq-weekly-report Mar. 3, 1961, 351: 2, 4, 5'
         - 'w.cq-weekly-report Mar. 3, 1961, 365–66: 2, 6'
         - 'w.cq-weekly-report Mar. 3, 1961, iv: 4'
+        - 'w.cq-weekly-report Mar. 10, 1961, 395: date'
     tags: [name:kennedy-john-f]
   - id: cal.1961-02-28.transportation-2
     when: Feb. 28
@@ -27458,3 +27819,186 @@ entries:
       rows:
         - 'w.cq-weekly-report Mar. 3, 1961, 353: 1'
         - 'w.cq-weekly-report Mar. 3, 1961, iv: 1'
+  - id: cal.1961-02-28.jobs-and-wages-7
+    when: Feb. 28–Mar. 6
+    date: '1961-02-28'
+    place: washington
+    thread: jobs-and-wages
+    c: 'Senate Labor subcommittee hearings on minimum wage bills S. 256, 879 and 895. Against: the American Farm Bureau Federation, the retail furniture, grocers'', farm equipment and automobile dealers'' associations, the National Association of Manufacturers, lumber, produce, bakers'', retail, laundry and small business groups and the Chamber of Commerce.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 388.'
+  - id: cal.1961-02-28.jobs-and-wages-8
+    when: Feb. 28–Mar. 6
+    date: '1961-02-28'
+    place: washington
+    thread: jobs-and-wages
+    c: Exemptions from the minimum wage bill are asked of the Senate subcommittee by Bluefield Sanitarium (W.Va.), the American Merchant Marine Institute, the National Fisheries Institute, the National Oil Jobbers Council and the National Association of Broadcasters.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 388.'
+  - id: cal.1961-02-28.defense-5
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: defense
+    also: [crime-and-hijacking]
+    c: 'Masters, former vice president of Pehel Industries, refuses to answer on the $3,000 check of Dec. 16, 1957, and denies any tie to Metro Marine. McClellan: Masters took over $19,000 in "kickbacks" from subcontractors at Projects Construction; Masters admits payments under an assumed name but not the word.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 389. [[w.cq-weekly-report]], Mar. 10, 1961, iv (the subcommittee resumes its MSTS inquiry). Names: Masters, McClellan, Pehel.'
+    tags: [name:ralph-masters, name:mcclellan-john-l, name:sigmund-j-pehel]
+  - id: cal.1961-02-28.defense-6
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: defense
+    also: [crime-and-hijacking]
+    part_of: cal.1961-02-28.defense-5
+    c: Ledgers that Bloomfield Ticket Service handed over prove not the originals, which McClellan says showed MSTS staff getting theatre tickets from Monti-Marine. Rose Bloomfield cannot say why; Rockfeld is surprised; Fawls of Monti-Marine says the lists of names went as the bills were paid, not after the subpoena; Montanti, its president, denies concealment; Kamerick, investigator, says receipts vanished from a folder.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 389. Names: McClellan, Rose Bloomfield, Rockfeld, Fawls, Montanti, Kamerick. Check: the day.'
+    tags: [name:mcclellan-john-l, name:rose-bloomfield, name:sam-rockfeld, name:joseph-fawls, name:charles-l-montanti, name:paul-kamerick]
+  - id: cal.1961-02-28.defense-3
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: defense
+    also: [crime-and-hijacking]
+    part_of: cal.1961-02-28.defense-5
+    c: 'Rahenkamp of Arnessen Electric says other firms'' substandard repairs passed MSTS inspectors. Gold, investigator: a 1954 Chief of Naval Operations order to destroy copies of job orders after two years was read as all papers; amended in 1958, yet civilians went on destroying them. McClellan will call MSTS and Bureau of Ships officials.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 389. Names: Rahenkamp, Gold, McClellan. Check: the day.'
+    tags: [name:william-rahenkamp, name:c-murray-gold, name:mcclellan-john-l]
+  - id: cal.1961-02-28.transportation-5
+    when: Feb. 28
+    date: '1961-02-28'
+    thread: transportation
+    also: [lobbying]
+    follows:
+      - cal.1961-02-28.transportation
+    c: Marsh of the National Tire Dealers and Retreaders wires Kennedy that the proposed tread rubber tax, 10 cents a pound against three, would "shatter" 10,000 independent retreaders' hope of staying in business, a 233 percent rise and a third of the rubber's cost.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 395. [[w.cq-weekly-report]], Mar. 10, 1961, iv (the two highway associations). The order: after [[cal.1961-02-28.transportation]], [[w.cq-weekly-report]], Mar. 10, 1961, 395 (the wire on the message''s tax). Names: Marsh, Kennedy.'
+    tags: [name:w-w-marsh, name:kennedy-john-f]
+  - id: cal.1961-02-28.elections-1962
+    when: Feb. 28
+    date: '1961-02-28'
+    place: los-angeles
+    thread: elections-1962
+    also: [republican-party]
+    c: Nixon returns to California, for the first time since the election; welcomed at Los Angeles, says that all six times his name was on the state's ballot "we've always won — in California", and gives no word on running for governor.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 396. Names: Nixon.'
+    tags: [name:nixon-richard-m, state:ca]
+  - id: cal.1961-02-28.economy
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: The White House announces that Kennedy has sent Congress amendments to the fiscal 1962 budget, a net increase of $20,796,000 for the Treasury Department.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy. Check: the day the amendments went.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-28.welfare
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: welfare
+    c: Kennedy, by memorandum to the heads of departments and agencies, urges federal employees to continue their financial support of the Red Cross; remarks of his are filmed and recorded for the opening of its 1961 drive.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy. Check: the place.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-02-28.japan
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: japan
+    also: [labor]
+    c: The White House says Kennedy will meet on Mar. 3 with Minoru Takita, president of the All Japan Congress of Trade Unions.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 401. Names: Kennedy, Takita. Check: that the meeting took place.'
+    tags: [name:kennedy-john-f, name:minoru-takita]
+  - id: cal.1961-02-28.farm
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: farm
+    c: 'Senate agriculture bills introduced, as CQ lists them. Feb. 28: Kuchel, S. 1106, to amend the marketing agreement acts on imported dates and date products; Kuchel with Engle, S. 1107, to exempt Tulelake-area durum wheat in Modoc and Siskiyou counties from acreage allotment and marketing quotas; Hruska, S. 1112, to extend the National Wool Act to Mar. 31, 1968; Young (N.D.), S. 1135, to provide wheat marketing quotas without acreage allotments. Mar. 2: Ellender, S. 1151, to let the Secretary of Agriculture grant road rights-of-way over national forest and other department lands. Mar. 3: Fong with Long (Hawaii), S. 1199, to set a price support for Hawaiian coffee on a moving five-year average of producers'' prices; Fong with Long (Hawaii), S. 1200, to amend the Agricultural Act of 1949 to support Hawaiian coffee; Fong with Long (Hawaii), S. 1201, to set up research on Hawaiian coffee; Fong with Long (Hawaii), S. 1203, to study better production and marketing of Hawaiian coffee.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 405. Names: Kuchel, Engle, Hruska, Young (N.D.), Ellender, Fong, Long (Hawaii).'
+    tags: [name:kuchel-thomas-h, name:engle-clair, name:hruska-roman-l, name:young-milton-r, name:ellender-allen-j, name:fong-hiram-l, name:long-oren-e]
+  - id: cal.1961-02-28.school-aid
+    when: Feb. 28
+    date: '1961-02-28'
+    place: washington
+    thread: school-aid
+    c: 'Senate education bills introduced, as CQ lists them. Feb. 28: Engle, S. 1078, to make permanent certain payments under Public Laws 81-815 and 81-874; Kuchel with Butler, S. 1109, to extend for two years the temporary school-aid provisions for federally affected areas; Blakley, S. 1119, to give states aid for educational purposes only; Williams (N.J.) with Yarborough, Hart, Morse (Ore.), Chavez, Jackson, Case (N.J.), Carroll, Symington, Long (Mo.), Young (Ohio), Clark (Pa.), Scott (Pa.), Javits, S. 1124, to pay for better schooling for migrant farm workers'' children; Williams (N.J.) with Yarborough, Hart, Morse (Ore.), Chavez, Jackson, Case (N.J.), Carroll, Symington, Long (Mo.), Young (Ohio), Clark (Pa.), Scott (Pa.), Javits, S. 1125, to grant for migrant farm workers'' adult education; Case (N.J.), S. 1140, to aid states to build public community colleges.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 405–406. Names: Engle, Kuchel, Butler, Blakley, Williams (N.J.), Yarborough, Hart, Morse (Ore.), Chavez, Jackson, Case (N.J.), Carroll, Symington, Long (Mo.), Young (Ohio), Clark (Pa.), Scott (Pa.), Javits.'
+    tags: [name:engle-clair, name:kuchel-thomas-h, name:butler-john-m, name:blakley-william-a, name:williams-harrison-a-jr, name:yarborough-ralph, name:hart-philip-a, name:morse-wayne, name:chavez-dennis, name:jackson-henry-m, name:case-clifford-p, name:carroll-john-a, name:symington-william-s, name:long-edward-v, name:young-stephen-m, name:clark-joseph-s, name:scott-hugh-d-jr, name:javits-jacob-k]
+  - id: cal.1961-02-28.social-security
+    when: Feb. 28–Mar. 2
+    date: '1961-02-28'
+    place: washington
+    thread: social-security
+    c: 'Senate social security bills introduced, as CQ lists them. Feb. 28: Humphrey, S. 1090, to raise to $1,800 the yearly earnings allowed without loss of social security benefits; Humphrey with Randolph, Javits, S. 1101, to give disability benefits to any blind person with six quarters of coverage; Cotton, S. 1115, to set minimum OASDI benefits at age 72; Young (Ohio), S. 1120, to cover doctors under social security and raise the earnings allowed; Young (Ohio), S. 1121, to raise OASDI benefits and the earnings base from $4,800 to $6,000. Mar. 2: Long (La.), S. 1152, to cover certain police of Hammond, La..'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 406. Names: Humphrey, Randolph, Javits, Cotton, Young (Ohio), Long (La.).'
+    tags: [name:humphrey-hubert-h, name:randolph-jennings, name:javits-jacob-k, name:cotton-norris-h, name:young-stephen-m, name:long-russell-b]
+  - id: cal.1961-02-28.welfare-2
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: welfare
+    c: 'Welfare bills introduced, as CQ lists them. Feb. 28: Williams (N.J.) with Javits, Burdick, Smith (Mass.), Clark (Pa.), S. 1126, to register migrant farm labor contractors; Williams (N.J.) with Javits, Smith (Mass.), Yarborough, Clark (Pa.), S. 1131, to help states set up day care for migrant farm workers'' children; Perkins, H.R. 4971, to set up a Youth Conservation Agency; Dulski, H.R. 4992, like H.R. 5 (a program for depressed areas); Mack, H.R. 5027, to amend Railroad Retirement benefits for remarried widows; Monagan, H.R. 5030, to set up a U.S. Commission on Aging and Aged. Mar. 1: Harris, H.R. 5075, to give temporary extended railroad unemployment benefits; McSween, H.R. 5093, to let federal employees'' compensation be paid with military retired pay; McSween, H.R. 5094, to drop the "living with" requirement for railroad widows'' and widowers'' annuities; Holtzman, H.R. 5117, to set up temporary extended unemployment compensation and raise the federal unemployment tax. Mar. 2: Broyhill, H.R. 5147, to amend the 1956 household refrigerator safety act; Chamberlain, H.R. 5150, to correct retirement service credit for members of the Coast Guard Women''s Reserve, July 25, 1947, to Nov. 1, 1949. Mar. 3: Burdick with Morse (Ore.), Clark (Pa.), Williams (N.J.), S. 1196, to give temporary extended railroad unemployment benefits.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 406. [[w.cq-weekly-report]], Jan. 27, 1961, 141 (H.R. 5). Names: Williams (N.J.), Javits, Burdick, Smith (Mass.), Clark (Pa.), Yarborough, Perkins, Dulski, Mack, Monagan, Harris, McSween, Holtzman, Broyhill, Chamberlain, Morse (Ore.).'
+    tags: [name:williams-harrison-a-jr, name:javits-jacob-k, name:burdick-quentin-n, name:smith-benjamin-a-ii, name:clark-joseph-s, name:yarborough-ralph, name:perkins-carl-d, name:dulski-thaddeus-j, name:mack-peter-f-jr, name:monagan-john-s, name:harris-oren, name:mcsween-harold-b, name:holtzman-lester, name:broyhill-joel-t, name:chamberlain-charles-e, name:morse-wayne]
+  - id: cal.1961-02-28.veterans
+    when: Feb. 28–Mar. 2
+    date: '1961-02-28'
+    place: washington
+    thread: veterans
+    c: 'Senate veterans'' bills introduced, as CQ lists them. Feb. 28: Morton, S. 1111, to leave state service bonuses out of income for pensions. Mar. 2: Humphrey, S. 1153, to give readjustment help to those in service Jan. 31, 1955, to July 1, 1963.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 407. Names: Morton, Humphrey.'
+    tags: [name:morton-thruston-b, name:humphrey-hubert-h]
+  - id: cal.1961-02-28.immigration
+    when: Feb. 28–Mar. 2
+    date: '1961-02-28'
+    place: washington
+    thread: immigration
+    c: 'Immigration bills introduced, as CQ lists them. Feb. 28: Gilbert, H.R. 4996, to amend the Immigration and Nationality Act. Mar. 1: Moorehead, H.R. 5097, to let the Attorney General deny nonquota or preference petitions claimed by marriage. Mar. 2: Long (Hawaii) with Gruening, S. 1157, to treat territories once under U.S. jurisdiction by treaty as separate quota areas; Lindsay, H.R. 5159, to encourage foreign visitors and ease nonimmigrant visas.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 407–408. Names: Gilbert, Moorehead, Long (Hawaii), Gruening, Lindsay.'
+    tags: [name:gilbert-jacob-h, name:moorehead-tom-v, name:long-oren-e, name:gruening-ernest, name:lindsay-john-v]
+  - id: cal.1961-02-28.court-2
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: court
+    c: 'Judiciary bills and resolutions introduced, as CQ lists them. Feb. 28: Keating, S. 1086, to allow certain interception of communications in compliance with state law; Hruska with Eastland, S. 1142, to amend seven sections of the Bankruptcy Act; Cohelan, H.R. 4979, to create an eastern federal judicial district in California and two more district judges; Hagen, H.R. 4980; Johnson (Calif.), H.R. 4981; McFall, H.R. 4982; George P. Miller, H.R. 4983; Moss (Calif.), H.R. 4984; Sisk, H.R. 4985, like H.R. 4979; Cramer, H.R. 4986, like H.R. 327 (to amend the obscene-mail law); Fulton, H. Res. 197, to declare the Eastern Orthodox Church a major faith. Mar. 1: Fascell, H.R. 5085, to add a judicial district in Florida; Stafford, H.R. 5101, like H.R. 3684 (to incorporate the Legion of Guardsmen); Granahan, H.R. 5129, like H.R. 2252 (suits against federal employees for driving on duty). Mar. 3: Wiley, S. 1195, to require prison in certain obscenity mailing, import and transport cases.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 409. [[w.cq-weekly-report]], Jan. 27, 1961, 154–155 (H.R. 327). [[w.cq-weekly-report]], Feb. 24, 1961, 335 (H.R. 3684). [[w.cq-weekly-report]], Feb. 3, 1961, 209 (H.R. 2252). Names: Keating, Hruska, Eastland, Cohelan, Hagen, Johnson (Calif.), McFall, George P. Miller, Moss (Calif.), Sisk, Cramer, Fulton, Fascell, Stafford, Granahan, Wiley.'
+    tags: [name:keating-kenneth-b, name:hruska-roman-l, name:eastland-james-o, name:cohelan-jeffery, name:hagen-harlan-f, name:johnson-harold-t, name:mcfall-john-j, name:miller-george-p, name:moss-john-e, name:sisk-bernice-f, name:cramer-william-c, name:fulton-james-g, name:fascell-dante-b, name:stafford-robert-t, name:granahan-kathryn-ohay, name:wiley-alexander]
+  - id: cal.1961-02-28.defense-4
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: defense
+    c: 'Senate armed services, defense and atomic energy bills introduced, as CQ lists them. Feb. 28: Javits with Douglas, S. 1104, to bar retired officers'' sales to and claims before the departments they served; Symington with Long (Mo.), S. 1116, to sell stockpile calcines and matte without the six-month wait; Morse (Ore.), S. 1134, to pay per diem to certain Navy and Marine members on temporary duty since 1958. Mar. 2: Fong with Long (Hawaii), S. 1156, to set a method to fix wages at Pearl Harbor Naval Shipyard; Javits with Keating, S. 1178, to encourage competition in armed services procurement; Keating with Javits, S. 1182, to require more effective allocation of defense contracts to areas of economic dislocation; Magnuson (Wash.), S. 1189, to let the Coast Guard do oceanographic research; Wiley, S.J. Res. 59, to set up a Commission on Manpower Needs for Defense in the Space Age; Anderson (N.M.), S. 1144, to amend the Atomic Energy Act. Mar. 3: Fong with Long (Hawaii), S. 1202, to limit Defense purchases of coffee grown abroad.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 409. Names: Javits, Douglas, Symington, Long (Mo.), Morse (Ore.), Fong, Long (Hawaii), Keating, Magnuson (Wash.), Wiley, Anderson (N.M.).'
+    tags: [name:javits-jacob-k, name:douglas-paul-h, name:symington-william-s, name:long-edward-v, name:morse-wayne, name:fong-hiram-l, name:long-oren-e, name:keating-kenneth-b, name:magnuson-warren-g, name:wiley-alexander, name:anderson-clinton-p]
+  - id: cal.1961-02-28.conservation
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: conservation
+    c: 'Senate resources and public works bills introduced, as CQ lists them. Feb. 28: Javits with Humphrey, Bush, Keating, S. 1110, to count tenant relocation costs as highway construction; Young (N.D.) with Metcalf, Mansfield, Burdick, Case (S.D.), Hickey, Mundt, McGee, S. 1139, to extend the time for a Little Missouri River compact among Montana, the Dakotas and Wyoming. Mar. 2: Fulbright, S. 1155, to set up Fort Smith National Historic Site; Chavez, S. 1159, to raise fiscal 1962 and 1963 authorizations for forest, Indian reservation and public lands roads and allow national forest recreation roads; Jackson with Magnuson (Wash.), S. 1165, to revise and rename Fort Vancouver National Monument; Neuberger, S. 1187, to make the federal air pollution control program more effective; Bennett (Utah), S. 1188, to make Rainbow Bridge National Monument a national park. Mar. 3: Bennett (Utah), S. 1191, to set up Golden Spike National Monument in Utah; Hickey with McGee, S. 1192, to amend the Mineral Leasing Act''s limits on coal land leasing to railroads; Kuchel with Goldwater, Engle, S. 1208, to amend Public Law 86-506 of June 11, 1960.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 410. Names: Javits, Humphrey, Bush, Keating, Young (N.D.), Metcalf, Mansfield, Burdick, Case (S.D.), Hickey, Mundt, McGee, Fulbright, Chavez, Jackson, Magnuson (Wash.), Neuberger, Bennett (Utah), Kuchel, Goldwater, Engle.'
+    tags: [name:javits-jacob-k, name:humphrey-hubert-h, name:bush-prescott-s, name:keating-kenneth-b, name:young-milton-r, name:metcalf-lee-w, name:mansfield-mike, name:burdick-quentin-n, name:case-francis-h, name:hickey-john-j, name:mundt-karl-e, name:mcgee-gale-w, name:fulbright-j-william, name:chavez-dennis, name:jackson-henry-m, name:magnuson-warren-g, name:neuberger-maurine-b, name:bennett-wallace-f, name:kuchel-thomas-h, name:goldwater-barry-m, name:engle-clair]
+  - id: cal.1961-02-28.transportation-6
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: transportation
+    c: 'Transportation bills introduced, as CQ lists them. Feb. 28: Fulbright, S. 1083, to let air freight forwarders carry bonded merchandise; Ashley, H.R. 4974, to have the ICC set standards for maintaining rail cars, track and bridges; Matthews, H.R. 5029, like H.R. 682 (documentation and inspection of vessels). Mar. 1: Herlong, H.R. 5088, like H.R. 682; Macdonald, H.R. 5095, to clarify air freight forwarders'' status as air carriers. Mar. 2: Magnuson (Wash.), S. 1183, to reimburse certain vessel construction costs (by request); Magnuson (Wash.), S. 1184, to conform sections 802 and 510 of the Merchant Marine Act (by request); Magnuson (Wash.), S. 1185, to let certain capital reserve funds pay for research, development and design (by request); Widnall, H.R. 5173, like H.R. 2586 (housing agency aid for urban mass transit). Mar. 3: Bartlett with Cotton, Monroney, Yarborough, Hartke, S. 1197, to amend rate-making where different modes of transport compete.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 411. [[w.cq-weekly-report]], Jan. 27, 1961, 163 (H.R. 682). [[w.cq-weekly-report]], Feb. 3, 1961, 212 (H.R. 2586). Names: Fulbright, Ashley, Matthews, Herlong, Macdonald, Magnuson (Wash.), Widnall, Bartlett, Cotton, Monroney, Yarborough, Hartke.'
+    tags: [name:fulbright-j-william, name:ashley-thomas-l, name:matthews-donald-r, name:herlong-a-sydney-jr, name:macdonald-torbert-h, name:magnuson-warren-g, name:widnall-william-b, name:bartlett-edward-l, name:cotton-norris-h, name:monroney-almer-s, name:yarborough-ralph, name:hartke-rupert-v]
+  - id: cal.1961-02-28.economy-2
+    when: Feb. 28–Mar. 3
+    date: '1961-02-28'
+    place: washington
+    thread: economy
+    c: 'Senate tax bills introduced, as CQ lists them. Feb. 28: Javits, S. 1102, to add an income tax exemption for physically handicapped taxpayers; McCarthy with Humphrey, S. 1133, to withhold the unemployment tax credit from maritime employers in non-conforming states. Mar. 2: Dodd, S. 1143, to add a $1,200 exemption for college students; Blakley, S. 1162, to add $1,200 exemption for college students and $400 for high school students. Mar. 3: Curtis (Neb.) with Hruska, Beall, Bennett (Utah), Bridges, Byrd (Va.), Carlson, Eastland, Ervin, Hickenlooper, Javits, Keating, Metcalf, Miller (Iowa), Randolph, Scott (Pa.), Talmadge, S. 1193, to revise the priority and effect of federal tax liens and levies.'
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 411. Names: Javits, McCarthy, Humphrey, Dodd, Blakley, Curtis (Neb.), Hruska, Beall, Bennett (Utah), Bridges, Byrd (Va.), Carlson, Eastland, Ervin, Hickenlooper, Keating, Metcalf, Miller (Iowa), Randolph, Scott (Pa.), Talmadge.'
+    tags: [name:javits-jacob-k, name:mccarthy-eugene-j, name:humphrey-hubert-h, name:dodd-thomas-j, name:blakley-william-a, name:curtis-carl-t, name:hruska-roman-l, name:beall-james-g, name:bennett-wallace-f, name:bridges-henry-s, name:byrd-harry-f, name:carlson-frank, name:eastland-james-o, name:ervin-sam-j-jr, name:hickenlooper-bourke-b, name:keating-kenneth-b, name:metcalf-lee-w, name:miller-jack-r, name:randolph-jennings, name:scott-hugh-d-jr, name:talmadge-herman-e]
+  - id: cal.1961-02-28.labor-4
+    when: Feb. 28
+    date: '1961-02-28'
+    thread: labor
+    c: Judge F. Dickinson Letts dissolves the three-member board of monitors he created on Jan. 31, 1958, to oversee a Teamsters cleanup, and permits the union to hold a convention to elect officers, ending three years of court action; the rank-and-file group that sued approves.
+    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 412. Letts acted once the monitors were evidently powerless, after the court rulings. The monitors came after Hoffa''s October 1957 election, which the rank-and-file group charged was rigged. The monitorship saw numerous disputes over the board''s powers to order cleanup actions. CQ prints "Jan. 31, 1985" for the consent agreement. See [[cal.1960-07-21.labor]]. Names: Letts.'
+    tags: [name:f-dickinson-letts]
