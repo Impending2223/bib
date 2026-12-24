@@ -84,16 +84,34 @@ entries:
     date: '1963-08-01'
     place: moscow
     thread: soviet-union-leadership
-    c: 'The Presidium on the Moscow film festival, whose jury gave its main prize to Fellini''s *8½*. Khrushchev, to Romanov, chairman of the cinema committee: Soviet members are not to vote on juries;{1} he is unready for his post, and has betrayed the June plenum''s decision. The prize to be disowned; the Secretariat to look into it.{2}'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 734–35 (Protocol 108, item V, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], I, 1143–44 nn.2–3 (the editors: the prize, against the party''s ideological organs; the plenum of June 18–21, 1963; Romanov kept his post); [[w.prezidium-tsk-kpss-1954]], III, 555 (Protocol 108: the heading only). Made public: 2003. Names: Khrushchev.'
+    c: 'The Presidium on the Moscow film festival, whose jury gave its main prize to Fellini''s *8½*. Khrushchev, to Romanov, chairman of the cinema committee: Soviet members are not to vote on juries;{1} he is unready for his post, and has betrayed the June plenum''s decision. The prize to be disowned; the Secretariat to look into it.{2} The festival ran July 7–12.{3}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 734–35, 1143–44 nn.2–3, III, 555, I, 1144 nn.1–2, 4, 1145 n.4, III, 1035 n.2 (I, 734–35: Protocol 108, item V, Malin''s notes; I, 1143–44 nn.2–3: the editors: the prize, against the party''s ideological organs; the plenum of June 18–21, 1963; Romanov kept his post; III, 555: Protocol 108: the heading only). Made public: 2003. Names: Khrushchev, Brezhnev, Kirilenko, Andropov, Ilyichev, Polyakov, Ponomarev, Rudakov, Romanov.'
     src:
-      c: f73ef0de
+      c: f353f101
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 734–35: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1143–44: 1'
         - 'via x.1963-08-01.presidium-protocol-108: 1, 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 734–35: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 555: ?'
-    tags: [name:khrushchev-nikita-s, a:place:moscow]
+        - 'w.prezidium-tsk-kpss-1954 I, 1144 nn.1–2, 4, 1145 n.4: ?'
+        - 'w.prezidium-tsk-kpss-1954 III, 1035 n.2: 3'
+    tags: [name:khrushchev-nikita-s, a:place:moscow, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:romanov, name:ilyichev]
+  - id: cal.1963-08-01.soviet-union-leadership-3
+    when: Aug. 1
+    date: '1963-08-01'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1963-08-01.soviet-union
+    c: 'The jury''s award is not disowned: Khrushchev, having seen the film, finds it without ideas but safe for Soviet viewers, and Romanov keeps his post.{1} He calls Romanov a philistine, not the root the leadership meant to lean on; Brezhnev, Ilyichev and Andropov also speak.{2} Present: Brezhnev, Kirilenko; secretaries Andropov, Ilyichev, Polyakov, Ponomarev, Rudakov; Khrushchev presiding.{3}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1144 nn.1–2, 4, 1145 n.4, 734–35, III, 1035 n.1. Check: III, 1035, lists Titov and Shelepin as present; I, 1144 n.1, does not. See [[cal.1963-08-01.soviet-union]]. Made public: 2003. Names: Khrushchev, Romanov, Brezhnev, Ilyichev, Andropov.'
+    src:
+      c: 3d4b0831
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 1144 nn.1–2, 4, 1145 n.4: 1, 3'
+        - 'w.prezidium-tsk-kpss-1954 I, 734–35: 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 1035 n.1: 1, 2, 3'
+    tags: [name:khrushchev-nikita-s, name:romanov, name:brezhnev-leonid, name:ilyichev, name:andropov-yuriy-vladimirovich, name:kirilenko-andrei-p, name:v-i-polyakov, name:ponomarev-boris-n, name:a-p-rudakov, name:titov, name:shelepin-aleksandr-n, polity:ussr]
+    aliases: [cal.1963-08-01.soviet-union-leadership-2]
   - id: cal.1963-08-01.china-leadership
     when: Aug. 1–2
     date: '1963-08-01'
@@ -149,7 +167,7 @@ entries:
     date: '1963-08-01'
     place: kabul
     thread: afghanistan
-    also: [south-asia, china]
+    also: [china, south-asia]
     follows:
       - cal.1963-08-01.china-leadership-2
       - cal.1963-08-01.china-leadership-3
@@ -390,7 +408,16 @@ entries:
     place: washington
     thread: health
     c: Senate Appropriations reports H.R. 5888, the Labor and Health, Education and Welfare appropriations.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. [[w.cq-weekly-report]], Dec. 6, 1963, 2134 (the report).'
+  - id: cal.1963-08-01.soviet-union-leadership
+    when: Aug. 1
+    date: '1963-08-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [trade]
+    c: The Presidium resolves on buying chemical equipment abroad, on the submission of Khrushchev, Kostandov, Patolichev, Ustinov, Dymshits, Baibakov and Brezhnev.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 1007 n.5. Made public: 2008. Names: Khrushchev, Kostandov, Patolichev, Ustinov, Dymshits, Baibakov, Brezhnev.'
+    tags: [name:khrushchev-nikita-s, name:l-a-kostandov, name:patolichev-nikolai-s, name:ustinov-dmitriy-f, name:dymshits-veniamin-e, name:baibakov-nikolai-k, name:brezhnev-leonid]
   - id: cal.1963-08-02.africa
     when: Aug. 2
     date: '1963-08-02'
@@ -655,11 +682,12 @@ entries:
     thread: soviet-union
     also: [china, testing]
     c: Moscow. The Soviet government's statement attacks the Chinese government's statement of July 31 on the test ban treaty and defends the Soviet stand.
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 630 ("the Soviet government issued a statement on Aug. 3"). See [[cal.1963-07-31.china]].'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 630 ("the Soviet government issued a statement on Aug. 3"); [[w.prezidium-tsk-kpss-1954]], I, 1144 n.6. See [[cal.1963-07-31.china]].'
     src:
       c: 574a89e3
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 630: all'
+        - 'w.prezidium-tsk-kpss-1954 I, 1144 n.6: all'
     tags: [polity:prc, a:place:moscow]
   - id: cal.1963-08-03.china-leadership-2
     when: Aug. 3
@@ -874,8 +902,13 @@ entries:
     place: paris
     thread: testing
     also: [france, britain]
-    c: 'De Gaulle answers Macmillan''s message of July 24: France has no objection to the Moscow agreement and would welcome it as a start on disarmament, but began later and cannot stop testing before it has its own weapons. He doubts a state can secure its weapons'' working without testing them itself, or that France could take others'' help without conditions limiting its freedom to use them.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 355–56. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Macmillan. Check: the place.'
+    c: 'De Gaulle answers Macmillan''s message of July 24: France has no objection to the Moscow agreement and would welcome it as a start on disarmament, but began later and cannot stop testing before it has its own weapons. He doubts a state can secure its weapons'' working without testing them itself, or that France could take others'' help without conditions limiting its freedom to use them.{1} France insists on a defense capability independent of the United States.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 355–56; [[w.hsca-final-report]], 28. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Macmillan. Check: the place.'
+    src:
+      c: 36eac519
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 355–56: 1'
+        - 'w.hsca-final-report 28: 2'
     tags: [name:de-gaulle-charles, name:macmillan-harold]
   - id: cal.1963-08-04.testing-3
     when: Aug. 4
@@ -891,10 +924,10 @@ entries:
     date: '1963-08-05'
     place: moscow
     thread: testing
-    c: 'Treaty, [14 U.S.T. 1313](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-2/lltreaties-14-2.pdf#page=57), [480 U.N.T.S. 43](https://treaties.un.org/doc/Publication/UNTS/Volume%20480/volume-480-I-6964-English.pdf), signed in Moscow by Rusk, Gromyko, and Home: no tests in the atmosphere, in outer space, or under water.{1} U Thant and a Senate delegation present.{2} France would not adhere to the treaty.{3}'
-    n: '[FRUS 1964–68, XI, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v11/d3) (editorial note: signed in Moscow Aug. 10, 1963). Treaty (K–J Cong. II.J.2). [FRUS 1961–63, V, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v05/d344); [FRUS 1961–63, VII, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v07/d359). [[w.humphrey-education-of-a-public-1976]], 253 (the Senate delegation: Fulbright, Sparkman, Saltonstall, Aiken, Humphrey; Stevenson); [[w.solberg-hubert-humphrey]], 218 (the delegation to Moscow made bipartisan at Humphrey''s suggestion); [[w.rusk-as-i-saw-it-1990]], 257 (the signing); [[w.dobrynin-in-confidence]], 108 (signed at Moscow; Rusk present); [[w.sorensen-kennedy]], 737 & n.2 (a bipartisan group of Senators with Rusk; Dirksen and Hickenlooper refused to go; Stevenson excluded); [[w.reeves-president-kennedy]], 552 (Rusk leading the delegation, with senators of both parties and Stevenson; U Thant not named); [[w.friedman-shadow-cold-war]], 103 (signed Aug. 5, 1963, as the split erupts in public; a centerpiece of Chinese propaganda for years); [[w.gaulle-discours-et-messages-vol]], xx, 113 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 425. Check: the volume''s chronology dates the signing Aug. 4. Check: FRUS 1964–68, XI, doc. 3, gives Aug. 10 for the signature. See [[cal.1963-06-10.testing]]. Names: Rusk, Gromyko, Douglas-Home, U Thant.'
+    c: 'Treaty, [14 U.S.T. 1313](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-2/lltreaties-14-2.pdf#page=57), [480 U.N.T.S. 43](https://treaties.un.org/doc/Publication/UNTS/Volume%20480/volume-480-I-6964-English.pdf), signed in Moscow by Rusk, Gromyko, and Home: no tests in the atmosphere, in outer space, or under water.{1} U Thant and a Senate delegation present.{2} France would not adhere to the treaty.{3} China too refuses to sign. Underground tests are left out, the Soviets resisting on-site inspection; the administration had hoped for a more comprehensive agreement.{4}'
+    n: '[FRUS 1964–68, XI, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v11/d3) (editorial note: signed in Moscow Aug. 10, 1963). Treaty (K–J Cong. II.J.2). [FRUS 1961–63, V, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v05/d344); [FRUS 1961–63, VII, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v07/d359). [[w.humphrey-education-of-a-public-1976]], 253 (the Senate delegation: Fulbright, Sparkman, Saltonstall, Aiken, Humphrey; Stevenson); [[w.solberg-hubert-humphrey]], 218 (the delegation to Moscow made bipartisan at Humphrey''s suggestion); [[w.rusk-as-i-saw-it-1990]], 257 (the signing); [[w.dobrynin-in-confidence]], 108 (signed at Moscow; Rusk present); [[w.sorensen-kennedy]], 737 & n.2 (a bipartisan group of Senators with Rusk; Dirksen and Hickenlooper refused to go; Stevenson excluded); [[w.reeves-president-kennedy]], 552 (Rusk leading the delegation, with senators of both parties and Stevenson; U Thant not named); [[w.friedman-shadow-cold-war]], 103 (signed Aug. 5, 1963, as the split erupts in public; a centerpiece of Chinese propaganda for years); [[w.gaulle-discours-et-messages-vol]], xx, 113 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 425; [[w.hsca-final-report]], 29; [[w.hsca-final-report]], 99; [[w.prezidium-tsk-kpss-1954]], III, 979 n.17, I, 1150 n.26, 1133 n.2, 1134 n.4, 1144 nn.2, 4, III, 1025 n.7, 1034 n.3 (III, 979 n.17: the test ban treaty signed in Moscow). Check: the volume''s chronology dates the signing Aug. 4. Check: FRUS 1964–68, XI, doc. 3, gives Aug. 10 for the signature. See [[cal.1963-06-10.testing]]. Names: Rusk, Gromyko, Douglas-Home, U Thant.'
     src:
-      c: e2f833e1
+      c: bec25b32
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d344: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d359: 1, 2'
@@ -911,6 +944,12 @@ entries:
         - 'w.gaulle-discours-et-messages-vol xx, 113 n.1: 1, 2'
         - 'w.gaulle-discours-et-messages-vol xx: 3'
         - 'w.gaulle-lettres-notes-et-carnets-1986 425: 1, 2, 3'
+        - 'w.hsca-final-report 29: 4'
+        - 'w.hsca-final-report 99: 1, 2, 3, 4'
+        - 'w.prezidium-tsk-kpss-1954 III, 979 n.17: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1150 n.26: 1, 2, 3'
+        - 'w.prezidium-tsk-kpss-1954 I, 1133 n.2, 1134 n.4, 1144 nn.2, 4: 1, 2, 3'
+        - 'w.prezidium-tsk-kpss-1954 III, 1025 n.7, 1034 n.3: 1, 2, 3'
     tags: [name:rusk-dean, name:gromyko-andrei, name:u-thant, name:douglas-home-alec, a:place:moscow]
     time_range:
       - 1963-08-05T06:00Z
@@ -1049,14 +1088,14 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: S. 1163, amending area redevelopment, is reported to the House.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-08-05.school-aid
     when: Aug. 5
     date: '1963-08-05'
     place: washington
     thread: school-aid
     c: House Education and Labor reports the companion library bill, H.R. 4879; it awaits Rules.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1902. H. Rept. 635.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1902. H. Rept. 635. [[w.cq-weekly-report]], Nov. 29, 1963, 2067 (H.R. 4879 in Rules), 2103.'
   - id: cal.1963-08-05.health
     when: Aug. 5
     date: '1963-08-05'
@@ -1079,13 +1118,59 @@ entries:
     also: [cities-and-housing]
     c: House passes H.R. 6481, Guam urban renewal and housing.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-05-23.states-and-cities]].'
+  - id: cal.1963-08-05.assassination
+    when: Aug. 5
+    date: '1963-08-05'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    c: Oswald calls on Carlos Bringuier, New Orleans delegate of the DRE, by Bringuier's testimony its only registered member there, and says he wishes to join, offering money and help in training guerrillas.{2} Bringuier, fearing infiltration by Castro sympathizers or the FBI, sends him to DRE headquarters in Miami. Bringuier's friends Celso Hernandez and Miguel Cruz are also active against Castro.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.hsca-final-report]], 141; [[w.hsca-final-report]], 180 (the offer of money and help in training). To check: Bringuier''s testimony, Apr. 7, 1964, *Hearings*, X, 34–37 (cited by [[w.hsca-final-report]], 141). Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at p. 728, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bringuier, Hernandez, Cruz, Castro.'
+    src:
+      c: 2540e328
+      rows:
+        - 'w.hsca-final-report 141: 2, 3'
+        - 'w.hsca-final-report 180: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'HSCA (1979): the committee finds no relationship between Oswald and Bringuier or the DRE beyond the street confrontation, and tends to agree that Oswald was trying to infiltrate the anti-Castro ranks ([[w.hsca-final-report]], 145).'
+    tags: [name:oswald-lee-harvey, name:carlos-bringuier, name:celso-hernandez, name:miguel-cruz, name:castro-fidel, state:la, city:new-orleans, ok:fields-place]
+  - id: cal.1963-08-05.assassination-2
+    when: Aug. 5
+    date: '1963-08-05'
+    thread: assassination
+    also: [crime-and-hijacking]
+    c: Banister testifies at a Federal Aviation Administration grievance hearing.
+    n: '[[w.hsca-final-report]], 143 (cited for Ferrie''s frequenting 544 Camp Street that summer through his work with Banister). To check: testimony of Guy Banister, Aug. 5, 1963, FAA grievance hearing, p. 840, JFK Document 014904 (cited by [[w.hsca-final-report]], 143 n.206). Made public: [[w.hsca-final-report]] (1979). Names: Banister, Ferrie.'
+    tags: [name:guy-banister, name:ferrie-david-w]
+  - id: cal.1963-08-05.school-aid-3
+    when: Aug. 5
+    date: '1963-08-05'
+    place: washington
+    thread: school-aid
+    c: Stafford introduces H.J. Res. 626, consenting to an interstate school district of Hanover, N.H., and Norwich, Vt.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Names: Stafford.'
+    tags: [name:stafford-robert-t]
   - id: cal.1963-08-06.school-aid
     when: Aug. 6
     date: '1963-08-06'
     place: washington
     thread: school-aid
-    c: House passes the vocational education bill, [378–21](https://voteview.com/rollcall/RH0880055).
-    n: 'The House sat from noon to 7:16 p.m.: [Daily Digest, D378](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=376). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-2-2.pdf) (1963). [[w.cq-weekly-report]], Nov. 1, 1963, 1871 (the passage). Check: CQ Weekly Report gives the vote as 377–21. See [[cal.1963-01-29.school-aid]]. Check: the page.'
+    c: House passes the vocational education bill, [378–21](https://voteview.com/rollcall/RH0880055).{1} Before passage, Bell's motion to bar aid to racially discriminatory programs fails, 181–217 (Democrats 25–211, Republicans 156–6).{2}
+    n: 'The House sat from noon to 7:16 p.m.: [Daily Digest, D378](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=376). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-2-2.pdf) (1963). [[w.cq-weekly-report]], Nov. 1, 1963, 1871 (the passage). [[w.cq-weekly-report]], Dec. 20, 1963, 2207, 2219. Check: CQ Weekly Report gives the vote as 377–21. Check: CQ''s Dec. 20 chart gives the rider vote as Republicans 157–6 and Democrats 24–211, its text 156–6 and 25–211. See [[cal.1963-01-29.school-aid]]. Check: the page. Names: Bell.'
+    src:
+      c: abfcaff6
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=376: 1'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-2-2.pdf: 1'
+        - 'w.cq-weekly-report Nov. 1, 1963, 1871: ?'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2207, 2219: 1, 2'
+        - 'https://voteview.com/rollcall/RH0880055: 1'
+    tags: [name:bell-alphonzo]
     time_range:
       - 1963-08-06T16:00Z
       - 1963-08-06T23:16Z
@@ -1295,7 +1380,7 @@ entries:
     place: washington
     thread: court
     c: Senate passes S. 1057, counsel for indigent federal defendants.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1882.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1882. [[w.cq-weekly-report]], Dec. 13, 1963, 2162.'
   - id: cal.1963-08-06.desegregation-schools
     when: Aug. 6
     date: '1963-08-06'
@@ -1320,6 +1405,17 @@ entries:
     c: Reilly, deputy assistant secretary for security, denies under oath any knowledge of tampering with Otepka's telephone.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1998. Names: Reilly, Otepka.'
     tags: [name:reilly-john-r, name:otepka-otto-f]
+  - id: cal.1963-08-06.assassination
+    when: Aug. 6
+    date: '1963-08-06'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    follows:
+      - cal.1963-08-05.assassination
+    c: Oswald returns to Bringuier's store and leaves a Marine training manual with Rolando Pelaez, Bringuier's brother-in-law.
+    n: '[[w.hsca-final-report]], 141. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at p. 728, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bringuier, Pelaez.'
+    tags: [name:oswald-lee-harvey, name:carlos-bringuier, name:rolando-pelaez, state:la, city:new-orleans]
   - id: cal.1963-08-07.opinion
     when: Aug. 7
     date: '1963-08-07'
@@ -1627,8 +1723,14 @@ entries:
     date: '1963-08-07'
     place: washington
     thread: health
-    c: Senate passes H.R. 5888, the Labor and Health, Education and Welfare appropriations, amended.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+    c: Senate passes H.R. 5888, the Labor and Health, Education and Welfare appropriations, amended.{1} The Senate asks a conference.{2} It tables, 44–37 (Democrats 43–13, Republicans 1–24), an amendment barring Federal construction funds for segregated hospital facilities.{3}
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. [[w.cq-weekly-report]], Dec. 6, 1963, 2132, 2134. [[w.cq-weekly-report]], Dec. 20, 1963, 2219.'
+    src:
+      c: b9d9e235
+      rows:
+        - 'w.cq-weekly-report Nov. 8, 1963, 1925: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2132, 2134: 2'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2219: 3'
   - id: cal.1963-08-07.congress
     when: Aug. 7
     date: '1963-08-07'
@@ -1636,6 +1738,14 @@ entries:
     thread: congress
     c: Senate passes S. 1994, the stockpiled feathers and down.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-08-07.school-aid
+    when: Aug. 7
+    date: '1963-08-07'
+    place: washington
+    thread: school-aid
+    c: 'Gleason, Veterans Administrator, endorses H.R. 221 by letter: no precedent, and the VA had opposed such bills, holding the 1956 act to children of the dead, but a totally disabled veteran may have the same trouble paying for college as his widow would.'
+    n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2163. Names: Gleason.'
+    tags: [name:gleason-john-s-jr]
   - id: cal.1963-08-08.testing
     when: Aug. 8
     date: '1963-08-08'
@@ -1845,7 +1955,7 @@ entries:
     place: washington
     thread: foreign-aid
     c: The foreign aid authorization bill, H.R. 7885, is reported to the House.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-08-08.philippines
     when: Aug. 8
     date: '1963-08-08'
@@ -1966,6 +2076,14 @@ entries:
     c: Harrison Williams introduces S. 2032, a study of programs of financial aid to victims of floods, the same as a bill the Senate passed in 1962 and the House did not take up.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1977. Names: Harrison A. Williams.'
     tags: [name:williams-harrison-a-jr]
+  - id: cal.1963-08-08.latin-america-bolivia
+    when: Aug. 8
+    date: '1963-08-08'
+    place: washington
+    thread: latin-america-bolivia
+    c: The Special Group approves a covert subsidy to the Bolivian government for actions against an emergency and, once things normalize, to let Paz consolidate his control; its amount withheld.
+    n: '[FRUS 1964–68, XXXI, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v31/d148) (para. 1). Made public: FRUS 1964–68, XXXI (2004). Names: Paz.'
+    tags: [name:paz-estenssoro-victor]
   - id: cal.1963-08-09.opinion
     when: Aug. 9
     date: '1963-08-09'
@@ -2258,6 +2376,22 @@ entries:
     c: De Gaulle thanks Paul VI for the apostolic blessing and prayers for him and France sent after the Pope's enthronement.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 359. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Paul VI. Check: the place.'
     tags: [name:de-gaulle-charles, name:paul-vi]
+  - id: cal.1963-08-09.assassination
+    when: Aug. 9
+    date: '1963-08-09'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    c: Canal Street, New Orleans. Oswald carries a pro-Castro sign and hands out literature; Bringuier, with his own anti-Castro sign, Hernandez and Cruz demonstrates against him, shouting that he is a traitor and a Communist, in a city whose Cubans are mostly anti-Castro. A scuffle; police arrest all, and Oswald spends the night in jail. Frank Bartes, delegate of the Cuban Revolutionary Council, is there too.{1} A man connected to Charles Murret, an associate of two of Marcello's syndicate deputies, Nofio Pecora one, arranges his bail.{2}
+    n: '[[w.hsca-final-report]], 141; [[w.hsca-final-report]], 170; [[w.hsca-final-report]], 53; [[w.hsca-final-report]], 98. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bringuier, Hernandez, Cruz, Bartes, Murret, Marcello, Pecora.'
+    src:
+      c: 8a69b665
+      rows:
+        - 'w.hsca-final-report 141: 1'
+        - 'w.hsca-final-report 170: 2'
+        - 'w.hsca-final-report 53: 1, 2'
+        - 'w.hsca-final-report 98: 1, 2'
+    tags: [name:oswald-lee-harvey, name:carlos-bringuier, name:celso-hernandez, name:miguel-cruz, name:frank-bartes, state:la, city:new-orleans, ok:fields-time, ok:fields-place, name:charles-murret, name:carlos-marcello, name:nofio-pecora]
   - id: cal.1963-08-10.republican-party
     when: Aug. 10
     date: '1963-08-10'
@@ -2432,6 +2566,43 @@ entries:
     c: 'The *Renmin ribao* prints an "Observer" 觀察員 article against the treaty: it raises the slogans against nuclear hegemony, nuclear monopoly and nuclear blackmail, and calls the treaty harmful and no use, a drug to dull the peoples'' will to fight, for the benefit of imperialism.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 357. See [[cal.1963-08-02.china-nuclear-diplomacy]].'
     tags: [polity:prc]
+  - id: cal.1963-08-10.soviet-union-culture
+    when: Aug. 10
+    date: '1963-08-10'
+    place: moscow
+    thread: soviet-union-culture
+    c: The State Committee for the Press was formed, ending the reorganization of the guidance of ideological work; the Culture Ministry was kept, and the committee for cultural relations with foreign countries later abolished.
+    n: The editors' note. [[w.prezidium-tsk-kpss-1954]], III, 1026 n.10.
+    tags: [polity:ussr]
+  - id: cal.1963-08-10.assassination
+    when: Aug. 10
+    date: '1963-08-10'
+    place: new-orleans
+    thread: assassination
+    c: Agent John L. Quigley interviews Oswald in a New Orleans jail, at Oswald's request, and then checks the office indices, finding him the subject of a security investigation assigned to Special Agent Milton Kaack and no sign that he was an informant. William S. Walter, an FBI security clerk, says that he ran the file check and found both a security file and an informant file on Oswald; after the assassination, he says, he finds in the chief's locked cabinet a file on Oswald bearing deBrueys' name.
+    n: '[[w.hsca-final-report]], 191. Made public: the Warren Commission''s hearings and exhibits, 1964. To check: XVII Warren Hearings, 758–62; interview of Quigley, Mar. 12, 1978, JFK Document 009914; deposition of Walter (cited by [[w.hsca-final-report]], 191 n.45–48; 192). See [[cal.1963-08-09.assassination]]. Names: Quigley, Oswald, Kaack, Walter.'
+    gloss:
+      title: Commentary
+      text:
+        - 'HSCA (1979): Kaack and Quigley say he was never an informant; nothing independent bears out Walter''s informant file ([[w.hsca-final-report]], 191).'
+    tags: [name:john-l-quigley, name:oswald-lee-harvey, name:milton-kaack, name:william-s-walter]
+  - id: cal.1963-08-10.alabama
+    when: Aug. 10
+    date: '1963-08-10'
+    thread: alabama
+    also: [court, civil-rights-organizations]
+    c: 'To a White Citizens'' Council rally in north Louisiana Wallace: "I''ve had enough of Kennedy", who encourages sit-ins and assaults on officers; he and "little Bobby" deny Communists run integration; the Court''s rulings chiefly benefit criminals, communists, atheists and the NAACP, and now it rules "against God."'
+    n: '[[w.carter-politics-of-rage-1995]], 161–62. Check: the place of each passage; the note dates the Louisiana speech Aug. 10, and Carter calls the Schempp ruling a May decision (it was of June 17). To check: Speech to the Citizens'' Council of Louisiana, Aug. 10, 1963 (cited by [[w.carter-politics-of-rage-1995]], 162 n.13). Names: Wallace, Kennedy, Robert Kennedy.'
+    tags: [name:wallace-george-c, name:kennedy-john-f, name:kennedy-robert-f]
+  - id: cal.1963-08-12.maryland
+    when: Aug. 10–12
+    date: '1963-08-10'
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    c: Baltimore County. CORE takes up the county's private swimming pools that admit whites on an "annual member" fee; seven pickets are arrested at four pools on the weekend. Rudolph T. Jones, county CORE chairman, warns others will be back by midweek without progress.
+    n: '[[w.witcover-white-knight]], 83. Names: Jones. Check: the days; "the weekend of August 12".'
+    tags: [name:rudolph-t-jones, state:md]
   - id: cal.1963-08-11.opinion
     when: Aug. 11
     date: '1963-08-11'
@@ -2886,11 +3057,12 @@ entries:
     place: washington
     thread: economy
     c: House Banking reports H.R. 7405, on the World Bank's capital.{1} No U.S. funds are involved; the Bretton Woods Agreements Act requires Congress to authorize the vote.{2}
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1900, 1901. H. Rept. 651. '
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1900, 1901. H. Rept. 651. [[w.cq-weekly-report]], Dec. 6, 1963, 2143 (the report).'
     src:
       c: c477347b
       rows:
         - 'w.cq-weekly-report Nov. 8, 1963, 1900, 1901: 1, 2'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2143: ?'
   - id: cal.1963-08-12.congress
     when: Aug. 12
     date: '1963-08-12'
@@ -2912,6 +3084,17 @@ entries:
     c: 'Fetterly to Cotter: the questionnaire''s letterheads and envelopes come from the Commission; it claims a nationwide survey, sent by Will Erwin of its Indiana advisory committee.'
     n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 573. Exhibit F-3. Names: Fetterly, Cotter, Erwin.'
     tags: [name:louis-f-fetterly, name:cornelius-p-cotter, name:william-w-erwin]
+  - id: cal.1963-08-12.assassination
+    when: Aug. 12
+    date: '1963-08-12'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    follows:
+      - cal.1963-08-09.assassination
+    c: Oswald pleads guilty to disturbing the peace and is fined $10; the anti-Castro Cubans are not charged. Bartes appears in court with Bringuier; by Bartes's account the reporters surround Oswald for a statement after the hearing, and Bartes argues with them and Oswald that the Cubans get no chance to give their views.
+    n: '[[w.hsca-final-report]], 141. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bartes, Bringuier.'
+    tags: [name:oswald-lee-harvey, name:frank-bartes, name:carlos-bringuier, state:la, city:new-orleans, ok:fields-place]
   - id: cal.1963-08-13.king
     when: Aug. 13
     date: '1963-08-13'
@@ -3194,7 +3377,7 @@ entries:
     when: Aug. 13
     date: '1963-08-13'
     thread: egypt
-    also: [oil, middle-east]
+    also: [middle-east, oil]
     c: Aziz Sidky, the U.A.R. Minister of Industry, is reported in *Al Ahram* as confirming that the Government's nationalization of mines and cancellation of private mining licences do not include oil prospecting and exploitation.
     n: '[[w.keesings-contemporary-archives]], 19681 (item C; Cairo, *Al Ahram*, Aug. 13). Names: Sidky. Check: whether Aug. 13 is the day of the statement or of the report.'
     tags: [name:aziz-sidky]
@@ -3284,6 +3467,13 @@ entries:
     c: 'Khrushchev there: what was once handed out, rationed in fact if not by card, is now bought; perhaps, as capitalist countries do, add a mark-up on new cloth, clothes and shoes until they are made in mass, so that the fashionable pay, and open shops for marked-down goods, as before the revolution. The commission should study and propose what needs the Central Committee or government.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 731–32 (VIII, doc. 18; RGANI, f. 52, op. 1, d. 360, ll. 138–43). Made public: 2009. Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1963-08-13.soviet-union-culture
+    when: Aug. 13
+    date: '1963-08-13'
+    thread: soviet-union-culture
+    c: '*Literaturnaya gazeta* reprints in full Ehrenburg''s speech to the international conference on the modern novel in Leningrad, which held a number of unorthodox views.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1150–51 n.2 (the editors'' note, after Eggeling). Names: Ehrenburg.'
+    tags: [name:ehrenburg, polity:ussr, ok:fields-place]
   - id: cal.1963-08-14.opinion-5
     when: Aug. 14
     date: '1963-08-14'
@@ -3297,10 +3487,10 @@ entries:
     date: '1963-08-14'
     place: washington
     thread: school-aid
-    c: 'House passes the college facilities bill, grants and loans of $1.195 billion over three years, [287–113](https://voteview.com/rollcall/RH0880060).{1} Frelinghuysen on Kennedy''s loans: "his advisers failed to read the testimony of experts before our committee."{2} A motion to limit the benefits to public institutions fails, 136–62.{3}'
-    n: 'The House sat from noon to 7:10 p.m.: [Daily Digest, D393](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=391). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-8-2.pdf) (1963). Frelinghuysen, [109 Cong. Rec. 14,957](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-8-2.pdf#page=18) (1963) (Aug. 14, 1963). [[w.sundquist-politics-and-policy]], 208; [[w.graham-uncertain-triumph]], 47, 49 (287 to 113: Democrats 180–57, Republicans 107–56, Northern Democrats 140–3, Southern Democrats 40–54; Anderson''s court test lost by voice, 49); [[w.cq-weekly-report]], Nov. 1, 1963, 1871 (the passage). [[w.cq-weekly-report]], Nov. 1, 1963, 1870 (House passage). See [[cal.1963-01-29.school-aid]]. Names: Frelinghuysen. Check: the page.'
+    c: 'House passes the college facilities bill, grants and loans of $1.195 billion over three years, [287–113](https://voteview.com/rollcall/RH0880060).{1} Frelinghuysen on Kennedy''s loans: "his advisers failed to read the testimony of experts before our committee."{2} A motion to limit the benefits to public institutions fails, 136–62.{3} Split: Democrats 180–57, Republicans 107–56.{4}'
+    n: 'The House sat from noon to 7:10 p.m.: [Daily Digest, D393](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=391). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-8-2.pdf) (1963). Frelinghuysen, [109 Cong. Rec. 14,957](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-8-2.pdf#page=18) (1963) (Aug. 14, 1963). [[w.sundquist-politics-and-policy]], 208; [[w.graham-uncertain-triumph]], 47, 49 (287 to 113: Democrats 180–57, Republicans 107–56, Northern Democrats 140–3, Southern Democrats 40–54; Anderson''s court test lost by voice, 49); [[w.cq-weekly-report]], Nov. 1, 1963, 1871 (the passage). [[w.cq-weekly-report]], Nov. 1, 1963, ii (House passage). [[w.cq-weekly-report]], Dec. 20, 1963, 2219. See [[cal.1963-01-29.school-aid]]. Names: Frelinghuysen. Check: the page.'
     src:
-      c: f19b5d23
+      c: 5dcc91bc
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-8-2.pdf: 1'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-8-2.pdf#page=18: 2'
@@ -3309,7 +3499,8 @@ entries:
         - 'https://voteview.com/rollcall/RH0880060: 1'
         - 'w.graham-uncertain-triumph 47, 49: 1'
         - 'w.cq-weekly-report Nov. 1, 1963, 1871: ?'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1870: ?'
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2219: 4'
     tags: [name:frelinghuysen-peter-h-jr]
     time_range:
       - 1963-08-14T16:00Z
@@ -3387,7 +3578,7 @@ entries:
     date: '1963-08-14'
     place: peking
     thread: afghanistan
-    also: [south-asia, china]
+    also: [china, south-asia]
     c: The China–Afghanistan Friendship Association is founded at Peking.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (Aug. 14, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (2001; marking not seen).'
     src:
@@ -3558,8 +3749,13 @@ entries:
     date: '1963-08-14'
     place: washington
     thread: program
-    c: Senate passes S. 1321, for a National Service Corps.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    c: Senate passes S. 1321, for a National Service Corps.{1} Passed 47–44 (Democrats 44–16, Republicans 3–28); the House put off action indefinitely.{2}
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii. [[w.cq-weekly-report]], Dec. 20, 1963, 2219.'
+    src:
+      c: a2a36d56
+      rows:
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: 1'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2219: 2'
   - id: cal.1963-08-14.latin-america
     when: Aug. 14
     date: '1963-08-14'
@@ -3589,6 +3785,24 @@ entries:
     also: [health]
     c: A spokesman of Americans for Democratic Action tells Congressional Quarterly it will make an all-out effort for medicare by literature to members, legislative conferences and letters to Congressmen. Americans for Democratic Action has 50,000 members.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1997.'
+  - id: cal.1963-08-14.maryland
+    when: Aug. 14
+    date: '1963-08-14'
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-08.maryland-5
+    c: 'Jones of CORE: by Friday progress, or mass demonstrations that weekend. Agnew: the threat rejects the agreement; he withdraws from the pools controversy until cooler heads prevail. No pool agreement is ever reached.'
+    n: '[[w.witcover-white-knight]], 86–87. Names: Jones, Agnew.'
+    tags: [name:rudolph-t-jones, name:agnew-spiro-t, state:md]
+  - id: cal.1963-08-14.school-aid-2
+    when: Aug. 14
+    date: '1963-08-14'
+    place: washington
+    thread: school-aid
+    c: House Judiciary reports H.J. Res. 626, the Hanover–Norwich interstate school district.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143.'
   - id: cal.1963-08-15.testing
     when: Aug. 15
     date: '1963-08-15'
@@ -3897,8 +4111,14 @@ entries:
     date: '1963-08-15'
     place: washington
     thread: jobs-and-wages-farm-workers
-    c: 'Senate passes S 1703, a one-year extension of PL 78, with a Labor Department amendment: a farmer who wants braceros must first offer domestic workers transportation, housing, work-period guarantees and occupational insurance like those the Mexicans have. Adopted, 44–43; opposed by bracero users.'
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1893. See [[cal.1963-10-31.jobs-and-wages-farm-workers]].'
+    c: 'Senate passes S 1703, a one-year extension of PL 78, with a Labor Department amendment: a farmer who wants braceros must first offer domestic workers transportation, housing, work-period guarantees and occupational insurance like those the Mexicans have. Adopted, 44–43; opposed by bracero users.{1} McCarthy sponsors it; the vote is Republicans 8-22, Northern Democrats 33-5, Southern 3-16.{2} Growers already had to offer domestic workers the wages, hours and physical working conditions guaranteed to braceros.{3}'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1893. [[w.cq-weekly-report]], Dec. 6, 1963, 2115. See [[cal.1963-10-31.jobs-and-wages-farm-workers]]. Names: McCarthy.'
+    src:
+      c: 6a25c296
+      rows:
+        - 'w.cq-weekly-report Nov. 8, 1963, 1893: 1'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2115: 2, 3'
+    tags: [name:mccarthy-eugene-j]
   - id: cal.1963-08-15.civil-rights-bill
     when: Aug. 15
     date: '1963-08-15'
@@ -4122,6 +4342,36 @@ entries:
     c: 'The FAA''s supersonic program as it proposes it and Kennedy endorses it: the government puts up three quarters of development costs, expected to reach $1 billion, to be recouped from purchasers if the plane sells; it sets the aircraft''s general characteristics, picks the makers by design competition and oversees the work, with decision points at which it could pull out.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1907. Names: Kennedy. See [[cal.1963-06-14.transportation]].'
     tags: [name:kennedy-john-f]
+  - id: cal.1963-08-16.soviet-union-culture
+    when: Aug. 16
+    date: '1963-08-16'
+    place: moscow
+    thread: soviet-union-culture
+    c: Lesyuchevsky, chairman of the Soviet Writer publishing house, wrote Ehrenburg that it still meant to issue books 3–4 of his memoirs, but corrected to meet the party's criticism of what Novy Mir had printed, and asked for the revised proofs.
+    n: 'Letter attached to Ehrenburg''s. [[w.prezidium-tsk-kpss-1954]], III, 593–94 (doc. 300.1.2). Made public: 2008. Names: Lesyuchevsky, Ehrenburg.'
+    tags: [name:n-v-lesyuchevsky, name:ehrenburg, polity:ussr]
+  - id: cal.1963-08-16.assassination
+    when: Aug. 16
+    date: '1963-08-16'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    c: Oswald is again seen handing out pro-Castro literature. Carlos Quiroga, a friend of Bringuier's, brings Bringuier a leaflet and offers to visit Oswald, feigning interest, to learn his motives; in about an hour he learns Oswald has a Russian wife and speaks Russian, is given an application for Oswald's chapter, and finds him not intent on enlisting members.{1} Oswald is photographed with two associates handing out pro-Castro pamphlets; the Warren Commission identifies one and cannot identify the other.{2}
+    n: '[[w.hsca-final-report]], 141; [[w.hsca-final-report]], 98. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 39–42, 729, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Quiroga, Bringuier. Check: the day of the visit.'
+    src:
+      c: 71cb9952
+      rows:
+        - 'w.hsca-final-report 141: 1'
+        - 'w.hsca-final-report 98: 2'
+    tags: [name:oswald-lee-harvey, name:carlos-quiroga, name:carlos-bringuier, state:la, city:new-orleans, ok:fields-place]
+  - id: cal.1963-08-16.congress
+    when: Aug. 16
+    date: '1963-08-16'
+    place: washington
+    thread: congress
+    c: 'House Post Office and Civil Service prints the report of Clarence Randall''s Advisory Panel on Federal Salary Systems: executive pay should be fixed well above career levels, and comparability at the lower grades alone has worsened the compression at the top.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2035–36. See [[cal.1963-04-29.congress]]. Names: Randall.'
+    tags: [name:randall-clarence-b]
   - id: cal.1963-08-17.elections-1964
     when: Aug. 17
     date: '1963-08-17'
@@ -4249,6 +4499,15 @@ entries:
     c: 'De Gaulle to Pompidou, Pisani and Giscard d''Estaing: part of the southern wine is unmarketable and will not keep; the trade should, and the government must, make it disappear, not buy bad wine dear and distil it into unsaleable alcohol under threat of disorder; a surplus of at least 30 million hectolitres for 1963-64 means distilling 2 million restores nothing.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 361. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Pisani, Giscard d''Estaing. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:edgard-pisani, name:giscard-destaing-valery]
+  - id: cal.1963-08-17.assassination
+    when: Aug. 17
+    date: '1963-08-17'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    c: William Stuckey, a reporter for WDSU radio who has followed the Fair Play for Cuba Committee, interviews Oswald and proposes a television debate between him and Bringuier on Aug. 21. Oswald's campaign gets newspaper, television and radio coverage.
+    n: '[[w.hsca-final-report]], 141–42; [[w.hsca-final-report]], 53. See [[cal.1963-11-22.assassination]]. Names: Stuckey, Oswald, Bringuier.'
+    tags: [name:william-stuckey, name:oswald-lee-harvey, name:carlos-bringuier, state:la, city:new-orleans, ok:fields-place]
   - id: cal.1963-08-17.civil-rights-bill
     when: Aug. 17
     date: '1963-08-17'
@@ -4282,7 +4541,7 @@ entries:
     thread: opinion
     also: [elections-1964-polls]
     c: 'Gallup, July 18–23, the South: Goldwater 54, Kennedy 38; Romney 47, Kennedy 40; Kennedy 44, Rockefeller 39. Undecided, others 8, 13, 17.'
-    n: '[[w.gallup-poll]], III, 1833–34. Names: Goldwater, Romney, Nelson Rockefeller.'
+    n: '[[w.gallup-poll]], III, 1833–34; [[w.cq-weekly-report]], Dec. 20, 1963, 2216. Names: Goldwater, Romney, Nelson Rockefeller.'
     tags: [name:kennedy-john-f, name:goldwater-barry-m, name:romney-george-w, name:rockefeller-nelson]
   - id: cal.1963-08-18.vietnam-saigon
     when: Aug. 18
@@ -4389,6 +4648,14 @@ entries:
     c: Krone notes in his diary on the test ban.
     n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 180–81, the notes of Aug. 18 and 27, cited with those of July 31, Aug. 5 and 6 for his call to "activate" relations with France). To check: *Aufzeichnungen*, 180–81. Names: Krone. Check: what this day''s note says.'
     tags: [polity:de, name:krone-heinrich]
+  - id: cal.1963-08-18.soviet-union-culture
+    when: Aug. 18
+    date: '1963-08-18'
+    place: moscow
+    thread: soviet-union-culture
+    c: Ehrenburg wrote Khrushchev that those who run literature seemed not to know what Khrushchev had said at their talk, when he agreed that rewriting the memoirs Novy Mir had printed would make a bad impression at home and abroad; after the publisher's letter he was still without a way out. The Central Committee registered it Oct. 21.
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 593 (doc. 300.1.1). Made public: 2008. See [[cal.1963-10-21.soviet-union-leadership]]. Names: Ehrenburg, Khrushchev. Check: the place.'
+    tags: [name:ehrenburg, name:khrushchev-nikita-s, polity:ussr]
   - id: cal.1963-08-19.middle-east-dimona
     when: Aug. 19
     date: '1963-08-19'
@@ -4504,15 +4771,15 @@ entries:
     when: Aug. 19
     date: '1963-08-19'
     thread: china-mao
-    c: 'Mao to Kang Sheng: the article in *Guangming ribao* may be read; the philosophy piece by an American professor that Kang spoke of, read once: its author understands nothing of Lenin''s philosophical thought.'
+    c: 'Mao to Kang Sheng: the article in *Guangming ribao* may be read; the philosophy piece by an American professor that Kang spoke of, read once: its author understands nothing of Lenin''s philosophical thought.{1} The article is Zhang Fan''s, on Lenin''s criticism of Machian relativism.{2}'
     n: '[[w.jianguo-yilai-mao-zedong]], XVII, 39 (Aug. 19, 1963); [[w.kang-sheng-nianpu]], 325. Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996). To check: Zhang Fan (pen name of Zhang Enci, lecturer in philosophy, Peking University), "Lenin''s criticism of Machian relativism: notes on studying *Materialism and Empirio-Criticism*," [[w.guangming-ribao]], Aug. 16, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 39 n.2); The article by an American professor on philosophy and literature that Kang Sheng mentioned (not identified by the editors) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 39 n.3). Names: Mao Zedong, Kang Sheng.'
     src:
-      c: 3eff7a6c
+      c: 4cf37539
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVII, 39: all'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 39 n.2: all'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 39 n.3: all'
-        - 'w.kang-sheng-nianpu 325: all'
+        - 'w.jianguo-yilai-mao-zedong XVII, 39: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 39 n.2: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 39 n.3: 1'
+        - 'w.kang-sheng-nianpu 325: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:kang-sheng, vis:only:prc]
   - id: cal.1963-08-19.china-leadership-2
     when: Aug. 19
@@ -4608,7 +4875,7 @@ entries:
     place: washington
     thread: economy
     c: House passes H.R. 7405 under suspension of the rules.
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1901.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1901. [[w.cq-weekly-report]], Dec. 6, 1963, 2143 (the passage).'
   - id: cal.1963-08-19.consumers
     when: Aug. 19
     date: '1963-08-19'
@@ -4623,15 +4890,38 @@ entries:
     thread: congress
     c: House passes H.R. 772, the Detroit land.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-08-19.press-and-broadcasting
+    when: Aug. 19
+    date: '1963-08-19'
+    thread: press-and-broadcasting
+    also: [soviet-union-publishing]
+    c: The USSR Council of Ministers' State Committee on the Press is formed.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1133 n.6 (the editors'' note, citing *Vedomosti VS SSSR*).'
+    tags: [polity:ussr]
+  - id: cal.1963-08-19.school-aid
+    when: Aug. 19
+    date: '1963-08-19'
+    place: washington
+    thread: school-aid
+    c: House passes by voice vote H.R. 221 (H. Rept. 677), extending war orphans' education benefits to children of living veterans totally disabled by service.
+    n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2163.'
+  - id: cal.1963-08-19.latin-america
+    when: Aug. 19
+    date: '1963-08-19'
+    place: washington
+    thread: latin-america
+    also: [congress]
+    c: The House passes H.R. 7406, raising U.S. contributions to the Inter-American Development Bank's capital stock by $412 million and authorizing a $50 million contribution to its Special Operations Fund.
+    n: '[[w.cq-weekly-report]], Dec. 20, 1963, 2199.'
   - id: cal.1963-08-20.testing
     when: Aug. 20
     date: '1963-08-20'
     place: washington
     thread: testing
-    c: Teller before Foreign Relations, against the treaty.{1} The hearings close Aug. 27.{2}
-    n: 'Daily Digest, [109 Cong. Rec. D402](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=400) (Aug. 20, 1963). *Nuclear Test Ban Treaty: Hearings Before the S. Comm. on Foreign Relations* (K–J Cong. II.J.3). [[w.reeves-president-kennedy]], 555 (Teller''s testimony); [[w.woods-fulbright]], 319 (Teller''s case; Fulbright: "an educated fool"); [[w.sorensen-kennedy]], 739 (Teller, with Strauss, Burke, Radford and Twining, against). To check: Transcript of Dictabelts 26B.5 and 26C.1, Aug. 23, 1963, Presidential Recordings, Kennedy Library (cited by [[w.reeves-president-kennedy]], 555). See [[cal.1963-08-08.testing]]. Names: Teller.'
+    c: Teller before Foreign Relations, against the treaty.{1} The hearings close Aug. 27.{2} Teller calls for resumption of atmospheric testing to maintain American nuclear supremacy.{3}
+    n: 'Daily Digest, [109 Cong. Rec. D402](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=400) (Aug. 20, 1963). *Nuclear Test Ban Treaty: Hearings Before the S. Comm. on Foreign Relations* (K–J Cong. II.J.3). [[w.reeves-president-kennedy]], 555 (Teller''s testimony); [[w.woods-fulbright]], 319 (Teller''s case; Fulbright: "an educated fool"); [[w.sorensen-kennedy]], 739 (Teller, with Strauss, Burke, Radford and Twining, against); [[w.hsca-final-report]], 29. To check: Transcript of Dictabelts 26B.5 and 26C.1, Aug. 23, 1963, Presidential Recordings, Kennedy Library (cited by [[w.reeves-president-kennedy]], 555). See [[cal.1963-08-08.testing]]. Names: Teller.'
     src:
-      c: 33f3bb96
+      c: 11fa6304
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=400: 1, 2'
         - 'w.reeves-president-kennedy 555: 1'
@@ -4639,6 +4929,7 @@ entries:
         - 'w.woods-fulbright 319: 1'
         - 'via x.1988-10-11.woods-interview-fulbright: 1'
         - 'w.sorensen-kennedy 739: 1'
+        - 'w.hsca-final-report 29: 3'
     tags: [name:teller-edward, ok:note-substance]
     time_range:
       - 1963-08-20T13:00Z
@@ -4842,7 +5133,7 @@ entries:
     follows:
       - cal.1962-12-22.yugoslavia
     c: Belgrade. Khrushchev arrives for a visit described as a holiday, his first since 1956, with Andropov and other party officials; Tito and other leaders and the Diplomatic Corps receive him. The Chinese Embassy is represented only by its Second Secretary.
-    n: '[[w.keesings-contemporary-archives]], 19660 (item A, "Khrushchev''s Visit to Yugoslavia"; weekly issue Sept. 28–Oct. 5, 1963). See [[cal.1963-08-24.yugoslavia]]. Names: Khrushchev, Tito, Andropov.'
+    n: '[[w.keesings-contemporary-archives]], 19660 (item A, "Khrushchev''s Visit to Yugoslavia"; weekly issue Sept. 28–Oct. 5, 1963); [[w.prezidium-tsk-kpss-1954]], III, 1035 n.3, 1036 n.6. See [[cal.1963-08-24.yugoslavia]]. Names: Khrushchev, Tito, Andropov.'
     tags: [name:khrushchev-nikita-s, name:tito-josip-broz, name:andropov-yuriy-vladimirovich, a:place:belgrade]
   - id: cal.1963-08-20.civil-rights-bill
     when: Aug. 20
@@ -4879,6 +5170,22 @@ entries:
     c: 'Peter M. Sussman, assistant staff director for State advisory committees, to Fetterly: Indiana''s committee developed the questionnaire for Indiana only; mailed without clearance, so suspended; no nationwide survey, none outside Indiana.'
     n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 573. Exhibit F-4. Long reads the two later letters as contradicting it (568). Names: Sussman, Fetterly.'
     tags: [name:peter-m-sussman, name:louis-f-fetterly]
+  - id: cal.1963-08-20.yugoslavia-2
+    when: Aug. 20 – Sept. 3
+    date: '1963-08-20'
+    thread: yugoslavia
+    also: [soviet-union]
+    c: On his visit to Yugoslavia Khrushchev is shown a number of industrial works, among them a large chemical combine under construction in Croatia.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1145 nn.1, 3 (the editors'' note). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, polity:yu]
+  - id: cal.1963-08-20.soviet-union-agriculture
+    when: Aug. 20
+    date: '1963-08-20'
+    place: moscow
+    thread: soviet-union-agriculture
+    c: Khrushchev, seen off at the airport for Yugoslavia, spoke briefly of agreeing with the republics and regions on where mineral fertilizer should go.
+    n: 'Recalled in his note of Aug. 25. [[w.prezidium-tsk-kpss-1954]], III, 557. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr]
   - id: cal.1963-08-21.vietnam
     when: Aug. 21
     date: '1963-08-21'
@@ -4887,7 +5194,7 @@ entries:
       - hue
     thread: vietnam-saigon
     c: Night of Aug. 20–21.{1} Special Forces under Nhu and combat police raid the pagodas of Saigon, Huế, and other cities;{2} monks and nuns arrested by the hundreds.{3} Martial law.{4} Lodge arrives in Saigon, Aug. 22.{5} By the Senate committee's count over thirty monks are injured and 1,400 arrested.{6} By the Vietnamese official history over 1,400 monks and Buddhists are taken, 720 from the pagodas of Saigon and 595 from those of Huế; 2,000 more, teachers, lawyers and students, hunted in Huế and Saigon.{7}
-    n: 'FRUS 1961–63, III, docs. [261](https://history.state.gov/historicaldocuments/frus1961-63v03/d261), [262](https://history.state.gov/historicaldocuments/frus1961-63v03/d262). [[w.miller-misalliance]], 275–77, 287–90 (275–76: the raids, twelve pagodas in Saigon, more than 700 held, Huế and Đà Nẵng, martial law; 289–90: the Special Forces and the National Police, a Civil Guard unit, the regular army only in Huế; Lodge in Saigon two days before Aug. 24); [[w.gibbons-u-s-government-and]], II, 148 (the attacks, by police and Special Forces loyal to Nhu; Lodge to Saigon the next day); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 285 (the raids by Nhu''s Special Forces; martial law; Lodge en route); [[w.schulimson-joint-chiefs-of-staff]], 329–331 (the raids; martial law); [[w.futrell-united-states-air-force]], 187; [[w.moyar-triumph-forsaken]], 231–34 (232: the raids after midnight by police, the Republican Guard and Special Forces, the army in support, martial law proclaimed by Đôn; thirty pagodas, a couple of thousand arrested); [[w.sorensen-kennedy]], 657 (Nhu''s Special Forces raid the pagodas); [[w.selverstone-kennedy-withdrawal]], 142 (the GVN declares martial law, ransacks the pagodas, arrests Buddhist and student protesters; Lodge arrives after); [[w.ball-past-has-another-pattern]], 370 (in August, Nhu engineers a midnight raid on the Buddhist pagodas; no day); [[w.sen-church-alleged-assassination-plots]], 218 ("Shortly after midnight on August 21," forces loyal to Nhu attack pagodas throughout Vietnam; "Over thirty monks were injured and 1,400 arrested"; not the Special Forces, the cities, nuns or martial law); [[w.lich-su-khang-chien-chong-my]], III, 313 (the night of Aug. 20–21, Diệm''s field police and Nhu''s special forces attack almost every pagoda together); [[w.lich-su-khang-chien-chong-my]], III, 313 (the night of Aug. 20–21: Diệm''s field police and Nhu''s special forces strike nearly all the pagodas; over 1,400 monks and Buddhists taken, 720 in Saigon and 595 in Huế; 2,000 more hunted); [[w.sen-church-alleged-assassination-plots]], 218; [[w.lich-su-khang-chien-chong-my]], III, 313; [[w.moyar-triumph-forsaken]], 232 n.6 (the generals'' document, New York Herald Tribune, Aug. 29: the commanders proposed martial law and obtained it). [[w.reeves-president-kennedy]], 557–58. [[w.preston-war-council]], 121 (the raids; State''s statement drafted by Forrestal and Harriman; Trueheart''s cable). Check: Selverstone, 142, puts the raids and martial law on the night of Aug. 21, not Aug. 20–21. To check: [[w.hammer-death-in-november]]; [[w.ahern-cia-and-the-house-2000]]; [[w.demery-finding-the-dragon-lady]]; [[w.blair-lodge-in-vietnam]]; msg, SECSTATE to AmEmb Saigon, Aug 21, 1963 (cited by [[w.futrell-united-states-air-force]], 187 n.11); Msgs, 2d AD to CINCPAC, Aug 21, 1963 (cited by [[w.futrell-united-states-air-force]], 187 n.12a); CINCPAC to JCS, Aug 21, 1963, and Aug 25, 1963 (cited by [[w.futrell-united-states-air-force]], 187 n.12b); UPI, "Buddhists Seized," Aug. 21, 1963 (cited by [[w.schulimson-joint-chiefs-of-staff]], 330 n.75); Trần Văn Đôn''s special intelligence bulletin 187/TTM/2/5/M, Aug. 23, 1963, folder 8527, PTTĐN, TTLTQG2 (cited by [[w.miller-misalliance]], 275 n.99); Tôn Thất Đính''s report 0289/QĐIII/VPTL to Diệm, Aug. 22, 1963, the same folder (cited by [[w.miller-misalliance]], 289 n.35); Đỗ Cao Trí''s telegram no. 745/A2/M, Aug. 21, 1963, the same folder (cited by [[w.miller-misalliance]], 290 n.38); Saigon to State, Aug. 21, 1963, DDRS, 1985, 22 (cited by [[w.moyar-triumph-forsaken]], 232 n.6); [FRUS 1961–63, III, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v03/d275) (CIA Saigon to CIA, Aug. 24, 1963; cited by [[w.moyar-triumph-forsaken]], 232 n.6); [FRUS 1961–63, IV, doc. 80](https://history.state.gov/historicaldocuments/frus1961-63v04/d80) (CIA Saigon to CIA, Sept. 10, 1963; cited by [[w.moyar-triumph-forsaken]], 232 n.6); [*New York Times*, Aug. 23, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/23/issue.html) (cited by [[w.moyar-triumph-forsaken]], 232 n.6); Saigon to State, Aug. 21, 1963, MHI, Gard Papers, box 2 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); USAIRA Saigon to State, Aug. 21, 1963, NA II, RG 59, Central Files, 1963, box 4048 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); USARMA Saigon to State, Aug. 22, 1963, NA II, RG 59, Central Files, 1963, box 4137 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); Harkins to Taylor, Aug. 22, 1963, NA II, RG 59, Central Files, 1963, box 4138 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); Henry Cabot Lodge, oral history, 22, Kennedy Library (cited by [[w.reeves-president-kennedy]], 558). See [[cal.1963-05-08.vietnam]]. Names: Ngô Đình Nhu, Lodge. Check: Moyar, 231–32, from the embassy''s and the CIA''s reports, has the raids proposed by the generals (by Đôn''s account decided by ten of them Aug. 18: [[cal.1963-08-18.vietnam-saigon]]) and largely run by them, Tôn Thất Đính in command in Saigon, Nhu and Colonel Lê Quang Tung with parts of it.'
+    n: 'FRUS 1961–63, III, docs. [261](https://history.state.gov/historicaldocuments/frus1961-63v03/d261), [262](https://history.state.gov/historicaldocuments/frus1961-63v03/d262). [[w.miller-misalliance]], 275–77, 287–90 (275–76: the raids, twelve pagodas in Saigon, more than 700 held, Huế and Đà Nẵng, martial law; 289–90: the Special Forces and the National Police, a Civil Guard unit, the regular army only in Huế; Lodge in Saigon two days before Aug. 24); [[w.gibbons-u-s-government-and]], II, 148 (the attacks, by police and Special Forces loyal to Nhu; Lodge to Saigon the next day); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 285 (the raids by Nhu''s Special Forces; martial law; Lodge en route); [[w.schulimson-joint-chiefs-of-staff]], 329–331 (the raids; martial law); [[w.futrell-united-states-air-force]], 187; [[w.moyar-triumph-forsaken]], 231–34 (232: the raids after midnight by police, the Republican Guard and Special Forces, the army in support, martial law proclaimed by Đôn; thirty pagodas, a couple of thousand arrested); [[w.sorensen-kennedy]], 657 (Nhu''s Special Forces raid the pagodas); [[w.selverstone-kennedy-withdrawal]], 142 (the GVN declares martial law, ransacks the pagodas, arrests Buddhist and student protesters; Lodge arrives after); [[w.ball-past-has-another-pattern]], 370 (in August, Nhu engineers a midnight raid on the Buddhist pagodas; no day); [[w.sen-church-alleged-assassination-plots]], 218 ("Shortly after midnight on August 21," forces loyal to Nhu attack pagodas throughout Vietnam; "Over thirty monks were injured and 1,400 arrested"; not the Special Forces, the cities, nuns or martial law); [[w.lich-su-khang-chien-chong-my]], III, 313 (the night of Aug. 20–21, Diệm''s field police and Nhu''s special forces attack almost every pagoda together); [[w.lich-su-khang-chien-chong-my]], III, 313 (the night of Aug. 20–21: Diệm''s field police and Nhu''s special forces strike nearly all the pagodas; over 1,400 monks and Buddhists taken, 720 in Saigon and 595 in Huế; 2,000 more hunted); [[w.sen-church-alleged-assassination-plots]], 218; [[w.lich-su-khang-chien-chong-my]], III, 313; [[w.moyar-triumph-forsaken]], 232 n.6 (the generals'' document, New York Herald Tribune, Aug. 29: the commanders proposed martial law and obtained it); [[w.hsca-final-report]], 30. [[w.reeves-president-kennedy]], 557–58. [[w.preston-war-council]], 121 (the raids; State''s statement drafted by Forrestal and Harriman; Trueheart''s cable). Check: Selverstone, 142, puts the raids and martial law on the night of Aug. 21, not Aug. 20–21. To check: [[w.hammer-death-in-november]]; [[w.ahern-cia-and-the-house-2000]]; [[w.demery-finding-the-dragon-lady]]; [[w.blair-lodge-in-vietnam]]; msg, SECSTATE to AmEmb Saigon, Aug 21, 1963 (cited by [[w.futrell-united-states-air-force]], 187 n.11); Msgs, 2d AD to CINCPAC, Aug 21, 1963 (cited by [[w.futrell-united-states-air-force]], 187 n.12a); CINCPAC to JCS, Aug 21, 1963, and Aug 25, 1963 (cited by [[w.futrell-united-states-air-force]], 187 n.12b); UPI, "Buddhists Seized," Aug. 21, 1963 (cited by [[w.schulimson-joint-chiefs-of-staff]], 330 n.75); Trần Văn Đôn''s special intelligence bulletin 187/TTM/2/5/M, Aug. 23, 1963, folder 8527, PTTĐN, TTLTQG2 (cited by [[w.miller-misalliance]], 275 n.99); Tôn Thất Đính''s report 0289/QĐIII/VPTL to Diệm, Aug. 22, 1963, the same folder (cited by [[w.miller-misalliance]], 289 n.35); Đỗ Cao Trí''s telegram no. 745/A2/M, Aug. 21, 1963, the same folder (cited by [[w.miller-misalliance]], 290 n.38); Saigon to State, Aug. 21, 1963, DDRS, 1985, 22 (cited by [[w.moyar-triumph-forsaken]], 232 n.6); [FRUS 1961–63, III, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v03/d275) (CIA Saigon to CIA, Aug. 24, 1963; cited by [[w.moyar-triumph-forsaken]], 232 n.6); [FRUS 1961–63, IV, doc. 80](https://history.state.gov/historicaldocuments/frus1961-63v04/d80) (CIA Saigon to CIA, Sept. 10, 1963; cited by [[w.moyar-triumph-forsaken]], 232 n.6); [*New York Times*, Aug. 23, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/23/issue.html) (cited by [[w.moyar-triumph-forsaken]], 232 n.6); Saigon to State, Aug. 21, 1963, MHI, Gard Papers, box 2 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); USAIRA Saigon to State, Aug. 21, 1963, NA II, RG 59, Central Files, 1963, box 4048 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); USARMA Saigon to State, Aug. 22, 1963, NA II, RG 59, Central Files, 1963, box 4137 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); Harkins to Taylor, Aug. 22, 1963, NA II, RG 59, Central Files, 1963, box 4138 (cited by [[w.moyar-triumph-forsaken]], 232 n.8); Henry Cabot Lodge, oral history, 22, Kennedy Library (cited by [[w.reeves-president-kennedy]], 558). See [[cal.1963-05-08.vietnam]]. Names: Ngô Đình Nhu, Lodge. Check: Moyar, 231–32, from the embassy''s and the CIA''s reports, has the raids proposed by the generals (by Đôn''s account decided by ten of them Aug. 18: [[cal.1963-08-18.vietnam-saigon]]) and largely run by them, Tôn Thất Đính in command in Saigon, Nhu and Colonel Lê Quang Tung with parts of it.'
     src:
       c: 03e65815
       rows:
@@ -4930,6 +5237,7 @@ entries:
         - 'w.sen-church-alleged-assassination-plots 218: 1, 6'
         - 'w.lich-su-khang-chien-chong-my III, 313: 1, 2, 3, 7'
         - 'w.moyar-triumph-forsaken 232 n.6: 4'
+        - 'w.hsca-final-report 30: 1, 2, 3, 4, 5, 6, 7'
     tags: [name:ngo-dinh-nhu, name:lodge-henry-cabot, place:saigon, place:hue, a:place:saigon, a:place:hue]
     time_range:
       - 1963-08-20T10:00Z
@@ -5090,7 +5398,7 @@ entries:
     thread: soviet-union
     also: [china-polemic, china]
     c: The Soviet government issues a statement in reply to the Chinese government's of Aug. 15. It defends the test-ban treaty, says the Soviet Union will give nuclear weapons to no other state, China included, and charges the Chinese leaders with making public confidential matter on the defense of the socialist countries, and with being ready to stake the lives of hundreds of millions on a thermonuclear war. The Soviet government says it will draw its own conclusions.
-    n: '[[w.peking-review]], no. 36, 7 (the Chinese reply: "On August 21 the Soviet Government issued a statement"), 16–23 (the text in English, "as published in Moscow News"). To check: *Pravda* and *Izvestia* of the first printing. Check: the day of the first printing; the Review has *Renmin ribao* print it Sept. 1. Check: the place.'
+    n: '[[w.peking-review]], no. 36, 7 (the Chinese reply: "On August 21 the Soviet Government issued a statement"), 16–23 (the text in English, "as published in Moscow News"). [[w.prezidium-tsk-kpss-1954]], I, 1144 n.6. To check: *Pravda* and *Izvestia* of the first printing. Check: the day of the first printing; the Review has *Renmin ribao* print it Sept. 1. Check: the place.'
     tags: [polity:ussr, polity:prc, a:polity:ussr, a:polity:prc]
   - id: cal.1963-08-21.yugoslavia
     when: Aug. 21
@@ -5109,7 +5417,7 @@ entries:
     place: washington
     thread: health
     c: S. 1576, the mental health bill, is reported to the House.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870. [[w.cq-weekly-report]], Nov. 15, 1963, 2014. Check: CQ Weekly, Nov. 15, 1963, 2014 gives May 28 for the House committee report.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii. [[w.cq-weekly-report]], Nov. 15, 1963, 2014. Check: CQ Weekly, Nov. 15, 1963, 2014 gives May 28 for the House committee report.'
   - id: cal.1963-08-21.medicare
     when: Aug. 21
     date: '1963-08-21'
@@ -5124,6 +5432,26 @@ entries:
     thread: states-and-cities
     c: House Interior and Insular Affairs reports H.R. 6225, the rehabilitation of Guam.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-05-09.states-and-cities]].'
+  - id: cal.1963-08-21.assassination
+    when: Aug. 21
+    date: '1963-08-21'
+    place: new-orleans
+    thread: assassination
+    also: [cuba]
+    follows:
+      - cal.1963-08-17.assassination
+    c: Oswald debates Bringuier. At once after, Bringuier issues a press release urging New Orleans citizens to write their Congressmen for a congressional investigation of Oswald.
+    n: '[[w.hsca-final-report]], 142; [[w.hsca-final-report]], 53. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bringuier.'
+    tags: [name:oswald-lee-harvey, name:carlos-bringuier, state:la, city:new-orleans, ok:fields-place]
+  - id: cal.1963-08-21.assassination-2
+    when: Aug. 21–Sept. 17
+    date: '1963-08-21'
+    thread: assassination
+    follows:
+      - cal.1963-08-21.assassination
+    c: Oswald largely drops from sight; he writes to left-wing political organizations, and by Marina Oswald's account spends his free time reading and practicing with his rifle.
+    n: '[[w.hsca-final-report]], 142. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at p. 730, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Marina Oswald. Check: the days.'
+    tags: [name:oswald-lee-harvey, name:oswald-marina, ok:fields-place]
   - id: cal.1963-08-22.open-housing
     when: Aug. 22
     date: '1963-08-22'
@@ -5338,18 +5666,19 @@ entries:
     date: '1963-08-23'
     place: washington
     thread: foreign-aid
-    c: 'House cuts the aid authorization by almost $600 million, then passes it, [224–186](https://voteview.com/rollcall/RH0880062);{1} Republicans 52–120. Kennedy: "unprecedented, unwarranted, and unwise." At Hyannis Port, Aug. 30, he asks the Senate to restore it.{2}'
-    n: 'The House sat from noon to 1:44 p.m.: [Daily Digest, D412](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=410). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-3-1.pdf) (1963). Statement by the President on the Cut in the Mutual Security Authorization Bill, [1963 Pub. Papers 641](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=699) (Aug. 23, 1963). The President''s Special News Conference at Hyannis Port on the Mutual Security Program, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 30, 1963). [[w.reeves-president-kennedy]], 560 (the cut, $585 million); [[w.cq-weekly-report]], Nov. 1, 1963, 1870 (House passage). [[w.cq-weekly-report]], Nov. 8, 1963, 1892. See [[cal.1963-04-02.foreign-aid]]. Check: Reeves has the vote the day before Kennedy left for Hyannis Port, Aug. 22, 222 to 188 (560). Check: the page.'
+    c: 'House cuts the aid authorization by almost $600 million, then passes it, [224–186](https://voteview.com/rollcall/RH0880062);{1} Republicans 52–120. Kennedy: "unprecedented, unwarranted, and unwise." At Hyannis Port, Aug. 30, he asks the Senate to restore it.{2} The $585 million cut was voted 222–188 (Democrats 66–172, Republicans 156–16), leaving $3.5 billion.{3}'
+    n: 'The House sat from noon to 1:44 p.m.: [Daily Digest, D412](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=410). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-3-1.pdf) (1963). Statement by the President on the Cut in the Mutual Security Authorization Bill, [1963 Pub. Papers 641](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=699) (Aug. 23, 1963). The President''s Special News Conference at Hyannis Port on the Mutual Security Program, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 30, 1963). [[w.reeves-president-kennedy]], 560 (the cut, $585 million); [[w.cq-weekly-report]], Nov. 1, 1963, ii (House passage). [[w.cq-weekly-report]], Nov. 8, 1963, ii. [[w.cq-weekly-report]], Dec. 20, 1963, 2226. See [[cal.1963-04-02.foreign-aid]]. Check: Reeves has the vote the day before Kennedy left for Hyannis Port, Aug. 22, 222 to 188 (560). Check: the page.'
     src:
-      c: 24490e34
+      c: 43b07aad
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-3-1.pdf: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=699: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704: 1, 2'
         - 'https://voteview.com/rollcall/RH0880062: 1'
         - 'w.reeves-president-kennedy 560: 1'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1870: ?'
-        - 'w.cq-weekly-report Nov. 8, 1963, 1892: 1, 2'
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
+        - 'w.cq-weekly-report Nov. 8, 1963, ii: 1, 2'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2226: 3'
     tags: [name:kennedy-john-f, a:place:hyannis-port]
     short: the House's cut
     time_range:
@@ -5680,7 +6009,7 @@ entries:
     place: washington
     thread: railroads
     c: S.J. Res. 102, to settle the rail dispute, is reported to the Senate.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-08-23.civil-rights-bill-2
     when: By Aug. 23
     date: '1963-08-23'
@@ -5792,7 +6121,7 @@ entries:
     place: washington
     thread: king
     c: 'Sullivan gives Hoover, at his request, a seventy-page analysis of Communist exploitation of Negroes since 1919, finding that the party has made no significant inroads. Hoover: "This memo reminds me vividly of those I received when Castro took over Cuba. You contended then that Castro and his cohorts were not Communists ... Time alone proved you wrong. I for one can''t ignore the memos as having only an infinitesimal effect on the efforts to exploit the American Negro by Communists."'
-    n: '[[w.report-of-the-department]], 115–116. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 115); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Names: Sullivan, Hoover, Castro.'
+    n: '[[w.report-of-the-department]], 115–116; [[w.hsca-final-report]], 434–35. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 115); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Names: Sullivan, Hoover, Castro.'
     tags: [name:sullivan-william-c, name:hoover-j-edgar]
   - id: cal.1963-08-23.france
     when: Aug. 23
@@ -6083,7 +6412,7 @@ entries:
     thread: yugoslavia
     also: [soviet-union]
     c: 'Split. Khrushchev 赫鲁晓夫, in a speech on his Yugoslav trip, says the Soviet and Yugoslav positions coincide on most international questions, and that their agreement in action is a major factor in world politics and helps peaceful coexistence between all states; he has said too that Soviet and Yugoslav communists cannot have basic contradictions. Reported by the Albanian paper''s article.{1} At a public meeting he stresses the value of economic cooperation among the Socialist countries and of specialization: hydro-electric stations on the Danube will be built jointly by Hungary and Czechoslovakia, Rumania and Yugoslavia, and Rumania and Bulgaria; the Yugoslav Government has shown readiness to take part in the Socialist division of labour; the Yugoslav shipyards could specialize in ships of particular types for the Soviet Union.{2}'
-    n: '"Heluxiaofu Nansilafu zhixing de jieguo; A''erbaniya ''Renmin zhi sheng bao'' shisan ri fabiao de wenzhang" 赫鲁晓夫南斯拉夫之行的结果 阿尔巴尼亚《人民之声报》十三日发表的文章 ("The results of Khrushchev''s Yugoslav trip: article printed in the Albanian *Renmin zhi sheng bao* of the 13th"), [[w.renmin-ribao]], [Sept. 29, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/29/4/). The words: 赫鲁晓夫八月二十四日在斯普利特发表的讲话中公开声称 (Sept. 29, 1963, 4). [[w.keesings-contemporary-archives]], 19660. Names: Khrushchev. Check: the speech''s text, known here only from the Albanian paper''s quotations, which the *Renmin ribao* printed.'
+    n: '[FRUS 1964–68, XVII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v17/d2) (n.4: the visit, Aug. 20–Sept. 3; by the CIA, Khrushchev accepted Yugoslavia as Communist and practicing a correct form of socialism). "Heluxiaofu Nansilafu zhixing de jieguo; A''erbaniya ''Renmin zhi sheng bao'' shisan ri fabiao de wenzhang" 赫鲁晓夫南斯拉夫之行的结果 阿尔巴尼亚《人民之声报》十三日发表的文章 ("The results of Khrushchev''s Yugoslav trip: article printed in the Albanian *Renmin zhi sheng bao* of the 13th"), [[w.renmin-ribao]], [Sept. 29, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/29/4/). The words: 赫鲁晓夫八月二十四日在斯普利特发表的讲话中公开声称 (Sept. 29, 1963, 4). [[w.keesings-contemporary-archives]], 19660. Names: Khrushchev. Check: the speech''s text, known here only from the Albanian paper''s quotations, which the *Renmin ribao* printed.'
     src:
       c: 5486227b
       rows:
@@ -6232,6 +6561,13 @@ entries:
     c: 'De Gaulle to Pompidou and Couve de Murville on a campaign in New Zealand, Australia, Chile and Peru against France''s possible Polynesian tests: ambassadors to say sharply that their governments protested nowhere at the three powers'' tests, the recent ones at Johnston Island included, nor now at Kennedy''s keeping the sites ready; and to publish something.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 364–65. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Couve de Murville, Kennedy. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:couve-de-murville-maurice, name:kennedy-john-f]
+  - id: cal.1963-08-25.soviet-union-agriculture
+    when: Aug. 25
+    date: '1963-08-25'
+    thread: soviet-union-agriculture
+    c: 'Khrushchev dictated a note to the Presidium: count every ton of mineral fertilizer, study ending its export by 1964 or cutting it to the least, "end philanthropy", and give it as a reward to farms able to use it for more grain, for selling fertilizer and buying grain was the silliest course, a ton adding two or three tons of grain: in the North Caucasus, the Ukraine, the black-earth oblasts, Tataria and Bashkiria.'
+    n: 'Note of Aug. 25, sent to members and candidates of the Presidium and the secretaries. [[w.prezidium-tsk-kpss-1954]], III, 556–58 (doc. 297.1.1). Made public: 2008. See [[cal.1963-09-04.soviet-union]]. Names: Khrushchev. Check: the place (Khrushchev was in Yugoslavia from Aug. 20).'
+    tags: [name:khrushchev-nikita-s, polity:ussr]
   - id: cal.1963-08-26.vietnam
     when: Aug. 26–28
     date: '1963-08-26'
@@ -6501,7 +6837,7 @@ entries:
     place: washington
     thread: railroads
     c: H.J. Res. 565, to settle the rail dispute, is reported to the House.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-08-26.europe-and-the-alliance
     when: Aug. 26
     date: '1963-08-26'
@@ -6543,7 +6879,7 @@ entries:
     place: washington
     thread: railroads
     c: Senate passes S.J. Res. 102, [90–2](https://voteview.com/rollcall/RS0880116), Morse and Tower against;{1} the House, 286–66, standing, Aug. 28.{2} Signed that day, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf), before the strike set for 12:01 a.m.{3} Aug. 29. The firemen and crew-consist issues to a board of seven, two named by each side and three neutral; no strike or lockout meanwhile.{4}
-    n: 'The Senate sat from noon to 8:06 p.m.: [Daily Digest, D416](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=414). [109 Cong. Rec. Senate, Aug. 27, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf); [109 Cong. Rec. House, Aug. 28, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf). Statement by the President Upon Signing Bill To Avert the Nationwide Railroad Shutdown, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 28, 1963). [[w.sorensen-kennedy]], 443 (the law, compulsory arbitration); [[w.cq-weekly-report]], Nov. 1, 1963, 1870 (Senate and House passage, Public Law 88-108, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf)). The time is the first day''s. To check: [[w.kaufman-railroad-labor-dispute]]; [[w.comment-ad-hoc-compulsory-arbitration]]. See [[cal.1963-07-09.railroads]]. Names: Morse, Tower.'
+    n: 'The Senate sat from noon to 8:06 p.m.: [Daily Digest, D416](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=414). [109 Cong. Rec. Senate, Aug. 27, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf); [109 Cong. Rec. House, Aug. 28, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf). Statement by the President Upon Signing Bill To Avert the Nationwide Railroad Shutdown, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 28, 1963). [[w.sorensen-kennedy]], 443 (the law, compulsory arbitration); [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate and House passage, Public Law 88-108, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf)). The time is the first day''s. [[w.cq-weekly-report]], Dec. 13, 1963, 2167. [[w.cq-weekly-report]], Dec. 20, 1963, 2219. To check: [[w.kaufman-railroad-labor-dispute]]; [[w.comment-ad-hoc-compulsory-arbitration]]. See [[cal.1963-07-09.railroads]]. Names: Morse, Tower.'
     src:
       c: 3c34656e
       rows:
@@ -6553,7 +6889,9 @@ entries:
         - 'https://voteview.com/rollcall/RS0880116: 1'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf: 3'
         - 'w.sorensen-kennedy 443: 3'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1870: ?'
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
+        - 'w.cq-weekly-report Dec. 13, 1963, 2167: 1, 2, 3, 4'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2219: 1, 2, 3, 4'
     tags: [name:morse-wayne, name:tower-john-g, name:kennedy-john-f]
     short: arbitration by statute
     time_range:
@@ -6896,7 +7234,7 @@ entries:
     place: washington
     thread: defense
     c: H.R. 8200, for civil defense shelters, is reported to the House.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
   - id: cal.1963-08-27.health
     when: Aug. 27
     date: '1963-08-27'
@@ -6911,6 +7249,29 @@ entries:
     thread: american-indians
     c: Senate Interior and Insular Affairs reports H.R. 3306, the tribes' revolving fund.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-02-04.american-indians]].'
+  - id: cal.1963-08-27.alabama
+    when: Aug. 27
+    date: '1963-08-27'
+    place: montgomery
+    thread: alabama
+    also: [alabama-schools]
+    c: 'Wallace writes Fields a long, warm letter: he cannot meet Fields''s caravan, having a longstanding engagement, but will send personal representatives to take the petition.'
+    n: '[[w.carter-politics-of-rage-1995]], 167. Made public: Carter, *The Politics of Rage* (1995). To check: Fields to Wallace, Aug. 24, 1963; Wallace to Fields, Aug. 27, 1963, Wallace Papers, drawer 339 (cited by [[w.carter-politics-of-rage-1995]], 167 n.32). Names: Wallace, Fields.'
+    tags: [name:wallace-george-c, name:edward-r-fields]
+  - id: cal.1963-08-27.american-indians-2
+    when: Aug. 27
+    date: '1963-08-27'
+    place: washington
+    thread: american-indians
+    c: Senate Interior reports S. 912, the Navajo settlement.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143.'
+  - id: cal.1963-08-27.trade
+    when: Aug. 27
+    date: '1963-08-27'
+    thread: trade
+    also: [japan]
+    c: The United States and Japan sign their agreement on cotton textiles.
+    n: '[FRUS 1964–68, XXIX, pt. 2, doc. 39](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d39) (Tab C, II.C and n.8). To check: the text, 14 UST 1078 (cited by FRUS 1964–68, XXIX, pt. 2, doc. 39 n.8). Check: the day is the agreement''s date; the signing is not told.'
   - id: cal.1963-08-28.march-on-washington
     when: Aug. 28
     date: '1963-08-28'
@@ -6920,9 +7281,9 @@ entries:
     follows:
       - cal.1963-08-28.march-on-washington-3
     c: 'March on Washington for Jobs and Freedom.{1} Some 200,000 to 250,000, from the Washington Monument to the Lincoln Memorial.{2} Randolph presides;{3} Rustin the organizer.{4} Lewis''s text cut that morning.{5} King last: "I have a dream."{6} The leaders at the White House after.{7} That morning, before the program, the leaders, Farmer apart, call on Mansfield and Dirksen, then McCormack and Halleck.{8} Wilkins announces W. E. B. Du Bois''s death in Ghana.{9} The marchers demand a comprehensive civil rights bill, a $2 federal minimum wage, a fair employment commission and an end to school segregation in 1963.{10}'
-    n: 'Statement by the President on the March on Washington for Jobs and Freedom, [1963 Pub. Papers 645](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=703) (Aug. 28, 1963). [Kennedy with the March''s leaders, 5 p.m.](https://prde.upress.virginia.edu/conversations/4006294), JFK Meeting Tape 108.1 and 108.2 (PRDE only). March on Washington (Aug. 28, 1963) (K–J Cong. II.K). [[w.garrow-bearing-the-cross]], 280–86; [[w.branch-pillar-of-fire]], 130–33; [[w.sorensen-kennedy]], 504–05 (the President''s part; the leaders at the White House); [[w.mann-walls-of-jericho]], 371–73 (more than 200,000; the leaders to the White House after; "Pass the bill!"); [[w.branch-parting-the-waters]], 876–83; [[w.kotz-judgment-days]], 64; [[w.young-easy-burden]], 271–73; [[w.humphrey-education-of-a-public-1976]], 271–72 (two hundred thousand; Rustin and the Leadership Conference the organizers; King, "I have a dream"; King, Wilkins and the other leaders to the White House); [[w.wofford-of-kennedys-and-kings]], 174 (the leaders and the President after the march; he greets them with "I have a dream"; "a quarter of a million"; Lewis persuaded to modify his text; not Randolph or Rustin); [[w.whalen-longest-debate]], 24–26 ("almost a quarter of a million people" on the Mall; Randolph presiding; Rustin and Randolph the organizers; King''s "I have a dream"; the leaders at the White House about 5 p.m.; not the route, Lewis''s text or King as the last speaker); [[w.anderson-confronting-the-color-line]], 116 (more than two hundred thousand persons; Bayard Rustin managed the details; King "intoned his dream of an integrated America"; more than twenty-five hundred from Chicago boarded trains for the march; not the places, Randolph, the order of speakers or Lewis''s text); [[w.purdum-idea-whose-time-has-2014]], 105–13 (the day: some quarter of a million; the leaders'' morning calls on Mansfield and Dirksen, McCormack and Halleck; Lewis''s text; Randolph; King last; the White House at five); [[w.purdum-idea-whose-time-has-2014]], 105–13; [[w.branch-parting-the-waters]], 878; [[w.cq-weekly-report]], Nov. 1, 1963, 1879. [[w.reeves-president-kennedy]], 571, 578–85 (the March; Rustin; Lewis''s text; King; the White House after); [[w.buchanan-greatest-comeback]], 239, 274 (King''s address). Check: Branch, 876–83: twenty-one charter trains, buses through the Baltimore tunnel at a hundred an hour (Gentile); the police estimate at noon more than 200,000; Wilkins announces Du Bois''s death in Ghana: "regardless of the fact that in his later years Dr. Du Bois chose another path"; Marshall brings a revised Lewis text by police sidecar; O''Boyle withholds the invocation; under Lincoln''s seat Randolph, King, Blake and Lewis cut the Sherman passage, King: "John, I know you as well as anybody. That doesn''t sound like you"; Lewis: "the party of Kennedy is also the party of Eastland. The party of Javits is also the party of Goldwater"; the leaders'' wives kept from the march; Mahalia Jackson, "Tell ''em about the dream, Martin"; King off his text after "a mighty stream.". The morning''s calls, before the program: [[w.branch-parting-the-waters]], 876. The March from about noon ([[cal.1963-08-28.march-on-washington-2|Humphrey''s account]]) to the leaders'' meeting at 5 p.m. (the recording above). To check: [[w.rosenberg-kennedy-johnson-and-the]] ("The Bill and the March"); [[w.demilio-lost-prophet]]; [[w.anderson-philip-randolph]]; [[w.lewis-walking-with-the-wind]]; [[w.gentile-march-on-washington]]; [[w.hansen-dream]]; [[w.euchner-nobody-turn-me-around]]; [[w.jones-behind-the-dream]]; [[w.jones-march-on-washington]]; King, "Advance Text . . .," Aug. 28, 1963, Harry Boyte Papers, Duke University (cited by [[w.garrow-bearing-the-cross]], 281 n.59); [*New York Times*, Aug. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/29/issue.html), at 20; John Lewis, "Six Month Report," Dec. 27, 1963, SNCC Papers, box 1, King Center; Rustin, remarks, Syracuse, N.Y., Jan. 4, 1964, State Historical Society of Wisconsin, tape 544 (cited by [[w.garrow-bearing-the-cross]], 283 n.60); King, "I Have a Dream," Aug. 28, 1963, on "The Great March on Washington," Gordy/Motown record 908; [*New York Times*, Aug. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/29/issue.html), at 1 (cited by [[w.garrow-bearing-the-cross]], 285 n.61); "Notes for Meeting . . .," Aug. 28, 1963, Lee C. White Papers, box 4, Johnson Library; "March on Washington—Report by the Leaders," WTTG-TV, Aug. 28, 1963, King Center (cited by [[w.garrow-bearing-the-cross]], 285 n.62); Fred Shuttlesworth, oral history; Roy Wilkins, oral history, Civil Rights Documentation Project, Howard University; Roy Wilkins, oral history, Kennedy Library; *Washington Post*, Aug. 29 and 30, 1963 (cited by [[w.reeves-president-kennedy]], 582). See [[cal.1963-06-11.civil-rights-bill]]. Names: Randolph, Rustin, Lewis, Martin Luther King, Wilkins, Mansfield, Dirksen, McCormack, Halleck, W. E. B. Du Bois, Farmer.'
+    n: 'Statement by the President on the March on Washington for Jobs and Freedom, [1963 Pub. Papers 645](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=703) (Aug. 28, 1963). [Kennedy with the March''s leaders, 5 p.m.](https://prde.upress.virginia.edu/conversations/4006294), JFK Meeting Tape 108.1 and 108.2 (PRDE only). March on Washington (Aug. 28, 1963) (K–J Cong. II.K). [[w.garrow-bearing-the-cross]], 280–86; [[w.branch-pillar-of-fire]], 130–33; [[w.sorensen-kennedy]], 504–05 (the President''s part; the leaders at the White House); [[w.mann-walls-of-jericho]], 371–73 (more than 200,000; the leaders to the White House after; "Pass the bill!"); [[w.branch-parting-the-waters]], 876–83; [[w.kotz-judgment-days]], 64; [[w.young-easy-burden]], 271–73; [[w.humphrey-education-of-a-public-1976]], 271–72 (two hundred thousand; Rustin and the Leadership Conference the organizers; King, "I have a dream"; King, Wilkins and the other leaders to the White House); [[w.wofford-of-kennedys-and-kings]], 174 (the leaders and the President after the march; he greets them with "I have a dream"; "a quarter of a million"; Lewis persuaded to modify his text; not Randolph or Rustin); [[w.whalen-longest-debate]], 24–26 ("almost a quarter of a million people" on the Mall; Randolph presiding; Rustin and Randolph the organizers; King''s "I have a dream"; the leaders at the White House about 5 p.m.; not the route, Lewis''s text or King as the last speaker); [[w.anderson-confronting-the-color-line]], 116 (more than two hundred thousand persons; Bayard Rustin managed the details; King "intoned his dream of an integrated America"; more than twenty-five hundred from Chicago boarded trains for the march; not the places, Randolph, the order of speakers or Lewis''s text); [[w.purdum-idea-whose-time-has-2014]], 105–13 (the day: some quarter of a million; the leaders'' morning calls on Mansfield and Dirksen, McCormack and Halleck; Lewis''s text; Randolph; King last; the White House at five); [[w.purdum-idea-whose-time-has-2014]], 105–13; [[w.branch-parting-the-waters]], 878; [[w.cq-weekly-report]], Nov. 1, 1963, 1879. [[w.reeves-president-kennedy]], 571, 578–85 (the March; Rustin; Lewis''s text; King; the White House after); [[w.buchanan-greatest-comeback]], 239, 274 (King''s address); [[w.hsca-final-report]], 271–72 (250,000 behind King; Randolph and Rustin; the bill among the aims; the dream speech; not Du Bois or the calls); [[w.hsca-final-report]], 32. Check: Branch, 876–83: twenty-one charter trains, buses through the Baltimore tunnel at a hundred an hour (Gentile); the police estimate at noon more than 200,000; Wilkins announces Du Bois''s death in Ghana: "regardless of the fact that in his later years Dr. Du Bois chose another path"; Marshall brings a revised Lewis text by police sidecar; O''Boyle withholds the invocation; under Lincoln''s seat Randolph, King, Blake and Lewis cut the Sherman passage, King: "John, I know you as well as anybody. That doesn''t sound like you"; Lewis: "the party of Kennedy is also the party of Eastland. The party of Javits is also the party of Goldwater"; the leaders'' wives kept from the march; Mahalia Jackson, "Tell ''em about the dream, Martin"; King off his text after "a mighty stream.". The morning''s calls, before the program: [[w.branch-parting-the-waters]], 876. The March from about noon ([[cal.1963-08-28.march-on-washington-2|Humphrey''s account]]) to the leaders'' meeting at 5 p.m. (the recording above). To check: [[w.rosenberg-kennedy-johnson-and-the]] ("The Bill and the March"); [[w.demilio-lost-prophet]]; [[w.anderson-philip-randolph]]; [[w.lewis-walking-with-the-wind]]; [[w.gentile-march-on-washington]]; [[w.hansen-dream]]; [[w.euchner-nobody-turn-me-around]]; [[w.jones-behind-the-dream]]; [[w.jones-march-on-washington]]; King, "Advance Text . . .," Aug. 28, 1963, Harry Boyte Papers, Duke University (cited by [[w.garrow-bearing-the-cross]], 281 n.59); [*New York Times*, Aug. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/29/issue.html), at 20; John Lewis, "Six Month Report," Dec. 27, 1963, SNCC Papers, box 1, King Center; Rustin, remarks, Syracuse, N.Y., Jan. 4, 1964, State Historical Society of Wisconsin, tape 544 (cited by [[w.garrow-bearing-the-cross]], 283 n.60); King, "I Have a Dream," Aug. 28, 1963, on "The Great March on Washington," Gordy/Motown record 908; [*New York Times*, Aug. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/29/issue.html), at 1 (cited by [[w.garrow-bearing-the-cross]], 285 n.61); "Notes for Meeting . . .," Aug. 28, 1963, Lee C. White Papers, box 4, Johnson Library; "March on Washington—Report by the Leaders," WTTG-TV, Aug. 28, 1963, King Center (cited by [[w.garrow-bearing-the-cross]], 285 n.62); Fred Shuttlesworth, oral history; Roy Wilkins, oral history, Civil Rights Documentation Project, Howard University; Roy Wilkins, oral history, Kennedy Library; *Washington Post*, Aug. 29 and 30, 1963 (cited by [[w.reeves-president-kennedy]], 582). See [[cal.1963-06-11.civil-rights-bill]]. Names: Randolph, Rustin, Lewis, Martin Luther King, Wilkins, Mansfield, Dirksen, McCormack, Halleck, W. E. B. Du Bois, Farmer.'
     src:
-      c: eb3b0be9
+      c: 16d49089
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=703: 1, 2, 3, 4, 5, 6, 7'
         - 'https://prde.upress.virginia.edu/conversations/4006294: 1, 2, 3, 4, 5, 6, 7'
@@ -6965,6 +7326,12 @@ entries:
         - 'w.branch-parting-the-waters 878: 9'
         - 'w.cq-weekly-report Nov. 1, 1963, 1879: 10'
         - 'w.buchanan-greatest-comeback 239, 274: ?'
+        - 'w.hsca-final-report 271–72: ?'
+        - 'w.hsca-final-report 32: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10'
+    gloss:
+      title: Commentary
+      text:
+        - 'HSCA (1979): the march gave new impetus to the movement and helped establish King as one of its most important spokesmen ([[w.hsca-final-report]], 272).'
     tags: [name:randolph-a-philip, name:rustin-bayard, name:lewis-john, name:king-martin-luther-jr, name:kennedy-john-f, name:wilkins-roy, name:mansfield-mike, name:dirksen-everett, name:mccormack-john-w, name:halleck-charles-a, name:w-e-b-du-bois, name:farmer-james, polity:gh, a:place:washington, a:polity:gh]
     time_range:
       - 1963-08-28T16:00Z
@@ -7342,6 +7709,14 @@ entries:
     thread: congress
     c: Senate passes S. 1936, the Mount Hope bridge.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-08-28.afghanistan
+    when: Aug. 28
+    date: '1963-08-28'
+    place: moscow
+    thread: afghanistan
+    c: Garbuzov and Poskonov wrote the Central Committee on gas for Afghanistan.
+    n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1036 n.13 (the note not in the papers with the Presidium''s documents). Made public: 2008. Names: Garbuzov, Poskonov.'
+    tags: [name:garbuzov, name:poskonov, polity:ussr, polity:af]
   - id: cal.1963-08-28.states-and-cities
     when: Aug. 28
     date: '1963-08-28'
@@ -7349,6 +7724,72 @@ entries:
     thread: states-and-cities
     c: House passes H.R. 6225, the rehabilitation of Guam.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-05-09.states-and-cities]].'
+  - id: cal.1963-08-28.march-on-washington-6
+    when: Aug. 28
+    date: '1963-08-28'
+    place: washington
+    thread: march-on-washington
+    part_of: cal.1963-08-28.march-on-washington
+    c: 'King dreams that "one day on the red hills of Georgia sons of former slaves and the sons of former slaveowners will be able to sit down together at the table of brotherhood," and that his four children "will not be judged by the color of their skin but by the content of their character." He closes: "Free at last! Free at last! Great God A''Mighty, we are free at last!"'
+    n: '[[w.hsca-final-report]], 272. Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, a:place:washington]
+    time_range:
+      - 1963-08-28T16:00Z
+      - 1963-08-28T21:00Z
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1963-08-28.march-on-washington-7
+    when: Aug. 28
+    date: '1963-08-28'
+    thread: march-on-washington
+    also: [alabama]
+    c: Wallace tells reporters he has better things to do than "waste my time" watching the March on Washington, led by "communists and sex perverts."
+    n: '[[w.carter-politics-of-rage-1995]], 163. To check: *Montgomery Advertiser*, Aug. 29, 1963; *Alabama Journal*, Sept. 14, 1963 (cited by [[w.carter-politics-of-rage-1995]], 163 n.15). Names: Wallace.'
+    tags: [name:wallace-george-c]
+  - id: cal.1963-08-28.intelligence
+    when: Aug. 28
+    date: '1963-08-28'
+    place: washington
+    thread: intelligence
+    also: [civil-rights-organizations, march-on-washington]
+    c: Ralph Roton, a Klansman hired on Wallace's recommendation as a Peace Commission operative with a false press card, photographs and tapes the March on Washington.
+    n: '[[w.carter-politics-of-rage-1995]], 234. Names: Roton, Wallace.'
+    tags: [name:ralph-roton, name:wallace-george-c]
+  - id: cal.1963-08-28.black-nationalism
+    when: Aug. 28
+    date: '1963-08-28'
+    thread: black-nationalism
+    also: [elections-1964]
+    c: Conrad Lynn announces a national all-Negro "Freedom Now" party to run candidates in 1964.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Lynn.'
+    tags: [ok:fields-place, name:conrad-j-lynn]
+  - id: cal.1963-08-28.transportation
+    when: Aug. 28
+    date: '1963-08-28'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: Senate Commerce reports S. 1540, the CAB-requested bill giving the Board statutory authority over international air fares (S. Rept. 473).
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102.'
+  - id: cal.1963-08-28.space
+    when: Aug. 28
+    date: '1963-08-28'
+    thread: space
+    also: [congress]
+    c: Congress clears the NASA authorization; the Independent Offices appropriation, two months later than in 1962, waits on it and on House hearings on its NASA sections.{1} Before agreeing to the $5.35 billion split, the House refused, 176–200 (Democrats 24–196, Republicans 152–4), to stick to its own lower figure.{2}
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2131. [[w.cq-weekly-report]], Dec. 20, 1963, 2226.'
+    src:
+      c: 07214a19
+      rows:
+        - 'w.cq-weekly-report Dec. 6, 1963, 2131: 1'
+        - 'w.cq-weekly-report Dec. 20, 1963, 2226: 2'
+  - id: cal.1963-08-28.american-indians
+    when: Aug. 28
+    date: '1963-08-28'
+    place: washington
+    thread: american-indians
+    c: The Senate passes S. 912, the Navajo settlement.
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143.'
   - id: cal.1963-08-29.testing
     when: Aug. 29
     date: '1963-08-29'
@@ -7716,6 +8157,14 @@ entries:
     c: Ding Guoyu 丁国钰, China's ambassador to Pakistan, gives a reception at Karachi to mark the air transport agreement.
     n: '[[w.peking-review]], no. 36, 4–5 ("China-Pakistan Air Link": "Chinese Ambassador to Pakistan Ting Kuo-yu"). The order: after [[cal.1963-08-29.china]], the printed order alone ([[w.peking-review]], no. 36, 4–5). Names: Ding Guoyu. Check: the day; the Review gives none.'
     tags: [polity:prc, polity:pk, name:ding-guoyu, a:polity:prc, a:polity:pk, a:place:karachi]
+  - id: cal.1963-08-29.labor
+    when: Aug. 29
+    date: '1963-08-29'
+    place: washington
+    thread: labor
+    c: 'Udall sends Congress a draft coal mine safety bill from a task force’s recommendations: apply the 1952 Act to small mines; order closings at once for any violation in place of "reasonable time" to correct; end "grandfather" use of dangerous equipment in gassy mines; require adequate ventilation.'
+    n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119. Names: Udall.'
+    tags: [name:udall-stewart-l]
   - id: cal.1963-08-30.testing
     when: Aug. 30
     date: '1963-08-30'
@@ -7751,14 +8200,15 @@ entries:
     place: lisbon
     thread: portugal
     also: [angola]
-    c: 'Lisbon. Ball and Salazar, two days of talks, by Ball''s account.{1} Salazar: Portugal the poorest nation in Western Europe; to lose Angola and Mozambique would ruin it; no racial discrimination there; its peoples not ready, and the Congo the lesson. Ball for self-determination on a reasonable schedule. Ball to Kennedy by telegram: Portugal "ruled by a triumvirate consisting of Vasco da Gama, Prince Henry the Navigator, and Salazar."{2}'
-    n: '[FRUS 1964–68, XII, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v12/d148) (Ball, of the trip "last August and September"). [[w.ball-past-has-another-pattern]], 277–78; [[w.poole-joint-chiefs-of-staff]], 254 (Salazar unyielding on the colonies). Check: the days; Ball gives two days of talks before Pakistan. See [[cal.1963-08-28.africa]]. Names: Ball, Salazar, Kennedy.'
+    c: 'Lisbon. Ball and Salazar, two days of talks, by Ball''s account.{1} Salazar: Portugal the poorest nation in Western Europe; to lose Angola and Mozambique would ruin it; no racial discrimination there; its peoples not ready, and the Congo the lesson. Ball for self-determination on a reasonable schedule. Ball to Kennedy by telegram: Portugal "ruled by a triumvirate consisting of Vasco da Gama, Prince Henry the Navigator, and Salazar."{2} Ball denies that Washington aids Holden Roberto.{3}'
+    n: '[FRUS 1964–68, XII, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v12/d148) (Ball, of the trip "last August and September"). [FRUS 1964–68, XXIV, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v24/d417) (the aid to Roberto). [[w.ball-past-has-another-pattern]], 277–78; [[w.poole-joint-chiefs-of-staff]], 254 (Salazar unyielding on the colonies). Check: the days; Ball gives two days of talks before Pakistan. See [[cal.1963-08-28.africa]]. Names: Ball, Salazar, Kennedy, Roberto.'
     src:
-      c: 1011d01f
+      c: 886810b3
       rows:
         - 'w.ball-past-has-another-pattern 277–78: 1, 2'
         - 'w.poole-joint-chiefs-of-staff 254: 1'
-    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:kennedy-john-f, polity:zr, a:place:lisbon, a:polity:pt, a:polity:zr]
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d417: 3'
+    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:kennedy-john-f, polity:zr, a:place:lisbon, a:polity:pt, a:polity:zr, name:holden-roberto]
   - id: cal.1963-08-30.south-asia
     when: Aug. 30
     date: '1963-08-30'
@@ -7784,7 +8234,7 @@ entries:
     follows:
       - cal.1963-08-23.king
     c: 'Sullivan, the FBI''s intelligence chief, to Belmont, two days after the March: King "the most dangerous Negro of the future in this nation."{1} On Hoover''s rebuke: "The Director is correct. We were completely wrong about believing the evidence was not sufficient to determine some years ago that Fidel Castro was not a communist or under communist influence."{2} Therefore, he writes, "it may be unrealistic to limit ourselves" to legalistic proof.{3}'
-    n: '[[w.branch-pillar-of-fire]], 150; [[w.branch-parting-the-waters]], 902–4; [[w.kotz-judgment-days]], 76 ("the most dangerous Negro of the future in this Nation"); [[w.purdum-idea-whose-time-has-2014]], 112 (Sullivan''s memorandum, endorsed by Hoover, "we must mark him now," circulated through the government; Purdum''s day the day after the March, and "in this country"; not Belmont); [[w.report-of-the-department]], 116–117, 165. Check: Branch, 902–4: before the march Sullivan''s analysis found little Communist part in it; Hoover across it: "This memo reminds me vividly of those I received when Castro took over Cuba"; Sullivan, Aug. 30: "The Director is correct. ... We were completely wrong"; King "head and shoulders over all other Negro leaders"; Hoover on Sullivan''s proposal of COINTELPRO: "I don''t intend to waste time and money until you can make up your minds.". The order: after [[cal.1963-08-23.king]], [[w.report-of-the-department]], 116. To check: Sullivan to Belmont, Aug. 30, 1963, FK-NR (cited by [[w.branch-pillar-of-fire]], 150); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Made public: Check; Branch cites the FBI''s King file. See [[cal.1963-08-28.march-on-washington]]. Names: Sullivan, Martin Luther King.'
+    n: '[[w.branch-pillar-of-fire]], 150; [[w.branch-parting-the-waters]], 902–4; [[w.kotz-judgment-days]], 76 ("the most dangerous Negro of the future in this Nation"); [[w.purdum-idea-whose-time-has-2014]], 112 (Sullivan''s memorandum, endorsed by Hoover, "we must mark him now," circulated through the government; Purdum''s day the day after the March, and "in this country"; not Belmont); [[w.report-of-the-department]], 116–117, 165; [[w.hsca-final-report]], 435; [[w.churchill-cointelpro-papers]], 96–97. Check: Branch, 902–4: before the march Sullivan''s analysis found little Communist part in it; Hoover across it: "This memo reminds me vividly of those I received when Castro took over Cuba"; Sullivan, Aug. 30: "The Director is correct. ... We were completely wrong"; King "head and shoulders over all other Negro leaders"; Hoover on Sullivan''s proposal of COINTELPRO: "I don''t intend to waste time and money until you can make up your minds.". The order: after [[cal.1963-08-23.king]], [[w.report-of-the-department]], 116. To check: Sullivan to Belmont, Aug. 30, 1963, FK-NR (cited by [[w.branch-pillar-of-fire]], 150); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Made public: Check; Branch cites the FBI''s King file. See [[cal.1963-08-28.march-on-washington]]. Names: Sullivan, Martin Luther King.'
     src:
       c: a9344ed1
       rows:
@@ -7795,6 +8245,8 @@ entries:
         - 'w.kotz-judgment-days 76: 1'
         - 'w.purdum-idea-whose-time-has-2014 112: ?'
         - 'w.report-of-the-department 116–117, 165: 1, 2, 3'
+        - 'w.hsca-final-report 435: 1, 2, 3'
+        - 'w.churchill-cointelpro-papers 96–97: 1, 2, 3'
     tags: [name:sullivan-william-c, name:king-martin-luther-jr]
     time_range:
       - 1963-08-30T13:00Z
@@ -8195,6 +8647,16 @@ entries:
       - cal.1963-08-14.latin-america
     c: The Special Group approves assistance to Chile's Christian Democratic Party a second time.
     n: '[FRUS 1964–68, XXXI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v31/d245) (¶3a). Made public: FRUS 1964–68, XXXI (2004). Check: the day: n.5 gives the minutes as Apr. 26 and Sept. 6, 1962, not Aug. 1963.'
+  - id: cal.1963-08-30.africa-2
+    when: Aug. 30–31
+    date: '1963-08-30'
+    place: lisbon
+    thread: portugal
+    also: [angola]
+    part_of: cal.1963-08-30.africa
+    c: By Ball's account of March 1964, he assures Salazar that Washington is not helping Holden Roberto and, by implication, will not, and tells him Portugal cannot keep its influence in Angola beyond a limited span without drastic change.
+    n: '[FRUS 1964–68, XXIV, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v24/d417) (and n.3). Made public: FRUS 1964–68, XXIV (1999). Names: Ball, Salazar, Roberto. Check: FRUS dates Ball''s visit Aug. 29–30 and Sept. 6–7, 1963, and does not say at which talk.'
+    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:holden-roberto]
   - id: cal.1963-08-31.vietnam
     when: Aug. 31
     date: '1963-08-31'
@@ -9066,6 +9528,32 @@ entries:
     also: [soviet-union, intelligence]
     c: Cuban exile groups in Florida fly air raids on Cuba, August and September, the CIA not responsible, breaching the air defense, doing no real damage but adding much to the effect of the first two sabotage raids; they draw the only sharp Soviet reaction, propaganda aside.
     n: '[FRUS 1964–68, XXXII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v32/d226). Dated by the paper''s account. Check: the days.'
+  - id: cal.1963-08-31.soviet-union
+    when: Aug. 31
+    date: '1963-08-31'
+    place: washington
+    thread: soviet-union
+    c: Dobrynin cabled that Senator Kennedy, the President's younger brother, had voiced alarm at 169 Soviet trawlers off Cape Cod and wanted a law to seize offenders, and a House subcommittee called them possible intelligence ships, some 400 in the North Atlantic, some based in Cuba. Captains should be warned. A Senate committee would take up Kennedy's bill on Sept. 5; on Sept. 4 the Presidium gave the matter to Kosygin. Robert Kennedy had joked that he and the President saw them from their porch.
+    n: 'Cipher telegram to Moscow; the Presidium referred it to Kosygin on Sept. 4. [[w.prezidium-tsk-kpss-1954]], III, 559–60 (docs. 297.2, 297.2.1). Made public: 2008. Names: Dobrynin, Kennedy (the senator), Robert Kennedy, Kosygin.'
+    tags: [name:dobrynin-anatoly, name:kennedy-edward-m, name:kennedy-robert-f, name:kosygin-aleksei, polity:ussr, polity:us]
+  - id: cal.1963-08-31.britain
+    when: Aug. 31
+    date: '1963-08-31'
+    place: moscow
+    thread: britain
+    also: [soviet-union]
+    c: Patolichev told the Central Committee that Erroll, Britain's minister of trade, would arrive on Sept. 9 to see Bratsk, Novosibirsk, Sochi and Yerevan and to call on Kosygin and Ustinov; Ambassador Soldatov reported that London made much of the visit and advised that Khrushchev receive him.
+    n: 'Note of the Ministry of Foreign Trade. [[w.prezidium-tsk-kpss-1954]], III, 562–63 (doc. 297.3.2). Made public: 2008. Names: Patolichev, Erroll, Kosygin, Ustinov, Soldatov, Khrushchev.'
+    tags: [name:patolichev-nikolai-s, name:erroll-frederick-j, name:kosygin-aleksei, name:ustinov-dmitriy-f, name:soldatov-aleksandr-andreevich, name:khrushchev-nikita-s, polity:ussr, polity:uk]
+  - id: cal.1963-08.soviet-union
+    when: Aug., early
+    date: 1963-08
+    at: before 1963-08-01
+    place: moscow
+    thread: soviet-union
+    c: 'Khrushchev meets Ehrenburg and says that, having read the memoir, he has changed his opinion of it: the sharp criticism at the March 7–8, 1963 meeting with writers and artists rested on artificially chosen quotations.'
+    n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1039 n.4. Made public: 2008. Names: Khrushchev, Ehrenburg. Check: the day; the place.'
+    tags: [name:khrushchev-nikita-s, name:ehrenburg, polity:ussr]
   - id: cal.1963-08.republican-party-2
     when: Aug.
     date: 1963-08
@@ -9095,3 +9583,179 @@ entries:
     c: Crawford, in Washington from Aug. 7, talks with Kennedy; after it and Gheorghiu-Dej's talk with Freeman, Kennedy gives impetus to a special review of trade policy toward Rumania.
     n: '[FRUS 1964–68, XVII, doc. 139](https://history.state.gov/historicaldocuments/frus1964-68v17/d139) (paragraph 4; n.4). Made public: FRUS 1964–68, XVII (1996). The order: after [[cal.1963-08-03.romania]], [FRUS 1964–68, XVII, doc. 139](https://history.state.gov/historicaldocuments/frus1964-68v17/d139) (n.4). Names: Crawford, Kennedy, Gheorghiu-Dej, Freeman.'
     tags: [name:crawford-william-a, name:kennedy-john-f, name:gheorghiu-dej-gheorghe, name:freeman-orville-l]
+  - id: cal.1963-08.assassination
+    when: Aug., late, or Sept., early
+    date: 1963-08
+    at: before 1963-08-21
+    place: dallas
+    thread: assassination
+    also: [cuba]
+    c: By Veciana's account, at a meeting with Bishop in Dallas a third man is present whom he later recognizes as Lee Harvey Oswald.
+    n: '[[w.hsca-final-report]], 135. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Veciana, Oswald.'
+    gloss:
+      title: Commentary
+      text:
+        - 'HSCA (1979): without corroboration the committee cannot credit the meeting: Veciana waits more than ten years to tell it, offers no proof of the $253,000 he says Bishop paid him, names no witness and does little to identify Bishop ([[w.hsca-final-report]], 136–37).'
+    tags: [name:antonio-veciana-blanch, name:maurice-bishop, name:oswald-lee-harvey, state:tx, city:dallas, ok:fields-place]
+  - id: cal.1963-08.assassination-2
+    when: Aug., late, or Sept., early
+    date: 1963-08
+    at: before 1963-08-21
+    place:
+      - jackson-la
+      - clinton-la
+    thread: assassination
+    also: [civil-rights-organizations]
+    c: By six Clinton, La., witnesses, Oswald seeks work at East Louisiana State Hospital at nearby Jackson and, apparently told the job turns on his registering to vote, goes to Clinton to register, with no record that he does; he calls himself "Oswald" and shows his Marine discharge papers. Some say two older men with him are Ferrie and Clay Shaw.
+    n: '[[w.hsca-final-report]], 142–43, 145. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Oswald, Ferrie, Shaw.'
+    gloss:
+      title: Commentary
+      text:
+        - 'HSCA (1979): the witnesses are credible; the committee is inclined to believe Oswald was at Clinton with Ferrie, if not Shaw, and finds the tie puzzling and perhaps significant beyond Cuba, Ferrie working for Gill and Marcello ([[w.hsca-final-report]], 142, 145).'
+    tags: [name:oswald-lee-harvey, name:ferrie-david-w, name:shaw-clay, state:la, ok:fields-place]
+  - id: cal.1963-08.mississippi-ole-miss
+    when: Aug.
+    date: 1963-08
+    place: oxford-ms
+    thread: mississippi-ole-miss
+    c: Meredith graduates from the University of Mississippi, against Barnett's vow to keep fighting his enrollment.{1} Marshals stay with Meredith until then.{2}
+    n: '[[w.hsca-final-report]], 270; [[w.hsca-final-report]], 31. Names: Meredith, Barnett. Check: the day.'
+    src:
+      c: 9db766ea
+      rows:
+        - 'w.hsca-final-report 270: 1'
+        - 'w.hsca-final-report 31: 2'
+    tags: [name:meredith-james-h, name:barnett-ross-r, state:ms, a:place:mississippi]
+  - id: cal.1963-08.desegregation-schools-3
+    when: Aug.
+    date: 1963-08
+    at: before 1963-08-31
+    place: tuskegee
+    thread: desegregation-schools
+    also: [alabama-schools]
+    c: Federal courts have ordered schools integrated in Macon County and at Birmingham, Huntsville, Tuscaloosa and Mobile; local leaders reluctantly acquiesce. Tuskegee's school is to be the first; superintendent C. A. Pruitt, at first opposed, mobilizes churches and civic bodies for thirteen black pupils.
+    n: '[[w.carter-politics-of-rage-1995]], 162. Check: the dates of the orders. To check: Robert J. Norrell, *Reaping the Whirlwind*, 128–43 (cited by [[w.carter-politics-of-rage-1995]], 162 n.14). Names: Pruitt.'
+    tags: [name:c-a-pruitt]
+  - id: cal.1963-08.alabama-birmingham
+    when: Aug., early
+    date: 1963-08
+    at: before 1963-08-10
+    place: birmingham
+    thread: alabama-birmingham
+    also: [alabama-schools]
+    c: Mayor Albert Boutwell, having announced the city will back the school board in keeping schools open, forms a task force under the police chief and county sheriff to plan against violence; the Tuscaloosa, Huntsville and Mobile boards conclude total segregation can no longer be kept.
+    n: '[[w.carter-politics-of-rage-1995]], 162. Names: Boutwell.'
+    tags: [name:boutwell-albert]
+  - id: cal.1963-08.alabama-schools
+    when: Aug., late
+    date: 1963-08
+    at: after 1963-08-25
+    thread: alabama-schools
+    also: [alabama]
+    c: On a round of speeches as the school opening nears, Wallace repeats "We will never surrender!"; asked his plans, he will act in "due course"; the Kennedys will answer for any violence.
+    n: '[[w.carter-politics-of-rage-1995]], 163. To check: *Montgomery Advertiser*, Aug. 25 and 28–30, 1963; *Birmingham News*, Aug. 28–30, 1963 (cited by [[w.carter-politics-of-rage-1995]], 163 nn.18–19). Names: Wallace.'
+    tags: [name:wallace-george-c]
+  - id: cal.1963-08-31.alabama
+    when: Aug. 31
+    date: '1963-08-31'
+    time: 1963-08-31T20:00Z
+    time_approx: true
+    place: montgomery
+    thread: alabama
+    also: [alabama-schools]
+    c: Fields leads nearly a hundred cars and trucks from Birmingham to Montgomery to petition Wallace to close all schools due for integration; after 2 p.m. at the capitol he praises Wallace and damns "Martin Luther Koon", then confers nearly an hour with Cecil Jackson, Seymore Trammell, Al Lingo and Earl Morgan.
+    n: '[[w.carter-politics-of-rage-1995]], 167. To check: *Montgomery Advertiser*, Sept. 1 and 4, 1963 (cited by [[w.carter-politics-of-rage-1995]], 167 n.33). Names: Fields, Jackson, Trammell, Lingo, Morgan, King, Wallace.'
+    tags: [name:edward-r-fields, name:cecil-jackson, name:seymore-trammell, name:lingo-albert-j, name:earl-morgan, name:king-martin-luther-jr, name:wallace-george-c]
+  - id: cal.1963-08.medicare
+    when: Aug.
+    date: 1963-08
+    thread: medicare
+    also: [welfare]
+    c: 'Kerr-Mills aged medical payments in August, recipients and dollars: New York 32,606 and $10,141,685; Massachusetts 23,300, $4,007,719; California 20,415, $5,605,066; Washington 9,122, $1,289,647; West Virginia 8,977, $370,586; Maryland 8,046, $295,328; Connecticut 6,666, $1,074,437; Pennsylvania 6,629, $1,553,775; Kentucky 5,233, $146,155; Michigan 5,089, $1,772,684.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
+    tags: [state:ny, state:ma, state:ca, state:wa, state:wv, state:md, state:ct, state:pa, state:ky, state:mi, ok:fields-place]
+  - id: cal.1963-08.medicare-2
+    when: Aug.
+    date: 1963-08
+    thread: medicare
+    also: [welfare]
+    c: 'August, recipients and dollars: New Jersey 4,238, $741,637; Oregon 3,517, $474,413; Arkansas 2,299, $133,678; Utah 2,131, $322,652; Puerto Rico 1,663, $77,128; Idaho 1,654, $215,566; Tennessee 1,281, $81,461; North Dakota 1,040, $222,070; Oklahoma 893, $147,404; Illinois 657, $287,712; Hawaii 587, $163,734; District of Columbia 498, $175,389.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
+    tags: [ok:fields-place, state:nj, state:or, state:ar, state:ut, state:id, state:tn, state:nd, state:ok, state:il, state:hi, state:dc]
+  - id: cal.1963-08.medicare-3
+    when: Aug.
+    date: 1963-08
+    thread: medicare
+    also: [welfare]
+    c: 'August, recipients and dollars: South Carolina 458, $66,776; Louisiana 370, $57,121; Maine 356, $86,256; Alabama 232, $59,890; New Hampshire 205, $41,602; Guam 112, $623; Virgin Islands 105, $3,409; Vermont 63, $20,990; Florida 25, $5,914; no payments in Wyoming.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
+    tags: [ok:fields-place, state:sc, state:la, state:me, state:al, state:nh, state:vt, state:fl, state:wy]
+  - id: cal.1963-08.welfare
+    when: Aug.
+    date: 1963-08
+    thread: welfare
+    c: 'Public Assistance, August 1963: of 54 eligible jurisdictions, 54 take part in Old-Age Assistance, Aid to Dependent Children and Aid to the Blind, 53 in Aid to the Permanently and Totally Disabled.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2040.'
+  - id: cal.1963-08.maryland
+    when: Aug., about the 12th
+    date: 1963-08
+    at: after 1963-08-11
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-08-12.maryland
+    c: Agnew praises CORE's restraint, would prefer no arrests, and says he will negotiate with the owners but withdraw support and call on the county to do so if CORE turns to mass demonstrations; integration is a "moral right" and "peaceful picketing is the answer"; he urges working through the commission first.
+    n: '[[w.witcover-white-knight]], 83–84. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1963-08.maryland-2
+    when: Aug.
+    date: 1963-08
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    c: 'Holofcener calls a commission meeting to back CORE on the pools: five of eleven members come and he fails to get a minority to adopt it; Hennegan favors a passive role.'
+    n: '[[w.witcover-white-knight]], 84. Names: Holofcener, Hennegan.'
+    tags: [name:michael-g-holofcener, name:gus-hennegan, state:md]
+  - id: cal.1963-08.maryland-3
+    when: Aug.
+    date: 1963-08
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    c: 'The volunteer county human relations committee charges the official commission with inaction, says Agnew loaded it with "patsies" and calls for dissolution if it will not stand for justice, excepting only Holofcener, Shusterman and Feingold. Agnew: he chose the most qualified for balance, wants independent thinkers, "not rubber stamps," and calls Holofcener''s push rash, under integration groups'' panic.'
+    n: '[[w.witcover-white-knight]], 84–85. Names: Agnew, Holofcener, Shusterman, Feingold.'
+    tags: [name:agnew-spiro-t, name:michael-g-holofcener, name:abraham-shusterman, name:edgar-feingold, state:md]
+  - id: cal.1963-08.maryland-4
+    when: Aug.
+    date: 1963-08
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    c: 'A CORE representative warns of "the biggest jail-in you ever saw"; Agnew: CORE should substitute requests for demands, pressure holds back progress, the county did not give him office to yield to threats. After more than two hours with Agnew, CORE reaffirms it will picket but pledges peaceful protest without mass arrests; Agnew calls it encouraging and warns he will withdraw if mass arrests are sought.'
+    n: '[[w.witcover-white-knight]], 85–86. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1963-08.maryland-5
+    when: Aug., before the 14th
+    date: 1963-08
+    at: before 1963-08-14
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-08.maryland
+    c: Agnew hammers out with representatives of six segregated pools a conditional agreement to negotiate through the commission; integration groups are to issue no ultimatum and picket in limited numbers. CORE accepts if the commission reports "some progress" within two days.
+    n: '[[w.witcover-white-knight]], 86. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1963-08.maryland-6
+    when: Aug.
+    date: 1963-08
+    at: after 1963-08-14
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-08-14.maryland
+    c: 'Holofcener declares the commission''s independence: it "must generate its authority"; Agnew should not be an appeals board over it; inaction since Gwynn Oak explains why integration groups find demonstrations effective.'
+    n: '[[w.witcover-white-knight]], 86–87. Names: Holofcener, Agnew.'
+    tags: [name:michael-g-holofcener, name:agnew-spiro-t, state:md]

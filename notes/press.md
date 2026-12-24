@@ -157,6 +157,11 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-27 | *Die Welt* | article, pp. 1-2 | Mende for ambassadorial talks between Bonn and Moscow | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
+1961-11-22 | *New York Herald Tribune* | article (Joseph Newman) | the United States mouse-trapped on the test talks | FRUS 1961-63, VII, doc. 98 | frus-1961-11-9
+1961-11-22 | a morning paper (not named) | column (Alsop) | de Gaulle, as Kennedy and Adenauer discuss it | FRUS 1961-63, XIV, doc. 221 | frus-1961-11-9
+1961-11-24 | *Washington Evening Star* | article (Earl Voss) | the United States urges Diệm to broaden his government | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Washington Post* | interview (Vũ Văn Thái) | critical of Diệm | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Thoi Bao* (Saigon) | editorial | Nolting's démarche infringes sovereignty | FRUS 1961-63, I, doc. 276, n.2 | frus-1961-11-10
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
 1968-09 | *Washington Post* | story | Agnew's "fat Jap", at the foot of a story | Witcover, *Resurrection of Richard Nixon*, 387-88
 1968-09 | *Ripon Forum* | editorial (Hatfield) | Nixon's "honorable peace": voters not to vote "with their fingers crossed" | Witcover, *Resurrection of Richard Nixon*, 407-08
@@ -195,3 +200,31 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
 1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
 1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6
+1964-03-02 | *Pravda* | article | a story on the Romanian leaders' visit to China | FRUS 1964-68, XVII, doc. 140 n.3 | frus-1964-03-2
+1964-03 | Romanian press | reports | first talks in Peking held in a "friendly atmosphere"; the sightseeing after | FRUS 1964-68, XVII, doc. 140 | frus-1964-03-2
+1964-03 | Madrid press | dispatches | on Spain's trade with Cuba, referred to by Alexis Johnson | FRUS 1964-68, XII, doc. 178 | frus-1964-03-2
+1964-03-19 | *The New York Times* | article (Tad Szulc) | Mann at a closed session of the ambassadors' conference; Humphrey's and Morse's reported reaction | FRUS 1964-68, XXXI, doc. 10 | frus-1964-03-2
+1964-03-10 | *The New York Times*, *The Washington Post* | reports | an agreement with Panama on relations and new-treaty talks is near | FRUS 1964-68, XXXI, doc. 397 | frus-1964-03-3
+1964-03 | Pakistani press | comment | constant attacks on the United States | FRUS 1964-68, XXV, doc. 23 | frus-1964-03-3
+1961-12-06 | *Pravda* | editorial | underplays the 22nd Congress, by Kennan's reading | [FRUS 1961–63, XIV, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v14/d246) | frus-1961-12-9
+1967-05-12 | UPI | news story | Fulbright's hearing suggestion that Iran is becoming ripe for revolution (the day is the Shah's complaint's; the story's not given) | FRUS 1964-68, XXII, doc. 195 (story not read) | frus-1967-05-4
+1967-05-15 | *Washington Post* (Childs) | column | "A Coup in Greece; A Bit of Blackmail," on alleged U.S. involvement | FRUS 1964-68, XVI, doc. 290, n.2 (not read) | frus-1967-05-4
+1967-05-19 | *New York Times* (Reston) | column | on De Gaulle's press conference of May 16 | FRUS 1964-68, XIII, doc. 253 (not read) | frus-1967-05-6
+1967-05-20 | *Al Ahram* | article | alleges a plot to set the UN Emergency Force on the Syrian frontier | FRUS 1964-68, XIX, doc. 26 (not read) | frus-1967-05-6
+1967-06-01 | Viet-Nam Press | Kỳ quoted | the 30 "introductions" required of candidates | FRUS 1964-68, V, doc. 192, para. 10 (not read) | frus-1967-06-4
+1967-06-03 | (Japanese correspondent, not named) | interview with Thiệu, cut from the Saigon weekend papers | the candidacies and the unity of the armed forces | FRUS 1964-68, V, doc. 192, para. 18 (not read) | frus-1967-06-4
+1967-06-04 | Viet-Nam Press | interview with Kỳ | censorship of election reporting | FRUS 1964-68, V, doc. 192, para. 18 (not read) | frus-1967-06-4
+1967-06-07 | *Washington Post* | news report | the U.S. Embassy in Cairo set on fire (denied in the President's Daily Brief) | FRUS 1964-68, XIX, doc. 186 (not read) | frus-1967-06-4
+1967-06-07 | (London press, papers not named) | reports | Nasser's position threatened | FRUS 1964-68, XIX, doc. 194, n.2 (not read) | frus-1967-06-4
+1960-10-07 | *Vision* | statement (Kennedy) | a consultative system among the Americas | [[w.cq-weekly-report]], Jan. 13, 1961, 35 (not read)
+1960-10-24 | *New York Times* | story (Kennedy quoted) | look beyond to abolishing the national origins quota system | [[w.cq-weekly-report]], Jan. 13, 1961, 33 (not read)
+1960-11 | *Washington Post* | editorials | "Operation Abolition" "a flagrant case of forgery by film" | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1960-11-24 | *The Reporter* | article (Paul Jacobs) | the film's editing and commentary distorted the San Francisco events | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1960-12 | *Washington Post* | letter (Walter) | the Committee did not distort the facts in the film | [[w.cq-weekly-report]], Jan. 13, 1961, 49–50
+1961-01-02 | a Washington newspaper (not named) | two-page advertisement | 346 petition the House to eliminate the Un-American Activities Committee | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1961-01-09 | *Wall Street Journal* | report | Surrey's tax task force proposals, its report not released | [[w.cq-weekly-report]], Jan. 13, 1961, 44
+1963-12-07 | *Saturday Evening Post* | article by Eisenhower | on the order of presidential succession | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
+1963-12-08 | *Washington Post* | article by Lucius Wilmerding Jr. | declare the 1947 succession law void | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
+1963-12-09 | *New York Times* | interview with McCormack | on the succession law and his health | CQ Weekly Report, Dec. 13, 1963, 2165-2167 (interview not read) | cq-1963-12-b
+1962-03-09 | *Le Monde* | article, p. 16 | the accord of the Six's ministers at Brussels, Mar. 5-7 | DDF 1962, I, 127 n.1 | ddf-1962-1-r11
+1961-07-08 | *Newsday* | article, Hoffa interviewed | he would soon control the labor movement, then take over the party that loses in 1964 | [[w.cq-weekly-report]], July 14, 1961, 1237 | cq-1961-07-14

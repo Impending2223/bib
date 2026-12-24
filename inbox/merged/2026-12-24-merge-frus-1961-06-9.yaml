@@ -1,0 +1,54 @@
+patch: 2026-12-24-merge-frus-1961-06-9
+by: Claude (merger of FRUS 1961-06-9)
+ops:
+- edit:
+    id: cal.1961-06-30.testing-7
+    base: 35e5bb20
+    set:
+      n: '[FRUS 1961–63, VII, doc. 38](https://history.state.gov/historicaldocuments/frus1961-63v07/d38). [FRUS 1961–63, V, doc. 101](https://history.state.gov/historicaldocuments/frus1961-63v05/d101) (editorial note: Zorin raising the merger of the test talks with those on disarmament, and Kennedy''s opposition). Made public: FRUS 1961–63, VII (1995). The order: after [[cal.1961-06-30.testing-6]], the memorandum''s order. Names: Zorin, Kennedy, Khrushchev, McCloy.'
+- edit:
+    id: cal.1961-06-25.laos-2
+    base: dc7a402e
+    set:
+      n: '[FRUS 1961–63, XXIV, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v24/d120) (memorandum, initialed UAJ; n.1 the third draft, n.3 Cottrell''s paper). [FRUS 1961–63, XXIV, doc. 125](https://history.state.gov/historicaldocuments/frus1961-63v24/d125) (n.0, the source note: State''s paper on the courses in Laos, discussed by McConaughy, Johnson and Rusk). Made public: FRUS 1961–63, XXIV (1994). The third draft was for the NSC of June 29 (n.1). To check: Cottrell''s paper, June 24, National Security Files, Laos: General, Kennedy Library (cited by FRUS XXIV, doc. 120 n.3). Names: U. Alexis Johnson, McConaughy, Rusk, Rostow, Phoumi, Harriman, Cottrell, Kennedy, Souvanna Phouma.'
+- edit:
+    id: cal.1961-06-30.testing-3
+    base: 849d46ad
+    set:
+      part_of: cal.1961-06-30.testing-9
+      place: washington
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 18](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d18). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Telegram of 8:55 p.m.; "June 30 p.m." Names: McCloy, Zorin.'
+    settles:
+    - 'Check: the place.'
+- edit:
+    id: cal.1961-06-30.testing-4
+    base: 941260f6
+    set:
+      part_of: cal.1961-06-30.testing-9
+      place: washington
+- edit:
+    id: cal.1961-06-30.testing-5
+    base: a9b1d619
+    set:
+      part_of: cal.1961-06-30.testing-9
+      place: washington
+- edit:
+    id: cal.1961-06-29.middle-east-kuwait-4
+    base: 1f10aa7b
+    set:
+      follows:
+      - cal.1961-06-29.berlin-and-vienna
+      - cal.1961-06-29.middle-east-kuwait
+      n: '[FRUS 1961–63, XVII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v17/d73) (editorial note). Made public: FRUS 1961–63, XVII (1994). The order: after [[cal.1961-06-29.berlin-and-vienna]] and [[cal.1961-06-29.middle-east-kuwait]], the message answering Home''s two and sent after the meeting. Names: Rusk, Home, Saud, Qasim.'
+- edit:
+    id: cal.1961-06-29.laos-7
+    base: e863fb73
+    set:
+      follows:
+      - cal.1961-06-29.berlin-and-vienna
+      n: '[FRUS 1961–63, XXIV, doc. 128](https://history.state.gov/historicaldocuments/frus1961-63v24/d128) (Glenn drafting; no hour or place given). Made public: FRUS 1961–63, XXIV (1994). Rusk said he spoke after talking with Kennedy, and Brown would repeat it to Phoumi and the King. Check: the place. The order: after [[cal.1961-06-29.berlin-and-vienna]], [the source note and n.1](https://history.state.gov/historicaldocuments/frus1961-63v24/d128): Rusk "apparently" refers to the NSC meeting of that day. Names: Rusk, Johnson, Bundy, Phoumi Nosavan.'
+- add-words:
+    id: cal.1961-06-30.testing-9
+    after: end
+    words: At the session Zorin restates the Soviet position, McCloy sets out terms for resuming at Moscow on July 17 and Zorin answers.
+    text: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 18](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d18)'

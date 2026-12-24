@@ -1,0 +1,752 @@
+patch: cq-1961-01-13-a-sonnet
+by: cq-1961-01-13-a-sonnet (Sonnet reader; w.cq-weekly-report, Jan. 13, 1961, pp. 2-17 of the PDF), Dec. 23, 2026
+ops:
+- add:
+    entry:
+      id: cal.1961-01-12.congress
+      when: By Jan. 12
+      date: '1961-01-12'
+      place: washington
+      thread: congress
+      c: In the first ten days of the session, Jan. 3–12, the House numbers 3,013 bills and resolutions (2,690 public and private bills, 136 joint, 82 concurrent, 105 simple resolutions), the Senate 440 (376, 28, 6, 30). Many repeat, almost word for word, measures of earlier Congresses; comparatively few take up proposals of the President-elect's task forces.
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii.'
+- add:
+    entry:
+      id: cal.1961-01-12.congress-2
+      when: By Jan. 12
+      date: '1961-01-12'
+      place: washington
+      thread: congress
+      c: 'Senate measures with large blocs of sponsors, Jan. 3–12: Sparkman and 24, S. 2, small-business reinvestment deductions; McClellan and 21, S. 3, against federal preemption of state law; saline water (S. 22, 100, 109; 16); school milk (S. 146; 27); obscene materials commission (S. 162; 22); natural resources policy (S. 239; 31); Joint Committee on National Fuels Policy (S. Con. Res. 4; 26); Dirksen and 18, S. J. Res. 25, import study; urban mass transit loans, $100 million (S. 345; 19); Great White Fleet of hospital ships (S. 324; 28); wilderness (S. 174; 15); GI Bill to 1955–63 service (S. 349; 31). Republican area-redevelopment bills: Dirksen and nine, S. 56; Scott, S. 59.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii. S. 1, Douglas''s area redevelopment bill: [[cal.1961-01-04.jobs-and-wages]]. Names: Sparkman, McClellan, Dirksen, Scott.'
+      tags:
+      - name:sparkman-john
+      - name:mcclellan-john-l
+      - name:dirksen-everett
+      - name:scott-hugh-d-jr
+- add:
+    entry:
+      id: cal.1961-01-12.congress-3
+      when: By Jan. 12
+      date: '1961-01-12'
+      place: washington
+      thread: congress
+      c: 'House bills introduced in numbers, Jan. 3–12, in at least 21 categories: water and reclamation; anti-preemption (H.R. 3); income-tax exemption above $600; educational deductions; new judgeships; national-debt reduction; Social Security; veterans; housing; import protection; small business; civil service and railroad employees; obscene literature; school aid; minimum wage; farm credit; fuels policy study; Coal Mine Safety Act coverage; Great White Fleet; Youth Conservation Corps; civil rights.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, ii.'
+- cite:
+    id: cal.1961-01-04.jobs-and-wages
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, ii'
+    'on': Douglas's, S. 1, in the Senate, forty-three cosponsors.
+- check:
+    id: cal.1961-01-04.jobs-and-wages
+    text: 'Check: CQ, Jan. 13, 1961, ii, gives S. 1 $379.5 million and 41 cosponsors.'
+- edit:
+    id: cal.1961-01.rules-2
+    base: 4e660de5
+    set:
+      when: Jan. 3
+      date: '1961-01-03'
+      place: washington
+      n: '[[w.mcpherson-political-education]], 185; [[w.cq-weekly-report]], Jan. 13, 1961, 31 (Nixon''s reaffirmation at the outset of the debate that opened Jan. 3; the previous question). See [[cal.1961-01-03.rules]]. Names: Nixon, Johnson, Anderson, Humphrey, Kuchel.'
+      tags:
+      - name:nixon-richard-m
+      - name:johnson-lyndon-b
+      - name:anderson-clinton-p
+      - name:humphrey-hubert-h
+      - name:kuchel-thomas-h
+    settles:
+    - 'Check: the day; the book gives none.'
+- add-words:
+    id: cal.1961-01.rules-2
+    after: 'Nixon, presiding in the Senate in his last ruling before Johnson takes the chair: the Senate may adopt new rules at the opening of each Congress without regard to the two-thirds for cloture.'
+    words: Nixon reaffirms the advisory opinion of 1957, repeated in 1959, and suggests moving the previous question. With Johnson soon to take the chair, liberals seek immediate action on S. Res. 4 (Anderson, three-fifths) and S. Res. 5 (Humphrey and Kuchel, majority), saying delay would bar change for two or four years; they are sure a majority would accept at least three-fifths.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
+- add:
+    entry:
+      id: cal.1961-01-10.rules
+      when: Jan. 10
+      date: '1961-01-10'
+      place: washington
+      thread: rules
+      c: Mansfield moves to refer the rules changes to the Rules and Administration Committee, which he is to head. Anderson's three-fifths proposal is "desirable," but possible rulings of far-reaching consequence by the presiding officer have never been considered in committee; "I shall leave no stone unturned" to report a measure in line with S. Res. 4 later and bring it to a vote.
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 31 (the motion of Mansfield and Dirksen, the Majority and Minority Leaders). See [[cal.1961-01-11.rules]]. Names: Mansfield, Dirksen, Anderson.'
+      tags:
+      - name:mansfield-mike
+      - name:dirksen-everett
+      - name:anderson-clinton-p
+- cite:
+    id: cal.1961-01-11.rules
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
+    'on': Senate liberals' motion to change Rule XXII at the opening is referred to the Rules Committee, [50–46](https://voteview.com/rollcall/RS0870001).
+- add-words:
+    id: cal.1961-01-11.rules
+    after: end
+    words: 'Javits, before the vote: the motion is "tantamount to a motion to kill"; a yea gives up the power to pass effective civil rights legislation. Democrats split 32–31. Also referred, by voice vote, eight other resolutions, among them S. Res. 5, Case''s S. Res. 6 (germaneness) and Clark''s S. Res. 9–14.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
+- check:
+    id: cal.1961-01-11.rules
+    text: 'Check: CQ, 31, prints "Republicans 18-55"; 18–15 by the 50–46 total.'
+- names:
+    id: cal.1961-01-11.rules
+    names:
+    - Javits
+    - Case
+    - Clark
+    tags:
+    - name:javits-jacob-k
+    - name:case-francis-h
+    - name:clark-joseph-s
+- add:
+    entry:
+      id: cal.1961-01-11.rules-2
+      when: Jan. 11
+      date: '1961-01-11'
+      place: washington
+      thread: rules
+      c: 'Rayburn, to a news conference: he will enlarge the Rules Committee from 12 to 15, ten Democrats to five Republicans, rather than remove a member, "painless" and "a way to embarrass no one"; a Democratic caucus next week is to direct its Rules members to bring the resolution to the floor. Democrats added must have backed Kennedy, one perhaps a "moderate Southerner -- like myself." Earlier that day Smith, the chairman, says he opposes any plan to "pack" the committee.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 31 (the sitting members reappointed). Names: Rayburn, Smith, Kennedy.'
+      tags:
+      - name:rayburn-sam
+      - name:smith-howard-w
+      - name:kennedy-john-f
+- cite:
+    id: cal.1961-01-12.program
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
+    'on': Eisenhower's last State of the Union, in writing, read in the House. The eight years reviewed.
+- add-words:
+    id: cal.1961-01-12.program
+    after: The eight years reviewed.
+    words: America is strong, but the continuing Communist menace abroad leaves "little room for complacency," and problems, unlike administrations, rarely have terminal dates. A new economic vitality without inflation; spending raised to meet duties abroad and at home; for the first time in peacetime, forces sufficient to deter and if need be destroy predatory forces. The second time in eight years not delivered in person.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 31'
+- check:
+    id: cal.1961-01-12.program
+    text: 'Check: CQ, Jan. 13, 1961, 31 and iv, applies "little room for complacency" to the Communist menace abroad; its text of the message (55) says it of the economy.'
+- cite:
+    id: cal.1960-10-09.testing
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
+    'on': If elected he will not be the first to test in the atmosphere, will direct "vigorous negotiation" at Geneva, set a time limit, and have the AEC prepare for underground tests;
+- add-words:
+    id: cal.1960-10-09.testing
+    after: end
+    words: If the Geneva talks have ended before Jan. 20, he will at once invite Britain, France and the Soviet Union to a new conference, and he would invite the industrial nations able to make nuclear weapons to seek international control of weapons-grade material and weapons.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
+- check:
+    id: cal.1960-10-09.testing
+    text: 'Check: CQ, 32, dates the letter to Murray Oct. 10.'
+- add-words:
+    id: cal.1960-10-23.elections-1960-kennedy-5
+    after: end
+    words: He promises an arms control research institute under the President, planning to turn the economy from war to peace, and disarmament as the President's own concern.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
+- add-words:
+    id: cal.1960-09-20.elections-1960-kennedy
+    after: end
+    words: He says the next President must send Congress at once a special message asking funds for a nuclear retaliatory power second to none, and ask the NATO allies, perhaps Japan too, to join in approaching each underdeveloped region for U.N. development plans.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–33'
+- add-words:
+    id: cal.1960-09-14.elections-1960-kennedy
+    after: end
+    words: Unless the United States takes the lead in the U.N. and channels more ideas, programs and delegable power to it, its last hope for peace may be lost.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
+- add-words:
+    id: cal.1960-10-21.elections-1960
+    after: end
+    words: He would not go to a summit until a meeting of minds on Berlin, outer space or disarmament, nuclear testing included, seems possible.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
+- add-words:
+    id: cal.1960-10-18.elections-1960-3
+    after: end
+    words: He promises to rebuild the diplomatic corps with skilled men chosen for ability, not the size of their campaign contributions.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
+- cite:
+    id: cal.1960-08-06.immigration
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
+    'on': '"I shall insist that this pledge be given high priority."'
+- cite:
+    id: cal.1960-10-07.elections-1960
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+    'on': 'questions on any subject. Quemoy and Matsu: Kennedy would draw the line at Formosa and not risk war for islands "not strategically defensible"; Nixon "completely" disagrees. Kennedy calls Quemoy and Matsu militarily worthless and, lying in a mainland harbor, indefensible;'
+- add-words:
+    id: cal.1960-10-07.elections-1960
+    after: end
+    words: 'CQ: Kennedy would also strengthen the Development Loan Fund.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33–34'
+- cite:
+    id: cal.1960-10-07.elections-1960
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33–34'
+    'on': he would consult the Nationalists, ask no withdrawal under guns, and keep commitments, Berlin's too.
+- add-words:
+    id: cal.1960-10-08.elections-1960-kennedy-2
+    after: end
+    words: 'He sets out a five-part program for Africa: ally with its nationalism; make the U.N. the central instrument there, cooperating fully in its aid, sending first-rate men to the U.S. Mission and encouraging Americans into the Secretariat; bring many more African students; a multination education fund; send experts and educators; a multilateral development loan fund borne by the Western allies; and private investment, helped by more consular services.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33–34'
+- add-words:
+    id: cal.1960-09-21.africa
+    after: end
+    words: He would convene experts in January to work out an African educational system.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+- add-words:
+    id: cal.1960-10-12.elections-1960-kennedy
+    after: end
+    words: He would use surpluses and farm technology against African famine and train African farmers, and would wipe out discrimination against Negroes at home, African diplomats' trouble finding homes in Washington included.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+- add-words:
+    id: cal.1960-10-13.elections-1960
+    after: end
+    words: Kennedy says the United States must meet its commitments in Berlin; that an attack on Formosa and the Pescadores, or action indicating one, means war under the treaty; and that all depletion allowances, oil's included, should be gone over and loopholes closed.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34, 40–41'
+- cite:
+    id: cal.1960-10-06.cuba
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+    'on': he has "no basic disagreement with the President's policies of recent months," would work through the OAS, and would defend Guantanamo "under all circumstances."
+- add-words:
+    id: cal.1960-10-06.cuba
+    after: end
+    words: He would resist further Communist encroachment through a stronger OAS, encourage those Cubans resisting Castro, and keep seeking reparation for seized American property.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+- add-words:
+    id: cal.1960-10-15.cuba
+    after: end
+    words: He calls for a major broadcast program for Cuba, and says the exiles and rebels are its real voice and should not be handicapped by the immigration and Justice authorities.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+- cite:
+    id: cal.1960-10-20.cuba
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34'
+    'on': Kennedy's statement on Cuba. The embargo too little and too late. "We must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro." The embargo is "a dramatic but almost empty gesture" that will only increase Castro's dependence on the Soviets;
+- add-words:
+    id: cal.1960-10-18.latin-america
+    after: end
+    words: He promises constant consultation with Latin America; support for democracy, free elections and the OAS Human Rights Commission and an end to warm backing of dictators; long-term development loans, planned with the states and financed also from their revenue; stable commodity prices; aid to land reform; private investment, with agreements to protect it; more technical assistance and student exchange; more Voice of America broadcasts in Spanish and Portuguese; an arms control agreement for South America; a stronger OAS; and Latin American policy flowing from the President and Secretary of State.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 34–35'
+- cite:
+    id: cal.1960-08-26.middle-east
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35'
+    'on': The new President to reaffirm friendship for all the peoples of the Middle East, to guarantee the tripartite declaration of 1950 against any aggressor, and to call the leaders of Israel and the Arab States into conference.
+- add-words:
+    id: cal.1960-08-26.middle-east
+    after: end
+    words: He says the White House must lead the maritime powers to end all discrimination at the Suez Canal, and that he will waste no time in calling the conference.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35'
+- check:
+    id: cal.1960-08-26.middle-east
+    text: 'Check: CQ, 35, dates the New York speech Aug. 25.'
+- cite:
+    id: cal.1960-10-01.elections-1960-kennedy-3
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35–36'
+    'on': The excerpts printed set out seven points, among them his Battle Act amendment (lost by one vote in the 85th Congress, passed by the Senate in the 86th, dead in the House), no recognition of Soviet domination, and the frozen zlotys to rebuild the Warsaw Castle.
+- add-words:
+    id: cal.1960-10-01.elections-1960-kennedy-3
+    after: end
+    words: His points also include investment and refuge for Poles; Eastern Europe's return to all-European projects; and a national library.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35–36'
+- cite:
+    id: cal.1960-11-02.peace-corps
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+    'on': Kennedy at the Cow Palace, San Francisco, proposes "a peace corps of talented young men and women," three years abroad, "as an alternative or as a supplement to peacetime selective service."
+- add-words:
+    id: cal.1960-11-04.elections-1960-kennedy
+    after: end
+    words: He proposes a peace corps of men and women of every age, trained in the language and customs of the nations they help.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-09-05.elections-1960-kennedy-3
+    after: end
+    words: 'He promises prompt action on automation: a conference of industry, unions and government; technical aid to firms converting; a wider U.S. Employment Service; much larger job training, with full unemployment pay during it; and full employment restored as a national priority.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-09-19.elections-1960-kennedy
+    after: end
+    words: He reaffirms that within 60 days of election he would send Congress a program to revive West Virginia and other neglected areas, and promises special attention to hard-hit industries like coal.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36, 39–40'
+- check:
+    id: cal.1960-09-19.elections-1960-kennedy
+    text: 'Check: CQ, 36, dates the coal pledge Sept. 20.'
+- add-words:
+    id: cal.1960-10-09.elections-1960-kennedy
+    after: end
+    words: He says the next Democratic administration will address the steel problem seriously.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-10-30.elections-1960-kennedy
+    after: end
+    words: He pledges himself and the party to seek 82 million jobs by 1968.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-09-19.labor-2
+    after: end
+    words: 'He would replace Taft-Hartley''s emergency-dispute provisions: critical industries to set their own settlement procedures in advance, the President to have a free choice of measures if they fail, compulsory arbitration rejected.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-08-30.jobs-and-wages
+    after: end
+    words: He says he will take to the people his goal of a $1.25 minimum wage.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-09-26.elections-1960-debates-11
+    after: end
+    words: Kennedy is not satisfied that men like Jimmy Hoffa, at the head of the largest union, are still free.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36'
+- add-words:
+    id: cal.1960-11-01.elections-1960-kennedy-3
+    after: end
+    words: He pledges that medical care for the aged through Social Security will head his agenda, and be sent to Congress within 30 days of his taking office.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 36–37'
+- add-words:
+    id: cal.1960-08-14.medicare
+    after: end
+    words: His points also include higher Social Security benefits keeping ahead of prices, a higher earnings limit, a program to use older people's skills, housing for the aged, fewer left needing assistance, research on the chronic diseases of age, and more for widows and children.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+- add-words:
+    id: cal.1960-09-16.elections-1960-kennedy-2
+    after: end
+    words: He would provide rehabilitation as well as care for those in institutions.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+- add-words:
+    id: cal.1960-10-24.elections-1960-kennedy
+    after: end
+    words: He would have community facilities for early detection of the diseases of the aged, and federal help to local home, nutrition and health services.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+- cite:
+    id: cal.1960-10-18.elections-1960-kennedy-5
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+    'on': 'Letter from Kennedy to Mrs. Randolph Guggenheimer, president of the National Committee for the Day Care of Children, read at the opening of the National Conference on Day Care: Federal provision for day care centers for the children of working mothers.'
+- add-words:
+    id: cal.1960-10-18.elections-1960-kennedy-5
+    after: end
+    words: He also calls for federal leadership against juvenile delinquency and a wider child welfare program.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+- add-words:
+    id: cal.1960-11-02.elections-1960-4
+    after: end
+    words: He says a Democratic Congress will pass school construction and teachers' salary bills in 1961, and proposes an educational extension service in HEW and a federal student loan insurance act on the Massachusetts model.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+- cite:
+    id: cal.1960-09-07.elections-1960-kennedy-5
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+    'on': 'Kennedy, to a crowd of more than 5,000: emergency action on education, a massive construction program for public schools and colleges, Federal aid to raise teachers'' salaries, a scholarship program and more support of basic research;'
+- add-words:
+    id: cal.1960-09-07.elections-1960-kennedy-5
+    after: end
+    words: He would give loans and matching grants for college dormitories, classrooms, libraries and laboratories, and restore the federal-state scholarships dropped from the National Defense Education Act, for at least 20,000 students.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+- cite:
+    id: cal.1960-10-16.elections-1960-kennedy-6
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37'
+    'on': 'Statement on Federal aid for vocational education: Kennedy favors the full authorized appropriations, with grants-in-aid through State boards;'
+- add-words:
+    id: cal.1960-10-10.elections-1960-kennedy-2
+    after: end
+    words: He promises federal grants to medical, dental and public health schools, loans and scholarships for medical students, a world health center, grants to renovate hospitals, more medical research and a larger rehabilitation effort, 2 million disabled who could be rehabilitated against 88,000 provided for.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 37–38'
+- add-words:
+    id: cal.1960-10-23.elections-1960-kennedy-4
+    after: end
+    words: If elected he will give the farm problem top priority in the opening weeks; his program, he says, will bring no significant rise in food prices next year.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
+- add-words:
+    id: cal.1960-09-22.farm-2
+    after: end
+    words: He promises parity of income mainly through supply management worked out with producers, full school lunches, food stamps and food distribution, an expanded Food for Peace program from 1961, and soil conservation run by local farmers.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
+- add-words:
+    id: cal.1960-08-21.elections-1960-kennedy
+    after: end
+    words: He says the farm program must include a long-range program for low-income farms, credit, research and new rural industries.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
+- add-words:
+    id: cal.1960-09-06.farm
+    after: end
+    words: The program must cut wheat output below consumption by bushel and acreage controls, lower support and storage costs, protect other crops and other wheat countries, and raise farm income.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
+- add-words:
+    id: cal.1960-09-17.elections-1960-kennedy
+    after: end
+    words: He pledges to continue the tobacco program and to widen tobacco markets abroad.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38'
+- add-words:
+    id: cal.1960-11-03.elections-1960-kennedy-6
+    after: end
+    words: He says the Democratic farm program will give parity of income, raise farm income in the 1961–62 marketing year and save the Treasury about $1 billion a year.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 38–39'
+- cite:
+    id: cal.1960-09-22.elections-1960-kennedy-4
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+    'on': Kennedy proposes "a nine-point program" for resource development, to begin in January 1961;
+- add-words:
+    id: cal.1960-09-22.elections-1960-kennedy-4
+    after: end
+    words: 'The points: reverse "no new starts" at once; authorize the Paradise-Knowles project; put public-interest men in the FPC, Interior and REA; a Council of Resources and Conservation Advisors; capital budgeting; restore the REA; fight water pollution; regain the lead in atomic development; apply science to evaporation, weather, snow packs and desalting.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- add-words:
+    id: cal.1960-09-03.elections-1960-kennedy-5
+    after: end
+    words: He sees the greatest dam in the free world at Rampart Canyon.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- add-words:
+    id: cal.1960-09-07.elections-1960-kennedy-2
+    after: end
+    words: 'He says a Democratic timber and housing program will be in action in 1961: more forest management and access roads; price reports, fire insurance, advice, quality standards and small-lot timber sales for small owners and loggers; and FHA mortgage insurance reformed to build housing at all incomes.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- add-words:
+    id: cal.1960-09-08.elections-1960-kennedy
+    after: end
+    words: He would reassert public rights in the public domain, keep the public preference clause and defend the TVA, the Columbia Basin and the Central Valley.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- add-words:
+    id: cal.1960-09-13.elections-1960-kennedy-8
+    after: end
+    words: He promises to give the green light to developing the Red River Valley.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- add-words:
+    id: cal.1960-09-21.elections-1960-kennedy-3
+    after: end
+    words: He backs the Cordell Hull and Barkley dams, approved but unstarted, and the Percy Priest dam, awaiting a cost ratio.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- cite:
+    id: cal.1960-10-10.cities-and-housing
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 35, 39'
+    'on': 'Kennedy proposes a "10-year Federal-local action program" on urban renewal, housing, mass transportation, pollution and recreation, and a Cabinet department for urban development: "The cities and suburbs of America deserve a seat at the Cabinet table."'
+- add-words:
+    id: cal.1960-10-10.cities-and-housing
+    after: end
+    words: He also calls for long-term federal commitment to urban renewal, half again as many new homes a year, middle-income, elderly and minority housing, and unified transportation planning as a condition of aid.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 39'
+- add-words:
+    id: cal.1960-09-28.elections-1960-kennedy-5
+    after: end
+    words: For depressed areas he would spur national growth, give idle areas priority in federal procurement and pass and sign the twice-vetoed depressed areas bill.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- add-words:
+    id: cal.1960-10-28.elections-1960-kennedy-6
+    after: end
+    words: For depressed areas he would set up an agency to buy industrial mortgages, order all agencies to give them priority, back a Youth Conservation Corps, and join Pennsylvania against mine flooding and subsidence.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- add-words:
+    id: cal.1960-09-15.elections-1960-kennedy-8
+    after: end
+    words: He would reverse tight money and high interest rates and make the public investments on which private investment rests.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- add-words:
+    id: cal.1960-10-12.economy
+    after: end
+    words: He would run surpluses in boom times and deficits when unemployment is high, keep the Federal Reserve's constitution, and have the President lead for price stability without controls.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- add-words:
+    id: cal.1960-10-14.elections-1960-kennedy-11
+    after: end
+    words: He would set up a committee of industry, labor and scholars on national economic goals.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- check:
+    id: cal.1960-10-14.elections-1960-kennedy-11
+    text: 'Check: CQ, 40, dates the Saginaw pledge Oct. 15.'
+- add-words:
+    id: cal.1960-10-17.elections-1960-kennedy-4
+    after: end
+    words: He says monetary policy must be geared to production and foreign policy to balance payments, the country unable to afford a gold drain forever.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- cite:
+    id: cal.1960-10-31.economy
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+    'on': 'Kennedy on the balance of payments, at Philadelphia: "If elected President I shall not devalue the dollar from the present rate."'
+- add-words:
+    id: cal.1960-10-31.economy
+    after: end
+    words: He also promises negotiations against barriers to American goods and foreign capital, asks Western Europe to share free-world burdens, would economize in Defense procurement and accounting, work with labor and management on wages and prices, and speed depreciation and tax revision for plant investment.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- add-words:
+    id: cal.1960-11-05.elections-1960-kennedy-3
+    after: end
+    words: He announces he will appoint a consumer counsel in the Office of the President.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 40'
+- add-words:
+    id: cal.1960-11-05.elections-1960-kennedy-11
+    after: end
+    words: He will get the country to work, not ignore party leadership, keep the people's confidence, act and take responsibility, work full time, fight for his legislation, and give 1,000 days of exacting leadership, not only 100.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+- add-words:
+    id: cal.1960-10-17.elections-1960-5
+    after: end
+    words: He would restore moral leadership; send Congress one conflict-of-interest code; reform the regulatory agencies; bar officials' private gain, gifts and dealings with those they regulate, unrefusable gifts going to the Smithsonian or agencies; bar ex parte contacts off the record; be the consumer's lobbyist; appoint by ability without regard to race, creed or sex; fill State and Defense posts from both parties and career men, who will not campaign; and prefer men who will stay.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+- add-words:
+    id: cal.1960-08-30.elections-1960-kennedy
+    after: end
+    words: He says the test for key national security posts should be talent and dedication, not party.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+- check:
+    id: cal.1960-08-30.elections-1960-kennedy
+    text: 'Check: CQ, 41, dates these words to a Washington press conference of Aug. 20.'
+- add-words:
+    id: cal.1960-10-14.elections-1960-kennedy-7
+    after: end
+    words: He says the next President should use Eisenhower's talents for world peace.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+- add-words:
+    id: cal.1960-09-08.elections-1960
+    after: end
+    words: 'He says the President must draft civil rights bills, send them and fight for them: a stronger Civil Rights Commission, Attorney General power over all rights, no poll taxes or literacy tests, anti-bombing and anti-lynching laws; an order against discrimination in federally assisted housing, the government contracts committee revived, and no office barred by color.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
+- check:
+    id: cal.1960-09-08.elections-1960
+    text: 'Check: CQ, 42, dates the Los Angeles speech Sept. 10.'
+- cite:
+    id: cal.1960-09-09.elections-1960-kennedy-10
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
+    'on': 'Message to the Chinese-American Businessmen''s Committee dinner, Chicago, from Kennedy, who cannot attend: the Democratic platform on discrimination in housing, jobs and education, and a Federal Bureau of Intergroup Relations.'
+- add-words:
+    id: cal.1960-10-12.elections-1960-2
+    after: end
+    words: He calls the conference the first of a long series and promises presidential leadership to bring compliance with school desegregation.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
+- cite:
+    id: cal.1960-10-21.women
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
+    'on': He will interpret the Democratic platform to bring about, "through concrete actions including the adoption of the equal rights for women amendment, the full equality for women."
+- add-words:
+    id: cal.1960-10-16.elections-1960-kennedy-7
+    after: end
+    words: He says the Executive has full power to provide the right to vote, and that a major effort in 1961 should make sure everyone has it.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'
+- add-words:
+    id: cal.1960-09-11.elections-1960-kennedy-2
+    after: end
+    words: He says only a policy that keeps America the strongest country, not one of ceilings set at the Budget Bureau or a balanced budget, will convince Khrushchev.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 32'
+- check:
+    id: cal.1960-09-11.elections-1960-kennedy-2
+    text: 'Check: CQ, 32, dates the San Diego words Sept. 12; APP''s advance text of the U.S. Grant Hotel remarks, Sept. 11, has them.'
+- cite:
+    id: cal.1960-09-06.elections-1960
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+    'on': 'Kennedy: the people "want this country to begin to move again."'
+- add-words:
+    id: cal.1960-09-08.elections-1960-kennedy-3
+    after: end
+    words: He assures them that if successful "we are going to move again," in the valley and around the globe.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+- add-words:
+    id: cal.1960-09-02.elections-1960-kennedy-3
+    after: end
+    words: He says the world around the country cannot be parted from efforts at home to move ahead.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 41'
+- add:
+    entry:
+      id: cal.1960-09-14.defense-4
+      when: Sept. 14
+      date: '1960-09-14'
+      place: nyc
+      thread: defense
+      also:
+      - elections-1960-kennedy
+      c: 'Kennedy, by CQ''s list, at New York: a continuous airborne alert, Hound Dog missiles, Atlas bases and crash programs for Polaris and Minuteman; more mobile conventional forces, the airlift carrying only one division and the M-1 rifle and M-48 tank old; a reorganized Defense Department with the Joint Chiefs made a defense-level staff; and no cut in present commitments to freedom: "I have never believed in retreating under fire."'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–33. Check: APP''s advance text of the American Legion speech at Miami Beach, Oct. 18, has these words ([APP](https://www.presidency.ucsb.edu/documents/excerpts-speech-senator-john-f-kennedy-american-legion-convention-miami-beach-fl-advance)). Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- cite:
+    id: cal.1960-10-23.immigration
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
+    'on': Kennedy suggests looking beyond to abolishing the national origins quota system.
+- add-words:
+    id: cal.1960-10-23.immigration
+    after: end
+    words: 'Kennedy, as the *New York Times* quotes him: a more equitable method of regulating immigration to replace it.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 33'
+- to-check:
+    id: cal.1960-10-23.immigration
+    add: '*New York Times*, Oct. 24, 1960 (cited by [[w.cq-weekly-report]], Jan. 13, 1961, 33)'
+- add:
+    entry:
+      id: cal.1960-10-09.farm
+      when: Oct. 9
+      date: '1960-10-09'
+      thread: farm
+      also:
+      - elections-1960-kennedy
+      c: 'Kennedy''s pamphlet *Agricultural Policy for the New Frontier*: a yearly report to Congress on the world''s food deficiency and the U.S. share of meeting it, with a plan; a second International Conference on Food and Agriculture; a review of family-farm and cooperative credit; a second Magna Carta for cooperatives against punitive taxation.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 38. The day: [APP](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-agricultural-policy-for-the-new-frontier) (dated Oct. 9, 1960). Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-10-10.economy-3
+      when: Oct. 10
+      date: '1960-10-10'
+      thread: economy
+      also:
+      - elections-1960-kennedy
+      c: 'Kennedy, in a statement: small business should get more of the new techniques and ideas from government research, and a more active Small Business Administration to ease its present strains.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 40. [APP](https://www.presidency.ucsb.edu/documents/senator-john-f-kennedys-views-business-problems) (his views on business problems, Oct. 10, 1960). Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-09-09.states-and-cities
+      when: Sept. 9
+      date: '1960-09-09'
+      thread: states-and-cities
+      also:
+      - elections-1960-kennedy
+      c: 'Kennedy to W. John Kenny, chairman of the District Democratic Central Committee: if elected he will use the full power of the executive branch to assure early enactment of District home rule.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 42. [APP](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-letter-w-john-kenney-chairman-the-democratic-central) (the statement of the letter, Kennedy and Johnson pledging). Names: Kennedy, Kenny.'
+      tags:
+      - name:kennedy-john-f
+      - name:w-john-kenny
+- add:
+    entry:
+      id: cal.1960-10-07.latin-america-6
+      when: Oct. 7
+      date: '1960-10-07'
+      thread: latin-america
+      also:
+      - elections-1960-kennedy
+      c: 'Kennedy, in *Vision*: the Americas should consider a consultative system on all important hemispheric problems, meeting often on questions the OAS does not cover.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 35 (the list of committees and agencies proposed; not among the numbered promises). To check: *Vision*, Oct. 7, 1960. Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1961-01-13.transition-and-staff-2
+      when: Jan. 13
+      date: '1961-01-13'
+      place: washington
+      thread: transition-and-staff
+      also:
+      - elections-1960-kennedy
+      c: 'CQ lists 220 policy statements Kennedy made from his acceptance speech of July 15 to the eve of the election that he implicitly or explicitly promised to carry out: National Security 15, Foreign Policy 54, Labor and Welfare 41, Agriculture 21, Natural Resources 24, Commerce 14, Economic Policy 16, General Government and Judiciary 35. It sets apart seven priorities: farm, care for the aged within 30 days, school construction, naturalized citizens, retaliatory power, an African education conference and West Virginia.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 32–42 (the list; priorities, 33). Each statement is told at its day. Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-12-17.medicare
+      when: Dec. 17
+      date: '1960-12-17'
+      thread: medicare
+      c: Wilbur J. Cohen, the President-elect's task force head on care for the aged and a consultant to the White House Conference on Aging, writes to Eisenhower that the conference seems about to be "manipulated by organized medicine."
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43 (made public Jan. 4). See [[cal.1961-01-04.medicare]]. Names: Cohen, Eisenhower.'
+      tags:
+      - name:cohen-wilbur-j
+      - name:eisenhower-dwight-d
+- add:
+    entry:
+      id: cal.1961-01-04.medicare
+      when: Jan. 4
+      date: '1961-01-04'
+      thread: medicare
+      c: Cohen announces he will not attend the Conference on Aging and makes his letter to Eisenhower public; Askey, president of the American Medical Association, answers that the charges are false and calls him "an exponent of socialized medicine."
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43. See [[cal.1960-12-17.medicare]]. Names: Cohen, Askey, Eisenhower.'
+      tags:
+      - name:cohen-wilbur-j
+      - name:e-vincent-askey
+      - name:eisenhower-dwight-d
+- add:
+    entry:
+      id: cal.1961-01-09.medicare-2
+      when: Jan. 9
+      date: '1961-01-09'
+      place: washington
+      thread: medicare
+      c: 'The White House Conference on Aging opens, 2,600 delegates. Eisenhower, who in 1960 opposed the Social Security approach, takes issue with those who say there should be no conference because others attend. Pat McNamara: AMA delegates are placed to make the conference seem against care tied to Social Security. Folsom, in a work group, backs it under Social Security as "the logical plan"; Arthur Larson too, for "maximum individual freedom." Meany: the AMA has spent two years in "negative and hostile criticism"; Ludwig of the AMA calls Meany''s campaign "smear and hostility," some labor leaders more interested in socialized medicine than in helping the old.'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43. See [[cal.1961-01-09.medicare]]. Names: Eisenhower, McNamara, Folsom, Larson, Meany, Ludwig. Check: the days of the Folsom, Larson, Meany and Ludwig words, told under Jan. 9.'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:mcnamara-patrick-v
+      - name:folsom-marion-b
+      - name:larson-arthur
+      - name:meany-george
+      - name:j-lafe-ludwig
+- add:
+    entry:
+      id: cal.1961-01-10.medicare
+      when: Jan. 10
+      date: '1961-01-10'
+      place: washington
+      thread: medicare
+      c: The seven work groups of the conference's Income Maintenance Section, the only ones allowed to recommend on financing care, together back medical aid tied to Social Security, 96–77.
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43. See [[cal.1961-01-09.medicare]].'
+- add:
+    entry:
+      id: cal.1961-01-11.medicare
+      when: Jan. 11
+      date: '1961-01-11'
+      place: washington
+      thread: medicare
+      c: The Income Maintenance Section, chaired by Schottland, accepts the work groups' recommendation, 170–99, making it conference policy. The Health and Medical Care Section, under AMA president-elect Leonard Larson, then votes 165–122 that care under Social Security is "unnecessary and undesirable"; Kean, chairman of the conference's advisory committee, after meeting Larson and Schottland rules that financing is the Income Maintenance Section's alone, and the dissent is struck.
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 43 (which prints "Shottland"). See [[cal.1961-01-09.medicare]]. Names: Schottland, Larson, Kean. Check: CQ spells Schottland "Shottland".'
+      tags:
+      - name:schottland-charles-i
+      - name:leonard-w-larson
+      - name:robert-w-kean
+- add-words:
+    id: cal.1961-01-09.transition-and-staff-2
+    after: end
+    words: Surrey's report to the President-elect, "Tax Policy for 1961", is not released; by the *Wall Street Journal* it proposes an investment credit rather than faster depreciation, repeal of loopholes such as the 4 percent dividend credit, and withholding on dividends and interest.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 44'
+- also:
+    id: cal.1961-01-09.transition-and-staff-2
+    add:
+    - economy
+- add:
+    entry:
+      id: cal.1961-01-05.economy-2
+      when: Jan. 5
+      date: '1961-01-05'
+      place: washington
+      thread: economy
+      c: 'Commerce releases family income figures: up 78.3 percent from 1947 to 1959, from $3,031 to $5,417 a year, or 35 percent, about $4,000 to $5,400, in 1959 dollars. Of 45 million families, 5.5 million had $10,000 or more in 1959, 19.5 million $5,000 to $10,000, 10 million $3,000 to $5,000 and 10 million less than $3,000. White families rose from $3,157 to $5,643 (79 percent), non-white from $1,614 to $2,917 (81 percent).'
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 42.'
+- add:
+    entry:
+      id: cal.1960-12-02.school-aid
+      when: Dec. 2
+      date: '1960-12-02'
+      thread: school-aid
+      c: The Internal Revenue Service rules (Ruling 60-370) on the tax treatment of gifts to colleges under life income trusts, which the President-elect's education task force asks it to rescind as discouraging private giving.
+      n: '[[w.cq-weekly-report]], Jan. 13, 1961, 45. See [[cal.1961-01.school-aid]].'
+- edit:
+    id: cal.1961-01-09.medicare
+    base: e79cad4c
+    set:
+      n: '[[w.cq-weekly-report]], Jan. 1, 1960, 23. [[w.cq-weekly-report]], Nov. 25, 1960, ii. [[w.cq-weekly-report]], Dec. 2, 1960, ii. [[w.cq-weekly-report]], Dec. 16, 1960, ii. [[w.cq-weekly-report]], Dec. 23, 1960, ii. [[w.cq-weekly-report]], Dec. 30, 1960, 2014-2015 (the plan of the conference). [[w.cq-weekly-report]], Jan. 6, 1961, ii; [[w.cq-weekly-report]], Jan. 13, 1961, 43.'
+    settles:
+    - 'Check: that it met on those days.'
+- add-words:
+    id: cal.1961-01-09.medicare
+    after: end
+    words: It meets Jan. 9–12 and, unexpectedly, declares Social Security should be the basic means of financing health care for the aged. It also asks benefits that follow prices, wages and productivity; a looser retirement and earnings test; more public housing for the aged; a commission on aging in each State; grants for rehabilitation; housing loans raised from $20 million to $100 million a year; more public assistance, nursing-home and hospital funds; nursing-home standards; and an end to age discrimination in government contracts.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 43'
+- add-words:
+    id: cal.1961-01-05.economy
+    after: end
+    words: 'Its report, "Prospects and Policies for the 1961 American Economy": a recession, curable within 1961 with government action, unemployment about 6 percent at best and possibly beyond 7.5; spend $3 billion to $5 billion more in fiscal 1962 on defense procurement, foreign aid, schools, urban renewal, health and welfare, unemployment pay, public works and highways, area and resource development, and ease mortgage rates, with no massive make-work program; monetary policy constrained by the gold drain; if the slump deepens, a temporary tax cut of 3 or 4 points.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 44'
+- cite:
+    id: cal.1961-01.school-aid
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 45'
+    'on': Hovde and members of his task force on education give the President-elect their report;
+- add-words:
+    id: cal.1961-01.school-aid
+    after: end
+    words: 'Also asked: fellowships, loans and a guaranteed loan program under the National Defense Education Act, its disclaimer affidavit (not the loyalty oath) dropped; loans and grants of at least $500 million the first year for college buildings and more college housing loans; aid for educational television; a presidential advisory committee on education; the Internal Revenue ruling on gifts to colleges rescinded; research contracts that do not cost colleges money. No national scholarships. The members: Hovde, John Gardner, Alvin Eurich, Francis Keppel, Benjamin Willis, Russell Thackrey. Kennedy says the report "illuminated various areas that need consideration by Congress"; CQ calls the urban aid the first such proposal.'
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 45'
+- names:
+    id: cal.1961-01.school-aid
+    names:
+    - Hovde
+    - Gardner
+    - Eurich
+    - Keppel
+    - Willis
+    - Thackrey
+    tags:
+    - name:frederick-hovde
+    - name:gardner-john-w
+    - name:alvin-eurich
+    - name:keppel-francis
+    - name:willis-benjamin-c
+    - name:russell-thackrey
+- add-words:
+    id: cal.1961-01-09.transition-and-staff
+    after: end
+    words: History, he says, will judge officeholders by four questions, of courage, judgment, integrity and dedication; he hopes these will mark the government's conduct "in the four stormy years that lie ahead," and asks help and prayers. A government, he says, cannot be chosen merely on color, creed or party, nor do competence, loyalty and stature alone suffice; of those to whom much is given, much is required.
+    item: '[[w.cq-weekly-report]], Jan. 13, 1961, 42'

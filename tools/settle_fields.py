@@ -14,7 +14,7 @@ STYLE (keep it):
  4. Numbered parts (`cuts`) both sides gave to one line, where the line itself is not open: one side numbered the old
     line's parts, the other took the old line as one part and put new words after it. The first side's parts stand, each
     new part takes the next number, and the second side's rows follow (join_cuts). Any other case is left. An open line
-    whose cuts do not fit it cannot be saved, and stops the run at its file: settle that entry by hand and run again.
+    whose cuts do not fit it cannot be saved, and stops the run: settle the lines first (tools/settle_lines.py).
  5. An entry is printed with what was done; the words added at one place by both sides are printed whole, for reading
     (two cites of one document, or one fact told twice, are mended by hand).
 """
@@ -26,8 +26,13 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
+ABBREV = r"(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec|[Nn]os?|[Dd]ocs?|[Vv]ols?|pts?|pp?|n|ch|ed|Rept|Res|Rec|Cong|Pub|St|Mr|Mrs|Dr|Jr|[A-Z])"
+
+
 def words(s):
-    return re.findall(r"\s*\S+?(?=[.;,]?(?:\s|$))|[.;,]", s or "")
+    """The words, a closing stop, comma or semicolon apart; an abbreviation keeps its stop ("Sept. 2" cut at the stop let
+    a cite be put into the middle of a date)."""
+    return re.findall(rf"\s*(?<![^\s])\(?{ABBREV}\.(?=\s)|\s*\S+?(?=[.;,]?(?:\s|$))|[.;,]", s or "")
 
 
 def edits(base, new):
@@ -36,8 +41,33 @@ def edits(base, new):
     return [(i, j, new[a:b]) for tag, i, j, a, b in sm.get_opcodes() if tag != "equal"]
 
 
+def one_piece(base, new):
+    """(place, words) where the new text is the base with one piece put in, else None."""
+    k = len(os.path.commonprefix([base, new]))
+    n = len(new) - len(base)
+    while k and n > 0 and new[k + n:] != base[k:] and new[:k] == base[:k]:
+        k -= 1
+        if new[k + n:] == base[k:]:
+            break
+        if len(base) - k > len(os.path.commonprefix([base[::-1], new[::-1]])):
+            return None
+    if n <= 0 or base[:k] + new[k:k + n] + base[k:] != new:
+        return None
+    j = k                                       # the same piece one letter back, to the space it begins with, so that two
+    while j and not new[j].isspace() and new[j - 1] == new[j + n - 1]:    # pieces put in at one place have one place
+        j -= 1
+    k = j if new[j].isspace() else k
+    return k, new[k:k + n]
+
+
 def merge_text(base, ours, theirs):
     """(text, additions at one place), or (None, why)."""
+    x, y = one_piece(base, ours), one_piece(base, theirs)
+    if x and y and x != y:                               # each side put in one piece: both stand whole, never word by word
+        (i, a), (j, b) = x, y
+        if i <= j:
+            return base[:i] + a + base[i:j] + b + base[j:], [(a.strip(), b.strip())] if i == j else []
+        return base[:j] + b + base[j:i] + a + base[i:], []
     b = words(base)
     o, t = edits(b, words(ours)), edits(b, words(theirs))
     out, both, pos = [], [], 0
@@ -113,7 +143,7 @@ def join_cuts(line, base_src, ours, theirs):
 def main(dry):
     from bib import merge, store
     series = store.Series()
-    left = 0
+    left, secs = 0, {}
     for lst in series.lists.values():
         for sec, e in list(lst.entries()):
             if not e.get("conflict"):
@@ -156,8 +186,10 @@ def main(dry):
                 del new["conflict"]
             if not dry:
                 merge._replace(sec, e, store.normalize_entry(new))
-                series.save_section(sec)
+                secs[id(sec)] = sec
             print(f"settled: {eid}, {len(e['conflict']) - len(keep)} of {len(e['conflict'])}")
+    for sec in secs.values():                                              # each section written once, when all is settled
+        series.save_section(sec)
     print(f"{left} left")
 
 

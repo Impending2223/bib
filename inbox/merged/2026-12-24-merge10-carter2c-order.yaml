@@ -1,0 +1,34 @@
+patch: merge10-carter2c-order
+by: 'merger, Dec. 24, 2026: carter2c, the days in order (C15)'
+ops:
+- follows:
+    id: cal.1972-05-15.assassination-5
+    add:
+    - cal.1972-05-15.assassination
+- follows:
+    id: cal.1972-05-15.assassination-6
+    add:
+    - cal.1972-05.elections-1972
+- follows:
+    id: cal.1972-05-15.assassination-10
+    add:
+    - cal.1972-05-15.assassination-6
+- follows:
+    id: cal.1972-05-15.assassination-11
+    add:
+    - cal.1972-05.elections-1972
+- follows:
+    id: cal.1972-05.intelligence
+    add:
+    - cal.1972-05.elections-1972
+- follows:
+    id: cal.1972-05-16.assassination
+    add:
+    - cal.1972-05-16.elections-1972
+- follows:
+    id: cal.1972-04-04.assassination
+    add:
+    - cal.1972-04-04.elections-1972
+- check:
+    id: cal.1972-05-16.assassination
+    text: 'Check: the book dates the vote May 15, the canvass May 16 ([[cal.1972-05-16.elections-1972]]); a headline of the morning after it would be May 17''s.'

@@ -176,3 +176,21 @@ def test_labels_made_true_to_their_parts():
         ("p-1961Q1", "Jan.–Mar. 1961"), ("p-1961Q1x", "Apr.–Sept. 1961"), ("p-1961Q4", "Oct.–Dec. 1961"),
         ("p-1962", "1962"), ("p-1963", "1963–1969")]
     assert threads.tidy(got) == got
+
+
+def test_a_month_over_budget_in_thirds():
+    """A month over the budget is in thirds, as the calendar's (STYLE 6), none packed with its neighbours; their labels
+    read back, and a later plan leaves them alone."""
+    D = datetime.date
+    sizes = [(D(1960, 7, 1), 50), (D(1960, 7, 10), 50), (D(1960, 7, 11), 60), (D(1960, 7, 31), 5)]
+    ps = threads.plan_parts("us", sizes, 120, start="1960-07-01", stop="1960-08-01", page="places-us")
+    assert [(p["page"], p["from"], p["label"]) for p in ps] == [
+        ("places-us-1960-07-early", "1960-07-01", "Early July 1960"),
+        ("places-us-1960-07-mid", "1960-07-11", "Mid-July 1960"),
+        ("places-us-1960-07-late", "1960-07-21", "Late July 1960")]
+    ps += [{"page": "places-us-1960-08", "from": "1960-08-01", "label": "Aug. 1960"}]
+    assert threads.tidy(ps) == ps
+    assert threads.label_span("Late Feb. 1960") == (D(1960, 2, 20), D(1960, 2, 29))
+    assert [threads.part_index(ps, x) for x in ("1960-07", "1960-07-11", "1960-07-20", "1960-07-21", "1960-08")] == \
+        [0, 1, 1, 2, 3]
+    assert threads.UNIT.sub("", "places-us-1960-07-mid") == "places-us"

@@ -289,7 +289,7 @@ def register_problems(series):
     ev = everyone(series)
     mine = {p_["name"]: p_ for p_ in ev if p_.get("reg")}       # the register's alone, by the name filed under
     held = {key_of(p_["name"]) for p_ in ev if not p_.get("reg")}
-    others = defaultdict(list)                       # a folded word -> (form, key) of a person another source holds
+    others = defaultdict(list)     # a folded word -> (form, key, its two readings folded) of a person another source holds
     for p_ in ev:
         if p_.get("reg") and not any(r_ != 4 for _, r_ in p_["ranks"]):
             continue
@@ -297,8 +297,10 @@ def register_problems(series):
         if natural(p_["name"]):
             fs |= set(name_forms(p_["name"]))
         for f in fs:
+            s_, c_, g_ = (x.strip() for x in f.partition(","))
+            both = (fold(f"{g_} {s_}"), fold(f"{s_} {g_}")) if c_ else (fold(f), fold(f))
             for w in set(fold(f).split()):
-                others[w].append((f, key_of(p_["name"])))
+                others[w].append((f, key_of(p_["name"]), both))
     pp = os.path.join(store.ROOT, "sources", "frus-names", "persons.json")
     listed = set(json.load(open(pp, encoding="utf-8"))) if os.path.exists(pp) else set()
     alias = _CACHE.get("frus-alias", {})
@@ -316,10 +318,8 @@ def register_problems(series):
         for form in [r["name"]] + [f for f in name_forms(r["name"])[1:] if "," not in f]:
             ft = fold(form)
             for w in set(ft.split()):
-                for f, ok in others.get(w, []):
-                    run = f if "," not in f else f"{f.split(',', 1)[1].strip()} {f.split(',', 1)[0].strip()}"
-                    own = f if "," not in f else f"{f.split(',', 1)[0].strip()} {f.split(',', 1)[1].strip()}"
-                    if alias.get(ok) != k and (Linker._token_fits(form, f) or ft in (fold(run), fold(own))):
+                for f, ok, both in others.get(w, []):
+                    if ok not in hits and alias.get(ok) != k and (Linker._token_fits(form, f) or ft in both):
                         hits.add(ok)
         for ok in sorted(hits - apart):
             yield where, f"{k}: {r['name']!r} is a form of {ok}, whom another source holds (one man: leave the row out; another: apart)"
@@ -428,6 +428,7 @@ def bracket_forms(s):
     return [v for o in outs for v in bracket_forms(o)]
 
 
+@functools.lru_cache(maxsize=None)
 def mark_toks(t, keep_first=False):
     """Name words with the marks of transliteration and print folded: diacritics; apostrophes, primes and ʻayns
     ('Sa’ud', 'DʼOrlandi', 'd′Estaing'); hyphens and dashes as spaces; bin as ibn, Abdul and Abdel as Abd; the Arabic
@@ -444,6 +445,7 @@ def mark_toks(t, keep_first=False):
     return tuple(out)
 
 
+@functools.lru_cache(maxsize=None)              # a few thousand names, each asked hundreds of times; not to be changed
 def frus_forms(name):
     """The comparison forms of a listed name: [{sur, given, sfx, paternal}] (given None for a name in its own order),
     one a reading of its bracketed letters. A Spanish or Portuguese surname, paternal and maternal ('Franco
@@ -3344,7 +3346,8 @@ def pages(series, linker, template):
     for p in allp:
         by_letter.setdefault(letter_of(p), []).append(p)
     filed = {key_of(p["name"]): letter_of(p) for p in allp}
-    out, aliases = {}, {}
+    from . import par
+    out, aliases = par.Packed(), {}                  # compressed until they are written (par.py, STYLE 4)
     index = ["<h1>Names</h1>"] + INTRO + [f'<p class="logic">{len(allp):,} persons.</p>']
     seq = PG.names_sequence(sorted(by_letter))       # every page in order: a letter, or its ranges (STYLE 7)
 
@@ -3411,7 +3414,7 @@ def pages(series, linker, template):
         ys[0] = (ys[0][0], ys[0][1] + sum(len(h.encode("utf-8")) + 1 for h in head))
         ys[-1] = (ys[-1][0], ys[-1][1] + sum(len(h.encode("utf-8")) + 1 for h in tail))
         return {"letter": letter_of(p), "name": re.sub(r"<[^>]+>", "", p["name"]), "years": [list(y) for y in ys]}
-    from . import build, par
+    from . import build
     order = []                           # the persons as the pages come to them, their entries made over the
     for L in sorted(by_letter):          # processors (par.py), taken up a page at a time
         for pg in [x[0] for x in seq if x[2] == L]:
@@ -3463,7 +3466,7 @@ def pages(series, linker, template):
             for p in mine:
                 try:
                     if yr:
-                        main.append("\n".join(years_of(p, yr[0])[0][pg]))
+                        main.append("\n".join(years_of(p, yr[0])[0].pop(pg)))      # each piece taken once
                         alone = (key_of(p["name"]), len(main[-1].encode("utf-8")))
                     elif len(mine) == 1 and split:       # alone on a page: measured by year, for the plan
                         head, life, tail = pieces(p)
@@ -3488,10 +3491,10 @@ def pages(series, linker, template):
                             "if(t)location.replace(t);})();</script>")
             if yr:                       # an anchor another page of his years holds, sent there
                 main.append(PG.years_script(yr[1], pg, in_years.get(str(yr[0]["only"]), ({}, {}))[1]))
-            out[f"{pg}.html"] = wrap(template, title, main)
+            out[f"{pg}.html"] = html = wrap(template, title, main)
             if alone and alone[0] in measured:           # the page's bytes around his entry
                 m = measured[alone[0]]
-                m["fixed"] = max(m.get("fixed") or 0, len(out[f"{pg}.html"].encode("utf-8")) - alone[1])
+                m["fixed"] = max(m.get("fixed") or 0, len(html.encode("utf-8")) - alone[1])
         for part in PG.names_parts(L) or []:     # a person in years: his old page forwards (pages.py, STYLE 6)
             if part.get("years"):
                 k = str(part["only"])

@@ -34,7 +34,8 @@ STYLE
     range; none where the page's range holds no placed entry (tools/bib/maps.py, STYLE 4).
  6. The budget (pages.py; pages.yaml `threads:`, written by `./bib pages --plan`): a thread's page over budget is in
     parts by date, a year a part, a year over in quarters, a quarter over in months, small ones in a row packed to the
-    fill; a part `threads-<slug>-<its first unit>` (threads-china-leadership-1960Q1), labelled by its span ("1961",
+    fill; a month over in thirds, as the calendar's is (calsplit.py, STYLE 17; loose.py's thirds), each a part of its own,
+    "places-us-1960-07-mid", "Mid-July 1960" (Dec. 24, 2026: a month of the United States' page passed the budget); a part `threads-<slug>-<its first unit>` (threads-china-leadership-1960Q1), labelled by its span ("1961",
     "1962–1964", "Jan.–Mar. 1960", "Apr. 1966"). The thread's own page is then its index: the head, its parts, and an
     old link sent to the part that holds its anchor's date (`forward`). Each part carries the parts' bar at its head
     and the part before and after at its foot (pages.bar, pages.seam). A part a later plan drops forwards the same way.
@@ -79,7 +80,7 @@ STATEMENT = True          # the thread's statement heads its page (STYLE 5; the 
 INDEX = "threads"
 HREF = re.compile(r'href="#([^"]+)"')
 IDS = re.compile(r'\sid="([^"]+)"')
-UNIT = re.compile(r"-\d{4}(?:Q[1-4]|-\d\d)?x*$")      # a part's unit at the end of its page's name (unit_code)
+UNIT = re.compile(r"-\d{4}(?:Q[1-4]|-\d\d(?:-(?:early|mid|late))?)?x*$")      # a part's unit at the end of its page's name (unit_code)
 MON = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
 
 
@@ -218,11 +219,22 @@ def index_link(lst, slug):
 
 # ---------------------------------------------------------------- the spans of the parts (STYLE 6)
 
+def _third(d):
+    """(which third of its month a day is in, its first day, its last)."""
+    from . import loose
+    return next((k, a, b) for k, (a, b) in enumerate(loose.third_spans(d.year, d.month)) if a <= d <= b)
+
+
 def unit_code(kind, d):
+    if kind == "t":
+        from . import loose
+        return f"{d.year}-{d.month:02d}-{loose.THIRDS[_third(d)[0]]}"
     return {"y": f"{d.year}", "q": f"{d.year}Q{(d.month - 1) // 3 + 1}", "m": f"{d.year}-{d.month:02d}"}[kind]
 
 
 def unit_start(kind, d):
+    if kind == "t":
+        return _third(d)[1]
     if kind == "y":
         return datetime.date(d.year, 1, 1)
     if kind == "q":
@@ -230,19 +242,27 @@ def unit_start(kind, d):
     return datetime.date(d.year, d.month, 1)
 
 
+THIRD = ("Early ", "Mid-", "Late ")             # a third in a part's label: "Early July 1960"
+
+
 def label(lo, hi):
-    """A part's span: "1961", "1962–1964", "Jan.–Mar. 1960", "Oct. 1961–Mar. 1962", "Apr. 1966" (lo, hi: its first
-    and last days)."""
+    """A part's span: "1961", "1962–1964", "Jan.–Mar. 1960", "Oct. 1961–Mar. 1962", "Apr. 1966", "Mid-Apr. 1966" (lo, hi:
+    its first and last days)."""
     whole = lo.month == 1 and lo.day == 1 and hi.month == 12 and hi.day == 31
     if whole:
         return f"{lo.year}" if lo.year == hi.year else f"{lo.year}–{hi.year}"
     a, b = MON[lo.month - 1], MON[hi.month - 1]
+    k, x, z = _third(lo)
+    if (x, z) == (lo, hi):
+        return f"{THIRD[k]}{a} {lo.year}"
     if lo.year == hi.year:
         return f"{a} {lo.year}" if lo.month == hi.month else f"{a}–{b} {lo.year}"
     return f"{a} {lo.year}–{b} {hi.year}"
 
 
 def _end(kind, d):
+    if kind == "t":
+        return _third(d)[2]
     s = unit_start(kind, d)
     if kind == "y":
         return datetime.date(s.year, 12, 31)
@@ -269,6 +289,11 @@ def label_span(text):
     m = re.match(r"^(\d{4})(?:–(\d{4}))?$", text)
     if m:
         return datetime.date(int(m.group(1)), 1, 1), datetime.date(int(m.group(2) or m.group(1)), 12, 31)
+    k = next((i for i, w in enumerate(THIRD) if text.startswith(w)), None)
+    if k is not None:
+        from . import loose
+        got = label_span(text[len(THIRD[k]):])
+        return loose.third_spans(got[0].year, got[0].month)[k] if got else None
     m = _LAB.match(text)
     if not m or m.group(3) not in MON or (m.group(1) or m.group(3)) not in MON:
         return None
@@ -296,7 +321,7 @@ def tidy(ps):
         frm = datetime.date.fromisoformat(str(p["from"]))
         lo, hi = got
         if i or lo < frm:
-            lo = unit_start("m", frm)
+            lo = frm if frm == unit_start("t", frm) else unit_start("m", frm)
         if i + 1 < len(out):
             hi = min(hi, datetime.date.fromisoformat(str(out[i + 1]["from"])) - datetime.timedelta(days=1))
         if hi >= lo and (lo, hi) != got:
@@ -306,7 +331,8 @@ def tidy(ps):
 
 def plan_parts(slug, sizes, target, start=None, page=None, stop=None):
     """[{page, from, label}]: the thread's entries [(date, bytes)] in parts within target (STYLE 6): a year a unit, a
-    year over in quarters, a quarter over in months; units in a row packed while they fit. start: the first part's
+    year over in quarters, a quarter over in months, a month over in thirds; units in a row packed while they fit, a
+    third alone. start: the first part's
     `from` (a part planned again keeps its own); stop: the next part's `from`: an entry of a loose date, set within the
     part by its place, is counted within it. page: the page the parts are of, where not the thread's (a place's:
     placepages.py, STYLE 4)."""
@@ -321,7 +347,7 @@ def plan_parts(slug, sizes, target, start=None, page=None, stop=None):
 
     def cut(kind, ds):
         tot = sum(n for _, n in ds)
-        nxt = {"y": "q", "q": "m"}.get(kind)
+        nxt = {"y": "q", "q": "m", "m": "t"}.get(kind)
         if tot <= target or nxt is None:
             lo = unit_start(kind, ds[0][0])
             units.append((kind, max(lo, first) if first else lo, tot))
@@ -335,7 +361,7 @@ def plan_parts(slug, sizes, target, start=None, page=None, stop=None):
         cut("y", by[k])
     packs = []
     for kind, d, n in units:
-        if packs and packs[-1]["bytes"] + n <= target:
+        if packs and "t" not in (kind, packs[-1]["kind"]) and packs[-1]["bytes"] + n <= target:
             packs[-1]["bytes"] += n
             packs[-1]["hi"] = _end(kind, d)
         else:

@@ -34,7 +34,7 @@ STYLE:
     cal1967-04), then the month's thirds and a third's halves (STYLE 7); Names by surname range within a letter (names-ma-mc.html, labelled "Ma–Mc"); Works by letter;
     the Executive by term, Congress by Congress (their h2 sections, packed in order to the fill; a term too large at
     its h3s, the departments and the agencies; the departments too large between departments); a thread's page by
-    date (a year, a quarter, a month: threads-china-leadership-1960Q1).
+    date (a year, a quarter, a month, a third of one: threads-china-leadership-1960Q1).
  3. Pointers: every link to an anchor on a page that is split goes to the part that holds it, from every page: the
     builders ask here (names_href, works_href), and route() rewrites the rest at the write (as calsplit.route does
     for the calendar). Inside a part, a bare '#X' held by another part goes to that part.

@@ -189,3 +189,66 @@ The list was made by reading the pages through and setting each dated unit again
 - Buckley's "Harold Stassen" line and Rowan's Reader's Digest attack on King (240) are entered by year: their days.
 - The Derby day Douglas-Home was bound for (169) would date the London talk.
 - Not read: the Economist's June 1967 issues (171, 185); Alsop's and Just's Post pieces; Novak on *Firing Line* (195); the newspaper columns and editorials Buchanan quotes; the Pageant and Reader's Digest pieces.
+
+## Pp. 289–380
+
+### Copy and offset
+
+PDF, a scan with an OCR text layer (the scratchpad's books/buchanan; text by page books/txt/buchanan.paged.txt). Printed page = PDF page less 28 from p. 265 on (checked on the page images of PDF 401-408, printed 373-380). The book has no endnotes: the witnesses are those the text and the appendix name.
+
+### Pages read
+
+Printed 289-380, the end of the text (chapters 9-12, the postscript, the acknowledgments, the appendix of documents). The appendix pages were checked on the page images, with Nixon's handwritten notes.
+
+### Cites held up (C29)
+
+The calendar had no cite to the card for these pages before this patch. Where a new cite differs from the line, a Check is on the entry:
+
+- cal.1968-08-21.opinion: p. 317 gives Wallace 21 percent; the Gallup figure in the line is 18.
+- cal.1964-05-19.elections-1964: p. 290 gives Wallace 47 percent.
+- cal.1963-06-11.alabama: p. 289 dates the schoolhouse door June 13; the line has June 11.
+- cal.1967-06.middle-east-six-day-war-aftermath: p. 319 puts the return from Israel on the day Johnson met Kosygin.
+
+Two entries re-dated from the appendix documents (kind: correct): cal.1967.elections-1968-nixon-11 to Oct. 16, 1967 (p. 374); cal.1968-01.elections-1968-nixon to Jan. 8, 1968 (p. 375).
+
+### Register
+
+Rows added to sources/people.yaml: benjamin-welles, bill-gavin, burt-okuley, cynthia-rosenwald, frank-leonard, hahn, jeffrey-hart, john-cooley, jose-torres, linda-underwood, marge-acker, robert-a-hoving, ron-mccoy, spencer-oliver. Joined at the merge: James Wechsler (james-a-wechsler), Philip Potter (philip-potter), Shelley Scarney (shelley-scarney); John M. Bailey was there already.
+
+### Witnesses
+
+New rows: folded (tools/witnesses/fold.py), 27 rows, each not read. Edges for pp. 291-380 appended to sources/witnesses/by-work/buchanan-greatest-comeback.yaml.
+
+### Passed over (C31)
+
+The list was made by setting each page from 289 to 380 beside the lines and cites written from it.
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 298 | 1996 | Buchanan's Marietta rally, the old Governor Maddox on stage | C10: outside the span |
+| 304 | 1973 (five years later) | Buchanan and Buckley's exchange on the "Gardner for Vice President Committee" | C10: outside the span |
+| 317 | four decades later | Gavin recalls Nixon's arm around him, on a speechwriters' panel | C10: outside the span |
+| 324 | years later, in the White House | Moynihan's question what Fordham had produced but FBI agents (no year given) | C10: outside the span, as the page dates it ("Years later") |
+| 333, 355 | 2014 | Buchanan's later judgments on liberalism and on the great Presidents, beyond those put in glosses | C10: outside the span |
+| 343 | half a century later | Mattis at Aspen on the price of support for Israel | C10: outside the span |
+| 365-367 | 1971-74 and after | the postscript's account of the Presidency, Watergate and the resignation; Buchanan's words to Nixon at San Clemente | C10: outside the span |
+| 369 | May 8, 1971 | Buchanan's marriage; the acknowledgments | C10: outside the span |
+
+The 1969 events the postscript names (inaugural, Nov. 3 speech, Agnew's attack on the networks and press, the secret bombing) are in the calendar or in the patch.
+
+### Merge (b18-buchanan-3-merge)
+
+- Folded as repeats: the July 25-29 Harris poll into cal.1968-08-01.opinion; Buckley on Gardner at Montauk into cal.1968-07.elections-1968-nixon-6; cal.1968.elections-1968-nixon-17 (Whalen leaves; Witcover) into cal.1968-08.elections-1968-nixon-23.
+- Already told from pp. 134-135: Nixon's note on the Edward memo (cal.1967-10-17.elections-1968-nixon).
+- Appendix, pp. 373-380, reread on the page images: added Loeb's enclosure and Christmas card (375), Timmons's recollection and the South Carolina convention (378), the marginal note naming Thompson (378). The note on the Dec. 4 memorandum (377) reads "D.C.'s views", not Nixon's own: left with a Check on whose hand and who "D.C." is.
+- The Maddox remark (p. 298) is undated; linked "perhaps" to cal.1967-04-17.democratic-party.
+
+### Leads
+
+#### Facts and figures to check
+
+- LeMay's remark that more were "scorched and boiled and baked to death" at Tokyo on Mar. 9-10, 1945, than at Hiroshima and Nagasaki (p. 350): the page does not say when he said it. Look in LeMay's own writings. Concerns cal.1968-10-03.elections-1968.
+- Agnew's attack on the networks and press (p. 367) is entered as 1969 with a Check for the day.
+- Johnson's "great beast" remark to George Ball (p. 332) is entered as 1968; look for the record of the remark (Ball's memoir).
+- Humphrey with Maddox, the "big house" words (p. 298): day and place to find in the press of 1968.
+- Wallace's April 1968 Gallup share is 9 percent in the book (pp. 291, 304) and 10 in cal.1968-04-21.opinion.

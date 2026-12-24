@@ -31,9 +31,13 @@ entries:
     place: baltimore
     thread: civil-rights-organizations
     also: [black-nationalism]
-    c: 'CORE''s convention, Baltimore: "black power" taken up; self-defense held no contradiction of nonviolence.'
-    n: 'Check: the convention''s resolutions. To check: [[w.meier-core]]; [[w.joseph-waiting-til-the-midnight]]. See [[cal.1966-06-06.mississippi]].'
-    tags: [a:place:baltimore]
+    c: 'CORE''s convention, Baltimore: "black power" taken up; self-defense held no contradiction of nonviolence.{1} SNCC, under Carmichael, and CORE, under McKissick, take up the slogan, and the Negro movement splits into factions.{2}'
+    n: '[[w.hsca-final-report]], 275 (July, CORE takes Black Power rather than integration as its goal; not Baltimore); [[w.hsca-final-report]], 275. Check: the convention''s resolutions. To check: [[w.meier-core]]; [[w.joseph-waiting-til-the-midnight]]. See [[cal.1966-06-06.mississippi]]. Names: Carmichael, McKissick.'
+    src:
+      c: 2b78eae1
+      rows:
+        - 'w.hsca-final-report 275: 2'
+    tags: [a:place:baltimore, name:carmichael-stokely, name:mckissick-floyd-b]
   - id: cal.1966-07-01.opinion
     when: July 1
     date: '1966-07-01'
@@ -635,6 +639,14 @@ entries:
     also: [africa]
     c: The African Development Bank begins operations.
     n: '[FRUS 1964–68, IX, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v09/d128). AID briefing paper OECD/CTP–2, Nov. 15: "technically began operations on July 1, 1966". Made public: FRUS 1964–68, IX (1997).'
+  - id: cal.1966-07-01.yugoslavia
+    when: July 1
+    date: '1966-07-01'
+    place: belgrade
+    thread: yugoslavia
+    c: Ranković, the most influential conservative and Tito's heir apparent, is expelled from the Executive Committee of the League of Communists.
+    n: 'National Intelligence Estimate 15–67, [FRUS 1964–68, XVII, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v17/d183) (para. 2; n.3). Names: Ranković, Tito. Check: the place.'
+    tags: [name:rankovic-aleksandar, name:tito-josip-broz]
   - id: cal.1966-07-01.defense-soviet-forces
     when: July 1
     date: '1966-07-01'
@@ -643,6 +655,30 @@ entries:
     c: The Politburo frees V. A. Sudets as commander of air defense and deputy minister of defense.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 122 (the editors'' n.64). Made public: 2016. Names: Sudets. Check: the place.'
     tags: [name:sudets, polity:ussr, vis:only:ussr]
+  - id: cal.1966-07-01.soviet-union-leadership
+    when: July 1
+    date: '1966-07-01'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Arbatov, V. A. Aleksandrov, Chernenko, Tsukanov, Golikov, Aleksandrov-Agentov, Ustinov, Shelepin, Kirilenko, Semichastny and G. S. Pavlov; works in the evening on the materials for the coming Politburo sitting and for the Warsaw Pact committee meeting at Bucharest; leaves at 11:15 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 134–135 (July 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 134–135 (2016). Names: Brezhnev, Arbatov, V. A. Aleksandrov, Chernenko, Tsukanov, Golikov, Aleksandrov-Agentov, Ustinov, Shelepin, Kirilenko, Semichastny, G. S. Pavlov. Check: The log gives V. M. Aleksandrov; the volume''s note corrects it to V. A.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:arbatov-georgi-a, name:v-a-aleksandrov, name:chernenko-konstantin-u, name:tsukanov, name:golikov, name:aleksandrov-agentov-andrei-m, name:ustinov-dmitriy-f, name:shelepin-aleksandr-n, name:kirilenko-andrei-p, name:semichastny, name:g-s-pavlov, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-07-01.soviet-union-leadership-2
+    when: July 1
+    date: '1966-07-01'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Gomułka, Suslov, Kosygin (twice), Andropov, Ustinov, Mazurov, Rudakov, Gromyko, Semichastny, Ovezov, Urayev, Chernenko, Podgorny, Shelepin, Malinovsky, Yepishev, Keldysh and Trapeznikov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 134–135 (July 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 134–135 (2016). Names: Brezhnev, Gomułka, Suslov, Kosygin, Andropov, Ustinov, Mazurov, Rudakov, Gromyko, Semichastny, Ovezov, Urayev, Chernenko, Podgorny, Shelepin, Malinovsky, Yepishev, Keldysh, Trapeznikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:suslov-mikhail-a, name:kosygin-aleksei, name:andropov-yuriy-vladimirovich, name:ustinov-dmitriy-f, name:mazurov-kirill-t, name:a-p-rudakov, name:gromyko-andrei, name:semichastny, name:ovezov, name:urayev, name:chernenko-konstantin-u, name:podgorny-nikolai-v, name:shelepin-aleksandr-n, name:malinovsky-rodion-y, name:yepishev-a-a, name:keldysh-mstislav-v, name:s-p-trapeznikov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-01.soviet-union-leadership-3
+    when: July 1
+    date: '1966-07-01'
+    time: 1966-07-01T10:00Z
+    thread: soviet-union-leadership
+    also: [defense]
+    c: At 1 p.m. Brezhnev speaks before the graduates of the military academies.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-07-02.defense
     when: July 2
     date: '1966-07-02'
@@ -760,14 +796,15 @@ entries:
     place: bucharest
     thread: soviet-union-leadership
     also: [comecon]
-    c: 'Bucharest.{1} Brezhnev leads the Soviet delegation (Kosygin, Gromyko, Malinovsky, Rusakov) to the Warsaw Pact''s Political Consultative Committee: flies out July 2, 6 p.m., landing at 8:45; the meeting July 4–6; flies back July 8, 2:10 p.m.{2}'
-    n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer''s and Niculescu-Mizil''s account to Phạm Văn Đồng, Oct. 3–4, 1966: the Poles presented a resolution pressing Vietnam toward negotiations, which Romania opposed; at the first secretaries'' meeting Ceaușescu told Gomułka that view pushed the Vietnamese to capitulation; Malinovsky briefed on the war, with maps, the balance favoring the Americans; the Declaration found an acceptable formula. [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135–136 (July 2–8); [[w.lich-su-khang-chien-chong-my]], V, 294 (July 4–6: the Warsaw Pact states meet at Bucharest, leaders and the foreign and defense ministers of the Soviet Union, Bulgaria, Hungary, the GDR, Poland, Romania and Czechoslovakia; after a report on Vietnam they declare against the American crimes, for more aid, and their readiness to send volunteers). Names: Brezhnev, Kosygin, Gromyko, Malinovsky, Rusakov. Check: The record gives the presence, not the business.'
+    c: 'Bucharest.{1} Brezhnev leads the Soviet delegation (Kosygin, Gromyko, Malinovsky, Rusakov) to the Warsaw Pact''s Political Consultative Committee: flies out July 2, 6 p.m., landing at 8:45; the meeting July 4–6; flies back July 8, 2:10 p.m.{2} Brezhnev lands at Vnukovo-2 at 5 p.m. July 8.{3}'
+    n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer''s and Niculescu-Mizil''s account to Phạm Văn Đồng, Oct. 3–4, 1966: the Poles presented a resolution pressing Vietnam toward negotiations, which Romania opposed; at the first secretaries'' meeting Ceaușescu told Gomułka that view pushed the Vietnamese to capitulation; Malinovsky briefed on the war, with maps, the balance favoring the Americans; the Declaration found an acceptable formula. [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135–136 (July 2–8); [[w.lich-su-khang-chien-chong-my]], V, 294 (July 4–6: the Warsaw Pact states meet at Bucharest, leaders and the foreign and defense ministers of the Soviet Union, Bulgaria, Hungary, the GDR, Poland, Romania and Czechoslovakia; after a report on Vietnam they declare against the American crimes, for more aid, and their readiness to send volunteers); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136. Names: Brezhnev, Kosygin, Gromyko, Malinovsky, Rusakov. Check: The record gives the presence, not the business.'
     src:
-      c: b69c9add
+      c: e3a57c27
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 135–136: ?'
         - 'w.lich-su-khang-chien-chong-my V, 294: 1'
         - 'https://digitalarchive.umd.edu/document/122581: 1'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 136: 3'
     tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:gromyko-andrei, name:malinovsky-rodion-y, polity:ussr, polity:ro, name:rusakov, a:place:bucharest, a:place:warsaw]
   - id: cal.1966-07-02.china-leadership
     when: July 2
@@ -1038,6 +1075,24 @@ entries:
     c: 'The Central Committee''s information department proposes how to cover the coming Bucharest meeting: special correspondents of Pravda and Izvestiya to go, and topics for July to December.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.51 (the editors). Made public: 2016. Check: the place.'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-07-02.soviet-union-leadership-2
+    when: July 2
+    date: '1966-07-02'
+    thread: soviet-union-leadership
+    c: Brezhnev chairs the Politburo in the Kremlin, 9 a.m. to 3 p.m.; receives G. S. Pavlov, Chernenko, Tsukanov, Aleksandrov-Agentov and Golikov; flies to Bucharest at 6 p.m., arriving at 8:45.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, G. S. Pavlov, Chernenko, Tsukanov, Aleksandrov-Agentov, Golikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:g-s-pavlov, name:chernenko-konstantin-u, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:golikov, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-07-02T06:00Z
+      - 1966-07-02T12:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-02.soviet-union-leadership-3
+    when: July 2
+    date: '1966-07-02'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Gomułka (Warsaw) and Kirilenko. His callers: Tolkunov, Rusakov, G. S. Pavlov, Kirilenko, Chernenko, Masherov (Minsk), Mikoyan, Gomułka (Warsaw).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, Gomułka, Kirilenko, Tolkunov, Rusakov, G. S. Pavlov, Chernenko, Masherov, Mikoyan.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:kirilenko-andrei-p, name:l-n-tolkunov, name:rusakov, name:g-s-pavlov, name:chernenko-konstantin-u, name:masherov, name:mikoyan-anastas, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-03.opinion
     when: July 3
     date: '1966-07-03'
@@ -1257,6 +1312,14 @@ entries:
     c: France tests a nuclear device on a Polynesian atoll.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 3, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages (July 4). The chronology calls it the first French H-bomb, the account the first French thermonuclear bomb. Check: the day; the account heading the 1966 pages gives July 4. Check: the kind of device; the same chronology gives the first French thermonuclear explosion as Aug. 24, 1968 ([[cal.1968-08-24.testing]]).'
     tags: [polity:fr, ok:fields-place]
+  - id: cal.1966-07-03.soviet-union-leadership
+    when: July 3
+    date: '1966-07-03'
+    place: bucharest
+    thread: soviet-union-leadership
+    c: Brezhnev is at Bucharest; Yereskovsky telephones him, and Ponomarev, with information on de Gaulle's visit.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, Yereskovsky, Ponomarev, de Gaulle. Check: The log gives Eriskovsky; the volume''s note corrects it to S. S. Yereskovsky.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:yereskovsky, name:ponomarev-boris-n, name:de-gaulle-charles, vis:only:ussr]
   - id: cal.1966-07-03.taiwan
     when: July 3
     date: '1966-07-03'
@@ -1349,7 +1412,7 @@ entries:
     date: '1966-07-04'
     thread: press-and-broadcasting
     c: 'Freedom of Information Act signed, [80 Stat. 250](https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg250.pdf), the statement released at San Antonio. The agencies'' records open to any person on request, nine classes exempt; a refusal reviewable in the district courts; in force July 4, 1967. Moss''s bill in the House, Long''s in the Senate; the House passed S. 1160 June 20, [306–0](https://voteview.com/rollcall/RH0890277). Johnson: the bill "in no way impairs the President''s power under our Constitution to provide for confidentiality when the national interest so requires."'
-    n: 'Statement by the President Upon Signing the "Freedom of Information Act.", [1966 Pub. Papers 699](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=73) (July 4, 1966). Statute (K–J Cong. II.J.2). To check: [[w.schudson-rise-of-the-right]]. Names: Moss, Long, Johnson.'
+    n: 'Statement by the President Upon Signing the "Freedom of Information Act.", [1966 Pub. Papers 699](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=73) (July 4, 1966). Statute (K–J Cong. II.J.2). [[w.churchill-cointelpro-papers]], 26 (80 Stat. 250). Check: [[w.churchill-cointelpro-papers]], 26, gives 1964 for the Freedom of Information Act''s passage. To check: [[w.schudson-rise-of-the-right]]. Names: Moss, Long, Johnson.'
     tags: [name:johnson-lyndon-b, name:moss-john-e, name:long-edward-v, a:place:san-antonio]
     short: the Freedom of Information Act
     time_range:
@@ -1551,6 +1614,14 @@ entries:
     c: De Gaulle receives in turn General Soglo, President of Dahomey; Grunitzky of Togo; General Lamizana of Upper Volta; Tombalbaye of Chad; and Colonel Bokassa of the Central African Republic.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 4–8, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages. Names: de Gaulle, Soglo, Grunitzky, Lamizana, Tombalbaye, Bokassa. Check: the day of each talk.'
     tags: [name:de-gaulle-charles, name:christophe-soglo, name:nicolas-grunitzky, name:lamizana-sangoule, name:tombalbaye-francois, name:bokassa-jean-bedel, ok:name-untagged]
+  - id: cal.1966-07-04.soviet-union-leadership
+    when: July 4
+    date: '1966-07-04'
+    place: bucharest
+    thread: soviet-union-leadership
+    c: Brezhnev is at Bucharest at the Warsaw Pact Political Consultative Committee; Tsukanov (Bucharest) and Ponomarev telephone him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 4). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, Tsukanov, Ponomarev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, name:ponomarev-boris-n, vis:only:ussr]
   - id: cal.1966-07-04.taiwan
     when: July 4
     date: '1966-07-04'
@@ -1643,8 +1714,17 @@ entries:
     place: los-angeles
     thread: civil-rights-organizations
     also: [black-nationalism]
-    c: 'The NAACP''s convention opens at Los Angeles; Wilkins against "black power." Johnson, at the Ranch: "We are not interested in black power and we are not interested in white power. But we are interested in American democratic power, with a small ''d.''"'
-    n: 'The President''s News Conference at the LBJ Ranch, [1966 Pub. Papers 702](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=76) (July 5, 1966). To check: [[w.wilkins-standing-fast]]. See [[cal.1966-07-01.civil-rights-organizations]]. Names: Wilkins, Johnson.'
+    c: 'The NAACP''s convention opens at Los Angeles; Wilkins against "black power."{2} Wilkins calls black power the "father of hatred and the mother of violence," likening it to the Klan.{4} Johnson, at the Ranch: "We are not interested in black power and we are not interested in white power. But we are interested in American democratic power, with a small ''d.''"{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'The President''s News Conference at the LBJ Ranch, [1966 Pub. Papers 702](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=76) (July 5, 1966). [[w.hsca-final-report]], 275 (the NAACP disassociates itself from Black Power); [[w.carter-politics-of-rage-1995]], 303. To check: [[w.wilkins-standing-fast]]. See [[cal.1966-07-01.civil-rights-organizations]]. Names: Wilkins, Johnson.'
+    src:
+      c: 80f71764
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=76: 2, 3'
+        - 'w.hsca-final-report 275: ?'
+        - 'w.carter-politics-of-rage-1995 303: 4'
     tags: [name:wilkins-roy, name:johnson-lyndon-b, a:place:los-angeles]
   - id: cal.1966-07-05.europe-and-the-alliance
     when: July 5
@@ -1868,6 +1948,16 @@ entries:
     c: 'De Gaulle, having seen the Premier''s and the Interior Minister''s letters: approves that the organic law empower the Constitutional Council to set the time for new candidacies and put off the election if a candidate dies after filing; he thinks there is no need to raise the number of sponsors, the joke candidates not changing the result.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 5, 1966, note for Bernard Ducamin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Ducamin. Check: the place.'
     tags: [name:de-gaulle-charles, name:bernard-ducamin]
+  - id: cal.1966-07-05.soviet-union-leadership
+    when: July 5
+    date: '1966-07-05'
+    time: 1966-07-05T21:00Z
+    place: bucharest
+    thread: soviet-union-leadership
+    c: Brezhnev is at the Bucharest meeting; Tsukanov and Yereskovsky telephone him. At 24:00 Moscow time he telephones from Bucharest and gives the result of his vote on the Politburo's documents (1st Sector); he speaks with Kirilenko and Shelepin.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 5). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, Tsukanov, Yereskovsky, Kirilenko, Shelepin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, name:yereskovsky, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, vis:only:ussr]
+    time_zone: Europe/Moscow
   - id: cal.1966-07-05.cambodia
     when: July 5
     date: '1966-07-05'
@@ -1898,8 +1988,8 @@ entries:
     thread: vietnam-marigold
     also: [italy, poland, vietnam-saigon]
     part_of: cal.1966-07-05.vietnam-marigold
-    c: 'The memorandum: the course keeps the Italians in while depending less on D''Orlandi''s tortuous line through Rome, engages Lodge, already enthusiastic, and keeps XYZ in reserve. If it yields something, decide whether to cut out the Italians, what role the NLF gets and how to make it palatable to the GVN, what verification of an end to infiltration to require, how to keep freedom to resume. If Lodge meets the Pole he should say something general to Ky, who would probably see a change of heart in Hanoi. Comments wanted by 10 a.m. July 6.'
-    n: '[FRUS 1964–68, IV, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v04/d173). Made public: FRUS 1964–68, IV (1998). Names: Ball, Rusk, D''Orlandi, Lodge, Ky.'
+    c: 'The memorandum: the course keeps the Italians in while depending less on D''Orlandi''s tortuous line through Rome, engages Lodge, already enthusiastic, and keeps XYZ in reserve. If it yields something, decide whether to cut out the Italians, what role the NLF gets and how to make it palatable to the GVN, what verification of an end to infiltration to require, how to keep freedom to resume. If Lodge meets the Pole he should say something general to Kỳ, who would probably see a change of heart in Hanoi. Comments wanted by 10 a.m. July 6.'
+    n: '[FRUS 1964–68, IV, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v04/d173). Made public: FRUS 1964–68, IV (1998). Names: Ball, Rusk, D''Orlandi, Lodge, Kỳ.'
     tags: [name:ball-george-w, name:rusk-dean, name:dorlandi-giovanni, name:lodge-henry-cabot, name:nguyen-cao-ky]
   - id: cal.1966-07-05.france-2
     when: July 5
@@ -2181,6 +2271,14 @@ entries:
     also: [european-community]
     c: A second law on applying the Community's directives.
     n: '[[w.gaulle-discours-et-messages-5]], 1967 n.32.'
+  - id: cal.1966-07-06.soviet-union-leadership
+    when: July 6
+    date: '1966-07-06'
+    place: bucharest
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Bucharest heading the delegation to the Warsaw Pact committee; his callers: Aleksandrov-Agentov, Tsukanov, Ovezov (Ashkhabad).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, Aleksandrov-Agentov, Tsukanov, Ovezov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:ovezov, vis:only:ussr]
   - id: cal.1966-07-06.vietnam-marigold
     when: July 6
     date: '1966-07-06'
@@ -2983,6 +3081,130 @@ entries:
     c: 'Brezhnev, Bucharest: Moscow awaits the Polish visit and owes the Bulgarians and Romanians one; many invitations, little time, among them Indira Gandhi, Iraq''s Bazzaz, Wilson, Indonesia''s Malik and Ethiopia''s Emperor. Repeats the offer to visit a cosmodrome to see a launch, and to holiday in the Crimea, the Caucasus or a sanatorium; the Japanese party and Gromyko''s trip to Japan.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 150–51 (№ 34), 178 nn.99–108. Made public: 2016. The order: after [[cal.1966-07-07.soviet-union-leadership-2]], the printed order of his notes ([[w.brezhnev-rabochie-i-dnevnikovye]], I, 149–51). See [[cal.1966-07-02.soviet-union-leadership]]. Names: Brezhnev, Gandhi, Bazzaz, Wilson, Malik, Haile Selassie, Gromyko.'
     tags: [polity:ussr, name:brezhnev-leonid, name:gandhi-indira, name:bazzaz-abdul-rahman-al, name:wilson-harold, name:malik-adam, name:haile-selassie-i, name:gromyko-andrei, vis:only:ussr]
+  - id: cal.1966-07-07.civil-rights-the-executive
+    when: July 7
+    date: '1966-07-07'
+    place: washington
+    thread: civil-rights-the-executive
+    c: Rosen tells DeLoach the appellants' brief has no criticism of the FBI; some points concern the wording of the indictment or search warrant drawn by government lawyers, and no acknowledgment is made. He calls Hanes, an agent from 1948 to 1951 and a former mayor of Birmingham, a "staunch segregationist"; Blanton has no derogatory record.
+    n: '[[w.fbi-liuzzo-file]], part 13, PDF pp. 104–105 (Rosen to DeLoach, memorandum, July 7, 1966, serial 735: fourteen agents testified; New Orleans follows the appeal). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Blanton, DeLoach, Hanes, Rosen. Check: the place, headquarters at Washington, not given on the paper.'
+    tags: [name:rosen-alex, name:deloach-cartha, name:arthur-hanes-sr, name:fred-blanton-jr]
+  - id: cal.1966-07-07.soviet-union-leadership-4
+    when: July 7
+    date: '1966-07-07'
+    place: bucharest
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Bucharest; his callers: Tsukanov, Ryabenko, Yereskovsky, Tolstikov, Ovezov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (July 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 135 (2016). Names: Brezhnev, Tsukanov, Ryabenko, Yereskovsky, Tolstikov, Ovezov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, name:a-ya-ryabenko, name:yereskovsky, name:tolstikov, name:ovezov, vis:only:ussr]
+  - id: cal.1966-07.vietnam-order-of-battle
+    when: July 7
+    date: '1966-07-07'
+    place: washington
+    thread: vietnam-order-of-battle
+    also: [vietnam-hanoi]
+    c: 'NIE 14.3–66 on North Vietnam''s potential to fight in the South, assuming its strategy holds: forces slightly over 400,000, 375,000 army, expandable past 500,000; Communists in the South 260,000–280,000 (some 38,000 North Vietnamese, 63,000 VC regulars, 100,000–120,000 guerrillas); 75,000–100,000 replacements trainable for infiltration yearly, perhaps double at maximum, or 24–36 regiments; 55,000–75,000 likely to infiltrate in 1966, with one or two regiments a month.'
+    n: '[FRUS 1964–68, IV, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v04/d175). [[w.drea-mcnamara-clifford-and-the-2011]], 125 (the 50,000 gained in 1966 and the 125,000). Figures as of June 1966. Assumes North Vietnam keeps its strategy for 18 months. The VC could recruit 7,000–10,000 a month; cadre replacement a growing problem; by end 1967 losses may exceed recruitment, forcing cutbacks or more infiltration. Error in loss estimates considerable. No firm evidence of force goals: by end 1966 perhaps 35–40 regiments and other units (65,000 VC, 60,000 NVA), up about 50,000. At maximum the North could double the replacements and organize 24–36 infantry regiments a year; total losses could now be replaced from within the South if need be; infiltration would bring one or two regiments a month with other units and replacements. Made public: FRUS 1964–68, IV (1998). FRUS dates the estimate July 7.'
+    src:
+      c: 98fd728f
+      rows:
+        - 'w.drea-mcnamara-clifford-and-the-2011 125: all'
+  - id: cal.1966-06-30.vietnam
+    when: July 7–8
+    date: '1966-07-07'
+    time: 1966-07-07T22:21Z
+    thread: vietnam
+    c: 'Rostow to Johnson, flying back from the Governors'' Conference at Los Angeles: the governors eager for facts but without a clear picture of the policy; the Omaha speech, after the decision on oil, "a personal breakthrough." He recommends a campaign to drive home its six themes, "Repetition is the heart of both politics and teaching," through talks by Johnson, Rusk, McNamara and all spokesmen; the oil strikes and Omaha have caught the nation''s attention.{1} Johnson agrees; on July 8 Rostow writes Rusk and McNamara that the themes be "driven home systematically" by State and Defense.{2}'
+    n: '[FRUS 1964–68, IV, doc. 176](https://history.state.gov/historicaldocuments/frus1964-68v04/d176) (the memorandum, and in n.4 Rostow''s July 8 memorandum to Rusk and McNamara). [[w.gibbons-u-s-government-and]], IV, 357–58. Rostow drafted it on the airplane; it was sent from the White House to the President in Texas at 6:21 p.m. FRUS dates it July 7, and the Public Papers the Omaha speech June 30. Made public: [[w.gibbons-u-s-government-and]], IV, 357–58 (1995). To check: Rostow to Johnson, on the flight back, NSF Memos to the President—Walt Rostow, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 357 n.11); Rostow to Rusk and McNamara, July 8, 1966, Central Files, POL 27 VIET S (cited by FRUS 1964–68, IV, doc. 176 n.4). Check: [[w.gibbons-u-s-government-and]] has Rostow writing on the flight back from Omaha and dates the speech July 7; the memorandum, FRUS, drafted on the flight from Los Angeles, July 7. See [[cal.1966-06-29.vietnam]]. Names: Rostow, Johnson, Rusk, McNamara.'
+    src:
+      c: 8b8597f1
+      rows:
+        - 'w.gibbons-u-s-government-and IV, 357–58: 1, 2'
+        - 'via w.gibbons-u-s-government-and IV, 357 n.11: 1'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, a:place:omaha]
+    time_zone: America/New_York
+  - id: cal.1966-07-07.cambodia
+    when: By July 7
+    date: '1966-07-07'
+    place: new-delhi
+    thread: cambodia
+    c: 'New Delhi. Bowles to Nong Kimny, Cambodia''s ambassador: proposes a larger ICC, diplomatic relations resumed without preconditions and a possible visit of a U.S. official to Phnom Penh. Frank and conciliatory, Bowles finds Nong not free to answer until Sihanouk is consulted.'
+    n: '[FRUS 1964–68, XXVII, doc. 188](https://history.state.gov/historicaldocuments/frus1964-68v27/d188); [FRUS 1964–68, XXVII, doc. 187](https://history.state.gov/historicaldocuments/frus1964-68v27/d187) (the talk; "surprises" none, Bowles doubtful). Made public: FRUS 1964–68, XXVII (2000). To check: New Delhi telegram 336, July 7, 1966 (cited by FRUS 1964–68, XXVII, doc. 187 n.2). Names: Bowles, Sihanouk. Check: the day of the talk.'
+    tags: [name:bowles-chester, name:nong-kimny, name:norodom-sihanouk]
+  - id: cal.1966-07-07.trade
+    when: July 7
+    date: '1966-07-07'
+    place: geneva
+    thread: trade
+    also: [japan]
+    follows:
+      - cal.1966-06-28.trade
+    c: Geneva. The U.S. delegation shows Japan a draft letter settling the claims under the Dec. 16, 1964, Agreed Minute (the U.S. claim on Japan's duty on sea-water magnesia clinker, Japan's on the U.S. duty on trucks over $1,000) through the June 28 package in Schedule XX, settled once it takes effect; the Japanese accept it tentatively, Washington free to amend. Japan has refused a sentence saving each side's position, the United States not having accepted Japan's truck claim on "substantial supplier rights".
+    n: '[FRUS 1964–68, VIII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v08/d312). Made public: FRUS 1964–68, VIII (1998). The order: after [[cal.1966-06-28.trade]], [FRUS 1964–68, VIII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v08/d312).'
+  - id: cal.1966-07-07.pakistan
+    when: July 7
+    date: '1966-07-07'
+    place: rawalpindi
+    thread: pakistan
+    follows:
+      - cal.1966-06-29.pakistan
+      - cal.1966-06-23.pakistan-2
+      - cal.1966-04-30.pakistan-2
+      - cal.1966-06-16.pakistan
+    c: 'Cargo calls on Foreign Secretary S. M. Yusuf: the charges, in the press and officials'' statements, of American backing for East Pakistan separatism are false and harm relations; Yusuf agrees "global interests" means the United States. U.S. policy is a strong, united Pakistan, autonomy an internal matter; separation would bring strife and instability and open a door to China; the President''s policy binds every U.S. agency under the Ambassador. Ready to discuss any charges; asks that the authorities hear of the harm. Yusuf welcomes the assurance.'
+    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355). Made public: FRUS 1964–68, XXV (2000). The order: after [[cal.1966-06-29.pakistan]] and [[cal.1966-06-23.pakistan-2]] and [[cal.1966-04-30.pakistan-2]] and [[cal.1966-06-16.pakistan]], [FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355), which cites them. Names: Cargo, Yusuf.'
+    tags: [name:cargo-william-i, name:yusuf-s-m]
+  - id: cal.1966-07-07.pakistan-2
+    when: July 7
+    date: '1966-07-07'
+    place: rawalpindi
+    thread: pakistan
+    also: [india]
+    part_of: cal.1966-07-07.pakistan
+    c: 'Yusuf to Cargo: recalls Ayub''s June 16 talk with Locke and the government''s sensitivity, from belief that India promotes separatism (broadcasts seven or eight hours a day, leaflets); wonders whether U.S. officers are always discreet, since frequent contact with "disruptionist" opponents, unlike the "loyal opposition", would be misread. Cargo sees no such pattern and no taking of sides; Yusuf says Ayub did not credit all reports.'
+    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355). Made public: FRUS 1964–68, XXV (2000). Names: Yusuf, Cargo, Khan, Locke.'
+    tags: [name:yusuf-s-m, name:cargo-william-i, name:ayub-khan-mohammad, name:locke-eugene-m]
+  - id: cal.1966-07-07.pakistan-4
+    when: July 7
+    date: '1966-07-07'
+    place: rawalpindi
+    thread: pakistan
+    also: [india]
+    part_of: cal.1966-07-07.pakistan
+    c: 'Yusuf and Cargo on India: Rusk raised the matter with Shahi at Canberra and suggested a joint inquiry, which Pakistan thinks unhelpful; Yusuf disowns a theory that America backs separatism to open India a way to Assam, and holds India aims to detach East Pakistan. Cargo finds that impossible to believe: success would press India over Bengal, and only China would gain.'
+    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355). Made public: FRUS 1964–68, XXV (2000). Names: Yusuf, Cargo, Rusk, Shahi.'
+    tags: [name:yusuf-s-m, name:cargo-william-i, name:rusk-dean, name:shahi-agha]
+  - id: cal.1966-07-07.pakistan-3
+    when: By July 7
+    date: '1966-07-07'
+    place: dacca
+    thread: pakistan
+    also: [india]
+    c: East Pakistan Governor Monem Khan cites the same points on Indian broadcasts and leaflets to Pickard of the British High Commission at Dacca.
+    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355) ("according to UK HICOM Pickard", "last week"). Made public: FRUS 1964–68, XXV (2000). Names: Khan, Pickard. Check: the day, "last week" at July 7; the telegram writes "Monem Ekhan".'
+    tags: [name:khan-abdul-monem, name:pickard-cyril-stanley, ok:name-untagged]
+  - id: cal.1966-07-07.indonesia
+    when: July 7
+    date: '1966-07-07'
+    place: jakarta
+    thread: indonesia
+    c: 'Green sends the first of three appraisals he has promised, on the next three months: Indonesia can rock along without a serious economic crisis on ad hoc measures and $60 million in emergency credits from Japan, West Germany, Britain and the United States, but must clarify its thinking, improve planning and attack the deep problems; the MPRS decisions a substantial step in de-Sukarnoization, though Sukarno''s remaining room keeps the pot simmering.'
+    n: '[FRUS 1964–68, XXVI, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v26/d212) (and n.2, telegram 107, July 7). Made public: FRUS 1964–68, XXVI (2000). To check: Djakarta telegram 107, July 7, 1966 (cited by FRUS 1964–68, XXVI, doc. 212 n.2). Names: Green, Sukarno.'
+    tags: [name:green-marshall, name:sukarno]
+  - id: cal.1966-07-07.vietnam-diplomacy-3
+    when: By July 7
+    date: '1966-07-07'
+    thread: vietnam-diplomacy
+    c: Khanh has talked with Col. Jasper Wilson and the CIA about a man in touch with the Liberation Front; a CIA memorandum of July 7 to William Bundy sums up the contacts.
+    n: '[FRUS 1964–68, IV, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v04/d179) (nn.2, 3). Made public: FRUS 1964–68, IV (1998). To check: CIA memorandum to William Bundy, July 7, 1966, Job 78–000032R, Chipwood Memos-FE (cited by FRUS 1964–68, IV, doc. 179 n.2). Names: Khanh, Wilson, Bundy. Check: the days of the contacts; no record of the talk with Wilson has been found.'
+    tags: [name:nguyen-khanh, name:wilson-jasper, name:bundy-william]
+  - id: cal.1966-07-07.space
+    when: July 7–8
+    date: '1966-07-07'
+    thread: space
+    also: [britain, europe-and-the-alliance]
+    c: ELDO agrees to cut the British assessment and confirms its program, completing the ELDO-A vehicle, through 1971.
+    n: '[FRUS 1964–68, XXXIV, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v34/d50).'
   - id: cal.1966-07-08.jobs-and-wages
     when: July 8
     date: '1966-07-08'
@@ -3199,8 +3421,18 @@ entries:
     date: '1966-07-08'
     place: washington
     thread: intelligence
-    c: 'The 303 Committee (Rostow, U. Alexis Johnson, Vance, Helms; Moyers and Cord Meyer for the first two items) on the Asia Foundation. Meyer sets out its accomplishments and the endorsements it has had, Johnson supporting, and points to the vulnerability of its CIA cover, *Ramparts* apparently meaning to damage it. On the cost of a full endowment, Vance finds the sum asked too small; the others agree Meyer is to work out a more appropriate figure for a telephone vote of the principals. Also before the committee: a Radio China and the Congo''s air force.'
-    n: '[FRUS 1964–68, X, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v10/d134) (a paragraph withheld); [FRUS 1964–68, XXX, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v30/d167) (attendance); [FRUS 1964–68, XXIII, doc. 473](https://history.state.gov/historicaldocuments/frus1964-68v23/d473) (attendance). Made public: FRUS 1964–68, XXX (1998). Names: Rostow, Johnson, Vance, Helms, Moyers, Meyer, Jessup. Check: the minutes are Jessup''s, written July 9.'
+    c: 'The 303 Committee (Rostow, U. Alexis Johnson, Vance, Helms; Moyers and Cord Meyer for the first two items) on the Asia Foundation.{2} Meyer sets out its accomplishments and the endorsements it has had, Johnson supporting, and points to the vulnerability of its CIA cover, *Ramparts* apparently meaning to damage it. On the cost of a full endowment, Vance finds the sum asked too small; the others agree Meyer is to work out a more appropriate figure for a telephone vote of the principals. Also before the committee: a Radio China and the Congo''s air force.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1964–68, XXXIII, doc. 262](https://history.state.gov/historicaldocuments/frus1964-68v33/d262) (the indirect mention of youth and student work). [FRUS 1964–68, X, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v10/d134) (a paragraph withheld); [FRUS 1964–68, XXX, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v30/d167) (attendance); [FRUS 1964–68, XXIII, doc. 473](https://history.state.gov/historicaldocuments/frus1964-68v23/d473) (attendance). Made public: FRUS 1964–68, XXX (1998). Names: Rostow, Johnson, Vance, Helms, Moyers, Meyer, Jessup. Check: the minutes are Jessup''s, written July 9.'
+    src:
+      c: f6755d77
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d134: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d167: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d473: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d262: 2'
     tags: [name:rostow-walt-w, name:johnson-u-alexis, name:vance-cyrus, name:helms-richard, name:moyers-bill, name:meyer-cord-jr, name:jessup-peter]
   - id: cal.1966-07-08.intelligence-2
     when: July 8
@@ -3414,6 +3646,17 @@ entries:
     c: The Politburo approves the work of the delegations at Bucharest and the communiqué, published July 12.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.52 (the editors). Made public: 2016. Check: the place.'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-07-08.soviet-union-leadership-2
+    when: July 8
+    date: '1966-07-08'
+    thread: soviet-union-leadership
+    c: 'Brezhnev flies from Bucharest at 2:10 p.m. Moscow time and lands at Vnukovo-2 at 5 p.m.; his callers: Tolstikov, Ovezov, Churayev, Yu. G. Antonov, Grigoryan, Filippov, Yepishev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Tolstikov, Ovezov, Churayev, Yu. G. Antonov, Grigoryan, Filippov, Yepishev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tolstikov, name:ovezov, name:churaev, name:yu-g-antonov, name:g-t-grigoryan, name:a-n-filippov, name:yepishev-a-a, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-07-08T11:10Z
+      - 1966-07-08T14:00Z
+    time_zone: Europe/Moscow
   - id: cal.1966-07-09.japan-and-korea
     when: July 9
     date: '1966-07-09'
@@ -3460,7 +3703,7 @@ entries:
         - 'w.staaveren-gradual-failure 297: all'
         - 'via x.1966.hist-cincpac-1966-pp-500-01: ?'
         - 'via x.1966.sum-of-air-ops-sea-1966-vol: ?'
-    tags: [name:mcnamara-robert-s, a:place:honolulu, a:place:hanoi, a:polity:prc, a:place:vinh, a:polity:la]
+    tags: [name:mcnamara-robert-s, a:place:honolulu, a:place:hanoi, a:polity:prc, a:polity:la, a:place:vinh]
     time_range:
       - 1966-07-09T13:00Z
       - 1966-07-09T21:00Z
@@ -3730,17 +3973,39 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [vietnam, communist-parties-abroad]
-    c: 'Brezhnev talks with Central Committee secretaries Kirilenko, Shelepin, Kapitonov, Ustinov and Ponomarev, Rusakov with them: the article "On Johnson''s Policy"; press coverage of the Bucharest meeting and of the delegation''s results; the letter to Castro; a conference of French, Italian, African and other parties on Vietnam; a meeting of premiers on Vietnam.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 141 (№ 34), 174 nn.49–55 (the editors name those present; the conference of parties and the premiers'' meeting never met). Made public: 2016. Names: Brezhnev, Kirilenko, Shelepin, Kapitonov, Ustinov, Ponomarev, Rusakov, Castro, Johnson. Check: the place.'
+    c: 'Brezhnev talks with Central Committee secretaries Kirilenko, Shelepin, Kapitonov, Ustinov and Ponomarev, Rusakov with them: the article "On Johnson''s Policy"; press coverage of the Bucharest meeting and of the delegation''s results; the letter to Castro; a conference of French, Italian, African and other parties on Vietnam; a meeting of premiers on Vietnam.{1} The talk runs from 1:45 to 3:45 p.m.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 141 (№ 34), 174 nn.49–55 (the editors name those present; the conference of parties and the premiers'' meeting never met). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136. Made public: 2016. Names: Brezhnev, Kirilenko, Shelepin, Kapitonov, Ustinov, Ponomarev, Rusakov, Castro, Johnson. Check: the place.'
+    src:
+      c: 3324dda5
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 136: 2'
     tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, name:kapitonov, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:rusakov, name:castro-fidel, name:johnson-lyndon-b, vis:only:ussr]
+    time_range:
+      - 1966-07-09T10:45Z
+      - 1966-07-09T12:45Z
+    time_zone: Europe/Moscow
   - id: cal.1966-07-09.soviet-union-leadership-2
     when: July 9
     date: '1966-07-09'
     place: moscow
     thread: soviet-union-leadership
     c: 'Brezhnev''s notes with Tolstikov of Leningrad: a memo on industry, money for land improvement, housing and schools, the plan for Leningrad''s development, an award for the Leningrad region.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 140–41 (№ 34; the editors: probably of July 9, when Brezhnev received Tolstikov), 174 nn.46–48. Made public: 2016. Names: Tolstikov, Brezhnev. Check: the day.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 140–41 (№ 34; the editors: probably of July 9, when Brezhnev received Tolstikov), 174 nn.46–48; II, 136 (July 9: Tolstikov received). Made public: 2016. Names: Tolstikov, Brezhnev. Check: the day.'
     tags: [polity:ussr, name:tolstikov, name:brezhnev-leonid, vis:only:ussr]
+  - id: cal.1966-07-09.soviet-union-leadership-3
+    when: July 9
+    date: '1966-07-09'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Tolstikov (Leningrad), Yepishev, Aleksandrov-Agentov, Tsukanov and Samoteikin, sits with the Central Committee secretaries from 1:45 to 3:45 p.m., and leaves at 5 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Tolstikov, Yepishev, Aleksandrov-Agentov, Tsukanov, Samoteikin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tolstikov, name:yepishev-a-a, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:ye-m-samoteikin, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-07-09.soviet-union-leadership-4
+    when: July 9
+    date: '1966-07-09'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Ovezov (Ashkhabad), Kosygin, Kirilenko, Ustinov, Chervonenko (Prague), Rusakov, Gromyko, Grigoryan, Karlov, Tolkunov, Tikhonov, Filippov, Zarodov and Tsuranov. His callers: Solomentsev (Rostov), Rashidov (Tashkent), Yenyutin, Masherov (who calls at the reception room), Churayev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Ovezov, Kosygin, Kirilenko, Ustinov, Chervonenko, Rusakov, Gromyko, Grigoryan, Karlov, Tolkunov, Tikhonov, Filippov, Zarodov, Tsuranov, Solomentsev, Rashidov, Yenyutin, Masherov, Churayev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ovezov, name:kosygin-aleksei, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:chervonenko-stepan-v, name:rusakov, name:gromyko-andrei, name:g-t-grigoryan, name:karlov, name:l-n-tolkunov, name:tikhonov, name:a-n-filippov, name:zarodov, name:m-n-tsuranov, name:solomentsev, name:rashidov, name:yenyutin, name:masherov, name:churaev, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-10.open-housing
     when: July 10–11
     date: '1966-07-10'
@@ -3748,7 +4013,7 @@ entries:
     thread: open-housing
     also: [king, states-and-cities]
     c: 'Chicago.{1} "Freedom Sunday": King at Soldier Field, some 35,000 by UPI''s count (Check), then a march to City Hall, where he tapes the Chicago Freedom Movement''s demands to the door: listings and mortgages without regard to race;{2} a citizens'' board for complaints against the police;{3} low-cost housing scattered over the city; and more.{4} July 11, King and Raby with Daley at City Hall; no agreement.{5}'
-    n: '[Demands of the Chicago Freedom Movement](https://www.crmvet.org/docs/66chi.htm) (July 10, 1966); King, [Address at rally at Soldier Field](https://okra.stanford.edu/link/document660710-000) (King Papers Project). [[w.garrow-bearing-the-cross]], 490–93; [[w.branch-at-canaans-edge]], 501–2 (98 degrees; five thousand walk the three miles; fourteen demands taped to City Hall''s door; Daley''s July 9 figures, 102,847 apartments in 9,226 buildings; the talks of July 11); [[w.kotz-judgment-days]], 365 (short of the 100,000 hoped for; five thousand to City Hall; the demands taped to the door; Daley rejects them the next day); [[w.bernstein-guns-or-butter]], 397 (30,000 of the 100,000 hoped for; 5,000 to City Hall); [[w.young-easy-burden]], 408–9 (the ninety-six demands pinned to the city hall door; Daley the next day, promising nothing); [[w.ralph-northern-protest]], 105–9 (over thirty thousand; the march to City Hall; the meeting of July 11); [[w.anderson-confronting-the-color-line]], 207–08 (the rally; July 11, King and Raby with Daley, who cites the city''s "massive programs"); [[w.cohen-american-pharaoh]], 383–86. Check: Young, 409, counts about thirty thousand at Soldier Field. Check: Cohen and Taylor give 23,000 by the city''s estimate, 60,000 by the organizers'' (384), and 5,000 to 38,000 on the march (385). To check: King, Address at rally at Soldier Field, July 10, 1966, 12 pp. (the text; King Papers Project); [[w.chicago-1966]]; [[w.chicago-freedom-movement]]; [[w.fairclough-to-redeem-the-soul]]; *Washington Post*, July 11 at A1 and July 12, 1966, at A1; *Chicago Tribune*, July 11 and 12, 1966, 1; *New York Times*, [July 11 at 1](https://timesmachine.nytimes.com/timesmachine/1966/07/11/issue.html) and [July 12, 1966, at 26](https://timesmachine.nytimes.com/timesmachine/1966/07/12/issue.html) (cited by [[w.garrow-bearing-the-cross]], 492 n.19); Investigator''s Report, "Rally and March, Southern Christian Leadership Conference/Coordinating Council of Community Organizations," July 11, 1966, File 940, RS, CHS (cited by [[w.branch-at-canaans-edge]], 501); [[w.king-beyond-vietnam]], 285 (cited by [[w.branch-at-canaans-edge]], 501); [[w.oates-let-the-trumpet-sound]], 409 (cited by [[w.branch-at-canaans-edge]], 501); *Chicago Daily News*, July 12, 1966, at 4 (cited by [[w.ralph-northern-protest]], 108 n.44). Names: King, Daley, Raby.'
+    n: '[Demands of the Chicago Freedom Movement](https://www.crmvet.org/docs/66chi.htm) (July 10, 1966); King, [Address at rally at Soldier Field](https://okra.stanford.edu/link/document660710-000) (King Papers Project). [[w.garrow-bearing-the-cross]], 490–93; [[w.branch-at-canaans-edge]], 501–2 (98 degrees; five thousand walk the three miles; fourteen demands taped to City Hall''s door; Daley''s July 9 figures, 102,847 apartments in 9,226 buildings; the talks of July 11); [[w.kotz-judgment-days]], 365 (short of the 100,000 hoped for; five thousand to City Hall; the demands taped to the door; Daley rejects them the next day); [[w.bernstein-guns-or-butter]], 397 (30,000 of the 100,000 hoped for; 5,000 to City Hall); [[w.young-easy-burden]], 408–9 (the ninety-six demands pinned to the city hall door; Daley the next day, promising nothing); [[w.ralph-northern-protest]], 105–9 (over thirty thousand; the march to City Hall; the meeting of July 11); [[w.anderson-confronting-the-color-line]], 207–08 (the rally; July 11, King and Raby with Daley, who cites the city''s "massive programs"); [[w.cohen-american-pharaoh]], 383–86; [[w.carter-politics-of-rage-1995]], 303. Check: Young, 409, counts about thirty thousand at Soldier Field. Check: Cohen and Taylor give 23,000 by the city''s estimate, 60,000 by the organizers'' (384), and 5,000 to 38,000 on the march (385). To check: King, Address at rally at Soldier Field, July 10, 1966, 12 pp. (the text; King Papers Project); [[w.chicago-1966]]; [[w.chicago-freedom-movement]]; [[w.fairclough-to-redeem-the-soul]]; *Washington Post*, July 11 at A1 and July 12, 1966, at A1; *Chicago Tribune*, July 11 and 12, 1966, 1; *New York Times*, [July 11 at 1](https://timesmachine.nytimes.com/timesmachine/1966/07/11/issue.html) and [July 12, 1966, at 26](https://timesmachine.nytimes.com/timesmachine/1966/07/12/issue.html) (cited by [[w.garrow-bearing-the-cross]], 492 n.19); Investigator''s Report, "Rally and March, Southern Christian Leadership Conference/Coordinating Council of Community Organizations," July 11, 1966, File 940, RS, CHS (cited by [[w.branch-at-canaans-edge]], 501); [[w.king-beyond-vietnam]], 285 (cited by [[w.branch-at-canaans-edge]], 501); [[w.oates-let-the-trumpet-sound]], 409 (cited by [[w.branch-at-canaans-edge]], 501); *Chicago Daily News*, July 12, 1966, at 4 (cited by [[w.ralph-northern-protest]], 108 n.44). Names: King, Daley, Raby.'
     src:
       c: c2696b69
       rows:
@@ -3770,6 +4035,7 @@ entries:
         - 'w.cohen-american-pharaoh 383–86: 1, 2, 3, 4, 5'
         - 'https://www.crmvet.org/docs/66chi.htm: 2, 3, 4'
         - 'https://okra.stanford.edu/link/document660710-000: date'
+        - 'w.carter-politics-of-rage-1995 303: 1, 2, 3, 4, 5'
     tags: [name:king-martin-luther-jr, name:daley-richard-j, name:raby-albert, state:il, city:chicago, a:place:chicago]
     short: Freedom Sunday and the Chicago marches
   - id: cal.1966-07-10.opinion
@@ -3879,6 +4145,14 @@ entries:
       - 1966-07-10T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1966-07-10.king
+    when: July 10
+    date: '1966-07-10'
+    place: jefferson-city
+    thread: king
+    c: John Ray visits James Earl Ray at the Missouri State Penitentiary.
+    n: '[[w.hsca-final-report]], 339. Made public: [[w.hsca-final-report]] (1979). See [[cal.1967-04-22.king]]. Names: John Ray, Ray.'
+    tags: [name:john-ray, name:ray-james-earl]
   - id: cal.1966-07-10.vietnam-marigold
     when: July 10
     date: '1966-07-10'
@@ -3887,8 +4161,8 @@ entries:
     also: [vietnam-saigon]
     follows:
       - cal.1966-07-09.vietnam-marigold
-    c: Lodge makes an oblique reference to the approach as he leaves a meeting with Ky; Ky is sure North Vietnam "could not stand much more of what they were getting."
-    n: '[FRUS 1964–68, IV, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v04/d173) n.5. Made public: [[w.herring-secret-diplomacy-of-the]], 247–48 (1983). To check: Saigon telegram 642, July 10, 1966, Central Files, POL 27–14 VIET/MARIGOLD; [[w.herring-secret-diplomacy-of-the]], 247–48 (cited by FRUS 1964–68, IV, doc. 173 n.5). Names: Lodge, Ky.'
+    c: Lodge makes an oblique reference to the approach as he leaves a meeting with Kỳ; Kỳ is sure North Vietnam "could not stand much more of what they were getting."
+    n: '[FRUS 1964–68, IV, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v04/d173) n.5. Made public: [[w.herring-secret-diplomacy-of-the]], 247–48 (1983). To check: Saigon telegram 642, July 10, 1966, Central Files, POL 27–14 VIET/MARIGOLD; [[w.herring-secret-diplomacy-of-the]], 247–48 (cited by FRUS 1964–68, IV, doc. 173 n.5). Names: Lodge, Kỳ.'
     tags: [name:lodge-henry-cabot, name:nguyen-cao-ky]
   - id: cal.1966-07-10.trade
     when: July 10
@@ -3909,6 +4183,13 @@ entries:
     c: Pravda prints a translation of Murray Kempton's article, "Waiting for Kennedy?", headed "The New York Times" on President Johnson's policy.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.50 (the editors, who give the paper as the New York Times). Names: Kempton, Johnson. Check: the paper and the date of Kempton''s article.'
     tags: [polity:ussr, name:kempton-murray, name:johnson-lyndon-b]
+  - id: cal.1966-07-10.soviet-union-leadership
+    when: July 10
+    date: '1966-07-10'
+    thread: soviet-union-leadership
+    c: Documents are sent to Brezhnev at his request for work; on account of Rudakov's death a number of the apparatus's staff are called in; Brezhnev telephones several times.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Rudakov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-p-rudakov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-11.crime-and-hijacking-nyc
     when: July 11
     date: '1966-07-11'
@@ -4428,8 +4709,8 @@ entries:
     place: tehran
     thread: middle-east-iran-arms
     part_of: cal.1966-07-11.middle-east-iran-arms
-    c: 'The Shah and Meyer on "strings": the Shah will not take orders like America''s "puppets", though unable to name one; Meyer: even Ky is his own boss, and no orders are given, but an aid-dependent tie must turn gradually into a normal one, which a drastic turn north may not survive. The Shah: America has for months failed to answer him, and he would, much as he disliked it, trade more with the East and buy some arms there if Washington and the oil companies stayed uninterested.'
-    n: '[FRUS 1964–68, XXII, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v22/d153). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Meyer, Ky.'
+    c: 'The Shah and Meyer on "strings": the Shah will not take orders like America''s "puppets", though unable to name one; Meyer: even Kỳ is his own boss, and no orders are given, but an aid-dependent tie must turn gradually into a normal one, which a drastic turn north may not survive. The Shah: America has for months failed to answer him, and he would, much as he disliked it, trade more with the East and buy some arms there if Washington and the oil companies stayed uninterested.'
+    n: '[FRUS 1964–68, XXII, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v22/d153). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi, Meyer, Kỳ.'
     tags: [name:pahlavi-mohammed-reza, name:meyer-armin-h, name:nguyen-cao-ky]
   - id: cal.1966-07-11.middle-east-iran-arms-6
     when: July 11
@@ -4473,6 +4754,54 @@ entries:
     c: The Politburo decides on Indira Gandhi's official visit.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.102 (the editors). Made public: 2016. Names: Gandhi.'
     tags: [polity:ussr, name:gandhi-indira, vis:only:ussr]
+  - id: cal.1966-07-11.soviet-union-leadership-2
+    when: July 11
+    date: '1966-07-11'
+    thread: soviet-union-leadership
+    also: [yugoslavia]
+    c: Brezhnev receives Vidić, Yugoslavia's ambassador, 9:30 to 11:45 a.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Vidić.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:vidic-dobrivoje, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-07-11T06:30Z
+      - 1966-07-11T08:45Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-11.soviet-union-leadership-3
+    when: July 11
+    date: '1966-07-11'
+    thread: soviet-union-leadership
+    c: Brezhnev stands with the Politburo members in the honor guard at the coffin of the late Central Committee secretary Rudakov, 2 to 2:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Rudakov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-p-rudakov, ok:fields-place]
+    time_range:
+      - 1966-07-11T11:00Z
+      - 1966-07-11T11:30Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-11.soviet-union-leadership-4
+    when: July 11
+    date: '1966-07-11'
+    thread: soviet-union-leadership
+    c: Brezhnev holds a sitting with Masherov, Rusakov, Zimyanin and Aleksandrov-Agentov, 6 to 9:30 p.m.; receives Kapitonov, Grigoryan, Tsukanov, Golikov, Aleksandrov-Agentov and Filippov; leaves at 11 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Masherov, Rusakov, Zimyanin, Aleksandrov-Agentov, Kapitonov, Grigoryan, Tsukanov, Golikov, Filippov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:masherov, name:rusakov, name:zimyanin-mikhail-v, name:aleksandrov-agentov-andrei-m, name:kapitonov, name:g-t-grigoryan, name:tsukanov, name:golikov, name:a-n-filippov, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-07-11T15:00Z
+      - 1966-07-11T18:30Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-11.soviet-union-leadership-5
+    when: July 11
+    date: '1966-07-11'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kunayev (Uralsk), Rashidov (Tashkent), Kosygin, Kirilenko, Shelepin, Pelshe, N. G. Rodionov, Grechko, Rusakov, Golikov, Ustinov, Korniets, I. T. Novikov, Grigoryan, Mukhitdinov and Masherov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Kunayev, Rashidov, Kosygin, Kirilenko, Shelepin, Pelshe, N. G. Rodionov, Grechko, Rusakov, Golikov, Ustinov, Korniets, I. T. Novikov, Grigoryan, Mukhitdinov, Masherov. Check: The log prints the name Korniets with a bracketed ending.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kunaev, name:rashidov, name:kosygin-aleksei, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, name:pelshe-arvid-y, name:n-g-rodionov, name:grechko-andrei-a, name:rusakov, name:golikov, name:ustinov-dmitriy-f, name:korniyets, name:i-t-novikov, name:g-t-grigoryan, name:mukhitdinov-nuritdin-a, name:masherov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-11.soviet-union-leadership-6
+    when: July 11
+    date: '1966-07-11'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Tsuranov, Yenyutin, L. N. Yefremov (Stavropol), Kirichenko, Karlov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Tsuranov, Yenyutin, L. N. Yefremov, Kirichenko, Karlov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:m-n-tsuranov, name:yenyutin, name:l-n-yefremov, name:kirichenko-aleksei-i, name:karlov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-12.open-housing
     when: July 12–15
     date: '1966-07-12'
@@ -4781,6 +5110,38 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 July 12, 1966, at the Élysée: 2'
     tags: [name:de-gaulle-charles, name:savang-vatthana]
+  - id: cal.1966-07-12.soviet-union-leadership-2
+    when: July 12
+    date: '1966-07-12'
+    thread: soviet-union-leadership
+    c: Brezhnev at the funeral of Rudakov on Red Square, 2 to 2:45 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (2016). Names: Brezhnev, Rudakov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-p-rudakov, ok:fields-place]
+    time_range:
+      - 1966-07-12T11:00Z
+      - 1966-07-12T11:45Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-12.soviet-union-leadership-3
+    when: July 12
+    date: '1966-07-12'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kosygin, Pelshe, Ustinov, Yegorychev, Tsukanov, Aleksandrov-Agentov, Filippov and Povaly; after the Defense Council he leaves at 11:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136–137 (July 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136–137 (2016). Names: Brezhnev, Kosygin, Pelshe, Ustinov, Yegorychev, Tsukanov, Aleksandrov-Agentov, Filippov, Povaly.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:pelshe-arvid-y, name:ustinov-dmitriy-f, name:egorychev, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:a-n-filippov, name:povaly, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-07-12.soviet-union-leadership-4
+    when: July 12
+    date: '1966-07-12'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kapitonov, Kirilenko, Ponomarev, M. T. Yefremov (Ulan Bator), Zolotukhin (Krasnodar), Iskenderov, Lutak (Simferopol), Kosov (Novosibirsk), Rusakov, Khalitova (Tselinograd), Sukharev (Oryol) and Karlov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136–137 (July 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 136–137 (2016). Names: Brezhnev, Kapitonov, Kirilenko, Ponomarev, M. T. Yefremov, Zolotukhin, Iskenderov, Lutak, Kosov, Rusakov, Khalitova, Sukharev, Karlov. Check: The log gives Iskanderov, Khalipova and Sukharev''s initials as L. M.; the volume''s notes correct them to M. A. Iskenderov, F. G. Khalitova and L. E. Sukharev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kapitonov, name:kirilenko-andrei-p, name:ponomarev-boris-n, name:m-t-yefremov, name:zolotukhin, name:m-a-iskenderov, name:lutak, name:m-t-kosov, name:rusakov, name:f-g-khalitova, name:l-ye-sukharev, name:karlov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-12.soviet-union-leadership-5
+    when: July 12
+    date: '1966-07-12'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Ovezov (in Moscow), Doluda, Kirilenko, Rusakov, Shcherbina (who calls at the reception room), Sakharov, Tolkunov, Mzhavanadze (in Moscow).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Ovezov, Doluda, Kirilenko, Rusakov, Shcherbina, Sakharov, Tolkunov, Mzhavanadze.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ovezov, name:a-k-doluda, name:kirilenko-andrei-p, name:rusakov, name:shcherbina, name:sakharov-andrei-d, name:l-n-tolkunov, name:mzhavanadze, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-12.middle-east-iran-arms
     when: By July 12
     date: '1966-07-12'
@@ -5252,6 +5613,24 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 161–162: all'
     tags: [polity:prc, vis:only:prc, name:kang-sheng, name:peng-zhen, a:place:peking]
+  - id: cal.1966-07-13.soviet-union-leadership
+    when: July 13
+    date: '1966-07-13'
+    thread: soviet-union-leadership
+    c: Brezhnev receives in the morning Ponomarev, Shcherbina, Karlov, Filippov, Tsukanov, Aleksandrov-Agentov, Golikov, Mzhavanadze and Grigoryan; from 4:30 to 9 p.m. he holds a sitting with Shelepin, Kirilenko, Ustinov, Novikov, Dymshits, Kazanets and Tsukanov; leaves at 9:05.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Ponomarev, Shcherbina, Karlov, Filippov, Tsukanov, Aleksandrov-Agentov, Golikov, Mzhavanadze, Grigoryan, Shelepin, Kirilenko, Ustinov, Dymshits, Kazanets, Novikov. Check: Which Novikov; the log gives no initials.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ponomarev-boris-n, name:shcherbina, name:karlov, name:a-n-filippov, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:golikov, name:mzhavanadze, name:g-t-grigoryan, name:shelepin-aleksandr-n, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:dymshits-veniamin-e, name:kazanets, vis:only:ussr, ok:name-untagged, ok:fields-place]
+    time_range:
+      - 1966-07-13T13:30Z
+      - 1966-07-13T18:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-13.soviet-union-leadership-2
+    when: July 13
+    date: '1966-07-13'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kosygin, Shcherbitsky, Vatchenko, Dymshits, Shelepin, Ustinov, Kirilenko, Gromyko, Ovezov, Tikhonov, Mzhavanadze, Savinkin, Rudenko, Grigoryan, Rashidov, Sokolov and Novikov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Kosygin, Shcherbitsky, Vatchenko, Dymshits, Shelepin, Ustinov, Kirilenko, Gromyko, Ovezov, Tikhonov, Mzhavanadze, Savinkin, Rudenko, Grigoryan, Rashidov, Sokolov. Check: Which Novikov; the log gives no initials.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:v-v-shcherbitsky, name:vatchenko, name:dymshits-veniamin-e, name:shelepin-aleksandr-n, name:ustinov-dmitriy-f, name:kirilenko-andrei-p, name:gromyko-andrei, name:ovezov, name:tikhonov, name:mzhavanadze, name:savinkin, name:rudenko, name:g-t-grigoryan, name:rashidov, name:t-i-sokolov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-13.australia-new-zealand
     when: July 13
     date: '1966-07-13'
@@ -5700,6 +6079,39 @@ entries:
     c: Chicago. Richard Speck tortures, rapes and murders eight student nurses of South Chicago Community Hospital.
     n: '[[w.buchanan-greatest-comeback]], 55. Names: Speck.'
     tags: [name:richard-speck]
+  - id: cal.1966-07-14.soviet-union-leadership
+    when: July 14
+    date: '1966-07-14'
+    thread: soviet-union-leadership
+    c: Brezhnev receives in the morning Yasnov, Shkolnikov, Povaly, Tsukanov, Aleksandrov-Agentov, Golikov, Filippov, Grigoryan, Tsuranov and Shcherbitsky; works on documents for the coming Politburo sitting; leaves at 9:35 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Yasnov, Shkolnikov, Povaly, Tsukanov, Aleksandrov-Agentov, Golikov, Filippov, Grigoryan, Tsuranov, Shcherbitsky.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:yasnov, name:shkolnikov, name:povaly, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:golikov, name:a-n-filippov, name:g-t-grigoryan, name:m-n-tsuranov, name:v-v-shcherbitsky, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-07-14.soviet-union-leadership-2
+    when: July 14
+    date: '1966-07-14'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kosygin, Mazurov, Andropov, Kulakov, Kapitonov, Ponomarev, Tabeyev, Rusakov, V. I. Stepakov, Doluda, V. S. Fedorov, Ginzburg, Knyazev (Kurgan), Kokarev (Krasnoyarsk) and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Kosygin, Mazurov, Andropov, Kulakov, Kapitonov, Ponomarev, Tabeyev, Rusakov, V. I. Stepakov, Doluda, V. S. Fedorov, Ginzburg, Knyazev, Kokarev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:mazurov-kirill-t, name:andropov-yuriy-vladimirovich, name:kulakov, name:kapitonov, name:ponomarev-boris-n, name:f-a-tabeyev, name:rusakov, name:v-i-stepakov, name:a-k-doluda, name:v-s-fedorov, name:ginzburg, name:knyazev, name:kokarev, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-14.soviet-union-leadership-3
+    when: July 14
+    date: '1966-07-14'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Rudnev, Chelomei, Ovezov, Sakharov, A. V. Georgiev, I. T. Novikov, Masherov, Kapitonov, Florentyev, Kunayev, N. G. Ignatov, Savinkin, Poplevkin (Nikolayev), Tsinev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Rudnev, Chelomei, Ovezov, Sakharov, A. V. Georgiev, I. T. Novikov, Masherov, Kapitonov, Florentyev, Kunayev, N. G. Ignatov, Savinkin, Poplevkin, Tsinev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:rudnev, name:chelomei, name:ovezov, name:sakharov-andrei-d, name:a-v-georgiev, name:i-t-novikov, name:masherov, name:kapitonov, name:l-ya-florentyev, name:kunaev, name:ignatov-nikolai-g, name:savinkin, name:t-t-poplevkin, name:g-k-tsinev, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-14.soviet-union-leadership-4
+    when: July 14
+    date: '1966-07-14'
+    thread: soviet-union-leadership
+    also: [india]
+    c: Brezhnev at the Soviet–Indian friendship rally in the Kremlin Palace of Congresses, 4 to 6 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_range:
+      - 1966-07-14T13:00Z
+      - 1966-07-14T15:00Z
+    time_zone: Europe/Moscow
   - id: cal.1966-07-14.australia-new-zealand
     when: July 14
     date: '1966-07-14'
@@ -6008,6 +6420,13 @@ entries:
     c: 'By Warner''s account of S. Res. 283: McCarthy had first proposed that Foreign Relations study a joint committee, against some 20 resolutions for one each Congress; compromises failed, the CIA subcommittees rejecting two or three added Foreign Relations members, Russell noting an earlier offer refused. The President told some Senate leaders he would not let the CIA report to a new Foreign Relations subcommittee as to the existing ones. Russell''s prestige, the Senate''s rules and likely Vietnam weighed more than the CIA; Armed Services took no action.'
     n: '[FRUS 1964–68, XXXIII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v33/d259) (Warner''s year-end report). Made public: FRUS 1964–68, XXXIII (2004). Names: McCarthy, Russell, Johnson, Warner.'
     tags: [name:mccarthy-eugene-j, name:russell-richard-b, name:johnson-lyndon-b, name:warner-john-s]
+  - id: cal.1966-07-14.foreign-aid-2
+    when: July 14
+    date: '1966-07-14'
+    thread: foreign-aid
+    c: Woods of the World Bank calls for a $3 billion replenishment of the International Development Association over three years.
+    n: 'Circular telegram 195187 to certain posts, May 16, 1967, [FRUS 1964–68, IX, doc. 136](https://history.state.gov/historicaldocuments/frus1964-68v09/d136). The call not further identified. Made public: FRUS 1964–68, IX (1997). Names: Woods.'
+    tags: [name:woods-george-d]
   - id: cal.1966-07-15.vietnam-prisoners
     when: July 15
     date: '1966-07-15'
@@ -6167,11 +6586,11 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [communist-parties-abroad]
-    c: Moscow. Brezhnev in talks with Waldeck Rochet, Secretary General of the French Communist party, 8:20 to 11:15 p.m., Ponomarev, Pankov and Zuyev present.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Ponomarev, Rochet, Pankov, Zuyev.'
+    c: Moscow. Brezhnev in talks with Waldeck Rochet, Secretary General of the French Communist party, 8:30 to 11:15 p.m., Ponomarev, Pankov and Zuyev present.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). The secretaries'' log gives 8:30 p.m. (II, 137). Names: Brezhnev, Ponomarev, Rochet, Pankov, Zuyev.'
     tags: [name:brezhnev-leonid, name:ponomarev-boris-n, polity:ussr, polity:in, polity:fr, name:rochet-waldeck, name:pankov, name:zuev, a:place:moscow]
     time_range:
-      - 1966-07-15T17:20Z
+      - 1966-07-15T17:30Z
       - 1966-07-15T20:15Z
     time_zone: Europe/Moscow
   - id: cal.1966-07-15.china-leadership
@@ -6451,9 +6870,17 @@ entries:
     date: '1966-07-15'
     place: moscow
     thread: soviet-union-leadership
-    c: 'The Politburo: management, planning and incentives in construction; crime and hooliganism; drunkenness; a USSR Ministry of Education; grain procurement and transport. Decides on Wilson''s unofficial visit; approves the draft general plan of Leningrad and Brezhnev''s letter to Castro, sent with Masherov''s delegation; charges party and state bodies to examine capital construction; considers a clinic and hospital for the Fourth Administration.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 141 (№ 34, the agenda), 173 n.34, 174 nn.47, 53, 175 nn.56–60, 176 n.74. Made public: 2016. Names: Brezhnev, Castro, Masherov, Wilson. Check: the place. Check: whether the transport item came on July 15.'
+    c: 'The Politburo: management, planning and incentives in construction; crime and hooliganism; drunkenness; a USSR Ministry of Education; grain procurement and transport. Decides on Wilson''s unofficial visit; approves the draft general plan of Leningrad and Brezhnev''s letter to Castro, sent with Masherov''s delegation; charges party and state bodies to examine capital construction; considers a clinic and hospital for the Fourth Administration.{1} The sitting runs from 2 to 6:30 p.m.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 141 (№ 34, the agenda), 173 n.34, 174 nn.47, 53, 175 nn.56–60, 176 n.74. [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137. Made public: 2016. Names: Brezhnev, Castro, Masherov, Wilson. Check: the place. Check: whether the transport item came on July 15.'
+    src:
+      c: 8ce25e15
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 137: 2'
     tags: [polity:ussr, name:brezhnev-leonid, name:castro-fidel, name:masherov, name:wilson-harold, vis:only:ussr]
+    time_range:
+      - 1966-07-15T11:00Z
+      - 1966-07-15T15:30Z
+    time_zone: Europe/Moscow
   - id: cal.1966-07-15.india-2
     when: July 15–16
     date: '1966-07-15'
@@ -6463,6 +6890,39 @@ entries:
     c: Indira Gandhi pays an official visit to Moscow.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.102 (the editors; the Politburo decided July 11). Names: Gandhi.'
     tags: [polity:ussr, name:gandhi-indira]
+  - id: cal.1966-07-15.soviet-union-leadership-3
+    when: July 15
+    date: '1966-07-15'
+    thread: soviet-union-leadership
+    c: Brezhnev chairs the Politburo from 2 to 6:30 p.m.; receives Ustinov, Rashidov, Mzhavanadze, Ponomarev, Kunayev, Ovezov, Kapitonov, Golikov, Aleksandrov-Agentov, Tsukanov and Filippov; leaves at 11:45 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Ustinov, Rashidov, Mzhavanadze, Ponomarev, Kunayev, Ovezov, Kapitonov, Golikov, Aleksandrov-Agentov, Tsukanov, Filippov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:rashidov, name:mzhavanadze, name:ponomarev-boris-n, name:kunaev, name:ovezov, name:kapitonov, name:golikov, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:a-n-filippov, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-07-15.soviet-union-leadership-4
+    when: July 15
+    date: '1966-07-15'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kosygin, Kirilenko, Gromyko, I. T. Novikov, Semichastny, Tsinev, Kulichenko (Volgograd), Karlov, Bochkarev and Shibaev (Saratov), Yermin (Penza), Diorditsa (Kishinev), Lukich and Malinovsky.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Kosygin, Kirilenko, Gromyko, I. T. Novikov, Semichastny, Tsinev, Kulichenko, Karlov, Bochkarev, Shibaev, Yermin, Diorditsa, Lukich, Malinovsky.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:kirilenko-andrei-p, name:gromyko-andrei, name:i-t-novikov, name:semichastny, name:g-k-tsinev, name:kulichenko, name:karlov, name:bochkarev, name:shibayev, name:yermin, name:a-f-diorditsa, name:lukich, name:malinovsky-rodion-y, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-15.soviet-union-leadership-5
+    when: July 15
+    date: '1966-07-15'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Masherov, Grishin, Chelomei, Florentyev, N. G. Ignatov, Rusakov, Churayev, Poplevkin (Nikolayev), Lobachev, N. G. Rodionov, Kirichenko, Stepakov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137–138 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137–138 (2016). Names: Brezhnev, Masherov, Grishin, Chelomei, Florentyev, N. G. Ignatov, Rusakov, Churayev, Poplevkin, Lobachev, N. G. Rodionov, Kirichenko, Stepakov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:masherov, name:grishin, name:chelomei, name:l-ya-florentyev, name:ignatov-nikolai-g, name:rusakov, name:churaev, name:t-t-poplevkin, name:n-f-lobachev, name:n-g-rodionov, name:kirichenko-aleksei-i, name:v-i-stepakov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-15.soviet-union-leadership-6
+    when: July 15
+    date: '1966-07-15'
+    thread: soviet-union-leadership
+    also: [india]
+    c: Brezhnev at the dinner in the Kremlin Palace of Congresses for Indira Gandhi, India's Prime Minister, 6:30 to 8 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 137 (2016). Names: Brezhnev, Indira Gandhi.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gandhi-indira, ok:fields-place]
+    time_range:
+      - 1966-07-15T15:30Z
+      - 1966-07-15T17:00Z
+    time_zone: Europe/Moscow
   - id: cal.1966-07-16.states-and-cities-los-angeles
     when: July 16
     date: '1966-07-16'
@@ -6721,10 +7181,10 @@ entries:
     date: '1966-07-16'
     place: tam-ky
     thread: vietnam-elections
-    c: The Viet Cong attack the headquarters of the Việt Nam Quốc Dân Đảng at Tam Ky, going for the leaders and killing members; its leading candidate, Phan Thong, loses both legs and sends word from the hospital that he will still run.{1} Lodge, July 27, calls it "perhaps the first instance of Communist terror directed against the election".{2}
+    c: The Viet Cong attack the headquarters of the Việt Nam Quốc Dân Đảng at Tam Kỳ, going for the leaders and killing members; its leading candidate, Phan Thong, loses both legs and sends word from the hospital that he will still run.{1} Lodge, July 27, calls it "perhaps the first instance of Communist terror directed against the election".{2}
     n: '[FRUS 1964–68, IV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v04/d193) (para. 4). [FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (Lodge, July 22, from POLAD Francis''s wire 029, para. 12, possibly the first anti-election action). To check: POLAD Francis, wire 029 (cited by FRUS 1964–68, IV, doc. 183 n.2). Names: Thong.'
     src:
-      c: cba936f5
+      c: 163538a8
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d183: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d193: 2'
@@ -6747,6 +7207,29 @@ entries:
     c: Wilson pays an unofficial visit to Moscow.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.104 (the editors; the Politburo decided July 15). Names: Wilson.'
     tags: [polity:ussr, name:wilson-harold]
+  - id: cal.1966-07-16.soviet-union-leadership
+    when: July 16
+    date: '1966-07-16'
+    thread: soviet-union-leadership
+    also: [india]
+    c: Brezhnev receives Indira Gandhi.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Indira Gandhi.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gandhi-indira, ok:fields-place]
+  - id: cal.1966-07-16.soviet-union-leadership-2
+    when: July 16
+    date: '1966-07-16'
+    thread: soviet-union-leadership
+    also: [hungary]
+    c: Brezhnev receives Péter of Hungary.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Péter.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:peter-janos, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-16.soviet-union-leadership-3
+    when: July 16
+    date: '1966-07-16'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Shelepin, Kirilenko, Filippov, Gromyko, Benediktov, Tsukanov and Masherov; speaks by telephone with Kosygin, Ustinov, Grigoryan, Kirilenko and Polyansky; leaves at 2:45 p.m. for his holiday.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Shelepin, Kirilenko, Filippov, Gromyko, Benediktov, Tsukanov, Masherov, Kosygin, Ustinov, Grigoryan, Polyansky.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:shelepin-aleksandr-n, name:kirilenko-andrei-p, name:a-n-filippov, name:gromyko-andrei, name:benediktov-ivan-a, name:tsukanov, name:masherov, name:kosygin-aleksei, name:ustinov-dmitriy-f, name:g-t-grigoryan, name:polyansky-dmitri-s, vis:only:ussr, ok:fields-place, ok:fields-time]
   - id: cal.1966-07-17.opinion
     when: July 17
     date: '1966-07-17'
@@ -6917,8 +7400,8 @@ entries:
     thread: vietnam-diplomacy
     follows:
       - cal.1966-07-07.vietnam-diplomacy-3
-    c: 'U. Alexis Johnson, for the President, meets Khanh at the Waldorf, 1 to 4:15 p.m. Khanh: "Mr. Out" says he is one of the Front''s three leaders, with Nguyen Huu Tho and "Mr. In"; the three would ask for American forces, no others, and aid, on a purely "Southern solution", impossible with Ky and the Tonkinese: America to settle with the Front and then install a government in Saigon. Johnson: the President is interested; a retired diplomat can go to Paris at once. Khanh pleads a restricted French visa; he leaves New York by July 28. Johnson will see him again in New York to arrange it; only Rusk and McNamara to be told. Also the channel, the war, the terms.'
-    n: '[FRUS 1964–68, IV, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v04/d179) (Johnson''s memorandum; French and English, Khanh mostly in French). The diplomat is Paul Sturm (n.5). Made public: FRUS 1964–68, IV (1998). Names: Johnson, Khanh, Tho, Ky, Rusk, McNamara.'
+    c: 'U. Alexis Johnson, for the President, meets Khanh at the Waldorf, 1 to 4:15 p.m. Khanh: "Mr. Out" says he is one of the Front''s three leaders, with Nguyen Huu Tho and "Mr. In"; the three would ask for American forces, no others, and aid, on a purely "Southern solution", impossible with Kỳ and the Tonkinese: America to settle with the Front and then install a government in Saigon. Johnson: the President is interested; a retired diplomat can go to Paris at once. Khanh pleads a restricted French visa; he leaves New York by July 28. Johnson will see him again in New York to arrange it; only Rusk and McNamara to be told. Also the channel, the war, the terms.'
+    n: '[FRUS 1964–68, IV, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v04/d179) (Johnson''s memorandum; French and English, Khanh mostly in French). The diplomat is Paul Sturm (n.5). Made public: FRUS 1964–68, IV (1998). Names: Johnson, Khanh, Tho, Kỳ, Rusk, McNamara.'
     tags: [name:johnson-u-alexis, name:nguyen-khanh, name:nguyen-huu-tho, name:nguyen-cao-ky, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:sturm-paul-j]
     time_range:
       - 1966-07-17T17:00Z
@@ -6960,6 +7443,13 @@ entries:
     c: A Soviet delegation under P. M. Masherov goes to Cuba for the Day of National Rebellion, carrying Brezhnev's letter to Castro.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.53 (the editors: the Politburo approved the letter July 15; the delegation July 17–30). Names: Masherov, Brezhnev, Castro.'
     tags: [polity:ussr, name:masherov, name:brezhnev-leonid, name:castro-fidel]
+  - id: cal.1966-07-17.soviet-union-leadership
+    when: July 17
+    date: '1966-07-17'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is on holiday in the Crimea, at Yalta; his callers: Kirilenko, Zarodov (*Pravda*), Filippov, Aleksandrov-Agentov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Kirilenko, Zarodov, Filippov, Aleksandrov-Agentov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:zarodov, name:a-n-filippov, name:aleksandrov-agentov-andrei-m, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-18.states-and-cities
     when: July 18–23
     date: '1966-07-18'
@@ -7002,7 +7492,7 @@ entries:
     place: new-orleans
     thread: civil-disorders
     c: 'New Orleans, Humphrey to county officials: "the National Guard is no answer to the problems of the slums";{1} "There will be open violence in every major city and county in America as long as people are forced to live like animals in filthy, rotten housing"; "If I lived in such conditions, I could lead a mighty good revolt."{2}'
-    n: '[[w.solberg-hubert-humphrey]], 297; [[w.sundquist-politics-and-policy]], 284–85 (the National Guard; the papers of July 19); [[w.buchanan-greatest-comeback]], 55 (Humphrey''s words, quoted by Nixon). To check: Humphrey''s speech, New Orleans, July 18, 1966, WHCF CF, Exec, Box 347, LBJ Library; the *New York Times* and the *Washington Post*, July 19, 1966 (cited by [[w.solberg-hubert-humphrey]], 297, its note; [[w.sundquist-politics-and-policy]], 285 n.198). See [[cal.1966-07-18.states-and-cities]]. Names: Humphrey. Check: Solberg puts it a week before the riot in Hough (297), which began July 18.'
+    n: '[[w.solberg-hubert-humphrey]], 297; [[w.sundquist-politics-and-policy]], 284–85 (the National Guard; the papers of July 19); [[w.buchanan-greatest-comeback]], 55, 310, 354 (55: Humphrey’s words, quoted by Nixon; 310, 354: the pretty good riot). To check: Humphrey''s speech, New Orleans, July 18, 1966, WHCF CF, Exec, Box 347, LBJ Library; the *New York Times* and the *Washington Post*, July 19, 1966 (cited by [[w.solberg-hubert-humphrey]], 297, its note; [[w.sundquist-politics-and-policy]], 285 n.198). See [[cal.1966-07-18.states-and-cities]]. Names: Humphrey. Check: Solberg puts it a week before the riot in Hough (297), which began July 18.'
     src:
       c: 73296c2d
       rows:
@@ -7011,7 +7501,7 @@ entries:
         - 'w.sundquist-politics-and-policy 284–85: 1, 2'
         - 'via w.sundquist-politics-and-policy 285 n.198a: 1, 2'
         - 'via w.sundquist-politics-and-policy 285 n.198b: 1, 2'
-        - 'w.buchanan-greatest-comeback 55: ?'
+        - 'w.buchanan-greatest-comeback 55, 310, 354: ?'
     tags: [name:humphrey-hubert-h, a:place:new-orleans]
     aliases: [cal.1966-07-19.civil-disorders]
   - id: cal.1966-07-18.laos
@@ -7258,6 +7748,73 @@ entries:
     c: The Politburo decides that N. S. Patolichev, Foreign Trade Minister, go to Turkey, on the Turkish government's invitation.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 171 n.16 (the editors; the Politburo had looked favorably on the trip May 4). Made public: 2016. Names: Patolichev. Check: the place. Check: the office.'
     tags: [polity:ussr, name:patolichev-nikolai-s, vis:only:ussr]
+  - id: cal.1966-07-18.soviet-union-leadership-2
+    when: July 18
+    date: '1966-07-18'
+    time: 1966-07-18T19:00Z
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Gorodovikov (Elista), L. N. Yefremov (Stavropol), Petukhov (Kirov), Lobachev; Ryabenko telephones from Yalta, and at 10 p.m. Brezhnev telephones the reception room.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 18). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Gorodovikov, L. N. Yefremov, Petukhov, Lobachev, Ryabenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gorodovikov, name:l-n-yefremov, name:petukhov, name:n-f-lobachev, name:a-ya-ryabenko, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-30.vietnam-3
+    when: July 18
+    date: '1966-07-18'
+    place: washington
+    thread: vietnam-diplomacy
+    c: 'Jorden of the NSC staff to Rostow, "The Viet Cong and Liberation Front": a "target of opportunity," not to be "ignored politically or destroyed militarily." Many Viet Cong are reported fed up; covertly, high-level and unit defections by every means, a leader such as Nguyễn Hữu Thọ appearing in Saigon to sway opinion here and abroad, "worth millions—or worth a division"; overtly, a "major appeal" by Kỳ, saying China would see the war go on to the last Vietnamese and Hanoi to the last Southerner, set against Ho''s: safe conduct and jobs, the coming elections, a contest of the two systems. Jorden would explore covert steps and draft a speech Lodge might give Kỳ. Rostow sends it to William Bundy, "not for further circulation."'
+    n: '[FRUS 1964–68, IV, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v04/d180) (dated July 18; copies to William Bundy and Moyers). [[w.gibbons-u-s-government-and]], IV, 396 n.35 (Rostow''s sending it on). Made public: [[w.gibbons-u-s-government-and]], IV (1995). Names: Jorden, Rostow, Nguyễn Cao Kỳ, William Bundy, Hồ Chí Minh, Lodge, Moyers, Nguyễn Hữu Thọ. Check: Gibbons dates it July 30, perhaps the day Rostow sent it on.'
+    src:
+      c: afa00880
+      rows:
+        - 'w.gibbons-u-s-government-and IV, 396: all'
+        - 'via w.gibbons-u-s-government-and IV, 396 n.35b: all'
+    tags: [name:rostow-walt-w, name:nguyen-cao-ky, name:bundy-william, name:jorden-william-j, name:nguyen-huu-tho, name:ho-chi-minh, name:lodge-henry-cabot, name:moyers-bill]
+  - id: cal.1966-07-18.middle-east-yemen
+    when: July 18
+    date: '1966-07-18'
+    place: taiz
+    thread: middle-east-yemen
+    also: [saudi-arabia, egypt]
+    c: A representative of Yemeni republicans tells Benz, the U.S. aid director at Taiz, that they are urgently considering a new government against the UAR's wishes and asks whether they can count on the U.S. and Saudi Arabia for money. Benz, unable to answer, forwards the request to Washington.
+    n: '[FRUS 1964–68, XXI, doc. 404](https://history.state.gov/historicaldocuments/frus1964-68v21/d404) (n.2, telegram 79 from Taiz, July 18). Made public: FRUS 1964–68, XXI (2000). To check: telegram 79 from Taiz, July 18, 1966, Department of State, Central Files, POL 27 YEMEN (cited by FRUS 1964–68, XXI, doc. 404 n.2). Names: Benz.'
+    tags: [name:benz, polity:ye]
+  - id: cal.1966-07-18.middle-east-yemen-2
+    when: July 18
+    date: '1966-07-18'
+    place: taiz
+    thread: middle-east-yemen
+    also: [egypt, saudi-arabia]
+    follows:
+      - cal.1966-07-18.middle-east-yemen
+    c: Clark, the chargé at Taiz, argues that unless Nasser and Faisal reach agreement, the attempt to free Yemen of its financial dependence on the UAR would bring the U.S. into direct confrontation with Nasser and might cause trouble elsewhere in the Near East.
+    n: '[FRUS 1964–68, XXI, doc. 404](https://history.state.gov/historicaldocuments/frus1964-68v21/d404) (n.3, telegram 80 from Taiz, July 18). Made public: FRUS 1964–68, XXI (2000). To check: telegram 80 from Taiz, July 18, 1966, Department of State, Central Files, POL 27 YEMEN (cited by FRUS 1964–68, XXI, doc. 404 n.3). Names: Harlan B. Clark, Nasser, Faisal.'
+    tags: [name:clark-harlan-b, name:nasser-gamal-abdel, name:faisal-ibn-abd-al-aziz-al-saud, polity:ye]
+  - id: cal.1966-07-18.cambodia
+    when: July 18
+    date: '1966-07-18'
+    place: washington
+    thread: cambodia
+    also: [vietnam-diplomacy]
+    c: 'Harriman to Rostow: by Australian Embassy reports Sihanouk reacted well to his letter and suggested a September visit; the President should be told, having asked that Sihanouk be reached.'
+    n: 'Telegram from the Embassy in India, Aug. 4, 1966, [FRUS 1964–68, XXVII, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v27/d189) (n.3). Made public: FRUS 1964–68, XXVII (2000). To check: Harriman to Rostow, July 18, 1966, NSF, Memos to the President, Walt W. Rostow, vol. IX (cited by FRUS 1964–68, XXVII, doc. 189 n.3); Harriman''s letter, not found. Names: Harriman, Rostow, Sihanouk, Johnson.'
+    tags: [name:harriman-w-averell, name:rostow-walt-w, name:norodom-sihanouk, name:johnson-lyndon-b]
+  - id: cal.1966-07-18.west-germany
+    when: July 18
+    date: '1966-07-18'
+    thread: west-germany
+    also: [europe-and-the-alliance]
+    c: 'CDU party meeting Erhard calls at Strauss''s prompting: Barzel, Heck, Gerstenmaier and Krone reportedly back Strauss''s insistence on retreat from Schroeder''s line on the French troops, and win Erhard over; the April instructions Schroeder got are abandoned.'
+    n: '[FRUS 1964–68, XIII, doc. 201](https://history.state.gov/historicaldocuments/frus1964-68v13/d201) (¶4, ¶5). Made public: FRUS 1964–68, XIII (1995). Names: Erhard, Strauss, Barzel, Heck, Gerstenmaier, Krone, Schroeder.'
+    tags: [name:erhard-ludwig, name:strauss-franz-josef, name:barzel-rainer, name:heck-bruno, name:gerstenmaier-eugen-k-a, name:krone-heinrich, name:schroder-gerhard]
+  - id: cal.1966-07-18.lebanon
+    when: By July 18
+    date: '1966-07-18'
+    place: beirut
+    thread: lebanon
+    also: [foreign-aid]
+    c: The Embassy reports that Lebanon accepts the PL 480 offer but asks a larger program at lower interest, and accepts the CCC offer in principle, wanting the bank-guarantee requirement waived.
+    n: '[FRUS 1964–68, XVIII, doc. 379](https://history.state.gov/historicaldocuments/frus1964-68v18/d379). Made public: FRUS 1964–68, XVIII (2000). To check: telegram 451 from Beirut, July 18, 1966 (cited by FRUS 1964–68, XVIII, doc. 379 n.2). See [[cal.1966-03-08.lebanon]]. Check: the day of Lebanon''s answer.'
   - id: cal.1966-07-19.economy
     when: July 19
     date: '1966-07-19'
@@ -7842,6 +8399,13 @@ entries:
     c: The Politburo charges the Ministry of Communications to prepare proposals on the direct line between the Kremlin and the Élysée agreed during de Gaulle's visit, and decides on Bazzaz's official visit.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 173 n.36 (the editors). Made public: 2016. See [[cal.1966-06-20.soviet-union-leadership]]. Names: de Gaulle, Bazzaz. Check: the place.'
     tags: [polity:ussr, name:de-gaulle-charles, name:bazzaz-abdul-rahman-al, vis:only:ussr]
+  - id: cal.1966-07-19.soviet-union-leadership-2
+    when: July 19
+    date: '1966-07-19'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Ryabenko, Rodionov, Viktoria Brezhneva, Matskevich, Beshchev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 19). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Ryabenko, Rodionov, Viktoria Brezhneva, Matskevich, Beshchev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-ya-ryabenko, name:n-g-rodionov, name:viktoria-brezhneva, name:matskevich-vladimir-v, name:beshchev, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-20.opinion
     when: July 20
     date: '1966-07-20'
@@ -8124,6 +8688,13 @@ entries:
     c: De Gaulle receives President Senghor of Senegal at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 20, 1966. Names: de Gaulle, Senghor.'
     tags: [name:de-gaulle-charles, name:senghor-leopold-sedar]
+  - id: cal.1966-07-20.soviet-union-leadership
+    when: July 20
+    date: '1966-07-20'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Churayev, Petrovsky, Abrasimov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Churayev, Petrovsky, Abrasimov. Check: The log gives Petrovsky''s initials as B. P.; the volume''s note corrects them to B. V.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:churaev, name:b-v-petrovsky, name:abrasimov-pyotr-a, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-20.thailand
     when: July 20
     date: '1966-07-20'
@@ -8545,8 +9116,8 @@ entries:
     when: July 21
     date: '1966-07-21'
     thread: vietnam-saigon
-    c: 'At night a Buddhist would-be self-immolator is set on fire. Ky says he had him questioned on tape: he had not thought of burning himself, felt strange, lit a cigarette and "was set on fire"; Ky takes him to have been drugged and used, and will give it to the press.'
-    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (Lodge, July 22). Names: Ky. Check: the man''s name and the place; Ky''s account only.'
+    c: 'At night a Buddhist would-be self-immolator is set on fire. Kỳ says he had him questioned on tape: he had not thought of burning himself, felt strange, lit a cigarette and "was set on fire"; Kỳ takes him to have been drugged and used, and will give it to the press.'
+    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (Lodge, July 22). Names: Kỳ. Check: the man''s name and the place; Kỳ''s account only.'
     tags: [name:nguyen-cao-ky]
     time_range:
       - 1966-07-21T12:00Z
@@ -8663,6 +9234,15 @@ entries:
     c: The Politburo takes up privileges for Heroes of the Soviet Union and their families, asking Malinovsky, Savinkin, Yepishev and Garbuzov to rework the draft.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 277 n.125 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Malinovsky, Savinkin, Yepishev, Garbuzov.'
     tags: [polity:ussr, name:malinovsky-rodion-y, name:savinkin, name:yepishev-a-a, name:garbuzov, vis:only:ussr]
+  - id: cal.1966-07-21.soviet-union-leadership-4
+    when: July 21
+    date: '1966-07-21'
+    time: 1966-07-21T14:30Z
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Korniets, Grafov, Rodionov. At 5:30 p.m. Brezhnev telephones.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Korniets, Grafov, Rodionov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:korniyets, name:grafov, name:n-g-rodionov, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-07-22.vietnam
     when: July 22
     date: '1966-07-22'
@@ -9020,6 +9600,22 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 488: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place, a:place:peking]
+  - id: cal.1966-07-22.soviet-union-leadership
+    when: July 22
+    date: '1966-07-22'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Aleksandrov-Agentov, Ryabenko, Rodionov, Golikov. Mail is sent to him at Yalta for Aleksandrov-Agentov, Ryabenko, Rodionov, Viktoria Brezhneva and L. V. Brezhneva.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (July 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 138 (2016). Names: Brezhnev, Aleksandrov-Agentov, Ryabenko, Rodionov, Golikov, Viktoria Brezhneva, L. V. Brezhneva.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:aleksandrov-agentov-andrei-m, name:a-ya-ryabenko, name:n-g-rodionov, name:golikov, name:viktoria-brezhneva, name:l-v-brezhneva, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-22.soviet-union
+    when: July 22
+    date: '1966-07-22'
+    time: 1966-07-22T02:30Z
+    thread: soviet-union
+    c: An accident at the synthetic alcohol plant at Omsk; Melnikov of Gosgortekhnadzor telephones about it at 5:30 a.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Melnikov. Check: The log names the office "Gostekhnadzor".'
+    tags: [polity:ussr, name:brezhnev-leonid, name:l-g-melnikov, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-07-22.spain
     when: July 22
     date: '1966-07-22'
@@ -9091,10 +9687,10 @@ entries:
     also: [vietnam-pacification]
     follows:
       - cal.1966-07-21.vietnam-saigon
-    c: Lodge calls on Ky at 11 a.m. Ky, in the far north yesterday, finds the allies there arrived "just in time"; for the June 29 bombings Hanoi planned a surprise there and terrorism in Saigon, and was itself surprised. Beaten militarily, politically and economically, Hanoi counts on terrorism, waiting for revolutionary development to fail and Americans to tire, much as Lodge has told Washington; when Thang's program rolls, the jig is up. Go Cong's authorities, bribed by black marketeers and, he is sure, the French, stopped lobster and fish going to Saigon. They go on to the Saigon election lists, regional forces and prices, and a northern rallying point.{1} By State's reading of the talk, Ky is becoming much more concerned about pacification.{2}
-    n: '[FRUS 1964–68, IV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v04/d200). [FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (Saigon telegram 1631, 0910Z; "criminal violence"; the bombing of the North a crucial part). Made public: FRUS 1964–68, IV (1998). To check: Rostow to Johnson, July 22, 1966, 4:35 p.m., forwarding telegram 1631 (cited by FRUS 1964–68, IV, doc. 183). Names: Lodge, Ky, Thang.'
+    c: Lodge calls on Kỳ at 11 a.m. Kỳ, in the far north yesterday, finds the allies there arrived "just in time"; for the June 29 bombings Hanoi planned a surprise there and terrorism in Saigon, and was itself surprised. Beaten militarily, politically and economically, Hanoi counts on terrorism, waiting for revolutionary development to fail and Americans to tire, much as Lodge has told Washington; when Thang's program rolls, the jig is up. Go Cong's authorities, bribed by black marketeers and, he is sure, the French, stopped lobster and fish going to Saigon. They go on to the Saigon election lists, regional forces and prices, and a northern rallying point.{1} By State's reading of the talk, Kỳ is becoming much more concerned about pacification.{2}
+    n: '[FRUS 1964–68, IV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v04/d200). [FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (Saigon telegram 1631, 0910Z; "criminal violence"; the bombing of the North a crucial part). Made public: FRUS 1964–68, IV (1998). To check: Rostow to Johnson, July 22, 1966, 4:35 p.m., forwarding telegram 1631 (cited by FRUS 1964–68, IV, doc. 183). Names: Lodge, Kỳ, Thang.'
     src:
-      c: 44e150db
+      c: 5c08add2
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d183: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d200: 2'
@@ -9105,8 +9701,8 @@ entries:
     place: saigon
     thread: vietnam-elections
     part_of: cal.1966-07-22.vietnam-saigon
-    c: Lodge raises two Saigon lists disqualified on technicalities, Phan Khac Suu's and Dang Van Sung's. Ky knows both cases, the law strictly against them; he has done Suu a favor and put him on; Sung, alone on his list, has agreed to withdraw. The generals have agreed the elections be honest, the world watching, no troops moved for votes as under Diem, Thang in charge. Lodge stresses American opinion and the coming press; they speak of Phan Thong.
-    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) ("extrait de casier judiciaire"; General Lam had told Ky of Tam Ky). General Lam had told Ky of the attack. Made public: FRUS 1964–68, IV (1998). Names: Lodge, Ky, Suu, Sung, Thang, Diem, Thong, Lam. Check: that General Lam is Hoang Xuan Lam.'
+    c: Lodge raises two Saigon lists disqualified on technicalities, Phan Khac Suu's and Dang Van Sung's. Kỳ knows both cases, the law strictly against them; he has done Suu a favor and put him on; Sung, alone on his list, has agreed to withdraw. The generals have agreed the elections be honest, the world watching, no troops moved for votes as under Diem, Thang in charge. Lodge stresses American opinion and the coming press; they speak of Phan Thong.
+    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) ("extrait de casier judiciaire"; General Lam had told Kỳ of Tam Kỳ). General Lam had told Kỳ of the attack. Made public: FRUS 1964–68, IV (1998). Names: Lodge, Kỳ, Suu, Sung, Thang, Diem, Thong, Lam. Check: that General Lam is Hoang Xuan Lam.'
     tags: [name:lodge-henry-cabot, name:nguyen-cao-ky, name:phan-khac-suu, name:dang-van-sung, name:nguyen-duc-thang, name:ngo-dinh-diem, name:phan-thong, name:hoang-xuan-lam]
   - id: cal.1966-07-22.vietnam-saigon-2
     when: July 22
@@ -9115,8 +9711,8 @@ entries:
     thread: vietnam-saigon
     also: [vietnam-pacification]
     part_of: cal.1966-07-22.vietnam-saigon
-    c: 'Lodge: regional and popular forces, often diverted by commanders, should be under Thang. Ky: the generals have put regional forces under province chiefs, whom Thang controls. Lodge warns against giving way on wages; Ky agrees, some prices falling. He has heard the Banque de l''Indochine is selling gold in Laos, sure the French and the Viet Cong need piasters to sabotage the elections.'
-    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) ("unconfirmed report"). Made public: FRUS 1964–68, IV (1998). Names: Lodge, Ky, Thang.'
+    c: 'Lodge: regional and popular forces, often diverted by commanders, should be under Thang. Kỳ: the generals have put regional forces under province chiefs, whom Thang controls. Lodge warns against giving way on wages; Kỳ agrees, some prices falling. He has heard the Banque de l''Indochine is selling gold in Laos, sure the French and the Viet Cong need piasters to sabotage the elections.'
+    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) ("unconfirmed report"). Made public: FRUS 1964–68, IV (1998). Names: Lodge, Kỳ, Thang.'
     tags: [name:lodge-henry-cabot, name:nguyen-cao-ky, name:nguyen-duc-thang]
   - id: cal.1966-07-22.vietnam-saigon-3
     when: July 22
@@ -9125,8 +9721,8 @@ entries:
     thread: vietnam-saigon
     also: [vietnam-operations]
     part_of: cal.1966-07-22.vietnam-saigon
-    c: 'As Lodge leaves, Ky proposes a rallying point in North Vietnam for Hanoi''s opponents: about 400 Vietnamese, no Americans, dropped by parachute in the western mountains south of the 19th parallel, supplied by night, to sabotage, terrorize and aid uprisings; not a landing from the sea.'
-    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) ("centre de ralliement"). Made public: FRUS 1964–68, IV (1998). Names: Lodge, Ky.'
+    c: 'As Lodge leaves, Kỳ proposes a rallying point in North Vietnam for Hanoi''s opponents: about 400 Vietnamese, no Americans, dropped by parachute in the western mountains south of the 19th parallel, supplied by night, to sabotage, terrorize and aid uprisings; not a landing from the sea.'
+    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) ("centre de ralliement"). Made public: FRUS 1964–68, IV (1998). Names: Lodge, Kỳ.'
     tags: [name:lodge-henry-cabot, name:nguyen-cao-ky]
   - id: cal.1966-07-22.law-of-the-sea
     when: July 22
@@ -9612,6 +10208,13 @@ entries:
     c: 'Statement on receiving the first report of the President''s Commission on Crime in the District of Columbia, on the Metropolitan Police Department. Johnson: he wants the best police force in the United States; reported homicides, robberies, housebreakings and auto thefts down from the year before; the Commission''s final report to come.'
     n: 'Statement by the President Upon Receiving a Report of the President''s Commission on Crime in the District of Columbia, [1966 Pub. Papers 784](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=158) (July 23, 1966). Names: Johnson.'
     tags: [name:johnson-lyndon-b, ok:fields-place, a:polity:us]
+  - id: cal.1966-07-23.soviet-union-leadership
+    when: July 23
+    date: '1966-07-23'
+    thread: soviet-union-leadership
+    c: Brezhnev is at Yalta, where a number of documents are sent to him; Aleksandrov-Agentov telephones.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Aleksandrov-Agentov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:aleksandrov-agentov-andrei-m, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-23.indonesia
     when: July 23
     date: '1966-07-23'
@@ -10393,6 +10996,13 @@ entries:
     c: Gromyko pays an official visit to Japan.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 179 n.109 (the editors). Names: Gromyko.'
     tags: [polity:ussr, name:gromyko-andrei]
+  - id: cal.1966-07-24.soviet-union-leadership
+    when: July 24
+    date: '1966-07-24'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Yereskovsky, Rodionov. Barvikha tea and a substitute for Validol are sent to him.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Yereskovsky, Rodionov. Check: The log gives Eriskovsky; the volume''s note corrects it to S. S. Yereskovsky.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:yereskovsky, name:n-g-rodionov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-25.vietnam
     when: July 25
     date: '1966-07-25'
@@ -10680,6 +11290,13 @@ entries:
     c: Couve de Murville, Foreign Minister, pays an official visit to Czechoslovakia.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, July 25–27, 1966. Names: Couve de Murville.'
     tags: [name:couve-de-murville-maurice, polity:fr, ok:fields-place]
+  - id: cal.1966-07-25.soviet-union-leadership
+    when: July 25
+    date: '1966-07-25'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Viktoria Brezhneva, Rodionov, Ryabenko. Mail for Aleksandrov-Agentov, Rodionov and Baulina goes on July 26.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Viktoria Brezhneva, Rodionov, Ryabenko, Aleksandrov-Agentov, Baulina.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:viktoria-brezhneva, name:n-g-rodionov, name:a-ya-ryabenko, name:aleksandrov-agentov-andrei-m, name:baulina, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-25.israel
     when: July 25
     date: '1966-07-25'
@@ -10722,8 +11339,8 @@ entries:
     also: [vietnam-operations]
     follows:
       - cal.1966-07-22.vietnam-saigon
-    c: 'State to Saigon: it would not wholly rule out Ky''s project, but he should have no encouragement for now.'
-    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (n.3, telegram 14858). Made public: FRUS 1964–68, IV (1998). To check: State telegram 14858 to Saigon, July 25, 1966, POL 27 VIET S (cited by FRUS 1964–68, IV, doc. 183 n.3). Names: Ky. Check: the place; the record gives none, and the capital or the post is taken.'
+    c: 'State to Saigon: it would not wholly rule out Kỳ''s project, but he should have no encouragement for now.'
+    n: '[FRUS 1964–68, IV, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v04/d183) (n.3, telegram 14858). Made public: FRUS 1964–68, IV (1998). To check: State telegram 14858 to Saigon, July 25, 1966, POL 27 VIET S (cited by FRUS 1964–68, IV, doc. 183 n.3). Names: Kỳ. Check: the place; the record gives none, and the capital or the post is taken.'
     tags: [name:nguyen-cao-ky]
   - id: cal.1966-07-25.vietnam-saigon-2
     when: July 25
@@ -11106,6 +11723,14 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d63: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d105: 2'
     tags: [name:johnson-u-alexis, name:brown-george-s, name:wheeler-earle, name:yarmolinsky-adam, name:vance-cyrus, name:rostow-walt-w, name:schwartz-harry-h, name:barr-joseph-w, name:kidder-randolph-a]
+  - id: cal.1966-07-26.spain
+    when: July 26
+    date: '1966-07-26'
+    place: madrid
+    thread: spain
+    c: Allardt reports on the Fliedner family's children's home El Porvenir in Madrid.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 190, 857 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Allardt, report, July 26, 1966, B 92 (Referat IV 3), Bd. 408 (cited by AAPD, no. 190, 857 n.9). Names: Allardt. Check: the place is not printed.'
+    tags: [name:helmut-allardt]
   - id: cal.1966-07-26.vietnam-diplomacy
     when: July 26
     date: '1966-07-26'
@@ -11450,6 +12075,52 @@ entries:
     c: The Presidium of the Supreme Soviet issues a decree stiffening responsibility for hooliganism, with measures against drunkenness.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 175 n.58 (the editors). Check: the place.'
     tags: [polity:ussr]
+  - id: cal.1966-07-26.soviet-union-leadership
+    when: July 26
+    date: '1966-07-26'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: F. I. Golikov, Trapeznikov, Ponomarev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, F. I. Golikov, Trapeznikov, Ponomarev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:f-i-golikov, name:s-p-trapeznikov, name:ponomarev-boris-n, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-26.alabama
+    when: July 26
+    date: '1966-07-26'
+    place: montgomery
+    thread: alabama
+    also: [state-legislatures, desegregation-schools]
+    c: 'Montgomery. On the eve of the Republican state convention Wallace calls the legislature into special session and opens it on 15 stations and educational television: a blueprint for highway money and $44 million for schools, "found" in an election year.'
+    n: '[[w.carter-politics-of-rage-1995]], 288. To check: "Speech . . . by George C. Wallace . . . July 26, 1966," ADAH Speech Collection; *Montgomery Advertiser*, July 27, 1966 (cited by [[w.carter-politics-of-rage-1995]], 289 n.88). Names: Wallace.'
+    tags: [state:al, name:wallace-george-c]
+  - id: cal.1966-07-26.elections-1968-wallace
+    when: July 26
+    date: '1966-07-26'
+    place: montgomery
+    thread: elections-1968-wallace
+    also: [alabama, desegregation-schools]
+    follows:
+      - cal.1966-07-26.alabama
+    c: 'Montgomery. Ten minutes in, Wallace opens what is in effect his first 1968 campaign speech: federal bureaucrats mean to destroy the schools; courts, tools of the Johnson administration, abdicate; newspapers live on "foreign money."'
+    n: '[[w.carter-politics-of-rage-1995]], 288. To check: "Speech . . . by George C. Wallace . . . July 26, 1966," ADAH Speech Collection; *Montgomery Advertiser*, July 27, 1966 (cited by [[w.carter-politics-of-rage-1995]], 289 n.88). Names: Wallace.'
+    tags: [state:al, name:wallace-george-c]
+  - id: cal.1966-07-26.alabama-2
+    when: July 26
+    date: '1966-07-26'
+    place: montgomery
+    thread: alabama
+    also: [civil-rights-organizations, freedom-rides, voting-rights-selma]
+    follows:
+      - cal.1966-07-26.elections-1968-wallace
+    c: 'Montgomery. Wallace on the courts as "puppets": the Freedom Rider injunction of 1961 came "immediately," but when "Communists" and "advocates of Black Power" block the Selma–Montgomery highway, "that same [federal court] says such conduct is constitutional."'
+    n: '[[w.carter-politics-of-rage-1995]], 288–89. To check: "Speech . . . July 26, 1966," ADAH Speech Collection (cited by [[w.carter-politics-of-rage-1995]], 289 n.88). Names: Wallace, Lurleen Wallace. Check: the judge in both, Frank Johnson, upheld the march but had enjoined the Klan mobs of 1961, not the same thing.'
+    tags: [state:al, name:wallace-george-c, name:wallace-lurleen-b]
+  - id: cal.1966-07-26.elections-1968-wallace-2
+    when: July 26
+    date: '1966-07-26'
+    thread: elections-1968-wallace
+    also: [alabama, civil-disorders]
+    c: 'Wallace to Alabamians after the summer''s riots: in June 1963 he stood to warn that if Washington breaks the law every thug will; now "guerrilla bands burn and loot and riot in Chicago, Cleveland, Los Angeles, New York, Jacksonville."'
+    n: '[[w.carter-politics-of-rage-1995]], 304–5. To check: "George C. Wallace Speech, July 26, 1966," Dan Dowe Documents, Birmingham Public Library (cited by [[w.carter-politics-of-rage-1995]], 305 n.35). Names: Wallace. Check: the book calls it after the 1966 riots and its note dates it July 26.'
+    tags: [state:al, name:wallace-george-c]
   - id: cal.1966-07-27.opinion
     when: July 27
     date: '1966-07-27'
@@ -12003,6 +12674,13 @@ entries:
     c: The Presidium of the Council of Ministers sends the draft resolution on the five-day week back for rework.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 176 n.72 (the editors). Made public: 2016. Check: the place.'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-07-27.soviet-union-leadership
+    when: July 27
+    date: '1966-07-27'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Yalta; his callers: Aleksandrov-Agentov, Yereskovsky, Golikov (from Riga), Tikhonov, N. F. Ignatov, deputy minister of machine building.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Aleksandrov-Agentov, Yereskovsky, Golikov, Tikhonov, N. F. Ignatov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:aleksandrov-agentov-andrei-m, name:yereskovsky, name:golikov, name:tikhonov, name:n-f-ignatov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-07-28.india-and-china-cultural-revolution
     when: July 28
     date: '1966-07-28'
@@ -12567,6 +13245,15 @@ entries:
     c: Bazzaz, Prime Minister of Iraq, pays an official visit to Moscow.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.103 (the editors; the Politburo decided July 19). Names: Bazzaz. Check: the office.'
     tags: [polity:ussr, name:bazzaz-abdul-rahman-al]
+  - id: cal.1966-07-28.soviet-union-leadership
+    when: July 28
+    date: '1966-07-28'
+    time: 1966-07-28T17:19Z
+    thread: soviet-union-leadership
+    c: 'Brezhnev returns to Moscow at 8:19 p.m.; his callers: Kulakov, Churayev, Aleksandrov-Agentov, Tsukanov, Golikov, Kirilenko, Ryabenko, Kuznetsov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Kulakov, Churayev, Aleksandrov-Agentov, Tsukanov, Golikov, Kirilenko, Ryabenko, Kuznetsov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kulakov, name:churaev, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:golikov, name:kirilenko-andrei-p, name:a-ya-ryabenko, name:kuznetsov-vasily-v, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-07-29.europe-and-the-alliance
     when: July 29
     date: '1966-07-29'
@@ -12818,6 +13505,59 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 209: all'
     tags: [polity:prc, a:place:peking]
+  - id: cal.1966-07-29.soviet-union-leadership
+    when: July 29
+    date: '1966-07-29'
+    thread: soviet-union-leadership
+    c: Brezhnev chairs the Secretariat from 2:30 to 3 p.m. and the Politburo from 3 to 5:10; receives G. S. Pavlov, Ponomarev, Kuznetsov, Nesterenko, Aleksandrov-Agentov, Samoteikin and Sakhno; leaves at 5:35.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, G. S. Pavlov, Ponomarev, Kuznetsov, Nesterenko, Aleksandrov-Agentov, Samoteikin, Sakhno.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:g-s-pavlov, name:ponomarev-boris-n, name:kuznetsov-vasily-v, name:a-ye-nesterenko, name:aleksandrov-agentov-andrei-m, name:ye-m-samoteikin, name:a-t-sakhno, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-07-29.soviet-union-leadership-2
+    when: July 29
+    date: '1966-07-29'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kosygin, Podgorny, Kirilenko, Kapitonov, Ponomarev, Shelest, G. S. Pavlov, Churayev, Filippov, Shelepin, Kulakov, Demichev, Ustinov and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Kosygin, Podgorny, Kirilenko, Kapitonov, Ponomarev, Shelest, G. S. Pavlov, Churayev, Filippov, Shelepin, Kulakov, Demichev, Ustinov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:kapitonov, name:ponomarev-boris-n, name:shelest-petro-y, name:g-s-pavlov, name:churaev, name:a-n-filippov, name:shelepin-aleksandr-n, name:kulakov, name:demichev-pyotr-n, name:ustinov-dmitriy-f, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-29.soviet-union-leadership-3
+    when: July 29
+    date: '1966-07-29'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Rashidov (Tashkent), Kochinyan, P. Ya. Afanasyev, Vatchenko, Petukhov, Denisov, I. T. Novikov, Marisov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Rashidov, Kochinyan, P. Ya. Afanasyev, Vatchenko, Petukhov, Denisov, I. T. Novikov, Marisov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:rashidov, name:a-ye-kochinyan, name:p-ya-afanasyev, name:vatchenko, name:petukhov, name:denisov, name:i-t-novikov, name:v-k-marisov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07-29.soviet-union-leadership-4
+    when: July 29
+    date: '1966-07-29'
+    thread: soviet-union-leadership
+    also: [united-nations]
+    c: Brezhnev receives U Thant, Secretary General of the United Nations, 9:30 to 11:30 a.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, U Thant.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:u-thant, ok:fields-place]
+    time_range:
+      - 1966-07-29T06:30Z
+      - 1966-07-29T08:30Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-29.soviet-union-leadership-5
+    when: July 29
+    date: '1966-07-29'
+    thread: soviet-union-leadership
+    also: [india]
+    c: Brezhnev receives Kamaraj, President of the Indian National Congress party, 11:45 a.m. to 1:25 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (July 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 139 (2016). Names: Brezhnev, Kamaraj.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kamaraj, ok:fields-place]
+    time_range:
+      - 1966-07-29T08:45Z
+      - 1966-07-29T10:25Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-07-29.assassination
+    when: July 29
+    date: '1966-07-29'
+    thread: assassination
+    also: [court]
+    c: 'King v. United States: the Fifth Circuit reverses the District Court''s forfeiture of the rifle and pistol the Warren Commission found used to kill Kennedy and Officer Tippit. No violation of the Federal Firearms Act was proved: Oswald was not shown to have known that his false name would make a dealer keep a false record.'
+    n: '[King v. United States, 364 F.2d 235](https://law.resource.org/pub/us/case/reporter/F2/364/364.F2d.235.23637_1.html) (5th Cir., July 29, 1966). [[w.hsca-final-report]], 469. To check: United States v. One 6.5 mm Mannlicher-Carcano Military Rifle, 250 F. Supp. 410 (N.D. Tex. 1966); King v. United States, 292 F. Supp. 767 (D. Colo. 1968) (cited by [[w.hsca-final-report]], 469 n.48). Names: Kennedy, Tippit, Oswald.'
+    tags: [name:kennedy-john-f, name:tippit-j-d, name:oswald-lee-harvey]
   - id: cal.1966-07-29.israel
     when: July 29
     date: '1966-07-29'
@@ -13059,64 +13799,6 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
-  - id: cal.1966-07-30.vietnam-3
-    when: July 18
-    date: '1966-07-18'
-    place: washington
-    thread: vietnam-diplomacy
-    c: 'Jorden of the NSC staff to Rostow, "The Viet Cong and Liberation Front": a "target of opportunity," not to be "ignored politically or destroyed militarily." Many Viet Cong are reported fed up; covertly, high-level and unit defections by every means, a leader such as Nguyễn Hữu Thọ appearing in Saigon to sway opinion here and abroad, "worth millions—or worth a division"; overtly, a "major appeal" by Kỳ, saying China would see the war go on to the last Vietnamese and Hanoi to the last Southerner, set against Ho''s: safe conduct and jobs, the coming elections, a contest of the two systems. Jorden would explore covert steps and draft a speech Lodge might give Kỳ. Rostow sends it to William Bundy, "not for further circulation."'
-    n: '[FRUS 1964–68, IV, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v04/d180) (dated July 18; copies to William Bundy and Moyers). [[w.gibbons-u-s-government-and]], IV, 396 n.35 (Rostow''s sending it on). Made public: [[w.gibbons-u-s-government-and]], IV (1995). Names: Jorden, Rostow, Nguyễn Cao Kỳ, William Bundy, Hồ Chí Minh, Lodge, Moyers, Nguyễn Hữu Thọ. Check: Gibbons dates it July 30, perhaps the day Rostow sent it on.'
-    src:
-      c: afa00880
-      rows:
-        - 'w.gibbons-u-s-government-and IV, 396: all'
-        - 'via w.gibbons-u-s-government-and IV, 396 n.35b: all'
-    tags: [name:rostow-walt-w, name:nguyen-cao-ky, name:bundy-william, name:jorden-william-j, name:nguyen-huu-tho, name:ho-chi-minh, name:lodge-henry-cabot, name:moyers-bill]
-  - id: cal.1966-07-18.middle-east-yemen
-    when: July 18
-    date: '1966-07-18'
-    place: taiz
-    thread: middle-east-yemen
-    also: [saudi-arabia, egypt]
-    c: A representative of Yemeni republicans tells Benz, the U.S. aid director at Taiz, that they are urgently considering a new government against the UAR's wishes and asks whether they can count on the U.S. and Saudi Arabia for money. Benz, unable to answer, forwards the request to Washington.
-    n: '[FRUS 1964–68, XXI, doc. 404](https://history.state.gov/historicaldocuments/frus1964-68v21/d404) (n.2, telegram 79 from Taiz, July 18). Made public: FRUS 1964–68, XXI (2000). To check: telegram 79 from Taiz, July 18, 1966, Department of State, Central Files, POL 27 YEMEN (cited by FRUS 1964–68, XXI, doc. 404 n.2). Names: Benz.'
-    tags: [name:benz, polity:ye]
-  - id: cal.1966-07-18.middle-east-yemen-2
-    when: July 18
-    date: '1966-07-18'
-    place: taiz
-    thread: middle-east-yemen
-    also: [egypt, saudi-arabia]
-    follows:
-      - cal.1966-07-18.middle-east-yemen
-    c: Clark, the chargé at Taiz, argues that unless Nasser and Faisal reach agreement, the attempt to free Yemen of its financial dependence on the UAR would bring the U.S. into direct confrontation with Nasser and might cause trouble elsewhere in the Near East.
-    n: '[FRUS 1964–68, XXI, doc. 404](https://history.state.gov/historicaldocuments/frus1964-68v21/d404) (n.3, telegram 80 from Taiz, July 18). Made public: FRUS 1964–68, XXI (2000). To check: telegram 80 from Taiz, July 18, 1966, Department of State, Central Files, POL 27 YEMEN (cited by FRUS 1964–68, XXI, doc. 404 n.3). Names: Harlan B. Clark, Nasser, Faisal.'
-    tags: [name:clark-harlan-b, name:nasser-gamal-abdel, name:faisal-ibn-abd-al-aziz-al-saud, polity:ye]
-  - id: cal.1966-07-18.cambodia
-    when: July 18
-    date: '1966-07-18'
-    place: washington
-    thread: cambodia
-    also: [vietnam-diplomacy]
-    c: 'Harriman to Rostow: by Australian Embassy reports Sihanouk reacted well to his letter and suggested a September visit; the President should be told, having asked that Sihanouk be reached.'
-    n: 'Telegram from the Embassy in India, Aug. 4, 1966, [FRUS 1964–68, XXVII, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v27/d189) (n.3). Made public: FRUS 1964–68, XXVII (2000). To check: Harriman to Rostow, July 18, 1966, NSF, Memos to the President, Walt W. Rostow, vol. IX (cited by FRUS 1964–68, XXVII, doc. 189 n.3); Harriman''s letter, not found. Names: Harriman, Rostow, Sihanouk, Johnson.'
-    tags: [name:harriman-w-averell, name:rostow-walt-w, name:norodom-sihanouk, name:johnson-lyndon-b]
-  - id: cal.1966-07-18.west-germany
-    when: July 18
-    date: '1966-07-18'
-    thread: west-germany
-    also: [europe-and-the-alliance]
-    c: 'CDU party meeting Erhard calls at Strauss''s prompting: Barzel, Heck, Gerstenmaier and Krone reportedly back Strauss''s insistence on retreat from Schroeder''s line on the French troops, and win Erhard over; the April instructions Schroeder got are abandoned.'
-    n: '[FRUS 1964–68, XIII, doc. 201](https://history.state.gov/historicaldocuments/frus1964-68v13/d201) (¶4, ¶5). Made public: FRUS 1964–68, XIII (1995). Names: Erhard, Strauss, Barzel, Heck, Gerstenmaier, Krone, Schroeder.'
-    tags: [name:erhard-ludwig, name:strauss-franz-josef, name:barzel-rainer, name:heck-bruno, name:gerstenmaier-eugen-k-a, name:krone-heinrich, name:schroder-gerhard]
-  - id: cal.1966-07-18.lebanon
-    when: By July 18
-    date: '1966-07-18'
-    place: beirut
-    thread: lebanon
-    also: [foreign-aid]
-    c: The Embassy reports that Lebanon accepts the PL 480 offer but asks a larger program at lower interest, and accepts the CCC offer in principle, wanting the bank-guarantee requirement waived.
-    n: '[FRUS 1964–68, XVIII, doc. 379](https://history.state.gov/historicaldocuments/frus1964-68v18/d379). Made public: FRUS 1964–68, XVIII (2000). To check: telegram 451 from Beirut, July 18, 1966 (cited by FRUS 1964–68, XVIII, doc. 379 n.2). See [[cal.1966-03-08.lebanon]]. Check: the day of Lebanon''s answer.'
   - id: cal.1966-07-30.robert-kennedy
     when: July 30
     date: '1966-07-30'
@@ -13211,6 +13893,14 @@ entries:
     n: '[[w.califano-triumph-and-tragedy-of]], 145. See [[cal.1966-07-29.jobs-and-wages-airlines]]. Names: Califano, Johnson.'
     tags: [name:califano-joseph-a-jr, name:johnson-lyndon-b, a:place:camp-david]
     time_zone: America/New_York
+  - id: cal.1966-07-30.soviet-union-leadership
+    when: July 30
+    date: '1966-07-30'
+    place: zavidovo
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Zavidovo; callers at the reception room put themselves down to see him: Usubaliyev, Kunayev, Kochinyan, P. Ya. Afanasyev, Petukhov, V. E. Chernyshev, Shibaev, Rashidov, Kurbanov; Andropov and L. N. Yefremov telephone him.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 140 (July 30). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 140 (2016). Names: Brezhnev, Usubaliyev, Kunayev, Kochinyan, P. Ya. Afanasyev, Petukhov, V. E. Chernyshev, Shibaev, Rashidov, Kurbanov, Andropov, L. N. Yefremov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:t-u-usubaliyev, name:kunaev, name:a-ye-kochinyan, name:p-ya-afanasyev, name:petukhov, name:v-e-chernyshev, name:shibayev, name:rashidov, name:kurbanov, name:andropov-yuriy-vladimirovich, name:l-n-yefremov, vis:only:ussr]
   - id: cal.1966-07-30.indonesia
     when: July 30
     date: '1966-07-30'
@@ -13568,114 +14258,6 @@ entries:
       rows:
         - 'w.gibbons-u-s-government-and IV, 415: all'
     tags: [name:moyers-bill, name:fulbright-j-william, name:rostow-walt-w]
-  - id: cal.1966-07.vietnam-order-of-battle
-    when: July 7
-    date: '1966-07-07'
-    place: washington
-    thread: vietnam-order-of-battle
-    also: [vietnam-hanoi]
-    c: 'NIE 14.3–66 on North Vietnam''s potential to fight in the South, assuming its strategy holds: forces slightly over 400,000, 375,000 army, expandable past 500,000; Communists in the South 260,000–280,000 (some 38,000 North Vietnamese, 63,000 VC regulars, 100,000–120,000 guerrillas); 75,000–100,000 replacements trainable for infiltration yearly, perhaps double at maximum, or 24–36 regiments; 55,000–75,000 likely to infiltrate in 1966, with one or two regiments a month.'
-    n: '[FRUS 1964–68, IV, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v04/d175). [[w.drea-mcnamara-clifford-and-the-2011]], 125 (the 50,000 gained in 1966 and the 125,000). Figures as of June 1966. Assumes North Vietnam keeps its strategy for 18 months. The VC could recruit 7,000–10,000 a month; cadre replacement a growing problem; by end 1967 losses may exceed recruitment, forcing cutbacks or more infiltration. Error in loss estimates considerable. No firm evidence of force goals: by end 1966 perhaps 35–40 regiments and other units (65,000 VC, 60,000 NVA), up about 50,000. At maximum the North could double the replacements and organize 24–36 infantry regiments a year; total losses could now be replaced from within the South if need be; infiltration would bring one or two regiments a month with other units and replacements. Made public: FRUS 1964–68, IV (1998). FRUS dates the estimate July 7.'
-    src:
-      c: 98fd728f
-      rows:
-        - 'w.drea-mcnamara-clifford-and-the-2011 125: all'
-  - id: cal.1966-06-30.vietnam
-    when: July 7–8
-    date: '1966-07-07'
-    time: 1966-07-07T22:21Z
-    thread: vietnam
-    c: 'Rostow to Johnson, flying back from the Governors'' Conference at Los Angeles: the governors eager for facts but without a clear picture of the policy; the Omaha speech, after the decision on oil, "a personal breakthrough." He recommends a campaign to drive home its six themes, "Repetition is the heart of both politics and teaching," through talks by Johnson, Rusk, McNamara and all spokesmen; the oil strikes and Omaha have caught the nation''s attention.{1} Johnson agrees; on July 8 Rostow writes Rusk and McNamara that the themes be "driven home systematically" by State and Defense.{2}'
-    n: '[FRUS 1964–68, IV, doc. 176](https://history.state.gov/historicaldocuments/frus1964-68v04/d176) (the memorandum, and in n.4 Rostow''s July 8 memorandum to Rusk and McNamara). [[w.gibbons-u-s-government-and]], IV, 357–58. Rostow drafted it on the airplane; it was sent from the White House to the President in Texas at 6:21 p.m. FRUS dates it July 7, and the Public Papers the Omaha speech June 30. Made public: [[w.gibbons-u-s-government-and]], IV, 357–58 (1995). To check: Rostow to Johnson, on the flight back, NSF Memos to the President—Walt Rostow, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 357 n.11); Rostow to Rusk and McNamara, July 8, 1966, Central Files, POL 27 VIET S (cited by FRUS 1964–68, IV, doc. 176 n.4). Check: [[w.gibbons-u-s-government-and]] has Rostow writing on the flight back from Omaha and dates the speech July 7; the memorandum, FRUS, drafted on the flight from Los Angeles, July 7. See [[cal.1966-06-29.vietnam]]. Names: Rostow, Johnson, Rusk, McNamara.'
-    src:
-      c: 8b8597f1
-      rows:
-        - 'w.gibbons-u-s-government-and IV, 357–58: 1, 2'
-        - 'via w.gibbons-u-s-government-and IV, 357 n.11: 1'
-    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, a:place:omaha]
-    time_zone: America/New_York
-  - id: cal.1966-07-07.cambodia
-    when: By July 7
-    date: '1966-07-07'
-    place: new-delhi
-    thread: cambodia
-    c: 'New Delhi. Bowles to Nong Kimny, Cambodia''s ambassador: proposes a larger ICC, diplomatic relations resumed without preconditions and a possible visit of a U.S. official to Phnom Penh. Frank and conciliatory, Bowles finds Nong not free to answer until Sihanouk is consulted.'
-    n: '[FRUS 1964–68, XXVII, doc. 188](https://history.state.gov/historicaldocuments/frus1964-68v27/d188); [FRUS 1964–68, XXVII, doc. 187](https://history.state.gov/historicaldocuments/frus1964-68v27/d187) (the talk; "surprises" none, Bowles doubtful). Made public: FRUS 1964–68, XXVII (2000). To check: New Delhi telegram 336, July 7, 1966 (cited by FRUS 1964–68, XXVII, doc. 187 n.2). Names: Bowles, Sihanouk. Check: the day of the talk.'
-    tags: [name:bowles-chester, name:nong-kimny, name:norodom-sihanouk]
-  - id: cal.1966-07-07.trade
-    when: July 7
-    date: '1966-07-07'
-    place: geneva
-    thread: trade
-    also: [japan]
-    follows:
-      - cal.1966-06-28.trade
-    c: Geneva. The U.S. delegation shows Japan a draft letter settling the claims under the Dec. 16, 1964, Agreed Minute (the U.S. claim on Japan's duty on sea-water magnesia clinker, Japan's on the U.S. duty on trucks over $1,000) through the June 28 package in Schedule XX, settled once it takes effect; the Japanese accept it tentatively, Washington free to amend. Japan has refused a sentence saving each side's position, the United States not having accepted Japan's truck claim on "substantial supplier rights".
-    n: '[FRUS 1964–68, VIII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v08/d312). Made public: FRUS 1964–68, VIII (1998). The order: after [[cal.1966-06-28.trade]], [FRUS 1964–68, VIII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v08/d312).'
-  - id: cal.1966-07-07.pakistan
-    when: July 7
-    date: '1966-07-07'
-    place: rawalpindi
-    thread: pakistan
-    follows:
-      - cal.1966-06-29.pakistan
-      - cal.1966-06-23.pakistan-2
-      - cal.1966-04-30.pakistan-2
-      - cal.1966-06-16.pakistan
-    c: 'Cargo calls on Foreign Secretary S. M. Yusuf: the charges, in the press and officials'' statements, of American backing for East Pakistan separatism are false and harm relations; Yusuf agrees "global interests" means the United States. U.S. policy is a strong, united Pakistan, autonomy an internal matter; separation would bring strife and instability and open a door to China; the President''s policy binds every U.S. agency under the Ambassador. Ready to discuss any charges; asks that the authorities hear of the harm. Yusuf welcomes the assurance.'
-    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355). Made public: FRUS 1964–68, XXV (2000). The order: after [[cal.1966-06-29.pakistan]] and [[cal.1966-06-23.pakistan-2]] and [[cal.1966-04-30.pakistan-2]] and [[cal.1966-06-16.pakistan]], [FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355), which cites them. Names: Cargo, Yusuf.'
-    tags: [name:cargo-william-i, name:yusuf-s-m]
-  - id: cal.1966-07-07.pakistan-2
-    when: July 7
-    date: '1966-07-07'
-    place: rawalpindi
-    thread: pakistan
-    also: [india]
-    part_of: cal.1966-07-07.pakistan
-    c: 'Yusuf to Cargo: recalls Ayub''s June 16 talk with Locke and the government''s sensitivity, from belief that India promotes separatism (broadcasts seven or eight hours a day, leaflets); wonders whether U.S. officers are always discreet, since frequent contact with "disruptionist" opponents, unlike the "loyal opposition", would be misread. Cargo sees no such pattern and no taking of sides; Yusuf says Ayub did not credit all reports.'
-    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355). Made public: FRUS 1964–68, XXV (2000). Names: Yusuf, Cargo, Khan, Locke.'
-    tags: [name:yusuf-s-m, name:cargo-william-i, name:ayub-khan-mohammad, name:locke-eugene-m]
-  - id: cal.1966-07-07.pakistan-4
-    when: July 7
-    date: '1966-07-07'
-    place: rawalpindi
-    thread: pakistan
-    also: [india]
-    part_of: cal.1966-07-07.pakistan
-    c: 'Yusuf and Cargo on India: Rusk raised the matter with Shahi at Canberra and suggested a joint inquiry, which Pakistan thinks unhelpful; Yusuf disowns a theory that America backs separatism to open India a way to Assam, and holds India aims to detach East Pakistan. Cargo finds that impossible to believe: success would press India over Bengal, and only China would gain.'
-    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355). Made public: FRUS 1964–68, XXV (2000). Names: Yusuf, Cargo, Rusk, Shahi.'
-    tags: [name:yusuf-s-m, name:cargo-william-i, name:rusk-dean, name:shahi-agha]
-  - id: cal.1966-07-07.pakistan-3
-    when: By July 7
-    date: '1966-07-07'
-    place: dacca
-    thread: pakistan
-    also: [india]
-    c: East Pakistan Governor Monem Khan cites the same points on Indian broadcasts and leaflets to Pickard of the British High Commission at Dacca.
-    n: '[FRUS 1964–68, XXV, doc. 355](https://history.state.gov/historicaldocuments/frus1964-68v25/d355) ("according to UK HICOM Pickard", "last week"). Made public: FRUS 1964–68, XXV (2000). Names: Khan, Pickard. Check: the day, "last week" at July 7; the telegram writes "Monem Ekhan".'
-    tags: [name:khan-abdul-monem, name:pickard-cyril-stanley, ok:name-untagged]
-  - id: cal.1966-07-07.indonesia
-    when: July 7
-    date: '1966-07-07'
-    place: jakarta
-    thread: indonesia
-    c: 'Green sends the first of three appraisals he has promised, on the next three months: Indonesia can rock along without a serious economic crisis on ad hoc measures and $60 million in emergency credits from Japan, West Germany, Britain and the United States, but must clarify its thinking, improve planning and attack the deep problems; the MPRS decisions a substantial step in de-Sukarnoization, though Sukarno''s remaining room keeps the pot simmering.'
-    n: '[FRUS 1964–68, XXVI, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v26/d212) (and n.2, telegram 107, July 7). Made public: FRUS 1964–68, XXVI (2000). To check: Djakarta telegram 107, July 7, 1966 (cited by FRUS 1964–68, XXVI, doc. 212 n.2). Names: Green, Sukarno.'
-    tags: [name:green-marshall, name:sukarno]
-  - id: cal.1966-07-07.vietnam-diplomacy-3
-    when: By July 7
-    date: '1966-07-07'
-    thread: vietnam-diplomacy
-    c: Khanh has talked with Col. Jasper Wilson and the CIA about a man in touch with the Liberation Front; a CIA memorandum of July 7 to William Bundy sums up the contacts.
-    n: '[FRUS 1964–68, IV, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v04/d179) (nn.2, 3). Made public: FRUS 1964–68, IV (1998). To check: CIA memorandum to William Bundy, July 7, 1966, Job 78–000032R, Chipwood Memos-FE (cited by FRUS 1964–68, IV, doc. 179 n.2). Names: Khanh, Wilson, Bundy. Check: the days of the contacts; no record of the talk with Wilson has been found.'
-    tags: [name:nguyen-khanh, name:wilson-jasper, name:bundy-william]
-  - id: cal.1966-07-07.space
-    when: July 7–8
-    date: '1966-07-07'
-    thread: space
-    also: [britain, europe-and-the-alliance]
-    c: ELDO agrees to cut the British assessment and confirms its program, completing the ELDO-A vehicle, through 1971.
-    n: '[FRUS 1964–68, XXXIV, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v34/d50).'
   - id: cal.1966-07.draft
     when: July
     date: 1966-07
@@ -14965,6 +15547,14 @@ entries:
     c: U.S. aircraft attack the Cambodian-administered villages of Thlok Trach on the border of South Vietnam.
     n: '[FRUS 1964–68, XXVII, doc. 190](https://history.state.gov/historicaldocuments/frus1964-68v27/d190) (n.2).'
     tags: [ok:fields-place]
+  - id: cal.1966-07.philippines
+    when: July
+    date: 1966-07
+    place: washington
+    thread: philippines
+    c: Candaba. The Huks murder Mayor Anastasio Gallardo, chairman of the Pampanga mayors' anti-Huk league, on his way to meet Marcos; the league falls dormant for fear of reprisal.
+    n: '[FRUS 1964–68, XXVI, doc. 348](https://history.state.gov/historicaldocuments/frus1964-68v26/d348). Made public: FRUS 1964–68, XXVI (2000). Names: Gallardo, Marcos. Check: the day.'
+    tags: [name:anastasio-gallardo, name:marcos-ferdinand-e]
   - id: cal.1966-07.soviet-union-leadership
     when: July
     date: 1966-07
@@ -14998,3 +15588,93 @@ entries:
     c: Indira Gandhi, on her visit to the Soviet Union, invites Kosygin to India; he accepts, no dates fixed.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 282 n.178 (the editors). Names: Gandhi, Kosygin.'
     tags: [polity:ussr, name:gandhi-indira, name:kosygin-aleksei]
+  - id: cal.1966-07-31.soviet-union-leadership
+    when: July 31
+    date: '1966-07-31'
+    thread: soviet-union-leadership
+    c: Brezhnev telephones repeatedly; at the dacha he works on the documents for the coming Politburo sitting and Central Committee plenum.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 140 (July 31). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 140 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07.maryland
+    when: July, early
+    date: 1966-07
+    at: before 1966-07-01
+    place: towson
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-06.maryland
+    c: 'Jerome Kelly of the *Evening Sun*, profiling Agnew, asks where he stands on the bridge site; Agnew volunteers his land near the existing bridge and his partners, with documents: he has "never gotten around" to the petition, sees no impropriety outside his county, and will sell if elected.{1} He calls the disclosure "complete and timely"; none of the nine, he says, had spoken of the parallel bridge, and he went outside his county, where he was barred from buying.{2}'
+    n: '[[w.witcover-white-knight]], 131–132. Names: Agnew, Kelly.'
+    src:
+      c: bebcbaa9
+      rows:
+        - 'w.witcover-white-knight 131–132: 1'
+        - 'w.witcover-white-knight 132: 2'
+    tags: [name:agnew-spiro-t, name:jerome-kelly]
+  - id: cal.1966-07.maryland-2
+    when: July, early
+    date: 1966-07
+    at: before 1966-07-01
+    place: baltimore
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-07.maryland
+    c: Kelly tells Christopher Pfrommer, Long's aide, of the disclosure; Pfrommer swears and says he had been looking into Agnew's Anne Arundel land. Kelly has reason to think bridge-site foes were about to expose it, and Agnew disclosed from fear of that.
+    n: '[[w.witcover-white-knight]], 133. Names: Kelly, Long, Agnew.'
+    tags: [name:jerome-kelly, name:long-clarence-d, name:agnew-spiro-t]
+  - id: cal.1966-07.maryland-3
+    when: July
+    date: 1966-07
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-07.maryland
+    c: 'Pressman and Long: holding the property undisclosed for more than a year raises the question of Agnew''s fitness to decide the bridge site as governor. It is disclosed that Jones had over $24,000 of county land appraisals in two years, about half the county''s total.'
+    n: '[[w.witcover-white-knight]], 133. Names: Long, Pressman, Agnew.'
+    tags: [name:long-clarence-d, name:pressman-hyman-a, name:agnew-spiro-t]
+  - id: cal.1966-07.maryland-4
+    when: July
+    date: 1966-07
+    place: towson
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-07.maryland-3
+    c: 'A day or two after the disclosure Agnew, "very upset" by Jones''s account, says he is "very seriously thinking" of disposing of the land: the deal was above reproach, his name first on a deed open to the public.'
+    n: '[[w.witcover-white-knight]], 134. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1966-07.maryland-5
+    when: July
+    date: 1966-07
+    place: towson
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-07.maryland-4
+    c: Agnew announces he will sell at cost, the land "an excellent industrial potential"; Pressman's and Long's charges show "a philosophy of government that calls for personal political gain at any price." He calls on all candidates to disclose land interests and vows not to make cheap issue of them.
+    n: '[[w.witcover-white-knight]], 134–135. Names: Agnew, Pressman, Long.'
+    tags: [name:agnew-spiro-t, name:pressman-hyman-a, name:long-clarence-d]
+  - id: cal.1966-07.maryland-6
+    when: July
+    date: 1966-07
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-07.maryland-5
+    c: 'The next day Agnew charges that Long bought a 112-acre Harford County farm a month before the roads commission bought rights-of-way for a northern throughway, a "flagrant conflict of interest." Long: he paid $118,000 in June 1965, publicized then, thirty miles from the route.'
+    n: '[[w.witcover-white-knight]], 135. Names: Agnew, Long.'
+    tags: [name:agnew-spiro-t, name:long-clarence-d]
+  - id: cal.1966-07.maryland-7
+    when: July, after the disclosure
+    date: 1966-07
+    at: after 1966-07-10
+    place: towson
+    thread: maryland
+    also: [elections-1966]
+    follows:
+      - cal.1966-07.maryland-5
+    c: 'Agnew discloses assets of about $86,000: the Towson house, $21,200 in bank accounts, stock, Virgin Islands property, a Baltimore row house, pension savings, two Buicks, insurance, the Revell Highway land, "a wonderful wife and four fine children," and his good name.'
+    n: '[[w.witcover-white-knight]], 135–136. Names: Agnew.'
+    tags: [name:agnew-spiro-t]

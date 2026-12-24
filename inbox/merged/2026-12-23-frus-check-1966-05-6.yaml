@@ -1,0 +1,588 @@
+patch: frus-check-1966-05-6
+by: "frus-check-1966-05-6, Sonnet"
+ops:
+  # doc. 259
+  - add:
+      entry:
+        id: cal.1966-05-27.europe-and-the-alliance-4
+        when: May 27
+        date: '1966-05-27'
+        place: washington
+        thread: europe-and-the-alliance
+        also: [britain, west-germany]
+        part_of: cal.1966-05-27.vietnam-air-war-2
+        c: 'Johnson to Wilson: glad the Erhard talk went well, and of their good talk on Britain''s EEC position; aware of the political strains and the money issues with the Germans, but the three must "lean in and stay together"; Brussels the next, critical test, to be entered in reasonably good heart. Constructive possibilities on longer-range points await staff work; the difficult defensive moves should, if at all possible, come with evidence that the Fourteen can move forward on many fronts.'
+        n: '[FRUS 1964–68, XII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v12/d259) (the message of May 27). Made public: FRUS 1964–68, XII (2001). See [[cal.1966-05-24.vietnam-air-war-3]]. Names: Johnson, Wilson, Erhard.'
+        tags: [name:johnson-lyndon-b, name:wilson-harold, name:erhard-ludwig]
+  - add:
+      entry:
+        id: cal.1966-05-27.africa
+        when: May 27
+        date: '1966-05-27'
+        place: washington
+        thread: africa
+        also: [britain]
+        part_of: cal.1966-05-27.vietnam-air-war-2
+        c: 'Johnson to Wilson, a day after his speech: he senses "a powerful tide of moderation" running through Africa, despite Rhodesia; all have a responsibility to help its people make progress, lest frustration bring extremism. He hopes British and American experts will exchange ideas on next steps in African economic development, and he respects Britain''s experience there.'
+        n: '[FRUS 1964–68, XII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v12/d259) (the message of May 27). Made public: FRUS 1964–68, XII (2001). See [[cal.1966-05-26.africa]]. Names: Johnson, Wilson.'
+        tags: [name:johnson-lyndon-b, name:wilson-harold]
+  - add:
+      entry:
+        id: cal.1966-05-27.vietnam-air-war-3
+        when: May 27
+        date: '1966-05-27'
+        place: washington
+        thread: vietnam-air-war
+        also: [britain]
+        follows: [cal.1966-05-24.vietnam-air-war-3]
+        c: 'The Department to Bruce: from Wilson''s strong reply it fears Bruce may lack the information to let Wilson fully understand what is weighed against the oil installations at Hanoi and Haiphong; there is no intent to bomb either city. It offers to send Colonel Rogers to brief Bruce and Wilson in detail.'
+        n: '[FRUS 1964–68, XII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v12/d259) (n.5, telegram 7103 to London). Made public: FRUS 1964–68, XII (2001). To check: telegram 7103 to London, May 27, 1966, RG 59, Central Files 1964–66, POL 27 VIET S (cited by FRUS 1964–68, XII, doc. 259 n.5). See [[cal.1966-05-24.vietnam-air-war-3]]. Names: Bruce, Wilson, Rogers.'
+        tags: [name:bruce-david-k-e, name:wilson-harold, name:bernard-rogers]
+  - edit:
+      id: cal.1966-05-27.vietnam-air-war-2
+      base: 4bca1a28
+      kind: correct
+      set:
+        also: [britain]
+        c: 'Johnson to Wilson: McNamara will send an officer to brief him on the two oil targets near Hanoi and Haiphong; he is coming to believe their oil supply must be cut as truck traffic south rises: "whether they shall have less oil or I shall have more casualties"; civilian casualties to be low and minimal.{1} The message also treats the Erhard talks and the alliance, and Africa.{2}'
+        n: '[FRUS 1964–68, XII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v12/d259) (the message''s text). Doc. 259 has Johnson "coming to believe" the cut essential. Made public: FRUS 1964–68, XII (2001). See [[cal.1966-05-24.vietnam-air-war-3]]. Names: Johnson, Wilson, McNamara.'
+        tags: [name:johnson-lyndon-b, name:wilson-harold, name:mcnamara-robert-s]
+      unset: [src]
+  # doc. 171
+  - edit:
+      id: cal.1966-05-28.europe-and-the-alliance
+      base: eb30c16e
+      kind: correct
+      set:
+        c: 'Rusk and McNamara to Johnson, on NSAM 345''s nuclear part, other aspects to come later: as a first step, talks in Washington among U.S., British and German foreign and defense ministers to narrow differences and, if possible, settle a program each will support; the French crisis and the Working Group III findings set the climate. Enclosed, consultation without a NATO nuclear force, and forms of a force, neither with France at first but open to it later. They ask a decision to open talks and word of what the U.S. may propose.'
+        n: '[FRUS 1964–68, XIII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v13/d171) (McNamara''s signature May 24, Rusk''s May 28; the enclosures not printed). The line follows doc. 171''s text. Made public: FRUS 1964–68, XIII (1995). See [[cal.1966-05-28.europe-and-the-alliance-2]]. Names: Rusk, McNamara, Johnson.'
+  - edit:
+      id: cal.1966-05-28.europe-and-the-alliance-2
+      base: a392d00d
+      kind: correct
+      set:
+        c: 'Their strategic reckoning: massive retaliation deters but is virtually suicidal; a conventional defense shifting the onus of nuclear war seems less attainable now; tactical nuclear war is uncertain, though nuclear demolitions, air and antisubmarine defense on friendly ground or at sea may stay controllable, within limits; a naval blockade is feasible, with political leverage, but cannot stop land operations. A combination may make a strategy. Allied, above all German, concerns may rise during the French negotiations and the studies: so a "comforting" common goal, and movement toward it.{1} Study will show the Working Group gaping holes in every option.{2}'
+        n: '[FRUS 1964–68, XIII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v13/d171). The line follows doc. 171''s text. Made public: FRUS 1964–68, XIII (1995).'
+  - add:
+      entry:
+        id: cal.1966-05-27.egypt-4
+        when: May 27
+        date: '1966-05-27'
+        place: cairo
+        thread: egypt
+        also: [israel]
+        part_of: cal.1966-05-27.egypt
+        c: 'Battle: the U.A.R. has known of the arms sale to Israel for over a year and was told at each step; it came after great soul searching, within the U.S. policy of not becoming a major arms supplier in the area, a very restrained step; al-Ahram built it up, knowing its charges inaccurate. Sadat objects only perfunctorily, admits they were told, wishes to object strongly but not go into it, and little more is made of it.'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; paras. 1, 2.A; a working dinner, its "theme of evening"). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Battle, Sadat.'
+        tags: [name:sadat-anwar, name:battle-lucius-d]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+  - add:
+      entry:
+        id: cal.1966-05-27.egypt-5
+        when: May 27
+        date: '1966-05-27'
+        place: cairo
+        thread: egypt
+        also: [saudi-arabia, israel]
+        part_of: cal.1966-05-27.egypt
+        c: 'Sadat: the U.A.R. is convinced that the Americans and British are encouraging an Islamic Pact, anti-Nasser in design, and has definite information that the U.S. urged some countries at a CENTO meeting to join. Battle objects to the word "pact": the name, if not born in Cairo, was at least repeated there into world usage, and is not basic to the idea as he understands it.'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; 2.B; a working dinner, its "theme of evening"). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Sadat, Battle, Nasser.'
+        tags: [name:sadat-anwar, name:battle-lucius-d, name:nasser-gamal-abdel]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+  - add:
+      entry:
+        id: cal.1966-05-27.egypt-6
+        when: May 27
+        date: '1966-05-27'
+        place: cairo
+        thread: egypt
+        also: [middle-east-yemen, saudi-arabia]
+        part_of: cal.1966-05-27.egypt
+        c: 'Sadat on Yemen: Feisal could not act so belligerently or confidently without U.S. support, wholly on his side; Nasser''s speeches came after months of U.A.R. effort at a settlement, threatening some acts only in certain contingencies, and the door stays open. He told Rusk the U.A.R. would wait two months, then change policy, as it has. Nasser''s June 15 speech will go beyond anything yet against Feisal; such speeches are popular and needed, given Egypt''s dead and to forestall charges of failure.'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; 2.D; a working dinner, its "theme of evening"). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Sadat, Feisal, Nasser, Rusk. Check: whether Nasser spoke on June 15.'
+        tags: [name:sadat-anwar, name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel, name:rusk-dean, name:battle-lucius-d]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+  - add:
+      entry:
+        id: cal.1966-05-27.egypt-7
+        when: May 27
+        date: '1966-05-27'
+        place: cairo
+        thread: egypt
+        also: [middle-east-yemen, saudi-arabia]
+        part_of: cal.1966-05-27.egypt
+        c: 'Sadat says the U.A.R. still wants peace and is open to third parties'' help. Kamel suggests the U.S. mediate, Sadat nodding pleasantly, and presses it alone: only the U.S. is concerned and has leverage on Feisal. Battle: one mediation is under way, of which Sadat has little hope; no country would enter without both sides willing, and public threats do not help; Yemen is not America''s war, and those in it must find the solution, not wait for outside help they hardly encourage.'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; 2.D; a working dinner, its "theme of evening"). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Sadat, Kamel, Battle, Feisal.'
+        tags: [name:sadat-anwar, name:kamel-mustafa, name:battle-lucius-d, name:faisal-ibn-abd-al-aziz-al-saud]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+  - add:
+      entry:
+        id: cal.1966-05-27.egypt-8
+        when: May 27
+        date: '1966-05-27'
+        place: cairo
+        thread: egypt
+        also: [india]
+        part_of: cal.1966-05-27.egypt
+        c: 'Sadat on aid: U.S. aid is always too little, too late, too tied with strings; the levels to India and elsewhere make the U.A.R. wonder why it is not helped as much. It desperately needs American food, its economy very hard pressed, but will under no circumstances take aid with strings; unaided, it will come under great pressure to rely more on the Eastern bloc.'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; 2.F; a working dinner, its "theme of evening"). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Sadat.'
+        tags: [name:sadat-anwar]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+  - add:
+      entry:
+        id: cal.1966-05-28.egypt-2
+        when: May 28
+        date: '1966-05-28'
+        place: cairo
+        thread: egypt
+        also: [middle-east-yemen, saudi-arabia, israel]
+        follows: [cal.1966-05-27.egypt]
+        c: 'Battle on the dinner: it kept channels open but changed no minds and uncovered no flexibility on Yemen or Aden; the Israel arms sale seemed minimized, U.S. support of Feisal far the greater worry; the professed fear of a Saudi Arabia weak beside the U.A.R., and of the Pact, hard to understand; Havana argued with emotion out of all proportion; a shocking unawareness of how Nasser''s speeches sound against the claim that the U.A.R. only reacts. He urged them not to over-react, as to an AP story since denied. Always friendly.'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091; para. 3, Comment). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Battle, Feisal, Nasser.'
+        tags: [name:battle-lucius-d, name:sadat-anwar, name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel]
+  - edit:
+      id: cal.1966-05-27.egypt
+      base: 92a6424e
+      kind: correct
+      set:
+        place: cairo
+        also: [israel, saudi-arabia]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+        c: 'Battle dines with Sadat and Ambassador Kamel. To Sadat''s general concern at new strains Battle proposes understanding, not confrontation, as the evening''s theme: Sadat''s visit had opened a new era; the Saudi guarantee, years old, was public again through Cairo''s bellicose statements; Feisal''s visit was long set; the U.A.R. throws into public what belongs in private.{1} Arms for Israel, the Islamic Pact, Havana, Yemen, Aden and aid follow; they agree to meet again from time to time.{2}'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; paras. 1 and 3; a working dinner, its "theme of evening"). The line follows doc. 296''s text. Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-26.egypt]]. Names: Battle, Sadat, Kamel, Feisal.'
+        tags: [name:battle-lucius-d, name:sadat-anwar, name:kamel-mustafa, name:faisal-ibn-abd-al-aziz-al-saud]
+      unset: [src]
+  - edit:
+      id: cal.1966-05-27.egypt-2
+      base: e1dff738
+      kind: correct
+      settles: ['Check: whether Nasser spoke on June 15.']
+      set:
+        place: cairo
+        also: [latin-america]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+        c: 'Sadat: Nasser was shocked that Hare raised the Havana Conference, the U.A.R.''s attitude to such meetings unchanged throughout the revolution and its presence moderating, with no subversive plans in Latin America, where its interests are limited; policy cannot change, and the 1968 conference goes ahead. Battle: states with U.A.R. relations cannot welcome resolutions inviting their overthrow, which draws in the U.S.; they will show concern as its plans become known.{1} Sadat thinks they will wait to see it.{2}'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; 2.C; a working dinner, its "theme of evening"). The line follows doc. 296''s text. Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Sadat, Nasser, Hare, Battle.'
+        tags: [name:sadat-anwar, name:nasser-gamal-abdel, name:hare-raymond-a, name:battle-lucius-d]
+      unset: [src]
+  - edit:
+      id: cal.1966-05-27.egypt-3
+      base: 7a2e10ac
+      kind: correct
+      set:
+        place: cairo
+        also: [britain, middle-east-south-arabia, middle-east-yemen]
+        time_range: [1966-05-27T16:00Z, 1966-05-27T19:00Z]
+        time_band: evening
+        time_zone: Africa/Cairo
+        c: 'On Aden, Sadat treats it as a subsidiary problem of the South Arabian peninsula, solvable if Yemen is, and voices vehemently his deep distrust of the British;{1} Battle gets no encouragement in urging constructive help toward a government in the area reflecting the people''s wishes.{2}'
+        n: '[FRUS 1964–68, XVIII, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v18/d296) (Cairo telegram 3091, May 28; 2.E; a working dinner, its "theme of evening"). The line follows doc. 296''s text. Made public: FRUS 1964–68, XVIII (2000). See [[cal.1966-05-27.egypt]]. Names: Sadat, Battle.'
+        tags: [name:sadat-anwar, name:battle-lucius-d]
+      unset: [src]
+  # doc. 295
+  - edit:
+      id: cal.1966-05-28.egypt
+      base: 61a70c63
+      kind: correct
+      set:
+        c: 'CIA memorandum, Egyptian–Soviet relations: the two may be moving to closer cooperation in the Arab world. Nasser''s reviving antagonism to conservative and moderate Arab leaders, bent to unify the "progressive and revolutionary" forces, and his renewed hostility to U.S. and British policy have almost certainly made him readier to work with Moscow. Moscow, cautiously receptive to chances to extend its influence, appears to be preparing to back his nationalism, socialism and opposition to the West somewhat more closely. Both see definite limits.'
+        n: '[FRUS 1964–68, XVIII, doc. 295](https://history.state.gov/historicaldocuments/frus1964-68v18/d295) (No. 0830/66, the summary; 17 paragraphs of discussion not printed). The line follows doc. 295''s summary. Made public: FRUS 1964–68, XVIII (2000). Names: Nasser.'
+  # doc. 470
+  - edit:
+      id: cal.1966-05-28.congo
+      base: 380306a0
+      kind: correct
+      set:
+        c: 'The Léopoldville Station and Chargé report that the coup proposed by senior army officers and a civilian faction under ex-finance minister Bamba, set for two weeks off, is now tentatively for Sunday or Monday, for fear of a possible Tshombe coup of which the Americans know nothing. Whatever the problems with Mobutu, a coup now would hurt U.S. interests as the Congo begins to settle; unfriendly forces could use the plot, though the group shows no anti-Americanism.{1} The Chargé proposes that Devlin tell Mobutu all, sees leverage with Mobutu in it, and keeps embassy officers away from the plotters.{2}'
+        n: '[FRUS 1964–68, XXIII, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v23/d470) (flash, for Palmer from the Chargé; Devlin not to make contact before 1600Z; Embtel 2234 on the plot not printed; received 1331Z). The line follows doc. 470''s text. Made public: FRUS 1964–68, XXIII (2013). To check: telegram 2234 from Léopoldville, RG 59, Central Files 1964–66, POL 23–9 THE CONGO (cited by FRUS 1964–68, XXIII, doc. 470 n.2). The Chargé: Blake, the Deputy Chief of Mission. Names: Bamba, Tshombe, Mobutu, Devlin, Blake.'
+      unset: [src]
+  - edit:
+      id: cal.1966-05-28.congo-2
+      base: 9ecabffa
+      kind: correct
+      set:
+        c: 'The Chief of Station briefs Mobutu, saying the source is close to Bamba though not directly involved, that the coup may be imminent, and that he must learn whether Mobutu is watching it and whether soldiers are really against him.{3} Mobutu knows virtually all of it: the officers in the plot are under his control and playing a double game on his orders. Before the meeting the station had urged briefing him at once to avoid chaos.{4} The Chargé had this done after the Department approved.{2}'
+        n: '[FRUS 1964–68, XXIII, doc. 474] (Hamilton, July 13, recalling the warning given Mobutu six weeks before). [FRUS 1964–68, XXIII, doc. 471]. [FRUS 1964–68, XXIII, doc. 470] (n.3, telegrams 5776 and 5781 from Léopoldville). The added words follow doc. 470 n.3. Made public: FRUS 1964–68, XXIII (2013). To check: CIA Files, Job 78–02502R, DDO/ISS Files, Box 1 (cited by FRUS 1964–68, XXIII, doc. 470 n.3). See [[cal.1966-05-28.congo]]. Names: Mobutu, Bamba.'
+      unset: [src]
+  # doc. 182
+  - edit:
+      id: cal.1966-05-28.cambodia
+      base: afb99302
+      kind: correct
+      set:
+        c: 'Komer to Johnson, who told the NSC staff the "hard line" on Cambodia did not satisfy him: field commanders'' bombing or leaflets would gain too little for the uproar, and State rightly refuses. Instead, quiet economic warfare and psywar on Sihanouk: cut the rumored Delta rice flow there, and in time U.S. rice shipments; buy Cambodian rice through third parties, outbidding Hanoi and Peking. Johnson: "Good—get back to me on this."{1} Intelligence suggests distress and disaffection with Sihanouk, over rice diverted to the Viet Cong and Hanoi too; Komer notes that Bundy says something might be done about oil.{2}'
+        n: '[FRUS 1964–68, XXVII, doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v27/d182) (Johnson''s note undated). The line follows doc. 182''s text, the rice flow "rumored". Made public: FRUS 1964–68, XXVII (2000). Names: Komer, Johnson, Sihanouk, Bundy.'
+      unset: [src]
+  # doc. 149
+  - add:
+      entry:
+        id: cal.1966-05-17.vietnam-3
+        when: May 17–29
+        date: '1966-05-17'
+        thread: vietnam
+        c: 'Leonhart, Komer''s deputy in the White House, visits Vietnam for ten days, his first time back since serving in the Saigon embassy in 1950–52.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (para. 1; n.1). Made public: FRUS 1964–68, IV (1998). Names: Leonhart, Komer.'
+        tags: [name:leonhart-william, name:komer-robert-w, ok:fields-place]
+  - edit:
+      id: cal.1966-05-25.vietnam-pacification
+      base: 45df1a74
+      kind: correct
+      set:
+        c: 'The first 100 of the new 59-man revolutionary development cadre teams graduate; a second class of 115 teams is to graduate in September.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (paras. 2.b and 3.c, the latter "at the end of May"). The second class is from para. 3.c. See [[cal.1966-05-30.vietnam-pacification]].'
+  - edit:
+      id: cal.1966-05-30.vietnam-pacification
+      base: 92a5e752
+      kind: correct
+      set:
+        c: 'Leonhart to Johnson, back May 29 from ten days in Vietnam: the political disorders have not materially hampered key programs; ARVN disaffection was mostly in rear and headquarters units, I Corps combat units holding better than press reports say. Kỳ''s ability to cope is in doubt, though since blundering against Thi his touch has improved. Vietnam may look considerably brighter by late September: progress in arms if Westmoreland finds, as he expects, the new Viet Cong regiments and their supplies; healthier politics from the Assembly elections; the new cadres'' first village assignments.{1} Komer''s priorities seem sound; much is to do.{2}'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (paras. 1–3; copies to Rostow and Taylor). The line follows doc. 149''s text. Made public: FRUS 1964–68, IV (1998). Names: Leonhart, Johnson, Nguyễn Cao Kỳ, Thi, Westmoreland, Komer.'
+        tags: [name:leonhart-william, name:johnson-lyndon-b, name:nguyen-cao-ky, name:rostow-walt-w, name:taylor-maxwell, name:nguyen-chanh-thi, name:westmoreland-william, name:komer-robert-w]
+      unset: [src]
+  - add:
+      entry:
+        id: cal.1966-05-30.vietnam-pacification-6
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: vietnam-pacification
+        also: [vietnam]
+        part_of: cal.1966-05-30.vietnam-pacification
+        c: 'Leonhart: aim for decisions in June on a survey of increasingly scarce Vietnamese manpower, a team out soonest; priorities for pacification and development on NSAM 343; redefined roles for the hodgepodge of security forces, above all the 350,000 Regional and Popular Forces, police, irregulars, special forces and cadres competing for money, men and material; and land reform, where a mission group will probably favor a selective, gradual approach.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (para. 4). Made public: FRUS 1964–68, IV (1998). Names: Leonhart.'
+        tags: [name:leonhart-william]
+  - edit:
+      id: cal.1966-05-30.vietnam
+      base: 9615b7e5
+      kind: correct
+      set:
+        c: 'Leonhart on inflation, as bad as or worse than thought: retail prices rise 5% a month; in a year lumber is up 600%, rock 500%, sand 300%, USAID letting a 610,000-ton sand tender to Taiwan; the black-market $10 bill is at a record 182 piasters. Hit hard and early, before the elections: around 120, or around 80 with surcharges, which the IMF appears to favor and should front; the deeper devaluation is cleaner, simpler, less likely to unravel.{1} He would hold the door open to entering at about 110 and leaving at about 100.{2}'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (para. 3.a; the sand, 61 unbudgeted Liberty ships). The line follows doc. 149''s text. Made public: FRUS 1964–68, IV (1998). Names: Leonhart.'
+        tags: [name:leonhart-william]
+      unset: [src]
+  - add:
+      entry:
+        id: cal.1966-05-30.vietnam-6
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: vietnam
+        also: [vietnam-saigon]
+        part_of: cal.1966-05-30.vietnam-pacification
+        c: 'Leonhart on the port of Saigon: 36 non-military ships wait at May''s end, averaging 26 days; civilian clearances are overstated by about 20%, or 50,000 tons a month. Westmoreland now seems to favor military operation jointly with ARVN units, a political cushion while the U.S. does the real work; he needs full authority over U.S. civil employees there, better removal of warehoused goods and control of outbound cargo from the States, its lack a basic flaw of the aid system. Give him what he needs.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (para. 3.b). Made public: FRUS 1964–68, IV (1998). Names: Leonhart, Westmoreland.'
+        tags: [name:leonhart-william, name:westmoreland-william]
+  - edit:
+      id: cal.1966-05-30.vietnam-pacification-2
+      base: ccd68749
+      kind: correct
+      settles: ['Check: the given name of General Thắng.']
+      set:
+        c: 'Leonhart on the cadres, the country''s most promising element: doubling them this year was of basic importance; 10,000 to be trained each thirteen weeks by June 1967 if all goes well; Westmoreland is ready to convert Popular Forces, leaving no village uncovered and the C.I.A.''s part reasonably concealed. Shield the cadre from regime changes, keep Vung Tau until Long Hai works and is secure, guard against infiltration, check training against performance. Such teams fourteen years ago would have left Vietnam much different.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (para. 3.c). The line follows doc. 149''s text. Made public: FRUS 1964–68, IV (1998). Names: Leonhart, Westmoreland.'
+        tags: [name:leonhart-william, name:westmoreland-william]
+  - edit:
+      id: cal.1966-05-30.vietnam-pacification-4
+      base: 139c3ef1
+      kind: correct
+      set:
+        c: 'Leonhart on cities and joint work: urban areas, long ignored, breed political trouble; each of Saigon''s eight districts grew by 60,000 to 70,000 last year, another 500,000 likely in a year. Political action teams or urban cadres may help; health and refuse services need urgent repair, visible before the September elections. Move toward joint boards with the GVN, too slow to improve for liaison alone; consult better in advance on military matters; for the cadres, something like Taiwan''s JCRR, with its own funds and fixed-term members, to keep them and General Thắng out of GVN politics.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (para. 5.a, c). The line follows doc. 149''s text. Check: the given name of General Thắng. Made public: FRUS 1964–68, IV (1998). Names: Leonhart, Nguyễn Đức Thắng.'
+        tags: [name:leonhart-william, name:nguyen-duc-thang]
+  - edit:
+      id: cal.1966-05-30.vietnam-2
+      base: ec877d79
+      kind: correct
+      set:
+        c: 'Leonhart on USAID and the press: 2,991 of 3,931 posts are filled, 128 of 203 in field operations; auditors and commodity analysts are urgently needed, weak controls drawing criticism. Lodge would cut 25%; Leonhart would reform and slim against the new priorities. The Saigon press corps, young, inexperienced and sensationalist, is hard at best, but more can be done: Moyers and Komer should meet Zorthian, in Washington mid-June, and plan story lines, press treatment and more weight for third-country programs.'
+        n: '[FRUS 1964–68, IV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v04/d149) (paras. 5.b and 6; the field figures of May 23). The line follows doc. 149''s text. Check: that Zorthian was in Washington in mid-June, and met Moyers and Komer. Made public: FRUS 1964–68, IV (1998). Names: Leonhart, Lodge, Zorthian, Moyers, Komer.'
+  # doc. 269
+  - edit:
+      id: cal.1966-05-30.saudi-arabia
+      base: 52fe82da
+      kind: correct
+      set:
+        c: 'Rostow to Johnson: Faisal''s late-June visit is no place to raise the dignity of state visits. A big show might sharpen his struggle with Cairo and worsen the poor U.S. relations with Nasser, who already reads some U.S. moves as backing Faisal in a bloc against him; Faisal has made good progress in his still mighty backward country since 1962, but has not worked for a Yemen settlement in full good faith. Play it correct and save upgrading for a less ambiguous guest.{1} The White House is exploring ways to raise the dignity of state visits and will report.{2}'
+        n: '[FRUS 1964–68, XXI, doc. 269](https://history.state.gov/historicaldocuments/frus1964-68v21/d269) (attaching a State memorandum, "Downplaying Faisal''s Visit," unsigned and undated; "Billy Rose upgrading"; none of the options checked). The added words follow doc. 269. Made public: FRUS 1964–68, XXI (2000). See [[cal.1966-06-21.middle-east]]. Names: Rostow, Johnson, Faisal, Nasser.'
+      unset: [src]
+  # doc. 363
+  - edit:
+      id: cal.1966-05-30.nigeria
+      base: 0b45b92a
+      kind: correct
+      set:
+        c: 'Haynes to Rostow: the ban, amid unemployment, rising prices, food shortages, poor administration and growing tribalism, set off the current risings in the North; parties and regions, built on tribal lines, were the safety valves of a shaky equilibrium. That the risings are well organized and in the North he lays to the old government''s Northern politicians, left free and surely working covertly against the soldiers, who arrested no Northerners for fear of feeling over the killing of the federal prime minister and the Northern governor. Trouble for some time, with little U.S. leverage.'
+        n: '[FRUS 1964–68, XXIV, doc. 363](https://history.state.gov/historicaldocuments/frus1964-68v24/d363) (the situation report not printed). The added words follow doc. 363. Made public: FRUS 1964–68, XXIV (1999). See [[cal.1966-01-15.africa]]; [[cal.1966-05-24.nigeria]]. Names: Haynes, Rostow.'
+  # doc. 342
+  - add:
+      entry:
+        id: cal.1966-05-30.india-3
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: india
+        also: [pakistan, india-and-china-kashmir]
+        part_of: cal.1966-05-30.india
+        c: 'Johnson to Gandhi on Pakistan: in a difficult period, its government pressed to show gains on Kashmir, but both can influence what comes; he trusts Ayub to keep ties with the Free World, and is sending Locke, who sees the need of peace and of flexibility on both sides. As the larger partner, like the U.S. to Mexico, India must let the smaller live in confidence and dignity; take small steps, each fighting loyally before its own opinion. An invitation to high-level talks might now be timely. He remains convinced of her commitment to peace and hopes for her support.'
+        n: '[FRUS 1964–68, XXV, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v25/d342) (the letter of May 30). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-05-30.india]]. Names: Johnson, Gandhi, Ayub, Locke.'
+        tags: [name:johnson-lyndon-b, name:gandhi-indira, name:ayub-khan-mohammad, name:locke-eugene-m]
+  - add:
+      entry:
+        id: cal.1966-05-30.india-and-china-food
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: india-and-china-food
+        also: [india, farm]
+        part_of: cal.1966-05-30.india
+        c: 'Johnson to Gandhi on food: her report helpful and on the whole heartening, and he follows the matter personally; Congress took well his message of the end of her visit, and help through the difficult season continues. But U.S. wheat stocks have fallen faster than expected; he has raised wheat acreage, which adds to stocks only in 1967. He prays for bountiful rains.'
+        n: '[FRUS 1964–68, XXV, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v25/d342) (the letter of May 30). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-03-30.india-and-china-food]]. Names: Johnson, Gandhi.'
+        tags: [name:johnson-lyndon-b, name:gandhi-indira]
+  - edit:
+      id: cal.1966-05-30.india
+      base: f05c884b
+      kind: correct
+      set:
+        c: 'Johnson to Gandhi, answering her letter: India and Pakistan must keep up communications, for a firmer peace; "the process begun at Tashkent must not wither and die." Renewed war would arm U.S. opponents of aid, plant doubts among its strongest supporters, and help cut the next aid bill and block resumed aid to both. They should limit defense spending on parallel downward paths, as the U.S. and the Soviets did by unspoken reciprocal cuts before Vietnam.{1} The letter also takes up Pakistan, food, the Indo-American Foundation, Vietnam and nuclear weapons.{2}'
+        n: '[FRUS 1964–68, XXV, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v25/d342) (answering Gandhi''s letter, doc. 337; sent to New Delhi in telegram 2357, May 31). The line follows doc. 342''s text. Made public: FRUS 1964–68, XXV (2000). To check: FRUS 1964–68, XXV, doc. 337; telegram 2357 to New Delhi, May 31, 1966 (cited by FRUS 1964–68, XXV, doc. 342 n.1). Names: Johnson, Gandhi.'
+        tags: [name:johnson-lyndon-b, name:gandhi-indira]
+      unset: [src]
+  - edit:
+      id: cal.1966-05-30.india-2
+      base: 8e3970c7
+      kind: correct
+      set:
+        also: [foreign-aid]
+        c: 'Johnson also: her letter strengthened him; as leaders of democracies facing elections, they do well to share thoughts. He admires her spirited defense of her policies, lately at the Congress Party meeting at Bombay, and meets his own critics at least halfway as the congressional campaign opens. Mehta''s account of the energy from village farmers to young industrialists moved him, as did word of the World Bank talks, and he wishes to help all he can. Relations are bright, both seeking abundance with social justice.{1} The Foundation can be launched in a form keeping its character, despite controversy.{2}'
+        n: '[FRUS 1964–68, XXV, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v25/d342). The line follows doc. 342''s text. Made public: FRUS 1964–68, XXV (2000). Names: Johnson, Gandhi, Mehta.'
+      unset: [src]
+  - edit:
+      id: cal.1966-05-30.vietnam-3
+      base: ea3a9269
+      kind: correct
+      set:
+        c: 'Johnson on Vietnam: the political disturbances are disquieting but "growing pains," the U.S. using its limited influence for discussion, not violence, and backing the government''s elections before mid-September, for which the preparatory committee is at work; the war gets the minimum force needed to make Hanoi cease, with daily search for the negotiating table. He admires India''s courage in forgoing nuclear weapons, small national nuclear systems not being the wave of the future.'
+        n: '[FRUS 1964–68, XXV, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v25/d342). The added words follow doc. 342. Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-05-30.india]]. Names: Johnson.'
+  # doc. 172
+  - edit:
+      id: cal.1966-05-30.transition-and-staff-nsc
+      base: fd758b46
+      kind: correct
+      set:
+        c: 'Read to the Assistant Secretaries: the President has had the White House schedule 45-minute NSC meetings every other Thursday from June 9, held regularly as far as possible, to present recommendations on major problems such as Vietnam and NATO and exchange views on issues soon to come to him, not to take major decisions, the usual product being instructions on next steps. Intelligence briefings too, such as on significant new technical developments. Papers four or five days ahead, never under 48 hours.{1} Agenda suggestions by June 1, for the Acting Secretary.{2}'
+        n: '[FRUS 1964–68, XXXIII, doc. 172](https://history.state.gov/historicaldocuments/frus1964-68v33/d172) (the first meeting set for 1 p.m.). The line follows doc. 172''s text. Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1966-05-25.transition-and-staff-nsc]]. Names: Read, Johnson.'
+      unset: [src]
+  # doc. 77
+  - edit:
+      id: cal.1966-05-30.transition-and-staff-2
+      base: 8e133401
+      kind: correct
+      set:
+        c: 'Rusk to Johnson, points for the next day''s meeting with the Assistant Secretaries: the talk is confidential, anything for the press to come from the President; appointees represent his Administration, and a professional service is not neutral but loyal to the government of the day, a two-way street, no President having relied on the career service more; diplomacy must support U.S. interests in every way on Vietnam, payments and the like. Also on firmness abroad and the Assistant Secretaries'' duties.{1} Rostow''s covering memorandum proposes more points.{2}'
+        n: '[FRUS 1964–68, XXXIII, doc. 77](https://history.state.gov/historicaldocuments/frus1964-68v33/d77) (signed for Rusk by Arthur Borg; n.1 on Rostow''s cover of May 30, not printed). The line follows doc. 77''s text. Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1966-05-31.transition-and-staff]]. Names: Rusk, Johnson, Rostow.'
+        tags: [name:rusk-dean, name:johnson-lyndon-b, name:rostow-walt-w]
+      unset: [src]
+  - add:
+      entry:
+        id: cal.1966-05-30.transition-and-staff
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: transition-and-staff
+        part_of: cal.1966-05-30.transition-and-staff-2
+        c: 'Rusk for the Assistant Secretaries: exact a high level of discipline from other governments; unless the U.S. is tough on food production the human race cannot feed itself over ten years, unless on self-help and aid its resources go into a swamp, and they are not for mere amiability. The Assistant Secretaries, fully trusted, should warn of crises, bring new ideas round the clock, seek talent in and out of government and cultivate support in Congress themselves, not leaving it to Douglas MacArthur.'
+        n: '[FRUS 1964–68, XXXIII, doc. 77](https://history.state.gov/historicaldocuments/frus1964-68v33/d77) (points 4 to 7). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1966-05-31.transition-and-staff]]. Names: Rusk, MacArthur.'
+        tags: [name:rusk-dean, name:macarthur-douglas-ii]
+  # doc. 148
+  - edit:
+      id: cal.1966-05-30.middle-east
+      base: 3bd54cb4
+      kind: correct
+      set:
+        c: 'Rostow to Johnson, with Hornig''s and Schultze''s staffs: Rusk recommends a high-level coordinator to explore cooperating on nuclear desalting plants in Israel and the U.A.R. and using them to negotiate IAEA controls on all nuclear installations of both, and economic studies of both plants; Israel wants the coordinator in the White House. Four questions: can the plants pay, would they undercut nonproliferation, should the two be linked, can U.S. money be found. Marked approved: the Israeli study, safeguards approach, U.A.R. reserve and delay; a White House–EOB group chosen for discussion; no coordinator named.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (with nn.4–9, the marks). The line follows doc. 148''s text. Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1966-05-21.israel-2]]. Names: Rostow, Johnson, Hornig, Schultze, Rusk. Check: who marked the options, and when.'
+        tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:hornig-donald-f, name:schultze-charles-l, name:rusk-dean]
+  - edit:
+      id: cal.1966-05-30.middle-east-4
+      base: ea854a0d
+      kind: correct
+      set:
+        c: 'Rostow recommends a coordinator, Dillon perhaps best (Rusk also names Harriman, Black and McGeorge Bundy), to organize an independent study of the Israeli plant, explore safeguards on all Israeli reactors, Dimona above all, and hold the U.A.R. under review, not approaching it without the President. Rusk would offer Cairo a study when the climate allows, to balance the books with the Arabs; the staff find even half a commitment impractical now, Israel being the key to safeguards. No announcement before the end of June, spaced from the aircraft sale; the issues to be discussed with the President.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (recommendations 1–6). The line follows doc. 148''s text. Made public: FRUS 1964–68, XXXIV (1999). Names: Rostow, Rusk, Dillon, Harriman, Black, Bundy.'
+        tags: [name:rostow-walt-w, name:rusk-dean, name:dillon-c-douglas, name:harriman-w-averell, name:black-eugene-r, name:bundy-mcgeorge]
+  - edit:
+      id: cal.1966-05-30.middle-east-2
+      base: 9f2f254b
+      kind: correct
+      set:
+        c: 'The economics: the joint study shows the Israeli plant feasible, not that it pays. Water is worth at most about 16 cents a 1,000 gallons to Negev farming, its present cost from the Jordan diversion; the plant''s would cost 67 at 8.4% interest, 43.4 at 4.6%, 25 at none, plus 7 to deliver; each $10 million of grant for 4.6% money cuts 2 cents; with no concessional capital, about $16 million a year in subsidy. Eshkol says only "zero interest" would avoid unacceptable strain. The U.A.R. plant, chiefly power, is little known; it must beat oil.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (question 1). The line follows doc. 148''s text. Made public: FRUS 1964–68, XXXIV (1999). Names: Eshkol.'
+        tags: [name:eshkol-levi]
+  - add:
+      entry:
+        id: cal.1966-05-30.middle-east-6
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: middle-east
+        also: [foreign-aid]
+        part_of: cal.1966-05-30.middle-east
+        c: 'Rostow: present conditions are no basis for decision, the Israeli plant being meant for a coming shortage. Wanted: an authoritative study of Israel''s water economy in the 1970s, of supply and demand as population, industry and farming grow and natural water falls, nuclear against other fuels, other sources such as filtered sea water, and doing without, with the country''s best minds.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (question 1). Made public: FRUS 1964–68, XXXIV (1999). Names: Rostow.'
+        tags: [name:rostow-walt-w]
+  - edit:
+      id: cal.1966-05-30.middle-east-5
+      base: 3be0d34b
+      kind: correct
+      set:
+        c: 'Rostow on the money: State''s paper counts $20–45 million in Interior and AEC grants, but both see little case given the Los Angeles plant; Aspinall and others on House Interior oppose such aid abroad; $48 million in PL 480 currency is doubtful as sales shift to dollars; Bell would not finance a plant needing subsidy; Water for Peace is unlikely to seek new capital aid. Of $200 million only some $50 million, from Ex-Im, is likely, the rest market money making it uneconomic, and water nearer 47 cents than State''s 35.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (question 4). The line follows doc. 148''s text. Made public: FRUS 1964–68, XXXIV (1999). Names: Rostow, Aspinall, Bell.'
+        tags: [name:rostow-walt-w, name:aspinall-wayne-n, name:bell-david-e]
+  - edit:
+      id: cal.1966-05-30.middle-east-3
+      base: f3970950
+      kind: correct
+      set:
+        c: 'On the bomb: Israel seems unlikely to give up its option by accepting controls on Dimona and all future reactors; Eshkol has not answered the President''s May 1965 letter, and his assurance not to bring in nuclear weapons first may be about all that is had. Whether, without Rusk''s full bargain, desalting should go ahead and give up perhaps the one counter big enough, State leaves open. Some disarmament experts doubt safeguards in a crisis between such enemies, who might cheat or abrogate; no new reactors and non-nuclear desalting might be better.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (question 2). The line follows doc. 148''s text. Made public: FRUS 1964–68, XXXIV (1999). Names: Rusk, Eshkol, Johnson.'
+        tags: [name:rusk-dean, name:eshkol-levi, name:johnson-lyndon-b]
+  - add:
+      entry:
+        id: cal.1966-05-30.middle-east-7
+        when: May 30
+        date: '1966-05-30'
+        place: washington
+        thread: middle-east
+        also: [testing-npt, middle-east-dimona, egypt]
+        part_of: cal.1966-05-30.middle-east
+        c: 'Linking the two: Rusk would, for leverage on safeguards, as Wiesner also wrote, neither likely to forswear the bomb alone and one-sided nuclear help risky. Against: helping the U.A.R. forfeits most of the credit for helping Israel; a capital project there may for some time be impossible, and its chiefly power plant is no match. Nasser, with little near hope of a bomb, might accept safeguards without a plant if Israel did; quiet bilateral understandings may do as well as public pledges, a private Israeli deal perhaps the best to hope for.'
+        n: '[FRUS 1964–68, XXXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v34/d148) (question 3). Made public: FRUS 1964–68, XXXIV (1999). Names: Rusk, Wiesner, Nasser.'
+        tags: [name:rusk-dean, name:wiesner-jerome-b, name:nasser-gamal-abdel]
+  # doc. 130
+  - edit:
+      id: cal.1966-05-31.defense-abm
+      base: abdb67c1
+      kind: correct
+      set:
+        c: 'Keeny to Rostow, at Bromley Smith''s asking, on the May 18 report: nothing new, the position on Soviet capabilities and intentions much as for a year or two; at least a limited deployment at Moscow, no real evidence of a massive national one or a really effective one. The Moscow system alone would not be particularly effective even for Moscow and would little disturb U.S. war plans. Even McNamara''s worst case, 4,500 interceptors, left assured destruction about met, with Poseidon. CIA is almost certain the Leningrad–Tallinn system is air defense, DIA reconsidering; Keeny agrees.'
+        n: '[FRUS 1964–68, X, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v10/d130) (McNamara''s worst case, from the FY1967 budget memorandum, assumes MIRVs and failed penetration aids). The line follows doc. 130''s text. Made public: FRUS 1964–68, X (2001). Names: Keeny, Rostow, Smith, McNamara.'
+        tags: [name:keeny-spurgeon-m-jr, name:rostow-walt-w, name:smith-bromley-k, name:mcnamara-robert-s]
+  - edit:
+      id: cal.1966-05-31.defense-abm-2
+      base: f04b3388
+      kind: correct
+      set:
+        c: 'Keeny on the system: very soft, its early-warning radars at Olenegorsk and Skrunda essentially undefended, its launchers exposed; by 1969–70 U.S. chaff and decoys, 7 to 21 targets a missile, should let very few missiles overwhelm it; some 64 launchers are building, only 128 when eight double triads are done. Launchers, probably for Galosh, are now going up at several radar sites, as expected; for over a year and a half the intelligence community has agreed the system is almost certainly antimissile, with high-yield warheads above the atmosphere.'
+        n: '[FRUS 1964–68, X, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v10/d130). The line follows doc. 130''s text. Made public: FRUS 1964–68, X (2001). Names: Keeny.'
+        tags: [name:keeny-spurgeon-m-jr]
+  - add:
+      entry:
+        id: cal.1966-05-31.defense-abm-3
+        when: May 31
+        date: '1966-05-31'
+        place: washington
+        thread: defense-abm
+        also: [defense, soviet-union, defense-soviet-forces]
+        part_of: cal.1966-05-31.defense-abm
+        c: 'Keeny: the report should have no special effect on the Defense Department, which already plans on worse, or on Congress, told by McNamara of a threat if anything larger; his views are his own, there being no agreed evaluation. Smith notes it bears on the ACDA proposal too and that the President should see it for the military budget. Hornig, Keeny and consultants will review Foster''s study.'
+        n: '[FRUS 1964–68, X, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v10/d130) (with n.1, Smith''s attached note, undated). Made public: FRUS 1964–68, X (2001). Names: Keeny, McNamara, Smith, Hornig, Foster.'
+        tags: [name:keeny-spurgeon-m-jr, name:mcnamara-robert-s, name:smith-bromley-k, name:hornig-donald-f, name:foster-john-s-jr]
+  # doc. 233
+  - edit:
+      id: cal.1966-05-31.cyprus
+      base: d7edc767
+      kind: correct
+      set:
+        c: 'The Department to Ankara: Turkey''s aide-mémoire is a clever move to involve the U.S. more deeply, toward better Turkish Cypriot welfare and perpetuating the enclaves, or failing that to clear the way for a Turkish ultimatum backed by a real threat of limited military action; a forthcoming or a cool answer alike would lead the wrong way. Turkey assumes no interim settlement soon; the Department is somewhat more hopeful of a modus vivendi from the Greek–Turkish talks, perhaps with U.S. help. So put off welfare and UNFICYP, reconsidering if the talks fail.{1} A draft reply follows for comment.{2}'
+        n: '[FRUS 1964–68, XVI, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v16/d233) (under Ball; comments asked; also to Athens, Nicosia, London and USUN). The line follows doc. 233''s text. Made public: FRUS 1964–68, XVI (2000). To check: Ankara telegram 1441 and Nicosia telegram 547 (cited by FRUS 1964–68, XVI, doc. 233). Names: Ball.'
+        tags: [name:ball-george-w]
+      unset: [src]
+  - add:
+      entry:
+        id: cal.1966-05-31.cyprus-3
+        when: May 31, 5:57 p.m.
+        date: '1966-05-31'
+        time: 1966-05-31T21:57Z
+        time_zone: America/New_York
+        place: washington
+        thread: cyprus
+        also: [turkey, greece, united-nations]
+        part_of: cal.1966-05-31.cyprus
+        c: 'The proposed U.S. reply to Turkey: thanks for consulting and shared concern; Turkish Cypriots still live abnormally, the U.S. has sent relief and will seek ways to help until a political settlement; it backs Bernardes''s wider mandate, a UN presence and UNFICYP, noting contributors'' reluctance without progress; it welcomes the coming Greek–Turkish talks, asks to be kept informed, and wants nothing to impair them; if they fail, it would discuss the Turkish points further. As Nicosia advises, no direct word of what Turkish military action would bring.'
+        n: '[FRUS 1964–68, XVI, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v16/d233) (paras. 3 and 5–10, the draft aide-mémoire). Made public: FRUS 1964–68, XVI (2000). See [[cal.1966-06-06.cyprus]]. Names: Bernardes.'
+        tags: [name:bernardes-carlos-alfredo]
+  # doc. 297
+  - edit:
+      id: cal.1966-05-31.middle-east
+      base: 6f947423
+      kind: correct
+      set:
+        c: 'Rostow to Johnson: Rusk (May 30) would let Goldberg sound out the Israelis, very informally and tentatively, on his proposal for the Arab refugees. Eban''s task force, Eshkol fully aboard, seeks to break the "fortress Israel" idea and build bridges to the Arabs; asking it to take the plan now might push too far too fast, repatriation being to many Israelis a Trojan horse, and State sees little chance. Its new variations on the Johnson plan are worth passing on unpushed. Rostow advises a careful, low-key approach without pressure.{1} Johnson approves: "Put on my desk."{2}'
+        n: '[FRUS 1964–68, XVIII, doc. 297](https://history.state.gov/historicaldocuments/frus1964-68v18/d297) (Rusk''s memorandum attached, not printed). The line follows doc. 297''s text. Made public: FRUS 1964–68, XVIII (2000). To check: FRUS 1964–68, XVIII, doc. 291; Rusk''s memorandum of May 30, 1966; Saunders to Rostow, May 31 (cited by FRUS 1964–68, XVIII, doc. 297 n.2). See [[cal.1966-06-03.middle-east]]. Names: Rostow, Johnson, Rusk, Goldberg, Eban, Eshkol.'
+      unset: [src]
+  - edit:
+      id: cal.1966-06-03.middle-east
+      base: d65d2ead
+      kind: correct
+      set:
+        c: 'Rostow to Rusk: the President authorizes Rusk to instruct Goldberg to explore with the Israeli delegation, tentatively, informally and low-key, whether Israel would consider a new initiative on the refugee deadlock, not to appear a push into something they are not prepared to accept.'
+        n: '[FRUS 1964–68, XVIII, doc. 297](https://history.state.gov/historicaldocuments/frus1964-68v18/d297) (n.3; no record of Goldberg''s approach found). The line follows doc. 297 n.3. Made public: FRUS 1964–68, XVIII (2000). To check: Rostow to Rusk, June 3, 1966, RG 59, Central Files 1964–66, REF 3 UNRWA (cited by FRUS 1964–68, XVIII, doc. 297 n.3). Names: Rostow, Rusk, Johnson, Goldberg. Check: the place. Check: that Goldberg approached the Israelis.'
+  # doc. 471
+  - edit:
+      id: cal.1966-05-30.congo
+      base: 676762cc
+      kind: correct
+      set:
+        c: 'The Congolese government exposes the plot against Mobutu: Kimba, Anany, Mahamba and Senator Bamba, former ministers, arrested, several high-ranking officers loyal to Mobutu, Colonel Bangala, governor of Léopoldville, notable among them, having feigned to join. Kamitatu, Bolya, Delvaux, Kapwasa and Miruho are implicated. Spokesmen predict treason trials and public executions; four non-African embassies were approached, the Belgian and French involved, the government says; a Belgian first secretary is declared unwanted.{1} Further arrests are expected. The plotters'' purported draft proclamation attacked the handling of the economy and finances. The Congolese say the American and West German embassies behaved correctly.{2}'
+        n: '[FRUS 1964–68, XXIII, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v23/d471). The line follows doc. 471''s text. Names: Kimba, Anany, Mahamba, Bamba, Bangala, Kamitatu, Bolya, Delvaux, Kapwasa, Miruho, Mobutu. See [[cal.1966-05-28.congo-2]].'
+      unset: [src]
+  - edit:
+      id: cal.1966-05-31.congo
+      base: bf27947a
+      kind: correct
+      set:
+        c: 'Fredericks to Rusk: the plot was rather childish; Mobutu''s position is solid. The Chargé''s prompt action put the U.S. in the clear; the Belgians are badly placed, Mobutu now surer they are out to get him, and the U.S. tries to calm him and stop a further strain between Brussels and the Congo.'
+        n: '[FRUS 1964–68, XXIII, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v23/d471). The line follows doc. 471''s text. Made public: FRUS 1964–68, XXIII (2013). See [[cal.1966-05-30.congo]]. Names: Fredericks, Rusk, Mobutu.'
+  # doc. 234
+  - edit:
+      id: cal.1966-05-31.laos
+      base: 9e650c1f
+      kind: correct
+      set:
+        c: 'William Bundy to Ball: approve Defense''s rules letting U.S. forces near the Laos border fire and maneuver into Laos in self-defense, as for Cambodia, but adding advance JCS approval for operations planned near the border and no attacks on Lao villages or populated areas. Sullivan concurs, fearing leaks, knowledge held at MACV alone; Bundy sides with Westmoreland and CINCPAC that field force commanders need it in advance. Press to get "hypothetical" or "no comment," or, once the authority is used, self-defense. U. Alexis Johnson approves.{1} Johnson acts with Ball''s knowledge.{2}'
+        n: '[FRUS 1964–68, XXVIII, doc. 234](https://history.state.gov/historicaldocuments/frus1964-68v28/d234) (the draft rules not printed; a June 2 note: Johnson acted with Ball''s knowledge; promulgated June 9). The line follows doc. 234''s text. Made public: FRUS 1964–68, XXVIII (1998). See [[cal.1966-06-09.laos]]. Names: Bundy, Ball, Sullivan, Westmoreland, Johnson. Check: the day of the approval.'
+      unset: [src]
+  # doc. 159
+  - edit:
+      id: cal.1966-05-31.latin-america-bolivia-3
+      base: 35a79004
+      kind: correct
+      set:
+        c: 'Henderson to Gordon, further: the Armed Forces must pass on power, by violence or elections, and the parties learn to govern. Barrientos has genuine popular support, could, though unlikely, lose, will not be easy to deal with and may not serve out his term; much turns on his cabinet. The soldiers, doubtful of Andrade''s candidacy, hold the MNR their mortal enemy; too many tricks on him would strengthen its extremes and bring long civil unrest. Governing needs organization, a popular philosophy and skill: the MNR could muster them; Barrientos''s coalition, despite his flair, cannot, and the Falange would quickly polarize.'
+        n: '[FRUS 1964–68, XXXI, doc. 159](https://history.state.gov/historicaldocuments/frus1964-68v31/d159). The added words follow doc. 159. Made public: FRUS 1964–68, XXXI (2004). Names: Henderson, Gordon, Barrientos, Andrade.'
+        tags: [name:henderson-douglas, name:barrientos-ortuno-rene, name:andrade-victor, name:gordon-lincoln]
+  - add:
+      entry:
+        id: cal.1966-05-31.latin-america-bolivia-4
+        when: May 31
+        date: '1966-05-31'
+        place: la-paz
+        thread: latin-america-bolivia
+        part_of: cal.1966-05-31.latin-america-bolivia
+        c: 'Henderson on Ovando and after: little is certain of him; he is unlikely to force a showdown, a master of devious manoeuvre, puts army unity first and avoids imposing decisions. With Barrientos elected he could command a united army, succeed him after four years, or, dangerously, remove him; should he mean to outmaneuver him, the embassy could hardly foresee it, so keeps a clear channel. After the vote comes jockeying for new alignments, uncertainty unavoidable, violence, it is hoped, avoided. Henderson hopes Gordon concurs.'
+        n: '[FRUS 1964–68, XXXI, doc. 159](https://history.state.gov/historicaldocuments/frus1964-68v31/d159). Made public: FRUS 1964–68, XXXI (2004). Names: Henderson, Ovando, Barrientos, Gordon.'
+        tags: [name:henderson-douglas, name:ovando-candia-alfredo, name:barrientos-ortuno-rene, name:gordon-lincoln]

@@ -1,0 +1,2653 @@
+patch: 2026-12-23-cq-1963-11-f-sonnet
+by: cq-1963-11-f (Sonnet reader), Dec. 23, 2026
+ops:
+- place-key:
+    key: netherlands
+    name: Netherlands
+    zone: Europe/Amsterdam
+    in: nl
+- place-key:
+    key: belgium
+    name: Belgium
+    zone: Europe/Brussels
+    in: be
+- add-words:
+    id: cal.1963-11-22.assassination
+    after: end
+    words: Kilduff, the Assistant White House Press Secretary, announces at 1:36 p.m. that Kennedy died at about 1 p.m. of a gunshot wound in the brain; Connally's condition is given as "serious but not critical", later "satisfactory". A reporter sees a rifle withdrawn from a sixth-floor window along the route.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2065'
+- names:
+    id: cal.1963-11-22.assassination
+    add:
+    - Kilduff
+    tags:
+    - name:kilduff-malcolm
+- add-words:
+    id: cal.1963-11-22.succession
+    after: end
+    words: 'At Andrews, in full: "This is a sad time for all people. We have suffered a loss that cannot be weighed. For me it is a deep personal tragedy." The world shares Mrs. Kennedy''s sorrow, he says, and asks "your help -- and God''s."'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2065'
+- check:
+    id: cal.1963-11-22.succession
+    text: 'Check: CQ Weekly Report gives 1:39 p.m. for the oath.'
+- add-words:
+    id: cal.1963-11-23.assassination-6
+    after: end
+    words: Through the day the family, government dignitaries and friends call in the East Room to view the closed casket.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2065'
+- add-words:
+    id: cal.1963-11-25.assassination
+    after: end
+    words: Prince Philip, Douglas-Home, Ikeda, de Valera, Pearson and Baudouin also among the mourners. At 11 a.m. the cortege leaves the Capitol for the White House, whence the Kennedys, the Johnsons, the three branches and foreign representatives walk to St. Matthew's; Cardinal Cushing says the pontifical requiem mass.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2065'
+- add-words:
+    id: cal.1963-11-25.assassination
+    after: end
+    words: After the burial, visiting world leaders give Mrs. Kennedy their condolences at a White House reception, then meet Johnson in the State Department's reception rooms.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2066'
+- names:
+    id: cal.1963-11-25.assassination
+    add:
+    - Baudouin
+    - Cushing
+    - de Valera
+    - Douglas-Home
+    - Ikeda
+    - Pearson
+    - Prince Philip
+    tags:
+    - name:baudouin
+    - name:cushing-richard-g
+    - name:de-valera-eamon
+    - name:douglas-home-alec
+    - name:ikeda-hayato
+    - name:pearson-lester-b
+    - name:prince-philip
+    - name:kennedy-robert-f
+    - name:kennedy-jacqueline
+- add-words:
+    id: cal.1963-11-25.assassination-2
+    after: end
+    words: He directs the Justice Department and the FBI to make "a prompt and thorough investigation of all the circumstances" of the assassination "and the murder of his alleged assassin."
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067'
+- add-words:
+    id: cal.1963-11-23.transition-and-staff
+    after: end
+    words: At Johnson's request all the Cabinet promise to stay.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067'
+- cite:
+    id: cal.1963-11-25.succession
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the governors)'
+- check:
+    id: cal.1963-11-25.succession
+    text: 'Check: CQ Weekly Report puts the governors at about 30 and has Johnson reported to promise work for the civil rights and tax bills, which the White House excerpts did not mention.'
+- add:
+    entry:
+      id: cal.1963-11-29.succession-2
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: succession
+      also:
+      - defense
+      place: washington
+      c: 'Johnson, as Commander in Chief, to the armed forces: "the policies and purposes of your country are unchanged and unchangeable in seeking honorable peace", the alliance of free nations, and a world free of the causes of hatred, oppression and despair.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. Names: Johnson. Check: the day. Check: the place.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-29.succession-3
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: succession
+      also:
+      - program
+      place: washington
+      c: Johnson sends messages to 60 heads of state, thanking them for their condolences and reaffirming U.S. policy toward their countries. CQ reads his first days' acts and words as an intention to carry out Kennedy's program, with hopes of support from both parties and assurance abroad that commitments are unchanged.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. Names: Johnson, Kennedy. Check: the day. Check: the place.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-27.civil-rights-bill-3
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: civil-rights-bill
+      also:
+      - rules
+      place: washington
+      c: After Johnson's address Bolling, of the House Rules Committee, expecting Chairman Smith to delay, begins proceedings to discharge a rule for H.R. 7152 from it; McCormack approves and says "every possible effort" will be made to pass the bill before the year ends.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. The order: after [[cal.1963-11-27.succession]], "following Mr. Johnson''s speech" ([[w.cq-weekly-report]], Nov. 29, 1963, 2067). Names: Bolling, Johnson, McCormack, Smith.'
+      follows:
+      - cal.1963-11-27.succession
+      tags:
+      - name:bolling-richard
+      - name:johnson-lyndon-b
+      - name:mccormack-john-w
+      - name:smith-howard-w
+- add:
+    entry:
+      id: cal.1963-11-27.economy
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: economy
+      place: washington
+      c: Byrd, the Senate Finance chairman, who opposes the tax bill, H.R. 8363, and has resisted speeding its hearings, says he thinks they can end and mark-up begin before 1963 is out.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. Names: Byrd.'
+      tags:
+      - name:byrd-harry-f
+- add:
+    entry:
+      id: cal.1963-11-29.civil-rights-bill-4
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: civil-rights-bill
+      place: washington
+      c: 'The Senate strategy on civil rights: wait for the House-passed bill, try to bypass the Judiciary Committee, and act directly on it. The public accommodations bill, S. 1732, ordered reported by Senate Commerce Oct. 8, has no report filed.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. Check: the day.'
+- add:
+    entry:
+      id: cal.1963-11-29.school-aid
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: school-aid
+      also:
+      - jobs-and-wages
+      place: washington
+      c: The Senate puts off the college aid conference report, H.R. 6143, until the vocational education bill, H.R. 4955, is agreed. In the House, library aid, H.R. 4879, is in Rules since Aug. 5, youth employment, H.R. 5131, is in Rules too, and school construction, H.R. 5344 and S. 580, is no farther than hearings.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. Check: the day.'
+- add:
+    entry:
+      id: cal.1963-11-27.congress
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: congress
+      also:
+      - foreign-aid
+      place: washington
+      c: 'Appropriations: Congress has cleared four bills and acted on seven more; none yet on foreign aid, whose authorization, H.R. 7885, is in conference.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067.'
+- check:
+    id: cal.1963-11-23.transition-and-staff
+    text: 'Check: CQ Weekly Report (Nov. 29, 1963, 2068) dates the Cabinet meeting and the request Nov. 24.'
+- add:
+    entry:
+      id: cal.1963-11-24.transition-and-staff
+      when: Nov. 24
+      date: '1963-11-24'
+      thread: transition-and-staff
+      place: washington
+      c: Johnson asks the ambassadors overseas to stay at their posts and not send in the usual letters of resignation.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2068. Names: Johnson. Check: the day. Check: the place.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      place: washington
+      c: 'CQ: Cabinet changes may be slow, early White House changes are likely. Close associates likely to matter, now in office: McGeorge Bundy (reportedly a key link with the Kennedy team), BeLieu (Navy), Vance (Army), Horwitz (Pentagon), Moyers (Peace Corps), Lloyd (NASA), Welsh (Space Council), Boatner, lately information chief of the Park Service.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2068. Names: BeLieu, Boatner, Bundy, Horwitz, Johnson, Kennedy, Lloyd, Moyers, Vance, Welsh. Check: the day.'
+      tags:
+      - name:belieu-kenneth-e
+      - name:charles-k-boatner
+      - name:bundy-mcgeorge
+      - name:horwitz-solis
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+      - name:o-b-lloyd-jr
+      - name:moyers-bill
+      - name:vance-cyrus
+      - name:welsh-edward-c
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff-2
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      place: washington
+      c: 'CQ names, also, likely advisers: Acheson, Clifford, Fortas, Donald Cook, James Rowe; the Johnson aides Busby, Carpenter, Carter, Jenkins, Reedy (a potential news secretary), Perry and Willie Day Taylor; and Shelton of ABC and Siegel of the *Washington Post*.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2068. Names: Acheson, Busby, Carpenter, Carter, Clifford, Cook, Fortas, Jenkins, Perry, Reedy, Rowe, Shelton, Siegel, Taylor. Check: the day.'
+      tags:
+      - name:acheson-dean-g
+      - name:busby-horace
+      - name:carpenter-liz
+      - name:cliff-carter
+      - name:clifford-clark
+      - name:cook-donald-c
+      - name:fortas-abe
+      - name:jenkins-walter-w
+      - name:arthur-c-perry
+      - name:reedy-george-e
+      - name:rowe-james-h-jr
+      - name:edgar-g-shelton-jr
+      - name:gerald-w-siegel
+      - name:willie-day-taylor
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff-3
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      place: washington
+      c: 'Lady Bird Johnson''s aides expected to stay with the new administration: Bess Abell, her social secretary; Marie Fehmer, staff secretary, and Mary Juanita Roberts, who share her personal secretary''s work.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2068. Names: Abell, Fehmer, Johnson, Roberts. Check: the day.'
+      tags:
+      - name:abell-bess
+      - name:marie-fehmer
+      - name:johnson-lady-bird
+      - name:roberts-juanita-duggan
+- cite:
+    id: cal.1963-11-20.civil-rights-bill
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the reporting)'
+- cite:
+    id: cal.1963-10-15.economy
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the hearings from Oct. 15)'
+- cite:
+    id: cal.1963-11-06.school-aid
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the House approval)'
+- cite:
+    id: cal.1963-04-10.program
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (the passage of S. 1)'
+- cite:
+    id: cal.1963-08-05.school-aid
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (H.R. 4879 in Rules)'
+- cite:
+    id: cal.1963-10-08.civil-rights-bill-2
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067 (S. 1732 ordered reported)'
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff-4
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      place: washington
+      c: Acheson has advised Kennedy, and Johnson on speech and foreign policy, at times; Clifford on the intelligence board from 1961, its chairman in 1963; Busby an aide since 1960; Carpenter press secretary and Shelton public relations consultant in the 1960 campaign; Siegel helped pass the 1960 civil rights bill; Boatner two years on the Vice President's staff.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2068. Names: Acheson, Boatner, Busby, Carpenter, Clifford, Johnson, Kennedy, Shelton, Siegel. Check: the day.'
+      tags:
+      - name:acheson-dean-g
+      - name:charles-k-boatner
+      - name:busby-horace
+      - name:carpenter-liz
+      - name:clifford-clark
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+      - name:edgar-g-shelton-jr
+      - name:gerald-w-siegel
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff-5
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      c: 'CQ on Johnson as Vice President: probably the best briefed in history; conferred with Kennedy usually several times a day; on the National Security Council and its executive committee; chairman of the equal employment committee and the Space Council; at weekly leadership, pre-press-conference and security meetings; visited at least 28 countries, 1961–63.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2069. Names: Johnson, Kennedy. Check: the day.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff-6
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      c: 'CQ: as Majority Leader Johnson excelled at turning divergent views into legislation, largely credited with the 1957 and 1960 civil rights acts, which friends say would not have passed without him; some Northern Democrats hold his compromises gave up too much. Regarded in 1960 as a moderate on civil rights, he sided with the 18-member Southern bloc on 13 of 19 controversial amendments to the 1960 bill (CQ''s study, 68 percent); in 1960 less "liberal" than other Senator candidates for President on ADA''s ratings.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2069, 2075, 2076. Names: Johnson. Check: the day.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-29.transition-and-staff-7
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: transition-and-staff
+      c: 'The Johnsons: Lady Bird Johnson chairs the LBJ Company, with a radio and television station in Austin and part or all of six others in Texas and Oklahoma; Johnson, of the Christian Church, mostly attends the Episcopal church with his family; keeps about 100 Hereford cattle at the ranch; quit smoking after the 1955 heart attack, works long hours, partly keeps his diet; a commander in the Naval Reserve.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2069, 2070. Names: Johnson. Check: the day.'
+      tags:
+      - ok:fields-place
+      - name:johnson-lyndon-b
+      - name:johnson-lady-bird
+- add:
+    entry:
+      id: cal.1960-02-09.elections-1960
+      when: Feb. 9
+      date: '1960-02-09'
+      thread: elections-1960
+      place: washington
+      c: Johnson joins the Western Democratic Senators' caucus.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-06-30.elections-1960
+      when: June 30
+      date: '1960-06-30'
+      thread: elections-1960
+      c: 'Samuel H. Beer, national chairman of Americans for Democratic Action: nominating Johnson would "make a mockery of the Democratic party''s professions of liberalism."'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070. Names: Beer, Johnson.'
+      tags:
+      - name:samuel-h-beer
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-07-10.elections-1960-los-angeles-11
+      when: July 10
+      date: '1960-07-10'
+      thread: elections-1960-los-angeles
+      c: At nightfall, the eve of the convention, the Associated Press estimates Kennedy's delegates at 620½, Johnson's at 273; 761 needed.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070. Names: Johnson, Kennedy.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-06-14.elections-1960-4
+      when: June 14
+      date: '1960-06-14'
+      thread: elections-1960
+      c: 'Texas Democratic state convention: the Johnson and Rayburn forces defeat, 2,252 to 40, a stringent party loyalty oath sought by the liberal loyalists led by Mrs. R. D. (Frankie) Randolph.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071. Names: Johnson, Randolph, Rayburn. Check: the place.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:frankie-randolph
+      - name:rayburn-sam
+- add:
+    entry:
+      id: cal.1960-05-07.elections-1960-4
+      when: May 7
+      date: '1960-05-07'
+      thread: elections-1960
+      c: Johnson renominated for the Senate without opposition in the Texas Democratic primary.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-05-27.elections-1960-2
+      when: May 27
+      date: '1960-05-27'
+      thread: elections-1960
+      c: 'Johnson, after the Paris summit''s collapse: differences over the Communist threat must be worked out without dividing the nation; "we are all united against Communism"; most Democrats, he believes, do not want a party of division.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2072. Names: Johnson.'
+      tags:
+      - ok:fields-place
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-05-31.elections-1960
+      when: May 31
+      date: '1960-05-31'
+      thread: elections-1960
+      c: 'Full-page advertisement in 18 newspapers, "Who Shall Lead Us?", signed by 181 of Johnson''s followers; his pamphlets: "A Leader to Lead the Nation"; showpieces of the 1960 campaign, the red, white and blue "Ladies for Lyndon."'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2072. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-06-02.elections-1960-3
+      when: June 2
+      date: '1960-06-02'
+      thread: elections-1960
+      c: Rayburn is confident that delegates familiar with Johnson's "outstanding qualities of leadership" will "support him for the nomination."
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2072. Names: Johnson, Rayburn.'
+      tags:
+      - name:rayburn-sam
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-04-23.elections-1960-2
+      when: Apr. 23
+      date: '1960-04-23'
+      thread: elections-1960
+      c: 'Johnson outlines the "major challenges of the ''60s": water for arid lands; space and weather control; communications; the elderly; disease; children''s learning; the underdeveloped nations; free enterprise in a collectivizing world; the great cities; communication among peoples; international peace.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2074–2075. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-01-06.labor-2
+      when: Jan. 6
+      date: '1960-01-06'
+      thread: labor
+      c: 'A letter of Johnson''s on the 1959 labor law, published: for strong regulation against improper labor practices; the Kennedy–Ervin bill the fairest and most effective that could pass; the House bill stronger in some respects.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2074, 2075. Names: Johnson, Kennedy, Ervin. Check: the day of the letter; Kennedy and Ervin name the bill.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-03-23.labor
+      when: Mar. 23
+      date: '1960-03-23'
+      thread: labor
+      c: 'AFL-CIO Committee on Political Education scorecard: Johnson voted "right" on labor issues 45.9 percent of the time over 12 years.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2074. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-07-15.civil-rights-organizations
+      when: July 15
+      date: '1960-07-15'
+      thread: civil-rights-organizations
+      c: 'Johnson, with Kennedy, to Democratic Negro leaders: he has done his "dead level best" for civil rights; the first Democratic administration will make more progress in four years than in the last 100; supports the whole platform, its civil rights plank included.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2075. Names: Johnson, Kennedy.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-07-31.elections-1960
+      when: July 31
+      date: '1960-07-31'
+      thread: elections-1960
+      place: hyannis-port
+      c: 'Hyannis Port. Kennedy and Johnson to the press: their "full energies" in the August session to medical care for the aged through Social Security, school aid, the minimum wage, common-site picketing and housing; perhaps a farm bill. None passes in the session.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076. Names: Johnson, Kennedy.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-09-14.cuba-3
+      when: Sept. 14
+      date: '1960-09-14'
+      thread: cuba
+      place: albuquerque
+      c: 'Johnson: "Communism has a foothold only 90 miles from the shores of the United States"; the bearded dictator has thumbed his nose; Khrushchev moved nearly as close to the mainland as Hitler ever got to England.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076. Names: Johnson, Khrushchev.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1960-10-14.cuba-3
+      when: Oct. 14
+      date: '1960-10-14'
+      thread: cuba
+      place: new-orleans
+      c: 'Johnson on Cuba: "We cannot for a moment contemplate reckless military adventures"; suggests moral, financial, technical and diplomatic aid to Latin friends struggling against injustice.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-12-20.transition-and-staff-4
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: transition-and-staff
+      c: 'Kennedy, at a joint news conference with Johnson: asks Johnson to take the chairmanships of the Space Council and the government contract compliance committee.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076. Names: Johnson, Kennedy. Check: the place.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1961.states-and-cities-2
+      when: '1961'
+      date: '1961'
+      thread: states-and-cities
+      c: Governor Price Daniel appoints William A. Blakley, a strong conservative Democrat, to Johnson's Senate seat as interim Senator; Johnson has declined his re-election.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071. Names: Blakley, Daniel, Johnson. Check: the day.'
+      tags:
+      - name:blakley-william-a
+      - name:daniel-price
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-04-03.africa-2
+      when: Apr. 3–6
+      date: '1961-04-03'
+      thread: africa
+      c: Johnson visits Senegal.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-05-24.britain
+      when: May 24
+      date: '1961-05-24'
+      thread: britain
+      place: bermuda
+      c: Johnson in Bermuda.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-09-29.europe-and-the-alliance
+      when: Sept. 29
+      date: '1961-09-29'
+      thread: europe-and-the-alliance
+      c: Johnson in Sweden.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-09-30.france-2
+      when: Sept. 30–Oct. 1
+      date: '1961-09-30'
+      thread: france
+      c: Johnson in France.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1962-08-06.jamaica
+      when: Aug. 6
+      date: '1962-08-06'
+      thread: jamaica
+      place: jamaica
+      c: Johnson in Jamaica.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-02-27.latin-america-dominican-republic
+      when: Feb. 27
+      date: '1963-02-27'
+      thread: latin-america-dominican-republic
+      c: Johnson in the Dominican Republic.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-09-03.europe-and-the-alliance-2
+      when: Sept. 3–10
+      date: '1963-09-03'
+      thread: europe-and-the-alliance
+      c: Johnson in Sweden, Sept. 3–6, and Finland, Sept. 6–10.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-09-10.europe-and-the-alliance
+      when: Sept. 10–17
+      date: '1963-09-10'
+      thread: europe-and-the-alliance
+      c: Johnson in Norway, Sept. 10–13; Denmark, Sept. 13–16; Iceland, Sept. 16–17.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-04.europe-and-the-alliance
+      when: Nov. 4–9
+      date: '1963-11-04'
+      thread: europe-and-the-alliance
+      place:
+      - luxembourg
+      - netherlands
+      - belgium
+      c: Johnson in Luxembourg, Nov. 4–5; the Netherlands, Nov. 5–7; Belgium, Nov. 7–9.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-05-25.civil-rights-the-executive
+      when: May 25
+      date: '1961-05-25'
+      thread: civil-rights-the-executive
+      c: 'Lockheed''s president Courtland Gross and Johnson sign Lockheed''s plan for equal employment, Kennedy calling it a "milestone": nine divisions, about 60,000 workers; Negro candidates sought out, job layoffs nondiscriminatory, facilities desegregated. It follows Air Force and committee inquiry into NAACP complaints at Marietta, Ga.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Gross, Johnson, Kennedy.'
+      tags:
+      - ok:fields-place
+      - name:courtland-gross
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1961-06-06.foreign-aid-3
+      when: June 6
+      date: '1961-06-06'
+      thread: foreign-aid
+      c: 'Johnson to the Advertising Council: the United States has failed to communicate its objectives to the world; the foreign aid program is necessary to security and to freedom in the underdeveloped world.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-07-29.transportation
+      when: July 29
+      date: '1961-07-29'
+      thread: transportation
+      place: washington
+      c: Senate rejects Symington's amendment to H.R. 7445, deleting $12 million for a supersonic civil airliner that Kennedy wants, 35–35 (Democrats 19–26, Republicans 16–9); Johnson, present, does not vote.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Johnson, Kennedy, Symington. Check: the date.'
+      tags:
+      - name:symington-stuart-s
+      - name:kennedy-john-f
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-08-21.berlin-and-vienna-7
+      when: Aug. 21
+      date: '1961-08-21'
+      thread: berlin-and-vienna
+      place: washington
+      c: 'At the White House after Johnson''s return. Kennedy thanks Johnson, Clay and Bohlen: difficult weeks and months ahead, but "maintain it we will." Johnson: they discussed the President''s views with Adenauer in Bonn and delivered his reply to Brandt in Berlin; America has great responsibilities to West Berlin.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Adenauer, Bohlen, Brandt, Clay, Johnson, Kennedy.'
+      tags:
+      - name:kennedy-john-f
+      - name:johnson-lyndon-b
+      - name:adenauer-konrad
+      - name:brandt-willy
+      - name:bohlen-charles-e
+      - name:clay-lucius-d
+- add:
+    entry:
+      id: cal.1961-09-11.jobs-and-wages-farm-workers
+      when: Sept. 11
+      date: '1961-09-11'
+      thread: jobs-and-wages-farm-workers
+      place: washington
+      c: 'Senate adopts, 42–40 (Democrats 34–20, Republicans 8–20), Eugene McCarthy''s Mexican farm labor amendment, backed by the administration: braceros harder to get without first offering domestic workers a relatively high wage. Johnson, by press reports, worked to defeat it.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078, 2079. Names: Johnson, McCarthy.'
+      tags:
+      - name:mccarthy-eugene-j
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1961-11-29.defense-2
+      when: Nov. 29
+      date: '1961-11-29'
+      thread: defense
+      c: 'Johnson, on Goldwater and others'' demand for "total victory" in the cold war: no administration has been committed to defeat; if they mean war on the Soviet Union, let them state their case frankly.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079. Names: Goldwater, Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:goldwater-barry-m
+- add:
+    entry:
+      id: cal.1961-11-07.farm
+      when: Nov. 7
+      date: '1961-11-07'
+      thread: farm
+      c: Billie Sol Estes, Texas promoter, convicted of swindling a Pecos farmer on a mortgage on a fertilizer storage tank that did not exist.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Estes. Check: CQ prints Nov. 7, 1961, before the arrest of March 1962.'
+      tags:
+      - name:billie-sol-estes
+- add:
+    entry:
+      id: cal.1962-01-15.civil-rights-the-executive
+      when: Jan. 15
+      date: '1962-01-15'
+      thread: civil-rights-the-executive
+      c: Johnson and Labor Secretary Goldberg pledge to NAACP officials a study of the U.S. Employment Service against discrimination toward Negro job-seekers.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079. Names: Goldberg, Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:goldberg-arthur-j
+- add:
+    entry:
+      id: cal.1962-01-30.civil-rights-bill
+      when: Jan. 30
+      date: '1962-01-30'
+      thread: civil-rights-bill
+      place: washington
+      c: Johnson, presiding, rules that S. 2750, against arbitrary literacy tests in federal elections, goes to Judiciary, as amending the 1957 act; Northern Republicans appeal and the Senate upholds him 61–25. Judiciary does not report it.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1962-06-08.farm
+      when: June 8
+      date: '1962-06-08'
+      thread: farm
+      c: The Republican Congressional Committee charges that a subcommittee's minority counsel was fired when he found Estes had "chummy contacts" with Johnson; never substantiated; Republican efforts to implicate Johnson fail.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Estes, Johnson.'
+      tags:
+      - name:billie-sol-estes
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1962-03-29.farm
+      when: Mar. 29
+      date: '1962-03-29'
+      thread: farm
+      c: The F.B.I. arrests Billie Sol Estes, Texas financier and promoter, center of dealings in grain storage and cotton allotments; Johnson's name often mentioned as the case unfolds.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079, 2078. Names: Estes, Johnson.'
+      tags:
+      - name:billie-sol-estes
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1962-10-01.civil-rights-the-executive
+      when: Oct. 1
+      date: '1962-10-01'
+      thread: civil-rights-the-executive
+      c: 'Johnson, the day Meredith enrolls at the University of Mississippi: the real issue is in Kennedy''s speech of the night before, asking the people to "comply with the decision without violence."'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079. Names: Johnson, Kennedy, Meredith.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+      - name:meredith-james-h
+- add:
+    entry:
+      id: cal.1962-10-03.latin-america
+      when: Oct. 3
+      date: '1962-10-03'
+      thread: latin-america
+      c: 'Announced: Johnson and 10 others, with four congressional advisers, the U.S. delegates to the International Conference on Human Resources at San Juan, Oct. 10–12.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079. Names: Johnson.'
+      tags:
+      - ok:fields-place
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-02-07.rules-2
+      when: Feb. 7
+      date: '1963-02-07'
+      thread: rules
+      c: 'Joseph Rauh of Americans for Democratic Action: Johnson''s first loyalty is to "Southern racists," for declining to rule on cloture. Mansfield criticizes the statement; Javits, a leader of the civil rights Senators, praises Johnson''s record while disagreeing with the ruling.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079. Names: Javits, Johnson, Mansfield, Rauh.'
+      tags:
+      - name:rauh-joseph-l-jr
+      - name:johnson-lyndon-b
+      - name:mansfield-mike
+      - name:javits-jacob-k
+- add:
+    entry:
+      id: cal.1963-11-29.rules
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: rules
+      c: 'Clarence Mitchell, the NAACP''s Washington spokesman: the Southern filibuster against the rules change, in which Johnson''s ruling was involved, could not have succeeded without tolerance and cooperation by the Senate leadership and the Vice President.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079, 2080. Names: Johnson, Mitchell. Check: the day of the remark.'
+      tags:
+      - ok:fields-place
+      - name:mitchell-clarence-jr
+      - name:johnson-lyndon-b
+- cite:
+    id: cal.1960-07-12.elections-1960-2
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the debate)'
+- cite:
+    id: cal.1960-07-13.elections-1960-los-angeles-2
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the nomination)'
+- cite:
+    id: cal.1960-07-13.elections-1960-los-angeles-23
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the nomination)'
+- cite:
+    id: cal.1960-07-13.elections-1960-los-angeles-24
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the nomination)'
+- cite:
+    id: cal.1960-07-13.elections-1960-los-angeles-25
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the nomination)'
+- cite:
+    id: cal.1960-07-13.elections-1960
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the vote, 806 to 409)'
+- cite:
+    id: cal.1960-07-14.elections-1960-los-angeles-74
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the vice-presidential nomination)'
+- cite:
+    id: cal.1960-07-14.elections-1960-los-angeles-26
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070 (the vice-presidential nomination)'
+- add-words:
+    id: cal.1960-07-14.elections-1960
+    after: end
+    words: Kennedy announces the choice late on July 14, after a day with party leaders; Johnson's leadership has earned the endorsement of all 50 states, and the ticket needs men of strength. Most observers are surprised Johnson accepts; Southern leaders welcome it; many Northern liberals are reported dissatisfied.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2070'
+- check:
+    id: cal.1960-11-08.elections-1960
+    text: 'Check: CQ Weekly Report, Nov. 29, 1963, 2071, 2076, gives Kennedy 34,221,349, a margin of 112,803.'
+- add-words:
+    id: cal.1961-05-27.states-and-cities
+    after: end
+    words: 448,217 to 437,874. Texas's liberal Democrats, allied with labor and minority voting groups, did little for Blakley, many hoping conservatives would leave the party to them.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071'
+- add-words:
+    id: cal.1962-06-02.governors-tx
+    after: end
+    words: The liberals came close to general control of the party; Connally, a moderate-conservative and Johnson's close ally and former aide, resigned as Navy Secretary to run.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071, 2079'
+- names:
+    id: cal.1962-06-02.governors-tx
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- cite:
+    id: cal.1962-05-05.elections-1962
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071 (the liberals'' near capture of the party)'
+- cite:
+    id: cal.1960-01.congress
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2073 (the test votes of Jan. 12)'
+- cite:
+    id: cal.1960-11-04.elections-1960
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076–2077'
+- cite:
+    id: cal.1961-01-31.rules
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077'
+- add-words:
+    id: cal.1961-01-31.rules
+    after: end
+    words: Johnson, by report, extremely active in pressing House Democrats who might oppose the enlargement.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077'
+- names:
+    id: cal.1961-01-31.rules
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1961-01-03.congress
+    after: end
+    words: The liberals' motion to postpone is first rejected, 18–45; the revolt precludes any large overt role for Johnson in the conference.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2076'
+- add-words:
+    id: cal.1961-03-06.civil-rights-the-executive
+    after: end
+    words: 'Johnson: "not a persecuting committee or a prosecuting committee"; most cases to be settled by persuasion and appeals to good will.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077'
+- names:
+    id: cal.1961-03-06.civil-rights-the-executive
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1961-04-25.space
+    after: end
+    words: 'Kennedy, signing: the Vice President brings 30 years'' experience; with Johnson, the space effort is to provide the leadership, resources and determination to prevail on the frontier.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077–2078'
+- names:
+    id: cal.1961-04-25.space
+    add:
+    - Kennedy
+    - Johnson
+    tags:
+    - name:kennedy-john-f
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1961-05-09.vietnam
+    after: end
+    words: Johnson carries Kennedy's letters to Asian leaders; in Saigon, May 12, takes up infiltration from the North with Diệm, reportedly offering $40 million more a year in military aid to raise the army from 150,000 to 170,000.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077'
+- names:
+    id: cal.1961-05-09.vietnam
+    add:
+    - Kennedy
+    - Diệm
+    tags:
+    - name:kennedy-john-f
+    - name:ngo-dinh-diem
+- add-words:
+    id: cal.1961-05-14.vietnam-johnson-asia
+    after: end
+    words: In Manila a communiqué with Garcia on the seriousness of Southeast Asia; in Taipei assurances to Chiang Kai-shek; in Bangkok talks with Sarit on Laos; in New Delhi with Nehru on India's development plans.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077'
+- names:
+    id: cal.1961-05-14.vietnam-johnson-asia
+    add:
+    - Garcia
+    - Chiang
+    - Sarit
+    - Nehru
+    tags:
+    - name:garcia-carlos-p
+    - name:chiang-kai-shek
+    - name:sarit-thanarat
+    - name:nehru-jawaharlal
+- add-words:
+    id: cal.1961-08-10.amendments
+    after: end
+    words: White House Press Secretary Salinger releases the details.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- names:
+    id: cal.1961-08-10.amendments
+    add:
+    - Salinger
+    tags:
+    - name:salinger-pierre
+- cite:
+    id: cal.1961-08-19.berlin-and-vienna
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- cite:
+    id: cal.1961-08-19.berlin-and-vienna-2
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- cite:
+    id: cal.1961-08-19.berlin-and-vienna-3
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- add-words:
+    id: cal.1961-11-04.specials
+    after: end
+    words: Vice President Johnson campaigns actively for González.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079'
+- names:
+    id: cal.1961-11-04.specials
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- cite:
+    id: cal.1962-08-23.middle-east
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- cite:
+    id: cal.1962-08-27.middle-east-johnson-trip
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- cite:
+    id: cal.1962-08-30.middle-east-johnson-trip
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- cite:
+    id: cal.1961-05-09.vietnam
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- cite:
+    id: cal.1961-05-14.vietnam-johnson-asia
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- cite:
+    id: cal.1961-08-19.berlin-and-vienna
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- cite:
+    id: cal.1963-09-13.baker
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077 (the travel table)'
+- add-words:
+    id: cal.1962-03-27.voting-rights
+    after: end
+    words: Johnson, presiding, holds that where a constitutional question arises in Senate procedure the Senate, not the chair, decides it.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079'
+- names:
+    id: cal.1962-03-27.voting-rights
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1962-10-20.missile-crisis-13
+    after: end
+    words: By Oct. 23 Johnson and Kennedy have cancelled all political campaigning while the demand for the missiles' withdrawal stands; Johnson took part in the decisions leading to the blockade.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079'
+- names:
+    id: cal.1962-10-20.missile-crisis-13
+    add:
+    - Kennedy
+    tags:
+    - name:kennedy-john-f
+- cite:
+    id: cal.1963-01-28.rules
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079'
+- cite:
+    id: cal.1963-01-31.rules
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2079'
+- cite:
+    id: cal.1963-10-31.elections-1964
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078 (the denial that Johnson would be dropped)'
+- cite:
+    id: cal.1963-10-07.baker
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- add-words:
+    id: cal.1963-10-07.baker
+    after: end
+    words: Baker, chosen at Johnson's becoming Majority Leader in 1955 and then 28, known as Johnson's "protege", was in Johnson's entourage in the 1960 campaign.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- names:
+    id: cal.1963-10-07.baker
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- cite:
+    id: cal.1963-10-14.defense
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078'
+- add:
+    entry:
+      id: cal.1963-06-07.civil-rights-the-executive
+      when: June 7
+      date: '1963-06-07'
+      thread: civil-rights-the-executive
+      c: 'Roscoe Drummond''s column reviews Johnson''s late-May speeches on race: "We are well past the stage where half a loaf will do"; unsettled issues will "sooner or later" be settled by force and violence; law cannot bring reasonable people together but can restrain the unreasonable and open doors of equal opportunity; the people must find the ultimate solutions, no excuse for sitting idly by; to ask the Negro''s patience asks more of what he has given enough.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Drummond, Johnson. Check: the column''s own title and paper.'
+      tags:
+      - name:drummond-roscoe
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-07-23.defense
+      when: July 23
+      date: '1963-07-23'
+      thread: defense
+      also:
+      - space
+      part_of: cal.1963-07-23.civil-rights-bill
+      place: miami-beach
+      c: 'Johnson to the Governors'' Conference: no one can responsibly imply the millennium in East-West relations is at hand, or shut the opening door; the U.S. is far ahead in practical uses of space, the Soviets lead in heavy launches; since 1961, alert-force warheads up 100 percent, fleet construction and conversion 100, counter-guerrilla forces 200, airlift 60, combat-ready divisions 45, tactical air squadrons perhaps 30; economic advances.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+      - a:place:miami-beach
+- add:
+    entry:
+      id: cal.1963-09-23.space
+      when: Sept. 23
+      date: '1963-09-23'
+      thread: space
+      place: washington
+      c: Kennedy, by letter to Representative Albert Thomas (D Texas), credits Johnson with leadership in developing, "as long ago as 1958," the policy of a proposed joint U.S.–Soviet moon shot.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Kennedy, Albert Thomas, Johnson. Check: the place.'
+      tags:
+      - name:kennedy-john-f
+      - name:thomas-albert
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-09-29.voting-rights
+      when: Sept. 29
+      date: '1963-09-29'
+      thread: voting-rights
+      also:
+      - state-constitutions
+      place: beaumont
+      c: 'Johnson at Beaumont, Texas, urges repeal of "this shame of Texas, this poll tax": a man "shouldn''t have to pay to cast his ballot for the man who can order him to die." He backs the proposal to repeal it.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+      - state:tx
+- add:
+    entry:
+      id: cal.1963-10-05.conservative-movement
+      when: Oct. 5
+      date: '1963-10-05'
+      thread: conservative-movement
+      place: indianapolis
+      time_range:
+      - 1963-10-06T00:00Z
+      - 1963-10-06T04:00Z
+      time_band: evening
+      time_zone: America/Indiana/Indianapolis
+      range_basis: kind
+      c: 'Johnson at a dinner in Indianapolis: a new radicalism, unlike the left of the 1930s, "does not dress in shabby clothes or wear short beards": men who would abandon the income tax, undermine the federal courts, take away the working man''s rights, sweep away agriculture''s foundations, quit the United Nations and the alliances; voters have repeatedly refused their leadership.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-05-02.foreign-aid-5
+      when: May 2
+      date: '1960-05-02'
+      thread: foreign-aid
+      place: washington
+      c: The Senate passes H.R. 11510, the mutual security authorization, as amended, [60–25](https://voteview.com/rollcall/RS0860307) (D 37–18, R 23–7); Johnson for.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-03-24.voting-rights-3
+      when: Mar. 24
+      date: '1960-03-24'
+      thread: voting-rights
+      place: washington
+      c: The Senate tables, on Morse's motion, the Javits–Clark amendment for court-appointed referees or Presidentially appointed enrollment officers to register voters after a court finds a pattern or practice of discrimination, [51–43](https://voteview.com/rollcall/RS0860259) (D 27–35, R 24–8); Johnson for.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2082. Names: Morse, Javits, Clark, Johnson.'
+      tags:
+      - name:morse-wayne
+      - name:javits-jacob-k
+      - name:clark-joseph-s
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-06-09.farm
+      when: June 9
+      date: '1960-06-09'
+      thread: farm
+      place: washington
+      c: 'The Senate adopts Ellender''s amendment to S. 2759: price supports at 75 percent of parity, not 80, for crop years 1961–63, acreage cut 20 percent, payments in kind for half; [48–34](https://voteview.com/rollcall/RS0860336) (D 24–28, R 24–6). Johnson paired against.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2081. Names: Ellender, Johnson.'
+      tags:
+      - name:ellender-allen-j
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-06-16.cities-and-housing
+      when: June 16
+      date: '1960-06-16'
+      thread: cities-and-housing
+      place: washington
+      c: The Senate refuses Clark's amendment to the housing bill, S. 3670, for 37,000 more public housing units, [38–42](https://voteview.com/rollcall/RS0860340) (D 31–19, R 7–23); Johnson for.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2082. Names: Clark, Johnson.'
+      tags:
+      - name:clark-joseph-s
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-08-17.jobs-and-wages-2
+      when: Aug. 17
+      date: '1960-08-17'
+      thread: jobs-and-wages
+      place: washington
+      c: On the minimum wage bill, S. 3758, the Senate refuses Dirksen's amendment, Eisenhower's "moderate" proposals for Kennedy's version, [39–54](https://voteview.com/rollcall/RS0860397) (D 16–44, R 23–10), and Holland's, covering only 280,000 new workers, not the bill's 5 million, [39–56](https://voteview.com/rollcall/RS0860394) (D 19–44, R 20–12); Johnson against both.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2081. Names: Dirksen, Holland, Eisenhower, Kennedy, Johnson.'
+      tags:
+      - name:dirksen-everett
+      - name:holland-spessard-l
+      - name:johnson-lyndon-b
+      - name:eisenhower-dwight-d
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1960-08-29.court-4
+      when: Aug. 29
+      date: '1960-08-29'
+      thread: court
+      place: washington
+      c: The Senate adopts S. Res. 334, its sense that the President should not make recess appointments to the Supreme Court save to prevent or end a breakdown in the Court's business, [48–37](https://voteview.com/rollcall/RS0860416) (D 48–4, R 0–33); Johnson for.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960-09-01.latin-america-dominican-republic-7
+      when: Sept. 1
+      date: '1960-09-01'
+      thread: latin-america-dominican-republic
+      place: washington
+      c: The Senate adopts Dirksen's substitute to H.R. 13062, letting the President cut the Dominican sugar quota to punish Trujillo regardless of whether the Organization of American States votes sanctions, [62–17](https://voteview.com/rollcall/RS0860421) (D 35–17, R 27–0); Johnson for.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083. Names: Dirksen, Trujillo, Johnson.'
+      tags:
+      - name:dirksen-everett
+      - name:johnson-lyndon-b
+      - name:trujillo-rafael
+- add:
+    entry:
+      id: cal.1960.congress-10
+      when: '1960'
+      date: '1960'
+      thread: congress
+      c: 'CQ''s 1960 scores for Senator Johnson: voting participation 95 percent, on the record 98; Presidential support 55, opposition 40; party unity 78, opposition 16; conservative coalition support 46, opposition 48.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2084. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add-words:
+    id: cal.1963-05-30.civil-rights-the-executive
+    after: end
+    words: Negroes and whites must work together "to lead the way through this moment of challenge and decision"; "We do not answer him, we do not answer those who lie beneath this soil, when we reply to the Negro by asking, 'Patience.'"
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080'
+- add-words:
+    id: cal.1963-07-23.civil-rights-bill
+    after: end
+    words: It is wrong, he says, that Americans who bear arms and vote find no bed or meals along the highways, or cannot work, wash, eat, win promotion and send children to school beside those they fight beside; no valid right is weakened by correcting these wrongs, and human and property rights are both strengthened.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080'
+- add-words:
+    id: cal.1963-11-09.state-constitutions-tx
+    after: end
+    words: The refusal is considered detrimental to the Democratic presidential candidate's chances, then expected to be Kennedy, of carrying Texas in 1964.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080'
+- names:
+    id: cal.1963-11-09.state-constitutions-tx
+    add:
+    - Kennedy
+    tags:
+    - name:kennedy-john-f
+- cite:
+    id: cal.1963-10-31.elections-1964
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080 (the denial that Johnson would be dropped)'
+- cite:
+    id: cal.1963-11-22.assassination
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080–2081 (the shooting, at 1:30 p.m. EST, and the death at 2 p.m.)'
+- cite:
+    id: cal.1963-11-22.succession
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2081 (the oath, at 2:39 p.m. EST, and the statement)'
+- add-words:
+    id: cal.1960-05-24.jobs-and-wages
+    after: end
+    words: The $251 million depressed-areas bill; D 40–14, R 5–25 on the override; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2082'
+- names:
+    id: cal.1960-05-24.jobs-and-wages
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-02-04.school-aid
+    after: end
+    words: On passage, D 42–12, R 9–22; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2082'
+- names:
+    id: cal.1960-02-04.school-aid
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-03-08.voting-rights
+    after: end
+    words: Cloture, D 30–33, R 12–20, Johnson against; tabling Case's amendment, D 34–28, R 21–10, Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2082'
+- names:
+    id: cal.1960-03-08.voting-rights
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-08-18.jobs-and-wages
+    after: end
+    words: Morse's motion to table Monroney's amendment, cutting the enlargement of coverage, carries [50–48](https://voteview.com/rollcall/RS0860399) (D 42–23, R 8–25); Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2081'
+- names:
+    id: cal.1960-08-18.jobs-and-wages
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- names:
+    id: cal.1960-08-18.jobs-and-wages
+    add:
+    - Morse
+    - Monroney
+    tags:
+    - name:morse-wayne
+    - name:monroney-almer-s
+- add-words:
+    id: cal.1960-08-23.medicare
+    after: end
+    words: On Anderson's amendment, D 43–19, R 1–32; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2081'
+- names:
+    id: cal.1960-08-23.medicare
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-06-20.economy-debt-limit
+    after: end
+    words: Proxmire's 20 percent withholding tax on interest and dividends refused, [24–62](https://voteview.com/rollcall/RS0860359) (D 22–31, R 2–31). Telephone repeal, D 22–32, R 8–22; transportation, D 24–30, R 5–25; dividend credit, D 39–12, R 3–29. Johnson for the telephone and dividend repeals, against the others.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2084'
+- names:
+    id: cal.1960-06-20.economy-debt-limit
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- names:
+    id: cal.1960-06-20.economy-debt-limit
+    add:
+    - Proxmire
+    tags:
+    - name:proxmire-william
+- add-words:
+    id: cal.1960-06-30.jobs-and-wages-2
+    after: end
+    words: The 7½ percent raise for 1.6 million employees; in the Senate, D 55–9, R 19–15; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2084'
+- names:
+    id: cal.1960-06-30.jobs-and-wages-2
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-07-03.cuba-2
+    after: end
+    words: On the Senate's conference report, D 26–11, R 6–13; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083'
+- names:
+    id: cal.1960-07-03.cuba-2
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-08-10.testing
+    after: end
+    words: On the treaty, D 38–17, R 28–4; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083'
+- names:
+    id: cal.1960-08-10.testing
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-08-19.latin-america
+    after: end
+    words: On S. 3861, D 32–18, R 22–1; Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083'
+- names:
+    id: cal.1960-08-19.latin-america
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add-words:
+    id: cal.1960-08-29.foreign-aid
+    after: end
+    words: Committee amendments restoring $190 million cut from the Mutual Security Program carry, [56–31](https://voteview.com/rollcall/RS0860413) (D 31–23, R 25–8); Johnson for.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2083'
+- names:
+    id: cal.1960-08-29.foreign-aid
+    add:
+    - Johnson
+    tags:
+    - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-03-26.transition-and-staff
+      when: Mar. 26
+      date: '1963-03-26'
+      thread: transition-and-staff
+      c: 'Johnson, on ABC News to Lawrence, Morgan and Rolfson: defeated at Los Angeles, he took Kennedy''s ticket offer after consulting friends; the Vice Presidency no come-down "from anything except the Presidency"; gratifying, the work set by the President: the Senate, the Space Council, the Security Council, the Peace Corps Advisory Committee, Cabinet by invitation; he would be dissatisfied only presiding; he is consulted and prepared to succeed.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2086. Names: Johnson, Lawrence, Morgan, Rolfson, Kennedy.'
+      tags:
+      - ok:fields-place
+      - name:johnson-lyndon-b
+      - name:william-h-lawrence
+      - name:edward-p-morgan
+      - name:john-rolfson
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-03-26.transition-and-staff-2
+      when: Mar. 26
+      date: '1963-03-26'
+      thread: transition-and-staff
+      also:
+      - cuba-bay-of-pigs
+      - missile-crisis
+      part_of: cal.1963-03-26.transition-and-staff
+      c: 'Johnson, on ABC: he was a party to the decisions on the invasion of Cuba and on the missile crisis, attending all but one of some 35 Security Council and Executive Committee meetings, his recommendations asked and considered; the President made the decisions and took the responsibility.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2086. Names: Johnson, Kennedy.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-03-26.transition-and-staff-3
+      when: Mar. 26
+      date: '1963-03-26'
+      thread: transition-and-staff
+      also:
+      - space
+      part_of: cal.1963-03-26.transition-and-staff
+      c: 'Johnson, on ABC, of his weightiest acts: proposing in 1941 the Hull letter Rayburn read, the draft extended by one vote; the 1957 and 1960 civil rights acts, the first in 83 years, 37 days and nights in 1960; after Sputnik urging an accelerated space program on the Democratic caucus, and drafting the Space Act with McCormack; Eisenhower made constructive suggestions, approved it and did not obstruct.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2087. Names: Johnson, Hull, Rayburn, McCormack, Eisenhower.'
+      tags:
+      - ok:fields-place
+      - name:johnson-lyndon-b
+      - name:cordell-hull
+      - name:rayburn-sam
+      - name:mccormack-john-w
+      - name:eisenhower-dwight-d
+- add:
+    entry:
+      id: cal.1963-03-26.civil-rights-the-executive
+      when: Mar. 26
+      date: '1963-03-26'
+      thread: civil-rights-the-executive
+      part_of: cal.1963-03-26.transition-and-staff
+      c: 'Johnson, on ABC: Kennedy asked him at Palm Beach to study equal employment; Katzenbach and Fortas among the order''s drafters; it covers 293,000 contracts and some 20 million workers; none cancelled, firms negotiated with; some 500 more cases in 18 months than in the six years before, 73 percent for the complainant; plans for progress with about 103 firms; Negro stewardesses won; the chief problem Negro education and training, Wiesner putting it to university presidents.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2087. Names: Johnson, Kennedy, Katzenbach, Fortas, Wiesner.'
+      tags:
+      - ok:fields-place
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+      - name:katzenbach-nicholas
+      - name:fortas-abe
+      - name:wiesner-jerome-b
+- add:
+    entry:
+      id: cal.1963-03-26.space
+      when: Mar. 26
+      date: '1963-03-26'
+      thread: space
+      part_of: cal.1963-03-26.transition-and-staff
+      c: 'Johnson, on ABC: his Space Council urged the big booster in January 1961, as his committee had in 1958 to an unwilling administration, and in spring 1961 the accelerated moon program; McNamara and Webb agreed to avoid duplication, the council advising; a man on the moon in the 1960s, who first not sure; a few hundred million dollars more would save only days or weeks.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2087–2088. Names: Johnson, McNamara, Webb.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:mcnamara-robert-s
+      - name:webb-james-e
+- add:
+    entry:
+      id: cal.1963-11-23.assassination-7
+      when: Nov. 23
+      date: '1963-11-23'
+      thread: assassination
+      place: washington
+      c: Johnson proclaims Monday, Nov. 25, the day of Kennedy's funeral, a national day of mourning, recommends the people gather in their places of worship, and invites the world's peoples to join.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2090. Names: Johnson, Kennedy.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-21.space
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: space
+      also:
+      - health
+      part_of: cal.1963-11-21.assassination
+      place: san-antonio
+      c: 'Kennedy, dedicating the Aerospace Medical Health Center at Brooks Air Force Base: space medicine promises longer life, monitors for heart patients, safeguards against radiation; the U.S. should be second to none; a Saturn C-1 in December will be the largest booster, with the largest payload; "This nation has tossed its cap over the wall of space."'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2091. Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-22.defense-2
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: defense
+      also:
+      - vietnam
+      part_of: cal.1963-11-22.assassination-15
+      place: fort-worth
+      c: 'Kennedy to the Fort Worth Chamber of Commerce: in three years defense budget up over 20 percent, Polaris submarines 24 to 41, Minuteman purchases over 75 percent, alert bombers, missiles and weapons doubled, tactical nuclear forces in Europe over 60 percent; five divisions, five fighter wings added; airlift up 75, counter-insurgency 600; without the U.S., South Vietnam, SEATO and CENTO would collapse overnight.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2092–2093. Names: Kennedy.'
+      tags:
+      - ok:fields-time
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-22.defense-3
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: defense
+      part_of: cal.1963-11-22.foreign-aid
+      c: 'Prepared for the Trade Mart, not delivered: voices preach that words suffice without weapons; strength, not words, held Laos, the Congo, Berlin and Cuba; Polaris submarines due next fiscal year up 50 percent, strategic alert warheads 100, bombers on 15-minute alert 50, tactical nuclear forces in Europe 60; ready divisions 45, tactical squadrons 30, special forces nearly 600; Operation Big Lift.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2093–2094. Names: Kennedy. Check: that the address was not delivered; the date is the day it was to be given.'
+      tags:
+      - ok:fields-place
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-22.economy
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: economy
+      part_of: cal.1963-11-22.foreign-aid
+      c: 'Prepared for the Trade Mart, not delivered: Voice of America shortwave power doubled; over 130 vehicles in orbit; America respected abroad only if it practices equal rights and social justice; output soon past $600 billion, 70 million at work, factory earnings above $100 a week, corporate profits up 43 percent to $27.4 billion; an $11 billion tax cut proposed; "watchmen on the walls of world freedom". At Dallas''s Graduate Research Center, leadership and learning are indispensable; defeat through deficit is nonsense.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2093–2095. Names: Kennedy. Check: that the address was not delivered; the date is the day it was to be given.'
+      tags:
+      - ok:fields-place
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-22.democratic-party-7
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: democratic-party
+      also:
+      - elections-1964
+      place: austin
+      c: 'Prepared for the Texas Democratic State Committee at Austin, not delivered: Texas and the party an "indestructible alliance" to sweep state and nation next year; Johnson "my strong right arm"; the 1960 pledges kept: confidence restored abroad, Congo intervention and Cuban missiles resisted, the test ban treaty.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2095. Names: Kennedy, Johnson, Yarborough, Connally, Rayburn.'
+      tags:
+      - name:kennedy-john-f
+      - name:johnson-lyndon-b
+      - name:yarborough-ralph
+      - name:connally-john
+      - name:rayburn-sam
+- add:
+    entry:
+      id: cal.1963-11-22.economy-2
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: economy
+      also:
+      - farm
+      part_of: cal.1963-11-22.democratic-party-7
+      place: austin
+      c: 'Prepared for Austin, not delivered: an $11 billion tax cut; business profits up 43 percent, industrial production 22, personal income 16; over 200,000 new Texas jobs; water and watershed projects; loans to 17,500 Texas students, $17 million to 249 school districts; farm income almost $1 billion above 1960, grain surpluses down a billion bushels, in place of "Mr. Benson''s indifference". The pending college, loan, medical school and library bills would make this Congress the best for education in modern history.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2095–2096. Names: Kennedy, Benson.'
+      tags:
+      - name:kennedy-john-f
+      - name:benson-ezra-taft
+- add:
+    entry:
+      id: cal.1963-11-22.democratic-party-8
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: democratic-party
+      also:
+      - civil-rights-the-executive
+      - space
+      - defense
+      - latin-america
+      part_of: cal.1963-11-22.democratic-party-7
+      place: austin
+      c: 'Prepared for Austin, not delivered: more doors opened to minorities than in any three or 30 years this century; Communist advance in Latin America reversed, Castro no longer feared or cheered; a moon landing this decade, Houston''s center its cornerstone; defense first, "period"; housing for the elderly fourfold; "Let us not quarrel amongst ourselves." Crime, slums, pollution, mental illness fought; more doctors trained.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2096. Names: Kennedy, Castro.'
+      tags:
+      - name:kennedy-john-f
+      - name:castro-fidel
+- add-words:
+    id: cal.1960-07-15.elections-1960-los-angeles-12
+    after: end
+    words: He says divided government must end, and will in January, its front line on the Senate floor, unified government's up ahead; the divisions of region, religion, race and class must end; a decisive, united America will prevail.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2085'
+- add-words:
+    id: cal.1961-08-10.amendments
+    after: end
+    words: 'The White House statement: after consulting the Attorney General, they hold the procedures the right reading of Article II, section 1, clause 5, as did the prior Administration and most scholars; the Vice President acts temporarily, not becoming President; earlier ones, lacking public understandings, hesitated.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2085–2086'
+- cite:
+    id: cal.1963-11-22.succession
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2090 (the remarks at Andrews)'
+- add-words:
+    id: cal.1963-11-22.assassination-15
+    after: end
+    words: He salutes Representative Jim Wright, Fort Worth's B-58 and Iroquois helicopters, and the TFX, the first operational plane to spread its wings, saving at least $1 billion, $125 million of it bought by Australia.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2092'
+- names:
+    id: cal.1963-11-22.assassination-15
+    add:
+    - Wright
+    tags:
+    - name:wright-jim
+- add-words:
+    id: cal.1963-11-22.assassination-14
+    after: end
+    words: He calls for a defense second to none, Fort Worth's B-58 and TFX in it, and space second to none, the December booster putting the U.S. ahead of the Soviet Union; the economy in 1962 and early 1963 grew faster than the Soviet and nearly every Western one.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2093'
+- add:
+    entry:
+      id: cal.1963-11-29.press-and-broadcasting
+      when: Nov. 29
+      date: '1963-11-29'
+      thread: press-and-broadcasting
+      also:
+      - congress
+      c: Congressional Quarterly corrects a typographical error in its Nov. 8 chart of the Los Angeles delegation's votes on House roll calls 85–89; no vote breakdowns change.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, iv (the correction; also on an errata sheet inserted before p. 2097).'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-11-29.succession-4
+      when: Nov. 29
+      date: '1963-11-29'
+      thread: succession
+      c: 'Speaker McCormack, 71, is next in line under the 1947 law. Should Johnson and then McCormack die, Carl Hayden, 86, President pro tempore, would advance only if the House had failed to choose a qualified Speaker; after them the Cabinet: Rusk 54, Dillon 54, McNamara 47, Robert Kennedy 38, Gronouski 43, Udall 43, Freeman 45, Hodges 65, Wirtz 51.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097–2098. Names: McCormack, Johnson, Hayden, Rusk, Dillon, McNamara, Robert Kennedy, Gronouski, Udall, Freeman, Hodges, Wirtz.'
+      tags:
+      - name:mccormack-john-w
+      - name:johnson-lyndon-b
+      - name:hayden-carl
+      - name:rusk-dean
+      - name:dillon-c-douglas
+      - name:mcnamara-robert-s
+      - name:kennedy-robert-f
+      - name:gronouski-john-a
+      - name:udall-stewart-l
+      - name:freeman-orville-l
+      - name:hodges-luther-h
+      - name:wirtz-w-willard
+- add:
+    entry:
+      id: cal.1963-11-29.congress
+      when: Nov. 29
+      date: '1963-11-29'
+      thread: congress
+      c: 'CQ on Speaker McCormack: loyal to the Democratic Party, the old Boston organization, friends and the Catholic Church, loyalties critics say sometimes impair the leadership; a Northern urban Democrat''s record, backing the 1960 civil rights act and the 1961 area redevelopment and housing acts. Honorary degrees; Vatican and Order of Malta honors; the Third Order of St. Francis'' Peace Medal; decorations from the Philippines, the Dominican Republic and Italy.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097–2098. Names: McCormack.'
+      tags:
+      - ok:fields-place
+      - name:mccormack-john-w
+- add:
+    entry:
+      id: cal.1962.congress-2
+      when: 1962–63
+      date: '1962'
+      thread: congress
+      c: 'McCormack''s first two years as Speaker strike many observers as lackluster: Kennedy''s programs meet only moderate success in the House and the flow of legislation slows; some see committee chairmen gaining the power the Speakership loses.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097. Names: McCormack, Kennedy.'
+      tags:
+      - name:mccormack-john-w
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1961.school-aid-2
+      when: 1961–62
+      date: '1961'
+      thread: school-aid
+      c: McCormack does not push the Kennedy-backed aid to education bill, committing himself to aid for private schools considered with the administration bill or before it.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097. Names: McCormack, Kennedy.'
+      tags:
+      - name:mccormack-john-w
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-25.assassination-9
+      when: Nov. 25
+      date: '1963-11-25'
+      thread: assassination
+      also:
+      - congress
+      place: washington
+      c: 'Just before the funeral, House and Senate meet: H. Res. 571, sorrow, sympathy to the family, the Speaker to appoint 100 Members to attend; S. Res. 228, all Senators to attend. Mansfield''s eulogy: "a profile in courage has emerged from the emulsion of his death"; the courage to dedicate himself to every American''s equal right to life, liberty and happiness; Kennedy, who "had bled in war," sought "a peace of decency among all nations."'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2099. Names: Mansfield, Kennedy.'
+      tags:
+      - name:mansfield-mike
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-25.assassination-10
+      when: Nov. 25
+      date: '1963-11-25'
+      thread: assassination
+      part_of: cal.1963-11-25.assassination-9
+      place: washington
+      c: 'Dirksen in the Senate: Kennedy, known there for eight years as "Jack," was his own profile in courage; vision shown in the test ban, devotion to civil rights and to the separation of church and state, no "souring acids"; wedded to peace; a life cut short by "malice, frustration, and hate"; departures from the party covenant or its leaders came of accelerated events and deep conviction.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2099. Names: Dirksen, Kennedy.'
+      tags:
+      - name:dirksen-everett
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-19.congress-3
+      when: Nov. 19
+      date: '1963-11-19'
+      thread: congress
+      c: Dirksen presents Kennedy a Thanksgiving turkey, three days before the assassination, by Dirksen's account.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2099. Names: Dirksen, Kennedy.'
+      tags:
+      - name:dirksen-everett
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-10-10.farm
+      when: Oct. 10
+      date: '1963-10-10'
+      thread: farm
+      also:
+      - trade
+      place: washington
+      c: 'Agriculture Department on wheat: 1963–64 exports about 800 million bushels without the bloc, carryover 925 million June 1, 1964 against 600 million desirable; the export subsidy''s "ultimate benefit" goes to the farmer; the subsidy sells it a quarter to a third below U.S. prices; Australia, Canada, West Germany, France and Italy have sold the bloc wheat lately.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100.'
+- add:
+    entry:
+      id: cal.1963-10-21.trade-2
+      when: Oct. 21
+      date: '1963-10-21'
+      thread: trade
+      also:
+      - hungary
+      - soviet-union-leadership
+      place: new-york-city
+      c: A four-man Soviet wheat purchasing delegation arrives in New York under Sergei A. Borisov, First Deputy Minister of Foreign Trade; talks on a Hungarian purchase of U.S. wheat already under way in Budapest.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100–2101. Names: Borisov. Check: [[cal.1963-11-21.trade-2]] has the mission arrive Nov. 21.'
+      tags:
+      - name:borisov-sergei-a
+- add:
+    entry:
+      id: cal.1963-10-23.farm
+      when: Oct. 23
+      date: '1963-10-23'
+      thread: farm
+      also:
+      - trade
+      place: moline
+      c: 'Shuman, president of the American Farm Bureau Federation, at Moline, Illinois: farmers 4 to 1 against wheat sales to the Soviet bloc.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. Names: Shuman.'
+      tags:
+      - name:charles-b-shuman
+- add:
+    entry:
+      id: cal.1963-10-25.farm
+      when: Oct. 25
+      date: '1963-10-25'
+      thread: farm
+      also:
+      - trade
+      place: washington
+      c: 'An Agriculture Department spokesman: no basis for fears, raised by some Congressmen, that the wheat sales would raise flour and bread prices.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101.'
+- add:
+    entry:
+      id: cal.1963-10-26.trade
+      when: Oct. 26
+      date: '1963-10-26'
+      thread: trade
+      also:
+      - soviet-union-leadership
+      c: 'Khrushchev: the Soviet government will not buy U.S. wheat "if the Americans . . . advance any discriminatory conditions," reportedly meaning Kennedy''s stipulation of American ships where available; U.S. shipping about $26 a ton, foreign flags about $13.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. Names: Khrushchev, Kennedy.'
+      tags:
+      - name:khrushchev-nikita-s
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-10-27.trade
+      when: Oct. 27
+      date: '1963-10-27'
+      thread: trade
+      c: Humphrey calls for a "bold review" of trade policy with the Soviet Union, tightening constraints on strategic and military materials and relaxing restrictions on "non-strategic, pro-people items."
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. Names: Humphrey.'
+      tags:
+      - name:humphrey-hubert-h
+- add:
+    entry:
+      id: cal.1963-11-05.press-and-broadcasting
+      when: Nov. 5
+      date: '1963-11-05'
+      thread: press-and-broadcasting
+      also:
+      - trade
+      - hungary
+      place: washington
+      c: The *Washington Post* reports that the Export-Import Bank would underwrite the whole credit risk of U.S. banks financing corn sales to Hungary.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101.'
+- add:
+    entry:
+      id: cal.1963-11-08.trade
+      when: Nov. 8
+      date: '1963-11-08'
+      thread: trade
+      also:
+      - farm
+      c: 'Officials are reported to have settled basic terms with the Soviet negotiators: half the wheat in U.S. ships, the shipping industry lowering rates, the Russians bargaining with private U.S. grain traders and paying a c.i.f. price, the traders securing the shipping.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101.'
+- add:
+    entry:
+      id: cal.1963-11-08.trade-2
+      when: Nov. 8
+      date: '1963-11-08'
+      thread: trade
+      also:
+      - hungary
+      - poland
+      place: washington
+      c: Commerce licenses 100,000 tons of wheat, about $7.6 million, to Hungary, on terms like those negotiated with the Soviets; between Oct. 23 and Nov. 8 it has also licensed corn and soybean products to Hungary and rice to Poland.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101.'
+- add:
+    entry:
+      id: cal.1963-11-08.trade-3
+      when: By Nov. 8
+      date: '1963-11-08'
+      thread: trade
+      also:
+      - transportation
+      c: Eleven maritime nations protest Kennedy's rule that wheat sold to the Soviet bloc go in American ships where available.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. Names: Kennedy. Check: the day.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-19.farm
+      when: Nov. 19
+      date: '1963-11-19'
+      thread: farm
+      also:
+      - trade
+      c: The National Association of Wheat Growers telegraphs Senate Banking its "strong opposition" to the Mundt amendment.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. Names: Mundt.'
+      tags:
+      - name:mundt-karl-e
+- add:
+    entry:
+      id: cal.1963-11-22.trade
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: trade
+      place: washington
+      c: 'Senate Banking hearing: Under Secretary of Commerce Franklin D. Roosevelt Jr.: the national interest asks a "flexible position" toward the European Communist countries, buying nonstrategic goods on other free countries'' guaranteed credit; Chase Manhattan, Northwest International, Irving Trust, Manufacturers Hanover and Tobacco Associates oppose S. 2310.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. Names: Franklin D. Roosevelt Jr..'
+      tags:
+      - name:roosevelt-franklin-d-jr
+- add:
+    entry:
+      id: cal.1963-11-25.trade-2
+      when: Nov. 25
+      date: '1963-11-25'
+      thread: trade
+      also:
+      - congress
+      place: washington
+      c: Senate Banking reports S. 2310, Mundt's curb on credit guarantees to Communist countries, unfavorably, 8–7 (S. Rept. 559), with no views.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101. To report unfavorably: Sparkman, Clark, Williams, Muskie, Long of Missouri, Neuberger, McIntyre, Javits; for the bill: Robertson, Douglas, Proxmire, Bennett, Tower, Simpson, Dominick. Names: Mundt.'
+      tags:
+      - name:mundt-karl-e
+- add:
+    entry:
+      id: cal.1962-09.transportation
+      when: Sept.
+      date: 1962-09
+      thread: transportation
+      c: The International Air Transport Association, 44 nations, agrees to raise round-trip economy fares over the Atlantic and Pacific; the CAB alone disapproves, which voids the rise for Pan American and TWA only; foreign countries threaten to refuse them landing, and the CAB, at State's urging, accedes.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102. Check: CQ dates the agreement only, not the Board''s acts.'
+- add:
+    entry:
+      id: cal.1963-08-28.transportation
+      when: Aug. 28
+      date: '1963-08-28'
+      thread: transportation
+      also:
+      - congress
+      place: washington
+      c: Senate Commerce reports S. 1540, the CAB-requested bill giving the Board statutory authority over international air fares (S. Rept. 473).
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102.'
+- add:
+    entry:
+      id: cal.1963-11-26.transportation
+      when: Nov. 26
+      date: '1963-11-26'
+      thread: transportation
+      also:
+      - congress
+      place: washington
+      c: 'Senate passes S. 1540 by voice vote with the Commerce substitute reported Nov. 21, dropping presidential approval. Monroney: without it the CAB "rubberstamping" IATA rates; the bill gives the Board bargaining power, not exclusive control, and lets U.S. carriers start lower fares. Cotton warns no provision guards against "destructively low" rates of subsidized and state-owned foreign airlines.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102. Names: Monroney, Cotton.'
+      tags:
+      - name:monroney-almer-s
+      - name:cotton-norris-h
+- add:
+    entry:
+      id: cal.1963-11-21.testing-2
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: testing
+      also:
+      - congress
+      place: washington
+      c: Senate passes S. 2267, the supplemental AEC authorization, by voice vote.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102.'
+- add:
+    entry:
+      id: cal.1963-11-26.testing
+      when: Nov. 26
+      date: '1963-11-26'
+      thread: testing
+      follows:
+      - cal.1963-11-21.testing-2
+      also:
+      - congress
+      place: washington
+      c: 'House passes S. 2267 by voice vote and sends it to the President: $17,945,000 more for twelve weapons-program facilities, $190,507,000 in all for new construction.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102. Occupational health laboratory, Los Alamos, $1,650,000; high temperature chemistry, $1,435,000; plutonium support, $655,000; radiochemistry, Lawrence, $5,900,000; hazards control, $1,000,000; plant engineering, $1,400,000; west cafeteria, $255,000; craft shop, $200,000; Sandia development laboratory, $3,780,000; explosives, $540,000; reports building, $500,000; Nevada control point, $630,000.'
+- add:
+    entry:
+      id: cal.1963-11-22.school-aid
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: school-aid
+      place: washington
+      c: 'Morse, floor manager of S. 2265: the bill would spread local libraries; under the 1956 Act 38 million rural people gained new or better service, 18 million still have none; the median public library building is 53 years old.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103. Names: Morse.'
+      tags:
+      - name:morse-wayne
+- add:
+    entry:
+      id: cal.1963-11-26.school-aid
+      when: Nov. 26
+      date: '1963-11-26'
+      thread: school-aid
+      also:
+      - congress
+      place: washington
+      c: 'Senate passes S. 2265, library aid for urban as well as rural areas, [89–7](https://voteview.com/rollcall/RS0880202): $25 million a year for services and $20 million for construction, fiscal 1964–66, capped by Allott''s amendment on voice vote. Tower: it contradicts the 1956 act''s five-year rural pilot.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067, 2103, 2109 (the vote: Republicans 25–6, Democrats 64–1, northern 43–0, southern 21–1). Services grants go from $7.5 million to $25 million a year, state minimums $40,000 to $100,000; construction minimums $80,000 a state, $20,000 a territory; federal share of construction one to two thirds. Names: Allott, Tower.'
+      tags:
+      - name:allott-gordon-l
+      - name:tower-john-g
+- add:
+    entry:
+      id: cal.1963-11-26.congress
+      when: Nov. 26
+      date: '1963-11-26'
+      thread: congress
+      place: washington
+      c: House passes H.J. Res. 809 by voice vote, extending for two months agencies' authority to spend at fiscal 1963 rates, through January.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103.'
+- add:
+    entry:
+      id: cal.1963-11-27.congress-2
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: congress
+      follows:
+      - cal.1963-11-26.congress
+      also:
+      - civil-rights-bill
+      - economy
+      place: washington
+      c: Senate passes H.J. Res. 809 by voice vote, rejecting [22–63](https://voteview.com/rollcall/RS0880205) Clark's amendment to limit the extension to one month, Clark fearing bills carried into 1964 would block civil rights and tax action.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103. Names: Clark. The order: after [[cal.1963-11-26.congress]], the House passing it first ([[w.cq-weekly-report]], Nov. 29, 1963, 2103).'
+      tags:
+      - name:clark-joseph-s
+- add:
+    entry:
+      id: cal.1963-11-20.economy-debt-limit
+      when: Nov. 20
+      date: '1963-11-20'
+      thread: economy-debt-limit
+      also:
+      - congress
+      place: washington
+      c: Senate Finance reports H.R. 8969 (S. Rept. 646), rejecting 8–9 Williams's amendment for a $313.4 billion ceiling; Byrd and Gore join the six Republicans for it.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2104. Names: Williams, Byrd, Gore.'
+      tags:
+      - name:williams-john-j
+      - name:byrd-harry-f
+      - name:gore-albert-sr
+- add:
+    entry:
+      id: cal.1963-11-21.economy
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: economy
+      also:
+      - congress
+      place: washington
+      c: 'Senate passes S. 298 by voice vote: SBA purchase of small business investment company debentures from $400,000 to $700,000, the $500,000 loan limit dropped. Proxmire''s amendment to keep it, fearing loans to "large" small firms, fails 31–49. Sparkman: the change stimulates "worthy and qualified" investment.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2104, 2109 (the vote [31–49](https://voteview.com/rollcall/RS0880201): Republicans 14–10, Democrats 17–39, northern 12–25, southern 5–14). Borrowing limit $4 million to $5 million; debentures bought over five years, not three; a company limit of 20 percent of capital and surplus in one firm. Names: Proxmire, Sparkman.'
+      tags:
+      - name:proxmire-william
+      - name:sparkman-john
+- add:
+    entry:
+      id: cal.1963-11-21.economy-2
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: economy
+      also:
+      - congress
+      place: washington
+      c: Senate passes S. 1309 by voice vote, the revolving fund from $1,666 million to $1,700.3 million, disaster loans for all natural disasters, with Hart's amendment for firms stopped by disease or toxicity, as fish processors by type E botulism; converting property mortgaged to the Administration becomes a crime.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2104. Names: Hart.'
+      tags:
+      - name:hart-philip-a
+- add:
+    entry:
+      id: cal.1963-11-29.civil-rights-bill-5
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: civil-rights-bill
+      place: washington
+      c: Celler has asked Rules chairman Howard Smith for an early hearing on H.R. 7152; Smith is not expected to hurry, many Congressmen are expected to ask to be heard, and action before the Christmas recess looks remote. CQ learns that Republicans who helped draft the bipartisan bill are preparing further views.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2105. Names: Celler, Smith. Check: the day of Celler''s request.'
+      tags:
+      - name:celler-emanuel
+      - name:smith-howard-w
+- add:
+    entry:
+      id: cal.1963-11-19.congress-4
+      when: Nov. 19
+      date: '1963-11-19'
+      thread: congress
+      place: washington
+      c: 'Senate Foreign Relations opens hearings on S. 2136: Donald Wilson, acting USIA director, urges it, with foreign official information staff who are not Americans reporting to State, not Justice, if their material names its source.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2105. Names: Donald Wilson.'
+      tags:
+      - name:wilson-donald-m
+- add:
+    entry:
+      id: cal.1963-11-20.congress-4
+      when: Nov. 20
+      date: '1963-11-20'
+      thread: congress
+      place: washington
+      c: 'Hearing on S. 2136: Julius Klein, a Chicago publicist with West German accounts: it opens "the lid of a Pandora''s Box," invites retaliation and treats all as suspect; more Justice staff would cure existing law; exempt "friendly nations," keep finances secret and spare material not prepared by agent or principal from labeling.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2105–2106. Names: Klein.'
+      tags:
+      - name:klein-julius
+- add:
+    entry:
+      id: cal.1963-11-21.congress-3
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: congress
+      place: washington
+      c: 'Hearing on S. 2136: Ward B. Stevenson, president of the Public Relations Society of America, supports it, doubting practice can be legislated; the society is starting an accreditation program.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106. Names: Ward Stevenson.'
+      tags:
+      - name:ward-b-stevenson
+- add:
+    entry:
+      id: cal.1963-11-19.medicare
+      when: Nov. 19
+      date: '1963-11-19'
+      thread: medicare
+      place: washington
+      c: 'Ways and Means: Wirtz: care costs are beyond most of the retired, H.R. 3920 "reasonable and practical"; medical costs still rising, wages more slowly, on which Mills says the half-percent payroll tax would need raising. Mundt charges HEW has tried to "sabotage" Kerr–Mills.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106. Names: Wirtz, Mills, Mundt.'
+      tags:
+      - name:wirtz-w-willard
+      - name:mills-wilbur-d
+      - name:mundt-karl-e
+- add:
+    entry:
+      id: cal.1963-11-20.medicare
+      when: Nov. 20
+      date: '1963-11-20'
+      thread: medicare
+      place: washington
+      c: 'Ways and Means: David Wilson of the American Hospital Association knows of no member complaint of HEW "sabotage," opposes H.R. 3920, wants Kerr–Mills widened as a "health rather than welfare" program; Frank Groner, also AHA, urges government-aided Blue Cross cover, aid scaled to income. Standard Security Life''s Levy: private insurers have failed the aged.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106. Names: David Wilson, Groner, Levy.'
+      tags:
+      - ok:name-untagged
+      - name:david-b-wilson
+      - name:frank-s-groner
+      - name:michael-h-levy
+- add:
+    entry:
+      id: cal.1963-11-20.medicare-2
+      when: Nov. 20
+      date: '1963-11-20'
+      thread: medicare
+      place: washington
+      c: 'Ways and Means: Esselstyn, of the Physicians Committee for Health Care for the Aged through Social Security: thousands of doctors back H.R. 3920, AMA "democracy stops at the country level." State and local medical societies oppose it; senior citizens'' groups support it.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106. Names: Esselstyn.'
+      tags:
+      - name:caldwell-b-esselstyn
+- add:
+    entry:
+      id: cal.1963-11-21.medicare
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: medicare
+      place: washington
+      c: 'Ways and Means: AMA president Annis: H.R. 3920 would cost workers twice the administration''s claim and need tax increases, taxing low earners for the wealthy; Kerr–Mills paid half a billion in 1962, 40 States and territories within seven months, 15 States widening eligibility, 16 raising benefits; the growing rolls answer the charge that a means test deters.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106. Names: Annis.'
+      tags:
+      - ok:name-untagged
+      - name:annis-edward-r
+- add:
+    entry:
+      id: cal.1963-11-21.medicare-2
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: medicare
+      place: washington
+      c: 'Ways and Means: Mott of the Group Health Association and Father John Cronin, for the National Catholic Welfare Conference, support H.R. 3920, Cronin against Kerr–Mills; general practice, pathology and medical assistants'' bodies oppose it.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106. Names: Mott, Cronin.'
+      tags:
+      - ok:name-untagged
+      - name:frederick-d-mott
+      - name:john-f-cronin
+- add:
+    entry:
+      id: cal.1963-11-22.medicare-3
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: medicare
+      place: washington
+      c: 'Ways and Means: Rietz, for four insurance bodies, opposes H.R. 3920: the administration''s 1966 and 1990 costs, $1.6 and $2.5 billion, against the insurers'' $2.7 and $6.8 billion; over three fourths of the aged already provided for. Beaumont of the American Nursing Home Association opposes it: only a minority of the aged need help, and it discriminates against homes unaffiliated with hospitals.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2106–2107. Names: Rietz, Beaumont.'
+      tags:
+      - name:h-lewis-rietz
+      - name:william-e-beaumont-jr
+- add:
+    entry:
+      id: cal.1962.conservation
+      when: '1962'
+      date: '1962'
+      thread: conservation
+      also:
+      - congress
+      c: 'In the long fight over basin dams, mostly federal power projects private companies oppose, a compromise ends conference deadlock on the omnibus water projects bill: seven Senate-approved projects dropped, and river basin increases cut so as to require a new bill in fiscal 1964.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107.'
+- add:
+    entry:
+      id: cal.1963-06-24.conservation-2
+      when: June 24
+      date: '1963-06-24'
+      thread: conservation
+      also:
+      - congress
+      place: washington
+      c: House passes H.R. 6016, $784 million more for eleven river basins, fiscal 1964 and 1965.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107.'
+- add:
+    entry:
+      id: cal.1963-07-30.conservation
+      when: July 30
+      date: '1963-07-30'
+      thread: conservation
+      also:
+      - congress
+      place: washington
+      c: 'Senate passes H.R. 6016 amended: $609,547,000 for fiscal 1964 for eight basins and nine new reservoir and flood projects, dropping the Missouri (Army Engineers), Upper Mississippi and West Branch Susquehanna basins.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107.'
+- add:
+    entry:
+      id: cal.1963-10-21.conservation-4
+      when: Oct. 21
+      date: '1963-10-21'
+      thread: conservation
+      also:
+      - congress
+      place: washington
+      c: Rather than go to conference, the House passes a new bill, H.R. 8667, $145 million for fiscal 1964 for seven river basins.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107.'
+- add:
+    entry:
+      id: cal.1963-11-21.conservation
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: conservation
+      also:
+      - congress
+      place: washington
+      c: 'Senate Public Works reports H.R. 8667 (S. Rept. 648), $950,847,000: $784 million more for eleven basins, $166,847,000 for six new projects, among them Cape Fear, Flint River, Waurika and Knowles; House totals are "inadequate," and contested projects sound and feasible.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107. CQ heads it "H Rept 648". New projects: Cape Fear $25,143,000; Flint River $63,200,000; Dardanelle $404,000; Waurika $25,100,000; Missouri bank stabilization $3,000,000; Knowles $50,000,000. Check: the report number, a Senate report.'
+- add:
+    entry:
+      id: cal.1963-11-26.democratic-party
+      when: Nov. 26
+      date: '1963-11-26'
+      thread: democratic-party
+      also:
+      - elections-1964
+      place: washington
+      c: Bailey, the Democratic chairman, declares no partisan activity in the 30 days of mourning and puts off the National Committee meeting of Dec. 7, and the Dec. 6 arrangements and delegate subcommittees, to January.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Bailey.'
+      tags:
+      - name:john-m-bailey
+- add:
+    entry:
+      id: cal.1963-11-23.republican-party
+      when: Nov. 23
+      date: '1963-11-23'
+      thread: republican-party
+      c: 'Rockefeller: no political activity during the 30 days of mourning.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Rockefeller.'
+      tags:
+      - name:rockefeller-nelson
+- add:
+    entry:
+      id: cal.1963-11-25.republican-party-2
+      when: Nov. 25
+      date: '1963-11-25'
+      thread: republican-party
+      also:
+      - elections-1964
+      c: 'Goldwater: "We want to give President Johnson all the room he needs to operate"; heckling a new President would be unfair; "give him a couple of months to see what he can do."'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Goldwater, Johnson.'
+      tags:
+      - name:goldwater-barry-m
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-07.governors
+      when: Nov. 7
+      date: '1963-11-07'
+      thread: governors
+      also:
+      - civil-rights-bill
+      c: 'Rep. Gillis Long, running for governor: a good chance to keep the civil rights bill from passing this year; Southern Congressmen "have slowed down sharply" its progress in House Judiciary.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Gillis Long.'
+      tags:
+      - name:long-gillis-w
+- add:
+    entry:
+      id: cal.1963-11-15.governors-3
+      when: Nov. 15
+      date: '1963-11-15'
+      thread: governors
+      also:
+      - elections-1964
+      c: 'Kennon, former governor running again: elected, he would "lend every influence of the office" against Kennedy''s nomination and re-election.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Kennon, Kennedy.'
+      tags:
+      - name:kennon-robert-f
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-29.governors
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: governors
+      c: Kennon, against the Long faction, ran on an anti-administration platform, charging Morrison, Long and McKeithen with ties to Kennedy's "liberal pro-integration philosophies"; backed by Rep. Passman and Leander Perez, who praises a "solid, unswerving stand against the Kennedys." Since the assassination, fiscal management is the issue.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Kennon, Kennedy, Passman, Perez, Morrison, Long, McKeithen. Check: the day.'
+      tags:
+      - name:kennon-robert-f
+      - name:kennedy-john-f
+      - name:passman-otto-e
+      - name:perez-leander-h
+      - name:morrison-delesseps-s
+      - name:long-gillis-w
+      - name:mckeithen-john-j
+- add:
+    entry:
+      id: cal.1963-11-29.governors-2
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: governors
+      c: 'Candidates: Gillis Long, backed by Senator Russell Long, for industry and schools, stressing a part in hindering the civil rights bill, will obey court orders; Morrison, resigned as OAS ambassador, for industry, schools and investing idle funds; McKeithen, backed by Blanche Long not Russell, for farm markets and curbing obscene literature; Jackson for states'' rights and free electors.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Gillis Long, Russell Long, Morrison, McKeithen, Blanche Long, Jackson. Check: the day.'
+      tags:
+      - name:long-gillis-w
+      - name:long-russell-b
+      - name:morrison-delesseps-s
+      - name:mckeithen-john-j
+      - name:blanche-long
+      - name:shelby-m-jackson
+- add:
+    entry:
+      id: cal.1963-11-29.governors-3
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: governors
+      c: Louisiana Democratic primary Dec. 7, runoff Jan. 11, election Mar. 3; Davis cannot succeed himself. Morrison, close to the Kennedy administration, rated front-runner, anti-Catholicism weakened; Long and McKeithen neck and neck for second; Kennon hurt; Jackson, Kirkpatrick, former Morrison campaign manager for "businesslike government," and Michot, first legislator to charge scandal under Davis, trail.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Davis, Morrison, Long, McKeithen, Kennon, Jackson, Kirkpatrick, Michot.'
+      tags:
+      - name:davis-jimmie-h
+      - name:morrison-delesseps-s
+      - name:long-gillis-w
+      - name:mckeithen-john-j
+      - name:kennon-robert-f
+      - name:shelby-m-jackson
+      - name:claude-w-kirkpatrick
+      - name:louis-j-michot-jr
+- add:
+    entry:
+      id: cal.1963-11-29.governors-4
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: governors
+      also:
+      - republican-party
+      c: Republicans have nominated Charlton Lyons, 69, a Shreveport oilman who ran strongly in the 1961 Fourth District special election, for governor; not thought a serious threat.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108. Names: Lyons. Check: the day of the nomination.'
+      tags:
+      - ok:fields-place
+      - name:lyons-charlton-h-sr
+- add:
+    entry:
+      id: cal.1963-11-27.congress-3
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: congress
+      place: washington
+      c: Senate rejects, [2–88](https://voteview.com/rollcall/RS0880204), the conference report on the legislative appropriations bill, H.R. 6868, $168,293,069, which let Representatives but not Senators send franked mail to "occupant" or "boxholder."
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2109 (Republicans 0–31, Democrats 2–57, northern 1–38, southern 1–19). The President took no position.'
+- add-words:
+    id: cal.1962-01.congress
+    after: end
+    words: The caucus, Jan. 9, nominates McCormack for Speaker unanimously.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097'
+- check:
+    id: cal.1962-01.congress
+    text: 'Check: CQ Weekly Report (Nov. 29, 1963, 2097) dates the caucus Jan. 9.'
+- cite:
+    id: cal.1962-01-10.congress
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097 (248 Democrats for McCormack, 166 Republicans for Halleck)'
+- add-words:
+    id: cal.1961-08-31.rules
+    after: end
+    words: McCormack is again elected Speaker pro tempore.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097'
+- add-words:
+    id: cal.1961-11-16.congress
+    after: end
+    words: Opposition to McCormack as the new Speaker fades quickly.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097'
+- add-words:
+    id: cal.1963-01-09.rules
+    after: end
+    words: With substantial White House help McCormack wins the enlargement, by 39 votes against the temporary one's 5 in 1961.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2097'
+- add-words:
+    id: cal.1963-11-26.trade
+    after: end
+    words: 'Opposed by Kennedy and Johnson; Republicans 9–24, northern Democrats 37–3, southern 11–8. Officials: it would have killed wheat sales under negotiation with Russia and Hungary and other farm deals, though its defeat does not ensure them. Terms: traders, subsidized, sell near the world price; banks lend 25 percent down, the rest over 18 months at 5 percent, about $230 million, insured by the Export-Import Bank for 5/8 percent.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100, 2109'
+- add-words:
+    id: cal.1963-11-15.foreign-aid
+    after: end
+    words: Senate leaders promise Banking Committee hearings and a report Nov. 25, delaying the wheat sale at least two weeks. On Nov. 14 Mansfield's motion to table the amendment had lost 40–46 (Republicans 6–24, northern Democrats 23–12, southern 8–10).
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100-2101'
+- cite:
+    id: cal.1963-10-09.trade
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100'
+- cite:
+    id: cal.1963-10-10.trade
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100'
+- add-words:
+    id: cal.1963-09-16.trade
+    after: end
+    words: Sergei Borisov, the Soviet deputy minister, negotiates it.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101'
+- names:
+    id: cal.1963-09-16.trade
+    add:
+    - Borisov
+    tags:
+    - name:borisov-sergei-a
+- check:
+    id: cal.1963-11-21.trade-2
+    text: 'Check: CQ Weekly Report (Nov. 29, 1963, 2100–2101) dates the arrival of the Borisov delegation Oct. 21.'
+- add-words:
+    id: cal.1963-11-21.trade-2
+    after: end
+    words: 'Fulbright: the bill could affect "the course of the cold war," and making East–West trade hard isolates the U.S. from allies. Ball: a "sweeping and permanent handicap"; guarantees are a normal facility. Linder: the Bank agreed to guarantee, the bloc having met its obligations; private banks shy from the political risk.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101'
+- add-words:
+    id: cal.1963-09-10.congress
+    after: end
+    words: The bill, S. 2136, grew from a year-long committee inquiry into foreign agents; it lists prohibited acts, widens financial reporting and criminal penalties and lets the Attorney General seek injunctions.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2105'
+- cite:
+    id: cal.1963-10-29.school-aid-2
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103'
+- cite:
+    id: cal.1963-08-05.school-aid
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103'
+- cite:
+    id: cal.1963-06.congress
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103 (the first continuing resolution, July and August, and its extensions)'
+- cite:
+    id: cal.1963-10-28.congress
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103 (the extension through November)'
+- add-words:
+    id: cal.1963-11-21.economy-debt-limit
+    after: end
+    words: 'Votes: Williams''s amendment, Republicans 25–0, Democrats 10–44; passage, 11–13 and 39–13. Williams says Treasury and the Budget Bureau agree $313.4 billion suffices without a tax cut, and a rise could later ride the tax bill; Smathers, that it would tell business the committee expects no tax bill; Byrd opposes the bill, seeing no official will to cut spending in it or the tax bill.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103-2104, 2109'
+- names:
+    id: cal.1963-11-21.economy-debt-limit
+    add:
+    - Williams
+    - Smathers
+    - Byrd
+    tags:
+    - name:williams-john-j
+    - name:smathers-george-a
+    - name:byrd-harry-f
+- cite:
+    id: cal.1963-11-20.civil-rights-bill
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2105'
+- add-words:
+    id: cal.1963-11-25.republican-party
+    after: end
+    words: Miller, the national chairman, calls for a "total suspension of partisan political activity," to "stand with the new Administration," and puts off the National Committee meeting of Dec. 11–14 at Minneapolis to January or later.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2108'
+- names:
+    id: cal.1963-11-25.republican-party
+    add:
+    - Miller
+    tags:
+    - name:miller-william-e
+- follows:
+    id: cal.1963-11-25.assassination
+    add:
+    - cal.1963-11-25.assassination-9
+    basis: '[[w.cq-weekly-report]], Nov. 29, 1963, 2099 (the meetings just before the funeral)'
+- cite:
+    id: cal.1961.economy-2
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2104'
+- names:
+    id: cal.1961.economy-2
+    add:
+    - Proxmire
+    tags:
+    - name:proxmire-william
+- cite:
+    id: cal.1963-11-08.economy
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2104'
+- add-words:
+    id: cal.1963-11-20.testing-3
+    after: end
+    words: With S. 2267 (S. Rept. 647; H. Rept. 911), it serves three test-ban safeguards, laboratories, atmospheric readiness and underground tests; detection is left to Defense; the AEC to add $109,800,000 by reprogramming.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2102'
+- add-words:
+    id: cal.1963-11-20.trade-2
+    after: end
+    words: 'Mundt would call a "free world trade-aid conference" rather than follow the allies in relaxing East–West trade curbs, and Congress to decide on the "new departure" of Export-Import credit; Dillon: banks will not lend alone, sales "very doubtful" without guarantees; Nutter and Steibel oppose credit as a concession to the bloc.'
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2101'
+- names:
+    id: cal.1963-11-20.trade-2
+    add:
+    - Mundt
+    - Dillon
+    - Nutter
+    - Steibel
+    tags:
+    - name:mundt-karl-e
+    - name:dillon-c-douglas
+    - name:nutter-g-warren
+    - name:gerald-steibel
+- add-words:
+    id: cal.1963-03-26.elections-1964-2
+    after: end
+    words: What a Vice President does depends on the President, he says on ABC; he got Texas to back Kennedy for Vice President in 1956 and passed over seniors to seat him on Foreign Relations; he never reached for the Presidency, friends entered him in 1960, no primaries, and he has no plans now.
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2088'
+- names:
+    id: cal.1963-03-26.elections-1964-2
+    add:
+    - Johnson
+    - Kennedy
+    tags:
+    - name:johnson-lyndon-b
+    - name:kennedy-john-f
+- cite:
+    id: cal.1963-11-07.economy-debt-limit
+    item: '[[w.cq-weekly-report]], Nov. 29, 1963, 2103'
+- add:
+    entry:
+      id: cal.1963-11-21.assassination-4
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: assassination
+      place: texas
+      part_of: cal.1963-11-21.assassination
+      c: Enthusiastic crowds in San Antonio, Houston and Fort Worth; space installations toured. Kennedy means to patch up the quarrel of the Texas Democrats' liberals and conservatives, Yarborough's and Connally's, and is to speak at a party fund-raising dinner in Austin Saturday. Mrs. Kennedy travels with him for the first time since their son Patrick's birth and death on Aug. 9.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2065. Names: Kennedy, Jacqueline Kennedy, Yarborough, Connally.'
+      tags:
+      - name:kennedy-john-f
+      - name:kennedy-jacqueline
+      - name:yarborough-ralph
+      - name:connally-john
+- add:
+    entry:
+      id: cal.1963-11-21.economy-3
+      when: Nov. 21
+      date: '1963-11-21'
+      thread: economy
+      place: houston
+      part_of: cal.1963-11-21.assassination
+      c: At the dinner Kennedy says he asked Thomas, reported thinking of resigning, to stay as long as he did; by 1990 the nation needs three times the electric power, four times the water, three times the college places; in this century 300 million people and a $2 trillion economy.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2091–2092. Names: Kennedy, Albert Thomas.'
+      tags:
+      - name:kennedy-john-f
+      - name:thomas-albert
+      time_range:
+      - 1963-11-22T01:00Z
+      - 1963-11-22T05:00Z
+      time_band: evening
+      time_zone: America/Chicago
+      range_basis: kind
+- add:
+    entry:
+      id: cal.1963-11-24.assassination-7
+      when: Nov. 24
+      date: '1963-11-24'
+      thread: assassination
+      place: washington
+      part_of: cal.1963-11-24.assassination
+      c: The casket goes from the White House on a caisson drawn by six gray horses, a riderless horse behind, an estimated 300,000 watching, to the catafalque used for Lincoln; thousands file by through the night.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2065.'
+      tags:
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1963-11-24.assassination-8
+      when: Nov. 24
+      date: '1963-11-24'
+      thread: assassination
+      place: dallas
+      part_of: cal.1963-11-24.assassination
+      c: Oswald, 24, a former marine who went to the Soviet Union in 1959 and returned to Texas in 1962, an avowed Marxist, had claimed membership in the Fair Play for Cuba Committee; he was being moved to the county jail for safety, some 60 police and deputies within several feet.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2066. Names: Oswald.'
+      tags:
+      - name:oswald-lee-harvey
+- add:
+    entry:
+      id: cal.1963-11-24.assassination-9
+      when: Nov. 24
+      date: '1963-11-24'
+      thread: assassination
+      place: washington
+      part_of: cal.1963-11-24.assassination
+      c: 'In the Rotunda eulogies. Mansfield asks whether "we" will have "the sense and the responsibility and the courage" to take up what Kennedy leaves. Warren: forces of hatred and malevolence stimulate such acts; abjure hatred, false accusations and bitterness. McCormack gives Congress''s sympathy to Mrs. Kennedy and the Joseph P. Kennedys. McCormack: at each great crisis God has favored the country with a leader, Washington and Jefferson, Lincoln, Roosevelt, Truman; lately, under threat of nuclear war, Kennedy, of deep faith, complete confidence and human sympathy.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2066, 2099. Names: Mansfield, Warren, McCormack, Kennedy, Jacqueline Kennedy, Joseph P. Kennedy.'
+      tags:
+      - name:mansfield-mike
+      - name:warren-earl
+      - name:mccormack-john-w
+      - name:kennedy-john-f
+      - name:kennedy-jacqueline
+      - name:kennedy-joseph-p
+- add:
+    entry:
+      id: cal.1963-11-25.assassination-11
+      when: Nov. 25
+      date: '1963-11-25'
+      thread: assassination
+      place: washington
+      part_of: cal.1963-11-25.assassination
+      c: At Arlington 50 jets, one for each State, and Air Force One fly over; Mrs. Kennedy and Robert and Edward Kennedy place an eternal flame. About a million in the streets; John Jr. turns three that day, Caroline six two days later. The children were with their mother through most of the ceremonies.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2066. Names: Jacqueline Kennedy, Robert Kennedy, Edward Kennedy, John F. Kennedy Jr., Caroline Kennedy.'
+      tags:
+      - name:kennedy-jacqueline
+      - name:kennedy-robert-f
+      - name:kennedy-edward-m
+      - name:john-f-kennedy-jr
+      - name:caroline-kennedy
+- add:
+    entry:
+      id: cal.1963-11-27.succession-4
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: succession
+      also:
+      - program
+      place: washington
+      part_of: cal.1963-11-27.succession
+      c: He asks action on education, youth employment, appropriations and foreign aid bills, keeping executive flexibility in foreign affairs, and pledges support of the United Nations, commitments to allies, forces second to none, a stable dollar, wider trade, aid in Asia and Africa and the Alliance for Progress; the speech is relayed abroad by satellite.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2067. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-27.succession-5
+      when: Nov. 27
+      date: '1963-11-27'
+      thread: succession
+      also:
+      - program
+      place: washington
+      part_of: cal.1963-11-27.succession
+      c: He pledges thrift, a dollar's value for a dollar spent, and respect for Congress's independence; asks an end to the teaching of hate and violence, turning from the fanatics of the far left and far right, the apostles of bitterness and bigotry, those defiant of law. National strength is to be matched by restraint, poverty, disease and ignorance fought at home and abroad.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2089–2090. Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-11-08.elections-1960-14-2
+      when: Nov. 8
+      date: '1960-11-08'
+      thread: elections-1960
+      c: Most observers agreed later that without Johnson, who campaigned intensely in the South, Kennedy would probably have run much worse there and likely lost. Johnson's Senate re-election, 1,306,625 to 926,653 for John Tower; Johnson declines it.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2071. Names: Johnson, Kennedy, Tower.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:kennedy-john-f
+      - name:tower-john-g
+- add:
+    entry:
+      id: cal.1963-10.defense-2
+      when: Oct.
+      date: 1963-10
+      thread: defense
+      c: Korth, a Fort Worth banker and political associate of Johnson's, was reported to resign at high officials' request; officials were said to have found a breach of the 1961 code of ethics but no conflict of interest.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Korth, Johnson.'
+      tags:
+      - name:korth-fred
+      - name:johnson-lyndon-b
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-11-25.succession-5
+      when: Nov. 25
+      date: '1963-11-25'
+      thread: succession
+      place: washington
+      part_of: cal.1963-11-25.succession
+      c: He calls the American system on trial against a Soviet Union with more people and resources; free enterprise, "continuity without confusion"; he will speak Wednesday, the earliest day Congress could receive him and he could meet the 70–80 heads of state; the federal, State and local division is a check too, and without cooperation the nation will be paralyzed. By Johnson's figures, as printed, the Soviet Union has 8,600,000 tillable acres to the United States' 3,000,000, and 208 million people to 180 million.
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2090. Names: Johnson. Check: the two tillable-acre figures, given as [[w.cq-weekly-report]] (Nov. 29, 1963, 2090) prints them.'
+      tags:
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1963-11-22.foreign-aid-2
+      when: Nov. 22
+      date: '1963-11-22'
+      thread: foreign-aid
+      part_of: cal.1963-11-22.foreign-aid
+      c: 'Prepared for the Trade Mart, not delivered: About 70 percent of military aid goes to nine countries on or near the bloc: Vietnam, free China, Korea, India, Pakistan, Thailand, Greece, Turkey and Iran; without the $4 billion of aid the $50 billion of defense could be ineffective; the program is smaller than before; Latin America''s 19 nations can surely be given what the bloc sends Cuba alone.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2094–2095. Names: Kennedy. Check: that the address was not delivered; the date is the day it was to be given.'
+      tags:
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1963-11-26.trade-2
+      when: Nov. 26
+      date: '1963-11-26'
+      thread: trade
+      place: washington
+      part_of: cal.1963-11-26.trade
+      c: 'Before tabling, Mansfield reads Kennedy''s Nov. 15 letter: a ban would "jeopardize not only the projected sale of wheat to the Soviet Union" but sales of tobacco, corn and cotton. Aiken: foreign nations might read a vote for it as no confidence in Johnson. Robertson: passage would show no intent to use government help to build the Russian and bloc economies. Church: whether to encourage peaceful trade. By voice vote the Mundt–Robertson amendment exempts normal commercial credit from the Johnson Act of 1934, writing into law, Robertson says, the Attorney General''s finding.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2100. Names: Mansfield, Kennedy, Aiken, Robertson, Church, Mundt.'
+      tags:
+      - name:mansfield-mike
+      - name:kennedy-john-f
+      - name:aiken-george-d
+      - name:robertson-absalom-w
+      - name:church-frank
+      - name:mundt-karl-e
+- add:
+    entry:
+      id: cal.1963-11-29.congress-2
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: congress
+      c: 'Appropriations by stage (request; House committee, House; Senate committee, Senate; final). Agriculture: $6,368,755,000; $5,979,457,000, the same; $6,046,738,340, $6,047,988,340. Defense: $49,014,237,000; $49,092,209,000, $47,082,009,000; $47,371,407,000, $47,339,707,000; $47,220,010,000. District of Columbia federal payment: $34,868,000; $32,868,000, the same; $47,868,000, the same; District budget: $289,581,800; $284,286,800, the same; $319,582,825, $319,587,785.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, ii.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-11-29.congress-3
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: congress
+      c: 'Appropriations, continued (request; House committee, House; Senate committee, Senate; final). Independent Offices: $14,658,588,000; $13,102,818,700, $13,102,718,700; $13,356,789,650, $13,266,789,650. Interior: $1,028,509,000; $935,690,200, $928,625,200; $985,093,400, $985,693,400; $958,456,500. Labor–HEW: $5,759,489,000; $5,449,988,000, $5,449,981,000; $5,494,627,250, $5,495,827,250; $5,471,087,500. Legislative: $168,273,069; $140,038,919, the same; $168,273,069, the same.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, ii.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-11-29.congress-4
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: congress
+      c: 'Appropriations, continued, House committee and House alike here. Public Works–AEC: $4,561,747,000 asked, $4,276,116,400. State–Justice–Commerce–Judiciary: $2,159,891,900, $1,851,269,900. Treasury–Post Office: $6,146,842,000, $5,997,026,000; Senate committee $6,074,216,250, Senate $6,069,466,250; final $6,045,466,000. Military Construction: $1,966,400,000, $1,562,964,000. Foreign aid: no figures yet.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, ii.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-11-29.congress-5
+      when: By Nov. 29
+      date: '1963-11-29'
+      thread: congress
+      c: 'The supplemental appropriations for fiscal 1963. H.R. 5517: $1,652,300,456 asked; House committee $988,756,506, House $1,438,691,506; Senate committee $1,486,096,841, Senate $1,488,683,841; final $1,467,430,491. Commodity Credit Corporation, H.J. Res. 284: $508,172,000 at every stage.'
+      n: '[[w.cq-weekly-report]], Nov. 29, 1963, ii.'
+      tags:
+      - ok:fields-place

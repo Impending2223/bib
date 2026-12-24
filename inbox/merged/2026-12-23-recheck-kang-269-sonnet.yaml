@@ -1,0 +1,217 @@
+patch: 2026-12-23-recheck-kang-269-sonnet
+by: Claude (pp. 269-279 of the Kang Sheng nianpu (1960 to mid-1960) compared again with the calendar's lines), 2026-12-23
+ops:
+- add:
+    entry:
+      id: cal.1960-03-01.china-mao
+      when: Mar. 1
+      date: '1960-03-01'
+      place: canton
+      thread: china-mao
+      time_range:
+      - 1960-03-01T09:00Z
+      - 1960-03-01T13:00Z
+      time_zone: Asia/Shanghai
+      range_basis: record
+      c: Guangzhou 广州, Jijingkeng 鸡颈坑, 5 to 8 or 9 p.m. Kang Sheng 康生, Hu Qiaomu 胡乔木 and Tian Jiaying 田家英 take part in Mao's 毛泽东 reading of the drafts of the fourth volume of his *Selected Works* 《毛泽东选集》.
+      n: '[[w.kang-sheng-nianpu]], 271 (the fourth of the five days, Feb. 27–Mar. 2, each from 5 p.m. to 8 or 9 p.m.). Made public: [[w.kang-sheng-nianpu]], 271 (2023). The words: 下午5时至晚8时（或9时） (271). To check: [[w.zedong-mao-zedong-nianpu]] (cited by [[w.kang-sheng-nianpu]], 271 n.1119). See [[cal.1960-02-27.china-leadership]]. Names: Kang Sheng, Hu Qiaomu, Tian Jiaying, Mao Zedong.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:kang-sheng
+      - name:hu-qiaomu
+      - name:tian-jiaying
+      - name:mao-zedong
+- check:
+    id: cal.1960-01-07.china-leadership
+    text: 'Check: the Kang Sheng nianpu (269) has the meeting at the Shanghai Culture Club 文化俱乐部; the Mao nianpu (Jan. 7) at the Jinjiang Hotel''s small hall.'
+- edit:
+    id: cal.1960-02-02.soviet-union-2
+    base: 02eb1d11
+    kind: expand
+    set:
+      c: Kang Sheng 康生 leaves Peking by air for Moscow, to attend the Warsaw Treaty summit of Feb. 4 as an observer with Liu Xiao 刘晓, the ambassador at Moscow, and Wu Xiuquan 伍修权, Yan Mingfu 阎明复 interpreting. By Yan's later account, the Center has approved the speech the Foreign Ministry and the Liaison Department drafted for Kang, which holds disarmament impossible for now and China bound by no disarmament agreement made without its part and signature, and Xinhua has it, to publish once he has read it.
+- edit:
+    id: cal.1960-02-04.soviet-union
+    base: 2c4bbff1
+    kind: correct
+    set:
+      c: 'Moscow.{1} The Warsaw Treaty states'' summit, with Chinese observers.{2} By the Chinese delegation''s report as Wu Lengxi gives it, Khrushchev blames China for the Indian border conflict and the Dalai Lama''s flight: they cost the Indian Communists Kerala and bred distrust of socialist states in South and Southeast Asia. He says he does not believe India the aggressor and will not study the details.{3} China declares there that no disarmament agreement made without China''s part and signature binds China; Khrushchev is much displeased.{4} Kang Sheng''s speech: American imperialism remains the chief enemy of world peace, its changed manner meant to numb the peoples and break the socialist camp; its dreams of peaceful evolution will fail;{11} the situation favors peace, and the peoples'' pressure forces America''s rulers into peaceful gestures, talk of peace being better than talk of war;{13} all must watch its two faces; it backs West Germany and Japan, the two sources of war; the quarrels with India and Indonesia come of imperialists and reactionaries, a small cloud that cannot hide the sun; China''s armed forces are cut to under half.{12} Kang Sheng says, too, that China has always stood for general disarmament and goes on striving for it, while American imperialism, hostile to the Chinese people, has always shut China out in international relations.{6} Nor, Kang Sheng says by Reuters'' report, is China bound by any other international agreement it has not signed.{14} China''s armed forces are now cut to under half their former strength, Kang Sheng declares; the radio gives no figure, and they are estimated at about 3 million.{7} Kang Sheng 康生 speaks at the meeting: the President''s State of the Union shows the new American tactics are to gain what the old could not; imperialism''s nature is unchanged and American imperialism still the chief enemy of peace; vigilance against its two-faced tactics; if the socialist camp and the peoples go on strengthening unity and smashing the enemy''s plots, America''s war plans may go on being put off or even blocked, and the cause of peace win greater victories.{8} By Yan Mingfu''s 阎明复 later account, the meeting lasts a day and a half.{9} Kang Sheng 康生, Liu Xiao 刘晓 and Wu Xiuquan 伍修权 attend the signing of the Declaration in the Grand Kremlin Palace.{10}'
+      n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 250–251; [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 132 (Feb. 3–8, 1960; Liu Xiao and Wu Xiuquan attend as observers; the Chinese statement for general disarmament and that China is bound by no agreement made without its signature); [[w.guan-vietnamese-communists-relations-with]], 134–135, 140–141 (the Political Consultative Committee, Feb. 4–5; the Vietnamese delegation headed by Trường Chinh, Võ Nguyên Giáp there by NCNA, not VINA; Kang Sheng''s speech, extremely anti-Soviet, says nothing of the struggle in the South, a brief word on U.S. support for the reactionaries in Laos; the Declaration urges all to help the coming East-West talks); [[w.lin-yunhui-wutuobang-yundong]], 572–73 (the Moscow meeting of Feb. 4: the cut of 1.2 million men, 3.8 million with the Warsaw states; Kang Sheng''s speech, which the book dates Feb. 6, that without the People''s Republic''s part and signature the agreements do not bind China); [[w.qian-xiangli-lishi-de-bianju]], 245 (the Chinese statement at the Warsaw Treaty states'' meeting that no disarmament agreement without China binds it); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/1/) (Agence France-Presse, Peking, Feb. 5); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/1/) (Reuters, Hong Kong, Feb. 5); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/1/) (Associated Press, Tokyo, Feb. 6). [[w.kang-sheng-nianpu]], 269–70; [[w.kang-sheng-nianpu]], 270–71; [[w.kang-sheng-nianpu]], 271; [[w.cankao-xiaoxi]], [Feb. 7, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/1/) (Agence France-Presse, Peking, Feb. 5). [[w.cankao-xiaoxi]], [Feb. 7, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/1/) (Reuters, Hong Kong, Feb. 5). Made public: 1999. Check: Lin Yunhui, 572–73, dates Kang Sheng''s speech at the Moscow meeting Feb. 6, two days after the meeting of Feb. 4. To check: NCNA, 12 February 1960, SWB/FE/259/A3/4 (cited by [[w.guan-vietnamese-communists-relations-with]], 135 n.6); VINA, 4 February 1960, SWB/FE/252/A2/1 (cited by [[w.guan-vietnamese-communists-relations-with]], 140 n.29a); NCNA, 4 February 1960, SWB/FE/252/A2/1 (cited by [[w.guan-vietnamese-communists-relations-with]], 140 n.29b); [[w.byron-claws-of-the-dragon]], 252–253 (cited by [[w.guan-vietnamese-communists-relations-with]], 140 n.30); [[w.sino-soviet-dispute]], 63–77 (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.31); Xinhua report (新华社讯), no date or title given, as the Kang Sheng nianpu cites it at n.1107 (cited by [[w.kang-sheng-nianpu]], 269 n.1107); Xinhua report (新华社讯), no date or title given, as the Kang Sheng nianpu cites it at n.1108 (cited by [[w.kang-sheng-nianpu]], 270 n.1108); Yan Mingfu 阎明复, "Cong wo qinli de ji jian shi kan Kang Sheng" 从我亲历的几件事看康生 (cited by [[w.kang-sheng-nianpu]], 271 n.1109); Xinhua report (新华社讯), no date or title given, as the Kang Sheng nianpu cites it at n.1110 (cited by [[w.kang-sheng-nianpu]], 271 n.1110). See [[cal.1960-02-10.china-leadership]]. The Kang Sheng nianpu (269–70) quotes the speech: America''s war plans may go on being put off or blocked. Names: Khrushchev, Wu Lengxi, Kang Sheng 康生, Kang Sheng, Yan Mingfu, Liu Xiao, Wu Xiuquan. Check: the account is the delegation''s, at second hand.'
+- edit:
+    id: cal.1960-02.soviet-union-3
+    base: 97a9f87b
+    kind: correct
+    set:
+      c: 'The CPSU Central Committee, in an oral presentation to the Chinese Central Committee, charges China with a "narrowly nationalist approach" and "narrowly nationalist interests" on the Sino-Indian border.{1} By Yan Mingfu''s 阎明复 later account, Pospelov, a candidate member of the Presidium, and Gromyko read it to Kang Sheng 康生, Wu Xiuquan 伍修权 and Liu Xiao 刘晓 at the CPSU Central Committee the day after the reception. It calls China''s foreign policy adventurist, a narrowly nationalist stand that has provoked the Sino-Indian border conflict, and its policy at home subjective idealism against objective economic law, with the mass steelmaking and the people''s communes, and says the Chinese speech at the Warsaw meeting broke the agreed line. Kang and Wu answer: Khrushchev attacked Mao unnamed the day before, and now the oral notice openly opposes Mao and the Chinese Central Committee by name, a grave step to damage relations. Kang says several times that those who oppose Mao come to no good end.{2}'
+      n: '[[w.brothers-in-arms]], 380 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: "Meanwhile," beside Khrushchev''s words at the Warsaw Pact''s Political Consultative Council "in February 1960"); [[w.kang-sheng-nianpu]], 270–71. Made public: 1998. Check: the day: [[cal.1960-03-10.china-leadership]] has the CPSU''s oral notice read at Moscow on Feb. 6 to Kang Sheng, Liu Xiao and Wu Xiuquan. Check: the day; Yan Mingfu (in the Kang Sheng nianpu, 270) puts the notice on the day after the reception. To check: Yan Mingfu 阎明复, "Cong wo qinli de ji jian shi kan Kang Sheng" 从我亲历的几件事看康生 (cited by [[w.kang-sheng-nianpu]], 271 n.1109). The Kang Sheng nianpu (270–71) gives the notice''s charges and the answer as the line has them. Names: Yan Mingfu, Pospelov, Gromyko, Kang Sheng, Wu Xiuquan, Liu Xiao, Mao Zedong, Khrushchev.'
+- edit:
+    id: cal.1960-04-22.china-leadership-4
+    base: 87de2156
+    kind: correct
+    set:
+      c: 'Peking, the Great Hall of the People.{1} The Central Committee''s meeting for Lenin''s ninetieth anniversary hears Lu Dingyi''s report, "Unite under Lenin''s Revolutionary Banner": Leninism''s essence its revolutionary spirit;{2} revisionism, fearing war, comes to fear revolution, and opposes it in others. No Soviet text quoted.{3} Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu and Dong Biwu attend, with 10,000 cadres and others.{4} The meeting opens at 3; Lu''s report ends at 4:15, warmly received; a concert follows, 5 to 6. Yang Shangkun and Li Bozhao are there from 2.{5} Luo Ronghuan, Li Fuchun and He Long are there too.{6} Kang Sheng 康生 attends.{7}'
+      n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the report dated Apr. 22); [[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960; the Great Hall; Yang and Li Bozhao there from 2 p.m.; the meeting from 3, Lu''s report ending at 4:15, warmly received; a concert, 5 to 6); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; afternoon; Deng at the Center''s meeting for Lenin''s ninetieth anniversary); [[w.yang-jisheng-mubei]], II, 1150 (Lu Dingyi''s report at the meeting for Lenin''s anniversary, one of the three articles of April 1960); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, afternoon, the Great Hall of the People; Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu and 10,000 cadres and others there; Lu Dingyi''s report); [[w.zhu-de-nianpu-xinbian]], III, 1772–1773 (Apr. 22, 1960; Zhu De 朱德, with Lin Biao 林彪, Deng Xiaoping 邓小平, Soong Ching Ling 宋庆龄, Lin Boqu 林伯渠, Dong Biwu 董必武, Peng Zhen 彭真, Luo Ronghuan 罗荣桓, Li Fuchun 李富春, He Long 贺龙 and others, at the Central Committee''s meeting for Lenin''s ninetieth birthday); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 335–354 (Lu Dingyi''s 陆定一 report in full, printed from his *Wenji* 陆定一文集); [[w.peng-zhen-nianpu-1902]], IV, 20; [[w.yang-shangkun-riji]], I, 501; [[w.zhu-de-nianpu-xinbian]], III, 1772–1773; [[w.lin-yunhui-wutuobang-yundong]], 574 (the meeting for Lenin''s ninetieth birthday, Apr. 22; Lu Dingyi''s speech); [[w.kang-sheng-nianpu]], 272. The order: after [[cal.1960-04-22.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1543). The order: after [[cal.1960-04-22.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542–1543, 1543). The order: after [[cal.1960-04-22.china-leadership-9]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 307, 335, its order on the page). To check: Xinhua report (新华社讯), no date or title given, as the Kang Sheng nianpu cites it at n.1130 (cited by [[w.kang-sheng-nianpu]], 272 n.1130). See [[cal.1960-04-16.china-leadership]], [[cal.1960-04-20.china-leadership]]. Names: Lu Dingyi, Peng Zhen, Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu, Yang Shangkun, Li Bozhao, Luo Ronghuan, Li Fuchun, He Long, Kang Sheng.'
+    settles:
+    - 'Check: the place of the meeting.'
+- edit:
+    id: cal.1960-04-27.china-propaganda
+    base: '01016500'
+    kind: expand
+    set:
+      c: 'Kang Sheng 康生 to a social science meeting: cadres and masses are studying Marxism–Leninism and Mao''s works and a mass movement is under way; the workers'' study of philosophy at Shanghai and Tianjin in 1958 has widened and many theoretical articles are written; Mao found a Harbin shop clerk''s paper on customers'' minds profound and lively; poems by workers and peasants surpass Mayakovsky and Pushkin many times over; superstition about things foreign, and even about Lu Xun, is to be shed: *The True Story of Ah Q* is good, but a Communist writing it would still have to make a self-criticism, Lu Xun then being under Hu Shi''s influence; a lively scene of workers and peasants studying theory has appeared.'
+- edit:
+    id: cal.1960-06-09.china-leadership-4
+    base: 99442aba
+    kind: correct
+    set:
+      c: Shanghai 上海. Kang Sheng 康生, Wu Lengxi 吴冷西 and Yang Shangkun 杨尚昆 at noon redraft the reply to the Soviet Central Committee.
+      n: '[[w.yang-shangkun-riji]], I, 516 (June 9, 1960); [[w.kang-sheng-nianpu]], 275 (Kang redrafts the reply with Yang and Wu at noon). The words: 中午 (I, 516). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The Kang Sheng nianpu (275) has the reply drafted anew at noon. Names: Kang Sheng, Wu Lengxi, Yang Shangkun.'
+- edit:
+    id: cal.1960-06-16.china-leadership-5
+    base: ee4b790e
+    kind: correct
+    set:
+      c: Peng Zhen 彭真 leads the Chinese Communist Party's delegation, Kang Sheng 康生, Wu Xiuquan 伍修权 and Xu Jianguo 许建国, the Ambassador to Romania, already at Bucharest, its other members; Peng, Kang and Wu go by air from Peking 北京 by way of Moscow 莫斯科 to Bucharest for the Romanian Workers' Party's third congress; at Moscow that day.
+      n: '[[w.peng-zhen-nianpu-1902]], IV, 35; [[w.lin-yunhui-wutuobang-yundong]], 579 (Peng Zhen''s delegation leaves Peking June 16); [[w.kang-sheng-nianpu]], 276 (the delegation of Peng, Kang, Wu and Xu leaves by way of Moscow). The page''s note: Xu Jianguo, then Ambassador to Romania (IV, 35). The words: 上午 (IV, 35). Made public: [[w.lin-yunhui-wutuobang-yundong]], 579 (2008). Check: the Kang Sheng nianpu (276 n.1165) has Xu Jianguo already at Bucharest. The Kang Sheng nianpu (276) has Peng Zhen, Kang Sheng and Wu Xiuquan fly, Xu Jianguo being at Bucharest. Names: Peng Zhen, Kang Sheng, Wu Xiuquan, Xu Jianguo.'
+- tag:
+    id: cal.1960-06-23.china-leadership-4
+    add:
+    - name:kang-sheng
+- tag:
+    id: cal.1960-06-25.china-leadership
+    add:
+    - name:mao-zedong
+    - name:liu-shaoqi
+    - name:chen-yun
+    - name:deng-xiaoping
+- edit:
+    id: cal.1960-06-30.china-leadership-3
+    base: 4426b926
+    kind: correct
+    set:
+      c: 'Enlarged Politburo meeting, Liu Shaoqi presiding, Peng Zhen reporting on the Bucharest delegation.{1} Taken as a surprise attack and an encounter; Mao, whom one account has presiding: Khrushchev decided on June 2 to bring China to heel, the June 7 letter a deceit; a counter-encirclement, to stop short, as in the Central Soviet''s campaigns. The first round; a hard fight expected at the parties'' meeting in November. The Beidaihe work conference in July to take up Sino-Soviet relations; a circular to senior cadres on Bucharest; no polemic in print, unsigned or not, until the November meeting, current commentary on America and the nationalist states going on.{2} Kang Sheng 康生 and Wu Xiuquan 伍修权 report with Peng.{3}'
+      n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 298–300; [[w.yang-shangkun-riji]], I, 523 (June 30, 1960; 4 p.m., in the rear hall of the Huairen Tang, to 9; Peng Zhen and Kang Sheng report); [[w.deng-xiaoping-nianpu-1904]], III, 1563 (June 30, 1960; afternoon; Deng at the enlarged Politburo, which hears Peng Zhen, Kang Sheng and Wu Xiuquan on Bucharest); [[w.peng-zhen-nianpu-1902]], IV, 43 (June 30, 1960, afternoon, Zhongnanhai, the Huairen Tang; Peng Zhen, with Kang Sheng and Wu Xiuquan, reports on the Bucharest meeting of the socialist countries'' parties to the enlarged Politburo, Liu Shaoqi presiding); [[w.lin-yunhui-wutuobang-yundong]], 581 n.133 (the Politburo of June 30 hears Peng Zhen on Bucharest; Mao: counter-encirclement, stop when right); [[w.kang-sheng-nianpu]], 278. Made public: 1999. Check: the *Mao zedong zhuan* has Mao on the road from Shanghai June 29 to Tianjin July 2 and Peng Zhen and Kang Sheng reporting to him on the train at Tianjin that evening, not at Peking June 30. Check: the Mao nianpu has Mao at Bengbu until the afternoon of June 30 and at Jinan the next morning ([[w.zedong-mao-zedong-nianpu]], IV, June 30, 1960). Check: Lin Yunhui, 581 n.133, puts Peng Zhen''s report on June 30 on Wu Lengxi''s account, and cites for the same report a journey of Peng Zhen to Mao''s train at Tianjin on July 2. Check: the Kang Sheng nianpu (278) has Liu Shaoqi preside. See [[cal.1960-07-02.china-leadership-8]]. The Kang Sheng nianpu (278) and the Peng Zhen nianpu (IV, 43) have Liu Shaoqi preside; Wu Lengxi has Mao. Names: Mao Zedong, Peng Zhen, Kang Sheng, Wu Xiuquan. Check: the place: Mao was at Shanghai late June; Wu gives none.'
+- tag:
+    id: cal.1960-06-30.china-leadership-3
+    add:
+    - name:liu-shaoqi
+- edit:
+    id: cal.1960-07-05.china-leadership
+    base: f34ba4ec
+    kind: correct
+    set:
+      c: 'Beidaihe.{1} The Central Work Conference opens (July 5–Aug. 10), on the world and on cutting back at home: the enlarged Politburo Standing Committee, Mao presiding, hears Peng Zhen on Bucharest and first secretaries on farms and factories.{2} Mao: agriculture truly the base, squeezed ten years;{3} rest and food for the people; the communes'' three levels of ownership; industry''s front shortened; 30 million tons of steel in 1962 with the full range of kinds, no 100 million by 1969.{4} Zhu De attends.{5} Chen Yi attends.{6} Liu Shaoqi 刘少奇, Zhu De 朱德, Chen Yun 陈云, Deng Xiaoping 邓小平 and Kang Sheng 康生 attend. Mao says the differences go back to the Twentieth Congress and the struggle looks likely to go on, but a split is impossible; Khrushchev dare not break with China, nor with America or Yugoslavia; the soil for revisionism is in the Chinese Party too, above all among intellectuals, a matter to be explained and discussed down to the county secretaries.{7}'
+      n: '[[w.zedong-mao-zedong-nianpu]], IV, July 5, 1960; [[w.zhou-enlai-nianpu-1949]], II, 329, July 6, 1960 (Zhou at Beidaihe); [[w.lengxi-shinian-lunzhan-1956-1966]], 308 (the conference July 5 to Aug. 10; its two matters, the economy''s adjustment and Sino-Soviet relations; attention went to the second; Wu the only one of the writers a member of the conference); [[w.macfarquhar-origins-of-the-cultural]], III, 11 (the conference; its directive on agriculture and grain); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 5–Aug. 10, 1960; Liu attends the Central Work Conference at Beidaihe, chiefly on international questions and the adjustment of the domestic economy; it approves Li Fuchun''s and Bo Yibo''s report on the main measures for third-quarter industrial and transport output, issues instructions on the whole Party running agriculture and grain and on an increase-production and economy campaign centered on grain and steel, and decides to compress the capital construction line, safeguard steel and iron, clear up the labor force and strengthen agriculture); [[w.yang-shangkun-riji]], I, 524–525 (July 5, 1960; 5 to 9 p.m.; Mao with the members of the Politburo and some local comrades: three days for reading documents, then reports; the outcome of the dispute abroad turns on the work at home; industry and agriculture not yet through, the front to be shortened, three to five years to get through); [[w.yang-jisheng-mubei]], II, 1171 (the Beidaihe work conference, July 5–Aug. 10, studies the home economy with the Sino-Soviet question, adopts three directives, on saving grain and steel through output and thrift, on all the Party farming and growing grain, and on an urgent country-wide drive to buy for export, and proposes an adjustment of the economy); [[w.deng-xiaoping-nianpu-1904]], III, 1564 (July 5–Aug. 10, 1960; Deng attends; chiefly the world and the first readjustment of the economy; the Center''s directives on the whole Party taking up agriculture and grain and on an output-and-thrift campaign centered on grain and steel; capital construction cut, steel secured, labor cleared, the farm front strengthened; one account book from now on; a notice to cadres on Bucharest and Sino-Soviet relations. The afternoon of the 5th, Deng at Mao''s enlarged Standing Committee, which hears first secretaries on output and Peng Zhen on Bucharest); [[w.chen-yi-nianpu]], 824 (July 5–Aug. 10, 1960; Chen Yi attends the Center''s work conference at Beidaihe, on the world and on adjusting the economy; its documents include the directive on the whole Party''s going in for agriculture and grain 《关于全党动手，大办农业、大办粮食的指示》); [[w.peng-zhen-nianpu-1902]], IV, 44–45 (July 5–Aug. 10, 1960; Peng Zhen attends; the measures for industrial production in the third quarter, the Center''s directives on agriculture and grain and on economy centered on grain and steel adopted; capital construction cut; no more "two books" of the plan, nothing outside it; the notice on telling Party members of Bucharest; the regional bureaus; July 5, afternoon, at Mao''s enlarged Standing Committee, Peng reports on Bucharest; Mao: the quarrel abroad settled by the work at home; industry and agriculture not through the pass; shorten the front, a battle of annihilation, three to five years); [[w.zhu-de-nianpu-xinbian]], III, 1779 (July 5–Aug. 10, 1960; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 at Beidaihe 北戴河, on readjusting the economy and on the world; its directives on the whole Party turning to agriculture and grain, and on the drive for output and economy centered on grain and steel); [[w.chen-yun-nianpu-xiuding]], III, 39 (Chen Yun at the Central Work Conference, July 5–Aug. 10; July 5, the enlarged Standing Committee, from the afternoon to 8:30 p.m.; the work conference sets "low standards" and "melons and vegetables in place of grain", one account only in the plans from now on, the production team the basic accounting unit for five years at least, private plots); [[w.zhu-de-nianpu-xinbian]], III, 1779; [[w.chen-yi-nianpu]], 824; [[w.lin-yunhui-wutuobang-yundong]], 584 (the Central Work Conference at Beidaihe, July 5 to Aug. 10: the international situation and Peng Zhen''s report on Bucharest; from July 18 the domestic economy); [[w.kang-sheng-nianpu]], 278. Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], II, 323 (1983), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3a for the passage on the conference; in China, [[w.chen-yi-nianpu]], 824 (1995; copyright page seen: no 内部 mark). Check: MacFarquhar dates the conference July 15–Aug. 10. To check: [[w.macfarquhar-origins-of-the-cultural]], II, 323 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3a); [[w.history-of-the-chinese]], 286 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3b, for the first use of the slogan on Sept. 30 only); [[w.zhu-de-nianpu]] (the 1986 edition). The Kang Sheng nianpu (278) quotes Mao on the differences, the struggle and a split. Names: Mao Zedong, Peng Zhen, Liu Shaoqi, Zhu De, Chen Yun, Deng Xiaoping, Dong Biwu, Li Fuchun, He Long, Li Xiannian, Ke Qingshi, Li Jingquan, Tan Zhenlin, Lu Dingyi, Chen Boda, Kang Sheng, Bo Yibo, Wang Jiaxiang, Chen Yi, Khrushchev. Check: whether MacFarquhar, II, 323 names the conference; if not, the Chen Yi nianpu (1995) alone, the next abroad being later. Check: whether the 1986 edition of the Zhu De nianpu prints Zhu De''s part in this; if so, it is the earlier printing in China ([[w.zhu-de-nianpu]], 1986; marking not seen), by ruling 14(c).'
+- tag:
+    id: cal.1960-07-30.china-leadership
+    add:
+    - name:liu-shaoqi
+    - name:zhou-enlai
+    - name:zhu-de
+    - name:chen-yun
+    - name:deng-xiaoping
+- edit:
+    id: cal.1960-08-11.china-leadership-7
+    base: 85b316da
+    kind: expand
+    set:
+      c: 'Beidaihe. Kang Sheng 康生 writes to Wei Wenbo 魏文伯, secretary-general of the Central Committee''s Shanghai Bureau: the Chairman''s poem and the Jin and Tang model calligraphies have not reached him and may have gone to Peking; the Baojinzhai models are in print, a great thing that Chen Boda 陈伯达 had proposed several times; the sample of the title slip was not sent, probably left out; on the move since spring, he has not taken up the brush for nearly a year and may be away again before National Day; better ask a Shanghai calligrapher to write the title, his own writing, long out of practice, liable to disgrace the model calligraphies.'
+- add-words:
+    id: cal.1960-02-10.china-leadership
+    after: end
+    words: The first report is in the afternoon of Feb. 10 at Jijingkeng; the second, in the morning of Feb. 11, is to Mao too.
+    item: '[[w.kang-sheng-nianpu]], 271'
+- add-words:
+    id: cal.1960-02-12.china-leadership-6
+    after: end
+    words: Zhu Guang is the mayor of Guangzhou.
+    item: '[[w.kang-sheng-nianpu]], 271'
+- add-words:
+    id: cal.1960-02-21.china-leadership
+    after: end
+    words: The meeting is in the afternoon.
+    item: '[[w.kang-sheng-nianpu]], 271'
+- add-words:
+    id: cal.1960-02-27.china-leadership
+    after: end
+    words: The readings run from 5 p.m. to 8 or 9.
+    item: '[[w.kang-sheng-nianpu]], 271'
+- add-words:
+    id: cal.1960-05-01.china-leadership-6
+    after: end
+    words: The crowds at Peking number three million.
+    item: '[[w.kang-sheng-nianpu]], 273'
+- add-words:
+    id: cal.1960-05-22.china-leadership
+    after: end
+    words: Of the five generals Kang names, Xu, Li, Chen and Liu are of the First to Fourth Field Armies in turn.
+    item: '[[w.kang-sheng-nianpu]], 274'
+- add-words:
+    id: cal.1960-05-24.china-leadership-5
+    after: end
+    words: The reading takes the headnotes as well as the notes.
+    item: '[[w.kang-sheng-nianpu]], 274'
+- add-words:
+    id: cal.1960-06-22.china-leadership-6
+    after: end
+    words: The greeting calls for high vigilance and a redoubled struggle against American imperialism and its running dogs, in unity and mutual support.
+    item: '[[w.kang-sheng-nianpu]], 276'
+- add-words:
+    id: cal.1960-06-23.soviet-union
+    after: end
+    words: Andropov says the notification sets out the Soviet side's attitude to the questions the Chinese comrades have raised.
+    item: '[[w.kang-sheng-nianpu]], 276'
+- add-words:
+    id: cal.1960-06-23.china-leadership-4
+    after: end
+    words: The telegram from Bucharest is Kang Sheng's 康生 as well as Peng's.
+    item: '[[w.kang-sheng-nianpu]], 276–77'
+- add-words:
+    id: cal.1960-06-25.china-leadership
+    after: end
+    words: The delegation may sign the communiqué once the statement and the amended draft are handed out, as Mao 毛泽东, Liu Shaoqi 刘少奇, Zhou and Chen Yun 陈云 decide at Shanghai on the course Deng Xiaoping's 邓小平 Secretariat proposed on the 24th.
+    item: '[[w.kang-sheng-nianpu]], 277'
+- add-words:
+    id: cal.1960-06-26.soviet-union-2
+    after: end
+    words: The delegation asks for a meeting of the socialist countries' parties and says it will sign the communique.
+    item: '[[w.kang-sheng-nianpu]], 277'
+- add-words:
+    id: cal.1960-07.china
+    after: end
+    words: The recall takes in the military experts and advisers.
+    item: '[[w.kang-sheng-nianpu]], 279'
+- add-words:
+    id: cal.1960-07-28.china-leadership-5
+    after: end
+    words: The answer asks the Soviets to think again; Khrushchev himself had proposed stopping the two, and the CPSU Central Committee now proposes it again.
+    item: '[[w.kang-sheng-nianpu]], 278–79'
+- add-words:
+    id: cal.1960-07-30.china-leadership
+    after: end
+    words: Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun and Deng Xiaoping attend.
+    item: '[[w.kang-sheng-nianpu]], 279'
+- add-words:
+    id: cal.1960-07-31.china-leadership-2
+    after: end
+    words: The reply asks the Soviet government to reconsider and reverse the recall.
+    item: '[[w.kang-sheng-nianpu]], 279'
+- edit:
+    id: cal.1960-02-21.china-leadership
+    base: 3fdddc0a
+    set:
+      time_range:
+      - 1960-02-21T04:00Z
+      - 1960-02-21T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Shanghai
+- edit:
+    id: cal.1960-02-27.china-leadership
+    base: f4bf141d
+    set:
+      time_range:
+      - 1960-02-27T09:00Z
+      - 1960-02-27T13:00Z
+      time_zone: Asia/Shanghai
+      range_basis: record

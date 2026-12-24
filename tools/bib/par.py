@@ -7,10 +7,14 @@ STYLE
  2. One process where there is one processor or one item, in a worker already, where the platform cannot fork, or with
     BIB_JOBS=1; BIB_JOBS gives another number. The results are the same.
  3. An error in a worker is raised here.
+ 4. Packed: a dict of finished pages, each kept compressed until it is taken: the Names pages, 800 MB of them, made one
+    process of 7.5 GB, and the build was killed for want of memory (Dec. 24, 2026). Hand a worker the page's name, and
+    let it take the page itself.
 """
 import gc
 import multiprocessing
 import os
+import zlib
 
 _WORK = None          # (fn, items) for the workers forked
 _IN = False           # this process is a worker
@@ -59,3 +63,22 @@ def each(fn, items, chunk=1):
 
 def spread(fn, items, chunk=1):
     return list(each(fn, items, chunk))
+
+
+class Packed(dict):
+    """STYLE 4: {name: text}, the text compressed while it waits. Take a page by its name; items() unpacks one at a time."""
+
+    def __setitem__(self, k, text):
+        super().__setitem__(k, zlib.compress(text.encode("utf-8"), 1))
+
+    def __getitem__(self, k):
+        return zlib.decompress(super().__getitem__(k)).decode("utf-8")
+
+    def items(self):
+        return ((k, self[k]) for k in self)
+
+    def get(self, k, default=None):
+        return self[k] if k in self else default
+
+    def values(self):
+        return (self[k] for k in self)

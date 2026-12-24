@@ -215,6 +215,9 @@ def cmd_show(series, a):
         print()
 
 
+DEPLOYED = {"patches.html"}      # the pages the site's own build adds beside these (.github/workflows/pages.yml)
+
+
 def cmd_links(series, a):
     """Every link between the built pages whose anchor is missing (a page built before its target changed)."""
     import collections
@@ -257,7 +260,7 @@ def cmd_links(series, a):
             if len(shown[(name, target)]) < 3:
                 shown[(name, target)].append(frag)
         for target in re.findall(r'href="([^"#:/]+\.html)"', text):
-            if target not in pages:
+            if target not in pages and target not in DEPLOYED:
                 gone[(name, target)] += 1
     for (src, dst), n in sorted(bad.items()):
         print(f"{src} -> {dst}: {n} missing, e.g. {', '.join(shown[(src, dst)])}")

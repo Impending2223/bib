@@ -554,6 +554,20 @@ def inject(page, series, linker, mode):
     return page
 
 
+def tagged_twice(series):
+    """[(id, tag, the first entry's id)]: calendar entries carrying a congress:<NN> an earlier entry carries."""
+    first, out = {}, []
+    for lst in series.lists.values():
+        if lst.kind == "calendar":
+            for _, e in lst.entries():
+                for t in e.get("tags") or []:
+                    if re.match(r"^congress:\d+$", t):
+                        if t in first:
+                            out.append((e["id"], t, first[t]))
+                        first.setdefault(t, e["id"])
+    return out
+
+
 def page(series, linker, template):
     """build/congress.html: every Congress in congress/."""
     from . import elections

@@ -1,0 +1,182 @@
+patch: cq-boxscores-1960-a-sonnet
+by: 'Sonnet reader: CQ Weekly Report box scores, Jan. 15 to Apr. 29, 1960, into congress/boxscores/'
+ops:
+- add:
+    entry:
+      id: cal.1960-01-22.congress-6
+      when: By Jan. 22
+      date: '1960-01-22'
+      thread: congress
+      c: 'CQ''s box score as of Jan. 22: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 152 Republicans, five vacancies. Of 25 major bills none is law, signed or vetoed. Since Jan. 15: Senate hearings under way on federal voting registrars; the farm bill has a number, S. 2759.'
+      n: '[[w.cq-weekly-report]], Jan. 22, 1960, ii. Check: the day.'
+      tags:
+      - boxscore:1960-01-22
+- edit:
+    id: cal.1960-01-15.congress-31
+    base: eee4aa14
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Jan. 15: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 152 Republicans, five vacancies. Of 25 major bills none is law, signed or vetoed.{1}'
+      n: '[[w.cq-weekly-report]], Jan. 15, 1960, ii. The line''s figures and changes are those of CQ''s box score of Jan. 15, 1960, ii, whose rows are the table beneath.'
+    unset:
+    - src
+- tag:
+    id: cal.1960-01-15.congress-31
+    add:
+    - boxscore:1960-01-15
+- edit:
+    id: cal.1960-01-29.congress
+    base: ddb8f0ff
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Jan. 29: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 152 Republicans, five vacancies. Of 25 major bills none is law, signed or vetoed. Since Jan. 22: clean elections passed the Senate Jan. 25; voting rights listed in place of federal voting registrars; House hearings under way on housing, Senate hearings on International Court powers; the student-affidavit bill is now S. 2929, with no step shown.'
+      n: '[[w.cq-weekly-report]], Jan. 29, 1960, ii. The line''s figures and changes are those of CQ''s box score of Jan. 29, 1960, ii, whose rows are the table beneath. Check: the day.'
+- tag:
+    id: cal.1960-01-29.congress
+    add:
+    - boxscore:1960-01-29
+- edit:
+    id: cal.1960-02-05.congress
+    base: 299afdc2
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Feb. 5: Senate 65 Democrats, 35 Republicans; House 279 Democrats, 152 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Jan. 29: school aid passed the Senate Feb. 4; the student-affidavit bill ordered reported; House Rules hearings on civil rights under way; House voting-rights hearings scheduled; housing hearings completed; Senate farm hearings under way.'
+      n: '[[w.cq-weekly-report]], Feb. 5, 1960, ii. The line''s figures and changes are those of CQ''s box score of Feb. 5, 1960, ii, whose rows are the table beneath. Check: the day.'
+- tag:
+    id: cal.1960-02-05.congress
+    add:
+    - boxscore:1960-02-05
+- edit:
+    id: cal.1960-02-12.congress
+    base: d5008afd
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Feb. 12: Senate 65 Democrats, 35 Republicans; House 279 Democrats, 152 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Feb. 5: school aid''s House bill now H.R. 10128, with no House step shown; Senate civil-rights debate scheduled; Senate voting-rights hearings completed, no House step shown; H.R. 5, on foreign investments, ordered reported.'
+      n: '[[w.cq-weekly-report]], Feb. 12, 1960, ii. The line''s figures and changes are those of CQ''s box score of Feb. 12, 1960, ii, whose rows are the table beneath. Check: the day.'
+    unset:
+    - gloss
+- tag:
+    id: cal.1960-02-12.congress
+    add:
+    - boxscore:1960-02-12
+- edit:
+    id: cal.1960-02-19.congress-2
+    base: 731fb751
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Feb. 19: Senate 65 Democrats, 35 Republicans; House 279 Democrats, 152 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Feb. 12: Senate civil-rights debate under way, House debate scheduled; voting rights no longer listed apart; the International Development Association listed; House hearings under way on the farm bill and mutual security; H.R. 5 reported Feb. 19.'
+      n: '[[w.cq-weekly-report]], Feb. 19, 1960, ii. The line''s figures and changes are those of CQ''s box score of Feb. 19, 1960, ii, whose rows are the table beneath. Check: the day; CQ''s table is as of the issue.'
+- tag:
+    id: cal.1960-02-19.congress-2
+    add:
+    - boxscore:1960-02-19
+- edit:
+    id: cal.1960-02-26.congress
+    base: 0aca84f4
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Feb. 26: Senate 65 Democrats, 35 Republicans; House 279 Democrats, 152 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Feb. 19: House hearings completed on school aid, under way on veterans'' benefits; the bond-interest bill ordered reported.'
+      n: '[[w.cq-weekly-report]], Feb. 26, 1960, ii. The line''s figures and changes are those of CQ''s box score of Feb. 26, 1960, ii, whose rows are the table beneath. Check: the day.'
+- tag:
+    id: cal.1960-02-26.congress
+    add:
+    - boxscore:1960-02-26
+- edit:
+    id: cal.1960-03-04.congress
+    base: 4c11ea1b
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Mar. 4: Senate 65 Democrats, 35 Republicans; House 279 Democrats, 152 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Feb. 26: the bond-interest bill reported Feb. 29; Senate hearings on International Court powers completed; House civil-rights debate to start Mar. 10.'
+      n: '[[w.cq-weekly-report]], Mar. 4, 1960, ii. The line''s figures and changes are those of CQ''s box score of Mar. 4, 1960, ii, whose rows are the table beneath. Check: the day.'
+- tag:
+    id: cal.1960-03-04.congress
+    add:
+    - boxscore:1960-03-04
+- edit:
+    id: cal.1960-03-11.congress-4
+    base: 57098ada
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Mar. 11: Senate 64 Democrats, 35 Republicans, one vacancy; House 279 Democrats, 152 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Mar. 4: House civil-rights debate under way; housing approved in committee Mar. 8; debate on foreign investments suspended; House postal-rate hearings scheduled; regulatory agency rules listed, hearings scheduled in the House, under way in the Senate; national emergency strikes dropped. From Jan. 6, 1959, through Mar. 4, 3,685 measures, public and private, were introduced in the Senate, 12,622 in the House.'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, ii; 420. The line''s figures and changes are those of CQ''s box score of Mar. 11, 1960, ii, whose rows are the table beneath.'
+- tag:
+    id: cal.1960-03-11.congress-4
+    add:
+    - boxscore:1960-03-11
+- edit:
+    id: cal.1960-03-18.congress
+    base: cd9d8ba1
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Mar. 18: Senate 64 Democrats, 35 Republicans, one vacancy; House 280 Democrats, 152 Republicans, five vacancies. Of 25 major bills none is law, signed or vetoed. Since Mar. 11: school aid approved in House committee Mar. 15; the student-affidavit bill''s Senate committee approval dated Feb. 2; housing reported Mar. 15; House hearings under way on the International Development Association, minimum wage and regulatory agency rules.'
+      n: '[[w.cq-weekly-report]], Mar. 18, 1960, ii (the Congressional Boxscore; also the student-affidavit repeal approved in the Senate Feb. 2; health insurance for the aged, hearings completed in the House; Sugar Act, no action). The table counts one Senate vacancy, as before Lusk''s appointment of Mar. 15. The line''s figures and changes are those of CQ''s box score of Mar. 18, 1960, ii, whose rows are the table beneath. Check: the days of each step, as the table gives them.'
+- tag:
+    id: cal.1960-03-18.congress
+    add:
+    - boxscore:1960-03-18
+- edit:
+    id: cal.1960-03-25.congress
+    base: 9005b0e3
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Mar. 25: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 152 Republicans, five vacancies. Of 25 major bills none is law, signed or vetoed. Since Mar. 18: the House passed civil rights Mar. 24; House hearings completed on the International Development Association, veterans'' benefits and mutual security, under way on Social Security and health insurance for the aged; Senate hearings on the Association under way.'
+      n: '[[w.cq-weekly-report]], Mar. 25, 1960, ii. The line''s figures and changes are those of CQ''s box score of Mar. 25, 1960, ii, whose rows are the table beneath.'
+- tag:
+    id: cal.1960-03-25.congress
+    add:
+    - boxscore:1960-03-25
+- edit:
+    id: cal.1960-04-01.congress-8
+    base: e1aaff02
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Apr. 1: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 151 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Mar. 25: school aid reported to the House Mar. 28; civil rights reported in the Senate Mar. 30; Senate hearings on mutual security completed.'
+      n: '[[w.cq-weekly-report]], Apr. 1, 1960, ii. The line''s figures and changes are those of CQ''s box score of Apr. 1, 1960, ii, whose rows are the table beneath.'
+- tag:
+    id: cal.1960-04-01.congress-8
+    add:
+    - boxscore:1960-04-01
+- edit:
+    id: cal.1960-04-08.congress-6
+    base: '92013903'
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Apr. 8: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 151 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Apr. 1: mutual security reported to the House Apr. 7; Senate hearings on the International Development Association completed.'
+      n: '[[w.cq-weekly-report]], Apr. 8, 1960, ii. The line''s figures and changes are those of CQ''s box score of Apr. 8, 1960, ii, whose rows are the table beneath. Check: the boxscore has H.R. 11510 reported Apr. 7; the account at 620 has the committee voting Apr. 5 to report it.'
+- tag:
+    id: cal.1960-04-08.congress-6
+    add:
+    - boxscore:1960-04-08
+- edit:
+    id: cal.1960-04-15.congress
+    base: '95505260'
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Apr. 15: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 151 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Apr. 8: the Senate passed civil rights Apr. 8; Senate hearings on health insurance for the aged completed.'
+      n: '[[w.cq-weekly-report]], Apr. 15, 1960, ii (the boxscore). The line''s figures and changes are those of CQ''s box score of Apr. 15, 1960, ii, whose rows are the table beneath. Check: the day.'
+- tag:
+    id: cal.1960-04-15.congress
+    add:
+    - boxscore:1960-04-15
+- edit:
+    id: cal.1960-04-22.congress-6
+    base: 7ce3267c
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Apr. 22: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 151 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Apr. 15: civil rights to the President; mutual security approved in Senate committee Apr. 20, passed by the House Apr. 21; Senate postal-rate hearings scheduled; House hearings on the Youth Conservation Corps under way.'
+      n: '[[w.cq-weekly-report]], Apr. 22, 1960, ii. The line''s figures and changes are those of CQ''s box score of Apr. 22, 1960, ii, whose rows are the table beneath.'
+- tag:
+    id: cal.1960-04-22.congress-6
+    add:
+    - boxscore:1960-04-22
+- edit:
+    id: cal.1960-04-29.congress
+    base: 382189b5
+    kind: correct
+    set:
+      c: 'CQ''s box score as of Apr. 29: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 151 Republicans, six vacancies. Of 25 major bills none is law, signed or vetoed. Since Apr. 22: the House passed housing Apr. 28; the farm bill, now the wheat bill, approved in Senate committee Apr. 27; mutual security reported in the Senate Apr. 25, debate under way.'
+      n: '[[w.cq-weekly-report]], Apr. 29, 1960, ii. The line''s figures and changes are those of CQ''s box score of Apr. 29, 1960, ii, whose rows are the table beneath. Check: the day.'
+- tag:
+    id: cal.1960-04-29.congress
+    add:
+    - boxscore:1960-04-29

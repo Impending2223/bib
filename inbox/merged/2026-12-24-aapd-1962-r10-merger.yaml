@@ -1,0 +1,477 @@
+patch: 2026-12-24-aapd-1962-r10-merger
+by: aapd-1962-r10 (merger), 2026-12-24
+ops:
+- edit:
+    id: cal.1962-06-01.west-germany
+    base: 098c09ce
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 246, 1104 and n.1 (a carbon; Scheske drafted Werz''s record of June 15). [[w.akten-zur-auswartigen-politik]], no. 220, 990 n.14 (the conference announced). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Balken, Bertram, Carstens, Foertsch, Hase, Hopffgarten, Pfeffer, Poeppel, Sahm, Scheske, Schnez, Steinhaus, Steinhoff, Walther, Werz.'
+    settles:
+    - 'Check: that it took place as announced.'
+- add-words:
+    id: cal.1962-06-01.west-germany
+    after: end
+    words: It meets at Haus Giersberg near Münstereifel, Carstens presiding (Walther, Hase, Sahm, Balken, Scheske, Pfeffer for the Foreign Office; Generals Foertsch, Schnez, Steinhoff and Bertram, Col. Hopffgarten, Cmdr. Steinhaus, Lt. Col. Poeppel for the Defense Ministry), on the American strategy, a NATO medium-range force, Europe as a third force, a European atomic power, the French force de frappe, force requirements and Berlin; its text is agreed with the Defense Ministry.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 246, 1104 and n.1'
+- names:
+    id: cal.1962-06-01.west-germany
+    add: []
+    tags:
+    - name:carstens-karl
+    - name:gebhard-von-walther
+    - name:karl-gunther-von-hase
+    - name:ulrich-sahm
+    - name:richard-balken
+    - name:ulrich-scheske
+    - name:franz-pfeffer
+    - name:foertsch-friedrich
+    - name:albert-schnez
+    - name:johannes-steinhoff
+    - name:helmut-bertram
+    - name:hans-joachim-von-hopffgarten
+    - name:rolf-steinhaus
+    - name:johannes-poeppel
+    - name:luitpold-werz
+- edit:
+    id: cal.1962-06-15.europe-and-the-alliance-3
+    base: d1fecced
+    unset:
+    - part_of
+- add-words:
+    id: cal.1962-06-15.europe-and-the-alliance-3
+    after: end
+    words: By Walther's report, Finletter's grounds are that there is no urgent military need, the missiles serving only in a general atomic war, to be fought as one, and American forces can destroy 90 percent of Soviet atomic power even after a surprise, even with the tactical air forces outdated or decimated, and stop or crush any non-nuclear attack; each crew is to be of at least three nations, MC 26/4's non-nuclear goals are not to suffer, and the $2 billion covers ships, infrastructure and some five years' upkeep. Stikker's third step takes in the results of accepting the force wholly, partly or not; he calls the American paper an essential contribution, but one member's view, to be answered by the others and set against NATO's military authorities.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 248, 1114–15 and n.2'
+- to-check:
+    id: cal.1962-06-15.europe-and-the-alliance-3
+    add:
+    - FRUS 1961–63, XIII, 407–411, which prints the instructions Finletter read (cited by [[w.akten-zur-auswartigen-politik]], 1115 n.2)
+- names:
+    id: cal.1962-06-15.europe-and-the-alliance-3
+    add:
+    - Sahm
+    - Walther
+    tags:
+    - name:stikker-dirk-u
+    - name:finletter-thomas-k
+    - name:gebhard-von-walther
+    - name:ulrich-sahm
+- edit:
+    id: cal.1962-06-15.europe-and-the-alliance-7
+    base: 3181b48a
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 248, 1116 and nn.7–9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "7th Army Given Small A-Weapon", *New York Times*, International Edition, June 11, 1962, 1f. (cited by [[w.akten-zur-auswartigen-politik]], 1116 n.7). See [[cal.1962-06-15.europe-and-the-alliance-3]]. Names: Alessandrini, Léger, Schram-Nielsen, de Staercke, Stikker, Walther.'
+    unset:
+    - follows
+- add-words:
+    id: cal.1962-06-09.berlin-and-vienna
+    after: end
+    words: The paper, BQD-M-26 of June 7, is on the nuclear balance and its effects on the Berlin crisis; Scheske forwards it to the NATO mission on June 10.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 256, 1136 and n.6'
+- to-check:
+    id: cal.1962-06-09.berlin-and-vienna
+    add:
+    - Drahterlass 387, VS-Bd. 12306 (206) (cited by [[w.akten-zur-auswartigen-politik]], 1136 n.6)
+- names:
+    id: cal.1962-06-09.berlin-and-vienna
+    add:
+    - Scheske
+    tags:
+    - name:ulrich-scheske
+    - name:grewe-wilhelm
+- add-words:
+    id: cal.1962-06-14.testing
+    after: end
+    words: It adjourns to July 16.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5'
+- to-check:
+    id: cal.1962-06-14.testing
+    add:
+    - '*Documents on Disarmament, 1962*, 865–871 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.5)'
+- to-check:
+    id: cal.1962-07-16.testing
+    add:
+    - '*Documents on Disarmament, 1962*, 865–871 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.5)'
+- cite:
+    id: cal.1962-07-16.testing
+    item: '[[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5'
+- cite:
+    id: cal.1962-09-08.testing
+    item: '[[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5'
+- add-words:
+    id: cal.1962-05-28.west-germany
+    after: end
+    words: The two had been convicted of espionage there.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 253, 1129 and n.6'
+- edit:
+    id: cal.1962-05-28.soviet-union
+    base: 870afef7
+    set:
+      c: 'Khrushchev, opening an Italian industrial exhibition in Moscow, attacks those who create the "so-called Common Market": the EEC aims to hold back Soviet economic growth and will fail ("this tree will die without even having struck root"), and a Community directed against the socialist countries will be defeated.'
+      n: '[[w.akten-zur-auswartigen-politik]], no. 259, 1146 n.12 (the day). [[w.ddf-1962]], I, no. 186, 643 n.2 (from telegrams of May 29). [[w.akten-zur-auswartigen-politik]], no. 277, 1234 n.18. The speech of May 30, which AAPD, no. 277, 1234 n.18, gives with it, is told at [[cal.1962-05-30.european-community]]. To check: Chruschtschow, *Den Krieg verhindern*, 100 (cited by [[w.akten-zur-auswartigen-politik]], 1146 n.12); Moscow telegrams nos. 2404–2406, May 29, not printed (cited by [[w.ddf-1962]], I, 643 n.2). Names: Khrushchev.'
+    kind: correct
+    settles:
+    - 'Check: the substance.'
+    - 'Check: the place.'
+- add-words:
+    id: cal.1962-05-30.european-community
+    after: end
+    words: He calls the EEC a state-capitalist accord of the West European financial oligarchy, a threat to all peoples' interests and to peace, used to strengthen NATO and speed the arms race, and to chain former colonies to the imperialist economies as appendages of their old mother countries.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 259, 1146 n.12'
+- to-check:
+    id: cal.1962-05-30.european-community
+    add:
+    - Kroll's letter report, B 12 (Referat II A 4), Bd. 518E (cited by [[w.akten-zur-auswartigen-politik]], 1146 n.12)
+- add-words:
+    id: cal.1962-05-19.soviet-union
+    after: end
+    words: He is against competing over who will push the button first; the imperialists' arms race breeds great tension, and the world's peoples must not put up with a policy that can plunge it into thermonuclear catastrophe.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 259, 1143 n.5'
+- edit:
+    id: cal.1963-07-25.west-germany
+    base: f101557a
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 232, 1039 n.1. [[w.akten-zur-auswartigen-politik]], no. 270, 1189 n.1 (Schröder saw it July 26). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 446 (Büro Staatssekretär) (cited by [[w.akten-zur-auswartigen-politik]], 1189 n.1). See [[cal.1962-07-02.west-germany-2]]. Names: Carstens, Adenauer, Smirnov, Globke, Schröder. Check: the place.'
+- add-words:
+    id: cal.1963-07-25.west-germany
+    after: end
+    words: Globke sends him "personally", as agreed with the Chancellor, the record of the talk of July 2, 1962, with those of June 6 and Adenauer's note of June 4, 1963; Carstens notes that the Soviet paper of June 21, 1963, is missing and he will ask for it, and passes the set to Schröder.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 270, 1189 n.1'
+- names:
+    id: cal.1963-07-25.west-germany
+    add: []
+    tags:
+    - name:globke-hans
+    - name:carstens-karl
+    - name:adenauer-konrad
+    - name:schroder-gerhard
+- add-words:
+    id: cal.1962-06-19.europe-and-the-alliance-7
+    after: end
+    words: At the military subgroup of the Washington ambassadorial group, under the shadow of a press leak from Paris, Nitze opens with written remarks on how conventional and atomic war differ, preemption, and tactical atomic use, then asks whether any four-power body can still discuss such things freely, appealing for confidence; without it the exchange may not go on.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 260, 1147–48'
+- to-check:
+    id: cal.1962-06-19.europe-and-the-alliance-7
+    add:
+    - Drahtberichte 1784 and 1817, VS-Bd. 2064 (201) and 3519 (AB 700) (cited by [[w.akten-zur-auswartigen-politik]], 1147 nn.2–3)
+- names:
+    id: cal.1962-06-19.europe-and-the-alliance-7
+    add: []
+    tags:
+    - name:nitze-paul
+    - name:lilienfeld-georg-von
+- add-words:
+    id: cal.1962-06-18.berlin-and-vienna-2
+    after: end
+    words: 'It is their fifth exploratory talk. Dobrynin restates the Soviet position: no continuation of the occupation regime in West Berlin, but token four-power, neutral, UN or small NATO and Warsaw Pact contingents; the American access authority unacceptable as against East German sovereignty; without agreement Moscow must sign a treaty with East Germany, Western rights in Berlin not recognized, with no date named.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 259, 1142–43 n.4'
+- cite:
+    id: cal.1962-06-18.berlin-and-vienna-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1164 n.6'
+- to-check:
+    id: cal.1962-06-18.berlin-and-vienna-2
+    add:
+    - Drahtbericht 1829, VS-Bd. 3492 (AB 700); FRUS 1961–63, XV, 177–187 (cited by [[w.akten-zur-auswartigen-politik]], 1142–43 n.4)
+- names:
+    id: cal.1962-06-18.berlin-and-vienna-2
+    add:
+    - Lilienfeld
+    tags:
+    - name:rusk-dean
+    - name:dobrynin-anatoly
+    - name:lilienfeld-georg-von
+- edit:
+    id: cal.1962-06-21.berlin-and-vienna
+    base: 31eb4a5c
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 264, 1164 n.8 (Bahr hands Kempff the record at 8 p.m. on Brandt''s order). [[w.akten-zur-auswartigen-politik]], no. 237, 1062 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 119, VS-Bd. 3940 (II 6); FRUS 1961–63, XV, 189–192 (cited by [[w.akten-zur-auswartigen-politik]], 1164 n.8). Names: Rusk, Brandt, Bahr, Kempff.'
+- add-words:
+    id: cal.1962-06-21.berlin-and-vienna
+    after: end
+    words: 'He tells him of the Soviet-American soundings. Brandt points to the city''s psychological viability through ties to West Germany and the strain of division: every possible effort must be made to ease things for divided families and East Berliners. He raises the danger from growing exchanges of fire at the Wall.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1164 n.8'
+- names:
+    id: cal.1962-06-21.berlin-and-vienna
+    add: []
+    tags:
+    - name:rusk-dean
+    - name:brandt-willy
+    - name:bahr-egon
+    - name:gunther-kempff
+- add-words:
+    id: cal.1962-06-22.west-germany
+    after: end
+    words: He has first a long talk with Adenauer alone, then a working session of about an hour and a half with Adenauer present, and an afternoon one without him of nearly two. They take up also his talks with Dobrynin, the zone's wish for credit, the American Berlin papers and ties to the East; the nuclear question goes in a separate telegram to four embassies.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1164–65 and n.1'
+- cite:
+    id: cal.1962-06-22.west-germany
+    item: '[[w.akten-zur-auswartigen-politik]], no. 261, 1152 n.2'
+- check:
+    id: cal.1962-06-22.west-germany
+    text: 'Check: [[w.akten-zur-auswartigen-politik]], no. 264, 1164 n.2, gives the European tour as June 18–28.'
+- to-check:
+    id: cal.1962-06-22.west-germany
+    add:
+    - FRUS 1961–63, XV, 201–203; FRUS 1961–63, Microfiche Supplement, docs. 356–357 (cited by [[w.akten-zur-auswartigen-politik]], 1164 nn.3, 5)
+- names:
+    id: cal.1962-06-22.west-germany
+    add:
+    - Carstens
+    - Dobrynin
+    - Krapf
+    tags:
+    - name:rusk-dean
+    - name:adenauer-konrad
+    - name:krapf-franz
+    - name:schroder-gerhard
+    - name:carstens-karl
+    - name:dobrynin-anatoly
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-10
+    base: 877ad7dd
+    set:
+      part_of: cal.1962-06-22.west-germany
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-11
+    base: b3ee872f
+    set:
+      part_of: cal.1962-06-22.west-germany
+      follows:
+      - cal.1962-06-22.europe-and-the-alliance-10
+      n: '[[w.akten-zur-auswartigen-politik]], no. 261, 1153. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-22.europe-and-the-alliance-10]]. The order: after [[cal.1962-06-22.europe-and-the-alliance-10]], the record''s sequence. Names: Rusk.'
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-12
+    base: f5ec0ef7
+    set:
+      part_of: cal.1962-06-22.west-germany
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-13
+    base: c462bd6a
+    set:
+      part_of: cal.1962-06-22.west-germany
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-5
+    base: f05ad3c5
+    set:
+      part_of: cal.1962-06-22.west-germany
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-6
+    base: 984d1319
+    set:
+      part_of: cal.1962-06-22.west-germany
+- edit:
+    id: cal.1962-06-22.europe-and-the-alliance-7
+    base: 6073eee8
+    set:
+      part_of: cal.1962-06-22.west-germany
+- edit:
+    id: cal.1962-06-22.west-germany-2
+    base: 5580c92f
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 264, 1173–74 and n.45. [[w.akten-zur-auswartigen-politik]], no. 276, 1228 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-22.west-germany]]. The order: after [[cal.1962-06-22.european-community-2]], the record''s sequence. Names: Rusk, Adenauer, de Gaulle, Schröder.'
+- add-words:
+    id: cal.1962-06-22.west-germany-2
+    after: end
+    words: 'He asks Bonn to press Paris to provide enough divisions for a forward strategy and to take a more active part in NATO, on Berlin and at the Geneva disarmament conference, both of which he raised in Paris. Schröder: the Chancellor''s visit of July 2–8 gives the chance; "we will have to keep on praying." He stresses German trust in America, and asks understanding that Germany, after its history, is not quite so healthy; Rusk says he felt very much at home in Bonn.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1173–74 and n.45'
+- names:
+    id: cal.1962-06-22.west-germany-2
+    add: []
+    tags:
+    - name:rusk-dean
+    - name:schroder-gerhard
+    - name:adenauer-konrad
+    - name:de-gaulle-charles
+- edit:
+    id: cal.1962-06-20.europe-and-the-alliance
+    base: 8c01267a
+    set:
+      n: '[[w.ddf-1962]], I, no. 186, 617, 617 n.2 and 620. [[w.akten-zur-auswartigen-politik]], no. 259, 1142, 1144–45 (Walther: the statement on the paper unplanned, a welcome answer to the bad impression, Finletter evidently having persuaded Rusk). Made public: [[w.ddf-1962]] (1998). Names: Rusk, Norstad, Stikker, Finletter, Kennedy, Walther.'
+    unset:
+    - part_of
+    - follows
+- add-words:
+    id: cal.1962-06-20.europe-and-the-alliance
+    after: end
+    words: By Walther, the sitting, of ambassadors and Stikker only, lasts an hour and a half, on Berlin and the medium-range missiles. Rusk says further that since Kennedy's Ottawa speech the partners have made no proposals, perhaps for want of information, so Washington briefed them at Athens and now tables its paper, no plan or take-it-or-leave-it offer but a basis for consultation, not meant "to kill the idea of the MRBM"; the missile is no toy, so weigh it politically as well as militarily. The United States can strike back after a Soviet first strike, though Europe would suffer gravely even from an unavoidable American first strike; the Americans do all that is humanly possible, whatever the cost, to keep their atomic forces at the needed height; urgency and what can be met pull apart; and conventional forces must be built up, to avoid war.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 259, 1142, 1144–45'
+- names:
+    id: cal.1962-06-20.europe-and-the-alliance
+    add: []
+    tags:
+    - name:rusk-dean
+    - name:kennedy-john-f
+    - name:gebhard-von-walther
+    - name:finletter-thomas-k
+    - name:stikker-dirk-u
+    - name:norstad-lauris
+- edit:
+    id: cal.1962-06-20.berlin-and-vienna-7
+    base: a01c504e
+    set:
+      part_of: cal.1962-06-20.europe-and-the-alliance
+- edit:
+    id: cal.1962-06-20.berlin-and-vienna-8
+    base: 7d60b8f4
+    set:
+      part_of: cal.1962-06-20.europe-and-the-alliance
+      follows:
+      - cal.1962-06-20.berlin-and-vienna-7
+      n: '[[w.akten-zur-auswartigen-politik]], no. 259, 1143–44. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-20.europe-and-the-alliance]]. The order: after [[cal.1962-06-20.berlin-and-vienna-7]], the record''s sequence. Names: Khrushchev, Rusk.'
+- edit:
+    id: cal.1962-06-20.berlin-and-vienna-9
+    base: 08847205
+    set:
+      part_of: cal.1962-06-20.europe-and-the-alliance
+      follows:
+      - cal.1962-06-20.berlin-and-vienna-8
+      n: '[[w.akten-zur-auswartigen-politik]], no. 259, 1145. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-20.europe-and-the-alliance]]. The order: after [[cal.1962-06-20.berlin-and-vienna-8]], the record''s sequence. Names: Boon, Rusk, Walther.'
+- edit:
+    id: cal.1962-06-20.berlin-and-vienna-10
+    base: 08445f1b
+    set:
+      part_of: cal.1962-06-20.europe-and-the-alliance
+      follows:
+      - cal.1962-06-20.berlin-and-vienna-9
+      n: '[[w.akten-zur-auswartigen-politik]], no. 259, 1145–46. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-20.europe-and-the-alliance]]. The order: after [[cal.1962-06-20.berlin-and-vienna-9]], the record''s sequence. Names: Khrushchev, Melas, Rusk, Walther.'
+- edit:
+    id: cal.1962-06-20.berlin-and-vienna-11
+    base: 09b318bb
+    set:
+      part_of: cal.1962-06-20.europe-and-the-alliance
+      follows:
+      - cal.1962-06-20.berlin-and-vienna-10
+      n: '[[w.akten-zur-auswartigen-politik]], no. 259, 1146–47. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-20.europe-and-the-alliance]]. The order: after [[cal.1962-06-20.berlin-and-vienna-10]], the record''s sequence. Names: Khrushchev, Léger, Rusk, de Staercke.'
+- add-words:
+    id: cal.1962-06-21.europe-and-the-alliance
+    after: end
+    words: The Council agrees, in a difficult atmosphere, that all governments need time to answer the American paper, and that before talks resume Norstad is to set out its military side again as SACEUR. Stikker would take the military, financial and political sides in turn, and asks whether, the paper possibly putting the 1957 decision on intermediate missiles, MC 70, the October 1959 working group and MC 26/4 in question, Washington means to revise them all.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 255, 1134–35 n.10'
+- to-check:
+    id: cal.1962-06-21.europe-and-the-alliance
+    add:
+    - Drahtbericht 654, VS-Bd. 1989 (201) (cited by [[w.akten-zur-auswartigen-politik]], 1134–35 n.10)
+- names:
+    id: cal.1962-06-21.europe-and-the-alliance
+    add: []
+    tags:
+    - name:stikker-dirk-u
+    - name:norstad-lauris
+- cite:
+    id: cal.1962-06-14.berlin-and-vienna-3
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1170–71 and n.30'
+- add-words:
+    id: cal.1962-06-21.europe-and-the-alliance-2
+    after: end
+    words: 'Rusk, he reports, heard the known arguments again in Paris: Soutou holds Khrushchev''s apparent moderation is mostly due to the American build-up, not the soundings, and the French still think them dangerous, apt to lead Khrushchev to hope for more concessions bit by bit.'
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1166 n.15'
+- to-check:
+    id: cal.1962-06-21.europe-and-the-alliance-2
+    add:
+    - Drahtbericht 685, VS-Bd. 3941 (II 6) (cited by [[w.akten-zur-auswartigen-politik]], 1166 n.15)
+- names:
+    id: cal.1962-06-21.europe-and-the-alliance-2
+    add:
+    - Soutou
+    - Khrushchev
+    tags:
+    - name:blankenhorn-herbert
+    - name:rusk-dean
+    - name:jean-marie-soutou
+    - name:khrushchev-nikita-s
+- cite:
+    id: cal.1962-03-31.defense-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 246, 1105–06 and n.7'
+- check:
+    id: cal.1962-03-31.defense-2
+    text: 'Check: [[w.akten-zur-auswartigen-politik]], no. 246, 1105–06, gives the words as "We must be prepared to use the nuclear weapons at the start, come what may".'
+- add-words:
+    id: cal.1962-04-02.europe-and-the-alliance-2
+    after: end
+    words: He speaks to the German Society for Foreign Policy.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 246, 1106 and n.9'
+- cite:
+    id: cal.1962-03.europe-and-the-alliance
+    item: '[[w.akten-zur-auswartigen-politik]], no. 246, 1106 and n.8'
+- cite:
+    id: cal.1962-03-10.berlin-and-vienna-3
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1171 and n.32'
+- add-words:
+    id: cal.1962-03-13.west-germany-15
+    after: end
+    words: The case is the exchange of Pripoltsev, a Soviet engineer, for two Heidelberg students.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 253, 1129 and n.7'
+- cite:
+    id: cal.1962-05-05.berlin-and-vienna-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 264, 1165 n.10'
+- add-words:
+    id: cal.1962-06-06.west-germany-5
+    after: end
+    words: This is the "Burgfriedensplan".
+    item: '[[w.akten-zur-auswartigen-politik]], no. 270, 1189–90 and 1193 n.16'
+- add-words:
+    id: cal.1962-05-23.berlin-and-vienna
+    after: end
+    words: By the German account, Wilfried Tews, a schoolboy of fifteen from Erfurt, is gravely wounded escaping through the Spandau ship canal, and in the exchange with a West Berlin patrol covering him the People's policeman Peter Göring is killed and a second badly wounded.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 267, 1182 and n.4'
+- check:
+    id: cal.1962-05-23.berlin-and-vienna
+    text: 'Check: the boy''s age; [[w.akten-zur-auswartigen-politik]], no. 267, 1182 n.4, gives fifteen, the French note thirteen.'
+- to-check:
+    id: cal.1962-05-23.berlin-and-vienna
+    add:
+    - '"Grenzpolizist getötet, Flüchtling verwundet", *Die Welt*, May 24, 1962, 1 (cited by [[w.akten-zur-auswartigen-politik]], 1182 n.4)'
+- names:
+    id: cal.1962-05-23.berlin-and-vienna
+    add:
+    - Tews
+    tags:
+    - name:wilfried-tews
+    - name:peter-goring
+- cite:
+    id: cal.1962-02-28.berlin-and-vienna-2
+    item: '[[w.akten-zur-auswartigen-politik]], no. 260, 1149 n.7'
+- edit:
+    id: cal.1962-06-18.west-germany
+    base: ad153df7
+    set:
+      part_of: cal.1962-06-18.west-germany-5
+      n: '[[w.akten-zur-auswartigen-politik]], no. 208, 945 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Carstens–Smirnov, June 18, 1962, B 2 (Büro Staatssekretär), vol. 85 (cited by [[w.akten-zur-auswartigen-politik]], 945 n.12). See [[cal.1962-05-15.west-germany-7]]. Names: Carstens, Smirnov. Check: the place.'
+    unset:
+    - follows
+- edit:
+    id: cal.1962-05-15.west-germany-9
+    base: fdad726e
+    set:
+      part_of: cal.1962-05-15.west-germany-7
+- edit:
+    id: cal.1962-03-11.west-germany-12
+    base: 37b3caae
+    set:
+      part_of: cal.1962-03-11.west-germany
+- edit:
+    id: cal.1962-06-18.europe-and-the-alliance-6
+    base: 35422ddc
+    set:
+      part_of: cal.1962-06-18.europe-and-the-alliance-5
+      n: '[[w.akten-zur-auswartigen-politik]], no. 256, 1136 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-18.europe-and-the-alliance-5]]. Names: McNamara, Walther.'
+    unset:
+    - follows
+- edit:
+    id: cal.1962-06-15.europe-and-the-alliance-16
+    base: 64a1de3e
+    set:
+      part_of: cal.1962-06-15.europe-and-the-alliance-15
+      n: '[[w.akten-zur-auswartigen-politik]], no. 247, 1113 (Adenauer marks the dilemma with a cross). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-15.europe-and-the-alliance-15]]. Names: Adenauer, de Gaulle, Sahm. Check: the place.'
+    unset:
+    - follows
+- edit:
+    id: cal.1962-06-15.europe-and-the-alliance-17
+    base: b8842ec3
+    set:
+      part_of: cal.1962-06-15.europe-and-the-alliance-15
+- edit:
+    id: cal.1962-06-15.europe-and-the-alliance-18
+    base: 6dec5a13
+    set:
+      part_of: cal.1962-06-15.europe-and-the-alliance-15

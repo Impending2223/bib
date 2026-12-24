@@ -398,6 +398,12 @@ def run(series, only=None):
     from . import oilworld
     for where, msg in oilworld.problems(series):
         add(ERROR, where, msg, "oilworld")
+    # a Congress's maps and rosters, printed at the entry tagged congress:<NN> (congress.py): one entry a Congress
+    # (Dec. 24, 2026: 32 entries of January 1961 so tagged made a page of 62 MB)
+    from . import congress
+    for cid, tag, first in congress.tagged_twice(series):
+        add(ERROR, cid, f"tagged {tag}, as {first} is: the tag prints that Congress's whole roster at the entry, so one "
+                        "entry has it", "congress-tag")
     # the Members' religion (congress/religion-<year>.yaml; tools/bib/religion.py)
     from . import religion
     for where, msg in religion.problems(series):
