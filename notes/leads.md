@@ -4215,3 +4215,17 @@ Undated in the book, for another source:
 - Lansdale's handwritten letter to Gen. Samuel T. Williams, Hoover Institution, Williams Papers (I, doc. 293): `cal.1961-11-28.vietnam-8`.
 - Telegram 927 and airgram A-391 from Warsaw, the 107th Beam-Wang talk (XXII, doc. 78, n.1): `cal.1961-11-28.china`.
 - The Collins of Lansdale's memorandum (XXIII, doc. 81), the drafter Wortzel (XVI, doc. 49) and the drafter Gatch (XIX, doc. 64): FRUS's lists of persons for these documents name none of them: `cal.1961-11-29.cambodia`, `cal.1961-11-29.poland`, `cal.1961-11-29.afghanistan`.
+
+## FRUS Mar. 4-5, 1964 (frus-1964-03-2, Sonnet reader, merged Dec. 24, 2026)
+
+- McCone's talk with Baker on the reconnaissance office (XXXIII, doc. 194 n.1; cal.1964-03-04.intelligence-2, cal.1964-03-12.intelligence): the day. CIA, DCI (McCone) Files, Job 80-B01285A, Transcripts, 18 Feb.-15 Apr. 64, box 7, or the Baker Panel's papers.
+- The NSC 523rd meeting's hour (cal.1964-03-05.vietnam-4): FRUS I, doc. 71 gives 4:30, XXXI, doc. 9, 4:55-5:30 from the President's Daily Diary (used). The Diary itself not reached (discoverlbj.org refused the request).
+- cal.1964-03-09.vietnam-4 (Forrestal to Bundy on Lodge's requests) and cal.1964-03-09.vietnam-2 ([[w.preston-war-council]], 139: Forrestal to Bundy, the same day, on French diplomacy) are perhaps one memorandum: Preston p. 139 and n.25; NSF, Vietnam Country File, vol. V; Declassified Documents, 1978, 128C.
+- Badeau's delivery of Kennedy's draft letter, Oct. 5, 1963 (cal.1963-10-05.egypt): FRUS 1961-63, XVIII, doc. 325's note has more of Nasser's answer (something along its lines "might be possible"; fear of propaganda from other Arab states; whether Israel would accept IAEA safeguards), from telegram 799 from Cairo, Oct. 8. Not told yet.
+- cal.1964-03.egypt (Talbot's visit, "Check: the days"): Talbot saw Nasser on Mar. 3 (FRUS 1964-68, XVIII, docs. 24-25).
+- XVII, doc. 140: the days of Petrescu's and Zhegalin's words: telegrams after 592 from Bucharest.
+- XV, doc. 15 n.2: the day of McGhee's talk with Erhard after de Gaulle's: telegram 2993 from Bonn.
+- XXXIII, docs. 479 and 480: whether they report one Yost-Bunche talk (cal.1964-03-05.cyprus-2).
+- XXXI, doc. 9: FitzGerald's account of Mar. 6 (CIA, DCI Files) may give more of the debate.
+- XVIII, doc. 25: the writing of Johnson's letter to Nasser (doc. 20); Mrs. Kennedy's letter not found.
+- XXVI, doc. 35: the fourth minister at Bangkok on Mar. 3 (Razak, Thanat, Lopez and Subandrio are named).

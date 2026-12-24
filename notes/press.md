@@ -133,3 +133,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-11-24 | *Washington Evening Star* | article (Earl Voss) | the United States urges Diệm to broaden his government | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
 1961-11-24 | *Washington Post* | interview (Vũ Văn Thái) | critical of Diệm | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
 1961-11-24 | *Thoi Bao* (Saigon) | editorial | Nolting's démarche infringes sovereignty | FRUS 1961-63, I, doc. 276, n.2 | frus-1961-11-10
+1964-03-02 | *Pravda* | article | a story on the Romanian leaders' visit to China | FRUS 1964-68, XVII, doc. 140 n.3 | frus-1964-03-2
+1964-03 | Romanian press | reports | first talks in Peking held in a "friendly atmosphere"; the sightseeing after | FRUS 1964-68, XVII, doc. 140 | frus-1964-03-2
+1964-03 | Madrid press | dispatches | on Spain's trade with Cuba, referred to by Alexis Johnson | FRUS 1964-68, XII, doc. 178 | frus-1964-03-2
+1964-03-19 | *The New York Times* | article (Tad Szulc) | Mann at a closed session of the ambassadors' conference; Humphrey's and Morse's reported reaction | FRUS 1964-68, XXXI, doc. 10 | frus-1964-03-2
