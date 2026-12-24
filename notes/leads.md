@@ -4212,3 +4212,12 @@ Undated in the book, for another source:
 - Closed or missing and not seen: Ustinov's draft of Feb. 9 and Serbin's note of Mar. 19, 1963 (III, 1024 n.3); Lesechko's note of May 29 (III, 1031 n.3); Semichastny's note of May 27 on Zhukov (III, 1031 n.5; printed in Karpov, *Marshal Zhukov*, 1999, 608-10, not read).
 - Presidium resolutions and annexes the editors say are closed (III, 1048 n.5, 1049, 1050 nn.15, 17, 1052 n.4, 1054 n.10).
 - Gomułka's reaction to Khrushchev's fall: A. S. Stykalin's publication of the Brezhnev-Andropov note (III, 1057 n.4).
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 11-100 (brezh2a and brezh2b, Sonnet readers, merged Dec. 24, 2026)
+
+- cal.1965-07-17.cuba: the text of Brezhnev's letter to Fidel Castro sent from Bucharest on July 17 (II, 53); the log does not give it.
+- Records of the talks the log only times: Gollan's delegation, June 8 (II, 37); the North Vietnamese, June 9 (II, 37); the conference on the Algerian question, June 23 (II, 43); the Belgian party, July 7 (II, 49); the business of the Presidium sittings of April-July.
+- RGANI, f. 80, op. 1, d. 335, ll. 1-132 (II, 100): the diary itself, for the leaves and the struck names.
+- *Pravda* for the public receptions and visits of Aug.-Dec. 1965: the ambassadors, the DRV (Aug. 27), the Greek and East German delegations.
+- cal.1965-12-29.korea: the North Korean ambassador the record writes "Kim Ben Dik".
+- What "Vodopad" after General Sokolov's name (Nov. 1) and the record's "13/IV" (Sept. 12) mean.
