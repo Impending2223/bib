@@ -5821,3 +5821,7 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1965-01-14.foreign-aid-2: whether the DAC briefing of Jan. 15 met; FRUS's editors found no record (IX, doc. 29).
 - cal.1965-01-06.soviet-union: Cline's notes of the CIA dinner, not found (XIV, doc. 83, n.3).
 - cal.1965-01-11.west-germany-3: Bonn telegram 2530 with President Luebke's statement, not found (XV, doc. 83, n.6).
+
+## FRUS 1964-68, reading list 1965-01-3 (frus-1965-01-3-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-01-3-sonnet.md)
+
+- cal.1965-01-14.jordan-2: the summary of Jan. 15 on Jordan's arms request is not attached in FRUS (XVIII, doc. 121, n.2); Jernegan to Rusk, Mar. 27, 1964, NSAM Files, Lot 72 D 316.
