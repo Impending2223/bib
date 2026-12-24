@@ -5315,9 +5315,15 @@ entries:
     place: maryland
     thread: state-constitutions
     also: [maryland]
-    c: 'Maryland. Agnew signs H.B. 28, the procedures for the constitutional convention: delegates elected without party designation June 13, the convention to open at Annapolis, Md., Sept. 12.'
-    n: 'Agnew, [Statement on the Signing of House Bill 28](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--116.html), Mar. 24, 1967, 83 Archives of Maryland 116–17. [Archives of Maryland, "Constitutional Convention, 1967–1968"](https://www.msa.maryland.gov/msa/speccol/sc2600/sc2685/html/conv1967.html). To check: [[w.callcott-maryland-and-america-1940]]. See [[cal.1966-09-13.state-constitutions-md]]. Names: Agnew.'
-    tags: [state:md, name:agnew-spiro-t, a:place:maryland, a:place:annapolis]
+    c: 'Maryland. Agnew signs H.B. 28, the procedures for the constitutional convention: delegates elected without party designation June 13, the convention to open at Annapolis, Md., Sept. 12.{1} The act followed a two-year study by a 25-member committee Tawes appointed.{2}'
+    n: 'Agnew, [Statement on the Signing of House Bill 28](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--116.html), Mar. 24, 1967, 83 Archives of Maryland 116–17. [Archives of Maryland, "Constitutional Convention, 1967–1968"](https://www.msa.maryland.gov/msa/speccol/sc2600/sc2685/html/conv1967.html). [[w.witcover-white-knight]], 154. To check: [[w.callcott-maryland-and-america-1940]]. See [[cal.1966-09-13.state-constitutions-md]]. Names: Agnew, Tawes.'
+    src:
+      c: 743b0408
+      rows:
+        - 'https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--116.html: 1'
+        - 'https://www.msa.maryland.gov/msa/speccol/sc2600/sc2685/html/conv1967.html: 1'
+        - 'w.witcover-white-knight 154: 2'
+    tags: [state:md, name:agnew-spiro-t, a:place:maryland, a:place:annapolis, name:tawes-j-millard]
     time_range:
       - 1967-03-24T14:00Z
       - 1967-03-24T22:00Z
@@ -7453,3 +7459,45 @@ entries:
     c: Pressure mounts on Romney to drop his moratorium on Vietnam, already eroded by the press; some aides urge him to push Vietnam to the back burner, but he cannot go on charging "political expedience" and then refusing examples.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 196. Check: the month. Names: Romney.'
     tags: [name:romney-george-w]
+  - id: cal.1967-03.maryland
+    when: Mar., after two months in office
+    date: 1967-03
+    at: after 1967-03-25
+    place: annapolis
+    thread: maryland
+    c: Jack Eisen of the *Washington Post* notes the legislature has given Agnew "more legislation, and money to pay for it, than has any session in memory."
+    n: '[[w.witcover-white-knight]], 155. Names: Eisen, Agnew.'
+    tags: [name:jack-eisen, name:agnew-spiro-t]
+  - id: cal.1967-03.open-housing
+    when: Mar.–Apr.
+    date: 1967-03
+    place: annapolis
+    thread: open-housing
+    also: [maryland]
+    follows:
+      - cal.1967-02.open-housing
+    c: Democrats water the bill down; when it faces weakening past Agnew's own wish he lobbies against gutting, sponsors crediting him with six votes, and calls it to the Senate "an important and significant start."
+    n: '[[w.witcover-white-knight]], 158. Names: Agnew. Check: the month.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1967-03.open-housing-4
+    when: Mar.–Apr.
+    date: 1967-03
+    place: annapolis
+    thread: open-housing
+    also: [maryland]
+    follows:
+      - cal.1967-03.open-housing
+    c: 'Senator Meyer Emanuel: "quite a pill to swallow" watching the emasculation; Senator James Clark: it would make not one dwelling available at once, only "a little hope."'
+    n: '[[w.witcover-white-knight]], 158. Names: Emanuel, Clark. Check: the month.'
+    tags: [name:meyer-m-emanuel, name:james-clark-jr]
+  - id: cal.1967-03.open-housing-5
+    when: Mar.–Apr.
+    date: 1967-03
+    place: annapolis
+    thread: open-housing
+    also: [maryland]
+    follows:
+      - cal.1967-03.open-housing
+    c: 'Within ten days both houses pass the bill, rolled back to new buildings of twelve units or more and new subdivisions, permits sought before June 1 exempt, lenders barred from racial discrimination; Agnew: "a solid achievement, not another legislative defeat" that the public will accept.'
+    n: '[[w.witcover-white-knight]], 158. See [[cal.1967-04-21.open-housing-md]]. Names: Agnew. Check: the days of the votes.'
+    tags: [name:agnew-spiro-t]

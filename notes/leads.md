@@ -4818,3 +4818,10 @@ Days and names to fix:
 - The Supreme Court reversal of the Gwynn Oak disorderly-conduct convictions.
 - The Baltimore County Human Relations Commission minutes, 1963–65.
 - Gene Oishi's *Sun* interview with Agnew, April 1968.
+
+## Witcover, White Knight, pp. 116-233 (b18-white-knight-2, merged Dec. 24, 2026)
+
+- The vote for Agnew for Vice President (cal.1968-08-08.elections-1968-miami-15): Witcover 1,120, CQ 1,119.
+- The date of the Order of Ahepa dinner, Mar. 1968 (cal.1968-03.elections-1968-republican-nomination-4), and whether Maryland's caucus was Aug. 3 or Aug. 5 (cal.1968-08-03.elections-1968-miami-8, cal.1968-08-05.elections-1968-miami-8): the press.
+- The inauguration day of Jan. 1967 (cal.1967-01.maryland-3) and the day H. Rap Brown was freed on bond (cal.1967-07.civil-disorders-2): the Baltimore *Sun*.
+- Agnew's news conferences of 1968 (the *Sun*, the Baltimore *News-American*) and the Gallup release of July 29, 1968.

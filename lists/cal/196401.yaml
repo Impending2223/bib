@@ -22455,8 +22455,13 @@ entries:
     place: maryland
     thread: elections-1964
     also: [desegregation-public-places, maryland]
-    c: 'Disturbed by Wallace''s threat in the Democratic primary, Agnew speaks at a testimonial dinner for Senator Brewster: many Marylanders angry at lie-ins and false charges of police brutality threaten to turn to Wallace; do not encourage bigotry by backing him; vote Brewster and show displeasure with Johnson in November. Calm moderates of both races are needed.'
-    n: '[[w.witcover-white-knight]], 103. Names: Agnew, Brewster, Wallace, Johnson. Check: the day; before the May 19 primary.'
+    c: 'Disturbed by Wallace''s threat in the Democratic primary, Agnew speaks at a testimonial dinner for Senator Brewster: many Marylanders angry at lie-ins and false charges of police brutality threaten to turn to Wallace; do not encourage bigotry by backing him; vote Brewster and show displeasure with Johnson in November. Calm moderates of both races are needed.{1} He is on the winning side only just, Wallace taking 43 percent.{2}'
+    n: '[[w.witcover-white-knight]], 103, 119. Names: Agnew, Brewster, Wallace, Johnson. Check: the day; before the May 19 primary.'
+    src:
+      c: 739bd418
+      rows:
+        - 'w.witcover-white-knight 103: 1'
+        - 'w.witcover-white-knight 119: 2'
     tags: [ok:fields-time, name:agnew-spiro-t, name:brewster-daniel-b, name:wallace-george-c, name:johnson-lyndon-b, state:md]
   - id: cal.1964.maryland-5
     when: 1964 or earlier
@@ -22538,3 +22543,90 @@ entries:
     c: 'Towson. The human relations commission, under Iglehart, unanimously asks Agnew and the council for a committee with Baltimore city to study open housing. Agnew refuses: occupancy cannot be legislated without invading constitutional privacy. Councilman Wallace A. Williams praises it: if he sticks to it he can be elected governor.'
     n: '[[w.witcover-white-knight]], 108. Names: Agnew, Iglehart, Williams.'
     tags: [name:agnew-spiro-t, name:francis-iglehart, name:wallace-a-williams, state:md]
+  - id: cal.1964-01.elections-1964-14
+    when: Jan.
+    date: 1964-01
+    place: towson
+    thread: elections-1964
+    also: [maryland, republican-party]
+    c: 'Agnew urges Baltimore County Republicans to endorse neither Goldwater nor Rockefeller: neither is "the moderate course of progressive Republicanism"; the uncommitted should wait for a candidate who shuns labels and can command a majority.'
+    n: '[[w.witcover-white-knight]], 118. Names: Agnew, Goldwater.'
+    tags: [name:agnew-spiro-t, name:goldwater-barry-m]
+  - id: cal.1964-01.elections-1964-15
+    when: Jan.
+    date: 1964-01
+    place: towson
+    thread: elections-1964
+    also: [maryland, republican-party]
+    follows:
+      - cal.1964-01.elections-1964-14
+    c: 'Eliot P. Hurd, Baltimore County Republican chairman, against Agnew: an elected official should not tell voters not to make up their minds; "Who gives a damn about what goes on in Cambridge?" (the Ripon Society). Conservatives take Agnew''s antilabel talk for a smoke screen hiding a liberal.'
+    n: '[[w.witcover-white-knight]], 118. Names: Hurd, Agnew.'
+    tags: [name:eliot-p-hurd, name:agnew-spiro-t]
+  - id: cal.1964.maryland-14
+    when: 1964, spring
+    date: '1964'
+    at: before 1964-03-20
+    place: towson
+    thread: maryland
+    also: [elections-1964, republican-party]
+    c: Against Fife Symington's Goldwater delegation Agnew plans a $25-a-plate testimonial dinner for early May to fund the primary for delegates; tickets sold, he cancels it on winning from Symington a coalition delegation uncommitted to any candidate.
+    n: '[[w.witcover-white-knight]], 118. Names: Agnew, Symington.'
+    tags: [name:agnew-spiro-t, name:symington-j-fife-jr]
+  - id: cal.1964.maryland-15
+    when: 1964, after the dinner
+    date: '1964'
+    at: after 1964-05-01
+    place: towson
+    thread: maryland
+    also: [republican-party]
+    follows:
+      - cal.1964.maryland-14
+    c: Hurd resigns as county chairman, charging that Agnew builds a liberal organization around the regular party and that the canceled dinner took in an estimated $30,000, "his war chest in 1966." He demands to know where the money went.
+    n: '[[w.witcover-white-knight]], 119. Names: Hurd, Agnew.'
+    tags: [name:eliot-p-hurd, name:agnew-spiro-t, ok:fields-time]
+  - id: cal.1964.elections-1968-wallace
+    when: 1964, after the convention, to 1968
+    date: '1964'
+    at: after 1964-08-01
+    thread: elections-1968-wallace
+    also: [maryland]
+    c: 'Wallace long afterward claims that only chicanery denied him the Maryland primary of 1964; in the 1968 campaign he tells crowds again and again of election night: "any time they say they gonna re-cap-it-u-late on you, you better watch out!"'
+    n: '[[w.witcover-white-knight]], 119. Names: Wallace.'
+    tags: [name:wallace-george-c]
+  - id: cal.1964.elections-1964-primaries-2
+    when: 1964, after the Cleveland governors
+    date: '1964'
+    at: after 1964-06-01
+    thread: elections-1964-primaries
+    also: [republican-party]
+    c: Nixon, professing disinterest, quietly fuels stop-Goldwater efforts in hope the party will turn to him, and antagonizes everybody.
+    n: '[[w.witcover-white-knight]], 119. Names: Nixon. Check: the time within the year.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1964.maryland-16
+    when: 1964, end
+    date: '1964'
+    at: after 1964-11-01
+    place: towson
+    thread: maryland
+    c: 'Agnew''s county future looks dim: urban renewal beaten, the public-accommodations bill barely passed and headed to a referendum it loses, integrationists and segregationists on him, dump-site protests, an income-tax grouse, a county still heavily Democratic with its split easing.'
+    n: '[[w.witcover-white-knight]], 121. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1964.maryland-17
+    when: 1964, end
+    date: '1964'
+    at: after 1964-12-01
+    place: towson
+    thread: maryland
+    c: Agnew again weighs a judgeship. A leading Democrat suggests to Governor Tawes that Agnew, appointed to the bench, would not run for governor; Tawes reportedly replies, "Who's Agnew?"
+    n: '[[w.witcover-white-knight]], 121. Names: Agnew, Tawes. Check: the year the Democrat went to Tawes.'
+    tags: [name:agnew-spiro-t, name:tawes-j-millard]
+  - id: cal.1964.elections-1968-nixon
+    when: '1964'
+    date: '1964'
+    at: before 1964-12
+    place: saigon
+    thread: elections-1968-nixon
+    c: 'Nixon and Lodge, cool since 1960, first talk in over two years in Lodge''s Saigon office: Lodge says the stories of afternoon naps in the 1960 campaign "weren''t true"; Nixon only stares, a long silence, by an aide present.'
+    n: '[[w.witcover-white-knight]], 218–219. Names: Nixon, Lodge. Check: the year, between 1963 and 1967, Lodge ambassador.'
+    tags: [name:nixon-richard-m, name:lodge-henry-cabot, ok:fields-time]
