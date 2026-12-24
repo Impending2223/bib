@@ -5716,3 +5716,17 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1960.open-housing-5, cal.1968.desegregation-schools-3: the years, and the Richmond and Pasadena opposition; look in the school boards' records.
 - cal.1966.elections-1966-21: the year and occasion of Reagan's South Carolina remark; Boyarsky, *Rise of Ronald Reagan*, 205.
 - [[w.hosang-racial-propositions]], 24-37 and parts of 105-129: searched, not read.
+
+## Ambrose, Nixon, vol. 2, pp. 11-132 (b18-ambrose-2, merged Dec. 24, 2026; notes/book-checks/ambrose-nixon.md)
+
+- The Nixon Vice-Presidential Papers, Eisenhower Library, Seaton Papers and Mundt Papers items the notes name (registered as witnesses).
+- Third reader: Cannon, *Reagan*, Ewald, *Eisenhower the President*, and Ambrose, *Nixon: The Education of a Politician*, have no card; registered as witnesses, not held (pp. 119-127 notes, p. 116 n.31).
+- The letters and press items of the notes to chapters four to six are registered as witnesses, none read.
+- cal.1966-02.elections-1966-2: Ambrose (vol. 2, 61) gives "They don't like me, but they tolerate me" without a date (cited on the entry).
+- cal.1965.vietnam-2: the date and source of Johnson's San Francisco warning and Fulbright's "piss-ant country" (vol. 2, 78).
+- cal.1965.vietnam-3: the date of Rusk's Munich likeness (vol. 2, 78).
+- cal.1962-11-09.republican-party: Smathers on Nixon and Rebozo (p. 14); Hess's words (p. 14); Klein on the receiving lines (p. 15).
+- cal.1963-10-31.antisubversion: the date of Otepka's refusal to clear Walt Rostow (p. 29); Gill, *The Ordeal of Otto Otepka*.
+- cal.1967-12-20.elections-1968-nixon: the day and paper of Nixon's words on open housing (p. 124).
+- cal.1968-01.elections-1968-nixon-4: the date of David Eisenhower's letter (p. 131).
+- cal.1963-11.assassination: Marina Oswald's testimony, for the date; the calendar has nothing of it under April 1963.

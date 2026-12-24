@@ -3378,13 +3378,13 @@ entries:
     thread: republican-party
     also: [vietnam]
     c: '*Meet the Press*, NBC. Nixon, back from four days in Saigon: Johnson''s talk of negotiation "has the effect of prolonging the war"; the objective "a free and independent South Vietnam with no reward and no appeasement of aggressors"; more air and sea power against the North.{1} Asked whether he still wants to be President: "I am a very practical man"; the Presidency seeks the man; whoever is chosen in 1968, "very probably ... not going to be me," must be able to win; he feels responsible for the loss of 1960 and the party''s weakness, and works to build it up.{2}'
-    n: '[[w.nixon-rn]], 271; [[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-01-26.vietnam]]. Names: Nixon, Johnson. Check: the day; Nixon puts the program after his return from Saigon in September, and the Library of Congress''s inventory of the program has him on Sept. 12 and Nov. 21.'
+    n: '[[w.nixon-rn]], 271; [[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-01-26.vietnam]]. Names: Nixon, Johnson, Chotiner. Check: the day; Nixon puts the program after his return from Saigon in September, and the Library of Congress''s inventory of the program has him on Sept. 12 and Nov. 21.'
     src:
       c: 2f9237d8
       rows:
         - 'w.nixon-rn 271: 1'
         - 'w.witcover-resurrection-of-richard-nixon 115: 1, 2'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:saigon, a:polity:rvn]
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:saigon, a:polity:rvn, name:chotiner-murray-m]
   - id: cal.1965-09-12.vietnam-force-levels
     when: Sept. 12
     date: '1965-09-12'
@@ -3515,6 +3515,19 @@ entries:
     c: The Central Committee's managing office proposes dachas for retired first secretaries and other leading party workers, and a month's salary of material aid to all first secretaries of obkoms, krai committees and republics' central committees.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 127–28 (the editors'' nn.103–104). Made public: 2016. Check: the place.'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1965-09-12.republican-party-2
+    when: Sept. 12
+    date: '1965-09-12'
+    thread: republican-party
+    also: [vietnam]
+    part_of: cal.1965-09-12.republican-party
+    c: 'On *Meet the Press*: Nixon is more optimistic than eighteen months ago, foreseeing military victory in "two or three years of intensive activity"; asks bombing of military targets around Hanoi, a naval blockade of Haiphong and perhaps 200,000 men; "victory" a settlement like Korea''s in 1953, South Vietnam independent and secure, no "liberation" of the North.'
+    n: '[[w.ambrose-nixon]], vol. 2, 69. See [[cal.1965-09-12.republican-party]]. Names: Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Chotiner, later: Nixon felt the party had been good to him and had to help it as a national leader; that it helped Nixon politically was "a calculated risk he''d have to take" ([[w.ambrose-nixon]], vol. 2, 69).'
+    tags: [name:nixon-richard-m]
   - id: cal.1965-09-13.vietnam
     when: Sept. 13
     date: '1965-09-13'
@@ -9314,8 +9327,13 @@ entries:
     place: tokyo
     thread: vietnam
     also: [elections-1968-nixon]
-    c: 'Tokyo and Saigon. Nixon in Tokyo, taking in Johnson by inference: "constant repetition by the United States of a desire to negotiate prolongs the war in Vietnam"; in Saigon he calls peace overtures "loose talk."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 115. See [[cal.1965-09-12.republican-party]]. Names: Nixon, Johnson. Check: the days.'
+    c: 'Tokyo and Saigon. Nixon in Tokyo, taking in Johnson by inference: "constant repetition by the United States of a desire to negotiate prolongs the war in Vietnam"; in Saigon he calls peace overtures "loose talk."{1} Antiwar demonstrators in the United States "create grave miscalculations in North Vietnam and Communist China as to the will and to the unity of the United States"; the President''s willingness to negotiate is "a sign of weakness that has actually prolonged the war."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 115; [[w.ambrose-nixon]], vol. 2, 68. See [[cal.1965-09-12.republican-party]]. Names: Nixon, Johnson. Check: the days.'
+    src:
+      c: d0f78443
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 115: 1'
+        - 'w.ambrose-nixon vol. 2, 68: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1965-09.maryland
     when: Sept.
@@ -9345,3 +9363,19 @@ entries:
     c: 'Republican leaders meeting assure Agnew of party endorsement, nearly by default, if he runs for governor. To the press: he will "seriously consider" it if a Democratic primary fight looks imminent in early 1966, holding himself open also for county executive or nothing.'
     n: '[[w.witcover-white-knight]], 123. Names: Agnew.'
     tags: [name:agnew-spiro-t]
+  - id: cal.1965-09.press-and-broadcasting-4
+    when: Sept.
+    date: 1965-09
+    thread: press-and-broadcasting
+    also: [vietnam]
+    c: 'The *New York Times*, an editorial: Nixon is "off base" in opposing a settlement with concessions by both sides, chases the "illusion of unconditional surrender by North Vietnam", and the remarks are "tragically harmful."'
+    n: '[[w.ambrose-nixon]], vol. 2, 69. To check: *New York Times*, Sept. 8, 1965 (cited by [[w.ambrose-nixon]], vol. 2, 69 n.30). Names: Nixon. Check: the day.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1965-09.vietnam-4
+    when: Sept.
+    date: 1965-09
+    thread: vietnam
+    part_of: cal.1965-09.vietnam-3
+    c: Saigon. Nixon, after talks with American and South Vietnamese officials in three days in South Vietnam, says talk of "negotiations that would reward aggression" encourages the enemy, discourages friends and confuses neutrals; 125,000 troops will be enough; calls again for more bombing and predicts two or three more years of war.
+    n: '[[w.ambrose-nixon]], vol. 2, 69. See [[cal.1965-09.vietnam-3]]. Names: Nixon, Johnson. Check: the day.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b]

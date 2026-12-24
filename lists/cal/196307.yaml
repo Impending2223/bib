@@ -9623,12 +9623,14 @@ entries:
     place: frankfurt
     thread: republican-party
     also: [elections-1964]
-    c: 'Frankfurt. Nixon on Rockefeller''s statement, by the UPI: "the extreme right wing is behind Senator Goldwater now. But I do not think he is one of them and I am sure he must regard them as a liability just as I do."'
-    n: '[[w.white-suite-3505]], 176. See [[cal.1963-07-14.elections-1964]]. Names: Nixon, Goldwater, Rockefeller. Check: the day.'
+    c: 'Frankfurt. Nixon on Rockefeller''s statement, by the UPI: "the extreme right wing is behind Senator Goldwater now. But I do not think he is one of them and I am sure he must regard them as a liability just as I do."{1} Nixon repeats the theme in Budapest: Goldwater "should not allow such people to have any part in his campaign."{2}'
+    n: '[[w.white-suite-3505]], 176; [[w.ambrose-nixon]], vol. 2, 23. See [[cal.1963-07-14.elections-1964]]. Names: Nixon, Goldwater, Rockefeller. Check: the day.'
     src:
-      c: cda627ab
+      c: 781093e1
       rows:
-        - 'w.white-suite-3505 176: all'
+        - 'w.white-suite-3505 176: 1'
+        - 'w.ambrose-nixon vol. 2, 23: 2'
+        - 'w.ambrose-nixon vol. 2, 23: 1, 2'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson, a:place:frankfurt]
   - id: cal.1963-07.republican-party-congress
     when: July, after the 14th
@@ -10960,3 +10962,31 @@ entries:
         - 'Scott Moore (later): Agnew set up the commission mainly "to get the heat off his back." ([[w.witcover-white-knight]], 83).'
         - 'Feingold (later): Agnew resented deadlines and threats and "ordinarism" made any departure in dress, grooming, speech or tactics offend him. ([[w.witcover-white-knight]], 78–79).'
     tags: [name:agnew-spiro-t, name:michael-g-holofcener, name:david-price, state:md]
+  - id: cal.1963-07.berlin-and-vienna-2
+    when: July
+    date: 1963-07
+    place: berlin
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    c: 'Nixon in Berlin, some two weeks after Kennedy''s visit, at a press conference that draws a dozen reporters: no belief that Khrushchev has "mellowed"; the United States should "use its power to seek German unification and the extension of freedom to the nations of Eastern Europe." Nixon, at first sight of the Wall, is appalled.'
+    n: '[[w.ambrose-nixon]], vol. 2, 23–24. To check: *New York Times*, July 26, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 24 n.39); July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.34). Names: Nixon, Kennedy, Khrushchev. Check: the day.'
+    tags: [ok:fields-at, name:nixon-richard-m, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1963-07.testing-4
+    when: July, mid
+    date: 1963-07
+    at: before 1963-07-11
+    place: paris
+    thread: testing
+    also: [republican-party]
+    c: Nixon from Paris, as the test ban treaty is initialed in Moscow, announces support and urges Republican senators to vote for ratification, the treaty having been first proposed by Eisenhower four years before.
+    n: '[[w.ambrose-nixon]], vol. 2, 23. To check: *New York Times*, July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.35). Names: Nixon, Eisenhower. Check: the day.'
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+  - id: cal.1963-07.europe-and-the-alliance-2
+    when: July
+    date: 1963-07
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france, testing]
+    c: In the summer, Paris, the Élysée. Nixon lunches with de Gaulle. Nixon speaks up for a United States of Europe, which de Gaulle does not take up, then suggests the United States share its atomic secrets with France; de Gaulle says he might then sign the test ban treaty. China, NATO and other matters. De Gaulle, in a toast, says Nixon has had hard defeats but will play a great role "in a top capacity."
+    n: '[[w.ambrose-nixon]], vol. 2, 23–24. To check: [[w.nixon-rn]], 248 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.36); Nixon, *Leaders*, 62 (cited by [[w.ambrose-nixon]], vol. 2, 24 n.38). Names: Nixon, de Gaulle. Check: the day.'
+    tags: [ok:fields-at, name:nixon-richard-m, name:de-gaulle-charles]
