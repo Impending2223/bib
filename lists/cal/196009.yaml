@@ -4786,10 +4786,10 @@ entries:
     thread: elections-1960-kennedy
     follows:
       - cal.1960-09-06.farm
-    c: 'Seattle, the Civic Auditorium.{1} Kennedy: the people "want this country to begin to move again."{2} The crowd below expectations, 500 to 600 seats short of 5,800, by the Times.{3} The advance work in Washington and Oregon "atrocious," by White''s account.{4} Asked by the reporter Bill Buskirk how he will answer attacks on his Catholicism, above all in the South, Kennedy says some will never vote for him, but he does not believe "that anyone would throw away their vote by voting for me or against me because of my religion, rather than the things for which I might stand."{5}'
+    c: 'Seattle, the Civic Auditorium.{1} Kennedy: the people "want this country to begin to move again."{2} The crowd below expectations, 500 to 600 seats short of 5,800, by the Times.{3} The advance work in Washington and Oregon "atrocious," by White''s account.{4} Asked by the reporter Bill Buskirk how he will answer attacks on his Catholicism, above all in the South, Kennedy says some will never vote for him, but he does not believe "that anyone would throw away their vote by voting for me or against me because of my religion, rather than the things for which I might stand."{5} He says it is an unfortunate fact that peace can be secured only by preparing for war, and quotes Churchill: "We arm to parley".{6}'
     n: 'Speech of Senator John F. Kennedy, Civic Auditorium, Seattle, WA, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa) (Sept. 6, 1960). "Kennedy Pledges ''Fight for Peace,''" [*New York Times*, Sept. 8, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html), at 1, 24. [[w.white-making-of-the-president]], 258 (the advance work, "particularly in Washington and Oregon," atrocious; no stop or day); [[w.kallina-kennedy-v-nixon]], 103 (the advance work in Oregon and Washington "atrocious" by the admission of Kennedy''s admirers; no stops or days); [[w.communications-freedom-of-communications-part]], 134–36 (the speech); [[w.cq-weekly-report]], Jan. 13, 1961, 41; [[w.gellman-campaign-of-the-century]], 175. To check: *Freedom of Communications*, pt. 1, 123, 137 and 1285–89 (cited by [[w.gellman-campaign-of-the-century]], 175 n.19); [[w.aapd-1961]], no. 24, 104 n.11. See [[cal.1960-09-05.elections-1960]], [[cal.1960-09-06.elections-1960-kennedy]]. Names: Kennedy, Buskirk.'
     src:
-      c: 71cd2a11
+      c: 2ed4525e
       rows:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
         - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
@@ -4798,89 +4798,8 @@ entries:
         - 'w.communications-freedom-of-communications-part 134–36: 1'
         - 'w.cq-weekly-report Jan. 13, 1961, 41: 2'
         - 'w.gellman-campaign-of-the-century 175: 5'
+        - 'w.aapd-1961 no. 24, 104 n.11: 6'
     tags: [name:kennedy-john-f, state:wa, city:seattle, a:place:seattle, a:place:oregon, name:bill-buskirk]
-    conflict:
-      - field: c
-        ours: 'Seattle, the Civic Auditorium. Kennedy: the people "want this country to begin to move again." The crowd below expectations, 500 to 600 seats short of 5,800, by the Times. The advance work in Washington and Oregon "atrocious," by White''s account. Asked by the reporter Bill Buskirk how he will answer attacks on his Catholicism, above all in the South, Kennedy says some will never vote for him, but he does not believe "that anyone would throw away their vote by voting for me or against me because of my religion, rather than the things for which I might stand."'
-        theirs: 'Seattle, the Civic Auditorium. Kennedy: the people "want this country to begin to move again." The crowd below expectations, 500 to 600 seats short of 5,800, by the Times. The advance work in Washington and Oregon "atrocious," by White''s account. He says it is an unfortunate fact that peace can be secured only by preparing for war, and quotes Churchill: "We arm to parley".'
-        base: 'Seattle, the Civic Auditorium. Kennedy: the people "want this country to begin to move again." The crowd below expectations, 500 to 600 seats short of 5,800, by the Times. The advance work in Washington and Oregon "atrocious," by White''s account.'
-        from: git merge lists/cal/196009.yaml
-      - field: cuts
-        ours:
-          -
-            - 30
-            - '1'
-          -
-            - 94
-            - '2'
-          -
-            - 171
-            - '3'
-          -
-            - 246
-            - '4'
-          -
-            - 564
-            - '5'
-        theirs:
-          -
-            - 30
-            - '1'
-          -
-            - 94
-            - '2'
-          -
-            - 171
-            - '3'
-          -
-            - 246
-            - '4'
-          -
-            - 375
-            - '5'
-        base:
-          -
-            - 30
-            - '1'
-          -
-            - 94
-            - '2'
-          -
-            - 171
-            - '3'
-          -
-            - 246
-            - '4'
-        from: git merge lists/cal/196009.yaml
-      - field: src
-        ours:
-          c: 71cd2a11
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
-            - 'w.white-making-of-the-president 258: 3'
-            - 'w.kallina-kennedy-v-nixon 103: ?'
-            - 'w.communications-freedom-of-communications-part 134–36: 1'
-            - 'w.cq-weekly-report Jan. 13, 1961, 41: 2'
-            - 'w.gellman-campaign-of-the-century 175: 5'
-        theirs:
-          c: 8add9192
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
-            - 'w.white-making-of-the-president 258: 3'
-            - 'w.kallina-kennedy-v-nixon 103: ?'
-            - 'w.communications-freedom-of-communications-part 134–36: 1'
-            - 'w.aapd-1961 no. 24, 104 n.11: 5'
-        base:
-          c: 76a872bf
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-civic-auditorium-seattle-wa: 1'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 2'
-            - 'w.white-making-of-the-president 258: 3'
-            - 'w.kallina-kennedy-v-nixon 103: ?'
-            - 'w.communications-freedom-of-communications-part 134–36: 1'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-06.congo-lumumba
     when: Sept. 6
     date: '1960-09-06'

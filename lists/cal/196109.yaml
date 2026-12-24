@@ -1913,57 +1913,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d96: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d97: 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 210, 953 n.4: ?'
+        - 'w.aapd-1961 no. 327, 1345 n.15: 1'
     tags: [name:tito-josip-broz, name:kennan-george-f, name:khrushchev-nikita-s]
     aliases: [cal.1961-09-03.yugoslavia-3]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 321
-            - '1'
-          -
-            - 588
-            - '2'
-          -
-            - 643
-            - '3'
-        theirs:
-          -
-            - 265
-            - '3'
-          -
-            - 321
-            - '4'
-          -
-            - 588
-            - '2'
-        base:
-          -
-            - 321
-            - '1'
-          -
-            - 588
-            - '2'
-        from: git merge lists/cal/196109.yaml
-      - field: src
-        ours:
-          c: fa4be5a6
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d96: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d97: 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 210, 953 n.4: ?'
-        theirs:
-          c: ff0be8a5
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d96: 3, 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d97: 2'
-            - 'w.aapd-1961 no. 327, 1345 n.15: 4'
-        base:
-          c: ff0be8a5
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d96: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d97: 2'
-        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09-03.cyprus
     when: Sept. 3
     date: '1961-09-03'

@@ -9,6 +9,7 @@ STYLE (keep it):
       edit: [[old words, new words], ...]      on the other side's new units, before they are joined
       drop: [[start of its unit, start of the standing unit that tells it], ...]   its sources go to that unit's part
       stand: [[old words, new words], ...]     on the standing side's line
+      gone: [part numbers]     parts of the other side that the standing side moved to another entry: their rows go too
     A base unit the other side reworded or left out stands as the standing side has it, and is printed ("reworded").
  3. A row of the other side's claim map follows its parts: to the standing parts that hold the same units, and to the new
     ones. One source on both sides: its parts are the two lists together.
@@ -95,6 +96,7 @@ def join(e, ch):
         cuts[-1][0], run = len(line), n if n is not None else ""
     if any(not x[2] for x in edits):
         raise SystemExit(f"{e['id']}: edit finds nothing: " + "; ".join(x[0] for x in edits if not x[2]))
+    to.update({str(x): [] for x in ch.get("gone") or []})
     every = {a: list(dict.fromkeys(n for _, n in A)), b: list(dict.fromkeys(m for v in to.values() for m in v))}
     rows, order = {}, []
     for k in (a, b):
@@ -107,7 +109,7 @@ def join(e, ch):
                 if x == "all":
                     new = every[k]
                 elif x.isdigit() and k == b:
-                    new = to.get(x) or (every[b] if set(to) == {None} else None)
+                    new = to[x] if x in to else every[b] if set(to) == {None} else None
                     if new is None:
                         raise SystemExit(f"{e['id']}: a row names a part the line has not: {r}")
                 else:
@@ -116,6 +118,8 @@ def join(e, ch):
     out = []
     for key in order:
         v = rows[key]
+        if not v:
+            continue
         nums = sorted((x for x in v if x.isdigit()), key=int)
         rest = [x for x in v if not x.isdigit() and not (x == "?" and nums)]
         out.append(f"{key}: {', '.join(nums + rest)}")
