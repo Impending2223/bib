@@ -5829,3 +5829,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The record of the Rusk–Couve discussion of October 1963 (FRUS 1964–68, I, doc. 113 n.2), Department of State, Secretary's Memoranda of Conversation, Lot 65 D 330: the day (cal.1963-10.vietnam-diplomacy).
 - *American Foreign Policy: Current Documents, 1964*, 835–839 (FRUS 1964–68, XII, doc. 29 n.2): Rusk's SEATO statement and the communiqué (cal.1964-04-13.vietnam-diplomacy).
 - Turkey's abrogation of the 1930 treaty and Makarios's denunciation of the alliance treaties: the days (cal.1964-04-10.cyprus-7, -8).
+
+## FRUS of Apr. 14-16, 1964 (frus-1964-04-5, merged Dec. 24, 2026)
+
+- cal.1964-04-16.cyprus: the attaché's airgram C-84, not found (FRUS XVI, doc. 34 n.2).
+- cal.1964-04-16.trade: the list of items attached to the NSC record, not found (FRUS IX, doc. 154 n.3).
+- cal.1964-04-08.portugal: the texts of Johnson's and Garin's remarks, not found (FRUS XII, doc. 150 n.4).
+- cal.1964-04-16.vietnam-6: no record found of the Apr. 18 meeting with McNamara (FRUS I, doc. 117 n.4).
+- cal.1963-03-20.intelligence: the year of Bundy's memorandum (FRUS X, doc. 27 prints 1963 beside a March 12 memorandum of 1964).
