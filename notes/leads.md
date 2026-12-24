@@ -4032,3 +4032,31 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - Kabinettsprotokolle 1960 and 1961, not reached (cited for the Jan. 25 and 30, 1961, cabinet talks and the war weapons bill, pp. 72-87). With [[cal.1961-01-25.west-germany-4]] and [[cal.1961-01-30.west-germany]].
 - Bundesgesetzblatt 1961, I, 444-450, the War Weapons Control Act, not read. With [[cal.1961-04-20.west-germany-3]].
+
+## Documents diplomatiques français 1960, tome I, nos. 218-270, those of order 2 (ddf-1960-1o2f, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2f-sonnet.md)
+### Unsourced or undated (no source read dates them)
+- cal.1960-05-19.britain-6 to britain-9: the days of Gaitskell's stand, the Trades Union Council's invitation (and whether the May 26 meeting was held), Barber's answer to the Liberal leader, and the pamphlet Wind of Change (no. 223, 692-693). Look in Hansard and The Times.
+- cal.1960-05-21.testing-2: whether the fuller French disarmament paper went to the four partners on May 30 (no. 228, 709). Look in FRUS 1958-60, III.
+- cal.1960-06-14.egypt-2: the day Egypt and Britain resumed relations, which Weber mentions (no. 267, 811).
+
+## Documents diplomatiques français 1960, tome I, nos. 273-310, those of order 2 (ddf-1960-1o2g, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2g-sonnet.md)
+### Records not yet read
+- The Melun proceedings (June 25-29, 1960), printed in DDF 1960, tome II. With [[cal.1960-06-30.france]].
+- *New York Times*, June 29 (Sulzberger) and June 30 (editorial), *Washington Post*, June 27, and *Chicago Sun-Times*, June 26 (Sevareid), cited through no. 310 and not read. With [[cal.1960-06-29.africa]], [[cal.1960-06-30.africa-14]], [[cal.1960-06-27.africa-3]] and [[cal.1960-06-26.africa-6]].
+- The unprinted telegrams the notes name (rows in inbox/witnesses/2026-12-23-ddf-1960-1o2g-sonnet.yaml, none read).
+
+## Documents diplomatiques français 1960, tome I, nos. 168-215, those of order 2 (ddf-1960-1o2e, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2e-sonnet.md)
+### Records not yet read
+- Chambon's Hanoi dispatches 216 of Mar. 1 and 437 of Apr. 18, not found by the editors (no. 215, 616-617); dispatch 521 of May 5 is analysed under no. 290. With [[cal.1960-03-01.vietnam-2]] and [[cal.1960-04-18.vietnam-4]].
+
+## Documents diplomatiques français 1960, tome I, nos. 129-164, those of order 2 (ddf-1960-1o2d, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1o2d-sonnet.md)
+### Dates to check
+- The conference on the property of the former AOF: "Thursday, 19 March" 1960 was a Saturday. With [[cal.1960-03-19.africa-9]].
+- The Bobo-Dioulasso meeting of the Entente: Mar. 8-9 or 8-11. With [[cal.1960-03-08.ivory-coast]].
+- Yugoslavia's oral claims on the *Slovenija*: Apr. 2 or 3. With [[cal.1960-04-03.yugoslavia]].
+- The Hungarian amnesty: declared Mar. 31, the decree published Apr. 1. With [[cal.1960-03-31.comecon]].
+- The National Assembly's vote on Title XII: May 11 or 12. With [[cal.1960-05-12.africa-2]].
+### Persons
+- Whether Lamrani of the Office chérifien des phosphates (no. 162) is Mohamed Karim-Lamrani, and is the Lamrani of Ibrahim's cabinet (no. 29), as the volume's index has it.
+### Records not yet read
+- The unprinted Brussels, Léopoldville, Belgrade, Tunis, Addis Ababa, Conakry and Geneva telegrams and despatches, and the *Le Monde* issues of 1960 (rows in inbox/witnesses/2026-12-23-ddf-1960-1o2d-sonnet.yaml, none read).

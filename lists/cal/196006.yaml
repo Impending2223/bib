@@ -209,13 +209,14 @@ entries:
     follows:
       - cal.1960-06-01.thailand-3
     part_of: cal.1960-06-01.thailand
-    c: 'Herter: at Paris Khrushchev held a fixed line, perhaps doubted at home, and threatens no action; Peking cheered and may probe; 97 ambassadorial talks gained nothing.{1} He set aside recognizing Peking as dangerous: it would risk giving up Western positions in the Far East, mean giving up Formosa, and bring grave repercussions in South Korea and South Vietnam.{2}'
-    n: '[FRUS 1958–60, XVI, doc. 62](https://history.state.gov/historicaldocuments/frus1958-60v16/d62) (circular telegram 1507, Washington, June 1, 10:35 p.m.; Secret; drafted by Anderson, signed Herter). [[w.ddf-1960]], I, no. 258, 789 n.1. Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-06-01.thailand]]. Names: Khrushchev, Herter.'
+    c: 'Herter: at Paris Khrushchev held a fixed line, perhaps doubted at home, and threatens no action; Peking cheered and may probe; 97 ambassadorial talks gained nothing.{1} He set aside recognizing Peking as dangerous: it would risk giving up Western positions in the Far East, mean giving up Formosa, and bring grave repercussions in South Korea and South Vietnam.{2} Herter presumes Moscow deliberately wanted the Paris meeting to fail, though its real reasons are unknown.{3}'
+    n: '[FRUS 1958–60, XVI, doc. 62](https://history.state.gov/historicaldocuments/frus1958-60v16/d62) (circular telegram 1507, Washington, June 1, 10:35 p.m.; Secret; drafted by Anderson, signed Herter). [[w.ddf-1960]], I, no. 258, 789 n.1. [[w.ddf-1960]], I, no. 306, 922. Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-06-01.thailand]]. Names: Khrushchev, Herter.'
     src:
-      c: 6fa8c58c
+      c: b5e0dd90
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d62: 1'
         - 'w.ddf-1960 I, no. 258, 789 n.1: 2'
+        - 'w.ddf-1960 I, no. 306, 922: 3'
     tags: [name:khrushchev-nikita-s, name:herter-christian-a, a:place:paris, a:place:peking]
   - id: cal.1960-06-01.thailand-4
     when: June 1
@@ -619,6 +620,23 @@ entries:
     c: De Gaulle receives Houphouët-Boigny, Prime Minister of Ivory Coast.
     n: '[[w.ddf-1960]], I, no. 251, 764 n.1. Followed June 3 by the audience of the four heads of the Entente. See [[cal.1960-06-01.africa-7]]. Names: de Gaulle, Houphouët-Boigny.'
     tags: [name:de-gaulle-charles, name:houphouet-boigny-felix, polity:ci, polity:fr]
+  - id: cal.1960-06-01.cameroon
+    when: June 1
+    date: '1960-06-01'
+    place: bonn
+    thread: cameroon
+    also: [west-germany, france]
+    c: Seydoux telegraphs on the various German projects for Cameroon.
+    n: '[[w.ddf-1960]], I, no. 249, 758 n.5, 759 (telegrams 2158–2163 from Bonn, not printed). Made public: [[w.ddf-1960]] (1995). Names: Seydoux.'
+    tags: [name:seydoux-de-clausonne-francois-fornier]
+  - id: cal.1960-06-01.west-germany
+    when: June 1
+    date: '1960-06-01'
+    place: bonn
+    thread: west-germany
+    also: [togo, cameroon, france]
+    c: The French embassy at Bonn reports on French–West German cooperation in Togo and Cameroun.
+    n: '[[w.ddf-1960]], I, no. 202, 566 n.1. Telegrams 2158–2163, not reproduced. Made public: [[w.ddf-1960]] (1995).'
   - id: cal.1960-06-02.economy
     when: June 2
     date: '1960-06-02'
@@ -950,8 +968,12 @@ entries:
     also: [south-asia]
     follows:
       - cal.1960-06-02.thailand
-    c: The SEATO Council closes with a communiqué. It notes intensified Communist subversion, insurgency and terror in the Treaty area and the threat of armed aggression, and reaffirms unity and the UN Charter. It welcomes Wilton of Australia as chief of the Military Planning Office, succeeding Thornton, and Ahsan of Pakistan as deputy; approves a U.S. proposal to study an institute of tropical and subtropical agriculture; turns the cholera project into a medical research laboratory; asks Sarasin to remain Secretary-General to the 1963 conference, which he accepts; and accepts Thailand's invitation to meet at Bangkok in March 1961.
-    n: '*Department of State Bulletin*, June 20, 1960, pp. 986–87 (the communiqué, June 2). See [[cal.1960-05-31.thailand]]; [[cal.1960-06-02.thailand]]. Names: Sarasin.'
+    c: The SEATO Council closes with a communiqué. It notes intensified Communist subversion, insurgency and terror in the Treaty area and the threat of armed aggression, and reaffirms unity and the UN Charter. It welcomes Wilton of Australia as chief of the Military Planning Office, succeeding Thornton, and Ahsan of Pakistan as deputy; approves a U.S. proposal to study an institute of tropical and subtropical agriculture; turns the cholera project into a medical research laboratory; asks Sarasin to remain Secretary-General to the 1963 conference, which he accepts; and accepts Thailand's invitation to meet at Bangkok in March 1961.{1} Sarasin's new term runs to January 1964.{2}
+    n: '*Department of State Bulletin*, June 20, 1960, pp. 986–87 (the communiqué, June 2). [[w.ddf-1960]], I, no. 306, 923. See [[cal.1960-05-31.thailand]]; [[cal.1960-06-02.thailand]]. Names: Sarasin.'
+    src:
+      c: 281858bc
+      rows:
+        - 'w.ddf-1960 I, no. 306, 923: 1, 2'
     tags: [name:sarasin-pote, a:polity:au, a:polity:pk, a:polity:th, a:place:bangkok]
   - id: cal.1960-06-02.cambodia-3
     when: By June 2
@@ -1348,8 +1370,15 @@ entries:
     place: paris
     thread: european-community
     also: [britain]
-    c: Profumo, British Minister of State, tells the WEU Assembly at Paris that the government is surely ready, despite all that has passed, to reconsider Britain's joining Euratom and the Coal and Steel Community.
-    n: '[[w.aapd-1961]], no. 56, 242 n.31. [[w.ddf-1960]], I, no. 276, 834 n.1. Names: Profumo.'
+    c: Profumo, British Minister of State, tells the WEU Assembly at Paris that the government is surely ready, despite all that has passed, to reconsider Britain's joining Euratom and the Coal and Steel Community.{1} He makes it conditional on a trade agreement between the Six and the Seven, within the wider problem of European unity.{2}
+    n: '[[w.aapd-1961]], no. 56, 242 n.31. [[w.ddf-1960]], I, no. 276, 834 n.1. [[w.ddf-1960]], I, no. 266, 810 n.1. [[w.ddf-1960]], I, no. 286, 859. Names: Profumo.'
+    src:
+      c: 759ffd6f
+      rows:
+        - 'w.aapd-1961 no. 56, 242 n.31: 1'
+        - 'w.ddf-1960 I, no. 276, 834 n.1: 1'
+        - 'w.ddf-1960 I, no. 266, 810 n.1: 2'
+        - 'w.ddf-1960 I, no. 286, 859: 1, 2'
     tags: [name:john-profumo]
   - id: cal.1960-06-02.africa-algeria-morocco
     when: June 2
@@ -1377,7 +1406,7 @@ entries:
     thread: testing
     also: [france, soviet-union]
     c: 'Gromyko summons Dejean and hands him Khrushchev''s letter to de Gaulle with an eight-page plan on general and complete disarmament, as to the Ten and other governments, India''s Ambassador already received. The letter: recent events have only strengthened Soviet resolve; the plan, prepared for Paris, answers the Assembly''s resolution of Nov. 20, 1959, and goes to all governments; the arms race runs to catastrophe; the plan, prepared for Paris, takes up French views on the carriers of nuclear weapons and others'' proposals; its first stage would ban and destroy all carriers, and with that go foreign bases and troops; later stages ban nuclear and other mass weapons and dissolve armies, savings aiding underdeveloped countries; it doubts the West wants disarmament, its plan being control without disarmament, spying; it sets out detailed controls and wants the Ten to examine it first. He asks French support.'
-    n: '[[w.ddf-1960]], I, no. 247, 752–754 (Dejean, June 2); [[w.ddf-1960]], I, no. 248, 754–757 (the letter, June 2, in translation). Made public: [[w.ddf-1960]] (1995). Publication from June 3 intended; Dejean expects Khrushchev to comment at a press conference next day. The words: "les puissances occidentales proposent un contrôle sans désarmement". See [[cal.1960-06-02.testing]]. Names: Khrushchev, de Gaulle, Gromyko, Dejean.'
+    n: '[[w.ddf-1960]], I, no. 247, 752–754 (Dejean, June 2); [[w.ddf-1960]], I, no. 248, 754–757 (the letter, June 2, in translation). [[w.ddf-1960]], I, no. 307, 925. Made public: [[w.ddf-1960]] (1995). Publication from June 3 intended; Dejean expects Khrushchev to comment at a press conference next day. The words: "les puissances occidentales proposent un contrôle sans désarmement". See [[cal.1960-06-02.testing]]. Names: Khrushchev, de Gaulle, Gromyko, Dejean.'
     tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, name:gromyko-andrei, name:dejean-maurice, polity:ussr, polity:fr, polity:in]
   - id: cal.1960-06-02.testing-4
     when: June 2
@@ -1398,8 +1427,14 @@ entries:
     also: [france]
     follows:
       - cal.1960-05-18.africa-6
-    c: The Senate of the Community ratifies the revision of Title XII, in a night sitting.
-    n: '[[w.gaulle-discours-et-messages-3]], 239 (the editors'' headnote, "en séance de nuit"); [[w.gaulle-discours-et-messages-3]], chronology, 1960.'
+    c: The Senate of the Community ratifies the revision of Title XII, in a night sitting.{1} The vote is 205 to 8.{2}
+    n: '[[w.gaulle-discours-et-messages-3]], 239 (the editors'' headnote, "en séance de nuit"); [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 154, 430 n.1.'
+    src:
+      c: 2e0a12fe
+      rows:
+        - 'w.gaulle-discours-et-messages-3 239: ?'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1'
+        - 'w.ddf-1960 I, no. 154, 430 n.1: 2'
     time_range:
       - 1960-06-02T21:00Z
       - 1960-06-02T23:00Z
@@ -1412,8 +1447,13 @@ entries:
     thread: thailand
     also: [laos, australia-new-zealand]
     part_of: cal.1960-06-02.thailand
-    c: 'Nash: military plans should carry no political implications, with political directives given only when SEATO is called to act; secrecy is hard, since logistics means approaching oil distributors, and Communist use of leaks would do great harm. Governments that condemn all opposition as anti-communism drive people into subversion and should be persuaded otherwise. Nash welcomes U.N. intervention and Hammarskjöld''s steps in Laos: what Laos lacks is not arms but competent administration; no clear Communist aggression has been shown, only use of just discontent. Herter answers that plans must be ready: open aggression is easy to decide on, subversion far more delicate.'
-    n: '[[w.ddf-1960]], I, no. 261, 795–797. Made public: [[w.ddf-1960]] (1995). Names: Nash, Hammarskjöld, Herter.'
+    c: 'Nash: military plans should carry no political implications, with political directives given only when SEATO is called to act; secrecy is hard, since logistics means approaching oil distributors, and Communist use of leaks would do great harm. Governments that condemn all opposition as anti-communism drive people into subversion and should be persuaded otherwise. Nash welcomes U.N. intervention and Hammarskjöld''s steps in Laos: what Laos lacks is not arms but competent administration; no clear Communist aggression has been shown, only use of just discontent. Herter answers that plans must be ready: open aggression is easy to decide on, subversion far more delicate.{1} Herter adds that the circumstances in which the military plans would be used cannot be foreseen.{2}'
+    n: '[[w.ddf-1960]], I, no. 261, 795–797. [[w.ddf-1960]], I, no. 306, 922–923. Made public: [[w.ddf-1960]] (1995). Names: Nash, Hammarskjöld, Herter.'
+    src:
+      c: f713fca0
+      rows:
+        - 'w.ddf-1960 I, no. 261, 795–797: 1'
+        - 'w.ddf-1960 I, no. 306, 922–923: 2'
     tags: [name:nash-walter, name:hammarskjold-dag, name:herter-christian-a]
     time_range:
       - 1960-06-02T10:00Z
@@ -1531,6 +1571,28 @@ entries:
     c: '*Izvestia* calls the recent cantonal elections in Algeria a tragicomic piece of staging.'
     n: '[[w.ddf-1960]], I, no. 299, 904 n.4. Check: whether this is the *Izvestia* editorial of June 4 that Dejean names (904); the editors date these words June 2.'
     tags: [polity:ussr]
+  - id: cal.1960-06-02.west-germany
+    when: June 2
+    date: '1960-06-02'
+    time: '1960-06-02T22:00:00Z'
+    place:
+      - paris
+      - bonn
+    thread: west-germany
+    also: [togo, cameroon, france]
+    c: 'Couve de Murville to Seydoux: Scherpenberg''s account of German cooperation with France in Togo and Cameroon rests on a misunderstanding, the Auswärtiges Amt having in effect begun consulting when it told the Embassy its Cameroon projects. No formal procedure, but Germany asked for French agreement and proposed cooperation; France, by its rights and the length of its aid, has priority, without treating Germany as a junior. Keep each side''s autonomy visible and the talks confidential, but act together, Tunisia the model.'
+    n: '[[w.ddf-1960]], I, no. 249, 758–759 (telegrams 3309–3314, Paris, 11 p.m.). Made public: [[w.ddf-1960]] (1995). No special machinery, but frequent contacts, ad hoc meetings and closer work at Yaoundé and Lomé (759). Instructions on the Bonn telegrams 2158–2163 follow separately. Names: Couve de Murville, Seydoux, Scherpenberg.'
+    tags: [name:couve-de-murville-maurice, name:seydoux-de-clausonne-francois-fornier, name:scherpenberg-albert-h-van]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-02.european-community-2
+    when: By June 2
+    date: '1960-06-02'
+    place: paris
+    thread: european-community
+    also: [britain, france]
+    c: 'Arthur Conte, French Socialist deputy, asks the WEU Assembly at Paris what part the WEU might play in developing cooperation between Britain and the Six: it could bridge the Seven and the Community, with Britain a full member of Euratom.'
+    n: '[[w.ddf-1960]], I, no. 266, 810 n.1. The session opened May 31. Names: Conte. Check: the day.'
+    tags: [name:arthur-conte]
   - id: cal.1960-06-03.china-leadership
     when: June 3
     date: '1960-06-03'
@@ -2150,6 +2212,46 @@ entries:
     c: 'De Gaulle closes the Community Senate''s session at the Luxembourg Palace: the constitutional change it voted lets independent states share in the Community, which takes a new form but not a new spirit, cooperation organized among states; the Executive Council and the Senate will change, but the meetings of those responsible must go on, the Senate''s periodic contacts among delegates of the Assemblies of France, Madagascar and the African republics with them.'
     n: 'Closing speech to the Senate of the Community, June 3, 1960, [[w.gaulle-discours-et-messages-3]], 239–40. The Senate ceases with the changes ([[w.gaulle-discours-et-messages-3]], 239, the editors'' headnote). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1960-06-03.cameroon
+    when: June 3
+    date: '1960-06-03'
+    place: paris
+    thread: cameroon
+    also: [west-germany, france]
+    follows:
+      - cal.1960-06-01.cameroon
+    c: Paris sends Bonn its instructions on the German projects for Cameroon.
+    n: '[[w.ddf-1960]], I, no. 249, 759 n.2 (telegrams 3315–3318, not printed). Made public: [[w.ddf-1960]] (1995). Sent also to Yaoundé.'
+  - id: cal.1960-06-03.testing
+    when: June 3
+    date: '1960-06-03'
+    place: paris
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1960-06-02.testing
+    c: 'A Quai d''Orsay note on the Soviet plan of June 2: better presented and fuller than that of September 1959; Moscow had seen its position weak, especially for the United Nations, and needed something new. It aims to put France in a delicate position and split the West, by putting French points first. Too early to judge whether it wants real talks: control will decide, on which past Soviet statements deceived until pressed. It sets out the plan''s changes on delivery vehicles, bases, space, secrets, timing and control.'
+    n: '[[w.ddf-1960]], I, no. 252, 767–768 (note I). Made public: [[w.ddf-1960]] (1995). It borrows the British idea of peacekeeping (768).'
+    tags: [ok:name-untagged]
+  - id: cal.1960-06-03.testing-2
+    when: June 3
+    date: '1960-06-03'
+    place: paris
+    thread: testing
+    also: [france, united-nations]
+    part_of: cal.1960-06-03.testing
+    c: 'The note''s changes: all means of delivery destroyed from the first stage, unlike France''s progressive cuts, tied to the return of foreign forces and the end of foreign bases; a ban on special space devices, tied to keeping nuclear-capable ships and aircraft home; no transfer of nuclear secrets; four years, but replaceable, with a report to the Security Council after stage one; contingents for the Council; control organs only after signature, a poor first sign.'
+    n: '[[w.ddf-1960]], I, no. 252, 768–770. Made public: [[w.ddf-1960]] (1995). The control question should be the French effort first when Geneva resumes.'
+  - id: cal.1960-06-03.testing-3
+    when: June 3
+    date: '1960-06-03'
+    place: paris
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1960-06-03.testing
+    c: 'A second note on the French delegation at Geneva: the plan too complex and vague to judge; the first sessions to explore it and Soviet intentions, above all on control, the West meanwhile concerting something more positive. Test Moscow with conditional commitments, up to a conditional signature, pending an agreed and working control. Foreign forces are a matter of security, not disarmament, to be withdrawn as disarmament advances; the French concept differs profoundly from the Soviet plan.'
+    n: '[[w.ddf-1960]], I, no. 252, 770–771 (note II). Made public: [[w.ddf-1960]] (1995). The day is printed "3(?) juin", the date illegible; the filed copy ends in the passage on forces. Check: the day.'
   - id: cal.1960-06-04.china-leadership
     when: June 4–6
     date: '1960-06-04'
@@ -2595,6 +2697,69 @@ entries:
     c: 'The Americans'' chronology: May 4, "a surprise in reserve", the choice to use the incident perhaps made May 3 by the Central Committee; secret meetings from May 6 or 7, how to act at Paris settled between May 9 and 13, the Berlin message of May 9 through Vinogradov still assuming a summit, the break only on May 11 or 12, as he admitted at Gorky Park, Khrushchev coming early in hope of isolating the Americans, which Western solidarity defeated. He was bound by Moscow''s decision to break, shown when, after Eisenhower suspended the flights, he spoke of insult, demanded apologies and cancelled the visit. He seems not to want a separate peace with East Germany, fearing war; new diplomatic proposals expected within six to eight months. No decisive turn, though the Soviets could be carried by their own propaganda to a real change.'
     n: '[[w.ddf-1960]], I, no. 255, 779–780 (telegrams 2771–2781). Made public: [[w.ddf-1960]] (1995). Bohlen stressed the United States felt the Western solidarity keenly. The Chinese having hinted Eisenhower outwitted him, he now paints him as childish; State attributes his fierce attacks on Eisenhower to his speaking first to the Communist world, and to diminishing Eisenhower before the Asian peoples about to receive him. Names: Khrushchev, Bohlen, Eisenhower, Vinogradov.'
     tags: [name:khrushchev-nikita-s, name:bohlen-charles-e, name:eisenhower-dwight-d, name:vinogradov-sergei-aleksandrovich, polity:us, polity:ussr, polity:ddr]
+  - id: cal.1960-06-04.morocco
+    when: June 4
+    date: '1960-06-04'
+    place: rabat
+    thread: morocco
+    also: [france]
+    c: 'Parodi: a week after the new government, Morocco is hard to judge and worrying. The King''s decision surprised nearly all: he drops his arbiter''s role and engages the monarchy in the struggle, ill-timed now that the parties have revived and the country has voted twice; opponents call the Ibrahim government''s dismissal a palace intrigue of Moulay Hassan''s. Still, the King''s prudence, the Prince''s talent and able technicians are assets, and France can help against unemployment. He also reports on the opposition''s strength, Ben Barka and Bouabid, and the Prince''s conduct.'
+    n: '[[w.ddf-1960]], I, no. 254, 775–776 (telegrams 2886–2893, Rabat, received 6:06 p.m.; restricted). Made public: [[w.ddf-1960]] (1995). Sent to Madrid and Tunis. The new government has announced a program against unemployment. Names: Parodi, Mohammed V, Hassan, Ibrahim, Ben Barka, Bouabid.'
+    tags: [name:alexandre-parodi, name:mohammed-v, name:hassan-ii, name:abdallah-ibrahim, ok:fields-time, name:ben-barka-mehdi, name:abderrahim-bouabid]
+  - id: cal.1960-06-04.morocco-2
+    when: June 4
+    date: '1960-06-04'
+    place: rabat
+    thread: morocco
+    also: [france]
+    part_of: cal.1960-06-04.morocco
+    c: 'Parodi: the elections confirmed the opposition''s strength in the large coastal towns. On the left, Ben Barka runs an antimonarchist campaign from Paris, while Bouabid works to part the King from his son for a national union government under an independent, perhaps Bekkai; the King seems already uneasy at both Ben Barka''s propaganda and his son''s impulses, the experiment perhaps costing him the throne.'
+    n: '[[w.ddf-1960]], I, no. 254, 775–776. Made public: [[w.ddf-1960]] (1995). Names: Parodi, Ben Barka, Bouabid, Bekkai, Mohammed V, Hassan.'
+    tags: [name:ben-barka-mehdi, name:abderrahim-bouabid, name:mbarek-bekkai, name:mohammed-v, name:hassan-ii, name:alexandre-parodi]
+  - id: cal.1960-06-04.morocco-3
+    when: June 4
+    date: '1960-06-04'
+    place: rabat
+    thread: morocco
+    also: [africa-algeria-morocco, france]
+    part_of: cal.1960-06-04.morocco
+    c: 'Parodi: to journalists the Prince seems drunk with power and fixed on Ben Barka; his wish to control services such as the BEPI and officials'' appointments already causes friction, with Bekkai especially; authorizing the UGTM, which Douiri can hardly give up and the rest and the King oppose, will divide the cabinet; in foreign affairs, his own domain, beware his taste for intricate manoeuvres: he would broker an Algerian peace and a de Gaulle–King meeting crowned by an accord on the bases, and perhaps seek Arab nationalist credentials.'
+    n: '[[w.ddf-1960]], I, no. 254, 776. Made public: [[w.ddf-1960]] (1995). Names: Hassan, Ben Barka, Bekkai, Douiri, Mohamed V, de Gaulle.'
+    tags: [name:hassan-ii, name:ben-barka-mehdi, name:mbarek-bekkai, name:mhammed-douiri, name:mohammed-v, name:de-gaulle-charles, name:alexandre-parodi]
+  - id: cal.1960-06-04.morocco-4
+    when: By June 4
+    date: '1960-06-04'
+    thread: morocco
+    c: The National Union of Popular Forces, backed by the Moroccan Labor Union, has for some weeks taken ever more vigorous positions, and its drawing toward the Popular Movement worries the King.
+    n: '[[w.ddf-1960]], I, no. 254, 775 n.3. Names: Mohammed V. Check: the weeks.'
+    tags: [name:mohammed-v]
+  - id: cal.1960-06-04.testing
+    when: June 4
+    date: '1960-06-04'
+    place: paris
+    thread: testing
+    also: [france]
+    c: 'Couve de Murville receives Moch on the Soviet plan. Couve: sent to all heads of state, it does not look serious, but a wholly negative attitude would be unwise; Moch at Geneva should ask the Russians for clarification without commitment, not take the plan as a base or amend it; Khrushchev''s recent conduct toward the United States suggests no real wish for disarmament, and France need not follow the Americans but should not flaunt agreement with Moscow. Couve also sets the plan against French ideas and the Western answer.'
+    n: '[[w.ddf-1960]], I, no. 256, 780–781 (note of the Political Director, Lucet). Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville, Moch, Khrushchev, Lucet.'
+    tags: [name:couve-de-murville-maurice, name:moch-jules, name:khrushchev-nikita-s, name:lucet-charles-e]
+  - id: cal.1960-06-04.testing-2
+    when: June 4
+    date: '1960-06-04'
+    place: paris
+    thread: testing
+    also: [france, united-nations]
+    part_of: cal.1960-06-04.testing
+    c: 'Couve: the Soviet plan is far from the French ideas, which began with study of control of delivery vehicles; better not set a new Western plan against the Soviet one, despite British and American keenness, agreement with the allies being very hard; if the Americans table one alone, France can support it without formal commitment; prolong the discussion, which can give no concrete result, until the adjournment before the United Nations.'
+    n: '[[w.ddf-1960]], I, no. 256, 781. Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville.'
+    tags: [name:couve-de-murville-maurice]
+  - id: cal.1960-06-04.west-germany
+    when: June 4
+    date: '1960-06-04'
+    place: bonn
+    thread: west-germany
+    also: [togo, cameroon, france]
+    c: The French embassy at Bonn reports on French–West German cooperation in Togo and Cameroun.
+    n: '[[w.ddf-1960]], I, no. 202, 566 n.1. Telegrams 2215–2217, not reproduced. Made public: [[w.ddf-1960]] (1995).'
   - id: cal.1960-06-05.china-leadership
     when: June 5
     date: '1960-06-05'
@@ -2862,6 +3027,15 @@ entries:
     c: The World Federation of Trade Unions' secretariat, facing loss of control of the council, holds an emergency meeting. The Soviet delegate says the points of disagreement may go unwritten. A resolution is reached that the Chinese side takes to be "better than we had thought."
     n: '[[w.lin-yunhui-wutuobang-yundong]], 578 and 578 n.129 (the interview with Zhu Tingguang 朱庭光, June 5, 2002; the book gives no day). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]]). To check: Shen Zhihua and Li Danhui''s interview with Zhu Tingguang, June 5, 2002 (cited by Lin Yunhui, 578 n.129). See [[cal.1960-06-05.china-moscow-1960]]. Check: the day of the emergency meeting.'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-06-05.ivory-coast
+    when: June 5
+    date: '1960-06-05'
+    place: paris
+    thread: ivory-coast
+    also: [france, africa]
+    c: 'Paris. At a cocktail party Houphouët-Boigny says he will not negotiate agreements with France before the Entente states'' independence and their candidacies to the UN: the renewed Community was made outside them, against their wish for a federation. He asks why the procedure used for Mali and Madagascar is refused them, though they would readily hold a referendum, sure of its result.'
+    n: '[[w.ddf-1960]], I, no. 310, 935 n.1. Names: Houphouët-Boigny.'
+    tags: [name:houphouet-boigny-felix]
   - id: cal.1960-06-06.governors-ia
     when: June 6
     date: '1960-06-06'
@@ -3376,6 +3550,14 @@ entries:
     c: Tennessee closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:tn]
+  - id: cal.1960-06-06.morocco
+    when: June 6
+    date: '1960-06-06'
+    thread: morocco
+    also: [mauritania]
+    c: Moktar Ould Bah, a Mauritanian who fled, is named director of Moroccan radio.
+    n: '[[w.ddf-1960]], I, no. 301, 906–907 (among defectors given high office). See [[cal.1960-06-11.morocco-2]]. Names: Ould Bah.'
+    tags: [name:moktar-ould-bah]
   - id: cal.1960-06-07.elections-1960
     when: June 7
     date: '1960-06-07'
@@ -4406,8 +4588,13 @@ entries:
     date: '1960-06-08'
     thread: latin-america-argentina
     also: [jewish-diaspora, middle-east]
-    c: Argentina, by note to Israel, demands Eichmann's return and the punishment of those responsible for the violation of Argentine law.
-    n: '"Argentina Asked to End Nazi Case," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 8.'
+    c: Argentina, by note to Israel, demands Eichmann's return and the punishment of those responsible for the violation of Argentine law.{1} It threatens, failing that, a complaint to the Security Council for violating its territory.{2}
+    n: '"Argentina Asked to End Nazi Case," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 8. [[w.ddf-1960]], I, no. 273, 819 n.2.'
+    src:
+      c: '62175896'
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 1'
+        - 'w.ddf-1960 I, no. 273, 819 n.2: 2'
     tags: [a:polity:ar, a:polity:il]
   - id: cal.1960-06-08.elections-1960-rockefeller
     when: June 8–9
@@ -5041,6 +5228,24 @@ entries:
     c: 'Ar Rai Al Amm prints its envoy Salim Malek''s report from the United States: deep discontent the Tangier conference stirred in African circles in Washington and New York at American support, "more and more clearly and insolently," for French policy in Africa, Algeria and North Africa; many African diplomats in Washington are charged with a démarche on it to the Department and Cabot Lodge.'
     n: '[[w.ddf-1960]], I, no. 259, 794. Names: Malek, Lodge.'
     tags: [name:salim-malek, name:lodge-henry-cabot, ok:fields-place]
+  - id: cal.1960-06-08.tunisia
+    when: June 8
+    date: '1960-06-08'
+    place: paris
+    thread: tunisia
+    also: [france]
+    follows:
+      - cal.1960-05-27.tunisia
+    c: 'Habib Bourguiba junior, the Secretary General being away, tells the Political Director at the Quai d''Orsay the La Marsa story: Bourguiba answered the May 27 communication, read as asking him to take an initiative, by sending him back; Tunisia still offers to replace the wall with one opening wider views from the Residence; it now asks whether France will agree a new line. Boegner was to return at once, and more than ten days have passed: unease remains.'
+    n: '[[w.ddf-1960]], I, no. 260, 794–795 (telegrams 2121–2124 to Tunis, Paris, June 9, 2:45 p.m.; restricted). Made public: [[w.ddf-1960]] (1995). Bourguiba junior adds that Tunis is grateful France has kept the affair apart from the other questions. Names: Bourguiba junior, Bourguiba, Boegner, Carbonnel.'
+    tags: [name:bourguiba-habib-jr, name:bourguiba-habib-ben-ali, name:boegner-jean-marc, name:eric-de-carbonnel, name:lucet-charles-e]
+  - id: cal.1960-06-08.africa-4
+    when: June 8
+    date: '1960-06-08'
+    thread: africa
+    also: [france]
+    c: The constitutional law revising Title XII is published in the *Journal officiel*.
+    n: '[[w.ddf-1960]], I, no. 154, 430 n.1. Check: the place.'
   - id: cal.1960-06-09.economy
     when: June 9
     date: '1960-06-09'
@@ -5863,8 +6068,14 @@ entries:
     place: paris
     thread: france
     also: [britain]
-    c: 'De Gaulle to Macmillan, answering his letter of May 25, a copy sent to Eisenhower: as the Foreign Ministers agreed at Washington, they should meet often, each naming a high official to prepare agendas; to these, from time to time, meetings of the three heads, which he thinks essential. But strategy must be added: talks by the military representatives in the Standing Group at Washington, outside its regular deliberations; at times the Chiefs of Staff or Defense Ministers; and the tripartite meetings themselves.'
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 182](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d182) (Paris; the letter to Eisenhower covering the copy; it reached the White House June 13 and Eisenhower at Manila June 15). Names: de Gaulle, Macmillan, Eisenhower.'
+    c: 'De Gaulle to Macmillan, answering his letter of May 25, a copy sent to Eisenhower: as the Foreign Ministers agreed at Washington, they should meet often, each naming a high official to prepare agendas; to these, from time to time, meetings of the three heads, which he thinks essential. But strategy must be added: talks by the military representatives in the Standing Group at Washington, outside its regular deliberations; at times the Chiefs of Staff or Defense Ministers; and the tripartite meetings themselves.{1} To Eisenhower, covering the copy: the Foreign Ministers at Washington envisaged an organization very close to Macmillan''s, and for now it is best to take up Macmillan''s suggestions.{2}'
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 182](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d182) (Paris; the letter to Eisenhower covering the copy; it reached the White House June 13 and Eisenhower at Manila June 15). [[w.ddf-1960]], I, no. 263, 804–805 (the letter to Macmillan). [[w.ddf-1960]], I, no. 263, 803–804. Names: de Gaulle, Macmillan, Eisenhower.'
+    src:
+      c: caf3d72f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d182: 1'
+        - 'w.ddf-1960 I, no. 263, 804–805: ?'
+        - 'w.ddf-1960 I, no. 263, 803–804: 2'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:eisenhower-dwight-d, a:place:washington]
   - id: cal.1960-06-10.china
     when: June 10
@@ -6619,10 +6830,16 @@ entries:
     when: June 10
     date: '1960-06-10'
     thread: morocco
-    also: [france]
-    c: Le Monde prints Moulay Hassan's interview setting out his government's positions on the questions pending with France; his responsibilities, the Crown Prince says, lead him to an "intransigent attitude."
-    n: '[[w.ddf-1960]], I, no. 264, 805 n.1. Names: Hassan.'
-    tags: [name:hassan-ii]
+    also: [france, africa-algeria-morocco]
+    c: 'Le Monde prints Moulay Hassan''s interview setting out his government''s positions on the questions pending with France; his responsibilities, the Crown Prince says, lead him to an "intransigent attitude."{1} The interview, given June 9 to Lacouture, takes the internal situation, the bases, Mauritania and Algeria: Morocco trusts both sides to apply self-determination and does not mean to intervene, but de Gaulle''s credit is beginning to thin; the FLN leaders, not drawn to the Chinese experiment, are looking for proofs of French good faith.{2} Moulay Hassan says Morocco will stress its affinities with Mauritania, wants no imperialism southward and admits Mauritanians'' self-determination; it will not trade political rights for leaving France the sole working of Mauritania''s riches; he hopes for a personal union, a state association of religion and blood, which he is sure they would choose.{3}'
+    n: '[[w.ddf-1960]], I, no. 264, 805 n.1. [[w.ddf-1960]], I, no. 265, 809 n.1. [[w.ddf-1960]], I, no. 301, 912–913. To check: *Le Monde*, June 10, 1960 (cited by [[w.ddf-1960]], I, 912). Names: Hassan, Lacouture, de Gaulle.'
+    src:
+      c: 94d77a17
+      rows:
+        - 'w.ddf-1960 I, no. 264, 805 n.1: 1'
+        - 'w.ddf-1960 I, no. 265, 809 n.1: 2'
+        - 'w.ddf-1960 I, no. 301, 912–913: 3'
+    tags: [name:hassan-ii, name:jean-lacouture, name:de-gaulle-charles]
   - id: cal.1960-06-10.berlin-and-vienna
     when: June 10
     date: '1960-06-10'
@@ -6982,6 +7199,20 @@ entries:
     c: 'Parodi complains to the Prince that since the new government he has had only hostile measures to report: Moktar Ould Bah put at the head of the radio and Alaoui''s inadmissible instructions to the French press of Morocco. The Prince: neither is aimed at France; Ould Bah stands outside Moroccan quarrels; the minister will not hamper the French press, the radio will turn friendlier once talks are announced, and Paris should get the big French papers to stop showing his government in an unfavorable light. Clemency for Moroccans condemned for loyalty to France may come later, not while the King is rallying the nation.'
     n: '[[w.ddf-1960]], I, no. 264, 807. Made public: [[w.ddf-1960]] (1995). Names: Parodi, Hassan, Ould Bah, Alaoui. Check: the day.'
     tags: [name:alexandre-parodi, name:hassan-ii, name:moktar-ould-bah, name:moulay-ahmed-al-alaoui, name:mohammed-v]
+  - id: cal.1960-06-11.france
+    when: June 11
+    date: '1960-06-11'
+    place: paris
+    thread: france
+    also: [israel, united-nations]
+    c: 'The French Foreign Ministry tells Bérard at the UN that it shares his view that the Security Council should not be turned to over Eichmann: the Charter''s Chapter VI provides for it only where a dispute or situation may endanger peace, and Argentina''s claim over a criminal guilty of genocide cannot lead so far, even if the abduction is legally open to dispute. The question is whether the Council should inscribe it.'
+    n: '[[w.ddf-1960]], I, no. 273, 819 n.3. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-06-08.middle-east]]. Names: Bérard, Eichmann. Check: the place, taken as the government''s capital.'
+    src:
+      c: 87ee59b0
+      rows:
+        - 'w.ddf-1960 I, no. 273, 819 n.3: all'
+        - 'via x.1960-06-11.paris-3176-3177-eichmann: all'
+    tags: [name:berard-armand, name:adolf-eichmann]
   - id: cal.1960-06-12.japan-and-korea
     when: June 12–16
     date: '1960-06-12'
@@ -7242,6 +7473,15 @@ entries:
     c: Jacobus Beukes writes the United Nations, enclosing "Old Burgher"'s letter of June 11 in *Die Suidwester* and a *Suidwes-Afrikaner* report of June 10. The U.N. now stands for Rehoboth's Captain and Volksraad, replaced by a worthless Advisory Board; "Old Burgher" plays with fire. He asks the U.N. to get in touch with "Old Burgher" through his post-office box.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 184–187 (petition 57, dated June 12 on the copy). See [[cal.1960-06-11.africa]]. Check: the day, read as June 12 from a poor copy. Names: Beukes.'
     tags: [name:jacobus-beukes, ok:fields-time, ok:fields-place, a:place:rehoboth]
+  - id: cal.1960-06-12.latin-america-argentina
+    when: June 12
+    date: '1960-06-12'
+    place: tel-aviv
+    thread: latin-america-argentina
+    also: [israel]
+    c: Argentina's ambassador, recalled by his government, leaves Tel Aviv for Rome, where he seems to await further instructions. A new note from Buenos Aires has demanded Eichmann's return to Argentina; Israel, it is said, has answered the first that it was not officially aware how he was brought to Israel. President Frondizi is due in Europe from June 13, in Rome among other places, for talks on the economic integration of regional groupings in world trade.
+    n: '[[w.ddf-1960]], I, no. 273, 819 n.2. See [[cal.1960-06-08.middle-east]]. Names: Eichmann, Frondizi. Check: the days of the recall, the new note and Israel''s reply, which the note gives as reported ("aurait").'
+    tags: [name:adolf-eichmann, name:frondizi-arturo, ok:fields-place]
   - id: cal.1960-06-13.china-leadership
     when: June 13
     date: '1960-06-13'
@@ -7685,6 +7925,59 @@ entries:
     c: Moscow marks the fortieth anniversary of Lenin's *"Left-Wing" Communism, an Infantile Disorder*, restating the basic principles of building socialism with some shades of method.
     n: '[[w.ddf-1960]], I, no. 90, 215 n.1 (the editors: Moscow telegram 2263 of June 13, not printed). Check: the form and day of the marking.'
     tags: [ok:name-untagged]
+  - id: cal.1960-06-13.morocco-3
+    when: June 13
+    date: '1960-06-13'
+    place: rabat
+    thread: morocco
+    also: [france, defense]
+    follows:
+      - cal.1960-06-11.morocco
+    c: 'The King, the Crown Prince interpreting and M''Hammedi present, receives Parodi and opens on the bases: he waited for the new government, but evacuation of foreign troops remains a national matter; he has always preferred talks, to be taken with much good will. Parodi: France has studied his last letter closely and authorizes talks, ready to begin now, with the widest regard for his concerns. The King wants the first talks this week, M''Hammedi to write shortly. The King also raises the settlers'' lands, the frontiers, the Maghreb and his friendship with de Gaulle.'
+    n: '[[w.ddf-1960]], I, no. 265, 808–809 (telegrams 3021–3026, Rabat, received 7:30 p.m.; restricted). Made public: [[w.ddf-1960]] (1995). Sent to London, Madrid, Washington and Tunis. Names: Mohammed V, Hassan, M''hammedi, Parodi.'
+    tags: [name:mohammed-v, name:hassan-ii, name:mhammedi, name:alexandre-parodi]
+    time_range:
+      - 1960-06-13T06:00Z
+      - 1960-06-13T12:00Z
+    time_band: morning
+    time_zone: Africa/Casablanca
+  - id: cal.1960-06-13.morocco-2
+    when: June 13
+    date: '1960-06-13'
+    place: rabat
+    thread: morocco
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1960-06-13.morocco-3
+    c: The King raises the settlers' lands, so the Moroccan people can live, and Parodi says France will discuss them soon, after the bases; then the frontiers, to be studied in four historical phases; then the Maghreb, whose relations with France are now being decided, adding nothing on Algeria to his son's Le Monde interview. His friendship with de Gaulle will weigh on his conduct unless national needs outweigh it.
+    n: '[[w.ddf-1960]], I, no. 265, 808–809. Made public: [[w.ddf-1960]] (1995). Names: Mohammed V, Parodi, Hassan, de Gaulle.'
+    tags: [name:mohammed-v, name:alexandre-parodi, name:hassan-ii, name:de-gaulle-charles]
+    time_range:
+      - 1960-06-13T06:00Z
+      - 1960-06-13T12:00Z
+    time_band: morning
+    time_zone: Africa/Casablanca
+  - id: cal.1960-06-13.european-community
+    when: June 13
+    date: '1960-06-13'
+    time: '1960-06-13T19:30:00Z'
+    place:
+      - paris
+      - london
+    thread: european-community
+    also: [britain, france]
+    follows:
+      - cal.1960-06-02.european-community
+    c: 'Couve de Murville to Chauvel: it is not opportune now to pursue with Selwyn Lloyd how Britain might join Euratom or another European community, or why the recent British statements. Profumo''s speech of June 2 is no firm offer, and Lloyd has said it only marked a disposition; better let the British make their intentions clear, France not raising the matter.'
+    n: '[[w.ddf-1960]], I, no. 266, 810 (telegrams 7062–7063 to London, Paris, 8:30 p.m.; very secret). Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville, Chauvel, Lloyd, Profumo.'
+    tags: [name:couve-de-murville-maurice, name:chauvel-jean, name:lloyd-selwyn, name:john-profumo]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-13.tunisia
+    when: June 13
+    date: '1960-06-13'
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: Tunisian authorities order the flow of oil through Tunisia stopped.
+    n: '[[w.ddf-1960]], I, no. 270, 814 and n.3 (the Saharan pipeline company, TRAPSA, told June 15 that Tunis had asked it to stop the flow from Edjelé without explanation).'
   - id: cal.1960-06-14.elections-1960
     when: June 14
     date: '1960-06-14'
@@ -7879,7 +8172,7 @@ entries:
     thread: france
     also: [africa-algeria-morocco]
     c: De Gaulle, in a speech, invites the Algerian rebels to talk peace.{1} He tells the leaders of the insurrection that France awaits them to find an honorable end to the fighting, settle the fate of arms and of combatants; the choice will be wholly free, the world's reporters welcome and every tendency in the debates, the campaign and the count; 57 percent voted in the recent departmental elections, two-thirds of those elected Muslims.{2} Two thirds of the speech treats social, economic and Community matters; on Algeria he restates the single college, the cease-fire offer of the "peace of the brave" and self-determination by free referendum.{3}
-    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.2 (the address of June 14 on French and Algerian realities). Thomas F. Brady, "Algerians Balk at French Terms for Peace Talks," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 14; "Algerians'' Communique," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 15. [[w.gaulle-discours-et-messages-3]], 245–46; [[w.gaulle-discours-et-messages-3]], 241–46; [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 271, 816 n.1. Names: de Gaulle.'
+    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.2 (the address of June 14 on French and Algerian realities). Thomas F. Brady, "Algerians Balk at French Terms for Peace Talks," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 14; "Algerians'' Communique," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 15. [[w.gaulle-discours-et-messages-3]], 245–46; [[w.gaulle-discours-et-messages-3]], 241–46; [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 271, 816 n.1. [[w.ddf-1960]], I, no. 308, 927. Names: de Gaulle.'
     src:
       c: 69d9f3fb
       rows:
@@ -7889,6 +8182,7 @@ entries:
         - 'w.gaulle-discours-et-messages-3 241–46: 1, 2'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2'
         - 'w.ddf-1960 I, no. 271, 816 n.1: 3'
+        - 'w.ddf-1960 I, no. 308, 927: 1, 2, 3'
     tags: [name:de-gaulle-charles]
   - id: cal.1960-06-14.china-propaganda
     when: June 14
@@ -8213,6 +8507,64 @@ entries:
     also: [france, west-germany]
     c: The French Foreign Ministry writes its embassy at Bonn on the Berlin Senate's activities and its relations with the Federal Government.
     n: '[[w.ddf-1960]], I, no. 278, 841 n.5. Made public: [[w.ddf-1960]] (1995). Check: the place.'
+  - id: cal.1960-06-14.egypt
+    when: June 14
+    date: '1960-06-14'
+    place: bern
+    thread: egypt
+    also: [france]
+    c: 'Dennery at Bern, after the Swiss counsellor for French interests at Cairo, Weber, called: many difficulties, above all cultural, come from the Education Minister Kamaleddin Hussein, hostile to France, whom Nasser indulges; the National Orientation Minister Okasha, who hopes to be ambassador at Paris, is friendly, and his views would not run against Nasser''s. Nasser is said to like de Gaulle and not disapprove Okasha''s efforts. Weber also gives the bars to normal relations.'
+    n: '[[w.ddf-1960]], I, no. 267, 810–811 (telegram 315, Bern, June 14, received June 15, 4:31 p.m.; restricted). Made public: [[w.ddf-1960]] (1995). Names: Dennery, Weber, Kamaleddin Hussein, Nasser, Okasha, de Gaulle.'
+    tags: [name:etienne-dennery, name:jean-pierre-weber, name:kamaleddin-hussein, name:nasser-gamal-abdel, name:okasha, name:de-gaulle-charles]
+  - id: cal.1960-06-14.egypt-2
+    when: June 14
+    date: '1960-06-14'
+    place: bern
+    thread: egypt
+    also: [iraq, syria, africa-algeria-morocco, france]
+    part_of: cal.1960-06-14.egypt
+    c: 'Weber: rivalry with Qasim for Arab leadership is a main bar to normal relations, any notable concession to France exposing Nasser to a charge of dealing with imperialism, which adds to the GPRA''s interest for him, though he cares little for its ambassador; French affairs improve slightly, and no real hostility but an indolent, inefficient administration, an eiderdown; in Syria officials are prejudiced against France and the tension with Cairo hurts.'
+    n: '[[w.ddf-1960]], I, no. 267, 811. Made public: [[w.ddf-1960]] (1995). Resumption with London was eased by Baghdad not having broken with Britain. Names: Weber, Nasser, Qasim. The words: "C''est un édredon".'
+    tags: [name:jean-pierre-weber, name:nasser-gamal-abdel, name:abd-al-karim-qasim]
+  - id: cal.1960-06-14.tunisia
+    when: June 14
+    date: '1960-06-14'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-13.tunisia
+    c: Ladgham tells Raoul-Duval the Edjelé oil is beginning to reach Tunisia, asks that nothing be publicized in France, leaks having brought violent attacks from Middle East states that could endanger Tunisia's territory and force it to revise its position, and raises both the southern frontier claim and fees from TRAPSA for the pipeline between Fort Saint and Garet el Amal.
+    n: '[[w.ddf-1960]], I, no. 270, 815 and nn.1–2 (Raoul-Duval''s telegrams 2357–2363 of June 15, not printed). Made public: [[w.ddf-1960]] (1995). Names: Ladgham, Raoul-Duval.'
+    tags: [name:ladgham-bahi, name:gerard-raoul-duval]
+  - id: cal.1960-06-14.tunisia-2
+    when: June 14
+    date: '1960-06-14'
+    place: tunis
+    thread: tunisia
+    also: [africa-algeria-morocco]
+    c: In the evening Ladgham and Mokaddem each receive Krim Belkacem.
+    n: '[[w.ddf-1960]], I, no. 270, 816. Made public: [[w.ddf-1960]] (1995). Names: Ladgham, Mokaddem, Krim Belkacem.'
+    tags: [name:ladgham-bahi, name:mokaddem-sadok, name:krim-belkacem]
+    time_range:
+      - 1960-06-14T18:00Z
+      - 1960-06-14T21:00Z
+    time_band: evening
+    time_zone: Africa/Tunis
+  - id: cal.1960-06-14.israel
+    when: June 14
+    date: '1960-06-14'
+    place: washington
+    thread: israel
+    also: [france, latin-america-argentina]
+    c: The State Department's director of European affairs tells a member of the French Embassy at Washington of his government's concern at Argentina's decision to take the Eichmann case to the Security Council despite American advice, and asks whether France could take it up while Frondizi and Ben-Gurion are both in Paris.
+    n: '[[w.ddf-1960]], I, no. 273, 820 n.1 (the Washington telegram of June 14). Made public: [[w.ddf-1960]] (1995). To check: Washington telegram 2910, June 14, not reproduced (cited by [[w.ddf-1960]], I, 820 n.1). Names: Eichmann, Frondizi, Ben-Gurion.'
+    src:
+      c: a6812a72
+      rows:
+        - 'w.ddf-1960 I, no. 273, 820 n.1: ?'
+        - 'via x.1960-06-14.washington-2910-eichmann: all'
+    tags: [name:adolf-eichmann, name:frondizi-arturo, name:ben-gurion-david, ok:name-untagged]
   - id: cal.1960-06-15.japan-and-korea
     when: June 15
     date: '1960-06-15'
@@ -8815,6 +9167,70 @@ entries:
     c: 'Parodi: de Gaulle''s awaited speech is generally well received by Moroccans, struck by its stand on Algeria and by the record of French recovery. Though they sincerely want peace in Algeria and a solution sparing them a dangerous neighbor, the moderates know, though they will not admit it, that the end of the fighting would end a handy alibi and leave Morocco little chance, perhaps isolated as a great French-speaking grouping rises, outpaced by Bourguiba and perhaps the FLN. With a new, stable Algeria and Saharan resources, ties with Morocco would matter less to France; Morocco, ten million underdeveloped, its economy and administration held up only by France, must rejoin France or sink alone into anarchy and misery.'
     n: '[[w.ddf-1960]], I, no. 271, 816–817. Made public: [[w.ddf-1960]] (1995). Names: Parodi, de Gaulle, Bourguiba.'
     tags: [name:alexandre-parodi, name:de-gaulle-charles, name:bourguiba-habib-ben-ali]
+  - id: cal.1960-06-15.tunisia
+    when: June 15
+    date: '1960-06-15'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: 'Raoul-Duval: the oil flow through Tunisia, stopped on the 13th by order of the Tunisian authorities, resumes this afternoon, so Ladgham''s assurance holds; but the coincidence with Tunisia''s approach of the 14th may mean something: a warning against using the pipeline''s opening in France to Tunisia''s embarrassment, a show of power to press France for political ends, or a step by the FLN, Ladgham and Mokaddem having both received Krim Belkacem the evening of the 14th.'
+    n: '[[w.ddf-1960]], I, no. 270, 814–816 (telegrams 2409–2412, Tunis, received 10:35 p.m.; very confidential). Made public: [[w.ddf-1960]] (1995). Rumour had it the Algerian rebels might use the occasion to state their position to the Tunisian government. Names: Belkacem, Raoul-Duval, Ladgham, Mokaddem.'
+    tags: [name:gerard-raoul-duval, name:ladgham-bahi, name:mokaddem-sadok, ok:fields-time, name:krim-belkacem]
+  - id: cal.1960-06-15.tunisia-2
+    when: By June 15
+    date: '1960-06-15'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: Ladgham returns to Tunisia's claim to sovereignty up to marker 233; Raoul-Duval answers that cooperation in developing Saharan resources serves Tunisia better than a territorial claim. The Tunisians cite the 1911 boundary record published by the United Nations and the convention of May 19, 1910, and say that if France does not change, Tunisia will act, if need be before international bodies.
+    n: '[[w.ddf-1960]], I, no. 270, 815 n.2 (telegrams 2367–2371 of June 15, not printed). Made public: [[w.ddf-1960]] (1995). Names: Ladgham, Raoul-Duval. Check: the day of the talk.'
+    tags: [name:ladgham-bahi, name:gerard-raoul-duval]
+  - id: cal.1960-06-15.united-nations
+    when: June 15
+    date: '1960-06-15'
+    place: new-york
+    thread: united-nations
+    also: [israel, latin-america-argentina]
+    c: Bérard reports from New York that the coming Council meeting embarrasses all its members and has prompted many approaches to the Israeli and Argentine delegations for an amicable settlement, made hard by the Argentine delegate's attitude. Argentina asks that Eichmann be returned to it until his trial and tried by a court the International Court of Justice designates. Bérard is to see his American and British colleagues.
+    n: '[[w.ddf-1960]], I, no. 273, 819 n.2. Made public: [[w.ddf-1960]] (1995). To check: New York telegram 1006-1010, June 15, not reproduced (cited by [[w.ddf-1960]], I, 819 n.2). Names: Bérard, Eichmann.'
+    src:
+      c: 61f963b6
+      rows:
+        - 'w.ddf-1960 I, no. 273, 819 n.2: all'
+        - 'via x.1960-06-15.new-york-1006-1010-eichmann: all'
+    tags: [name:berard-armand, name:adolf-eichmann]
+  - id: cal.1960-06-15.israel
+    when: June 15
+    date: '1960-06-15'
+    place: paris
+    thread: israel
+    also: [france, latin-america-argentina]
+    c: 'Ambassador Houghton tells the secretary general of the French Foreign Ministry that the United States would be glad to see France put to Ben-Gurion, while he is in Paris, this arrangement: Israel returns Eichmann to Argentina, which undertakes to hand him to the Federal Republic for trial. Paris answers that it cannot follow up the suggestion, Ben-Gurion having asked no intervention there and the Argentines not having approached it.'
+    n: '[[w.ddf-1960]], I, no. 273, 820 (the answer is not dated). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-06-14.middle-east-4]]. Names: Houghton, Ben-Gurion, Eichmann.'
+    tags: [name:houghton-amory, name:ben-gurion-david, name:adolf-eichmann, ok:name-untagged]
+  - id: cal.1960-06-15.france
+    when: June 15
+    date: '1960-06-15'
+    place: paris
+    thread: tunisia
+    also: [france]
+    c: 'Seydoux, director general of cultural and technical affairs, receives Tunisia''s ambassador, Habib Bourguiba Jr., on the University of Tunis: the French government holds to aiding it but cannot yet set the sum; it asks what Tunisia plans for the law faculty and business school, to be built with American help, and whether teaching will stay tied to the French university and Paris. Bourguiba: law will surely be taught in French and by French legal method, American law in no way suiting Tunisia; American specialists and study in the United States are conceivable for the business school. Zehrfuss, drawing the master plan, can also plan France''s part; Bourguiba agrees.'
+    n: '[[w.ddf-1960]], I, no. 274, 820–821 (the Department to Tunis, June 16, 7:30 p.m.; the exchange of views planned for March with Messadi not having taken place; Seydoux adds that it also answered the Tunisian secretary of state''s note; Bourguiba says he will ask his government). Made public: [[w.ddf-1960]] (1995). Names: Seydoux, Bourguiba, Zehrfuss. Check: the place.'
+    tags: [name:seydoux-de-clausonne-roger, name:bourguiba-habib-jr, name:richard-zehrfuss]
+  - id: cal.1960-06-15.tunisia-3
+    when: June 15
+    date: '1960-06-15'
+    place: tunis
+    thread: tunisia
+    also: [france]
+    c: 'Ladgham, with Mokaddem, tells Raoul-Duval that Tunisia envisages the transfer of 350,000 hectares of privately owned land in yearly tranches of 100,000, paying a lump million dinars a tranche and leaving France to settle valuation and compensation with its nationals; without such an arrangement before the next farming season it will expropriate unilaterally. Raoul-Duval: Tunisia had accepted a freely agreed contract for each transfer at a reasonable estimate.'
+    n: '[[w.ddf-1960]], I, no. 296, 896 n.1. Made public: [[w.ddf-1960]] (1995). To check: Tunis telegram 2377-2389, June 15 (cited by [[w.ddf-1960]], I, 896 n.1). Names: Ladgham, Mokaddem, Raoul-Duval.'
+    src:
+      c: 9abfd488
+      rows:
+        - 'w.ddf-1960 I, no. 296, 896 n.1: all'
+        - 'via x.1960-06-15.tunis-2377-2389-land: all'
+    tags: [name:ladgham-bahi, name:mokaddem-sadok, name:gerard-raoul-duval]
   - id: cal.1960-06-16.democratic-party
     when: June 16
     date: '1960-06-16'
@@ -9547,7 +9963,13 @@ entries:
       - cal.1960-06-16.european-community-4
     part_of: cal.1960-06-16.european-community
     c: 'Luns: the Seven answered at Lisbon; Paris was not the frame, forty too many; the Assembly''s resolution 48 came too late for a joint meeting. Schaus says opinion expects something more positive, a new approach being in sight, and asks whether Britain means full membership or association; Lloyd: association for the Common Market, full membership for Euratom and the Coal and Steel Community, on reexamination. Couve doubts WEU''s competence; Brentano rejects a joint committee now. On Couve''s proposal the ambassadors in London are to examine with the Foreign Office the Assembly''s recommendation and Profumo''s offer and report to governments, the Permanent Council to set the meeting with the Assembly. Wigny warns the communiqué will raise hopes; Lloyd agrees to give no false impression.'
-    n: '[[w.ddf-1960]], I, no. 276, 837–839. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-06-16.european-community-4]], the record''s own sequence ([[w.ddf-1960]], I, no. 276, 837–839). Names: Luns, Schaus, Lloyd, Couve de Murville, Brentano, Wigny, Profumo.'
+    n: '[[w.ddf-1960]], I, no. 276, 837–839. [[w.ddf-1960]], I, no. 282, 852 n.2. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-06-16.european-community-4]], the record''s own sequence ([[w.ddf-1960]], I, no. 276, 837–839). To check: *Le Monde*, June 18, 1960, 7 (cited by [[w.ddf-1960]], I, 852 n.2). Names: Luns, Schaus, Lloyd, Couve de Murville, Brentano, Wigny, Profumo.'
+    src:
+      c: 4c49d6a9
+      rows:
+        - 'w.ddf-1960 I, no. 276, 837–839: all'
+        - 'via x.1960-06-18.le-monde-weu-hague: all'
+        - 'w.ddf-1960 I, no. 282, 852 n.2: all'
     tags: [name:luns-joseph-m-a-h, name:eugene-schaus, name:lloyd-selwyn, name:couve-de-murville-maurice, name:brentano-heinrich-von, name:wigny-pierre, name:john-profumo]
   - id: cal.1960-06-16.european-community-6
     when: By June 16
@@ -9568,6 +9990,20 @@ entries:
     c: 'Alphand, from Washington, on Kennedy''s Senate speech of June 14: it moves well away from his first statements after the summit''s failure; Kennedy no longer speaks of expressing regrets to Khrushchev for the U-2, having felt that the wind in the country is not for appeasement. On Berlin he says nothing that has not been said.'
     n: '[[w.ddf-1960]], I, no. 277, 839–841. Made public: [[w.ddf-1960]] (1995). Names: Alphand, Kennedy, Khrushchev.'
     tags: [name:alphand-herve, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1960-06-16.france
+    when: June 16
+    date: '1960-06-16'
+    time: '1960-06-16T14:15:00Z'
+    place: paris
+    thread: france
+    also: [united-nations, israel]
+    follows:
+      - cal.1960-06-15.united-nations
+      - cal.1960-06-15.israel
+    c: Couve de Murville instructs Bérard to tell the American and British representatives that in France's view the Eichmann question does not belong to the Security Council, and that to avoid a debate no one wishes they should vote against inscribing it. If they agree, Italy and China might be won, giving the five votes needed to refuse. If Lodge raises the American proposal to France, Bérard may say he knows of the approach and of the answer.
+    n: '[[w.ddf-1960]], I, no. 273, 819–820 (3:15 p.m., Paris; Immediate). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-06-08.middle-east]]. Names: Couve de Murville, Bérard, Lodge, Eichmann. Check: whether Bérard saw them.'
+    tags: [name:couve-de-murville-maurice, name:berard-armand, name:lodge-henry-cabot, name:adolf-eichmann]
+    time_zone: Europe/Paris
   - id: cal.1960-06-17.elections-1960-rockefeller
     when: June 17
     date: '1960-06-17'
@@ -9796,7 +10232,7 @@ entries:
     place: washington
     thread: testing
     c: Eaton, the chief U.S. representative at the Ten-Nation Disarmament Conference, returns to Washington for consultations.
-    n: '[FRUS 1958–60, X, pt. 2, doc. 159](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d159) (n.5). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-06-16.testing]]. Names: Eaton.'
+    n: '[FRUS 1958–60, X, pt. 2, doc. 159](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d159) (n.5). [[w.ddf-1960]], I, no. 307, 926 n.2. Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-06-16.testing]]. Names: Eaton.'
     tags: [name:eaton-frederick-m, a:place:washington]
   - id: cal.1960-06-17.foreign-aid
     when: June 17
@@ -9878,6 +10314,22 @@ entries:
     c: 'New China News Agency calls de Gaulle''s June 14 broadcast a manoeuvre to cheat the F.L.N. of independence won by arms, a new camouflage of Sept. 16, 1959: unconditional surrender, talks, then a sham vote under French control, May''s cantonal elections showing what his free elections are; the Constantine plan and oil and gas are lures to keep colonialism, partition would give Muslims the poorest lands, and the U.S. urged him to keep self-determination''s banner to mislead Africans and deepen its hold on North Africa.'
     n: '[[w.ddf-1960]], I, no. 302, 913–914. Soulié quotes the agency. Names: de Gaulle.'
     tags: [name:de-gaulle-charles, polity:prc]
+  - id: cal.1960-06-17.tunisia
+    when: June 17
+    date: '1960-06-17'
+    place: tunis
+    thread: tunisia
+    also: [france]
+    follows:
+      - cal.1960-06-15.tunisia-3
+    c: 'Raoul-Duval comments: France should forestall a charge of delay by citing its earlier offers, take note of the Tunisians'' figure for their share rather than reject their proposals outright, but never endorse the eviction of French farmers, leaving Tunisia the whole responsibility if it acts alone.'
+    n: '[[w.ddf-1960]], I, no. 296, 896 n.2. Made public: [[w.ddf-1960]] (1995). To check: Tunis telegram 2462-2475, June 17 (cited by [[w.ddf-1960]], I, 896 n.2). Names: Raoul-Duval, Ladgham.'
+    src:
+      c: 85343ffc
+      rows:
+        - 'w.ddf-1960 I, no. 296, 896 n.2: all'
+        - 'via x.1960-06-17.tunis-2462-2475-land: all'
+    tags: [name:gerard-raoul-duval, name:ladgham-bahi]
   - id: cal.1960-06-18.japan-and-korea-far-east
     when: June 18–19
     date: '1960-06-18'
@@ -10641,7 +11093,7 @@ entries:
     thread: france
     also: [africa-algeria-morocco]
     c: The Algerian Provisional Government, by statement, announces it will send a delegation under Ferhat Abbas to meet de Gaulle.{1} The statement, after four days' deliberation, calls de Gaulle's position progress but still far from its own; the delegation would not only settle the fighters and arms but the whole problem, military and political; an official goes to Tunis to arrange the journey.{2}
-    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.4 (Abbas announced June 20 that the Provisional Algerian Government accepted de Gaulle''s offer and would send a delegation to France). "Algerians'' Communique," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 15. [[w.gaulle-discours-et-messages-3]], 246 n.1; [[w.ddf-1960]], I, no. 279, 844 n.1. See [[cal.1960-06-14.europe-and-the-alliance-france]]. Names: Abbas, de Gaulle.'
+    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.4 (Abbas announced June 20 that the Provisional Algerian Government accepted de Gaulle''s offer and would send a delegation to France). "Algerians'' Communique," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 15. [[w.gaulle-discours-et-messages-3]], 246 n.1; [[w.ddf-1960]], I, no. 279, 844 n.1. [[w.ddf-1960]], I, no. 283, 854. See [[cal.1960-06-14.europe-and-the-alliance-france]]. Names: Abbas, de Gaulle.'
     src:
       c: 790010b6
       rows:
@@ -10649,6 +11101,7 @@ entries:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 1'
         - 'w.gaulle-discours-et-messages-3 246 n.1: 1'
         - 'w.ddf-1960 I, no. 279, 844 n.1: 2'
+        - 'w.ddf-1960 I, no. 283, 854: 1, 2'
     tags: [name:abbas-ferhat, name:de-gaulle-charles]
   - id: cal.1960-06-20.soviet-union-2
     when: June 20
@@ -11151,7 +11604,7 @@ entries:
     place: dakar
     thread: africa
     c: 'The Federation of Mali, Senegal and Soudan, independent. Eisenhower to President Keita: greetings and congratulations; independence in friendly cooperation with France a source of pride and satisfaction; close and friendly relations.'
-    n: '[FRUS 1958–60, XIV, doc. 59](https://history.state.gov/historicaldocuments/frus1958-60v14/d59) (editorial note: the message of June 20; Whitman File, Project Clean Up, Africa). [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 35, 92 n.1 (the editors: the transfer accords and independence). See [[cal.1960-04-02.africa]]. Names: Eisenhower, Keita.'
+    n: '[FRUS 1958–60, XIV, doc. 59](https://history.state.gov/historicaldocuments/frus1958-60v14/d59) (editorial note: the message of June 20; Whitman File, Project Clean Up, Africa). [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 35, 92 n.1 (the editors: the transfer accords and independence). [[w.ddf-1960]], I, no. 154, 430 n.1. [[w.ddf-1960]], I, no. 192, 544 n.2. See [[cal.1960-04-02.africa]]. Names: Eisenhower, Keita.'
     tags: [name:eisenhower-dwight-d, name:keita-modibo, polity:ml, polity:sn, a:polity:ml, a:polity:sn, a:polity:fr]
   - id: cal.1960-06-20.cuba-bay-of-pigs-2
     when: June 20
@@ -11357,6 +11810,49 @@ entries:
     c: 'Vincennes. Politicians, academics, managers and unionists hear reports by Lafond, Bidault and Soustelle and vote a motion: Algeria, French soil, stays in the Republic; "Algerian Algeria" rejected; no negotiation leading automatically to secession; union for democracy and fraternity of all Frenchmen across the Mediterranean.'
     n: '[[w.ddf-1960]], I, no. 309, 929 n.1. Names: Lafond, Bidault, Soustelle.'
     tags: [name:andre-lafond, name:bidault-georges-p, name:soustelle-jacques-e, polity:fr]
+  - id: cal.1960-06-20.france-6
+    when: June 20
+    date: '1960-06-20'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    c: 'Debré''s office telegraphs the French Embassy at Tunis: a special SO-30 Bretagne with five crew, due at El Aouina June 21 at 7 a.m., will bring the delegate the rebellion''s external organization mandates, with safe-conducts; he may have no foreign companion, and Tunisia may do no more than ease the travel. The organization''s leaders are to approach the embassy to name the emissary and receive the papers; a commercial or private aircraft is ruled out.'
+    n: '[[w.ddf-1960]], I, no. 280, 846 n.1 (telegrams of 12:25, 5:15 and 8:30 p.m., the last marked for Raoul-Duval''s personal information). Made public: [[w.ddf-1960]] (1995). To check: Paris telegrams 2250, 2252-2253 and 2254-2258, June 20 (cited by [[w.ddf-1960]], I, 846 n.1). See [[cal.1960-06-20.europe-and-the-alliance-france]]. Names: Debré. Check: the place.'
+    src:
+      c: eb7be9f7
+      rows:
+        - 'w.ddf-1960 I, no. 280, 846 n.1: ?'
+        - 'via x.1960-06-20.paris-2250-bretagne: all'
+        - 'via x.1960-06-20.paris-2252-2253-bretagne: all'
+        - 'via x.1960-06-20.paris-2254-2258-bretagne: all'
+    tags: [name:debre-michel]
+    time_range:
+      - 1960-06-20T11:25Z
+      - 1960-06-20T19:30Z
+    time_zone: Europe/Paris
+  - id: cal.1960-06-20.france-4
+    when: June 20
+    date: '1960-06-20'
+    place: tunis
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    c: 'The French Embassy at Tunis issues a communiqué: it is able to ensure the travel of the Provisional Government''s emissary. It recalls the procedure suggested at the offer of the "peace of the brave", which, by Ladgham''s account that evening, has offended the Front.'
+    n: '[[w.ddf-1960]], I, no. 280, 847 n.2. See [[cal.1960-06-20.europe-and-the-alliance-france]]. Names: Ladgham.'
+    tags: [name:ladgham-bahi, ok:fields-time]
+  - id: cal.1960-06-20.france-5
+    when: June 20
+    date: '1960-06-20'
+    time: '1960-06-20T20:45:00Z'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-20.france-6
+      - cal.1960-06-20.france-4
+    c: 'Ladgham summons Raoul-Duval at 9:45 p.m. after talking with Front leaders: they thank France for the aircraft but want their emissary free to choose his transport, without a safe-conduct and perhaps with a Tunisian identity paper. Ladgham offers a Tunisian government aircraft. Raoul-Duval reserves: France will not accept it, the paper is unthinkable, and the Front must first approach the embassy. He has no name yet but thinks it may be Boumendjel, on his way back from Addis Ababa.'
+    n: '[[w.ddf-1960]], I, no. 280, 846–848 (received June 21, 12:50 a.m.; Ladgham calls the Front''s susceptibilities hard to understand, its leaders trusting de Gaulle and the French measures, "only a psychological question"; the Front cares little for discretion; Tunisia does not insist that one of its nationals go along; Ladgham has not yet the emissary''s name and thinks of Boumendjel, not a minister, on his way from Addis Ababa and not due before the next afternoon; he thinks the plane need perhaps not come tomorrow, but Tunisia has arranged for it to land and leave safely; Raoul-Duval gives him the crew''s names and passport numbers). Made public: [[w.ddf-1960]] (1995). Names: Ladgham, Raoul-Duval, Boumendjel.'
+    tags: [name:ladgham-bahi, name:gerard-raoul-duval, name:ahmed-boumendjel]
+    time_zone: Africa/Tunis
   - id: cal.1960-06-21.latin-america-dominican-republic
     when: June 21
     date: '1960-06-21'
@@ -11950,6 +12446,164 @@ entries:
     c: 'Billy Graham to Nixon: Kennedy "will capture the Catholic vote—almost 100 percent of it" whatever Nixon concedes; a Catholic running mate would only divide the Protestant vote, three times the Catholic. Choose Representative Walter Judd, a former Protestant missionary, "almost a must," who would hold much of the South and border States and bring out a Protestant vote. "You would do me a favor by destroying this letter after reading it." Some Republicans want Nixon to answer the Democratic ticket with a Catholic.'
     n: '[[w.ambrose-nixon-1987]], 546–47. To check: Graham to Nixon, June 21, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 547 n.49). Names: Graham, Nixon, Kennedy, Judd.'
     tags: [name:graham-billy, name:nixon-richard-m, name:kennedy-john-f, name:judd-walter-h]
+  - id: cal.1960-06-21.france
+    when: June 21
+    date: '1960-06-21'
+    time: '1960-06-21T01:10:00Z'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    follows:
+      - cal.1960-06-20.france-5
+    c: 'Debré approves Raoul-Duval''s stand with Ladgham: "our proposal remains unchanged"; the special aircraft''s arrival is put back to 1 p.m. local time.'
+    n: '[[w.ddf-1960]], I, no. 280, 848 n.1 (2:10 a.m.). Made public: [[w.ddf-1960]] (1995). To check: Paris telegram 2262, June 21 (cited by [[w.ddf-1960]], I, 848 n.1). Names: Debré, Raoul-Duval, Ladgham. Check: the place.'
+    src:
+      c: 17a40553
+      rows:
+        - 'w.ddf-1960 I, no. 280, 848 n.1: ?'
+        - 'via x.1960-06-21.paris-2262-proposal-unchanged: all'
+    tags: [name:debre-michel, name:gerard-raoul-duval, name:ladgham-bahi]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-21.france-2
+    when: June 21
+    date: '1960-06-21'
+    time: '1960-06-21T15:00:00Z'
+    place: paris
+    thread: france
+    also: [britain, european-community]
+    follows:
+      - cal.1960-06-16.european-community
+    c: 'Couve de Murville instructs Ambassador Chauvel for the June 22 Foreign Office meeting on British accession: open no debate and put no question first; note the British list of questions and say the matter will be studied, the British being no more anxious than France to settle it now; brake partners'' zeal to push a question not ripe; if a working subcommittee is asked, say fresh instructions are needed. He is to express surprise that it was set at the hour of the Western European Union''s Council and hold that the Six ambassadors and the Foreign Office, not the Union, handle it.'
+    n: '[[w.ddf-1960]], I, no. 282, 852 (4 p.m.; Immediate, restricted; the news of the hour given by Chauvel by telephone; France keeps the position Couve de Murville stated at The Hague). Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville, Chauvel.'
+    tags: [name:couve-de-murville-maurice, name:chauvel-jean]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-21.france-3
+    when: June 21
+    date: '1960-06-21'
+    time: '1960-06-21T10:45:00Z'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: 'At 11:45 Mokaddem summons Raoul-Duval: Tunisia wishes France to put off sending the aircraft at once, the Front wanting free choice of transport and its leaders still deliberating, with neither emissary nor place of departure chosen. Raoul-Duval answers that the plane is sent only not to prolong the war; Mokaddem warns that the "Algerians" took the communiqué''s "permanent instructions" as recalling the "peace of the brave".'
+    n: '[[w.ddf-1960]], I, no. 283, 853 n.1 (reported by telegram received 4:25 p.m.). Made public: [[w.ddf-1960]] (1995). To check: Tunis telegram 2523-2528, June 21 (cited by [[w.ddf-1960]], I, 853 n.1). Names: Mokaddem, Raoul-Duval.'
+    src:
+      c: 91b851c3
+      rows:
+        - 'w.ddf-1960 I, no. 283, 853 n.1: ?'
+        - 'via x.1960-06-21.tunis-2523-2528-mokaddem: all'
+    tags: [name:mokaddem-sadok, name:gerard-raoul-duval]
+    time_zone: Africa/Tunis
+  - id: cal.1960-06-21.france-4
+    when: June 21
+    date: '1960-06-21'
+    time: '1960-06-21T11:45:00Z'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-21.france-3
+    c: 'Ladgham, with Mokaddem, receives Raoul-Duval at 12:45, over an hour: he is sharply surprised that the aircraft is coming, Tunisia fearing to be put in difficulty with the Front; it will not forbid the landing but will make its position public. The plane, he says, will go back empty. He reports the Front''s and Abbas''s conditions and Bourguiba''s ideas, raises leaflets said to have been dropped on fighters, and doubts the Front will use the embassy, which alone, Raoul-Duval answers, may receive it. Raoul-Duval answers that France acts in good faith and forces no one''s hand; Tunisia and the Front, Ladgham says, keep full trust in de Gaulle.'
+    n: '[[w.ddf-1960]], I, no. 283, 853–856 (received 6 and 6:45 p.m.; very confidential; Ladgham had had the news from the El Aouina control tower; he would have had a middle official of the foreign ministry accompany the emissary and does not insist; he shows some bitterness that France will not take Tunisia''s mediation; Tunisia has exhausted its persuasion with the Front and will not try again, the landing weakening its hand; Raoul-Duval: inconceivable that the gesture be used against France). Made public: [[w.ddf-1960]] (1995). Names: Ladgham, Mokaddem, Raoul-Duval, Abbas, Bourguiba, de Gaulle. See [[cal.1960-06-20.europe-and-the-alliance-france]].'
+    tags: [name:ladgham-bahi, name:mokaddem-sadok, name:gerard-raoul-duval, name:abbas-ferhat, name:bourguiba-habib-ben-ali, name:de-gaulle-charles]
+    time_zone: Africa/Tunis
+  - id: cal.1960-06-21.africa-algeria-morocco
+    when: June 21
+    date: '1960-06-21'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: The Algerian Provisional Government announces by communiqué that it has named its emissary, but cannot consider the procedure in the French Embassy's communiqué, on which it was not consulted and to which it has given no agreement.
+    n: '[[w.ddf-1960]], I, no. 283, 855 n.1. To check: Tunis telegram 2544, June 21 (cited by [[w.ddf-1960]], I, 855 n.1). See [[cal.1960-06-20.europe-and-the-alliance-france]].'
+    src:
+      c: ff979727
+      rows:
+        - 'w.ddf-1960 I, no. 283, 855 n.1: all'
+        - 'via x.1960-06-21.tunis-2544-gpra-communique: all'
+  - id: cal.1960-06-21.france-8
+    when: June 21
+    date: '1960-06-21'
+    time: '1960-06-21T20:20:00Z'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    follows:
+      - cal.1960-06-21.africa-algeria-morocco
+      - cal.1960-06-21.france-4
+    c: Debré's office orders the pilot of the SO Bretagne to return at once and Ladgham told, the order being due to the Provisional Government's communiqué.
+    n: '[[w.ddf-1960]], I, no. 283, 855 n.1 (9:20 p.m.). Made public: [[w.ddf-1960]] (1995). To check: Paris telegrams 2275-2276, June 21 (cited by [[w.ddf-1960]], I, 855 n.1). Names: Debré, Ladgham. Check: the place.'
+    src:
+      c: 5e7199be
+      rows:
+        - 'w.ddf-1960 I, no. 283, 855 n.1: ?'
+        - 'via x.1960-06-21.paris-2275-2276-return: all'
+    tags: [name:debre-michel, name:ladgham-bahi]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-21.morocco
+    when: June 21
+    date: '1960-06-21'
+    place: rabat
+    thread: morocco
+    also: [africa-algeria-morocco, france]
+    c: Rabat. M'Hammedi, Morocco's Foreign Minister, tells Ambassador Parodi he welcomes the coming cease-fire talks and asks him to pass on that, by all Moroccan information, the Provisional Government's attitude is no maneuver but conviction and a real wish to succeed, with the agreement of the maquis; Morocco holds that the question should be settled directly and means not to intervene.
+    n: '[[w.ddf-1960]], I, no. 284, 856–857 (received 7:25 p.m.; said in the course of the morning''s talk, whose other matters concerned individuals). Made public: [[w.ddf-1960]] (1995). To check: Rabat telegram 3200-3203, June 21, on the morning''s talk (cited by [[w.ddf-1960]], I, 856 n.1). Names: M''Hammedi, Parodi.'
+    src:
+      c: '87008854'
+      rows:
+        - 'w.ddf-1960 I, no. 284, 856–857: ?'
+        - 'via x.1960-06-21.rabat-3200-3203-mhammedi: all'
+    tags: [name:mhammedi, name:alexandre-parodi]
+    time_range:
+      - 1960-06-21T08:00Z
+      - 1960-06-21T12:00Z
+    time_zone: Africa/Casablanca
+  - id: cal.1960-06-21.france-9
+    when: June 21
+    date: '1960-06-21'
+    place: new-york
+    thread: france
+    also: [united-nations, israel]
+    c: 'Bérard sets out the French delegation''s dilemma: voice its doubts on the weak basis of Argentina''s complaint and stress that direct talks remain open; or, not wishing to part from its Anglo-Saxon allies, who will vote the Argentine draft with light American amendments, nor to anger Latin Americans and Afro-Asians, soften Israel''s disappointment by reserving the complaint''s legality, stressing the horror of Eichmann''s extermination policy and reading the resolution as only a "moral reparation" Israel had already offered.'
+    n: '[[w.ddf-1960]], I, no. 285, 857 n.1. Made public: [[w.ddf-1960]] (1995). To check: New York telegrams 1049-1054 and 1062-1064, June 21 (cited by [[w.ddf-1960]], I, 857 n.1). Names: Bérard, Eichmann.'
+    src:
+      c: d0563a55
+      rows:
+        - 'w.ddf-1960 I, no. 285, 857 n.1: all'
+        - 'via x.1960-06-21.new-york-1049-1054-eichmann: all'
+        - 'via x.1960-06-21.new-york-1062-1064-eichmann: all'
+    tags: [name:berard-armand, name:adolf-eichmann]
+  - id: cal.1960-06-21.france-5
+    when: June 21
+    date: '1960-06-21'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1960-06-21.france-4
+    c: 'Abbas, by Ladgham''s account of the morning''s talk, will not make a spectacle of himself in Paris but means to travel with "minimum dignity": free to see those who wish to talk with him and, like the French government, to make statements to journalists. The Front is studying the delegation''s residence, contacts and stay; its communiqué of June 20 was a "considerable and difficult effort" whose practical consequences it had not weighed.'
+    n: '[[w.ddf-1960]], I, no. 283, 854. Made public: [[w.ddf-1960]] (1995). Names: Abbas, Ladgham. See [[cal.1960-06-20.europe-and-the-alliance-france]].'
+    tags: [name:abbas-ferhat, name:ladgham-bahi]
+    time_range:
+      - 1960-06-21T07:00Z
+      - 1960-06-21T11:00Z
+    time_zone: Africa/Tunis
+  - id: cal.1960-06-21.france-6
+    when: June 21
+    date: '1960-06-21'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1960-06-21.france-4
+    c: Bourguiba, by telephone to Ladgham, wonders why the Front's emissaries should not simply take a commercial aircraft to Paris with a paper showing their mandate, or a representative present himself at a French frontier.
+    n: '[[w.ddf-1960]], I, no. 283, 854–855 (Ladgham calls these questions minor but says they may compromise the opening of talks). Made public: [[w.ddf-1960]] (1995). Names: Bourguiba, Ladgham.'
+    tags: [name:bourguiba-habib-ben-ali, name:ladgham-bahi]
+  - id: cal.1960-06-21.france-7
+    when: June 21
+    date: '1960-06-21'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1960-06-21.france-4
+    c: 'Ladgham raises graver matters that may make the Front doubt France''s sincerity: the French army in Algeria, it is said, has dropped leaflets in the frontier region calling on fighters to lay down arms, their leaders being about to surrender. Tunisia has no proof yet and will try to get a copy.'
+    n: '[[w.ddf-1960]], I, no. 283, 855. Made public: [[w.ddf-1960]] (1995). Names: Ladgham. Check: that leaflets were dropped.'
+    tags: [name:ladgham-bahi]
   - id: cal.1960-06-22.japan-and-korea
     when: June 22–23
     date: '1960-06-22'
@@ -12626,6 +13280,93 @@ entries:
     c: Dejean reports Soviet figures telling him Khrushchev's May 28 words on Algeria answered France's stand in the Security Council on the U-2; no official word since; Moscow still wants the war ended by a settlement fairly weighing Muslim aspirations and keeping the historic links; Khrushchev at Bucharest left Algeria out; Moscow may show sympathy for the G.P.R.A.'s national aims, with no sign it would hinder talks.
     n: '[[w.ddf-1960]], I, no. 299, 903 n.1. Made public: [[w.ddf-1960]] (1995). Names: Dejean, Khrushchev.'
     tags: [name:dejean-maurice, name:khrushchev-nikita-s, polity:fr, polity:ussr]
+  - id: cal.1960-06-22.mali
+    when: June 22
+    date: '1960-06-22'
+    place: paris
+    thread: mali
+    also: [france, africa]
+    c: In Paris Michel Debré and Modibo Keita, president of Mali's federal government, sign the Franco-Malian cooperation accords and those setting out the Federation's place in the Community.
+    n: '[[w.ddf-1960]], I, no. 154, 430 n.1 (Wednesday, June 22). Names: Debré, Keita.'
+    tags: [name:debre-michel, name:keita-modibo]
+  - id: cal.1960-06-22.france
+    when: June 22
+    date: '1960-06-22'
+    time: '1960-06-22T19:15:00Z'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    follows:
+      - cal.1960-06-21.france-8
+    c: Debré tells Raoul-Duval alone that, after the aircraft's useless journey, the rebel leaders may approach him, directly or not, to arrange their emissary's coming; he is then to give no refusal and report at once.
+    n: '[[w.ddf-1960]], I, no. 283, 855 n.1 (8:15 p.m.). Made public: [[w.ddf-1960]] (1995). To check: Paris telegram 2286, June 22 (cited by [[w.ddf-1960]], I, 855 n.1). Names: Debré, Raoul-Duval. Check: the place.'
+    src:
+      c: 1743c9f2
+      rows:
+        - 'w.ddf-1960 I, no. 283, 855 n.1: ?'
+        - 'via x.1960-06-22.paris-2286-approaches: all'
+    tags: [name:debre-michel, name:gerard-raoul-duval]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-22.united-nations-2
+    when: June 22
+    date: '1960-06-22'
+    place: new-york
+    thread: united-nations
+    also: [israel, latin-america-argentina]
+    c: 'The Security Council meets on the Israeli-Argentine dispute over Eichmann. Argentina tables a draft: such an act affects a state''s sovereignty and, repeated, may endanger peace; Israel is asked to make adequate reparation. At American instance two paragraphs are added: the resolution is not a pardon for Eichmann''s crimes; the hope that Argentina''s and Israel''s traditionally friendly relations will be kept.'
+    n: '[[w.ddf-1960]], I, no. 285, 857 n.1. Names: Eichmann.'
+    src:
+      c: 3ff9a918
+      rows:
+        - 'w.ddf-1960 I, no. 285, 857 n.1: all'
+        - 'via x.1960-06-21.new-york-1049-1054-eichmann: all'
+    tags: [name:adolf-eichmann]
+  - id: cal.1960-06-22.france-2
+    when: June 22
+    date: '1960-06-22'
+    place: new-york
+    thread: france
+    also: [united-nations]
+    follows:
+      - cal.1960-06-21.france-9
+    c: Bérard indicates that if the American and British attitude forces the French delegation to the second course, it could give its own interpretation of the Argentine text.
+    n: '[[w.ddf-1960]], I, no. 285, 857 n.1. Made public: [[w.ddf-1960]] (1995). To check: New York telegram 1071-1073, June 22 (cited by [[w.ddf-1960]], I, 857 n.1). Names: Bérard.'
+    src:
+      c: f6d7b07e
+      rows:
+        - 'w.ddf-1960 I, no. 285, 857 n.1: all'
+        - 'via x.1960-06-22.new-york-1071-1073-eichmann: all'
+    tags: [name:berard-armand]
+  - id: cal.1960-06-22.britain
+    when: June 22
+    date: '1960-06-22'
+    place: london
+    thread: britain
+    also: [european-community, france]
+    follows:
+      - cal.1960-06-21.france-2
+      - cal.1960-06-16.european-community
+    c: 'London. Ambassadors of the Six meet at the Foreign Office under Sir Roderick Barclay, at the hour of the Western European Union''s Council, on British accession to Euratom. Barclay leaves the Coal and Steel Community aside; asks who should move first and whether their governments would welcome Britain; wants the Six''s reactions, and, at the end, their view of joining one or two communities without the third. Selwyn Lloyd and Barclay leave next day for Vienna. Barclay calls Profumo''s speech no great change. Chauvel: it is for Britain to say; the treaty needs no change but in the voting weights.'
+    n: '[[w.ddf-1960]], I, no. 286, 858–859 (858 n.1, the morning''s report; London, June 23, received 8 p.m.: Barclay proposed to institutionalize the talks under the senior ambassador; Chauvel, senior in the Italian''s absence, left him the chair; Chauvel: the only government document is Profumo''s Paris declaration, conditional and very general, qualified by his remarks in Parliament). Made public: [[w.ddf-1960]] (1995). To check: London telegram 1866-1875, June 22 (cited by [[w.ddf-1960]], I, 858 n.1). See [[cal.1960-06-02.european-community]]. Names: Barclay, Chauvel, Profumo, Lloyd.'
+    src:
+      c: adf3de63
+      rows:
+        - 'w.ddf-1960 I, no. 286, 858–859: ?'
+        - 'via x.1960-06-22.london-1866-1875-euratom: all'
+    tags: [name:barclay-roderick-e, name:chauvel-jean, name:john-profumo, name:lloyd-selwyn]
+    time_range:
+      - 1960-06-22T08:00Z
+      - 1960-06-22T11:00Z
+    time_zone: Europe/London
+  - id: cal.1960-06-22.testing-3
+    when: June 22
+    date: '1960-06-22'
+    place: geneva
+    thread: testing
+    also: [soviet-union]
+    c: The five Eastern delegations at Geneva publish a joint communiqué in terms Moch finds tendentious and venomous, letting a will to break be supposed.
+    n: '[[w.ddf-1960]], I, no. 307, 926. To check: the communiqué of June 22. Names: Moch.'
+    tags: [name:moch-jules]
   - id: cal.1960-06-23.medicare
     when: June 23
     date: '1960-06-23'
@@ -13271,6 +14012,68 @@ entries:
     c: 'A Guinean newspaper: the name of Dien Bien Phu is like a whip crack on the colonialists'' faces and oil on the fire of the armed fighters against their oppressor; it will be for ever a glorious example to brother countries still subject to the imperialists.'
     n: '[[w.ddf-1960]], I, no. 290, 877. Made public: [[w.ddf-1960]] (1995). Chambon quotes it, undated. Check: the newspaper and the day.'
     tags: [polity:gn]
+  - id: cal.1960-06-23.france
+    when: June 23
+    date: '1960-06-23'
+    time: '1960-06-22T23:35:00Z'
+    place: paris
+    thread: france
+    also: [united-nations, israel]
+    follows:
+      - cal.1960-06-22.united-nations-2
+      - cal.1960-06-22.france-2
+    c: 'Couve de Murville instructs Bérard to abstain, the Argentine resolution remaining unacceptable even amended: Eichmann seems to have been a chief agent of an extermination whose victims include many French; conscience revolts at such men going unpunished; the manner of his removal, if as reported, is in no way admissible, and Argentina''s complaint understandable; but the Security Council was the wrong forum, direct talks are not exhausted, and a meeting of the parties should not be ruled out.'
+    n: '[[w.ddf-1960]], I, no. 285, 857–858 (12:35 a.m., Paris; Immediate; he asks for the text of the speech). Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville, Bérard, Eichmann.'
+    tags: [name:couve-de-murville-maurice, name:berard-armand, name:adolf-eichmann]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-23.france-2
+    when: June 23
+    date: '1960-06-23'
+    place: london
+    thread: france
+    also: [britain, european-community]
+    follows:
+      - cal.1960-06-22.britain
+    c: 'Chauvel advises keeping the ball in London''s court: leave Barclay a de facto chair, hold back the secretariat and technical committees, and, the Foreign Office men wanting their government brought to see that the Common Market is the only real problem, let the Six and Britain reach it together, a stand by the Six being sure to be used by the Maudling tendency as a continental rebuff laid on France. He would work from particular to general, starting with British criticisms of the Euratom treaty.'
+    n: '[[w.ddf-1960]], I, no. 286, 859–860 (London, June 23, received 8 p.m.; the colleagues but the Dutchman, who pushes hard, lack instructions, fear technical talk and lean to committees of specialists; Barclay does not seem minded to press them; Chauvel fears his Italian colleague''s zeal to mediate). Made public: [[w.ddf-1960]] (1995). Names: Chauvel, Barclay, Maudling.'
+    tags: [name:chauvel-jean, name:barclay-roderick-e, name:maudling-reginald, ok:fields-time]
+  - id: cal.1960-06-23.france-3
+    when: June 23
+    date: '1960-06-23'
+    time: '1960-06-23T20:00:00Z'
+    place: paris
+    thread: france
+    also: [britain, european-community]
+    follows:
+      - cal.1960-06-23.france-2
+    c: Couve de Murville instructs Chauvel not to discuss with the British in detail the procedure for new meetings, no one at the June 22 talks being able yet to examine the substance; a body whose existence suggested that results were to be drawn from talks confined to generalities would be regrettable.
+    n: '[[w.ddf-1960]], I, no. 287, 861 (9 p.m.). Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville, Chauvel.'
+    tags: [name:couve-de-murville-maurice, name:chauvel-jean]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-23.united-nations-2
+    when: June 23
+    date: '1960-06-23'
+    place: new-york
+    thread: united-nations
+    also: [israel, latin-america-argentina]
+    follows:
+      - cal.1960-06-22.united-nations-2
+      - cal.1960-06-23.france
+    c: The Security Council adopts, 8 to 0, the Argentine resolution on Eichmann, as amended; the Soviet Union and Poland abstain, Argentina not voting at its own wish. Lodge opens the morning session by saying the reparation Amadeo claims cannot go beyond Israel's regrets and apologies, a turn said to follow a call from Nixon asking whether he had given up running for vice president;{2} after Bérard's speech Amadeo seeks to keep France from abstaining, and France, the four great powers' representatives preparing to give that reading of "reparation", votes the text.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.ddf-1960]], I, no. 288, 861–863 (861–862, the call as "on prétend": New York, June 23, received June 24; the vote 863 n.1; Argentina''s demand had been for reparation; the United States supported it and Britain would not part from America; France worked two days on a draft naming Israel''s regrets as the satisfaction sought; Amadeo refused it and any adjournment for a meeting of the two presidents, saying privately his government could then more easily forgo asking Eichmann''s return, though not in writing; Israel, Britain and the United States encouraged the French vote; the outcome satisfied Israel and won Latin American goodwill, Argentina''s included). Made public (the French delegation''s working and Amadeo''s words): [[w.ddf-1960]] (1995). Names: Lodge, Nixon, Amadeo, Bérard, Eichmann. Check: the vote as to France, which the note counts in the eight.'
+    src:
+      c: 57b94fda
+      rows:
+        - 'w.ddf-1960 I, no. 288, 861–863: ?'
+        - 'Made public (the French delegation''s working and Amadeo''s words): 3'
+    tags: [name:lodge-henry-cabot, name:amadeo-mario, name:berard-armand, name:adolf-eichmann, name:nixon-richard-m]
+    time_range:
+      - 1960-06-23T13:00Z
+      - 1960-06-23T16:00Z
+    time_zone: America/New_York
   - id: cal.1960-06-24.latin-america
     when: June 24
     date: '1960-06-24'
@@ -14224,6 +15027,98 @@ entries:
     c: Moscow. Kosygin, at Dejean's embassy lunch for the Fléchet mission, speaks on Algeria as Brezhnev did. At the same reception Vice Minister Firyubin, in charge of Western Europe, tells a neighbour Moscow keenly wishes the French–F.L.N. talks to open and succeed.
     n: '[[w.ddf-1960]], I, no. 299, 904. Made public: [[w.ddf-1960]] (1995). Names: Kosygin, Dejean, Fléchet, Brezhnev, Firyubin.'
     tags: [name:kosygin-aleksei, name:dejean-maurice, name:max-flechet, name:brezhnev-leonid, name:firyubin-nikolai-pavlovich]
+  - id: cal.1960-06-24.france
+    when: June 24
+    date: '1960-06-24'
+    time: '1960-06-24T10:15:00Z'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-22.france
+    c: 'Ladgham and Mokaddem give Raoul-Duval at 11:15 Abbas''s word: the Front''s emissary is Ahmed Boumendjel, with the lawyer Mohammed Benyahia and a secretary, Hakiki Ben Ammar, mandated to prepare Abbas''s delegation; if France agrees they leave for Paris at 8 next morning by Tunis-Air on Tunisian laissez-passer, indifferent where or whether visas are given; the Front wishes them able to communicate and to have contacts in Paris "within reasonable measure".'
+    n: '[[w.ddf-1960]], I, no. 291, 883 (received 1 p.m.; very secret; Ladgham: the government will surely lodge them neither in a barracks nor a sub-prefecture, and if it wants the visas given at the embassy the papers will come that afternoon; Raoul-Duval only undertakes to pass it on). Made public: [[w.ddf-1960]] (1995). Names: Ladgham, Mokaddem, Raoul-Duval, Abbas, Boumendjel, Benyahia, Hakiki Ben Ammar.'
+    tags: [name:ladgham-bahi, name:mokaddem-sadok, name:gerard-raoul-duval, name:abbas-ferhat, name:ahmed-boumendjel, name:benyahia, name:hakiki-ben-ammar]
+    time_zone: Africa/Tunis
+  - id: cal.1960-06-24.france-2
+    when: June 24
+    date: '1960-06-24'
+    time: '1960-06-24T18:55:00Z'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    follows:
+      - cal.1960-06-24.france
+    c: 'Debré authorizes Raoul-Duval to tell Ladgham and Mokaddem that France agrees to the three emissaries'' coming on June 25 as proposed: their talk with their organization by telephone and telegram, no outside contacts while it keeps up the insurrection, a suitable residence not a barracks, and, if possible, a discreet embassy official aboard to smooth incidents.'
+    n: '[[w.ddf-1960]], I, no. 291, 884 n.1 (7:55 p.m.; papers guaranteeing entry and safety to be handed by the authorities if the emissaries do not collect them; a model given). Made public: [[w.ddf-1960]] (1995). To check: Paris telegrams 2310-2313, June 24 (cited by [[w.ddf-1960]], I, 884 n.1). Names: Debré, Raoul-Duval, Ladgham, Mokaddem. Check: the place.'
+    src:
+      c: ec9bae6a
+      rows:
+        - 'w.ddf-1960 I, no. 291, 884 n.1: ?'
+        - 'via x.1960-06-24.paris-2310-2313-emissaries: all'
+    tags: [name:debre-michel, name:gerard-raoul-duval, name:ladgham-bahi, name:mokaddem-sadok]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-24.france-3
+    when: June 24
+    date: '1960-06-24'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-24.france-2
+    c: Raoul-Duval conveys the agreement to Ladgham, who says "personally" that barring outside contacts risks the impression the emissaries are cut off from the world and they should feel free men; Raoul-Duval answers that they can communicate with Tunis. Ladgham, after consulting the Front, reports that it accepts.
+    n: '[[w.ddf-1960]], I, no. 291, 884 n.1 (reports of 11 p.m. and midnight). Made public: [[w.ddf-1960]] (1995). To check: Tunis telegrams 2602-2606 and 2607-2608, June 24 (cited by [[w.ddf-1960]], I, 884 n.1). Names: Raoul-Duval, Ladgham.'
+    src:
+      c: 2dc2b39f
+      rows:
+        - 'w.ddf-1960 I, no. 291, 884 n.1: ?'
+        - 'via x.1960-06-24.tunis-2602-2608-emissaries: all'
+    tags: [name:gerard-raoul-duval, name:ladgham-bahi, ok:fields-time]
+  - id: cal.1960-06-24.france-4
+    when: June 24
+    date: '1960-06-24'
+    time: '1960-06-24T14:11:00Z'
+    place: bern
+    thread: switzerland
+    also: [france, africa-algeria-morocco, united-nations]
+    c: Bern. De Rham, head of the international organizations service, tells Ambassador Dennery's collaborator in confidence that Libya has put the Provisional Government's request to join the Geneva Conventions, and that Switzerland cannot shirk telling the parties, though it would at once give its own negative answer as a member and publish a communiqué. The French urge delay; the Federal Council, which was not to take it up on Saturday, should decide Monday.
+    n: '[[w.ddf-1960]], I, no. 292, 884–885 (3:11 p.m., received 4:46 p.m.; de Rham says the government knows France''s position; mandates as administering power go to neutrals to avoid political interference; the collaborator used the arguments of May 5). Made public: [[w.ddf-1960]] (1995). Names: De Rham, Dennery. Check: a word of de Rham''s lost in decipherment.'
+    tags: [name:de-rham, name:etienne-dennery]
+    time_zone: Europe/Zurich
+  - id: cal.1960-06-24.france-5
+    when: June 24
+    date: '1960-06-24'
+    place: bern
+    thread: switzerland
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-24.france-4
+    c: Dennery's embassy counsellor presses the head of the international organizations service again in the afternoon on how untimely the Swiss procedure would be.
+    n: '[[w.ddf-1960]], I, no. 292, 885 n.3. Made public: [[w.ddf-1960]] (1995). To check: Bern telegram 355-356, June 24 (cited by [[w.ddf-1960]], I, 885 n.3). Names: Dennery.'
+    src:
+      c: 56871ce4
+      rows:
+        - 'w.ddf-1960 I, no. 292, 885 n.3: all'
+        - 'via x.1960-06-24.bern-355-356-geneva-conventions: all'
+    tags: [name:etienne-dennery]
+    time_range:
+      - 1960-06-24T11:00Z
+      - 1960-06-24T17:00Z
+    time_zone: Europe/Zurich
+  - id: cal.1960-06-24.testing-10
+    when: June 24
+    date: '1960-06-24'
+    place: geneva
+    thread: testing
+    also: [france]
+    c: 'Moch gives his first impressions of the new American text: progress toward the Allies, but two treaties negotiated in turn, not general and complete disarmament, and no timetable; it treats conventional arms like mass-destruction weapons and these like their vehicles; control and military budgets draw objections.'
+    n: '[[w.ddf-1960]], I, no. 294, 889 n.2. Made public: [[w.ddf-1960]] (1995). To check: Geneva telegram 824-838, June 24 (cited by [[w.ddf-1960]], I, 889 n.2). Names: Moch.'
+    src:
+      c: f48c6bf2
+      rows:
+        - 'w.ddf-1960 I, no. 294, 889 n.2: all'
+        - 'via x.1960-06-24.geneva-824-838-moch: all'
+    tags: [name:moch-jules]
   - id: cal.1960-06-25.specials
     when: June 25
     date: '1960-06-25'
@@ -14533,7 +15428,7 @@ entries:
     thread: france
     also: [africa-algeria-morocco]
     c: Melun. Two emissaries of the Algerian Provisional Government, Ahmed Boumendjel among them, in talks with French representatives on the delegation's journey; France sets its conditions.{1} By the volume's note the two emissaries are Boumendjel and Ben Yahia, the French delegates Roger Moris, secretary general for Algerian affairs, and General de Gastines, at the Melun prefecture.{2}
-    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.4 (emissaries of the National Liberation Front met French officials at Melun, June 25–29, to arrange the delegation''s journey). Thomas F. Brady, "Algerians Balk at French Terms for Peace Talks," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 14; "Algerians'' Communique," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 15. [[w.gaulle-discours-et-messages-3]], 246 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1960. See [[cal.1960-06-14.europe-and-the-alliance-france]]. Check: the days.'
+    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.4 (emissaries of the National Liberation Front met French officials at Melun, June 25–29, to arrange the delegation''s journey). Thomas F. Brady, "Algerians Balk at French Terms for Peace Talks," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 14; "Algerians'' Communique," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 15. [[w.gaulle-discours-et-messages-3]], 246 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 305, 918 n.3. See [[cal.1960-06-14.europe-and-the-alliance-france]]. Check: the days.'
     src:
       c: eca273b1
       rows:
@@ -14541,6 +15436,7 @@ entries:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 1'
         - 'w.gaulle-discours-et-messages-3 246 n.1: 2'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2'
+        - 'w.ddf-1960 I, no. 305, 918 n.3: date'
     tags: [ok:fields-place, a:place:melun, a:polity:fr]
   - id: cal.1960-06-25.cambodia
     when: June 25
@@ -14673,6 +15569,36 @@ entries:
     c: Seynes, deputy secretary-general of the U.N., after some days in Poland at the government's invitation, is impressed by the quality of Polish cadres and the leaders' breadth of view and favors Poland's admission to the World Bank.
     n: '[[w.ddf-1960]], I, no. 60, 158 n.1 (the editors: Warsaw telegram 750–751 of June 25, not printed). Made public: [[w.ddf-1960]] (1995). Names: Seynes. Check: the dates of the visit.'
     tags: [name:seynes-phillippe-de]
+  - id: cal.1960-06-25.testing-2
+    when: June 25
+    date: '1960-06-25'
+    place: paris
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1960-06-24.testing-10
+    c: 'Eaton, with the American ambassador, tells Couve de Murville the new American plan gives France''s concerns a large place; the French catalogue of points, taken in Washington as tactical, is largely overtaken. Couve de Murville: its cutoff of fissile material is hard to accept without destruction of all nuclear weapons; better the Americans table it alone. Eaton will consider it, though a common plan of five looks preferable; he explains the difference over "control" of delivery vehicles and Western views.'
+    n: '[[w.ddf-1960]], I, no. 293, 886–888 (the Ministry to Moch, June 25, 8:45 p.m.; very urgent, restricted; Eaton had hoped a five-Western meeting today in Paris and NATO by Tuesday; French suggestions went to Washington early in the week, their American reaction unknown; on "control", American opinion and Congress fear inspectors at launch sites, so the plan speaks of inspection to establish a basis for control; Couve de Murville: no difference, verification first; Eaton: one treaty in three stages, the first binding the Ten, no Chinese inspectors on launch pads imaginable, inspection zones reaching at least the United States and the Soviet Union reject limited zones in Europe, international forces of agreed arms only; he praises the French delegate''s four speeches of the week and wants talks among the Allies concluded soon). Made public: [[w.ddf-1960]] (1995). To check: Ministère des Affaires étrangères, *Documents sur le désarmement* (1960), 24–26, and *L''Année politique 1960*, 492–493, for the American document of June 27. See [[cal.1960-06-23.testing-4]]. Names: Eaton, Couve de Murville. Check: the American ambassador''s name.'
+    src:
+      c: 88fe1373
+      rows:
+        - 'w.ddf-1960 I, no. 293, 886–888: ?'
+        - 'via x.1960.documents-sur-le-desarmement-1960: all'
+        - 'via x.1960.annee-politique-1960: all'
+    tags: [name:eaton-frederick-m, name:couve-de-murville-maurice, ok:fields-time]
+  - id: cal.1960-06-25.testing-3
+    when: June 25
+    date: '1960-06-25'
+    time: '1960-06-25T19:50:00Z'
+    place: paris
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1960-06-25.testing-2
+    c: 'Couve de Murville instructs Moch: the American plan still diverges, above all in cutting nuclear production in a first stage, now a whole apart, with no guarantee that stocks are destroyed, and in vague technical study of vehicle control. A common Western text would take long and lose coherence; urge the Americans to table it alone, without sponsorship; France would raise no objection in principle and not attack it. Moch to say so to the British and American delegates before June 26.'
+    n: '[[w.ddf-1960]], I, no. 294, 889–890 (8:50 p.m.; very urgent, restricted; he grants the effort to meet the Allies'' views). Made public: [[w.ddf-1960]] (1995). Names: Couve de Murville, Moch.'
+    tags: [name:couve-de-murville-maurice, name:moch-jules]
+    time_zone: Europe/Paris
   - id: cal.1960-06-26.soviet-union-2
     when: June 26
     date: '1960-06-26'
@@ -14878,7 +15804,7 @@ entries:
     date: '1960-06-26'
     thread: africa
     c: 'The Malagasy Republic independent. Eisenhower to President Tsiranana: independence achieved in friendly cooperation with France a deep satisfaction; close and friendly relations.'
-    n: 'Message to President Tsiranana on the Occasion of the Independence of the Malagasy Republic, [1960–61 Pub. Papers 526](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578) (released June 26, 1960; dated June 25). [FRUS 1958–60, XIV, doc. 60](https://history.state.gov/historicaldocuments/frus1958-60v14/d60) (editorial note). [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 35, 92 n.1 (the editors: the transfer accords and independence). See [[cal.1960-04-04.africa-3]]. Names: Eisenhower, Tsiranana.'
+    n: 'Message to President Tsiranana on the Occasion of the Independence of the Malagasy Republic, [1960–61 Pub. Papers 526](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578) (released June 26, 1960; dated June 25). [FRUS 1958–60, XIV, doc. 60](https://history.state.gov/historicaldocuments/frus1958-60v14/d60) (editorial note). [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.ddf-1960]], I, no. 35, 92 n.1 (the editors: the transfer accords and independence). [[w.ddf-1960]], I, no. 154, 430 n.1. See [[cal.1960-04-04.africa-3]]. Names: Eisenhower, Tsiranana.'
     tags: [name:eisenhower-dwight-d, name:tsiranana-philibert, polity:mg, a:polity:fr]
   - id: cal.1960-06-26.cuba-bay-of-pigs
     when: By June 26
@@ -14912,6 +15838,28 @@ entries:
     c: The International Sugar Agreement of 1958 (done at London Dec. 1, 1958) ceases to apply to the Somaliland Protectorate.
     n: '[[w.department-of-state-bulletin]], [Aug. 15, 1960, 261](https://archive.org/details/departmentofstat431960unit/page/261/mode/1up) (Current Actions; TIAS 4389; "Cessation of application to: Somaliland Protectorate, June 26, 1960"). See [[cal.1960-06-26.africa-2]].'
     tags: [ok:fields-place, a:place:london]
+  - id: cal.1960-06-26.france
+    when: June 26
+    date: '1960-06-26'
+    place: saumur
+    thread: france
+    also: [africa-algeria-morocco]
+    c: Saumur. Debré, to the survivors of June 1940 and the families of the missing, honors the cadets as the first resisters to refuse that all was lost and says the army of Algeria sees dawning, after five years, the success of its arms and sacrifices.
+    n: '[[w.ddf-1960]], I, no. 305, 919 n.1. To check: *Le Monde*, June 28, 1960, 3 (cited by [[w.ddf-1960]], I, 919 n.1). See [[cal.1960-06-27.france-2]]. Names: Debré.'
+    src:
+      c: 63545c06
+      rows:
+        - 'w.ddf-1960 I, no. 305, 919 n.1: all'
+        - 'via x.1960-06-28.le-monde-saumur: all'
+    tags: [name:debre-michel]
+  - id: cal.1960-06-26.africa-6
+    when: June 26
+    date: '1960-06-26'
+    thread: africa
+    also: [press-and-broadcasting, congo, nigeria]
+    c: 'Eric Sevareid, in the *Chicago Sun-Times*: white men owe Africans for failing to teach them to master the life they forced on them, but are not so guilty as excited young Africans claim; grave convulsions are coming, democracy being fragile even in old states; Africans can run the imposed systems only at the price of revolutions, tribal wars, collapses and tyrannical dictatorships; avoiding balkanization is vain, the Congo having almost no chance. A marginal note on the dispatch asks whether that is running affairs.'
+    n: '[[w.ddf-1960]], I, no. 310, 934 (Alphand, quoting; Sevareid hopes Nigeria stays whole). To check: *Chicago Sun-Times*, June 26, 1960 (cited by [[w.ddf-1960]], I, 934). Names: Sevareid.'
+    tags: [name:sevareid-eric]
   - id: cal.1960-06-27.japan-and-korea-far-east
     when: June 27
     date: '1960-06-27'
@@ -14942,10 +15890,10 @@ entries:
     thread: testing
     follows:
       - cal.1960-06-27.testing-8
-    c: 'Geneva. The five Communist delegations walk out of the Ten-Nation Disarmament Committee before the American plan is tabled.{1} The Pole in the chair recognizes Zorin, who reads his statement; a satellite delegation follows, and they leave while the West insists the conference go on. Ormsby-Gore, next in order, takes the chair; Eaton files the plan as it came from Washington, the other Western delegations endorsing it. Moch: the conference, convened by the Four Foreign Ministers, cannot be ended by one of them. Adjourned to the next day. The press, called in, hears the Western statements.{2}'
-    n: '[FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton to Herter by telephone, 9:15 a.m. Washington time); [FRUS 1958–60, III, microfiche supp., doc. 587](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d587) (the delegation''s report). [[w.watson-into-the-missile-age]], 725; [[w.guan-vietnamese-communists-relations-with]], 147 (the ten-nation disarmament talks at Geneva broken off June 27, 1960; by INR, one sign of a harder Soviet line after the summit); [[w.department-of-state-bulletin]], Nov. 14, 1960, 761 (Wadsworth''s account, Oct. 19: the Polish chairman recognized the five Soviet-bloc delegations in turn, refused the Western delegates the floor, and the five walked out; Ormsby-Gore took the chair and the U.S. proposals were submitted). [[w.department-of-state-bulletin]], Sept. 5, 1960, 380 (Lodge, Aug. 16: the Polish representative in the chair refused the Allied delegates the right to speak; the conference continued under the United Kingdom representative and the U.S. proposal was submitted). [[w.aapd-1961]], no. 29, 119 n.3. The order: after [[cal.1960-06-27.testing-8]], [FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton spoke to Zorin "before the meeting"). To check: [[w.divine-eisenhower-and-the-cold]]; [[w.hitchcock-age-of-eisenhower]]; [[w.documents-on-disarmament-1960]], 126–36, and the [*New York Times*, June 28, 1960](https://timesmachine.nytimes.com/timesmachine/1960/06/28/issue.html) (cited by [[w.watson-into-the-missile-age]], 725 n.193); Department of State, Bureau of Intelligence and Research, Intelligence Report no. 8306, July 21, 1960 (cited by [[w.guan-vietnamese-communists-relations-with]], 147 n.60). Names: Moch, Ormsby-Gore, Zorin, Eaton.'
+    c: 'Geneva. The five Communist delegations walk out of the Ten-Nation Disarmament Committee before the American plan is tabled.{1} The Pole in the chair recognizes Zorin, who reads his statement; a satellite delegation follows, and they leave while the West insists the conference go on. Ormsby-Gore, next in order, takes the chair; Eaton files the plan as it came from Washington, the other Western delegations endorsing it. Moch: the conference, convened by the Four Foreign Ministers, cannot be ended by one of them. Adjourned to the next day. The press, called in, hears the Western statements.{2} Zorin: the Western powers, presenting control without disarmament, have led the talks to a dead end and do not mean to negotiate seriously; he refers the question to the ordinary General Assembly of September and October.{3}'
+    n: '[FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton to Herter by telephone, 9:15 a.m. Washington time); [FRUS 1958–60, III, microfiche supp., doc. 587](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d587) (the delegation''s report). [[w.watson-into-the-missile-age]], 725; [[w.guan-vietnamese-communists-relations-with]], 147 (the ten-nation disarmament talks at Geneva broken off June 27, 1960; by INR, one sign of a harder Soviet line after the summit); [[w.department-of-state-bulletin]], Nov. 14, 1960, 761 (Wadsworth''s account, Oct. 19: the Polish chairman recognized the five Soviet-bloc delegations in turn, refused the Western delegates the floor, and the five walked out; Ormsby-Gore took the chair and the U.S. proposals were submitted). [[w.department-of-state-bulletin]], Sept. 5, 1960, 380 (Lodge, Aug. 16: the Polish representative in the chair refused the Allied delegates the right to speak; the conference continued under the United Kingdom representative and the U.S. proposal was submitted). [[w.aapd-1961]], no. 29, 119 n.3. [[w.ddf-1960]], I, no. 298, 900–901. The order: after [[cal.1960-06-27.testing-8]], [FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton spoke to Zorin "before the meeting"). To check: [[w.divine-eisenhower-and-the-cold]]; [[w.hitchcock-age-of-eisenhower]]; [[w.documents-on-disarmament-1960]], 126–36, and the [*New York Times*, June 28, 1960](https://timesmachine.nytimes.com/timesmachine/1960/06/28/issue.html) (cited by [[w.watson-into-the-missile-age]], 725 n.193); Department of State, Bureau of Intelligence and Research, Intelligence Report no. 8306, July 21, 1960 (cited by [[w.guan-vietnamese-communists-relations-with]], 147 n.60). Names: Moch, Ormsby-Gore, Zorin, Eaton.'
     src:
-      c: e02fb23a
+      c: 7d1f3657
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d587: 1'
         - 'w.watson-into-the-missile-age 725: 1'
@@ -14956,6 +15904,7 @@ entries:
         - 'w.department-of-state-bulletin Nov. 14, 1960, 761: ?'
         - 'w.department-of-state-bulletin Sept. 5, 1960, 380: ?'
         - 'w.aapd-1961 no. 29, 119 n.3: 1, 2'
+        - 'w.ddf-1960 I, no. 298, 900–901: 3'
     tags: [name:moch-jules, name:ormsby-gore-david, name:zorin-valerian, name:eaton-frederick-m, a:place:geneva]
     time_range:
       - 1960-06-27T08:00Z
@@ -15617,8 +16566,13 @@ entries:
     thread: testing
     follows:
       - cal.1960-06-27.testing-4
-    c: 'Geneva, 5 p.m. The five Western representatives meet after the walkout: the Soviets will not come back; the conference to adjourn after the next day. They would have the United States call for an emergency General Assembly session on disarmament, all but perhaps the French; the Western position to be coordinated in Washington.'
-    n: '[FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton to Herter, 9:15 a.m.: the meeting set for "5:00 p.m. Geneva time"; and at 3 p.m. Washington time, after it). Made public: FRUS 1958–60, III, microfiche supp. (1998). The order: after [[cal.1960-06-27.testing-4]], the meeting set in that call. Names: Eaton.'
+    c: 'Geneva, 5 p.m. The five Western representatives meet after the walkout: the Soviets will not come back; the conference to adjourn after the next day. They would have the United States call for an emergency General Assembly session on disarmament, all but perhaps the French; the Western position to be coordinated in Washington.{1} At Moch''s villa they settle: answer Khrushchev by deploring the departure and the unilateral break of a conference the four foreign ministers called; hold the next day''s session, then ask the Security Council to convene an Assembly session, special or emergency, else announce a Disarmament Commission; Washington to coordinate replies. Moch is to draft overnight a joint declaration for a report carrying the minutes and both plans.{2}'
+    n: '[FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton to Herter, 9:15 a.m.: the meeting set for "5:00 p.m. Geneva time"; and at 3 p.m. Washington time, after it). [[w.ddf-1960]], I, no. 298, 900–902. Made public: FRUS 1958–60, III, microfiche supp. (1998). The order: after [[cal.1960-06-27.testing-4]], the meeting set in that call. Names: Eaton.'
+    src:
+      c: fceebb25
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574: 1'
+        - 'w.ddf-1960 I, no. 298, 900–902: 2'
     tags: [name:eaton-frederick-m, a:place:geneva, a:polity:us, a:place:washington]
     time_zone: Europe/Zurich
   - id: cal.1960-06-27.testing-10
@@ -15831,8 +16785,14 @@ entries:
     place: paris
     thread: madagascar
     also: [france]
-    c: Cooperation agreements between France and the Malagasy Republic are signed in Paris; they are ratified in July.
-    n: '[[w.gaulle-discours-et-messages-3]], 273 (the editors'' headnote).'
+    c: Cooperation agreements between France and the Malagasy Republic are signed in Paris; they are ratified in July.{1} Tsiranana and Jean Foyer sign them.{2}
+    n: '[[w.gaulle-discours-et-messages-3]], 273 (the editors'' headnote); [[w.ddf-1960]], I, no. 154, 430 n.1. Names: Tsiranana, Foyer.'
+    src:
+      c: d42e9243
+      rows:
+        - 'w.gaulle-discours-et-messages-3 273: ?'
+        - 'w.ddf-1960 I, no. 154, 430 n.1: 2'
+    tags: [name:tsiranana-philibert, name:jean-foyer]
   - id: cal.1960-06-27.china-foreign
     when: June 27
     date: '1960-06-27'
@@ -15906,6 +16866,76 @@ entries:
     c: New Delhi. Nehru, glad of his talk with de Gaulle and the Paris welcome, tells Ostrorog that ending the killing and an amicable settlement in Algeria would strengthen France's prestige; Ostrorog answers that accord is very hard, as Henry IV's was. They discuss the summit's failure, Turkey and Japan. Nehru welcomes Chaban-Delmas's invitation to Ayyangar and a visit of Indian deputies; Ostrorog proposes Oct. 25 to Nov. 15.
     n: '[[w.ddf-1960]], I, no. 304, 917–918. Made public: [[w.ddf-1960]] (1995). Ostrorog urged that India send deputies knowing French affairs and named Pandit Pant, Radhakrishnan, Ashoka Mehta, Nath Pai, Saadat Ali Khan and Raja Dinesh Singh, the only deputy who speaks French perfectly; Nehru wondered whether there were any. See [[cal.1960-05-08.france-9]]. Names: Nehru, de Gaulle, Ostrorog, Chaban-Delmas, Ayyangar, Pant, Radhakrishnan, Mehta, Pai, Khan, Singh.'
     tags: [name:nehru-jawaharlal, name:de-gaulle-charles, name:stanislas-ostrorog, name:chaban-delmas-jacques, name:ananthasayanam-ayyangar, name:govind-ballabh-pant, name:radhakrishnan-sarvepalli, name:mehta-asoka, name:nath-pai, name:saadat-ali-khan, name:singh-dinesh, polity:in]
+  - id: cal.1960-06-27.israel
+    when: June 27
+    date: '1960-06-27'
+    thread: israel
+    also: [latin-america-argentina]
+    c: Israel presents its apologies to the Argentine government.
+    n: '[[w.ddf-1960]], I, no. 288, 863 n.1. See [[cal.1960-06-23.united-nations-2]]; [[cal.1960-07-05.middle-east]].'
+  - id: cal.1960-06-27.tunisia
+    when: June 27
+    date: '1960-06-27'
+    place: tunis
+    thread: tunisia
+    also: [france]
+    follows:
+      - cal.1960-06-17.tunisia
+    c: 'Raoul-Duval urges a very early answer on the land: Ladgham may press for it before Bourguiba returns; the Algerian affair may soften Tunisia but not its claims; the French colony, told in full by the Tunisians, is very anxious, and without terms in time the transfer would be chaos; some 300 farmers in bad-harvest areas, unable to find tenants, must stop farming, as he warned on Apr. 1.'
+    n: '[[w.ddf-1960]], I, no. 296, 896–897 (received 2:25 p.m.; the areas south of Medjez el Bab, at Zaghouan and Pont du Fahs; the season begins in September). Made public: [[w.ddf-1960]] (1995). To check: Tunis dispatch 1747, Apr. 1 (cited by [[w.ddf-1960]], I, 897). Names: Raoul-Duval, Ladgham, Bourguiba. See [[cal.1960-06-15.tunisia-3]].'
+    src:
+      c: 9acb0e0d
+      rows:
+        - 'w.ddf-1960 I, no. 296, 896–897: ?'
+        - 'via x.1960-04-01.tunis-dispatch-1747: all'
+    tags: [name:gerard-raoul-duval, name:ladgham-bahi, name:bourguiba-habib-ben-ali, ok:fields-time]
+  - id: cal.1960-06-27.morocco
+    when: June 27
+    date: '1960-06-27'
+    place: paris
+    thread: morocco
+    also: [mauritania, france, africa-algeria-morocco]
+    c: 'A French Foreign Ministry note, which also sets out France''s de facto limit in the Sahara: Morocco''s leaders and parties will keep pressing claims to the Sahara and Mauritania as cheap propaganda, despite poor results in Tarfaya; the king-led government''s course is hard to foresee. France remains ready to mark the frontier where not settled, will enforce its and Mauritania''s sovereignty, and to develop the border Sahara jointly with Morocco.'
+    n: '[[w.ddf-1960]], I, no. 301, 906–913 (906, 912–913; the note of the Morocco sub-direction, no. 892; it traces the claims since 1958). Made public: [[w.ddf-1960]] (1995). To check: the circular 1867, Apr. 24, 1958 (cited by [[w.ddf-1960]], I, 906). Check: the place.'
+    src:
+      c: 094eecbc
+      rows:
+        - 'w.ddf-1960 I, no. 301, 906–913: ?'
+        - 'via x.1958-04-24.circular-1867-morocco-frontiers: all'
+  - id: cal.1960-06-27.france-3
+    when: June 27
+    date: '1960-06-27'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: Sahbani, secretary general of Tunisia's Foreign Ministry, after contacts with Front leaders, tells Raoul-Duval they are satisfied with the first talks, expects Boumendjel back in Tunis to report and perhaps a joint communiqué, sees difficulties but good will among the "Algerians", and says Tunisia will not interfere but is at both sides' disposal.
+    n: '[[w.ddf-1960]], I, no. 305, 919 (the evening; Sahbani''s veiled words suggest the Front seeks above all France''s real view of an association of Algeria and France). Made public: [[w.ddf-1960]] (1995). Names: Sahbani, Raoul-Duval, Boumendjel.'
+    tags: [name:taieb-sahbani, name:gerard-raoul-duval, name:ahmed-boumendjel]
+    time_range:
+      - 1960-06-27T17:00Z
+      - 1960-06-27T22:00Z
+    time_zone: Africa/Tunis
+  - id: cal.1960-06-27.africa-3
+    when: June 27
+    date: '1960-06-27'
+    thread: africa
+    also: [press-and-broadcasting]
+    c: 'The *Washington Post*, in an editorial, lays most of the new African states'' troubles to colonial misrule: the arbitrary carving of the continent, the neglect of African education, divide and rule; the West should earn pardon for the past by helping them find their balance.'
+    n: '[[w.ddf-1960]], I, no. 310, 933 (Alphand, quoting). To check: *Washington Post*, June 27, 1960 (cited by [[w.ddf-1960]], I, 933).'
+  - id: cal.1960-06-27.morocco-2
+    when: June 27
+    date: '1960-06-27'
+    place: paris
+    thread: morocco
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1960-06-27.morocco
+    c: By the same note, France holds a "de facto limit" in the Sahara, with forbidden zones where it fires without warning, though nomads pass in places; the Hassi-Zerzour and Ouzina posts, occupied by Morocco in 1959, are the only breaches and minor; every day firms the line; Front supply caravans are destroyed with no trouble from Moroccans; clashes between the French and Royal armies are to be avoided.
+    n: '[[w.ddf-1960]], I, no. 301, 910–911. Made public: [[w.ddf-1960]] (1995).'
+    src:
+      c: 506ae7bf
+      rows:
+        - 'w.ddf-1960 I, no. 301, 910–911: all'
+        - 'via x.1957-07-11.instructions-limite-de-fait: all'
   - id: cal.1960-06-28.specials
     when: June 28
     date: '1960-06-28'
@@ -16621,6 +17651,75 @@ entries:
     c: Idaho and South Carolina are to hold run-off primaries.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:id, state:sc]
+  - id: cal.1960-06-28.madagascar
+    when: June 28
+    date: '1960-06-28'
+    thread: madagascar
+    also: [france]
+    c: The Malagasy Parliament ratifies the five Franco-Malagasy documents signed on June 27.
+    n: '[[w.ddf-1960]], I, no. 154, 430 n.1. Check: the place.'
+  - id: cal.1960-06-28.africa-algeria-morocco
+    when: By June 28
+    date: '1960-06-28'
+    thread: africa-algeria-morocco
+    also: [france, united-nations]
+    c: Beside Libya's request, the Provisional Government approaches the International Committee of the Red Cross, agrees in principle to hand over the list of French prisoners it asks, and holds that nothing now stands against its admission to the Geneva Conventions; the Committee's first reactions are reserved, no concrete gesture coming with the agreement and the motive seeming other than humanitarian.
+    n: '[[w.ddf-1960]], I, no. 292, 885 n.3 (the reactions "would have been" reserved). Made public: [[w.ddf-1960]] (1995). To check: Bern telegram 366, June 28 (cited by [[w.ddf-1960]], I, 885 n.3). Check: the day.'
+    src:
+      c: 08e88d04
+      rows:
+        - 'w.ddf-1960 I, no. 292, 885 n.3: ?'
+        - 'via x.1960-06-28.bern-366-icrc: all'
+    tags: [ok:fields-place]
+  - id: cal.1960-06-28.france
+    when: June 28
+    date: '1960-06-28'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-06-27.france-3
+      - cal.1960-06-26.france
+    c: The Tunisian government has told its press to show confident optimism on Melun, which stresses France's courtesy and facilities for Boumendjel; it now tempers this, calling the talks "tight", faulting French radio and passages of Debré's Saumur speech, but holding the atmosphere favorable. The Front stays very discreet.
+    n: '[[w.ddf-1960]], I, no. 305, 918–919 (Raoul-Duval, from the day''s Tunisian press). Made public: [[w.ddf-1960]] (1995). To check: Tunis telegram 2648, June 28 (cited by [[w.ddf-1960]], I, 918 n.2). Names: Boumendjel, Debré. See [[cal.1960-06-26.france]].'
+    src:
+      c: 2052a308
+      rows:
+        - 'w.ddf-1960 I, no. 305, 918–919: ?'
+        - 'via x.1960-06-28.tunis-2648-press: all'
+    tags: [name:ahmed-boumendjel, name:debre-michel]
+  - id: cal.1960-06-28.thailand-2
+    when: June 28
+    date: '1960-06-28'
+    place: bangkok
+    thread: thailand
+    also: [france]
+    c: 'Ambassador Clarac reports on the SEATO Council: Nixon''s standing in for Eisenhower, probably to strengthen him as the Republicans'' likely candidate, surprised the Asian members and was regrettable; the Asian members'' economic claims drew a moderate debate; the meeting showed the alliance''s solidity against China and, held in a Western capital, got wide publicity, one of its best gains.'
+    n: '[[w.ddf-1960]], I, no. 306, 920–924 (a draft account annexed; 920 for Nixon, 923–924 for the close; the Department marks the dispatch urgent, for wide circulation). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-05-31.thailand]]. Names: Clarac, Nixon, Eisenhower.'
+    tags: [name:clarac, name:nixon-richard-m, name:eisenhower-dwight-d]
+  - id: cal.1960-06-28.testing-5
+    when: June 28
+    date: '1960-06-28'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    c: 'Alphand reports American reactions to the walkout: State has not analysed Zorin''s motives and seems surprised, thinking the decision long taken and the Soviets awaiting the elections; the effect on the test-ban conference is in question and disarmament looks dim; the press is indignant, suggests resuming tests and even attacks the head of the American delegation, supposing Moscow prefers the UN and seeks to sway voters toward a more accommodating president.'
+    n: '[[w.ddf-1960]], I, no. 307, 924 n.4. Made public: [[w.ddf-1960]] (1995). To check: Washington telegram 3177-3181, June 28 (cited by [[w.ddf-1960]], I, 924 n.4). Names: Alphand, Zorin.'
+    src:
+      c: 68e43819
+      rows:
+        - 'w.ddf-1960 I, no. 307, 924 n.4: all'
+        - 'via x.1960-06-28.washington-3177-3181-walkout: all'
+    tags: [name:alphand-herve, name:zorin-valerian]
+  - id: cal.1960-06-28.africa-13
+    when: June 28
+    date: '1960-06-28'
+    place: washington
+    thread: africa
+    also: [france, foreign-aid]
+    c: Black, president of the World Bank, tells Alphand, of his recent African trip, that he was struck by France's achievements in its former colonies, superior by his account to Britain's and Belgium's, and by the good air between French and Africans, but wonders if it will last.
+    n: '[[w.ddf-1960]], I, no. 310, 932. Made public: [[w.ddf-1960]] (1995). Names: Black, Alphand. Check: the place, taken as Washington.'
+    tags: [name:black-eugene-r, name:alphand-herve]
   - id: cal.1960-06-29.cuba
     when: June 29
     date: '1960-06-29'
@@ -17085,6 +18184,26 @@ entries:
     c: The United States and Burma, by exchange of notes at Rangoon, supplement their economic cooperation agreement of Mar. 21, 1957. In force the same day.
     n: '[[w.department-of-state-bulletin]], [Aug. 15, 1960, 261](https://archive.org/details/departmentofstat431960unit/page/261/mode/1up) (Current Actions, Bilateral; TIAS 3931 and 4326).'
     tags: [a:polity:us, a:polity:bu, a:place:rangoon]
+  - id: cal.1960-06-29.testing-4
+    when: June 29
+    date: '1960-06-29'
+    place: geneva
+    thread: testing
+    also: [soviet-union, france]
+    follows:
+      - cal.1960-05-30.testing-3
+    c: 'Moch reads the walkout: the Soviets, set against negotiating with the present American administration, resumed on June 7 for the propaganda of their plan and chose June 27, under an Eastern chair and before an American text, to break off; Eaton''s Washington trip may have hastened it. Their slowness to resume in New York confirms a wish to defer talks to 1961.'
+    n: '[[w.ddf-1960]], I, no. 307, 924–926 (received 10:30 p.m.; he doubts other causes; the East''s communiqué of June 22 suggests a decision about June 20 or 21, held back until a chair of the East, Eaton away until June 25 and the Western talks of June 26; the May 30 talk with Gromyko his chief ground; he supposes the Soviets changed their mind between May 30 and June 2). Made public: [[w.ddf-1960]] (1995). Names: Moch, Eaton. Check: his suppositions are his own.'
+    tags: [name:moch-jules, name:eaton-frederick-m, ok:fields-time]
+  - id: cal.1960-06-29.africa
+    when: June 29
+    date: '1960-06-29'
+    place: paris
+    thread: africa
+    also: [press-and-broadcasting, congo, belgium]
+    c: C. L. Sulzberger, from Paris, in the *New York Times*, puts what goes wrong on the colonial powers, stressing artificial frontiers and divisions, among them the Belgians' parting of Katanga from Northern Rhodesia and the splitting of the Bakongo among three allegiances.
+    n: '[[w.ddf-1960]], I, no. 310, 933 (Alphand: Sulzberger ignores that Leopold II''s vast whole exists at all). To check: *New York Times*, June 29, 1960 (cited by [[w.ddf-1960]], I, 933). Names: Sulzberger.'
+    tags: [name:sulzberger-c-l, ok:fields-place]
   - id: cal.1960-06-30.congo
     when: June 30
     date: '1960-06-30'
@@ -19321,5 +20440,56 @@ entries:
     date: '1960-06-30'
     thread: european-community
     also: [trade]
-    c: The EEC Commission submits its proposals for a common agricultural policy.
-    n: '[[w.aapd-1961]], no. 21, 85 n.1. To check: B 20-200, Bd. 431 (cited by [[w.aapd-1961]], no. 21, 85 n.1).'
+    c: The EEC Commission submits its proposals for a common agricultural policy.{1} They revise the draft put to the Economic and Social Committee in November 1959, before the Six examine them.{2}
+    n: '[[w.aapd-1961]], no. 21, 85 n.1. [[w.ddf-1960]], I, no. 179, 508 n.2. To check: B 20-200, Bd. 431 (cited by [[w.aapd-1961]], no. 21, 85 n.1).'
+    src:
+      c: 9ed2bf23
+      rows:
+        - 'w.aapd-1961 no. 21, 85 n.1: 1'
+        - 'w.ddf-1960 I, no. 179, 508 n.2: 2'
+  - id: cal.1960-06-30.france
+    when: June 30
+    date: '1960-06-30'
+    time: '1960-06-30T22:55:00Z'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, tunisia]
+    c: 'Debré tells Raoul-Duval alone that Melun fixed terms for talks, with five disagreements: the Front wants its delegates called plenipotentiaries; Abbas received by de Gaulle on arrival; contacts with Ben Bella, the other prisoners, embassies, press and politicians; Ben Bella counted a minister; and a cease-fire not parted from politics. France refuses each. He sees four outcomes, Boumendjel''s return for more among them, and asks what Tunis hears, information to be the government''s main field.'
+    n: '[[w.ddf-1960]], I, no. 308, 927–928 (11:55 p.m., Paris; Immediate, restricted, from the Prime Minister; the reception turns on favorable cease-fire talks; contacts would breach the secrecy and the delegates'' security; political questions only after the cease-fire, with all tendencies; the others: a delegation under Abbas, a lesser one, or none). Made public: [[w.ddf-1960]] (1995). Names: Debré, Raoul-Duval, Abbas, de Gaulle, Ben Bella, Boumendjel.'
+    src:
+      c: be52d9c3
+      rows:
+        - 'w.ddf-1960 I, no. 308, 927–928: ?'
+        - 'via x.1960-06-25.melun-proces-verbaux: all'
+    tags: [name:debre-michel, name:gerard-raoul-duval, name:abbas-ferhat, name:de-gaulle-charles, name:ben-bella-ahmed, name:ahmed-boumendjel]
+    time_zone: Europe/Paris
+  - id: cal.1960-06-30.africa-14
+    when: June 30
+    date: '1960-06-30'
+    thread: africa
+    also: [press-and-broadcasting]
+    c: 'The *New York Times*, in an editorial: inexperienced governments, tribal strife and personal rivalries make a United States of Africa too unrealistic now to solve African problems.'
+    n: '[[w.ddf-1960]], I, no. 310, 934 (Alphand, quoting). To check: *New York Times*, June 30, 1960 (cited by [[w.ddf-1960]], I, 934).'
+  - id: cal.1960-06-30.africa-15
+    when: June 30
+    date: '1960-06-30'
+    place: washington
+    thread: africa
+    also: [congo, press-and-broadcasting]
+    follows:
+      - cal.1960-06-28.africa-13
+      - cal.1960-06-27.africa-3
+      - cal.1960-06-30.africa-14
+    c: 'Alphand reports, on Africa and apart on the Community, American leading circles pessimistic on Africa: anti-colonial still, they would have wished a graded independence, not a rush to the UN of an unknown number; the Congo''s disorder, tribal strife, Lumumba''s disquieting person and want of cadres preoccupy them; Kalonji and Tshombe, visiting, struck State as pretentious, Ngalula alone being liked; universities and Africanists, with a "guilt complex", blame the colonizers; Robert Ruark''s pieces are anti-French and anti-African.'
+    n: '[[w.ddf-1960]], I, no. 310, 932–933 (a State Department director of North African affairs said lately Africans had independence a hundred years too early; the Times and Herald Tribune report with few judgments; Ruark writes for the Scripps-Howard chain). Made public: [[w.ddf-1960]] (1995). Names: Alphand, Lumumba, Kalonji, Tshombe, Ruark, Ngalula. See [[cal.1960-06-28.africa-13]].'
+    tags: [name:alphand-herve, name:lumumba-patrice, name:kalonji-albert, name:tshombe-moise, name:robert-ruark, name:joseph-ngalula]
+  - id: cal.1960-06-30.africa-16
+    when: June 30
+    date: '1960-06-30'
+    place: washington
+    thread: africa
+    also: [foreign-aid, france]
+    part_of: cal.1960-06-30.africa-15
+    c: 'Alphand on the Community: officials welcome its course since 1956 and Mali''s and Madagascar''s independence without break, but their trust is fragile: State was near concluding from Houphouët-Boigny''s words that Ivory Coast would leave, and was disappointed by Gabon; academics see a neocolonial attempt and think America, free of colonial blame, best placed to win Africans to the West. Washington has some $40 million for south of the Sahara in fiscal 1961, about 20 for education and training, of about $4 billion in foreign aid: too little to satisfy Africans who want much money; it can do little more before Eisenhower leaves. Senator Kennedy lately proposed an international Western fund for Africa; a reader of the dispatch marks that "interesting".'
+    n: '[[w.ddf-1960]], I, no. 310, 934–936 (academics, black American intellectuals among them, reject assimilation; universities, foundations and churches push exchanges, and hold that those who know American life go home democrats and former colonies turn from the colonizers; less in the responsible political services; a Democratic victory would strengthen it; State knows programs alone cannot save Africa from communism or anarchy). Made public: [[w.ddf-1960]] (1995). Names: Kennedy, Eisenhower, Houphouët-Boigny, Alphand. See [[cal.1960-06-05.ivory-coast]].'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:houphouet-boigny-felix, name:alphand-herve]
