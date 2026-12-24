@@ -5024,3 +5024,10 @@ Undated in the book, for another source:
 - William H. Sullivan, *Obbligato*, 178–82: the war game, misdated 1963 by the volume's account.
 #### Records
 - Whether Khrushchev's secret journey to Rumania (XVII, 2: cal.1963.soviet-union-leadership-2) is the Bucharest meeting of cal.1963.soviet-union (the Presidium set it for June 24, 1963), against the report's note putting it in August: the Romanian and Presidium records.
+
+## FRUS 1961-63, the documents of Dec. 22-27, 1961 (frus-1961-12-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-9-sonnet.md)
+### Foreign
+
+- cal.1961-12-27.berlin-and-vienna: the Soviet memorandum's text (Europa Archiv 3/1962, D59-70; Moskau Bonn, 876-877) and Kroll, Lebenserinnerungen eines Botschafters, 537 ff., cited by XIV 247; not read.
+- cal.1961-12-21.europe-and-the-alliance: the Bermuda communiqué (American Foreign Policy: Current Documents, 1961, 547-548) and Macmillan, At the End of the Day, 145-148, cited by XIII 387 n.1; not read.
+- cal.1961-12-27.vietnam: Lansdale's memorandum also printed in United States-Vietnam Relations, 1945-1967, Book 11, 427; not read.
