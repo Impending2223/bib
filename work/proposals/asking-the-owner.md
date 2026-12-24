@@ -8,8 +8,12 @@ A questionnaire holds the session that asks it until the owner answers. In this 
 
 A session can also send a notification to the phone by itself, with the PushNotification tool, and that holds nothing. The documentation says it works from a cloud session.
 
-## The rule proposed
+## The rule proposed, as the rules session amended it
 
-> Put a question to the owner in plain words that stand on their own, as the last paragraph of the reply, and send a push notification with it (the PushNotification tool) that gives the question in one line. One notification a question: not again while it waits, and none for a report of progress. Use the questionnaire tool, which holds the session until the owner answers, only when the session has nothing running and nothing else it can do.
+In S2 [bc8d], for the last sentence:
 
-It would go to all the sessions at once by message, and to `rules/running.md` by the next pull request.
+> Ask in plain words that stand on their own, at the end of the reply, and send one push notification for the reply (the PushNotification tool), saying in a line what is asked. Send no second one while the question waits, and none to report progress. Use the questionnaire tool, which holds the session until the owner answers, only when the owner asks for it.
+
+In `rules/README.md`, "Questions": "is asked once more with the questionnaire tool" becomes "is asked once more, as S2 says".
+
+It would go to all the sessions at once by message, and to `rules/running.md` by the next pull request. Not to be adopted until a notification is known to have reached the owner's phone.
