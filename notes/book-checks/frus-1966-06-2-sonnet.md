@@ -44,7 +44,7 @@ Rows for the unprinted records the footnotes cite are in `inbox/witnesses/2026-1
 
 ### Sources not reached
 - The records behind each "To check:" of this patch.
-- FRUS 1964-68, XXXI, doc. 127 (Martin's telegram 1836: the situation "at the mercy of accidents"), cited by doc. 128; not in this list; see cal.1966-06-07.latin-america.
+- FRUS 1964-68, XXXI, doc. 127 (Martin's telegram 1836: the situation "at the mercy of accidents"), cited by doc. 128; not in this list; see cal.1966-06-07.latin-america-argentina.
 - FRUS 1964-68, XXV, doc. 344 (the instruction Locke covers, Deptel 610), cited by doc. 348; see cal.1966-06-09.pakistan-5.
 - FRUS 1964-68, IX, doc. 290 (TAGG 3506), cited by doc. 319.
 - Mosher and Harr, Programming Systems and Foreign Affairs Leadership, 146-171: the Hitch committee's meetings and report, the days not given in XXXIII, doc. 80 n.2; see cal.1966-06.transition-and-staff.
@@ -54,4 +54,21 @@ Rows for the unprinted records the footnotes cite are in `inbox/witnesses/2026-1
 - Shaw, Rafi, Pugliese, Swarup: given names to be found.
 
 ### New threads
-- None added. The Argentina entries are filed under `latin-america-argentina` (moved at the merge).
+- None added. The Argentina entries are filed under `latin-america-argentina`, ids included (moved at the merge); cal.1966-06-09.pakistan-4 was folded into 06-1's cal.1966-06-09.pakistan.
+
+## Checked from the page, Dec. 23, 2026
+
+Documents: all 21, printed whole with their notes beside the ops of both patches.
+
+Entries compared: 86 (66 new, 20 already in the tree). Corrected: 39 new entries rewritten and 2 ops on entries in the tree (a few notes besides, mostly a parenthetical that narrowed a cite). Added: 19, most of them parts split from lines past 100 words (C7); one new unit (cal.1966-06-10.testing-npt, Keeny's cover note on McNamara's letter, XI, doc. 135 n.1). Add-words that swelled a new entry were folded into it or its parts and removed. The Sonnet and Haiku patches referred to each other, so the Haiku add of cal.1966-06-09.testing-npt and its follows were moved into the Sonnet patch.
+
+The graver faults:
+
+- XI, doc. 137 (n.2): what Dobrynin said of the Germans and of replacing older ambassadors was given as Ball's report.
+- XIII, doc. 176: Erhard's "exactly the German attitude" answered Rusk on the Communist disarray, not on the Fourteen's "continue what we need to do".
+- XXI, doc. 271: what Critchfield proposed that Washington say (loath to drop ties with every Arab state) was given as Washington's position.
+- XI, doc. 136: Goldberg's "premature last fall" on a General Assembly resolution was garbled; Ball's backing of it was missing.
+- XXXI, doc. 128: pending legislation that might be amended to ban aid to de facto governments read as a law against aid already pending.
+- XXVI, doc. 210: the cabinet forced on Sukarno in March was missing; America's long-held and present aims were run together.
+- XXI, doc. 208 and doc. 271: points dropped or blurred (Kuwait turning to America for defense; Nasser and Yemen).
+- XXV, doc. 348 and XXVIII, doc. 236: the spare-parts complaint and the exchange of charges in Moscow were garbled.

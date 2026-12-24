@@ -85,3 +85,7 @@ cal.1966-07-26.latin-america-panama and -2 are now parts of cal.1966-07-26.latin
 Long lines split, new parts: cal.1966-07-28.soviet-union-4, .space-5, .egypt-3, cal.1966-07-27.vietnam-diplomacy, cal.1966-07-26.trade-5 (food aid), cal.1966-07-28.middle-east-dimona-2, cal.1966-07-30.latin-america-argentina-4. A thread beside its parent taken out of `also`.
 
 People rows: none of this run's to take out (`register_check.py`: none).
+
+## Merge (Dec. 23, 2026)
+
+Merged, with `frus-1966-07-6-merger` and `-order`. Substance moved from notes into `c`, and further parts split: cal.1966-07-27.vietnam-pacification-4, .zambia-3, cal.1966-07-28.space-6, cal.1966-07-29.thailand-2, cal.1966-07-30.thailand (State's reply), .vietnam-diplomacy-2. 26 duplicate flags, all distinct units, kept. 07-4's deferred words for cal.1966-07-27.vietnam-diplomacy-4 folded in.

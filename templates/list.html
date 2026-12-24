@@ -206,8 +206,9 @@ ol.e>li:last-child{border-bottom:0}
 
   // breadcrumb
   var crumb=document.getElementById('crumb');
+  function zh(t){return t.replace(/[\u3400-\u9fff]+/g,'<span lang="zh">$&</span>');}
   function updateCrumb(i){
-    if(i<0){crumb.innerHTML='<b>'+document.title+'</b>';return;}
+    if(i<0){var tp=crumb.getAttribute('data-top'); crumb.innerHTML='<b>'+(tp?zh(tp):document.title)+'</b>';return;}
     var parts=[], need=7;
     for(var k=i;k>=0;k--){ if(heads[k].hasAttribute('data-nocrumb')) continue;   // the calendar's week: not in the top bar
       var L=lvl(heads[k]); if(L<need){
@@ -215,6 +216,8 @@ ol.e>li:last-child{border-bottom:0}
         // a calendar's month heading gives the year and the month, each a link to the start of its span: the year to
         // its first month (its page where the year is split), the month and the day to their headings (Nov. 18, 2026)
         if(yt && c.indexOf(' / ')>0){ var yy=c.split(' / '); parts.unshift({t:yy[1],h:'#'+h.id}); parts.unshift({t:yy[0],h:yt}); }
+        // a third of a month, "Jan. 中, 1960": the same two links, the year last (tools/bib/calsplit.py, STYLE 17)
+        else if(yt && /, \d{4}$/.test(c)) parts.unshift({t:'<a href="#'+h.id+'">'+zh(c.slice(0,-6))+'</a>, <a href="'+yt+'">'+c.slice(-4)+'</a>',h:null});
         else parts.unshift({t:c,h:(lvl(h)>2||h.hasAttribute('data-h'))?'#'+h.id:null});
         need=L; } if(L===2) break; }
     crumb.innerHTML=parts.map(function(p,j){var t=j===parts.length-1?'<b>'+p.t+'</b>':p.t;

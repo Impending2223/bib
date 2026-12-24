@@ -40,3 +40,4 @@ The list was made document by document, text and footnotes, against the entries 
 - Threads: `middle-east-syria` (the 1961 secession) to `syria`; `jewish-diaspora` to `middle-east`; parents taken out of `also:`.
 - cal.1966-08-25.foreign-aid: the $1.103 billion, a sum the letter does not print, replaced by its own $292 million and $811 million; Check added on $500 against $550 million.
 - After the merges: cal.1966-08-26.vietnam-hanoi (patch frus-1966-09-4) tells the report of cal.1966-08-26.vietnam-2: `./bib combine cal.1966-08-26.vietnam-2 cal.1966-08-26.vietnam-hanoi`.
+- At the merge: substance in notes moved into `c`; two entries added for the dog-tag requests recalled in XXX, doc. 177 (cal.1963-11-13.china-foreign, cal.1965-09-20.china-foreign). 22 flagged pairs kept as distinct; the order of Aug. 26-31 reviewed, no link added.

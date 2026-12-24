@@ -45,7 +45,7 @@ Made by going through each document and its notes for dated units; those not lis
 | 479 n.1-4 | 1959-05-11 to 1959-08-05 | the Geneva foreign ministers' conference and the July 28 proposal | outside the span |
 | 483 n.1 | 1950-05-13 | the Tripartite Declaration | outside the span |
 | 485, 486 | 1959-11-24 | the Six's ministers charge the Commission with the acceleration study; autumn 1959 French and Belgian proposals | outside the span |
-| 487 n.1 | 1960-03-15 | the Eisenhower-Adenauer communique | already entered |
+| 487 n.1 | 1960-03-15 | the Eisenhower-Adenauer communique | cited in cal.1960-03-15.berlin-and-vienna (no. 171, 487 n.1) |
 | 488 | 1957-07 | Germany's tariff cuts | outside the span |
 
 ## Leads

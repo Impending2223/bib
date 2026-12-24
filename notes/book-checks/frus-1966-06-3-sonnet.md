@@ -47,3 +47,16 @@ XVIII, doc. 298, recounts the Mar. 31 visit to Israeli installations; the frus-1
 
 ### Names to settle
 - "Gardener" (IV, doc. 155, perhaps Gardiner); "Chadhury" (XXV, doc. 351, tagged chadhury-j-n; the spelling Chaudhuri to be checked); "Paliser" (XII, doc. 260, not named in any entry); "Major General Johnson" and "Ambassador Chow" (XXX, doc. 159); which General Harris (XXIX, pt. 2, doc. 70).
+
+## Checked from the page, Dec. 23, 2026
+
+Documents: all 28, each printed whole with `tools/daybook/frus_beside.py` beside the ops of both patches. Entries compared: 96 new entries and the add-words on entries already in. Entries corrected: 53. Entries added: 13 (parts split out of long or appended lines: britain-3, vietnam-3, africa-rhodesia-3, zambia-2, france-3, france-4, israel-3, vietnam-pacification-5, vietnam-air-war of June 1 (-2, -3, -4), china-foreign-2; and Morell's memorandum of June 15). Most add-words on the new entries were folded into their lines. The Haiku patch's four new entries were moved into this patch and their claims with them, so that each patch passes `patch-check` alone. cal.1966-06-13.france and cal.1966-06-16.west-germany, taken in the tree by another merge, are now france-4 and west-germany-4.
+
+The graver faults:
+- cal.1964.oil had the 1964 OPEC bargain backwards (the discount is what the companies were granted for expensing royalties).
+- Words of Morell's June 15 memorandum stood on the June 11 entry.
+- cal.1966-06-14.west-germany-3 read as if Rusk had denied an offset link; the page says only that he had not confirmed one.
+- cal.1966-06-14.japan-3 said there was no military reason for F-105s near Tokyo and that they should move before 1970; the page says Tokyo is not clearly the best base and the Embassy asks for a study.
+- cal.1966-06-10.africa-rhodesia-3 (then the one Rhodesia line) and cal.1966-06-10.vietnam-2 compressed Wilson's and Rusk's arguments past the page.
+- cal.1966-06-10.foreign-aid had Interior wanting the report sent by the end of June; that date is when Rusk may receive it.
+- cal.1966-06-15.space put Humphrey's question at the meeting; the paper was written to answer it.

@@ -39,3 +39,4 @@ Each of the 18 documents printed again beside its lines in the patch and compare
 - The talk of cal.1966-07-07.saudi-arabia is Eilts's of July 6 (XXI 403, "Jidda 66"): now cal.1966-07-06.saudi-arabia, part of cal.1966-07-06.middle-east-yemen (frus-1966-07-1).
 - cal.1966-07-03.latin-america-bolivia-2 is one unit with frus-1966-07-1's cal.1966-07-03.latin-america-bolivia: its words and cite added there.
 - cal.1966-07-15.soviet-union-5: the cancellation is frus-1966-07-2's cal.1966-07-11.soviet-union; Thompson's reading of it joined to cal.1966-07-15.soviet-union-4.
+- At the merge: Rusk's account of July 13 of Faisal's words stands as cal.1966-07-13.egypt-10 (frus-1966-07-3-split), not in the June 21 line; XXIII 474 went on cal.1966-05-28.congo-2 as a primary source.

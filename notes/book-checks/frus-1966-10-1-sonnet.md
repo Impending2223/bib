@@ -12,6 +12,8 @@ None: no document of the list was cited in the calendar.
 - cal.1966-10-03.vietnam-asian-trip (IV, doc. 256): the rest of Rostow's terms; the hour and place.
 - cal.1966-06-06.europe-and-the-alliance (XIII, doc. 209): Couve's words at Brussels on French air defense units, as Rusk recalls them (a Check for the sitting).
 
+At the merge (Dec. 23): three new entries folded into entries the tree had (cal.1966-09-27.ethiopia; Woods's August agreement into cal.1966-08-09.africa; the May 1963 defoliation authority into cal.1963-05-07.vietnam-2); cal.1966-05.spain combined into cal.1966-05-18.spain.
+
 ## Passed over (C31)
 
 The list was made document by document: heading, text, enclosures, attachments and footnotes.
@@ -38,7 +40,7 @@ Rows are in `inbox/witnesses/2026-12-23-frus-1966-10-1-sonnet.yaml`: 28 read (th
 
 ### Foreign
 - Settled by the merger: Wilson's note of Aug. 29 is the reply that day to Johnson's message of Aug. 26 (XIII, doc. 198 n.3), with the substance of VIII, doc. 103 (cal.1966-08-28.europe-and-the-alliance).
-- Settled by the merger: Spain's May 18 memorandum (XII, doc. 202 n.3) is taken as the terms offered London "last month" (XII, doc. 199, June 18): cal.1966-05.spain to be combined into cal.1966-05-18.spain.
+- Settled by the merger: Spain's May 18 memorandum (XII, doc. 202 n.3) is taken as the terms offered London "last month" (XII, doc. 199, June 18): cal.1966-05.spain combined into cal.1966-05-18.spain.
 
 ### Sources not reached
 - The records behind each "To check:" of this patch.

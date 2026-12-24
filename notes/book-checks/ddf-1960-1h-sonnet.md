@@ -18,9 +18,9 @@ How the list was made: every dated statement in the seven documents and their no
 
 | page | date | unit | ground |
 |---|---|---|---|
-| 638 n.1 | before May 14 | Khrushchev announces he will arrive May 14 | already in the tree (the May 14 entries) |
+| 638 n.1 | before May 14 | Khrushchev announces he will arrive May 14 | cited in cal.1960-05-14.west-germany-5; told in cal.1960-05-11.soviet-union-u2 |
 | 644 n.1 | 1959 | Khrushchev's message to Adenauer that the Jan. 14 letter answers | outside the span |
-| 646 n.2, 663 n.1 | May 5, 7, 9, 11 | the Soviet and American statements on the U-2 the editor recalls | already in the tree |
+| 663 n.1 | May 5, 7, 9, 11 | the Soviet statements on the U-2 the editor recalls | cited in cal.1960-05-09.soviet-union-u2-2 and cal.1960-05-11.soviet-union-u2; for May 5 and 7 a pointer to nos. 201 and 204, no. 201 cited on cal.1960-05-05.soviet-union (646 n.2, Eisenhower on May 11, now cited on cal.1960-05-11.soviet-union-u2-2) |
 | 648, 684–685, 721 | Nov. 1958, Sept. 1958, Dec. 1959, 1956 | the Berlin memorandum, de Gaulle's memorandum, the December talks, Suez | outside the span |
 | 652 | May 4 and June 20, 1949 | the New York and Paris accords on the blockade | outside the span |
 | 641, 657, 661 | 1955 | Open Skies at Geneva; Adenauer in Moscow | outside the span |

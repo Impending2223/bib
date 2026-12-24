@@ -31,7 +31,7 @@ Method: each document's text and footnotes gone through sentence by sentence aga
 - The two readers' patches paired by document: 88 of the second reader's 90 adds taken out (claims dropped), 2 kept (the G-10 ministers at The Hague, July 25-26; McNamara's telegram of June 28); what they had beyond the first reader's lines went in by add-words.
 - Told after all, by the second patch's add-words or add: XVII 122 n.3 (the June 18 notice), XIV 161 n.2 (the evening-reading summary), XXIX pt. 1, 87, n.2 (the June 28 telegram).
 - Tags: Wriggins to the roster's key, Kim Sung Eun to the FRUS list's key (kim-song-un), its people row taken out. Mt. Alto entries to the thread soviet-union-consular.
-- SEATO has no thread; its entries stay in thailand: cal.1966-06-22.thailand, -2, -3.
+- SEATO has no thread; its entries stay in thailand: cal.1966-06-22.seato, -2, -3.
 - cal.1966-06-21.middle-east: docs 276 and 279 were cited as the luncheon and the dinner; doc 276 is Part II of the June 21 meeting and doc 279 the Department's circular of June 27 (both in sources/frus-text/1966-06.json.xz). The parenthetical corrected.
 - FRUS XXI, docs. 276 and 279, on no reading list, then read whole with their notes (the coordinator's assignment) and told: cal.1966-06-21.saudi-arabia-7 to -9, cal.1966-06-21.middle-east-south-arabia, cal.1966-06-27.saudi-arabia and -2, and words on cal.1966-06-21.middle-east. Kennedy's letter of Oct. 25, 1962 (279 n.3) is in the calendar (1962; XVIII, doc. 88); the June 23 cancellations (n.2) are in the middle-east entry.
 
@@ -43,3 +43,21 @@ Method: each document's text and footnotes gone through sentence by sentence aga
 - Embtel 1747 from Warsaw (Rapacki's ministry would welcome ending both military staffs): not found, undated (XVII 122 n.7). `cal.1966-06-20.poland`.
 - *Ramparts*' later revelation about the Asia Foundation: dated in XXVI/X doc. 176 n.2, not in the documents of this list (X 132 n.2). `cal.1966-06-22.intelligence`.
 - FRUS XIII, docs. 171 and 173, the Acheson group's two reports: not on this list. `cal.1966-06-22.europe-and-the-alliance`.
+
+## Checked from the page, Dec. 23, 2026
+
+- Documents: the 28 of the list printed whole with their notes, and XXI 276 and 279, read after the list.
+- Compared: the 101 entries both patches added and their 27 add-words.
+- Corrected: 53 entry lines. 25 add-words folded into the lines they lengthened, over-long lines cut back or split (C7).
+- Added: 15 entries, parts split from long or thin lines (XI 138: 2; XXVI 211: 1; XXXII 179: 2; XVIII 302: 1; XXI 272, 273: 2; XVII 122: 2; IX 321: 1; XIII 178: 1; XXI 402: 2; XXVII 73: 1).
+- Also: `cal.1966-05-13.poland` renamed to `-2` (the tree now holds that id); the two adds of the second patch moved into this one, so that their links resolve.
+
+Graver faults mended:
+- XI 138: Scoville said to dispute the IDA study (only Keeny remarked on its limits); Rusk said to be troubled by the Plowshare question (his concern was cheating).
+- XI 138: the case for keeping the Soviet dialogue open, the limit that the ban would not stop a determined test, and Marks on the ACDA-AEC difference were missing.
+- XXI 272: the line on Faisal's doubt about Nasser said the reverse through a double negative.
+- XXI 273: Eilts's point that Faisal equates Nasser with Communism was missing.
+- XXI 274: Rusk "recommends" asking about South Arabia: it was Rostow's suggestion, which Rusk accepted.
+- XXXII 179: Johnson's three marginal notes were run together, apart from the passages they mark.
+- XXVII 73: the case for the security-only course was a single clause.
+- XVIII 302, XVII 122, XXI 402: the $150 million request, the risk of the refusal, the handling of a formal answer and the Saudi answer to Kuwait were missing or thin.

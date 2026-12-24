@@ -1082,7 +1082,7 @@ entries:
     date: '1961-07-05'
     thread: israel
     also: [testing-npt]
-    c: Israel fires the SHAVIT II, a meteorological rocket reportedly of native design and construction, multistage, solid-propelled and unguided, to about 50 nautical miles.
+    c: Israel fires the SHAVIT II, a meteorological rocket reportedly of native design and construction, reportedly multistage, solid-propelled and unguided, to about 50 nautical miles, lending credibility to reports of work on a surface-to-surface missile.
     n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d243) (para. 26). Check: the place.'
   - id: cal.1961-07-05.africa
     when: July 5
@@ -1849,7 +1849,7 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [berlin-and-vienna]
-    c: The American and British drafts answering the Soviet aide-mémoire are put before the NATO Council, with comments asked by July 12 for notes due July 13.
+    c: The American and British drafts answering the Soviet aide-mémoire are put before the NATO Council, with comments asked by July 12 for notes due July 13. The Council asks for more time and that Bonn put off its note.
     n: '[[w.aapd-1961]], no. 227, 966 n.3. Rosenthal, telegram no. 706. Made public: [[w.aapd-1961]] (2018). To check: Rosenthal, telegram no. 706, July 8, 1961 (cited by [[w.aapd-1961]], 966 n.3). Check: the place.'
   - id: cal.1961-07-08.europe-and-the-alliance-3
     when: July 8
@@ -1857,8 +1857,7 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [berlin-and-vienna, west-germany]
-    follows:
-      - cal.1961-07-08.europe-and-the-alliance
+    part_of: cal.1961-07-08.europe-and-the-alliance
     c: The NATO Council asks Washington and London to extend the time and put off delivery, the French draft to be approved only July 12 and laid before it July 13, and asks Bonn to put off its note a few days, lest Moscow answer it before the Three hand theirs.
     n: '[[w.aapd-1961]], no. 227, 966 n.3. Rosenthal, telegram no. 706. Made public: [[w.aapd-1961]] (2018). To check: Rosenthal, telegram no. 706, July 8, 1961 (cited by [[w.aapd-1961]], 966 n.3). Check: the day of the request.'
   - id: cal.1961-07-08.west-germany
@@ -1994,8 +1993,8 @@ entries:
     thread: european-community
     also: [greece]
     c: 'Athens: the agreement associating Greece with the European Economic Community is signed.'
-    n: '[[w.ddf-1962]], I, no. 105, 340 n.1; [[w.gaulle-discours-et-messages-vol]], 98 n.2 (the association); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the act signed July 9). Check: Discours et messages gives May for the association.'
-    aliases: [cal.1961-05.european-community-2]
+    n: '[[w.ddf-1962]], I, no. 105, 340 n.1; [[w.gaulle-discours-et-messages-vol]], 98 n.2 (the association); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the act signed July 9). [[w.ddf-1962]], I, no. 197, 683 n.2. Check: Discours et messages gives May for the association.'
+    aliases: [cal.1961-05.european-community-2, cal.1961-07-09.greece]
   - id: cal.1961-07-09.soviet-union
     when: July 9
     date: '1961-07-09'
@@ -2303,6 +2302,17 @@ entries:
         - 'w.aapd-1961 no. 227, 970 n.14: 1'
         - 'w.aapd-1961 no. 241, 1030–1031 n.3: 2'
     tags: [name:nkrumah-kwame]
+  - id: cal.1961-07-10.cuba
+    when: July 10
+    date: '1961-07-10'
+    place: washington
+    thread: cuba
+    also: [defense, draft]
+    follows:
+      - cal.1961-06-08.cuba-3
+    c: 'McNamara to the Joint Chiefs and the service secretaries: the President has concurred in the program for inducting Cuban volunteers; carry it out as quickly as possible.'
+    n: '[FRUS 1961–63, X, doc. 228](https://history.state.gov/historicaldocuments/frus1961-63v10/d228) (n.3). Made public: FRUS 1961–63, X (1997). See [[cal.1961-06-08.cuba-3]]. Names: McNamara, Kennedy.'
+    tags: [name:mcnamara-robert-s, name:kennedy-john-f]
   - id: cal.1961-07-10.soviet-union-2
     when: July 10
     date: '1961-07-10'
@@ -2327,6 +2337,12 @@ entries:
         - 'w.aapd-1961 no. 229, 992 n.33: 1'
         - 'w.aapd-1961 no. 255, 1084 n.24: 2'
     tags: [name:rusk-dean]
+  - id: cal.1961-07-10.romania
+    when: By July 10
+    date: '1961-07-10'
+    thread: romania
+    c: Members of the Romanian government visit the Banat.
+    n: '[[w.ddf-1962]], II, no. 3, 6 n.5. To check: French Bucharest despatch no. 425/E.U., July 10, 1961, not retained (cited there). Check: the day of the visit.'
   - id: cal.1961-07-11.governors-va
     when: July 11
     date: '1961-07-11'
@@ -2769,10 +2785,20 @@ entries:
   - id: cal.1961-07-12.berlin-and-vienna-2
     when: July 12
     date: '1961-07-12'
+    place: paris
     thread: berlin-and-vienna
     also: [france, europe-and-the-alliance]
-    c: De Gaulle makes a very firm speech.
-    n: '[[w.survey-of-international-affairs]], 239 (Documentation française, July 22, 1961); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the broadcast on France and the O.A.S. attacks). See cal.1961-07-14.berlin-and-vienna-5. Names: de Gaulle. Check: the place and the words; the Survey gives only "a very firm speech of 12 July".'
+    follows:
+      - cal.1961-07-12.africa-algeria-morocco
+    part_of: cal.1961-07-12.france
+    c: 'De Gaulle makes a very firm speech.{1} On Berlin: the Soviets again claim to settle Berlin unilaterally, threatening its access and the Western troops there; "there is no chance that this will be accepted", as he told Khrushchev in Paris the year before; if the Soviets want détente, let them first stop threatening.{2}'
+    n: '[[w.survey-of-international-affairs]], 239 (Documentation française, July 22, 1961); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the broadcast on France and the O.A.S. attacks); [[w.gaulle-discours-et-messages-3]], 355–56. The order: after [[cal.1961-07-12.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 355–56). See [[cal.1961-07-14.berlin-and-vienna-5]]. Names: de Gaulle.'
+    src:
+      c: 103eb133
+      rows:
+        - 'w.survey-of-international-affairs 239: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 411: 1'
+        - 'w.gaulle-discours-et-messages-3 355–56: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-07-12.tunisia
     when: July 12
@@ -2858,6 +2884,35 @@ entries:
     c: Granow reports Fouché telling him on July 11 that, with Bonn under Soviet pressure over Berlin, he had dropped all visits to German arms works and at first meant to make no official visit, so as not to embarrass it, but Verwoerd insisted on a goodwill visit to show South Africa's friendship.
     n: '[[w.aapd-1961]], no. 272, 1158 n.8. Made public: [[w.aapd-1961]] (2018). To check: B 34 (Referat 307), Bd. 283 (cited by [[w.aapd-1961]], no. 272, 1158 n.8). Names: Granow, Fouché, Verwoerd.'
     tags: [name:hans-ulrich-granow, name:jacobus-johannes-fouche, name:verwoerd-hendrik-f, ok:fields-place]
+  - id: cal.1961-07-12.france
+    when: July 12
+    date: '1961-07-12'
+    place: paris
+    thread: france
+    c: 'De Gaulle, in a radio and television address from the Élysée: France has married its century and is transforming itself; industrial output rose 11.4 percent in 1960, among the world''s leaders; schooling is being enlarged, about 1,000 billion old francs for it in 1962; 322,000 dwellings will be built in 1961; the country must be remodelled. Ministers, above all the Premier, have a hard task; Parliament''s work in three years is the largest of any legislature of the Republic.'
+    n: '[[w.gaulle-discours-et-messages-3]], 351–57. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-07-12.france-2
+    when: July 12
+    date: '1961-07-12'
+    place: paris
+    thread: france
+    part_of: cal.1961-07-12.france
+    c: 'De Gaulle on farming: small holdings to be grouped into paying units, quality and collective markets, farmers to take a large part of the trade and industry of their produce; delays in the professions'' initiatives and in administrative aid are regrettable, the breaches of public order in the demonstrations guilty.'
+    n: '[[w.gaulle-discours-et-messages-3]], 352–53. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-07-12.africa-algeria-morocco
+    when: July 12
+    date: '1961-07-12'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    follows:
+      - cal.1961-07-12.france-2
+    part_of: cal.1961-07-12.france
+    c: 'De Gaulle: the army''s success gives France freedom of decision; it can take measures of appeasement, bring large units home, and from September consider cutting military service by several weeks. It accepts an Algeria wholly independent, will arrange self-determination with political elements, the insurrection''s among them, and keep aid if cooperation of the communities is assured; otherwise it will regroup those who refuse the new state and stop spending there.'
+    n: '[[w.gaulle-discours-et-messages-3]], 353–55. The order: after [[cal.1961-07-12.france-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 353–55). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-07-12.west-germany-2
     when: July 12, 1961
     date: '1961-07-12'
@@ -4273,7 +4328,7 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     c: 'The American, British and French replies to the Soviet aide-mémoire of June 4 delivered in Moscow, held back from July 12 for the North Atlantic Council.{1} Gromyko to each ambassador: up to the West whether the Berlin problem is made worse or settled by agreement.{2}'
-    n: '[FRUS 1961–63, XIV, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v14/d73). [[w.rusk-as-i-saw-it-1990]], 222 (the delay); [[w.fursenko-khrushchevs-cold-war]], 373 (the reply arrives July 18: "a document which speaks of peace but threatens to disturb it"); [[w.aapd-1961]], no. 227, 966 n.3. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Gromyko.'
+    n: '[FRUS 1961–63, XIV, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v14/d73). [[w.rusk-as-i-saw-it-1990]], 222 (the delay); [[w.fursenko-khrushchevs-cold-war]], 373 (the reply arrives July 18: "a document which speaks of peace but threatens to disturb it"); [[w.aapd-1961]], no. 227, 966 n.3. [[w.aapd-1961]], no. 237, 1017 n.13. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Gromyko.'
     src:
       c: a25b2d08
       rows:
@@ -4282,6 +4337,7 @@ entries:
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.fursenko-khrushchevs-cold-war 373: 1, 2'
         - 'w.aapd-1961 no. 227, 966 n.3: 1'
+        - 'w.aapd-1961 no. 237, 1017 n.13: 1, 2'
     tags: [name:gromyko-andrei, a:place:moscow, a:place:berlin]
     time_range:
       - 1961-07-17T06:00Z
@@ -4823,7 +4879,7 @@ entries:
     thread: european-community
     also: [france, west-germany, italy]
     c: The Six's heads of state and government meet at Bonn, on France's proposal.{1} They declare that the union of the European peoples should be given a statutory form, naming the Atlantic alliance.{2} The conference had been put off from May 19.{3}
-    n: '[[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference; [[w.ddf-1962]], I, no. 55, 163 and 163 n.1 (the declaration of July 18, naming the Atlantic alliance). The declaration is printed in *La Documentation française*, Articles et documents, no. 01125 (I, 163 n.1). [[w.akten-zur-auswartigen-politik]], no. 55, 265 and n.4. [[w.aapd-1961]], no. 138, 612 n.5. [[w.ddf-1962]], I, no. 126, 418 n.1 (the decision of July 18 to organize a union of European states).'
+    n: '[[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference; [[w.ddf-1962]], I, no. 55, 163 and 163 n.1 (the declaration of July 18, naming the Atlantic alliance). The declaration is printed in *La Documentation française*, Articles et documents, no. 01125 (I, 163 n.1). [[w.akten-zur-auswartigen-politik]], no. 55, 265 and n.4. [[w.aapd-1961]], no. 138, 612 n.5. [[w.ddf-1962]], I, no. 126, 418 n.1 (the decision of July 18 to organize a union of European states). [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.18 (the meeting of July 18). [[w.ddf-1962]], II, no. 4, 39 n.1.'
     src:
       c: 6c8003a7
       rows:
@@ -4832,6 +4888,8 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 55, 265 and n.4: 2'
         - 'w.aapd-1961 no. 138, 612 n.5: 3'
         - 'w.ddf-1962 I, no. 126, 418 n.1: 2'
+        - 'w.akten-zur-auswartigen-politik no. 271, 1197 n.18: ?'
+        - 'w.ddf-1962 II, no. 4, 39 n.1: 1, 2, 3'
   - id: cal.1961-07-18.european-community
     when: July 18–19
     date: '1961-07-18'
@@ -4864,15 +4922,16 @@ entries:
     place: bizerte
     thread: tunisia
     also: [france, united-nations]
-    c: 'Bizerte. Tunisia blockades the French naval base; French paratroops land, and the town is fought over.{1} The United States and Britain urge a cease-fire on France and Tunisia. Security Council, July 22, Resolution 164, 10–0, France not voting: an immediate cease-fire, the forces back to their former positions.{2}'
-    n: '[S.C. Res. 164](https://undocs.org/S/RES/164(1961)) (July 22, 1961). FRUS 1961–63, XXI, docs. [165](https://history.state.gov/historicaldocuments/frus1961-63v21/d165), [166](https://history.state.gov/historicaldocuments/frus1961-63v21/d166), [167](https://history.state.gov/historicaldocuments/frus1961-63v21/d167). [[w.sorensen-kennedy]], 293 (July 19, fighting between France and Tunisia over the base at Bizerte); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the Tunisian army tries to take Bizerte July 18-19). To check: [[w.muehlenbeck-betting-on-the-africans]].'
+    c: 'Bizerte. Tunisia blockades the French naval base; French paratroops land, and the town is fought over.{1} The United States and Britain urge a cease-fire on France and Tunisia. Security Council, July 22, Resolution 164, 10–0, France not voting: an immediate cease-fire, the forces back to their former positions.{2} The garrison, reinforced by paratroops, repulses the attacks and the French command orders the cease-fire; a Tunisian incursion into the Sahara is repulsed.{3}'
+    n: '[S.C. Res. 164](https://undocs.org/S/RES/164(1961)) (July 22, 1961). FRUS 1961–63, XXI, docs. [165](https://history.state.gov/historicaldocuments/frus1961-63v21/d165), [166](https://history.state.gov/historicaldocuments/frus1961-63v21/d166), [167](https://history.state.gov/historicaldocuments/frus1961-63v21/d167). [[w.sorensen-kennedy]], 293 (July 19, fighting between France and Tunisia over the base at Bizerte); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the Tunisian army tries to take Bizerte July 18-19); [[w.gaulle-discours-et-messages-3]], chronology, 1961. To check: [[w.muehlenbeck-betting-on-the-africans]].'
     src:
-      c: fc2d7554
+      c: 93ffd37b
       rows:
         - 'https://undocs.org/S/RES/164(1961): 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d165: 1, 2'
         - 'w.sorensen-kennedy 293: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 411: ?'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
     tags: [a:place:bizerte, a:polity:tn, a:polity:us, a:polity:uk, a:polity:fr]
     short: Bizerte
   - id: cal.1961-07-19.press-and-broadcasting
@@ -4882,7 +4941,7 @@ entries:
     place: washington
     thread: press-and-broadcasting
     c: Kennedy's fourteenth news conference, the State Department Auditorium, 10 a.m.
-    n: 'The President''s News Conference, [1961 Pub. Papers 513](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=571) (July 19, 1961), at 513–21 (the note, 521: the fourteenth, the place and the hour). Names: Kennedy.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 513](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=571) (July 19, 1961), at 513–21 (the note, 521: the fourteenth, the place and the hour). [[w.aapd-1961]], no. 255, 1077 n.4. Names: Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-19.berlin-and-vienna-4
     when: July 19
@@ -5458,6 +5517,14 @@ entries:
     c: 'Davis to Thompson: detailed instructions for the Mongolian talks are in suspense in U. Alexis Johnson''s in-box; Chiang has kicked up a fuss over recognition, felt in Congress, on foreign aid and on the U.S. stance on Berlin; apparently nothing further to be done for an indefinite time.'
     n: '[FRUS 1961–63, XXII, doc. 200](https://history.state.gov/historicaldocuments/frus1961-63v22/d200) (editorial note, quoting the letter; 793C.02/7–2061). Made public: FRUS 1961–63, XXII (1996). To check: Davis to Thompson, July 20, 1961, 793C.02/7–2061 (cited by FRUS 1961–63, XXII, doc. 200). Names: Davis, Thompson, U. Alexis Johnson, Chiang.'
     tags: [name:davis-richard-h, name:thompson-llewellyn-e, name:johnson-u-alexis, name:chiang-kai-shek]
+  - id: cal.1961-07-20.mongolia-2
+    when: July 20
+    date: '1961-07-20'
+    place: washington
+    thread: mongolia
+    c: Cleveland and Tyler draft a memorandum on the question of negotiations with the Outer Mongolians.
+    n: '[FRUS 1961–63, XXV, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v25/d166) (n.1: an attached draft, not printed). Made public: FRUS 1961–63, XXV (2001). Names: Cleveland, Tyler. Check: the place; the year, the draft being attached to a paper of April.'
+    tags: [name:cleveland-harland, name:tyler-william-r, a:polity:mn, a:polity:us]
   - id: cal.1961-07-20.yugoslavia
     when: July 20
     date: '1961-07-20'
@@ -5479,7 +5546,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: France and the Provisional Government of Algeria talk again at the Château de Lugrin, July 20–28; the talks fail.
-    n: '[[w.ddf-1962]], I, no. 65, 200 n.1; [[w.akten-zur-auswartigen-politik]], no. 3, 25 n.53 (the talks). Made public: [[w.ddf-1962]] (1998). Check: the place, Lugrin.'
+    n: '[[w.ddf-1962]], I, no. 65, 200 n.1; [[w.akten-zur-auswartigen-politik]], no. 3, 25 n.53 (the talks). [[w.ddf-1962]], I, no. 13, 27 n.2. Made public: [[w.ddf-1962]] (1998). Check: the place, Lugrin.'
     tags: [polity:fr, polity:dz]
     aliases: [cal.1961-07-20.africa-algeria-morocco-2]
   - id: cal.1961-07-20.africa-algeria-morocco-3
@@ -5488,7 +5555,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: Franco-Algerian negotiations resume at Lugrin in Haute-Savoie.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15. [[w.aapd-1961]], no. 227, 973 n.28. To check: [[w.ddf-1961]], II, 162–218 (cited by [[w.aapd-1961]], no. 198, 862 n.15).'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15. [[w.aapd-1961]], no. 227, 973 n.28. [[w.gaulle-discours-et-messages-3]], chronology, 1961. To check: [[w.ddf-1961]], II, 162–218 (cited by [[w.aapd-1961]], no. 198, 862 n.15).'
   - id: cal.1961-07-20.britain
     when: By July 20
     date: '1961-07-20'
@@ -6499,6 +6566,14 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1653: all'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:saertu, a:place:daqing]
+  - id: cal.1961-07-23.egypt
+    when: July 23
+    date: '1961-07-23'
+    place: cairo
+    thread: egypt
+    c: Nasser issues economic decrees that, with later sequestrations of private property, Battle says, take Egypt into "Arab socialism," private enterprise eliminated.
+    n: '[FRUS 1961–63, XVII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v17/d141) (recalled by Battle, Nov. 16; n.2: a description in Cairo telegram 144, July 21). To check: Cairo telegram 144, July 21, Central Files, 886B.19/7–2161 (cited by FRUS 1961–63, XVII, doc. 141 n.2). Names: Battle, Nasser. Check: the day of the decrees, the telegram describing them being dated July 21. Check: the place.'
+    tags: [name:nasser-gamal-abdel, name:battle-lucius-d]
   - id: cal.1961-07-24.crime-and-hijacking
     when: July 24
     date: '1961-07-24'
@@ -6917,7 +6992,7 @@ entries:
     thread: berlin-and-vienna
     also: [defense, economy]
     c: 'Report to the nation on Berlin. $3.25 billion more for defense;{1} reserves to be called;{2} draft calls tripled;{3} fallout shelters.{4} No new taxes: a temporary increase, which Kennedy had favored, dropped after Heller and Samuelson argued it would choke the recovery.{5} No direct challenge to the Soviet zone.{6}'
-    n: 'Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials). The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
+    n: 'Radio and Television Report to the American People on the Berlin Crisis, [1961 Pub. Papers 533](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=591) (July 25, 1961). [[w.schlesinger-thousand-days-1965]], 391–92 (the requests); [[w.sorensen-kennedy]], 399–400, 591 (the tax increase dropped on the economic advisers'' case; the drafting); [[w.sundquist-politics-and-policy]], 39 (the tax increase dropped); [[w.fursenko-khrushchevs-cold-war]], 372, 376–77 ($3.25 billion; "And so was Bastogne"; the handwritten close; the Oval Office "like an oven"); [[w.sorensen-kennedy]], 590–92 (the decisions of July 19; the drafting); [[w.sorensen-kennedy]], 614; [[w.poole-joint-chiefs-of-staff]], 66 ($3.2 billion asked, to deploy as many as six more divisions to Europe); [[w.reeves-president-kennedy]], 199 (the address that night, before 10 p.m.; its contents not given); [[w.poole-joint-chiefs-of-staff]], 147 (the televised address "the next evening" after NSAM 62, quoted: West Berlin "the great testing place of Western courage and will"; not the figures); [[w.akten-zur-auswartigen-politik]], no. 146, 692 n.6 (the three essentials); [[w.aapd-1961]], no. 239, 1024 n.4. The taxes: NSC minutes, July 19, 1961, [FRUS 1961–63, XIV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v14/d77); [[w.stein-fiscal-revolution-in-america]], 391, 403 (the tax increase considered and dropped on the economists'' advice). The Republican leaders on Berlin and the budget: Joint Senate–House Republican Leadership minutes, July 27, 1961 (Dirksen Congressional Center; Opp. II.J). [[w.fursenko-one-hell-of-a]], 137–38. Check: Poole, 66, dates the request July 26. To check: [[w.heller-new-dimensions-of-political]], 32. See [[cal.1961-06-03.berlin-and-vienna]]. Recording (K–J Adm. II.I). Names: Kennedy, Heller, Samuelson, Nitze, Acheson. Check: who argued against the tax increase.'
     src:
       c: 5b1e7338
       rows:
@@ -6936,6 +7011,7 @@ entries:
         - 'w.reeves-president-kennedy 199: 1'
         - 'w.poole-joint-chiefs-of-staff 147: ?'
         - 'w.akten-zur-auswartigen-politik no. 146, 692 n.6: ?'
+        - 'w.aapd-1961 no. 239, 1024 n.4: 1, 2, 3, 4, 5, 6'
     tags: [name:kennedy-john-f, name:nitze-paul, name:acheson-dean-g, name:heller-walter-w, name:samuelson-paul-a, a:place:berlin]
     aliases: [cal.1961-07-25.economy]
   - id: cal.1961-07-25.press-and-broadcasting
@@ -7316,6 +7392,15 @@ entries:
     also: [berlin-and-vienna]
     c: A revised Western peace plan, the "Plan for realizing the German people's right of self-determination", is dated this day.
     n: '[[w.aapd-1961]], no. 255, 1083 n.20. Made public: [[w.aapd-1961]] (2018). To check: the plan, B 2-VS, Bd. 368 A (Büro Staatssekretär) (cited by [[w.aapd-1961]], no. 255, 1083 n.20). Check: the place; whose draft it is.'
+  - id: cal.1961-07-25.egypt
+    when: July 25
+    date: '1961-07-25'
+    place: cairo
+    thread: egypt
+    also: [west-germany]
+    c: Nasser writes Adenauer, confirming the invitation to visit the UAR.
+    n: '[[w.aapd-1961]], no. 291, 1230 n.3. Made public: [[w.aapd-1961]] (2018). To check: B 130, Bd. 8447 B (Ministerbüro) (cited by [[w.aapd-1961]], no. 291, 1230 n.3). Names: Nasser, Adenauer. Check: the place.'
+    tags: [name:nasser-gamal-abdel, name:adenauer-konrad]
   - id: cal.1961-07-25.soviet-union
     when: July 25
     date: '1961-07-25'
@@ -7591,8 +7676,13 @@ entries:
     place: paris
     thread: tunisia
     also: [united-nations, france]
-    c: 'De Gaulle to Hammarskjöld, who wrote on July 25 from Tunis, as Bourguiba''s guest, on the Security Council''s July 22 call for a ceasefire: French forces had already reached their objectives, and France had proposed ending the fighting from the start; the government will publish a statement of the facts, sent herewith.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 113-114. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Hammarskjöld, Bourguiba. Check: the place.'
+    c: 'De Gaulle to Hammarskjöld, who wrote on July 25 from Tunis, as Bourguiba''s guest, on the Security Council''s July 22 call for a ceasefire: French forces had already reached their objectives, and France had proposed ending the fighting from the start; the government will publish a statement of the facts, sent herewith.{1} The French government does not appreciate the personal part Hammarskjöld tried to play in Tunis.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 113-114; [[w.gaulle-discours-et-messages-3]], 369 n.1. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Hammarskjöld, Bourguiba. Check: the place.'
+    src:
+      c: 3b8136b3
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 113-114: 1'
+        - 'w.gaulle-discours-et-messages-3 369 n.1: 2'
     tags: [name:de-gaulle-charles, name:hammarskjold-dag, name:bourguiba-habib-ben-ali]
   - id: cal.1961-07-26.tunisia-2
     when: July 26
@@ -7999,6 +8089,21 @@ entries:
     c: Rusk, at his news conference, underlines that there is room for negotiation on Berlin.
     n: '[[w.survey-of-international-affairs]], 242 and n.3 (Department of State Bulletin, Aug. 14, 1961). Names: Rusk.'
     tags: [name:rusk-dean]
+  - id: cal.1961-07-27.france-2
+    when: July 27
+    date: '1961-07-27'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance]
+    c: The United States and France sign at Paris a mutual-defense agreement on atomic cooperation, under section 144(b).
+    n: '[FRUS 1961–63, XIII, doc. 237 n.2](https://history.state.gov/historicaldocuments/frus1961-63v13/d237) (recalled in the telegram of Nov. 29; 12 UST 1423). To check: 12 UST 1423 (cited by FRUS 1961–63, XIII, doc. 237 n.2).'
+  - id: cal.1961-07-27.france-3
+    when: July 27
+    date: '1961-07-27'
+    thread: france
+    also: [europe-and-the-alliance, defense]
+    c: The United States and France conclude the Agreement for Cooperation in the Operation of Atomic Weapons Systems, under which American atomic information is given France for the nuclear-capable forces it assigns to NATO; portions of it cease by their own terms to apply if the French forces in Germany are withdrawn from NATO command.
+    n: '[FRUS 1964–68, XIII, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v13/d180) (State''s aide-mémoire text of June 27, 1966: the "US-France Agreement for Cooperation in the Operation of Atomic Weapons Systems of July 27, 1961"). Check: the place; the day it was made public.'
   - id: cal.1961-07-27.berlin-and-vienna-4
     when: July 27
     date: '1961-07-27'
@@ -8029,7 +8134,7 @@ entries:
     date: '1961-07-27'
     thread: berlin-and-vienna
     also: [west-germany]
-    c: 'Brentano to Adenauer, from Waldmichelbach: Kennedy''s speech is perhaps more convincing than the memorandum, will carry NATO''s waverers and be understood in Moscow, but only decisions will impress it; its form of offering talks is very happy. Rusk will ask next week what the allies give, Germany first; alliance and the German question oblige Bonn, the Western powers'' primary responsibility having been overtaken; the elections are no reason to delay, and it should answer soon, holidays or no, so that no crack shows in NATO, not in Scandinavia or Iceland. Concessions that shook Berlin would begin NATO''s disintegration; he is very pleased with the British answer.'
+    c: 'Brentano to Adenauer, from Waldmichelbach: Kennedy''s speech is perhaps more convincing than the memorandum, will carry NATO''s waverers and be understood in Moscow, but only decisions will impress it; its form of offering talks is very happy. Rusk will ask next week what the allies give, Germany first; alliance and the German question oblige Bonn, the Western powers'' primary responsibility having been overtaken; the elections are no reason to delay, and it should answer soon, holidays or no, so that no crack shows in NATO, not in Scandinavia or Iceland. Concessions that shook Berlin would begin NATO''s disintegration; he is very pleased with the British answer. Also: emergency legislation before the election; refugees, unrest in the zone and the United Nations.'
     n: '[[w.aapd-1961]], no. 239, 1024–1027. Made public: [[w.aapd-1961]] (2018). Names: Brentano, Adenauer, Kennedy, Rusk.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, name:kennedy-john-f, name:rusk-dean, ok:fields-place]
   - id: cal.1961-07-27.west-germany
@@ -8037,6 +8142,7 @@ entries:
     date: '1961-07-27'
     thread: west-germany
     also: [defense]
+    part_of: cal.1961-07-27.berlin-and-vienna-5
     c: 'Brentano urges that the Bundestag at its last sitting of Aug. 22 do more than clear the mediation committee''s motions: draw moderate members of the three caucuses to draft basic theses for emergency law, passed then, perhaps provisional or time-limited, the next Bundestag to resume; he would override bureaucratic and perfectionist doubts. It would strengthen Germany''s position and help in the campaign.'
     n: '[[w.aapd-1961]], no. 239, 1025–1026. Made public: [[w.aapd-1961]] (2018). Names: Brentano, Adenauer.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, ok:fields-place]
@@ -8045,8 +8151,11 @@ entries:
     date: '1961-07-27'
     thread: berlin-and-vienna
     also: [west-germany, east-germany, united-nations]
+    follows:
+      - cal.1961-07-27.west-germany
+    part_of: cal.1961-07-27.berlin-and-vienna-5
     c: 'Brentano: the rising refugee numbers show unrest in the zone; Germans should calm it, but the West must discuss what to do if serious unrest came, unlikely though he thinks it; fear of losing Berlin''s door could start a panic, and the world could not stand aside at another Hungary. Nothing should be done to draw in the United Nations, where reactions would be unwelcome, yet it could take up Berlin from one day to the next; he has had Knappstein''s analysis written down to hand over at Paris.'
-    n: '[[w.aapd-1961]], no. 239, 1027–1028. Made public: [[w.aapd-1961]] (2018). Names: Brentano, Adenauer, Knappstein.'
+    n: '[[w.aapd-1961]], no. 239, 1027–1028. Made public: [[w.aapd-1961]] (2018). The order: after [[cal.1961-07-27.west-germany]], the record''s order ([[w.aapd-1961]], no. 239, 1027–1028). Names: Brentano, Adenauer, Knappstein.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, name:knappstein-heinrich-k, ok:fields-place]
   - id: cal.1961-07-27.ghana
     when: July 27
@@ -8242,8 +8351,15 @@ entries:
     date: '1961-07-28'
     thread: africa-algeria-morocco
     also: [france]
-    c: The F.L.N. suspends the Lugrin negotiations.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15.'
+    c: The F.L.N. suspends the Lugrin negotiations.{1} The Algerian delegation asks for the interruption.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15. [[w.gaulle-discours-et-messages-3]], 364 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1961.'
+    src:
+      c: c4771c5a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 411: ?'
+        - 'w.aapd-1961 no. 198, 862 n.15: 1'
+        - 'w.gaulle-discours-et-messages-3 364 n.1: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2'
   - id: cal.1961-07-28.berlin-and-vienna-2
     when: July 28–Aug. 4
     date: '1961-07-28'
@@ -8569,7 +8685,7 @@ entries:
     thread: berlin-and-vienna
     also: [east-germany]
     c: 'Fulbright on television: the East Germans have the right to close their border, and he does not know why they have not.{1} Fulbright calls Khrushchev''s free-city proposal for West Berlin "a reasonable one".{2}'
-    n: '[107 Cong. Rec. 14,222–14225](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-2-1.pdf#page=28) (1961) (the program''s transcript). [[w.reeves-president-kennedy]], 204; [[w.woods-fulbright]], 315 (the refugees: why the East Germans had not stopped them); [[w.aapd-1961]], no. 261, 1113 n.14. Check: Woods (315) has the remark at the close of a news conference with reporters, citing the *Arkansas Gazette* of July 30, after Fulbright''s call for talks at the ministerial level. To check: [[w.kempe-berlin-1961]]; [*New York Times*, Aug. 3, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/03/issue.html) (cited by [[w.reeves-president-kennedy]], 204). Names: Fulbright.'
+    n: '[107 Cong. Rec. 14,222–14225](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-2-1.pdf#page=28) (1961) (the program''s transcript). [[w.reeves-president-kennedy]], 204; [[w.woods-fulbright]], 315 (the refugees: why the East Germans had not stopped them); [[w.aapd-1961]], no. 261, 1113 n.14. [[w.akten-zur-auswartigen-politik]], no. 212, 959 n.5. Check: Woods (315) has the remark at the close of a news conference with reporters, citing the *Arkansas Gazette* of July 30, after Fulbright''s call for talks at the ministerial level. To check: [[w.kempe-berlin-1961]]; [*New York Times*, Aug. 3, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/03/issue.html) (cited by [[w.reeves-president-kennedy]], 204). Names: Fulbright.'
     src:
       c: 8392ad29
       rows:
@@ -8579,6 +8695,7 @@ entries:
         - 'w.woods-fulbright 315: 1'
         - 'via x.1961-07-30.fulbright-calls-on-us-to-take-lead: 1'
         - 'w.aapd-1961 no. 261, 1113 n.14: 2'
+        - 'w.akten-zur-auswartigen-politik no. 212, 959 n.5: 1'
     tags: [name:fulbright-j-william]
   - id: cal.1961-07-30.opinion
     when: July 30
@@ -8675,16 +8792,26 @@ entries:
     c: Brentano sends a copy of his letter to Adenauer to Krone, the CDU/CSU caucus chairman, and would welcome a talk on it that afternoon.
     n: '[[w.aapd-1961]], no. 239, 1028 n.15. Made public: [[w.aapd-1961]] (2018). To check: the cover note, B 130, Bd. 8414 A (Ministerbüro) (cited by [[w.aapd-1961]], no. 239, 1028 n.15). Names: Brentano, Adenauer, Krone.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, name:krone-heinrich, ok:fields-time]
+  - id: cal.1961-07-30.west-germany-3
+    when: July 30
+    date: '1961-07-30'
+    place: cadenabbia
+    thread: west-germany
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1961-07-27.berlin-and-vienna-5
+    c: 'Adenauer, at Cadenabbia, writes Brentano. In turn: against emergency legislation before the election; Kennedy''s speech, Soviet security and the NATO Council.'
+    n: '[[w.aapd-1961]], no. 243, 1035–1037. Made public: [[w.aapd-1961]] (2018). The order: after [[cal.1961-07-27.berlin-and-vienna-5]], the printed order alone ([[w.aapd-1961]], no. 243). Names: Adenauer, Brentano, Kennedy.'
+    tags: [name:adenauer-konrad, name:brentano-heinrich-von, name:kennedy-john-f]
   - id: cal.1961-07-30.west-germany-2
     when: July 30
     date: '1961-07-30'
     place: cadenabbia
     thread: west-germany
     also: [defense]
-    follows:
-      - cal.1961-07-27.west-germany
+    part_of: cal.1961-07-30.west-germany-3
     c: 'Adenauer rejects Brentano''s proposal: under the Germany Treaty the former occupying powers keep emergency powers until legislation satisfies them and would not give them up for part laws or a time limit; long talks with them must come first, too long for Aug. 22; no result with the opposition is possible before the election (Ollenhauer has never asked to talk), and failure would harm Germany; even the CDU/CSU caucus would not rush it through, and it would suggest war is inevitable, against Kennedy''s wish to negotiate.'
-    n: '[[w.aapd-1961]], no. 243, 1035–1036. Made public: [[w.aapd-1961]] (2018). The order: after [[cal.1961-07-27.west-germany]], the printed order alone ([[w.aapd-1961]], no. 243). Names: Adenauer, Brentano, Ollenhauer, Kennedy.'
+    n: '[[w.aapd-1961]], no. 243, 1035–1036. Made public: [[w.aapd-1961]] (2018). Names: Adenauer, Brentano, Ollenhauer, Kennedy.'
     tags: [name:adenauer-konrad, name:brentano-heinrich-von, name:ollenhauer-erich, name:kennedy-john-f]
   - id: cal.1961-07-30.berlin-and-vienna-3
     when: July 30
@@ -8692,8 +8819,11 @@ entries:
     place: cadenabbia
     thread: berlin-and-vienna
     also: [west-germany, soviet-union]
+    follows:
+      - cal.1961-07-30.west-germany-2
+    part_of: cal.1961-07-30.west-germany-3
     c: 'Adenauer agrees largely with Brentano''s reading of Kennedy''s speech, not on the passage on Soviet security: after Brandt had spoken of it and Gomułka agreed with him, it can only be read as carrying out Rapacki''s idea; Rusk, asked at his first press conference after, dodged. He asks Brentano to think again. The State Department, by a press office telex, expects no special German steps before the election, which it values more; a plan to invite the 52 war enemies to a conference is still weighed there, where Germany would be torn to pieces.'
-    n: '[[w.aapd-1961]], no. 243, 1036–1037. Made public: [[w.aapd-1961]] (2018). Names: Adenauer, Brentano, Kennedy, Brandt, Gomułka, Rapacki, Rusk.'
+    n: '[[w.aapd-1961]], no. 243, 1036–1037. Made public: [[w.aapd-1961]] (2018). The order: after [[cal.1961-07-30.west-germany-2]], the record''s order ([[w.aapd-1961]], no. 243, 1036–1037). Names: Adenauer, Brentano, Kennedy, Brandt, Gomułka, Rapacki, Rusk.'
     tags: [name:adenauer-konrad, name:brentano-heinrich-von, name:kennedy-john-f, name:brandt-willy, name:gomulka-wladyslaw, name:rapacki-adam, name:rusk-dean]
   - id: cal.1961-07-30.berlin-and-vienna-4
     when: July 30
@@ -8744,7 +8874,7 @@ entries:
     place: london
     thread: european-community
     c: 'Macmillan to the Commons: Britain to apply under Article 237 of the Rome Treaty, to learn whether the special interests of Britain, the Commonwealth and the EFTA can be met.'
-    n: 'HC Deb, [July 31, 1961](https://api.parliament.uk/historic-hansard/commons/1961/jul/31/european-economic-community-government), vol. 645, cc. 928–42. FRUS 1961–63, XIII, doc. [14](https://history.state.gov/historicaldocuments/frus1961-63v13/d14) (Macmillan to Kennedy, July 28). [[w.gaulle-discours-et-messages-vol]], 68 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.37; [[w.ddf-1962]], I, no. 105, 339 n.3. To check: [[w.camps-britain-and-the-european]]; [[w.macmillan-at-the-end-of]]; [[w.zeiler-american-trade-and-power]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.ludlow-dealing-with-britain]]; [[w.young-this-blessed-plot]]; [[w.milward-uk-and-the-european]]. See [[cal.1961-04-05.european-community]]. Names: Macmillan.'
+    n: 'HC Deb, [July 31, 1961](https://api.parliament.uk/historic-hansard/commons/1961/jul/31/european-economic-community-government), vol. 645, cc. 928–42. FRUS 1961–63, XIII, doc. [14](https://history.state.gov/historicaldocuments/frus1961-63v13/d14) (Macmillan to Kennedy, July 28). [[w.gaulle-discours-et-messages-vol]], 68 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.37; [[w.ddf-1962]], I, no. 105, 339 n.3; [[w.gaulle-discours-et-messages-3]], chronology, 1961. To check: [[w.camps-britain-and-the-european]]; [[w.macmillan-at-the-end-of]]; [[w.zeiler-american-trade-and-power]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.ludlow-dealing-with-britain]]; [[w.young-this-blessed-plot]]; [[w.milward-uk-and-the-european]]. See [[cal.1961-04-05.european-community]]. Names: Macmillan.'
     tags: [name:macmillan-harold, name:kennedy-john-f, a:polity:uk, a:place:rome]
     short: Macmillan applies
     time_range:
@@ -9616,6 +9746,14 @@ entries:
     also: [france]
     c: French–Tunisian talks on the financial dispute are broken off.
     n: '[[w.ddf-1962]], I, no. 21, 49. Check: the day.'
+  - id: cal.1961-07.alabama
+    when: By July
+    date: 1961-07
+    place: tuscaloosa
+    thread: alabama
+    c: The United Klans has merged with the Alabama Knights and set its headquarters in the Alston Building, Tuscaloosa.
+    n: '[[w.fbi-liuzzo-file]], part 2, PDF p. 46 (Birmingham report, appendix, two sources advising in July 1961; Suite 401); the report adds that Robert Shelton, Imperial Wizard, directs the merged group, the dominant Klan group in the South. [[w.fbi-liuzzo-file]], part 5b, PDF p. 37 (Birmingham letterhead memorandum on the United Klans, Apr. 14, 1965). [[w.fbi-liuzzo-file]], part 9, PDF p. 34 (Mobile report, May 25, 1965, appendix). [[w.fbi-liuzzo-file]], part 11, PDF p. 71 (appendix on the United Klans, Birmingham report of Nov. 22, 1965). Made public: Check. Check: the day; the sources'' advice is dated July 1961.'
+    tags: [name:shelton-robert-m]
   - id: cal.1961-07-31.yugoslavia
     when: July 31
     date: '1961-07-31'
@@ -9634,6 +9772,13 @@ entries:
       - cal.1961-03-21.cuba-bay-of-pigs-3
     c: On WH/4's initiative the Barbara J's captain is cited for "extreme hazards" and "exceptional skill and courage" and given the Navy Superior Civilian Service Award, the charges never cleared or proved; the survey doubts the project's merit citations and personnel management.
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. K, pars. 25–26). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Check: the place.'
+  - id: cal.1961-07.israel
+    when: July, early
+    date: 1961-07
+    at: before 1961-07-11
+    thread: israel
+    c: Israel receives $10 million of fiscal 1961 aid under a continuing resolution.
+    n: '[FRUS 1961–63, XVII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v17/d142) (Feldman''s memorandum). Made public: FRUS 1961–63, XVII (1994).'
   - id: cal.1961-07.trade
     when: July
     date: 1961-07
@@ -9727,3 +9872,21 @@ entries:
       - 1961-07-31T17:00Z
     time_band: afternoon
     time_zone: Europe/Paris
+  - id: cal.1961-07.tunisia-2
+    when: July, early
+    date: 1961-07
+    at: before 1961-07-11
+    thread: tunisia
+    also: [france]
+    c: The Tunisian government abruptly calls into question the status of the Bizerte base, still held by the French navy under the agreement of June 17, 1958.
+    n: '[[w.gaulle-discours-et-messages-3]], 366 n.1. Check: the day.'
+    tags: [ok:fields-place]
+  - id: cal.1961-07-31.european-community-4
+    when: July 31
+    date: '1961-07-31'
+    thread: ireland
+    also: [european-community]
+    c: Ireland applies for membership of the Common Market.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1228 n.5; [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+    tags: [polity:ie, polity:eec]
+    aliases: [cal.1961-07-31.european-community-2]

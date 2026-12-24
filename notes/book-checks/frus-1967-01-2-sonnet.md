@@ -1,6 +1,6 @@
 # FRUS documents of Jan. 10-13, 1967 (`notes/frus-reading/1967-01-2.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-01-2-sonnet.yaml`: two new threads (latin-america-nicaragua, lebanon), new entries, one primary cite added to cal.1966-12-22.india-and-china-food. Witnesses `inbox/witnesses/2026-12-23-frus-1967-01-2-sonnet.yaml`. New rows in `sources/people.yaml`: thomas-dawson, buel-r-wortham, craddock-m-gilmour, amano, jaenke, moseley, fehmer, nishisaki, petrus-buwalda, kaul, zubi, sammarai, martin-kilson.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-01-2-sonnet.yaml`: two new threads (latin-america-nicaragua, lebanon), new entries, one primary cite added to cal.1966-12-22.india-and-china-food. Witnesses `inbox/witnesses/2026-12-23-frus-1967-01-2-sonnet.yaml`. New rows in `sources/people.yaml`: thomas-dawson, buel-r-wortham, craddock-m-gilmour, amano, jaenke, moseley, nishisaki, petrus-buwalda, kaul, zubi, sammarai, martin-kilson.
 
 ## Copy and pages
 

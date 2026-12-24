@@ -1,0 +1,28 @@
+patch: frus-1961-11-8-fix
+by: 'merger of frus-1961-11-8, Dec. 23, 2026: Made public, cites and order after the merge'
+ops:
+- edit:
+    id: cal.1961-11-21.defense-soviet-forces
+    base: da37aed9
+    set:
+      n: '[FRUS 1961–63, VIII, doc. 56](https://history.state.gov/historicaldocuments/frus1961-63v08/d56). [FRUS 1961–63, V, doc. 132](https://history.state.gov/historicaldocuments/frus1961-63v05/d132) (editorial note). Made public: FRUS 1961–63, VIII (1996). Names: Khrushchev, Stalin.'
+- edit:
+    id: cal.1961-11-21.europe-and-the-alliance
+    base: 396d134a
+    set:
+      n: '[FRUS 1961–63, XIV, doc. 219](https://history.state.gov/historicaldocuments/frus1961-63v14/d219) (n.4; Department of State, Conference Files, Lot 65 D 366, CF 1994). [[w.akten-zur-auswartigen-politik]], no. 11, 79 n.54; [[w.akten-zur-auswartigen-politik]], no. 17, 113 n.7. Made public: FRUS 1961–63, XIV (1993). Names: Adenauer, Schröder, Strauss, Kennedy. Check: no. 17, 113 n.7 prints the year as 1962.'
+      time: 1961-11-21T21:00Z
+    unset:
+    - time_range
+    - time_band
+- edit:
+    id: cal.1961-11-21.europe-and-the-alliance-2
+    base: 046f299f
+    set:
+      n: '[FRUS 1961–63, XIV, doc. 219](https://history.state.gov/historicaldocuments/frus1961-63v14/d219) (parts not declassified). [[w.akten-zur-auswartigen-politik]], no. 29, 169 n.15. Made public: FRUS 1961–63, XIV (1993). To check: FRUS 1961–63, XIV, 324, 618 (cited by [[w.akten-zur-auswartigen-politik]], no. 29, 169 n.15). Names: Kennedy, Adenauer, McNamara, Strauss.'
+      part_of: cal.1961-11-21.berlin-and-vienna-13
+- edit:
+    id: cal.1961-11-14.congo
+    base: 6006f8d0
+    set:
+      n: '[FRUS 1961–63, XX, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v20/d142) (editorial note; S/4985). [FRUS 1961–63, XX, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v20/d141) (n.3, the eight meetings).'

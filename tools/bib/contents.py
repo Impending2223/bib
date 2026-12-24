@@ -84,6 +84,9 @@ STYLE (the owner's rules, Oct. 21, 2026):
     read from the built page (tops: its first year's heading, its first month's, its first day's block), and the
     contents' links are changed once every part is built and routed (to_top, in build.write_calendar). The link keeps
     its data-id, so the read marks' counts and the Outline drawer's current month are as before.
+10. A month in thirds (calsplit.py, STYLE 17): in the grid, its name links to its first page, and under it, muted, 上 中 下
+    link to each of the three. On the page of a third, the day table (8) shows the whole month: the page's own days in
+    the text's color, the other thirds' days muted, as other pages' months are (7), each linked to its page.
 """
 import calendar
 import datetime
@@ -269,7 +272,7 @@ def day_mark(kind, key, iso, threads, titled=True, nav=None):
 # ---------------------------------------------------------------- the contents
 
 def _month(sec):
-    m = re.match(r"^(\d{4})(\d\d)b?$", str(sec.id))
+    m = re.match(r"^(\d{4})(\d\d)b?(?:-\d\d)?$", str(sec.id))     # a later third's, 196001-11 (calsplit STYLE 17)
     return (int(m.group(1)), int(m.group(2))) if m else None
 
 
@@ -291,17 +294,22 @@ def nav(lst, sections, half=None):
     the calendar is in parts, the grid is the whole calendar's: every month of every part, linked through to its page
     (half: the page's part; 0, the index)."""
     from . import daybook
-    lines, years = [], {}
+    lines, years, firsts, cuts = [], {}, {}, {}
     whole = calsplit.cfg(lst) and half is not None
     series = calsplit.CUR["mode"] == "series"
     for s in sections:
         if not _month(s):
             sid = f"{lst.key}--{s.id}" if series else s.id
             lines.append(f'<li><a href="#{esc(sid)}" data-id="{esc(sid)}">{esc(plain_title(s))}</a></li>')
-    for s in (lst.sections if whole else sections):
+    for s in (calsplit.pieces(lst) if whole else sections):
         ym = _month(s)
         if ym:
             years.setdefault(ym[0], {}).setdefault(ym[1], s)      # 196601 and 196601b: the cell the first's
+            firsts.setdefault(ym[0], s)
+            if whole and getattr(s, "cut_of", None) is not None:  # a month in thirds (STYLE 10): on a third's page, its own
+                cuts.setdefault(ym, []).append(s)
+                if half and calsplit.half_of_section(lst, s) == half:
+                    years[ym[0]][ym[1]] = s
     if whole and half and not series:   # a year's page: its own year(s) and the nearest year each side (STYLE 7)
         own = sorted(y for y, ms in years.items() if any(calsplit.half_of_section(lst, s) == half for s in ms.values()))
         if own:
@@ -313,15 +321,15 @@ def nav(lst, sections, half=None):
     pre, own, post, prev = [], [], [], None           # tbodies before the page's months, its months, after
     for y in sorted(years):
         ms = years[y]
-        part = calsplit.half_of_section(lst, ms[min(ms)]) if whole else half
+        part = calsplit.half_of_section(lst, firsts[y]) if whole else half
         halves = [h for h in (0, 1) if any(h * 6 + k in ms for k in range(1, 7))]
         yc = str(y)
         if whole and part != half:          # another part's year: its page's top (STYLE 6)
             key = calsplit.page_key(lst, part)
             yc = (f'<a href="{esc(f"#{key}--top" if series else f"{key}.html")}" '
                   f'data-id="{esc(_year_id(lst, y))}">{y}</a>')   # the year's count (readmarks.py, STYLE 3)
-        elif daybook.year_opened(lst, ms[min(ms)]) == y:    # the year's own heading (daybook.py, STYLE 17)
-            yc = (f'<a class="yo" href="{esc(year_href(lst, ms[min(ms)], whole, y))}" '
+        elif daybook.year_opened(lst, firsts[y]) == y:    # the year's own heading (daybook.py, STYLE 17)
+            yc = (f'<a class="yo" href="{esc(year_href(lst, firsts[y], whole, y))}" '
                   f'data-id="{esc(_year_id(lst, y))}">{y}</a>')
         gap = ' class="gap"' if prev is not None and y != prev + 1 else ""
         here = ' data-here="1"' if whole and part == half else ""
@@ -337,7 +345,8 @@ def nav(lst, sections, half=None):
                 side = "post" if daygrid and (own and not mine) else "pre"
                 oth = ' class="oth"' if s and whole and half and not series and calsplit.half_of_section(lst, s) != half else ""
                 cell = (f'<td><a{oth} href="{esc(_sec_href(lst, s, whole))}" data-id="{esc(_sec_id(lst, s))}" '
-                        f'title="{esc(_title(s, y, mo))}">{MON3[mo - 1]}</a></td>' if s and not mine else "<td></td>")
+                        f'title="{esc(_title(getattr(s, "cut_of", None) or s, y, mo))}">{MON3[mo - 1]}</a>'
+                        f'{_thirds(lst, cuts.get((y, mo)), y, mo)}</td>' if s and not mine else "<td></td>")
                 for sd in ("pre", "post"):
                     cells[sd].append(cell if sd == side else "<td></td>")
             for sd in ("pre", "post"):
@@ -354,16 +363,30 @@ def nav(lst, sections, half=None):
     head = f'<table class="tocg" aria-label="Months"><colgroup><col class="y">{"<col>" * 6}</colgroup>'
     if daygrid and own:
         y0 = own[0][0]
-        lead = "" if pre else (f'<a class="yo" href="{esc(year_href(lst, own[0][2], whole, y0))}" '
+        lead = "" if pre else (f'<a class="yo" href="{esc(year_href(lst, firsts[y0], whole, y0))}" '
                                f'data-id="{esc(_year_id(lst, y0))}">{y0}</a>'
-                               if daybook.year_opened(lst, own[0][2]) == y0 else str(y0))
+                               if daybook.year_opened(lst, firsts[y0]) == y0 else str(y0))
         grid = ((head + "".join(pre) + "</table>" if pre else "")
-                + day_grid(lst, own, lead, half) + head + "".join(post) + SLOT + "</table>")
+                + day_grid(lst, own, lead, half, cuts) + head + "".join(post) + SLOT + "</table>")
     else:
         grid = (head + "".join(rows) + SLOT + "</table>") if rows else SLOT
     return ('<nav class="toc" aria-label="Contents">\n<h3 id="contents" style="border-top:0;margin-top:1.5rem" '
             'data-short="Contents">Contents</h3>\n<div id="tocCal" class="tocc">'
             f'<ol class="tocl">{"".join(lines)}</ol>{grid}</div>\n</nav>')
+
+
+def _thirds(lst, ps, y, mo):
+    """Under a month in thirds, its pages, 上 中 下, each linked to its own (STYLE 10); nothing under another month."""
+    if not ps:
+        return ""
+    out = []
+    for p in ps:
+        a, b = (datetime.date.fromisoformat(str(p.extra[k])) for k in ("from", "to"))
+        if not loose.third_of(a, b):
+            continue
+        out.append(f'<a href="{esc(_sec_href(lst, p, True))}" data-id="{esc(_sec_id(lst, p))}" '
+                   f'title="{esc(_title(p, y, mo))}">{loose.third_names(a, b)["xun"]}</a>')
+    return f'<span class="txn" lang="zh">{" ".join(out)}</span>' if out else ""
 
 
 def _sec_id(lst, s):
@@ -404,10 +427,11 @@ FOUND = {}       # part -> [(anchor, label, date)]: each part page's tables and 
 DAYS = "<!--daygrid-->"                  # the page's days, filled by finish() from the page's own day blocks
 
 
-def day_grid(lst, own, lead, half):
+def day_grid(lst, own, lead, half, cuts=None):
     """The page's months unfolded (STYLE 8): a week a row, Sunday first, a month its own rows under its name (a link to
     its section), the months set apart by the navigator's year gap; a day a link to its block where the page has one
-    (finish() fills DAYS), the days before the page's first left blank."""
+    (finish() fills DAYS), the days before the page's first left blank; in a month in thirds, the other thirds' days
+    muted, each linked to its page (STYLE 10)."""
     a, b = calsplit.part_range(lst, half)
     rows = [f'<tbody><tr><th scope="rowgroup">{lead}</th>'
             + "".join(f'<th class="wd">{d}</th>' for d in "SMTWTFS") + "</tr></tbody>"]
@@ -418,11 +442,18 @@ def day_grid(lst, own, lead, half):
             rows.append(f'<tbody class="gap"><tr><th scope="rowgroup">{y}</th><td colspan="7"></td></tr></tbody>')
             last_y = y
         trs = []
+        away = {}
+        for p in (cuts or {}).get((y, mo), ()):
+            h = calsplit.half_of_section(lst, p)
+            for d in cal_.itermonthdates(y, mo):
+                if h != half and str(p.extra["from"]) <= d.isoformat() <= str(p.extra["to"]):
+                    away[d] = (f'<a class="oth" href="{esc(calsplit.href(lst, h, "d" + d.isoformat()))}" '
+                               f'data-id="d{d.isoformat()}">{d.day}</a>')
         for wk in cal_.monthdatescalendar(y, mo):
-            if all(d.month != mo or d < a or d > b for d in wk):
+            if all((d.month != mo or d < a or d > b) and d not in away for d in wk):
                 continue
-            cells = "".join(f"<td>{DAYS}{d.isoformat()}{DAYS}</td>" if d.month == mo and a <= d <= b else "<td></td>"
-                            for d in wk)
+            cells = "".join(f"<td>{DAYS}{d.isoformat()}{DAYS}</td>" if d.month == mo and a <= d <= b else
+                            f"<td>{away.get(d, '')}</td>" for d in wk)
             lab = (f'<a class="yo" href="{esc(_sec_href(lst, s, True))}" data-id="{esc(_sec_id(lst, s))}" '
                    f'title="{esc(_title(s, y, mo))}">{MON3[mo - 1]}</a>') if not trs else ""
             trs.append(f"<tr><th>{lab}</th>{cells}</tr>")
@@ -504,7 +535,7 @@ def fill(page, lst, half):
 
 
 TOPS = (re.compile(r'\sid="(y\d{4})"'),                                   # a year's heading (daybook.py, STYLE 17)
-        re.compile(r'<h[1-6] id="(\d{6}[a-z]?)"'),                          # a month's (196104, 196601b)
+        re.compile(r'<h[1-6] id="(\d{6}[a-z]?(?:-\d\d)?)"'),               # a month's (196104, 196601b, 196001-11)
         re.compile(r'<div class="day(?: [^"]*)?" id="(d\d{4}-\d\d-\d\d)"'))  # a day's block
 NAV = re.compile(r'<nav class="toc" aria-label="Contents">.*?</nav>', re.S)
 NAV_HREF = re.compile(r'href="([^"#]*)#([^"]+)"')
@@ -590,9 +621,12 @@ table.tocg tbody.tbs>tr:first-child>*{padding-top:.45rem}
 table.tocg td.tbi{font-size:.9rem;padding:.1rem 0;line-height:1.35}
 .tocc a{text-decoration:none;color:var(--ink)}
 .tocc table.tocg a.oth{color:var(--muted)}
+.tocc table.tocg .txn{display:block;white-space:nowrap;font-size:.8rem;word-spacing:.1em}
+.tocc table.tocg .txn a{color:var(--muted)}
 table.tocg.dayg{margin:1.3em 0}
 table.tocg.dayg td,table.tocg.dayg th.wd{text-align:center}
 table.tocg.dayg th.wd{color:var(--muted);font-weight:400}
+@media (max-width:600px){table.tocg.dayg td{vertical-align:top}.tocc table.dayg td a.rc{display:block;margin:0;line-height:1.1}}
 .tocc a:hover{color:var(--accent);text-decoration:underline}
 #drawer .tocc a.cur{padding:0 .15rem}
 </style>"""
