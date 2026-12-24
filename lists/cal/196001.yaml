@@ -28466,14 +28466,18 @@ entries:
     date: '1960-01-19'
     place: washington
     thread: lobbying
-    c: 'Lobbying registrations filed: Albert Wilkinson for the Anaconda Co., $750 a month; John Beamer for the Fine Hardwoods Association.{1} Anaconda''s interest is any legislation that affects the company''s operations.{2} Beamer files no legislative interest.{3}'
-    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 195–196. [[w.cq-weekly-report]], Feb. 5, 1960, 195. [[w.cq-weekly-report]], Feb. 5, 1960, 196. Names: Wilkinson, Beamer.'
+    c: 'Lobbying registrations filed: Albert Wilkinson for the Anaconda Co., $750 a month;{4} John Beamer for the Fine Hardwoods Association.{5} Anaconda''s interest is any legislation that affects the company''s operations.{2} Beamer files no legislative interest.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 195–196. [[w.cq-weekly-report]], Feb. 5, 1960, 195. [[w.cq-weekly-report]], Feb. 5, 1960, 196. [[w.cq-weekly-report]], Dec. 9, 1960, 1943 (registered in 1960; not the day). Names: Wilkinson, Beamer.'
     src:
       c: cfabbb14
       rows:
-        - 'w.cq-weekly-report Feb. 5, 1960, 195–196: 1'
+        - 'w.cq-weekly-report Feb. 5, 1960, 195–196: 4, 5'
         - 'w.cq-weekly-report Feb. 5, 1960, 195: 2'
         - 'w.cq-weekly-report Feb. 5, 1960, 196: 3'
+        - 'w.cq-weekly-report Dec. 9, 1960, 1943: 5'
     tags: [name:albert-e-wilkinson, name:john-v-beamer]
   - id: cal.1960-01-19.space-2
     when: Jan. 19
@@ -48745,12 +48749,13 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1773–74. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, iv. Check: CQ (Sept. 23, 1960, pt. II, iv) dates Mack''s death Mar. 28. Names: Mack. Check: the day of the death.'
+    n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1773–74. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, iv. [[w.cq-weekly-report]], Dec. 9, 1960, 1945 (the death, Mar. 28). Check: CQ (Sept. 23, 1960, pt. II, iv) dates Mack''s death Mar. 28. Names: Mack. Check: the day of the death.'
     src:
       c: e61f71fd
       rows:
         - 'w.cq-weekly-report Oct. 28, 1960, 1773–74: 2, 3'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, iv: 2'
+        - 'w.cq-weekly-report Dec. 9, 1960, 1945: 2'
     tags: [name:russell-v-mack, state:wa, ok:fields-place]
   - id: cal.1960.elections-1960-12
     when: '1960'
@@ -48829,3 +48834,225 @@ entries:
     c: 'Oklahoma, 6th District: Clyde A. Wheeler Jr. (R), his wife managing the campaign, appears to take Victor Wickersham, the Democrat who unseated Toby Morris, in November by 136 votes. Wheeler promises only "full-time, experienced and competent representation" and stresses "a sound fiscal structure". Wickersham ran "scared". It is Wheeler''s first try for elective office; he is a naval reservist of Laverne, a Methodist with three children.'
     n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937. Names: Wickersham, Morris, Wheeler. Check: the days; CQ''s returns complete but unofficial.'
     tags: [name:wickersham-victor-e, name:toby-morris, name:wheeler-clyde-a-jr, state:ok]
+  - id: cal.1960.congress-8
+    when: 1960, to Oct. 15
+    date: '1960'
+    thread: congress
+    c: 'Lobbying registrations to Oct. 15: James W. Riddell registers for the Entertainment Law Committee, State Farm Mutual Automobile Insurance, the First National Bank of New York and the American Industrial Bankers Assn., which also hires each partner of Dawson, Griffin, Pickens and Riddell. Chapman, Wolfsohn and Friedman registers for four, two of them Mexican fisheries and mines bodies. The Brotherhood of Railway Carmen hires four representatives.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1943. Riddell named the busiest by number of registrations. The firm''s other two: the Hawaiian Botanical Gardens Foundation and the West Marin (Calif.) Property Owners Assn.; the Mexican bodies are the Camera Nacional de la Industria Pesquera (the government''s fisheries bureau, by CQ) and the Camera Minera de Mexico (its bureau of mines). The Carmen''s representatives: Pittsburgh, Chicago, Cleveland, St. Augustine, Fla.; they name legislation affecting railroad employees. The bankers'' agents name banking legislation. Names: Riddell.'
+    tags: [name:james-w-riddell, ok:name-untagged, ok:fields-place]
+  - id: cal.1960.congress-6
+    when: '1960'
+    date: '1960'
+    thread: congress
+    also: [medicare, trade]
+    c: The session's lobby drives (health care for the aged, minimum wage, federal pay, civil rights, the World Court, area redevelopment, school aid, farm controls) show no unusual activity in registrations. The AMA, leading against the health bill, adds two registrants, Roy T. Lester and Paul R. M. Donelan; none registers for the Golden Ring Clubs; the postal unions win the pay raise without a new registration. Sugar groups of Brazil, Guatemala, Nicaragua, Hawaii, Puerto Rico and Peru, and a Cuban government agency, hire lobbyists after the Cuban quota cut.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1943. AFL-CIO, which keeps many registered lobbyists, many of them on the health bill, and Golden Ring Clubs oppose the AMA''s position. The Cuban agency registered, CQ says, apparently to win some quota back. Lester is the AMA''s Washington office manager, Donelan its legislative attorney; neither states a pay or a budget. Names: Lester, Donelan.'
+    tags: [name:roy-t-lester, name:paul-r-m-donelan, polity:cu, ok:fields-place]
+  - id: cal.1960.congress-9
+    when: '1960'
+    date: '1960'
+    thread: congress
+    c: Former Representative John V. Beamer (Fine Hardwoods Assn.) and former Senator Charles E. Potter (executive director, Committee of American Tank Owners, $25,000) register as lobbyists for the first time, making 79 former Members who have. Lucas, Fritz G. Lanham (Quality Brands Associates) and Robert Hale (a Wisconsin Avenue citizens' committee on traffic in Washington) register again.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1943. Potter''s $25,000 is $2,500 above a Senator''s pay. Names: Beamer, Potter, Lucas, Lanham, Hale.'
+    tags: [name:john-v-beamer, name:charles-e-potter, name:scott-w-lucas, name:fritz-g-lanham, name:robert-hale, ok:fields-place]
+  - id: cal.1960.elections-1960-38
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Alphonzo E. Bell Jr., a former state and Los Angeles County Republican chairman and strong Nixon supporter, wins California's 16th District House seat, which Donald L. Jackson leaves.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1944. Unofficial: Bell 79,075, Jerry E. Pacht (D) 64,259. CQ gives Bell''s present business: rancher, real estate and petroleum, chairman of Bell Petroleum Co. Names: Bell, Jackson.'
+    tags: [name:bell-alphonzo, name:jackson-donald-l, state:ca, ok:fields-place]
+  - id: cal.1960.elections-1960-39
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: James C. Corman (D), a Los Angeles councilman, wins the 22nd District with the help of the retiring Republican Joe Holt, who does not endorse Lemoine Blanchard; Democrats use a picture of Holt with Corman widely.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1944. Unofficial: Corman 101,615 (51.4 percent), Blanchard 96,067; Holt carried the district by better than 55 percent in four campaigns from 1952. Corman unopposed in the primary, Blanchard against eight. Names: Corman, Holt, Blanchard.'
+    tags: [name:corman-james-c, name:joe-holt, name:lemoine-blanchard, state:ca, ok:fields-place]
+  - id: cal.1960.elections-1960-40
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Peter H. Dominick (R), for Colorado's 2nd District, campaigns against over-reliance on Washington, would ask of each federal program whether it need be run at all or could be run cheaper by states and localities, is for civil rights legislation and puts individual initiative and freedoms first. He unseats Byron L. Johnson.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1945. Unofficial: Dominick 149,000, Johnson 109,417. Dominick, an attorney, sits on the U.S. National Commission for UNESCO. Names: Dominick, Johnson.'
+    tags: [name:dominick-peter-h, name:byron-l-johnson, state:co, ok:fields-place]
+  - id: cal.1960.elections-1960-41
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Ralph R. Harding (D), who resigned as comptroller of the American Potato Co. to run in Idaho's 2nd District, wants an annually balanced budget and supports water pollution aid, help for family farms, federal school aid where state and local funds fall short, collective bargaining and federal arbitration of labor disputes. He unseats Hamer H. Budge.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1944–45. Unofficial, incomplete: Harding 90,078 (51.1 percent), Budge 86,238. Names: Harding, Budge.'
+    tags: [name:harding-ralph-r, name:budge-hamer-h, state:id]
+  - id: cal.1960.elections-1960-42
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: 'Arnold Olsen (D), former Montana attorney general, runs for the 1st District on a "liberal" program like Lee Metcalf''s: economy in the federal government, conservation of natural resources and federal aid to Montana. He wins the seat after a four-way primary.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1945. Unofficial, incomplete: Olsen 61,523 (53.1 percent), George P. Sarsfield (R) 54,263. Olsen practices law in Helena and Butte. Names: Olsen, Metcalf.'
+    tags: [name:olsen-arnold, name:metcalf-lee-w, state:mt]
+  - id: cal.1960.elections-1960-30
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: James F. Battin (R), unopposed in the primary, runs for Montana's 2nd District on "world peace, excessive government, high taxation and farm program", and wins the seat Leroy Anderson left to seek the Democratic Senate nomination.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1945. Unofficial, incomplete: Battin 77,288 (51.5 percent), Leo Graybill Jr. (D) 72,720. Anderson lost the Senate primary. Battin is in a Billings law firm. Names: Battin, Anderson.'
+    tags: [name:battin-james-f, name:leroy-anderson, state:mt]
+  - id: cal.1960.elections-1960-31
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: 'Julia B. Hansen (D), speaker pro tempore of the Washington House, campaigns for Washington''s 3rd District: school funds by states'' needs with no strings; against "right to work" laws; more farm credit and an end to the "Benson and bankruptcy" farm plans, and a market for surpluses by raising nutrition standards; better transportation for the West''s growth and planned land and water development; "personal diplomacy has failed" and a stronger United Nations. She wins, the only new woman Representative and first Democrat there since 1947.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1945–46. Unofficial, incomplete: Hansen 68,945, Dale M. Nordquist (R) 59,298. Hansen chairs the 13 Western states'' highway policies committee and manages a title and insurance business. Names: Hansen.'
+    tags: [name:hansen-julia-b, state:wa, ok:fields-place]
+  - id: cal.1960.elections-1960-32
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Horace Seely-Brown Jr. (R) campaigns in Connecticut's 2nd District in his usual way, handing out pot-holders door to door; Chester B. Bowles, who had beaten him in 1958, withdraws from the race to work full time for Kennedy. Seely-Brown beats William St. Onge (D) by 288 votes.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1946. Unofficial: Seely-Brown 93,509 (50.1 percent), St. Onge 93,221. Names: Seely-Brown, Bowles, St. Onge, Kennedy. Check: the day of Bowles''s withdrawal.'
+    tags: [name:seely-brown-horace-jr, name:bowles-chester, name:st-onge-william-l, name:kennedy-john-f, state:ct]
+  - id: cal.1960.elections-1960-33
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Abner W. Sibal (R) charges Representative Donald J. Irwin with belonging to the Democrats' free-spending wing and "echoing the line of criticism which undermines the confidence of Americans and our allies"; backs a higher minimum wage, opposes large federal intervention in local matters, economic controls and unbalanced budgets, and unseats Irwin in Connecticut's 4th District.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1947. Unofficial: Sibal 160,045 (51.5 percent of 311,048), Irwin 151,003. Names: Sibal, Irwin.'
+    tags: [name:sibal-abner-w, name:irwin-donald-j, state:ct]
+  - id: cal.1960.elections-1960-34
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Peter A. Garland (R), mayor of Saco and unopposed for the nomination, attacks James C. Oliver's "ultra-liberal viewpoint", pledges tax reform to encourage industry and says more federal spending means new taxes and inflation. He unseats Oliver in Maine's 1st District.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1947. Unofficial: Garland 84,985, Oliver 73,589. Names: Garland, Oliver.'
+    tags: [name:garland-peter-a, name:james-c-oliver, state:me]
+  - id: cal.1960.elections-1960-35
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Stanley R. Tupper (R) campaigns on his record as state fisheries commissioner, legislator and assistant attorney general, calling a lasting peace "based upon principle and right" America's greatest task, and wins Maine's 2nd District.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1947. Unofficial: Tupper 71,350, John C. Donovan (D), aide to Senator Muskie, 62,266; the seat Frank M. Coffin left to run for governor. Names: Tupper.'
+    tags: [name:tupper-stanley-r, state:me]
+  - id: cal.1960.elections-1960-36
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Charles McC. Mathias Jr. (R), in Maryland's 6th District, debates Representative John R. Foley face to face and calls him one of Congress's "biggest spenders" and faults his not voting on the Landrum-Griffin roll call; Foley answers that Mathias missed 40 percent of the House of Delegates' 1959 roll calls. Mathias wins.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1947. Unofficial: Mathias 112,705 (52.1 percent), Foley 103,747. Names: Mathias, Foley.'
+    tags: [name:mathias-charles-mcc-jr, name:john-r-foley, state:md]
+  - id: cal.1960.elections-1960-37
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: 'Mathias''s program: curb the House Rules Committee''s power by enlarging it, broadening it politically and geographically; liberalize McCarran-Walter quotas; drop the loyalty oath from the National Defense Education Act; let federal employees campaign locally under the Hatch Act; aid to federally impacted areas and bond-financed school construction; tax reform for small business; no teacher salary subsidies.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1947. Names: Mathias.'
+    tags: [name:mathias-charles-mcc-jr, state:md]
+  - id: cal.1960.elections-1960-18
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: 'F. Bradford Morse (R), who resigned as deputy administrator of the Veterans'' Administration to run in Massachusetts''s 5th District, takes a liberal Republican line: a $1.25 minimum wage, federal aid to school construction, new civil rights law, and a "new approach" to medical care for the aged, under Social Security if no other method passes. He beats William C. Madden.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1948. Unofficial: Morse 122,568 (54.6 percent), Madden 102,026. Names: Morse, Madden.'
+    tags: [name:morse-frank-b, name:william-c-madden, state:ma]
+  - id: cal.1960.elections-1960-19
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Charles S. Joelson (D), for New Jersey's 8th District, supports medical care for the aged, a higher minimum wage, school aid and relief for distressed areas, stressing labor's support and Kennedy's "New Frontiers"; he takes the seat Republicans held 40 years, from Walter P. Kennedy, secretary to the retiring Gordon Canfield.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1948. Unofficial: Joelson 88,040 (54.3 percent), Kennedy 73,170. The win was, for Joelson, the climax of "the dream of two generations": Joelson''s father lost the seat in 1932. Names: Joelson, Kennedy, Walter P. Kennedy, Canfield.'
+    tags: [name:joelson-charles-s, name:kennedy-john-f, name:walter-p-kennedy, name:gordon-canfield, state:nj]
+  - id: cal.1960.elections-1960-20
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Otis G. Pike (D-Liberal), for New York's 1st District, repeatedly attacks Representative Stuyvesant Wainwright for absenteeism, supports a $1.25 minimum wage and medical care for the aged under Social Security, and unseats him. Pike had backed Stevenson for the presidential nomination.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1948. Unofficial: Pike 187,013 (50.3 percent), Wainwright 184,569; the first Democrat in 54 years from Suffolk County, and more than anything a personal defeat for Wainwright, by CQ. Names: Pike, Wainwright, Stevenson.'
+    tags: [name:pike-otis-g, name:stuyvesant-wainwright, name:stevenson-adlai-e, state:ny, ok:fields-place]
+  - id: cal.1960.elections-1960-21
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Joseph P. Addabbo (D), in Queens's 5th District, campaigns on aid to the aged, civil rights and a "strong defense program", pledges to fight for the working man's economic rights and an economically planned budget, faults the Republican Administration for "closing its eyes" to overcrowded classrooms and promises federal aid for school building and teachers' pay. The Liberal candidate withdraws and the party endorses him; he takes the seat Albert H. Bosch leaves.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1948–49. Unofficial: Addabbo 78,801 (53.5 percent), 68,500. Names: Addabbo, Bosch.'
+    tags: [name:addabbo-joseph-p, name:albert-h-bosch, state:ny]
+  - id: cal.1960.elections-1960-22
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Hugh L. Carey (D-Liberal), for Brooklyn's 12th District, calls for wider school aid and medical care for the aged under Social Security, repeatedly calls himself a staunch supporter of Kennedy's programs, and unseats Francis E. Dorn.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1949. Unofficial: Carey 68,169 (50.5 percent), Dorn 66,847, a margin of 1,322. CQ: Carey rode Kennedy votes. His 11 children helped. Names: Carey, Dorn, Kennedy.'
+    tags: [name:carey-hugh-l, name:francis-e-dorn, name:kennedy-john-f, state:ny]
+  - id: cal.1960.elections-1960-23
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: William Fitts Ryan, reform Democrat against Carmine G. DeSapio's Tammany, campaigns on "bossism", foreign policy, civil rights, housing and growth, helped by Herbert H. Lehman, Eleanor Roosevelt and Thomas K. Finletter. Representative Ludwig Teller, running as Liberal, attacks him for advocating recognition of Red China, internationalizing the Panama Canal and abolishing the House Un-American Activities Committee, positions Ryan qualified. Ryan wins.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1949. Unofficial: Ryan 54,605 (55.8 percent), Morris Aarons (R) 29,612, Teller 13,688. Ryan belongs to the Urban League and the NAACP. Names: Ryan, DeSapio, Lehman, Roosevelt, Finletter, Teller.'
+    tags: [name:ryan-william-f, name:carmine-g-desapio, name:herbert-h-lehman, name:roosevelt-eleanor, name:finletter-thomas-k, name:ludwig-teller, state:ny]
+  - id: cal.1960.elections-1960-24
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Carleton J. King (R), Saratoga County district attorney, concentrates his speeches on defense, economic and foreign policy, and wins New York's 31st District seat that Dean P. Taylor leaves.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1949. Unofficial: King 96,347 (59.9 percent), opponent 64,532. Names: King, Taylor.'
+    tags: [name:king-carleton-j, name:dean-p-taylor, state:ny, ok:fields-place]
+  - id: cal.1960.elections-1960-25
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: William W. Scranton (R), for Pennsylvania's 10th District, campaigns on bringing industry to the area, pledges "proper recognition" for it in depressed areas legislation, takes up minimum wage, medical care for the aged, school construction and housing, cites his year as special assistant to the Secretary of State, and unseats Stanley A. Prokop.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1949. Unofficial: Scranton 97,612 (50.7 percent), Prokop 80,097. Names: Scranton, Prokop.'
+    tags: [name:scranton-william-w, name:stanley-a-prokop, state:pa, ok:fields-place]
+  - id: cal.1960.elections-1960-26
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Richard S. Schweiker (R), of Montgomery County, gives as his "main reason" for entering politics the wish to work for world peace and in international relations, and wins Pennsylvania's 13th District.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1949–50. Unofficial: Schweiker 139,829 (61.2 percent), Warren M. Ballard (D) 87,257. Names: Schweiker.'
+    tags: [name:schweiker-richard-s, state:pa, ok:fields-place]
+  - id: cal.1960.elections-1960-27
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: George A. Goodling (R), a state representative and fruit farmer, campaigns on the farm problem and on the Republican ticket as best able to deal with the world, and ousts James M. Quigley in Pennsylvania's 19th District.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1950. Unofficial: Goodling 86,895 (53.1 percent), Quigley 76,673. Names: Goodling, Quigley.'
+    tags: [name:goodling-george-a, name:quigley-james-m, state:pa]
+  - id: cal.1960.elections-1960-28
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Fernand J. St. Germain (D), endorsed by the state committee, campaigns for the Forand medical aid bill, a $1.25 minimum wage and McCarran-Walter revision to end "discriminatory" quotas; he beats four Democrats and then Theophile Martin, winning Rhode Island's 1st District, which Aime J. Forand leaves.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1950. Unofficial: St. Germain 113,996 (66.8 percent), Martin 56,473. Names: St. Germain, Forand, Martin.'
+    tags: [name:st-germain-fernand-j, name:forand-aime-j, name:theophile-martin, state:ri]
+  - id: cal.1960.elections-1960-29
+    when: 1960, in the campaign
+    date: '1960'
+    at: before 1960-09
+    thread: elections-1960
+    c: Robert T. Stafford, the Republican governor, repeatedly attacks William H. Meyer for voting against the 1959 defense appropriation and for seating Red China in the UN, and declares for the UN and foreign aid. Meyer, who voted for the 1960 appropriation, has criticized defense policy, urged world disarmament and opposed nuclear testing. Stafford unseats Meyer as Vermont's Representative.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1950. Unofficial: Stafford 31,448, Meyer 21,910. Check: the figures, which fall far short of Vermont''s vote. Names: Stafford, Meyer.'
+    tags: [name:stafford-robert-t, name:william-h-meyer, state:vt]

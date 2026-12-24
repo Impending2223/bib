@@ -4909,3 +4909,11 @@ Undated in the book, for another source:
 - p. 1938 prints "June 31, 1960".
 - CQ lists the NATO Ministers' meeting for Dec. 15; cal.1960-12-16.europe-and-the-alliance (Check added).
 - CQ dates Morton's announcement Dec. 1; cal.1960-12.elections-1960 has it in early December in Chicago (Check added).
+
+## CQ Weekly Report, Dec. 9, 1960 (cq-1960-12-09, one Sonnet reader, merged Dec. 24, 2026)
+
+- Stafford's returns: CQ's 31,448 to 21,910 falls far short of Vermont's vote; the Vermont canvass (cal.1960.elections-1960-29).
+- The day of Addabbo's primary; the New York returns (cal.1960-06-07.elections-1960-2-2).
+- The boxing hearing's "Wallman" (p. 1955): the first name; the subcommittee's hearings (cal.1960-12-07.crime-and-hijacking).
+- *Wall Street Journal*, Aug. 24, 1960, on the Golden Ring Clubs' buses: unread (cal.1960-08-24.medicare).
+- elections/1960.yaml gives Maine's Senate vote as 256,890 to 159,809; CQ's corrected figures are 255,521 to 159,736 (p. 1951; cal.1960-11-08.elections-1960-24).

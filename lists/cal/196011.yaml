@@ -8229,8 +8229,17 @@ entries:
     date: '1960-11-08'
     place: pennsylvania
     thread: specials
-    c: Pennsylvania 18th, special. Whalley (R) holds the late Douglas Elliott's seat over Meyers (D), 86,527 to 53,324, 61.9 percent; the same day, the full term.
-    n: '[*Pa. Manual*, 1961–62, p. 714](https://babel.hathitrust.org/cgi/pt?id=uiug.30112053623135&seq=722). CQ Guide 6th (2010) 1265 prints Meyers 52,324 and 62.3 percent. The Clerk prints the regular race only. See [[cal.1960-03-08.specials]]. Names: Whalley, Elliott.'
+    c: Pennsylvania 18th, special.{2} Whalley (R) holds the late Douglas Elliott's seat over Meyers (D), 86,527 to 53,324, 61.9 percent;{3} the same day, the full term.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[*Pa. Manual*, 1961–62, p. 714](https://babel.hathitrust.org/cgi/pt?id=uiug.30112053623135&seq=722). CQ Guide 6th (2010) 1265 prints Meyers 52,324 and 62.3 percent. The Clerk prints the regular race only. [[w.cq-weekly-report]], Dec. 9, 1960, 1950 (not these figures). Check: CQ''s unofficial returns for the full term, Dec. 9, 1960, 1950, give Whalley 86,536 to Meyers 52,147, 62.4 percent. See [[cal.1960-03-08.specials]]. Names: Whalley, Elliott.'
+    src:
+      c: 8248227f
+      rows:
+        - 'https://babel.hathitrust.org/cgi/pt?id=uiug.30112053623135&seq=722: 2, 3, 4'
+        - 'w.cq-weekly-report Dec. 9, 1960, 1950: 3'
     tags: [special:1960-11-08-h-PA-18, name:whalley-john-i, name:elliott-douglas-h, a:place:pennsylvania]
     time_range:
       - 1960-11-09T01:00Z
@@ -9701,6 +9710,41 @@ entries:
     c: Eisenhower issues an executive order setting the conditions for authorizing incentive pay for submarine duty.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1927. Names: Eisenhower. Check: the place.'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-11-08.elections-1960-20
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    c: John H. Rousselot (R), a public relations consultant, unseats Representative George A. Kasem (D) in California's 25th District.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1944–45. Unofficial: Rousselot 174,792, Kasem 155,145. Names: Rousselot, Kasem.'
+    tags: [name:rousselot-john-h, name:george-a-kasem, state:ca]
+  - id: cal.1960-11-08.elections-1960-21
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    c: Edwin R. Durno (R), a retired Medford physician, takes Oregon's 4th District from Charles O. Porter (D), who campaigned vigorously.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1945. Unofficial, incomplete: Durno 91,133, Porter 87,863. Names: Durno, Porter.'
+    tags: [name:durno-edwin-r, name:porter-charles-o, state:or]
+  - id: cal.1960-11-08.elections-1960-22
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    c: M. Blaine Peterson (D) wins Utah's 1st District on his second try, after Henry Aldous Dixon (R) retires, by 64 votes.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1945. Unofficial: Peterson 65,825, A. Walter Stevenson (R) 65,761. Names: Peterson, Dixon.'
+    tags: [name:peterson-morris-b, name:henry-aldous-dixon, state:ut]
+  - id: cal.1960-11-08.elections-1960-23
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    c: Former Representative William H. Harrison (R) returns to the House as Wyoming's Representative at large, succeeding Keith Thomson, who moves to the Senate.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1946. Unofficial, complete: Harrison 70,241, Hepburn T. Armstrong (D) 64,060. Harrison lost a 1954 Senate race; CQ gives Harrison as attorney and farm operator. Names: Harrison, Thomson.'
+    tags: [name:harrison-william-henry, name:thomson-keith, state:wy]
+  - id: cal.1960-11-08.elections-1960-24
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    c: 'Maine''s Senate election: Margaret Chase Smith (R) beats Lucia Cormier (D), 255,521 to 159,736, 61.5 percent, the highest share of any Republican running for the Senate in 1960.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1951. CQ corrects the percentages it printed earlier (p. 1899). Names: Smith, Cormier. Check: the official count, as elections/1960 has it, is 256,890 to 159,809.'
+    tags: [name:smith-margaret-chase, name:lucia-cormier, state:me]
   - id: cal.1960-11-09.transition-and-staff
     when: Nov. 9–10
     date: '1960-11-09'
@@ -19965,6 +20009,14 @@ entries:
     c: Oklahoma's supreme court sets Nov. 28 for hearings in Wickersham's attempt to disqualify Wheeler.
     n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1923, iv. Names: Wickersham, Wheeler. Check: that the hearings began as set; the day of the order is CQ''s summary''s (iv).'
     tags: [name:wickersham-victor-e, name:wheeler-clyde-a-jr, state:ok]
+  - id: cal.1960-11-18.congress
+    when: Nov. 18
+    date: '1960-11-18'
+    thread: congress
+    also: [democratic-party, rules]
+    c: Senator Joseph S. Clark writes every Senator, urging "bipartisan support of the rules reform" with his proposals, and disapproval of committee chairmen and new key appointees who failed to support the national ticket or opposed its platform in the committee's field.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1952. Names: Clark.'
+    tags: [name:clark-joseph-s, state:pa]
   - id: cal.1960-11-19.economy
     when: Nov. 19–22
     date: '1960-11-19'
@@ -21594,7 +21646,7 @@ entries:
     thread: electoral-college
     also: [desegregation-schools]
     c: Gov. Ross Barnett of Mississippi says he has telegraphed Gov. Davis of Louisiana accepting an invitation to a meeting of Southern governors.
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Barnett, Davis.'
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Check: CQ, Dec. 9, 1960, 1951, dates Barnett''s acceptance Nov. 22. Names: Barnett, Davis.'
     tags: [name:barnett-ross-r, name:davis-jimmie-h, state:ms, state:la]
   - id: cal.1960-11-21.elections-1960-2
     when: Nov. 21
@@ -22351,9 +22403,14 @@ entries:
     also: [desegregation-schools]
     follows:
       - cal.1960-11-21.electoral-college
-    c: An aide to Gov. Jimmie Davis of Louisiana denies Davis called a Nov. 30 conference of Southern governors on the federal desegregation orders and on Southern electors joining to deny either candidate a majority and send the election to the House.
-    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. Names: Davis.'
-    tags: [name:davis-jimmie-h, state:la]
+    c: An aide to Gov. Jimmie Davis of Louisiana denies Davis called a Nov. 30 conference of Southern governors on the federal desegregation orders and on Southern electors joining to deny either candidate a majority and send the election to the House.{1} Davis himself denies at once that he ever issued such an invitation, and the conference dies; Barnett's eight Mississippi electors remain unpledged.{2}
+    n: '[[w.cq-weekly-report]], Nov. 25, 1960, 1922. [[w.cq-weekly-report]], Dec. 9, 1960, 1951. Names: Davis, Barnett.'
+    src:
+      c: 7ab57206
+      rows:
+        - 'w.cq-weekly-report Nov. 25, 1960, 1922: 1'
+        - 'w.cq-weekly-report Dec. 9, 1960, 1951: 2'
+    tags: [name:davis-jimmie-h, state:la, name:barnett-ross-r]
   - id: cal.1960-11-22.republican-party
     when: Nov. 22
     date: '1960-11-22'
@@ -24618,6 +24675,16 @@ entries:
     thread: economy
     c: The Labor Department reports consumer prices up 0.4 percent in October to a record 127.3 (1947–49=100), from 126.8 in September; 40 percent of the year's rise was food, and services rose slightly more than food.
     n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940.'
+  - id: cal.1960-11-25.states-and-cities
+    when: Nov. 25
+    date: '1960-11-25'
+    thread: states-and-cities
+    also: [congress]
+    follows:
+      - cal.1960-08-23.states-and-cities
+    c: Attorney General Rogers announces an information against Tobin alone, to test how far Congress may inquire into the Port Authority, a judge to decide if a trial is needed; Tobin, he holds, can produce the records.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1954. Names: Rogers, Tobin.'
+    tags: [name:rogers-william-p, name:austin-j-tobin, state:ny]
   - id: cal.1960-11-26.china-leadership
     when: Nov. 26
     date: '1960-11-26'
@@ -25995,6 +26062,16 @@ entries:
     thread: crime-and-hijacking
     c: 'The U.S. Court of Appeals reverses, unanimously, the Apalachin convictions of 19 men: no sufficient proof of an agreement to lie about the meeting, and on the day of it, in 1957, no reason to expect to testify under oath about it.'
     n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940; [[w.cq-weekly-report]], Dec. 2, 1960, iv. See [[cal.1960-01-13.crime-and-hijacking-2]].'
+  - id: cal.1960-11-28.states-and-cities
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: states-and-cities
+    also: [congress]
+    follows:
+      - cal.1960-11-25.states-and-cities
+    c: 'House Judiciary''s Antitrust Subcommittee resumes on the Port Authority. Celler: it failed on rail commuting, showed favoritism, kept tolls, was swayed by its contractors and competed unfairly; large deposits drew no interest, loans paid above prime (officials: banks'' service and advice justify it). Justice flouted Congress by prosecuting one man by information, not grand jury indictment as statute requires.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1954. CQ does not date Celler''s remarks on Justice; they stand with the hearings. Names: Celler.'
+    tags: [name:celler-emanuel, state:ny, state:nj]
   - id: cal.1960-11-29.cuba
     when: Nov. 29
     date: '1960-11-29'
@@ -26634,9 +26711,15 @@ entries:
     date: '1960-11-29'
     thread: republican-party
     also: [elections-1962]
-    c: Rockefeller says he will run for reelection in 1962, which he will not call a step to the 1964 nomination, though he will work to strengthen the party for 1964; Nixon "one of the vital forces", but between elections a party that has lost the Presidency has no head but its national chairman. He looks forward to building the party with Nixon.
-    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937; [[w.cq-weekly-report]], Dec. 2, 1960, iv. Names: Rockefeller, Nixon.'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m, state:ny, ok:fields-place]
+    c: Rockefeller says he will run for reelection in 1962, which he will not call a step to the 1964 nomination, though he will work to strengthen the party for 1964; Nixon "one of the vital forces", but between elections a party that has lost the Presidency has no head but its national chairman. He looks forward to building the party with Nixon.{1} CQ has Rockefeller regard Morton, the National Chairman, as party chief, and holds that, reelected in 1962, Rockefeller will be in the spotlight for the 1964 presidential nomination.{2}
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1937; [[w.cq-weekly-report]], Dec. 2, 1960, iv. [[w.cq-weekly-report]], Dec. 9, 1960, 1951. Names: Rockefeller, Nixon, Morton.'
+    src:
+      c: 79ba6f9a
+      rows:
+        - 'w.cq-weekly-report Dec. 2, 1960, 1937: 1'
+        - 'w.cq-weekly-report Dec. 2, 1960, iv: 1'
+        - 'w.cq-weekly-report Dec. 9, 1960, 1951: 2'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, state:ny, ok:fields-place, name:morton-thruston-b]
   - id: cal.1960-11-29.economy
     when: Nov. 29
     date: '1960-11-29'
@@ -26653,6 +26736,30 @@ entries:
     c: 'A federal grand jury indicts Dr. Robert Soblen, brother of the convicted spy Jack Soble, for espionage: conspiring with Soviet agents in the Second World War, and acts since, in a ring the indictment says Beria headed. Soblen is arrested in New York, bail $75,000.'
     n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1940. Names: Soblen.'
     tags: [name:robert-soblen, city:new-york]
+  - id: cal.1960-11-29.electoral-college
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: electoral-college
+    also: [desegregation-schools]
+    c: The Louisiana resolution telling the State's electors not to vote for Kennedy is withdrawn by its sponsor, after he confers with Governor Davis, and the House kills it unanimously; it came after Kennedy refused to comment on New Orleans school desegregation and declined to see Louisiana delegates.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1951. CQ: the drive to deny Kennedy Southern Democratic electors appears to have slowed; its digest says two moves appear to have collapsed ([[w.cq-weekly-report]], Dec. 9, 1960, iv). Names: Davis, Kennedy. Check: the day the House killed it; CQ gives Nov. 29 for the sponsor''s motion to withdraw.'
+    tags: [name:davis-jimmie-h, name:kennedy-john-f, state:la, ok:fields-place]
+  - id: cal.1960-11-29.elections-1960-count
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: elections-1960-count
+    also: [congress]
+    c: Investigators of the House Committee on Campaign Expenditures are ordered into charges of a miscount in Indiana's 5th District, where George A. Chambers (R) has been declared winner over J. Edward Roush by five votes; Roush's affidavit says 31 absentee ballots were counted in Jefferson Township, Grant County, where only 17 were cast.
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1951. Names: Chambers, Roush.'
+    tags: [name:george-a-chambers, name:roush-john-e, state:in]
+  - id: cal.1960-11-29.farm
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: farm
+    also: [congress]
+    c: 'Joint Economic Committee staff report on 1960s farm policy: economists'' papers on voluntary land retirement, improved production control, direct management of supplies and direct payments, finding farm prices and incomes would fall sharply without current supports and controls. Clerk John W. Lehman ranks none, expects demand to lag output and costs to rise, and says keeping incomes up needs idle capacity or higher payments. Chairman Douglas: a combination would raise farm income at little cost to food prices, now lowest on record against wages.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1955. The papers: John A. Schnittker (land retirement), Dale E. Hathaway (production control), Harlow W. Halvorson (market supplies), George E. Brandow (direct payments), with Walter W. Wilcox on farm income. Lehman also expects food demand to grow mostly with population, technology to outrun markets, industrial demand offset by substitutes and trouble finding nonfarm jobs. To check: Joint Economic Committee staff report, *Economic Policies for Agriculture in the 1960s* (1960). Names: Lehman, Douglas.'
+    tags: [name:john-w-lehman, name:douglas-paul-h]
   - id: cal.1960-11-30.desegregation-schools
     when: Nov. 30
     date: '1960-11-30'
@@ -29220,3 +29327,32 @@ entries:
     also: [medicare]
     c: The American Medical Association, at its clinical meeting in Washington, votes to set up a national voluntary health insurance program through commercial medical insurers such as Blue Shield, Blue Cross and the American Hospital Association.
     n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1939.'
+  - id: cal.1960-11-30.republican-party
+    when: Nov. 30
+    date: '1960-11-30'
+    thread: republican-party
+    follows:
+      - cal.1960-11-29.republican-party
+    c: 'Senator Goldwater disagrees: the President remains titular head of the party, at least until Nixon decides whether to run again.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1951. CQ: Goldwater is also held a possible candidate in 1964. CQ: three men have been named head of the party, none conceded the title; bids for the leadership have begun ([[w.cq-weekly-report]], Dec. 9, 1960, iv). The order: after [[cal.1960-11-29.republican-party]], [[w.cq-weekly-report]], Dec. 9, 1960, 1951 (Goldwater "disagreed with both men", Eisenhower and Rockefeller). Names: Goldwater, Nixon, Eisenhower, Rockefeller, Morton.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:eisenhower-dwight-d]
+  - id: cal.1960-11-30.republican-party-2
+    when: Nov. 30–Dec. 1
+    date: '1960-11-30'
+    place: washington
+    thread: republican-party
+    perhaps:
+      - cal.1960-12.republican-party-2
+    c: Eisenhower, at White House dinners, toasts Nixon as "the head of the Republican party for the next four years".
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1951. CQ: the toasts showed the split with Rockefeller. Names: Eisenhower, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
+  - id: cal.1960-11-30.states-and-cities
+    when: Nov. 30
+    date: '1960-11-30'
+    thread: states-and-cities
+    also: [congress]
+    follows:
+      - cal.1960-11-28.states-and-cities
+    c: 'Port Authority hearing: federal auditor Myron Rand says officials took $4,148 in entertainment and gifts from the Authority''s broker, J. S. Frelinghuysen Corp.; Tobin calls it a "filthy smear", officials deny half the gifts, and the broker''s counsel Mortimer Wolf says many items are bookkeeping errors.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1954. Names: Rand, Tobin, Wolf.'
+    tags: [name:myron-rand, name:austin-j-tobin, name:mortimer-wolf, state:ny]
