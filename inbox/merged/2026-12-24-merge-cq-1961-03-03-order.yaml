@@ -1,0 +1,12 @@
+patch: merge-cq-1961-03-03-order
+by: merger of cq-1961-03-03 (w.cq-weekly-report, Mar. 3, 1961, 368-71, the printed order of the news conference of Mar. 1), Dec. 24, 2026
+ops:
+- follows: {id: cal.1961-03-01.congress, add: [cal.1961-03-01.west-germany], basis: 'the printed order of the conference ([[w.cq-weekly-report]], Mar. 3, 1961, 368)'}
+- follows: {id: cal.1961-03-01.economy-gold, add: [cal.1961-03-01.congress], basis: 'the printed order of the conference ([[w.cq-weekly-report]], Mar. 3, 1961, 368)'}
+- follows: {id: cal.1961-03-01.cities-and-housing, add: [cal.1961-03-01.economy-gold], basis: 'the printed order of the conference ([[w.cq-weekly-report]], Mar. 3, 1961, 368)'}
+- follows: {id: cal.1961-03-01.economy, remove: [cal.1961-03-01.cities-and-housing], why: 'CQ, Mar. 3, 1961, 368, prints the question on defense strategy between them'}
+- follows: {id: cal.1961-03-01.economy, add: [cal.1961-03-01.defense], basis: 'the printed order of the conference ([[w.cq-weekly-report]], Mar. 3, 1961, 368)'}
+- follows: {id: cal.1961-03-01.foreign-aid-3, remove: [cal.1961-03-01.congo-5], why: 'CQ, Mar. 3, 1961, 368, prints the question on the Civil Rights Commission between them'}
+- follows: {id: cal.1961-03-01.foreign-aid-3, add: [cal.1961-03-01.civil-rights-the-executive], basis: 'the printed order of the conference ([[w.cq-weekly-report]], Mar. 3, 1961, 368)'}
+- follows: {id: cal.1961-03-01.transition-and-staff, remove: [cal.1961-03-01.oil], why: 'CQ, Mar. 3, 1961, 369, prints the question on Meriwether between them'}
+- follows: {id: cal.1961-03-01.transition-and-staff, add: [cal.1961-03-01.confirmations], basis: 'the printed order of the conference ([[w.cq-weekly-report]], Mar. 3, 1961, 369)'}

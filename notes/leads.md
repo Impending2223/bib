@@ -5754,3 +5754,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The Social Security trustees' 21st annual report, Jan. 18, 1961 (cal.1961-01-18.social-security): not read.
 - The Federal Register, not read: the textile committee, the order for the labor-management committee and the Executive orders of Feb. 10 and 17 (cal.1961-02-16.trade, cal.1961-02-16.jobs-and-wages, cal.1961-02-10.transition-and-staff, cal.1961-02-17.jobs-and-wages-airlines).
 - CQ's printing in the bill lists: HR 4220 out of number order (328), HR 4462 dated 2/16/60 (331), HR 4277 dated Feb. 12, a Sunday (336), HR 4435 and HR 4430 with days their numbers do not fit (337, 343), HR 4473 listed twice (340).
+
+## CQ Weekly Report, Mar. 3, 1961 (cq-1961-03-03, two Sonnet readers, merged Dec. 24, 2026)
+- Records named and not read: S. Rept. 55, H. Repts. 27, 28 and 29, the opinions in *Wilkinson* and *Braden* (Feb. 27, 1961), the Public Papers texts of the Feb. 28 and Mar. 1 messages and news conference.
+- H. Doc. 49 (the Interstate estimate of Jan. 12, cal.1961-01-12.transportation) and H. Doc. 54 (cal.1961-01-13.transportation: whether it puts 8 percent of the program's benefits with non-users, CQ, 366): not read.
+- CQ Almanac 1960, 680, for the dates in 1960 of the lobby registrations (cal.1960.lobbying-3): not read.
+- CQ counts 21 lobby registrations made public Feb. 17-27; its pages name 20 (353-354).
+- The box score marks House judgeship hearings completed; page 345 has them begun Mar. 1 (congress/boxscores/1961-03-03.yaml).
+- The number of the administration school bill against Morse's S. 1021 of Feb. 20 (cal.1961-02-27.school-aid): the Congressional Record, Feb. 20 and 28.
