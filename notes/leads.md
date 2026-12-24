@@ -4078,3 +4078,11 @@ Undated in the book, for another source:
 
 ## CQ Weekly Report, June 17, 1960 (Sonnet reader, merged Dec. 24, 2026)
 - cal.1960-06-17.congress-4: the box score's days for committee reports of May and June 1960 (CQ p. ii): the Congressional Record or the reports themselves.
+
+## CQ Weekly Report, June 24, 1960 (Sonnet reader, merged Dec. 24, 2026)
+
+- cal.1960-06-24.elections-1960-nomination-9: the pamphlet "A Leader to Lead the Nation", Johnson for President, Austin, 1960 (CQ p. 1092), not read.
+- cal.1960-06-28.soviet-union-u2: Senate Foreign Relations, "Events Relating to the Summit Conference", S. Rept. 1761 (CQ p. 1109), not read.
+- cal.1960-06-18.intelligence: the FBI's 63-page book on Soviet espionage released by the Senate Internal Security subcommittee, not read.
+- cal.1960-06-20.economy-debt-limit: Clark's amendment, 45-32 (CQ p. 1072) or 45-39 (vote chart, p. 1112): the *Congressional Record*'s roll call.
+- cal.1960-06-17.cities-and-housing: which committee reported S. 1342 on June 17 (CQ June 24, 1107, has Senate Banking): the Senate and House reports.

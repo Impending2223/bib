@@ -1,24 +1,28 @@
-# *Congressional Quarterly Weekly Report*, 1960-06-24: the reader's findings
+# *Congressional Quarterly Weekly Report*, 1960-06-24: the readers' findings, by reader
 
 ## Reader sonnet
+
+## *Congressional Quarterly Weekly Report*, 1960-06-24: the reader's findings
+
+### Reader sonnet
 
 Copy: Drive id 1QXAqUcYX6kzEDoeUvho-HtCu9ikBTsQo, 49 PDF pages; printed page = PDF page + 1068 (PDF 3 = 1071, PDF 47 = 1115); PDF 1 is the cover, PDF 2 = ii (boxscore), PDF 48 = iv (the week in summary), PDF 49 blank (read from the image).
 Pages read: all 49. Before handing in, the images of PDF 2-48 were opened again, a few at a time, beside the lines written from them.
 Cites held up (C29): none failed; lines already in the calendar that this issue also tells are cited or added to in the patch.
 
-### How the issue was told
+#### How the issue was told
 
 - The boxscore (ii) is the data file congress/boxscores/1960-06-24.yaml beneath cal.1960-06-24.congress-5.
 - The vote tables' tallies and the President's position are in the votes' entries; members' positions are not set out (C9).
 - No witnesses registered: no document the issue names was read.
 
-### Source's own slips
+#### Source's own slips
 
 - p. 1072 dates Senate Finance's report of H.R. 12381 "June 6"; the boxscore (ii) gives June 16.
 - p. 1072 gives the Clark entertainment amendment as 45-32; the vote chart on p. 1112 as 45-39.
 - p. 1087 corrects an earlier roll call (Bennett of Florida nay, Fascell yea): a check on cal.1960-02-25.conservation.
 
-## Passed over
+### Passed over
 
 The list was made page by page from the dated statements that fall before Jan. 1, 1960 and are not also told in an entry, with the covering matter.
 
@@ -41,9 +45,9 @@ The list was made page by page from the dated statements that fall before Jan. 1
 | iv | 1959 | the 1959 housing vetoes recalled | outside the span |
 | iv | June 1960 | the week in summary, repeating the issue's pages | C10 |
 
-## Leads
+### Leads
 
-### National
+#### National
 
 - "A Leader to Lead the Nation", Johnson for President pamphlet, Austin, 1960 (p. 1092).
 - Senate Foreign Relations, "Events Relating to the Summit Conference", S. Rept. 1761 (p. 1109).
