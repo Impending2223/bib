@@ -5843,3 +5843,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1963-11-04.berlin-and-vienna: East German stops of American truck convoys on Nov. 1 and 5, 1963 (FRUS 1964–68, XV, doc. 27 n.3) against the calendar's Nov. 4–5; *American Foreign Policy: Current Documents, 1963*, 548–555.
 - cal.1964-04-19.laos-4: the separate instruction on the word to Hanoi and Peking, not found (FRUS XXVIII, doc. 24 n.3).
 - cal.1964-04-17.indonesia: no record found of the meeting Forrestal proposed (FRUS XXVI, doc. 44 n.3).
+
+## FRUS of Apr. 20-22, 1964 (frus-1964-04-7, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-04-7-sonnet.md)
+
+#### National
+
+- The records cited by FRUS and not read are rows of the witness file; the chief: Harriman to the President on Congo aid, Apr. 20 (cal.1964-04-20.congo); Rostow's memoranda of Apr. 17 and 30 on a Chinese nuclear capability (cal.1964-04-17.china-bomb, cal.1964-04-30.china-bomb); Cooper to Cline, Apr. 17.
+- Who "Mr. Davis" of the German-initiative meeting (XV, doc. 28) and "Mr. Marshall" preparing a memorandum on Laos (XXVIII, doc. 32) are; who "RHD" is (XV, doc. 28 n.6).
+
+#### Foreign
+
+- Who "Salim" is, whose hostility to the Criddle proposals State names (XVIII, doc. 46): cal.1964-04-22.jordan.
+- The Soviet note on Laos that Dobrynin dates Mar. 31, probably that of Mar. 25 (XXVIII, doc. 34).
+- The days of the TASS statement on the German initiative and of Bonn's reply (XV, doc. 28 n.4; told in cal.1964-04-21.berlin-and-vienna-3): Current Digest of the Soviet Press, 1964, XVI, no. 10; Europa Archiv, 1964, II, 251-258.
