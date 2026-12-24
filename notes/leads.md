@@ -4730,3 +4730,20 @@ Undated in the book, for another source:
 ### Dates and facts to settle
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
+
+## *HSCA Final Report*, pp. 130-147 and 263-285 (hscab-sonnet and hscac-sonnet, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/hscab-sonnet.md, hscac-sonnet.md)
+
+### National
+
+- Taylor Branch and George Crile III, "The Kennedy Vendetta," *Harper's* (p. 132, note 26): its issue date is not in the pages read; no copy read. Concerns the 1961-62 anti-Castro entry.
+- *Miami Herald*, Dec. 30, 1962, on the Orange Bowl (note 22): no copy read. Concerns cal.1962-12-29.cuba.
+- "The Persecution of Clay Shaw," *Look*, Aug. 29, 1969: no copy read.
+- Mario Lazo, *Dagger in the Heart* (p. 131): the book's date of issue is not in the pages read; no copy read. Concerns cal.1961-04-21.cuba.
+
+### Sources not reached
+
+- The references' items marked "not held" or "closed archive" in the witness file (CRS studies, committee executive sessions and interviews, the *Los Angeles Times* and *Commercial Appeal* items, Billings and Greenya) were not reached; for `cal.1968-03-16.king`, `cal.1968-03-29.king-memphis-2`, `cal.1968-04-04.king`.
+
+### Unread pages
+
+- HSCA printed pp. 148-262 (the rest of section C4 on, hscab's span) and 286-374, with their notes (pp. 595 on for the latter). Later pages are with other runs.

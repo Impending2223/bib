@@ -11,7 +11,7 @@ if os.path.exists(N): shutil.rmtree(N)
 subprocess.run(['cp','-a',T,N],check=True)
 m=json.load(open(S+f'readers/{src}.json')); m['source']=new; m['trees']={'sonnet':N}; m['merged']=False
 json.dump(m,open(S+f'readers/{new}.json','w'))
-mine=lambda n: re.search(re.escape(src)+'(['+let+'])-sonnet',n)
+mine=lambda n: re.search(re.escape(src)+'(['+let+'])-(?:sonnet|edges)',n)
 edges={}
 for d in ('inbox','inbox/witnesses','notes/book-checks'):
     for f in glob.glob(N+f'/{d}/*{src}*'):
