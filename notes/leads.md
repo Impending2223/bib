@@ -4229,3 +4229,12 @@ Undated in the book, for another source:
 - XXXI, doc. 9: FitzGerald's account of Mar. 6 (CIA, DCI Files) may give more of the debate.
 - XVIII, doc. 25: the writing of Johnson's letter to Nasser (doc. 20); Mrs. Kennedy's letter not found.
 - XXVI, doc. 35: the fourth minister at Bangkok on Mar. 3 (Razak, Thanat, Lopez and Subandrio are named).
+
+## FRUS of Mar. 6-9, 1964 (frus-1964-03-3, Sonnet reader, merged Dec. 24, 2026)
+
+- Unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+- XXIV, 287 dates Khrushchev's circular on frontier disputes Dec. 21; the calendar has it at Dec. 31, 1963: the circular's own text would settle it (`cal.1964-03-06.ethiopia`).
+- XV, doc. 17 n.3 dates Bonn telegram 2513 Jan. 19, XV, doc. 5 gives Jan. 17: the telegram, Central Files, POL 32-4 GER (`cal.1964-01-19.west-germany`).
+- The Leyland bus contract and European sales to Cuba (XXXII, doc. 249), undated there: `cal.1964-03-06.cuba-5`.
+- The talk on Cuba and Vietnam in the Johnson-Russell call of Mar. 9, not printed (XXXI, doc. 396): Johnson Library, Tape F64.16, Side B, PNO 3 (`cal.1964-03-09.latin-america`).
+- Whether Komer's "UAR/Israeli Missile Problem" paper of Mar. 6 (XVIII, doc. 27 n.4) is the paper of that title at `cal.1964-02-15.israel`.

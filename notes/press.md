@@ -137,3 +137,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-03 | Romanian press | reports | first talks in Peking held in a "friendly atmosphere"; the sightseeing after | FRUS 1964-68, XVII, doc. 140 | frus-1964-03-2
 1964-03 | Madrid press | dispatches | on Spain's trade with Cuba, referred to by Alexis Johnson | FRUS 1964-68, XII, doc. 178 | frus-1964-03-2
 1964-03-19 | *The New York Times* | article (Tad Szulc) | Mann at a closed session of the ambassadors' conference; Humphrey's and Morse's reported reaction | FRUS 1964-68, XXXI, doc. 10 | frus-1964-03-2
+1964-03-10 | *The New York Times*, *The Washington Post* | reports | an agreement with Panama on relations and new-treaty talks is near | FRUS 1964-68, XXXI, doc. 397 | frus-1964-03-3
+1964-03 | Pakistani press | comment | constant attacks on the United States | FRUS 1964-68, XXV, doc. 23 | frus-1964-03-3
