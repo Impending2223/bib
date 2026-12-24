@@ -24,10 +24,12 @@ wt = lambda ws: sum(math.log(len(E) / df[w]) for w in ws if df[w])
 def near(i, o):                                          # the share of the shorter line's words, by rarity, that the other has
     a, b = (W((E.get(x) or E.get(A.get(x)) or {}).get('c')) for x in (i, o))
     return wt(a & b) / max(1, min(wt(a), wt(b)))
-least = float(os.environ.get('NEAR', 0))                 # NEAR=.15: only pairs at least so alike
+least, most = float(os.environ.get('NEAR', 0)), float(os.environ.get('BELOW', 9))    # NEAR=.15: only pairs at least so alike;
+top, cut = int(os.environ.get('TOP', 99)), int(os.environ.get('CUT', 420))              # BELOW=.33: only entries whose closest pair is less alike;
+F = {i: of for i, of in F.items() if max(near(i, o) for o in of) < most}               # TOP=2: the two closest; CUT: signs of each line
 F = {i: k for i, of in F.items() if (k := [o for o in of if near(i, o) >= least])}
 print(len(F), 'with a pair at least', least, 'alike')
 for i, of in F.items():
-    print(f"\n### {i[4:]}  {txt(i)}")
-    for o in of:
-        t = txt(o); print(f"  = {near(i, o):.2f} {o[4:]}  {t if len(t) < 420 else t[:420] + '…'}")
+    print(f"\n### {i[4:]}  {txt(i)[:max(cut, 300)]}")
+    for o in sorted(of, key=lambda o: -near(i, o))[:top]:
+        t = txt(o); print(f"  = {near(i, o):.2f} {o[4:]}  {t if len(t) < cut else t[:cut] + '…'}")

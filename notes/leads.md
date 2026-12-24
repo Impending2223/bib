@@ -5721,3 +5721,14 @@ Items the book gives no year for, with the entry concerned in brackets.
 - For the gloss at 236, find the issue and year of the Wicker article cited in note 8.32.
 - Books cited with no card in the series: Greenhaw, Watch Out for George Wallace; Chestnut and Cass, Black in Selma; Mikell, Selma; Carlson, George C. Wallace and the Politics of Powerlessness; Harwood and Johnson, Lyndon.
 - Archive items to seek: the Wallace Papers files on Marion (drawer 412) and on the march film (drawer 413); Humphrey's memorandum of Mar. 12, 1965; Strickland's memorandum of Mar. 8, 1965; Quayle Study 219.
+## *The Politics of Rage*, pp. 264-323 (carter2a-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/carter2a-sonnet.md)
+- A source that dates Wallace's September 1965 "No goddamn bill" meeting (p. 265) and Johnson's account of the Fergusons at a governors' briefing (pp. 272-73).
+- Gazetteer rows wanted: Florence (Ala.), Clayton, Jasper, Wadley, Forest (Miss.), Gulf Shores, Bell Gardens.
+- Records to reach first: the Alabama Department of Archives and History speech texts of Sept. 30, 1965, July 26 and Aug. 9, 1966; the Durr letters.
+## *The Politics of Rage*, pp. 324-370 (carter2b-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/carter2b-check-sonnet.md)
+- cal.1967-01.vietnam-5: "50,000 ground troops in 1964" (p. 325) is doubtful from memory; check the troop figures.
+- p. 328 calls Carmichael "of the Black Panthers"; check against the meeting's own record.
+- p. 344 dates Hofstadter's "Paranoid Style" 1957; 1964 from memory, unchecked.
+- Reagan's "welfare queens" talk (p. 349), dated by no source read; look in coverage of the 1976 campaign.
+- An unnamed Defense official on LeMay's "screws loose" (p. 357), dated by no source read; look at the sources of notes 116-117.
+- The remarks on H. L. Hunt's wealth and private life (p. 336) and Kubrick's LeMay model (p. 357), dated by no source read.
