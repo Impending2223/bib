@@ -4483,3 +4483,14 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1966-11-25.canada-4: "UK" in the memorandum where the United States seems meant; the day of Martin's talk with Kosygin (XII, doc. 338).
 - cal.1966-11-23.cambodia: which Goldschmidt (XXVII, doc. 81).
 - cal.1966-11-25.foreign-aid-6, -13: the British delegate printed "Abie"; whether "O'Colla" is George Colley (IX, doc. 131).
+
+## FRUS documents of Nov. 26-30, 1966 (frus-1966-11-6, Dec. 24, 2026)
+
+### Sources not reached
+
+- The records behind "To check:" on these entries are rows of the witness registry; chief among them the Republic of China's note of Nov. 26 (cal.1966-11-26.taiwan-4; FRUS XXX, doc. 218 n.4, not found) and the *Renmin ribao* "Observer" column of Nov. 25 (cal.1966-11-25.china-2).
+- cal.1966-11-28.transition-and-staff: Crockett's memorandum of Nov. 17 (RG 59, Central Files 1964-66, ORG 1; FRUS XXXIII, doc. 103 n.2).
+
+### Days, places and names to find
+
+- cal.1966-11-30.latin-america: "$200,000" as FRUS XXXI, doc. 42 prints it; a figure in millions is likely meant; check the library's copy.
