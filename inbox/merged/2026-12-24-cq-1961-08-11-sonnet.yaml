@@ -4182,11 +4182,18 @@ ops:
     text: 'Check: CQ''s vote chart (p. 1422) prints the House vote as 383 yeas, the story 380-0.'
 - edit:
     id: cal.1961-08-04.defense
-    base: 39ca0090
+    base: 78b705fe
     kind: correct
     set:
-      c: 'The Senate passes the Defense appropriation, 85 to 0: more than $46.848 billion, with the whole $3.454 billion the President asked the week before. It first rejects, 37-47, Mundt''s motion to suspend the rules for three more years of impacted-area school aid, and by standing votes Young''s (D, Ohio) motion to strike the $207,600,000 for civil defense and Lausche''s (D, Ohio) to cut it to $100 million.'
-      n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 68. [[w.cq-weekly-report]], Aug. 11, 1961, 1380, 1408 (the Senate''s sum, $46,848,292,000). The Senate sat from noon to 5:34 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D435](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=433). Check: the day; the note cites the Record of Aug. 3. Conference and passage: [[cal.1961-08-10.defense]]. Names: Mundt, Young, Lausche.'
+      c: 'The Senate passes the Defense appropriation, 85 to 0: more than $46.848 billion, with the whole $3.454 billion the President asked the week before.{1}'
+      n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 68; [[w.cq-weekly-report]], Aug. 4, 1961, 1335–1336; [[w.cq-weekly-report]], Aug. 11, 1961, 1380, 1408. The Senate''s sum is $46,848,292,000 in CQ''s table of appropriations (Aug. 11, 1961, 1408), $4,137,187,000 over the House''s $42,711,105,000; an earlier figure here read $48.848 billion. The Senate sat from noon to 5:34 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=1), [D435](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=433). Check: the day; the note cites the Record of Aug. 3. Conference and passage: [[cal.1961-08-10.defense]]. Names: Mundt, Young, Lausche.'
+    settles:
+    - 'Check: CQ (Aug. 4, 1961, 1335) has the Senate''s total'
+- add-words:
+    id: cal.1961-08-04.defense
+    after: end
+    words: It first rejects, 37–47, Mundt's motion to suspend the rules for three more years of impacted-area school aid, and by standing votes Young's (D, Ohio) motion to strike the $207,600,000 for civil defense and Lausche's (D, Ohio) to cut it to $100 million.
+    item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1380'
 - names:
     id: cal.1961-08-04.defense
     add: []
@@ -4388,11 +4395,11 @@ ops:
 - cite:
     id: cal.1961-07-13.atomic-power
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1381'
-    'on': 'House votes 176-140 on tellers for Van Zandt''s amendment striking the $95 million Hanford power facilities, which private power companies and the coal industry oppose and Kennedy added to Eisenhower''s budget, then passes H.R. 7576, $270,440,000, by voice: $131,440,000 for new AEC construction, $127 million more on prior authorizations (a two-mile linear accelerator at Stanford, $111 million; a test reactor, $16 million), $19,027,000 rescinded, $7 million for cooperative power reactors with $5 million more by waiver of use charges, the third demonstration round extended to June 30, 1962.'
+    'on': date
 - cite:
     id: cal.1961-07-18.atomic-power
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1381'
-    'on': Senate passes H.R. 7576 by voice, authorizing $370,440,000 with the $95 million Hanford facilities, after rejecting Hickenlooper's amendment to strike them, 36-54 (25 Republicans and 11 Southern Democrats for striking; six Republicans and 48 Democrats against), and adding by voice Randolph's $5 million for research on nuclear processes to improve and use coal; the bill goes to conference.
+    'on': date
 - cite:
     id: cal.1961-07-14.transportation
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1383'
@@ -4400,7 +4407,7 @@ ops:
 - cite:
     id: cal.1961-07-28.transition-and-staff
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1383'
-    'on': S. Res. 186 (Butler)
+    'on': date
 - add-words:
     id: cal.1961-07-28.transition-and-staff
     after: end
@@ -4409,11 +4416,11 @@ ops:
 - cite:
     id: cal.1961-07-27.transition-and-staff
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1384'
-    'on': S. 1815, a fourth Assistant Secretary of Labor for women
+    'on': date
 - cite:
     id: cal.1961-07-27.press-and-broadcasting-2
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1388'
-    'on': Senate passes by voice S. 2034, reorganizing the FCC
+    'on': date
 - add-words:
     id: cal.1961-07-27.press-and-broadcasting-2
     after: end
@@ -4422,11 +4429,11 @@ ops:
 - cite:
     id: cal.1961-07-25.trade
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1394'
-    'on': Senate Interior’s minerals subcommittee hears S. 1747
+    'on': date
 - cite:
     id: cal.1961-07-29.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1395'
-    'on': Maurine Neuberger attacks the fugitive felon bill
+    'on': date
 - add-words:
     id: cal.1961-07-29.crime-and-hijacking
     after: end
@@ -4683,7 +4690,7 @@ ops:
 - cite:
     id: cal.1961-07-18.transportation
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, ii'
-    'on': 'House Interstate and Foreign Commerce reports a clean bill, H.R. 8102 (H. Rept. 728), extending the Federal Airport Act, expired June 30: $375 million in matching grants for fiscal 1962-66 ($332.5 million to the states and D.C., $7.5 million to Puerto Rico and the Virgin Islands, $35 million for general aviation), close to Kennedy''s April 24 recommendations, but ending the FAA administrator''s contract authority; it raises the federal share of runway lighting to 75 percent.'
+    'on': date
 - cite:
     id: cal.1961-05-19.cities-and-housing
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, ii'
@@ -4703,7 +4710,7 @@ ops:
 - cite:
     id: cal.1961-07-20.foreign-aid-2
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1413'
-    'on': Kennedy signs P.L. 87-92 (S. 1720)
+    'on': date
 - add-words:
     id: cal.1961-07-20.foreign-aid-2
     after: end
@@ -4712,7 +4719,7 @@ ops:
 - cite:
     id: cal.1961-08-02.taiwan
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1413'
-    'on': After two days of talks with Chen Cheng, a communique
+    'on': date
 - cite:
     id: cal.1961-07-20.confirmations
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1413'
@@ -4728,35 +4735,35 @@ ops:
 - cite:
     id: cal.1961-07-20.labor
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1383'
-    'on': House kills Reorganization Plan No. 5 for the NLRB, adopting H. Res. 328 231-179; 12 Republicans, Bray, Cahill, Corbett, Fino, Fulton, Halpern, Merrow, Osmers, Schwengel, Seely-Brown, Siler and Van Zandt, vote for the plan, more than for any earlier 1961 plan.
+    'on': date
 - cite:
     id: cal.1961-07-20.transportation
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1383'
-    'on': House in effect accepts Reorganization Plan No. 7, rejecting 184-218 Gross's motion to discharge H. Res. 336, the resolution against it, from Government Operations.
+    'on': date
 - cite:
     id: cal.1961-07-28.crime-and-hijacking
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1395'
-    'on': travel and mail for rackets
+    'on': date
 - cite:
     id: cal.1961-06-07.congress
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1385'
-    'on': House passes the independent offices appropriation, H.R. 7445, $8,404,098,000
+    'on': date
 - cite:
     id: cal.1961-07-31.congress-4
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1385'
-    'on': Senate passes by voice H.R. 7445, $9,098,769,500
+    'on': date
 - cite:
     id: cal.1961-07-27.social-security
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1415'
-    'on': H.R. 8376 (Holland), sickness and unemployment benefits for railroad employee representatives; H.R. 8390 (Van Zandt), railroad retirement for men at 62.
+    'on': 'Bills introduced (as CQ lists them): H.R. 8376 (Holland), sickness and unemployment benefits for railroad employee representatives; H.R. 8390 (Van Zandt), railroad retirement for men at 62.'
 - cite:
     id: cal.1961-07-31.foreign-aid
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1415'
-    'on': Morgan introduces H.R. 8400
+    'on': date
 - cite:
     id: cal.1961-07-31.jobs-and-wages-2
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1417'
-    'on': Elmer Holland introduces H.R. 8399
+    'on': date
 - add-words:
     id: cal.1961-07-31.jobs-and-wages-2
     after: end
@@ -4771,7 +4778,7 @@ ops:
 - cite:
     id: cal.1961-07-31.school-aid
     item: '[[w.cq-weekly-report]], Aug. 11, 1961, 1415'
-    'on': Senate Labor reports a clean NDEA bill, S. 2345
+    'on': date
 - add-words:
     id: cal.1961-07-31.school-aid
     after: end

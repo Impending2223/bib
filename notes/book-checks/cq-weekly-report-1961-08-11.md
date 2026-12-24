@@ -2,12 +2,16 @@
 
 ## Reader sonnet
 
-## CQ Weekly Report, Aug. 11, 1961, Vol. 19, No. 32 (w.cq-weekly-report): reading of cq-1961-08-11 (Sonnet), Dec. 24, 2026
+## *Congressional Quarterly Weekly Report*, 1961-08-11: the readers' findings, by reader
+
+### Reader sonnet
+
+### CQ Weekly Report, Aug. 11, 1961, Vol. 19, No. 32 (w.cq-weekly-report): reading of cq-1961-08-11 (Sonnet), Dec. 24, 2026
 
 Copy: the OCR copy the assignment names, 49 PDF pages; printed page = PDF page + 1376 (PDF 3 is 1379, PDF 47 is 1423); PDF 1 is the cover, PDF 2 printed ii, PDF 48 iv, PDF 49 blank. Dates, names and figures checked on the page images.
 Pages read: all. Cites of this issue already in the tree: none seen.
 
-### How the issue was told
+#### How the issue was told
 
 - Patch inbox/2026-12-24-cq-1961-08-11-sonnet.yaml: new entries (bills and lobby registrations among them), cites and add-words on entries already in, and one edit that corrects cal.1961-08-04.defense ($48.848 billion to $46.848 billion, p. 1408).
 - Box score (p. ii): congress/boxscores/1961-08-11.yaml and its parent entry cal.1961-08-11.congress; each dated step is an entry of its day. The page prints the airport bill passed by the House July 1, before its report of July 18; recorded as printed, with a note, and no House-passed entry.
@@ -21,7 +25,7 @@ Pages read: all. Cites of this issue already in the tree: none seen.
 - Witnesses (C30): inbox/witnesses/2026-12-24-cq-1961-08-11-sonnet.yaml, ten letters the issue prints, quotes or names; none read.
 - New rows in sources/people.yaml: see the diff of that file (52 rows).
 
-### Passed over
+#### Passed over
 
 | Page | Date | Unit | Why |
 |---|---|---|---|
@@ -29,7 +33,7 @@ Pages read: all. Cites of this issue already in the tree: none seen.
 | iv | Aug. 11, 1961 | The Week in Congress summary | already entered from the stories it summarizes |
 | 1383-1418 | before 1961 | background recitals of earlier Congresses' and years' actions | outside the span, or already entered where a calendar entry is cited |
 
-## Leads
+### Leads
 
 - p. 1401 has the Cuban Refugee Emergency Center established in November 1960; cal.1960-12-07.cuba-3 has Dec. 7 from the Bulletin.
 - p. 1393 has McNamara give $97 million for shelter marking; cal.1961-08-01.defense has $93 million.

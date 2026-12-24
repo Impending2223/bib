@@ -4833,5 +4833,9 @@ Undated in the book, for another source:
 
 ## CQ Weekly Report, Aug. 4, 1961 (Sonnet reader, merged Dec. 24, 2026)
 - inbox/witnesses/2026-12-24-cq-1961-08-04-sonnet.yaml: the reports, letters and studies CQ quotes or tells (pp. 1333–1367), none opened; the committee reports first, for primary cites.
-- cal.1961-08-04.defense: the Senate's Defense total, $46,848,292,000 (CQ p. 1335) against $48.848 billion in the entry: the *Congressional Record*.
+- cal.1961-08-04.defense: the Senate's Defense total, $46,848,292,000 (CQ p. 1335; Aug. 11, p. 1408) against the $48.848 billion the entry read, now corrected from CQ: the *Congressional Record*.
 - CQ House roll call 43 as corrected (p. 1352), 292–63 (D 191–19, R 101–44): no entry found with that tally; the vote's entry, if the calendar has it under another.
+
+## CQ Weekly Report, Aug. 11, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-11-sonnet.yaml: the letters CQ prints, quotes or names, none opened.
+- cal.1961-07-14.electoral-college, cal.1961-07-18.electoral-college-2: R. Lea Harris's and A. K. Mitchell's letters (CQ p. 1406): Kefauver's subcommittee hearings, not read.
