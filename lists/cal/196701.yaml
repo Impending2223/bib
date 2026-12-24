@@ -14356,12 +14356,13 @@ entries:
     thread: assassination
     also: [cuba, press-and-broadcasting]
     c: 'Pearson goes to Johnson with Rosselli''s story, fed him by Rosselli''s lawyer, Edward Morgan: Castro, having caught a CIA team sent to kill him in 1963, struck back; Oswald a pawn.'
-    n: '[[w.thomas-robert-kennedy]], 335–36. Check: the day. See [[cal.1967-01.assassination]]. Names: Pearson, Johnson, Rosselli, Castro.'
+    n: '[[w.thomas-robert-kennedy]], 335–36; [[w.hsca-final-report]], 114–115. Check: the day. See [[cal.1967-01.assassination]]. Names: Pearson, Johnson, Rosselli, Castro.'
     src:
       c: 39d6f91f
       rows:
         - 'w.thomas-robert-kennedy 335–36: all'
         - 'via x.undated.jack-anderson-interview-thomas: all'
+        - 'w.hsca-final-report 114–115: all'
     tags: [name:pearson-drew, name:johnson-lyndon-b, name:rosselli-john, name:castro-fidel]
   - id: cal.1967-01.health
     when: Jan., early in the year
@@ -18877,8 +18878,14 @@ entries:
     when: '1967'
     date: '1967'
     thread: crime-and-hijacking-maheu
-    c: Rosselli, arrested for fraudulent gambling at the Friars Club in Beverly Hills, asks Harvey, who has left the Agency, to represent him; Harvey contacts the CIA and suggests that it stop the prosecution. Rosselli is later convicted under the interstate gambling laws.
-    n: '[[w.sen-church-alleged-assassination-plots]], 85 n.4 (Osborn, memorandum for the record, Dec. 11, 1967). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Osborn, memorandum for the record, Dec. 11, 1967 (cited by [[w.sen-church-alleged-assassination-plots]], 85 n.4). Names: Rosselli, Harvey. Check: the day.'
+    c: Rosselli, arrested for fraudulent gambling at the Friars Club in Beverly Hills, asks Harvey, who has left the Agency, to represent him; Harvey contacts the CIA and suggests that it stop the prosecution. Rosselli is later convicted under the interstate gambling laws.{1} CIA files show Roselli in direct contact with Harvey at least until 1967.{2}
+    n: '[[w.sen-church-alleged-assassination-plots]], 85 n.4 (Osborn, memorandum for the record, Dec. 11, 1967); [[w.hsca-final-report]], 114; [[w.hsca-final-report]], 116. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Osborn, memorandum for the record, Dec. 11, 1967 (cited by [[w.sen-church-alleged-assassination-plots]], 85 n.4). Names: Rosselli, Harvey. Check: the day.'
+    src:
+      c: 33c2eca3
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 85 n.4: ?'
+        - 'w.hsca-final-report 114: 1'
+        - 'w.hsca-final-report 116: 2'
     tags: [name:rosselli-john, name:harvey-william-k]
   - id: cal.1967.black-nationalism
     when: 1967, the late 1960s
@@ -19039,3 +19046,36 @@ entries:
     c: The old posters ordered destroyed once the mistake is found, corrected posters of Ray are printed and distributed.
     n: '[[w.hsca-final-report]], 428. Made public: [[w.hsca-final-report]] (1979). Names: Ray. Check: the day.'
     tags: [name:ray-james-earl]
+  - id: cal.1967.assassination
+    when: '1967'
+    date: '1967'
+    thread: assassination
+    also: [press-and-broadcasting]
+    c: Sylvia Meagher, in *Accessories After the Fact*, argues that the Mannlicher-Carcano's chain of possession is meaningless, other rifles bearing the serial number C2766; that the photograph of Oswald with the rifle is fake and the palmprint planted; that police first called it a 7.5 mm German Mauser; and disputes that Oswald shot at Walker.
+    n: '[[w.hsca-final-report]], 51, 54, 60. Names: Meagher, Oswald, Walker.'
+    tags: [name:sylvia-meagher, name:oswald-lee-harvey, name:walker-edwin-a]
+  - id: cal.1967.assassination-2
+    when: '1967'
+    date: '1967'
+    thread: assassination
+    also: [cuba]
+    c: The National Enquirer prints an article by a British freelancer, Comer Clark, which quotes Castro as having heard that Oswald, at the Cuban consulate in Mexico City in September 1963, vowed to kill the President.
+    n: '[[w.hsca-final-report]], 121–122. Made public: [[w.hsca-final-report]] (1979). Check: the day, not given. Castro told the committee in 1978 that there had never been an interview with Clark (122). To check: National Enquirer, 1967 (cited by [[w.hsca-final-report]], 121 n.152). Names: Clark, Castro, Oswald, Kennedy.'
+    gloss:
+      - 'Committee (1979): a reported threat should not have been taken seriously, given how Oswald behaved at the consulate ([[w.hsca-final-report]], 122).'
+    tags: [name:comer-clark, name:castro-fidel, name:oswald-lee-harvey, ok:fields-place]
+  - id: cal.1967.assassination-3
+    when: '1967'
+    date: '1967'
+    thread: assassination
+    c: Contreras tells the U.S. consul in Tampico of meeting Oswald. A CIA employee talks with the consul and Contreras; the case goes to the FBI, which makes no follow-up.
+    n: '[[w.hsca-final-report]], 124–125. Made public: [[w.hsca-final-report]] (1979). Check: the CIA confirmed Contreras had been a student in 1963 and a strong Castro supporter; the day, not given. Names: Contreras, Oswald.'
+    tags: [name:oscar-contreras, name:oswald-lee-harvey]
+  - id: cal.1967.assassination-4
+    when: '1967'
+    date: '1967'
+    thread: assassination
+    also: [crime-and-hijacking, cuba]
+    c: Chief Justice Warren passes to the FBI John Rosselli's claim to know of Cuban or underworld complicity; the FBI declines to investigate and does nothing until Johnson steps in.
+    n: '[[w.hsca-final-report]], 246. Made public: [[w.hsca-final-report]] (1979). To check: "The Evolution and Implications of CIA-Sponsored Assassination Conspiracies Against Fidel Castro", HSCA-JFK appendix, vol. X, 80–86 (cited by [[w.hsca-final-report]], 246 n.50). See [[cal.1963-11-22.assassination]]. Names: Warren, Rosselli, Johnson. Check: the year and the days; the report gives none here.'
+    tags: [name:warren-earl, name:rosselli-john, name:johnson-lyndon-b]

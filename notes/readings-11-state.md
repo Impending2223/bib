@@ -15,18 +15,20 @@ The pace (the owner, Dec. 23, evening, by the queue session): at most four reade
 
 ## Runs
 
-| Source | Printed pages | State, Dec. 23, 11 p.m. Pacific |
+| Source | Printed pages | State, Dec. 23, 11:30 p.m. Pacific |
 |---|---|---|
-| `w.hsca-final-report` | 130-196, 263-330, 375-406 | merged |
-| | 331-374 (hscah), 407-450 (hscai), 451-512 (hscaj) | merged |
-| | 1-64 (hsca2a), 65-129 (hsca2b), 197-262 (hscaf) | read; to be merged in that order, after the join with `main` |
+| `w.hsca-final-report` | 1-512, its whole body | merged |
 | S. Rep. 94-465 | 225-254, 281-349, and the units left out before | merged |
 | `w.churchill-cointelpro-papers` | to 90 | merged |
-| | 91-164, 165-327 | not begun; after the House report's King part is merged |
-| `w.carter-politics-of-rage-1995` | 7-132 (cartera) | merged |
-| | 133-194 (carterb) | read; to be merged after the join |
-| | 195-263 (carterc) | being read |
-| | 264 on | not begun |
+| | 91-164 (cointelb) | being read |
+| | 165-230 (the New Left) | not begun |
+| | 231-327 (AIM, conclusion) | not begun: mostly after the span; skim for what falls in it |
+| `w.carter-politics-of-rage-1995` | 7-194 | merged |
+| | 195-263 (carterc) | read; being merged |
+| | 264-323 (carter2a), 324-370 (carter2b) | being read |
+| | 371-468 | not begun: 1969-70 and the primaries of 1972 and 1976 only |
+
+`main` (40a2e127) was joined at f1206c70.
 
 The House report prints no references for notes 37-290 of its Section II.B (p. 655 goes from note 36 to Section II.C).
 

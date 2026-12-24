@@ -1506,6 +1506,17 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 327: 1, 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1963-04-06.assassination
+    when: Apr. 6
+    date: '1963-04-06'
+    time: 1963-04-07T03:00Z
+    place: dallas
+    thread: assassination
+    perhaps:
+      - cal.1963-04-08.assassination
+    c: About 9 p.m., by Robert Surrey, an aide to Walker, two men in a dark purple or brown 1963 Ford with no license plate get out at the rear of Walker's house and walk around it; Surrey follows the car.
+    n: '[[w.hsca-final-report]], 98. Made public: [[w.hsca-final-report]] (1979). Check: Surrey told police on Apr. 10. See [[cal.1963-04.right-and-the-military]]. Names: Surrey, Walker.'
+    tags: [name:robert-surrey, name:walker-edwin-a, ok:name-untagged]
   - id: cal.1963-04-07.goldwater
     when: Apr. 7
     date: '1963-04-07'
@@ -1958,6 +1969,14 @@ entries:
     c: De Gaulle receives Secretary of State Rusk at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 423. Names: de Gaulle, Rusk.'
     tags: [name:de-gaulle-charles, name:rusk-dean]
+  - id: cal.1963-04-08.assassination
+    when: Apr. 8
+    date: '1963-04-08'
+    place: dallas
+    thread: assassination
+    c: A witness later reports seeing two men driving suspiciously near Walker's house two nights before the shooting; another says more than one person left the scene after it. Neither is substantiated.
+    n: '[[w.hsca-final-report]], 61. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at the report''s note, prints it. Names: Walker. Check: the witnesses'' names.'
+    tags: [name:walker-edwin-a]
   - id: cal.1963-04-09.program
     when: Apr. 9
     date: '1963-04-09'
@@ -2443,6 +2462,21 @@ entries:
     c: Sparkman introduces S. 1309, the administration's bill adding to the Small Business Administration's revolving fund.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1984. Names: Sparkman.'
     tags: [name:sparkman-john]
+  - id: cal.1963-04.right-and-the-military
+    when: Apr. 10
+    date: '1963-04-10'
+    place: dallas
+    thread: right-and-the-military
+    also: [assassination]
+    c: Walker is the target of a shooting, at home in Dallas, and not harmed; the Warren Commission finds Oswald fired, as Marina Oswald's account has it.{1} The shot is Oswald's attempt on General Edwin Walker.{2} Walker reports to police about 9:10 p.m., Apr. 10, a bullet through a first-floor window of 4011 Turtle Creek Boulevard; detectives find it went through a wall onto papers, steel-jacketed, caliber unknown. A boy of 14 reports men speeding off in a Ford.{3}
+    n: '[[w.hsca-final-report]], 52, 60–62, 140; [[w.hsca-final-report]], 195; [[w.hsca-final-report]], 98. See [[cal.1963-04.assassination]]. Names: Walker, Oswald, Marina Oswald.'
+    src:
+      c: 6d912595
+      rows:
+        - 'w.hsca-final-report 140: 1'
+        - 'w.hsca-final-report 195: 2'
+        - 'w.hsca-final-report 98: 3'
+    tags: [name:walker-edwin-a, name:oswald-lee-harvey, name:oswald-marina]
   - id: cal.1963-04-11.steel
     when: Apr. 11
     date: '1963-04-11'
@@ -9289,22 +9323,14 @@ entries:
     date: 1963-04
     place: chicago
     thread: cuba
-    c: The Junta del Gobierno de Cuba en el Exilio (JGCE), a Chicago coalition of many of the more active anti-Castro groups run by Paulino Sierra Martinez, is founded to back the militant ones, Alpha 66 and the DRE (Student Directorate) among them, both reportedly in contact with Oswald; it finances the 30th of November group. Much of its money allegedly comes from people connected to organized crime.
-    n: '[[w.hsca-final-report]], 134. Names: Sierra Martinez, Oswald.'
-    tags: [name:paulino-sierra-martinez, name:oswald-lee-harvey]
-  - id: cal.1963-04.right-and-the-military
-    when: Apr.
-    date: 1963-04
-    thread: right-and-the-military
-    also: [assassination]
-    c: Walker is the target of a shooting.{1} The shot is Oswald's attempt on General Edwin Walker.{2}
-    n: '[[w.hsca-final-report]], 140; [[w.hsca-final-report]], 195. Names: Walker, Oswald. Check: the day, the place and which Walker.'
+    c: 'The Junta del Gobierno de Cuba en el Exilio (JGCE), a Chicago coalition of many of the more active anti-Castro groups run by Paulino Sierra Martinez, is founded to back the militant ones, Alpha 66 and the DRE (Student Directorate) among them, both reportedly in contact with Oswald; it finances the 30th of November group. Much of its money allegedly comes from people connected to organized crime.{1} Affiliates include Orlando Bosch Avila''s MIRR; Antonio Veciana Blanch leads Alpha 66. The money buys weapons and backs members'' raids on Cuba, at least partly from organized gambling in Las Vegas and Cleveland.{2}'
+    n: '[[w.hsca-final-report]], 134; [[w.hsca-final-report]], 236–37. Names: Sierra Martinez, Oswald, Bosch, Veciana.'
     src:
-      c: b337dcf5
+      c: 8e961570
       rows:
-        - 'w.hsca-final-report 140: 1'
-        - 'w.hsca-final-report 195: 2'
-    tags: [name:walker-edwin-a, name:oswald-lee-harvey]
+        - 'w.hsca-final-report 134: 1'
+        - 'w.hsca-final-report 236–37: 2'
+    tags: [name:paulino-sierra-martinez, name:oswald-lee-harvey, name:orlando-bosch-avila, name:antonio-veciana-blanch]
   - id: cal.1963-04.assassination
     when: Apr.
     date: 1963-04
@@ -9312,8 +9338,13 @@ entries:
     thread: assassination
     follows:
       - cal.1963-04.right-and-the-military
-    c: Oswald moves to New Orleans, his home town. For two weeks he looks for work, staying with his aunt Lillian Murret and her husband Charles; hired by the Reily Coffee Co. as a maintenance man, he sends for his wife Marina and their baby daughter in Dallas, and they take an apartment on Magazine Street.
-    n: '[[w.hsca-final-report]], 140. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 725–726, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Lillian Murret, Charles Murret, Marina Oswald.'
+    c: Oswald moves to New Orleans, his home town. For two weeks he looks for work, staying with his aunt Lillian Murret and her husband Charles; hired by the Reily Coffee Co. as a maintenance man, he sends for his wife Marina and their baby daughter in Dallas, and they take an apartment on Magazine Street.{1} Marina and the baby move to Ruth Paine's in Irving in late April and join Oswald in May.{2}
+    n: '[[w.hsca-final-report]], 140; [[w.hsca-final-report]], 52. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 725–726, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Lillian Murret, Charles Murret, Marina Oswald.'
+    src:
+      c: 09671368
+      rows:
+        - 'w.hsca-final-report 140: 1'
+        - 'w.hsca-final-report 52: 2'
     tags: [name:oswald-lee-harvey, name:oswald-marina, name:lillian-murret, name:charles-murret, state:la, city:new-orleans, ok:fields-place]
   - id: cal.1963-04.alabama-birmingham-6
     when: Apr.
@@ -9334,3 +9365,20 @@ entries:
     c: 'Wallace ignores Robert Kennedy''s request to meet. Kennedy tries intermediaries: Senators Sparkman and Hill admit no influence, Kennedy concluding that Wallace "had them over the barrel." Marshall tries Attorney General Richmond Flowers; Wallace: "I ain''t compromising with anybody. I''m gonna make ''em bring troops into this state." Wallace sees Kennedy as King''s yes-man. Kennedy calls Edward Reid of the League of Municipalities. Reid was a Wallace fund-raiser in 1962.'
     n: '[[w.carter-politics-of-rage-1995]], 118–19. Made public: Carter, *The Politics of Rage* (1995). To check: Robert Kennedy and Burke Marshall, oral history by Anthony Lewis, Dec. 1964, 528; [[w.brauer-john-f-kennedy-and]], 253 (cited by [[w.carter-politics-of-rage-1995]], 118 n.33). Names: Wallace, Robert Kennedy, Sparkman, Hill, Marshall, Flowers, Reid.'
     tags: [name:wallace-george-c, name:kennedy-robert-f, name:sparkman-john, name:hill-lister, name:marshall-burke, name:flowers-richmond-m, name:edward-reid, state:al, ok:fields-place]
+  - id: cal.1963-04.assassination-2
+    when: Apr., early
+    date: 1963-04
+    at: before 1963-04-10
+    thread: assassination
+    c: 'Oswald leaves Marina an undated handwritten note, not naming Walker, that shows him about to attempt an act in which he may be killed or taken into custody; later he tells her that he shot at Walker.'
+    n: '[[w.hsca-final-report]], 60–61. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at the report''s note, prints it. Names: Oswald, Marina Oswald, Walker.'
+    tags: [name:oswald-lee-harvey, name:oswald-marina, name:walker-edwin-a]
+  - id: cal.1963-04.civil-rights-bill-2
+    when: Apr., mid
+    date: 1963-04
+    at: after 1963-04-01
+    thread: civil-rights-bill
+    also: [civil-rights-the-executive, desegregation-public-places]
+    c: 'The administration''s consensus: a civil rights bill with a public accommodations section would never get out of committee in Congress.'
+    n: '[[w.carter-politics-of-rage-1995]], 153. Made public: Carter, *The Politics of Rage* (1995). Names: Kennedy.'
+    tags: [name:kennedy-john-f]

@@ -5694,3 +5694,26 @@ Items the book gives no year for, with the entry concerned in brackets.
 - Undated, so not units under C1: the Joseph Epps case, a Morehouse pre-med applicant turned away by way of his mother's psychiatric record (131, n.74, Clark, The Schoolhouse Door, 124-25); LeMaistre's private talks with businessmen before he spoke out (129); Anita Smith's later confrontation of Lurleen Wallace over the threatened divorce (483 n.144).
 - Books cited with no card in the series: Sikora, The Judge; Taylor, and Harper, Me 'n' George; Greenhaw, Watch Out for George Wallace; Sherrill, Gothic Politics in the Deep South; Garrow ed., Birmingham, Alabama, 1956-1963; Powledge, Free at Last; Grafton, Big Mules and Branchheads.
 - Archive items to seek: Burke Marshall Papers, Box 17 (memoranda of Nov. 30, 1962, Mar. 19 and May 21, 1963); Salinger's memorandum of May 18, 1963; the tape of Apr. 25, 1963; Muse's memorandum of July 13, 1961 and report of Feb. 6, 1964.
+## *HSCA Final Report*, pp. 1-64 (hsca2a-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hsca2a-sonnet.md)
+- p. 18 n. 4 carries a reference "(5)" that the Introduction's list (p. 595, four items) lacks; no edge made. No mark for intro reference (6) was found on pp. 24-36; no edge made.
+- p. 25 has Gromyko in Cuba in February 1961 (a Check on [[cal.1960-02-04.cuba]]); p. 32 puts the June 11 words in the June 19 message and the Birmingham bombing on Sept. 17; p. 38 has the motorcade leave Love Field at 11:50 p.m.; p. 53 and p. 59 differ on the time of the arrest.
+- The date and place of King's statement (p. 32, n. 7, [[x.1977.growth-of-american-republic-vol-2]], 762) and the writer to whom Kennedy quoted Hamlet (p. 27) are not given.
+
+### Sources not reached
+
+- The witness file's items are "not held" or "closed archive": the Warren and HSCA hearings and appendices, the JFK Documents, Lane, Meagher, Shaw and Harris, Scott and others.
+## *HSCA Final Report*, pp. 65-129 (hsca2b-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hsca2b-sonnet.md)
+### National
+- The day of the reliable source's report of Oswald's vow at the Cuban consulate (pp. 122-123).
+- McNamara's statement to the Warren Commission that there was no evidence of Soviet complicity (p. 99): the Warren Report, p. 255, gives the date.
+- Slawson's memorandum of 1964 on Nosenko (note 31): its day.
+## *HSCA Final Report*, pp. 197-262 (hscaf-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscaf-sonnet.md)
+### National
+
+- cal.1963-11.assassination-13: a Miami journalist's later report that Kennedy was flown from the airport to Miami Beach to avoid a motorcade; the report gives no date and the committee found no document (p. 230 n.1). Look: Dan Christensen's article (note 44 of section D1).
+- cal.1963.assassination (CIA thread): two CIA officers' thought of faked files for ZR/RIFLE, no date given (p. 204). Look: S. Rept. 94-465, the alleged assassination plots report.
+- cal.1962.assassination-3: de Mohrenschildt's part in a meeting of a Haitian bank officer with a CIA or Defense official, undated (p. 218 n.26). Look: HSCA appendix vol. XII.
+- cal.1963.assassination-23: the 1963 Protective Research files later summarized and computerized and the originals destroyed, no date (p. 230).
+## *The Politics of Rage*, pp. 133-194 (carterb-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/carterb-sonnet.md)
+- Books cited with no card in the series: Sikora, The Judge; Dorman, The George Wallace Myth. Witness edges use study rows for both.
+- Archive items the notes point to: the Hamilton Papers "Notes" of Jan. 28, 1964; the unsigned police surveillance report in the Birmingham Public Library; the Kennedy and Marshall interviews by Lewis, John F. Kennedy Library; Wallace Papers, drawer 399 (Ford letter).

@@ -12,3 +12,4 @@ Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `re
 - `madefix.py WITNESSES.yaml...`: a witness row's `made:` set to one of its two words; `bringin.py` runs it.
 - `pairs.py TRANSCRIPT...`: each entry a merger's run flagged as a possible duplicate, above the entries it was matched to; `NEAR=.15` keeps the pairs that share that much of their rarer words.
 - `idsame.py REF [REV]`: after a join, the calendar ids of REF that are gone, or whose line now tells something else.
+- `reword.py EDITS.yaml`: small changes of words in standing calendar entries, each `old` found once, the `src` hash made anew.
