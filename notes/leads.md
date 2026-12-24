@@ -5884,3 +5884,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1961-07-31.united-nations-2: a memorandum on U.S.-Chinese cooperation in Southeast Asia from Chen Cheng's visit is not printed in the volume; FRUS 1961-63, XXII, doc. 45 n.0 says to see the microfiche supplement.
 - cal.1961-07-28.taiwan: the text of Chiang's letter of July 28; the same supplement.
 - cal.1961-03-28.vietnam-3: FRUS 1961-63, I, doc. 109 n.2, for the substance of Rusk's memorandum of Mar. 28.
+
+## FRUS documents of Aug. 1-3, 1961 (`notes/frus-reading/1961-08-1.tsv`; frus-1961-08-1-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-1-sonnet.md)
+
+### Sources not reached or unread
+
+- Records behind FRUS 1961-63 notes, registered as witnesses, not read: the memoranda of the Rusk-Chen Cheng breakfast and 4 p.m. talk (Central Files 611.93/8-161, 303/8-161; `cal.1961-08-01.taiwan`, `-2`); CW-1777, the Taiping proposal (`cal.1961-08-25.taiwan`); the Special Group minutes of Aug. 3 and Parrott's memorandum of Aug. 4 (`cal.1961-08-03.cuba`, `cal.1961-08-04.cuba`); the Working Group report (Conference Files, CF 1945); Kohler's telegrams (762.00/7-2861 to 8-461); Chayes's oral history (Kennedy Library); Djakarta telegrams 127, 234, 239 (`cal.1961-08-03.west-new-guinea`, `cal.1961-08-08.west-new-guinea`).
+- FRUS 1961-63, X-XII, microfiche supp.: the July 17 CIA paper on Cuba.
+- FRUS 1961-63, XIV, 309-316, 333-334, 347-349, 352-389: the records behind the editorial notes V, docs. 111 and 112.
