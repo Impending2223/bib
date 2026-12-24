@@ -3992,3 +3992,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - Mar. 9, 4: 晓波, head of the environmental cancer section of the U.S. National Cancer Institute, may be Wilhelm C. Hueper (from memory, not checked); the *Newsweek* interview of early January would settle it (`cal.1960-01-12.health-3`).
 - Mar. 10, 4: 威廉·薛曼 of the American Committee on Africa may be William Scheinman (from memory, not checked) (`cal.1960-03-07.angola`).
+
+## *Cankao xiaoxi*, Mar. 11-12, 1960 (patch `2026-12-23-ckxx-1960-03-11-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources to read
+
+- India's third White Paper on the boundary, the primary record of Nehru's letter of Mar. 4; not held (`cal.1960-03-04.india-6`, `cal.1960-03-10.india-4`).
+- FRUS 1958-60 for the record and place of the chiefs of mission's conference of Mar. 14-17, which the page puts at Manila (`cal.1960-03-03.china-foreign`).
+
+### Matters to check
+
+- The UAR's "Foreign Minister Sabry": the page gives no given name; which Sabri led the Latin American mission is to be settled from a record (`cal.1960-03-07.egypt-4`).
+- Khrushchev's visit announced for Mar. 15-29: whether it was put off, from the public record of the visit (`cal.1960-03-10.france-4`).
+- Readings of the Japanese names (Iwanaga, Katayama, Yanase, Ikeda) want an authority (L5) (`cal.1960-03-08.china-bomb`, `cal.1960-01-06.japan-10`, `cal.1960-03-08.japan-2`).
