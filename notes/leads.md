@@ -5756,3 +5756,11 @@ Each awaits a source that gives its time; the book gives none.
 - Writings the notes cite with dates and no act told beside them (Hayden in *Dissent*, Calvert, the Rowntrees, 370 n.52; the dated items of the bibliography) wait for a Sonnet reader.
 - Details of notes 60, 63 and 64 and 370 n.52 (police testimony in the Oakland Seven trial, campus demonstrations, exposed contracts) wait for a Sonnet reader.
 - Chapters 7 and 8, pp. 231-327, and their notes: a full reading is still owed; waits for a Sonnet reader.
+## S. Rep. 94-755, Book III, the King case study, pp. 79-184 (churchka-sonnet and churchkb-sonnet, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/churchka-sonnet.md, churchkb-sonnet.md)
+- The FBI memoranda and airtels of the footnotes (files HQ 100-106670, 100-438794): none read.
+- The Church Committee's staff reports on COINTELPRO and on electronic surveillance (the Atlantic City coverage): not read.
+- Church Committee *Hearings*, vol. 6 (Adams, Katzenbach), and the unpublished testimony of Sullivan, Marshall, Evans, Guthman, Young, Moyers and Wachtel: not read.
+- Southern Regional Council, Special Report (Jan. 8, 1962) and "Albany" (Nov. 1962).
+- P. 139 n. 239: in another city, where hotel-room coverage of King was wanted, the FBI gave newsmen "lead" information; no city, year or act.
+- P. 144 (cal.1964-11-10.king-2): the foreign leader King might meet is unnamed; perhaps cal.1964-11.king-2 (the British).
+- P. 145: whether the information on King's book was ever used; the files do not show.

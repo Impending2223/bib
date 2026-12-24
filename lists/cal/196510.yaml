@@ -4077,15 +4077,16 @@ entries:
     date: '1965-10-19'
     thread: civil-rights-the-executive
     also: [king]
-    c: 'Hoover to Katzenbach, after the fact: "Because of the importance of the meeting, and the urgency of the situation, a microphone surveillance was effected October 14, 1965, on King in Room 345, Astor Hotel. ... This surveillance involved trespass."{1} Katzenbach lets it stand.{2}'
-    n: '[[w.branch-at-canaans-edge]], 368. To check: Hoover, memorandum for the Attorney General, "Re: Martin Luther King, Jr.," Oct. 19, 1965, FBI file 100-106670-1990; Sullivan to Belmont, Oct. 14, 1965, FBI file 100-106670-1981 (cited by [[w.branch-at-canaans-edge]], 368). Made public: Check. See [[cal.1965-09-14.civil-rights-the-executive]]. Names: Hoover, Katzenbach, Martin Luther King.'
+    c: 'Hoover to Katzenbach, after the fact: "Because of the importance of the meeting, and the urgency of the situation, a microphone surveillance was effected October 14, 1965, on King in Room 345, Astor Hotel. ... This surveillance involved trespass."{1} Katzenbach lets it stand.{2} Sullivan had approved it without Hoover''s prior knowledge, "on New York''s assurance that full security was available, and since time was of the essence."{3}'
+    n: '[[w.branch-at-canaans-edge]], 368; [[w.sen-church-final-report-book-iii]], 127. To check: Hoover, memorandum for the Attorney General, "Re: Martin Luther King, Jr.," Oct. 19, 1965, FBI file 100-106670-1990; Sullivan to Belmont, Oct. 14, 1965, FBI file 100-106670-1981 (cited by [[w.branch-at-canaans-edge]], 368). Made public: Check. See [[cal.1965-09-14.civil-rights-the-executive]]. Names: Hoover, Katzenbach, Martin Luther King, Sullivan.'
     src:
-      c: f71ba069
+      c: 8ed34f30
       rows:
         - 'w.branch-at-canaans-edge 368: 1, 2'
         - 'via w.branch-at-canaans-edge 368 n.because-of-the.a: 1'
         - 'via w.branch-at-canaans-edge 368 n.because-of-the.b: 1'
-    tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:king-martin-luther-jr]
+        - 'w.sen-church-final-report-book-iii 127: 3'
+    tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:king-martin-luther-jr, name:sullivan-william-c]
     time_range:
       - 1965-10-19T13:00Z
       - 1965-10-19T21:00Z
@@ -5832,7 +5833,7 @@ entries:
     place: new-york-city
     thread: king
     c: FBI microphones cover King at the New York Hilton.
-    n: '[[w.report-of-the-department]], 127–128. (All but the January 1966 coverage were unproductive.) Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 127–128); FBI file New York 100-136585, sub-files 11-12 (cited by [[w.report-of-the-department]], 127). Names: King.'
+    n: '[[w.report-of-the-department]], 127–128; [[w.sen-church-final-report-book-iii]], 120. (All but the January 1966 coverage were unproductive.) Made public: [[w.report-of-the-department]] (1977). Check: the Church Committee''s list (bk. III, 120) dates the Hilton microphone Oct. 28. To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 127–128); FBI file New York 100-136585, sub-files 11-12 (cited by [[w.report-of-the-department]], 127). Names: King.'
     tags: [name:king-martin-luther-jr]
   - id: cal.1965-10-25.bulgaria
     when: Oct. 25
@@ -6244,6 +6245,14 @@ entries:
       - 1965-10-27T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1965-10-27.king
+    when: Oct. 27
+    date: '1965-10-27'
+    thread: king
+    also: [intelligence, civil-rights-the-executive]
+    c: Katzenbach reviews the wiretap on SCLC's Atlanta office and approves it.
+    n: '[[w.sen-church-final-report-book-iii]], 119 (the report does not name the record). Made public: the Church Committee''s final report, bk. III, Apr. 1976. Names: Katzenbach.'
+    tags: [name:katzenbach-nicholas, a:place:atlanta, ok:fields-place]
   - id: cal.1965-10-28.middle-east
     when: Oct. 28
     date: '1965-10-28'

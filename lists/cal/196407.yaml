@@ -2870,14 +2870,15 @@ entries:
     place: washington
     thread: king
     also: [civil-rights-the-executive]
-    c: 'Baumgardner to Sullivan, at FBI headquarters: four new wiretaps on King''s office proposed, beside the three in place.{1} The FBI''s microphone in King''s hotel room that week.{2}'
-    n: '[[w.branch-pillar-of-fire]], 397. To check: Baumgardner to Sullivan, July 7, 1964, Folder 24, FHOC (cited by [[w.branch-pillar-of-fire]], 397); [[w.garrow-fbi-and-martin-luther]], 117 (cited by [[w.branch-pillar-of-fire]], 397); FBI microphone surveillance summary dated Oct. 28, 1976, FSC-107 (cited by [[w.branch-pillar-of-fire]], 397). Names: King.'
+    c: 'Baumgardner to Sullivan, at FBI headquarters: four new wiretaps on King''s office proposed, beside the three in place.{1} The FBI''s microphone in King''s hotel room that week.{2} The Los Angeles wiretap is meant to learn King''s plans for the Republican convention; the microphone is asked for to gather material to discredit him.{3}'
+    n: '[[w.branch-pillar-of-fire]], 397; [[w.sen-church-final-report-book-iii]], 122. To check: Baumgardner to Sullivan, July 7, 1964, Folder 24, FHOC (cited by [[w.branch-pillar-of-fire]], 397); [[w.garrow-fbi-and-martin-luther]], 117 (cited by [[w.branch-pillar-of-fire]], 397); FBI microphone surveillance summary dated Oct. 28, 1976, FSC-107 (cited by [[w.branch-pillar-of-fire]], 397). Names: King.'
     src:
-      c: 7e10fff7
+      c: 78e0c562
       rows:
         - 'w.branch-pillar-of-fire 397: 1, 2'
         - 'via w.branch-pillar-of-fire 397 n.adding-four-new-wiretaps: 1, 2'
         - 'via w.branch-pillar-of-fire 397 n.bugged-king-s-hotel.b: 2'
+        - 'w.sen-church-final-report-book-iii 122: 3'
     tags: [name:king-martin-luther-jr]
     time_range:
       - 1964-07-07T13:00Z
@@ -5117,11 +5118,20 @@ entries:
     when: July 13
     date: '1964-07-13'
     thread: intelligence
-    c: 'Hoover writes Walter Johnson, a letter the authors cite on the Bureau''s buildup in Mississippi.'
-    n: '[[w.churchill-cointelpro-papers]], 368 n.26. To check: Hoover to Walter Johnson, July 13, 1964 (cited by [[w.churchill-cointelpro-papers]], 368 n.26). Names: Hoover, Walter Johnson. Check: whether this is Hoover''s letter of the day to Walter Jenkins; [[w.churchill-cointelpro-papers]], 368 n.26, prints Walter Johnson.'
-    tags: [name:hoover-j-edgar, name:walter-johnson]
     perhaps:
       - cal.1964-07-13.mississippi
+    c: Hoover writes Walter Johnson, a letter the authors cite on the Bureau's buildup in Mississippi.
+    n: '[[w.churchill-cointelpro-papers]], 368 n.26. To check: Hoover to Walter Johnson, July 13, 1964 (cited by [[w.churchill-cointelpro-papers]], 368 n.26). Names: Hoover, Walter Johnson. Check: whether this is Hoover''s letter of the day to Walter Jenkins; [[w.churchill-cointelpro-papers]], 368 n.26, prints Walter Johnson.'
+    tags: [name:hoover-j-edgar, name:walter-johnson]
+  - id: cal.1964-07-13.king
+    when: July 13–31
+    date: '1964-07-13'
+    place: new-york-city
+    thread: king
+    also: [intelligence]
+    c: The FBI taps SCLC's New York office again, and ends it on July 31 because "the office moved"; no further taps go on it.
+    n: 'Director to SAC New York, memorandum, Aug. 7, 1964, as in [[w.sen-church-final-report-book-iii]], 119. Made public: the Church Committee''s final report, bk. III, Apr. 1976. See [[cal.1964-01-24.king]].'
+    tags: [a:place:new-york-city]
   - id: cal.1964-07-14.elections-1964
     when: July 14
     date: '1964-07-14'
@@ -5902,6 +5912,16 @@ entries:
     c: Filing closes in Nevada.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:nv, ok:fields-place]
+  - id: cal.1964-07-15.king
+    when: July 15
+    date: '1964-07-15'
+    place: washington
+    thread: king
+    also: [intelligence, civil-rights-the-executive]
+    c: 'Sullivan sends Hoover a memorandum on the July coverage in Los Angeles, advising against giving it to the White House or the Attorney General as "merely repetitious," the FBI to weigh every chance of like coverage so that King "might be discredited" and lose his great stature among Negroes. Hoover: "Send to Jenkins"; it goes July 17 with a letter, the third memorandum from microphone surveillance of King to reach the White House.'
+    n: 'Baumgardner to Sullivan, memorandum, July 15, 1964; J. Edgar Hoover to Walter Jenkins, July 17, 1964, as in [[w.sen-church-final-report-book-iii]], 122; [[w.sen-church-final-report-book-iii]], 140 (the third to the White House, referring to its Chapter IV, n.252). Made public: the Church Committee''s final report, bk. III, Apr. 1976. Names: Sullivan, Hoover, Jenkins, King. Check: that the third memorandum, of July with no day on p. 140, is this one.'
+    tags: [name:sullivan-william-c, name:hoover-j-edgar, name:jenkins-walter-w, name:king-martin-luther-jr, a:place:los-angeles, ok:fields-place]
+    aliases: [cal.1964-07.king-2]
   - id: cal.1964-07-16.elections-1964
     when: July 16
     date: '1964-07-16'

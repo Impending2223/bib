@@ -5214,19 +5214,24 @@ entries:
     place: nyc
     thread: king
     also: [civil-rights-the-executive]
-    c: 'Hoover, told of microphones hastily placed on King, on Sullivan''s memorandum: "Remove this surveillance at once."{2} FBI technicians plant sixteen anyway in the rooms of King''s party at the Americana Hotel, New York, for the weekend; the last microphones on King.{3} Much on his private life is obtained and transcribed, set out in a six-page memorandum.{4}'
+    c: 'Hoover, told of microphones hastily placed on King, on Sullivan''s memorandum: "Remove this surveillance at once."{2} FBI technicians plant sixteen anyway in the rooms of King''s party at the Americana Hotel, New York, for the weekend; the last microphones on King.{3} Much on his private life is obtained and transcribed, set out in a six-page memorandum.{4} Tolson writes beneath: "No one here approved this. I have told Sullivan again not to institute a mike surveillance without the Director''s approval"; Hoover: "Right."{5}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.branch-at-canaans-edge]], 421; [[w.report-of-the-department]], 128–129. Check: the report (128) gives the order to remove the microphone "at once" as Tolson''s, confirmed by Hoover. To check: Hoover''s handwritten instruction on Sullivan to DeLoach, Jan. 21, 1966, FK-2224 (cited by [[w.branch-at-canaans-edge]], 421); Hoover LHM for Katzenbach, Jan 21, 1966, Section 129, FHOC (cited by [[w.branch-at-canaans-edge]], 421); [[w.garrow-fbi-and-martin-luther]], 150 (cited by [[w.branch-at-canaans-edge]], 421); FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 128). See [[cal.1966-01-17.civil-rights-the-executive-2]]. Names: Hoover, Sullivan, King.'
+    n: '[[w.branch-at-canaans-edge]], 421; [[w.report-of-the-department]], 128–129; [[w.sen-church-final-report-book-iii]], 130. Check: the report (128) gives the order to remove the microphone "at once" as Tolson''s, confirmed by Hoover. Check: the Church Committee (bk. III, 130) has apparently no microphone placed in King''s rooms after that of Nov. 29, 1965. To check: Hoover''s handwritten instruction on Sullivan to DeLoach, Jan. 21, 1966, FK-2224 (cited by [[w.branch-at-canaans-edge]], 421); Hoover LHM for Katzenbach, Jan 21, 1966, Section 129, FHOC (cited by [[w.branch-at-canaans-edge]], 421); [[w.garrow-fbi-and-martin-luther]], 150 (cited by [[w.branch-at-canaans-edge]], 421); FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 128). See [[cal.1966-01-17.civil-rights-the-executive-2]]. Names: Hoover, Sullivan, King, Tolson.'
     src:
-      c: 20c9b29e
+      c: 060a190c
       rows:
         - 'w.branch-at-canaans-edge 421: 2, 3'
         - 'via x.1966-01-21.hoovers-handwritten-instruction-on-sullivan-to: 2, 3'
         - 'via x.1966-01-21.hoover-lhm-for-katzenbach-jan-21: 2, 3'
         - 'w.report-of-the-department 128–129: 2, 4'
-    tags: [name:hoover-j-edgar, name:sullivan-william-c, name:king-martin-luther-jr, city:nyc, state:ny, a:place:new-york-city]
+        - 'w.sen-church-final-report-book-iii 130: 5'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976) found the meaning of Tolson''s and Hoover''s reaction unclear: perhaps an answer to Katzenbach''s warning, or caution during Senator Long''s inquiry into eavesdropping ([[w.sen-church-final-report-book-iii]], 130 n.). It also said the end of the microphones may have owed to concern about exposure in that inquiry ([[w.sen-church-final-report-book-iii]], 112).'
+    tags: [name:hoover-j-edgar, name:sullivan-william-c, name:king-martin-luther-jr, city:nyc, state:ny, a:place:new-york-city, name:tolson-clyde-a]
   - id: cal.1966-01-21.press-and-broadcasting
     when: Jan. 21
     date: '1966-01-21'
@@ -5742,6 +5747,14 @@ entries:
     n: '[FRUS 1964–68, XXXI, doc. 536](https://history.state.gov/historicaldocuments/frus1964-68v31/d536). Made public: FRUS 1964–68, XXXI (2004). Names: Pérez Guerrero, Leoni, Johnson, Barrios.'
     tags: [name:perez-guerrero-manuel, name:leoni-otero-raul, name:johnson-lyndon-b, name:barrios-gonzalo]
     time_zone: America/New_York
+  - id: cal.1966-01-21.civil-rights-the-executive-2
+    when: Jan. 21
+    date: '1966-01-21'
+    thread: civil-rights-the-executive
+    also: [intelligence]
+    c: DeLoach meets Senator Long and, by his memorandum to Tolson, secures his promise to call no FBI witnesses before his subcommittee; "we have not yet eliminated certain dangers" from newspaper pressure on Long, he warns.
+    n: 'C. D. DeLoach to Clyde Tolson, memorandum, Jan. 21, 1966, as in [[w.sen-church-final-report-book-iii]], 130. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Names: DeLoach, Long, Tolson.'
+    tags: [name:deloach-cartha, name:long-edward-v, name:tolson-clyde-a]
   - id: cal.1966-01-22.vietnam-pause
     when: Jan. 22
     date: '1966-01-22'

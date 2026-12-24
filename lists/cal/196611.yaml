@@ -1080,9 +1080,15 @@ entries:
     place: washington
     thread: king
     also: [press-and-broadcasting]
-    c: Baumgardner to Sullivan, a further memorandum of the FBI's use of friendly press outlets against King.
-    n: '[[w.hsca-final-report]], 437, 678 n.57. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, F. J. Baumgardner to W. C. Sullivan, Nov. 3, 1966 (MLK exhibit F-444C) (cited by [[w.hsca-final-report]], 437 n.57). Names: Baumgardner, Sullivan, King. Check: the memorandum, not read; the place.'
-    tags: [name:f-j-baumgardner, name:sullivan-william-c, name:king-martin-luther-jr]
+    c: 'Baumgardner to Sullivan, a further memorandum of the FBI''s use of friendly press outlets against King.{1} It recommends that an official be named to alert friendly news media of the date, to "expose and disrupt" the meeting; Hoover: "O.K."{2}'
+    n: '[[w.hsca-final-report]], 437, 678 n.57; [[w.sen-church-final-report-book-iii]], 177; [[w.sen-church-final-report-book-iii]], 176–77. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, F. J. Baumgardner to W. C. Sullivan, Nov. 3, 1966 (MLK exhibit F-444C) (cited by [[w.hsca-final-report]], 437 n.57). Names: Baumgardner, Sullivan, King, Hoover. Check: the memorandum, not read; the place.'
+    src:
+      c: 62f1ac8f
+      rows:
+        - 'w.hsca-final-report 437, 678 n.57: 1'
+        - 'w.sen-church-final-report-book-iii 177: 1'
+        - 'w.sen-church-final-report-book-iii 176–77: 2'
+    tags: [name:f-j-baumgardner, name:sullivan-william-c, name:king-martin-luther-jr, name:hoover-j-edgar]
   - id: cal.1966-11-03.testing
     when: Nov. 3
     date: '1966-11-03'
@@ -3959,6 +3965,15 @@ entries:
     c: 'Lurleen Wallace draws a heavy Black vote: Black leaders, backing their Black Belt candidates, urge a straight ticket; a University of Alabama political scientist finds no choice between a "rich man''s segregationist" and a "poor man''s."'
     n: '[[w.carter-politics-of-rage-1995]], 292. To check: Strong, "Alabama," 453–58 (cited by [[w.carter-politics-of-rage-1995]], 292 n.101). See [[cal.1966-11-08.alabama-al]]. Names: Lurleen Wallace.'
     tags: [state:al, name:wallace-lurleen-b]
+  - id: cal.1966-11-08.king
+    when: Nov. 8
+    date: '1966-11-08'
+    place: washington
+    thread: king
+    also: [press-and-broadcasting, labor, intelligence]
+    c: Hearing that King is about to meet Hoffa, the Crime Records Division notifies a New York Daily News reporter and a national columnist; "news photographers and wire services" are also being alerted.
+    n: 'Robert Wick to Cartha DeLoach, Nov. 8, 1966, quoted, as in [[w.sen-church-final-report-book-iii]], 177. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: Wick, DeLoach, Hoffa, King. Check: the place.'
+    tags: [name:robert-wick, name:deloach-cartha, name:hoffa-james-r, name:king-martin-luther-jr]
   - id: cal.1966-11-09.republican-party
     when: Nov. 9
     date: '1966-11-09'
@@ -4060,15 +4075,16 @@ entries:
     date: '1966-11-09'
     thread: king
     also: [intelligence]
-    c: 'Wick to DeLoach, Nov. 9: "our counterintelligence aim to thwart King in receiving money from the Teamsters has been quite successful to date"; Hoover: "Excellent." Nov. 14, informants: Hoffa, embarrassed, calls King "a faker."'
-    n: '[[w.branch-at-canaans-edge]], 565. To check: LHM dated Nov. 14, 1966, FK-2775 (cited by [[w.branch-at-canaans-edge]], 565); DSS to Tolson, Nov. 14, 1966, FK-2780 (cited by [[w.branch-at-canaans-edge]], 565); Wick to DeLoach, Nov. 9, 1966, FK- (cited by [[w.branch-at-canaans-edge]], 565). See [[cal.1966-10-28.king]]. Names: DeLoach, Hoover, King, Hoffa.'
+    c: 'Wick to DeLoach, Nov. 9: "our counterintelligence aim to thwart King in receiving money from the Teamsters has been quite successful to date"; Hoover: "Excellent." Nov. 14, informants: Hoffa, embarrassed, calls King "a faker."{1} King and his aides decide it unwise to meet Hoffa for the publicity; the Bureau tells reporters King is coming to Washington, and they corner him at the airport.{2}'
+    n: '[[w.branch-at-canaans-edge]], 565; [[w.sen-church-final-report-book-iii]], 177. To check: LHM dated Nov. 14, 1966, FK-2775 (cited by [[w.branch-at-canaans-edge]], 565); DSS to Tolson, Nov. 14, 1966, FK-2780 (cited by [[w.branch-at-canaans-edge]], 565); Wick to DeLoach, Nov. 9, 1966, FK- (cited by [[w.branch-at-canaans-edge]], 565). See [[cal.1966-10-28.king]]. Names: DeLoach, Hoover, King, Hoffa.'
     src:
-      c: 46b528bc
+      c: 2261e955
       rows:
-        - 'w.branch-at-canaans-edge 565: all'
-        - 'via x.1966-11-14.lhm-dated-nov-14-1966-fk: all'
-        - 'via x.1966-11-14.dss-to-tolson-nov-14-1966: all'
-        - 'via x.1966-11-09.wick-to-deloach-nov-9-1966: all'
+        - 'w.branch-at-canaans-edge 565: 1'
+        - 'via x.1966-11-14.lhm-dated-nov-14-1966-fk: 1'
+        - 'via x.1966-11-14.dss-to-tolson-nov-14-1966: 1'
+        - 'via x.1966-11-09.wick-to-deloach-nov-9-1966: 1'
+        - 'w.sen-church-final-report-book-iii 177: 1, 2'
     tags: [name:deloach-cartha, name:hoover-j-edgar, name:king-martin-luther-jr, name:hoffa-james-r]
   - id: cal.1966-11-09.elections-1966-2
     when: Nov. 9
