@@ -15,7 +15,7 @@ ahmed-haggag, dieter-von-konig, ernest-sture, ewald-muhlen, gerhard-von-preusche
 ## Passed over
 
 - Outside the span (C3), before Jan. 1, 1960: the 1950-02-08 anthem, the restitution agreement of 1952-09-10, the munitions contract of 1956-08-29, the EEC treaty and development fund of 1957-03-25, the Soviet-Syrian agreement of 1957-10-28, the aid agreement with Turkey of 1958-11-27, the debt accord of 1959-05-11, Turkey's EEC application of 1959-07-31 and the Council's assent of 1959-09-11, the GDR flag law of 1959-10-01 and the flag guidelines of October and November 1959. Where a line needs one, it is told in that line.
-- Not an event (C10): the notes' marks of who saw, passed on or initialed a paper, the cross-references to other documents of the volume, and references to published texts.
+- Covering papers that add nothing of their own (C10): the notes' marks of who saw, initialed or passed on a paper (nos. 40, 42, 43, 52, 53, 58, 60); a direction with substance of its own is told. (The cross-references to other documents of the volume and the references to published texts are not units. Ground restated by the merger.)
 - The tops and tails of the pages that belong to nos. 39, 41, 44, 49, 51, 54, 59 and 61 are outside this assignment.
 
 ## Order within the day (C15)

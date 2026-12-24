@@ -4896,3 +4896,11 @@ Undated in the book, for another source:
 ### Dates and names to settle
 
 - cal.1962-01-10.west-germany: the towns and days of Lübke's visit to Liberia, Guinea and Senegal (no place set).
+
+## Akten zur Auswärtigen Politik 1962, the r22 set, nos. 40, 42, 43, 48, 52, 53, 58, 60 (aapd-1962-r22, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r22-sonnet.md)
+
+### Sources not reached
+
+- PA/AA, VS-Bd. 5079, 5108, 5167, 3522 and 5068, and B 12, B 20-200, B 66 and B 94: the records behind the notes, registered as witnesses, none held.
+- B 20-200, Bd. 608: the Turkish memorandum of Feb. 1, 1962, on association (cal.1962-02-01.turkey).
+- DDF 1962, I, 123-27: the French record of the EEC Council of Feb. 6, 1962, on the African association (cited at AAPD 284 n.3; cal.1962-02-05.european-community-5).
