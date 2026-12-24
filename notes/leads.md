@@ -4221,3 +4221,13 @@ Undated in the book, for another source:
 - *Pravda* for the public receptions and visits of Aug.-Dec. 1965: the ambassadors, the DRV (Aug. 27), the Greek and East German delegations.
 - cal.1965-12-29.korea: the North Korean ambassador the record writes "Kim Ben Dik".
 - What "Vodopad" after General Sokolov's name (Nov. 1) and the record's "13/IV" (Sept. 12) mean.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, vol. II, pp. 101-166 (brezh2c and brezh2d, Sonnet readers, merged Dec. 24, 2026)
+
+- cal.1966-06-21 and 22: the Soviet records of the talks with de Gaulle; cal.1966-04-23 to 30: of the talks with the Indian and Syrian delegations; cal.1966-06-20: with Ri's DPRK economic delegation. The log gives the hours, not the business.
+- The Politburo protocols for the sittings the log times; the irrigation conference of June 15; the meeting of June 23 on the Warsaw Pact conference.
+- The explosion at the Rumyantsevo mine, Donbass, reported Apr. 28, 1966.
+- The two notes on the diary's last cover (II, 166), Mar. 2 and 9, entered under 1966, the diary's year; the pages give none.
+- Calendar entries taken from vols. I and II are worth checking for hours at 300 dpi: raised minutes are misread (30 as 20, 45 as 15, 57 as 52).
+- The volume's index of names: full names for the log's bare surnames still untagged; whether Silin and M. A. Silin, Afanasenko and Ye. I. Afanasenko are one person each.
+- sources/people.yaml holds two rows for some men: e-i-afanasenko and ye-i-afanasenko; alekseevsky and e-ye-alekseyevsky; gomulka-wladyslaw and gomu-ka-w-adys-aw.

@@ -85,11 +85,15 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [comecon, czechoslovakia]
-    c: Moscow. Brezhnev receives the Czechoslovak delegation of the Central Committee and the government led by Lenárt, member of the Presidium and Premier, 9:22 to 12.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Lenárt.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:cs, name:lenart, a:place:moscow]
+    c: Moscow. Brezhnev receives the Czechoslovak delegation of the Central Committee and the government led by Lenárt, member of the Presidium and Premier, 9:20 to 12.{1} Kosygin, Polyansky, Andropov, V. V. Kuznetsov, S. I. Kolesnikov and Samoteikin take part.{2}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 1); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). The secretaries'' log gives 9:20 (II, 149). Names: Brezhnev, Lenárt, Kosygin, Polyansky, Andropov, V. V. Kuznetsov, Kolesnikov, Samoteikin.'
+    src:
+      c: 06c8472f
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 149: 2'
+    tags: [name:brezhnev-leonid, polity:ussr, polity:cs, name:lenart, a:place:moscow, name:kosygin-aleksei, name:polyansky-dmitri-s, name:andropov-yuriy-vladimirovich, name:kuznetsov-vasily-v, name:kolesnikov, name:ye-m-samoteikin]
     time_range:
-      - 1966-10-01T06:22Z
+      - 1966-10-01T06:20Z
       - 1966-10-01T09:00Z
     time_zone: Europe/Moscow
   - id: cal.1966-10-01.china-leadership
@@ -310,6 +314,22 @@ entries:
       - 1966-10-01T00:00Z
     time_band: early morning
     time_zone: Asia/Shanghai
+  - id: cal.1966-10-01.soviet-union-leadership-2
+    when: Oct. 1
+    date: '1966-10-01'
+    time: 1966-10-01T11:00Z
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kulakov, Abrasimov, Chernenko and Aleksandrov-Agentov; speaks by telephone with Podgorny, Savinkin, Lukich and N. G. Rodionov; leaves for Zavidovo at 2 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Kulakov, Abrasimov, Chernenko, Aleksandrov-Agentov, Podgorny, Savinkin, Lukich, N. G. Rodionov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kulakov, name:abrasimov-pyotr-a, name:chernenko-konstantin-u, name:aleksandrov-agentov-andrei-m, name:podgorny-nikolai-v, name:savinkin, name:lukich, name:n-g-rodionov, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-01.soviet-union-leadership-3
+    when: Oct. 1
+    date: '1966-10-01'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Uvachan, Panyushkin, Kokarev (Krasnoyarsk), Kochinyan, Lesechko, L. N. Yefremov (Stavropol), Churayev, Ustinov, Tikhonov, Demichev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Uvachan, Panyushkin, Kokarev, Kochinyan, Lesechko, L. N. Yefremov, Churayev, Ustinov, Tikhonov, Demichev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:v-n-uvachan, name:panyushkin, name:kokarev, name:a-ye-kochinyan, name:lesechko, name:l-n-yefremov, name:churaev, name:ustinov-dmitriy-f, name:tikhonov, name:demichev-pyotr-n, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-02.opinion
     when: Oct. 2
     date: '1966-10-02'
@@ -502,6 +522,13 @@ entries:
     c: Jean Charbonnel, Secretary of State for Foreign Affairs, is elected mayor of Brive (Corrèze).
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Oct. 3, 1966, to Jean Charbonnel (n.16). Names: Charbonnel.'
     tags: [name:jean-charbonnel]
+  - id: cal.1966-10-02.soviet-union-leadership
+    when: Oct. 2
+    date: '1966-10-02'
+    thread: soviet-union-leadership
+    c: Brezhnev telephones on arriving in Moscow; a packet from Chernenko and a Glavlit summary are sent to him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Chernenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-03.poverty
     when: Oct. 3
     date: '1966-10-03'
@@ -925,6 +952,31 @@ entries:
     c: Wilkins is released unconditionally from the federal correctional institution at Texarkana, Ark., having served the year and a day for violating his probation.
     n: '[[w.fbi-liuzzo-file]], part 14, PDF pp. 33–35 (Birmingham teletype to Director, Oct. 20, 1966, 2:00 p.m.). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. See [[cal.1965-12-20.alabama]]. Names: Wilkins.'
     tags: [name:wilkins-collie-leroy-jr, ok:fields-time, ok:fields-place]
+  - id: cal.1966-10-03.soviet-union-leadership
+    when: Oct. 3
+    date: '1966-10-03'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kunayev, Abrasimov and Chernenko and chairs the Politburo in the Kremlin, 11 a.m. to 1:30 p.m.; leaves at 6:20 for the hospital to be examined.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Kunayev, Abrasimov, Chernenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kunaev, name:abrasimov-pyotr-a, name:chernenko-konstantin-u, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-10-03T08:00Z
+      - 1966-10-03T10:30Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-03.soviet-union-leadership-2
+    when: Oct. 3
+    date: '1966-10-03'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Kosygin, Polyansky, Andropov, Ponomarev, Kuznetsov, Chernenko and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Kosygin, Polyansky, Andropov, Ponomarev, Kuznetsov, Chernenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:polyansky-dmitri-s, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:kuznetsov-vasily-v, name:chernenko-konstantin-u, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-03.soviet-union-leadership-3
+    when: Oct. 3
+    date: '1966-10-03'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Kochinyan, Muradyan, Garbuzov, Furtseva, Panyushkin, Ligachev, Savinkin, G. F. Sizov (Tomsk), L. N. Yefremov (Stavropol), Andropov, Abrasimov, Uvachan, V. N. Novikov, Churayev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Kochinyan, Muradyan, Garbuzov, Furtseva, Panyushkin, Ligachev, Savinkin, G. F. Sizov, L. N. Yefremov, Andropov, Abrasimov, Uvachan, V. N. Novikov, Churayev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-ye-kochinyan, name:b-a-muradyan, name:garbuzov, name:furtseva-yekaterina-a, name:panyushkin, name:ligachev, name:savinkin, name:g-f-sizov, name:l-n-yefremov, name:andropov-yuriy-vladimirovich, name:abrasimov-pyotr-a, name:v-n-uvachan, name:v-n-novikov, name:churaev, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-04.poverty
     when: Oct. 4
     date: '1966-10-04'
@@ -1060,6 +1112,13 @@ entries:
     c: 'De Gaulle to King Frederick IX, who wrote him of Princess Margrethe''s engagement to Henri de Monpezat: it will draw closer the old friendship of Denmark and France, and the honor done a young French gentleman will be deeply felt in France.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Oct. 4, 1966, to King Frederick IX of Denmark. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Frederick IX, Margrethe, Monpezat.'
     tags: [name:de-gaulle-charles, name:frederik-ix, name:princess-margrethe-of-denmark, name:henri-de-monpezat]
+  - id: cal.1966-10-04.soviet-union-leadership
+    when: Oct. 4
+    date: '1966-10-04'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is in hospital for tests; his callers: Garbuzov, Ligachev, Shchelokov, Shepeleva, V. E. Chernyshev (Vladivostok), Kochinyan, Shelest (Kiev), Abrasimov (Berlin), Bannikov (Karaganda), Ustinov. Shelepin, G. F. Sizov, Churayev and Uvachan come to his reception room.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 4). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Garbuzov, Ligachev, Shchelokov, Shepeleva, V. E. Chernyshev, Kochinyan, Shelest, Abrasimov, Bannikov, Ustinov, Shelepin, G. F. Sizov, Churayev, Uvachan.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:garbuzov, name:ligachev, name:shchelokov, name:l-v-shepeleva, name:v-e-chernyshev, name:a-ye-kochinyan, name:shelest-petro-y, name:abrasimov-pyotr-a, name:n-v-bannikov, name:ustinov-dmitriy-f, name:shelepin-aleksandr-n, name:g-f-sizov, name:churaev, name:v-n-uvachan, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-05.opinion
     when: Oct. 5
     date: '1966-10-05'
@@ -1375,6 +1434,13 @@ entries:
     c: A source in California tells the FBI's San Diego office that the District Attorney will take no further action in a matter the paper does not name, and thinks a prosecution would fail for lack of evidence.
     n: '[[w.fbi-liuzzo-file]], part 14, PDF p. 29 (San Diego airtel to Director, Oct. 6, 1966, file 44-312, referring to its airtel of Aug. 22; name struck out). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Check: the matter and whom it concerns.'
     tags: [ok:fields-time]
+  - id: cal.1966-10-05.soviet-union-leadership-2
+    when: Oct. 5
+    date: '1966-10-05'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is in hospital for examination; his callers: Podgorny, Suslov, Shelepin, Kochinyan, Kulakov, V. I. Antonov, Panyushkin, Nesterov, A. M. Borodin (Kustanai), Professor Lapuk.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (Oct. 5). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 149 (2016). Names: Brezhnev, Podgorny, Suslov, Shelepin, Kochinyan, Kulakov, V. I. Antonov, Panyushkin, Nesterov, A. M. Borodin, Lapuk. Check: The log prints Lapug; the volume''s note corrects it to B. B. Lapuk.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:shelepin-aleksandr-n, name:a-ye-kochinyan, name:kulakov, name:v-i-antonov, name:panyushkin, name:m-v-nesterov, name:borodin, name:b-b-lapuk, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-06.school-aid
     when: Oct. 6
     date: '1966-10-06'
@@ -1562,6 +1628,13 @@ entries:
     c: De Gaulle receives President Tsiranana of Madagascar at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, Oct. 6, 1966. Names: de Gaulle, Tsiranana.'
     tags: [name:de-gaulle-charles, name:tsiranana-philibert]
+  - id: cal.1966-10-06.soviet-union-leadership
+    when: Oct. 6
+    date: '1966-10-06'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is in hospital for tests; his callers: Bannikov (Karaganda), Kochinyan, Aristov (Warsaw), I. T. Novikov, Kokarev (Krasnoyarsk), Zhurin (Aktyubinsk), Demichev, Kulakov, Rashidov (Tashkent), Khitrov (Voronezh).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev, Bannikov, Kochinyan, Aristov, I. T. Novikov, Kokarev, Zhurin, Demichev, Kulakov, Rashidov, Khitrov. Check: The log gives Aristov''s initials as A. V.; the volume''s note corrects them to A. B.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:n-v-bannikov, name:a-ye-kochinyan, name:aristov-averky-b, name:i-t-novikov, name:kokarev, name:n-i-zhurin, name:demichev-pyotr-n, name:kulakov, name:rashidov, name:s-d-khitrov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-07.europe-and-the-alliance
     when: Oct. 7
     date: '1966-10-07'
@@ -1761,6 +1834,13 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Oct. 7, 1966: ?'
         - 'w.gaulle-discours-et-messages-5 Oct. 7, 1966, at the Caisse des dépôts: 2'
     tags: [name:de-gaulle-charles, name:francois-bloch-laine]
+  - id: cal.1966-10-07.soviet-union-leadership
+    when: Oct. 7
+    date: '1966-10-07'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is in hospital for tests; his callers: Suslov, Kulakov, Ustinov, Ponomarev, M. T. Yefremov, Kochinyan, Muradyan, Furtseva, Goryachev (Novosibirsk), Matskevich, Bannikov, Zhurin, Nesterov, A. F. Moskalenko, Dyagilev, Shchelokov, I. T. Novikov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev, Suslov, Kulakov, Ustinov, Ponomarev, M. T. Yefremov, Kochinyan, Muradyan, Furtseva, Goryachev, Matskevich, Bannikov, Zhurin, Nesterov, A. F. Moskalenko, Dyagilev, Shchelokov, I. T. Novikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kulakov, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:m-t-yefremov, name:a-ye-kochinyan, name:b-a-muradyan, name:furtseva-yekaterina-a, name:goryachev, name:matskevich-vladimir-v, name:n-v-bannikov, name:n-i-zhurin, name:m-v-nesterov, name:a-f-moskalenko, name:m-v-dyagilev, name:shchelokov, name:i-t-novikov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-08.china-leadership
     when: Oct. 8
     date: '1966-10-08'
@@ -1844,6 +1924,23 @@ entries:
     c: The Politburo decides on the visit of the Polish party-government delegation under Gomułka and Cyrankiewicz.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 175 n.62 (the editors). Made public: 2016. Names: Gomułka, Cyrankiewicz.'
     tags: [polity:ussr, name:gomu-ka-w-adys-aw, name:cyrankiewicz-jozef, vis:only:ussr]
+  - id: cal.1966-10-08.soviet-union-leadership-2
+    when: Oct. 8
+    date: '1966-10-08'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is in hospital for tests; his callers: Polyansky, Kirilenko (Sochi), Demichev, Ponomarev, Shelepin, Suslov, Ustinov, Kuznetsov, Kochinyan, Muradyan, Lukich, Bannikov, A. M. Borodin (Kustanai), Ligachev (Tomsk), Katushev (Gorky).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev, Polyansky, Kirilenko, Demichev, Ponomarev, Shelepin, Suslov, Ustinov, Kuznetsov, Kochinyan, Muradyan, Lukich, Bannikov, A. M. Borodin, Ligachev, Katushev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:polyansky-dmitri-s, name:kirilenko-andrei-p, name:demichev-pyotr-n, name:ponomarev-boris-n, name:shelepin-aleksandr-n, name:suslov-mikhail-a, name:ustinov-dmitriy-f, name:kuznetsov-vasily-v, name:a-ye-kochinyan, name:b-a-muradyan, name:lukich, name:n-v-bannikov, name:borodin, name:ligachev, name:katushev-konstantin-f, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-08.soviet-union-leadership-3
+    when: Oct. 8
+    date: '1966-10-08'
+    time: 1966-10-08T10:00Z
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: At 1 p.m. Brezhnev at the ceremonial meeting in the Kremlin Palace of Congresses for the All-Union Agricultural Workers' Day.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-09.opinion
     when: Oct. 9
     date: '1966-10-09'
@@ -2003,6 +2100,13 @@ entries:
     c: 'Ye Jianying 叶剑英, at the second group of the Central Work Conference 中央工作会议: the Chairman means the movement to run to January, four months more; readiness for war is pressing, war may come about 1968; the Chairman cannot sleep till the third front 三线 is built; the Cultural Revolution 文化大革命 the best mobilization for war, as the Japanese and Americans see; the young armed with Mao Zedong Thought 毛泽东思想.'
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 946. Made public: 2007. Names: Ye Jianying, Mao Zedong.'
     tags: [polity:prc, ok:fields-place, name:ye-jianying, vis:only:prc, name:mao-zedong]
+  - id: cal.1966-10-09.soviet-union-leadership
+    when: Oct. 9
+    date: '1966-10-09'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Kochinyan, Muradyan; he speaks by telephone with Ustinov, Kulakov, Andropov and Kapitonov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev, Kochinyan, Muradyan, Ustinov, Kulakov, Andropov, Kapitonov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-ye-kochinyan, name:b-a-muradyan, name:ustinov-dmitriy-f, name:kulakov, name:andropov-yuriy-vladimirovich, name:kapitonov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-10.vietnam
     when: Oct. 10–13
     date: '1966-10-10'
@@ -2221,6 +2325,23 @@ entries:
     c: 'Gomułka''s further requests: 90,000 tons of cotton, not 80,000; a copper mine with Soviet part and credit in plant equipment of some 30 million for ten years, 350 million rubles in all, half repaid in copper; a decision in principle on Fiat cooperation; an 8–10 ton truck built in cooperation, an idea he likes; Brezhnev speaks for broad common building.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 143–44 (№ 34), 175 nn.66–67 (the editors). Made public: 2016. The order: after [[cal.1966-10-10.poland]], the printed order of his notes ([[w.brezhnev-rabochie-i-dnevnikovye]], I, 142–44). Names: Gomułka, Brezhnev. Check: the sums, written "30 mn. dollar rubles" and "350 mn. rubles".'
     tags: [polity:ussr, name:gomu-ka-w-adys-aw, name:brezhnev-leonid, vis:only:ussr]
+  - id: cal.1966-10-10.soviet-union-leadership
+    when: Oct. 10
+    date: '1966-10-10'
+    time: 1966-10-10T14:30Z
+    thread: soviet-union-leadership
+    also: [poland]
+    c: Brezhnev receives in the morning Ponomarev, Kochinyan, Muradyan, Aleksandrov-Agentov, Tsukanov and Galanshin (Perm); speaks by telephone with Voronov and Kuznetsov; attends the dinner for the Polish delegation in the Kremlin Palace of Congresses at 5:30 p.m.; leaves at 9.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev, Ponomarev, Kochinyan, Muradyan, Aleksandrov-Agentov, Tsukanov, Galanshin, Voronov, Kuznetsov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ponomarev-boris-n, name:a-ye-kochinyan, name:b-a-muradyan, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:galanshin, name:voronov-gennady-i, name:kuznetsov-vasily-v, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-10.soviet-union-leadership-2
+    when: Oct. 10
+    date: '1966-10-10'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Bannikov, Garbuzov, Zhurin, Andropov, Dyagilev, Matskevich, Bodyul (Kishinev), K. S. Moskalenko (from Nikolayev), Bulganin, Savinkin.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (Oct. 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150 (2016). Names: Brezhnev, Bannikov, Garbuzov, Zhurin, Andropov, Dyagilev, Matskevich, Bodyul, K. S. Moskalenko, Bulganin, Savinkin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:n-v-bannikov, name:garbuzov, name:n-i-zhurin, name:andropov-yuriy-vladimirovich, name:m-v-dyagilev, name:matskevich-vladimir-v, name:bodyul, name:moskalenko, name:bulganin-nikolai-aleksandrovich, name:savinkin, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-11.welfare
     when: Oct. 11
     date: '1966-10-11'
@@ -2401,6 +2522,13 @@ entries:
     c: The Council of Ministers resolves on speeding the opening of the oil and gas fields of the Mangyshlak peninsula in 1966–70.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 290 n.293 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-10-11.soviet-union-leadership-2
+    when: Oct. 11
+    date: '1966-10-11'
+    thread: soviet-union-leadership
+    c: 'Brezhnev receives in the morning G. S. Pavlov, Filippov, Tsukanov and Aleksandrov-Agentov; speaks by telephone with Kosygin, Suslov, Polyansky, Shelepin, Kulakov, Kapitonov, Ponomarev, Andropov and others; his callers: Galanshin, Bannikov, Savinkin, Churayev; leaves at 7 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150–151 (Oct. 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150–151 (2016). Names: Brezhnev, G. S. Pavlov, Filippov, Tsukanov, Aleksandrov-Agentov, Kosygin, Suslov, Polyansky, Shelepin, Kulakov, Kapitonov, Ponomarev, Andropov, Galanshin, Bannikov, Savinkin, Churayev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:g-s-pavlov, name:a-n-filippov, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:kosygin-aleksei, name:suslov-mikhail-a, name:polyansky-dmitri-s, name:shelepin-aleksandr-n, name:kulakov, name:kapitonov, name:ponomarev-boris-n, name:andropov-yuriy-vladimirovich, name:galanshin, name:n-v-bannikov, name:savinkin, name:churaev, vis:only:ussr, ok:fields-place, ok:fields-time]
   - id: cal.1966-10-12.program
     when: Oct. 12–13
     date: '1966-10-12'
@@ -2483,6 +2611,20 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 292–293: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 292 n.10: all'
     tags: [polity:prc, vis:only:prc, name:zhang-pinghua, a:place:peking]
+  - id: cal.1966-10-12.soviet-union-leadership
+    when: Oct. 12
+    date: '1966-10-12'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Voronov, Andropov, Ustinov, Ponomarev, Kapitonov, Chernenko, Aleksandrov-Agentov, Tsukanov, Samoteikin, Galanshin (Perm) and Bannikov (Karaganda); leaves at 6:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, Voronov, Andropov, Ustinov, Ponomarev, Kapitonov, Chernenko, Aleksandrov-Agentov, Tsukanov, Samoteikin, Galanshin, Bannikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:voronov-gennady-i, name:andropov-yuriy-vladimirovich, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:kapitonov, name:chernenko-konstantin-u, name:aleksandrov-agentov-andrei-m, name:tsukanov, name:ye-m-samoteikin, name:galanshin, name:n-v-bannikov, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-12.soviet-union-leadership-2
+    when: Oct. 12
+    date: '1966-10-12'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Polyansky, Tikhonov, Kunayev (Alma-Ata), Baibakov, Savinkin, Yastrebov, Chernenko, Usubaliyev (Frunze), Krylov and Panyushkin; Kirilenko and Semichastny telephone him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, Polyansky, Tikhonov, Kunayev, Baibakov, Savinkin, Yastrebov, Chernenko, Usubaliyev, Krylov, Panyushkin, Kirilenko, Semichastny.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:polyansky-dmitri-s, name:tikhonov, name:kunaev, name:baibakov-nikolai-k, name:savinkin, name:yastrebov, name:chernenko-konstantin-u, name:t-u-usubaliyev, name:krylov, name:panyushkin, name:kirilenko-andrei-p, name:semichastny, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-13.vietnam-congress
     when: Oct. 13
     date: '1966-10-13'
@@ -2693,9 +2835,36 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [indonesia]
-    c: The Politburo decides on talks with an Indonesian government delegation under Adam Malik.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.105 (the editors). Made public: 2016. Names: Malik. Check: the place.'
+    c: The Politburo decides on talks with an Indonesian government delegation under Adam Malik.{1} The sitting runs from 3 to 6 p.m.{2}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.105 (the editors); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151. Made public: 2016. Names: Malik. Check: the place.'
+    src:
+      c: 3c581bf2
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 178 n.105: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 151: 2'
     tags: [polity:ussr, name:malik-adam, vis:only:ussr]
+    time_range:
+      - 1966-10-13T12:00Z
+      - 1966-10-13T15:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-13.soviet-union-leadership-2
+    when: Oct. 13
+    date: '1966-10-13'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Ustinov, Marshal Krylov, Kirilenko, Savinkin, Shchelokov, Chernenko, Tsukanov and Aleksandrov-Agentov; works on the Politburo's documents and chairs it in the Kremlin, 3 to 6 p.m.; leaves at 6:30.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, Ustinov, Krylov, Kirilenko, Savinkin, Shchelokov, Chernenko, Tsukanov, Aleksandrov-Agentov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:krylov, name:kirilenko-andrei-p, name:savinkin, name:shchelokov, name:chernenko-konstantin-u, name:tsukanov, name:aleksandrov-agentov-andrei-m, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-10-13T12:00Z
+      - 1966-10-13T15:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-13.soviet-union-leadership-3
+    when: Oct. 13
+    date: '1966-10-13'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Kosygin (Sverdlovsk, twice), Kirilenko, Suslov, Andropov, Matskevich and others. His callers: Kulakov, Demichev, Andropov, Ustinov, Tikhonov, Brekhov, Usubaliyev (Frunze), A. M. Borodin (Kustanai), Churayev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, Kosygin, Kirilenko, Suslov, Andropov, Matskevich, Kulakov, Demichev, Ustinov, Tikhonov, Brekhov, Usubaliyev, A. M. Borodin, Churayev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:kirilenko-andrei-p, name:suslov-mikhail-a, name:andropov-yuriy-vladimirovich, name:matskevich-vladimir-v, name:kulakov, name:demichev-pyotr-n, name:ustinov-dmitriy-f, name:tikhonov, name:brekhov, name:t-u-usubaliyev, name:borodin, name:churaev, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-14.cities-and-housing
     when: Oct. 14
     date: '1966-10-14'
@@ -2851,6 +3020,30 @@ entries:
         witness: w.pu-weihua-zalan-jiu-shijie
         reads: from Aug. 23 to Oct. 3, by the count of the Central Work Conference's reference paper
         at: '240'
+  - id: cal.1966-10-14.soviet-union-leadership
+    when: Oct. 14
+    date: '1966-10-14'
+    thread: soviet-union-leadership
+    c: Brezhnev receives in the morning Andropov, Ustinov, Golikov, Tsukanov and Aleksandrov-Agentov; speaks by telephone with Kosygin, Tikhonov, G. F. Sizov, Usubaliyev (Frunze) and Andropov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, Andropov, Ustinov, Golikov, Tsukanov, Aleksandrov-Agentov, Kosygin, Tikhonov, G. F. Sizov, Usubaliyev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:ustinov-dmitriy-f, name:golikov, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:kosygin-aleksei, name:tikhonov, name:g-f-sizov, name:t-u-usubaliyev, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-14.soviet-union-leadership-2
+    when: Oct. 14
+    date: '1966-10-14'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: A. M. Borodin (Kustanai), Churayev, L. N. Yefremov (Stavropol), Goryachev (Novosibirsk), Chernenko, Gromyko and Abrasimov (Berlin), Shelest (Kiev), Ustinov, Lesechko.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, A. M. Borodin, Churayev, L. N. Yefremov, Goryachev, Chernenko, Gromyko, Abrasimov, Shelest, Ustinov, Lesechko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:borodin, name:churaev, name:l-n-yefremov, name:goryachev, name:chernenko-konstantin-u, name:gromyko-andrei, name:abrasimov-pyotr-a, name:shelest-petro-y, name:ustinov-dmitriy-f, name:lesechko, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-14.soviet-union-leadership-3
+    when: Oct. 14
+    date: '1966-10-14'
+    time: 1966-10-14T15:30Z
+    thread: soviet-union-leadership
+    also: [poland]
+    c: Brezhnev at the reception at the Polish embassy, 6:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-15.transportation
     when: Oct. 15
     date: '1966-10-15'
@@ -3051,7 +3244,7 @@ entries:
     thread: soviet-union-leadership
     also: [vietnam, comecon, poland]
     c: 'Moscow. Brezhnev, Kosygin, Suslov, Andropov and others in talks with Gomułka and Cyrankiewicz (in Moscow Oct. 10–15). His notes of Gomułka, Oct. 15: the war "within Vietnam," as Hanoi says; the Vietnamese party "dictates the terms of internationalism" through the aid, regardless of the givers'' views; a joint appeal of all who give aid, and consultation on ending the war; China''s "cultural revolution" a struggle inside the party.{1} The revolution is a "screen"; events in China hard to analyze.{2}'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 161–62 (№ 37, Brezhnev''s notes made during Gomułka''s speech, Oct. 15), 175, 180 nn.62–64, 135–37 (the editors: the Polish delegation Oct. 10–15 by the Politburo''s decision of Oct. 8; the Soviet side named; the Polish memorandum handed at the Warsaw Pact leaders'' meeting). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150–151 (the secretaries'' record, Oct. 10–15: Moscow. Gomułka, Cyrankiewicz and the Polish party-government delegation. Brezhnev meets them at Vnukovo Oct. 10, 12 noon; negotiates Oct. 10, 2 to 5, Oct. 11, 10 to 2:20, and Oct. 14, 12:45 to 4:20; a reception Oct. 15); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 162. Made public: 2016. To check: the Polish record. Names: Gomułka, Cyrankiewicz, Brezhnev, Kosygin, Suslov, Andropov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 161–62 (№ 37, Brezhnev''s notes made during Gomułka''s speech, Oct. 15), 175, 180 nn.62–64, 135–37 (the editors: the Polish delegation Oct. 10–15 by the Politburo''s decision of Oct. 8; the Soviet side named; the Polish memorandum handed at the Warsaw Pact leaders'' meeting). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150–151 (the secretaries'' record, Oct. 10–15: Moscow. Gomułka, Cyrankiewicz and the Polish party-government delegation. Brezhnev meets them Oct. 10, 12 noon; negotiates Oct. 10, 2:30 to 5:30, Oct. 11, 10 to 2:30, and Oct. 14, 12:15 to 4:30; a reception Oct. 15); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 162. Made public: 2016. To check: the Polish record. Names: Gomułka, Cyrankiewicz, Brezhnev, Kosygin, Suslov, Andropov.'
     src:
       c: 0cedd814
       rows:
@@ -3160,6 +3353,37 @@ entries:
     thread: foreign-aid
     c: The foreign aid appropriation for fiscal 1967 approved, P.L. 89–691, amending the Foreign Assistance Act to drop the bar and allow up to 10 percent of development loan funds to go to the World Bank family.
     n: '[FRUS 1964–68, IX, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v09/d120) (n.5). To check: 80 Stat. 1018 (cited by FRUS 1964–68, IX, doc. 120 n.5). See [[cal.1966-04-18.foreign-aid]].'
+  - id: cal.1966-10-15.soviet-union-leadership-2
+    when: Oct. 15
+    date: '1966-10-15'
+    thread: soviet-union-leadership
+    c: 'Brezhnev receives in the morning Usubaliyev, Kapitonov, Sozykin, Klyuyev, Tsukanov and Aleksandrov-Agentov; speaks by telephone with Kunayev (Alma-Ata); his callers: Ustinov, Tikhonov, Lukich, Batitsky, Shcherbakov; leaves at 6 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev, Usubaliyev, Kapitonov, Sozykin, Klyuyev, Tsukanov, Aleksandrov-Agentov, Kunayev, Ustinov, Tikhonov, Lukich, Batitsky, Shcherbakov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:t-u-usubaliyev, name:kapitonov, name:a-g-sozykin, name:v-g-klyuyev, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:kunaev, name:ustinov-dmitriy-f, name:tikhonov, name:lukich, name:batitsky-pavel, name:shcherbakov, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-15.soviet-union-leadership-3
+    when: Oct. 15
+    date: '1966-10-15'
+    thread: soviet-union-leadership
+    also: [poland]
+    c: Brezhnev speaks at the rally of Polish–Soviet friendship in the Kremlin Palace of Congresses, 10 a.m. to 2 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_range:
+      - 1966-10-15T07:00Z
+      - 1966-10-15T11:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-15.soviet-union-leadership-4
+    when: Oct. 15
+    date: '1966-10-15'
+    thread: soviet-union-leadership
+    also: [poland]
+    c: Brezhnev at the reception in honor of the Polish party and government delegation, 2 to 4:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (Oct. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 151 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_range:
+      - 1966-10-15T11:00Z
+      - 1966-10-15T13:30Z
+    time_zone: Europe/Moscow
   - id: cal.1966-10-16.opinion
     when: Oct. 16
     date: '1966-10-16'
@@ -3278,6 +3502,25 @@ entries:
     c: Thai armed forces illegally enter Cambodia's Battambang 马德望 province and lay mines; Cambodian soldiers are killed and wounded.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 131 (the Foreign Ministry''s statement of Oct. 16, 1966; the "provocation" has no day of its own). See [[cal.1966-10-16.china]]; [[cal.1966-10-06.cambodia-2]]. Check: the day.'
     tags: [a:polity:kh]
+  - id: cal.1966-10-16.soviet-union-leadership
+    when: Oct. 16
+    date: '1966-10-16'
+    time: 1966-10-16T10:45Z
+    thread: soviet-union-leadership
+    c: Brezhnev receives in the morning Shchelokov and Furtseva; speaks by telephone with Podgorny, Shelest, Shcherbitsky, Ustinov and Andropov; Kapitonov, Tikhonov and Semichastny telephone him; leaves at 1:45 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Shchelokov, Furtseva, Podgorny, Shelest, Shcherbitsky, Ustinov, Andropov, Kapitonov, Tikhonov, Semichastny.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:shchelokov, name:furtseva-yekaterina-a, name:podgorny-nikolai-v, name:shelest-petro-y, name:v-v-shcherbitsky, name:ustinov-dmitriy-f, name:andropov-yuriy-vladimirovich, name:kapitonov, name:tikhonov, name:semichastny, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-16.soviet-union-leadership-2
+    when: Oct. 16
+    date: '1966-10-16'
+    time: 1966-10-16T15:35Z
+    thread: soviet-union-leadership
+    also: [hungary]
+    c: Brezhnev meets the Hungarian delegation led by Kádár at Kiev station, 6:35 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Kádár.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kadar-janos, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-17.vietnam
     when: Oct. 17–18
     date: '1966-10-17'
@@ -3464,6 +3707,23 @@ entries:
     c: Party-government delegations of Romania, to Oct. 21, and of Bulgaria, to Oct. 22, visit Moscow.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.100 (the editors).'
     tags: [polity:ussr]
+  - id: cal.1966-10-17.soviet-union-leadership-2
+    when: Oct. 17
+    date: '1966-10-17'
+    thread: soviet-union-leadership
+    c: Brezhnev twice in the morning receives Ustinov, Andropov, Tsukanov and Samoteikin; speaks by telephone with Kosygin, Podgorny, Ustinov, Andropov, Kulakov, Mzhavanadze, Chernenko, S. P. Pavlov, Grechko and Rashidov; L. V. Smirnov, Ovezov (Ashkhabad) and Goryachev (Novosibirsk) telephone him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Ustinov, Andropov, Tsukanov, Samoteikin, Kosygin, Podgorny, Kulakov, Mzhavanadze, Chernenko, S. P. Pavlov, Grechko, Rashidov, L. V. Smirnov, Ovezov, Goryachev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:andropov-yuriy-vladimirovich, name:tsukanov, name:ye-m-samoteikin, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kulakov, name:mzhavanadze, name:chernenko-konstantin-u, name:pavlov, name:grechko-andrei-a, name:rashidov, name:smirnov-leonid-vasilyevich, name:ovezov, name:goryachev, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-17.soviet-union-leadership-3
+    when: Oct. 17
+    date: '1966-10-17'
+    time: 1966-10-17T14:00Z
+    thread: soviet-union-leadership
+    also: [cuba, east-germany]
+    c: Brezhnev meets the leaders of Cuba, the GDR, Romania, Bulgaria, Czechoslovakia and Mongolia; at 5 p.m. he attends the lunch in their honor, given by the Central Committee and the government, at the reception house on the Lenin Hills.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-18.court
     when: Oct. 18–19
     date: '1966-10-18'
@@ -3589,6 +3849,21 @@ entries:
     c: Adam Malik leads an Indonesian government delegation to Moscow.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.105 (the editors). See [[cal.1966-10-13.soviet-union-leadership]]. Names: Malik.'
     tags: [polity:ussr, name:malik-adam]
+  - id: cal.1966-10-18.soviet-union-leadership
+    when: Oct. 18
+    date: '1966-10-18'
+    thread: soviet-union-leadership
+    also: [comecon]
+    c: Brezhnev visits the tank range at Kubinka with the socialist countries' leaders staying in Moscow.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 18). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+  - id: cal.1966-10-18.soviet-union-leadership-2
+    when: Oct. 18
+    date: '1966-10-18'
+    thread: soviet-union-leadership
+    c: In the evening Brezhnev telephones his reception room and asks that Gromyko, Shchelokov and Grigoryan call him at his flat; K. S. Moskalenko telephones from Odessa.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 18). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Gromyko, Shchelokov, Grigoryan, K. S. Moskalenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gromyko-andrei, name:shchelokov, name:g-t-grigoryan, name:moskalenko, vis:only:ussr, ok:fields-place, ok:fields-time]
   - id: cal.1966-10-19.opinion
     when: Oct. 19
     date: '1966-10-19'
@@ -3686,6 +3961,13 @@ entries:
     c: 'Bessemer. Wilkins, free on appeal bond, is arrested at a cafe on a disturbance complaint and strikes an officer. On Oct. 20 the Recorder''s Court finds him guilty of drunkenness, resisting arrest, and assault and battery: 30 days in the county jail and a $225 fine.'
     n: '[[w.fbi-liuzzo-file]], part 14, PDF p. 31 (Birmingham airtel to Director, Oct. 21, 1966); [[w.fbi-liuzzo-file]], part 14, PDF pp. 33–35 (Birmingham teletype, Oct. 20: by Police Chief George Barron, Wilkins was drunk with another man and said he did not recall the incident; held on $1,200 bond); [[w.fbi-liuzzo-file]], part 14, PDF p. 32 (General Investigative Division slip, Oct. 20: the three were released on $30,000 appeal bond each). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. The assistant U.S. Attorney at Birmingham means to ask the Civil Rights Division whether the appeal bond can be revoked. Check: the appeal bonds, $10,000 each in Dec. 1965. Names: Wilkins, Barron.'
     tags: [name:wilkins-collie-leroy-jr, name:george-barron, ok:fields-time]
+  - id: cal.1966-10-19.soviet-union-leadership
+    when: Oct. 19
+    date: '1966-10-19'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Baikonur with the socialist countries'' leaders; his callers: Goryachev (Novosibirsk), Chernenko, Danilov, Grushevoi.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 19). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Goryachev, Chernenko, Danilov, Grushevoi.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:goryachev, name:chernenko-konstantin-u, name:b-p-danilov, name:k-s-grushevoi, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-20.poverty
     when: Oct. 20
     date: '1966-10-20'
@@ -3965,6 +4247,15 @@ entries:
     c: De Gaulle receives Emperor Haile Selassie at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, Oct. 20, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages. Names: de Gaulle, Haile Selassie.'
     tags: [name:de-gaulle-charles, name:haile-selassie-i]
+  - id: cal.1966-10-20.soviet-union-leadership
+    when: Oct. 20
+    date: '1966-10-20'
+    time: 1966-10-20T16:00Z
+    thread: soviet-union-leadership
+    c: Brezhnev returns from Baikonur at 7 p.m. with the socialist leaders; in the evening he twice telephones his reception room and asks that Podgorny and Gromyko call him at his flat; Marshal Yeremenko telephones him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Podgorny, Gromyko, Yeremenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:gromyko-andrei, name:eremenko, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-21.elections-1966
     when: Oct. 21
     date: '1966-10-21'
@@ -4185,6 +4476,46 @@ entries:
     c: 'Moscow. More of Brezhnev''s sketches: soldiers head the Red Guards'' staffs; a Central Committee secretary''s statement that a new world will be built; an agreement may be near; the UN an arena of struggle; a European parties'' meeting, Austria perhaps not the place; approval of Gromyko''s line on Vietnam and nonproliferation; thanks for approval of the defense program shown them, and no slackening; the struggles of Korea, Cuba and the GDR. Washington''s offers are meant to make the world think it is up to Vietnam; against them stand the Vietnamese resistance, the aid, American isolation and troubles at home.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 162–65, 181 n.141. Made public: 2016. See [[cal.1966-10-21.soviet-union-leadership]]. Names: Brezhnev, Gromyko.'
     tags: [polity:ussr, polity:pl, polity:ddr, polity:cs, polity:ro, polity:cu, polity:bg, polity:hu, polity:mn, vis:only:ussr+bg+cu+cs+ddr+hu+mn+pl+ro, name:brezhnev-leonid, name:gromyko-andrei]
+  - id: cal.1966-10-21.soviet-union-leadership-3
+    when: Oct. 21
+    date: '1966-10-21'
+    thread: soviet-union-leadership
+    also: [comecon]
+    c: Brezhnev at the reception in honor of the socialist countries' leaders, 4 to 6 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_range:
+      - 1966-10-21T13:00Z
+      - 1966-10-21T15:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-21.soviet-union-leadership-4
+    when: Oct. 21
+    date: '1966-10-21'
+    thread: soviet-union-leadership
+    also: [romania, poland, czechoslovakia]
+    c: Brezhnev sees off the leaders of Romania, Poland and Czechoslovakia at Vnukovo-2, 6 to 8 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152–153 (Oct. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152–153 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_range:
+      - 1966-10-21T15:00Z
+      - 1966-10-21T17:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-21.soviet-union-leadership-5
+    when: Oct. 21
+    date: '1966-10-21'
+    time: 1966-10-21T17:30Z
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kapitonov and Tsukanov at 8:30 p.m.; speaks by telephone with Kosygin, Podgorny, Suslov, Polyansky, Andropov, Shelest, Shcherbitsky, Petrovsky, Grechko, Grushevoi, Gromyko, Kolodyazhny (Zavidovo) and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (Oct. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152 (2016). Names: Brezhnev, Kapitonov, Tsukanov, Kosygin, Podgorny, Suslov, Polyansky, Andropov, Shelest, Shcherbitsky, Petrovsky, Grechko, Grushevoi, Gromyko, Kolodyazhny.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kapitonov, name:tsukanov, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:polyansky-dmitri-s, name:andropov-yuriy-vladimirovich, name:shelest-petro-y, name:v-v-shcherbitsky, name:b-v-petrovsky, name:grechko-andrei-a, name:k-s-grushevoi, name:gromyko-andrei, name:kolodyazhny, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-21.soviet-union-leadership-6
+    when: Oct. 21
+    date: '1966-10-21'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Urayev, Grechko, Andropov, Savinkin, Petrovsky, Yuryev (Krasnoye Sormovo), Kapitonov, Yeremenko; he leaves at 10 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 152–153 (Oct. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 152–153 (2016). Names: Brezhnev, Urayev, Grechko, Andropov, Savinkin, Petrovsky, Yuryev, Kapitonov, Yeremenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:urayev, name:grechko-andrei-a, name:andropov-yuriy-vladimirovich, name:savinkin, name:b-v-petrovsky, name:yuryev, name:kapitonov, name:eremenko, vis:only:ussr, ok:fields-place, ok:fields-time]
   - id: cal.1966-10-22.congress
     when: Oct. 22
     date: '1966-10-22'
@@ -4391,6 +4722,42 @@ entries:
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 947. The words: 二十二日凌晨一时 (947). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 947 (2007; marking not seen). See [[cal.1966-10-21.china-leadership-7]].'
     tags: [polity:prc, a:place:peking]
     time_zone: Asia/Shanghai
+  - id: cal.1966-10-22.soviet-union-leadership
+    when: Oct. 22
+    date: '1966-10-22'
+    thread: soviet-union-leadership
+    also: [bulgaria, east-germany]
+    c: Brezhnev sees off the leaders of Bulgaria and the GDR at Vnukovo-2, 10:30 to 11 a.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_range:
+      - 1966-10-22T07:30Z
+      - 1966-10-22T08:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-22.soviet-union-leadership-2
+    when: Oct. 22
+    date: '1966-10-22'
+    time: 1966-10-22T09:40Z
+    thread: soviet-union-leadership
+    also: [hungary]
+    c: Brezhnev sees off the leaders of Hungary from Kiev station at 12:40.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-22.soviet-union-leadership-3
+    when: Oct. 22
+    date: '1966-10-22'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Andropov, Chernenko, Tsukanov and Samoteikin; leaves for Zavidovo at 2 p.m. and at 11 p.m. telephones his reception room.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Andropov, Chernenko, Tsukanov, Samoteikin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:tsukanov, name:ye-m-samoteikin, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-22.soviet-union-leadership-4
+    when: Oct. 22
+    date: '1966-10-22'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Kirilenko, Polyansky, Gromyko, Andropov, Grechko, Chekalov, Chernenko, Troshin and V. P. Shcherbakov (Zavidovo). His callers: Ponomarev, Tikhonov, Shchelokov, Ustinov; Mzhavanadze comes into the reception room.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Kirilenko, Polyansky, Gromyko, Andropov, Grechko, Chekalov, Chernenko, Troshin, V. P. Shcherbakov, Ponomarev, Tikhonov, Shchelokov, Ustinov, Mzhavanadze.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:polyansky-dmitri-s, name:gromyko-andrei, name:andropov-yuriy-vladimirovich, name:grechko-andrei-a, name:v-ya-chekalov, name:chernenko-konstantin-u, name:m-i-troshin, name:v-p-shcherbakov, name:ponomarev-boris-n, name:tikhonov, name:shchelokov, name:ustinov-dmitriy-f, name:mzhavanadze, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-23.robert-kennedy
     when: Oct. 23
     date: '1966-10-23'
@@ -4556,6 +4923,15 @@ entries:
     c: At New Delhi, Tito, Nasser and Indira Gandhi call for an unconditional halt to the American bombing in Vietnam.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, Oct. 23, 1966. Names: Tito, Nasser, Gandhi.'
     tags: [name:tito-josip-broz, name:nasser-gamal-abdel, name:gandhi-indira]
+  - id: cal.1966-10-23.soviet-union-leadership
+    when: Oct. 23
+    date: '1966-10-23'
+    time: 1966-10-23T13:30Z
+    thread: soviet-union-leadership
+    c: Brezhnev returns from Zavidovo at 4:30 p.m., twice telephones his reception room; documents are sent to his flat. He speaks by telephone with Ustinov, Kulakov, Tikhonov and others; K. S. Moskalenko and Churayev telephone him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Ustinov, Kulakov, Tikhonov, K. S. Moskalenko, Churayev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:kulakov, name:tikhonov, name:moskalenko, name:churaev, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-24.vietnam-asian-trip
     when: Oct. 24–25
     date: '1966-10-24'
@@ -4835,6 +5211,22 @@ entries:
     c: 'Ye Jianying 叶剑英, at the second group of the Central Work Conference 中央工作会议: the Chairman says much has been exposed; if the meeting goes on the tone will rise and men be branded a black gang, anti-Party and anti-socialist, bad for the Party, the country and the world; the Chairman high in principle and in flexibility.'
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 947. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, ok:fields-place, name:ye-jianying, vis:only:prc]
+  - id: cal.1966-10-24.soviet-union-leadership
+    when: Oct. 24
+    date: '1966-10-24'
+    time: 1966-10-24T14:30Z
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kunayev (Alma-Ata), Semichastny, Tsukanov, Grigoryan and Samoteikin; at 5:30 p.m. leaves for Vnukovo-2 to see off the leaders of Mongolia; telephones his reception room to have Andropov and Trapeznikov call him at his flat.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Kunayev, Semichastny, Tsukanov, Grigoryan, Samoteikin, Andropov, Trapeznikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kunaev, name:semichastny, name:tsukanov, name:g-t-grigoryan, name:ye-m-samoteikin, name:andropov-yuriy-vladimirovich, name:s-p-trapeznikov, vis:only:ussr, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-24.soviet-union-leadership-2
+    when: Oct. 24
+    date: '1966-10-24'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Kosygin, Suslov, Demichev, Gromyko, Grushevoi, Grigoryan, Chernenko, Solomentsev (Rostov), Ligachev (Tomsk), Makeyev (Astrakhan) and Andropov. His callers: Ponomarev, Yegorychev, N. G. Ignatov, Mzhavanadze, Churayev, K. S. Moskalenko.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Kosygin, Suslov, Demichev, Gromyko, Grushevoi, Grigoryan, Chernenko, Solomentsev, Ligachev, Makeyev, Andropov, Ponomarev, Yegorychev, N. G. Ignatov, Mzhavanadze, Churayev, K. S. Moskalenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:suslov-mikhail-a, name:demichev-pyotr-n, name:gromyko-andrei, name:k-s-grushevoi, name:g-t-grigoryan, name:chernenko-konstantin-u, name:solomentsev, name:ligachev, name:makeyev, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:egorychev, name:ignatov-nikolai-g, name:mzhavanadze, name:churaev, name:moskalenko, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-25.middle-east
     when: Oct. 25
     date: '1966-10-25'
@@ -5078,6 +5470,50 @@ entries:
     c: The Politburo takes up the timing of Kosygin's visit to India, planned for March or April 1967.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 282 n.178 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kosygin.'
     tags: [polity:ussr, name:kosygin-aleksei, vis:only:ussr]
+  - id: cal.1966-10-25.soviet-union-leadership-2
+    when: Oct. 25
+    date: '1966-10-25'
+    thread: soviet-union-leadership
+    also: [morocco]
+    c: Brezhnev at the lunch in honor of King Hassan II of Morocco in the Great Kremlin Palace, 1 to 3 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Hassan II.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:hassan-ii, ok:fields-place]
+    time_range:
+      - 1966-10-25T10:00Z
+      - 1966-10-25T12:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-25.soviet-union-leadership-3
+    when: Oct. 25
+    date: '1966-10-25'
+    time: 1966-10-25T13:00Z
+    thread: soviet-union-leadership
+    c: At 4 p.m. Brezhnev at the unveiling of the monument to Shota Rustaveli on Bolshaya Gruzinskaya Street.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-25.soviet-union-leadership-4
+    when: Oct. 25
+    date: '1966-10-25'
+    time: 1966-10-25T15:30Z
+    thread: soviet-union-leadership
+    c: At 6:30 p.m. Brezhnev at the jubilee evening at the Bolshoi Theater for the 800th anniversary of Rustaveli's birth.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-25.soviet-union-leadership-5
+    when: Oct. 25
+    date: '1966-10-25'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Ponomarev, Demichev, G. S. Pavlov, Churayev, Mzhavanadze, Kunayev, Suslov, Kirilenko, Shelepin, Tsukanov, Golikov and Chernenko; speaks by telephone with Kosygin, Demichev, Andropov, Yegorychev, Gromyko, Polyansky and Yasnov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Ponomarev, Demichev, G. S. Pavlov, Churayev, Mzhavanadze, Kunayev, Suslov, Kirilenko, Shelepin, Tsukanov, Golikov, Chernenko, Kosygin, Andropov, Yegorychev, Gromyko, Polyansky, Yasnov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ponomarev-boris-n, name:demichev-pyotr-n, name:g-s-pavlov, name:churaev, name:mzhavanadze, name:kunaev, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, name:tsukanov, name:golikov, name:chernenko-konstantin-u, name:kosygin-aleksei, name:andropov-yuriy-vladimirovich, name:egorychev, name:gromyko-andrei, name:polyansky-dmitri-s, name:yasnov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-25.soviet-union-leadership-6
+    when: Oct. 25
+    date: '1966-10-25'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Nesterov, V. I. Stepakov, Yeshtokin (Kemerovo), A. M. Borodin (Kustanai), Solomentsev (Rostov), Rashidov (Tashkent), Ryabikov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (Oct. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 153 (2016). Names: Brezhnev, Nesterov, V. I. Stepakov, Yeshtokin, A. M. Borodin, Solomentsev, Rashidov, Ryabikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:m-v-nesterov, name:v-i-stepakov, name:a-f-yeshtokin, name:borodin, name:solomentsev, name:rashidov, name:ryabikov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-26.europe-and-the-alliance
     when: Oct. 26
     date: '1966-10-26'
@@ -5233,6 +5669,32 @@ entries:
     c: Chen Yi 陈毅 at the airport to see Syed Sharifuddin Pirzada and his wife off from Peking 北京 to visit the provinces.
     n: '[[w.chen-yi-nianpu]], 1170. Made public: [[w.chen-yi-nianpu]], 1170 (1995; marking not seen). Names: Chen Yi, Pirzada.'
     tags: [polity:prc, polity:pk, name:chen-yi, name:pirzada-sharifuddin, a:place:peking]
+  - id: cal.1966-10-26.soviet-union-leadership
+    when: Oct. 26
+    date: '1966-10-26'
+    thread: soviet-union-leadership
+    also: [morocco]
+    c: Hassan II gives a lunch in honor of Brezhnev, Kosygin and Podgorny, 1:30 to 3:30 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Hassan II, Brezhnev, Kosygin, Podgorny.'
+    tags: [polity:ussr, name:hassan-ii, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, ok:fields-place]
+    time_range:
+      - 1966-10-26T10:30Z
+      - 1966-10-26T12:30Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-26.soviet-union-leadership-2
+    when: Oct. 26
+    date: '1966-10-26'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Polyansky, Andropov, Mzhavanadze, Tsukanov, Golikov, Trapeznikov, Chernenko, G. S. Pavlov, Nesterov, Samoteikin and Florentyev; leaves at 10 p.m.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Polyansky, Andropov, Mzhavanadze, Tsukanov, Golikov, Trapeznikov, Chernenko, G. S. Pavlov, Nesterov, Samoteikin, Florentyev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:polyansky-dmitri-s, name:andropov-yuriy-vladimirovich, name:mzhavanadze, name:tsukanov, name:golikov, name:s-p-trapeznikov, name:chernenko-konstantin-u, name:g-s-pavlov, name:m-v-nesterov, name:ye-m-samoteikin, name:l-ya-florentyev, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-26.soviet-union-leadership-3
+    when: Oct. 26
+    date: '1966-10-26'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Kosygin, Shelepin, Kulakov, Ustinov, Yeshtokin (Kemerovo), Kunayev, Semichastny, Suslov, Yegorychev and Shchelokov; his callers: Kirilenko, Tikhonov, Yepishev, Solomentsev (Rostov), Gimmelfarb, head of Glavtsentrostroi.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Kosygin, Shelepin, Kulakov, Ustinov, Yeshtokin, Kunayev, Semichastny, Suslov, Yegorychev, Shchelokov, Kirilenko, Tikhonov, Yepishev, Solomentsev, Gimmelfarb. Check: The log gives Gemilfarb; the volume''s note corrects it to Ya. M. Gimmelfarb.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:shelepin-aleksandr-n, name:kulakov, name:ustinov-dmitriy-f, name:a-f-yeshtokin, name:kunaev, name:semichastny, name:suslov-mikhail-a, name:egorychev, name:shchelokov, name:kirilenko-andrei-p, name:tikhonov, name:yepishev-a-a, name:solomentsev, name:ya-m-gimmelfarb, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-27.africa
     when: Oct. 27
     date: '1966-10-27'
@@ -5344,6 +5806,32 @@ entries:
       - cal.1966-09-21.africa
     c: The Council of Ministers adopts the bill to organize a referendum in French Somaliland.
     n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Djibouti, n.120. Check: the place. The order: after [[cal.1966-09-21.africa]], [[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 21, 1966, note for Jacques Foccart (the government''s decision, a bill to follow).'
+  - id: cal.1966-10-27.soviet-union-leadership
+    when: Oct. 27
+    date: '1966-10-27'
+    thread: soviet-union-leadership
+    also: [morocco]
+    c: Brezhnev receives King Hassan II of Morocco, 11 a.m. to 1 p.m., Gromyko and Palamarchuk present.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Hassan II, Gromyko, Palamarchuk.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:hassan-ii, name:gromyko-andrei, name:l-f-palamarchuk, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-10-27T08:00Z
+      - 1966-10-27T10:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-27.soviet-union-leadership-2
+    when: Oct. 27
+    date: '1966-10-27'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Suslov, Andropov, Kunayev, Tikhonov, Chernenko, G. S. Pavlov, Arbatov, Yastrebov, Tsukanov, Terekhin and Ustinov; prepares for the coming Politburo; Florentyev, Yepishev, Korniets, Shchelokov, Lesechko and Nuriyev telephone him.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Suslov, Andropov, Kunayev, Tikhonov, Chernenko, G. S. Pavlov, Arbatov, Yastrebov, Tsukanov, Terekhin, Ustinov, Florentyev, Yepishev, Korniets, Shchelokov, Lesechko, Nuriyev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:andropov-yuriy-vladimirovich, name:kunaev, name:tikhonov, name:chernenko-konstantin-u, name:g-s-pavlov, name:arbatov-georgi-a, name:yastrebov, name:tsukanov, name:n-a-terekhin, name:ustinov-dmitriy-f, name:l-ya-florentyev, name:yepishev-a-a, name:korniyets, name:shchelokov, name:lesechko, name:nuriyev, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-27.soviet-union-leadership-3
+    when: Oct. 27
+    date: '1966-10-27'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Podgorny, Kosygin, Ponomarev, Kulakov, A. M. Borodin (Kustanai), Askarov (Alma-Ata), Zhurin, Nuriyev, Demidenko (North Kazakhstan) and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Podgorny, Kosygin, Ponomarev, Kulakov, A. M. Borodin, Askarov, Zhurin, Nuriyev, Demidenko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:ponomarev-boris-n, name:kulakov, name:borodin, name:a-askarov, name:n-i-zhurin, name:nuriyev, name:v-p-demidenko, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-28.vietnam-asian-trip
     when: Oct. 28–30
     date: '1966-10-28'
@@ -5661,6 +6149,24 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on the elections: 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.soviet-union-leadership
+    when: Oct. 28
+    date: '1966-10-28'
+    thread: soviet-union-leadership
+    c: Brezhnev chairs the Politburo from 3 to 9 p.m.; receives Ustinov, Kulakov, G. S. Pavlov, Tikhonov, I. T. Novikov, Chernenko, Tsukanov, Florentyev, Ryabikov and Garbuzov; leaves at 10.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Ustinov, Kulakov, G. S. Pavlov, Tikhonov, I. T. Novikov, Chernenko, Tsukanov, Florentyev, Ryabikov, Garbuzov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:kulakov, name:g-s-pavlov, name:tikhonov, name:i-t-novikov, name:chernenko-konstantin-u, name:tsukanov, name:l-ya-florentyev, name:ryabikov, name:garbuzov, vis:only:ussr, ok:fields-place]
+    time_range:
+      - 1966-10-28T12:00Z
+      - 1966-10-28T18:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1966-10-28.soviet-union-leadership-2
+    when: Oct. 28
+    date: '1966-10-28'
+    thread: soviet-union-leadership
+    c: 'Brezhnev speaks by telephone with Ustinov, Kulakov, Tikhonov, I. T. Novikov, Chernenko, Shchelokov, V. N. Titov (Alma-Ata), Grechko and Garbuzov. His callers: Polyansky, Ponomarev, G. S. Zolotukhin (Krasnodar), Savinkin; Nuriyev and Ligachev come into the reception room.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Ustinov, Kulakov, Tikhonov, I. T. Novikov, Chernenko, Shchelokov, V. N. Titov, Grechko, Garbuzov, Polyansky, Ponomarev, G. S. Zolotukhin, Savinkin, Nuriyev, Ligachev.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:kulakov, name:tikhonov, name:i-t-novikov, name:chernenko-konstantin-u, name:shchelokov, name:v-n-titov, name:grechko-andrei-a, name:garbuzov, name:polyansky-dmitri-s, name:ponomarev-boris-n, name:g-s-zolotukhin, name:savinkin, name:nuriyev, name:ligachev, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-29.elections-1966
     when: Oct. 29
     date: '1966-10-29'
@@ -5725,6 +6231,36 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 112: all'
     tags: [polity:prc, a:place:tianjin, a:place:nanjing]
     time_zone: Asia/Shanghai
+  - id: cal.1966-10-29.soviet-union-leadership
+    when: Oct. 29
+    date: '1966-10-29'
+    thread: soviet-union-leadership
+    c: Brezhnev receives Kirilenko, Ustinov, Andropov, Grechko, M. V. Zakharov, Chernenko, Tsukanov, Golikov, G. S. Pavlov, Arbatov and Terekhin.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Kirilenko, Ustinov, Andropov, Grechko, M. V. Zakharov, Chernenko, Tsukanov, Golikov, G. S. Pavlov, Arbatov, Terekhin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:andropov-yuriy-vladimirovich, name:grechko-andrei-a, name:zakharov-matvei-vasileevich, name:chernenko-konstantin-u, name:tsukanov, name:golikov, name:g-s-pavlov, name:arbatov-georgi-a, name:n-a-terekhin, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-29.soviet-union-leadership-2
+    when: Oct. 29
+    date: '1966-10-29'
+    thread: soviet-union-leadership
+    c: Brezhnev speaks by telephone with Podgorny, Kosygin, Shelepin, Andropov, Semichastny, Usubaliyev, Ligachev, Nuriyev, Kulakov, Baibakov, Trapeznikov and others.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (Oct. 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154 (2016). Names: Brezhnev, Podgorny, Kosygin, Shelepin, Andropov, Semichastny, Usubaliyev, Ligachev, Nuriyev, Kulakov, Baibakov, Trapeznikov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:shelepin-aleksandr-n, name:andropov-yuriy-vladimirovich, name:semichastny, name:t-u-usubaliyev, name:ligachev, name:nuriyev, name:kulakov, name:baibakov-nikolai-k, name:s-p-trapeznikov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-10-29.soviet-union-leadership-3
+    when: Oct. 29
+    date: '1966-10-29'
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s callers: Goryachev (Novosibirsk), Kochinyan (Yerevan), L. N. Yefremov (Stavropol), Savinkin, Panyushkin, R. A. Rudenko, Solomentsev (Rostov), G. S. Zolotukhin (Krasnodar); he leaves at 5 p.m.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 154–155 (Oct. 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 154–155 (2016). Names: Brezhnev, Goryachev, Kochinyan, L. N. Yefremov, Savinkin, Panyushkin, R. A. Rudenko, Solomentsev, G. S. Zolotukhin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:goryachev, name:a-ye-kochinyan, name:l-n-yefremov, name:savinkin, name:panyushkin, name:rudenko, name:solomentsev, name:g-s-zolotukhin, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-29.soviet-union-leadership-4
+    when: Oct. 29–Nov. 2
+    date: '1966-10-29'
+    time: 1966-10-29T16:50Z
+    thread: soviet-union-leadership
+    c: 'Brezhnev goes to Georgia: leaves at 7:50 p.m. on Oct. 29, is on the way on Oct. 30, arrives at Tbilisi at 12:20 on Oct. 31, leaves Tbilisi by air at 3:07 p.m. on Nov. 2 and is back in Moscow at 6:05.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 155 (Oct. 29–Nov. 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 155 (2016). Names: Brezhnev. Check: The print of the arrival hour at Tbilisi is faint.'
+    tags: [polity:ussr, name:brezhnev-leonid, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1966-10-30.opinion
     when: Oct. 30
     date: '1966-10-30'
@@ -5862,6 +6398,13 @@ entries:
     c: Nixon's column "Dixie Democrats' Fatal Error" is carried in dozens of newspapers, the *Philadelphia Bulletin* to the *Los Angeles Times*; McWhorter tells Buchanan he is impressed.
     n: '[[w.buchanan-greatest-comeback]], 76. See [[cal.1966-10-30.republican-party]]. Names: Nixon, McWhorter, Buchanan.'
     tags: [name:nixon-richard-m, name:charlie-mcwhorter, name:buchanan-patrick-j]
+  - id: cal.1966-10-30.soviet-union-leadership
+    when: Oct. 30
+    date: '1966-10-30'
+    thread: soviet-union-leadership
+    c: Brezhnev is on the way to Tbilisi; Tsukanov telephones by the high-frequency line from Ilovaiskoye, Rostov, Belorechenskaya and Kavkazskaya stations.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 155 (Oct. 30). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 155 (2016). Names: Brezhnev, Tsukanov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, vis:only:ussr, ok:fields-place]
   - id: cal.1966-10-31.vietnam-air-war
     when: Oct. 31
     date: '1966-10-31'
@@ -7037,3 +7580,10 @@ entries:
     c: A. Ben Salah, Tunisia's secretary of state for planning, visits the Soviet Union and conveys invitations to the Soviet leaders.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 278 n.139 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
     tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-10-31.soviet-union-leadership
+    when: Oct. 31
+    date: '1966-10-31'
+    thread: soviet-union-leadership
+    c: 'Brezhnev is at Tbilisi; his callers: Rashidov (Tashkent), Andropov, G. F. Sizov, Petrov, Yepishev, Grushevoi, Lukich.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 155 (Oct. 31). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 155 (2016). Names: Brezhnev, Rashidov, Andropov, G. F. Sizov, Petrov, Yepishev, Grushevoi, Lukich.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:rashidov, name:andropov-yuriy-vladimirovich, name:g-f-sizov, name:i-i-petrov, name:yepishev-a-a, name:k-s-grushevoi, name:lukich, vis:only:ussr, ok:fields-place]
