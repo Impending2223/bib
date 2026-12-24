@@ -3935,3 +3935,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - That Thomas Liao is Liao Wenyi 廖文毅 (tagged `name:liao-wenyi` on that understanding; Wikipedia and Wikidata refused the lookup, rate limit): `cal.1961-06-26.taiwan-3`.
 - XXIV, doc. 121: which Johnson (besides McConaughy) Cottrell's paper went to: `cal.1961-06-26.laos-4`.
+
+## FRUS, June 28-30, 1961 (patch `2026-12-22-frus-1961-06-9-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Documents on Disarmament, 1961, 199-213: the text of the Soviet statement of June 27 (`cal.1961-06-27.testing`).
+- Department of State Bulletin, July 24, 1961, 139-44: Stevenson at the National Press Club, June 26 (`cal.1961-06-26.united-nations-2`).
+- Department of State Bulletin, Dec. 11, 1961, 993: the text of Kennedy's May 29 letter to chiefs of mission.
+- E/CN.7/SR.466: whether the American estimates of illicit opium were given on May 1 (`cal.1961-05-01.narcotics`).
+- XXV, doc. 172: the tabs, not printed there; Stevenson's June 26 notes are in XXII, doc. 34, which another run reads.
+- XXI, doc. 117: JCSM-409-61, June 15, and the text Nitze recommended on July 27.
