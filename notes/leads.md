@@ -4882,3 +4882,7 @@ Undated in the book, for another source:
 ### Dates and facts to settle
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
+## FRUS 1961-63, the documents of Dec. 5 and 6, 1961 (frus-1961-12-2, Sonnet reader, merged Dec. 2026; notes/book-checks/frus-1961-12-2-sonnet.md)
+### Records not yet read
+- *New York Times*, Dec. 8, 1961, front page, the analysis of the Soviet tests (FRUS VII, doc. 108; cal.1961-12-08.testing).
+- Balafrej's United Press interview, early December 1961 (FRUS XXI, doc. 126; cal.1961-12-05.morocco).
