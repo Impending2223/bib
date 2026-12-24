@@ -4860,3 +4860,12 @@ Undated in the book, for another source:
 
 - x.1962-06-18.carstens-smirnov-record (VS-Bd. 318 A) may be the record x.1962-06-18.carstens-smirnow-record (B 2, Bd. 85): one talk, two signatures.
 - cal.1962-05-23.berlin-and-vienna: the boy shot is 15 by AAPD, no. 267, 1182 n.4, and 13 by the French note (DDF 1962, I, no. 189, 651).
+
+## Akten zur Auswärtigen Politik 1962, the r20 set, nos. 4-18 (aapd-1962-r20, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r20-sonnet.md)
+
+### Sources not reached
+
+- The FRUS 1961-63, XIV pages the notes cite on the Thompson-Gromyko talks, and XIX, 38-39, on Indian aid: check that the calendar holds them.
+- *Bulletin der EWG* 1962 and *Department of State Bulletin*, 46 (1962), 561-65, on the Dillon round (cal.1962-01-12.trade).
+- *Ost-Probleme* 1961-62 and *Albania and the Sino-Soviet Rift*, 280-83 and 303-18, printing the Albanian and Soviet notes and the *Zëri i Popullit* article (cal.1962-01-09.albania, cal.1961-12-09.albania).
+- *Aussenpolitik der DDR*, IX, 314, on East Germany's recall of its ambassador from Tirana (cal.1961-12-18.east-germany).

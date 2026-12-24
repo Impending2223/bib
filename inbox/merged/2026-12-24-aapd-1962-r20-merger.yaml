@@ -1,0 +1,189 @@
+patch: 2026-12-24-aapd-1962-r20-merger
+by: 'merger of aapd-1962-r20, 2026-12-24: parents, order, places, the Cambodia mortar works (AAPD 1962, no. 4)'
+ops:
+- place-key:
+    key: luanda
+    name: Luanda
+    zone: Africa/Luanda
+    in: angola
+- edit:
+    id: cal.1962-01-10.ghana-3
+    base: 48813d79
+    set:
+      part_of: cal.1962-01-10.ghana
+- edit:
+    id: cal.1962-01-10.ghana-2
+    base: 34f31544
+    set:
+      part_of: cal.1962-01-10.ghana
+- edit:
+    id: cal.1961-09-14.angola
+    base: 7f331d3f
+    set:
+      place: luanda
+- edit:
+    id: cal.1961-10-19.angola
+    base: c15b820a
+    set:
+      place: luanda
+- edit:
+    id: cal.1961-04-13.angola
+    base: 191cb4c7
+    set:
+      place: lisbon
+- check:
+    id: cal.1961-04-13.angola
+    text: 'Check: the place.'
+- edit:
+    id: cal.1961-04-20.west-germany-3
+    base: d9620830
+    set:
+      place: bonn
+- check:
+    id: cal.1961-04-20.west-germany-3
+    text: 'Check: the place.'
+- edit:
+    id: cal.1961-10-24.portugal
+    base: 60cbeb0f
+    set:
+      place: bonn
+- check:
+    id: cal.1961-10-24.portugal
+    text: 'Check: the place.'
+- edit:
+    id: cal.1961-11-27.economy-2
+    base: 20c46807
+    set:
+      place: washington
+- check:
+    id: cal.1961-11-27.economy-2
+    text: 'Check: the place.'
+- edit:
+    id: cal.1962-02-05.trade
+    base: d69b64d8
+    set:
+      place: washington
+- check:
+    id: cal.1962-02-05.trade
+    text: 'Check: the place.'
+- add-words:
+    id: cal.1961-03-02.cambodia
+    after: end
+    words: The Hamburg firm is Illies, its man at Saigon Pathe, who also represents Siemens and MAN.
+    item: '[[w.akten-zur-auswartigen-politik]], no. 4, 45 n.83'
+- names:
+    id: cal.1961-03-02.cambodia
+    add:
+    - Pathe
+    tags:
+    - name:pathe
+- follows:
+    id: cal.1962-01-04.norway
+    add:
+    - cal.1962-01-04.britain-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.denmark
+    add:
+    - cal.1962-01-04.norway
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.france-2
+    add:
+    - cal.1962-01-04.denmark
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.west-germany-10
+    add:
+    - cal.1962-01-04.france-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.portugal
+    add:
+    - cal.1962-01-04.west-germany-10
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.greece
+    add:
+    - cal.1962-01-04.portugal
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.turkey
+    add:
+    - cal.1962-01-04.greece
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.west-germany-11
+    add:
+    - cal.1962-01-04.turkey
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.spain
+    add:
+    - cal.1962-01-04.west-germany-11
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.india
+    add:
+    - cal.1962-01-04.spain
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.indonesia-2
+    add:
+    - cal.1962-01-04.india
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.south-africa
+    add:
+    - cal.1962-01-04.indonesia-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.egypt
+    add:
+    - cal.1962-01-04.south-africa
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-04.west-germany-12
+    add:
+    - cal.1962-01-04.egypt
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-02-12.west-germany-6
+    add:
+    - cal.1962-02-12.west-germany-5
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-02-12.west-germany-7
+    add:
+    - cal.1962-02-12.west-germany-6
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 4)
+- follows:
+    id: cal.1962-01-05.soviet-union-4
+    add:
+    - cal.1962-01-05.soviet-union-3
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 7)
+- follows:
+    id: cal.1962-01-08.trade-3
+    add:
+    - cal.1962-01-08.trade-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 14)
+- follows:
+    id: cal.1962-01-08.trade-4
+    add:
+    - cal.1962-01-08.trade-3
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 14)
+- follows:
+    id: cal.1962-01-10.ghana-2
+    add:
+    - cal.1962-01-10.ghana-3
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 15)
+- follows:
+    id: cal.1962-01-12.albania-4
+    add:
+    - cal.1962-01-12.albania-2
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 18)
+- follows:
+    id: cal.1962-01-12.albania-3
+    add:
+    - cal.1962-01-12.albania-4
+    basis: the printed order alone ([[w.akten-zur-auswartigen-politik]], no. 18)
