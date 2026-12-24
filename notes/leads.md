@@ -4950,3 +4950,34 @@ Undated in the book, for another source:
 - To settle: the day Article 16 ended, Sept. 30 or Oct. 1, 1961 (cal.1961-09-30.france).
 - To settle: abstentions on the Pompidou program, 149 (headnote) or 119 (chronology) (cal.1962-04-27.france-3).
 - To settle: the day of the Senate's rejection of the 1962 finance bill (cal.1961-12-15.france-2).
+## FRUS 1961-63, June 1-4, 1961 (`notes/frus-reading/1961-06-1.tsv`; frus-1961-06-1, merged Dec. 23, 2026)
+- XXIII, doc. 70 n.3: Phnom Penh despatch 284, March 20, which the editors say concerns an unrelated matter and was not found.
+- XII, doc. 307 (the Dominican contingency paper approved May 24), cited at doc. 310 n.2.
+- XIII, doc. 230 n.1: Berlin memoranda of the Paris visit, vol. XIV, pp. 80-86; n.2: Laos, vol. XXIV, pp. 214-220.
+- V, docs. 88-89 (the June 4 lunch and afternoon), not on this list.
+- V, doc. 85 n.0 and doc. 87 n.0: summaries Secto 16 (600.001/6-461) and Secto 25 (751J.00/6-561); doc. 82: the Bureau of European Affairs "Transcript of the Vienna Meeting", 711.11/KE/6-461.
+- V, doc. 87 nn.5, 9: the Soviet aide-memoires, Department of State Bulletin, July 3, 1961, 22-24, and Aug. 7, 1961, 231-233.
+- V, doc. 82: Khrushchev, The Last Testament, 492-501; Bohlen, Witness to History, 480-482; Salinger, With Kennedy, 175-180; Sorensen, Kennedy, 543-550; Beschloss, The Crisis Years, 192-224.
+- XIII, doc. 107 n.1: de Gaulle, Memoires d'Espoir: Le Renouveau, 267-271.
+## *Cankao xiaoxi*, Feb. 20 and 21, 1960 (patch `2026-12-23-ckxx-1960-02-20-sonnet`; merger's copy, Dec. 23, 2026)
+### Names and figures to check
+- Feb. 20, 2: the Chinese names of two Jakarta papers (青年报, 黎明日报).
+- Feb. 20, 3: Assistant Secretary of Defense "Bryant" (布莱恩特): which; DoD release of Feb. 15.
+- Feb. 20, 3: Canada's January unemployment and employment, garbled on the page: the Dominion Bureau of Statistics release of Feb. 17.
+- Feb. 20, 4: the Paris weekly 国际论坛 and its correspondent 吉耶特; the British weekly 世界新闻.
+- Feb. 21, 1: the Delhi weekly 思潮 and its claim of a Caroe map.
+- Feb. 21, 3: Watkinson's "lightning" missile (闪电), likely Skybolt: Hansard or the British press.
+### Days
+- Feb. 21, 4: the day the Montevideo Treaty was signed: the treaty's text.
+- Feb. 20, 2: the day of the U.S. steel mission's arrival at Delhi: the Indian Express, Feb. 3.
+## FRUS, June 4-7, 1961 (patch `2026-12-22-frus-1961-06-2-sonnet`; merger's copy, Dec. 23, 2026)
+- Records: Declassified Documents, 1986, 2256, to see what it printed of the June 6 memorandum (cal.1961-06-06.congress).
+- Deptel 1304, the message Wailes gave the Shah (XVII, doc. 61): its own day and terms (cal.1961-06-06.iran).
+- XVII, doc. 58, NEA's memorandum on Nasser that Rostow answers (cal.1961-06-06.egypt-2).
+- XXII, doc. 230, for what the NSC took of Johnson's Korea suggestions (cal.1961-06-06.korea).
+- cal.1961-06-05.korea: McConaughy's forecast that Park Chung-hee would replace Chang Do-young; the calendar's July entries have the act.
+- I, doc. 66: the text's "[not?]" leaves McGarr's sentence on British and American experience unsure (cal.1961-06-07.vietnam). Check the Lemnitzer Papers.
+- V, doc. 91 has Dirksen ask whether "the Germans" are all out of Austria, perhaps for "the Russians" (cal.1961-06-06.berlin-and-vienna-10).
+## FRUS, June 7-12, 1961 (patch `2026-12-22-frus-1961-06-3-sonnet`; merger's copy, Dec. 24, 2026)
+- The telegrams, letters and memoranda that the documents' footnotes name are witness rows, unread (`sources/witnesses/`, from `notes/frus-reading/1961-06-3.tsv`).
+- X, doc. 227: Appendix B of the Lemnitzer estimate, the list of second- and third-line Cuban leaders, is not printed (cal.1961-06-08.cuba-2).
