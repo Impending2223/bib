@@ -9594,6 +9594,38 @@ entries:
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: date'
         - 'w.ddf-1960 II, no. 18, 62 n.2: 3'
     tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:moscow, name:rockefeller-nelson, name:fulbright-j-william]
+    conflict:
+      - field: src
+        ours:
+          c: 0fe6b4cb
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d549: 1'
+            - 'w.fursenko-one-hell-of-a 52: 1'
+            - 'w.fursenko-khrushchevs-cold-war 305–6: 1'
+            - 'w.cq-weekly-report July 15, 1960, 1251: 2'
+            - 'w.ddf-1962 II, no. 82, 222 and n.5: 1, 2'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: date'
+            - 'w.ddf-1960 II, no. 18, 62 n.2: 3'
+        theirs:
+          c: '40487528'
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d549: 1'
+            - 'w.fursenko-one-hell-of-a 52: 1'
+            - 'w.fursenko-khrushchevs-cold-war 305–6: 1'
+            - 'w.cq-weekly-report July 15, 1960, 1251: 2'
+            - 'w.ddf-1962 II, no. 82, 222 and n.5: 1, 2'
+        base:
+          c: 099277d2
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=619: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d549: 1'
+            - 'w.fursenko-one-hell-of-a 52: 1'
+            - 'w.fursenko-khrushchevs-cold-war 305–6: 1'
+            - 'w.cq-weekly-report July 15, 1960, 1251: 2'
+            - 'w.ddf-1962 II, no. 82, 222 and n.5: 1, 2'
+        from: git merge lists/cal/196007.yaml
   - id: cal.1960-07-09.elections-1960-3
     when: July 9
     date: '1960-07-09'
@@ -12491,6 +12523,31 @@ entries:
         - 'w.cq-weekly-report July 22, 1960, 1325: 4'
         - 'w.gellman-campaign-of-the-century 145: 5'
     tags: [name:eisenhower-dwight-d, name:mansfield-mike]
+    conflict:
+      - field: src
+        ours:
+          c: f6b75fa3
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=630: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d159: 1'
+            - 'w.cq-weekly-report July 15, 1960, 1251: 2, 3'
+            - 'w.cq-weekly-report July 22, 1960, 1325: 4'
+            - 'w.gellman-campaign-of-the-century 145: 5'
+        theirs:
+          c: 7203393d
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=630: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d159: 1'
+            - 'w.cq-weekly-report July 15, 1960, 1251: 2, 3'
+            - 'w.cq-weekly-report July 22, 1960, 1325: 4'
+        base:
+          c: 159c85a9
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=630: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d159: 1'
+            - 'w.cq-weekly-report July 15, 1960, 1251: 2, 3'
+            - 'w.cq-weekly-report July 22, 1960, 1325: 4'
+        from: git merge lists/cal/196007.yaml
   - id: cal.1960-07-12.elections-1960
     when: July 12
     date: '1960-07-12'
@@ -17893,6 +17950,15 @@ entries:
     c: 'Recess appointments: Harold R. Tyler Jr., Assistant Attorney General, Civil Rights; Robert A. Bicks, Antitrust; Paul A. Sweeney, Federal Power Commission, to June 22, 1963; Charles H. King, a Republican, Federal Communications Commission, to June 30, 1961.'
     n: '[[w.cq-weekly-report]], July 22, 1960, 1325. Names: Eisenhower, Tyler, Bicks, Sweeney, King. Check: CQ prints Harold P. Tyler.'
     tags: [name:eisenhower-dwight-d, name:tyler-harold-r-jr, name:bicks-robert-a, name:sweeney-paul-a, name:king-charles-h]
+  - id: cal.1960-07-13.intelligence
+    when: July 13
+    date: '1960-07-13'
+    place: milwaukee
+    thread: intelligence
+    also: [antisubversion]
+    c: Milwaukee writes headquarters on a local scout troop under the program against the Communist Party, to guard it against Communist infiltration.
+    n: 'Milwaukee Field Office to FBI headquarters, memorandum, July 13, 1960, as in [[w.sen-church-final-report-book-iii]], 17 and n.73. Made public: the Church Committee''s final report, bk. III, Apr. 1976.'
+    tags: [city:milwaukee, state:wi]
   - id: cal.1960-07-13.africa-7
     when: July 13
     date: '1960-07-13'

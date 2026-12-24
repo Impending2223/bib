@@ -8899,6 +8899,37 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, 1343: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, 1959: 5, 6'
     tags: [name:eisenhower-dwight-d, name:wriston-henry-m, name:pace-frank-jr, name:erwin-d-canham, name:conant-james-b, name:darden, name:crawford-h-greenewalt, name:gruenther-alfred-m, name:learned-hand, name:kerr-clark, name:killian-james-r-jr, name:meany-george]
+    conflict:
+      - field: src
+        ours:
+          c: 7d720fd6
+          rows:
+            - 'w.cq-weekly-report Feb. 19, 1960, 279: date'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=211: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=210: 1, 2'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/09/3/ (Agence France-Presse, Washington, Feb. 7): 3'
+            - 'w.cq-weekly-report Feb. 5, 1960, 185, 206: 4'
+            - 'w.cq-weekly-report July 29, 1960, 1343: 1'
+            - 'w.cq-weekly-report Dec. 16, 1960, 1959: 5, 6'
+        theirs:
+          rows:
+            - 'w.cq-weekly-report Feb. 19, 1960, 279: date'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=211: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=210: 1, 2'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/09/3/ (Agence France-Presse, Washington, Feb. 7): 3'
+            - 'w.cq-weekly-report Feb. 5, 1960, 185, 206: 4'
+            - 'w.cq-weekly-report July 29, 1960, 1343: 1'
+          c: 08c8c9fa
+        base:
+          rows:
+            - 'w.cq-weekly-report Feb. 19, 1960, 279: date'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=211: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=210: 1, 2'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/09/3/ (Agence France-Presse, Washington, Feb. 7): 3'
+            - 'w.cq-weekly-report Feb. 5, 1960, 185, 206: 4'
+            - 'w.cq-weekly-report July 29, 1960, 1343: 1'
+          c: 146a9ca3
+        from: git merge lists/cal/196002.yaml
     short: the national goals commission
     time_range:
       - 1960-02-07T14:00Z
@@ -12224,6 +12255,14 @@ entries:
     c: 'Nehru, in a written answer to the Lok Sabha, gives what the states had spent on the Tibetan refugees to the end of 1959: West Bengal 645,241 rupees, the North-East Frontier Agency 339,600, Punjab 123,786 and Sikkim 106,700.'
     n: '"Nihelu shuo Yin ge bang yiwei Xizang '' nanmin '' zhifu 12 wan Lubi" 尼赫鲁说印各邦已为西藏''难民''支付１２万卢比 ("Nehru Says the Indian States Have Spent 120,000 Rupees on Tibetan ''Refugees''"), [[w.cankao-xiaoxi]], [Feb. 12, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/12/4/) (New China News Agency, New Delhi, Feb. 9). Names: Nehru. Check: the headline''s 120,000 against the figures, which sum to over 1.2 million.'
     tags: [name:nehru-jawaharlal]
+  - id: cal.1960-02-09.antisubversion
+    when: Feb. 9
+    date: '1960-02-09'
+    place: washington
+    thread: antisubversion
+    also: [intelligence]
+    c: Headquarters writes the New York office on the "snitch jacket" by faked informants' reports, labeling a target an informant.
+    n: '[[w.sen-church-final-report-book-iii]], 46, 46 n.190. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from FBI Headquarters to New York Field Office, Feb. 9, 1960 (cited by [[w.sen-church-final-report-book-iii]], 46 n.190). Check: the target and what was ordered; the report cites the memorandum for the method alone. Check: the place.'
   - id: cal.1960-02-09.soviet-union-leadership-2
     when: Feb. 9
     date: '1960-02-09'
@@ -30287,6 +30326,14 @@ entries:
     c: 'Jackson''s National Policy Machinery Subcommittee opens hearings on the government''s organization for making and carrying out national security policy, after months of private interviews and staff studies; the President has pledged the Executive Branch''s full cooperation. Jackson''s question: "how can a free society organize to out-think, out-plan and out-perform totalitarianism -- and achieve security in freedom?"'
     n: '[[w.cq-weekly-report]], July 8, 1960, 1207. Names: Jackson, Eisenhower.'
     tags: [name:jackson-henry-m, name:eisenhower-dwight-d]
+  - id: cal.1960-02-23.antisubversion
+    when: Feb. 23
+    date: '1960-02-23'
+    place: new-york-city
+    thread: antisubversion
+    also: [intelligence]
+    c: The Bureau asks local police to arrest for homosexuality a "key figure" Communist known to frequent a local hotel, intending to publicize the arrest to "embarrass the Party." Headquarters writes New York Mar. 11.
+    n: '[[w.sen-church-final-report-book-iii]], 58, 58 n.237. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from New York Field Office to FBI Headquarters, Feb. 23, 1960 (cited by [[w.sen-church-final-report-book-iii]], 58 n.237); Memorandum from FBI Headquarters to New York Field Office, Mar. 11, 1960 (cited by [[w.sen-church-final-report-book-iii]], 58 n.237). Check: which memorandum carries the request, and its day.'
   - id: cal.1960-02-23.middle-east
     when: Feb. 23
     date: '1960-02-23'

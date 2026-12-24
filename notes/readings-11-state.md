@@ -19,14 +19,16 @@ The pace (the owner, Dec. 23, evening, by the queue session): at most four reade
 |---|---|---|
 | `w.hsca-final-report` | 1-512, its whole body | merged |
 | S. Rep. 94-465 | 225-254, 281-349, and the units left out before | merged |
-| `w.churchill-cointelpro-papers` | to 164 | merged |
-| | 165-327 (cointelc) | being read; from 231 on only what falls in the span |
-| `w.sen-church-final-report-book-iii` | the King case study, 79-130 (churchka), 131-184 (churchkb) | being read |
+| `w.churchill-cointelpro-papers` | to 230; 231-327 searched for the years of the 1960s, not read through (almost all after the span) | merged |
+| `w.sen-church-final-report-book-iii` | the King case study, 79-184 | merged |
+| | the COINTELPRO chapter, 1-77; printed = PDF less 4 | merged |
 | `w.carter-politics-of-rage-1995` | 7-468, its whole body (from 371 on only what falls in the calendar) | merged; 22 entries of Jan.-Feb. 1972 held in `inbox/held/`: the calendar has no section for them (324-370 compared again with the pages by a second reader, `notes/book-checks/carter2b-check-sonnet.md`: the first left no note) |
 
 `main` (40a2e127) was joined at f1206c70.
 
 The House report prints no references for notes 37-290 of its Section II.B (p. 655 goes from note 36 to Section II.C).
+
+**Stopped Dec. 24, 2026, by the owner's words that day: only what was in hand is finished.** Next in the order, when they say so: Book II, then the rest of Book III for the calendar's years; then Garrow's *FBI* and the rest of the list.
 
 ## Copies
 

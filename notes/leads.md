@@ -6973,3 +6973,26 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1961-07-21.republican-party: Robert S. Johnson, formerly chancellor of Temple, as CQ prints him; the initial is in doubt, perhaps Robert L. Johnson (unchecked): Temple University's records.
 - CQ, Aug. 18, p. iv, corrects Aug. 11, p. 1413: Hampton is 38 and a Republican, not 40 and a Democrat; no calendar entry for the confirmation was found.
 - cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills (CQ p. 1275). The hearings CQ notes: Senate Interior subcommittee on lead and zinc from July 25 (p. 1272), House Ways and Means on H.R. 4222 from July 24 (p. 1275).
+## Churchill and Vander Wall, *The COINTELPRO Papers*, pp. 165-327 (cointelc-sonnet and its second reader, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/cointelc-check-sonnet.md)
+### Surveillance at home
+- Lee Otis Johnson's thirty-year sentence in Texas for one joint (376 n.102 gives it no year) waits for a Sonnet reader.
+- Jack Weinberg's "Never trust anyone over thirty" (370 n.42 gives it no year) waits for a Sonnet reader.
+- The Godfrey and Tackwood disclosures and the Secret Army Organization's list of activists to be "liquidated" (224-225), with no year, wait for a Sonnet reader.
+- Writings the notes cite with dates and no act told beside them (Hayden in *Dissent*, Calvert, the Rowntrees, 370 n.52; the dated items of the bibliography) wait for a Sonnet reader.
+- Details of notes 60, 63 and 64 and 370 n.52 (police testimony in the Oakland Seven trial, campus demonstrations, exposed contracts) wait for a Sonnet reader.
+- Chapters 7 and 8, pp. 231-327, and their notes: a full reading is still owed; waits for a Sonnet reader.
+## S. Rep. 94-755, Book III, the King case study, pp. 79-184 (churchka-sonnet and churchkb-sonnet, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/churchka-sonnet.md, churchkb-sonnet.md)
+- The FBI memoranda and airtels of the footnotes (files HQ 100-106670, 100-438794): none read.
+- The Church Committee's staff reports on COINTELPRO and on electronic surveillance (the Atlantic City coverage): not read.
+- Church Committee *Hearings*, vol. 6 (Adams, Katzenbach), and the unpublished testimony of Sullivan, Marshall, Evans, Guthman, Young, Moyers and Wachtel: not read.
+- Southern Regional Council, Special Report (Jan. 8, 1962) and "Albany" (Nov. 1962).
+- P. 139 n. 239: in another city, where hotel-room coverage of King was wanted, the FBI gave newsmen "lead" information; no city, year or act.
+- P. 144 (cal.1964-11-10.king-2): the foreign leader King might meet is unnamed; perhaps cal.1964-11.king-2 (the British).
+- P. 145: whether the information on King's book was ever used; the files do not show.
+## S. Rep. 94-755, Book III, the COINTELPRO chapter, pp. 1-77 (churchca-sonnet and churchcb-sonnet, Sonnet readers, merged Dec. 24, 2026; notes/book-checks/churchca-sonnet.md, churchcb-sonnet.md)
+- The day and memorandum for the information given a newsman on the SANE march (p. 17), the clippings sent to Jewish members and supporters (p. 34) and the Crime Records Division's lists (p. 35): entered with loose dates.
+- Which Attorneys General, Presidential advisers and Appropriations members were told of the Communist Party and White Hate programs, and when (p. 11).
+- The words on the "liberal press": p. 7 n. 22 gives DeLoach to Mohr, Aug. 29, 1964; p. 25 n. 107 headquarters to Chicago, Aug. 28, 1968.
+- The twelve-actions letter is dated July 6 (p. 26); *The COINTELPRO Papers* have July 5 (cal.1968-07-05.intelligence).
+- Undated, wait for the documents: the American Legion's and VFW's printing of Bureau pamphlets on SDS and the DuBois Clubs (p. 49); letters to parents on communes and roommates, an actress's pregnancy sent to a gossip columnist, a law partner's affair (p. 51 n. 213); anonymous letters on an activist professor to a state investigating committee's chairman (p. 60).
+- Dates not known: Hoover's oral briefings of Attorneys General and Presidents (p. 69); the three-man White Hate "COINTELPRO unit" (p. 62 n. 252).

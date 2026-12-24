@@ -209,11 +209,12 @@ entries:
     date: '1968-01-02'
     thread: king
     c: Hoover asks for new wiretaps on King.
-    n: '[[w.branch-at-canaans-edge]], 668. To check: [[w.garrow-fbi-and-martin-luther]], 184 (cited by [[w.branch-at-canaans-edge]], 668); [[w.garrow-fbi-and-martin-luther]], 184 (cited by [[w.branch-at-canaans-edge]], 668). Names: Hoover, King.'
+    n: '[[w.branch-at-canaans-edge]], 668; [[w.sen-church-final-report-book-iii]], 119. To check: [[w.garrow-fbi-and-martin-luther]], 184 (cited by [[w.branch-at-canaans-edge]], 668); [[w.garrow-fbi-and-martin-luther]], 184 (cited by [[w.branch-at-canaans-edge]], 668). Names: Hoover, King.'
     src:
       c: 8ead67f2
       rows:
         - 'w.branch-at-canaans-edge 668: all'
+        - 'w.sen-church-final-report-book-iii 119: all'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr]
     time_range:
       - 1968-01-02T14:00Z
@@ -555,12 +556,13 @@ entries:
     when: Jan. 4
     date: '1968-01-04'
     thread: king-poor-peoples
-    c: 'The FBI launches POCAM, against the Poor People''s Campaign: a directive to its offices in twenty-one cities, to keep the caravans of the poor from reaching Washington.'
-    n: '[[w.kotz-judgment-days]], 387. To check: [[w.mcknight-last-crusade]], 20–28 (cited by [[w.kotz-judgment-days]], 387 n.14). Names: Martin Luther King.'
+    c: 'The FBI launches POCAM, against the Poor People''s Campaign: a directive to its offices in twenty-one cities, to keep the caravans of the poor from reaching Washington.{1} The Bureau plants derogatory articles about the Campaign, and about the Institute for Policy Studies, the Southern Students Organizing Committee, the National Mobilization Committee and others.{2}'
+    n: '[[w.kotz-judgment-days]], 387; [[w.sen-church-final-report-book-iii]], 36. To check: [[w.mcknight-last-crusade]], 20–28 (cited by [[w.kotz-judgment-days]], 387 n.14). Names: Martin Luther King.'
     src:
-      c: f8ceeb28
+      c: 168403b6
       rows:
-        - 'w.kotz-judgment-days 387: all'
+        - 'w.kotz-judgment-days 387: 1'
+        - 'w.sen-church-final-report-book-iii 36: 2'
     tags: [name:king-martin-luther-jr, a:place:washington]
     time_range:
       - 1968-01-04T14:00Z
@@ -689,7 +691,7 @@ entries:
     thread: war-opposition
     also: [draft]
     c: 'Boston.{1} A federal grand jury indicts Spock, Coffin, Goodman, Ferber and Raskin: conspiracy to counsel, aid and abet registrants to refuse service and evade the draft, and to hinder its administration.{2} The "Call to Resist Illegitimate Authority"; the draft cards turned in at the Justice Department, Oct. 20.{3}'
-    n: '*United States v. Spock*, [416 F.2d 165](https://static.case.law/f2d/416/case-pdfs/0165-01.pdf) (1st Cir. 1969), the appeal. [[w.branch-at-canaans-edge]], 668 ("SPOCK INDICTED"); [[w.wells-war-within]], 230–31 (the indictment of Jan. 5: conspiracy to "counsel, aid and abet young men to violate the draft laws"); [[w.zaroulis-who-spoke-up]], 149; [[w.debenedetti-american-ordeal]], 208 (announced in Boston; King, Macdonald and the Paulings in a statement of complicity). To check: [[w.mitford-trial-of-dr-spock]]; [[w.foley-confronting-the-war-machine]]; *New York Post*, Jan. 6, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 668); Spock, Spock on Spock, ro) IS) (cited by [[w.branch-at-canaans-edge]], 668). See [[cal.1967-12-04.war-opposition]]. Names: Spock, Coffin, Goodman, Ferber, Raskin.'
+    n: '*United States v. Spock*, [416 F.2d 165](https://static.case.law/f2d/416/case-pdfs/0165-01.pdf) (1st Cir. 1969), the appeal. [[w.branch-at-canaans-edge]], 668 ("SPOCK INDICTED"); [[w.wells-war-within]], 230–31 (the indictment of Jan. 5: conspiracy to "counsel, aid and abet young men to violate the draft laws"); [[w.zaroulis-who-spoke-up]], 149; [[w.debenedetti-american-ordeal]], 208 (announced in Boston; King, Macdonald and the Paulings in a statement of complicity); [[w.churchill-cointelpro-papers]], 175 (the indictment). To check: [[w.mitford-trial-of-dr-spock]]; [[w.foley-confronting-the-war-machine]]; *New York Post*, Jan. 6, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 668); Spock, Spock on Spock, ro) IS) (cited by [[w.branch-at-canaans-edge]], 668). See [[cal.1967-12-04.war-opposition]]. Names: Spock, Coffin, Goodman, Ferber, Raskin.'
     src:
       c: df8c88cc
       rows:
@@ -700,6 +702,7 @@ entries:
         - 'w.wells-war-within 230–31: 2'
         - 'w.zaroulis-who-spoke-up 149: 1, 2, 3'
         - 'w.debenedetti-american-ordeal 208: 1, 2'
+        - 'w.churchill-cointelpro-papers 175: ?'
     tags: [name:spock-benjamin, name:coffin-william-sloane-jr, name:goodman-mitchell, name:ferber-michael, name:raskin-marcus, state:ma, city:boston, a:place:boston]
     short: the Boston indictments
     time_range:
@@ -3413,6 +3416,15 @@ entries:
         - 'w.report-of-the-department 74–75, 158: 1'
         - 'w.hsca-final-report 331, 333: 2'
     tags: [name:ray-james-earl]
+  - id: cal.1968-01-19.king-2
+    when: Jan. 19
+    date: '1968-01-19'
+    place: washington
+    thread: king
+    also: [congress, king-poor-peoples]
+    c: 'DeLoach reports to Tolson a meeting at Senator Byrd''s request: Byrd worries over King''s summer demonstrations in Washington and says it is time King "met his Waterloo"; asks the FBI to write him a Senate speech on King. DeLoach refuses anything not public but promises new public items.'
+    n: 'Cartha DeLoach to Clyde Tolson, Jan. 19, 1968, as in [[w.sen-church-final-report-book-iii]], 178–79. Made public: [[w.sen-church-final-report-book-iii]] (1976). Check: the day of the meeting; the report gives January 1968 and the memorandum is dated Jan. 19. Names: DeLoach, Tolson, Byrd, King. Check: the place.'
+    tags: [name:deloach-cartha, name:tolson-clyde-a, name:byrd-robert-c, name:king-martin-luther-jr]
   - id: cal.1968-01-19.soviet-union-leadership
     when: Jan. 19
     date: '1968-01-19'
@@ -6933,13 +6945,14 @@ entries:
     date: 1968-01
     thread: king
     also: [civil-rights-the-executive]
-    c: Ramsey Clark turns down Hoover's request to renew the wiretaps on King's home telephones.
-    n: '[[w.kotz-judgment-days]], 385. To check: [[w.garrow-bearing-the-cross]], 570; Ramsey Clark and Larry Temple, interviews by Kotz; Ramsey Clark, oral history, LBJ Library (cited by [[w.kotz-judgment-days]], 385 n.8). Check: the day; Kotz: "In January 1968." See [[cal.1968-04-02.king-poor-peoples]]. Names: Clark, Hoover, Martin Luther King.'
+    c: 'Ramsey Clark turns down Hoover''s request to renew the wiretaps on King''s home telephones.{1} Clark writes on Jan. 3, declining taps on SCLC''s telephones: "There has not been an adequate demonstration of a direct threat to national security."{2}'
+    n: '[[w.kotz-judgment-days]], 385; [[w.sen-church-final-report-book-iii]], 119. To check: [[w.garrow-bearing-the-cross]], 570; Ramsey Clark and Larry Temple, interviews by Kotz; Ramsey Clark, oral history, LBJ Library (cited by [[w.kotz-judgment-days]], 385 n.8). Check: the day; Kotz: "In January 1968." See [[cal.1968-04-02.king-poor-peoples]]. Names: Clark, Hoover, Martin Luther King.'
     src:
-      c: 4b40d213
+      c: 1225dd4f
       rows:
-        - 'w.kotz-judgment-days 385: all'
-        - 'via w.kotz-judgment-days 385 n.8b: all'
+        - 'w.kotz-judgment-days 385: 1'
+        - 'via w.kotz-judgment-days 385 n.8b: 1'
+        - 'w.sen-church-final-report-book-iii 119: 2'
     tags: [name:clark-ramsey, name:hoover-j-edgar, name:king-martin-luther-jr]
   - id: cal.1968-01.economy
     when: Jan.
@@ -11052,6 +11065,69 @@ entries:
     c: John Frankenheimer, the film director, is media adviser to Robert Kennedy.
     n: '[[w.carter-politics-of-rage-1995]], 467. Names: Frankenheimer, Kennedy. Check: the day.'
     tags: [name:john-frankenheimer, name:kennedy-robert-f]
+  - id: cal.1968.intelligence-6
+    when: 1968, spring
+    date: '1968'
+    at: before 1968-06
+    thread: intelligence
+    also: [students-columbia]
+    c: 'Sullivan writes that when the Columbia action came, spring 1968, "we didn''t know the New Left existed": he teletyped New York for what its files held on the uprising, got newspaper clippings, and on a second demand the answer "We don''t have anything."'
+    n: '[[w.churchill-cointelpro-papers]], 165. Made public: Sullivan and Brown, *The Bureau* (1979), as [[w.churchill-cointelpro-papers]], 366 n.4, cites it. To check: Sullivan and Brown, *The Bureau*, 147 (cited by [[w.churchill-cointelpro-papers]], 366 n.4). Names: Sullivan. Check: [[w.churchill-cointelpro-papers]], 165, calls the account "less than truthful."'
+    tags: [name:sullivan-william-c]
+  - id: cal.1968-01.intelligence-2
+    when: Jan.
+    date: 1968-01
+    thread: intelligence
+    also: [war-opposition, students]
+    c: The FBI begins its "Key Agitators Index," for leaders of SDS and other anti-war groups "extremely active and most vocal" against the United States and calling for civil disobedience; field agents to keep "high level informant coverage" of them, their funds, foreign contacts and plans.
+    n: '[[w.churchill-cointelpro-papers]], 175. To check: *Intelligence Activities and the Rights of Americans*, Book III, 510–2 (cited by [[w.churchill-cointelpro-papers]], 372 n.68).'
+  - id: cal.1968.intelligence-7
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [war-opposition, right-and-the-military]
+    c: 'Army intelligence runs a surveillance net the FBI ties into: some 1,500 plainclothesmen under orders to gather "any category of information related even remotely to people or organizations active in a community in which potential for riot or disorder was present"; cards on more than 100,000 civilian protesters and 760,000 organizations and incidents; Fourth Army at Fort Sam Houston keeps 120,000 file cards of its own.'
+    n: '[[w.churchill-cointelpro-papers]], 178–179. A Senate committee later said the program reached "virtually every group seeking peaceful change." Its monitoring included (373–374 n.78) welfare mothers'' protests in Milwaukee, a church youth and Young Democrats coalition in Colorado, a Halloween party for children in Washington, classes at New York University and a priests'' conference on birth control. To check: *Intelligence Activities and the Rights of Americans*, Book III, 749–50; Goldstein, *Political Repression in Modern America*, 458 (cited by [[w.churchill-cointelpro-papers]], 373 n.77–78). Check: the years of the program, ended in 1971.'
+  - id: cal.1968.antisubversion
+    when: '1968'
+    date: '1968'
+    thread: antisubversion
+    also: [students, black-nationalism]
+    c: The House Un-American Activities Committee reports that New Left and black liberation groups are "seriously considering" armed insurrection and SDS planning "guerrilla-type operations," and recommends the Internal Security Act's detention camps for "warring guerrillas."
+    n: '[[w.churchill-cointelpro-papers]], 179. To check: Goldstein, *Political Repression in Modern America*; Sale, *SDS*, 443 (cited by [[w.churchill-cointelpro-papers]], 374 n.79).'
+  - id: cal.1968.antisubversion-2
+    when: '1968'
+    date: '1968'
+    thread: antisubversion
+    also: [court]
+    c: A Justice Department committee headed by Attorney General Ramsey Clark reviews the emergency detention guidelines to add "flexibility and discretion"; the revision allows preventive detention of members of a "basic revolutionary organization" in the last five years, leaders of fronts, and anyone who "could be expected" to interfere with government in an emergency, whether or not an overt act is shown.
+    n: '[[w.churchill-cointelpro-papers]], 179. To check: *Intelligence Activities and the Rights of Americans*, Book III, 515–6 (cited by [[w.churchill-cointelpro-papers]], 374 n.80). See [[cal.1968.antisubversion]]. Names: Ramsey Clark.'
+    tags: [name:clark-ramsey]
+  - id: cal.1968.antisubversion-3
+    when: '1968'
+    date: '1968'
+    thread: antisubversion
+    also: [students, war-opposition]
+    c: Hayden, Dellinger and other New Left activists are subpoenaed by the House Un-American Activities Committee, after the FBI's "extremist" designations; Abbie Hoffman and Jerry Rubin are called too; Hayden testifies also before the violence commission.
+    n: '[[w.churchill-cointelpro-papers]], 179, 374 n.81. To check: Hayden, *Rebellion and Repression* (1969) (cited by [[w.churchill-cointelpro-papers]], 374 n.81). Names: Hayden, Dellinger.'
+    tags: [name:hayden-tom, name:dellinger-david]
+  - id: cal.1968.intelligence-8
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [civil-disorders]
+    c: Attorney General Clark spearheads the Interdivisional Information Unit to coordinate "all information" on people and groups "who play a role" in civil disorders; its targets run from the NAACP and Urban League to SDS and the Black Panthers, Cesar Chavez, Sammy Davis Jr. and Joan Baez.
+    n: '[[w.churchill-cointelpro-papers]], 181–183. To check: Hearings on the Federal Bureau of Investigation, 534; Rockefeller Commission report, 117–21; *Intelligence Activities and the Rights of Americans*, Book III, 495–505 (cited by [[w.churchill-cointelpro-papers]], 374 n.83–84). Names: Ramsey Clark, Chavez, Sammy Davis Jr., Joan Baez.'
+    tags: [name:clark-ramsey, name:chavez-cesar, name:sammy-davis-jr, name:joan-baez]
+  - id: cal.1968.press-and-broadcasting-5
+    when: 1968–71
+    date: '1968'
+    place: pennsylvania
+    thread: press-and-broadcasting
+    also: [students]
+    c: The *Philadelphia Free Press* is banned from every campus of the Pennsylvania State University system.
+    n: '[[w.churchill-cointelpro-papers]], 193. To check: Glessing, *The Underground Press in America*, 37 (cited by [[w.churchill-cointelpro-papers]], 376 n.110). Check: the year of the ban, which the book does not give.'
+    tags: [city:pennsylvania]
   - id: cal.1968.elections-1968-4
     when: '1968'
     date: '1968'
@@ -11068,6 +11144,57 @@ entries:
     c: 'Johnson to George Ball: "Don''t pay attention to what those little shits on the campuses do. The great beast is the reactionary elements in the country. Those are the people that we have to fear."'
     n: '[[w.buchanan-greatest-comeback]], 332. As Buchanan quotes it, undated but for Wallace''s candidacy. Names: Johnson, Ball. Check: the day and the record of the remark.'
     tags: [name:johnson-lyndon-b, name:ball-george-w]
+  - id: cal.1968.students-5
+    when: '1968'
+    date: '1968'
+    place: illinois
+    thread: students
+    also: [war-opposition]
+    c: 'The Illinois Board of Governors of State Colleges and Universities reverses decisions to hire Lynd at the Chicago Circle campus, Northern Illinois and Chicago State: his travel, writing and speech "beyond mere dissent."'
+    n: '[[w.churchill-cointelpro-papers]], 198. To check: *New York Times*, Aug. 9, 1968 (cited by [[w.churchill-cointelpro-papers]], 377 n.116). See [[cal.1967.students-3]]. Names: Lynd. Check: the year.'
+    tags: [name:lynd-staughton, city:illinois]
+  - id: cal.1968.intelligence-9
+    when: '1968'
+    date: '1968'
+    place: evanston
+    thread: intelligence
+    also: [students]
+    c: A Chicago red-squad officer infiltrated into SDS at Northwestern leads a sit-in.
+    n: '[[w.churchill-cointelpro-papers]], 225. To check: Donner, "Theory and Practice of American Political Intelligence"; Levine, 60–1 (cited by [[w.churchill-cointelpro-papers]], 379 n.176). Check: the day.'
+    tags: [city:evanston]
+  - id: cal.1968.american-indians
+    when: '1968'
+    date: '1968'
+    place: minneapolis
+    thread: american-indians
+    c: Dennis Banks and George Mitchell, Chippewas, found the American Indian Movement in Minneapolis, on the Black Panther model, at first on urban matters such as police harassment; in 1968–70 Clyde Bellecourt, Russell Means, Herb Powless, John Trudell and Joe Locust turn it national, to treaty rights and culture.
+    n: '[[w.churchill-cointelpro-papers]], 233. To check: as cited at [[w.churchill-cointelpro-papers]], 382 n.15. Names: Dennis Banks, George Mitchell, Clyde Bellecourt, Russell Means, Herb Powless, John Trudell, Joe Locust.'
+    tags: [name:banks-dennis, name:george-mitchell, name:clyde-bellecourt, name:means-russell, name:herb-powless, name:john-trudell, name:joe-locust, city:minneapolis]
+  - id: cal.1968.war-opposition
+    when: 1968–71
+    date: '1968'
+    place: michigan
+    thread: war-opposition
+    also: [intelligence, crime-and-hijacking]
+    c: John Sinclair, head of the White Panther Party, is sentenced to nine and a half years for smoking marijuana at a rock concert before two undercover officers, the Bureau having helped the local red squad set him up.
+    n: '[[w.churchill-cointelpro-papers]], 191, 376 n.102. To check: Goodell, *Political Prisoners in America*, 199–206 (cited by [[w.churchill-cointelpro-papers]], 376 n.102). Names: John Sinclair. Check: the year and the court; the book gives no date.'
+    tags: [name:john-sinclair, city:michigan]
+  - id: cal.1968.intelligence-10
+    when: '1968'
+    date: '1968'
+    place: philadelphia
+    thread: intelligence
+    also: [students]
+    c: 'The Philadelphia office draws and hands out the first of its cartoons to destroy SDS at Temple, signed "University Radical Group," with a parody of Joseph McCarthy: a list of 200 who do not advocate violent overthrow of the government.'
+    n: '[[w.churchill-cointelpro-papers]], 187. See [[cal.1968-05-29.intelligence]].'
+    tags: [city:philadelphia]
+  - id: cal.1968.intelligence-11
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [war-opposition]
+    c: The Bureau ties its New Left counterintelligence to the National Security Agency's Project MINARET, the warrantless monitoring of overseas calls and telegrams of watchlisted people and groups, from radicals to celebrities, ordinary protesters and peaceful organizations.
+    n: '[[w.churchill-cointelpro-papers]], 178. Check: the year of the tie; the book gives none.'
   - id: cal.1968-01.elections-1968-nixon-3
     when: Jan.
     date: 1968-01
@@ -11162,6 +11289,23 @@ entries:
     c: 'Accounts of the Bowie unrest: Smith, homegrown, long-smoldering campus complaints, visitors from Howard thanked and gone; Bresler, on State and FBI intelligence, one of a series on black campuses since Orangeburg; an Agnew aide, Democrats'' neglect and paternalistic faculty.'
     n: '[[w.witcover-white-knight]], 164–165. Names: Smith, Bresler.'
     tags: [name:roland-smith, name:charles-bresler]
+  - id: cal.1968.students-6
+    when: '1968'
+    date: '1968'
+    thread: students
+    also: [mississippi, intelligence]
+    c: 'Summer 1968: Jackson office agents interview members of the Tougaloo College Political Action Committee, an SNCC-affiliated student group, at home on summer vacation. By the office''s sources the interviews upset the group badly, its members feeling betrayed by someone at Tougaloo, and many limit their part in its affairs.'
+    n: '[[w.sen-church-final-report-book-iii]], 44, 44 n.181. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from Jackson Field Office to FBI Headquarters, Nov. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 44 n.181). Check: where the members were interviewed.'
+    tags: [state:ms]
+  - id: cal.1968.intelligence-13
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [elections-1968, war-opposition]
+    perhaps:
+      - cal.1968-08-01.intelligence
+    c: The Bureau obtains an activist professor's tax returns and uses a source in a regional Internal Revenue office to arrange an audit, to be timed to interfere with the professor's meetings to plan protest demonstrations at the 1968 Democratic convention.
+    n: '[[w.sen-church-final-report-book-iii]], 57 n.233. Made public: [[w.sen-church-final-report-book-iii]] (1976). Check: whether the audit was made and its day.'
   - id: cal.1968.students-4
     when: 1968, by summer
     date: '1968'
@@ -11316,3 +11460,42 @@ entries:
     c: In the 1968 campaign Germond and colleagues, by his memoir, feel "some collective guilt for the way Nixon had been treated by the press in 1960," and "bent over backward to be 'fair.'"
     n: '[[w.gellman-campaign-of-the-century]], 314. Names: Germond, Nixon. Check: that the feeling is Germond''s 1999 recollection.'
     tags: [name:germond-jack-w, name:nixon-richard-m]
+  - id: cal.1968.press-and-broadcasting-7
+    when: '1968'
+    date: '1968'
+    place: new-orleans
+    thread: press-and-broadcasting
+    also: [intelligence]
+    c: Street vendors of the New Orleans *Nola Express* are arrested again and again for vagrancy and peddling without a license until Judge Herbert Christenberry enjoins it; vendors are treated alike in Atlanta, Berkeley, Indianapolis, Los Angeles, Milwaukee, New York, San Francisco, Seattle and Washington.
+    n: '[[w.churchill-cointelpro-papers]], 191, 376 n.113–114. Check: the year; the book gives none.'
+    tags: [name:herbert-w-christenberry, city:new-orleans]
+  - id: cal.1968.civil-disorders-2
+    when: '1968'
+    date: '1968'
+    place: new-york-city
+    thread: civil-disorders
+    c: Sam Melville, a white activist, leads a campaign of bombing corporations in New York in the late 1960s.
+    n: '[[w.churchill-cointelpro-papers]], 414 n.5. He is killed at Attica in 1971. Names: Sam Melville. Check: the years.'
+    tags: [name:sam-melville, city:new-york-city]
+  - id: cal.1968.intelligence-12
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    c: By the late 1960s ad hoc joint task forces of FBI men and city police red squads take shape in cities such as Chicago and Los Angeles.
+    n: '[[w.churchill-cointelpro-papers]], 309. Check: the years.'
+  - id: cal.1968.robert-kennedy-campaign-2
+    when: '1968'
+    date: '1968'
+    thread: robert-kennedy-campaign
+    also: [king, intelligence]
+    c: When a Jack Anderson story reveals the wiretap on King, Robert Kennedy tells Guthman, by Guthman's later account, that he agreed in the fall of 1963 because Hoover would otherwise move to block the civil rights bill, and that he might as well settle whether Levison had the influence on King the FBI contended.
+    n: 'Edwin O. Guthman, testimony, Mar. 16, 1976, pp. 5, 15–17, as in [[w.sen-church-final-report-book-iii]], 117. Made public: the Church Committee''s final report, bk. III, Apr. 1976. See [[cal.1963-10-10.king]]. Names: Robert Kennedy, Guthman, Levison, King, Hoover. Check: the month; [[cal.1963-10-10.king]] has the column in May 1968.'
+    tags: [name:kennedy-robert-f, name:guthman-edwin-o, name:levison-stanley-d, name:king-martin-luther-jr, name:hoover-j-edgar, ok:fields-at]
+  - id: cal.1968.intelligence-14
+    when: 1968–71
+    date: '1968'
+    thread: intelligence
+    also: [black-nationalism]
+    c: Jewish supporters of the Black Panther Party are sent articles from the party's newspaper containing anti-Semitic statements.
+    n: '[[w.sen-church-final-report-book-iii]], 34. Made public: the Church Committee''s final report, bk. III, Apr. 1976.'
+    tags: [ok:fields-place]

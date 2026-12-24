@@ -16,3 +16,4 @@ Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `re
 - `reword.py EDITS.yaml`: small changes of words in standing calendar entries, each `old` found once, the `src` hash made anew.
 - `postmerge.sh PATTERN [BYWORK]`: the quick checks after a merger, before the commit; it finds most of what the full check would call an error.
 - `fixjoin.py [--fix]`: the claim rows that lost their card when a note's cites were joined, and mends them.
+- `rehash.py`: claim maps whose hash an agent made of the line with its `{n}` marks get the right one; maps stale here and not on `main` are listed. Run after each merge.
