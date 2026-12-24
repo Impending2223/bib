@@ -5750,3 +5750,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - p. 492 (Roy Rubottom, oral history, JFD OH: Dulles and Herter compared) and p. 518 (Robert Cushman, oral history: the classified briefcases): the book gives no interview date. Find the dates of the interviews; p. 411's A. Philip Randolph oral history (LBJ Library) the same.
 - p. 432: Squire Behrens's oral history (CCOH) on Knowland in 1958: no interview date.
 - p. 533: Earl Mazo, returning to the Warsaw ghetto "several years later" than 1959, sees the monument built; the year of the return is for Mazo's own account (note 83).
+
+## Aitken, *Nixon: A Life*, chs. 13-16 (b18-aitken, merged Dec. 24, 2026; notes/book-checks/aitken-nixon.md)
+
+- FO 371/148578, /148583, /148588 (British Embassy telegrams); Selwyn Lloyd papers Box 308; Nixon's Woodcliff Lake boxes 8, 14, 17, 18, 33, 38; Aitken's interviews. Not held.
+- To date from another source: the Hills' win in New York's Court of Appeals (PDF 283); Johnson's quip on Humphrey taking a deep breath (PDF 316); Nixon's 1978 account of choosing Agnew and Maryland kickbacks (PDF 321, a later account).
+- Nixon's first meeting with Agnew at 20 Broad Street (PDF 320) against the Gore reception (cal.1968-01.elections-1968-nixon-3): a Check written.
