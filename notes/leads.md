@@ -5846,3 +5846,18 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - cal.1961-07-20.middle-east: which Morgan (Policy Planning) and which Jones (IO) (XVII, doc. 88).
 - cal.1961-07-20.transition-and-staff: which Roger Jones; the editors' list gives Thomas O. Jones (XXV, doc. 31).
+
+## FRUS documents of July 22-25, 1961 (`notes/frus-reading/1961-07-7.tsv`; frus-1961-07-7, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-7-sonnet.md)
+
+### Sources not reached or unread
+
+- FRUS 1961-63, XXIII, doc. 415 n.2: Steeves's final paper of July 28 (FRUS 1961-63, I, 250-51) is a source still to read; `cal.1961-07-28.laos`, and whether `cal.1961-07.vietnam` (Reeves, 220, month only) is the same paper.
+- FRUS 1961-63, XXI, doc. 169: Yost's statement and the Turkish draft of July 29, *American Foreign Policy: Current Documents, 1961*, 741-42; `cal.1961-07-29.tunisia-2`.
+- FRUS 1961-63, XXIII, doc. 416: the Bowen Mission's 180-page study, Kennedy Library, NSF, Countries, Thailand; `cal.1961-08-01.thailand`.
+- FRUS 1961-63, XXIV, doc. 142: two pages and a two-page attachment not declassified; Central Files, 751J.5/7-2261.
+- FRUS 1961-63, XXV, doc. 174: Tabs A-C not printed; Kennedy Library, NSF, Subjects, United Nations (General), Box 310.
+- The telegrams, memoranda and letters the footnotes cite and do not print are in each entry's "To check:" or in the witness file.
+
+### Figures and facts to check
+
+- cal.1961-08-01.thailand: FRUS prints "Howard E. Bowen of Grinnell"; whether this is Howard R. Bowen, the college's president (XXIII, doc. 416).
