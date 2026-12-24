@@ -1,9 +1,9 @@
-"""assign.py NAME JSON: writes the two assignment files (reader brief's fixed form) for a run, and the dupes mark in each tree."""
+"""assign.py JSON: writes the assignment file (reader brief's fixed form) for a run, and the dupes mark in its tree. `shared`: the source whose one tree the run's spans share (bringin.py)."""
 import json,sys,os
 S=os.environ['READRUN']  # the session's scratchpad folder
-def write(name,src,card,others,hist=False,date='2026-12-23',extra='',day='Dec. 23, 2026'):
+def write(name,src,card,others,hist=False,date='2026-12-23',extra='',day='Dec. 23, 2026',shared=''):
     for who,Who in (('sonnet','Sonnet'),):
-        tree=f'{S}/readers/{name}-{who}'; patch=f'{date}-{name}-{who}'
+        tree=f'{S}/readers/{shared or name}-{who}'; patch=f'{date}-{name}-{who}'
         t=f"""## Assignment
 
 Your tree is `{tree}`. Wherever your brief, a rule or a guide says `/home/user/bib`, or gives a path in the repository, use this tree, and run `./bib` there. Touch no other tree. Put your own working files in `{S}/work/{name}-{who}/` (make it).
@@ -25,6 +25,7 @@ How three things are done in this run:
         t+='- In the by-work edge file every `at:` is `PAGE n.NOTE`: the page, then the note\'s number, or, where there is no note, one word for the thing (`233 n.eldredge`).\n'
         t+='- Other agents work on this machine: stop only a process you started, by its own pid; never `pkill` or `killall` by a name.\n'
         t+='- The check before you hand in is made with the pages before you: print each page\'s text again beside the lines you wrote from it, not from memory, and say in your note how many entries it mended.\n'
+        if shared: t+=f'- Your tree is shared with the readers of the same source named above: its ledger and people register are common, so write only your own files, and claim before you write. Your edges go in `notes/book-checks/{name}-edges.yaml` (a list in the by-work file\'s form), not in the by-work file.\n'
         t+=extra
         os.makedirs(f'{S}/assign',exist_ok=True); open(f'{S}/assign/{name}-{who}.md','w').write(t)
         p=f'{tree}/inbox/.require-dupes'
