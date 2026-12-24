@@ -4868,3 +4868,8 @@ Undated in the book, for another source:
 - cal.1961-07-17.conservation: the day the Senate Interior Committee reported S. 174, July 17 or July 27 (CQ p. 1543); S. Rept. 635.
 - cal.1961-09-08.congress: the House Judiciary vote, dated "Sept. 9" in the issue dated Sept. 8 (CQ p. 1549); the *Congressional Record*.
 
+
+## CQ Weekly Report, Sept. 15, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-09-09.voting-rights-2: United States Commission on Civil Rights, *Voting* (1961 report, book 1), released Sept. 9; not read (CQ p. 1582).
+- cal.1961-09-09.transportation: *Project Horizon*, report of the Task Force on National Aviation Goals, 1961; not read (CQ p. 1593).
+- cal.1961-09.desegregation-schools-2: *Southern School News* on the 1961–62 school opening (CQ p. 1586).

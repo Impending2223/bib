@@ -201,6 +201,7 @@ ops:
 - add:
     entry:
       id: cal.1961-09-06.immigration-3
+      part_of: cal.1961-09-06.immigration
       when: Sept. 6
       date: '1961-09-06'
       thread: immigration
@@ -2312,14 +2313,15 @@ ops:
     words: Carl Elliott, Homer Thornberry and James Trimble reportedly would have voted to table the NDEA bill had it been taken alone.
     item: '[[w.cq-weekly-report]], Sept. 15, 1961, 1581'
 - edit:
+    base: c654ad4f
     id: cal.1961-09-06.school-aid-2
-    base: 6b383f7c
     kind: correct
     set:
-      c: The House, under suspension of the rules on Powell's motion, passes H.R. 9000, extending the National Defense Education Act and aid to impacted areas two years, 378–32; two years was the price of Halleck's support, some Democratic leaders having wanted one.
-      n: '[[w.graham-uncertain-triumph]], 24. [[w.cq-weekly-report]], Sept. 15, 1961, 1569, 1581.'
+      c: 'The House extends the National Defense Education Act and aid to impacted areas two years;{2} the Senate, Sept. 12, passes its own identical bill, against Kennedy''s plea for one year.{3} The House vote on H.R. 9000 is 378–32 (D 221–23, R 157–9) under suspension, the Education and Labor Committee not having considered it: $402,992,000 for impacted areas (Pub. L. 815 and 874), which aid the districts of 319 Members, and $902,992,000 for the NDEA. Powell, the committee chairman, calls it up with the leadership''s agreement on both sides; Democratic leaders reportedly wanted one year but yielded to Halleck''s two. Supporters cite tax-free federal property and the student loans; opponents call impacted aid a "pork barrel" and want the NDEA revised, a bill for which, H.R. 7904, the Rules Committee tabled.{4}'
+      n: '[[w.graham-uncertain-triumph]], 24; [[w.cq-weekly-report]], Sept. 8, 1961, 1541, ii. [[w.cq-weekly-report]], Sept. 15, 1961, 1569, 1581. Names: Powell, Halleck.'
     settles:
     - 'Check: the Senate''s day.'
+    - 'Check: CQ, Sept. 8, 1961, 1541, has the House send H.R. 9000 to the Senate, with no Senate action as of the issue.'
 - edit:
     id: cal.1961.voting-rights
     base: add25cdd
