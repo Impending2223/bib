@@ -4742,3 +4742,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The coup entry (`cal.1967-04-21.europe-and-the-alliance`) is filed under europe-and-the-alliance though the greece thread exists: for whoever refiles older entries.
 - XVI, doc. 275 n.2: telegram 4794 from Athens, Apr. 22 (the King's account of the coup), not read (`cal.1967-04-21.greece`).
 - The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+
+## FRUS documents of Apr. 7-12, 1967 (frus-1967-04-2, Dec. 24, 2026)
+
+- XXXII, doc. 191 n.4: the 303 Committee's reversal of its objection to the student-election proposal, in doc. 200, not read (`cal.1967-04-07.latin-america-dominican-republic`).
+- XVIII, doc. 401: Johnson's final decisions on aid to Israel, in docs. 406 and 416 n.6, not read (`cal.1967-04-07.israel-5`).
+- XXX, doc. 251 n.2: the Freeman-Gaud memorandum on Taiwan, attached and not printed (`cal.1967-04-08.taiwan`).
+- XIII, doc. 246: the record read gives no place for the Nuclear Planning Group's meeting of Apr. 6-7 (`cal.1967-04-06.europe-and-the-alliance-6`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
