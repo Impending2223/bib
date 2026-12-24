@@ -5766,3 +5766,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The WHSF-R and WHSE-R files cited for Chennault, the Johnson tapes and FRUS 1964–1968, vol. 7, as cited, are unread.
 - p. 320: Bay Tuyen and Ut Nho and five guards killed, against the entry's two military police (cal.1968-01-31.vietnam-tet-11, a Check).
 - p. 349: the day of Wilson's remark; the ambassador (John Freeman) and the day of his appointment.
+
+## Black, *Richard M. Nixon: A Life in Full*, pp. 376-488 (b18-black-1, merged Dec. 24, 2026; notes/book-checks/black-richard-m-nixon.md)
+
+- cal.1962.transition-and-staff-2: the book does not say which Schlesinger ran the Presidents' poll (the name tag follows "Kennedy confidant"); look for the 1962 poll's own publication (New York Times Magazine).
+- Macmillan's comparison of the Kennedys to a medieval Italian clan taking over a town (421): the book gives no date; look for it in Macmillan's diaries or Horne.
+- Black, 405, 424: the glosses written rest on the book's judgments; 443 on Kennedy and Warren joking cites note 70, not followed.
+- cal.1966-10-12.republican-party: Eisenhower's letter to Robinson itself (Eisenhower Library).

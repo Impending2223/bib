@@ -56,7 +56,7 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.nixon-rn]], 242–43; [[w.witcover-resurrection-of-richard-nixon]], 31 (the Hughes loan an issue; not this occasion); [[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 239-241; [[w.aitken-nixon]], ch. 14 at n.91 (Nixon''s answer on the loan). [[w.farrell-richard-nixon]], 307. To check: *San Francisco Chronicle*, *Los Angeles Times* and *Los Angeles Herald Examiner*, Oct. 2, 1962 (cited by [[w.ambrose-nixon-1987]], 662–63 nn.48–49). See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden, Hillings, Donald Nixon, Hannah Nixon, Hughes, Finch, Kennedy, Klein.'
+    n: '[[w.nixon-rn]], 242–43; [[w.witcover-resurrection-of-richard-nixon]], 31 (the Hughes loan an issue; not this occasion); [[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 239-241; [[w.aitken-nixon]], ch. 14 at n.91 (Nixon''s answer on the loan). [[w.farrell-richard-nixon]], 307; [[w.black-richard-m-nixon]], 435 (the joint appearance). To check: *San Francisco Chronicle*, *Los Angeles Times* and *Los Angeles Herald Examiner*, Oct. 2, 1962 (cited by [[w.ambrose-nixon-1987]], 662–63 nn.48–49). See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden, Hillings, Donald Nixon, Hannah Nixon, Hughes, Finch, Kennedy, Klein.'
     src:
       c: b100e844
       rows:
@@ -66,6 +66,7 @@ entries:
         - 'w.rarick-california-rising 239-241: 2, 3, 4, 5'
         - 'w.aitken-nixon ch. 14 at n.91: ?'
         - 'w.farrell-richard-nixon 307: 6'
+        - 'w.black-richard-m-nixon 435: ?'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:braden-thomas, state:ca, a:place:san-francisco, name:hillings-patrick-j, name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:finch-robert-h, name:kennedy-john-f, name:klein-herbert-g]
   - id: cal.1962-10-01.mississippi-ole-miss-2
     when: Oct. 1
@@ -397,8 +398,13 @@ entries:
     follows:
       - cal.1962-10-01.elections-1962-3
     part_of: cal.1962-10-01.elections-1962
-    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly." Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually; he refuses any further joint appearance.'
-    n: '[[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 241. Names: Nixon, Brown, Finch, Hughes.'
+    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly." Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually; he refuses any further joint appearance.{1}'
+    n: '[[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 241; [[w.black-richard-m-nixon]], 435 (the Hughes loan exchange). Names: Nixon, Brown, Finch, Hughes.'
+    src:
+      c: 86d175c6
+      rows:
+        - 'w.ambrose-nixon-1987 661–63: 1'
+        - 'w.rarick-california-rising 241: 1'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:finch-robert-h, name:hughes-howard-r-jr, state:ca]
   - id: cal.1962-10-01.japan
     when: By Oct. 1
@@ -452,6 +458,15 @@ entries:
     c: San Francisco, the joint appearance. Asked about two Congressmen of the John Birch Society, Nixon says he endorses no congressional candidate, and asks whether Brown supports two legislators "who helped to lead the riots" against the House committee in San Francisco; Brown answers, against the rules, that he supports them "unequivocally," without saying they were not at City Hall.
     n: '[[w.rarick-california-rising]], 240. The order: after [[cal.1962-10-01.elections-1962]], the same appearance ([[w.rarick-california-rising]], 240). Names: Nixon, Brown.'
     tags: [state:ca, name:nixon-richard-m, name:brown-edmund-g]
+  - id: cal.1962-10-01.elections-1962-7
+    when: Oct. 1
+    date: '1962-10-01'
+    thread: elections-1962
+    also: [california]
+    part_of: cal.1962-10-01.elections-1962
+    c: 'On the Hughes loan: Donald Nixon has since gone bankrupt; Hannah Nixon surrendered the deed to Hughes, who did not accept it, and the property''s income goes into escrow. Nixon later says that Brown "cringed and went away like a whipped dog."'
+    n: '[[w.black-richard-m-nixon]], 435. See [[cal.1962-10-01.elections-1962-4]]. Names: Donald Nixon, Hannah Nixon, Hughes, Nixon, Brown.'
+    tags: [name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:nixon-richard-m, name:brown-edmund-g, state:ca]
   - id: cal.1962-10-02.mayors-cleveland
     when: Oct. 2
     date: '1962-10-02'
@@ -2176,8 +2191,14 @@ entries:
     place: los-angeles
     thread: elections-1962
     also: [press-and-broadcasting, california]
-    c: Nixon says "outside money" is pouring into Brown's campaign, implying but not saying Kennedy money; the *Los Angeles Herald Examiner* heads it "record slush fund charged by nixon." The sides file suits and countersuits charging unfair practices in literature sent out in the names of dummy organizations.
-    n: '[[w.ambrose-nixon-1987]], 664; [[w.rarick-california-rising]], 243. To check: *Los Angeles Herald Examiner*, Oct. 7, 1962 (headline). Names: Nixon, Brown. Check: the day; the headline dates it.'
+    c: Nixon says "outside money" is pouring into Brown's campaign, implying but not saying Kennedy money; the *Los Angeles Herald Examiner* heads it "record slush fund charged by nixon." The sides file suits and countersuits charging unfair practices in literature sent out in the names of dummy organizations.{1} Nixon accuses Brown of a Kennedy-financed slush fund; Brown, of aspiring to be a dictator who would decide who is too communistic to speak at the universities; a Los Angeles Times reporter finds Republicans who say Nixon took funds meant for others.{2}
+    n: '[[w.ambrose-nixon-1987]], 664; [[w.rarick-california-rising]], 243; [[w.black-richard-m-nixon]], 436. To check: *Los Angeles Herald Examiner*, Oct. 7, 1962 (headline). Names: Nixon, Brown. Check: the day; the headline dates it.'
+    src:
+      c: 960a99b5
+      rows:
+        - 'w.ambrose-nixon-1987 664: 1'
+        - 'w.rarick-california-rising 243: 1'
+        - 'w.black-richard-m-nixon 436: 2'
     tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca]
   - id: cal.1962-10-07.france
     when: Oct. 7
@@ -2827,7 +2848,7 @@ entries:
     thread: elections-1962
     also: [republican-party, california]
     c: 'Kennedy campaigns in California for Brown, as do Johnson and six Cabinet members, though Nixon complains of an "invasion of carpetbaggers." At a $100-a-plate dinner on closed-circuit television Eisenhower says of Nixon, "Everything he has done has increased my respect for him," and vouches for his "ability, his sense of duty, his sharpness of mind, his wealth in wisdom." Nixon: all his work "has been worth it just to hear these words from the greatest living American." An aide: "If he''d only given that speech two years ago, Dick Nixon would be President." The master of ceremonies, Arch Monson, Jr.: "Too many people are saying, ''I don''t like Nixon, but I don''t know why.''"'
-    n: '[[w.ambrose-nixon-1987]], 660; [[w.rarick-california-rising]], 239, 244. To check: *Los Angeles Times*, Oct. 9, 1962, and [[w.brodie-richard-nixon]], 460 (cited by [[w.ambrose-nixon-1987]], 660 n.37); *Newsweek*, Oct. 29, 1962 (cited by [[w.ambrose-nixon-1987]], 660 n.38). Names: Kennedy, Brown, Johnson, Nixon, Eisenhower, Monson. Check: the day of the dinner.'
+    n: '[[w.ambrose-nixon-1987]], 660; [[w.rarick-california-rising]], 239, 244; [[w.black-richard-m-nixon]], 435 (Eisenhower''s endorsement and the administration''s campaigning). To check: *Los Angeles Times*, Oct. 9, 1962, and [[w.brodie-richard-nixon]], 460 (cited by [[w.ambrose-nixon-1987]], 660 n.37); *Newsweek*, Oct. 29, 1962 (cited by [[w.ambrose-nixon-1987]], 660 n.38). Names: Kennedy, Brown, Johnson, Nixon, Eisenhower, Monson. Check: the day of the dinner.'
     tags: [name:kennedy-john-f, name:brown-edmund-g, name:johnson-lyndon-b, name:nixon-richard-m, name:eisenhower-dwight-d, name:arch-monson-jr, state:ca, ok:fields-place, ok:name-untagged]
   - id: cal.1962-10-09.vietnam-2
     when: Oct. 9
@@ -3499,12 +3520,13 @@ entries:
     date: '1962-10-11'
     thread: elections-1962
     also: [press-and-broadcasting, california]
-    c: 'The *Times*: "question about cruise on yacht angers brown," the Republicans charging that Brown took free luxury cruises on an oilman''s yacht, and "nixon accuses gov. brown of vilifying him"; on Oct. 12 the *Chronicle* sets side by side "nixon blasts brown" and "brown says nixon using birch tactics."{1} The *Los Angeles Herald Examiner*, the next day, heads it "brown resorts to ''smears,'' says nixon."{2}'
-    n: '[[w.ambrose-nixon-1987]], 665. To check: *Los Angeles Times*, Oct. 11, and *San Francisco Chronicle*, Oct. 12, 1962 (headlines). Names: Brown, Nixon. Check: the day of the yacht charge.'
+    c: 'The *Times*: "question about cruise on yacht angers brown," the Republicans charging that Brown took free luxury cruises on an oilman''s yacht, and "nixon accuses gov. brown of vilifying him"; on Oct. 12 the *Chronicle* sets side by side "nixon blasts brown" and "brown says nixon using birch tactics."{1} The *Los Angeles Herald Examiner*, the next day, heads it "brown resorts to ''smears,'' says nixon."{2} Brown claims to be "a better American" than Nixon.{3}'
+    n: '[[w.ambrose-nixon-1987]], 665; [[w.black-richard-m-nixon]], 436 (the yacht cruises; from "Brown claims to be ''a"). To check: *Los Angeles Times*, Oct. 11, and *San Francisco Chronicle*, Oct. 12, 1962 (headlines). Names: Brown, Nixon. Check: the day of the yacht charge.'
     src:
-      c: de69e392
+      c: f4c5de71
       rows:
         - 'w.ambrose-nixon-1987 665: 1, 2'
+        - 'w.black-richard-m-nixon 436: 3'
     tags: [name:brown-edmund-g, name:nixon-richard-m, state:ca, ok:fields-place]
   - id: cal.1962-10-11.italy-2
     when: Oct. 11
@@ -3782,12 +3804,13 @@ entries:
     place: indianapolis
     thread: elections-1962
     c: 'Indianapolis, campaigning for Bayh against Capehart: "These self-appointed generals and admirals who want to send somebody else''s son to war ought to be kept home by the voters and be replaced by somebody like Birch Bayh." Then Buffalo.'
-    n: 'Remarks at the Indianapolis Airport, [1962 Pub. Papers 771](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=831) (Oct. 13, 1962). [[w.reeves-president-kennedy]], 368. Check: Reeves has it Sunday, Oct. 14 (368); the Papers date it Oct. 13. See [[cal.1962-08-27.republican-party-congress]]. Names: Bayh, Capehart, Kennedy.'
+    n: 'Remarks at the Indianapolis Airport, [1962 Pub. Papers 771](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=831) (Oct. 13, 1962). [[w.reeves-president-kennedy]], 368; [[w.black-richard-m-nixon]], 440 (Kennedy against Capehart). Check: Reeves has it Sunday, Oct. 14 (368); the Papers date it Oct. 13. See [[cal.1962-08-27.republican-party-congress]]. Names: Bayh, Capehart, Kennedy.'
     src:
       c: 6fed9d61
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=831: all'
         - 'w.reeves-president-kennedy 368: all'
+        - 'w.black-richard-m-nixon 440: ?'
     tags: [name:bayh-birch, name:capehart-homer-e, name:kennedy-john-f, a:place:indianapolis, a:place:buffalo]
   - id: cal.1962-10-13.vietnam
     when: Oct. 13
@@ -5118,10 +5141,10 @@ entries:
     date: '1962-10-18'
     place: washington
     thread: missile-crisis-diplomacy
-    c: 'Gromyko at the White House: Soviet aid to Cuba defensive.{1} Kennedy does not show the photographs.{2} On Berlin Gromyko proposes an international arbitration authority for access, for all routes or air only, tied to settling the rest, and hints at taking American views on reunification; Kennedy says access could be settled to both sides'' satisfaction, and that he would see Khrushchev if he came to New York, better without speaking of an agenda.{3}'
-    n: '[FRUS vol. 11](https://history.state.gov/historicaldocuments/frus1961-63v11). [[w.reeves-president-kennedy]], 381–82; [[w.rusk-as-i-saw-it-1990]], 233; [[w.sorensen-kennedy]], 689–91; [[w.dobrynin-in-confidence]], 79–81 (Dobrynin present; "defensive" and "offensive," missiles never named; a summit proposed, put off by Rusk''s call that day; Gromyko''s cable: "the situation is quite satisfactory"); [[w.fursenko-khrushchevs-cold-war]], 467 (the meetings; Khrushchev reads the reports of them); [[w.odonnell-johnny-we-hardly-knew]], 361–62 (Gromyko in the Oval Office on Thursday afternoon; Kennedy, by his own account that night, read him his Sept. 4 warning and "dying to confront him with our evidence" did not: "It was incredible to sit there and watch the lies coming out of his mouth"); [[w.ddf-1962]], II, no. 109, 310 (Yost''s account to Seydoux of Gromyko''s assurance). [[w.fursenko-one-hell-of-a]], 231–32 (the meeting; Gromyko''s report to Moscow, "wholly satisfactory"); [[w.ddf-1962]], II, no. 141, 377–78. See [[cal.1962-05-24.missile-crisis]]. Names: Gromyko, Kennedy, Khrushchev.'
+    c: 'Gromyko at the White House: Soviet aid to Cuba defensive.{1} Kennedy does not show the photographs.{2} On Berlin Gromyko proposes an international arbitration authority for access, for all routes or air only, tied to settling the rest, and hints at taking American views on reunification; Kennedy says access could be settled to both sides'' satisfaction, and that he would see Khrushchev if he came to New York, better without speaking of an agenda.{3} Gromyko accuses the United States of "pestering" a little country; Kennedy reminds him of his warning six weeks before against offensive weapons in Cuba.{4}'
+    n: '[FRUS vol. 11](https://history.state.gov/historicaldocuments/frus1961-63v11). [[w.reeves-president-kennedy]], 381–82; [[w.rusk-as-i-saw-it-1990]], 233; [[w.sorensen-kennedy]], 689–91; [[w.dobrynin-in-confidence]], 79–81 (Dobrynin present; "defensive" and "offensive," missiles never named; a summit proposed, put off by Rusk''s call that day; Gromyko''s cable: "the situation is quite satisfactory"); [[w.fursenko-khrushchevs-cold-war]], 467 (the meetings; Khrushchev reads the reports of them); [[w.odonnell-johnny-we-hardly-knew]], 361–62 (Gromyko in the Oval Office on Thursday afternoon; Kennedy, by his own account that night, read him his Sept. 4 warning and "dying to confront him with our evidence" did not: "It was incredible to sit there and watch the lies coming out of his mouth"); [[w.ddf-1962]], II, no. 109, 310 (Yost''s account to Seydoux of Gromyko''s assurance). [[w.fursenko-one-hell-of-a]], 231–32 (the meeting; Gromyko''s report to Moscow, "wholly satisfactory"); [[w.ddf-1962]], II, no. 141, 377–78. [[w.black-richard-m-nixon]], 437 (Gromyko at the White House; from "Gromyko accuses the United States"). See [[cal.1962-05-24.missile-crisis]]. Names: Gromyko, Kennedy, Khrushchev.'
     src:
-      c: 8c51de84
+      c: adf0e0f0
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11: 1, 2'
         - 'w.reeves-president-kennedy 381–82: 1, 2'
@@ -5136,6 +5159,7 @@ entries:
         - 'w.odonnell-johnny-we-hardly-knew 361–62: 1, 2'
         - 'w.ddf-1962 II, no. 109, 310: ?'
         - 'w.ddf-1962 II, no. 141, 377–78: 3'
+        - 'w.black-richard-m-nixon 437: 4'
     tags: [name:gromyko-andrei, name:kennedy-john-f, a:polity:cu, name:khrushchev-nikita-s]
     time_range:
       - 1962-10-18T13:00Z
@@ -6157,16 +6181,17 @@ entries:
     place: washington
     thread: missile-crisis-diplomacy
     also: [robert-kennedy]
-    c: 'Stevenson argues at the NSC for offering to give up the missile bases in Turkey and Italy to get the Soviet missiles out of Cuba.{1} Robert Kennedy, by his notes: "a rather strong argument with him"; he suggests privately to the President that someone else replace Stevenson at the UN, "such a weak man in these kinds of negotiations."{2} The President to O''Donnell: "I admire [Stevenson] for saying what he did."{3}'
-    n: 'Minutes of the 505th Meeting of the National Security Council, [FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v11/d34) (Oct. 20, 1962) (Stevenson''s argument). [[w.schlesinger-robert-kennedy-and-his]], 516; [[w.odonnell-johnny-we-hardly-knew]], 366 (the President to O''Donnell and Robert Kennedy on the Truman Balcony: "I think Adlai showed plenty of strength and courage ... I admire him for saying what he said"; Robert Kennedy''s proposal, "put somebody like John McCloy in his place"). Check: the day of the suggestion. To check: Robert Kennedy, memorandum, Nov. 15, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 516 n.81). See [[cal.1962-10-20.missile-crisis]]. Names: Stevenson, Robert Kennedy, Kennedy, O''Donnell.'
+    c: 'Stevenson argues at the NSC for offering to give up the missile bases in Turkey and Italy to get the Soviet missiles out of Cuba.{1} Robert Kennedy, by his notes: "a rather strong argument with him"; he suggests privately to the President that someone else replace Stevenson at the UN, "such a weak man in these kinds of negotiations."{2} The President to O''Donnell: "I admire [Stevenson] for saying what he did."{3} Kennedy acknowledges that the missiles in Turkey and Italy may have to go later, but not at the same time as the Soviet ones.{4}'
+    n: 'Minutes of the 505th Meeting of the National Security Council, [FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v11/d34) (Oct. 20, 1962) (Stevenson''s argument). [[w.schlesinger-robert-kennedy-and-his]], 516; [[w.odonnell-johnny-we-hardly-knew]], 366 (the President to O''Donnell and Robert Kennedy on the Truman Balcony: "I think Adlai showed plenty of strength and courage ... I admire him for saying what he said"; Robert Kennedy''s proposal, "put somebody like John McCloy in his place"); [[w.black-richard-m-nixon]], 437 (Stevenson''s offer; from "Kennedy acknowledges that the missiles"). Check: the day of the suggestion. To check: Robert Kennedy, memorandum, Nov. 15, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 516 n.81). See [[cal.1962-10-20.missile-crisis]]. Names: Stevenson, Robert Kennedy, Kennedy, O''Donnell.'
     src:
-      c: 02cb1fd2
+      c: 423324bd
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d34: 1'
         - 'w.schlesinger-robert-kennedy-and-his 516: 1, 2, 3'
         - 'via w.schlesinger-robert-kennedy-and-his 516 n.79: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 516 n.81: 2'
         - 'w.odonnell-johnny-we-hardly-knew 366: ?'
+        - 'w.black-richard-m-nixon 437: 4'
     tags: [name:stevenson-adlai-e, name:kennedy-robert-f, name:kennedy-john-f, name:odonnell-kenneth-p, a:polity:tr, a:polity:it, a:polity:cu]
   - id: cal.1962-10-20.missile-crisis-excomm-3
     when: Oct. 20
@@ -6397,7 +6422,7 @@ entries:
     follows:
       - cal.1962-10-20.missile-crisis-14
     c: Quarantine chosen over air strike.{2} That afternoon, in the Oval Room upstairs, Kennedy announces the blockade; Rusk and McNamara support him; Stevenson proposes to offer the Jupiters in Turkey and Guantánamo; Dillon, Lovett and McCone criticize him.{3}
-    n: '[FRUS 1961–63, XI, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v11/d34) (minutes of the 505th meeting of the National Security Council, Washington, Oct. 20, 1962, 2:30–5:10 p.m.). [[w.schlesinger-robert-kennedy-and-his]], 510–11 (the choice); [[w.fursenko-one-hell-of-a]], 234–35 (after two hours, the vote; the blockade carries); [[w.rusk-as-i-saw-it-1990]], 234 (the decision; Rusk''s recommendation, McNamara''s and Johnson''s, by Rusk''s account); [[w.sorensen-kennedy]], 692–93 (2:30 p.m., the Oval Room upstairs, the 505th meeting of the National Security Council, 693); [[w.thomas-robert-kennedy]], 219–20 (the ExComm that Saturday afternoon; Stevenson''s proposal; the blockade chosen); [[w.caro-passage-of-power]], 211 (the ExComm decides on the blockade, or "quarantine," over the Joint Chiefs'' call for immediate bombing); [[w.odonnell-johnny-we-hardly-knew]], 365 (that afternoon in the Oval Room the President "announced and discussed his decision to put the blockade into effect during the following week"; Stevenson; Dillon, Lovett and McCone); [[w.reeves-president-kennedy]], 385–88 (at two-thirty the President sits down with his advisers, 388); [[w.ball-past-has-another-pattern]], 294–95 (2:30 p.m., the Oval Office: Rusk''s handwritten summary; Kennedy for the blockade; Stevenson''s dissent; Dillon, Lovett and McCone upbraid him). Check: O''Donnell (365) and Sorensen (*Kennedy*, 693) have the meeting in the Oval Room upstairs; Ball, in the Oval Office (294); Thomas, in the Cabinet Room (220). The order: after [[cal.1962-10-20.missile-crisis-14]], [[w.reeves-president-kennedy]], 388 ("At two-thirty"). See [[cal.1962-10-16.missile-crisis]]. Names: Kennedy, Stevenson, Rusk, McNamara, Dillon, Lovett, McCone.'
+    n: '[FRUS 1961–63, XI, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v11/d34) (minutes of the 505th meeting of the National Security Council, Washington, Oct. 20, 1962, 2:30–5:10 p.m.). [[w.schlesinger-robert-kennedy-and-his]], 510–11 (the choice); [[w.fursenko-one-hell-of-a]], 234–35 (after two hours, the vote; the blockade carries); [[w.rusk-as-i-saw-it-1990]], 234 (the decision; Rusk''s recommendation, McNamara''s and Johnson''s, by Rusk''s account); [[w.sorensen-kennedy]], 692–93 (2:30 p.m., the Oval Room upstairs, the 505th meeting of the National Security Council, 693); [[w.thomas-robert-kennedy]], 219–20 (the ExComm that Saturday afternoon; Stevenson''s proposal; the blockade chosen); [[w.caro-passage-of-power]], 211 (the ExComm decides on the blockade, or "quarantine," over the Joint Chiefs'' call for immediate bombing); [[w.odonnell-johnny-we-hardly-knew]], 365 (that afternoon in the Oval Room the President "announced and discussed his decision to put the blockade into effect during the following week"; Stevenson; Dillon, Lovett and McCone); [[w.reeves-president-kennedy]], 385–88 (at two-thirty the President sits down with his advisers, 388); [[w.ball-past-has-another-pattern]], 294–95 (2:30 p.m., the Oval Office: Rusk''s handwritten summary; Kennedy for the blockade; Stevenson''s dissent; Dillon, Lovett and McCone upbraid him); [[w.black-richard-m-nixon]], 437 (the choice of quarantine). Check: O''Donnell (365) and Sorensen (*Kennedy*, 693) have the meeting in the Oval Room upstairs; Ball, in the Oval Office (294); Thomas, in the Cabinet Room (220). The order: after [[cal.1962-10-20.missile-crisis-14]], [[w.reeves-president-kennedy]], 388 ("At two-thirty"). See [[cal.1962-10-16.missile-crisis]]. Names: Kennedy, Stevenson, Rusk, McNamara, Dillon, Lovett, McCone.'
     src:
       c: a5dfe3ad
       rows:
@@ -6415,6 +6440,7 @@ entries:
         - 'via w.thomas-robert-kennedy 220 n.stevenson-proposed-swapping: 2'
         - 'w.caro-passage-of-power 211: 2'
         - 'w.odonnell-johnny-we-hardly-knew 365: 2, 3'
+        - 'w.black-richard-m-nixon 437: ?'
     tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:rusk-dean, name:mcnamara-robert-s, name:dillon-c-douglas, name:lovett-robert-a, name:mccone-john-a, a:polity:tr, a:place:guantanamo]
     time_range:
       - 1962-10-20T18:30Z
@@ -6935,7 +6961,7 @@ entries:
       - cal.1962-10-22.missile-crisis-quarantine-2
       - cal.1962-10-22.missile-crisis-diplomacy-4
     c: Address, 7 p.m. Quarantine.{1} A missile from Cuba to bring full retaliation on the Soviet Union.{2}
-    n: 'Radio and Television Report to the American People on the Soviet Arms Buildup in Cuba, [1962 Pub. Papers 806](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866) (Oct. 22, 1962). Recording (K–J Adm. II.I). [[w.fursenko-one-hell-of-a]], 245–46; [[w.sorensen-kennedy]], 697–702; [[w.fursenko-khrushchevs-cold-war]], 475; [[w.graham-uncertain-triumph]], 38; [[w.lengxi-shinian-lunzhan-1956-1966]], 500–501 (Wu, from Robert Kennedy''s account: Kennedy''s television address the evening of Oct. 22, the naval quarantine within 500 miles of Cuba, more than a hundred warships; the CIA''s U-2 had found the missile sites Oct. 16); [[w.macfarquhar-origins-of-the-cultural]], III, 315–16 (Kennedy reveals the discovery, demands that the missiles be removed and announces a naval quarantine); [[w.yang-shangkun-riji]], II, 218 (Oct. 22, 1962; as noted at Peking: Kennedy proclaims a blockade of Cuba and calls on the Soviet Union to remove its offensive weapons; note 1: Kennedy); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on NATO, n.31. After the entries their sources set before the address: [[cal.1962-10-22.soviet-union|the Presidium]]; [[cal.1962-10-22.missile-crisis-6|Rusk with Dobrynin]]; [[cal.1962-10-22.missile-crisis-10|Clifford''s calls]]; [[cal.1962-10-22.missile-crisis-11|Rockefeller''s statement]]; [[cal.1962-10-22.missile-crisis-13|Obote]]; [[cal.1962-10-22.missile-crisis-15|Robert Kennedy''s notes]]; [[cal.1962-10-22.missile-crisis-18|the calls to the former Presidents]]. [[w.ddf-1962]], II, no. 109, 310 n.2. [[w.aapd-1963]], no. 1, 4 n.4. To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]].'
+    n: 'Radio and Television Report to the American People on the Soviet Arms Buildup in Cuba, [1962 Pub. Papers 806](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866) (Oct. 22, 1962). Recording (K–J Adm. II.I). [[w.fursenko-one-hell-of-a]], 245–46; [[w.sorensen-kennedy]], 697–702; [[w.fursenko-khrushchevs-cold-war]], 475; [[w.graham-uncertain-triumph]], 38; [[w.lengxi-shinian-lunzhan-1956-1966]], 500–501 (Wu, from Robert Kennedy''s account: Kennedy''s television address the evening of Oct. 22, the naval quarantine within 500 miles of Cuba, more than a hundred warships; the CIA''s U-2 had found the missile sites Oct. 16); [[w.macfarquhar-origins-of-the-cultural]], III, 315–16 (Kennedy reveals the discovery, demands that the missiles be removed and announces a naval quarantine); [[w.yang-shangkun-riji]], II, 218 (Oct. 22, 1962; as noted at Peking: Kennedy proclaims a blockade of Cuba and calls on the Soviet Union to remove its offensive weapons; note 1: Kennedy); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on NATO, n.31. After the entries their sources set before the address: [[cal.1962-10-22.soviet-union|the Presidium]]; [[cal.1962-10-22.missile-crisis-6|Rusk with Dobrynin]]; [[cal.1962-10-22.missile-crisis-10|Clifford''s calls]]; [[cal.1962-10-22.missile-crisis-11|Rockefeller''s statement]]; [[cal.1962-10-22.missile-crisis-13|Obote]]; [[cal.1962-10-22.missile-crisis-15|Robert Kennedy''s notes]]; [[cal.1962-10-22.missile-crisis-18|the calls to the former Presidents]]. [[w.ddf-1962]], II, no. 109, 310 n.2. [[w.aapd-1963]], no. 1, 4 n.4. [[w.black-richard-m-nixon]], 438 (the address). To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]].'
     src:
       c: f64c4a7f
       rows:
@@ -6955,6 +6981,7 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on NATO, n.31: 1, 2'
         - 'w.ddf-1962 II, no. 109, 310 n.2: 1, 2'
         - 'w.aapd-1963 no. 1, 4 n.4: 1, 2'
+        - 'w.black-richard-m-nixon 438: ?'
     tags: [name:kennedy-john-f, a:polity:cu, a:polity:ussr]
   - id: cal.1962-10-22.robert-kennedy
     when: Oct. 22
@@ -7389,7 +7416,7 @@ entries:
     thread: missile-crisis-diplomacy
     also: [france]
     c: 'Paris, 5 p.m.{1} Acheson, with Lyon, gives de Gaulle the President''s letter and the first part of his address;{2} Sherman Kent ready with the photographs.{3} De Gaulle: no French objection to the blockade, though he doubts it will get the missiles out;{4} Moscow more likely to answer in Berlin; "France will act in accord with you."{5} He appreciates being informed, after the decision.{6} Kennedy''s letter also says he need not draw de Gaulle''s attention to what the Soviet step may do in Berlin. Acheson''s account, de Gaulle''s judgment and the photographs are in their own entries.{7}'
-    n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v11/d46) (Lyon to Rusk, 9 p.m.). [[w.sorensen-kennedy]], 697, 705 (Acheson the emissary to de Gaulle and NATO; de Gaulle''s backing, no complaint of no advance consultation); [[w.gaulle-discours-et-messages-vol]], xviii; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (dates the talks with Acheson and Dixon Oct. 21); [[w.ddf-1962]], II, no. 112, 315 and n.3, 316–19. Check: the 1986 chronology of the *Lettres, notes et carnets* dates de Gaulle''s talks with Acheson Oct. 21; de Gaulle''s letter of Oct. 22 puts Acheson that afternoon. See [[cal.1962-10-22.missile-crisis-8]]. Names: Acheson, de Gaulle, Kent.'
+    n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v11/d46) (Lyon to Rusk, 9 p.m.). [[w.sorensen-kennedy]], 697, 705 (Acheson the emissary to de Gaulle and NATO; de Gaulle''s backing, no complaint of no advance consultation); [[w.gaulle-discours-et-messages-vol]], xviii; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (dates the talks with Acheson and Dixon Oct. 21); [[w.ddf-1962]], II, no. 112, 315 and n.3, 316–19. [[w.black-richard-m-nixon]], 438 (Acheson with de Gaulle). Check: the 1986 chronology of the *Lettres, notes et carnets* dates de Gaulle''s talks with Acheson Oct. 21; de Gaulle''s letter of Oct. 22 puts Acheson that afternoon. See [[cal.1962-10-22.missile-crisis-8]]. Names: Acheson, de Gaulle, Kent.'
     src:
       c: 534ea8b0
       rows:
@@ -7398,6 +7425,7 @@ entries:
         - 'w.gaulle-discours-et-messages-vol xviii: 1, 2, 3, 4, 5, 6'
         - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
         - 'w.ddf-1962 II, no. 112, 315 and n.3, 316–19: 7'
+        - 'w.black-richard-m-nixon 438: ?'
     tags: [name:acheson-dean-g, name:de-gaulle-charles, name:kent-sherman, a:place:paris, a:place:moscow, a:place:berlin, a:polity:fr]
   - id: cal.1962-10-22.missile-crisis-23
     when: Oct. 22
@@ -7560,14 +7588,15 @@ entries:
     when: Oct. 22
     date: '1962-10-22'
     thread: missile-crisis-diplomacy
-    c: 'McCloy summoned to sit at Stevenson''s right hand at the UN; the President sends Schlesinger to New York too.{1} Robert Kennedy to Schlesinger, at the plane: "That fellow is ready to give everything away. We will have to make a deal in the end; but we must stand firm now."{2} By Schlesinger''s journal.{3}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 516. To check: Schlesinger, journal, Oct. 22, 1962, Schlesinger Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 516 n.82). See [[cal.1962-10-20.missile-crisis-diplomacy]]. Names: McCloy, Stevenson, Kennedy, Schlesinger, Robert Kennedy.'
+    c: 'McCloy summoned to sit at Stevenson''s right hand at the UN; the President sends Schlesinger to New York too.{1} Robert Kennedy to Schlesinger, at the plane: "That fellow is ready to give everything away. We will have to make a deal in the end; but we must stand firm now."{2} By Schlesinger''s journal.{3} On Oct. 21 Kennedy asks Lovett whether Stevenson can negotiate terms with the Russians; Lovett thinks not, and McCloy is brought in to reinforce Stevenson.{4}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 516; [[w.black-richard-m-nixon]], 437. To check: Schlesinger, journal, Oct. 22, 1962, Schlesinger Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 516 n.82). See [[cal.1962-10-20.missile-crisis-diplomacy]]. Names: McCloy, Stevenson, Kennedy, Schlesinger, Robert Kennedy, Lovett.'
     src:
-      c: 4f07cdb1
+      c: 76aec23e
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 516: 1, 2, 3'
         - 'via w.schlesinger-robert-kennedy-and-his 516 n.82: 2'
-    tags: [name:mccloy-john-j, name:stevenson-adlai-e, name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:kennedy-robert-f, a:place:new-york-city]
+        - 'w.black-richard-m-nixon 437: 4'
+    tags: [name:mccloy-john-j, name:stevenson-adlai-e, name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:kennedy-robert-f, a:place:new-york-city, name:lovett-robert-a]
   - id: cal.1962-10-22.missile-crisis-32
     when: Oct. 22
     date: '1962-10-22'
@@ -7653,7 +7682,7 @@ entries:
     follows:
       - cal.1962-10-22.middle-east
     c: 'London, after the text of Kennedy''s speech arrives about 5 p.m. Macmillan and Home draft the reply: support in preventing the Russians'' "new act of aggression," with points for thought. A first draft, advising him to seize Cuba, dropped.'
-    n: '[[w.macmillan-diaries]], 509 (the "Suez analogy"; the fear of a trade of the Cuban rockets for Turkish or Italian bases, or of Berlin for Cuba). The order: after [[cal.1962-10-22.middle-east]], the diary''s order alone ([[w.macmillan-diaries]], 509, its order in the entry), the speech arriving "about 5pm" after the luncheon talk on the Yemen. See [[cal.1962-10-22.missile-crisis-16]]. Names: Macmillan, Douglas-Home, Kennedy.'
+    n: '[[w.macmillan-diaries]], 509 (the "Suez analogy"; the fear of a trade of the Cuban rockets for Turkish or Italian bases, or of Berlin for Cuba); [[w.black-richard-m-nixon]], 438 (the British support). The order: after [[cal.1962-10-22.middle-east]], the diary''s order alone ([[w.macmillan-diaries]], 509, its order in the entry), the speech arriving "about 5pm" after the luncheon talk on the Yemen. See [[cal.1962-10-22.missile-crisis-16]]. Names: Macmillan, Douglas-Home, Kennedy.'
     tags: [name:macmillan-harold, name:douglas-home-alec, name:kennedy-john-f, polity:uk, polity:us, polity:cu, polity:ussr, name:home-alec-douglas, a:place:london, a:polity:cu]
     time_zone: Europe/London
   - id: cal.1962-10-22.europe-and-the-alliance
@@ -8211,17 +8240,18 @@ entries:
     time: 1962-10-23T20:00Z
     place: nyc
     thread: missile-crisis-diplomacy
-    c: 'Stevenson to the Security Council from 4 p.m., his text finished as he speaks; the OAS resolution handed to him in the course of it. Kennedy wires him: "It has given our cause a great start."{1} The Council meets on the American, Soviet and Cuban requests.{2}'
-    n: '[[w.department-of-state-bulletin]], [Nov. 12, 1962, 723](https://archive.org/details/departmentofstat4762unit/page/723/mode/1up) (the statement of Oct. 23). [[w.schlesinger-thousand-days-1965]], 813–14; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the United States takes Cuba to the Security Council); [[w.ddf-1962]], II, no. 109, 311 n.1. [[w.sorensen-kennedy]], 706. See [[cal.1962-10-16.missile-crisis]]. Names: Stevenson, Kennedy.'
+    c: 'Stevenson to the Security Council from 4 p.m., his text finished as he speaks; the OAS resolution handed to him in the course of it. Kennedy wires him: "It has given our cause a great start."{1} The Council meets on the American, Soviet and Cuban requests.{2} Zorin flatly denies that there are any such missiles in Cuba.{3}'
+    n: '[[w.department-of-state-bulletin]], [Nov. 12, 1962, 723](https://archive.org/details/departmentofstat4762unit/page/723/mode/1up) (the statement of Oct. 23). [[w.schlesinger-thousand-days-1965]], 813–14; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the United States takes Cuba to the Security Council); [[w.ddf-1962]], II, no. 109, 311 n.1. [[w.sorensen-kennedy]], 706; [[w.black-richard-m-nixon]], 438. See [[cal.1962-10-16.missile-crisis]]. Names: Stevenson, Kennedy, Zorin.'
     src:
-      c: fd4195cb
+      c: ffc53930
       rows:
         - 'https://archive.org/details/departmentofstat4762unit/page/723/mode/1up: 1'
         - 'w.schlesinger-thousand-days-1965 813–14: 1'
         - 'w.sorensen-kennedy 706: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
         - 'w.ddf-1962 II, no. 109, 311 n.1: 2'
-    tags: [name:stevenson-adlai-e, name:kennedy-john-f]
+        - 'w.black-richard-m-nixon 438: 3'
+    tags: [name:stevenson-adlai-e, name:kennedy-john-f, name:zorin-valerian]
   - id: cal.1962-10-23.missile-crisis-5
     when: Oct. 23
     date: '1962-10-23'
@@ -9118,6 +9148,14 @@ entries:
     c: Garnier reports no concrete economic result from the Romanian leaders' visit to India; Germany and Berlin raised only in general terms; the Romanian President, at Indian insistence, much softened the words against the Western powers in his Red Fort speech.
     n: '[[w.ddf-1962]], II, no. 124, 342 n.2. Made public: [[w.ddf-1962]] (1999). To check: New Delhi telegram 1247, Oct. 23, 1962 (cited by [[w.ddf-1962]], II, 342 n.2). Names: Garnier, Gheorghiu-Dej. Check: the day.'
     tags: [name:jean-paul-garnier, name:gheorghiu-dej-gheorghe, ok:fields-place]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-16
+    when: Oct. 23
+    date: '1962-10-23'
+    place: paris
+    thread: missile-crisis-diplomacy
+    c: De Gaulle summons the Soviet ambassador in Paris and tells him of France's solidarity with the United States; told it could mean nuclear war, he answers "I doubt it, but in that case, we will perish together," and dismisses him. De Gaulle afterwards cites the crisis as proof that the United States puts its own hemisphere's security before solidarity with Europe.
+    n: '[[w.black-richard-m-nixon]], 438; 439 (the later use of the crisis). Names: de Gaulle. Check: Black, 438, says "the next morning" after Acheson''s call of Oct. 22 and does not name the ambassador.'
+    tags: [name:de-gaulle-charles, a:place:paris]
   - id: cal.1962-10-24.missile-crisis
     when: Oct. 24
     date: '1962-10-24'
@@ -9792,7 +9830,7 @@ entries:
     thread: missile-crisis
     also: [elections-1962]
     c: 'Los Angeles. Joseph Quinn, the civil defense director: "in the event of hostilities, President Kennedy likely would sign an order closing all retail outlets for five days." Panic sweeps Los Angeles, Orange County and elsewhere: supermarket lines twenty-five deep, shelves stripped, some fighting reported.'
-    n: '[[w.ambrose-nixon-1987]], 666. To check: *San Francisco Chronicle*, Oct. 25, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.56). Names: Quinn, Kennedy.'
+    n: '[[w.ambrose-nixon-1987]], 666; [[w.black-richard-m-nixon]], 440 (Quinn''s warning). To check: *San Francisco Chronicle*, Oct. 25, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.56). Names: Quinn, Kennedy.'
     tags: [name:joseph-quinn, name:kennedy-john-f, state:ca]
   - id: cal.1962-10-24.missile-crisis-diplomacy-15
     when: Oct. 24
@@ -9897,7 +9935,7 @@ entries:
     place: nyc
     thread: missile-crisis-diplomacy
     c: Stevenson and Zorin at the Security Council.{1} "Until hell freezes over."{2} The photographs shown.{3}
-    n: '[U.N. Security Council, *Official Records*, 17th year, 1025th meeting, Oct. 25, 1962](https://documents.un.org/doc/undoc/gen/nl6/200/05/pdf/nl620005.pdf). [[w.reeves-president-kennedy]], 405–406 (Stevenson and Zorin); [[w.fursenko-khrushchevs-cold-war]], 482–83; [[w.sorensen-kennedy]], 706–07 (the exchange); [[w.odonnell-johnny-we-hardly-knew]], 378–79 (Stevenson''s cross-examination of Zorin before the Security Council, the photographs of the missile sites displayed; Zorin: "I am not in an American courtroom"; Stevenson: "You are in the courtroom of world opinion right now and you can answer yes or no"; not "Until hell freezes over"; no day given). [[w.ball-past-has-another-pattern]], 302. To check: [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-10-16.missile-crisis]]. Names: Stevenson, Zorin. Check: Ball (302) puts the exchange the evening of Oct. 24.'
+    n: '[U.N. Security Council, *Official Records*, 17th year, 1025th meeting, Oct. 25, 1962](https://documents.un.org/doc/undoc/gen/nl6/200/05/pdf/nl620005.pdf). [[w.reeves-president-kennedy]], 405–406 (Stevenson and Zorin); [[w.fursenko-khrushchevs-cold-war]], 482–83; [[w.sorensen-kennedy]], 706–07 (the exchange); [[w.odonnell-johnny-we-hardly-knew]], 378–79 (Stevenson''s cross-examination of Zorin before the Security Council, the photographs of the missile sites displayed; Zorin: "I am not in an American courtroom"; Stevenson: "You are in the courtroom of world opinion right now and you can answer yes or no"; not "Until hell freezes over"; no day given); [[w.black-richard-m-nixon]], 438 (Stevenson and Zorin). [[w.ball-past-has-another-pattern]], 302. To check: [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-10-16.missile-crisis]]. Names: Stevenson, Zorin. Check: Ball (302) puts the exchange the evening of Oct. 24.'
     src:
       c: 744da499
       rows:
@@ -9907,6 +9945,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 482–83: 1, 2, 3'
         - 'w.sorensen-kennedy 706–07: 1, 2'
         - 'w.odonnell-johnny-we-hardly-knew 378–79: 1, 3'
+        - 'w.black-richard-m-nixon 438: ?'
     tags: [name:stevenson-adlai-e, name:zorin-valerian]
     time_range:
       - 1962-10-25T13:00Z
@@ -10478,7 +10517,7 @@ entries:
     thread: elections-1962
     also: [missile-crisis, california]
     c: San Mateo. Nixon, trying to take the civil defense issue from Brown, urges people to stay calm, to avoid runs on food stores and gasoline, and to support the President.
-    n: '[[w.ambrose-nixon-1987]], 666. To check: *Los Angeles Times*, Oct. 26, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.57). Names: Nixon, Brown, Kennedy.'
+    n: '[[w.ambrose-nixon-1987]], 666; [[w.black-richard-m-nixon]], 440 (Nixon urging calm and support of the President). To check: *Los Angeles Times*, Oct. 26, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.57). Names: Nixon, Brown, Kennedy.'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:kennedy-john-f, state:ca, ok:fields-place]
   - id: cal.1962-10-25.cambodia
     when: Oct. 25
@@ -11755,7 +11794,7 @@ entries:
     follows:
       - cal.1962-10-27.missile-crisis-20
     c: 'Robert Kennedy to Dobrynin, in his office at the Justice Department, 7:45 p.m.: the Jupiters to go, privately.{4} By Dobrynin''s report written then: the generals "spoiling for a fight"; the Jupiters out in four to five months, nothing said publicly; an answer by Sunday.{5}'
-    n: '[FRUS 1961–63, XI, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v11/d96) (Robert Kennedy to Rusk, Oct. 30, 1962: "We met in my office"; "no quid pro quo"). [[w.thomas-robert-kennedy]], 227–28 (7:45 p.m., his office at the Justice Department: no quid pro quo, the Jupiters out in four or five months); [[w.dobrynin-in-confidence]], 89–91 (the U-2 down; the generals "spoiling for a fight"; the Jupiters out in four to five months, nothing said publicly; an answer by Sunday; by Dobrynin''s report written that night); [[w.schlesinger-robert-kennedy-and-his]], 520–23 (at the Department of Justice, half an hour after the letter went off); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 222; [[w.poole-joint-chiefs-of-staff]], 181; [[w.fursenko-khrushchevs-cold-war]], 489 (Robert Kennedy and Dobrynin, late Saturday); [[w.rusk-as-i-saw-it-1990]], 240–42 (the Oval Office meeting that sent Robert Kennedy to Dobrynin, by Rusk''s account); [[w.sorensen-kennedy]], 715 (Robert Kennedy with the reply and a strong verbal message to Dobrynin, no word of the Jupiters); [[w.reeves-president-kennedy]], 410–23; [[w.fursenko-one-hell-of-a]], 281–82. Check: Robert Kennedy''s memorandum of Oct. 30 (FRUS XI, doc. 96) has "no quid pro quo"; a sentence crossed out of it (n.2): given "four or five months," "these matters could be resolved satisfactory." It names no Jupiters. Check: Poole, 181, has Robert Kennedy go to the Soviet embassy; his memorandum has the meeting in his office. See [[cal.1962-10-27.missile-crisis]]. Names: Robert Kennedy, Dobrynin.'
+    n: '[FRUS 1961–63, XI, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v11/d96) (Robert Kennedy to Rusk, Oct. 30, 1962: "We met in my office"; "no quid pro quo"). [[w.thomas-robert-kennedy]], 227–28 (7:45 p.m., his office at the Justice Department: no quid pro quo, the Jupiters out in four or five months); [[w.dobrynin-in-confidence]], 89–91 (the U-2 down; the generals "spoiling for a fight"; the Jupiters out in four to five months, nothing said publicly; an answer by Sunday; by Dobrynin''s report written that night); [[w.schlesinger-robert-kennedy-and-his]], 520–23 (at the Department of Justice, half an hour after the letter went off); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 222; [[w.poole-joint-chiefs-of-staff]], 181; [[w.fursenko-khrushchevs-cold-war]], 489 (Robert Kennedy and Dobrynin, late Saturday); [[w.rusk-as-i-saw-it-1990]], 240–42 (the Oval Office meeting that sent Robert Kennedy to Dobrynin, by Rusk''s account); [[w.sorensen-kennedy]], 715 (Robert Kennedy with the reply and a strong verbal message to Dobrynin, no word of the Jupiters); [[w.reeves-president-kennedy]], 410–23; [[w.fursenko-one-hell-of-a]], 281–82; [[w.black-richard-m-nixon]], 439 (Robert Kennedy to Dobrynin). Check: Robert Kennedy''s memorandum of Oct. 30 (FRUS XI, doc. 96) has "no quid pro quo"; a sentence crossed out of it (n.2): given "four or five months," "these matters could be resolved satisfactory." It names no Jupiters. Check: Poole, 181, has Robert Kennedy go to the Soviet embassy; his memorandum has the meeting in his office. See [[cal.1962-10-27.missile-crisis]]. Names: Robert Kennedy, Dobrynin.'
     src:
       c: 0c4961af
       rows:
@@ -11778,6 +11817,11 @@ entries:
         - 'via w.thomas-robert-kennedy 228 n.dobrynin-cabled-moscow: 4'
         - 'w.sorensen-kennedy 715: 4'
         - 'w.dobrynin-in-confidence 89–91: 4, 5'
+        - 'w.black-richard-m-nixon 439: ?'
+    gloss:
+      text:
+        - 'Black (2007): Robert Kennedy''s claim in his memoir that the Jupiters were no straight exchange was "a distinction without a difference". Black also quotes Khrushchev''s later account: "Today Cuba exists. So who won?" ([[w.black-richard-m-nixon]], 438-439).'
+      title: Commentary
     tags: [name:kennedy-robert-f, name:dobrynin-anatoly]
     time_zone: America/New_York
   - id: cal.1962-10-27.missile-crisis-diplomacy-3
@@ -11990,12 +12034,13 @@ entries:
     follows:
       - cal.1962-10-28.missile-crisis
     c: 'The Chiefs on Khrushchev''s retreat, by Robert Kennedy''s note: Anderson, "We have been had";{1} LeMay, "Why don''t we go in and make a strike on Monday anyway."{2}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 524; [[w.thomas-robert-kennedy]], 231 (LeMay to the President: "We lost! We ought to just go in there today and knock ''em off!"). To check: Schlesinger, journal, Oct. 29, 1962 (cited by [[w.schlesinger-robert-kennedy-and-his]], 524 n.116). Check: the occasion; Robert Kennedy''s note (Schlesinger cites none). Names: Khrushchev, Robert Kennedy, Anderson, LeMay.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 524; [[w.thomas-robert-kennedy]], 231 (LeMay to the President: "We lost! We ought to just go in there today and knock ''em off!"); [[w.black-richard-m-nixon]], 439 (Anderson and LeMay). To check: Schlesinger, journal, Oct. 29, 1962 (cited by [[w.schlesinger-robert-kennedy-and-his]], 524 n.116). Check: the occasion; Robert Kennedy''s note (Schlesinger cites none). Names: Khrushchev, Robert Kennedy, Anderson, LeMay.'
     src:
       c: 640984c9
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 524: 1, 2'
         - 'w.thomas-robert-kennedy 231: 2'
+        - 'w.black-richard-m-nixon 439: ?'
     tags: [name:khrushchev-nikita-s, name:kennedy-robert-f, name:anderson-george-w-jr, name:lemay-curtis-e]
     time_range:
       - 1962-10-28T14:00Z
@@ -14204,7 +14249,7 @@ entries:
     thread: elections-1962
     also: [missile-crisis, california]
     c: 'The Cuban missile crisis drives the race for governor out of the forefront of voters'' minds. Brown flies to Washington to chair a Governors'' Conference on Civil Defense, and Kennedy writes praising his calm and decisive leadership; Nixon, trapped, has to rally behind the President and praise the blockade.{1} Nixon calms the panic buying of food with a speech forecasting that the blockade will succeed.{2} Watching Kennedy''s speech of Oct. 22 in an Oakland hotel room, Nixon turns to an aide: "I just lost the election."{3}'
-    n: '[[w.ambrose-nixon-1987]], 666; [[w.rarick-california-rising]], 244; [[w.aitken-nixon]], ch. 14 at n.98 ("I just lost the election," to Rose Mary Woods; Brown''s conference; Nixon''s support of the quarantine; the speech against panic buying). [[w.farrell-richard-nixon]], 308. Names: Brown, Kennedy, Nixon. Check: the days.'
+    n: '[[w.ambrose-nixon-1987]], 666; [[w.rarick-california-rising]], 244; [[w.aitken-nixon]], ch. 14 at n.98 ("I just lost the election," to Rose Mary Woods; Brown''s conference; Nixon''s support of the quarantine; the speech against panic buying). [[w.farrell-richard-nixon]], 308; [[w.black-richard-m-nixon]], 440 (Brown''s chairing of the civil defense conference). Names: Brown, Kennedy, Nixon. Check: the days.'
     src:
       c: c720f9e7
       rows:
@@ -14212,6 +14257,7 @@ entries:
         - 'w.rarick-california-rising 244: 1'
         - 'w.aitken-nixon ch. 14 at n.98: 2'
         - 'w.farrell-richard-nixon 308: 3'
+        - 'w.black-richard-m-nixon 440: ?'
     gloss:
       title: Commentary
       text:
@@ -14222,13 +14268,14 @@ entries:
     date: '1962-10-31'
     thread: elections-1962
     also: [missile-crisis, california]
-    c: 'Nixon charges Brown with "gross negligence that potentially endangers the lives of 17 million Californians": Brown has ignored fallout shelters, and the State is "completely naked" to enemy attack. Brown answers that California and New York are rated first in civil defense readiness, that Nixon "doesn''t know anything about civil defense," and that "we never heard a word of complaint from him about civil defense until the last 48 hours of the campaign."{1} Nixon also charges that Brown is trying to "hoodwink the people of California into a false sense of security."{2}'
-    n: '[[w.ambrose-nixon-1987]], 666–67; [[w.rarick-california-rising]], 245. Check: the second reader dates the charge Oct. 27 (Ambrose: "a couple of days later" than Oct. 25). To check: *Los Angeles Times*, Oct. 31, and *Los Angeles Herald Examiner*, Nov. 3, 1962 (cited by [[w.ambrose-nixon-1987]], 666–67 nn.58–59). Names: Nixon, Brown. Check: the days.'
+    c: 'Nixon charges Brown with "gross negligence that potentially endangers the lives of 17 million Californians": Brown has ignored fallout shelters, and the State is "completely naked" to enemy attack. Brown answers that California and New York are rated first in civil defense readiness, that Nixon "doesn''t know anything about civil defense," and that "we never heard a word of complaint from him about civil defense until the last 48 hours of the campaign."{1} Nixon also charges that Brown is trying to "hoodwink the people of California into a false sense of security."{2} Brown scorns Nixon''s late conversion to civil defense.{3}'
+    n: '[[w.ambrose-nixon-1987]], 666–67; [[w.rarick-california-rising]], 245; [[w.black-richard-m-nixon]], 440 (the "gross negligence" charge; from "Brown scorns Nixon''s late conversion"). Check: the second reader dates the charge Oct. 27 (Ambrose: "a couple of days later" than Oct. 25). To check: *Los Angeles Times*, Oct. 31, and *Los Angeles Herald Examiner*, Nov. 3, 1962 (cited by [[w.ambrose-nixon-1987]], 666–67 nn.58–59). Names: Nixon, Brown. Check: the days.'
     src:
-      c: fe157d81
+      c: 05847000
       rows:
         - 'w.ambrose-nixon-1987 666–67: 1'
         - 'w.rarick-california-rising 245: 2'
+        - 'w.black-richard-m-nixon 440: 3'
     tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca, ok:fields-place]
   - id: cal.1962-10.elections-1962-6
     when: Oct., last third
@@ -14237,7 +14284,7 @@ entries:
     place: whittier
     thread: elections-1962
     c: 'Nixon steps up travel and speeches toward a peak on election eve, and Pat Nixon hits the trail with him, breaking a sixteen-year rule to make speeches. On the Sunday before the election she speaks in five cities, ending in Whittier: "The smears are flying fast and furiously. Dick has always attempted to carry on his campaign on a high plane. These smears are hard on our family and particularly on our teenage daughters. I am sure you will be glad at last that Dick is taking off the gloves and is going to nail the smears."'
-    n: '[[w.ambrose-nixon-1987]], 666. To check: *Los Angeles Herald Examiner*, Nov. 5, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.55). Names: Nixon, Pat Nixon. Check: the place is of the last stop only.'
+    n: '[[w.ambrose-nixon-1987]], 666; [[w.black-richard-m-nixon]], 436 (Pat Nixon''s speeches). To check: *Los Angeles Herald Examiner*, Nov. 5, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.55). Names: Nixon, Pat Nixon. Check: the place is of the last stop only.'
     tags: [name:nixon-richard-m, name:nixon-pat, state:ca]
   - id: cal.1962-10.france-2
     when: Oct., early
