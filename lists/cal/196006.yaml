@@ -1045,14 +1045,18 @@ entries:
     when: June 2
     date: '1960-06-02'
     thread: elections-1960-nomination
-    c: 'Williams, governor of Michigan, for Kennedy, after Kennedy''s visit to his summer home on Mackinac Island, Mich.: 42 more of the State''s 51 votes. Before it, Sorensen with Williams and the State''s Democratic leaders, at the State convention in May; a questionnaire in forty-one parts for Kennedy to answer in writing.{1} He is retiring as governor and will head the 51-vote delegation at Los Angeles.{2}'
-    n: '[[w.sorensen-kennedy]], 148–49; [[w.white-making-of-the-president]], 138–39 (Kennedy from San Francisco, June 1, and the Textile Workers'' endorsement in Chicago the morning of June 2; Mackinac Island; Williams''s announcement on the ferry); [[w.cq-weekly-report]], June 3, 1960, 961. Names: Williams, Kennedy, Sorensen. Check: the day of the Michigan convention.'
+    c: 'Williams, governor of Michigan, for Kennedy, after Kennedy''s visit to his summer home on Mackinac Island, Mich.: 42 more of the State''s 51 votes.{3} Before it, Sorensen with Williams and the State''s Democratic leaders, at the State convention in May; a questionnaire in forty-one parts for Kennedy to answer in writing.{4} He is retiring as governor and will head the 51-vote delegation at Los Angeles.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.sorensen-kennedy]], 148–49; [[w.white-making-of-the-president]], 138–39 (Kennedy from San Francisco, June 1, and the Textile Workers'' endorsement in Chicago the morning of June 2; Mackinac Island; Williams''s announcement on the ferry); [[w.cq-weekly-report]], June 3, 1960, 961; [[w.cq-weekly-report]], June 24, 1960, 23 (the endorsement). Names: Williams, Kennedy, Sorensen. Check: the day of the Michigan convention.'
     src:
       c: 39c260ea
       rows:
-        - 'w.sorensen-kennedy 148–49: 1'
-        - 'w.white-making-of-the-president 138–39: 1'
+        - 'w.sorensen-kennedy 148–49: 3, 4'
+        - 'w.white-making-of-the-president 138–39: 3, 4'
         - 'w.cq-weekly-report June 3, 1960, 961: 2, date'
+        - 'w.cq-weekly-report June 24, 1960, 23: 3'
     tags: [name:williams-g-mennen, name:kennedy-john-f, name:sorensen-theodore-c, a:place:michigan, a:place:mackinac-island]
   - id: cal.1960-06-02.soviet-union
     when: June 2
@@ -1946,12 +1950,13 @@ entries:
     thread: elections-1960-nomination
     also: [democratic-party]
     c: 'Rayburn announces a Citizens for Johnson National Committee, Oscar Chapman its chairman, India Edwards cochairman, John Connally executive director: it will review Johnson''s record with every delegate, confident they will then support him.{1}'
-    n: '[[w.cq-weekly-report]], June 10, 1960, 997; [[w.cq-weekly-report]], June 24, 1960, 1092. Names: Rayburn, Johnson, Chapman, Edwards, Connally.'
+    n: '[[w.cq-weekly-report]], June 10, 1960, 997; [[w.cq-weekly-report]], June 24, 1960, 1092; [[w.cq-weekly-report]], June 24, 1960, 14, 19-20 (the committee, Chapman and Edwards). Names: Rayburn, Johnson, Chapman, Edwards, Connally.'
     src:
       c: f66ae29f
       rows:
         - 'w.cq-weekly-report June 10, 1960, 997: 1'
         - 'w.cq-weekly-report June 24, 1960, 1092: 1'
+        - 'w.cq-weekly-report June 24, 1960, 14, 19-20: 1'
     tags: [name:rayburn-sam, name:johnson-lyndon-b, name:chapman-oscar-l, name:india-edwards, name:connally-john, ok:fields-place]
   - id: cal.1960-06-02.elections-1960-nomination-2
     when: June 2
@@ -4614,8 +4619,17 @@ entries:
     place: iowa
     thread: elections-1960
     also: [congress]
-    c: Iowa's Senate and House primaries. Governor Loveless, unopposed for the Democratic Senate nomination, takes 116,116 votes (2,432 precincts); none of six Republicans has the 35 percent needed, so a July 20 State convention picks, though State Senator Jack Miller and Dayton Countryman lead. Representative Ben Jensen beats William Harbor more than two to one; James Bromwell and Floyd Burgeson take the GOP nominations in the 2nd and 5th Districts, Democratic since 1958; C. Edwin Gilmour will face Kyl again.
-    n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Loveless, Jensen, Kyl, Miller, Countryman.'
+    c: Iowa's Senate and House primaries.{2} Governor Loveless, unopposed for the Democratic Senate nomination, takes 116,116 votes (2,432 precincts);{3} none of six Republicans has the 35 percent needed, so a July 20 State convention picks, though State Senator Jack Miller and Dayton Countryman lead. Representative Ben Jensen beats William Harbor more than two to one; James Bromwell and Floyd Burgeson take the GOP nominations in the 2nd and 5th Districts, Democratic since 1958; C. Edwin Gilmour will face Kyl again.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], June 10, 1960, 995; [[w.cq-weekly-report]], June 24, 1960, 21 (Loveless for the Senate). Names: Loveless, Jensen, Kyl, Miller, Countryman.'
+    src:
+      c: 3e425154
+      rows:
+        - 'w.cq-weekly-report June 10, 1960, 995: 2, 3, 4'
+        - 'w.cq-weekly-report June 24, 1960, 21: 3'
     gloss: 'Congressional candidates, Democrats and Republicans ([[w.cq-weekly-report]], June 10, 1960, 995; * incumbent): 1st, Walter J. Guenther, *Fred Schwengel; 2nd, *Leonard G. Wolf, James E. Bromwell; 3rd, Edward J. Gallagher Jr., *H. R. Gross; 4th, C. Edwin Gilmour, *John H. Kyl; 5th, *Neal Smith, Floyd M. Burgeson; 6th, *Merwin Coad, Curtis G. Riehm; 7th, Duane Orton, *Ben F. Jensen; 8th, Donald E. O''Brien, *Charles B. Hoeven.'
     tags: [name:miller-jack-r, name:loveless-herschel-c, name:jensen-benton-f, name:kyl-john-h, state:ia, name:dayton-countryman]
   - id: cal.1960-06-06.japan-and-korea-treaty-5
@@ -4760,18 +4774,25 @@ entries:
     when: June 7
     date: '1960-06-07'
     thread: elections-1960-primaries
-    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} By CQ''s count, 23,988 of 28,783 precincts, Nixon, unopposed, has 1,056,705 votes, 42.8 percent of the total, Brown''s slate 958,188, 38.8 percent, and George McLain''s, of the pension-minded Institute of Social Welfare, 453,328, 18.4 percent.{3}'
-    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], Apr. 1, 1960, 565. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], June 10, 1960, 997. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, McLain.'
+    c: 'Primaries in California and South Dakota.{4} Republican: Nixon in California;{5} unpledged delegates in South Dakota.{7} Democratic: Brown in California; Humphrey in South Dakota.{8} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} By CQ''s count, 23,988 of 28,783 precincts, Nixon, unopposed, has 1,056,705 votes, 42.8 percent of the total, Brown''s slate 958,188, 38.8 percent, and George McLain''s, of the pension-minded Institute of Social Welfare, 453,328, 18.4 percent.{3} By CQ''s unofficial returns from 99.9 percent of California precincts, Brown''s slate wins 1,327,638 votes (67.7 percent) to 634,881 (32.4 percent) for one headed by George H. McLain, an old-age pension advocate, and Nixon''s 1,475,576; South Dakota''s slates pledged to Humphrey and to Nixon were unopposed, no returns being available.{9}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+      '7': '6'
+      '8': '6'
+    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], Apr. 1, 1960, 565. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], June 10, 1960, 997; [[w.cq-weekly-report]], June 24, 1960, 12-13. Check: CQ Weekly Report, June 24, 1960, 13, says South Dakota''s Republican slate was pledged to Nixon, not unpledged. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, McLain.'
     src:
-      c: cc24c19b
+      c: afe103a1
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
-        - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
-        - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
+        - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 4, 5, 7, 8'
+        - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 4, 5, 7, 8'
         - 'w.cq-weekly-report July 1, 1960, 1141: 2'
         - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
         - 'w.cq-weekly-report June 10, 1960, 997: 3'
+        - 'w.cq-weekly-report June 24, 1960, 12-13: 5, 8, 9'
     tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:george-mclain]
     time_range:
       - 1960-06-08T02:00Z
@@ -5605,8 +5626,16 @@ entries:
     date: '1960-06-07'
     thread: elections-1960-los-angeles
     also: [democratic-party]
-    c: 'The Democratic National Committee confirms its last four advance platform hearings: June 17, Los Angeles, the economics of peace; June 21, New York, human rights, tight money and youth; June 24, Seattle, labor and transportation; June 27, Miami, medical care and the aged.'
-    n: '[[w.cq-weekly-report]], June 10, 1960, 998.'
+    c: 'The Democratic National Committee confirms its last four advance platform hearings: June 17, Los Angeles, the economics of peace;{2} June 21, New York, human rights, tight money and youth; June 24, Seattle, labor and transportation; June 27, Miami, medical care and the aged.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], June 10, 1960, 998; [[w.cq-weekly-report]], June 24, 1960, 15 (the hearings and their subjects, to June 27).'
+    src:
+      c: cae3b242
+      rows:
+        - 'w.cq-weekly-report June 10, 1960, 998: 2, 3'
+        - 'w.cq-weekly-report June 24, 1960, 15: 2'
     tags: [ok:fields-place]
   - id: cal.1960-06-07.japan-and-korea-far-east-7
     when: June 7
@@ -5839,10 +5868,10 @@ entries:
     when: June 8
     date: '1960-06-08'
     thread: elections-1960-rockefeller
-    c: 'Rockefeller, in a statement: those taking control of the Republican Party have not made clear where it is heading.{1} A program of his own, defense first;{2} Nixon asked to state his.{3} Emmet Hughes its author.{4} Breakfast with Eisenhower that morning, the statement not raised. It runs 2,700 words: "We have come to a time that calls for plain talk"; $3 billion more for defense, $500 million for civil defense.{5} Hinman warns it will cost him the nomination.{6} The statement says those taking control of the party have failed to make clear where it will lead, and finds it unreasonable that the leading candidate for the nomination would make known his program only after it.{7}'
-    n: '[[w.young-two-suns-of-the]], 27 (defense; Nixon asked to state his views; Young gives no day); [[w.white-making-of-the-president]], 183–84 (the statement, quoted; a nine-point program; Hinman''s warning that it would cost him the nomination); [[w.smith-on-his-own-terms]], 339–41 (drafted with Hughes at Pocantico over Memorial Day; Hinman: the party would never forgive him; breakfast with Eisenhower that morning; 2,700 words, "We have come to a time that calls for plain talk"; no "banner aloft whose emblem is a question mark"; $3 billion more for defense, $500 million for civil defense; the *Herald Tribune*: "quite indefensible"; Nixon, in private, "a good swift kick"; Eisenhower: "I see the fine hand of Emmet in this"); [[w.novak-agony-of-the-g]], 42 (June 1960: the attack on the administration''s foreign and domestic policies; Nixon challenged on defense and civil rights); [[w.watson-into-the-missile-age]], 769 (June 8: Rockefeller "issued a public statement calling for increases in defense programs that he estimated at $3 billion"; not the party''s course, Nixon or Hughes); [[w.smith-on-his-own-terms]], 339–40; [[w.white-making-of-the-president]], 183; [[w.smith-on-his-own-terms]], 339; [[w.cq-weekly-report]], June 10, 1960, 993-994; [[w.cq-weekly-report]], June 10, 1960, 993; [[w.cq-weekly-report]], June 17, 1960, 1046. [[w.kallina-kennedy-v-nixon]], 88 (a June statement, his candidacy renewed). [[w.gifford-center-cannot-hold]], 46–48. [[w.kabaservice-rule-and-ruin]], 27 (an early-June statement: an action program for growth, civil rights and defense). Check the wording against the text ([*New York Times*, June 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/06/09/issue.html)). To check: [[w.persico-imperial-rockefeller]]; [[w.gellman-president-and-the-apprentice]]. Names: Rockefeller, Nixon, Emmet Hughes, Hinman, Eisenhower.'
+    c: 'Rockefeller, in a statement: those taking control of the Republican Party have not made clear where it is heading.{1} A program of his own, defense first;{2} Nixon asked to state his.{3} Emmet Hughes its author.{4} Breakfast with Eisenhower that morning, the statement not raised. It runs 2,700 words: "We have come to a time that calls for plain talk"; $3 billion more for defense, $500 million for civil defense.{5} Hinman warns it will cost him the nomination.{6} The statement says those taking control of the party have failed to make clear where it will lead, and finds it unreasonable that the leading candidate for the nomination would make known his program only after it.{7} CQ: the statement criticizes Administration policies.{8}'
+    n: '[[w.young-two-suns-of-the]], 27 (defense; Nixon asked to state his views; Young gives no day); [[w.white-making-of-the-president]], 183–84 (the statement, quoted; a nine-point program; Hinman''s warning that it would cost him the nomination); [[w.smith-on-his-own-terms]], 339–41 (drafted with Hughes at Pocantico over Memorial Day; Hinman: the party would never forgive him; breakfast with Eisenhower that morning; 2,700 words, "We have come to a time that calls for plain talk"; no "banner aloft whose emblem is a question mark"; $3 billion more for defense, $500 million for civil defense; the *Herald Tribune*: "quite indefensible"; Nixon, in private, "a good swift kick"; Eisenhower: "I see the fine hand of Emmet in this"); [[w.novak-agony-of-the-g]], 42 (June 1960: the attack on the administration''s foreign and domestic policies; Nixon challenged on defense and civil rights); [[w.watson-into-the-missile-age]], 769 (June 8: Rockefeller "issued a public statement calling for increases in defense programs that he estimated at $3 billion"; not the party''s course, Nixon or Hughes); [[w.smith-on-his-own-terms]], 339–40; [[w.white-making-of-the-president]], 183; [[w.smith-on-his-own-terms]], 339; [[w.cq-weekly-report]], June 10, 1960, 993-994; [[w.cq-weekly-report]], June 10, 1960, 993; [[w.cq-weekly-report]], June 17, 1960, 1046; [[w.cq-weekly-report]], June 24, 1960, 14. [[w.kallina-kennedy-v-nixon]], 88 (a June statement, his candidacy renewed). [[w.gifford-center-cannot-hold]], 46–48. [[w.kabaservice-rule-and-ruin]], 27 (an early-June statement: an action program for growth, civil rights and defense). Check the wording against the text ([*New York Times*, June 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/06/09/issue.html)). To check: [[w.persico-imperial-rockefeller]]; [[w.gellman-president-and-the-apprentice]]. Names: Rockefeller, Nixon, Emmet Hughes, Hinman, Eisenhower.'
     src:
-      c: 41eac9e4
+      c: 11cdcebc
       rows:
         - 'w.young-two-suns-of-the 27: 2, 3'
         - 'w.kallina-kennedy-v-nixon 88: 1'
@@ -5866,6 +5895,7 @@ entries:
         - 'w.cq-weekly-report June 10, 1960, 993-994: 2'
         - 'w.cq-weekly-report June 10, 1960, 993: 7'
         - 'w.cq-weekly-report June 17, 1960, 1046: 3'
+        - 'w.cq-weekly-report June 24, 1960, 14: 3, 8'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, name:hughes-emmet-john, name:hinman-george-l, name:eisenhower-dwight-d, ok:note-substance]
     time_range:
       - 1960-06-08T13:00Z
@@ -7944,8 +7974,16 @@ entries:
     date: '1960-06-09'
     thread: republican-party
     also: [elections-1960-nomination]
-    c: 'Morton announces the Republican convention officials the Arrangements Committee has chosen: Halleck permanent chairman, Cecil Underwood temporary chairman, Walter Judd keynote speaker, Elizabeth Heffelfinger secretary; it approves Morton''s May 11 choice of Charles Percy as chairman and Melvin Laird as vice chairman of the Platform Committee.'
-    n: '[[w.cq-weekly-report]], June 10, 1960, 997. Names: Morton, Halleck, Underwood, Judd, Heffelfinger, Percy, Laird.'
+    c: 'Morton announces the Republican convention officials the Arrangements Committee has chosen: Halleck permanent chairman, Cecil Underwood temporary chairman, Walter Judd keynote speaker, Elizabeth Heffelfinger secretary;{2} it approves Morton''s May 11 choice of Charles Percy as chairman and Melvin Laird as vice chairman of the Platform Committee.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], June 10, 1960, 997; [[w.cq-weekly-report]], June 24, 1960, ii, 28 (the officers). Names: Morton, Halleck, Underwood, Judd, Heffelfinger, Percy, Laird.'
+    src:
+      c: a6d04dbb
+      rows:
+        - 'w.cq-weekly-report June 10, 1960, 997: 2, 3'
+        - 'w.cq-weekly-report June 24, 1960, ii, 28: 2'
     tags: [name:morton-thruston-b, name:halleck-charles-a, name:underwood-cecil-h, name:judd-walter-h, name:elizabeth-e-heffelfinger, name:percy-charles-h, name:laird-melvin-r, ok:fields-place]
   - id: cal.1960-06-09.court
     when: June 9
@@ -12733,14 +12771,18 @@ entries:
     time_approx: true
     place: tokyo
     thread: japan-and-korea-treaty
-    c: 'Kishi''s special cabinet meeting decides to ask that Eisenhower''s visit be postponed; Fujiyama telephones MacArthur. Kishi will announce it to the Japanese people at 5:30 p.m.{1} Kishi, cancelling, says he cannot guarantee the President''s safety and: "I will not resign or dissolve parliament until the security pact is ratified."{2}'
-    n: '[FRUS 1958–60, XVIII, doc. 182](https://history.state.gov/historicaldocuments/frus1958-60v18/d182) (MacArthur from Tokyo, June 16, 1960, 5 p.m.: the meeting "has just decided"). [[w.watson-into-the-missile-age]], 639 (Kishi "forced to ask Eisenhower to postpone a scheduled visit to Japan"; no day); [[w.cq-weekly-report]], June 17, 1960, 1040. See [[cal.1960-06-15.japan-and-korea]]. Names: Kishi, Fujiyama, MacArthur, Eisenhower.'
+    c: 'Kishi''s special cabinet meeting decides to ask that Eisenhower''s visit be postponed;{3} Fujiyama telephones MacArthur. Kishi will announce it to the Japanese people at 5:30 p.m.{4} Kishi, cancelling, says he cannot guarantee the President''s safety and: "I will not resign or dissolve parliament until the security pact is ratified."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, XVIII, doc. 182](https://history.state.gov/historicaldocuments/frus1958-60v18/d182) (MacArthur from Tokyo, June 16, 1960, 5 p.m.: the meeting "has just decided"). [[w.watson-into-the-missile-age]], 639 (Kishi "forced to ask Eisenhower to postpone a scheduled visit to Japan"; no day); [[w.cq-weekly-report]], June 17, 1960, 1040; [[w.cq-weekly-report]], June 24, 1960, 14 (the President''s visit cancelled). See [[cal.1960-06-15.japan-and-korea]]. Names: Kishi, Fujiyama, MacArthur, Eisenhower.'
     src:
       c: deb72715
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d182: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d182: 3, 4'
         - 'w.watson-into-the-missile-age 639: ?'
         - 'w.cq-weekly-report June 17, 1960, 1040: 2'
+        - 'w.cq-weekly-report June 24, 1960, 14: 3'
     tags: [name:kishi-nobusuke, name:fujiyama-aiichiro, name:macarthur-douglas-ii, name:eisenhower-dwight-d]
     time_zone: Asia/Tokyo
   - id: cal.1960-06-16.japan-and-korea-treaty-2
@@ -15586,9 +15628,14 @@ entries:
     place: washington
     thread: defense
     also: [republican-party-congress]
-    c: A 15-member House Republican Policy Committee task force under Ford releases its four-month study, American Strategy and Strength, on experts' papers; Ford says Nixon approved it and Eisenhower saw it; Laird, that he has shown it to Percy, the platform chairman.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1136, 1138. Names: Ford, Nixon, Laird, Percy, Eisenhower.'
-    tags: [name:ford-gerald-r, name:nixon-richard-m, name:laird-melvin-r, name:percy-charles-h, name:eisenhower-dwight-d]
+    c: 'A 15-member House Republican Policy Committee task force under Ford releases its four-month study, American Strategy and Strength, on experts'' papers; Ford says Nixon approved it and Eisenhower saw it; Laird, that he has shown it to Percy, the platform chairman.{1} CQ: Representatives Curtis and Laird among those who served on it.{2}'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1136, 1138; [[w.cq-weekly-report]], June 24, 1960, 32-33. Names: Ford, Nixon, Laird, Percy, Eisenhower, Curtis.'
+    src:
+      c: ded7394f
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1136, 1138: 1'
+        - 'w.cq-weekly-report June 24, 1960, 32-33: 2'
+    tags: [name:ford-gerald-r, name:nixon-richard-m, name:laird-melvin-r, name:percy-charles-h, name:eisenhower-dwight-d, name:curtis-thomas-b]
   - id: cal.1960-06-20.defense-2
     when: June 20
     date: '1960-06-20'
@@ -19416,6 +19463,302 @@ entries:
     thread: congress
     c: 'CQ: the rush to adjourn is in full swing, the Senate floor especially busy.'
     n: '[[w.cq-weekly-report]], June 24, 1960, iv. Check: the day.'
+  - id: cal.1960-06-24.elections-1960-2
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    c: 'CQ on the coming election: for the first time the Nation judges the nominees against the challenge of the Age of Space; under the 22nd Amendment this is the first election that must produce a new President, the party in power unable to renominate a popular incumbent for a third term; quite possibly the first President born in the 20th century; 50 states take part for the first time; more popular votes than ever; 269 of 537 electoral votes needed.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 1. Check: the day.'
+    tags: [ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nomination
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nomination
+    c: 'CQ: though only Harding, in 1920, was elected President directly from the Senate, Senators Kennedy, Johnson and Symington dominate the Democratic field; Stevenson, the 1952 and 1956 nominee, is the leading contender who is not a Senator. Nominated, Stevenson would be the fourth man given a third chance after failing twice (after Jefferson, Clay and Bryan) and, like Lincoln, one of the few Presidents elected after years out of office, he having held none since 1953. Johnson would be the first nominee from a Confederate state since the Civil War and, elected, the first Texan President; Kennedy the first Catholic nominee since Al Smith in 1928, elected the first Catholic President, and the wealthiest man ever nominated or elected.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 1. Names: Harding, Kennedy, Johnson, Symington, Stevenson, Jefferson, Clay, Bryan, Lincoln, Smith. Check: the day.'
+    tags: [name:warren-g-harding, name:kennedy-john-f, name:johnson-lyndon-b, name:symington-william-s, name:stevenson-adlai-e, name:thomas-jefferson, name:henry-clay, name:william-jennings-bryan, name:abraham-lincoln, name:alfred-e-smith, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nixon-2
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nixon
+    c: 'CQ: Nixon, virtually assured of the Republican nomination, would be the first Vice President nominated or elected President since Martin Van Buren in 1836, and the first presidential candidate in half a century to have shared in making national security policy in the period just before the election.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 1. Names: Nixon, Van Buren. Check: the day.'
+    tags: [name:nixon-richard-m, name:martin-van-buren, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-3
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    also: [congress]
+    c: 'CQ: never before has the party opposed to the President won Congress in three successive elections, as the Democrats did in 1954, 1956 and 1958, yet they are still divided on how to turn grass-roots success into the Presidency; the same elections show that electing or re-electing a Republican President is not by itself enough to lift the party from the doldrums. Divided government has never lasted so long; 1960 will show whether the people approve of this added "check and balance".'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 1. Check: the day.'
+    tags: [ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-4
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    also: [democratic-party, republican-party]
+    c: 'CQ on the conventions'' organization: Butler, the Democratic national chairman, and Senator Morton, the Republican, will open their conventions and preside until temporary officers are elected; the Republicans will have a keynoter separate from the temporary chairman in 1960; both parties plan to enlarge the major committees to include a woman from every State.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 3. Names: Butler, Morton. Check: the day.'
+    tags: [name:paul-m-butler, name:morton-thruston-b, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-5
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    also: [democratic-party, republican-party]
+    c: The rules the conventions will meet under, by CQ. The Democrats keep the unit rule, a majority of a delegation casting the State's whole vote where its State convention so instructs, and work from precedents Representative Cannon compiles every four years; the Republicans recognize no unit instruction and adopt new rules at each convention. A roll call must be taken on the request of six delegations at the Republican convention, eight at the Democratic. The Republicans' platform builders will be aided by the 1959 report of their Committee on Program and Progress, which Percy, slated to head the Resolutions Committee at Chicago, released.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 3-5, 7. Names: Cannon, Percy. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'The procedure as CQ sets it out: a National Committee calls its convention; its arrangements committee plans it, draws up a temporary roll and recommends officers, the slate generally approved though nominations from the floor are allowed; the Credentials, Permanent Organization, Rules and Resolutions committees have one delegate from each State and territory, Resolutions two, a man and a woman, often appointed by delegations well in advance, and at work before the convention opens; Republican rules require the temporary roll to carry the delegates certified by State officials under State law; the secretary calls the States in alphabetical order, each able to nominate, second, yield or pass, with nominating speeches of 15 or 20 minutes and several seconds; a running mate is nominated the same way, by rule the presidential candidate''s choice; and the convention ratifies the States'' new national committee members.'
+        - 'CQ on custom: a nominating speech traditionally keeps its man''s name to the end, the signal for a prearranged demonstration, though demonstrations have never been shown to matter; a first ballot is ordinarily one of favorite sons and courtesy votes, yet more often than not names the nominee; a dark horse is likeliest when the leaders deadlock; a running mate, often of another faction and region to balance the ticket, and sometimes a consolation to a beaten rival, is often chosen by acclamation in a half-empty hall; platform writers aim at what every candidate can "live with", and dissenters may carry a minority report to the floor; alternates keep a delegation at full voting strength; a favorite son''s delegates are usually pledged to him for the first ballot only, after which he often controls them; and after thanks to the arrangements committee, the press and others the convention adjourns sine die, the new National Committee staying to plan the campaign.'
+    tags: [name:cannon-clarence, name:percy-charles-h, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-6
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    also: [democratic-party, republican-party]
+    c: 'CQ on television and the conventions: delegates are told to watch their appearance, one set of instructions reading "Be on time, sit quietly, wear subdued clothing, preferably not white"; both parties are striving to shorten them, the Republicans hoping for about 18 hours, while the Democrats'' Presidential contest points to 40 to 50 hours of broadcasting; each schedules one session a day, starting early in the evening, Eastern Daylight Time, except that the Republicans, whose call overlooked television, will meet briefly on the first morning; both have dropped "Ladies Day", the run of speeches by women party members.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 5. Check: the day.'
+    tags: [ok:fields-place, ok:fields-time]
+  - id: cal.1960-06-24.elections-1960-nomination-2
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nomination
+    c: 'CQ''s chart counts the Democratic convention votes committed in the primaries: to Kennedy, Arizona 17, Indiana 34, Maryland 24, New Hampshire 11, Ohio 64, Oregon 17, Vermont 9 and Wisconsin 20½; to Humphrey, Wisconsin 10½; to Johnson, Texas 61 and Virginia 33; and to favorite sons, Brown in California 81, Smathers in Florida 29, Docking in Kansas 21, Williams in Michigan 51 and Meyner in New Jersey 41.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 8-11. Names: Kennedy, Humphrey, Johnson, Brown, Smathers, Docking, Williams, Meyner. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'Electoral votes by State in the same chart, 537 in all: Ala. 11, Alaska 3, Ariz. 4, Ark. 8, Calif. 32, Colo. 6, Conn. 8, Del. 3, Fla. 10, Ga. 12, Hawaii 3, Idaho 4, Ill. 27, Ind. 13, Iowa 10, Kan. 8, Ky. 10, La. 10, Maine 5, Md. 9, Mass. 16, Mich. 20, Minn. 11, Miss. 8, Mo. 13, Mont. 4, Neb. 6, Nev. 3, N.H. 4, N.J. 16, N.M. 4, N.Y. 45, N.C. 14, N.D. 4, Ohio 25, Okla. 8, Ore. 6, Pa. 32, R.I. 4, S.C. 8, S.D. 4, Tenn. 11, Texas 24, Utah 4, Vt. 3, Va. 12, Wash. 9, W.Va. 8, Wis. 12, Wyo. 3.'
+    tags: [name:kennedy-john-f, name:humphrey-hubert-h, name:johnson-lyndon-b, name:brown-edmund-g, name:smathers-george-a, name:docking-george, name:williams-g-mennen, name:robert-b-meyner, state:az, state:ca, state:fl, state:in, state:ks, state:md, state:mi, state:nh, state:nj, state:oh, state:or, state:tx, state:vt, state:va, state:wi, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nixon-3
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nixon
+    also: [elections-1960]
+    c: CQ's chart marks as pledged or committed to Nixon the Republican votes of Alaska (6), Delaware (12), Florida (26), Indiana (32), Kansas (22), Kentucky (26), Maine (16), Michigan (46), New Hampshire (14), North Carolina (28), North Dakota (14), Ohio (56), Oklahoma (22), Oregon (18), Rhode Island (14), Tennessee (28), Wisconsin (30), the District of Columbia (8) and the Virgin Islands (1), and as pledged to Goldwater those of Arizona (14) and South Carolina (13).
+    n: '[[w.cq-weekly-report]], June 24, 1960, 8-11. Names: Nixon, Goldwater. Check: the day.'
+    tags: [name:nixon-richard-m, name:goldwater-barry-m, state:ak, state:de, state:fl, state:in, state:ks, state:ky, state:me, state:mi, state:nh, state:nc, state:nd, state:oh, state:ok, state:or, state:ri, state:tn, state:wi, state:dc, state:az, state:sc, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-los-angeles
+    when: By June 24
+    date: '1960-06-24'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    also: [democratic-party]
+    c: 'Los Angeles. CQ on the Democratic convention, to meet at the Memorial Sports Arena from July 11 with headquarters at the Biltmore: Governor Brown the welcoming host; Dan Kimball chairman of the Host Committee; Mrs. Dorothy Vredenburgh secretary; James Leonard Reinsch convention manager; Butler national chairman, Mrs. Katie Louchheim vice chairman. CQ''s own office there is at the Biltmore Bowl.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, ii, 15. Names: Brown, Kimball, Vredenburgh, Reinsch, Butler, Louchheim. Check: the day.'
+    tags: [name:brown-edmund-g, name:kimball-dan-a, name:dorothy-vredenburgh, name:james-leonard-reinsch, name:paul-m-butler, name:louchheim-katie-s, city:los-angeles, state:ca]
+  - id: cal.1960-06-24.democratic-party
+    when: By June 24
+    date: '1960-06-24'
+    thread: democratic-party
+    c: 'The Democratic National Committee, the party''s interim governing body, has a full strength of 108, a man and a woman from each State, the District of Columbia, Puerto Rico, the Canal Zone and the Virgin Islands. Its officers: Butler chairman; Representatives Boggs and William Dawson, Mrs. Louchheim, Senator Mansfield and Governors Meyner and Williams vice chairmen; Mrs. Vredenburgh secretary; Matthew McCloskey treasurer; Representative Cannon parliamentarian; Harold Leventhal general counsel.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 17-18. Names: Butler, Boggs, Dawson, Louchheim, Mansfield, Meyner, Williams, Vredenburgh, McCloskey, Cannon, Leventhal. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'Members by State, as CQ lists them: Ala.: Charles W. McKay Jr., Mrs. Lennard Thomas. Alaska: Alex Miller, Mrs. Helen M. Fischer. Ariz.: Steven W. Langmade, Mrs. Leisa G. Bronson. Ark.: Paul Chambers, Mrs. Jack Carnes. Calif.: Paul Ziffren, Mrs. Elizabeth R. Smith. Colo.: Lawrence M. Henry, Mrs. Marguerite Peyton Thompson. Conn.: John M. Golden, Mrs. Beatrice Holt Rosenthal. Del.: William S. Potter, Mrs. Belle Everett. Fla.: Jerry W. Carter, Mrs. W. W. (Peggy) Ehrmann. Ga.: Denmark Groover Jr., Mrs. T. K. Kendrick. Hawaii: Dr. Ernest I. Murai, Mrs. Delores M. Martin. Idaho: Harry Wall, Mrs. Bert H. Miller. Ill.: Jacob M. Arvey, Mrs. Elizabeth A. Conkey. Ind.: Paul M. Butler, Mrs. Kenneth J. Luckett. Iowa: Donald J. Mitchell, Mrs. Alberta Metcalf Kelly. Kan.: Frank G. Theis, Mrs. Georgia Neese Gray. Ky.: A. B. Chandler, Mrs. William B. Ardery. La.: Camille F. Gravel Jr., Mrs. Blanche R. Long. Maine: Richard J. Dubord, Mrs. Richard A. Kiah. Md.: Michael J. Birmingham, Dr. Mildred Otenasek. Mass.: John B. Hynes, Mrs. Elizabeth A. Stanton. Mich.: Thomas H. E. Quimby, Mrs. Margaret Price. Minn.: Gerald W. Heaney, Mrs. Douglas P. (Ione) Hunt. Miss.: Hugh N. Clayton, Mrs. Fletcher Gore. Mo.: Mark Holloran, Mrs. Willa Mae Roberts. Mont.: Leo C. Graybill, Mrs. Bernice Kingsbury. Neb.: Bernard J. Boyle, Miss Mary Cunningham. Nev.: William K. Woodburn, Mrs. Jean Hunter. N.H.: Bernard L. Boutin, Mrs. Frances S. Adams. N.J.: David T. Wilentz, Mrs. Thelma Parkinson Sharp. N.M.: Tom E. Brown Sr., Mrs. U. D. Sawyer. N.Y.: Carmine G. DeSapio, Mrs. Edna F. Kelly. N.C.: John D. Larkins Jr., Mrs. Benjamin Bryan Everett. N.D.: David G. Kelly, Mrs. Daphne Nygaard. Ohio: Albert A. Horstman, Mrs. Helen Gunsett. Okla.: James H. Arrington, Mrs. Bertrude F. Cummings. Ore.: C. Girard Davidson, Mrs. Virginia Grant. Pa.: David L. Lawrence, Mrs. Emma Guffey Miller. R.I.: Dennis J. Roberts, Miss Katherine M. Cullinan. S.C.: Edgar A. Brown, Mrs. Anne Agnew. S.D.: C. L. Chase, Mrs. Murman Jensen. Tenn.: Herbert S. Walters, Mrs. Ruth Russell. Texas: Byron Skelton, Mrs. R. D. Randolph. Utah: Calvin W. Rawlings, Mrs. Roxey S. Romney. Vt.: William I. Ginsburg, Mrs. Beatrice Schurman. Va.: G. Fred Switzer, Mrs. John Garland Pollard. Wash.: Joe Gluck, Mrs. Alice Hogan West. W.Va.: John E. Amos, Mrs. Nunley Snedegar. Wis.: Herman F. Jessen, Mrs. Vel Phillips. Wyo.: Tracy S. McCraken, Mrs. Earle G. Burwell. Canal Zone: Edward J. Higgins, Mrs. L. O. Keen. D.C.: J. C. Turner, Mrs. Katie Louchheim. Puerto Rico: Orlando Antonsanti, Mrs. Marta Riera. Virgin Islands: Ralph Paiewonsky, Mrs. Lucinda Millin.'
+        - 'The committee as CQ describes it: the States nominate members and the convention, invariably, approves; it serves four years; it elects a chairman, not more than six vice chairmen, a secretary and a treasurer, who need not be members, though the major officers are in fact chosen by the presidential candidate; it usually keeps executive, finance and credentials committees. By the Democratic Manual its duties ordinarily include directing the national campaign; creating committees and naming officers; settling contests for membership; keeping headquarters in Washington and the convention city; press, radio, television, speakers'' and information services; financing the convention and campaign; arranging the convention, with its call, a slate of temporary officers and a temporary roll; filling vacancies on the ticket; submitting recommendations to the convention; and expelling members.'
+    tags: [name:paul-m-butler, name:boggs-hale, name:dawson-william-l, name:louchheim-katie-s, name:mansfield-mike, name:robert-b-meyner, name:williams-g-mennen, name:dorothy-vredenburgh, name:mccloskey-matthew-h-jr, name:cannon-clarence, name:harold-leventhal, ok:fields-place]
+  - id: cal.1960-06-24.democratic-party-2
+    when: By June 24
+    date: '1960-06-24'
+    thread: democratic-party
+    also: [elections-1960]
+    c: 'The Democrats'' campaign committees: Representative Michael Kirwan of Ohio chairs the Congressional Campaign Committee, one member from each State and territory with Democrats in the House; Senator Smathers chairs the Senatorial Campaign Committee, Senator Humphrey vice chairman, with Senators Clinton Anderson, Joseph Clark, Frear, Kerr, McClellan and Talmadge.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 18. Names: Kirwan, Smathers, Humphrey, Anderson, Clark, Frear, Kerr, McClellan, Talmadge. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'The Congressional Campaign Committee as CQ lists it: Michael J. Kirwan (Ohio), chairman; Hugh J. Addonizio (N.J.), Carl Albert (Okla.), Walter S. Baring (Nev.), John A. Blatnik (Minn.), Frank W. Boykin (Ala.), J. Floyd Breeding (Kan.), Larry Brock (Neb.), Overton Brooks (La.), Paul Brown (Ga.), Quentin Burdick (N.D.), Merwin Coad (Iowa), Frank M. Coffin (Maine), Harold D. Cooley (N.C.), William L. Dawson (Ill.), Clifford Davis (Tenn.), George H. Fallon (Md.), Michael A. Feighan (Ohio), John E. Fogarty (R.I.), Edith Green (Ore.), Daniel K. Inouye (Hawaii), Donald J. Irwin (Conn.), John Jarman (Okla.), Paul C. Jones (Mo.), Eugene J. Keogh (N.Y.), David S. King (Utah), John W. McCormack (Mass.), Harris B. McDowell Jr. (Del.), George McGovern (S.D.), John L. McMillan (S.C.), Ray J. Madden (Ind.), Don Magnuson (Wash.), Lee Metcalf (Mont.), William H. Meyer (Vt.), Joseph M. Montoya (N.M.), Thomas E. Morgan (Pa.), W. F. Norrell (Ark.), Thomas P. O''Neill Jr. (Mass.), Gracie Pfost (Idaho), Sam Rayburn (Texas), Louis C. Rabaut (Mich.), Ralph J. Rivers (Alaska), Byron G. Rogers (Colo.), Paul G. Rogers (Fla.), Harry R. Sheppard (Calif.), Frank E. Smith (Miss.), Howard W. Smith (Va.), Brent Spence (Ky.), Harley O. Staggers (W.Va.), Stewart L. Udall (Ariz.), James C. Wright Jr. (Texas), Clement J. Zablocki (Wis.).'
+        - 'The Congressional committee has, by party rules, "no organic connection with either the Democratic National Convention or the Democratic National Committee"; it stays out of primaries and backs nominees with literature, speakers, voting records and campaign facilities; each State''s Democratic delegation picks its member at the start of a Congress; it usually keeps executive, finance, research and speakers'' committees, and a Washington office paid for by the National Committee. The Senatorial committee usually has five to nine members: the Senate''s Democratic leader names the chairman, who picks the rest for two years, customarily reappointed, none serving while himself up for re-election; its Washington office is staffed by the National Committee.'
+    tags: [name:kirwan-michael-j, name:smathers-george-a, name:humphrey-hubert-h, name:anderson-clinton-p, name:clark-joseph-s, name:frear-j-allen-jr, name:kerr-robert-s, name:mcclellan-john-l, name:talmadge-herman-e, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-kennedy
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-kennedy
+    c: 'CQ on Kennedy''s side: considered the front-runner after a string of primary victories; Bailey, Connecticut''s Democratic chairman, an active supporter; Bowles an announced supporter and his foreign affairs adviser; Senator Muskie and Governor Ribicoff for him; Representative Edith Green his campaign manager in Oregon; Arvey, Illinois''s national committeeman, officially uncommitted but reportedly leaning to him.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-22. Names: Kennedy, Bailey, Bowles, Muskie, Ribicoff, Green, Arvey. Check: the day.'
+    tags: [name:kennedy-john-f, name:john-bailey, name:bowles-chester, name:muskie-edmund-s, name:ribicoff-abraham, name:green-edith, name:bud-arvey, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nomination-3
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nomination
+    c: CQ on Johnson's and Symington's sides. Johnson, whose reputation is now that of an expediter of Senate action and conciliator of differing positions, is a leading candidate; Clements is an active supporter. Symington is an active candidate, and Truman favors him.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-22. Names: Johnson, Clements, Symington, Truman. Check: the day.'
+    tags: [name:johnson-lyndon-b, name:earle-c-clements, name:symington-william-s, name:truman-harry-s, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nomination-4
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nomination
+    c: CQ on Stevenson and Humphrey. Stevenson has refused to be an active candidate but indicated that he would accept a draft; Senator Monroney is his chief supporter in Congress, Eleanor Roosevelt is for him, and Governor Lawrence, his supporter since 1952, has large control over Pennsylvania's uncommitted delegation of 81 votes. Humphrey, who withdrew after the May 10 West Virginia primary, keeps some influence over the delegates pledged to him. Senator Eugene McCarthy served as co-chairman of the Humphrey for President Committee. Governor Freeman of Minnesota was an active supporter of Humphrey's bid.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 21-22. Names: Stevenson, Monroney, Roosevelt, Lawrence, McCarthy, Freeman, Humphrey. Check: the day.'
+    tags: [name:stevenson-adlai-e, name:freeman-orville-l, name:mccarthy-eugene-j, name:monroney-almer-s, name:roosevelt-eleanor, name:lawrence-david-l, name:humphrey-hubert-h, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nomination-5
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nomination
+    c: CQ on the favorite sons. Governor Brown of California won on June 7, though George McLain cut heavily into his vote; as chief of the largest State now in Democratic hands he holds a powerful position at the convention. Docking is Kansas's favorite son, Loveless Iowa's, Meyner New Jersey's, for President or Vice President.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-22. Names: Brown, McLain, Docking, Loveless, Meyner. Check: the day.'
+    tags: [name:brown-edmund-g, name:george-mclain, name:docking-george, name:loveless-herschel-c, name:robert-b-meyner, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nomination-6
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nomination
+    c: CQ on talk of second places and offices. Bowles and Brown are regarded as "dark horse" possibilities for President or Vice President; Church, Collins, DiSalle, Docking, Freeman, Gore, Humphrey, Jackson, Loveless, McNichols, Meyner, Muskie, Nelson, Smathers and Williams are mentioned for Vice President, and Wagner, a candidate in 1956, is available. Collins and Williams are also spoken of for a Democratic Cabinet, and Edith Green as Secretary of Health, Education and Welfare.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-23. Names: Bowles, Brown, Church, Collins, DiSalle, Docking, Freeman, Gore, Humphrey, Jackson, Loveless, McNichols, Meyner, Muskie, Nelson, Smathers, Williams, Wagner, Green. Check: the day.'
+    tags: [name:bowles-chester, name:brown-edmund-g, name:church-frank, name:collins-leroy, name:disalle-michael-v, name:docking-george, name:freeman-orville-l, name:gore-albert-sr, name:humphrey-hubert-h, name:jackson-henry-m, name:loveless-herschel-c, name:mcnichols-stephen-l-r, name:robert-b-meyner, name:muskie-edmund-s, name:nelson-gaylord-a, name:smathers-george-a, name:williams-g-mennen, name:wagner-robert-f-jr, name:green-edith, ok:fields-place]
+  - id: cal.1960-06-24.democratic-party-3
+    when: By June 24
+    date: '1960-06-24'
+    thread: democratic-party
+    also: [elections-1960]
+    c: 'CQ on the Democrats'' leaders: Butler, often at odds with the party''s Southern and conservative groups, is expected to resign after the convention, Staebler, Michigan''s chairman, being mentioned to succeed him; De Sapio, after defeats of his candidates in Manhattan in 1959 and 1960, is under pressure to resign as Tammany leader and national committeeman; Russell remains an important Southern spokesman; Reuther is an important supporter of Williams and a voice for labor in the party.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-22. Names: Butler, Staebler, DeSapio, Russell, Reuther, Williams. Check: the day.'
+    tags: [name:paul-m-butler, name:staebler-neil-o, name:desapio-carmine, name:russell-richard-b, name:reuther-walter, name:williams-g-mennen, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-7
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    also: [democratic-party]
+    c: 'CQ on the delegations: Daley is a key member of Illinois''s, Senator Engle influential in California''s; McNichols will head Colorado''s and may have a voice in other Western delegations, and Meyner will lead New Jersey''s; Williams''s long alliance with Reuther and Michigan''s 1959 financial crisis are believed to have damaged his chances for the national ticket.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-23. Names: Daley, Engle, McNichols, Meyner, Williams, Reuther. Check: the day.'
+    tags: [name:daley-richard-j, name:engle-clair, name:mcnichols-stephen-l-r, name:robert-b-meyner, name:williams-g-mennen, name:reuther-walter, ok:fields-place]
+  - id: cal.1960-06-24.desegregation-schools
+    when: By June 24
+    date: '1960-06-24'
+    thread: desegregation-schools
+    c: CQ on Governor Collins, a spokesman for moderation in race relations, who has opposed "extreme" segregation measures in Florida and supported a pupil placement law that so far has permitted only token integration in the State.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-20. Names: Collins. Check: the day.'
+    tags: [name:collins-leroy, ok:fields-place]
+  - id: cal.1960-06-24.defense-3
+    when: By June 24
+    date: '1960-06-24'
+    thread: defense
+    c: 'CQ: Senator Jackson''s National Policy Machinery Subcommittee is making an extensive survey of the nation''s national security planning.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 21. Names: Jackson. Check: the day.'
+    tags: [name:jackson-henry-m, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-chicago
+    when: By June 24
+    date: '1960-06-24'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [republican-party]
+    c: 'Chicago. CQ on the Republican convention, the "Lincoln Centennial Convention" on the hundredth anniversary of Lincoln''s nomination, to meet at the International Amphitheatre from July 25 with headquarters at the Conrad Hilton: 1,331 delegates, alternates and votes, 666 to nominate; Governor Stratton the welcoming host; Representative Katharine St. George parliamentarian; Senator Morton, the national chairman, chairman of arrangements. Inside the hall closed-circuit television on two screens of 750 square feet will show close-ups and, in the program, film clips of the opposition. CQ''s own office there is at the Conrad Hilton.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, ii, 28. [[w.cq-weekly-report]], June 24, 1960, 8-11 (the votes by State). Names: Stratton, Lincoln, St. George, Morton. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'The other officers, as CQ lists them: Edward F. McGinnis sergeant-at-arms, with Jerome G. Taylor, Russell Rouch and Don Kendall assistant chiefs; Joseph Shell chief doorkeeper, Clarence Baldwin first assistant; Thomas Van Sickle chief page; Joseph Bartlett chief reading clerk; Mrs. Consuelo Northrop Bailey chairman of the Call Committee; George F. Etzell of Rules; Bayard Ewing of the Contest Committee; Mrs. Josephine Good executive director; a Credentials Committee, to be formed shortly before the convention, picks its own chairman. Clare B. Williams is assistant chairman of the National Committee.'
+        - 'The convention has eight more delegates than in 1956, by the rules then adopted: 4 delegates at large for each State and 2 for each Representative at large; 6 more for a State that went Republican for President or elected a Republican senator or governor; 1 for each Congressional district casting at least 2,000 votes for a Republican elector or Representative, and 1 more for a district casting 10,000; 8 for the District of Columbia, 3 for Puerto Rico and 1 for the Virgin Islands.'
+        - 'Votes by State: Ala. 22, Alaska 6, Ariz. 14, Ark. 16, Calif. 70, Colo. 18, Conn. 22, Del. 12, Fla. 26, Ga. 24, Hawaii 12, Idaho 14, Ill. 60, Ind. 32, Iowa 26, Kan. 22, Ky. 26, La. 26, Maine 16, Md. 24, Mass. 38, Mich. 46, Minn. 28, Miss. 12, Mo. 26, Mont. 14, Neb. 18, Nev. 12, N.H. 14, N.J. 38, N.M. 14, N.Y. 96, N.C. 28, N.D. 14, Ohio 56, Okla. 22, Ore. 18, Pa. 70, R.I. 14, S.C. 13, S.D. 14, Tenn. 28, Texas 54, Utah 14, Vt. 12, Va. 30, Wash. 24, W.Va. 22, Wis. 30, Wyo. 12, D.C. 8, Puerto Rico 3, the Virgin Islands 1; the Canal Zone is not represented.'
+    tags: [name:stratton-william-g, name:abraham-lincoln, name:st-george-katharine-p, name:morton-thruston-b, city:chicago, state:il]
+  - id: cal.1960-06-24.republican-party-2
+    when: By June 24
+    date: '1960-06-24'
+    place: chicago
+    thread: republican-party
+    also: [elections-1960-chicago]
+    c: Chicago. The Republican Resolutions Committee, under Percy, is to meet July 19 and appoint eight subcommittees, on foreign policy and national defense; labor and commerce, agriculture and natural resources, education, science and technology, and government finance and administration; civil rights and immigration, and health, housing, urban problems, veterans and welfare; the subcommittees to hold public hearings at the Blackstone Hotel July 20 and 21.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 28. Names: Percy. Check: the day. Check: whether it met as announced; see [[cal.1960-07-18.republican-party]].'
+    tags: [name:percy-charles-h, city:chicago, state:il]
+  - id: cal.1960-06-24.republican-party-3
+    when: By June 24
+    date: '1960-06-24'
+    thread: republican-party
+    c: 'The Republican National Committee has 148 members, up from 106 since the 1952 rule that adds the State chairman where the State votes Republican for President, has a Republican majority in its Congressional delegation or a Republican governor. Its officers: Senator Morton chairman; Clare Williams assistant chairman; Clarence Brown, Albert Mitchell, Mrs. Kathryn Meloney and Mrs. Webster Todd vice chairmen; Mrs. Elizabeth Heffelfinger secretary; Daniel Gainey treasurer; Senator Hugh Scott general counsel.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 30-31. Names: Morton, Williams, Brown, Mitchell, Meloney, Todd, Heffelfinger, Gainey, Scott. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'The executive committee, as CQ lists it: Meade Alcorn, Mrs. Marjorie H. E. Benedict, Ray C. Bliss, Ralph H. Bonnell, Mrs. C. Douglass Buck Jr., Harry Darby, John T. Diederich, Mrs. Edna Basten Donald, Morton H. Hollingsworth, Jaren L. Jones, Mrs. Gladys E. Knowles, Robert L. Pierce, Mrs. Henry Swan II, Mrs. Neal Tourtellotte and Mrs. Charles W. Weis Jr.; ex officio, Ned Cushing, chairman of the Young Republican National Federation, and Mrs. Peter Gibson, president of the National Federation of Republican Women.'
+        - 'Members by State: Ala.: Marvin Mostellar, Mrs. Tom Abernethy. Alaska: Walter Hickel, Mrs. Robert C. Reeve. Ariz.: James C. Wood, Mrs. Emery C. Johnson, Richard G. Kleindienst. Ark.: Wallace Townsend, Mrs. A. C. Remmel. Calif.: Edward S. Shattuck, Mrs. Marjorie H. E. Benedict, George W. Milias. Colo.: Arthur C. Sheely, Mrs. Henry Swan II, Jean K. Tool. Conn.: Meade Alcorn, Mrs. Arthur Ransohoff, Edwin H. May Jr. Del.: Harry G. Haskell Jr., Mrs. C. Douglass Buck Jr., Ellwood S. Leach. Fla.: Anthony S. Battaglia, Mrs. Frank E. Williams, G. Harold Alexander. Ga.: Robert R. Snodgrass, Mrs. J. Marvin Elliott. Hawaii: Herbert M. Richards, Mrs. A. D. Waterhouse, Arthur D. Woolaway. Idaho: Harley B. Markham, Mrs. William H. Detweiler, Ray Robbins. Ill.: Morton H. Hollingsworth, Mrs. C. Wayland Brooks, Victor L. Smith. Ind.: Ralph F. Gates, Mrs. Ione F. Harrington, Edwin W. Beaman. Iowa: Charles E. Wittenmeyer, Mrs. Anna Lomas, Verne R. Martin. Kan.: Harry Darby, Mrs. C. Y. Semple, Sam Mellinger. Ky.: John T. Diederich, Mrs. Fred V. Lucas, Thomas S. Dawson. La.: George W. Reese Jr., Mrs. Andrew Jackson Hodges Jr., N. Bryant James. Maine: Bradford H. Hutchins, Mrs. Selma M. Wagg, David A. Nichols. Md.: Theodore R. McKeldin, Mrs. Robert O. Bonnell, D. Eldred Rinehart. Mass.: Ralph H. Bonnell, Mrs. Bancroft C. Wheeler, Daniel E. McLean. Mich.: John B. Martin, Mrs. Rae C. Hooker, Lawrence B. Lindemer. Minn.: George F. Etzell, Mrs. Elizabeth E. Heffelfinger, Edwin Viehman Jr. Miss.: Perry W. Howard, Mrs. Edna E. Redmond. Mo.: Roscoe C. Hobbs, Mrs. Horace Hedges. Mont.: Wellington D. Rankin, Mrs. Gladys E. Knowles, Melvin L. Engles. Neb.: Donald R. Ross, Mrs. Edna Basten Donald, Charles Thone. Nev.: Edmund C. Converse, Mrs. Kenneth F. Johnson, Robert A. Carr. N.H.: Richard F. Cooper, Mrs. Norma Studley Currier, T. Borden Walker. N.J.: Bernard M. Shanley, Mrs. Webster B. Todd, Charles R. Erdman Jr. N.M.: Albert K. Mitchell, Mrs. Floyd W. Lee, F. P. Llewellyn. N.Y.: George L. Hinman, Mrs. Charles W. Weis Jr., L. Judson Morhouse. N.C.: J. E. Broyhill, Mrs. Louis G. Rogers. N.D.: Mark Andrews, Mrs. John B. Cooley, Arley R. Bjella. Ohio: Clarence J. Brown, Mrs. Katharine Kennedy Brown, Ray C. Bliss. Okla.: Reuben K. Sparks, Mrs. C. Harold Brand, Henry Bellmon. Ore.: Robert T. Mautz, Mrs. Collis P. Moore, Peter M. Gunnar. Pa.: Jay Cooke, Mrs. Russell W. Dixon, George I. Bloom. R.I.: Bayard Ewing, Mrs. D. Eldredge Jackson, William T. Broomhead. S.C.: W. W. Wannamaker Jr., Mrs. A. Dabney Barnes. S.D.: Carroll H. Lockhart, Mrs. Kathleen D. Christensen, Glen Rhodes. Tenn.: Howard H. Baker, Mrs. Lupton Patten, B. Carroll Reece. Texas: Albert B. Fay, Mrs. John R. Black, Thad Hutcheson. Utah: Jaren L. Jones, Mrs. Dorothy T. Stevenson, Vernon Romney. Vt.: Edward G. Janeway, Mrs. Consuelo Northrop Bailey, Walter M. Smith. Va.: Lester S. Parsons, Mrs. Hazel K. Barger, I. Lee Potter. Wash.: Robert D. Timm, Mrs. Neal Tourtellotte, William C. Goodloe. W.Va.: Walter S. Hallanan, Mrs. Perle T. Harman, Daniel L. Louchery. Wis.: Robert L. Pierce, Mrs. Byron Ising, Claude J. Jasper. Wyo.: E. D. Crippa, Mrs. Kathryn K. Meloney, John S. Wold. D.C.: Clyde D. Garrett, Mrs. Willard Marriott. Puerto Rico: Gabriel de la Haba, Mrs. Rafael A. Gonzalez. Virgin Islands: Evan A. Francois, Mrs. E. I. Williams Jr.'
+        - Members are chosen by the States and formally elected by the convention; the committee conducts party business between conventions, elects its own chairman, four vice chairmen, secretary and treasurer, and picks an executive committee of 15.
+    tags: [name:morton-thruston-b, name:clare-b-williams, name:brown-clarence-j, name:albert-k-mitchell, name:kathryn-k-meloney, name:mrs-webster-b-todd, name:elizabeth-e-heffelfinger, name:daniel-c-gainey, name:scott-hugh-d-jr, ok:fields-place]
+  - id: cal.1960-06-24.republican-party-4
+    when: By June 24
+    date: '1960-06-24'
+    thread: republican-party
+    also: [elections-1960]
+    c: 'The Republicans'' campaign committees: Representative William Miller of New York chairs the Congressional Committee, one member from each State with Republicans in the House; Senator Goldwater chairs the Senatorial Committee, with Senators Wiley, Capehart, Carlson, Wallace Bennett, Prescott Bush, Beall and Cotton.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 31. Names: Miller, Goldwater, Wiley, Capehart, Carlson, Bennett, Bush, Beall, Cotton. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'The Congressional Committee as CQ lists it: William E. Miller (N.Y.), chairman; Bruce Alger (Texas), Page Belcher (Okla.), E. Y. Berry (S.D.), William G. Bray (Ind.), Hamer H. Budge (Idaho), Gordon Canfield (N.J.), J. Edgar Chenoweth (Colo.), Silvio O. Conte (Mass.), Robert J. Corbett (Pa.), William C. Cramer (Fla.), Glenn Cunningham (Neb.), Thomas B. Curtis (Mo.), Henry Aldous Dixon (Utah), Walt Horan (Wash.), Charles Raper Jonas (N.C.), Victor A. Knox (Mich.), Clifford G. McIntire (Maine), William M. McCulloch (Ohio), Chester E. Merrow (N.H.), Arch A. Moore Jr. (W.Va.), Walter Norblad (Ore.), Harold C. Ostertag (N.Y.), Richard H. Poff (Va.), Albert H. Quie (Minn.), B. Carroll Reece (Tenn.), John J. Rhodes (Ariz.), Fred Schwengel (Iowa), Don L. Short (N.D.), Eugene Siler (Ky.), H. Allen Smith (Calif.), Wint Smith (Kan.), William L. Springer (Ill.), Keith Thomson (Wyo.), William K. Van Pelt (Wis.).'
+        - The House members of the Congressional committee are chosen at the start of each Congress by a conference of all House Republicans; the Senatorial committee was created by the Senate Republican Conference Committee.
+    tags: [name:miller-william-e, name:goldwater-barry-m, name:wiley-alexander, name:capehart-homer-e, name:carlson-frank, name:bennett-wallace-f, name:bush-prescott-s, name:beall-james-g, name:cotton-norris-h, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nixon-4
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nixon
+    c: 'CQ on talk of a running mate and successors: Ford, Keating, Lodge, Morton, Percy, Seaton and Scott are spoken of as possible Vice Presidential nominees and Governor Hatfield is mentioned; Goldwater is widely favored in conservative circles; Representative Curtis is his Missouri delegation''s favorite son for the place; Mitchell has stated that he is available; Halleck, though interested, is reportedly thought "too conservative". Secretary Anderson is on the President''s list of well-qualified successors, and mainland Republicans look to Governor Quinn of Hawaii as a promising younger man.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 32-35. Names: Ford, Keating, Lodge, Morton, Percy, Seaton, Scott, Hatfield, Goldwater, Curtis, Mitchell, Halleck, Anderson, Quinn. Check: the day.'
+    tags: [name:ford-gerald-r, name:keating-kenneth-b, name:lodge-henry-cabot, name:morton-thruston-b, name:percy-charles-h, name:seaton-fred-a, name:scott-hugh-d-jr, name:hatfield-mark-o, name:goldwater-barry-m, name:curtis-thomas-b, name:mitchell-james-p, name:halleck-charles-a, name:anderson-robert-b, name:quinn-william-f, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-nixon-5
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-nixon
+    also: [elections-1960-rockefeller]
+    c: 'CQ on the Republican camps: Nixon is the leading candidate for the nomination; Klein, his press secretary, is likely to be the President''s if Nixon is elected; Morhouse, New York''s state chairman, is the most vocal supporter of Rockefeller.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 33-35. Names: Nixon, Klein, Morhouse, Rockefeller. Check: the day.'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:morhouse-l-judson, name:rockefeller-nelson, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-chicago-2
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960-chicago
+    c: 'CQ on the Republican convention''s figures: Mrs. Mary Brooks is its official hostess; Representative Curtis chairs the Missouri delegation; Representative Joseph Martin, permanent chairman of every Republican convention from 1940 to 1956, is a delegate from Massachusetts; Herbert Hoover is to visit by television only.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 32-34. Names: Brooks, Curtis, Martin, Hoover. Check: the day.'
+    tags: [name:brooks-mary, name:curtis-thomas-b, name:martin-joseph-w-jr, name:herbert-hoover, ok:fields-place]
+  - id: cal.1960-06-24.goldwater
+    when: By June 24
+    date: '1960-06-24'
+    thread: goldwater
+    also: [conservative-movement]
+    c: 'CQ on Goldwater: an articulate spokesman of extreme conservatism within the party, author of the recent *The Conscience of a Conservative*, probably the country''s chief critic of union power in general and of Reuther''s in particular, he insists that his conservative philosophy can be adopted with success as the Republicans'' national platform.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 32-33. Names: Goldwater, Reuther. Check: the day.'
+    tags: [name:goldwater-barry-m, name:reuther-walter, ok:fields-place]
+  - id: cal.1960-06-24.republican-party-5
+    when: By June 24
+    date: '1960-06-24'
+    thread: republican-party
+    c: 'CQ on the Republicans'' leaders and wings: Secretaries Flemming and Mitchell are rated the "liberal wing" of the Cabinet; Bridges leads the Senate''s conservative bloc and has often differed with the President on foreign policy; Laird, a strong conservative on domestic affairs, often opposes Eisenhower on foreign policy; Judd, who counts among the liberals, strongly opposes recognizing Communist China and supports a large foreign aid program; Keating is a moderate-to-liberal. Dirksen in the Senate and Halleck in the House have fought for the President''s policies as Minority Leaders; the President''s brother Milton is one of his closest advisers; Anderson is the architect of the anti-inflation policy, and Benson''s farm policies make him one of the most controversial figures in public life.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 32-34. Names: Flemming, Mitchell, Bridges, Laird, Judd, Keating, Dirksen, Halleck, Eisenhower, Anderson, Benson. Check: the day.'
+    tags: [name:flemming-arthur-s, name:mitchell-james-p, name:bridges-henry-s, name:laird-melvin-r, name:judd-walter-h, name:keating-kenneth-b, name:dirksen-everett, name:halleck-charles-a, name:eisenhower-milton-s, name:eisenhower-dwight-d, name:anderson-robert-b, name:benson-ezra-taft, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-8
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    c: 'CQ on Republicans on the November ballot: Senator Bridges is favored for re-election in New Hampshire; Governor Stratton of Illinois, standing again, has been at odds on occasion with Dirksen.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 32-35. Names: Bridges, Stratton, Dirksen. Check: the day.'
+    tags: [name:bridges-henry-s, name:stratton-william-g, name:dirksen-everett, ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-9
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    c: CQ profiles the Democrats' leading convention personalities, giving each one's age, home, family and present office.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 19-23. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'Arvey, 64, Chicago: lawyer, married, four children; chairman of the Cook County Democratic central committee; national committeeman since 1950. Bailey, 55, Hartford: lawyer, married, four children; Democratic state chairman since 1946. Bowles, 59, Essex, Conn.: married, five children; in the House since 1958, on Foreign Affairs. Charles H. Brown, 39, Springfield, Mo.: radio and advertising executive, married, two children; in the House since 1956. Edmund G. Brown, 55, San Francisco: lawyer, Catholic, married, four children; governor. Butler, 55, South Bend: lawyer, married, five children; on the National Committee since 1952, its chairman since January 1955. Cannon, 81, Elsberry, Mo.: married, two daughters; in the House since 1923, chairman of Appropriations; the National Committee''s parliamentarian; author of *Cannon''s Precedents* and *The Democratic Manual*. Carey, 48, Silver Spring, Md.: married, two children; president of the electrical workers'' union (IUE) since 1950; a vice president of the AFL-CIO since 1955; on the national board of Americans for Democratic Action. Chapman, 63, Washington: lawyer, married, one son; in a Washington law firm. Church, 35, Boise: married, two sons; in the Senate since 1956, on Interior and Insular Affairs and Foreign Relations. Clements, 63, Morganfield, Ky.: farmer, married, one daughter; Kentucky highway commissioner. Clifford, 53, Washington, a native Missourian: lawyer, married, three children. Collins, 51, Tallahassee: married, four children; his term ends in 1960 and he cannot succeed himself. Daley, 58, Chicago: lawyer, married, seven children; mayor since 1955. De Sapio, New York: married, one daughter; Tammany leader and national committeeman. DiSalle, 52, Columbus: lawyer, Catholic, married, five children; governor. Docking, 56, Topeka: banker, married, two children; governor. India Edwards, Washington: newspaperwoman, married, two children, one deceased. Engle, 48, Red Bluff, Calif.: lawyer, married, one daughter by a previous marriage; in the Senate since 1958.'
+        - 'Farley, 72, New York: wife deceased, three children; president of Coca-Cola International. Freeman, 42, Minneapolis: lawyer, married, two children; governor. Gore, 52, Carthage, Tenn.: married, two children; in the Senate since 1953. Edith Green, 50, Portland, Ore.: married to Arthur N. Green, two children; in the House since 1955, on Education and Labor and House Administration. Harriman, 68, Harriman, N.Y.: railroad executive, married, two daughters. Humphrey, 49, Minneapolis: married, four children; in the Senate since 1949. Jackson, 48, Everett, Wash.: lawyer, unmarried; in the Senate since 1953, on Interior and Insular Affairs, Armed Services and Government Operations. Johnson, 51, Johnson City, Texas: married, two daughters; in the Senate since 1949, Democratic leader since 1953; on Armed Services and Appropriations; chairman of Aeronautical and Space Sciences and of the Democratic Policy Committee. John Kennedy, 43, Boston: Catholic, married, one daughter; in the Senate since 1953, on Labor and Public Welfare and Foreign Relations; author of *Why England Slept* and *Profiles in Courage*. Robert Kennedy, 34, McLean, Va.: married, seven children. Lawrence, 71, Pittsburgh: Catholic, married, three children; governor since 1959; on the National Committee since 1940. Mrs. Louchheim, 56, Washington: married, two daughters; director of women''s activities since 1953, national committeewoman and vice chairman since 1956. Loveless, 49, Ottumwa, Iowa: married, two children; governor. McCarthy, 44, St. Paul: married, three children; in the Senate since 1958, on Finance and Public Works. McDonald, 57, Pittsburgh: married, one son by a previous marriage; president of the Steelworkers since 1953, a vice president of the AFL-CIO and secretary-treasurer of its Political Action Committee. McNichols, 46, Denver: Catholic, married, five children; governor since 1956. Mrs. Mesta, 69, Newport, R.I.: widow of George Mesta, a hostess, active in politics since 1935; author of the autobiography *Perle*.'
+        - 'Meyner, 52, Phillipsburg, N.J.: lawyer, married, raised a Catholic and now unaffiliated; governor. Monroney, 58, Oklahoma City: newspaperman, married, one son; in the Senate since 1949. Muskie, 46, Waterville, Maine: Catholic, married, four children; in the Senate since 1958. Nelson, 44, Madison, Wis.: married, two children; governor since 1959. Rayburn, 78, Bonham, Texas: divorced; in the House since 1913, Speaker. Reuther, 52, Detroit: married; president of the Auto Workers since 1939 and of the AFL-CIO''s CIO Division since 1955. Ribicoff, 50, Hartford: married, two children; governor since 1955. Eleanor Roosevelt, 75, Hyde Park: widow, five children. Russell, 63, Winder, Ga.: unmarried; in the Senate since 1933, chairman of Armed Services. Smathers, 46, Miami Beach: married, two children; in the Senate since 1951, chairman of the Senatorial Campaign Committee, an expert on Latin American relations. Staebler, 55, Ann Arbor: married, two children; Michigan''s Democratic state chairman since 1950. Stevenson, 60, Libertyville, Ill.: lawyer, divorced, three sons. Symington, 59, Richmond Heights, Mo.: industrialist, married, two sons; in the Senate since 1953, a leading critic of the sufficiency of the military forces, on Armed Services, Agriculture and Forestry, and Aeronautical and Space Sciences. Truman, 76, Independence, Mo.: married, one daughter. Wagner, 49, New York: lawyer, Catholic, married, two sons; mayor. Williams, 49, Lansing: lawyer, married, three children; governor since 1949.'
+    tags: [ok:fields-place]
+  - id: cal.1960-06-24.elections-1960-10
+    when: By June 24
+    date: '1960-06-24'
+    thread: elections-1960
+    c: CQ profiles the Republicans' outstanding figures, among them possible candidates, campaign managers, convention officers and delegation leaders, giving each one's age, home, family and present office.
+    n: '[[w.cq-weekly-report]], June 24, 1960, 32-35. Check: the day.'
+    gloss:
+      title: The record
+      text:
+        - 'Anderson, 50, Greenwich, Conn.: lawyer and businessman, married, two children; Secretary of the Treasury since 1957. Benson, 60, Salt Lake City: farmer, married, six children; one of the Mormon Quorum of Twelve Apostles; Secretary of Agriculture. Bridges, 61, Concord, N.H.: banking, publishing and farm interests, married, three children; in the Senate since 1937, on Appropriations and Armed Services, chairman of the Republican Policy Committee since 1955, the longest-serving Republican Senator. Mrs. Brooks, 42, Chicago: widow of Senator C. Wayland Brooks, two children by a previous marriage; national committeewoman since 1956. Byrnes, 47, Green Bay: lawyer, married, six children; in the House since 1945, second Republican on Ways and Means, chairman of the House Republican Policy Committee since 1959. Curtis, 49, Webster Groves, Mo.: lawyer, married, five children; in the House since 1951, on Ways and Means, a leading Republican voice on economic policy. Dirksen, 64, Pekin, Ill.: lawyer and businessman, married, one daughter, a noted orator; in the Senate since 1951, Minority Leader since January 1959. Eisenhower, 69, Gettysburg: married, one son; President since 1953. Milton Eisenhower, 60, University Park, Pa.: widower, two children; president of Johns Hopkins since 1956. Flemming, 55, Delaware, Ohio: married, five children; Secretary of Health, Education and Welfare since 1958. Ford, 47, Grand Rapids: married, four children; in the House since 1949, on Appropriations and the Republican Policy Committee, conservative on domestic affairs and a strong Administration supporter on military and foreign affairs. Goldwater, 51, Phoenix: married, three children; Senator, a brigadier general in the Air Force Reserve, a strong campaigner.'
+        - 'Hagerty, 51, Plattsburg, N.Y.: newspaperman, married, two children; the President''s press secretary; described as "Dewey''s greatest gift to the Republican party". Hall, 59, Oyster Bay, N.Y.: lawyer, married, well known in Republican circles in all States. Halleck, 59, Rensselaer, Ind.: lawyer, married, two children; in the House since 1935, Minority Leader. Hatfield, 38, Salem, Ore.: married; governor, identified with the liberal wing of his State''s party. Hoover, 85, New York: engineer, widower, two children. Judd, 61, Minneapolis: physician, married, three children; in the House since 1943, on Foreign Affairs and the Republican Policy Committee. Keating, 60, Rochester, N.Y.: lawyer, married, one daughter; Senator, probably the wittiest of Republican campaigners. Klein, 42, La Jolla, Calif.: married, two daughters; editor of the *San Diego Union*, on leave as the Vice President''s press secretary, adviser and spokesman. Kuchel, 49, Anaheim: married, one daughter; Senator, Republican whip since 1959 with the backing of the "liberal bloc". Laird, 37, Marshfield, Wis.: married, three children; in the House since 1953, on Appropriations. Lodge, 58, Beverly, Mass.: newspaperman, married, two sons; ambassador to the United Nations and a member of the Cabinet since 1953. Martin, 75, North Attleboro, Mass.: newspaper publisher, unmarried; in the House since 1925. Mitchell, 59, Little Silver, N.J.: married, one daughter; Secretary of Labor since 1953, the only Catholic in the front rank of Republicans. Morhouse, 46, Ticonderoga, N.Y.: lawyer, married, four children; New York''s Republican state chairman and a close adviser of Rockefeller.'
+        - 'Morton, 52, Glenview, Ky.: married, two sons; Senator, national chairman, a consistent supporter of the President''s policies. Nixon, 47, Whittier, Calif.: lawyer, married, two daughters; Vice President since 1953. Percy, 40, Kenilworth, Ill.: twice married, his first wife deceased, five children; president of Bell & Howell since 1949, active in Republican fund-raising. Quinn, 41, Honolulu: lawyer, Catholic, married, seven children; governor since July 1959. Rockefeller, 52, North Tarrytown, N.Y.: married, five children; an officer of Rockefeller Center since 1931; governor. Rogers, 47, Bethesda: married, four children; Attorney General since 1957, a personal friend of the Vice President. Mrs. St. George, 63, Tuxedo Park, N.Y.: widow, one daughter; in the House since 1947, chief sponsor of the perennial equal-rights amendment. Scott, 59, Philadelphia: married, one daughter; in the Senate since his 1958 election, for years one of the most prominent liberal Republicans in Congress. Seaton, 49, Hastings, Neb.: newspaper publisher, married, four children; Secretary of the Interior since 1956, a self-styled "liberal conservative". Stassen, 53, Philadelphia: lawyer, married, two children. Stratton, 46, Morris, Ill.: married and divorced, two children, businessman; governor since 1953. Underwood, 37, Sisterville, W.Va.: married, two children; governor since 1957. Mrs. Williams, 50, St. Petersburg, Fla.: widow of Frank E. Williams, long active in Florida''s Republican affairs; national committeewoman since 1956, assistant chairman since 1958.'
+    tags: [ok:fields-place]
   - id: cal.1960-06-25.specials
     when: June 25
     date: '1960-06-25'

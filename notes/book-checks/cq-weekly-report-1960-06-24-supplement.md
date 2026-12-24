@@ -1,19 +1,23 @@
-# Book check: CQ Weekly Report, June 24, 1960, Supplement ("Convention Guide"), w.cq-weekly-report
+# *Congressional Quarterly Weekly Report*, 1960-06-24-supplement: the readers' findings, by reader
 
-## Copy
+## Reader sonnet
+
+## Book check: CQ Weekly Report, June 24, 1960, Supplement ("Convention Guide"), w.cq-weekly-report
+
+### Copy
 
 - The owner's Drive copy, 41 PDF pages, read through its OCR text and page images. Printed page = PDF page - 2 (PDF 3 = p. 1); the inside front cover is cited "ii". Cite: `[[w.cq-weekly-report]], June 24, 1960, N`.
 - OCR is poor on PDF 10-13 (the chart, pp. 8-11) and 41; those were taken from the images.
 
-## Pages read
+### Pages read
 
 All 41 PDF pages (cover, ii, pp. 1-39). At hand-in every page image was opened again beside the lines written; the OCR text was reopened for PDF 2-9, 18 and 26-29 and 38-41 by eye or its head, and for the pages the new lines cite by a script matching each line's names and figures against the text (misses checked on the image).
 
-## Cites the calendar already made to this issue (C29)
+### Cites the calendar already made to this issue (C29)
 
 None were found in the tree or the other patches.
 
-## Checks written where the issue and the calendar differ, or the issue with itself
+### Checks written where the issue and the calendar differ, or the issue with itself
 
 - p. 13: Wisconsin, Humphrey's share printed 53.5, for 43.5. p. 13 also prints 65,204 as the New Hampshire Democratic total (the column sums to 50,899); not stated in any line.
 - p. 12: Illinois, Nixon 782,840 and Kennedy 65.0 percent (calendar 782,849 and 64.6); Maryland, Kennedy 71.0 (calendar 70.3); p. 13: Oregon, Morse 91,665, Nixon 93.9, Kennedy 51.1 (calendar 91,715, 93.1, 51.0).
@@ -21,20 +25,20 @@ None were found in the tree or the other patches.
 - p. 14 against pp. 12-13: Massachusetts write-ins 93 percent (table 92.4); Nebraska, Nixon over 69,000 (table 74,356); Oregon 98 to 2 (table 93.9 to 4.1).
 - p. 14: dates Rockefeller's refusal of a convention post May 14.
 
-## Tables that might be made
+### Tables that might be made
 
 The chart of pp. 8-11 (convention votes, commitments, 1948-56 results by State) and the party committees' members (pp. 17-18, 30-31) are set out in entries' glosses.
 
-## Rows added to sources/people.yaml
+### Rows added to sources/people.yaml
 
 harry-v-booth, dorothy-vredenburgh, harold-leventhal, abraham-lincoln, elizabeth-heffelfinger, james-leonard-reinsch, monroe-goldwater, martin-van-buren, warren-g-harding, henry-clay, thomas-jefferson, william-jennings-bryan, earle-c-clements, india-edwards, george-h-mclain, albert-k-mitchell, clare-b-williams, daniel-c-gainey, kathryn-k-meloney, mrs-webster-b-todd.
 
-## Judgments for the merger to know
+### Judgments for the merger to know
 
 - CQ's judgments are told as CQ's. The profiles' ages, homes, families and present offices are told in two entries' glosses (cal.1960-06-24.elections-1960-9, -10); careers ended before 1960 are listed below (C3).
 - No time or place was left unset where the issue gives one for an act; its standing lists are dated "By June 24".
 
-## Passed over
+### Passed over
 
 Made by going through the images page by page at hand-in. Everything dated 1960 or standing on June 24 is told or cited; the rows are matter before 1960 and the publisher's own furniture.
 
@@ -177,7 +181,7 @@ Made by going through the images page by page at hand-in. Everything dated 1960 
 | 24-27, 36-37 | June 1960 | Blank tally sheets (C10), their State votes are told from pp. 8-11 and 15 | C10, covering paper |
 | 39 (PDF 40-41) | June 1960 | CQ's advertisement for its service and a blank last frame | C10, covering paper |
 
-## Leads
+### Leads
 
 - cal.1960-04-28.democratic-party-2: the days of the separate platform hearings (CQ, p. 15, gives only the span to June 27); the party's published hearings or the daily press.
 - cal.1960-06-02.elections-1960-nomination-5: whether the "Johnson-for-President committee" of p. 14 is the Citizens for Johnson National Committee of pp. 19-20; CQ Weekly Report, June 1960 issues.

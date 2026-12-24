@@ -3222,10 +3222,10 @@ entries:
     date: '1960-04-05'
     place: wisconsin
     thread: elections-1960-primaries
-    c: 'Wisconsin primary.{1} Republican: Nixon, unopposed.{2} Democratic: Kennedy over Humphrey, 476,024 to 366,753, 56.5 percent.{3} Delegates: Nixon all 30; Kennedy 20½, six districts; Humphrey 10½, four.{4}'
-    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side); [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 8, 1960, 610 (complete unofficial returns, 478,901 to 372,034; Nixon 341,463). [[w.cq-weekly-report]], Apr. 22, 1960, 681. [[w.cq-weekly-report]], May 13, 1960, 845. Check: Solberg gives 474,024 (207). Check: the Weekly''s unofficial returns give Kennedy 478,901 and Humphrey 372,034, its text 56.2 and 43.8 percent, its table 56.3 and 43.7. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
+    c: 'Wisconsin primary.{1} Republican: Nixon, unopposed.{2} Democratic: Kennedy over Humphrey, 476,024 to 366,753, 56.5 percent.{3} Delegates: Nixon all 30; Kennedy 20½, six districts; Humphrey 10½, four.{4} By CQ, Kennedy takes the 10 delegates at large (5 votes) and six districts, Humphrey four, the 50 district delegates (25 votes) dividing 30 (15 votes) to Kennedy and 20 (10 votes) to Humphrey; Nixon, with 339,383 votes, takes all 10 delegates at large (10 votes) and the 20 from the ten districts (20 votes).{5}'
+    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side); [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 8, 1960, 610 (complete unofficial returns, 478,901 to 372,034; Nixon 341,463). [[w.cq-weekly-report]], Apr. 22, 1960, 681. [[w.cq-weekly-report]], May 13, 1960, 845; [[w.cq-weekly-report]], June 24, 1960, 13. Check: Solberg gives 474,024 (207). Check: the Weekly''s unofficial returns give Kennedy 478,901 and Humphrey 372,034, its text 56.2 and 43.8 percent, its table 56.3 and 43.7. Check: CQ Weekly Report, June 24, 1960, 13, prints Humphrey''s share as 53.5 percent, a misprint for 43.5. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
     src:
-      c: 7e96ea4e
+      c: 01bf4796
       rows:
         - '"CQ Guide 6th (2010)": 1, 2, 3'
         - 'w.humphrey-education-of-a-public-1976 209, 211: 3'
@@ -3243,6 +3243,7 @@ entries:
         - 'w.cq-weekly-report Apr. 8, 1960, 610: 4'
         - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
         - 'w.cq-weekly-report May 13, 1960, 845: 1'
+        - 'w.cq-weekly-report June 24, 1960, 13: 2, 3, 5'
     tags: [primary:1960-04-05, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, a:place:wisconsin]
     time_range:
       - 1960-04-06T02:00Z
@@ -4175,8 +4176,16 @@ entries:
     when: Apr. 5
     date: '1960-04-05'
     thread: democratic-party
-    c: Butler names the arrangements committee for the Los Angeles convention, himself chairman; it meets there Apr. 18–20 to inspect facilities, plan, and recommend the temporary chairman-keynoter, the platform chairman and the permanent officers.
-    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 611. Names: Butler.'
+    c: 'Butler names the arrangements committee for the Los Angeles convention, himself chairman;{2} it meets there Apr. 18–20 to inspect facilities, plan, and recommend the temporary chairman-keynoter, the platform chairman and the permanent officers.{3} CQ: the committee has 14 members, and it recommended the convention officials to the National Committee.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Apr. 8, 1960, 611. [[w.cq-weekly-report]], June 24, 1960, 15. Names: Butler.'
+    src:
+      c: 78d7406b
+      rows:
+        - 'w.cq-weekly-report Apr. 8, 1960, 611: 2, 3'
+        - 'w.cq-weekly-report June 24, 1960, 15: 2, 4'
     gloss: 'The committee: Elizabeth R. Smith and Paul Ziffren, California; Mrs. W. W. Ehrmann, Florida; Dolores M. Martin, Hawaii; Paul M. Butler, Indiana, chairman; Donald J. Mitchell, Iowa; Georgia Neese Gray, Kansas; Camille F. Gravel Jr., Louisiana; Mildred Otenasek, Maryland; Mary Cunningham, Nebraska; Bernard L. Boutin, New Hampshire; Carmine G. DeSapio, New York; Herbert S. Walters, Tennessee; Joseph Gluck, Washington ([[w.cq-weekly-report]], Apr. 8, 1960, 611).'
     tags: [name:paul-m-butler, ok:fields-place]
   - id: cal.1960-04-05.congress-powell
@@ -9395,12 +9404,13 @@ entries:
     date: '1960-04-11'
     thread: elections-1960-nomination
     c: 'Stevenson, back from two months in South America: "not a candidate for the nomination," but he will speak for a liberal program; does not expect to be drafted, and will not say whether he would accept: "I''m not trying to be evasive."{1} He will speak for it "as forcefully as I can". On a draft: "I will cross that bridge when I come to it, and I don''t expect to come to it"; saying he would accept would seem courting it, saying he would not would make him a draft evader.{2}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1148; [[w.cq-weekly-report]], Apr. 15, 1960, 635. [[w.cq-weekly-report]], Apr. 15, 1960, 635. Names: Stevenson.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1148; [[w.cq-weekly-report]], Apr. 15, 1960, 635. [[w.cq-weekly-report]], Apr. 15, 1960, 635. [[w.cq-weekly-report]], June 24, 1960, 14 (Stevenson''s return; not a candidate). Names: Stevenson.'
     src:
       c: 3f7191a3
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1148: date'
         - 'w.cq-weekly-report Apr. 15, 1960, 635: 2, date'
+        - 'w.cq-weekly-report June 24, 1960, 14: date'
     tags: [name:stevenson-adlai-e]
   - id: cal.1960-04-11.vietnam-2
     when: Apr. 11
@@ -9924,13 +9934,13 @@ entries:
     date: '1960-04-12'
     place: illinois
     thread: elections-1960-primaries
-    c: 'Illinois primary.{2} Republican: Nixon over others (write-in), 782,849 to 442, 99.9 percent. Democratic: Kennedy (write-in) over Stevenson (write-in), 34,332 to 8,029, 64.6 percent.{3} Ford County''s Democratic write-ins: John Kennedy 190, Humphrey 27, Stevenson 25, Johnson 6, Robert Kennedy 2, Nixon 2, "Hubert Symington" 2, and one each for Joseph Kennedy, "John Symington", Kerner and Jess McKee; its Republicans give Nixon 3,082, with no write-ins.{4}'
+    c: 'Illinois primary.{2} Republican: Nixon over others (write-in), 782,849 to 442, 99.9 percent. Democratic: Kennedy (write-in) over Stevenson (write-in), 34,332 to 8,029, 64.6 percent.{3} Ford County''s Democratic write-ins: John Kennedy 190, Humphrey 27, Stevenson 25, Johnson 6, Robert Kennedy 2, Nixon 2, "Hubert Symington" 2, and one each for Joseph Kennedy, "John Symington", Kerner and Jess McKee; its Republicans give Nixon 3,082, with no write-ins.{4} CQ: the preference poll does not bind delegates, and the district delegates elected are unpledged.{5} By CQ''s unofficial count, Democratic write-ins also give Symington 5,744, Humphrey 4,282 and Johnson 442.{6}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 15, 1960, 633 (unofficial and partial returns: Nixon 725,528; write-ins Kennedy 7,926, Stevenson 642, Humphrey 555, Symington 515, the last with 12 of 102 counties in). [[w.cq-weekly-report]], Apr. 22, 1960, 684. [[w.cq-weekly-report]], May 13, 1960, 845. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson, Humphrey, Johnson.'
+    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 15, 1960, 633 (unofficial and partial returns: Nixon 725,528; write-ins Kennedy 7,926, Stevenson 642, Humphrey 555, Symington 515, the last with 12 of 102 counties in). [[w.cq-weekly-report]], Apr. 22, 1960, 684. [[w.cq-weekly-report]], May 13, 1960, 845; [[w.cq-weekly-report]], June 24, 1960, 12. Check: CQ Weekly Report, June 24, 1960, 12, gives Nixon 782,840 and Kennedy 65.0 percent of 52,829 Democratic write-ins (Symington 5,744, Humphrey 4,282, Johnson 442), from an unofficial count, and has no record of Republican write-ins. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson, Humphrey, Johnson, Symington.'
     src:
-      c: 93b4e5a7
+      c: 0774c60d
       rows:
         - 'https://archive.org/details/officialvote1960illi/page/n66: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
@@ -9941,7 +9951,8 @@ entries:
         - 'w.cq-weekly-report Apr. 15, 1960, 633: 2, 3'
         - 'w.cq-weekly-report Apr. 22, 1960, 684: 4'
         - 'w.cq-weekly-report May 13, 1960, 845: 2'
-    tags: [primary:1960-04-12, name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, a:place:illinois, name:humphrey-hubert-h, name:johnson-lyndon-b]
+        - 'w.cq-weekly-report June 24, 1960, 12: 5, 6'
+    tags: [primary:1960-04-12, name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, a:place:illinois, name:humphrey-hubert-h, name:johnson-lyndon-b, name:symington-william-s]
     time_range:
       - 1960-04-13T00:00Z
       - 1960-04-13T08:00Z
@@ -15426,16 +15437,20 @@ entries:
     date: '1960-04-19'
     place: new-jersey
     thread: elections-1960-primaries
-    c: 'New Jersey primary. Republican: unpledged delegates, unopposed. Democratic: unpledged delegates, unopposed.'
-    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. See [[cal.1960-03-08.elections-1960]].'
+    c: 'New Jersey primary.{2} Republican: unpledged delegates, unopposed. Democratic: unpledged delegates, unopposed.{3} CQ: there is no presidential preference vote, no candidate having entered his name, and the delegates to both conventions are elected without contests between possible nominees.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], June 24, 1960, 13. See [[cal.1960-03-08.elections-1960]].'
     src:
-      c: f2405993
+      c: e7acae71
       rows:
-        - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3: all'
+        - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report June 24, 1960, 13: 2, 4'
     tags: [primary:1960-04-19, a:place:new-jersey]
     time_range:
       - 1960-04-20T01:00Z
@@ -17273,8 +17288,19 @@ entries:
     date: '1960-04-20'
     place: washington
     thread: elections-1960-los-angeles
-    c: The Democratic National Committee's Arrangements Committee names Bowles platform chairman and Perlman his vice chairman; Calvin Rawlings chairman and Camille Gravel co-chairman of credentials; Cannon parliamentarian; and Rayburn, who works for Johnson's nomination, honorary chairman.
-    n: '[[w.cq-weekly-report]], Apr. 22, 1960, 686. Names: Bowles, Perlman, Rawlings, Gravel, Cannon, Rayburn, Johnson.'
+    c: The Democratic National Committee's Arrangements Committee names Bowles platform chairman and Perlman his vice chairman;{2} Calvin Rawlings chairman and Camille Gravel co-chairman of credentials; Cannon parliamentarian;{4} and Rayburn, who works for Johnson's nomination, honorary chairman.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[[w.cq-weekly-report]], Apr. 22, 1960, 686. [[w.cq-weekly-report]], June 24, 1960, 14 (Bowles named platform chairman); [[w.cq-weekly-report]], June 24, 1960, 15 (credentials and the parliamentarian). Names: Bowles, Perlman, Rawlings, Gravel, Cannon, Rayburn, Johnson.'
+    src:
+      c: 20c2af84
+      rows:
+        - 'w.cq-weekly-report Apr. 22, 1960, 686: 2, 4, 5'
+        - 'w.cq-weekly-report June 24, 1960, 14: 2'
+        - 'w.cq-weekly-report June 24, 1960, 15: 4'
     tags: [name:bowles-chester, name:philip-b-perlman, name:calvin-w-rawlings, name:camille-f-gravel-jr, name:cannon-clarence, name:rayburn-sam, name:johnson-lyndon-b]
   - id: cal.1960-04-20.defense
     when: Apr. 20
@@ -17544,7 +17570,7 @@ entries:
     thread: elections-1960-religion
     also: [press-and-broadcasting]
     c: 'Kennedy to the American Society of Newspaper Editors, Washington, on the religious issue: "I am not the Catholic candidate for President."{1} Quoted in the Democratic memorandum of September: "Once that question is answered, there is no legitimate issue of my religion ... But I do object to being the only candidate required to answer those questions."{2} By CQ''s account he drops his announced topic, underdeveloped countries, for it; he says the press should not magnify or oversimplify his religion or neglect the issues, answers "no" to whether he would be subject to "ecclesiastical pressures or obligations", objects to studies of voters by religion, and finds "highly distasteful" a suggestion that he take the Vice Presidency to placate Catholics. The press, he says, "should beware of ignoring the vital issues of this campaign" while filling its pages with analyses that cannot be proved; little attention was paid to his religion when he entered the Senate, the House or the Navy; the President does not head a church, the three branches would check a "one-man constitutional upheaval", and the Catholic Church "is not a monolith" and has no claim over his conduct in office; rather than withdraw, he proceeds, and if bigotry is too great to permit a Catholic fair consideration, "then we ought to know it."{3} He doubts any "Catholic vote" and wants none for his religion; opposes federal aid to parochial schools and an ambassador to the Vatican; would sign or veto a bill on birth control aid only on the public interest; and calls religious tests for the voters "divisive, degrading and wholly unwarranted." He rejects settling for the Vice Presidency to placate a "so-called Catholic vote"; if bigotry is too great for a fair hearing of a Catholic pledged to separation of church and state, "then we ought to know it." The press, he says, did not create the religious issue but will largely decide whether it dominates: it rarely reported his Wisconsin speeches on other issues, one article naming Catholic 20 times and dairy farms not once, and the Milwaukee Journal mapped Catholics county by county; West Virginians paid little heed to his religion until the press told them it was decisive.{4} His words, by CQ: "There is only one legitimate question underlying all the rest: would you, as President of the United States, be responsive in any way to ecclesiastical pressures or obligations of any kind that might in any fashion influence or interfere with your conduct of that office in the national interest? I have answered that question many times. My answer was -- and is -- ''NO''."{5}'
-    n: '"Text of Democratic Memorandum on Religion as Election Issue," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 15 (the speech, its day and place; not the words in the line). The text: JFK Library, Pre-Presidential Papers. [[w.sorensen-kennedy]], 142–43; [[w.sorensen-counselor]], 162 (Sorensen "had a hand in the speech," Kennedy''s first full-length treatment of the issue, quoted in part: "I want no votes solely on account of my religion"; "There is only one legitimate question ... Would you, as President of the United States, be responsive in any way to ecclesiastical pressures or obligations"; not the words of the entry); [[w.cq-weekly-report]], Apr. 22, 1960, 685. Check the wording. [[w.cq-weekly-report]], Apr. 29, 1960, 711-713. [[w.cq-weekly-report]], May 13, 1960, 845. To check: [[w.casey-making-of-a-catholic]]; [[w.carty-catholic-in-the-white]]. Names: Kennedy.'
+    n: '"Text of Democratic Memorandum on Religion as Election Issue," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 15 (the speech, its day and place; not the words in the line). The text: JFK Library, Pre-Presidential Papers. [[w.sorensen-kennedy]], 142–43; [[w.sorensen-counselor]], 162 (Sorensen "had a hand in the speech," Kennedy''s first full-length treatment of the issue, quoted in part: "I want no votes solely on account of my religion"; "There is only one legitimate question ... Would you, as President of the United States, be responsive in any way to ecclesiastical pressures or obligations"; not the words of the entry); [[w.cq-weekly-report]], Apr. 22, 1960, 685. Check the wording. [[w.cq-weekly-report]], Apr. 29, 1960, 711-713. [[w.cq-weekly-report]], May 13, 1960, 845; [[w.cq-weekly-report]], June 24, 1960, 14 (the speech; the press blamed for magnifying and oversimplifying the issue). To check: [[w.casey-making-of-a-catholic]]; [[w.carty-catholic-in-the-white]]. Names: Kennedy.'
     src:
       c: b577a1de
       rows:
@@ -17554,6 +17580,7 @@ entries:
         - 'w.cq-weekly-report Apr. 22, 1960, 685: 3'
         - 'w.cq-weekly-report Apr. 29, 1960, 711-713: 4'
         - 'w.cq-weekly-report May 13, 1960, 845: 5, date'
+        - 'w.cq-weekly-report June 24, 1960, 14: date'
     tags: [name:kennedy-john-f, a:place:washington]
   - id: cal.1960-04-21.foreign-aid
     when: Apr. 21
@@ -20947,13 +20974,14 @@ entries:
     thread: elections-1960
     also: [republican-party, elections-1960]
     c: 'Arizona Republicans'' State committee is to choose delegates.{1} Arizona''s Republican State convention votes to back Goldwater for President with its 14 votes; accepting, he urges scrapping a party platform for a one-page statement of principles like Arizona Republicans'' of 1958: freedom with minimal government, free enterprise, lower taxes, States'' rights in natural resources, against centralization.{2}'
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 29, 1960, 722. Check: that it took place as announced. Names: Goldwater.'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 29, 1960, 722. [[w.cq-weekly-report]], June 24, 1960, 33 (the endorsement). Check: that it took place as announced. Names: Goldwater.'
     src:
       c: 0dce97f3
       rows:
         - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: 1'
         - 'w.cq-weekly-report Apr. 29, 1960, 722: 2'
+        - 'w.cq-weekly-report June 24, 1960, 33: 1'
     tags: [state:az, name:goldwater-barry-m]
     aliases: [cal.1960-04-23.goldwater]
   - id: cal.1960-04-23.republican-party
@@ -22904,15 +22932,17 @@ entries:
     when: Apr. 26
     date: '1960-04-26'
     thread: elections-1960-primaries
-    c: 'Primaries in Massachusetts and Pennsylvania.{3} Republican: Nixon (write-in) in Massachusetts; Nixon in Pennsylvania. Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.{4} Near-complete returns: Pennsylvania, Nixon 943,794, near Eisenhower''s 951,932 of 1956, and Kennedy 170,969 (78 percent); Massachusetts, Kennedy 95,914 (93 percent), Nixon 54,438, about 6 percent voting, Kennedy slates beating individual challengers in four of 14 districts. Pennsylvania''s preference does not bind delegates. Write-ins: Pennsylvania, Stevenson 26,606, Humphrey 12,872, Symington 6,179, Johnson 2,649 and, among Republicans, Rockefeller 10,255; Massachusetts, Stevenson 4,505, Republicans writing in Rockefeller 4,235 and Kennedy 3,413.{2}'
+    c: 'Primaries in Massachusetts and Pennsylvania.{3} Republican: Nixon (write-in) in Massachusetts; Nixon in Pennsylvania.{5} Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.{6} Near-complete returns: Pennsylvania, Nixon 943,794, near Eisenhower''s 951,932 of 1956, and Kennedy 170,969 (78 percent); Massachusetts, Kennedy 95,914 (93 percent), Nixon 54,438, about 6 percent voting, Kennedy slates beating individual challengers in four of 14 districts. Pennsylvania''s preference does not bind delegates. Write-ins: Pennsylvania, Stevenson 26,606, Humphrey 12,872, Symington 6,179, Johnson 2,649 and, among Republicans, Rockefeller 10,255; Massachusetts, Stevenson 4,505, Republicans writing in Rockefeller 4,235 and Kennedy 3,413.{2} CQ: in neither State do the delegate elections contest the choice between possible nominees; the Massachusetts preference poll binds no delegate.{7} By CQ''s official returns: Massachusetts, Kennedy 91,607 of 99,163 Democratic write-ins (92.4 percent), Stevenson 4,684, Humphrey 794, Nixon 646, Symington 443, Johnson 268, scattered 721, 63,566 voters naming none; Nixon 53,164 of 61,845 Republican (86.0 percent), Rockefeller 4,068, Kennedy 2,989, Lodge 373, Stevenson 266, Goldwater 221, Eisenhower 172, scattered 592, 27,670 naming none. Pennsylvania, Kennedy 183,073 of 256,813 (71.3 percent), Stevenson 29,660, Nixon 15,136, Humphrey 13,860, Symington 6,791, Johnson 2,918, Rockefeller 1,078, scattered 4,297; Nixon 968,538 of 986,831 (98.1 percent), Rockefeller 12,491, Kennedy 3,886, Stevenson 428, Goldwater 286, scattered 1,202.{8}'
     cut_from:
       '3': '1'
       '4': '1'
-    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 29, 1960, 717. [[w.cq-weekly-report]], May 13, 1960, 845. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
+      '5': '4'
+      '6': '4'
+    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 29, 1960, 717. [[w.cq-weekly-report]], May 13, 1960, 845; [[w.cq-weekly-report]], June 24, 1960, 12-13. Check: CQ Weekly Report, June 24, 1960, 14, says Kennedy took 93 percent of the Massachusetts write-ins (its table, 12, gives 92.4). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Lodge, Goldwater, Eisenhower.'
     src:
-      c: 702773cd
+      c: 31135d14
       rows:
-        - 'https://archive.org/details/electionstatisti19591960mass/page/n110: 3, 4'
+        - 'https://archive.org/details/electionstatisti19591960mass/page/n110: 3, 5, 6'
         - 'w.obrien-no-final-victories 78: ?'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
@@ -22920,7 +22950,8 @@ entries:
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
         - 'w.cq-weekly-report Apr. 29, 1960, 717: 2'
         - 'w.cq-weekly-report May 13, 1960, 845: 3'
-    tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, a:place:massachusetts, a:place:pennsylvania]
+        - 'w.cq-weekly-report June 24, 1960, 12-13: 5, 6, 7, 8'
+    tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, a:place:massachusetts, a:place:pennsylvania, name:lodge-henry-cabot, name:goldwater-barry-m, name:eisenhower-dwight-d]
     time_range:
       - 1960-04-27T00:00Z
       - 1960-04-27T07:00Z
@@ -26277,12 +26308,13 @@ entries:
     thread: democratic-party
     also: [elections-1960]
     c: The Democratic National Committee holds the first of its regional advance platform meetings, on foreign policy, to make the platform address "the real needs of the American people"; more than 50 witnesses, by press reports. Others are set for Minneapolis, May 6, on farm policy; Detroit, May 12, economic growth; Denver, May 27, conservation; St. Louis, May 31, cities.{1} CQ in June gives the Philadelphia meeting's subject as foreign policy and defense.{2}
-    n: '[[w.cq-weekly-report]], May 6, 1960, 790; [[w.cq-weekly-report]], June 10, 1960, 998. Any subject may be raised at each. Check: that the later meetings were held.'
+    n: '[[w.cq-weekly-report]], May 6, 1960, 790; [[w.cq-weekly-report]], June 10, 1960, 998; [[w.cq-weekly-report]], June 24, 1960, 15 (the subject). Any subject may be raised at each. Check: that the later meetings were held.'
     src:
       c: 4a881bbe
       rows:
         - 'w.cq-weekly-report May 6, 1960, 790: 1'
         - 'w.cq-weekly-report June 10, 1960, 998: 2'
+        - 'w.cq-weekly-report June 24, 1960, 15: 2'
   - id: cal.1960-04-28.elections-1960-religion
     when: Apr. 28
     date: '1960-04-28'
@@ -26951,8 +26983,17 @@ entries:
     date: '1960-04-29'
     thread: elections-1960-nixon
     also: [republican-party]
-    c: 'Nixon, unopposed, has no campaign manager or national headquarters and uses the Republican chairmen in the States: Finch is chief of staff, Klein press secretary, Rose Mary Woods executive secretary; Leonard Hall directs the political groundwork, Folger raises funds and James Shepley, on leave from Time, directs policy and speeches. Stanley McCaffery is to join May 1 for political liaison.'
-    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 724-725. Names: Nixon, Finch, Klein, Woods, Hall, Folger, Shepley. Check: the day; that McCaffery joined as announced.'
+    c: 'Nixon, unopposed, has no campaign manager or national headquarters and uses the Republican chairmen in the States: Finch is chief of staff, Klein press secretary, Rose Mary Woods executive secretary;{2} Leonard Hall directs the political groundwork, Folger raises funds and James Shepley, on leave from Time, directs policy and speeches.{3} Stanley McCaffery is to join May 1 for political liaison.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 724-725. [[w.cq-weekly-report]], June 24, 1960, 33 (Hall and Klein). Names: Nixon, Finch, Klein, Woods, Hall, Folger, Shepley. Check: the day; that McCaffery joined as announced.'
+    src:
+      c: 35c5ab78
+      rows:
+        - 'w.cq-weekly-report Apr. 29, 1960, 724-725: 2, 3, 4'
+        - 'w.cq-weekly-report June 24, 1960, 33: 3'
     gloss: 'Also on the staff: Charles McWhorter (legislative liaison), William Stover (political liaison), Colgate Prentice (speaking engagements), Russell Turner (appointments); under Shepley, Charles Lichenstein and George Grassmuck. Friends and advisers he often turns to: Rogers, Mitchell, Flemming, Alcorn, Morton, Hugh Scott, Bob Wilson, B. Carroll Reece, Arthur Burns, Mark Hatfield, W. Allen Wallis, William Y. Elliott, Harold Boeschenstein, Clifford Hope, Ray Arbuthnot, Warren Brock, T. Keith Glennan, Clark Millikan, Philip Watts, the Rev. John Cronin, Lon Fuller, Raymond Saulnier, Jack Drown and Joseph Kaplan ([[w.cq-weekly-report]], Apr. 29, 1960, 724–725).'
     tags: [name:nixon-richard-m, name:finch-robert-h, name:klein-herbert-g, name:woods-rose-mary, name:hall-leonard-w, name:c-clifford-folger, name:james-shepley, ok:fields-place]
   - id: cal.1960-04-29.elections-1960-nixon-2
@@ -26994,8 +27035,16 @@ entries:
     date: '1960-04-29'
     thread: elections-1960-nomination
     also: [elections-1960-primaries]
-    c: 'Kennedy has no formal manager: Robert Kennedy is chief of staff, Sorensen his policy adviser and speech writer, Salinger press secretary, O''Brien an organizer of delegates; Louis Harris polls for him in Wisconsin, West Virginia and Ohio. Kennedy for President organizations operate in 13 States.'
-    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 728-729. Names: Kennedy, Sorensen, Salinger, O''Brien, Harris. Check: the day. Check: CQ says 13 States and lists 12.'
+    c: 'Kennedy has no formal manager: Robert Kennedy is chief of staff, Sorensen his policy adviser and speech writer, Salinger press secretary, O''Brien an organizer of delegates;{2} Louis Harris polls for him in Wisconsin, West Virginia and Ohio. Kennedy for President organizations operate in 13 States.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 728-729. [[w.cq-weekly-report]], June 24, 1960, 21 (Robert Kennedy chief of staff). Names: Kennedy, Sorensen, Salinger, O''Brien, Harris. Check: the day. Check: CQ says 13 States and lists 12.'
+    src:
+      c: 35593f62
+      rows:
+        - 'w.cq-weekly-report Apr. 29, 1960, 728-729: 2, 3'
+        - 'w.cq-weekly-report June 24, 1960, 21: 2'
     gloss: 'Headquarters in the Esso Building, Washington. Also: Stephen Smith, Charles Roche, P. Kenneth O''Donnell, Edward Kennedy, Robert Wallace, Hyman Raskin, John Bailey, Abraham Ribicoff, Joseph P. Kennedy (behind the scenes), Rose Kennedy and the Senator''s sisters; Timothy Reardon, Richard Goodwin, Fred Holborn, Myer Feldman and Evelyn Lincoln on the Senate staff. The Cambridge Group, coordinated by Archibald Cox with Abram Chayes, includes Galbraith, Rostow, Millikan, Samuelson, Robert Wood, Freund, Howe and Earl Latham; Chester Bowles, his chief foreign affairs adviser, is outside it. State chairmen: John Abbott (California), Byron White (Colorado), Al Deluse and Marshall Kizer (Indiana), Newell George and Tom Corcoran (Kansas), William MacMillian (Maryland), Hans Jensen (Nebraska), Bernard Boutin (New Hampshire), DeVier Pierson (Oklahoma), Edith Green (Oregon), Henry Owen (Washington), Ward Wylie (West Virginia), Ivan Nestingen (CQ prints "Nestigen") (Wisconsin). Agencies: John Dowd in Boston; Dayton, Johnson & Hacker in Milwaukee ([[w.cq-weekly-report]], Apr. 29, 1960, 728–729).'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:sorensen-theodore-c, name:salinger-pierre, name:obrien-lawrence-f, name:harris-louis, ok:fields-place]
   - id: cal.1960-04-29.elections-1960-nomination-3
@@ -27010,8 +27059,16 @@ entries:
     when: By Apr. 29
     date: '1960-04-29'
     thread: elections-1960-nomination
-    c: Symington's campaign has Representative Charles Brown of Missouri as national chairman, Fike running the Washington headquarters and Clark Clifford heading an informal strategy board; Truman, not yet endorsing, is believed among his closest advisers. State organizations operate in 13 States outside Missouri.
-    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 729-730. Names: Symington, Fike, Clifford, Truman, Brown. Check: the day.'
+    c: Symington's campaign has Representative Charles Brown of Missouri as national chairman, Fike running the Washington headquarters and Clark Clifford heading an informal strategy board;{2} Truman, not yet endorsing, is believed among his closest advisers. State organizations operate in 13 States outside Missouri.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Apr. 29, 1960, 729-730. [[w.cq-weekly-report]], June 24, 1960, 19 (Brown and Clifford). Names: Symington, Fike, Clifford, Truman, Brown. Check: the day.'
+    src:
+      c: 16d1350e
+      rows:
+        - 'w.cq-weekly-report Apr. 29, 1960, 729-730: 2, 3'
+        - 'w.cq-weekly-report June 24, 1960, 19: 2'
     gloss: 'Co-chairmen Mrs. Alben Barkley and Representative Leonor Sullivan; board: McKinney, Boyle, Salomon, Meredith, Donohue, James Allen and Fritchey; staff: Stuart Symington Jr., Harold Stuart (finance), Eugene Zuckert, William Perkins (treasurer), H. Rowan Gaither III, Edward Welsh, Edward Jaenke, Milton Gwirtzman, John Zentay, Leo Farrell (press), Fred McGhee (radio-television), James Symington (recently back from two years as special assistant to Ambassador Whitney in London, now in the Senate office and to travel with his father), Virginia Laird, Catherine Roberts, Charles Curry, Gael Sullivan, William Bray, Grace Bell, Edward Sylvester; Jerry Litton heads the youth group; Governor Blair and Wilbur Daniels active. State chairmen: Helen Fischer (Alaska), Al Stovall (Arizona), James Allen (California), Gordon Ibbotson and Ben Bezoff (Colorado), Max Hanson (Idaho), Sterling Barber (Iowa), Paul Aylward (Kansas), John Hanley (Nebraska), Ray Germain (Nevada), B. E. Harkey (Oklahoma), Quentin Alston (Utah), Jack Gorrie (Washington), Eph Johnson (Wyoming) ([[w.cq-weekly-report]], Apr. 29, 1960, 729–730).'
     tags: [name:symington-william-s, name:stanley-r-fike, name:clifford-clark, name:truman-harry-s, ok:fields-place, name:charles-h-brown]
   - id: cal.1960-04-29.congress-2
