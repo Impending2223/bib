@@ -4617,3 +4617,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Airgram A-400 from Athens, Jan. 26, 1967 (POL 14 GREECE): George Papandreou's political comments (`cal.1967-01-25.greece`).
 - The Conference of National Armaments Directors of Feb. 13, 1967: whether it met then, and what it did (NATO's records) (`cal.1967-01-25.europe-and-the-alliance-3`).
 
+
+## FRUS documents of Jan. 27-31, 1967 (frus-1967-01-6, Dec. 24, 2026)
+
+### Records to read
+- FRUS 1964-68, V, doc. 90: the answers to Taylor's questions on a settlement (V, doc. 30 n.9; `cal.1967-02-06.vietnam-diplomacy`, `cal.1967-02-07.vietnam-diplomacy`).
+
+### Days, places and names to find
+- The day of Rostow's covering memorandum to Franco's letter (XII, doc. 204 n.1; NSF Country File, Spain, vol. I; `cal.1967-01-30.spain`).
+- The day of Johnson's note on the Bonn telegram (XV, doc. 198 n.2; NSF Country File, Germany, vol. 12; `cal.1967-01-31.west-germany-2`).
+- The day of the Center Union's attack on the secret session (XVI, doc. 251 n.2; `cal.1967-01-26.greece`).
+- The State officer who told Harman and Evron of the F-104 plans (XVIII, doc. 385; `cal.1967-01-26.jordan`).
+- The day in February 1967 of the arbitration agreement and the Congo's contract (XXIII, doc. 489 n.3; `cal.1967-02.congo`).
+- The day of Johnson's revision of Eugene Rostow's recommendations (XXV, doc. 418 nn.4-5; `cal.1967-01-27.india-and-china-food-2`).
