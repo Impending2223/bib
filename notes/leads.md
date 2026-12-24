@@ -4914,3 +4914,11 @@ Undated in the book, for another source:
 ### Dates and names to settle
 
 - The Abidjan, Brazzaville and Yaoundé conferences before Tananarive are named without dates (DDF 1962, I, 94 n.1).
+
+## Akten zur Auswärtigen Politik 1962, the r23 set, nos. 61, 67, 68, 71, 74, 75 (aapd-1962-r23, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r23-sonnet.md)
+
+### Dates and names to settle
+
+- cal.1961-11-28.testing (patch frus-1961-11-7, not yet merged): AAPD 1962, no. 61, 295 n.32, has the talks running from Nov. 28 to Dec. 21 without progress; add the cite there once merged.
+- cal.1961-12-05.congo: AAPD 1962, no. 61, 294 n.29, dates the U.N. military action against Katanga from Dec. 14 (Check written).
+- Keith Kyle's polity: the volume's index calls him an American journalist; the text calls him a former correspondent of the *Economist* (sources/people.yaml, left without polity).

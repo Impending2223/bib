@@ -36,8 +36,7 @@ told, or that a standing entry tells and now cites, are not rows here.
 | 300 n.66, 386 n.13, 387 n.15, 390 n.33 | 1950 to 1957 | NATO strategy directives, the Coal and Steel treaty, Bidault on direct elections, Schuman's letter | outside the span |
 | 302 n.68, 303 n.73, 304 n.78, 305 n.79-80, 306 n.82, n.84, 312 n.107 | 1919 to 1959 | Bischoff's soundings, Lapin and Kreisky in 1959, the Germany Treaty, the 1959 draft treaty and Herter plan, the 1958 repatriation, Versailles, Rapallo | outside the span |
 | 314 n.114, 317 n.129, 320 n.136, 395 n.1, 398 n.10 | 1946 to 1959 | the WEU protocol, the Paris agreement on South Tyrol, Lloyd in Washington, the 1959 culture agreement, a court decision | outside the span |
-| 308 n.94 | Feb. 7, 1962 | Couve's words (content at doc. 221, not this run's pages) | page not read, waits for a Sonnet reader |
-| 299 n.59, 316 n.125 | 1961-62 | the draft paper on a NATO missile force and America's repeated calls for conventional forces (content at docs. 29 and 51, not this run's pages) | page not read, waits for a Sonnet reader |
+Worked out at the merge (Dec. 24, 2026): 308 n.94 is cited at cal.1962-02-07.european-community; 299 n.59 at cal.1962-01.europe-and-the-alliance-2; 316 n.125 is told in cal.1961.europe-and-the-alliance-2.
 
 ## Leads
 
