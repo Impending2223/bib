@@ -1659,7 +1659,7 @@ entries:
     thread: democratic-party
     also: [congress]
     c: 'CQ''s study of the 1960 session: majorities of Southern and Northern Democrats opposed each other on 119 of 300 roll calls, 40 percent (Senate 85 of 207, House 34 of 93), against 27 percent in 1959, 29 in 1958 and 31 in 1957. South: 13 States, 24 Senators and 111 Representatives; North: 41 and 169. The Southern majority won 39 times, 32 in the Senate, all but three with a Republican majority. CQ: Kennedy may face serious trouble holding Democrats behind his program.'
-    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1929; [[w.cq-weekly-report]], Dec. 2, 1960, iv (the forecast for Kennedy). The 54 split roll calls CQ lists, with each side''s breakdown and the President''s position, are its table at 1930, 1932–33; the other 65 stand in its conservative-coalition study. Names: Kennedy. Check: the day; CQ''s study is undated.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1929; [[w.cq-weekly-report]], Dec. 2, 1960, iv (the forecast for Kennedy). The 54 split roll calls CQ lists, with each side''s breakdown and the President''s position, are its table at 1930, 1932–33; the other 65 stand in its conservative-coalition study. Check: CQ''s correction ([[w.cq-weekly-report]], Dec. 30, 1960, 2021) has the Southern majority on the winning side 41 times, 33 in the Senate and eight in the House, not 39, 32 and seven. Names: Kennedy. Check: the day; CQ''s study is undated.'
     tags: [name:kennedy-john-f, scores:1960-12-02]
   - id: cal.1960-12-02.democratic-party-2
     when: By Dec. 2
@@ -1668,7 +1668,7 @@ entries:
     also: [congress]
     part_of: cal.1960-12-02.democratic-party
     c: 'The study''s splits by issue. Civil rights the most prominent, 27 Senate and 6 House votes. Foreign aid 15: Southern majorities against the Mutual Security bills and for cuts, and in the House against the International Development Association. Depressed areas 2 Senate and 10 House, the South against the vetoed $251 million bill. Taxes 9: the South for a House closed rule, against Northern amendments on oil depletion and withholding, and against the adopted repeal of the dividend credit and curb on business entertainment deductions; for the bill after conference dropped them. CQ: the many Senate civil rights and House area redevelopment votes raised the year''s share.'
-    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1929–30. Check: the day.'
+    n: '[[w.cq-weekly-report]], Dec. 2, 1960, 1929–30. Check: the day. Check: CQ''s correction ([[w.cq-weekly-report]], Dec. 30, 1960, 2021) has foreign aid in 18 of the 119 splits, not 15.'
   - id: cal.1960-12-02.democratic-party-3
     when: By Dec. 2
     date: '1960-12-02'
@@ -1756,11 +1756,16 @@ entries:
     when: Dec. 2
     date: '1960-12-02'
     thread: congress
-    also: [democratic-party]
+    also: [democratic-party, rules]
     follows:
       - cal.1960-11-18.congress
-    c: Senator Harry F. Byrd, in an open letter, dares Clark to try to bar him from Democratic caucuses and remove him as Finance chairman for not supporting Kennedy and opposing parts of the platform; Clark's reported purge is, he says, plainly aimed at him, the only chairman of a major committee who endorsed neither.
-    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1952. CQ''s digest: the exchange presaged trouble for the opening of Congress on Jan. 3 ([[w.cq-weekly-report]], Dec. 9, 1960, iv). Names: Byrd, Clark, Kennedy.'
+    c: Senator Harry F. Byrd, in an open letter, dares Clark to try to bar him from Democratic caucuses and remove him as Finance chairman for not supporting Kennedy and opposing parts of the platform; Clark's reported purge is, he says, plainly aimed at him, the only chairman of a major committee who endorsed neither.{1} A columnist had quoted Clark as saying the Democratic caucus should replace him as Finance chairman.{2}
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1952. CQ''s digest: the exchange presaged trouble for the opening of Congress on Jan. 3 ([[w.cq-weekly-report]], Dec. 9, 1960, iv). [[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Byrd, Clark, Kennedy.'
+    src:
+      c: b36e89ba
+      rows:
+        - 'w.cq-weekly-report Dec. 9, 1960, 1952: 1'
+        - 'w.cq-weekly-report Dec. 30, 1960, 1995: 2'
     tags: [name:byrd-harry-f, name:clark-joseph-s, name:kennedy-john-f, state:va]
   - id: cal.1960-12-02.transition-and-staff
     when: Dec. 2
@@ -2661,7 +2666,7 @@ entries:
     thread: africa
     also: [congress]
     c: Senators Frank Church and Frank E. Moss begin a study tour of Africa; Senator Gale W. McGee and Edward Kennedy join them Dec. 5.
-    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1953. Names: Church, Moss, McGee, Edward Kennedy. Check: CQ calls him Theodore Kennedy, the President-designate''s brother.'
+    n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1953. Check: CQ''s correction ([[w.cq-weekly-report]], Dec. 30, 1960, 2021) makes its Theodore Kennedy Edward M. Kennedy. Names: Church, Moss, McGee, Edward Kennedy. Check: CQ calls him Theodore Kennedy, the President-designate''s brother.'
     tags: [name:church-frank, name:moss-frank-e, name:mcgee-gale-w, name:kennedy-edward-m]
   - id: cal.1960-12-04.space
     when: Dec. 4
@@ -3317,6 +3322,27 @@ entries:
     n: '[[w.cq-weekly-report]], Dec. 9, 1960, 1955. [[w.cq-weekly-report]], Oct. 21, 1960, ii (the hearings scheduled). [[w.cq-weekly-report]], Oct. 28, 1960, ii (scheduled). [[w.cq-weekly-report]], Nov. 4, 1960, ii (scheduled). [[w.cq-weekly-report]], Nov. 25, 1960, ii (scheduled). [[w.cq-weekly-report]], Dec. 2, 1960, ii (scheduled). Names: Gibson, Kearns, Carbo.'
     tags: [name:truman-k-gibson-jr, name:jack-kearns, name:frankie-carbo]
     aliases: [cal.1960-12-05.congress]
+  - id: cal.1960-12-05.elections-1960
+    when: Dec. 5
+    date: '1960-12-05'
+    thread: elections-1960
+    c: Robert Hoffman, executive director of the Ohio Volunteers for Nixon-Lodge, tells CQ they had groups in 82 of 88 counties, 75 hard working, 140 city and village committees, over 150,000 members and headquarters in 40 counties, meant to complement the party; Clyde Williams was State chairman and Mrs. Howard Hyde co-chairman, chosen among civic leaders without party ties. Bliss credits the "dedicated efforts" of organization and volunteer workers.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2005-2007. Names: Hoffman, Williams, Hyde, Bliss. Check: the day of Bliss''s remark.'
+    tags: [name:r-h-hoffman, name:c-e-williams, name:mrs-howard-hyde, name:bliss-ray-c, state:oh]
+  - id: cal.1960-12-05.elections-1960-religion
+    when: Dec. 5
+    date: '1960-12-05'
+    thread: elections-1960-religion
+    c: 'DiSalle tells CQ the religious factor was enough to swing Ohio to Nixon: many ministers preached against Kennedy and churches prayed to save the country from Vatican control; anti-Catholic literature, about all along, came in a flood from mid-October; the Puerto Rican bishops'' warning, a sin to vote for the Popular Democrats, hurt. He regrets Democrats did not meet the issue directly, perhaps through liberal Protestant ministers; Kennedy running behind local Democrats in 83 counties, he says, proves it. He and Coleman hold the "undecided" vote was never undecided but anti-Catholic.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2009. Names: DiSalle, Coleman, Kennedy, Nixon.'
+    tags: [name:disalle-michael-v, name:william-l-coleman, name:kennedy-john-f, name:nixon-richard-m, state:oh]
+  - id: cal.1960-12-05.state-and-city-finance
+    when: Dec. 5
+    date: '1960-12-05'
+    thread: state-and-city-finance
+    c: DiSalle tells CQ he is sure Ohioans will come to see the need for more State revenue for its "fantastically growing needs" in welfare and education.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2010. Names: DiSalle.'
+    tags: [name:disalle-michael-v, state:oh]
   - id: cal.1960-12-06.transition-and-staff
     when: Dec. 6
     date: '1960-12-06'
@@ -4485,6 +4511,22 @@ entries:
     c: Senator John Marshall Butler (R, Maryland) says he will definitely run for a third term in 1962.
     n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1974. Names: Butler. Check: the place.'
     tags: [name:butler-john-m, state:md]
+  - id: cal.1960-12-06.democratic-party
+    when: Dec. 6
+    date: '1960-12-06'
+    thread: democratic-party
+    also: [elections-1960]
+    c: Coleman tells CQ the Democratic headquarters budget for 1960 was about $100,000, against $600,000 for Bliss's; its staff of nine grew to 13 in the campaign, the Republicans' of 12 to 45. Local candidates pay their own way and labor gives much free work.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2007. Names: Coleman, Bliss.'
+    tags: [name:william-l-coleman, name:bliss-ray-c, state:oh]
+  - id: cal.1960-12-06.labor
+    when: Dec. 6
+    date: '1960-12-06'
+    thread: labor
+    also: [elections-1960-count]
+    c: 'Elmer Cope, head of Ohio COPE, tells CQ labor and the Democrats did their best: "we were unable to rally enough votes to offset the Republican majority"; in many areas the Democratic-labor vote held but the Republican vote grew enough since 1958 to overturn the result, Kennedy running only 57,264 short of the 1958 vote against right to work.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2010. Names: Cope, Kennedy.'
+    tags: [name:elmer-cope, name:kennedy-john-f, state:oh]
   - id: cal.1960-12-07.cuba
     when: Dec. 7
     date: '1960-12-07'
@@ -5300,6 +5342,13 @@ entries:
     c: 'Senate antitrust subcommittee, on monopoly and the underworld in boxing. Jack Kearns, a manager, says the International Boxing Club paid him money, the amount uncertain; asked about testimony of $142,000 to insure a "free flow of fighters". Carmen Basilio, former welterweight champion: federal control would "clean boxing up a lot."'
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Kearns, Basilio. Check: the place.'
     tags: [name:jack-kearns, name:carmen-basilio]
+  - id: cal.1960-12-07.elections-1960-religion
+    when: Dec. 7
+    date: '1960-12-07'
+    thread: elections-1960-religion
+    c: Ray Miller, Cleveland's first Roman Catholic mayor, tells CQ he long believed Kennedy "had the personality and charm and leadership to win elections over whatever prejudices might be left in America."
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2008. Names: Miller, Kennedy.'
+    tags: [name:ray-t-miller, name:kennedy-john-f, state:oh, city:cleveland, ok:fields-place, ok:name-untagged]
   - id: cal.1960-12-08.laos
     when: Dec. 8–9
     date: '1960-12-08'
@@ -7551,6 +7600,22 @@ entries:
     c: The Interior Department agrees to give Murray the information he asked on Project 2012 by Jan. 31, 1961.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1990. Names: Murray.'
     tags: [name:james-e-murray]
+  - id: cal.1960-12-09.republican-party
+    when: Dec. 9
+    date: '1960-12-09'
+    thread: republican-party
+    also: [elections-1960]
+    c: 'The Ohio Republican Finance Committee tells CQ about $2 million was given for 1960: 40 percent to the 88 county committees, 30 to the State committees and Finance Committee, 25 to the National and Congressional Campaign committees, 5 to Congressional candidates in Ohio.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2004.'
+    tags: [state:oh]
+  - id: cal.1960-12-09.transportation-3
+    when: Dec. 9
+    date: '1960-12-09'
+    thread: transportation
+    also: [trade]
+    c: 'The White House releases United Research''s report to Eisenhower, "Competition Among U.S. International Air Carriers": no more than one American airline should fly an overseas route unless its traffic warrants competition.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2016. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-12-10.transition-and-staff-cabinet
     when: Dec. 10
     date: '1960-12-10'
@@ -9130,6 +9195,16 @@ entries:
     c: 'Ike Williams, former lightweight champion: Palermo, his manager, relayed offers of over $180,000 to "throw" fights; managing himself, he was boycotted. Bernie Glickman, manager of former welterweight champion Virgil Akins and others, says his rise followed an association with Carbo, who he believed had influence with Norris.'
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Williams, Palermo, Glickman, Akins, Carbo, Norris. Check: the place.'
     tags: [name:ike-williams, name:frank-palermo, name:bernie-glickman, name:virgil-akins, name:frankie-carbo, name:james-c-norris]
+  - id: cal.1960-12-12.rules
+    when: Dec. 12
+    date: '1960-12-12'
+    thread: rules
+    also: [congress]
+    follows:
+      - cal.1960-12-02.congress
+    c: Mansfield is first, after Byrd's letter, to say that a party-splitting fight over Senate rules would jeopardize the Kennedy program and should wait for a more "propitious" time; Anderson, who led the 1959 fight to amend Rule 22, promptly concurs, and so does Humphrey, who sees "no reason to rush this thing."
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Byrd, Mansfield, Anderson, Humphrey. Check: the days of Anderson''s and Humphrey''s statements.'
+    tags: [name:mansfield-mike, name:anderson-clinton-p, name:humphrey-hubert-h, name:byrd-harry-f]
   - id: cal.1960-12-13.transition-and-staff-cabinet
     when: Dec. 13
     date: '1960-12-13'
@@ -10132,6 +10207,14 @@ entries:
     c: Palermo pleads the Fifth, citing his coming trial in federal court at Los Angeles for conspiracy to extort from fighter Don Jordan's winnings; Kefauver will seek a contempt citation. Liston says he did not know undercover managers took a share of his earnings.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. Names: Palermo, Jordan, Kefauver, Liston. Check: the place.'
     tags: [name:frank-palermo, name:don-jordan, name:kefauver-estes, name:sonny-liston]
+  - id: cal.1960-12-13.rules
+    when: Dec. 13
+    date: '1960-12-13'
+    thread: rules
+    also: [transition-and-staff]
+    c: Clark calls on Kennedy and gets no commitment of support for a change in the rules.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Clark, Kennedy.'
+    tags: [name:clark-joseph-s, name:kennedy-john-f]
   - id: cal.1960-12-14.africa
     when: Dec. 14
     date: '1960-12-14'
@@ -11151,6 +11234,20 @@ entries:
     c: 'Kefauver: testimony strongly indicates racketeers control licensed promoters, managers and boxers and hold a monopoly of most major contests, helped by uneven state licensing. In January he will propose a three-year federal boxing commission licensing all in interstate bouts, television matchmakers included, paid for by taxes on licences and promotions, federal crimes for unlicensed matches and bribe offers; the subcommittee will also weigh Wiley''s S. 3690 barring "racketeers" from licences.'
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1988. The order: after [[cal.1960-12-14.crime-and-hijacking]], [[w.cq-weekly-report]], Dec. 23, 1960, 1988 (the statement concludes the hearing). Names: Kefauver, Wiley. Check: the place.'
     tags: [name:kefauver-estes, name:wiley-alexander]
+  - id: cal.1960-12-14.steel
+    when: Dec. 14
+    date: '1960-12-14'
+    thread: steel
+    c: 'The steel industry, through the American Iron and Steel Institute, announces that it will stop its weekly reports of production as a percentage of capacity from the first week of January 1961: the index is "unrealistic as a measure of economic activity", with changing techniques, better steels and new products. Production figures unrelated to capacity to be released weekly.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1992.'
+  - id: cal.1960-12-14.transportation
+    when: Dec. 14-16
+    date: '1960-12-14'
+    place: washington
+    thread: transportation
+    c: House Commerce subcommittee hearings on the Federal Aviation Agency's rule making and enforcement. Dec. 15, Administrator E. R. Quesada asks whether aviation groups' "destructive criticisms" are human frailty or calculated opposition and accuses the Aircraft Owners and Pilots Association of misrepresentation; his deputy James Pyle calls the Agency's setup the only way to meet safety needs early. The pilots' Kay McMurry would end the Administrator's "unbridled authority" to make rules without hearings or review, Thomas Lyne of the National Pilots Association doubts strict enforcement improves safety, and J. B. Hartranft of AOPA attacks one man's "absolute power".
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2016. Names: Quesada, Pyle, McMurry, Lyne, Hartranft.'
+    tags: [name:quesada-elwood-r, name:pyle-james-t, name:kay-mcmurry, name:thomas-d-lyne, name:j-b-hartranft-jr]
   - id: cal.1960-12-15.transition-and-staff-cabinet
     when: Dec. 15
     date: '1960-12-15'
@@ -12141,7 +12238,7 @@ entries:
     date: '1960-12-15'
     thread: space
     c: An Atlas-Able rocket explodes in flight, failing to send a satellite around the moon. It ends the Atlas-Able program after three earlier failures with that rocket, one of them on the ground, and three with Thor-Able; loss $4,000,000.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1961.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1961. Check: CQ''s correction ([[w.cq-weekly-report]], Dec. 30, 1960, 2021) gives the Atlas-Able loss as $40,000,000, not $4,000,000.'
   - id: cal.1960-12-15.transition-and-staff-cabinet-2
     when: Dec. 15
     date: '1960-12-15'
@@ -12197,6 +12294,25 @@ entries:
     c: Oklahoma's election board certifies former Representative Victor Wickersham (D) in the 6th District by 76 votes after a recount; earlier returns gave Clyde Wheeler Jr. (R) a 188-vote plurality.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Wickersham, Wheeler.'
     tags: [name:wickersham-victor-e, name:wheeler-clyde-a-jr, state:ok]
+  - id: cal.1960-12-15.press-and-broadcasting-5
+    when: Dec. 15
+    date: '1960-12-15'
+    thread: press-and-broadcasting
+    also: [steel]
+    follows:
+      - cal.1960-12-14.steel
+    c: The New York *Journal of Commerce* reports that the steel capacity figure was dropped because stock market speculators put undue emphasis on it.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1992.'
+    tags: [ok:fields-place]
+  - id: cal.1960-12-15.labor
+    when: Dec. 15–16
+    date: '1960-12-15'
+    place: washington
+    thread: labor
+    also: [rules]
+    c: 'AFL-CIO lobbyists meet in closed session to plan strategy for the 87th Congress, of immediate concern a plan against the House conservative coalition; they reportedly agree it may be necessary to curb the Rules Committee. Meany, Dec. 15, keynote: the goals largely unchanged, a higher and wider minimum wage, depressed areas, medical care under social security, public housing, aid to education, labor law revision. Frank Thompson speaks on "breaking the legislative logjam".'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1992. Names: Meany, Thompson.'
+    tags: [name:meany-george, name:thompson-frank-jr]
   - id: cal.1960-12-16.cuba
     when: Dec. 16
     date: '1960-12-16'
@@ -13539,6 +13655,20 @@ entries:
     c: The House Special Committee on Campaign Expenditures, unable to "fairly decide", recommends neither Chambers nor Roush be seated and a full recount. Corrected county returns cut Chambers's lead to 5 and its investigators' absentee recount took 7 more, leaving Roush apparently 2 ahead. The leadership is expected to ask Chambers not to take the oath; a recount by a special or the House Administration committee is expected.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Chambers, Roush.'
     tags: [name:george-o-chambers, name:roush-john-e, state:in]
+  - id: cal.1960-12-16.medicare
+    when: Dec. 16
+    date: '1960-12-16'
+    thread: medicare
+    c: Kennedy says he has "reluctantly decided that it would not be feasible" to address the closing session of the aging conference Jan. 12.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2015. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-12-16.transportation
+    when: Dec. 16
+    date: '1960-12-16'
+    thread: transportation
+    c: A United DC-8 jet and a TWA Super-Constellation collide over Staten Island, killing about 134; the United plane crashes into a residential part of Brooklyn.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2016.'
+    tags: [state:ny, city:nyc]
   - id: cal.1960-12-17.transition-and-staff-cabinet
     when: Dec. 17
     date: '1960-12-17'
@@ -14296,6 +14426,20 @@ entries:
     c: Cuba and East Germany sign a five-year trade agreement.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986.'
     tags: [polity:cu, polity:ddr]
+  - id: cal.1960-12-17.health
+    when: Dec. 17
+    date: '1960-12-17'
+    thread: health
+    c: 'McNamara''s subcommittee on the aged issues a staff print on nursing homes, updating its Feb. 8 report: no beds for 127,024 who need care, 134,030 beds in use not acceptable, staff often untrained, most homes without rehabilitation, many State rules unenforced. McNamara asks Federal model standards and better State enforcement. The print tables each State''s beds: 307,262 beds, 1 per 1,000 people, against State quotas of 432,292.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2016-2017 (table). Names: McNamara.'
+    tags: [name:mcnamara-patrick-v]
+  - id: cal.1960-12-17.health-2
+    when: Dec. 17
+    date: '1960-12-17'
+    thread: health
+    c: 'The same subcommittee''s staff print on the aged in mental hospitals: one patient in three is 65 or over, the share of the aged in mental hospitals rising at "a disturbing rate" and their number in public ones estimated to be 34 percent higher in 1970 than in 1959, though much mental illness in age is reversible. McNamara asks investment in community mental health, research and training; the report asks better housing, work, care and security for the old.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2017. Names: McNamara.'
+    tags: [name:mcnamara-patrick-v]
   - id: cal.1960-12-18.china-leadership
     when: Dec. 18
     date: '1960-12-18'
@@ -15478,6 +15622,13 @@ entries:
     c: Kennedy keeps Elmer B. Staats, a career government employee, as Deputy Director of the Budget Bureau.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Staats.'
     tags: [name:kennedy-john-f, name:staats-elmer-b]
+  - id: cal.1960-12-19.economy
+    when: Dec. 19
+    date: '1960-12-19'
+    thread: economy
+    c: 'The Joint Economic Committee releases a staff study by Julius Allen of the Legislative Reference Service on Federal subsidies, which Douglas calls a first step: they rose "fairly steadily" from $1,918 million in fiscal 1951 to an estimated $7,460 million in 1960, not counting veterans, mutual security or relief. Farm aid is $3,568 million, $5,359 million with surplus stocks and conservation, nearly three-fourths of the total; business $1,352 million, the postal deficit on business mail $525 million and air navigation aids $283 million; labor $327 million.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2018 (table). Names: Allen, Douglas.'
+    tags: [name:julius-w-allen, name:douglas-paul-h]
   - id: cal.1960-12-20.vietnam
     when: Dec. 20
     date: '1960-12-20'
@@ -16216,8 +16367,13 @@ entries:
     also: [congress, rules]
     follows:
       - cal.1960-12-19.transition-and-staff
-    c: 'Kennedy at a press conference: medical care for the aged, school aid, housing, the minimum wage and depressed areas matter particularly in the 87th Congress; unemployment concerns him; House and Senate procedure should "permit a majority of the Members to work their will. I think we are all in agreement on that." Johnson will chair the National Aeronautics and Space Council and the Government Contract Committee.'
-    n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. The rules answer was to a question on changing the Senate''s limits on debate. The order: after [[cal.1960-12-19.transition-and-staff]], [[w.cq-weekly-report]], Dec. 23, 1960, iv (announced following the meeting of Dec. 19–20). Names: Kennedy, Johnson.'
+    c: 'Kennedy at a press conference: medical care for the aged, school aid, housing, the minimum wage and depressed areas matter particularly in the 87th Congress; unemployment concerns him; House and Senate procedure should "permit a majority of the Members to work their will. I think we are all in agreement on that." Johnson will chair the National Aeronautics and Space Council and the Government Contract Committee.{1} He says it is up to the House and Senate to make their own rules.{2}'
+    n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. The rules answer was to a question on changing the Senate''s limits on debate. [[w.cq-weekly-report]], Dec. 30, 1960, 1995. The order: after [[cal.1960-12-19.transition-and-staff]], [[w.cq-weekly-report]], Dec. 23, 1960, iv (announced following the meeting of Dec. 19–20). Names: Kennedy, Johnson.'
+    src:
+      c: eebabf45
+      rows:
+        - 'w.cq-weekly-report Dec. 23, 1960, 1986, iv: 1'
+        - 'w.cq-weekly-report Dec. 30, 1960, 1995: 2'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b]
   - id: cal.1960-12-20.cuba
     when: Dec. 20
@@ -16235,6 +16391,24 @@ entries:
     c: Governor Furcolo announces he will appoint Benjamin A. Smith, 43, former mayor of Gloucester, box manufacturer and Kennedy's Harvard roommate, to Kennedy's seat, accepting Kennedy's suggestion "In the interest of promoting unity in the Democratic party"; Smith will serve two years and not run in 1962, when a special election fills the term to 1965. Kennedy, through Salinger, is pleased, also with the cooperation with Furcolo.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1989. Names: Furcolo, Smith, Kennedy, Salinger. Check: the day; the digit of Furcolo''s date is smudged, and Salinger''s remark is of Dec. 20.'
     tags: [name:furcolo-foster, name:smith-benjamin-a-ii, name:kennedy-john-f, name:salinger-pierre, state:ma]
+  - id: cal.1960-12-20.defense
+    when: Dec. 20
+    date: '1960-12-20'
+    thread: defense
+    also: [veterans]
+    c: 'Stennis says the University of Michigan has formed a committee for the study of military retired pay that Senate Armed Services authorized Aug. 20, a report expected by late spring 1961: the large rise in pay projected, increases after retirement, whether members should contribute, and the tie to civil service.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2017. Names: Stennis.'
+    tags: [name:stennis-john-c]
+  - id: cal.1960-12-20.transition-and-staff-nsc-2
+    when: Dec. 20
+    date: '1960-12-20'
+    thread: transition-and-staff-nsc
+    also: [transition-and-staff]
+    follows:
+      - cal.1960-12-12.transition-and-staff-nsc
+    c: 'Jackson''s subcommittee releases its staff study of the National Security Council, the second in its series, and Jackson says "the new President should undertake a major overhaul": crowded agendas, stylized procedure, too many at meetings, too few papers that "result in action". It would make meetings smaller and at the President''s call, let the Planning Board chiefly criticize, question the civil defense director''s seat and abolish the Operations Coordinating Board.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2017-2018. See [[cal.1960-12-12.transition-and-staff-nsc]]. Names: Jackson.'
+    tags: [name:jackson-henry-m]
   - id: cal.1960-12-21.middle-east-dimona
     when: Dec. 21
     date: '1960-12-21'
@@ -17106,6 +17280,46 @@ entries:
     c: Kennedy names Roswell Gilpatric, a New York lawyer and Under Secretary of the Air Force 1951–53, Deputy Secretary of Defense.
     n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986. Names: Kennedy, Gilpatric.'
     tags: [name:kennedy-john-f, name:gilpatric-roswell-l, state:ny, ok:fields-place]
+  - id: cal.1960-12-21.press-and-broadcasting
+    when: Dec. 21
+    date: '1960-12-21'
+    thread: press-and-broadcasting
+    also: [steel]
+    follows:
+      - cal.1960-12-14.steel
+    c: 'A *Washington Post* article surmises that the move was prompted by the current low operating rate, 47 to 55 percent in recent months: Kennedy''s repeated campaign references to it hurt the steel makers, hindering a price rise, fostering demand for a price cut and weakening the case for more liberal depreciation allowances.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1992. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-12-21.medicare
+    when: Dec. 21
+    date: '1960-12-21'
+    thread: medicare
+    c: 'McNamara''s subcommittee on the aged releases figures on the coming aging conference: 30 percent of delegates from education and welfare, 12 percent doctors and dentists, 10.6 business, 4.3 labor, 15 percent over 65. In the one work group that may recommend on financing medical care, 25 doctors, 7 other health, 16 labor, 10 welfare, 17 insurance and 14 business representatives; 92 percent of the doctors assigned to that area chose it, 18 percent of the business members.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2014. Names: McNamara.'
+    tags: [name:mcnamara-patrick-v]
+  - id: cal.1960-12-21.transition-and-staff-6
+    when: Dec. 21
+    date: '1960-12-21'
+    thread: transition-and-staff
+    follows:
+      - cal.1960-11.transition-and-staff-6
+    c: Landis's 87-page report to Kennedy on the regulatory agencies, chiefly 1950–60 and seven of them (FTC, SEC, CAB, ICC, FPC, FCC, NLRB), finds inordinate delays, the CAB's closed dockets averaging 32 months in 1960, short budgets since 1952 and growing business behind them; heavy costs to firms, Government and public, raised by public relations work; and, since the war, poorer staff and heads, political appointments for merit ones, more Schedule C posts, and some chairmen, though now named by the President, too timid or unqualified to lead. He would give the chief officer of each agency a modest entertainment allowance and the employees adequate retirement allowances.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019. Names: Landis, Kennedy.'
+    tags: [name:landis-james-m, name:kennedy-john-f]
+  - id: cal.1960-12-21.transition-and-staff-4
+    when: Dec. 21
+    date: '1960-12-21'
+    thread: transition-and-staff
+    c: Landis finds off-the-record approaches to agency members, from the President's office, Congressmen and regulated firms, only partly revealed; procedure slowed by agencies being prosecutor and jury, with no time for rules or policy; "balkanized" work, transportation split among ICC, Maritime Board, CAB, Public Roads, military transport, Army Engineers and Commerce; a White House assistant tends to interfere in cases, as Sherman Adams did in Dixon-Yates and North American Airlines, and the President should no more sway a pending case than a court's; Congress may see that its policies are carried out but not intervene in adjudication, short of impropriety.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019-2020. Names: Landis, Adams.'
+    tags: [name:landis-james-m, name:adams-sherman]
+  - id: cal.1960-12-21.transition-and-staff-5
+    when: Dec. 21
+    date: '1960-12-21'
+    thread: transition-and-staff
+    c: 'Landis''s 16 recommendations: renew the Reorganization Act of 1949, lapsed 1959, for two to four years, plans to stand unless both houses disapprove; plans making agency chairmen serve at the President''s pleasure and run administration, and delegating cases to panels and examiners; White House offices for transportation, communications and energy policy and for oversight of the agencies, replacing some Special Assistants, the Advisory Committee on Government Organization and the Office of Emergency Management; an executive order on ethics and ex parte approaches; and an Administrative Conference of the United States.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019-2020. Names: Landis.'
+    tags: [name:landis-james-m]
   - id: cal.1960-12-22.railroads
     when: Dec. 22
     date: '1960-12-22'
@@ -19136,6 +19350,15 @@ entries:
     c: 'De Gaulle to Macmillan: 1961 will bring hard problems, much has changed and grown complicated, the West must strengthen its cohesion; as he told Sir Pierson Dixon, it would be very useful to talk directly and quietly. Would Macmillan come to Paris or near for a weekend late in January?'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 455–56. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Macmillan, Dixon. Check: the place.'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:dixon-pierson-john]
+  - id: cal.1960-12-26.transition-and-staff
+    when: Dec. 26
+    date: '1960-12-26'
+    thread: transition-and-staff
+    follows:
+      - cal.1960-12-21.transition-and-staff-6
+    c: 'Kennedy releases the Landis report: "a most important and impressive analysis of the regulatory agencies which deserves the attention of the Members of Congress as well as the agencies themselves."'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019. Names: Kennedy, Landis.'
+    tags: [name:kennedy-john-f, name:landis-james-m]
   - id: cal.1960-12-27.congress
     when: Dec. 27
     date: '1960-12-27'
@@ -19628,16 +19851,17 @@ entries:
     place: hawaii
     thread: elections-1960-count
     also: [electoral-college]
-    c: 'Hawaii''s recount, ordered by Judge Jamieson, ends: Kennedy over Nixon, 92,410 to 92,295, 50.0 percent, a 115-vote margin, where the first count gave Nixon 141. Jamieson declares the Kennedy electors appointed, Dec. 30.{1}'
-    n: 'Haw. *Result of Votes Cast, General Election*, Nov. 8, 1960, ["Result of Recount"](https://archive.org/download/HI-hist/1960_General.pdf#page=23), [totals](https://archive.org/download/HI-hist/1960_General.pdf#page=28). Votes: [Clerk of the House, *Statistics of the Presidential and Congressional Election of November 8, 1960*, 11](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 181–82 (the recount, Dec. 13–30, and its figures). To check: A. A. Smyser, "How Kennedy Won 1960 Recount in Hawaii," *Honolulu Star-Bulletin*, June 8, 1963; Ronald B. Jamieson Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.14). See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Jamieson.'
+    c: 'Hawaii''s recount, ordered by Judge Jamieson, ends: Kennedy over Nixon, 92,410 to 92,295, 50.0 percent, a 115-vote margin, where the first count gave Nixon 141. Jamieson declares the Kennedy electors appointed, Dec. 30.{1} With Hawaii''s three, CQ gives Kennedy 303 electoral votes, Nixon 219 and Byrd 15, and the popular vote as 34,221,531 to 34,108,374.{2}'
+    n: 'Haw. *Result of Votes Cast, General Election*, Nov. 8, 1960, ["Result of Recount"](https://archive.org/download/HI-hist/1960_General.pdf#page=23), [totals](https://archive.org/download/HI-hist/1960_General.pdf#page=28). Votes: [Clerk of the House, *Statistics of the Presidential and Congressional Election of November 8, 1960*, 11](https://clerk.house.gov/member_info/electionInfo/1960election.pdf) (Elections, 1960). [[w.kallina-kennedy-v-nixon]], 181–82 (the recount, Dec. 13–30, and its figures); [[w.cq-weekly-report]], Dec. 30, 1960, ii.. To check: A. A. Smyser, "How Kennedy Won 1960 Recount in Hawaii," *Honolulu Star-Bulletin*, June 8, 1963; Ronald B. Jamieson Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.14). See [[cal.1960-11-08.elections-1960]]. Names: Kennedy, Nixon, Jamieson.'
     src:
-      c: 0d748492
+      c: a76acd28
       rows:
         - 'https://archive.org/download/HI-hist/1960_General.pdf#page=23: 1'
         - 'https://clerk.house.gov/member_info/electionInfo/1960election.pdf: 1'
         - 'w.kallina-kennedy-v-nixon 181–82: 1'
         - 'via w.kallina-kennedy-v-nixon 182 n.14a: 1'
         - 'via w.kallina-kennedy-v-nixon 182 n.14b: 1'
+        - 'w.cq-weekly-report Dec. 30, 1960, ii.: 2'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:jamieson-ronald-b, a:place:hawaii]
   - id: cal.1960-12-28.elections-1960-2
     when: Dec. 28
@@ -20166,6 +20390,23 @@ entries:
     also: [france, trade]
     c: 'Paris. France and Yugoslavia sign a trade agreement giving Yugoslavia the GATT liberalizations, though it was not yet a member: imports without limit of goods freed to GATT members, quotas for the rest.'
     n: '[[w.ddf-1962]], II, no. 63, 162 and 162 n.3. Check: the text gives the accord as of Dec. 18, the note as signed Dec. 28.'
+  - id: cal.1960-12-28.rules
+    when: Dec. 28
+    date: '1960-12-28'
+    thread: rules
+    also: [congress]
+    c: 'Clark, in a speech to organizations working for new rules, gives a statement approved by Kennedy: rules changes must be decided by the Senate alone, but Kennedy wants a majority able to work its will and fears his program will not get the prompt and fair consideration it is entitled to unless the rules, Rule 22 among them, provide for majority rule.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Clark, Kennedy.'
+    tags: [name:clark-joseph-s, name:kennedy-john-f]
+  - id: cal.1960-12-28.transition-and-staff
+    when: Dec. 28
+    date: '1960-12-28'
+    thread: transition-and-staff
+    follows:
+      - cal.1960-12-26.transition-and-staff
+    c: 'Newspapers having called his oversight office a White House "czar", Landis says he was misread: "The last thing I want is a czar in this field."'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2019. Names: Landis.'
+    tags: [name:landis-james-m]
   - id: cal.1960-12-29.latin-america-dominican-republic
     when: Dec. 29
     date: '1960-12-29'
@@ -20908,6 +21149,15 @@ entries:
     c: 'Leopold, of the Federal Republic''s interzonal trade office, and Behrendt, of the East German trade ministry, reach results on interzonal trade: the zone''s commitments, among them on Berlin traffic.'
     n: '[[w.aapd-1961]], no. 52, 211 n.3; [[w.aapd-1961]], no. 51, 208 n.9. [[w.aapd-1961]], no. 84, 397 n.8. Names: Leopold, Behrendt. Check: the place.'
     tags: [name:leopold-kurt, name:behrendt-heinz]
+  - id: cal.1960-12-29.rules
+    when: By Dec. 29
+    date: '1960-12-29'
+    place: washington
+    thread: rules
+    also: [congress]
+    c: Senate liberals plan to caucus Jan. 2 and press their case in the Democratic caucus Jan. 3, hoping for some support from the leadership. Their first change, majority cloture by 51, is generally agreed to fail, perhaps with 47 votes; then, they hope, Kennedy or Johnson would work on 10 "swing" Senators for 60 percent cloture, after which they would press a committee "bill of rights" and germaneness. Success rests on Kennedy's intervention, not yet promised.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Kennedy, Johnson. Check: whether the caucus met.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b]
   - id: cal.1960-12-30.transition-and-staff
     when: Dec. 30
     date: '1960-12-30'
@@ -21781,6 +22031,284 @@ entries:
     also: [france]
     c: The first ship repatriating Vietnamese from New Caledonia sails, due July 4, the agreement's application suspended six months; two more follow.
     n: '[[w.ddf-1962]], I, no. 165, 541 n.1.'
+  - id: cal.1960-12-30.lobbying
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: lobbying
+    also: [economy]
+    c: 'The American Bankers Association, the Association of Reserve City Bankers, the Bankers Committee for Tax Equality, the Independent Bankers Association and the Roth Committee, in a joint release, call on their members to press for uniform tax treatment of commercial banks, mutual savings banks and savings and loan associations: repeal of the latter two''s tax-free bad-debt reserve of up to 12 percent of assets, commercial banks'' formula to cover them, and a tax on their earnings. By the ABA, commercial banks'' reserves average about 3.4 percent of assets, the others'' about 9.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1992. Check: the day.'
+  - id: cal.1960-12-30.rules
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: washington
+    thread: rules
+    also: [congress]
+    c: 'Democratic leaders and other Members are seriously considering changes in the House Rules Committee, or ways round it: it is a potential roadblock to major parts of Kennedy''s priority program, and many measures like his major items found it insurmountable in 1960. Critics call its inaction "thwarting the will of the majority". Liberals in both houses are drawing up rules changes to weaken the coalition of conservative Republicans and Southern Democrats, whose members are likely to resist mightily; success hinges on the Democratic leaders'' still unknown plans.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1993, ii. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-12-30.rules-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: washington
+    thread: rules
+    c: 'House Rules, 8 Democrats and 4 Republicans, has often divided 6 to 6, a majority needed to clear a bill: Howard Smith and Colmer voting with the four Republicans, Leo Allen, Clarence Brown, Reece and Budge; the others Madden, Delaney, Trimble, Thornberry, Bolling and O''Neill. Allen did not seek reelection and Budge was defeated; equally conservative Republicans are expected in their places.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1994. Names: Smith, Colmer, Allen, Brown, Reece, Budge, Madden, Delaney, Trimble, Thornberry, Bolling, O''Neill. Check: the day.'
+    tags: [name:smith-howard-w, name:colmer-william-m, name:leo-e-allen, name:brown-clarence-j, name:reece-brazilla-c, name:budge-hamer-h, name:madden-ray-j, name:delaney-james-j, name:trimble-james-w, name:homer-thornberry, name:bolling-richard, name:oneill-thomas-p-jr]
+  - id: cal.1960-12-30.rules-3
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: washington
+    thread: rules
+    also: [congress]
+    c: 'Reforms proposed for House Rules, its ways round it being cumbersome, the Democrats'' House majority cut, from 283 seats to 154 Republicans'', to 262 to 175. A revived 21-day rule, perhaps 14 days and callable by the ranking member favoring the bill. Or new members: the Democratic caucus to direct the Committee on Committees whom to name; Colmer, who did not support the 1960 ticket, ousted, though that raises Powell''s failure to support it in 1956 with no change in his assignments, and several Southerners did not support it in 1960; or the 8 to 4 ratio made 9 to 3.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1994. Names: Colmer, Powell. Check: the day.'
+    tags: [name:colmer-william-m, name:powell-adam-clayton-jr]
+  - id: cal.1960-12-30.rules-4
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: washington
+    thread: rules
+    also: [congress]
+    c: 'Also proposed for House Rules: enlarging it, by a resolution of the whole House at its opening Jan. 3, adding one Democrat (Rayburn suggested for the seat) or three; a rule granted on a tie vote; fewer than the 219 signatures to discharge it; and privileged motions to send bills to conference. Democratic policy on enlargement would probably be settled in the caucus called for Jan. 2 at 10 a.m.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1994. Names: Rayburn. Check: the day; whether the caucus met.'
+    tags: [name:rayburn-sam]
+  - id: cal.1960-12-30.rules-5
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: washington
+    thread: rules
+    also: [congress]
+    c: The Senate's first job on Jan. 3 will be its rules. Liberals of both parties are determined to press to revise Rule 22, two-thirds of those present and voting to shut off debate, some for other changes toward majority control; Kennedy's equivocal position casts doubt on the outcome. They fear much of his program will be stymied, as education, medical care and minimum wage bills were in 1960, unless the conservative coalition is weakened, and see the Judiciary and Finance Committees, under Eastland and Harry Byrd, as chief roadblocks.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Kennedy, Eastland, Byrd. Check: the day.'
+    tags: [name:kennedy-john-f, name:eastland-james-o, name:byrd-harry-f]
+  - id: cal.1960-12-30.democratic-party
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    also: [mayors]
+    c: Philadelphia, Republican until 1951, is a Democratic stronghold by the "reform" mayors Clark and Dilworth, popular and leading a government free of scandal, and the machine William Green has built since 1953. Neither Clark nor Dilworth is an "organization" Democrat.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1996. Names: Clark, Dilworth, Green. Check: the day.'
+    tags: [name:clark-joseph-s, name:dilworth-richardson, name:green-william-j-jr, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.democratic-party-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: democratic-party
+    c: Carmine DeSapio, leader of Tammany Hall and the top Democrat in New York State, is engaged in a long, bitter struggle with a reform group.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1996. Names: DeSapio. Check: the day.'
+    tags: [name:desapio-carmine, state:ny, city:nyc, ok:fields-place]
+  - id: cal.1960-12-30.democratic-party-3
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    c: After the Nov. 8 victory Green ranks second only to Gov. Lawrence among Pennsylvania Democrats and is a key national Democrat. His organization rests on patronage from City Hall and the Lawrence administration and on scientific methods of turning out the vote, many of which Kennedy's staff used nationally in the campaign.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1996. Names: Green, Lawrence, Kennedy. Check: the day.'
+    tags: [name:green-william-j-jr, name:lawrence-david-l, name:kennedy-john-f, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.democratic-party-4
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    c: Philadelphia's Democratic committee, with Joseph Lockard supervising its data, studies registration and ward charts and finds the Democratic vote rises with the total while the Republican stays steady; it pushes registration year round, sets every division a quota in every election, checks the ward leaders' own divisions, and works its 3,198 committeemen across 59 wards and 1,599 divisions by direct mail.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1996. Names: Lockard. Check: the day.'
+    tags: [name:joseph-f-lockard, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.democratic-party-5
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    c: 'E. John Bucci, the committee''s political analyst since 1955, uses paid interviewers for three surveys before each election, early in the year: "last-minute surveys are no good for us", as "we can''t do anything about it". His state surveys and the committee''s county and legislative-district charts grade seats "Safe" to "No"; Lockard says they let the state organization get "better calibre" legislative candidates and concentrate on winnable areas.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1996-1997. Names: Bucci, Lockard. Check: the day.'
+    tags: [name:e-john-bucci, name:joseph-f-lockard, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.democratic-party-6
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    c: 'Philadelphia Democratic leaders "are firm exponents of the patronage system", Lockard says: a three-person personnel department matches jobs to each division''s voting, about 200 city and 800 state jobs. "A bum in an office is usually a bum in his division."'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1997. Names: Lockard. Check: the day.'
+    tags: [name:joseph-f-lockard, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.democratic-party-7
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    also: [mayors]
+    c: Patronage still divides Green's organization from City Hall, where Dilworth keeps Clark's civil-service rules; Green clashes with the "good government" movements, Clark and Green are antipathetic and Green and Dilworth are in "an armed truce". Arthur Schlesinger Jr., a Kennedy adviser, has called Green "the Know-Nothing revolt incarnate"; Green regards his intellectual critics as impractical theorists.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1997-1998. Names: Green, Dilworth, Clark, Schlesinger. Check: the day.'
+    tags: [name:green-william-j-jr, name:dilworth-richardson, name:clark-joseph-s, name:schlesinger-arthur-m-jr, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.democratic-party-8
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    c: Green, the undisputed "boss", takes advice from a "board of directors", his organization's campaign committee of the six Democratic Congressmen, Lockard, Bucci and department heads. Green and Lockard attribute the party's recent successes to "strong central leadership".
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1997-1998. Names: Green, Lockard, Bucci. Check: the day.'
+    tags: [name:green-william-j-jr, name:joseph-f-lockard, name:e-john-bucci, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.republican-party
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: republican-party
+    c: Wilbur Hamilton, stung by State chairman George Bloom's criticism of the city organization since the election, urges "new, young and aggressive" citizens to run for local office in 1961; even his own 21st ward went Democratic. Austin Meehan, winner over William Meade for control in 1957, is now the organization's backbone. W. Thatcher Longstreth, leader of the independent Republicans and active in Citizens for Nixon, eyes the 1962 Senate race.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2000. Names: Hamilton, Bloom, Meehan, Meade, Longstreth, Nixon. Check: the day.'
+    tags: [name:wilbur-h-hamilton, name:george-i-bloom, name:austin-meehan, name:william-meade, name:w-thatcher-longstreth, name:nixon-richard-m, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.elections-1960-religion
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: elections-1960-religion
+    c: 'Philadelphia''s 550,000 to 600,000 Catholics shifted massively to Kennedy, some 100,000 of them former Republican voters. William Meehan, counsel to the city Republican committee: "Kennedy''s being a Catholic made him President." Longstreth says Republicans expected some switch from 1928, when Smith got 275,000 to Davis''s 75,000 in 1924. Eight wards with many Italians and Poles gave Kennedy 65.2 to 76.7 percent, against 52.3 to 65.6 for the Democrats in 1956. Republican leaders bitterly hold the Democrats stirred the religious issue; Democrats say the press did. CQ finds the shift the more unusual as the city has fewer close-knit foreign-born Catholic neighborhoods than most big cities.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2001. Names: Kennedy, Meehan, Longstreth. Check: the day.'
+    tags: [name:kennedy-john-f, name:william-meehan, name:w-thatcher-longstreth, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.elections-1960-count
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: elections-1960-count
+    c: 'Bloc voting, which the city Democratic committee officially denies: eleven wards with many Negroes, of some 700,000 in the city, gave Kennedy 72.1 to 84.2 percent against 57.5 to 79.1 for the Democrats in 1956, and four with many Jews, of some 256,000, 66.2 to 76.7 against 57.7 to 65.6. City Hall has given Negroes about 35 percent of job openings, and Democratic welfare measures have held the vote; CQ is told the fast-growing Negro population tends to be a "belly vote".'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2001. Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.republican-party-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: republican-party
+    c: Republican state legislators have recently defeated a State fair employment practices bill that would have helped Philadelphia Republicans with Negro voters; city Republican leaders feel the State leadership is not sympathetic to their problems.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2001. Check: the day, and the bill.'
+    tags: [state:pa, city:philadelphia, ok:fields-place]
+  - id: cal.1960-12-30.republican-party-3
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: republican-party
+    c: 'The Republican organization failed to get out its vote, Nixon''s 71 percent of Republican registration against Kennedy''s 106 percent of Democratic; Nixon would probably have lost the city anyway. There is much talk the party is dead there: Hamilton denies it but says it must be "resurrected"; Longstreth: "we need some big transfusions of new blood"; Meehan predicts more losses until the Union League "discovers that there are more little people than big people"; many feel it must recruit the young.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2001-2002. Names: Nixon, Kennedy, Hamilton, Longstreth, Meehan. Check: the day; which Meehan.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:wilbur-h-hamilton, name:w-thatcher-longstreth, name:william-meehan, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.republican-party-4
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: republican-party
+    c: 'Factions in the Philadelphia organization, and the gap between old families who "vote their pocketbook" every four years and the organization workers, enervate the party. If it is on the rocks, a permanent loss of Catholic Republicans would be catastrophic: Republicans could not elect a Pennsylvania governor or carry the State for President. Many observers, some Democrats among them, believe Kennedy''s city vote will not be repeated even in 1964; Meehan: "the next time a Catholic runs for President no one will pay much attention to it."'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2002. Names: Kennedy, Meehan. Check: the day; which Meehan.'
+    tags: [name:kennedy-john-f, name:william-meehan, state:pa, city:philadelphia, ok:fields-place]
+  - id: cal.1960-12-30.elections-1960-count-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: elections-1960-count
+    c: 'Hamilton and Toohey say most issues were lost in the emotion of the campaign, but not unemployment. Also named: the perfect weather on Nov. 8; by Dilworth, the "excellent climate of municipal government" that made the Democrats acceptable to businessmen; by George Mooradian of the State''s Nixon-Lodge organization, New York newspapers predicting a huge Kennedy victory there.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2002. Names: Hamilton, Toohey, Dilworth, Mooradian, Kennedy. Check: the day.'
+    tags: [name:wilbur-h-hamilton, name:edward-f-toohey, name:dilworth-richardson, name:george-mooradian, name:kennedy-john-f, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.elections-1960-count-3
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: elections-1960-count
+    c: 'Pennsylvania and Philadelphia are to weigh less in national politics: the State''s electoral vote falls from 32 to 29 in 1964, behind California''s 40; the city''s population has not grown permanently since 1910-20, whites leaving for the suburbs while the Negro share grows; its six Democratic House seats are expected to be five after 1962.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2002. Check: the day.'
+    tags: [state:pa, city:philadelphia, ok:fields-place]
+  - id: cal.1960-12-30.democratic-party-9
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: democratic-party
+    also: [elections-1962]
+    c: Philosophical differences divide Green's organization from the "reform" Democrats of Clark and Dilworth; many speculate that in 1962 Green will run for Clark's Senate seat, put up an organization man against him or sit on his hands, Green noting the city vote that won for Kennedy, Lawrence and two State offices. A clash would open the way to the Republicans. Dilworth may try again for governor in 1962, though he is now most often named for a new Secretary of Urban Affairs in Kennedy's cabinet.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2001-2002. Names: Green, Clark, Dilworth, Kennedy, Lawrence. Check: the day.'
+    tags: [name:green-william-j-jr, name:clark-joseph-s, name:dilworth-richardson, name:kennedy-john-f, name:lawrence-david-l, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.mayors
+    when: By Dec. 30
+    date: '1960-12-30'
+    place: philadelphia
+    thread: mayors
+    c: City Hall's decision to raise the 1961 city taxes on wages and real property, to pay for a billion-dollar four-year program, meets considerable opposition, Green seeking a compromise.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2002. Names: Green. Check: the day.'
+    tags: [name:green-william-j-jr, state:pa, city:philadelphia]
+  - id: cal.1960-12-30.republican-party-5
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: republican-party
+    c: 'The State committee''s other divisions: the weekly *Republican News*, 20,000 to 25,000 copies, unmatched by any State party, a research morgue, mailing, Young Republican, veterans'' and women''s divisions; the Ohio Republican Women''s Organization under Mrs. Katherine Brown has about 50,000 members.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2005. Names: Brown. Check: the day.'
+    tags: [name:katherine-brown, state:oh]
+  - id: cal.1960-12-30.elections-1960-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: elections-1960
+    c: 'After the election the Volunteers send all local groups a questionnaire on their work, with a large response. Hoffman says he would not use the organization for a State office campaign: "I would prefer one volunteer to 10 paid people." The names of Eisenhower and Nixon volunteers are kept for later national campaigns.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2007. Names: Hoffman, Eisenhower, Nixon. Check: the day.'
+    tags: [name:r-h-hoffman, name:eisenhower-dwight-d, name:nixon-richard-m, state:oh]
+  - id: cal.1960-12-30.republican-party-6
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: republican-party
+    c: The unexpected Ohio victory and Morton's coming resignation raise talk that Bliss may succeed him; some think Bliss might instead take a post of national director of organization with powers almost as great. Morton calls Bliss "the outstanding state chairman in the country".
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2006. Names: Bliss, Morton. Check: the day.'
+    tags: [name:bliss-ray-c, name:morton-thruston-b]
+  - id: cal.1960-12-30.republican-party-7
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: republican-party
+    c: 'Bliss, $18,000 a year, aided by Joseph Flanagan and Robert Krier, with a staff of about 12 that grows to near 60 in campaigns, holds county and district meetings, wants a candidate in every legislative and Congressional race, and weekly meets GOP legislative leaders: legislators must hold to the platform, for "a politician''s only stock-in-trade is his word".'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2006. Names: Bliss, Flanagan, Krier. Check: the day.'
+    tags: [name:bliss-ray-c, name:joseph-j-flanagan, name:robert-m-krier, state:oh]
+  - id: cal.1960-12-30.elections-1960-count-4
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: elections-1960-count
+    c: Most observers give the Ohio result first to the Republican State organization, then the State's conservatism, no farm distress to turn farmers against the GOP and Nixon's overwhelming newspaper support, the *Dayton Daily News* the only Ohio daily for Kennedy.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2009. Names: Nixon, Kennedy. Check: the day.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, state:oh]
+  - id: cal.1960-12-30.republican-party-8
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: republican-party
+    c: 'Bliss warns that much of the independent vote the GOP won in Ohio is "fickle": "Let no one in the Republican party kid himself that we have easy roads to victory in this state... It''s up to us to present the types of programs and candidates in the future that will warrant continued support."'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2009. Names: Bliss. Check: the day, after the election.'
+    tags: [name:bliss-ray-c, state:oh]
+  - id: cal.1960-12-30.elections-1960-religion-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: elections-1960-religion
+    c: 'CQ''s tabulation of final Ohio returns: Kennedy ran ahead of the Democrats'' State House candidates in 43 counties by 198,872 votes and behind them in 43 by 57,528, net 141,344 ahead, and ran 404,007 ahead of Ferguson.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2009. Names: Kennedy, Ferguson.'
+    tags: [name:kennedy-john-f, name:james-d-ferguson, state:oh]
+  - id: cal.1960-12-30.elections-1960-3
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: elections-1960
+    c: Many Ohio observers think DiSalle's policies hurt the whole Democratic ticket, the 1959 tax increases most, and collecting old mental-hospital bills from patients' relatives, a veto of a limited-liability bill for hospitals that offended some Catholic groups, a proposal to end sales-tax stamps that churches and charities opposed, his stand against capital punishment, and opposition to a $1.25 State minimum wage with support for a labor reform bill that angered the AFL-CIO. Some think he erred in riding with and introducing Kennedy almost everywhere.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2009-2010. Names: DiSalle, Kennedy. Check: the day.'
+    tags: [name:disalle-michael-v, name:kennedy-john-f, state:oh]
+  - id: cal.1960-12-30.democratic-party-10
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: democratic-party
+    c: 'Ohio Democrats find long-term gains under DiSalle and Coleman: county officials 311 in 1960 against 255 in 1956, the most since 1936; State senators 18 against 12, House members 55 against 42 in 1956 and 34 in 1952.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2010. Names: DiSalle, Coleman. Check: the day.'
+    tags: [name:disalle-michael-v, name:william-l-coleman, state:oh]
+  - id: cal.1960-12-30.elections-1960-count-5
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: elections-1960-count
+    c: Of Ohio's other seven big cities only Youngstown votes for Kennedy like Cleveland; their net 54,940 is 39 percent of Cleveland's. A memo circulating privately among Democrats says better work there might have won the State; CQ reckons 70.9 percent in them would have added 157,671 votes, 136,682 switched being enough; others doubt it, those cities having fewer Catholics and Negroes. Traditional Republicanism held Kennedy down in Dayton, Columbus and Cincinnati; Bliss's work and Rep. William Ayres's record majority held his Akron gain to 3.6 points.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2008. Names: Kennedy, Bliss, Ayres. Check: the day of the memo.'
+    tags: [name:kennedy-john-f, name:bliss-ray-c, name:ayres-william-h, state:oh, ok:fields-place]
+  - id: cal.1960-12-30.medicare
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: medicare
+    c: The first White House Conference on Aging, the 16th White House Conference under Eisenhower and unlike many not asked for by the President, is to have 2,800 voting delegates, 1,747 named by Governors and 600 from 300 national groups; 20 subject sections in ten areas draft statements of policy, on which the plenary will not vote, to be reported to the President. The State conferences' proposals suggest it will draft policy on legislation Kennedy backs, medical care and public housing for the aged and larger Social Security benefits among it.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2014, ii. Names: Kennedy, Eisenhower. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1960-12-30.transition-and-staff-2
+    when: By Dec. 30
+    date: '1960-12-30'
+    thread: transition-and-staff
+    c: The Landis report is expected to have far-reaching effects and to be the basis for reform of the regulatory agencies.
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, ii. Names: Landis.'
+    tags: [name:landis-james-m]
   - id: cal.1960-12-31.laos
     when: Dec. 31
     date: '1960-12-31'
@@ -24227,3 +24755,15 @@ entries:
     c: 'Southern School News: faculties still segregated in nine states, five of them with desegregated classes, and eight states and the District report some mixing, with teachers losing jobs in five; of 494,054 teachers about 20 percent are Black. Of 228 white tax-supported colleges 138, in 13 states, are desegregated in practice or principle, and 15 of 49 Black ones. Fifteen legislatures have passed almost 300 laws and resolutions to prevent or control desegregation, five giving tuition grants, nine pupil placement, eight interposition; only Oklahoma legislated to encourage it; Missouri and West Virginia have struck racial designations from their school laws.'
     n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1963. Check: the day; CQ dates the survey to the December issue.'
     tags: [ok:fields-place]
+  - id: cal.1960-12.veterans
+    when: Dec.
+    date: 1960-12
+    thread: veterans
+    c: 'The *AVC Call* of the American Veterans Committee, 25,000 members, lists goals for the 87th Congress: educational benefits for peacetime veterans; the Bradley Commission''s recommendations of 1956; less interservice rivalry; funds for the National Guard, ROTC and reserve units only on a non-segregated basis.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1992.'
+  - id: cal.1960-12.health
+    when: Dec.
+    date: 1960-12
+    thread: health
+    c: 'HEW reports that in July–December 1959, 67.1 percent of Americans had some hospital insurance, 62 percent surgical and 19.3 percent doctor-visit cover, fewer among the old, the poor and farmers: 53.2 percent hospital cover at 65–74, 32.5 over 75, 33.1 under $2,000 family income. Of the insured, 39 percent are in service plans, 52.4 in others and 7.4 in both.'
+    n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2015 (the chart).'
