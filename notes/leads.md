@@ -5920,3 +5920,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - `cal.1965-02-12.transition-and-staff-3`: Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 54-55, 68-75 (XXXIII, 22 n.6).
 - `cal.1965-11-19.testing`: Seaborg, *Stemming the Tide*, 225 (XI, 70 n.5).
 - Identifications to check: "Sakarauchi" (IX, 251); "Vien" and "Pham Quan Dan" (II, 105); "Cordmeyer, Jr.", tagged Cord Meyer (XXIII, 397); "Lauche", tagged Lausche (XXXIII, 337); "Adams", "Sayre", "Read" tagged as Robert W. Adams, Robert M. Sayre, Benjamin H. Read (XXXI, 26); "Galbraith" as Francis J. Galbraith (XXVI, 105).
+
+## FRUS 1964-68, reading list 1965-02-5 (frus-1965-02-5-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-02-5-sonnet.md)
+
+### Foreign
+- Bruce Diaries, Feb. 13: passages FRUS omits as unrelated to Vietnam (II, doc. 114). Entries `cal.1965-02-13.vietnam-4`, `-5`.
+- LBJ Library: McGeorge Bundy's handwritten notes of Feb. 15 (II, doc. 122 n.2); the Johnson-Bundy call of Feb. 14, Tape F65.06 (XVIII, doc. 150 n.2).
+- State, Bundy Files, Lot 85 D 240: Cleveland to Rusk, Feb. 15 (II, doc. 118 n.4); the Defense paper on DRV compliance (II, doc. 125 n.2).
+- William Bundy's 13-page memorandum of Feb. 16, attached but not printed (II, doc. 129 n.3).
+- RG 59, PS 7-1 US-USSR/Landerman (XIV, doc. 94 n.4). Entry `cal.1965-02-04.soviet-union-consular`.
+- Telegram 437 from Amman, Feb. 8, the longer report of the Feb. 7 talk (XVIII, doc. 141 n.4). Entry `cal.1965-02-07.jordan-6`.
