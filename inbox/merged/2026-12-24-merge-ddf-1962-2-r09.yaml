@@ -1,0 +1,193 @@
+patch: 2026-12-24-merge-ddf-1962-2-r09
+by: merger, run ddf-1962-2-r09 (DDF 1962, II)
+ops:
+- add-words:
+    id: cal.1962-10-12.france
+    after: end
+    words: The French commission is chaired by François Seydoux; its record is dated Oct. 16.
+    item: '[[w.ddf-1962]], II, no. 201, 563 n.1'
+- names:
+    id: cal.1962-10-12.france
+    add:
+    - Seydoux
+    tags:
+    - name:seydoux-de-clausonne-francois-fornier
+- add-words:
+    id: cal.1962-10-23.france
+    after: end
+    words: The French commission is chaired by François Seydoux; its record is dated Oct. 26.
+    item: '[[w.ddf-1962]], II, no. 201, 563 n.1'
+- names:
+    id: cal.1962-10-23.france
+    add:
+    - Seydoux
+    tags:
+    - name:seydoux-de-clausonne-francois-fornier
+- add-words:
+    id: cal.1962-11-02.france
+    after: end
+    words: The French commission is chaired by François Seydoux; its record is dated Nov. 7.
+    item: '[[w.ddf-1962]], II, no. 201, 563 n.1'
+- names:
+    id: cal.1962-11-02.france
+    add:
+    - Seydoux
+    tags:
+    - name:seydoux-de-clausonne-francois-fornier
+- add-words:
+    id: cal.1962-11-19.france
+    after: end
+    words: The French commission is chaired by François Seydoux; its record is dated Nov. 23.
+    item: '[[w.ddf-1962]], II, no. 201, 563 n.1'
+- names:
+    id: cal.1962-11-19.france
+    add:
+    - Seydoux
+    tags:
+    - name:seydoux-de-clausonne-francois-fornier
+- add-words:
+    id: cal.1962-11-08.france
+    after: end
+    words: The French and German memoranda serve as the basis of the talks of Dec. 16–17.
+    item: '[[w.ddf-1962]], II, no. 201, 561 n.1'
+- cite:
+    id: cal.1962-12-10.european-community-3
+    item: '[[w.ddf-1962]], II, no. 200, 536 n.1'
+- add-words:
+    id: cal.1962-12-14.africa-rhodesia
+    after: end
+    words: The Rhodesian Front, representing the white minority, wins.
+    item: '[[w.ddf-1962]], II, no. 207, 581 n.6'
+- cite:
+    id: cal.1962-12-13.europe-and-the-alliance
+    item: '[[w.ddf-1962]], II, no. 200, 535 n.6'
+- to-check:
+    id: cal.1962-12-13.europe-and-the-alliance
+    add:
+    - La Documentation française, Dec. 22, 1962, the communiqué (cited by [[w.ddf-1962]], II, 538 n.1)
+- add-words:
+    id: cal.1962-12-15.france
+    after: end
+    words: 'First sitting, 3:45 to 6:15 p.m., the two alone: East-West relations after Cuba, the two countries'' nuclear forces, Germany''s and a multilateral force, NATO and British troops in Germany, European political unity and Britain''s entry into the Common Market.'
+    item: '[[w.ddf-1962]], II, no. 200, 535–45'
+- add-words:
+    id: cal.1962-09-19.france
+    after: end
+    words: 'The subjects: foreign affairs, defense, finance and the economy, education and youth.'
+    item: '[[w.ddf-1962]], II, no. 201, 561 n.1, 562'
+- check:
+    id: cal.1962-09-19.france
+    text: 'Check: [[w.ddf-1962]], II, no. 201, 561 n.1, dates the French memorandum Sept. 18.'
+- add-words:
+    id: cal.1962-11-28.berlin-and-vienna-5
+    after: end
+    words: He would have gone further with de-Stalinization if the country did not risk "indigestion"; Berlin is not Cuba, the Soviets having the strategic advantage there.
+    item: '[[w.ddf-1962]], II, no. 198, 529, 530'
+- add-words:
+    id: cal.1962-12-26.south-asia
+    after: end
+    words: The talks, on Kashmir, open at Rawalpindi; the final communiqué has them resume Jan. 15 at New Delhi, and the ministers call on their peoples to help make an atmosphere favorable to them.
+    item: '[[w.ddf-1962]], II, no. 202, 571 n.3'
+- check:
+    id: cal.1962-12-16.europe-and-the-alliance-federal-republic
+    text: 'Check: whether the first sentences tell the sitting of Dec. 17 ([[cal.1962-12-17.west-germany-4]]).'
+- edit:
+    id: cal.1962-11-08.france
+    base: f64f2104
+    set:
+      also:
+      - west-germany
+- edit:
+    id: cal.1962-11-28.berlin-and-vienna-5
+    base: bbca0a86
+    set:
+      also:
+      - soviet-union
+      - canada
+- edit:
+    id: cal.1962-12-26.south-asia
+    base: 70740f40
+    set:
+      thread: india-and-china-kashmir
+      also:
+      - india
+      - pakistan
+- edit:
+    id: cal.1962-11-18.france-2
+    base: 8d74161f
+    set:
+      thread: syria
+      also:
+      - france
+      - west-germany
+- place:
+    id: cal.1962-10-05.west-germany-3
+    at: wiesbaden
+    basis: c
+- place:
+    id: cal.1962-09-27.west-germany-2
+    at: bonn
+    basis: c
+- check:
+    id: cal.1962-09-27.west-germany-2
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-11-19.bulgaria
+    at: sofia
+    basis: c
+- check:
+    id: cal.1962-11-19.bulgaria
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-11-27.bulgaria
+    at: sofia
+    basis: c
+- check:
+    id: cal.1962-11-27.bulgaria
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-11-11.china-india-war
+    at: peking
+    basis: c
+- check:
+    id: cal.1962-11-11.china-india-war
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-12-19.european-community
+    at: brussels
+    basis: c
+- check:
+    id: cal.1962-12-19.european-community
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-12-20.european-community-2
+    at: brussels
+    basis: c
+- check:
+    id: cal.1962-12-20.european-community-2
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-12-20.france-2
+    at: paris
+    basis: c
+- place:
+    id: cal.1962-12-20.missile-crisis
+    at: paris
+    basis: c
+- check:
+    id: cal.1962-12-20.missile-crisis
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-12-20.europe-and-the-alliance-3
+    at: paris
+    basis: c
+- check:
+    id: cal.1962-12-20.europe-and-the-alliance-3
+    text: 'Check: the place.'
+- place:
+    id: cal.1962-12-20.europe-and-the-alliance-4
+    at: paris
+    basis: c
+- check:
+    id: cal.1962-12-20.europe-and-the-alliance-4
+    text: 'Check: the place.'

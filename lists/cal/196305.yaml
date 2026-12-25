@@ -796,10 +796,10 @@ entries:
     date: '1963-05-02'
     thread: elections-1964
     also: [republican-party]
-    c: Nixon announces he is leaving California for New York, to practice law;{1} an apartment at 810 Fifth Avenue, the building of Rockefeller's.{2} The move set for June 1, Nixon counsel to the firm until admitted to the New York bar, then senior partner with his name at the head, engaged meanwhile with its Washington and Paris offices.{3} He joins the firm of Mudge, Stern, Baldwin and Todd.{4}
-    n: '[[w.white-suite-3505]], 146; [[w.white-making-of-the-president-1969]], 43 (Bobst and Kendall; Mudge, Stern, Baldwin & Todd; five floors below Rockefeller); [[w.goldberg-barry-goldwater]], 171 (two days before Rockefeller''s marriage, Nixon leaves California for New York and a law practice); [[w.novak-agony-of-the-g]], 167 (a Wall Street lawyer; 810 Fifth Avenue, beside Rockefeller''s 812); [[w.perlstein-before-the-storm]], 198 (May 2; a Wall Street law firm); [[w.witcover-resurrection-of-richard-nixon]], 43; [[w.buchanan-greatest-comeback]], 20; [[w.cq-weekly-report]], Nov. 15, 1963, 1936. Names: Nixon, Rockefeller.'
+    c: 'Nixon announces he is leaving California for New York, to practice law;{1} an apartment at 810 Fifth Avenue, the building of Rockefeller''s.{2} The move set for June 1, Nixon counsel to the firm until admitted to the New York bar, then senior partner with his name at the head, engaged meanwhile with its Washington and Paris offices.{3} He joins the firm of Mudge, Stern, Baldwin and Todd.{4} To the *Los Angeles Times*: "New York is very cold and very ruthless and very exciting ... a place where you can''t slow down."{5}'
+    n: '[[w.white-suite-3505]], 146; [[w.white-making-of-the-president-1969]], 43 (Bobst and Kendall; Mudge, Stern, Baldwin & Todd; five floors below Rockefeller); [[w.goldberg-barry-goldwater]], 171 (two days before Rockefeller''s marriage, Nixon leaves California for New York and a law practice); [[w.novak-agony-of-the-g]], 167 (a Wall Street lawyer; 810 Fifth Avenue, beside Rockefeller''s 812); [[w.perlstein-before-the-storm]], 198 (May 2; a Wall Street law firm); [[w.witcover-resurrection-of-richard-nixon]], 43; [[w.buchanan-greatest-comeback]], 20; [[w.cq-weekly-report]], Nov. 15, 1963, 1936. [[w.ambrose-nixon]], vol. 2, 22. [[w.farrell-richard-nixon]], 313. Names: Nixon, Rockefeller, Pat Nixon.'
     src:
-      c: c037ec13
+      c: 2689438e
       rows:
         - 'w.white-suite-3505 146: 1, 2'
         - 'w.white-making-of-the-president-1969 43: ?'
@@ -809,7 +809,9 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 43: 1, 2, 3'
         - 'w.buchanan-greatest-comeback 20: 1'
         - 'w.cq-weekly-report Nov. 15, 1963, 1936: 1, 2, 4'
-    tags: [name:nixon-richard-m, name:rockefeller-nelson, city:nyc, a:place:california, a:place:new-york-city]
+        - 'w.ambrose-nixon vol. 2, 22: 1, 2, 3, 4'
+        - 'w.farrell-richard-nixon 313: 5'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, city:nyc, a:place:california, a:place:new-york-city, name:nixon-pat]
   - id: cal.1963-05-02.alabama-birmingham
     when: May 2
     date: '1963-05-02'
@@ -1347,6 +1349,30 @@ entries:
     also: [europe-and-the-alliance]
     c: A responsible Portuguese army official assures a U.S. military assistance officer in Lisbon that ammunition asked for is needed for the Portuguese army's NATO forces remaining in Europe.
     n: '[FRUS 1964–68, XXIV, doc. 440](https://history.state.gov/historicaldocuments/frus1964-68v24/d440) (para. 2; recorded in a memorandum of May 3). Made public: FRUS 1964–68, XXIV (1999). To check: MAAG officer''s memorandum for record, May 3, 1963 (cited by FRUS 1964–68, XXIV, doc. 440).'
+  - id: cal.1963-05-02.elections-1964-2
+    when: May 2
+    date: '1963-05-02'
+    thread: elections-1964
+    also: [republican-party]
+    part_of: cal.1963-05-02.elections-1964
+    c: Rockefeller calls it "wonderful news" to have Nixon for a neighbor and hopes Nixon will get back into national politics; Walter Cronkite reports on CBS that Nixon comes to New York "to establish a base for another try at the Presidency"; Nixon tells reporters he is "not here for any political purpose."
+    n: '[[w.ambrose-nixon]], vol. 2, 22. Names: Nixon, Rockefeller, Cronkite.'
+    src:
+      c: 595caa9a
+      rows:
+        - 'w.ambrose-nixon vol. 2, 22: all'
+        - 'w.ambrose-nixon vol. 2, 22: all'
+    tags: [name:nixon-richard-m]
+  - id: cal.1963-05-02.elections-1964-3
+    when: May 2
+    date: '1963-05-02'
+    place: new-york-city
+    thread: elections-1964
+    also: [republican-party]
+    part_of: cal.1963-05-02.elections-1964
+    c: Rockefeller and his new wife live in the building of Nixon's New York apartment, Nixon's landlady being the former Mrs. Rockefeller; Nixon says sharing it is a surprise. Rockefeller hails Nixon's arrival as "wonderful news." The sale of the Nixons' Los Angeles house pays for the apartment and its renovation.
+    n: '[[w.black-richard-m-nixon]], 446. See [[cal.1963-05-02.elections-1964]]. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, city:nyc, ok:fields-place]
   - id: cal.1963-05-03.alabama-birmingham
     when: May 3
     date: '1963-05-03'
@@ -2112,6 +2138,22 @@ entries:
     thread: congress
     c: Senate Appropriations reports the fiscal 1964 Treasury, Post Office and Executive Offices appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1963-05-03.legislatures
+    when: May 3
+    date: '1963-05-03'
+    place: washington-state
+    thread: legislatures
+    c: A three-judge court at Seattle declares Washington's legislative districts unconstitutional; it later enjoins further Senate or House elections under them.
+    n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2263. Check: the day of the injunction.'
+    tags: [state:wa]
+  - id: cal.1963-05-03.legislatures-2
+    when: May 3
+    date: '1963-05-03'
+    place: iowa
+    thread: legislatures
+    c: A three-judge court in Des Moines rules Iowa's apportionment of both houses unconstitutional but withholds relief pending the Dec. 3 referendum.
+    n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2261.'
+    tags: [state:ia]
   - id: cal.1963-05-04.elections-1964
     when: May 4
     date: '1963-05-04'
@@ -3288,6 +3330,14 @@ entries:
     c: Bosch tells U.S. correspondents he will invade Haiti at 4:30 a.m. May 7. Martin, unsure whether he will, recommends a firm commitment to help Bosch subvert Duvalier, a flat no, which would imply that the U.S. was withdrawing its support, or a mix of the two.
     n: '[FRUS 1961–63, XII, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v12/d379). Made public: FRUS 1961–63, XII (1996). To check: telegram 1364 from Santo Domingo, May 6 (cited by FRUS 1961–63, XII, doc. 379 n.2). Names: Bosch, Martin, Duvalier. Check: the place.'
     tags: [name:bosch-juan, name:martin-john-bartlow, name:duvalier-francois]
+  - id: cal.1963-05-06.cambodia
+    when: May 6
+    date: '1963-05-06'
+    place: saigon
+    thread: cambodia
+    also: [vietnam]
+    c: The Saigon embassy reports illegal crossings of the Cambodian border, the Viet Cong among them, and Viet Cong installations on the Cambodian side.
+    n: '[FRUS 1964–68, XXVII, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v27/d130) (among numerous reports). Made public: FRUS 1964–68, XXVII (2000). To check: Saigon airgram A-686, May 6, 1963 (cited by FRUS 1964–68, XXVII, doc. 130).'
   - id: cal.1963-05-06.cuba-2
     when: May 6
     date: '1963-05-06'
@@ -4719,6 +4769,26 @@ entries:
     thread: congress
     c: The Senate passes the fiscal 1964 Treasury, Post Office and Executive Offices appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1963-05-08.republican-party
+    when: May 8
+    date: '1963-05-08'
+    thread: republican-party
+    also: [cuba, cuba-bay-of-pigs]
+    c: 'Nixon to William Pawley: the address to the editors "served the purpose of setting forth some constructive alternatives to present Administration policy."{1} Of the Bay of Pigs, Eisenhower and Kennedy both bear blame: "the Eisenhower Administration for not acting sooner and the Kennedy Administration for not acting decisively."{2}'
+    n: '[[w.ambrose-nixon]], vol. 2, 20. [[w.gellman-president-and-the-apprentice]], 559. To check: Nixon to Pawley, May 8, 1963, Vice Presidential Papers (cited by [[w.ambrose-nixon]], vol. 2, 20 n.21); RN to Pawley, May 8, 1963, B 582, Series 320, RNL (cited by [[w.gellman-president-and-the-apprentice]], 559). Names: Nixon, Pawley, Eisenhower, Kennedy.'
+    src:
+      c: c1f3e74a
+      rows:
+        - 'w.ambrose-nixon vol. 2, 20: 1'
+        - 'w.gellman-president-and-the-apprentice 559: 2'
+    tags: [name:nixon-richard-m, name:pawley-william, name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1963-05-08.civil-rights-the-executive-7
+    when: May 8
+    date: '1963-05-08'
+    thread: civil-rights-the-executive
+    c: 'Schlesinger, a disappointed White House aide, in his diary: Kennedy "has unlimited power to express the moral sense of the people"; "In not doing so, he is acting much like Eisenhower used to act when we [liberals] denounced him so."'
+    n: '[[w.farrell-richard-nixon]], 329. To check: Schlesinger diary, May 8, 1963. Names: Schlesinger, Kennedy.'
+    tags: [name:schlesinger-arthur-m-jr, name:kennedy-john-f]
   - id: cal.1963-05-09.mississippi
     when: May 9
     date: '1963-05-09'
@@ -7679,6 +7749,14 @@ entries:
     c: 'Drozniak answers the May 6 demarche: the Polish government holds sending the ICC to the Plaine des Jarres illegal without the unanimous consent of the three Lao factions.'
     n: '[FRUS 1961–63, XXIV, doc. 469](https://history.state.gov/historicaldocuments/frus1961-63v24/d469). Made public: FRUS 1961–63, XXIV (1994). To check: telegram 1428 to Warsaw, May 14 (cited by FRUS 1961–63, XXIV, doc. 469 n.6). Names: Drozniak.'
     tags: [name:edward-drozniak]
+  - id: cal.1963-05-14.republican-party
+    when: May 14
+    date: '1963-05-14'
+    place: new-york-city
+    thread: republican-party
+    c: The Nixons buy the co-op apartment at 810 Fifth Avenue for $100,000; they put $66,000 of improvements into it.
+    n: '[[w.farrell-richard-nixon]], 633 n.. [[w.black-richard-m-nixon]], 446 (the Los Angeles house sold pays for the apartment). Check: Witcover gives $135,000, with about $50,000 spent over five years ([[cal.1963.republican-party-5]]). Names: Nixon, Pat Nixon.'
+    tags: [name:nixon-richard-m, name:nixon-pat]
   - id: cal.1963-05-14.middle-east-4
     when: May 14
     date: '1963-05-14'
@@ -8270,6 +8348,13 @@ entries:
     c: 'William Bundy to Janow, agreeing with Hilsman: strict economic criteria are not feasible now; every reasonable effort to sustain the government''s military drive.'
     n: '[FRUS 1961–63, III, doc. 114](https://history.state.gov/historicaldocuments/frus1961-63v03/d114). Made public: FRUS 1961–63, III (1991). Names: William Bundy, Janow, Hilsman. Check: the place.'
     tags: [name:bundy-william, name:janow-seymour-j, name:hilsman-roger]
+  - id: cal.1963-05-15.press-and-broadcasting
+    when: May 15
+    date: '1963-05-15'
+    place: washington
+    thread: press-and-broadcasting
+    c: 'The FCC votes 4–3 to propose a rule limiting broadcast advertising time and invites the industry''s proposals: its files are "replete with substantial complaints"; case-by-case review at license renewal "has not been satisfactory"; only 38 percent of radio and 70 percent of television stations subscribe to the NAB''s code.'
+    n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2254.'
   - id: cal.1963-05-16.europe-and-the-alliance
     when: May 16
     date: '1963-05-16'
@@ -8936,6 +9021,14 @@ entries:
     c: 'Rusk to Poland''s Foreign Minister Rapacki: disappointment at the Polish attitude on the ICC; asks Poland to meet its Geneva obligations, hinting the accords matter far beyond Laos or Southeast Asia and that if Poland fails "it would be difficult to predict the serious consequences."'
     n: '[FRUS 1961–63, XXIV, doc. 469](https://history.state.gov/historicaldocuments/frus1961-63v24/d469). Corrected from the Papers, doc. 469. Made public: FRUS 1961–63, XXIV (1994). Names: Rusk, Rapacki.'
     tags: [name:rusk-dean, name:rapacki-adam]
+  - id: cal.1963-05-16.cambodia
+    when: May 16
+    date: '1963-05-16'
+    place: saigon
+    thread: cambodia
+    also: [vietnam]
+    c: The Saigon embassy reports again illegal crossings of the Cambodian border, the Viet Cong among them, and Viet Cong installations on the Cambodian side.
+    n: '[FRUS 1964–68, XXVII, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v27/d130) (among numerous reports). Made public: FRUS 1964–68, XXVII (2000). To check: Saigon airgram A-728, May 16, 1963 (cited by FRUS 1964–68, XXVII, doc. 130).'
   - id: cal.1963-05-16.soviet-union
     when: May 16–17
     date: '1963-05-16'
@@ -10060,6 +10153,15 @@ entries:
     n: 'Telegram from the Department of State to the Embassy in the Soviet Union, [FRUS 1961–63, VI, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v06/d103) (telegram 2508; May 19, 11:15 a.m.). Made public: FRUS 1961–63, VI (1996). To check: Khrushchev''s message of congratulations (FRUS 1961–63, VI, doc. 102, cited by doc. 103 n.1). See [[cal.1963-05-15.space]]. Names: Kennedy, Khrushchev, Cooper. Check: the day of Khrushchev''s message; that the exchange was released.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:cooper-l-gordon-jr]
     time_zone: America/New_York
+  - id: cal.1963-05-19.open-housing
+    when: May 19
+    date: '1963-05-19'
+    place: california
+    thread: open-housing
+    also: [california]
+    c: 'Brown, at a ceremony for the centennial of the Emancipation Proclamation, two days before Gibson''s committee is to hear the bill: segregation is "the heritage of slavery," in California as well as Alabama or Mississippi; "No man should be deprived of the right of acquiring a home of his own because of the color of his skin."'
+    n: '[[w.rarick-california-rising]], 263 and n. 32. To check: "Brown''s Defense of Negro Rights," San Francisco Chronicle, May 20, 1963, 1 (cited by [[w.rarick-california-rising]], 263 n.32). Names: Brown, Rumford, Gibson. Check: the day, and the place of the ceremony.'
+    tags: [state:ca, name:brown-edmund-g, name:rumford-william-byron, name:luther-gibson]
   - id: cal.1963-05-20.court
     when: May 20
     date: '1963-05-20'
@@ -12961,6 +13063,15 @@ entries:
     c: Vinson introduces H.R. 6500, military construction.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. Names: Vinson.'
     tags: [name:vinson-carl]
+  - id: cal.1963-05-23.open-housing
+    when: By May 23
+    date: '1963-05-23'
+    place: sacramento
+    thread: open-housing
+    also: [california]
+    c: 'Burns, stalling, suggests sending the whole issue to a commission for study: the Legislature should "move cautiously," most Californians opposing "this type of legislation."'
+    n: '[[w.rarick-california-rising]], 263 and n. 33. To check: "Housing Bias Bill May Go to Study," Sacramento Bee, May 23, 1963, 5 (cited by [[w.rarick-california-rising]], 263 n.33). Names: Burns.'
+    tags: [state:ca, name:burns-hugh-m]
   - id: cal.1963-05-23.trade
     when: May 23
     date: '1963-05-23'
@@ -13934,6 +14045,14 @@ entries:
     c: 'Kang Sheng takes Wilcox to the welcome meeting at the Central Party School and speaks: the New Zealand party holds to Marxism-Leninism among the parties of capitalist countries, and the Chinese party greatly admires it. Wilcox speaks on the movement''s great questions and the fight against modern revisionism.'
     n: '[[w.kang-sheng-nianpu]], 318. To check: Xinhua report of May 25, 1963 (cited by [[w.kang-sheng-nianpu]], 318 n.1466). Names: Kang Sheng 康生, V. G. Wilcox 威尔科克斯.'
     tags: [polity:prc, name:kang-sheng, name:v-g-wilcox]
+  - id: cal.1963-05-25.california
+    when: May 25
+    date: '1963-05-25'
+    thread: california
+    also: [democratic-party]
+    c: Brown, meeting Republican legislators, calls the Democratic legislative leaders, Unruh plainly among them, "bastards"; the Republicans profess to be appalled and tell reporters he has offended them. He then explains his salty words.
+    n: '[[w.rarick-california-rising]], 279 and n. 26. To check: "Brown''s Language Shocks Republicans," San Francisco Chronicle, May 26, 1963, 1B (cited by [[w.rarick-california-rising]], 279 n.26); "Governor Explains His Salty Words," San Francisco Chronicle, May 29, 1963, 1 (cited by [[w.rarick-california-rising]], 279 n.26). Names: Brown, Unruh. Check: the day.'
+    tags: [state:ca, name:brown-edmund-g, name:unruh-jesse-m]
   - id: cal.1963-05-26.opinion-5
     when: May 26
     date: '1963-05-26'
@@ -13987,12 +14106,13 @@ entries:
     follows:
       - cal.1963-05-26.king
     c: 'Beverly Hills, after the rally. Burt and Norma Lancaster''s reception, Governor Brown''s invitations: Paul Newman''s check for $1,000 first, Polly Bergen''s, Tony Franciosa''s; Marlon Brando $5,000; Sammy Davis Jr. pledges $20,000. With Wrigley Field''s $35,000, $75,000 for SCLC.'
-    n: '[[w.branch-parting-the-waters]], 805. After the rally: [[w.branch-parting-the-waters]], 805. To check: *Jet*, June 13, 1963, at 54–60 (cited by [[w.branch-parting-the-waters]], 805 n.1). See [[cal.1963-05-26.king]]. Names: Edmund G. Brown, Martin Luther King.'
+    n: '[[w.branch-parting-the-waters]], 805; [[w.rarick-california-rising]], 259 and n. 17. After the rally: [[w.branch-parting-the-waters]], 805. To check: *Jet*, June 13, 1963, at 54–60 (cited by [[w.branch-parting-the-waters]], 805 n.1). See [[cal.1963-05-26.king]]. Names: Edmund G. Brown, Martin Luther King.'
     src:
       c: 818376e4
       rows:
         - 'w.branch-parting-the-waters 805: all'
         - 'via w.branch-parting-the-waters 805 n.1: all'
+        - 'w.rarick-california-rising 259 and n. 17: all'
     tags: [name:brown-edmund-g, state:ca, name:king-martin-luther-jr, a:place:lancaster]
     time_range:
       - 1963-05-27T02:00Z
@@ -14811,12 +14931,13 @@ entries:
     date: '1963-05-28'
     thread: program
     c: 'Heckscher, Kennedy''s special consultant on the arts, reports, *The Arts and the National Government*: a National Arts Foundation, "the logical crowning step in a national cultural policy."'
-    n: '[[w.bernstein-guns-or-butter]], 442. To check: August Heckscher, *The Arts and the National Government*, S. Doc. No. 28, 88th Cong., 1st sess. (1963) (cited by [[w.bernstein-guns-or-butter]], 442 n.3). Names: Kennedy.'
+    n: '[[w.bernstein-guns-or-butter]], 442; [[w.cq-weekly-report]], Dec. 27, 1963, 2247. Check: the day; CQ dates Heckscher''s report May 29. To check: August Heckscher, *The Arts and the National Government*, S. Doc. No. 28, 88th Cong., 1st sess. (1963) (cited by [[w.bernstein-guns-or-butter]], 442 n.3). Names: Kennedy.'
     src:
       c: 5fe35cfc
       rows:
         - 'w.bernstein-guns-or-butter 442: all'
         - 'via x.1963-05-28.heckscher-the-arts-and-the-national-government: all'
+        - 'w.cq-weekly-report Dec. 27, 1963, 2247: all'
     tags: [name:kennedy-john-f]
     time_range:
       - 1963-05-28T13:00Z
@@ -16076,6 +16197,15 @@ entries:
     c: A letter from Spain, carried by Ambassador Garrigues, indicates a wish to negotiate the base renewal in Washington; State gets a copy June 14.
     n: '[FRUS 1961–63, XIII, doc. 375](https://history.state.gov/historicaldocuments/frus1961-63v13/d375) (n.4). Made public: FRUS 1961–63, XIII (1994). To check: Department of State, Central Files, Def 15–4 Sp-US (cited by FRUS 1961–63, XIII, doc. 375 n.4). Names: Garrigues. Check: the writer of the letter. Check: the place.'
     tags: [name:garrigues-antonio]
+  - id: cal.1963-05-30.open-housing
+    when: May 30
+    date: '1963-05-30'
+    place: sacramento
+    thread: open-housing
+    also: [california]
+    c: Sacramento. CORE members, having marched into the Capitol the day before and laid air mattresses round the Rotunda until assured of a fair-housing bill, stay despite a bomb scare, the State Police saying none will be asked to leave while they do nothing improper; Brown, walking two grandchildren past, chats and thanks them for backing his civil rights bills.
+    n: '[[w.rarick-california-rising]], 264 and n. 34. To check: "Brown Thanks Sit-in Group," San Francisco Chronicle, May 31, 1963, 14 (cited by [[w.rarick-california-rising]], 264 n.34). Names: Brown. Check: the days.'
+    tags: [state:ca, name:brown-edmund-g]
   - id: cal.1963-05-31.mississippi
     when: May 31
     date: '1963-05-31'
@@ -16098,7 +16228,7 @@ entries:
     thread: king
     also: [civil-rights-the-executive]
     c: 'The FBI reports to Robert Kennedy King''s talk with Levison, overheard on the Bureau''s tap on Levison: ask to see the President; if refused, Birmingham''s tactics in other cities.{1} At Kennedy''s request the account goes to the President within hours.{2} King had wired May 30 for a conference with both.{3} June 1, Lee White: no meeting for at least a week.{4}'
-    n: '[[w.garrow-bearing-the-cross]], 264–65; [[w.branch-parting-the-waters]], 816; [[w.thomas-robert-kennedy]], 249 (King to Levison, May 30: "The threat may itself so frighten the president that he will have to do something"; Robert Kennedy told the next day). Check: Branch, 816: King''s telegrams of May 30 ask an audience "to avert an unnecessary national calamity"; Hoover''s couriers warn of King''s hope "to put so much pressure on the President that he will have to sign an Executive Order," made with a "secret member of the Communist Party"; Lee White declines, the President too busy. To check: FBI New York file 100-111180-7-435A, May 28, 1963, FBI file 100-111180-7-435A (cited by [[w.garrow-bearing-the-cross]], 265 n.38); Director to Robert Kennedy and to Kenneth O''Donnell, May 31, 1963, FBI file 100-106670-127, 129; King to Kennedy, May 30, 1963, White House Central Files 363, Kennedy Library; Lee White to King, June 1, 1963, White House Central Files 363, Kennedy Library; FBI New York file 100-111180-9-185A, June 1, 1963; SAC New York to Director, June 4, 1963, FBI file 100-111180-9-185A; 100-106670-132X2 (cited by [[w.garrow-bearing-the-cross]], 265 n.39). Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: Robert F. Kennedy, King, Levison, Kennedy, White.'
+    n: '[[w.garrow-bearing-the-cross]], 264–65; [[w.branch-parting-the-waters]], 816; [[w.thomas-robert-kennedy]], 249 (King to Levison, May 30: "The threat may itself so frighten the president that he will have to do something"; Robert Kennedy told the next day); [[w.sen-church-final-report-book-iii]], 93. Check: Branch, 816: King''s telegrams of May 30 ask an audience "to avert an unnecessary national calamity"; Hoover''s couriers warn of King''s hope "to put so much pressure on the President that he will have to sign an Executive Order," made with a "secret member of the Communist Party"; Lee White declines, the President too busy. To check: FBI New York file 100-111180-7-435A, May 28, 1963, FBI file 100-111180-7-435A (cited by [[w.garrow-bearing-the-cross]], 265 n.38); Director to Robert Kennedy and to Kenneth O''Donnell, May 31, 1963, FBI file 100-106670-127, 129; King to Kennedy, May 30, 1963, White House Central Files 363, Kennedy Library; Lee White to King, June 1, 1963, White House Central Files 363, Kennedy Library; FBI New York file 100-111180-9-185A, June 1, 1963; SAC New York to Director, June 4, 1963, FBI file 100-111180-9-185A; 100-106670-132X2 (cited by [[w.garrow-bearing-the-cross]], 265 n.39). Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: Robert F. Kennedy, King, Levison, Kennedy, White.'
     src:
       c: 686733fa
       rows:
@@ -16114,6 +16244,7 @@ entries:
         - 'via w.branch-parting-the-waters 816 n.4: 4'
         - 'w.thomas-robert-kennedy 249: 1'
         - 'via w.thomas-robert-kennedy 249 n.king-began-talking: 1'
+        - 'w.sen-church-final-report-book-iii 93: 1, 2, 3, 4'
     tags: [name:kennedy-robert-f, name:king-martin-luther-jr, name:levison-stanley-d, name:kennedy-john-f, name:white-lee-c, a:place:birmingham]
     time_range:
       - 1963-05-31T13:00Z
@@ -16186,15 +16317,25 @@ entries:
     when: May
     date: 1963-05
     thread: republican-party
-    c: Nixon announces his move to New York City, to join Mudge, Stern, Baldwin & Todd, in due course a partner.{1} In the months after, he denies "any political motivation."{2} Elmer Bobst of Lambert-Warner clears the way with his law firm, and Donald M. Kendall of Pepsi-Cola gives Nixon the company's legal account, a kind of entrance fee.{3} Rockefeller, Javits and the State party shun him.{4} Woods stays with him as the others of his staff leave.{5}
-    n: '[[w.chester-american-melodrama]], 227; [[w.nixon-rn]], 247–48 ("a few months" after Bobst''s urging, he joins Mudge, Stern, Baldwin, and Todd; a cooperative apartment in Rockefeller''s building); [[w.witcover-resurrection-of-richard-nixon]], 42–43; [[w.buchanan-greatest-comeback]], 20, 30. Names: Nixon, Bobst, Kendall. Check: the day.'
+    c: Nixon announces his move to New York City, to join Mudge, Stern, Baldwin & Todd, in due course a partner.{1} In the months after, he denies "any political motivation."{2} Elmer Bobst of Lambert-Warner clears the way with his law firm, and Donald M. Kendall of Pepsi-Cola gives Nixon the company's legal account, a kind of entrance fee.{3} Rockefeller, Javits and the State party shun him.{4} Woods stays with him as the others of his staff leave.{5} Bobst clears the way with the firm that handles Warner-Lambert's account, Mudge, Stern, Baldwin and Todd, old and conservative; Kendall helps by promising it Pepsi's legal account.{6} Nixon tells questioners that by joining the firm he is "taking the veil politically."{7} The pay is $250,000 a year, the schedule largely his own.{8}
+    n: '[[w.chester-american-melodrama]], 227; [[w.nixon-rn]], 247–48 ("a few months" after Bobst''s urging, he joins Mudge, Stern, Baldwin, and Todd; a cooperative apartment in Rockefeller''s building); [[w.witcover-resurrection-of-richard-nixon]], 42–43; [[w.buchanan-greatest-comeback]], 20, 30; [[w.ambrose-nixon]], vol. 2, 17–18. [[w.aitken-nixon]], ch. 15 at n.7. [[w.farrell-richard-nixon]], 313 (June; the firm; Pepsi-Cola); [[w.black-richard-m-nixon]], 444, 448 (Bobst and Kendall; the firm''s terms; Kendall''s and Bobst''s firm; from "The pay is $250,000 a"). Names: Nixon, Bobst, Kendall. Check: the day.'
     src:
-      c: e03c2805
+      c: cc44a1d8
       rows:
         - 'w.chester-american-melodrama 227: 1, 2'
         - 'w.nixon-rn 247–48: 1'
         - 'w.witcover-resurrection-of-richard-nixon 42–43: 1, 2, 3'
         - 'w.buchanan-greatest-comeback 20, 30: 4, 5'
+        - 'w.ambrose-nixon vol. 2, 17: 6'
+        - 'w.ambrose-nixon vol. 2, 17–18: 1, 2, 3, 4, 5, 6'
+        - 'w.aitken-nixon ch. 15 at n.7: 7'
+        - 'w.farrell-richard-nixon 313: ?'
+        - 'w.black-richard-m-nixon 444: 8'
+        - 'w.black-richard-m-nixon 448: ?'
+    gloss:
+      text:
+        - 'Black (2007): Kissinger''s later claim that Nixon was shunned in New York society is that of one who did not then live there; the Nixons were much in demand. ([[w.black-richard-m-nixon]], 448).'
+      title: Commentary
     tags: [name:nixon-richard-m, state:ny, a:place:new-york-city, name:elmer-bobst, name:kendall-donald-m]
   - id: cal.1963-05.crime-and-hijacking-2
     when: May
@@ -17748,6 +17889,13 @@ entries:
     c: 'The group''s cautions to the emissary and matters to study: commit no aid or arms, spell out no sanctions, support no direct Nasser-Ben-Gurion contact. Weigh both leaders'' interest, the likeliest scheme, incentives, state visits.'
     n: '[FRUS 1961–63, XVIII, doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v18/d261) (Secs. III.E–F). Made public: FRUS 1961–63, XVIII (1995). Names: Nasser, Ben-Gurion.'
     tags: [name:nasser-gamal-abdel, name:ben-gurion-david]
+  - id: cal.1963-05.kenya
+    when: May
+    date: 1963-05
+    thread: kenya
+    also: [britain, africa]
+    c: Kenya holds elections, after which the process toward independence, at a standstill, resumes.
+    n: '[[w.ddf-1962]], II, no. 207, 581 n.8. Check: the days.'
   - id: cal.1963-05.assassination
     when: May
     date: 1963-05
@@ -17804,6 +17952,14 @@ entries:
     c: A decision puts off the design and building of the administrative buildings in southwest Moscow to later years.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 172 n.23 (the editors). See [[cal.1960-06-09.soviet-union-3]]. Check: whether published at the time. Check: the place.'
     tags: [polity:ussr]
+  - id: cal.1963-05.vietnam-saigon
+    when: May
+    date: 1963-05
+    place: hue
+    thread: vietnam-saigon
+    c: Maj. Dang Sy, deputy chief of Thừa Thiên, held responsible for the government attacks on Buddhist demonstrators in Huế on May 8, is relieved of his duties.
+    n: '[FRUS 1964–68, I, doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v01/d152) (n.5, soon after the incident). See [[cal.1963-05-08.vietnam]]. Names: Dang Sy. Check: the day; the note says soon after; and the name.'
+    tags: [name:dang-sy]
   - id: cal.1963-05.bulgaria
     when: May
     date: 1963-05
@@ -17894,3 +18050,19 @@ entries:
     thread: jobs-and-wages
     c: The fiscal 1963 supplemental appropriations law, with $450 million for accelerated public works, after a controversy, limits the money, forest projects excepted, to projects with State or local contributions.
     n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2151, 2152.'
+  - id: cal.1963-05.elections-1964-7
+    when: May
+    date: 1963-05
+    thread: elections-1964
+    also: [republican-party]
+    c: 'Nixon travels the country meeting Republican leaders and holds local press conferences, ridiculing the idea that the move to New York is for anything but the law: not to back Rockefeller, mastermind a draft of Romney or stop Goldwater; no active politics and no endorsement. "I will support whoever is nominated."'
+    n: '[[w.ambrose-nixon]], vol. 2, 22. To check: *Chicago Tribune*, May 16, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 22 n.28). Names: Nixon, Rockefeller, Romney, Goldwater. Check: the days and places.'
+    tags: [ok:fields-place, name:nixon-richard-m, name:rockefeller-nelson, name:romney-george-w, name:goldwater-barry-m]
+  - id: cal.1963-05.elections-1964-8
+    when: May
+    date: 1963-05
+    thread: elections-1964
+    also: [press-and-broadcasting]
+    c: 'By late spring Nixon, with Doubleday and Stephen Hess, takes up a book to rival White''s *The Making of the President, 1960* on the 1964 campaign, Hess and a research staff to cover it, by Hess: more marvelous to have one who has been through it and is no longer a politician explain how the process works. A signing date is set for Nov. 22. Nixon signs for a *Saturday Evening Post* article on foreign policy.'
+    n: '[[w.ambrose-nixon]], vol. 2, 21. To check: Hess, interview (cited by [[w.ambrose-nixon]], vol. 2, 21 nn.23–24). Names: Nixon, Hess, White. Check: the day; the date of the signing of the Post contract.'
+    tags: [name:nixon-richard-m, name:hess-stephen, name:white-theodore-h]

@@ -1,6 +1,6 @@
 # FRUS 1964-68 documents of June 23-26, 1967 (`notes/frus-reading/1967-06-13.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-06-13-sonnet.yaml`: 127 new entries, 1 place key (malta), additive ops on 7 entries in the tree. Witnesses `inbox/witnesses/2026-12-23-frus-1967-06-13-sonnet.yaml` (38 new rows, 2 amendments). New rows in `sources/people.yaml`: alan-b-urwick, carandini, santini, douglas-bravo, roberto-peredo, turcios.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-06-13-sonnet.yaml`: 125 new entries, 1 place key (malta), additive ops on 11 entries (four added by the merger, Dec. 24). Witnesses `inbox/witnesses/2026-12-23-frus-1967-06-13-sonnet.yaml` (38 new rows, 2 amendments). New rows in `sources/people.yaml`: alan-b-urwick, carandini, santini, douglas-bravo, roberto-peredo, turcios.
 
 ## The copy
 
@@ -21,6 +21,9 @@ The tree had no earlier cite of any of the 26 by number. Entries these documents
 | cal.1967-04-20.vietnam-elections-2, cal.1967-05-26.vietnam-elections | V 219 n.4 added as a record |
 | cal.1967-05-07.vietnam-elections | V 219 n.4 added; Check: the note gives May 4 |
 | cal.1967-05-29.vietnam-elections | V 219 n.4 added; Check: the note gives May 30 |
+| cal.1967-06-21.vietnam-diplomacy-2 (06-12) | V 216 n.3 added as a record (Gromyko at the June 21 dinner) |
+| cal.1967-06-14.vietnam-elections-4, -9 (06-9) | V 219 n.4 added as a record (the Guam reminders); Check: the note gives June 15 for Thiệu |
+| cal.1967-06-26.china (06-9) | XVII 157 words added (the same talk, from the memorandum) |
 | cal.1967-03-23.latin-america-bolivia-2 | XXXI 164 added; Check: Rostow gives Mar. 24 |
 | cal.1967-06-23.soviet-union | left as it is; its hours differ from V 216's, noted in a Check on the new entry |
 
@@ -31,7 +34,6 @@ The tree had no earlier cite of any of the 26 by number. Entries these documents
 | The 1953 Atoms-for-Peace speech (XXXIV 166), Eden's 1956 proposal and the Japanese-Soviet ending of war (XIX 321), the 1956-57 Suez settlement (XXI 297), Korea and Algiers recalled | C3: outside the span; each is told where a speaker recalls it |
 | Source notes, drafting and clearance lines, "printed as" and "attached, not printed" pointers | C10: covering papers, their facts used in the cites |
 | The covering notes over XXVII 347 (Pickering) and XXIX 120 (CIA Operations Center) | C10: covering papers |
-| Rostow's place in the June 25 party (XXXI 59 n.2) | already entered in the Glassboro luncheon entry |
 | The arms-control and Middle East discussion V 216 says follows, not printed there | already in the tree (cal.1967-06-23.soviet-union) |
 
 The list was made from a second printing of every document beside the lines written from it.

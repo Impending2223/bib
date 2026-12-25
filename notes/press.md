@@ -228,3 +228,22 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-12-09 | *New York Times* | interview with McCormack | on the succession law and his health | CQ Weekly Report, Dec. 13, 1963, 2165-2167 (interview not read) | cq-1963-12-b
 1962-03-09 | *Le Monde* | article, p. 16 | the accord of the Six's ministers at Brussels, Mar. 5-7 | DDF 1962, I, 127 n.1 | ddf-1962-1-r11
 1961-07-08 | *Newsday* | article, Hoffa interviewed | he would soon control the labor movement, then take over the party that loses in 1964 | [[w.cq-weekly-report]], July 14, 1961, 1237 | cq-1961-07-14
+1961-01 | *Pine Bluff Commercial* | editorial | the Mays plan would snatch three counties from southern Arkansas | [[w.cq-weekly-report]], Jan. 27, 1961, 114
+1961-01 | Arkansas newspapers (most; not named) | comment | the Mays plan the most equitable of the redistricting proposals | [[w.cq-weekly-report]], Jan. 27, 1961, 114
+1961-02 | Washington and other papers (not named) | news stories | McNamara quoted as saying there is no missile gap | [[w.cq-weekly-report]], Feb. 10, 1961, 215 | cq-1961-02-10
+1961-02 | newspapers (not named) | reports | Robert Kennedy rides horseback an hour every morning at McLean | [[w.cq-weekly-report]], Feb. 10, 1961, 235 | cq-1961-02-10
+1961-02-08 | a report from Australia (paper not named) | report | an American scientist: a man in space within six weeks | [[w.cq-weekly-report]], Feb. 10, 1961, 250 | cq-1961-02-10
+1967-06-03 | *The New York Times* | article | Trinh's interview of May 29 with the Japanese | FRUS 1964-68, V, doc. 227, n.8 | frus-1967-06-15
+1967-06 | *The New York Times* | article, about June 25-26 | the United States resuming aid to Israel (McCone's account, June 29) | FRUS 1964-68, XXXIV, doc. 252, para. 16 | frus-1967-06-15
+1967-06 | *Borba* (Belgrade) | article, after June 19 (day not given; Belgrade telegram of June 23) | Milenkovic: Cairo sees only talks and "crucial concessions" can win back the ground | FRUS 1964-68, XIX, doc. 339 | frus-1967-07-1
+1967-07-04 | (U.S. papers not named) | news reports | Lebanon admitting U.S. tourists whose passports are not valid there | FRUS 1964-68, XIX, doc. 341 | frus-1967-07-1
+1967-07-13 | (papers not named) | reports, by July 13 | the West German defense budget and troop cuts | FRUS 1964-68, XV, doc. 220 | frus-1967-07-4
+1967-07-13 | (papers not named) | stories, by July 13 | that the United States did not consult on the aircraft rotation | FRUS 1964-68, XV, doc. 220 | frus-1967-07-4
+1967-07-13 | (papers of various parts of the world, not named) | much published, by July 13 | Britain's long-term intentions east of Suez (Wilson's account) | FRUS 1964-68, XII, doc. 273 | frus-1967-07-4
+1967-07-21 | CBS | broadcast, morning | Daniel Schorr on Arthur Schlesinger's letter about the Alliluyeva book | FRUS 1964-68, XIV, doc. 243 | frus-1967-07-6
+1967-07-21 | *New York Times* | worry, reported (not an item) | its Moscow correspondents might be expelled if it serializes the book | FRUS 1964-68, XIV, doc. 243 | frus-1967-07-6
+1964-05-04 | *Izvestiia* | interview | Khrushchev supports Makarios on Cyprus | FRUS 1964-68, XVI, doc. 39 n.4 (not read) | frus-1964-05-2
+1964-05-05 | *New York Times* | article (Tad Szulc) | Moscoso's resignation; Latin American disillusionment with the Alliance | FRUS 1964-68, XXXI, doc. 12 n.2 | frus-1964-05-2
+1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
+1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
+1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3

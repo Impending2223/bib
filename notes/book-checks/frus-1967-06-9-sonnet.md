@@ -25,7 +25,6 @@ Made by reading each document and its notes against its entries. Classification,
 | XIX, doc. 297 | June 14 | passages and detailed discussion omitted or not declassified | C10, not in the source |
 | XIX, doc. 298 | June 15 | the Vietnam portion, paragraph 7 | C10, not in the source |
 | XXVII, doc. 206 | June 15 | telegrams from Bangkok and Vientiane, not attached | C10, not in the source |
-| XIX, doc. 287 | June 14 | marginal jottings ("Press?", "Morris doing", a list of countries by the last lines) with no statement | C10, no act or statement to tell |
 
 ## Leads
 

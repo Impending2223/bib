@@ -1,0 +1,266 @@
+patch: 2026-12-23-ddf-1962-2-r10-merge
+by: merger of ddf-1962-2-r10 (DDF 1962, II, nos. 212-214, 217, 218)
+ops:
+- add:
+    entry:
+      id: cal.1962-10.africa-algeria-morocco-4
+      when: Oct., late
+      date: 1962-10
+      at: after 1962-10-21
+      thread: africa-algeria-morocco
+      also:
+      - france
+      c: By late October some 610,000 are estimated to have been repatriated from Algeria and about 220,000 to remain. The exodus of the Europeans, massive and quickest from April to August, has seemed to go on much more slowly since.
+      n: '[[w.ddf-1962]], II, no. 212, 590 n.2 (the editors'' figures). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-12-27.africa-algeria-morocco]].'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1962-12-31.vietnam-10
+      when: Dec. 31
+      date: '1962-12-31'
+      place: saigon
+      thread: vietnam
+      part_of: cal.1962-12-31.vietnam-3
+      follows:
+      - cal.1962-12-31.vietnam-7
+      c: 'Lalouette: the argument over losses shows how murderous the war is, not how it will end. Government losses often follow the regular army into sectors it had not entered; Viet Cong aggressiveness often answers the strategic hamlets, which, carried through, would weigh on the rebellion''s fate.'
+      n: '[[w.ddf-1962]], II, no. 218, 609. Made public: [[w.ddf-1962]] (1999). Names: Lalouette. The order: after [[cal.1962-12-31.vietnam-7]], the printed order alone ([[w.ddf-1962]], II, no. 218, 609).'
+      tags:
+      - name:lalouette-roger
+- add:
+    entry:
+      id: cal.1962-12-29.britain-2
+      when: Dec. 29
+      date: '1962-12-29'
+      place: palm-beach
+      thread: britain
+      also:
+      - european-community
+      - europe-and-the-alliance
+      part_of: cal.1962-12-29.europe-and-the-alliance
+      follows:
+      - cal.1962-12-29.britain
+      c: Alphand answers Kennedy that France by no means wishes the Common Market talks to fail, but they must not destroy the Six's agreements, so hard won, which the British accept in principle and in daily negotiation undo with exception clauses. Britain seems not yet to have grasped the Community's rules; whether it can convert in time to save the governing party and its policy, none can say.
+      n: '[[w.ddf-1962]], II, no. 217, 606. Made public: [[w.ddf-1962]] (1999). Names: Alphand, Kennedy. The order: after [[cal.1962-12-29.britain]], the printed order alone ([[w.ddf-1962]], II, no. 217, 606).'
+      tags:
+      - name:alphand-herve
+      - name:kennedy-john-f
+- add-words:
+    id: cal.1962-07-19.tunisia
+    after: He will fix an evacuation date as soon as he can, the forces then to leave very fast, so no conversion timetable.
+    words: By the Quai d'Orsay's Tunisia section, the evacuation is to come within a reasonable time.
+    item: '[[w.ddf-1962]], II, no. 214, 594'
+- tag:
+    id: cal.1962-07-19.tunisia
+    remove:
+    - name:pompidou-georges-j-r
+    - name:bourguiba-habib-ben-ali
+    - ok:fields-place
+- cite:
+    id: cal.1962-07-19.tunisia-2
+    item: '[[w.ddf-1962]], II, no. 214, 594 (the outlying installations)'
+- cite:
+    id: cal.1962-07-19.tunisia-3
+    item: '[[w.ddf-1962]], II, no. 214, 594 (Couve''s confirming of the position)'
+- add-words:
+    id: cal.1962-07-20.tunisia
+    after: the same subjects.
+    words: By the Quai d'Orsay's Tunisia section, he confirms de Gaulle's position to him.
+    item: '[[w.ddf-1962]], II, no. 214, 594'
+- tag:
+    id: cal.1962-07-20.tunisia
+    add:
+    - name:de-gaulle-charles
+- add-words:
+    id: cal.1962-07-20.africa
+    after: At 16:30 Ladgham tells Couve de Murville that his government agrees to restore relations at once at ambassador level; on Bizerte it notes what was said and trusts de Gaulle.
+    words: He no longer raises the outlying installations.
+    item: '[[w.ddf-1962]], II, no. 214, 594'
+- tag:
+    id: cal.1962-07-20.africa
+    remove:
+    - ok:fields-place
+- cite:
+    id: cal.1962-09-03.tunisia
+    item: '[[w.ddf-1962]], II, no. 214, 595'
+- cite:
+    id: cal.1962-10-04.tunisia
+    item: '[[w.ddf-1962]], II, no. 214, 595 and n.2 (the arrival calls)'
+- edit:
+    id: cal.1962-10-04.tunisia-3
+    base: 0467e199
+    set:
+      part_of: cal.1962-10-04.tunisia
+      tags:
+      - name:sadok-mokkadem
+      c: Mokkadem, by the Quai d'Orsay's Tunisia section, makes his arrival calls on the secretary-general and the political director; he puts the outlying installations at five or six, outside the base's two main zones, their military use pointless under the new Franco-Tunisian trust, and stresses turning the Menzel-Bourguiba arsenal into an industrial centre with French technical help.
+    kind: reword
+- edit:
+    id: cal.1962-08-29.tunisia
+    base: c05d9062
+    set:
+      place: tunis
+      tags:
+      - name:bourguiba-habib-ben-ali
+      - name:jean-sauvagnargues
+- check:
+    id: cal.1962-08-29.tunisia
+    text: 'Check: the place.'
+- edit:
+    id: cal.1962-12-22.tunisia
+    base: 8d6377a3
+    set:
+      place: tunis
+      tags:
+      - name:bourguiba-habib-ben-ali
+- check:
+    id: cal.1962-12-22.tunisia
+    text: 'Check: the place.'
+- edit:
+    id: cal.1962-12-28.france
+    base: e4546390
+    set:
+      place: paris
+      tags:
+      - name:pierre-gallois
+      - name:taylor-maxwell
+- check:
+    id: cal.1962-12-28.france
+    text: 'Check: the place.'
+- edit:
+    id: cal.1962-12-26.britain
+    base: 65cd4e4b
+    set:
+      place: london
+      tags: []
+- check:
+    id: cal.1962-12-26.britain
+    text: 'Check: the place.'
+- check:
+    id: cal.1962-12-27.congo-2
+    text: 'Check: the place, the page saying only a road in Rhodesia.'
+- add-words:
+    id: cal.1962-12-24.congo-2
+    after: Africans flee to their townships, Europeans carry on downtown; the UN seals the Golf quarter and the town's exits.
+    words: De Beauvais cannot get home until evening.
+    item: '[[w.ddf-1962]], II, no. 213, 592'
+- add-words:
+    id: cal.1962-12-24.congo-2
+    after: Mathu, until now conciliatory, spends the réveillon with Tshombe.
+    words: He is a Bantu like Tshombe and speaks with him in Swahili.
+    item: '[[w.ddf-1962]], II, no. 213, 593'
+- tag:
+    id: cal.1962-12-24.congo-2
+    add:
+    - name:de-beauvais
+- add-words:
+    id: cal.1962-12-27.congo-3
+    after: Katangans show sympathy at the British and French consulates, hoping those powers will keep central Africa from becoming a battlefield.
+    words: His American colleague had warned him of a new conflict.
+    item: '[[w.ddf-1962]], II, no. 213, 593'
+- edit:
+    id: cal.1962-12-26.congo
+    base: b8db1ba2
+    set:
+      time_band: morning
+      time_range:
+      - 1962-12-26T04:00Z
+      - 1962-12-26T10:00Z
+      time_zone: Africa/Lubumbashi
+- add-words:
+    id: cal.1962-12-29.europe-and-the-alliance
+    after: 'Palm Beach. Kennedy lunches alone with Alphand on his yacht, at length on Nassau and the offer in his last message to de Gaulle: to help Britain and France to an effective atomic force, for the Alliance or alone where their supreme interests are threatened, and to discourage other Atlantic powers from building their own, to him a danger to peace; an "opening", a sort of framework he hopes France will examine and discuss.'
+    words: They also take up Britain's and France's own use of Polaris, a multilateral force, France's atomic position, Gallois's article, Macmillan's fate and the Common Market talks.
+    item: '[[w.ddf-1962]], II, no. 217, 604–06'
+- tag:
+    id: cal.1962-12-29.europe-and-the-alliance-5
+    add:
+    - name:ormsby-gore-david
+- follows:
+    id: cal.1962-12-29.europe-and-the-alliance-2
+    add:
+    - cal.1962-12-29.europe-and-the-alliance-5
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 217, 605)
+- follows:
+    id: cal.1962-12-29.europe-and-the-alliance-3
+    add:
+    - cal.1962-12-29.europe-and-the-alliance-2
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 217, 605–06)
+- follows:
+    id: cal.1962-12-29.europe-and-the-alliance-4
+    add:
+    - cal.1962-12-29.europe-and-the-alliance-3
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 217, 606)
+- follows:
+    id: cal.1962-12-29.britain
+    add:
+    - cal.1962-12-29.europe-and-the-alliance-4
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 217, 606)
+- edit:
+    id: cal.1962-12-31.vietnam-3
+    base: 1d8e0365
+    set:
+      c: 'Lalouette''s year-end review: a year has deeply changed the army and political organization, but December changed little: the Viet Cong at times seem less active, yet remain numerous, well led and armed. American support secures Saigon against defeat, but it fears American weariness and an ear in U.S. opinion for neutralization; frictions exist. The aid cannot yet be judged; perhaps it has made the communists give up conquest by arms for forcing talks on neutralization. The effort will likely go on; failing firmer government control in 1963, the United States might revise policy against the South''s wishes. Foreign observers see a drawn-out war carrying ever heavier political consequences. The dispatch also gives the forces, the strategic hamlets, American aid, the budget, the year''s operations and losses, and Diệm''s New Year message.'
+      n: '[[w.ddf-1962]], II, no. 218, 607 and 609–10. Made public: [[w.ddf-1962]] (1999). Names: Lalouette, Diệm.'
+      tags:
+      - name:lalouette-roger
+      - name:ngo-dinh-diem
+    kind: expand
+- edit:
+    id: cal.1962-12-31.vietnam-4
+    base: f4f2d34a
+    set:
+      part_of: cal.1962-12-31.vietnam-3
+- edit:
+    id: cal.1962-12-31.vietnam-9
+    base: 027ff816
+    set:
+      part_of: cal.1962-12-31.vietnam-3
+      n: '[[w.ddf-1962]], II, no. 218, 608. Made public: [[w.ddf-1962]] (1999). Names: Lalouette.'
+- edit:
+    id: cal.1962-12-31.vietnam-5
+    base: 455fcfaa
+    set:
+      part_of: cal.1962-12-31.vietnam-3
+- edit:
+    id: cal.1962-12-31.vietnam-6
+    base: 0f476647
+    set:
+      part_of: cal.1962-12-31.vietnam-3
+- edit:
+    id: cal.1962-12-31.vietnam-7
+    base: 3c339abd
+    set:
+      part_of: cal.1962-12-31.vietnam-3
+      n: '[[w.ddf-1962]], II, no. 218, 609. Made public: [[w.ddf-1962]] (1999). Names: Lalouette.'
+- edit:
+    id: cal.1962-12-31.vietnam-8
+    base: c3d744fa
+    set:
+      part_of: cal.1962-12-31.vietnam-3
+- follows:
+    id: cal.1962-12-31.vietnam-9
+    add:
+    - cal.1962-12-31.vietnam-4
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 218, 608)
+- follows:
+    id: cal.1962-12-31.vietnam-5
+    add:
+    - cal.1962-12-31.vietnam-9
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 218, 607–08)
+- follows:
+    id: cal.1962-12-31.vietnam-6
+    add:
+    - cal.1962-12-31.vietnam-5
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 218, 608–09)
+- follows:
+    id: cal.1962-12-31.vietnam-7
+    add:
+    - cal.1962-12-31.vietnam-6
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 218, 609)
+- follows:
+    id: cal.1962-12-31.vietnam-8
+    add:
+    - cal.1962-12-31.vietnam-7
+    basis: the printed order alone ([[w.ddf-1962]], II, no. 218, 610)
