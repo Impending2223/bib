@@ -10,6 +10,10 @@ STYLE
  4. Packed: a dict of finished pages, each kept compressed until it is taken: the Names pages, 800 MB of them, made one
     process of 7.5 GB, and the build was killed for want of memory (Dec. 24, 2026). Hand a worker the page's name, and
     let it take the page itself.
+ 5. A worker is renewed: it does a share of the tasks (a sixth of its part) and goes, and another is forked. What the
+    workers share with this process is copied into each as it is used, a gigabyte a worker over a long stage; a new one
+    starts with none of it (Dec. 25, 2026: GitHub's machine was lost for want of memory in the Names pages).
+ 6. A worker killed (the machine out of memory) stops the build with an error; a Pool alone would wait for it for ever.
 """
 import gc
 import multiprocessing
@@ -18,6 +22,7 @@ import zlib
 
 _WORK = None          # (fn, items) for the workers forked
 _IN = False           # this process is a worker
+RENEW = 6             # STYLE 5: the workers forked, one after another, in each one's place
 
 
 def jobs():
@@ -29,9 +34,25 @@ def jobs():
         return os.cpu_count() or 1
 
 
-def _start():
-    global _IN
-    _IN = True
+def _start(work):
+    global _IN, _WORK
+    _IN, _WORK = True, work
+
+
+def _come(pool, it):
+    """The results as they come; an error once a worker has been killed (STYLE 6)."""
+    seen = {}
+    while True:
+        seen.update((p.pid, p) for p in list(pool._pool))
+        try:
+            yield it.next(timeout=5)
+        except StopIteration:
+            return
+        except multiprocessing.TimeoutError:
+            for p in seen.values():
+                if p.exitcode not in (None, 0):
+                    raise RuntimeError(f"par: a worker was killed (exit code {p.exitcode}): the machine was most likely "
+                                       "out of memory (BIB_JOBS=2 needs less)") from None
 
 
 def _some(r):
@@ -42,23 +63,20 @@ def _some(r):
 def each(fn, items, chunk=1):
     """STYLE 1, each result as soon as it and those before it are ready. chunk: so many neighbouring items a task (many
     small ones)."""
-    global _WORK
     items = list(items)
     n = min(jobs(), (len(items) + chunk - 1) // chunk)
     if n <= 1:
         yield from map(fn, items)
         return
-    held, _WORK = _WORK, (fn, items)
+    tasks = [(i, i + chunk) for i in range(0, len(items), chunk)]
     gc.collect()
     gc.freeze()                    # the workers' collector leaves what they share alone: its pages stay shared
-    try:
-        with multiprocessing.get_context("fork").Pool(n, _start) as pool:
-            _WORK = held           # the workers have it
-            for xs in pool.imap(_some, [(i, i + chunk) for i in range(0, len(items), chunk)]):
+    try:                           # the work is handed to each worker at its fork, not sent
+        with multiprocessing.get_context("fork").Pool(n, _start, ((fn, items),), -(-len(tasks) // (n * RENEW))) as pool:
+            for xs in _come(pool, pool.imap(_some, tasks)):
                 yield from xs
     finally:
         gc.unfreeze()
-        _WORK = held
 
 
 def spread(fn, items, chunk=1):

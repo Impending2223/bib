@@ -9,12 +9,32 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read          # the build fetches the patch pages the other job made
   pages: write
   id-token: write
 concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
+  # patches.html (the calendar patches, tools/bib/patchpages.py), on a machine of its own: it holds 5 to 7 GB, and beside
+  # the build it left GitHub's machine without memory (Dec. 24, 2026: the site did not publish)
+  patches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the whole history: the patch pages read each patch's commits
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: PYTHONPATH=tools python3 -m bib.patchpages "$RUNNER_TEMP/patches" --jobs 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: patches
+          path: ${{ runner.temp }}/patches
+          retention-days: 1
+          if-no-files-found: error
   build:
     runs-on: ubuntu-latest
     steps:
@@ -30,14 +50,23 @@ jobs:
       - run: python -m pytest -q -m "not slow"
         timeout-minutes: 5
       - run: ./bib check
-      # check has passed (the step above stops the job on an error): the build need not run it again. patches.html
-      # (the calendar patches, tools/bib/patchpages.py) is made beside the build; if it fails, the site goes up without it
-      - run: |
-          PYTHONPATH=tools python3 -m bib.patchpages "$RUNNER_TEMP/patches" --jobs 2 > "$RUNNER_TEMP/patches.log" 2>&1 &
-          patches=$!
-          ./bib build --force
-          if wait $patches; then cp -r "$RUNNER_TEMP/patches/." build/; else echo "::warning::patches.html was not made"; fi
-          cat "$RUNNER_TEMP/patches.log"
+      # check has passed (the step above stops the job on an error): the build need not run it again
+      - run: ./bib build --force
+      # the patch pages from the job above, most often done long before; if they fail there or do not come within 40
+      # minutes, they are made here, the build being over; if that fails too, the site goes up without them
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/patches"
+          for i in $(seq 1 80); do
+            s=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.name=="patches") | .status + " " + (.conclusion // "")' || true)
+            case "$s" in completed*) break;; esac
+            sleep 30
+          done
+          echo "the patches job: $s"
+          gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n patches -D "$RUNNER_TEMP/patches" ||
+            PYTHONPATH=tools python3 -m bib.patchpages "$RUNNER_TEMP/patches" --jobs 2 || true
+          if [ -f "$RUNNER_TEMP/patches/patches.html" ]; then cp -r "$RUNNER_TEMP/patches/." build/; else echo "::warning::patches.html was not made"; fi
       # warnings only (S17): a stale README or a page over budget shows in the run's log; the deploy goes on
       - run: ./bib readme --check
         continue-on-error: true
