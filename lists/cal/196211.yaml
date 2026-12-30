@@ -369,6 +369,14 @@ entries:
     c: 'At the Nov. 1 anniversary in the Oases the prefect speaks moderately, the A.N.P.''s representative attacks the French army: independence will be total only when the last French soldier has left, and its presence threatens everyone.'
     n: '[[w.ddf-1962]], II, no. 196, 526. Check: the place.'
     tags: [a:polity:fr]
+  - id: cal.1962-11-01.greece
+    when: Nov. 1
+    date: '1962-11-01'
+    thread: greece
+    also: [european-community]
+    c: Greece's association agreement with the EEC comes into force.
+    n: '[[w.ddf-1962]], II, no. 191, 503 n.3.'
+    tags: [a:polity:gr]
   - id: cal.1962-11-02.missile-crisis
     when: Nov. 2
     date: '1962-11-02'
@@ -1053,6 +1061,15 @@ entries:
     c: 'Algiers: Ben Bella tells a press conference the French bases were provided for by Évian, but Algeria cannot accept nuclear experiments there, being against those of the U.S.S.R. and the United States.'
     n: '[[w.ddf-1962]], II, no. 196, 525 n.1. Names: Ben Bella.'
     tags: [name:ben-bella-ahmed, a:place:algiers, a:place:evian, a:polity:dz, a:polity:us]
+  - id: cal.1962-11-03.yugoslavia
+    when: Nov. 3
+    date: '1962-11-03'
+    place: bonn
+    thread: yugoslavia
+    also: [west-germany, france]
+    c: The French embassy in Bonn reports on Belgrade's attitude to German problems, and to the Federal Republic in particular.
+    n: '[[w.ddf-1962]], II, no. 145, 397 n.2. Telegrams 5503–11, not printed: the subject only. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:place:bonn, a:place:belgrade, a:polity:de, a:polity:fr]
   - id: cal.1962-11-04.missile-crisis
     when: Nov. 4
     date: '1962-11-04'
@@ -1177,17 +1194,18 @@ entries:
     date: '1962-11-05'
     thread: india
     also: [soviet-union, china]
-    c: '*Pravda* reverses the Soviet line on the border war, saying nothing of Peking''s claims: "It is necessary to cease fire and sit down at the round table of negotiations without setting any terms."{1} The MiG-21s for India to be delivered after all, and 1.5 million tons of refined petroleum.{2}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 497; [[w.macfarquhar-origins-of-the-cultural]], III, 317 (Moscow resumes neutrality; the MiG-21 sales to India, confirmed before Nov. 21, proceed only after the Chinese cease-fire); [[w.chang-friends-and-enemies]], 235 (in November Moscow takes a neutral attitude to China''s border fight with India). To check: Seymour Topping, "Soviet Indicates a Return to Neutrality on India," [*New York Times*, Nov. 6, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/06/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 497 n.24); [[w.dallin-diversity-in-international-communism]], 660 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 317 n.113); Hilsman to Rusk, Nov. 20, 1962, Hilsman Papers, box 1, India-Sino-Indian Border Clash, 1962 (cited by [[w.chang-friends-and-enemies]], 235 n.12a).'
+    c: '*Pravda* reverses the Soviet line on the border war, saying nothing of Peking''s claims: "It is necessary to cease fire and sit down at the round table of negotiations without setting any terms."{1} The MiG-21s for India to be delivered after all, and 1.5 million tons of refined petroleum.{2} Dejean, who also comments on the Oct. 25 article, sees the call for moderation as easier for Peking, which holds gains, than for New Delhi to accept.{3}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 497; [[w.macfarquhar-origins-of-the-cultural]], III, 317 (Moscow resumes neutrality; the MiG-21 sales to India, confirmed before Nov. 21, proceed only after the Chinese cease-fire); [[w.chang-friends-and-enemies]], 235 (in November Moscow takes a neutral attitude to China''s border fight with India); [[w.ddf-1962]], II, no. 158, 429 n.1 and 430 n.1. To check: Seymour Topping, "Soviet Indicates a Return to Neutrality on India," [*New York Times*, Nov. 6, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/06/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 497 n.24); [[w.dallin-diversity-in-international-communism]], 660 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 317 n.113); Hilsman to Rusk, Nov. 20, 1962, Hilsman Papers, box 1, India-Sino-Indian Border Clash, 1962 (cited by [[w.chang-friends-and-enemies]], 235 n.12a). Names: Dejean.'
     src:
-      c: 036521a4
+      c: e0ae6a73
       rows:
         - 'w.fursenko-khrushchevs-cold-war 497: 1, 2'
         - 'via x.2006.kcw-p497-south-asia: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 317: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 317 n.113: 2'
         - 'w.chang-friends-and-enemies 235: ?'
-    tags: [a:place:peking, a:polity:in, a:polity:ussr]
+        - 'w.ddf-1962 II, no. 158, 429 n.1 and 430 n.1: 3'
+    tags: [a:place:peking, a:polity:in, a:polity:ussr, name:dejean-maurice, a:place:new-delhi]
     time_range:
       - 1962-11-05T02:00Z
       - 1962-11-05T05:00Z
@@ -1417,7 +1435,7 @@ entries:
     thread: bulgaria
     also: [soviet-union, china-leadership, comecon]
     c: 'The Bulgarian Communist Party''s Eighth Congress opens (to Nov. 14).{1} Zhivkov''s report attacks Albania and, in veiled words, the CCP.{2} Suslov heads the CPSU delegation, Wu Xiuquan the CCP''s.{3} At the opening, Zhivkov backs the Soviet Union on Cuba without reservation: thanks to it the danger of thermonuclear war was removed.{4}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 505, 507–08 (the Bulgarian congress, "Nov. 5 to 14"; Wu: "planned" by the CPSU delegation, the congress heats step by step, and some brother parties'' and Bulgarian delegates name the CCP in attack; the first of five congresses (Bulgarian, Hungarian, Czechoslovak, Italian, East German), Nov. 1962 to Jan. 1963; Zhao Yimin led the delegation to the Italian, Wu Xiuquan the other four, both deputy heads of the Liaison Department); [[w.macfarquhar-origins-of-the-cultural]], III, 318 (at the Bulgarian congress many open attacks on the Albanian party and veiled ones on the CCP, a few delegations naming it; the North Korean, Burmese and Malayan parties side with the CCP); [[w.mao-zedong-zhuan]], V, ch. 71 (the Bulgarian Communist Party''s Eighth Congress, Nov. 1962, the first of the party congresses to attack the CCP by name). [[w.qian-xiangli-lishi-de-bianju]], 339 (Bulgarian congress Nov. 5–14; of 64 delegations 20 criticize Albania); [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.ddf-1962]], II, no. 146, 402 n.3. Check: Qian Xiangli, 7, has the host parties of the autumn congresses criticize the CCP by name; the line has Zhivkov''s attack on the CCP veiled. To check: [[w.dallin-diversity-in-international-communism]], 661 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 318 n.115). Names: Zhivkov, Suslov, Wu Xiuquan.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 505, 507–08 (the Bulgarian congress, "Nov. 5 to 14"; Wu: "planned" by the CPSU delegation, the congress heats step by step, and some brother parties'' and Bulgarian delegates name the CCP in attack; the first of five congresses (Bulgarian, Hungarian, Czechoslovak, Italian, East German), Nov. 1962 to Jan. 1963; Zhao Yimin led the delegation to the Italian, Wu Xiuquan the other four, both deputy heads of the Liaison Department); [[w.macfarquhar-origins-of-the-cultural]], III, 318 (at the Bulgarian congress many open attacks on the Albanian party and veiled ones on the CCP, a few delegations naming it; the North Korean, Burmese and Malayan parties side with the CCP); [[w.mao-zedong-zhuan]], V, ch. 71 (the Bulgarian Communist Party''s Eighth Congress, Nov. 1962, the first of the party congresses to attack the CCP by name). [[w.qian-xiangli-lishi-de-bianju]], 339 (Bulgarian congress Nov. 5–14; of 64 delegations 20 criticize Albania); [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.ddf-1962]], II, no. 146, 402 n.3. [[w.ddf-1962]], II, no. 145, 398 n.2 (the opening at Sofia). Check: Qian Xiangli, 7, has the host parties of the autumn congresses criticize the CCP by name; the line has Zhivkov''s attack on the CCP veiled. To check: [[w.dallin-diversity-in-international-communism]], 661 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 318 n.115). Names: Zhivkov, Suslov, Wu Xiuquan.'
     src:
       c: 8f86b95c
       rows:
@@ -1428,6 +1446,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 339: ?'
         - 'w.qian-xiangli-lishi-de-bianju 7: 1'
         - 'w.ddf-1962 II, no. 146, 402 n.3: 4'
+        - 'w.ddf-1962 II, no. 145, 398 n.2: 1'
     tags: [polity:prc, name:zhivkov-todor, name:suslov-mikhail-a, name:wu-xiuquan, a:polity:al, a:polity:ussr, a:polity:cu]
   - id: cal.1962-11-05.china
     when: Nov. 5
@@ -1890,6 +1909,15 @@ entries:
     c: 'Present: Brezhnev, Kirilenko, Kozlov, Kosygin, Kuusinen, Polyansky, Grishin and the secretaries Demichev, Ilyichev and Ponomarev; Khrushchev presides (the editors).'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1113 n.1 (the editors: those present). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1113 n.1 (2003). Names: Brezhnev, Kirilenko, Kozlov, Kosygin, Kuusinen, Polyansky, Grishin, Demichev, Ilyichev, Ponomarev, Khrushchev.'
     tags: [name:brezhnev-leonid, name:kirilenko-andrei-p, name:kozlov-frol-r, name:kosygin-aleksei, name:kuusinen-otto-v, name:polyansky-dmitri-s, name:grishin, name:demichev-pyotr-n, name:ilyichev, name:ponomarev-boris-n, name:khrushchev-nikita-s, vis:only:ussr]
+  - id: cal.1962-11-05.bulgaria
+    when: Nov. 5
+    date: '1962-11-05'
+    place: sofia
+    thread: bulgaria
+    part_of: cal.1962-11-05.soviet-union
+    c: Sofia. At the Eighth Party Congress Zhivkov announces that several leaders, among them Prime Minister Anton Yugov and Vice-Premier Georgi Tsankov, are removed from the party's leading bodies. Chervenkov is also expelled from the party, in the name of the fight against the cult of personality.
+    n: '[[w.ddf-1962]], II, no. 145, 398 n.2. Names: Chervenkov, Tsankov, Yugov, Zhivkov. Check: the day of the announcement; the note dates the congress''s opening Nov. 5.'
+    tags: [name:valko-chervenkov, name:georgi-tsankov, name:yugov, name:zhivkov-todor, a:place:sofia]
   - id: cal.1962-11-06.elections-1962
     when: Nov. 6
     date: '1962-11-06'
@@ -2439,9 +2467,14 @@ entries:
     date: '1962-11-06'
     thread: middle-east-yemen
     also: [egypt, saudi-arabia]
-    c: Saudi Arabia breaks relations with the UAR. Faisal's ten-point program of reform, slavery abolished (Check).
-    n: '[FRUS 1961–63, XVIII: Near East, 1962–63, doc. 91](https://history.state.gov/historicaldocuments/frus1961-63v18/d91) (Rusk to the Embassy, Nov. 7: the "disruption SAG-UAR relations"; the United States "pleased at evidence of serious intent carry out reforms"). See [[cal.1962-11-02.middle-east]]. Names: Faisal ibn Abd al-Aziz Al Saud.'
-    tags: [name:faisal-ibn-abd-al-aziz-al-saud, a:polity:sa, a:polity:ye]
+    c: Saudi Arabia breaks relations with the UAR. Faisal's ten-point program of reform, slavery abolished (Check).{1} The break comes after Egyptian planes and ships have bombarded Saudi ports.{2}
+    n: '[FRUS 1961–63, XVIII: Near East, 1962–63, doc. 91](https://history.state.gov/historicaldocuments/frus1961-63v18/d91) (Rusk to the Embassy, Nov. 7: the "disruption SAG-UAR relations"; the United States "pleased at evidence of serious intent carry out reforms"). [[w.ddf-1962]], II, no. 154, 421 n.1. See [[cal.1962-11-02.middle-east]]. Names: Faisal ibn Abd al-Aziz Al Saud.'
+    src:
+      c: a50d5460
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d91: 1'
+        - 'w.ddf-1962 II, no. 154, 421 n.1: 2'
+    tags: [name:faisal-ibn-abd-al-aziz-al-saud, a:polity:sa, a:polity:ye, a:polity:uar]
   - id: cal.1962-11-06.governors-ia
     when: Nov. 6
     date: '1962-11-06'
@@ -3032,9 +3065,15 @@ entries:
     date: '1962-11-06'
     place: moscow
     thread: soviet-union
-    also: [berlin-and-vienna, missile-crisis-settlement]
-    c: 'Moscow, the eve of the revolution anniversary: Kosygin attacks West German armament, Berlin as a NATO base, and revanchism seeking a new Greater Germany; cites Adenauer''s saying a separate treaty would be an unfriendly act; speaks only of a possible peace settlement. In the Cuban crisis, he says, "the one and the other sides made concessions" and showed composure and a sense of responsibility.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 437, 1865 n.9 (the editors quote Groepper''s telegram; the speech is in *DzD* IV/8, 1405); [[w.ddf-1962]], II, no. 149, 408 n.3. Names: Kosygin, Adenauer.'
+    also: [berlin-and-vienna, missile-crisis-settlement, india]
+    c: 'Moscow, the eve of the revolution anniversary: Kosygin attacks West German armament, Berlin as a NATO base, and revanchism seeking a new Greater Germany; cites Adenauer''s saying a separate treaty would be an unfriendly act; speaks only of a possible peace settlement. In the Cuban crisis, he says, "the one and the other sides made concessions" and showed composure and a sense of responsibility.{1} He calls too for a just and reasonable settlement of the Sino-Indian dispute, and alludes to the activity of "antidemocratic Indian circles".{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 437, 1865 n.9 (the editors quote Groepper''s telegram; the speech is in *DzD* IV/8, 1405); [[w.ddf-1962]], II, no. 149, 408 n.3. [[w.ddf-1962]], II, no. 158, 430 n.2. Names: Kosygin, Adenauer.'
+    src:
+      c: 306f77ae
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 437, 1865 n.9: ?'
+        - 'w.ddf-1962 II, no. 149, 408 n.3: 1'
+        - 'w.ddf-1962 II, no. 158, 430 n.2: 2'
     tags: [polity:ussr, name:kosygin-aleksei, name:adenauer-konrad, a:place:moscow, a:place:berlin, a:polity:de, a:polity:cu]
     aliases: [cal.1962-11-06.soviet-union-2]
   - id: cal.1962-11-06.berlin-and-vienna
@@ -5689,6 +5728,64 @@ entries:
     c: A letter of the historian Gabriel Kolko in the *New York Times* argues that American policy in 1959 and 1960 pushed Cuba into the Soviet camp; Kennedy reads it and asks Schlesinger for comment.
     n: '[[w.gellman-president-and-the-apprentice]], 559. To check: *New York Times*, Nov. 9, 1962 (cited by [[w.gellman-president-and-the-apprentice]], 559). Names: Kolko, Kennedy, Schlesinger.'
     tags: [name:gabriel-kolko, name:kennedy-john-f, name:schlesinger-arthur-m-jr, a:polity:cu, a:polity:ussr]
+  - id: cal.1962-11-09.yugoslavia-2
+    when: Nov. 9
+    date: '1962-11-09'
+    place: belgrade
+    thread: yugoslavia
+    also: [france, africa-algeria-morocco]
+    c: Belgrade. Binoche, the French ambassador, has a long talk with Nikezić, the new Under-Secretary of State for Foreign Affairs, who will also stand in for the Foreign Secretary when he is away. Nikezić asks about French relations with North Africa. The size of French aid there, above all to Algeria, seems to surprise him, and Algeria's course to surprise if not disappoint him. He seems to question the near-term trade openings there, and whether Yugoslav economic help, plainly short of the needs, should be coordinated with other countries'. They also speak of West Germany and Bulgaria.
+    n: '[[w.ddf-1962]], II, no. 145, 397 (the talk "yesterday", told on Nov. 10). Binoche calls the reflections disillusioned but perhaps passing. Made public: [[w.ddf-1962]] (1999). Names: Binoche, Nikezić.'
+    tags: [name:jean-binoche, name:nikezic-marko, a:place:belgrade, a:polity:dz, a:polity:de, a:polity:bg]
+  - id: cal.1962-11-09.yugoslavia-3
+    when: Nov. 9
+    date: '1962-11-09'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany, france]
+    part_of: cal.1962-11-09.yugoslavia-2
+    c: 'On West Germany, Binoche mentions Margerie''s talk with the political director of the Auswärtiges Amt. Nikezić is glad that Yugoslav requests find some understanding in that department. Binoche says, as his own view, that doubt over Yugoslavia''s attitude to a treaty between the GDR and the Soviet group must embarrass Bonn, which would not make sacrifices and be disappointed again. Nikezić answers that a favorable Bonn reply would weigh. But the question may not arise: the German problem is likely to be submerged in an overall East-West discussion and settled as the two great powers get on.'
+    n: '[[w.ddf-1962]], II, no. 145, 397–98. Made public: [[w.ddf-1962]] (1999). Names: Binoche, Margerie, Nikezić.'
+    tags: [name:jean-binoche, name:jacquin-de-margerie-roland, name:nikezic-marko, a:polity:de, a:polity:yu, a:place:bonn, a:polity:ussr]
+  - id: cal.1962-11-09.yugoslavia-4
+    when: Nov. 9
+    date: '1962-11-09'
+    place: belgrade
+    thread: yugoslavia
+    also: [bulgaria, hungary, poland]
+    follows:
+      - cal.1962-11-09.yugoslavia-3
+    part_of: cal.1962-11-09.yugoslavia-2
+    c: 'On Bulgaria, Nikezić calls the changes the most visible but not the most important sign of a six-month evolution that has brought Yugoslavia and Bulgaria notably closer. Zhivkov was already master, and dropping Yugov and his friends only clears things up. Liberalization should go on, notably in Poland and Hungary. Asked about a new Budapest, he says history never repeats exactly: Moscow now recognizes Yugoslavia''s independent policy, and the Hungarians will be prudent. By Binoche''s reading he means to show the weight of Yugoslav example and tenacity.'
+    n: '[[w.ddf-1962]], II, no. 145, 398. Made public: [[w.ddf-1962]] (1999). Names: Binoche, Nikezić, Yugov, Zhivkov.'
+    tags: [name:jean-binoche, name:nikezic-marko, name:yugov, name:zhivkov-todor, a:polity:bg, a:polity:yu, a:polity:pl, a:polity:hu, a:place:budapest, a:place:moscow]
+  - id: cal.1962-11-09.yugoslavia-5
+    when: Nov. 9
+    date: '1962-11-09'
+    place: bonn
+    thread: yugoslavia
+    also: [west-germany, france]
+    c: The French embassy in Bonn reports again on Belgrade's attitude to German problems, and to the Federal Republic in particular.
+    n: '[[w.ddf-1962]], II, no. 145, 397 n.2. Telegrams 5635–37, not printed: the subject only. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-11-03.yugoslavia]].'
+    tags: [a:place:bonn, a:place:belgrade, a:polity:de, a:polity:fr]
+  - id: cal.1962-11-09.middle-east-yemen-3
+    when: Nov. 9
+    date: '1962-11-09'
+    place: moscow
+    thread: middle-east-yemen
+    also: [soviet-union]
+    c: A Yemeni delegation goes to Moscow to ask for arms and for the technical and economic aid it needs. Marshal Malinovsky, the Soviet defense minister, receives it.
+    n: '[[w.ddf-1962]], II, no. 154, 422 n.1. Names: Malinovsky.'
+    tags: [name:malinovsky-rodion-y, a:place:moscow, a:polity:ye]
+  - id: cal.1962-11-09.india
+    when: Nov. 9
+    date: '1962-11-09'
+    place: moscow
+    thread: india
+    also: [soviet-union, china]
+    c: 'Khrushchev receives Kaul, India''s new ambassador, and does not hide his embarrassment at a fight between "friends and allies of the U.S.S.R." Kaul says Indians now blame Chinese and Soviet communists alike, more so unless Moscow distances itself: its relations with India and its place in all Southeast Asia are at stake, the communists appearing as aggressors and imperialists. Khrushchev holds he cannot take sides against China, only wish the fighting over, and, though very friendly to India, offers no move for it.'
+    n: '[[w.ddf-1962]], II, no. 158, 430 and n.3 (the new ambassador; the friendship and no initiative, by telegram 4812 of Nov. 10, not printed). Made public: [[w.ddf-1962]] (1999). Names: Kaul, Khrushchev.'
+    tags: [name:kaul-triloki-nath, name:khrushchev-nikita-s, a:polity:in, a:place:moscow, a:polity:prc]
   - id: cal.1962-11-10.middle-east-yemen
     when: Nov. 10
     date: '1962-11-10'
@@ -6067,6 +6164,15 @@ entries:
     c: Renmin ribao prints an article holding that Nehru, under the effect of defeat, is "unmasked".
     n: '[[w.ddf-1962]], II, no. 198, 531. As the circular of Dec. 14 cites it; the circular gives no title. Check: the article''s text and title. Check: the place. Names: Nehru.'
     tags: [name:nehru-jawaharlal]
+  - id: cal.1962-11-11.india
+    when: Nov. 11
+    date: '1962-11-11'
+    place: new-delhi
+    thread: india
+    also: [soviet-union]
+    c: Nehru tells parliament that India has ordered MiG-21s from the Soviet Union and hopes Moscow will keep its word.
+    n: '[[w.ddf-1962]], II, no. 158, 431 and n.1. Names: Nehru.'
+    tags: [name:nehru-jawaharlal, a:polity:in, a:polity:ussr, a:place:moscow]
   - id: cal.1962-11-12.missile-crisis
     when: Nov. 12
     date: '1962-11-12'
@@ -6749,6 +6855,15 @@ entries:
     c: 'The *Methodist Christian Advocate* prints the Rev. C. Halford Ferrell''s sermon: all men, regardless of color, are God''s children, and Alabamians must answer to Him, not the governor.'
     n: '[[w.carter-politics-of-rage-1995]], 235. To check: Ferrell, "An Appeal for Christian Thinking," *Methodist Christian Advocate*, Nov. 13, 1962 (cited by [[w.carter-politics-of-rage-1995]], 235 n.28). Names: Ferrell.'
     tags: [name:halford-ferrell]
+  - id: cal.1962-11-13.romania
+    when: Nov. 13
+    date: '1962-11-13'
+    place: bucharest
+    thread: romania
+    also: [france]
+    c: The contract for a French rolling mill for the Galați steel combine is signed.
+    n: '[[w.ddf-1962]], II, no. 26, 92 n.4. Made public: [[w.ddf-1962]] (1999). To check: Bucharest telegrams 1113–1114, Nov. 13, 1962 (cited by [[w.ddf-1962]], II, 92 n.4). Check: the place.'
+    tags: [a:polity:fr]
   - id: cal.1962-11-14.opinion
     when: Nov. 14
     date: '1962-11-14'
@@ -7434,6 +7549,71 @@ entries:
     c: A member of the American embassy asks that approval of Mannesmann's pipe deal with the Soviet Union, a finishing transaction under the Customs Act, be put off; Allardt wires Carstens in Washington that the NATO Council is to decide an embargo on American advice on Nov. 21, and that Bonn has backed the United States from the start though its mills supplied most of the pipe.
     n: '[[w.akten-zur-auswartigen-politik]], no. 474, 2036–37 n.5 (instruction of Nov. 14). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt, Carstens. Check: the day of the request, not later than Nov. 14.'
     tags: [polity:de, polity:us, polity:ussr, name:helmut-allardt, name:carstens-karl, a:polity:ussr, a:place:washington, a:place:bonn, a:polity:us]
+  - id: cal.1962-11-14.middle-east-yemen
+    when: Nov. 14
+    date: '1962-11-14'
+    place: washington
+    thread: middle-east-yemen
+    also: [france, egypt]
+    c: 'Washington. Prince Abdul Rahman, uncle of the Imam Badr of Yemen, calls on Alphand with a message from the sovereign. He asks French help: the loyalists need bombers to strike the port of Hodeida, the Sanaa radio station and the palace where the government sits. Alphand says he will pass the request to Couve. The prince is soon to leave for New York to see the UN, means to go on to Paris, and wishes to see the ministry''s services. Alphand asks urgently whether Carbonnel or Lucet would receive him.{1} He gives his account of the revolution and of the rulers'' turn to the communist bloc.{2}'
+    n: '[[w.ddf-1962]], II, no. 154, 420 and 422. Confidential. [[w.ddf-1962]], II, no. 154, 421–22. Made public: [[w.ddf-1962]] (1999). Names: Abdul Rahman ibn Yahya, Alphand, Badr, Carbonnel, Couve de Murville, Lucet.'
+    src:
+      c: 45d41066
+      rows:
+        - 'w.ddf-1962 II, no. 154, 420 and 422: 1'
+        - 'w.ddf-1962 II, no. 154, 421–22: 2'
+    tags: [name:abdul-rahman-ibn-yahya, name:alphand-herve, name:al-badr-mohammed, name:eric-de-carbonnel, name:couve-de-murville-maurice, name:lucet-charles-e, a:place:washington, a:polity:ye, a:place:sanaa, a:place:new-york-city, a:place:paris]
+  - id: cal.1962-11-14.middle-east-yemen-2
+    when: Nov. 14
+    date: '1962-11-14'
+    place: washington
+    thread: middle-east-yemen
+    also: [egypt, saudi-arabia]
+    part_of: cal.1962-11-14.middle-east-yemen
+    c: By the prince's account the revolution is Nasser's contrivance, and Egypt's growing force shows the republic can hold only by force. Only Yemeni tribes fight it, no Jordanian or Saudi soldiers, a point the legitimate government will let be checked. Nasser will meet ruin in this hornets' nest. Baydani, his man and the real head, is an Egyptian who does not know the dialect. Sallal is incapable, and men like Jaifi and Numan are removed on Cairo's orders. Most tribes back the imam. Egyptian soldiers' morale is bad, several reportedly shot at Sanaa for refusing to fight. Air power can only delay defeat.
+    n: '[[w.ddf-1962]], II, no. 154, 421–22. He grants that the old regime drew many reproaches but says it was at least national. Egyptian arrogance, in his account, has alienated Yemenis who had little enthusiasm for the Imam Ahmed. Made public: [[w.ddf-1962]] (1999). Names: Abdul Rahman ibn Yahya, Badr, Baydani, Jaifi, Nasser, Numan, Sallal.'
+    tags: [name:abdul-rahman-ibn-yahya, name:al-badr-mohammed, name:abdul-rahman-al-baydani, name:jaifi, name:nasser-gamal-abdel, name:ahmed-mohammed-numan, name:sallal-abdullah-al, a:polity:uar, a:place:cairo, a:place:sanaa, a:polity:jo, a:polity:sa]
+  - id: cal.1962-11-14.middle-east-yemen-3
+    when: Nov. 14
+    date: '1962-11-14'
+    place: washington
+    thread: middle-east-yemen
+    also: [egypt, soviet-union]
+    follows:
+      - cal.1962-11-14.middle-east-yemen-2
+    part_of: cal.1962-11-14.middle-east-yemen
+    c: The prince deplores the Yemeni rulers' turn to the communist bloc and thinks their successors will be forced to correct it. The Eastern countries' building of a port at Hodeida and a road from there to Sanaa, both essential to the Egyptian intervention, and their supply of war material used only since the coup are, he says, a troubling set of facts, planned in advance or not.
+    n: '[[w.ddf-1962]], II, no. 154, 422. Made public: [[w.ddf-1962]] (1999). Names: Abdul Rahman ibn Yahya.'
+    tags: [name:abdul-rahman-ibn-yahya, a:place:sanaa, a:polity:uar]
+  - id: cal.1962-11-14.india-2
+    when: Nov. 14
+    date: '1962-11-14'
+    place: new-delhi
+    thread: india
+    also: [soviet-union, china]
+    c: R. K. Nehru wonders to the French whether the Soviet Union can in fact intervene with force at Peking. Even freed of the Cuban burden, he holds, Soviet diplomacy has little credit with the Chinese.
+    n: '[[w.ddf-1962]], II, no. 158, 431 n.2 (Garnier''s telegram 1578, not printed). Made public: [[w.ddf-1962]] (1999). Names: Nehru.'
+    tags: [name:nehru-r-k, a:polity:ussr, a:place:peking, a:polity:fr, a:polity:cu]
+  - id: cal.1962-11-14.india-3
+    when: Nov. 14
+    date: '1962-11-14'
+    place: washington
+    thread: india
+    also: [soviet-union, china]
+    perhaps:
+      - cal.1962-11-14.berlin-and-vienna-9
+    c: Thompson holds that the Chinese mean to get the Soviet investment program in India and Soviet military supplies to it stopped, and that the Soviet Union will not honor its promise of MiG-21s.
+    n: '[[w.ddf-1962]], II, no. 158, 431 n.3 (Washington telegram 6467, not printed). Made public: [[w.ddf-1962]] (1999). Names: Thompson.'
+    tags: [name:thompson-llewellyn-e, a:polity:in, a:polity:ussr, a:polity:prc]
+  - id: cal.1962-11-14.saudi-arabia
+    when: Nov. 14
+    date: '1962-11-14'
+    place: jidda
+    thread: saudi-arabia
+    also: [egypt]
+    c: Five American intervention aircraft land at Jeddah to deter Nasser from intervening in Arabia.
+    n: '[[w.ddf-1962]], II, no. 159, 432 n.2. Names: Nasser.'
+    tags: [name:nasser-gamal-abdel]
   - id: cal.1962-11-15.missile-crisis
     when: Nov. 15
     date: '1962-11-15'
@@ -8126,8 +8306,14 @@ entries:
     place: brussels
     thread: european-community
     also: [britain, trade-world, africa]
-    c: Brussels. Ministers of the Six and Britain meet on British entry, to Nov. 17. The Community offers trade agreements to the African Commonwealth states, all but Sierra Leone having refused association; agrees that Britain apply the common tariff to them gradually; and to negotiate trade agreements with India and Pakistan within three months of accession. The Six refuse to suspend the gradual tariff for India and Pakistan; a zero rate for nine products is not agreed.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 462, 1988 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the record by Stempel and Randermann of Nov. 20 (cited there); DDF 1962, II, 433–38.'
+    c: Brussels. Ministers of the Six and Britain meet on British entry, to Nov. 17. The Community offers trade agreements to the African Commonwealth states, all but Sierra Leone having refused association; agrees that Britain apply the common tariff to them gradually; and to negotiate trade agreements with India and Pakistan within three months of accession. The Six refuse to suspend the gradual tariff for India and Pakistan; a zero rate for nine products is not agreed.{1} At British request British agriculture is off the agenda. The session turns mainly on imports from certain Commonwealth countries, and the Six also exchange views on the January financial regulation.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 462, 1988 n.14. [[w.ddf-1962]], II, no. 160, 434. [[w.ddf-1962]], II, no. 160, 433–38. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the record by Stempel and Randermann of Nov. 20 (cited there).'
+    src:
+      c: fa815821
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 462, 1988 n.14: 1'
+        - 'w.ddf-1962 II, no. 160, 434: 2'
+        - 'w.ddf-1962 II, no. 160, 433–38: 1, 2'
     tags: [polity:uk, polity:in, polity:pk, polity:fr, polity:de, a:place:brussels, a:polity:uk, a:polity:sl, a:polity:in, a:polity:pk]
   - id: cal.1962-11-15.china-moscow-2
     when: Nov. 15
@@ -8155,6 +8341,118 @@ entries:
     c: 'Rosen to Belmont: before getting the full Council report, FBI officials call it "slanted and biased" and search the files on its author. No investigation follows, though Bureau rules require one. The full report reaches headquarters Dec. 5. The Atlanta office sends headquarters the newspaper coverage.'
     n: '[[w.sen-church-final-report-book-iii]], 90. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Alex Rosen to Alan Belmont, memorandum, Nov. 15, 1962 (cited by [[w.sen-church-final-report-book-iii]], 90); SAC Atlanta to Director, Dec. 4, 1962 (cited by [[w.sen-church-final-report-book-iii]], 90); FBI response to the Committee, Oct. 15, 1975, item 17 (cited by [[w.sen-church-final-report-book-iii]], 90). Names: Rosen, Belmont.'
     tags: [name:rosen-alex, name:belmont-alan-h, ok:fields-place, a:place:atlanta]
+  - id: cal.1962-11-15.saudi-arabia
+    when: Nov. 15
+    date: '1962-11-15'
+    place: jidda
+    thread: saudi-arabia
+    also: [middle-east-yemen, egypt]
+    c: 'Soulié''s first report: the Saud dynasty is in a hard phase, with a government crisis that kept it from intervening directly in Yemen, where Nasser had sent troops. Nasserist propaganda is binding the opposition together and progressive Islam spreading, though Bedouin tribes back the dynasty and temper a revolution aimed above all at religious rigor. Faisal''s promised social reforms and new constitution strengthen him. King Saud, calling on brother countries to unite, would spare Cairo''s leader, with Israel again the scapegoat.'
+    n: '[[w.ddf-1962]], II, no. 159, 432 n.2. Telegrams 19–26, not printed; the ambassador had come for the resumption of relations. Made public: [[w.ddf-1962]] (1999). Names: Faisal, Nasser, Saud, Soulié.'
+    tags: [name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel, name:saud-ibn-abd-al-aziz-al-saud, name:gaston-soulie, a:polity:ye, a:place:cairo, a:polity:il]
+  - id: cal.1962-11-15.european-community-4
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, africa, ghana, nigeria]
+    part_of: cal.1962-11-15.european-community-3
+    c: On the independent African states of the Commonwealth that refused association, Ghana, Nigeria and East Africa, the Six leave later association open, offer commercial agreements with fewer advantages than association and narrower than those for India and Pakistan, and phase the common tariff in from British accession, at the Indian and Pakistani pace, cottons apart. Little is possible on Britain's list of zero duties except tropical woods. The Germans and Dutch especially want these states to join.
+    n: '[[w.ddf-1962]], II, no. 160, 434. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:gh, a:polity:ng, a:polity:in, a:polity:pk, a:polity:uk, a:polity:nl]
+  - id: cal.1962-11-15.european-community-11
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, africa]
+    follows:
+      - cal.1962-11-15.european-community-4
+    part_of: cal.1962-11-15.european-community-3
+    c: Heath regrets the Six could not keep the present British import regime even for a time, but seems to resign himself easily to the end of the states' preference and to a counter-preference for the associates. He hopes the enlarged Community will promote world agreements on the main tropical products. Britain approves the aims of the association convention and the faster tariff cuts, will comment on the text when it has it, and is ready to discuss its share of the finance.
+    n: '[[w.ddf-1962]], II, no. 160, 434–35. Made public: [[w.ddf-1962]] (1999). Names: Heath.'
+    tags: [name:heath-edward-r-g, a:polity:uk]
+  - id: cal.1962-11-15.european-community-5
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain]
+    follows:
+      - cal.1962-11-15.european-community-11
+    part_of: cal.1962-11-15.european-community-3
+    c: The Six accept Aden's association in principle, subject to the region's politics and an agreement on oil products, which stay out until a protocol is made. They refuse to bind themselves, as Heath wished, to the solutions for the Netherlands Antilles. France warns that association of Commonwealth oil producers, Aden and Trinidad, raises delicate problems for the common energy policy, and will submit a paper.
+    n: '[[w.ddf-1962]], II, no. 160, 435 (association under title IV of the Rome treaty; the editors think part IV more likely meant). Made public: [[w.ddf-1962]] (1999). Names: Heath.'
+    tags: [name:heath-edward-r-g, a:place:aden, a:polity:nl, a:polity:fr]
+  - id: cal.1962-11-15.european-community-6
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, africa]
+    follows:
+      - cal.1962-11-15.european-community-5
+    part_of: cal.1962-11-15.european-community-3
+    c: Britain agrees that the deputies look for other ways to give Bechuanaland, Swaziland and Basutoland, inside the South African customs union, the advantages of association, which seems impossible. On Malta's wish to associate, in hope of aid like Greece's, France sees no way for a territory without full sovereignty to contract it. Its partners disagree, and the question is put off.
+    n: '[[w.ddf-1962]], II, no. 160, 435. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:uk, a:polity:sz, a:polity:mt, a:polity:gr, a:polity:fr, a:polity:za]
+  - id: cal.1962-11-15.european-community-7
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, canada, australia-new-zealand]
+    follows:
+      - cal.1962-11-15.european-community-6
+    part_of: cal.1962-11-15.european-community-3
+    c: The Six propose a very gradual phase-in of the common tariff for all processed farm products, with a possible suspension on three of Australian interest, and call it near their limit. Britain accepts the better parts but still wants more for Canadian salmon and Australian dried and preserved fruit. On the nil duties it keeps its claim for newsprint, to secure Canada's exports, and takes a tariff quota for aluminium as a working hypothesis. The Six differ on its size.
+    n: '[[w.ddf-1962]], II, no. 160, 436. The British had consulted Canada on newsprint. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:uk, a:polity:ca, a:polity:au]
+  - id: cal.1962-11-15.european-community-8
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, australia-new-zealand]
+    follows:
+      - cal.1962-11-15.european-community-7
+    part_of: cal.1962-11-15.european-community-3
+    c: On mutton, unlikely to have a common market organization before accession, Britain wants its producers' guaranteed prices kept and New Zealand's imports unchanged. The Six say the treaty lets members have tariff quotas. Britain wants assurance the Commission will use them whenever the common tariff hinders New Zealand, which France holds would be a permanent exemption for its mutton. The deputies are to reexamine it.
+    n: '[[w.ddf-1962]], II, no. 160, 436–37. Guaranteed prices can last through the transition but at the single market would discriminate for the English producer, against the treaty. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:uk, a:polity:nz, a:polity:fr]
+  - id: cal.1962-11-15.european-community-9
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, france]
+    follows:
+      - cal.1962-11-15.european-community-8
+    part_of: cal.1962-11-15.european-community-3
+    c: France calls the financial regulation the keystone of the common farm policy, essential to the Community's future. British entry makes the doubts about assigning the levies to the Community worse, so the Six's commitments must be made complete and irrevocable before it. France will seek a formula joining that assignment at the end of the transition with a fair sharing of the burden.
+    n: '[[w.ddf-1962]], II, no. 160, 437. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:fr, a:polity:uk]
+  - id: cal.1962-11-15.european-community-10
+    when: Nov. 15–17
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [britain, france]
+    follows:
+      - cal.1962-11-15.european-community-9
+    part_of: cal.1962-11-15.european-community-3
+    c: 'The other Five will not finish before accession, though some, Italy among them, would take the Assembly''s opinion and the Council''s decision first. Parliaments should wait for the end of the transition: the moment is each government''s to choose, figures for 1970 are lacking, and other Community resources must come first, as Hallstein recalls. France suggests writing the levy rules into the British act of accession. Its partners note this with interest; all take up its fair-sharing principle, and the Commission will report.'
+    n: '[[w.ddf-1962]], II, no. 160, 437–38. The German, Italian and Dutch delegations judge assigning the customs duties premature. France says debates would be easier at the ratification of British accession. Made public: [[w.ddf-1962]] (1999). Names: Hallstein.'
+    tags: [name:hallstein-walter, a:polity:it, a:polity:fr, a:polity:uk]
+  - id: cal.1962-11-15.european-community-12
+    when: Nov. 15
+    date: '1962-11-15'
+    place: brussels
+    thread: european-community
+    also: [africa, west-germany]
+    c: Boegner reports that the German and Dutch delegations, in discussing the draft association convention with the African states, make proposals that would undo its principles and so keep the associates' products from selling at world prices by doing away with price premiums. He asks whether Bonn means to keep a bargaining card on Africa to win points on Eastern trade agreements and new farm regulations.
+    n: '[[w.ddf-1962]], II, no. 180, 473 n.2. Telegram 1195–99, not printed. Made public: [[w.ddf-1962]] (1999). Names: Boegner.'
+    tags: [name:boegner-jean-marc, a:place:bonn, a:polity:nl]
   - id: cal.1962-11-16.economy
     when: Nov. 16
     date: '1962-11-16'
@@ -8546,6 +8844,26 @@ entries:
     c: 'Bundy to Heusinger: whether tactical use escalates is idle, no one can know; so tactical weapons only in the last extremity and with the utmost care; ordinary troop commanders should never be able to order them.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 447, 1917–18 n.5 (the editors quote or cite Pfeffer, summary of Bundy''s talk with Heusinger, Nov. 20, 1962). Pfeffer summed it up on Nov. 20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Pfeffer, summary of Bundy''s talk with Heusinger, Nov. 20, 1962. Names: Bundy, Heusinger.'
     tags: [polity:us, name:bundy-mcgeorge, name:heusinger-adolf-e]
+  - id: cal.1962-11-16.european-community
+    when: Nov. 16
+    date: '1962-11-16'
+    time: '1962-11-16T09:58:00Z'
+    place: paris
+    thread: european-community
+    also: [west-germany, east-germany, africa]
+    c: 'Couve instructs Margerie to tell Lahr that France understands Bonn could not renew association with African states that recognize the GDR, but would see serious drawbacks in openly tying the Fund''s aid to a political condition: parity and disinterested aid justify the association, which, already charged with neocolonialism, would be an easy target. German fears seem much exaggerated, the African states very prudent. France would consult if they were about to come true, and will now have its envoys back German ambassadors'' representations.'
+    n: '[[w.ddf-1962]], II, no. 157, 428–29. Sent Nov. 16, 10:58 a.m.; drafted Nov. 15. France had agreed to examine the question and give Bonn its view. Its only evidence for the fear is what the Auswärtiges Amt has given; African states that once seemed to seek Eastern aid have been very prudent. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Lahr, Margerie.'
+    tags: [name:couve-de-murville-maurice, name:jacquin-de-margerie-roland, name:lahr-rolf, a:polity:fr, a:place:bonn]
+    time_zone: Europe/Paris
+  - id: cal.1962-11-16.european-community-2
+    when: By Nov. 16
+    date: '1962-11-16'
+    place: bonn
+    thread: european-community
+    also: [west-germany, east-germany, africa]
+    c: Lahr tells Wormser, and states at the last Council of the EEC, that Bonn will ask its partners to pledge that associated African states that recognize the GDR get nothing from the European Development Fund, and will oppose renewing the association with them when it expires. If recognition comes before the convention is signed or ratified, Germany will not sign it, or will not put it to the Bundestag for ratification.
+    n: '[[w.ddf-1962]], II, no. 157, 428. Told "recently" on Nov. 16. Made public: [[w.ddf-1962]] (1999). Names: Lahr, Wormser. Check: the days. Check: the place.'
+    tags: [name:lahr-rolf, name:wormser-olivier-b, ok:fields-place, a:place:bonn]
   - id: cal.1962-11-17.robert-kennedy
     when: Nov. 17
     date: '1962-11-17'
@@ -8990,6 +9308,15 @@ entries:
     c: Elias, the Syrian Minister of Public Works, is in Paris Nov. 18–22; he speaks to Couve of Damascus airport, the Euphrates dam and another matter, saying a UAR-German agreement existed, Bonn has grown hesitant and France might take part; France answers it does not know the project and will examine it.
     n: '[[w.ddf-1962]], II, no. 201, 560 and n.1. Couve''s account to Schroeder, Dec. 16, which does not give the day of the talk. Made public: [[w.ddf-1962]] (1999). Names: Elias, Couve de Murville.'
     tags: [name:robert-elias, name:couve-de-murville-maurice, a:place:paris, a:place:damascus, a:place:bonn, a:polity:fr]
+  - id: cal.1962-11-18.saudi-arabia
+    when: Nov. 18
+    date: '1962-11-18'
+    place: jidda
+    thread: saudi-arabia
+    also: [middle-east-yemen, egypt]
+    c: 'Soulié reports that the United States has implicitly told Egypt it would not tolerate military intervention in Saudi Arabia. Some Saudi progressives look more kindly on the monarchy since Faisal''s return and the removal of King Saud''s son. A negotiated settlement in Yemen is taking shape: Badr''s partisans are stalled, the Western powers expect Sallal to win, and secret diplomacy, perhaps with the United States, might succeed, Faisal being a realist.'
+    n: '[[w.ddf-1962]], II, no. 159, 432 n.3. Telegrams 34–39, not printed. Made public: [[w.ddf-1962]] (1999). Names: Badr, Faisal, Sallal, Saud, Soulié.'
+    tags: [name:al-badr-mohammed, name:faisal-ibn-abd-al-aziz-al-saud, name:sallal-abdullah-al, name:saud-ibn-abd-al-aziz-al-saud, name:gaston-soulie, ok:name-untagged, a:polity:us, a:polity:uar, a:polity:sa, a:polity:ye]
   - id: cal.1962-11-19.india-and-china
     when: Nov. 19–21
     date: '1962-11-19'
@@ -9461,6 +9788,54 @@ entries:
     c: The French embassy in Moscow reports, on Nov. 19 and 20, on the reactions of the socialist camp, and in particular the Soviet Union, to the Cuban crisis.
     n: '[[w.ddf-1962]], II, no. 198, 528 n.4. Moscow telegrams 4944–4956 and 4967–73, not printed: the subject only. Made public: [[w.ddf-1962]] (1999).'
     tags: [a:place:moscow, a:polity:ussr, a:polity:fr, a:polity:cu]
+  - id: cal.1962-11-19.india
+    when: Nov. 19
+    date: '1962-11-19'
+    place: moscow
+    thread: india
+    also: [soviet-union, china]
+    c: 'Moscow. Kaul, India''s ambassador, tells Dejean that since late October the Soviet attitude has turned somewhat India''s way. *Pravda''s* Oct. 25 article, taking China''s view that the McMahon line was arbitrary, was meant to sway the Indian Communist Party, whose majority instead condemned the Chinese aggression. Kosygin''s Nov. 6 speech goes further than the Nov. 5 editorial: talks on a "reasonable basis" with a cease-fire, instead of talks at once without conditions, a step toward neutrality.{1} He goes on to Peking, the MiGs and the Chinese advance.{2}'
+    n: '[[w.ddf-1962]], II, no. 158, 429–30. The visit of the 19th is told on Nov. 20. [[w.ddf-1962]], II, no. 158, 429–32. Made public: [[w.ddf-1962]] (1999). Names: Dejean, Kaul, Kosygin.'
+    src:
+      c: c6f40445
+      rows:
+        - 'w.ddf-1962 II, no. 158, 429–30: 1'
+        - 'w.ddf-1962 II, no. 158, 429–32: 2'
+    tags: [name:dejean-maurice, name:kaul-triloki-nath, name:kosygin-aleksei, a:place:moscow, a:polity:in, a:polity:prc, a:place:peking]
+  - id: cal.1962-11-19.india-2
+    when: Nov. 19
+    date: '1962-11-19'
+    place: moscow
+    thread: india
+    also: [soviet-union, china]
+    part_of: cal.1962-11-19.india
+    c: Kaul doubts that Moscow, its relations with Peking plainly worsened by Cuba, can now move the Chinese. But Zhou Huamin, China's vice-minister of foreign trade, is negotiating in Moscow, and the Soviets could press economically, perhaps by cutting oil. China is Khrushchev's "ally" only by a treaty aimed at Japan, and is not in the Warsaw Pact. Yet it is most of the camp's strength, and both no doubt still hold at least a show of unity essential.
+    n: '[[w.ddf-1962]], II, no. 158, 430–31. The treaty is that of Feb. 14, 1950; the Warsaw Pact is of May 14, 1955. Made public: [[w.ddf-1962]] (1999). Names: Kaul, Khrushchev, Zhou Huamin.'
+    tags: [name:kaul-triloki-nath, name:khrushchev-nikita-s, name:zhou-huamin, a:place:moscow, a:place:peking, a:polity:cu, a:polity:prc, a:polity:jp]
+  - id: cal.1962-11-19.india-3
+    when: Nov. 19
+    date: '1962-11-19'
+    place: moscow
+    thread: india
+    also: [soviet-union]
+    follows:
+      - cal.1962-11-19.india-2
+    part_of: cal.1962-11-19.india
+    c: 'Kaul says he did not raise the MiGs with Khrushchev. He hopes Moscow will keep its word on the planes and on an assembly line in India. India''s military attaché, firmer still, tells General de La Ruelle the same: a squadron of about 15 MiGs, due about Dec. 15. A visiting Indian says the Soviets will keep their word: the planes are under contract, the assembly plant only under a verbal understanding, and 30 Indian pilots are trained on the MiG-21.'
+    n: '[[w.ddf-1962]], II, no. 158, 431. Kaul says linking the talk of Nov. 9 to Nehru''s statement in parliament two days later was wrong. Dejean says these confirm Garnier''s telegram 1578. Made public: [[w.ddf-1962]] (1999). Names: Dejean, Garnier, Kaul, Khrushchev, La Ruelle, Nehru.'
+    tags: [name:dejean-maurice, name:jean-paul-garnier, name:kaul-triloki-nath, name:khrushchev-nikita-s, name:de-la-ruelle, name:nehru-jawaharlal, a:place:moscow, a:polity:in]
+  - id: cal.1962-11-19.india-4
+    when: Nov. 19
+    date: '1962-11-19'
+    place: moscow
+    thread: india
+    also: [china-india-war]
+    follows:
+      - cal.1962-11-19.india-3
+    part_of: cal.1962-11-19.india
+    c: Kaul, much worried by the fall of Walong and the Chinese advance near the Burmese frontier, asks what the Western powers would do if it went on.
+    n: '[[w.ddf-1962]], II, no. 158, 432 and n.1 (Walong fell Nov. 18). Made public: [[w.ddf-1962]] (1999). Names: Kaul.'
+    tags: [name:kaul-triloki-nath, a:polity:prc, a:polity:bu]
   - id: cal.1962-11-20.missile-crisis-2
     when: Nov. 20
     date: '1962-11-20'
@@ -10133,6 +10508,26 @@ entries:
     c: Darwin, Elbe and Jessel, for the Three Powers, complain that official German statements and publications suggest the Allied reserved rights would lapse once the emergency laws pass; control of post and telecommunications can be given up only if a German law under Art. 10 of the Basic Law passes. They ask for a list of all measures foreseen in NATO's simple and reinforced alarm, each marked military or needing a legal provision.
     n: '[[w.akten-zur-auswartigen-politik]], no. 481, 2056 n.2; 2057 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Haeften''s memorandum, Nov. 23, 1962, VS-Bd. 561 (II 7), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 481, 2056 n.2). Names: Darwin, Elbe, Jessel. Check: the place.'
     tags: [name:henry-galton-darwin, name:joachim-von-elbe, name:jacques-jessel]
+  - id: cal.1962-11-20.india-2
+    when: Nov. 20
+    date: '1962-11-20'
+    place: moscow
+    thread: india
+    also: [soviet-union, china]
+    follows:
+      - cal.1962-11-19.india
+    c: Dejean shares Thompson's doubt that the MiGs will be delivered, as does the American ambassador in Moscow. Soviet propaganda accuses the Western powers of feeding the war with arms to India. The Soviet leaders must fear what their Chinese "brothers" would make of a delivery of MiGs, though the planes could now be of little use.
+    n: '[[w.ddf-1962]], II, no. 158, 431. Made public: [[w.ddf-1962]] (1999). Names: Dejean, Thompson. Check: who the ambassador is.'
+    tags: [name:dejean-maurice, name:thompson-llewellyn-e, a:place:moscow, a:polity:in, a:polity:prc]
+  - id: cal.1962-11-20.india-3
+    when: Nov. 20
+    date: '1962-11-20'
+    place: new-delhi
+    thread: india
+    also: [ceylon, ghana, egypt, indonesia, burma, cambodia]
+    c: India sends representatives to the countries invited to the Colombo round table.
+    n: '[[w.ddf-1962]], II, no. 176, 466 n.4. Check: the place.'
+    tags: [a:polity:in, a:place:colombo]
   - id: cal.1962-11-21.space
     when: Nov. 21
     date: '1962-11-21'
@@ -10573,6 +10968,15 @@ entries:
     c: 'Hoover writes San Juan that Acción Patriótica Unitaria has lately grown in membership and activity and asks ways to curtail and disrupt it in New York and San Juan: show the Marxist background of a member, expose a wish to push out older conservatives for younger men open to Marxism and violence, exploit dissension over support for the Cuban revolution, and widen the split in the Lares board between APU and the conservative independence groups.'
     n: 'Director, FBI, to SAC, San Juan, memorandum, Nov. 21, 1962, in facsimile, [[w.churchill-cointelpro-papers]], 73. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover. Check: [[w.churchill-cointelpro-papers]], 74, calls it a memo from San Juan to Hoover. Check: the place.'
     tags: [name:hoover-j-edgar, city:washington, a:place:san-juan, a:place:new-york-city, a:polity:cu]
+  - id: cal.1962-11-21.india-2
+    when: Nov. 21
+    date: '1962-11-21'
+    place: colombo
+    thread: india
+    also: [ceylon, ghana, egypt, indonesia, burma, cambodia]
+    c: A Ceylonese communiqué announces that Bandaranaike has written to the heads of state of the UAR, Ghana, Burma, Cambodia and Indonesia, proposing an immediate round table of the six non-aligned states at Colombo on the Sino-Indian conflict and a joint approach to India and China.
+    n: '[[w.ddf-1962]], II, no. 176, 466 n.3. Names: Bandaranaike. Check: the place.'
+    tags: [name:bandaranaike-srimavo, a:polity:gh, a:polity:bu, a:polity:kh, a:polity:id, a:place:colombo, a:polity:in, a:polity:prc]
   - id: cal.1962-11-22.missile-crisis
     when: Nov. 22
     date: '1962-11-22'
@@ -10965,6 +11369,27 @@ entries:
     c: Britain holds by-elections; the Conservatives lose two of the five seats at stake.
     n: '[[w.ddf-1962]], II, no. 207, 582 and n.2.'
     tags: [a:polity:uk]
+  - id: cal.1962-11-22.saudi-arabia
+    when: Nov. 22
+    date: '1962-11-22'
+    time: '1962-11-22T08:00:00Z'
+    place: jidda
+    thread: saudi-arabia
+    also: [france]
+    c: 'Jeddah. Soulié reports that France has rarely stood so well in Saudi Arabia: exhibitions are offered unprompted, and Faisal says whenever he can that he expects much of France for the economic revival and equipment of the kingdom. France''s experience of Islam, people say, will help explain abroad the need for slow reform, lest a medieval Bedouin mass be thrown into anarchy. France can join Faisal''s program of iron and chrome works, roads, railways, wells, schools and hospitals. The prime minister is drafting a law to make foreign investment secure.'
+    n: '[[w.ddf-1962]], II, no. 159, 432–33. Sent Nov. 22, 11 a.m. The climate, he says, can better a trade balance till now deplorable. Made public: [[w.ddf-1962]] (1999). The volume calls Faisal king. Names: Faisal, Soulié.'
+    tags: [name:faisal-ibn-abd-al-aziz-al-saud, name:gaston-soulie, a:polity:fr, a:polity:sa]
+    time_zone: Asia/Riyadh
+  - id: cal.1962-11-22.saudi-arabia-2
+    when: Nov. 22
+    date: '1962-11-22'
+    place: jidda
+    thread: saudi-arabia
+    also: [france, middle-east-yemen, west-germany]
+    part_of: cal.1962-11-22.saudi-arabia
+    c: Saudi officials say only de Gaulle has told the good from the bad in the Yemen crisis. West Germany's recognition of Sallal and the expected American one have offended, as the Sanaa revolt was growing with Nasser's gross insults to the royal family and above all the late King Saud. Soulié leaves the ministry to judge whether the prospects in Saudi Arabia are too good to risk by recognizing the Yemen republic while the Middle East is so uncertain.
+    n: '[[w.ddf-1962]], II, no. 159, 432–33. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Nasser, Sallal, Soulié. Check: who is meant by "the late King Saud" (the telegram''s "le défunt roi Séoud").'
+    tags: [name:de-gaulle-charles, name:nasser-gamal-abdel, name:sallal-abdullah-al, name:gaston-soulie, a:polity:ye, a:polity:de, a:place:sanaa, a:polity:sa]
   - id: cal.1962-11-23.sit-ins
     when: Nov. 23–25
     date: '1962-11-23'
@@ -11634,6 +12059,15 @@ entries:
     c: Nehru tells Garnier China's decision came not only from logistic worries and the need to regroup but above all from Soviet action in Peking.
     n: '[[w.ddf-1962]], II, no. 199, 534 n.1. Dated by Garnier''s telegram 1754, not printed. Check: the day of the talk. Made public: [[w.ddf-1962]] (1999). Names: Nehru, Garnier.'
     tags: [name:nehru-jawaharlal, name:jean-paul-garnier, a:polity:prc, a:place:peking, a:polity:ussr]
+  - id: cal.1962-11-25.india
+    when: Nov. 25
+    date: '1962-11-25'
+    place: new-york-city
+    thread: india
+    also: [united-nations]
+    c: Chakravarty, India's new representative at the UN, appears on American television with Stevenson, who questions him on the Sino-Indian conflict.
+    n: '[[w.ddf-1962]], II, no. 176, 466. Names: Chakravarty, Stevenson. Check: the place.'
+    tags: [name:permanent-representative-chakravarty, name:stevenson-adlai-e, a:polity:in]
   - id: cal.1962-11-26.open-housing-detroit
     when: Nov. 26
     date: '1962-11-26'
@@ -11997,6 +12431,15 @@ entries:
     c: 'Belmont to Tolson: DeLoach and Sullivan are both to contact King, "in order that there will be a witness and there can be no charge of provincialism," DeLoach coming from the South and Sullivan from the North.'
     n: '[[w.sen-church-final-report-book-iii]], 91. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Alan Belmont to Clyde Tolson, memorandum, Nov. 26, 1962 (cited by [[w.sen-church-final-report-book-iii]], 91). Names: Belmont, Tolson, DeLoach, Sullivan, King.'
     tags: [name:belmont-alan-h, name:tolson-clyde-a, name:deloach-cartha, name:sullivan-william-c, name:king-martin-luther-jr]
+  - id: cal.1962-11-26.israel
+    when: Nov. 26–30
+    date: '1962-11-26'
+    place: brussels
+    thread: israel
+    also: [european-community]
+    c: 'Negotiations between the EEC and Israel open, set to last a week. Israel, holding the Community its chief customer and supplier, asks the intra-Community treatment, above all on tariffs: a customs union or free-trade area limited to products covering most of the trade. So that other states cannot claim the precedent, it lays down six criteria that it thinks no other country meets.'
+    n: '[[w.ddf-1962]], II, no. 178, 470–71 and n.1. The criteria: dependence on the Community''s markets; dependence on the outside world (trade against income and population); total duties before and after the common tariff; the principal-supplier notion revised for a community; balance of payments; geography. Made public: [[w.ddf-1962]] (1999). Check: the place.'
+    tags: [a:polity:il]
   - id: cal.1962-11-27.states-and-cities
     when: Nov. 27
     date: '1962-11-27'
@@ -12328,6 +12771,15 @@ entries:
     c: The Bulgarian National Assembly meets and elects a new government from a list Zhivkov submits, approving a reorganization on the Soviet pattern, among it a committee of party and state control, after the Central Committee's meeting.
     n: '[[w.ddf-1962]], II, no. 198, 530 n.1. Check: the place. Names: Zhivkov.'
     tags: [name:zhivkov-todor, a:polity:ussr]
+  - id: cal.1962-11-27.middle-east-yemen
+    when: Nov. 27
+    date: '1962-11-27'
+    place: paris
+    thread: middle-east-yemen
+    also: [france, egypt]
+    c: Lucet, director of political affairs, visits Prince Abdul Rahman. The prince says even minimal air support would give the Imam's forces victory. He asks France not to cede or sell planes but to have unmarked aircraft, coming in fact from Djibouti, bomb the port of Hodeida and the government palace at Sanaa. Lucet answers that such intervention is inconceivable. The prince keeps his request and wants to hand Badr's message to de Gaulle or one of his entourage.
+    n: '[[w.ddf-1962]], II, no. 183, 483 and n.1. Made public: [[w.ddf-1962]] (1999). Names: Abdul Rahman ibn Yahya, Badr, de Gaulle, Lucet.'
+    tags: [name:abdul-rahman-ibn-yahya, name:al-badr-mohammed, name:de-gaulle-charles, name:lucet-charles-e, ok:name-untagged, a:polity:fr, a:place:djibouti, a:place:sanaa]
   - id: cal.1962-11-28.legislatures-va
     when: Nov. 28
     date: '1962-11-28'
@@ -13577,7 +14029,7 @@ entries:
     thread: india
     also: [pakistan]
     c: After mediation by Harriman of the State Department, Sandys, Britain's Commonwealth Secretary, and Barwick, Australia's foreign minister, Ayub Khan and Nehru agree to talk over Kashmir again. Their communiqué announces talks of ministers first and direct talks of the two later.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 462, 1987 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: American Foreign Policy 1962, 1049–50 (the communiqué, cited there). Check: the place. Names: Harriman, Sandys, Barwick, Ayub Khan, Nehru.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 462, 1987 n.10. [[w.ddf-1962]], II, no. 176, 467 n.1 (the joint communiqué at New Delhi and Rawalpindi on Kashmir talks, after the Sandys and Harriman visits). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: American Foreign Policy 1962, 1049–50 (the communiqué, cited there). Check: the place. Names: Harriman, Sandys, Barwick, Ayub Khan, Nehru.'
     tags: [polity:in, polity:pk, polity:us, polity:uk, polity:au, name:harriman-w-averell, name:sandys-duncan-e, name:barwick-garfield-e-j, name:ayub-khan-mohammad, name:nehru-jawaharlal, a:polity:uk, a:polity:au]
   - id: cal.1962-11-29.africa-algeria-morocco-5
     when: Nov. 29–Dec. 18
@@ -15001,3 +15453,93 @@ entries:
     c: 'At the Brattle Inn, Cambridge, McMillan talks with a man who says he is a CIA employee, about her impressions of the Soviet literary and cultural climate: the KGB now has her notes, and she thinks it may help those she interviewed for a series for *The Reporter* if the CIA knows what the KGB already knows. In 1962–65 she at times gives the CIA cultural and literary information.'
     n: '[[w.hsca-final-report]], 213–14. The CIA''s file shows no clandestine relationship, and it did not debrief her after her first two Soviet trips, [[w.hsca-final-report]], 214. Made public: [[w.hsca-final-report]] (1979). To check: affidavit of Priscilla Johnson McMillan, quoted by the committee (cited by [[w.hsca-final-report]], 214 n.22); CIA file on McMillan ([[w.hsca-final-report]], 214). See [[cal.1962.intelligence-5]]. Names: McMillan.'
     tags: [name:priscilla-johnson-mcmillan, a:polity:ussr]
+  - id: cal.1962-11-30.india-3
+    when: Nov. 30
+    date: '1962-11-30'
+    place: new-york-city
+    thread: india
+    also: [united-nations, soviet-union]
+    c: 'New York. Chakravarty tells Seydoux that New Delhi''s argument that China''s absence bars the UN is hardly convincing: the Charter allows recourse, as on Korea in 1950. India does not rule it out but finds it unwise now. A Council resolution by Ghana and perhaps Egypt, watered down for a Soviet abstention, would likely win the West, embarrassing Moscow or forcing a veto. Moscow must not have to choose between New Delhi and Peking.{1} He goes on to the non-aligned, Kashmir, Western aid and how the war may end.{2}'
+    n: '[[w.ddf-1962]], II, no. 176, 466. The talk "yesterday", told on Dec. 1. Seydoux finds Chakravarty a career diplomat with several Far Eastern posts, new to New York but already formed in his view of the organization. [[w.ddf-1962]], II, no. 176, 466–67. Made public: [[w.ddf-1962]] (1999). Names: Chakravarty, Seydoux.'
+    src:
+      c: 22cf89b5
+      rows:
+        - 'w.ddf-1962 II, no. 176, 466: 1'
+        - 'w.ddf-1962 II, no. 176, 466–67: 2'
+    tags: [name:permanent-representative-chakravarty, name:seydoux-de-clausonne-roger, a:place:new-york-city, a:place:new-delhi, a:polity:prc, a:polity:in, a:polity:gh, a:polity:uar, a:place:moscow, a:place:peking]
+  - id: cal.1962-11-30.india-4
+    when: Nov. 30
+    date: '1962-11-30'
+    place: new-york-city
+    thread: india
+    also: [united-nations]
+    part_of: cal.1962-11-30.india-3
+    c: 'Chakravarty is skeptical of the non-aligned: the states offering good offices each have home or trade reasons not to displease Peking, and those answering Nehru are few and weak, as a New York meeting under Rossides showed. India cannot count on the third world, whose compromise formulas all give up its positions of Sept. 7. The non-aligned at New York ignore realities: an 80-vote development resolution that all industrial powers oppose is ridiculous.'
+    n: '[[w.ddf-1962]], II, no. 176, 466–67. He would have the third world come back to a truer idea of its means. Seydoux notes privately how new such words are from a country lately posing as leader of the Afro-Asian majority. Made public: [[w.ddf-1962]] (1999). Names: Chakravarty, Nehru, Rossides.'
+    tags: [name:permanent-representative-chakravarty, name:nehru-jawaharlal, name:rossides-zenon-g, a:place:peking, a:place:new-york-city, a:polity:in]
+  - id: cal.1962-11-30.india-5
+    when: Nov. 30
+    date: '1962-11-30'
+    place: new-york-city
+    thread: india-and-china-kashmir
+    also: [india, pakistan]
+    follows:
+      - cal.1962-11-30.india-4
+    part_of: cal.1962-11-30.india-3
+    c: 'On Kashmir Chakravarty has no illusion of a settlement. Nehru yielded to American and above all British pressure in agreeing to meet Ayub Khan. India has no assurance from Pakistan and thinned that border only to reinforce Ladakh and NEFA. New Delhi cannot be seen withdrawing from Kashmir: it would even need the Pakistani part for a counteroffensive against China.'
+    n: '[[w.ddf-1962]], II, no. 176, 467. Made public: [[w.ddf-1962]] (1999). Names: Ayub Khan, Chakravarty, Nehru.'
+    tags: [name:ayub-khan-mohammad, name:permanent-representative-chakravarty, name:nehru-jawaharlal, a:polity:in, a:polity:pk, a:place:ladakh, a:place:new-delhi, a:polity:prc, a:polity:uk]
+  - id: cal.1962-11-30.india-6
+    when: Nov. 30
+    date: '1962-11-30'
+    place: new-york-city
+    thread: india
+    also: [economy]
+    follows:
+      - cal.1962-11-30.india-5
+    part_of: cal.1962-11-30.india-3
+    c: Western aid, Chakravarty says, is enough for now, and he will not enlarge on it. He foresees a long war with much hardship and suffering for India, and the whole economic development plan to be reconsidered, with social consequences. He sees no way to settle the conflict.
+    n: '[[w.ddf-1962]], II, no. 176, 467. Made public: [[w.ddf-1962]] (1999). Names: Chakravarty.'
+    tags: [name:permanent-representative-chakravarty, a:polity:in]
+  - id: cal.1962-11-30.india-7
+    when: Nov. 30
+    date: '1962-11-30'
+    place: new-york-city
+    thread: india
+    also: [soviet-union, china]
+    follows:
+      - cal.1962-11-30.india-6
+    part_of: cal.1962-11-30.india-3
+    c: The conflict will end, Chakravarty says, only when the Soviet Union has drawn near the West, above all the United States, a day that is coming. Khrushchev grasps the Chinese danger better than Western politicians. Without an American-Russian accord before China has the bomb, the whole world will be in the gravest danger. India's hopes turn to Moscow, or it must submit to Peking.
+    n: '[[w.ddf-1962]], II, no. 176, 467. Made public: [[w.ddf-1962]] (1999). Names: Chakravarty, Khrushchev.'
+    tags: [name:permanent-representative-chakravarty, name:khrushchev-nikita-s, a:polity:ussr, a:polity:us, a:polity:prc, a:polity:in, a:place:moscow, a:place:peking]
+  - id: cal.1962-11-30.israel
+    when: Nov. 30
+    date: '1962-11-30'
+    place: brussels
+    thread: israel
+    also: [european-community]
+    follows:
+      - cal.1962-11-26.israel
+    c: The Community rejects association, a customs union or anything against GATT. On tariffs it will only keep Israel's concerns in mind at a multilateral conference. It may speed the common tariff on some products and study quotas, finds farm decisions premature, and does not rule out periodic consultation. Israel reserves comment to Dec. 7, the new meeting decided at its request.
+    n: '[[w.ddf-1962]], II, no. 178, 470–72. The Community recalls the new conditions made by the American Trade Expansion Act. It does not exclude remedies for lasting damage to some Israeli exports from common farm measures. It does not hide its reserves on consultation. A detailed account follows by bag. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:il]
+  - id: cal.1962-11-30.middle-east-yemen
+    when: Nov. 30
+    date: '1962-11-30'
+    place: paris
+    thread: middle-east-yemen
+    also: [france]
+    follows:
+      - cal.1962-11-27.middle-east-yemen
+    c: Abdul Rahman hands Badr's message to Vincenot, deputy director for the Levant, and it goes the same day to the Élysée. It accredits him to de Gaulle with full powers to study all the situation requires and to sign any official document and decision in the two countries' interest.
+    n: '[[w.ddf-1962]], II, no. 183, 482–83 and 483 n.2. Made public: [[w.ddf-1962]] (1999). Names: Abdul Rahman ibn Yahya, Badr, de Gaulle, Vincenot.'
+    tags: [name:abdul-rahman-ibn-yahya, name:al-badr-mohammed, name:de-gaulle-charles, name:roger-vincenot, ok:name-untagged]
+  - id: cal.1962-11.mali
+    when: Nov.
+    date: 1962-11
+    thread: mali
+    also: [africa, france]
+    c: The second phase of the French-Malian monetary negotiations begins.
+    n: '[[w.ddf-1962]], II, no. 31, 100 n.2. Made public: [[w.ddf-1962]] (1999). Check: the place.'
+    tags: [ok:fields-place, a:polity:ml]
