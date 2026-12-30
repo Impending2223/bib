@@ -213,12 +213,12 @@ def test_the_old_forms_are_kept_for_the_table():
 
 
 def test_every_match_has_its_evidence():
-    """The files as they stand: a row a match, one word yes or no, a yes with its form."""
+    """The files as they stand: a row a match, one word yes, no or settled, a yes with its form."""
     ev = {r["characters"]: r for r in W.read(W.EVIDENCE)}
     ms = [m for m in W.read(W.MATCHES) if m["status"] == "match"]
     assert {m["characters"]: m["qid"] for m in ms if m["characters"] in ev} == {c: r["qid"] for c, r in ev.items()}
     for r in ev.values():
-        assert r["holds"] in ("yes", "no") and (r["holds"] == "no" or r["form"] and r["form_from"] in ("item", "tree"))
+        assert r["holds"] in ("yes", "no", "settled") and (r["holds"] != "yes" or r["form"] and r["form_from"] in ("item", "tree"))
         assert r["item_says"] and r["entries_say"]
 
 

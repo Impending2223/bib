@@ -11,6 +11,8 @@ STYLE
  2. A witness the registry has not, or a letter the line has not, is printed and not written. A row the map has already is
     skipped, so a second run changes nothing. An item of --missing (page, the item as printed, the
     entry's id: a source the registry lacks) goes behind "To check:" in its own words. An entry with no stored map takes the mechanical one's rows first.
+ 3. The list names a row's units in letters; the map is written on the numbers of the line's parts
+    (letters_to_numbers.with_rows). Where that cannot be done (a stale map), the entry's rows are printed as refused.
 """
 import collections
 import os
@@ -21,6 +23,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 sys.path.insert(0, ROOT)
 
 from tools.bib import addops, claims, footnotes, store  # noqa: E402
+from tools.witnesses import letters_to_numbers  # noqa: E402
 
 
 def main():
@@ -71,9 +74,15 @@ def main():
                 new.append(r)
                 have.add(head)
         if new:
+            try:
+                done = letters_to_numbers.with_rows(e, new)
+            except (ValueError, KeyError, IndexError) as x:
+                bad += [f"{e['id']}\t{r}\t{x}" for r in new]
+                continue
             n["entries"] += 1
             n["rows"] += len(new)
-            e["src"] = dict(src or {"c": claims.chash(e["c"])}, rows=rows + new)
+            e.clear()
+            e.update(done)
             touched[id(sec)] = sec
     if "--write" in a:
         for sec in touched.values():

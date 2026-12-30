@@ -47,6 +47,11 @@ ERRATA = {('frus1961-63v07', 'p_SAEII1'): ('Stevenson', 'Adlai E.', ''),
           ('frus1961-63v16', 'p_SAEIII1'): ('Stevenson', 'Adlai E.', '')}
 
 
+# A person the lists' own form of his name would give to another the series holds, {that other's key: his own key}: 'Watson,
+# Albert W.' of the lists is the general (Berlin, the Ryukyus), not the Congressman of South Carolina.
+NAMESAKES = {'watson-albert-w': 'albert-watson'}
+
+
 def fits(given, listed):
     """A target's given names and a list's agree: the first name alike (compatible, the same first word), and where
     both give further names or initials after it, each of the fewer among the other's by its initial, in order
@@ -520,6 +525,9 @@ def main():
         with open(os.path.join(OUT, 'persons.json'), 'w', encoding='utf-8') as f:
             json.dump(persons, f, ensure_ascii=False, separators=(',', ':'))
         print(len(persons), 'persons from the lists alone', file=sys.stderr)
+    for other, own in NAMESAKES.items():
+        if other in out:
+            out[own] = out.pop(other)
     letters = {}
     for k, v in out.items():
         letters.setdefault(k[0].upper(), {})[k] = v

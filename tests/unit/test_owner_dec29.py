@@ -18,6 +18,7 @@ O = load("tools/names/offices.py")
 F = load("tools/places/from_openings.py")
 A = load("tools/told_apart.py")
 D = load("tools/works/endash.py")
+N = load("tools/witnesses/letters_to_numbers.py")
 
 
 def test_a_unit_goes_to_the_stretch_that_shares_its_telling_words():
@@ -106,3 +107,69 @@ def test_a_remark_in_a_footnote_is_a_sentence_of_its_own():
     from tools.bib import footnotes
     assert footnotes._join(["A, 1", "B, 2", "The words: 今天下午 (6)", "C, 3"]) == "A, 1; B, 2. The words: 今天下午 (6). C, 3"
     assert footnotes._join(["A, 1."]) == "A, 1."
+
+
+VIA = "via w.gellman-campaign-of-the-century 101 n.4: "
+
+
+def entry(line, rows=None, n="[[w.a]], 5; [[w.gellman-campaign-of-the-century]], 101."):
+    from tools.bib import claims, store
+    e = store.normalize_entry({"id": "cal.1960-01-01.x", "date": "1960-01-01", "c": line, "n": n})
+    if rows is not None:
+        e["src"] = {"c": claims.chash(e["c"]), "rows": rows}
+    return e
+
+
+def words(e):
+    """{a source: the sentences and clauses it covers}, however the row names them."""
+    from tools.bib import claims
+    us = claims.units(e["c"])
+    return {r.rpartition(": ")[0]: [us[i] for i in range(len(us)) if u == "?" or claims.LETTERS[i] in u]
+            for r, *_, u, _ in claims.resolve(e)}
+
+
+def written(e, new):
+    """with_rows, its promises held: the line's words, the words of each source, and add-words taken after."""
+    from tools.bib import claims, cuts, store
+    was = dict(e, src={"c": claims.chash(e["c"]), "rows": (e.get("src") or claims.mechanical(e))["rows"] + new})
+    out = N.with_rows(e, new)
+    assert out["c"] == e["c"] and words(out) == words(was) and not cuts.stored_letters(out)
+    assert cuts.problems(out["c"], out.get("cuts")) == []
+    assert cuts.add_words(out, "end", "Hammarskjold speaks.")[2] is None
+    return store.stored_form(out)["c"], out["src"]["rows"]
+
+
+def test_a_note_goes_on_the_numbers_a_line_has():
+    e = entry("Nixon flies out.{1} Lodge speaks; Hall waits. Finch writes.{2}", ["w.a 5: 1", "w.gellman-campaign-of-the-century 101: 2"])
+    line, rows = written(e, [VIA + "A"])
+    assert line == "Nixon flies out.{1} Lodge speaks; Hall waits. Finch writes.{2}" and rows[-1] == VIA + "1"
+    line, rows = written(e, [VIA + "C", VIA.replace("n.4", "n.5") + "all"])        # a part cut where the note needs it
+    assert line == "Nixon flies out.{1} Lodge speaks;{3} Hall waits.{4} Finch writes.{5}"
+    assert rows == ["w.a 5: 1", "w.gellman-campaign-of-the-century 101: 3, 4, 5", VIA + "4",
+                    VIA.replace("n.4", "n.5") + "1, 3, 4, 5"]
+
+
+def test_a_line_without_numbers_takes_them_where_a_note_needs_them():
+    e = entry("Nixon flies out. Lodge speaks; Hall waits.")
+    line, rows = written(e, [VIA + "B, C"])
+    assert line == "Nixon flies out.{1} Lodge speaks; Hall waits.{2}"
+    assert rows == ["w.a 5: 1, 2", "w.gellman-campaign-of-the-century 101: 1, 2", VIA + "2"]
+    assert written(e, [VIA + "all"])[0] == e["c"]                                  # the whole line: no number
+    assert "src" not in e and "cuts" not in e
+
+
+def test_a_quotation_is_never_cut():
+    line, rows = written(entry('Nixon: "We go. We stay; we win." Lodge agrees.'), [VIA + "A"])
+    assert line == 'Nixon: "We go. We stay; we win."{1} Lodge agrees.{2}' and rows[-1] == VIA + "1"
+
+
+def test_a_stored_map_keeps_its_rows_and_a_stale_one_is_left():
+    import pytest
+    e = entry("Nixon flies out. Lodge speaks; Hall waits.", ["w.a 5: A-B", "w.gellman-campaign-of-the-century 101: ?"])
+    line, rows = written(e, [VIA + "C"])
+    assert line == "Nixon flies out. Lodge speaks;{1} Hall waits.{2}"
+    assert rows == ["w.a 5: 1", "w.gellman-campaign-of-the-century 101: ?", VIA + "2"]
+    e["src"]["c"] = "00000000"
+    n, left = J.collections.Counter(), []
+    assert J.put(e, [VIA + "C"], n, left) is None and n == {"not written": 1} and "stale" in left[0]
+    assert e["src"]["rows"] == ["w.a 5: A-B", "w.gellman-campaign-of-the-century 101: ?"]
