@@ -1,0 +1,72 @@
+# The 1960 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1960-01-02.japan
+  cut: {'3': ['the treaty "is not']}
+  line: ['1', '2', '3.2', 'Kishi speaks on China (below).']
+  parts:
+  - u: ['Kishi, at the press conference:', '3.1']
+- id: cal.1960-01-07.china-leadership
+  cut: {'14': ['Mao: Khrushchev']}
+  rows: {'w.jian-zhou-enlai 442': '14.1', 'w.jian-zhou-enlai 451': '14.2'}
+  line: ['1', '2', '3', '4', '5', '9', '15', '11', '12', '14.2', '16', 'Mao''s opening and the plan''s targets, below.']
+  parts:
+  - u: ['10']
+    s: [0]
+  - u: ['The plan''s targets:', '6', '7', '8', '13', '14.1']
+    mv: ['Check: Xue Muqiao']
+  order: false
+- id: cal.1960-01-12.testing
+  cut: {'4': ['McCone:', 'Gray doubts', 'Kistiakowsky:', 'Merchant: Herter']}
+  line: ['2', 'Gates and McCone speak (below).', '4.3', '4.4', '4.5']
+  parts:
+  - u: ['3', '4.1']
+  - u: ['4.2']
+- id: cal.1960-01-13.cuba-bay-of-pigs
+  line: ['1', 'Dulles and Gray speak (below).']
+  parts:
+  - u: ['4', '5']
+  - u: ['3']
+- id: cal.1960-01-16.space
+  line: ['1', '2', '3', 'The rocket-launch week it decides on, below.', '6']
+  parts:
+  - u: ['The Committee on Space Research, at Nice.', '4', '5']
+    move_tags: ['a:polity:ar', 'a:polity:au', 'a:polity:be', 'a:polity:ca', 'a:polity:fr', 'a:polity:de', 'a:polity:it', 'a:polity:in', 'a:polity:jp', 'a:polity:nl', 'a:polity:es', 'a:polity:se', 'a:polity:ch', 'a:polity:roc', 'a:polity:za', 'a:polity:uk']
+    o: ['Check: the committee']
+- id: cal.1960-01-17.china-leadership
+  cut: {'2': ['Khrushchev''s trip']}
+  line: ['1', '2.1', 'On Khrushchev and the Soviet Union, and on war and China''s own course, below.']
+  parts:
+  - u: ['At the Shanghai meeting''s last session:', '2.2', '3']
+    plus: [9]
+  - u: ['4', '5']
+  order: false
+- id: cal.1960-01-21.soviet-union
+  cut: {'4': ['Eisenhower:']}
+  line: ['1', 'Dulles and Eisenhower speak (below).']
+  parts:
+  - u: ['2', '3', '4.1']
+  - u: ['4.2']
+- id: cal.1960-01-27.soviet-union
+  cut: {'3': ['Bohlen:']}
+  line: ['2', 'Menshikov and Bohlen speak (below).']
+  parts:
+  - u: ['3.1']
+  - u: ['3.2']
+- id: cal.1960-02-11.china-leadership-2
+  line: ['1', '2', 'It hears on the two congresses, and Liu speaks (below).']
+  parts:
+  - u: ['At the Politburo meeting:', '3', '4']
+    s: [0, 2]
+- id: cal.1960-02-16.canada
+  line: ['1', 'Anderson and Fleming speak (below).']
+  parts:
+  - u: ['2']
+  - u: ['3']
+- id: cal.1960-02-26.cuba-2
+  cut: {'2': ['Dillon:']}
+  line: ['1', '2.1', 'Dillon and Rogers speak (below).', '4', '5']
+  parts:
+  - u: ['2.2']
+    s: [0]
+  - u: ['3']
+    s: [0]
