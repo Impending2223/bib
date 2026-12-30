@@ -176,3 +176,15 @@ def test_a_key_older_than_the_name_needs_an_authority(register):
     row = "shukuya-eiichi: {name: Shukutani Eiichi, chars: 宿谷荣一}\n"
     assert any("the key is the name's own" in m for m in problems(register(row)))
     assert problems(register(row.replace("}", ", authority: 'wikidata:Q100454061'}"))) == []
+
+
+def test_a_joined_key_still_resolves(register, tmp_path, monkeypatch):
+    d = tmp_path / "names"
+    d.mkdir()
+    (d / "joined-1.tsv").write_text("# a comment\twith a tab\nkong-yuan\tkung-yuan\tKung Yuan\n"
+                                    "kong-yuan\tfeng-xuan\tFeng Xuan\nno-one\tnobody\tNobody\n", encoding="utf-8")
+    monkeypatch.setattr(lives, "joined_dir", lambda: str(d))
+    ps = {lives.key_of(p["name"]): p for p in lives.everyone(register(ROWS))}
+    alias = lives._CACHE["frus-alias"]
+    assert alias["kung-yuan"] == "kong-yuan" and "Kung Yuan" in ps["kong-yuan"]["names"]
+    assert "feng-xuan" not in alias and "nobody" not in alias      # a person's own key, and a kept key of no one
