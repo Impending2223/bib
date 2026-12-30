@@ -81,7 +81,7 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 280–82: 1, 2, 3'
         - 'w.buchanan-greatest-comeback 233: ?'
         - 'w.ambrose-nixon vol. 2, 149–50: 1, 2, 3, 4'
-        - 'via w.ambrose-nixon II, 149 n.33: F, G, H'
+        - 'via w.ambrose-nixon II, 149 n.33: 4'
     tags: [name:nixon-richard-m, a:polity:ussr, a:place:moscow, a:polity:drv]
   - id: cal.1968-04-01.robert-kennedy-campaign
     when: Apr. 1
@@ -3772,16 +3772,19 @@ entries:
     place: atlanta
     thread: king
     also: [elections-1968]
-    c: Atlanta. Nixon calls on King's family at their home; with Coretta Scott King, by Nixon's account, of his first meeting with King, at Ghana's independence in 1957.{1} Nixon voices his deep admiration for King.{2}
+    c: Atlanta.{3} Nixon calls on King's family at their home; with Coretta Scott King, by Nixon's account, of his first meeting with King, at Ghana's independence in 1957.{4} Nixon voices his deep admiration for King.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.nixon-rn]], 301; [[w.buchanan-greatest-comeback]], 240 (Nixon''s call); [[w.ambrose-nixon]], vol. 2, 151. [[w.farrell-richard-nixon]], 322 (the private call on the widow). See [[cal.1968-04-04.king]]. Names: Nixon, Martin Luther King, Coretta Scott King.'
     src:
       c: bd31d41f
       rows:
-        - 'w.nixon-rn 301: 1'
-        - 'w.buchanan-greatest-comeback 240: 1'
-        - 'w.ambrose-nixon vol. 2, 151: 1, 2'
+        - 'w.nixon-rn 301: 3, 4'
+        - 'w.buchanan-greatest-comeback 240: 3, 4'
+        - 'w.ambrose-nixon vol. 2, 151: 3, 4, 2'
         - 'w.farrell-richard-nixon 322: ?'
-        - 'via w.ambrose-nixon II, 152 n.39: B, C, D'
+        - 'via w.ambrose-nixon II, 152 n.39: 4, 2'
     tags: [name:nixon-richard-m, name:king-martin-luther-jr, name:king-coretta-scott, polity:gh, a:place:atlanta, a:polity:gh]
     time_range:
       - 1968-04-07T14:00Z
@@ -6600,16 +6603,30 @@ entries:
     date: '1968-04-19'
     place: washington
     thread: elections-1968-nixon
-    c: 'Washington. Nixon before the American Society of Newspaper Editors, his first political appearance since King''s death: a speech, then questions.{1} The invitation had come six weeks before. Price, Buchanan and Garment plan it; after Johnson''s withdrawal, a panel of editors in place of a speech. Nixon studies memoranda a week and crams at the Sheraton-Park. He jokes of Romney, Kennedy, Johnson and Rockefeller getting in and out; on the talks, a President needs "a free hand to negotiate an honorable peace." Editors applaud; Price: the last two days may have decided the nomination.{2} That cramming is the weekend before, Apr. 13–14, all but a few aides shut out. He expects Robert Kennedy as his opponent: "I will debate him with everything I''ve got"; on the war he will be silent "as long as there is hope for successful negotiation." Another aide: "We got Rockefeller out in the open."{3} At the Bible Building the staff had agreed beforehand that Rockefeller would propose a big spending program for the cities that Nixon could not and would not match.{4} Scheduled to speak, Nixon insists on questions, having come to like the Hillsboro manner and the feeling of standing alone, "the man in the arena"; he challenges Robert Kennedy to a debate and gets in a dig at Rockefeller; his staff is ecstatic.{5}'
+    c: 'Washington.{6} Nixon before the American Society of Newspaper Editors, his first political appearance since King''s death: a speech, then questions.{7} The invitation had come six weeks before. Price, Buchanan and Garment plan it;{8} after Johnson''s withdrawal, a panel of editors in place of a speech.{9} Nixon studies memoranda a week and crams at the Sheraton-Park. He jokes of Romney, Kennedy, Johnson and Rockefeller getting in and out;{11} on the talks, a President needs "a free hand to negotiate an honorable peace."{12} Editors applaud; Price: the last two days may have decided the nomination.{13} That cramming is the weekend before, Apr. 13–14, all but a few aides shut out. He expects Robert Kennedy as his opponent: "I will debate him with everything I''ve got";{14} on the war he will be silent "as long as there is hope for successful negotiation."{15} Another aide: "We got Rockefeller out in the open."{16} At the Bible Building the staff had agreed beforehand that Rockefeller would propose a big spending program for the cities that Nixon could not and would not match.{4} Scheduled to speak, Nixon insists on questions, having come to like the Hillsboro manner and the feeling of standing alone, "the man in the arena"; he challenges Robert Kennedy to a debate and gets in a dig at Rockefeller;{17} his staff is ecstatic.{18}'
+    cut_from:
+      '6': '1'
+      '7': '1'
+      '8': '2'
+      '9': '2'
+      '10': '2'
+      '11': '10'
+      '12': '10'
+      '13': '10'
+      '14': '3'
+      '15': '3'
+      '16': '3'
+      '17': '5'
+      '18': '5'
     n: '[[w.nixon-rn]], 301–2; [[w.witcover-resurrection-of-richard-nixon]], 287–89; [[w.buchanan-greatest-comeback]], 245, 362 (245: the questions; the ASNE face-off, Rockefeller''s $150 billion and Nixon''s interrogation by the editors, as Buchanan has them; 362: Nixon questioned by the editors after Rockefeller; Buchanan counts it among his best); [[w.ambrose-nixon]], vol. 2, 151. Names: Nixon, Martin Luther King, Price, Buchanan, Garment, Robert Kennedy, Rockefeller.'
     src:
       c: eac30f33
       rows:
-        - 'w.nixon-rn 301–2: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 287–89: 1, 2, 3'
+        - 'w.nixon-rn 301–2: 6, 7'
+        - 'w.witcover-resurrection-of-richard-nixon 287–89: 6, 7, 8, 9, 11, 12, 13, 14, 15, 16'
         - 'w.buchanan-greatest-comeback 245, 362: 4'
-        - 'w.ambrose-nixon vol. 2, 151: 1, 2, 3, 4, 5'
-        - 'via w.ambrose-nixon II, 152 n.39: B, E, H, M, P, Q'
+        - 'w.ambrose-nixon vol. 2, 151: 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 4, 17, 18'
+        - 'via w.ambrose-nixon II, 152 n.39: 7, 9, 12, 15, 17'
     gloss:
       title: Commentary
       text:
@@ -8700,7 +8717,10 @@ entries:
     date: '1968-04-30'
     place: albany
     thread: elections-1968
-    c: 'Rockefeller announces he will seek the Republican nomination.{1} The same day, Massachusetts''s Republican primary: the most write-in votes his.{2} At Albany: the events of the past weeks reveal the gravity of the crisis, and comment from the sidelines will not do; no write-ins in the primary States.{3}'
+    c: 'Rockefeller announces he will seek the Republican nomination.{1} The same day, Massachusetts''s Republican primary: the most write-in votes his.{2} At Albany: the events of the past weeks reveal the gravity of the crisis, and comment from the sidelines will not do;{4} no write-ins in the primary States.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[*New York Times*, May 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/05/01/issue.html). [[w.nixon-rn]], 302 (the announcement, at Albany; Massachusetts); [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (Rockefeller enters Apr. 30, the day of Massachusetts''s primary). [[w.kabaservice-rule-and-ruin]], 236 (Rockefeller''s announcement); [[w.white-making-of-the-president-1969]], 232–33 (Albany, on television; Massachusetts''s thirty-four delegates by write-in); [[w.califano-triumph-and-tragedy-of]], 290 (a week after his dinner with Johnson); [[w.smith-on-his-own-terms]], 529 (the morning of Apr. 30, on national television); [[w.dallek-flawed-giant]], 545 (Apr. 30, after the White House evening, Rockefeller declares himself a candidate for the presidency); [[w.witcover-85-days]], 170 (Rockefeller at Albany: he will actively seek the Republican nomination, staying out of the primary States; not the Massachusetts primary); [[w.witcover-resurrection-of-richard-nixon]], 291–92; [[w.buchanan-greatest-comeback]], 256–57 (Rockefeller''s availability); [[w.ambrose-nixon]], vol. 2, 153. To check: [[w.persico-imperial-rockefeller]], 109 (cited by [[w.kabaservice-rule-and-ruin]], 236 n.56). See [[cal.1968-03-21.elections-1968]]; [[cal.1968-04-30.elections-1968]]. Names: Rockefeller.'
     src:
       c: c050d154
@@ -8714,10 +8734,10 @@ entries:
         - 'w.smith-on-his-own-terms 529: 1'
         - 'w.dallek-flawed-giant 545: 1'
         - 'w.witcover-85-days 170: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 291–92: 1, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 291–92: 1, 4, 5'
         - 'w.buchanan-greatest-comeback 256–57: ?'
-        - 'w.ambrose-nixon vol. 2, 153: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 154 n.45: D'
+        - 'w.ambrose-nixon vol. 2, 153: 1, 2, 4, 5'
+        - 'via w.ambrose-nixon II, 154 n.45: 5'
     gloss:
       title: Commentary
       text:
@@ -9147,16 +9167,23 @@ entries:
     date: 1968-04
     at: after 1968-04-19
     thread: elections-1968-nixon
-    c: 'Eisenhower to Nixon, by letter, on his speech to the editors: "superb"; the question-and-answer format "gives you opportunity for spontaneity, humor, and hard-hitting observations"; the refrain now "Of course, Nixon is well prepared for the presidency, now we must see if we can elect him."{1} By a letter of Apr. 23, he hears good things, notes the campaign''s "real progress" and criticizes, as from others, "the one to the effect that you would, as President, quickly end the war. Even this seems away into the background"; still no endorsement before the convention chooses.{2}'
+    c: 'Eisenhower to Nixon, by letter, on his speech to the editors: "superb";{3} the question-and-answer format "gives you opportunity for spontaneity, humor, and hard-hitting observations";{5} the refrain now "Of course, Nixon is well prepared for the presidency, now we must see if we can elect him."{6} By a letter of Apr. 23, he hears good things, notes the campaign''s "real progress" and criticizes, as from others, "the one to the effect that you would, as President, quickly end the war. Even this seems away into the background";{7} still no endorsement before the convention chooses.{8}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '2'
+      '8': '2'
     n: '[[w.nixon-rn]], 302 (the letter quoted); [[w.ambrose-nixon]], vol. 2, 151–52. Check: Ambrose, vol. 2, 151–52 and 670 n.39, quotes Eisenhower to Nixon, Apr. 23, 1968; whether it is this letter. See [[cal.1968-04-19.elections-1968]]. Check: the day. Names: Eisenhower, Nixon.'
     src:
       c: d08e3c17
       rows:
-        - 'w.nixon-rn 302: 1'
-        - 'via x.1968-04.eisenhower-to-nixon-on-the-asne-speech: 1'
-        - 'w.ambrose-nixon vol. 2, 151–52: 1, 2'
-        - 'via w.ambrose-nixon II, 153 n.42: A, C'
-        - 'via w.ambrose-nixon II, 152 n.39: D'
+        - 'w.nixon-rn 302: 3, 5, 6'
+        - 'via x.1968-04.eisenhower-to-nixon-on-the-asne-speech: 3, 5, 6'
+        - 'w.ambrose-nixon vol. 2, 151–52: 3, 5, 6, 7, 8'
+        - 'via w.ambrose-nixon II, 153 n.42: 3, 6'
+        - 'via w.ambrose-nixon II, 152 n.39: 7'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1968-04.robert-kennedy-campaign-5
     when: Apr.
@@ -9596,7 +9623,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 292: 1, 2'
         - 'w.ambrose-nixon vol. 2, 153: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 153 n.43: I'
+        - 'via w.ambrose-nixon II, 153 n.43: 3'
     tags: [name:nixon-richard-m, name:shafer-raymond-p, name:rockefeller-nelson, a:place:harrisburg, a:place:pennsylvania]
   - id: cal.1968-04.elections-1968-nixon-7
     when: Apr.
@@ -9728,7 +9755,7 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 253: 1, 2'
         - 'w.ambrose-nixon vol. 2, 154: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 155 n.48: D'
+        - 'via w.ambrose-nixon II, 155 n.48: 3'
     tags: [name:nixon-richard-m, name:price-raymond-k-jr, name:roy-innis]
   - id: cal.1968-04.intelligence
     when: Apr.

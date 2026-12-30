@@ -7218,7 +7218,7 @@ entries:
         - 'w.buchanan-greatest-comeback 119: 1'
         - 'w.ambrose-nixon vol. 2, 128: 1, 2'
         - 'w.farrell-richard-nixon 318: 3'
-        - 'via x.1978-04-29.nixon-to-drown-apr-29-1978: D, E'
+        - 'via x.1978-04-29.nixon-to-drown-apr-29-1978: 3'
     tags: [name:nixon-richard-m, name:hillings-patrick-j, name:buchanan-patrick-j, name:graham-billy, name:jack-drown, name:nixon-pat, a:place:los-angeles]
   - id: cal.1967-10.china
     when: Oct.
@@ -7460,7 +7460,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 222: 1'
         - 'w.ambrose-nixon vol. 2, 126: 1, 2'
-        - 'via w.ambrose-nixon II, 126 n.18: D'
+        - 'via w.ambrose-nixon II, 126 n.18: 2'
     tags: [name:nixon-richard-m, a:place:laconia, a:place:waukesha]
   - id: cal.1967-10-27.elections-1968
     when: Oct.
@@ -7509,16 +7509,25 @@ entries:
     thread: elections-1968
     also: [china, vietnam]
     part_of: cal.1967-10.elections-1968
-    c: '"America is a Pacific power"; a Vietnam legacy will be "a deep reluctance" to intervene again, the role of world policeman limited; Japan, Taiwan, Hong Kong, South Korea, Thailand, Singapore and Malaysia are rising; against China, a regional alliance, economic and military, without the United States as a member; Japan to assume its own defense, nuclear weapons included.{1} Policy must "come urgently to grips with the reality of China" without rushing to recognize Peking; "the world cannot be safe until China changes"; Soviet parity and a Chinese nuclear capability could bring a crisis in the seventies; dialogue when Peking''s leaders "turn their energies inward"; against the new isolationists, a Pacific community to match the Atlantic.{2}'
+    c: '"America is a Pacific power";{3} a Vietnam legacy will be "a deep reluctance" to intervene again, the role of world policeman limited;{4} Japan, Taiwan, Hong Kong, South Korea, Thailand, Singapore and Malaysia are rising;{6} against China, a regional alliance, economic and military, without the United States as a member;{7} Japan to assume its own defense, nuclear weapons included.{8} Policy must "come urgently to grips with the reality of China" without rushing to recognize Peking; "the world cannot be safe until China changes";{9} Soviet parity and a Chinese nuclear capability could bring a crisis in the seventies; dialogue when Peking''s leaders "turn their energies inward"; against the new isolationists, a Pacific community to match the Atlantic.{10}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+      '6': '5'
+      '7': '5'
+      '8': '5'
+      '9': '2'
+      '10': '2'
     n: '[[w.ambrose-nixon]], vol. 2, 115, 116.'
     src:
       c: d7037783
       rows:
-        - 'w.ambrose-nixon vol. 2, 115: 1'
-        - 'w.ambrose-nixon vol. 2, 116: 2'
-        - 'via w.ambrose-nixon II, 115 n.29: B'
-        - 'via w.ambrose-nixon II, 116 n.32: D, H, I, J'
-        - 'via w.ambrose-nixon II, 115 n.30: E'
+        - 'w.ambrose-nixon vol. 2, 115: 3, 4, 6, 7, 8'
+        - 'w.ambrose-nixon vol. 2, 116: 9, 10'
+        - 'via w.ambrose-nixon II, 115 n.29: 4'
+        - 'via w.ambrose-nixon II, 116 n.32: 7, 10'
+        - 'via w.ambrose-nixon II, 115 n.30: 8'
     tags: [a:polity:jp, a:polity:roc, a:place:hong-kong, a:polity:rok, a:polity:th, a:polity:sg, a:polity:my, a:polity:prc, a:polity:us, a:place:peking, a:polity:ussr]
   - id: cal.1967.elections-1968-nixon-39
     when: Oct.
@@ -7526,13 +7535,16 @@ entries:
     thread: elections-1968-nixon
     also: [civil-disorders, press]
     part_of: cal.1967.elections-1968-nixon-2
-    c: The Negro family is in crisis, Nixon writes, because welfare "provides money for dependent children only as long as the father stays away from home"; welfare reform and investment cannot solve racism and riots, the black community first having to reject lawlessness.{1} The country has become "the most lawless and violent in the history of free peoples," with a "growing tolerance of lawlessness" among civil-rights groups; he asks more police, better paid and trained.{2}
+    c: The Negro family is in crisis, Nixon writes, because welfare "provides money for dependent children only as long as the father stays away from home"; welfare reform and investment cannot solve racism and riots, the black community first having to reject lawlessness.{1} The country has become "the most lawless and violent in the history of free peoples," with a "growing tolerance of lawlessness" among civil-rights groups;{3} he asks more police, better paid and trained.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.ambrose-nixon]], vol. 2, 125. Names: Nixon.'
     src:
       c: 7f8ea27f
       rows:
-        - 'w.ambrose-nixon vol. 2, 125: 1, 2'
-        - 'via w.ambrose-nixon II, 125 n.17: C'
+        - 'w.ambrose-nixon vol. 2, 125: 1, 3, 4'
+        - 'via w.ambrose-nixon II, 125 n.17: 3'
     tags: [name:nixon-richard-m]
   - id: cal.1967-10.elections-1968-nixon-6
     when: Oct., early
