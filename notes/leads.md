@@ -7704,3 +7704,20 @@ Each awaits a source that gives its time; the book gives none.
 ### Sources not reached or not read
 - FRUS 1964–68, I, doc. 228 (Johnson's letter to Taylor as sent): cal.1964-06-25.vietnam-3.
 - FRUS 1961–63, XIII, doc. 338 and notes (Rusk's talks on the forged paper with Franco Nogueira in Athens and Pereira in Washington): cal.1964-06-26.angola.
+## FRUS July 6-9, 1962 (frus-1962-07-2, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-2-sonnet.md)
+- National. FRUS 1961-63, IX, doc. 144 (Funari's record of the June 23 White House staff meeting on aid and the balance of payments; in its notes the June 20 memorandum of Kennedy to Dillon and Hamilton, the June 28 memorandum of Dungan to Hamilton, the July 6 meeting with the President): on no reading list, not read; `sources/frus-text/1962-06.json.xz`: cal.1962-06-21.foreign-aid.
+## FRUS July 10-12, 1962 (frus-1962-07-3, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-3-sonnet.md)
+- IX, docs. 311 and 312 (Rusk's and Hodges's memoranda to the NSC, July 1962), sent with docs. 309 and 310: not in this batch.
+- cal.1962-07-10.defense-soviet-forces now tells the 502d NSC sitting (space-2 of the reading folded into it); VIII, doc. 103, the committee's report, is unread.
+- Pierre Salinger, *With Kennedy*, 191, on Bolshakov.
+- No thread for refugees: the UNHCR entries (XXV, doc. 318) sit in `united-nations`; a refugees thread could be proposed (C4).
+## FRUS July 12-16, 1962 (frus-1962-07-4, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-4-sonnet.md)
+- FRUS 1961–63, XVII, p. 735 n.4 (Grant's letter of June 25 to William Bundy on Hawk for Israel): cal.1962-07-16.israel.
+- JCSM-507-62, the Joint Chiefs' appraisal of the Israel–UAR air balance (with XVIII, doc. 3): perhaps what cal.1962-07-12.middle-east tells.
+- "Robinson, the NBC man", interviewing Stevenson in Manila June 11 (XXIII, doc. 374): cal.1962-06-11.philippines.
+## FRUS July 20-22, 1962 (frus-1962-07-6, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-6-sonnet.md)
+- XXIII 276 n.2: Rusk-Subandrio memorandum of conversation, July 19 (656.9813/7-1962); cal.1962-07-19.west-new-guinea.
+- X 357 n.0: Lansdale to U. Alexis Johnson, July 20 (S/S Files, Lot 65 D 438, Mongoose); cal.1962-07-20.cuba-7.
+- XV 82 n.1: Sectos 14 and 16, the Gromyko memcons (Lot 65 D 533, CF 2136), Ball's telephone conversations (JFKL, Ball Papers); cal.1962-07-22.berlin-and-vienna-4.
+- XXV 434 n.2: Gilpatric to Kennedy, May 25, 1962, and its attachment; cal.1962-07-21.defense.
+- XII 284 (a draft telegram): Kennedy spoke to Ormsby-Gore on British Guiana "during weekend July 20"; bears on cal.1962-07-20.latin-america-british-guiana.
