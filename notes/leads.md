@@ -7607,3 +7607,14 @@ Each awaits a source that gives its time; the book gives none.
 - Lodge to State, May 21, 1964 (FRUS 1964-68, I, doc. 165), the talk Lodge recalls: cal.1964-05-25.vietnam-saigon.
 - Johnson's May 20 letter to Nasser, FRUS 1964-68, XVIII, doc. 59: cal.1964-05-28.egypt.
 - XXX 33 names "Grant" by surname and title only (Director, Asian Communist Affairs): settle the first name, and the people row "grant": cal.1964-05-28.china.
+
+## FRUS May 29-31, 1964 (frus-1964-05-10, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-10-sonnet.md)
+
+- Bowles to State, telegram 3572, May 30 (Johnson Library, NSF, Country File, India, Vol. II): cal.1964-05-30.india.
+- Komer to McGeorge Bundy, June 3 (same file): cal.1964-06-03.india.
+- Chavan's message from Rusk's plane (same file): the day, cal.1964-05-27.india-3.
+- Read's combined summary record of May 30 and Rusk's Secto 25 (RG 59, POL 27 LAOS): cal.1964-05-29.laos-3, cal.1964-05-30.laos.
+- American Foreign Policy: Current Documents, 1964, 856-57: the text of the Security Council's June 4 resolution on Cambodia, cal.1964-06-04.cambodia.
+- Department of State Bulletin, June 15, 1964, 924-26: the Romanian joint declaration, cal.1964-06-01.romania.
+- The United Nations' record of the June 4 resolution (not reached).
+- XVIII 62, the earlier instruction to Cairo on the UAR missile program (Deptel 5567): cal.1964-05-30.egypt.
