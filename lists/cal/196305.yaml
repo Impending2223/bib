@@ -842,6 +842,49 @@ entries:
         - 'w.farrell-richard-nixon 313: 5'
         - 'w.wicker-one-of-us 269: 1, 6'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, city:nyc, name:nixon-pat, a:place:california, a:place:new-york-city, a:place:washington, a:place:paris]
+    conflict:
+      - field: src
+        ours:
+          c: f1b34cf7
+          rows:
+            - 'w.white-suite-3505 146: 1, 2'
+            - 'w.white-making-of-the-president-1969 43: ?'
+            - 'w.goldberg-barry-goldwater 171: 1'
+            - 'w.novak-agony-of-the-g 167: 1, 2'
+            - 'w.perlstein-before-the-storm 198: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 43: 1, 2, 3'
+            - 'w.buchanan-greatest-comeback 20: 1'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1936: 1, 2, 4'
+            - 'w.ambrose-nixon vol. 2, 22: 1, 2, 3, 4'
+            - 'w.farrell-richard-nixon 313: 5'
+            - 'w.wicker-one-of-us 269: 1, 6'
+        theirs:
+          c: 8c407989
+          rows:
+            - 'w.white-suite-3505 146: 1, 2'
+            - 'w.white-making-of-the-president-1969 43: ?'
+            - 'w.goldberg-barry-goldwater 171: 1'
+            - 'w.novak-agony-of-the-g 167: 1, 2'
+            - 'w.perlstein-before-the-storm 198: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 43: 1, 2, 3'
+            - 'w.buchanan-greatest-comeback 20: 1'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1936: 1, 2, 4'
+            - 'w.ambrose-nixon vol. 2, 22: 1, 2, 3, 4'
+            - 'w.farrell-richard-nixon 313: 5'
+        base:
+          c: 2689438e
+          rows:
+            - 'w.white-suite-3505 146: 1, 2'
+            - 'w.white-making-of-the-president-1969 43: ?'
+            - 'w.goldberg-barry-goldwater 171: 1'
+            - 'w.novak-agony-of-the-g 167: 1, 2'
+            - 'w.perlstein-before-the-storm 198: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 43: 1, 2, 3'
+            - 'w.buchanan-greatest-comeback 20: 1'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1936: 1, 2, 4'
+            - 'w.ambrose-nixon vol. 2, 22: 1, 2, 3, 4'
+            - 'w.farrell-richard-nixon 313: 5'
+        from: git merge lists/cal/196305.yaml
   - id: cal.1963-05-02.alabama-birmingham
     when: May 2
     date: '1963-05-02'
@@ -7899,7 +7942,7 @@ entries:
     c: 'House passes H.R. 6009: the temporary debt limit $307 billion through June, $309 billion through Aug. 31.{1} Byrnes''s motion to recommit, to keep $305 billion, refused, [195–222](https://voteview.com/rollcall/RH0880027);{2} passed, [213–204](https://voteview.com/rollcall/RH0880028).{3} Split: Democrats 212–32, Republicans 1–172, Joseph W. Martin Jr. alone unopposed.{4}'
     n: 'The House sat from noon to 6:53 p.m.: [Daily Digest, D208](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=206). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt7/pdf/GPO-CRECB-1963-pt7-2-1.pdf) (1963). [[w.cq-weekly-report]], Dec. 20, 1963, 2219. To check: [[w.morgan-deficit-government]]. See [[cal.1960-06-08.economy-debt-limit]]. Names: Byrnes, Joseph W. Martin Jr.. Check: the page.'
     src:
-      c: 6b9b7310
+      c: fda5df2f
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=206: 1'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt7/pdf/GPO-CRECB-1963-pt7-2-1.pdf: 1, 2, 3'

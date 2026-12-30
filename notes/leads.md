@@ -8208,3 +8208,145 @@ Points to settle:
 - DDF 1962, II, 437 f., 473 f., 480 f. and 554-571.
 - Krone, *Tagebücher*, II, 119-131 (the coalition talks of December 1962).
 - Osterheld, *Kanzleijahre*, 176 f., and Stikker, *Bausteine*, 436-438 (Stikker in Bonn, January 1963).
+
+## AAPD 1961, nos. 330-351 (aapd-1961-12, merged Dec. 30, 2026; notes/book-checks/aapd-1961-12-sonnet.md)
+
+- Not held: the reports of the Eichmann observer (B 1, Bd. 81; [[cal.1961-09-13.israel]]), the Four-Power Working Group report BER-1 of Sept. 11-13 (Handakten Grewe, Bd. 79; [[cal.1961-09-11.berlin-and-vienna-5]]) and the NATO working group report CM(61)82 ([[cal.1961-09-29.europe-and-the-alliance-2]]).
+- Open to reading, cited by the volume's notes: *The Times*, Sept. 15, 1961; *New York Times*, Sept. 6 and 8; *Der Spiegel*, Aug. 23 and Sept. 6 ([[cal.1961-09-06.berlin-and-vienna-12]], [[cal.1961-09-15.press-world]]).
+
+## DDF 1960, II, nos. 33-53 (ddf-1960-2c, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2c-sonnet.md)
+
+- The volume's notes name many unpublished French telegrams; the entries marked "To check" point to them.
+- II, 162 n.2: Khrushchev's message to de Gaulle of July 23 is printed by La Documentation française, *Articles et documents*, no. 0981 ([[cal.1960-07-23.soviet-union]]).
+- II, 163-164 (no. 54 and its notes, the Rambouillet talks and Seydoux's telegram of July 26) is for the reader of those pages.
+- II, 153: the volume spells the West German ambassador "Growe"; entered as Grewe.
+
+## DDF 1960, II, nos. 54-71 (ddf-1960-2d, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2d-sonnet.md)
+
+- II, 176 n.1 and 177 n.1 send to nos. 86, 103, 162 and 165 for Debré's October visit and Macmillan's August visit to Bonn; II, 211 n.2 sends to no. 160 for the land accord with Tunisia.
+- The entries marked "To check" name unpublished telegrams; the originals are at the French diplomatic archives.
+- II, 209-210 (no. 69): the French reply to the Soviet note of June 30, told with the Western note of Aug. 8 ([[cal.1960-08-08.berlin-and-vienna-2]]); the day it was handed in is open.
+- II, 195: Gomulka's criticism may be his Katowice speech of July 6 ([[cal.1960-07-06.comecon-2]]).
+
+## DDF 1961, I, nos. 20-40 (ddf-1961-1b, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1b-sonnet.md)
+
+- I, 85 n.1: the note verbale of February 1961 answering the Entente states' drafts is not printed ([[cal.1961-02.ivory-coast]]).
+- I, 100 n.1: the M.L.A. notes of Jan. 9 and Feb. 1 on the Algerian conflict and Franco-German relations are not printed.
+- *L'Année politique* 1960 and 1961, at the pages the volume's notes give, is not read ([[cal.1961-01-30.space]]).
+
+## AAPD 1961, nos. 372-393 (aapd-1961-14, merged Dec. 30, 2026; notes/book-checks/aapd-1961-14-sonnet.md)
+
+- Records the volume's notes name and the series lacks (registered by the witness file): the telegrams and memoranda behind nos. 373-393 (PA/AA B 2-VS, B 130 and VS-Bände), NATO PO/61/765 and PO (61) 722 on the NATO Archives site, DDF 1961, II, 391-92, and Mirbach's reports of 1960 from Djakarta.
+- Names to check against a second source: Lessing (East German trade mission in Djakarta, [[cal.1960-05-08.west-new-guinea]]), Sefrin ([[cal.1960-08-20.indonesia]]), Kalina, no forename given ([[cal.1961-09-28.congo-4]]).
+- Joseph Alsop, "Facts about the Missile Balance", *New York Herald Tribune*, Sept. 25, 1961 (European edition, 6): not read ([[cal.1961-09.defense]]).
+
+## DDF 1960, II, nos. 72-91 (ddf-1960-2e, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2e-sonnet.md)
+
+- II, 245 n.3: the editors take Seydoux's "letter from Macmillan to Khrushchev" for the British note of Aug. 12; the text does not bear that out, and the letter is not found ([[cal.1960-08-08.berlin-and-vienna-2]]).
+- DDF 1960, I, no. 28 (Mohammed V's Lebanon visit) may date what II, 253 calls "last winter" ([[cal.1960-01.morocco]]).
+
+## DDF 1961, I, nos. 1-19 (ddf-1961-1a, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1a-sonnet.md)
+
+- [[cal.1961-01-16.laos-5]]: de Gaulle's reply cites Khrushchev's letter as of Jan. 9; I, no. 6 prints it dated Jan. 7. Look at Moscow's side of the exchange and no. 20.
+- [[cal.1961-01-13.ivory-coast]]: the Abidjan press of Jan. 14 for Ekra's statement.
+- [[cal.1961-01-05.ivory-coast]]: I, no. 19 gives the Ouagadougou meeting as Jan. 6-7 (p. 49) and 5-6 (p. 51).
+- [[cal.1961-01-05.congo-3]], [[cal.1961-01-07.congo]]: the Soviet letters are dated Jan. 5 and 7 (I, 24) and Jan. 4 and 6 (I, 39); see U.N. Docs. S/4614 and S/4616.
+- [[cal.1960-12-23.africa-algeria-morocco-2]]: the Tunisian communication itself is in DDF 1960, II, no. 289.
+- The French embassy document 6,328 of Sept. 1961 on the Casablanca conference (I, 14 n.2) is not seen.
+
+## DDF 1960, II, nos. 113-128 (ddf-1960-2g, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2g-sonnet.md)
+
+- A Paris despatch 30/EU to Washington, dated Nov. 22 with no year, on non-military countermeasures in a Berlin crisis (II, 341 n.1).
+- The volume dates the admission of the former Community states Sept. 20, Lumumba's appeal to the Soviets July 14, Mobutu's Comité de salut public Sept. 19 and the Léopoldville conference Aug. 25-31, against the calendar's lines: Check in cal.1960-09-21.united-nations-4, cal.1960-07-15.congo-lumumba-3, cal.1960-09-21.congo-2 and cal.1960-08-25.congo-5.
+- Bourguiba's Kairouan speech of Sept. 3 (II, 324 n.4; cal.1960-09-03.tunisia) may be the source of the words in cal.1960-09-06.africa-algeria-morocco: see the *New York Times*, Sept. 9, 1960.
+
+## DDF 1960, II, nos. 92-112 (ddf-1960-2f, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2f-sonnet.md)
+
+- II, 272 (no. 95) prints "M. Donald Heath" for Edward Heath.
+- II, 273 (no. 96) heads Dejean's Moscow telegram "Paris".
+- II, 267 n.1 (no. 93) prints Cameroon's joining the Common Market on "16 juin" with no year, and 270 n.1 French aid as "2.435 milliards" of CFA francs; both carry a Check ([[cal.1960-06-16.cameroon]], [[cal.1960-10-18.cameroon]]).
+- II, 280 n.1 gives Aug. 19 for the publication of the German generals' memorandum, month-only in [[cal.1960-08.defense-2]].
+- II, 294 n.2 puts the NATO Council's hearing of June 10 at SHAPE; [[cal.1960-06-10.europe-and-the-alliance]] gives Paris.
+- II, 282-285 prints Boghé as "Boghi".
+
+## AAPD 1961, nos. 85-111, those of order 1 left (aapd-1961-o2d, merged Dec. 30, 2026; notes/book-checks/aapd-1961-o2d-sonnet.md)
+
+- Finletter's statement to the NATO Council, Mar. 29 (`cal.1961-03-29.europe-and-the-alliance`): Walther, Drahtbericht Nr. 310, B 130, Bd. 1996 A (201), PA/AA.
+- The Sudan outlines and Nasr's letter of Mar. 26 (`cal.1961-03.sudan`, `cal.1961-03-26.sudan`): VS-Bd. 5037 (III A 4), PA/AA.
+- The British record on consultation of Feb. 1961 and Brentano's London words (`cal.1961-02-23.european-community-2`): B 2 (Büro Staatssekretär), Bd. 77.
+
+## DDF 1961, I, nos. 41-54 (ddf-1961-1c, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1c-sonnet.md)
+
+- Unprinted: the telegrams and despatches registered as witnesses (Warsaw 107-110, New York 252-255 and 272-276, Paris to Washington with Kennedy's message in English, Washington 513-525, Bonn 577-580 and 684 among them).
+- `cal.1961-02-12.congo`: Dayal's report S/4688, not read; United Nations records.
+- `cal.1960-04.laos-8`: the day the State Department told the French embassy of the instructors' extension; DDF 1960 or FRUS.
+- `cal.1961-01-28.rwanda`: the Mwami's name; Belgian or UN records.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 352-371 (aapd-1961-13, Sonnet, merged Dec. 30, 2026; notes/book-checks/aapd-1961-13-sonnet.md)
+
+- *Chruschtschows Westpolitik*, III, 446-70 (Khrushchev with Spaak, Sept. 19, 1961; `cal.1961-09.berlin-and-vienna-2`).
+- DzD IV/7, pp. 200, 394, 464, 491-93, 507-9 (cited by [[w.aapd-1961]] in nos. 352-371).
+- Spaak, *Memoiren*, 516-18; Krone, *Tagebücher*, 533.
+- FRUS 1961-1963, XIV, doc. 156, and the Arms Control microfiche supplement, docs. 52 and 54.
+- DDF 1961, II, 432-33 and 457-59.
+- *Bulletin der EWG* 9-10/1961, 6, and 1/1962, 5-6; *The Times*, Sept. 30, 1961, 7; *Frankfurter Allgemeine Zeitung*, Sept. 25 and 30, 1961.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 394-411 (aapd-1961-15, Sonnet, merged Dec. 30, 2026; notes/book-checks/aapd-1961-15-sonnet.md)
+
+- French record of Rusk's meeting with the three ambassadors, Oct. 3 (DDF 1961, II, 462-466), not read (`cal.1961-10-03.berlin-and-vienna-21`).
+- American record of the Grewe-Rusk talk of Oct. 4 (FRUS 1961-63, Berlin microfiche supplement, doc. 193), not read (`cal.1961-10-04.berlin-and-vienna-13` and its parts).
+- NATO Archives, https://www.nato.int/cps/en/natohq/73532.htm, 73537.htm and 71083.htm: the directive to the commanders, Norstad's analysis and the replies to the Plan of Action (`cal.1961-10-06.europe-and-the-alliance-2`).
+- Home's UN speech of Sept. 27 (DzD IV/7, 590) and Reynaud's account of Khrushchev (DzD IV/7, 505), not read (`cal.1961-09-27.berlin-and-vienna-14`, `cal.1961-09-23.berlin-and-vienna-6`).
+
+## Documents diplomatiques français 1961, tome I, nos. 55-74 (ddf-1961-1d, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1d-sonnet.md)
+
+- DDF 1961, I, nos. 75 and 88 (de Gaulle and Macmillan, Feb. 15-21) and *Lettres, notes et carnets*, IX, 42: outside the set.
+- The telegrams, notes and dispatches the footnotes of nos. 55-74 name and the volume does not print: registered as witnesses, not read.
+- U.N. document S/4688 (Dayal's report of Feb. 12 on Lumumba's death), not read (`cal.1961-02-12.congo`).
+
+## DDF 1960, II, nos. 129-148 (ddf-1960-2h, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2h-sonnet.md)
+
+- II, no. 149 (the general staff's study of the Algerian provisional government, Sept. 29), from p. 418: outside the run's set.
+- The volume spells Yassıada "Yassiada", and the editors' note on the Kano telegram (II, 374 n.1) has "opinion publique nigérienne" where Nigerian opinion seems meant.
+- The unprinted telegrams the editors' notes name stand behind "To check:" in their entries; the originals are in the French diplomatic archives.
+
+## Documents diplomatiques français 1961, tome I, nos. 75-97 (ddf-1961-1e, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1e-sonnet.md)
+
+- The French telegrams, dispatches and notes the footnotes of nos. 75-97 name and the volume does not print: registered as witnesses, not read.
+- *L'Année politique*, 1961, 378-79 (Lumumba), 381-82 (the German treaty), 391 (Seno, Mar. 13), cited by the volume and not read (the February plane incident entries; `cal.1961-03-13.laos-2`).
+- La Documentation française, *Articles et documents*, no. 0.1077 (Mar. 30, 1961), 3-6: the French text of the Soviet memorandum of Feb. 17, which would settle its date (DDF 1961, I, no. 85, 227 n.5) (`cal.1961-02-17.berlin-and-vienna`).
+- U.N. documents S/4706, S/4722, S/4733/Rev.1, S/4741, S/4745 and S/4752: the drafts, the resolution and the Secretary-General's report, not read (the Security Council entries of Feb. 14-27).
+
+## AAPD 1961, nos. 412-426 (aapd-1961-16, Sonnet, merged Dec. 30, 2026; notes/book-checks/aapd-1961-16-sonnet.md)
+
+- Records the volume names in its notes and does not print (Grewe's cables nos. 2662, 2703, 2719, 2755, 2781; Drahterlasse nos. 1385, 1471, 3287, 3373; B 130, Bd. 7008 A, the Carstens papers): each entry resting on them says "To check".
+- Brentano's marks on Grewe's cable (no. 426): no day given (the entry says "Check: the day").
+- Several government papers give no place and take Bonn, with "Check: the place".
+
+## Documents diplomatiques français 1961, tome I, nos. 116-136 (ddf-1961-1g, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1g-sonnet.md)
+
+- DDF 1961, I, no. 137 (p. 355, not on the run's list): de Gaulle's answer to Tunis, Paris, Mar. 16, 1961, 19 h 20; it would date `cal.1961-03.africa-algeria-morocco`.
+- Rabat telegrams 5143 (Oct. 15, 1960) and 6027 (Nov. 29, 1960) on Mohammed V's turn against France, printed as DDF 1960, II, nos. 171 and 238 (no. 131, 341 n.1); not read.
+- *Lettres, notes et carnets*, IX, 54-55 (named at no. 124, 322 n.4; `cal.1961-03-09.europe-and-the-alliance-2`), not read.
+
+## Documents diplomatiques français 1961, tome I, nos. 98-115 (ddf-1961-1f, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1f-sonnet.md)
+
+- Tunis telegram 799 of Feb. 20 (the *Afrique Action* interview with the Entente heads at Niamey) and Niamey telegrams 86-89 and 103-110 (no. 105 notes): not reproduced; the communiqué of Feb. 19 is quoted only in part (`cal.1961-02-18.africa`, `cal.1961-02-20.africa`).
+- Washington telegrams 952-959 of Feb. 25 (McCloy and Ormsby-Gore, Feb. 23) and 989-991 of Feb. 28 (the *Star* leak): not retained (`cal.1961-02-23.testing`, `cal.1961-02-28.defense-7`).
+- Telegram 683 to Rabat of Mar. 4 (de Gaulle's answer on Ben Bella): not retained (`cal.1961-03-04.morocco`).
+- Olivier Long, *Le dossier secret*; Bernard Tricot, *Les sentiers de la paix*, 225-233; Redha Malek, *L'Algérie à Évian* (no. 114 n.1): the Lucerne and Neuchâtel talks (`cal.1961-03-05.africa-algeria-morocco`).
+- Note 37 of the U.N. directorate, Mar. 31 (no. 110 notes): the French stand on the Congo costs (`cal.1961-03-02.congo-14`).
+- Mitterrand's articles in *L'Express* on China (no. 99).
+
+## DDF 1960, II, nos. 149-161 (ddf-1960-2i, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2i-sonnet.md)
+
+- No. 162 (Bonn, Oct. 7-8, Debré and Adenauer) starts on p. 467, outside the run.
+- New York telegrams 2189-2203 and 2193 (Oct. 3 and 8; no. 155, 439 n.3 and 441 n.1) and the Tunis telegrams with the text of the land protocol and its annexes (no. 160, 462 nn.1-4, 465 n.1): unread, at the French diplomatic archives.
+- Spaak's ten-year NATO plan of July 1960, *Combats inachevés*, vol. 2, 213-214 (no. 157, 446 n.3).
+- `cal.1960-10-13.africa-2`: the volume's note gives 400,000 hectares, the telegram of Oct. 7 100,000 (no. 160, 463 and n.1).
+- The forenames of Maj. Gen. Coulibaly (people key `coulibaly`) and of "M. Hankey" of the British delegation (key `hankey`; no. 157): neither is in the volume's index.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 112-143, the documents put by (aapd-1961-o2e, Sonnet, merged Dec. 30, 2026; notes/book-checks/aapd-1961-o2e-sonnet.md)
+
+- Etzdorf's Drahtbericht 73 and Carstens's 74 of May 10 on the Oslo afternoon sitting of May 9 (VS-Bd. 547) are not printed (`cal.1961-05-09.europe-and-the-alliance-29`; no. 142, 640 n.30).
+- The annexes to nos. 120 and 135 (B 130, Bd. 2217; B 20-200, Bd. 507) are not printed: the study commission and Lemaignen talks.

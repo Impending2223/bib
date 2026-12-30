@@ -921,7 +921,7 @@ entries:
     part_of: cal.1967-07-03.egypt
     c: 'INR finds it hard to avoid concluding that both approaches spring from one inspiration, probably Nasser''s: as the Yugoslav correspondent Milenkovic noted, Cairo sees that only talks and "crucial concessions" could win back the ground, and probably, before and after Podgorny''s June 22 visit, that Moscow cannot give the aid needed, which only the U.S. or France can, at the price of concessions to them; he appears to have seen he could not get it in his own name, so may have delegated one group to the French, as Nasir to the Americans, which would explain the delay over the Rome trip while he awaited de Gaulle.'
     n: '[FRUS 1964–68, XIX, doc. 339](https://history.state.gov/historicaldocuments/frus1964-68v19/d339) (Conclusions). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-07-03.egypt]]. Names: Nasser, Salah Nasir, de Gaulle, Milenkovic, Podgorny.'
-    tags: [name:nasser-gamal-abdel, name:nasir-salah, name:de-gaulle-charles, name:milenkovic, name:podgorny-nikolai-v, a:place:cairo, a:place:moscow, a:polity:fr, a:place:rome, a:polity:yu]
+    tags: [name:nasser-gamal-abdel, name:nasir-salah, name:de-gaulle-charles, name:milenkovic, name:podgorny-nikolai-v, a:place:cairo, a:place:moscow, a:polity:fr, a:place:rome]
   - id: cal.1967-07-03.egypt-14
     when: July 3
     date: '1967-07-03'
@@ -10067,7 +10067,7 @@ entries:
       - cal.1967-07-16.egypt
     c: The American Ambassador in Ankara passes Kuneralp the substance of State's message on El Zyyat.
     n: '[FRUS 1964–68, XIX, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v19/d371) (n.3). Made public: FRUS 1964–68, XIX (2004). To check: Ankara to State, telegram 290, July 18 (cited by FRUS 1964–68, XIX, doc. 371 n.3). See [[cal.1967-07-16.egypt]]. Names: Kuneralp, El Zyyat. Check: the Ambassador''s name, not given.'
-    tags: [name:kuneralp, name:zayyat-mohamed-hassan-el, a:place:ankara, a:polity:uar]
+    tags: [name:kuneralp, name:zayyat-mohamed-hassan-el, a:place:ankara]
   - id: cal.1967-07-18.congo-2
     when: By July 18
     date: '1967-07-18'
@@ -19683,6 +19683,21 @@ entries:
         - 'w.black-richard-m-nixon 501, 500: 2'
     tags: [name:nixon-richard-m, name:warren-weaver-jr, name:rockefeller-nelson, name:percy-charles-h, name:reagan-ronald]
     conflict:
+      - field: src
+        ours:
+          c: 7f3cc214
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 210: 1'
+            - 'w.black-richard-m-nixon 501, 500: 2'
+        theirs:
+          c: 3f9af44b
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 210: all'
+        base:
+          c: 46cb335f
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 210: all'
+        from: git merge lists/cal/196707.yaml
       - field: src
         ours:
           c: 7f3cc214

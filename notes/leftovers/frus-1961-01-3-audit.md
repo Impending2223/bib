@@ -38,7 +38,7 @@ Changed:
 
 - `cal.1961-01-19.economy-gold-4`: a true duplicate of 2b's `cal.1961-01-19.economy-gold-2` (Eisenhower on the division and dependents). McNamara's notes go there instead, by two `add-words` (the division from NATO; like limits for other departments' dependents).
 - `cal.1961-01-26.middle-east`: a true duplicate of the tree's `cal.1961-01.middle-east` (the Joint Chiefs on Iran, from Poole). Now an `edit` (`kind: correct`: the date, Jan. 26, from the record), a `primary` (the memorandum), an `add-words` and a `names` on the tree entry.
-- `cal.1961-01-23.soviet-union-3` (folded into the delivery), `cal.1961-01-26.europe-and-the-alliance-britain` and `-2` (one message, re-dated).
+- `cal.1961-01-23.soviet-union-4` (folded into the delivery), `cal.1961-01-26.europe-and-the-alliance-britain` and `-2` (one message, re-dated).
 - Two entries I made and struck under R18 (covering notes): Chapla's of Mar. 3 to Bundy, Bromley Smith's of Jan. 27 to Bundy.
 
 ## Added (36)

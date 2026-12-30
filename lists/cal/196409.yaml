@@ -9819,6 +9819,28 @@ entries:
         - 'A traveling aide of Nixon''s (later): "He was a one-man truth squad," but what Goldwater said "was a Gordian knot and nobody had a sword" ([[w.witcover-resurrection-of-richard-nixon]], 101–2).'
         - 'Witcover (1970): the tour changed little for Goldwater and perhaps saved few Republicans, but the party remembered that Nixon had tried hard in its darkest hour, beside the half-hearted response of Rockefeller, Keating, Romney and others ([[w.witcover-resurrection-of-richard-nixon]], 102).'
     tags: [name:nixon-richard-m, name:nick-ruwe, name:goldwater-barry-m, name:miller-william-e, name:johnson-lyndon-b, state:ny, name:finch-robert-h, a:place:new-york-city, a:place:moscow]
+    conflict:
+      - field: src
+        ours:
+          c: e06c14af
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 101–2: 1'
+            - 'w.ambrose-nixon vol. 2, 56: 1'
+            - 'w.aitken-nixon ch. 15 at n.39: 2'
+            - 'w.wicker-one-of-us 277: ?'
+        theirs:
+          c: 75a12e13
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 101–2: 1'
+            - 'w.ambrose-nixon vol. 2, 56: 1'
+            - 'w.aitken-nixon ch. 15 at n.39: 2'
+        base:
+          c: e06c14af
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 101–2: 1'
+            - 'w.ambrose-nixon vol. 2, 56: 1'
+            - 'w.aitken-nixon ch. 15 at n.39: 2'
+        from: git merge lists/cal/196409.yaml
   - id: cal.1964-09.california
     when: Sept., late
     date: 1964-09
