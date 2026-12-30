@@ -197,14 +197,17 @@ def on_election(e):
 
 def problems(series):
     """The calendar's `c` that gives a result not in the form (STYLE 1-7)."""
+    return [p for lst in series.lists.values() if lst.kind == "calendar"
+            for p in part(e for _, e in lst.entries())]
+
+
+def part(entries):
+    """problems() for some of the calendar's entries, each by itself (sheets.py keeps them a file at a time)."""
     out = []
-    for lst in series.lists.values():
-        if lst.kind != "calendar":
+    for e in entries:
+        c = e.get("c")
+        if not isinstance(c, str) or not e.get("date") or (e.get("thread") or "").startswith("opinion"):
             continue
-        for _, e in lst.entries():
-            c = e.get("c")
-            if not isinstance(c, str) or not e.get("date") or (e.get("thread") or "").startswith("opinion"):
-                continue
-            for kind, words, msg in scan(c, on_election(e), bool(CHECKED.search(e.get("n") or ""))):
-                out.append((e["id"], f"{words!r}: {msg}"))
+        for kind, words, msg in scan(c, on_election(e), bool(CHECKED.search(e.get("n") or ""))):
+            out.append((e["id"], f"{words!r}: {msg}"))
     return out

@@ -12,11 +12,13 @@ STYLE
     let it take the page itself.
  5. A worker is renewed: it does a share of the tasks (a sixth of its part) and goes, and another is forked. What the
     workers share with this process is copied into each as it is used, a gigabyte a worker over a long stage; a new one
-    starts with none of it (Dec. 25, 2026: GitHub's machine was lost for want of memory in the Names pages).
+    starts with none of it (Dec. 25, 2026: GitHub's machine was lost for want of memory in the Names pages). Not so for
+    a short stage whose workers keep what they work out for the next item (renew=None: check.py's).
  6. A worker killed (the machine out of memory) stops the build with an error; a Pool alone would wait for it for ever.
 """
 import gc
 import multiprocessing
+import multiprocessing.pool
 import os
 import zlib
 
@@ -39,18 +41,30 @@ def _start(work):
     _IN, _WORK = True, work
 
 
+class _Pool(multiprocessing.pool.Pool):
+    """A Pool that keeps every worker it starts in `started`: a renewed one may come and be killed between two looks."""
+
+    def __init__(self, *a, **k):
+        self.started = []
+
+        def process(ctx, *args, **kw):
+            p = ctx.Process(*args, **kw)
+            self.started.append(p)
+            return p
+        self.Process = process
+        super().__init__(*a, **k)
+
+
 def _come(pool, it):
     """The results as they come; an error once a worker has been killed (STYLE 6)."""
-    seen = {}
     while True:
-        seen.update((p.pid, p) for p in list(pool._pool))
         try:
             yield it.next(timeout=5)
         except StopIteration:
             return
         except multiprocessing.TimeoutError:
-            for p in seen.values():
-                if p.exitcode not in (None, 0):
+            for p in list(pool.started):
+                if p._popen is not None and p.exitcode not in (None, 0):
                     raise RuntimeError(f"par: a worker was killed (exit code {p.exitcode}): the machine was most likely "
                                        "out of memory (BIB_JOBS=2 needs less)") from None
 
@@ -60,19 +74,20 @@ def _some(r):
     return [fn(x) for x in items[r[0]:r[1]]]
 
 
-def each(fn, items, chunk=1):
+def each(fn, items, chunk=1, renew=RENEW):
     """STYLE 1, each result as soon as it and those before it are ready. chunk: so many neighbouring items a task (many
-    small ones)."""
+    small ones). renew: the workers in each one's place, one after another (STYLE 5); None: one, to the end."""
     items = list(items)
     n = min(jobs(), (len(items) + chunk - 1) // chunk)
     if n <= 1:
         yield from map(fn, items)
         return
     tasks = [(i, i + chunk) for i in range(0, len(items), chunk)]
+    share = renew and -(-len(tasks) // (n * renew))
     gc.collect()
     gc.freeze()                    # the workers' collector leaves what they share alone: its pages stay shared
     try:                           # the work is handed to each worker at its fork, not sent
-        with multiprocessing.get_context("fork").Pool(n, _start, ((fn, items),), -(-len(tasks) // (n * RENEW))) as pool:
+        with _Pool(n, _start, ((fn, items),), share, multiprocessing.get_context("fork")) as pool:
             for xs in _come(pool, pool.imap(_some, tasks)):
                 yield from xs
     finally:

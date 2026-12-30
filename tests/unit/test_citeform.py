@@ -13,6 +13,12 @@ NOTES = [
     ("[[w.x]], 100–104.", "[[w.x]], 100–04."),
     ("[[w.x]], 98–101.", "[[w.x]], 98–101."),
     ("H.J. Res. 1; HQ 44-38861; JCSM-204-65.", None),
+    # a file's, a law's or a paper's own number is no range (Dec. 30, 2026)
+    ("To check: B 53-401, Bd. 358; Central Files, POL 23-8 US and DEF 12-5 PERU; WHCF, LE/FI 11-4; FCO 21-483.", None),
+    ("JCS 1337-67; NIE 11-61; Special Memorandum 5-67; Public Law 86-613; S. Rept. 90-797; Job 63-289.", None),
+    ("*kỷ niệm Quốc khánh 2-9*, signed.", None),
+    ("USSD 1960-1963; FY 1965-70; CF 1650-61; Republicans 19-129; telegrams 963-974.",
+     "USSD 1960–63; FY 1965–70; CF 1650–61; Republicans 19–129; telegrams 963–974."),
     ("[p](https://e.org/a/1234-1239.pdf), 12–13.", None),
 ]
 LINES = [

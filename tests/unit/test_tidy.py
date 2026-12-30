@@ -33,6 +33,19 @@ def test_every_pass_names_a_script_that_is_there():
     assert not {"told-apart", "threads"} & {p[0] for p in t.PASSES}
 
 
+def test_what_a_pass_writes_in_any_list_or_card_is_counted(tmp_path, monkeypatch, capsys):
+    """title_case.py and endash.py write in every list, and title_case.py in the cards."""
+    t = tidy()
+    monkeypatch.setattr(t, "ROOT", str(tmp_path))
+    for rel in ("lists/cal/a.yaml", "lists/kja/a.yaml", "works/a.yaml", "sources/a.yaml"):
+        p = tmp_path / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text("a\n")
+        monkeypatch.setattr(t, "PASSES", [("one", ["-c", f"open({rel!r}, 'w').write('b')"], "a pass")])
+        assert t.main(["--check"]) == 1, rel
+        assert t.main(["--check"]) == 0, rel
+
+
 def test_an_unknown_pass_is_refused():
     assert tidy().main(["--only", "nosuch"]) == 2
 
