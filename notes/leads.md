@@ -7689,3 +7689,11 @@ Each awaits a source that gives its time; the book gives none.
 - FRUS 1961–63, XVII, p. 735 n.4 (Grant's letter of June 25 to William Bundy on Hawk for Israel): cal.1962-07-16.israel.
 - JCSM-507-62, the Joint Chiefs' appraisal of the Israel–UAR air balance (with XVIII, doc. 3): perhaps what cal.1962-07-12.middle-east tells.
 - "Robinson, the NBC man", interviewing Stevenson in Manila June 11 (XXIII, doc. 374): cal.1962-06-11.philippines.
+
+## FRUS July 20-22, 1962 (frus-1962-07-6, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-6-sonnet.md)
+
+- XXIII 276 n.2: Rusk-Subandrio memorandum of conversation, July 19 (656.9813/7-1962); cal.1962-07-19.west-new-guinea.
+- X 357 n.0: Lansdale to U. Alexis Johnson, July 20 (S/S Files, Lot 65 D 438, Mongoose); cal.1962-07-20.cuba-7.
+- XV 82 n.1: Sectos 14 and 16, the Gromyko memcons (Lot 65 D 533, CF 2136), Ball's telephone conversations (JFKL, Ball Papers); cal.1962-07-22.berlin-and-vienna-4.
+- XXV 434 n.2: Gilpatric to Kennedy, May 25, 1962, and its attachment; cal.1962-07-21.defense.
+- XII 284 (a draft telegram): Kennedy spoke to Ormsby-Gore on British Guiana "during weekend July 20"; bears on cal.1962-07-20.latin-america-british-guiana.
