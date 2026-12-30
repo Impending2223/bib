@@ -7679,3 +7679,19 @@ Open questions:
 - `cal.1961-12-04.hungary`: Kállai's office on Dec. 4, 1961 (the record says Deputy Foreign Minister).
 - `cal.1961-08-25.trade-4`: who took the Aug. 25, 1961 decision on strategic criteria.
 - `cal.1962-02-11.berlin-and-vienna-2`: the day of Kohler's statement to the Ambassadorial Group (Feb. 11 by the note; the telegram cited is of Feb. 10).
+
+## FRUS documents of Feb. 15-16, 1962 (frus-1962-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-6-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-15.vietnam-2: the Task Force meeting record at the Johnson Library (II, 63 n.2).
+- cal.1962-02-15.vietnam-macv: Nolting's telegrams 801, 819, 963, 980, 1004 and 1008 (II, 61 n.6).
+- cal.1962-02-15.vietnam: no record found of the evening meeting (II, 62 n.3); the tabs are press pieces and Time-Life reports.
+- cal.1962-02-15.west-new-guinea-5: telegram 921 to Djakarta, Kennedy's letter to Sukarno (XXIII, 235 n.3).
+- The other records behind "To check:" in this run's entries are in the witness registry.
+
+### Events and figures not settled
+
+- cal.1962-02-12.vietnam-2: the circular on civic action is dated Feb. 12 in a footnote and Feb. 13 by Cottrell.
+- cal.1962-02-15.latin-america-mexico: the instruction is dated Feb. 15, before the talk of Feb. 16 whose proposal it answers.
+- cal.1962-02-19.robert-kennedy: XXIII, 428 n.1 and 20 n.1 give different spans for the tour.
