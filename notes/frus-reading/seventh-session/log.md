@@ -1,0 +1,939 @@
+# To do at the merges (session 7)
+- 1966-01-1 haiku: left untold by it: docs IV 4, 12; XXX 116; VIII 302 (annex), 303 (beyond commentary); telegram 1098 (Mar. 31) and 726 (Jan. 13) wrongly passed over as "outside span" (both in the span). See whether the Sonnet patch tells them; else send back. Volume years: volumes.tsv settles its "To check"s (IX 1997, XXVI 2000, XXXII 2005, XXXIII 2004, XXXIV 1999).
+- 1966-01-3 haiku: XVIII doc. 264 signed "Rusk", but n.1-2 point to Komer: add a Check. Volume years as above. Israel entries carry also: middle-east (parent).
+- Haiti: both 01-1 and 01-3 haiku filed under latin-america; a nation gets its own thread when needed (C4): cal.thread.haiti at merge.
+- Bulgaria thread is in 01-4 haiku's patch.
+- At every merge of a list read before 04:27 UTC Dec. 23 (1966-01-*, 1966-02-1): refile entries on Egypt/UAR, Syria, Poland, Hungary, Czechoslovakia, Haiti under those threads (notes/threads.md).
+- People keys: readers put titles in keys/names (captain-..., director-...): clean before each merge (surname keys). 1966-01-1 done.
+- 1966-01-2 sonnet: XXXI doc. 36 passed over (only a heading printed): C5 tells it as the unit the heading records. Thread latin-america-venezuela to make; entries in latin-america. Yi Hu-rak = existing Lee Hu Rak key: one key for all lists.
+- State 04:34 UTC: merger of 1966-01-1 running; 1966-01-2 both done, merge assignment written (assign/merge-1966-01-2.md; run `readers merge` first); 01-3 haiku done, 01-4 haiku done; their Sonnets running; 02-1, 02-2, 02-3 both running; 02-4 to start.
+- 1966-01-3 sonnet: new card w.mosher-programming-systems-and-foreign in ITS works/m.yaml: copy by hand after readers merge. Its patch already has the Komer Check. Threads Haiti (exists after 01-1), Iran: none -> make for later lists (C4; middle-east child).
+- State 04:46 UTC: all 8 readings of January done; merge assignments for 01-2, 01-3, 01-4 written. February's 8 readers running. March-May lists cut and pushed.
+- 1966-02-2 haiku done (58 adds; thread morocco): merger to take out the Feb. 7 entry's "To check" (Moyers memo; primary FRUS IV doc 75 now answers it); Humphrey-King Bangkok Feb. 12/14 Check; list days differ from acts' (IV 73 = Feb. 14 call; doc. 246 = Feb. 22 call); day order for touched days not run. Oufkir: one key (01-4 has mohammed/mohamed-oufkir; this list general-oufkir); perez-y-perez, rivera-caminero already in register.
+- 1966-02-1 haiku done (97 adds; threads pakistan under south-asia, jordan under middle-east: one id each across lists; check the sonnet's names for them); Tran Buu Khiem polity unverified.
+- 1966-02-4 haiku done (73 adds; threads jordan, saudi-arabia; Honolulu record in 12 parts Feb. 6-8: C8 span/parts, see the sonnet's). 02-1 both done, in the main tree's inbox. Mergers: 01-3 running, 01-4 and 02-1 preparing only (tell them to go on, in order, by SendMessage after each commit).
+- 1966-02-3 haiku done (59 adds; threads saudi-arabia, iran, south-africa: iran = cal.thread.iran made by 01-3). It changed sources/polities.yaml: copy the rows by hand at its readers merge (git diff in its tree).
+- 1966-02-3 sonnet done (102 adds); extra-1966-02-3.md written; readers merge + polities rows still to do.
+- 1966-02-2 sonnet done (75 adds); extra-1966-02-2.md written; readers merge to do. 03-1,03-2,03-3 reading.
+- 1966-02-4 sonnet done (109 adds); all February read; assignments merge-1966-02-{2,3,4} written; readers merge done for 02-2 only; merger 02-2 preparing.
+- 01-4 merger READY (agent aa2076d6a8fbb14dd): send go-on after 01-3 is committed. Agents: 01-3 a9ba024668bbbaca1; 02-1 aff94811d9c984003; 02-2 ae94f794e0888b32d.
+- 02-2 merger READY. 02-4 merger started. No new Haiku readers (queue session, owner's question open): 03-4 on = Sonnet alone. Threads to file under parent until they come: somalia angola south-africa(africa) portugal antarctica(top) china-tibet. Queue merge = fb1dbc67 in mergetree: merge into branch after 01-3 commit.
+- Threads settled (queue): jordan + south-africa from readings-6 word for word, drop ours; ours: pakistan hong-kong morocco libya saudi-arabia; bounds go in notes/threads.md: morocco beside africa-algeria-morocco (border war 1963 stays); libya beside africa-wheelus (base stays); saudi-arabia beside Yemen thread (war stays); pakistan beside india-and-china-kashmir (1965 war stays). iran + latin-america-british-guiana made on queue branch 94b0bbf0.
+- 02-3 merger READY. mergetree now c223dba6 (12 threads in tree; tell mergers to drop thread adds: bulgaria pakistan jordan hong-kong morocco saudi-arabia south-africa libya iran)
+- 01-3 merged (5efdc4b0), queue branch merged b589e1ba, pushed; check running in checktree; 01-4 merger sent on.
+- OWNER 06:04 UTC: Haiku dropped on FRUS (verified in owner-words). 04-06 lists recut (4,6,6), frus_start makes Sonnet only; mergers of single lists: mk1.sh SHORT DAY EXTRA. Next reader to start: 1966-04-1 (--commit c5b4e676+).
+- 02-1 merger READY (idle)
+- OWNER 06:09 UTC: Haiku BACK on FRUS (verified). Two readers a list; small lists stay. Use mk.sh (not mk1.sh). Haiku started for 03-4 and 04-1.
+- check b589e1ba done; colombia thread by sixth session
+- 02-4 merger READY (a841ac6c557f886c2). Merge order 01-4, 02-1, 02-2, 02-3, 02-4.
+- 03-2 sonnet done (88 adds), extra written
+- 03-2 readers merge done; merger started (prepare). 04-2 trees and assignments ready, readers NOT yet started.
+- 03-1 haiku done; extra-1966-03-1.md begun; 04-2 readers started
+- 03-3 haiku done; extra-1966-03-3.md begun. 03-1 haiku reid'ed.
+- 01-4 merged & pushed; January done (417 new). check in checktree running. 02-1 merger sent on.
+- threads elsewhere: latin-america-colombia, tunisia
+- 03-2 merger READY (a58a5e492bd79d2b3). 03-4 sonnet done, extra written. 04-3 readers: sonnet started, haiku to start.
+- check Jan: only 11 register rows, removed. Run tools/daybook/register_check.py before each merge commit.
+- 03-4 readers merge done, merger started (prepare); 04-3 haiku started
+- 04-2 sonnet done, extra written; 04-4 sonnet started, haiku to start
+- 03-3 readers merge done, merger started (prepare); 04-4 haiku started
+- elsewhere threads: nepal guinea argentina uruguay (second session)
+- 04-1 haiku done, extra begun; 05-1 sonnet started, haiku to start
+- 03-1 readers merge done, merger started (prepare); 05-1 both started
+- 03-4 merger READY (a5bb47fec728d44ad). belgium thread elsewhere.
+- threads chile colombia ecuador brazil tunisia now in tree; 03-4 patch refiled (colombia, ecuador, france ids)
+- 03-1 merger READY (a19cd83284ff8e675).
+- 03-3 merger READY (af11cbdf274bbce1c); all March ready; clashing ids of 03-3/03-4 renumbered (03-1 keeps, 03-3 then 03-4)
+- settle_merge.py fix on queue branch 3eda6f08: checkout FETCH_HEAD -- tools/settle_merge.py before next branch merge
+- 04-1 readers merge done, merger started (prepare); 05-2 sonnet started, haiku to start
+- 02-1 merged (88). 02-2 merger sent on.
+- 04-1 merger READY (acf3a965b9a15c8c5); deferred words for cal.1966-03-25.economy-gold after 03-4
+- 05-2 haiku started
+- 04-2 readers merge done, merger started (prepare)
+- 02-2 merged (74). 02-3 merger sent on.
+- 05-1 haiku done, extra begun; 05-3 sonnet started (day 2026-12-23), haiku to start
+- 04-3 sonnet done, extra begun; asked queue for thread india (parent south-asia)
+- 04-4 haiku done, extra begun; 05-3 haiku started; 05-4 sonnet started, haiku to start
+- thread india made. After February is merged: refile my Jan-Mar 1966 south-asia entries to india/pakistan by hand under the lock.
+- 04-3 readers merge done, merger started (prepare)
+- 02-3 merged (100). 02-4 merger sent on. check running in checktree
+- 04-2 merger READY (a8f2a44d568cda5fb), six lines over 140 words; 05-4 haiku started
+- 04-4 readers merge done, merger started (prepare)
+- 04-3 merger READY (a240fbf32cc0059a4); 05-5 sonnet started, haiku to start
+- 05-1 readers merge done, merger started (prepare); 05-5 haiku started
+- 04-4 merger READY (ad52026610be60cb9). von-hase older row repeats FRUS hase-karl-guenther-von. NEXT merges after 02-4: 03-1,03-3?,.. order 03-1 03-2 03-3 03-4 04-1..4 05-1
+- 05-2 haiku done, extra begun; 05-6 sonnet started, haiku to start
+- 05-2 readers merge done, merger started (prepare); 05-6 haiku started
+- 02-4 merged (106): FEBRUARY DONE, 785 in all. 03-1 merger sent on; check of 02-4 in checktree; report Feb to queue+owner
+- el-salvador made elsewhere (6th); nicaragua, bolivia, paraguay slugs free to use, tell queue + 6th if made
+- 05-1 merger READY (a5668986631de7816; ids 05-09.space etc shared with 05-2 & 04-1; told 05-2 merger to renumber/fold). 06-1 sonnet started, haiku to start
+- bolivia made elsewhere (6th)
+- check of 5fdb8469 (all Feb): see check-024.txt
+- 05-3 sonnet done, extra begun; 06-1 haiku started; 06-2 trees ready. 05-2 witness ids repeated x4 (check at its merge)
+- 05-3 readers merge done, merger started (prepare); 06-2 sonnet started; South Arabia thread proposed (not asked yet)
+- [thread `middle-east-south-arabia` made]: in every Go, tell the merger. Refile my Jan-Feb entries on it with india/pakistan after March. Queue: Made public of FRUS 1961-63 X-XII microfiche supplement = 1998 not 2021 (not in my patches)
+- 05-2 merger READY (a27658954811dca66); 06-2 haiku started. READY queue: 03-2,03-3,03-4,04-1,04-2,04-3,04-4,05-1,05-2
+- 03-1 merged (146; total 931). 03-2 sent on. 05-3 merger READY (af0431e84f98bc65c). 05-4 haiku done, extra begun. Next readers: 06-3 when one frees
+- 05-5 sonnet done, extra begun; 06-3 sonnet started, haiku to start
+- 05-4 readers merge done, merger started (prepare); 06-3 haiku started
+- 05-6 haiku done, extra begun; nigeria slug asked; 06-4 to start
+- bolivia copied to tree; 06-4 sonnet started, haiku to start
+- 05-6 readers merge done, merger started (prepare); 06-4 haiku started
+- 05-5 readers merge done, merger started (prepare): ALL MAY READ; 06-5 sonnet started, haiku to start
+- lists cut for July-Sept 1966
+- 05-4 merger READY (a61b5a13ad3d2a9fb). 03-2 merged in tree, commit pending sample (bur7x6xiz)
+- 03-2 merged (101; total 1032). check running. After each merge: tools/lost_quotes.py on $S/orig/LIST-haiku.yaml (copy original haiku patch there right after readers merge). 06-1 sonnet done, extra begun. NEXT readers: 06-5 haiku, 06-6
+- before each readers merge: sh $R/keep.sh SHORT (orig for lost_quotes; missing for 03-1,04-4,05-1,05-3)
+- 06-2 haiku done, extra begun; 06-6 sonnet started, haiku to start
+- OWNER Dec 23 1:29am (verified 4bc76d0f): one Sonnet reader with reread; NO NEW HAIKU READERS. From 06-6 on: one tree; assignment by frus_start.py (says it); merger's assignment by sh $R/mk1.sh SHORT DAY EXTRA. Lists 06-1..06-5 finish with both.
+- full check a7c40c30: 1 error, 05-6 witness id repeated (x.1966-06-03.williams-to-morris-bolivia), its merger to mend
+- 05-6 merger READY (ae213f61efb7da18e)
+- 05-5 merger READY (a1ba0f625fc50a3f2). In its Go: acts of another day told only by a recall (Apr. 22 Baltimore speech, the Saudi stages) are entries of their own days unless the tree has them; confirm it went document by document for what neither told; the May 27 Rusk-Lucet meeting also in 05-3/05-4 (merged before) and 06-1: fold.
+- READY queue in order: 03-4, 04-1..04-4, 05-1..05-6. (03-3 merging)
+- 06-1 readers merge done, merger started (prepare); 07-1 started (one Sonnet)
+- threads belgium guinea tanzania uganda nepal argentina mexico uruguay now IN TREE (from readings-2): tell every waiting merger in its Go. 06-2 readers merge done, merger started (prepare); 07-2 started
+- 06-4 sonnet done, extra begun. Ask queue: SEATO thread? Next reader 07-3 when one frees (8 readers now)
+- 03-3 merged (117; total 1149). 03-4 sent on
+- 06-1 merger READY (a94d4cf0a4c876651). In Go: Frank Hand is `hand-frank-m` (held key, no row); howard-wriggins row out -> wriggins-w-howard; argentina to its thread.
+- S11 on main (#299), brief has the reread check: after 03-4 is committed and BEFORE the next Go: merge origin/claude/queue-from-2026-12-18 (has main + all sessions) in mergetree, settle_merge.py then settle_fields.py, check, bring to branch; then drop the "only reader" paragraph from frus_start.py. DO NOT refile older entries (queue does it, mine incl).
+- 06-2 merger READY (afa500e29fca7127c)
+- 06-5 sonnet done, extra begun; 07-3 started
+- 06-3 sonnet done, extra begun; next reader 07-4 when one frees
+- 07-4, 07-5 started
+- 06-3 readers merge done, merger started (prepare)
+- 03-4 merged (80; total 1229; March = 444 new, 42 changed, 149 docs). Queue branch joined 184920a0; check running. 04-1 sent on. 07-1 DONE & imported (110 adds; one-reader: its merger starts when its turn comes, no prepare stage: mk1.sh)
+- 07-6 started
+- 06-5 readers merge done, merger started (prepare)
+- NB: readers drop can take >60 s: run it in background
+- 06-4 readers merge done, merger started (prepare); 08-1 started; NO HAIKU LEFT
+- 06-6 DONE & imported (86 adds; one reader); 08-2 started; ALL JUNE READ
+- 06-3 merger READY (a68ba44216de5e179)
+- 1966-08-3 started
+- 07-3 DONE & imported (72). helper scripts: $R/import1.sh SHORT; $R/start1.sh SHORT others
+- 06-4 merger READY (ad1996baf78e4646a): in Go, add XXI docs 276, 279 (text: $R/texts/1966-06-x.txt; its entry's cite was wrong so survey thought them cited)
+- 06-5 merger READY (abe72394e8dbf4d38)
+- notes/frus-reading/cited-elsewhere.txt: 47 docs Jan 66–Jan 69 cited only by an entry of another month (so off the lists). At the END: a catch-up list: look at each, tell what no entry tells.
+- 1966-08-4 started
+- 07-2 DONE & imported (97)
+- 04-1 merged (106, 7 changed); Go sent to 04-2; seed last 89
+- 06-4 READY again (276, 279 told)
+- 1966-08-5 started
+- 07-4 DONE & imported (132)
+- 1966-09-1 started
+- 07-6 DONE & imported (107)
+- 1966-09-2 started
+- 07-5 DONE & imported (121): ALL JULY READ
+- 06-6, 07-1 mergers started (prepare, prep1.md)
+- seato thread made (13:.. queue ok'd). SEATO entries filed elsewhere: 06-4, 06-5, 06-6 mergers to file in seato. Reread from printed page: told 08-1..09-2
+- Transcripts show only 07-4 printed its pages again for the reread. Sent back to do it from the printed page, on their patches in /home/user/bib/inbox: 07-2 aa3f14c0eb2ac0208, 07-3 a8af890cb272b527c, 07-5 ad33b5cb31cf53842, 07-6 a57b30ef9f583661b. AFTER their mergers report ready, the same for 06-6 (reader ac97fd4c7bb09b8d7) and 07-1 (acef0175d6c9fd423), before their Go. Start no merger on 07-2/3/5/6 until the reread is in. 07-4's merger may start.
+- 04-2 merged (84, 11); Go to 04-3; seed last 90
+- 08-3 DONE & imported (74; reread from page: 35 mended). Next reader to start: 09-3 (wait till rereads finish)
+- 08-2 DONE & imported (84; page check 24 mended)
+- 07-3 page reread IN: 51 mended, 4 added (its merger may start)
+- 1966-09-3 started
+- 07-2 page reread IN: 48 mended, 3 added
+- 07-6 page reread IN: 61 mended. ASKED OWNER (Dec 23 ~3:15am PT): reread from the page also for the two-reader lists Jan–June?
+- 06-6 merger READY (ac5798386de3585a8); reader ac97fd4c7bb09b8d7 sent to reread from page. SEATO council -> seato thread at Go
+- 07-1 merger READY (a95230ddcac36bde9): rekey al-friendly->friendly-alfred; reader acef0175d6c9fd423 sent to reread from page
+- 07-5 page reread IN: 56 mended, 3 added. Mergers 07-2, 07-3 started (prepare)
+- 1966-09-4 started
+- 08-1 DONE & imported (96; page check 26 mended, 11 added)
+- 07-3 merger READY (a4dc1211c0cec6c1f), after 07-1, 07-2; 07-4 merger started (prepare)
+- 07-2 merger READY (a2867e7248b59fa0b); 07-5 merger started (prepare)
+- 07-1 page reread IN: 63 mended, 21 added (split parts; vietnam-marigold-2/-thant vs 06-6's marigold-3: combine)
+- 06-6 page reread IN: 57 mended, 12 added. All 7 one-reader lists done.
+- 1966-09-5 started
+- 08-5 DONE & imported (66; 39 mended). 06-5 witness id x.1966-06-07.rawalpindi-737 repeated: tell its merger in Go
+- 04-3 merged (101, 8); Go to 04-4; seed last 91
+- 07-4 merger READY (ac2fb1b43fc32ed27): people rows out julio-sanjines, patrick-f-morris, rufus-z-smith, yvon-beaulne. In 07-5's Go: July 22 law-of-the-sea talk (07-4) is the lunch of its cal.1966-07-22.china-2: part_of. 07-6 merger started (prepare)
+- 07-5 merger READY (aea2c44bd6f9bb190). rows out: sung, nghe, khatemi
+- check on f7d69223 done, see check-043.txt
+- 06-5 repeated witness row dropped (06-1's stands)
+- 08-4 DONE & imported (85; 32 mended): ALL AUGUST READ
+- 1966-09-6 started
+- lists Oct-Dec 1966 cut; 09-6 started
+- 09-1 DONE & imported (102; 31 mended)
+- 1966-10-1 started
+- 07-6 merger READY (af05e63b50aa0c233); 08-1 merger started (prepare)
+- 09-2 DONE & imported (126; 45 mended)
+- 1966-10-2 started
+- 09-3 DONE & imported (65; 34 mended)
+- 1966-10-3 started
+- 04-4 merged (84, 22): APRIL DONE (375 new, 48 changed). total 1604. Go to 05-1. seed last 92
+- 08-1 merger READY (af8701e02d18e9041): row out benjamin-romualdez (05-1 sonnet tags it -> romualdez-benjamin). 08-2 merger started
+- check on 4eaf294d done (check-044.txt)
+- 09-4 DONE & imported (88; 26 mended)
+- 1966-10-4 started
+- 09-5 DONE & imported (147; 31 mended, 11 added)
+- 1966-10-5 started
+- 08-2 merger READY (a24316292da96ebd4): row out w-thomas-johnson; aden place key vs 05-3's. 08-3 merger started
+- 05-1 merged (90, 3): total 1694. Go to 05-2. seed last 93
+- 08-3 merger READY (adfb30756c10c2808): rows out + retag: paul-h-kreisberg, harold-l-t-taswell, majid-rahnema, sadruddin-khan, david-bendall, admiral-henderson. 08-4 merger started
+- 09-6 DONE & imported (87; 41 mended): ALL SEPTEMBER READ
+- 1966-10-6 started
+- 08-4 merger READY (a1c09fd9ca91a9c97): rows out/retag: howard-wriggins, al-khouli, taher-yahya, rufus-z-smith, rachid-driss, rashad-pharaon (196302, 08-2), j-harold-shullaw, omar-saqqaf (196602,196604,196605,08-2), paul-vanden-boeynants (196611). 08-5 merger started
+- 08-4 Go: combine cal.1966-03.vietnam into cal.1966-03-14.vietnam (same PROVN report; keep Herring's two points and cite)
+- 10-1 DONE & imported (114; 33 mended)
+- 1966-11-1 started
+- 10-3 DONE & imported (73; 27 mended); proposes thread vatican: ask queue
+- 1966-11-2 started
+- vatican thread made. Older papal entries to name to the queue for refiling: list when convenient
+- 08-5 merger READY (a58740dbda1a6f023): ALL AUGUST READY. 09-1 merger started
+- 10-2 DONE & imported (84; 22 mended)
+- 1966-11-3 started
+- 05-2 merged (95, 9): total 1789. Go to 05-3. seed last 94. check running after
+- check on b8fd92b5 (05-2) done
+- 09-1 merger READY (a3ecf19345a67d092): rows out nguyen-huu-an-2, kingsbury-smith, c-rajagopalachari, william-g-mcmillan; combine Erhard pair after. 09-2 merger started
+- 10-4 DONE & imported (105; 15 mended)
+- 1966-11-4 started
+- REREAD AUDIT ($S/reread2.py AGENTID SHORT, from transcripts): 09-3 (10 docs), 09-6 (16), 10-1 (26), 10-3 (13) had NOT printed those documents again though they said so; sent back, patches in the main tree. Do not start their mergers till mended. All other one-reader lists 06-6 to 10-4 whole. RUN reread2.py ON EVERY READER BEFORE IMPORT.
+- 09-2 merger READY (a7c907a814f372198): after 08-4 and 09-1; rows out edward-s-mason, c-tyler-wood, mrs-marcos; its ops on 09-3/4/5 entries are to be moved into those patches (in their extras). 09-4 merger started; 09-3 waits for its reread
+- 10-6 reader reported (73; 24 mended) but 11 of 26 not printed again: sent back IN ITS OWN TREE; not imported. 11-5 waits till load falls (11 agents)
+- 09-6 second pass DONE (24 mended, 5 added: 92), its merger may start in turn
+- 1966-11-5 started
+- 10-3 second pass DONE (19 mended, 8 added: 81)
+- 1966-11-6 started
+- 05-3 merged (83, 17): total 1872. Go to 05-4. seed last 95
+- 09-4 merger READY (a9d17b8ba0b787c47), after 08-5. 09-5 merger started
+- 09-3 second pass DONE (13 mended, 6 added: 71); its preparer next after 09-5 (extras written). 09-2's somalia ops removed
+- 10-1 second pass DONE (42 mended, 13 added: 127). Load 13: no new agents until it falls. Preparers waiting: 09-6, 10-1..10-4
+- 10-6 second pass DONE & imported (76; 14 mended, 3 added)
+- frus_witness.py (mine): row per FRUS doc read where none; run on all waiting lists and by import1.sh. 11-1 DONE & imported (105; 28 mended, reread whole)
+- 1966-12-1 started
+- 09-5 merger READY (ae5ea79efc8b8b298) after 09-4, notes being mended; at merge add row bavis (apart bavis-jack), tag 08-11 & 09-08 intelligence.
+- LONG NOTES ($S/longnotes.py): say in the Go to 07-1 (8), 07-6 (9), 08-1 (11), 08-5 (15): move substance into c. 09-3 & 09-5 told now; 10-3, 10-6 in extras.
+- 10-5 DONE & imported (85; 39 mended, reread whole): ALL OCTOBER READ (548 entries)
+- 1966-12-2 started
+- 09-3 merger READY (a535f2f3e753d645a; 91 adds). 10-1 merger started
+- 09-6 merger READY (aca98fcca5a0b7309; 91 adds): at Go add follows cal.1966-09-19.taiwan to cal.1966-09-29.taiwan if same talk. SEPTEMBER ALL READY but 09-5's notes
+- 11-3 DONE & imported (120; reread whole); proposes thread sweden: asked queue
+- 1966-12-3 started
+- 11-2 reader reported (85; 27 mended; reread whole); mending 3 long notes in its own tree: import when it reports again. Its add-words on 09-4's europe-and-the-alliance (Sept 19) and 09-1's vietnam-air-war-2 (Sept 10) wait for those.
+- 11-3 reader mending 38 long notes IN MAIN TREE.
+- thread sweden made
+- 09-5 notes mended, READY (156 adds): ALL SEPTEMBER READY. 10-2 merger started
+- 11-2 DONE & imported (86)
+- 1966-12-4 started
+- 11-5 DONE & imported (68; 37 mended; reread whole)
+- 1966-12-5 started
+- 11-3 long notes mended (126 entries)
+- 1966-12-6 started
+- 05-4 merged (91, 8): total 1963. Go to 05-5. seed last 96.
+- 10-1 merger READY (a70cffe710e8bd735): after merge combine cal.1966-05.spain into cal.1966-05-18.spain; rows out heinrich-haymerle, sergiu-celac, lujo-toncic-sorinj, ketema-yifru. 10-2's merger: compare 10-04.space-3 (= .space), 10-05.iraq-4 (= .iraq), 10-05.austria (= .albania).
+- 10-3 merger started; 'vien' row out, tagged nguyen-luu-vien
+- 11-6 DONE & imported (82; 27 mended; reread whole)
+- 1967-01-1 started
+- 1967-01 (6 lists, 154), 1967-02 (7 lists, 160) cut; 1967-01-1 reader started. dupwit.py --write settles repeated witnesses
+- 11-4 DONE & imported (143; 24 mended; reread whole): ALL NOVEMBER READ; proposes thread bahrain
+- 1967-01-2 started
+- 10-2 merger READY (acc4cd1075584dd23) after 10-1; rows out vaclav-david karel-duda werner-marx etienne-davignon william-mcafee fred-green. 10-4 merger started
+- check on 6f30edd2 (05-4) done
+- 12-1 DONE & imported (125; 21 mended; reread whole)
+- 1967-01-3 started
+- thread middle-east-gulf made. JOIN origin queue branch (60ec5dd9, PR #300) between merges when 05-5 is in
+- 10-3 merger READY (ac9ee5b2f9d70eafa), after 07-1, 09-4, 09-6; at merge drop "To check: doc. 329" in cal.1966-10-13.thailand. HOLD new preparers (10-5, 10-6, 11-x, 12-x) until May/June are further in: the merge is the narrow place, and preparing ahead loads the machine.
+- 10-4 merger READY (a84293186c47c0efd): after merge combine cal.1966-10-15.malaya-2/.economy; 1966-05.malaya-2/.malaya; 10-10.testing-npt-2/-4; part_of 10-16.testing-npt -> 10-16.defense; date June 22 on cal.1964-06.thailand; 10-14.ethiopia follows 10-12.ethiopia; people row out abdirazak-hagi-hussen.
+- 12-2 DONE & imported (76; 40 mended; reread whole); its OECD thread declined: the aid committee stays in foreign-aid
+- 1967-01-4 started
+- 1967-01-5 started
+- 05-5 merged (82, 7): total 2045. Queue branch joined. Go to 05-6. seed last 97. Check running on the join.
+- 12-6 reader reported (109; 23 mended, 7 added): import next
+- 12-6 DONE & imported
+- 1967-01-6 started
+- 12-5 DONE & imported (121; 44 mended; reread whole)
+- 1967-02-1 started
+- 12-3 DONE & imported (96; 51 mended; reread whole)
+- 1967-02-2 started
+- Dec 23 20:12 UTC: usage limit had cut all agents at ~14:50; restarted. Resumed 05-6 merger, 12-4, 1967-01-1..6; 02-1, 02-2 to resume as places free. Main (PR #300) joined; check-join3.txt running. Recheck of Jan-June two-reader lists NOT approved (queue's word).
+- 12-4 DONE & imported (118; 50 corrected; reread whole): all of 1966 read
+- OWNER APPROVED (Dec 23 ~12:20 pm PT, typed): check older lists against the page where agents did not. older.py: Sonnet none of 27, so all 27 (01-1..06-5; 06-6 was whole). Tool tools/daybook/frus_beside.py; assignment $R/assign/check-unmerged.md for 06-1..06-5 (BEFORE their Go), then a merged version (patch of edits with base) for 01-1..05-6. Catch: verify each checker printed all parts.
+- 1967-01-2 DONE & imported (177; 12 corrected, 13 added). check-join3: 0 errors at 43ed9884. 02-2 to resume when fewer than 9 agents. Threads nicaragua, lebanon asked of queue.
+- threads latin-america-nicaragua, lebanon made; add to each Go list (and to readers trees started before: import may bring thread adds). Queue: owner extended the page check to 1961 and Jan 1964 lists; others do those.
+- 05-6 merged (70, 5); May done (511); total 2115. May report sent. seed last 98. NEXT Go: 06-1 after its page check. 05-6 check: split cal.1966-05-27.egypt-3 and .vietnam-air-war-2.
+- 1967-01-1 DONE & imported (107; 39 mended). Page check of 06-4 started.
+- 1967-01-3 DONE & imported (92; 35 mended). Use sh $S/done.sh AGENT SHORT for finished readers. 02-2 resumed.
+- PAGE CHECK 06-2 DONE (86 compared, 41 corrected, 19 added); verify checkers with $S/printed.py AGENT SHORT (0). 06-2 merger to be told: re-read both patches; testing-npt entry moved to Sonnet patch; west-germany-7; flags unreviewed. 06-5 check started.
+- PAGE CHECK 06-1 DONE (115/52/24); Go sent to its merger. Assignment for merged lists: $R/assign/check-merged.md; started 01-1. Join 06-5 cal.1966-06-06.france-3 with 06-1 france-2.
+- PAGE CHECK 06-3 DONE (96/53/13): france-4, west-germany-4; Haiku adds moved to Sonnet patch. 01-2 check started. chk.sh AGENT SHORT "words" commits an unmerged check.
+- 1967-01-5 DONE & imported (109; 32 mended).
+- 1967-01-4 DONE & imported (124; 33 mended). Overlaps with 01-3/01-5 pending patches (17 near matches seen by ledger words only): merger to compare. 01-3 (Jan 1966) check started.
+- PAGE CHECK 06-4 DONE (101/53/15): Haiku adds in Sonnet patch; poland-2; tell 07-5 merger: its testing-5 (June 17), 06-16.testing-2 repeat 06-4. 01-4 check started.
+- OWNER (typed Dec 23 ~1:05pm PT): any sovereign state can have a thread. No need to ask queue; tell it. In each Go: "an entry chiefly about a sovereign state with no thread: name it in your report, I make the thread". Without one: netherlands switzerland norway ireland guyana malta sudan ceylon paraguay malawi.
+- Slugs agreed with queue: netherlands switzerland norway ireland malta (top); sudan malawi (africa); ceylon (south-asia); latin-america-paraguay; Guyana = existing latin-america-british-guiana. c: "<State>'s government, economy and dealings abroad." Make when an entry needs one.
+- PAUSE BACK (queue relaying owner, Dec 23 ~1:12pm PT): weekdays 7am-5pm Pacific no readers/checkers/new agents; pending merges go on. Asked to pause: 06-5 check aa5c087e59d0f28d1; checks 01-1 a88d2d952f46051e2, 01-2 a7a06c22c304a4537, 01-3 a24422f63e6ce8de2, 01-4 adc5b41e59d19053f; readers 1967-01-6 a6f1ea5bbe2d0405a, 02-1 a03bc5ce02673f283, 02-2 ae42652a4a6050778. RESUME ALL after 5 pm PT (queue sends word; else own trigger).
+- Paused state 21:10 UTC: 06-5 check docs all compared, two adds (1962 Sihanouk, Oct 1964 communique), patch-check, record left. 01-2 check at doc 25; 01-3 at doc 9; 01-4 at doc 9; 01-1 not yet answered. 1967-01-6: record/leaveouts left; 02-1: dupes on 3, patch-check, record; 02-2: read, page check to do. WIP copies in notes/frus-reading/wip (REMOVE when imported).
+- OWNER (via queue, ~1:15pm PT Dec 23): exception to the pause: ALL merge work goes on in working hours, new mergers too, finished re-check patches too; readers, page checkers, OCR stay paused till 5pm. 
+- Standing Go points now in $R/go-common.md: a Go message = "read go-common.md" + list's own points. Mergers overlapped: next Go when the previous has its patches in inbox/merged. 06-2 Go sent.
+- 06-1 merged (126, 14): total 2241; seed last 99 (samplep.py N SEED PATCH...). 06-3 Go sent. Next Go 06-4 when 06-3 patches in.
+- 06-2 merged (84, 20): total 2325; seed last 100. check-062 running.
+- check 33a6a075: 1 error, fixed f344f880. 06-3 in tree; 06-4 Go sent. After 06-4: 06-5 needs its page check finished (after 5pm) -> 06-6 depends on 06-5; 07-x could go before 06-5? 07-1 depends on 06-6.
+- PAGE CHECK 06-5 DONE (66/40/18). For its merger: join its cal.1966-06-06.france-3 with 06-1's france-2; July 27 1961 US-France agreement (XIII 180): cal.1961-07-27.france in tree? else add; rows bradford-morse, ghulam-ahmed out; SEATO.
+- 06-4 merged (116, 11): total 2441 (06-3 count pending). For 07-5: June 17 Principals = cal.1966-06-17.testing with -2,-3,-6,-7,testing-npt; AEC comments = cal.1966-06-16.testing; CIA comments = cal.1966-06-17.testing-4.
+- 06-3 merged (106, 12): total 2547. seed last 102. 07-1 Go when 06-6 patch in.
+- 06-5 merged (82, 15): total 2629. seed last 103. check-065 running.
+- 07-1 Go sent; next 07-2 when in.
+- 07-1 in; 07-2 Go sent; next 07-3.
+- 06-6 merged (106, 6): June 620 new, 78 changed; total 2735. seed last 104. June report sent.
+- 07-1 merged (135, 4): total 2870. seed last 105. For 07-3: cal.1966-07-03.latin-america-bolivia-2; for 07-5: cal.1966-07-09.vietnam-marigold-3 look like duplicates of 07-1s. Correct to queue: 34 lists left, not 29.
+- 07-2 in; 07-3 Go sent; next 07-4.
+- 07-3 in; 07-4 Go sent; next 07-5.
+- 07-2 merged (108, 4): total 2978. seed last 106.
+- 07-4 in; 07-5 Go sent; next 07-6.
+- 07-3 merged (75, 6): total 3053. seed last 107. For 07-6: its cal.1966-07-13.middle-east-yemen (Kamel) = cal.1966-07-13.egypt. check-073 running.
+- 07-5 in; 07-6 Go sent; next 08-1. Hours/pages report sent to queue.
+- check at 07-3: one real error (radio China follows) fixed, others 07-4 flags.
+- 07-6 in; 08-1 Go sent; next 08-2. parts.py = fast check for bad follows, at each commit.
+- 07-4 merged (131, 16): total 3184. seed last 108. 11-1/11-5 tag rufus-z-smith, yvon-beaulne: retag. law-of-the-sea July 22 to link to china-2 lunch.
+- 08-1 in; 08-2 Go sent; next 08-3.
+- 08-2 in; 08-3 Go sent; next 08-4.
+- 08-1 merged (92, 15): total 3276. seed last 109.
+- 08-3 in; 08-4 Go sent; next 08-5.
+- 07-6 merged (113, 14): total 3389. seed last 110. July report waits on 07-5.
+- 08-2 merged (92, 19): total 3481. seed last 111.
+- 08-4 in; 08-5 Go sent; next 09-1.
+- 07-5 merged (126, 6): JULY DONE 688 new, 50 changed, 169 docs; total 3607. seed last 112. check-07 running.
+- 08-5 in; 09-1 Go sent; next 09-2.
+- 08-3 merged (69, ~10): total 3676. seed last 113. For 09-5: its July 15 south-africa-2 = cal.1966-07-15.south-africa. Rows bendall, kreisberg, rufus smith fixed in waiting patches.
+- register: in 09-5 retag rene-chalmers→chalmers-rene, hermann-kusterer→kusterer-hermann, rows out; 09-2 rafael-gideon→gideon-rafael; 10-4 morrice-james → james-morrice (tree 1963), row out. Fixed already in waiting patches 10-6, 11-1, 11-3, 12-2, 67-01-4, -5.
+- about 60 people stand under two keys (name order) in the older tree: tell the queue session with August's report.
+- 09-1 in; 09-2 Go sent; next 09-3.
+- 08-4 merged (88, 9): total 3764. seed last 114. rows kept: al-khouli (11-4 tags), omar-saqqaf (10-3 tags).
+- 08-5 merged (77, 3): AUGUST DONE 418 new, 56 changed, 127 docs; total 3841. seed last 115.
+- parts.py was overwritten by an agent: mine is $S/main/badfollows.py
+- 09-2 in; 09-3 Go sent; next 09-4.
+- mergers for 10-5, 10-6, 11-1, 11-2 started (prepare only).
+- 09-1 merged (107-1, 7): total 3947. seed last 116.
+- nguyen-huu-an: 09-5 retagged, row out; 11-1 merger told.
+- 09-3 in; 09-4 Go sent; next 09-5.
+- 09-4 in; 09-5 Go sent; next 09-6.
+- 09-2 merged (121, 7): total 4068. seed last 117.
+- 11-1 READY (103 adds; after 09-5, 09-6, 10-3; compare cal.1966-09.somalia with 09-5 Sept 22). Mergers for 11-3, 11-4 started.
+- 09-5 in; 09-6 Go sent; next 10-1.
+- 09-3 merged (91, 6): total 4159. seed last 118.
+- 10-6 READY (92 adds; 21 flags to compare by name). 11-5 merger started.
+- 10-5 READY (92 adds; after 10-1: take "Check: what the answer says." off 10-1 africa-rhodesia Oct 18). 11-6 merger started.
+- 11-2 READY (97 adds; after 11-1, 09-4). overlaps table: 11-8 UN-2=11-4 UN-3; 11-15 yemen=11-4 yemen-2; 11-17 korea=11-6 korea-2; 11-01 transition=67-01-1 -2; 11-05 canada=11-4 & 11-6 11.united-nations. 11-4 drops witness Cairo 2662.
+- 09-6 in; 10-1 Go sent; next 10-2. 12-1 merger started.
+- 09-4 merged (88, 11): total 4247. seed last 119.
+- 11-4 READY (140 adds, after 11-2, 11-3; rows out khalifah-ibn-salman-al-khalifah, bergstrom, oberg, outhong-souvannavone, al-khouli, el-farra). 12-2 merger started.
+- 10-1 in; 10-2 Go sent; next 10-3.
+- 11-3 READY (130 adds; after 11-2; rows out b-j-vorster martin-abel art-thompson m-d-goldstein caradon; oberg vs j-c-s-oberg; Goes: 11-4 vietnam-diplomacy-14 into 11-3 -2, 11-4 11-16.united-nations-2 vs 11-3 Nov 15 Rusk-Wei). 12-3 merger started.
+- 10-2 in; 10-3 Go sent; next 10-4.
+- 12-1 READY (123 adds; after 11-5; on 11-5s china-moscow drop To check NIE 11-12-66; rows out general-tri bob-oakley foreign-minister-muller hart-of-the-cia). 12-4 merger started. 12-6 assignment has 12-1s point.
+- 10-1 merged (124, 8): total 4371 (09-5, 09-6 still out). seed last 120.
+- 09-6 merged (91, 16): total 4462 (09-5 still out). seed last 121.
+- 11-6 READY (114 adds; after 11-1, 11-2, 11-4; rows out yussef-zayen el-farra marie-fehmer warren-unna(check tree 1963 tag)). 12-5 merger started. 67-01-4: martin-abel→martin-e-abel.
+- 11-5 READY (66 adds; after 11-2, 11-3). ALL NOVEMBER READY. 12-6 merger started. Next to prepare: 67-01-1 on.
+- 12-3 READY (103 adds; merge AFTER 12-2 AND 12-4). 67-01-1 merger started.
+- 10-3 in; 10-4 Go sent; next 10-5.
+- 10-2 merged (80, 13): total 4542 (09-5 still out). seed last 122. check at 09-6: 4 PROVN parts fixed.
+- 09-5 merged (155, 15): SEPTEMBER DONE 652 new, ~62 changed, 167 docs; total 4697. seed last 123.
+- 12-4 READY (118 adds; merge BEFORE 12-3; after 11-x; rows out tom-pappas sam-wilson; combine 12-14.france + 12-14.europe-and-the-alliance-2; 12-09.syria + 12-08.syria). 67-01-2 merger started. Sept report sent to queue; tell owner.
+- 12-2 READY (87 adds; rows out ernest-k-lindley; edit out on 12-06.soviet-union-5 "To check: IV, doc. 330" and "Check: the place"). Goes: 12-3 its vietnam-marigold-6 = 12-2 Dec. 7 -2; defense-abm-2 = 12-2 lunch; 12-4 its japan-2 overlaps 12-2 Tokyo visit. ORDER: 12-1, 12-2, 12-4, 12-3, 12-5, 12-6. 67-01-3 merger started.
+- 10-4 in; 10-5 Go sent (agent a5f4a093832a73730); next 10-6 a82fd07d5aae59559, 11-1 ab56d5b65111f963c, 11-2 a1a407e6f4d9899d2, 11-3 af2c86494f8741ef1, 11-4 a92139517f459e5fc, 11-5 ae20d1b1c0b38e4d4, 11-6 a67493ecb871dc0d8, 12-1 ad35b47f5101e467d, 12-2 a70afff67b90c73eb, 12-4 adaff574cd9d0b02a, 12-3 a892512b907d45c82, 12-5 ac28eaf0cf82dd71b, 12-6 afb9366ba51cd9565, 67-01-1 a65441b61e7525abf, -2 a67fe101414162364, -3 a1a35babce138da30.
+- 12-6 READY (105 adds; after 12-1).
+- 10-3 merged (105, 6): total 4802. seed last 124.
+- 12-5 READY (119 adds; after 12-4). ALL 1966 READY. 67-01-4, 67-01-5 mergers started.
+- 10-5 in; 10-6 Go sent; next 11-1. (67-01-4 a3f87b4b1fe6d1fb9, -5 a14d1bbf390b07845)
+- 67-01-1 READY (102 adds; after 12-6; rows: out philip-e-barringer; add Lakeland etc.; china-2 time 1967-01-04T00:07Z, drop To check doc 228).
+- check-09 (aac46ab0): see check-09.txt.
+- 67-01-2 READY (177 adds). marie-fehmer kept (tell 11-6 at Go); fehmer, fernando-aguero rows out.
+- 10-6 in; 11-1 Go sent; next 11-2.
+- 67-01-3 READY (88 adds; after 12-1, 12-2, 12-6; row out john-adams; Go: drop Mosher To check on 12-30.transition-and-staff; made public of 12-02.defense-abm 1997 if XI prints it).
+- 67-01-5 READY (107 adds; after 01-3, 01-4).
+- 67-01-4 READY (123 adds; after 11-3, 11-4, 12-4; rows out martin-abel kim). ALL FIVE Jan 67 READY.
+- 11-1 in; 11-2 Go sent; next 11-3.
+- 10-4 merged (103-2, 17): total 4903. seed last 125.
+- 10-5 merged (92, 11): total 4995. seed last 126.
+- 11-2 in; 11-3 Go sent; next 11-4.
+- 11-1 merged (103, 10): total 5098. seed last 127.
+- 11-1 commit was swept into 84fa4029. laos-2 wording mended.
+- 10-6 merged (92, 6): OCTOBER DONE 594 new, 61 changed, 166 docs; total 5190. seed last 128. check-10 running.
+- curled apostrophes fixed (main/straight.py FILES); rule 11 in go-common.
+- check-10: 1 error (Qasim) fixed. 11-3 in; 11-4 Go sent; next 11-5.
+- 11-4 in; 11-5 Go sent; next 11-6.
+- 11-2 merged (97, 12): total 5287. seed last 129.
+- 11-5 in; 11-6 Go sent; next 12-1.
+- 11-3 merged (130, 4): total 5417. seed last 130.
+- 11-6 in; 12-1 Go sent; next 12-2.
+- 11-4 merged (140, 13): total 5557. seed last 131.
+- 11-5 merged (66, 8): total 5623. seed last 132.
+- 12-1 in; 12-2 Go sent; next 12-4 (BEFORE 12-3).
+- 11-6 merged (114, 6): total 5737; its 34 FLAGS UNSETTLED: auto mode refused the merger a bulk resolve --take keep. I read all 34 pairs whole (main/pairs.txt): all distinct. WAITS FOR THE OWNER WORD; do not resolve them by another way. November report after that. seed last 133.
+- 12-2 in; 12-4 Go sent; next 12-3. OWNER SAID YES (Dec 23, 4:4x pm PT) to clearing 11-6 34 flags.
+- 11-6 flags CLEARED on owner word (recorded). NOVEMBER DONE 650 new, 53 changed. check-11 running. Flags are the sessions to settle (owner Dec 22 8:05pm): read each pair whole, no need to ask.
+- 12-1 merged (123, 26): total 5860. seed last 134. 12-6: 11-10.defense-abm = cal.1966-11-09.defense-abm, day as a Check.
+- 12-4 in; 12-3 Go sent; next 12-5.
+- check-11 done.
+- 12-2 merged (87, 10): total 5947. seed last 135. 01-1 economy-6 ~ cal.1966-12-06.economy-2; 01-3 cal.1967-01-25.defense-2 ~ cal.1967-01-25.defense.
+- 12-3 in; 12-5 Go sent; next 12-6.
+- 12-4 merged (117-2, 21): total 6062. seed last 136. 12-5 iran 12-17 = 12-12.iran-6/-7 dinner; 01-4 12-16.tunisia link 12-21.tunisia.
+- 12-3 merged (103, 7): total 6165. seed last 137.
+- 12-5 in; 12-6 Go sent; next 67-01-1. 5pm resume of readers/checkers.
+- 5pm: RESUMED readers 67-01-6, 02-1, 02-2; checkers 01-1, 01-2. Next checkers 01-3, 01-4 when a reader or two are done.
+- 67-01-6 READ+imported (112). prepare merger.
+- 12-6 in; 67-01-1 Go sent; next 67-01-2. Merger 67-01-6 preparing (extra-1967-01-6.md).
+- 67-01-6 merger agent a0068074db4c5b8f0; wip of 01-6 removed (in next commit). Agents running: 12-5, 12-6, 01-1, 01-6prep, readers 02-1 02-2, checkers 01-1 01-2.
+- 1967-02-3 started
+- 67-02-1 READ+imported (117), merger preparing.
+- 67-02-3 reader a759b9a673d6d6395; merger 02-1 a732ff5a27605df7b preparing (after 01-6).
+- Pause returns 7am PT Thursday Dec 24 = 15:00 UTC Dec 24: stop readers, checkers; mergers go on.
+- 67-01-1 in; 67-01-2 Go sent; next 67-01-3.
+- 12-5 merged (120, 10): total 6285. seed last 138. Lost-write check main/lost.py: nothing lost. go-common 12: locks. wood row (02-1) vs wood-c-tyler: 02-1 merger.
+- 1967-02-4 started
+- 67-02-2 READ+imported (78). Start reader 02-4, merger 02-2.
+- reader 67-02-4 started (agent id in transcript). TO DO: spawn merger prep 02-2 when an agent ends.
+- 67-01-2 in; 67-01-3 Go sent; next 67-01-4. Check 01-2 sent back for XXXI d36; check 01-3 resumed.
+- PAGE CHECK 01-2 DONE (122/59/38; d36 is a bare "not declassified" note: my printed.py false alarm). Merger for it: assign/merge-check.md.
+- 67-01-1 merged (102, 29): total 6387. seed last 139.
+- 67-01-6 READY a0068074db4c5b8f0 (after 01-3, 01-4, 01-5; keep cal.1967-01-28.india-and-china-food of 02-1 apart; palmer row).
+- 67-02-1 READY a732ff5a27605df7b (118; after 01-5, 01-6; recheck its cites on 01-6 ids: Najran, Kamel, Talib, Fowler; row richard-b-parker OUT).
+- merger of check 01-2: a3e2a0540af53ff57.
+- 67-01-3 in; 67-01-4 Go sent; next 67-01-5, then 01-6, 02-1.  Merger 02-2 prep a2c218260c1f37584.
+- 67-01-4 in; 67-01-5 Go sent; next 67-01-6.
+- 12-6 merged (105, 25): DECEMBER DONE 653 new, 99 changed, 159 docs. 1966 WHOLE: 63 lists, 1815 docs, 6390 new. total 6492 with 67-01-1. seed last 140. check-12b running.
+- 67-02-2 READY a2c218260c1f37584 (82; after 01-6, 02-1; rows out rene-tron von-staden norwood; Goldberg Feb 10: 01-6's 02-10.vietnam-elections (Saigon Assembly) vs its 02-10.vietnam (Howard): one speech, keep Howard, read page; 02-1's cal.1967-01.foreign-aid vs 01-05.foreign-aid-3).
+- When a merger ends: start reader 02-5, then check 01-4 (adc5b41e59d19053f), reader 02-6, 02-7, checks 02-1...
+- 67-01-5 in; 67-01-6 Go sent; next 67-02-1, 02-2.
+- 1967-02-5 started
+- PAGE CHECKS 01-1 (73/43/41), 01-3 (137/62/22) DONE, one merger for both spawned; check 01-4 resumed. The note sentence "FRUS X, doc. N settles ..." is REQUIRED by C17/patch-check for kind: correct: leave it. Reader 02-5 tree ready, not spawned.
+- check-12b read.
+- check 01-2 MERGED (59 corrected, 38 added; count checks apart). seed last 141. reader 02-5 spawned.
+- 67-01-6 in; 67-02-1 Go sent; next 67-02-2.
+- 67-01-3 merged (88, 22): total 6580. seed last 142.
+- 67-01-2 merged (177, 1): total 6757. seed last 143.
+- 67-02-1 in; 67-02-2 Go sent; next 02-3 (being read). Then spawn reader 02-6.
+- 1967-02-6 started
+- 1967-02-3 READ+imported; merger to prepare.
+- 67-02-2 in; next 02-3 (merger ab9f8396127e7485e preparing). main/prep.sh AGENT SHORT <<notes = verify+import+assignment.
+- 67-01-4 merged (123, 29): total 6880. seed last 144. main/cm.sh PATCHBASE SEED N "subject".
+- 1967-02-7 started
+- 1967-02-4 READ+imported; merger to prepare.
+- merger 02-4 a439602b7fafdf8f8 preparing. readers 02-5,-6,-7 at work. NEXT to spawn: page checks 1966-02-1.. ; March 1967 lists to cut.
+- 67-01-5 merged (107, 11): total 6987. seed last 145. page check 1966-02-1 spawned.
+- 67-02-3 READY and Go sent (ab9f8396127e7485e); next 02-4 (a439602b7fafdf8f8 preparing).
+- PAGE CHECK 01-4 DONE (118/37/32): give to the 01-1/01-3 merger a35bcb718d0bdcda7. Check 02-1 a6847e36d2d437a84 running; spawn 02-2 check.
+- 67-02-3 in; 02-4 gets its Go as soon as it reports ready.
+- 67-02-4 Go sent (a439602b7fafdf8f8); next 02-5 (being read).
+- 67-01-6 merged (114, 10): JANUARY 1967 DONE 711 new, 102 changed; total 7101. seed last 146. check-67a.
+- 1967-03-1 started
+- March 1967 cut: 5 lists, 127 docs; reader 03-1 spawned.
+- 67-02-1 merged (118, 10): total 7219. seed last 147.
+- 1967-03-2 started
+- 02-4 in. 67-02-2 merged (82, 12): total 7301. seed last 148.
+- 1967-03-3 started
+- check-67a (3d8158ba) read.
+- 1967-02-6 READ+imported; merger to prepare.
+- 1967-03-4 started
+- PAGE CHECKS January 1966 all merged (01-1 43/41, 01-2 59/38, 01-3 62/22, 01-4 37/32). seed last 153.
+- machine at load 9-10 with 10 agents: no new agents until two finish.
+- Queue session (Dec 24 02:34 UTC): questions for the owner go by send_message to session_01SkuBbiWezniH3btyS47yRU (plain question, 2-4 choices + effects, default taken, what to know, cost in dollars); not repeated in my reply. Threads/queue/rules questions to the queue session first; flags mine. Only approvals needed HERE (Drive trash, sharing, permission prompt) asked here, once, with one PushNotification. Check owner words for it before first use.
+- 67-02-4 merged (92, 6): total 7393. seed last 154.
+- PAGE CHECK 1966-02-2 DONE (84 entries compared, 45 corrected, 27 added), patch waiting.
+- 67-02-3 merged (115, 5): total 7508. seed last 155. Next: 02-5 (reading), 02-6 (merger ac6922b32e4f83992 preparing).
+- 1967-02-5 READ+imported; merger to prepare.
+- 67-02-5 merger prepares AND merges without Go; then 02-6 Go (ac6922b32e4f83992).
+- 67-02-6 READY (ac6922b32e4f83992): Go when 02-5 is in (watcher buj6fzg8r). Imports of 02-5, 02-7 running bzv0ii2p1.
+- 1967-02-5 READ+imported; merger to prepare.
+- 1967-02-7 READ+imported; merger to prepare.
+- check-67b (44078ff1) read.
+- 1967-03-2 READ+imported; merger to prepare.
+- 1967-03-5 started
+- 67-03-2 READ+imported; merger a4981b3898e976303 preparing; reader 03-5 adc1b24cb158e3bf7. 67-02-7 merger a05bbc7a3b558bcb2.
+- 67-02-7 READY (a05bbc7a3b558bcb2): Go after 02-6 is in.
+- check 02-2 merged; merger a18d3c0c272ed12b2 sent back for parent lines. seed last 156.
+- PAGE CHECK 1966-02-1 DONE (105 entries compared, 48 corrected, 34 added), patch waiting.
+- 1967-03-1 READ+imported; merger to prepare.
+- 1967-04-1 started
+- April 1967 cut: 7 lists, 182 docs; reader 04-1 a7bfcee352a53e72f. 67-03-1 READ+imported; merger ae4af1beeef0dd462 preparing. Readers 03-3 afdc41ec471a5c35e, 03-4 a63d92049728ffdb3, 03-5 adc1b24cb158e3bf7. Page checks: 02-3 ada59c51b97535aea, 02-4 a3c781d8354cb6fe4; checks merger a18d3c0c272ed12b2 (02-2 leftovers, then 02-1).
+- 67-02-5 in; 02-6 Go sent; 02-7 Go sent (waits itself for 02-6). Then 03-1, 03-2 Go.
+- 67-03-2 READY (a4981b3898e976303): Go after 03-1. People rows out: al-asnag georgios-antonakos mihail-arnaoutis ilias-tsasakos ioannis-lazaris.
+- PAGE CHECK 1966-02-3 DONE (112 entries compared, 61 corrected, 16 added), patch waiting.
+- PAGE CHECK 02-3 given to a18d3c0c272ed12b2 (does 02-2 leftovers, 02-1, 02-3); 02-4 check a3c781d8354cb6fe4; 03-1 check a8ff583aa12d4c21f.
+- 1967-03-3 READ+imported; merger to prepare.
+- 1967-04-2 started
+- 67-03-3 (afdc41ec471a5c35e) FAILED reread check: 16 of 28 docs filtered out by sed; SENT BACK, mends the copy in inbox/; merger ab9aea6952b77ddc7 HELD until then. When it reports: reread2.py must be 0, then release merger. Reader 04-2 aa6699f5a854c9b3e.
+- 03-1 (ae4af1beeef0dd462) and 03-2 (a4981b3898e976303) have their Go, each waits for the one before to land. 02-6 in; 02-7 next.
+- 03-3 merger (ab9aea6952b77ddc7) stopped, untouched; resume by SendMessage after reader mends: people jagjivan-ram->ram-jagjivan, david-linebaugh->linebaugh-john-david; XXX 249 passed-over row to mend.
+- 1967-03-4 READ+imported; merger to prepare.
+- 67-02-7 in. 67-03-4 READ+imported; merger spawned (preparing). Reader 04-3 to spawn now. prep.sh now refuses an unverified reread.
+- 1967-04-3 started
+- 03-3 reread verified, 38 mended; merger ab9aea6952b77ddc7 released to prepare+merge after 03-2.
+- reread2.py tightened (counts only prints after the first reading); nine latest lists rechecked: all 0.
+- PAGE CHECK 1966-02-4 DONE (116 entries compared, 55 corrected, 12 added), patch waiting.
+- check 02-4 being merged by aa35a8002a77328fa (then March 1966 checks go to it). Page checks running: 03-1 a8ff583aa12d4c21f, 03-2 aeb8b3bd259a82a77. NEXT to spawn: page check 03-3; reader 04-4.
+- Mergers: 02-5 af499bfaebb1fc225, 02-6 ac6922b32e4f83992, 02-7 a05bbc7a3b558bcb2 settling; 03-1, 03-2, 03-3 chained; 03-4 afafc3d7b3954303b preparing. Readers: 03-5 adc1b24cb158e3bf7, 04-1 a7bfcee352a53e72f, 04-2 aa6699f5a854c9b3e, 04-3 af27a45a7f81120b0.
+- 67-03-4 READY (afafc3d7b3954303b): Go when 03-3 is in. people out: jagjivan-ram naji-talib bibiano-f-osorio-tafall.
+- 67-03-1..-3 in; 03-4 Go sent; next 03-5 (reading).
+- PAGE CHECK 1966-03-2 DONE (110 entries compared, 55 corrected, 7 added), patch waiting.
+- PAGE CHECK 1966-03-1 DONE (154 entries compared, 62 corrected, 31 added), patch waiting.
+- 67-03-4 in. checks 03-2, 03-1 given to aa35a8002a77328fa. Page checks running: 03-3 a21e9ead6bdf886d6, 03-4 ae32dad0391d79778. (XXVIII 227 is of Mar. 23, 1966, not Mar. 2.)
+- 1967-04-1 READ+imported; merger to prepare.
+- 1967-04-4 started
+- 1967-03-5 READ+imported; merger to prepare.
+- 67-02-6 merged (106, 3): total 7614. seed last 158. 67-04-1 READ+imported, merger aaf8c0d97677f03ad preparing; 03-5 READ+imported, merger prepares+merges by itself. Reader 04-4 a9d747a23af6c7602.
+- 67-02-7 merged (86, 4): total 7700. seed last 159.
+- people row shepilov-dmitry (untagged; FRUS key shepilov-dmitrii-trofimovich): whose? if it stays, take out. FEBRUARY REPORT due when 02-5 merger af499bfaebb1fc225 reports.
+- 1967-04-2 READ+imported; merger to prepare.
+- 1967-04-5 started
+- 67-02-5 merged (109, 14): FEBRUARY DONE 708 new, 54 changed, 160 docs; total 7809. seed last 160. 04-2 merger afba6f8fb17bd9e10 preparing; reader 04-5 ab9945303031cc4ba. check-67c running.
+- checks 02-1, 02-3 merged. seed last 162. a18d3c0c272ed12b2 done: give it March-April checks (03-3 next).
+- 67-04-1 READY (aaf8c0d97677f03ad): Go when 03-5 in (watcher bn5npixd4). people out: hanh, benjamin-h-oehlert-jr.
+- 67-03-1 merged (111, 5): total 7920. seed last 163.
+- PAGE CHECK 1966-03-3 DONE (121 entries compared, 63 corrected), patch waiting.
+- check 03-3 done, merger a06e56acd6bff7e4c (then 03-4). Page check 04-1 a9ebe67d9e0a14803. shepilov told to ae32dad0391d79778.
+- PAGE CHECK 1966-03-4 DONE (90 entries compared, 56 corrected, 27 added), patch waiting.
+- 03-4 given to a06e56acd6bff7e4c; page check 04-2 spawned.
+- 67-03-5 in; 04-1 Go sent; next 04-2 (afba6f8fb17bd9e10 preparing).
+- 1967-04-3 READ+imported; merger to prepare.
+- 1967-04-6 started
+- 67-04-3 READ+imported; merger a446dcdac27287cc5; reader 04-6 a6bfb5485d917c4c0.
+- 67-04-2 READY (afba6f8fb17bd9e10): Go when 04-1 in. people out: el-feki a-r-khan luis-amiama-tio ignacio-iribarren-borges polibio-diaz. 03-5 FLAGS (27): merger refused a loop; I settle them after reading (owner allowed).
+- 67-03-3 merged (157, 5): total 8077. seed last 164.
+- 67-04-1 in; 04-2 Go sent; next 04-3 (a446dcdac27287cc5 preparing). go-common point 13 added.
+- PAGE CHECK 1966-04-1 DONE (114 entries compared, 48 corrected, 9 added), patch waiting.
+- 04-1(66) check done: merger a50b14fc577acc5e1 (then 04-2); page check 04-3 a1f6c8c3892a173fe. 11 agents: spawn none until two finish.
+- 1967-04-5 READ+imported; merger to prepare.
+- 67-04-2 in. 67-04-5 READ+imported. 04-3 gets its Go on report. The old Greek coup entry is under europe-and-the-alliance: tell the queue session in the April report.
+- 1967-04-7 started
+- 67-03-4 merged (132, 12): total 8209. seed last 165.
+- 67-03-5 merger done but flags (my loop bvjbrbcp6) then cm.sh seed 166 (91; changed 2).
+- PAGE CHECK 1966-04-2 DONE (95 entries compared, 47 corrected, 14 added), patch waiting.
+- 66-04-2 check done, sent to a50b14fc577acc5e1; page check 04-4 running (spawned 04:32).
+- 67-04-3 Go sent 04:3x; next 04-4 (being read, a9d747a23af6c7602), then 04-5 (a388dfce6cad00c4a preparing).
+- 1967-04-4 READ+imported; merger to prepare.
+- 67-04-4 READ+imported; spawn merger.
+- 67-03-2 merged (116, 6 changed), seed 166 next; it settled 45 flags by a loop: check pairs. 66-03-1 patch must use lazaris-ioannis (tell aa35a8002a77328fa).
+- 67-03-2 COMMITTED (116, 6; its 45 pairs read by me: all distinct): total 8325. seed last 166.
+- 67-04-3 in (04:5x). 04-4 next (merger aa36d8938abcec5e8 preparing), then 04-5 (a388dfce6cad00c4a).
+- PAGE CHECK 1966-04-3 DONE (108 entries compared, 47 corrected, 17 added), patch waiting.
+- 66-04-3 check done (108/47/17), NOT YET SENT to a merger. Plan: until the 15:00 UTC pause put readers and checkers first; merging goes on during the pause.
+- 1967-05 cut: 11 lists, 280 docs (28 26 28 20 31 20 35 24 21 30 17). Next reader 1967-05-1.
+- 1967-05-1 started
+- 04-5 READY (a388dfce6cad00c4a), Go after 04-4. 03-5 finishing: bu83zikei. people out: ernst-lemberger karl-gruber chancellor-klaus robert-m-mckisson robert-h-kranich luis-amiama-tio.
+- 04-5 Go sent, waits on 04-4 itself.
+- page checks 66-02-4, 03-1, 03-2 MERGED+committed; aa35a8002a77328fa done (free to take 04-3: asked). seeds to 172 used.
+- 67-04-4 Go sent 04:50ish (aa36d8938abcec5e8).
+- 1967-04-6 READ+imported; merger to prepare.
+- 67-04-6 READ+imported; merger spawned (prepare). Next reader 1967-05-2.
+- 1967-05-2 started
+- 67-03-5 COMMITTED: March 1967 WHOLE: 607 new, 30 changed, 127 docs; total 8416. Report sent. full check check-march67 running.
+- PAGE CHECK 1966-04-4 DONE (104 entries compared, 55 corrected, 25 added), patch waiting.
+- 66-04-4 check done; sent to aa35a8002a77328fa after 04-3. Page checks 05-1 (ae0f6991c3a6d894c), 05-2 running.
+- 67-04-1 COMMITTED (131, 29): total 8547. seed last 173.
+- 67-04-6 READY; Go sent, waits on 04-5. FAULT: 04-1 used single quotes for quotations (39): main/sqfix.py to mend, sq.py to list; check other lists (be6c1rw31).
+- PAGE CHECK 1966-05-1 DONE (93 entries compared, 54 corrected, 19 added), patch waiting.
+- 66-05-1 check done (93/54/19), merger not yet asked. 05-3 page check spawned.
+- 1967-04-7 READ+imported; merger to prepare.
+- 67-04-7 READ+imported; merger spawned. Reader 1967-05-3 started.
+- 1967-05-3 started
+- PAGE CHECK 1966-05-2 DONE (103 entries compared, 50 corrected, 10 added), patch waiting.
+- 66-05-2 check done (103/50/10), merger not yet asked (05-1, 05-2 wait). 05-4 page check spawned.
+- page checks 66-03-3, 03-4 COMMITTED (March 1966 whole). a06e56acd6bff7e4c given 05-1, 05-2. seeds to 175.
+- 1967-05-1 READ+imported; merger to prepare.
+- 67-05-1 READ+imported; its MERGER NOT YET SPAWNED (spawn when 04-6 is in). Reader 1967-05-4 started.
+- 1967-05-4 started
+- 67-04-4, 04-5, 04-6 all IN (05:25). 05-1 merger spawned. 04-7 gets Go on its report.
+- single-quote fault mended (56); sqpatch.py now runs at the end of prep.sh; mend waiting patches by it.
+- 1967-05-2 READ+imported; merger to prepare.
+- 67-05-2 READ+imported; MERGER NOT YET SPAWNED. Reader 1967-05-5 started.
+- 1967-05-5 started
+- PAGE CHECK 1966-05-3 DONE (98 entries compared, 43 corrected, 12 added), patch waiting.
+- 66-05-3 check done (98/43/12); merger later (a06e after 05-2). 05-5 page check spawned.
+- 67-04-7 Go sent 05:4x (aa0ba9e1b0c40118c); then 05-1 (a60821062a4a193c3), 05-2 (a09945702eec9a45c).
+- 67-05-1 READY; Go sent, waits on 04-7.
+- page checks 66-04-1, 04-2 COMMITTED. a50b14fc577acc5e1 given 05-3. seeds to 177.
+- 67-05-2 READY; Go sent, waits on 05-1.
+- 05:42 UTC, queue session: USAGE PACED (owner): at most FOUR readers/checkers at once, no new reader while >10 read lists wait for merge, no added mergers. When joining main: `git checkout origin/main -- tools/settle_merge.py` first. Greek coup entry: queue refiles. #303 merged (to 72cbb9cb).
+- 1967-05-3 READ+imported; merger to prepare.
+- 67-05-3 READ+imported (138); MERGER to spawn when a merger finishes (no ADDED mergers).
+- PAGE CHECK 1966-05-4 DONE (98 entries compared, 60 corrected, 34 added), patch waiting.
+- 66-05-4 check done (98/60/34); merger later. 05-6 page check spawned (last of the re-checks). Readers now: 67-05-4, 67-05-5, checks 66-05-5, 05-6 = 4 = limit.
+- PAGE CHECK 1966-05-5 DONE (88 entries compared, 38 corrected, 14 added), patch waiting.
+- 66-05-5 check done (88/38/14).
+- 1967-05-6 started
+- 05-1, 05-2 (67) IN (05:48). Reader 1967-05-6 started (4 at work: 67-05-4, 05-5, 05-6; check 66-05-6).
+- 67-04-3 COMMITTED (131, 7): total 8678. seed last 178. 05-3 (67) merger spawned.
+- 67-04-5 COMMITTED (65, 4): total 8743. seed last 179. Checks 66-05-4, 05-5 -> a58442f120beb2e3e.
+- page check 66-05-3 COMMITTED; a50b14fc577acc5e1 done (use for 05-6). seed 180.
+- 05:59 queue: when I join main: main ids keep meaning; mine renumber (links, follows, src rows, waiting patches); after, check each main id tells the same event. Do it at a quiet point (tree is dirty with mergers).
+- 67-04-2 COMMITTED (138, 12): total 8881. seed last 181. JOIN: only ONE id clash so far: cal.1965-08.united-nations (main/clash.sh counts).
+- PAGE CHECK 1966-05-6 DONE (75 entries compared, 37 corrected, 20 added), patch waiting.
+- 66-05-6 check done (75/37/20): ALL re-checks read; to a58442f120beb2e3e to merge.
+- 1967-05-5 READ+imported; merger to prepare.
+- 67-05-5 READ+imported (161, only 14 mended: merger reads half); MERGER to spawn when one finishes. Readers 05-7, 05-8 started (with 05-4, 05-6 = 4).
+- 1967-05-7 started
+- 1967-05-8 started
+- 1967-05-4 READ+imported; merger to prepare.
+- 67-05-4 READ+imported (71). Mergers to spawn: 05-4, 05-5. Next readers: 05-9 on.
+- 67-04-6 COMMITTED (108,6): total 8989; checks 66-05-1, 05-2 COMMITTED; 05-3 Go sent; mergers 05-4, 05-5 spawned. seed 183. April left: 04-4, 04-7.
+- 1967-05-9 started
+- reader 05-9 started (4 at work: 05-6, 7, 8, 9).
+- checks 66-04-3, 04-4 COMMITTED; aa35 done. seed 184.
+- 67-05-2 COMMITTED (85,4): total 9074. seed 185. merger place free (05-6 next).
+- 67-04-7 COMMITTED (98,5): total 9172. seed 186. 05-5 told: compare other half, then merge after 05-4. April left: 04-4.
+- 05-4 Go sent (after 05-3 is in).
+- 67-05-1 COMMITTED (92,14): total 9264. seed 187.
+- 1967-05-6 READ+imported; merger to prepare.
+- 67-05-6 READ+imported (75); merger spawned; reader 05-10 started (4: 7, 8, 9, 10).
+- 1967-05-10 started
+- 67-04-4 COMMITTED (182,5): total 9446. seed 188. APRIL WHOLE: 853 new, 68 changed, 182 docs. Full check running -> check-apr67.txt; then month report.
+- viet.py go run (218 Ky/Thieu marked) committed; rerun `python3 $S/main/viet.py go` under withlock after each month is merged. Tell readers: Kỳ, Thiệu, Bùi Diễm with marks (L8).
+- full check at 846872ffe: 37 errors, all flags being settled; 15,658 warnings. April report sent.
+- 1967-05-9 READ+imported; merger to prepare.
+- 67-05-9 READ+imported (78); merger spawned; reader 05-11 started (4: 7, 8, 10, 11). June 66 lists 1-5 WERE checked from the page (notes in their book checks).
+- 1967-05-11 started
+- 67-05-3 COMMITTED (133,15): total 9579. seed 189. 05-6 Go sent (in, or soon).
+- 67-05-4 COMMITTED (71,13): total 9650. seed 190.
+- fol.py: follows put (commits with next).
+- 06:44 queue, HOW TO JOIN MAIN: from main's side: git checkout --detach origin/main; git merge MY BRANCH; settle (tools/settle_merge.py lets "ours" = main keep ids); then fast-forward my branch to the result. Then find ids made on both sides in two month files: tools/readrun/idsame.py REF, on claude/readings-11-from-2026-12-24. Do it in a worktree at a quiet point (no mergers), e.g. in the 7 a.m. pause.
+- 05-9 merger READY (a34aaf077201489c8): Go when 05-8 is in.
+- Mergers now set EVERY line against the text (prep1.md): 05-5 36 of half mended, 05-6 22/75, 05-9 35/78 (~30 c lines; mostly lesser points, a few sense). QUESTION TO DECIDE: earlier one-reader lists of 1967 (01-1..05-4) had no such second comparison. When a reader place frees: SAMPLE one merged list (e.g. 1967-02-3) by a page check (assign/check-merged.md), count sense errors, then ask the owner through the Questions session with cost, if the rate warrants.
+- 1967-05-8 READ+imported; merger to prepare.
+- 67-05-8 READ+imported (119); merger spawned.
+- June 1967 cut: 15 lists. Sample check of 1967-01-5 running (af527fb59d2096bd1). 4 at work: 05-7, 05-10, 05-11, sample.
+- checks 66-05-4..6 COMMITTED: ALL older-list checks merged. seed 191. Tell queue.
+- 67-05-6 COMMITTED (75,4): total 9725 + 05-5 (awaited). seed 192. manhard row is the sample checker's (merge: use manhard-philip-w).
+- 67-05-5 COMMITTED within e907590ba (156,12): total 9881. seed 193. JOIN trial in checktree (origin/main + e907590ba), task bs3jbds9m: settle there, then merge J into my branch. No Go to 05-7/8/9 until joined.
+- 05-8 merger READY (af7e74298fa53262a): 62 mended, 11 of 119 WRONG SENSE. Go after 05-7. JOIN being settled in checktree by main/joinfix.py.
+- JOIN J committed in checktree (186bd95f416798f33edc9c5151e4edd995fd1c82); check running -> check-join.txt; then git merge J in main tree under withlock.
+- SAMPLE 67-01-5 done: 6 wrong sense /118, 58 corrected, 5 added; $4.5 a check, ~$3.5 a merge. QUESTION sent to Questions session 07:1x (64 lists, choices 1-4; default: go on, no check). Merge the sample patch after the join (manhard -> gone; heywood-isham = Heyward Isham?).
+- 1967-06-1 started
+- reader 67-06-1 started.
+- 1967-05-7 READ+imported; merger to prepare.
+- 67-05-7 READ+imported (135), merger spawned.
+- 1967-06-2 started
+- reader 67-06-2 started (4: 05-10, 05-11, 06-1, 06-2).
+- 1967-05-10 READ+imported; merger to prepare.
+- 67-05-10 READ+imported (119), merger spawned; reader 67-06-3 started (4: 05-11, 06-1, 06-2, 06-3).
+- 1967-06-3 started
+- JOIN DONE: 7bd12fbe6 on my branch, pushed; full check 0 errors but manhard (gone). Next: sample patch merge, Go 05-7 -> 8 -> 9 -> 10.
+- PAGE CHECK 1967-01-5 DONE (118 compared, 58 corrected, 5 added), patch waiting.
+- 1967-05-11 READ+imported; merger to prepare.
+- 67-05-11 READ+imported (65), merger spawned; reader 67-06-4 started (4: 06-1..06-4). All of May read. sample patch 01-5: I merge it myself.
+- 1967-06-4 started
+- 01-5 check merged+committed. seed next 195. Merges now take >110 s: run them in the background / longer.
+- 05-10 merger READY (ada9995b0818beb3b): 72 mended, 13 wrong sense of 119. Go after 05-9.
+- Go sent 05-7 (a5fa3b474f6909b6b; 74 mended, 9 wrong sense/135) and 05-8 (after it). Then 05-9 (a34aaf077201489c8), 05-10, 05-11.
+- 05-11 merger READY (ab965be368d93321a; 41 mended, 9 wrong sense/69). Go after 05-10. Walsh: John C (XIX) vs walsh-john-p.
+- OWNER ANSWERED (via Questions session, 23:42 PT Dec 23): 64 lists compared with the page a 2nd time AFTER the reading reaches Jan. 1969. Verify on main in owner-words.
+- 67-06-3 READ+imported (57), merger spawned; reader 67-06-5 started (4: 06-1, 06-2, 06-4, 06-5). 05-9 Go sent; next 05-10 ada9995b0818beb3b, 05-11 ab965be368d93321a.
+- 1967-06-5 started
+- 06-3 NOT accepted: back to reader for XXI 194 (52%); then rerun prep.sh with the notes (4 points: earlier lists first; flags/hours GMT-4; legation Nov 28 1966; places unset). Merger a574a210b8e6c0046 waits.
+- 1967-06-1 READ+imported; merger to prepare.
+- 67-06-1 READ (122): see if imported; merger to spawn; reader 67-06-6 to start.
+- 06-1 imported, merger spawned. Reader 06-6 only when 06-3 is accepted.
+- 1967-06-3 READ+imported; merger to prepare.
+- 06-3 accepted+imported (59). reader 06-6 started (06-2, 06-4, 06-5, 06-6).
+- 1967-06-6 started
+- 1967-06-4 READ+imported; merger to prepare.
+- 06-4 READ (110) imported; merger spawned; reader 06-7 started (06-2, 06-5, 06-6, 06-7). 05-7 committed c53461693.
+- 1967-06-7 started
+- 05-8 done, in f. commit after c53461693. Go sent 05-10. next seed 197.
+- 1967-06-2 READ+imported; merger to prepare.
+- 06-2 READ (120) imported; merger spawned; reader 06-8 started (06-5..06-8).
+- 1967-06-8 started
+- 06-3 merger READY (a574a210b8e6c0046; 36 mended, 6 wrong/59): at Go rows hans-tabor, abdul-aziz out; two follows to 06-2 entries (-19 after 5:34 a.m. Kosygin; 06-05 war-15 after 8 p.m. Goldberg call); recheck -5 base.
+- 05-9 committed. next seed 198.
+- 06-1 merger READY (addc545ce28f06b24; 73 mended, 11 wrong/122; 127 adds; needs 05-11 in). Three withheld docs keep entries (C5). rows muhammad-ibn-faisal, rinaldo-ossola out.
+- 06-4 merger READY (abf42d23af7375734; 56 mended, 8 wrong/110). Kiểu marks; Fortas June 5 vs 7 entry.
+- 06-4 Go points: Kiểu marks restored by me (Nguyễn Văn Kiểu). Fortas: memo dated June 7, 10:15 a.m. holds the quoted words -> a June 7 entry (Fortas calls Califano; note), combine KEEP that DROP cal.1967-06-05.middle-east-six-day-war-7 (Califano book 205; its memos of June 5 stay To check).
+- Go sent 06-1. Next 06-2 (a45cb31aca1fa0e96, preparing), 06-3, 06-4.
+- 06-2 merger READY (a45cb31aca1fa0e96; 63 mended, 8 wrong/120). row beckett out. 06-3 cal.1967-06-05.iran = 06-2 iran-9 (fold).
+- Go sent 06-2 (after 06-1).
+- 1967-06-5 READ+imported; merger to prepare.
+- 06-5 READ (92) imported; merger spawned; reader 06-9 started (06-6..06-9).
+- 1967-06-9 started
+- 05-10, 05-11 committed. next seed 200.
+- May whole: 1,146 adds, ~100 changed, 280 docs; full check running -> check-may.txt; then month report. Total new since Jan 1966: 10,419. viet.py rerunning in bg -> viet.txt
+- MAY REPORT SENT to queue session; owner told next. check-may clean but 06-1 flags.
+- 1967-06-6 READ+imported; merger to prepare.
+- 06-6 READ (63) imported; merger spawned; reader 06-10 started (06-7..06-10). Banda double row.
+- 1967-06-10 started
+- about.py had been run by 05-10 merger over whole calendar: undone for main ids (abouttags.py), kept on mine. TO DO at the end: about.py once (queue session). 06-5 merger READY (a0e653f560e5e11a1; 40 mended, 8 wrong/92; rows salah-nasir, aref-abd-al-razzaq, subhi-abd-al-hamid, mishal out). 05-10 done. Go sent 06-3.
+- 1967-06-7 READ+imported; merger to prepare.
+- 06-7 READ (88) imported; merger spawned; reader 06-11 started (06-8..06-11).
+- 1967-06-11 started
+- Go sent 06-4 (abf42d23af7375734). Next 06-5 a0e653f560e5e11a1, 06-6 a1f016c7e338a1657 (preparing), 06-7 a8986f3dcf0964b1d.
+- 06-6 merger READY (a1f016c7e338a1657; 36 mended, 5+2 wrong/63; held.yaml for 4 Liberty entries after 06-4, 06-5).
+- 1967-06-8 READ+imported; merger to prepare.
+- 06-8 READ (163) see prep-06-8.txt; merger spawned; reader 06-12 started (06-9..06-12).
+- 1967-06-12 started
+- Go sent 06-5. 06-8 accepted, imported. next seed 202.
+- 06-3 done. hans-tabor row out.
+- 1967-06-10 READ+imported; merger to prepare.
+- 06-10 READ (73) see prep-06-10.txt; merger spawned; reader 06-13 started (06-9, 11, 12, 13).
+- 1967-06-13 started
+- 06-10 accepted, imported. Go sent 06-6. Next 06-7 (a8986f3dcf0964b1d).
+- 06-1 done (131 new, 5 changed).
+- took queue 6c34bb66f 1a0d53115 (faster patch-check).
+- 06-8 merger READY (a8ac8684a5f1244bc; ~70 mended, 13 wrong/163).
+- 06-2 done (120 new, 15 changed).
+- next seed 203
+- 06-4 done (111 new, 7 changed).
+- 06-5 done (93 new, 6 changed). Go sent 06-7. 06-10 merger READY (ad443b14c7a03855f; 47 mended, 8 wrong/73; Go after 06-9).
+- 06-6 done (65 new, 16 changed; thread malawi). COMMITTED 06-4..06-6. next seed 205; full check running check-june6.txt
+- 1967-06-11 READ+imported; merger to prepare.
+- 06-11 READ (109) see prep-06-11.txt; merger spawned; reader 06-14 started (06-9, 12, 13, 14).
+- 1967-06-14 started
+- 06-7 merged, 0 flags seen. full check June 1-6: 1 error (Boumediene, mended). Go sent 06-8.
+- 06-7 done (89 new, 5 changed). next seed 206
+- 1967-06-12 READ+imported; merger to prepare.
+- 06-12 READ (56) see prep-06-12.txt; merger spawned; reader 06-15 started (06-9, 13, 14, 15).
+- 1967-06-15 started
+- July 1967 cut: 9 lists, 213 docs. next readers 07-1...
+- 06-11 merger READY (a0256e28c6417ec69; 82 mended, 11 wrong/109; Go after 06-10; repoint cal.1967-06-15.soviet-union, 06-16...aftermath-4 if moved).
+- 1967-06-13 READ+imported; merger to prepare.
+- 06-13 READ (127) see prep-06-13.txt; merger spawned; reader 07-1 started (06-9, 14, 15, 07-1).
+- 1967-07-1 started
+- 1967-06-9 READ+imported; merger to prepare.
+- 06-9 READ (158) see prep-06-9.txt; merger spawned; reader 07-2 started (06-14, 15, 07-1, 07-2).
+- 1967-07-2 started
+- 06-8 done (162 new). COMMITTED 06-7, 06-8. next seed 207. after each merge: python3 $S/main/near.py PATCHBASE 9 (nearest outside pairs)
+- main/lower.py PATCHES: small-letter sentences and doubled words, after each merge
+- 06-12 merger READY (a8d7c2e5f3c90a9ed; 47 mended, 10 wrong/56; Go after 06-11). 06-13: its vietnam-diplomacy-3 (June 21, topsy-turvy) = 06-12 vietnam-diplomacy-2: combine.
+- 06-9 Go sent (a489519a5f35af953; 14 wrong/158). then 06-10, 06-11, 06-12.
+- 06-13 merger READY (ab497b9cc8735fa2f; 77 mended, 15 wrong/127). Go after 06-12, points: drop "To check" XVII 430-435 on cal.1967-06-26.china; 06-12's words on cal.1967-06-23.soviet-union "(no record of the Rusk-Fawzi talk found)" out: XIX 321 has it (its cal.1967-06-22...aftermath-4); read every flagged pair whole.
+- 06-9 merged, flags settling; Go sent 06-10.
+- 06-9 done (156 new, 18 changed), 06-10 done (76 new, 2 changed). Go sent 06-11 (a0256e28c6417ec69). To commit: 06-9, 06-10, seed 207.
+- COMMITTED 06-9, 06-10; next seed 209
+- 1967-06-14 READ+imported; merger to prepare.
+- 1967-07-1 READ+imported; merger to prepare.
+- 06-14 READ (82), 07-1 READ (113): prep-06-14.txt, prep-07-1.txt; mergers spawned; readers 07-3, 07-4 started (06-15, 07-2, 07-3, 07-4). Standing prompts: readers/reader-common.md, merger-common.md.
+- 1967-07-3 started
+- 1967-07-4 started
+- 06-14, 07-1 accepted, imported. Go sent 06-12 (a8d7c2e5f3c90a9ed). Mergers: 06-14 a1b1aa027d7f69eae, 07-1 a9f084412c34f3e40; readers 07-3 aa6c2ee5fd943dc54, 07-4 a2cc83b9767cdf701, 06-15 a4a9d288e03bc39b4, 07-2 ad56f51c1978616eb.
+- 1967-06-15 READ+imported; merger to prepare.
+- 06-15 READ (113): prep-06-15.txt; JUNE ALL READ; merger spawned; reader 07-5 started (07-2, 3, 4, 5).
+- 1967-07-5 started
+- 06-15 accepted, imported (merger a351300fb196550ab; reader 07-5 a78da723fde70e504). 06-12 merged; Go sent 06-13.
+- 06-12 done (56 new, 8 changed).
+- 06-14 merger READY (a1b1aa027d7f69eae; 58 mended, 7 wrong/82; anthony-enahoro row).
+- 06-11 done (115 new, 2 changed). COMMITTED 06-11, 06-12; Go sent 06-14 (row anthony-enahoro added). next seed 211
+- 07-1 merger READY (a9f084412c34f3e40; 66 mended, 14 wrong/113; Go after 06-15).
+- 1967-07-2 READ+imported; merger to prepare.
+- 07-2 READ (133): prep-07-2.txt; merger spawned; reader 07-6 started (07-3..07-6).
+- 1967-07-6 started
+- 06-15 merger READY (a351300fb196550ab; 55 mended, 30 wrong or overstated/113; rows done). 07-1: compare its 06-28 aftermath-7 with 06-15 aftermath-8.
+- 06-14 done (107 new, 6 changed).
+- ALL JUNE merged (06-13, 06-15 flags settling). Go sent 07-1. After flags: commit 06-13..15 (seed 211 on), viet.py go, full check, month report.
+- 06-13 done (126 new).
+- 07-1 merged, flags settling. 07-2 merger READY save the June 19 add to drop (a6a6637af18a2c8ba; ~75 mended, 6 wrong/133); Go after 07-1 settled. NOTE: frus_reid.py --by-thread rewrites files, misnames thread vietnam-program-5: never run.
+- Go sent 07-2.
+- 06-15 done (117 new, 9 changed).
+- COMMITTED June whole; next seed 214; check-june.txt running
+- viet2.py go (after viet.py, each month): more names, outside quotations. run through 07-1.
+- 1967-07-5 READ+imported; merger to prepare.
+- 1967-07-7 started
+- 07-5 read+prep (18 docs, 79 new), merger spawned; 07-7 reader spawned.
+- June full check CLEAN; report sent.
+- 1967-07-4 READ+imported; merger to prepare.
+- 1967-07-8 started
+- 1967-07-6 READ+imported; merger to prepare.
+- 1967-07-9 started
+- 07-4 (30 docs, 114), 07-6 (29 docs, 115) read+prep, mergers spawned; readers 07-8, 07-9 spawned (with 07-3, 07-7 = 4).
+- August cut in 8 lists. 07-6 merger, 07-9 reader spawned.
+- 07-1 done (133 new, 5+ changed), sampled; commit with 07-2.
+- 07-2 done (145 new, 3 changed), COMMITTED 07-1, 07-2; next seed 216.
+- 07-5 merger READY (a6c1d350d04f144c0; 91 adds; 7 wrong of ~79). At Go (after 07-4): rows el-zyyat, edward-tomkins out; 07-4's cal.1967-07-16.congo-2 tells its cal.1967-07-16.congo (it folds). notes: merger-1967-07-5-prep/after-go.md
+- 07-6 merger READY (a530899c5f1012fa1; ~137 adds; 15 wrong of 115). At Go: its cal.1967-07-15...aftermath-14 = 07-4's Eban–Eugene Rostow lunch (it turns it to add-words). after-go: merger-1967-07-6-prep/after-go.txt
+- 07-4 merger READY (ac8ffa55b1095db06; 134 adds; 9 wrong of 114; rows malacela, adam-watson, marshall out). ORDER: 07-3 (reading), 07-4, 07-5, 07-6.
+- 1967-07-7 READ+imported; merger to prepare.
+- 1967-08-1 started
+- 07-7 read+prep (20 docs, 77), merger spawned; 08-1 reader spawned (07-3, 07-8, 07-9, 08-1).
+- 1967-07-3 READ+imported; merger to prepare.
+- 1967-08-2 started
+- 07-3 read+prep (22 docs, 96), merger spawned; 08-2 reader spawned (07-8, 07-9, 08-1, 08-2).
+- 07-7 merger READY (a799c54bf16638429; 80 adds; 13 wrong of 77); row ali-murtopo out.
+- 07-3 merger READY and Go SENT (a864b62e843b7bb12; 116 adds; 6 wrong of 96); hurok-sol, obst-harry one key now. 07-4 to compare its 07-12 aftermath-4 (doc 358) with 07-3 doc 355 lines.
+- 1967-07-8 READ+imported; merger to prepare.
+- 1967-08-3 started
+- 07-8 read+prep (28 docs, 114), merger spawned; 08-3 reader spawned (07-9, 08-1, 08-2, 08-3).
+- 07-3 merged (flags settling); Go sent 07-4.
+- 07-4 merged (flags settling); Go sent 07-5.
+- 07-5 merged (flags settling); Go sent 07-6.
+- 1967-07-9 READ+imported; merger to prepare.
+- 1967-08-4 started
+- 07-9 read+prep (15 docs, 84), merger spawned; ALL JULY READ; 08-4 reader spawned (08-1..08-4).
+- 07-8 merger READY (aaa80d5d14b328ff9; 118 adds; 11 wrong of 114; row abdul-hamid-sharaf out). After Go: jordan 07-25 with 07-7, lunch July 24 part_of.
+- 07-6 merged (flags settling); Go sent 07-7.
+- 07-7 merged (flags settling); Go sent 07-8.
+- 12:1x UTC Dec 24: weekly limit hit, all agents cut off. 17:15 UTC OWNER: $250 added; "finish all work needed to merge your work to the site, but only that work." => settle flags 07-3..07-7, merge 07-8 and 07-9, June/July clean, hand to queue. NO readers (08-1 ac31dbfbc50d9c0cd, 08-2 ad673fa649210228b, 08-3 a154116d23a6e54d0, 08-4 a483898ac630582d4 stopped part way; their trees hold what they wrote).
+- All seven mergers resumed 17:20 UTC (07-3,4,7 closing steps; 07-5, 07-6 flags; 07-8 to merge; 07-9 to prepare). Aug drafts 08-1, 08-2 kept in notes/frus-reading/stopped/. Queue session told: it makes the PR to main when I say ready. After: samples, near.py, lower.py, viet.py, viet2.py, full check, report.
+- 07-3 closed (116 new).
+- 07-4, 07-7 closed. fix1.py (the the; June 30 check) running.
+- 07-8 merged (flags); 07-9 Go sent (90 adds; 6 wrong of 84).
+- 07-5 closed (91 new).
+- ALL JULY merged, committed; check-july.txt running (flags 07-6,8,9 open).
+- 07-8 closed (117 new).
+- 07-6 closed (136 new).
+- 07-9 closed (90 new). FINAL commit pushed; final-check/links/readme.txt running; then hand to queue + report.
+- FINAL CHECK CLEAN (0 errors, 0 broken links), readme done. HANDED to queue session. Nothing more until the owner says.
+- DEC 30 06:50 UTC: reading NOT resumed: permission check DENIED it (resume trigger, new trees, SendMessage to 08-1/08-2 readers). Asked the owner here; WAIT for their typed word. Queue session told (now session_01SkuBbmMcryLLakitSdJNqp). queue-from-2026-12-29 at 454c40c42 merged; merge again (35c78fea3+) before next merge. ./bib tidy replaces tools/after_merge.py. New standing points in readers/new-dec29.md. Pause trigger on; resume trigger off.
+- 1967-08-3 started
+- 1967-08-4 started
+- OWNER YES (typed, 07:2x UTC Dec 30): "Yes, please continue." Resume trigger ON. 08-1, 08-2 resumed; 08-3, 08-4 new trees, new readers. queue branch 344cd1b7a merged.
+- 1967-08-3 started
+- 1967-08-4 started
+- 1967-08-2 READ+imported; merger to prepare.
+- 1967-08-1 READ+imported; merger to prepare.
+- 1967-08-5 started
+- 1967-08-6 started
+- 08-1 merger afaeb404a634df896, 08-2 merger ad10b20395a0e0882 (preparing); readers 08-3 a5138088da497c63e, 08-4 a8b0aa580d8d0c2cd, 08-5 afafc9aedc873771c, 08-6 a8e361f48dc0a3363.
+- 08:0x UTC: status+cost sent to queue: ~$14 read + $8.5 merge a list (~$0.95/doc); Sept 67-Jan 69 2,915 docs ~130 lists ~ $2,800; told the owner here too.
+- 08-1 merger READY and Go SENT 08:1x UTC (106 mended, ~10 wrong of 153). 08-2 told of shared Rostow-Evron talk.
+- 08-2 merger prepared (80 mended of 114, ~15 wrong, 31 new entries); sent back to reread its own new lines; then GO after 08-1 merged.
+- 08-2 READY after second look (33 of 111 mended again). GO after 08-1's merge. 08-1's merger must do the SAME second look on its 106 mended lines (after its merge, as edits in the tree under withlock, or a small patch) BEFORE I commit. Standing point added to merger-common.md.
+- 1967-08-3 READ+imported; merger to prepare.
+- 1967-08-7 started
+- 08-1 merged, settling flags + second look; 08-2 Go SENT 08:27; 08-3 in, merger ac84c24f53e389958; 08-7 reader a5a6decf5a4a1ef5e. Sept 1967 cut (6 lists).
+- 1967-08-4 READ+imported; merger to prepare.
+- 1967-08-8 started
+- 08-1 merger DONE (162 added, 79 flags, second look 34 more). Not committed: commit with 08-2.
+- 1967-08-6 READ+imported; merger to prepare.
+- 1967-09-1 started
+- 08-4 merger a9324f6f71e66df80 prep; 08-8 reader a95c55ae46d66e60f; 08-6 in; 09-1 reader next.
+- 08-4 merger READY (57 mended, 6 wrong). GO after 08-3 merged.
+- 08-2 merger DONE (136 added, 63 flags).
+- 08-1+08-2 COMMITTED 3d68b4fc1; full check -> check-aug1.txt. Two follows errors not mine: cal.1964-05-04.portugal-5, cal.1964-11.republican-party-16 (queue side). Next seed 224.
+- 08-3 merger READY (70 mended, 12 wrong), Go SENT 09:0x UTC. 08-4 Go when 08-3 patch is in inbox/merged (needs follows laos/perhaps).
+- 1967-08-5 READ+imported; merger to prepare.
+- 1967-09-2 started
+- 08-4 Go SENT 09:2x; 08-5 merger a64c62e90347b214c; 09-2 reader ae14ad248c9f8bbb6; 09-1 a341186a39ea51f62.
+- check-aug1: 1 error (portugal-5, fixed on queue branch), 27,446 warnings (new checks). AT MONTH END (no merger writing): take out "Names: none." in 1967-08 entries; cal.1967-08-03.cuba-bay-of-pigs unclosed *; viet.py/viet2.py; Lisagor tag cal.1967-08-04.vietnam; merge origin queue branch (79c73be23+); then ./bib tidy ALONE; then ./bib check.
+- 08-8 read (102) but SENT BACK for witnesses + dupes compared whole; then prep a95c55ae46d66e60f.
+- 08-6 merger READY aceba3b957a598560 (51 mended, 6 wrong; 86 adds). GO after 08-5.
+- 1967-08-7 READ+imported; merger to prepare.
+- 1967-09-3 started
+- 1967-08-8 READ+imported; merger to prepare.
+- 1967-09-4 started
+- 08-7 merger a4039a2d2df27edcc; 09-3 reader a395f46f71834105d; 08-8 in; 09-4 reader next. 08-4 merged, settling.
+- 08-3 DONE (138, 79 flags); commit with 08-4. 08-8 merger a2a5223607f2e2b31; 09-4 reader a580d6656a65c292c.
+- 1967-09-1 READ+imported; merger to prepare.
+- 1967-09-5 started
+- 09-1 in; 09-5 reader next
+- 08-5 merger READY (85 mended, 10 wrong), Go SENT. 09-1 merger acd7410d5c8ce45ea, 09-5 reader aad1dfb485276b95e. NEXT Go: 08-6 (aceba3b957a598560) once 08-5 in inbox/merged: combine somalia-2 with 08-5 somalia.
+- 08-5 in inbox/merged; 08-6 Go SENT.
+- 1967-09-2 READ+imported; merger to prepare.
+- 1967-09-6 started
+- 09-2 in; 09-6 reader next; 08-7 merger READY (a4039a2d2df27edcc), Go after 08-6
+- 08-7 Go SENT 10:2x; 09-2 merger a0df455bc769707c3; 09-6 reader a629da5e84a0d5855; Oct cut 8 lists.
+- 08-8 merger READY a2a5223607f2e2b31 (88 mended, 12 wrong; 19 new). Go after 08-7 in merged. APPROVED: combine cal.1965-09-01.britain into .libya (letter to Idris; text of XXIV 76 checked).
+- 08-8 Go SENT 10:3x.
+- 09-1 merger READY acd7410d5c8ce45ea (80 mended, 9 wrong). HOLD its Go until Aug settled+cleaned+committed.
+- 1967-09-3 READ+imported; merger to prepare.
+- 1967-10-1 started
+- 09-3 in; 10-1 reader next
+- 08-5 DONE (156, 86 flags).
+- 09-2 merger READY a0df455bc769707c3 (61 mended, 11 wrong). HOLD until Aug committed; after 09-1. Aug cleanup also: cal.1967-07-17.middle-east-six-day-war-aftermath-11 "the army" -> Israeli army.
+- 08-6 DONE (86, 38 flags). XXII 218 to add to cited-elsewhere catch-up.
+- main/semis.py PATCH... [-v]: semicolon stacks/long sentences; in merger-common. 09-1, 09-2 mergers told to mend theirs; 08 (~70 lines) one pass at cleanup by an idle Aug merger.
+- 08-7 DONE (80, 29 flags). semis-aug.txt -> 08-7 merger to recast.
+- 1967-09-4 READ+imported; merger to prepare.
+- 1967-10-2 started
+- 09-4 in; 10-2 reader next
+- 08-8 DONE (121, 63 flags). ALL AUGUST MERGED; cleanup now.
+- 1967-09-6 READ+imported; merger to prepare.
+- 1967-10-3 started
+- 09-6 in (164); 10-3 reader next
+- 1967-09-5 READ+imported; merger to prepare.
+- 1967-10-4 started
+- 09-5 in; 10-4 reader next. Queue branch joined (c020484ce). bib tidy next, ALONE, then Go 09-1.
+- 09-3 merger READY a66caae71ad9bfc16 (after 09-2; its at-Go list in its report: rev of 13.vietnam, 15.thailand place, 13.south-africa 16:32Z; FRUS keys beitz/bokassa/de-brebisson to fold: onekey). 09-4 READY a2071cdfb79d7d0ad (after 09-3; rows carlos-mantilla, minh out). 09-5 merger a614c11e53022df49, 09-6 merger a8e55525ff7c15ad6; readers 10-1 a73687fae44d4acc4, 10-2 a31e904a81bbc2bdd, 10-3 aad59237b68e26503, 10-4 a3526a40208fa6439.
+- 09-5 READY a614c11e53022df49, 09-6 READY a8e55525ff7c15ad6. 10-1 (a73687fae44d4acc4) read, NOT imported (tidy running); 78 entries/26 docs thin; late footnote adds not rechecked.
+- 1967-10-1 READ+imported; merger to prepare.
+- 1967-10-5 started
+- tidy DONE+committed; 10-1 imported; 09-1 Go SENT 11:5x; 10-5 reader next
+- Aug report sent to queue 11:55. check-tidy.txt running
+- 09-1 in merged; 09-2 Go SENT 12:0x
+- 09-1 DONE (102, 24 flags)
+- 09-2 in merged; 09-3 Go SENT 12:07; afterwards onekey beitz/bokassa/de-brebisson
+- 09-3 in merged; 09-4 Go SENT
+- 1967-10-3 READ+imported; merger to prepare.
+- 1967-10-6 started
+- 10-3 imported; merger+10-6 reader next
+- 10-1 READY a69ccd6deb2fa77a6 (after 09-6)
+- 09-2 DONE (119, 55 flags)
+- 09-4 in merged; 09-5 Go SENT. next seed 231
+- 1967-10-2 READ+imported; merger to prepare.
+- 1967-10-7 started
+- 10-2 imported; merger+10-7 reader next
+- 09-3 DONE (104, 38 flags)
+- 09-5 in merged; 09-6 Go SENT. next seed 232. Pennsylvania 13/14 Sept distinct, checked.
+- 1967-10-4 READ+imported; merger to prepare.
+- 1967-10-8 started
+- 10-4 imported; merger+10-8 reader next; then cut November
+- November cut: 9 lists (226 docs)
+- 10-3 READY ad163255c5f9e56cb (after 10-2; combines 10-04.saudi-arabia-4 with 10-05.saudi-arabia). 10-2 merger abe06cbc459b33f12, 10-4 aea71a8a864e32a0a; readers 10-5 adec44b37e225ce3a 10-6 aa87c90196dfd6811 10-7 a01ab9736c6283b8a 10-8 a3ebad29566e450c1
+- 09-6 in merged; 10-1 Go SENT
+- 09-4 DONE (135, 62 flags). mantilla row = 10-2s
+- 10-4 READY aea71a8a864e32a0a (after 10-3)
+- 10-2 Go SENT 12:46; 10-3 merger to be told: cal.1967-10-06.pakistan (10-2) ~ its 10-02.pakistan
+- 1967-10-5 READ+imported; merger to prepare.
+- 1967-11-1 started
+- 10-5 imported; merger+11-1 reader next
+- 09-5 DONE (136 + thread lesotho [report], 70 flags)
+- 10-3 Go SENT; saudi-arabia 25 Sept note mended. seed 234
+- 10-4 Go SENT
+- 1967-10-8 READ+imported; merger to prepare.
+- 1967-11-2 started
+- 10-8 imported; merger+11-2 reader next
+- 09-6 DONE (186, 93 flags; settled before reading: I check). goldstein key open
+- Sept COMMITTED. next seed 236; sept steps left: madevol, viet, viet2, semis (semi9.txt), badfollows
+- 1967-10-6 READ+imported; merger to prepare.
+- 1967-11-3 started
+- 10-6 imported; merger+11-3 reader next. LAST new reader before 15:00 pause
+- 10-1 DONE (139,63 flags); 10-5 Go SENT
+- 1967-10-7 READ+imported; merger to prepare.
+- 1967-11-4 started
+- 10-7 imported; merger+11-4 reader next. LAST before 15:00
+- 10-8 READY a46c8a14e7411961e (after 10-7; Jerry Greene=Joseph N. Greene Jr. right, DCM Delhi). 10-6 merger a5224f0020f05fd9a, 10-7 merger a0fd9cece969ab82d; readers 11-1 a441b39f6c1b1e17c, 11-2 a9aeaf9a9ecb1848f, 11-3 afacf3a64645b7116, 11-4 ab6feade011bab41b. 10-5 in merged
+- 10-3 DONE (81, 55 flags)
+- 10-6 Go SENT
+- 10-2 DONE (137, 68 flags)
+- 10-7 merger: sent back for second look + dupes (a0fd9cece969ab82d)
+- 10-5 DONE (120, 44 flags); 10-6 in merged
+- 10-7 Go SENT 13:32
+- 1967-11-2 READ+imported; merger to prepare.
+- 1967-11-5 started
+- 11-2 imported; merger+11-5 reader next
+- 10-7 in merged; 10-8 Go SENT. After it: Oct clean-up, tidy ALONE, check, report Sept+Oct (threads lesotho, mozambique)
+- 1967-11-1 READ+imported; merger to prepare.
+- 1967-11-6 started
+- 11-1 imported; merger+11-6 reader next; NO more readers till 5 pm PT
+- 1967-11-3 READ+imported; merger to prepare.
+- 11-3 imported; merger spawned. No more readers till 5 pm PT
+- 11-2 READY a5f1439a96b2f4949 (19 wrong sense). mergers 11-1 a6fa172f085be513e, 11-3 a526b70ba98935623; readers 11-4 ab6feade011bab41b, 11-5 ac53d878962d266b0, 11-6 a25dfd86036dfe36b. HOLD Go 11-1 until Oct settled+tidy
+- 10-4 DONE (136 net, 69 flags; ran --by-thread, checking)
+- 10-6 DONE (160, 86 flags)
+- 1967-11-4 READ+imported; merger to prepare.
+- 11-4 imported; merger spawned
+- 11-1 Go SENT 13:57 (tidy put off to the daytime gap after 11-6)
+- 10-7 DONE (140, 60 flags)
+- Oct COMMITTED af862945f; check-oct.txt running; seed 242; semi10.txt
+- 10-8 DONE (152, 94 flags). Oct cost $173=$0.93/doc, 1065 entries; Sept 782
+- 11-1 in merged; 11-2 Go SENT
+- 11-3 READY a526b70ba98935623 (after 11-2). 11-4 merger to be told: its 11-08.vietnam-pause = 11-3s 11-07.vietnam-3
+- Sept+Oct REPORTED 14:09; check-oct clean
+- 11-1 DONE (184, 92 flags)
+- 11-2 in merged; 11-3 Go SENT; next seed 244
+- 11-3 in merged; 11-4 Go SENT; mend "we" on 11-07.vietnam-3
+- 1967-11-6 READ+imported; merger to prepare.
+- 11-4 in merged; 11-6 imported; merger spawned
+- 11-2 DONE (151, 86 flags); again ran --by-thread
+- --by-thread advice taken out of merge-one.md, go-common.md. next seed 245
+- 1967-11-5 READ+imported; merger to prepare.
+- 11-5 imported; merger spawned. ALL READERS DONE (none running)
+- 11-3 DONE (170, 103 flags)
+- 11-6 READY a9db0c06ef79629a7 (after 11-5): dupes again vs 11-5 Cyprus Nov 17; UK-UAR relations perhaps: cal.1967-11.soviet-union-leadership-6 / cal.1967-11-19.egypt
+- 11-4 DONE (174, 87 flags, 61 follows)
+- 11-1..4 committed b52074842; 11-5 Go SENT aa14f3cdad83a67cd; 11-6 told to fold Nov 18; next seed 247
+- 11-5 in merged; 11-6 Go SENT
+- 11-6 DONE (168, 93 flags). then: 11-5 report, commit, viet/viet2/madevol, tidy, full check
+- TO DO after 11-5 done: combine cal.1967-11-16.congo-4 <- cal.1967-11-21.congo-4 (same démarche)
+- 11-5 DONE (187, 98 flags)
+- tidy committed; join with queue branch in progress ($S/jointree)
+- join commit 8ce3d7b21 in $S/jointree; full check -> $S/check-join.txt; then git merge it into main clone
+- JOINED 8ce3d7b21, check 0 errors, pushed; queue told. NEXT: Dec cut; 5pm readers 11-7..9 + 12-1; next seed 250
+- Dec 1967 cut: 7 lists, committed
+- Dec 30 12:01 PT: OWNER PAUSED the 6th and 7th sessions ("Pause the 6th and 7th sessions", via queue session). No reader/page check until the owner says so. Reading stopped: all read and merged through 1967-11-6 (Nov 21); next unread list 1967-11-7; Dec cut in 7 lists; then to Jan 1969; then page check of 64 lists; cited-elsewhere + XXII 218. Do not ask owner when to restart. Next seed 250.
