@@ -58,6 +58,6 @@ The book gives no time for these; each waits for a source that does.
 
 ## Dates left loose (C2)
 
-Where the page gives no month or day, the entry has only the year or month (cal.1961.berlin-and-vienna-15 and -7, cal.1961.vietnam-4, cal.1961.white-house-8, cal.1961-10.soviet-union-defense, cal.1961-10.soviet-union-leadership-4).
+Where the page gives no month or day, the entry has only the year or month (cal.1961.berlin-and-vienna-19 and -7, cal.1961.vietnam-4, cal.1961.white-house-8, cal.1961-10.soviet-union-defense, cal.1961-10.soviet-union-leadership-4).
 
 The notes on pp. 341-344 (Jahn, Strauss, Koerfer, Gaddis, Slusser) are witnesses only; none was read.
