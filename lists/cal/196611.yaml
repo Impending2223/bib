@@ -1034,47 +1034,8 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.49: ?'
         - 'w.black-richard-m-nixon 488: ?'
         - 'via w.ambrose-nixon II, 94 n.55: 3'
+        - 'w.wicker-one-of-us 283: ?'
     tags: [name:nixon-richard-m, a:place:new-york-city, a:polity:rvn]
-    conflict:
-      - field: src
-        ours:
-          c: 47ef0dfa
-          rows:
-            - 'w.nixon-rn 274: 1'
-            - 'via w.nixon-rn 274 n.text: 1'
-            - 'w.white-making-of-the-president-1969 51: ?'
-            - 'w.buchanan-greatest-comeback 84–86, 94: 3, 4'
-            - 'w.witcover-resurrection-of-richard-nixon 160–62: 1, 3, 4'
-            - 'w.ambrose-nixon vol. 2, 94: 1, 3, 4'
-            - 'w.aitken-nixon ch. 15 at n.49: ?'
-            - 'w.black-richard-m-nixon 488: ?'
-            - 'via w.ambrose-nixon II, 94 n.55: 3'
-        theirs:
-          c: 738db135
-          rows:
-            - 'w.nixon-rn 274: 1'
-            - 'via w.nixon-rn 274 n.text: 1'
-            - 'w.white-making-of-the-president-1969 51: ?'
-            - 'w.buchanan-greatest-comeback 84–86, 94: 2'
-            - 'w.witcover-resurrection-of-richard-nixon 160–62: 1, 2'
-            - 'w.ambrose-nixon vol. 2, 94: 1, 2'
-            - 'w.aitken-nixon ch. 15 at n.49: ?'
-            - 'w.black-richard-m-nixon 488: ?'
-            - 'via w.ambrose-nixon II, 94 n.55: D'
-            - 'w.wicker-one-of-us 283: ?'
-        base:
-          c: 738db135
-          rows:
-            - 'w.nixon-rn 274: 1'
-            - 'via w.nixon-rn 274 n.text: 1'
-            - 'w.white-making-of-the-president-1969 51: ?'
-            - 'w.buchanan-greatest-comeback 84–86, 94: 2'
-            - 'w.witcover-resurrection-of-richard-nixon 160–62: 1, 2'
-            - 'w.ambrose-nixon vol. 2, 94: 1, 2'
-            - 'w.aitken-nixon ch. 15 at n.49: ?'
-            - 'w.black-richard-m-nixon 488: ?'
-            - 'via w.ambrose-nixon II, 94 n.55: D'
-        from: git merge lists/cal/196611.yaml
     short: Nixon's campaign and Johnson's attack
     time_range:
       - 1966-11-03T14:00Z
@@ -2448,26 +2409,13 @@ entries:
     date: '1966-11-06'
     thread: elections-1966
     also: [elections-1968]
-    c: 'ABC, *Issues and Answers*. Nixon: "I am going to take a holiday from politics for at least six months with no political speeches scheduled whatever." He asks again the questions of the Appraisal and charges Johnson with "cheap political demagoguery." Bill Lawrence of ABC has asked when, having toured 35 States and seventy districts, he will start running for President himself. The reply, carefully preplanned, surprises intimates and stirs mild debate among his strategists, who fear Romney, a smashing winner in Michigan, will be off and running with the liberal-moderates. The response to both broadcasts is strongly favorable.'
-    cuts:
-      -
-        - 26
-        - '4'
-      -
-        - 149
-        - '5'
-      -
-        - 250
-        - '2'
-      -
-        - 577
-        - '3'
+    c: 'ABC, *Issues and Answers*.{4} Nixon: "I am going to take a holiday from politics for at least six months with no political speeches scheduled whatever."{5} He asks again the questions of the Appraisal and charges Johnson with "cheap political demagoguery."{2} Bill Lawrence of ABC has asked when, having toured 35 States and seventy districts, he will start running for President himself. The reply, carefully preplanned, surprises intimates and stirs mild debate among his strategists, who fear Romney, a smashing winner in Michigan, will be off and running with the liberal-moderates.{3} The response to both broadcasts is strongly favorable.{6}'
     cut_from:
       '4': '1'
       '5': '1'
     n: '[[w.nixon-rn]], 278; [[w.buchanan-greatest-comeback]], 92, 93 (the holiday); [[w.witcover-resurrection-of-richard-nixon]], 168, 171 (Lawrence''s question; the holiday); [[w.ambrose-nixon]], vol. 2, 98. [[w.aitken-nixon]], ch. 15 at n.56 (the moratorium announced to general surprise, against every adviser''s advice). [[w.farrell-richard-nixon]], 319 (ABC; "cheap political demagoguery"); [[w.wicker-one-of-us]], 285, 286 (ABC''s *Issues and Answers*; the response). Names: Nixon, Lawrence, Johnson. Check: the day; Nixon gives two days before the election.'
     src:
-      c: ba80a794
+      c: 015bc228
       rows:
         - 'w.nixon-rn 278: 4, 5'
         - 'w.buchanan-greatest-comeback 92, 93: 2'
@@ -2476,86 +2424,12 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.56: ?'
         - 'w.farrell-richard-nixon 319: ?'
         - 'via w.ambrose-nixon II, 99 n.61: 4, 2'
+        - 'w.wicker-one-of-us 285, 286: 6'
     gloss:
       title: Commentary
       text:
         - 'Wicker (1991): later surveys credited the two appearances as important to the victory two days after ([[w.wicker-one-of-us]], 286).'
     tags: [name:nixon-richard-m, name:william-h-lawrence, name:johnson-lyndon-b, a:place:michigan]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 26
-            - '4'
-          -
-            - 149
-            - '5'
-          -
-            - 250
-            - '2'
-          -
-            - 577
-            - '3'
-        theirs:
-          -
-            - 26
-            - '4'
-          -
-            - 149
-            - '5'
-          -
-            - 250
-            - '2'
-          -
-            - 577
-            - '3'
-          -
-            - 632
-            - '6'
-        base:
-          -
-            - 149
-            - '1'
-          -
-            - 250
-            - '2'
-          -
-            - 577
-            - '3'
-        from: git merge lists/cal/196611.yaml
-      - field: src
-        ours:
-          c: ba80a794
-          rows:
-            - 'w.nixon-rn 278: 4, 5'
-            - 'w.buchanan-greatest-comeback 92, 93: 2'
-            - 'w.witcover-resurrection-of-richard-nixon 168, 171: 4, 5, 2, 3'
-            - 'w.ambrose-nixon vol. 2, 98: 4, 5, 2, 3'
-            - 'w.aitken-nixon ch. 15 at n.56: ?'
-            - 'w.farrell-richard-nixon 319: ?'
-            - 'via w.ambrose-nixon II, 99 n.61: 4, 2'
-        theirs:
-          c: 015bc228
-          rows:
-            - 'w.nixon-rn 278: 4, 5'
-            - 'w.buchanan-greatest-comeback 92, 93: 2'
-            - 'w.witcover-resurrection-of-richard-nixon 168, 171: 4, 5, 2, 3'
-            - 'w.ambrose-nixon vol. 2, 98: 4, 5, 2, 3'
-            - 'w.aitken-nixon ch. 15 at n.56: ?'
-            - 'w.farrell-richard-nixon 319: ?'
-            - 'via w.ambrose-nixon II, 99 n.61: 4, 2'
-            - 'w.wicker-one-of-us 285, 286: 6'
-        base:
-          c: faabd928
-          rows:
-            - 'w.nixon-rn 278: 1'
-            - 'w.buchanan-greatest-comeback 92, 93: 2'
-            - 'w.witcover-resurrection-of-richard-nixon 168, 171: 1, 2, 3'
-            - 'w.ambrose-nixon vol. 2, 98: 1, 2, 3'
-            - 'w.aitken-nixon ch. 15 at n.56: ?'
-            - 'w.farrell-richard-nixon 319: ?'
-            - 'via w.ambrose-nixon II, 99 n.61: A, C'
-        from: git merge lists/cal/196611.yaml
   - id: cal.1966-11-06.vietnam
     when: Nov. 6
     date: '1966-11-06'
