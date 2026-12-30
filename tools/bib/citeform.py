@@ -38,6 +38,14 @@ KEPT = re.compile(r"\]\((?:[^()\s]|\([^()\s]*\))+\)|\[\[[^\]]*\]\]|https?://\S+|
 NOT_RANGE = re.compile(r"(?:\bNos?\.|\bL\.|\bRep\.|\bDoc\.|\bdocs?\.|\bRes\.|\bfiles?|\bFiles?|\bFolder|\bBox|\bSerial|\bCase|\bOrder|"
                        r"\bHQ|\b[Tt]elegrams|\b[Tt]els?\.|\bRG|\bNIE|\bSNIE|\bNSC|\bNSAM|\bPS|\bFK|\bTIAS|\bPhone|\bphone|\btelephone|#|§§?|\bC\.F\.R\.|\bPub\.?)"
                        r"\s*(?:No\.\s*)?$")
+# So is one after an archive's or an office's code ("B 53-401", "FCO 21-483", "JCS 1337-67", "POL 7 US-USSR", "LE/FI 11-4"),
+# or after a word for a numbered paper; and a day and month after a Vietnamese word for a day ("Quốc khánh 2-9").
+CODE = re.compile(r"(?:^|[\s(\[\"'/,;])([A-Z][A-Z/]*|OP[Ll]an|Oplan)(?:\s(?:No\.\s)?)$")
+NOT_CODE = {"FRUS", "AAPD", "DDF", "D", "R", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "US", "UN", "GOP",
+            "CF", "FY", "GS", "DM", "CQ", "MAP", "MSTS", "SD", "ND", "S", "A", "PNO", "LRPA", "NRW", "EWG", "RFK", "BT", "BR"}
+NUMBERED = re.compile(r"\b(?:(?:Public|Private) Law|P\.L\.|(?:Intelligence|National) Estimate|Memorandum|Determination|Grant|Job|Lot|Tape|[Ff]older|"
+                      r"[Cc]lass|Document|[Ss]er|[Dd]ecrees?|FBI file [\w .]+|Kansas City|patch|OPSUM|E\.R\.|Rept?\.|report,|engines?|new|"
+                      r"động|khánh|dịp|ngày|gọi|và)\s$")
 RANGE = re.compile(r"(?<![\w./:$€£#-])(\d{1,5}|\d{1,2},\d{3})[-–](\d{1,5}|\d{1,2},\d{3})(?![\w-]|[.,/:]\d)")
 MONTH = r"(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec)\.|(?:May|June|July|January|February|March|April|August|September|October|November|December)"
 DAYS = re.compile(rf"(\b(?:{MONTH}) \d{{1,2}})-(\d{{1,2}})(?![\d-])")
@@ -58,10 +66,17 @@ def shorten(a, b):
     return b[-2:]
 
 
+def numbered(before, a, b):
+    """Whether a-b, after these words, is one paper's or file's number and no range."""
+    if NOT_RANGE.search(before[-14:]) or NUMBERED.search(before) and not re.match(r"1[6-9]\d\d$", a):
+        return True
+    m = CODE.search(before)
+    return bool(m) and m.group(1) not in NOT_CODE and not re.match(r"1[89]\d\d$", a)      # "USSD 1960–63": years
+
+
 def _range(m, whole):
     a, b = m.group(1), m.group(2)
-    before = whole[max(0, m.start() - 14):m.start()]
-    if NOT_RANGE.search(before):
+    if numbered(whole[max(0, m.start() - 24):m.start()], a, b):
         return m.group(0)
     ia, ib = int(a.replace(",", "")), int(b.replace(",", ""))
     if ib > ia and len(b) <= len(a) + 1:      # "44-38861" is a file's number
