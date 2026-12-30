@@ -17,11 +17,12 @@ ops:
       time_band: morning
       time_zone: America/New_York
       place: nyc
-      c: Goldberg, Caradon and Brazilian and Argentine representatives meet on Sunday morning. Caradon urges Brazil and Argentina to support the British draft resolution on the Middle East. As an alternative he suggests that they co-sponsor a revised version with a few changes of no substance.
-      n: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533) n.2 (USUN''s report of the meeting). Made public: FRUS 1964–68, XIX (2004). To check: USUN telegrams 2407 and 2403, Nov. 19, 1967 (cited by FRUS 1964–68, XIX, doc. 533 nn.2, 3). Names: Goldberg, Caradon.'
+      c: 'Goldberg, Caradon and Brazilian and Argentine representatives meet on Sunday morning. Caradon urges Brazil and Argentina to support the British draft resolution on the Middle East. As an alternative he suggests that they co-sponsor a revised version with a few changes of no substance. That morning the Latin American delegates are told that the U.S. has answered Nasser with a categoric yes: it will support carrying out the British text.'
+      n: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533) n.2 (USUN''s report of the meeting). Made public: FRUS 1964–68, XIX (2004). To check: USUN telegrams 2407 and 2403, Nov. 19, 1967 (cited by FRUS 1964–68, XIX, doc. 533 nn.2, 3). Names: Goldberg, Caradon, Nasser.'
       tags:
       - name:goldberg-arthur-j
       - name:foot-hugh
+      - name:nasser-gamal-abdel
 - add:
     entry:
       id: cal.1967-11-19.middle-east-six-day-war-aftermath-2
@@ -69,33 +70,6 @@ ops:
       c: In concert with Britain the U.S. goes on urging the Latin Americans to vote for the British text unchanged, as the best and safest course, or with the morning's changes if they need them. The Embassy in Rio is to weigh in at once with Brazil's Foreign Minister on the pertinent points.
       n: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-11-19.middle-east-six-day-war-aftermath-2]].'
       tags:
-      - ok:fields-time
-- add:
-    entry:
-      id: cal.1967-11-19.egypt
-      when: Nov. 19
-      date: '1967-11-19'
-      thread: egypt
-      also:
-      - britain
-      place: cairo
-      perhaps:
-      - cal.1967-11.soviet-union-leadership-6
-      c: The UAR announces that it is resuming diplomatic relations with Britain.
-      n: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533). Made public: FRUS 1964–68, XIX (2004). Check: the place.'
-- add:
-    entry:
-      id: cal.1967-11-18.middle-east-six-day-war-aftermath
-      when: Nov. 18–19
-      date: '1967-11-18'
-      thread: middle-east-six-day-war-aftermath
-      also:
-      - egypt
-      - united-nations
-      c: Nasser asks the U.S. whether it will commit its political and diplomatic support to carrying out the British text, as it did to him on the American text. The U.S. sends a categorical yes, and the Latin American delegates are told on the morning of Nov. 19.
-      n: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533) (very confidential; asked in the 24 hours before the telegram). Made public: FRUS 1964–68, XIX (2004). Names: Nasser.'
-      tags:
-      - name:nasser-gamal-abdel
       - ok:fields-time
 - add:
     entry:
@@ -2378,6 +2352,21 @@ ops:
       - name:kosygin-aleksei
       - name:kohler-foy-d
       - name:dobrynin-anatoly
+- primary:
+    id: cal.1967-11-18.middle-east-six-day-war-aftermath-8
+    text: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533) (very confidential: Goldberg, that Nasser had asked in the preceding 24 hours)'
+- primary:
+    id: cal.1967-11-18.middle-east-six-day-war-aftermath-3
+    text: '[FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533) (the categoric yes as sent, told on Nov. 19)'
+- edit:
+    base: 8403c2cb
+    id: cal.1967-11.soviet-union-leadership-6
+    kind: reword
+    set:
+      when: Nov. 19
+      date: '1967-11-19'
+      c: The United Arab Republic announces that it is resuming diplomatic relations with Britain, broken off in December 1965.
+      n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 289 n.280 (the editors). [FRUS 1964–68, XIX, doc. 533](https://history.state.gov/historicaldocuments/frus1964-68v19/d533) (Goldberg, the same day: announced "today"). Made public: FRUS 1964–68, XIX (2004).'
 - primary:
     id: cal.1967-11-15.europe-and-the-alliance
     'on': its note to Greece of Nov. 17 also asks compensation for the victims and an end to restrictions on the Turkish Cypriots.

@@ -20,7 +20,7 @@
 
 ## People rows added
 
-- Richard Straus; Mackenzie King; Gobbi; Pinto; Monga; Salah Hassan.
+- Gobbi; Pinto; Monga; Salah Hassan (Richard Straus and Mackenzie King: see the merger's changes).
 
 ## Passed over
 
@@ -49,3 +49,9 @@ Made by going through each document and its footnotes against the entries writte
 - Department of State Bulletin, Dec. 18, 1967, pp. 836-841 (Goldberg, Nov. 15) and Dec. 25, 1967, pp. 876-883 (Eugene Rostow's statement and the OECD communique).
 - Public Papers, 1965, pp. 872-74 (the See U.S.A. Committee); Economic Report message of Jan. 26, 1967.
 - IRG/NEA paper 67-43 (XXI, doc. 110).
+
+## Merger's changes (Dec. 30, before the merge)
+
+- XIX, doc. 532, Goldberg's pledge of Nov. 9: told already by cal.1967-11-09.middle-east-six-day-war-aftermath-2, so a cite there and no add.
+- XII, doc. 170 n.5: cite added to cal.1967-11-15.congo (Resolution 241).
+- XII, doc. 344: Richard Straus and Mackenzie King tagged by their FRUS keys (straus-richard, king-w-l-mackenzie); their two people rows are to be taken out. "Gordon Walker" is read as Walter Gordon.

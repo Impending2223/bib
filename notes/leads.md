@@ -7774,3 +7774,22 @@ Points to settle:
 - cal.1968.trade-world: Stikker's report as printed by the United Nations.
 - cal.1967-11-12.middle-east-six-day-war-aftermath-6: the place and day of Anderson's talk with Metwally on Heikal's article.
 - cal.1967-11-13.trade-world-7: whether the "Miller" of IX, doc. 140, and the "Muller" of the same paragraph are one man.
+
+## FRUS reading list 1967-11-5 (frus-1967-11-5, merged Dec. 30, 2026; notes/book-checks/frus-1967-11-5-sonnet.md)
+
+- cal.1967-11-16.canada-17: the date of the Brussels meeting, printed as "November 12-16" (XII, doc. 344 n.9).
+- cal.1967-11-17.portugal-3: the telegram both excepts Nigeria and includes it in the Council members who favored "deploring" (XII, doc. 170).
+- What Bergus said to Salah Hassan on Nov. 13, which Cairo telegram 982 refers to (XIX, doc. 521 n.6).
+- Unread records in the run's witnesses file, among them the USUN telegrams on the Caradon draft and the Athens, Ankara and Nicosia telegrams on the Cyprus crisis.
+- Department of State Bulletin, Dec. 18, 1967, 836-41 (Goldberg, Nov. 15) and Dec. 25, 1967, 876-83 (Eugene Rostow's statement and the OECD communique).
+- Public Papers, 1965, 872-74 (the See U.S.A. Committee); the Economic Report message of Jan. 26, 1967.
+- IRG/NEA paper 67-43 (XXI, doc. 110).
+
+## FRUS reading list 1967-11-6 (frus-1967-11-6, merged Dec. 30, 2026; notes/book-checks/frus-1967-11-6-sonnet.md)
+
+- XXVI doc. 361: the 303 Committee paper on the Philippines is withheld whole bar its heading.
+- V doc. 405: the draft letter from Johnson to Thieu is not printed (NARA, RG 59, POL 27-7 VIET S/BUTTERCUP).
+- IX doc. 69: no record of Johnson's meeting with Perkins, Black and Rockefeller has been found.
+- IX doc. 70: Tabs A-G are not printed; the report's own day is not given (transmitted Dec. 11).
+- XXI doc. 113: the memorandum spells the Minister of State's predecessor "Thompson"; entered as George Thomson.
+- XXIII doc. 564: the contracts' end is given as Dec. 4 and as Nov. 30.
