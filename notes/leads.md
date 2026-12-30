@@ -7669,3 +7669,15 @@ Open questions:
 - *Documents on Disarmament, 1966*, 562-567, and *1967*, 5-24 and 382-394: Fisher, McNamara (XI, docs. 202-203).
 - *U.S. Commitments to Foreign Powers* (Senate Foreign Relations hearings, 1967), 49-71: Macomber's letter and attachments (XIX, doc. 431 n.2).
 - The unprinted records cited, each a "To check" on its entry.
+
+## DDF 1962, II, nos. 51-102 in part (ddf-1962-2-r12, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r12-sonnet.md)
+
+- cal.1961-02.africa: tome II (no. 102, 287 n.3) gives the great Bakongo revolt as Mar. 15-16; cal.1961-03-15.angola is linked to it by "perhaps".
+- cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
+- cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
+- Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.
+
+## AAPD 1962, docs. 364-387 in part (aapd-1962-r33, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r33-sonnet.md)
+
+- The records behind the notes (VS-Bd., B 2, B 34, B 66, B 81, B 110 and others): registered as witnesses, none held.
+- *Kabinettsprotokolle* 1962 for the Euphrates sitting of Oct. 10 (464 f.) and the Cabinet of July (313-16), cited by the editors and not read.
