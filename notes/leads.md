@@ -7732,3 +7732,11 @@ Open questions:
 
 - Names read from characters, carrying Checks: Colonel Samuel Huo'erna (U.S. National War College), George Xilafu (Victorian meat workers), Vice-rector Qiaoerqieweiqi (Belgrade), Nuobu (the Memphis laundryman), the Polish weekly the page calls Shishi, the Indian paper it calls Wenhui bao.
 - cal.1960-03-28.south-africa: White (怀特), director of the South African Institute of Race Relations, perhaps Quintin Whyte (not verified).
+
+## FRUS documents of Feb. 20-21, 1962 (frus-1962-02-8, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-8-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-22.testing: memorandum of conversation on Smirnovsky's delivery of Khrushchev's letter of Feb. 21, FRUS 1961-63, VII, 324-25 (cited by VI, doc. 37 n.0).
+- cal.1962-02-21.italy-4: no copy of Schlesinger's memorandum to Kennedy on the talk with Nenni (XIII, doc. 297); Nenni, *Anni di Centro Sinistra*, 213-14, and *A Thousand Days*, 803-804, not read.
+- cal.1962-02-21.testing-2: *Documents on Disarmament, 1962*, I, 49-57, printing of Khrushchev's letter, not read.
