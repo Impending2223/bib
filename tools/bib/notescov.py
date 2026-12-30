@@ -7,7 +7,7 @@ notes: a row or an edge in `sources/witnesses/by-work/<card>.yaml`, each edge `a
 
 STYLE
 1. A cite is `[[w.CARD]]` in a calendar entry's `n`, and its pinpoint the text after it up to the next `;`, `.` that
-   ends a sentence, or `(`: "123", "123–25", "123 n.4", "IV, 228 n.46", "123, 130". Each page of a range counts.
+   ends a sentence, or `(`: "123", "123–25", "123 n.4", "IV, 228 n.46", "123, 130", "vol. 2, 186" (the volume as the registry writes it: II). Each page of a range counts.
 2. An edge's page is the leading number of its `at` (with its volume, a Roman numeral before a comma, where it has
    one). A note's page is the text page it carries, as the reader anchored it.
 3. A page cited with no edge is uncovered. Some are right to be (a page whose passage has no note; a work with no
@@ -22,14 +22,24 @@ import re
 from . import store
 
 ROMAN = r"(?:[IVXLC]+)"
-PIN = re.compile(rf"^\s*,?\s*(?:({ROMAN}),\s*)?(.*)")
+PIN = re.compile(rf"^\s*,?\s*(?:(?:vol\. )?({ROMAN}|(?<=vol\. )\d{{1,2}}),\s*)?(.*)")
 NUM = re.compile(r"(\d+)(?:\s*[–-]\s*(\d+))?")
+
+
+def roman(n):
+    out, n = "", int(n)
+    for v, r in ((100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            out, n = out + r, n - v
+    return out
 
 
 def _pages(pin):
     """(volume, page) pairs a pinpoint names: '228 n.46' -> [(None, 228)]; 'IV, 228–30' -> IV 228, 229, 230."""
     m = PIN.match(pin)
     vol, rest = m.group(1), m.group(2)
+    if vol and vol.isdigit():
+        vol = roman(vol)
     out = []
     for part in re.split(r",\s*", rest):
         part = re.sub(r"\bn\.\s*\S+", "", part)          # a note number is not a page

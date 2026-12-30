@@ -933,6 +933,10 @@ def name_words(name):
     return None, store.fold(sur).split(), [w for w in gw if w not in suf], suf
 
 
+PARTICLE = {"de", "di", "da", "du", "des", "von", "van", "der", "la", "le", "el", "al", "ben", "bin", "ibn"}
+HONOR = re.compile(r"^(?:Mrs\.?|Mme\.?|Madame|Miss|Lady|Lord|Sir|Queen|King|Prince|Princess|Dr\.?|Gen\.?|General) (?=\w)")
+
+
 class Linker:
     """Turns the prose conventions into links for the compiled reader."""
 
@@ -1184,7 +1188,8 @@ class Linker:
             return False
         f, sw, gw, suf = name_words(name)
         if sw is None:
-            return words == f or (len(words) == 1 and words[0] in (f[0], f[-1])) or f[:len(words)] == words
+            return (words == f or (len(words) == 1 and words[0] in (f[0], f[-1])) or f[:len(words)] == words
+                    or f[-len(words):] == words and bool(PARTICLE & set(words)))   # 'de Toledano' of Ralph de Toledano
         if words[-1] in ("jr", "sr", "ii", "iii", "iv"):
             if [words[-1]] != suf:
                 return False
@@ -1195,11 +1200,15 @@ class Linker:
         return all(i < len(gw) and (a == gw[i] or (len(a) == 1 and gw[i].startswith(a)) or (len(gw[i]) == 1 and a.startswith(gw[i])))
                    for i, a in enumerate(lead))
 
-    def tagged_named(self, token, tags=()):
+    def tagged_named(self, token, tags=(), taken=()):
         """The person a 'Names:' token means among those the entry tags, found through every name entry, not Part
         III alone: (None, address), or None where no tagged person or several fit."""
         tn = self._tag_names()
+        token = HONOR.sub("", token)                           # 'Mrs. Lodge', beside 'Lodge', her husband
         fits = [k for k in (tags or ()) if k in tn and any(self._token_fits(token, n) for n in tn[k][1])]
+        if len(fits) > 1:
+            left = {_u.rsplit("#", 1)[-1] for _u in taken}
+            fits = [k for k in fits if k not in left] or fits
         return (None, tn[fits[0]][0]) if len(fits) == 1 else None
 
     def who_named(self, token, tags=(), taken=()):
@@ -1210,7 +1219,7 @@ class Linker:
         tags = set(tags or ())
         hits = self._named_hits(token)
         if not hits or not any(u.rsplit("#", 1)[-1] in tags for u in hits):
-            th = self.tagged_named(token, tags)
+            th = self.tagged_named(token, tags, taken)
             if th and th[1] not in hits:
                 return th
         if not hits:
@@ -1257,7 +1266,7 @@ class Linker:
         if not parts:
             return chunk
         head, body, tail = chunk[:parts[0]], parts[1], parts[2]
-        from . import cjk, namelinks
+        from . import cjk, namelinks, nametip
         toks = names_tokens(body)
         cjs = [cjk.peel(t)[1] for t, _ in toks]            # a name's characters after it (cjk.py, STYLE 3)
         toks = [(cjk.peel(t)[0], r) for t, r in toks]
@@ -1269,10 +1278,11 @@ class Linker:
                 if scanned:
                     x = self.find_person(tok, scanned[0][2], [c for _, _, k, c in scanned if c], tags)
                     u = self.name_url(x, tok) if x else None
+            shown_ = nametip.shown(self.series, entry, u, tok, cjs_) if u else tok + cjs_     # in full at his first
             u = namelinks.at_entry(self.series, u, entry, self)
             # the characters inside the link, with the name (the owner, Dec. 16, 2026: "link and underline both
             # transliteration and CJK in Names: links")
-            out.append(f"[[§nmx:{u}|{tok}{cjs_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
+            out.append(f"[[§nmx:{u}|{shown_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
                        else tok + cjs_)
         return head + ", ".join(out) + tail
 
@@ -2049,6 +2059,8 @@ def _run(series, which=None, state=None):
     def marks_file():                    # every entry's version and the pages' groups (readmarks.py, STYLE 2)
         nonlocal written
         written += readmarks.write(OUT, series)
+        from . import nametip
+        written += nametip.files(series, OUT)          # the names behind the "Names:" links (nametip.py, STYLE 3)
     has_cal = cal is not None
     for name, fn, on in (("indochina", indochina_page, ("indochina",)), ("china", china_page, ("china",)),
                          ("maps", maps_page, ("maps", "indochina", "china")), ("indicators", indicators_page, ("indicators",)),

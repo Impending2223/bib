@@ -408,6 +408,8 @@ SKIP_NAMES = {"Anhui", "Fujian", "Gansu", "Guangdong", "Guangxi", "Guizhou", "Ha
 
 
 def _alias_words(a):
+    if " " in str(a):                                    # an alias given in words: as it is written ("the Canal Zone")
+        return str(a)
     return " ".join(w.capitalize() for w in str(a).split("-"))
 
 

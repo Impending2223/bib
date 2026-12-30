@@ -3,7 +3,7 @@ ranges"): '317-18' -> '317–18'; 'Jan. 20-22, 1966' -> 'Jan. 20–22, 1966'; 'J
 3, 1969'; '1961-63' -> '1961–63'. In the text fields of the hand-kept lists (c, n, r, s, a gloss's text), never in a
 URL, an [[id]], a tag, an id or a date key. Not a number that is no range: a public law ('Pub. L. 88-352'), a report
 or document number ('S. Rep. No. 88-830', 'No. 61-123'), a tape ('WH6407-11-4288'), a Congress and session ('86-2'
-after 'Cong.'), anything joined to letters. Run: python3 -I THIS [--dry] [FILES...]."""
+after 'Cong.'), a ruling, decree, ordinance or resolution ('decree 62-561'), anything joined to letters. Run: python3 -I THIS [--dry] [FILES...]."""
 import re, sys, glob
 
 KEYS = ("c", "n", "r", "s", "text", "when", "note")
@@ -11,7 +11,7 @@ KEY_LINE = re.compile(r"^(\s*-?\s*)(\w+):(\s|$)")
 MASK = re.compile(r"\]\([^)\s]*\)|\[\[[^\]]*\]\]|https?://\S+|`[^`]*`")
 MON = r"(?:Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?"
 NOT_BEFORE = re.compile(r"(?:L\.|No\.|Nos\.|Rep\.|Doc\.|Res\.|Pub\.|Print|Cong\.|Ex\.|Order|Docket|Case|Serial|Form|"
-                        r"Chapter|Ch\.|Tape|Conversation|Citation|Item|Box|Folder|Reel|Roll|EO|NSAM|NSDM|NIE|SNIE)\s*$")
+                        r"[Rr]uling|[Dd]ecrees?|[Ll]aw|[Oo]rdinance|[Rr]esolution|Chapter|Ch\.|Tape|Conversation|Citation|Item|Box|Folder|Reel|Roll|EO|NSAM|NSDM|NIE|SNIE)\s*$")
 RANGE = re.compile(r"(?<![\w.\-–/#=+])(\d{1,4})-(\d{1,4})(?![\w\-–/%]|\.\d)")
 IDS = {"oplan", "grant", "msg", "msgs", "deptel", "embtel", "cable", "telegram", "circular", "airgram", "file", "jcsm",
        "dpm", "memo", "opsum", "nsam", "sm", "cm", "series", "file:", "contract", "project", "op", "plan"}

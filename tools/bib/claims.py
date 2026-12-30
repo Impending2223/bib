@@ -703,6 +703,8 @@ def problems(series):
             if kind in ("card", "via") and pin:
                 k = item_key(item)
                 have, want = _pages(k[2] if k[0] == "card" else ""), _pages(pin)
+                if kind == "via" and have:          # a sentence cited at p. 47 may carry its note over, on p. 48
+                    have = have | {p + 1 for p in have}
                 if have is not None and want is not None and not want <= have:
                     errors.append((e["id"], f"src row's pages {pin} not among the note's ({k[2]}): {r!r}"))
             if u is None:

@@ -238,7 +238,8 @@ class Today:
         firsts.warm(s)                               # what each entry holds, over the processors (firsts.py, par.py)
         for attr, make in (("_first_cites", works.first_cites), ("_first_cjk", cjk.firsts),
                            ("_first_terms", cjk.term_firsts), ("_first_zh", zhcite.firsts),
-                           ("_stat_firsts", footnotes._line_firsts)):
+                           ("_stat_firsts", footnotes._line_firsts),
+                           ("_first_full", lambda s: firsts.table(s, "_first_full"))):
             s.__dict__[attr] = Firsts(self, make(s), self.pos)
             say(attr[1:])
         placepages.gather(s)

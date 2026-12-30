@@ -48,7 +48,9 @@ STYLE
     `:where(main) a`: the text's own colour, a faint solid underline, darker on hover). No new style; the dateline is
     no longer than it was. A tap on the link follows it, though the rubric beside it is cut short (dateline.py,
     SCRIPT). The clock's city, given where the entry has no place, is not linked: it is not a place of record.
- 7. "Places:" (the same ruling): in every calendar entry's citation block, just before "Names:" (else at its end), a
+ 7. "Places:" (the same ruling; China's provinces each a group with their cities, a semicolon after it, "Mainland China"
+    at the end of the last: the owner, Dec. 29, 2026, "Suzhou, Wuxi, Jiangsu; Jingdezhen, Jiangxi; Shanghai; Hangzhou,
+    Jinhua, Zhejiang, Mainland China"; PAIRED): in every calendar entry's citation block, just before "Names:" (else at its end), a
     sentence written by the build, never stored: the cities, provinces, States and nations with a page that the
     entry took place in or concerns (STYLE 2), in bundles, a nation's each, the smallest first, a semicolon between
     (the owner, Dec. 16, 2026: "Albany, Buffalo, New York City, New York, United States; Vienna, Austria"): in a
@@ -62,7 +64,9 @@ STYLE
     Dec. 16, 2026: "Just the places line"); and D.C. for Washington, which the line sorts among the States, the
     federal district being of their rank (LINE_AS; the owner, Nov. 27: "Shouldn't it be 'D.C., Washington' by the
     logic of the alphabetical sort?"). A place of the United Kingdom is listed by its part, the gazetteer row's
-    `part` (Great Britain, Northern Ireland, a territory abroad), in place of "United Kingdom" and linked to its page;
+    `part` (Great Britain, Northern Ireland, a territory abroad), in place of "United Kingdom" and linked to its page,
+    but for Great Britain in the British state's external affairs, which are the United Kingdom's (_uk_abroad; the
+    owner, Dec. 29, 2026);
     a part that is itself a place listed (Hong Kong) is not written twice (the owner, the same day: "For now, just
     'Hong Kong' seems best").
  8. The place tags held to the entry (the owner, Nov. 26, 2026, 9:36 p.m.: "What would minimize error at least
@@ -888,6 +892,8 @@ def line(e, series=None):
     from . import vis
     day = vis.iso(e.get("date")) or "1960-01-01"                      # as where() reads it
     uk = _uk_parts(e)
+    if "Great Britain" in uk and _uk_abroad(e, allp):
+        uk = [p for p in uk if p != "Great Britain"] + ["United Kingdom"]
     bundles = _bundles(allp, got, pos, here, day)
     if not bundles:
         return ""
@@ -896,7 +902,7 @@ def line(e, series=None):
     if uk:                              # the United Kingdom by its parts (the owner, Nov. 27, 2026)
         listed = {n for b in shown for _, n in b}
         own = lambda b: all(pl["kind"] != "nation" or pl["slug"] == "uk" for pl, _ in b)   # its bundle, not a colony's
-        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed]
+        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed or p == "United Kingdom"]
                                              if own(b) and (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
                  for b in shown]
     names = [[(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in b] for b in shown]
@@ -916,7 +922,8 @@ def _bare(pl, n, bundle):
     not "Hyannis, Mass., Massachusetts"); nor its nation's ("Georgetown, British Guiana, United Kingdom")."""
     if pl["kind"] != "city":
         return n
-    n = next((n[:-len(x) - 2] for q, x in bundle if q["kind"] == "nation" and n.endswith(", " + x)), n)
+    n = next((n[:-len(x) - 2] for q, x in bundle
+              if q["kind"] in ("nation", "state") and n.endswith(", " + x)), n)
     from . import places
     r = places.get(pl["slug"]) or {}
     st = str(r.get("st") or "").upper()
@@ -1050,12 +1057,42 @@ def _bundles(allp, got, pos, here, date):
         """A contestant with nothing of its own in the line, right after the place it contests (STYLE 13)."""
         of = contested[k] if not under.get(k) else []
         return (*min(map(rank, of)), 1) if of else (*rank(k), 0)
-    out = [whole(k) + [allp[u] for u in over[k]] for k in sorted(tops, key=order)]
+    out = []
+    for k in sorted(tops, key=order):
+        groups = [whole(c) for c in tier(under.get(k, []))] if k in PAIRED else []
+        if any(len(g) > 1 for g in groups):          # China's: a province's cities and it, a semicolon after each
+            loose = [p for g, c in zip(groups, tier(under[k])) if not regionish(c) for p in g]
+            groups = [g for g, c in zip(groups, tier(under[k])) if regionish(c)] + ([loose] if loose else [])
+            out += groups[:-1] + [groups[-1] + [allp[k]] + [allp[u] for u in over[k]]]
+        else:
+            out.append(whole(k) + [allp[u] for u in over[k]])
     shown = {u for k in tops for u in [k, *over[k]]}
     rest = [k for k in allp if k not in shown and par[k] not in allp]
     if rest:
         out.append([p for k in tier(rest) for p in whole(k)])
     return out
+
+
+PAIRED = {("nation", "prc")}                 # the nations whose regions each make a group of their own (STYLE 7)
+# the residuum of British affairs, in which London is "London, Great Britain" (STYLE 7)
+ABROAD = re.compile(r"\b(?:Foreign|Colonial|Commonwealth|Ambassador|Embassy|embassy|High Commission\w*|sterling|Sterling|"
+                    r"gold|dollars?|balance of payments|Common Market|Community|Communities|Six|EEC|EFTA|Free Trade|OEEC|OECD|NATO|"
+                    r"alliance|Alliance|SEATO|CENTO|WEU|Ireland|Ulster|Belfast|Stormont|IRA|deterrent|nuclear|Polaris|Skybolt|"
+                    r"Blue Streak|troops|forces|bases|Navy|Army|RAF|arms|Berlin|summit|treaty|disarmament|test ban|Rhodesia\w*|"
+                    r"Suez|Aden|Cyprus|exports?|imports?|tariffs?|immigra\w+|immigrants|refugees?|visits?|delegation|FO|MI6|Defence)\b")
+
+
+def _uk_abroad(e, allp):
+    """Whether an entry of London's is of the British state's external relations, its foreign and colonial affairs, its
+    posture in Northern Ireland or the European Community: "London, United Kingdom", not "London, Great Britain" (the
+    owner, Dec. 29, 2026, rules/owner-words/2026-12.md: "only the residuum takes 'London, Great Britain'"). It is where
+    the line holds another nation, where a thread but Britain's own is on the entry, or a word of ABROAD in the line."""
+    if any(k[0] == "nation" and k[1] != "uk" for k in allp):
+        return True
+    ths = {e.get("thread"), *(e.get("also") or [])} - {None}
+    if any(not str(t).startswith("britain") for t in ths):
+        return True
+    return bool(ABROAD.search(" ".join(str(c) for c in store.as_list(e.get("c")))))
 
 
 def _uk_parts(e):
