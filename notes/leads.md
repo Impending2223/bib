@@ -7511,3 +7511,12 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-03.turkey-2: the first Hare-İnönü meeting is in FRUS 1961-63, XVI, doc. 374 n.1 (for that document's reader).
 - cal.1962-01-04.berlin-and-vienna-13: Legere's longer memorandum of Jan. 8 (National Defense University, Taylor Papers, Box 38), not read.
 - cal.1962-01-02.soviet-union-u2: Donovan, *Strangers on a Bridge*, 367-372, not held.
+
+## Wicker, *One of Us*, pp. 265-306 (b18-wicker-2, merged Dec. 30, 2026)
+
+- cal.1966-04-10.opinion: Wicker, 280, Gallup "by mid-1966" (Nixon to Lodge almost two to one). Look: [[w.gallup-poll]], III, mid-1966.
+- cal.1966-10-24.vietnam-asian-trip: the papers that called the Manila communiqué "surrender on the installment plan". Look: the press of Oct. 26-31, 1966.
+- cal.1968.elections-1968-wallace-70: Wicker's columns on Wallace and "the uses of defiance" (p. 292).
+- cal.1968-02.elections-1968-6: Wicker's column on the Concord session with McCarthy. Look: *New York Times*, early Feb. 1968.
+- Sources not held: Wicker's letter from "Fred" and interview notes; William H. Chafe, *The Unfinished Journey* (1986), no card.
+
