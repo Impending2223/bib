@@ -1,0 +1,754 @@
+patch: b18-gwit-5-sonnet
+by: b18-gwit-5 (Sonnet reader), Dec. 30, 2026
+ops:
+- src:
+    id: cal.1960-11-11.elections-1960
+    base: 5eb59a72
+    rows:
+    - 'via x.1960-11-12.washington-post-nov-12-1960: 6'
+    - 'via x.1960-11-13.washington-post-nov-13-1960: 6'
+    - 'via x.1960-11-13.new-york-times-nov-13-1960: 6'
+    - 'via x.1960-11-14.new-york-times-nov-14-1960: 6'
+- src:
+    id: cal.1960-11-11.elections-1960-count
+    base: 8c22efe7
+    rows:
+    - 'via x.1960-11-12.new-york-times-nov-12-1960: 2'
+    - 'via x.1960-11-12.washington-post-nov-12-1960: 2'
+- to-check:
+    id: cal.1960-11-13.elections-1960-2
+    add:
+    - '[[w.papers-of-dwight-david]], 2589 (cited by [[w.gellman-campaign-of-the-century]], 273 n.18)'
+- src:
+    id: cal.1960-11-13.elections-1960-2
+    base: 8ecb6655
+    rows:
+    - 'via x.1960-11-12.telephone-calls-nov-12-1960-diary-ddel: 5'
+- to-check:
+    id: cal.1960-11-13.elections-1960-3
+    add:
+    - '[[w.nixon-six-crises]], 403–04 (cited by [[w.gellman-campaign-of-the-century]], 273 n.17)'
+    - '[[w.klein-making-it-perfectly-clear]], 373 (cited by [[w.gellman-campaign-of-the-century]], 273 n.17)'
+- src:
+    id: cal.1960-11-13.elections-1960-3
+    base: face69c6
+    rows:
+    - 'via x.undated.macneil-oh-hhpl: H'
+    - 'via x.undated.smith-an-uncommon-man: H'
+    - 'via x.1983.day-8-tape-2-nixon-interviews-fg: H'
+- to-check:
+    id: cal.1960-11-14.transition-and-staff
+    add:
+    - '[[w.klein-making-it-perfectly-clear]], 374–75 (cited by [[w.gellman-campaign-of-the-century]], 274 n.21)'
+- src:
+    id: cal.1960-11-14.transition-and-staff
+    base: f46fc94e
+    rows:
+    - 'via x.1960-11-15.washington-post-nov-15-1960: 2, 3'
+    - 'via x.1960-11-15.chicago-tribune-nov-15-1960: 2, 3'
+    - 'via x.1960-11-15.houston-post-nov-15-1960: 2, 3'
+    - 'via x.1960-11-15.houston-chronicle-nov-15-1960: 2, 3'
+    - 'via x.1960-11-15.dallas-morning-news-nov-15-1960: 2, 3'
+- to-check:
+    id: cal.1960-11-14.transition-and-staff-9
+    add:
+    - '[[w.nixon-six-crises]], 406–07 (cited by [[w.gellman-campaign-of-the-century]], 274 n.21)'
+    - '[[w.klein-making-it-perfectly-clear]], 374–75 (cited by [[w.gellman-campaign-of-the-century]], 274 n.21)'
+- src:
+    id: cal.1960-11-14.transition-and-staff-9
+    base: 650c6c47
+    rows:
+    - 'via x.1960-11-15.washington-post-nov-15-1960: 5'
+    - 'via x.1983.day-8-tape-2-nixon-interviews-fg: 5'
+- src:
+    id: cal.1960-11-14.elections-1960-count
+    base: ff428241
+    rows:
+    - 'via x.1960-11-15.new-york-times-nov-15-1960: A, C, F, G'
+    - 'via x.2000-11-10.san-diego-union-tribune-nov-10-2000: A, C, F, G'
+    - 'via x.1983.day-8-tape-2-nixon-interviews-fg: A, C, F, G'
+- to-check:
+    id: cal.1960-11-17.elections-1960
+    add:
+    - '[[w.papers-of-dwight-david]], 2591 (cited by [[w.gellman-campaign-of-the-century]], 275 n.29)'
+- src:
+    id: cal.1960-11-17.elections-1960
+    base: 8278922d
+    rows:
+    - 'via x.1960-11-30.diary-nov-30-1960-r-27-1960-diary-ddel: 3'
+    - 'via x.undated.walsh-the-gift-of-insecurity: 3'
+    - 'via x.2005-12-01.interview-with-walsh-dec-1-2005: 3'
+- src:
+    id: cal.1960-11-20.elections-1960
+    base: 6968ba9b
+    rows:
+    - 'via x.1960-11-20.dde-to-hess-nov-20-1960-b-814-whitman-an-series: A'
+    - 'via x.1960-11-20.washington-post-nov-20-1960: A'
+    - 'via x.1960-11-28.diary-nov-28-1960-r-27-diary-ddel: A'
+- to-check:
+    id: cal.1960-11-30.elections-1960
+    add:
+    - '[[w.papers-of-dwight-david]], 2591 (cited by [[w.gellman-campaign-of-the-century]], 275 n.29)'
+- src:
+    id: cal.1960-11-30.elections-1960
+    base: 2173ed20
+    rows:
+    - 'via x.1960-11-30.diary-nov-30-1960-r-27-1960-diary-ddel: 8'
+    - 'via x.undated.walsh-the-gift-of-insecurity: 8'
+    - 'via x.2005-12-01.interview-with-walsh-dec-1-2005: 8'
+- src:
+    id: cal.1960-12.republican-party-2
+    base: bca458ac
+    rows:
+    - 'via x.1960-12-01.new-york-times-dec-1-1960: 4'
+    - 'via x.1960-12-01.washington-post-dec-1-1960: 4'
+    - 'via x.1960-12-02.bullis-to-rn-dec-2-1960-b-111-bullis-series-320: 4'
+- src:
+    id: cal.1960-11.elections-1960-chicago-9
+    base: fae37064
+    rows:
+    - 'via x.undated.oconnor-clout: A'
+- src:
+    id: cal.1960-11-08.elections-1960-chicago-2
+    base: a21558ff
+    rows:
+    - 'via x.1960-11-24.chicago-tribune-nov-24-1960: A'
+- src:
+    id: cal.1960-11-14.elections-1960-chicago
+    base: 753adbc1
+    rows:
+    - 'via x.1960-11-15.chicago-tribune-nov-15-1960: A'
+- src:
+    id: cal.1960-11-18.elections-1960-chicago
+    base: 66d65079
+    rows:
+    - 'via x.1960-11-19.chicago-tribune-nov-19-1960: A'
+- src:
+    id: cal.1960-11-23.elections-1960-chicago
+    base: 7d3c3345
+    rows:
+    - 'via x.1960-11-24.chicago-tribune-nov-24-1960: A'
+    - 'via x.1960-11-26.chicago-tribune-nov-26-1960: A'
+- to-check:
+    id: cal.1960-11-08.elections-1960-chicago-4
+    add:
+    - '[[w.cohen-american-pharaoh]], 273–74 (cited by [[w.gellman-campaign-of-the-century]], 279 n.48)'
+- src:
+    id: cal.1960-11-08.elections-1960-chicago-4
+    base: 6473fd8f
+    rows:
+    - 'via x.1960-11-14.spindell-to-rn-nov-14-1960-b-718-spindell-2-of-5: 1, 3'
+    - 'via x.1960-12-02.chicago-tribune-dec-2-1960: 1, 3'
+    - 'via x.1995-02-26.memo-feb-26-1995-lbm134a-rnl: 4'
+    - 'via x.undated.martin-it-seems-like-only-yesterday-2: 4'
+    - 'via x.undated.rakove-don-t-make-no-waves-don-t-back-no-losers: 4'
+- src:
+    id: cal.1960-11-08.elections-1960-42-2
+    base: 2bbdf8d4
+    rows:
+    - 'via x.1960-11-10.houston-post-nov-10-1960: A, C'
+    - 'via x.1960-11-11.houston-post-nov-11-1960: A, C'
+    - 'via x.1960-11-17.houston-post-nov-17-1960: A, C'
+    - 'via x.1960-11-22.houston-post-nov-22-1960: A, C'
+- src:
+    id: cal.1960-11-08.elections-1960-count-30
+    base: d5e6a404
+    rows:
+    - 'via x.undated.weeks-texas-in-the-1960-presidential-election: A'
+    - 'via x.undated.mccleskey-the-government-and-politics-of-texas: A'
+    - 'via x.undated.foley-ballot-battles: A'
+- src:
+    id: cal.1960-11.elections-1960-count-6
+    base: 0f574c14
+    rows:
+    - 'via x.1960-12-16.hutcheson-to-rn-dec-16-1960-b-364-hutcheson-seri: 3'
+- src:
+    id: cal.1960-11-08.elections-1960-41-2
+    base: 7c89d501
+    rows:
+    - 'via x.1960-11-29.houston-chronicle-nov-29-1960: 3'
+- src:
+    id: cal.1960-11-08.elections-1960-55
+    base: d32942e6
+    rows:
+    - 'via x.undated.holloway-negro-and-the-vote: A, B, C'
+    - 'via x.undated.soukup-mccleskey-and-holloway-party-and-factiona: A, B, C'
+    - 'via x.undated.bureau-of-the-census-1960-census-supplementary-r: A, B, C'
+    - 'via x.undated.holloway-texas-negro-as-a-voter: D, E'
+- src:
+    id: cal.1960-11-25.elections-1960-count-2
+    base: 1258bc94
+    rows:
+    - 'via x.1960-11-26.dallas-morning-news-nov-26-1960: A'
+- src:
+    id: cal.1960-11.elections-1960-count-11
+    base: b4bcbd9d
+    rows:
+    - 'via x.undated.jaworski-oral-memoir-vol-1-part-i-jaworski-mss: B'
+- src:
+    id: cal.1960-11.elections-1960-count-9
+    base: 3c45b237
+    rows:
+    - 'via x.1960-11-22.dallas-morning-news-nov-22-1960: A'
+- to-check:
+    id: cal.1960-12-04.elections-1960
+    add:
+    - '[[w.mazo-richard-nixon]], 249 (cited by [[w.gellman-campaign-of-the-century]], 286 n.71)'
+- src:
+    id: cal.1960-12-04.elections-1960
+    base: 29c42b36
+    rows:
+    - 'via x.1960-12.new-york-herald-tribune-dec-4: 6, 8'
+    - 'via x.2001-07-17.interview-with-mazo-july-17-2001: 6, 8'
+    - 'via x.2000-11-17.washington-post-nov-17-2000: 6, 8'
+- src:
+    id: cal.1960-12-07.elections-1960-count
+    base: b29939d9
+    rows:
+    - 'via x.1960-12-08.dallas-morning-news-dec-8-1960: A'
+    - 'via x.1960-12-08.austin-statesman-dec-8-1960: A'
+    - 'via x.1960-12-08.houston-post-dec-8-1960: A'
+    - 'via x.1960-12-08.san-angelo-standard-times-dec-8-1960: A'
+    - 'via x.1960-12-08.hutcheson-to-mcwhorter-dec-8-1960-b-364-hutcheso: A'
+- src:
+    id: cal.1960-12-08.elections-1960-count
+    base: 268290f8
+    rows:
+    - 'via x.1960-12-09.texas-observer-dec-9-1960: A, B'
+    - 'via x.1960-12-09.dallas-times-herald-dec-9-1960: A, B'
+    - 'via x.1960-12-09.houston-chronicle-dec-9-1960: A, B'
+    - 'via x.1960-12-09.austin-statesman-dec-9-1960: A, B'
+    - 'via x.undated.jaworski-oral-memoir-vol-1-part-i-jaworski-mss: A, B'
+- src:
+    id: cal.1960-12-09.elections-1960-count
+    base: 226dc9a0
+    rows:
+    - 'via x.1960-12-12.mcdaniel-v-daniel-civil-action-no-13-441-dec-12: A, C'
+    - 'via x.undated.jaworski-oral-memoir-vol-1-part-i-interview-4-ja: A, C'
+- src:
+    id: cal.1960-12-12.elections-1960-count-4
+    base: b10477df
+    rows:
+    - 'via x.1960-12-13.san-angelo-standard-times-dec-13-1960: A'
+    - 'via x.1960-12-13.dallas-times-herald-dec-13-1960: A'
+    - 'via x.1960-12-13.houston-post-dec-13-1960: A'
+    - 'via x.1960-12-13.austin-statesman-dec-13-1960: A'
+    - 'via x.1960-12-12.mcdaniel-v-daniel-civil-action-no-13-441-dec-12: A'
+    - 'via x.undated.jaworski-oral-memoir-vol-1-part-i-interview-4-ja: A'
+- edit:
+    id: cal.1960-12-12.elections-1960-count-5
+    base: 9a5024ff
+    set:
+      src:
+        c: e9ccab71
+        rows:
+        - 'w.gellman-campaign-of-the-century 287–88: all'
+        - 'via x.1960-12-13.austin-statesman-dec-13-1960: A, B'
+        - 'via x.1960-12-13.dallas-morning-news-dec-13-1960: A, B'
+        - 'via x.1960-12-13.houston-post-dec-13-1960: A, B'
+        - 'via x.1960-12-13.houston-chronicle-dec-13-1960: A, B'
+- to-check:
+    id: cal.1960-11-30.elections-1960-count-2
+    add:
+    - '[[w.kenney-political-passage]], 169–79 (cited by [[w.gellman-campaign-of-the-century]], 288 n.78)'
+- src:
+    id: cal.1960-11-30.elections-1960-count-2
+    base: c9d9e26a
+    rows:
+    - 'via x.1960-12-01.chicago-tribune-dec-1-1960: 2'
+    - 'via x.1961-05-09.spindell-to-rn-may-9-1961-election-1960-and-spin: 2'
+- src:
+    id: cal.1960-11.elections-1960-chicago-4
+    base: a92f4311
+    rows:
+    - 'via x.1960-12-02.chicago-tribune-dec-2-1960: B'
+    - 'via x.undated.kallina-states-attorney-and-the-president: B'
+- src:
+    id: cal.1960-11.elections-1960-chicago-5
+    base: a52de808
+    rows:
+    - 'via x.1960-12-02.chicago-tribune-dec-2-1960: C'
+    - 'via x.undated.kallina-states-attorney-and-the-president: C'
+- src:
+    id: cal.1960-12-05.elections-1960-chicago
+    base: fe70aab1
+    rows:
+    - 'via x.1960-12-05.leventhal-to-rfk-dec-5-1960-stratton-files-1960: 2, 5'
+- to-check:
+    id: cal.1960-11.elections-1960-count-13
+    add:
+    - '[[w.rorabaugh-real-making-of-the]], 187–88 (cited by [[w.gellman-campaign-of-the-century]], 290 n.87)'
+- src:
+    id: cal.1960-11.elections-1960-count-13
+    base: ebaee848
+    rows:
+    - 'via x.undated.kinch-and-long-allan-shivers: B'
+    - 'via x.undated.foley-ballot-battles: B'
+- to-check:
+    id: cal.1960-12-14.elections-1961
+    add:
+    - '[[w.kenney-political-passage]], 179 (cited by [[w.gellman-campaign-of-the-century]], 289 n.83)'
+- src:
+    id: cal.1960-12-14.elections-1961
+    base: 48d8f16e
+    rows:
+    - 'via x.1960-12-13.chicago-tribune-dec-1315-1960: A'
+- src:
+    id: cal.1961.elections-1960-nixon
+    base: b652d22b
+    rows:
+    - 'via x.1961-05-06.chicago-tribune-may-6-1961: A'
+- src:
+    id: cal.1960-12-04.elections-1961
+    base: 2de3b74a
+    rows:
+    - 'via x.1983.day-8-tape-2-nixon-interviews-fg: A'
+    - 'via x.undated.crowley-nixon-off-the-record: A'
+    - 'via x.undated.kallina-states-attorney-and-the-president: A'
+    - 'via x.undated.foley-ballot-battles: A'
+- to-check:
+    id: cal.1960-11-09.elections-1960-count-2
+    add:
+    - '[[w.nixon-six-crises]], 386 (cited by [[w.gellman-campaign-of-the-century]], 291 n.94)'
+- src:
+    id: cal.1960-11-09.elections-1960-count-2
+    base: 51230a1d
+    rows:
+    - 'via x.2000-11-17.washington-post-nov-17-2000: 1, 2, 5'
+- to-check:
+    id: cal.1960-11-14.transition-and-staff-11
+    add:
+    - '[[w.odonnell-johnny-we-hardly-knew]], 258 (cited by [[w.gellman-campaign-of-the-century]], 291 n.95)'
+    - '[[w.sorensen-kennedy]], 231–32 (cited by [[w.gellman-campaign-of-the-century]], 291 n.95)'
+- src:
+    id: cal.1960-11-14.transition-and-staff-11
+    base: df01e16d
+    rows:
+    - 'via x.undated.obrien-john-f-kennedy: B'
+- to-check:
+    id: cal.1960-07-06.soviet-union-4
+    add:
+    - '[[w.presidential-election-and-transition]], 209–10 (cited by [[w.gellman-campaign-of-the-century]], 294 n.2)'
+- src:
+    id: cal.1960-07-06.soviet-union-4
+    base: c2f72469
+    rows:
+    - 'via x.undated.eisenhower-public-papers-of-the-presidents-1960: 3'
+- src:
+    id: cal.1960-07-01.transition-and-staff-2
+    base: 813b0cef
+    rows:
+    - 'via x.1960-07-01.cabinet-july-1-1960-r-26-diary-ddel: 1, 3'
+    - 'via x.undated.benedict-changing-the-watch-in-washington: 1, 3'
+- to-check:
+    id: cal.1960-12-06.transition-and-staff
+    add:
+    - '[[w.papers-of-dwight-david]], 2189–95 (cited by [[w.gellman-campaign-of-the-century]], 295 n.6)'
+- src:
+    id: cal.1960-12-06.transition-and-staff
+    base: fce11b66
+    rows:
+    - 'via x.1960-12-19.time-dec-19-1960: 1, 8, 13, 19, 22'
+    - 'via x.undated.shaw-rising-star-setting-sun: 1, 8, 13, 19, 22'
+    - 'via x.undated.baier-three-days-in-january: 1, 8, 13, 19, 22'
+    - 'via x.undated.eisenhower-public-papers-of-the-presidents-1960: 1, 15'
+- to-check:
+    id: cal.1960-12-06.transition-and-staff-4
+    add:
+    - '[[w.papers-of-dwight-david]], 2189–95 (cited by [[w.gellman-campaign-of-the-century]], 295 n.6)'
+- src:
+    id: cal.1960-12-06.transition-and-staff-4
+    base: 269f0808
+    rows:
+    - 'via x.1960-12-19.time-dec-19-1960: B'
+    - 'via x.undated.shaw-rising-star-setting-sun: B'
+    - 'via x.undated.baier-three-days-in-january: B'
+    - 'via x.undated.eisenhower-public-papers-of-the-presidents-1960: B, E'
+- src:
+    id: cal.1960-11-25.white-house
+    base: b77753d6
+    rows:
+    - 'via x.1960-12-12.time-dec-12-1960: 2'
+    - 'via x.1960-12-19.time-dec-19-1960: 2'
+- to-check:
+    id: cal.1960-11.transition-and-staff-10
+    add:
+    - '[[w.schlesinger-thousand-days-1965]], 118–61 (cited by [[w.gellman-campaign-of-the-century]], 296 n.9)'
+    - '[[w.sorensen-kennedy]], 227–33 (cited by [[w.gellman-campaign-of-the-century]], 296 n.9)'
+- src:
+    id: cal.1960-11.transition-and-staff-10
+    base: fc26c49c
+    rows:
+    - 'via x.undated.shaw-rising-star-setting-sun: A, B'
+- src:
+    id: cal.1960-12-07.press-and-broadcasting
+    base: fe08fdcc
+    rows:
+    - 'via x.undated.hannaford-drew-pearson-diaries: C'
+- src:
+    id: cal.1960-12-19.transition-and-staff
+    base: 19db8cba
+    rows:
+    - 'via x.1961-01-16.newsweek-jan-16-1961: 2'
+- to-check:
+    id: cal.1960-11-16.opinion
+    add:
+    - '[[w.gallup-poll]], 1696 (cited by [[w.gellman-campaign-of-the-century]], 297 n.14)'
+- src:
+    id: cal.1960-11-16.opinion
+    base: a7972fa7
+    rows:
+    - 'via x.1960-11-16.washington-post-nov-16-1960: A'
+- to-check:
+    id: cal.1960-12.republican-party-4
+    add:
+    - '[[w.papers-of-dwight-david]], 2594 (cited by [[w.gellman-campaign-of-the-century]], 298 n.15)'
+- src:
+    id: cal.1960-12.republican-party-4
+    base: 2bdcacde
+    rows:
+    - 'via x.1960-12-15.appointments-dec-15-1960-r-28-diary-ddel: A, B'
+    - 'via x.1960-12-28.diary-memo-for-the-record-dec-28-1960-b-55-staff: A, B'
+    - 'via x.1960-12-18.washington-post-dec-18-1960: A, B'
+- src:
+    id: cal.1960-12.rules
+    base: f3f97614
+    rows:
+    - 'via x.1960-11-21.chicago-tribune-nov-21-1960: 3'
+    - 'via x.1961-01-02.newsweek-jan-2-1961: 3'
+    - 'via x.1961-01-13.time-jan-13-1961: 3'
+- src:
+    id: cal.1961-01-03.congress
+    base: 5c016e42
+    rows:
+    - 'via x.1960-11-21.chicago-tribune-nov-21-1960: 9'
+    - 'via x.1961-01-02.newsweek-jan-2-1961: 9'
+    - 'via x.1961-01-13.time-jan-13-1961: 9'
+- src:
+    id: cal.1960-11-25.republican-party-2
+    base: a01ab833
+    rows:
+    - 'via x.1960-11-25.memo-nov-25-1960-b-320-harlow-series-320-rnl: B'
+- src:
+    id: cal.1960-11.elections-1960-14
+    base: 3f9fc341
+    rows:
+    - 'via x.1960-11-21.u-s-news-world-report-nov-21-1960: A'
+- src:
+    id: cal.1960-12.republican-party
+    base: 9b500703
+    rows:
+    - 'via x.1961-01-06.chicago-tribune-jan-6-1961: A, B, C'
+    - 'via x.1960-12-21.schedule-dec-21-and-22-1960-pps212-1960-718719-r: A, B, C'
+    - 'via x.1960-12-23.new-york-times-dec-23-1960: A, B, C'
+- src:
+    id: cal.1960-12-12.elections-1960
+    base: 77b960a4
+    rows:
+    - 'via x.1960-12-12.lodge-to-rusk-dec-12-1960-r-14-lodge-mss: A'
+- src:
+    id: cal.1961-01-02.elections-1960
+    base: a488a850
+    rows:
+    - 'via x.1961-01-02.jfk-to-lodge-jan-2-1961-r-8-lodge-ii-mss: A'
+- to-check:
+    id: cal.1960-12-01.republican-party-2
+    add:
+    - '[[w.papers-of-dwight-david]], 2591 (cited by [[w.gellman-campaign-of-the-century]], 300 n.29)'
+- src:
+    id: cal.1960-12-01.republican-party-2
+    base: 46e7d002
+    rows:
+    - 'via x.1960-12-01.schedule-and-appointments-dec-1-1960-r-28-diary: A'
+    - 'via x.1960-12-02.new-york-times-dec-2-1960: A'
+- src:
+    id: cal.1961-01-05.republican-party-congress
+    base: c43aa2ab
+    rows:
+    - 'via x.1961-01-06.washington-post-jan-6-1961: 1, 4'
+- src:
+    id: cal.1960-11.conservative-movement-2
+    base: 35b2b100
+    rows:
+    - 'via x.1960-11-11.washington-post-nov-11-1960: A'
+    - 'via x.1961-01-07.washington-post-jan-7-1961: A'
+    - 'via x.1961-01-12.washington-post-jan-12-1961: A'
+    - 'via x.1960-11-21.mourning-after: A'
+- src:
+    id: cal.1961-01-09.transition-and-staff
+    base: 0796b3c8
+    rows:
+    - 'via x.1961-01-20.time-jan-20-1961: 7, 8'
+    - 'via x.1961-01-23.newsweek-jan-23-1961: 7, 8'
+- to-check:
+    id: cal.1961-01.congress-4
+    add:
+    - '[[w.papers-of-dwight-david]], 2236 (cited by [[w.gellman-campaign-of-the-century]], 301 n.35)'
+- src:
+    id: cal.1961-01.congress-4
+    base: 42e41ebb
+    rows:
+    - 'via x.undated.eisenhower-oh-hhpl: A'
+    - 'via x.undated.elliott-and-d-orso-the-cost-of-courage: A'
+- src:
+    id: cal.1961-11-16.congress
+    base: e919a851
+    rows:
+    - 'via x.undated.elliott-and-d-orso-the-cost-of-courage: 1'
+    - 'via x.undated.eisenhower-oh-hhpl: 1'
+- to-check:
+    id: cal.1960-12.transition-and-staff-12
+    add:
+    - '[[w.stossel-sarge]], 179 (cited by [[w.gellman-campaign-of-the-century]], 302 n.38)'
+    - '[[w.brauer-presidential-transitions]], 91–94 (cited by [[w.gellman-campaign-of-the-century]], 302 n.38)'
+    - '[[w.papers-of-dwight-david]], 2202–04 (cited by [[w.gellman-campaign-of-the-century]], 302 n.39)'
+- edit:
+    id: cal.1960-12.transition-and-staff-12
+    base: 361bc557
+    set:
+      src:
+        c: c6be836a
+        rows:
+        - 'w.gellman-campaign-of-the-century 302: all'
+        - 'via w.gellman-campaign-of-the-century 302 n.38: A'
+        - 'via w.gellman-campaign-of-the-century 302 n.40: E'
+        - 'via x.undated.dillon-oh-cohp: B, C, D'
+        - 'via x.1961-01-30.newsweek-jan-30-1961: B'
+        - 'via x.1960-12-15.telephone-calls-dec-15-1960-diary-ddel: C, D'
+        - 'via x.1960-12-28.memo-dec-28-1960-b-55-staff-notes-diary-ddel: C, D'
+        - 'via x.1960-12-18.dillon-to-rn-dec-18-1960-b-216-dillon-d-rnl: C, D'
+        - 'via x.1961-01-05.rn-to-dillon-jan-5-1961-b-216-dillon-d-rnl: C, D'
+- to-check:
+    id: cal.1960-12.transition-and-staff-8
+    add:
+    - '[[w.papers-of-dwight-david]], 2202–04 (cited by [[w.gellman-campaign-of-the-century]], 302 n.39)'
+- src:
+    id: cal.1960-12.transition-and-staff-8
+    base: 6835135f
+    rows:
+    - 'via x.undated.dillon-oh-cohp: 1, 2'
+    - 'via x.1960-12-15.telephone-calls-dec-15-1960-diary-ddel: 1, 2'
+    - 'via x.1960-12-28.memo-dec-28-1960-b-55-staff-notes-diary-ddel: 1, 2'
+- src:
+    id: cal.1961-01-12.program
+    base: 81336a65
+    rows:
+    - 'via x.1961-01-16.u-s-news-world-report-jan-16-1961: 3, 8'
+    - 'via x.1961-01-23.u-s-news-world-report-jan-23-1961: 3, 8'
+    - 'via x.1961-01-20.time-jan-20-1961: 3, 8'
+- src:
+    id: cal.1961-01-12.program-12
+    base: 282f61ec
+    rows:
+    - 'via x.1961-01-16.u-s-news-world-report-jan-16-1961: A, B, C, F'
+    - 'via x.1961-01-23.u-s-news-world-report-jan-23-1961: A, B, C, F'
+    - 'via x.1961-01-20.time-jan-20-1961: A, B, C, F'
+- src:
+    id: cal.1961-01-12.program-13
+    base: 9f48f111
+    rows:
+    - 'via x.1961-01-16.u-s-news-world-report-jan-16-1961: A'
+    - 'via x.1961-01-23.u-s-news-world-report-jan-23-1961: A'
+    - 'via x.1961-01-20.time-jan-20-1961: A'
+- to-check:
+    id: cal.1961-01-13.transition-and-staff-4
+    add:
+    - '[[w.papers-of-dwight-david]], 2601 (cited by [[w.gellman-campaign-of-the-century]], 304 n.46)'
+- src:
+    id: cal.1961-01-13.transition-and-staff-4
+    base: 6566d3e4
+    rows:
+    - 'via x.1961-01-13.progress-reports-jan-13-1961-b-10-jan-1-1961nov: B'
+    - 'via x.1961-01-15.washington-post-jan-15-1961: B'
+- src:
+    id: cal.1961-01-17.defense
+    base: 848cb877
+    rows:
+    - 'via x.undated.eisenhower-public-papers-of-the-presidents-1960: 6'
+    - 'via x.1961-01-27.time-jan-27-1961: 6'
+    - 'via x.undated.baier-three-days-in-january: 6'
+- to-check:
+    id: cal.1961-01-19.laos
+    add:
+    - '[[w.filipink-dwight-eisenhower-and-american]], 25–29 (cited by [[w.gellman-campaign-of-the-century]], 305 n.50)'
+    - '[[w.papers-of-dwight-david]], 2603 (cited by [[w.gellman-campaign-of-the-century]], 305 n.50)'
+- src:
+    id: cal.1961-01-19.laos
+    base: dc5b4d2a
+    rows:
+    - 'via x.1961-01-19.progress-reports-jan-19-1961-b-10-jan-1-1961nov: 4, 5, 7, 13, 14'
+    - 'via x.1961-01-19.memo-jan-19-1961-post-presidential-jfk-196061-1: 4, 5, 7, 13, 14'
+    - 'via x.1961-01-30.newsweek-jan-30-1961: 4, 5, 7, 13, 14'
+    - 'via x.undated.lemitzeri-13-oh-lbjl: 4, 5, 7, 13, 14'
+    - 'via x.undated.greenstein-and-immerman-what-did-eisenhower-tell: 4, 5, 7, 13, 14'
+    - 'via x.undated.shaw-rising-star-setting-sun: 4, 5, 7, 13, 14'
+- to-check:
+    id: cal.1961-01-20.transition-and-staff-12
+    add:
+    - '[[w.klein-making-it-perfectly-clear]], 9 (cited by [[w.gellman-campaign-of-the-century]], 306 n.53)'
+    - '[[w.gray-eighteen-acres-under-glass]], 292 (cited by [[w.gellman-campaign-of-the-century]], 306 n.53)'
+    - '[[w.bradlee-good-life]], 217 (cited by [[w.gellman-campaign-of-the-century]], 306 n.53)'
+- src:
+    id: cal.1961-01-20.transition-and-staff-12
+    base: 50e8c66f
+    rows:
+    - 'via x.1961-01-21.new-york-times: A, B'
+    - 'via x.1961-01-27.time-jan-27-1961: A, B'
+- src:
+    id: cal.1961-01-16.press-and-broadcasting
+    base: 514e9f76
+    rows:
+    - 'via x.undated.roberts-first-rough-draft: A'
+- src:
+    id: cal.1961-01-20.transition-and-staff-18
+    base: f9492488
+    rows:
+    - 'via x.1983.day-9-tape-1-nixon-interviews-fg: A, B'
+- src:
+    id: cal.1961-07.press
+    base: 073cb6df
+    rows:
+    - 'via x.undated.white-in-search-of-history: A, B'
+    - 'via x.1961-07-09.new-york-times-book-review-july-9-1961: C'
+- src:
+    id: cal.1961-01-06.press-and-broadcasting-2
+    base: 13215c5b
+    rows:
+    - 'via x.1961-01-06.willard-edwards-did-biased-reporters-cost-nixon: 1'
+- src:
+    id: cal.1961-01-06.press-and-broadcasting-3
+    base: 7780c8d3
+    rows:
+    - 'via x.1961-01-06.willard-edwards-did-biased-reporters-cost-nixon: A'
+- src:
+    id: cal.1960-10.press-and-broadcasting-5
+    base: 120a568e
+    rows:
+    - 'via x.1994-06-25.bean-to-naulty-june-25-1994-lbm122-rnl: A'
+- src:
+    id: cal.1961-10-19.robert-kennedy
+    base: ca84d6ad
+    rows:
+    - 'via x.1961-10-19.kater-to-rfk-oct-19-1961-jeh-o-c-file-no-96-sect: C'
+- src:
+    id: cal.1960-11-12.elections-1960
+    base: 06b7c156
+    rows:
+    - 'via x.1960-11-12.new-york-amsterdam-news-nov-12-1960: A'
+    - 'via x.1960-11-19.new-york-amsterdam-news-nov-19-1960: A'
+- src:
+    id: cal.1960-11-19.elections-1960-2
+    base: ccda7a02
+    rows:
+    - 'via x.1960-11-19.pittsburgh-courier-nov-19-1960: A'
+- src:
+    id: cal.1960-11-17.elections-1960-2-2
+    base: e174c3cd
+    rows:
+    - 'via x.1960-11-17.jet-nov-17-1960: 2'
+    - 'via x.1961-01-19.ebony-jan-19-1961: 2'
+    - 'via x.undated.booker-what-ike-thinks-about-negroes: 2'
+    - 'via x.undated.booker-black-man-s-america: 2'
+- src:
+    id: cal.1960-11-09.republican-party
+    base: 09ee09be
+    rows:
+    - 'via x.1960-11-10.washington-post-nov-10-1960: 5'
+    - 'via x.1960-11-14.jackson-to-dde-nov-14-1960-b-374-jackson-lk-seri: 5'
+- src:
+    id: cal.1961.elections-1960-nixon-2
+    base: 086ae4df
+    rows:
+    - 'via x.undated.booker-what-republicans-must-do: D'
+- edit:
+    id: cal.1960-11-08.elections-1960-chicago-6
+    base: ee96eed3
+    set:
+      src:
+        c: d252a7f6
+        rows:
+        - 'w.gellman-campaign-of-the-century 279–80: 3, 4, 6, 7'
+        - 'w.gellman-campaign-of-the-century 279: 2'
+        - 'via w.gellman-campaign-of-the-century 280 n.50: 7'
+        - 'via x.1960-11-23.chicago-tribune-nov-23-1960: 2, 3, 4, 6'
+        - 'via x.1960-11-24.chicago-tribune-nov-24-1960: 2, 3, 4, 6'
+        - 'via x.1960-12-06.new-york-herald-tribune-dec-6-1960: 2, 3, 4, 6'
+        - 'via x.1960-12-07.new-york-herald-tribune-dec-7-1960: 2, 3, 4, 6'
+- src:
+    id: cal.1961-02.republican-party-2
+    base: 4256b20c
+    rows:
+    - 'via x.1961-01-07.rn-to-freeman-jan-7-1961-b-274-freeman-b-rnl: 4'
+    - 'via x.1961-01-06.pn-to-helene-jan-6-1961-dr-220-rnl: 4'
+    - 'via x.1976-04-05.memoirs-april-5-1976-rnl: 4'
+- to-check:
+    id: cal.1961-02.republican-party-6
+    add:
+    - '[[w.nixon-six-crises]], 423–26 (cited by [[w.gellman-campaign-of-the-century]], 308 n.64)'
+- src:
+    id: cal.1961-02.republican-party-6
+    base: 0ffd667b
+    rows:
+    - 'via x.1961-01-07.rn-to-freeman-jan-7-1961-b-274-freeman-b-rnl: B, C, E'
+    - 'via x.1961-01-06.pn-to-helene-jan-6-1961-dr-220-rnl: B, C, E'
+    - 'via x.1976-04-05.memoirs-april-5-1976-rnl: B, C, E'
+- src:
+    id: cal.1960-10-30.elections-1960-nixon
+    base: 71ba9461
+    rows:
+    - 'via x.1961-01-06.willard-edwards-did-biased-reporters-cost-nixon: 2'
+- src:
+    id: cal.1960-11-10.press-and-broadcasting-2
+    base: ab3f0390
+    rows:
+    - 'via x.1960-11-10.washington-post-nov-10-1960: B'
+- src:
+    id: cal.1960-12-14.elections-1962
+    base: 33b74d28
+    rows:
+    - 'via x.undated.oliphant-and-wilkie-the-road-to-camelot: A'
+- src:
+    id: cal.1960.elections-1960-chicago
+    base: eff7beaf
+    rows:
+    - 'via x.undated.wilson-negro-politics: A'
+- to-check:
+    id: cal.1963.elections-1960
+    add:
+    - '[[w.ellsberg-secrets]], 107 (cited by [[w.gellman-campaign-of-the-century]], 289 n.85)'
+- edit:
+    id: cal.1963.elections-1960
+    base: 754b72c4
+    set:
+      src:
+        c: 2df9a455
+        rows:
+        - 'w.gellman-campaign-of-the-century 289: all'
+- to-check:
+    id: cal.1960-11-08.elections-1960-chicago-7
+    add:
+    - '[[w.obrien-no-final-victories]], 96–97 (cited by [[w.gellman-campaign-of-the-century]], 290 n.89)'
+- to-check:
+    id: cal.1961-01-09.republican-party-3
+    add:
+    - '[[w.papers-of-dwight-david]], 2241–42 (cited by [[w.gellman-campaign-of-the-century]], 303 n.43)'
+- edit:
+    id: cal.1961-01-09.republican-party-3
+    base: 53835ce3
+    set:
+      src:
+        c: c2ac8744
+        rows:
+        - 'w.gellman-campaign-of-the-century 303: all'
+- to-check:
+    id: cal.1965.cuba-bay-of-pigs-2
+    add:
+    - '[[w.sorensen-counselor]], 195 (cited by [[w.gellman-campaign-of-the-century]], 311 n.9)'
+- to-check:
+    id: cal.1960-05-10.elections-1960-primaries-3
+    add:
+    - '[[w.thomas-robert-kennedy]], 94 (cited by [[w.gellman-campaign-of-the-century]], 316 n.28)'
+- to-check:
+    id: cal.1960.elections-1960-kennedy-25
+    add:
+    - '[[w.thomas-robert-kennedy]], 94 (cited by [[w.gellman-campaign-of-the-century]], 316 n.28)'

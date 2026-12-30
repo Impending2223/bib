@@ -2117,6 +2117,7 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 60–61: 2, 3'
         - 'via w.gellman-campaign-of-the-century 61 n.2a: 3'
+        - 'via w.gellman-campaign-of-the-century 61 n.2a: 2, 3'
     tags: [name:kennedy-john-f, name:humphrey-hubert-h, name:alfred-e-smith, name:mccarthy-joseph-r, a:place:wisconsin, a:place:ohio, a:place:florida, a:place:california, a:place:maryland, a:place:indiana, a:place:nebraska, a:place:oregon]
   - id: cal.1960-01-02.elections-1960-nomination-5
     when: Jan. 2
@@ -2141,8 +2142,17 @@ entries:
     time: 1960-01-02T15:04Z
     place: augusta-ga
     thread: steel
-    c: 'Eisenhower, at Augusta, has a conference call with Mitchell in Washington and Nixon on the West Coast. Neither side will leave its public position for fear of losing face; Nixon and Mitchell recommend a voluntary settlement both would take if they call it their own initiative, to be kept secret till announced, a memorandum to follow in a day or two and details in a week. Eisenhower: "this is the best deal we can work out on a voluntary basis," though the nation is "blackmailed by the Unions" and the companies and needs "better and stronger laws." Nixon is back in Washington on Jan. 3.'
+    c: 'Eisenhower, at Augusta, has a conference call with Mitchell in Washington and Nixon on the West Coast. Neither side will leave its public position for fear of losing face; Nixon and Mitchell recommend a voluntary settlement both would take if they call it their own initiative, to be kept secret till announced, a memorandum to follow in a day or two and details in a week. Eisenhower: "this is the best deal we can work out on a voluntary basis," though the nation is "blackmailed by the Unions" and the companies and needs "better and stronger laws."{2} Nixon is back in Washington on Jan. 3.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.gellman-president-and-the-apprentice]], 457–58. To check: conference call of Jan. 2, 1960 (cited by [[w.gellman-president-and-the-apprentice]], 457–58). Names: Eisenhower, Mitchell, Nixon.'
+    src:
+      c: dc4f39ba
+      rows:
+        - 'w.gellman-president-and-the-apprentice 457–58: 2, 3'
+        - 'via w.gellman-president-and-the-apprentice 457 n.42: 2'
+        - 'via w.gellman-president-and-the-apprentice 458 n.43: 3'
     tags: [name:eisenhower-dwight-d, name:mitchell-james-p, name:nixon-richard-m, ok:fields-place, ok:fields-time, a:place:washington, i:place:augusta]
     time_zone: America/New_York
   - id: cal.1960-01-02.space
@@ -3119,6 +3129,7 @@ entries:
       rows:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/3/: 1'
         - 'w.gellman-president-and-the-apprentice 458: 2'
+        - 'via w.gellman-president-and-the-apprentice 458 n.43: 2'
     tags: [name:nixon-richard-m, name:mitchell-james-p, a:place:washington]
   - id: cal.1960-01-04.europe-and-the-alliance-2
     when: Jan. 4
@@ -5502,19 +5513,28 @@ entries:
     date: '1960-01-05'
     place: washington
     thread: elections-1960-kennedy
-    c: 'At dinner at his Georgetown home with Benjamin Bradlee of *Newsweek*, Kennedy lets Bradlee''s reporter James Cannon record an interview: "not a political type", he might at first have aimed no higher than governor; politics, though "abused and neglected", decides war and peace; his brother was to be the politician; he ran in 1946;{2} in the Senate he saw that the President "controls and ... can affect results" and decided to seek the office; a candidate must start early and submit to "long, long, long labor."{3}'
+    c: 'At dinner at his Georgetown home with Benjamin Bradlee of *Newsweek*, Kennedy lets Bradlee''s reporter James Cannon record an interview: "not a political type", he might at first have aimed no higher than governor;{4} politics, though "abused and neglected", decides war and peace;{6} his brother was to be the politician;{8} he ran in 1946;{9} in the Senate he saw that the President "controls and ... can affect results" and decided to seek the office;{10} a candidate must start early and submit to "long, long, long labor."{11}'
     cut_from:
       '2': '1'
       '3': '1'
+      '4': '2'
+      '5': '2'
+      '6': '5'
+      '7': '5'
+      '8': '7'
+      '9': '7'
+      '10': '3'
+      '11': '3'
     n: '[[w.gellman-campaign-of-the-century]], 61–62. Names: Kennedy, Bradlee, Cannon.'
     src:
       c: 1dc7bb92
       rows:
-        - 'w.gellman-campaign-of-the-century 61–62: 2, 3'
-        - 'via w.gellman-campaign-of-the-century 62 n.4a: 3'
-        - 'via w.gellman-campaign-of-the-century 62 n.4b: 3'
-        - 'via w.gellman-campaign-of-the-century 62 n.4c: 3'
-        - 'via w.gellman-campaign-of-the-century 62 n.4d: 3'
+        - 'w.gellman-campaign-of-the-century 61–62: 4, 6, 8, 9, 10, 11'
+        - 'via w.gellman-campaign-of-the-century 62 n.4b: 10, 11'
+        - 'via w.gellman-campaign-of-the-century 62 n.4c: 10, 11'
+        - 'via w.gellman-campaign-of-the-century 62 n.4d: 10, 11'
+        - 'via w.gellman-campaign-of-the-century 61 n.4a: 4, 6, 8, 11'
+        - 'via w.gellman-campaign-of-the-century 62 n.4a: 10, 11'
     tags: [name:kennedy-john-f, name:bradlee-benjamin-c, name:james-cannon, ok:fields-time]
     time_range:
       - 1960-01-05T22:00Z
@@ -5529,6 +5549,12 @@ entries:
       - cal.1960-01-05.elections-1960-kennedy
     c: In the same recorded interview Kennedy says he tried reporting and thought of law school before his 1946 run, that most aspirants start much too late, that in the House he was frustrated to be one of 435, and that politicians make "the great decisions of war and peace, prosperity and recession"; unknown to Cannon, he is already recording his thoughts in his Senate office.
     n: '[[w.gellman-campaign-of-the-century]], 61–62. See [[cal.1960-01-05.elections-1960-kennedy]]. Names: Kennedy, Cannon.'
+    src:
+      c: 1a7659a0
+      rows:
+        - 'w.gellman-campaign-of-the-century 61–62: all'
+        - 'via w.gellman-campaign-of-the-century 61 n.4a: all'
+        - 'via w.gellman-campaign-of-the-century 62 n.4a: all'
     tags: [name:kennedy-john-f, name:james-cannon]
   - id: cal.1960-01-05.elections-1960-kennedy-2
     when: Jan. 5
@@ -5538,13 +5564,16 @@ entries:
     also: [john-kennedy-health]
     follows:
       - cal.1960-01-05.elections-1960-kennedy
-    c: 'At the same dinner Kennedy tells Cannon his father once thought a political career "hopeless" for his health; Bradlee recalls him, a congressman, gaunt and green; Kennedy: he "looked like a cadaver" from atabrine, malaria and probably some adrenal deficiency; asked by "Drew Pearson''s man" about Addison''s disease, "I said no, God, a guy with Addison''s Disease looks sort of brown."'
+    c: 'At the same dinner Kennedy tells Cannon his father once thought a political career "hopeless" for his health;{3} Bradlee recalls him, a congressman, gaunt and green;{4} Kennedy: he "looked like a cadaver" from atabrine, malaria and probably some adrenal deficiency; asked by "Drew Pearson''s man" about Addison''s disease, "I said no, God, a guy with Addison''s Disease looks sort of brown."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.gellman-campaign-of-the-century]], 72–73. Names: Kennedy, Bradlee, Cannon, Pearson.'
     src:
       c: 1fb10195
       rows:
-        - 'w.gellman-campaign-of-the-century 72–73: all'
-        - 'via w.gellman-campaign-of-the-century 73 n.59a: C, D'
+        - 'w.gellman-campaign-of-the-century 72–73: 3, 4, 2'
+        - 'via w.gellman-campaign-of-the-century 73 n.59a: 3, 4, 2'
     tags: [name:kennedy-john-f, name:bradlee-benjamin-c, name:james-cannon, name:pearson-drew]
     time_range:
       - 1960-01-05T22:00Z
@@ -15382,10 +15411,14 @@ entries:
     when: Jan. 9
     date: '1960-01-09'
     thread: elections-1960
-    c: 'Nixon, on his forty-seventh birthday, announces for the Republican nomination; his name to go on the New Hampshire ballot.{1} Klein, his press assistant, says on Jan. 8 that Nixon "answered willingly" when asked to let his name go into the New Hampshire, Ohio and Oregon primaries, where Nixon does not plan to campaign: "This will be as formal an announcement as there will be."{3} Rockefeller out since Dec. 26.{2} Herbert Klein, at a twenty-minute press conference for about a dozen reporters, sitting in Nixon''s chair in the Senate Office Building, says Nixon has "willingly" let his name go on the New Hampshire, Ohio and Oregon presidential primary ballots; there is no formal statement, the press already taking the candidacy as given.{4}'
+    c: 'Nixon, on his forty-seventh birthday, announces for the Republican nomination;{6} his name to go on the New Hampshire ballot.{7} Klein, his press assistant, says on Jan. 8 that Nixon "answered willingly" when asked to let his name go into the New Hampshire, Ohio and Oregon primaries, where Nixon does not plan to campaign: "This will be as formal an announcement as there will be."{3} Rockefeller out since Dec. 26.{2} Herbert Klein, at a twenty-minute press conference for about a dozen reporters, sitting in Nixon''s chair in the Senate Office Building, says Nixon has "willingly" let his name go on the New Hampshire, Ohio and Oregon presidential primary ballots;{8} there is no formal statement, the press already taking the candidacy as given.{9}'
     cut_from:
       '4': '1'
       '5': '1'
+      '6': '1'
+      '7': '1'
+      '8': '4'
+      '9': '4'
     n: '[[w.kallina-kennedy-v-nixon]], 85 (Rockefeller''s withdrawal, Dec. 26); [[w.white-making-of-the-president]], 75–76 (Rockefeller''s withdrawal: the statement drafted Thursday, Dec. 24, issued "on a Friday afternoon in Albany"); [[w.cq-weekly-report]], Jan. 15, 1960, 92. [[w.gellman-campaign-of-the-century]], 94. [[w.cq-weekly-report]], Jan. 29, 1960, 137. [[w.cq-weekly-report]], Apr. 22, 1960, 681. [[w.cq-weekly-report]], Apr. 29, 1960, 724. [[w.cq-weekly-report]], June 24, 1960, 14 (Nixon''s entry in three primaries, making him a candidate). Check: the form of the announcement. Check: White, 76, has the statement issued "on a Friday afternoon"; Dec. 26, 1959, was a Saturday. Check: CQ, Jan. 15, 1960, 92, dates the candidacy Jan. 8, by Klein. Check: CQ''s list of events between its polls dates Nixon''s saying he would allow his name in certain primaries Jan. 8 ([[w.cq-weekly-report]], Apr. 22, 1960, 681). To check: [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.pietrusza-1960]]; [[w.matthews-kennedy-and-nixon]]; [[w.casey-making-of-a-catholic]]; [[w.carty-catholic-in-the-white]]; [[w.frank-ike-and-dick]]; [*New York Times*, Dec. 27, 1959](https://timesmachine.nytimes.com/timesmachine/1959/12/27/issue.html) (cited by [[w.kallina-kennedy-v-nixon]], 85 n.9). Names: Nixon, Rockefeller, Klein.'
     src:
       c: 00755e43
@@ -15394,11 +15427,17 @@ entries:
         - 'via w.kallina-kennedy-v-nixon 85 n.9: 2'
         - 'w.white-making-of-the-president 75–76: 2'
         - 'w.cq-weekly-report Jan. 15, 1960, 92: 3'
-        - 'w.gellman-campaign-of-the-century 94: 4'
+        - 'w.gellman-campaign-of-the-century 94: 8, 9'
         - 'w.cq-weekly-report Jan. 29, 1960, 137: 3'
-        - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+        - 'w.cq-weekly-report Apr. 22, 1960, 681: 6, 7'
         - 'w.cq-weekly-report Apr. 29, 1960, 724: date'
         - 'w.cq-weekly-report June 24, 1960, 14: 3'
+        - 'via w.gellman-campaign-of-the-century 94 n.4a: 6, 3, 8, 9'
+        - 'via w.gellman-campaign-of-the-century 94 n.4b: 6, 3, 8, 9'
+        - 'via w.gellman-campaign-of-the-century 94 n.4c: 6, 3, 8, 9'
+        - 'via w.gellman-campaign-of-the-century 94 n.4d: 6, 3, 8, 9'
+        - 'via w.gellman-campaign-of-the-century 94 n.4e: 6, 3, 8, 9'
+        - 'via w.gellman-campaign-of-the-century 94 n.4f: 6, 3, 8, 9'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:klein-herbert-g, a:place:new-hampshire, a:place:ohio, a:place:oregon]
     short: Nixon announces
     time_range:
@@ -23034,13 +23073,21 @@ entries:
     follows:
       - cal.1960-01-13.middle-east
     part_of: cal.1960-01-13.press-and-broadcasting
-    c: 'Eisenhower, on Nixon''s role in the steel settlement: he asked Mitchell and Nixon to mediate the deadlock; both sides accepted their proposal voluntarily, with no immediate price rise, forced by circumstances and not by pressure; the can and aluminum terms applied to steel would have cost more.{1} The mediators saw each side separately, after no progress under the Taft-Hartley injunction. Blough, Eisenhower says, very properly put the agreement down to circumstances; it is the first steel contract since World War II that he knows of without an immediate price rise.{2}'
+    c: 'Eisenhower, on Nixon''s role in the steel settlement: he asked Mitchell and Nixon to mediate the deadlock; both sides accepted their proposal voluntarily, with no immediate price rise, forced by circumstances and not by pressure;{3} the can and aluminum terms applied to steel would have cost more.{4} The mediators saw each side separately, after no progress under the Taft-Hartley injunction.{5} Blough, Eisenhower says, very properly put the agreement down to circumstances;{7} it is the first steel contract since World War II that he knows of without an immediate price rise.{8}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '6'
+      '8': '6'
     n: '[[w.cq-weekly-report]], Jan. 15, 1960, 84. [[w.gellman-president-and-the-apprentice]], 458. Names: Eisenhower, Nixon, Mitchell, Blough.'
     src:
       c: 446bf252
       rows:
-        - 'w.cq-weekly-report Jan. 15, 1960, 84: 1, 2'
-        - 'w.gellman-president-and-the-apprentice 458: 1, 2'
+        - 'w.cq-weekly-report Jan. 15, 1960, 84: 3, 4, 5, 7, 8'
+        - 'w.gellman-president-and-the-apprentice 458: 3, 4, 5, 7, 8'
+        - 'via w.gellman-president-and-the-apprentice 458 n.45: 3, 5, 8'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:mitchell-james-p, name:blough-roger-m]
   - id: cal.1960-01-13.defense-6
     when: Jan. 13
@@ -27184,19 +27231,23 @@ entries:
     place: gainesville-fl
     thread: civil-rights-the-executive
     also: [elections-1960-nixon, voting-rights]
-    c: Answering at the University of Florida, Nixon says the United States has "made progress without going to extremes"; the audience applauds when he says everyone has the right to vote.{1} Though school integration moves slowly, the Civil Rights Commission has acted positively; no law would solve the matter in one, two or five years, legislation not being the solution; young people must find the answer, with patience and goodwill.{2}
+    c: Answering at the University of Florida, Nixon says the United States has "made progress without going to extremes";{3} the audience applauds when he says everyone has the right to vote.{4} Though school integration moves slowly, the Civil Rights Commission has acted positively; no law would solve the matter in one, two or five years, legislation not being the solution; young people must find the answer, with patience and goodwill.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.gellman-campaign-of-the-century]], 98; [[w.gellman-president-and-the-apprentice]], 420 (progress without extremes; the schools, the Commission, legislation, the young). Check: [[w.gellman-president-and-the-apprentice]], 420, cites Nixon defending the position without naming the Florida occasion. Names: Nixon. Check: the day; Gellman gives mid-January.'
     src:
       c: 5b2b33c9
       rows:
-        - 'w.gellman-campaign-of-the-century 98: 1'
+        - 'w.gellman-campaign-of-the-century 98: 3, 4'
         - 'w.gellman-president-and-the-apprentice 420: 2'
-        - 'via w.gellman-campaign-of-the-century 98 n.26a: 1'
-        - 'via w.gellman-campaign-of-the-century 98 n.26b: 1'
-        - 'via w.gellman-campaign-of-the-century 98 n.26c: 1'
-        - 'via w.gellman-campaign-of-the-century 98 n.26d: 1'
-        - 'via w.gellman-campaign-of-the-century 98 n.26e: 1'
-        - 'via w.gellman-campaign-of-the-century 98 n.26f: 1'
+        - 'via w.gellman-campaign-of-the-century 98 n.26a: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 98 n.26b: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 98 n.26c: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 98 n.26d: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 98 n.26e: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 98 n.26f: 3, 4'
+        - 'via w.gellman-president-and-the-apprentice 420 n.72: 3, 2'
     tags: [name:nixon-richard-m, a:place:florida, a:polity:us]
   - id: cal.1960-01-16.iraq
     when: By Jan. 16
@@ -27512,6 +27563,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 94 n.6f: 2'
         - 'via w.gellman-campaign-of-the-century 94 n.6g: 2'
         - 'via w.gellman-campaign-of-the-century 94 n.6h: 2'
+        - 'via w.gellman-president-and-the-apprentice 550 n.26: 1, 3'
     tags: [name:nixon-richard-m, a:place:miami, a:polity:cu, a:place:miami-beach]
   - id: cal.1960-01-17.japan-and-korea-treaty
     when: Jan. 17–21
@@ -28400,8 +28452,18 @@ entries:
     date: '1960-01-18'
     place: havana
     thread: cuba
-    c: 'Castro, unannounced, on Pardo Llada''s radio program, 1:30 to 2:45 p.m. Nixon''s Miami remarks of Jan. 17 on Cuba''s treatment of American interests and the sugar quota "insolent"; the U.S. note of Jan. 11 "threatening," published before it was delivered; Bonsal criticized for saying he came to improve relations. Yabur and Artime are traitors; he has documents tying them to embassies. The war of 1898 only replaced Spanish by American domination. The revolution''s tasks: a new government, new armed forces, the economy rebuilt; ninety percent support it, so its opponents look abroad. Pardo Llada hands him a check for 250,000 pesos, raised by appeal, for arms.'
+    c: 'Castro, unannounced, on Pardo Llada''s radio program, 1:30 to 2:45 p.m.{2} Nixon''s Miami remarks of Jan. 17 on Cuba''s treatment of American interests and the sugar quota "insolent";{3} the U.S. note of Jan. 11 "threatening," published before it was delivered; Bonsal criticized for saying he came to improve relations. Yabur and Artime are traitors; he has documents tying them to embassies. The war of 1898 only replaced Spanish by American domination. The revolution''s tasks: a new government, new armed forces, the economy rebuilt; ninety percent support it, so its opponents look abroad. Pardo Llada hands him a check for 250,000 pesos, raised by appeal, for arms.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1958–60, VI, doc. 424](https://history.state.gov/historicaldocuments/frus1958-60v06/d424) (Bonsal''s telegram, Havana, Jan. 19, 3 p.m.: "yesterday from 1330 to 1445"; n.2, the note of Jan. 11). [[w.gellman-president-and-the-apprentice]], 550 (the remarks called an "insolent declaration" and part of an "international plot"). See [[cal.1960-01-15.cuba-2]], [[cal.1960-01-17.cuba]]. Names: Castro, Pardo Llada, Nixon, Bonsal, Artime.'
+    src:
+      c: 96e9bd97
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d424: 2, 3, 4'
+        - 'w.gellman-president-and-the-apprentice 550: ?'
+        - 'via w.gellman-president-and-the-apprentice 550 n.26: 3'
     tags: [name:castro-fidel, name:pardo-llada-jose, name:nixon-richard-m, name:bonsal-philip-w, name:artime-manuel, a:place:miami, a:polity:cu, a:polity:es]
     time_range:
       - 1960-01-18T18:30Z
@@ -34163,6 +34225,16 @@ entries:
     thread: elections-1960
     c: A Gallup poll of Republican voters has Nixon first for the presidential nomination with 84 percent, Lodge second with 6, Herter and Mitchell 2 each, Goldwater and Halleck 1 each, 4 percent for none of them; in December Nixon had 66, Rockefeller 19.
     n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. [[w.gellman-campaign-of-the-century]], 109–10. Names: Nixon, Lodge, Herter, Mitchell, Goldwater, Halleck, Rockefeller.'
+    src:
+      c: 8df69921
+      rows:
+        - 'w.cq-weekly-report Jan. 29, 1960, 140: all'
+        - 'w.gellman-campaign-of-the-century 109–10: all'
+        - 'via w.gellman-campaign-of-the-century 110 n.19a: all'
+        - 'via w.gellman-campaign-of-the-century 110 n.19b: all'
+        - 'via w.gellman-campaign-of-the-century 110 n.19c: all'
+        - 'via w.gellman-campaign-of-the-century 110 n.19d: all'
+        - 'via w.gellman-campaign-of-the-century 110 n.19e: all'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, name:herter-christian-a, name:mitchell-james-p, name:goldwater-barry-m, name:halleck-charles-a, name:rockefeller-nelson]
   - id: cal.1960-01-21.elections-1960-nomination-3
     when: Jan. 21
@@ -38739,16 +38811,20 @@ entries:
     time: 1960-01-25T16:15Z
     place: washington
     thread: cuba
-    c: 'Eisenhower with Herter, Rubottom, Bonsal, Persons and Goodpaster, 11:15 a.m., Bonsal called home.{1} Eisenhower: Castro "begins to look like a mad man";{2} Bonsal: an extreme leftist, strongly anti-American. The best course the OAS''s restraint of Castro; Rubottom doubts the votes.{3} Eisenhower, should things grow worse: "we could quarantine Cuba. If they (the Cuban people) are hungry, they will throw Castro out";{4} Bonsal against punishing the whole people. Eisenhower to make "a friendly but firm statement."{5} Bonsal: Castro is "a very conspiratorial individual" who wants it thought that Cuba and he are beleaguered; Communists run a major newspaper and hold influential posts; the regime has not faced the sugar question; Congress should be asked to let the President raise or lower Cuba''s quota, as a lever in talks.{6}'
+    c: 'Eisenhower with Herter, Rubottom, Bonsal, Persons and Goodpaster, 11:15 a.m., Bonsal called home.{1} Eisenhower: Castro "begins to look like a mad man";{2} Bonsal: an extreme leftist, strongly anti-American.{7} The best course the OAS''s restraint of Castro; Rubottom doubts the votes.{8} Eisenhower, should things grow worse: "we could quarantine Cuba. If they (the Cuban people) are hungry, they will throw Castro out";{4} Bonsal against punishing the whole people. Eisenhower to make "a friendly but firm statement."{5} Bonsal: Castro is "a very conspiratorial individual" who wants it thought that Cuba and he are beleaguered; Communists run a major newspaper and hold influential posts; the regime has not faced the sugar question; Congress should be asked to let the President raise or lower Cuba''s quota, as a lever in talks.{6}'
+    cut_from:
+      '7': '3'
+      '8': '3'
     n: '[FRUS 1958–60, VI, doc. 436](https://history.state.gov/historicaldocuments/frus1958-60v06/d436) (Goodpaster''s memorandum, drafted Jan. 26). Made public: FRUS 1958–60, VI (1991). [[w.bissell-reflections-of-a-cold]], 152–53 (the "mad man"; the quarantine); [[w.watson-into-the-missile-age]], 763 (Jan. 25: Eisenhower "told his advisers that Castro was beginning to behave like a ''madman''"; Watson''s words, not Goodpaster''s; not who was there, Bonsal, the OAS or the quarantine); [[w.gellman-president-and-the-apprentice]], 548. The statement: [[cal.1960-01-26.cuba]]. Check: Gellman, 548, cites a memorandum of conference of Jan. 26, 1960. See [[cal.1960-01-20.cuba]]. Names: Eisenhower, Herter, Rubottom, Bonsal, Persons, Goodpaster, Castro.'
     src:
       c: fbd1908f
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d436: 1, 2, 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d436: 1, 2, 7, 8, 4, 5'
         - 'w.bissell-reflections-of-a-cold 152–53: 2, 4'
         - 'via w.bissell-reflections-of-a-cold 153 n.1a: 2, 4'
         - 'w.watson-into-the-missile-age 763: ?'
         - 'w.gellman-president-and-the-apprentice 548: 6'
+        - 'via w.gellman-president-and-the-apprentice 548 n.19: 1, 2, 7, 6'
     tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:rubottom-roy-r-jr, name:bonsal-philip-w, name:persons-wilton-b, name:goodpaster-andrew-j, name:castro-fidel, a:polity:cu]
   - id: cal.1960-01-25.elections-1960
     when: Jan. 25
@@ -39202,25 +39278,25 @@ entries:
     cut_from:
       '4': '2'
       '5': '2'
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. [[w.gellman-campaign-of-the-century]], 65. Names: Kennedy, Jacqueline Kennedy.'
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. [[w.gellman-campaign-of-the-century]], 65. To check: [[w.sorensen-kennedy]] (cited by [[w.gellman-campaign-of-the-century]], 65 n.24l). Names: Kennedy, Jacqueline Kennedy.'
     src:
       c: 8be7d3cd
       rows:
         - 'w.cq-weekly-report Jan. 29, 1960, 140: 1'
         - 'w.gellman-campaign-of-the-century 65: 1, 4, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24a: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24b: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24c: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24d: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24e: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24f: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24g: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24h: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24i: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24j: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24k: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24m: 1, 5, 3'
-        - 'via w.gellman-campaign-of-the-century 65 n.24n: 1, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24a: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24b: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24c: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24d: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24e: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24f: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24g: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24h: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24i: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24j: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24k: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24m: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 65 n.24n: 1, 4, 5, 3'
     tags: [name:kennedy-john-f, name:kennedy-jacqueline, a:place:new-hampshire, a:place:manchester]
   - id: cal.1960-01-25.elections-1960-2
     when: Jan. 25
@@ -42874,6 +42950,10 @@ entries:
       rows:
         - 'w.cq-weekly-report Jan. 29, 1960, 141: 1, 2'
         - 'w.gellman-campaign-of-the-century 106: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2a: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2b: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2c: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2d: 1, 2, 3'
     tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, a:place:washington, name:nixon-richard-m]
     aliases: [cal.1960-01.elections-1960-rockefeller-3]
   - id: cal.1960-01-27.labor
@@ -52287,17 +52367,17 @@ entries:
     place: washington
     thread: elections-1960-nixon
     also: [health]
-    c: Nixon starts the year without a national campaign headquarters or a paid speechwriter. Rose Mary Woods has pneumonia until the end of February, then handles the campaign trips. H. R. Haldeman does advance planning.
+    c: Nixon starts the year without a national campaign headquarters or a paid speechwriter.{1} Rose Mary Woods has pneumonia until the end of February, then handles the campaign trips. H. R. Haldeman does advance planning.{2}
     n: '[[w.gellman-campaign-of-the-century]], 93–94. Names: Nixon, Woods, Haldeman.'
     src:
       c: bc6e54ba
       rows:
-        - 'w.gellman-campaign-of-the-century 93–94: all'
-        - 'via w.gellman-campaign-of-the-century 94 n.5a: B, C'
-        - 'via w.gellman-campaign-of-the-century 94 n.5b: B, C'
-        - 'via w.gellman-campaign-of-the-century 94 n.5c: B, C'
-        - 'via w.gellman-campaign-of-the-century 94 n.5d: B, C'
-        - 'via w.gellman-campaign-of-the-century 94 n.5e: B, C'
+        - 'w.gellman-campaign-of-the-century 93–94: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 94 n.5a: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 94 n.5b: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 94 n.5c: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 94 n.5d: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 94 n.5e: 1, 2'
     tags: [name:nixon-richard-m, name:woods-rose-mary, name:haldeman-h-r]
   - id: cal.1960-01.elections-1960-nixon-4
     when: Jan., the second week
@@ -52502,21 +52582,21 @@ entries:
     when: Jan.
     date: 1960-01
     thread: elections-1960-rockefeller
-    c: After Rockefeller's end-of-1959 announcement that he will not challenge Nixon shocks his followers, rumors by the New Year have him accepting a draft, boycotting the convention or about to challenge after all; he will not endorse Nixon. The seventy or eighty researchers hired for his primary campaign stay on the payroll, and California businessmen organize a draft.
-    n: '[[w.gellman-campaign-of-the-century]], 106. Names: Rockefeller, Nixon.'
+    c: After Rockefeller's end-of-1959 announcement that he will not challenge Nixon shocks his followers, rumors by the New Year have him accepting a draft, boycotting the convention or about to challenge after all;{1} he will not endorse Nixon.{2} The seventy or eighty researchers hired for his primary campaign stay on the payroll, and California businessmen organize a draft.{3}
+    n: '[[w.gellman-campaign-of-the-century]], 106. To check: [[w.smith-on-his-own-terms]] (cited by [[w.gellman-campaign-of-the-century]], 106 n.1f); [[w.nixon-six-crises]] (cited by [[w.gellman-campaign-of-the-century]], 106 n.1g). Names: Rockefeller, Nixon.'
     src:
       c: 5cb65eb0
       rows:
-        - 'w.gellman-campaign-of-the-century 106: all'
-        - 'via w.gellman-campaign-of-the-century 106 n.1a: A'
-        - 'via w.gellman-campaign-of-the-century 106 n.1b: A'
-        - 'via w.gellman-campaign-of-the-century 106 n.1c: A'
-        - 'via w.gellman-campaign-of-the-century 106 n.1d: A'
-        - 'via w.gellman-campaign-of-the-century 106 n.1e: A'
-        - 'via w.gellman-campaign-of-the-century 106 n.2a: C'
-        - 'via w.gellman-campaign-of-the-century 106 n.2b: C'
-        - 'via w.gellman-campaign-of-the-century 106 n.2c: C'
-        - 'via w.gellman-campaign-of-the-century 106 n.2d: C'
+        - 'w.gellman-campaign-of-the-century 106: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2a: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2b: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2c: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2d: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.1a: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1b: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1c: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1d: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1e: 1, 2'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, ok:fields-at, a:place:california]
   - id: cal.1960-01-31.elections-1960-nixon
     when: Jan. 31
@@ -52536,7 +52616,13 @@ entries:
     date: '1960-01-31'
     thread: elections-1960-rockefeller
     c: 'Frank Jamieson, Rockefeller''s chief political counselor, dies of cancer the day of Morton''s interview. With the advisers changed the advice changes: Rockefeller now relies on Emmet Hughes, hired as speechwriter and foreign-policy expert a few weeks before, who left the administration angry after Dulles, backed by Eisenhower, refused him a high diplomatic post.'
-    n: '[[w.gellman-campaign-of-the-century]], 106–07. Names: Jamieson, Rockefeller, Hughes, Morton, Eisenhower, Dulles. Check: the day.'
+    n: '[[w.gellman-campaign-of-the-century]], 106–07. To check: [[w.smith-on-his-own-terms]] (cited by [[w.gellman-campaign-of-the-century]], 107 n.4b). Names: Jamieson, Rockefeller, Hughes, Morton, Eisenhower, Dulles. Check: the day.'
+    src:
+      c: dfff5935
+      rows:
+        - 'w.gellman-campaign-of-the-century 106–07: all'
+        - 'via w.gellman-campaign-of-the-century 107 n.4a: all'
+        - 'via w.gellman-campaign-of-the-century 107 n.4c: all'
     tags: [name:frank-jamieson, name:rockefeller-nelson, name:hughes-emmet-john, name:morton-thruston-b, name:eisenhower-dwight-d, name:dulles-john-foster]
   - id: cal.1960-01.elections-1960-rockefeller-4
     when: Jan.
@@ -52602,14 +52688,16 @@ entries:
     date: '1960'
     thread: press
     also: [elections-1960-kennedy, john-kennedy-health]
-    c: 'The press shows Jacqueline Kennedy young, fashionable, shy and quiet, and the couple happy. Some in it know of John F. Kennedy''s affairs and do not expose them, as was the custom, reporting instead his youth, smile, political skill, family and organization; his family and loyalists hide his health and affairs: venereal disease and often excruciating back pain, many affairs, with Judith Campbell during the campaign. Jacqueline Kennedy knows he is a serial adulterer. Adoring articles picture the couple with a small child, and him as the party''s experienced unifier.'
+    c: 'The press shows Jacqueline Kennedy young, fashionable, shy and quiet, and the couple happy.{1} Some in it know of John F. Kennedy''s affairs and do not expose them, as was the custom, reporting instead his youth, smile, political skill, family and organization;{2} his family and loyalists hide his health and affairs: venereal disease and often excruciating back pain, many affairs, with Judith Campbell during the campaign.{3} Jacqueline Kennedy knows he is a serial adulterer.{4} Adoring articles picture the couple with a small child, and him as the party''s experienced unifier.{5}'
     n: '[[w.gellman-campaign-of-the-century]], 137, 139–41. To check: *Time*, July 25, 1960 (cited by [[w.gellman-campaign-of-the-century]], 141 n.42); *U.S. News & World Report*, July 25, 1960, 41–67 (cited by [[w.gellman-campaign-of-the-century]], 141 n.42); Exner, *My Story*, 174–78 (cited by [[w.gellman-campaign-of-the-century]], 140 n.39). Names: Jacqueline Kennedy, John F. Kennedy, Judith Campbell.'
     src:
       c: 0f8dd07b
       rows:
-        - 'w.gellman-campaign-of-the-century 137, 139–41: all'
-        - 'via w.gellman-campaign-of-the-century 137 n.24: A, D'
-        - 'via w.gellman-campaign-of-the-century 141 n.42: B'
+        - 'w.gellman-campaign-of-the-century 137, 139–41: 1, 2, 3, 4, 5'
+        - 'via w.gellman-campaign-of-the-century 137 n.24: 1, 4'
+        - 'via w.gellman-campaign-of-the-century 141 n.42: 2'
+        - 'via w.gellman-campaign-of-the-century 140 n.38: 3'
+        - 'via w.gellman-campaign-of-the-century 140 n.39: 3'
     tags: [name:kennedy-jacqueline, name:kennedy-john-f, name:campbell-judith]
   - id: cal.1960.press-and-broadcasting-2
     when: '1960'
@@ -52744,18 +52832,21 @@ entries:
     at: before 1960-06-21
     thread: elections-1960-kennedy
     also: [press, john-kennedy-health]
-    c: Rumors of Kennedy's Addison's disease and health still circulate quietly among journalists, and the public hears nothing of them or of any reports of sexual conduct on his part;{1} reporters do not treat private behavior as theirs to cover, Kennedy and his staff deny the rumors vehemently, and the questions never come up in the general campaign.{2} Many reporters and campaign hands know of his spinal operations, back brace and pain, which go unreported, and he successfully denies Addison's disease; his affairs are an open secret.{3}
-    n: '[[w.gellman-campaign-of-the-century]], xiii, 73; [[w.gellman-campaign-of-the-century]], 229–30; [[w.black-richard-m-nixon]], 400. See [[cal.1960.elections-1960-kennedy-32]]. Names: Kennedy.'
+    c: Rumors of Kennedy's Addison's disease and health still circulate quietly among journalists, and the public hears nothing of them or of any reports of sexual conduct on his part;{1} reporters do not treat private behavior as theirs to cover, Kennedy and his staff deny the rumors vehemently, and the questions never come up in the general campaign.{2} Many reporters and campaign hands know of his spinal operations, back brace and pain, which go unreported, and he successfully denies Addison's disease;{4} his affairs are an open secret.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
+    n: '[[w.gellman-campaign-of-the-century]], xiii, 73; [[w.gellman-campaign-of-the-century]], 229–30; [[w.black-richard-m-nixon]], 400. To check: [[w.washington-merry-go-round]] (cited by [[w.gellman-campaign-of-the-century]], 73 n.60c). See [[cal.1960.elections-1960-kennedy-32]]. Names: Kennedy.'
     src:
       c: 8da86283
       rows:
         - 'w.gellman-campaign-of-the-century xiii, 73: 1, 2'
         - 'via w.gellman-campaign-of-the-century 73 n.60a: 1'
         - 'via w.gellman-campaign-of-the-century 73 n.60b: 1'
-        - 'w.gellman-campaign-of-the-century 229–30: 3'
-        - 'w.gellman-campaign-of-the-century 229–30: 1, 2, 3'
-        - 'w.black-richard-m-nixon 400: 1, 2, 3'
-        - 'via w.gellman-campaign-of-the-century 230 n.54: 3'
+        - 'w.gellman-campaign-of-the-century 229–30: 4, 5'
+        - 'w.gellman-campaign-of-the-century 229–30: 1, 2, 4, 5'
+        - 'w.black-richard-m-nixon 400: 1, 2, 4, 5'
+        - 'via w.gellman-campaign-of-the-century 230 n.54: 4, 5'
     tags: [name:kennedy-john-f]
     aliases: [cal.1960.elections-1960-kennedy-22, cal.1960.elections-1960-kennedy-13]
   - id: cal.1960.elections-1960-kennedy-28
@@ -52842,8 +52933,13 @@ entries:
     date: '1960'
     at: before 1960-07
     thread: jobs-and-wages
-    c: Reuther argues for more minority recruitment; Meany resists, though Negroes hold 1.69 percent of the AFL-CIO's apprentice places, a rate of gain that would need 138 years to bring them a fair share of skilled-craft training. By mid-year Meany seems ready to relent.
+    c: Reuther argues for more minority recruitment; Meany resists, though Negroes hold 1.69 percent of the AFL-CIO's apprentice places, a rate of gain that would need 138 years to bring them a fair share of skilled-craft training. By mid-year Meany seems ready to relent.{1}
     n: '[[w.gellman-president-and-the-apprentice]], 417. Names: Reuther, Meany. Check: the days.'
+    src:
+      c: d1db3f66
+      rows:
+        - 'w.gellman-president-and-the-apprentice 417: 1'
+        - 'via w.gellman-president-and-the-apprentice 417 n.58: 1'
     tags: [name:reuther-walter, name:meany-george]
   - id: cal.1960.conservation-6
     when: '1960'
@@ -52872,6 +52968,11 @@ entries:
     thread: elections-1960-nixon
     c: 'Rayburn writes to Representative James Auchincloss: "I would dislike very much to see Nixon as President of the United States because I know him so well."'
     n: '[[w.gellman-campaign-of-the-century]], x. Names: Rayburn, Auchincloss, Nixon. Check: the day.'
+    src:
+      c: a9ed5ea5
+      rows:
+        - 'w.gellman-campaign-of-the-century x: all'
+        - 'via w.gellman-campaign-of-the-century x n.4a: all'
     tags: [name:rayburn-sam, name:auchincloss-james-c, name:nixon-richard-m, a:polity:us]
   - id: cal.1960-01.elections-1960-kennedy-3
     when: Jan., after the announcement
@@ -52983,13 +53084,13 @@ entries:
     when: Jan.
     date: 1960-01
     thread: elections-1960-nixon
-    c: Eisenhower favors a Nixon-Lodge ticket; he has worked closely with both and thinks a Republican victory central to his legacy.
+    c: Eisenhower favors a Nixon-Lodge ticket;{1} he has worked closely with both and thinks a Republican victory central to his legacy.{2}
     n: '[[w.gellman-campaign-of-the-century]], 144 ("since the beginning of 1960"). See [[cal.1960-07-27.elections-1960]]. Names: Eisenhower, Nixon, Lodge.'
     src:
       c: a7a05e4d
       rows:
         - 'w.gellman-campaign-of-the-century 144: ?'
-        - 'via w.gellman-campaign-of-the-century 144 n.7: B'
+        - 'via w.gellman-campaign-of-the-century 144 n.7: 1, 2'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:lodge-henry-cabot]
   - id: cal.1960.democratic-party-2
     when: '1960'
@@ -53170,8 +53271,13 @@ entries:
     at: after 1960-01-05
     thread: economy
     also: [elections-1960-nixon]
-    c: 'After the inflation committee and the steel settlement, Nixon comes to hold that the parties differ most "in fiscal and monetary matters": Republicans have failed to explain their policy and Democrats made them "look niggardly"; deficit spending inflates and weakens the dollar, and every citizen''s stake must be shown; he agrees with Eisenhower on "a rising sentiment against high taxes, inflation and extravagance," and calls the Democrats wrong to read 1958 as a mandate to spend.'
+    c: 'After the inflation committee and the steel settlement, Nixon comes to hold that the parties differ most "in fiscal and monetary matters": Republicans have failed to explain their policy and Democrats made them "look niggardly"; deficit spending inflates and weakens the dollar, and every citizen''s stake must be shown; he agrees with Eisenhower on "a rising sentiment against high taxes, inflation and extravagance," and calls the Democrats wrong to read 1958 as a mandate to spend.{1}'
     n: '[[w.gellman-president-and-the-apprentice]], 459. Names: Nixon, Eisenhower. Check: the day.'
+    src:
+      c: 4dd71dc5
+      rows:
+        - 'w.gellman-president-and-the-apprentice 459: 1'
+        - 'via w.gellman-president-and-the-apprentice 459 n.47: 1'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, ok:fields-at]
   - id: cal.1960.consumers
     when: '1960'
@@ -53279,8 +53385,8 @@ entries:
       c: 175cbc6c
       rows:
         - 'w.gellman-campaign-of-the-century 223, 230: 3, 4, 2'
-        - 'via w.gellman-campaign-of-the-century 230 n.55: 3'
         - 'via w.gellman-campaign-of-the-century 223 n.24: 2'
+        - 'via x.undated.parker-capitol-hill-in-black-and-white: 3'
     tags: [name:johnson-lyndon-b, name:smathers-george-a, name:kennedy-john-f, name:robert-parker, name:russell-richard-b]
   - id: cal.1960.press-and-broadcasting-7
     when: 1960, the campaign
@@ -53440,14 +53546,24 @@ entries:
     at: before 1960-11
     thread: elections-1960-kennedy
     also: [elections-1960]
-    c: 'In the campaign, by CQ''s biographies of the new appointees: after the convention Sorensen directs all speech writing and organizes Kennedy''s "brain trust"; O''Donnell handles scheduling, advance men and travel; Salinger is press secretary for the nomination and the election; Hatcher takes leave as California''s assistant labor commissioner to travel with the press staff; Governor Hodges, honorary chairman of the National Committee of Business and Professional Men and Women for Kennedy–Johnson, works with business and in the South; Clifford a key strategist in Symington''s failed drive for the nomination.{1} An observer that summer says, "when Jack''s injured, Ted bleeds."{2}'
-    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1902. [[w.cq-weekly-report]], Feb. 10, 1961, 236 (Hodges). [[w.gellman-campaign-of-the-century]], 24. See [[cal.1960.elections-1960-kennedy-31]]. Names: Sorensen, O''Donnell, Salinger, Hatcher, Hodges, Clifford, Symington, Kennedy, Johnson. Check: the days.'
+    c: 'In the campaign, by CQ''s biographies of the new appointees: after the convention Sorensen directs all speech writing and organizes Kennedy''s "brain trust"; O''Donnell handles scheduling, advance men and travel;{3} Salinger is press secretary for the nomination and the election;{4} Hatcher takes leave as California''s assistant labor commissioner to travel with the press staff; Governor Hodges, honorary chairman of the National Committee of Business and Professional Men and Women for Kennedy–Johnson, works with business and in the South; Clifford a key strategist in Symington''s failed drive for the nomination.{5} An observer that summer says, "when Jack''s injured, Ted bleeds."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.cq-weekly-report]], Nov. 18, 1960, 1902. [[w.cq-weekly-report]], Feb. 10, 1961, 236 (Hodges). [[w.gellman-campaign-of-the-century]], 24. To check: [[w.sorensen-counselor]] (cited by [[w.gellman-campaign-of-the-century]], 24 n.34b). See [[cal.1960.elections-1960-kennedy-31]]. Names: Sorensen, O''Donnell, Salinger, Hatcher, Hodges, Clifford, Symington, Kennedy, Johnson. Check: the days.'
     src:
       c: 57f3fa0c
       rows:
-        - 'w.cq-weekly-report Nov. 18, 1960, 1902: 1'
+        - 'w.cq-weekly-report Nov. 18, 1960, 1902: 3, 4, 5'
         - 'w.cq-weekly-report Feb. 10, 1961, 236: ?'
         - 'w.gellman-campaign-of-the-century 24: 2'
+        - 'via w.gellman-campaign-of-the-century 24 n.35a: 4'
+        - 'via w.gellman-campaign-of-the-century 24 n.34a: 2'
+        - 'via w.gellman-campaign-of-the-century 24 n.34c: 2'
+        - 'via w.gellman-campaign-of-the-century 24 n.34d: 2'
+        - 'via w.gellman-campaign-of-the-century 24 n.34e: 2'
+        - 'via w.gellman-campaign-of-the-century 24 n.34f: 2'
     tags: [name:sorensen-theodore-c, name:odonnell-kenneth-p, name:salinger-pierre, name:hatcher-andrew-t, name:hodges-luther-h, name:clifford-clark, name:symington-william-s, name:kennedy-john-f, name:johnson-lyndon-b, state:ca, state:nc, a:place:california]
     aliases: [cal.1960.elections-1960-kennedy-21]
   - id: cal.1960.elections-1960-kennedy-27
@@ -53596,6 +53712,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 63 n.12a: 3'
         - 'via w.gellman-campaign-of-the-century 63 n.11a: 5'
         - 'via w.gellman-campaign-of-the-century 63 n.10a: 2'
+        - 'via w.gellman-campaign-of-the-century 72 n.58a: 6'
     tags: [name:kennedy-john-f, name:james-macgregor-burns]
   - id: cal.1960.elections-1960-13
     when: '1960'
@@ -53658,6 +53775,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 265 n.73d: C'
         - 'via w.gellman-campaign-of-the-century 265 n.73e: C'
         - 'via w.gellman-campaign-of-the-century 265 n.73f: C'
+        - 'via x.undated.brenner-patterns-of-jewish-catholic-democratic-voting: B'
     gloss:
       title: Commentary
       text:
@@ -53700,6 +53818,7 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 276: all'
         - 'via w.gellman-campaign-of-the-century 276 n.32: B, C, D, E'
+        - 'via x.undated.wilson-negro-politics: A'
     tags: [name:james-q-wilson, a:place:chicago]
   - id: cal.1960.elections-1960-chicago-3
     when: '1960'
@@ -53750,7 +53869,7 @@ entries:
     date: '1960'
     thread: elections-1960-kennedy
     c: Kennedy, with a large staff and plenty of literature, is the first presidential candidate to travel the country in his own airplane; Robert Kennedy, managing the money, pays local politicians for their allegiance. Nixon has nothing like the funds.
-    n: '[[w.gellman-campaign-of-the-century]], 315–16. Names: Kennedy, Robert Kennedy, Nixon.'
+    n: '[[w.gellman-campaign-of-the-century]], 315–16. To check: [[w.thomas-robert-kennedy]], 94 (cited by [[w.gellman-campaign-of-the-century]], 316 n.28). Names: Kennedy, Robert Kennedy, Nixon.'
     src:
       c: 1cc0c2c9
       rows:
@@ -53951,8 +54070,13 @@ entries:
     place: washington
     thread: civil-rights-organizations
     also: [civil-rights-bill]
-    c: A large group of Negroes from across the country threatens to come to Washington to lobby for a strong civil rights bill, the President's request for one having brought no action.
+    c: A large group of Negroes from across the country threatens to come to Washington to lobby for a strong civil rights bill, the President's request for one having brought no action.{1}
     n: '[[w.gellman-president-and-the-apprentice]], 420. Check: the group and the day.'
+    src:
+      c: 697e3c22
+      rows:
+        - 'w.gellman-president-and-the-apprentice 420: 1'
+        - 'via w.gellman-president-and-the-apprentice 420 n.71: 1'
     tags: [a:place:washington]
   - id: cal.1960.congress-8
     when: 1960, to Oct. 15
@@ -54599,26 +54723,26 @@ entries:
     date: 1960-01
     at: before 1960-01-01
     thread: elections-1960-nomination
-    c: Stevenson draft clubs are open in five States and supporters seek a million signatures urging him to run, though Stevenson says he is no candidate but would accept a draft; Kennedy, deeply concerned that the others may deal to stop him, fears Stevenson most.
+    c: Stevenson draft clubs are open in five States and supporters seek a million signatures urging him to run, though Stevenson says he is no candidate but would accept a draft;{1} Kennedy, deeply concerned that the others may deal to stop him, fears Stevenson most.{2}
     n: '[[w.gellman-campaign-of-the-century]], 65. Names: Stevenson, Kennedy. The book: "by the start of 1960." Check: the day.'
     src:
       c: 5e68aacb
       rows:
-        - 'w.gellman-campaign-of-the-century 65: all'
-        - 'via w.gellman-campaign-of-the-century 65 n.20a: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20b: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20c: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20d: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20e: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20f: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20g: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20h: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20i: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20j: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20k: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20l: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20m: A'
-        - 'via w.gellman-campaign-of-the-century 65 n.20n: A'
+        - 'w.gellman-campaign-of-the-century 65: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20a: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20b: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20c: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20d: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20e: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20f: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20g: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20h: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20i: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20j: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20k: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20l: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20m: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 65 n.20n: 1, 2'
     tags: [name:stevenson-adlai-e, name:kennedy-john-f]
   - id: cal.1960.elections-1960-primaries-2
     when: 1960, before the Wisconsin filing
@@ -54768,8 +54892,13 @@ entries:
     at: before 1960-07
     thread: economy
     also: [congress]
-    c: 'Eisenhower, worried by the bill to build classrooms in depressed areas, proposes to hold its spending to $75 million a year: aid to schoolchildren is popular, like new Social Security benefits and federal pay raises, but added up they spend too much.'
+    c: 'Eisenhower, worried by the bill to build classrooms in depressed areas, proposes to hold its spending to $75 million a year: aid to schoolchildren is popular, like new Social Security benefits and federal pay raises, but added up they spend too much.{1}'
     n: '[[w.gellman-president-and-the-apprentice]], 460. Names: Eisenhower. Check: the day, and the bill meant.'
+    src:
+      c: 2b233679
+      rows:
+        - 'w.gellman-president-and-the-apprentice 460: 1'
+        - 'via w.gellman-president-and-the-apprentice 460 n.52: 1'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960.elections-1960-rockefeller-3
     when: 1960, spring to early summer
@@ -55296,8 +55425,17 @@ entries:
     date: '1960'
     at: before 1960-01
     thread: economy
-    c: Budget Director Stans urges the Cabinet to hold spending for fiscal 1961 to present levels and forecasts balance or a slight surplus for 1960; Saulnier, chairman of the Council of Economic Advisers, predicts 1960 "a good year, though not marked by boom conditions," and after it growth greater "than at any time since World War II." Eisenhower lectures the Cabinet on uniting behind him; early in the year he warns that if the Democrats' spending proposals threaten a deficit he will make inflation an issue in the campaign.
+    c: Budget Director Stans urges the Cabinet to hold spending for fiscal 1961 to present levels and forecasts balance or a slight surplus for 1960; Saulnier, chairman of the Council of Economic Advisers, predicts 1960 "a good year, though not marked by boom conditions," and after it growth greater "than at any time since World War II."{2} Eisenhower lectures the Cabinet on uniting behind him; early in the year he warns that if the Democrats' spending proposals threaten a deficit he will make inflation an issue in the campaign.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.gellman-president-and-the-apprentice]], 459. The recession''s months are told at [[cal.1960-03.economy]]. Names: Stans, Saulnier, Eisenhower. Check: the days.'
+    src:
+      c: ca2ab78b
+      rows:
+        - 'w.gellman-president-and-the-apprentice 459: 2, 3'
+        - 'via w.gellman-president-and-the-apprentice 459 n.49: 2'
+        - 'via w.gellman-president-and-the-apprentice 459 n.51: 3'
     tags: [ok:fields-at, name:stans-maurice-h, name:saulnier-raymond-j, name:eisenhower-dwight-d]
   - id: cal.1960.jobs-and-wages
     when: '1960'
@@ -55768,22 +55906,24 @@ entries:
     date: '1960'
     at: after 1960-07-14
     thread: elections-1960
-    c: Eisenhower, fearing big-spending Democrats and ready to help Nixon, finds Kennedy–Johnson a worse ticket than Stevenson–Kefauver; at a breakfast in October he calls Johnson "the most tricky and unreliable politician in Congress."{4} Kennedy's stress on the missile gap and other failures hardens him.{6} He tells millionaire friends to talk "optimistically, not pessimistically," to speed their corporations' spending, as he speeds the government's, and to give heavily to Nixon.{7} That fall he works hard for Nixon.{2} He calls Kennedy "an upstart who knows nothing about military matters."{3} Cliff Roberts, a golfing friend, recalls that behind the scenes Ike "was doing everything that he could to help Nixon."{8}
+    c: Eisenhower, fearing big-spending Democrats and ready to help Nixon, finds Kennedy–Johnson a worse ticket than Stevenson–Kefauver;{9} at a breakfast in October he calls Johnson "the most tricky and unreliable politician in Congress."{10} Kennedy's stress on the missile gap and other failures hardens him.{6} He tells millionaire friends to talk "optimistically, not pessimistically," to speed their corporations' spending, as he speeds the government's, and to give heavily to Nixon.{7} That fall he works hard for Nixon.{2} He calls Kennedy "an upstart who knows nothing about military matters."{3} Cliff Roberts, a golfing friend, recalls that behind the scenes Ike "was doing everything that he could to help Nixon."{8}
     cut_from:
       '4': '1'
       '5': '1'
       '6': '5'
       '7': '5'
-    n: '[[w.ambrose-nixon-1987]], 558; [[w.gellman-campaign-of-the-century]], xiii, 145, 241 (at 241, Eisenhower''s words); [[w.aitken-nixon]], ch. 14 at nn.26, 27 (Eisenhower on Kennedy and Johnson; "an upstart"). [[w.gellman-campaign-of-the-century]], 144. Check: Gellman, 145, dates the discourse on Kennedy and the horrified Democrats to a meeting of Oct. 11 with Kistiakowsky (Eisenhower: the Democratic candidates "either talk nonsense or lie"), and the remark on Johnson to a breakfast meeting in October. Check: Gellman, 241, puts the talk at a mid-October breakfast. To check: [[w.ambrose-eisenhower]], II, 597–99 (cited by [[w.ambrose-nixon-1987]], 558 n.2–3); [[w.kistiakowsky-scientist-at-the-white]], 402 (cited by [[w.gellman-campaign-of-the-century]], 145 n.9–10). The discourse on Kennedy of Oct. 11 is told at [[cal.1960-10-11.elections-1960-4]]. Eisenhower''s words by Slater''s account are at [[cal.1960.elections-1960-51]]. Names: Eisenhower, Nixon, Kennedy, Johnson, Roberts. Check: the days.'
+      '9': '4'
+      '10': '4'
+    n: '[[w.ambrose-nixon-1987]], 558; [[w.gellman-campaign-of-the-century]], xiii, 145, 241 (at 241, Eisenhower''s words); [[w.aitken-nixon]], ch. 14 at nn.26, 27 (Eisenhower on Kennedy and Johnson; "an upstart"). [[w.gellman-campaign-of-the-century]], 144. Check: Gellman, 145, dates the discourse on Kennedy and the horrified Democrats to a meeting of Oct. 11 with Kistiakowsky (Eisenhower: the Democratic candidates "either talk nonsense or lie"), and the remark on Johnson to a breakfast meeting in October. Check: Gellman, 241, puts the talk at a mid-October breakfast. To check: [[w.ambrose-eisenhower]], II, 597–99 (cited by [[w.ambrose-nixon-1987]], 558 n.2–3); [[w.kistiakowsky-scientist-at-the-white]], 402 (cited by [[w.gellman-campaign-of-the-century]], 145 n.9–10); Telephone call, Aug. 8, 1960 (cited by [[w.gellman-campaign-of-the-century]], 153 n.46). The discourse on Kennedy of Oct. 11 is told at [[cal.1960-10-11.elections-1960-4]]. Eisenhower''s words by Slater''s account are at [[cal.1960.elections-1960-51]]. Names: Eisenhower, Nixon, Kennedy, Johnson, Roberts. Check: the days.'
     src:
       c: e56b20bc
       rows:
-        - 'w.ambrose-nixon-1987 558: 4, 6, 7'
-        - 'w.gellman-campaign-of-the-century xiii, 145, 241: 4, 6, 7, 2'
+        - 'w.ambrose-nixon-1987 558: 9, 10, 6, 7'
+        - 'w.gellman-campaign-of-the-century xiii, 145, 241: 9, 10, 6, 7, 2'
         - 'w.aitken-nixon ch. 14 at nn.26, 27: 3'
-        - 'via w.gellman-campaign-of-the-century 145 n.10: 4'
+        - 'via w.gellman-campaign-of-the-century 145 n.10: 9, 10'
         - 'via w.ambrose-nixon-1987 558 n.5: 7'
-        - 'w.gellman-campaign-of-the-century 145: 4, 6, 7, 2, 3'
+        - 'w.gellman-campaign-of-the-century 145: 9, 10, 6, 7, 2, 3'
         - 'w.gellman-campaign-of-the-century 144: 8'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b, name:clifford-roberts]
     aliases: [cal.1960.elections-1960-15-2]
@@ -55857,7 +55997,8 @@ entries:
         - 'w.aitken-nixon ch. 14 at n.14: 3'
         - 'w.farrell-richard-nixon 279: 4'
         - 'w.wicker-one-of-us 235: ?'
-        - 'via w.gellman-campaign-of-the-century 188 n.84: 2'
+        - 'via w.gellman-campaign-of-the-century 188 n.84: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 188 n.85: 3'
     tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:wilford-wiley, ok:fields-time, ok:fields-at, ok:fields-place, name:joseph-p-kennedy-jr, a:place:fort-worth]
     aliases: [cal.1960.elections-1960-religion-10]
   - id: cal.1960.elections-1960-religion-4
@@ -56467,12 +56608,17 @@ entries:
     date: '1960'
     thread: foreign-aid
     also: [congress]
-    c: Through the administration's last year Eisenhower keeps putting forward mutual security bills and Congress cutting them; he asks the Cabinet and Republican leaders for "an intensive effort to make a factual showing of the good accomplished through the program." Nixon again calls on Congress to fund mutual security adequately to help the allies.
+    c: Through the administration's last year Eisenhower keeps putting forward mutual security bills and Congress cutting them; he asks the Cabinet and Republican leaders for "an intensive effort to make a factual showing of the good accomplished through the program."{2} Nixon again calls on Congress to fund mutual security adequately to help the allies.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.gellman-president-and-the-apprentice]], 486. Check: the days; the book cites meetings of July 1, 1958, and May 10, 1960. See [[cal.1960-05-10.program]]. Names: Eisenhower, Nixon.'
     src:
       c: e40dae41
       rows:
-        - 'w.gellman-president-and-the-apprentice 486: all'
+        - 'w.gellman-president-and-the-apprentice 486: 2, 3'
+        - 'via w.gellman-president-and-the-apprentice 486 n.10: 2'
+        - 'via w.gellman-president-and-the-apprentice 486 n.9: 3'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960.elections-1960-kennedy-31
     when: 1960, campaign
@@ -56551,13 +56697,13 @@ entries:
     thread: elections-1960-kennedy
     follows:
       - cal.1960-07.elections-1960-kennedy-7
-    c: 'Schlesinger sends Stevenson Van Dusen''s letter: the gossip is exaggerated; he has heard the like of Franklin Roosevelt, Truman and Stevenson; Kennedy''s philandering was all before 1955, with "no reliable account of any such incident in recent years"; Van Dusen''s stories are "out of date" and "largely unsubstantiated"; and even a womanizer''s habits "do not see how they bear essentially on Kennedy''s capacity to be President," Nixon being the alternative.'
+    c: 'Schlesinger sends Stevenson Van Dusen''s letter: the gossip is exaggerated;{1} he has heard the like of Franklin Roosevelt, Truman and Stevenson;{2} Kennedy''s philandering was all before 1955, with "no reliable account of any such incident in recent years"; Van Dusen''s stories are "out of date" and "largely unsubstantiated"; and even a womanizer''s habits "do not see how they bear essentially on Kennedy''s capacity to be President," Nixon being the alternative.{3}'
     n: '[[w.gellman-campaign-of-the-century]], 141. The order: after [[cal.1960-07.elections-1960-kennedy-7]], [[w.gellman-campaign-of-the-century]], 141. To check: Schlesinger, *Letters*, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Schlesinger, Stevenson, Van Dusen, Kennedy, Nixon, Roosevelt, Truman. Check: the day and month, after the convention.'
     src:
       c: dcdfee7e
       rows:
-        - 'w.gellman-campaign-of-the-century 141: all'
-        - 'via w.gellman-campaign-of-the-century 141 n.43: A, C, D, E'
+        - 'w.gellman-campaign-of-the-century 141: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 141 n.43: 1, 2, 3'
     tags: [name:schlesinger-arthur-m-jr, name:stevenson-adlai-e, name:henry-p-van-dusen, name:kennedy-john-f, name:nixon-richard-m, name:franklin-d-roosevelt, name:truman-harry-s]
   - id: cal.1960.elections-1960-nixon-48
     when: 1960, after the conventions
@@ -56576,7 +56722,13 @@ entries:
     also: [elections-1960-nixon, broadcasting]
     part_of: cal.1960.press-and-broadcasting-12
     c: Reporters later tell what they felt on Nixon's campaign. Mary McGrory finds him "so icky, so yucky—humorless, self-righteous and smarmy"; Harrison Salisbury of the New York *Times* sees "a terrible sleazy quality" in many appearances. Nancy Dickerson of CBS finds Nixon "uncomfortable with reporters," the Nixons at each trip's end boarding the press plane "as if they were traveling royalty on an imperial state visit." By a reporter's later account, "if you were a Democrat in the 1950s, you were expected to despise Nixon, whether you despised him or not."
-    n: '[[w.aitken-nixon]], ch. 14 at nn.42, 43; [[w.gellman-campaign-of-the-century]], 228, 248. Made public: the accounts quoted, after 1960. Check: whose are the words on Democrats. Names: McGrory, Salisbury, Dickerson, Nixon, Pat Nixon.'
+    n: '[[w.aitken-nixon]], ch. 14 at nn.42, 43; [[w.gellman-campaign-of-the-century]], 228, 248. Made public: the accounts quoted, after 1960. Check: whose are the words on Democrats. To check: [[w.dickerson-among-those-present]], 34–36 (cited by [[w.gellman-campaign-of-the-century]], 248 n.82). Names: McGrory, Salisbury, Dickerson, Nixon, Pat Nixon.'
+    src:
+      c: e8f51538
+      rows:
+        - 'w.aitken-nixon ch. 14 at nn.42, 43: all'
+        - 'w.gellman-campaign-of-the-century 228, 248: all'
+        - 'via x.undated.baker-good-times-289-313: E'
     tags: [name:mcgrory-mary, name:salisbury-harrison-e, name:nancy-dickerson, name:nixon-richard-m, name:nixon-pat, ok:fields-place, a:place:new-york-city]
   - id: cal.1960.press-2
     when: '1960'
@@ -56585,7 +56737,19 @@ entries:
     also: [elections-1960-kennedy, broadcasting]
     part_of: cal.1960.press-and-broadcasting-3
     c: Edward R. Murrow, Eric Sevareid and Robert Pierpoint of CBS back Kennedy. Sander Vanocur of NBC says Kennedy joked and laughed with the press while Nixon was frigid; Herbert Klein believes many around Nixon see Vanocur's coverage as "a prime example of biased reporting." Russell Baker finds Kennedy "blessed with a personality beguiling to reporters" and Nixon "cursed with a personality reporters loved to loathe." Sarah McClendon finds Kennedy "charming" and hope for the future; Helen Thomas, by Patrick Sloyan's account, raises Mrs. Kennedy and her children "to a new category reserved for Britain's royal family."
-    n: '[[w.gellman-campaign-of-the-century]], 227–28. Names: Murrow, Sevareid, Pierpoint, Vanocur, Klein, Baker, Kennedy, Nixon, McClendon, Thomas, Sloyan, Jacqueline Kennedy. Check: the days.'
+    n: '[[w.gellman-campaign-of-the-century]], 227–28. To check: [[w.klein-making-it-perfectly-clear]], 223 (cited by [[w.gellman-campaign-of-the-century]], 228 n.45). Names: Murrow, Sevareid, Pierpoint, Vanocur, Klein, Baker, Kennedy, Nixon, McClendon, Thomas, Sloyan, Jacqueline Kennedy. Check: the days.'
+    src:
+      c: ad56cf42
+      rows:
+        - 'w.gellman-campaign-of-the-century 227–28: all'
+        - 'via x.undated.kendrick-prime-time-447: A'
+        - 'via x.undated.sevareid-this-is-eric-sevareid-116-118: A'
+        - 'via x.undated.pierpont-at-the-white-house-228-229: A'
+        - 'via x.2003-01-06.interview-with-vanocur-jan-6-2003: B'
+        - 'via x.undated.baker-good-times-289-313: D'
+        - 'via x.undated.mcclendon-my-eight-presidents-3-23: E'
+        - 'via x.undated.mcclendon-mr-president-mr-president-68-74: E'
+        - 'via x.undated.sloyan-politics-of-deception-4: F'
     tags: [name:murrow-edward-r, name:sevareid-eric, name:robert-pierpoint, name:sander-vanocur, name:klein-herbert-g, name:russell-baker, name:kennedy-john-f, name:nixon-richard-m, name:sarah-mcclendon, name:helen-thomas, name:patrick-sloyan, name:kennedy-jacqueline, a:polity:uk]
   - id: cal.1960.press-3
     when: '1960'
@@ -56615,6 +56779,13 @@ entries:
     part_of: cal.1960.elections-1960-2
     c: Raymond Saulnier, chairman of the Council of Economic Advisers, later says Republicans see Kennedy as "a pleasant fellow, but without any very distinguished legislative history."
     n: '[[w.gellman-campaign-of-the-century]], 91. Names: Saulnier, Kennedy. Check: the day.'
+    src:
+      c: 437cd7f9
+      rows:
+        - 'w.gellman-campaign-of-the-century 91: all'
+        - 'via w.gellman-campaign-of-the-century 91 n.78a: all'
+        - 'via w.gellman-campaign-of-the-century 91 n.78b: all'
+        - 'via w.gellman-campaign-of-the-century 91 n.78c: all'
     tags: [name:saulnier-raymond-j, name:kennedy-john-f]
   - id: cal.1960.elections-1960-53
     when: '1960'
@@ -56623,6 +56794,12 @@ entries:
     part_of: cal.1960.elections-1960-2
     c: Jacqueline Kennedy later recalls that Kennedy has no high regard for Eisenhower; George Smathers, that Kennedy does not "think very highly of him" at "any time."
     n: '[[w.gellman-campaign-of-the-century]], 91. Names: Jacqueline Kennedy, Kennedy, Smathers, Eisenhower. Check: the days.'
+    src:
+      c: 29d4c09d
+      rows:
+        - 'w.gellman-campaign-of-the-century 91: all'
+        - 'via w.gellman-campaign-of-the-century 91 n.79a: all'
+        - 'via w.gellman-campaign-of-the-century 91 n.79b: all'
     gloss:
       title: Commentary
       text:
@@ -56634,6 +56811,16 @@ entries:
     thread: congress
     c: 'Eisenhower often shares a late-afternoon drink with Johnson and Speaker Rayburn and works with them, but is ambivalent: William Ewald has him call Johnson "such a phony" and say Rayburn "would doublecross you," while needing both to pass his program.'
     n: '[[w.gellman-campaign-of-the-century]], 91–92. Names: Eisenhower, Johnson, Rayburn, Ewald. Check: the years; Gellman gives Eisenhower''s presidency.'
+    src:
+      c: 03fe5089
+      rows:
+        - 'w.gellman-campaign-of-the-century 91–92: all'
+        - 'via w.gellman-campaign-of-the-century 92 n.81a: all'
+        - 'via w.gellman-campaign-of-the-century 92 n.81b: all'
+        - 'via w.gellman-campaign-of-the-century 92 n.81c: all'
+        - 'via w.gellman-campaign-of-the-century 92 n.81d: all'
+        - 'via w.gellman-campaign-of-the-century 92 n.81e: all'
+        - 'via w.gellman-campaign-of-the-century 92 n.81f: all'
     tags: [name:eisenhower-dwight-d, name:johnson-lyndon-b, name:rayburn-sam, name:william-b-ewald, ok:fields-time]
   - id: cal.1960.elections-1960-kennedy-34
     when: '1960'
@@ -56641,7 +56828,12 @@ entries:
     thread: elections-1960-kennedy
     also: [civil-rights-organizations]
     c: Chester Bowles, who goes with Kennedy to many meetings with civil-rights groups, recalls that on almost every occasion Kennedy "was uneasy and occasionally contentious." Harris Wofford says in an oral history that Kennedy did not "know much about Negroes and Negro issues"; Sargent Shriver later calls his brother-in-law "not a wild pro-black guy."
-    n: '[[w.gellman-campaign-of-the-century]], 218. Names: Bowles, Kennedy, Wofford, Shriver. Check: the days.'
+    n: '[[w.gellman-campaign-of-the-century]], 218. To check: [[w.bowles-promises-to-keep]], 444–46 (cited by [[w.gellman-campaign-of-the-century]], 218 n.5). Names: Bowles, Kennedy, Wofford, Shriver. Check: the days.'
+    src:
+      c: b301d224
+      rows:
+        - 'w.gellman-campaign-of-the-century 218: all'
+        - 'via x.undated.wofford-oh-81-and-shriver-oh-46: B, C'
     tags: [name:bowles-chester, name:kennedy-john-f, name:wofford-harris, name:shriver-r-sargent]
   - id: cal.1960.press-4
     when: '1960'
@@ -56650,6 +56842,11 @@ entries:
     part_of: cal.1960.press-and-broadcasting-12
     c: The journalists' codes of the time call for objectivity in reporting, independence from government and business influence, and a strict distinction between news and opinion.
     n: '[[w.gellman-campaign-of-the-century]], 228.'
+    src:
+      c: 2a42ada7
+      rows:
+        - 'w.gellman-campaign-of-the-century 228: all'
+        - 'via x.undated.ward-journalism-ethics-298: A'
   - id: cal.1960.press-and-broadcasting-16
     when: '1960'
     date: '1960'

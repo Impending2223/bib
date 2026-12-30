@@ -1384,8 +1384,13 @@ entries:
     date: '1960-10-02'
     thread: elections-1960-kennedy
     part_of: cal.1960-10-02.elections-1960-kennedy-5
-    c: Allen Dulles and Secretary of Defense Thomas Gates have briefed Kennedy on Soviet military capabilities.
+    c: Allen Dulles and Secretary of Defense Thomas Gates have briefed Kennedy on Soviet military capabilities.{1}
     n: '[[w.gellman-campaign-of-the-century]], 206. See [[cal.1960-07-23.elections-1960]]. Check: the day of Gates''s briefing. Names: Dulles, Gates, Kennedy.'
+    src:
+      c: 7a8685e3
+      rows:
+        - 'w.gellman-campaign-of-the-century 206: 1'
+        - 'via w.gellman-campaign-of-the-century 206 n.61: 1'
     tags: [name:kennedy-john-f, name:dulles-allen-w, name:gates-thomas-s-jr, a:polity:ussr]
   - id: cal.1960-10-03.court
     when: Oct. 3
@@ -4526,8 +4531,13 @@ entries:
     date: '1960-10-05'
     thread: elections-1960-nixon
     also: [elections-1960-debates]
-    c: Eisenhower gives $500 to the Nixon campaign, and later tells Nixon that the next debate needs more "zip."
+    c: Eisenhower gives $500 to the Nixon campaign, and later tells Nixon that the next debate needs more "zip."{1}
     n: '[[w.gellman-campaign-of-the-century]], 207. To check: Memo, Oct. 1, 1960, B 11, F Oct. 1960 (1), Diary, Eisenhower Library; *Washington Post* and *Dallas Morning News*, Oct. 5, 1960; Allen, *Eisenhower and the Mass Media*, 181 (cited by [[w.gellman-campaign-of-the-century]], 207 n.65). Names: Eisenhower, Nixon. Check: the day; the note names a memorandum of Oct. 1 and reports of Oct. 5.'
+    src:
+      c: ad1af0aa
+      rows:
+        - 'w.gellman-campaign-of-the-century 207: 1'
+        - 'via w.gellman-campaign-of-the-century 207 n.65: 1'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-10-06.elections-1960
     when: Oct. 6
@@ -4630,20 +4640,23 @@ entries:
     also: [elections-1960-kennedy, latin-america]
     follows:
       - cal.1960-10-06.elections-1960-kennedy
-    c: 'Cincinnati, the Democratic dinner. Kennedy''s speech on Cuba, "the most glaring failure of American foreign policy today": the Castro revolution''s promises broken, a Communist satellite 90 miles from the coast. He cites the testimony of Ambassadors Gardner and Smith that their warnings were ignored, and finds the administration''s errors fourfold, among them arms to Batista and the end of Spanish-language Voice of America broadcasts. "For the present, Cuba is gone";{2} he has "no basic disagreement with the President''s policies of recent months," would work through the OAS, and would defend Guantanamo "under all circumstances."{3} He would resist further Communist encroachment through a stronger OAS, encourage those Cubans resisting Castro, and keep seeking reparation for seized American property.{4}'
+    c: 'Cincinnati, the Democratic dinner. Kennedy''s speech on Cuba, "the most glaring failure of American foreign policy today": the Castro revolution''s promises broken, a Communist satellite 90 miles from the coast.{5} He cites the testimony of Ambassadors Gardner and Smith that their warnings were ignored, and finds the administration''s errors fourfold, among them arms to Batista and the end of Spanish-language Voice of America broadcasts. "For the present, Cuba is gone";{6} he has "no basic disagreement with the President''s policies of recent months," would work through the OAS, and would defend Guantanamo "under all circumstances."{3} He would resist further Communist encroachment through a stronger OAS, encourage those Cubans resisting Castro, and keep seeking reparation for seized American property.{4}'
     cut_from:
       '2': '1'
       '3': '1'
+      '5': '2'
+      '6': '2'
     n: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–16; [[w.buchanan-greatest-comeback]], 8 (Kennedy''s harder line on Cuba); [[w.cq-weekly-report]], Oct. 14, 1960, 1715 (Niven: "last night"). [[w.cq-weekly-report]], Jan. 13, 1961, 34. [[w.gellman-president-and-the-apprentice]], 552 ("glaring failure"; the policies that turned the neighbors). The order: after [[cal.1960-10-06.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 508–10). The hour: "I want to talk with you tonight" ([[w.communications-freedom-of-communications-part]], 510): the evening. Names: Kennedy, Castro, Batista, Gardner, Smith.'
     src:
       c: db6732ad
       rows:
-        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 2, 3'
-        - 'w.communications-freedom-of-communications-part 510–16: 2, 3'
+        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 5, 6, 3'
+        - 'w.communications-freedom-of-communications-part 510–16: 5, 6, 3'
         - 'w.buchanan-greatest-comeback 8: ?'
         - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 3, 4'
         - 'w.gellman-president-and-the-apprentice 552: ?'
+        - 'via w.gellman-president-and-the-apprentice 552 n.35: 5'
     tags: [name:kennedy-john-f, name:castro-fidel, name:batista-y-zaldivar-fulgencio, name:smith-earl-e-t, name:gardner-arthur, state:oh, city:cincinnati, a:place:cincinnati, a:polity:cu]
     time_band: evening
     time_range:
@@ -5767,22 +5780,29 @@ entries:
     thread: elections-1960-debates
     follows:
       - cal.1960-10-07.elections-1960
-    c: Washington, the second debate. Nixon's men have the studio kept cold; Robert Kennedy storms into the control room and demands the heat turned up.{1} Against his advisers, who want rest, Nixon speaks in Ohio the day before and is back in Washington at midnight; he lets an expert apply makeup. His aides have the air turned down to 64 degrees, and floodlights throw four lights into Kennedy's eyes and one into Nixon's; Kennedy complains and the adjustments are made.{2} By now, drinking milk shakes, Nixon has put on five pounds, to 165, still more than five below normal;{4} after the first debate Nixon uses makeup on television.{5}
+    c: Washington, the second debate.{6} Nixon's men have the studio kept cold; Robert Kennedy storms into the control room and demands the heat turned up.{7} Against his advisers, who want rest, Nixon speaks in Ohio the day before and is back in Washington at midnight; he lets an expert apply makeup.{8} His aides have the air turned down to 64 degrees, and floodlights throw four lights into Kennedy's eyes and one into Nixon's; Kennedy complains and the adjustments are made.{9} By now, drinking milk shakes, Nixon has put on five pounds, to 165, still more than five below normal;{4} after the first debate Nixon uses makeup on television.{5}
     cut_from:
       '4': '3'
       '5': '3'
-    n: '[[w.thomas-robert-kennedy]], 106; [[w.ambrose-nixon-1987]], 575, 577; [[w.black-richard-m-nixon]], 409 (the cold studio, Nixon''s makeup and weight). The order: after [[cal.1960-10-07.elections-1960]], [[w.thomas-robert-kennedy]], 106 ("During the next debate in Washington"). To check: *Washington Post* and *New York Times*, Oct. 6–8, 1960; conversation with Mazo, Oct. 28, 1960, White mss.; [[w.jamieson-packaging-the-presidency]], 150–53; [[w.nixon-six-crises]], 345 (cited by [[w.gellman-campaign-of-the-century]], 207 n.67); video of the second debate, Oct. 7, 1960; schedule, Oct. 6, 1960, PPS212(1960).593, Nixon Library; *New York Times* and *Washington Post*, Oct. 7, 8, 1960; *Newsweek*, Oct. 10, 1960, 25 (cited by [[w.gellman-campaign-of-the-century]], 207 n.68). See [[cal.1960-10-07.elections-1960]]. Names: Nixon, Robert Kennedy.'
+      '6': '1'
+      '7': '1'
+      '8': '2'
+      '9': '2'
+    n: '[[w.thomas-robert-kennedy]], 106; [[w.ambrose-nixon-1987]], 575, 577; [[w.black-richard-m-nixon]], 409 (the cold studio, Nixon''s makeup and weight); [[w.gellman-campaign-of-the-century]], 207. The order: after [[cal.1960-10-07.elections-1960]], [[w.thomas-robert-kennedy]], 106 ("During the next debate in Washington"). To check: *Washington Post* and *New York Times*, Oct. 6–8, 1960; conversation with Mazo, Oct. 28, 1960, White mss.; [[w.jamieson-packaging-the-presidency]], 150–53; [[w.nixon-six-crises]], 345 (cited by [[w.gellman-campaign-of-the-century]], 207 n.67); video of the second debate, Oct. 7, 1960; schedule, Oct. 6, 1960, PPS212(1960).593, Nixon Library; *New York Times* and *Washington Post*, Oct. 7, 8, 1960; *Newsweek*, Oct. 10, 1960, 25 (cited by [[w.gellman-campaign-of-the-century]], 207 n.68). See [[cal.1960-10-07.elections-1960]]. Names: Nixon, Robert Kennedy.'
     src:
       c: 618d87a6
       rows:
-        - 'w.thomas-robert-kennedy 106: 1'
-        - 'w.ambrose-nixon-1987 577: 2'
+        - 'w.thomas-robert-kennedy 106: 6, 7'
+        - 'w.ambrose-nixon-1987 577: 8, 9'
         - 'w.ambrose-nixon-1987 575: 4, 5'
         - 'w.black-richard-m-nixon 409: ?'
-        - 'via w.ambrose-nixon-1987 577 n.70: 2'
+        - 'via w.ambrose-nixon-1987 577 n.70: 8, 9'
         - 'via w.ambrose-nixon-1987 575 n.63: 4'
         - 'via w.black-richard-m-nixon 409 n.37: 4'
         - 'via w.black-richard-m-nixon 410 n.39: 5'
+        - 'via w.gellman-campaign-of-the-century 207 n.67: 6, 8, 4, 5'
+        - 'via w.gellman-campaign-of-the-century 207 n.68: 7, 9'
+        - 'w.gellman-campaign-of-the-century 207: 6, 7, 8, 9, 4, 5'
     gloss:
       title: Commentary
       text:
@@ -7537,13 +7557,13 @@ entries:
     thread: elections-1960-debates
     follows:
       - cal.1960-10-07.elections-1960
-    c: Nixon's side is jubilant. Eisenhower telephones immediately after the broadcast to congratulate Nixon; on Oct. 8 Senator J. Glenn Beall of Maryland wires that Nixon was "terrific"; James Byrnes, the Democratic former Governor of South Carolina, tells Robert Finch that the performance pleases Byrnes.
+    c: Nixon's side is jubilant. Eisenhower telephones immediately after the broadcast to congratulate Nixon;{1} on Oct. 8 Senator J. Glenn Beall of Maryland wires that Nixon was "terrific"; James Byrnes, the Democratic former Governor of South Carolina, tells Robert Finch that the performance pleases Byrnes.{2}
     n: '[[w.gellman-campaign-of-the-century]], 209–10. Check: Gellman, 210, calls Byrnes "South Carolina''s Democratic governor"; Byrnes had left the governorship in 1955. To check: Telephone call, Oct. 7, 1960, R 27, Diary, Eisenhower Library; *Washington Post*, Oct. 8, 9, 11, 12, and *New York Times*, Oct. 8, 9, 1960; Beall to Nixon, Oct. 8, B 68; Moley to Nixon, Oct. 10, B 524; Alcorn, Oct. 12, B 25, and Anthony, Oct. 12, B 45, to Nixon; Simpson to Nixon, Oct. 19, B 696, Series 320, Nixon Library; Friel, "Influence of Television," 261 (cited by [[w.gellman-campaign-of-the-century]], 210 n.80). Names: Eisenhower, Nixon, Beall, Byrnes, Finch.'
     src:
       c: '74397178'
       rows:
-        - 'w.gellman-campaign-of-the-century 209–10: all'
-        - 'via w.gellman-campaign-of-the-century 210 n.80: C, D'
+        - 'w.gellman-campaign-of-the-century 209–10: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 210 n.80: 1, 2'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:beall-james-g, name:byrnes-james-f, name:finch-robert-h, a:place:maryland, a:place:south-carolina]
   - id: cal.1960-10-07.elections-1960-debates-8
     when: Oct. 7
@@ -7588,14 +7608,14 @@ entries:
     place: washington
     thread: elections-1960-debates
     part_of: cal.1960-10-07.elections-1960
-    c: At the second debate Arthur Edson of the AP, the only reporter in the studio for both, finds the two primed to get in "the strongest jabs and were barely cordial to each other"; neither smiles. Four correspondents put thirteen questions, five domestic and eight foreign, the two answering in turn. Nixon, who agreed with Kennedy half a dozen times in the first debate, agrees once, on careful preparation of any summit with Khrushchev.
+    c: At the second debate Arthur Edson of the AP, the only reporter in the studio for both, finds the two primed to get in "the strongest jabs and were barely cordial to each other";{1} neither smiles.{2} Four correspondents put thirteen questions, five domestic and eight foreign, the two answering in turn. Nixon, who agreed with Kennedy half a dozen times in the first debate, agrees once, on careful preparation of any summit with Khrushchev.{3}
     n: '[[w.gellman-campaign-of-the-century]], 208. See [[cal.1960-10-07.elections-1960]]. Names: Edson.'
     src:
       c: 13fbb10a
       rows:
-        - 'w.gellman-campaign-of-the-century 208: all'
-        - 'via w.gellman-campaign-of-the-century 208 n.70: A'
-        - 'via w.gellman-campaign-of-the-century 208 n.71: C, D'
+        - 'w.gellman-campaign-of-the-century 208: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 208 n.70: 1'
+        - 'via w.gellman-campaign-of-the-century 208 n.71: 2, 3'
     tags: [name:arthur-edson]
   - id: cal.1960-10-07.elections-1960-debates-10
     when: Oct. 7
@@ -7662,13 +7682,13 @@ entries:
     thread: elections-1960-debates
     follows:
       - cal.1960-10-07.elections-1960
-    c: 'James Michener, author and Democratic chairman of Bucks County, Pa., watching the Quemoy exchange: "Oh, I wish he hadn''t said that!" Michener, who has visited Quemoy and Matsu, afterward writes two articles backing Nixon''s position and reports to the county''s Democrats: "We lost a lot of votes on this Quemoy-Matsu business."'
+    c: 'James Michener, author and Democratic chairman of Bucks County, Pa., watching the Quemoy exchange: "Oh, I wish he hadn''t said that!"{1} Michener, who has visited Quemoy and Matsu, afterward writes two articles backing Nixon''s position and reports to the county''s Democrats: "We lost a lot of votes on this Quemoy-Matsu business."{2}'
     n: '[[w.gellman-campaign-of-the-century]], 208–9. To check: Michener, *Report of the County Chairman*, 164–67 (cited by [[w.gellman-campaign-of-the-century]], 209 n.73). Names: Michener, Kennedy, Nixon. Check: the day of the articles and the report.'
     src:
       c: 54826f88
       rows:
-        - 'w.gellman-campaign-of-the-century 208–9: all'
-        - 'via w.gellman-campaign-of-the-century 209 n.73: B'
+        - 'w.gellman-campaign-of-the-century 208–9: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 209 n.73: 1, 2'
     tags: [name:james-michener, name:kennedy-john-f, name:nixon-richard-m, a:place:quemoy, a:place:matsu]
   - id: cal.1960-10-07.elections-1960-31
     when: By Oct. 7
@@ -7715,7 +7735,25 @@ entries:
     also: [taiwan]
     part_of: cal.1960-10-07.elections-1960
     c: After the second debate Nixon energizes his supporters, and polls suggest that he does better.
-    n: '[[w.gellman-campaign-of-the-century]], 210. Names: Nixon.'
+    n: '[[w.gellman-campaign-of-the-century]], 210. To check: [[w.gallup-poll]], III, 1686–87 (cited by [[w.gellman-campaign-of-the-century]], 210 n.81). Names: Nixon.'
+    src:
+      c: '76891788'
+      rows:
+        - 'w.gellman-campaign-of-the-century 210: all'
+        - 'via x.1960-10-07.eisenhower-telephone-call-oct-7: A'
+        - 'via x.1960-10-08.beall-to-nixon-oct-8: A'
+        - 'via x.1960-10-08.washington-post-oct-8: A'
+        - 'via x.1960-10-08.new-york-times: A'
+        - 'via x.1960-10-10.moley-to-nixon-oct-10: A'
+        - 'via x.1960-10-12.alcorn-to-nixon-oct-12: A'
+        - 'via x.1960-10-12.anthony-to-nixon-oct-12: A'
+        - 'via x.1960-10-19.simpson-to-nixon-oct-19: A'
+        - 'via x.1960-10-12.finch-to-roper-oct-12: A'
+        - 'via x.1960-10-09.washington-post-oct-9: A'
+        - 'via x.1960-10-12.washington-post-oct-12: A'
+        - 'via x.1960-10-12.dallas-morning-news-oct-12: A'
+        - 'via x.1960-10-13.houston-post-oct-13: A'
+        - 'via x.1960-10-10.usnwr-oct-10: A'
     tags: [name:nixon-richard-m]
   - id: cal.1960-10-08.laos
     when: Oct. 8
@@ -7741,8 +7779,9 @@ entries:
     date: '1960-10-08'
     thread: elections-1960-nixon
     c: 'Nixon west after the second debate: Rochester, Minn., and La Crosse, Wis., and "The Open Question" on Milwaukee television, Oct. 8;{1} Billings, Mont., Denver, and the Mormon Tabernacle, Salt Lake City, Oct. 10.{2} He does staff work at Billings, Oct. 9.{3} At Salt Lake City, Oct. 10, David O. McKay, president of the Mormon Church, tells Nixon he had told Kennedy, if successful, "we''ll all support you," and adds: "Today I say I hope you are." Benson, Secretary of Agriculture and one of the Church''s Quorum of Twelve, attends.{4} McKay, president of the Mormon Church, gives Nixon his personal endorsement Oct. 10, stressing that it was purely personal.{5}'
-    n: 'Partial Transcript of Remarks by the Vice President, Mary E. Sawyer Auditorium, La Crosse, WI, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-mary-e-sawyer-auditorium-la-crosse-wi); Partial Transcript of the Remarks of the Vice President, Airport, Rochester, MN, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-the-remarks-the-vice-president-airport-rochester-mn); Partial Transcript of Remarks by the Vice President, Northern Hotel, Street Crowd, Billings, MT, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-northern-hotel-street-crowd-billings-mt); Partial Transcript of Remarks of the Vice President, Welton Street, Outdoor Rally, Denver, CO, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-welton-street-outdoor-rally-denver-co); Speech of the Vice President, Mormon Tabernacle, Salt Lake City, UT, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-mormon-tabernacle-salt-lake-city-ut). [[w.nixon-six-crises]], 346; [[w.peirce-mountain-states-of-america]], 201–02 (Nixon at the Tabernacle; McKay to him: "I told your competitor that if he is successful in November, we would be behind him. I said today that I hope you are."); [[w.cq-weekly-report]], Oct. 14, 1960, 1712. [[w.cq-weekly-report]], Oct. 28, 1960, 1768. Check: CQ prints McKay''s words to Kennedy as "If you (Nixon) are successful"; Peirce, 201–02, has them as said of Kennedy''s success. To check: JFKRN, 489–557; memo by Washburn, Oct. 8, 1960, PPS320.106.86, Nixon Library; *New York Times* and *Washington Post*, Oct. 9–12, 1960; [[w.klein-making-it-perfectly-clear]], 94–97; Cull, *Cold War and the United States Information Agency*, 181–83 (cited by [[w.gellman-campaign-of-the-century]], 210 n.84). See [[cal.1960-10-07.elections-1960]]. Names: Nixon, Benson, McKay, Benson, Kennedy. Check: the places, from APP''s list; Nixon names Utah and New Mexico.'
+    n: 'Partial Transcript of Remarks by the Vice President, Mary E. Sawyer Auditorium, La Crosse, WI, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-mary-e-sawyer-auditorium-la-crosse-wi); Partial Transcript of the Remarks of the Vice President, Airport, Rochester, MN, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-the-remarks-the-vice-president-airport-rochester-mn); Partial Transcript of Remarks by the Vice President, Northern Hotel, Street Crowd, Billings, MT, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-northern-hotel-street-crowd-billings-mt); Partial Transcript of Remarks of the Vice President, Welton Street, Outdoor Rally, Denver, CO, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-welton-street-outdoor-rally-denver-co); Speech of the Vice President, Mormon Tabernacle, Salt Lake City, UT, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-mormon-tabernacle-salt-lake-city-ut). [[w.nixon-six-crises]], 346; [[w.peirce-mountain-states-of-america]], 201–02 (Nixon at the Tabernacle; McKay to him: "I told your competitor that if he is successful in November, we would be behind him. I said today that I hope you are."); [[w.cq-weekly-report]], Oct. 14, 1960, 1712. [[w.cq-weekly-report]], Oct. 28, 1960, 1768. Check: CQ prints McKay''s words to Kennedy as "If you (Nixon) are successful"; Peirce, 201–02, has them as said of Kennedy''s success. To check: JFKRN, 489–557; memo by Washburn, Oct. 8, 1960, PPS320.106.86, Nixon Library; *New York Times* and *Washington Post*, Oct. 9–12, 1960; [[w.klein-making-it-perfectly-clear]], 94–97; Cull, *Cold War and the United States Information Agency*, 181–83 (cited by [[w.gellman-campaign-of-the-century]], 210 n.84); [[w.freedom-of-communications-part-2]], 489–557 (cited by [[w.gellman-campaign-of-the-century]], 210 n.84). See [[cal.1960-10-07.elections-1960]]. Names: Nixon, Benson, McKay, Benson, Kennedy. Check: the places, from APP''s list; Nixon names Utah and New Mexico.'
     src:
+      c: 95453ec2
       rows:
         - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-mary-e-sawyer-auditorium-la-crosse-wi: 1, 2'
         - 'https://www.presidency.ucsb.edu/documents/partial-transcript-the-remarks-the-vice-president-airport-rochester-mn: 1, 2'
@@ -7753,6 +7792,16 @@ entries:
         - 'w.peirce-mountain-states-of-america 201–02: 2'
         - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1, 2, 3, 4'
         - 'w.cq-weekly-report Oct. 28, 1960, 1768: 5'
+        - 'via x.1960-10-08.washburn-memo-oct-8: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-09.new-york-times: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-10.new-york-times-oct-10: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-11.new-york-times-oct-11: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-12.new-york-times-oct-12: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-09.washington-post-oct-9: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-10.washington-post-oct-10: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-11.washington-post-oct-11: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-12.washington-post-oct-12: 1, 2, 3, 4, 5'
+        - 'via x.undated.cull-cold-war-usia: 1, 2, 3, 4, 5'
     tags: [name:nixon-richard-m, name:david-o-mckay, name:benson-ezra-taft, name:kennedy-john-f, a:place:rochester-mn, a:place:la-crosse, a:place:milwaukee, a:place:billings, a:place:salt-lake-city, a:place:denver]
   - id: cal.1960-10-08.elections-1960-nixon-2
     when: Oct. 8–10
@@ -8410,6 +8459,13 @@ entries:
     also: [elections-1960-king]
     c: 'Johnson, stumping Maryland: Nixon an ineffective leader whose Presidency would be a "stalemate government"; he ridicules Nixon''s experience and attacks him on civil rights: the Republican Congress of 1953–54 passed none, his own majority passed bills in 1957 and 1960; Nixon has a "Dixie speech" and a northern one.'
     n: '[[w.gellman-campaign-of-the-century]], 222–23. Names: Johnson, Nixon. Check: the day; Gellman has the weekend of Oct. 7. Check: the day within the weekend of Oct. 7.'
+    src:
+      c: 49fc4cf0
+      rows:
+        - 'w.gellman-campaign-of-the-century 222–23: all'
+        - 'via x.undated.jfkrn-pp-165-174-179-186: A, B, C'
+        - 'via x.1960-10-08.wp-and-dmn-oct-8-10-1960: A, B, C'
+        - 'via x.1960-10-10.nyt-oct-10-1960: A, B, C'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, a:place:maryland]
   - id: cal.1960-10-08.elections-1960-kennedy-4
     when: Oct. 8
@@ -8980,7 +9036,7 @@ entries:
     date: '1960-10-10'
     thread: elections-1960-kennedy
     c: Johnson's whistle-stop train, the "LBJ Victory Special," from Culpeper, Va., through the South to New Orleans.{1} Lady Bird Johnson with him.{2} CQ lists Virginia and North Carolina Oct. 10, the Carolinas Oct. 11, Florida Oct. 12.{3} He covers 3,811 miles, sixty towns, fifty-seven speeches, 1,247 Southern politicians in his private car; Senators Byrd and Thurmond among none of them.{4}
-    n: '[[w.caro-passage-of-power]], 145–49 (the train, Culpeper, New Orleans, Lady Bird Johnson); [[w.mann-walls-of-jericho]], 281–82 (eight States in five days, to New Orleans); [[w.gellman-campaign-of-the-century]], 223–24; [[w.cq-weekly-report]], Oct. 14, 1960, 1712. [[w.kallina-kennedy-v-nixon]], 131–32 (the train; Culpeper); [[w.aitken-nixon]], ch. 14 at n.24 (Johnson''s barnstorming through the South). Check the dates: Caro gives "mid-October" and five days (145, 148). [[w.mcpherson-political-education]], 180–81 (the train''s first stop at Culpeper; the Johnsons on the last car). Check: Gellman, 223, has the train leave Washington Oct. 10, reach New Orleans Oct. 15 and call at sixty towns, against Kallina''s forty-nine stops. Check: Gellman, 223, ends the tour in New Orleans on "Friday, October 15"; Oct. 15, 1960, was a Saturday. To check: [[w.dallek-lone-star-rising]]. Names: Johnson, Lady Bird Johnson, Byrd, Thurmond. Check: Kallina calls the train the "Cornpone Special": eight States, forty-nine stops, fifty-seven speeches (132).'
+    n: '[[w.caro-passage-of-power]], 145–49 (the train, Culpeper, New Orleans, Lady Bird Johnson); [[w.mann-walls-of-jericho]], 281–82 (eight States in five days, to New Orleans); [[w.gellman-campaign-of-the-century]], 223–24; [[w.cq-weekly-report]], Oct. 14, 1960, 1712. [[w.kallina-kennedy-v-nixon]], 131–32 (the train; Culpeper); [[w.aitken-nixon]], ch. 14 at n.24 (Johnson''s barnstorming through the South). Check the dates: Caro gives "mid-October" and five days (145, 148). [[w.mcpherson-political-education]], 180–81 (the train''s first stop at Culpeper; the Johnsons on the last car). Check: Gellman, 223, has the train leave Washington Oct. 10, reach New Orleans Oct. 15 and call at sixty towns, against Kallina''s forty-nine stops. Check: Gellman, 223, ends the tour in New Orleans on "Friday, October 15"; Oct. 15, 1960, was a Saturday. To check: [[w.dallek-lone-star-rising]]; [[w.baker-johnson-eclipse]], 80–82 (cited by [[w.gellman-campaign-of-the-century]], 224 n.25). Names: Johnson, Lady Bird Johnson, Byrd, Thurmond. Check: Kallina calls the train the "Cornpone Special": eight States, forty-nine stops, fifty-seven speeches (132).'
     src:
       c: 936c4f2c
       rows:
@@ -9000,6 +9056,9 @@ entries:
         - 'w.gellman-campaign-of-the-century 223–24: 1, 2, 4'
         - 'w.aitken-nixon ch. 14 at n.24: ?'
         - 'via w.gellman-campaign-of-the-century 224 n.26b: 2'
+        - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: 1, 4'
+        - 'via x.1960-10-15.nyt-oct-15-1960: 1, 4'
+        - 'via x.undated.baker-oh-3536-sho: 1, 4'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:byrd-harry-f, name:thurmond-strom, a:place:culpeper, a:place:new-orleans, a:place:north-carolina, a:place:florida]
   - id: cal.1960-10-10.cuba
     when: Oct. 10
@@ -9686,17 +9745,20 @@ entries:
     when: Oct. 10
     date: '1960-10-10'
     thread: elections-1960
-    c: 'Harry Truman, campaigning actively against Nixon, says southerners who vote Republican can "go to hell." Nixon had promised, after the first debate, a "give ''em hell" campaign from then on, the phrase lifted from Truman''s of 1948.{1} In San Antonio he attacks Baptists and other Protestant groups for anti-Catholicism: "If you vote for Nixon, you ought to go to hell."{2} In mid-October, at San Antonio, Truman: Nixon has "never told the truth in his life."{3}'
+    c: 'Harry Truman, campaigning actively against Nixon, says southerners who vote Republican can "go to hell."{4} Nixon had promised, after the first debate, a "give ''em hell" campaign from then on, the phrase lifted from Truman''s of 1948.{5} In San Antonio he attacks Baptists and other Protestant groups for anti-Catholicism: "If you vote for Nixon, you ought to go to hell."{2} In mid-October, at San Antonio, Truman: Nixon has "never told the truth in his life."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.ambrose-nixon-1987]], 582; [[w.gellman-campaign-of-the-century]], 190; [[w.gellman-campaign-of-the-century]], 224. Check: Gellman, 190, has the words at San Antonio in the second week of October, to anti-Catholic Protestants. Names: Truman, Nixon. Check: the day; Ambrose has earlier in the week of the third debate.'
     src:
       c: faf3ef86
       rows:
-        - 'w.ambrose-nixon-1987 582: 1'
-        - 'w.gellman-campaign-of-the-century 190: 1, 2'
+        - 'w.ambrose-nixon-1987 582: 4, 5'
+        - 'w.gellman-campaign-of-the-century 190: 4, 5, 2'
         - 'w.gellman-campaign-of-the-century 224: 3'
-        - 'via w.gellman-campaign-of-the-century 190 n.90: 2'
         - 'via w.gellman-campaign-of-the-century 224 n.28a: 3'
         - 'via w.gellman-campaign-of-the-century 224 n.28b: 3'
+        - 'via w.gellman-campaign-of-the-century 190 n.90: 4, 2'
     tags: [name:truman-harry-s, name:nixon-richard-m, state:tx, city:san-antonio, a:place:san-antonio]
   - id: cal.1960-10-10.africa-5
     when: Oct. 10
@@ -9816,13 +9878,16 @@ entries:
     follows:
       - cal.1960-10-10.elections-1960
     c: 'Culpeper, Va., from the rear platform, the train pulling out: "What has Nixon ever done for Culpeper? What have the Republicans ever done for you?" At nearly every stop Johnson attacks Nixon for a "smear campaign," no experience, duplicity on civil rights and the loss of Cuba, an "apostle of discord"; he is the great-grandson of a Confederate, Kennedy the "Catholic grandson of a poor Irish immigrant"; Mrs. Johnson tells of her parents'' Alabama plantation.'
-    n: '[[w.gellman-campaign-of-the-century]], 223; [[w.farrell-richard-nixon]], 273 (Culpeper). See [[cal.1960-10-10.elections-1960]]. Names: Johnson, Nixon, Kennedy, Lady Bird Johnson.'
+    n: '[[w.gellman-campaign-of-the-century]], 223; [[w.farrell-richard-nixon]], 273 (Culpeper). To check: [[w.baker-johnson-eclipse]], 80–82 (cited by [[w.gellman-campaign-of-the-century]], 224 n.25). See [[cal.1960-10-10.elections-1960]]. Names: Johnson, Nixon, Kennedy, Lady Bird Johnson.'
     src:
       c: 088d53fe
       rows:
         - 'w.gellman-campaign-of-the-century 223: all'
         - 'w.farrell-richard-nixon 273: ?'
         - 'via w.gellman-campaign-of-the-century 224 n.25k: A, B, C'
+        - 'via x.1960-10-10.montgomery-advertiser-al-oct-10-13-14: D'
+        - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: A, D'
+        - 'via x.1960-10-12.birmingham-news-al-oct-12-13-1960: D'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:kennedy-john-f, name:johnson-lady-bird, a:place:culpeper, a:polity:cu, a:place:alabama, a:polity:ie]
   - id: cal.1960-10.elections-1960-kennedy-11
     when: Oct. 10–15
@@ -9831,12 +9896,19 @@ entries:
     follows:
       - cal.1960-10-10.elections-1960
     c: 'Southern leaders on the train: Talmadge backs the ticket reluctantly, recalling that Johnson cut the worst from the 1957 civil-rights bill and "thwarted" the Senate''s "extreme liberals"; Russell, in Atlanta, advises Johnson to leave civil rights unmentioned, by Baker''s account; Stennis in Mississippi: Johnson led "in defeating vicious and radical legislation." Johnson ends convinced the Republican tide in the South has turned. Johnson welcomes the endorsements of many Southern segregationists.'
-    n: '[[w.gellman-campaign-of-the-century]], 223–24. See [[cal.1960-10-10.elections-1960]]. Names: Talmadge, Russell, Baker, Stennis, Johnson.'
+    n: '[[w.gellman-campaign-of-the-century]], 223–24. To check: [[w.baker-wheeling-and-dealing]], 73 (cited by [[w.gellman-campaign-of-the-century]], 224 n.25). See [[cal.1960-10-10.elections-1960]]. Names: Talmadge, Russell, Baker, Stennis, Johnson.'
     src:
       c: 3e7c55f7
       rows:
         - 'w.gellman-campaign-of-the-century 223–24: all'
         - 'via w.gellman-campaign-of-the-century 224 n.25k: D'
+        - 'via x.1960-10-12.ac-oct-12-13-1960: A'
+        - 'via x.1960-10-15.macon-telegraph-ga-oct-15-1960: A'
+        - 'via x.undated.baker-oh-3536-sho: B'
+        - 'via x.undated.baker-wheeling-and-dealing-73: B'
+        - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: C, E'
+        - 'via x.1960-10-15.nyt-oct-15-1960: C'
+        - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: C, D, E'
     tags: [name:talmadge-herman-e, name:russell-richard-b, name:baker-robert-g, name:stennis-john-c, name:johnson-lyndon-b, a:place:atlanta, a:place:mississippi]
   - id: cal.1960-10.elections-1960-kennedy-12
     when: Oct. 10–15
@@ -11053,7 +11125,8 @@ entries:
         - 'w.white-making-of-the-president 295: ?'
         - 'w.cq-weekly-report Nov. 4, 1960, 1832: 3, 4, date'
         - 'w.gellman-campaign-of-the-century 210: all'
-        - 'via w.gellman-campaign-of-the-century 210 n.82: 1, 4'
+        - 'via x.1960-10-12.washington-post-oct-12: 1'
+        - 'via x.1960-10-12.dallas-morning-news-oct-12: 1'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-10-12.elections-1960-3
     when: Oct. 12
@@ -11350,6 +11423,8 @@ entries:
         - 'w.communications-freedom-of-communications-part 580–83: ?'
         - 'w.kallina-kennedy-v-nixon 147: all'
         - 'w.wofford-of-kennedys-and-kings 63–64: ?'
+        - 'via x.1960-10-13.washington-post-oct-13: A'
+        - 'via x.1960-10-13.new-york-times-oct-13: A'
     tags: [name:kennedy-john-f, name:powell-adam-clayton-jr, name:nixon-richard-m, city:nyc, name:roosevelt-eleanor, name:wagner-robert-f-jr, name:harriman-w-averell, name:williams-g-mennen, a:place:new-york-city, a:place:harlem]
     time_zone: America/New_York
   - id: cal.1960-10-12.elections-1960-kennedy-6
@@ -12059,6 +12134,8 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 211: all'
         - 'via w.gellman-campaign-of-the-century 211 n.87: B, C'
+        - 'via x.1960-10-13.washington-post-oct-13: A, B, C'
+        - 'via x.1960-10-13.new-york-times-oct-13: A, B, C'
     tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:roosevelt-eleanor, a:place:new-york-city, a:place:harlem]
     time_range:
       - 1960-10-12T10:00Z
@@ -12072,6 +12149,11 @@ entries:
     also: [republican-party, elections-1960-king]
     c: 'Wirt Yerger of Mississippi to Lodge: "A negro as a member of the cabinet is absurd, and very damaging to the ticket in the South."'
     n: '[[w.gellman-campaign-of-the-century]], 237–38. Names: Yerger, Lodge.'
+    src:
+      c: '43905259'
+      rows:
+        - 'w.gellman-campaign-of-the-century 237–38: all'
+        - 'via x.1960-10-11.trueblood-to-mccaffrey-oct-11-b-764: A'
     tags: [name:wirt-yerger, name:lodge-henry-cabot, a:place:mississippi]
   - id: cal.1960-10-12.elections-1960-nixon-3
     when: Oct. 12
@@ -12103,7 +12185,7 @@ entries:
       - cal.1960-10-13.elections-1960-kennedy-2
       - cal.1960-10-13.elections-1960-nixon-2
     c: 'Third debate: Kennedy in New York, Nixon in Los Angeles, on one screen;{1} Bill Shadel of ABC moderating.{2} Quemoy and Matsu again;{3} Nixon resents Kennedy''s "trigger-happy."{4} Commentators generally judge it about even, perhaps a slight edge to Nixon for the tougher stand on Quemoy and Matsu; the pollsters report the race too close to call.{5} The whole hour goes to the reporters'' questions, without opening statements or summations; McGee, von Fremd, Cater and Drummond ask; Kennedy and Nixon sit in matched studios, the newsmen in a third.{6} Kennedy says the United States must meet its commitments in Berlin; that an attack on Formosa and the Pescadores, or action indicating one, means war under the treaty; and that all depletion allowances, oil''s included, should be gone over and loopholes closed.{7}'
-    n: '[Presidential Debate Broadcast from New York and Los Angeles](https://www.presidency.ucsb.edu/documents/presidential-debate-broadcast-from-new-york-and-los-angeles) (Oct. 13, 1960); [Statement by Senator John F. Kennedy on Quemoy-Matsu](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-quemoy-matsu); [Statement by the Vice President on Quemoy and Matsu, Springfield, IL](https://www.presidency.ucsb.edu/documents/statement-the-vice-president-the-united-states-quemoy-and-matsu-springfield-il) (Oct. 15, 1960). [[w.kallina-kennedy-v-nixon]], 126–27 (Quemoy and Matsu the chief subject); [[w.nixon-rn]], 220 (Nixon in Los Angeles, Kennedy in New York; Quemoy and Matsu); [[w.sorensen-kennedy]], 202, 204–05 (the third debate; Quemoy and Matsu); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.gifford-center-cannot-hold]], 190 (the third debate: Kennedy begins to hedge on Quemoy and Matsu, Nixon presses his position for their defense; not "trigger-happy"); [[w.chang-friends-and-enemies]], 217 (the debates, Kennedy on the islands'' value; no debate named); [[w.ambrose-nixon-1987]], 581–83; [[w.buchanan-greatest-comeback]], 8; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.nixon-six-crises]], 346–48 (the same); [[w.cq-weekly-report]], Sept. 30, 1960, ii; [[w.cq-weekly-report]], Oct. 7, 1960, ii; [[w.cq-weekly-report]], Oct. 14, 1960, 1712; [[w.cq-weekly-report]], Oct. 21, 1960, 1753, 1759. The hour: NBC radio, Oct. 6: the third meeting "next Thursday evening," carried "from 7:30 to 8:30 p.m., New York time" ([[w.freedom-of-communications-part]], 145–46). [[w.black-richard-m-nixon]], 407 (Nixon calling Kennedy trigger-happy). The order: after [[cal.1960-10-13.elections-1960-nixon-2]], [[w.gellman-campaign-of-the-century]], 211 ("By the morning of the debate"). To check: *New York Times*, Oct. 14, and *Dallas Morning News*, Oct. 13, 1960; *Washington Post*, Oct. 17, 1960; Friel, "Influence of Television," 262–63; [[w.presidential-election-and-transition]], 104 (cited by [[w.gellman-campaign-of-the-century]], 212 n.88). [[w.cq-weekly-report]], Jan. 13, 1961, 34, 40–41. See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Nixon, Shadel, McGee, von Fremd, Cater, Drummond.'
+    n: '[Presidential Debate Broadcast from New York and Los Angeles](https://www.presidency.ucsb.edu/documents/presidential-debate-broadcast-from-new-york-and-los-angeles) (Oct. 13, 1960); [Statement by Senator John F. Kennedy on Quemoy-Matsu](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-quemoy-matsu); [Statement by the Vice President on Quemoy and Matsu, Springfield, IL](https://www.presidency.ucsb.edu/documents/statement-the-vice-president-the-united-states-quemoy-and-matsu-springfield-il) (Oct. 15, 1960). [[w.kallina-kennedy-v-nixon]], 126–27 (Quemoy and Matsu the chief subject); [[w.nixon-rn]], 220 (Nixon in Los Angeles, Kennedy in New York; Quemoy and Matsu); [[w.sorensen-kennedy]], 202, 204–05 (the third debate; Quemoy and Matsu); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.gifford-center-cannot-hold]], 190 (the third debate: Kennedy begins to hedge on Quemoy and Matsu, Nixon presses his position for their defense; not "trigger-happy"); [[w.chang-friends-and-enemies]], 217 (the debates, Kennedy on the islands'' value; no debate named); [[w.ambrose-nixon-1987]], 581–83; [[w.buchanan-greatest-comeback]], 8; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.nixon-six-crises]], 346–48 (the same); [[w.cq-weekly-report]], Sept. 30, 1960, ii; [[w.cq-weekly-report]], Oct. 7, 1960, ii; [[w.cq-weekly-report]], Oct. 14, 1960, 1712; [[w.cq-weekly-report]], Oct. 21, 1960, 1753, 1759. The hour: NBC radio, Oct. 6: the third meeting "next Thursday evening," carried "from 7:30 to 8:30 p.m., New York time" ([[w.freedom-of-communications-part]], 145–46). [[w.black-richard-m-nixon]], 407 (Nixon calling Kennedy trigger-happy). The order: after [[cal.1960-10-13.elections-1960-nixon-2]], [[w.gellman-campaign-of-the-century]], 211 ("By the morning of the debate"). To check: *New York Times*, Oct. 14, and *Dallas Morning News*, Oct. 13, 1960; *Washington Post*, Oct. 17, 1960; Friel, "Influence of Television," 262–63; [[w.presidential-election-and-transition]], 104 (cited by [[w.gellman-campaign-of-the-century]], 212 n.88); [[w.great-debates]], 390–410 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89). [[w.cq-weekly-report]], Jan. 13, 1961, 34, 40–41. See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Nixon, Shadel, McGee, von Fremd, Cater, Drummond.'
     src:
       c: 61ce12de
       rows:
@@ -12129,6 +12211,10 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 34, 40–41: 7'
         - 'w.black-richard-m-nixon 407: ?'
         - 'via w.black-richard-m-nixon 407 n.34: D'
+        - 'via x.1960-10-14.new-york-times-oct-14: 1'
+        - 'via x.1960-10-17.washington-post-oct-17: 1'
+        - 'via x.1960-10-24.newsweek-oct-24: 3, 4, 6, 7'
+        - 'via x.undated.friel-influence-of-television: 3, 4, 6, 7'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:shadel-bill, name:mcgee-frank, name:charles-von-fremd, name:cater-s-douglass, name:drummond-roscoe, a:place:new-york-city, a:place:los-angeles, a:place:quemoy, a:place:matsu, a:polity:us, a:place:berlin, a:polity:roc]
     time_range:
       - 1960-10-13T23:30Z
@@ -12143,13 +12229,17 @@ entries:
     thread: elections-1960-debates
     part_of: cal.1960-10-13.elections-1960
     c: ABC's transcontinental program, which it calls "the most technically complicated broadcast in television history," takes five hundred people, two hundred of them technicians, and twelve cameras; Nixon, the moderator and four panelists are in Hollywood. Kennedy and Nixon, on identical sets and in like dress for the lighting, give no opening or closing statements and answer thirteen questions, robust and combative, clashing on almost every issue and each charging misrepresentation. Kennedy takes no makeup, Nixon a light one, recovered from the knee; the camera shows Kennedy reacting to Nixon once, briefly.
-    n: '[[w.gellman-campaign-of-the-century]], 211, 212. See [[cal.1960-10-13.elections-1960]]. Names: Kennedy, Nixon.'
+    n: '[[w.gellman-campaign-of-the-century]], 211, 212. To check: [[w.presidential-election-and-transition]], 104 (cited by [[w.gellman-campaign-of-the-century]], 212 n.88). See [[cal.1960-10-13.elections-1960]]. Names: Kennedy, Nixon.'
     src:
       c: 26c8d28a
       rows:
         - 'w.gellman-campaign-of-the-century 211, 212: all'
         - 'via w.gellman-campaign-of-the-century 212 n.89: C'
         - 'via w.gellman-campaign-of-the-century 212 n.88: D'
+        - 'via x.1960-10-14.new-york-times-oct-14: A, B, E'
+        - 'via x.1960-10-13.dallas-morning-news-oct-13: A, B, E'
+        - 'via x.1960-10-17.washington-post-oct-17: A, B, E'
+        - 'via x.undated.friel-influence-of-television: A, B, E'
   - id: cal.1960-10-13.laos
     when: Oct. 13
     date: '1960-10-13'
@@ -12172,6 +12262,7 @@ entries:
     c: 'Lodge, in Virginia and North Carolina, on his Harlem promise: the second man on the ticket can pledge nothing;{1} it is what he thinks should be done, not a Republican commitment.{2} Lodge says the remarks were his own feelings; the Harlem remark reportedly alarmed the Republicans'' southern campaign forces under I. Lee Potter.{3}'
     n: '[[w.gifford-center-cannot-hold]], 85, 161; [[w.sorensen-kennedy]], 215; [[w.gellman-campaign-of-the-century]], 237 (Lodge backing off); [[w.cq-weekly-report]], Oct. 21, 1960, 1747. [[w.nixon-six-crises]], 350 (Lodge''s "personal prediction"). See [[cal.1960-10-12.elections-1960]]. Names: Lodge, Potter. Check: Nixon puts Lodge''s clarification, a "personal prediction" and a "qualified Negro," in Albany the following week (*Six Crises*, 350).'
     src:
+      c: 1a908f80
       rows:
         - 'w.gifford-center-cannot-hold 85: 1, 2'
         - 'w.gifford-center-cannot-hold 161: 1, 2'
@@ -12184,6 +12275,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 237 n.28b: C'
         - 'via w.gellman-campaign-of-the-century 237 n.28c: C'
         - 'via w.gellman-campaign-of-the-century 237 n.28d: C'
+        - 'via x.1960-10-15.wp-oct-15-17-1960: 1, 2'
+        - 'via x.1960-10-14.nyt-oct-14-15-17-1960: 1, 2'
+        - 'via x.1960-10-31.time-oct-31-1960: 1, 2'
+        - 'via x.undated.lawrence-six-presidents-too-many-wars-230: 1, 2'
     tags: [name:lodge-henry-cabot, name:potter-i-lee, a:place:north-carolina, a:place:harlem, a:place:virginia]
   - id: cal.1960-10-13.laos-2
     when: Oct. 13
@@ -13176,7 +13271,7 @@ entries:
       '7': '2'
       '8': '4'
       '9': '4'
-    n: '[[w.ambrose-nixon-1987]], 582, 586 (the quip); [[w.cq-weekly-report]], Oct. 21, 1960, 1755. [[w.black-richard-m-nixon]], 411 (the third debate). The order: after [[cal.1960-10-13.elections-1960-debates-2]], [[w.ambrose-nixon-1987]], 582 ("Later in the debate"; then domestic policy). To check: Kraus, ed., *The Great Debates*, 396–403 (cited by [[w.ambrose-nixon-1987]], 582 n.85–86); [[w.great-debates]], 390–410; JFKRN, 204–22; *Newsweek*, Oct. 24, 1960, 39, 80–83; Friel, "Influence of Television," 263–64; [[w.nixon-six-crises]], 346–47; memo, Sept. 12, 1961, PPS257, Nixon Library; Lungren and Lungren, *Healing Richard Nixon*, 65–67 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89). Names: Kennedy, Nixon, Truman, Eisenhower, Drummond, DiSalle, Powell, von Fremd, Morton.'
+    n: '[[w.ambrose-nixon-1987]], 582, 586 (the quip); [[w.cq-weekly-report]], Oct. 21, 1960, 1755. [[w.black-richard-m-nixon]], 411 (the third debate). The order: after [[cal.1960-10-13.elections-1960-debates-2]], [[w.ambrose-nixon-1987]], 582 ("Later in the debate"; then domestic policy). To check: Kraus, ed., *The Great Debates*, 396–403 (cited by [[w.ambrose-nixon-1987]], 582 n.85–86); [[w.great-debates]], 390–410; JFKRN, 204–22; *Newsweek*, Oct. 24, 1960, 39, 80–83; Friel, "Influence of Television," 263–64; [[w.nixon-six-crises]], 346–47; memo, Sept. 12, 1961, PPS257, Nixon Library; Lungren and Lungren, *Healing Richard Nixon*, 65–67 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89); [[w.freedom-of-communications-part]], 204–22 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89). Names: Kennedy, Nixon, Truman, Eisenhower, Drummond, DiSalle, Powell, von Fremd, Morton.'
     src:
       c: 8fe1fab6
       rows:
@@ -13184,6 +13279,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, 1755: 3, 5'
         - 'w.black-richard-m-nixon 411: ?'
         - 'via w.ambrose-nixon-1987 586 n.4: 7, 3, 8'
+        - 'via x.1960-10-24.newsweek-oct-24: 3, 8'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:truman-harry-s, name:eisenhower-dwight-d, ok:fields-place, name:charles-von-fremd, name:morton-thruston-b, name:drummond-roscoe, name:disalle-michael-v, name:powell-adam-clayton-jr]
   - id: cal.1960-10-13.elections-1960-debates-19
     when: Oct. 13
@@ -13326,6 +13422,12 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 212–13: all'
         - 'via w.gellman-campaign-of-the-century 213 n.91: D, E, F'
+        - 'via x.1960-10-14.new-york-times-oct-14: A, B, C, D, E, F'
+        - 'via x.1960-10-15.new-york-times-oct-15: A, B, C, D, E, F'
+        - 'via x.1960-10-14.washington-post-oct-14: A, B, C, D, E, F'
+        - 'via x.1960-10-15.washington-post-oct-15: A, B, C, D, E, F'
+        - 'via x.1960-10-14.los-angeles-times-oct-14: A, B, C, D, E, F'
+        - 'via x.1960-10-15.los-angeles-times-oct-15: A, B, C, D, E, F'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:daly-john-charles, name:salinger-pierre, name:david-wise]
   - id: cal.1960-10-13.elections-1960-debates-5
     when: Oct. 13
@@ -13566,6 +13668,9 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 212: all'
         - 'via w.gellman-campaign-of-the-century 212 n.90: B'
+        - 'via x.1960-10-28.white-conversation-mazo-oct-28: A, B'
+        - 'via x.1960-10-14.new-york-times-oct-14: A, B'
+        - 'via x.undated.friel-influence-of-television: A, B'
     tags: [name:earl-mazo, name:nixon-richard-m, a:place:los-angeles]
   - id: cal.1960-10-13.farm
     when: Oct. 13
@@ -16219,6 +16324,7 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/excerpts-remarks-senator-john-f-kennedy-johnstown-pa: 1'
         - 'w.communications-freedom-of-communications-part 607–09: 1'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 2'
+        - 'via w.gellman-president-and-the-apprentice 552 n.35: 1'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:castro-fidel, name:khrushchev-nikita-s, state:pa, a:place:johnstown-pa, a:place:berlin, a:polity:cu]
   - id: cal.1960-10-15.china-leadership
     when: Oct. 15
@@ -17480,6 +17586,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 242 n.50c: 5'
         - 'via w.gellman-campaign-of-the-century 242 n.50d: 5'
         - 'via x.1997.lasby-eisenhowers-heart-attack: 8'
+        - 'via x.undated.ddep-xxi-pp-2109-2111-2128-2129: 6'
+        - 'via x.1960-10-17.medical-diary-oct-17-1960-b-10: 6'
+        - 'via x.1960-10-17.wp-oct-17-18-1960: 6'
+        - 'via x.1960-10-18.nyt-oct-18-1960: 6'
     tags: [name:eisenhower-dwight-d, name:snyder-howard-mcc, city:detroit, a:place:detroit, name:reuther-walter, name:miriani-louis-c]
   - id: cal.1960-10-17.republican-party
     when: Oct. 17
@@ -17565,6 +17675,10 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
         - 'w.cq-weekly-report Jan. 13, 1961, 41: 5, 6'
         - 'w.gellman-campaign-of-the-century 213: 5'
+        - 'via x.1960-10-18.washington-post-oct-18: 5, 6'
+        - 'via x.1960-10-18.new-york-times-oct-18: 5, 6'
+        - 'via x.1960-10-18.atlanta-constitution-oct-18: 5, 6'
+        - 'via x.undated.sorensen-let-the-word-go-forth: 5, 6'
     tags: [name:kennedy-john-f, name:sorensen-theodore-c, a:place:springfield-oh, a:place:washington]
     aliases: [cal.1960-10-17.elections-1960-3]
   - id: cal.1960-10-17.congo
@@ -18347,6 +18461,11 @@ entries:
     thread: elections-1960-debates
     c: Secretary of State Herter says Nixon should call on Americans to unite behind the President on the islands and ask Kennedy to "surrender" Kennedy's position for national unity.
     n: '[[w.gellman-campaign-of-the-century]], 213–14. Names: Herter, Nixon, Kennedy. Check: the day; Gellman says the day after Hagerty.'
+    src:
+      c: e85fd767
+      rows:
+        - 'w.gellman-campaign-of-the-century 213–14: all'
+        - 'via x.1960-10-21.washington-post-oct-16-21: A'
     tags: [name:herter-christian-a, name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-10-17.elections-1960-debates
     when: Oct. 17
@@ -18490,7 +18609,7 @@ entries:
     thread: cuba
     also: [elections-1960]
     c: 'Miami, the American Legion''s convention.{1} Nixon on Cuba: a "quarantine" of the Castro regime, economic, political and diplomatic, with the other American republics if possible;{2} the government "will very promptly take the strongest possible economic measures."{3} By his account, Dillon his ally at State.{4} Castro''s government is "an intolerable cancer."{5} Nixon also campaigns in Florida this day.{6}'
-    n: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 21, 1960, 1747. [[w.black-richard-m-nixon]], 412 (the Legion speech on Cuba). Check: CQ, Sept. 30, 1960, ii, has the convention Oct. 17–20, Nixon and Kennedy to speak Oct. 19–20. Names: Nixon, Castro, Dillon.'
+    n: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 21, 1960, 1747. [[w.black-richard-m-nixon]], 412 (the Legion speech on Cuba). Check: CQ, Sept. 30, 1960, ii, has the convention Oct. 17–20, Nixon and Kennedy to speak Oct. 19–20. To check: [[w.freedom-of-communications-part-2]], 557–696 (cited by [[w.gellman-campaign-of-the-century]], 213 n.93). Names: Nixon, Castro, Dillon.'
     src:
       c: b8db993a
       rows:
@@ -18501,6 +18620,8 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, 1747: 6'
         - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5'
         - 'w.black-richard-m-nixon 412: ?'
+        - 'via x.1960-10-19.new-york-times-oct-19: 1, 2, 6'
+        - 'via x.1960-10-19.washington-post-oct-19: 1, 2, 6'
     tags: [name:nixon-richard-m, name:castro-fidel, name:dillon-c-douglas, a:place:miami, a:polity:cu, a:place:florida]
   - id: cal.1960-10-18.elections-1960-4
     when: Oct. 18
@@ -20044,6 +20165,11 @@ entries:
       rows:
         - 'w.cq-weekly-report Oct. 21, 1960, 1747: 1'
         - 'w.gellman-campaign-of-the-century 237: 2'
+        - 'via x.1960-10-19.wp-oct-19-28-1960: 2'
+        - 'via x.1960-10-18.nyt-oct-18-1960: 2'
+        - 'via x.1960-10-19.bg-oct-19-1960-r-31-lodge: 2'
+        - 'via x.1960-10-27.dmn-oct-27-1960: 2'
+        - 'via x.1960-11-06.hp-nov-6-1960: 2'
     tags: [name:lodge-henry-cabot, ok:fields-place, a:place:new-york-city, name:nixon-richard-m]
     aliases: [cal.1960-10.elections-1960-nixon-9]
   - id: cal.1960-10-18.elections-1960-kennedy-10
@@ -20178,7 +20304,7 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-al-smith-memorial-dinner-waldorf-astoria-hotel-new-york-ny: 1, 2'
         - 'w.ambrose-nixon-1987 586: 5, 6'
         - 'w.gellman-campaign-of-the-century 190: 1, 2, 3, 5, 6'
-        - 'via w.gellman-campaign-of-the-century 191 n.95: 2, 6'
+        - 'via w.gellman-campaign-of-the-century 191 n.95: 1, 2, 6'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:spellman-francis, a:place:new-york-city, name:rockefeller-nelson]
     time_range:
       - 1960-10-19T21:00Z
@@ -20190,13 +20316,14 @@ entries:
     place: nyc
     thread: elections-1960
     part_of: cal.1960-10-19.elections-1960
-    c: Spellman, sponsor of the Alfred E. Smith dinner, specifically asks Nixon and books a hotel room for him. Kennedy, speaking first, finds 1928 and 1960 "very different" and the voter not the same. Nixon jokes less, is applauded more, and says religion "should not be an issue," and will not be if those of goodwill keep the real issues before the people.
+    c: Spellman, sponsor of the Alfred E. Smith dinner, specifically asks Nixon and books a hotel room for him.{1} Kennedy, speaking first, finds 1928 and 1960 "very different" and the voter not the same. Nixon jokes less, is applauded more, and says religion "should not be an issue," and will not be if those of goodwill keep the real issues before the people.{2}
     n: '[[w.gellman-campaign-of-the-century]], 190–91. See [[cal.1960-10-19.elections-1960]]. Names: Kennedy, Nixon, Spellman.'
     src:
       c: 2429ad7b
       rows:
-        - 'w.gellman-campaign-of-the-century 190–91: all'
-        - 'via w.gellman-campaign-of-the-century 191 n.97: B, C'
+        - 'w.gellman-campaign-of-the-century 190–91: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 191 n.97: 2'
+        - 'via w.gellman-campaign-of-the-century 191 n.95: 1'
   - id: cal.1960-10-19.elections-1960-2
     when: Oct. 19
     date: '1960-10-19'
@@ -21253,10 +21380,12 @@ entries:
     also: [elections-1960]
     follows:
       - cal.1960-10-20.elections-1960-kennedy-8
-    c: 'Kennedy''s statement on Cuba.{1} The embargo too little and too late.{2} "We must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro."{3} The embargo is "a dramatic but almost empty gesture" that will only increase Castro''s dependence on the Soviets;{5} instead stronger sanctions and an aid program for Latin America. Of the anti-Batista democratic exiles: "Thus far, these fighters for freedom have had virtually no support from the government."{6} Nothing done about Cuba since the start of the presidency, "two years of inaction" since Castro came to power; the OAS and the European allies should be mobilized against the spread of communism in the Caribbean.{7} James Reston and Walter Lippmann criticize the statement.{8}'
+    c: 'Kennedy''s statement on Cuba.{1} The embargo too little and too late.{2} "We must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro."{3} The embargo is "a dramatic but almost empty gesture" that will only increase Castro''s dependence on the Soviets;{5} instead stronger sanctions and an aid program for Latin America.{9} Of the anti-Batista democratic exiles: "Thus far, these fighters for freedom have had virtually no support from the government."{10} Nothing done about Cuba since the start of the presidency, "two years of inaction" since Castro came to power; the OAS and the European allies should be mobilized against the spread of communism in the Caribbean.{7} James Reston and Walter Lippmann criticize the statement.{8}'
     cut_from:
       '5': '4'
       '6': '4'
+      '9': '6'
+      '10': '6'
     n: '[Statement on Cuba by Senator John F. Kennedy](https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy) (Oct. 20, 1960). [[w.kallina-kennedy-v-nixon]], 128–29 (the statement and its words); [[w.nixon-rn]], 220 (the statement, in the papers the day before the fourth debate); [[w.nixon-six-crises]], 353–54 (the statement and its words, in the afternoon papers the day before the fourth debate); [[w.sorensen-kennedy]], 205; [[w.schlesinger-thousand-days-1965]], 72 (the statement and its words, in the afternoon papers); [[w.wofford-of-kennedys-and-kings]], 64 (the day after King''s arrest Kennedy "seemed to commit himself to support the armed overthrow of Castro"; not the words); [[w.communications-freedom-of-communications-part]], 679–81 (the text of the statement, Oct. 20; the sentence is the third of four steps, "Third, we must attempt to strengthen the non-Batista democratic anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"); [[w.schlesinger-journals]], 90 (Schlesinger read in the evening papers a "jingoistic Kennedy statement on Cuba, promising support to the fighters for freedom" after hearing Kennedy''s views that action be multilateral; "I later learned from Jack that Dick Goodwin had put this statement out without clearing with him"; the page does not give the statement''s words); [[w.goodwin-remembering-america]], 125–26 (the statement Goodwin drafted, its third point: "We must attempt to strengthen the non-Batista, democratic, anti-Castro forces in exile, and in Cuba itself, who offer eventual hope of overthrowing Castro"; released for the morning papers unread by Kennedy; Nixon''s answer the next day; Reston''s column "the following Sunday"; not the embargo); [[w.pfeiffer-official-history-of-the]], III, 270, and 270 n.25 (the sentence; Pfeiffer places it in the fourth debate); [[w.witcover-resurrection-of-richard-nixon]], 45 (the words, placed at the American Legion convention in Miami Beach); [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 28, 1960, 1779. [[w.cq-weekly-report]], Jan. 13, 1961, 34. [[w.gellman-president-and-the-apprentice]], 552; [[w.black-richard-m-nixon]], 412 (Kennedy''s answer that the embargo is too late and weak; aid to the exiles); [[w.wicker-one-of-us]], 232–33. The order: after [[cal.1960-10-20.elections-1960-kennedy-8]], the printed order alone ([[w.communications-freedom-of-communications-part]], 674–79, 679–81, its order on the pages). Check: [[w.gellman-campaign-of-the-century]], 215, quotes the statement as calling for "direct aid to the rebel forces in and out of Cuba"; compare the statement''s own words. To check: [[w.rasenberger-brilliant-disaster]]. Names: Kennedy, Castro, Reston, Lippmann.'
     src:
       c: 24cd9bbb
@@ -21275,14 +21404,18 @@ entries:
         - 'w.goodwin-remembering-america 125–26: 1, 3'
         - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
         - 'w.witcover-resurrection-of-richard-nixon 45: 3'
-        - 'w.ambrose-nixon-1987 591: 5, 6'
+        - 'w.ambrose-nixon-1987 591: 5, 9, 10'
         - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
-        - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5, 6'
-        - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 6, 7'
+        - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5, 9, 10'
+        - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 9, 10, 7'
         - 'w.black-richard-m-nixon 412: ?'
-        - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 6, 7, 8'
-        - 'via w.gellman-president-and-the-apprentice 552 n.35: 7'
+        - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 9, 10, 7, 8'
+        - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 9, 10'
+        - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 9, 10'
+        - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 9, 10'
+        - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 9, 10'
+        - 'via w.gellman-president-and-the-apprentice 552 n.35: 1, 10, 7'
     gloss:
       title: Commentary
       text:
@@ -22421,6 +22554,14 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
         - 'w.black-richard-m-nixon 413: ?'
         - 'via w.ambrose-nixon-1987 589 n.15: 10'
+        - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
+        - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
+        - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
+        - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
+        - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
     gloss:
       title: Commentary
       text:
@@ -25561,7 +25702,7 @@ entries:
     also: [cuba]
     part_of: cal.1960-10-21.elections-1960
     c: Kennedy and many others feel that Kennedy has triumphed in the debates.
-    n: '[[w.gellman-campaign-of-the-century]], 215. Names: Kennedy.'
+    n: '[[w.gellman-campaign-of-the-century]], 215. To check: [[w.great-debates]], 286–88 (cited by [[w.gellman-campaign-of-the-century]], 216 n.99). Names: Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1960-10-22.elections-1960
     when: Oct. 22
@@ -27437,6 +27578,16 @@ entries:
     thread: latin-america-mexico
     c: Eisenhower and López Mateos meet at Ciudad Acuña, with Herter, Hill, Mann and Hagerty on the U.S. side. Eisenhower is satisfied with the steps toward the agreement to permit rapid construction of Amistad Dam, and suggests that inauguration ceremonies for the finished Anzalduas Dam be held in the reasonably near future. The two exchange gifts.
     n: '[FRUS 1958–60, V, doc. 343](https://history.state.gov/historicaldocuments/frus1958-60v05/d343) (Herter to Eisenhower, Oct. 19: the meeting''s aim and the matters that might be raised; Herter and Mann to attend); [FRUS 1958–60, V, doc. 344](https://history.state.gov/historicaldocuments/frus1958-60v05/d344) (Memorandum of conversation drafted by Osborne; Department of State, Central Files, 711.11–EI/10–2460; Confidential). [[w.gellman-campaign-of-the-century]], 242 (the meeting and the Amistad Dam communiqué). Names: Eisenhower, López Mateos, Herter, Hill, Mann, Hagerty.'
+    src:
+      c: 5e82031e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d343: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d344: all'
+        - 'w.gellman-campaign-of-the-century 242: ?'
+        - 'via x.undated.ddep-xxi-pp-2109-2111-2128-2129: A, B'
+        - 'via x.1960-10-24.medical-diary-oct-24-1960-b-10: A, B'
+        - 'via x.1960-10-25.nyt-and-wp-oct-25-1960: A, B'
+        - 'via x.undated.roberts-oh-266-pp-848-850-ddel: A, B'
     tags: [name:eisenhower-dwight-d, name:lopez-mateos-adolfo, name:herter-christian-a, name:hill-robert-c, name:mann-thomas-c, name:hagerty-james-c, a:place:ciudad-acuna]
   - id: cal.1960-10-24.latin-america-2
     when: Oct. 24
@@ -27799,6 +27950,11 @@ entries:
     thread: elections-1960-kennedy
     c: 'Eleanor Roosevelt, a strong opponent of a Nixon victory, to Kennedy: she cannot "feel safe till the last week is over because with Mr. Nixon I always have the feeling that he will pull some trick at the last minute."'
     n: '[[w.gellman-campaign-of-the-century]], 224–25. Names: Eleanor Roosevelt, Kennedy, Nixon.'
+    src:
+      c: '44006884'
+      rows:
+        - 'w.gellman-campaign-of-the-century 224–25: all'
+        - 'via x.undated.lash-eleanor-289-299: A'
     tags: [name:roosevelt-eleanor, name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-10-24.elections-1960-kennedy-8
     when: Oct. 24–26
@@ -27848,6 +28004,9 @@ entries:
       rows:
         - 'w.cq-weekly-report Nov. 4, 1960, 1834: 1'
         - 'w.gellman-campaign-of-the-century 239: 2'
+        - 'via x.1967-11-22.u-s-senate-congressional-record-nov-22: 2'
+        - 'via x.undated.phelan-nixon-family-and-the-hughes-loan: 2'
+        - 'via x.undated.north-broome-nixon-hughes-loan-101-103: 2'
     gloss:
       title: Commentary
       text:
@@ -27866,6 +28025,9 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 242–43: all'
         - 'via w.gellman-campaign-of-the-century 243 n.55d: C, D'
+        - 'via x.1960-10-25.dmn-oct-25-26-1960: A, B, E'
+        - 'via x.1960-10-24.hp-oct-24-26-1960: A, B, E'
+        - 'via x.1960-10-25.wp-oct-25-26-1960: A, B, E'
     tags: [name:allan-shivers, name:eisenhower-dwight-d, name:kennedy-john-f, a:place:houston, a:place:texas]
   - id: cal.1960-10-24.economy
     when: Oct. 24
@@ -27924,6 +28086,7 @@ entries:
       '12': '3'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 216 (the DeKalb County judge; four months of hard labor for violating probation on a minor traffic transgression of six months before); [[w.white-making-of-the-president]], 321–22 (all the other sit-ins released "On the following Monday"; King held and "sentenced on a technicality to four months'' hard labor"); [[w.mann-walls-of-jericho]], 283 (four months in prison; "A segregationist judge in Atlanta"); [[w.thomas-robert-kennedy]], 101 ("a local judge"; four months'' hard labor); [[w.gifford-center-cannot-hold]], 86 (a four-month sentence for violating a suspended sentence for driving in Georgia with an Alabama license; not the judge or the day); [[w.goodwin-remembering-america]], 121 (four months at hard labor); [[w.sorensen-counselor]], 271 ("a Georgia judge," four months "for a traffic technicality"; not the day); [[w.wofford-of-kennedys-and-kings]], 16 (the De Kalb County judge; the judge refused to let him out on bail; Coretta King cried at the sentencing); [[w.ambrose-nixon-1987]], 596 (the sentence); [[w.gellman-campaign-of-the-century]], 218–19 (the revocation and the four months, not "hard labor" or the May date; the courtroom, the sentence and the call to Wofford); [[w.hsca-final-report]], 269 (four months at hard labor for violating probation on a minor traffic offense, which it calls a pretext; the trespass charges dropped at his trial; sent to Reidsville State Prison Farm); [[w.cq-weekly-report]], Oct. 28, 1960, 1778. [[w.kallina-kennedy-v-nixon]], 153; [[w.farrell-richard-nixon]], 287 (the sentence); [[w.black-richard-m-nixon]], 414 (the sentence); [[w.wicker-one-of-us]], 239 (the four months, on the driving charge). [[w.nixon-six-crises]], 362 (a "quick" four-month sentence on Oct. 26 for driving without a valid license; not the judge). [[w.sorensen-kennedy]], 188, 215–16 (King "imprisoned in Georgia on a traffic technicality"; not the judge, the day or the term). Check: Wofford has the judge announce six months, "later reduced to four" (16). Check: the day. Kallina, 153, has Mitchell sentence King on Monday, Oct. 24; Nixon gives Oct. 26 (*Six Crises*, 362); Goodwin has King "Taken immediately to court" after his arrest of Oct. 19 (121). Split under R17: the line held the move to Reidsville, the two Kennedys'' calls, the release and King''s father''s word, each now an entry of its own pointing here. The order: after [[cal.1960-09-23.king]], [[w.cq-weekly-report]], Oct. 28, 1960, 1778 (the September sentence, suspended, that the probation order revoked). To check: [[w.branch-parting-the-waters]] (cited by [[w.farrell-richard-nixon]], 287). See [[cal.1960-10-19.king]]. Names: Martin Luther King, Oscar Mitchell, Coretta Scott King, Wofford.'
     src:
+      c: 1825dc25
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 216: 1'
         - 'w.white-making-of-the-president 321–22: 1'
@@ -27959,7 +28122,8 @@ entries:
         - 'via w.wicker-one-of-us 240 n.19: 7'
         - 'via x.1997-09.kuhn-footnote-to-history: 1, 11'
         - 'via x.2000.papers-of-mlk: 1'
-      c: 1825dc25
+        - 'via x.1960-10-24.ac-oct-24-26-27-1960: 1, 6, 10'
+        - 'via x.1960-10-26.nyt-oct-26-27-1960: 1, 6, 10'
     gloss:
       title: Commentary
       text:
@@ -29722,6 +29886,8 @@ entries:
         - 'w.gellman-campaign-of-the-century 221: all'
         - 'via w.gellman-campaign-of-the-century 221 n.16a: A'
         - 'via w.gellman-campaign-of-the-century 221 n.16b: A'
+        - 'via x.1960-10-27.ac-oct-27-1960: B'
+        - 'via x.1960-11-01.ny-post-nov-1-1960-pps320-107: B'
     tags: [name:king-coretta-scott, name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-10-26.elections-1960-nixon
     when: Oct. 26
@@ -30305,6 +30471,11 @@ entries:
     also: [press]
     c: 'The *New York Times*, on its editorial page: "The New York Times, speaking as an independent newspaper, today announces its support of John F. Kennedy for President."'
     n: 'A. J. Liebling, *New Yorker*, Nov. 5, 1960, 185–86, 186 (quoting the editorial). [[w.gellman-campaign-of-the-century]], 226. To check: [*New York Times*, Oct. 27, 1960](https://timesmachine.nytimes.com/timesmachine/1960/10/27/issue.html), the editorial page. Names: Kennedy.'
+    src:
+      c: 8674ee39
+      rows:
+        - 'w.gellman-campaign-of-the-century 226: all'
+        - 'via x.1960-10-27.wp-dmn-and-hp-oct-27-31: A'
     tags: [name:kennedy-john-f, a:place:new-york-city]
   - id: cal.1960-10-27.robert-kennedy-2
     when: Oct. 27
@@ -30910,6 +31081,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 243 n.57b: A'
         - 'via w.gellman-campaign-of-the-century 243 n.57c: A'
         - 'via w.gellman-campaign-of-the-century 243 n.57d: A'
+        - 'via x.undated.ddep-xxi-pp-2109-2111-2128-2129: B'
+        - 'via x.1960-10-27.medical-diary-oct-27-1960-b-10: B'
+        - 'via x.1960-10-27.wp-oct-27-28-1960: B'
+        - 'via x.1960-11-07.time-nov-7-1960: B'
     tags: [name:byrd-harry-f, name:eisenhower-dwight-d, a:place:virginia]
   - id: cal.1960-10-27.elections-1960-2
     when: Oct. 27
@@ -30934,6 +31109,13 @@ entries:
     also: [soviet-union]
     c: Nixon promises to visit the satellite countries of Eastern Europe if elected.
     n: '[[w.cq-weekly-report]], Nov. 4, 1960, 1845. [[w.gellman-campaign-of-the-century]], 246. Names: Nixon.'
+    src:
+      c: 9816153a
+      rows:
+        - 'w.cq-weekly-report Nov. 4, 1960, 1845: all'
+        - 'w.gellman-campaign-of-the-century 246: all'
+        - 'via x.undated.rni-pp-1053-1060: A'
+        - 'via x.1960-10-14.nyt-and-wp-oct-14-nov-7: A'
     tags: [name:nixon-richard-m]
   - id: cal.1960-10-27.white-house
     when: Oct. 27
@@ -30973,6 +31155,9 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 219: all'
         - 'via w.gellman-campaign-of-the-century 220 n.10p: A, C'
+        - 'via x.1960-10-28.ac-oct-28-29-1960: A, B, C, D, E'
+        - 'via x.1960-10-28.nyt-and-dmn-oct-28-1960: A, B, C, D, E'
+        - 'via x.undated.guthman-and-shulman-rob-ert-kennedy-in: C'
     tags: [name:mitchell-oscar, name:kennedy-robert-f, name:kennedy-john-f, name:king-coretta-scott, name:king-martin-luther-jr]
   - id: cal.1960-10-27.king-3
     when: Oct. 27
@@ -30982,6 +31167,13 @@ entries:
       - cal.1960-10-27.king
     c: 'King''s lawyer D. L. Hollowell flies to Reidsville and brings him back to Atlanta. King to reporters: he heads a non-partisan organization and will not say whom he favors for President.'
     n: '[[w.gellman-campaign-of-the-century]], 219. See [[cal.1960-10-27.king]]. Names: Hollowell, King.'
+    src:
+      c: db717319
+      rows:
+        - 'w.gellman-campaign-of-the-century 219: all'
+        - 'via x.1960-10-28.ac-oct-28-29-1960: A, B'
+        - 'via x.1960-10-28.nyt-and-dmn-oct-28-1960: A, B'
+        - 'via x.undated.carson-papers-of-martin-luther-king-jr: A, B'
     tags: [name:donald-l-hollowell, name:king-martin-luther-jr, a:place:atlanta]
   - id: cal.1960-10.elections-1960-nixon-21
     when: By Oct. 27
@@ -30996,6 +31188,7 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 240: all'
         - 'via w.gellman-campaign-of-the-century 240 n.40: A'
+        - 'via x.1960-10-27.wp-oct-27-1960: B'
     tags: [name:finch-robert-h, name:pearson-drew, name:nixon-richard-m]
   - id: cal.1960-10-28.elections-1960
     when: Oct. 28
@@ -31023,6 +31216,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 244 n.60c: 8'
         - 'via w.gellman-campaign-of-the-century 244 n.60e: 8'
         - 'via w.ambrose-nixon-1987 601 n.48: 2, 3'
+        - 'via x.1960.ppa-1960-61-pp-806-807-815: 1, 7'
+        - 'via x.1960-10-28.eisenhower-speech-oct-28-1960-el-mp16: 1, 7'
+        - 'via x.1960-10-29.wp-and-nyt-oct-29-1960: 1, 7'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f, a:place:pennsylvania, a:place:philadelphia, a:polity:us, a:place:pittsburgh]
   - id: cal.1960-10-28.oil
     when: Oct. 28
@@ -34122,13 +34318,15 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.wofford-of-kennedys-and-kings]], 24; [[w.gellman-campaign-of-the-century]], xviii, 220 (at 220, the pamphlet and its blue paper, not the first 50,000); [[w.wicker-one-of-us]], 241 (distributed in black churches). See [[cal.1960-11-06.elections-1960-3]]. Names: Wofford.'
+    n: '[[w.wofford-of-kennedys-and-kings]], 24; [[w.gellman-campaign-of-the-century]], xviii, 220 (at 220, the pamphlet and its blue paper, not the first 50,000); [[w.wicker-one-of-us]], 241 (distributed in black churches). To check: [[w.stossel-sarge]] (cited by [[w.gellman-campaign-of-the-century]], 220 n.12e). See [[cal.1960-11-06.elections-1960-3]]. Names: Wofford.'
     src:
       c: '22015382'
       rows:
         - 'w.wofford-of-kennedys-and-kings 24: 2, 3'
         - 'w.gellman-campaign-of-the-century xviii, 220: 2'
         - 'w.wicker-one-of-us 241: ?'
+        - 'via w.gellman-campaign-of-the-century 220 n.12c: 2, 3'
+        - 'via w.gellman-campaign-of-the-century 220 n.12h: 2, 3'
     tags: [name:wofford-harris, a:place:washington]
   - id: cal.1960-10-29.china-economy
     when: By Oct. 29
@@ -34483,6 +34681,7 @@ entries:
         - 'w.cq-weekly-report Nov. 4, 1960, 1842: 2'
         - 'w.gellman-campaign-of-the-century 312–13: 2, 3'
         - 'via w.gellman-campaign-of-the-century 313 n.17: 3'
+        - 'via x.1961-01-06.willard-edwards-did-biased-reporters-cost-nixon: 2'
     tags: [name:mario-g-remo, name:kennedy-john-f, name:nixon-richard-m, name:lodge-henry-cabot, name:hall-leonard-w, a:place:quemoy, a:place:matsu, a:polity:cu, a:place:new-york-city, a:polity:it]
     time_range:
       - 1960-10-30T09:00Z
@@ -34720,6 +34919,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 240 n.41b: A, C'
         - 'via w.gellman-campaign-of-the-century 240 n.41c: A, C'
         - 'via w.gellman-campaign-of-the-century 240 n.41d: A, C'
+        - 'via x.1960-10-31.wp-and-nyt-oct-31-1960: B'
+        - 'via x.undated.phelan-nixon-family-and-the-hughes-loan: B'
+        - 'via x.2009-07-25.interview-with-ed-nixon-july-25-2009: B'
+        - 'via x.undated.phelan-scandals-scamps-and-scoundrels-92: B'
     tags: [name:donald-nixon, name:frank-waters, name:hughes-howard-r-jr, name:nixon-richard-m]
   - id: cal.1960-10-30.elections-1960-nixon-3
     when: Oct. 30
@@ -34849,6 +35052,9 @@ entries:
         - 'via w.wicker-one-of-us 242 n.22: 9'
         - 'via x.1986.julie-eisenhower-pat: 11'
         - 'via x.undated.hall-interview-halberstam: 5'
+        - 'via x.undated.ddep-xxi-pp-2109-2111-2128-2129: 7'
+        - 'via x.1960-10-28.medical-diary-oct-28-31-nov-1: 7'
+        - 'via x.1960-11-01.nyt-and-wp-nov-1-2-1960: 7'
     gloss:
       title: Commentary
       text:
@@ -37190,6 +37396,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 224 n.30b: A, C, D'
         - 'via w.gellman-campaign-of-the-century 224 n.30c: A, C, D'
         - 'via w.gellman-campaign-of-the-century 224 n.30d: A, C, D'
+        - 'via x.undated.paes-vii-pp-572-575: B'
+        - 'via x.1960-10-19.nyt-oct-19-1960: B'
+        - 'via x.1960-10-26.wp-oct-26-1960: B'
+        - 'via x.undated.smathers-oh-interview-iii-pp-7g-8: B'
     tags: [name:stevenson-adlai-e, name:nixon-richard-m, name:kennedy-john-f, a:place:new-york-city, a:place:north-carolina]
   - id: cal.1960-10.opinion-3
     when: Oct., late
@@ -37253,6 +37463,8 @@ entries:
         - 'w.gellman-campaign-of-the-century 231–32: all'
         - 'via w.gellman-campaign-of-the-century 232 n.3a: A, B'
         - 'via w.gellman-campaign-of-the-century 232 n.3c: A, B'
+        - 'via x.1961-01-15.graham-to-rn-jan-15-june-12: C, D'
+        - 'via x.undated.graham-we-are-electing-a-president-of: C, D'
     tags: [name:kennedy-john-f, name:luce-henry-r, name:reinhold-niebuhr, name:smathers-george-a, name:hodges-luther-h, name:clement-frank-g, name:graham-billy, name:nixon-richard-m]
   - id: cal.1960-10.elections-1960-king-5
     when: Oct.
@@ -37364,6 +37576,8 @@ entries:
         - 'w.farrell-richard-nixon 287: ?'
         - 'via w.gellman-campaign-of-the-century 241 n.45a: B'
         - 'via w.gellman-campaign-of-the-century 241 n.45b: B'
+        - 'via x.undated.mor-row-black-man-in-the-white: A'
+        - 'via x.undated.booker-black-mans-america-86: A'
     tags: [name:morrow-e-frederic, name:klein-herbert-g, name:nixon-richard-m, a:place:atlanta]
   - id: cal.1960-10.elections-1960-king-10
     when: Oct., late
@@ -37377,7 +37591,7 @@ entries:
       '5': '4'
       '6': '4'
       '7': '4'
-    n: '[[w.gellman-campaign-of-the-century]], 241; [[w.farrell-richard-nixon]], 288 (Robinson''s tears); [[w.wicker-one-of-us]], 240 (Safire''s account, given in 1987). By Safire''s recollection. Check: the day. Check: Wicker, 240, has Safire say Robinson pulled out of the campaign and never supported Nixon again. Names: Robinson, Nixon, King, Safire, Finch.'
+    n: '[[w.gellman-campaign-of-the-century]], 241; [[w.farrell-richard-nixon]], 288 (Robinson''s tears); [[w.wicker-one-of-us]], 240 (Safire''s account, given in 1987). By Safire''s recollection. Check: the day. Check: Wicker, 240, has Safire say Robinson pulled out of the campaign and never supported Nixon again. To check: [[w.safire-before-the-fall]], 48–49 (cited by [[w.gellman-campaign-of-the-century]], 241 n.46). Names: Robinson, Nixon, King, Safire, Finch.'
     src:
       c: a070cd2b
       rows:
@@ -37388,6 +37602,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 241 n.46c: 3, 6'
         - 'via w.wicker-one-of-us 240 n.19: 2'
         - 'via x.1987-04-14.safire-column-apr-14-1987: 3, 6, 2'
+        - 'via x.2008-02-07.interview-with-safire-feb-7-2008: 5'
+        - 'via x.2003-07-17.interview-with-flanigan-july-17-2003: 5'
+        - 'via x.1960-11-07.ct-nov-7-1960: 7'
+        - 'via x.1960-11-24.las-nov-24-1960: 7'
     tags: [name:robinson-jackie, name:nixon-richard-m, name:king-martin-luther-jr, name:safire-william, name:finch-robert-h]
   - id: cal.1960-10.elections-1960-nixon-14
     when: Oct., early
@@ -37395,7 +37613,7 @@ entries:
     at: before 1960-10-01
     thread: elections-1960-nixon
     c: Eisenhower, who expected an easy Nixon victory when the conventions closed, thinks the outcome in doubt; early in the month he finds the Republicans gaining but Nixon needing "to be more hardhitting."
-    n: '[[w.gellman-campaign-of-the-century]], 241. Names: Eisenhower, Nixon.'
+    n: '[[w.gellman-campaign-of-the-century]], 241. To check: [[w.kistiakowsky-scientist-at-the-white]], 402 (cited by [[w.gellman-campaign-of-the-century]], 241 n.48). Names: Eisenhower, Nixon.'
     src:
       c: 4cbe30e6
       rows:
@@ -37405,6 +37623,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 241 n.49c: B'
         - 'via w.gellman-campaign-of-the-century 241 n.49d: B'
         - 'via w.gellman-campaign-of-the-century 241 n.49e: B'
+        - 'via x.undated.roberts-oh-266-p-849-ddel: A'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, ok:fields-at]
   - id: cal.1960-10-31.elections-1960-nixon-2
     when: Oct. 31
@@ -37463,6 +37682,7 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 313–14: all'
         - 'via w.gellman-campaign-of-the-century 314 n.20: B'
+        - 'via x.1994-06-25.bean-to-naulty-june-25-1994-lbm122-rnl: A'
     tags: [name:richard-l-bean, name:nixon-richard-m, name:nixon-pat, name:klein-herbert-g, ok:fields-time, a:place:st-louis]
   - id: cal.1960-10.california
     when: Oct.
@@ -37667,13 +37887,13 @@ entries:
     date: 1960-10
     at: after 1960-10-07
     thread: elections-1960-religion
-    c: 'Truman at Waco gives half of a 30-minute address to religious intolerance and "hate literature": "I bow my head in shame and pray to God to forgive these people." Kennedy is opposed, he suggests, as a Democrat, not a Catholic; Nixon pays "lip service" to toleration while taking "any vote" bigotry brings.'
+    c: 'Truman at Waco gives half of a 30-minute address to religious intolerance and "hate literature": "I bow my head in shame and pray to God to forgive these people." Kennedy is opposed, he suggests, as a Democrat, not a Catholic;{1} Nixon pays "lip service" to toleration while taking "any vote" bigotry brings.{2}'
     n: '[[w.gellman-campaign-of-the-century]], 190. Names: Truman, Kennedy, Nixon.'
     src:
       c: 11db603e
       rows:
-        - 'w.gellman-campaign-of-the-century 190: all'
-        - 'via w.gellman-campaign-of-the-century 190 n.90: A, B'
+        - 'w.gellman-campaign-of-the-century 190: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 190 n.90: 1, 2'
     tags: [name:truman-harry-s, name:kennedy-john-f, name:nixon-richard-m, state:tx]
   - id: cal.1960-10.elections-1960-religion-4
     when: Oct.
@@ -37779,13 +37999,13 @@ entries:
     date: 1960-10
     at: before 1960-10-01
     thread: elections-1960-nixon
-    c: 'Nixon, on tour, says more of Kennedy''s wealth; in one address, on Democrats'' extravagant programs: "It isn''t Jack''s money, but it''s your money and that''s what the American people are aware of."'
+    c: 'Nixon, on tour, says more of Kennedy''s wealth;{1} in one address, on Democrats'' extravagant programs: "It isn''t Jack''s money, but it''s your money and that''s what the American people are aware of."{2}'
     n: '[[w.gellman-campaign-of-the-century]], 207. To check: JFKRN (RNI), 373–480, 1236–45; *New York Times*, Oct. 3–7, 1960; *Washington Post*, Oct. 3, 5–7, 1960; *Houston Post*, Oct. 2, 4, 6, 7, 1960; *Atlanta Constitution*, Oct. 5, 6, 1960; *San Antonio Express*, Oct. 4–7, 1960; *Newsweek*, Oct. 10, 1960, 25; [[w.nixon-six-crises]], 342 (cited by [[w.gellman-campaign-of-the-century]], 207 n.63). See [[cal.1960-10.elections-1960-nixon-12]]. Names: Nixon, Kennedy. Check: the day and place of the address.'
     src:
       c: b6c55f95
       rows:
-        - 'w.gellman-campaign-of-the-century 207: all'
-        - 'via w.gellman-campaign-of-the-century 207 n.63: B'
+        - 'w.gellman-campaign-of-the-century 207: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 207 n.63: 1, 2'
     tags: [name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-10.elections-1960-debates
     when: Oct., after the second debate
@@ -37834,7 +38054,7 @@ entries:
     thread: elections-1960-nixon
     also: [republican-party]
     c: 'Rockefeller to "Fellow Republicans": Nixon and Lodge offer "leadership of courage and judgment, experience and responsibility that the times demand"; "no time for on-the-job training"; work hard the last eight days. He visits eight States in the month, some 195 addresses, with 80 or 90 more planned.'
-    n: '[[w.gellman-campaign-of-the-century]], 232–33. Names: Rockefeller, Nixon, Lodge.'
+    n: '[[w.gellman-campaign-of-the-century]], 232–33. To check: [[w.smith-on-his-own-terms]], 349 (cited by [[w.gellman-campaign-of-the-century]], 233 n.6). Names: Rockefeller, Nixon, Lodge.'
     src:
       c: 264c14ec
       rows:
@@ -37843,6 +38063,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 233 n.6b: C'
         - 'via w.gellman-campaign-of-the-century 233 n.6c: C'
         - 'via w.gellman-campaign-of-the-century 233 n.6d: C'
+        - 'via x.1960-10-31.rockefeller-to-republicans-oct-31-1960-of: A, B, D'
+        - 'via x.1960-11-07.rockefeller-to-finch-nov-7-1960-b: B'
+        - 'via x.1960-10-17.nyt-oct-17-nov-4-1960: B, D'
+        - 'via x.1960-10-29.wp-oct-29-1960: B, D'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, name:lodge-henry-cabot]
   - id: cal.1960-10.elections-1960-22
     when: Oct., late
@@ -37852,6 +38076,11 @@ entries:
     part_of: cal.1960-10.elections-1960-3
     c: By Jack Anderson's later account, Pearson is pleased that the scandal "had at least had a hand in keeping down Richard Nixon."
     n: '[[w.gellman-campaign-of-the-century]], 248. Names: Anderson, Pearson, Nixon.'
+    src:
+      c: f8d34316
+      rows:
+        - 'w.gellman-campaign-of-the-century 248: all'
+        - 'via x.undated.anderson-confessions-of-a-muckraker-324-333: A'
     tags: [name:anderson-jack, name:pearson-drew, name:nixon-richard-m]
   - id: cal.1960-10.elections-1960-23
     when: Oct., the last week
