@@ -98,20 +98,21 @@ entries:
   - id: cal.1962-03-01.testing
     when: Mar. 1
     date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
     thread: testing
-    c: 'The Committee of Principals on ACDA''s plan. Rusk: parity or proportional reductions? McNamara: all armaments, or delivery vehicles alone, nuclear and conventional cuts linked. Agreed: "best to work for an across-the-board cut of about 30 percent" over three years.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 85. Names: Rusk, McNamara, Lemnitzer.'
+    follows:
+      - cal.1962-03-01.testing-21
+    c: 'The Committee of Principals on ACDA''s plan. Rusk: parity or proportional reductions? McNamara: all armaments, or delivery vehicles alone, nuclear and conventional cuts linked. Agreed: "best to work for an across-the-board cut of about 30 percent" over three years.{1} The meeting of 2:30 p.m. also takes up Foster''s paper on five bases for cutting armaments, inspection, the conventional balance, the rate of cuts, fissile material and three study groups.{2}'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87). [[w.poole-joint-chiefs-of-staff]], 85. Names: Rusk, McNamara, Lemnitzer, Foster.'
     src:
-      c: cfc1cd26
+      c: a196db42
       rows:
-        - 'w.poole-joint-chiefs-of-staff 85: all'
-    tags: [name:rusk-dean, name:mcnamara-robert-s, name:lemnitzer-lyman-l]
-    time_range:
-      - 1962-03-01T14:00Z
-      - 1962-03-01T22:00Z
-    time_band: workday daytime
+        - 'w.poole-joint-chiefs-of-staff 85: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d141: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87: 2'
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:lemnitzer-lyman-l, name:foster-william-c]
     time_zone: America/New_York
-    range_basis: kind
   - id: cal.1962-03-01.china-leadership
     when: Mar. 1
     date: '1962-03-01'
@@ -296,19 +297,22 @@ entries:
   - id: cal.1962-03-01.berlin-and-vienna-2
     when: Mar. 1
     date: '1962-03-01'
+    time: 1962-03-01T23:01Z
     place: washington
     thread: berlin-and-vienna
     also: [soviet-union]
     follows:
       - cal.1962-03-01.berlin-and-vienna
-    c: Washington sends Thompson its instructions for further talks with Gromyko on Berlin.{1} Thompson is to ask another meeting with Gromyko, to put further comments on record and link them with possible talks at Geneva, the exchanges having become a formalistic ritual, and to reinforce the three powers' protests at harassment of air traffic in the corridors.{2}
-    n: '[FRUS 1961–63, V, doc. 163](https://history.state.gov/historicaldocuments/frus1961-63v05/d163) (editorial note; telegram 1998, Mar. 1). [[w.akten-zur-auswartigen-politik]], no. 90, 447 n.16. To check: FRUS 1961–63, XIV, 846–52 (cited there). Names: Thompson, Gromyko. Check: the substance.'
+    c: Washington sends Thompson its instructions for further talks with Gromyko on Berlin.{1} Thompson is to ask another meeting with Gromyko, to put further comments on record and link them with possible talks at Geneva, the exchanges having become a formalistic ritual, and to reinforce the three powers' protests at harassment of air traffic in the corridors; the agreed tripartite instructions go at 6:01 p.m., and Rusk's supplementary ones at 6:48.{2}
+    n: '[FRUS 1961–63, V, doc. 163](https://history.state.gov/historicaldocuments/frus1961-63v05/d163) (editorial note; telegram 1998, Mar. 1). [FRUS 1961–63, XIV, doc. 309](https://history.state.gov/historicaldocuments/frus1961-63v14/d309); [FRUS 1961–63, XIV, doc. 310](https://history.state.gov/historicaldocuments/frus1961-63v14/d310); [[w.akten-zur-auswartigen-politik]], no. 90, 447 n.16. Made public: FRUS 1961–63, XIV (1993); FRUS 1961–63, V (1998). Names: Thompson, Gromyko, Rusk.'
     src:
-      c: 049cabc5
+      c: da0ad029
       rows:
         - 'w.akten-zur-auswartigen-politik no. 90, 447 n.16: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d163: 1, 2'
-    tags: [name:thompson-llewellyn-e, name:gromyko-andrei, a:place:washington, a:place:berlin, a:place:geneva]
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d309: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d310: 2'
+    tags: [name:thompson-llewellyn-e, name:gromyko-andrei, a:place:washington, a:place:berlin, a:place:geneva, name:rusk-dean]
   - id: cal.1962-03-01.west-germany
     when: Mar. 1
     date: '1962-03-01'
@@ -394,8 +398,8 @@ entries:
     date: '1962-03-01'
     place: warsaw
     thread: china
-    c: Warsaw. Cabot, the new American Ambassador, resumes the contact with Wang Bingnan, the 108th Sino-American talk.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 205, 924 n.15. To check: FRUS 1961–63, XXII, 168–69, 187–88 (cited by AAPD, no. 205 n.15). Names: Cabot, Wang Bingnan.'
+    c: 'Warsaw. Cabot, the new American Ambassador, resumes the contact with Wang Bingnan, the 108th Sino-American talk, two hours fifteen minutes: Cabot hands Wang the letter of designation and opens on the detained American civilians; Wang, after a long silence, shuffling papers, answers. They agree to meet next on Apr. 5; the Polish News Agency films the arrival and departure for American news.'
+    n: '[FRUS 1961–63, XXII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v22/d87) (Cabot''s telegram, 7 p.m. Warsaw; n.1: a report of the meeting in airgram A-496, Mar. 2); [[w.akten-zur-auswartigen-politik]], no. 205, 924 n.15. To check: FRUS 1961–63, XXII, 168–69, 187–88 (cited by AAPD, no. 205 n.15). Made public: FRUS 1961–63, XXII (1996). Names: Cabot, Wang Bingnan.'
     tags: [name:cabot-john-m, name:wang-bingnan, a:place:warsaw]
   - id: cal.1962-03-01.defense-2
     when: By Mar. 1
@@ -727,7 +731,407 @@ entries:
       - cal.1962-02-28.west-new-guinea
     c: 'At the White House, off the record from 6:15 to 7:30, on West New Guinea before the talks with Luns: Kennedy, Robert Kennedy, Rusk, Ball, Harriman, McGhee, Cleveland, Tyler, Ambassador Rice and Komer.'
     n: '[FRUS 1961–63, XXIII, doc. 242](https://history.state.gov/historicaldocuments/frus1961-63v23/d242) (n.1). Made public: FRUS 1961–63, XXIII (1994). Names: Kennedy, Rusk, Ball, Harriman, McGhee, Cleveland, Tyler, Rice, Komer, Luns.'
-    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:rusk-dean, name:ball-george-w, name:harriman-w-averell, name:mcghee-george-c, name:cleveland-j-harlan, name:tyler-william-r, name:rice-john-s, name:komer-robert-w, name:luns-joseph-m-a-h, a:place:west-new-guinea]
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:rusk-dean, name:ball-george-w, name:harriman-w-averell, name:mcghee-george-c, name:cleveland-j-harlan, name:tyler-william-r, name:rice-john-s, name:komer-robert-w, name:luns-joseph-m-a-h, a:place:west-new-guinea, a:polity:id]
+  - id: cal.1962-03-01.vietnam-6
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: vietnam
+    also: [press]
+    c: 'Rusk, at a press conference, opens with a statement on Vietnam: North Vietnam violates the 1954 Geneva Accords by aggression against the South; the United States helps the people of the South keep their independence with military and economic aid and technical advice, has no intention of sending combat troops, and will end its aid as soon as the threat from the North is removed.'
+    n: '[FRUS 1961–63, II, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v02/d94). To check: American Foreign Policy: Current Documents, 1962, 1101 (cited by FRUS 1961–63, II, doc. 94). Names: Rusk.'
+    tags: [name:rusk-dean, a:polity:drv, a:polity:us]
+  - id: cal.1962-03-01.vietnam-5
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-02T01:36Z
+    place: washington
+    thread: vietnam
+    also: [press]
+    follows:
+      - cal.1962-03-01.vietnam-6
+    c: 'State guides the Saigon embassy: international and local American press reports, news commentators and even some public and private statements by officials and servicemen wrongly stress or imply that the American effort backs the Diệm regime, not the people; is a partnership, not support of a GVN effort; is becoming a U.S. war; puts U.S. servicemen in offensive combat, not training, logistics, transport, support and advice, defending themselves if attacked; and breaks the Geneva Accords, though it answers Northern aggression and would end if the Communists stopped. Rusk''s statement of Mar. 1 is to set the record straight; pass both to U.S. personnel.'
+    n: '[FRUS 1961–63, II, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v02/d95) (Mar. 1, 8:36 p.m.; repeated to CINCPAC). Made public: FRUS 1961–63, II (1990). Names: Diệm, Rusk.'
+    tags: [name:ngo-dinh-diem, name:rusk-dean, a:place:saigon]
+  - id: cal.1962-03-01.testing-10
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'At the Committee of Principals, Foster, on his Feb. 28 memorandum: as the Geneva talks turn to particulars of the Sept. 25 plan, above all its first stage, know where to go; ACDA seeks to cut the power to destroy while keeping the power to deter; its Plan 1 stresses parity cuts in strategic delivery vehicles; five bases for cuts, discussed with Defense; which might carry a bilateral agreement with the Soviets leaving China out early, and what verification and control to explore, such as zonal inspection and sampling. Admiral Parker shows charts of the five: by types, by categories, by number of vehicles, by megatonnage within categories, by total delivery megatonnage.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87) (the hour, 2:30 p.m.). Made public: FRUS 1961–63, VII (1995); FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Foster.'
+    tags: [name:foster-william-c, ok:name-untagged, a:place:geneva, a:polity:prc, a:polity:ussr]
+  - id: cal.1962-03-01.testing-11
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: McNamara asks whether first proposals cover all conventional and nuclear arms or strategic delivery vehicles alone. Defense will not back limits on delivery vehicles only, or parity, at first; and, should parity apply, strategic cuts must be tied to conventional ones; reductions should be by categories of all important weapons, though proportional cuts in certain classes of strategic vehicles might serve instead. The details of the five are unproductive to discuss till then; the Joint Chiefs have serious questions, and McNamara asks that Lemnitzer be heard in due course. A 30 percent proportional cut would hardly need more conventional build-up than is needed anyway, a view he is not sure the Joint Chiefs would not share.
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87) (the hour, 2:30 p.m.). Made public: FRUS 1961–63, VII (1995); FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: McNamara, Lemnitzer.'
+    tags: [name:mcnamara-robert-s, name:lemnitzer-lyman-l]
+  - id: cal.1962-03-01.testing-12
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Rusk: the broad question is proportional or parity cuts; proportional, and significant nuclear cuts linked with conventional ones. Rusk asks whether practical inspection can verify the cuts, and whether the steps fit American and allied security, not whether administration is difficult; if strategic cuts Foster speaks of are made, must conventional forces grow? Lemnitzer: no precise point; conventional strength in Europe is already bad. Foster: a 50 percent nuclear cut might force a build-up. Rusk observes that a challenge procedure might be well if declarations are suspected.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141). Made public: FRUS 1961–63, VII (1995). Names: Rusk, Foster, Lemnitzer.'
+    tags: [name:rusk-dean, name:foster-william-c, name:lemnitzer-lyman-l]
+  - id: cal.1962-03-01.testing-13
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Foster: the sheer size of across-the-board cuts is why ACDA would explore the risk in a first stage of strategic vehicles alone, more operable and negotiable, with simpler inspection, giving time to build conventional forces, where the United States is inferior; some bombers will go anyway; conventional cuts would have to follow. Many close students think it feasible; it saves much money and lessens war''s destructiveness.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141). Made public: FRUS 1961–63, VII (1995). Names: Foster.'
+    tags: [name:foster-william-c, a:polity:us]
+  - id: cal.1962-03-01.testing-14
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Lemnitzer gives the Joint Chiefs'' view: a limit to strategic delivery vehicles, though simpler to count, should not be parted from the rest of disarmament; they worry about leaving out China, want nuclear and conventional cuts linked, and want to move cautiously and slowly, with a sure early test of inspection; anything limiting inspection is "phony", and limiting it to certain weapons makes spoofing easier.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141). Made public: FRUS 1961–63, VII (1995). Names: Lemnitzer.'
+    tags: [name:lemnitzer-lyman-l, a:polity:prc]
+  - id: cal.1962-03-01.testing-15
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Inspection. Foster: aircraft can be checked, even unilaterally; missiles with less confidence, though an interdepartmental committee finds high confidence possible with improvements; initial declarations are the basis, with a Jan. 1, 1964 target, zones closing in. Wiesner: at first little need be verified beyond destruction, though deeper cuts would need more; initial declarations and unilateral intelligence suffice for the small first cuts, levels not inspected, and he is unsure that strategic vehicles alone serve military interest. Amory: information varies greatly by weapon, but arrant cheating, as on heavy bombers and tanks, would show at once; Foster has not required the starting level to be verified.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87) (the hour, 2:30 p.m.). Made public: FRUS 1961–63, VII (1995); FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Foster, Wiesner, Amory.'
+    tags: [name:foster-william-c, name:wiesner-jerome-b, name:amory-robert-jr]
+  - id: cal.1962-03-01.testing-26
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'On zonal inspection, Marengo reports that the interagency inspection group meets again Monday. McNamara cannot yet accept the zonal approach, though he accepts inspection in proportion to disarmament. Kaysen wants the zonal question put to the President on Tuesday; Foster: ACDA recommends zones only as a basis for study within the government.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87) (the hour, 2:30 p.m.). Made public: FRUS 1961–63, VII (1995); FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Marengo, McNamara, Kaysen, Foster.'
+    tags: [name:marengo-louis, name:mcnamara-robert-s, name:kaysen-carl, name:foster-william-c]
+  - id: cal.1962-03-01.testing-16
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Rostow asks how specific the United States can be on inspection; Foster: the zonal approach can be discussed informally with the Soviets, the details for a formal proposal not being ready; willingness to keep "intrusion" proportionate to disarmament can be shown. Wiesner and Kaysen stress inspection procedures and a specific view on inspection for the conference; Nitze doubts Defense can agree on zonal inspection.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87) (Nitze''s concern; Wiesner and Kaysen). Made public: FRUS 1961–63, VII (1995); FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Rostow, Foster, Wiesner, Kaysen, Nitze.'
+    tags: [name:rostow-walt-w, name:foster-william-c, name:wiesner-jerome-b, name:kaysen-carl, name:nitze-paul, a:polity:us, a:polity:ussr]
+  - id: cal.1962-03-01.testing-17
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Rusk asks what a 30 percent cut across the board would do to U.S. security. McNamara: the measure is not the status quo, which will not last, for without disarmament the Soviets will close the nuclear gap; a 30 percent cut leaves the United States stronger than the present course, and he would back disarmament that limits the growth of nuclear arms on both sides. Nitze: such a cut would freeze American conventional inferiority; how would allies react, and they would hardly improve their forces under such a program. Foster: the more reason for a first stage of nuclear vehicles, which checks the main expected Soviet increases. Wiesner raises a stand-off, each side cutting more where it is stronger.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141). Made public: FRUS 1961–63, VII (1995). Names: Nitze, Foster, Wiesner, McNamara, Rusk.'
+    tags: [name:nitze-paul, name:foster-william-c, name:wiesner-jerome-b, name:mcnamara-robert-s, name:rusk-dean, a:polity:us, a:polity:ussr]
+  - id: cal.1962-03-01.testing-18
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Rostow asks whether sampling or zonal inspection is not easier with across-the-board cuts; Foster doubts it; Wiesner agrees it would be much easier. Bundy finds 30 percent over three years unimpressive: why not 20 a year? Rusk prefers the smaller number given geography; Rostow does not fear the propaganda drawbacks of 10 a year; Foster finds 30 substantial and enough to meet the allies'' pressure for early specifics. Fisher: it fits the 2.1 million force level of the Sept. 25 plan''s first stage. Kaysen: talk more forthrightly of a like or larger second-stage cut, the first going well; Wiesner agrees.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141). Made public: FRUS 1961–63, VII (1995). Names: Rostow, Foster, Wiesner, Bundy, Rusk, Fisher, Kaysen.'
+    tags: [name:rostow-walt-w, name:foster-william-c, name:wiesner-jerome-b, name:bundy-mcgeorge, name:rusk-dean, name:fisher-adrian-s, name:kaysen-carl]
+  - id: cal.1962-03-01.testing-19
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'On production and fissile material: Wiesner says a cut-off would ease inspection; McNamara ties any continued production to the reduction formula. Amory: with stocks about five to one, offer at least two for one, an initial 100,000 kilograms for 50,000 from the Soviets. McNamara would accept one for one, which the Joint Chiefs have not; Lemnitzer: not all will until they see the next tests. Wiesner: better no proposal than one for one, which the Soviets would not take seriously.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141). Made public: FRUS 1961–63, VII (1995). Names: Wiesner, McNamara, Amory, Lemnitzer.'
+    tags: [name:wiesner-jerome-b, name:mcnamara-robert-s, name:amory-robert-jr, name:lemnitzer-lyman-l, a:polity:ussr]
+  - id: cal.1962-03-01.testing-25
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Rusk asks views on the five approaches. Amory: the fifth is by far the hardest to inspect; categories are much to be favored. McNamara: Defense would object to the third, easiest though it might be; Wiesner leans to the first; McNamara suggests examining a combination of the first and fifth, but finds details unproductive here and proposes a subcommittee. By Seaborg''s account the general feeling favors that combination, with perhaps a fourth committee on inspection.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141) (n.9, Seaborg''s account). Made public: FRUS 1961–63, VII (1995). Names: Rusk, Amory, McNamara, Wiesner, Seaborg.'
+    tags: [name:rusk-dean, name:amory-robert-jr, name:mcnamara-robert-s, name:wiesner-jerome-b, name:seaborg-glenn-t]
+  - id: cal.1962-03-01.testing-20
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T19:30Z
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing
+    c: 'Foster asks whether to work for an across-the-board cut of about 30 percent over three years, for the President on Tuesday. McNamara accepts, studying too a proportional cut of strategic vehicles alone, and proposes three studies: the 30 percent across all major arms, a like cut in specified strategic vehicles, and the five approaches, the first two weighing production cut-off; such cuts could be made without China, with an escape clause, but none beyond 30 percent; no exception for "defensive" weapons, Soviet SAMs to fall with U.S. ICBMs. Rusk and McNamara indicate that a 30 percent first stage across the board, for the two powers alone, looks most promising; Foster still sees advantage in strategic vehicles only. Three subcommittees are to report fast; Bundy and Murrow want a strong impression to counter Russian propaganda.'
+    n: '[FRUS 1961–63, VII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v07/d141); [FRUS 1961–63, VII–IX, microfiche supplement, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d87) (the three subcommittees; Bundy and Murrow). Made public: FRUS 1961–63, VII (1995); FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Foster, McNamara, McGhee, Bundy, Murrow, Rusk.'
+    tags: [name:foster-william-c, name:mcnamara-robert-s, name:mcghee-george-c, name:bundy-mcgeorge, name:murrow-edward-r, name:rusk-dean, a:polity:prc, a:polity:ussr]
+  - id: cal.1962-03-01.testing-21
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: testing
+    c: 'Daily White House staff meeting, Bundy presiding. Pressure grows for something concrete on disarmament; Kaysen has worked on it. Bundy tells Kaysen to see whether the April draft treaty, which is on a test ban, not disarmament, is dramatic and forthcoming enough to get something out of it, the British thinking better possible; Kaysen, Wiesner and Harold Brown will presumably sit down over the weekend for new ideas; ACDA is to draft the papers and the White House help, not take over, but Geneva proposals should be more forthcoming. Ewell asks what the afternoon''s Principals meeting is for; Bundy: related "junk", though it may show the President''s thinking. Latin America and the timing of the test announcement also discussed.'
+    n: '[FRUS 1961–63, VII, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v07/d140). Made public: FRUS 1961–63, VII (1995). Names: Bundy, Kaysen, Wiesner, Harold Brown, Ewell.'
+    tags: [name:bundy-mcgeorge, name:kaysen-carl, name:wiesner-jerome-b, name:brown-harold, name:ewell-julian-j, ok:fields-time, a:place:geneva, a:polity:uk]
+  - id: cal.1962-03-01.testing-22
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: testing
+    part_of: cal.1962-03-01.testing-21
+    c: Major Smith tells Ewell that Raskin, doing Kaysen's legwork, has not studied enough to know; neither Kaysen nor Raskin knows what is in the disarmament or test ban proposals, or that the Foster plan is partly new, some "new" proposals going back to earlier papers; Smith will try to tell Kaysen diplomatically of the confusion.
+    n: '[FRUS 1961–63, VII, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v07/d140). Made public: FRUS 1961–63, VII (1995). Names: Smith, Ewell, Raskin, Kaysen.'
+    tags: [name:smith-william-y, name:ewell-julian-j, name:raskin-marcus, name:kaysen-carl]
+  - id: cal.1962-03-01.united-nations
+    when: Mar. 1
+    date: '1962-03-01'
+    place: new-york-city
+    thread: united-nations
+    c: 'Hoffman to Rusk: U Thant has taken personal charge of speeding the Development Decade, strengthened the Economic Policy Board and given Hoffman the fund-raising; 1962 has about $100 million pledged for the Special Fund and technical assistance, 1963 needs $150 million, at least $50 million for technical assistance and $100 million for the Fund; reachable if the United States gives its conditional $60 million, the $90 million from others being no problem but Washington''s decision on what counts for matching. The Fund''s 205 projects total $415 million, the U.S. share about $70 million; aid through the United Nations buys more development and strengthens it.'
+    n: '[FRUS 1961–63, IX, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v09/d196). Left with Rusk on Mar. 2 (a Mar. 2 note from Swank to Cleveland attached). Made public: FRUS 1961–63, IX (1995). Names: Hoffman, Rusk, U Thant.'
+    tags: [name:hoffman-paul-g, name:rusk-dean, name:u-thant, a:polity:us, a:place:washington]
+  - id: cal.1962-03-01.united-nations-2
+    when: Mar. 1
+    date: '1962-03-01'
+    place: new-york-city
+    thread: united-nations
+    part_of: cal.1962-03-01.united-nations
+    c: 'Hoffman asks that all recipient governments'' counterpart cash count toward matching: of five kinds of contribution the United States matches voluntary gifts and local operating costs (15 percent of expert costs) but not other counterpart cash, in the Fund''s hands or the government''s, or in kind; the line is arbitrary and illogical, forces two payments and bookkeeping, and in World Bank projects led the Fund to give up matching.'
+    n: '[FRUS 1961–63, IX, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v09/d196). Made public: FRUS 1961–63, IX (1995). Names: Hoffman, Rusk.'
+    tags: [name:hoffman-paul-g, name:rusk-dean, a:polity:us]
+  - id: cal.1962-03-01.berlin-and-vienna-6
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T23:01Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-03-01.berlin-and-vienna-2
+    c: 'State to Thompson: though exchanges with Gromyko seem to have become a formalistic ritual, ask another meeting, to put further comments on record and link the talks to Geneva; if the foreign ministers'' meeting is set, say Rusk looks forward to meeting Gromyko there on Berlin, both sides meanwhile avoiding unilateral acts; if not, hope Gromyko will be there, or, if Gromyko says not, say other ways of resuming contact will be weighed. Open with the air corridor harassment, citing the Feb. 15 protests and the pledge against aggravating tensions, without long debate, ending that the volatile corridors show the West right to put access first; then press for an accommodation as the President suggested to Adzhubei.'
+    n: '[FRUS 1961–63, XIV, doc. 309](https://history.state.gov/historicaldocuments/frus1961-63v14/d309) (Mar. 1, 6:01 p.m.; repeated to Paris, London, Bonn and Berlin; n.2: the memorandum sent in draft Feb. 23 and amended Feb. 27). Made public: FRUS 1961–63, XIV (1993). Names: Thompson, Gromyko, Rusk, Adzhubei.'
+    tags: [name:thompson-llewellyn-e, name:gromyko-andrei, name:rusk-dean, name:adzhubei-aleksei, a:place:geneva, a:place:berlin]
+  - id: cal.1962-03-01.berlin-and-vienna-7
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T23:01Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-03-01.berlin-and-vienna-2
+    c: 'The instruction: the United States is serious, and serious talk starts when neither expects the other simply to accept its view; no basis for systematic negotiation yet exists; the Soviets seem to drop earlier hints of a formula for an arrangement between them and the West, not East Germany; do they give up on a Berlin accommodation? Start with access; the International Access Authority is most useful, variants open to discussion, and would have avoided the corridor incidents, and Moscow, disliking it, should give ideas beyond "respect for GDR sovereignty"; the West does not ask Soviet signature on occupation rights, only acceptance of the Western presence. Hand Gromyko the memorandum; draw out any new flexibility and report it.'
+    n: '[FRUS 1961–63, XIV, doc. 309](https://history.state.gov/historicaldocuments/frus1961-63v14/d309). Made public: FRUS 1961–63, XIV (1993). Names: Gromyko.'
+    tags: [name:gromyko-andrei, a:polity:us, a:polity:ddr, a:place:berlin, a:place:moscow]
+  - id: cal.1962-03-01.berlin-and-vienna-8
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T23:48Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-03-01.berlin-and-vienna-2
+    c: 'Rusk to Thompson, supplementary: doubts about Soviet intentions, their agitating of air access disturbing, though they have stopped short of escalation; Rusk assumes partly to press the talks, and presumably tied to the campaign for a mid-March summit; no softening to threats. Objectives: warn of the harassment''s implications; avoid a break before Rusk sees Gromyko at Geneva; keep probing for flexibility, above all on the Access Authority and passing over legal status; turn Soviet thinking to the arrangement the President suggested to Adzhubei.'
+    n: '[FRUS 1961–63, XIV, doc. 310](https://history.state.gov/historicaldocuments/frus1961-63v14/d310) (Mar. 1, 6:48 p.m.). Made public: FRUS 1961–63, XIV (1993). Names: Rusk, Thompson, Gromyko, Adzhubei, Kennedy.'
+    tags: [name:rusk-dean, name:thompson-llewellyn-e, name:gromyko-andrei, name:adzhubei-aleksei, name:kennedy-john-f, a:place:geneva]
+  - id: cal.1962-03-01.berlin-and-vienna-9
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T23:48Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union, france]
+    part_of: cal.1962-03-01.berlin-and-vienna-8
+    c: 'Rusk: French intransigence will go on, and within the present framework of talks France''s condition for joining cannot be met, a difficulty for Four-Power meetings. The Soviets will likely publish the papers, and the United States is ready to publish its own; Washington plans a public campaign for the International Access Authority, no all-Berlin solution having its appeal, without destroying any chance the Soviets would modify it, or, refusing it, find it best to drop the Free City as the West dropped the Authority.'
+    n: '[FRUS 1961–63, XIV, doc. 310](https://history.state.gov/historicaldocuments/frus1961-63v14/d310). Made public: FRUS 1961–63, XIV (1993). Names: Rusk, Thompson.'
+    tags: [name:rusk-dean, name:thompson-llewellyn-e, a:polity:fr, a:polity:us, a:place:washington, a:polity:ussr]
+  - id: cal.1962-03-01.berlin-and-vienna-10
+    when: Mar. 1
+    date: '1962-03-01'
+    time: 1962-03-01T23:48Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-03-01.berlin-and-vienna-8
+    c: 'Rusk: if fitting, probe what Adzhubei on a personal basis seemed to imply, Soviet interest in an International Commission for access, other governments not having had the full talk; explain that the West wants to deal with facts, not argue status; for now Washington is reluctant to have all-Berlin confederation raised, and do not use the earlier contingency instructions. At the President''s wish: the insistence on access reflects that nothing else can be worked out without it; the restatements are not disinterest in a settlement; Moscow''s position raises doubt that it seeks agreement, but if it is interested Washington will pursue informal bilateral talks on wider subjects, with strong access and basic West Berlin rights, high authority stressed.'
+    n: '[FRUS 1961–63, XIV, doc. 310](https://history.state.gov/historicaldocuments/frus1961-63v14/d310) (the last paragraph drafted in the White House). Made public: FRUS 1961–63, XIV (1993). Names: Rusk, Thompson, Adzhubei, Kennedy.'
+    tags: [name:rusk-dean, name:thompson-llewellyn-e, name:adzhubei-aleksei, name:kennedy-john-f, a:place:washington, a:place:moscow, a:place:west-berlin]
+  - id: cal.1962-03-01.greece
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: greece
+    also: [turkey, europe-and-the-alliance]
+    c: 'Rusk receives the NATO mission on Greece and Turkey (Faure, Ferguson and von Mangoldt; also present Kohler, Miner, Vincent, Habermeier, Abrams, Kupinsky, White and Schiff). Ferguson: it cannot judge whether to push them to meet NATO force goals, or single them out for special aid, though they would need it; Turkey''s economic needs are agreed, but Greece needs "unorthodox" aid for two or three years. Von Mangoldt: Greece''s capital market is limited; loans should cover more than foreign exchange; the mission understands the end of U.S. grants. Ferguson: Greece may need $20 to 30 million a year in 1963 and 1964; after European Investment Bank help and without a quick military build-up; Greece could raise drachmas by cutting defense, which the mission will not advise. Kohler suggests reporting minimum needs though unguaranteed. Von Mangoldt: Turkey about $300 million a year from 1963.'
+    n: '[FRUS 1961–63, XVI, doc. 327](https://history.state.gov/historicaldocuments/frus1961-63v16/d327). n.1: the Mission, authorized at Oslo, May 8–10, 1961, was told on Dec. 13–15 to report by Apr. 1, 1962. Made public: FRUS 1961–63, XVI (1994). Names: Rusk, Kohler, Miner.'
+    tags: [name:rusk-dean, name:kohler-foy-d, name:miner-robert-g, ok:name-untagged, a:polity:gr, a:polity:tr]
+  - id: cal.1962-03-01.greece-2
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: greece
+    also: [turkey, europe-and-the-alliance]
+    part_of: cal.1962-03-01.greece
+    c: 'Faure asks NATO''s role: military aid perhaps within NATO, economic outside; Rusk prefers that, with OECD or other bodies and the member governments acting. Von Mangoldt: a NATO observer in a consortium would trouble the neutrals. Faure wants a formula showing NATO''s interest; that NATO should take full note of each military burden; Kohler: the Secretary-General is to see the resolution carried out. Ferguson: Greeks and Turks would feel deceived if earlier resolutions were repeated; Rusk hopes delegates accept the report for their governments too. Rusk expects a gap between results and Greek and Turkish hopes; Ferguson thinks the United States can fund Greece beyond foreign exchange. Rusk would prepare Greece for commitments by NATO governments outside NATO, keep channels open for a month, and have Tuthill in Paris the contact.'
+    n: '[FRUS 1961–63, XVI, doc. 327](https://history.state.gov/historicaldocuments/frus1961-63v16/d327). Made public: FRUS 1961–63, XVI (1994). Names: Rusk, Kohler, Tuthill.'
+    tags: [name:rusk-dean, name:kohler-foy-d, name:tuthill-john-w, ok:name-untagged, a:polity:us, a:polity:gr, a:place:paris, a:polity:tr]
+  - id: cal.1962-03-01.greece-3
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: greece
+    also: [turkey, europe-and-the-alliance]
+    part_of: cal.1962-03-01.greece
+    c: 'Rusk raises a NATO military fund. Faure: two funds are proposed, military and economic, the economic one, mainly for defense support, raised by Averoff at Oslo, but the Greeks never sent the memoranda they were to; Vincent thinks they meant military assistance and await the mission''s report. Greece appears to want a Special Fund joining military and economic aid, tied to NATO.'
+    n: '[FRUS 1961–63, XVI, doc. 327](https://history.state.gov/historicaldocuments/frus1961-63v16/d327). Made public: FRUS 1961–63, XVI (1994). Names: Rusk, Averoff.'
+    tags: [name:rusk-dean, name:averoff-tossizza-evangelos, ok:name-untagged, a:place:oslo, a:polity:gr]
+  - id: cal.1962-03-01.china-2
+    when: Mar. 1
+    date: '1962-03-01'
+    place: warsaw
+    thread: china
+    also: [taiwan]
+    part_of: cal.1962-03-01.china
+    c: At the Warsaw talk Wang Bingnan notes serious disputes bearing on peace in the Far East, rehearses the prisoners question (a sovereign state cannot let criminals go unpunished) and U.S. "occupation" of Taiwan, charges the United States holds some Chinese, distinguishes civilians from convicts; urges a serious reappraisal; attacks coercion over China's U.N. seat and Tibet, the U.N.'s finding of aggression in Korea, where the United States, now preparing nuclear war, was the aggressor, eight serious warnings on intrusions, war in Vietnam, wrecking the Laos agreement; relations are badly worse but could improve, the key being withdrawal from Taiwan.
+    n: '[FRUS 1961–63, XXII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v22/d87). Made public: FRUS 1961–63, XXII (1996). Names: Wang Bingnan, Cabot.'
+    tags: [name:wang-bingnan, name:cabot-john-m, a:place:warsaw, a:polity:roc, a:polity:us, a:polity:prc, a:place:tibet, a:polity:la]
+  - id: cal.1962-03-01.china-3
+    when: Mar. 1
+    date: '1962-03-01'
+    place: warsaw
+    thread: china
+    also: [taiwan]
+    part_of: cal.1962-03-01.china
+    c: 'Cabot presses the agreed announcement of 1955 and the detained civilians, asks names of any Chinese wishing to return who could not, cites Powers''s release, answers on Taiwan and on Southeast Asia; most governments do not hold the Peking regime the legal government of China, which came to and keeps power by force; denies jubilation at the Communist entry to Shanghai and master-slave ties with Chiang. Wang: how free is the United States if "progressive" organizations may not exist? Cabot: the constitution guarantees peaceful political activity. A friendly enough end; next meeting Apr. 5.'
+    n: '[FRUS 1961–63, XXII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v22/d87). Made public: FRUS 1961–63, XXII (1996). Names: Cabot, Wang Bingnan, Powers, Chiang Kai-shek.'
+    tags: [name:cabot-john-m, name:wang-bingnan, name:powers-francis-gary, name:chiang-kai-shek, a:polity:roc, a:place:peking, a:polity:prc, a:place:shanghai, a:polity:us]
+  - id: cal.1962-03-01.laos
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: laos
+    c: 'Harriman to Brown, in a personal letter: do not face the President with a choice between losing Laos to the Communists and American combat troops, a decision not to be asked in advance; "start skating"; the question is how, not whether, to form a coalition under Souvanna with a fair chance, needing strong Vientiane political and FAR elements. Washington cannot instruct how, knowing the responsibility this lays on Brown; Brown and the country team alone can. Brown seems to want Souvanna settled before talking to Vientiane politicians and soldiers, openly or covertly; start now, the talks perhaps yielding terms to win their support.'
+    n: '[FRUS 1961–63, XXIV, doc. 302](https://history.state.gov/historicaldocuments/frus1961-63v24/d302). Made public: FRUS 1961–63, XXIV (1994). Names: Harriman, Brown, Souvanna Phouma, Kennedy.'
+    tags: [name:harriman-w-averell, name:brown-winthrop-g, name:souvanna-phouma, name:kennedy-john-f, a:polity:la, a:place:vientiane, a:place:washington]
+  - id: cal.1962-03-01.laos-2
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: laos
+    part_of: cal.1962-03-01.laos
+    c: 'Harriman: Phoumi has got away with affronts to Brown; admires Brown''s dignity and firmness, but Brown may need to be more assertive with Phoumi and the government, above all when they do not ask or disregard advice; action, even if it fails in part, beats letting things slide. Harriman will back any action toward the President''s goal.'
+    n: '[FRUS 1961–63, XXIV, doc. 302](https://history.state.gov/historicaldocuments/frus1961-63v24/d302). Made public: FRUS 1961–63, XXIV (1994). Names: Harriman, Brown, Phoumi, Kennedy.'
+    tags: [name:harriman-w-averell, name:brown-winthrop-g, name:phoumi-nosavan, name:kennedy-john-f]
+  - id: cal.1962-03-01.testing-23
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: testing
+    also: [britain]
+    c: 'Ormsby Gore''s memorandum on a test ban: the President wants a modified treaty when Geneva meets Mar. 14, without controls on test preparations. It should look reasonable and acceptable to a Soviet side meaning to agree, and be livable if they did; no time for a new draft, nor to drop the 1958 experts'' report; meet the main Russian objections to April 1961, which are four: moratorium, administrator, control posts and inspection quota.'
+    n: '[FRUS 1961–63, VII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v07/d142) (enclosure). Made public: FRUS 1961–63, VII (1995). Names: Ormsby Gore, Kennedy.'
+    tags: [name:ormsby-gore-david, name:kennedy-john-f, a:place:geneva, a:polity:ussr]
+  - id: cal.1962-03-01.testing-24
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: testing
+    also: [britain]
+    part_of: cal.1962-03-01.testing-23
+    c: 'Ormsby Gore: best drop the moratorium, comprehensive from signature, the added risk of small clandestine underground tests not changing the balance; else accept the Russian five years. No troika, but an administrator on the arrangement accepted in October for the Acting Secretary-General, awkward for the Russians to oppose. Control posts: accept the Russian 15, should the experts'' grid allow, against the 19 proposed, 17 once offered. Inspections: take the Russian 3 veto-free a year, plus requests, not to be unreasonably refused, for further ones, refusal a breach; or 5. Were reasonable requests refused, the powers could withdraw; signing Russians would probably abide, and small undetected tests would hardly shift the nuclear balance. The draft would meet two points fully, seem to meet a third, and be reasonable on the fourth, costing Western security little.'
+    n: '[FRUS 1961–63, VII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v07/d142) (enclosure). Made public: FRUS 1961–63, VII (1995). Names: Ormsby Gore.'
+    tags: [name:ormsby-gore-david, a:polity:ussr]
+  - id: cal.1962-03-01.cuba-3
+    when: Mar. 1
+    date: '1962-03-01'
+    place: washington
+    thread: cuba
+    also: [robert-kennedy]
+    follows:
+      - cal.1962-02-26.cuba-6
+    c: The Special Group agrees that for March, April and May the immediate aim is intelligence, other actions inconspicuous and consistent with an overt policy of isolating Castro and neutralizing his influence in the hemisphere; a review at the end of May decides the next phase. Lansdale is to report to the President through the Special Group, augmented by the Attorney General and the Chairman of the Joint Chiefs, which gives policy guidance and monitors.
+    n: '[FRUS 1961–63, X, doc. 309](https://history.state.gov/historicaldocuments/frus1961-63v10/d309). Made public: FRUS 1961–63, X (1997). Names: Lansdale, Castro, Lemnitzer, Robert F. Kennedy.'
+    tags: [name:lansdale-edward-g, name:castro-fidel, name:lemnitzer-lyman-l, name:kennedy-robert-f]
+  - id: cal.1962-03-01.afghanistan
+    when: Mar. 1
+    date: '1962-03-01'
+    place: kabul
+    thread: afghanistan
+    also: [pakistan, soviet-union]
+    c: 'Bowles with Prime Minister Daud, an hour and a quarter: the administration reassesses Asia and the Middle East; commitments to Pakistan must be honored, the weight of military and economic aid perhaps changing. Speaking of Afghan devotion to neutrality and history''s hard lessons, Bowles raises Iranian transit routes and help with the second five-year plan if Afghan independence looks safe; concern at the many Russians, no wish to bid against Moscow, and, by Bowles''s own conviction, pressures may rise though Afghans mean not to let the Soviets take advantage. Daud on Pakistan and Pushtunistan; Bowles on U.S. influence there and Soviet aims.'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (telegram 529, Mar. 3, 2 p.m.). Made public: FRUS 1961–63, XIX (1996). See [[cal.1962-02-27.afghanistan]]. Names: Bowles, Daud.'
+    tags: [name:bowles-chester, name:daud-mohammed, a:polity:pk, a:place:moscow, a:polity:ir]
+  - id: cal.1962-03-01.afghanistan-2
+    when: Mar. 1
+    date: '1962-03-01'
+    place: kabul
+    thread: afghanistan
+    also: [pakistan]
+    part_of: cal.1962-03-01.afghanistan
+    c: 'Daud to Bowles: neutrality is best; American military aid to Pakistan since 1955 upset the balance; Iranian cooperation good but the Pakistan route vital; Pushtunistan is life and death, Pakistani pressure unbearable, American arms used against it having driven Afghanistan to Moscow after refusal of U.S. military help. Pakistan''s acts, from Ayub''s conceit, provoke; Kabul concedes no fault, its principles unchanged; the partial border opening made from appreciation of U.S. help; time heals, but Pakistan will provoke whoever rules; Iran''s route still cheaper; aid magnitude asked a year ago, unanswered.'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (telegram 529, Mar. 3, 2 p.m.) ("These problems cannot be solved by conceit or force"). Made public: FRUS 1961–63, XIX (1996). Names: Ayub, Bowles, Daud.'
+    tags: [name:daud-mohammed, name:bowles-chester, name:ayub-khan-mohammad, a:polity:pk, a:polity:af, a:place:moscow, a:place:kabul, a:polity:ir]
+  - id: cal.1962-03-01.afghanistan-3
+    when: Mar. 1
+    date: '1962-03-01'
+    place: kabul
+    thread: afghanistan
+    also: [pakistan, soviet-union]
+    part_of: cal.1962-03-01.afghanistan
+    c: 'Bowles to Daud: U.S. influence on Pakistan is marginal and aid buys no orders; reopen the Pakistan route gradually. Daud, asked Moscow''s aims, sidesteps: Soviet conduct so far above reproach, no program against Afghan independence will be taken, military imbalance draining resources. Bowles: today''s Russians are far more skillful than the czars''; a common market and arms control among Afghanistan, Pakistan, Iran, even India might ease tensions, as with France and Germany. Daud responds with surprising sympathy.'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (telegram 529, Mar. 3, 2 p.m.). Made public: FRUS 1961–63, XIX (1996). Names: Bowles, Daud.'
+    tags: [name:bowles-chester, name:daud-mohammed, a:polity:pk, a:place:moscow, a:polity:af, a:polity:ir, a:polity:in, a:polity:fr]
+  - id: cal.1962-03-01.afghanistan-4
+    when: Mar. 1
+    date: '1962-03-01'
+    place: kabul
+    thread: afghanistan
+    also: [pakistan, soviet-union]
+    c: 'Bowles with Finance Minister Malikyar, chiefly on the Helmand valley, farms averaging 50 acres a family: Malikyar wants projects finished, machinery, fertilizer, power and settlers; Shahbehar interests him for transit, though Bandar Abbas has advantages; the Pakistan route must reopen. Bowles cannot control Pakistan; U.S. help to the five-year plan, not a race with Moscow: were the Soviet presence stabilized and relations with Pakistan businesslike, Bowles would recommend help to Afghan free choice. Malikyar: Afghanistan will never submit to pressure, has given its development plans and would welcome help.'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (telegram 529, Mar. 3, 2 p.m.). Made public: FRUS 1961–63, XIX (1996). Names: Bowles, Malikyar.'
+    tags: [name:bowles-chester, name:malikyar-abdullah, a:polity:pk, a:place:moscow, a:polity:af]
+  - id: cal.1962-03-01.afghanistan-5
+    when: Mar. 1
+    date: '1962-03-01'
+    place: kabul
+    thread: afghanistan
+    also: [soviet-union]
+    c: 'Bowles with Yusuf, Minister of Mines: the second five-year plan''s financing; Kabul asks how much U.S. aid it can count on. Bowles gives the criteria for long-term, modified or project commitments, on the transit routes, and warns of dependence on the Soviets, whose low-gear but massive approach, unique in the world, may end in absorption; Yusuf stresses independence and explains why Afghanistan shuns alliances.'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (telegram 529, Mar. 3, 2 p.m.). Made public: FRUS 1961–63, XIX (1996). Names: Bowles, Yusuf.'
+    tags: [name:bowles-chester, name:yusuf-mohammed, a:place:kabul, a:polity:af, a:polity:ussr]
+  - id: cal.1962-03-01.congo-4
+    when: Mar. 1
+    date: '1962-03-01'
+    place: brussels
+    thread: congo
+    c: MacArthur with Spaak; MacArthur proposes to Rothschild a draft letter to Union Minière.
+    n: '[FRUS 1961–63, XX, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v20/d212) (n.4: telegram 1586; ¶3 and its close). Made public: FRUS 1961–63, XX (1994). Names: MacArthur, Rothschild, Spaak.'
+    tags: [name:macarthur-douglas-ii, name:spaak-paul-henri, name:robert-rothschild, a:polity:zr]
+  - id: cal.1962-03-01.congo-5
+    when: Mar. 1
+    date: '1962-03-01'
+    place: leopoldville
+    thread: congo
+    c: Gullion, alarmed at the widening gap between Tshombe and Adoula and the lack of progress on Kitona, urges efforts to bring them together; recommends trying for the 75% escrow plan, and if Belgium and Union Minière refuse over Tshombe's objections, the course set out before.
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (n.2 and n.3: telegram 2207 from Léopoldville). Made public: FRUS 1961–63, XX (1994). Names: Adoula, Gullion, Tshombe.'
+    tags: [name:gullion-edmund-a, name:tshombe-moise, name:adoula-cyrille, a:place:kitona, a:polity:be]
   - id: cal.1962-03-02.testing
     when: Mar. 2
     date: '1962-03-02'
@@ -736,13 +1140,13 @@ entries:
     thread: testing
     follows:
       - cal.1962-03-02.robert-kennedy
-    c: Television address.{2} Atmospheric tests to resume in late April, absent a treaty with inspection.{3}
+    c: Television address.{2} Atmospheric tests to resume in late April, absent a treaty with inspection.{3} Kennedy that day, after the National Security Council's review, authorizes the AEC and Defense to test in the atmosphere over the Pacific from late April for two to three months, only what cannot be done underground; reviews the Soviet series; and says the United States with Britain will again offer at Geneva a comprehensive test ban, with new modifications.{4}
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Radio and Television Address to the American People: "Nuclear Testing and Disarmament", [1962 Pub. Papers 186](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=246) (Mar. 2, 1962). [[w.fursenko-one-hell-of-a]], 155; [[w.sorensen-kennedy]], 623–24; [[w.poole-joint-chiefs-of-staff]], 98; [[w.akten-zur-auswartigen-politik]], no. 65, 345 n.12 (the announcement of renewed atmospheric tests). After [[cal.1962-03-02.robert-kennedy|Robert Kennedy''s talk with Bolshakov]], hours before the address. [[w.ddf-1962]], I, no. 136, 443 and n.1. [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 364. [[w.ddf-1962]], I, no. 94, 308 n.1. See [[cal.1961-09-01.testing]].'
+    n: '[FRUS 1961–63, VII, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v07/d143); [FRUS 1961–63, V, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v05/d166). Radio and Television Address to the American People: "Nuclear Testing and Disarmament", [1962 Pub. Papers 186](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=246) (Mar. 2, 1962). [[w.fursenko-one-hell-of-a]], 155; [[w.sorensen-kennedy]], 623–24; [[w.poole-joint-chiefs-of-staff]], 98; [[w.akten-zur-auswartigen-politik]], no. 65, 345 n.12 (the announcement of renewed atmospheric tests). After [[cal.1962-03-02.robert-kennedy|Robert Kennedy''s talk with Bolshakov]], hours before the address. [[w.ddf-1962]], I, no. 136, 443 and n.1. [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 364. [[w.ddf-1962]], I, no. 94, 308 n.1. See [[cal.1961-09-01.testing]].'
     src:
-      c: c5b98c93
+      c: 5da4adff
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=246: 2, 3'
         - 'w.fursenko-one-hell-of-a 155: 2, 3'
@@ -753,7 +1157,9 @@ entries:
         - 'w.hsca-final-report 27: 2, 3'
         - 'w.ddf-1962 I, no. 94, 308 n.1: 2, 3'
         - 'w.beschloss-crisis-years 364: 2, 3'
-    tags: [name:kennedy-john-f]
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d143: 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d166: 4'
+    tags: [name:kennedy-john-f, a:polity:us, a:polity:uk, a:place:geneva, a:polity:ussr]
   - id: cal.1962-03-02.robert-kennedy
     when: Mar. 2
     date: '1962-03-02'
@@ -1212,9 +1618,238 @@ entries:
     place: washington
     thread: west-new-guinea
     also: [netherlands]
-    c: Luns calls on Kennedy at the White House.
-    n: '[FRUS 1961–63, XXIII, doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v23/d243). Made public: FRUS 1961–63, XXIII (1994). Names: Luns, Kennedy.'
-    tags: [name:luns-joseph-m-a-h, name:kennedy-john-f]
+    c: 'Luns calls on Kennedy at the White House (van Roijen, Tyler, John S. Rice and Beaudry present). Luns thanks Robert Kennedy for trying to arrange talks on West New Guinea; if Indonesia is sincere the Dutch will sit down to preliminary talks leading to negotiations, preferably at New York, with a link to the United Nations. They have evidence Indonesia means to attack about Apr. 1 and must protect the 18,000 Dutch: the Cabinet has decided to send two destroyers and two submarines from the Caribbean, through the Panama Canal, by Mar. 25, the carrier *Karel Doorman* held back.'
+    n: '[FRUS 1961–63, XXIII, doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v23/d244) (4:45 to 5:50 p.m., from the President''s Appointment Book); [FRUS 1961–63, XXIII, doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v23/d243) (editorial note). Made public: FRUS 1961–63, XXIII (1994). Names: Luns, Kennedy, Robert F. Kennedy, Rusk, McNamara, Tyler, John S. Rice, Beaudry, van Roijen.'
+    tags: [name:luns-joseph-m-a-h, name:kennedy-john-f, name:kennedy-robert-f, name:rusk-dean, name:mcnamara-robert-s, name:tyler-william-r, name:rice-john-s, name:beaudry-robert-m, name:roijen-jean-herman-van, a:place:west-new-guinea, a:polity:id, a:place:new-york-city, a:place:caribbean, a:polity:pa]
+    aliases: [cal.1962-03-02.west-new-guinea-6]
+  - id: cal.1962-03-02.united-nations
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-02T19:56Z
+    place: washington
+    thread: united-nations
+    follows:
+      - cal.1962-03-01.united-nations
+    c: Rusk meets Hoffman and Gardner, from 2:56 to 3:28 p.m.; Hoffman leaves the letter of Mar. 1. No record of the talk is found.
+    n: '[FRUS 1961–63, IX, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v09/d196) (n.0, from Rusk''s Appointment Books). Made public: FRUS 1961–63, IX (1995). Names: Rusk, Hoffman, Gardner.'
+    tags: [name:rusk-dean, name:hoffman-paul-g, name:gardner-richard-n]
+  - id: cal.1962-03-02.vietnam-diplomacy
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: vietnam-diplomacy
+    also: [canada]
+    c: 'Heeney, waiting to see the Under Secretary, tells Edward Rice (Rettie and Hubbard present) that telling the U.S. embassy in Ottawa to argue that one party''s breach frees the other was fruitless: External Affairs finds no legal ground; the ICC''s law is already Byzantine. Heeney shares U.S. anxieties and would accept the judgement if Washington thought only men and materiel above the Geneva limits could save Vietnam, but sees no point in legalisms; a double citation is probably best, Hooton in Saigon thinking the subversion issue can leave the Legal Committee by mid-March. Open deliveries in downtown Saigon, for morale, trouble the ICC, though the materiel may do as much for morale as anything. Rice, knowing too little of the law, will ask Chayes, and does.'
+    n: '[FRUS 1961–63, II, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v02/d97). Made public: FRUS 1961–63, II (1990). Names: Heeney, Rice, Rettie, Hubbard, Chayes.'
+    tags: [name:heeney-arnold-d-p, name:rice-edward-e, name:e-r-rettie, name:hubbard-wharton-d, name:chayes-abram, a:place:ottawa, a:place:washington, a:place:geneva, a:place:saigon]
+  - id: cal.1962-03-02.soviet-union
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-03T03:19Z
+    place: washington
+    thread: soviet-union
+    also: [yugoslavia, trade]
+    c: 'State to Kennan on Yepishev''s Feb. 21 remarks, interesting but not persuasive: by better trade the Soviets mean credits, as Lend-Lease talks in early 1960 showed, a step, perhaps, toward better politics, as before the 1939 Nazi-Soviet pact; but Berlin, Laos and disarmament are long debated, and Moscow can hardly think legislative barriers fall before political relations improve, above all on Berlin. Settling major issues would help trade and might lift barriers, though the Soviets, trading bilaterally, have little American importers want, the two economies and their ways of trade limiting it.'
+    n: '[FRUS 1961–63, V, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v05/d164) (Mar. 2, 10:19 p.m.). Made public: FRUS 1961–63, V (1998). Names: Kennan, Yepishev.'
+    tags: [name:kennan-george-f, name:yepishev-a-a, a:place:berlin, a:polity:la, a:place:moscow]
+  - id: cal.1962-03-02.soviet-union-2
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-03T03:19Z
+    place: washington
+    thread: soviet-union
+    also: [yugoslavia]
+    part_of: cal.1962-03-02.soviet-union
+    c: 'State: Kennan rightly told Yepishev the United States does not plot internal change in Russia; Khrushchev is effectively in charge and American policy rests on that, not on hopes of change. Whether and when to see Yepishev is left to Kennan, who may comment in this sense after returning to Belgrade, but need not seek a talk before Mar. 5.'
+    n: '[FRUS 1961–63, V, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v05/d164). Made public: FRUS 1961–63, V (1998). Names: Kennan, Yepishev, Khrushchev.'
+    tags: [name:kennan-george-f, name:yepishev-a-a, name:khrushchev-nikita-s, a:polity:us, a:polity:ussr, a:place:belgrade]
+  - id: cal.1962-03-02.soviet-union-3
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: soviet-union
+    c: 'CIA weekly: Khrushchev''s return to Moscow may end a time of searching for ways forward; in six weeks at Sochi Khrushchev apparently readied the Mar. 5 plenum report, a new farm program expected, consulted many colleagues, and may have decided on Molotov and the antiparty group. Many ambassadors, those to London, Washington, Paris and Rome among them, stay in Moscow; the ambassador to Laos returned unexpectedly Feb. 20, and Pushkin did not return to Geneva Feb. 19: many topics seem under review. Thompson: foreign policy nears a crossroads, Vietnam turning on the Laos talks, disarmament and Berlin, any of which could move policy toward the West and China.'
+    n: '[FRUS 1961–63, V, doc. 165](https://history.state.gov/historicaldocuments/frus1961-63v05/d165) (Current Intelligence Weekly Review, CIA Office of Current Intelligence, Mar. 2). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Molotov, Pushkin, Thompson.'
+    tags: [name:khrushchev-nikita-s, name:molotov-vyacheslav-mikhailovich, name:pushkin-georgiyi-maksimovich, name:thompson-llewellyn-e, a:place:moscow, a:place:sochi, a:place:london, a:place:washington, a:place:paris, a:place:rome, a:polity:la, a:place:geneva, a:place:berlin, a:polity:prc]
+  - id: cal.1962-03-02.testing-5
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    c: 'CIA: Moscow speaks indecisively to the West. Khrushchev''s Feb. 21 letter dropped the cordial tone, charging the United States is not set on agreement and seeks a foreign ministers'' meeting to dull reaction to Western tests, and soldiers on Red Army Day took a harsher one; Khrushchev still seeks a summit commitment, using Western coolness for propaganda to justify testing again, yet publicized quick congratulations on Glenn''s flight and the offer of space cooperation, left a foreign ministers'' meeting open and has not said he will go to Geneva regardless. New disarmament and European security proposals are expected; the July Moscow peace and disarmament congress suggests a coexistence line this spring, with effect on Sino-Soviet ties.'
+    n: '[FRUS 1961–63, V, doc. 165](https://history.state.gov/historicaldocuments/frus1961-63v05/d165) (Current Intelligence Weekly Review, CIA Office of Current Intelligence, Mar. 2). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Glenn.'
+    tags: [name:khrushchev-nikita-s, name:glenn-john-h-jr, a:place:moscow, a:polity:us, a:place:geneva]
+  - id: cal.1962-03-02.berlin-and-vienna-3
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union, east-germany]
+    c: 'CIA: the summit campaign overshadows Berlin, but Moscow may have new decisions: Khrushchev met two days with Ulbricht''s delegation, the Feb. 28 communiqué, mainly economic, backing the East German regime and noting only an exchange of views on a peace treaty and West Berlin, probably a coordinated line, and, after the aggressive acts on access, a sign the bloc will press forward. After a four-day holiday pause flights in the corridors resumed, asserting a right without a showdown.'
+    n: '[FRUS 1961–63, V, doc. 165](https://history.state.gov/historicaldocuments/frus1961-63v05/d165) (Current Intelligence Weekly Review, CIA Office of Current Intelligence, Mar. 2). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Ulbricht.'
+    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, a:place:berlin, a:place:moscow, a:place:west-berlin]
+  - id: cal.1962-03-02.berlin-and-vienna-4
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union, east-germany]
+    part_of: cal.1962-03-02.berlin-and-vienna-3
+    c: 'CIA: the Soviet notes of Feb. 26 on the West German customs law, coinciding with Bonn''s reply to the Dec. 27 memorandum, look to wedge Bonn from its allies. Soviet diplomats in Vienna plant reports that for bilateral talks Khrushchev would give Adenauer West Berlin in the Federal Republic, an access corridor, Ulbricht''s removal and the end of the wall, for a peace treaty, recognition of East Germany and the division of Berlin; meanwhile Thompson''s talks will likely stagnate.'
+    n: '[FRUS 1961–63, V, doc. 165](https://history.state.gov/historicaldocuments/frus1961-63v05/d165) (Current Intelligence Weekly Review, CIA Office of Current Intelligence, Mar. 2). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Adenauer, Ulbricht, Thompson.'
+    tags: [name:khrushchev-nikita-s, name:adenauer-konrad, name:ulbricht-walter, name:thompson-llewellyn-e, a:place:bonn, a:place:vienna, a:place:west-berlin, a:polity:de, a:polity:ddr, a:place:berlin]
+  - id: cal.1962-03-02.china-moscow-2
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: china-moscow
+    also: [soviet-union]
+    c: 'CIA: the Soviet leaders may have decided on a new attack on the Albanians and by implication Peking: Pravda on Feb. 21 gave two pages to other parties'' support of the new program, rebutted through Engels Zhou Enlai''s charge that attacking a party is "un-Marxist", called for open criticism of Hoxha and Shehu, and reprinted Lenin on discipline; a commentator on Feb. 24 cited British Communists against factions. Khrushchev moves first to offset Chinese sway in Hanoi, Ponomarev, with Andropov, likely urging the Vietnamese to reject Mao''s challenge, as he was active in Khrushchev''s behind-the-scenes assault at the Romanian party congress of June 1960; factions, presumably settled for the Chinese in late 1960, are reopened, and Khrushchev may use them, perhaps at the plenum, as pretexts to criticize Peking openly.'
+    n: '[FRUS 1961–63, V, doc. 165](https://history.state.gov/historicaldocuments/frus1961-63v05/d165) (Current Intelligence Weekly Review, CIA Office of Current Intelligence, Mar. 2). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Zhou Enlai, Hoxha, Shehu, Ponomarev, Andropov, Mao.'
+    tags: [name:khrushchev-nikita-s, name:zhou-enlai, name:enver-hoxha, name:mehmet-shehu, name:ponomarev-boris-n, name:andropov-yuriy-vladimirovich, name:mao-zedong, a:place:peking, a:place:hanoi, a:polity:uk, a:polity:ro]
+  - id: cal.1962-03-02.testing-6
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-02T21:00Z
+    place: washington
+    thread: testing
+    also: [congress]
+    c: 'From 4 to 4:45 p.m. Kennedy briefs the bipartisan leaders on resuming atmospheric tests: McCone shows the Soviet results with charts, Harold Brown the four classes of U.S. tests (effects, advanced concepts, verification, systems), Seaborg the 2,000-kilometer outer space test and Johnston and Christmas Islands. Kennedy: Macmillan asked the delay from the night before; the only dissent from a head of state to take seriously is Japan''s, while England, France and Switzerland approve; no number of tests will be given, only types and total fallout. Anderson: the Soviets would accept the treaty but drag out talks; Kennedy: it is meant to be signed by the deadline. Vinson, McCormack, Mansfield, Dirksen and Hickenlooper all say the decision and way are right. Present also: Russell, Pastore, Fulbright, Saltonstall, Holifield, Price, Van Zandt, McNamara and McGeorge Bundy.'
+    n: '[FRUS 1961–63, VII, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v07/d143) (Seaborg, Journal, III, 243–44). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, McCone, Harold Brown, Seaborg, Macmillan, Anderson, Vinson, McCormack, Mansfield, Dirksen, Hickenlooper, McNamara, Bundy, Russell, Pastore, Fulbright, Saltonstall, Holifield, Price, Van Zandt.'
+    tags: [name:kennedy-john-f, name:mccone-john-a, name:brown-harold, name:seaborg-glenn-t, name:macmillan-harold, name:anderson-clinton-p, name:vinson-carl, name:mccormack-john-w, name:mansfield-mike, name:dirksen-everett, name:hickenlooper-bourke-b, name:mcnamara-robert-s, name:bundy-mcgeorge, name:russell-richard-b, name:pastore-john-o, name:fulbright-j-william, name:saltonstall-leverett, name:holifield-chet, name:melvin-price, name:van-zandt-james-e, a:polity:jp, a:polity:fr, a:polity:ch, a:polity:ussr]
+  - id: cal.1962-03-02.testing-7
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: testing
+    also: [britain]
+    c: 'Hood to Rusk: Macmillan held it not easy to open Geneva by retabling the April 1961 test ban draft, and had other ideas; Kennedy agreed not to tie tight to it and set experts to work with the British on a really good offer. Ormsby Gore and Bundy then discussed it, and the British Minister of State gave Arthur Dean copies of Wright''s Feb. 3 memorandum. Hood now puts the ambassador''s further memorandum as first thoughts for U.S. experts, urging that a modified proposal be worked out very soon, with a copy to Bundy.'
+    n: '[FRUS 1961–63, VII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v07/d142). Made public: FRUS 1961–63, VII (1995). Names: Hood, Rusk, Macmillan, Kennedy, Ormsby Gore, Bundy, Dean, Wright.'
+    tags: [name:hood-samuel, name:rusk-dean, name:macmillan-harold, name:kennedy-john-f, name:ormsby-gore-david, name:bundy-mcgeorge, name:dean-arthur-h, name:wright-michael-robert, a:place:geneva]
+  - id: cal.1962-03-02.foreign-aid
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: foreign-aid
+    c: 'Kennedy to Hamilton: concurs in Hamilton''s Feb. 9 proposal of liberal terms for development lending, for countries mobilizing their resources whose need is great and capacity to repay long-run; long-term, low-interest loans carry priority projects conventional finance would not meet, with flexibility, stricter for revenue-producing projects and short needs; a lending strategy joining foreign aid loans, the Export-Import Bank and the Inter-American Bank Trust Fund, and tied to international lenders; study consortia and their leadership, coordination and specialized agencies; recommendations to follow. Later issued as NSAM 130.'
+    n: '[FRUS 1961–63, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v09/d133) (n.0: NSAM 130, Mar. 2). Made public: FRUS 1961–63, IX (1995). Names: Kennedy, Hamilton.'
+    tags: [name:kennedy-john-f, name:hamilton-fowler]
+  - id: cal.1962-03-02.latin-america-costa-rica
+    when: Mar. 2
+    date: '1962-03-02'
+    place: san-jose-cr
+    thread: latin-america-costa-rica
+    c: 'Telles from San José: President-elect Orlich writes that he will ask $20 million in budget support; Borbón has discussed it and will ask $5 million or more to clear the slate to Apr. 30, with nothing to add to the Central Bank''s answers. The government is in great difficulty, having raised spending while its export prices fell; Orlich means to take hard steps, enforcing taxes; Congress''s irresponsibility is a prime cause of unbalanced budgets, and it is hoped the new one, where Orlich''s party has a majority of one, cooperates, though the new administration will need months to show results. Officials stress the urgency: until reforms can work, they say, it is printing money or foreign aid; the case is acute, worse than usual, though like ones have passed without disaster.'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d73). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Telles, Orlich, Borbón.'
+    tags: [name:telles-raymond-jr, name:orlich-bolmarcich-francisco-jose, name:borbon-castro-jorge, a:place:san-jose-cr]
+  - id: cal.1962-03-02.latin-america-costa-rica-2
+    when: Mar. 2
+    date: '1962-03-02'
+    place: san-jose-cr
+    thread: latin-america-costa-rica
+    part_of: cal.1962-03-02.latin-america-costa-rica
+    c: Telles recommends experts soon to study the fiscal situation, tax laws and enforcement and the budget's realism, to prevent a recurrence; the embassy is seeking the government's agreement; if asked of AID, speed; if the IMF, World Bank or others, support and hurry them. The study is limited, but should show the size of the problem and whether outside aid is needed.
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d73). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Telles.'
+    tags: [name:telles-raymond-jr]
+  - id: cal.1962-03-02.cuba
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: cuba
+    c: 'Lansdale sends the program review with the intelligence collection plan the Special Group asked for, on which to decide actions to overthrow Castro: CIA wants the first period run through July 1962, officers say at least six months more would go on the original timing if a decision on revolt waits; the plan commits U.S. intelligence assets to the maximum while seeming only to isolate Castro.'
+    n: '[FRUS 1961–63, X, doc. 309](https://history.state.gov/historicaldocuments/frus1961-63v10/d309) (Top Secret; eight copies, to Robert Kennedy, Taylor, Rusk, McNamara, McCone and Craig). Made public: FRUS 1961–63, X (1997). Names: Lansdale, Castro.'
+    tags: [name:lansdale-edward-g, name:castro-fidel]
+  - id: cal.1962-03-02.syria
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: syria
+    c: 'Talbot to McGhee, for the NSC Standing Group on Syria: the new government wants friendly ties though publicly neutralist; a parliamentary democracy with a freer economy would testify for free-world methods; help it without seeming to embrace it. Syria still seeks the last $5 million of a $40 million stabilization fund. A request for U.S. arms would be delicate (less Soviet reliance, without Israeli fears and an arms race); sound European governments quietly. Delegation visits are unsettled, and Knight has said no more aid is assured; Damascus was told there is no evidence Israel can yet draw water from Tiberias and Arab force would be strongly opposed.'
+    n: '[FRUS 1961–63, XVII, doc. 204](https://history.state.gov/historicaldocuments/frus1961-63v17/d204). Made public: FRUS 1961–63, XVII (1994). Names: Talbot, McGhee, Knight.'
+    tags: [name:talbot-phillips, name:mcghee-george-c, name:knight-ridgway-b, a:polity:sy, a:place:damascus, a:polity:il, a:polity:ussr]
+  - id: cal.1962-03-02.syria-2
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: syria
+    follows:
+      - cal.1962-03-02.syria
+    c: The NSC Standing Group discusses and agrees in general the paper "Efforts to Help Stabilize the New Syrian Government", and that State may consult friendly governments, taking Syria as eligible for U.S. military sales if it asks and need be; Strong attends for that item.
+    n: '[FRUS 1961–63, XVII, doc. 204](https://history.state.gov/historicaldocuments/frus1961-63v17/d204) (n.1, Record of Actions, Mar. 3). Made public: FRUS 1961–63, XVII (1994). Names: Strong.'
+    tags: [name:strong-robert-c, a:polity:sy]
+  - id: cal.1962-03-02.egypt
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: egypt
+    c: 'Rusk to Kennedy: despite Bowles''s and Badeau''s advice, do not invite Nasser for April; the political balance is unfavorable, doubts crystallized by the intemperate Feb. 22 speech after Bowles''s talks, showing higher priorities than better relations; an invitation in due course remains desirable in principle: reserve December, after the elections, and judge from the fall, mindful of Truman''s possible Israel visit in early November and the State visit tentatively set for Tito, already invited. Go on drawing the UAR closer step by step, to offer an alternative to reliance on the Sino-Soviet bloc, speed development and moderate extreme policies, differences private.'
+    n: '[FRUS 1961–63, XVII, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v17/d205). Made public: FRUS 1961–63, XVII (1994). Names: Rusk, Kennedy, Nasser, Bowles, Badeau, Truman, Tito.'
+    tags: [name:rusk-dean, name:kennedy-john-f, name:nasser-gamal-abdel, name:bowles-chester, name:badeau-john-s, name:truman-harry-s, name:tito-josip-broz, a:polity:il]
+  - id: cal.1962-03-02.west-new-guinea-4
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-03T01:34Z
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands]
+    c: State instructs Jones to tell Indonesia that the Dutch are willing to hold secret preliminary talks before a third party, not necessarily U Thant, both sides to avoid political or military pressure meanwhile.
+    n: '[FRUS 1961–63, XXIII, doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v23/d244) (and n.1 (telegram 987 to Djakarta, 8:34 p.m.)). Made public: FRUS 1961–63, XXIII (1994). Names: Jones, U Thant.'
+    tags: [name:jones-howard-p, name:u-thant, a:polity:id, a:polity:nl]
+  - id: cal.1962-03-02.west-new-guinea-5
+    when: Mar. 2
+    date: '1962-03-02'
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands]
+    follows:
+      - cal.1962-03-02.west-new-guinea-3
+    c: Later in the evening, after talking with Kennedy, Rusk has Luns agree to hold the naval reinforcement pending efforts to start talks; Luns will cable the Dutch Cabinet before its 10 a.m. meeting Mar. 3.
+    n: '[FRUS 1961–63, XXIII, doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v23/d244). Made public: FRUS 1961–63, XXIII (1994). Names: Rusk, Luns, Kennedy. Check: whether the Cabinet met as planned.'
+    tags: [name:rusk-dean, name:luns-joseph-m-a-h, name:kennedy-john-f, a:polity:id]
+    time_range:
+      - 1962-03-02T23:00Z
+      - 1962-03-03T04:00Z
+  - id: cal.1962-03-02.west-new-guinea-8
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-02T21:45Z
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands]
+    part_of: cal.1962-03-02.west-new-guinea-3
+    c: 'Kennedy fears the ships give Indonesia an excuse to refuse talks, which must get their chance, and Indonesia would be reluctant to break off talks the United States had any part in; publishing the decision would be most unfortunate, a formal announcement senseless now; Kennedy will ask Rusk and McNamara whether the ships can pass the Canal unnoticed. Luns agrees on the risk, but the government must protect the Dutch or answer for a massacre, and crewmen writing home and questions in Parliament make secrecy impossible. Van Roijen: defenses must stay up lest Sukarno be tempted; Kennedy understands, but with talks under way an attack would be very hard.'
+    n: '[FRUS 1961–63, XXIII, doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v23/d244). Made public: FRUS 1961–63, XXIII (1994). Names: Luns, Kennedy, Rusk, McNamara, van Roijen, Sukarno.'
+    tags: [name:luns-joseph-m-a-h, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:roijen-jean-herman-van, name:sukarno, a:polity:id, a:polity:us]
+  - id: cal.1962-03-02.west-new-guinea-7
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-02T21:45Z
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands]
+    part_of: cal.1962-03-02.west-new-guinea-3
+    c: 'Kennedy urges a broad view of the free world''s position in Asia: the United States is not indifferent to Dutch difficulties, but this is not a basic cold war issue, and it has no confidence in Sukarno; an Indonesian war would greatly improve Communist chances, a disaster that would force the United States out of Vietnam, and Robert Kennedy says Indonesian Communists make much of West New Guinea. Luns: self-determination is the same as in West Berlin; van Roijen: the Dutch cannot sacrifice the Papuans and keep their honor. Kennedy: the first moral obligation is to stop Communist gains; West Berlin is essential to Europe and the United States; strategically West New Guinea matters little.'
+    n: '[FRUS 1961–63, XXIII, doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v23/d244). Made public: FRUS 1961–63, XXIII (1994). Names: Luns, Kennedy, Robert F. Kennedy, van Roijen, Sukarno.'
+    tags: [name:luns-joseph-m-a-h, name:kennedy-john-f, name:kennedy-robert-f, name:roijen-jean-herman-van, name:sukarno, a:polity:us, a:place:west-new-guinea, a:place:west-berlin]
+  - id: cal.1962-03-02.west-new-guinea-9
+    when: Mar. 2
+    date: '1962-03-02'
+    time: 1962-03-02T21:45Z
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands]
+    part_of: cal.1962-03-02.west-new-guinea-3
+    c: 'Luns sets out at length the Papuans'' evolution and the need to heed their wishes; Kennedy asks whether talks can reach agreement; Luns is pessimistic, van Roijen sees parts open to it and an interim transfer of administration needed. The Attorney General, Kennedy says, found much sympathy for the Netherlands in Indonesia; settled, the Dutch could play a useful part in the Pacific. Kennedy: looking too hard at the Papuans risks forgetting other obligations in Asia and Europe; there are potential wars enough, and the United States will not become directly involved. Van Roijen: the chief thing is to get talks started.'
+    n: '[FRUS 1961–63, XXIII, doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v23/d244). Made public: FRUS 1961–63, XXIII (1994). Names: Luns, Kennedy, Robert F. Kennedy, van Roijen.'
+    tags: [name:luns-joseph-m-a-h, name:kennedy-john-f, name:kennedy-robert-f, name:roijen-jean-herman-van, a:polity:nl, a:polity:id, a:polity:us]
+  - id: cal.1962-03-02.latin-america-dominican-republic
+    when: Mar. 2
+    date: '1962-03-02'
+    thread: latin-america-dominican-republic
+    c: John Bartlow Martin is sworn in as ambassador to the Dominican Republic.
+    n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (n.1). Made public: FRUS 1961–63, XII (1996). Names: Martin.'
+    tags: [name:martin-john-bartlow, a:polity:do]
   - id: cal.1962-03-02.antarctica
     when: Mar. 2
     date: '1962-03-02'
@@ -1580,19 +2215,6 @@ entries:
     c: Carstens decides that the annex on liaison missions is not to be handed over.
     n: '[[w.akten-zur-auswartigen-politik]], no. 98, 489 n.1 and 498 n.52. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Balken''s note of Mar. 3, VS-Bd. 4010 (302/II 8) (cited there). Names: Carstens. Check: the place.'
     tags: [name:carstens-karl]
-  - id: cal.1962-03-03.testing-4
-    when: Mar. 3
-    date: '1962-03-03'
-    place: moscow
-    thread: testing
-    c: Khrushchev answered Kennedy's and Macmillan's messages; Pravda printed the answer on Mar. 7.{1} The news of the test decision reaches Khrushchev on the eve of a Central Committee plenum; he writes that American military men openly boast they can wipe the Soviet Union and the Socialist camp from the face of the earth, while Kennedy says the United States must test so as not to lag behind the Soviet Union in armaments.{2}
-    n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4; [[w.beschloss-crisis-years]], 365. Names: Khrushchev, Kennedy, Macmillan.'
-    src:
-      c: db7dcad4
-      rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 1025 n.4: 1'
-        - 'w.beschloss-crisis-years 365: 2'
-    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:macmillan-harold, polity:ussr, a:polity:ussr, a:polity:us]
   - id: cal.1962-03-03.testing-2
     when: Mar. 3
     date: '1962-03-03'
@@ -1687,9 +2309,18 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union]
-    c: Khrushchev accepts the Anglo-American proposal to open the Geneva disarmament conference at foreign-minister level.
-    n: '[[w.ddf-1962]], I, no. 94, 306 n.4. Made public: [[w.ddf-1962]] (1998). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, a:place:geneva]
+    c: 'Khrushchev accepts the Anglo-American proposal to open the Geneva disarmament conference at foreign-minister level.{1} In the same message to Kennedy: still for heads of government at the start, past committees having left the cart stuck, Khrushchev will proceed as if they join later, and has no objection to the three foreign ministers meeting first. For honest disarmament under strict international control; any Western control proposals acceptable if the West accepts the Soviet proposals for general and complete disarmament. Khrushchev also attacks the American decision to test and, on fallout and a test ban, rejects the terms offered.{2} The message answers Kennedy''s of Feb. 25 and one of Macmillan''s; Pravda prints it on Mar. 7.{3} The news of the test decision reaches Khrushchev on the eve of a Central Committee plenum; Khrushchev writes that American military men openly boast they can wipe the Soviet Union and the Socialist camp from the face of the earth, while Kennedy says the United States must test so as not to lag behind the Soviet Union in armaments.{4}'
+    n: '[FRUS 1961–63, VI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v06/d39). [FRUS 1961–63, VII, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v07/d144) (the editors'' note). [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4; [[w.beschloss-crisis-years]], 365. [[w.ddf-1962]], I, no. 94, 306 n.4. Made public: [[w.ddf-1962]] (1998). Names: Khrushchev, Kennedy, Macmillan.'
+    src:
+      c: d4e66cdf
+      rows:
+        - 'w.ddf-1962 I, no. 94, 306 n.4: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d39: 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 1025 n.4: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d144: 3'
+        - 'w.beschloss-crisis-years 365: 4'
+    tags: [name:khrushchev-nikita-s, a:place:geneva, name:kennedy-john-f, name:macmillan-harold, polity:ussr]
+    aliases: [cal.1962-03-03.testing-4]
   - id: cal.1962-03-03.west-germany-4
     when: Mar. 3
     date: '1962-03-03'
@@ -1704,9 +2335,149 @@ entries:
     date: '1962-03-03'
     place: camp-david
     thread: defense
-    c: Rusk and other senior State officers discuss the Basic National Security Policy draft at length at Camp David.
-    n: '[FRUS 1961–63, VIII, doc. 70](https://history.state.gov/historicaldocuments/frus1961-63v08/d70). Made public: FRUS 1961–63, VIII (1996). Names: Rusk.'
-    tags: [name:rusk-dean, a:place:camp-david]
+    c: Rusk and other senior State officers discuss the Basic National Security Policy draft at length at Camp David.{1} Hilsman argues that the draft overrates the power to build a community of shared values; Rusk contests this, Cleveland backs Hilsman, McGhee disputes him.{2}
+    n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73). [FRUS 1961–63, VIII, doc. 70](https://history.state.gov/historicaldocuments/frus1961-63v08/d70). Made public: FRUS 1961–63, VIII (1996). Names: Rusk, Hilsman, Cleveland, McGhee.'
+    src:
+      c: efc7d1d0
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d70: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d73: 2'
+    tags: [name:rusk-dean, a:place:camp-david, name:hilsman-roger, name:cleveland-harland, name:mcghee-george-c]
+  - id: cal.1962-03-03.china
+    when: Mar. 3
+    date: '1962-03-03'
+    place: warsaw
+    thread: china
+    c: Cabot comments on the Mar. 1 talk and recommends for the next meeting.
+    n: '[FRUS 1961–63, XXII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v22/d87) (n.1, telegram 1337 from Warsaw). Made public: FRUS 1961–63, XXII (1996). To check: Central Files 611.93/3-362 (cited by FRUS 1961–63, XXII, doc. 87 n.1). Names: Cabot. Check: the place.'
+    tags: [name:cabot-john-m, a:polity:prc]
+  - id: cal.1962-03-03.testing-5
+    when: Mar. 3
+    date: '1962-03-03'
+    place: moscow
+    thread: testing
+    also: [soviet-union]
+    part_of: cal.1962-03-03.testing-3
+    c: 'Khrushchev to Kennedy on the United States'' decision to test: a new expression of the aggressive course and a blow to the Geneva committee, a new round and chain reaction of deadlier weapons. The United States and NATO have tested far more than the Soviet Union, which was compelled months ago to test by NATO''s preparations; more American tests will compel it to test again, with means at least equal. The order already given, the six-to-eight-week delay apparently to ready world opinion. Claimed American superiority in stockpiles, and military boasts, belie any need not to lag.'
+    n: '[FRUS 1961–63, VI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v06/d39) ("an aggressive course"). Made public: *Pravda*, Mar. 7, 1962 (as [[cal.1962-03-03.testing-3]] has it); *Department of State Bulletin*, Mar. 26, 1962, 494–97 (as FRUS 1961–63, XIV, doc. 312 n.4, has it). See [[cal.1962-03-03.testing-3]]. Names: Khrushchev, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:us, a:place:geneva, a:polity:ussr]
+  - id: cal.1962-03-03.testing-6
+    when: Mar. 3
+    date: '1962-03-03'
+    place: moscow
+    thread: testing
+    also: [soviet-union]
+    part_of: cal.1962-03-03.testing-3
+    c: 'Khrushchev to Kennedy: the warnings of fallout in soil, plants and children''s milk, now dropped, were aimed at Soviet tests to keep American superiority; tests and shelters profit monopolies, Americans too their victims. The United States made the first bomb and test and struck Hiroshima and Nagasaki; the Soviet Union should be the last to stop. A test treaty on terms already refused, its control a system of espionage, demanded before April would be atomic blackmail; what would be left to negotiate at Geneva? An end to tests, not resumption, would be reasonable policy; the Geneva committee''s prospects are in question.'
+    n: '[FRUS 1961–63, VI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v06/d39). Made public: *Pravda*, Mar. 7, 1962 (as [[cal.1962-03-03.testing-3]] has it); *Department of State Bulletin*, Mar. 26, 1962, 494–97 (as FRUS 1961–63, XIV, doc. 312 n.4, has it). Names: Khrushchev, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:us, a:place:hiroshima, a:polity:ussr, a:place:geneva]
+  - id: cal.1962-03-03.berlin-and-vienna
+    when: Mar. 3
+    date: '1962-03-03'
+    time: 1962-03-04T00:16Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'State to Berlin, asked what follows if West Berliners in disturbances join incidents at the wall, Allied soldiers perhaps fighting them to keep a crowd off it (the May 1 rally by the Brandenburg Gate): if Allies and police fail, forces stay out of East Berlin, return fire in set cases, stop Soviet or East German incursions, arm nobody in the East, perhaps send food and medicine; if grave the three commandants would presumably agree on a single commander, who would ask Norstad for further guidance. Comments and recommendations asked.'
+    n: '[FRUS 1961–63, XIV, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v14/d311) (telegram 1128, 7:16 p.m.; Secret; also to Paris for USRO). Made public: FRUS 1961–63, XIV (1993). Names: Norstad, Rusk.'
+    tags: [name:norstad-lauris, name:rusk-dean, a:place:berlin, a:place:east-berlin, a:polity:ussr]
+  - id: cal.1962-03-03.afghanistan
+    when: Mar. 3
+    date: '1962-03-03'
+    time: 1962-03-03T09:30Z
+    place: kabul
+    thread: afghanistan
+    follows:
+      - cal.1962-03-01.afghanistan
+    c: 'The Kabul embassy on Bowles: warm reception, close interest, the visit valued as U.S. concern; on Pakistan and transit the Afghans cautious, but the case for opening the Pakistan route and keeping three did not fall on deaf ears; given stony political soil, a few weeks before any sprouting.'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (telegram 529, Mar. 3, 2 p.m.). Made public: FRUS 1961–63, XIX (1996). Names: Bowles.'
+    tags: [name:bowles-chester, a:place:kabul, a:polity:pk]
+  - id: cal.1962-03-03.india
+    when: Mar. 3
+    date: '1962-03-03'
+    time: 1962-03-03T12:00Z
+    place: karachi
+    thread: india
+    also: [laos, pakistan, china-india-war]
+    c: 'Bowles on the India talks: all endorse U.S. efforts in Laos and suggest a settlement in South Vietnam may follow a neutral Laos; India reluctant to exploit Pakistan''s troubles, over East Bengal and Afghanistan, lest Ayub''s insecurity make him harder; real Kashmir progress exceedingly unlikely soon, unless Ayub decides to cut losses. India greatly more self-confident, economically and toward China; councils in villages taking real power. Kaul''s approach, first taken for a Menon play, perhaps sincere, given Kaul''s growing independence of Menon and Nehru''s confidence, and to be seriously considered.'
+    n: '[FRUS 1961–63, XIX, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v19/d107) (telegram 1509 from Karachi, Mar. 3, 5 p.m.; Secret). Made public: FRUS 1961–63, XIX (1996). Names: Ayub, Bowles, Kaul, Menon.'
+    tags: [name:bowles-chester, name:ayub-khan-mohammad, name:kaul-b-m, name:menon-v-k-krishna, a:polity:in, a:polity:la, a:polity:rvn, a:polity:pk, a:polity:af, a:polity:prc]
+  - id: cal.1962-03-03.pakistan
+    when: Mar. 3
+    date: '1962-03-03'
+    place: karachi
+    thread: pakistan
+    also: [india, afghanistan]
+    c: 'Bowles with Ayub on India: Ayub''s views on Nehru and India like those in the recent letter to Kennedy; Ayub might meet Nehru on Kashmir after a fruitful talk of officials or ministers to prepare. Bowles presses direct talks now, 50-50 that Nehru will be forthcoming. Ayub also takes up Afghanistan, a draft constitution and China policy; Ayub shares concern at Soviet influence in Kabul but holds normal relations impossible while Afghans agitate on Pushtunistan.'
+    n: '[FRUS 1961–63, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v19/d108) (telegram 1523, Mar. 4, 8 p.m.; Secret) (n.1: telegram 1520; n.3: airgram A-357). Made public: FRUS 1961–63, XIX (1996). See [[cal.1962-03-02.pakistan]]. Names: Ayub, Bowles, Kennedy, Nehru.'
+    tags: [name:bowles-chester, name:ayub-khan-mohammad, name:nehru-jawaharlal, name:kennedy-john-f, a:polity:in, a:polity:af, a:polity:prc, a:place:kabul, a:polity:ussr]
+  - id: cal.1962-03-03.pakistan-2
+    when: Mar. 3
+    date: '1962-03-03'
+    place: karachi
+    thread: pakistan
+    also: [india]
+    c: 'Bowles urges the Foreign Ministry to talk directly with India and not press for a Security Council meeting; Foreign Secretary Dehlavi: Pakistan means to press for Council consideration.'
+    n: '[FRUS 1961–63, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v19/d108) (telegram 1523, Mar. 4, 8 p.m.; Secret). Made public: FRUS 1961–63, XIX (1996). Names: Bowles, Dehlavi.'
+    tags: [name:bowles-chester, name:dehlavi-s-k, a:polity:in, a:polity:pk]
+  - id: cal.1962-03-03.congo-6
+    when: Mar. 3
+    date: '1962-03-03'
+    time: 1962-03-03T22:02Z
+    place: washington
+    thread: congo
+    also: [britain, belgium]
+    c: 'Rusk on Struelens''s advice to Tshombe to avoid Adoula, citing the U.S. Senate, and stall to keep his status: this miscalculation could bring a third round of fighting, Katangan ultras attacking UN forces, or civil war if pressure builds in Léopoldville. Tshombe must be told so in the strongest terms, with British and Belgian word that Katanga''s reintegration cannot be avoided; a government of the Congo move toward economic reintegration may soon be needed. State asks Brussels for demarches to Tshombe and the companies, London for a like one.'
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (telegram 2302, 5:02 p.m.; Secret, Niact) (drafted by Vance, approved by Ball). Made public: FRUS 1961–63, XX (1994). Names: Adoula, Rusk, Struelens, Tshombe.'
+    tags: [name:rusk-dean, name:struelens-michel, name:tshombe-moise, name:adoula-cyrille, a:place:leopoldville, a:place:katanga, a:polity:zr, a:place:brussels, a:place:london]
+  - id: cal.1962-03-03.congo-7
+    when: Mar. 3
+    date: '1962-03-03'
+    time: 1962-03-03T22:02Z
+    place: washington
+    thread: congo
+    also: [belgium, britain]
+    part_of: cal.1962-03-03.congo-6
+    c: 'State asks Brussels to have Spaak press Tshombe to meet Adoula Mar. 6 and carry out Kitona, and Spaak or the prime minister to call in Nokin and Robiliart: the companies'' time for peace with Léopoldville is running out, taxes to go to it or into escrow by or soon after Mar. 6 or it must press, Tshombe''s veto intolerable; Union Minière to send a top man to Élisabethville. London is asked for a like demarche, Gullion to visit Élisabethville after seeing Adoula.'
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (telegram 2302, 5:02 p.m.; Secret, Niact). Made public: FRUS 1961–63, XX (1994). Names: Adoula, Gullion, Nokin, Robiliart, Rusk, Spaak, Tshombe.'
+    tags: [name:rusk-dean, name:spaak-paul-henri, name:tshombe-moise, name:adoula-cyrille, name:max-nokin, name:robiliart-herman, name:gullion-edmund-a, a:place:brussels, a:place:kitona, a:place:leopoldville, a:place:london]
+  - id: cal.1962-03-03.west-new-guinea
+    when: Mar. 3
+    date: '1962-03-03'
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands, indonesia]
+    c: 'Komer to Bundy: after a painful session with Kennedy, Rusk and others told Luns any announced or pending Dutch naval move would end talks, the President highly disturbed; Luns agreed to recommend a postponement. If the Dutch agree, as likely, find a formula: Tyler thinks the Dutch ready to see Indonesia get West New Guinea but not at once, Sukarno wanting prompt takeover. Hence an interim with some Indonesian voice: best a two-to-three-year condominium, then Indonesian rule to a plebiscite, bringing Dutch and Indonesians close again, or a three-power trusteeship with Malaya or the Philippines. Komer also urges a task force and no support for the Dutch in a clash.'
+    n: '[FRUS 1961–63, XXIII, doc. 245](https://history.state.gov/historicaldocuments/frus1961-63v23/d245) (Secret). Made public: FRUS 1961–63, XXIII (1994). Names: Bundy, Kennedy, Komer, Luns, Rusk, Sukarno, Tyler.'
+    tags: [name:komer-robert-w, name:bundy-mcgeorge, name:luns-joseph-m-a-h, name:rusk-dean, name:kennedy-john-f, name:tyler-william-r, name:sukarno, a:polity:id, a:place:west-new-guinea, a:polity:ph]
+  - id: cal.1962-03-03.west-new-guinea-2
+    when: Mar. 3
+    date: '1962-03-03'
+    place: washington
+    thread: west-new-guinea
+    also: [netherlands, indonesia, britain]
+    part_of: cal.1962-03-03.west-new-guinea
+    c: 'Komer to Bundy: the Dutch stand is tough and pinheaded; Washington and London should make plain no support in any clash, only evacuation of noncombatants on request. Treat it as a crisis: a task force under Ball or McGhee, ending the splits among State''s Far East, Europe and UN bureaus, to draw an action program with teeth; Komer attaches a draft NSAM, adding by hand: "and I can push more effectively to this end."'
+    n: '[FRUS 1961–63, XXIII, doc. 245](https://history.state.gov/historicaldocuments/frus1961-63v23/d245) (Secret) (n.2: the handwritten note; the draft not printed). Made public: FRUS 1961–63, XXIII (1994). Names: Ball, Bundy, Komer, McGhee.'
+    tags: [name:komer-robert-w, name:bundy-mcgeorge, name:ball-george-w, name:mcghee-george-c, a:place:washington, a:place:london, a:polity:id, a:polity:nl]
+  - id: cal.1962-03-03.defense-2
+    when: Mar. 3
+    date: '1962-03-03'
+    place: camp-david
+    thread: defense
+    part_of: cal.1962-03-03.defense
+    c: 'Hilsman at Camp David, recalling work with Nitze at the Washington Center and taking up Good''s statement, citing the *Saturday Evening Post*''s word that INR was to be Devil''s Advocate: the Basic National Security Policy overrates U.S. power to build a community of values and the Communists'' gain if it fails. Latin America offers a great chance, not Asia, Africa, the Middle East, where nations build their own order and shed colonial ones; power must gather at the center, not always by Western forms; aim to stop Communists swinging the balance; to put community first invites disillusion, offends and loses flexibility against Moscow; emphasis, not repudiation.'
+    n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73) (Hilsman''s memorandum for the record; Top Secret). Made public: FRUS 1961–63, VIII (1996). Names: Good, Hilsman, Nitze.'
+    tags: [name:hilsman-roger, name:good-robert-c, name:nitze-paul, a:place:camp-david, a:place:washington, a:place:moscow]
+  - id: cal.1962-03-03.defense-3
+    when: Mar. 3
+    date: '1962-03-03'
+    place: camp-david
+    thread: defense
+    part_of: cal.1962-03-03.defense
+    c: 'Rusk: country by country most nations share basic values, the UN Charter expressing them. Hilsman: elites as in Ceylon criticize the U.S. but choose Western values; a matter of emphasis. Cleveland, to Hilsman''s amazement, backs INR, consent having other forms than parliamentary; Rusk distinguishes dictatorship from monopoly of power, citing Pakistan, where no democratic process would replace Ayub yet streets do not feel a dictatorship. McGhee objects, having worked to get Nitze''s paper into the Draper report; Hilsman, its co-author, would not junk the idea, only oversell it less; Rusk suggests INR sponsor research on "Forms of Consent".'
+    n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73) (Hilsman''s memorandum for the record; Top Secret). Made public: FRUS 1961–63, VIII (1996). Names: Ayub, Cleveland, Hilsman, McGhee, Nitze, Rusk.'
+    tags: [name:rusk-dean, name:hilsman-roger, name:cleveland-harland, name:mcghee-george-c, name:ayub-khan-mohammad, name:nitze-paul, a:polity:lk, a:polity:pk]
   - id: cal.1962-03-04.opinion-5
     when: Mar. 4
     date: '1962-03-04'
@@ -1851,6 +2622,167 @@ entries:
     c: The Leipzig Spring Fair is held, which NATO states' governments had tried to keep their firms from attending.
     n: '[[w.akten-zur-auswartigen-politik]], no. 225, 1014 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
     tags: [ok:fields-place, a:place:leipzig]
+  - id: cal.1962-03-04.berlin-and-vienna
+    when: Mar. 4
+    date: '1962-03-04'
+    place: west-berlin
+    thread: berlin-and-vienna
+    follows:
+      - cal.1962-03-03.berlin-and-vienna
+    c: Clay cables that, in view of State's message on incidents at the wall, there is no useful purpose in Clay's serving in Berlin, and asks the soonest possible action on Clay's letter.
+    n: '[FRUS 1961–63, XIV, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v14/d311) (n.4: telegram 1655 from Berlin) ("I see no useful purpose that I serve in Berlin"; the letter is Jan. 30''s, doc. 276). Made public: FRUS 1961–63, XIV (1993). Names: Clay.'
+    tags: [name:clay-lucius-d, a:place:berlin]
+  - id: cal.1962-03-04.berlin-and-vienna-2
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T20:15Z
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union, testing]
+    follows:
+      - cal.1962-03-03.berlin-and-vienna
+    c: 'Rusk telephones Clay at 3:15 p.m. and writes: Clay''s Jan. 30 letter left waiting through the air corridor trouble, where Clay helped, the test decision then known to about five, a rise in tension making Clay''s presence important, Robert Kennedy''s visit and the Central Committee meeting of Mar. 5, perhaps far-reaching after Ulbricht in Moscow, maybe with new pressure on Berlin; Khrushchev''s reply today suggests no red-hot crisis soon. State to work out with the Pentagon better answers on command in Berlin, directives swelling through the echelons; policy covers a massacre of fleeing people, if military instructions carry it out. Wary of the frail "green" phone. Also to Clay: Allied solidarity, a single commander, and a plea to stay on.'
+    n: '[FRUS 1961–63, XIV, doc. 312](https://history.state.gov/historicaldocuments/frus1961-63v14/d312) (n.2: the telephone call, 3:15 p.m.; Secret, Personal). Made public: FRUS 1961–63, XIV (1993). See [[cal.1962-02-26.berlin-and-vienna]]. Names: Clay, Robert Kennedy, Khrushchev, Rusk, Ulbricht.'
+    tags: [name:rusk-dean, name:clay-lucius-d, name:kennedy-robert-f, name:khrushchev-nikita-s, name:ulbricht-walter, a:place:moscow, a:place:berlin]
+  - id: cal.1962-03-04.berlin-and-vienna-3
+    when: Mar. 4
+    date: '1962-03-04'
+    place: washington
+    thread: berlin-and-vienna
+    part_of: cal.1962-03-04.berlin-and-vienna-2
+    c: 'Rusk to Clay: Allied solidarity essential lest the position crumble, not easy with personalities in some capitals, though unity on Berlin encouraging. A single allied commander named ahead would likely have his hands tied to London and Paris; in crisis the U.S. commandant takes charge; London and Paris''s plea for unanimous commandants resisted. State''s contingency telegram invites Clay''s recommendations. Clay''s feel for Berlin of enormous help, the post''s anomalies seen. Urges Clay to "sweat it out" longer, the President grateful; clearer signs this month, a tense period.'
+    n: '[FRUS 1961–63, XIV, doc. 312](https://history.state.gov/historicaldocuments/frus1961-63v14/d312). Made public: FRUS 1961–63, XIV (1993). Names: Clay, Rusk.'
+    tags: [name:rusk-dean, name:clay-lucius-d, a:place:berlin, a:place:london, a:place:paris]
+  - id: cal.1962-03-04.pakistan
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T15:00Z
+    place: karachi
+    thread: pakistan
+    also: [india]
+    follows:
+      - cal.1962-03-03.pakistan
+    c: 'The Karachi embassy: Ayub''s and officials'' tone on Nehru and deep suspicion of India not encouraging; preparatory talks may offer some hope if India responds with something specific and satisfactory.'
+    n: '[FRUS 1961–63, XIX, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v19/d108) (telegram 1523, Mar. 4, 8 p.m.; Secret). Made public: FRUS 1961–63, XIX (1996). Names: Ayub, Nehru.'
+    tags: [name:ayub-khan-mohammad, name:nehru-jawaharlal, a:place:karachi, a:polity:in]
+  - id: cal.1962-03-04.congo
+    when: Mar. 4
+    date: '1962-03-04'
+    place: leopoldville
+    thread: congo
+    follows:
+      - cal.1962-03-03.congo-6
+    c: Gullion, on the proposed visit, reports that Tshombe has "worked up first-class psychosis" about him and thinks a visit counterproductive.
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (n.4: telegram 2229 from Léopoldville). Made public: FRUS 1961–63, XX (1994). Names: Gullion, Tshombe.'
+    tags: [name:gullion-edmund-a, name:tshombe-moise]
+  - id: cal.1962-03-04.congo-2
+    when: Mar. 4
+    date: '1962-03-04'
+    place: brussels
+    thread: congo
+    also: [belgium]
+    follows:
+      - cal.1962-03-03.congo-6
+    c: 'Spaak, changing Sunday plans, sees MacArthur late in the morning. Spaak first cannot understand why Washington lets Struelens, a foreigner, intervene and damage its declared policy, having urged Belgium to act against its own; Tshombe trusts Struelens''s cables far more than Union Minière, and leaving him bolsters Tshombe; expel him, or the efforts for an Adoula meeting may be nullified. MacArthur cites legal difficulty; Spaak: surely some way to expel an alien playing into Communist hands. Also a message to Tshombe, escrow, and whether Union Minière is the key.'
+    n: '[FRUS 1961–63, XX, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v20/d212) (telegram 1606, 7 p.m.; Confidential). Made public: FRUS 1961–63, XX (1994). Names: Adoula, MacArthur, Spaak, Struelens, Tshombe.'
+    tags: [name:macarthur-douglas-ii, name:spaak-paul-henri, name:struelens-michel, name:tshombe-moise, name:adoula-cyrille, a:place:washington, a:polity:be]
+    time_range:
+      - 1962-03-04T09:00Z
+      - 1962-03-04T11:00Z
+    time_zone: Europe/Brussels
+  - id: cal.1962-03-04.congo-3
+    when: Mar. 4
+    date: '1962-03-04'
+    place: brussels
+    thread: congo
+    also: [belgium]
+    part_of: cal.1962-03-04.congo-2
+    c: 'Spaak agrees to message Tshombe: the drift dangerous. Vandewalle, to leave for Élisabethville about Mar. 6, will take a letter; MacArthur wants a cable today, Spaak objects that he has withdrawn his consuls, leaving only "mud larks", but will, and has Rothschild draft it: Washington will back UN and Léopoldville with all means on Katanga; meet Adoula. Tshombe reportedly thinks of Mar. 8, seeks a press conference in Léopoldville; Belgium has virtually no influence.'
+    n: '[FRUS 1961–63, XX, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v20/d212) (telegram 1606, 7 p.m.; Confidential). Made public: FRUS 1961–63, XX (1994). Names: Adoula, MacArthur, Rothschild, Spaak, Tshombe, Vandewalle.'
+    tags: [name:spaak-paul-henri, name:macarthur-douglas-ii, name:tshombe-moise, name:colonel-vandewalle, name:robert-rothschild, name:adoula-cyrille, a:place:washington, a:place:leopoldville, a:place:katanga, a:polity:be]
+    time_range:
+      - 1962-03-04T09:00Z
+      - 1962-03-04T11:00Z
+    time_zone: Europe/Brussels
+  - id: cal.1962-03-04.congo-4
+    when: Mar. 4
+    date: '1962-03-04'
+    place: brussels
+    thread: congo
+    also: [belgium]
+    part_of: cal.1962-03-04.congo-2
+    c: Spaak agrees to urge escrow on Nokin and Robiliart, tomorrow or through Foreign Office head Van den Bosch; since Mar. 1 Spaak has again pressed Robiliart to put it to Tshombe in writing and publish it or tell Adoula, and has a draft letter to Union Minière he is inclined to send. Spaak backs MacArthur's February push for a clear legal and moral position by public escrow. The Roundtable's 50-50 revenue split may justify it; if Tshombe reacts violently, the company pays under protest. No written offer likely before Mar. 8.
+    n: '[FRUS 1961–63, XX, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v20/d212) (telegram 1606, 7 p.m.; Confidential) (n.5: which Roundtable is unclear). Made public: FRUS 1961–63, XX (1994). Names: Adoula, MacArthur, Nokin, Robiliart, Spaak, Tshombe, Van den Bosch.'
+    tags: [name:macarthur-douglas-ii, name:spaak-paul-henri, name:max-nokin, name:robiliart-herman, name:van-den-bosch, name:tshombe-moise, name:adoula-cyrille]
+    time_range:
+      - 1962-03-04T09:00Z
+      - 1962-03-04T11:00Z
+    time_zone: Europe/Brussels
+  - id: cal.1962-03-04.congo-5
+    when: Mar. 4
+    date: '1962-03-04'
+    place: brussels
+    thread: congo
+    also: [belgium]
+    part_of: cal.1962-03-04.congo-2
+    c: 'Spaak disputes that Union Minière is key to Katanga''s integration: the heart is political; secessionists round Tshombe, Struelens among them, press him; Tshombe unreliable, ready to meet Adoula this week yet maybe stalling for an independent or half-independent state, perhaps federated with Northern Rhodesia; only a meeting will smoke him out. Avoid a "fixation" on the companies, a thesis popular at the UN; press Adoula and the UN on words and acts.'
+    n: '[FRUS 1961–63, XX, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v20/d212) (telegram 1606, 7 p.m.; Confidential). Made public: FRUS 1961–63, XX (1994). Names: Adoula, Spaak, Struelens, Tshombe.'
+    tags: [name:spaak-paul-henri, name:tshombe-moise, name:struelens-michel, name:adoula-cyrille, a:place:katanga, a:polity:rh]
+    time_range:
+      - 1962-03-04T09:00Z
+      - 1962-03-04T11:00Z
+    time_zone: Europe/Brussels
+  - id: cal.1962-03-04.congo-6
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T18:00Z
+    place: brussels
+    thread: congo
+    also: [belgium]
+    follows:
+      - cal.1962-03-04.congo-2
+    c: 'MacArthur to Rusk: forcing Union Minière against Tshombe is unrealistic, so bring Adoula and Tshombe together this week while Tshombe agrees, escrow or none; without it, growing distrust and explosion; even a failed meeting would clarify and win support at home. Léopoldville''s priority for escrow is quite unrealistic, its fear of unchecked drift not shared.'
+    n: '[FRUS 1961–63, XX, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v20/d212) (telegram 1606, 7 p.m.; Confidential). Made public: FRUS 1961–63, XX (1994). Names: Adoula, MacArthur, Rusk, Tshombe.'
+    tags: [name:macarthur-douglas-ii, name:rusk-dean, name:adoula-cyrille, name:tshombe-moise, a:place:leopoldville]
+  - id: cal.1962-03-04.latin-america-dominican-republic
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T17:00Z
+    place: santo-domingo
+    thread: latin-america-dominican-republic
+    c: 'Hill, leaving after nine months as chargé: the government moderate, anti-dictatorial and anti-Communist, if anything too friendly to and dependent on the U.S., accepted by most as a bridge to year-end elections. Sentiment good, the U.S. credited with ending the Trujillo dictatorship and barring a Communist one; anti-Americanism among delinquents, anti-Communist students having won the university; yet nationalism grows and resents patronizing, liable to flare. Also on security, the economy and U.S. policy.'
+    n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (telegram 1860, noon; Confidential). Made public: FRUS 1961–63, XII (1996). Names: Hill.'
+    tags: [name:hill-john-c-jr]
+  - id: cal.1962-03-04.latin-america-dominican-republic-2
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T17:00Z
+    place: santo-domingo
+    thread: latin-america-dominican-republic
+    part_of: cal.1962-03-04.latin-america-dominican-republic
+    c: 'Hill: the Council safe from direct overthrow, the far left without unions, students or forces; UCN and PRD, over 85% of party members, anti-Communist, though infiltrated; 14 June, Castro-lining, divided and infiltrated, the Castroist MPD underground, Lopez Molina a fugitive. Security inept: firmness needed, "Softness and timidity can be fatal." Forces loyal after Rodriguez Echavarria''s attempted January coup showed no support for military rule, but uneasy, needing reorganization; some would move if civilians stumble and people tire of disorder.'
+    n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (telegram 1860, noon; Confidential). Made public: FRUS 1961–63, XII (1996). Names: Castro, Hill, Lopez Molina, Rodriguez Echavarria.'
+    tags: [name:hill-john-c-jr, name:castro-fidel, name:lopez-molina, name:rodriguez-echavarria]
+  - id: cal.1962-03-04.latin-america-dominican-republic-3
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T17:00Z
+    place: santo-domingo
+    thread: latin-america-dominican-republic
+    part_of: cal.1962-03-04.latin-america-dominican-republic
+    c: 'Hill: the economy manageable, a showcase for democratic revolution; $25 million in credits to carry the payments difficulties left by the Trujillo family''s looting; a deficit over $35 million, almost a quarter of the budget, if taxes not raised by May; wages up 100% in sugar, perhaps 40% nationally; inflation to be weighed against a steadying upturn. Aligned on key security questions, some independence on lesser and developing-country issues.'
+    n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (telegram 1860, noon; Confidential). Made public: FRUS 1961–63, XII (1996). Names: Hill.'
+    tags: [name:hill-john-c-jr]
+  - id: cal.1962-03-04.latin-america-dominican-republic-4
+    when: Mar. 4
+    date: '1962-03-04'
+    time: 1962-03-04T17:00Z
+    place: santo-domingo
+    thread: latin-america-dominican-republic
+    part_of: cal.1962-03-04.latin-america-dominican-republic
+    c: 'Hill on U.S. policy: a world-price global sugar quota would be disastrous, handing Castro an issue, aid unable to replace the premium; return the $22 million of withheld sugar preference swiftly. Help the Council against Communists with reorganized security; sign military aid early in March, send missions, airlift uniforms. Build a unified anti-Communist labor movement first, FOUPSA infiltrated at the top. Leaves optimistic.'
+    n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (telegram 1860, noon; Confidential). Made public: FRUS 1961–63, XII (1996). Names: Castro, Hill.'
+    tags: [name:hill-john-c-jr, name:castro-fidel]
   - id: cal.1962-03-05.japan-and-korea
     when: Mar. 5
     date: '1962-03-05'
@@ -2646,6 +3578,149 @@ entries:
     c: Lansdale asks Helms to estimate, week by week for as far into the next twelve months as possible, the number and type of agents the CIA will establish inside Cuba, with short descriptions of actions contemplated.
     n: '[[w.sen-church-alleged-assassination-plots]], 145 (Lansdale to Helms, memorandum, Mar. 5, 1962). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memorandum, Lansdale to Helms, Mar. 5, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). Names: Lansdale, Helms. Check: the place, the capital for a government paper.'
     tags: [name:lansdale-edward-g, name:helms-richard, a:polity:cu]
+  - id: cal.1962-03-05.testing-6
+    when: Mar. 5
+    date: '1962-03-05'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    c: 'Kennedy answers Khrushchev''s Mar. 3 message: glad that Geneva on Mar. 14 opens with foreign ministers and that Gromyko can join Home and Rusk for preliminary talks, perhaps from Mar. 12; the U.S. delegation, under Rusk, will seek paths to disarmament, not propaganda, both sides giving their representatives close personal support, and will not now comment on the many sentiments it cannot agree with.'
+    n: '[FRUS 1961–63, VII, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v07/d144) (drafted by Baker, cleared by Kohler, Foster, Spiers, Bundy and Rusk; telegram 2037 to Moscow). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Khrushchev, Gromyko, Home, Rusk, Baker.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:gromyko-andrei, name:home-alexander-frederick-douglas, name:rusk-dean, name:baker-vincent, a:place:geneva]
+  - id: cal.1962-03-05.foreign-aid
+    when: Mar. 5
+    date: '1962-03-05'
+    place: washington
+    thread: foreign-aid
+    follows:
+      - cal.1962-03-02.foreign-aid
+    c: 'Dungan to Hamilton: the President wants AID loan policy applied flexibly and is concerned at the United States taking the soft loans in consortia with others; take up loan terms with the coming review of the aid program.'
+    n: '[FRUS 1961–63, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v09/d133) (n.0). Made public: FRUS 1961–63, IX (1995). Names: Dungan, Hamilton, Kennedy. Check: the place.'
+    tags: [name:dungan-ralph-a, name:hamilton-fowler, name:kennedy-john-f, a:polity:us]
+  - id: cal.1962-03-05.berlin-and-vienna-5
+    when: Mar. 5
+    date: '1962-03-05'
+    time: 1962-03-05T15:00Z
+    place: bonn
+    thread: berlin-and-vienna
+    also: [east-germany, soviet-union]
+    follows:
+      - cal.1962-02-26.berlin-and-vienna-6
+    c: 'Dowling, after preliminary four-power talks: since Feb. 8 Moscow has tried new flight practices to hamper and at last deny Western use of the corridors, not yet exhausting any, chiefly by intruding Soviet flights: Allies would adjust to Soviet ones, schedules and landings grow complicated, the Air Safety Center changed, practices that could be pressed to hit flights seriously; demands such as Stromov''s three, passage time at Mansbach among them, lead the same way. Aims: degrade air access, alarm public and airlines, fortify East German "sovereignty"; a pretext to leave the center, or merely observe, points to passing control of Allied flights to East Germany. Dowling also on the limits of Western reaction, the choice to stop or adjust, and halting the flights.'
+    n: '[FRUS 1961–63, XIV, doc. 313](https://history.state.gov/historicaldocuments/frus1961-63v14/d313) (telegram 2118, 4 p.m.; Secret, Priority; to SHAPE for Norstad). Made public: FRUS 1961–63, XIV (1993). See [[cal.1962-02-26.berlin-and-vienna-6]]. Names: Dowling.'
+    tags: [name:dowling-walter-c, a:place:moscow, a:polity:ddr]
+  - id: cal.1962-03-05.berlin-and-vienna-6
+    when: Mar. 5
+    date: '1962-03-05'
+    time: 1962-03-05T15:00Z
+    place: bonn
+    thread: berlin-and-vienna
+    part_of: cal.1962-03-05.berlin-and-vienna-5
+    c: 'Dowling: Soviet moves gradual and technical, below 7,500 feet, filing flight plans, stopping harassment short of response and offering compromises, yet more than probes, showing limits of Western reaction. Flights in the control zone are serious, the zone easily blocked; civil traffic could be saturated. The West can stop them or adjust: ad hoc deference to Soviet primacy would end in anarchy; integration toward one air traffic control, the Communists insisting on Schoenefeld, is politically unacceptable like it. Means must be found to halt Soviet flights in their present form; recommendations to follow.'
+    n: '[FRUS 1961–63, XIV, doc. 313](https://history.state.gov/historicaldocuments/frus1961-63v14/d313). Made public: FRUS 1961–63, XIV (1993). Names: Dowling.'
+    tags: [name:dowling-walter-c, a:polity:ussr]
+  - id: cal.1962-03-05.congo
+    when: Mar. 5
+    date: '1962-03-05'
+    place: elisabethville
+    thread: congo
+    follows:
+      - cal.1962-03-04.congo
+    c: Hoffacker also thinks a visit by Gullion to Élisabethville counterproductive.
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (n.4: telegram 1291 from Elisabethville). Made public: FRUS 1961–63, XX (1994). Names: Gullion, Hoffacker.'
+    tags: [name:hoffacker-lewis, name:gullion-edmund-a]
+  - id: cal.1962-03-05.congo-2
+    when: Mar. 5
+    date: '1962-03-05'
+    place: london
+    thread: congo
+    also: [britain]
+    c: 'Bruce: the Foreign Office has already told its consul at Élisabethville to make a demarche to Tshombe.'
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (n.5: telegram 3253 from London). Made public: FRUS 1961–63, XX (1994). Names: Bruce, Tshombe.'
+    tags: [name:bruce-david-k-e, name:tshombe-moise]
+  - id: cal.1962-03-05.egypt
+    when: Mar. 5
+    date: '1962-03-05'
+    place: washington
+    thread: egypt
+    also: [israel, syria]
+    c: 'Komer to Kennedy: Rusk drops the April Nasser visit for Kennedy''s reluctance and Nasser''s bad behavior but holds open December, costless without leaks, or a chance meeting at an 18-power summit; State still finds cautious step-by-step improvement sound. The strategic case for Tito and Sukarno applies to Nasser, else, if Tito comes, the only major neutralist never in the United States; Arab-Israeli trouble makes a visit hard but better relations may give leverage, Nasser the key, Syria''s Jordan waters agitation a reason. Komer still thinks it worth the President''s time and prestige to draw Nasser from radicalism, hostile he could cause far more trouble.'
+    n: '[FRUS 1961–63, XVII, doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v17/d206) (Secret). Made public: FRUS 1961–63, XVII (1994). Names: Badeau, Bowles, Kennedy, Komer, Nasser, Rusk, Sukarno, Tito.'
+    tags: [name:komer-robert-w, name:kennedy-john-f, name:rusk-dean, name:nasser-gamal-abdel, name:bowles-chester, name:badeau-john-s, name:tito-josip-broz, name:sukarno, a:polity:us, a:polity:sy, a:polity:jo]
+  - id: cal.1962-03-05.latin-america-costa-rica
+    when: Mar. 5
+    date: '1962-03-05'
+    place: san-jose-cr
+    thread: latin-america-costa-rica
+    c: 'The San Jose embassy: Ambassador Telles, who has several times discussed planning with President Echandi, a friend of a commission, keeps pushing a long-range plan; Raúl Hess, head of the university''s planners, is to be economy minister from May 8, so no break expected. The U.S. aid mission''s work in many fields can ground a plan. The embassy is sure the new government will accept a plan and means to press Orlich; Telles has lately asked Moscoso again, in a letter of Feb. 6, for advice.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d74) (despatch 442; Official Use Only) (the despatch does not name the ambassador; FRUS''s persons list for Costa Rica gives Telles). Made public: FRUS 1961–63, X–XII, microfiche supp. (1998). Names: Echandi, Hess, Moscoso, Orlich, Telles.'
+    tags: [name:telles-raymond-jr, name:echandi-jimenez-mario, name:raul-hess-estrada, name:orlich-bolmarcich-francisco-jose, name:moscoso-teodoro]
+  - id: cal.1962-03-05.cambodia
+    when: Mar. 5
+    date: '1962-03-05'
+    place: phnom-penh
+    thread: cambodia
+    follows:
+      - cal.1962-02-09.cambodia
+    c: 'Trimble to U. Alexis Johnson, for the Special Group: the Communist threat within Cambodia limited. The Pracheachon front is small and discredited by Viet Minh ties but the only opposition, with some penetration of the Buddhist clergy and perhaps a few junior army officers and sergeants; Chinese and Vietnamese pro-Communist cadres; bloc missions gather intelligence and propagandize; most dangerous, ambitious French-educated leftist young intellectuals, impatient for change, who dominate press and education. Also on Sihanouk and local Communists, the outside threat, neutrality and U.S. aid.'
+    n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (letter; Secret, Official-Informal). Made public: FRUS 1961–63, XXIII (1994). Names: Johnson, Trimble.'
+    tags: [name:trimble-william-c, name:johnson-u-alexis, a:polity:kh, a:polity:prc]
+  - id: cal.1962-03-05.cambodia-2
+    when: Mar. 5
+    date: '1962-03-05'
+    place: phnom-penh
+    thread: cambodia
+    part_of: cal.1962-03-05.cambodia
+    c: 'Trimble: Sihanouk, the country, army and police loyal to him, campaigns against local Communists, longest lately, since a plot found in early January; uses flattery, posts and resignation threats on the young intellectuals, likely to go on, though economic strain may turn them to Communism. Were he gone, no quick upheaval: throne and army would hold order, with no first leaning to Communism.'
+    n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (letter; Secret, Official-Informal). Made public: FRUS 1961–63, XXIII (1994). Names: Sihanouk, Trimble.'
+    tags: [name:trimble-william-c, name:norodom-sihanouk]
+  - id: cal.1962-03-05.cambodia-3
+    when: Mar. 5
+    date: '1962-03-05'
+    place: phnom-penh
+    thread: cambodia
+    also: [china]
+    part_of: cal.1962-03-05.cambodia
+    c: 'Trimble: the outside threat limited for now; Cambodia beat a Viet Minh rising in 1954 and guards its borders, Communist incursions part of the incidents; the bloc, China above all, courts it until the region is settled, and Communist Laos and South Vietnam would weigh most. Sihanouk, despite tirades at neighbors and U.S., fears a unified Communist Vietnam most, thinks Communist neighbors almost inevitable, speaks of a Communist "wave of the future" (in Trimble''s view a probability he hopes wrong), means by support for Diệm no joint defense, holds to neutrality and to China as protector.'
+    n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (letter; Secret, Official-Informal) (less than a line not declassified). Made public: FRUS 1961–63, XXIII (1994). Names: Sihanouk, Trimble.'
+    tags: [name:trimble-william-c, name:norodom-sihanouk, a:polity:kh, a:polity:prc, a:polity:la, a:polity:rvn]
+  - id: cal.1962-03-05.cambodia-4
+    when: Mar. 5
+    date: '1962-03-05'
+    place: phnom-penh
+    thread: cambodia
+    part_of: cal.1962-03-05.cambodia
+    c: 'Trimble: Cambodia the area''s most stable, its economy less strained than most; UN votes lean to the bloc from balancing, abstaining on vital ones, once backing the West on disarmament (Sihanouk''s 1961 UN speech) and against the troika; it keeps Communists from using it against neighbors; SEATO membership never raised in its council, its forces more liability than asset. It will not align with neighbors against Communism, truly fears them (wrongly, in the U.S. view); relies on U.S. and French arms but would turn to the bloc if survival seemed at stake or out of pique.'
+    n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (letter; Secret, Official-Informal). Made public: FRUS 1961–63, XXIII (1994). Names: Trimble.'
+    tags: [name:trimble-william-c, a:polity:kh, a:polity:fr]
+  - id: cal.1962-03-05.cambodia-5
+    when: Mar. 5
+    date: '1962-03-05'
+    place: phnom-penh
+    thread: cambodia
+    part_of: cal.1962-03-05.cambodia
+    c: 'Trimble: U.S. strength essential, by Sihanouk; the South Vietnam build-up probably comforts him; aid should carry no delays or equivocation, suspicions of U.S. intent recurring; too much obstruction drives it to bloc arms. Welcome counter-subversion and feasible defense requests, not on Thai scale, offer impact items, keep civic action, help northeast roads or helicopters; use the 10,000-man Provincial Guard by training police. A country team weighs freezing military aid or cutting 5%, not 10%, a year.'
+    n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (letter; Secret, Official-Informal). Made public: FRUS 1961–63, XXIII (1994). Names: Sihanouk, Trimble.'
+    tags: [name:trimble-william-c, name:norodom-sihanouk, a:polity:rvn, a:polity:th]
+  - id: cal.1962-03-05.cambodia-6
+    when: Mar. 5
+    date: '1962-03-05'
+    place: phnom-penh
+    thread: cambodia
+    part_of: cal.1962-03-05.cambodia
+    c: 'Trimble: no more economic aid, rather a gradual cut, tied to political aims and to high-impact fields; more scholarships to counter young returners'' Communism; flattery works on Sihanouk, so a state visit and presidential messages.'
+    n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (letter; Secret, Official-Informal). Made public: FRUS 1961–63, XXIII (1994). Names: Sihanouk, Trimble.'
+    tags: [name:trimble-william-c, name:norodom-sihanouk]
+  - id: cal.1962-03-05.defense-3
+    when: Mar. 5
+    date: '1962-03-05'
+    place: washington
+    thread: defense
+    follows:
+      - cal.1962-03-03.defense
+    c: 'Hilsman after the Camp David meeting: pull all INR offices'' comments on the Basic National Security Policy into one paper under Evans; consider external research on the "Forms of Consent" elsewhere, perhaps within political development studies.'
+    n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73) (Hilsman''s memorandum for the record; Top Secret). Made public: FRUS 1961–63, VIII (1996). Names: Evans, Hilsman.'
+    tags: [name:hilsman-roger, name:evans-allan, a:place:camp-david]
   - id: cal.1962-03-05.soviet-union
     when: Mar. 5
     date: '1962-03-05'
@@ -3390,6 +4465,36 @@ entries:
     c: Rusk sends Kennedy a draft of the letter to Khrushchev on space.
     n: '[FRUS 1961–63, XXV, doc. 389](https://history.state.gov/historicaldocuments/frus1961-63v25/d389) (editorial note). Made public: FRUS 1961–63, XXV (2001). Names: Rusk, Kennedy, Khrushchev. Check: the place.'
     tags: [name:rusk-dean, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1962-03-06.testing-3
+    when: Mar. 6
+    date: '1962-03-06'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    follows:
+      - cal.1962-03-05.testing-6
+    c: The White House releases for immediate publication Kennedy's Mar. 5 letter to Khrushchev, which ends asking both to give close personal support and direction to their negotiators and to work for their success.
+    n: '[FRUS 1961–63, VI, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v06/d40) (the text is the Mar. 6 release). To check: *Public Papers: Kennedy, 1962*, 193–94 (cited by FRUS 1961–63, VI, doc. 40). Names: Kennedy, Khrushchev.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1962-03-06.afghanistan
+    when: Mar. 6
+    date: '1962-03-06'
+    place: karachi
+    thread: afghanistan
+    also: [soviet-union]
+    c: 'Bowles, from Karachi, sums up the Kabul talks: the danger that Afghanistan has become "the immediate target for a totally new experiment in Soviet expansionism."'
+    n: '[FRUS 1961–63, XIX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v19/d106) (n.1: airgram A-359 from Karachi). Made public: FRUS 1961–63, XIX (1996). Names: Bowles.'
+    tags: [name:bowles-chester, a:place:karachi, a:place:kabul, a:polity:af, a:polity:ussr]
+  - id: cal.1962-03-06.defense-2
+    when: Mar. 6
+    date: '1962-03-06'
+    place: washington
+    thread: defense
+    follows:
+      - cal.1962-03-05.defense-3
+    c: Hughes sends Rostow INR's collected comments on the Basic National Security Policy.
+    n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73) (n.8: Research Memorandum INR-62). Made public: FRUS 1961–63, VIII (1996). Names: Hughes, Rostow. Check: the place, the capital for a government paper.'
+    tags: [name:hughes-thomas-l, name:rostow-walt-w]
   - id: cal.1962-03-06.romania
     when: Mar. 6
     date: '1962-03-06'
@@ -4095,6 +5200,16 @@ entries:
     c: 'Rusk to Kennedy: not practical to ask the Philippines to divert sugar to Japan, which has bought from Cuba and filled its 1962 needs; the Philippines has none for the world market and cannot fill its U.S. quota.'
     n: '[FRUS 1961–63, XXIII, doc. 367](https://history.state.gov/historicaldocuments/frus1961-63v23/d367) (n.1). Made public: FRUS 1961–63, XXIII (1994). The order: after [[cal.1962-02-20.philippines]], FRUS 1961–63, XXIII, doc. 367 n.1. Names: Rusk, Kennedy.'
     tags: [name:rusk-dean, name:kennedy-john-f, a:polity:ph, a:polity:jp, a:polity:cu]
+  - id: cal.1962-03-07.congo
+    when: Mar. 7
+    date: '1962-03-07'
+    place: washington
+    thread: congo
+    follows:
+      - cal.1962-03-05.congo
+    c: State drops the suggestion that Gullion visit Tshombe.
+    n: '[FRUS 1961–63, XX, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v20/d211) (n.4: telegram 1560 to Léopoldville). Made public: FRUS 1961–63, XX (1994). Names: Gullion, Tshombe. Check: the place, the capital for a government paper.'
+    tags: [name:gullion-edmund-a, name:tshombe-moise]
   - id: cal.1962-03-07.united-nations
     when: Mar. 7
     date: '1962-03-07'
@@ -5363,6 +6478,14 @@ entries:
     c: Galbraith, from New Delhi, agrees with Nolting that the proposed note to the ICC would be unwise.
     n: '[FRUS 1961–63, II, doc. 91](https://history.state.gov/historicaldocuments/frus1961-63v02/d91) (n.6, telegram 2340 from New Delhi). Made public: FRUS 1961–63, II (1990). Names: Galbraith, Nolting.'
     tags: [name:galbraith-john-kenneth, name:nolting-frederick-e-jr, a:place:new-delhi]
+  - id: cal.1962-03-09.latin-america-dominican-republic
+    when: Mar. 9
+    date: '1962-03-09'
+    place: santo-domingo
+    thread: latin-america-dominican-republic
+    c: Ambassador Martin presents credentials at Santo Domingo.
+    n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (n.1). Made public: FRUS 1961–63, XII (1996). Names: Martin.'
+    tags: [name:martin-john-bartlow, a:place:santo-domingo]
   - id: cal.1962-03-10.vietnam-hanoi
     when: Mar. 10
     date: '1962-03-10'
@@ -5662,6 +6785,14 @@ entries:
     gloss:
       - 'John Kohn (recollection to Carter): had Wallace parachuted into Albania in the spring of 1962, Wallace would by fall have headed a collective farm: "George could believe whatever he needed to believe" ([[w.carter-politics-of-rage-1995]], 15).'
     tags: [name:wallace-george-c, state:al, a:place:alabama, a:place:mississippi, a:place:south-carolina]
+  - id: cal.1962-03-10.testing
+    when: Mar. 10–27
+    date: '1962-03-10'
+    place: geneva
+    thread: testing
+    c: Rusk is in Geneva from Mar. 10 to 27 for the Eighteen-Nation Disarmament Committee.
+    n: '[FRUS 1961–63, VII, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v07/d144). Made public: FRUS 1961–63, VII (1995). Names: Rusk.'
+    tags: [name:rusk-dean, a:place:geneva]
   - id: cal.1962-03-10.berlin-and-vienna-4
     when: Mar. 10
     date: '1962-03-10'
@@ -12780,15 +13911,16 @@ entries:
     when: Mar. 26
     date: '1962-03-26'
     thread: defense
-    c: Rostow, chairman of the Policy Planning Council, circulates a long draft of the Basic National Security Policy, opening with Churchill and Tocqueville.{1} Rostow sends it to Kennedy as "semi-final," a good time to leave a personal mark on it informally while reserving a final position; the State Department distributes it widely in government and to U.S. missions.{2}
-    n: '[FRUS 1961–63, VIII, doc. 70](https://history.state.gov/historicaldocuments/frus1961-63v08/d70). [[w.poole-joint-chiefs-of-staff]], 20; [[w.chang-friends-and-enemies]], 258–59 (Rostow''s 284-page "Basic National Security Policy": the "diffusion of power"; a "certain mellowing" in Soviet policy since Stalin; China''s belligerence unlikely to ease soon, a "capability for directly harassing Communist China" to be kept; two Chinas; the split "definitely in the U.S. interest"; 258 n.12, 259 n.13). To check: State Dept. Draft, "BNSP," Mar. 26, 1962, National Archives, RG 218, JCS Records, JMF 3001 (26 Mar 62) sec. 1 (cited by [[w.poole-joint-chiefs-of-staff]], 20 n.9). Names: Rostow.'
+    c: Rostow, chairman of the Policy Planning Council, circulates a long draft of the Basic National Security Policy, opening with Churchill and Tocqueville.{1} Rostow sends it to Kennedy as "semi-final," a good time to leave a personal mark on it informally while reserving a final position; the State Department distributes it widely in government and to U.S. missions.{2} Like the draft of Feb. 14, it speaks of encouraging a free world community sharing democratic political values.{3}
+    n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73) (n.3). [FRUS 1961–63, VIII, doc. 70](https://history.state.gov/historicaldocuments/frus1961-63v08/d70). [[w.poole-joint-chiefs-of-staff]], 20; [[w.chang-friends-and-enemies]], 258–59 (Rostow''s 284-page "Basic National Security Policy": the "diffusion of power"; a "certain mellowing" in Soviet policy since Stalin; China''s belligerence unlikely to ease soon, a "capability for directly harassing Communist China" to be kept; two Chinas; the split "definitely in the U.S. interest"; 258 n.12, 259 n.13). To check: State Dept. Draft, "BNSP," Mar. 26, 1962, National Archives, RG 218, JCS Records, JMF 3001 (26 Mar 62) sec. 1 (cited by [[w.poole-joint-chiefs-of-staff]], 20 n.9). Names: Rostow.'
     src:
-      c: f63dd7b7
+      c: edc44274
       rows:
         - 'w.poole-joint-chiefs-of-staff 20: 1'
         - 'via w.poole-joint-chiefs-of-staff 20 n.9: 1'
         - 'w.chang-friends-and-enemies 258–59: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d70: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d73: 3'
     tags: [name:rostow-walt-w]
     time_range:
       - 1962-03-26T14:00Z
@@ -17349,6 +18481,14 @@ entries:
     c: 'Wallace promises an "honest, God-fearing finance director", competitive bidding on every state contract to end the "stinking political payoff system", and "Incorruptible state government": "Every dollar wasted on political payoffs in Alabama takes a dollar away from the old people, the school children, the blind and mentally ill."'
     n: '[[w.carter-politics-of-rage-1995]], 402. To check: *Montgomery Advertiser*, Mar. 8, 1962; Dorman, *The George Wallace Myth*, 28 (cited by [[w.carter-politics-of-rage-1995]], 402 n.142, 402 n.143). Names: Wallace. Check: the day.'
     tags: [state:al, name:wallace-george-c, a:place:alabama]
+  - id: cal.1962-03.latin-america-chile
+    when: Mar.
+    date: 1962-03
+    place: washington
+    thread: latin-america-chile
+    c: 'Instructions for the Moscoso mission, Chile having asked help with its exchange crisis and Ten-Year Plan: Goodwin may offer $80 million in project loans (AID $50 million, Export-Import Bank $30 million), conditional on a stabilization plan agreed with the IMF in effect; then long-term funds to a consortium for the Plan, on stabilization, the plan as revised after IBRD and Wise Men review, tax reform raising revenue to at least 16% of GNP and the agrarian reform pledged at Punta del Este. If pressed, about half the external need if others find the rest. On acceptance, a Chilean delegation to Washington.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 28](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d28) (undated). Made public: FRUS 1961–63, X–XII, microfiche supp. (1998). See [[cal.1962-03.latin-america-3]]. Names: Goodwin, Moscoso. Check: the day; the instructions are undated. Check: the place, the capital for a government paper.'
+    tags: [name:goodwin-richard-n, name:moscoso-teodoro, a:polity:cl, a:place:punta-del-este, a:place:washington]
   - id: cal.1962-03.soviet-union-agriculture
     when: Mar.
     date: 1962-03
