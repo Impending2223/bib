@@ -7708,3 +7708,16 @@ Open questions:
 - Persons known only in Chinese: Burma's Foreign Minister 吴千吞昂 (perhaps U Chan Tun Aung, not checked), L'Humanité's 古达德, the former Iraqi deputy chief of staff 塔吉斯塔尼.
 - cal.1960-03-23.cambodia: the islands Sihanouk names are given in translation only (the Cambodian or French press of Mar. 23-24).
 - cal.1960-03.taiwan: the Paris monthly 晨报 that carried Guillain's article is not identified by its French title.
+
+## FRUS documents of Feb. 15-19, 1962 (frus-1962-02-7, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-7-sonnet.md)
+
+### Sources not reached
+
+- The unprinted records the documents name are rows of the witness registry, none read; those a new entry asks to have checked stand under "To check:".
+- FRUS 1961-63, XII, doc. 263: ten paragraphs and a heading not declassified (Kennedy Library, National Security Files, British Guiana II).
+- FRUS 1961-63, XVI, doc. 214 n.1: Army Attache message C-11, not found by the volume.
+
+### Events and figures not settled
+
+- cal.1962-02-17.press: the volume dates the Washington Post printing of Browne's despatch Feb. 13, before the despatch's Feb. 17 (II, doc. 70 n.4); the newspaper would settle it.
+- cal.1962-02-16.latin-america-brazil: the governor is spelled "Brizzola" in FRUS XII, doc. 221.
