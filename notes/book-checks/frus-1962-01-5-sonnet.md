@@ -49,7 +49,7 @@ vol. I); the Bermuda talks; the Bonn meeting of Jan. 8-9; Komer's memorandum of 
 ### Sources not reached
 
 - VII, 121 and 119 n.1: the Bethe report and Macmillan's letter of Jan. 5 are in the volume's Supplement; not read
-  (cal.1962-01-16.testing-2, cal.1962-01-05.testing).
+  (cal.1962-01-16.testing-4, cal.1962-01-05.testing).
 - United States-Vietnam Relations, Book 12, 448-454: the text of JCSM-33-62 (cal.1962-01-13.vietnam-2).
 - XII, 134: what Dantas said on Jan. 12; Valle's and Campos's full names (cal.1962-01-12.latin-america-brazil,
   cal.1962-01-13.latin-america-brazil).
