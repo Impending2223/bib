@@ -7607,3 +7607,9 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1964-06-01.france: Johnson's letter to de Gaulle of June 4 and the reply (Johnson Library, NSF, Head of State Correspondence, France); Ball's report, FRUS 1964-68, I, doc. 202.
 - cal.1964-06-02.middle-east: Johnson's recorded call with McGeorge Bundy, June 2, 3:56 p.m. (x.1964-06-02.johnson-mcgeorge-bundy-telephone-1556), not heard.
 - cal.1964-06-01.laos: Annex H, Milton's report on military action in Laos, not found by the editors (FRUS XXVIII, doc. 69).
+
+## FRUS June 4-5, 1964 (frus-1964-06-2, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-2-sonnet.md)
+
+- cal.1964-06-05.vietnam-8: which committee Rusk means in the June 5 call with Humphrey; the transcript, Rusk Files, Lot 72 D 192 (doc. 208 n.4).
+- cal.1964-04-21.cuba: the occasion, volume and page of Johnson's April 21 statement on overflights of Cuba (FRUS XIV, doc. 36 n.7 gives Public Papers 1966, Book I, 514, which cannot be right).
+- Records cited and not read (witness registry): Quat and Rowan's memorandum of June 5; Ankara telegram 1599 on Hare and İnönü; the CIA paper "A Reappraisal of Autonomous Operations" of June 3; Harriman's memorandum of his June 8 talk with Dobrynin; Athens telegram 1759 (not found).

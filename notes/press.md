@@ -251,3 +251,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1965-02-23 | (papers of Paris, not named) | reports, by Feb. 23 | the Vietnamese Communists urging the French to step up efforts for a settlement | FRUS 1964-68, II, doc. 158 | frus-1965-02-8
 1965-02-23 | (London papers, not named) | stories | the secret approach to the Soviets perhaps not to be kept secret | FRUS 1964-68, II, doc. 159 | frus-1965-02-8
 1965-02 | *Newsweek* | cover story | on Sukarno, named by him as an unfriendly attack | FRUS 1964-68, XXVI, doc. 111 | frus-1965-02-8
+1964-06-04 | (Santo Domingo papers, not named) | front page | Reid Cabral on Alliance-financed roads, ports and hospitals | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
+1964-06-04 and 06-05 | (Santo Domingo papers, not named) | stories | a "subversive group" discovered within the police | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
+1964-06 (by June 5) | *New York Times* | editorial | approving the Dominican government's handling of the taxi strike | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
