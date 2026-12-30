@@ -1,0 +1,373 @@
+patch: b18-wic-1-sonnet
+by: b18-wic-1 (Sonnet reader), Dec. 30, 2026
+ops:
+- src:
+    id: cal.1969-02-03.soviet-union
+    base: b83af821
+    rows:
+    - 'via x.1969-02-03.phf-box-1-thurmond-beam: A, B'
+    - 'via x.1987-06-30.beam-interview-wicker: C'
+- src:
+    id: cal.1960-06-08.elections-1960
+    base: 2da95c23
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: 13'
+- src:
+    id: cal.1960-06-08.elections-1960-rockefeller
+    base: 602bc633
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: 3, 4'
+- src:
+    id: cal.1960-06-11.elections-1960
+    base: bbc9ae9f
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: 4, 3'
+- src:
+    id: cal.1960-07-19.elections-1960
+    base: e8ceb229
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: 3'
+- src:
+    id: cal.1960-07-19.elections-1960-rockefeller-2
+    base: d9f9c497
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: 2'
+- src:
+    id: cal.1960-07-27.elections-1960-chicago-48
+    base: 3c87f022
+    rows:
+    - 'via x.1987-03-30.klein-interview-wicker: 2'
+- src:
+    id: cal.1960-08.elections-1960-2
+    base: e58fff3c
+    rows:
+    - 'via x.undated.burns-nixon-presidency-perspectives: 3'
+- src:
+    id: cal.1960.elections-1960-nixon-61
+    base: a20d62b8
+    rows:
+    - 'via x.1960.alsop-nixon-and-rockefeller: A'
+- src:
+    id: cal.1960-10.elections-1960-5
+    base: cf8db7a2
+    rows:
+    - 'via x.1987-03-30.klein-interview-wicker: 3'
+- src:
+    id: cal.1960-10-23.elections-1960-nixon-3
+    base: 3b754d61
+    rows:
+    - 'via x.1985-10-23.harlow-interview-wicker: 4'
+- src:
+    id: cal.1960-10.elections-1960-nixon-24
+    base: 2dbc4be7
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: A, B'
+- src:
+    id: cal.1960-11-21.elections-1960-2-2
+    base: f8881d08
+    rows:
+    - 'via x.1960-11-21.new-republic-trb: A'
+- edit:
+    id: cal.1960-11-13.elections-1960-4
+    base: 939be6fd
+    set:
+      src:
+        c: 8e139c3f
+        rows:
+        - 'w.wicker-one-of-us 253: all'
+        - 'via x.1987-03-30.klein-interview-wicker: A'
+- edit:
+    id: cal.1960-11.elections-1960-nixon-8
+    base: 027024db
+    set:
+      src:
+        c: 05f13376
+        rows:
+        - 'w.wicker-one-of-us 253, 256: all'
+        - 'via x.1987-03-30.klein-interview-wicker: A, B, E, F, G'
+- edit:
+    id: cal.1960.elections-1960-nixon-62
+    base: e5d33391
+    set:
+      src:
+        c: e964b22f
+        rows:
+        - 'w.wicker-one-of-us 254: all'
+        - 'via x.1987-03-27.finch-interview-wicker: A, B'
+- src:
+    id: cal.1960-12.elections-1960-nixon-2
+    base: 7bacd4f3
+    rows:
+    - 'via x.1981.ewald-eisenhower-the-president: 2'
+    - 'via x.1973.bobst-autobiography: 3'
+- src:
+    id: cal.1960-11.elections-1960-nixon-7
+    base: fad6db0e
+    rows:
+    - 'via x.1985-10-23.harlow-interview-wicker: A, B'
+- src:
+    id: cal.1961-01-20.transition-and-staff-17
+    base: 6147db7c
+    rows:
+    - 'via x.1961-01-21.new-york-times: E'
+- src:
+    id: cal.1960-11-07.elections-1960-nixon-3
+    base: 9b5f0d0a
+    rows:
+    - 'via x.1960-11-07.new-republic-trb-nov-7-1960: A'
+- src:
+    id: cal.1967-10-31.elections-1968
+    base: 5cec1c5c
+    rows:
+    - 'via x.1967-10-31.wicker-nyt-column: A, B'
+- src:
+    id: cal.1968-03-10.press
+    base: 0cf24d9c
+    rows:
+    - 'via x.1968-03-10.wicker-nyt-column: A, B, C, D, E'
+- to-check:
+    id: cal.1960-09.elections-1960-3
+    add:
+    - '[[w.brodie-richard-nixon]], 429, 415 (cited by [[w.wicker-one-of-us]], 235 n.15)'
+- to-check:
+    id: cal.1960-11-11.elections-1960
+    add:
+    - '[[w.halberstam-powers-that-be]], 479 (cited by [[w.wicker-one-of-us]], 234 n.14)'
+- to-check:
+    id: cal.1960-10.elections-1960-king
+    add:
+    - '[[w.schlesinger-thousand-days-1965]], 73–74 (cited by [[w.wicker-one-of-us]], 241 n.20)'
+- to-check:
+    id: cal.1960-10-31.elections-1960-nixon-3
+    add:
+    - '[[w.halberstam-powers-that-be]], 472 (cited by [[w.wicker-one-of-us]], 242 n.23)'
+- to-check:
+    id: cal.1960-11-09.elections-1960-count-7
+    add:
+    - '[[w.bradlee-conversations-with-kennedy]], 32 (cited by [[w.wicker-one-of-us]], 251 n.32)'
+- to-check:
+    id: cal.1960.elections-1960-kennedy-30
+    add:
+    - '[[w.schlesinger-thousand-days-1965]], 64–65 (cited by [[w.wicker-one-of-us]], 257 n.38)'
+    - '[[w.brodie-richard-nixon]], 546 (cited by [[w.wicker-one-of-us]], 257 n.39)'
+- add-words:
+    id: cal.1960-11.opinion-2
+    after: end
+    words: 'Gallup puts the Jews at 75 percent Democratic in 1956 and 81 in 1960, and Blacks at 61 and 68; Catholics gave Stevenson 51 percent in 1956, and only 3 percent of those voters cross to Nixon.'
+    item: '[[w.wicker-one-of-us]], 237–38'
+- add-words:
+    id: cal.1960-11-14.transition-and-staff
+    after: end
+    words: 'The two also go over their pollsters, Louis Harris and Claude Robinson, their staffs and farm policy, and Nixon gives views of the CIA and the State Department. Nixon advises against recognizing Communist China or a "two-Chinas" policy; admitting it to the United Nations would "make a mockery" of the Charter''s limit to "peace-loving nations." By Klein''s account, Nixon early assures Kennedy of no political or legal challenge.'
+    item: '[[w.wicker-one-of-us]], 255–56'
+- names:
+    id: cal.1960-11-14.transition-and-staff
+    add: [Louis Harris, Claude Robinson, Klein]
+- check:
+    id: cal.1960-11-14.transition-and-staff
+    text: 'Check: Wicker, 254, says Nixon''s reply on how he carried Ohio is not given in *Six Crises*.'
+- edit:
+    id: cal.1960-08-01.elections-1960-2
+    base: 5d41998d
+    set:
+      gloss:
+        title: 'Commentary'
+        text:
+        - 'Wicker (1991): the memorandum, prepared for the 1956 bid for second place and widely distributed, continued through 1960 to underpin the primary and general campaigns, arguing that the Catholic vote, about one voter in four, was concentrated in the big Northern states ([[w.wicker-one-of-us]], 236).'
+- edit:
+    id: cal.1960-09-23.elections-1960-nixon-7
+    base: c585ff02
+    set:
+      gloss:
+        title: 'Commentary'
+        text:
+        - 'Wicker (1991): Haldeman, ostensibly only the tour director, knew how to fend off unwanted advice and stood guard at the door, shielding Nixon from political give-and-take that might have steered Nixon from some mistakes ([[w.wicker-one-of-us]], 245).'
+- edit:
+    id: cal.1960-12-05.elections-1960-religion
+    base: ed1ccb45
+    set:
+      gloss:
+        title: 'Commentary'
+        text:
+        - 'Flinn (1962), in the *Western Political Quarterly*: in Ohio Kennedy gained no more than 1 percent over Stevenson''s 1956 vote among non-Catholics and probably made a very large gain among Catholics, but not enough to carry the state, where Catholics were only 16 percent of the population ([[w.wicker-one-of-us]], 255).'
+- edit:
+    id: cal.1967-09-04.elections-1968
+    base: 309bd0e0
+    set:
+      gloss:
+        title: 'Commentary'
+        text:
+        - 'Wicker (1991): the clear stand against the war''s supposed reason, which might have brought Romney the antiwar groups, was mostly lost in the furor over "brainwashing," a Korean War word ([[w.wicker-one-of-us]], 297).'
+        - 'Wicker (1991): the remark was probably the deathblow to Romney''s candidacy ([[w.wicker-one-of-us]], 298).'
+        - 'Wicker (1991): "brainwashing" earned Romney minor cult approval in the antiwar movement, and summed up reporters'' sense of Romney as a bumbler ([[w.wicker-one-of-us]], 297).'
+- edit:
+    id: cal.1960.elections-1960-nixon-46
+    base: 58927a22
+    kind: expand
+    set:
+      when: Sept.–Nov.
+      date: '1960-09'
+      c: 'Wicker remarks to Ed Terrar, a political operative travelling with Lodge''s campaign, that Lodge''s most effective applause line, "No one is going to take over the United States and no one is going to take over the world," seems almost meaningless; Terrar answers that Nixon''s best line in 1958, "Their campaign is going down and our campaign is going up!", meant nothing either but never failed to get crowds up and screaming.'
+- check:
+    id: cal.1960.elections-1960-nixon-46
+    text: 'Check: the day.'
+- edit:
+    id: cal.1967-11-30.elections-1968-3
+    base: 73b0a515
+    kind: reword
+    set:
+      c: 'McCarthy, a Catholic intellectual with a distant manner, resents "political Catholics" like the Kennedys and would restrain the federal power that Robert Kennedy would use.'
+- check:
+    id: cal.1960.elections-1960-nixon-61
+    text: 'Check: the month of the book''s publication.'
+- check:
+    id: cal.1960-10.elections-1960-nixon-24
+    text: 'Check: the days.'
+- check:
+    id: cal.1960-11.elections-1960-nixon-8
+    text: 'Check: the day.'
+- check:
+    id: cal.1960.elections-1960-religion-12
+    text: 'Check: the day.'
+- check:
+    id: cal.1960.elections-1960-nixon-62
+    text: 'Check: the day.'
+- check:
+    id: cal.1961-01-21.republican-party-2
+    text: 'Check: the day.'
+- check:
+    id: cal.1968-02.elections-1968-6
+    text: 'Check: the day.'
+- check:
+    id: cal.1967-12.elections-1968-15
+    text: 'Check: the days of the poll and of Stone''s remark.'
+- check:
+    id: cal.1967-12.elections-1968-14
+    text: 'Check: whether these are the poll Rockefeller paid for, [[cal.1967-12-28.elections-1968]].'
+- edit:
+    id: cal.1960-09-12.elections-1960-2
+    base: 6b9d8c75
+    set:
+      src:
+        c: 21aa5b22
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=746: 1, 2, 3'
+        - 'https://www.presidency.ucsb.edu/documents/excerpts-remarks-the-vice-president-friendship-airport-baltimore-md: 1, 2, 3'
+        - 'w.nixon-rn 218: 1, 2, 3'
+        - 'w.nixon-six-crises 320: 3'
+        - 'w.nixon-six-crises 328: 1'
+        - 'w.nixon-six-crises 330: 1, 2'
+        - 'w.white-making-of-the-president 273, 276: 1, 2'
+        - 'w.ambrose-nixon-1987 567: 1, 2, 3'
+        - 'w.buchanan-greatest-comeback 198: ?'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1585: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1620: 1, 4'
+        - 'w.gellman-campaign-of-the-century 169: 6'
+        - 'w.black-richard-m-nixon 405: ?'
+        - 'w.black-richard-m-nixon 405: 1, 2, 3, 4, 6, 7'
+        - 'w.wicker-one-of-us 227: ?'
+        - 'via w.gellman-campaign-of-the-century 169 n.55: 6'
+- edit:
+    id: cal.1960-09-26.elections-1960-2
+    base: 704b8c7a
+    set:
+      src:
+        c: fbe65187
+        rows:
+        - 'w.white-making-of-the-president 291: 1'
+        - 'w.gellman-campaign-of-the-century 203: 1'
+        - 'w.wicker-one-of-us 230: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 203 n.45: 1'
+- edit:
+    id: cal.1960-10-25.king
+    base: ef4dc5de
+    set:
+      src:
+        c: 1825dc25
+        rows:
+        - 'w.schlesinger-robert-kennedy-and-his 216: 1'
+        - 'w.white-making-of-the-president 321–22: 1'
+        - 'w.mann-walls-of-jericho 283: 1'
+        - 'w.thomas-robert-kennedy 101: 1'
+        - 'w.gifford-center-cannot-hold 86: 1'
+        - 'w.goodwin-remembering-america 121: 1'
+        - 'w.sorensen-counselor 271: 1'
+        - 'w.wofford-of-kennedys-and-kings 16: 1, 8, 9'
+        - 'w.kallina-kennedy-v-nixon 153: 1'
+        - 'w.nixon-six-crises 362: 1'
+        - 'w.sorensen-kennedy 188, 215–16: ?'
+        - 'w.ambrose-nixon-1987 596: ?'
+        - 'w.cq-weekly-report Oct. 28, 1960, 1778: 10, 11, 12'
+        - 'w.gellman-campaign-of-the-century 218–19: 6, 7, 4'
+        - 'w.hsca-final-report 269: 10, 11, 12'
+        - 'w.farrell-richard-nixon 287: ?'
+        - 'w.black-richard-m-nixon 414: ?'
+        - 'w.wicker-one-of-us 239: ?'
+        - 'via w.gellman-campaign-of-the-century 219 n.8a: 7'
+        - 'via w.gellman-campaign-of-the-century 219 n.8b: 7'
+        - 'via w.gellman-campaign-of-the-century 219 n.9a: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9b: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9c: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9d: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9e: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9f: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9g: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9h: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9j: 4'
+        - 'via w.gellman-campaign-of-the-century 219 n.9n: 4'
+        - 'via w.ambrose-nixon-1987 597 n.34: 9, 11, 7'
+        - 'via x.1997-09.kuhn-footnote-to-history: 1, 11'
+        - 'via x.2000.papers-of-mlk: 1'
+        - 'via x.1960-10-24.ac-oct-24-26-27-1960: 1, 6, 10'
+        - 'via x.1960-10-26.nyt-oct-26-27-1960: 1, 6, 10'
+- edit:
+    id: cal.1960-10-26.elections-1960-king-4
+    base: ea4e0385
+    set:
+      src:
+        c: d5aa8b5f
+        rows:
+        - 'w.wofford-of-kennedys-and-kings 19: ?'
+        - 'w.black-richard-m-nixon 414: 2'
+        - 'w.wicker-one-of-us 241: ?'
+- edit:
+    id: cal.1960-10.elections-1960-king
+    base: bb601d1c
+    set:
+      src:
+        c: 1ade4287
+        rows:
+        - 'w.ambrose-nixon-1987 596–97: 4, 5'
+        - 'w.aitken-nixon ch. 14 at n.19: ?'
+        - 'w.farrell-richard-nixon 288, 626 n.: 2'
+        - 'w.wicker-one-of-us 241: 4, 5, 2, 3'
+        - 'via x.undated.nixon-unpublished-comment-king: 2'
+        - 'via x.2000.papers-of-mlk: 2'
+        - 'w.farrell-richard-nixon 289: 6'
+- edit:
+    id: cal.1960-10-31.elections-1960-nixon-3
+    base: 6f38cc54
+    set:
+      src:
+        c: 44e40d7d
+        rows:
+        - 'w.wicker-one-of-us 242: all'
+        - 'via w.wicker-one-of-us 242 n.22: A'
+- edit:
+    id: cal.1960-11-13.elections-1960-2
+    base: 8fc12153
+    set:
+      src:
+        c: 925b0f23
+        rows:
+        - 'w.kallina-kennedy-v-nixon 187: 1, 4, 5'
+        - 'w.nixon-six-crises 403–5: 1, 4, 5'
+        - 'w.sorensen-kennedy 232: 1'
+        - 'w.eisenhower-white-house-years 603: 3'
+        - 'w.eisenhower-white-house-years 603: ?'
+        - 'w.gellman-campaign-of-the-century 273: 1, 4, 5, 3'
+        - 'w.black-richard-m-nixon 422: ?'
+        - 'w.wicker-one-of-us 253: 1, 4, 5, 3'
+        - 'via w.gellman-campaign-of-the-century 273 n.16: 1'
+        - 'via w.black-richard-m-nixon 423 n.56: 1, 4'
+        - 'via x.1960-11-12.telephone-calls-nov-12-1960-diary-ddel: 5'
