@@ -145,7 +145,7 @@ The cuts. The merge stores a numbered cut in the line at the part's end: `'... o
 
 The `src` rows, the hidden map: `{c: <hash of c>, rows: ['w.caro-passage-of-power 492: 1', 'via w.dallek-flawed-giant 70 n.36: 2', '<a link's address>: all']}`, written only by patch. Every row names an item the note or `c` prints; `check` keeps the two together [claims]. A row may name a field, `date`, `time` or `place`. Keep the rows other runs wrote.
 
-The commands. `./bib claims show ID` prints the parts and the entry with its sources as footnotes (`--inline`: inline); read them in a scratch copy with your patch merged. `./bib claims seed ID` prints the mechanical map to start from; `./bib claims stats` the count. The STYLE: `tools/bib/claims.py`.
+The commands. `./bib claims show ID` prints the parts and the entry with its sources as footnotes (`--inline`: inline); read them in a scratch copy with your patch merged. `./bib claims seed ID` prints the mechanical map to start from; `./bib claims stats` the count; `./bib claims untied` the entries that tie some sources to a sentence and leave others at `?`. A patch may not add one: name the words (`src: {id, row, on}`). The STYLE: `tools/bib/claims.py`.
 
 Adding words (C18): `add-words: {id, after: 'Yang Shangkun attends.', words: 'Zhu De and Chen Yi are on the rostrum.', item: '[[w.card]], III, 1900'}`; `after: end` for the end of the line. The source is then cited for those words alone. Tag and name each person added (a `names` op). The parenthetical is then left for a reading that differs (a variant). Not for another act of the day (its own entry), a later judgment (the gloss, C16), or detail past the house's compression. Each such edit is a row in your book-check file.
 

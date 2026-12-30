@@ -16,8 +16,8 @@ STYLE
     FRUS ..." not repeated where it names its print or the note cites it. A record the map names that the note cites
     in its printing or recording (a FRUS document, the Papers' page, the Miller Center's or PRDE's tape) is no
     source of its own: the print cited is (the owner, Nov. 21, 2026). One item twice (two links of one cite) once.
-    Sources the map has not yet given units (`?`) and items of the note no row names close the last footnote, but the
-    day's label's (the chamber's sitting, DAY_LABEL), which go in the first, as the mechanical map gives them
+    Sources the map has not yet given units (`?`) and items of the note no row names go in no footnote (STYLE 14), but
+    the day's label's (the chamber's sitting, DAY_LABEL), which go in the first, as the mechanical map gives them
     (claims.py, STYLE 7; the owner, Nov. 21, 2026: "should only be in the first footnote"). A label's items (claims.py, STYLE 7: "The Senate sat from noon to 7:02 p.m.: Daily Digest, D468") are a sentence of
     their own under the label, the footnote's other cites citation sentences; each sentence closes with a full stop.
  4. *id*. (the owner: "italicize the 'id' but leave the full stop in plain roman ... A departure from the Bluebook"): a
@@ -65,6 +65,13 @@ STYLE
     has it for the unit, prints as the note cites it; the record prints where the note cites it or its copy itself;
     a note's own text is cited by an item of the note ("88 n.32"), STYLE 11. An unread record still goes behind "To
     check:" (STYLE 7). VIA_PRINTS restores the old form ("88 & n.32 (citing the record)", STYLE 3) for comparison.
+14. A source tied to no unit is no unit's (the owner, Dec. 30, 2026; until then it closed the last footnote, and read as
+    the last sentence's): the cites stand together after the last footnote, with no number, under UNTIED ("Not yet
+    matched to a sentence: "); a remark that cites nothing ("Departments 3 to 8 got copies") goes back among the note's
+    other sentences, in the note's order. What goes on from a cite after a semicolon ("729 n.a.") is given with
+    that cite. A line whose tied sources all stand under one mark keeps that mark where the mark
+    does not close the line, so that what is tied still shows. ./bib claims untied counts what is left (claims.py,
+    STYLE 12).
 """
 import collections
 import datetime
@@ -76,6 +83,7 @@ from . import claims, publaw, witnesses
 # the day's label: the chamber's sitting ("The Senate sat from noon to 8:05 p.m.: [Daily Digest, D3](…)"); a label
 # of one fact ("After the NSC: …") stays with the sources no row names, at the end (STYLE 3)
 DAY_LABEL = re.compile(r"The (?:Senate|House)\b[^:]*\b(?:sat|met)\b")
+UNTIED = "Not yet matched to a sentence: "       # the head of the sources tied to no sentence (STYLE 14)
 SEP = "\n\n"          # between footnotes while the note's passes run over them as one text
 MARK = "{}"
 
@@ -434,9 +442,57 @@ def shared(runs, mode=REPEAT, k=COMMON):
     return [runs[0]] + [[key, last, [sup] + [x for x in cites if _ck(x) not in common]] for key, last, cites in runs[1:]]
 
 
+# A source's own title or a document's name at the head of an item: a cite, whatever is_cite makes of it.
+TITLED = re.compile(r"[*\"]|(?:Telegram|Memorandum|Minutes|Letter|Protocol|\d+ Cong\. Rec\.)\b(?!: )")
+
+
+def _spots(note, texts):
+    """Where each of the texts, given in the note's order, stands in it (None: not found)."""
+    out, at = [], 0
+    for t in texts:
+        i = note.find(t, at)
+        out.append(None if i < 0 else i)
+        at = at if i < 0 else i + len(t)
+    return out
+
+
+def _tail(e, tail):
+    """The sources tied to no unit (_cites' tail) as (the cites, the note's other sentences). An item after a semicolon
+    ("*Work*, III, 1051 n.1; 729 n.a.") goes on from the one before it, and is given with that one's cite, not alone. A
+    remark is a sentence again, in the note's order with those that cite nothing (STYLE 14)."""
+    from .citeform import is_cite
+    note = e.get("n") or ""
+    srcs, other = claims.note_parts(note)
+    at = _spots(note, srcs)
+    asked = {item for *_, u, item in claims.resolve(e) if u == "?"}
+    whole = lambda x: (x["label"] + ": " if x.get("label") else "") + x["text"]
+    goes_on = lambda i: i > 0 and at[i] is not None and note[:at[i]].rstrip().endswith(";")
+    loose, said, last = [], [], None             # last: (the index in srcs, the dict or the remark it went to)
+    for x in tail:
+        i = next((i for i, t in enumerate(srcs) if t in (x["text"], whole(x))), None)
+        cite = x["text"] in asked or whole(x) in asked or x.get("label") or is_cite(x["text"]) or TITLED.match(x["text"])
+        if i is not None and goes_on(i) and not is_cite(x["text"]) and not x.get("label"):
+            if last and last[0] == i - 1:
+                last[1]["text"] += "; " + x["text"]
+                last = (i, last[1])
+                continue
+            j = i - 1
+            while goes_on(j) and not is_cite(srcs[j]):
+                j -= 1
+            text = srcs[j] + "; " + x["text"]
+            x, cite = dict(x, text=text, key=text), True
+        x = dict(x, at=at[i] if i is not None else None)
+        (loose if cite else said).append(x)
+        last = (i, x) if i is not None else None
+    said = [(x["at"], x["text"][:1].upper() + x["text"][1:]) for x in said] + list(zip(_spots(note, other), other))
+    said.sort(key=lambda p: len(note) if p[0] is None else p[0])
+    return loose, [t if re.search(r"[.?!][\"”’)]*$", t) else t + "." for _, t in said]
+
+
 def build(series, e, _probe=False):
     """None where the entry is shown as before (STYLE 2); else (groups, notes, rest): groups, the index of each run's
-    last unit and its footnote's number; notes, each footnote's markup; rest, the note's other sentences."""
+    last unit and its footnote's number; notes, each footnote's markup, and after them the untied sources', opening
+    UNTIED, with no group (STYLE 14); rest, the note's other sentences."""
     c = e.get("c")
     if not isinstance(c, str) or not c or not e.get("n"):
         return None
@@ -451,14 +507,10 @@ def build(series, e, _probe=False):
             runs[-1][1] = i
         else:
             runs.append([key, i, per[i]])
-    if tail:
-        if runs and runs[-1][2]:
-            runs[-1][2] = runs[-1][2] + tail
-        elif runs:
-            runs[-1][2] = tail
     runs = [r for r in runs if r[2]]
-    if len(runs) <= 1:
-        return None
+    loose, rest = _tail(e, tail)
+    if len(runs) <= 1 and not (runs and loose and any(not p for p in per)):
+        return None                       # one footnote or none (STYLE 2), and nothing tied to a part of the line alone
     if head:
         runs[0][2] = runs[0][2] + head
     runs = shared(runs, REPEAT, COMMON)    # the sources every footnote shares (STYLE 8)
@@ -473,10 +525,13 @@ def build(series, e, _probe=False):
         notes.append(_footnote(cites, prev_note, lambda st: _probe or (e["id"], st) in firsts, printed))
         groups.append((last, len(notes)))
         prev_note = cites
+    if loose:                              # the sources tied to no sentence: apart, with no mark (STYLE 14)
+        loose = _in_order(series, loose)
+        stats |= {x["stat"] for x in loose if x.get("stat")}
+        notes.append(UNTIED + _footnote(loose, None, lambda st: _probe or (e["id"], st) in firsts, printed))
     if _probe:
         return stats
-    rest = with_unread(series, e, " ".join(claims.note_parts(e.get("n"))[1]))
-    return groups, notes, rest
+    return groups, notes, with_unread(series, e, " ".join(rest))
 
 
 def apply(series, e, c, body, render, anchor=None):
@@ -534,6 +589,9 @@ def notes_html(notes, eid, render):
     from html import escape
     lis = []
     for n, t in enumerate(notes, start=1):
+        if t.startswith(UNTIED):           # no number, no mark in the line (STYLE 14)
+            lis.append(f'<li class="fu">{render(t)}</li>')
+            continue
         a = escape(f"{eid}-{n}", quote=True)
         lis.append(f'<li id="fn-{a}"><a class="fk" href="#fr-{a}">{n}</a>&ensp;{render(t)}</li>')
     return f'<ol class="fn">{"".join(lis)}</ol>'
@@ -547,6 +605,7 @@ sup.fm a{color:var(--accent);text-decoration:none}
 ol.fn{list-style:none;margin:.25rem 0 0;padding:0;font-size:.88rem;line-height:1.42;color:var(--note)}
 ol.fn li{text-indent:1.4em;margin:.1rem 0}
 ol.fn a.fk{font-family:var(--sans);font-size:.8em;font-weight:600;color:var(--accent);text-decoration:none}
+ol.fn li.fu{text-indent:0;margin-top:.25rem}
 ol.fn li:target{background:color-mix(in srgb,var(--accent) 12%,transparent)}
 ol.e .n{font-size:.88rem;line-height:1.42}
 </style>"""
