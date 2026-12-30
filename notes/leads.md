@@ -7538,3 +7538,20 @@ Each awaits a source that gives its time; the book gives none.
 - The "Hairy" project (XXVIII 57 n.7): cal.1964-05-23.laos-3.
 - Helms's China memorandum of May 25 (XXX 32), not declassified: cal.1964-05-25.intelligence-2.
 - XV 43 n.2 dates Bonn telegram 4310 May 10, though the body says the other subjects of May 23 are being reported separately: find the telegram (POL GER W-US): cal.1964-05-23.west-germany.
+## DDF 1962, II, nos. 145-216 in part (ddf-1962-2-r14, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r14-sonnet.md)
+- cal.1962-11-22.saudi-arabia: the Jeddah telegrams 19-26 and 34-39 (Soulié, Nov. 15 and 18, 1962) are known only by the editors' summary (432 n.2-3).
+- cal.1962-11-15.european-community-12: Boegner's telegrams 1195-99 of Nov. 15 on the German and Dutch tactics over the association convention (473 n.2), not printed.
+- cal.1962-11-22.saudi-arabia-2: who "le défunt roi Séoud" is (no. 159).
+- cal.1962-12-19.european-community-2: who Saller was (no. 204; perhaps Raphaël Saller, not checked).
+## DDF 1962, II, nos. 2-49 in part (ddf-1962-2-r11, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r11-sonnet.md)
+- cal.1962-07-20.romania: the Quai d'Orsay file on Franco-Romanian trade and the Galați rolling mill (the Bucharest telegrams and dispatch 743-AP-SR cited at 92 n.4), not printed.
+- cal.1962-07-01.burundi: Frédéric Max's note on the Mwami is dated only Nov. 21, the year not given (55 n.2).
+## AAPD 1962, docs. 326-363 in part (aapd-1962-r32, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r32-sonnet.md)
+- cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
+- cal.1961-11-14.europe-and-the-alliance: no. 363 dates the state secretaries' meeting Nov. 15, 1961, in the text and Nov. 14 in n.9 (marked "Check").
+- Records cited and not read: *Adenauer, Briefe 1961-1963*, 142-55; *Kabinettsprotokolle* 1962, 355-62 and 445; FRUS 1961-63, XIII, 444-46 and 1081 f.
+## DDF 1962, II, nos. 51-102 in part (ddf-1962-2-r12, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r12-sonnet.md)
+- cal.1961-02.africa: tome II (no. 102, 287 n.3) gives the great Bakongo revolt as Mar. 15-16; cal.1961-03-15.angola is linked to it by "perhaps".
+- cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
+- cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
+- Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.

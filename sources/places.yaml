@@ -74,6 +74,10 @@
   name: Agadir
   zone: Africa/Casablanca
   in: ma
+- key: agordat
+  name: Agordat
+  zone: Africa/Asmara
+  in: et
 - key: agra
   name: Agra
   zone: Asia/Kolkata
@@ -502,14 +506,14 @@
   zone: Asia/Kolkata
   in: in
   kind: region
-- key: asuncion
-  name: Asunción
-  zone: America/Asuncion
-  in: py
 - key: astrakhan
   name: Astrakhan
   zone: Europe/Astrakhan
   in: ussr
+- key: asuncion
+  name: Asunción
+  zone: America/Asuncion
+  in: py
 - key: aswan
   name: Aswan
   zone: Africa/Cairo
@@ -1057,6 +1061,10 @@
   name: Beirut
   zone: Asia/Beirut
   in: lb
+- key: beja
+  name: Béja
+  zone: Africa/Tunis
+  in: tn
 - key: belgium
   name: Belgium
   zone: Europe/Brussels
@@ -1128,8 +1136,7 @@
   zone: Asia/Kolkata
   in: in
   region: uttar-pradesh
-  aliases:
-    - varanasi
+  aliases: [varanasi]
   authority: recalled
 - key: bengbu
   name: Bengbu
@@ -1473,6 +1480,10 @@
   name: Bồ Đề
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: bobo-dioulasso
+  name: Bobo-Dioulasso
+  zone: Africa/Ouagadougou
+  in: hv
 - key: boca-raton
   name: Boca Raton, Fla.
   zone: America/New_York
@@ -1483,10 +1494,6 @@
   in: in
   region: bihar
   authority: region recalled
-- key: bobo-dioulasso
-  name: Bobo-Dioulasso
-  zone: Africa/Ouagadougou
-  in: hv
 - key: bodo
   name: Bodø
   zone: Europe/Oslo
@@ -2545,8 +2552,7 @@
   name: Colombey-les-Deux-Églises
   zone: Europe/Paris
   in: fr
-  aliases:
-    - colombey
+  aliases: [colombey]
 - key: colombo
   name: Colombo
   zone: Asia/Colombo
@@ -2795,9 +2801,7 @@
   name: Đà Nẵng
   zone: Asia/Ho_Chi_Minh
   in: rvn
-  aliases:
-    - tourane
-    - danang
+  aliases: [tourane, danang]
 - key: da-nang-air-base
   name: Đà Nẵng air base
   zone: Asia/Ho_Chi_Minh
@@ -4182,14 +4186,14 @@
   in: in
   region: uttar-pradesh
   authority: region recalled
-- key: gothenburg
-  name: Gothenburg
-  zone: Europe/Stockholm
-  in: se
 - key: gorky
   name: Gorky
   zone: Europe/Moscow
   in: ussr
+- key: gothenburg
+  name: Gothenburg
+  zone: Europe/Stockholm
+  in: se
 - key: gould-ar
   name: Gould, Ark.
   zone: America/Chicago
@@ -4399,8 +4403,7 @@
   in:
     - drv
     - prc
-  aliases:
-    - tonkin-gulf
+  aliases: [tonkin-gulf]
 - key: gulfport
   name: Gulfport, Miss.
   zone: America/Chicago
@@ -5400,8 +5403,7 @@
   name: Jakarta
   zone: Asia/Jakarta
   in: id
-  aliases:
-    - djakarta
+  aliases: [djakarta]
 - key: jakarta-special-capital-region
   name: the Jakarta Special Capital Region
   zone: Asia/Jakarta
@@ -5805,6 +5807,11 @@
   name: Kampala
   zone: Africa/Kampala
   in: ug
+- key: kampen
+  name: Kampen
+  zone: Europe/Berlin
+  in: de
+  authority: recalled
 - key: kampot-province
   name: Kampot province
   zone: Asia/Phnom_Penh
@@ -7134,6 +7141,11 @@
   name: Macon County, Ala.
   zone: America/Chicago
   st: AL
+- key: madagascar
+  name: Madagascar
+  zone: Indian/Antananarivo
+  in: mg
+  authority: recalled
 - key: madera
   name: Madera, Cal.
   zone: America/Los_Angeles
@@ -7319,6 +7331,11 @@
   name: Manzhouli
   zone: Asia/Shanghai
   in: prc
+- key: maradi
+  name: Maradi
+  zone: Africa/Niamey
+  in: ne
+  authority: recalled
 - key: marianna-ar
   name: Marianna, Ark.
   zone: America/Chicago
@@ -7536,6 +7553,11 @@
   name: Mengyin
   zone: Asia/Shanghai
   in: prc
+- key: menzel-bourguiba
+  name: Menzel-Bourguiba
+  zone: Africa/Tunis
+  in: tn
+  authority: recalled
 - key: merauke
   name: Merauke
   zone: Asia/Jayapura
@@ -7732,8 +7754,7 @@
   name: Mogadishu
   zone: Africa/Mogadishu
   in: so
-  aliases:
-    - mogadiscio
+  aliases: [mogadiscio]
 - key: mohammedia
   name: Mohammedia
   zone: Africa/Casablanca
@@ -8039,8 +8060,7 @@
   name: Nam Tha
   zone: Asia/Vientiane
   in: la
-  aliases:
-    - namtha
+  aliases: [namtha]
 - key: nampa-id
   name: Nampa, Idaho
   zone: America/Boise
@@ -8232,8 +8252,7 @@
   name: New Delhi
   zone: Asia/Kolkata
   in: in
-  aliases:
-    - delhi
+  aliases: [delhi]
 - key: new-guinea
   name: New Guinea
   zone: Pacific/Port_Moresby
@@ -8362,6 +8381,11 @@
   name: Nicosia
   zone: Asia/Nicosia
   in: cy
+- key: nigeria
+  name: Nigeria
+  zone: Africa/Lagos
+  in: ng
+  authority: recalled
 - key: niigata
   name: Niigata
   zone: Asia/Tokyo
@@ -8753,22 +8777,22 @@
   name: Ottawa
   zone: America/Toronto
   in: ca
-- key: ouargla
-  name: Ouargla
-  zone: Africa/Algiers
-  in: dz
-- key: oujda
-  name: Oujda
-  zone: Africa/Casablanca
-  in: ma
 - key: ouagadougou
   name: Ouagadougou
   zone: Africa/Ouagadougou
   in: hv
+- key: ouargla
+  name: Ouargla
+  zone: Africa/Algiers
+  in: dz
 - key: ouidah
   name: Ouidah
   zone: Africa/Porto-Novo
   in: dy
+- key: oujda
+  name: Oujda
+  zone: Africa/Casablanca
+  in: ma
 - key: ovamboland
   name: Ovamboland
   zone: Africa/Windhoek
@@ -8969,9 +8993,7 @@
   name: Peking
   zone: Asia/Shanghai
   in: prc
-  aliases:
-    - peiping
-    - beijing
+  aliases: [peiping, beijing]
 - key: pelham-ny
   name: Pelham, N.Y.
   zone: America/New_York
@@ -9305,6 +9327,11 @@
   name: Plesetsk
   zone: Europe/Moscow
   in: ussr
+- key: pleumeur-bodou
+  name: Pleumeur-Bodou
+  zone: Europe/Paris
+  in: fr
+  authority: recalled
 - key: ploiesti
   name: Ploiești
   zone: Europe/Bucharest
@@ -10135,15 +10162,13 @@
   zone: Europe/Berlin
   in: de
   kind: region
-  aliases:
-    - saar
+  aliases: [saar]
 - key: sabah
   name: Sabah
   zone: Asia/Kuching
   in: uk
   kind: region
-  aliases:
-    - north-borneo
+  aliases: [north-borneo]
   authority: recalled
 - key: sackville-new-brunswick
   name: Sackville, New Brunswick
@@ -10808,8 +10833,7 @@
   zone: Asia/Karachi
   in: pk
   kind: region
-  aliases:
-    - sind
+  aliases: [sind]
   authority: recalled
 - key: singapore
   name: Singapore
@@ -11139,8 +11163,7 @@
   name: Stanleyville
   zone: Africa/Lubumbashi
   in: zr
-  aliases:
-    - kisangani
+  aliases: [kisangani]
 - key: starr-county-tx
   name: Starr County, Tex.
   zone: America/Chicago
@@ -11720,8 +11743,7 @@
   name: Thessaloniki
   zone: Europe/Athens
   in: gr
-  aliases:
-    - salonika
+  aliases: [salonika]
 - key: thi-qua
   name: Thị Qua bridge
   zone: Asia/Ho_Chi_Minh
@@ -12562,8 +12584,7 @@
   zone: Asia/Jayapura
   in: nl
   kind: region
-  aliases:
-    - west-irian
+  aliases: [west-irian]
 - key: west-nusa-tenggara
   name: West Nusa Tenggara
   zone: Asia/Makassar
@@ -12945,8 +12966,7 @@
   name: Xinjiang
   zone: Asia/Shanghai
   in: prc
-  aliases:
-    - sinkiang
+  aliases: [sinkiang]
 - key: xinjin
   name: Xinjin county
   zone: Asia/Shanghai
@@ -13310,8 +13330,7 @@
   zone: Europe/Kyiv
   in: ussr
   region: ukraine
-  aliases:
-    - zaporozhye
+  aliases: [zaporozhye]
   authority: recalled
 - key: zarechye
   name: Zarechye
