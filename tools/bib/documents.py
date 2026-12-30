@@ -125,6 +125,10 @@ def _key(series, m):
 # ---------------------------------------------------------------- the two forms (STYLE 2)
 
 def day(iso):
+    if "/" in (iso or ""):                    # a number that prints the talks of several days: "Mar. 23–Apr. 2, 1960"
+        a, b = (day(x) for x in iso.split("/"))
+        (ma, ya), (mb, yb) = (x.split(", ") for x in (a, b))
+        return f"{a}–{b}" if ya != yb else f"{ma}–{mb.split()[1] if ma.split()[0] == mb.split()[0] else mb}, {yb}"
     m = re.match(r"^(\d{4})(?:-(\d\d))?(?:-(\d\d))?$", iso or "")
     if not m:
         return ""
@@ -215,7 +219,7 @@ def tail(r):
         return f"{ABBR[k]} {re.sub('^No. ', '', no)}"
     if r["parties"]:
         ts = [t[1] for t in _toks(r["parties"]) if t[2] != "+"]
-        return "–".join(ts) + (" telephone" if "telephone" in k else "") + f" conversation{end}"
+        return "–".join(ts) + (" telephone" if "telephone" in k else "") + f" conversation{'s' if k.startswith('Records') else ''}{end}"
     if r["body"]:
         how, who = _group(r["body"])
         w = NSC.sub("NSC", re.sub(r"^the ", "", who))

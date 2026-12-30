@@ -1336,6 +1336,37 @@ def fr_talk(ppl, read, key):
     return toks if toks[0] != toks[1] else []
 
 
+FR_SIDES = {"Allemand": "German", "Américain": "American", "Argentin": "Argentine", "Autrichien": "Austrian", "Britannique": "British", "Danois": "Danish",
+            "Grec": "Greek", "Japonais": "Japanese", "Marocain": "Moroccan", "Mexicain": "Mexican", "Portugais": "Portuguese"}
+FR_LEADERS = {"eisenhower": ("eisenhower-dwight-d", "Eisenhower"), "kennedy": ("kennedy-john-f", "Kennedy"), "macmillan": ("macmillan-harold", "Macmillan"),
+              "lubke": ("lubke-heinrich", "Lübke")}
+
+
+def fr_talks(ppl, h, read, year):
+    """A number that prints the talks of several days together ("Entretiens franco-allemands de Paris (3-5 juillet 1962)"): (its
+    first day, its last, the two parties where it names them, the countries), or None. The DDF date it by the last day alone."""
+    mois = "|".join(MOIS)
+    for text in (h, read):
+        x = re.sub(r"\s+", " ", text.replace("’", "'"))[:230]
+        x = re.sub(r"(?<=\b2) (?=1-\d\d)", "", x)                          # "(2 1-23 Janvier 1963)"
+        x = re.split(r" I (?=[A-ZÀ-Ü])", x)[0] if " I " in x else x
+        if not re.search(r"entretiens|conversations|entretiens annexes", x, re.I):
+            continue
+        m = re.search(rf"\b(\d+)(?:er)?(?: ({mois}))? ?(?:-|–|et|au|,)(?: ?\d+(?:er)?(?: {mois})?(?:;| et| -|,))* ?(\d+)(?:er)? ({mois})\b", x, re.I)
+        m = re.search(rf"\b(\d+)-\d+ ({mois}); .*?-(\d+) ({mois})\b", x, re.I) or m
+        if not m:
+            continue
+        m2 = MOIS.index(m[4].lower()) + 1
+        m1 = MOIS.index(m[2].lower()) + 1 if m[2] else m2
+        a, b = f"{year}-{m1:02}-{int(m[1]):02}", f"{year}-{m2:02}-{int(m[3]):02}"
+        if not a < b:
+            continue
+        side = next((v for k, v in FR_SIDES.items() if re.search(r"\b[fe]ranco " + _plain(k), _plain(x), re.I)), "")
+        who = [ppl.show(*v) for k, v in FR_LEADERS.items() if re.search(r"de gaulle\b.*\b" + k, _plain(x))]
+        return a, b, [ppl.show("de-gaulle-charles", "de Gaulle"), who[0]] if len(who) == 1 else [], side
+    return None
+
+
 def ddf(ppl):
     out, heads = [], ddf_heads()
     for x in csv.DictReader(open(os.path.join(ROOT, "sources", "printed-docs", "ddf.tsv"), encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
@@ -1375,6 +1406,15 @@ def ddf(ppl):
                         toks.append(tok)
             if len(toks) != 2 or toks[0] == toks[1]:
                 toks = fr_talk(ppl, heads.get(r["key"], ""), r["key"])
+            days = fr_talks(ppl, x["heading"], read, y)
+            if days:
+                r["kind"], r["date"], r["_d"] = "Records of conversations", f"{days[0]}/{days[1]}", x["date"] if days[0] <= x["date"] <= days[1] else days[1]
+                toks = toks or days[2]
+                if not toks and days[3]:
+                    r["title"] = f"Records of Franco-{days[3]} conversations"
+                    r["sure"] = ""
+                    out.append(r)
+                    continue
             if toks:
                 r["parties"] = "; ".join(toks)
             else:
@@ -1403,24 +1443,25 @@ def in_order(out):
     text layer, and is left out ("date" in sure)."""
     import bisect
     vols = collections.defaultdict(list)
+    of = lambda r: r.get("_d") or r["date"]          # talks of several days stand by the day the volume gives them
     for r in out:
         vols[r["key"].rpartition("/")[0]].append(r)
     for v, rs in vols.items():
         y, _, tome = v.partition("-")[2].partition("/")
         lo, hi = {"I": (f"{y}-01-01", f"{y}-06-30"), "II": (f"{y}-07-01", f"{y}-12-31")}.get(tome, (f"{y}-01-01", f"{y}-12-31"))
         rs.sort(key=lambda r: int(re.search(r"\d+", r["key"].rpartition("/")[2]).group(0)))
-        ok = [r for r in rs if r["date"] and lo <= r["date"] <= hi]
+        ok = [r for r in rs if of(r) and lo <= of(r) <= hi]
         ends, at, back = [], [], {}                      # the longest run of days that never goes back
         for i, r in enumerate(ok):
-            j = bisect.bisect_right(ends, r["date"])
+            j = bisect.bisect_right(ends, of(r))
             back[i] = at[j - 1] if j else None
-            ends[j:j + 1], at[j:j + 1] = [r["date"]], [i]
+            ends[j:j + 1], at[j:j + 1] = [of(r)], [i]
         keep, i = set(), at[-1] if at else None
         while i is not None:
             keep.add(ok[i]["key"])
             i = back[i]
         for r in rs:
-            if r["key"] not in keep:
+            if r["key"] not in keep and not (r.get("_d") and lo <= r["date"][:10] <= hi):      # a span is the heading's own
                 r["date"], r["sure"] = "", (r["sure"] + " date").strip()
     return out
 

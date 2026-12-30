@@ -135,3 +135,8 @@ def test_parts(what, kind, date, want):
     import parts
     x = parts.row(Names(), {"id": "x.1963.a", "what": what, "kind": kind, "date": date})
     assert (D.head(x) if x else None) == want
+
+
+def test_a_span_of_days():
+    assert D.day("1960-03-23/1960-04-02") == "Mar. 23–Apr. 2, 1960" and D.day("1962-07-03/1962-07-05") == "July 3–5, 1962"
+    assert D.day("1961-12-30/1962-01-02") == "Dec. 30, 1961–Jan. 2, 1962"

@@ -44,3 +44,12 @@ def test_the_ministry_writes():
     p = People()
     assert d.french(p, "le Ministère des Aefaires Étrangères", "ddf-1960/I/72")[0].startswith("the Foreign Ministry|")
     assert d.french(p, "le Ministre des Affaires Étrangères", "ddf-1960/I/72")[0].startswith("the Foreign Minister|")
+
+
+def test_talks_of_several_days():
+    f = lambda h, y: d.fr_talks(People(), h, "", y)
+    assert f("Entretiens du Général de Gaulle et de M. Khrouchtchev (23-25 mars; 1er-2 avril 1960.) I Entretien du 23 mars", "1960")[:2] == ("1960-03-23", "1960-04-02")
+    a = f("Entretiens Franco-Allemands de Paris (2 1-23 Janvier 1963) I Tête-à-tête", "1963")
+    assert a[:2] == ("1963-01-21", "1963-01-23") and a[3] == "German"
+    assert f("Comptes Rendus des entretiens de Gaulle-Kennedy (31 mai-2 juin) I Entretien", "1961")[2][1].startswith("kennedy-john-f")
+    assert f("Entretien du général de Gaulle et de M. Kennedy le 2 juin 1961", "1961") is None
