@@ -48,7 +48,7 @@ A news photograph (C5): the cite names the caption, "(photograph)". A photograph
 
 ## *Renmin ribao*
 
-C10's clause on *Renmin ribao*'s reports of China's own economic and social affairs, in full. Such a report is a unit, and is told, where it records:
+N1 (`rules/newspapers.md`), on *Renmin ribao*'s reports of China's own economic and social affairs, in full. Such a report is a unit, and is told, where it records:
 - (a) a decision, a directive, a conference or a campaign of the Center, a ministry, or a province's or a large city's party committee or government;
 - (b) a milestone of a project: begun, finished, in operation, or a national first;
 - (c) a figure for the nation, a province, a large city or a sector;

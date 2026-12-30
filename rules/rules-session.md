@@ -8,7 +8,7 @@ A draft from another session (usually the queue session), by `send_message`: the
 
 ## What it reads
 
-At each start: `rules/README.md`, this file, `rules/content.md`, `rules/languages.md`, `rules/running.md`. For a draft: its diff against `main` (`git diff origin/main...BRANCH`); the owner's words it cites, in full; the rules around the change; the guide sections and the code that carry it out.
+At each start: `rules/README.md`, this file, `rules/content.md`, `rules/languages.md`, `rules/newspapers.md`, `rules/territory.md`, `rules/running.md`. For a draft: its diff against `main` (`git diff origin/main...BRANCH`); the owner's words it cites, in full; the rules around the change; the guide sections and the code that carry it out.
 
 ## How it answers
 

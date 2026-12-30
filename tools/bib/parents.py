@@ -1,4 +1,4 @@
-"""The places' dated parents (C15 [e64a]; the owner, Dec. 20-21, 2026: "Places are parented to their de facto sovereign";
+"""The places' dated parents (T1 to T4, rules/territory.md; the owner, Dec. 20-21, 2026: "Places are parented to their de facto sovereign";
 notes/guide/places.md, "Parents"): the spans of sources/polities.yaml, under `places:`, read for a date.
 
 STYLE

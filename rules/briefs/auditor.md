@@ -7,7 +7,7 @@ You audit a patch for the calendar of the 1968 series in `/home/user/bib`: you c
 ## Read first
 
 1. `rules/content.md`, whole.
-2. `rules/languages.md`: L1, and the sections for the languages of your sources and of any name you write.
+2. `rules/languages.md`: L1, and the sections for the languages of your sources and of any name you write. For newspapers, `rules/newspapers.md` (C11).
 3. `notes/guide/reading-a-copy.md`, before you fetch any copy.
 4. The reader's patch, book-check section and report.
 
