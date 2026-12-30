@@ -7762,3 +7762,13 @@ Open questions:
 - cal.1960-04-05.latin-america-mexico: the date of El Universal's article; look in the World Trade monthly of Mexico, early 1960.
 - cal.1960-04-02.indonesia-2: the AP Baghdad report is printed "8日"; look in the Baghdad press for the days of each act.
 - cal.1960-01-18.latin-america-6: the Harvard Center for International Affairs report to the Senate Foreign Relations Committee on ideology; the committee's print of Jan. 1960.
+
+## FRUS documents of Feb. 24-26, 1962 (frus-1962-02-10, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-10-sonnet.md)
+
+### Sources not reached
+
+- 1962 Public Papers, p. 160, and Documents on Disarmament, 1962, I, 61, for Kennedy's Feb. 24 letter (cal.1962-02-25.testing): govinfo's whole-volume PDF came truncated and was not read.
+- Strong to Macomber, Feb. 12, and Macomber's answer of Mar. 6, NEA/IAI Files, Lot 70 D 229 (cal.1962-02-12.middle-east).
+- The arms control agency paper of Feb. 24, RG 330, OSD Files, FRC 71 A 3470 (cal.1962-02-24.testing-6).
+- McGeorge Bundy's notes of the Special Group (Augmented), Feb. 26, Kennedy Library (cal.1962-02-26.cuba-6).
+- Embassy Vientiane despatch 260 of Apr. 6, 1961 (the young Lao movement), airgram A-78 of Feb. 16, 1962, and the attache's CX-15 (not found by the editors): XXIV 300, n.6 and n.8 (cal.1962-02-26.laos-6, laos-7).
