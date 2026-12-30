@@ -7607,3 +7607,19 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1964-06-01.france: Johnson's letter to de Gaulle of June 4 and the reply (Johnson Library, NSF, Head of State Correspondence, France); Ball's report, FRUS 1964-68, I, doc. 202.
 - cal.1964-06-02.middle-east: Johnson's recorded call with McGeorge Bundy, June 2, 3:56 p.m. (x.1964-06-02.johnson-mcgeorge-bundy-telephone-1556), not heard.
 - cal.1964-06-01.laos: Annex H, Milton's report on military action in Laos, not found by the editors (FRUS XXVIII, doc. 69).
+## FRUS May 26-28, 1964 (frus-1964-05-9, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-9-sonnet.md)
+- The unread records of the footnotes are in the witness registry and behind "To check:" on their entries.
+- The Internal Defense Plan for Saudi Arabia, FRUS 1964-68, XXI, doc. 227; doc. 228 does not date it: cal.1964-05-28.saudi-arabia.
+- IX 220 n.2: the writer and day of the handwritten "meaning?" (Johnson Library copy): cal.1964-05-27.farm.
+- Lodge to State, May 21, 1964 (FRUS 1964-68, I, doc. 165), the talk Lodge recalls: cal.1964-05-25.vietnam-saigon.
+- Johnson's May 20 letter to Nasser, FRUS 1964-68, XVIII, doc. 59: cal.1964-05-28.egypt.
+- XXX 33 names "Grant" by surname and title only (Director, Asian Communist Affairs): settle the first name, and the people row "grant": cal.1964-05-28.china.
+## FRUS May 29-31, 1964 (frus-1964-05-10, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-10-sonnet.md)
+- Bowles to State, telegram 3572, May 30 (Johnson Library, NSF, Country File, India, Vol. II): cal.1964-05-30.india.
+- Komer to McGeorge Bundy, June 3 (same file): cal.1964-06-03.india-5.
+- Chavan's message from Rusk's plane (same file): the day, cal.1964-05-27.india-3.
+- Read's combined summary record of May 30 and Rusk's Secto 25 (RG 59, POL 27 LAOS): cal.1964-05-29.laos-3, cal.1964-05-30.laos.
+- American Foreign Policy: Current Documents, 1964, 856-57: the text of the Security Council's June 4 resolution on Cambodia, cal.1964-06-04.cambodia.
+- Department of State Bulletin, June 15, 1964, 924-26: the Romanian joint declaration, cal.1964-06-01.romania.
+- The United Nations' record of the June 4 resolution (not reached).
+- XVIII 62, the earlier instruction to Cairo on the UAR missile program (Deptel 5567): cal.1964-05-30.egypt.
