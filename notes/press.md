@@ -255,3 +255,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-04 and 06-05 | (Santo Domingo papers, not named) | stories | a "subversive group" discovered within the police | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
 1964-06 (by June 5) | *New York Times* | editorial | approving the Dominican government's handling of the taxi strike | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
 1964-06-12 | *New York Times* | news report | on the Soviet-East German treaty, that morning, cited by Westrick (perhaps on whether it is a peace treaty) | FRUS 1964-68, XV, doc. 52 (not read in the paper) | frus-1964-06-5
+1964-06-14 | *Washington Star* (Sunday) | news story | Sayre taking over Latin American affairs at the NSC, closer to the State view than Dungan and Goodwin had been | FRUS 1964-68, XXXI, doc. 17 n.2 (not read in the paper) | frus-1964-06-6
+1964-06-15 | *Washington Post* (Bonn correspondent) | news report | "Bonn Balks at New U.S. Germany Policy" | FRUS 1964-68, XV, doc. 57 (not read in the paper) | frus-1964-06-6
+1964-06 (June 9-14) | New York press | coverage | the Shah's visit, not overly sensational, favorable in tone | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
+1964-06 (June 10-12) | Los Angeles press | coverage | sensational on the "dogfight" over UCLA and the Empress's shopping, on balance not harmful | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6

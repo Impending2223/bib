@@ -7666,3 +7666,13 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-11-09.japan: the text of the Liao-Takasaki agreement of Nov. 10, 1962 (w.ddf-1962, II, 390 n.2; Tokyo telegrams 1604-05, 1675-78, 1693-99, not printed).
 - cal.1962-10-23.ethiopia: the day of Honnorat's audience with Abiy Abebe (despatch 121/AL, Asmara, Oct. 26, 1962).
 - cal.1962-11-04.vatican: the despatch 320/EU of Dec. 7, 1962, on the papal candidates, not printed (380 n.3).
+
+## FRUS June 13-16, 1964 (frus-1964-06-6, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-6-sonnet.md)
+
+### Sources not reached or not read
+- XI, doc. 38 and doc. 35 n.6: *Documents on Disarmament, 1964*, 228-238 (cal.1964-06-25.testing, cal.1964-06-25.testing-2).
+- The unread records the footnotes cite: their rows in the witnesses file.
+
+### Units no source read dates
+- XXXI, doc. 17 n.6: Dungan's later appointment as Ambassador to Chile (see XXXI, doc. 271).
+- XXI, doc. 229: Rusk's meeting with the Saudi deputy foreign minister, "recent", with cal.1964-06-15.saudi-arabia; look in XXI and the Rusk appointment book (perhaps cal.1964-05-15.saudi-arabia).
