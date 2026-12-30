@@ -38,3 +38,9 @@ def test_one_man_is_not_his_neighbour():
     assert d.french(p, "M. de Beausse, Ambassadeur de France à Phnom-Penh", "ddf-1961/I/196")[0].startswith("Jean de Beausse|")
     assert "georges-gorse" in d.french(p, "M. Gor.Se, Ambassadeur de France à Alger", "ddf-1964/I/272")[0]
     assert d.french(p, "M. du Gardier, Ambassadeur de France à La Havane", "ddf-1960/II/72")[0].endswith("|roger-robert-du-gardier")
+
+
+def test_the_ministry_writes():
+    p = People()
+    assert d.french(p, "le Ministère des Aefaires Étrangères", "ddf-1960/I/72")[0].startswith("the Foreign Ministry|")
+    assert d.french(p, "le Ministre des Affaires Étrangères", "ddf-1960/I/72")[0].startswith("the Foreign Minister|")

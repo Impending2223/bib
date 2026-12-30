@@ -56,7 +56,7 @@ ENDS = re.compile(r"\.\]? (?=" + CLASS + r"(?:[;.,\]]|$| [A-Za-z]+[;.,\]]| (?:ma
                   r"Signed|Marked|There|For |Rusk|McGeorge|Bundy|Kennedy (?:saw|initial|approv)|Johnson (?:saw|initial|approv)|"
                   r"Published|Reprinted|See |Another|Text|Priority|Immediate|Niact|Flash|Exdis|Nodis|Limdis|Presidential Handling)\b)")
 SAYS = r"(?:was|were|is|are|reads|indicates?|enclosed|submitted|spoke|asked|suggests?|appears?|initials)"
-LEFT = re.compile(r"[.,:]? (?:Literally |Top )?(?:Secret|secret|Eyes Only|Confidential|Limited Official Use)(?=$|[;:/.]| Drafted| Official-Informal).*$|(?<=[.”]) (?:Cabinet Paper|Co-drafted|Drafted)\b.*$|"
+LEFT = re.compile(r"[.,:]? (?:Literally |Top )?(?:Secret|secret|Eyes Only|Confidential|Limited Official Use)(?=$|[;:/.-]| Drafted| Official-Informal).*$|(?<=[.”]) (?:Cabinet Paper|Co-drafted|Drafted)\b.*$|"
                   r"(?<=[a-z0-9)”])\. (?=[A-Z][^.:]*? " + SAYS + r"\b).*$", re.S)
 GAPS = [("withheld", re.compile(r"\[[^\[\]]{0,160}?not declassified[^\[\]]{0,80}?\]|\[(?:text|name|names) deleted\]|\[Identity \d+\]|"
                                 r"\[This \w+ has not been declassified[^\[\]]*\]")),

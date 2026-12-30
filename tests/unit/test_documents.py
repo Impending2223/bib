@@ -100,6 +100,18 @@ def test_filed():
     assert D.plain(D.filed("Kennedy Library, National Security Files, Box 3")) == "JFKL, NSF, Box 3"
 
 
+def test_a_second_footnote_opens_a_citation():
+    """footnotes.SEP parts the notes, and the nearest head is the citation's (the owner's page of Dec. 30, 2026)."""
+    from bib import footnotes
+    assert D.SEP == footnotes.SEP
+    a = "[FRUS 1961–63, XXI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v21/d39)"
+    b = "[FRUS 1961–63, XXV, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v25/d164)"
+    one = f"Telegram from the Department of State to the Embassy in Tunisia, {a} (Confidential; n.1: memorandum in Lot 66 D 149)."
+    for text in (f"{one}{D.SEP}Memorandum from Cleveland to Rusk, {b}.", f"{one} Memorandum from Cleveland to Rusk, {b}."):
+        assert [h for _, _, h, _ in D.found(None, text)][1] == "Memorandum from Cleveland to Rusk, "
+    assert [k for _, k, _, _ in D.found(None, f"{one}{D.SEP}{b}.")] == ["frus1961-63v21/d39", "frus1961-63v25/d164"]
+
+
 sys.path.insert(0, os.path.join(ROOT, "tools", "witnesses"))
 
 

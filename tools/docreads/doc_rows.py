@@ -1179,7 +1179,8 @@ FR_OFFICE = {"Direction d'Amérique": "the Americas Department", "Direction poli
              "Secrétariat d'État aux Relations": "the State Secretariat for Relations with the States of the Community", "Secrétariat d'État États aux Relations": "the State Secretariat for Relations with the States of the Community",
              "Secrétariat d'État aux Affaires Étrangères": "the State Secretariat for Foreign Affairs", "Services du Premier Ministre": "the Prime Minister's Office",
              "Jurisconsulte du Département": "the Legal Adviser", "Conseiller Juridique": "the Legal Adviser", "Directeur Politique": "the Political Director", "Directeur des Affaires Économiques et Financières": "the Director of Economic and Financial Affairs",
-             "Département": "the Foreign Ministry", "Ministère des Affaires Étrangères": "the Foreign Ministry"}
+             "Département": "the Foreign Ministry", "Ministère des Affaires Étrangères": "the Foreign Ministry",
+             "Ministre des Affaires Étrangères": "the Foreign Minister"}
 
 
 def _plain(s):
@@ -1187,7 +1188,7 @@ def _plain(s):
     import unicodedata
     s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).lower().replace("’", "'")
     s = re.sub(r"a[ef]+[ef]?aires", "affaires", s).replace("aerique", "afrique")
-    return re.sub(r"[ -]+", " ", re.sub(r"^(?:[lt]a|ea|i,a) ", "", s))
+    return re.sub(r"[ -]+", " ", re.sub(r"^(?:[lt]a|ea|i,a|le(?= minist)) ", "", s))
 
 
 FR_PLAIN = sorted(((_plain(a), b) for a, b in FR_OFFICE.items()), key=lambda x: -len(x[0]))

@@ -36,10 +36,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 DIR = os.path.join(ROOT, "sources", "printed-docs")
 ARCHIVES = os.path.join(ROOT, "sources", "archives.yaml")
 MON = "Jan. Feb. Mar. Apr. May June July Aug. Sept. Oct. Nov. Dec.".split()
-A0, A1 = "\ue010", "\ue011"                 # an archive's mark (STYLE 7)
+A0, A1 = "\ue020", "\ue021"                 # an archive's mark (STYLE 7); footnotes.py has \ue010 to \ue012
 ARCH = re.compile(A0 + "([^" + A1 + "]*)" + A1)
-EDN = "\ue012"
-SEP = "\x1e"                                # footnotes.SEP: between an entry's footnotes
+EDN = "\ue022"
+SEP = "\n\ue010\n"                                # footnotes.SEP: between an entry's footnotes
 
 FRUS = (r"\[(?P<lab>[^\[\]]*)\]\((?P<url>https?://history\.state\.gov/historicaldocuments/(?P<vol>frus[\w-]+)/(?P<doc>\w[\w-]*))"
         r"(?:#[^)\s]*)?\)")
@@ -339,7 +339,10 @@ def _head(text, start):
     before = text[:start]
     if OPENS.search(before) or not before:
         return ""
-    m = TYPED.search(before[-300:])
+    m, tail = None, before[-300:]
+    at = TYPED.search(tail)
+    while at:                       # the nearest head: "(n.1: memorandum in Lot 66 D 149). Memorandum from A to B, " has two
+        m, at = at, TYPED.search(tail, at.start() + 1)
     return m.group("head") if m and not OTHER.search(m.group("head")) else None
 
 
