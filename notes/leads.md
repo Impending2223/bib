@@ -7502,3 +7502,13 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-09.vietnam-2: the Lemnitzer talking paper, *United States-Vietnam Relations, 1945-1967*, book 12, 428-439, not read; the day it was written is not given.
 - cal.1962-01-05.berlin-and-vienna-11: memorandum of the Rusk-Ormsby Gore talk, Central Files 762.00/1-562, not read.
 - cal.1962-01-06.laos-9: McCone's memorandum for the record, DCI-McCone Files, not read.
+
+## FRUS documents of Aug. 1-3, 1967 (frus-1967-08-1, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-1-sonnet.md)
+
+- V, doc. 264: the parts not printed (general, military, economic); the telegram is printed in full in Pike, The Bunker Papers, 102-110, not read. V, doc. 264 n.3: documentation on Y Bham Enuol, POL 30 VIET S, not read.
+- X, doc. 185: McNamara's thoughts on senators worried about stalemate are not printed.
+- XXIX, pt. 1, doc. 124: the discussion of the war's conduct is not printed; the day of the Seoul talks is given only as by Aug. 3.
+- XIX, doc. 404: the day Saunders sent Bundy Battle's account is not given (entered Aug. 3 with a Check).
+- XIX, doc. 401 n.2: the doubt State reads into Siddiqui against telegram 296's report that he felt sure of a meeting.
+- XXIV, doc. 5 n.2: Intelligence Note RAF-481 of June 15, 1967, not read.
+- The unread records registered in the run's witnesses file, among them the Geneva, Saigon, Jidda, London, Amman and Seoul telegrams cited and the Ginsburgh and Goodpaster memoranda.
