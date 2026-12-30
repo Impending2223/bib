@@ -39,6 +39,8 @@ STYLE
    reader ("?": 西哈努克), where another run of his is "no" (诺罗敦·西哈努克) and none is "yes"; failing a row of his, the
    run's rows under any key, all "no". A run the table has not (a line newer than it) is judged by STYLE 3 on the
    name's form and the register row's polity, "no" alone counting. A "?" with nothing more keeps its characters.
+6. A reader settles a "?" in sources/cjk-verdicts.tsv, a row a person and a run of characters, with the reason; the
+   table takes it where STYLE 3 says "?".
 """
 import csv
 import os
@@ -513,6 +515,17 @@ def line_problems(e, fx):
         for form, to in (fx.get(k) or {}).items():
             if form_re(form).search(b):
                 yield f"writes {form!r} for {to!r} (name:{k}; sources/name-table.tsv): the series' form (C13)"
+
+
+@lru_cache(maxsize=1)
+def reader_verdicts():
+    """A reader's verdicts, {(key, characters): 'yes' | 'no'}, sources/cjk-verdicts.tsv (STYLE 6)."""
+    path = os.path.join(store.ROOT, "sources", "cjk-verdicts.tsv")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        rows = csv.DictReader((ln for ln in f if not ln.startswith("#")), delimiter="\t")
+        return {(r["key"], r["characters"]): r["true_cjk"] for r in rows}
 
 
 def problems(series):

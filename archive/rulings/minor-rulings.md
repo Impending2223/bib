@@ -211,6 +211,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 
 - Done: 1,926 entries left `china-leadership`, 108 stayed (`tools/threads/china/apply_read.py`). The Center's daily work taken off 19 rows where the audits left it as a secondary thread. Four entries placed as the last audit found; two statements widened (Hai Rui; Opera reform).
 - Left for the owner: six urban-commune rows in Agriculture (`notes/threads/read/batch-a-audit.md`); Yang Shangkun's Hebei trip of 1961 in Sixty Articles (22 rows); three entries that may want splitting (`batch-b-audit.md`).
+- Done Dec. 30: the six urban-commune rows moved from Agriculture to Collectivization. The 22 rows of the Hebei trip are left in Sixty Articles, as the batch-b audit found them: the thread is "the year of investigation". The three entries that may want splitting were not looked at.
 
 ## 65. The oral histories read with their subjects (Nov. 26, 2026). Open.
 
@@ -257,6 +258,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 
 - Italy and Yugoslavia: 18 entries refiled, 96 given the thread in `also:`. Thailand: 29 refiled, 88 in `also:`. Not swept: entries holding Europe and the Alliance only for an Italian or Yugoslav mention.
 - Waiting for a reading: Gronchi in Moscow (Feb. 1960), Fanfani in Moscow (Aug. 1961), Khrushchev in Yugoslavia (Aug. 1963), the Italian Communist congress (Jan. 1966), the Skopje earthquake (July 1963); three Thai entries of two events, a possible duplicate (`cal.1962-03.laos`, `cal.1962-03-06.laos`), four Thai events with no entry.
+- Checked Dec. 30: Gronchi, Fanfani, Khrushchev in Yugoslavia and Skopje have entries. So have the four Thai events. The two March 1962 Laos entries are combined, and the three two-event Thai entries are split. Still without an entry: the Italian Communist congress of January 1966 (no source in hand).
 
 ## 113. The repair of July 1960 under R8a (Nov. 30, 2026). Open.
 
@@ -277,6 +279,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 119. A thread for Cambodia (Dec. 1, 2026). Open.
 
 - The default: `cal.thread.cambodia`, after Burma; Sihanouk's article of Jan. 14, 1960 filed there, Yugoslavia in `also:`. The 400 entries tagged as Cambodian wait for the regional threads' re-filing.
+- Checked Dec. 30: 380 of the 395 entries tagged polity:kh already had the Cambodia thread. Of the other 15, read line by line, five took Cambodia in also: (cal.1962-02-27.vietnam-4, cal.1962-11-09.china-leadership, cal.1963-02-12.china-leadership-8, cal.1963-08-01.china-polemic, cal.1963-09-30.china-leadership-13). Ten only name Cambodia among others, or as a border, and were left.
 
 ## 122. The Banned Historical Archives in the queue (Dec. 2, 2026). Open.
 

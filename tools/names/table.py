@@ -422,6 +422,8 @@ def finish(T, bykey, chars_of, reg, entries):
             v, s = N.true_cjk(name, r["form"], polity)
             if v == "?" and k in reg and reg[k].get("authority") and not reg[k].get("chars"):
                 v = "no"                             # STYLE 8
+            if v == "?":
+                v = N.reader_verdicts().get((k, r["form"]), v)     # nameforms STYLE 6
             row["true_cjk"] = v
             row["lang"] = LANG.get(s, "") or ("Japanese" if polity == "jp" or N.KANA.search(r["form"]) else
                                               POL_LANG.get(polity, "") if v != "no" else "")
