@@ -687,5 +687,5 @@ No "follows" set: the newly dated entries have no order on their days that the s
 
 ### At the merge
 
-- Lines the folds took past 100 words were divided; five entries made: cal.1960.foreign-aid-11 (from cal.1960-05-10.program), cal.1960-09.elections-1960-nixon-8 (from cal.1960-09-14.elections-1960-2), cal.1960.elections-1960-kennedy-31 (from cal.1960.elections-1960-kennedy-5), cal.1960.elections-1960-kennedy-32 (from cal.1960.elections-1960-kennedy-6), cal.1960.elections-1960-51 (from cal.1960.elections-1960-2).
+- Lines the folds took past 100 words were divided; five entries made: cal.1960.foreign-aid-11 (from cal.1960-05-10.program), cal.1960-09.elections-1960-nixon-8 (from cal.1960-09-14.elections-1960-2), cal.1960.elections-1960-kennedy-38 (from cal.1960.elections-1960-kennedy-5), cal.1960.elections-1960-kennedy-39 (from cal.1960.elections-1960-kennedy-6), cal.1960.elections-1960-52 (from cal.1960.elections-1960-2).
 - cal.1960-11-09.elections-1960-26 (Wicker, 255; DiSalle's one remark) folded into cal.1960-11-09.elections-1960-count-12.
