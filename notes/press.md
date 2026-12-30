@@ -259,3 +259,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-15 | *Washington Post* (Bonn correspondent) | news report | "Bonn Balks at New U.S. Germany Policy" | FRUS 1964-68, XV, doc. 57 (not read in the paper) | frus-1964-06-6
 1964-06 (June 9-14) | New York press | coverage | the Shah's visit, not overly sensational, favorable in tone | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
 1964-06 (June 10-12) | Los Angeles press | coverage | sensational on the "dogfight" over UCLA and the Empress's shopping, on balance not harmful | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
+1962-07 (before July 14) | (American newsmen at Saigon) | despatch | 8,000 to 9,000 Communists may have been infiltrated from Laos, by South Vietnamese estimates | FRUS 1961-63, II, doc. 243 (not read in the paper) | frus-1962-07-4
+1962-07-14 | American press (not named) | despatch from Saigon | 2,500 to 3,000 Communists across from Laos in five weeks | FRUS 1961-63, II, doc. 243 (not read in the paper) | frus-1962-07-4
