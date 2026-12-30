@@ -17,6 +17,7 @@ Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `re
 - `postmerge.sh PATTERN [BYWORK]`: the quick checks after a merger, before the commit; it finds most of what the full check would call an error.
 - `fixjoin.py [--fix]`: the claim rows that lost their card when a note's cites were joined, and mends them.
 - `reid.py [--write] TREE PATCH...`: new entries whose id bears another date than their `date:` get the right id, with every link to them; before `bringin.py`.
+- `unionedges.py BYWORK TREEFILE`: appends the edges of a tree's by-work file that the main one lacks (when a later part of a book is brought in).
 - `rehash.py`: claim maps whose hash an agent made of the line with its `{n}` marks get the right one; maps stale here and not on `main` are listed. Run after each merge.
 
 ## Joining the reading sessions' branches

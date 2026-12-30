@@ -7518,3 +7518,14 @@ Each awaits a source that gives its time; the book gives none.
 - Eisenhower "once admitted" that nothing would make him "request authority to declare war more quickly than violation of our air space by Soviet aircraft": undated (Taubman, 443, from Bissell, 123); date it from Bissell.
 - Ch. 21: the draft manuscripts and interviews in the witness file, none read.
 - Ch. 19: the dates of Mikoyan's Lenin Hills walk, Gomułka's "summer" talk and the conditions at the Cuban bases are not on the page (flagged "Check:").
+
+## Taubman, Khrushchev, pp. 457-528 and 578-619 (Dec. 30, 2026; notes/book-checks/taubmand-sonnet.md, taubmanc-sonnet.md)
+
+- Kunitsyn has Khrushchev shown the Muratovs' *Our Honest Bread*, Kiev having fired film officials for approving it, and Kiev rescinds the ouster (Taubman, 600, n.95, Kunitsyn's interview): neither page nor note dates it; date it and enter it.
+- The photograph of Khrushchev with Sholokhov on the Don (plates after 588): its date.
+- The sources behind "To check:" (interviews, drafts, archives): none read.
+- cal.1961-07-02.berlin-and-vienna: Taubman (501) puts the ballet warning after July 25; check the date against Roberts's telegram.
+- cal.1961-06-19.soviet-union-leadership: publication of the draft program July 30 against Aug. 30 (Taubman, 511).
+- cal.1960-07-11.soviet-union keeps its "To check:" on this book.
+- The May 1962 price decision: Presidium May 17, up to 35 percent on meat (Taubman, 518), against May 31 and 30 percent in the calendar; 14 tried at Novocherkassk (522) against 93 convicted.
+- by-work/taubman-khrushchev.yaml: the two readers' witness keys differ for p. 511 n.12, p. 514 nn.22, 24 and p. 515 n.29.

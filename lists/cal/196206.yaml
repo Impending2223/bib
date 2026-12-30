@@ -13,15 +13,19 @@ entries:
   - id: cal.1962-06-01.soviet-union
     when: June 1
     date: '1962-06-01'
+    time: 1962-06-01T04:30Z
     place: novocherkassk
     thread: soviet-union
-    c: Novocherkassk. Workers at an electrical plant strike against the new prices of May 31; Khrushchev orders in the army of the North Caucasus Military District and the local militia, with tanks and armored carriers.
-    n: '[[w.fursenko-one-hell-of-a]], 186. Made public: [[w.fursenko-one-hell-of-a]], 186 (1997). See [[cal.1962-05-31.soviet-union]]. Names: Khrushchev.'
+    c: Novocherkassk. Workers at an electrical plant strike against the new prices of May 31; Khrushchev orders in the army of the North Caucasus Military District and the local militia, with tanks and armored carriers.{1} At the Budenny locomotive works, where higher norms have cut pay by up to 30 percent and a new director has told workers who cannot afford meat pies to eat cabbage ones, steelworkers stop work at 7:30 a.m.; by the KGB's report the workers were greatly provoked.{2}
+    n: '[[w.fursenko-one-hell-of-a]], 186; [[w.taubman-khrushchev]], 519–20; [[w.taubman-khrushchev]], 519. Made public: [[w.fursenko-one-hell-of-a]], 186 (1997). See [[cal.1962-05-31.soviet-union]]. Names: Khrushchev.'
     src:
-      c: 24065f09
+      c: 8cebcc1d
       rows:
-        - 'w.fursenko-one-hell-of-a 186: all'
+        - 'w.fursenko-one-hell-of-a 186: 1'
+        - 'w.taubman-khrushchev 519–20: 1'
+        - 'w.taubman-khrushchev 519: 2'
     tags: [name:khrushchev-nikita-s, a:place:novocherkassk]
+    time_zone: Europe/Moscow
   - id: cal.1962-06-01.defense
     when: June 1
     date: '1962-06-01'
@@ -725,6 +729,38 @@ entries:
     c: By Scheske's account, the conference accepts graduated deterrence in principle, asking stronger forward defense and nuclear battlefield arms for the NATO-assigned German troops, the enemy left unsure of the nuclear use, and rejects that tactical use must escalate.
     n: '[[w.akten-zur-auswartigen-politik]], no. 500, 2122–23 (the Giersberg record, June 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: AAPD 1962, no. 246 (cited by [[w.akten-zur-auswartigen-politik]], no. 500, 2122 n.28). See [[cal.1962-06-01.west-germany]]. Names: Scheske.'
     tags: [name:ulrich-scheske]
+  - id: cal.1962-06-01.soviet-union-5
+    when: June 1, afternoon
+    date: '1962-06-01'
+    thread: soviet-union
+    c: Several hundred march out into the street; shouts of "Meat! Meat! Raise our pay!" drown the province party chief, who retreats inside as stones and a bottle fly. In the afternoon the crowd stops the Saratov–Rostov passenger train and chalks "Cut up Khrushchev for meat!" on the locomotive; portraits of Khrushchev are torn down and burned.
+    n: '[[w.taubman-khrushchev]], 519–20. Made public: [[w.taubman-khrushchev]], 519–20 (2003). To check: Ivashutin''s memorandum of June 7, 1962, 4–5 (cited by [[w.taubman-khrushchev]], 520 nn.48–49). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
+    time_band: afternoon
+    time_range:
+      - 1962-06-01T09:00Z
+      - 1962-06-01T14:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-01.soviet-union-6
+    when: June 1
+    date: '1962-06-01'
+    thread: soviet-union
+    c: About two hundred police reach the factory between 6 and 7 p.m. and are soon forced to flee, and so are soldiers in five cars and three armored carriers; strike meetings go on through the night.
+    n: '[[w.taubman-khrushchev]], 520. Made public: [[w.taubman-khrushchev]], 520 (2003). To check: Ivashutin''s memorandum of June 7, 1962, 7 (cited by [[w.taubman-khrushchev]], 520 n.50).'
+    tags: [ok:fields-place]
+    time_range:
+      - 1962-06-01T15:00Z
+      - 1962-06-01T16:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-01.soviet-union-7
+    when: June 1
+    date: '1962-06-01'
+    time: 1962-06-01T14:00Z
+    thread: soviet-union
+    c: The KGB reports to Khrushchev and colleagues minor protests in Moscow, Tbilisi, Novosibirsk, Leningrad, Dnepropetrovsk and Grozny, and that measures are being taken. Army troops and internal security are called out; General Issa Pliyev, of the North Caucasus Military District, reaches Novocherkassk at 5 p.m., and more than a hundred KGB agents follow.
+    n: '[[w.taubman-khrushchev]], 520–21. Made public: [[w.taubman-khrushchev]], 520–21 (2003). To check: Ivashutin''s memorandum of June 1, 1962, RGANI; Yu. Bagrayev and V. Pavlyutkin, "Novocherkassk, 1962", *Krasnaya zvezda*, Oct. 7, 1995, 7 (cited by [[w.taubman-khrushchev]], 520–21 nn.51–52). Names: Khrushchev, Pliyev.'
+    tags: [name:khrushchev-nikita-s, name:pliyev-issa-a, ok:fields-place]
+    time_zone: Europe/Moscow
   - id: cal.1962-06-02.governors-tx
     when: June 2
     date: '1962-06-02'
@@ -1103,6 +1139,38 @@ entries:
     c: Reichhold reports on Dia's coming tour of the Soviet Union and eastern Europe.
     n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285 n.5 (report 345). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Reichhold, Dia. Check: the content of the report.'
     tags: [polity:sn, polity:de, polity:ussr, name:walter-reichhold, name:mamadou-dia, a:polity:ussr]
+  - id: cal.1962-06-02.soviet-union-2
+    when: June 2
+    date: '1962-06-02'
+    time: '1962-06-02T05:00:00Z'
+    thread: soviet-union
+    c: 8 a.m. Workers, joined by women and children, march on Novocherkassk with red flags and portraits of Lenin, Marx and Engels; many wade the Tuzlov past tanks blocking the bridge, and nearly ten thousand reach Lenin Square at 10:30. Protesters break into party headquarters and urge the crowd to free those arrested. Despite warning shots it stays; more shots follow.
+    n: '[[w.taubman-khrushchev]], 520–21. Made public: [[w.taubman-khrushchev]], 520–21 (2003). To check: Vadim Makarevsky''s account to Taubman; Bagrayev and Pavlyutkin, "Novocherkassk, 1962" (cited by [[w.taubman-khrushchev]], 521 nn.55–56). Names: Lenin.'
+    tags: [name:vladimir-lenin, ok:fields-place]
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-02.soviet-union-4
+    when: June 2
+    date: '1962-06-02'
+    thread: soviet-union
+    c: 'Who ordered the firing stays unclear: the KGB then said military servicemen fired, Makarevsky was told it began when demonstrators grabbed at rifles, and military prosecutors nearly three decades later suspected KGB snipers. Mikoyan says Kozlov pressed Khrushchev for leave to use force and got it, Khrushchev fearing the turmoil would spread to the Donbas and elsewhere.'
+    n: '[[w.taubman-khrushchev]], 521–22. Made public: [[w.taubman-khrushchev]], 521–22 (2003). To check: Mikoyan, *Tak bylo*, 610–11; P. Ivashutin''s report of June 7, 1962, 9, RGANI (cited by [[w.taubman-khrushchev]], 522 n.57). Names: Khrushchev, Kozlov, Makarevsky, Mikoyan.'
+    tags: [name:khrushchev-nikita-s, name:kozlov-frol-r, name:vadim-makarevsky, name:mikoyan-anastas, ok:fields-place]
+  - id: cal.1962-06-02.soviet-union-5
+    when: June 2
+    date: '1962-06-02'
+    thread: soviet-union
+    c: 'Makarevsky overhears Kozlov, just after the massacre, telephoning Suslov that he has not enough to eat: "Have some real grub sent down. And don''t forget: I''m due for a vacation and I''m counting on you to support me."'
+    n: '[[w.taubman-khrushchev]], 522. Made public: [[w.taubman-khrushchev]], 522 (2003). To check: Vadim Makarevsky''s account to Taubman (cited by [[w.taubman-khrushchev]], 522 n.62). Names: Kozlov, Suslov, Makarevsky. Check: the day.'
+    tags: [name:kozlov-frol-r, name:suslov-mikhail-a, name:vadim-makarevsky, ok:fields-place]
+  - id: cal.1962-06-02.soviet-union-6
+    when: June 2
+    date: '1962-06-02'
+    place: moscow
+    thread: soviet-union
+    also: [cuba]
+    c: 'Speaking to Soviet and Cuban young people, Khrushchev drops an upbeat text and likens the present to the darkest days of the civil war: "what were we supposed to do? What was the way out? We decided to tell the people and the party the truth." Within "a year or two" the price rise would have a beneficial effect and farming "will rise as if on yeast."'
+    n: '[[w.taubman-khrushchev]], 523. Made public: [[w.taubman-khrushchev]], 523 (2003). To check: *Pravda*, June 3, 1962, 2 (cited by [[w.taubman-khrushchev]], 523 n.63). Names: Khrushchev. Check: whether before or after news from Novocherkassk arrived Taubman cannot say.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1962-06-03.robert-kennedy
     when: June 3
     date: '1962-06-03'
@@ -1367,6 +1435,13 @@ entries:
     c: Dortmund. Adenauer, to the CDU congress, recalls that European union began between him and Robert Schuman.
     n: '[[w.ddf-1962]], II, no. 4, 37 and 37 n.2. Names: Adenauer, Schuman. Check: the words as de Gaulle gives them on July 5.'
     tags: [name:adenauer-konrad, name:schuman-robert, a:place:dortmund]
+  - id: cal.1962-06-03.soviet-union
+    when: June 3
+    date: '1962-06-03'
+    thread: soviet-union
+    c: A strict curfew and the carnage break the protest, though nearly five hundred gather next morning, partly at the shrieks of a woman whose son was killed; loudspeakers replay Mikoyan's radio speech of the day before, and that afternoon Kozlov on the radio promises better conditions and calls the price rises temporary, to bring abundance within two years.
+    n: '[[w.taubman-khrushchev]], 522. Made public: [[w.taubman-khrushchev]], 522 (2003). To check: Ivashutin''s report of June 7, 1962, 9, and F. Kozlov''s radio address of June 3, RGANI (cited by [[w.taubman-khrushchev]], 522 nn.58–59). Names: Mikoyan, Kozlov.'
+    tags: [name:mikoyan-anastas, name:kozlov-frol-r, ok:fields-place, ok:fields-time]
   - id: cal.1962-06-04.trade
     when: June 4
     date: '1962-06-04'
@@ -1816,6 +1891,14 @@ entries:
     c: '*Die Welt* runs "Bonn will klare Antwort von Bagdad" (Bonn wants a clear answer from Baghdad) and the *Frankfurter Allgemeine* "Bonner Beauftragter nach Bagdad" (Bonn envoy to Baghdad).'
     n: '[[w.akten-zur-auswartigen-politik]], no. 262, 1156 n.6 and 1157 n.8.'
     tags: [polity:iq, polity:de, ok:fields-place, a:place:bonn, a:place:baghdad]
+  - id: cal.1962-06-04.soviet-union
+    when: June 4
+    date: '1962-06-04'
+    place: moscow
+    thread: soviet-union
+    c: 'KGB chief Semichastny reports to Khrushchev on reaction to the June 2 speech: intellectuals with recognizably Jewish names praised it ("that was really a speech!"); military men said the cult of personality remains, that Stalin at least cut prices every year, and warned that if the people revolted "we wouldn''t try to put them down."'
+    n: '[[w.taubman-khrushchev]], 523. Made public: [[w.taubman-khrushchev]], 523 (2003). To check: Semichastny''s memorandum to Khrushchev, June 4, 1962, in *Neizvestnaya Rossiya: XX vek*, III, 166–69 (cited by [[w.taubman-khrushchev]], 523 n.64). Names: Semichastny, Khrushchev, Stalin.'
+    tags: [name:stalin-joseph, name:semichastny, name:khrushchev-nikita-s]
   - id: cal.1962-06-05.elections-1962
     when: June 5
     date: '1962-06-05'
@@ -14621,8 +14704,13 @@ entries:
     date: 1962-06
     place: novocherkassk
     thread: soviet-union-leadership
-    c: Kozlov and Mikoyan having directed the authorities at Novocherkassk, about 23 people are killed when troops fire on the demonstrators; courts convict 93, and seven workers among them are shot. Unrest reaches other towns too.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1102 n.1 (the editors, citing *Istoricheskii arkhiv* (1993), no. 1, 110–34, and no. 4, 143–77). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1102 (2003). See [[cal.1962-06-01.soviet-union]]. Check: the days of the sentences. Names: Kozlov, Mikoyan.'
+    c: Kozlov and Mikoyan having directed the authorities at Novocherkassk, about 23 people are killed when troops fire on the demonstrators; courts convict 93, and seven workers among them are shot. Unrest reaches other towns too.{1} Eighty-seven are wounded and three more die later, two women and a schoolboy among the dead; the authorities repave the street and bury the victims secretly in five cemeteries. Of 116 arrested, fourteen get a show trial; seven, a woman among them, are sentenced to death.{2}
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1102 n.1 (the editors, citing *Istoricheskii arkhiv* (1993), no. 1, 110–34, and no. 4, 143–77); [[w.taubman-khrushchev]], 521–22. Made public: [[w.prezidium-tsk-kpss-1954]], I, 1102 (2003). Check: [[w.taubman-khrushchev]], 522, has fourteen tried of 116 arrested, against 93 convicted here. See [[cal.1962-06-01.soviet-union]]. Check: the days of the sentences. Names: Kozlov, Mikoyan.'
+    src:
+      c: 2352d66a
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 1102 n.1: ?'
+        - 'w.taubman-khrushchev 521–22: 1, 2'
     tags: [name:kozlov-frol-r, name:mikoyan-anastas, a:place:novocherkassk]
   - id: cal.1962-06.congo
     when: June
@@ -14827,3 +14915,34 @@ entries:
     also: [transition-and-staff]
     c: The interdepartmental committee on foreign economic policy, meeting regularly until late June, recesses, expecting to resume in the fall; it stays inactive six months.
     n: '[FRUS 1961–63, IX, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v09/d5) (the editorial note). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-07-31.trade]]. Check: the place.'
+  - id: cal.1962-06.soviet-union-2
+    when: June
+    date: 1962-06
+    thread: soviet-union
+    c: 'The price rise, which follows higher factory output norms, goes into effect June 1: handwritten leaflets and posters against it appear, calls for strikes sound in Moscow, Kiev, Leningrad, Donetsk and Chelyabinsk, and disorders break out elsewhere.'
+    n: '[[w.taubman-khrushchev]], 519. Made public: [[w.taubman-khrushchev]], 519 (2003). To check: Volkogonov, *Sem'' vozhdey*, 386–87; V. Semichastny''s memorandum of June 12, 1962, RGANI (cited by [[w.taubman-khrushchev]], 519 n.43).'
+    tags: [ok:fields-place]
+  - id: cal.1962-06.soviet-union-3
+    when: June
+    date: 1962-06
+    place: moscow
+    thread: soviet-union
+    c: Khrushchev is "bursting" to go to Novocherkassk to calm things, by Adzhubei's account, and is barely dissuaded. He sends Mikoyan and Kozlov, brushing aside Mikoyan's objection that one man should be in charge, with Kirilenko, Shelepin and Polyansky, Leonid Ilyichev and the deputy KGB chief Pyotr Ivashutin.
+    n: '[[w.taubman-khrushchev]], 521. Made public: [[w.taubman-khrushchev]], 521 (2003). To check: Adzhubei, *Krusheniye illyuzy*, 285; Mikoyan, *Tak bylo*, 610 (cited by [[w.taubman-khrushchev]], 521 nn.53–54). Names: Khrushchev, Mikoyan, Kozlov, Kirilenko, Shelepin, Polyansky, Ilyichev, Ivashutin.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:kozlov-frol-r, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, name:polyansky-dmitri-s, name:ilyichev, name:ivashutin, ok:fields-at]
+  - id: cal.1962-06.soviet-union-5
+    when: June
+    date: 1962-06
+    thread: soviet-union
+    c: 'Khrushchev takes the bloodshed harder than Kozlov: he tells him force was correct since millions had died for the Soviet cause, blames workers who "kicked up a row", local idiots and Presidium colleagues at Novocherkassk, and orders no serious analysis. Sergei says it "tormented Father to the end of his days", probably why he did not write of it in his memoirs.'
+    n: '[[w.taubman-khrushchev]], 522. Made public: [[w.taubman-khrushchev]], 522 (2003). To check: Makarevsky''s account to Taubman; [[w.khrushchev-nikita-khrushchev-and-the]], 501; Adzhubei, *Krusheniye illyuzy*, 285–86 (cited by [[w.taubman-khrushchev]], 522 n.62). Names: Khrushchev, Sergei Khrushchev, Kozlov.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, name:kozlov-frol-r, ok:fields-place]
+  - id: cal.1962-06.soviet-union-agriculture
+    when: June, late
+    date: 1962-06
+    at: before 1962-06-21
+    thread: soviet-union-agriculture
+    also: [soviet-union]
+    c: Back once more in Kalinovka, Khrushchev complains that the peasants still gather hay with pitchforks and loll by a sleepy-eyed horse, as in his childhood.
+    n: '[[w.taubman-khrushchev]], 523. Made public: [[w.taubman-khrushchev]], 523 (2003). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
