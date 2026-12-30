@@ -7530,3 +7530,9 @@ Each awaits a source that gives its time; the book gives none.
 
 - cal.1962-09-06.berlin-and-vienna-3: what Brandt said; DzD IV/8, 1023 f., 1032 f.
 - cal.1962-10-19.berlin-and-vienna-2: the text of point 3 of the SPD's Twelve Points and the place; DzD IV/8, 1317.
+
+## DDF 1962, tome II, nos. 105-144 (ddf-1962-2-r13, merged Dec. 30, 2026)
+
+- cal.1962-11-09.japan: the text of the Liao-Takasaki agreement of Nov. 10, 1962 (w.ddf-1962, II, 390 n.2; Tokyo telegrams 1604-05, 1675-78, 1693-99, not printed).
+- cal.1962-10-23.ethiopia: the day of Honnorat's audience with Abiy Abebe (despatch 121/AL, Asmara, Oct. 26, 1962).
+- cal.1962-11-04.vatican: the despatch 320/EU of Dec. 7, 1962, on the papal candidates, not printed (380 n.3).
