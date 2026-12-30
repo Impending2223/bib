@@ -7527,14 +7527,54 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-06.european-community-2: the Schaetzel-Lee talks on EFTA's neutrals (CW 4872) not found (FRUS 1961-63, XIII, doc. 27).
 
 ## DDF 1962, II, nos. 145-216 in part (ddf-1962-2-r14, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r14-sonnet.md)
+## FRUS reading list 1965-02, part 6 (frus-1965-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-6-sonnet.md)
 
+- XVIII, doc. 155, Rusk's memorandum to Johnson of Feb. 19 (doc. 153 n.2), not on the list: for [[cal.1965-02-18.middle-east]].
+- *Public Papers* 1965, book II, p. 715 n.: the SST appropriation of Oct. 31, 1965 (P.L. 89-309); the calendar has no entry on supersonic transport for October-November 1965.
+- IX, doc. 165 n.6 prints the writer of the Feb. 2 letter to Miller as "Buddy"; the original would settle whether it is Bundy ([[cal.1965-02-02.trade]]).
+- XXXIV, doc. 324 n.2: London's telegram 3370 of Jan. 20 sets out the Foreign Office position, not given there.
+- XXII, doc. 69: the Iranian Ambassador the Shah decides to discharge is not named ([[cal.1965-02-13.iran]]).
+
+## FRUS reading list 1965-02, part 7 (frus-1965-02-7, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-7-sonnet.md)
+
+- XXV, doc. 88: the day of Zhou Enlai's visit to Trombay, which Bhabha places only "some years ago" (Zhou's chronology, the Indian press); the unnamed Indonesian at the Bombay plutonium plant's opening ([[cal.1965-02-22.india-5]]).
+- II, doc. 144: China's ambassador in Paris is given by office only; taken as Huang Zhen ([[cal.1965-02-13.vietnam-diplomacy-2]]).
+- Unprinted records the footnotes cite (witnesses): McNamara to Healey on the F-111 ([[cal.1965-02-11.britain-2]]); the State circulars of Feb. 7, 8 and 11 on Vietnam.
+
+## FRUS reading list 1965-02, part 8 (frus-1965-02-8, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-8-sonnet.md)
+
+- XXVI, doc. 111: Jones's press statement after the Sukarno talk, TOUSI 195, FRUS says not found ([[cal.1965-02-24.indonesia]]).
+- II, doc. 160: no record of the Rowan–Johnson talk of Feb. 19 found beyond the Daily Diary ([[cal.1965-02-19.vietnam-9]]).
+- II, doc. 158: whether a copy of CIA's Feb. 23 memorandum reached the White House before the 5:30 meeting is not determined ([[cal.1965-02-23.vietnam-diplomacy-10]]).
+- The unread telegrams, memoranda and minutes the footnotes cite are under "To check:" on their entries and in the witnesses file.
+
+## FRUS reading list 1965-02, part 9 (frus-1965-02-9, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-9-sonnet.md)
+
+- X, doc. 52 n.2: Vance's Aug. 21, 1964 memorandum to the Joint Chiefs on the underground command center, not in the calendar.
+- X, doc. 77: the study "Department of Defense Command and Control Support to the President"; a copy to be sought ([[cal.1965-02-26.defense]]).
+- XVIII, doc. 166 n.1: the Johnson–Rusk recordings, Tape F65.09, would settle the day of the two calls ([[cal.1965-02-27.jordan-7]]).
+- II, doc. 169: the full names of Do, Tuyen, Diem, Thuan and the rest of the Quát cabinet; the diacritics of Tran Van An, Tran Thanh Ben and Pham Van Dong ([[cal.1965-02-27.vietnam-saigon-3]]).
+## FRUS 1964-68, documents of May 1964 (frus-1964-05-6, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-6-sonnet.md)
+- XV 40 n.5 gives "June 11" for Erhard's policy statement, with Europa Archiv 1964, 318-23; the year is not clear. Check Europa Archiv. Entry: cal.1964-05-18.west-germany-5.
+- XV 40: Khrushchev's remark to the Danish premier about answering a move on Cuba in Berlin; told as Rusk's recall (cal.1964-05-18.west-germany-6). Find the date of the talk.
+- The unread records of the footnotes are in the witnesses file and behind "To check:" on their entries.
+## FRUS 1964-68, documents of May 21-22, 1964 (frus-1964-05-7, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-7-sonnet.md)
+- The records named in the documents and their notes and not read are behind "To check:" on their entries and in the witness registry: among them the May 18 Angola paper (XXIV 421 n.2), telegram 2318 from Saigon (I 166 n.4), the Vientiane and Paris telegrams of May 21-22 (XXVIII 56), the Nicosia telegrams (XVI 45-47) and FRUS 1964-68, XI, doc. 34 (the June 16 NSC meeting).
+## FRUS May 23-25, 1964 (frus-1964-05-8, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-8-sonnet.md)
+- The unread records of the footnotes are in the witness registry and behind "To check:" on their entries: among them the Bangkok telegrams of May 21 (POL 27 LAOS), Bundy to Johnson, May 6 (NSF, UAR, vol. I), Chayes to William Bundy, May 21, Rusk to Butler, May 22, and Butler to Rusk, May 23.
+- CINCPAC OPLAN 32-64 (Bundy Files): cal.1963-11-06.vietnam-2.
+- Stevenson's Security Council speech of May 21 (S/PV record; Department of State Bulletin): cal.1964-05-21.cambodia.
+- Souvanna Phouma's statement of May 24, read only through Johnson's letter: cal.1964-05-24.laos-2.
+- The amount of the Soviet credits announced May 24 (XVIII 60), and the joint communiqué in Pravda: cal.1964-05-24.egypt.
+- The "Hairy" project (XXVIII 57 n.7): cal.1964-05-23.laos-3.
+- Helms's China memorandum of May 25 (XXX 32), not declassified: cal.1964-05-25.intelligence-2.
+- XV 43 n.2 dates Bonn telegram 4310 May 10, though the body says the other subjects of May 23 are being reported separately: find the telegram (POL GER W-US): cal.1964-05-23.west-germany.
+## DDF 1962, II, nos. 145-216 in part (ddf-1962-2-r14, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r14-sonnet.md)
 - cal.1962-11-22.saudi-arabia: the Jeddah telegrams 19-26 and 34-39 (Soulié, Nov. 15 and 18, 1962) are known only by the editors' summary (432 n.2-3).
 - cal.1962-11-15.european-community-12: Boegner's telegrams 1195-99 of Nov. 15 on the German and Dutch tactics over the association convention (473 n.2), not printed.
 - cal.1962-11-22.saudi-arabia-2: who "le défunt roi Séoud" is (no. 159).
 - cal.1962-12-19.european-community-2: who Saller was (no. 204; perhaps Raphaël Saller, not checked).
-
 ## DDF 1962, II, nos. 2-49 in part (ddf-1962-2-r11, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r11-sonnet.md)
-
 - cal.1962-07-20.romania: the Quai d'Orsay file on Franco-Romanian trade and the Galați rolling mill (the Bucharest telegrams and dispatch 743-AP-SR cited at 92 n.4), not printed.
 - cal.1962-07-01.burundi: Frédéric Max's note on the Mwami is dated only Nov. 21, the year not given (55 n.2).
 
@@ -7551,3 +7591,12 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1968.elections-1968-wallace-70: Wicker's columns on Wallace and "the uses of defiance" (p. 292).
 - cal.1968-02.elections-1968-6: Wicker's column on the Concord session with McCarthy. Look: *New York Times*, early Feb. 1968.
 - Sources not held: Wicker's letter from "Fred" and interview notes; William H. Chafe, *The Unfinished Journey* (1986), no card.
+## AAPD 1962, docs. 326-363 in part (aapd-1962-r32, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r32-sonnet.md)
+- cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
+- cal.1961-11-14.europe-and-the-alliance: no. 363 dates the state secretaries' meeting Nov. 15, 1961, in the text and Nov. 14 in n.9 (marked "Check").
+- Records cited and not read: *Adenauer, Briefe 1961-1963*, 142-55; *Kabinettsprotokolle* 1962, 355-62 and 445; FRUS 1961-63, XIII, 444-46 and 1081 f.
+## DDF 1962, II, nos. 51-102 in part (ddf-1962-2-r12, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r12-sonnet.md)
+- cal.1961-02.africa: tome II (no. 102, 287 n.3) gives the great Bakongo revolt as Mar. 15-16; cal.1961-03-15.angola is linked to it by "perhaps".
+- cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
+- cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
+- Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.

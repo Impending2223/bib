@@ -4669,7 +4669,7 @@ entries:
     thread: west-germany
     also: [france]
     follows:
-      - cal.1962-09-18.west-germany-2
+      - cal.1962-09-19.france
     c: The Federal Government answers the French memorandum, agreeing that every effort be made to promote cooperation wherever possible, and to the memorandum's basic ideas, without yet ruling on each proposal.
     n: '[[w.aapd-1963]], no. 6, 19; [[w.aapd-1963]], no. 25, 82. Made public: [[w.aapd-1963]] (1994). To check: Federal Government memorandum on cooperation, Nov. 8, 1962 (cited by [[w.aapd-1963]], no. 6, 19 n.4). Check: the place.'
     tags: [a:polity:fr]
@@ -7614,6 +7614,17 @@ entries:
     c: Five American intervention aircraft land at Jeddah to deter Nasser from intervening in Arabia.
     n: '[[w.ddf-1962]], II, no. 159, 432 n.2. Names: Nasser.'
     tags: [name:nasser-gamal-abdel]
+  - id: cal.1962-11-14.latin-america-guatemala
+    when: Nov. 14
+    date: '1962-11-14'
+    place: guatemala-city
+    thread: latin-america-guatemala
+    also: [west-germany]
+    follows:
+      - cal.1962-07-04.latin-america-guatemala
+    c: Panhorst adds that it is too early to raise a final agreement on German property with Guatemala.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 328, 1437 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-07-04.latin-america-guatemala]], the record''s sequence. Names: Panhorst.'
+    tags: [name:karl-heinrich-panhorst]
   - id: cal.1962-11-15.missile-crisis
     when: Nov. 15
     date: '1962-11-15'
@@ -9085,7 +9096,7 @@ entries:
     thread: togo
     also: [west-germany, ghana]
     c: Togo's Finance Minister Coco initials the Kreditanstalt für Wiederaufbau's credit of 53 million marks for the port of Lomé.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 475, 2039 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Coco. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 475, 2039 n.4. [[w.ddf-1962]], II, no. 99, 278 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: [[w.ddf-1962]], II, 278 n.4 speaks of an agreement signed with the Togolese government. Names: Coco. Check: the place.'
     tags: [polity:tg, polity:de, name:hospice-coco, ok:fields-place, a:polity:tg, a:place:lome]
   - id: cal.1962-11-17.africa-algeria-morocco
     when: By Nov. 17
@@ -10528,6 +10539,17 @@ entries:
     c: India sends representatives to the countries invited to the Colombo round table.
     n: '[[w.ddf-1962]], II, no. 176, 466 n.4. Check: the place.'
     tags: [a:polity:in, a:place:colombo]
+  - id: cal.1962-11-20.latin-america-brazil
+    when: Nov. 20
+    date: '1962-11-20'
+    place: bonn
+    thread: latin-america-brazil
+    also: [west-germany]
+    follows:
+      - cal.1962-08-17.latin-america-brazil
+    c: Amsinck of the Hamburg-Süd line tells an interdepartmental meeting that the Brazilian government sent Lóide Brasileiro forward only to negotiate and does not at present intend to conclude a pool agreement with the Federal Republic.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 327, 1435 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-08-17.latin-america-brazil]], the record''s sequence. Names: Amsinck. Check: the place.'
+    tags: [name:herbert-amsinck]
   - id: cal.1962-11-21.space
     when: Nov. 21
     date: '1962-11-21'
@@ -11366,8 +11388,13 @@ entries:
     when: Nov. 22
     date: '1962-11-22'
     thread: britain
-    c: Britain holds by-elections; the Conservatives lose two of the five seats at stake.
-    n: '[[w.ddf-1962]], II, no. 207, 582 and n.2.'
+    c: Britain holds by-elections; the Conservatives lose two of the five seats at stake.{1} Observers see in the defeat no clear rejection of joining the Common Market.{2}
+    n: '[[w.ddf-1962]], II, no. 207, 582 and n.2. [[w.ddf-1962]], II, no. 85, 233 n.1. To check: *Le Monde*, Nov. 24, 1962 (cited by [[w.ddf-1962]], II, 233 n.1).'
+    src:
+      c: 366306be
+      rows:
+        - 'w.ddf-1962 II, no. 207, 582 and n.2: 1'
+        - 'w.ddf-1962 II, no. 85, 233 n.1: 1, 2'
     tags: [a:polity:uk]
   - id: cal.1962-11-22.saudi-arabia
     when: Nov. 22
@@ -15543,3 +15570,9 @@ entries:
     c: The second phase of the French-Malian monetary negotiations begins.
     n: '[[w.ddf-1962]], II, no. 31, 100 n.2. Made public: [[w.ddf-1962]] (1999). Check: the place.'
     tags: [ok:fields-place, a:polity:ml]
+  - id: cal.1962-11.congo-3
+    when: Nov.
+    date: 1962-11
+    thread: congo
+    c: The CIA begins to give the Congolese Air Force covert personnel and logistical support.
+    n: '[FRUS 1964–68, XXIII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v23/d171) (as the CIA paper of May 22, 1964, recalls). Made public: FRUS 1964–68, XXIII (2013).'
