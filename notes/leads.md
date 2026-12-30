@@ -7529,3 +7529,9 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1960-07-11.soviet-union keeps its "To check:" on this book.
 - The May 1962 price decision: Presidium May 17, up to 35 percent on meat (Taubman, 518), against May 31 and 30 percent in the calendar; 14 tried at Novocherkassk (522) against 93 convicted.
 - by-work/taubman-khrushchev.yaml: the two readers' witness keys differ for p. 511 n.12, p. 514 nn.22, 24 and p. 515 n.29.
+
+## Beschloss, The Crisis Years, pp. 1-67 (Dec. 30, 2026; notes/book-checks/beschlossa-sonnet.md, beschlossn-sonnet.md)
+
+- Undated even to the year, not entered (pp. 3, 5, 9-11): Kennedy on Goulart having had his wife's lover shot (Bradlee, 151); Robert Kennedy to Helms, "You can't trust the Jesuits"; Spalding, Manchester and Rostow on Kennedy's temperament, Smathers on how best to die, "Cook County, Illinois", the Honey Fitz, the pantomimed death at Newport, "best job in the world if it weren't for the Russians", the Vidal horse show (Smathers interview; Vidal, 273; Manchester, *Death of a President*, 121).
+- Undated or before 1960 on the page (pp. 32, 34, 50, 52): Menshikov's Georgetown toast; Khrushchev's "You all went to great schools"; his anger at the German ambassador's inner tube and Bohlen's "little fat friend"; Thompson's sheep-herding joke, milk and crackers, refusal of memoirs; Khrushchev's dressing-down of Thompson at a reception, "letting off steam", the toasting cups and "either way up here or way down there". A source that dates them is needed.
+- The records behind "To check:", chiefly Thompson's cables of Jan. 21, 24 and Feb. 2, 1961, Harriman's memoranda of Nov. 21 and Dec. 14, 1960, and the Estabrook memorandum of Mar. 20, 1961.
