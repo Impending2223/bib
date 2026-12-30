@@ -114,7 +114,7 @@ entries:
       - cal.1960-10-01.elections-1960-kennedy-3
     c: 'In his Chicago speech to the Polish-American Congress, Kennedy says of Germany: "We must eliminate Poland''s fear of the West, fears that are very real, and this includes in particular fear of Germany."'
     n: '[[w.beschloss-crisis-years]], 243. See [[cal.1960-10-01.elections-1960-kennedy-3]]. Names: Kennedy.'
-    tags: ['name:kennedy-john-f']
+    tags: [name:kennedy-john-f]
   - id: cal.1960-10-01.elections-1960-kennedy-4
     when: Oct. 1
     date: '1960-10-01'
@@ -27887,21 +27887,25 @@ entries:
   - id: cal.1960-10-25.elections-1960-4
     when: Oct. 25
     date: '1960-10-25'
+    time_range: ['1960-10-25T22:00Z', '1960-10-26T02:00Z']
+    time_band: evening
+    time_zone: America/New_York
     thread: elections-1960-king
     also: [king]
     follows:
       - cal.1960-10-25.king
-    c: At Wofford's asking, Bowles telephones Coretta King with his good wishes.{1} Stevenson, at dinner with him, will not come to the telephone.{2}
-    n: '[[w.branch-parting-the-waters]], 360; [[w.wofford-of-kennedys-and-kings]], 17. See [[cal.1960-10-25.king]]. Names: Wofford, Bowles, Coretta Scott King, Stevenson.'
+    c: At Wofford's asking, Bowles telephones Coretta King with his good wishes.{1} Stevenson, at dinner with him, will not come to the telephone.{2} Refusing the Kennedys' request to call Mrs. King, he says they have "never been introduced."{3}
+    n: '[[w.branch-parting-the-waters]], 360; [[w.wofford-of-kennedys-and-kings]], 17; [[w.beschloss-crisis-years]], 503. See [[cal.1960-10-25.king]]. Names: Wofford, Bowles, Coretta Scott King, Stevenson, Robert Kennedy.'
     src:
-      c: 6c960ec4
+      c: 4a0f4d7f
       rows:
         - 'w.branch-parting-the-waters 360: 1, 2'
         - 'via w.branch-parting-the-waters 360 n.2: 2'
         - 'via w.branch-parting-the-waters 360 n.1: 1, 2'
         - 'via w.branch-parting-the-waters 360 n.2b: 2'
         - 'w.wofford-of-kennedys-and-kings 17: 1, 2'
-    tags: [name:wofford-harris, name:bowles-chester, name:king-coretta-scott, name:stevenson-adlai-e]
+        - 'w.beschloss-crisis-years 503: 1, 2, 3'
+    tags: [name:wofford-harris, name:bowles-chester, name:king-coretta-scott, name:stevenson-adlai-e, name:kennedy-robert-f]
   - id: cal.1960-10-25.elections-1960-5
     when: Oct. 25
     date: '1960-10-25'

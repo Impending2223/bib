@@ -7560,3 +7560,11 @@ Each awaits a source that gives its time; the book gives none.
 - Not placed in time by the pages, not entered (pp. 358-360, 372): Rusk and John Paton Davies, Robert Kennedy refusing to intervene; Rusk on the demonstrations asked of American corporations abroad, and Kennedy's "Let Bobby have his say"; Kennedy to O'Donnell and friends on Rusk; Arthur Schlesinger, Sr.'s "Pretty rough on a nice guy!" and Rusk grumbling at Schlesinger; Rusk on note-taking and the White House staff; Arbatov on phony launch sites (p. 372 n.). A source that dates them is needed.
 - cal.1962.laos-3: the book gives no date for the Pathet Lao's leaving the government (p. 398).
 - cal.1962.china-leadership-19: Beschloss (p. 430) has Liu Xiao report a "new way" on Berlin, not the missiles; MacFarquhar's claim to be checked.
+
+## Beschloss, The Crisis Years, pp. 431-507 (Dec. 30, 2026; notes/book-checks/beschlossl-sonnet.md, beschlossm-sonnet.md)
+
+- p. 437: check that Khrushchev's public warnings of summer 1960 and April 1961 that missiles might defend Cuba each have their entry.
+- p. 439: William Bundy's memorandum on the Jupiters, Oct. 20, 1962 (JFK Library), cited in the note, its content not told by the book.
+- p. 458 n.: Khrushchev's memoirs on Rusk and the U-2 pictures, against the Soviet record.
+- No time given, not entered (pp. 471, 473-76, 493): Jacqueline Kennedy's small dinners, the "happiness compartment", Billings, Galbraith, Lemnitzer, the letter to Gilpatric, McNamara, Clifton and Ormsby-Gore on her influence, "the wolfhound", her impersonations, her remark on Lleras Camargo; "I trust David as I would my own Cabinet". A source that dates them is needed.
+- cal.1962-10-28.missile-crisis: "To check:" [[w.beschloss-crisis-years]], 431-575 stands until the pages through 575 are read.
