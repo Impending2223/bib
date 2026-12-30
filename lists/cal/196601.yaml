@@ -2779,6 +2779,15 @@ entries:
     c: 'Brezhnev speaks by telephone with Podgorny, Kosygin (Tashkent), Mikoyan, Kirilenko, Georgadze, S. P. Pavlov, Andropov, Polekhin, Novotný (Prague), Petukhov (Kirov), B. Ye. Shcherbina (Tyumen), Goryachev (Novosibirsk) and Shchetinin (Irkutsk). Telephoned him: Usubaliyev, Goryachev, Käbin (Tallinn), Skochilov (Ulyanovsk), Leibman and Mirzo Rakhmatov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 102 (Jan. 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 102 (2016). Names: Brezhnev, Podgorny, Kosygin, Mikoyan, Kirilenko, Georgadze, S. P. Pavlov, Andropov, Polekhin, Novotný, Petukhov, B. Ye. Shcherbina, Goryachev, Shchetinin, Usubaliyev, Käbin, Skochilov, Leibman, Mirzo Rakhmatov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:mikoyan-anastas, name:kirilenko-andrei-p, name:georgadze, name:s-p-pavlov, name:andropov-yuriy-vladimirovich, name:m-a-polekhin, name:novotny-antonin, name:petukhov, name:shcherbina, name:goryachev, name:s-n-shchetinin, name:t-u-usubaliyev, name:kabin, name:a-a-skochilov, name:d-n-leibman, name:m-r-rakhmatov, vis:only:ussr, a:place:tashkent, a:place:prague, a:place:novosibirsk, a:place:irkutsk]
+  - id: cal.1966-01-07.king-2
+    when: Jan. 7
+    date: '1966-01-07'
+    place: washington
+    thread: king
+    also: [intelligence]
+    c: Answering Tolson's recommendation to end all microphone surveillance of King, Hoover "reserve[d] final decision" until "DeLoach sees" Senator Edward Long.
+    n: '[[w.sen-church-final-report-book-ii]], 286 n.80. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: William C. Sullivan to Cartha DeLoach, memorandum, Jan. 21, 1966 (cited by [[w.sen-church-final-report-book-ii]], 286 n.80). Names: Hoover, Tolson, DeLoach, Long, King.'
+    tags: [name:hoover-j-edgar, name:tolson-clyde-a, name:deloach-cartha, name:long-edward-v, name:king-martin-luther-jr]
   - id: cal.1966-01-08.vietnam-operations
     when: Jan. 8
     date: '1966-01-08'
@@ -7874,15 +7883,27 @@ entries:
     thread: king
     also: [intelligence]
     c: With Senator Edward Long announcing an inquiry into electronic surveillance by government agencies, Hoover orders the taps and bugs on King and SCLC quickly taken down, drying up much of the material Sullivan's men relied on, to Sullivan's evident fury.
-    n: '[[w.churchill-cointelpro-papers]], 99. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: Sullivan to DeLoach, Jan. 21, 1966, and Baumgardner to Sullivan, Jan. 14, 1966 (cited by [[w.churchill-cointelpro-papers]], 352 n.32). Names: Hoover, Sullivan, Long, Martin Luther King.'
+    n: '[[w.churchill-cointelpro-papers]], 99; [[w.sen-church-final-report-book-ii]], 286 & n.80. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: Sullivan to DeLoach, Jan. 21, 1966, and Baumgardner to Sullivan, Jan. 14, 1966 (cited by [[w.churchill-cointelpro-papers]], 352 n.32). Names: Hoover, Sullivan, Long, Martin Luther King.'
     tags: [name:hoover-j-edgar, name:sullivan-william-c, name:long-edward-v, name:king-martin-luther-jr]
   - id: cal.1966.civil-rights-organizations
     when: '1966'
     date: '1966'
     thread: civil-rights-organizations
     also: [intelligence]
-    c: The FBI's investigation of the NAACP, begun in 1941, goes on until this year; it gathered information on the group's political and legislative plans and never found subversive domination or sympathies.
-    n: '[[w.churchill-cointelpro-papers]], 95. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book II (1976), as [[w.churchill-cointelpro-papers]], 350 n.11, cites it. To check: *Intelligence Activities and the Rights of Americans*, Book II, 319, 450–4 (cited by [[w.churchill-cointelpro-papers]], 350 n.11).'
+    c: The FBI's investigation of the NAACP, begun in 1941, goes on until this year;{2} it gathered information on the group's political and legislative plans and never found subversive domination or sympathies.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.churchill-cointelpro-papers]], 95; [[w.sen-church-final-report-book-ii]], 8 n.28, 49 n.138-139. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book II (1976), as [[w.churchill-cointelpro-papers]], 350 n.11, cites it. To check: *Intelligence Activities and the Rights of Americans*, Book II, 319, 450–4 (cited by [[w.churchill-cointelpro-papers]], 350 n.11).'
+    src:
+      c: 4b53da8d
+      rows:
+        - 'w.churchill-cointelpro-papers 95: 2, 3'
+        - 'w.sen-church-final-report-book-ii 8 n.28, 49 n.138-139: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): COMINFIL reports inevitably describe legitimate activities unrelated to any alleged subversion, as those on the NAACP vividly show ([[w.sen-church-final-report-book-ii]], 49).'
   - id: cal.1966.alabama
     when: '1966'
     date: '1966'
@@ -8525,7 +8546,7 @@ entries:
     thread: intelligence
     also: [antisubversion, congress, civil-rights-organizations]
     c: 'A briefing paper for Hoover tells of the Communist program and its 1964 extension to Klan and hate groups: a Bureau leaflet on the DuBois Clubs, "Target... American Youth!", goes out under VFW sponsorship; owners of meeting places are alerted to Communist use; a Klan member''s full-time job is reported to the Veterans Administration to cut his pension, and unfiled returns to Internal Revenue; an insurance kickback is exposed; a Klan business card is copied to widen informant coverage.'
-    n: '[[w.sen-church-final-report-book-iii]], 72–73, 73 n.300. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Excerpt from FBI Director''s briefing of the House Appropriations Subcommittee, fiscal 1967, pp. 71–73 (cited by [[w.sen-church-final-report-book-iii]], 72 n.299, 73 n.300). Names: Hoover. Check: whether the paper was used; no transcript is available. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 72–73, 73 n.300; [[w.sen-church-final-report-book-ii]], 279 & n.50. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Excerpt from FBI Director''s briefing of the House Appropriations Subcommittee, fiscal 1967, pp. 71–73 (cited by [[w.sen-church-final-report-book-iii]], 72 n.299, 73 n.300). Names: Hoover. Check: whether the paper was used; no transcript is available. Check: the place.'
     tags: [name:hoover-j-edgar]
   - id: cal.1966.elections-1966-20-2
     when: '1966'
@@ -8573,6 +8594,52 @@ entries:
     c: Birdsall tells Rostow directly that Nasser desperately needed a food loan and the U.S. should grant it, a view several passing businessmen had also carried; his contact with Nasser came through Siddiqui of ALCO Products and Ali Hafiz of Egypt's National Assembly.
     n: 'Rostow to Johnson, May 26, 1967, [FRUS 1964–68, XIX, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v19/d78) ("late last year"; no other record found). Made public: FRUS 1964–68, XIX (2004). See [[cal.1966-10-12.egypt]]. Names: Birdsall, Walt Rostow, Nasser, Siddiqui, Ali Hafiz. Check: the day.'
     tags: [name:james-birdsall, name:rostow-walt-w, name:nasser-gamal-abdel, name:siddiqui, name:ali-hafiz, a:polity:uar]
+  - id: cal.1966.intelligence-9
+    when: 1966, summer
+    date: '1966'
+    at: before 1966-06-21
+    thread: intelligence
+    c: The Justice Department starts an informal Summer Project, a handful of law students pulling together newspaper, U.S. Attorneys' and some FBI material. Vinson later tells the Committee (Jan. 27, 1976) that it is to find "what's going on in the black community," and that Justice is concerned local police have no useful knowledge of the ghettos of the big cities.
+    n: '[[w.sen-church-final-report-book-ii]], 77, 79. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Vinson testimony, Jan. 27, 1976, 33 (cited by [[w.sen-church-final-report-book-ii]], 77, 79). Names: Vinson.'
+    tags: [name:vinson-fred-m-jr]
+  - id: cal.1966.intelligence-10
+    when: '1966'
+    date: '1966'
+    place: washington
+    thread: intelligence
+    c: The FBI ends its own mail opening programs.{2} With Hoover's knowledge it goes on receiving the yield of the CIA's New York project until 1973.{3} Since 1940 it has opened and photographed at least 130,000 first-class letters in eight American cities.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 143; [[w.sen-church-final-report-book-ii]], 12; [[w.sen-church-final-report-book-ii]], 6. Made public: [[w.sen-church-final-report-book-ii]] (1976). Names: Hoover. Check: the place.'
+    src:
+      c: c7af817e
+      rows:
+        - 'w.sen-church-final-report-book-ii 143: 2, 3'
+        - 'w.sen-church-final-report-book-ii 12: 2'
+        - 'w.sen-church-final-report-book-ii 6: 4'
+    tags: [name:hoover-j-edgar, a:place:new-york-city]
+  - id: cal.1966.intelligence-11
+    when: 1966–73
+    date: '1966'
+    thread: intelligence
+    c: Richard Helms later testifies that as Director of Central Intelligence he never seriously questioned the New York mail opening's legality, assuming Allen Dulles had "made his legal peace with [it]."{1} He lets it run his seven years because "from time to time" it gives useful information.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 140–41. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 94, 103 (cited by [[w.sen-church-final-report-book-ii]], 140 n.7). Names: Helms, Dulles.'
+    src:
+      c: 7e5396e7
+      rows:
+        - 'w.sen-church-final-report-book-ii 140–41: 1, 2'
+        - 'via w.sen-church-final-report-book-ii 140 n.7: 1'
+    tags: [name:helms-richard, name:dulles-allen-w, ok:fields-place, a:place:new-york-city]
+  - id: cal.1966.intelligence-40
+    when: '1966'
+    date: '1966'
+    place: washington
+    thread: intelligence
+    also: [vietnam-congress]
+    c: Watson asks the FBI to monitor the Senate Foreign Relations Committee's televised hearings on Vietnam and compare the statements of the President's Senate critics with "the Communist Party line." DeLoach later says the Bureau thought it beyond its jurisdiction but that Hoover felt the President wanted it done.
+    n: '[[w.sen-church-final-report-book-ii]], 229 & n.14. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI summary memorandum, "Coverage of Television Presentation, Senate Foreign Relations Committee," Jan. 31, 1975 (cited by [[w.sen-church-final-report-book-ii]], 229 & n.14); Cartha DeLoach, deposition, Nov. 25, 1975 (cited by [[w.sen-church-final-report-book-ii]], 229 & n.14). Names: Watson, DeLoach, Hoover.'
+    tags: [name:watson-w-marvin, name:deloach-cartha, name:hoover-j-edgar]
   - id: cal.1966-05.elections-1968-nixon
     when: 1966, the fall campaign
     date: '1966'

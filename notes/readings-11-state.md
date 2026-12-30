@@ -28,7 +28,9 @@ The pace (the owner, Dec. 23, evening, by the queue session): at most four reade
 
 The House report prints no references for notes 37-290 of its Section II.B (p. 655 goes from note 36 to Section II.C).
 
-**Stopped Dec. 24, 2026, by the owner's words that day: only what was in hand is finished.** Next in the order, when they say so: Book II, then the rest of Book III for the calendar's years; then Garrow's *FBI* and the rest of the list.
+**Church Book II (`w.sen-church-final-report-book-ii`), pp. 1-290 read, 291-341 looked through: merged Dec. 30, 2026**, by four Sonnet readers ($30.17). 71 notes joined to 63 entries by `join_notes.py --less 16,163:15,210:14,224:13,341:12`, each match read; 36 refused. Not done: the witness rows of pp. 211-290 were matched by date and surname, not one by one; the entries of the year alone stand as the report gives them.
+
+**Next, by the owner's words of Dec. 30 ("After Book II, go on through the list. Don't wait on me."):** the rest of Book III, first pp. 185-558 (`churche`, four readers), then pp. 559-920; then the ten books in order.
 
 ## Copies
 
