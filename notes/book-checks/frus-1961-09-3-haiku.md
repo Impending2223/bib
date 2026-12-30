@@ -51,7 +51,7 @@ Every item of the 23 documents is entered, named in Leads, or left out on a C10 
 ## Leads
 
 - `cal.1961-09-25.testing` tells the Sept. 25 address. Doc 189 adds the proposal for a Decade of Development and NSAM 101's item D; a `primary` or `add-words` on that entry is for the merger to decide.
-- `cal.1961-09-24.berlin-and-vienna` tells the Sept. 23 Salinger–Kharlamov meeting by Salinger's account; `cal.1961-09-24.berlin-and-vienna-2` is the memorandum of Sept. 24. Check that they are not one unit.
+- `cal.1961-09-24.berlin-and-vienna` tells the Sept. 23 Salinger–Kharlamov meeting by Salinger's account; `cal.1961-09-24.berlin-and-vienna-10` is the memorandum of Sept. 24. Check that they are not one unit.
 - Rio: despatch 140 (Aug. 22), telegram 1499 (Apr. 27), Embtels 696 and 702 (Sept. 6): To check on `cal.1961-09-08.brazil`.
 - London telegrams 956 (Sept. 5) and 1093 (Aug. 31), and telegram 283 to Bangkok (Sept. 2): To check, in the Laos entries.
 - Schlesinger's memorandum of Sept. 7 on British Guiana, and the Aug. 31 Burnstan memorandum: not printed.

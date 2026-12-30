@@ -1,0 +1,582 @@
+patch: b18-gellman-months-2-sonnet
+by: b18-gellman-months-2 (Sonnet reader), Dec. 30, 2026
+ops:
+- edit:
+    id: cal.1960-07.elections-1960-kennedy-10
+    base: 658daef3
+    kind: correct
+    set:
+      when: July 22
+      date: '1960-07-22'
+      c: Eleanor Roosevelt writes a Mrs. W. E. Degeest that her party, which passed "all forward looking legislation which we have today," governs better than the Republicans. "Young men," Mrs. Roosevelt writes, are "taking the leadership in nation after nation, so perhaps it is better to have youth to deal with youth."
+      n: '[[w.gellman-campaign-of-the-century]], 134 (her letter''s date, 360 n.13). Names: Roosevelt, Kennedy.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-08.elections-1960-kennedy-11
+    base: 7361ac9c
+    set:
+      when: Aug., after the 14th
+      at: after 1960-08-14
+      n: '[[w.gellman-campaign-of-the-century]], 135. See [[cal.1960-10-07.elections-1960-kennedy-5]]. Names: Roosevelt, Kennedy. Check: the day.'
+- follows:
+    id: cal.1960-08.elections-1960-kennedy-11
+    add:
+    - cal.1960-08.elections-1960-8
+    basis: '[[w.gellman-campaign-of-the-century]], 135'
+- edit:
+    id: cal.1960-07.elections-1960-kennedy-4
+    base: 1d525651
+    kind: correct
+    set:
+      when: July, after the convention
+      at: after 1960-07-15
+      c: After the convention Schlesinger writes Kennedy that he deserves to win because he is "a man of first-rate intelligence, authority and decision"; the choice of Johnson was "a wise and brave move."
+      n: '[[w.gellman-campaign-of-the-century]], 137. To check: Schlesinger, *Letters*, 214–16 (cited by [[w.gellman-campaign-of-the-century]], 137 n.26). Names: Schlesinger, Kennedy, Johnson. Check: the day.'
+    settles:
+    - 'Check: the day, after the convention.'
+- add-words:
+    id: cal.1960-08-27.elections-1960-2
+    after: 'National chairman Samuel Beer: some board members urged withholding it, out of dissatisfaction with Johnson and a sense that Kennedy''s record falls short.'
+    words: Schlesinger, at a national board meeting with almost sixty present, tries to stir support for Kennedy; most are hostile to Kennedy but will still back him.
+    item: '[[w.gellman-campaign-of-the-century]], 137'
+- names:
+    id: cal.1960-08-27.elections-1960-2
+    names:
+    - Schlesinger
+    tags:
+    - name:schlesinger-arthur-m-jr
+- check:
+    id: cal.1960-08-27.elections-1960-2
+    text: 'Check: that the board meeting late in August at which Schlesinger speaks is the one that endorsed; Schlesinger, *Journals*, 80–81, not read.'
+- edit:
+    id: cal.1960-09.elections-1960-kennedy-5
+    base: 85cbb7ab
+    kind: reword
+    set:
+      c: 'Schlesinger''s *Kennedy or Nixon: Does It Make Any Difference?*, written in a few months at the urging of Kennedy, angry at Eric Sevareid''s column that there is no real difference between the candidates, reaches bookstores and is at once a best-seller: Kennedy a positive force, Nixon the opposite.'
+- edit:
+    id: cal.1960-08.congress-3
+    base: 23bb62f1
+    set:
+      when: By Aug. 11
+      date: '1960-08-11'
+      n: '[[w.gellman-campaign-of-the-century]], 138. To check: *New York Times*, Aug. 9–11, 1960 (cited by [[w.gellman-campaign-of-the-century]], 138 n.31). Names: Wicker, Johnson, Kennedy. Check: the day of the *Times* report, Aug. 9–11.'
+    settles:
+    - 'Check: the day.'
+- follows:
+    id: cal.1960-08.congress-3
+    add:
+    - cal.1960-08-09.voting-rights
+    basis: '[[w.gellman-campaign-of-the-century]], 138'
+- edit:
+    id: cal.1960-09.congress-3
+    base: 86d982bc
+    set:
+      when: By Sept. 5
+      date: '1960-09-05'
+      n: '[[w.gellman-campaign-of-the-century]], 139. To check: *Time*, Sept. 5, 1960 (cited by [[w.gellman-campaign-of-the-century]], 139 n.33). Names: Kennedy. Check: the day.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-08.congress-2
+    base: fbb5f973
+    set:
+      when: Aug., late
+      at: before 1960-08-21
+- edit:
+    id: cal.1960-07.elections-1960-nixon-8
+    base: d90058be
+    kind: correct
+    set:
+      when: 1960, before July
+      date: '1960'
+      at: before 1960-07
+      n: '[[w.gellman-campaign-of-the-century]], 139. To check: Lash, *Eleanor*, 289, 299 (cited by [[w.gellman-campaign-of-the-century]], 139 n.37). Names: Roosevelt, Nixon. Check: the day and month, before the Democratic convention of July 11; Lash, *Eleanor*, 289, 299, not read.'
+    settles:
+    - 'Check: the day, before the Democratic convention.'
+- edit:
+    id: cal.1960-07.elections-1960-kennedy-7
+    base: 226aced0
+    kind: correct
+    set:
+      when: 1960, summer, after the convention
+      date: '1960'
+      at: after 1960-07-15
+      n: '[[w.gellman-campaign-of-the-century]], 141. Check: Gellman, 185, gives the "dubious morals" words as Niebuhr''s to Van Dusen that summer, if the rumors of philandering were true; 141 has them in Van Dusen''s letter. To check: Schlesinger, *Letters*, 210, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Niebuhr, Schlesinger, Van Dusen, Kennedy. Check: the days and months; the page says only after the convention, and Gellman, 185, "that summer".'
+    settles:
+    - 'Check: the days.'
+- edit:
+    id: cal.1960-07.elections-1960-kennedy-8
+    base: f4a365e5
+    kind: correct
+    set:
+      when: 1960, after the convention
+      date: '1960'
+      at: after 1960-07-15
+      n: '[[w.gellman-campaign-of-the-century]], 141. To check: Schlesinger, *Letters*, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Schlesinger, Stevenson, Van Dusen, Kennedy, Nixon, Roosevelt, Truman. Check: the day and month, after the convention.'
+    settles:
+    - 'Check: the day.'
+- follows:
+    id: cal.1960-07.elections-1960-kennedy-8
+    add:
+    - cal.1960-07.elections-1960-kennedy-7
+    basis: '[[w.gellman-campaign-of-the-century]], 141'
+- edit:
+    id: cal.1960-01.elections-1960-nixon-9
+    base: 1f2cf980
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 144 ("since the beginning of 1960"). See [[cal.1960-07-27.elections-1960]]. Names: Eisenhower, Nixon, Lodge.'
+- edit:
+    id: cal.1960-08.elections-1960-nixon-5
+    base: 1c175a1d
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 144. Names: Evans, Lodge. Check: the day and paper, before Lodge left the UN; Gellman''s note to the passage names the *New York Herald Tribune* of Aug. 19 and 24 and the *Boston Globe* of Aug. 19 and 20.'
+    settles:
+    - 'Check: the day and paper; before Lodge left the UN.'
+- edit:
+    id: cal.1960-08.elections-1960-nixon-6
+    base: d5f61099
+    kind: correct
+    set:
+      c: Eisenhower writes Arthur Flemming, Secretary of Health, Education, and Welfare, that he told the delegates "of the necessity for continuing the policies and programs for which the Republican Party stands".{1} He had tried to express his "basic philosophy" there, and to impress on the delegates the reasons for his foreign and domestic policies.{2}
+      n: '[[w.gellman-campaign-of-the-century]], 144, 153. To check: [[w.papers-of-dwight-david]], XXI, 2034–35 (cited by [[w.gellman-campaign-of-the-century]], 144 n.7). The words "meaning his own" are Gellman''s reading ([[w.gellman-campaign-of-the-century]], 144), not the letter''s. Names: Eisenhower, Flemming. Check: the day of the letter.'
+- edit:
+    id: cal.1960.opinion
+    base: '62504964'
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 144. Names: Nixon, Kennedy, Lodge, Johnson. Check: the date of the poll; Gellman''s note to the passage names no poll release.'
+    settles:
+    - 'Check: the date of the poll.'
+- edit:
+    id: cal.1960-07.elections-1960-22
+    base: 6f952dc4
+    set:
+      at: after 1960-07-14
+- edit:
+    id: cal.1960-08.republican-party
+    base: 376f36c1
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 146. To check: news release, July 28, and press release, Aug. 11, 1960, Nixon Library, Series 320, B 268 (cited by [[w.gellman-campaign-of-the-century]], 146 n.13). Names: Ford, Hruska, Lodge. Check: the day, after the convention; the note names releases of July 28 and Aug. 11.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-08.elections-1960-nixon-7
+    base: fcc49b56
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 148. To check: memoranda, July 18 and Aug. 1, 1960, Finch papers (cited by [[w.gellman-campaign-of-the-century]], 148 n.23). Names: Nixon. Check: the days; the note names memoranda of July 18 and Aug. 1.'
+- edit:
+    id: cal.1960-08.elections-1960-nixon-8
+    base: 5e46581b
+    kind: correct
+    set:
+      when: By Aug. 1
+      date: '1960-08-01'
+      n: '[[w.gellman-campaign-of-the-century]], 148. To check: memoranda, April 26 and Aug. 1, 1960, Finch papers (cited by [[w.gellman-campaign-of-the-century]], 148 n.24). Names: Nixon. Check: the day; the note names memoranda of April 26 and Aug. 1.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-08-27.elections-1960-nixon-2
+    base: ec70535f
+    kind: correct
+    set:
+      when: Aug. 27
+      date: '1960-08-27'
+      n: '[[w.gellman-campaign-of-the-century]], 149. To check: memorandum, Aug. 27, 1960, Finch papers (cited by [[w.gellman-campaign-of-the-century]], 149 n.29). Names: Nixon, Judd, Goldwater, Lodge, Hatfield, Rockefeller.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day, from the note; Gellman has toward the end of August.'
+- edit:
+    id: cal.1960-08.elections-1960-nixon-9
+    base: 33625c38
+    set:
+      when: Aug., during the session
+      at: after 1960-08-08
+- edit:
+    id: cal.1960-08.elections-1960-nixon-11
+    base: 0c8d673a
+    set:
+      when: By Aug. 29
+      date: '1960-08-29'
+      n: '[[w.gellman-campaign-of-the-century]], 154. To check: [[w.slater-ike-i-knew]], 228–29 (cited by [[w.gellman-campaign-of-the-century]], 154 n.53); [[w.papers-of-dwight-david]], XI, 2068 (cited by [[w.gellman-campaign-of-the-century]], 154 n.53); Clifford Roberts oral history, OH 266, 639–842 (cited by [[w.gellman-campaign-of-the-century]], 154 n.53). See [[cal.1960-08-29.elections-1960-nixon]]. Names: Eisenhower, Nixon, Roberts. Check: the days.'
+- edit:
+    id: cal.1960-08-02.elections-1960-nixon-2
+    base: 7c046c5f
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Gellman (2021), of Nixon''s August speeches and press conferences: Nixon and Lodge claim the Eisenhower successes and experience in foreign affairs, pledge to act firmly but with restraint, and hold neither Kennedy nor Johnson ready to shape diplomacy, a Republican Administration to be better with the Russians, China and Cuba; at home they stand as the party of private enterprise, the Democrats promising more federal spending without saying how to pay, promises that, Nixon asserts, cannot be kept, and the Republicans prudent ([[w.gellman-campaign-of-the-century]], 156).'
+- edit:
+    id: cal.1960-08.elections-1960-nixon-13
+    base: 03dfb4fc
+    set:
+      when: By Aug. 10
+      date: '1960-08-10'
+      n: '[[w.gellman-campaign-of-the-century]], 157. To check: Martin to McCaffrey, June 23, and memoranda of Aug. 9–26, 1960, Nixon Library, Series 320 (cited by [[w.gellman-campaign-of-the-century]], 157 n.67); Wilson to Hitt, Aug. 8, 1960, Wilson papers (cited by [[w.gellman-campaign-of-the-century]], 157 n.67). See [[cal.1960-08-10.california]]. Names: Nixon, Wilson.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-06.elections-1960-nixon-13
+    base: 5fe1e4ab
+    set:
+      when: June, early
+      at: before 1960-06-01
+      n: '[[w.gellman-campaign-of-the-century]], 156–57; [[w.gellman-campaign-of-the-century]], 261. To check: *New York Times*, Aug. 7, 1960 (cited by [[w.gellman-campaign-of-the-century]], 157 n.65); McCaffrey to Goldman, May 6, 1960, and letters to June 13, Nixon Library, Series 54 and 320 (cited by [[w.gellman-campaign-of-the-century]], 157 n.66); *Los Angeles Times*, Mar. 11, 2002 (cited by [[w.gellman-campaign-of-the-century]], 157 n.66). Names: Nixon, McCaffrey, Kerr. Check: the day of the hiring; the note names a press release of May 13.'
+- edit:
+    id: cal.1960-06.elections-1960-kennedy-2
+    base: 62a27e5d
+    kind: correct
+    set:
+      when: June 16
+      date: '1960-06-16'
+      n: '[[w.gellman-campaign-of-the-century]], 152. Names: Kennedy, Paar. Check: the day; June 16 is Wikipedia''s, in its article on the *Tonight* show.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-09.elections-1960-nixon-5
+    base: 94c3b16f
+    set:
+      when: By Sept. 9
+      date: '1960-09-09'
+      n: '[[w.gellman-campaign-of-the-century]], 160. To check: Memo, Sept. 3, 1960, Finch papers; Klein to de Toledano, Sept. 9, 1960, B 213, Series 320, Nixon Library (cited by [[w.gellman-campaign-of-the-century]], 160 n.16). Names: Kennedy, Klein, Lasky, Nixon, Toledano. Check: the days; the note names a memorandum of Sept. 3 and Klein''s letter to de Toledano of Sept. 9.'
+    unset:
+    - at
+    settles:
+    - 'Check: the days.'
+- edit:
+    id: cal.1960-09.elections-1960-11-2
+    base: 294c4c37
+    set:
+      when: By Oct. 15
+      date: '1960-10-15'
+- edit:
+    id: cal.1960-09-02.elections-1960
+    base: 446bc229
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Gellman (2021), of Kennedy''s September stops: everywhere Kennedy calls for a new civil rights bill, to appeal to liberals and Negroes, pledges to protect Israel, to win Jewish voters, and urges changes in the Taft-Hartley Act, to win union workers; the local issues are manufacturing jobs and unemployment in New England, natural resources in Alaska, farming in Idaho, water in Washington and Oregon, and conservation and farming in California ([[w.gellman-campaign-of-the-century]], 162–63).'
+- edit:
+    id: cal.1960-09.elections-1960-kennedy-10
+    base: 09843950
+    kind: correct
+    set:
+      c: After their two-day Texas swing, worked together smoothly, the Kennedy organization gives Johnson carte blanche in Texas and across most of the South.
+      gloss:
+        title: Commentary
+        text:
+        - James Blundell, a Johnson supporter, recalled that Johnson felt ignored by Kennedy and his organization, was disappointed and hurt for the rest of the campaign, and was never again asked by the Kennedy team to make a joint appearance with Kennedy ([[w.gellman-campaign-of-the-century]], 166).
+      n: '[[w.gellman-campaign-of-the-century]], 165–66. [[w.gellman-campaign-of-the-century]], 166, gives the joint appearance as part of James Blundell''s recollection. Names: Johnson, Kennedy. To check: Jacobson and Blundell oral histories, Lyndon B. Johnson Library; [[w.jamieson-packaging-the-presidency]], 155–57 (cited by [[w.gellman-campaign-of-the-century]], 166 n.40).'
+- edit:
+    id: cal.1960-09.opinion-3
+    base: 3a0a5be3
+    set:
+      when: By Sept. 11
+      date: '1960-09-11'
+      n: '[[w.gellman-campaign-of-the-century]], 165. Names: Johnson, Kennedy, Lodge, Nixon. Check: the day of the release; out by the time Johnson and Kennedy met in Texas; the note names the *Washington Post* of Sept. 8 and 11.'
+    settles:
+    - 'Check: the day; out by the time Johnson and Kennedy met in Texas, Sept. 11–13.'
+- edit:
+    id: cal.1960-08.press-and-broadcasting
+    base: 6b2cae1a
+    set:
+      when: By Aug. 8
+      date: '1960-08-08'
+      n: '[[w.gellman-campaign-of-the-century]], 166. To check: *Newsweek*, Aug. 8, 1960, 18–19; *U.S. News & World Report*, 68; *Time*, Sept. 26, 1960 (cited by [[w.gellman-campaign-of-the-century]], 166 n.42). Names: Lodge. Check: the day of *Time*''s report; the note gives *Newsweek*, Aug. 8.'
+    settles:
+    - 'Check: the days of the two reports.'
+- edit:
+    id: cal.1960-10.elections-1960-religion
+    base: 4723ec9c
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 188. To check: John F. Kennedy, *Freedom of Communications*, pt. 1, 289; *Houston Post*, Oct. 31, 1960 (cited by [[w.gellman-campaign-of-the-century]], 188 n.85). See [[cal.1960-09-12.elections-1960]]. Names: Kennedy. Check: the issue of *Time*.'
+- edit:
+    id: cal.1960-09.elections-1960-debates
+    base: 49ec1f15
+    set:
+      when: By Sept. 15
+      date: '1960-09-15'
+      n: '[[w.gellman-campaign-of-the-century]], 197. To check: Snyder diary, Sept. 15, 1960, B 10, Snyder mss.; DDEP, XXI, 2091–92 (cited by [[w.gellman-campaign-of-the-century]], 197 n.13). See [[cal.1960-09-15.elections-1960-nixon-4]]. Names: Eisenhower, Gruenther, Nixon, Kennedy. Check: the day of Gruenther''s account; the note names the Snyder diary of Sept. 15.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-09.cuba-7
+    base: 1a698e98
+    kind: correct
+    set:
+      when: By Oct. 1
+      date: '1960-10-01'
+      n: '[[w.gellman-campaign-of-the-century]], 206. To check: *Washington Post*, Oct. 1, 1960 (cited by [[w.gellman-campaign-of-the-century]], 206 n.59). Names: Castro, Kennedy, Nixon. Check: the day, a few days after Sept. 26; the note names the *Washington Post* of Oct. 1.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day; Gellman gives "a few days" after Sept. 26.'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-4
+    base: d134f2ff
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 207. To check: JFKRN (RNI), 373–480, 1236–45; *New York Times*, Oct. 3–7, 1960; *Washington Post*, Oct. 3, 5–7, 1960; *Houston Post*, Oct. 2, 4, 6, 7, 1960; *Atlanta Constitution*, Oct. 5, 6, 1960; *San Antonio Express*, Oct. 4–7, 1960; *Newsweek*, Oct. 10, 1960, 25; [[w.nixon-six-crises]], 342 (cited by [[w.gellman-campaign-of-the-century]], 207 n.63). See [[cal.1960-10.elections-1960-nixon-12]]. Names: Nixon, Kennedy. Check: the day and place of the address.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-5
+    base: 4073f245
+    kind: correct
+    set:
+      when: Oct. 1
+      date: '1960-10-01'
+      n: '[[w.gellman-campaign-of-the-century]], 207. To check: *New York Times* and *Washington Post*, Oct. 2, 1960; *Time*, Oct. 10, 1960; *U.S. News*, Oct. 10, 1960, 85 (cited by [[w.gellman-campaign-of-the-century]], 207 n.64). The day: [[w.cq-weekly-report]], Sept. 30, 1960, as cited at [[cal.1960-09-28.elections-1960]]. Names: Nixon, Kennedy, Eisenhower.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-6
+    base: 6316dc3a
+    set:
+      when: By Oct. 5
+      date: '1960-10-05'
+      n: '[[w.gellman-campaign-of-the-century]], 207. To check: Memo, Oct. 1, 1960, B 11, F Oct. 1960 (1), Diary, Eisenhower Library; *Washington Post* and *Dallas Morning News*, Oct. 5, 1960; Allen, *Eisenhower and the Mass Media*, 181 (cited by [[w.gellman-campaign-of-the-century]], 207 n.65). Names: Eisenhower, Nixon. Check: the day; the note names a memorandum of Oct. 1 and reports of Oct. 5.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-10.elections-1960-kennedy-13
+    base: d181c3e1
+    set:
+      when: Oct. 8–12
+      date: '1960-10-08'
+      n: '[[w.gellman-campaign-of-the-century]], 210. To check: *Final Report* (JFKI), 521–614, 1088–1115; JFKRN, 106–12, 521–24; Sorensen, *"Let the Word Go Forth,"* 186–88; *Washington Post*, Oct. 8–11, 13, *Atlanta Constitution* and *Houston Post*, Oct. 10, 11, 13, and *The State* (Columbia, S.C.), Oct. 11, 1960 (cited by [[w.gellman-campaign-of-the-century]], 210 n.83). See [[cal.1960-10-10.elections-1960-kennedy-2]]. Names: Kennedy, Nixon.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.elections-1960-kennedy-4
+    base: 523509e3
+    set:
+      when: Oct. 14–20
+      date: '1960-10-14'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.elections-1960-nixon-7
+    base: 859f7613
+    set:
+      when: Oct. 14–20
+      date: '1960-10-14'
+      n: '[[w.gellman-campaign-of-the-century]], 213. To check: JFKRN, 557–696, 1246–52; *New York Times* and *Washington Post*, Oct. 14–21, and *Atlanta Constitution*, Oct. 14–15, 1960; Nixon to MacArthur, Oct. 15, B 468, and to Bennett, Oct. 15, B 75; McCaffrey to Herter, Oct. 15, B 216; Alcorn to Nixon, Oct. 19, B 25, Series 320, Nixon Library; Friel, "Influence of Television," 265 (cited by [[w.gellman-campaign-of-the-century]], 213 n.93). See [[cal.1960-10-18.cuba]]. Names: Nixon, Kennedy, Goldwater, Rockefeller. Check: the days.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.elections-1960-kennedy-5
+    base: cf722cc8
+    kind: correct
+    set:
+      when: Oct. 18
+      date: '1960-10-18'
+      place: tampa
+      c: Tampa. Kennedy proclaims an "Alliance for Progress" for Latin America, a program of twelve points.
+      n: '[[w.gellman-campaign-of-the-century]], 213. To check: JFKI, 505–686, 1125–75; *New York Times*, Oct. 16–21, 1960 (cited by [[w.gellman-campaign-of-the-century]], 213 n.92). See [[cal.1960-10-17.elections-1960-5]]. The day and place: [[w.goodwin-remembering-america]], 109, as cited at [[cal.1960-10-18.latin-america]]. Names: Kennedy.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day.'
+- follows:
+    id: cal.1960-10.elections-1960-kennedy-5
+    add:
+    - cal.1960-10-18.latin-america
+    basis: '[[w.gellman-campaign-of-the-century]], 213'
+- cite:
+    id: cal.1960-10-17.elections-1960-5
+    item: '[[w.gellman-campaign-of-the-century]], 213'
+    'on': He would restore moral leadership; send Congress one conflict-of-interest code;
+- add-words:
+    id: cal.1960-10.elections-1960-kennedy-4
+    after: 'Kennedy, touring Michigan, Colorado, the Middle Atlantic States, Ohio, Florida and New York, jokes that Nixon''s makeup has not improved Nixon''s looks, and says "the Republican Party has stood against progress and so has Mr. Nixon": between them no law on help for the elderly, housing, urban renewal or aid to education.'
+    words: Kennedy pledges a new "tone" to the White House and a "ministry of the best available talent" for federal employees.
+    item: '[[w.gellman-campaign-of-the-century]], 213'
+- edit:
+    id: cal.1960-11.elections-1960-king-2
+    base: 1ce38c19
+    set:
+      when: Nov., after the 1st
+      date: 1960-11
+      at: after 1960-11-01
+- follows:
+    id: cal.1960-11.elections-1960-king-2
+    add:
+    - cal.1960-11-01.king
+    basis: '[[w.gellman-campaign-of-the-century]], 220'
+- edit:
+    id: cal.1960-10.elections-1960-king-2
+    base: 1c3234f0
+    set:
+      when: Oct., end
+      date: 1960-10
+      at: after 1960-10-26
+- edit:
+    id: cal.1960-10.elections-1960-kennedy-7
+    base: 31de92a5
+    set:
+      when: Oct., second half
+      date: 1960-10
+      at: after 1960-10-14
+- edit:
+    id: cal.1960-10.elections-1960-nixon-17
+    base: a768def1
+    set:
+      when: By Oct. 11
+      date: '1960-10-11'
+      n: '[[w.gellman-campaign-of-the-century]], 224. Names: Truman, Nixon. Check: the day; the note names the *Baltimore Sun*, Oct. 11.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.elections-1960-nixon-18
+    base: a8321a6f
+    set:
+      when: By Oct. 23
+      date: '1960-10-23'
+    unset:
+    - at
+- edit:
+    id: cal.1960-11.elections-1960-kennedy-7
+    base: 56e32fac
+    set:
+      when: By Nov. 3
+      date: '1960-11-03'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.opinion-4
+    base: abb30c26
+    set:
+      when: Oct. 18
+      date: '1960-10-18'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.opinion-3
+    base: 34c0d6a3
+    set:
+      n: '[[w.gellman-campaign-of-the-century]], 226. Names: Harris, Kennedy, Nixon. Check: [[cal.1960-10-24.opinion]] has Harris''s last Texas poll at 48 to 42, with 10 undecided.'
+- edit:
+    id: cal.1960-11.elections-1960-kennedy-5
+    base: 9223ffb0
+    set:
+      when: Nov. 2–3
+      date: '1960-11-02'
+      n: '[[w.gellman-campaign-of-the-century]], 226–27. See [[cal.1960-11-03.elections-1960-kennedy-6]]. Names: Kennedy. Check: the days; Kennedy is in Texas Nov. 3.'
+- edit:
+    id: cal.1960-06.elections-1960-kennedy-3
+    base: c85c64b0
+    set:
+      when: June 14
+      date: '1960-06-14'
+      n: '[[w.gellman-campaign-of-the-century]], 227. The day: the letter''s, [[w.gellman-campaign-of-the-century]], 227 n.42. Names: Alsop, Devens, Kennedy, Nixon.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-08.press-and-broadcasting-3
+    base: 08f3031d
+    set:
+      when: Aug. 4
+      date: '1960-08-04'
+      n: '[[w.gellman-campaign-of-the-century]], 227. The day: the letter''s, [[w.gellman-campaign-of-the-century]], 227 n.42. Names: Alsop, Kennedy.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day; the note cites a letter of Aug. 4.'
+- edit:
+    id: cal.1960-08-20.elections-1960-kennedy
+    base: 1a870a3a
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Gellman (2021): Truman, Stevenson and Eleanor Roosevelt, who had wanted others nominated, rally to Kennedy, grudgingly at first, as the best of the worst, then more sincerely through the campaign ([[w.gellman-campaign-of-the-century]], 230).'
+- edit:
+    id: cal.1960-10.elections-1960-religion-7
+    base: 35aea071
+    set:
+      when: Oct., second week
+      date: 1960-10
+      at: after 1960-10-07
+- edit:
+    id: cal.1960-10.elections-1960-religion-8
+    base: 15687ef9
+    set:
+      when: By Oct. 16
+      date: '1960-10-16'
+      n: '[[w.gellman-campaign-of-the-century]], 231. The day: the article''s date in [[w.gellman-campaign-of-the-century]], 231 n.2. Names: Graham, Nixon, Kennedy. Check: the day of writing.'
+- follows:
+    id: cal.1960-10.elections-1960-religion-8
+    add:
+    - cal.1960-10.elections-1960-religion-7
+    basis: '[[w.gellman-campaign-of-the-century]], 231'
+- edit:
+    id: cal.1960-10.elections-1960-religion-9
+    base: 86ef32d1
+    set:
+      when: Oct., after the 16th
+      date: 1960-10
+      at: after 1960-10-16
+- follows:
+    id: cal.1960-10.elections-1960-religion-9
+    add:
+    - cal.1960-10.elections-1960-religion-8
+    basis: '[[w.gellman-campaign-of-the-century]], 231–32'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-19
+    base: 5b0ffd66
+    set:
+      when: Oct. 31
+      date: '1960-10-31'
+    unset:
+    - at
+- edit:
+    id: cal.1961-07.elections-1960-religion
+    base: f97325f4
+    set:
+      when: Aug. 18
+      date: '1961-08-18'
+      n: '[[w.gellman-campaign-of-the-century]], 232. Check: the day; the note''s letters are Nixon to Graham, May 31 and Aug. 18, and Graham to Nixon, July 17, 1961; the reply is taken as Aug. 18. Names: Nixon, Graham, Kennedy, Hodges.'
+    settles:
+    - 'Check: the day, between May 31 and Aug. 18, 1961.'
+- edit:
+    id: cal.1960-01.elections-1960-nixon-10
+    base: fe3993f5
+    set:
+      when: By Jan. 15
+      date: '1960-01-15'
+      n: '[[w.gellman-campaign-of-the-century]], 234. Names: Nixon, Morrow, Eisenhower. Check: the day; the note names Morrow''s diary, Jan. 15, 1960.'
+- edit:
+    id: cal.1960-10.elections-1960-king-4
+    base: 9f840577
+    set:
+      when: Oct. 4
+      date: '1960-10-04'
+      place: newark
+      n: '[[w.gellman-campaign-of-the-century]], 235. The day: Nixon at Newark, [[cal.1960-10-03.elections-1960]]. Names: Robinson, Nixon.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-09.elections-1960-nixon-6
+    base: 504202d8
+    set:
+      when: By Sept. 5
+      date: '1960-09-05'
+      n: '[[w.gellman-campaign-of-the-century]], 236. Names: Lodge, Nixon, Hearst, Bunche, Klein. Check: the day; the note names a memorandum of Sept. 5.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-10.press-and-broadcasting-3
+    base: b705935a
+    set:
+      when: Oct. 6
+      date: '1960-10-06'
+      n: '[[w.gellman-campaign-of-the-century]], 236. The issue: *Jet*, Oct. 6, 1960, 14–17 (cited by [[w.gellman-campaign-of-the-century]], 236 n.25). Names: Lodge.'
+    settles:
+    - 'Check: the issue; the note cites *Jet*, Oct. 6, 1960.'
