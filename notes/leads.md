@@ -7593,4 +7593,4 @@ Each awaits a source that gives its time; the book gives none.
 - Li Danhui on the World Federation of Trade Unions meeting at shenzhihua.net (p. 169 n. 97), not tried; concerns the `cal.1960-06` entries on the Peking council.
 - The debt of July 1960 (p. 178 n. 175): settle Wu Lengxi's figure against "Soviet-Chinese Trade Relations," Nov. 3, 1964, AVPRF, or Wang, *Zhonghua*, II, 256-58 (`cal.1960-07.china-leadership`).
 - `cal.1962.soviet-union-agriculture`: the first grain imports since the October Revolution (p. 199); Pikhoya, *Sovetskii Soyuz*, 176, and the Soviet trade figures.
-- `cal.1961.soviet-union-34`: the month of the silver purchase (p. 200); Borisov and Koloskov, 217.
+- `cal.1961.soviet-union-36`: the month of the silver purchase (p. 200); Borisov and Koloskov, 217.

@@ -49,4 +49,4 @@ Days or months the page does not give; the East German source note 18 gives for 
 ### Sources not reached
 
 - cal.1962.soviet-union-agriculture: Luthi (p. 199) dates the first grain imports since the October Revolution by 1962; look in Pikhoya, *Sovetskii Soyuz*, 176, and the Soviet trade figures.
-- cal.1961.soviet-union-34: the month of the silver purchase (p. 200); look in Borisov and Koloskov, 217.
+- cal.1961.soviet-union-36: the month of the silver purchase (p. 200); look in Borisov and Koloskov, 217.
