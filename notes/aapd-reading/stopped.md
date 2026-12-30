@@ -1,5 +1,7 @@
 # The AAPD and DDF: where the reading stopped, Dec. 23, 2026
 
+**Taken up again Dec. 29, 2026, 10 p.m. Pacific, on the owner's word (`rules/owner-words/2026-12.md`); the 103 documents put by are free and are read in their volumes' runs. The table is of Dec. 23.**
+
 The fourth reading session paused at the owner's word ("I would like to pace ourselves by winding some sessions down to a pause"). It takes up again only when the owner says so. Everything read is merged; no reader's draft is left lying. Both series are read whole, all years (the owner, Dec. 23), one Sonnet reader a run, about 13 cents a page with the merge. The tenth session has 1962.
 
 | Volume | Read and merged | Left | Documents | Pages |
