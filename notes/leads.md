@@ -7659,3 +7659,20 @@ Open questions:
 - `cal.1960-03-17.defense-sea`: the launching at Groton, Apr. 27, of the submarine the copy names 白鱼号 (read as USS Tullibee): a U.S. Navy release.
 - `cal.1960-02-29.france-4`: the French weekly the copy calls 展望, on de Gaulle's foreign policy: its title and issue.
 - `cal.1960-03-23.china-3`: *Renmin ribao* of Mar. 23, 1960, p. 5, on Chiang Kai-shek's re-election: the page itself.
+
+## FRUS documents of Feb. 13-14, 1962 (frus-1962-02-5, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-5-sonnet.md)
+
+### Sources not reached
+
+- `cal.1962-02-13.vietnam`: Nolting's telegram 1013 is FRUS 1961-63, II, doc. 48, not found told in the calendar (Feb. 1-20 searched); it stands on another reading list.
+- `cal.1962-02-13.latin-america`: the three INR papers (FRUS 1961-63, XII, docs. 38, 39); Rostow's memorandum of Feb. 9.
+- `cal.1962-02-14.berlin-and-vienna-15`: Clay's telegram 1513 and Dowling's telegram 1895, Central Files, 762.00 and 962.72.
+- `cal.1962-02-08.foreign-aid-4`: Parrott's record of the Feb. 8 Counter-Insurgency Group meeting.
+- `cal.1962-02-08.trade`: Ball to Hodges, Feb. 8 (or 6).
+- `cal.1962-02-05.yugoslavia-5`: Rusk's statement of Feb. 5, *Department of State Bulletin*, Feb. 26, 1962, 346-48: whether it was made at the House committee sitting of `cal.1962-02-05.cuba`.
+
+### Events and figures not settled
+
+- `cal.1961-12-04.hungary`: Kállai's office on Dec. 4, 1961 (the record says Deputy Foreign Minister).
+- `cal.1961-08-25.trade-4`: who took the Aug. 25, 1961 decision on strategic criteria.
+- `cal.1962-02-11.berlin-and-vienna-2`: the day of Kohler's statement to the Ambassadorial Group (Feb. 11 by the note; the telegram cited is of Feb. 10).
