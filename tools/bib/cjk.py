@@ -78,6 +78,8 @@ STYLE
       An organ's English name ("the State Council 国务院") is one of these; CITE_BODIES would send it to the citation.
    d. `?`, what the code cannot tell: as before, and listed for a reader (tools/works/zh_line.py), who settles it by a
       `kind` in the table.
+   e. A run with the dot is a name (莫纳·孟杜), unless a reader's `kind` in the table says otherwise: a poem's title
+      has the dot after its tune's name ("念奴娇·鸟儿问答", `cite`).
    A word is Chinese where the words before the characters are the characters' own pinyin (_says), by the table: never
    by the look of the letters ("sale" and "meeting" can be read as pinyin). An English phrase in quotation marks was
    once taken for a name's reading ('"Double Ten Points" 双十条', 2a): it is a translation now.
@@ -372,11 +374,13 @@ def _alone_at(before, said):
 def _kind(before, label, run):
     """A glossing run's kind (STYLE 8): "cite", "term", None (a name) or "?" (the code cannot tell)."""
     k = core(run)
-    if _script(k) != "han" or "·" in k:
+    if _script(k) != "han":
         return None
     row = table().get(k)
-    if row and row[1]:
+    if row and row[1]:                               # a reader's kind, before the dot: a poem's title (STYLE 8e)
         return None if row[1] == "name" else row[1]
+    if "·" in k:
+        return None
     label = label.replace("’", "'").replace("–", "-").replace("“", '"').replace("”", '"').replace("‘", "'")
     inner, quoted = label.strip("*\"'"), label[0] in "\"'"
     if inner == "nianpu":                            # "(the nianpu: 黄文旦)": a name as the book prints it
@@ -549,9 +553,10 @@ def walk(text, later=frozenset()):
             continue                                 # words quoted in corner brackets gloss only a quotation
         if not comma and READING.match(lab) and len(m.group("run")) <= 6 and _kind(before, lab, m.group("run")) != "cite":
             continue                                 # a non-Chinese name read in Pinyin, quoted: its characters stay (STYLE 2a)
-        if not comma and "·" in m.group("run") and READING_DOT.match(lab):
+        dot = not comma and "·" in m.group("run") and _kind(before, lab, m.group("run")) != "cite"      # STYLE 8e
+        if dot and READING_DOT.match(lab):
             continue                                 # the same, a name with its dot (STYLE 2b)
-        if not comma and "·" in m.group("run") and ITALIC_NAME.match(lab):
+        if dot and ITALIC_NAME.match(lab):
             k = text.rfind(lab, pos, m.start())      # written in italics: shown in roman, quoted, the characters kept
             if k >= 0:
                 out.append(text[pos:k] + '"' + lab[1:-1] + '"' + text[k + len(lab):m.end()])

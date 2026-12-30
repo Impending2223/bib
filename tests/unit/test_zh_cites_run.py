@@ -177,3 +177,78 @@ def test_peking_review_list(tmp_path):
     (row,) = p.rows(str(tmp_path))
     assert row[:5] == ("cal.x", "Long Live It", "[[w.peking-review]], no. 36 (Sept. 3, 1965), 9–30", "2", "Peking Review")
     assert row[5] == "[[w.renmin-ribao]], Sept. 3, 1965"
+
+
+MARKS = [  # a text, the same with the marks after italics gone (zh_cites.py, STYLE 12), how many are left for a reader
+    ("sees *Tall Pines* 《高松图》, and *Hongqi* (《红旗》) too.", "sees *Tall Pines* 高松图, and *Hongqi* (红旗) too.", 0),
+    ("Liu Bing 劉冰, *Fengyu suiyue: 1964–1976 de Qinghua* 《風雨歲月——1964-1976年的清華》 (2008), 3.",
+     "Liu Bing 劉冰, *Fengyu suiyue: 1964–1976 de Qinghua* 風雨歲月——1964-1976年的清華 (2008), 3.", 0),
+    ("the *ci* 《满江红》 is read.", None, 1),                       # a kind of poem, not the title
+    ("*Hai Rui* 《海瑞罢官》 at Peking.", None, 1),                   # pinyin, and not the characters'
+    ("*Selected Works* 《毛泽东选集》第四卷.", None, 1),
+    ("*On the Preface* 《〈共产党人〉发刊词》.", None, 1),
+    ("reads *Hongqi* and then 《红旗》; 'A title' 《红旗》.", None, 0),     # not after italics: another rule's
+]
+
+
+@pytest.mark.parametrize("was, now, left", MARKS)
+def test_the_marks_after_italics(was, now, left):
+    new, n, rows = z.unmark(was)
+    assert new == (now or was) and len(rows) == left and bool(n) == bool(now)
+    assert z.unmark(new)[0] == new
+
+
+def test_the_run_of_italics(tmp_path):
+    (tmp_path / "lists/cal").mkdir(parents=True)
+    (tmp_path / "notes/cjk").mkdir(parents=True)
+    line = "Mao sees *Tall Pines* 《高松图》."
+    (tmp_path / "lists/cal/x.yaml").write_text(
+        f"entries:\n  - id: cal.x\n    c: '{line}'\n    n: '*Hongqi* 《红旗》, 1961. \"Other\" 《别的》.'\n    src:\n"
+        f"      c: {claims.chash(line)}\n      rows:\n        - 'w.a 1: all'\n", encoding="utf-8")
+    before = snapshot(tmp_path)
+    assert z.run_italics(str(tmp_path), False)[:3] == (2, 2, 1) and snapshot(tmp_path) == before
+    z.run_italics(str(tmp_path), True)
+    (e,) = yaml.safe_load((tmp_path / "lists/cal/x.yaml").read_text(encoding="utf-8"))["entries"]
+    assert e["c"] == "Mao sees *Tall Pines* 高松图." and str(e["src"]["c"]) == claims.chash(e["c"])
+    assert e["n"] == '*Hongqi* 红旗, 1961. "Other" 《别的》.'
+
+
+UNCARDED = [  # a note, and each work it cites in words: its key, what the cite lacks (STYLE 13a, c)
+    ("To check: Liu Bing 劉冰, *Fengyu suiyue* 風雨歲月 (\"Years of Wind and Rain\") (2008), 3.", [("fengyusuiyue", [])]),
+    ("To check: Liu Bing, *Fengyu suiyue* 風雨歲月 (2008).", [("fengyusuiyue", ["English", "characters of the author Liu Bing"])]),
+    ("[[w.x]], XXXV, 470 (《关于市场的指示》, Nov. 25, 1960).", [("guanyushichangdezhishi", ["pinyin", "English", "the marks taken off"])]),
+    ("See *Tall Pines* 高松图; *Fengyu suiyue*, 9.", [("gaosongtu", ["pinyin"]), ("fengyusuiyue", ["characters", "English"])]),
+    ('"Guanyu wufeng qingkuang" 關於五風情況 ("On the \'five winds\'"), Nov. 7, 1961.', [("guanyuwufengqingkuang", [])]),
+    # not cites: the paper's own words, a name, the four papers and their items, a title of another language
+    ("The words: 《红灯记》很好 (3). Names: Mao Zedong. Check: the Latin form of \"Lingmu Yixiong\" 铃木一雄.", []),
+    ('"Kunming xinnian" 昆明新年 ("New Year at Kunming"), [[w.renmin-ribao]], Jan. 8, 1960, 1; the *Hongqi* of May.', []),
+    ("*Chicago Defender*, *La Hora*, *One Canada*, *baochan daohu*.", []),
+]
+
+
+@pytest.mark.parametrize("note, found", UNCARDED)
+def test_the_works_with_no_card(note, found):
+    assert [(c.key, c.wants) for c in z.uncarded_cites(note)] == found
+
+
+def test_the_uncarded_page_by_page(monkeypatch):
+    class Works:
+        cards = {"w.liu": {"title": "Fengyu suiyue: 1964", "script": "風雨歲月：1964"}, "w.gao": {"title": "Gaosong tu"}}
+
+    class L:
+        kind, key = "calendar", "cal"
+    ents = [(1, {"id": "a", "date": "1960-01-02", "n": "*Huiyi qingkuang* 會議情況, 1; *Gaosong tu* 高松图, 2."}),
+            (1, {"id": "b", "date": "1960-01-03", "n": "*Huiyi qingkuang* 會議情況 (\"The Meeting\"), 2."}),
+            (2, {"id": "c", "date": "1960-02-03", "n": "*Huiyi qingkuang*, 3."})]
+
+    class S:
+        works, lists = Works, {"cal": L}
+    monkeypatch.setattr(z.cjk, "page_rows", lambda series, lst: ents)
+    rows, firsts, works = z.run_uncarded(S())
+    assert (firsts, works) == (3, 2)
+    assert [r[:6] for r in rows] == [
+        ("Gaosong tu", "the link to its card, w.gao", "1960-01", "a", "1", "0"),
+        ("Huiyi qingkuang", "English", "1960-01", "a", "2", "1"),
+        ("Huiyi qingkuang", "characters; English", "1960-02", "c", "1", "0")]
+    assert rows[2][7:9] == ("會議情況", "The Meeting")             # what another cite gives
+

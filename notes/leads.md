@@ -7507,7 +7507,21 @@ Each awaits a source that gives its time; the book gives none.
 
 - cal.1962-01-05.testing-10: Foster's letter and report summary, Seaborg, *Journal*, vol. 3, 22-26, not read.
 - cal.1962-01-04.west-new-guinea: FRUS 1961-63, XXIII, doc. 219 names neither the Indonesian desk officer nor the Jan. 3 staff meeting.
-- cal.1962-01-03.india-and-china-kashmir-2: the Pakistani aide-mémoire is summarized in FRUS 1961-63, XIX, doc. 88 (for that document's reader).
 - cal.1962-01-03.turkey-2: the first Hare-İnönü meeting is in FRUS 1961-63, XVI, doc. 374 n.1 (for that document's reader).
 - cal.1962-01-04.berlin-and-vienna-13: Legere's longer memorandum of Jan. 8 (National Defense University, Taylor Papers, Box 38), not read.
 - cal.1962-01-02.soviet-union-u2: Donovan, *Strangers on a Bridge*, 367-372, not held.
+
+## FRUS documents of Jan. 7-10, 1962 (frus-1962-01-3; notes/book-checks/frus-1962-01-3-sonnet.md)
+
+- cal.1962-01-10.latin-america: Part II (country assessments) of the Washington Assessment Team's report is not printed, and Papich's intelligence review was sent separately and not found with the text (FRUS 1961-63, XII, doc. 90).
+- cal.1962-01-07.intelligence-3: paragraphs 3-12 of McCone's memorandum not printed, Rusk's letter on the DCI's responsibility not found (XXV, doc. 97).
+- cal.1962-01-08.testing-2: State's statement for a resumption of atmospheric testing not found (VII, doc. 117).
+- cal.1962-01-08.intelligence-2: the Joint Chiefs' unanimous paper on the Intelligence Board not identified (XXV, doc. 98).
+- cal.1962-01-11.trade, cal.1962-01-08.trade-7: the memoranda of Erhard's talks with Ball (Jan. 11) and Rusk (Jan. 8), Lot 65 D 330, not printed (XIII, doc. 26 n.1; XIV, doc. 258 n.3).
+- cal.1962-01-10.berlin-and-vienna-3: the witness registry has "State telegram 1651 to Moscow, Jan. 10, 1962" as XIV, 736-740 (x.1962-01-10.state-1651-moscow-gromyko); XIV, docs. 259 and 260 are telegrams 1615 and 1616. Compare with V, doc. 140 and the page.
+
+## FRUS documents of Jan. 11-12, 1962 (frus-1962-01-4; notes/book-checks/frus-1962-01-4-sonnet.md)
+
+- cal.1962-01-11.vietnam: items 1-2 and the remainder of R. Johnson's study are not printed (S/P Files, Lot 69 D 121, R. Johnson Chron; FRUS 1961-63, II, doc. 12).
+- cal.1962-01-11.cuba, cal.1962-01-11.cuba-3: the print omits the other subjects of the Special Group meeting and of McCone's talk with Robert Kennedy (FRUS 1961-63, X, docs. 286-287).
+- cal.1962-01-06.european-community-2: the Schaetzel-Lee talks on EFTA's neutrals (CW 4872) not found (FRUS 1961-63, XIII, doc. 27).

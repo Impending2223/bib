@@ -12,7 +12,8 @@ STYLE
    `characters` (as the line has them, their outer marks off: cjk.core), `pinyin`, `kind`, `by`.
 2. Which runs: those of a line the page may show or give in the citation with pinyin: a translation's, a term's, a
    quoted original's, characters standing alone (cjk.py, STYLE 8, 9); not a name's (a capitalized word in pinyin; an
-   English name but for a document's or a term's, cjk.TERM; a name's reading in quotation marks; a run with the dot).
+   English name but for a document's or a term's, cjk.TERM; a name's reading in quotation marks; a run with the dot,
+   but one to which a reader's row gives a `kind`: a poem's title, cjk.py, STYLE 8e).
    And those of a note's own "The words:" (cjk.py, STYLE 12), of any length.
 2a. Lower case or a capital (_titled): a title, a quoted sentence, and a name the English gives with a capital (a
    document, a campaign, an organ) take a capital at the first word; a term, and a few words from a sentence, none
@@ -20,7 +21,9 @@ STYLE
 3. The pinyin, in this order: the table's own row where its `by` is not `script` (a reader's: never changed, never
    dropped); the pinyin the entries themselves give before the same characters, where a reader wrote it (`by` entry:
    '"Yinshua gongren zhi ge" 印刷工人之歌'; what the scripts made is known by notes/cjk/machine-pinyin-2026-12.tsv);
-   zh_pinyin.pinyin (`by` script). A `script` or `entry` row no line needs any more goes.
+   zh_pinyin.pinyin (`by` script). An `entry` row stays where a line needs it and no entry gives the pinyin any more
+   (a title put into English in the line), if its letters are the script's. A `script` or `entry` row no line needs
+   any more goes.
 4. `kind` is a reader's, blank otherwise: `name` (no characters in the line, none in the citation), `term` (Chinese the
    line keeps), `cite` (a translation). It wins over what the code finds. A reader who sets it, or betters the pinyin,
    writes his name or "reader" in `by`.
@@ -204,6 +207,8 @@ def build_table(series, root, make):
         best = next((py for py, _ in sorted(given.get(k, {}).items(), key=lambda x: (-x[1], x[0]))
                      if cjk._letters(py) == cjk._letters(mine) or len(k) > 3 and cjk._like(py, mine)
                      and abs(len(cjk._letters(py)) - len(cjk._letters(mine))) <= 3), None)
+        if not best and old.get(k, ("", "", ""))[2] == "entry" and cjk._letters(old[k][0]) == cjk._letters(mine):
+            best = old[k][0]
         out[k] = (best, "", "entry") if best else (mine, "", "script")
     out.update(keep)
     return out

@@ -409,15 +409,19 @@ entries:
     follows:
       - cal.1962-10-01.elections-1962-3
     part_of: cal.1962-10-01.elections-1962
-    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly." Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually; he refuses any further joint appearance.{1}'
+    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly."{2} Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually;{3} he refuses any further joint appearance.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 241; [[w.black-richard-m-nixon]], 435 (the Hughes loan exchange). Names: Nixon, Brown, Finch, Hughes.'
     src:
-      c: 86d175c6
+      c: 5d0a5d5a
       rows:
-        - 'w.ambrose-nixon-1987 661–63: 1'
-        - 'w.rarick-california-rising 241: 1'
-        - 'via w.ambrose-nixon-1987 663 n.49: D'
-        - 'via w.ambrose-nixon-1987 663 n.50: E'
+        - 'w.ambrose-nixon-1987 661–63: 2, 3, 4'
+        - 'w.rarick-california-rising 241: 2, 3, 4'
+        - 'via w.ambrose-nixon-1987 663 n.49: 3'
+        - 'via w.ambrose-nixon-1987 663 n.50: 4'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:finch-robert-h, name:hughes-howard-r-jr, state:ca, a:place:washington]
   - id: cal.1962-10-01.japan
     when: By Oct. 1
@@ -2976,7 +2980,7 @@ entries:
       - cal.1962-10-06.china-leadership-11
     c: Chen Yi 陈毅 speaks at the reception of Josef Hegen, the East German Ambassador, at the embassy for the GDR's thirteenth anniversary; backs the Soviet and German stand on a peace treaty and East Germany's defense against the United States and West Germany.
     n: '[[w.chen-yi-nianpu]], 937. The words: 晚上 (937). The order: after [[cal.1962-10-06.china-leadership-11]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 937). Made public: [[w.chen-yi-nianpu]], 937 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, polity:ddr, name:chen-yi, a:polity:ddr, a:polity:us, a:polity:de]
+    tags: [polity:prc, polity:ddr, name:chen-yi, a:polity:ddr, a:polity:us, a:polity:de, name:josef-hegen]
     time_range:
       - 1962-10-06T11:00Z
       - 1962-10-06T14:00Z
@@ -3578,7 +3582,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 337–38: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 338 n.25: all'
-    tags: [polity:prc, vis:only:prc, a:polity:mn]
+    tags: [polity:prc, vis:only:prc, a:polity:mn, name:ulanhu]
   - id: cal.1962-10-08.china-leadership-3
     when: Oct. 8
     date: '1962-10-08'
@@ -5877,7 +5881,7 @@ entries:
     thread: china-tenth-plenum
     also: [china-liu]
     c: 'Liu Shaoqi recommends two articles to his children Maomao (Liu Yunruo) and Taotao (Liu Tao), "On the principle of proletarian morality and utilitarianism" (*Guangming ribao*, Oct. 5, 1962) and "The sources and the course of development of Greek ethical thought" (*Wenhui bao*, Sept. 9, 1962), and writes to them: ethics or moral science is a social science, treating the different standards of morality of the several classes of society, a tool of class struggle, its basic object good and evil (loyal and traitor, good and bad); if you find people judge good and evil of a social phenomenon differently, you will find their class stands differ; for all social and political phenomena class analysis is a basic method, Marxism''s way to know them correctly.'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561–62 (Oct. 14, 1962). Made public: 1996. To check: "On the principle of proletarian morality and utilitarianism," [[w.guangming-ribao]], Oct. 5, 1962; "The sources and the course of development of Greek ethical thought," *Wenhui bao*, Sept. 9, 1962 (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561). Names: Liu Shaoqi, Liu Yunruo, Liu Tao.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561–62 (Oct. 14, 1962). Made public: 1996. To check: "On the principle of proletarian morality and utilitarianism," [[w.guangming-ribao]], Oct. 5, 1962; "The sources and the course of development of Greek ethical thought," [[w.wenhui-bao]], Sept. 9, 1962 (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561). Names: Liu Shaoqi, Liu Yunruo, Liu Tao.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:liu-tao, name:liu-yunruo, a:polity:gr]
   - id: cal.1962-10-14.china-2
     when: Oct. 14
@@ -18713,7 +18717,7 @@ entries:
     at: after 1962-10-10
     place: suzhou
     thread: china-propaganda
-    c: 'Suzhou 苏州. Chen Yun 陈云 talks with the heads of the city''s culture bureau and pingtan 评弹 troupe on adapting *Meng Lijun* 《孟丽君》: the ancients in places speak like moderns, which will not do: "Confucius cannot wear a Lenin suit."'
+    c: 'Suzhou 苏州. Chen Yun 陈云 talks with the heads of the city''s culture bureau and pingtan 评弹 troupe on adapting *Meng Lijun* 孟丽君: the ancients in places speak like moderns, which will not do: "Confucius cannot wear a Lenin suit."'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 138–39. Made public: 2015. Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, vis:only:prc, a:place:suzhou]
   - id: cal.1962-10.china-leadership-9
@@ -18737,7 +18741,7 @@ entries:
     at: before 1962-10-11
     place: peking
     thread: china-propaganda
-    c: Deng Tuo 鄧拓, in "Farewell to my readers" 告別讀者, tells his readers that, his spare-time attention having turned to other things, he no longer writes *Yanshan yehua* 《燕山夜話》.
+    c: Deng Tuo 鄧拓, in "Farewell to my readers" 告別讀者, tells his readers that, his spare-time attention having turned to other things, he no longer writes *Yanshan yehua* 燕山夜話.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 776. Made public: [[w.lin-yunhui-wutuobang-yundong]], 776 (2008). See [[cal.1962-09.china-leadership]]. Names: Deng Tuo. Check: where it appeared; the book gives no source.'
     gloss:
       title: Commentary

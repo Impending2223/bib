@@ -213,3 +213,16 @@ def test_changes_and_stale(monkeypatch, tmp_path):
     monkeypatch.setattr(N, "table", lambda: old)
     assert T.stale(old) == ""
     assert "1 rows to add, 1 to drop, 1 changed" in T.stale(new)
+
+
+def test_a_readers_verdicts_are_yes_or_no_and_name_a_person():
+    """The file as it stands, sources/cjk-verdicts.tsv (nameforms STYLE 6)."""
+    import csv
+    import os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "sources")
+    with open(os.path.join(path, "cjk-verdicts.tsv"), encoding="utf-8") as f:
+        rows = list(csv.DictReader((ln for ln in f if not ln.startswith("#")), delimiter="\t"))
+    with open(os.path.join(path, "people.yaml"), encoding="utf-8") as f:
+        keys = {ln.split(":")[0] for ln in f}
+    assert rows and {r["true_cjk"] for r in rows} <= {"yes", "no"}
+    assert {r["key"] for r in rows} <= keys and all(r["why"] for r in rows)
