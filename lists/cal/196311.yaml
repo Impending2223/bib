@@ -6052,6 +6052,23 @@ entries:
     c: 'Just after the shooting Robert Kennedy telephones his mother at Hyannis Port: "It looks bad. ... As far as I know, Jack can''t pull through." Rose Kennedy: "I can''t stand it. I''ve got to keep moving," and for hours walks outside in the cold mist.'
     n: '[[w.thomas-robert-kennedy]], 281. To check: William Manchester, *The Death of a President* (quoted by [[w.thomas-robert-kennedy]], 281). Names: Robert Kennedy, Rose Kennedy.'
     tags: [name:kennedy-robert-f, name:rose-kennedy]
+  - id: cal.1963-11-22.elections-1964-8
+    when: Nov. 22
+    date: '1963-11-22'
+    place: st-louis
+    thread: elections-1964
+    also: [goldwater]
+    c: 'St. Louis, a hotel lobby, the Midwestern party conference. A Republican politician to Barr, a founder of the draft movement: "I''m sorry for you, Charlie. I''m afraid your man''s all through."'
+    n: '[[w.novak-agony-of-the-g]], 251–52. Names: Barr, Goldwater.'
+    tags: [name:charles-barr, name:goldwater-barry-m]
+  - id: cal.1963-11-22.conservative-movement
+    when: Nov. 22
+    date: '1963-11-22'
+    place: washington
+    thread: conservative-movement
+    c: Washington. Alarmed by frenzied telephone calls blaming conservatives, Tower moves the family out of the house and spends the night with friends.
+    n: '[[w.novak-agony-of-the-g]], 266 n.9. Names: Tower, Kennedy.'
+    tags: [name:tower-john-g, name:kennedy-john-f, ok:fields-time]
   - id: cal.1963-11-23.assassination-17
     when: Nov. 23
     date: '1963-11-23'
@@ -13384,12 +13401,13 @@ entries:
     place: washington
     thread: goldwater
     also: [assassination]
-    c: 'Washington, the Sheraton-Carlton. Kitchel and Tony Smith at a long lunch with two political reporters: no impediment to the nomination; Kitchel on plans for the general election and a brain trust of conservative academicians. In a taxi after, the news from Dallas on the radio. Smith: "My God, I''ll bet one of those Birchers did it."'
-    n: '[[w.novak-agony-of-the-g]], 249–51. Names: Kitchel.'
+    c: 'Washington, the Sheraton-Carlton. Kitchel and Tony Smith at a long lunch with two political reporters: no impediment to the nomination; Kitchel on plans for the general election and a brain trust of conservative academicians. In a taxi after, the news from Dallas on the radio. Smith: "My God, I''ll bet one of those Birchers did it."{1} At the lunch Kitchel also tells of a well-wisher at the Carroll Arms office that afternoon offering a contest to predict the crisis the Kennedys would spring before the election, worth considering, and of evenings at friends'' homes with Goldwater and conservative academicians.{2}'
+    n: '[[w.novak-agony-of-the-g]], 249–51; [[w.novak-agony-of-the-g]], 250. Names: Kitchel.'
     src:
-      c: a9daa00c
+      c: 91f8667e
       rows:
-        - 'w.novak-agony-of-the-g 249–51: all'
+        - 'w.novak-agony-of-the-g 249–51: 1'
+        - 'w.novak-agony-of-the-g 250: 2'
     tags: [name:kitchel-denison, name:goldwater-barry-m, a:place:washington, a:place:dallas]
     time_range:
       - 1963-11-22T16:00Z
@@ -21818,3 +21836,30 @@ entries:
     n: '[[w.taking-charge]], 78–79. Names: Johnson, Lucia Alexander.'
     tags: [name:johnson-lyndon-b, name:lucia-johnson-alexander]
     time_zone: America/New_York
+  - id: cal.1963-12.elections-1964-scranton
+    when: Nov., late, and Dec.
+    date: 1963-11
+    at: after 1963-11-22
+    place: harrisburg
+    thread: elections-1964-scranton
+    c: 'Harrisburg. In the month of mourning, politicians and writers crowd to Scranton and telephone. Scranton tells visitors that Johnson is by no means the sure winner Kennedy was, and weak in the Northeast, but that Scranton will not be the one to run: the party is not on the brink of factional war.'
+    n: '[[w.novak-agony-of-the-g]], 256–57. Names: Scranton, Johnson, Kennedy.'
+    tags: [name:scranton-william-w, name:johnson-lyndon-b, name:kennedy-john-f, state:pa]
+  - id: cal.1963-12.elections-1964-scranton-2
+    when: Nov., late, and Dec.
+    date: 1963-11
+    at: after 1963-11-22
+    thread: elections-1964-scranton
+    also: [press]
+    c: Keisling, Scranton's administrative assistant, tells politicians that Scranton twice refused to run and twice changed; the big magazines prepare articles on Scranton, and the writers are not discouraged.
+    n: '[[w.novak-agony-of-the-g]], 257. Names: Keisling, Scranton.'
+    tags: [name:william-keisling, name:scranton-william-w, state:pa, ok:fields-place]
+  - id: cal.1963-11.goldwater-6
+    when: Nov., after Nov. 22
+    date: 1963-11
+    at: after 1963-11-22
+    place: washington
+    thread: goldwater
+    c: Goldwater, grieved at Kennedy's death, takes a torrent of angry letters and calls blaming Goldwater and the conservative movement for it, and limps from a calcium spur in the right heel, treated with cortisone at Georgetown University Hospital.
+    n: '[[w.novak-agony-of-the-g]], 266. Names: Goldwater, Kennedy.'
+    tags: [name:goldwater-barry-m, name:kennedy-john-f]
