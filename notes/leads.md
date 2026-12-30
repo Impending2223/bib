@@ -7693,7 +7693,6 @@ Open questions:
 - Bowles, *Promises to Keep*, 470-71 (XXII 85): not read.
 - Khrushchev's letter of Jan. 6 to Nasser (XVII 182): not read.
 - Seaborg, *Journal*, III, 159 (VII 126): not read; Keeny's summary of the 497th NSC meeting, Kennedy Library.
-- Records of Kennedy's talk with Adoula after lunch on Feb. 5 (XX 200, 201): another reading list's.
 - Akalovsky's summary for Moscow (XIV 277 n.3), telegram 1780: not read.
 
 ## Black, *Richard M. Nixon*, pp. 489-576 (b18-black-2, merged Dec. 30, 2026)
@@ -7915,3 +7914,69 @@ Points to settle:
 - IX doc. 70: Tabs A-G are not printed; the report's own day is not given (transmitted Dec. 11).
 - XXI doc. 113: the memorandum spells the Minister of State's predecessor "Thompson"; entered as George Thomson.
 - XXIII doc. 564: the contracts' end is given as Dec. 4 and as Nov. 30.
+
+## FRUS documents of Feb. 4-7, 1962 (frus-1962-02-2; notes/book-checks/frus-1962-02-2-sonnet.md)
+
+### Sources not reached
+
+- Unprinted records named in the footnotes, registered as witnesses (the file above): Young's telegrams 1098, 1777 and of Feb. 3 (XXIII 427); Brown 1102 and Vientiane 1089 (XXIV 288); Brown 1123 (XXIV 291); the British record of the Roberts-Pushkin talk (XXIV 288 n.4); Stikker's talks with Kohler, McGhee and Ball (XIII 125 n.0); Elisabethville and Department telegrams on Tshombe's visa (XX 202); the Kohler paper on German bilateral talks (XIV 282 n.6).
+- `cal.1962-02-01.europe-and-the-alliance`: NDP 62/2 itself, not found (XIII 125 n.1).
+
+### Events and figures not settled
+
+- `cal.1962-02-07.vietnam-pacification` and parts: Thompson's Delta Plan is told as by Feb. 7, the day pencilled on its covering note; its place names stand as printed (Rinh Duong, Ben Gat, Minh Long, Vinh Rinh).
+- `cal.1962-02-05.japan-4`: the Chinese loans to Burma are printed "#160 million".
+- `cal.1962-01-31.thailand`: the day and the telegram's number are matched from two notes.
+- `cal.1962-02-07.vietnam-macv-2`: that Harkins's promotion went to the Senate on Feb. 8 as planned is not yet read.
+- `cal.1962-02-07.united-nations-2`: whether Truman held the Kansas City press conference.
+
+## Cankao xiaoxi, Mar. 20 and 22, 1960 (ckxx-1960-03-20, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-20-sonnet.md)
+
+- National: the record of Khrushchev's letter that reached Eisenhower on Mar. 8 and of the answer, told from the New York Herald Tribune and news agencies (`cal.1960-03-19.soviet-union`).
+- Foreign: the originals behind the digests, none read: Rodong Sinmun, Mar. 6; Asahi Shimbun, evening, Mar. 4; Asahi Journal, Mar. 20; Frankfurter Allgemeine, Mar. 8; Foreign Report, Feb. 25 and Mar. 10; Combat, Mar. 5-6; El Siglo, Jan. 4; Blitz; Al-Akhbar of Beirut, Mar. 5; Harian Rakjat (Aidit's message).
+- Foreign: full names of the Lok Sabha speakers, of the West Bengal leader Chatterjee, and Latin forms for those the pages give only in Chinese (Libya's director of information, the governor of Kratie, the villages and peoples of the Pianma area).
+
+## FRUS documents of Feb. 8-9, 1962 (frus-1962-02-3; notes/book-checks/frus-1962-02-3-sonnet.md)
+
+### Sources not reached
+
+- Named by the documents, none opened: the U.S. base survey team's report of Mar. 7 (771.56311/3-762; XXI 131); XXV 52, the Mar. 30 meeting (`cal.1962-03-30.transition-and-staff`); the Soviet paper, Moscow telegram 2177 (XIV 284 n.2); Linner's letter of Feb. 10 (U.N. doc. S/5053/Add.7; *American Foreign Policy: Current Documents, 1961*, 834-36; XX 204 n.4); the White House announcement of Feb. 16 (*American Foreign Policy: Current Documents, 1962*, 1411-12; IX 242).
+
+## FRUS documents of Feb. 10-12, 1962 (frus-1962-02-4; notes/book-checks/frus-1962-02-4-sonnet.md)
+
+### Sources not reached
+
+- `cal.1962-02-12.ghana`: the body of the paper on Ghanaian subversion is not printed (FRUS 1961-63, XXI, doc. 244).
+- `cal.1962-02-12.west-new-guinea-5`: no record found of Ball's talk with van Roijen of Feb. 12 beyond Ball's account (XXIII, doc. 229 n.3).
+- `cal.1962-02-12.laos`: no account of the President's meeting of 4:15 to 6:20 found (XXIV, doc. 293 n.1); the day is not named.
+- `cal.1962-02-12.vietnam-pacification`: the draft NISC directive is not printed.
+- The other records behind "To check:" in this run's entries are in the witness registry.
+
+### Events and figures not settled
+
+- `cal.1962-02-10.press`: the first name of the *Wall Street Journal* reporter (FRUS gives "Henry Beecher"; `cal.1962-02-06.press-and-broadcasting` has the surname alone).
+- `cal.1962-02-10.japan` (dated Feb. 5 at the merge): that the talk on the cotton fee was at the Feb. 5 meeting (XXII, docs. 349, 351; "Check:" on the entry).
+- `cal.1962-01-18.africa-2`: Pusiga is north of Tamale by DDF, in northern Dahomey by FRUS ("Check:" on the entry).
+
+## Cankao xiaoxi, Mar. 23 and 24, 1960 (ckxx-1960-03-23, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-23-sonnet.md)
+
+- `cal.1960-03-17.defense-sea`: the launching at Groton, Apr. 27, of the submarine the copy names 白鱼号 (read as USS Tullibee): a U.S. Navy release.
+- `cal.1960-02-29.france-4`: the French weekly the copy calls 展望, on de Gaulle's foreign policy: its title and issue.
+- `cal.1960-03-23.china-3`: *Renmin ribao* of Mar. 23, 1960, p. 5, on Chiang Kai-shek's re-election: the page itself.
+
+## FRUS documents of Feb. 13-14, 1962 (frus-1962-02-5, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-5-sonnet.md)
+
+### Sources not reached
+
+- `cal.1962-02-13.vietnam`: Nolting's telegram 1013 is FRUS 1961-63, II, doc. 48, not found told in the calendar (Feb. 1-20 searched); it stands on another reading list.
+- `cal.1962-02-13.latin-america`: the three INR papers (FRUS 1961-63, XII, docs. 38, 39); Rostow's memorandum of Feb. 9.
+- `cal.1962-02-14.berlin-and-vienna-15`: Clay's telegram 1513 and Dowling's telegram 1895, Central Files, 762.00 and 962.72.
+- `cal.1962-02-08.foreign-aid-4`: Parrott's record of the Feb. 8 Counter-Insurgency Group meeting.
+- `cal.1962-02-08.trade`: Ball to Hodges, Feb. 8 (or 6).
+- `cal.1962-02-05.yugoslavia-5`: Rusk's statement of Feb. 5, *Department of State Bulletin*, Feb. 26, 1962, 346-48: whether it was made at the House committee sitting of `cal.1962-02-05.cuba`.
+
+### Events and figures not settled
+
+- `cal.1961-12-04.hungary`: Kállai's office on Dec. 4, 1961 (the record says Deputy Foreign Minister).
+- `cal.1961-08-25.trade-4`: who took the Aug. 25, 1961 decision on strategic criteria.
+- `cal.1962-02-11.berlin-and-vienna-2`: the day of Kohler's statement to the Ambassadorial Group (Feb. 11 by the note; the telegram cited is of Feb. 10).
