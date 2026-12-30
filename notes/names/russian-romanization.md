@@ -73,42 +73,29 @@ Still open: Sükhbaatar Square (one use). It is the square's name in English. Th
 
 1. Cards with a Russian title and no Cyrillic. The script does not touch them, since the Cyrillic must come from a source that prints it. Once a card has its `script`, the script writes the title. The form in the last column is what the title would be if the Latin letters on the card are right.
 
+Left on Dec. 30, 2026: no source read prints the Cyrillic of these. The articles (Brutents 1968, Bulygin, Genin, Landa, N'Famara, Pavlov and Red'ko, Ulyanovsky) need the journal or its index. The books (Khrushchev, Kramola, Kulik, Ponomarev, Sbornik, Shelepin) need a library catalogue that prints Cyrillic (the Russian State Library). Vozvratit': the Library of Congress record 17575979 prints "Возвратить домой друзьями СССР ...", with the years 1956-1965 where the card has 1949–1991; the card's years to be checked.
+
 | Card | Title now | Title by L9 |
 |---|---|---|
-| w.aleksandrov-agentov-ot-kollontay-do-gorbacheva | Ot Kollontay do Gorbacheva | Ot Kollontai do Gorbacheva |
-| w.arbatov-chelovek-sistemy | Chelovek sistemy: Nabliudeniia i razmyshleniia ochevidtsa ee raspada | Chelovek sistemy: Nablyudeniya i razmyshleniya ochevidtsa yeye raspada |
 | w.brutents-o-revoliutsionnoi-demokratii | O Revoliutsionnoi Demokratii (Mirovaia Ekonomika i Mezhdunarodnye Otnosheniia) | O Revolyutsionnoi Demokratii (Mirovaya Ekonomika i Mezhdunarodnyye Otnosheniya) |
-| w.brutents-tridtsat-let-na-staroi | Tridtsat' let na Staroi ploshchadi | the same |
 | w.bulygin-mir-i-natsionalnoe-osvobozhdenie | Mir i Natsional'noe Osvobozhdenie (Aziia i Afrika Segodnia) | Mir i Natsional'noye Osvobozhdeniye (Aziya i Afrika Segodnya) |
-| w.chekhoslovatskiy-krizis | Chekhoslovatskiy krizis | Chekhoslovatsky krizis |
-| w.galenovich-rossia-i-kitai-v | Rossia i Kitai v XX Veke: Granitsa | Rossiya i Kitai v XX Veke: Granitsa |
 | w.genin-ekonomicheskie-meropriiatie-alzhirskogo-pravitelstva | Ekonomicheskie Meropriiatie Alzhirskogo Pravitel'stva | Ekonomicheskiye Meropriyatiya Alzhirskogo Pravitel'stva (the card's "Meropriiatie" is not grammatical: see the journal) |
-| w.gerchuk-krovoizliyanie-v-moskh-ili | Krovoizliyanie v MOSKh ili Khrushchev v Manezhe | Krovoizliyaniye v MOSKh ili Khrushchev v Manezhe |
 | w.khrushchev-za-novye-pobedy-mirovogo | Za Novye Pobedy Mirovogo Kommunisticheskogo Dvizheniia | Za Novyye Pobedy Mirovogo Kommunisticheskogo Dvizheniya |
 | w.kramola | Kramola: Inakomyslie v SSSR pri Khrushcheve i Brezhneve ...; Rassekrechennye dokumenty Verkhovnogo suda i Prokuratury SSSR | Kramola: Inakomysliye v SSSR pri Khrushcheve i Brezhneve ...; Rassekrechennyye dokumenty Verkhovnogo suda i Prokuratury SSSR |
 | w.kulik-sovetsko-kitaiskii-raskol | Sovetsko-kitaiskii raskol: prichiny i posledstviia | Sovetsko-kitaisky raskol: prichiny i posledstviya |
-| w.kultura-i-vlast-ot | Kul'tura i vlast' ot Stalina do Gorbacheva. Apparat TsK KPSS i kul'tura 1965–1972 gg. | the same |
 | w.landa-nekapitalisticheskii-put-razvitii-alzhira | Nekapitalisticheskii Put' Razvitii Alzhira | Nekapitalistichesky Put' Razvitiya Alzhira (the card's "Razvitii" is not grammatical: see the journal) |
-| w.medvedev-chelovek-za-spinoy | Chelovek za spinoy | Chelovek za spinoi |
 | w.nfamara-sozdanie-ekonomicheskikh-osnov-nezavisimoi | Sozdanie Ekonomicheskikh Osnov Nezavisimoĭ Gvineĭ | Sozdaniye Ekonomicheskikh Osnov Nezavisimoi Gvinei |
 | w.pavlov-gosudarstvo-natsionalnoi-demokratii-i | Gosudarstvo Natsional’noĭ Demokratii i Perekhod k Nekapitalisticheskomu Razvitiiu | Gosudarstvo Natsional'noi Demokratii i Perekhod k Nekapitalisticheskomu Razvitiyu |
 | w.ponomarev-istoriia-kpss-chinese-1974 | Istoriia Kommunisticheskoi partii Sovetskogo Soiuza | Istoriya Kommunisticheskoi partii Sovetskogo Soyuza |
-| w.reabilitatsiya | Reabilitatsiya: kak eto bylo; Dokumenty Prezidiuma TsK KPSS i drugie materialy, vol. 2: Fevral' 1956 – nachalo 80-kh godov | Reabilitatsiya: kak eto bylo; Dokumenty Prezidiuma TsK KPSS i drugiye materialy, vol. 2: Fevral' 1956 – nachalo 80-kh godov |
-| w.rossiya-i-afrika | Rossiya i Afrika: Dokumenty i materialy | the same |
 | w.sbornik-osnovnykh-deistvuiushchikh-dogovorov | Sbornik osnovnykh deistvuiushchikh dogovorov i soglashenii mezhdu SSSR i KNR, 1949–1961 | Sbornik osnovnykh deistvuyushchikh dogovorov i soglasheny mezhdu SSSR i KNR, 1949–1961 (a final -ий is -y by the letter of L9, here in a noun's plural) |
 | w.shelepin-istoriya-uchitel-surovyy | Istoriya – uchitel' surovyy | Istoriya – uchitel' surovy |
-| w.sovetsko-vengerskie-ekonomicheskie-otnosheniya | Sovetsko-vengerskie ekonomicheskie otnosheniya, 1948–1973: Dokumenty | Sovetsko-vengerskiye ekonomicheskiye otnosheniya, 1948–1973: Dokumenty |
-| w.tkachenko-koreiskii-poluostrov-i-interesy | Koreiskii poluostrov i interesy Rossii | Koreisky poluostrov i interesy Rossii |
 | w.ulianovskii-nauchnyi-sotsializm-i-osvobodivshiesia | Nauchnyi Sotsializm i Osvobodivshiesia Strani | Nauchny Sotsializm i Osvobodivshiyesya Strany |
 | w.vozvratit-domoi-druzyami-sssr | «Vozvratit' domoi druz'yami SSSR...»: Obuchenie inostrantsev v SSSR, 1949–1991 | "Vozvratit' domoi druz'yami SSSR...": Obucheniye inostrantsev v SSSR, 1949–1991 |
-| w.vstrechi-i-peregovory-na | Vstrechi i peregovory na vysshem urovne rukovoditelei SSSR i Yugoslavii v 1946–1980 gg. | the same |
 
    A few titles cited in the calendar in italics, with no card, are in the same case and are left: *Ob ukazaniyakh sovposlu v Indii v svyazi s kitaisko-indiiskim pogranichnym konfliktom* and *KPSS i formirovanie sovetskoi politiki na Balkanakh* are two (the second would be *formirovaniye*).
 
-2. Names whose Cyrillic is not certain. They have no row in the file and are not changed:
-   - Goreglyad (cal.1964-09-25.soviet-union), Gorelyad (cal.1964-09-22.soviet-union-leadership, cal.1964-09-26.soviet-union-leadership) and Goryaglyad (cal.1968-01-29.soviet-union-leadership): the first two are perhaps one man, Горегляд. The volumes print the Cyrillic.
-   - Stoichev (cal.1963-02-04.china-leadership-2, cal.1963-02-09.china-leadership-10): the new Bulgarian Ambassador in Peking of Feb. 1963, perhaps the Stoychev of cal.1963-03-09.china-leadership-10.
-   - Kumbiliev, his predecessor, known from the Chinese 库姆比利耶夫. Rosibaev 罗西包夫 (cal.1960-01-05.china-economy-2). Yemamov 叶马莫夫 (cal.1960-01-20.south-asia).
+2. Names whose Cyrillic is not certain. They have no row in the file (save the three marked "reader") and are not changed. Missing for each on Dec. 30, 2026: a source that prints the man's name in Cyrillic.
+   - Kumbiliev, Bulgarian ambassador in Peking before Stoĭchev, known from the Chinese 库姆比利耶夫. Rosibaev 罗西包夫 (cal.1960-01-05.china-economy-2). Yemamov 叶马莫夫 (cal.1960-01-20.south-asia).
    - Cherbakov, the Soviet chargé in Peking (cal.1964-03-01.china-leadership-4): perhaps Shcherbakov.
    - Yuri Ganovskii, of the Institute of the Peoples of Asia (cal.1963-10-25.soviet-union): perhaps Gankovsky.
    - Dokochaev (cal.1962-10-26.missile-crisis-4), Sutukov (cal.1961-09-29.soviet-union), Karpeschenko and Karpeshchenko (cal.1965-07-25 and 1966-12-16, soviet-union-leadership).

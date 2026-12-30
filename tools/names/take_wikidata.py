@@ -57,6 +57,8 @@ STYLE
 7. The old form (Kutian Lijian; Sunama Ichiryō) stays in the names table as a form seen, with the new one as its `fix`
    (table.py, STYLE 7), so that check [name-table] holds the lines.
 8. Run again, it finds the forms, tags, rows and sentences there and changes nothing.
+9. An evidence row whose `holds` is "settled": a reader has settled the name by hand (the item taken from another
+   source, another man, or no person). It is neither taken nor listed for a reader.
 """
 import argparse
 import csv
@@ -488,6 +490,8 @@ def plan(series):
         if m["status"] != "match":
             continue
         ev = evidence.get(m["characters"])
+        if ev and ev["holds"] == "settled":          # settled by a reader by hand (STYLE 9)
+            continue
         why = reasons(m, ev, known)
         if why:
             left.append((m, ev, why))
