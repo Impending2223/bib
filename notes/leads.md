@@ -7543,3 +7543,12 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-11-13.turkey-4: finance for Turkey; AAPD 1963, I, doc. 139, not read.
 - The unread records cited in the run's notes (PA/AA, B 34, B 63, VS-Bd. and others) stand as witness rows with their pages.
 - cal.1962-11-13.china-india-war: the first name of Vortragender Legationsrat I. Klasse von Randow, head of Referat 709 (w.akten-zur-auswartigen-politik, no. 444, 1900 n.12; the 1962 index of persons has only Elgar von Randow, ambassador at Rangoon).
+
+## AAPD 1962, nos. 465-502 (aapd-1962-r36, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r36-sonnet.md)
+
+- AAPD 1963, I, Dok. 12 (Schröder and Home at Chequers, Jan. 8), Dok. 14, 29, 37-39, 43, 44 and 169; AAPD 1963, II, Dok. 248 and 369 (development aid competence); III, Dok. 433 (equipment aid to Somalia withdrawn).
+- AAPD 1964, II, Dok. 228 (the Tanganyika training agreement).
+- FRUS 1961-63, XIX, 405-458 (Kashmir talks) and XXI, 450-455 (Shermarke in Washington).
+- DDF 1962, II, 437 f., 473 f., 480 f. and 554-571.
+- Krone, *Tagebücher*, II, 119-131 (the coalition talks of December 1962).
+- Osterheld, *Kanzleijahre*, 176 f., and Stikker, *Bausteine*, 436-438 (Stikker in Bonn, January 1963).
