@@ -16,9 +16,9 @@ The calendar cited none of the 19 documents before this patch.
 
 ## For the merger
 
-- Two `follows` wanted on ids still pending in other patches, not set here: cal.1967-09-04.japan-and-korea-korean-troops (frus-1967-08-6) on the Sept. 15 entry on Korean troops; cal.1967-09-06.latin-america-ecuador (frus-1967-08-8) on the Sept. 7 entry on Ecuador.
-- Volume error: FRUS 1964–68, V, doc. 332 n.3 gives Sept. 13 for Bunker's "last Friday"; Friday was Sept. 15. The entry takes Sept. 15.
-- New rows in `sources/people.yaml`: Carlos Mantilla, Ernesto A. Thalmann, Huffman, Minh (the general of IV Corps as the telegram names him), Trương Thái Tôn.
+- Settled at the merge (Dec. 30, 2026): the `follows` to the Sept. 4 Korean-troops and Sept. 6 Ecuador entries are set; the Sept. 11 generals' meeting is told on cal.1967-09-11.vietnam-saigon-2; long lines are split into parts.
+- Volume error: FRUS 1964–68, V, doc. 332 n.3 gives Sept. 13 for Bunker's "last Friday"; Friday was Sept. 15. The entry takes Sept. 15, with a Check.
+- Rows kept in `sources/people.yaml`: Ernesto A. Thalmann, Huffman, Trương Thái Tôn. Carlos Mantilla is tagged mantilla-ortega-carlos; "Minh" has no row.
 
 ## Passed over
 

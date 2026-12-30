@@ -3526,6 +3526,15 @@ entries:
       - 1968-02-12T09:20Z
       - 1968-02-12T10:30Z
     time_zone: Europe/Moscow
+  - id: cal.1968-02-12.testing-npt
+    when: Feb. 12
+    date: '1968-02-12'
+    place: washington
+    thread: testing-npt
+    also: [latin-america]
+    c: Rusk advises Johnson to sign Protocol II of the Latin American Nuclear Free Zone Treaty.
+    n: '[FRUS 1964–68, XI, doc. 205](https://history.state.gov/historicaldocuments/frus1964-68v11/d205) (n.4, on doc. 226). Made public: FRUS 1964–68, XI (1997). To check: [FRUS 1964–68, XI, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v11/d226). Names: Rusk, Johnson. Check: the place.'
+    tags: [name:rusk-dean, name:johnson-lyndon-b]
   - id: cal.1968-02-13.state-and-city-finance-seattle
     when: Feb. 13
     date: '1968-02-13'
@@ -3901,6 +3910,8 @@ entries:
     date: '1968-02-14'
     thread: testing-npt
     also: [latin-america]
+    follows:
+      - cal.1968-02-12.testing-npt
     c: 'Johnson: the United States will sign Protocol II of the Treaty of Tlatelolco, respecting Latin America''s denuclearized status; the Senate''s consent needed. The treaty signed by 21 States of the region, ratified by Mexico and Brazil.'
     n: 'Statement by the President on the Treaty for the Prohibition of Nuclear Weapons in Latin America, [1968–69 Pub. Papers 223](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=301) (Feb. 14, 1968). [[w.cq-weekly-report]], Mar. 1, 1968, 414. Names: Johnson.'
     tags: [name:johnson-lyndon-b, a:polity:us, a:polity:mx, a:polity:br]
@@ -4316,6 +4327,15 @@ entries:
     c: 'De Gaulle to Pompidou on orientation and selection in secondary and higher education: after the restricted council of Nov. 14, 1967, he approved the decrees for secondary orientation and selection; in early April another will fix how entry to higher education is to be controlled by aptitude and the nation''s needs; a report from the education minister wanted in about a month.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 16, 1968, to Pompidou, on orientation and selection. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Pompidou. Check: the place.'
     tags: [name:pompidou-georges-j-r]
+  - id: cal.1968-02-16.latin-america-british-guiana
+    when: Feb. 16
+    date: '1968-02-16'
+    place: washington
+    thread: latin-america-british-guiana
+    also: [intelligence]
+    c: The 303 Committee considers a progress report on support to Guyana's anti-Jagan parties.
+    n: '[FRUS 1964–68, XXXII, doc. 439](https://history.state.gov/historicaldocuments/frus1964-68v32/d439) (recalled in the 1968 report). Made public: FRUS 1964–68, XXXII (2005). Names: Jagan.'
+    tags: [name:jagan-cheddi-b, a:polity:gy]
   - id: cal.1968-02-17.vietnam-tet
     when: Feb. 17–18
     date: '1968-02-17'
@@ -7461,6 +7481,17 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 248. Names: Romney, Moore, Hall, Johnson, Van Dusen, Cross, Fisher, Hinman, Rockefeller.'
     tags: [name:moore-jonathan, name:hall-leonard-w, name:bill-johnson, name:van-dusen-richard-c, name:travis-cross, name:max-fisher, name:hinman-george-l, a:place:acapulco]
     time_zone: America/New_York
+  - id: cal.1968-02-27.transition-and-staff
+    when: Feb. 27
+    date: '1968-02-27'
+    place: washington
+    thread: transition-and-staff
+    also: [vietnam-support]
+    follows:
+      - cal.1968-01-19.transition-and-staff
+    c: Rostow sends Johnson the draft with about half its lines crossed out, giving its purpose as two. The first is "To state clearly the Ambassador's responsibility as your agent to supervise and coordinate all the work of his Embassy". The second is "To instruct each Ambassador to speak up often and firmly about our role in Southeast Asia" and the importance of the Vietnam commitments to the whole Free World. The letter is never sent.
+    n: '[FRUS 1964–68, XXXIII, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v33/d130). Made public: FRUS 1964–68, XXXIII (2004). To check: Rostow to Johnson, Feb. 27, 1968, NSF, Agency File, State Department (cited by FRUS 1964–68, XXXIII, doc. 130). Names: Rostow, Johnson.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b]
   - id: cal.1968-02-28.elections-1968
     when: Feb. 28
     date: '1968-02-28'
