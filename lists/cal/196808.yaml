@@ -545,8 +545,17 @@ entries:
     date: '1968-08-01'
     thread: intelligence
     also: [students]
-    c: A Midwest field office writes headquarters on having the Internal Revenue Service audit a professor, not only to collect taxes owing but to distract him from political activity.
-    n: '[[w.sen-church-final-report-book-iii]], 8 & n.38. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Midwest City Field Office to FBI headquarters, memorandum, Aug. 1, 1968 (cited by [[w.sen-church-final-report-book-iii]], 8 & n.38). Check: the office; the report calls it "Midwest City."'
+    c: A Midwest field office writes headquarters on having the Internal Revenue Service audit a professor, not only to collect taxes owing but to distract him from political activity.{1} The Bureau's express purpose is to keep a protest leader from attending the Democratic National Convention; headquarters answers the office Aug. 6.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 8 & n.38; [[w.sen-church-final-report-book-ii]], 10 n.58. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Check: whether the professor is the protest leader of the Church Committee, bk. II, 10 n.58. To check: Midwest City Field Office to FBI headquarters, memorandum, Aug. 1, 1968 (cited by [[w.sen-church-final-report-book-iii]], 8 & n.38). Check: the office; the report calls it "Midwest City."'
+    src:
+      c: f0bdc805
+      rows:
+        - 'w.sen-church-final-report-book-iii 8 & n.38: 1'
+        - 'w.sen-church-final-report-book-ii 10 n.58: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): among the COINTELPRO tactics it calls "indisputably degrading to a free society" ([[w.sen-church-final-report-book-ii]], 10).'
     tags: [ok:fields-place]
   - id: cal.1968-08-02.economy-surcharge
     when: Aug. 2
@@ -2772,6 +2781,15 @@ entries:
     c: 'One Nixon advance man at Miami Beach says the tedium of the convention is made on purpose: "The country was on the edge of a nervous breakdown. Our mission was to calm everyone down."'
     n: '[[w.aitken-nixon]], ch. 16 at n.17. Made public: Aitken, 1993. See [[cal.1968-08-07.elections-1968]]. Names: Nixon.'
     tags: [name:nixon-richard-m, a:place:miami-beach]
+  - id: cal.1968-08-07.intelligence
+    when: Aug. 7
+    date: '1968-08-07'
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    c: Humphrey's executive assistant Connell asks the FBI for a "special team" at the Chicago convention, Johnson having allegedly told Humphrey that the FBI had given him much timely information at Atlantic City.
+    n: '[[w.sen-church-final-report-book-ii]], 119. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: DeLoach to Tolson, memorandum, Aug. 7, 1968 (cited by [[w.sen-church-final-report-book-ii]], 119). Names: Connell, Humphrey, DeLoach, Johnson. Check: the place.'
+    tags: [name:bill-connell, name:humphrey-hubert-h, name:deloach-cartha, name:johnson-lyndon-b]
   - id: cal.1968-08-08.elections-1968-miami
     when: Aug. 8
     date: '1968-08-08'
@@ -4533,6 +4551,14 @@ entries:
     c: De Gaulle to Prince Xavier de Bourbon, Duke of Parma, thanking him for his message and testimony.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aug. 12, 1968, to Prince Xavier de Bourbon. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Prince Xavier de Bourbon.'
     tags: [name:prince-xavier-de-bourbon-parma, a:polity:fr]
+  - id: cal.1968-08-12.intelligence
+    when: Aug. 12
+    date: '1968-08-12'
+    place: philadelphia
+    thread: intelligence
+    also: [black-nationalism]
+    c: Ghetto informants are to furnish the names of "Afro-American type book stores" and their owners, operators and clientele.
+    n: '[[w.sen-church-final-report-book-ii]], 75–76; [[w.sen-church-final-report-book-ii]], 178. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Philadelphia Field Office memorandum, Aug. 12, 1968, "Racial Informant" (cited by [[w.sen-church-final-report-book-ii]], 75–76).'
   - id: cal.1968-08-13.governors-ar
     when: Aug. 13
     date: '1968-08-13'
@@ -4946,6 +4972,17 @@ entries:
     c: 'Brezhnev is on holiday at Yalta. Telephoned the reception room: Ponomarev and Kochinyan (Yerevan).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (Aug. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (2016). Names: Brezhnev, Ponomarev, Kochinyan.'
     tags: [polity:ussr, name:brezhnev-leonid, name:ponomarev-boris-n, name:a-ye-kochinyan, vis:only:ussr, a:place:yalta]
+  - id: cal.1968-08-15.intelligence
+    when: Aug. 15
+    date: '1968-08-15'
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    follows:
+      - cal.1968-08-07.intelligence
+    c: After talking with Connell, Hoover tells the Chicago office that the Bureau is "not going to get into anything political" but wants Connell told of extreme action or violence contemplated.
+    n: '[[w.sen-church-final-report-book-ii]], 119; [[w.sen-church-final-report-book-ii]], 237 n.73. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Tolson and others, memorandum, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-ii]], 119). The order: after [[cal.1968-08-07.intelligence]], "After talking with Connell" ([[w.sen-church-final-report-book-ii]], 119 n.586). Names: Hoover, Connell. Check: the place.'
+    tags: [name:hoover-j-edgar, name:bill-connell]
   - id: cal.1968-08-16.defense
     when: Aug. 16
     date: '1968-08-16'
@@ -6975,6 +7012,17 @@ entries:
     c: 'Brezhnev speaks by telephone with Mazurov (Prague), Kosygin, Podgorny, Polyansky, Suslov, Kirilenko, Andropov, Ilnitsky (Uzhgorod), Vershinin, I. G. Pavlovsky (Prague), Chervonenko (Prague), Kádár (Budapest), Gomułka (Warsaw), Nikitchenko, Psurtsev, Zholudev and many others. Telephoned him: Kochinyan (Yerevan), Moskalenko and Zimyanin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 278 (Aug. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 278 (2016). Names: Brezhnev, Mazurov, Kosygin, Podgorny, Polyansky, Suslov, Kirilenko, Andropov, Ilnitsky, Vershinin, I. G. Pavlovsky, Chervonenko, Kádár, Gomułka, Nikitchenko, Psurtsev, L. V. Zholudev, Kochinyan, Moskalenko, Zimyanin.'
     tags: [polity:ussr, name:brezhnev-leonid, name:mazurov-kirill-t, name:kosygin-aleksei, name:podgorny-nikolai-v, name:polyansky-dmitri-s, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:yu-v-ilnitsky, name:air-marshal-vershinin, name:i-g-pavlovsky, name:chervonenko-stepan-v, name:kadar-janos, name:gomulka-wladyslaw, name:nikitchenko, name:psurtsev, name:l-v-zholudev, name:a-ye-kochinyan, name:moskalenko, name:zimyanin-mikhail-v, vis:only:ussr, name:gomu-ka-w-adys-aw, a:place:prague, a:place:budapest, a:place:warsaw]
+  - id: cal.1968-08-22.intelligence
+    when: Aug. 22
+    date: '1968-08-22'
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    follows:
+      - cal.1968-08-07.intelligence
+    c: Criswell, Democratic Party treasurer, asks the FBI for the same service, Watson having told him of the great service it performed at the last convention.
+    n: '[[w.sen-church-final-report-book-ii]], 119. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: DeLoach to Tolson, memorandum, Aug. 22, 1968 (cited by [[w.sen-church-final-report-book-ii]], 119). The order: after [[cal.1968-08-07.intelligence]], the same request ([[w.sen-church-final-report-book-ii]], 119 n.586). Names: Criswell, Watson, DeLoach. Check: the place.'
+    tags: [name:criswell-john, name:watson-w-marvin, name:deloach-cartha]
   - id: cal.1968-08-23.soviet-union-czechoslovakia
     when: Aug. 23
     date: '1968-08-23'
@@ -9374,7 +9422,7 @@ entries:
     thread: intelligence
     also: [students]
     c: 'Headquarters lets an article on "free love" on a university campus be mailed anonymously to college administrators and state officials: free love allows "an atmosphere to build up on campus that will be a fertile field for the New Left."'
-    n: '[[w.sen-church-final-report-book-iii]], 27 & n.113. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the San Antonio Field Office, memorandum, Aug. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 27 & n.113). See [[cal.1968-05-09.intelligence]]. Check: the report does not say who mailed it. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 27 & n.113; [[w.sen-church-final-report-book-ii]], 242 & n.103. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the San Antonio Field Office, memorandum, Aug. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 27 & n.113). See [[cal.1968-05-09.intelligence]]. Check: the report does not say who mailed it. Check: the place.'
     tags: [city:washington]
   - id: cal.1968-08-27.elections-1968-chicago-26
     when: Aug. 27
@@ -9909,8 +9957,17 @@ entries:
     place: washington
     thread: intelligence
     also: [elections-1968-chicago, press]
-    c: 'Headquarters has Chicago "obtain all possible evidence that would disprove" charges of undue police force at the convention and consider having cooperative news media counter them. Its file note: "the liberal press and the bleeding hearts and the forces on the left" are using the situation to attack the police.'
-    n: '[[w.sen-church-final-report-book-iii]], 25, 7. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Chicago Field Office, memorandum, Aug. 28, 1968 (cited by [[w.sen-church-final-report-book-iii]], 25, 7). See [[cal.1968-05-09.intelligence]]. Check: p. 7 n.22 gives the words on the liberal press as DeLoach to Mohr, Aug. 29, 1964; p. 25 n.107, as this letter''s note. Check: the place.'
+    c: 'Headquarters has Chicago "obtain all possible evidence that would disprove" charges of undue police force at the convention and consider having cooperative news media counter them.{2} Its file note: "the liberal press and the bleeding hearts and the forces on the left" are using the situation to attack the police.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-iii]], 25, 7; [[w.sen-church-final-report-book-ii]], 16 n.95; [[w.sen-church-final-report-book-ii]], 241 & n.101. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Chicago Field Office, memorandum, Aug. 28, 1968 (cited by [[w.sen-church-final-report-book-iii]], 25, 7). See [[cal.1968-05-09.intelligence]]. Check: p. 7 n.22 gives the words on the liberal press as DeLoach to Mohr, Aug. 29, 1964; p. 25 n.107, as this letter''s note. Check: the place.'
+    src:
+      c: 1919fdea
+      rows:
+        - 'w.sen-church-final-report-book-iii 25, 7: 2, 3'
+        - 'w.sen-church-final-report-book-ii 16 n.95: 3'
+        - 'w.sen-church-final-report-book-ii 241 & n.101: 2, 3'
     gloss:
       title: Commentary
       text:
@@ -11860,8 +11917,21 @@ entries:
     place: chicago
     thread: intelligence
     also: [war-opposition, elections-1968-chicago]
-    c: Chicago copies the National Mobilization Committee's blank housing forms for convention demonstrators and returns 217 filled with false names and addresses; demonstrators make "long and useless journeys" to find them, and the committee then discards all the replies.
-    n: '[[w.sen-church-final-report-book-iii]], 31 & n.136. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Chicago Field Office to FBI headquarters, Sept. 9, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136); C. D. Brennan to W. C. Sullivan, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136).'
+    c: Chicago copies the National Mobilization Committee's blank housing forms for convention demonstrators and returns 217 filled with false names and addresses;{2} demonstrators make "long and useless journeys" to find them, and the committee then discards all the replies.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-iii]], 31 & n.136; [[w.sen-church-final-report-book-ii]], 10 n.61; [[w.sen-church-final-report-book-ii]], 216 n.34. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Chicago Field Office to FBI headquarters, Sept. 9, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136); C. D. Brennan to W. C. Sullivan, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136).'
+    src:
+      c: c9786009
+      rows:
+        - 'w.sen-church-final-report-book-iii 31 & n.136: 2, 3'
+        - 'w.sen-church-final-report-book-ii 10 n.61: 3'
+        - 'w.sen-church-final-report-book-ii 216 n.34: 2, 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): among the COINTELPRO tactics it calls "indisputably degrading to a free society" ([[w.sen-church-final-report-book-ii]], 10).'
     tags: [city:chicago, state:il, a:place:chicago]
   - id: cal.1968-08.elections-1968-miami-15
     when: Aug.
@@ -12002,3 +12072,13 @@ entries:
     c: 'Richard Homan of the *Washington Post*, assessing Agnew after the nomination: "A bit more stubborn, a bit proud, more than a bit thin-skinned," Agnew invariably opens his regular Annapolis press conferences with a statement to "clarify" an earlier one he feels has been misunderstood.'
     n: '[[w.witcover-white-knight]], 235. Check: the day. Names: Homan, Agnew.'
     tags: [name:richard-homan, name:agnew-spiro-t]
+  - id: cal.1968-08.intelligence-3
+    when: Aug.
+    date: 1968-08
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-11
+    c: At a meeting the Federal Communications Commission tells the Army its radio monitoring is illegal and that Attorney General Ramsey Clark has disapproved it. The Commission agrees to write only that it cannot "provide a positive answer to the Army's proposal." The Army Security Agency monitors Americans for another two years.
+    n: '[[w.sen-church-final-report-book-ii]], 144. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum for the record by the Army Assistant Chief of Staff for Intelligence, Aug. 16, 1968 (cited by [[w.sen-church-final-report-book-ii]], 144 n.27); Staff summary of Sol Lindenbaum interview, May 8, 1975 (cited by [[w.sen-church-final-report-book-ii]], 144 n.27). Names: Clark. Check: the day of the meeting. Check: the place.'
+    tags: [name:clark-ramsey]

@@ -1713,14 +1713,15 @@ entries:
     date: '1967-10-08'
     thread: intelligence
     also: [war-opposition]
-    c: The CIA's Project Resistance, to infiltrate dissident groups for "an overall picture."{1} On dissident people and organizations, it sends weekly situation reports secretly through the intelligence community and amasses 600–700 files with 12,000–16,000 names before it ostensibly ends in June 1973.{2}
-    n: '[[w.debenedetti-american-ordeal]], 199; [[w.churchill-cointelpro-papers]], 373 n.75. To check: Rockefeller Commission report, 151–9 (cited by [[w.churchill-cointelpro-papers]], 373 n.75). Check: the day; DeBenedetti, 199, puts it after Stop the Draft Week in December, its note a memorandum of Oct. 8. Check: [[w.churchill-cointelpro-papers]], 373 n.75, has the project initiated in December 1967.'
+    c: The CIA's Project Resistance, to infiltrate dissident groups for "an overall picture."{1} On dissident people and organizations, it sends weekly situation reports secretly through the intelligence community and amasses 600–700 files with 12,000–16,000 names before it ostensibly ends in June 1973.{2} CIA field offices report from newspapers and from cooperating police, campus officials and local authorities, some of them using informants.{3}
+    n: '[[w.debenedetti-american-ordeal]], 199; [[w.churchill-cointelpro-papers]], 373 n.75; [[w.sen-church-final-report-book-ii]], 103. To check: Rockefeller Commission report, 151–9 (cited by [[w.churchill-cointelpro-papers]], 373 n.75). Check: the day; DeBenedetti, 199, puts it after Stop the Draft Week in December, its note a memorandum of Oct. 8. Check: [[w.churchill-cointelpro-papers]], 373 n.75, has the project initiated in December 1967.'
     src:
-      c: '97470887'
+      c: 656bc399
       rows:
         - 'w.debenedetti-american-ordeal 199: 1'
         - 'via w.debenedetti-american-ordeal 199 n.125b: 1'
         - 'w.churchill-cointelpro-papers 373 n.75: 2'
+        - 'w.sen-church-final-report-book-ii 103: 3'
     aliases: [cal.1967-12.intelligence-2]
   - id: cal.1967-10-08.students
     when: Oct. 8
@@ -3490,6 +3491,17 @@ entries:
     c: Brezhnev is at Zavidovo; Tsedenbal (Ulan Bator), Kirilenko (Sochi) and Mzhavanadze (Tbilisi) telephone him, and Aleksandrov reports that the talk with Tsedenbal took place.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 217 (Oct. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 217 (2016). Names: Brezhnev, Tsedenbal, Kirilenko, Mzhavanadze, Aleksandrov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:tsedenbal, name:kirilenko-andrei-p, name:mzhavanadze, name:aleksandrov-agentov-andrei-m, vis:only:ussr, ok:fields-place, a:place:zavidovo, a:place:ulan-bator, a:place:sochi, a:place:tbilisi]
+  - id: cal.1967-10-17.intelligence
+    when: Oct. 17
+    date: '1967-10-17'
+    place: washington
+    thread: intelligence
+    also: [black-nationalism]
+    follows:
+      - cal.1967.black-nationalism-2
+    c: On Clark's instructions the FBI tells its field offices of the immediate "need to develop additional penetrative coverage of the militant black nationalist groups and the ghetto areas."
+    n: '[[w.sen-church-final-report-book-ii]], 84. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 67–72, Oct. 17, 1967 (cited by [[w.sen-church-final-report-book-ii]], 84). The order: after [[cal.1967.black-nationalism-2]], the letter answers Clark''s instructions ([[w.sen-church-final-report-book-ii]], 84). Names: Ramsey Clark. Check: the place.'
+    tags: [name:clark-ramsey]
   - id: cal.1967-10-18.students
     when: Oct. 18
     date: '1967-10-18'
@@ -3619,7 +3631,7 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.branch-at-canaans-edge]], 645; [[w.sen-church-final-report-book-iii]], 177. Check: Book III, 177, calls it an editorial in a Negro magazine. To check: Moore to Sullivan, Oct. 16, 1967, FK-3119: Hoover to SAC, Houston, Oct. 17, 1967, FK-3113 (cited by [[w.branch-at-canaans-edge]], 645); Handwritten note on Moore to Sullivan, Oct. 18, 1967, FK-3129 (cited by [[w.branch-at-canaans-edge]], 645). Names: King, Levison, Hoover.'
+    n: '[[w.branch-at-canaans-edge]], 645; [[w.sen-church-final-report-book-iii]], 177; [[w.sen-church-final-report-book-ii]], 223 n.75. Check: Book III, 177, calls it an editorial in a Negro magazine. To check: Moore to Sullivan, Oct. 16, 1967, FK-3119: Hoover to SAC, Houston, Oct. 17, 1967, FK-3113 (cited by [[w.branch-at-canaans-edge]], 645); Handwritten note on Moore to Sullivan, Oct. 18, 1967, FK-3129 (cited by [[w.branch-at-canaans-edge]], 645). Names: King, Levison, Hoover.'
     src:
       c: fd009d6e
       rows:
@@ -3628,6 +3640,7 @@ entries:
         - 'via x.1967-10-18.handwritten-note-on-moore-to-sullivan: 1'
         - 'w.sen-church-final-report-book-iii 177: 1, 3, 4'
         - 'via w.sen-church-final-report-book-iii 177 n.421: 3'
+        - 'w.sen-church-final-report-book-ii 223 n.75: 1, 3, 4'
     tags: [name:king-martin-luther-jr, name:levison-stanley-d, name:hoover-j-edgar, a:place:houston]
   - id: cal.1967-10-18.press-and-broadcasting
     when: Oct. 18
@@ -4319,6 +4332,19 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 217–18 (Oct. 20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 217–18 (2016). Names: Brezhnev, Chernenko, G. S. Pavlov, Savinkin, Kirilenko.'
     tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, name:g-s-pavlov, name:savinkin, name:kirilenko-andrei-p, vis:only:ussr, a:place:zavidovo, a:place:gagra]
     time_zone: Europe/Moscow
+  - id: cal.1967-10-20.intelligence
+    when: Oct. 20
+    date: '1967-10-20'
+    place: washington
+    thread: intelligence
+    also: [war-opposition, black-nationalism]
+    c: The Army's Chief of Staff for Intelligence asks NSA for any continuing information it might intercept on foreign governments' control or influence of American "peace" and "Black Power" groups, and on those in contact with foreign agents; NSA, which had begun intercepting selected Americans in the early 1960s, now adds names to its "Watch List" systematically.
+    n: '[[w.sen-church-final-report-book-ii]], 104, 108. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Yarborough to Carter, DOD cable, Oct. 20, 1967 (cited by [[w.sen-church-final-report-book-ii]], 104, 108). Names: Yarborough. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): NSA''s watch lists, like CHAOS, break down the distinction between foreign and domestic intelligence ([[w.sen-church-final-report-book-ii]], 104).'
+    tags: [name:william-p-yarborough]
   - id: cal.1967-10-21.war-opposition
     when: Oct. 21–23
     date: '1967-10-21'
