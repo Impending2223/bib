@@ -536,6 +536,11 @@ entries:
     also: [king-memphis]
     c: The *Atlanta Constitution* and the *Atlanta Journal* carry stories on the trouble in Memphis and King's intention to return.
     n: '[[w.hsca-final-report]], 298. Names: King.'
+    src:
+      c: 0a120715
+      rows:
+        - 'w.hsca-final-report 298: all'
+        - 'via w.hsca-final-report 298 n.69: all'
     tags: [name:king-martin-luther-jr, a:place:memphis]
   - id: cal.1968-04-01.students
     when: Apr. 1
@@ -1695,13 +1700,17 @@ entries:
     time_approx: true
     place: memphis
     thread: king-memphis
-    c: 'Memphis. The two black firemen at Fire Station No. 2, across from the Lorraine, both supporters of the sanitation strike, are detailed elsewhere: Floyd E. Newsum by a call to Lieutenant Jack Smith, to Station 31 for Apr. 4; Norvell E. Wallace about 10 p.m., to Station 33.{1} Newsum learns of it, at the Mason Temple rally, by a message left with his daughter. Company 31 already has its minimum crew; his own is left one short. By Tines''s account, Redditt asks to have them moved.{2}'
+    c: 'Memphis. The two black firemen at Fire Station No. 2, across from the Lorraine, both supporters of the sanitation strike, are detailed elsewhere: Floyd E. Newsum by a call to Lieutenant Jack Smith, to Station 31 for Apr. 4; Norvell E. Wallace about 10 p.m., to Station 33.{1} Newsum learns of it, at the Mason Temple rally, by a message left with his daughter.{3} Company 31 already has its minimum crew; his own is left one short. By Tines''s account, Redditt asks to have them moved.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.report-of-the-department]], 33–37 (the explanations offered: threatening calls, the men''s own protection; strength reports show the detail left Station 2 at a minimum); [[w.hsca-final-report]], 423–24. Made public: [[w.report-of-the-department]] (1977). To check: Interview of Patrolman W. B. Richmond, Apr. 9, 1968, MPD Statements, State v. James Earl Ray, p. 1444 (cited by [[w.report-of-the-department]], 33); Interview of Edward E. Redditt, July 8, 1976 (cited by [[w.report-of-the-department]], 33); Reinterviews of Richmond and Redditt, Sept. 28, 1976 (cited by [[w.report-of-the-department]], 37); Interview of Floyd E. Newsum, July 8, 1976 (cited by [[w.report-of-the-department]], 34); Interview of Jack Smith, Sept. 27, 1976 (cited by [[w.report-of-the-department]], 35); Interview of R. T. Johnson, deputy chief, Memphis Fire Department, Dec. 21, 1976 (cited by [[w.report-of-the-department]], 35); Interview of James T. Baity, Sept. 27, 1976 (cited by [[w.report-of-the-department]], 35); Interview of Arthur J. Rivalto, Sept. 27, 1976 (cited by [[w.report-of-the-department]], 35); Interview of Edward A. Hamilton, Sept. 27, 1976 (cited by [[w.report-of-the-department]], 35); Interview of James R. Boatwright, Sept. 23, 1976 (cited by [[w.report-of-the-department]], 36); Reinterview of James R. Boatwright, Oct. 20, 1976, with attachments (cited by [[w.report-of-the-department]], 36); Interview of James O. Barnett, Sept. 27, 1976 (cited by [[w.report-of-the-department]], 36). Names: Newsum, Wallace, Jack Smith, Redditt, Tines.'
     src:
       c: 374b5731
       rows:
         - 'w.report-of-the-department 33–37: ?'
-        - 'w.hsca-final-report 423–24: 2'
+        - 'w.hsca-final-report 423–24: 3, 4'
+        - 'via w.hsca-final-report 423 n.132: 3'
     gloss:
       title: Commentary
       text:
@@ -2639,8 +2648,15 @@ entries:
     place: memphis
     thread: king-memphis
     part_of: cal.1968-04-04.king-memphis-7
-    c: Memphis. The tactical unit radios that King is shot at 6:03, the weapon at 6:07 and a late-model white Mustang at 6:10. The dispatcher orders a circle round the motel and the buildings west of it at 6:06; at 6:08 the man is described as a well-dressed, young, white male.
+    c: Memphis. The tactical unit radios that King is shot at 6:03, the weapon at 6:07 and a late-model white Mustang at 6:10. The dispatcher orders a circle round the motel and the buildings west of it at 6:06;{1} at 6:08 the man is described as a well-dressed, young, white male.{2}
     n: '[[w.report-of-the-department]], 40–46; [[w.hsca-final-report]], 300 (a white Mustang with one white man in it, fleeing the scene); [[w.hsca-final-report]], 426. Made public: [[w.report-of-the-department]] (1977). Names: King.'
+    src:
+      c: 6d1cc245
+      rows:
+        - 'w.report-of-the-department 40–46: 1, 2'
+        - 'w.hsca-final-report 300: ?'
+        - 'w.hsca-final-report 426: 1, 2'
+        - 'via w.hsca-final-report 426 n.164: 2'
     tags: [name:king-martin-luther-jr, a:place:memphis]
     time_zone: America/Chicago
   - id: cal.1968-04-04.king-3
@@ -3888,6 +3904,7 @@ entries:
       rows:
         - 'w.report-of-the-department 83: 1, 2'
         - 'w.hsca-final-report 300 n.17: 3'
+        - 'via w.hsca-final-report 301 n.86: 3'
     tags: [name:ray-james-earl, name:feliksa-szpakowska, a:place:cincinnati, a:place:detroit, a:place:toronto]
     time_zone: America/New_York
   - id: cal.1968-04-06.soviet-union-leadership
@@ -4172,13 +4189,17 @@ entries:
     date: '1968-04-07'
     place: washington
     thread: king
-    c: 'Hoover''s headquarters teletypes every FBI field office: the King case takes top priority under the personal supervision of the agent in charge, each lead to be completed within 24 hours of receipt, the agents in charge personally responsible; informants to be alerted, the Klan checked, files searched for earlier threats and names checked.{1} "Any one lead could result in the solution"; an inspector goes from headquarters to oversee the key offices.{2}'
+    c: 'Hoover''s headquarters teletypes every FBI field office: the King case takes top priority under the personal supervision of the agent in charge, each lead to be completed within 24 hours of receipt, the agents in charge personally responsible; informants to be alerted, the Klan checked, files searched for earlier threats and names checked.{1} "Any one lead could result in the solution";{3} an inspector goes from headquarters to oversee the key offices.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.report-of-the-department]], 48, 107; [[w.hsca-final-report]], 443–44. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 48, 107). Names: Hoover.'
     src:
       c: d40b61eb
       rows:
         - 'w.report-of-the-department 48, 107: 1'
-        - 'w.hsca-final-report 443–44: 2'
+        - 'w.hsca-final-report 443–44: 3, 4'
+        - 'via w.hsca-final-report 444 n.93: 4'
     gloss:
       title: Commentary
       text:
@@ -5695,6 +5716,7 @@ entries:
       rows:
         - 'w.report-of-the-department 54–58: ?'
         - 'w.hsca-final-report 444: 2'
+        - 'via w.hsca-final-report 444 n.98: 2'
     tags: [name:king-martin-luther-jr, a:place:atlanta, a:place:los-angeles, name:ray-james-earl]
   - id: cal.1968-04-11.soviet-union-leadership-2
     when: Apr. 11–12
@@ -6359,6 +6381,11 @@ entries:
     thread: king
     c: 'Theodore Sensing to the Daughters of the American Revolution: King''s death a "senseless, tragic crime", the killer to be caught and tried, but King "brought this crime upon himself"; the assassin may well have told himself King should be killed, the law against murder being unjust in this case.'
     n: '[[w.hsca-final-report]], 365–66. Names: Sensing, King.'
+    src:
+      c: b2075333
+      rows:
+        - 'w.hsca-final-report 365–66: all'
+        - 'via w.hsca-final-report 366 n.256: all'
     tags: [name:theodore-sensing, name:king-martin-luther-jr]
   - id: cal.1968-04-16.king
     when: Apr. 16
@@ -6938,13 +6965,18 @@ entries:
     date: '1968-04-19'
     place: washington
     thread: king
-    c: The FBI, comparing three matching latent prints from the rifle, the binoculars and the Atlanta map against the fingerprints of white male fugitives, matches them to the card of James Earl Ray after a two-hour hand search of some 20,000 sets.{1} The left thumbprint on the three is "an ulner loop with 12 ridge counts"; prints of some 400 suspects are compared first.{2}
+    c: The FBI, comparing three matching latent prints from the rifle, the binoculars and the Atlanta map against the fingerprints of white male fugitives, matches them to the card of James Earl Ray after a two-hour hand search of some 20,000 sets.{1} The left thumbprint on the three is "an ulner loop with 12 ridge counts";{3} prints of some 400 suspects are compared first.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.report-of-the-department]], 58–59, 107; [[w.hsca-final-report]], 445. To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 58–59, 107); FBI file Chicago 44-1114 (also printed 44-1144, 44–114) (cited by [[w.report-of-the-department]], 59). See [[cal.1968-04-04.king]]. Made public: [[w.report-of-the-department]] (1977). Names: Ray.'
     src:
       c: e9324528
       rows:
         - 'w.report-of-the-department 58–59, 107: 1'
-        - 'w.hsca-final-report 445: 2'
+        - 'w.hsca-final-report 445: 3, 4'
+        - 'via w.hsca-final-report 445 n.101: 3'
+        - 'via w.hsca-final-report 445 n.102: 4'
     tags: [name:ray-james-earl, a:place:atlanta]
   - id: cal.1968-04-19.elections-1968-nixon
     when: Apr. 19
@@ -7387,13 +7419,18 @@ entries:
     date: '1968-04-22'
     place: st-louis
     thread: king
-    c: 'John Ray, at first uncooperative with the FBI: "What''s all the excitement about? He only killed a nigger. If he had killed a white man you wouldn''t be here. King should have been killed 10 years ago." He says he saw James two to four years before, at the Missouri State Penitentiary, and not for some fifteen years before that.{1} By his later account to a House committee, "I was probably drunk," and he runs a tavern in "a racial neighborhood," where "everybody makes these statements."{2}'
+    c: 'John Ray, at first uncooperative with the FBI: "What''s all the excitement about? He only killed a nigger. If he had killed a white man you wouldn''t be here. King should have been killed 10 years ago."{3} He says he saw James two to four years before, at the Missouri State Penitentiary, and not for some fifteen years before that.{4} By his later account to a House committee, "I was probably drunk," and he runs a tavern in "a racial neighborhood," where "everybody makes these statements."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 337, 358; [[w.hsca-final-report]], 358. Made public: [[w.hsca-final-report]] (1979). To check: John Ray''s FBI interviews of Apr. 1968 (named by [[w.hsca-final-report]], 337, 358). Names: John Ray, Ray, King. Check: the report gives the remark to Apr. 22 and the visit to an April interview.'
     src:
       c: b17082cc
       rows:
-        - 'w.hsca-final-report 337, 358: 1'
+        - 'w.hsca-final-report 337, 358: 3, 4'
         - 'w.hsca-final-report 358: 2'
+        - 'via w.hsca-final-report 358 n.203: 3'
+        - 'via w.hsca-final-report 337 n.59: 4'
     tags: [name:john-ray, name:ray-james-earl, name:king-martin-luther-jr, a:place:missouri]
   - id: cal.1968-04-22.king-2
     when: Apr. 22
@@ -7402,6 +7439,11 @@ entries:
     thread: king
     c: A directive to all offices repeats the 24-hour deadline on leads and orders further contact with criminal, racial and security informants for anything on Ray.
     n: '[[w.hsca-final-report]], 445. Made public: [[w.hsca-final-report]] (1979). Names: Ray. Check: the day, three days after the press release of the identification.'
+    src:
+      c: c0db4f0d
+      rows:
+        - 'w.hsca-final-report 445: all'
+        - 'via w.hsca-final-report 445 n.108: all'
     tags: [name:ray-james-earl]
   - id: cal.1968-04-23.elections-1968
     when: Apr. 23
@@ -10048,6 +10090,11 @@ entries:
     also: [press]
     c: '*The Thunderbolt*, paper of J. B. Stoner''s National States Rights Party: the man who shot King was upholding the law and enforcing the federal court''s injunction against King''s marches, and should have the Congressional Medal of Honor, a large pension for life and a presidential pardon.'
     n: '[[w.hsca-final-report]], 359. To check: *The Thunderbolt*, 1968 (quoted by [[w.hsca-final-report]], 359). Names: Stoner, King. Check: the report says shortly after King''s death.'
+    src:
+      c: 30e43b62
+      rows:
+        - 'w.hsca-final-report 359: all'
+        - 'via w.hsca-final-report 359 n.209: all'
     tags: [name:j-b-stoner, name:king-martin-luther-jr]
   - id: cal.1968-04.king-memphis
     when: Apr., after the 16th
@@ -10114,8 +10161,13 @@ entries:
     at: before 1968-04-21
     thread: alabama
     also: [women]
-    c: The cancer has spread to liver and lungs; under 80 pounds, on ever larger morphine doses, Mrs. Wallace drifts into long agitated sleep and will see only close family and friends.
+    c: The cancer has spread to liver and lungs;{1} under 80 pounds, on ever larger morphine doses, Mrs. Wallace drifts into long agitated sleep and will see only close family and friends.{2}
     n: '[[w.carter-politics-of-rage-1995]], 318. Made public: Carter, *The Politics of Rage* (1995). Names: Lurleen Wallace.'
+    src:
+      c: 4ff8410f
+      rows:
+        - 'w.carter-politics-of-rage-1995 318: 1, 2'
+        - 'via w.carter-politics-of-rage-1995 319 n.79: 1'
     tags: [state:al, name:wallace-lurleen-b]
   - id: cal.1968-04.alabama-2
     when: Apr., spring

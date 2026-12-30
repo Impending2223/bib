@@ -14754,6 +14754,11 @@ entries:
     also: [soviet-union]
     c: Yuri Nosenko, a KGB officer, first contacts the U.S. government.
     n: '[[w.hsca-final-report]], 101. Made public: [[w.hsca-final-report]] (1979). Names: Nosenko.'
+    src:
+      c: e564d7a2
+      rows:
+        - 'w.hsca-final-report 101: all'
+        - 'via w.hsca-final-report 102 n.32: all'
     tags: [name:yuri-nosenko]
   - id: cal.1962-06.assassination
     when: June
@@ -14798,14 +14803,18 @@ entries:
     when: June
     date: 1962-06
     thread: assassination
-    c: Lee Harvey Oswald returns from the Soviet Union; he lives in Fort Worth and Dallas until April 1963.{1} The Oswalds reach Fort Worth June 14 with a baby daughter and come to know Russian speakers in Dallas and Fort Worth.{2} He returns on June 13; on June 14 the Oswalds fly from New York to Dallas, stopping at Atlanta.{3}
+    c: Lee Harvey Oswald returns from the Soviet Union; he lives in Fort Worth and Dallas until April 1963.{1} The Oswalds reach Fort Worth June 14 with a baby daughter and come to know Russian speakers in Dallas and Fort Worth.{2} He returns on June 13;{4} on June 14 the Oswalds fly from New York to Dallas, stopping at Atlanta.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.hsca-final-report]], 140; [[w.hsca-final-report]], 52; [[w.hsca-final-report]], 210, 215. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 402–04, 713–25, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald.'
     src:
       c: 49887dfa
       rows:
         - 'w.hsca-final-report 140: 1'
         - 'w.hsca-final-report 52: 2'
-        - 'w.hsca-final-report 210, 215: 3'
+        - 'w.hsca-final-report 210, 215: 4, 5'
+        - 'via w.hsca-final-report 215 n.147: 5'
     tags: [name:oswald-lee-harvey, state:tx, ok:fields-place, a:polity:ussr, a:place:fort-worth, a:place:new-york-city, a:place:atlanta]
   - id: cal.1962-06.cuba-3
     when: June
