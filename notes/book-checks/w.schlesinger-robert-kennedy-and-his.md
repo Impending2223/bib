@@ -911,7 +911,7 @@ The same copy (Drive; printed page = PDF page less 24, checked on pp. 358, 400, 
 | 612 | 389-91 | added to `cal.1963-07.robert-kennedy`, `cal.1963-08-02.robert-kennedy`, `cal.1963-08-30.robert-kennedy`, `cal.1963-09-03.robert-kennedy` (a Check: Staten Island); new `cal.1963-09-03.robert-kennedy-2`; Robert Kennedy's 1964 remark on such cases added to `cal.1964-04-30.robert-kennedy`; a Check on the judge's name on `cal.1963-08-30.robert-kennedy` |
 | 613 | 392-93 | added to `cal.1961-04-07.robert-kennedy`, `cal.1961-03-28.robert-kennedy`; new `cal.1963.court-6`, `cal.1963-03.court`, `cal.1964.court` |
 | 614 | 393 | cited to `cal.1963-03-08.court` with a Check (the book has the Criminal Justice Act bill drafted after Gideon; it went to Congress before); added to `cal.1963.crime-and-hijacking-12`; new `cal.1961-11-06.robert-kennedy`, `cal.1962-07-03.robert-kennedy` |
-| 294 | 395-96 | new `cal.1963.intelligence-9`; Service's back pay a lead; Biddle's letters were in |
+| 294 | 395-96 | new `cal.1963.intelligence-17`; Service's back pay a lead; Biddle's letters were in |
 | 295 | 400 | added to `cal.1964-02-04.legislatures` |
 | 296 | 401-02 | new `cal.1962.antitrust`, `cal.1963.antitrust`; added to `cal.1961-11-13.robert-kennedy` |
 
@@ -951,8 +951,8 @@ The same copy (Drive; printed page = PDF page less 24, checked on pp. 411, 436, 
 | 305 | 449 | new `cal.1961.defense-6`, `cal.1962-02-01.defense-2`; added to `cal.1962-10-01.mississippi-ole-miss-3` |
 | 615 | 451 | new `cal.1963-10.right-and-the-military`; added to `cal.1961-12-19.robert-kennedy` |
 | 616 | 453 | cited and added to `cal.1960-12-08.cuba-2`; added to `cal.1961-04-12.cuba`, `cal.1961-06.cuba`; new `cal.1961.cuba-bay-of-pigs-12`, `cal.1965.cuba-bay-of-pigs-4` |
-| 306 | 459 | new `cal.1961.intelligence-21`; Taylor's reorganization added to `cal.1961-06-13.cuba` |
-| 307 | 465 | new `cal.1961.defense-7`, `cal.1963-06.defense-2`, `cal.1963.intelligence-10` |
+| 306 | 459 | new `cal.1961.intelligence-7`; Taylor's reorganization added to `cal.1961-06-13.cuba` |
+| 307 | 465 | new `cal.1961.defense-7`, `cal.1963-06.defense-2`, `cal.1963.intelligence-18` |
 | 308-310 | 469-70 | added to `cal.1961-05.cuba`, `cal.1961-07.cuba`, `cal.1962-04.cuba-bay-of-pigs-2`, `cal.1962-04-05.cuba`, `cal.1962-04-14.cuba` |
 | 617, 618 | 470-71 | new `cal.1962-08.cuba-5`; added to `cal.1962-10.cuba-3` |
 | 311 | 471-72 | added to `cal.1961-04-19.cuba-5`, `cal.1961-04-22.cuba-2` (with a Check), `cal.1961-05-04.cuba`; new `cal.1961-06-01.cuba` |
