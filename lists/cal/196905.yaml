@@ -578,6 +578,38 @@ entries:
     c: Brezhnev is at the dacha; speaks by telephone with Kirilenko, Kapitonov, Andropov, Polyansky, Shchelokov and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 336 (May 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 336 (2016). Names: Brezhnev, Kirilenko, Kapitonov, Andropov, Polyansky, Shchelokov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:kapitonov, name:andropov-yuriy-vladimirovich, name:polyansky-dmitri-s, name:shchelokov, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1969-05-09.intelligence
+    when: May 9
+    date: '1969-05-09'
+    time: '1969-05-09T14:35:00Z'
+    time_approx: true
+    place: washington
+    thread: intelligence
+    also: [press, cambodia]
+    c: 'The *New York Times* runs William Beecher on American bombing in Cambodia. Kissinger telephones Hoover three times; before 5 p.m. Hoover says Halperin, "a part of the Harvard clique," could have leaked it, and Kissinger, by Hoover''s record, hopes to follow it up: "they will destroy whoever did this if we can find him, no matter where he is." Kissinger later states he asked at Nixon''s request, recalls no talk of wiretapping and took it that Hoover tapped on Nixon''s authorization. Nixon later testifies he told Kissinger to give Hoover prime suspects'' names, Hoover to get the Attorney General''s authority.'
+    n: '[[w.sen-church-final-report-book-iii]], 324–25. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to Tolson, DeLoach, Sullivan and Bishop, May 9, 1969, 10:35 a.m., 11:05 a.m., 1:05 p.m. and 5:05 p.m. (cited by [[w.sen-church-final-report-book-iii]], 324 n.215–218). Names: Beecher, Kissinger, Hoover, Halperin, Nixon. Check: the place.'
+    tags: [name:william-beecher, name:kissinger-henry-a, name:hoover-j-edgar, name:halperin-morton-h, name:nixon-richard-m]
+    time_zone: America/New_York
+  - id: cal.1969-05-09.intelligence-2
+    when: May 9
+    date: '1969-05-09'
+    place: washington
+    thread: intelligence
+    also: [press]
+    follows:
+      - cal.1969-05-09.intelligence
+    c: Late in the afternoon the FBI installs a wiretap on Halperin without the Attorney General's written approval.
+    n: '[[w.sen-church-final-report-book-iii]], 325. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Special Agent deposition, Halperin v. Kissinger, 64–65; House Judiciary Committee report, Aug. 20, 1974, 147 (cited by [[w.sen-church-final-report-book-iii]], 325 n.219). The order: after [[cal.1969-05-09.intelligence]], the sequence the page gives. Names: Halperin, Mitchell. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Committee (1976): the circumvention of approval and filing requirements accompanied and facilitated improper wiretapping ([[w.sen-church-final-report-book-iii]], 344).'
+    tags: [name:halperin-morton-h, name:mitchell-john-n]
+    time_range:
+      - 1969-05-09T16:00Z
+      - 1969-05-09T22:00Z
+    time_band: afternoon
+    time_zone: America/New_York
   - id: cal.1969-05-10.vietnam-hanoi
     when: May 10
     date: '1969-05-10'
@@ -646,6 +678,17 @@ entries:
     c: De Gaulle and Mme de Gaulle travel privately in Ireland, May 10 to June 19, met at Cork by Prime Minister Lynch; they stay at the Heron Cove Hotel at Sneem, Cashel House Hotel in Connemara and Dairy Cottage on the Kenmare Estate, belonging to Mrs Grosvenor.
     n: '[[w.gaulle-lettres-notes-et-carnets-1988]], chronology, May 10–June 19, 1969. Names: de Gaulle, Lynch, Yvonne de Gaulle.'
     tags: [name:de-gaulle-charles, name:lynch, name:yvonne-de-gaulle, ok:fields-place, a:polity:ie, a:place:cork]
+  - id: cal.1969-05-10.intelligence
+    when: May 10
+    date: '1969-05-10'
+    place: washington
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1969-05-09.intelligence-2
+    c: Alexander Haig visits W. C. Sullivan at FBI headquarters and asks wiretaps on four National Security Council staff and Defense employees, Halperin among them, "on the highest authority," with "no record maintained," and if possible without the Justice Department. Haig later testifies that Kissinger sent him, that he believed the names cleared by Nixon, Hoover and the Attorney General, and that he asked only for no unnecessary paperwork.
+    n: '[[w.sen-church-final-report-book-iii]], 325. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. C. Sullivan to C. D. DeLoach, May 11, 1969 (cited by [[w.sen-church-final-report-book-iii]], 325 n.220–222). The order: after [[cal.1969-05-09.intelligence-2]], the sequence the page gives. Names: Haig, Sullivan, Halperin, Kissinger, Nixon, Hoover. Check: the place.'
+    tags: [name:haig-alexander-m-jr, name:sullivan-william-c, name:halperin-morton-h, name:kissinger-henry-a, name:nixon-richard-m, name:hoover-j-edgar]
   - id: cal.1969-05-11.china-leadership
     when: May 11
     date: '1969-05-11'
@@ -775,6 +818,22 @@ entries:
     c: 'De Gaulle to Anthony Eden on Eden''s letter after the events: since their joint action for victory he has never ceased to hold Eden in an esteem and friendship exceptional, which the turns of politics and of relations between the two governments never changed.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1988]], May 12, 1969, to Anthony Eden. Made public: [[w.gaulle-lettres-notes-et-carnets-1988]] (1988). Names: de Gaulle, Eden.'
     tags: [name:de-gaulle-charles, name:eden-anthony]
+  - id: cal.1969-05-12.intelligence
+    when: May 12
+    date: '1969-05-12'
+    place: washington
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1969-05-10.intelligence
+    c: Hoover formally asks Attorney General Mitchell for wiretaps on the four, Halperin's already three days in operation; Mitchell approves and the others go in.
+    n: '[[w.sen-church-final-report-book-iii]], 326. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to the Attorney General, May 12, 1969 (cited by [[w.sen-church-final-report-book-iii]], 326 n.223). The order: after [[cal.1969-05-10.intelligence]], the sequence the page gives. Names: Hoover, Mitchell, Halperin. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - Ruckelshaus (1974) testified that some of those tapped had "very little, if any, relationship to any claim of a national security tie" ([[w.sen-church-final-report-book-iii]], 337–38).
+        - The Committee (1976) found no case in eight leak investigations in which electronic surveillance discovered a source, and some of the seventeen taps unsupported by any national security claim ([[w.sen-church-final-report-book-iii]], 321, 337).
+    tags: [name:hoover-j-edgar, name:mitchell-john-n, name:halperin-morton-h, name:ruckelshaus-william-d]
   - id: cal.1969-05-13.china-leadership
     when: May 13
     date: '1969-05-13'
@@ -1312,6 +1371,17 @@ entries:
     gloss:
       - A House committee (1979) found no evidence of such an association ([[w.hsca-final-report]], 381, 658).
     tags: [name:harry-avery, name:j-b-stoner, name:jerry-ray, name:w-e-hopton, name:ellington-buford]
+  - id: cal.1969-05-20.intelligence
+    when: May 20
+    date: '1969-05-20'
+    place: washington
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1969-05-12.intelligence
+    c: Attorney General Mitchell authorizes wiretaps on two more members of the National Security Council staff, in the same program.
+    n: '[[w.sen-church-final-report-book-iii]], 326. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to the Attorney General, May 20, 1969 (cited by [[w.sen-church-final-report-book-iii]], 326 n.224). The order: after [[cal.1969-05-12.intelligence]], the sequence the page gives. Names: Mitchell. Check: the place.'
+    tags: [name:mitchell-john-n]
   - id: cal.1969-05-21.china-leadership
     when: May 21
     date: '1969-05-21'
@@ -1413,6 +1483,16 @@ entries:
         - 'w.churchill-cointelpro-papers 360 n.115: 1'
         - 'via w.churchill-cointelpro-papers 360 n.115: 1'
     tags: [state:ct]
+  - id: cal.1969-05-22.intelligence
+    when: May 22
+    date: '1969-05-22'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1969-04-02.intelligence
+    c: The Key Activist program covers 55 people; to widen it, offices are to investigate everyone connected with SDS's regional offices for the Security Index or the program.
+    n: '[[w.sen-church-final-report-book-iii]], 518 n.537. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to all SACs, memorandum, May 22, 1969 (cited by [[w.sen-church-final-report-book-iii]], 518 n.537). The order: after [[cal.1969-04-02.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 518). Check: the place.'
   - id: cal.1969-05-23.china-leadership
     when: May 23
     date: '1969-05-23'
@@ -1492,9 +1572,14 @@ entries:
     date: '1969-05-23'
     place: san-diego
     thread: black-nationalism
-    c: San Diego. John Savage, a Black Panther, is killed by US.
-    n: '[[w.churchill-cointelpro-papers]], 135. Made public: at the time, by the press. Names: Savage.'
-    tags: [name:john-savage, state:ca, a:place:san-diego]
+    c: San Diego. John Savage, a Black Panther, is killed by US.{1} The killer is Jerry Horne, "Tambuzi". The Bureau records confrontations "ranging from mere harrassment up to and including beating of various individuals."{2}
+    n: '[[w.churchill-cointelpro-papers]], 135; [[w.sen-church-final-report-book-iii]], 192. Made public: at the time, by the press. Names: Savage, Horne.'
+    src:
+      c: 63f99ccd
+      rows:
+        - 'w.churchill-cointelpro-papers 135: 1'
+        - 'w.sen-church-final-report-book-iii 192: 2'
+    tags: [name:john-savage, state:ca, a:place:san-diego, name:jerry-horne]
   - id: cal.1969-05-23.intelligence-2
     when: May 23
     date: '1969-05-23'
@@ -1668,6 +1753,15 @@ entries:
         - 'w.hsca-final-report 316: 2, 3'
         - 'via w.hsca-final-report 316 n.192: 3'
     tags: [name:ray-james-earl, a:place:memphis]
+  - id: cal.1969-05-26.black-nationalism
+    when: By May 26
+    date: '1969-05-26'
+    place: san-francisco
+    thread: black-nationalism
+    also: [intelligence]
+    c: A bombing in Eugene, Ore., that the FBI suspects involved Panthers, falls on the eve of Seale's speech. San Francisco telephones Seale's mother as a friend from Oregon that it may be dangerous to come. Panther headquarters takes it very seriously, and Seale stays home and cancels a Seattle trip, losing over $1,700 in fees; relations with New Left leaders become strained.
+    n: '[[w.sen-church-final-report-book-iii]], 217–18. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: San Francisco Field Office to FBI Headquarters, memorandum, May 26, 1969 (cited by [[w.sen-church-final-report-book-iii]], 218 n.144). Names: Seale. Check: the days of the bombing and the call.'
+    tags: [name:seale-bobby, state:ca, city:san-francisco]
   - id: cal.1969-05-27.china-leadership
     when: May 27
     date: '1969-05-27'
@@ -1795,6 +1889,14 @@ entries:
     c: 'Hoover rebukes San Francisco: its reasoning is "not in line with Bureau objectives," and it has "obviously missed the point" of the free breakfasts, formed to fill children with "insidious poison"; it must work to disrupt the paper''s mailing and re-evaluate its program, with its best agents, by June 9. Seale''s speaking fees of up to $1,000 and Panther suspicions over money, he holds, give openings.'
     n: 'Director to SAC, San Francisco, airtel, May 27, 1969 (facsimile in [[w.churchill-cointelpro-papers]], 144–45). [[w.churchill-cointelpro-papers]], 144–46. Made public: [[w.churchill-cointelpro-papers]] (1990). See [[cal.1969-05-14.black-nationalism]]. Names: Hoover, Seale.'
     tags: [name:hoover-j-edgar, name:seale-bobby, a:place:san-francisco]
+  - id: cal.1969-05-27.intelligence
+    when: May 27
+    date: '1969-05-27'
+    place: washington
+    thread: intelligence
+    also: [black-nationalism]
+    c: Before summer, headquarters again asks for a network of "ghetto-type informants" to warn of large-scale racial violence. Fearing that "radical Negro students on college campuses" would seek to promote it, it deems it necessary "to thoroughly saturate every level of activity in the ghetto."
+    n: '[[w.sen-church-final-report-book-iii]], 518 n.540. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI SAC Letter No. 69-30, May 27, 1969 (cited by [[w.sen-church-final-report-book-iii]], 518 n.540). Check: the place.'
   - id: cal.1969-05-28.china-leadership
     when: May 28
     date: '1969-05-28'
@@ -1858,23 +1960,30 @@ entries:
     place: new-york
     thread: intelligence
     also: [women]
-    c: 'An FBI field office reports informants'' accounts of the Women''s Liberation Movement: women''s statements of their personal reasons for joining it.{1} The New York office reports that each woman at a meeting described "how she felt oppressed, sexually or otherwise."{2}'
-    n: '[[w.sen-church-final-report-book-ii]], 76; [[w.sen-church-final-report-book-ii]], 177, 179, 192; [[w.sen-church-final-report-book-ii]], 7 n.21. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: New York Field Office to FBI Headquarters, memorandum, May 28, 1969 (cited by [[w.sen-church-final-report-book-ii]], 76).'
+    c: 'An FBI field office reports informants'' accounts of the Women''s Liberation Movement: women''s statements of their personal reasons for joining it.{1} The New York office reports that each woman at a meeting described "how she felt oppressed, sexually or otherwise."{2} The New York informant says the women are mostly against marriage, children and other states of oppression caused by men, that few have political backgrounds, and that a mailing list for the movement and the "Red Stockings" was passed around.{3}'
+    n: '[[w.sen-church-final-report-book-ii]], 76; [[w.sen-church-final-report-book-ii]], 177, 179, 192; [[w.sen-church-final-report-book-ii]], 7 n.21; [[w.sen-church-final-report-book-iii]], 250. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: New York Field Office to FBI Headquarters, memorandum, May 28, 1969 (cited by [[w.sen-church-final-report-book-ii]], 76).'
     src:
-      c: 0cec2c51
+      c: f35a1072
       rows:
         - 'w.sen-church-final-report-book-ii 76: 1'
         - 'w.sen-church-final-report-book-ii 177, 179, 192: 1'
         - 'w.sen-church-final-report-book-ii 7 n.21: 2'
         - 'via w.sen-church-final-report-book-ii 179 n.69: 2'
+        - 'w.sen-church-final-report-book-iii 250: 3'
     tags: [a:place:new-york-city]
   - id: cal.1969-05-28.intelligence-2
     when: By May 28
     date: '1969-05-28'
     thread: intelligence
     also: [war-opposition]
-    c: The FBI investigates Northern Virginia Citizens Concerned About the ABM and has informants report on its debate in a high school auditorium, Defense officials speaking, apparently because a communist newspaper announced it and a Communist's wife helped with publicity. The reports cover the past and present residence of the person renting the hall, plans for a later meeting and prominent political figures who plan to attend.
-    n: '[[w.sen-church-final-report-book-ii]], 175–76; [[w.sen-church-final-report-book-ii]], 257–58 & n.27. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: James Adams, testimony, Nov. 19, 1975, *Hearings*, vol. 6, 137–38 (cited by [[w.sen-church-final-report-book-ii]], 175 n.49); Washington Field Office to FBI headquarters, May 28, 1969 (cited by [[w.sen-church-final-report-book-ii]], 175 n.49); Alexandria Field Office to FBI headquarters, June 3 and 5, 1969 (cited by [[w.sen-church-final-report-book-ii]], 175 n.49). Names: Adams. Check: the day of the meeting. Check: the place.'
+    c: 'The FBI investigates Northern Virginia Citizens Concerned About the ABM and has informants report on its debate in a high school auditorium, Defense officials speaking, apparently because a communist newspaper announced it and a Communist''s wife helped with publicity. The reports cover the residences of the person renting the hall, plans for a later meeting and prominent political figures who plan to attend.{1} They go by teletype to the White House, the Vice President, the Attorney General, the Secret Service, State, the CIA and military intelligence. The case, opened May 28, closes June 5, finding no problem.{2}'
+    n: '[[w.sen-church-final-report-book-ii]], 175–76; [[w.sen-church-final-report-book-ii]], 257–58 & n.27; [[w.sen-church-final-report-book-iii]], 245. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: James Adams, testimony, Nov. 19, 1975, *Hearings*, vol. 6, 137–38 (cited by [[w.sen-church-final-report-book-ii]], 175 n.49); Washington Field Office to FBI headquarters, May 28, 1969 (cited by [[w.sen-church-final-report-book-ii]], 175 n.49); Alexandria Field Office to FBI headquarters, June 3 and 5, 1969 (cited by [[w.sen-church-final-report-book-ii]], 175 n.49). Names: Adams. Check: the day of the meeting. Check: the place.'
+    src:
+      c: 0d50100c
+      rows:
+        - 'w.sen-church-final-report-book-ii 175–76: 1'
+        - 'w.sen-church-final-report-book-ii 257–58 & n.27: 1'
+        - 'w.sen-church-final-report-book-iii 245: 2'
     tags: [name:james-b-adams, ok:fields-place]
   - id: cal.1969-05-29.china-leadership
     when: May 29
@@ -1964,6 +2073,15 @@ entries:
       rows:
         - 'w.sen-church-final-report-book-ii 256 & n.22: 1, 2'
         - 'via w.sen-church-final-report-book-ii 256 n.22: 1'
+  - id: cal.1969-05-29.intelligence-2
+    when: May 29
+    date: '1969-05-29'
+    place: washington
+    thread: intelligence
+    also: [press]
+    c: Attorney General Mitchell authorizes a wiretap on a reporter for the London *Sunday Times*.
+    n: '[[w.sen-church-final-report-book-iii]], 326. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to the Attorney General, May 29, 1969 (cited by [[w.sen-church-final-report-book-iii]], 326 n.224). Names: Mitchell. Check: the place.'
+    tags: [name:mitchell-john-n]
   - id: cal.1969-05-30.china-leadership
     when: May 30
     date: '1969-05-30'

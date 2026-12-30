@@ -827,7 +827,7 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: Marlin Johnson, Chicago's agent in charge, outlines to Hoover that a letter to Jeff Fort "may intensify the degree of animosity" between the Blackstone Rangers and the Panthers and lead Fort to retaliate against the Panthers or their leaders.{1} The Rangers are a Chicago gang "to whom violent type activity, shooting, and the like, are second nature"; the aim, "retaliatory action which could disrupt the BPP or lead to reprisals against its leadership."{2}
-    n: '[[w.churchill-cointelpro-papers]], 135–36; [[w.sen-church-final-report-book-iii]], 42, 42 n.169; [[w.sen-church-final-report-book-ii]], 218 & n.48; [[w.sen-church-final-report-book-ii]], 271–72 n.20. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the report dates the Chicago memorandum Jan. 12, 1969. Check: S. Rep. 94-755, bk. II, 271–72 n.20, dates the Chicago memorandum with these words Jan. 18, 1969. To check: SAC, Chicago, to Director, Jan. 10, 1969 (cited by [[w.churchill-cointelpro-papers]], 358 n.89). Names: Hoover, Marlin Johnson, Fort. Check: the Jan. 30 authority cites Chicago''s letter of Jan. 13.'
+    n: '[[w.churchill-cointelpro-papers]], 135–36; [[w.sen-church-final-report-book-iii]], 42, 42 n.169; [[w.sen-church-final-report-book-ii]], 218 & n.48; [[w.sen-church-final-report-book-ii]], 271–72 n.20; [[w.sen-church-final-report-book-iii]], 197. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the report dates the Chicago memorandum Jan. 12, 1969. Check: S. Rep. 94-755, bk. II, 271–72 n.20, dates the Chicago memorandum with these words Jan. 18, 1969. To check: SAC, Chicago, to Director, Jan. 10, 1969 (cited by [[w.churchill-cointelpro-papers]], 358 n.89). Names: Hoover, Marlin Johnson, Fort. Check: the Jan. 30 authority cites Chicago''s letter of Jan. 13.'
     src:
       c: 9cceaf90
       rows:
@@ -837,6 +837,7 @@ entries:
         - 'via w.sen-church-final-report-book-iii 42 n.169b: 2'
         - 'w.sen-church-final-report-book-ii 218 & n.48: 1, 2'
         - 'w.sen-church-final-report-book-ii 271–72 n.20: 1, 2'
+        - 'w.sen-church-final-report-book-iii 197: 1, 2'
     tags: [name:hoover-j-edgar, name:marlin-johnson, name:fort-jeff, state:il, a:place:chicago]
   - id: cal.1969-01-11.transition-and-staff
     when: Jan. 11–12
@@ -998,6 +999,21 @@ entries:
     c: 'De Gaulle thanks Edgar Faure, Minister of Education, for his *Philosophy of a Reform*, the ideas and facts he set out before Parliament: the principle, the beginning; the reform is born and must now be carried out.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Jan. 13, 1969, to Edgar Faure. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Faure. Check: the place.'
     tags: [name:de-gaulle-charles, name:faure-edgar-jean]
+  - id: cal.1969-01-13.black-nationalism
+    when: Jan. 13, evening
+    date: '1969-01-13'
+    place: chicago
+    thread: black-nationalism
+    follows:
+      - cal.1968-12-27.black-nationalism
+    c: 'Chicago. On the radio talk show "Hot Line", Hampton says the Panthers are in the "process of educating the Blackstone Rangers." Fort telephones the program: Hampton has his facts confused, and the Rangers are educating the Panthers.'
+    n: '[[w.sen-church-final-report-book-iii]], 198. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Special Agent to SAC, Chicago, memorandum, Jan. 15, 1969 (cited by [[w.sen-church-final-report-book-iii]], 198 n.52a). Names: Hampton, Rush, Fort.'
+    tags: [name:fred-hampton, name:bobby-rush, name:fort-jeff, state:il, city:chicago]
+    time_range:
+      - 1969-01-14T01:00Z
+      - 1969-01-14T04:00Z
+    time_band: evening
+    time_zone: America/Chicago
   - id: cal.1969-01-14.program
     when: Jan. 14
     date: '1969-01-14'
@@ -1350,8 +1366,23 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition, black-nationalism]
-    c: On the recommendation of the CHAOS chief, the FBI begins giving the CIA names of domestic political radicals and black militants for its mail-opening "Watch List"; after 1969 it sends the CIA names of citizens in domestic protest and violence for investigation abroad as well, and sends like lists to NSA.
-    n: '[[w.sen-church-final-report-book-ii]], 99, 107. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI/CIA liaison agent to D. J. Brennan, memorandum, Jan. 16, 1969 (cited by [[w.sen-church-final-report-book-ii]], 99, 107). Check: the place.'
+    c: On the recommendation of the CHAOS chief, the FBI begins giving the CIA names of domestic political radicals and black militants for its mail-opening "Watch List"; after 1969 it sends the CIA names of citizens in domestic protest and violence for investigation abroad as well, and sends like lists to NSA.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 99, 107; [[w.sen-church-final-report-book-iii]], 521 n.553-554. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI/CIA liaison agent to D. J. Brennan, memorandum, Jan. 16, 1969 (cited by [[w.sen-church-final-report-book-ii]], 99, 107). Check: the place.'
+    src:
+      c: dcc65eda
+      rows:
+        - 'w.sen-church-final-report-book-ii 99, 107: 1'
+        - 'w.sen-church-final-report-book-iii 521 n.553-554: 1'
+  - id: cal.1969-01-16.black-nationalism
+    when: Jan. 16
+    date: '1969-01-16'
+    place: chicago
+    thread: black-nationalism
+    follows:
+      - cal.1969-01-13.black-nationalism
+    c: Hampton says in a public meeting that Fort threatened to blow his head off if he came within Ranger territory.
+    n: '[[w.sen-church-final-report-book-iii]], 198. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Special Agent to SAC, Chicago, memorandum, Jan. 28, 1969 (cited by [[w.sen-church-final-report-book-iii]], 198 n.52c). Names: Hampton, Fort.'
+    tags: [name:fred-hampton, name:fort-jeff, state:il, city:chicago]
   - id: cal.1969-01-17.congress
     when: Jan. 17
     date: '1969-01-17'
@@ -1546,7 +1577,7 @@ entries:
     thread: black-nationalism
     also: [students]
     c: Los Angeles. Alprentice "Bunchy" Carter and Jon Huggins, Black Panther leaders, are shot dead by members of US, George and Joseph Stiner and Claude Hubert, in a classroom in UCLA's Campbell Hall.
-    n: '[[w.churchill-cointelpro-papers]], 133. Made public: at the time, by the press. Names: Carter, Huggins, Stiner, Joseph Stiner, Hubert.'
+    n: '[[w.churchill-cointelpro-papers]], 133; [[w.sen-church-final-report-book-iii]], 190. Made public: at the time, by the press. Names: Carter, Huggins, Stiner, Joseph Stiner, Hubert.'
     tags: [name:alprentice-carter, name:jon-huggins, name:george-stiner, name:joseph-stiner, name:claude-hubert, state:ca, city:los-angeles, a:place:los-angeles]
   - id: cal.1969-01-17.black-nationalism-2
     when: Jan. 17, evening
@@ -1589,6 +1620,14 @@ entries:
     c: George C. Moore writes Sullivan on preventing King's birthday from becoming a national holiday.
     n: '[[w.sen-church-final-report-book-ii]], 223 & n.84. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: George C. Moore to William C. Sullivan, memorandum, Jan. 17, 1969 (cited by [[w.sen-church-final-report-book-ii]], 223 & n.84). See [[cal.1969-03-18.king]]. Names: Moore, Sullivan.'
     tags: [name:moore-george-c, name:sullivan-william-c]
+  - id: cal.1969-01-17.black-nationalism-3
+    when: Jan. 17
+    date: '1969-01-17'
+    place: washington
+    thread: black-nationalism
+    also: [intelligence]
+    c: Headquarters widens the Black Nationalist Photograph Album to photographs of the principal leaders of any black extremist organization, not only those known to travel.
+    n: '[[w.sen-church-final-report-book-iii]], 518 n.538. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to all SACs, memorandum, Jan. 17, 1969 (cited by [[w.sen-church-final-report-book-iii]], 518 n.538). Check: the place.'
   - id: cal.1969-01-18.vietnam-paris
     when: Jan. 18
     date: '1969-01-18'
@@ -2688,6 +2727,20 @@ entries:
     c: 'De Gaulle to Paul Dozois, acting Premier of Quebec, answering a letter of Jan. 16 brought by Cardinal: glad Quebec is sending a government delegation on the date set despite the difficulties; Cardinal and Beaudry have set out its concerns and hopes, notably for relations with France in every field; France will give every help to secure its French future.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Jan. 24, 1969, to Dozois, and 1969 n.12. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Dozois, Cardinal, Beaudry. Check: the place.'
     tags: [name:de-gaulle-charles, name:paul-dozois, name:jean-guy-cardinal, name:jean-paul-beaudry, a:place:quebec, a:polity:fr]
+  - id: cal.1969-01-24.black-nationalism
+    when: Jan. 24
+    date: '1969-01-24'
+    place: chicago
+    thread: black-nationalism
+    also: [intelligence]
+    c: Chicago. An informant says Hampton is to tape a television interview that evening. The FBI tells the Maywood police of an outstanding mob action warrant, to have the Chicago police serve it. Hampton is arrested at the studio before 25 Panthers, which disrupts his appearance. Headquarters later congratulates Chicago on the timing.
+    n: '[[w.sen-church-final-report-book-iii]], 217. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Chicago Field Office to FBI Headquarters, memorandum, Feb. 10, 1969 (cited by [[w.sen-church-final-report-book-iii]], 217 n.142); FBI Headquarters to Chicago Field Office, memorandum, Feb. 20, 1969 (cited by [[w.sen-church-final-report-book-iii]], 217 n.143). Names: Hampton.'
+    tags: [name:fred-hampton, state:il, city:chicago]
+    time_range:
+      - 1969-01-25T01:00Z
+      - 1969-01-25T04:00Z
+    time_band: evening
+    time_zone: America/Chicago
   - id: cal.1969-01-25.china-leadership
     when: Jan. 25
     date: '1969-01-25'
@@ -2993,10 +3046,10 @@ entries:
     place: washington
     thread: black-nationalism
     also: [intelligence]
-    c: 'Hoover authorizes an anonymous letter to Jeff Fort, care of a Presbyterian church, as from "A black brother you don''t know": the Panthers blame him for blocking their way "and there''s supposed to be a hit out for you."{1} The letter is proposed as one that "may intensify ... animosity" and lead the gang''s leader to "take retaliatory action."{2}'
-    n: 'Director to SAC, Chicago, Jan. 30, 1969 (facsimile in [[w.churchill-cointelpro-papers]], 138). [[w.churchill-cointelpro-papers]], 138; [[w.sen-church-final-report-book-iii]], 42, 42 n.169; [[w.sen-church-final-report-book-ii]], 11 n.62, n.65; [[w.sen-church-final-report-book-ii]], 11 n.62; [[w.sen-church-final-report-book-ii]], 218 & n.48. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the report''s text has "blocking their thing.". Names: Hoover, Fort, Hampton. Check: the facsimile names no Hampton; the authors, 135, say the letter warned that Hampton had the "hit."'
+    c: 'Hoover authorizes an anonymous letter to Jeff Fort, care of a Presbyterian church, as from "A black brother you don''t know": the Panthers blame him for blocking their way "and there''s supposed to be a hit out for you."{1} The letter is proposed as one that "may intensify ... animosity" and lead the gang''s leader to "take retaliatory action."{2} An informant in the Panthers also helps keep them and the Rangers divided.{3}'
+    n: 'Director to SAC, Chicago, Jan. 30, 1969 (facsimile in [[w.churchill-cointelpro-papers]], 138). [[w.churchill-cointelpro-papers]], 138; [[w.sen-church-final-report-book-iii]], 42, 42 n.169; [[w.sen-church-final-report-book-ii]], 11 n.62, n.65; [[w.sen-church-final-report-book-ii]], 11 n.62; [[w.sen-church-final-report-book-ii]], 218 & n.48; [[w.sen-church-final-report-book-iii]], 197–98; [[w.sen-church-final-report-book-iii]], 199. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the report''s text has "blocking their thing.". Names: Hoover, Fort, Hampton. Check: the facsimile names no Hampton; the authors, 135, say the letter warned that Hampton had the "hit."'
     src:
-      c: 505bb2e2
+      c: 1adf4ab2
       rows:
         - 'w.churchill-cointelpro-papers 138: 1'
         - 'w.sen-church-final-report-book-iii 42, 42 n.169: 1'
@@ -3004,6 +3057,8 @@ entries:
         - 'w.sen-church-final-report-book-ii 11 n.62, n.65: 1'
         - 'w.sen-church-final-report-book-ii 11 n.62: 2'
         - 'w.sen-church-final-report-book-ii 218 & n.48: 1, 2'
+        - 'w.sen-church-final-report-book-iii 197–98: 1, 2'
+        - 'w.sen-church-final-report-book-iii 199: 3'
     gloss:
       title: Commentary
       text:
@@ -3018,6 +3073,15 @@ entries:
     c: 'Headquarters widens the program against the Black Panther Party to more offices: with Bobby Seale purging members, police informers among them, as the party seeks a better image, they are to plant further suspicion of disloyalty among its ranking officials.'
     n: '[[w.sen-church-final-report-book-iii]], 22 & nn.96-97. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to all SACs, Jan. 30, 1969 (cited by [[w.sen-church-final-report-book-iii]], 22 & nn.96-97). See [[cal.1967-08-25.black-nationalism]]. Names: Seale. Check: the place.'
     tags: [name:seale-bobby, city:washington]
+  - id: cal.1969-01-30.black-nationalism-3
+    when: Jan. 30
+    date: '1969-01-30'
+    place: washington
+    thread: black-nationalism
+    also: [intelligence]
+    c: Headquarters approves an anonymous letter to the leader of the Mau Maus, a Chicago youth gang, whom Chicago learned in December planned to complain to national Panther headquarters of the local leaders. It calls them self-seeking "sweethearts," says one has "worked for the man," and ends "Don't give up brothers."
+    n: '[[w.sen-church-final-report-book-iii]], 199. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Chicago Field Office to FBI Headquarters, memorandum, Dec. 30, 1968 (cited by [[w.sen-church-final-report-book-iii]], 199 n.58); FBI Headquarters to Chicago Field Office, memorandum, Jan. 30, 1969 (cited by [[w.sen-church-final-report-book-iii]], 199 n.59).'
+    tags: [state:il, city:chicago]
   - id: cal.1969-01-31.china-leadership
     when: Jan. 31
     date: '1969-01-31'
@@ -5924,13 +5988,15 @@ entries:
     date: '1969'
     thread: intelligence
     also: [press]
-    c: On the ground of finding the source of leaks, the FBI installs seventeen wiretaps on executive officials and newsmen, three without even a claim of national security and two kept on men who leave government to advise Muskie; the records are kept apart, some taps begun before the Attorney General authorizes them or run past the period for renewal.{1} None is reauthorized by the Attorney General, though ten run longer than 90 days, and the last four requests give no national security ground.{2}
-    n: '[[w.sen-church-final-report-book-ii]], 122, 125; [[w.sen-church-final-report-book-ii]], 207–8. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: W. C. Sullivan to DeLoach, memorandum, May 11, 1969; House Judiciary Committee report, Aug. 20, 1974, 146–54; Muskie testimony, Sept. 10, 1973 (cited by [[w.sen-church-final-report-book-ii]], 122, 125). Names: Muskie.'
+    c: On the ground of finding the source of leaks, the FBI installs seventeen wiretaps on executive officials and newsmen, three without even a claim of national security and two kept on men who leave government to advise Muskie; the records are kept apart, some taps begun before the Attorney General authorizes them or run past the period for renewal.{1} None is reauthorized by the Attorney General, though ten run longer than 90 days, and the last four requests give no national security ground.{2} Told they are too sensitive for copies, the Bureau keeps one, outside its ELSUR index.{3}
+    n: '[[w.sen-church-final-report-book-ii]], 122, 125; [[w.sen-church-final-report-book-ii]], 207–8; [[w.sen-church-final-report-book-iii]], 323–27, 337, 343; [[w.sen-church-final-report-book-iii]], 343. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: W. C. Sullivan to DeLoach, memorandum, May 11, 1969; House Judiciary Committee report, Aug. 20, 1974, 146–54; Muskie testimony, Sept. 10, 1973 (cited by [[w.sen-church-final-report-book-ii]], 122, 125). Names: Muskie.'
     src:
-      c: 7b37ecbf
+      c: be73c29b
       rows:
         - 'w.sen-church-final-report-book-ii 122, 125: 1'
         - 'w.sen-church-final-report-book-ii 207–8: 2'
+        - 'w.sen-church-final-report-book-iii 323–27, 337, 343: 1, 2'
+        - 'w.sen-church-final-report-book-iii 343: 3'
     gloss:
       title: Commentary
       text:
@@ -6010,3 +6076,57 @@ entries:
     c: Under Nixon, the Bureau's INLET program of short intelligence summaries for the White House is used on one occasion to report a purely personal relationship between an entertainer and a subject of an FBI domestic intelligence investigation.
     n: '[[w.sen-church-final-report-book-ii]], 238 & n.84. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Staff memorandum, Review of INLET letters, Nov. 18, 1975 (cited by [[w.sen-church-final-report-book-ii]], 238 & n.84). Names: Nixon. Check: the date of the occasion.'
     tags: [name:nixon-richard-m]
+  - id: cal.1969.intelligence-23
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: intelligence
+    also: [press]
+    c: By a Washington Field Office supervisor's account in 1975, his monitors on "national security" taps work in pairs on eight-hour shifts, tape every call and type daily logs, sex life and drug use usually included; he tells them to try to put at least one item in each day's log.
+    n: '[[w.sen-church-final-report-book-iii]], 304–5. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Special Agent deposition, Halperin v. Kissinger, Apr. 7, 1975, 38–45, 58–59 (cited by [[w.sen-church-final-report-book-iii]], 304 n.109–111, 305 n.112). Check: the years; the account is from the Halperin litigation, of taps of 1969–71. Check: the place.'
+  - id: cal.1969.intelligence-26
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: intelligence
+    also: [black-nationalism]
+    c: The FBI wiretaps the Black Panther Party and one of its leaders, on the ground of possible violence; both taps continue into 1970.
+    n: '[[w.sen-church-final-report-book-iii]], 319. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to the Attorney General, Mar. 20 and Oct. 7, 1969 (cited by [[w.sen-church-final-report-book-iii]], 319 n.177). Names: Hoover. Check: the place.'
+    tags: [name:hoover-j-edgar]
+  - id: cal.1969.intelligence-27
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: intelligence
+    also: [students]
+    c: The FBI wiretaps and bugs a "New Left Campus Group"; the wiretap continues into 1970.
+    n: '[[w.sen-church-final-report-book-iii]], 320. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI to the Senate Select Committee, letter (attachment), Oct. 23, 1975 (cited by [[w.sen-church-final-report-book-iii]], 320 n.186). Check: the place.'
+  - id: cal.1969.intelligence-28
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: intelligence
+    c: The FBI Manual's Klan instructions are broadened to "include full details concerning the speeches made at the rallies or demonstrations, as well as the identities of the speakers."
+    n: '[[w.sen-church-final-report-book-iii]], 474 n.391. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Manual, Section 122 (1969), 2 (cited by [[w.sen-church-final-report-book-iii]], 474 n.391). Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the FBI gradually widened its Klan intelligence beyond information on possible violence; by 1971 its program left the field virtually unlimited discretion and required agents to report lawful political speeches ([[w.sen-church-final-report-book-iii]], 474).'
+  - id: cal.1969.intelligence-29
+    when: 1969, early
+    date: '1969'
+    at: before 1969-02-25
+    place: washington
+    thread: intelligence
+    also: [war-opposition, black-nationalism]
+    c: The FBI prepares "Youth in Rebellion," a "comprehensive document on new left and black extremist activities" reviewing the movements' "worldwide ramifications" and their effect on the country's internal security.
+    n: '[[w.sen-church-final-report-book-iii]], 508 n.500. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI SAC Letter No. 69-14, Feb. 25, 1969 (cited by [[w.sen-church-final-report-book-iii]], 508 n.500). Check: the place.'
+  - id: cal.1969.intelligence-30
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: Charles D. Brennan later tells the Committee that the FBI "never developed any information" that communists abroad financed the antiwar movement, that he thought its activists "credit card revolutionaries" with ample money, and that the White House kept asking about foreign funding.
+    n: '[[w.sen-church-final-report-book-iii]], 523–24 n.559-561. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: C. D. Brennan testimony, Sept. 25, 1975, Hearings, vol. 2, 104–07 (cited by [[w.sen-church-final-report-book-iii]], 524 n.560-561); C. D. Brennan deposition, Sept. 23, 1975, 4 (cited by [[w.sen-church-final-report-book-iii]], 523 n.559). Names: Charles D. Brennan. Check: the place.'
+    tags: [name:charles-d-brennan]

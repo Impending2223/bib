@@ -1055,8 +1055,13 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition, students]
-    c: 'Field offices are told the New Left is a "subversive force dedicated to destroying our traditional values," with no definable ideology: inquiry into members'' statements, writings and leadership may show "rejection of law and order," and such persons go on the Security Index; mere dissent and antiwar sentiment are not themselves grounds.'
-    n: '[[w.sen-church-final-report-book-ii]], 72. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 68-21, Apr. 2, 1968 (cited by [[w.sen-church-final-report-book-ii]], 72). Check: the place.'
+    c: 'Field offices are told the New Left is a "subversive force dedicated to destroying our traditional values," with no definable ideology: inquiry into members'' statements, writings and leadership may show "rejection of law and order," and such persons go on the Security Index; mere dissent and antiwar sentiment are not themselves grounds.{1}'
+    n: '[[w.sen-church-final-report-book-ii]], 72; [[w.sen-church-final-report-book-iii]], 507 n.498. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 68-21, Apr. 2, 1968 (cited by [[w.sen-church-final-report-book-ii]], 72). Check: the place.'
+    src:
+      c: e6fdc082
+      rows:
+        - 'w.sen-church-final-report-book-ii 72: 1'
+        - 'w.sen-church-final-report-book-iii 507 n.498: 1'
   - id: cal.1968-04-03.vietnam
     when: Apr. 3
     date: '1968-04-03'
@@ -7452,6 +7457,16 @@ entries:
         - 'w.hsca-final-report 445: all'
         - 'via w.hsca-final-report 445 n.108: all'
     tags: [name:ray-james-earl]
+  - id: cal.1968-04-22.antisubversion
+    when: Apr. 22
+    date: '1968-04-22'
+    place: washington
+    thread: antisubversion
+    also: [intelligence]
+    follows:
+      - cal.1968-02-26.antisubversion
+    c: 'At a conference of the FBI and the Internal Security Division, they decide to widen Item D of the Security Index criteria to take in the President-approved definition of a "dangerous individual": anyone reasonably believed likely to commit or conspire in espionage, sabotage or interference with government.'
+    n: '[[w.sen-church-final-report-book-iii]], 514 n.524. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: C. D. Brennan to W. C. Sullivan, memorandum, Apr. 30, 1968 (cited by [[w.sen-church-final-report-book-iii]], 515 n.524). The order: after [[cal.1968-02-26.antisubversion]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 514). Check: the place.'
   - id: cal.1968-04-23.elections-1968
     when: Apr. 23
     date: '1968-04-23'
@@ -7895,6 +7910,17 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 253–54 (Apr. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 253–54 (2016). Names: Brezhnev, Gromyko, Gomułka, Chervonenko, Rusakov, A. I. Mikoyan, Tsedenbal, Shauro, Shchelokov, Masherov, Ryabikov, B. S. Burkov, O. Honchar, G. A. Zhukova, Kholostyakov, I. T. Novikov, L. V. Shepeleva. See [[cal.1968-04-22.soviet-union-leadership]].'
     tags: [polity:ussr, name:brezhnev-leonid, name:gromyko-andrei, name:gomulka-wladyslaw, name:chervonenko-stepan-v, name:rusakov, name:mikoyan-anastas, name:tsedenbal, name:shauro, name:shchelokov, name:masherov, name:ryabikov, name:burkov, name:honchar, name:g-a-zhukova, name:kholostyakov, name:i-t-novikov, name:l-v-shepeleva, vis:only:ussr, name:gomu-ka-w-adys-aw, a:place:warsaw, a:place:prague, a:place:ulan-bator]
     time_zone: Europe/Moscow
+  - id: cal.1968-04-24.intelligence
+    when: Apr. 24
+    date: '1968-04-24'
+    place: washington
+    thread: intelligence
+    also: [war-opposition, elections-1968-chicago]
+    follows:
+      - cal.1968-03-22.intelligence-2
+    c: Hoover again asks Attorney General Clark for a wiretap on the National Mobilization office, which goes unsigned.
+    n: '[[w.sen-church-final-report-book-iii]], 349. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to the Attorney General, Apr. 24, 1968 (cited by [[w.sen-church-final-report-book-iii]], 349 n.372). Names: Hoover, Clark. Check: the place.'
+    tags: [name:hoover-j-edgar, name:clark-ramsey]
   - id: cal.1968-04-25.transition-and-staff
     when: Apr. 25
     date: '1968-04-25'
@@ -10394,16 +10420,28 @@ entries:
     place: washington
     thread: intelligence
     also: [civil-rights-the-executive]
-    c: 'Field offices are told to investigate "white militant groups," those known to sponsor demonstrations against integration and busing among them: as soon as one forms, informants and established sources are to find its aims, leaders, membership and militancy.'
-    n: '[[w.sen-church-final-report-book-ii]], 72; [[w.sen-church-final-report-book-ii]], 173, 178. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 68-25, Apr. 30, 1968 (cited by [[w.sen-church-final-report-book-ii]], 72). Check: the place.'
+    c: 'Field offices are told to investigate "white militant groups," those known to sponsor demonstrations against integration and busing among them: as soon as one forms, informants and established sources are to find its aims, leaders, membership and militancy.{1}'
+    n: '[[w.sen-church-final-report-book-ii]], 72; [[w.sen-church-final-report-book-ii]], 173, 178; [[w.sen-church-final-report-book-iii]], 474–75 n.393. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 68-25, Apr. 30, 1968 (cited by [[w.sen-church-final-report-book-ii]], 72). Check: the place.'
+    src:
+      c: 20be334f
+      rows:
+        - 'w.sen-church-final-report-book-ii 72: 1'
+        - 'w.sen-church-final-report-book-ii 173, 178: 1'
+        - 'w.sen-church-final-report-book-iii 474–75 n.393: 1'
   - id: cal.1968-04-30.antisubversion
     when: Apr. 30
     date: '1968-04-30'
     place: washington
     thread: antisubversion
     also: [intelligence]
-    c: C. D. Brennan proposes to W. C. Sullivan bringing the Security Index into line with the Emergency Detention Act, with a "dangerous individual" defined to include anyone likely to conspire in acts interfering with the effective operation of national, state or local governments, and top priority to leaders of "anarchistic groups" for their "anarchistic tendencies."
-    n: '[[w.sen-church-final-report-book-ii]], 91–92. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: C. D. Brennan to W. C. Sullivan, memorandum, Apr. 30, 1968 (cited by [[w.sen-church-final-report-book-ii]], 91–92). Names: Charles D. Brennan, Sullivan. Check: the place.'
+    c: 'C. D. Brennan proposes to W. C. Sullivan bringing the Security Index into line with the Emergency Detention Act, with a "dangerous individual" defined to include anyone likely to conspire in acts interfering with the effective operation of national, state or local governments, and top priority to leaders of "anarchistic groups" for their "anarchistic tendencies."{1} He sets three priorities: first top leaders of subversive and anarchist groups, the most violent and the specially trained; then second-level leaders; last the rank and file.{2}'
+    n: '[[w.sen-church-final-report-book-ii]], 91–92; [[w.sen-church-final-report-book-iii]], 514–15 n.524; [[w.sen-church-final-report-book-iii]], 477 n.399, n.401. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: C. D. Brennan to W. C. Sullivan, memorandum, Apr. 30, 1968 (cited by [[w.sen-church-final-report-book-ii]], 91–92). Names: Charles D. Brennan, Sullivan. Check: the place.'
+    src:
+      c: c834f0a5
+      rows:
+        - 'w.sen-church-final-report-book-ii 91–92: 1'
+        - 'w.sen-church-final-report-book-iii 514–15 n.524: 2'
+        - 'w.sen-church-final-report-book-iii 477 n.399, n.401: 1, 2'
     gloss:
       title: Commentary
       text:
@@ -10414,9 +10452,10 @@ entries:
     date: 1968-04
     thread: intelligence
     c: The FBI makes a surreptitious entry, apparently unauthorized, directed at a "domestic subversive target."
-    n: '[[w.sen-church-final-report-book-ii]], 111. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI memorandum to the Select Committee, Feb. 23, 1975 (cited by [[w.sen-church-final-report-book-ii]], 111).'
+    n: '[[w.sen-church-final-report-book-ii]], 111; [[w.sen-church-final-report-book-iii]], 365. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI memorandum to the Select Committee, Feb. 23, 1975 (cited by [[w.sen-church-final-report-book-ii]], 111).'
     src:
       c: ace1a8e5
       rows:
         - 'w.sen-church-final-report-book-ii 111: all'
         - 'via w.sen-church-final-report-book-ii 111 n.531: all'
+        - 'w.sen-church-final-report-book-iii 365: all'

@@ -8476,6 +8476,15 @@ entries:
     c: Adenauer speaks at the University of Madrid on the nonproliferation treaty, in words Kiesinger later tells McGhee he regrets.
     n: '[FRUS 1964–68, XV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v15/d200) (n.4). Made public: FRUS 1964–68, XV (1999). To check: Konrad Adenauer, Reden, 1917–67, ed. H. Schwarz (1975), 484–91 (cited by FRUS 1964–68, XV, doc. 200 n.4). See [[cal.1967-02.west-germany]]. Names: Adenauer, Kiesinger, McGhee.'
     tags: [name:adenauer-konrad, name:kiesinger-kurt-georg, name:mcghee-george-c, a:place:madrid]
+  - id: cal.1967-02-16.intelligence
+    when: Feb. 16
+    date: '1967-02-16'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: Hoover testifies to the House Appropriations Committee with 38 warrantless FBI electronic surveillances in operation; on Mar. 13 there are 42.
+    n: '[[w.sen-church-final-report-book-iii]], 302. To check: FBI to the Senate Select Committee, letter, June 9, 1975 (cited by [[w.sen-church-final-report-book-iii]], 302 n.). Names: Hoover. Check: the place.'
+    tags: [name:hoover-j-edgar]
   - id: cal.1967-02-17.assassination
     when: Feb. 17
     date: '1967-02-17'
@@ -9776,13 +9785,14 @@ entries:
     also: [civil-disorders]
     follows:
       - cal.1967-02-18.crime-and-hijacking
-    c: The President's Crime Commission urges police not to answer disorder in the course of demonstrations with too much force but to plan for "a true riot situation," with procedures to acquire and channel intelligence to "those who need it."
-    n: '[[w.sen-church-final-report-book-ii]], 77. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: *The Challenge of Crime in a Free Society* (1967), 118–19 (cited by [[w.sen-church-final-report-book-ii]], 77). The order: after [[cal.1967-02-18.crime-and-hijacking]], the same report ([[w.sen-church-final-report-book-ii]], 77). Check: the place.'
+    c: The President's Crime Commission urges police not to answer disorder in the course of demonstrations with too much force but to plan for "a true riot situation," with procedures to acquire and channel intelligence to "those who need it."{1} Katzenbach had turned to the commission after the disorders of 1965–66, and it held a conference with police and National Guard officials.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 77; [[w.sen-church-final-report-book-iii]], 494 n.468. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: *The Challenge of Crime in a Free Society* (1967), 118–19 (cited by [[w.sen-church-final-report-book-ii]], 77). The order: after [[cal.1967-02-18.crime-and-hijacking]], the same report ([[w.sen-church-final-report-book-ii]], 77). Check: the place.'
     src:
-      c: ea8d76a0
+      c: c9bda37e
       rows:
-        - 'w.sen-church-final-report-book-ii 77: all'
-        - 'via w.sen-church-final-report-book-ii 77 n.330: all'
+        - 'w.sen-church-final-report-book-ii 77: 1'
+        - 'via w.sen-church-final-report-book-ii 77 n.330: 1'
+        - 'w.sen-church-final-report-book-iii 494 n.468: 2'
   - id: cal.1967-02-19.elections-1968
     when: Feb. 19
     date: '1967-02-19'
@@ -10941,6 +10951,22 @@ entries:
     c: 'Brezhnev is at Zavidovo; the mail is sent there. Telephoned him: Matskevich, Shitikov (Khabarovsk), Ustinov; Samoteikin and Ryabenko telephone from Zavidovo.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (Feb. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 174 (2016). Names: Brezhnev, Matskevich, Shitikov, Ustinov, Samoteikin, Ryabenko.'
     tags: [polity:ussr, name:brezhnev-leonid, name:matskevich-vladimir-v, name:shitikov, name:ustinov-dmitriy-f, name:ye-m-samoteikin, name:a-ya-ryabenko, vis:only:ussr, a:place:zavidovo, a:place:khabarovsk]
+  - id: cal.1967-02-21.intelligence
+    when: Feb. 21
+    date: '1967-02-21'
+    place: washington
+    thread: intelligence
+    also: [students]
+    c: With the CIA's tie to the National Student Association exposed, headquarters warns that the controversy could focus attention on the Bureau's investigation of student groups, and orders campus investigations "most discreet and circumspect".{2} Approval is needed before investigating anyone connected with an institution of learning or developing a student or faculty informant, and contacts are to be made off campus.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-iii]], 256–57; [[w.sen-church-final-report-book-iii]], 485–86 n.442. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: SAC Letter 67-13, Feb. 21, 1967 (cited by [[w.sen-church-final-report-book-iii]], 256 n.154, 257 nn.155-56).'
+    src:
+      c: 25e43718
+      rows:
+        - 'w.sen-church-final-report-book-iii 256–57: 2, 3'
+        - 'w.sen-church-final-report-book-iii 485–86 n.442: 2'
   - id: cal.1967-02-22.vietnam
     when: Feb. 22
     date: '1967-02-22'

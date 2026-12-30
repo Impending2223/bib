@@ -4651,9 +4651,21 @@ entries:
     place: washington
     thread: intelligence
     also: [antisubversion]
-    c: President Kennedy by confidential order, National Security Action Memorandum 161, shifts supervision of the Interdepartmental Intelligence Conference from the National Security Council to the Attorney General.
-    n: '[[w.sen-church-final-report-book-ii]], 45, 46; [[w.sen-church-final-report-book-ii]], 268 & n.2. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: National Security Action Memorandum 161, "U.S. Internal Security Programs," June 9, 1962 (cited by [[w.sen-church-final-report-book-ii]], 46 n.119). Names: Kennedy, Robert Kennedy.'
-    tags: [name:kennedy-john-f, name:kennedy-robert-f]
+    c: President Kennedy by confidential order, National Security Action Memorandum 161, shifts supervision of the Interdepartmental Intelligence Conference from the National Security Council to the Attorney General.{1} He issues no public statement on FBI authority like Roosevelt's, Truman's and Eisenhower's.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 45, 46; [[w.sen-church-final-report-book-ii]], 268 & n.2; [[w.sen-church-final-report-book-iii]], 464 & n.366; [[w.sen-church-final-report-book-iii]], 458 & n.337; [[w.sen-church-final-report-book-iii]], 464. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: National Security Action Memorandum 161, "U.S. Internal Security Programs," June 9, 1962 (cited by [[w.sen-church-final-report-book-ii]], 46 n.119). Names: Kennedy, Robert Kennedy, Eisenhower.'
+    src:
+      c: b66e7334
+      rows:
+        - 'w.sen-church-final-report-book-ii 45, 46: 1'
+        - 'w.sen-church-final-report-book-ii 268 & n.2: 1'
+        - 'w.sen-church-final-report-book-iii 464 & n.366: 1'
+        - 'w.sen-church-final-report-book-iii 458 & n.337: 1'
+        - 'w.sen-church-final-report-book-iii 464: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the Kennedy administration makes no change in the vague mandate for domestic intelligence and merely places formal control in the Attorney General ([[w.sen-church-final-report-book-iii]], 464).'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:eisenhower-dwight-d]
   - id: cal.1962-06-10.opinion-5
     when: June 10
     date: '1962-06-10'
@@ -7263,7 +7275,7 @@ entries:
     thread: intelligence
     also: [congress, sugar]
     c: An FBI memorandum from the sugar wiretaps reports that a lobbyist "mentioned he is working on the Senate and has the Republicans all lined up," and had seen two more House Agriculture Committee members, one "dead set against us" who may reconsider, the other neutral and who "may vote for us."
-    n: '[[w.sen-church-final-report-book-ii]], 233–34 & nn.44-45. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI memorandum, June 15, 1962 (cited by [[w.sen-church-final-report-book-ii]], 233–34 & nn.44-45).'
+    n: '[[w.sen-church-final-report-book-ii]], 233–34 & nn.44-45; [[w.sen-church-final-report-book-iii]], 346. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI memorandum, June 15, 1962 (cited by [[w.sen-church-final-report-book-ii]], 233–34 & nn.44-45).'
   - id: cal.1962-06-16.defense
     when: June 16
     date: '1962-06-16'
@@ -12743,17 +12755,19 @@ entries:
     also: [robert-kennedy, congress]
     follows:
       - cal.1962-06.intelligence
-    c: Hoover sends Attorney General Robert Kennedy a memorandum, and Kennedy approves wiretaps on the office telephone of a Washington law firm's attorney believed to be the foreign country's agent and on the residence of the House Agriculture Committee's clerk.{3} The clerk's tap, a month long, yields nothing of value; the attorney's apparently runs three months.{4} The attorney's tap covers ten telephone lines of his law firm.{2}
+    c: Hoover sends Attorney General Robert Kennedy a memorandum, and Kennedy approves wiretaps on the office telephone of a Washington law firm's attorney believed to be the foreign country's agent and on the residence of the House Agriculture Committee's clerk.{3} The clerk's tap, a month long, yields nothing of value; the attorney's apparently runs three months.{4} The attorney's tap covers ten telephone lines of his law firm.{2} Kennedy approves them July 9; they go in about a week later.{5}
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.sen-church-final-report-book-ii]], 9, 64; [[w.sen-church-final-report-book-ii]], 201. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to the Attorney General, June 26, 1962 (cited by [[w.sen-church-final-report-book-ii]], 9 n.51, 64 n.261). Names: Hoover, Robert Kennedy. Check: the day of the approval. Check: the report calls the target "an attorney" on p. 64 and a "Washington law firm" on p. 9.'
+    n: '[[w.sen-church-final-report-book-ii]], 9, 64; [[w.sen-church-final-report-book-ii]], 201; [[w.sen-church-final-report-book-iii]], 330, 340; [[w.sen-church-final-report-book-iii]], 330. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to the Attorney General, June 26, 1962 (cited by [[w.sen-church-final-report-book-ii]], 9 n.51, 64 n.261). Names: Hoover, Robert Kennedy, Kennedy. Check: the day of the approval. Check: the report calls the target "an attorney" on p. 64 and a "Washington law firm" on p. 9.'
     src:
-      c: cf2c2dff
+      c: c95a4a34
       rows:
         - 'w.sen-church-final-report-book-ii 9, 64: 3, 4'
         - 'w.sen-church-final-report-book-ii 201: 2'
         - 'via w.sen-church-final-report-book-ii 64 n.261: 3'
+        - 'w.sen-church-final-report-book-iii 330, 340: 3, 4, 2'
+        - 'w.sen-church-final-report-book-iii 330: 5'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f, a:place:washington]
   - id: cal.1962-06-27.court
     when: June 27
@@ -14985,10 +14999,20 @@ entries:
     follows:
       - cal.1961-04-14.intelligence
     c: The FBI reopens the sugar inquiry on learning that representatives of the same foreign country may again be influencing Congress on an amendment to the sugar quota law.{1} The reopened inquiry runs three months.{2}
-    n: '[[w.sen-church-final-report-book-ii]], 64; [[w.sen-church-final-report-book-ii]], 227 & n.8. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: FBI letterhead memoranda, June 15, 18 and 19, 1962 (cited by [[w.sen-church-final-report-book-ii]], 64 n.260). Check: the country, not named.'
+    n: '[[w.sen-church-final-report-book-ii]], 64; [[w.sen-church-final-report-book-ii]], 227 & n.8; [[w.sen-church-final-report-book-iii]], 330. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: FBI letterhead memoranda, June 15, 18 and 19, 1962 (cited by [[w.sen-church-final-report-book-ii]], 64 n.260). Check: the country, not named.'
     src:
       c: 5ab1df6b
       rows:
         - 'w.sen-church-final-report-book-ii 64: 1, 2'
         - 'w.sen-church-final-report-book-ii 227 & n.8: 1, 2'
         - 'via w.sen-church-final-report-book-ii 64 n.260: 1'
+        - 'w.sen-church-final-report-book-iii 330: 1, 2'
+  - id: cal.1962-06.intelligence-2
+    when: June
+    date: 1962-06
+    place: washington
+    thread: intelligence
+    also: [sugar, robert-kennedy]
+    c: For each new wiretap in the sugar inquiry, the FBI suspends intelligence coverage of some other establishment, so as not to raise the total of technical installations in operation.
+    n: '[[w.sen-church-final-report-book-iii]], 301. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. R. Wannall to W. C. Sullivan, June 25, 1962, quoting a memorandum of June 21 (cited by [[w.sen-church-final-report-book-iii]], 301 n.94). Names: Wannall, Sullivan. Check: the place.'
+    tags: [name:w-raymond-wannall, name:sullivan-william-c]

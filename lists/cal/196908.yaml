@@ -41,14 +41,15 @@ entries:
     date: '1969-08-01'
     place: washington
     thread: intelligence
-    c: A White House speech writer, overheard on an existing tap agreeing to give a reporter background on a Presidential speech on domestic revenue sharing and welfare reform, is made a target.
-    n: '[[w.sen-church-final-report-book-ii]], 207–8; [[w.sen-church-final-report-book-ii]], 231 & n.33. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from W. C. Sullivan to C. D. DeLoach, Aug. 1, 1969 (cited by [[w.sen-church-final-report-book-ii]], 208 n.122). Names: Sullivan, DeLoach. Check: the day the tap began. Check: the place.'
+    c: A White House speech writer, overheard on an existing tap agreeing to give a reporter background on a Presidential speech on domestic revenue sharing and welfare reform, is made a target.{1} The White House asks for this tap directly.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 207–8; [[w.sen-church-final-report-book-ii]], 231 & n.33; [[w.sen-church-final-report-book-iii]], 337. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from W. C. Sullivan to C. D. DeLoach, Aug. 1, 1969 (cited by [[w.sen-church-final-report-book-ii]], 208 n.122). Names: Sullivan, DeLoach. Check: the day the tap began. Check: the place.'
     src:
-      c: 7a3c2bea
+      c: 7b3b04ef
       rows:
-        - 'w.sen-church-final-report-book-ii 207–8: all'
-        - 'w.sen-church-final-report-book-ii 231 & n.33: all'
-        - 'via w.sen-church-final-report-book-ii 231 n.33: all'
+        - 'w.sen-church-final-report-book-ii 207–8: 1'
+        - 'w.sen-church-final-report-book-ii 231 & n.33: 1'
+        - 'via w.sen-church-final-report-book-ii 231 n.33: 1'
+        - 'w.sen-church-final-report-book-iii 337: 1, 2'
     tags: [name:sullivan-william-c, name:deloach-cartha]
   - id: cal.1969-08-02.soviet-union-leadership
     when: Aug. 2
@@ -525,6 +526,14 @@ entries:
     c: Brezhnev is at Yalta; a packet of documents is sent him.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 355 (Aug. 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 355 (2016). Names: Brezhnev.'
     tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, a:place:yalta]
+  - id: cal.1969-08-13.intelligence
+    when: Aug. 13
+    date: '1969-08-13'
+    place: washington
+    thread: intelligence
+    also: [court]
+    c: By an FBI SAC Letter, agents on warrantless surveillances too are to shut off the equipment when a client and attorney begin to talk of a "pending criminal case."
+    n: '[[w.sen-church-final-report-book-iii]], 340–41. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: SAC Letter, Aug. 13, 1969 (cited by [[w.sen-church-final-report-book-iii]], 341 n.325). Check: the letter is cited as an example of the practice. Check: the place.'
   - id: cal.1969-08-14.vietnam-hanoi
     when: Aug. 14
     date: '1969-08-14'
@@ -556,7 +565,7 @@ entries:
     place: san-diego
     thread: black-nationalism
     c: San Diego. Panther Sylvester Bell is shot dead by US gunmen.
-    n: '[[w.churchill-cointelpro-papers]], 135. Made public: at the time, by the press. Names: Bell.'
+    n: '[[w.churchill-cointelpro-papers]], 135. Made public: at the time, by the press. Check: the report, 192, citing a Panther bulletin, has two Panthers wounded Aug. 14 and Bell killed the next day, Aug. 15. Names: Bell.'
     tags: [name:sylvester-bell, state:ca, a:place:san-diego]
   - id: cal.1969-08-15.china-leadership
     when: Aug. 15
@@ -762,8 +771,14 @@ entries:
     date: '1969-08-19'
     place: washington
     thread: intelligence
-    c: Field offices are told to get intelligence on "situations having a potential for violence" by "in-depth liaison with local law enforcement agencies," the FBI relying on local police instead of recruiting student informants.
-    n: '[[w.sen-church-final-report-book-ii]], 78. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 69-44, Aug. 19, 1969 (cited by [[w.sen-church-final-report-book-ii]], 78). Check: the place.'
+    c: Field offices are told to get intelligence on "situations having a potential for violence" by "in-depth liaison with local law enforcement agencies," the FBI relying on local police instead of recruiting student informants.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 78; [[w.sen-church-final-report-book-iii]], 258; [[w.sen-church-final-report-book-iii]], 509 n.505. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Letter 69-44, Aug. 19, 1969 (cited by [[w.sen-church-final-report-book-ii]], 78). Check: the place.'
+    src:
+      c: 2128e3c3
+      rows:
+        - 'w.sen-church-final-report-book-ii 78: 1'
+        - 'w.sen-church-final-report-book-iii 258: 1'
+        - 'w.sen-church-final-report-book-iii 509 n.505: 1'
   - id: cal.1969-08-20.china
     when: Aug. 20
     date: '1969-08-20'
@@ -798,12 +813,13 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: San Diego reports to Hoover that the Panthers' breakfast program is floundering and suspended, an anonymous call to the bishop about a priest who lent church rooms a factor; that shootings, beatings and unrest persist; and that, after the killing of Panther Sylvester Bell, a new cartoon is planned to keep the rift with US.{1} By the Committee, the bishop of a priest who let the Panthers use the church for breakfasts gets an anonymous letter as well as three anonymous calls, and the priest is transferred shortly after.{2}
-    n: 'Excerpt in facsimile, [[w.churchill-cointelpro-papers]], 133. [[w.churchill-cointelpro-papers]], 133, 135; [[w.sen-church-final-report-book-iii]], 56, 56 n.223. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: Memorandum from FBI Headquarters to San Diego Field Office, Sept. 11, 1969 (cited by [[w.sen-church-final-report-book-iii]], 56 n.223). Names: Hoover, Bell. Check: the priest is Father Frank Curran by the authors, 159.'
+    n: 'Excerpt in facsimile, [[w.churchill-cointelpro-papers]], 133. [[w.churchill-cointelpro-papers]], 133, 135; [[w.sen-church-final-report-book-iii]], 56, 56 n.223; [[w.sen-church-final-report-book-iii]], 191–93, 192 nn.29-33. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the report, 192 nn.31-33, takes the shootings and beatings passage and the new cartoon from San Diego''s memorandum of Sept. 18, 1969. To check: Memorandum from FBI Headquarters to San Diego Field Office, Sept. 11, 1969 (cited by [[w.sen-church-final-report-book-iii]], 56 n.223). Names: Hoover, Bell. Check: the priest is Father Frank Curran by the authors, 159.'
     src:
       c: 69b86c6f
       rows:
         - 'w.churchill-cointelpro-papers 133, 135: 1'
         - 'w.sen-church-final-report-book-iii 56, 56 n.223: 2'
+        - 'w.sen-church-final-report-book-iii 191–93, 192 nn.29-33: 1, 2'
     tags: [name:hoover-j-edgar, name:sylvester-bell, state:ca, a:place:san-diego]
   - id: cal.1969-08-21.china-leadership
     when: Aug. 21 or 22
@@ -1318,6 +1334,15 @@ entries:
         - 'w.churchill-cointelpro-papers 377 n.126: 2, 3'
         - 'via w.churchill-cointelpro-papers 377 n.126: 2'
     tags: [name:bill-ayers, city:cleveland, a:place:cleveland]
+  - id: cal.1969-08-29.black-nationalism
+    when: Aug. 29
+    date: '1969-08-29'
+    place: san-diego
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'San Diego asks to place three anonymous telephone calls, as from parishioners, to the Auxiliary Bishop on Father Frank Curran, whose church serves the Panthers'' breakfasts: two to urge his removal as pastor, one to threaten suspension of support. San Diego also sends the Bishop an anonymous letter on the priest''s activities.'
+    n: '[[w.sen-church-final-report-book-iii]], 210. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: San Diego Field Office to FBI Headquarters, memorandum, Aug. 29, 1969 (cited by [[w.sen-church-final-report-book-iii]], 210 nn.115, 116). Names: Curran.'
+    tags: [name:curran-frank, state:ca, city:san-diego]
   - id: cal.1969-08-30.china-leadership
     when: Aug. 30
     date: '1969-08-30'
@@ -1331,6 +1356,17 @@ entries:
         - 'w.jian-zhou-enlai 596 n.12c: all'
         - 'via x.1969-08-30.cankao-ziliao-washington-star-soviet-strike: ?'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:moscow, a:polity:prc]
+  - id: cal.1969-08-30.black-nationalism
+    when: Aug. 30
+    date: '1969-08-30'
+    place: san-diego
+    thread: black-nationalism
+    also: [intelligence]
+    follows:
+      - cal.1969-08-14.black-nationalism
+    c: San Diego. The US organization's office is bombed. The FBI believes the Black Panthers did it.
+    n: '[[w.sen-church-final-report-book-iii]], 192. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: San Diego Field Office to FBI Headquarters, memorandum, Sept. 18, 1969 (cited by [[w.sen-church-final-report-book-iii]], 192 n.30).'
+    tags: [state:ca, city:san-diego]
   - id: cal.1969-08-31.china-leadership
     when: Aug. 31
     date: '1969-08-31'
