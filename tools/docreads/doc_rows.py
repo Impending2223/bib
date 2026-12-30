@@ -373,7 +373,14 @@ def party(ppl, phrase, key, date, sender=False):
     p = re.sub(r"^the (Files?|Record)$", lambda m: "the " + m.group(1).lower(), p)
     p = re.sub(r" \([A-Z]{2,}[^)]*\)", "", p)
     p = re.sub(r",? (?:Jr|Sr)\.,?(?= of\b|$|\))", "", p)
-    if re.search(r"\([A-Z]", p) and len(re.findall(r"\([A-Z][^)]*\)", p)) > 1:
+    two = re.match(r"^(.*\([A-Z][^()]*\)),? and ([A-Z][^()]*?),? of the (?:National Security (?:Council )?|White House )Staff$", p) or \
+        re.match(r"^(President [A-Z]\w+),? and (the .*\([A-Z][^()]*\))$", p)
+    row_ = re.match(r"^((?:Secretary of [A-Z][\w ]+? [A-Z]\w+, )+)and (the .*\([A-Z][^()]*\))$", p)
+    if two:                                  # "the ... Special Assistant ... (Bundy) and Robert W. Komer of the National Security Council Staff"
+        bits = [b for b in re.split(r"(?<=\)),? and (?:to )?|(?<=\)), (?!in\b|at\b)(?:to )?", two[1]) if b.strip()] + [two[2]]
+    elif row_:                               # "Secretary of State Rusk, Secretary of Agriculture Freeman, and the Administrator ... (Bell)"
+        bits = row_[1].strip(" ,").split(", ") + [row_[2]]
+    elif re.search(r"\([A-Z]", p) and len(re.findall(r"\([A-Z][^)]*\)", p)) > 1:
         bits = [b for b in re.split(r"(?<=\)),? and (?:to )?|(?<=\)), (?!in\b|at\b)(?:to )?", p) if b.strip()]
     elif re.search(r" and ", p) and not re.search(r"\(", p) and all(re.match(RANKS + " " + NAME + "$", x + " ") or re.match(NAME + "$", x + " ") for x in p.split(" and ")) \
             and not re.match(r"the ", p):
@@ -715,6 +722,7 @@ def row(ppl, key, heading, date, h):
     firsts = [text(x) for x in re.findall(r'<(?:p(?! class="(?:dl|lh|c)\b)[^>]*|div class="p")>(.*?)(?=</p>|</div>|<ul|<div|<p\b)', body, re.S)[:4]]
     first = next((x for x in firsts if NUMBER.match(x + " ")), firsts[0] if firsts else "")
     bare = PLACE_DATE.sub("", hd).strip(" ,") or hd
+    bare = re.sub(r"-[Dd]esignate\b", "", bare)            # "Secretary of State-Designate Rusk": the man, whose office is not printed
     bare = re.sub(r"^((?:Draft )?Memorandum)s? for (?:the )?(?:[Rr]ecord)\b", r"\1 for the Record", bare)
     m = re.match(r"^Telegram (?P<no>(?:[A-Z][a-z]{3,6} )?\d+) (?P<w>to|from) (?P<c>[A-Z][\w ]+?)(?:, [A-Z][a-z]+ \d+)?$", bare)       # a supplement's
     if m and m.group("c") not in ("Department of State", "State", "Department"):
@@ -813,7 +821,7 @@ def row(ppl, key, heading, date, h):
         by, to = halves(m.group("rest"))
     elif m:
         by, to = m.groupdict().get("by") or "", m.group("to") or ""
-        if to and re.search(r"\bfor " + re.escape(to) + "$", bare) and re.search(r"\([^)]*\)$", to) and "(" not in by and \
+        if to and re.search(r"\bfor " + re.escape(to) + "$", bare) and re.search(r"\([A-Z][^)]*\)", to) and "(" not in by.rsplit(")", 1)[-1] and \
                 re.search(r"\b(?:Assistant|Secretary|Director|Adviser|Advisor|Deputy|Counselor|Representative|Chief|Coordinator|Officer|Office|Bureau|Desk|Secretary of (?:State|Defense))$", by):
             by, to = f"{by} for {to}", ""        # "the President's Special Assistant for National Security Affairs (Bundy)": one person
     if not m:
@@ -883,10 +891,10 @@ def finish(ppl, r, h, key):
             r["sure"] = r["sure"][2:].strip()
     if r["kind"].lower().endswith("airgram") and not r["no"]:        # its number stands above or below the dateline: "A–898"
         i = h.find("</h3>")
-        m = re.match(r"(?:.{0,70}?\b19\d\d ?(?:[—–,.]? ?\d{1,2}(?::\d\d)? ?[ap]\.m\.)?[.,]? )?(?:Airgram )?(?:No\. )?((?:CA|CG|A|G) ?[–-] ?\d+)\b", text(h[i + 5:i + 1500]))
+        m = re.match(r"(?:.{0,70}?\b19\d\d ?(?:[—–,.]? ?\d{1,2}(?::\d\d)? ?[ap]\.m\.)?[.,]? )?(?:Airgram )?(?:No\. )?((?:CA|CG|A|G) ?[–-] ?\d+)(?!\d)", text(h[i + 5:i + 1500]))
         r["no"] = re.sub(r" ?[–-] ?", "-", m[1]) if m else ""
     if r["kind"] == "Despatch" and not r["no"]:                      # "No. 497", above or below the dateline
-        m = re.match(r"(?:.{0,60}?\b19\d\d\.? )?No\. (\d+)\b", text(h[h.find("</h3>") + 5:][:1500]))
+        m = re.match(r"(?:.{0,60}?\b19\d\d\.? )?No\. (\d+)(?!\d)", text(h[h.find("</h3>") + 5:][:1500]))
         r["no"] = f"no. {m[1]}" if m else ""
     dl = re.search(r'<p class="dl[^"]*">(.*?)</p>', h, re.S)
     d = text(dl.group(1)) if dl else ""
@@ -1053,7 +1061,8 @@ def german(ppl, words, key):
     w = re.sub(r"^(?:der|dem|den|die|das|des) ", "", w)
     w = re.sub(r"^Staats-Sekretär", "Staatssekretär", w)
     w = re.sub(r"[ií]i(?=[a-zß])", "ü", w)                                         # "Schiitter": the text layer's ü
-    w = w.replace("ζ", "z")
+    w = re.sub(r"(?<=[a-zäöüß]), (?:z\. ?[ZzT]\. )?Bundes(?:ministerium|kanzleramt)\b.*$| \(Entwurf\)$", "", w.replace("ζ", "z").replace("Ζ", "Z"))      # "Hettlage, Bundesministerium der Finanzen"
+    w = re.sub(r"^((?:Bundesminister|Staatssekretär|Staatspräsident) (?:(?:von|de) )?[A-ZÄÖÜ]\w+) (?=(?:\S+ ){3})[A-ZÄÖÜ]\w+ (?!Z\.).*$", r"\1", w)      # the abstract's first words
     w = re.sub(r"\bz\. ?[bB]\. ?V\. ", "", w)                                    # "Botschafter z.b. V. Lahr"
     w = re.sub(r"^.*(?:ministerium|Botschaft|Auswärtigen Amt|Kabinett|Außenamt|Präsidenten|VAR|USA|UdSSR|NATO|EWG|Republik|Regierung|Liga|Union|Nationen|Kommission|Gemeinschaften?|Parlaments?|Partei|Staaten|Rates?), (?=(?:von )?[A-Z][a-zäöüß]\w+$)", "", w)        # "Abteilungsleiter im ... Außenministerium, Kohler"
     w = re.sub(r"(?<=\w) in [A-ZÄÖÜ][\w-]+$", "", w) if not DE_BODY.search(w) else w
