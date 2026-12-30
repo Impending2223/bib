@@ -64,8 +64,7 @@ def test_a_section_is_pinned():
 
 def test_what_is_not_told():
     assert publaw.code("88-408") is None and not publaw.rewritten("88-408")      # the Gulf of Tonkin resolution: uncodified
-    assert publaw.code("89-10") is None and publaw.rewritten("89-10")            # the school-aid act: rewritten whole
-    assert publaw.code("91-604") is None and publaw.rewritten("91-604")          # clean air: moved to numbers of 1977
+    assert publaw.code("88-210") is None and publaw.rewritten("88-210")          # rewritten whole, not looked up
     assert plain(publaw.code("89-329")) == "[20 U.S.C. §§ 1001–1144] (1964 Supp. I)"      # in part: its new chapter
 
 
@@ -132,3 +131,12 @@ def test_a_signing_by_the_bills_number_gets_its_laws_page():
     e = {'date': '1968-08-12', 'when': 'Aug. 12'}
     assert len(cite_laws.signings(e, "Johnson signs H.R. 10864.", byb, set(), say)) == 1
     assert said == ['the Statutes give another day']
+
+
+def test_a_cite_looked_up_by_hand_stands_in_place_of_the_scripts():
+    assert plain(publaw.code("89-10")).startswith("[20 U.S.C. §§ 241a–241l]")
+    assert not publaw.rewritten("89-10")
+    assert plain(publaw.code("87-69")) == "31 U.S.C. § 757b note (1958 Supp. III)"
+    assert publaw.code("87-148") is None                                  # looked for and not found
+    for pl, v in store.load_yaml(os.path.join(REPO, "sources", "public-laws-hand.yaml")).items():
+        assert pl in publaw.data()["laws"] and v["saw"]
