@@ -3,6 +3,7 @@
 The Sino-Soviet split, batch A2 of the Drive reading plan. The works and their order: `notes/reading-orders-2026-12-30.md`, "The thirteenth session". Branch `claude/readings-13-from-2026-12-30`.
 
 - **Dec. 30, 2026, afternoon:** set up. No reader started, nothing read. The Drive answers here, and the copies of works 1 to 3 are fetched. The first reader starts after 5 p.m. Pacific.
+- **Rules:** `origin/main` at 127b4aaf1 merged on Dec. 30 (Zubok; the new C10, C16, C27, C31, the reader's brief, S14 and S17). In `tools/readrun/assign.py` leave `hist` off: its line on glosses is older than C16 [89cb], and an assignment has only the brief's fields (S12).
 - **Running:** nothing.
 - **To resume:** nothing.
 - **Next:** work 1, Li and Xia. Its merge waits until the queue session says Lüthi is in the queue branch; meanwhile prepare work 2.
