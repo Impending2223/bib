@@ -3,8 +3,12 @@ ranges"): '317-18' -> '317–18'; 'Jan. 20-22, 1966' -> 'Jan. 20–22, 1966'; 'J
 3, 1969'; '1961-63' -> '1961–63'. In the text fields of the hand-kept lists (c, n, r, s, a gloss's text), never in a
 URL, an [[id]], a tag, an id or a date key. Not a number that is no range: a public law ('Pub. L. 88-352'), a report
 or document number ('S. Rep. No. 88-830', 'No. 61-123'), a tape ('WH6407-11-4288'), a Congress and session ('86-2'
-after 'Cong.'), a ruling, decree, ordinance or resolution ('decree 62-561'), anything joined to letters. Run: python3 -I THIS [--dry] [FILES...]."""
-import re, sys, glob
+after 'Cong.'), a ruling, decree, ordinance or resolution ('decree 62-561'), a file's or a paper's number after its
+office's code ('B 53-401', 'POL 23-8 US'; `coded` in tools/bib/citeform.py), anything joined to letters. Run: python3 -I THIS [--dry] [FILES...]."""
+import os, re, sys, glob
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from bib.citeform import coded
 
 KEYS = ("c", "n", "r", "s", "text", "when", "note")
 KEY_LINE = re.compile(r"^(\s*-?\s*)(\w+):(\s|$)")
@@ -27,6 +31,8 @@ def fix_text(t):
         if NOT_BEFORE.search(t[max(0, m.start() - 14):m.start()]):
             return m.group(0)
         a, b = m.group(1), m.group(2)
+        if coded(t[max(0, m.start() - 24):m.start()], a):
+            return m.group(0)
         full = a[:max(0, len(a) - len(b))] + b                 # '317-18' is 317 to 318
         if int(full) <= int(a):                                # 'JCS 1284-67', 'HE 8-1': a number, no range
             return m.group(0)

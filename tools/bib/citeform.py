@@ -13,7 +13,7 @@ STYLE
     dates ("Jan. 3, 1939–Jan. 3, 1969"; tools/works/endash.py) and a title's short words ("Telegram from the Embassy";
     tools/cites/title_case.py). The owner, Dec. 29, 2026: a fix that needs an entry's own words alone is made as the
     entry is written. Never inside a link's address, an entry's or a card's id, a quotation, an italic title, or
-    a number that is no range (NOT_RANGE: a law, a report, a file, a telephone number, a doc. number).
+    a number that is no range (NOT_RANGE, CODE, NUMBERED: a law, a report, a file, a telephone number, a doc. number).
  3. `block`: the source sentences that stand one after another in an undivided citation block are one citation sentence,
     a semicolon between the cites, a full stop at the end. A sentence of prose, or one under a label ("Votes: ..."),
     is left where it is, and parts the run.
@@ -44,8 +44,9 @@ CODE = re.compile(r"(?:^|[\s(\[\"'/,;])([A-Z][A-Z/]*|OP[Ll]an|Oplan)(?:\s(?:No\.
 NOT_CODE = {"FRUS", "AAPD", "DDF", "D", "R", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "US", "UN", "GOP",
             "CF", "FY", "GS", "DM", "CQ", "MAP", "MSTS", "SD", "ND", "S", "A", "PNO", "LRPA", "NRW", "EWG", "RFK", "BT", "BR"}
 NUMBERED = re.compile(r"\b(?:(?:Public|Private) Law|P\.L\.|(?:Intelligence|National) Estimate|Memorandum|Determination|Grant|Job|Lot|Tape|[Ff]older|"
-                      r"[Cc]lass|Document|[Ss]er|[Dd]ecrees?|FBI file [\w .]+|Kansas City|patch|OPSUM|E\.R\.|Rept?\.|report,|engines?|new|"
-                      r"động|khánh|dịp|ngày|gọi|và)\s$")
+                      r"[Cc]lass|Document|[Ss]er|[Dd]ecree|FBI file [\w .]+|Kansas City|patch|OPSUM|E\.R\.|"
+                      r"Bronepoyezd|hull number|Eight new|B-57s only if|Laos to DIA,|the folder \d+-\d+ to|"
+                      r"Select Committee's report,|động|khánh|dịp|ngày|ngày \d+ và|gọi)\s$")
 RANGE = re.compile(r"(?<![\w./:$€£#-])(\d{1,5}|\d{1,2},\d{3})[-–](\d{1,5}|\d{1,2},\d{3})(?![\w-]|[.,/:]\d)")
 MONTH = r"(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec)\.|(?:May|June|July|January|February|March|April|August|September|October|November|December)"
 DAYS = re.compile(rf"(\b(?:{MONTH}) \d{{1,2}})-(\d{{1,2}})(?![\d-])")
@@ -66,12 +67,18 @@ def shorten(a, b):
     return b[-2:]
 
 
-def numbered(before, a, b):
-    """Whether a-b, after these words, is one paper's or file's number and no range."""
-    if NOT_RANGE.search(before[-14:]) or NUMBERED.search(before) and not re.match(r"1[6-9]\d\d$", a):
+def coded(before, a):
+    """Whether the number that opens with a, after these words, is one paper's or file's and no range (endash.py asks it too)."""
+    if re.match(r"1[6-9]\d\d$", a) and not re.search(r"JCS\s$", before):      # "USSD 1960–63": years
+        return False
+    if NUMBERED.search(before) or re.search(r"Rept\.\s$", before) and 80 <= int(a) <= 95:
         return True
     m = CODE.search(before)
-    return bool(m) and m.group(1) not in NOT_CODE and not re.match(r"1[89]\d\d$", a)      # "USSD 1960–63": years
+    return bool(m) and m.group(1) not in NOT_CODE
+
+
+def numbered(before, a, b):
+    return bool(NOT_RANGE.search(before[-14:])) or coded(before, a)
 
 
 def _range(m, whole):
