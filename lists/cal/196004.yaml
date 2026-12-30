@@ -1567,22 +1567,6 @@ entries:
       - 1960-04-01T18:15Z
     range_basis: record
     time_zone: Europe/Paris
-  - id: cal.1960-04-01.soviet-union-2
-    when: By Apr. 1
-    date: '1960-04-01'
-    thread: soviet-union
-    also: [france]
-    c: 'Khrushchev, at a press conference on the train between Lille and Rouen, discusses with the journalists the journalist''s trade and the press''s role.{1} Khrushchev scolds Daniel Schorr of CBS: "Write your poisonous copy until everyone spits on you"; if struck on the right cheek he will hit the ringleader so hard that "his head won''t remain on his shoulders".{2}'
-    n: '[[w.ddf-1960]], I, no. 148, 406 n.1 (telegram 1313 from Moscow, not printed). [[w.taubman-khrushchev]], 453. Check: the day: Taubman cites *Pravda* of Mar. 29. To check: Moscow telegram 1313, Apr. 1, 1960 (cited by [[w.ddf-1960]], I, no. 148, 406 n.1); *Pravda*, Mar. 29, 1960, 2 (cited by [[w.taubman-khrushchev]], 453 n.42). Names: Khrushchev, Schorr, Khrushchev.. Check: the day.'
-    src:
-      c: '90531342'
-      rows:
-        - 'w.ddf-1960 I, no. 148, 406 n.1: ?'
-        - 'w.taubman-khrushchev 453: 2'
-    tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:lille, a:place:rouen, name:schorr-daniel]
-    conflict:
-      - kind: deleted-by-theirs
-        from: git merge lists/cal/196004.yaml
   - id: cal.1960-04-01.europe-and-the-alliance-7
     when: Apr. 1
     date: '1960-04-01'
@@ -2806,19 +2790,20 @@ entries:
     date: '1960-04-03'
     thread: france
     also: [soviet-union]
-    c: The joint Franco-Soviet communiqué closes Khrushchev's visit.{3} In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less.{4} It also sets disarmament as general and complete under effective international control, counts better Franco-Soviet relations a help to détente, holds that leaders' personal contacts build confidence, and leaves the date of the visit to diplomacy.{5} Khrushchev hopes de Gaulle will join Eisenhower and Macmillan in a summit agreement on Germany, leaving Adenauer isolated.{6}
-    cut_from:
-      '3': '1'
-      '4': '1'
-    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. [[w.ddf-1960]], I, no. 144, 351 n.5 (Khrushchev''s stay, Mar. 23–Apr. 3). [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors); [[w.taubman-khrushchev]], 452. Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle, Macmillan, Adenauer, Khrushchev..'
+    c: The joint Franco-Soviet communiqué closes Khrushchev's visit.{3} In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less.{4} It also sets disarmament as general and complete under effective international control, counts better Franco-Soviet relations a help to détente, holds that leaders' personal contacts build confidence, and leaves the date of the visit to diplomacy.{5} Couve de Murville and Gromyko prepare the final communiqué on Apr. 1, by AFP.{6} Khrushchev hopes de Gaulle will join Eisenhower and Macmillan in a summit agreement on Germany, leaving Adenauer isolated.{7}
+    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. [[w.ddf-1960]], I, no. 144, 351 n.5 (Khrushchev''s stay, Mar. 23–Apr. 3). [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors); [[w.cankao-xiaoxi]], [Apr. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/) (AFP, Paris, Apr. 1); [[w.taubman-khrushchev]], 452. Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle, Macmillan, Adenauer, Khrushchev..'
     src:
-      c: 5dafdfac
+      c: f0d84d43
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 3, 4'
         - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 3'
         - 'w.ddf-1960 I, no. 146, 396–98: 5'
         - 'w.ddf-1960 I, no. 144, 351 n.5: ?'
-        - 'w.taubman-khrushchev 452: 6'
+        - 'w.taubman-khrushchev 452: 7'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 6'
+    cut_from:
+      '3': '1'
+      '4': '1'
     gloss:
       title: Commentary
       text:
@@ -2826,80 +2811,6 @@ entries:
         - 'Adzhubei (1991): "Something in de Gaulle''s personality charmed Khrushchev", probably his "firmness of will" ([[w.taubman-khrushchev]], 452).'
         - 'Adzhubei (1991): the French trip increased Khrushchev''s "confidence in his own strength", giving him the "illusion he was rising brilliantly to the Olympus of world recognition", a "flushed-with-success syndrome that disturbed those of us in his inner circle" ([[w.taubman-khrushchev]], 453–54).'
     tags: [name:couve-de-murville-maurice, name:gromyko-andrei, name:khrushchev-nikita-s, name:de-gaulle-charles, name:macmillan-harold, name:adenauer-konrad]
-    conflict:
-      - field: c
-        ours: The joint Franco-Soviet communiqué closes Khrushchev's visit. In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less. It also sets disarmament as general and complete under effective international control, counts better Franco-Soviet relations a help to détente, holds that leaders' personal contacts build confidence, and leaves the date of the visit to diplomacy. Khrushchev hopes de Gaulle will join Eisenhower and Macmillan in a summit agreement on Germany, leaving Adenauer isolated.
-        theirs: The joint Franco-Soviet communiqué closes Khrushchev's visit. In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less. It also sets disarmament as general and complete under effective international control, counts better Franco-Soviet relations a help to détente, holds that leaders' personal contacts build confidence, and leaves the date of the visit to diplomacy. Couve de Murville and Gromyko prepare the final communiqué on Apr. 1, by AFP.
-        base: The joint Franco-Soviet communiqué closes Khrushchev's visit. In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less. It also sets disarmament as general and complete under effective international control, counts better Franco-Soviet relations a help to détente, holds that leaders' personal contacts build confidence, and leaves the date of the visit to diplomacy.
-        from: git merge lists/cal/196004.yaml
-      - field: cuts
-        ours:
-          -
-            - 61
-            - '3'
-          -
-            - 296
-            - '4'
-          -
-            - 544
-            - '5'
-          -
-            - 667
-            - '6'
-        theirs:
-          -
-            - 61
-            - '3'
-          -
-            - 296
-            - '4'
-          -
-            - 544
-            - '5'
-          -
-            - 622
-            - '6'
-        base:
-          -
-            - 61
-            - '3'
-          -
-            - 296
-            - '4'
-          -
-            - 544
-            - '5'
-        from: git merge lists/cal/196004.yaml
-      - field: n
-        ours: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. [[w.ddf-1960]], I, no. 144, 351 n.5 (Khrushchev''s stay, Mar. 23–Apr. 3). [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors); [[w.taubman-khrushchev]], 452. Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle, Macmillan, Adenauer, Khrushchev..'
-        theirs: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. [[w.ddf-1960]], I, no. 144, 351 n.5 (Khrushchev''s stay, Mar. 23–Apr. 3). [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors); [[w.cankao-xiaoxi]], [Apr. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/) (AFP, Paris, Apr. 1). Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle.'
-        base: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. [[w.ddf-1960]], I, no. 144, 351 n.5 (Khrushchev''s stay, Mar. 23–Apr. 3). [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors). Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle.'
-        from: git merge lists/cal/196004.yaml
-      - field: src
-        ours:
-          c: 5dafdfac
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 3, 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 3'
-            - 'w.ddf-1960 I, no. 146, 396–98: 5'
-            - 'w.ddf-1960 I, no. 144, 351 n.5: ?'
-            - 'w.taubman-khrushchev 452: 6'
-        theirs:
-          c: 20a9f180
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 3, 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 3'
-            - 'w.ddf-1960 I, no. 146, 396–98: 5'
-            - 'w.ddf-1960 I, no. 144, 351 n.5: ?'
-            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 6'
-        base:
-          c: ac2e84c7
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 3, 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 3'
-            - 'w.ddf-1960 I, no. 146, 396–98: 5'
-            - 'w.ddf-1960 I, no. 144, 351 n.5: ?'
-        from: git merge lists/cal/196004.yaml
   - id: cal.1960-04-03.france
     when: Apr. 3
     date: '1960-04-03'
