@@ -651,8 +651,13 @@ entries:
     date: '1968-05-03'
     thread: elections-1968-nixon
     also: [vietnam-paris]
-    c: 'Nixon on Johnson''s announcement of Paris for the talks: "the beginning of a long, hard road" to peace; no Presidential candidate of either party should say or do anything to "destroy the fragile hope that has arisen today."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 293–94. Names: Nixon, Johnson.'
+    c: 'Nixon on Johnson''s announcement of Paris for the talks: "the beginning of a long, hard road" to peace; no Presidential candidate of either party should say or do anything to "destroy the fragile hope that has arisen today."{1} By Black, Nixon is deeply suspicious of Johnson''s efforts.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 293–94; [[w.black-richard-m-nixon]], 525. Names: Nixon, Johnson.'
+    src:
+      c: bf8c39c6
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 293–94: 1'
+        - 'w.black-richard-m-nixon 525: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place, a:place:paris]
   - id: cal.1968-05-03.france
     when: May 3
@@ -4528,7 +4533,7 @@ entries:
     place: new-orleans
     thread: elections-1968-republican-nomination
     c: 'New Orleans, morning.{1} Rockefeller in Reagan''s hotel suite as he dresses: they are not far apart; Reagan cuts off his Stop Nixon plan.{2} Eight minutes, then out a back door past the reporters he had told. Reagan, angered, closes off the vice presidency; Rockefeller: "we do not share a common position on many issues."{3} Reagan''s chief of staff Clark telephones Finch that Rockefeller, arriving about midnight, had asked Nofziger for a private meeting and been put off; Finch calls Rose Mary Woods. Rockefeller afterwards to the press: a nice visit, few differences in philosophy.{4}'
-    n: '[[w.smith-on-his-own-terms]], 531; [[w.buchanan-greatest-comeback]], 235–36 (the hotel suite; the New Orleans meeting, as Finch reports Clark''s account). To check: Lyn Nofziger, interview by Richard Norton Smith; "Story Bob Finch Got from Clark—Reagan''s AA," May 20, 1968, Nixon Library; Evans and Novak, "The Reagan Strategy," *New York Post*, May 23, 1968 (cited by [[w.smith-on-his-own-terms]], 531). See [[cal.1968-05-19.elections-1968]]. Names: Rockefeller, Reagan, Clark, Finch, Nofziger, Woods.'
+    n: '[[w.smith-on-his-own-terms]], 531; [[w.buchanan-greatest-comeback]], 235–36 (the hotel suite; the New Orleans meeting, as Finch reports Clark''s account); [[w.buchanan-greatest-comeback]], 224. To check: Lyn Nofziger, interview by Richard Norton Smith; "Story Bob Finch Got from Clark—Reagan''s AA," May 20, 1968, Nixon Library; Evans and Novak, "The Reagan Strategy," *New York Post*, May 23, 1968 (cited by [[w.smith-on-his-own-terms]], 531). See [[cal.1968-05-19.elections-1968]]. Names: Rockefeller, Reagan, Clark, Finch, Nofziger, Woods.'
     src:
       c: a9a20966
       rows:
@@ -4536,6 +4541,7 @@ entries:
         - 'via x.1968-05-20.finch-story-from-clark: 2'
         - 'via x.1968-05-23.evans-novak-reagan-strategy: 1, 2, 3'
         - 'w.buchanan-greatest-comeback 235–36: 4'
+        - 'w.buchanan-greatest-comeback 224: 1, 2, 3, 4'
     tags: [name:rockefeller-nelson, name:reagan-ronald, state:la, a:place:new-orleans, name:william-p-clark, name:finch-robert-h, name:lyn-nofziger, name:woods-rose-mary]
     time_range:
       - 1968-05-20T11:00Z
@@ -6838,7 +6844,7 @@ entries:
     gloss:
       title: Commentary
       text:
-        - 'Buchanan (2014): Buchanan had not thought Kennedy a formidable opponent: no clear majority in a contested primary, little of his brother''s charisma; as nominee he would have made Johnson Nixon''s silent partner. ([[w.buchanan-greatest-comeback]], 265–266).'
+        - 'Buchanan (2014): Robert Kennedy as nominee would have made Johnson Nixon''s silent partner, so great was their animosity ([[w.buchanan-greatest-comeback]], 265–266).'
     tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:or, state:ne, ok:note-substance, a:place:oregon, a:place:nebraska, a:place:california, a:place:portland, name:white-theodore-h, name:humphrey-hubert-h]
   - id: cal.1968-05-28.trade
     when: May 28
@@ -7714,6 +7720,12 @@ entries:
     c: Paris, the CGT, with the Communist Party's support, marches several hundred thousand against the government, without incident; similar demonstrations in the large provincial towns.
     n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.46; May 30, 1968, headnote; September 9, 1968, press conference. Route: Bastille to Saint-Lazare by note 46; the May 30 headnote gives Nation to République for a unions'' march "the same day". [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 29, 1968 (the union demonstrations); [[w.black-richard-m-nixon]], 529 (the march demanding de Gaulle go). Check: the route. Several hundred thousand: de Gaulle, Sept. 9. Check: Black, 529, dates the march of half a million up the Champs-Élysées against de Gaulle to May 30.'
     tags: [a:place:paris]
+    variants:
+      - field: date
+        value: '1968-05-30'
+        witness: w.black-richard-m-nixon
+        reads: the previous anti-Gaullist parade of earlier in the day
+        at: '530'
   - id: cal.1968-05-29.france-3
     when: May 29
     date: '1968-05-29'
@@ -8005,7 +8017,7 @@ entries:
     gloss:
       title: Commentary
       text:
-        - 'Black (2007): many of the 750,000 doubtless came from the anti-Gaullist parade earlier in the day ([[w.black-richard-m-nixon]], 530).'
+        - 'Black (2007): many of those who marched for de Gaulle doubtless came from the anti-Gaullist parade before ([[w.black-richard-m-nixon]], 530).'
     tags: [name:de-gaulle-charles, a:place:paris]
   - id: cal.1968-05-30.czechoslovakia
     when: May 30
@@ -9221,12 +9233,12 @@ entries:
     date: 1968-05
     thread: elections-1968-nixon
     also: [china]
-    c: 'At Nixon''s asking Buchanan runs down a Rockefeller remark on China, which Anderson finds, and writes that Rockefeller "does not say recognition—just fudges around": "we gain nothing and we prove nothing by aiding or encouraging the self-isolation of so great a people... in a subtle triangle with Communist China and the Soviet Union, we can ultimately improve our relations with each."'
+    c: 'At Nixon''s asking Buchanan runs down a Rockefeller remark on China, which Anderson finds, and writes that Rockefeller "does not say recognition—just fudges around": "we gain nothing and we prove nothing by aiding or encouraging the self-isolation of so great a people... in a subtle triangle with Communist China and the Soviet Union, we can ultimately improve our relations with each."{1} By Buchanan, Nixon and Rockefeller are thinking "the same politically incorrect thoughts" about China.{2}'
     n: '[[w.buchanan-greatest-comeback]], 137. Made public: 2014 ([[w.buchanan-greatest-comeback]], 137). Names: Nixon, Buchanan, Anderson, Rockefeller.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): "Richard Nixon and his old antagonist were thinking the same politically incorrect thoughts about Mao''s China." ([[w.buchanan-greatest-comeback]], 137).'
+    src:
+      c: 9229e936
+      rows:
+        - 'w.buchanan-greatest-comeback 137: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:anderson-martin, name:rockefeller-nelson, a:polity:prc, a:polity:ussr]
   - id: cal.1968-05.latin-america
     when: May
@@ -9344,13 +9356,14 @@ entries:
     place: carson-city
     thread: elections-1968-nixon
     also: [press, elections-1968-republican-nomination]
-    c: 'Carson City. After a news conference with Governor Laxalt, James Clarity of the *New York Times* quotes Nixon: "I''ve already won the nomination, now I want to win the election." Rockefeller attacks Nixon for claiming the nomination: whatever Nixon may claim, the race "remains wide open."'
-    n: '[[w.buchanan-greatest-comeback]], 257–58. Names: Laxalt, Clarity, Nixon, Rockefeller. Check: the day. The line is set to the page, Buchanan, 257–58.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): Nixon meant the 1960 nomination, and every reporter took it so ([[w.buchanan-greatest-comeback]], 258).'
-    tags: [name:laxalt-paul, name:james-clarity, name:nixon-richard-m, name:rockefeller-nelson]
+    c: 'Carson City. After a news conference with Governor Laxalt, James Clarity of the *New York Times* quotes Nixon: "I''ve already won the nomination, now I want to win the election." Rockefeller attacks Nixon for claiming the nomination: whatever Nixon may claim, the race "remains wide open."{1} By Buchanan, Nixon meant the 1960 nomination, and every reporter takes it so.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 257–58; [[w.buchanan-greatest-comeback]], 258. Names: Laxalt, Clarity, Nixon, Rockefeller, Buchanan. Check: the day. The line is set to the page, Buchanan, 257–58.'
+    src:
+      c: cca9fd1f
+      rows:
+        - 'w.buchanan-greatest-comeback 257–58: 1'
+        - 'w.buchanan-greatest-comeback 258: 2'
+    tags: [name:laxalt-paul, name:james-clarity, name:nixon-richard-m, name:rockefeller-nelson, name:buchanan-patrick-j]
   - id: cal.1968-05.press-and-broadcasting-4
     when: May
     date: 1968-05
@@ -9405,13 +9418,13 @@ entries:
     place: washington
     thread: king-poor-peoples
     also: [press]
-    c: On a shuttle from New York to Washington, the pilot tilts the plane coming down the Potomac so that all can see Resurrection City. Many of the passengers break out laughing, Buchanan writes.
-    n: '[[w.buchanan-greatest-comeback]], 273. Names: Buchanan. Buchanan''s account. Check: the days. The line is set to the page, Buchanan, 273.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): the press reports of Resurrection City were largely negative; Abernathy was said to be staying at a posh downtown hotel while conditions there deteriorated, and girls camping out were allegedly being assaulted in their tents ([[w.buchanan-greatest-comeback]], 273).'
-    tags: [name:buchanan-patrick-j, a:place:new-york-city, a:place:washington]
+    c: 'On a shuttle from New York to Washington, the pilot tilts the plane coming down the Potomac so that all can see Resurrection City. Many of the passengers break out laughing, Buchanan writes.{1} The press reports are largely negative: Abernathy is said to be staying at a posh downtown hotel while conditions in the camp deteriorate, and girls camping out are allegedly assaulted in their tents.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 273. Names: Buchanan, Abernathy. Buchanan''s account. Check: the days. The line is set to the page, Buchanan, 273.'
+    src:
+      c: 37e2133e
+      rows:
+        - 'w.buchanan-greatest-comeback 273: 1, 2'
+    tags: [name:buchanan-patrick-j, a:place:new-york-city, a:place:washington, name:abernathy-ralph-david]
   - id: cal.1968-05.elections-1968-nixon-12
     when: May, early
     date: 1968-05
@@ -9451,7 +9464,7 @@ entries:
     gloss:
       title: Commentary
       text:
-        - 'Black (2007): Nixon had hinted at how the war would be ended without attacking Johnson''s efforts, of which Nixon was in fact deeply suspicious ([[w.black-richard-m-nixon]], 525).'
+        - 'Black (2007): by May 16 Nixon had given enough of a hint, at least for a time, of how the war would be ended without attacking Johnson''s efforts ([[w.black-richard-m-nixon]], 525).'
     tags: [name:nixon-richard-m, name:safire-william, name:reston-james, name:rockefeller-nelson, name:buchanan-patrick-j]
   - id: cal.1968-05.elections-1968-nixon-16
     when: May
@@ -9553,12 +9566,12 @@ entries:
     also: [maryland]
     follows:
       - cal.1968-04.elections-1968-republican-nomination
-    c: Senator Mathias has Kingdon Gould give Maryland Republicans a reception for Rockefeller; Agnew keeps to the back rooms, Rockefeller pleads for forgiveness from the back lawn, Agnew answers in generalities.
+    c: Senator Mathias has Kingdon Gould give Maryland Republicans a reception for Rockefeller; Agnew keeps to the back rooms, Rockefeller pleads for forgiveness from the back lawn, Agnew answers in generalities.{1} By one participant, Agnew is found talking to "some little old lady," as ordinarily Agnew "wouldn't be caught dead" doing, though "it was better than talking to Rocky and Mathias."{2}
     n: '[[w.witcover-white-knight]], 208–09. The order: after [[cal.1968-04.elections-1968-republican-nomination]], the order of telling ([[w.witcover-white-knight]], 208). Names: Rockefeller, Agnew, Mathias, Gould. Check: the day.'
-    gloss:
-      title: Commentary
-      text:
-        - 'A participant, later: "Ted kept circulating in the back rooms of the house"; he would be found talking to some little old lady, which was better than talking to Rocky and Mathias ([[w.witcover-white-knight]], 208–09).'
+    src:
+      c: ef57d0e0
+      rows:
+        - 'w.witcover-white-knight 208–09: 1, 2'
     tags: [name:rockefeller-nelson, name:agnew-spiro-t, name:mathias-charles-mcc-jr, name:gould-kingdon-jr, a:place:maryland]
   - id: cal.1968-05.elections-1968-republican-nomination-12
     when: May

@@ -8533,3 +8533,19 @@ Points to settle:
 - cal.1962-03-03.west-new-guinea-2: Komer's draft NSAM (FRUS 1961-63, XXIII, doc. 245; not printed).
 - cal.1962-03-04.congo-4: which Roundtable conference of 1960 is meant (FRUS 1961-63, XX, doc. 212, n.5).
 - cal.1962-02.latin-america-costa-rica and cal.1961-12.latin-america-costa-rica: enclosures 1-8 of San José despatch 442 (FRUS 1961-63, X-XII microfiche supp., doc. 74; not printed).
+
+## Commentary paragraphs citing the Nixon books (b18-gloss, merged Dec. 30, 2026)
+
+- McLuhan's words on the first debates (*Understanding Media*, 1964, or an interview; Farrell, 285), in the gloss of cal.1960-09-26.elections-1960.
+- *Listening In*, 281: the date of Kennedy's remark on the recession (cal.1960-03.economy).
+- White, *The Making of the President 1960*: the page for "they watch television" (cal.1961-07.broadcasting).
+- Schlesinger, C-SPAN, Dec. 3, 2000, and Bradlee, *Conversations*, 32 (cal.1960.elections-1960-kennedy-45).
+- Aitken, ch. 14 at n.42, gives McGrory as of the Washington *Post*; the line at cal.1960.press does not say so.
+- Melina Mercouri on Pattakos ("born a fascist") and the day she lost her citizenship: Buchanan, 181, gives neither.
+- The date of Nixon's letter or letters to Jack Drown on his mother's death (Farrell, 317–18).
+- Whether Bowie State became a State college under Agnew or before (*White Knight*, 165: an aide says under Agnew).
+- Black, 520, calls the 565,000 in Vietnam draftees: not reconciled with the calendar's troop counts (cal.1968-03-31.elections-1968, gloss).
+- When Kempton said that part of the State Department travelled with Nixon (Buchanan, 176).
+- *White Knight*, 248, puts King's bricks and bottles at Norridge; the calendar has Marquette Park (variant on cal.1966-08-05.open-housing).
+- Black, 530, puts an anti-Gaullist parade earlier on May 30; the calendar's is the CGT march of May 29 (variant on cal.1968-05-29.france-2).
+- Farrell, 333, has Brock call himself Nixon's Southern chairman; Buchanan, 297, gives the post to Howard Callaway (cal.1968-08-02.elections-1968-miami-4).

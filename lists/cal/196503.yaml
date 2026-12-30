@@ -2959,6 +2959,10 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 230: all'
         - 'via w.gellman-campaign-of-the-century 230 n.55: all'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): Johnson knew better than to belittle Nixon''s part in the administration ([[w.gellman-campaign-of-the-century]], 230).'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1965-03-07.voting-rights
     when: Mar. 7
@@ -5641,10 +5645,6 @@ entries:
     also: [vietnam]
     c: 'Gallup, Feb. 19–24: continue present efforts in South Vietnam, 66 percent; pull out, 19. A bigger war: likely 44, not 43. A conference called by Johnson with the leaders of Southeast Asia and China: yes 81, no 11.'
     n: '[[w.gallup-poll]], III, 1929. Names: Johnson.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): in March 1965, when Rolling Thunder began, "Polls showed support for LBJ at 70 percent — and support for the war at 80 percent." ([[w.buchanan-greatest-comeback]], 24).'
     tags: [name:johnson-lyndon-b, a:polity:rvn, a:polity:prc]
     aliases: [cal.1965-03.opinion]
   - id: cal.1965-03-12.voting-rights
@@ -10696,13 +10696,13 @@ entries:
     date: '1965-03-23'
     place: independence-mo
     thread: voting-rights-selma
-    c: 'Independence, Mo. Truman calls the march from Selma to Montgomery "silly": the marchers will not "accomplish a darned thing. . . . All they want is to attract attention."'
+    c: 'Independence, Mo.{1} Truman calls the march from Selma to Montgomery "silly": the marchers will not "accomplish a darned thing. . . . All they want is to attract attention."{2}'
     n: '[[w.gellman-president-and-the-apprentice]], 422. Names: Truman.'
     src:
       c: 895c751e
       rows:
-        - 'w.gellman-president-and-the-apprentice 422: all'
-        - 'via w.gellman-president-and-the-apprentice 422 n.81: B'
+        - 'w.gellman-president-and-the-apprentice 422: 1, 2'
+        - 'via w.gellman-president-and-the-apprentice 422 n.81: 1, 2'
     tags: [name:truman-harry-s, a:place:independence-mo, a:place:selma]
   - id: cal.1965-03-23.alabama
     when: Mar. 23
@@ -16174,6 +16174,16 @@ entries:
     c: Hoover approves sending the Internal Revenue Service the December 1964 monograph, after the IRS, meaning to invite King among 19 guest lecturers on equal employment, asks routine name checks; the other 18 get normal checks.
     n: '[[w.sen-church-final-report-book-iii]], 173. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Frederick Baumgardner to William Sullivan, Mar. 31, 1965 (cited by [[w.sen-church-final-report-book-iii]], 173). Names: Hoover, Baumgardner, Sullivan, King. Check: the place.'
     tags: [name:hoover-j-edgar, name:f-j-baumgardner, name:sullivan-william-c, name:king-martin-luther-jr]
+  - id: cal.1965-03.opinion-2
+    when: Mar.
+    date: 1965-03
+    at: after 1965-03-02
+    thread: opinion
+    follows:
+      - cal.1965-03-02.vietnam
+    c: As the bombing of North Vietnam begins, polls show support for Johnson at 70 percent and support for the war at 80 percent.
+    n: '[[w.buchanan-greatest-comeback]], 24. Check: the polls and their days.'
+    tags: [name:johnson-lyndon-b, a:polity:drv]
   - id: cal.1965-03.intelligence-3
     when: Mar.
     date: 1965-03
