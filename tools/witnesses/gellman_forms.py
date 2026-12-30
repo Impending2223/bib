@@ -100,6 +100,9 @@ def filed(s, old):
         if m:
             arch, s = ARCH[k], (s[:m.start()] + s[m.end():]).strip(" ,")
             break
+    for k in sorted(OLD, key=len, reverse=True):         # a reader's "Series 320, Nixon Library"
+        if not arch and re.search(r"(^|, )(Richard )?" + k + "$", s):
+            arch, s = ARCH[OLD[k]], re.sub(r"(^|, )(Richard )?" + k + "$", "", s)
     if not arch and old in OLD:
         arch = ARCH[OLD[old]]
     bits = [re.sub(r"^(B|R|F|P) (?=\d)", lambda m: CON[m[1]] + " ", b) for b in commas(s.replace(";", ","))]
