@@ -4370,9 +4370,14 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [vietnam-hanoi]
-    c: Brezhnev receives the delegation of the Vietnam Workers' Party at 9:30.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 119 (Apr. 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 119 (2016). Names: Brezhnev.'
-    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
+    c: 'Brezhnev receives the delegation of the Vietnam Workers'' Party at 9:30.{1} Brezhnev asks Lê Duẩn to tell Mao that he is ready "to meet with him at any time and in any form": better Soviet-Chinese relations would be an effective step to strengthen the struggle against imperialism.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 119 (Apr. 11); [[w.luthi-sino-soviet-split]], 337 n.239. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 119 (2016). Names: Brezhnev, Lê Duẩn, Mao Zedong.'
+    src:
+      c: 3a0700bb
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 119: ?'
+        - 'w.luthi-sino-soviet-split 337 n.239: 2'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, name:le-duan, name:mao-zedong]
     time_zone: Europe/Moscow
   - id: cal.1966-04-11.soviet-union-leadership-2
     when: Apr. 11
@@ -5310,6 +5315,18 @@ entries:
     c: 'Komer on manpower and port space, where civil and military compete: PATs can largely replace the popular forces, the last big pool of men; port operations being better run by the military, Lodge thinks it might have to take over all of Saigon port against inflation, though civil operations are improving and it may not be necessary.'
     n: '[FRUS 1964–68, IV, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v04/d120) (section I). Made public: FRUS 1964–68, IV (1998). Names: Komer, Lodge.'
     tags: [name:komer-robert-w, name:lodge-henry-cabot, a:place:saigon]
+  - id: cal.1966-04-13.china-zhou-foreign
+    when: Apr. 13
+    date: '1966-04-13'
+    place: peking
+    thread: china-zhou-foreign
+    also: [vietnam-hanoi, china-foreign]
+    part_of: cal.1966-04-13.china-leadership
+    perhaps:
+      - cal.1966-04-13.china-leadership-2
+    c: The Chinese confront Lê Duẩn with a list of the dates and places of his remarks against China's leaders; Zhou forbids him to name Chinese aid with Soviet aid, an insult to China; Lê Duẩn rejects the charge that the Soviets are selling out Vietnam.
+    n: '[[w.luthi-sino-soviet-split]], 337 nn.241–42. Made public: [[w.luthi-sino-soviet-split]], 337 (2008). To check: "Note of Conversation by Bergold with Siedliecky," Nov. 10, 1966, SAPMO-BArch, DY 30/3667, 213; "Zhou Enlai, Deng Xiaoping, Kang Sheng and Le Duan, Nguyen Duy Trinh, Beijing, 4/11[?]/1966," Westad, "77 Conversations," 96–97 (cited by [[w.luthi-sino-soviet-split]], 337 nn.241–42). See [[cal.1966-04-13.china-leadership]]. Names: Lê Duẩn, Zhou Enlai.'
+    tags: [polity:prc, polity:drv, name:le-duan, name:zhou-enlai, a:polity:prc, a:polity:ussr]
   - id: cal.1966-04-14.vietnam
     when: Apr. 14
     date: '1966-04-14'
@@ -13534,3 +13551,27 @@ entries:
     n: '[FRUS 1964–68, XXX, doc. 145](https://history.state.gov/historicaldocuments/frus1964-68v30/d145). Made public: FRUS 1964–68, XXX (1998). See [[cal.1966-04-30.united-nations-3]]. Names: Rostow, Johnson, Rusk, Goldberg.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean, name:goldberg-arthur-j, a:polity:prc]
     time_zone: America/New_York
+  - id: cal.1966-04.china-polemic
+    when: Apr.
+    date: 1966-04
+    place: peking
+    thread: china-polemic
+    c: Peking answers the Twenty-third Congress with a polemic comparing Communist China with the Paris Commune of 1871 and justifying "the use of revolutionary violence to seize power."
+    n: '[[w.luthi-sino-soviet-split]], 297. To check: *Peking Review*, nos. 14–16 (Apr. 1–15, 1966) (cited by [[w.luthi-sino-soviet-split]], 297 n.170).'
+    tags: [polity:prc, a:place:peking, a:polity:prc, a:place:paris]
+  - id: cal.1966-04.china-moscow
+    when: Apr.
+    date: 1966-04
+    place: peking
+    thread: china-moscow
+    c: 'The Chinese party refuses to receive Chervonenko for a briefing on the Twenty-third Congress: "The information is not needed."'
+    n: '[[w.luthi-sino-soviet-split]], 297. To check: "Soviet-Chinese Relations (January–June 1966)," Oct. 13, 1966, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f. 0100, o. 59, d. 16, p. 526, 72 (cited by [[w.luthi-sino-soviet-split]], 297 n.171). Names: Chervonenko.'
+    tags: [name:chervonenko-stepan-v, polity:ussr, polity:prc]
+  - id: cal.1966-04.china-leadership-23
+    when: Apr., after the 19th
+    date: 1966-04
+    at: after 1966-04-19
+    thread: china-leadership
+    c: When Liu Shaoqi returns from abroad, Mao presents him with the decision to purge Peng Zhen as settled.
+    n: '[[w.luthi-sino-soviet-split]], 298. To check: [[w.macfarquhar-origins-of-the-cultural]], III, 456–61 (cited by [[w.luthi-sino-soviet-split]], 298 nn.173–74). Names: Liu Shaoqi, Mao Zedong, Peng Zhen.'
+    tags: [name:liu-shaoqi, name:mao-zedong, name:peng-zhen, polity:prc]

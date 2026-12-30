@@ -8417,27 +8417,29 @@ entries:
     place: qiliqin-island
     thread: china-class-ranks
     also: [soviet-union]
-    c: An incident on Qiliqin Island, on the Sino-Soviet border.
-    n: '[[w.macfarquhar-maos-last-revolution]], 311. Made public: [[w.kuisong-mao-zedong-yu-mosikede]], 491–94 (1999; marking not seen). To check: [[w.kuisong-mao-zedong-yu-mosikede]], 491–94 (cited by [[w.macfarquhar-maos-last-revolution]], 311 n.19b). Check: the day; the book (311) gives January 1968. Check: whether [[w.kuisong-mao-zedong-yu-mosikede]] prints the act; if not, the next in line is [[w.macfarquhar-maos-last-revolution]], 311 (2006).'
+    c: An incident on Qiliqin Island, on the Sino-Soviet border.{1} On Jan. 5 the first Chinese are killed.{2}
+    n: '[[w.macfarquhar-maos-last-revolution]], 311; [[w.luthi-sino-soviet-split]], 340 n.4. Made public: [[w.kuisong-mao-zedong-yu-mosikede]], 491–94 (1999; marking not seen). Check: whether the incident of Jan. 5 is the Qiliqin incident. To check: [[w.kuisong-mao-zedong-yu-mosikede]], 491–94 (cited by [[w.macfarquhar-maos-last-revolution]], 311 n.19b). Check: the day; the book (311) gives January 1968. Check: whether [[w.kuisong-mao-zedong-yu-mosikede]] prints the act; if not, the next in line is [[w.macfarquhar-maos-last-revolution]], 311 (2006).'
     src:
-      c: c40e3764
+      c: 67b6178d
       rows:
-        - 'w.macfarquhar-maos-last-revolution 311: all'
+        - 'w.macfarquhar-maos-last-revolution 311: 1'
+        - 'w.luthi-sino-soviet-split 340 n.4: 2'
     tags: [polity:prc, a:place:qiliqin-island]
   - id: cal.1968.china-leadership-65
     when: 1968, after the January incident
     date: '1968'
-    at: after 1968-01-01
+    at: after 1968-01-05
     place: peking
     thread: china-class-ranks
-    also: [soviet-union, china-ninth-congress, china-army]
-    c: The Military Commission orders the Shenyang Military Region to prepare to retaliate strongly at any further incident.
-    n: '[[w.macfarquhar-maos-last-revolution]], 311. Made public: 1999 ([[w.kuisong-mao-zedong-yu-mosikede]], 491–94). To check: [[w.kuisong-mao-zedong-yu-mosikede]], 491–94 (cited by [[w.macfarquhar-maos-last-revolution]], 311 n.19b). See [[cal.1968-01.china-leadership-6]]. Check: the day; the book (311) gives it only as the answer to the incident of January 1968.'
+    also: [soviet-union, china-ninth-congress, china-army, china-border-war]
+    c: The Military Commission cables the Shenyang Military Region to prepare to retaliate strongly at any further incident, planning a "counterattack in self-defense" at a "politically opportune moment." No more clashes come before the thaw; they resume the next winter.
+    n: '[[w.macfarquhar-maos-last-revolution]], 311; [[w.luthi-sino-soviet-split]], 340 (the cable, its words, and the quiet until the next winter). Made public: 1999 ([[w.kuisong-mao-zedong-yu-mosikede]], 491–94). To check: [[w.kuisong-mao-zedong-yu-mosikede]], 491–94 (cited by [[w.macfarquhar-maos-last-revolution]], 311 n.19b); Xu Yan, "1969 nian ZhongSu bianjie de wuzhuang chongtu" (The armed clashes on the Sino-Soviet border in 1969), *Dangde yanjiu ziliao*, 1994, no. 5 (cited by [[w.luthi-sino-soviet-split]], 340 n.5); [[w.yang-kuisong-sino-soviet-border-clash]], 25 (cited by [[w.luthi-sino-soviet-split]], 340 n.6). See [[cal.1968-01.china-leadership-6]]. Check: the day; the book (311) gives it only as the answer to the incident of January 1968.'
     src:
-      c: 650e1e89
+      c: 60e089da
       rows:
         - 'w.macfarquhar-maos-last-revolution 311: all'
     tags: [polity:prc, vis:only:prc, a:place:shenyang]
+    aliases: [cal.1968.china-border-war-2]
   - id: cal.1968.china-leadership-66
     when: 1968, after the January incident
     date: '1968'
@@ -11198,7 +11200,7 @@ entries:
     c: 'Wallace welcomes the hecklers Nixon and Humphrey hate and plays them. At his rallies, his talk of "skinning heads" and "popping skulls": fights with antiwar and civil rights protesters, who pelt him with rocks, eggs, tomatoes, pennies, a peace medallion, Tootsie Rolls, a sandal, a miniature whiskey bottle. By October television keeps a second camera on the bloodied. To hecklers: "Son, if you''ll just shut up and take off your sandals, I''ll autograph one of them."{1}'
     n: '[[w.carter-politics-of-rage-1995]], 362–63. Names: George Wallace, Nixon, Humphrey.'
     src:
-      c: 23292daf
+      c: e747e112
       rows:
         - 'w.carter-politics-of-rage-1995 362–63: 1'
     tags: [name:wallace-george-c, name:nixon-richard-m, name:humphrey-hubert-h]
@@ -12356,6 +12358,15 @@ entries:
     c: Since 1945 only 8,300 Jews have been allowed to leave the Soviet Union.
     n: '[[w.zubok-failed-empire]], 231. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Report of the 5th Department of the KGB, May 9, 1973, published in Morozov, *Yevreiskaya emigratsiya v svete novykh dokumentov*, 169 (cited by [[w.zubok-failed-empire]], 232 n.16).'
     tags: [ok:fields-place, a:polity:ussr]
+  - id: cal.1968.china-border-war
+    when: 1968, by
+    date: '1968'
+    at: before 1968-12-31
+    thread: china-border-war
+    also: [soviet-union, mongolia]
+    c: By 1968 six Soviet divisions stand in Outer Mongolia and sixteen at the Chinese border, facing forty-seven lightly armed Chinese divisions.
+    n: '[[w.luthi-sino-soviet-split]], 340. To check: Thomas Robinson, "The Sino-Soviet Border Conflict," in Stephen Kaplan, ed., *Diplomacy of Power* (Washington: Brookings, 1981), 272 (cited by [[w.luthi-sino-soviet-split]], 340 n.1); [[w.robinson-china-confronts-the-soviet]], 292, 299 (cited by [[w.luthi-sino-soviet-split]], 340 n.2).'
+    tags: [a:polity:mn, a:polity:prc, a:polity:ussr]
   - id: cal.1968-01-31.vietnam-tet-20
     when: Jan. 31
     date: '1968-01-31'

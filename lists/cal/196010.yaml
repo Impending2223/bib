@@ -416,6 +416,11 @@ entries:
     place: nyc
     thread: soviet-union-un
     c: Khrushchev to the General Assembly; he attacks the United States and its allies, and says only the admission of Communist China can avert the danger of nuclear war. Wadsworth speaks the same day.{1} In the agenda debate on Chinese representation, Khrushchev answers Wadsworth's case against inclusion and asks what happens if the socialist countries leave the United Nations.{5} Boland rules his remarks on Franco out of order, and they are left out of the record.{6} Only Communist China's admission, he says, could bring the U.N. normal work and in time disarmament.{3}
+    cut_from:
+      '5': '2'
+      '6': '2'
+      '3': '2'
+      '4': '2'
     n: '[FRUS 1958–60, II, doc. 200](https://history.state.gov/historicaldocuments/frus1958-60v02/d200) (editorial note; U.N. doc. A/PV.881); [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note). [[w.cq-weekly-report]], Oct. 7, 1960, 1680. [[w.prezidium-tsk-kpss-1954]], I, 1077 n.1 (the editors); [[w.luthi-sino-soviet-split]], 186. To check: U.N. doc. A/PV.881; The New York Times, Oct. 2, 1960; [[w.khrushchev-khrushchev-remembers-1974]], 472–73 (by FRUS 1958–60, II, doc. 200, an account that apparently runs this day together with Oct. 11). See [[cal.1960-09-23.soviet-union]]. Names: Khrushchev, Wadsworth, Boland, Franco.'
     src:
       c: 8a1374cd
@@ -425,12 +430,34 @@ entries:
         - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
         - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 5'
         - 'w.luthi-sino-soviet-split 186: 1, 5, 6, 3'
-    cut_from:
-      '5': '2'
-      '6': '2'
-      '3': '2'
-      '4': '2'
     tags: [name:khrushchev-nikita-s, name:wadsworth-james-j, name:boland-frederick-h, name:franco-y-bahamonde-francisco, a:polity:us, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: 8a1374cd
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 5, 6'
+            - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
+            - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 5'
+            - 'w.luthi-sino-soviet-split 186: 1, 5, 6, 3'
+        theirs:
+          c: 8a1374cd
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 5, 6'
+            - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
+            - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 5'
+            - 'w.luthi-sino-soviet-split 186: 1, 2, 3'
+        base:
+          c: 8a1374cd
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 2'
+            - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
+            - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 2'
+            - 'w.luthi-sino-soviet-split 186: 1, 2, 3'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-01.soviet-union-un-3
     when: Oct. 1–2
     date: '1960-10-01'
@@ -2570,7 +2597,7 @@ entries:
     thread: soviet-union-un
     c: Polish-American exile groups bring out 105,000 people against Khrushchev, with placards such as "Poland is still in chains."
     n: '[[w.luthi-sino-soviet-split]], 185. To check: *New York Times*, Oct. 3, 1960, 22 (cited by [[w.luthi-sino-soviet-split]], 185 n.227). Names: Khrushchev. Check: the day.'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:polity:pl]
   - id: cal.1960-10-03.narcotics
     when: Oct. 3, 1960
     date: '1960-10-03'
@@ -9681,7 +9708,8 @@ entries:
     thread: china-foreign
     also: [soviet-union]
     c: Soviet specialists still come to China on short-term assignments, with the equipment they are to assemble, after the withdrawal was completed in late August.
-    n: '[[w.luthi-sino-soviet-split]], 178. Made public: [[w.luthi-sino-soviet-split]], 178 (2008). To check: letter from Wandel to Florin, Oct. 9, 1960, PAAA-MfAA, M B Schwab, Microfiche A 17258, 2 (cited by [[w.luthi-sino-soviet-split]], 178 n.180).'
+    n: '[[w.luthi-sino-soviet-split]], 178. Made public: [[w.luthi-sino-soviet-split]], 178 (2008). To check: letter from Wandel to Florin, Oct. 9, 1960, Politisches Archiv des Auswärtigen Amtes, Bestand: Ministerium für Auswärtige Angelegenheiten [Political Archive of the Office for Foreign Affairs, Files of the Ministry for Foreign Affairs] (PAAA-MfAA), M B Schwab, Microfiche A 17258, 2 (cited by [[w.luthi-sino-soviet-split]], 178 n.180).'
+    tags: [a:polity:prc, a:polity:ussr]
   - id: cal.1960-10-10.elections-1960
     when: Oct. 10–13
     date: '1960-10-10'
@@ -11701,7 +11729,7 @@ entries:
       title: Commentary
       text:
         - 'Sergei Khrushchev (later) held that the behaviour, thrown in his father''s face at his ouster and still held against him by many Russians, was calculated, of the kind Khrushchev recalled from the prerevolutionary Duma and supposed still to go on in Western legislatures; Taubman (2003) finds it also petulant, a reflection of his failure to get his way: he was gratified that the Assembly agreed to debate decolonization and outraged that it sent his disarmament proposals to a smaller committee ([[w.taubman-khrushchev]], 476–77).'
-    tags: [name:khrushchev-nikita-s, name:sumulong-lorenzo, a:place:new-york-city, ok:fields-time, name:arkady-shevchenko]
+    tags: [name:khrushchev-nikita-s, name:sumulong-lorenzo, a:place:new-york-city, ok:fields-time, name:arkady-shevchenko, a:place:moscow]
   - id: cal.1960-10-12.court
     when: Oct. 12
     date: '1960-10-12'
@@ -30766,8 +30794,8 @@ entries:
     thread: china-economy
     also: [china-foreign]
     c: Chen Yi tells Chervonenko frankly that China is reorienting its trade "away from the socialist camp toward the 'capitalist' camp."
-    n: '[[w.luthi-sino-soviet-split]], 180. Made public: [[w.luthi-sino-soviet-split]], 180 (2008). To check: record of conversation with Chen Yi, Oct. 26, 1960, AVPRF, f. 0100, op. 53, d. 9, p. 454, 62 (cited by [[w.luthi-sino-soviet-split]], 180 n.192). Names: Chen Yi, Chervonenko.'
-    tags: [name:chen-yi, name:chervonenko-stepan-v]
+    n: '[[w.luthi-sino-soviet-split]], 180. Made public: [[w.luthi-sino-soviet-split]], 180 (2008). To check: record of conversation with Chen Yi, Oct. 26, 1960, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f. 0100, op. 53, d. 9, p. 454, 62 (cited by [[w.luthi-sino-soviet-split]], 180 n.192). Names: Chen Yi, Chervonenko.'
+    tags: [name:chen-yi, name:chervonenko-stepan-v, a:polity:prc]
   - id: cal.1960-10-27.laos
     when: Oct. 27
     date: '1960-10-27'
@@ -39273,7 +39301,7 @@ entries:
     also: [china-agriculture]
     c: While Mao, Liu Shaoqi and Deng Xiaoping are absorbed in preparations for the Moscow meeting, Zhou Enlai regains operational control over agriculture.
     n: '[[w.luthi-sino-soviet-split]], 186. Made public: [[w.luthi-sino-soviet-split]], 186 (2008). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping. Check: the day.'
-    tags: [name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping]
+    tags: [name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, a:place:moscow]
   - id: cal.1960-10-31.china-economy
     when: Oct. 31
     date: '1960-10-31'
@@ -39281,8 +39309,8 @@ entries:
     thread: china-economy
     also: [china-foreign, soviet-union]
     c: Ye Jizhuang, foreign trade minister, notifies the Soviet embassy that China suspends its existing deliveries of food and minerals and its orders for Soviet civilian and military goods, and will repay the 2 billion ruble trade debt in five years. With the remaining supply contracts suspended, Soviet specialists stop traveling to China.
-    n: '[[w.luthi-sino-soviet-split]], 179. Made public: [[w.luthi-sino-soviet-split]], 179 (2008). To check: Wang, *Zhonghua renmin gongheguo waijiaoshi*, II, 241 (cited by [[w.luthi-sino-soviet-split]], 179 n.181); Wang, II, 240–41; record of conversation, Oct. 31, 1960, AVPRF, f. 0100, op. 53, d. 9, p. 454, 70–81 (cited by [[w.luthi-sino-soviet-split]], 179 n.187). Names: Ye Jizhuang. Check: the Wang volume''s full title.'
-    tags: [name:ye-jizhuang]
+    n: '[[w.luthi-sino-soviet-split]], 179. Made public: [[w.luthi-sino-soviet-split]], 179 (2008). To check: [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 241 (cited by [[w.luthi-sino-soviet-split]], 179 n.181); [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 240–41; record of conversation, Oct. 31, 1960, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f. 0100, op. 53, d. 9, p. 454, 70–81 (cited by [[w.luthi-sino-soviet-split]], 179 n.187). Names: Ye Jizhuang. Check: the Wang volume''s full title.'
+    tags: [name:ye-jizhuang, a:polity:prc, a:polity:ussr]
   - id: cal.1960-10.soviet-union-2
     when: Oct., after the 13th
     date: 1960-10
@@ -39291,8 +39319,8 @@ entries:
     thread: soviet-union
     also: [china-moscow-1960]
     c: Back from New York, Khrushchev scolds Suslov for making "too many concessions 'during the Chinese scourge.'"
-    n: '[[w.luthi-sino-soviet-split]], 187. Made public: [[w.luthi-sino-soviet-split]], 187 (2008). To check: Troyanovskii, *Cherez*, 232; report by Suslov, Jan. 18, 1961, RGANI, f. 2, op. 1, d. 535, 136a–137 (cited by [[w.luthi-sino-soviet-split]], 187 n.244). Names: Khrushchev, Suslov.'
-    tags: [name:khrushchev-nikita-s, name:suslov-mikhail-a]
+    n: '[[w.luthi-sino-soviet-split]], 187. Made public: [[w.luthi-sino-soviet-split]], 187 (2008). To check: Oleg Troyanovskii, *Cherez gody i rasstoyaniya* (1997), 232; report by Suslov, Jan. 18, 1961, Rossiiskii Gosudarstvennyi Arkhiv Noveishei Istorii [Russian State Archive of Contemporary History] (RGANI), f. 2, op. 1, d. 535, 136a–137 (cited by [[w.luthi-sino-soviet-split]], 187 n.244). Names: Khrushchev, Suslov.'
+    tags: [name:khrushchev-nikita-s, name:suslov-mikhail-a, a:place:new-york-city, a:polity:prc]
   - id: cal.1960-10.china-moscow-1960-2
     when: Oct.
     date: 1960-10
@@ -39300,7 +39328,7 @@ entries:
     thread: china-moscow-1960
     c: Mao advises the delegation at the drafting committee to hold a hard line, convinced that the Soviets will buckle because they do not want a split.
     n: '[[w.luthi-sino-soviet-split]], 187. Made public: [[w.luthi-sino-soviet-split]], 187 (2008). To check: [[w.lengxi-shinian-lunzhan-1956-1966]], 364–65 (cited by [[w.luthi-sino-soviet-split]], 187 n.242). Names: Mao Zedong.'
-    tags: [name:mao-zedong]
+    tags: [name:mao-zedong, a:polity:ussr]
   - id: cal.1960-10.china-moscow-1960-3
     when: Oct.
     date: 1960-10
@@ -39308,7 +39336,7 @@ entries:
     thread: china-moscow-1960
     also: [soviet-union]
     c: At the drafting committee Deng Xiaoping demands that the Great Leap Forward be counted part of the "collective experience of socialist construction"; some of the Chinese delegation, in private talks with Soviet staff, hint that it has been a "failure."
-    n: '[[w.luthi-sino-soviet-split]], 187. Made public: [[w.luthi-sino-soviet-split]], 187 (2008). To check: Delyusin, "Nekotorye," 15–16 (cited by [[w.luthi-sino-soviet-split]], 187 n.245). Names: Deng Xiaoping.'
+    n: '[[w.luthi-sino-soviet-split]], 187. Made public: [[w.luthi-sino-soviet-split]], 187 (2008). To check: Lev Delyusin, "Nekotorye razmyshleniya o nachale sovetsko-kitaiskogo konflikta," paper, conference "Sino-Soviet Relations and Cold War," Beijing (1997), 15–16 (cited by [[w.luthi-sino-soviet-split]], 187 n.245). Names: Deng Xiaoping.'
     tags: [name:deng-xiaoping]
   - id: cal.1960-10.soviet-union-3
     when: Oct., mid-
@@ -39317,8 +39345,8 @@ entries:
     place: moscow
     thread: soviet-union
     c: By Troyanovsky's recollection the Kremlin, by a "conditioned reflex" in its dealings with China and the West, finds it a "suitable time for new attempts to arrange things with Beijing."
-    n: '[[w.luthi-sino-soviet-split]], 186. Made public: [[w.luthi-sino-soviet-split]], 186 (2008). To check: Troyanovskii, *Cherez gody*, 231–32 (cited by [[w.luthi-sino-soviet-split]], 186 n.233). Names: Troyanovsky.'
-    tags: [name:o-a-troyanovsky]
+    n: '[[w.luthi-sino-soviet-split]], 186. Made public: [[w.luthi-sino-soviet-split]], 186 (2008). To check: Oleg Troyanovskii, *Cherez gody i rasstoyaniya* (1997), 231–32 (cited by [[w.luthi-sino-soviet-split]], 186 n.233). Names: Troyanovsky.'
+    tags: [name:o-a-troyanovsky, a:polity:prc, a:place:peking]
   - id: cal.1960-10.elections-1960-23
     when: Oct., after the last debate
     date: 1960-10
