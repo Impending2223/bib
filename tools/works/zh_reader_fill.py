@@ -8,6 +8,9 @@ citations"; the job of Dec. 30, 2026, on branch chinese-titles).
                                                             entry, old, new; old and new as the TSV holds them, with
                                                             no YAML escapes); stops where old is not found exactly
                                                             once in the entry
+    python3 tools/works/zh_reader_fill.py english PAIRS.tsv  add the English of a title after its characters: each
+                                                            row of PAIRS.tsv is line, entry, English (line: the
+                                                            row's line number in the TSV, header the first line)
     python3 tools/works/zh_reader_fill.py --test            the tests of this file, on made-up text
 
 STYLE
@@ -129,6 +132,41 @@ def apply(plan_path):
     return sorted(changed)
 
 
+def insert_english(cit, english):
+    """The citation with its English after its title's characters: '"Pinyin" 字, [[w..]]' becomes
+    '"Pinyin" 字 ("English"), [[w..]]'. The characters are the run after the last closing quotation mark."""
+    ms = list(re.finditer(r'" ([^",]+?)(?=, \[|$)', cit))
+    if not ms:
+        return None
+    m = ms[-1]
+    at = m.end(1)
+    return cit[:at] + ' ("' + english + '")' + cit[at:]
+
+
+def english(pairs_path):
+    """The English of each row named in a pairs file (line, entry, English), by apply's rules."""
+    header, rows = read_rows()
+    plan = []
+    with open(pairs_path, encoding="utf-8") as f:
+        pairs = [line.rstrip("\n").split("\t") for line in f if line.strip("\n")]
+    for line, entry, eng in pairs[1:]:
+        r = rows[int(line) - 2]
+        if r[0] != entry or r[2] != "the English of the title":
+            sys.exit("line %s: not the English row of %s" % (line, entry))
+        new = insert_english(r[3], eng)
+        if new is None:
+            sys.exit("line %s: no title before the paper" % line)
+        plan.append([entry, r[3], new])
+    tmp = os.path.join(os.path.dirname(pairs_path), "_plan_%d.tsv" % os.getpid())
+    with open(tmp, "w", encoding="utf-8") as f:
+        for p in plan:
+            f.write("\t".join(p) + "\n")
+    try:
+        return apply(tmp)
+    finally:
+        os.remove(tmp)
+
+
 def test():
     t = "x:\n  - id: a.1\n    n: 'say ''hi'' Tai 台 here'\n  - id: a.2\n    n: 'Tai 台 again'\n"
     assert wanting(t, "a.1", "say 'hi' Tai 台 here")
@@ -140,6 +178,11 @@ def test():
     assert seg.count(yq("Tai 台")) == 1
     line = '"Yang Xu 杨诩", \'x\' 台'
     assert "\t" not in line and line.count('"') == 2
+    got = insert_english('"Cong shengli" 从胜利走向更大胜利, [[w.renmin-ribao]], [Jan. 12, 1960, 5](https://x/)', "From Victory")
+    assert got == '"Cong shengli" 从胜利走向更大胜利 ("From Victory"), [[w.renmin-ribao]], [Jan. 12, 1960, 5](https://x/)', got
+    got = insert_english('Yang Xu 杨诩 and Lin Hai 林海, "Cong" 从胜利, [[w.renmin-ribao]], [Jan. 12](https://x/)', "E")
+    assert got == 'Yang Xu 杨诩 and Lin Hai 林海, "Cong" 从胜利 ("E"), [[w.renmin-ribao]], [Jan. 12](https://x/)', got
+    assert insert_english('"Xinyang shijian" 信陽事件', "Xinyang Incident") == '"Xinyang shijian" 信陽事件 ("Xinyang Incident")'
     print("tests ok")
 
 
@@ -151,6 +194,8 @@ if __name__ == "__main__":
         print("kept %d, dropped %d" % (kept, dropped))
     elif len(sys.argv) == 3 and sys.argv[1] == "apply":
         print("changed:", "\n".join(apply(sys.argv[2])))
+    elif len(sys.argv) == 3 and sys.argv[1] == "english":
+        print("changed:", "\n".join(english(sys.argv[2])))
     else:
         print(__doc__)
         sys.exit(2)
