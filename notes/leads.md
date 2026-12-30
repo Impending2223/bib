@@ -7646,3 +7646,13 @@ Each awaits a source that gives its time; the book gives none.
 - IX 223: who "Buddy" was (cf. the Apr. 16 and May 12 entries) and who D. Walker was: cal.1964-06-12.textiles-and-fibers.
 - XXXI 16: who "Jack", to be hounded for a date, was: cal.1964-06-11.latin-america-3.
 - Names: Jorge E. Illueca (jorge-e-illueca) is likely the "Illueca" of 1960 (mr-illueca); one man under two keys.
+## FRUS June 4-13 documents (frus-1964-06-4, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-4-sonnet.md)
+- The Vietnam remainder of the June 10 meeting and its paper, FRUS 1964-68, I, 487-92 and 493-96 (XXVIII, docs. 88-89, omit them): cal.1964-06-10.vietnam.
+- The day of the suspension of Kubitschek's political rights (XXXI, doc. 214 does not date it); a Brazilian source: cal.1964-06-09.latin-america-brazil-3.
+- Seebohm's office: XVII, doc. 5 n.3 calls him an East German minister, apparently in error: cal.1964-05-19.west-germany-3.
+- XXXI, doc. 214 n.4 says telegram 2790 arrived after Gordon's call, apparently meaning 1716: cal.1964-06-09.latin-america-brazil-7.
+- XVI, doc. 58: the editors' persons list offers Chalmers B. Wood for "Wood" of the Foreign Office; the entry tags the British Wood: cal.1964-06-09.cyprus-7.
+## FRUS July 1-5, 1962 (frus-1962-07-1, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-1-sonnet.md)
+- Foreign. Khrushchev's July 2 speech on China (Moscow telegram 12, quoted in XXII, doc. 139 n.2) and the July 3 McCloy lunch: Soviet records not read: cal.1962-07-02.soviet-union, cal.1962-07-03.soviet-union.
+- Foreign. Khrushchev's message to Harriman at the Geneva conference on Laos (Confe 1176), not printed in FRUS 1961-63, XXIV: cal.1962-07-02.laos-3.
+- National. ACDA's fifth revision of the comprehensive test ban draft (June 18), WNRC, RG 383 (VII, doc. 193 n.2); the two other ACDA papers not found: cal.1962-06-18.testing, cal.1962-07-05.testing.
