@@ -7631,3 +7631,9 @@ Open questions:
 - National: the record of Khrushchev's letter that reached Eisenhower on Mar. 8 and of the answer, told from the New York Herald Tribune and news agencies (`cal.1960-03-19.soviet-union`).
 - Foreign: the originals behind the digests, none read: Rodong Sinmun, Mar. 6; Asahi Shimbun, evening, Mar. 4; Asahi Journal, Mar. 20; Frankfurter Allgemeine, Mar. 8; Foreign Report, Feb. 25 and Mar. 10; Combat, Mar. 5-6; El Siglo, Jan. 4; Blitz; Al-Akhbar of Beirut, Mar. 5; Harian Rakjat (Aidit's message).
 - Foreign: full names of the Lok Sabha speakers, of the West Bengal leader Chatterjee, and Latin forms for those the pages give only in Chinese (Libya's director of information, the governor of Kratie, the villages and peoples of the Pianma area).
+
+## FRUS documents of Feb. 8-9, 1962 (frus-1962-02-3; notes/book-checks/frus-1962-02-3-sonnet.md)
+
+### Sources not reached
+
+- Named by the documents, none opened: the U.S. base survey team's report of Mar. 7 (771.56311/3-762; XXI 131); XXV 52, the Mar. 30 meeting (`cal.1962-03-30.transition-and-staff`); the Soviet paper, Moscow telegram 2177 (XIV 284 n.2); Linner's letter of Feb. 10 (U.N. doc. S/5053/Add.7; *American Foreign Policy: Current Documents, 1961*, 834-36; XX 204 n.4); the White House announcement of Feb. 16 (*American Foreign Policy: Current Documents, 1962*, 1411-12; IX 242).
