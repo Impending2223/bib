@@ -1,0 +1,70 @@
+patch: frus-1965-02-7-merge
+by: 'merger of frus-1965-02-7, Dec. 30, 2026: order and split of the Feb. 19 Couve meeting (FRUS 1964–68, II, doc. 144; XII, doc. 43)'
+ops:
+- add:
+    entry:
+      id: cal.1965-02-19.vietnam-diplomacy-10
+      when: Feb. 19
+      date: '1965-02-19'
+      time_range:
+      - 1965-02-19T16:35Z
+      - 1965-02-19T17:30Z
+      time_zone: America/New_York
+      place: washington
+      thread: vietnam-diplomacy
+      also:
+      - france
+      - vietnam-saigon
+      part_of: cal.1965-02-19.vietnam-2
+      c: 'Johnson to Couve on the morning''s coup in Saigon: some ten governments in South Vietnam in the last few years; Couve says this surprises no one now and shows the basic problem, a political one. Johnson says Rusk has told him of good talks with de Gaulle, is glad Couve came, and admires de Gaulle''s getting away with few press conferences: he himself has held forty-six to Kennedy''s twenty-one, and is told that is not enough.'
+      n: '[FRUS 1964–68, II, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v02/d144); [FRUS 1964–68, XII, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v12/d43). Made public: FRUS 1964–68, II (1996). Names: Johnson, Couve de Murville, Rusk, de Gaulle, Kennedy.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:couve-de-murville-maurice
+      - name:rusk-dean
+      - name:de-gaulle-charles
+      - name:kennedy-john-f
+- edit:
+    id: cal.1965-02-19.vietnam-2
+    base: cb761eec
+    kind: correct
+    set:
+      c: 'Couve de Murville with Johnson at the White House: Hanoi readier than Peking to negotiate, Peking likely to agree.{1} Johnson: no running out on South Vietnam; "I''m not going to write the Vietcong a thank-you note for killing American boys at Pleiku."{2} With Ball, Bohlen, Bundy, Tyler, Alphand and Lucet, 11:35 to 12:30. For the press: various matters, South Vietnam among them; further questions to the White House. Parts follow on the coup and press conferences, Hanoi and negotiation, Johnson''s commitment, the French view, China and the Soviets, gold and the dock strike.{3}'
+      n: '[FRUS 1964–68, XII, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v12/d43) (the meeting, 11:35 a.m. to 12:30 p.m.). Bundy''s memorandum for the meeting, [FRUS 1964–68, II, doc. 143](https://history.state.gov/historicaldocuments/frus1964-68v02/d143) ("Your meeting with Couve de Murville at 11:30 this morning"); Remarks at the Swearing In of John A. Gronouski as Postmaster General, [1965 Pub. Papers 209](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=285) (Feb. 19, 1965) (the note: the President spoke at 12:45 p.m.; Couve "had met with the President just prior to the swearing-in ceremony"). [[w.logevall-choosing-war]], 357 (the meeting; the words). [[w.preston-war-council]], 183 (Bundy at the meeting: France thinks there can be no stable government while the United States stays, "while we think that there can be no solution if we leave"). To check: Memcon, Feb. 19, 1965, NSF VN, LBJ Library (cited by [[w.logevall-choosing-war]],
+        357 n.50); memcon, Feb. 19, 1965, FRUS 1964–68, II, 332 (cited by [[w.preston-war-council]], 183 n.63). After Bundy''s memorandum for the meeting: [[cal.1965-02-19.vietnam-4]]. See [[cal.1965-02-07.vietnam]]. The opening remarks, from [FRUS 1964–68, XII, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v12/d43): [[cal.1965-02-19.vietnam-diplomacy-10]]. Names: Couve de Murville, Johnson, Ball, Bohlen, McGeorge Bundy, Tyler, Alphand, Lucet.'
+      tags:
+      - name:couve-de-murville-maurice
+      - name:johnson-lyndon-b
+      - a:place:hanoi
+      - a:place:peking
+      - a:polity:rvn
+      - a:place:pleiku
+      - name:ball-george-w
+      - name:bohlen-charles-e
+      - name:bundy-mcgeorge
+      - name:tyler-william-r
+      - name:alphand-herve
+      - name:lucet-charles-e
+      time_range:
+      - 1965-02-19T16:35Z
+      - 1965-02-19T17:30Z
+- follows:
+    id: cal.1965-02-19.vietnam-diplomacy
+    add:
+    - cal.1965-02-19.vietnam-diplomacy-10
+    basis: the printed order of the conversation in [FRUS 1964–68, II, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v02/d144)
+- follows:
+    id: cal.1965-02-19.vietnam-diplomacy-5
+    add:
+    - cal.1965-02-19.vietnam-diplomacy-4
+    basis: the printed order of the conversation in [FRUS 1964–68, II, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v02/d144)
+- follows:
+    id: cal.1965-02-19.vietnam-diplomacy-6
+    add:
+    - cal.1965-02-19.vietnam-diplomacy-5
+    basis: the printed order of the conversation in [FRUS 1964–68, II, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v02/d144)
+- follows:
+    id: cal.1965-02-19.vietnam-diplomacy-7
+    add:
+    - cal.1965-02-19.vietnam-diplomacy-6
+    basis: the printed order of the conversation in [FRUS 1964–68, II, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v02/d144)
