@@ -1728,19 +1728,36 @@ entries:
     thread: china-center
     follows:
       - cal.1965-11-05.china-leadership-5
-    c: 'Peking 北京, to 7 p.m. The Secretariat meets; Yang Shangkun 杨尚昆 there.{1} Peng Zhen presides. The Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng and others on the tasks of the Central Institute of Marxism-Leninism, centered on the Party''s history and Mao Zedong Thought; Mao has named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying. Peng''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission; supplies under the Planning Commission, delivered to the door, 10 percent saved; new projects held in check.{2}'
+    c: 'Peking 北京, to 7 p.m. The Secretariat meets; Yang Shangkun 杨尚昆 there.{1} Peng Zhen presides. The Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng and others on the tasks of the Central Institute of Marxism-Leninism, centered on the Party''s history and Mao Zedong Thought; Mao has named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying.{3} Peng Zhen''s six points on the third front (below).{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.yang-shangkun-riji]], II, 685 (Nov. 5, 1965); [[w.peng-zhen-nianpu-1902]], IV, 446 (Nov. 5, 1965; Peng Zhen presides; the Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng 胡绳 and others on the tasks of the Central Institute of Marxism-Leninism, its center the Party''s history and Mao Zedong Thought, and the writing of the Party''s history: Mao named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying; the minutes of the capital construction conference discussed; the Organization Department''s list of appointments passed; Peng''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission, the field armies managed centrally, trials first in the southwest and northwest; supplies under the Planning Commission, delivered to the door, 10 percent saved; multiyear projects planned through; better equipment paid for by thrift; third-front committees in the regions, political departments in the Construction Commission; new projects held in check, stretching the front the greatest waste); [[w.peng-zhen-nianpu-1902]], IV, 446. The words: 参加书记处会议到7时 (II, 685). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-11-05.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 685, its order on the page). Names: Yang Shangkun, Peng Zhen, Chen Boda, Zhou Yang, Hu Sheng, Mao Zedong, Dong Biwu, Hu Qiaomu, Tian Jiaying.'
     src:
-      c: 199e9d1f
+      c: a994dda4
       rows:
-        - 'w.yang-shangkun-riji II, 685: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 446: 2'
+      - 'w.yang-shangkun-riji II, 685: 1'
+      - 'w.peng-zhen-nianpu-1902 IV, 446: 3'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:peng-zhen, name:chen-boda, name:zhou-yang, name:hu-sheng, name:mao-zedong, name:dong-biwu, name:hu-qiaomu, name:tian-jiaying, ok:note-substance, a:place:peking]
     time_range:
       - 1965-11-05T04:00Z
       - 1965-11-05T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1965-11-05.china-third-front
+    when: Nov. 5
+    date: '1965-11-05'
+    place: peking
+    thread: china-third-front
+    also: [china-industry]
+    part_of: cal.1965-11-05.china-leadership-6
+    c: 'At the Secretariat on Nov. 5: Peng Zhen''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission; supplies under the Planning Commission, delivered to the door, 10 percent saved; new projects held in check.{4}'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 446 (Nov. 5, 1965; Peng Zhen presides; the Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng 胡绳 and others on the tasks of the Central Institute of Marxism-Leninism, its center the Party''s history and Mao Zedong Thought, and the writing of the Party''s history: Mao named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying; the minutes of the capital construction conference discussed; the Organization Department''s list of appointments passed; Peng''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission, the field armies managed centrally, trials first in the southwest and northwest; supplies under the Planning Commission, delivered to the door, 10 percent saved; multiyear projects planned through; better equipment paid for by thrift; third-front committees in the regions, political departments in the Construction Commission; new projects held in check, stretching the front the greatest waste). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1965-11-05.china-leadership-6]]. Names: Peng Zhen.'
+    tags: [name:peng-zhen, polity:prc, vis:only:prc]
+    src:
+      c: a2032bf0
+      rows:
+      - 'w.peng-zhen-nianpu-1902 IV, 446: 4'
   - id: cal.1965-11-05.china-leadership-7
     when: Nov. 5
     date: '1965-11-05'
@@ -4520,17 +4537,49 @@ entries:
     when: Nov. 15–18
     date: '1965-11-15'
     thread: china-zhou
-    c: 'Zhou attends the enlarged Politburo meeting, Nov. 15–18, on the 1966 plan, construction priorities and half-work, half-study.{1} Nov. 16: not to let anyone take half-work half-study as meaning now to abolish the three great differences; the direction is firm but abolition takes a long time; it is a matter of policy and direction; the aim of education: serve the proletariat''s politics, join production and labor, and half-work half-study will train young people with socialist awareness and learning.{2} Nov. 17–18, on the national economic plan: the Third Plan took nine months to feel out, has a first summing up, nearer reality, now firm it up;{3} "prepare for war, prepare for famine, for the people" is both strategic line and present work; farming central to it: rely on peasants, the collective, science; war preparation and third-front building do not mean neglecting farming; spend less, do more. Proposes the Center approve. The meeting decides to push trials and spread half-work half-study and half-farm half-study schooling, and agrees with Liu''s "five years'' trial, ten years'' spread, a little more trial if needed", and approves the 1966 capital construction plan in principle.{4}'
+    c: 'Zhou attends the enlarged Politburo meeting, Nov. 15–18, on the 1966 plan, construction priorities and half-work, half-study.{1} The meeting decides to push trials and spread half-work half-study and half-farm half-study schooling, and agrees with Liu''s "five years'' trial, ten years'' spread, a little more trial if needed", and approves the 1966 capital construction plan in principle.{6} Zhou on half-work, half-study and on the national plan (below).{7}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 764–65 (Nov. 15–18, 1965); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628 (Nov. 15 and 16, 1965; Liu presides at the enlarged Politburo meeting again on the system of urban half-work, half-study education and says the industrial departments are both production teams and teaching teams and must attend to education, and that young people at labor need care for health, with hours not too long or heavy; some half-work, half-study schools have heavy labor and heavy lessons too); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628–29 (Nov. 17 and 18, 1965; Liu presides at the enlarged Politburo meeting, which hears Yu Qiuli on the national planning conference, Gu Mu on capital construction, Zhao Erlu on the defense industry and Wu Bo on finance, and in principle approves the 1966 national economic plan); [[w.peng-zhen-nianpu-1902]], IV, 448 (Nov. 15–18, 1965; Peng Zhen at the enlarged Politburo under Liu Shaoqi, again on half-work, half-study in the cities and on the 1966 plan and the priorities of construction); [[w.zhu-de-nianpu-xinbian]], III, 1943 (Nov. 15–16, 1965; Zhu De 朱德 at the enlarged Politburo meeting 中共中央政治局扩大会议, again on half-work, half-study in the cities; Nov. 17–18, at the enlarged Politburo meeting, which hears Yu Qiuli 余秋里, first deputy chairman of the State Planning Commission 国家计委, on the national planning conference, Gu Mu 谷牧, chairman of the State Construction Commission 国家建委, on capital construction, Zhao Erlu 赵尔陆, standing deputy director of the National Defense Industry Office 国防工办, on the defense industry, and Wu Bo 吴波, Vice-Minister of Finance 财政部副部长, on the finances, and approves in principle the 1966 plan and its construction priorities). Made public: 1996. Names: Zhou Enlai, Liu Shaoqi.'
     src:
-      c: b0bf63a4
+      c: 625d31b3
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628: 1'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 1, 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 448: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1943: ?'
+      - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
+      - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628: 1'
+      - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 1'
+      - 'w.peng-zhen-nianpu-1902 IV, 448: ?'
+      - 'w.zhu-de-nianpu-xinbian III, 1943: ?'
     tags: [name:zhou-enlai, name:liu-shaoqi, polity:prc, vis:only:prc]
+  - id: cal.1965-11-15.china-zhou
+    when: Nov. 15–18
+    date: '1965-11-15'
+    thread: china-zhou
+    also: [china-propaganda]
+    part_of: cal.1965-11-15.china-leadership-4
+    c: 'At the enlarged Politburo meeting: Nov. 16, Zhou Enlai: not to let anyone take half-work half-study as meaning now to abolish the three great differences; the direction is firm but abolition takes a long time; it is a matter of policy and direction; the aim of education: serve the proletariat''s politics, join production and labor, and half-work half-study will train young people with socialist awareness and learning.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 764–65 (Nov. 15–18, 1965). Made public: 1996. See [[cal.1965-11-15.china-leadership-4]]. Names: Zhou Enlai.'
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc]
+    src:
+      c: ee73060f
+      rows:
+      - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
+  - id: cal.1965-11-15.china-zhou-2
+    when: Nov. 15–18
+    date: '1965-11-15'
+    thread: china-zhou
+    also: [china-economy, china-third-front, china-agriculture]
+    part_of: cal.1965-11-15.china-leadership-4
+    follows:
+      - cal.1965-11-15.china-zhou
+    c: 'At the enlarged Politburo meeting: Nov. 17–18, Zhou Enlai on the national economic plan: the Third Plan took nine months to feel out, has a first summing up, nearer reality, now firm it up;{3} "prepare for war, prepare for famine, for the people" is both strategic line and present work; farming central to it: rely on peasants, the collective, science; war preparation and third-front building do not mean neglecting farming; spend less, do more. Proposes the Center approve.{5}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 764–65 (Nov. 15–18, 1965); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628–29 (Nov. 17 and 18, 1965; Liu presides at the enlarged Politburo meeting, which hears Yu Qiuli on the national planning conference, Gu Mu on capital construction, Zhao Erlu on the defense industry and Wu Bo on finance, and in principle approves the 1966 national economic plan). Made public: 1996. See [[cal.1965-11-15.china-leadership-4]]. Names: Zhou Enlai.'
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc]
+    src:
+      c: e85eb628
+      rows:
+      - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
+      - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 3'
   - id: cal.1965-11-15.china-leadership-5
     when: Nov. 15
     date: '1965-11-15'
