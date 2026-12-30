@@ -24,7 +24,7 @@ Points for this run:
 - A person: search `sources/people.yaml`, the lists and the calendar's tags (`grep -rho 'name:[a-z-]*SURNAME[a-z-]*' lists | sort -u`) before you add a row; use the key found. A new row is keyed by the full name in its own order.
 - Cover the whole of your span before you spend long on any one part of it. If you must stop early, say where.
 - Tell every dated act the source gives, whoever did it (another government, a party, a court), if no entry tells it yet: "another source's act" is no ground for leaving it out (C1).
-- A witness row is for a document, recording or study that the source's note names. Make none for the speeches, letters or documents the volume itself prints.
+- A witness row is for a document, recording or study that the source's note names, and for each document the volume itself prints (the volume is its print: an edge of `kind: print`, `at:` the page and note of its heading). Register every note you cite, at the page its mark is on.
 - Write the patch as you go, a stretch of pages at a time, so that nothing is lost if you are cut off.
 - Stop only a program you started, by its process id: never `pkill` by a pattern, since others run the same commands.
 - The check before handing in is made from the page, never from memory: print each page (or stretch of the e-book) again, beside the lines you wrote from it, and compare the two; do all of it, every entry and every added word, and look above all for a hedge lost ("seems", "is said to", a condition), a prospect told as a fact, and words given to the wrong person; report how many entries you compared and how many you mended, and write both figures in the note. A run whose report lacks them is sent back.
