@@ -7721,3 +7721,14 @@ Open questions:
 
 - cal.1962-02-17.press: the volume dates the Washington Post printing of Browne's despatch Feb. 13, before the despatch's Feb. 17 (II, doc. 70 n.4); the newspaper would settle it.
 - cal.1962-02-16.latin-america-brazil: the governor is spelled "Brizzola" in FRUS XII, doc. 221.
+
+## Cankao xiaoxi, Mar. 30 and 31, 1960 (merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-30-sonnet.md)
+
+### Sources not reached
+
+- The originals behind the entries, none held: *Time and Tide*, Feb. 27; *Die Wirtschaft*, Feb. 11 (Reynard on India's farming); *Politika*, Jan. 30; the Hindustan Times, Feb. 7; Sawt al-Ahrar, Mar. 3; Ittihad al-Shaab, Mar. 11; *Journal de Genève*, Mar. 14; *Christian Science Monitor*, Mar. 23; *The Times*, Mar. 29.
+
+### Events and figures not settled
+
+- Names read from characters, carrying Checks: Colonel Samuel Huo'erna (U.S. National War College), George Xilafu (Victorian meat workers), Vice-rector Qiaoerqieweiqi (Belgrade), Nuobu (the Memphis laundryman), the Polish weekly the page calls Shishi, the Indian paper it calls Wenhui bao.
+- cal.1960-03-28.south-africa: White (怀特), director of the South African Institute of Race Relations, perhaps Quintin Whyte (not verified).
