@@ -21,7 +21,3 @@ Each reader writes its findings into the work's book-check file (`notes/book-che
 ## Sükhbaatar Square
 
 The Mongolian names now take their marks, so the man is written Su̇khbaatar. One entry names the square in Ulan Bator called after him, "Sükhbaatar Square", which is the square's name in English. Should the square follow the man's spelling? Default meanwhile: the square keeps its English name. Applies to: one entry; `notes/names/russian-romanization.md`. Asked: 2026-12-22.
-
-## The long rows of links on the Executive Branch pages
-
-Under each officer, the Executive pages list a link to every calendar entry that names the officer, each link only a date. Rusk's row under Johnson has about 7,500 of them, and they make the State Department's page 5.2 MB, over the 5 MB limit. The same links are on the officer's own page in Names. How should a long row be shortened? (1) An officer with more than 100 entries gets a line of years with counts, "Calendar: 1964 (2,310), 1965 (1,870)", each year linked to that officer's page in Names; a shorter row stays as it is. That page falls to about 1 MB, and the 27 Executive pages together from about 68 MB to about 24. (2) The row keeps its dates, but only those of the officer's own time in the post on that page. (3) No change. The counts in the example are made up; the sizes are measured on the build of Dec. 29. Default meanwhile: no change, and the page is let over the limit; the session advises (1). Applies to: `tools/bib/executive.py`, `tools/bib/congress.py` (`lines`), `pages.yaml` (`exempt:`). Asked: 2026-12-29.
