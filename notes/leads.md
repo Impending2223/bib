@@ -7656,3 +7656,13 @@ Each awaits a source that gives its time; the book gives none.
 - Foreign. Khrushchev's July 2 speech on China (Moscow telegram 12, quoted in XXII, doc. 139 n.2) and the July 3 McCloy lunch: Soviet records not read: cal.1962-07-02.soviet-union, cal.1962-07-03.soviet-union.
 - Foreign. Khrushchev's message to Harriman at the Geneva conference on Laos (Confe 1176), not printed in FRUS 1961-63, XXIV: cal.1962-07-02.laos-3.
 - National. ACDA's fifth revision of the comprehensive test ban draft (June 18), WNRC, RG 383 (VII, doc. 193 n.2); the two other ACDA papers not found: cal.1962-06-18.testing, cal.1962-07-05.testing.
+## AAPD 1962, docs. 364-387 in part (aapd-1962-r33, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r33-sonnet.md)
+- The records behind the notes (VS-Bd., B 2, B 34, B 66, B 81, B 110 and others): registered as witnesses, none held.
+- *Kabinettsprotokolle* 1962 for the Euphrates sitting of Oct. 10 (464 f.) and the Cabinet of July (313-16), cited by the editors and not read.
+## AAPD 1962, docs. 388-427 in part (aapd-1962-r34, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r34-sonnet.md)
+- cal.1962-09-06.berlin-and-vienna-3: what Brandt said; DzD IV/8, 1023 f., 1032 f.
+- cal.1962-10-19.berlin-and-vienna-2: the text of point 3 of the SPD's Twelve Points and the place; DzD IV/8, 1317.
+## DDF 1962, tome II, nos. 105-144 (ddf-1962-2-r13, merged Dec. 30, 2026)
+- cal.1962-11-09.japan: the text of the Liao-Takasaki agreement of Nov. 10, 1962 (w.ddf-1962, II, 390 n.2; Tokyo telegrams 1604-05, 1675-78, 1693-99, not printed).
+- cal.1962-10-23.ethiopia: the day of Honnorat's audience with Abiy Abebe (despatch 121/AL, Asmara, Oct. 26, 1962).
+- cal.1962-11-04.vatican: the despatch 320/EU of Dec. 7, 1962, on the papal candidates, not printed (380 n.3).
