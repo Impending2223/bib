@@ -1446,7 +1446,7 @@ entries:
       c: b2ec3990
       rows:
         - 'w.yang-shangkun-riji II, 639: all'
-    tags: [polity:prc, vis:only:prc, name:xu-liqun, name:yang-shangkun, name:yu-guangyuan, a:place:peking, a:place:guangyuan]
+    tags: [polity:prc, vis:only:prc, name:xu-liqun, name:yang-shangkun, name:yu-guangyuan, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1965-07-06.china-leadership-4
     when: July 6
@@ -1869,6 +1869,15 @@ entries:
       - 1965-07-07T09:00Z
       - 1965-07-07T11:00Z
     time_zone: Europe/Moscow
+  - id: cal.1965-07-07.intelligence
+    when: July 7
+    date: '1965-07-07'
+    place: san-francisco
+    thread: intelligence
+    follows:
+      - cal.1965-05-26.intelligence
+    c: The FBI's mail-opening Survey No. 5 resumes at the Rincon Annex Post Office, with postal officials' help.
+    n: '[[w.sen-church-final-report-book-iii]], 644. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
   - id: cal.1965-07-08.vietnam
     when: July 8
     date: '1965-07-08'
@@ -9546,6 +9555,15 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 55 (July 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 55 (2016). Names: Brezhnev, Karlov, Kirilenko, Mazurov, Kulakov, Rudakov, Demichev, Ustinov, Sholokhov, Tikunov, Mzhavanadze, M. T. Yefremov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:karlov, name:kirilenko-andrei-p, name:mazurov-kirill-t, name:kulakov, name:a-p-rudakov, name:demichev-pyotr-n, name:ustinov-dmitriy-f, name:sholokhov, name:v-s-tikunov, name:mzhavanadze, name:m-t-yefremov, vis:only:ussr, ok:fields-place, a:place:khabarovsk]
     time_zone: Europe/Moscow
+  - id: cal.1965-07-28.yugoslavia
+    when: July 28
+    date: '1965-07-28'
+    place: brioni
+    thread: yugoslavia
+    also: [vietnam-diplomacy]
+    c: Harriman visits Tito at Brioni, Crnobrnja then Secretary General to Tito; their talk centers on the Vietnam war.
+    n: '[FRUS 1964–68, XVII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v17/d186) (text and n.2). Made public: FRUS 1964–68, XVII (1996). To check: memorandum of conversation, July 28, 1965, with airgram A-05 from Belgrade, July 30, 1965, POL 7 US/HARRIMAN (cited by FRUS 1964–68, XVII, doc. 186 n.2). Names: Harriman, Tito, Crnobrnja.'
+    tags: [name:harriman-w-averell, name:tito-josip-broz, name:crnobrnja-bogdan, a:place:brioni]
   - id: cal.1965-07-29.medicare
     when: July 29
     date: '1965-07-29'
@@ -11229,3 +11247,16 @@ entries:
       - 1965-07-31T07:30Z
       - 1965-07-31T16:00Z
     time_zone: Europe/Moscow
+  - id: cal.1965-07.crime-and-hijacking
+    when: July–Aug.
+    date: 1965-07
+    place: washington
+    thread: crime-and-hijacking
+    also: [intelligence]
+    c: Edward Long's subcommittee finds widespread unlawful electronic surveillance by IRS Intelligence. Commissioner Cohen testifies that the organized-crime drive since February 1961 had completed 3,130 full investigations by Mar. 31, 1965, recommending prosecution in 2,452, with 1,214 convictions and over $219 million in taxes and penalties recommended. Over 60 percent of organized-crime prosecutions came from IRS work. Controlling 3,000 investigators' use of devices is, he says, no simple matter. The money the IRS spends securing evidence rises from $159,000 in fiscal 1960 to $827,000 in fiscal 1964.
+    n: '[[w.sen-church-final-report-book-iii]], 872–73 & nn.116–17. To check: Long Committee hearings, pp. 126–27 (cited by [[w.sen-church-final-report-book-iii]], 872 n.117); Letter, Commissioner, IRS, to Senator Long, July 11, 1967 (cited by [[w.sen-church-final-report-book-iii]], 872 n.117). Names: Cohen, Long.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the abuses came directly from the structure made for the organized-crime drive and do not reflect on its purpose ([[w.sen-church-final-report-book-iii]], 869).'
+    tags: [name:cohen-sheldon-s, name:long-edward-v]

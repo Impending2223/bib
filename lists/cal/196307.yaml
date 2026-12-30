@@ -364,7 +364,7 @@ entries:
     date: '1963-07-02'
     thread: testing
     c: 'Khrushchev in East Berlin: the Soviet Union willing to conclude an agreement banning tests in the atmosphere, outer space and under water;{1} "the question of inspection no longer arises."{2} Ball to Kennedy: "a three-environment ban with no moratorium on underground tests";{3} the question whether a NATO–Warsaw Pact non-aggression treaty goes with it.{4}'
-    n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Khrushchev to Harriman, July 26: during his "visit to GDR" he was pleasantly surprised by the situation there; for his presence in East Berlin only, not the speech or the day). [[w.reeves-president-kennedy]], 540–41; [[w.rusk-as-i-saw-it-1990]], 256 (the speech); [[w.sorensen-kennedy]], 736 (Khrushchev''s speech); [[w.fursenko-khrushchevs-cold-war]], 526; [[w.poole-joint-chiefs-of-staff]], 103; [[w.odonnell-johnny-we-hardly-knew]], 407, 411 (the speech Khrushchev made a few weeks after the American University address in East Berlin, endorsing the atmospheric test ban; he decided to ignore the City Hall speech and "to accept the Free University speech"; not the three environments, inspection or Ball); [[w.chang-friends-and-enemies]], 241 (Khrushchev ready to accept a limited ban, with a non-aggression pact between NATO and the Warsaw Pact signed at the same time); [[w.qian-xiangli-lishi-de-bianju]], 356 (Khrushchev at Berlin, July 2); [[w.prezidium-tsk-kpss-1954]], I, 1134 n.4. [[w.ball-past-has-another-pattern]], 200 (at Andrews, Ball''s memorandum). Check: the speech''s text, none released by the Soviets that day. Names: Khrushchev, Ball, Kennedy.'
+    n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Khrushchev to Harriman, July 26: during his "visit to GDR" he was pleasantly surprised by the situation there; for his presence in East Berlin only, not the speech or the day). [[w.reeves-president-kennedy]], 540–41; [[w.rusk-as-i-saw-it-1990]], 256 (the speech); [[w.sorensen-kennedy]], 736 (Khrushchev''s speech); [[w.fursenko-khrushchevs-cold-war]], 526; [[w.poole-joint-chiefs-of-staff]], 103; [[w.odonnell-johnny-we-hardly-knew]], 407, 411 (the speech Khrushchev made a few weeks after the American University address in East Berlin, endorsing the atmospheric test ban; he decided to ignore the City Hall speech and "to accept the Free University speech"; not the three environments, inspection or Ball); [[w.chang-friends-and-enemies]], 241 (Khrushchev ready to accept a limited ban, with a non-aggression pact between NATO and the Warsaw Pact signed at the same time); [[w.qian-xiangli-lishi-de-bianju]], 356 (Khrushchev at Berlin, July 2); [[w.prezidium-tsk-kpss-1954]], I, 1134 n.4; [[w.taubman-khrushchev]], plates after 588 (caption). [[w.ball-past-has-another-pattern]], 200 (at Andrews, Ball''s memorandum). Check: the speech''s text, none released by the Soviets that day. Names: Khrushchev, Ball, Kennedy.'
     src:
       c: 800421ae
       rows:
@@ -381,6 +381,7 @@ entries:
         - 'w.chang-friends-and-enemies 241: ?'
         - 'w.qian-xiangli-lishi-de-bianju 356: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 1134 n.4: 1, 2, 3, 4'
+        - 'w.taubman-khrushchev plates after 588: ?'
     tags: [name:khrushchev-nikita-s, name:ball-george-w, name:kennedy-john-f, ok:fields-place, a:place:east-berlin, a:polity:ussr]
   - id: cal.1963-07-02.robert-kennedy
     when: July 2
@@ -634,6 +635,15 @@ entries:
       - 1963-07-02T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1963-07-02.intelligence
+    when: July 2
+    date: '1963-07-02'
+    place: new-york-city
+    thread: intelligence
+    also: [soviet-union]
+    c: FBI agents arrest two alleged Soviet illegal agents using the names Robert and Joy Ann Baltch.
+    n: '[[w.sen-church-final-report-book-iii]], 663. Names: Robert Baltch, Joy Ann Baltch. Check: the place of the arrest.'
+    tags: [name:robert-baltch, name:joy-ann-baltch, a:polity:ussr]
   - id: cal.1963-07-03.king
     when: July 3
     date: '1963-07-03'
@@ -2009,7 +2019,7 @@ entries:
     also: [desegregation-public-places]
     follows:
       - cal.1963-07.maryland
-    c: Gwynn Oak. Demonstrators march a second time, despite the new commission; about 100 are arrested and a woman is hurt.
+    c: Gwynn Oak. Demonstrators march a second time, though the council has passed the commission bill; about 100 are arrested and a woman is hurt.
     n: '[[w.witcover-white-knight]], 77.'
     tags: [state:md]
   - id: cal.1963-07-08.elections-1964
@@ -2259,6 +2269,21 @@ entries:
     c: Patman introduces H.R. 7405, letting the U.S. governor of the World Bank vote for an increase in its authorized capital stock.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Names: Patman.'
     tags: [name:patman-wright]
+  - id: cal.1963-07-08.testing
+    when: July 8, 1963
+    date: '1963-07-08'
+    thread: testing
+    also: [soviet-union-u2, belgium]
+    perhaps:
+      - cal.1963-07-26.berlin-and-vienna
+    c: 'Khrushchev to the Belgian Foreign Minister, Spaak: satellites make aerial inspection unnecessary for a European arms control system.{1} A CIA paper of 1964 has him telling Spaak in 1963 too that the Soviets were photographing the United States and could produce the pictures.{2}'
+    n: '[FRUS 1964–68, X, doc. 34](https://history.state.gov/historicaldocuments/frus1964-68v10/d34) (¶7.h). [FRUS 1964–68, X, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v10/d32) (as Hughes recounts it). Made public: FRUS 1964–68, X (2001). Check: that the remark in FRUS 1964–68, X, doc. 34, is this talk; it gives only the year. Names: Khrushchev, Spaak.'
+    src:
+      c: 5ac68d30
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d32: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d34: 2'
+    tags: [name:khrushchev-nikita-s, name:spaak-paul-henri, a:polity:us]
   - id: cal.1963-07-09.railroads
     when: July 9
     date: '1963-07-09'
@@ -2506,8 +2531,8 @@ entries:
     thread: maryland
     follows:
       - cal.1963-07-07.maryland
-    c: 'Towson. Agnew names the eleven members of the human relations commission: of 21 names the two civil-rights groups that helped write the bill had sent, only King''s. He names his law partner Gus Hennegan, G. Gordon Power, Michael G. Holofcener of a good-government group and others, with Edgar Feingold, a former *Sun* reporter, executive director.'
-    n: '[[w.witcover-white-knight]], 77–78. Names: Agnew, King, Hennegan, Power, Holofcener, Feingold. Check: the day; "On Tuesday".'
+    c: Towson. Agnew names the eleven members of the human relations commission. By King, of the 21 names sent by the two civil-rights groups that helped write the bill, only King's is taken. He also names his law partner Gus Hennegan, G. Gordon Power, Michael G. Holofcener of a good-government group and others, with Edgar Feingold, a former *Sun* reporter, as executive director.
+    n: '[[w.witcover-white-knight]], 77–78. Names: Agnew, King, Hennegan, Power, Holofcener, Feingold. "On Tuesday" after Sunday, July 7.'
     tags: [name:agnew-spiro-t, name:eugene-l-king-sr, name:gus-hennegan, name:g-gordon-power, name:michael-g-holofcener, name:edgar-feingold, state:md]
   - id: cal.1963-07-09.maryland-2
     when: July 9
@@ -2519,6 +2544,10 @@ entries:
       - cal.1963-07-09.maryland
     c: 'Agnew: the July 4 demonstration served "some useful purposes" and sped his actions; the July 7 marchers, after the council acted, lost sight of their responsibility, burdened the county police, wasted taxpayers'' money and gave way to "ill-advised haste and emotional self-hypnosis."'
     n: '[[w.witcover-white-knight]], 78. Names: Agnew.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Feingold (later): Agnew "hated deadlines, and pressures," held to legal procedure, and had a "real feeling for ''ordinarism''": any departure from his own standards of dress, grooming, speech or tactics offended him. ([[w.witcover-white-knight]], 78–79).'
     tags: [name:agnew-spiro-t, state:md]
   - id: cal.1963-07-09.amendments
     when: July 9
@@ -3097,16 +3126,26 @@ entries:
     place: washington
     thread: intelligence
     also: [civil-rights-the-executive]
-    c: Hoover, on the FBI's own initiative, gives the Civil Rights Division information from a "confidential source" on plans for a demonstration in Virginia, the background of its sponsor and the intention to make "a test case."
-    n: '[[w.sen-church-final-report-book-ii]], 82. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Robert Kennedy, memorandum, July 11, 1963 (cited by [[w.sen-church-final-report-book-ii]], 82). Names: Hoover, Robert Kennedy. Check: the place.'
+    c: Hoover, on the FBI's own initiative, gives the Civil Rights Division information from a "confidential source" on plans for a demonstration in Virginia, the background of its sponsor and the intention to make "a test case."{1}
+    n: '[[w.sen-church-final-report-book-ii]], 82; [[w.sen-church-final-report-book-iii]], 489 n.458. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Robert Kennedy, memorandum, July 11, 1963 (cited by [[w.sen-church-final-report-book-ii]], 82). Names: Hoover, Robert Kennedy. Check: the place.'
+    src:
+      c: c842c968
+      rows:
+        - 'w.sen-church-final-report-book-ii 82: 1'
+        - 'w.sen-church-final-report-book-iii 489 n.458: 1'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f, a:place:virginia]
   - id: cal.1963-07-11.intelligence-2
     when: July 11
     date: '1963-07-11'
     place: washington
     thread: intelligence
-    c: The Commissioner of Internal Revenue writes Myer Feldman of expanding the program to make "10,000 examinations of [tax] exempt organizations of all types including the extremist groups." It never fully materializes.
-    n: '[[w.sen-church-final-report-book-ii]], 168. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from the Commissioner, IRS, to Myer Feldman, July 11, 1963 (cited by [[w.sen-church-final-report-book-ii]], 168 n.10). Names: Caplin, Feldman. Check: the report''s text dates the proposal 1964. Check: the Commissioner''s name; the report does not give it, and Caplin holds the office. Check: the place.'
+    c: The Commissioner of Internal Revenue writes Myer Feldman of expanding the program to make "10,000 examinations of [tax] exempt organizations of all types including the extremist groups." It never fully materializes.{1} His report covers seven right-wing groups and nine finished left-wing audits, one more needing study. Past exempt-organization audits, he writes, rarely produced revenue, each man-year costing some $175,000 of income tax audits, and revoking an ideological group's exemption is complex. Two congressional committees have heard their political activity. The White House, brought up to date in July, shows renewed interest.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 168; [[w.sen-church-final-report-book-iii]], 894, 896–97 & nn.205–6, 209. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from the Commissioner, IRS, to Myer Feldman, July 11, 1963 (cited by [[w.sen-church-final-report-book-ii]], 168 n.10). Names: Caplin, Feldman. Check: the report''s text dates the proposal 1964. Check: the Commissioner''s name; the report does not give it, and Caplin holds the office. Check: the place.'
+    src:
+      c: bad0803f
+      rows:
+        - 'w.sen-church-final-report-book-ii 168: 1'
+        - 'w.sen-church-final-report-book-iii 894, 896–97 & nn.205–6, 209: 2'
     tags: [name:caplin-mortimer-m, name:feldman-myer]
   - id: cal.1963-07-11.united-nations
     when: July 11
@@ -3398,6 +3437,15 @@ entries:
     c: Monroney writes to Hoover asking whether King and the leaders of other civil rights organizations have Communist affiliations.
     n: '[[w.sen-church-final-report-book-iii]], 98. Made public: the Church Committee''s final report, bk. III, Apr. 1976. The order: after [[cal.1963-07-12.civil-rights-bill]], Monroney wrote "later that day", after Barnett testified ([[w.sen-church-final-report-book-iii]], 98). To check: Senator Mike Monroney to J. Edgar Hoover, July 12, 1963 (cited by [[w.sen-church-final-report-book-iii]], 98). Names: Monroney, Hoover, King.'
     tags: [name:monroney-almer-s, name:hoover-j-edgar, name:king-martin-luther-jr]
+  - id: cal.1963-07-12.soviet-union-agriculture
+    when: July 12
+    date: '1963-07-12'
+    place: moscow
+    thread: soviet-union-agriculture
+    also: [soviet-union-leadership]
+    c: 'Khrushchev recommends to the Presidium a crash fertilizer program: the United States makes thirty-five million tons for 118 million hectares, the Soviet Union twenty million for 218 million; output must quadruple in four years with sixty new plants, at six billion rubles, against the 5.3 billion of the Virgin Lands.'
+    n: '[[w.taubman-khrushchev]], 606–07. Made public: [[w.taubman-khrushchev]], 606–07 (2003). To check: N. S. Khrushchev, *Stroitel''stvo kommunizma v SSSR i razvitiye sel''skogo khozyaistva*, VIII, 22–39 (cited by [[w.taubman-khrushchev]], 607 n.119). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, a:polity:us, a:polity:ussr]
   - id: cal.1963-07-13.europe-and-the-alliance
     when: July 13–14
     date: '1963-07-13'
@@ -4182,6 +4230,16 @@ entries:
     c: 'Wallace flies south overnight to the South Carolina Broadcasters Association: the "Negro has not received any ill-treatment in the South"; the bill would take property to appease Negroes who "would still be in Africa" but for whites; Washington, D.C., the nightmare. South Carolina papers carry it, the national press does not.'
     n: '[[w.carter-politics-of-rage-1995]], 161. Check: the place; the speech is dated July 15. To check: Speech of July 15, 1963; *Charleston News and Courier*, July 16, 1963; *Columbia State*, July 16, 1963 (cited by [[w.carter-politics-of-rage-1995]], 161 n.12). Names: Wallace.'
     tags: [name:wallace-george-c, a:place:south-carolina, a:place:washington]
+  - id: cal.1963-07-15.intelligence
+    when: July 15
+    date: '1963-07-15'
+    thread: intelligence
+    also: [soviet-union]
+    follows:
+      - cal.1963-07-02.intelligence
+    c: The Baltches are indicted for espionage.
+    n: '[[w.sen-church-final-report-book-iii]], 663. Names: Robert Baltch, Joy Ann Baltch. Check: the place.'
+    tags: [name:robert-baltch, name:joy-ann-baltch]
   - id: cal.1963-07-16.economy
     when: July 16–17
     date: '1963-07-16'
@@ -5980,8 +6038,13 @@ entries:
     place: washington
     thread: civil-rights-the-executive
     also: [intelligence]
-    c: 'The Civil Rights Division summarizes the FBI''s reports on demonstrations and other racial matters: twenty-one in ten states, Ohio, New Jersey, Pennsylvania, Indiana and Nevada among them, peaceful conferences, meetings and leadership changes included.'
-    n: '[[w.sen-church-final-report-book-ii]], 82. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Gabel to Burke Marshall, memoranda, July 19, 22 and 25 and Aug. 2 and 22, 1963 (cited by [[w.sen-church-final-report-book-ii]], 82). Names: Marshall. Check: the place.'
+    c: 'The Civil Rights Division summarizes the FBI''s reports on demonstrations and other racial matters: twenty-one in ten states, Ohio, New Jersey, Pennsylvania, Indiana and Nevada among them, peaceful conferences, meetings and leadership changes included.{1}'
+    n: '[[w.sen-church-final-report-book-ii]], 82; [[w.sen-church-final-report-book-iii]], 489–90 n.459. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Gabel to Burke Marshall, memoranda, July 19, 22 and 25 and Aug. 2 and 22, 1963 (cited by [[w.sen-church-final-report-book-ii]], 82). Names: Marshall. Check: the place.'
+    src:
+      c: 9a75ceb9
+      rows:
+        - 'w.sen-church-final-report-book-ii 82: 1'
+        - 'w.sen-church-final-report-book-iii 489–90 n.459: 1'
     tags: [name:marshall-burke, a:place:ohio, a:place:new-jersey, a:place:pennsylvania, a:place:indiana, a:place:nevada]
   - id: cal.1963-07-20.opinion
     when: July 20
@@ -6188,7 +6251,7 @@ entries:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 624–27 (the plate of the *Renmin ribao* of July 20 (625); the editors'' note''s "four questions"; Wu: "seventy or eighty places"); [[w.mao-zedong-zhuan]], V, ch. 71 (the editors'' note of July 20 names examples (nuclear war, the Twentieth Congress, the cut in trade) and says some seventy or eighty such places are for later articles, a line Mao added in revising). [[w.chen-yun-nianpu-xiuding]], III, 141 (the *Renmin ribao* prints the CPSU Central Committee''s open letter to its organizations and members in full, with an editors'' note; after it the *Renmin ribao* and *Hongqi* 红旗 publish their comments on it, and the two parties'' open polemic begins); [[w.qian-xiangli-lishi-de-bianju]], 358 (the Open Letter and the Proposal printed again); [[w.qian-xiangli-lishi-de-bianju]], 358 (the Center decides, July 20, the day Deng Xiaoping''s party returns to Peking, to print the open letter in full as negative material and to print the 25 points again; the record of the talks to Party members of grade 17 and above). See [[cal.1963-07-19.china-leadership-2]]. Names: Mao Zedong.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 624–27 (the plate of the *Renmin ribao* of July 20 (625); the editors'' note''s "four questions"; Wu: "seventy or eighty places"); [[w.mao-zedong-zhuan]], V, ch. 71 (the editors'' note of July 20 names examples (nuclear war, the Twentieth Congress, the cut in trade) and says some seventy or eighty such places are for later articles, a line Mao added in revising). [[w.chen-yun-nianpu-xiuding]], III, 141 (the *Renmin ribao* prints the CPSU Central Committee''s open letter to its organizations and members in full, with an editors'' note; after it the *Renmin ribao* and *Hongqi* 红旗 publish their comments on it, and the two parties'' open polemic begins); [[w.qian-xiangli-lishi-de-bianju]], 358 (the Open Letter and the Proposal printed again); [[w.qian-xiangli-lishi-de-bianju]], 358 (the Center decides, July 20, the day Deng Xiaoping''s party returns to Peking, to print the open letter in full as negative material and to print the 25 points again; the record of the talks to Party members of grade 17 and above); [[w.taubman-khrushchev]], 605 (the talks, the curses and swear words, the breakdown of July 20). See [[cal.1963-07-19.china-leadership-2]]. Names: Mao Zedong.'
     src:
       c: 9322af1b
       rows:
@@ -6197,6 +6260,7 @@ entries:
         - 'w.chen-yun-nianpu-xiuding III, 141: ?'
         - 'w.qian-xiangli-lishi-de-bianju 358: 4'
         - 'w.qian-xiangli-lishi-de-bianju 358: ?'
+        - 'w.taubman-khrushchev 605: ?'
     tags: [polity:prc, name:mao-zedong, a:place:peking, a:polity:prc, a:polity:ussr]
   - id: cal.1963-07-20.china-leadership-7
     when: July 20
@@ -6324,7 +6388,7 @@ entries:
     thread: africa
     also: [european-community]
     c: The Yaoundé convention associating African countries with the European Economic Community is signed.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425; [[w.aapd-1963]], no. 31, 98 n.5.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425; [[w.aapd-1963]], no. 31, 98 n.5. [[w.akten-zur-auswartigen-politik]], no. 499, 2109 n.2.'
     tags: [a:place:yaounde]
   - id: cal.1963-07-20.south-africa
     when: July 20
@@ -6513,7 +6577,7 @@ entries:
     thread: king
     also: [antisubversion, robert-kennedy]
     c: 'Hoover to Robert Kennedy: the FBI can tap Clarence Jones at his law firm, his home and the Gandhi Society.{1} Kennedy signs the three.{2}'
-    n: '[[w.branch-parting-the-waters]], 855–56; [[w.sen-church-final-report-book-iii]], 101. To check: Hoover to Robert Kennedy, July 22, 1963 (on Jones); Baumgardner to Sullivan, July 22, 1963, FJ-21 (cited by [[w.branch-parting-the-waters]], 855 n.3). Check: the day Kennedy signed. See [[cal.1963-07-16.king]]. Names: Hoover, Robert Kennedy.'
+    n: '[[w.branch-parting-the-waters]], 855–56; [[w.sen-church-final-report-book-iii]], 101; [[w.sen-church-final-report-book-iii]], 340. To check: Hoover to Robert Kennedy, July 22, 1963 (on Jones); Baumgardner to Sullivan, July 22, 1963, FJ-21 (cited by [[w.branch-parting-the-waters]], 855 n.3). Check: the day Kennedy signed. See [[cal.1963-07-16.king]]. Names: Hoover, Robert Kennedy.'
     src:
       c: 7df8ecf0
       rows:
@@ -6521,6 +6585,7 @@ entries:
         - 'via w.branch-parting-the-waters 855 n.3a: 1'
         - 'via w.branch-parting-the-waters 855 n.3c: 1'
         - 'w.sen-church-final-report-book-iii 101: 1, 2'
+        - 'w.sen-church-final-report-book-iii 340: 1, 2'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f]
     time_range:
       - 1963-07-22T13:00Z
@@ -6723,6 +6788,14 @@ entries:
     thread: farm
     c: A law of the 88th Congress provides for agricultural experiment stations.
     n: Public Law 88-74, [77 Stat. 90](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg90.pdf), [7 U.S.C. §§ 390–390k](https://www.loc.gov/item/uscode1958-022007014/) (1958 Supp. V); [[w.hr-rep-88-914]], 104.
+  - id: cal.1963-07-22.press
+    when: July 22
+    date: '1963-07-22'
+    thread: press
+    also: [elections-1964]
+    c: '*Newsweek*''s lead story, "The Block-Goldwater Movement in the GOP": White House sources, given the last word, predict that Scranton will do the blocking.'
+    n: '[[w.perlstein-before-the-storm]], 226. Names: Scranton. Check: the issue, soon after June 14. The issue''s date by [[w.goldberg-barry-goldwater]], 172 n.125.'
+    tags: [name:scranton-william-w, ok:fields-place]
   - id: cal.1963-07-23.program
     when: July 23
     date: '1963-07-23'
@@ -7187,6 +7260,32 @@ entries:
       rows:
         - 'w.cq-weekly-report Dec. 6, 1963, 2137: 1, 2'
     tags: [name:huddleston-george-jr]
+  - id: cal.1963-07-23.intelligence-4
+    when: July 23
+    date: '1963-07-23'
+    place: washington
+    thread: intelligence
+    also: [federal-taxes, right-and-the-military]
+    follows:
+      - cal.1963-07-11.intelligence-2
+    c: Kennedy telephones the Commissioner, urging an aggressive program against groups on both sides of center and noting that Congress's hearings are set for Jan. 19, 1964.{1} Within the next month IRS officials meet twice with White House staff and once with the Attorney General.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 894 & nn.207–8. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Handwritten notes on the July 11, 1963 memorandum from the Commissioner to Feldman (cited by [[w.sen-church-final-report-book-iii]], 894 n.207). The order: after [[cal.1963-07-11.intelligence-2]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 894). Names: Kennedy, Caplin, Robert Kennedy. Check: the report does not name the Commissioner; Caplin holds the office.'
+    src:
+      c: 9ab7b5f5
+      rows:
+        - 'w.sen-church-final-report-book-iii 894 & nn.207–8: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 894 n.207: 1'
+        - 'via w.sen-church-final-report-book-iii 894 n.210: 2'
+    tags: [name:kennedy-john-f, name:caplin-mortimer-m, name:kennedy-robert-f]
+  - id: cal.1963-07-23.soviet-union-leadership-3
+    when: July 23
+    date: '1963-07-23'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing, hungary]
+    c: Khrushchev turns up at Lenin Stadium with Kádár, Brezhnev and their wives, where Harriman is watching a Soviet–American track meet; as the two teams walk arm in arm round the stadium he has tears in his eyes. That evening he pointedly ignores Kádár and regales Harriman with stories that debunk Stalin but suggest "a certain reverence" for him.
+    n: '[[w.taubman-khrushchev]], 603. Names: Kádár, Brezhnev, Harriman, Khrushchev, Stalin.'
+    tags: [name:brezhnev-leonid, name:harriman-w-averell, name:kadar-janos, name:khrushchev-nikita-s, ok:fields-time, name:stalin-joseph]
   - id: cal.1963-07-24.opinion-5
     when: July 24
     date: '1963-07-24'
@@ -8902,6 +9001,16 @@ entries:
     c: Delaware State and county officials appeal to the Supreme Court in Sincock v. Terry the April 17 ruling that both houses be apportioned by population, holding the "federal analogy" applies because the three counties were once independent.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2260.'
     tags: [state:de, a:place:delaware]
+  - id: cal.1963-07-26.intelligence
+    when: July 26
+    date: '1963-07-26'
+    place: washington
+    thread: intelligence
+    also: [federal-taxes]
+    follows:
+      - cal.1963-07-23.intelligence-4
+    c: 'An IRS conference plans the new surveys: a list of right- and left-wing groups, first examining right-wing groups exempt under section 501(c)(3), absorbing the cases begun after Kennedy''s remarks, checking files for past allegations bearing on exemption, and adopting an outline for field examinations.'
+    n: '[[w.sen-church-final-report-book-iii]], 894–95 & nn.210–12. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Conference report, Political Action Organizations, July 26, 1963 (cited by [[w.sen-church-final-report-book-iii]], 894 n.210). The order: after [[cal.1963-07-23.intelligence-4]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 894–95). Check: the place.'
   - id: cal.1963-07-27.vietnam-hanoi
     when: July 27
     date: '1963-07-27'
@@ -9083,6 +9192,15 @@ entries:
     c: Brown begins a six-week European tour, part vacation and part trade trip, with Bernice, Kathleen, his press secretary Burby and Burby's wife. In Ireland he visits Tipperary, his grandfather's home; in London he sees Macmillan and Harold Wilson, asks about the national health insurance system and attacks remarks of Nixon. Jerry, working in Paris, joins the party at times.
     n: '[[w.rarick-california-rising]], 268 and n. 44. To check: "Brown in Ireland for Tour''s Start," San Francisco Chronicle, July 28, 1963, 11 (cited by [[w.rarick-california-rising]], 268 n.44); "Brown, in Britain, Drumming up Business, Raps Nixon Remarks," Sacramento Bee, July 31, 1963, 3 (cited by [[w.rarick-california-rising]], 268 n.44). Names: Brown, Burby, Bernice Brown, Kathleen Brown, Macmillan, Wilson, Nixon, Jerry Brown. Check: the days.'
     tags: [state:ca, name:brown-edmund-g, name:jack-burby, name:bernice-brown, name:kathleen-brown, name:macmillan-harold, name:wilson-harold, name:nixon-richard-m, name:jerry-brown, a:polity:ie, a:place:london, a:place:paris]
+  - id: cal.1963-07-27.testing
+    when: July 27
+    date: '1963-07-27'
+    place: moscow
+    thread: testing
+    also: [soviet-union, europe-and-the-alliance]
+    c: Khrushchev writes Kennedy that a NATO–Warsaw Pact nonaggression pact "would be not only an important step toward normalization of the entire world situation, but could signify the beginning of a turning point in the history of contemporary international relations"; Western negotiators resist, Harriman promising only to raise it after the test ban is signed.
+    n: '[[w.taubman-khrushchev]], 603. To check: FRUS 1961–63, VI, 301–02 (cited by [[w.taubman-khrushchev]], 603 n.102). Names: Khrushchev, Kennedy, Harriman.'
+    tags: [name:harriman-w-averell, name:kennedy-john-f, name:khrushchev-nikita-s]
   - id: cal.1963-07-28.opinion-5
     when: July 28
     date: '1963-07-28'
@@ -9664,6 +9782,11 @@ entries:
     also: [civil-rights-the-executive]
     c: 'Evans to Belmont: he has shown Marshall the danger of giving King "complete clearance" when Marshall had the full details of his association with Levison and O''Dell; Marshall, "most appreciative," says he will be guided accordingly and asks to be kept informed of Communist activity in the Negro movement.'
     n: '[[w.sen-church-final-report-book-iii]], 103. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Courtney Evans to Alan Belmont, memorandum, July 29, 1963 (cited by [[w.sen-church-final-report-book-iii]], 103). Names: Evans, Belmont, Burke Marshall, King, Levison, O''Dell.'
+    src:
+      c: 6e908dcb
+      rows:
+        - 'w.sen-church-final-report-book-iii 103: all'
+        - 'via w.sen-church-final-report-book-iii 103 n.100: all'
     tags: [name:evans-courtney-a, name:belmont-alan-h, name:marshall-burke, name:king-martin-luther-jr, name:levison-stanley-d, name:odell-jack-h]
   - id: cal.1963-07-29.king-2
     when: July 29
@@ -9672,6 +9795,11 @@ entries:
     also: [robert-kennedy]
     c: 'Hoover sends the Justice Department the New York office''s report of July 22, "Martin Luther King, Jr.: Affiliation with the Communist Movement."'
     n: '[[w.sen-church-final-report-book-iii]], 103 (the entry on "Evidence of Communist Party Sympathies" is deleted from the Committee''s copy). Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI report of special agent, July 22, 1963 (cited by [[w.sen-church-final-report-book-iii]], 103). Names: Hoover, King.'
+    src:
+      c: 9733a4d3
+      rows:
+        - 'w.sen-church-final-report-book-iii 103: ?'
+        - 'via w.sen-church-final-report-book-iii 103 n.101: all'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr, ok:fields-place, a:place:new-york-city]
   - id: cal.1963-07-30.defense
     when: July 30
@@ -10088,13 +10216,14 @@ entries:
     place: nyc
     thread: robert-kennedy
     also: [transition-and-staff]
-    c: 'New York, Morgenthau''s office, then the Feldman–Landis office. Katzenbach with James Landis''s lawyers, William Warren and Justin Feldman, and Landis, on his failure to file his tax returns, 1956–60: a plea of guilty early in August, sentencing on Aug. 30, before Judge Feinberg. Landis: "I''ve embarrassed the Administration enough."'
-    n: '[[w.navasky-kennedy-justice]], 382–87 (by Feldman''s account). Names: Morgenthau, Katzenbach, Landis. Check: the day; the years of the returns.'
+    c: 'New York, Morgenthau''s office, then the Feldman–Landis office. Katzenbach with James Landis''s lawyers, William Warren and Justin Feldman, and Landis, on his failure to file his tax returns, 1956–60: a plea of guilty early in August, sentencing on Aug. 30, before Judge Feinberg. Landis: "I''ve embarrassed the Administration enough."{1} Caplin of the Internal Revenue Service passes the case to Justice; Katzenbach insists that Robert Kennedy disqualify himself ("If you can''t make that decision, don''t make any"), Oberdorfer disqualifies himself, having consulted Landis, and Katzenbach decides to prosecute.{2}'
+    n: '[[w.navasky-kennedy-justice]], 382–87 (by Feldman''s account); [[w.schlesinger-robert-kennedy-and-his]], 390. Names: Morgenthau, Katzenbach, Landis, Caplin, Robert Kennedy, Oberdorfer. Check: the day; the years of the returns.'
     src:
-      c: a79c715c
+      c: ef54eddd
       rows:
-        - 'w.navasky-kennedy-justice 382–87: all'
-    tags: [name:morgenthau-robert-m, name:katzenbach-nicholas, name:landis-james-m, state:ny, city:nyc, a:place:new-york-city]
+        - 'w.navasky-kennedy-justice 382–87: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 390: 2'
+    tags: [name:morgenthau-robert-m, name:katzenbach-nicholas, name:landis-james-m, state:ny, city:nyc, a:place:new-york-city, name:caplin-mortimer-m, name:kennedy-robert-f, name:oberdorfer-louis-f]
   - id: cal.1963-07.republican-party-2
     when: July
     date: 1963-07
@@ -11448,16 +11577,15 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 167. Check: the day. To check: Lt. Thomas H. Cook to Chief Jamie Moore, July 18, 1963, Boutwell Papers (cited by [[w.carter-politics-of-rage-1995]], 167 n.35). Names: Chambliss, Shelton, Dutton, Cook.'
     tags: [name:robert-chambliss, name:shelton-robert-m, name:jerry-dutton, name:thomas-h-cook, a:place:birmingham]
   - id: cal.1963-07.maryland
-    when: July, early
-    date: 1963-07
-    at: after 1963-07-04
+    when: July 5–6
+    date: '1963-07-05'
     place: towson
     thread: maryland
     also: [desegregation-public-places]
     follows:
       - cal.1963-07-04.desegregation-public-places
     c: Towson. After the July 4 arrests Agnew calls the county council into session and urges it to finish the human relations commission bill; the council passes it.
-    n: '[[w.witcover-white-knight]], 77. Names: Agnew.'
+    n: '[[w.witcover-white-knight]], 77. Names: Agnew. The bill passed between the July 4 arrests and the July 7 march (77).'
     tags: [name:agnew-spiro-t, state:md]
   - id: cal.1963-07.maryland-2
     when: July, about the 11th
@@ -11525,16 +11653,19 @@ entries:
     also: [desegregation-public-places]
     follows:
       - cal.1963-07.maryland-6
-    c: 'Agnew, without telling Holofcener, meets the Price brothers and the demonstration leaders and closes a settlement: Gwynn Oak to be integrated Aug. 28. He calls Holofcener in triumph and announces it with him.'
-    n: '[[w.witcover-white-knight]], 82. Names: Agnew, Holofcener, David Price. Check: the day.'
+    c: 'Agnew, without telling Holofcener, meets the Price brothers and the demonstration leaders and closes a settlement: Gwynn Oak to be integrated Aug. 28. He calls Holofcener in triumph and announces it with him.{1} By King, Agnew once calls the integrationists "a bunch of cranks."{2}'
+    n: '[[w.witcover-white-knight]], 82. Names: Agnew, Holofcener, David Price, King. Check: the day.'
+    src:
+      c: e4b71899
+      rows:
+        - 'w.witcover-white-knight 82: 1, 2'
     gloss:
       title: Commentary
       text:
-        - 'Eugene King (later): Agnew showed only irritation at the integrationists until six days divided the sides and once called them "a bunch of cranks"; "Ted wasn''t all that het up on integration," a negotiator who wanted an answer. ([[w.witcover-white-knight]], 82).'
+        - 'Eugene King (later): until only six days divided the sides, Agnew showed only irritation at the integrationists; "Ted wasn''t all that het up on integration," a negotiator who wanted an answer. ([[w.witcover-white-knight]], 82).'
         - 'Agnew (later): the criticism a "rather cruel attempt" to take from him an accomplishment; no settlement was possible until he got in, and everybody wanted him to. ([[w.witcover-white-knight]], 82–83).'
         - 'Scott Moore (later): Agnew set up the commission mainly "to get the heat off his back." ([[w.witcover-white-knight]], 83).'
-        - 'Feingold (later): Agnew resented deadlines and threats and "ordinarism" made any departure in dress, grooming, speech or tactics offend him. ([[w.witcover-white-knight]], 78–79).'
-    tags: [name:agnew-spiro-t, name:michael-g-holofcener, name:david-price, state:md]
+    tags: [name:agnew-spiro-t, name:michael-g-holofcener, name:david-price, state:md, name:eugene-l-king-sr]
   - id: cal.1963-07.berlin-and-vienna-2
     when: July
     date: 1963-07
@@ -11636,7 +11767,53 @@ entries:
     thread: poland
     c: Roman Zambrowski is ousted from the Polish politburo; the seat stays vacant.
     n: '[FRUS 1964–68, XVII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v17/d2) (the report: "since the ouster of Roman Zambrowski last July"). Made public: FRUS 1964–68, XVII (1996). See [[cal.1964-03-27.comecon-2]]. Names: Zambrowski. Check: the day.'
-    tags: [name:roman-zambrowski, a:polity:pl]
+    tags: [name:roman-zambrowski]
+  - id: cal.1963-07.soviet-union-culture
+    when: July
+    date: 1963-07
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    c: At the Third Moscow Film Festival the jury votes first prize to Fellini's *8½*; Ilyichev thinks of canceling it and disbanding the jury but fears a scandal, and Romanov, the State Cinema chairman, is at a loss; Khrushchev shouts at him to send him the picture, "since you don't understand anything about it."
+    n: '[[w.taubman-khrushchev]], 600. Made public: [[w.taubman-khrushchev]], 600 (2003). To check: Igor Chernoutsan, unpublished draft memoir (cited by [[w.taubman-khrushchev]], 600 n.93). See [[cal.1963-08-01.soviet-union]]. Names: Fellini, Ilyichev, Romanov, Khrushchev.'
+    tags: [name:federico-fellini, name:ilyichev, name:khrushchev-nikita-s, name:romanov, a:place:moscow]
+  - id: cal.1963-07.soviet-union-culture-2
+    when: July
+    date: 1963-07
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-07.soviet-union-culture
+    c: 'Watching *8½* at his dacha, Khrushchev rages at Sergei, who says Fellini is a genius; later he admits he does not understand a thing, "but the international jury has awarded it a first prize," and that he has told Ilyichev not to intervene: "Let the professionals decide."'
+    n: '[[w.taubman-khrushchev]], 600. Made public: [[w.taubman-khrushchev]], 600 (2003). To check: [[w.khrushchev-khrushchev-on-khrushchev]], 210–11 (cited by [[w.taubman-khrushchev]], 600 n.94). The order: after [[cal.1963-07.soviet-union-culture]], the printed order ([[w.taubman-khrushchev]], 600). Names: Khrushchev, Sergei Khrushchev, Fellini, Ilyichev.'
+    tags: [name:federico-fellini, name:ilyichev, name:khrushchev-nikita-s, name:sergei-khrushchev]
+  - id: cal.1963-07.soviet-union-leadership-2
+    when: July
+    date: 1963-07
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing, soviet-union-defense]
+    c: During the test ban talks Harriman finds Khrushchev more chipper than in April but notices him mock his generals as "smart alecks" who waste money in office and write too many memoirs in retirement; at a lunch with Harriman and Kádár he taunts Grechko, joking that he would be swapped for better American commanders, until the marshal cannot hide his consternation.
+    n: '[[w.taubman-khrushchev]], 602–03. Made public: [[w.taubman-khrushchev]], 602–03 (2003). Names: Harriman, Kádár, Grechko, Khrushchev. Check: the day.'
+    tags: [name:grechko-andrei-a, name:harriman-w-averell, name:kadar-janos, name:khrushchev-nikita-s, ok:fields-time]
+  - id: cal.1963-07.soviet-union-agriculture
+    when: July
+    date: 1963-07
+    place: moscow
+    thread: soviet-union-agriculture
+    also: [soviet-union-leadership, soviet-union-defense]
+    c: Receiving Secretary of Agriculture Freeman before the Presidium and Central Committee have considered the matter, Khrushchev speaks of a hundred million tons of fertilizer at ten billion rubles and confides that the Soviet defense budget will be further reduced.
+    n: '[[w.taubman-khrushchev]], 607. Made public: [[w.taubman-khrushchev]], 607 (2003). To check: transcript of the talk with Freeman, *Stroitel''stvo*, VIII, 44–61 (cited by [[w.taubman-khrushchev]], 607 n.120). Names: Khrushchev, Freeman. Check: the day: several days after the memorandum of July 12.'
+    tags: [name:freeman-orville-l, name:khrushchev-nikita-s]
+  - id: cal.1963-07.australia-new-zealand
+    when: July
+    date: 1963-07
+    place: washington
+    thread: australia-new-zealand
+    also: [indonesia]
+    c: Menzies, calling on Kennedy, raises the U.S. commitment under ANZUS should Indonesia attack Australian forces in Borneo.
+    n: '[FRUS 1964–68, XXVII, doc. 1](https://history.state.gov/historicaldocuments/frus1964-68v27/d1). Made public: FRUS 1964–68, XXVII (2000). Names: Menzies, Kennedy. Check: the day; the place.'
+    tags: [name:menzies-robert-g, name:kennedy-john-f, a:polity:id, a:place:borneo]
   - id: cal.1963-07.republican-party-7
     when: July, after July 14
     date: 1963-07

@@ -2186,7 +2186,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d64: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d63: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d65: 3'
-    tags: [name:johnson-lyndon-b, name:gaud-william-s, a:polity:cm, a:polity:zr, a:place:leopoldville, a:polity:dy, a:polity:et, a:polity:gh, a:polity:ke, a:polity:lr, a:polity:ml, a:polity:ma, a:polity:ng, a:polity:rw, a:polity:sl, a:polity:so, a:polity:sd, a:polity:tz, a:polity:tn, a:polity:ug, a:polity:af, a:polity:lk, a:polity:in, a:polity:il, a:polity:pk, a:polity:ph, a:polity:th, a:polity:tr]
+    tags: [name:johnson-lyndon-b, name:gaud-william-s, a:polity:cm, a:polity:zr, a:place:kinshasa, a:polity:dy, a:polity:et, a:polity:gh, a:polity:ke, a:polity:lr, a:polity:ml, a:polity:ma, a:polity:ng, a:polity:rw, a:polity:sl, a:polity:so, a:polity:sd, a:polity:tz, a:polity:tn, a:polity:ug, a:polity:af, a:polity:lk, a:polity:in, a:polity:il, a:polity:pk, a:polity:ph, a:polity:th, a:polity:tr]
   - id: cal.1967-01-05.defense-7
     when: Jan. 5
     date: '1967-01-05'
@@ -2313,13 +2313,14 @@ entries:
     date: '1967-01-06'
     thread: intelligence
     c: 'Hoover to Tolson and DeLoach: "requests are still being made by Bureau officials for the use of ''black bag'' techniques"; any surreptitious entry "will not meet with my approval in the future."'
-    n: '[[w.branch-at-canaans-edge]], 565; [[w.sen-church-final-report-book-ii]], 111. To check: Hoover to Tolson and DeLoach, Jan. 6, 1967, Section 36, FHOC (cited by [[w.branch-at-canaans-edge]], 565). See [[cal.1966-07-19.intelligence]]. Names: Hoover, Tolson, DeLoach.'
+    n: '[[w.branch-at-canaans-edge]], 565; [[w.sen-church-final-report-book-ii]], 111; [[w.sen-church-final-report-book-iii]], 365. To check: Hoover to Tolson and DeLoach, Jan. 6, 1967, Section 36, FHOC (cited by [[w.branch-at-canaans-edge]], 565). See [[cal.1966-07-19.intelligence]]. Names: Hoover, Tolson, DeLoach.'
     src:
       c: 0d705c35
       rows:
         - 'w.branch-at-canaans-edge 565: all'
         - 'via x.1967-01-06.hoover-to-tolson-and-deloach-jan: all'
         - 'w.sen-church-final-report-book-ii 111: all'
+        - 'w.sen-church-final-report-book-iii 365: all'
     tags: [name:hoover-j-edgar, name:tolson-clyde-a, name:deloach-cartha]
     time_range:
       - 1967-01-06T14:00Z
@@ -3120,6 +3121,7 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 105: 1'
         - 'w.black-richard-m-nixon 493: 2'
+        - 'via w.black-richard-m-nixon 494 n.49: E, F'
     gloss:
       title: Commentary
       text:
@@ -3142,6 +3144,11 @@ entries:
       - cal.1967-01-07.elections-1968
     c: Nixon means to enter the New Hampshire, Wisconsin, Nebraska and Oregon primaries, March to May, but not California, which Reagan would take. Nixon could probably win the nomination by courting delegates, but resolves to come through as more than a party wheelhorse and to shed the "loser" name.
     n: '[[w.black-richard-m-nixon]], 493. Names: Nixon, Reagan.'
+    src:
+      c: cf09dc1d
+      rows:
+        - 'w.black-richard-m-nixon 493: all'
+        - 'via w.black-richard-m-nixon 494 n.49: all'
     tags: [name:nixon-richard-m, name:reagan-ronald, a:place:new-hampshire, a:place:wisconsin, a:place:nebraska, a:place:oregon, a:place:california]
   - id: cal.1967-01-08.vietnam
     when: Jan. 8
@@ -11021,6 +11028,13 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 170 (Jan. 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 170 (2016). Names: Brezhnev, Ustinov, Nikitin, Podgorny, Mazurov, Pavlov, Chernenko, Kosygin, Grechko, Gromyko, Kirilenko, M. T. Yefremov, Kirichenko, Churayev, Dyagilev.'
     tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:podgorny-nikolai-v, name:mazurov-kirill-t, name:chernenko-konstantin-u, name:kosygin-aleksei, name:grechko-andrei-a, name:gromyko-andrei, name:kirilenko-andrei-p, name:m-t-yefremov, name:kirichenko-aleksei-i, name:churaev, name:m-v-dyagilev, vis:only:ussr, ok:name-untagged]
     time_zone: Europe/Moscow
+  - id: cal.1967-01-23.canada
+    when: Jan. 23
+    date: '1967-01-23'
+    thread: canada
+    c: Pearson sets up a committee under Walter Gordon to study the effect of foreign ownership on Canadian industry.
+    n: '[FRUS 1964–68, XII, doc. 344](https://history.state.gov/historicaldocuments/frus1964-68v12/d344) (n.7). Names: Pearson, Gordon. The volume prints the chairman as "Gordon Walker" (n.7). Walter Gordon, the minister of the text, is meant.'
+    tags: [name:pearson-lester-b, name:walter-gordon]
   - id: cal.1967-01-24.economy
     when: Jan. 24
     date: '1967-01-24'
@@ -12807,7 +12821,7 @@ entries:
     thread: middle-east-south-arabia
     also: [britain]
     c: 'A two-hour Foreign Office session on South Arabia, frank and specific: Brewer and the Embassy''s Palmer with Foreign Office, Defence and Overseas Development officials under Marnham and his successor Brenchley. The British: they want a stable future after independence, but the primary aim is still "withdrawal in good order." Security will worsen; that an independent government from the SAFG can then hold is increasingly doubtful; its authorities could use "greater persuasion" on suspected terrorists, offset by losing British technical skill. Police taken into the army must be replaced; of two candidates for police superintendent one comes shortly; the police outlook is especially discouraging.'
-    n: '[FRUS 1964–68, XXI, doc. 84](https://history.state.gov/historicaldocuments/frus1964-68v21/d84). Made public: FRUS 1964–68, XXI (2000). Names: Brewer, Palmer, Marnham, Brenchley.'
+    n: '[FRUS 1964–68, XXI, doc. 110](https://history.state.gov/historicaldocuments/frus1964-68v21/d110). [FRUS 1964–68, XXI, doc. 84](https://history.state.gov/historicaldocuments/frus1964-68v21/d84). Made public: FRUS 1964–68, XXI (2000). Names: Brewer, Palmer, Marnham, Brenchley.'
     tags: [name:brewer-william-d, name:palmer, name:marnham, name:brenchley-t-frank, a:place:south-arabia]
   - id: cal.1967-01-26.middle-east-south-arabia-2
     when: Jan. 26
@@ -12976,6 +12990,14 @@ entries:
     c: 'The estimate on supplies: Cambodian rice has eased one of the Communists'' most serious logistics problems; an official sale and some smuggling could have sent 20,000 tons or more in 1966 to the highlands and Laotian Panhandle, more than their forces there consume in a year, sparing substantial food shipments down Laos. They smuggle small quantities of arms, some probably diverted from Communist arms Cambodia now imports; there is no evidence of large diversions or clandestine shipment through, and the command is unlikely to rely much on so uncertain a source while the overland routes are open. Drugs, communications gear and explosive chemicals are not critical.'
     n: '[FRUS 1964–68, XXVII, doc. 199](https://history.state.gov/historicaldocuments/frus1964-68v27/d199) (conclusions C and D). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-01-26.cambodia]].'
     tags: [a:polity:la, a:polity:kh]
+  - id: cal.1967-01-26.balance-of-payments
+    when: Jan. 26
+    date: '1967-01-26'
+    place: washington
+    thread: balance-of-payments
+    c: Johnson, in his Economic Message, announces that he intends to appoint a task force on increasing foreign travel to the United States.
+    n: '[FRUS 1964–68, VIII, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v08/d153) (editorial note). To check: the Economic Report message, Jan. 26, 1967 (FRUS 1964–68, VIII, doc. 114). See [[cal.1967-11-16.balance-of-payments-5]]. Names: Johnson.'
+    tags: [name:johnson-lyndon-b, ok:fields-place, a:polity:us]
   - id: cal.1967-01-27.space
     when: Jan. 27
     date: '1967-01-27'
@@ -13230,7 +13252,7 @@ entries:
     thread: france
     c: 'De Gaulle to the comte de Paris: to answer his letter explicitly would be to debate it, which he would not; he takes note of his view, to reflect on it.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Jan. 27, 1967, to the comte de Paris. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, comte de Paris.'
-    tags: [name:de-gaulle-charles, name:comte-de-paris, a:place:paris]
+    tags: [name:de-gaulle-charles, name:comte-de-paris]
   - id: cal.1967-01-27.france-2
     when: Jan. 27
     date: '1967-01-27'
@@ -15222,7 +15244,7 @@ entries:
     c: 'Taylor, the President''s consultant, spends five days in South Vietnam on a ten-day trip to Southeast Asia, to renew acquaintance after a year and a half and for the Foreign Intelligence Advisory Board, talking with the principal U.S. officials and visiting headquarters; back Jan. 28, makes a statement to the press. By his memoir, his offer to resign turned down through Rostow: the big war going well, the enemy''s base areas entered; pacification and the local war much less so; some 385,000 Americans. On his return, to Johnson: goals for 1967, a maximum effort on every front at once.'
     n: '[FRUS 1964–68, V, doc. 1](https://history.state.gov/historicaldocuments/frus1964-68v05/d1) (n.1, Taylor''s request to be released and Johnson''s wish that he stay). The order: after [[cal.1967-01-09.vietnam-2]], the letter of Jan. 9 announced the trip, which began Jan. 20 ([FRUS 1964–68, V, doc. 30](https://history.state.gov/historicaldocuments/frus1964-68v05/d30) (n.2)). [FRUS 1964–68, V, doc. 30](https://history.state.gov/historicaldocuments/frus1964-68v05/d30) (text and n.1); [[w.taylor-swords-and-plowshares]], 374–75. Names: Taylor, Rostow, Johnson. Check: the days of the trip; the letter says ten days, the volume''s note eleven.'
     src:
-      c: 147671db
+      c: 24c8e0e2
       rows:
         - 'w.taylor-swords-and-plowshares 374–75: all'
     tags: [name:taylor-maxwell, name:rostow-walt-w, name:johnson-lyndon-b, a:polity:rvn]
@@ -17336,7 +17358,7 @@ entries:
     c: 'Ceaușescu receives Davis, the U.S. ambassador, who asked to see him after the talk on the train. Davis: the U.S. is in Vietnam under a treaty obligation, seeks talks without conditions and does not wish to stay. Ceaușescu: the bombing of the DRV is the bar to talks, the Front must be recognized, and Romania wants better relations with the U.S. but "platonic love" does not last.{1} Also discussed, in parts: Romanian policy, trade, Europe''s military blocs, U.S. contacts with Eastern Europe, and publicity for the meeting.{2}'
     n: '[FRUS 1964–68, XVII, doc. 155](https://history.state.gov/historicaldocuments/frus1964-68v17/d155). "[Transcript of the Discussions on the Occasion of the Reception by Comrade Nicolae Ceausescu of United States Ambassador in Bucharest, Richard H. Davis](https://digitalarchive.umd.edu/document/122593)" (Feb. 1, 1967), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 2/1967, f. 1–20, trans. Larry L. Watts, Wilson Center Digital Archive. The discussions began at 1200 hours, January 31; the Archive''s heading is Feb. 1, 1967. Check: FRUS 1964–68, XVII, doc. 154 n.6 dates the meeting of Davis and Ceauşescu Feb. 3. See [[cal.1967-01-22.vietnam-diplomacy]]. Names: Ceaușescu. Check: the place; the transcript names none. Check: the year the document was first printed or posted; the Archive page gives none.'
     src:
-      c: 5988d8e2
+      c: c09adfac
       rows:
         - 'https://digitalarchive.umd.edu/document/122593: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d155: 2'
@@ -19568,30 +19590,6 @@ entries:
     c: A subgroup of the Heineman task force, chaired by Heineman, takes up foreign affairs.
     n: 'Bator, draft notes, [FRUS 1964–68, XXXIII, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v33/d118) (n.2). Made public: FRUS 1964–68, XXXIII (2004). Names: Heineman. Check: the days.'
     tags: [name:heineman-ben-w]
-  - id: cal.1967.transition-and-staff-3
-    when: '1967'
-    date: '1967'
-    thread: transition-and-staff
-    c: 'Eisenhower, for an oral history: Kennedy ignored several problems in the transition, "but there was no unpleasantness of any kind"; as President he did not do his "job well" and never took the "job seriously," taking himself "seriously, and to hell with the job."'
-    n: '[[w.gellman-campaign-of-the-century]], 307. Names: Eisenhower, Kennedy.'
-    src:
-      c: adef038a
-      rows:
-        - 'w.gellman-campaign-of-the-century 307: all'
-        - 'via w.gellman-campaign-of-the-century 307 n.60: all'
-    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
-  - id: cal.1967.civil-rights-the-executive
-    when: '1967'
-    date: '1967'
-    thread: civil-rights-the-executive
-    c: 'Eisenhower, for an oral history: "the worst enemies of the Civil Rights thing have been a great group or section of the Democratic Party, and yet most of our Negroes go and vote Democratic. It''s a strange thing."'
-    n: '[[w.gellman-campaign-of-the-century]], 321. Names: Eisenhower.'
-    src:
-      c: 66ffa130
-      rows:
-        - 'w.gellman-campaign-of-the-century 321: all'
-        - 'via w.gellman-campaign-of-the-century 321 n.49: all'
-    tags: [name:eisenhower-dwight-d]
   - id: cal.1967.california
     when: '1967'
     date: '1967'
@@ -19836,6 +19834,12 @@ entries:
     also: [elections-1968-nixon]
     c: 'Seaton writes Eisenhower, asking a commitment to Nixon. Eisenhower: "I agree with you about the qualification of Dick Nixon for political office. I cannot think of anyone better prepared than he is to undertake the responsibilities of the Presidency. . . . However, following my usual custom I do not intend at this moment to indicate any preference among the potential Republican candidates."'
     n: '[[w.ambrose-nixon]], vol. 2, 105–06. [[w.black-richard-m-nixon]], 494 (the endorsement solicited and refused by the "usual custom"). To check: Eisenhower to Seaton, Jan. 31, 1967, and to John D. Lodge, Mar. 7, 1967, Eisenhower Library (cited by [[w.ambrose-nixon]], vol. 2, 106 n.3). Names: Seaton, Eisenhower, Nixon. Check: the day of the reply.'
+    src:
+      c: 476b40d1
+      rows:
+        - 'w.ambrose-nixon vol. 2, 105–06: all'
+        - 'w.black-richard-m-nixon 494: ?'
+        - 'via w.black-richard-m-nixon 494 n.49: A'
     tags: [name:seaton-fred-a, name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1967.elections-1968-nixon-35
     when: '1967'
@@ -20086,7 +20090,7 @@ entries:
     n: '[[w.hsca-final-report]], 121–22. Made public: [[w.hsca-final-report]] (1979). Check: the day, not given. Castro told the committee in 1978 that there had never been an interview with Clark (122). To check: National Enquirer, 1967 (cited by [[w.hsca-final-report]], 121 n.152). Names: Clark, Castro, Oswald, Kennedy.'
     gloss:
       - 'Committee (1979): a reported threat should not have been taken seriously, given how Oswald behaved at the consulate ([[w.hsca-final-report]], 122).'
-    tags: [name:comer-clark, name:castro-fidel, name:oswald-lee-harvey, ok:fields-place, a:place:mexico-city, a:polity:uk]
+    tags: [name:comer-clark, name:castro-fidel, name:oswald-lee-harvey, ok:fields-place, a:place:mexico-city]
   - id: cal.1967.assassination-3
     when: '1967'
     date: '1967'
@@ -20358,27 +20362,6 @@ entries:
     c: After the uprisings in Detroit and Newark, Johnson says publicly that he has given "standing instructions" that the FBI bring "the instigators" of such "riots" to heel by any means at its disposal.
     n: '[[w.churchill-cointelpro-papers]], 106. Made public: at the time, by the President''s own announcement, as [[w.churchill-cointelpro-papers]], 106, reports it. To check: Goldstein, *Political Repression in Modern America*, 450 (cited by [[w.churchill-cointelpro-papers]], 354 n.46). Names: Johnson.'
     tags: [name:johnson-lyndon-b, ok:fields-place, a:place:detroit, a:place:newark]
-  - id: cal.1967.black-nationalism-2
-    when: 1967, after July
-    date: '1967'
-    at: after 1967-07-31
-    place: washington
-    thread: black-nationalism
-    also: [intelligence, civil-disorders]
-    c: Attorney General Ramsey Clark tells Hoover by memorandum to use the FBI's "maximum resources" to learn whether any group plans, promotes or aggravates riots, and suggests that it find or place "sources or informants" in "black nationalist organizations" such as SNCC, CORE "and other less publicized groups."{1} He says existing sources may not have regularly monitored possible riot conspirators in "the urban ghetto," and calls it "a relatively new area of investigation and intelligence reporting for the FBI."{2} He asks whether there is "an organized pattern of violence," whether the rioting is preplanned, and the groups' "size and purpose."{3}
-    n: '[[w.churchill-cointelpro-papers]], 106; [[w.sen-church-final-report-book-ii]], 83–84; [[w.sen-church-final-report-book-ii]], 171–72; [[w.sen-church-final-report-book-ii]], 270 n.14. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book II (1976), as [[w.churchill-cointelpro-papers]], 354 n.47, cites it. Check: the Church Committee''s report (bk. II, 83–84) dates Clark''s memorandum Sept. 14, 1967. Check: the day; [[w.sen-church-final-report-book-ii]], 171–72, dates the memorandum Sept. 14, 1967. To check: *Intelligence Activities and the Rights of Americans*, Book II, 491–3, which prints the memorandum (cited by [[w.churchill-cointelpro-papers]], 354 n.47). Names: Ramsey Clark, Hoover. Check: the day; the memorandum is undated in the text, and the authors, 106, give Hoover''s program of August 1967 as his answer to it.'
-    src:
-      c: 5437c1c5
-      rows:
-        - 'w.churchill-cointelpro-papers 106: 1'
-        - 'w.sen-church-final-report-book-ii 83–84: 2'
-        - 'w.sen-church-final-report-book-ii 171–72: 3'
-        - 'w.sen-church-final-report-book-ii 270 n.14: 1, 2, 3'
-    gloss:
-      title: Commentary
-      text:
-        - 'The Committee (1976): Such instructions did not limit investigation to facts pointing to particular criminal or violent activity but "called for intensive intelligence surveillance of a broad category of black groups" ([[w.sen-church-final-report-book-ii]], 172).'
-    tags: [name:clark-ramsey, name:hoover-j-edgar]
   - id: cal.1967.black-nationalism-3
     when: '1967'
     date: '1967'
@@ -20392,8 +20375,18 @@ entries:
     place: washington
     thread: black-nationalism
     also: [intelligence]
-    c: Hoover has Sullivan compile a Rabble Rouser Index of "individuals who have demonstrated a potential for fomenting racial discord," finer than the Security Index, to help choose targets for the black nationalist program; the listing is computerized.
-    n: '[[w.churchill-cointelpro-papers]], 112; [[w.sen-church-final-report-book-ii]], 90. Made public: [[w.oreilly-racial-matters-the-fbis]] (1989), as [[w.churchill-cointelpro-papers]], 355 n.52, cites it. To check: O''Reilly, *"Racial Matters"*, 275–6 (cited by [[w.churchill-cointelpro-papers]], 355 n.52). Names: Hoover, Sullivan.'
+    c: Hoover has Sullivan compile a Rabble Rouser Index of "individuals who have demonstrated a potential for fomenting racial discord," finer than the Security Index, to help choose targets for the black nationalist program; the listing is computerized.{1} Its standards ask for prominent rabble rousers of national interest, especially travelers, and their possible foreign travel;{3} the first Index holds fewer than 100 names.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.churchill-cointelpro-papers]], 112; [[w.sen-church-final-report-book-ii]], 90; [[w.sen-church-final-report-book-iii]], 510–11 n.514-516. Made public: [[w.oreilly-racial-matters-the-fbis]] (1989), as [[w.churchill-cointelpro-papers]], 355 n.52, cites it. To check: O''Reilly, *"Racial Matters"*, 275–6 (cited by [[w.churchill-cointelpro-papers]], 355 n.52). Names: Hoover, Sullivan.'
+    src:
+      c: ad8874b3
+      rows:
+        - 'w.churchill-cointelpro-papers 112: 1'
+        - 'w.sen-church-final-report-book-ii 90: 1'
+        - 'w.sen-church-final-report-book-iii 510–11 n.514-516: 3, 4'
+        - 'via w.sen-church-final-report-book-iii 511 n.514: 3'
     gloss:
       title: Commentary
       text:
@@ -20406,13 +20399,14 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: The FBI starts its Ghetto Informant Program; by summer 1968 it employs some 3,248 informants, and Hoover calls them inadequate and demands a large expansion. By then every field office has at least one agent, some four, assigned only to finding sources to infiltrate militant black nationalist groups.{1} It is launched in answer to Clark's instructions, to set up a "listening post" in people who live or work in the ghetto, such as a candy store or barber shop proprietor; ghetto informants number 4,067 in 1969 and 7,402 by 1972, and the program lasts until 1973.{2}
-    n: '[[w.churchill-cointelpro-papers]], 354 n.50; [[w.sen-church-final-report-book-ii]], 75; [[w.sen-church-final-report-book-ii]], 269. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book III (1976), as [[w.churchill-cointelpro-papers]], 354 n.50, cites it. To check: *Intelligence Activities and the Rights of Americans*, Book III, 492–3; Moore to Sullivan, Sept. 3, 1968 (cited by [[w.churchill-cointelpro-papers]], 354 n.50); Moore to W. C. Sullivan, memorandum, Oct. 11, 1967 (cited by [[w.sen-church-final-report-book-ii]], 75 n.312). Names: Hoover.'
+    n: '[[w.churchill-cointelpro-papers]], 354 n.50; [[w.sen-church-final-report-book-ii]], 75; [[w.sen-church-final-report-book-ii]], 269; [[w.sen-church-final-report-book-iii]], 252–53. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book III (1976), as [[w.churchill-cointelpro-papers]], 354 n.50, cites it. To check: *Intelligence Activities and the Rights of Americans*, Book III, 492–3; Moore to Sullivan, Sept. 3, 1968 (cited by [[w.churchill-cointelpro-papers]], 354 n.50); Moore to W. C. Sullivan, memorandum, Oct. 11, 1967 (cited by [[w.sen-church-final-report-book-ii]], 75 n.312). Names: Hoover.'
     src:
       c: 4314d8ad
       rows:
         - 'w.churchill-cointelpro-papers 354 n.50: 1'
         - 'w.sen-church-final-report-book-ii 75: 2'
         - 'w.sen-church-final-report-book-ii 269: 1, 2'
+        - 'w.sen-church-final-report-book-iii 252–53: 1, 2'
     tags: [name:hoover-j-edgar]
   - id: cal.1967.black-nationalism-6
     when: 1967, summer
@@ -20422,7 +20416,7 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: In Philadelphia the FBI alerts the police, who arrest leaders of the Revolutionary Action Movement, a pro-Chinese Communist group, on every possible charge until they can no longer make bail; they spend most of the summer in jail, and no violence is traced to the group.
-    n: 'Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11), which cites it. [[w.churchill-cointelpro-papers]], 109, 112. Made public: [[w.churchill-cointelpro-papers]] (1990), after the report printed in the authors'' *Agents of Repression*. To check: SAC, Philadelphia, to Director, Aug. 30, 1967, printed in Churchill and Vander Wall, *Agents of Repression*, 45–7 (cited by [[w.churchill-cointelpro-papers]], 355 n.54).'
+    n: 'Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11), which cites it. [[w.churchill-cointelpro-papers]], 109, 112; [[w.sen-church-final-report-book-iii]], 220 n.156. Made public: [[w.churchill-cointelpro-papers]] (1990), after the report printed in the authors'' *Agents of Repression*. To check: SAC, Philadelphia, to Director, Aug. 30, 1967, printed in Churchill and Vander Wall, *Agents of Repression*, 45–7 (cited by [[w.churchill-cointelpro-papers]], 355 n.54).'
     tags: [state:pa, a:place:philadelphia, a:polity:prc]
   - id: cal.1967.black-nationalism-7
     when: '1967'
@@ -20525,6 +20519,7 @@ entries:
         - 'via w.ambrose-nixon II, 124 n.14: 3'
         - 'via w.ambrose-nixon II, 125 n.15: 4'
         - 'w.black-richard-m-nixon 501: ?'
+        - 'via w.black-richard-m-nixon 502 n.61: D'
     gloss:
       title: Commentary
       text:
@@ -20881,9 +20876,15 @@ entries:
     date: '1967'
     thread: elections-1968-republican-nomination
     also: [governors]
-    c: 'Agnew, a one-man draft-Rockefeller committee all year, lobbies his fellow governors at every private and public chance: circumstances will bring Rockefeller into the race despite his disclaimers. They smile tolerantly.'
-    n: '[[w.witcover-white-knight]], 3–4. Names: Agnew, Rockefeller.'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson]
+    c: 'Agnew, a one-man draft-Rockefeller committee all year, lobbies his fellow governors at every private and public chance: circumstances will bring Rockefeller into the race despite his disclaimers. They smile tolerantly.{1} He believes strongly that the governors as a bloc can be a major force in the choice, and talks to James Rhodes of Ohio and others along these lines, looking to Rockefeller while other Republicans turn to Nixon.{2}'
+    n: '[[w.witcover-white-knight]], 3–4; [[w.witcover-white-knight]], 183. Check: the day; the page (3–4) and the calendar give none closer. Names: Agnew, Rockefeller, Rhodes, Nixon.'
+    src:
+      c: f3234c59
+      rows:
+        - 'w.witcover-white-knight 3–4: 1'
+        - 'w.witcover-white-knight 183: 2'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:rhodes-james-a, name:nixon-richard-m, a:place:ohio]
+    aliases: [cal.1967.elections-1968-republican-nomination-2]
   - id: cal.1967.maryland
     when: 1967, fall
     date: '1967'
@@ -20892,12 +20893,14 @@ entries:
     thread: maryland
     also: [students]
     c: Bowie State. President Myers holds weekly dinner meetings with students to keep up with their moods and problems.
-    n: '[[w.witcover-white-knight]], 11. Names: Myers.'
+    n: '[[w.witcover-white-knight]], 11. Check: the day; the page (11) and the calendar give none closer. Names: Myers.'
     tags: [state:md, name:myers-samuel-l]
   - id: cal.1967.maryland-30
     when: 1967–68, Agnew governor
     date: '1967'
     thread: maryland
+    follows:
+      - cal.1966.maryland-5
     c: A grand jury calls Agnew in on the pinball contribution and takes no action.
     n: '[[w.witcover-white-knight]], 129. Names: Agnew. Check: the year and the jury.'
     tags: [name:agnew-spiro-t]
@@ -20918,32 +20921,32 @@ entries:
     n: '[[w.witcover-white-knight]], 131. Names: Agnew. He had been a director since early in his county term.'
     tags: [name:agnew-spiro-t]
   - id: cal.1967-01.maryland-2
-    when: Jan., late
-    date: 1967-01
-    at: after 1967-01-01
+    when: Jan. 24
+    date: '1967-01-24'
     place: annapolis
     thread: maryland
     c: On the eve of his inauguration Agnew and his wife drive to the Charterhouse Motel outside Annapolis.
-    n: '[[w.witcover-white-knight]], 150. Names: Agnew. Check: the day of the inauguration.'
+    n: '[[w.witcover-white-knight]], 150; [Wikipedia, "Spiro Agnew"](https://en.wikipedia.org/wiki/Spiro_Agnew) (the day of the inauguration, Jan. 25). Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1967-01.maryland-3
-    when: Jan., late
-    date: 1967-01
-    at: after 1967-01-01
+    when: Jan. 25
+    date: '1967-01-25'
     place: annapolis
     thread: maryland
     follows:
       - cal.1967-01.maryland-2
     c: 'Annapolis. Agnew, in top hat and morning coat, is sworn in as governor, the fifth Republican of 55, and greets well-wishers in the old Senate chamber; on not driving from Towson that morning: "Have you ever tried sitting for a long ride on these tails?"'
-    n: '[[w.witcover-white-knight]], 150. Names: Agnew. Check: the day of the inauguration.'
+    n: '[[w.witcover-white-knight]], 150; [Wikipedia, "Spiro Agnew"](https://en.wikipedia.org/wiki/Spiro_Agnew) (the day of the inauguration, Jan. 25). Names: Agnew.'
     tags: [name:agnew-spiro-t, ok:fields-time]
   - id: cal.1967.maryland-4
-    when: 1967, from the start of the term
+    when: 1967, early in the term
     date: '1967'
-    at: after 1967-01-01
+    at: after 1967-01-25
     place: annapolis
     thread: maryland
-    c: Agnew tells a State House reporter he means to be a "nine-to-five governor," two afternoons a week for golf, no weekends; a Democratic leader recalls a clean desk and a shield around him; legislators come to find him unusually proper, orderly and detached.
+    follows:
+      - cal.1967-01.maryland-3
+    c: Early in the term Agnew tells a State House reporter he means to be a "nine-to-five governor" with two afternoons a week for golf and no weekends. By a Democratic leader's account he often comes in about ten, keeps a clean desk and builds a shield around him. Legislators come to find him unusually proper, orderly and detached. The leader recalls him as a pleasant fellow who just liked to be aloof from the daily work of government.
     n: '[[w.witcover-white-knight]], 150–51. Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1967-01.maryland
@@ -20955,8 +20958,9 @@ entries:
     n: '[[w.witcover-white-knight]], 151. Names: Agnew, Mandel, Dobbin.'
     tags: [name:agnew-spiro-t, name:mandel-marvin, name:dobbin-tilton-h]
   - id: cal.1967.maryland-5
-    when: '1967'
+    when: 1967, the session
     date: '1967'
+    at: before 1967-04
     place: annapolis
     thread: maryland
     follows:
@@ -20965,21 +20969,32 @@ entries:
     n: '[[w.witcover-white-knight]], 151. Names: Agnew, Dobbin.'
     tags: [name:agnew-spiro-t, name:dobbin-tilton-h]
   - id: cal.1967.maryland-6
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-04
     place: annapolis
     thread: maryland
-    c: 'Common talk that Speaker Mandel gives Agnew on-the-job training; many credit him with much of the legislative record, guiding it as Lyndon Johnson did Eisenhower''s. An Agnew aide: "a constant trading game," the Democrats holding the votes.'
+    c: 'Word soon goes round Annapolis that Speaker Mandel is giving Agnew unofficial on-the-job training. By one of Agnew''s chief aides it is "a constant trading game": the Democrats have the votes and can withstand the pressure of the newspapers.'
     n: '[[w.witcover-white-knight]], 151. Names: Mandel, Agnew.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): many observers of Annapolis give Mandel much of the credit for what the Agnew administration passed; some say he guided the governor''s acceptable programs through much as Lyndon Johnson did Eisenhower''s ([[w.witcover-white-knight]], 151).'
     tags: [name:mandel-marvin, name:agnew-spiro-t]
   - id: cal.1967.maryland-8
     when: '1967'
     date: '1967'
     place: annapolis
     thread: maryland
-    c: Agnew reorganizes the executive office under program directors, distant from all but leaders like Mandel and Senate President William James; a legislator recalls he disliked meetings and crowds, told him he was never happy as governor, and liked businessmen around him.
-    n: '[[w.witcover-white-knight]], 152. Names: Agnew, James, Mandel.'
-    tags: [name:agnew-spiro-t, name:william-s-james, name:mandel-marvin]
+    c: Agnew reorganizes the executive office under program directors, distant from all but leaders like Mandel and Senate President William James. By a veteran legislator, he dislikes meetings and crowds, has told him he was never happy as governor or county executive and does not think he will run again, and keeps businessmen close. He turns down most public appearances.
+    n: '[[w.witcover-white-knight]], 152–53. Names: Agnew, James, Mandel.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Jones (Witcover, 1972): Agnew was not so much stand-offish as selective; at a legislative hearing he knew as much as anyone in the room, and for "hell-raising" he brought the committee to the mansion and gave it himself; "he is his own man and he does his own homework" ([[w.witcover-white-knight]], 152–53).'
+        - 'Homan of the *Washington Post* (Witcover, 1972): after Tawes''s "Democratic fiefdom" Agnew "set Maryland state government on a different course," bringing in men with expertise rather than the proper political antecedents; the Democrats did not feel at home with them; his reforms "weren''t always the best," but he imposed a new system on an old one. "It would have been interesting to see how it would have turned out after four years" ([[w.witcover-white-knight]], 153).'
+    tags: [name:agnew-spiro-t, name:william-s-james, name:mandel-marvin, name:richard-homan, name:tawes-j-millard]
+    aliases: [cal.1967.maryland-18]
   - id: cal.1967.maryland-9
     when: '1967'
     date: '1967'
@@ -20994,8 +21009,9 @@ entries:
         - 'Associates of Agnew in Annapolis, later, to Witcover: "Ted was an honest guy," one says, "but there always seemed to be people around him who were in business"; another: "He wasn''t corrupt, but he allowed himself to be used by the people around him" ([[w.witcover-white-knight]], 152).'
     tags: [name:j-walter-jones, name:agnew-spiro-t]
   - id: cal.1967.maryland-10
-    when: '1967'
+    when: 1967, the session
     date: '1967'
+    at: before 1967-04
     place: annapolis
     thread: maryland
     c: Agnew has early run-ins with Comptroller Louis Goldstein over the tax program and Attorney General Francis Burch over an opinion on a State strike law, and warns the Assembly he will call a special session if it quits before enacting his reforms.
@@ -21006,7 +21022,7 @@ entries:
     date: '1967'
     place: annapolis
     thread: maryland
-    c: Agnew brings a budget chief from New York; when the year's revenue projections fall short, Democrats blame his inexperience and the choice, and he must ask supplemental appropriations.
+    c: Agnew brings a budget chief from New York; when the year's budget projections fall short, the Democrats blame his inexperience and the choice, and he must ask the legislature for supplemental appropriations.
     n: '[[w.witcover-white-knight]], 153. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:new-york-city]
   - id: cal.1967.maryland-12
@@ -21027,49 +21043,39 @@ entries:
     c: Agnew gets into trouble with the Assembly trying to turn State scholarship grants, mandated by law, into loans; Democrats call him a greenhorn.
     n: '[[w.witcover-white-knight]], 154. Names: Agnew. Check: the year.'
     tags: [name:agnew-spiro-t]
-  - id: cal.1967.maryland-14
-    when: '1967'
-    date: '1967'
-    at: after 1967-12-01
-    thread: maryland
-    also: [transportation]
-    follows:
-      - cal.1967-02.maryland
-    c: Later, the parallel-span site is selected and the bridge begun, after Agnew has disposed of his share of the land.
-    n: '[[w.witcover-white-knight]], 154. Check: the year. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
   - id: cal.1967.maryland-15
-    when: '1967'
+    when: 1967, at the convention
     date: '1967'
+    at: after 1967-09-12
     thread: maryland
     also: [state-constitutions]
+    follows:
+      - cal.1967-03-24.state-constitutions-md
     c: Agnew supports the draft constitution, which strengthens governor and local governments, and works to make attorney general and comptroller appointive; the convention keeps them elected but strips the comptroller of much power.
     n: '[[w.witcover-white-knight]], 154–55. Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1967.maryland-16
-    when: '1967'
+    when: 1967, at the convention
     date: '1967'
+    at: after 1967-09-12
     thread: maryland
     also: [state-constitutions]
+    follows:
+      - cal.1967.maryland-15
     c: 'Agnew on the lobbying to keep the two offices: an effort "to protect the jobs of elected officeholders" over an effective government, the convention taken up with present politics over a workable document.'
     n: '[[w.witcover-white-knight]], 155. Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1967.maryland-17
-    when: '1967'
+    when: 1967, at the convention
     date: '1967'
+    at: after 1967-09-12
     thread: maryland
     also: [state-constitutions]
+    follows:
+      - cal.1967.maryland-15
     c: Philip Dorsey, a Democratic leader in the House, says he did not go to the convention "to participate in the coronation of Spiro the First."
     n: '[[w.witcover-white-knight]], 155. Names: Dorsey, Agnew.'
     tags: [name:philip-h-dorsey, name:agnew-spiro-t]
-  - id: cal.1967.maryland-18
-    when: 1967 on
-    date: '1967'
-    at: after 1967-01-01
-    thread: maryland
-    c: 'Homan of the *Washington Post*: after Tawes''s Democratic fiefdom Agnew set the State on a different course, bringing in experts over political antecedents, a new system on an old, though not always the best reforms.'
-    n: '[[w.witcover-white-knight]], 153. Names: Homan, Agnew, Tawes. Check: when Homan said it.'
-    tags: [name:richard-homan, name:agnew-spiro-t, name:tawes-j-millard]
   - id: cal.1967.maryland-19
     when: 1967, the first weeks
     date: '1967'
@@ -21090,25 +21096,6 @@ entries:
     c: Agnew warns that antiwar talk by King, McKissick and Carmichael hurts open housing in Maryland, "doing grave violence" to their movement by alienating legislators.
     n: '[[w.witcover-white-knight]], 158–59. Names: Agnew, King, McKissick, Carmichael.'
     tags: [name:agnew-spiro-t, name:king-martin-luther-jr, name:mckissick-floyd-b, name:carmichael-stokely, a:place:maryland]
-  - id: cal.1967.maryland-21
-    when: 1967, spring
-    date: '1967'
-    at: before 1967-03-21
-    place: annapolis
-    thread: maryland
-    also: [king, war-opposition]
-    c: When King announces a summer campaign against the war, Agnew tells a press conference he has completely lost confidence in King; never having had any in Carmichael, "I really haven't lost any."
-    n: '[[w.witcover-white-knight]], 159. Names: Agnew, King, Carmichael. Check: the day.'
-    tags: [name:agnew-spiro-t, name:king-martin-luther-jr, name:carmichael-stokely]
-  - id: cal.1967.maryland-22
-    when: 1967, spring
-    date: '1967'
-    at: before 1967-03-21
-    thread: maryland
-    also: [civil-rights-organizations]
-    c: The Interdenominational Alliance wires Agnew that his "intemperate and inconsistent pronouncements" affront and disserve those who backed him when extremism was close to victory; black suspicion mounts of his commitment to civil rights.
-    n: '[[w.witcover-white-knight]], 159. Names: Agnew. Check: the day.'
-    tags: [name:agnew-spiro-t]
   - id: cal.1967.maryland-23
     when: 1967, fall on
     date: '1967'
@@ -21120,14 +21107,14 @@ entries:
     n: '[[w.witcover-white-knight]], 162. Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1967.maryland-24
-    when: 1967, fall
+    when: 1967, after July
     date: '1967'
-    at: before 1967-09-23
+    at: after 1967-07-31
     place: annapolis
     thread: maryland
     also: [civil-disorders]
-    c: 'General Gelston suggests to a congressional committee that had Cambridge officials heard black grievances Brown might not have been invited; Agnew at an Annapolis press conference: Brown "was a major, direct and contributing factor" to the violence.'
-    n: '[[w.witcover-white-knight]], 162. Names: Gelston, Agnew, Brown. Check: the month.'
+    c: 'General Gelston suggests to a congressional committee that had Cambridge officials heard black grievances Brown might not have been invited. Agnew at an Annapolis press conference: Brown was a lot more important to the violence than Gelston seems to think, "a major, direct and contributing factor."'
+    n: '[[w.witcover-white-knight]], 162. Names: Gelston, Agnew, Brown. Check: the day of Gelston''s testimony and of the press conference.'
     tags: [name:george-m-gelston, name:agnew-spiro-t, name:brown-h-rap]
   - id: cal.1967.maryland-25
     when: 1967, fall and winter
@@ -21139,13 +21126,6 @@ entries:
     c: 'Moderate black leaders calling on Agnew get sermons on Brown; by Feingold, "It drove him crazy," and he replays a tape of the speech to ministers: "Isn''t that incitement?"'
     n: '[[w.witcover-white-knight]], 162. Names: Agnew, Feingold, Brown.'
     tags: [name:agnew-spiro-t, name:edgar-feingold, name:brown-h-rap]
-  - id: cal.1967.maryland-26
-    when: 1967 or after
-    date: '1967'
-    thread: maryland
-    c: 'Mandel, Agnew''s successor: "I don''t think there''s a prejudiced bone in his body."'
-    n: '[[w.witcover-white-knight]], 162. Names: Mandel, Agnew. Check: when Mandel said it.'
-    tags: [name:mandel-marvin, name:agnew-spiro-t]
   - id: cal.1967.maryland-27
     when: 1967–68
     date: '1967'
@@ -21161,8 +21141,8 @@ entries:
     also: [court]
     follows:
       - cal.1967.maryland-27
-    c: 'Agnew denounces Judge Bowie''s slur as undercutting understanding, later on television calling it careless, rightly inflaming, and curable by an apology: "we can''t say we''re wrong."'
-    n: '[[w.witcover-white-knight]], 163. Names: Agnew, Bowie.'
+    c: Agnew denounces Judge Bowie's slur as undercutting understanding among the races, later on television calling it careless and rightly inflaming, but open to being put to rest had the judge apologized, and adds that "we get so bound up in our desire to protect ourselves from ever making a mistake that we can't say we're wrong." Criticized for not acting, he says he referred the matter to the State judicial disabilities commission, and that he did not appoint Bowie. He says he feels no personal responsibility for Bowie's actions.
+    n: '[[w.witcover-white-knight]], 162–63. Names: Agnew, Bowie.'
     tags: [name:agnew-spiro-t, name:william-b-bowie]
   - id: cal.1967.maryland-29
     when: 1967–68
@@ -21172,17 +21152,8 @@ entries:
     follows:
       - cal.1967.maryland-27
     c: Criticized for no action against Bowie, Agnew says he referred the matter to the State judicial disabilities commission and, not having appointed Bowie, feels no responsibility.
-    n: '[[w.witcover-white-knight]], 163. Names: Agnew, Bowie.'
+    n: '[[w.witcover-white-knight]], 163. Check: the day; the Baltimore Sun and Evening Sun on Judge Bowie''s sentence, 1967–68. Names: Agnew, Bowie.'
     tags: [name:agnew-spiro-t, name:william-b-bowie]
-  - id: cal.1967.elections-1968-republican-nomination-2
-    when: 1967, early
-    date: '1967'
-    at: before 1967-01
-    thread: elections-1968-republican-nomination
-    also: [governors]
-    c: Agnew, believing the governors as a bloc could be a major force in the nomination, talks to James Rhodes and others along these lines, looking to Rockefeller while other Republicans turn to Nixon.
-    n: '[[w.witcover-white-knight]], 183. Names: Agnew, Rhodes, Nixon.'
-    tags: [name:agnew-spiro-t, name:rhodes-james-a, name:nixon-richard-m]
   - id: cal.1967.elections-1968-republican-nomination-3
     when: 1967, spring
     date: '1967'
@@ -21192,26 +21163,21 @@ entries:
     n: '[[w.witcover-white-knight]], 183–84. Names: Rockefeller, Romney.'
     tags: [name:rockefeller-nelson, name:romney-george-w, a:place:new-york-city]
   - id: cal.1967.elections-1968-republican-nomination-5
-    when: '1967'
+    when: 1967, after May 1
     date: '1967'
+    at: after 1967-05-01
+    place: new-york
     thread: elections-1968-republican-nomination
-    c: 'A reporter in his limousine asks what he would do if Romney falters: Rockefeller, "what you say is impossible"; why the talk persists, "I''ll be darned if I know," these people not speaking so when he was "working like hell for it."'
+    c: 'Riding with a reporter through Manhattan''s rush hour, Rockefeller is asked what he would do if Romney falters: "what you say is impossible"; why the talk persists, "I''ll be darned if I know," for these people were not speaking so when he was "working like hell for it."'
     n: '[[w.witcover-white-knight]], 185–86. Names: Rockefeller, Romney. Check: the day.'
     tags: [name:rockefeller-nelson, name:romney-george-w]
-  - id: cal.1967.elections-1968-republican-nomination-6
-    when: 1967, the Jackson Hole meeting
-    date: '1967'
-    at: after 1967-06-01
-    thread: elections-1968-republican-nomination
-    c: Agnew, six months governor, holds his own at golf and is taken as one of the governors' sporting clique; in President-making his colleagues think him a duffer.
-    n: '[[w.witcover-white-knight]], 186. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
   - id: cal.1967.elections-1968-republican-nomination-4
     when: '1967'
     date: '1967'
+    at: before 1967-09
     thread: elections-1968-republican-nomination
     c: Romney faults Johnson for being "locked in" on the war and a day or two later calls him ambivalent, talking peace one day and escalating the next.
-    n: '[[w.witcover-white-knight]], 183–84. Names: Romney, Johnson.'
+    n: '[[w.witcover-white-knight]], 183–84. Check: the days of Romney''s two remarks on the war; the New York Times, 1967. Names: Romney, Johnson.'
     tags: [name:romney-george-w, name:johnson-lyndon-b]
   - id: cal.1967-01-31.middle-east-yemen-6
     when: Jan. 31
@@ -21252,6 +21218,32 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d290: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d139: 2'
+  - id: cal.1967.soviet-union-leadership-5
+    when: 1967, summer
+    date: '1967'
+    at: after 1967-06-01
+    thread: soviet-union-leadership
+    also: [broadcasting]
+    c: The American filmmaker Lucy Jarvis, perhaps with help from the family, makes a documentary on Khrushchev, later shown on NBC, with retirement shots of him by a bonfire, heard saying something on the Cuban crisis under a translation. The authorities remove his friendly security chief Melnikov for a much harsher one.
+    n: '[[w.taubman-khrushchev]], 633. To check: Sergei Khrushchev, draft manuscript for a revised edition of [[w.khrushchev-pensioner-soyuznogo-znacheniya]] (cited by [[w.taubman-khrushchev]], 633 n.39). See [[cal.1966.soviet-union-leadership-10]]. Names: Khrushchev, Lucy Jarvis, Melnikov.'
+    tags: [name:khrushchev-nikita-s, name:lucy-jarvis, name:sergei-melnikov, a:polity:cu]
+  - id: cal.1967.soviet-union-alliluyeva
+    when: '1967'
+    date: '1967'
+    thread: soviet-union-alliluyeva
+    also: [soviet-union-publishing]
+    c: Viktor Louis, Moscow correspondent of London's *Evening Standard* and on KGB assignments, places an abridged version of Svetlana Alliluyeva's memoir with a Western publisher to preempt the full edition due on the eve of the revolution's 50th anniversary.
+    n: '[[w.taubman-khrushchev]], 635. To check: Sergei Khrushchev, draft manuscript for a revised edition of [[w.khrushchev-pensioner-soyuznogo-znacheniya]] (cited by [[w.taubman-khrushchev]], 635 n.43); Taubman''s interviews with Sergei Khrushchev and Jerrold Schecter (cited by [[w.taubman-khrushchev]], 635 n.43). Names: Louis, Alliluyeva. Check: the month.'
+    tags: [name:alliluyeva-svetlana, name:victor-louis, ok:fields-at, ok:fields-place, a:place:moscow, a:place:london]
+  - id: cal.1967.soviet-union-leadership-6
+    when: 1967, summer
+    date: '1967'
+    at: after 1967-06-01
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: In the woods near Petrovo-Dalneye Khrushchev takes a quiet moment with his dog, Arbat, and a tame rook, Kava.
+    n: '[[w.taubman-khrushchev]], plates after 588 (caption). Made public: [[w.taubman-khrushchev]], plates after 588 (2003). Names: Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s, a:place:petrovo-dalneye]
   - id: cal.1967.iraq
     when: 1967, spring
     date: '1967'
@@ -21280,6 +21272,67 @@ entries:
     c: McCarthy's candidacy encourages Republicans to think they might beat a divided Democratic party. Polls give him only 17 percent of Democrats. I. F. Stone finds that McCarthy gives "the uneasy feeling that he really doesn't give a damn."
     n: '[[w.wicker-one-of-us]], 296. Names: McCarthy, Stone.'
     tags: [name:mccarthy-eugene-j, name:stone-i-f, ok:fields-place]
+  - id: cal.1967.israel
+    when: '1967'
+    date: '1967'
+    at: before 1967-06-05
+    thread: israel
+    also: [defense]
+    c: Before the June war, while the military aid package for Israel is debated, Saunders argues, by his own later account, that the question is not dollars or numbers of armored personnel carriers but what kind of relationship the U.S. should have with Israel.
+    n: '[FRUS 1964–68, XIX, doc. 437](https://history.state.gov/historicaldocuments/frus1964-68v19/d437). His recollection of Sept. 12. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-09-12.israel-3]]. Names: Saunders.'
+    tags: [name:saunders-harold-h, a:polity:il]
+  - id: cal.1967.trade-2
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: trade
+    also: [congress, italy]
+    c: The Senate and the House both amend the Export-Import Bank's authorization bill to ban the loan guarantees for Fiat's plant in the Soviet Union.
+    n: '[FRUS 1964–68, XII, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v12/d134) (n.2, the volume''s editors). Check: the days of the two votes.'
+    tags: [a:polity:ussr]
+  - id: cal.1967-01.trade
+    when: Jan.
+    date: 1967-01
+    place: washington
+    thread: trade
+    c: Johnson ends the escape-clause duties on light and heavy sheet glass and cuts those on medium glass, chiefly to protect one small firm.
+    n: '[FRUS 1964–68, VIII, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v08/d371). Roth, Oct. 9, 1967 ("Last January"). Names: Johnson. Check: the proclamation and the day.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1967.angola
+    when: 1967, early
+    date: '1967'
+    at: before 1967-04
+    place: lusaka
+    thread: angola
+    also: [zambia]
+    c: By Roberto's later account, he and Savimbi meet in Lusaka, and Roberto invites Savimbi to rejoin GRAE.
+    n: 'Airgram from the Embassy in Kinshasa (McBride), drafted by Boudreau, [FRUS 1964–68, XXIV, doc. 448](https://history.state.gov/historicaldocuments/frus1964-68v24/d448) (Roberto to an officer of the US Embassy, Oct. 24; "at the beginning of 1967"). Made public: FRUS 1964–68, XXIV (1999). Names: Roberto, Savimbi.'
+    tags: [name:holden-roberto, name:savimbi-jonas-m, a:place:lusaka]
+  - id: cal.1967.transition-and-staff-nsc
+    when: 1967, fall
+    date: '1967'
+    at: before 1967-09-23
+    place: washington
+    thread: transition-and-staff-nsc
+    also: [defense]
+    c: The Budget Bureau asks agencies to review the interagency and advisory committees tied to the National Security Council. The NSC Staff finds two "quiescent" committees that "should be formally terminated in line with the President's wish that all unnecessary interagency committees and task forces be eliminated", one of them the Special Committee on Stockpile Objectives set up by NSAM 321 as a temporary committee for a specific job.
+    n: '[FRUS 1964–68, IX, doc. 356](https://history.state.gov/historicaldocuments/frus1964-68v09/d356). Made public: FRUS 1964–68, IX (1997). Check: the place.'
+  - id: cal.1967-01.middle-east-south-arabia
+    when: By Jan.
+    date: 1967-01
+    place: washington
+    thread: middle-east-south-arabia
+    c: A State interagency paper assumes an effective independent government in Aden within a year. It advises prompt recognition, an embassy with an ambassador, a defense attaché and a small staff, a one-man information post and normal cultural programs. With no aid expected, it wants a normal presence early to gain influence. Another assessment, by AID, put the budget shortfall as small if Britain funded the army and Saudi Arabia gave the aid it had offered.
+    n: 'South Arabian Prospects, paper of the Department of State (Nov. 8, 1967), [FRUS 1964–68, XXI, doc. 110](https://history.state.gov/historicaldocuments/frus1964-68v21/d110) (n.4, not found). Made public: FRUS 1964–68, XXI (2000).'
+    tags: [a:place:aden, a:polity:uk, a:polity:sa]
+  - id: cal.1967.hungary
+    when: 1967, spring
+    date: '1967'
+    at: before 1967-03-21
+    thread: hungary
+    c: A round of U.S.–Hungarian talks on financial claims fails, and Hungary's negotiators report a dead end.
+    n: '[FRUS 1964–68, XVII, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v17/d112). Made public: FRUS 1964–68, XVII (1996). Check: the month.'
+    tags: [a:polity:hu]
   - id: cal.1967.goldwater
     when: '1967'
     date: '1967'
@@ -21318,7 +21371,23 @@ entries:
       - cal.1967.elections-1968-nixon-38
     c: Nixon concludes that busing children around metropolitan areas for racial balance is insane, that the Negro ghettos must be improved through the private sector with government incentives, that job creation is the key to raising the poor, and that less unemployment and more police are the keys to cutting crime. Nixon's policy team furnishes arguments and phrases against leveling slums, moving populations and more government supervision of the poor.
     n: '[[w.black-richard-m-nixon]], 502. Names: Nixon.'
+    src:
+      c: eadb2579
+      rows:
+        - 'w.black-richard-m-nixon 502: all'
+        - 'via w.black-richard-m-nixon 502 n.61: all'
     tags: [name:nixon-richard-m]
+  - id: cal.1967.maryland-31
+    when: 1967 or later
+    date: '1967'
+    place: maryland
+    thread: maryland
+    also: [crime-and-hijacking]
+    follows:
+      - cal.1963.maryland
+    c: Grogg's appeal in federal court is turned down; Agnew, by then governor, tells the court he had pursued the case "as vigorously as any law case I ever had."
+    n: '[[w.witcover-white-knight]], 67. See [[cal.1963.maryland]]. Names: Grogg, Agnew. Check: the year, 1967 or 1968, and the court.'
+    tags: [name:agnew-spiro-t, name:lester-l-grogg, state:md]
   - id: cal.1967.black-nationalism-11
     when: 1967, late
     date: '1967'
@@ -21354,13 +21423,26 @@ entries:
     c: Rioting breaks out after Detroit's in Phoenix, Washington and New Haven among other cities.
     n: '[[w.hsca-final-report]], 276. See [[cal.1967-07-24.civil-disorders-detroit]]. Check: the days.'
     tags: [state:az, state:ct, a:place:detroit, a:place:phoenix, a:place:washington, a:place:new-haven]
+  - id: cal.1967.cuba-2
+    when: '1967'
+    date: '1967'
+    thread: cuba
+    also: [missile-crisis]
+    c: 'Castro to Lee Lockwood: "The possibility that the Soviet Union would withdraw [the missiles] was an alternative that had never entered our minds."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 524. To check: Lee Lockwood, *Castro''s Cuba, Cuba''s Fidel* (1967), 200 (cited by [[w.schlesinger-robert-kennedy-and-his]], 524 n.114). Names: Castro, Lockwood. Check: the year of the words.'
+    tags: [name:castro-fidel, name:lee-lockwood, a:polity:ussr]
   - id: cal.1967.intelligence-5
     when: '1967'
     date: '1967'
     thread: intelligence
     also: [civil-rights-the-executive]
-    c: The FBI Manual is revised to require field offices to furnish the "details" of Klan rallies and demonstrations.
-    n: '[[w.sen-church-final-report-book-ii]], 75. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 122 (1967), 2 (cited by [[w.sen-church-final-report-book-ii]], 75).'
+    c: The FBI Manual is revised to require field offices to furnish the "details" of Klan rallies and demonstrations.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 75; [[w.sen-church-final-report-book-iii]], 474 n.390. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 122 (1967), 2 (cited by [[w.sen-church-final-report-book-ii]], 75).'
+    src:
+      c: 98b8deb0
+      rows:
+        - 'w.sen-church-final-report-book-ii 75: 1'
+        - 'w.sen-church-final-report-book-iii 474 n.390: 1'
   - id: cal.1967.intelligence-6
     when: 1967, after July
     date: '1967'
@@ -21372,20 +21454,31 @@ entries:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.sen-church-final-report-book-ii]], 78–79; [[w.sen-church-final-report-book-ii]], 19 n.109. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Califano testimony, Jan. 27, 1976, 6–9 (cited by [[w.sen-church-final-report-book-ii]], 78–79). Names: Califano, Johnson, Ramsey Clark.'
+    n: '[[w.sen-church-final-report-book-ii]], 78–79; [[w.sen-church-final-report-book-ii]], 19 n.109; [[w.sen-church-final-report-book-iii]], 495 n.474. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Califano testimony, Jan. 27, 1976, 6–9 (cited by [[w.sen-church-final-report-book-ii]], 78–79). Names: Califano, Johnson, Ramsey Clark.'
     src:
       c: 1beb7308
       rows:
         - 'w.sen-church-final-report-book-ii 78–79: 3, 4, 5'
         - 'w.sen-church-final-report-book-ii 19 n.109: 2'
         - 'via w.sen-church-final-report-book-ii 79 n.337: 4'
+        - 'w.sen-church-final-report-book-iii 495 n.474: 5'
     tags: [name:califano-joseph-a-jr, name:johnson-lyndon-b, name:clark-ramsey, ok:fields-place, a:place:newark, a:place:detroit]
   - id: cal.1967.intelligence-7
     when: 1967–74
     date: '1967'
     thread: intelligence
-    c: From 1967 to 1974 the CIA sends the FBI over 5,000 reports, FBI reports reaching it at over 1,000 a month and each name in them taken as a standing request; Califano later tells the Committee (Jan. 27, 1976) that officials cannot believe a cause so clearly right could be so widely attacked without some foreign force behind it.
-    n: '[[w.sen-church-final-report-book-ii]], 98; [[w.sen-church-final-report-book-ii]], 254 & n.1. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Ober testimony, Oct. 28 and 30, 1975; Colby to Rockefeller, Aug. 8, 1975; Califano testimony, Jan. 27, 1976, 70 (cited by [[w.sen-church-final-report-book-ii]], 98). Names: Califano.'
+    c: From 1967 to 1974 the CIA sends the FBI over 5,000 reports, FBI reports reaching it at over 1,000 a month and each name in them taken as a standing request;{2} Califano later tells the Committee (Jan. 27, 1976) that officials cannot believe a cause so clearly right could be so widely attacked without some foreign force behind it.{3} Besides about 4,400 memoranda, some 1,000 cables carry them.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 98; [[w.sen-church-final-report-book-ii]], 254 & n.1; [[w.sen-church-final-report-book-iii]], 694, 699, 716; [[w.sen-church-final-report-book-iii]], 716. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Ober testimony, Oct. 28 and 30, 1975; Colby to Rockefeller, Aug. 8, 1975; Califano testimony, Jan. 27, 1976, 70 (cited by [[w.sen-church-final-report-book-ii]], 98). Names: Califano.'
+    src:
+      c: 04515b50
+      rows:
+        - 'w.sen-church-final-report-book-ii 98: 2, 3'
+        - 'w.sen-church-final-report-book-ii 254 & n.1: 2, 3'
+        - 'w.sen-church-final-report-book-iii 694, 699, 716: 2'
+        - 'w.sen-church-final-report-book-iii 716: 4'
     tags: [name:califano-joseph-a-jr]
   - id: cal.1967.intelligence-9
     when: '1967'
@@ -21405,16 +21498,26 @@ entries:
     date: '1967'
     thread: intelligence
     c: By his later statement, Clark denies FBI requests to tap Abba Eban on a visit to the country, a United Nations Secretariat employee, the Organization of Arab Students, the Tanzanian mission to the United Nations, the Soviet embassy's agricultural counselor's office and a TASS correspondent.
-    n: '[[w.sen-church-final-report-book-ii]], 106. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Statement of Ramsey Clark, hearings before the Senate Judiciary Subcommittee on Administrative Practice and Procedure (1974) (cited by [[w.sen-church-final-report-book-ii]], 106). Names: Ramsey Clark.'
+    n: '[[w.sen-church-final-report-book-ii]], 106; [[w.sen-church-final-report-book-iii]], 312. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Statement of Ramsey Clark, hearings before the Senate Judiciary Subcommittee on Administrative Practice and Procedure (1974) (cited by [[w.sen-church-final-report-book-ii]], 106). Names: Ramsey Clark.'
     tags: [name:clark-ramsey, a:polity:ussr]
   - id: cal.1967.intelligence-10
     when: 1967–68
     date: '1967'
     place: washington
     thread: intelligence
-    c: Richard Helms later testifies there was "a possibility" that he "mentioned" the CIA mail opening to President Johnson. No paper supports or refutes it.
-    n: '[[w.sen-church-final-report-book-ii]], 150. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 23, 1975, 28, 30–31 (cited by [[w.sen-church-final-report-book-ii]], 150 n.56). Names: Helms, Johnson. Check: whether he did.'
-    tags: [name:helms-richard, name:johnson-lyndon-b]
+    c: Richard Helms later testifies there was "a possibility" that he "mentioned" the CIA mail opening to President Johnson. No paper supports or refutes it.{1} Toward the end of his term Johnson has Helms report on Drew Pearson's allegation of CIA assassination attempts and asks about other "sensitive" operations;{3} Helms says that if he told him, he would have said, "We are getting into Russian mail."{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.sen-church-final-report-book-ii]], 150; [[w.sen-church-final-report-book-iii]], 596. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 23, 1975, 28, 30–31 (cited by [[w.sen-church-final-report-book-ii]], 150 n.56). Names: Helms, Johnson. Check: whether he did.'
+    src:
+      c: d4bb0b96
+      rows:
+        - 'w.sen-church-final-report-book-ii 150: 1'
+        - 'w.sen-church-final-report-book-iii 596: 3, 4'
+        - 'via w.sen-church-final-report-book-iii 596 n.142: 3'
+        - 'via w.sen-church-final-report-book-iii 596 n.144: 4'
+    tags: [name:helms-richard, name:johnson-lyndon-b, a:polity:ussr]
   - id: cal.1967.intelligence-11
     when: '1967'
     date: '1967'
@@ -21433,8 +21536,14 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition]
-    c: Richard Helms later testifies that President Johnson "was after this all the time," foreign direction of the peace movement coming up "almost daily and weekly," and that when a President keeps asking, the Director must find some way to improve his Agency's performance.
-    n: '[[w.sen-church-final-report-book-ii]], 181. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, President''s Commission on CIA Activities, Jan. 13, 1975, 163–64 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85); Richard Helms, testimony, the same commission, Apr. 28, 1975, 2434–35 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85). Names: Helms, Johnson. Check: the years. Check: the place.'
+    c: Richard Helms later testifies that President Johnson "was after this all the time," foreign direction of the peace movement coming up "almost daily and weekly," and that when a President keeps asking, the Director must find some way to improve his Agency's performance.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 181; [[w.sen-church-final-report-book-iii]], 689. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, President''s Commission on CIA Activities, Jan. 13, 1975, 163–64 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85); Richard Helms, testimony, the same commission, Apr. 28, 1975, 2434–35 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85). Names: Helms, Johnson. Check: the years. Check: the place.'
+    src:
+      c: 8bca69d1
+      rows:
+        - 'w.sen-church-final-report-book-ii 181: 1'
+        - 'w.sen-church-final-report-book-iii 689: 1'
+        - 'via w.sen-church-final-report-book-iii 689 n.13: 1'
     gloss:
       title: Commentary
       text:
@@ -21470,3 +21579,323 @@ entries:
     c: Fred Vinson later tells the Committee that in 1967 the Justice Department averaged "fifty letters a week from Congress" demanding that "people like [Stokely] Carmichael be jailed," and that when he explained First Amendment limits at a hearing, a Congressman said "to hell with the First Amendment."
     n: '[[w.sen-church-final-report-book-ii]], 280 & n.53. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Fred Vinson, testimony, Jan. 27, 1976, 34 (cited by [[w.sen-church-final-report-book-ii]], 280 & n.53). Names: Vinson, Carmichael.'
     tags: [name:vinson-fred-m-jr, name:carmichael-stokely]
+  - id: cal.1967.black-nationalism-14
+    when: 1967–69
+    date: '1967'
+    place: chicago
+    thread: black-nationalism
+    also: [intelligence]
+    c: The FBI's liaison with the Chicago police Gang Intelligence Unit's Panther Squad, by the Special Agent's later testimony, visits it three to five times a week from 1967 through July 1969. Bureau and police both keep paid informants in the party and share their information; the FBI's is used to plan raids on the Chicago Panthers, and each opens its files to the other.
+    n: '[[w.sen-church-final-report-book-iii]], 222–23. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Special Agent, deposition, Feb. 26, 1975, 84, 90 (cited by [[w.sen-church-final-report-book-iii]], 222 n.165, 223 n.166); Chicago Field Office to FBI Headquarters, memorandum, Dec. 3, 1969, 2; Special Agent to Chicago Field Office, memorandum, Dec. 12, 1969 (cited by [[w.sen-church-final-report-book-iii]], 223 n.167).'
+    tags: [state:il, city:chicago, a:place:chicago]
+  - id: cal.1967.intelligence-30
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: By the late 1960s informants and undercover agents of the CIA and Army intelligence secretly penetrate domestic groups.
+    n: '[[w.sen-church-final-report-book-iii]], 228; [[w.sen-church-final-report-book-iii]], 790. Made public: [[w.sen-church-final-report-book-iii]] (1976). Check: the years.'
+  - id: cal.1967.intelligence-13
+    when: 1967–68
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: The FBI makes limited investigations to determine whether the Communist Party or other "subversive" elements direct or control the Vietnam Veterans Against the War, and concludes there is no such outside influence.
+    n: '[[w.sen-church-final-report-book-iii]], 235. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+  - id: cal.1967.intelligence-15
+    when: 1967–72
+    date: '1967'
+    place: san-diego
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: Godfrey and the Secret Army Organization firebomb, smash windows, shoot lug nuts with slingshots and break and enter. FBI agents later testify that Godfrey was told never to take part in illegal acts, though they recognized this was often hard; one recalls saying to stay with the group and find an excuse to bow out. Godfrey agrees that they would go ahead if the alternative was leaving the scene and being questioned.
+    n: '[[w.sen-church-final-report-book-iii]], 268–69. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Staff summary of FBI Agent No. 1 interview, Jan. 22, 1976, 26–27 (cited by [[w.sen-church-final-report-book-iii]], 269 n.229); Staff summary of Howard Berry Godfrey interview, Jan. 18, 1976, 54–55 (cited by [[w.sen-church-final-report-book-iii]], 269 n.230); Staff summary of member of San Diego District Attorney''s office interview, Jan. 22, 1976 (cited by [[w.sen-church-final-report-book-iii]], 268 n.226). Names: Godfrey.'
+    gloss:
+      - 'The Select Committee (1976): there is little evidence beyond Godfrey''s own claims that Godfrey prevented any violence; a member of the District Attorney''s office told the Committee that the FBI "couldn''t control" Godfrey ([[w.sen-church-final-report-book-iii]], 268).'
+    tags: [name:howard-berry-godfrey, state:ca, city:san-diego]
+  - id: cal.1967.intelligence-16
+    when: 1967–72
+    date: '1967'
+    place: san-diego
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: The Secret Army Organization's literature singles out the San Diego State professor Peter Bohmer, giving address, telephone, car and looks. While Godfrey and an associate watch Bohmer's house, the associate, by Godfrey's account, fires Godfrey's gun into it and hits Paula Tharp. The FBI keeps Godfrey on. Later an associate, William Yakopec, is convicted of bombing the Guild theatre, and Godfrey is surfaced.
+    n: '[[w.sen-church-final-report-book-iii]], 269–70. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Howard Berry Godfrey, grand jury testimony (cited by [[w.sen-church-final-report-book-iii]], 270 n.233). Names: Bohmer, Tharp, Godfrey, Yakopec. Check: the days of the shooting and the bombing.'
+    tags: [name:peter-bohmer, name:paula-tharp, name:william-yakopec, name:howard-berry-godfrey, state:ca, city:san-diego, a:place:san-diego]
+  - id: cal.1967.intelligence-14
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [crime-and-hijacking, congress]
+    c: A Justice Department bill would specifically authorize the President to use warrantless electronic surveillance for three foreign-related purposes and would bar the information from judicial or administrative proceedings.
+    n: '[[w.sen-church-final-report-book-iii]], 289. To check: Hearings on H.R. 5386 before Subcommittee No. 5 of the House Judiciary Committee (1967), 292 (cited by [[w.sen-church-final-report-book-iii]], 289 n.). Check: the place.'
+  - id: cal.1967.black-nationalism-13
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'The Domestic Intelligence Division is reorganized: the Subversives Control Section is abolished, inquiries into individual "subversives," Old Left and New, go back to the Internal Security Section, and a Racial Matters Section supervises black and white "extremist" groups.'
+    n: '[[w.sen-church-final-report-book-iii]], 511. Made public: [[w.sen-church-final-report-book-iii]] (1976). See [[cal.1967-10.king-2]]. Check: the calendar''s entry for October 1967, after the HSCA, calls the new section the Racial Intelligence Section. Check: the place.'
+  - id: cal.1967.intelligence-32
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: 'The CIA''s Operation CHAOS indexes every name from station, CIA and FBI reports in its HYDRA computer, keeping all without winnowing: an estimated 300,000 Americans indexed, files on about 7,500. FBI reports serve as a "data base" of names and associations.'
+    n: '[[w.sen-church-final-report-book-iii]], 694–96. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Chief, International Terrorism Group, CIA, testimony, President''s Commission on CIA Activities, Mar. 10, 1975 (cited by [[w.sen-church-final-report-book-iii]], 695 n.39). Check: the Rockefeller Commission counts 1,000 files on private organizations, the CIA 107 groups ([[w.sen-church-final-report-book-iii]], 695 n.43).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the bias of counterintelligence is toward inclusion, not selectivity ([[w.sen-church-final-report-book-iii]], 719).'
+  - id: cal.1967.intelligence-33
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: Ober sends the White House, the Attorney General, the Secretary of State and others 34 "M" memoranda of sensitive or timely items, among them a foreign government's grant to a dissident group, a reported plot to kidnap and murder officials, and radicals' speeches abroad.
+    n: '[[w.sen-church-final-report-book-iii]], 698. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: Ober.'
+    tags: [name:ober-richard]
+  - id: cal.1967.intelligence-34
+    when: 1967–68
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders]
+    c: At Helms's request Ober gives the Kerner Commission 26 reports, chiefly on black leaders' travel and speeches abroad and alleged foreign efforts to inflame racial unrest, some on reported plans for disorders from domestic sources.
+    n: '[[w.sen-church-final-report-book-iii]], 698. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Committee staff review of memoranda provided to the Kerner Commission (cited by [[w.sen-church-final-report-book-iii]], 698 n.61). Names: Ober, Helms.'
+    tags: [name:ober-richard, name:helms-richard]
+  - id: cal.1967.intelligence-35
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: CIA stations answer the general CHAOS requirement from their assets and local services, and Ober's special inquiries on conferences, foreigners and traveling Americans. Both Helms and Ober later testify that White House dissatisfaction helped expand CHAOS; Ober, that Helms never pressed him on its findings.
+    n: '[[w.sen-church-final-report-book-iii]], 694–95, 720–21. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Helms, deposition, President''s Commission on CIA Activities, Apr. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 721 n.154); Richard Ober, deposition, President''s Commission on CIA Activities, Mar. 28, 1975 (cited by [[w.sen-church-final-report-book-iii]], 721 n.154). Names: Ober, Helms.'
+    tags: [name:ober-richard, name:helms-richard]
+  - id: cal.1967.intelligence-36
+    when: 1967–73
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: 'Helms later testifies that the White House, under Johnson and Nixon, was dissatisfied with CIA findings of little foreign money or influence: "They just said you aren''t doing your job." CHAOS takes part in some half dozen major reports, each finding no significant foreign role. Isolated reports of foreign training, direction and money turn up; mutual encouragement is far more common.'
+    n: '[[w.sen-church-final-report-book-iii]], 681, 710, 720. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Helms, deposition, President''s Commission on CIA Activities, Apr. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 720 n.153). Names: Helms, Johnson, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): an administration may find it hard to accept that opposition to its policy is indigenous, and proving a negative pressed the CIA to widen its coverage ([[w.sen-church-final-report-book-iii]], 720–721).'
+    tags: [name:helms-richard, name:johnson-lyndon-b, name:nixon-richard-m]
+  - id: cal.1967.intelligence-37
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: The CIA's Operation CHAOS serves the FBI, most often covering Americans abroad at its request. Karamessines and Ober later acknowledge this assists internal security; Karamessines testifies the CIA has always accepted the FBI's requirements abroad.
+    n: '[[w.sen-church-final-report-book-iii]], 699, 716. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William Colby to the Vice President, letter with attachment, July 8, 1975 (cited by [[w.sen-church-final-report-book-iii]], 716 n.141); Thomas Karamessines, testimony, President''s Commission on CIA Activities, Feb. 18, 1975 (cited by [[w.sen-church-final-report-book-iii]], 716 n.139). See [[cal.1967.intelligence-7]]. Names: Karamessines, Ober.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): a major purpose of CHAOS in practice became taking part in the Bureau''s internal security work ([[w.sen-church-final-report-book-iii]], 716).'
+    tags: [name:karamessines-thomas-h, name:ober-richard]
+  - id: cal.1967.intelligence-38
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: Ober later testifies of the program that a study's "tidbits" need a data base to be read, the NSA being unfit to judge what matters. Karamessines testifies the screening of American dissidents reflects a general rise of such methods in the intelligence community.
+    n: '[[w.sen-church-final-report-book-iii]], 718–19. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Ober, testimony, Oct. 28, 1975 (cited by [[w.sen-church-final-report-book-iii]], 719 n.147); Thomas Karamessines, testimony, Oct. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 719 n.144). Names: Ober, Karamessines.'
+    gloss:
+      title: Commentary
+      text:
+        - 'David Blee, later Assistant Deputy Director for Operations, put the older CIA practice: "We have always said that we did not operate that way," penetrating foreign operations rather than watching what Americans did ([[w.sen-church-final-report-book-iii]], 718).'
+        - 'The Church Committee (1976): CHAOS took the "efficient" approach, working back from the American end by screening dissidents'' foreign contacts ([[w.sen-church-final-report-book-iii]], 718).'
+    tags: [name:ober-richard, name:karamessines-thomas-h]
+  - id: cal.1967.intelligence-39
+    when: 1967–73
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: 'Helms later testifies that jurisdiction divides at the water''s edge but that in matters foreign and domestic at once no President ever drew the line between the FBI and the CIA: "It is like cutting a man down the middle."'
+    n: '[[w.sen-church-final-report-book-iii]], 710. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Helms, deposition, President''s Commission on CIA Activities, Apr. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 710 n.112). Names: Helms.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): foreign links so broadly defined took in a substantial part of the militant protest groups, and read broadly the statute''s bar would mean the basic mission of CHAOS violated the charter ([[w.sen-church-final-report-book-iii]], 709–711).'
+    tags: [name:helms-richard]
+  - id: cal.1967.intelligence-40
+    when: 1967–70
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: Agents of MERRIMAC, the CIA Office of Security's watch on Washington's dissident groups, sometimes follow dissident leaders, photograph those at meetings, take license plates, trail people home and give small sums to groups. Their product goes to CHAOS. Osborn later testifies that requests from CHAOS widened it, and that Ober asked for all dissident information.
+    n: '[[w.sen-church-final-report-book-iii]], 720, 725. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Howard Osborn, testimony, President''s Commission on CIA Activities, Feb. 17, 1975 (cited by [[w.sen-church-final-report-book-iii]], 725 n.180); Howard Osborn, testimony, Oct. 3, 1975 (cited by [[w.sen-church-final-report-book-iii]], 720 n.151). Names: Osborn, Ober.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Osborn later testified: "over the course of this project we reported pretty much of everything we got"; its purpose was physical security "and I think we probably exceeded that" ([[w.sen-church-final-report-book-iii]], 725).'
+        - 'The Church Committee (1976): MERRIMAC took the CIA into actual penetration of dissident groups ([[w.sen-church-final-report-book-iii]], 728).'
+        - 'The Church Committee (1976): the belief that police could not give enough warning did not enlarge the CIA''s authority to act beyond its statutory limits ([[w.sen-church-final-report-book-iii]], 729).'
+    tags: [name:howard-j-osborn, name:ober-richard, a:place:washington]
+  - id: cal.1967.intelligence-17
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders, war-opposition]
+    c: In the fall, under pressure from the White House, the FBI and the Attorney General, the Army sets up a civil disturbance unit under its intelligence chief, Gen. William Yarborough. He later testifies that there was much evidence that the President, the Attorney General and the FBI Director were "deeply interested", but that he did not know of a direct order to set it up.
+    n: '[[w.sen-church-final-report-book-iii]], 745, 745 n.33. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William Yarborough, testimony, Sept. 10, 1975, 8 (cited by [[w.sen-church-final-report-book-iii]], 745 n.33). Names: Yarborough, Johnson, Ramsey Clark, Hoover.'
+    tags: [name:william-p-yarborough, name:johnson-lyndon-b, name:clark-ramsey, name:hoover-j-edgar, ok:fields-at]
+  - id: cal.1967.intelligence-18
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1967-10-21.intelligence
+    c: The FBI, Secret Service, Defense Intelligence Agency, military services and CIA send NSA names directly and receive intercepts. Of about 1,200 American names on the civil disturbance list, the FBI submits about 950 and the Secret Service about 180; the DIA submits 20 who traveled to North Vietnam, the CIA about 30 alleged radicals, and NSA itself about 50 to 75.
+    n: '[[w.sen-church-final-report-book-iii]], 746–47. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Allen, testimony, Oct. 29, 1975, *Hearings*, vol. 5, 28 (cited by [[w.sen-church-final-report-book-iii]], 746 n.38). The Air Force Office of Special Investigations, the Naval Investigative Service and the Army''s intelligence chief each submitted a few names; the State Department received some reports on terrorism and drugs. The order: after [[cal.1967-10-21.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 746–47).'
+    tags: [a:polity:drv]
+  - id: cal.1967.intelligence-19
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-18
+    c: NSA adds names to the watch lists to improve its selection, including aliases and officials of listed organizations, as Gen. Lew Allen, Jr. later explains, and NSA's Office of Security adds names for counterintelligence and counterespionage. Names include ordinary citizens protesting and organizations, some Communist fronts, others nonviolent and peaceful.
+    n: '[[w.sen-church-final-report-book-iii]], 743, 743 n.25. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: Allen. The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 743).'
+    tags: [name:allen-lew-jr]
+  - id: cal.1967.intelligence-20
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-18
+    c: NSA disseminates to other agencies about 2,000 reports from the watch lists, about 10 percent of them from communications between two Americans. Gen. Lew Allen, Jr. later testifies that a major terrorist act in the United States was prevented. Among the messages intercepted are one mentioning a U.S. Senator's wife, and others on a peace concert, a correspondent's report from Southeast Asia to his magazine and a pro-war activist's invitations to speakers for a rally.
+    n: '[[w.sen-church-final-report-book-iii]], 743, 747, 750 n.56. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Allen, testimony, Oct. 29, 1975, *Hearings*, vol. 5, 12–13 (cited by [[w.sen-church-final-report-book-iii]], 750 n.56). Names: Allen. Check: the years of the 2,000 reports; page 743 gives 1969–73, saying earlier material was destroyed, and page 747 gives 1967–73. The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 743).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): no evidence was found "of any significant foreign support or control of domstic dissidents" (the report''s spelling) ([[w.sen-church-final-report-book-iii]], 743). Selecting by the names of groups means NSA unnecessarily reviews many messages, a multiplier effect ([[w.sen-church-final-report-book-iii]], 750).'
+    tags: [name:allen-lew-jr, a:polity:us]
+  - id: cal.1967.intelligence-21
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1967.intelligence-18
+    c: The CIA asks NSA for the activities of Americans in civil disorders, radical, racial militant or antiwar causes, draft evasion or related media where they have "some foreign connection", such as travel, residence, conferences, or contact with foreign governments or Communist front organizations.{1} The CIA keeps files on alleged antiwar radicals for its CHAOS project, and the DIA follows travel to North Vietnam.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 751, 751 n.59. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: NSA Response, Aug. 22, 1975, 17 (cited by [[w.sen-church-final-report-book-iii]], 751 n.59). The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 751).'
+    src:
+      c: 23b636b1
+      rows:
+        - 'w.sen-church-final-report-book-iii 751, 751 n.59: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 751 n.59: 1'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the agencies'' requests reflected "the overriding fear that the nation was being undermined internally and externally" ([[w.sen-church-final-report-book-iii]], 752).'
+    tags: [a:polity:drv]
+  - id: cal.1967.intelligence-22
+    when: 1967–69
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-18
+    c: NSA asks some agencies to destroy or return watch list intercepts within two weeks.{1} Gen. Lew Allen, Jr. later testifies that the handling controls were so restrictive that the value was "significantly diminished".{2} Much of the material goes out serialized, with a high classification and limited by-name distribution;{3} intercepts between two Americans are Top Secret, omit NSA as the source, carry "For Background Use Only" and are not filed with regular intelligence.{4}
+    n: '[[w.sen-church-final-report-book-iii]], 747–48. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Senior NSA official No. 2, testimony, Sept. 18, 1975, 39–40 (cited by [[w.sen-church-final-report-book-iii]], 747 n.43-44). Names: Allen. The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 747–48).'
+    src:
+      c: 2bd93808
+      rows:
+        - 'w.sen-church-final-report-book-iii 747–48: 1, 2, 3, 4'
+        - 'via w.sen-church-final-report-book-iii 747 n.43: 1'
+        - 'via w.sen-church-final-report-book-iii 747 n.44: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the secrecy came not from the nature of the messages, most personal and innocuous, but from the fact that citizens were involved ([[w.sen-church-final-report-book-iii]], 747).'
+    tags: [name:allen-lew-jr]
+  - id: cal.1967.intelligence-23
+    when: 1967–69
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-22
+    c: Benson Buffham later testifies that the intercepts between Americans were shown as "show-to items" rather than filed, so that no record of them would be in other Agency files, and that he believed intercepting and disseminating them was outside NSA's mission.
+    n: '[[w.sen-church-final-report-book-iii]], 748. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Benson Buffham, testimony, Sept. 12, 1975, 34, 73 (cited by [[w.sen-church-final-report-book-iii]], 748 n.46, n.49). Names: Buffham. The order: after [[cal.1967.intelligence-22]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 748).'
+    tags: [name:buffham-benson-k]
+  - id: cal.1967.civil-disorders-7
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: civil-disorders
+    also: [intelligence]
+    follows:
+      - cal.1967-09-12.civil-disorders-detroit
+    c: In the fall, reacting to Vance's recommendation, the Army appoints a special task force to study civil disturbances and recommend what its role should be.
+    n: '[[w.sen-church-final-report-book-iii]], 796. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1967-09-12.civil-disorders-detroit]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 796).'
+    tags: [ok:fields-at]
+  - id: cal.1967.intelligence-25
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: Late in the year the Army's intelligence chief tells the Under Secretary that Army intelligence is "not engaged in any concerted investigative effort to determine the routes of domestic discontent", outside agencies' reports being enough to keep field commanders informed.
+    n: '[[w.sen-church-final-report-book-iii]], 796–97. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Jordan to the Under Secretary of the Army, memorandum for record, undated, 1974 *Hearings*, 288 (cited by [[w.sen-church-final-report-book-iii]], 797 n.53).'
+    tags: [ok:fields-at]
+  - id: cal.1967.intelligence-26
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967.civil-disorders-7
+    c: 'In the winter pressure on the Army for civil unrest information mounts: it has about 1,200 agents who can mix with young dissidents and, apart from the FBI, almost the only independent nationwide teletype network. The Army task force recommends continuous investigation of subversive participation and new collection criteria to "serve to indicate potential areas of civil disturbance."'
+    n: '[[w.sen-church-final-report-book-iii]], 797. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Jordan to the Secretary of the Army, "Review of Civil Disturbance Intelligence History," 1974 *Hearings*, 289 (cited by [[w.sen-church-final-report-book-iii]], 797 n.59-60). The order: after [[cal.1967.civil-disorders-7]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 797).'
+    tags: [ok:fields-at]
+  - id: cal.1967.intelligence-27
+    when: '1967'
+    date: '1967'
+    place: new-york-city
+    thread: intelligence
+    also: [black-nationalism, press]
+    c: Army agents posing as newsmen interview H. Rap Brown and Stokely Carmichael in New York, a representative of the Reporters Committee for Freedom of the Press later testifies.
+    n: '[[w.sen-church-final-report-book-iii]], 802. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Fred P. Graham, testimony, *Freedom of the Press* hearings, 1971, 260 (cited by [[w.sen-church-final-report-book-iii]], 802 n.102). Names: Brown, Carmichael, Graham.'
+    tags: [name:brown-h-rap, name:carmichael-stokely, a:place:new-york-city]
+  - id: cal.1967.intelligence-28
+    when: 1967–70
+    date: '1967'
+    thread: intelligence
+    also: [war-opposition]
+    c: Army reports on civilians are fed routinely to the FBI, Navy and Air Force and sometimes to the CIA and DIA, from data banks, some of them computerized.{1} Its files include Whitney Young, Julius Hobson, Arlo Guthrie, Jesse Jackson and Walter Fauntroy, with clergy, teachers, journalists, attorneys, a laborer, a taxi driver and others.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 803–04. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Stein, testimony, 1971 *Hearings*, 264, 266; 1973 Report, 4 (cited by [[w.sen-church-final-report-book-iii]], 803 n.118, 804 n.123). Names: Whitney Young, Hobson, Guthrie, Jesse Jackson, Fauntroy. Check: the place.'
+    src:
+      c: a4845c1e
+      rows:
+        - 'w.sen-church-final-report-book-iii 803–04: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 803 n.122: 2'
+    tags: [name:jesse-jackson, name:walter-fauntroy]
+  - id: cal.1967.intelligence-29
+    when: 1967–70
+    date: '1967'
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1967.intelligence-28
+    c: A former Army intelligence analyst later tells the Senate that Army files covered "virtually every group engaged in dissent in the United States", among them the ACLU, NAACP, Urban League and SCLC, CORE, Women Strike for Peace, the American Friends Service Committee, *Ramparts*, the Anti-Defamation League, SANE, Clergy and Laymen Concerned About the War, Business Executives Move to End the War, and also *National Review*, the John Birch Society, Young Americans for Freedom, the Klan and the National Organization for Women.
+    n: '[[w.sen-church-final-report-book-iii]], 804. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Stein, testimony, 1971 *Hearings*, 264 (cited by [[w.sen-church-final-report-book-iii]], 804 n.124-125). The order: after [[cal.1967.intelligence-28]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 804).'
+    src:
+      c: 53c9c02a
+      rows:
+        - 'w.sen-church-final-report-book-iii 804: all'
+        - 'via w.sen-church-final-report-book-iii 804 n.124: all'
+    tags: [a:polity:us]

@@ -3326,19 +3326,26 @@ entries:
     date: '1965-01-08'
     thread: china-foreign
     also: [france]
-    c: 'Chen Yi, receiving the French ambassador, Paye: the U.S. course in Southeast Asia and Indochina is meant to encircle China strategically and to wreck its construction. China, from its own interest, also favors settling the Indochina and Southeast Asia questions by peaceful means.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 1–2 (Jan. 8, 1965); [[w.chen-yi-nianpu]], 1078 (Jan. 8, 1965, afternoon; Paye calls on Chen Yi). Made public: [[w.chen-yi-nianpu]], 1078 (1995; copyright page seen: no 内部 mark). Names: Chen Yi, Paye. Check: whether the press reported the meeting at the time; if so, this sentence is for the talk alone, "Made public (the talk):" (ruling 79(2)).'
+    c: 'Chen Yi, receiving the French ambassador, Paye: the U.S. course in Southeast Asia and Indochina is meant to encircle China strategically and to wreck its construction. China, from its own interest, also favors settling the Indochina and Southeast Asia questions by peaceful means.{1} By Bundy''s account, total U.S. withdrawal is not a prior condition to negotiation but might be its goal.{2}'
+    n: '[FRUS 1964–68, II, doc. 156](https://history.state.gov/historicaldocuments/frus1964-68v02/d156). [[w.zhonghua-renmin-gongheguo-waijiao]], 1–2 (Jan. 8, 1965); [[w.chen-yi-nianpu]], 1078 (Jan. 8, 1965, afternoon; Paye calls on Chen Yi). Made public: [[w.chen-yi-nianpu]], 1078 (1995; copyright page seen: no 内部 mark). Names: Chen Yi, Paye. Check: whether the press reported the meeting at the time; if so, this sentence is for the talk alone, "Made public (the talk):" (ruling 79(2)).'
     src:
-      c: 23bce49c
+      c: 576b5349
       rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao 1–2: all'
+        - 'w.zhonghua-renmin-gongheguo-waijiao 1–2: 1'
         - 'w.chen-yi-nianpu 1078: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d156: 2'
     tags: [polity:prc, polity:fr, name:chen-yi, vis:only:prc+fr, name:paye, a:polity:prc]
     time_range:
       - 1965-01-08T04:00Z
       - 1965-01-08T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+    variants:
+      - field: date
+        value: '1965-01-09'
+        witness: x.1965-02-23.frus-v02-d156
+        reads: January 9
+        at: doc. 156
   - id: cal.1965-01-08.china-leadership-4
     when: Jan. 8
     date: '1965-01-08'
@@ -3852,6 +3859,16 @@ entries:
     c: Bounleut has for some time shown a wish to break out of the circle of power politics and corruption in army–police relations in Vientiane.
     n: '[FRUS 1964–68, XXVIII, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v28/d167) (telegram 1237, citing the Army attaché''s CX–13). Made public: FRUS 1964–68, XXVIII (1998). To check: Army attaché report CX–13, Jan. 8, 1965, OSD Historical Office, Secretary of Defense''s Cable Files, Laos (cited by FRUS 1964–68, XXVIII, doc. 167 n.2). Names: Bounleut. Check: the day.'
     tags: [name:bounleut, a:place:vientiane]
+  - id: cal.1965-01-08.testing
+    when: Jan. 8
+    date: '1965-01-08'
+    place: washington
+    thread: testing
+    follows:
+      - cal.1964-12-14.testing
+    c: McGeorge Bundy informs Seaborg that Johnson has approved the third-quarter tests.
+    n: '[FRUS 1964–68, XI, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v11/d29). Made public: FRUS 1964–68, XI (1997). Names: Bundy, Seaborg, Johnson. Check: the place.'
+    tags: [name:bundy-mcgeorge, name:seaborg-glenn-t, name:johnson-lyndon-b]
   - id: cal.1965-01-09.vietnam
     when: Jan. 9
     date: '1965-01-09'
@@ -4043,6 +4060,16 @@ entries:
     c: 'Khánh to U. Alexis Johnson, just before the first communiqué is signed: the armed forces the only true guardian of the nation''s anti-Communist spirit, bound to step in when undesirable elements work into the government; he intimates that he seeks the Buddhists as partners in this watch. Hương has long predicted such an alliance, by Taylor''s account.'
     n: '[FRUS 1964–68, II, doc. 24](https://history.state.gov/historicaldocuments/frus1964-68v02/d24). Made public: FRUS 1964–68, II (1996). To check: the account of the talk, FRUS 1964–68, II, doc. 21 n.2 (cited by FRUS 1964–68, II, doc. 24). See [[cal.1965-01-09.vietnam-saigon]]. Names: Nguyễn Khánh, U. Alexis Johnson, Trần Văn Hương, Taylor.'
     tags: [name:nguyen-khanh, name:johnson-u-alexis, name:tran-van-huong, name:taylor-maxwell]
+  - id: cal.1965-01-09.defense
+    when: Jan. 9
+    date: '1965-01-09'
+    place: washington
+    thread: defense
+    follows:
+      - cal.1964-11-09.defense
+    c: The Joint Chiefs, on a proposed draft memorandum for the President on unauthorized use of nuclear weapons, advise McNamara that they "recognize and support fully the requirement to assure the security of nuclear weapons against unauthorized use".
+    n: '[FRUS 1964–68, X, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v10/d193) (para. 4, JCSM-17-65; the rest not declassified). Made public: FRUS 1964–68, X (2001). Names: McNamara. Check: the place.'
+    tags: [name:mcnamara-robert-s]
   - id: cal.1965-01-10.opinion
     when: Jan. 10
     date: '1965-01-10'
@@ -6838,6 +6865,17 @@ entries:
     c: Labouisse reports he has repeated to Costopoulos, the Greek foreign minister, American concern at efforts to use the General Assembly to undermine international agreements.
     n: '[FRUS 1964–68, XVI, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v16/d170) (n.2; telegram 1071 from Athens). Made public: FRUS 1964–68, XVI (2000). Names: Labouisse, Costopoulos. Check: the day of the talk.'
     tags: [name:labouisse-henry-r-jr, name:costopoulos-stavros, a:polity:cy]
+  - id: cal.1965-01-15.vietnam-diplomacy
+    when: Jan. 15
+    date: '1965-01-15'
+    place: paris
+    thread: vietnam-diplomacy
+    also: [china-foreign, france]
+    perhaps:
+      - cal.1965-01.vietnam-diplomacy-2
+    c: 'Paris: China''s representative, on Peking''s instruction, asks whether France would take a more active role and approach the U.S. on a negotiated settlement. He allegedly does not reject a conference but says U.S. bellicosity and wish to widen the war make proposing one impossible, and complains of Korean troops going to South Vietnam. The Chinese talk with the French again on Jan. 25.'
+    n: '[FRUS 1964–68, II, doc. 156](https://history.state.gov/historicaldocuments/frus1964-68v02/d156). Made public: FRUS 1964–68, II (1996). See [[cal.1965-02-23.vietnam-diplomacy-3]].'
+    tags: [a:place:paris, a:polity:prc, a:place:peking, a:polity:fr, a:polity:rvn]
   - id: cal.1965-01-16.trade
     when: Jan. 16
     date: '1965-01-16'
@@ -8817,7 +8855,7 @@ entries:
     part_of: cal.1965-01-21.jordan
     c: 'Proposed answer, owed Hussein by the end of January: phased ground equipment; no U.S. or Soviet fighters without risk to U.S. aid; supersonics, if he insists, from Britain or France, stringing the program out till the buildup fails. Defense and State''s Arab experts, doubting Hussein will play, want as fallback one U.S. squadron by 1968–69, which they think he would buy; others oppose going so far, fearing a violent Israeli reaction, the Israelis not yet told.'
     n: '[FRUS 1964–68, XVIII, doc. 124](https://history.state.gov/historicaldocuments/frus1964-68v18/d124). Made public: FRUS 1964–68, XVIII (2000). Names: Komer, Hussein.'
-    tags: [name:komer-robert-w, name:hussein-i-ibn-talal, a:polity:uk, a:polity:fr, a:polity:jo, a:polity:ussr, a:polity:il]
+    tags: [name:komer-robert-w, name:hussein-i-ibn-talal, a:polity:uk, a:polity:fr, a:polity:ussr, a:polity:il]
     time_range:
       - 1965-01-22T00:00Z
       - 1965-01-22T03:00Z
@@ -8862,7 +8900,7 @@ entries:
     part_of: cal.1965-01-21.philippines
     c: 'Hechanova asks part of PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) Title I proceeds for army earth-moving and road equipment, and more helicopters: roads and communications in Mindanao, to reach markets, put the Army there and pre-empt insurgency among Moslem communities with an affinity for Indonesia, lest it infiltrate or Indonesia go Communist. Proposals too for New York money for a north-south Mindanao railway.'
     n: '[FRUS 1964–68, XXVI, doc. 303](https://history.state.gov/historicaldocuments/frus1964-68v26/d303). Made public: FRUS 1964–68, XXVI (2000). The order: after [[cal.1965-01-21.philippines-4]], FRUS 1964–68, XXVI, doc. 303, the order of the talk. Names: Hechanova.'
-    tags: [name:rufino-g-hechanova, polity:id, a:polity:id, a:place:new-york-city, a:polity:ph]
+    tags: [name:rufino-g-hechanova, polity:id, a:polity:id, a:place:new-york-city]
   - id: cal.1965-01-21.philippines-3
     when: Jan. 21
     date: '1965-01-21'
@@ -8874,7 +8912,7 @@ entries:
     part_of: cal.1965-01-21.philippines
     c: 'Hechanova pleads for military aid to pay again for the armed forces'' fuel and consumables and some PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) proceeds for fuel; Solbert: the General Accounting Office presses governments to pay their own. Solbert asks whether released defense funds match the budget; Hechanova: nearly, and a new scheme of special funds from a tax bill, for education, defense, roads and health, could add $40–50 million to defense. McNaughton: the Country Team assessment is expected shortly.'
     n: '[FRUS 1964–68, XXVI, doc. 303](https://history.state.gov/historicaldocuments/frus1964-68v26/d303). Made public: FRUS 1964–68, XXVI (2000). The order: after [[cal.1965-01-21.philippines-2]], FRUS 1964–68, XXVI, doc. 303, the order of the talk. Names: Hechanova, Solbert, McNaughton.'
-    tags: [name:rufino-g-hechanova, name:solbert-peter-o-a, name:mcnaughton-john-t, a:polity:ph]
+    tags: [name:rufino-g-hechanova, name:solbert-peter-o-a, name:mcnaughton-john-t]
   - id: cal.1965-01-21.philippines-4
     when: Jan. 21
     date: '1965-01-21'
@@ -9546,7 +9584,7 @@ entries:
     thread: india
     also: [foreign-aid]
     c: 'New Delhi. Courtesy call on Defense Minister Chavan by General Charles E. Johnson, the U.S. supply mission chief, with Bowles: Chavan says Indian thinking on the air force has changed importantly and he wishes to renew, on a somewhat different basis, the request for American aid.'
-    n: '[FRUS 1964–68, XXV, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v25/d86) (n.2, "last Friday"). Made public: FRUS 1964–68, XXV (2000). Names: Chavan, Charles E. Johnson, Bowles.'
+    n: '[FRUS 1964–68, XXV, doc. 89](https://history.state.gov/historicaldocuments/frus1964-68v25/d89) (the request for F-5s, to Bowles). [FRUS 1964–68, XXV, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v25/d86) (n.2, "last Friday"). Made public: FRUS 1964–68, XXV (2000). Names: Chavan, Charles E. Johnson, Bowles.'
     tags: [name:chavan-y-b, name:charles-e-johnson, name:bowles-chester, ok:name-untagged, a:place:new-delhi]
   - id: cal.1965-01-22.israel-2
     when: Jan. 22
@@ -9574,6 +9612,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 60: 2'
         - 'w.black-richard-m-nixon 471: ?'
         - 'w.wicker-one-of-us 278: ?'
+        - 'via w.black-richard-m-nixon 472 n.32: A, B, D'
     gloss:
       title: Commentary
       text:
@@ -11500,6 +11539,14 @@ entries:
     also: [laos, china]
     c: A U.S. Intelligence Board memorandum details Communist force deployments, distributed through special channels.
     n: '[FRUS 1964–68, XXVIII, doc. 165](https://history.state.gov/historicaldocuments/frus1964-68v28/d165) (n.2, D-24.7/1; the memorandum not found). The number D-24.7/1 is that note''s. Made public: FRUS 1964–68, XXVIII (1998). To check: U.S. Intelligence Board memorandum D-24.7/1, Jan. 26, 1965 (cited by FRUS 1964–68, XXVIII, doc. 165 n.2; not found).'
+  - id: cal.1965-01-26.vietnam-8
+    when: Jan. 26
+    date: '1965-01-26'
+    place: saigon
+    thread: vietnam
+    c: USIS Saigon's field message illustrates ideas and imagination going into the psychological campaign in Vietnam.
+    n: '[FRUS 1964–68, II, doc. 160](https://history.state.gov/historicaldocuments/frus1964-68v02/d160) (n.3). Made public: FRUS 1964–68, II (1996). To check: USIS Saigon field message 35, Jan. 26, 1965 (cited by FRUS 1964–68, II, doc. 160 n.3). See [[cal.1965-02-24.vietnam-4]].'
+    tags: [a:place:saigon]
   - id: cal.1965-01-27.vietnam
     when: Jan. 27
     date: '1965-01-27'
@@ -12679,6 +12726,13 @@ entries:
     n: '[FRUS 1961–63, XXV, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v25/d16) (editorial note); [FRUS 1961–63, VIII, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v08/d31) (n.3). Made public: FRUS 1961–63, VIII (1996). To check: Bundy to Jackson, Jan. 28, 1965, in [[w.national-security-council]], 279–80 (cited by FRUS 1961–63, XXV, doc. 16, and VIII, doc. 31 n.3). See [[cal.1961-09-04.transition-and-staff-nsc]]. Names: Bundy, Jackson, Kennedy, Johnson. Check: the place.'
     tags: [name:bundy-mcgeorge, name:jackson-henry-m, name:kennedy-john-f, name:johnson-lyndon-b]
     aliases: [cal.1965-01-28.transition-and-staff-nsc-2]
+  - id: cal.1965-01-28.defense-2
+    when: Jan. 28
+    date: '1965-01-28'
+    place: washington
+    thread: defense
+    c: The Assistant Secretary of Defense for Administration asks the Joint Chiefs for their views on a report, "Department of Defense Command and Control Support to the President."
+    n: '[FRUS 1964–68, X, doc. 77](https://history.state.gov/historicaldocuments/frus1964-68v10/d77) (paras. 1a and 2; the memorandum not found, n.2). Made public: FRUS 1964–68, X (2001). To check: memorandum by the Assistant Secretary of Defense (Administration), Jan. 28, 1965 (not found, by FRUS 1964–68, X, doc. 77 n.2). Check: the place.'
   - id: cal.1965-01-29.succession
     when: Jan. 29
     date: '1965-01-29'
@@ -15752,14 +15806,6 @@ entries:
     thread: transition-and-staff
     c: From spring, the State Department's incoming telegrams carry dates and transmission times as six-figure date-time groups.
     n: Telegram from Rusk to the Department of State, June 1, 1966, [FRUS 1964–68, XVII, doc. 209](https://history.state.gov/historicaldocuments/frus1964-68v17/d209) (n.2, the editors' note).
-  - id: cal.1965.west-germany
-    when: '1965'
-    date: '1965'
-    place: washington
-    thread: west-germany
-    c: Barzel, seeing Johnson, speaks of the Great Society.
-    n: 'Recalled in [FRUS 1964–68, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1964-68v15/d154) (n.2, doc. 97). Made public: FRUS 1964–68, XV (1999). To check: FRUS 1964–68, XV, doc. 97. Names: Barzel, Johnson. Check: the day; the place.'
-    tags: [name:barzel-rainer, name:johnson-lyndon-b]
   - id: cal.1965.program
     when: 1965, fall
     date: '1965'
@@ -15797,8 +15843,15 @@ entries:
     when: '1965'
     date: '1965'
     thread: united-nations
-    c: The UN Charter is amended to enlarge the Security Council and the Economic and Social Council, giving Africa and Asia more representation.
-    n: '[FRUS 1964–68, XXXIII, doc. 397](https://history.state.gov/historicaldocuments/frus1964-68v33/d397) (Sept. 16, 1966, recalling "last year"). Made public: FRUS 1964–68, XXXIII (2004). Check: the day the amendments took effect.'
+    follows:
+      - cal.1963-12-17.united-nations
+    c: The UN Charter is amended to enlarge the Security Council and the Economic and Social Council, giving Africa and Asia more representation.{1} The Council's change in composition, voted on Dec. 17, 1963, comes into force on Aug. 31.{2}
+    n: '[FRUS 1964–68, XXXIII, doc. 397](https://history.state.gov/historicaldocuments/frus1964-68v33/d397) (Sept. 16, 1966, recalling "last year"). [[w.ddf-1960]], II, no. 155, 441 n.2 (the Council''s change in force). Made public: FRUS 1964–68, XXXIII (2004). Check: the day the Economic and Social Council''s change took effect.'
+    src:
+      c: 9ec2a030
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d397: 1'
+        - 'w.ddf-1960 II, no. 155, 441 n.2: 2'
   - id: cal.1965.united-nations-3
     when: '1965'
     date: '1965'
@@ -16104,7 +16157,7 @@ entries:
     thread: civil-rights-organizations
     also: [intelligence]
     c: 'Attorney General Katzenbach approves FBI wiretaps on the telephones of all SNCC''s leaders, and Hoover orders extensive infiltration and disruption of SNCC.{1} Hoover asks for the SNCC tap June 15, 1965, and Katzenbach approves.{2} Hoover''s request, of June 15, rests on potential Communist infiltration: SNCC is called "the principal target," and some leaders have "subversive backgrounds," but no evidence is offered that it is infiltrated.{3}'
-    n: '[[w.churchill-cointelpro-papers]], 103; [[w.sen-church-final-report-book-ii]], 105; [[w.sen-church-final-report-book-ii]], 105 n.489; [[w.sen-church-final-report-book-ii]], 206. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: Marable, *Race, Reform and Rebellion*, 124 (cited by [[w.churchill-cointelpro-papers]], 352 n.36). Names: Hoover, Katzenbach.'
+    n: '[[w.churchill-cointelpro-papers]], 103; [[w.sen-church-final-report-book-ii]], 105; [[w.sen-church-final-report-book-ii]], 105 n.489; [[w.sen-church-final-report-book-ii]], 206; [[w.sen-church-final-report-book-iii]], 318, 334. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: Marable, *Race, Reform and Rebellion*, 124 (cited by [[w.churchill-cointelpro-papers]], 352 n.36). Names: Hoover, Katzenbach.'
     src:
       c: 7e7605c1
       rows:
@@ -16112,6 +16165,7 @@ entries:
         - 'w.sen-church-final-report-book-ii 105: 1'
         - 'w.sen-church-final-report-book-ii 105 n.489: 2'
         - 'w.sen-church-final-report-book-ii 206: 3'
+        - 'w.sen-church-final-report-book-iii 318, 334: 1, 2, 3'
     tags: [name:hoover-j-edgar, name:katzenbach-nicholas]
   - id: cal.1965.civil-rights-organizations-2
     when: 1965, about
@@ -16262,12 +16316,13 @@ entries:
     thread: intelligence
     also: [alabama]
     c: The Bureau places Gary Thomas Rowe, its Klan informant, in its witness protection program instead of bringing him to trial for Liuzzo's killing, despite evidence that he fired the fatal shot; the FBI's inquiry, it says, turns up nothing usable in a murder prosecution.{1} Rowe later testifies to having, while paid by the Government, "beaten people severely, had boarded buses and kicked people," and to having gone into restaurants and beaten Black people with blackjacks, chains and pistols. An FBI agent testifies it was understood that in the Klan an informant "couldn't be an angel and be a good informant."{2}
-    n: '[[w.churchill-cointelpro-papers]], 170, 369 n.36; [[w.sen-church-final-report-book-ii]], 13 n.78-79. Check: the Church Committee, bk. II, 13, places the killing Rowe witnessed in Mississippi, and does not date the earlier violence. To check: O''Reilly, *"Racial Matters"*, 217–23; [[w.rowe-my-undercover-years-with]] (cited by [[w.churchill-cointelpro-papers]], 369 n.36). Names: Gary Thomas Rowe, Liuzzo. Check: the year.'
+    n: '[[w.churchill-cointelpro-papers]], 170, 369 n.36; [[w.sen-church-final-report-book-ii]], 13 n.78-79; [[w.sen-church-final-report-book-iii]], 243–44. Check: the Church Committee, bk. II, 13, places the killing Rowe witnessed in Mississippi, and does not date the earlier violence. To check: O''Reilly, *"Racial Matters"*, 217–23; [[w.rowe-my-undercover-years-with]] (cited by [[w.churchill-cointelpro-papers]], 369 n.36). Names: Gary Thomas Rowe, Liuzzo. Check: the year.'
     src:
       c: ef0f5b11
       rows:
         - 'w.churchill-cointelpro-papers 170, 369 n.36: 1'
         - 'w.sen-church-final-report-book-ii 13 n.78-79: 2'
+        - 'w.sen-church-final-report-book-iii 243–44: 1, 2'
     tags: [name:gary-thomas-rowe, name:liuzzo-viola]
   - id: cal.1965.students
     when: '1965'
@@ -16566,7 +16621,7 @@ entries:
     date: '1965'
     thread: cuba-bay-of-pigs
     c: 'Schlesinger''s *A Thousand Days* sets aside his analysis of 1962 and lays the Bay of Pigs to Eisenhower: the administration "bequeathed" Kennedy a force of exiles trained in Guatemala, a committee of Cuban politicians under American control in Florida and a plan to invade and install the committee as provisional government.'
-    n: '[[w.gellman-president-and-the-apprentice]], 560. To check: [[w.schlesinger-thousand-days-1965]], 238 (cited by [[w.gellman-president-and-the-apprentice]], 560). Names: Schlesinger, Eisenhower, Kennedy.'
+    n: '[[w.gellman-president-and-the-apprentice]], 560. Check: the month of publication. To check: [[w.schlesinger-thousand-days-1965]], 238 (cited by [[w.gellman-president-and-the-apprentice]], 560). Names: Schlesinger, Eisenhower, Kennedy.'
     src:
       c: b5172bf9
       rows:
@@ -16577,21 +16632,25 @@ entries:
     when: '1965'
     date: '1965'
     thread: cuba-bay-of-pigs
-    c: 'Sorensen''s *Kennedy* concedes that the CIA never told Eisenhower its plan had changed from guerrilla bands to a conventional force, but holds Eisenhower the culprit: Kennedy "inherited the plan, the planners, and most troubling of all, the Cuban exile brigade," which, unlike a policy statement or order, could not be disposed of by rescission or withdrawal.'
-    n: '[[w.gellman-president-and-the-apprentice]], 560. To check: [[w.sorensen-kennedy]], 295 (cited by [[w.gellman-president-and-the-apprentice]], 560). Names: Sorensen, Eisenhower, Kennedy.'
+    also: [press]
+    c: 'Sorensen''s *Kennedy* concedes that the CIA never told Eisenhower its plan had changed from guerrilla bands to a conventional force, but holds Eisenhower the culprit: Kennedy "inherited the plan, the planners, and most troubling of all, the Cuban exile brigade," which, unlike a policy statement or order, could not be disposed of by rescission or withdrawal.{1} Sorensen publishes the biography in 1965 and from then on speaks and writes often of the Kennedy presidency.{2}'
+    n: '[[w.gellman-president-and-the-apprentice]], 560; [[w.gellman-campaign-of-the-century]], 310–11. Check: the month of publication. To check: [[w.sorensen-kennedy]], 295 (cited by [[w.gellman-president-and-the-apprentice]], 560). Names: Sorensen, Eisenhower, Kennedy.'
     src:
-      c: 1ed39a20
+      c: 86bc966f
       rows:
-        - 'w.gellman-president-and-the-apprentice 560: all'
-        - 'via w.gellman-president-and-the-apprentice 561 n.61: all'
+        - 'w.gellman-president-and-the-apprentice 560: 1'
+        - 'via w.gellman-president-and-the-apprentice 561 n.61: 1'
+        - 'w.gellman-campaign-of-the-century 310–11: 2'
+        - 'w.gellman-campaign-of-the-century 310–11: 1, 2'
     tags: [name:sorensen-theodore-c, name:eisenhower-dwight-d, name:kennedy-john-f, a:polity:cu]
+    aliases: [cal.1965.press-and-broadcasting-2]
   - id: cal.1965.cuba-bay-of-pigs-3
     when: '1965'
     date: '1965'
     thread: cuba-bay-of-pigs
     also: [migration]
     c: 'Eisenhower''s *Waging Peace*: he left Kennedy the refugee training, "hopefully for a return to their native land," by patriots "willing to die for a free Cuba"; no leader with broad support had been found, without whom "it was impossible to make specific plans for a military invasion"; of the Bay of Pigs only that Kennedy carried it out, "inefficient functions of governmental organization," indecision and untimely counter-orders apparently part of the cause.'
-    n: '[[w.gellman-president-and-the-apprentice]], 560–61. To check: Eisenhower, *Waging Peace*, 520–25, 612–14, 631 (cited by [[w.gellman-president-and-the-apprentice]], 560–61). Names: Eisenhower, Kennedy.'
+    n: '[[w.gellman-president-and-the-apprentice]], 560–61. Check: the month of publication. To check: Eisenhower, *Waging Peace*, 520–25, 612–14, 631 (cited by [[w.gellman-president-and-the-apprentice]], 560–61). Names: Eisenhower, Kennedy.'
     src:
       c: be538a2d
       rows:
@@ -16797,7 +16856,7 @@ entries:
     date: '1965'
     place: towson
     thread: maryland
-    c: Agnew, as county executive, opposes an anti-loitering law as hostile to individual rights and supports gun control; he tells associates more than once that he could get rich in the suburban boom but wants only good government.
+    c: Agnew, as county executive, opposes an anti-loitering law as hostile to individual rights and supports gun control. By associates of his zoning-board and county-executive days, he tells them more than once that he could get rich in the suburban boom but wants only good government.
     n: '[[w.witcover-white-knight]], 110–11. Names: Agnew. Check: the year; Witcover gives only the mid-1960s.'
     tags: [name:agnew-spiro-t, state:md]
   - id: cal.1965.maryland-2
@@ -16806,8 +16865,8 @@ entries:
     at: before 1965-09
     place: towson
     thread: maryland
-    c: Baltimore County. Letters naming three Republicans, Clarke Langrall among them, exclusive insurance "brokers of record" for a proposed multimillion-dollar life and health plan for county and school employees come to light; bid specifications had gone to sixty firms without mention of them.
-    n: '[[w.witcover-white-knight]], 112. Names: Langrall, Agnew.'
+    c: Baltimore County. Letters by which Agnew named three Republicans, Clarke Langrall among them, exclusive insurance "brokers of record" for a proposed multimillion-dollar life and health plan for county and school employees come to light; bid specifications had gone to sixty firms without mention of them.
+    n: '[[w.witcover-white-knight]], 112. Check: the day; the page (112) and the calendar give none closer. Names: Langrall, Agnew.'
     tags: [name:clarke-langrall, name:agnew-spiro-t, state:md]
   - id: cal.1965.maryland-3
     when: 1965, late
@@ -16829,8 +16888,8 @@ entries:
     also: [press]
     follows:
       - cal.1965.maryland-3
-    c: Christopher Gaul of the *Sun* breaks the story; Dutch Moore admits simple patronage. Agnew, back, calls Gaul at home at night to say he misunderstood. Agnew later concedes "Yes, it's patronage," but to full-time insurance men, and says the press of business made him forget to announce it.
-    n: '[[w.witcover-white-knight]], 113–14. Names: Gaul, Moore, Agnew.'
+    c: Christopher Gaul of the *Sun* breaks the story; Dutch Moore admits simple patronage. By Gaul, Agnew, back in town, calls him at home at night to say Gaul had misunderstood. Agnew later concedes "Yes, it's patronage," but to full-time insurance men, and says the press of business made him forget to announce it.
+    n: '[[w.witcover-white-knight]], 113–14. Names: Gaul, Moore, Agnew. Check: the day of Gaul''s story; the *Sun*''s files for 1965.'
     tags: [ok:fields-time, name:christopher-gaul, name:ormsby-s-moore, name:agnew-spiro-t, state:md, a:polity:nl]
   - id: cal.1965.maryland-5
     when: 1965, late
@@ -16841,7 +16900,7 @@ entries:
     follows:
       - cal.1965.maryland-4
     c: Agnew calls a meeting to explain, excluding Dewberry; Councilman Dale Anderson says it only confused the issue. When a Towson insurance consultant tries to question him, Agnew gavels it shut and storms out, telling reporters he would not have made the appointments again but backing off would admit a lack of integrity. Everett T. Hay, one of the brokers, had headed a grand jury committee recommending competitive bidding on such business.
-    n: '[[w.witcover-white-knight]], 114. Names: Agnew, Dewberry, Dale Anderson, Hay.'
+    n: '[[w.witcover-white-knight]], 114. Check: the day; the page (114) and the calendar give none closer. Names: Agnew, Dewberry, Dale Anderson, Hay.'
     tags: [name:agnew-spiro-t, name:frederick-l-dewberry-jr, name:dale-anderson, state:md, name:everett-t-hay]
   - id: cal.1965.maryland-6
     when: 1965, late
@@ -16851,32 +16910,26 @@ entries:
     thread: maryland
     follows:
       - cal.1965.maryland-5
-    c: Anderson says the Democratic council will reject the plan unless Agnew rescinds the letters. Agnew yields, calling the council's threat no idle one that would delay benefits for 3,800 employees.
-    n: '[[w.witcover-white-knight]], 114–15. Names: Dale Anderson, Agnew.'
+    c: Anderson says the Democratic council will reject the plan unless Agnew rescinds the letters. Agnew yields, saying the council's threat is no idle gesture and would delay benefits for 3,800 county employees.
+    n: '[[w.witcover-white-knight]], 114–15. Check: the day; the page (114–15) and the calendar give none closer. Names: Dale Anderson, Agnew.'
     tags: [name:dale-anderson, name:agnew-spiro-t, state:md]
   - id: cal.1965.maryland-7
     when: 1965 or early 1966
     date: '1965'
     place: baltimore-county-md
     thread: maryland
-    c: 'Scott Moore urges Agnew to seek a second term. Agnew: "If I''m going to be defeated, I''d rather be defeated for governor than for county executive."'
+    c: 'Scott Moore urges Agnew to seek a second term. By Moore, Agnew answers: "If I''m going to be defeated, I''d rather be defeated for governor than for county executive."'
     n: '[[w.witcover-white-knight]], 115. Names: Agnew, Moore. Check: the year.'
     tags: [name:agnew-spiro-t, name:e-scott-moore, state:md]
-  - id: cal.1965.maryland-8
-    when: '1965'
-    date: '1965'
-    place: towson
-    thread: maryland
-    also: [elections-1965]
-    c: Through the rest of his term Agnew preaches party unity. He shares the rejoicing at Lindsay's election, deploring Buckley's Conservative candidacy as a bad example of split campaigns, "But if the candidate can surmount the difficulties the way Lindsay did, it will quickly go out of favor."
-    n: '[[w.witcover-white-knight]], 121. See [[cal.1965-11-02.states-and-cities]]. Names: Agnew, Lindsay, Buckley.'
-    tags: [name:agnew-spiro-t, name:lindsay-john-v, name:buckley-william-f-jr]
   - id: cal.1965.maryland-9
-    when: '1965'
+    when: 1965, from Aug.
     date: '1965'
+    at: after 1965-08-01
     thread: maryland
-    c: Agnew meets Republican committees across Maryland, with national committeeman D. Eldred Rinehart and committeewoman Kitty Massenburg as contacts; about $4,500 goes on dinners, all the nomination costs him, by Dutch Moore.
-    n: '[[w.witcover-white-knight]], 122. Names: Agnew, Rinehart, Massenburg, Moore.'
+    follows:
+      - cal.1965-08.maryland
+    c: Agnew begins a round of meetings with Republican committees across Maryland, with national committeeman D. Eldred Rinehart and committeewoman Kitty Massenburg as contacts; by Dutch Moore, about $4,500 goes on dinners and incidentals, all the nomination costs him.
+    n: '[[w.witcover-white-knight]], 122. The order: after [[cal.1965-08.maryland]], the printed order alone ([[w.witcover-white-knight]], 122). Check: the day; the page (122) and the calendar give none closer. Names: Agnew, Rinehart, Massenburg, Moore.'
     tags: [name:agnew-spiro-t, name:rinehart-d-eldred, name:kitty-massenburg, name:ormsby-s-moore, a:place:maryland, a:polity:nl]
   - id: cal.1965.maryland-10
     when: '1965'
@@ -16891,12 +16944,13 @@ entries:
     date: '1965'
     thread: maryland
     also: [governors, conservation, waters]
-    c: At a meeting on water pollution Agnew, who in 1964 had thought Rockefeller unmarketable, is won to him as governor. He sends Scott Moore to New York to go over Rockefeller's legislative record, and by Dutch Moore already thinks of him as the next national candidate.
-    n: '[[w.witcover-white-knight]], 123. Names: Agnew, Rockefeller, Moore.'
+    c: Agnew changes his mind about Governor Rockefeller, whom he had thought an unmarketable alternative to Goldwater in 1964, partly from seeing him at a meeting on water pollution. By Scott Moore's later account he likes how Rockefeller gets things done and sends Moore to New York to go over his legislative record. By Dutch Moore's, he thinks of Rockefeller as the party's next national candidate, wanting to back a liberal who can win. Scott Moore says that from then on Agnew is "really hung up on Rocky."
+    n: '[[w.witcover-white-knight]], 123. Names: Agnew, Rockefeller, Moore. Check: the day of the meeting.'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:e-scott-moore, a:place:new-york-city, a:polity:nl]
   - id: cal.1965.maryland-12
     when: 1965–66, winter
     date: '1965'
+    at: before 1965-12-21
     place: towson
     thread: maryland
     also: [elections-1966]
@@ -16908,58 +16962,41 @@ entries:
     date: '1965'
     at: before 1965-06
     thread: maryland
-    c: By Jones's later account he gathers nine for an Anne Arundel parcel long for sale, telling Agnew it would give no conflict; its value lay in nearness to Annapolis, Washington and Baltimore, not in a bridge; Agnew had not then thought of running for governor.
+    c: By Jones's later account he gets nine people together to buy an Anne Arundel parcel long for sale, telling Agnew, as county executive unable to invest in Baltimore County, that it would give him no conflict.
     n: '[[w.witcover-white-knight]], 132–33. Names: Jones, Agnew.'
-    tags: [name:j-walter-jones, name:agnew-spiro-t, a:place:washington, a:place:baltimore]
+    gloss:
+      title: Commentary
+      text:
+        - 'Jones (Witcover, 1972): the land''s future value lay in its nearness to Annapolis, Washington and Baltimore, not in a bridge to the Eastern Shore, and this was long before Agnew thought of running for governor ([[w.witcover-white-knight]], 132–33).'
+    tags: [name:j-walter-jones, name:agnew-spiro-t, a:place:baltimore]
   - id: cal.1965.elections-1968-republican-nomination
     when: '1965'
     date: '1965'
     thread: elections-1968-republican-nomination
     also: [governors]
     c: Rockefeller first meets Agnew, county executive and chairman of a national county officers' organization, at a Maryland motel, on New York's water-pollution program and its billion-dollar bonds; by Rockefeller Agnew is friendly, gracious and very enthusiastic.
-    n: '[[w.witcover-white-knight]], 180. Names: Rockefeller, Agnew.'
+    n: '[[w.witcover-white-knight]], 180. Check: the day of the motel meeting. Names: Rockefeller, Agnew.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): Agnew did not forget the meeting; he was deeply impressed by Rockefeller and by the entourage that served up facts, figures and ideas, as were most Republican governors, who regarded Rockefeller as the class of their league ([[w.witcover-white-knight]], 180).'
+        - 'Agnew, later, as Vice-President: "a tremendous man", for whom he has a great respect; always better prepared than most governors, with a staff probably no other has; respected as a leader, charismatic, makes friends easily ([[w.witcover-white-knight]], 181).'
     tags: [name:rockefeller-nelson, name:agnew-spiro-t, a:place:maryland, a:place:new-york-city]
-  - id: cal.1965.elections-1968-republican-nomination-2
-    when: 1965 on
-    date: '1965'
-    at: after 1965-01-01
-    thread: elections-1968-republican-nomination
-    c: Agnew is deeply impressed by Rockefeller and his entourage's facts and ideas, as are most Republican governors, who rank him first of their number.
-    n: '[[w.witcover-white-knight]], 180. Names: Agnew, Rockefeller.'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson]
-  - id: cal.1965.elections-1968-republican-nomination-3
-    when: '1965'
-    date: '1965'
-    at: before 1965-02
-    thread: elections-1968-republican-nomination
-    also: [republican-party]
-    c: Rockefeller, soured by 1960 and 1964, vows to abandon the chase for the Presidency; he carries much of the blame within the party for Goldwater's loss, having not campaigned for Goldwater.
-    n: '[[w.witcover-white-knight]], 182. Names: Rockefeller, Goldwater. Check: the time of the vow.'
-    tags: [name:rockefeller-nelson, name:goldwater-barry-m]
-  - id: cal.1965.elections-1968-republican-nomination-4
-    when: '1965'
-    date: '1965'
-    thread: elections-1968-republican-nomination
-    also: [republican-party]
-    c: 'Nixon ingratiates himself with Goldwaterites and loyalists by calling Rockefeller a "spoilsport" and "party divider"; Murray Kempton: Nixon seeks to bind the party''s wounds "with a tourniquet around the neck of Nelson Rockefeller."'
-    n: '[[w.witcover-white-knight]], 182. Names: Nixon, Rockefeller, Kempton. Check: the year.'
-    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:kempton-murray]
+    aliases: [cal.1965.elections-1968-republican-nomination-2, cal.1969.elections-1968-republican-nomination]
   - id: cal.1965.elections-1965
     when: '1965'
     date: '1965'
     place: new-york
     thread: elections-1965
-    also: [state-and-city-finance]
+    also: [state-and-city-finance, republican-party]
     c: Rockefeller, his heavy taxes and presidential ambition against him, is rated a near-certain loser for a third term; advisers tell him he must pledge not to seek the Presidency again, and he does.
-    n: '[[w.witcover-white-knight]], 182. Names: Rockefeller.'
-    tags: [name:rockefeller-nelson]
-  - id: cal.1965.press-and-broadcasting-2
-    when: '1965'
-    date: '1965'
-    thread: press
-    c: Sorensen publishes his biography of Kennedy, and from it on speaks and writes frequently of the Kennedy presidency.
-    n: '[[w.gellman-campaign-of-the-century]], 310–11. Names: Sorensen, Kennedy.'
-    tags: [name:sorensen-theodore-c, name:kennedy-john-f]
+    n: '[[w.witcover-white-knight]], 182. Check: the day of the pledge; the New York Times, 1965. Names: Rockefeller, Goldwater.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): 1960 and 1964, the latter especially, soured Rockefeller on presidential politics, though he wanted the office, and after the 1964 debacle he vowed to abandon the chase; having fought Goldwater in divisive primaries and then declined to campaign for him, he was saddled with a large share of the blame for Goldwater''s loss ([[w.witcover-white-knight]], 182).'
+    tags: [name:rockefeller-nelson, name:goldwater-barry-m]
+    aliases: [cal.1965.elections-1968-republican-nomination-3]
   - id: cal.1965.press-and-broadcasting-4
     when: '1965'
     date: '1965'
@@ -17277,16 +17314,15 @@ entries:
     n: '[FRUS 1964–68, XI, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v11/d59) n.3. To check: Raymond Aron, "The Spread of Nuclear Weapons," *The Atlantic Monthly* 215 (January 1965), 44–50 (cited by [FRUS 1964–68, XI, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v11/d59), n.3). Names: Aron. Check: the argument is as Ball reports it (doc. 59, text) and FRUS''s footnote identifies it.'
     tags: [name:raymond-aron]
   - id: cal.1965-01.vietnam-diplomacy
-    when: Jan., before the 23rd
-    date: 1965-01
-    at: before 1965-01-23
+    when: Jan. 20
+    date: '1965-01-20'
     place: paris
     thread: vietnam-diplomacy
     also: [france, vietnam-hanoi]
     follows:
       - cal.1964-12-22.vietnam-diplomacy
     c: 'The talk with Mai Van Bo renewed: the French ask him to get precise answers from Hanoi on the three points (guarantee of a neutral South Vietnam, an end to subversion, stronger control) before discussion can be meaningful; none yet.'
-    n: '[FRUS 1964–68, II, doc. 48](https://history.state.gov/historicaldocuments/frus1964-68v02/d48) ("last week", as of Jan. 29, before Bundy''s speech of Jan. 23). Made public: FRUS 1964–68, II (1996). Names: Mai Văn Bộ. Check: the day.'
+    n: '[FRUS 1964–68, II, doc. 48](https://history.state.gov/historicaldocuments/frus1964-68v02/d48) ("last week", as of Jan. 29, before Bundy''s speech of Jan. 23); [FRUS 1964–68, II, doc. 156](https://history.state.gov/historicaldocuments/frus1964-68v02/d156) (the day: the French talked with Bo in Paris Dec. 22 and Jan. 20). Made public: FRUS 1964–68, II (1996). Names: Mai Văn Bộ.'
     tags: [name:mai-van-bo, a:place:hanoi, a:polity:rvn]
   - id: cal.1965-01.vietnam-diplomacy-2
     when: Jan., before the 23rd
@@ -17297,7 +17333,7 @@ entries:
     also: [china, france]
     c: 'The Chinese chargé in Paris, Song, to a Quai official: Chinese principles again, unilateral U.S. withdrawal from South Vietnam, the United States alone to blame, as the only basis of settlement; the Warsaw talks with the U.S., he says, go on only because Washington wants them, the U.S. merely repeating its propaganda, sometimes violently.'
     n: '[FRUS 1964–68, II, doc. 48](https://history.state.gov/historicaldocuments/frus1964-68v02/d48) ("last week", as of Jan. 29; the charge, "Sung" in FRUS, reverses State telegram 3600 of Jan. 7). Made public: FRUS 1964–68, II (1996). To check: State telegram 3600, Jan. 7, 1965, Central Files, POL CHICOM-US (cited by FRUS 1964–68, II, doc. 48 n.3). Names: Song. Check: the name (Song for FRUS''s "Sung") and the day.'
-    tags: [name:charge-song, a:place:paris, a:polity:rvn, a:polity:us, a:place:warsaw, a:place:washington, a:polity:prc]
+    tags: [name:charge-song, a:place:paris, a:polity:rvn, a:polity:us, a:place:warsaw, a:place:washington]
   - id: cal.1965-01.vietnam-diplomacy-3
     when: Jan., before the 23rd
     date: 1965-01
@@ -17377,6 +17413,190 @@ entries:
     c: 'Johnson, as other ambassadors present credentials, sends Erhard an oral message by Knappstein: he will keep Erhard informed of any talks on Germany, and the two must work in concert.'
     n: '[FRUS 1964–68, XV, doc. 94](https://history.state.gov/historicaldocuments/frus1964-68v15/d94) (and n.3, "some weeks ago"). Made public: FRUS 1964–68, XV (1999). To check: the memorandum of the discussion (cited by FRUS 1964–68, XV, doc. 94 n.3; not printed). Names: Johnson, Erhard, Knappstein. Check: The day; ''some weeks'' before Feb. 9.'
     tags: [name:johnson-lyndon-b, name:erhard-ludwig, name:knappstein-heinrich-k, a:polity:de]
+  - id: cal.1965.soviet-union-leadership-3
+    when: 1965, early
+    date: '1965'
+    at: after 1965-01-01
+    thread: soviet-union-leadership
+    c: Mikoyan's call is reported to the new leaders; soon his stenographer-secretary, almost certainly working for the KGB, repeats to him "fool things" Khrushchev is said to have told his chauffeur. Mikoyan believes them, and believes Khrushchev envied him and now blames him for not detecting and stopping the plot; he never telephones again.
+    n: '[[w.taubman-khrushchev]], 624. To check: A. I. Mikoyan, *Tak bylo* (So it was) 12, 603 (cited by [[w.taubman-khrushchev]], 624 n.13); Taubman''s interview with Sergo Mikoyan, May 2000 (cited by [[w.taubman-khrushchev]], 624 n.13). Names: Mikoyan, Khrushchev, Sergo Mikoyan. Check: the time of the reports, given only as soon after the call.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:sergo-mikoyan]
+  - id: cal.1965.soviet-union-leadership-4
+    when: 1965, early
+    date: '1965'
+    at: before 1965-01
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: The Khrushchevs move to Petrovo-Dalneye, a one-story log house above the Istra, the security detail and its eavesdropping equipment in a bungalow by the gate, Nina Khrushcheva managing the move against her wishes. Khrushchev falls ill with what his doctor first fears is pancreatic cancer, delaying his recovery from the shock of the ouster.
+    n: '[[w.taubman-khrushchev]], 625–26. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 192, 193, 200 (cited by [[w.taubman-khrushchev]], 625–26 nn.15–17). Names: Khrushchev, Nina Khrushcheva.'
+    tags: [name:khrushchev-nikita-s, name:khrushcheva, a:place:petrovo-dalneye]
+  - id: cal.1965.soviet-union-leadership-5
+    when: '1965'
+    date: '1965'
+    at: after 1965-01-01
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: 'At Petrovo-Dalneye Khrushchev tries fishing in the Istra, catches nothing and gives it up: "You can even hear the fish laughing at you." He follows the news by *Pravda*, television and radio, the Voice of America and the BBC among it, finds too many of his reforms reversed, and calls *Pravda* garbage: "Who will believe it?"'
+    n: '[[w.taubman-khrushchev]], 626. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 200 (cited by [[w.taubman-khrushchev]], 626 nn.18–19). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, a:place:petrovo-dalneye]
+  - id: cal.1965.soviet-union-leadership-6
+    when: '1965'
+    date: '1965'
+    at: after 1965-01-01
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: Khrushchev avoids his neighbors, deputy premiers Lesechko and Novikov and former Finance Minister Zverev among them, and the village club. Watching a poor harvest on a nearby farm through binoculars, he hurries to advise whoever is in charge; told of orders from above, he grows angrier, and gives up advising.
+    n: '[[w.taubman-khrushchev]], 626–27. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 203 (cited by [[w.taubman-khrushchev]], 627 n.20). Names: Khrushchev, Lesechko, Novikov, Zverev.'
+    tags: [name:i-t-novikov, name:khrushchev-nikita-s, name:lesechko, name:zverev]
+  - id: cal.1965.soviet-union-leadership-7
+    when: 1965, spring and summer
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: Regaining his balance, Khrushchev draws vacationers from a nearby lodge, first over the fence and then through a gate the village authorities allow, who photograph him and hear his stories, current Soviet politics off limits; "Khrushchev visits" become part of the lodge's cultural program.
+    n: '[[w.taubman-khrushchev]], 627–28. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-at]
+  - id: cal.1965.soviet-union-leadership-8
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: Letters come from around the USSR and abroad, but Khrushchev shows little interest in them; Nina Khrushcheva sorts them, reads some aloud, types replies to some, not those she takes for autograph seekers', and gives them to him to sign.
+    n: '[[w.taubman-khrushchev]], 628. Names: Khrushchev, Nina Khrushcheva.'
+    tags: [name:khrushchev-nikita-s, name:khrushcheva, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-9
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: 'Khrushchev, reading more, rejects war memoirs, the generals, he says, inflating their own heroics and ignoring his part, and puts aside those of Churchill, de Gaulle and 19th-century Russian statesmen: "I''ll read it later." He prefers fiction, Tolstoy, Turgenev, Leskov, Kuprin and Saltykov-Shchedrin, and books on nature and technology.'
+    n: '[[w.taubman-khrushchev]], 628. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 206–07 (cited by [[w.taubman-khrushchev]], 628 n.23). Names: Khrushchev, Churchill, de Gaulle.'
+    tags: [name:churchill-winston-s, name:de-gaulle-charles, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-10
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: 'Khrushchev reads slowly a samizdat copy of Pasternak''s *Doctor Zhivago* that Sergei brings, and says only: "We shouldn''t have banned it. I should have read it myself. There''s nothing anti-Soviet in it."'
+    n: '[[w.taubman-khrushchev]], 628. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 208 (cited by [[w.taubman-khrushchev]], 628 n.24). Names: Khrushchev, Sergei Khrushchev, Pasternak.'
+    tags: [name:b-l-pasternak, name:khrushchev-nikita-s, name:sergei-khrushchev, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-11
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: Sergei next brings Solzhenitsyn's *The First Circle* and *Cancer Ward* and Orwell's *1984*; Khrushchev, he says, did not like them.
+    n: '[[w.taubman-khrushchev]], 628. Names: Khrushchev, Sergei Khrushchev, Solzhenitsyn.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, name:solzhenitsyn-aleksandr-i, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-12
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: Khrushchev shunning the village club, Sergei sets up a projector in a dacha corridor and shows films, rented or brought from abroad; Khrushchev likes escapist ones, a Disney film about birds among them, and historical ones, such as *July 6*, from Shatrov's play on 1918.
+    n: '[[w.taubman-khrushchev]], 628. Names: Khrushchev, Sergei Khrushchev, Shatrov.'
+    tags: [name:khrushchev-nikita-s, name:m-f-shatrov, name:sergei-khrushchev, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-13
+    when: 1965–71
+    date: '1965'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: 'At the Sovremennik Theater for Shatrov''s *The Bolsheviks*, Khrushchev hears the actors poorly, dislikes being stared at, goes backstage and tells the company of the play''s characters; of Bukharin and Kamenev, left out of a Council of People''s Commissars meeting: "They were good men. We should have rehabilitated them. But we didn''t have time."'
+    n: '[[w.taubman-khrushchev]], 628–29. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 220 (cited by [[w.taubman-khrushchev]], 629 n.25); Mikhail Kozakov, *Akterskaya kniga* (An actor''s book) (1997), 187–88 (cited by [[w.taubman-khrushchev]], 629 n.25); Taubman''s interview with Galina Volchek (cited by [[w.taubman-khrushchev]], 629 n.25). Names: Khrushchev, Shatrov, Bukharin, Kamenev.'
+    tags: [name:khrushchev-nikita-s, name:l-b-kamenev, name:m-f-shatrov, name:n-i-bukharin, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-14
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: 'More visitors come to Petrovo-Dalneye, mostly at weekends: Vera Gostinskaya, who lived with the Khrushchevs in Kiev in 1928; Stella and Pyotr Yakir, children of the commander Stalin liquidated; Sergei''s rocket engineers and weapons designers; Yulia Khrushcheva, Leonid''s daughter, with Shatrov and the painter Zhutovsky; the filmmaker Roman Karmen with his wife Maya.'
+    n: '[[w.taubman-khrushchev]], 629. Names: Khrushchev, Gostinskaya, Stella Yakir, Pyotr Yakir, Stalin, Sergei Khrushchev, Yulia Khrushcheva, Shatrov, Zhutovsky, Karmen, Maya Karmen.'
+    tags: [name:khrushchev-nikita-s, name:m-f-shatrov, name:maya-karmen, name:pyotr-yakir, name:r-l-karmen, name:sergei-khrushchev, name:stalin-joseph, name:stella-yakir, name:vera-gostinskaya, name:yulia-khrushcheva, name:zhutovsky, ok:fields-place, a:place:petrovo-dalneye, a:place:kiev]
+  - id: cal.1965.soviet-union-leadership-15
+    when: 1965–69
+    date: '1965'
+    thread: soviet-union
+    c: Pyotr Yakir is arrested as a dissident.
+    n: '[[w.taubman-khrushchev]], 629. Names: Pyotr Yakir. Check: the year; Taubman gives only "later in the sixties."'
+    tags: [name:pyotr-yakir, ok:fields-place, a:polity:ussr]
+  - id: cal.1965.soviet-union-leadership-16
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: Khrushchev takes up photography again, last pursued after his 1947 pneumonia, developing films in his bathroom, then making slides he shows family and guests; he photographs nature on walks, but after several years, Sergei says, grows bored and puts the camera away.
+    n: '[[w.taubman-khrushchev]], 629–30. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 228–29 (cited by [[w.taubman-khrushchev]], 630 n.27). Names: Khrushchev, Sergei Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-17
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: 'Gardening holds Khrushchev: from Yelena''s book on industrial hydroponics he builds troughs and a plastic hothouse; disappointed, he turns to an open garden of dill, radishes, potatoes, pumpkins, sunflowers and corn, drafts family, guests and, until barred, guards, and teaches his engineer guests to fit pipe.'
+    n: '[[w.taubman-khrushchev]], 630. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 230–31 (cited by [[w.taubman-khrushchev]], 630 n.28). Names: Khrushchev, Yelena Khrushcheva.'
+    tags: [name:khrushchev-nikita-s, name:yelena-khrushcheva, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-18
+    when: 1965–71
+    date: '1965'
+    place: petrovo-dalneye
+    thread: soviet-union-leadership
+    c: Khrushchev builds bonfires in all weather, in a cloak a French capitalist gave him in 1960, and stares into them for hours, alone in the week with his dog; at weekends he tells family and friends of the Donbas and his wish to build machines as an engineer. He likes spring and dreads autumn, which reminds him of death.
+    n: '[[w.taubman-khrushchev]], 630. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 229, 306 (cited by [[w.taubman-khrushchev]], 630 n.29); [[w.khrushchev-khrushchev-on-khrushchev]], 229–30 (cited by [[w.taubman-khrushchev]], 630 n.30). Names: Khrushchev, Sergei Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, ok:fields-place, a:polity:fr]
+  - id: cal.1965.soviet-union-leadership-19
+    when: 1965–71
+    date: '1965'
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: Khrushchev in retirement regrets not having rehabilitated Bukharin and having browbeaten intellectuals in 1962 and 1963.
+    n: '[[w.taubman-khrushchev]], 631. To check: *Khrushchev Remembers: The Glasnost Tapes* (1990), 203 (cited by [[w.taubman-khrushchev]], 631 n.32). Names: Khrushchev, Bukharin.'
+    tags: [name:khrushchev-nikita-s, name:n-i-bukharin, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-20
+    when: 1965–71
+    date: '1965'
+    thread: soviet-union-leadership
+    c: Khrushchev warns against rehabilitating Stalin.
+    n: '[[w.taubman-khrushchev]], 631. To check: *Khrushchev Remembers: The Glasnost Tapes* (1990), 203 (cited by [[w.taubman-khrushchev]], 631 n.32). Names: Khrushchev, Stalin.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-21
+    when: 1965–71
+    date: '1965'
+    thread: soviet-union-leadership
+    c: 'Khrushchev on the closed borders: "Paradise is a place where people want to end up, not a place they run from!" The doors are locked; "What kind of socialism is this?" Had God let him go on, he would have thrown doors and windows wide open.'
+    n: '[[w.taubman-khrushchev]], 631. To check: *Khrushchev Remembers: The Glasnost Tapes* (1990), 203 (cited by [[w.taubman-khrushchev]], 631 n.32). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1965.soviet-union-leadership-22
+    when: 1965–71
+    date: '1965'
+    thread: soviet-union-leadership
+    c: Khrushchev grows gentler and more attentive to his children. On a walk he tells Yulia, to whom he had hardly spoken of her parents, that her father Leonid was a brave pilot and her mother Liuba guilty of nothing; he has more time for his grandchildren, one of whom breaks off weeding to hug him.
+    n: '[[w.taubman-khrushchev]], 631. To check: Adzhubei, draft manuscript for *Krusheniye illyuzy* (The collapse of illusions) (cited by [[w.taubman-khrushchev]], 631 n.33). Names: Khrushchev, Yulia Khrushcheva, Leonid Khrushchev, Liuba Khrushcheva.'
+    tags: [name:khrushchev-nikita-s, name:leonid-khrushchev, name:liuba-khrushcheva, name:yulia-khrushcheva, ok:fields-place]
+  - id: cal.1965.john-kennedy
+    when: '1965'
+    date: '1965'
+    thread: john-kennedy
+    c: Jacqueline Kennedy, reading a draft of *A Thousand Days*, objects that Kennedy "knew as much about foreign as domestic affairs", certainly more than any other President coming into office; Schlesinger revises.
+    n: '[[w.beschloss-crisis-years]], 24. To check: Jacqueline Kennedy, undated note to Schlesinger, Schlesinger Papers (cited there, n.). Names: Jacqueline Kennedy, Schlesinger, Kennedy.'
+    tags: [name:kennedy-jacqueline, name:schlesinger-arthur-m-jr, name:kennedy-john-f]
+  - id: cal.1963.elections-1960
+    when: 1965–67
+    date: '1965'
+    place: saigon
+    thread: elections-1960
+    c: 'Saigon. Henry Cabot Lodge, ambassador, reflecting on the Chicago vote, says he helped rig elections in Massachusetts and rigged the 1952 Republican convention for Eisenhower, and that Nixon "would have taken Chicago in 1960 if there had been an honest count": the Republicans had no one watching the polls, for which he blames them, not the Democrats.'
+    n: '[[w.gellman-campaign-of-the-century]], 289. Check: the years are those in which Lodge was ambassador while Ellsberg, whose account Gellman cites, served in Saigon. Names: Lodge, Eisenhower, Nixon. Check: the year; Gellman dates it only to Lodge''s service in Saigon.'
+    src:
+      c: 2df9a455
+      rows:
+        - 'w.gellman-campaign-of-the-century 289: all'
+        - 'via w.gellman-campaign-of-the-century 289 n.86: B'
+    tags: [name:lodge-henry-cabot, name:eisenhower-dwight-d, name:nixon-richard-m, a:place:saigon, a:place:chicago, a:place:massachusetts]
   - id: cal.1965.king-8
     when: 1965, early
     date: '1965'
@@ -17390,15 +17610,29 @@ entries:
     date: '1965'
     thread: intelligence
     also: [civil-rights-the-executive]
-    c: FBI field offices are directed to supply "complete" information, postponements and cancellations included, on planned racial activity such as demonstrations, rallies, marches or threatened opposition, and report their full "coverage" of meetings.
-    n: '[[w.sen-church-final-report-book-ii]], 71. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 122 (1965), 6–8 (cited by [[w.sen-church-final-report-book-ii]], 71).'
+    c: FBI field offices are directed to supply "complete" information, postponements and cancellations included, on planned racial activity such as demonstrations, rallies, marches or threatened opposition, and report their full "coverage" of meetings.{1} After an outbreak, offices are to find whether an organized pattern from subversive, radical or outside sources lies behind it, assigning informants to the cause.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 71; [[w.sen-church-final-report-book-iii]], 476 n.395. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 122 (1965), 6–8 (cited by [[w.sen-church-final-report-book-ii]], 71).'
+    src:
+      c: 2b9aa6d6
+      rows:
+        - 'w.sen-church-final-report-book-ii 71: 1'
+        - 'w.sen-church-final-report-book-iii 476 n.395: 2'
   - id: cal.1965.intelligence-17
     when: '1965'
     date: '1965'
     place: washington
     thread: intelligence
-    c: Belmont and Inspector Donald Moore apparently tell Attorney General Katzenbach that FBI agents take custody of mail in some espionage cases. Moore testifies he did not say mail is opened. Katzenbach testifies he never knew it was, or that the Bureau reached mail regularly on a large scale. Katzenbach says he learned only that the outside of mail might be examined or photographed. Former Chief Postal Inspector Montague testifies he trusted the FBI, took these for mail covers, and had approved custody in one case.
-    n: '[[w.sen-church-final-report-book-ii]], 150–51, 157–58. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Donald E. Moore, testimony, Oct. 1, 1975, 31 (cited by [[w.sen-church-final-report-book-ii]], 150 n.61); Nicholas Katzenbach, testimony, Dec. 3, 1975, *Hearings*, vol. 6, 204–5 (cited by [[w.sen-church-final-report-book-ii]], 150 n.61); Henry Montague, testimony, Oct. 2, 1975, 15–16, 55, 71 (cited by [[w.sen-church-final-report-book-ii]], 157 n.104). Names: Belmont, Moore, Katzenbach, Montague. Check: the day. Check: the place.'
+    c: Belmont and Inspector Donald Moore apparently tell Attorney General Katzenbach that FBI agents take custody of mail in some espionage cases. Moore testifies he did not say mail is opened.{2} Katzenbach testifies he never knew it was, or that the Bureau reached mail regularly on a large scale.{3} Katzenbach says he learned only that the outside of mail might be examined or photographed. Former Chief Postal Inspector Montague testifies he trusted the FBI, took these for mail covers, and had approved custody in one case.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 150–51, 157–58; [[w.sen-church-final-report-book-iii]], 665–66. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Donald E. Moore, testimony, Oct. 1, 1975, 31 (cited by [[w.sen-church-final-report-book-ii]], 150 n.61); Nicholas Katzenbach, testimony, Dec. 3, 1975, *Hearings*, vol. 6, 204–5 (cited by [[w.sen-church-final-report-book-ii]], 150 n.61); Henry Montague, testimony, Oct. 2, 1975, 15–16, 55, 71 (cited by [[w.sen-church-final-report-book-ii]], 157 n.104). Names: Belmont, Moore, Katzenbach, Montague. Check: the day. Check: the place.'
+    src:
+      c: b55cc8f2
+      rows:
+        - 'w.sen-church-final-report-book-ii 150–51, 157–58: 2, 3, 4'
+        - 'w.sen-church-final-report-book-iii 665–66: 3'
     gloss:
       title: Commentary
       text:
@@ -17411,13 +17645,131 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: A wiretap on an official of the Nation of Islam, which Attorney General Brownell authorized in 1957, ends, having run without reauthorization.{1} Katzenbach later testifies that the custom was to set no time limit on a tap, and that the Bureau would have felt free in 1965 to tap on Attorney General Jackson's authority from before the war.{2}
-    n: '[[w.sen-church-final-report-book-ii]], 63; [[w.sen-church-final-report-book-ii]], 188. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to Attorney General Brownell, Dec. 31, 1956 (cited by [[w.sen-church-final-report-book-ii]], 63 n.243). Names: Brownell. Check: the month.'
+    n: '[[w.sen-church-final-report-book-ii]], 63; [[w.sen-church-final-report-book-ii]], 188; [[w.sen-church-final-report-book-iii]], 285, 319. Made public: [[w.sen-church-final-report-book-ii]] (1976). Check: [[w.sen-church-final-report-book-iii]], 319, has the tap not re-authorized until 1964 and ended in 1966. To check: J. Edgar Hoover to Attorney General Brownell, Dec. 31, 1956 (cited by [[w.sen-church-final-report-book-ii]], 63 n.243). Names: Brownell. Check: the month.'
     src:
       c: 609ec04f
       rows:
         - 'w.sen-church-final-report-book-ii 63: 1'
         - 'w.sen-church-final-report-book-ii 188: 2'
+        - 'w.sen-church-final-report-book-iii 285, 319: 1, 2'
     tags: [name:brownell-herbert-jr]
+  - id: cal.1965.intelligence-18
+    when: 1965–66
+    date: '1965'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: 'Hoover, from at least the early 1960s, caps the warrantless electronic surveillances in operation at once, about 80 until the mid-1960s. During Long''s 1965–66 inquiry he orders them halved, lest it get into the FBI''s use of them: security wiretaps fall from 76 to 38 and stay near that for years.'
+    n: '[[w.sen-church-final-report-book-iii]], 301–2. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Charles Brennan, deposition, Sept. 23, 1975, 42–44 (cited by [[w.sen-church-final-report-book-iii]], 301 n.92, 302 n.94–95). Names: Hoover, Long. Check: the place.'
+    tags: [name:hoover-j-edgar, name:long-edward-v]
+  - id: cal.1965.intelligence-19
+    when: '1965'
+    date: '1965'
+    place: washington
+    thread: intelligence
+    also: [civil-rights-the-executive]
+    c: 'The FBI Manual opens a Klan inquiry on groups that advocate force to deny others their rights, but bars "wholesale investigations": only key people prone to violence who make and carry out policy, not those who merely attend. Yet offices are to "follow through" public and established-source material on groups that fall short of the standard.'
+    n: '[[w.sen-church-final-report-book-iii]], 473–74 n.388. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Manual, Section 122 (1965), 1–2 (cited by [[w.sen-church-final-report-book-iii]], 474 n.388). Check: the place.'
+    tags: [ok:fields-at]
+  - id: cal.1965.intelligence-20
+    when: '1965'
+    date: '1965'
+    place: washington
+    thread: intelligence
+    also: [civil-rights-the-executive]
+    c: Hoover tells the House Appropriations Committee that the FBI follows "the racial situation from an intelligence viewpoint." The Justice Department reports that this has let its Civil Rights Division keep watch on civil rights demonstrations, 2,422 of them in the year ending April 1964.
+    n: '[[w.sen-church-final-report-book-iii]], 476 n.396. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Department of Justice Appropriation for Fiscal Year 1966, House Appropriations Committee hearings (1965), 175, 342–48 (cited by [[w.sen-church-final-report-book-iii]], 476 n.396). Names: J. Edgar Hoover. Check: the place.'
+    tags: [name:hoover-j-edgar]
+  - id: cal.1965.intelligence-21
+    when: 1965–68
+    date: '1965'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: Califano later tells the Committee (Jan. 27, 1976) that high officials could not believe "a cause that is so clearly right for the country, as they perceive it, would be so widely attacked if there were not some [foreign] force behind it."
+    n: '[[w.sen-church-final-report-book-iii]], 520 n.547. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Joseph Califano testimony, Jan. 27, 1976, 70 (cited by [[w.sen-church-final-report-book-iii]], 520 n.547). Names: Joseph Califano. Check: the place.'
+    tags: [name:califano-joseph-a-jr]
+  - id: cal.1965.intelligence-25
+    when: 1965–73
+    date: '1965'
+    place: washington
+    thread: intelligence
+    c: Thomas Karamessines, a former Deputy Director for Plans, later testifies that he believed the New York project fell within an exception to the law against opening mail, since a Postmaster General and the Chief Postal Inspector had approved, the FBI took part, and he was told, wrongly, that Post Office lawyers had been briefed and a President had approved. One who opened mail testifies that the interceptors would speculate whether a new Attorney General, Postmaster or President would be briefed.
+    n: '[[w.sen-church-final-report-book-iii]], 604, 605. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Thomas Karamessines, testimony, Oct. 8, 1975, 22, 23 (cited by [[w.sen-church-final-report-book-iii]], 604 n.196); CIA Officer, testimony, Sept. 30, 1975, 35, 36 (cited by [[w.sen-church-final-report-book-iii]], 604 n.194). Names: Karamessines. Check: the years. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): most simply recognized the project to be illegal but rationalized it; the general reaction was not to stop it or get a definitive opinion but to tighten security ([[w.sen-church-final-report-book-iii]], 604).'
+    tags: [name:karamessines-thomas-h, a:place:new-york-city]
+  - id: cal.1965.intelligence-26
+    when: '1965'
+    date: '1965'
+    place: washington
+    thread: intelligence
+    c: The FBI runs five mail opening programs, and CIA agents in New York open more than 13,300 letters; the Long subcommittee learns nothing of the FBI's. Senior FBI men later testify they feared its inquiry would expose them;{1} one, that exposure could "wrack up" the Bureau.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 676–77. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Donald E. Moore, testimony, Oct. 24, 1975, Hearings, vol. 4 (cited by [[w.sen-church-final-report-book-iii]], 676 n.594); William Branigan, testimony, Oct. 9, 1975 (cited by [[w.sen-church-final-report-book-iii]], 676 n.595).'
+    src:
+      c: 44762b7b
+      rows:
+        - 'w.sen-church-final-report-book-iii 676–77: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 676 n.595: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the strategy worked ([[w.sen-church-final-report-book-iii]], 676).'
+        - 'The Church Committee (1976): despite a clear chance in 1965 to tell Katzenbach the programs'' full scope and nature, the Bureau intentionally did not; no Attorney General was asked to approve any of them, and no President knew of one ([[w.sen-church-final-report-book-iii]], 659, 667–668).'
+    tags: [a:place:new-york-city]
+  - id: cal.1965.intelligence-27
+    when: '1965'
+    date: '1965'
+    thread: intelligence
+    also: [students]
+    c: Student unrest brings increased harassment of government recruiters, the CIA's among them, on campuses across the country.
+    n: '[[w.sen-church-final-report-book-iii]], 721–22. Check: the years; the report says the mid-1960''s. Check: the place.'
+  - id: cal.1965.intelligence-22
+    when: '1965'
+    date: '1965'
+    place: new-york-city
+    thread: intelligence
+    follows:
+      - cal.1963.intelligence-12
+    c: About 1965 ITT World Communications begins to use magnetic tape and turns the tapes over to NSA to be duplicated and returned the same day; by 1968 it gives NSA only tapes. In Washington company officials believe they are giving the telegrams to the FBI.
+    n: '[[w.sen-church-final-report-book-iii]], 773, 775. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Letter from an NSA courier to an NSA official, Jan. 23, 1968 (cited by [[w.sen-church-final-report-book-iii]], 773 n.165). The order: after [[cal.1963.intelligence-12]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 773).'
+    tags: [ok:fields-at, a:place:washington]
+  - id: cal.1965.intelligence-23
+    when: '1965'
+    date: '1965'
+    place: new-york-city
+    thread: intelligence
+    c: By about 1965 Western Union International, formed in 1963, has been microfilming certain foreign traffic for NSA, whose courier collects the film in New York about 4 a.m. and an Army officer in San Antonio. When an executive finds the machine and demands a written request, he later recalls, NSA simply removes it, though NSA documents do not bear this out. In 1970 the company also begins to copy messages to a particular city in that country that were not already copied.
+    n: '[[w.sen-church-final-report-book-iii]], 773–74. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Affidavit of senior officer, Western Union International, Oct. 16, 1975, 1 (cited by [[w.sen-church-final-report-book-iii]], 774 n.175).'
+    tags: [ok:fields-at, ok:fields-time, a:place:new-york-city, a:place:san-antonio]
+  - id: cal.1965.intelligence-24
+    when: '1965'
+    date: '1965'
+    place: washington
+    thread: intelligence
+    c: Early in 1965 the Army Intelligence Command is apparently preparing a daily summary of civil disturbance intelligence.
+    n: '[[w.sen-church-final-report-book-iii]], 795, 795 n.42. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Froehlke, testimony, 1971 *Hearings*, 832 (cited by [[w.sen-church-final-report-book-iii]], 795 n.42).'
+    tags: [ok:fields-at]
+  - id: cal.1965.civil-disorders
+    when: 1965–67
+    date: '1965'
+    thread: civil-disorders
+    also: [intelligence]
+    c: As riots multiply, four major ones in 1965, 21 in 1966 and 83 in 1967, with the National Guard sent 36 times, the Army is deployed only once; it steps up collection in support of commanders, mostly through police and news media, while its investigators work mainly on security clearances.
+    n: '[[w.sen-church-final-report-book-iii]], 795. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Froehlke, testimony, 1971 *Hearings*, 377–78 (cited by [[w.sen-church-final-report-book-iii]], 795 n.39-44).'
+  - id: cal.1965-09.crime-and-hijacking
+    when: 1965, after August
+    date: '1965'
+    at: after 1965-08-31
+    place: washington
+    thread: crime-and-hijacking
+    also: [intelligence]
+    follows:
+      - cal.1965-07.crime-and-hijacking
+    c: The IRS issues directives forbidding all wiretaps, the legal ones included, requires very high approval for any electronic surveillance and tightens access to eavesdropping equipment. It leaves its structure as it was.
+    n: '[[w.sen-church-final-report-book-iii]], 873. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1965-07.crime-and-hijacking]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 873). Check: the day; the report says only that the Long hearings led to them. Check: the place.'
   - id: cal.1965.singapore
     when: '1965'
     date: '1965'
@@ -17425,6 +17777,13 @@ entries:
     c: 'Lee, reputed pro-British and somewhat contemptuous of Americans, is in the first days of Singapore''s independence acidly critical of the United States to the press, revealing a 1961 CIA effort to penetrate the Singapore police. INR thinks family problems probably contributed. The anti-American phase is brief: before the year ends he and his chief ministers are convinced that to survive Singapore must export to the United States and attract its capital.'
     n: '[FRUS 1964–68, XXVI, doc. 279](https://history.state.gov/historicaldocuments/frus1964-68v26/d279). Hughes''s account of Aug. 9, 1967. Made public: FRUS 1964–68, XXVI (2000). Names: Lee Kuan Yew.'
     tags: [name:lee-kuan-yew, ok:fields-at, ok:fields-place, a:polity:sg, a:polity:us, a:polity:uk]
+  - id: cal.1965.soviet-union-space-cooperation
+    when: '1965'
+    date: '1965'
+    thread: soviet-union-space-cooperation
+    c: A second US–Soviet agreement provides for a joint review of space biology and medicine.
+    n: '[FRUS 1964–68, XXXIV, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v34/d61). Welsh to Humphrey, Oct. 9, 1967. Check: the day and place.'
+    tags: [a:polity:ussr]
   - id: cal.1965-01.iran
     when: Jan., early
     date: 1965-01
@@ -17458,3 +17817,19 @@ entries:
     c: Saigon. Robert and Ethel Kennedy telephone Taylor on a poor line of the birth and christening of their son; a pressman then asks Taylor's comment on having Matthew Maxwell Taylor Kennedy named for him.
     n: '[[w.taylor-swords-and-plowshares]], 332. Names: Robert Kennedy, Ethel Kennedy, Taylor, Matthew Maxwell Taylor Kennedy.'
     tags: [name:kennedy-robert-f, name:ethel-kennedy, name:taylor-maxwell, name:matthew-maxwell-taylor-kennedy, a:place:saigon]
+  - id: cal.1965.cuba-bay-of-pigs-4
+    when: '1965'
+    date: '1965'
+    thread: cuba-bay-of-pigs
+    also: [intelligence]
+    c: 'Allen Dulles to Tom Wicker of the *New York Times*: Kennedy had obviously not liked the Bay of Pigs idea, and to get him to go along Dulles had to suggest repeatedly, without ever saying so, that cancelling it would make him look less zealous than Eisenhower against communism in the hemisphere.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 453. To check: Tom Wicker, interview by Schlesinger, July 8, 1975 (cited by [[w.schlesinger-robert-kennedy-and-his]], 453 n.33). Names: Dulles, Wicker, Kennedy, Eisenhower.'
+    tags: [name:dulles-allen-w, name:wicker-tom, name:kennedy-john-f, name:eisenhower-dwight-d, ok:fields-place, a:place:bay-of-pigs]
+  - id: cal.1965.latin-america-peru-2
+    when: '1965'
+    date: '1965'
+    thread: latin-america-peru
+    also: [robert-kennedy, cuba]
+    c: 'Peruvian intellectuals press Robert Kennedy, one insisting: "Castro! Castro! What have you done about Castro?" He tells his interpreter: "Tell them that I saved his life."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 494. To check: Richard Goodwin, interview by Schlesinger, June 11, 1977; Tad Szulc, "The Politics of Assassination", *New York*, June 23, 1975 (both cited by [[w.schlesinger-robert-kennedy-and-his]], 494 n.93). See [[cal.1965-11-10.robert-kennedy]]. Names: Robert Kennedy, Castro.'
+    tags: [name:kennedy-robert-f, name:castro-fidel, a:polity:pe]

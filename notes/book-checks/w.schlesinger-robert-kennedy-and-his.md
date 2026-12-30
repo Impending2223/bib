@@ -888,3 +888,166 @@ No unit of these rows is passed over on a ground of C10 or C11.
 - p. 314: the commission's "very unpleasant meeting" with Robert Kennedy: no date (Wofford, Hackman interview, Feb. 3, 1969, 147).
 - p. 288: the Southern Regional Council's reminder that the Presidency is "the center of American energy": no date on the page (Brauer).
 - p. 268: the Senate Judiciary hearing of June 6, 1961 on the racketeering bills (the old row's lead, from the Digest, not from this book): not read.
+
+## The rows passed over, read again, third run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-3`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on pp. 358, 400, and plus 40 on p. 724). Read: the pages of the rows from 358 to 402 and their notes (the text layer). Stopped at p. 402: the rows from p. 411 on are not read and stay in `passed-over-for-reader.tsv`. The calendar was searched by words and dates over `lists/cal/` and each new id put to `./bib dupes`. The cites already made to the book were not rechecked except where a row takes them. Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 286 | 358 | added to `cal.1963-06.king` (Young's account; Levison's) |
+| 287 | 362 | new `cal.1963-08-28.king` |
+| 609 | 363-64 | cited to `cal.1964-11-21.civil-rights-the-executive` |
+| 409, 626 | 364 | already in: cited to `cal.1963-11-01.civil-rights-bill`, with a Check |
+| 288 | 369 | cited to `cal.1961-08-05.democratic-party`; added to `cal.1961-05-22.democratic-party`; new `cal.1962-02-01.democratic-party`, `cal.1961.transition-and-staff-10` |
+| 288, 289 | 369-70 | new `cal.1963-06-02.robert-kennedy`, `cal.1962-05-02.transition-and-staff`; the Bailey letter was in (`cal.1961-07-19.democratic-party`) |
+| 289 | 370 | new `cal.1962.elections-1962-33` |
+| 290 | 372 | new `cal.1962.elections-1962-34` |
+| 291 | 374-75 | new `cal.1961.court-2` (Hughes); Bohanon, by Robert Kennedy's telling of Dec. 4, 1964, added to `cal.1964-12-04.robert-kennedy`; Garza is a lead |
+| 610 | 382-83 | new `cal.1961.crime-and-hijacking-15`; added to `cal.1961-10-09.crime-and-hijacking`, `cal.1962-06.crime-and-hijacking` |
+| 292 | 383-84 | Chacharis and the McCloskey suit are leads |
+| 293 | 386-87 | new `cal.1961.crime-and-hijacking-16`, `cal.1961-01-20.transition-and-staff-18`; added to `cal.1961-02-22.robert-kennedy` |
+| 611 | 387-89 | new `cal.1961.robert-kennedy-5`; added to `cal.1961-04-15.latin-america-dominican-republic`, `cal.1961-12.robert-kennedy`, `cal.1963-04.robert-kennedy` |
+| 612 | 389-91 | added to `cal.1963-07.robert-kennedy`, `cal.1963-08-02.robert-kennedy`, `cal.1963-08-30.robert-kennedy`, `cal.1963-09-03.robert-kennedy` (a Check: Staten Island); new `cal.1963-09-03.robert-kennedy-2`; Robert Kennedy's 1964 remark on such cases added to `cal.1964-04-30.robert-kennedy`; a Check on the judge's name on `cal.1963-08-30.robert-kennedy` |
+| 613 | 392-93 | added to `cal.1961-04-07.robert-kennedy`, `cal.1961-03-28.robert-kennedy`; new `cal.1963.court-6`, `cal.1963-03.court`, `cal.1964.court` |
+| 614 | 393 | cited to `cal.1963-03-08.court` with a Check (the book has the Criminal Justice Act bill drafted after Gideon; it went to Congress before); added to `cal.1963.crime-and-hijacking-12`; new `cal.1961-11-06.robert-kennedy`, `cal.1962-07-03.robert-kennedy` |
+| 294 | 395-96 | new `cal.1963.intelligence-17`; Service's back pay a lead; Biddle's letters were in |
+| 295 | 400 | added to `cal.1964-02-04.legislatures` |
+| 296 | 401-02 | new `cal.1962.antitrust`, `cal.1963.antitrust`; added to `cal.1961-11-13.robert-kennedy` |
+
+Every "a duplicate of" entry patch-check named was opened and is distinct: `cal.1961-01-20.desegregation-schools-2`, `.confirmations`; `cal.1961.china-leadership-32`, `-34`, `-58`, `-63`, `-73`, `.china-5`, `.china-famine-8`, `.defense`, `.civil-rights-the-executive-4`, `.transition-and-staff-4`, `-8`, `.medicare-2`, `-4`, `-6`, `-7`, `-8`, `.economy-4`, `-5`, `.white-house`, `.open-housing-9`, `.soviet-union-agriculture-2`, `.goldwater`, `.laos-7`, `.crime-and-hijacking-14`, `.desegregation-schools-2`, `.intelligence-17`, `-18`, `.jobs-and-wages-6`, `-9`, `.congress-2`, `.civil-rights-bill`, `.robert-kennedy-2`, `.alabama-birmingham-2`, `.press-and-broadcasting`, `.program`; `cal.1962-02-01.robert-kennedy`, `cal.1962-05-02.intelligence`, `.economy`, `cal.1962.testing`, `.testing-3`, `.robert-kennedy-3`, `.congress`; `cal.1963-03.robert-kennedy`, `-2`, `.press-and-broadcasting`, `-2`, `.jobs-and-wages-2`, `.europe-and-the-alliance-federal-republic-2`, `.cuba-3`, `-4`; `cal.1963-08-28.march-on-washington-3`, `-5`, `-7`; `cal.1963.crime-and-hijacking-6`, `.cuba`, `.alabama-6`, `-18`, `.assassination-32`.
+
+The days touched were printed; `follows:` set where the pages give an order (the Willard after the March; the ride to the Capitol before the inauguration). Witnesses: a book with a card is cited by the card; one row an interview otherwise, new rows in `inbox/witnesses/`, none read; 115 edges added to the by-work file. New people rows: `francis-a-allen`, `william-g-hundley`, `j-vincent-keogh`, `justin-feldman`, `peter-maas`, `george-chacharis`.
+
+## Passed over (the rows read again, third run)
+
+The list: the rows' units above that are neither told nor already in nor among the leads below.
+
+No unit of these rows is passed over on a ground of C10 or C11.
+
+## Leads (the rows read again, third run)
+
+- p. 369: Robert Kennedy's three telephone calls in one afternoon to Day over one rural letter carrier for a town in Mississippi, and his word on postmaster appointments: no date on the page (Day, *My Appointed Round*, 9).
+- p. 375: Reynaldo Garza's appointment, the ABA's three refusals, Johnson's exhortation: no date on the page (Clark, Hackman interview, 71-74).
+- p. 383-84: George Chacharis, mayor of Gary, brought by Ray Madden to Robert Kennedy, indicted, convicted: no date on the page (Robert Kennedy's 1964 mention of the case is told).
+- p. 384: the Civil Division's suit against McCloskey's firm over a Veterans' Administration hospital, approved by Robert Kennedy: no date on the page (Douglas, Hackman interview, June 11, 1970, 30).
+- p. 388: the Dominican consul general's report to Trujillo of Cassini's offer to arrange a meeting with Joseph Kennedy or the President, and the payments of nearly $200,000: "at an early point", no date.
+- p. 393: the Office of Criminal Justice, and the halfway houses: no date on the page.
+- p. 395: John Stewart Service's suit for back pay, settled on Robert Kennedy's word: no date on the page (Douglas, Hackman interview, 31-32).
+
+## The rows passed over, read again, fourth run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-4`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on pp. 411, 436, 478). Read: the pages of the rows from 411 to 473, with p. 415 and p. 474 where a matter runs over, and their notes (the text layer). Stopped at p. 473: the rows from p. 474 on are not read and stay in `passed-over-for-reader.tsv`. The calendar was searched by words and dates over `lists/cal/` and `inbox/`, and each new id put to `./bib dupes`. The cites already made to the book were not rechecked except where a row takes them. Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 297 | 411-12 | new `cal.1962.poverty` (HARYOU), `cal.1963.poverty` (17 grants, Mobilization for Youth) |
+| 298 | 412-13 | Edith Green and Robert Kennedy's calls on her are leads (no year); new `cal.1963.poverty-2` (the testimony), `cal.1969.poverty` (Clark, p. 415); Eunice Shriver and Boone added to `cal.1963-02-14.program` |
+| 299 | 414-15 | new `cal.1962.robert-kennedy`, `cal.1965-04.press` (Anderson); added to `cal.1964-08-05.civil-rights-the-executive` |
+| 300 | 434-35 | new `cal.1962.immigration`, `cal.1963.immigration`, `cal.1964.immigration`, `cal.1964-04-08.immigration` |
+| 301 | 436-37 | new `cal.1961.antisubversion`, `cal.1962.immigration-2`; cited to `cal.1961-06-05.court`, `cal.1964-06-22.court`; the Iranian students are a lead |
+| 302 | 437 | the lunch added to `cal.1961-07.transition-and-staff-2`, the letter cited to `cal.1961-07-23.transition-and-staff`; new `cal.1961-08-15.transition-and-staff-2` |
+| 303, 304 | 438 | new `cal.1962.transition-and-staff-4`, `-5`; cited to `cal.1961-11-26.transition-and-staff`; added to `cal.1963-04-08.europe-and-the-alliance` |
+| 305 | 449 | new `cal.1961.defense-6`, `cal.1962-02-01.defense-2`; added to `cal.1962-10-01.mississippi-ole-miss-3` |
+| 615 | 451 | new `cal.1963-10.right-and-the-military`; added to `cal.1961-12-19.robert-kennedy` |
+| 616 | 453 | cited and added to `cal.1960-12-08.cuba-2`; added to `cal.1961-04-12.cuba`, `cal.1961-06.cuba`; new `cal.1961.cuba-bay-of-pigs-12`, `cal.1965.cuba-bay-of-pigs-4` |
+| 306 | 459 | new `cal.1961.intelligence-7`; Taylor's reorganization added to `cal.1961-06-13.cuba` |
+| 307 | 465 | new `cal.1961.defense-7`, `cal.1963-06.defense-2`, `cal.1963.intelligence-18` |
+| 308-310 | 469-70 | added to `cal.1961-05.cuba`, `cal.1961-07.cuba`, `cal.1962-04.cuba-bay-of-pigs-2`, `cal.1962-04-05.cuba`, `cal.1962-04-14.cuba` |
+| 617, 618 | 470-71 | new `cal.1962-08.cuba-5`; added to `cal.1962-10.cuba-3` |
+| 311 | 471-72 | added to `cal.1961-04-19.cuba-5`, `cal.1961-04-22.cuba-2` (with a Check), `cal.1961-05-04.cuba`; new `cal.1961-06-01.cuba` |
+| 619 | 473 | cited to `cal.1961-04-20.cuba-bay-of-pigs`; added to `cal.1961-06-13.cuba`; new `cal.1963.latin-america` |
+
+Every "a duplicate of" entry patch-check named was looked at (its line's opening) and is distinct: `cal.1961-06-01.latin-america-dominican-republic-5`; `cal.1961-08-15.transition-and-staff`; `cal.1961.china-leadership-34`, `.china-famine-8`, `.civil-rights-the-executive-4`, `.transition-and-staff-4`, `-9`, `.economy-4`, `.open-housing-9`, `.defense`, `.cuba-bay-of-pigs-2`, `-4`, `.intelligence-11`, `-21`, `.assassination`, `.crime-and-hijacking-7`, `-9`, `-11`; `cal.1962-08.cuba-4`; `cal.1962.testing`, `-3`, `.china-leadership-34`, `.china-nuclear-diplomacy`, `.china-14`, `-17`, `-18`, `.china-economy-6`, `.vietnam-2`, `-3`, `.maryland-8`, `.immigration`; `cal.1963-10.intelligence`; `cal.1963.africa`, `.trade`, `.crime-and-hijacking-6`, `-11`, `.cuba`, `.school-aid`, `.jobs-and-wages-3`, `.assassination-18`; `cal.1964-04-08.civil-rights-bill-13`; `cal.1964.somalia`, `.intelligence-3`, `.soviet-union-leadership-3`; `cal.1965-04.robert-kennedy-3`; `cal.1965.cuba-bay-of-pigs-3`, `.press-and-broadcasting-2`.
+
+`follows:` only on `cal.1962.immigration-2` (after the appointment); the pages show no other order. Witnesses: a book with a card is cited by the card; new rows in `inbox/witnesses/`, none read; edges added to the by-work file. New people rows: `david-hackett`, `lloyd-ohlin`, `ella-fitzgerald`, `e-barrett-prettyman-jr`, `patrick-anderson`, `carlos-fuentes`, `angie-novello`, `frances-knight`, `wayne-phillips`, `richard-boone`.
+
+## Passed over (the rows read again, fourth run)
+
+The list: the units of these pages that are neither told, already in, nor among the leads below, found by going through each page again.
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 415 | Summer 1970 | Cloward and Piven: one motive of the delinquency program was to hold urban blacks to the Democrats (Columbia Forum) | outside the span |
+| 434 | 1970-08-12 | Gilpatric: Robert Kennedy "had a damn good intelligence collection apparatus" (interview) | outside the span |
+| 437 n.* | 1977-03 | Carter lifts the last travel restrictions | outside the span |
+| 472 | 1975 | McNamara: "We were hysterical about Castro" (Church testimony) | outside the span |
+
+## Leads (the rows read again, fourth run)
+
+- pp. 412-13: Hackett's guerrillas and Edith Green: her dislike of long planning and of the "two million dollar Cloward-Ohlin experimentation program", Hackett summoned, Robert Kennedy's visit to the Hill and calls: after the act of Sept. 1961, no year on the page (Barthelmes, Greene interview, June 1969; the subcommittee's hearings).
+- p. 412: Robert Kennedy interrogating experts, visiting projects, talking with youth gangs in East Harlem: no year on the page (Hackett; Guthman, 226-27).
+- p. 415 n.*: the two grants made for political reasons (Powell's organization; Albert Thomas's program): no date on the page (Hackett interview, Jan. 27, 1975).
+- p. 436: the Shah's twenty students, Robert Kennedy's consulting Douglas, the FBI report: no date on the page (Douglas, Greene interview, Nov. 13, 1969).
+- p. 436: Keating's later demarche to the Department to entrench Frances Knight: no date on the page.
+- pp. 449, 451: "Who ever believed in the missile gap?"; Bruno on the Kennedys' hatred of military pageants; LeMay's sessions with the President; Robert Kennedy's affection for McNamara: no date on the page.
+
+## The rows passed over, read again, fifth run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-5`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on p. 474). The text layer. The calendar was searched by words and dates over `lists/cal/`, and each new id put to `./bib dupes`. Line numbers are the old rows above. First batch, pp. 474-497:
+
+| old rows | page | what came of them |
+|---|---|---|
+| 437, 622 | 474 | new `cal.1962-01-19.intelligence`, `cal.1962-01-17.intelligence`, `cal.1969-10-22.robert-kennedy` (Taylor) |
+| 313, 439 | 478-79 | added to `cal.1962-01.cuba` (Task Force W), `cal.1962-03-14.cuba`; new `cal.1962.cuba-5` (Lansdale, Harvey), `cal.1962-10.cuba-7`; Martin interview added to `cal.1964-04-30.robert-kennedy`; cited to `cal.1962-04-10.cuba-3` (it has the Apr. 10 protest), `cal.1962-10-16.cuba`, `cal.1962-10.cuba` |
+| 623, 624 | 489-90 | Nasser added to `cal.1961-03-01.congo` (Check: the letter's date); cited to `cal.1963-08-16.cuba`, `cal.1962-08-11.cuba`, `cal.1962-05-14.cuba-2`, `cal.1967-03.cuba` |
+| 314 | 491-92 | already `cal.1961-05.latin-america-3`; RFK's notes added to `cal.1961-06-01.latin-america-dominican-republic` |
+| 315 | 492-93 | new `cal.1961.cuba-8` (Smathers; `perhaps` the lawn talk) |
+| 625 | 494 | Anderson added to `cal.1967-03-07.cuba`; Kennedy's answer to `cal.1967-03-04.robert-kennedy-3`; new `cal.1965.latin-america-peru-2`; the calls added to `cal.1961-11-07.transition-and-staff` |
+| 624 | 493-95 | Giancana's surveillance and suit: a lead; cited to `cal.1962-04-10.crime-and-hijacking-maheu`, `cal.1962-05-09.crime-and-hijacking-maheu` |
+| 363 | 496 | new `cal.1963-10-28.white-house`, `cal.1963.white-house-2`; the Inspector General's sentence added to `cal.1967-05-23.cuba` |
+| 627 | 497 | already in; cited to `cal.1962-08-10.cuba-2`, `cal.1962-08-13.cuba`, `-2` |
+
+Every "a duplicate of" entry and every same-month entry patch-check named was looked at and is distinct: `cal.1961.cuba-bay-of-pigs-2`, `.jobs-and-wages-9`, `.economy-4`, `.congress-2`, `.civil-rights-bill`, `.cuba` to `-7`; `cal.1962.china-leadership-67`, `.china-economy-3`, `.china-agriculture-5`, `.elections-1962-11`, `.governors-pa-2`, `.cuba` to `-4`; `cal.1963.crime-and-hijacking-6`, `-11`, `.jobs-and-wages-3`, `.testing`, `.white-house`; `cal.1965.press-and-broadcasting-2`, `.latin-america-peru`; `cal.1962-10.cuba` to `-6`.
+
+Witnesses: new rows in `inbox/witnesses/`, none read; edges added to the by-work file, books with cards by their cards. New people row: `ramon-orozco`.
+
+## Passed over (the rows read again, fifth run)
+
+The list: the units of these pages that are neither told, already in, nor among the leads, found by going through each page again.
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 474 | 1978 | Schlesinger's judgment of McCone as an able executive and detached analyst | outside the span |
+| 478 n.* | 1972, 1975 | Martinez and Watergate; "Your CO was like your priest" (Harper's) | outside the span |
+| 478 | 1947, 1955-56 | Harvey fired by Hoover; the Berlin tunnel | outside the span |
+| 479 | 1975, 1976-12 | Branch and Crile on the difficulties of control; Lansdale on the temptation to use equipment | outside the span |
+| 489, 497 | 1975 | testimony of Helms, Harvey, Houston, Lansdale and McNamara on who was told | outside the span |
+| 494 | 1975, 1977 | William Campbell and Judith Exner on her role; Hersh's report | outside the span |
+| 495-96 | 1976 | Hundley, Lawford, Williams and Sinatra, later | outside the span |
+
+## Leads (the rows read again, fifth run)
+
+- p. 474: Ethel Kennedy's daily comfort through the fatal illness of McCone's wife: no date on the page.
+- p. 478: Hunt says Bissell offered him Task Force W and he declined: no year on the page (Hunt, *Give Us This Day*).
+- p. 495: Giancana under heavy FBI surveillance, his message to Robert Kennedy by Charles English, his suit and the judge's order, immunity, contempt, prison, Cuernavaca; "I'm working for the government" to Edward Bennett Williams: no year on the page (Gage, *New York Times*, Apr. 13-14, 1976).
+
+### Fifth run, second batch (pp. 501-524)
+
+| old rows | page | what came of them |
+|---|---|---|
+| 317 | 501 | new `cal.1962.soviet-union-8` (the ambassadorship, Kohler); the President's word added to `cal.1962-01-19.robert-kennedy-2`; cited to `cal.1962-01-18.soviet-union-2`, `cal.1962-06-14.soviet-union` |
+| 364 | 501 | new `cal.1962-06-09.soviet-union` (Za Rubezhom) |
+| 627 | 502 | new `cal.1962-10-24.soviet-union`, `cal.1963-11.cuba-3` (Castro to Daniel); Mikoyan added to `cal.1962-10-04.soviet-union` |
+| 316 | 507 | already in (`cal.1962-10-17.missile-crisis-2`, cited); new `cal.1962-10-31.missile-crisis-3`, `cal.1969.missile-crisis`, `cal.1969-02.missile-crisis`; added to `cal.1962-10-16.missile-crisis-3` and (Rusk, Feb. 27, 1965) `cal.1965-02-27.robert-kennedy`; cited to `cal.1962-10.missile-crisis-4`, `cal.1962-12.missile-crisis` |
+| 628 | 512 | new `cal.1962-10-14.missile-crisis-warnings` (Bundy), `cal.1962-10.missile-crisis-7` |
+| 630 | 516-18 | the calls were already in: words added to `cal.1962-10-24.missile-crisis-diplomacy` and `cal.1962-10-25.missile-crisis-diplomacy-3`; new `cal.1962-10-24.missile-crisis-11`, `cal.1962-10-23.missile-crisis-22`, `cal.1966.missile-crisis`, `cal.1969.missile-crisis-2` |
+| 451 | 524 | new `cal.1962-10-29.missile-crisis-settlement-5`, `cal.1962-11-30.missile-crisis-settlement-2`, `cal.1962-10-28.cuba-2`, `cal.1967.cuba-2`, `cal.1962-11.missile-crisis-settlement-3`, `cal.1968.missile-crisis-settlement`; cited to `cal.1962-10-28.missile-crisis`, `cal.1962-10-29.missile-crisis-settlement` |
+
+Every "a duplicate of" and same-day or same-month entry patch-check named for these was looked at (the opening of its line) and is distinct: `cal.1962.soviet-union`, `-3`, `-6`, `-7`, `.testing`, `-3`; `cal.1963-11.cuba`, `-2`; `cal.1962-10-31.europe-and-the-alliance-5`, `.missile-crisis-2`; the `cal.1962-10.`, `1962-10-23.`, `-24.`, `-28.` and `-29.` missile-crisis, cuba and other entries it lists; `cal.1962-11-30.missile-crisis-settlement`, `.oil`, `.robert-kennedy`; the `cal.1962-11.` entries; `cal.1965.press-and-broadcasting-2`; `cal.1967.cuba`. New people rows: `n-karev`, `michel-tatu`, `lee-lockwood`, `jean-daniel`.
+
+### Passed over (second batch; same method)
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 507 | 1972 | Taylor, "a twofold hawk from start to finish" | outside the span |
+| 507 | 1971-04-08 | Acheson to Kenneth Harris | outside the span |
+| 512 | 1970-12, 1972 | Khrushchev's memoirs on why he sent the missiles; R. J. Walton's judgment | outside the span |
+| 517-18 | 1976 | Bernstein's argument that the deadline had passed | outside the span |
+
+### Leads (second batch)
+
+- p. 501: Bolshakov to Salinger on a rainy night, "Every man has his Russian, and I'm yours": no date on the page (Salinger, *With Kennedy*).
+- p. 517: Ronald Steel's argument on the deadline ("Endgame", in *Imperialists and Other Heroes*): the page gives no date; the first printing to be found.
+
+Second comparison finished (pp. 489, 495 and the words added for pp. 501-524): pp. 489-90 also cited to `cal.1961-10.cuba`, `cal.1960-12-29.latin-america-dominican-republic`, `cal.1961-01-12.latin-america`.

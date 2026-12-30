@@ -1737,7 +1737,7 @@ entries:
       c: 3b929c00
       rows:
         - 'w.yang-shangkun-riji II, 694: all'
-    tags: [polity:prc, vis:only:prc, name:pu-fuzhou, name:yang-shangkun, a:place:peking, a:place:fuzhou]
+    tags: [polity:prc, vis:only:prc, name:pu-fuzhou, name:yang-shangkun, a:place:peking]
     time_range:
       - 1965-12-06T04:00Z
       - 1965-12-06T10:00Z
@@ -2870,8 +2870,13 @@ entries:
     place: washington
     thread: king
     also: [intelligence]
-    c: The source of the bank story tells the FBI it "was merely a wild conclusion" drawn by someone whose identity he does not now recall; the inquiry is dropped soon after.
+    c: The source of the bank story tells the FBI it "was merely a wild conclusion" drawn by someone whose identity he does not now recall;{1} the inquiry is dropped soon after.{2}
     n: '[[w.sen-church-final-report-book-iii]], 146. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Frederick Baumgardner to William Sullivan, Dec. 10, 1965 (cited by [[w.sen-church-final-report-book-iii]], 146). Names: Baumgardner, Sullivan, King. Check: the place.'
+    src:
+      c: d22dd3d5
+      rows:
+        - 'w.sen-church-final-report-book-iii 146: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 146 n.292: 1'
     tags: [name:f-j-baumgardner, name:sullivan-william-c, name:king-martin-luther-jr]
   - id: cal.1965-12-10.soviet-union-leadership
     when: Dec. 10
@@ -4490,6 +4495,15 @@ entries:
     c: 'Brezhnev telephones Voronov, Polyansky, Kirilenko, Ustinov, Demichev, Tikhonov, Gromyko, Semichastny and others. Callers: Voronov, I. T. Novikov, Kulichenko, Tikhonov, Grigoryan, Polyansky, Kirilenko, Korniyets, N. A. Mikhailov, Ustinov, Gromyko, Kholostyakov, Demichev, Rudakov and Lomonosov (Tashkent).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 97 (Dec. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 97 (2016). Names: Brezhnev, Voronov, Polyansky, Kirilenko, Ustinov, Demichev, Tikhonov, Gromyko, Semichastny, I. T. Novikov, Kulichenko, Grigoryan, Korniyets, N. A. Mikhailov, Kholostyakov, Rudakov, Lomonosov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:voronov-gennady-i, name:polyansky-dmitri-s, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:demichev-pyotr-n, name:tikhonov, name:gromyko-andrei, name:semichastny, name:i-t-novikov, name:kulichenko, name:g-t-grigoryan, name:korniyets, name:mikhailov, name:kholostyakov, name:a-p-rudakov, name:lomonosov, vis:only:ussr, ok:fields-place, a:place:tashkent]
+  - id: cal.1965-12-17.intelligence
+    when: By Dec. 17
+    date: '1965-12-17'
+    place: new-york-city
+    thread: intelligence
+    also: [antisubversion, war-opposition]
+    c: The FBI has photographed, in burglaries of the Socialist Workers Party's national offices, letters on a new veterans' antiwar organization and on a new antiwar front in Cleveland, and current photographs of members.
+    n: '[[w.sen-church-final-report-book-iii]], 364. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, Dec. 17, 1965 (cited by [[w.sen-church-final-report-book-iii]], 364 n.62).'
+    tags: [a:place:cleveland]
   - id: cal.1965-12-18.japan-and-korea
     when: Dec. 18
     date: '1965-12-18'
@@ -6391,7 +6405,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVIII, 187–88: all'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 187 n.1: all'
         - 'w.liu-jixian-ye-jianying-nianpu II, 932: ?'
-    tags: [polity:prc, name:mao-zedong, name:ye-jianying, vis:only:prc, name:mao-anqing, name:shao-hua, a:place:anqing, a:place:dalian]
+    tags: [polity:prc, name:mao-zedong, name:ye-jianying, vis:only:prc, name:mao-anqing, name:shao-hua, a:place:dalian]
   - id: cal.1965-12.china-leadership-3
     when: Dec. 26
     date: '1965-12-26'

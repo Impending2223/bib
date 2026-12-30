@@ -1,6 +1,6 @@
 # FRUS 1964-68, documents of Sept. 1-6, 1967 (`notes/frus-reading/1967-09-1.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-09-1-sonnet.yaml`. Witnesses `inbox/witnesses/2026-12-23-frus-1967-09-1-sonnet.yaml`. New rows in `sources/people.yaml`: antyasov, shustov, jalal-talabani, abd-al-fattah-al-shali, mohamed-ahmed-mahgoub, ismail-al-azhari, pham-van-lieu, watanabe-takeshi, gregory-b-wolfe.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-09-1-sonnet.yaml`. Witnesses `inbox/witnesses/2026-12-23-frus-1967-09-1-sonnet.yaml`. New rows in `sources/people.yaml`: antyasov, shustov, abd-al-fattah-al-shali, ismail-al-azhari, pham-van-lieu, watanabe-takeshi. Merger: Talabani, Mahgoub and Wolfe are tagged by their FRUS keys.
 
 ## The copy
 

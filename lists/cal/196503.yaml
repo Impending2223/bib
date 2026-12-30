@@ -469,8 +469,14 @@ entries:
     thread: intelligence
     follows:
       - cal.1965-02-27.intelligence
-    c: Hoover urges the chairman of the Senate Judiciary Committee to see Senator Long by Wednesday morning and caution him that the subcommittee's chief counsel must not question as he did Chief Inspector Montague the week before, which had threatened to reveal the FBI's mail opening.
-    n: '[[w.sen-church-final-report-book-ii]], 153. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from J. Edgar Hoover to Tolson, Belmont, Gale, Rosen, Sullivan and DeLoach, Mar. 1, 1965 (cited by [[w.sen-church-final-report-book-ii]], 153 n.79). Names: Hoover, Eastland, Long, Montague. Check: the chairman; the report does not name him, and Eastland holds the office. Check: the place.'
+    c: Hoover urges the chairman of the Senate Judiciary Committee to see Senator Long by Wednesday morning and caution him that the subcommittee's chief counsel must not question as he did Chief Inspector Montague the week before, which had threatened to reveal the FBI's mail opening.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 153; [[w.sen-church-final-report-book-iii]], 307; [[w.sen-church-final-report-book-iii]], 676 n.597. Made public: [[w.sen-church-final-report-book-ii]] (1976). Check: [[w.sen-church-final-report-book-iii]], 676 n.597, names the chairman: Senator James O. Eastland. To check: Memorandum from J. Edgar Hoover to Tolson, Belmont, Gale, Rosen, Sullivan and DeLoach, Mar. 1, 1965 (cited by [[w.sen-church-final-report-book-ii]], 153 n.79). Names: Hoover, Eastland, Long, Montague. Check: the chairman; the report does not name him, and Eastland holds the office. Check: the place.'
+    src:
+      c: 113b804b
+      rows:
+        - 'w.sen-church-final-report-book-ii 153: 1'
+        - 'w.sen-church-final-report-book-iii 307: 1'
+        - 'w.sen-church-final-report-book-iii 676 n.597: 1'
     tags: [name:hoover-j-edgar, name:eastland-james-o, name:long-edward-v, name:montague-henry-b, ok:fields-time]
   - id: cal.1965-03-02.vietnam
     when: Mar. 2
@@ -938,7 +944,7 @@ entries:
     also: [france, oil]
     c: 'De Gaulle''s draft notes on nationalized industry: state help for research at Renault, a five-year program; steel is turning to American coal as cheaper; a chemical complex with the Saar; the nationalized firms'' services to be merged; national coal''s outlet is Électricité de France and chemicals; the administrations to submit constructively to the Treaty of Rome on protection; Esso wants a refinery in the heart of Lorraine.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Mar. 2, 1965, "brouillon de notes" on nationalized industrial firms. Names: de Gaulle. Check: the place.'
-    tags: [name:de-gaulle-charles, a:place:saarland, a:polity:fr]
+    tags: [name:de-gaulle-charles, a:polity:fr, a:place:saarland]
   - id: cal.1965-03-02.soviet-union
     when: Mar. 2
     date: '1965-03-02'
@@ -958,6 +964,15 @@ entries:
     c: 'McGeorge Bundy to Johnson, on Bunche''s memorandum on the UN crisis: "I don''t think there is anything for us to do on this one right now."'
     n: '[FRUS 1964–68, XXXIII, doc. 332](https://history.state.gov/historicaldocuments/frus1964-68v33/d332) (n.1). Made public: FRUS 1964–68, XXXIII (2004). To check: Bundy to Johnson, Mar. 2, 1965, NSF, Country File, United Nations, Article 19, vol. 2, LBJ Library (cited by FRUS 1964–68, XXXIII, doc. 332 n.1). Names: Bundy, Johnson, Bunche.'
     tags: [name:bundy-mcgeorge, name:johnson-lyndon-b, name:bunche-ralph-j]
+  - id: cal.1965-03-02.cyprus
+    when: By Mar. 2
+    date: '1965-03-02'
+    place: london
+    thread: cyprus
+    also: [britain]
+    c: London reports from Foreign Office talks that Plaza still holds Makarios the key to a Cyprus solution and the time come for direct talks between Greek and Turkish Cypriots.
+    n: '[FRUS 1964–68, XVI, doc. 178](https://history.state.gov/historicaldocuments/frus1964-68v16/d178) (n.3). Made public: FRUS 1964–68, XVI (2000). To check: telegram 4203 from London, Mar. 2, 1965 (cited by FRUS 1964–68, XVI, doc. 178 n.3). See [[cal.1965-02-24.cyprus]]. Names: Plaza, Makarios.'
+    tags: [name:plaza-lasso-galo, name:makarios-iii, a:place:london, a:polity:cy, a:polity:gr]
   - id: cal.1965-03-02.intelligence
     when: Mar. 2
     date: '1965-03-02'
@@ -965,9 +980,18 @@ entries:
     thread: intelligence
     follows:
       - cal.1965-02-27.intelligence
-    c: Katzenbach tells Hoover he has talked with Long, who says he does not want to get into any national security area. Katzenbach later tells the Committee (Dec. 3, 1975) that he would have been concerned by the Subcommittee's demands for national security matters and was declining to give Long such information.
-    n: '[[w.sen-church-final-report-book-ii]], 110. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Tolson and others, memorandum, Mar. 2, 1965; Katzenbach testimony, Dec. 3, 1975 (cited by [[w.sen-church-final-report-book-ii]], 110). The order: after [[cal.1965-02-27.intelligence]], the talk Katzenbach said he would have ([[w.sen-church-final-report-book-ii]], 109–10). Names: Hoover, Katzenbach, Long. Check: the place.'
-    tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:long-edward-v]
+    c: Katzenbach tells Hoover he has talked with Long, who says he does not want to get into any national security area.{2} Katzenbach later tells the Committee (Dec. 3, 1975) that he would have been concerned by the Subcommittee's demands for national security matters and was declining to give Long such information.{3} Counsel Fensterwald has former agents who would take the Fifth Amendment if asked whether mail was opened. Katzenbach wants their names first, and Long promises him a look.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 110; [[w.sen-church-final-report-book-iii]], 666–67; [[w.sen-church-final-report-book-iii]], 667 n.544. Made public: the Church Committee''s final report, bk. II, Apr. 1976. Check: the memorandum of Mar. 2 has Katzenbach say he talked to Long "last night". To check: Hoover to Tolson and others, memorandum, Mar. 2, 1965; Katzenbach testimony, Dec. 3, 1975 (cited by [[w.sen-church-final-report-book-ii]], 110). The order: after [[cal.1965-02-27.intelligence]], the talk Katzenbach said he would have ([[w.sen-church-final-report-book-ii]], 109–10). Names: Hoover, Katzenbach, Long, Fensterwald. Check: the place.'
+    src:
+      c: a12f8c22
+      rows:
+        - 'w.sen-church-final-report-book-ii 110: 2, 3'
+        - 'w.sen-church-final-report-book-iii 666–67: 2'
+        - 'w.sen-church-final-report-book-iii 667 n.544: 4'
+    tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:long-edward-v, name:bernard-fensterwald]
   - id: cal.1965-03-03.economy
     when: Mar. 3
     date: '1965-03-03'
@@ -1447,7 +1471,7 @@ entries:
     thread: intelligence
     also: [black-nationalism]
     c: Hoover asks Katzenbach for a wiretap on a leader of the black Revolutionary Action Movement; Katzenbach approves.
-    n: '[[w.sen-church-final-report-book-ii]], 105. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Katzenbach, memorandum, Mar. 3, 1965 (cited by [[w.sen-church-final-report-book-ii]], 105). Names: Hoover, Katzenbach. Check: the place.'
+    n: '[[w.sen-church-final-report-book-ii]], 105; [[w.sen-church-final-report-book-iii]], 319. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Katzenbach, memorandum, Mar. 3, 1965 (cited by [[w.sen-church-final-report-book-ii]], 105). Names: Hoover, Katzenbach. Check: the place.'
     tags: [name:hoover-j-edgar, name:katzenbach-nicholas]
   - id: cal.1965-03-03.trade
     when: Mar. 3
@@ -1922,6 +1946,15 @@ entries:
     c: Berkeley. Students rally on Thompson's behalf before Sproul Hall with "Fuck Rally" and "Fuck Defense Fund" signs, the latter made "Phuque" after the organizer's arrest; a man is arrested for reading *Lady Chatterley's Lover* to an officer; the Cal Conservatives order a thousand "Fuck Communism" signs.
     n: '[[w.rarick-california-rising]], 316 and n. 10. To check: "More Arrested for Obscenity," Daily Californian, Mar. 5, 1965, 1 (cited by [[w.rarick-california-rising]], 316 n.10). Names: Thompson. Check: the days of the rallies and arrests.'
     tags: [city:berkeley, state:ca, name:john-thompson, a:place:berkeley]
+  - id: cal.1965-03-04.indonesia
+    when: Mar. 4
+    date: '1965-03-04'
+    place: washington
+    thread: indonesia
+    also: [intelligence]
+    c: 'The 303 Committee approves the program. A CIA officer urges a larger design against Indonesia''s move to China, on the Maphilindo idea, lest its loss make victory in Vietnam little; McGeorge Bundy: under attention, but not for the 303 forum. By the NSC staff''s note, everyone concurs, the program to chip away at the PKI, with "up hill work" to exploit factions and distrust of China; Helms argues against any break with Sukarno.'
+    n: '[FRUS 1964–68, XXVI, doc. 110](https://history.state.gov/historicaldocuments/frus1964-68v26/d110) (nn.1, 3). Made public: FRUS 1964–68, XXVI (2000). To check: 303 Committee Minutes, Mar. 5, 1965 (cited by FRUS 1964–68, XXVI, doc. 110 n.3). See [[cal.1965-02-23.indonesia]]. Names: McGeorge Bundy, Helms, Sukarno.'
+    tags: [name:bundy-mcgeorge, name:helms-richard, name:sukarno, a:polity:id, a:polity:prc]
   - id: cal.1965-03-05.opinion
     when: Mar. 5
     date: '1965-03-05'
@@ -7931,6 +7964,14 @@ entries:
     c: 'Marcy to Morse: the legal memorandum is "about the sloppiest piece of legal work I have ever seen," and sounds "like it was put together by a high school student."'
     n: '[FRUS 1964–68, XXVII, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v27/d86) (n.2, quoting [[w.gibbons-u-s-government-and]], III, 79 n.97). Made public: FRUS 1964–68, XXVII (2000). To check: Marcy to Morse, Mar. 17, 1965, Marcy chron file, RG 46, National Archives (cited by [[w.gibbons-u-s-government-and]], III, 79 n.97). See [[cal.1965-03-08.vietnam-commitments]]. Names: Marcy, Morse.'
     tags: [name:marcy-carl, name:morse-wayne]
+  - id: cal.1965-03-17.testing
+    when: Mar. 17
+    date: '1965-03-17'
+    place: washington
+    thread: testing
+    c: 'Seaborg asks Johnson for authority to conduct Whetstone IV, the fourth quarter of fiscal 1965: 13 new and 3 deferred AEC weapons tests, 1 AEC Plowshare test (Palanquin) and 3 Defense tests, the program described in an undated enclosure.'
+    n: '[FRUS 1964–68, XI, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v11/d29). Made public: FRUS 1964–68, XI (1997). Names: Seaborg, Johnson. Check: the place.'
+    tags: [name:seaborg-glenn-t, name:johnson-lyndon-b]
   - id: cal.1965-03-18.transition-and-staff
     when: Mar. 18
     date: '1965-03-18'
@@ -11933,12 +11974,13 @@ entries:
     date: '1965-03-25'
     thread: alabama
     also: [civil-rights-the-executive]
-    c: 'Within hours federal officials know Liuzzo''s killers: the FBI informant Gary Rowe rode in the car and pretended to take part.'
-    n: '[[w.carter-politics-of-rage-1995]], 258. Names: Rowe, Liuzzo. Check: the book says within hours of the shooting; FBI records as told on Mar. 26.'
+    c: 'Within hours federal officials know Liuzzo''s killers: the FBI informant Gary Rowe rode in the car and pretended to take part.{1} Asked by Klansmen beforehand to join an unspecified mission against the marchers, Rowe told the handling agent, who said to go and report what occurred. Rowe''s testimony is later critical to convicting the killers.{2}'
+    n: '[[w.carter-politics-of-rage-1995]], 258; [[w.sen-church-final-report-book-iii]], 240–41. Names: Rowe, Liuzzo. Check: the book says within hours of the shooting; FBI records as told on Mar. 26.'
     src:
-      c: 203db4a9
+      c: ea3e4b74
       rows:
-        - 'w.carter-politics-of-rage-1995 258: all'
+        - 'w.carter-politics-of-rage-1995 258: 1'
+        - 'w.sen-church-final-report-book-iii 240–41: 2'
     tags: [name:gary-thomas-rowe, name:liuzzo-viola]
   - id: cal.1965-03-25.alabama-35
     when: Mar. 25
@@ -13034,6 +13076,15 @@ entries:
     n: '[[w.fbi-liuzzo-file]], part 13, PDF p. 82 (Brief for Appellants, Wilkins v. United States, 5th Cir. No. 23289, filed June 20, 1966, statement of the case, p. 29: Rowe, cross); [[w.fbi-liuzzo-file]], part 13, PDF p. 74 (the same brief, pp. 12–13: Shanahan). See [[cal.1965-03-26.alabama-10]]. Names: Alexander, Downey, Riley, Rowe, Shanahan.'
     tags: [name:gary-thomas-rowe-jr, name:neil-shanahan, state:al, ok:fields-time, ok:fields-place, name:archibald-riley, name:agent-alexander, name:agent-downey, a:place:birmingham, a:place:selma]
     time_zone: America/Chicago
+  - id: cal.1965-03-26.cyprus
+    when: Mar. 26
+    date: '1965-03-26'
+    place: new-york
+    thread: cyprus
+    also: [united-nations]
+    c: Plaza submits his report to U Thant.
+    n: '[FRUS 1964–68, XVI, doc. 178](https://history.state.gov/historicaldocuments/frus1964-68v16/d178) (n.2). To check: extracts, American Foreign Policy: Current Documents, 1965, 505–10 (cited by FRUS 1964–68, XVI, doc. 178 n.2). See [[cal.1965-02-24.cyprus]]. Names: Plaza, U Thant. Check: the place.'
+    tags: [name:plaza-lasso-galo, name:u-thant, a:polity:cy]
   - id: cal.1965-03-27.vietnam-operations
     when: Mar. 27
     date: '1965-03-27'
@@ -14258,10 +14309,10 @@ entries:
     date: '1965-03-30'
     thread: civil-rights-the-executive
     also: [king]
-    c: Katzenbach orders Hoover to remove the FBI's existing microphones and to ask the Attorney General's approval for any new one, as for wiretaps.{1} Hoover answers that day that microphones will be asked for as taps are, and a new request made for either kept longer than six months.{2}
-    n: '[[w.branch-at-canaans-edge]], 188; [[w.hsca-final-report]], 436; [[w.sen-church-final-report-book-iii]], 114; [[w.sen-church-final-report-book-ii]], 105; [[w.sen-church-final-report-book-ii]], 60 n.230; [[w.sen-church-final-report-book-ii]], 273 & n.26. To check: [[w.powers-secrecy-and-power]], 402; [[w.gentry-j-edgar-hoover]], 583 (cited by [[w.branch-at-canaans-edge]], 188). See [[cal.1965-03-29.civil-rights-the-executive]]. Names: Katzenbach, Hoover.'
+    c: Katzenbach orders Hoover to remove the FBI's existing microphones and to ask the Attorney General's approval for any new one, as for wiretaps.{1} Hoover answers that day that microphones will be asked for as taps are, and a new request made for either kept longer than six months.{2} Katzenbach later tells the Committee he thought the FBI's claim that Brownell's 1954 memorandum authorized widespread bugs "extremely tenuous."{3}
+    n: '[[w.branch-at-canaans-edge]], 188; [[w.hsca-final-report]], 436; [[w.sen-church-final-report-book-iii]], 114; [[w.sen-church-final-report-book-ii]], 105; [[w.sen-church-final-report-book-ii]], 60 n.230; [[w.sen-church-final-report-book-ii]], 273 & n.26; [[w.sen-church-final-report-book-iii]], 285–86, 298; [[w.sen-church-final-report-book-iii]], 298. To check: [[w.powers-secrecy-and-power]], 402; [[w.gentry-j-edgar-hoover]], 583 (cited by [[w.branch-at-canaans-edge]], 188). See [[cal.1965-03-29.civil-rights-the-executive]]. Names: Katzenbach, Hoover.'
     src:
-      c: 3a6a14d7
+      c: dc8a6c8c
       rows:
         - 'w.branch-at-canaans-edge 188: 1'
         - 'w.hsca-final-report 436: 1'
@@ -14269,6 +14320,8 @@ entries:
         - 'w.sen-church-final-report-book-ii 105: 1, 2'
         - 'w.sen-church-final-report-book-ii 60 n.230: 1'
         - 'w.sen-church-final-report-book-ii 273 & n.26: 1, 2'
+        - 'w.sen-church-final-report-book-iii 285–86, 298: 1, 2'
+        - 'w.sen-church-final-report-book-iii 298: 3'
     gloss:
       title: Commentary
       text:

@@ -235,3 +235,17 @@ def test_the_script_tags_entries_of_a_day_only(small, monkeypatch):
     monkeypatch.setattr(mod.about, "Index", lambda series: small)
     changed, nsec, rows, counts = mod.tag_entries(Series(), dry=True)
     assert day["tags"] == ["a:place:vienna"] and "tags" not in th and changed == 2 and counts["entries tagged"] == 1
+
+
+def test_a_tagged_persons_surname_is_the_person(small):
+    """STYLE 3: whichever end of the key the surname stands at; the place where the words say so."""
+    t, ex = tags(small, "Mike Buffalo of Maryland.", tags=["name:buffalo-michael-j"])
+    assert t == [] and ex[0][:2] == ("Buffalo", "a:place:buffalo")
+    assert tags(small, "Mike Buffalo of Maryland.", tags=["name:michael-buffalo"])[0] == []
+    assert tags(small, "He meets Buffalo in Buffalo.", tags=["name:michael-buffalo"])[0] == ["a:place:buffalo"]
+    assert tags(small, "Buffalo votes.")[0] == ["a:place:buffalo"]
+
+
+def test_a_nickname_is_no_nation(small):
+    assert about.implied({"id": "cal.x"}, 'George "Dutch" Moore of Maryland.', None) == []
+    assert about.implied({"id": "cal.x"}, "The Dutch envoy.", None) == ["a:polity:nl"]

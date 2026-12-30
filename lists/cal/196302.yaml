@@ -210,6 +210,14 @@ entries:
     thread: space
     c: The Communications Satellite Corporation is incorporated in the District of Columbia.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1912.'
+  - id: cal.1963-02-01.africa-rhodesia
+    when: Feb. 1
+    date: '1963-02-01'
+    place: zomba
+    thread: africa-rhodesia
+    c: Nyasaland receives self-government, with Hastings Banda as prime minister.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 441, 1886 n.28. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Banda. Check: the place.'
+    tags: [name:banda-hastings-k, a:polity:rh]
   - id: cal.1963-02-02.china-leadership
     when: Feb. 2–3
     date: '1963-02-02'
@@ -1041,14 +1049,15 @@ entries:
     date: '1963-02-05'
     thread: west-germany
     also: [middle-east-syria, foreign-aid-world, syria]
-    c: 'The Federal Republic and Syria sign a preliminary contract on the Euphrates dam: an advance credit of DM 20 million for the foreign-exchange costs of planning and advice; the Kreditanstalt für Wiederaufbau to examine the project.{1} It is signed at Bonn.{2}'
-    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP D, n.17. [[w.ddf-1962]], II, no. 201, 559 n.2. To check: the agreement of Feb. 5, 1963, PA AA B 66, vol. 362 and B 136/2996 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place.'
+    c: 'The Federal Republic and Syria sign a preliminary contract on the Euphrates dam: an advance credit of DM 20 million for the foreign-exchange costs of planning and advice; the Kreditanstalt für Wiederaufbau to examine the project.{1} It is signed at Bonn.{2} By the agreement Bonn will secure the financing of the foreign-exchange share of the first stage at Tabqa up to DM 350 million: a dam to 300 m above sea level, a power station of 200,000 kW to start, a high-voltage line and canals. Keiser tells the embassies that day that Reinhardt has concluded the talks.{3}'
+    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP D, n.17. [[w.ddf-1962]], II, no. 201, 559 n.2. [[w.akten-zur-auswartigen-politik]], no. 470, 2025 n.5. To check: the agreement of Feb. 5, 1963, PA AA B 66, vol. 362 and B 136/2996 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place. Names: Keiser, Reinhardt.'
     src:
-      c: f1bdbf69
+      c: 6dd4bb06
       rows:
         - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c: 1'
         - 'w.ddf-1962 II, no. 201, 559 n.2: 2'
-    tags: [polity:de, polity:sy, a:polity:de, a:polity:sy, a:place:bonn]
+        - 'w.akten-zur-auswartigen-politik no. 470, 2025 n.5: 3'
+    tags: [polity:de, polity:sy, a:polity:de, a:polity:sy, a:place:bonn, name:rolf-von-keiser, name:hermann-reinhardt]
   - id: cal.1963-02-05.france
     when: Feb. 5
     date: '1963-02-05'
@@ -1360,9 +1369,14 @@ entries:
     place: lausanne
     thread: west-germany
     also: [europe-and-the-alliance]
-    c: Lausanne. The two German National Olympic Committees, in talks with the IOC taking part, agree on sending a joint Olympic team to the 1964 Games; a final protocol is drawn.
-    n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 3, n.9. To check: *Dokumente zur Deutschlandpolitik* IV 9/1, 101 (the final protocol, cited there). See [[cal.1962-11-28.europe-and-the-alliance-federal-republic]], [[cal.1962-12-08.west-germany]].'
-    tags: [polity:de, polity:ddr, a:place:lausanne]
+    c: Lausanne. The two German National Olympic Committees, in talks with the IOC taking part, agree on sending a joint Olympic team to the 1964 Games; a final protocol is drawn.{1} Two teams are to compete, at the Innsbruck Winter Games (Jan. 29–Feb. 9, 1964) and in Tokyo (Oct. 10–25, 1964), with common flag, emblem and anthem.{2}
+    n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 3, n.9. [[w.akten-zur-auswartigen-politik]], no. 484, 2063–64 n.7. To check: *Dokumente zur Deutschlandpolitik* IV 9/1, 101 (the final protocol, cited there). See [[cal.1962-11-28.europe-and-the-alliance-federal-republic]], [[cal.1962-12-08.west-germany]].'
+    src:
+      c: ad75ffb6
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96: 1'
+        - 'w.akten-zur-auswartigen-politik no. 484, 2063–64 n.7: 1, 2'
+    tags: [polity:de, polity:ddr, a:place:lausanne, a:place:innsbruck, a:place:tokyo]
   - id: cal.1963-02-06.korea-leadership
     when: Feb. 6
     date: '1963-02-06'
@@ -1524,7 +1538,7 @@ entries:
       c: 89a70862
       rows:
         - 'w.yang-shangkun-riji II, 250: all'
-    tags: [polity:prc, vis:only:prc, name:feng-xuan, name:luo-qingchang, name:wang-taojiang, name:yang-shangkun, name:zou-dapeng, a:place:peking, a:place:taojiang-gannan]
+    tags: [polity:prc, vis:only:prc, name:feng-xuan, name:luo-qingchang, name:wang-taojiang, name:yang-shangkun, name:zou-dapeng, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-07.china-leadership-2
     when: Feb. 7
@@ -1852,6 +1866,14 @@ entries:
     c: '*Pravda* prints the Soviet government''s notes to West Germany and France on their treaty (the editors).'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1128 n.2 (the editors).'
     tags: [a:polity:de, a:polity:fr]
+  - id: cal.1963-02-08.intelligence
+    when: Feb. 8
+    date: '1963-02-08'
+    place: washington
+    thread: intelligence
+    also: [federal-taxes]
+    c: 'The Assistant Commissioner (Compliance) reports to the Commissioner on 12 allegedly right-wing and 11 left-wing groups: nine right-wing audited, two exempt ones recommended for revocation; four left-wing, no changes. No taxpayer is found deducting gifts to non-exempt groups, and the IRS will concentrate on exempt ones.'
+    n: '[[w.sen-church-final-report-book-iii]], 893–94 & nn.203, 205. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Assistant Commissioner (Compliance) to Commissioner, IRS, Feb. 8, 1963 (cited by [[w.sen-church-final-report-book-iii]], 893 n.203). Check: the place.'
   - id: cal.1963-02-09.soviet-union
     when: Feb. 9
     date: '1963-02-09'
@@ -2477,6 +2499,15 @@ entries:
     also: [testing]
     c: The Joint Chiefs recommend that development of a very high-yield laydown bomb for the B-52 begin at once.
     n: '[FRUS 1964–68, X, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v10/d25) (pt. 1 and n.3: JCSM-117-63, not found, so described by the memorandum of Mar. 27, 1964). Made public: FRUS 1964–68, X (2001). To check: JCSM-117-63, Feb. 11, 1963 (not found) (cited by FRUS 1964–68, X, doc. 25). See [[cal.1964-03-27.defense]]. Check: the place.'
+  - id: cal.1963-02-11.intelligence
+    when: Feb. 11
+    date: '1963-02-11'
+    place: washington
+    thread: intelligence
+    also: [robert-kennedy]
+    c: Hoover asks Attorney General Kennedy to authorize a wiretap on a high executive official's home, the official possibly passing classified information to a foreign intelligence officer; "The President expressed personal interest" in the official's relationship with a foreign country. Kennedy approves; the tap goes in three days later, is dropped June 14 when the official goes abroad, and resumes July 14.
+    n: '[[w.sen-church-final-report-book-iii]], 322. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover to the Attorney General, Feb. 11, 1963; W. R. Wannall to W. C. Sullivan, Feb. 8, 1963 (cited by [[w.sen-church-final-report-book-iii]], 322 n.205b–d); FBI to the Senate Select Committee, letter, Apr. 20, 1976 (cited by [[w.sen-church-final-report-book-iii]], 322 n.205d–e). Names: Hoover, Kennedy, John Kennedy. Check: the place.'
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:kennedy-john-f]
   - id: cal.1963-02-12.civil-rights-the-executive
     when: Feb. 12
     date: '1963-02-12'
@@ -2732,7 +2763,7 @@ entries:
       c: 5872c416
       rows:
         - 'w.yang-shangkun-riji II, 252: all'
-    tags: [polity:prc, vis:only:prc, name:pu-fuzhou, name:yang-shangkun, a:place:peking, a:place:fuzhou]
+    tags: [polity:prc, vis:only:prc, name:pu-fuzhou, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-02-11T22:00Z
       - 1963-02-12T04:00Z
@@ -2851,7 +2882,7 @@ entries:
     date: '1963-02-12'
     thread: testing
     c: The disarmament committee reconvenes; the Americans ask 8 to 10 inspections a year in the Soviet Union, later offer to take seven; Moscow rejects it and withdraws its consent to two or three. New Soviet underground explosions are being readied too.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1132–33 n.1 (the editors'' note). Check: the days of the withdrawal and the preparations.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1132–33 n.1 (the editors'' note); [[w.taubman-khrushchev]], 584 (Khrushchev, infuriated, breaks off the test ban talks). Check: the days of the withdrawal and the preparations.'
     tags: [polity:ussr, polity:us, ok:fields-place, a:polity:ussr, a:place:moscow]
   - id: cal.1963-02-13.opinion
     when: Feb. 13
@@ -2978,15 +3009,16 @@ entries:
     when: Feb. 14
     date: '1963-02-14'
     thread: jobs-and-wages
-    c: Message on the nation's youth.{1} A Youth Conservation Corps, 15,000 to start;{2} half the wages of 40,000 in local public-service jobs;{3} a National Service Corps of volunteers;{4} the delinquency act extended three years. 700,000 young people out of school and out of work.{5}
-    n: Special Message to the Congress on the Nation's Youth, [1963 Pub. Papers 164](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=222) (Feb. 14, 1963). [[w.sundquist-politics-and-policy]], 134 (the Youth Conservation Corps, 15,000 the first year); [[w.schlesinger-robert-kennedy-and-his]], 413–14 (in February 1963 the President recommended a national service corps, after Eunice Shriver's urging, Hackett's committee, three Saturday-morning cabinet meetings under the Attorney General and Boone's feasibility study; the Senate passed the legislation in 1963, the House did not; not the day or the message).
+    c: 'Message on the nation''s youth.{1} A Youth Conservation Corps, 15,000 to start;{2} half the wages of 40,000 in local public-service jobs;{3} a National Service Corps of volunteers;{4} the delinquency act extended three years. 700,000 young people out of school and out of work.{5} Hackett suggested a cabinet-level committee, the Attorney General its chairman and Richard Boone of the Ford Foundation its staff director; Boone organized a feasibility study, and the Attorney General brought his Cabinet colleagues to three Saturday-morning meetings.{6} Eunice Shriver had worried the President about it until he said: "Why don''t you call Bobby? See if Bobby could get it going. It''s not a bad idea." Bobby put Hackett on it.{7}'
+    n: 'Special Message to the Congress on the Nation''s Youth, [1963 Pub. Papers 164](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=222) (Feb. 14, 1963). [[w.sundquist-politics-and-policy]], 134 (the Youth Conservation Corps, 15,000 the first year); [[w.schlesinger-robert-kennedy-and-his]], 413–14 (in February 1963 the President recommended a national service corps, after Eunice Shriver''s urging, Hackett''s committee, three Saturday-morning cabinet meetings under the Attorney General and Boone''s feasibility study; the Senate passed the legislation in 1963, the House did not; not the day or the message); [[w.schlesinger-robert-kennedy-and-his]], 413. Names: Boone, Hackett, Robert Kennedy, Eunice Shriver, Kennedy.'
     src:
-      c: f89dfa42
+      c: de6dbcb7
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=222: 1, 2, 3, 4, 5'
         - 'w.sundquist-politics-and-policy 134: 2'
         - 'w.schlesinger-robert-kennedy-and-his 413–14: 4'
-    tags: [name:kennedy-john-f]
+        - 'w.schlesinger-robert-kennedy-and-his 413: 6, 7'
+    tags: [name:kennedy-john-f, name:richard-boone, name:shriver-eunice-kennedy, name:kennedy-robert-f, name:david-hackett]
     short: the youth employment message
     time_range:
       - 1963-02-14T14:00Z
@@ -3176,6 +3208,15 @@ entries:
     c: The draft proposed ending the polemic and public attacks, quoting Khrushchev at the SED congress ("Let time work"), and more tolerance and tact; a meeting of all the parties, prepared without haste, to strengthen unity and not to record divisions, as in the May 31, 1962 letter; bilateral talks with any party; and a high-level meeting of the two parties, its time and place to be agreed.
     n: 'The draft letter. [[w.prezidium-tsk-kpss-1954]], III, 449–51 (doc. 283.0.2); 1022 n.3 (three versions: the December draft, this one and the letter of Feb. 21). Made public: 2008. See [[cal.1963-02-21.soviet-union]]. The order: after [[cal.1963-02-14.china-polemic-2]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], III, 449). Names: Khrushchev. Check: the place.'
     tags: [name:khrushchev-nikita-s, polity:ussr, polity:prc]
+  - id: cal.1963-02-14.west-germany-3
+    when: Feb. 14, 1963
+    date: '1963-02-14'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: The Soviet film "Nine Days of One Year" of Mikhail Romm is shown in Bonn to an invited audience, its two leads present, under the cultural exchange.
+    n: '[[w.aapd-1961]], no. 335, 1379 n.14. Names: Romm.'
+    tags: [name:m-romm, a:place:bonn]
   - id: cal.1963-02-15.opinion-5
     when: Feb. 15
     date: '1963-02-15'
@@ -3483,6 +3524,17 @@ entries:
     c: 'Castro was also to hear that the Vatican had repeatedly sounded out diplomatic relations through intermediaries, and direct contacts had begun: relations would aid peace, draw Catholics from reactionary clergy and ease Communist–Catholic contact, though the Vatican might seek church terms Moscow would not give. The Church, Moscow argued, meant to survive and saw capitalism''s prospects as bleak. Pope John XXIII had sent Khrushchev a medal by a roundabout way, and bishops from France, Holland and Belgium drafted a Council resolution declaring war a crime.'
     n: 'The instructions, Annex 2. [[w.prezidium-tsk-kpss-1954]], III, 443–44 (doc. 282.0.5); 1021 nn.6, 8 (relations only in 1990; the medal not reported in the Soviet press). Made public: 2008. Names: Castro, John XXIII, Khrushchev.'
     tags: [name:castro-fidel, name:john-xxiii, name:khrushchev-nikita-s, polity:ussr, polity:cu, a:polity:va, a:place:moscow, a:polity:fr, a:polity:be]
+  - id: cal.1963-02-15.finland
+    when: Feb. 15
+    date: '1963-02-15'
+    place: helsinki
+    thread: finland
+    also: [east-germany, west-germany]
+    follows:
+      - cal.1962-11-06.finland
+    c: Böx reports that the GDR's head of trade mission now appears in the diplomatic list as envoy extraordinary and minister plenipotentiary, and that Finns take Thiele for the German envoy in charge of German political interests and Böx, as consul general, for a lesser post, which in the long run must upgrade the Zone; he proposes that his title be changed to ambassador, which Finland would welcome.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 401, 1732 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Böx, report of Feb. 15, 1963 (cited there). Names: Böx, Thiele. Check: the place.'
+    tags: [name:heinrich-box, name:wilhelm-thiele, a:polity:fi]
   - id: cal.1963-02-16.vietnam-hanoi
     when: Feb. 16
     date: '1963-02-16'
@@ -3980,7 +4032,7 @@ entries:
       - cal.1963-02-18.soviet-union-culture-2
     c: 'Khrushchev (draft) to Yevtushenko: the poet''s interviews abroad claim a political role and jar, and he must be flogged, not pushed over the edge; let his talent serve as Demyan Bedny''s did. ''Babi Yar'' spat in the Russian people''s face, making the crime theirs; Zionists chose him to revive the dead rat of national strife. The Black Hundreds were the tsar''s, against workers and students too, as in Gorky''s Mother, where Ukrainian and Russian stand together: class, not nation.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 606–08 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. Names: Khrushchev, Yevtushenko, Demyan Bedny, Gorky. Check: the place.'
-    tags: [name:khrushchev-nikita-s, name:yevtushenko, name:demyan-bedny, name:maxim-gorky, polity:ussr, a:place:gorky]
+    tags: [name:khrushchev-nikita-s, name:yevtushenko, name:demyan-bedny, name:maxim-gorky, polity:ussr]
   - id: cal.1963-02-18.soviet-union-culture-4
     when: Feb. 18
     date: '1963-02-18'
@@ -4326,6 +4378,14 @@ entries:
         - 'w.black-richard-m-nixon 444: ?'
         - 'via w.ambrose-nixon II, 18 n.14: all'
     tags: [name:nixon-richard-m, name:harlow-bryce-n, name:hess-stephen, a:polity:cu, a:polity:ussr]
+  - id: cal.1963-02-19.cuba
+    when: Feb. 19
+    date: '1963-02-19'
+    thread: cuba
+    also: [congress]
+    c: 'Kennedy considers a congressional study of how the Cuban problem was handled before 1961, to insulate himself from Republican criticism; Bundy dissuades him: "There would be the heaviest Republican pressure to extend the time frame up through our own period."'
+    n: '[[w.beschloss-crisis-years]], 146. To check: Bundy to Kennedy, Feb. 19, 1963, Kennedy Library (cited by [[w.beschloss-crisis-years]], 146). Names: Kennedy, Bundy. Check: Beschloss tells it in 1961, but the note dates Bundy''s memorandum Feb. 19, 1963.'
+    tags: [name:kennedy-john-f, name:bundy-mcgeorge, a:polity:cu]
   - id: cal.1963-02-20.africa
     when: Feb. 20
     date: '1963-02-20'
@@ -4861,6 +4921,25 @@ entries:
     c: Brewster introduces S. 876, letting the General Services Administrator convey land in Prince Georges County, Md., to the American National Red Cross.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Names: Brewster.'
     tags: [name:brewster-daniel-b]
+  - id: cal.1963-02-21.antisubversion-2
+    when: Feb. 21
+    date: '1963-02-21'
+    place: washington
+    thread: antisubversion
+    also: [intelligence, black-nationalism]
+    c: 'Baumgardner tells Sullivan that the Department already has all the facts on the Nation of Islam: "it appears the Department is trying to get the Bureau to do the Department''s work."'
+    n: '[[w.sen-church-final-report-book-iii]], 478 n.406. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: F. J. Baumgardner to W. C. Sullivan, memorandum, Feb. 21, 1963 (cited by [[w.sen-church-final-report-book-iii]], 478 n.406). Names: F. J. Baumgardner, William C. Sullivan. Check: the place.'
+    tags: [name:sullivan-william-c, name:f-j-baumgardner]
+  - id: cal.1963-02-21.intelligence
+    when: Feb. 21
+    date: '1963-02-21'
+    place: new-york-city
+    thread: intelligence
+    follows:
+      - cal.1962-12-12.intelligence
+    c: The Latin American part of the CIA's coverage, "Hunter-Vince," begins screening and opening New York mail; it is suspended on Mar. 19.
+    n: '[[w.sen-church-final-report-book-iii]], 631, 635. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. R. Wannall to W. C. Sullivan, memorandum, Mar. 27, 1963 (cited by [[w.sen-church-final-report-book-iii]], 635 n.355). Check: the source of the dates; the report gives no footnote for them.'
+    tags: [a:place:new-york-city]
   - id: cal.1963-02-22.china-leadership
     when: Feb. 22
     date: '1963-02-22'
@@ -6352,6 +6431,16 @@ entries:
     c: 'Tuch, a USIA specialist on Soviet affairs, to Murrow: at the mid-term talks on the 1962–63 exchange agreement the USIA voiced complete dissatisfaction with Soviet performance but got no particular encouragement that the Soviets will do better.'
     n: '[FRUS 1961–63, XXV, doc. 134](https://history.state.gov/historicaldocuments/frus1961-63v25/d134) (editorial note). Made public: FRUS 1961–63, XXV (2001). To check: Washington National Records Center, RG 306, USIA Files: FRC 72 A 5121, Field-Soviet Bloc/63 (cited by FRUS 1961–63, XXV, doc. 134). See [[cal.1962-03-08.soviet-union]]. Names: Tuch, Murrow. Check: the place, taken from the government.'
     tags: [name:tuch-hans-n, name:murrow-edward-r]
+  - id: cal.1963-02-27.soviet-union-leadership
+    when: Feb. 27
+    date: '1963-02-27'
+    place: moscow
+    thread: soviet-union-leadership
+    perhaps:
+      - cal.1963-02-27.soviet-union
+    c: Khrushchev thanks his electoral constituents in Moscow for "having gathered here, if I might put it this way, to strengthen my morale."
+    n: '[[w.taubman-khrushchev]], 585. To check: *Pravda*, Feb. 28, 1963, 3 (cited by [[w.taubman-khrushchev]], 585 n.35). Names: Khrushchev. Check: the day: the book gives no day; *Pravda* printed it Feb. 28.'
+    tags: [name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1963-02-28.voting-rights
     when: Feb. 28
     date: '1963-02-28'
@@ -7713,6 +7802,22 @@ entries:
     c: King asks the Justice Department to brief him on O'Dell's background, apparently after the newspaper stories from the FBI's campaign. Marshall notes he "had been in touch with the Attorney General on this matter and is anxious to have it handled as soon as possible"; later in the month he speaks with King about severing his ties with Levison and O'Dell.
     n: '[[w.sen-church-final-report-book-iii]], 96. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Rosen to Belmont, memorandum, Feb. 4, 1963 (cited by [[w.sen-church-final-report-book-iii]], 96). Names: King, O''Dell, Burke Marshall, Robert Kennedy, Levison. Check: the day.'
     tags: [name:king-martin-luther-jr, name:odell-jack-h, name:marshall-burke, name:kennedy-robert-f, name:levison-stanley-d, ok:fields-at]
+  - id: cal.1963-02.soviet-union-leadership
+    when: Feb.
+    date: 1963-02
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-ideology]
+    c: The commission on Stalin's crimes under Shvernik, formed in 1961, reports to the party leadership that all the leaders purged from the late 1930s on were entirely innocent; its scathing conclusions lead to no further action.
+    n: '[[w.taubman-khrushchev]], 582. Made public: [[w.taubman-khrushchev]], 582 (2003). To check: excerpts from the Shvernik Commission report, "Massovyye repressii opravdany byt'' ne mogut", 117–22 (cited by [[w.taubman-khrushchev]], 582 n.21). Names: Shvernik, Stalin.'
+    tags: [name:shvernik-nikolai-m, name:stalin-joseph]
+  - id: cal.1963-02-28.soviet-union
+    when: By Feb. 28
+    date: '1963-02-28'
+    thread: soviet-union
+    c: 'Khrushchev says that political advertising in America is noisy and theatrical: "Into the head of the poor voter, around the clock from morning to night, pour torrents of television speeches by representatives of a donkey or an elephant."'
+    n: '[[w.beschloss-crisis-years]], 31. To check: *Pravda*, Feb. 28, 1963 (cited by [[w.beschloss-crisis-years]], 729). Names: Khrushchev. Check: the day of the speech; the date is *Pravda*''s.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1963-02-28.mali
     when: Feb. 28
     date: '1963-02-28'
@@ -7724,3 +7829,15 @@ entries:
     c: France and Mali sign an exchange of letters at Bamako, closing the monetary negotiations.
     n: '[[w.ddf-1962]], II, no. 31, 100 n.2. Made public: [[w.ddf-1962]] (1999).'
     tags: [a:polity:fr, a:polity:ml, a:place:bamako]
+  - id: cal.1963-02.intelligence
+    when: Feb., by
+    date: 1963-02
+    at: before 1963-02-28
+    place:
+      - washington
+    thread: intelligence
+    follows:
+      - cal.1962-04-13.intelligence
+    c: By February 1963 FBI headquarters has ended the mail-opening Survey No. 1 in Los Angeles after thirteen months, Seattle after seventeen, Boston after a year and Detroit after four, for "unproductivity and manpower needs." It runs on in New York and Washington, praised in annual evaluations.
+    n: '[[w.sen-church-final-report-book-iii]], 641, 652. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. A. Branigan to W. C. Sullivan, memorandum, Apr. 8, 1964 (cited by [[w.sen-church-final-report-book-iii]], 641 n.373).'
+    tags: [a:place:los-angeles, a:place:seattle, a:place:boston, a:place:detroit, a:place:new-york-city, a:place:washington]

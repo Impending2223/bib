@@ -1208,6 +1208,16 @@ entries:
       - 1965-04-02T07:00Z
       - 1965-04-02T11:00Z
     time_zone: Europe/Moscow
+  - id: cal.1965-04-02.testing
+    when: Apr. 2
+    date: '1965-04-02'
+    place: washington
+    thread: testing
+    follows:
+      - cal.1965-03-17.testing
+    c: McGeorge Bundy tells Seaborg that Johnson has approved all the fourth-quarter tests.
+    n: '[FRUS 1964–68, XI, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v11/d29). Made public: FRUS 1964–68, XI (1997). Names: Bundy, Seaborg, Johnson. Check: the place.'
+    tags: [name:bundy-mcgeorge, name:seaborg-glenn-t, name:johnson-lyndon-b]
   - id: cal.1965-04-03.laos
     when: Apr. 3
     date: '1965-04-03'
@@ -2520,7 +2530,7 @@ entries:
     thread: intelligence
     also: [king, civil-rights-the-executive]
     c: About this day Katzenbach sends the White House a proposed presidential directive to all federal agencies on electronic surveillance.
-    n: '[[w.sen-church-final-report-book-iii]], 114 (the report: "one week later," after Mar. 30, 1965). Made public: the Church Committee''s final report, bk. III, Apr. 1976. Names: Katzenbach. Check: the day.'
+    n: '[[w.sen-church-final-report-book-iii]], 114 (the report: "one week later," after Mar. 30, 1965); [[w.sen-church-final-report-book-iii]], 286. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Check: [[w.sen-church-final-report-book-iii]], 286, gives Apr. 8 for Katzenbach''s sending of the draft. Names: Katzenbach. Check: the day.'
     tags: [name:katzenbach-nicholas]
   - id: cal.1965-04-06.soviet-union-leadership-2
     when: Apr. 6
@@ -5541,6 +5551,15 @@ entries:
       - 1965-04-14T06:30Z
       - 1965-04-14T19:15Z
     time_zone: Europe/Moscow
+  - id: cal.1965-04-14.trade
+    when: Apr. 14, 1965
+    date: '1965-04-14'
+    thread: trade
+    also: [economy]
+    follows:
+      - cal.1964-06-24.trade
+    c: The Tariff Commission's investigation of the flatware escape clause is completed.
+    n: '[FRUS 1964–68, VIII, doc. 237](https://history.state.gov/historicaldocuments/frus1964-68v08/d237) (n.4; reported as TC Publication 152).'
   - id: cal.1965-04-15.south-asia
     when: Apr. 15
     date: '1965-04-15'
@@ -5816,9 +5835,29 @@ entries:
     date: '1965-04-15'
     thread: intelligence
     also: [civil-rights-organizations]
-    c: The New York FBI office reports the names of all NAACP national officers and board members and summarizes their political associations back to the 1940s.
-    n: '[[w.sen-church-final-report-book-ii]], 180. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: New York Field Office to FBI headquarters, Apr. 15, 1965 (cited by [[w.sen-church-final-report-book-ii]], 180 n.73). Check: the year; the report''s text gives 1966. Check: the report''s text puts the New York report in 1966; its note dates the memorandum Apr. 15, 1965.'
+    c: The New York FBI office reports the names of all NAACP national officers and board members and summarizes their political associations back to the 1940s.{1} It draws on sixteen informants and sources, adds what FBI files hold of subversive associations, mostly from the 1940s, and goes to military intelligence.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 180; [[w.sen-church-final-report-book-iii]], 483 n.432. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: New York Field Office to FBI headquarters, Apr. 15, 1965 (cited by [[w.sen-church-final-report-book-ii]], 180 n.73). Check: the year; the report''s text gives 1966. Check: the report''s text puts the New York report in 1966; its note dates the memorandum Apr. 15, 1965.'
+    src:
+      c: b8edd1b3
+      rows:
+        - 'w.sen-church-final-report-book-ii 180: 1'
+        - 'w.sen-church-final-report-book-iii 483 n.432: 2'
+        - 'via w.sen-church-final-report-book-iii 483 n.432: 2'
     tags: [ok:fields-place, a:place:new-york-city]
+  - id: cal.1965-04-15.intelligence-2
+    when: Apr. 15
+    date: '1965-04-15'
+    place: detroit
+    thread: intelligence
+    also: [civil-rights-organizations]
+    c: The FBI's Detroit office relies on six informants to "follow and report on all efforts by the Communist Party to infiltrate the NAACP."
+    n: '[[w.sen-church-final-report-book-iii]], 483 n.431. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Detroit Field Office to FBI Headquarters, memorandum, Apr. 15, 1965 (cited by [[w.sen-church-final-report-book-iii]], 483 n.431).'
+    src:
+      c: de6e12ad
+      rows:
+        - 'w.sen-church-final-report-book-iii 483 n.431: all'
+        - 'via w.sen-church-final-report-book-iii 483 n.431: all'
+    tags: [a:place:detroit]
   - id: cal.1965-04-16.opinion
     when: Apr. 16
     date: '1965-04-16'
@@ -7058,7 +7097,7 @@ entries:
     place: washington
     thread: intelligence
     c: Hoover asks Katzenbach for a wiretap on the editor of an anti-communist newsletter, who had written a book in 1964 alleging personal impropriety by Robert Kennedy, over possible "leaks" of FBI loyalty-security investigations of officials, publication of which is "a danger to the internal security"; Katzenbach authorizes it.
-    n: '[[w.sen-church-final-report-book-ii]], 65; [[w.sen-church-final-report-book-ii]], 201 n.91; [[w.sen-church-final-report-book-ii]], 227 n.8. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Katzenbach, memorandum, Apr. 19, 1965 (cited by [[w.sen-church-final-report-book-ii]], 65). Names: Hoover, Katzenbach, Robert Kennedy. Check: the place.'
+    n: '[[w.sen-church-final-report-book-ii]], 65; [[w.sen-church-final-report-book-ii]], 201 n.91; [[w.sen-church-final-report-book-ii]], 227 n.8; [[w.sen-church-final-report-book-iii]], 323. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Katzenbach, memorandum, Apr. 19, 1965 (cited by [[w.sen-church-final-report-book-ii]], 65). Names: Hoover, Katzenbach, Robert Kennedy. Check: the place.'
     tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:kennedy-robert-f]
   - id: cal.1965-04-20.vietnam
     when: Apr. 20
@@ -8651,8 +8690,22 @@ entries:
     place: washington
     thread: intelligence
     c: 'CIA memorandum: Thomas Karamessines wants study of suspending the New York mail opening, in part or whole, while Senator Long''s subcommittee investigates mail covers. Told that Chief Postal Inspector Montague thinks the inquiry will "soon cool off," the CIA continues. It briefly weighs informing Postmaster General Gronouski and drops it "in view of various statements by Gronouski before this subcommittee."'
-    n: '[[w.sen-church-final-report-book-ii]], 149, 152–53; [[w.sen-church-final-report-book-ii]], 286 n.81. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Blind memorandum from "CIA Officer," Apr. 23, 1965 (cited by [[w.sen-church-final-report-book-ii]], 153 n.76); John A. Gronouski, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 44 (cited by [[w.sen-church-final-report-book-ii]], 149 n.55). Names: Karamessines, Long, Montague, Gronouski. Check: the place.'
+    n: '[[w.sen-church-final-report-book-ii]], 149, 152–53; [[w.sen-church-final-report-book-ii]], 286 n.81; [[w.sen-church-final-report-book-iii]], 588, 609. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Blind memorandum from "CIA Officer," Apr. 23, 1965 (cited by [[w.sen-church-final-report-book-ii]], 153 n.76); John A. Gronouski, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 44 (cited by [[w.sen-church-final-report-book-ii]], 149 n.55). Names: Karamessines, Long, Montague, Gronouski. Check: the place.'
     tags: [name:karamessines-thomas-h, name:long-edward-v, name:montague-henry-b, name:gronouski-john-a, a:place:new-york-city]
+  - id: cal.1965-04-23.intelligence-2
+    when: Apr. 23
+    date: '1965-04-23'
+    place: washington
+    thread: intelligence
+    part_of: cal.1965-04-23.intelligence
+    c: Karamessines, after the CIA drops informing Postmaster General Gronouski, suggests that the President would be more inclined to go along with the New York project, and instructs that arrangements be made to tell him through McGeorge Bundy after the Long subcommittee ends its inquiry, which cools in 1966.{1} This is apparently not done;{2} Bundy later does not recall being told.{3}
+    n: '[[w.sen-church-final-report-book-iii]], 588, 595, 609. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA officer, memorandum "for the Files," Apr. 23, 1965 (cited by [[w.sen-church-final-report-book-iii]], 595 nn.139-140); Senate Select Committee staff summary of McGeorge Bundy interview, Apr. 19, 1976 (cited by [[w.sen-church-final-report-book-iii]], 595 n.140a); Richard Helms, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 115; Thomas Karamessines, testimony, Oct. 8, 1975, 7 (cited by [[w.sen-church-final-report-book-iii]], 595 n.141). Names: Karamessines, Gronouski, Bundy, Long, Johnson. Check: the month; the report says "September 1965" for the consideration of Gronouski, the memorandum is Apr. 23. Check: the place.'
+    src:
+      c: 6fcf2905
+      rows:
+        - 'w.sen-church-final-report-book-iii 588, 595, 609: 1, 2, 3'
+        - 'via w.sen-church-final-report-book-iii 595 n.141: 2'
+    tags: [name:karamessines-thomas-h, name:gronouski-john-a, name:bundy-mcgeorge, name:long-edward-v, name:johnson-lyndon-b, a:place:new-york-city]
   - id: cal.1965-04-24.latin-america
     when: Apr. 24
     date: '1965-04-24'
@@ -10200,14 +10253,16 @@ entries:
     also: [war-opposition, students]
     follows:
       - cal.1965-04.intelligence-3
-    c: Hoover tells his associates the Bureau may not be able to "technically state" SDS is "an actual communist organization," but wants "a good, strong memorandum" stressing Communist influence, saying Johnson is "quite concerned" and wants "prompt and quick action."
-    n: '[[w.sen-church-final-report-book-ii]], 251 & n.154. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover, memorandum, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-ii]], 251 & n.154). Names: Hoover, Johnson.'
+    c: Hoover tells his associates the Bureau may not be able to "technically state" SDS is "an actual communist organization," but wants "a good, strong memorandum" stressing Communist influence, saying Johnson is "quite concerned" and wants "prompt and quick action."{1} He orders a memorandum on the demonstrations for officials to use publicly, uncovering no informants, citing Berkeley and Ohio State, and urges that SDS be penetrated as the Klan and the Communist Party are.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 251 & n.154; [[w.sen-church-final-report-book-iii]], 485 n.439. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover, memorandum, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-ii]], 251 & n.154). Names: Hoover, Johnson.'
     src:
-      c: ca5c4538
+      c: c622e407
       rows:
-        - 'w.sen-church-final-report-book-ii 251 & n.154: all'
-        - 'via w.sen-church-final-report-book-ii 251 n.154: all'
-    tags: [name:hoover-j-edgar, name:johnson-lyndon-b]
+        - 'w.sen-church-final-report-book-ii 251 & n.154: 1'
+        - 'via w.sen-church-final-report-book-ii 251 n.154: 1'
+        - 'w.sen-church-final-report-book-iii 485 n.439: 2'
+        - 'via w.sen-church-final-report-book-iii 485 n.439: 2'
+    tags: [name:hoover-j-edgar, name:johnson-lyndon-b, a:place:berkeley, a:place:ohio]
   - id: cal.1965-04-28.intelligence-2
     when: Apr. 28
     date: '1965-04-28'
@@ -10216,18 +10271,19 @@ entries:
     also: [war-opposition]
     follows:
       - cal.1965-04-28.intelligence
-    c: Hoover sends McGeorge Bundy an eight-page memorandum, "Communist Activities Relative to United States Policy on Vietnam," on the Communist Party's attempts to "encourage" dissent, "a crescendo of criticism"; in two and a half sentences it says most demonstrators are not Party members and the decisions are not Communist.
-    n: '[[w.sen-church-final-report-book-ii]], 251–52 & n.155. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover to McGeorge Bundy, letter, Apr. 28, 1965, with FBI memorandum (cited by [[w.sen-church-final-report-book-ii]], 251–52 & n.155). Names: Hoover, McGeorge Bundy.'
+    c: Hoover sends McGeorge Bundy an eight-page memorandum, "Communist Activities Relative to United States Policy on Vietnam," on the Communist Party's attempts to "encourage" dissent, "a crescendo of criticism"; in two and a half sentences it says most demonstrators are not Party members and the decisions are not Communist.{1} It counts only the W. E. B. DuBois Clubs as also significantly influenced, says a demonstration of some 15,000 in Washington "was not communist instituted, dominated or controlled", and notes members at a vigil at the LBJ ranch.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 251–52 & n.155; [[w.sen-church-final-report-book-iii]], 485 n.440. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover to McGeorge Bundy, letter, Apr. 28, 1965, with FBI memorandum (cited by [[w.sen-church-final-report-book-ii]], 251–52 & n.155). Names: Hoover, McGeorge Bundy.'
     src:
-      c: 0e2b462f
+      c: 8c775234
       rows:
-        - 'w.sen-church-final-report-book-ii 251–52 & n.155: all'
-        - 'via w.sen-church-final-report-book-ii 251 n.155: all'
+        - 'w.sen-church-final-report-book-ii 251–52 & n.155: 1'
+        - 'via w.sen-church-final-report-book-ii 251 n.155: 1'
+        - 'w.sen-church-final-report-book-iii 485 n.440: 2'
     gloss:
       title: Commentary
       text:
         - 'Church Committee (1976): the Bureau made Communist efforts sound like Communist success, and the exaggeration could only have reinforced Johnson''s tendency, shared by Nixon, to discount dissent against the war as "Communist inspired" ([[w.sen-church-final-report-book-ii]], 251–52).'
-    tags: [name:hoover-j-edgar, name:bundy-mcgeorge, a:polity:us]
+    tags: [name:hoover-j-edgar, name:bundy-mcgeorge, a:polity:us, a:place:washington]
   - id: cal.1965-04-29.africa
     when: Apr. 29
     date: '1965-04-29'
@@ -11852,7 +11908,7 @@ entries:
     place: towson
     thread: maryland
     also: [open-housing]
-    c: Agnew says he might accept a law requiring developers to open large new subdivisions "over a certain size" to minorities, but opposes forcing an individual owner to sell; he is "very much in favor of open housing voluntarily achieved."
+    c: Agnew says he might accept a law requiring developers to open large new subdivisions "over a certain size" to minorities, but opposes forcing an individual owner to sell; at one point he says he is "very much in favor of open housing voluntarily achieved."
     n: '[[w.witcover-white-knight]], 109. Names: Agnew.'
     tags: [name:agnew-spiro-t, state:md]
   - id: cal.1965-04.soviet-union-7
@@ -11969,8 +12025,13 @@ entries:
     place: washington
     thread: intelligence
     also: [students]
-    c: 'Hoover orders intensified coverage of SDS, so that the Bureau "have proper coverage similar to what we have ... [on] the Communist Party": it leads to large-scale infiltration of chapters, "interviewing" of members and supporters, and closer arrangements with campus police and administrators.'
-    n: '[[w.churchill-cointelpro-papers]], 172. To check: *Intelligence Activities and the Rights of Americans*, Book III, 249, 487–90 (cited by [[w.churchill-cointelpro-papers]], 370 n.49). Names: Hoover.'
+    c: 'Hoover orders intensified coverage of SDS, so that the Bureau "have proper coverage similar to what we have ... [on] the Communist Party": it leads to large-scale infiltration of chapters, "interviewing" of members and supporters, and closer arrangements with campus police and administrators.{1}'
+    n: '[[w.churchill-cointelpro-papers]], 172; [[w.sen-church-final-report-book-iii]], 485 n.439. To check: *Intelligence Activities and the Rights of Americans*, Book III, 249, 487–90 (cited by [[w.churchill-cointelpro-papers]], 370 n.49). Names: Hoover.'
+    src:
+      c: 379597f8
+      rows:
+        - 'w.churchill-cointelpro-papers 172: 1'
+        - 'w.sen-church-final-report-book-iii 485 n.439: 1'
     tags: [name:hoover-j-edgar]
   - id: cal.1965-04.soviet-union-6
     when: Apr.
@@ -11994,17 +12055,45 @@ entries:
         - 'w.black-richard-m-nixon 473: ?'
         - 'via w.ambrose-nixon II, 65 n.19: 2, 5'
     tags: [name:nixon-richard-m, name:khrushchev-nikita-s, ok:fields-time, a:polity:fi, a:place:moscow, a:polity:ca]
+  - id: cal.1965-04.press
+    when: Apr.
+    date: 1965-04
+    thread: press
+    also: [robert-kennedy]
+    c: '*Esquire*, "Robert''s Character", by Patrick Anderson, once information officer of the delinquency committee: Robert Kennedy applying guerrilla warfare''s techniques to intergovernmental relations; at the Dunbar High pool, curt to a city recreation official over a shallow end too deep for small children, then moving among hundreds of black children who run after him, no reporters along: "I saw him, within the space of ten minutes, at his very best and very worst."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 414–15, 434. To check: Patrick Anderson, ''Robert’s Character'', *Esquire*, Apr. 1965 (cited by [[w.schlesinger-robert-kennedy-and-his]], 414 n.112). Names: Anderson, Robert Kennedy.'
+    tags: [name:patrick-anderson, name:kennedy-robert-f]
   - id: cal.1965-04.intelligence-3
     when: Apr.
     date: 1965-04
     place: washington
     thread: intelligence
     also: [war-opposition, students]
-    c: In a meeting before Apr. 28, Johnson tells Hoover of his "concern over the anti-Vietnam situation" and says, by Hoover's account, that he has "no doubt" that Communists are "behind the disturbances";{1} Hoover agrees, telling him that SDS, planning demonstrations in eighty-five cities, is "largely infiltrated by communists."{2}
-    n: '[[w.sen-church-final-report-book-ii]], 251 & nn.152-153. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover, memoranda, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-ii]], 251 & nn.152-153). Names: Johnson, Hoover. Check: the day of the meeting, in April.'
+    c: In a meeting before Apr. 28, Johnson tells Hoover of his "concern over the anti-Vietnam situation" and says, by Hoover's account, that he has "no doubt" that Communists are "behind the disturbances";{1} Hoover agrees, telling him that SDS, planning demonstrations in eighty-five cities, is "largely infiltrated by communists."{2} By that account Johnson cites a McCone letter on Hanoi's and Peking's hopes for American agitation and asks Hoover to brief at least two Senators and two Congressmen; Hoover dates the planned demonstrations May 3–9 and promises a memorandum on SDS.{3}
+    n: '[[w.sen-church-final-report-book-ii]], 251 & nn.152-153; [[w.sen-church-final-report-book-iii]], 484 n.439. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover, memoranda, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-ii]], 251 & nn.152-153). Names: Johnson, Hoover. Check: the day of the meeting, in April.'
     src:
-      c: 385e80b0
+      c: 72c32cc3
       rows:
         - 'w.sen-church-final-report-book-ii 251 & nn.152-153: 1, 2'
         - 'via w.sen-church-final-report-book-ii 251 n.153: 2'
-    tags: [name:johnson-lyndon-b, name:hoover-j-edgar]
+        - 'w.sen-church-final-report-book-iii 484 n.439: 3'
+        - 'via w.sen-church-final-report-book-iii 485 n.439: 3'
+    tags: [name:johnson-lyndon-b, name:hoover-j-edgar, a:place:hanoi, a:place:peking]
+  - id: cal.1965-04-30.intelligence-2
+    when: By Apr. 30
+    date: '1965-04-30'
+    place: new-york-city
+    thread: intelligence
+    also: [antisubversion, war-opposition]
+    c: The FBI has photographed, in burglaries of the Socialist Workers Party's national offices, reports on the party's part in a march on Washington against the Vietnam War. In a single operation it photographs as many as 220 documents, regularly over 100; its burglaries also yield members' publishing plans, finances, foreign travel, legal strategy and party quarrels.
+    n: '[[w.sen-church-final-report-book-iii]], 364. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, Apr. 30, 1965 (cited by [[w.sen-church-final-report-book-iii]], 364 n.61, 65); FBI Headquarters to New York Field Office, July 10, 1964; May 14 and July 16, 1965 (cited by [[w.sen-church-final-report-book-iii]], 364 n.64).'
+    tags: [a:place:washington]
+  - id: cal.1965-04.intelligence-2
+    when: Apr.
+    date: 1965-04
+    place: washington
+    thread: intelligence
+    also: [vietnam, war-opposition]
+    c: McGeorge Bundy, the President's national security assistant, asks the FBI for information on the Communist role in criticism of American policy in Vietnam. Hoover meets Johnson on the matter the next day.
+    n: '[[w.sen-church-final-report-book-iii]], 483 n.439. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Edgar Hoover, memorandum, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-iii]], 483–84 n.439). Names: McGeorge Bundy, J. Edgar Hoover, Lyndon B. Johnson. Check: the day; Hoover''s account is of Apr. 28. Check: the place.'
+    tags: [name:hoover-j-edgar, name:johnson-lyndon-b, name:bundy-mcgeorge]
