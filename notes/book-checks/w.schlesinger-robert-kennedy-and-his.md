@@ -981,3 +981,43 @@ The list: the units of these pages that are neither told, already in, nor among 
 - p. 436: the Shah's twenty students, Robert Kennedy's consulting Douglas, the FBI report: no date on the page (Douglas, Greene interview, Nov. 13, 1969).
 - p. 436: Keating's later demarche to the Department to entrench Frances Knight: no date on the page.
 - pp. 449, 451: "Who ever believed in the missile gap?"; Bruno on the Kennedys' hatred of military pageants; LeMay's sessions with the President; Robert Kennedy's affection for McNamara: no date on the page.
+
+## The rows passed over, read again, fifth run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-5`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on p. 474). The text layer. The calendar was searched by words and dates over `lists/cal/`, and each new id put to `./bib dupes`. Line numbers are the old rows above. First batch, pp. 474-497:
+
+| old rows | page | what came of them |
+|---|---|---|
+| 437, 622 | 474 | new `cal.1962-01-19.intelligence`, `cal.1962-01-17.intelligence`, `cal.1969-10-22.robert-kennedy` (Taylor) |
+| 313, 439 | 478-79 | added to `cal.1962-01.cuba` (Task Force W), `cal.1962-03-14.cuba`; new `cal.1962.cuba-5` (Lansdale, Harvey), `cal.1962-10.cuba-7`; Martin interview added to `cal.1964-04-30.robert-kennedy`; cited to `cal.1962-04-10.cuba-3` (it has the Apr. 10 protest), `cal.1962-10-16.cuba`, `cal.1962-10.cuba` |
+| 623, 624 | 489-90 | Nasser added to `cal.1961-03-01.congo` (Check: the letter's date); cited to `cal.1963-08-16.cuba`, `cal.1962-08-11.cuba`, `cal.1962-05-14.cuba-2`, `cal.1967-03.cuba` |
+| 314 | 491-92 | already `cal.1961-05.latin-america-3`; RFK's notes added to `cal.1961-06-01.latin-america-dominican-republic` |
+| 315 | 492-93 | new `cal.1961.cuba-8` (Smathers; `perhaps` the lawn talk) |
+| 625 | 494 | Anderson added to `cal.1967-03-07.cuba`; Kennedy's answer to `cal.1967-03-04.robert-kennedy-3`; new `cal.1965.latin-america-peru-2`; the calls added to `cal.1961-11-07.transition-and-staff` |
+| 624 | 493-95 | Giancana's surveillance and suit: a lead; cited to `cal.1962-04-10.crime-and-hijacking-maheu`, `cal.1962-05-09.crime-and-hijacking-maheu` |
+| 363 | 496 | new `cal.1963-10-28.white-house`, `cal.1963.white-house-2`; the Inspector General's sentence added to `cal.1967-05-23.cuba` |
+| 627 | 497 | already in; cited to `cal.1962-08-10.cuba-2`, `cal.1962-08-13.cuba`, `-2` |
+
+Every "a duplicate of" entry and every same-month entry patch-check named was looked at and is distinct: `cal.1961.cuba-bay-of-pigs-2`, `.jobs-and-wages-9`, `.economy-4`, `.congress-2`, `.civil-rights-bill`, `.cuba` to `-7`; `cal.1962.china-leadership-67`, `.china-economy-3`, `.china-agriculture-5`, `.elections-1962-11`, `.governors-pa-2`, `.cuba` to `-4`; `cal.1963.crime-and-hijacking-6`, `-11`, `.jobs-and-wages-3`, `.testing`, `.white-house`; `cal.1965.press-and-broadcasting-2`, `.latin-america-peru`; `cal.1962-10.cuba` to `-6`.
+
+Witnesses: new rows in `inbox/witnesses/`, none read; edges added to the by-work file, books with cards by their cards. New people row: `ramon-orozco`.
+
+## Passed over (the rows read again, fifth run)
+
+The list: the units of these pages that are neither told, already in, nor among the leads, found by going through each page again.
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 474 | 1978 | Schlesinger's judgment of McCone as an able executive and detached analyst | outside the span |
+| 478 n.* | 1972, 1975 | Martinez and Watergate; "Your CO was like your priest" (Harper's) | outside the span |
+| 478 | 1947, 1955-56 | Harvey fired by Hoover; the Berlin tunnel | outside the span |
+| 479 | 1975, 1976-12 | Branch and Crile on the difficulties of control; Lansdale on the temptation to use equipment | outside the span |
+| 489, 497 | 1975 | testimony of Helms, Harvey, Houston, Lansdale and McNamara on who was told | outside the span |
+| 494 | 1975, 1977 | William Campbell and Judith Exner on her role; Hersh's report | outside the span |
+| 495-96 | 1976 | Hundley, Lawford, Williams and Sinatra, later | outside the span |
+
+## Leads (the rows read again, fifth run)
+
+- p. 474: Ethel Kennedy's daily comfort through the fatal illness of McCone's wife: no date on the page.
+- p. 478: Hunt says Bissell offered him Task Force W and he declined: no year on the page (Hunt, *Give Us This Day*).
+- p. 495: Giancana under heavy FBI surveillance, his message to Robert Kennedy by Charles English, his suit and the judge's order, immunity, contempt, prison, Cuernavaca; "I'm working for the government" to Edward Bennett Williams: no year on the page (Gage, *New York Times*, Apr. 13-14, 1976).
