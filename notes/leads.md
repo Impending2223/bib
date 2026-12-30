@@ -7625,3 +7625,9 @@ Open questions:
 - `cal.1962-01-31.thailand`: the day and the telegram's number are matched from two notes.
 - `cal.1962-02-07.vietnam-macv-2`: that Harkins's promotion went to the Senate on Feb. 8 as planned is not yet read.
 - `cal.1962-02-07.united-nations-2`: whether Truman held the Kansas City press conference.
+
+## Cankao xiaoxi, Mar. 20 and 22, 1960 (ckxx-1960-03-20, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-20-sonnet.md)
+
+- National: the record of Khrushchev's letter that reached Eisenhower on Mar. 8 and of the answer, told from the New York Herald Tribune and news agencies (`cal.1960-03-19.soviet-union`).
+- Foreign: the originals behind the digests, none read: Rodong Sinmun, Mar. 6; Asahi Shimbun, evening, Mar. 4; Asahi Journal, Mar. 20; Frankfurter Allgemeine, Mar. 8; Foreign Report, Feb. 25 and Mar. 10; Combat, Mar. 5-6; El Siglo, Jan. 4; Blitz; Al-Akhbar of Beirut, Mar. 5; Harian Rakjat (Aidit's message).
+- Foreign: full names of the Lok Sabha speakers, of the West Bengal leader Chatterjee, and Latin forms for those the pages give only in Chinese (Libya's director of information, the governor of Kratie, the villages and peoples of the Pianma area).
