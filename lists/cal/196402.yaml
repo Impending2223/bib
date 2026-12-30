@@ -2432,13 +2432,18 @@ entries:
     also: [robert-kennedy, press]
     perhaps:
       - cal.1964-02-04.king
-    c: 'Mohr to DeLoach, on Guthman: a reporter is preparing an article on King''s alleged Communist ties; Guthman worries at an apparent FBI leak and says Kennedy had hoped there would be none. Mohr infers that Guthman means Kennedy''s own defense of King before Congress would hurt his political future. Told there had been no leak, Guthman says he has no proof; he says Kennedy does not worry what exposure would do to him, only about protecting FBI sources. Hoover: "There has never been such solicitude in the past."{1} By Guthman''s later testimony, Justice suspects the FBI of the leak, the matter of King''s adviser being closely held; Robert Kennedy is somewhat displeased, and Guthman''s concern is to protect FBI sources.{2}'
+    c: 'Mohr to DeLoach, on Guthman: a reporter is preparing an article on King''s alleged Communist ties; Guthman worries at an apparent FBI leak and says Kennedy had hoped there would be none. Mohr infers that Guthman means Kennedy''s own defense of King before Congress would hurt his political future.{3} Told there had been no leak, Guthman says he has no proof;{4} he says Kennedy does not worry what exposure would do to him, only about protecting FBI sources. Hoover: "There has never been such solicitude in the past."{5} By Guthman''s later testimony, Justice suspects the FBI of the leak, the matter of King''s adviser being closely held; Robert Kennedy is somewhat displeased, and Guthman''s concern is to protect FBI sources.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.sen-church-final-report-book-iii]], 148–49 (the report''s text names Mohr of the Domestic Intelligence Division); [[w.sen-church-final-report-book-iii]], 149. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: John Mohr to Cartha DeLoach, Feb. 5, 1964, quoted (cited by [[w.sen-church-final-report-book-iii]], 148–49). Names: Mohr, Guthman, DeLoach, Robert Kennedy, Hoover, King. Check: the place.'
     src:
       c: ba1f0d87
       rows:
         - 'w.sen-church-final-report-book-iii 148–49: ?'
         - 'w.sen-church-final-report-book-iii 149: 2'
+        - 'via w.sen-church-final-report-book-iii 149 n.299: 4'
     gloss:
       title: Commentary
       text:
@@ -7344,6 +7349,14 @@ entries:
     c: Ethiopia's Minister of Information says Haile Selassie has ordered Ethiopian forces not to counterattack into Somali territory despite attacks on them; should "necessities of military action" force them over the border they would soon return, and if Somali forces persisted in aggression the situation would be quite different.
     n: '[FRUS 1964–68, XXIV, doc. 281](https://history.state.gov/historicaldocuments/frus1964-68v24/d281) (points 4 and 6, as State quotes it). Names: Haile Selassie. Check: the place, taken as the government''s capital.'
     tags: [name:haile-selassie-i, a:polity:et, a:polity:so]
+  - id: cal.1964-02-10.intelligence-5
+    when: By Feb. 10
+    date: '1964-02-10'
+    place: new-york-city
+    thread: intelligence
+    also: [antisubversion, elections-1964]
+    c: The FBI has photographed, in burglaries of the Socialist Workers Party's national offices, voluminous letters from many areas on getting the party on the 1964 Presidential ballot.
+    n: '[[w.sen-church-final-report-book-iii]], 364. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, Feb. 10, 1964 (cited by [[w.sen-church-final-report-book-iii]], 364 n.58).'
   - id: cal.1964-02-11.school-aid
     when: Feb. 11
     date: '1964-02-11'
@@ -11076,14 +11089,19 @@ entries:
     date: '1964-02-17'
     place: washington
     thread: king
-    c: 'Evening. Walter Jenkins and Moyers call DeLoach to the White House as a courier brings the Justice Department''s King file, sent by Marshall with a warning that the FBI is leaking stories against King. On DeLoach''s advice the file goes back overnight. By DeLoach''s report, Jenkins: Robert Kennedy "desperately wants to become Vice President."{1} Jenkins thought Kennedy wished to be on record with Johnson as aware of King''s Communist background, having defended him for political purposes.{2}'
+    c: 'Evening.{3} Walter Jenkins and Moyers call DeLoach to the White House as a courier brings the Justice Department''s King file, sent by Marshall with a warning that the FBI is leaking stories against King.{4} On DeLoach''s advice the file goes back overnight. By DeLoach''s report, Jenkins: Robert Kennedy "desperately wants to become Vice President."{5} Jenkins thought Kennedy wished to be on record with Johnson as aware of King''s Communist background, having defended him for political purposes.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.branch-pillar-of-fire]], 243–44; [[w.sen-church-final-report-book-iii]], 150. To check: DeLoach to Hoover, Feb. 18, 1964, FK-315 (cited by [[w.branch-pillar-of-fire]], 244). Made public: Check. Names: Jenkins, Moyers, DeLoach, Marshall, Robert Kennedy.'
     src:
       c: 3d7ec31f
       rows:
-        - 'w.branch-pillar-of-fire 243–44: 1'
-        - 'via w.branch-pillar-of-fire 244 n.who-desperately-wants-to: 1'
-        - 'w.sen-church-final-report-book-iii 150: 1, 2'
+        - 'w.branch-pillar-of-fire 243–44: 3, 4, 5'
+        - 'via w.branch-pillar-of-fire 244 n.who-desperately-wants-to: 3, 4, 5'
+        - 'w.sen-church-final-report-book-iii 150: 3, 4, 5, 2'
+        - 'via w.sen-church-final-report-book-iii 150 n.304: 4'
     tags: [name:jenkins-walter-w, name:moyers-bill, name:deloach-cartha, name:marshall-burke, name:kennedy-robert-f]
     time_range:
       - 1964-02-17T22:00Z
@@ -11944,8 +11962,13 @@ entries:
     place: washington
     thread: king
     also: [civil-rights-the-executive]
-    c: 'DeLoach to Hoover: Marshall had telephoned that Robert Kennedy thought the President should see the King file, and warned Moyers that the FBI had leaked to a reporter. Hoover writes: "Marshall is a liar," and that Katzenbach "did his dirt" before the Warren Commission.'
+    c: 'DeLoach to Hoover: Marshall had telephoned that Robert Kennedy thought the President should see the King file, and warned Moyers that the FBI had leaked to a reporter.{1} Hoover writes: "Marshall is a liar," and that Katzenbach "did his dirt" before the Warren Commission.{2}'
     n: '[[w.sen-church-final-report-book-iii]], 150. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Cartha DeLoach to J. Edgar Hoover, Feb. 18, 1964 (cited by [[w.sen-church-final-report-book-iii]], 150). Names: DeLoach, Hoover, King, Burke Marshall, Robert Kennedy, Moyers, Katzenbach. Check: the place.'
+    src:
+      c: 9ac59b07
+      rows:
+        - 'w.sen-church-final-report-book-iii 150: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 150 n.307: 2'
     tags: [name:deloach-cartha, name:hoover-j-edgar, name:king-martin-luther-jr, name:marshall-burke, name:kennedy-robert-f, name:moyers-bill, name:katzenbach-nicholas]
   - id: cal.1964-02-19.opinion
     when: Feb. 19
@@ -15958,7 +15981,7 @@ entries:
     thread: assassination
     also: [intelligence]
     c: Attorney General Robert Kennedy authorizes wiretap coverage that the Warren Commission requested, in answer to a memorandum of Hoover's.
-    n: '[[w.sen-church-final-report-book-ii]], 63. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to Attorney General Kennedy, Feb. 24, 1964 (cited by [[w.sen-church-final-report-book-ii]], 63 n.246). Names: Robert Kennedy, Hoover. Check: the day of the approval; whose lines are not said. Check: the place.'
+    n: '[[w.sen-church-final-report-book-ii]], 63; [[w.sen-church-final-report-book-iii]], 328. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to Attorney General Kennedy, Feb. 24, 1964 (cited by [[w.sen-church-final-report-book-ii]], 63 n.246). Names: Robert Kennedy, Hoover. Check: the day of the approval; whose lines are not said. Check: the place.'
     tags: [name:kennedy-robert-f, name:hoover-j-edgar]
   - id: cal.1964-02-24.intelligence
     when: Feb. 24
@@ -20907,6 +20930,7 @@ entries:
       rows:
         - 'w.sen-church-final-report-book-iii 121: 1'
         - 'w.sen-church-final-report-book-ii 11 n.64: 2'
+        - 'via w.sen-church-final-report-book-iii 121 n.169: 1'
     tags: [name:f-j-baumgardner, name:sullivan-william-c, name:king-martin-luther-jr, ok:fields-at, i:place:washington, a:place:honolulu]
   - id: cal.1964-02.king-2
     when: Feb., after the 1st

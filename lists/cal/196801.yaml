@@ -1189,8 +1189,22 @@ entries:
     place: washington
     thread: intelligence
     also: [students]
-    c: A CIA memorandum, "Student Dissent and Its Techniques in the U.S.," concludes that Communist front groups do not control student organizations and that there are no significant links with foreign radicals.
-    n: '[[w.sen-church-final-report-book-ii]], 180. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: CIA memorandum, "Student Dissent and Its Techniques in the U.S.," Jan. 5, 1968 (cited by [[w.sen-church-final-report-book-ii]], 180 n.82). Check: the report''s text gives 1967 for the conclusion. Check: the place.'
+    c: 'A CIA memorandum, "Student Dissent and Its Techniques in the U.S.," concludes that Communist front groups do not control student organizations and that there are no significant links with foreign radicals.{1} Helms sends the forty-page study to the White House: "Except on the issue of selective service, the student community appears generally to support the Administration more strongly than the population as a whole."{2}'
+    n: '[[w.sen-church-final-report-book-ii]], 180; [[w.sen-church-final-report-book-iii]], 696. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: CIA memorandum, "Student Dissent and Its Techniques in the U.S.," Jan. 5, 1968 (cited by [[w.sen-church-final-report-book-ii]], 180 n.82). Check: the report''s text gives 1967 for the conclusion. Check: the place.'
+    src:
+      c: f66a7000
+      rows:
+        - 'w.sen-church-final-report-book-ii 180: 1'
+        - 'w.sen-church-final-report-book-iii 696: 1, 2'
+  - id: cal.1968-01-05.intelligence-2
+    when: Jan. 5
+    date: '1968-01-05'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967-10-14.intelligence-2
+    c: The Army Security Agency's after-action report on the March on the Pentagon says it was the first time the Agency's resources had ever supported the Army at home.
+    n: '[[w.sen-church-final-report-book-iii]], 809. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Annex A (Intelligence Summary) to USASA Task Force Washington After Action Report, Jan. 5, 1968, 4 (cited by [[w.sen-church-final-report-book-iii]], 809 n.151). The order: after [[cal.1967-10-14.intelligence-2]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 809).'
   - id: cal.1968-01-06.vietnam
     when: Jan. 6
     date: '1968-01-06'
@@ -1818,13 +1832,23 @@ entries:
     place: washington
     thread: intelligence
     also: [civil-disorders-kerner]
-    c: 'The White House. A meeting on advance planning for summer riots: the Army has rated cities'' riot potential and plans troop movements; Clark and Nitze agree to coordinate, Clark stressing the difficulty with only forty Negro FBI agents of some 6,300, asking that every resource go to intelligence and that Defense send only key items.'
-    n: '[[w.sen-church-final-report-book-ii]], 84–85; [[w.sen-church-final-report-book-ii]], 259 n.37. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Califano to Johnson, memorandum, Jan. 18, 1968; Army General Counsel to the Under Secretary of the Army, memorandum, Jan. 10, 1968; staff summary of Harold K. Johnson interview, Nov. 18, 1975 (cited by [[w.sen-church-final-report-book-ii]], 84–85). Names: Ramsey Clark, Califano, Christopher, Nitze, Jordan, Nimetz, Johnson. Check: the place.'
+    c: 'The White House. A meeting on advance planning for summer riots: the Army has rated cities'' riot potential and plans troop movements;{2} Clark and Nitze agree to coordinate, Clark stressing the difficulty with only forty Negro FBI agents of some 6,300, asking that every resource go to intelligence and that Defense send only key items.{3} Gen. Harold K. Johnson later calls this one of several White House meetings urging a greater Army role.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 84–85; [[w.sen-church-final-report-book-ii]], 259 n.37; [[w.sen-church-final-report-book-iii]], 501 n.483; [[w.sen-church-final-report-book-iii]], 797. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Califano to Johnson, memorandum, Jan. 18, 1968; Army General Counsel to the Under Secretary of the Army, memorandum, Jan. 10, 1968; staff summary of Harold K. Johnson interview, Nov. 18, 1975 (cited by [[w.sen-church-final-report-book-ii]], 84–85). Names: Ramsey Clark, Califano, Christopher, Nitze, Jordan, Nimetz, Johnson, Harold K. Johnson. Check: the place.'
+    src:
+      c: 2541b0c0
+      rows:
+        - 'w.sen-church-final-report-book-ii 84–85: 2, 3'
+        - 'w.sen-church-final-report-book-ii 259 n.37: 2, 3'
+        - 'w.sen-church-final-report-book-iii 501 n.483: 3'
+        - 'w.sen-church-final-report-book-iii 797: 4'
     gloss:
       title: Commentary
       text:
         - 'The Church Committee (1976): no record shows that at this or any similar meeting the Attorney General or White House aides order the Army to investigate by infiltration or other covert surveillance, though its collection plans, sent to Justice and the FBI, describe information only covert surveillance could obtain ([[w.sen-church-final-report-book-ii]], 85).'
-    tags: [name:clark-ramsey, name:califano-joseph-a-jr, name:christopher-warren, name:nitze-paul, name:jordan-robert-e-iii, name:nimetz-matthew, name:johnson-lyndon-b]
+    tags: [name:clark-ramsey, name:califano-joseph-a-jr, name:christopher-warren, name:nitze-paul, name:jordan-robert-e-iii, name:nimetz-matthew, name:johnson-lyndon-b, name:johnson-harold-k]
   - id: cal.1968-01-11.republican-party-congress
     when: Jan. 11
     date: '1968-01-11'
@@ -3541,8 +3565,13 @@ entries:
     place: washington
     thread: king
     also: [congress, king-poor-peoples]
-    c: 'DeLoach reports to Tolson a meeting at Senator Byrd''s request: Byrd worries over King''s summer demonstrations in Washington and says it is time King "met his Waterloo"; asks the FBI to write him a Senate speech on King. DeLoach refuses anything not public but promises new public items.'
+    c: 'DeLoach reports to Tolson a meeting at Senator Byrd''s request: Byrd worries over King''s summer demonstrations in Washington and says it is time King "met his Waterloo"; asks the FBI to write him a Senate speech on King.{1} DeLoach refuses anything not public but promises new public items.{2}'
     n: '[[w.sen-church-final-report-book-iii]], 178–79. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Cartha DeLoach to Clyde Tolson, Jan. 19, 1968 (cited by [[w.sen-church-final-report-book-iii]], 178–79). Check: the day of the meeting; the report gives January 1968 and the memorandum is dated Jan. 19. Names: DeLoach, Tolson, Byrd, King. Check: the place.'
+    src:
+      c: e4e9c68b
+      rows:
+        - 'w.sen-church-final-report-book-iii 178–79: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 179 n.427: 2'
     tags: [name:deloach-cartha, name:tolson-clyde-a, name:byrd-robert-c, name:king-martin-luther-jr, a:place:washington]
   - id: cal.1968-01-19.soviet-union-leadership
     when: Jan. 19
@@ -6581,8 +6610,15 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition, students]
-    c: Ten major field offices are told to designate "Key Activists," those in SDS and antiwar groups most vocal in denouncing the United States and calling for civil disobedience and disruption, for intensive investigation that may include informants, taps and physical surveillance.
-    n: '[[w.sen-church-final-report-book-ii]], 90. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Headquarters to all SACs, memorandum, Jan. 30, 1968 (cited by [[w.sen-church-final-report-book-ii]], 90). Check: the place.'
+    c: Ten major field offices are told to designate "Key Activists," those in SDS and antiwar groups most vocal in denouncing the United States and calling for civil disobedience and disruption, for intensive investigation that may include informants, taps and physical surveillance.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 90; [[w.sen-church-final-report-book-iii]], 234; [[w.sen-church-final-report-book-iii]], 516 n.530; [[w.sen-church-final-report-book-iii]], 850 & n.29. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Headquarters to all SACs, memorandum, Jan. 30, 1968 (cited by [[w.sen-church-final-report-book-ii]], 90). Check: the place.'
+    src:
+      c: 9340363d
+      rows:
+        - 'w.sen-church-final-report-book-ii 90: 1'
+        - 'w.sen-church-final-report-book-iii 234: 1'
+        - 'w.sen-church-final-report-book-iii 516 n.530: 1'
+        - 'w.sen-church-final-report-book-iii 850 & n.29: 1'
     tags: [a:polity:us]
   - id: cal.1968-01-31.vietnam-tet
     when: Jan. 31–Feb. 1
@@ -11752,13 +11788,15 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.churchill-cointelpro-papers]], 178–79; [[w.sen-church-final-report-book-ii]], 8 n.34; [[w.sen-church-final-report-book-ii]], 8. A Senate committee later said the program reached "virtually every group seeking peaceful change." Its monitoring included (373–74 n.78) welfare mothers'' protests in Milwaukee, a church youth and Young Democrats coalition in Colorado, a Halloween party for children in Washington, classes at New York University and a priests'' conference on birth control. To check: *Intelligence Activities and the Rights of Americans*, Book III, 749–50; Goldstein, *Political Repression in Modern America*, 458 (cited by [[w.churchill-cointelpro-papers]], 373 n.77–78). Check: the years of the program, ended in 1971.'
+    n: '[[w.churchill-cointelpro-papers]], 178–79; [[w.sen-church-final-report-book-ii]], 8 n.34; [[w.sen-church-final-report-book-ii]], 8; [[w.sen-church-final-report-book-iii]], 228; [[w.sen-church-final-report-book-iii]], 800–01. A Senate committee later said the program reached "virtually every group seeking peaceful change." Its monitoring included (373–74 n.78) welfare mothers'' protests in Milwaukee, a church youth and Young Democrats coalition in Colorado, a Halloween party for children in Washington, classes at New York University and a priests'' conference on birth control. To check: *Intelligence Activities and the Rights of Americans*, Book III, 749–50; Goldstein, *Political Repression in Modern America*, 458 (cited by [[w.churchill-cointelpro-papers]], 373 n.77–78). Check: the years of the program, ended in 1971.'
     src:
       c: d7be4902
       rows:
         - 'w.churchill-cointelpro-papers 178–79: 2, 3'
         - 'w.sen-church-final-report-book-ii 8 n.34: 2'
         - 'w.sen-church-final-report-book-ii 8: 4'
+        - 'w.sen-church-final-report-book-iii 228: 2, 3, 4'
+        - 'w.sen-church-final-report-book-iii 800–01: 2, 3, 4'
     tags: [a:place:washington, a:place:milwaukee, a:place:colorado]
   - id: cal.1968.antisubversion
     when: '1968'
@@ -11773,13 +11811,17 @@ entries:
     place: washington
     thread: antisubversion
     also: [court]
-    c: A Justice Department committee headed by Attorney General Ramsey Clark reviews the emergency detention guidelines to add "flexibility and discretion"; the revision allows preventive detention of members of a "basic revolutionary organization" in the last five years, leaders of fronts, and anyone who "could be expected" to interfere with government in an emergency, whether or not an overt act is shown.{1} Johnson orders the review of emergency plans after the October 1967 March on the Pentagon; Clark chairs the committee on the Presidential Emergency Action Documents, and the FBI takes part.{2}
-    n: '[[w.churchill-cointelpro-papers]], 179; [[w.sen-church-final-report-book-ii]], 91–92. To check: *Intelligence Activities and the Rights of Americans*, Book III, 515–6 (cited by [[w.churchill-cointelpro-papers]], 374 n.80). See [[cal.1968.antisubversion]]. Names: Ramsey Clark.'
+    c: A Justice Department committee headed by Attorney General Ramsey Clark reviews the emergency detention guidelines to add "flexibility and discretion"; the revision allows preventive detention of members of a "basic revolutionary organization" in the last five years, leaders of fronts, and anyone who "could be expected" to interfere with government in an emergency, whether or not an overt act is shown.{1} Johnson orders the review of emergency plans after the October 1967 March on the Pentagon;{3} Clark chairs the committee on the Presidential Emergency Action Documents, and the FBI takes part.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.churchill-cointelpro-papers]], 179; [[w.sen-church-final-report-book-ii]], 91–92; [[w.sen-church-final-report-book-iii]], 513. To check: *Intelligence Activities and the Rights of Americans*, Book III, 515–6 (cited by [[w.churchill-cointelpro-papers]], 374 n.80). See [[cal.1968.antisubversion]]. Names: Ramsey Clark.'
     src:
       c: 87918c5e
       rows:
         - 'w.churchill-cointelpro-papers 179: 1'
-        - 'w.sen-church-final-report-book-ii 91–92: 2'
+        - 'w.sen-church-final-report-book-ii 91–92: 3, 4'
+        - 'w.sen-church-final-report-book-iii 513: 3'
     tags: [name:clark-ramsey]
   - id: cal.1968.antisubversion-3
     when: '1968'
@@ -11891,14 +11933,17 @@ entries:
     date: '1968'
     thread: intelligence
     also: [war-opposition]
-    c: The Bureau ties its New Left counterintelligence to the National Security Agency's Project MINARET, the warrantless monitoring of overseas calls and telegrams of watchlisted people and groups, from radicals to celebrities, ordinary protesters and peaceful organizations.{1}
-    n: '[[w.churchill-cointelpro-papers]], 178; [[w.churchill-cointelpro-papers]], 373 n.77. Check: the year of the tie; the book gives none.'
+    c: The Bureau ties its New Left counterintelligence to the National Security Agency's Project MINARET, the warrantless monitoring of overseas calls and telegrams of watchlisted people and groups, from radicals to celebrities, ordinary protesters and peaceful organizations.{1} W. Raymond Wannall later says most of the product he saw came on NSA's knowledge of the Bureau's duties, not on its requests; the Bureau uses it to develop "leads" on New Left activists.{2}
+    n: '[[w.churchill-cointelpro-papers]], 178; [[w.churchill-cointelpro-papers]], 373 n.77; [[w.sen-church-final-report-book-iii]], 752; [[w.sen-church-final-report-book-iii]], 761 n.104. Check: the year of the tie; the book gives none. Names: Wannall.'
     src:
-      c: 94fade84
+      c: fb799bf6
       rows:
         - 'w.churchill-cointelpro-papers 178: 1'
         - 'w.churchill-cointelpro-papers 373 n.77: 1'
         - 'via w.churchill-cointelpro-papers 373 n.77: 1'
+        - 'w.sen-church-final-report-book-iii 752: 2'
+        - 'w.sen-church-final-report-book-iii 761 n.104: 2'
+    tags: [name:w-raymond-wannall]
   - id: cal.1968-01.elections-1968-nixon-3
     when: Jan., after the 23rd
     date: 1968-01
@@ -12001,12 +12046,13 @@ entries:
     perhaps:
       - cal.1968-08-01.intelligence
     c: The Bureau obtains an activist professor's tax returns and uses a source in a regional Internal Revenue office to arrange an audit, to be timed to interfere with the professor's meetings to plan protest demonstrations at the 1968 Democratic convention.{1}
-    n: '[[w.sen-church-final-report-book-iii]], 57 n.233. Made public: [[w.sen-church-final-report-book-iii]] (1976). Check: whether the audit was made and its day.'
+    n: '[[w.sen-church-final-report-book-iii]], 57 n.233; [[w.sen-church-final-report-book-iii]], 854. Made public: [[w.sen-church-final-report-book-iii]] (1976). The audit was made after Aug. 6, 1968, and $500 added: see [[cal.1968.intelligence-34]]. Check: the day the returns were had.'
     src:
       c: e7e44041
       rows:
         - 'w.sen-church-final-report-book-iii 57 n.233: 1'
         - 'via w.sen-church-final-report-book-iii 57 n.233: 1'
+        - 'w.sen-church-final-report-book-iii 854: 1'
   - id: cal.1968.students-4
     when: 1968, later
     date: '1968'
@@ -12282,23 +12328,38 @@ entries:
     date: '1968'
     thread: intelligence
     also: [black-nationalism]
-    c: Between 1968 and 1974 the FBI asks, directly or through the Internal Security Division, for at least 130 tax returns for domestic intelligence, 46 of "New Left activists" and 74 of "black extremists" among them, to "neutralize" them; the IRS takes the Division's undocumented word that they are needed, the Division relying on the Bureau's.
-    n: '[[w.sen-church-final-report-book-ii]], 93–94. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: C. D. Brennan to W. C. Sullivan, memorandum, Dec. 6, 1968 (cited by [[w.sen-church-final-report-book-ii]], 93–94).'
+    c: Between 1968 and 1974 the FBI asks, directly or through the Internal Security Division, for at least 130 tax returns for domestic intelligence, 46 of "New Left activists" and 74 of "black extremists" among them, to "neutralize" them; the IRS takes the Division's undocumented word that they are needed, the Division relying on the Bureau's.{1} After 1968 the Internal Security Division gets returns by form letters that recite the rules are met and state no reason. Green, a former Deputy Assistant Commissioner, testifies that Assistant Attorneys General got them "without any questioning of the background or the need for them."{2}
+    n: '[[w.sen-church-final-report-book-ii]], 93–94; [[w.sen-church-final-report-book-iii]], 850 & n.28; [[w.sen-church-final-report-book-iii]], 848–49 & nn.21–22. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: C. D. Brennan to W. C. Sullivan, memorandum, Dec. 6, 1968 (cited by [[w.sen-church-final-report-book-ii]], 93–94).'
+    src:
+      c: 974a36e8
+      rows:
+        - 'w.sen-church-final-report-book-ii 93–94: 1'
+        - 'w.sen-church-final-report-book-iii 850 & n.28: 1'
+        - 'w.sen-church-final-report-book-iii 848–49 & nn.21–22: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the IRS delegated to the Justice Department, in reality to the FBI, the administration of the disclosure rules for FBI requests ([[w.sen-church-final-report-book-iii]], 849).'
   - id: cal.1968.intelligence-20
     when: '1968'
     date: '1968'
     place: washington
     thread: intelligence
     also: [war-opposition]
-    c: The Army's nationwide surveillance marks "the civil rights movement" and the "anti-Vietnam/anti-draft movements" for investigation, and "instigators," "group participants" and "subversive elements," all undefined; later revisions reach "prominent persons" friendly with a disturbance's leaders. Army files are opened on nearly 100,000 Americans, among them King, Edwin Walker, Julian Bond, Joan Baez, Benjamin Spock, William Sloane Coffin, Representative Abner Mikva and Senator Adlai Stevenson III.{1} Army agents use covert penetrations of private meetings and organizations, informants, monitoring of amateur radio and posing as newsmen.{2}
-    n: '[[w.sen-church-final-report-book-ii]], 174; [[w.sen-church-final-report-book-ii]], 6, 8 n.30; [[w.sen-church-final-report-book-ii]], 311–12; [[w.sen-church-final-report-book-ii]], 312. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: *Hearings* before the Senate Judiciary Subcommittee on Constitutional Rights, 1971, 1120–38 (cited by [[w.sen-church-final-report-book-ii]], 174 n.40); Stein, testimony, *1971 Hearings*, 266 (cited by [[w.sen-church-final-report-book-ii]], 174 n.41); *Military Surveillance of Civilian Politics*, Senate Judiciary Subcommittee on Constitutional Rights, 1973, 57 (cited by [[w.sen-church-final-report-book-ii]], 174 n.42). Names: King, Bond, Spock, Baez, Mikva. Check: the years; the report says the late 1960s. Check: the place.'
+    c: The Army's nationwide surveillance marks "the civil rights movement" and the "anti-Vietnam/anti-draft movements" for investigation, and "instigators," "group participants" and "subversive elements," all undefined; later revisions reach "prominent persons" friendly with a disturbance's leaders.{3} Army files are opened on nearly 100,000 Americans, among them King, Edwin Walker, Julian Bond, Joan Baez, Benjamin Spock, William Sloane Coffin, Representative Abner Mikva and Senator Adlai Stevenson III.{4} Army agents use covert penetrations of private meetings and organizations, informants, monitoring of amateur radio and posing as newsmen.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 174; [[w.sen-church-final-report-book-ii]], 6, 8 n.30; [[w.sen-church-final-report-book-ii]], 311–12; [[w.sen-church-final-report-book-ii]], 312; [[w.sen-church-final-report-book-iii]], 803–04. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: *Hearings* before the Senate Judiciary Subcommittee on Constitutional Rights, 1971, 1120–38 (cited by [[w.sen-church-final-report-book-ii]], 174 n.40); Stein, testimony, *1971 Hearings*, 266 (cited by [[w.sen-church-final-report-book-ii]], 174 n.41); *Military Surveillance of Civilian Politics*, Senate Judiciary Subcommittee on Constitutional Rights, 1973, 57 (cited by [[w.sen-church-final-report-book-ii]], 174 n.42). Names: King, Bond, Spock, Baez, Mikva. Check: the years; the report says the late 1960s. Check: the place.'
     src:
       c: '90267617'
       rows:
-        - 'w.sen-church-final-report-book-ii 174: 1'
-        - 'w.sen-church-final-report-book-ii 6, 8 n.30: 1'
-        - 'w.sen-church-final-report-book-ii 311–12: 1'
+        - 'w.sen-church-final-report-book-ii 174: 3, 4'
+        - 'w.sen-church-final-report-book-ii 6, 8 n.30: 3, 4'
+        - 'w.sen-church-final-report-book-ii 311–12: 3, 4'
         - 'w.sen-church-final-report-book-ii 312: 2'
+        - 'w.sen-church-final-report-book-iii 803–04: 3, 4, 2'
+        - 'via w.sen-church-final-report-book-iii 803 n.122: 4'
     gloss:
       title: Commentary
       text:
@@ -12312,7 +12373,7 @@ entries:
     thread: intelligence
     also: [elections-1968-nixon]
     c: The CIA's mail opening program intercepts a letter to Richard Nixon, a candidate for President.{1} By one CIA estimate random selection accounts for 75 percent of the 200,000 letters the project opens, Senators Frank Church's and Edward Kennedy's among them; over twenty years they include at least three Senators, a Congressman and numerous educational, business and civil rights leaders.{2} One who opens the mail later testifies, "You never knew what you would hit."{3}
-    n: '[[w.sen-church-final-report-book-ii]], 8; [[w.sen-church-final-report-book-ii]], 168, 203; [[w.sen-church-final-report-book-ii]], 203. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Senate Select Committee staff summary of HTLINGUAL file review, Sept. 5, 1975 (cited by [[w.sen-church-final-report-book-ii]], 8 n.31). Names: Nixon. Check: the month.'
+    n: '[[w.sen-church-final-report-book-ii]], 8; [[w.sen-church-final-report-book-ii]], 168, 203; [[w.sen-church-final-report-book-ii]], 203; [[w.sen-church-final-report-book-iii]], 574, 575. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Senate Select Committee staff summary of HTLINGUAL file review, Sept. 5, 1975 (cited by [[w.sen-church-final-report-book-ii]], 8 n.31). Names: Nixon. Check: the month.'
     src:
       c: '49555226'
       rows:
@@ -12320,6 +12381,7 @@ entries:
         - 'w.sen-church-final-report-book-ii 168, 203: 2'
         - 'w.sen-church-final-report-book-ii 203: 3'
         - 'via w.sen-church-final-report-book-ii 203 n.95: 3'
+        - 'w.sen-church-final-report-book-iii 574, 575: 1, 2, 3'
     tags: [name:nixon-richard-m]
   - id: cal.1968.intelligence-19
     when: 1968–71
@@ -12335,3 +12397,188 @@ entries:
         - 'via w.sen-church-final-report-book-ii 219 n.52: all'
         - 'via w.sen-church-final-report-book-ii 219 n.52a: all'
         - 'via w.sen-church-final-report-book-ii 219 n.52b: all'
+  - id: cal.1968.intelligence-36
+    when: 1968, fall
+    date: '1968'
+    at: after 1968-09-01
+    thread: intelligence
+    also: [students]
+    c: A bomb destroys the CIA recruiting office at the University of Michigan.
+    n: '[[w.sen-church-final-report-book-iii]], 722. Check: the day and the place. Check: the place.'
+    tags: [a:place:michigan]
+  - id: cal.1968.intelligence-18
+    when: '1968'
+    date: '1968'
+    place: fort-meade
+    thread: intelligence
+    also: [civil-disorders, war-opposition]
+    c: In the late 1960s NSA and other intelligence agencies are asked to produce "foreign intelligence" on domestic activists after major civil disturbances and as antiwar activity grows.
+    n: '[[w.sen-church-final-report-book-iii]], 737. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+    tags: [ok:fields-at]
+  - id: cal.1968.intelligence-21
+    when: '1968'
+    date: '1968'
+    place: fort-meade
+    thread: intelligence
+    also: [press]
+    c: In the late 1960s, learning of an author's forthcoming publication about NSA, its officials, the Director among them, weigh stopping it and take the matter to the U.S. Intelligence Board. The Director suggests planting disparaging reviews, and one is drafted; buying the copyright, hiring the author into the Government and surreptitious entry at the author's home are discussed, and none is done.
+    n: '[[w.sen-church-final-report-book-iii]], 779–80. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+    tags: [ok:fields-at]
+  - id: cal.1968.intelligence-22
+    when: '1968'
+    date: '1968'
+    place: fort-meade
+    thread: intelligence
+    also: [press]
+    follows:
+      - cal.1968.intelligence-21
+    c: The author's name goes on the NSA watch list and the publisher is approached; the publisher gives the Defense Department a manuscript, apparently without the author's leave. Though NSA asks to have it stopped or cut, it appears with only minor changes the author accepts, and NSA concludes it was written almost entirely from public material.
+    n: '[[w.sen-church-final-report-book-iii]], 780. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1968.intelligence-21]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 780).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the measures NSA and the Intelligence Board considered were accurately described as an "overreaction" ([[w.sen-church-final-report-book-iii]], 780).'
+    tags: [ok:fields-at]
+  - id: cal.1968.intelligence-23
+    when: '1968'
+    date: '1968'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-19
+    c: 'In the late 1960s NSA''s Office of Security submits about 13 names to the watch list: 11 with a past or present NSA tie, who had defected to the Soviet Union, been convicted of espionage, been suspected of another tie to an unfriendly power or threatened NSA or its Director, and two authors with no tie.'
+    n: '[[w.sen-church-final-report-book-iii]], 781–82. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1967.intelligence-19]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 781–82).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the inclusion of two unaffiliated authors, neither seriously suspected of aiding a foreign power, shows how limited infringements of privacy widen ([[w.sen-church-final-report-book-iii]], 782).'
+    tags: [ok:fields-at, a:polity:ussr]
+  - id: cal.1968.intelligence-24
+    when: '1968'
+    date: '1968'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1968-05-02.intelligence-3
+    c: Army agents are dispersed across the country to report any vestige of political dissent, and high-ranking officials outside the Army ask it by word of mouth for reports on incidents and people, and the demands pass down the chain; former intelligence officers later say restraints were ignored, lower ranks taking demands from above as authority to get information by any means and collect all they could.
+    n: '[[w.sen-church-final-report-book-iii]], 799–800. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Staff summaries of Blakefield, Halligan and Daugherty interviews, July and Nov. 1975 (cited by [[w.sen-church-final-report-book-iii]], 799 n.75). The order: after [[cal.1968-05-02.intelligence-3]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 799–800).'
+  - id: cal.1968.intelligence-25
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [war-opposition]
+    c: In the late 1960s Army agents infiltrate the National Mobilization Committee, routinely penetrate antiwar groups in Chicago, attend an antiwar vigil at Colorado State University's chapel and an antiwar meeting at St. Thomas Episcopal Church in Washington, and watch the weekends of college fraternities in White, South Dakota, said to have damaged town property. Army photographers also take pictures of demonstrators at the University of Minnesota and in Chicago, Seattle and Colorado Springs.
+    n: '[[w.sen-church-final-report-book-iii]], 800–01. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: 1971 *Hearings*, 101, 201, 255, 273, 314 (cited by [[w.sen-church-final-report-book-iii]], 800–01 n.83, n.86, n.96-98). The report gives the place as "White, South Dakota".'
+    tags: [ok:fields-at, ok:fields-place, a:place:chicago, a:place:colorado, a:place:washington, a:place:south-dakota, a:place:minnesota, a:place:seattle, a:place:colorado-springs]
+  - id: cal.1968.intelligence-26
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [civil-rights-organizations, press]
+    c: Army agents attend meetings of a sanitation workers' union in Atlanta and one infiltrates the Southern Christian Leadership Conference; agents posing as newsmen interview its staff, a representative of the Reporters Committee for Freedom of the Press later testifies.
+    n: '[[w.sen-church-final-report-book-iii]], 801–02. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Stein, 1971 *Hearings*, 274; Fred P. Graham, testimony, *Freedom of the Press* hearings, 1971, 260 (cited by [[w.sen-church-final-report-book-iii]], 801 n.93-94, 802 n.102). Names: Graham.'
+    tags: [ok:fields-place, a:place:atlanta]
+  - id: cal.1968.intelligence-27
+    when: 1968–70
+    date: '1968'
+    place: new-york-city
+    thread: intelligence
+    also: [black-nationalism]
+    c: From 1968 to 1970 Army agents routinely cover speeches at New York City's major universities, and agents posing as students monitor James Farmer's "Black Studies" classes at New York University.
+    n: '[[w.sen-church-final-report-book-iii]], 801. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Levin, 1971 *Hearings*, 290, 293 (cited by [[w.sen-church-final-report-book-iii]], 801 n.88, n.92). Names: James Farmer.'
+    tags: [name:farmer-james, a:place:new-york-city]
+  - id: cal.1968.intelligence-28
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [war-opposition]
+    c: 'Former Army agents recount that in the late 1960s they disrupted protesters without authorization: one posing as a bus driver collects departing demonstrators'' tickets in Chicago and sends them to a bus that does not exist, others tear notices from school bulletin boards and heckle speakers.'
+    n: '[[w.sen-church-final-report-book-iii]], 802–03. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Norusis, testimony, June 23, 1975; statement of Conner Henry (cited by [[w.sen-church-final-report-book-iii]], 802 n.106, 803 n.109-110).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): it found no concerted program of harassment like the FBI''s COINTELPRO, though some of the Army agents'' techniques were similar ([[w.sen-church-final-report-book-iii]], 802).'
+    tags: [ok:fields-at, ok:fields-place, a:place:chicago]
+  - id: cal.1968.intelligence-29
+    when: '1968'
+    date: '1968'
+    thread: intelligence
+    also: [war-opposition]
+    c: In the late 1960s all the armed services monitor civilian antimilitary groups in the United States, mostly from police and news reports, but commonly placing their own undercover agents and informants in them.
+    n: '[[w.sen-church-final-report-book-iii]], 790, 815. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+    tags: [ok:fields-at, a:polity:us]
+  - id: cal.1968.intelligence-30
+    when: '1968'
+    date: '1968'
+    place: heidelberg
+    thread: intelligence
+    also: [west-germany]
+    follows:
+      - cal.1968-08-13.west-germany
+    c: On one occasion after 1968 the Army asks the West German commission for a wiretap on a foreign national working closely with an American political group in Heidelberg, and learns much about the political and private lives of Americans there.
+    n: '[[w.sen-church-final-report-book-iii]], 820, 820 n.219-220. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: 1974 *Hearings*, 382–89 (cited by [[w.sen-church-final-report-book-iii]], 820 n.219). The order: after [[cal.1968-08-13.west-germany]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 820).'
+    src:
+      c: f835deb6
+      rows:
+        - 'w.sen-church-final-report-book-iii 820, 820 n.219-220: all'
+        - 'via w.sen-church-final-report-book-iii 820 n.219: all'
+    tags: [ok:fields-at, a:place:heidelberg]
+  - id: cal.1968.intelligence-31
+    when: '1968'
+    date: '1968'
+    place: chicago
+    thread: intelligence
+    c: In the late 1960s, in Chicago, Army intelligence receives a copy of virtually all police intelligence reports, gives the police its own reports and in some cases military personnel records, and often answers police and Secret Service requests for information.
+    n: '[[w.sen-church-final-report-book-iii]], 823. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Norusis, staff summary, June 23, 1975 (cited by [[w.sen-church-final-report-book-iii]], 823 n.239-241).'
+    tags: [ok:fields-at, a:place:chicago]
+  - id: cal.1968.intelligence-32
+    when: '1968'
+    date: '1968'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders]
+    c: In the summer the Army agrees to furnish the Justice Department tear gas grenades for local police departments, but the plan is never carried out.
+    n: '[[w.sen-church-final-report-book-iii]], 824. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Hyman memorandum, 1974 *Hearings*, 307 (cited by [[w.sen-church-final-report-book-iii]], 824 n.249).'
+    tags: [ok:fields-at]
+  - id: cal.1968-05.intelligence-2
+    when: 1968, until May
+    date: '1968'
+    at: before 1968-05
+    place: washington
+    thread: intelligence
+    c: Until 1968 the FBI gets returns from the IRS Intelligence Division, not the Disclosure Branch.{1} An FBI memorandum states reasons;{2} an Assistant Attorney General, not shown them, signs a form letter saying the returns are necessary to an official investigation; the FBI's Liaison Section takes it to Intelligence.{3} Intelligence keeps no record and consults no one outside the Division. The rules ask a written application giving the reason.{4}
+    n: '[[w.sen-church-final-report-book-iii]], 846–48 & nn.8–9, 13. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Bernard Rachner testimony, Sept. 25, 1975, pp. 7–18 (cited by [[w.sen-church-final-report-book-iii]], 847 n.13). Check: the steps are the report''s reconstruction from FBI files and testimony. Check: the place.'
+    src:
+      c: 01f8351d
+      rows:
+        - 'w.sen-church-final-report-book-iii 846–48 & nn.8–9, 13: 1, 2, 3, 4'
+        - 'via w.sen-church-final-report-book-iii 847 n.8: 1'
+        - 'via w.sen-church-final-report-book-iii 848 n.14: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the FBI got returns for purposes that should have been refused even under liberal standards ([[w.sen-church-final-report-book-iii]], 845).'
+  - id: cal.1968.intelligence-34
+    when: 1968, after August
+    date: '1968'
+    at: after 1968-08-06
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1968-08-06.intelligence-2
+    c: The IRS lets the professor's audit be delayed, so it does not disrupt the convention planning. It adds $500 in tax for the two years, and the field office counts it a counterintelligence success. The district's Assistant Chief of Audit at the time later says that without outside impetus the return would in all probability not have been selected for audit.
+    n: '[[w.sen-church-final-report-book-iii]], 854 & n.54; [[w.sen-church-final-report-book-iii]], 860 n.78. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum, Midwest City Field Office to FBI headquarters, undated (audit result) (cited by [[w.sen-church-final-report-book-iii]], 854 n.54); Interview with the IRS District Assistant Chief of Audit, Aug. 13, 1975 (cited by [[w.sen-church-final-report-book-iii]], 860 n.78). The order: after [[cal.1968-08-06.intelligence-2]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 854). Check: the day. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): a tax liability found by chance does not justify the repression in choosing a taxpayer for audit for political reasons ([[w.sen-church-final-report-book-iii]], 860).'
+  - id: cal.1968.intelligence-35
+    when: '1968'
+    date: '1968'
+    place: los-angeles
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: The Los Angeles IRS sets up a Case Development Unit of two special agents to gather general intelligence, not just what specific cases need, mainly on organized crime, and evaluates a microfilm retrieval system, Miracode. Chicago sets up a similar system, and St. Louis a unit without mechanized retrieval.
+    n: '[[w.sen-church-final-report-book-iii]], 900 & nn.235–39. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Staff interview with Chief, Los Angeles Intelligence Division, July 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 900 n.235). Check: the days; Chicago''s and St. Louis''s are not dated.'
+    tags: [a:place:los-angeles, a:place:chicago, a:place:st-louis]

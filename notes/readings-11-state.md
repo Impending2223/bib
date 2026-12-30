@@ -30,7 +30,9 @@ The House report prints no references for notes 37-290 of its Section II.B (p. 6
 
 **Church Book II (`w.sen-church-final-report-book-ii`), pp. 1-290 read, 291-341 looked through: merged Dec. 30, 2026**, by four Sonnet readers ($30.17). 71 notes joined to 63 entries by `join_notes.py --less 16,163:15,210:14,224:13,341:12`, each match read; 36 refused. Not done: the witness rows of pp. 211-290 were matched by date and surname, not one by one; the entries of the year alone stand as the report gives them.
 
-**Next, by the owner's words of Dec. 30 ("After Book II, go on through the list. Don't wait on me."):** the rest of Book III, first pp. 185-558 (`churche`, four readers), then pp. 559-920; then the ten books in order.
+**Church Book III (`w.sen-church-final-report-book-iii`), pp. 185-920 read: merged Dec. 30, 2026**, by eight Sonnet readers ($41.50; `churche`, letters a-h); 560 new entries, about 340 standing changed. Printed page = PDF page less 14 to 197, 13 to 223, 12 to 351, 10 to 371, 9 to 375, 8 to 679, 7 to 736, 6 to 785, 5 after. 185 rows joined to 156 entries by `join_notes.py` with those figures, each of the 236 matches read; 80 entries refused (the scan loses many marks: the match then falls on the next note) and five single rows taken out. Not done: one in five of the new lines of pp. 185-270 read by the session, all of the rest; flagged doubles past the closest pairs marked distinct by a script's score; pp. 921-986 (the Huston plan, 1970) lie outside the calendar's years and are not read.
+
+**Next, by the owner's words of Dec. 30 ("After Book II, go on through the list. Don't wait on me."):** the ten books in order, Garrow's *FBI* first.
 
 ## Copies
 

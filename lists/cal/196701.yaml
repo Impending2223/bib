@@ -2313,13 +2313,14 @@ entries:
     date: '1967-01-06'
     thread: intelligence
     c: 'Hoover to Tolson and DeLoach: "requests are still being made by Bureau officials for the use of ''black bag'' techniques"; any surreptitious entry "will not meet with my approval in the future."'
-    n: '[[w.branch-at-canaans-edge]], 565; [[w.sen-church-final-report-book-ii]], 111. To check: Hoover to Tolson and DeLoach, Jan. 6, 1967, Section 36, FHOC (cited by [[w.branch-at-canaans-edge]], 565). See [[cal.1966-07-19.intelligence]]. Names: Hoover, Tolson, DeLoach.'
+    n: '[[w.branch-at-canaans-edge]], 565; [[w.sen-church-final-report-book-ii]], 111; [[w.sen-church-final-report-book-iii]], 365. To check: Hoover to Tolson and DeLoach, Jan. 6, 1967, Section 36, FHOC (cited by [[w.branch-at-canaans-edge]], 565). See [[cal.1966-07-19.intelligence]]. Names: Hoover, Tolson, DeLoach.'
     src:
       c: 0d705c35
       rows:
         - 'w.branch-at-canaans-edge 565: all'
         - 'via x.1967-01-06.hoover-to-tolson-and-deloach-jan: all'
         - 'w.sen-church-final-report-book-ii 111: all'
+        - 'w.sen-church-final-report-book-iii 365: all'
     tags: [name:hoover-j-edgar, name:tolson-clyde-a, name:deloach-cartha]
     time_range:
       - 1967-01-06T14:00Z
@@ -20361,27 +20362,6 @@ entries:
     c: After the uprisings in Detroit and Newark, Johnson says publicly that he has given "standing instructions" that the FBI bring "the instigators" of such "riots" to heel by any means at its disposal.
     n: '[[w.churchill-cointelpro-papers]], 106. Made public: at the time, by the President''s own announcement, as [[w.churchill-cointelpro-papers]], 106, reports it. To check: Goldstein, *Political Repression in Modern America*, 450 (cited by [[w.churchill-cointelpro-papers]], 354 n.46). Names: Johnson.'
     tags: [name:johnson-lyndon-b, ok:fields-place, a:place:detroit, a:place:newark]
-  - id: cal.1967.black-nationalism-2
-    when: 1967, after July
-    date: '1967'
-    at: after 1967-07-31
-    place: washington
-    thread: black-nationalism
-    also: [intelligence, civil-disorders]
-    c: Attorney General Ramsey Clark tells Hoover by memorandum to use the FBI's "maximum resources" to learn whether any group plans, promotes or aggravates riots, and suggests that it find or place "sources or informants" in "black nationalist organizations" such as SNCC, CORE "and other less publicized groups."{1} He says existing sources may not have regularly monitored possible riot conspirators in "the urban ghetto," and calls it "a relatively new area of investigation and intelligence reporting for the FBI."{2} He asks whether there is "an organized pattern of violence," whether the rioting is preplanned, and the groups' "size and purpose."{3}
-    n: '[[w.churchill-cointelpro-papers]], 106; [[w.sen-church-final-report-book-ii]], 83–84; [[w.sen-church-final-report-book-ii]], 171–72; [[w.sen-church-final-report-book-ii]], 270 n.14. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book II (1976), as [[w.churchill-cointelpro-papers]], 354 n.47, cites it. Check: the Church Committee''s report (bk. II, 83–84) dates Clark''s memorandum Sept. 14, 1967. Check: the day; [[w.sen-church-final-report-book-ii]], 171–72, dates the memorandum Sept. 14, 1967. To check: *Intelligence Activities and the Rights of Americans*, Book II, 491–3, which prints the memorandum (cited by [[w.churchill-cointelpro-papers]], 354 n.47). Names: Ramsey Clark, Hoover. Check: the day; the memorandum is undated in the text, and the authors, 106, give Hoover''s program of August 1967 as his answer to it.'
-    src:
-      c: 5437c1c5
-      rows:
-        - 'w.churchill-cointelpro-papers 106: 1'
-        - 'w.sen-church-final-report-book-ii 83–84: 2'
-        - 'w.sen-church-final-report-book-ii 171–72: 3'
-        - 'w.sen-church-final-report-book-ii 270 n.14: 1, 2, 3'
-    gloss:
-      title: Commentary
-      text:
-        - 'The Committee (1976): Such instructions did not limit investigation to facts pointing to particular criminal or violent activity but "called for intensive intelligence surveillance of a broad category of black groups" ([[w.sen-church-final-report-book-ii]], 172).'
-    tags: [name:clark-ramsey, name:hoover-j-edgar]
   - id: cal.1967.black-nationalism-3
     when: '1967'
     date: '1967'
@@ -20395,8 +20375,18 @@ entries:
     place: washington
     thread: black-nationalism
     also: [intelligence]
-    c: Hoover has Sullivan compile a Rabble Rouser Index of "individuals who have demonstrated a potential for fomenting racial discord," finer than the Security Index, to help choose targets for the black nationalist program; the listing is computerized.
-    n: '[[w.churchill-cointelpro-papers]], 112; [[w.sen-church-final-report-book-ii]], 90. Made public: [[w.oreilly-racial-matters-the-fbis]] (1989), as [[w.churchill-cointelpro-papers]], 355 n.52, cites it. To check: O''Reilly, *"Racial Matters"*, 275–6 (cited by [[w.churchill-cointelpro-papers]], 355 n.52). Names: Hoover, Sullivan.'
+    c: Hoover has Sullivan compile a Rabble Rouser Index of "individuals who have demonstrated a potential for fomenting racial discord," finer than the Security Index, to help choose targets for the black nationalist program; the listing is computerized.{1} Its standards ask for prominent rabble rousers of national interest, especially travelers, and their possible foreign travel;{3} the first Index holds fewer than 100 names.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.churchill-cointelpro-papers]], 112; [[w.sen-church-final-report-book-ii]], 90; [[w.sen-church-final-report-book-iii]], 510–11 n.514-516. Made public: [[w.oreilly-racial-matters-the-fbis]] (1989), as [[w.churchill-cointelpro-papers]], 355 n.52, cites it. To check: O''Reilly, *"Racial Matters"*, 275–6 (cited by [[w.churchill-cointelpro-papers]], 355 n.52). Names: Hoover, Sullivan.'
+    src:
+      c: ad8874b3
+      rows:
+        - 'w.churchill-cointelpro-papers 112: 1'
+        - 'w.sen-church-final-report-book-ii 90: 1'
+        - 'w.sen-church-final-report-book-iii 510–11 n.514-516: 3, 4'
+        - 'via w.sen-church-final-report-book-iii 511 n.514: 3'
     gloss:
       title: Commentary
       text:
@@ -20409,13 +20399,14 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: The FBI starts its Ghetto Informant Program; by summer 1968 it employs some 3,248 informants, and Hoover calls them inadequate and demands a large expansion. By then every field office has at least one agent, some four, assigned only to finding sources to infiltrate militant black nationalist groups.{1} It is launched in answer to Clark's instructions, to set up a "listening post" in people who live or work in the ghetto, such as a candy store or barber shop proprietor; ghetto informants number 4,067 in 1969 and 7,402 by 1972, and the program lasts until 1973.{2}
-    n: '[[w.churchill-cointelpro-papers]], 354 n.50; [[w.sen-church-final-report-book-ii]], 75; [[w.sen-church-final-report-book-ii]], 269. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book III (1976), as [[w.churchill-cointelpro-papers]], 354 n.50, cites it. To check: *Intelligence Activities and the Rights of Americans*, Book III, 492–3; Moore to Sullivan, Sept. 3, 1968 (cited by [[w.churchill-cointelpro-papers]], 354 n.50); Moore to W. C. Sullivan, memorandum, Oct. 11, 1967 (cited by [[w.sen-church-final-report-book-ii]], 75 n.312). Names: Hoover.'
+    n: '[[w.churchill-cointelpro-papers]], 354 n.50; [[w.sen-church-final-report-book-ii]], 75; [[w.sen-church-final-report-book-ii]], 269; [[w.sen-church-final-report-book-iii]], 252–53. Made public: the Senate committee''s *Intelligence Activities and the Rights of Americans*, Book III (1976), as [[w.churchill-cointelpro-papers]], 354 n.50, cites it. To check: *Intelligence Activities and the Rights of Americans*, Book III, 492–3; Moore to Sullivan, Sept. 3, 1968 (cited by [[w.churchill-cointelpro-papers]], 354 n.50); Moore to W. C. Sullivan, memorandum, Oct. 11, 1967 (cited by [[w.sen-church-final-report-book-ii]], 75 n.312). Names: Hoover.'
     src:
       c: 4314d8ad
       rows:
         - 'w.churchill-cointelpro-papers 354 n.50: 1'
         - 'w.sen-church-final-report-book-ii 75: 2'
         - 'w.sen-church-final-report-book-ii 269: 1, 2'
+        - 'w.sen-church-final-report-book-iii 252–53: 1, 2'
     tags: [name:hoover-j-edgar]
   - id: cal.1967.black-nationalism-6
     when: 1967, summer
@@ -20425,7 +20416,7 @@ entries:
     thread: black-nationalism
     also: [intelligence]
     c: In Philadelphia the FBI alerts the police, who arrest leaders of the Revolutionary Action Movement, a pro-Chinese Communist group, on every possible charge until they can no longer make bail; they spend most of the summer in jail, and no violence is traced to the group.
-    n: 'Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11), which cites it. [[w.churchill-cointelpro-papers]], 109, 112. Made public: [[w.churchill-cointelpro-papers]] (1990), after the report printed in the authors'' *Agents of Repression*. To check: SAC, Philadelphia, to Director, Aug. 30, 1967, printed in Churchill and Vander Wall, *Agents of Repression*, 45–7 (cited by [[w.churchill-cointelpro-papers]], 355 n.54).'
+    n: 'Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11), which cites it. [[w.churchill-cointelpro-papers]], 109, 112; [[w.sen-church-final-report-book-iii]], 220 n.156. Made public: [[w.churchill-cointelpro-papers]] (1990), after the report printed in the authors'' *Agents of Repression*. To check: SAC, Philadelphia, to Director, Aug. 30, 1967, printed in Churchill and Vander Wall, *Agents of Repression*, 45–7 (cited by [[w.churchill-cointelpro-papers]], 355 n.54).'
     tags: [state:pa, a:place:philadelphia, a:polity:prc]
   - id: cal.1967.black-nationalism-7
     when: '1967'
@@ -21445,8 +21436,13 @@ entries:
     date: '1967'
     thread: intelligence
     also: [civil-rights-the-executive]
-    c: The FBI Manual is revised to require field offices to furnish the "details" of Klan rallies and demonstrations.
-    n: '[[w.sen-church-final-report-book-ii]], 75. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 122 (1967), 2 (cited by [[w.sen-church-final-report-book-ii]], 75).'
+    c: The FBI Manual is revised to require field offices to furnish the "details" of Klan rallies and demonstrations.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 75; [[w.sen-church-final-report-book-iii]], 474 n.390. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 122 (1967), 2 (cited by [[w.sen-church-final-report-book-ii]], 75).'
+    src:
+      c: 98b8deb0
+      rows:
+        - 'w.sen-church-final-report-book-ii 75: 1'
+        - 'w.sen-church-final-report-book-iii 474 n.390: 1'
   - id: cal.1967.intelligence-6
     when: 1967, after July
     date: '1967'
@@ -21458,20 +21454,31 @@ entries:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.sen-church-final-report-book-ii]], 78–79; [[w.sen-church-final-report-book-ii]], 19 n.109. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Califano testimony, Jan. 27, 1976, 6–9 (cited by [[w.sen-church-final-report-book-ii]], 78–79). Names: Califano, Johnson, Ramsey Clark.'
+    n: '[[w.sen-church-final-report-book-ii]], 78–79; [[w.sen-church-final-report-book-ii]], 19 n.109; [[w.sen-church-final-report-book-iii]], 495 n.474. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Califano testimony, Jan. 27, 1976, 6–9 (cited by [[w.sen-church-final-report-book-ii]], 78–79). Names: Califano, Johnson, Ramsey Clark.'
     src:
       c: 1beb7308
       rows:
         - 'w.sen-church-final-report-book-ii 78–79: 3, 4, 5'
         - 'w.sen-church-final-report-book-ii 19 n.109: 2'
         - 'via w.sen-church-final-report-book-ii 79 n.337: 4'
+        - 'w.sen-church-final-report-book-iii 495 n.474: 5'
     tags: [name:califano-joseph-a-jr, name:johnson-lyndon-b, name:clark-ramsey, ok:fields-place, a:place:newark, a:place:detroit]
   - id: cal.1967.intelligence-7
     when: 1967–74
     date: '1967'
     thread: intelligence
-    c: From 1967 to 1974 the CIA sends the FBI over 5,000 reports, FBI reports reaching it at over 1,000 a month and each name in them taken as a standing request; Califano later tells the Committee (Jan. 27, 1976) that officials cannot believe a cause so clearly right could be so widely attacked without some foreign force behind it.
-    n: '[[w.sen-church-final-report-book-ii]], 98; [[w.sen-church-final-report-book-ii]], 254 & n.1. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Ober testimony, Oct. 28 and 30, 1975; Colby to Rockefeller, Aug. 8, 1975; Califano testimony, Jan. 27, 1976, 70 (cited by [[w.sen-church-final-report-book-ii]], 98). Names: Califano.'
+    c: From 1967 to 1974 the CIA sends the FBI over 5,000 reports, FBI reports reaching it at over 1,000 a month and each name in them taken as a standing request;{2} Califano later tells the Committee (Jan. 27, 1976) that officials cannot believe a cause so clearly right could be so widely attacked without some foreign force behind it.{3} Besides about 4,400 memoranda, some 1,000 cables carry them.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 98; [[w.sen-church-final-report-book-ii]], 254 & n.1; [[w.sen-church-final-report-book-iii]], 694, 699, 716; [[w.sen-church-final-report-book-iii]], 716. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Ober testimony, Oct. 28 and 30, 1975; Colby to Rockefeller, Aug. 8, 1975; Califano testimony, Jan. 27, 1976, 70 (cited by [[w.sen-church-final-report-book-ii]], 98). Names: Califano.'
+    src:
+      c: 04515b50
+      rows:
+        - 'w.sen-church-final-report-book-ii 98: 2, 3'
+        - 'w.sen-church-final-report-book-ii 254 & n.1: 2, 3'
+        - 'w.sen-church-final-report-book-iii 694, 699, 716: 2'
+        - 'w.sen-church-final-report-book-iii 716: 4'
     tags: [name:califano-joseph-a-jr]
   - id: cal.1967.intelligence-9
     when: '1967'
@@ -21491,16 +21498,26 @@ entries:
     date: '1967'
     thread: intelligence
     c: By his later statement, Clark denies FBI requests to tap Abba Eban on a visit to the country, a United Nations Secretariat employee, the Organization of Arab Students, the Tanzanian mission to the United Nations, the Soviet embassy's agricultural counselor's office and a TASS correspondent.
-    n: '[[w.sen-church-final-report-book-ii]], 106. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Statement of Ramsey Clark, hearings before the Senate Judiciary Subcommittee on Administrative Practice and Procedure (1974) (cited by [[w.sen-church-final-report-book-ii]], 106). Names: Ramsey Clark.'
+    n: '[[w.sen-church-final-report-book-ii]], 106; [[w.sen-church-final-report-book-iii]], 312. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Statement of Ramsey Clark, hearings before the Senate Judiciary Subcommittee on Administrative Practice and Procedure (1974) (cited by [[w.sen-church-final-report-book-ii]], 106). Names: Ramsey Clark.'
     tags: [name:clark-ramsey, a:polity:ussr]
   - id: cal.1967.intelligence-10
     when: 1967–68
     date: '1967'
     place: washington
     thread: intelligence
-    c: Richard Helms later testifies there was "a possibility" that he "mentioned" the CIA mail opening to President Johnson. No paper supports or refutes it.
-    n: '[[w.sen-church-final-report-book-ii]], 150. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 23, 1975, 28, 30–31 (cited by [[w.sen-church-final-report-book-ii]], 150 n.56). Names: Helms, Johnson. Check: whether he did.'
-    tags: [name:helms-richard, name:johnson-lyndon-b]
+    c: Richard Helms later testifies there was "a possibility" that he "mentioned" the CIA mail opening to President Johnson. No paper supports or refutes it.{1} Toward the end of his term Johnson has Helms report on Drew Pearson's allegation of CIA assassination attempts and asks about other "sensitive" operations;{3} Helms says that if he told him, he would have said, "We are getting into Russian mail."{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.sen-church-final-report-book-ii]], 150; [[w.sen-church-final-report-book-iii]], 596. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 23, 1975, 28, 30–31 (cited by [[w.sen-church-final-report-book-ii]], 150 n.56). Names: Helms, Johnson. Check: whether he did.'
+    src:
+      c: d4bb0b96
+      rows:
+        - 'w.sen-church-final-report-book-ii 150: 1'
+        - 'w.sen-church-final-report-book-iii 596: 3, 4'
+        - 'via w.sen-church-final-report-book-iii 596 n.142: 3'
+        - 'via w.sen-church-final-report-book-iii 596 n.144: 4'
+    tags: [name:helms-richard, name:johnson-lyndon-b, a:polity:ussr]
   - id: cal.1967.intelligence-11
     when: '1967'
     date: '1967'
@@ -21519,8 +21536,14 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition]
-    c: Richard Helms later testifies that President Johnson "was after this all the time," foreign direction of the peace movement coming up "almost daily and weekly," and that when a President keeps asking, the Director must find some way to improve his Agency's performance.
-    n: '[[w.sen-church-final-report-book-ii]], 181. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, President''s Commission on CIA Activities, Jan. 13, 1975, 163–64 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85); Richard Helms, testimony, the same commission, Apr. 28, 1975, 2434–35 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85). Names: Helms, Johnson. Check: the years. Check: the place.'
+    c: Richard Helms later testifies that President Johnson "was after this all the time," foreign direction of the peace movement coming up "almost daily and weekly," and that when a President keeps asking, the Director must find some way to improve his Agency's performance.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 181; [[w.sen-church-final-report-book-iii]], 689. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, President''s Commission on CIA Activities, Jan. 13, 1975, 163–64 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85); Richard Helms, testimony, the same commission, Apr. 28, 1975, 2434–35 (cited by [[w.sen-church-final-report-book-ii]], 181 n.85). Names: Helms, Johnson. Check: the years. Check: the place.'
+    src:
+      c: 8bca69d1
+      rows:
+        - 'w.sen-church-final-report-book-ii 181: 1'
+        - 'w.sen-church-final-report-book-iii 689: 1'
+        - 'via w.sen-church-final-report-book-iii 689 n.13: 1'
     gloss:
       title: Commentary
       text:
@@ -21556,3 +21579,323 @@ entries:
     c: Fred Vinson later tells the Committee that in 1967 the Justice Department averaged "fifty letters a week from Congress" demanding that "people like [Stokely] Carmichael be jailed," and that when he explained First Amendment limits at a hearing, a Congressman said "to hell with the First Amendment."
     n: '[[w.sen-church-final-report-book-ii]], 280 & n.53. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Fred Vinson, testimony, Jan. 27, 1976, 34 (cited by [[w.sen-church-final-report-book-ii]], 280 & n.53). Names: Vinson, Carmichael.'
     tags: [name:vinson-fred-m-jr, name:carmichael-stokely]
+  - id: cal.1967.black-nationalism-14
+    when: 1967–69
+    date: '1967'
+    place: chicago
+    thread: black-nationalism
+    also: [intelligence]
+    c: The FBI's liaison with the Chicago police Gang Intelligence Unit's Panther Squad, by the Special Agent's later testimony, visits it three to five times a week from 1967 through July 1969. Bureau and police both keep paid informants in the party and share their information; the FBI's is used to plan raids on the Chicago Panthers, and each opens its files to the other.
+    n: '[[w.sen-church-final-report-book-iii]], 222–23. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Special Agent, deposition, Feb. 26, 1975, 84, 90 (cited by [[w.sen-church-final-report-book-iii]], 222 n.165, 223 n.166); Chicago Field Office to FBI Headquarters, memorandum, Dec. 3, 1969, 2; Special Agent to Chicago Field Office, memorandum, Dec. 12, 1969 (cited by [[w.sen-church-final-report-book-iii]], 223 n.167).'
+    tags: [state:il, city:chicago, a:place:chicago]
+  - id: cal.1967.intelligence-30
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: By the late 1960s informants and undercover agents of the CIA and Army intelligence secretly penetrate domestic groups.
+    n: '[[w.sen-church-final-report-book-iii]], 228; [[w.sen-church-final-report-book-iii]], 790. Made public: [[w.sen-church-final-report-book-iii]] (1976). Check: the years.'
+  - id: cal.1967.intelligence-13
+    when: 1967–68
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: The FBI makes limited investigations to determine whether the Communist Party or other "subversive" elements direct or control the Vietnam Veterans Against the War, and concludes there is no such outside influence.
+    n: '[[w.sen-church-final-report-book-iii]], 235. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+  - id: cal.1967.intelligence-15
+    when: 1967–72
+    date: '1967'
+    place: san-diego
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: Godfrey and the Secret Army Organization firebomb, smash windows, shoot lug nuts with slingshots and break and enter. FBI agents later testify that Godfrey was told never to take part in illegal acts, though they recognized this was often hard; one recalls saying to stay with the group and find an excuse to bow out. Godfrey agrees that they would go ahead if the alternative was leaving the scene and being questioned.
+    n: '[[w.sen-church-final-report-book-iii]], 268–69. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Staff summary of FBI Agent No. 1 interview, Jan. 22, 1976, 26–27 (cited by [[w.sen-church-final-report-book-iii]], 269 n.229); Staff summary of Howard Berry Godfrey interview, Jan. 18, 1976, 54–55 (cited by [[w.sen-church-final-report-book-iii]], 269 n.230); Staff summary of member of San Diego District Attorney''s office interview, Jan. 22, 1976 (cited by [[w.sen-church-final-report-book-iii]], 268 n.226). Names: Godfrey.'
+    gloss:
+      - 'The Select Committee (1976): there is little evidence beyond Godfrey''s own claims that Godfrey prevented any violence; a member of the District Attorney''s office told the Committee that the FBI "couldn''t control" Godfrey ([[w.sen-church-final-report-book-iii]], 268).'
+    tags: [name:howard-berry-godfrey, state:ca, city:san-diego]
+  - id: cal.1967.intelligence-16
+    when: 1967–72
+    date: '1967'
+    place: san-diego
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: The Secret Army Organization's literature singles out the San Diego State professor Peter Bohmer, giving address, telephone, car and looks. While Godfrey and an associate watch Bohmer's house, the associate, by Godfrey's account, fires Godfrey's gun into it and hits Paula Tharp. The FBI keeps Godfrey on. Later an associate, William Yakopec, is convicted of bombing the Guild theatre, and Godfrey is surfaced.
+    n: '[[w.sen-church-final-report-book-iii]], 269–70. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Howard Berry Godfrey, grand jury testimony (cited by [[w.sen-church-final-report-book-iii]], 270 n.233). Names: Bohmer, Tharp, Godfrey, Yakopec. Check: the days of the shooting and the bombing.'
+    tags: [name:peter-bohmer, name:paula-tharp, name:william-yakopec, name:howard-berry-godfrey, state:ca, city:san-diego, a:place:san-diego]
+  - id: cal.1967.intelligence-14
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [crime-and-hijacking, congress]
+    c: A Justice Department bill would specifically authorize the President to use warrantless electronic surveillance for three foreign-related purposes and would bar the information from judicial or administrative proceedings.
+    n: '[[w.sen-church-final-report-book-iii]], 289. To check: Hearings on H.R. 5386 before Subcommittee No. 5 of the House Judiciary Committee (1967), 292 (cited by [[w.sen-church-final-report-book-iii]], 289 n.). Check: the place.'
+  - id: cal.1967.black-nationalism-13
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: black-nationalism
+    also: [intelligence]
+    c: 'The Domestic Intelligence Division is reorganized: the Subversives Control Section is abolished, inquiries into individual "subversives," Old Left and New, go back to the Internal Security Section, and a Racial Matters Section supervises black and white "extremist" groups.'
+    n: '[[w.sen-church-final-report-book-iii]], 511. Made public: [[w.sen-church-final-report-book-iii]] (1976). See [[cal.1967-10.king-2]]. Check: the calendar''s entry for October 1967, after the HSCA, calls the new section the Racial Intelligence Section. Check: the place.'
+  - id: cal.1967.intelligence-32
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: 'The CIA''s Operation CHAOS indexes every name from station, CIA and FBI reports in its HYDRA computer, keeping all without winnowing: an estimated 300,000 Americans indexed, files on about 7,500. FBI reports serve as a "data base" of names and associations.'
+    n: '[[w.sen-church-final-report-book-iii]], 694–96. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Chief, International Terrorism Group, CIA, testimony, President''s Commission on CIA Activities, Mar. 10, 1975 (cited by [[w.sen-church-final-report-book-iii]], 695 n.39). Check: the Rockefeller Commission counts 1,000 files on private organizations, the CIA 107 groups ([[w.sen-church-final-report-book-iii]], 695 n.43).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the bias of counterintelligence is toward inclusion, not selectivity ([[w.sen-church-final-report-book-iii]], 719).'
+  - id: cal.1967.intelligence-33
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: Ober sends the White House, the Attorney General, the Secretary of State and others 34 "M" memoranda of sensitive or timely items, among them a foreign government's grant to a dissident group, a reported plot to kidnap and murder officials, and radicals' speeches abroad.
+    n: '[[w.sen-church-final-report-book-iii]], 698. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: Ober.'
+    tags: [name:ober-richard]
+  - id: cal.1967.intelligence-34
+    when: 1967–68
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders]
+    c: At Helms's request Ober gives the Kerner Commission 26 reports, chiefly on black leaders' travel and speeches abroad and alleged foreign efforts to inflame racial unrest, some on reported plans for disorders from domestic sources.
+    n: '[[w.sen-church-final-report-book-iii]], 698. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Committee staff review of memoranda provided to the Kerner Commission (cited by [[w.sen-church-final-report-book-iii]], 698 n.61). Names: Ober, Helms.'
+    tags: [name:ober-richard, name:helms-richard]
+  - id: cal.1967.intelligence-35
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: CIA stations answer the general CHAOS requirement from their assets and local services, and Ober's special inquiries on conferences, foreigners and traveling Americans. Both Helms and Ober later testify that White House dissatisfaction helped expand CHAOS; Ober, that Helms never pressed him on its findings.
+    n: '[[w.sen-church-final-report-book-iii]], 694–95, 720–21. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Helms, deposition, President''s Commission on CIA Activities, Apr. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 721 n.154); Richard Ober, deposition, President''s Commission on CIA Activities, Mar. 28, 1975 (cited by [[w.sen-church-final-report-book-iii]], 721 n.154). Names: Ober, Helms.'
+    tags: [name:ober-richard, name:helms-richard]
+  - id: cal.1967.intelligence-36
+    when: 1967–73
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: 'Helms later testifies that the White House, under Johnson and Nixon, was dissatisfied with CIA findings of little foreign money or influence: "They just said you aren''t doing your job." CHAOS takes part in some half dozen major reports, each finding no significant foreign role. Isolated reports of foreign training, direction and money turn up; mutual encouragement is far more common.'
+    n: '[[w.sen-church-final-report-book-iii]], 681, 710, 720. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Helms, deposition, President''s Commission on CIA Activities, Apr. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 720 n.153). Names: Helms, Johnson, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): an administration may find it hard to accept that opposition to its policy is indigenous, and proving a negative pressed the CIA to widen its coverage ([[w.sen-church-final-report-book-iii]], 720–721).'
+    tags: [name:helms-richard, name:johnson-lyndon-b, name:nixon-richard-m]
+  - id: cal.1967.intelligence-37
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: The CIA's Operation CHAOS serves the FBI, most often covering Americans abroad at its request. Karamessines and Ober later acknowledge this assists internal security; Karamessines testifies the CIA has always accepted the FBI's requirements abroad.
+    n: '[[w.sen-church-final-report-book-iii]], 699, 716. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William Colby to the Vice President, letter with attachment, July 8, 1975 (cited by [[w.sen-church-final-report-book-iii]], 716 n.141); Thomas Karamessines, testimony, President''s Commission on CIA Activities, Feb. 18, 1975 (cited by [[w.sen-church-final-report-book-iii]], 716 n.139). See [[cal.1967.intelligence-7]]. Names: Karamessines, Ober.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): a major purpose of CHAOS in practice became taking part in the Bureau''s internal security work ([[w.sen-church-final-report-book-iii]], 716).'
+    tags: [name:karamessines-thomas-h, name:ober-richard]
+  - id: cal.1967.intelligence-38
+    when: 1967–74
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: Ober later testifies of the program that a study's "tidbits" need a data base to be read, the NSA being unfit to judge what matters. Karamessines testifies the screening of American dissidents reflects a general rise of such methods in the intelligence community.
+    n: '[[w.sen-church-final-report-book-iii]], 718–19. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Ober, testimony, Oct. 28, 1975 (cited by [[w.sen-church-final-report-book-iii]], 719 n.147); Thomas Karamessines, testimony, Oct. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 719 n.144). Names: Ober, Karamessines.'
+    gloss:
+      title: Commentary
+      text:
+        - 'David Blee, later Assistant Deputy Director for Operations, put the older CIA practice: "We have always said that we did not operate that way," penetrating foreign operations rather than watching what Americans did ([[w.sen-church-final-report-book-iii]], 718).'
+        - 'The Church Committee (1976): CHAOS took the "efficient" approach, working back from the American end by screening dissidents'' foreign contacts ([[w.sen-church-final-report-book-iii]], 718).'
+    tags: [name:ober-richard, name:karamessines-thomas-h]
+  - id: cal.1967.intelligence-39
+    when: 1967–73
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: 'Helms later testifies that jurisdiction divides at the water''s edge but that in matters foreign and domestic at once no President ever drew the line between the FBI and the CIA: "It is like cutting a man down the middle."'
+    n: '[[w.sen-church-final-report-book-iii]], 710. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Richard Helms, deposition, President''s Commission on CIA Activities, Apr. 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 710 n.112). Names: Helms.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): foreign links so broadly defined took in a substantial part of the militant protest groups, and read broadly the statute''s bar would mean the basic mission of CHAOS violated the charter ([[w.sen-church-final-report-book-iii]], 709–711).'
+    tags: [name:helms-richard]
+  - id: cal.1967.intelligence-40
+    when: 1967–70
+    date: '1967'
+    place: washington
+    thread: intelligence
+    c: Agents of MERRIMAC, the CIA Office of Security's watch on Washington's dissident groups, sometimes follow dissident leaders, photograph those at meetings, take license plates, trail people home and give small sums to groups. Their product goes to CHAOS. Osborn later testifies that requests from CHAOS widened it, and that Ober asked for all dissident information.
+    n: '[[w.sen-church-final-report-book-iii]], 720, 725. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Howard Osborn, testimony, President''s Commission on CIA Activities, Feb. 17, 1975 (cited by [[w.sen-church-final-report-book-iii]], 725 n.180); Howard Osborn, testimony, Oct. 3, 1975 (cited by [[w.sen-church-final-report-book-iii]], 720 n.151). Names: Osborn, Ober.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Osborn later testified: "over the course of this project we reported pretty much of everything we got"; its purpose was physical security "and I think we probably exceeded that" ([[w.sen-church-final-report-book-iii]], 725).'
+        - 'The Church Committee (1976): MERRIMAC took the CIA into actual penetration of dissident groups ([[w.sen-church-final-report-book-iii]], 728).'
+        - 'The Church Committee (1976): the belief that police could not give enough warning did not enlarge the CIA''s authority to act beyond its statutory limits ([[w.sen-church-final-report-book-iii]], 729).'
+    tags: [name:howard-j-osborn, name:ober-richard, a:place:washington]
+  - id: cal.1967.intelligence-17
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders, war-opposition]
+    c: In the fall, under pressure from the White House, the FBI and the Attorney General, the Army sets up a civil disturbance unit under its intelligence chief, Gen. William Yarborough. He later testifies that there was much evidence that the President, the Attorney General and the FBI Director were "deeply interested", but that he did not know of a direct order to set it up.
+    n: '[[w.sen-church-final-report-book-iii]], 745, 745 n.33. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William Yarborough, testimony, Sept. 10, 1975, 8 (cited by [[w.sen-church-final-report-book-iii]], 745 n.33). Names: Yarborough, Johnson, Ramsey Clark, Hoover.'
+    tags: [name:william-p-yarborough, name:johnson-lyndon-b, name:clark-ramsey, name:hoover-j-edgar, ok:fields-at]
+  - id: cal.1967.intelligence-18
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1967-10-21.intelligence
+    c: The FBI, Secret Service, Defense Intelligence Agency, military services and CIA send NSA names directly and receive intercepts. Of about 1,200 American names on the civil disturbance list, the FBI submits about 950 and the Secret Service about 180; the DIA submits 20 who traveled to North Vietnam, the CIA about 30 alleged radicals, and NSA itself about 50 to 75.
+    n: '[[w.sen-church-final-report-book-iii]], 746–47. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Allen, testimony, Oct. 29, 1975, *Hearings*, vol. 5, 28 (cited by [[w.sen-church-final-report-book-iii]], 746 n.38). The Air Force Office of Special Investigations, the Naval Investigative Service and the Army''s intelligence chief each submitted a few names; the State Department received some reports on terrorism and drugs. The order: after [[cal.1967-10-21.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 746–47).'
+    tags: [a:polity:drv]
+  - id: cal.1967.intelligence-19
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-18
+    c: NSA adds names to the watch lists to improve its selection, including aliases and officials of listed organizations, as Gen. Lew Allen, Jr. later explains, and NSA's Office of Security adds names for counterintelligence and counterespionage. Names include ordinary citizens protesting and organizations, some Communist fronts, others nonviolent and peaceful.
+    n: '[[w.sen-church-final-report-book-iii]], 743, 743 n.25. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: Allen. The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 743).'
+    tags: [name:allen-lew-jr]
+  - id: cal.1967.intelligence-20
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-18
+    c: NSA disseminates to other agencies about 2,000 reports from the watch lists, about 10 percent of them from communications between two Americans. Gen. Lew Allen, Jr. later testifies that a major terrorist act in the United States was prevented. Among the messages intercepted are one mentioning a U.S. Senator's wife, and others on a peace concert, a correspondent's report from Southeast Asia to his magazine and a pro-war activist's invitations to speakers for a rally.
+    n: '[[w.sen-church-final-report-book-iii]], 743, 747, 750 n.56. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Allen, testimony, Oct. 29, 1975, *Hearings*, vol. 5, 12–13 (cited by [[w.sen-church-final-report-book-iii]], 750 n.56). Names: Allen. Check: the years of the 2,000 reports; page 743 gives 1969–73, saying earlier material was destroyed, and page 747 gives 1967–73. The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 743).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): no evidence was found "of any significant foreign support or control of domstic dissidents" (the report''s spelling) ([[w.sen-church-final-report-book-iii]], 743). Selecting by the names of groups means NSA unnecessarily reviews many messages, a multiplier effect ([[w.sen-church-final-report-book-iii]], 750).'
+    tags: [name:allen-lew-jr, a:polity:us]
+  - id: cal.1967.intelligence-21
+    when: 1967–73
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1967.intelligence-18
+    c: The CIA asks NSA for the activities of Americans in civil disorders, radical, racial militant or antiwar causes, draft evasion or related media where they have "some foreign connection", such as travel, residence, conferences, or contact with foreign governments or Communist front organizations.{1} The CIA keeps files on alleged antiwar radicals for its CHAOS project, and the DIA follows travel to North Vietnam.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 751, 751 n.59. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: NSA Response, Aug. 22, 1975, 17 (cited by [[w.sen-church-final-report-book-iii]], 751 n.59). The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 751).'
+    src:
+      c: 23b636b1
+      rows:
+        - 'w.sen-church-final-report-book-iii 751, 751 n.59: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 751 n.59: 1'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the agencies'' requests reflected "the overriding fear that the nation was being undermined internally and externally" ([[w.sen-church-final-report-book-iii]], 752).'
+    tags: [a:polity:drv]
+  - id: cal.1967.intelligence-22
+    when: 1967–69
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-18
+    c: NSA asks some agencies to destroy or return watch list intercepts within two weeks.{1} Gen. Lew Allen, Jr. later testifies that the handling controls were so restrictive that the value was "significantly diminished".{2} Much of the material goes out serialized, with a high classification and limited by-name distribution;{3} intercepts between two Americans are Top Secret, omit NSA as the source, carry "For Background Use Only" and are not filed with regular intelligence.{4}
+    n: '[[w.sen-church-final-report-book-iii]], 747–48. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Senior NSA official No. 2, testimony, Sept. 18, 1975, 39–40 (cited by [[w.sen-church-final-report-book-iii]], 747 n.43-44). Names: Allen. The order: after [[cal.1967.intelligence-18]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 747–48).'
+    src:
+      c: 2bd93808
+      rows:
+        - 'w.sen-church-final-report-book-iii 747–48: 1, 2, 3, 4'
+        - 'via w.sen-church-final-report-book-iii 747 n.43: 1'
+        - 'via w.sen-church-final-report-book-iii 747 n.44: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the secrecy came not from the nature of the messages, most personal and innocuous, but from the fact that citizens were involved ([[w.sen-church-final-report-book-iii]], 747).'
+    tags: [name:allen-lew-jr]
+  - id: cal.1967.intelligence-23
+    when: 1967–69
+    date: '1967'
+    place: fort-meade
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-22
+    c: Benson Buffham later testifies that the intercepts between Americans were shown as "show-to items" rather than filed, so that no record of them would be in other Agency files, and that he believed intercepting and disseminating them was outside NSA's mission.
+    n: '[[w.sen-church-final-report-book-iii]], 748. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Benson Buffham, testimony, Sept. 12, 1975, 34, 73 (cited by [[w.sen-church-final-report-book-iii]], 748 n.46, n.49). Names: Buffham. The order: after [[cal.1967.intelligence-22]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 748).'
+    tags: [name:buffham-benson-k]
+  - id: cal.1967.civil-disorders-7
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: civil-disorders
+    also: [intelligence]
+    follows:
+      - cal.1967-09-12.civil-disorders-detroit
+    c: In the fall, reacting to Vance's recommendation, the Army appoints a special task force to study civil disturbances and recommend what its role should be.
+    n: '[[w.sen-church-final-report-book-iii]], 796. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1967-09-12.civil-disorders-detroit]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 796).'
+    tags: [ok:fields-at]
+  - id: cal.1967.intelligence-25
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: Late in the year the Army's intelligence chief tells the Under Secretary that Army intelligence is "not engaged in any concerted investigative effort to determine the routes of domestic discontent", outside agencies' reports being enough to keep field commanders informed.
+    n: '[[w.sen-church-final-report-book-iii]], 796–97. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Jordan to the Under Secretary of the Army, memorandum for record, undated, 1974 *Hearings*, 288 (cited by [[w.sen-church-final-report-book-iii]], 797 n.53).'
+    tags: [ok:fields-at]
+  - id: cal.1967.intelligence-26
+    when: '1967'
+    date: '1967'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967.civil-disorders-7
+    c: 'In the winter pressure on the Army for civil unrest information mounts: it has about 1,200 agents who can mix with young dissidents and, apart from the FBI, almost the only independent nationwide teletype network. The Army task force recommends continuous investigation of subversive participation and new collection criteria to "serve to indicate potential areas of civil disturbance."'
+    n: '[[w.sen-church-final-report-book-iii]], 797. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Jordan to the Secretary of the Army, "Review of Civil Disturbance Intelligence History," 1974 *Hearings*, 289 (cited by [[w.sen-church-final-report-book-iii]], 797 n.59-60). The order: after [[cal.1967.civil-disorders-7]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 797).'
+    tags: [ok:fields-at]
+  - id: cal.1967.intelligence-27
+    when: '1967'
+    date: '1967'
+    place: new-york-city
+    thread: intelligence
+    also: [black-nationalism, press]
+    c: Army agents posing as newsmen interview H. Rap Brown and Stokely Carmichael in New York, a representative of the Reporters Committee for Freedom of the Press later testifies.
+    n: '[[w.sen-church-final-report-book-iii]], 802. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Fred P. Graham, testimony, *Freedom of the Press* hearings, 1971, 260 (cited by [[w.sen-church-final-report-book-iii]], 802 n.102). Names: Brown, Carmichael, Graham.'
+    tags: [name:brown-h-rap, name:carmichael-stokely, a:place:new-york-city]
+  - id: cal.1967.intelligence-28
+    when: 1967–70
+    date: '1967'
+    thread: intelligence
+    also: [war-opposition]
+    c: Army reports on civilians are fed routinely to the FBI, Navy and Air Force and sometimes to the CIA and DIA, from data banks, some of them computerized.{1} Its files include Whitney Young, Julius Hobson, Arlo Guthrie, Jesse Jackson and Walter Fauntroy, with clergy, teachers, journalists, attorneys, a laborer, a taxi driver and others.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 803–04. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Stein, testimony, 1971 *Hearings*, 264, 266; 1973 Report, 4 (cited by [[w.sen-church-final-report-book-iii]], 803 n.118, 804 n.123). Names: Whitney Young, Hobson, Guthrie, Jesse Jackson, Fauntroy. Check: the place.'
+    src:
+      c: a4845c1e
+      rows:
+        - 'w.sen-church-final-report-book-iii 803–04: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 803 n.122: 2'
+    tags: [name:jesse-jackson, name:walter-fauntroy]
+  - id: cal.1967.intelligence-29
+    when: 1967–70
+    date: '1967'
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1967.intelligence-28
+    c: A former Army intelligence analyst later tells the Senate that Army files covered "virtually every group engaged in dissent in the United States", among them the ACLU, NAACP, Urban League and SCLC, CORE, Women Strike for Peace, the American Friends Service Committee, *Ramparts*, the Anti-Defamation League, SANE, Clergy and Laymen Concerned About the War, Business Executives Move to End the War, and also *National Review*, the John Birch Society, Young Americans for Freedom, the Klan and the National Organization for Women.
+    n: '[[w.sen-church-final-report-book-iii]], 804. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Stein, testimony, 1971 *Hearings*, 264 (cited by [[w.sen-church-final-report-book-iii]], 804 n.124-125). The order: after [[cal.1967.intelligence-28]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 804).'
+    src:
+      c: 53c9c02a
+      rows:
+        - 'w.sen-church-final-report-book-iii 804: all'
+        - 'via w.sen-church-final-report-book-iii 804 n.124: all'
+    tags: [a:polity:us]
