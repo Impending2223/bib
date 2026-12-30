@@ -4122,10 +4122,6 @@ entries:
         - 'w.buchanan-greatest-comeback 15: 2'
         - 'w.witcover-resurrection-of-richard-nixon 89–90: 1, 2'
         - 'w.wicker-one-of-us 274: ?'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): "Perhaps with the Cleveland debacle in mind, Nixon told me: ''Buchanan, if you ever hear of a group forming up to "Stop X," put your money on X.''" ([[w.buchanan-greatest-comeback]], 15).'
     tags: [name:romney-george-w, name:scranton-william-w, name:brownell-herbert-jr, name:bliss-ray-c, name:hall-leonard-w, name:rockefeller-nelson, name:nixon-richard-m, name:rhodes-james-a, city:cleveland, a:place:cleveland, a:place:detroit, a:place:michigan]
     time_range:
       - 1964-06-09T10:00Z
@@ -4611,7 +4607,7 @@ entries:
     gloss:
       title: Commentary
       text:
-        - 'Witcover (1972): that spring Nixon, professing disinterest, quietly fueled stop-Goldwater efforts in the hope the party would turn to him, and antagonized everybody. ([[w.witcover-white-knight]], 119).'
+        - 'Witcover (1972): Nixon fueled the stop-Goldwater efforts in the hope the party would turn to him, and antagonized everybody ([[w.witcover-white-knight]], 119).'
     tags: [name:nixon-richard-m, name:romney-george-w, name:goldwater-barry-m, city:cleveland, name:scranton-william-w, a:place:cleveland, a:place:michigan]
     aliases: [cal.1964.elections-1964-primaries-2]
     time_range:
@@ -4792,13 +4788,13 @@ entries:
     thread: elections-1964-scranton
     follows:
       - cal.1964-06-09.elections-1964
-    c: 'Cleveland. Nixon tells the reporters in his corridor to make way for Romney, coming to talk of the nomination. In the suite, by Unger, who is there, Nixon: a run "to represent something affirmative" will not hurt the party, a run "just to stop Goldwater" will split it worse. By Romney''s account Nixon urges him to be a full-time candidate. Romney gone, Nixon asks Unger for a seat on the next plane east. The Nixon version: he never urged Romney to run, only to go cautiously, not single out Goldwater, and be sure of support.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 91–92 (Romney to Witcover five years later; the Nixon version: that Nixon never urged Romney to run). Names: Nixon, Romney, Unger, Goldwater.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Romney (to Witcover, about 1969): "Nixon tried to persuade me to be a full-time candidate"; told of a draft, Romney said he had a commitment in Michigan, and Nixon urged him to show the press he was considering campaigning on the issues, never indicating he was available himself ([[w.witcover-resurrection-of-richard-nixon]], 91).'
-        - 'Unger (later): "What Nixon was trying to do was to get through the convention with a party" ([[w.witcover-resurrection-of-richard-nixon]], 92).'
+    c: 'Cleveland. Nixon tells the reporters in his corridor to make way for Romney, coming to talk of the nomination. In the suite, by Unger, who is there, Nixon: a run "to represent something affirmative" will not hurt the party, a run "just to stop Goldwater" will split it worse. By Romney''s account Nixon urges him to be a full-time candidate. Romney gone, Nixon asks Unger for a seat on the next plane east. The Nixon version: he never urged Romney to run, only to go cautiously, not single out Goldwater, and be sure of support.{1} By Unger''s later account, Nixon is trying to get through the convention with a party.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 91–92 (Romney to Witcover five years later; the Nixon version: that Nixon never urged Romney to run); [[w.witcover-resurrection-of-richard-nixon]], 92. Names: Nixon, Romney, Unger, Goldwater.'
+    src:
+      c: d8da2fc2
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 91–92: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 92: 2'
     tags: [name:nixon-richard-m, name:romney-george-w, name:unger-sherman-e, name:goldwater-barry-m, a:place:cleveland]
   - id: cal.1964-06-09.elections-1964-scranton-4
     when: June 9
@@ -4847,8 +4843,13 @@ entries:
     thread: elections-1964-scranton
     also: [republican-party]
     part_of: cal.1964-06-09.elections-1964
-    c: 'Cleveland. Romney, leaving Nixon''s suite, is considering campaigning on the issues; Nixon, some forty-five minutes later: "not a stop-Goldwater movement, but an attempt to write a good platform in keeping with the progressive traditions of the Republican Party." Romney then sends Milliman, his press secretary, into the pressroom: he is not running under any circumstances.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 92. See [[cal.1964-06-09.elections-1964]]. Names: Romney, Nixon, Milliman.'
+    c: 'Cleveland. Romney, leaving Nixon''s suite, is considering campaigning on the issues; Nixon, some forty-five minutes later: "not a stop-Goldwater movement, but an attempt to write a good platform in keeping with the progressive traditions of the Republican Party." Romney then sends Milliman, his press secretary, into the pressroom: he is not running under any circumstances.{1} By Romney''s later account Nixon urges him at least to show the press he is weighing a campaign on the issues, and never says he is available himself.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 92; [[w.witcover-resurrection-of-richard-nixon]], 91. See [[cal.1964-06-09.elections-1964]]. Names: Romney, Nixon, Milliman.'
+    src:
+      c: 32570b4f
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 92: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 91: 2'
     tags: [name:romney-george-w, name:nixon-richard-m, name:richard-milliman, a:place:cleveland]
   - id: cal.1964-06-10.civil-rights-bill
     when: June 10
@@ -6945,12 +6946,18 @@ entries:
     when: June 12
     date: '1964-06-12'
     thread: elections-1964-scranton
-    c: 'The day of Scranton''s formal announcement, Nixon tells reporters he will endorse neither Scranton nor anyone else before the convention. Goldwater: "It''s just like Nixon to set this up and run off to London."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 94; [[w.ambrose-nixon]], vol. 2, 52. See [[cal.1964-06-12.elections-1964]]. Names: Nixon, Scranton, Goldwater.'
+    c: 'The day of Scranton''s formal announcement, Nixon tells reporters he will endorse neither Scranton nor anyone else before the convention. Goldwater: "It''s just like Nixon to set this up and run off to London."{1} Nixon, professing disinterest, has been quietly fueling stop-Goldwater efforts.{2} Goldwater says after the 1968 election that as far as he knows Nixon had nothing to do with it at Cleveland or tried to get anyone to run, and that had Nixon wanted to run he would have withdrawn for him.{3}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 94; [[w.ambrose-nixon]], vol. 2, 52. [[w.witcover-white-knight]], 119; [[w.witcover-resurrection-of-richard-nixon]], 94 n.. See [[cal.1964-06-12.elections-1964]]. Names: Nixon, Scranton, Goldwater.'
+    src:
+      c: 5938469b
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 94: 1'
+        - 'w.ambrose-nixon vol. 2, 52: 1'
+        - 'w.witcover-white-knight 119: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 94 n.: 3'
     gloss:
       title: Commentary
       text:
-        - 'Goldwater (to Witcover, after 1968): "Dick as far as I know had nothing to do with it" at Cleveland; he did not believe Nixon tried to get Romney or anyone else to run, and had Nixon wanted to run in 1964 he would have withdrawn for him ([[w.witcover-resurrection-of-richard-nixon]], 94 n.).'
         - 'Hatfield (later): Nixon "seldom confided his intimate thoughts," so people "always are ready to believe the worst interpretation" ([[w.witcover-resurrection-of-richard-nixon]], 94 n.).'
     tags: [name:nixon-richard-m, name:scranton-william-w, name:goldwater-barry-m, a:place:london]
   - id: cal.1964-06-13.desegregation-public-places
@@ -14248,17 +14255,14 @@ entries:
     at: after 1964-06-23
     thread: elections-1964-scranton
     also: [vietnam]
-    c: 'After his resignation from Saigon, Lodge to Eisenhower to ask his help for Scranton; Eisenhower will not move in public. Rockefeller telephones Eisenhower to plead for Scranton: he must preserve his influence. "For what?"'
-    n: '[[w.white-making-of-the-president-1965]], 158; [[w.wicker-one-of-us]], 275 (Eisenhower fails to give Scranton firm backing). See [[cal.1964-06-23.vietnam]]. Names: Lodge, Eisenhower, Scranton, Rockefeller. Check: the days.'
+    c: 'After his resignation from Saigon, Lodge to Eisenhower to ask his help for Scranton; Eisenhower will not move in public. Rockefeller telephones Eisenhower to plead for Scranton: he must preserve his influence. "For what?"{1} The retired Eisenhower looks on more or less helplessly from his Pennsylvania farm.{2}'
+    n: '[[w.white-making-of-the-president-1965]], 158; [[w.wicker-one-of-us]], 275 (Eisenhower fails to give Scranton firm backing); [[w.wicker-one-of-us]], 271. See [[cal.1964-06-23.vietnam]]. Names: Lodge, Eisenhower, Scranton, Rockefeller. Check: the days.'
     src:
-      c: 025e1c47
+      c: 5b2af000
       rows:
-        - 'w.white-making-of-the-president-1965 158: all'
+        - 'w.white-making-of-the-president-1965 158: 1'
         - 'w.wicker-one-of-us 275: ?'
-    gloss:
-      title: Commentary
-      text:
-        - 'Wicker (1991): the retired Eisenhower, never much of a party man, looked on more or less helplessly from his Pennsylvania farm ([[w.wicker-one-of-us]], 271).'
+        - 'w.wicker-one-of-us 271: 2'
     tags: [name:lodge-henry-cabot, name:eisenhower-dwight-d, name:scranton-william-w, name:rockefeller-nelson, a:place:saigon]
   - id: cal.1964-06.elections-1964-4
     when: June

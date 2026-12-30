@@ -79,6 +79,7 @@ Done, Dec. 30, 2026:
 
 To do:
 
+0. **The records behind the books (C30; the owner, Dec. 29 and 30, 2026)**, not finished. The script (`tools/witnesses/join_notes.py`, run Dec. 29) named them behind "To check:" where it was sure. Left, by entry, in `notes/witnesses/`: Gellman, *Campaign* 451, *Apprentice* 71; Black 610; Farrell 390; Ambrose I 321, II 246; Wicker 104: whole lines or parts of lines, for a reader. Aitken has no list yet. The archival records in Gellman's notes to pp. 1-59 are not registered. The entries made on Dec. 30 from the commentary paragraphs (about 115) mostly name none: to be joined after that merge. *White Knight* and Buchanan have no source notes: the witness is the speaker the page names.
 4. The year-dated entries of the other books, about 340 (*Resurrection* 75, Farrell 56, Rarick 50, Ambrose 48, HoSang 44, Aitken 42, Black 12, Wicker 8).
 5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`), book by book.
 6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
