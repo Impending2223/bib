@@ -4450,7 +4450,7 @@ entries:
     thread: west-germany
     also: [yugoslavia, france]
     c: The French embassy in Belgrade reports on German-Yugoslav relations.
-    n: '[[w.ddf-1962]], II, no. 201, 558 n.1. Dispatch 538/EU, not printed: the subject only. Made public: [[w.ddf-1962]] (1999).'
+    n: '[[w.ddf-1962]], II, no. 201, 558 n.1. Dispatch 538/EU, not printed: the subject only. [[w.ddf-1962]], II, no. 145, 397 n.2 (the dispatch''s title, "Relations with Federal Germany"). Made public: [[w.ddf-1962]] (1999).'
     tags: [a:place:belgrade, a:polity:de, a:polity:fr]
   - id: cal.1962-08-14.congress
     when: Aug. 14
@@ -4992,8 +4992,13 @@ entries:
     place: belgrade
     thread: west-germany
     also: [yugoslavia, france]
-    c: The French embassy in Belgrade reports on the German question.
-    n: '[[w.ddf-1962]], II, no. 201, 558 n.1. Telegram 680, not printed: the subject only. Made public: [[w.ddf-1962]] (1999).'
+    c: The French embassy in Belgrade reports on the German question.{1} Its telegram treats a peace treaty with Germany.{2}
+    n: '[[w.ddf-1962]], II, no. 201, 558 n.1. Telegram 680, not printed: the subject only. [[w.ddf-1962]], II, no. 145, 398 n.1. Made public: [[w.ddf-1962]] (1999).'
+    src:
+      c: eb934b26
+      rows:
+        - 'w.ddf-1962 II, no. 201, 558 n.1: 1'
+        - 'w.ddf-1962 II, no. 145, 398 n.1: 2'
     tags: [a:place:belgrade, a:polity:de, a:polity:fr]
   - id: cal.1962-08-16.conservation
     when: Aug. 16–18
@@ -7946,6 +7951,14 @@ entries:
     thread: farm
     c: The Senate passes the fiscal 1963 Agriculture appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-08-25.yugoslavia
+    when: Aug. 25
+    date: '1962-08-25'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany, france]
+    c: The French embassy in Belgrade reports on a peace treaty with Germany.
+    n: '[[w.ddf-1962]], II, no. 145, 398 n.1. Telegrams 692–95, not printed: the subject only. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-08-15.west-germany-2]].'
   - id: cal.1962-08-26.china-leadership
     when: Aug. 26
     date: '1962-08-26'
@@ -10316,3 +10329,12 @@ entries:
     thread: congress
     c: The Senate passes the fiscal 1963 independent offices appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-08.middle-east-yemen
+    when: Aug., late
+    date: 1962-08
+    at: before 1962-08-21
+    thread: middle-east-yemen
+    also: [egypt]
+    c: Anti-monarchist and pro-Nasser demonstrations take place in Yemen.
+    n: '[[w.ddf-1962]], II, no. 154, 421 n.1. Names: Nasser.'
+    tags: [name:nasser-gamal-abdel]
