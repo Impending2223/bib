@@ -1,0 +1,79 @@
+# The 1968 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1968-04-05.king
+  line: ['1', '2', '3', '4', 'The meeting in the Cabinet Room, below.']
+  parts:
+  - u: ['Johnson''s meeting with Negro leaders and members of Congress on Apr. 5:', '5']
+    t: [king, civil-rights-the-executive]
+    sub:
+    - ['Apr. 5: At 11 a.m.', 'Apr. 5: at 11 a.m.']
+  order: false
+- id: cal.1968-07-19.vietnam
+  line: ['1', '6', '4', 'Clifford''s warning and the joint statement, below.']
+  parts:
+  - u: ['5']
+    t: [vietnam, vietnam-diplomacy]
+    sub:
+    - ['are at Honolulu. Before', 'are with Johnson at Honolulu. Before']
+  - u: ['At Honolulu, Johnson and Thiệu:', '2', '3']
+    t: [vietnam, vietnam-saigon]
+  order: false
+- id: cal.1968-07-31.court-fortas
+  line: ['1', '5', '6', 'On steel, on school aid and on infiltration, below.']
+  parts:
+  - u: ['At his news conference of July 31, Johnson:', '2']
+    t: [steel]
+  - u: ['At his news conference of July 31, Johnson:', '3']
+    t: [school-aid]
+  - u: ['At his news conference of July 31, Johnson:', '4']
+    t: [vietnam, vietnam-operations]
+  order: false
+  also: []
+- id: cal.1968-10-13.china-leadership
+  line: ['1', '2', '4', '5', '10', '12', 'Mao''s speech and his words on the members, below.']
+  parts:
+  - u: ['Mao, opening the Twelfth Plenum on Oct. 13:', '3', '6', '7', '8', '9']
+    t: [china-ninth-congress, china-mao-cr]
+    sub:
+    - ['Oct. 13: Mao: two views', 'Oct. 13: two views']
+    - ['Mao: the Cultural Revolution completely', 'The Cultural Revolution completely']
+  - u: ['At the Twelfth Plenum''s opening on Oct. 13:', '11']
+    t: [china-ninth-congress, china-organization]
+  order: false
+  also: [china-mao-cr]
+- id: cal.1968-10-31.china-leadership
+  line: ['1', '2', '3', '4', '5', '6', '8', '14', '15', '16', 'Mao''s words at the close, below.']
+  parts:
+  - u: ['Mao, closing the Twelfth Plenum on Oct. 31:', '7', '9', '10', '11', '12', '13', '17', '18', '19']
+    t: [china-ninth-congress, china-mao-cr]
+    sub:
+    - ['Oct. 31: Mao speaks:', 'Oct. 31, speaks:']
+    - ['Mao also: Deng', 'Also: Deng']
+  order: false
+leave:
+  cal.1968-02-06.vietnam-tet: 'not split: one item of business'
+  cal.1968-02-07.vietnam-khe-sanh: 'not split: one sitting on the war, its items a line each'
+  cal.1968-02-09.vietnam-tet: 'not split: one debate on one question, its speakers a line each'
+  cal.1968-02-18.china-leadership: 'not a sitting: one order'
+  cal.1968-03-16.elections-1968-3: 'not a sitting: several persons'' words on one day'
+  cal.1968-03-24.china-leadership: 'not split: one rally on one matter'
+  cal.1968-03-30.china-leadership-2: 'not split: one item of business'
+  cal.1968-03-30.king-poor-peoples: 'not split: one debate on one question, its speakers a line each'
+  cal.1968-04-24.vietnam-hanoi: 'not split: one resolution'
+  cal.1968-05-25.robert-kennedy-campaign-2: 'not split: one item of business'
+  cal.1968-06-04.elections-1968-2: 'not a sitting: election returns'
+  cal.1968-01-17.program: 'not split: one speech'
+  cal.1968-07-06.elections-1968-2: 'not split: one talk'
+  cal.1968-07-24.crime-and-hijacking: 'not split: one vote, with its amendments'
+  cal.1968-07-24.vietnam-hanoi: 'not split: one item of business'
+  cal.1968-07-31.foreign-aid: 'not split: one bill''s amendments'
+  cal.1968-08-01.elections-1968-chicago: 'not split: one talk'
+  cal.1968-08-20.soviet-union-czechoslovakia-3: 'not split: one item of business'
+  cal.1968-08-27.elections-1968-2: 'not a sitting: election returns'
+  cal.1968-10-15.china-leadership-4: 'not split: one exchange'
+  cal.1968-10-17.china-leadership-2: 'not split: one item of business'
+  cal.1968-10-17.china-leadership-5: 'not split: one item of business'
+  cal.1968-10.china-leadership-28: 'not split: one speech'
+  cal.1968-10.china-leadership-29: 'not split: one item of business'
+  cal.1968-11-23.space: 'not split: one visit'
+  cal.1968-12-05.china-leadership: 'not split: one speech'
