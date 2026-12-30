@@ -213,3 +213,13 @@ def test_changes_and_stale(monkeypatch, tmp_path):
     monkeypatch.setattr(N, "table", lambda: old)
     assert T.stale(old) == ""
     assert "1 rows to add, 1 to drop, 1 changed" in T.stale(new)
+
+
+def test_a_readers_verdicts_are_yes_or_no_and_name_a_person():
+    """sources/cjk-verdicts.tsv (nameforms STYLE 6)."""
+    from bib import lives, nameforms
+    nameforms.reader_verdicts.cache_clear()
+    v = nameforms.reader_verdicts()
+    assert v[("tan-kah-kee", "陈嘉庚")] == "yes" and v[("dange", "丹吉")] == "no"
+    assert set(v.values()) <= {"yes", "no"}
+    assert {k for k, _ in v} <= set(lives.register())
