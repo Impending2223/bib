@@ -7516,3 +7516,12 @@ Each awaits a source that gives its time; the book gives none.
 - The "Hairy" project (XXVIII 57 n.7): cal.1964-05-23.laos-3.
 - Helms's China memorandum of May 25 (XXX 32), not declassified: cal.1964-05-25.intelligence-2.
 - XV 43 n.2 dates Bonn telegram 4310 May 10, though the body says the other subjects of May 23 are being reported separately: find the telegram (POL GER W-US): cal.1964-05-23.west-germany.
+
+## FRUS May 26-28, 1964 (frus-1964-05-9, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-9-sonnet.md)
+
+- The unread records of the footnotes are in the witness registry and behind "To check:" on their entries.
+- The Internal Defense Plan for Saudi Arabia, FRUS 1964-68, XXI, doc. 227; doc. 228 does not date it: cal.1964-05-28.saudi-arabia.
+- IX 220 n.2: the writer and day of the handwritten "meaning?" (Johnson Library copy): cal.1964-05-27.farm.
+- Lodge to State, May 21, 1964 (FRUS 1964-68, I, doc. 165), the talk Lodge recalls: cal.1964-05-25.vietnam-saigon.
+- Johnson's May 20 letter to Nasser, FRUS 1964-68, XVIII, doc. 59: cal.1964-05-28.egypt.
+- XXX 33 names "Grant" by surname and title only (Director, Asian Communist Affairs): settle the first name, and the people row "grant": cal.1964-05-28.china.
