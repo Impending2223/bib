@@ -1,0 +1,188 @@
+patch: frus-1964-05-6-merger
+by: 'the merger of frus-1964-05-6, Dec. 30, 2026: units of FRUS 1964-68 documents of May 1964 moved from notes into lines or told in full'
+ops:
+- add:
+    entry:
+      id: cal.1964-05-17.israel-12
+      when: May 17
+      date: '1964-05-17'
+      place: jerusalem
+      thread: israel
+      also:
+      - west-germany
+      - britain
+      part_of: cal.1964-05-17.israel
+      follows:
+      - cal.1964-05-17.israel-3
+      c: Eshkol asks what if the Germans say no; Feldman would rather not speculate. American friends of Israel are being asked not to question its arms needs in the delicate period, and Eshkol should have his Embassy do the same; if the plan became public it could not be carried out; approach the British and Germans at once.
+      n: '[FRUS 1964–68, XVIII, doc. 58](https://history.state.gov/historicaldocuments/frus1964-68v18/d58). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1964-05-17.israel]]. Names: Eshkol, Feldman.'
+      tags:
+      - name:eshkol-levi
+      - name:feldman-myer
+- add:
+    entry:
+      id: cal.1964-05-18.west-germany-10
+      when: May 18
+      date: '1964-05-18'
+      place: washington
+      thread: west-germany
+      also:
+      - cuba
+      - berlin-and-vienna
+      - vietnam
+      part_of: cal.1964-05-18.west-germany-2
+      follows:
+      - cal.1964-05-18.west-germany-6
+      c: 'Rusk, on Khrushchev''s remark to the Danish premier about answering a move against Cuba in Berlin: Cuba is very explosive; overflights go on, and for now he must be sure there are no missiles there; the Soviets train Cubans on surface-to-air missiles and hand them over, and the Cubans may be more nervous than the Soviets; not immediate, but it could worsen; other means may in time replace overflights. South Vietnam is also very dangerous.'
+      n: '[FRUS 1964–68, XV, doc. 40](https://history.state.gov/historicaldocuments/frus1964-68v15/d40). Made public: FRUS 1964–68, XV (1999). See [[cal.1964-05-18.west-germany-2]]. Names: Rusk, Khrushchev.'
+      tags:
+      - name:rusk-dean
+      - name:khrushchev-nikita-s
+- add:
+    entry:
+      id: cal.1964-05-19.portugal-4
+      when: May 19
+      date: '1964-05-19'
+      place: washington
+      thread: portugal
+      also:
+      - angola
+      - africa
+      part_of: cal.1964-05-19.portugal-2
+      c: 'Fredericks: a tragedy that Portugal did not reform a decade ago, which might have forestalled the rebellion; most African leaders, whatever their private reservations, have to espouse self-determination; could African pressure be stopped, Lisbon would have no reason to change even slowly; the talks also turn Africans from pressing Washington to produce an immediate settlement.'
+      n: '[FRUS 1964–68, XXIV, doc. 420](https://history.state.gov/historicaldocuments/frus1964-68v24/d420). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1964-05-19.portugal-2]]. Names: Fredericks.'
+      tags:
+      - name:fredericks-j-wayne
+- edit:
+    id: cal.1964-05-17.israel-3
+    base: 0c44ead4
+    set:
+      n: '[FRUS 1964–68, XVIII, doc. 58](https://history.state.gov/historicaldocuments/frus1964-68v18/d58). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1964-05-17.israel]]. Names: Feldman, Sloan, Eshkol, Erhard, Johnson.'
+- edit:
+    id: cal.1964-05-17.israel-5
+    base: 70a8fca3
+    set:
+      follows:
+      - cal.1964-05-17.israel-12
+- edit:
+    id: cal.1964-05-18.west-germany-6
+    base: 33da5bba
+    set:
+      c: 'Rusk: Khrushchev has serious problems; Peking is probably right from the Communist side; Soviet troops out of East Germany could lose all Eastern Europe. Brandt: the East jams less, needing the equipment against China (Rusk surprised, asks Creel to report). Knappstein: persuade Khrushchev the GDR''s fall would not cost him Eastern Europe, though the GDR, unlike those states, is no nation.'
+      also:
+      - berlin-and-vienna
+    kind: expand
+- edit:
+    id: cal.1964-05-18.west-germany-7
+    base: 29940c10
+    set:
+      follows:
+      - cal.1964-05-18.west-germany-10
+- edit:
+    id: cal.1964-05-18.west-germany-2
+    base: d8d0e04a
+    set:
+      c: 'Brandt calls on Rusk, with Knappstein, Lilienfeld, Schuetz and Bahr, Creel and Ausland with Rusk. Rusk: keep Berlin and German questions from becoming partisan in either country, or the Soviets gain; his mention of bipartisanship at a Bonn dinner years ago amused some. Brandt: how it goes in Germany is unsure; the coalition on foreign policy differs from the domestic; no say in the CDU or CSU; he and Schroeder agreed a common front before The Hague; unification should be linked to long-run problems; the test ban awaits the Bundestag. Parts: Eastern Europe and Soviet talks; disarmament and linkage; Germany, Poland and Ulbricht; Khrushchev, Cuba and joint projects.'
+      n: '[FRUS 1964–68, XV, doc. 40](https://history.state.gov/historicaldocuments/frus1964-68v15/d40). Made public: FRUS 1964–68, XV (1999). Names: Brandt, Rusk, Knappstein, Lilienfeld, Schuetz, Bahr, Creel, Ausland, Schroeder, Ulbricht, Khrushchev.'
+    kind: expand
+- edit:
+    id: cal.1964-05-19.morocco
+    base: 67416d22
+    set:
+      n: '[FRUS 1964–68, XXIV, doc. 103](https://history.state.gov/historicaldocuments/frus1964-68v24/d103). McGeorge Bundy''s attached note: Rusk and he "strongly concur". Made public: FRUS 1964–68, XXIV (1999). See [[cal.1964-01-04.africa-algeria-morocco]]. Names: Komer, Johnson, Hassan, Kennedy, Ferguson, Bundy, Rusk.'
+      tags:
+      - name:komer-robert-w
+      - name:johnson-lyndon-b
+      - name:hassan-ii
+      - name:kennedy-john-f
+      - name:ferguson-john-h
+      - name:bundy-mcgeorge
+      - name:rusk-dean
+- add-words:
+    id: cal.1964-05-19.morocco
+    after: end
+    words: 'McGeorge Bundy: the note also saves Ferguson asking to call.'
+    text: '[FRUS 1964–68, XXIV, doc. 103](https://history.state.gov/historicaldocuments/frus1964-68v24/d103)'
+- edit:
+    id: cal.1964-05-19.cuba
+    base: 8071ef2f
+    set:
+      n: '[FRUS 1964–68, XXXI, doc. 14](https://history.state.gov/historicaldocuments/frus1964-68v31/d14). Drafted by Allen, approved by Bunker. Venezuela and the United States consulted the other republics. Made public: FRUS 1964–68, XXXI (2004). Names: Rusk, Johnson, Castro.'
+- add-words:
+    id: cal.1964-05-19.cuba
+    after: end
+    words: The other republics showed considerable opposition to the March 5 "blank check".
+    text: '[FRUS 1964–68, XXXI, doc. 14](https://history.state.gov/historicaldocuments/frus1964-68v31/d14)'
+- edit:
+    id: cal.1964-05-20.iran-2
+    base: 4adccbd2
+    set:
+      c: 'The estimate: Mossadeq seemed on the verge of a revolution and fell; change since has been neither radical nor cataclysmic, and the Shah''s own character explains change without upheaval. Distributing crown land was too slow; rigged 1961 elections returned the old elite; Amini, brought in May 1961, eased things but alienated conservatives without winning the National Front, and was let fall in July 1962; the Shah then took charge, his six points approved by referendum in January 1963, land reform foremost, with profit sharing, literacy, electoral reform, forest nationalization, factory sales and women''s vote.'
+      n: '[FRUS 1964–68, XXII, doc. 23](https://history.state.gov/historicaldocuments/frus1964-68v22/d23). Made public: FRUS 1964–68, XXII (1999). See [[cal.1964-05-20.iran]]. Names: Pahlavi, Amini, Mossadeq.'
+      tags:
+      - name:pahlavi-mohammed-reza
+      - name:amini-ali
+      - name:mossadeq-mohammad
+    kind: expand
+- edit:
+    id: cal.1964-05-20.iran-13
+    base: 2759b7b7
+    set:
+      c: 'Holmes to Rusk, outside the telegrams'' circulation, with a telegram to follow next week: the Shah permits U.S. technical intelligence operations in Iran, some with Iranian participation, unconcealable save by his approval, of critical value (McCone can say); having taken responsibility, he never asked a price nor used them to blackmail; he must not be tempted to. They would matter more if Pakistan''s were lost. Asks flexibility at the Shah''s visit, especially on military modernization, and that Johnson see the letter. The operations need American civilians, servicemen, dependents and customs-free supplies; the Shah personally approved further intelligence work.'
+      n: '[FRUS 1964–68, XXII, doc. 24](https://history.state.gov/historicaldocuments/frus1964-68v22/d24). The telegram, on the local situation and the Shah''s attitudes, is FRUS 1964–68, XXII, doc. 27. Parts are not declassified. Made public: FRUS 1964–68, XXII (1999). Names: Holmes, Rusk, Pahlavi, McCone, Johnson.'
+    kind: expand
+- edit:
+    id: cal.1964-05-20.south-africa
+    base: c8cd76f2
+    set:
+      c: 'SNIE 73-64: the Nationalists are firmly in power despite some differences on applying apartheid, white opposition divided, whites for supremacy, nonwhites disorganized, police ruthless and efficient; no basic change from within for a year or two or longer. Sanctions calls may follow bloody riot suppression, U.N. talk or defiance of a World Court ruling on South West Africa. Outside pressure is unlikely to change policy, may harden it, though South West Africa leaves room; South Africans weigh the U.S. attitude, expecting a strong U.S.-British position on the ruling. State''s intelligence director dissents: an even chance that an enforced military blockade would realign whites and move them from apartheid.'
+      n: '[FRUS 1964–68, XXIV, doc. 588](https://history.state.gov/historicaldocuments/frus1964-68v24/d588) (the conclusions; the body is not printed). The dissent is a footnote of the estimate. Made public: FRUS 1964–68, XXIV (1999).'
+    kind: expand
+- edit:
+    id: cal.1964-05-20.vietnam-pacification
+    base: 019fb8e6
+    set:
+      c: 'Rusk to Lodge: as they agreed on his Saigon visit, the aid should visibly reach the countryside where the Viet Cong strikes hardest; yet at home and abroad there is a general feeling, inaccurate, that little is done for the rural population. He doubts that seeds, tools, fertilizer, medicine, schools and radios, plentiful in supply save radio arrangements, reach hamlets through Saigon''s weak administration. Lodge should look into it personally, with a full USOM report; perhaps more Americans at the rural end, handing goods to officials to give peasants as Khanh''s. Trần Quốc Bửu, in Washington, says Americans are needed, despite casualty risks.'
+      n: '[FRUS 1964–68, I, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v01/d162). Sent "8:50 p.m." "As you and I agreed during my recent visit to Saigon." Made public: FRUS 1964–68, I (1992). Names: Rusk, Lodge, Khanh, Trần Quốc Bửu.'
+    kind: expand
+- edit:
+    id: cal.1964-05-19.japan-and-korea-normalization
+    base: 6347db87
+    set:
+      n: '[FRUS 1964–68, XXIX, pt. 1, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d342). Bundy''s notes are in his hand at the foot. The attachment is telegram 1029 to Seoul, May 12 (doc. 341). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). Names: Komer, Bundy, Barnett, Wyatt.'
+- add-words:
+    id: cal.1964-05-19.japan-and-korea-normalization
+    after: end
+    words: 'McGeorge Bundy, at the foot: "Anyone but WPB"; Barnett ("Bob") or Wyatt would do; "Why not have Bob sell WPB."'
+    text: '[FRUS 1964–68, XXIX, pt. 1, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d342)'
+- edit:
+    id: cal.1964-05-18.saudi-arabia-4
+    base: bad53e38
+    set:
+      c: 'Armed forces: a five-year Saudi plan (about $450 million) and the training mission''s paper on reforming organization and attitudes, neither adopted; a U.S. survey wants better antiaircraft and up to 36 F-5A or F-104H; a logistics agreement is proposed; plan and survey need reconciling. Develop the mission fully: longer tours, no cut, more Arabic for airmen, more mobile teams (the five of 1963 highly successful) and training in America, a civic action study. Saud told Kennedy in 1962 the mission should stay; a new mission agreement is being negotiated.'
+      n: '[FRUS 1964–68, XXI, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v21/d227). Made public: FRUS 1964–68, XXI (2000). See [[cal.1964-05-18.saudi-arabia]]. Names: Saud, Kennedy.'
+    kind: expand
+- edit:
+    id: cal.1964-05-18.cyprus
+    base: 14994a46
+    set:
+      c: 'Labouisse from Athens, as Washington weighs enosis, at times with territory for Turkey: no Greek government, Papandreou''s or another, would give Turkey territory; all parties stand as one. Papandreou and other influential Greeks see the need to spare Turkey "humiliation" but help little, sure that justice and the U.N. are with them. Papandreou''s only proposals: enosis within NATO meeting Turkey''s security worries; a continued U.N. presence for minority rights; compensation to Cypriots who leave; financial help to Turkey.'
+    kind: expand
+- edit:
+    id: cal.1964-05-18.cyprus-2
+    base: 87744ac7
+    set:
+      c: 'Labouisse: an enosis with a NATO base partly Turkish-manned would be cold fare to the Turks; sacrificing Greek interests in Istanbul, already going on, might salve them and open places for Turk-Cypriots who leave; Greeks would oppose a population move, but Turkey can expel them any time, and many are reconciled to the end of Istanbul''s Greek community. Removing the Patriarchate, to Patmos as a sovereign seat one opposition politician suggests, deserves not to be ruled out, but must be developed quietly and never come from the United States; few Greeks talk so, and most dislike it; territorial concession is not acceptable, and Papandreou, with his party''s strains and the far left''s line, can hardly concede.'
+    kind: expand
+- edit:
+    id: cal.1964-05-19.portugal-2
+    base: c4e000d5
+    set:
+      c: 'Fredericks to Ball, through Harriman, on Anderson''s views: his task is disagreeable, meeting a stone wall, and change in Salazar''s lifetime looks dim; ten years ago he might have agreed, now decolonization and the Angolan rebellion make it too late; reform without political advance, over an undefined time, will not win loyalties or remove the nationalists'' reason for being, and a like rebellion seems likely in Mozambique. Washington could no more make Congolese or Tanganyikans curb them than Tunisians or Moroccans the FLN; unsupported, they would turn wholly to the Bloc. Parts: tactics; African leaders.'
+      n: '[FRUS 1964–68, XXIV, doc. 420](https://history.state.gov/historicaldocuments/frus1964-68v24/d420). Drafted by Looram, May 18; a copy to Holloway. Made public: FRUS 1964–68, XXIV (1999). Names: Fredericks, Ball, Harriman, Anderson, Salazar.'
+    kind: expand
+- follows:
+    id: cal.1964-05-18.west-germany-8
+    remove:
+    - cal.1964-05-18.west-germany-2
+    why: the telegram's summary of the whole visit of May 18–19 does not answer or follow the call on Rusk (FRUS 1964–68, XV, doc. 41)

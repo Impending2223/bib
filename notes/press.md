@@ -247,3 +247,18 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
 1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
 1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3
+1965-02-19 | *Renmin ribao* | editorial | talk of negotiation ridiculed; the U.S. hopes to win at the table what it cannot in battle | FRUS 1964-68, II, doc. 158 (not read in the paper) | frus-1965-02-8
+1965-02-23 | (papers of Paris, not named) | reports, by Feb. 23 | the Vietnamese Communists urging the French to step up efforts for a settlement | FRUS 1964-68, II, doc. 158 | frus-1965-02-8
+1965-02-23 | (London papers, not named) | stories | the secret approach to the Soviets perhaps not to be kept secret | FRUS 1964-68, II, doc. 159 | frus-1965-02-8
+1965-02 | *Newsweek* | cover story | on Sukarno, named by him as an unfriendly attack | FRUS 1964-68, XXVI, doc. 111 | frus-1965-02-8
+1964-06-04 | (Santo Domingo papers, not named) | front page | Reid Cabral on Alliance-financed roads, ports and hospitals | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
+1964-06-04 and 06-05 | (Santo Domingo papers, not named) | stories | a "subversive group" discovered within the police | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
+1964-06 (by June 5) | *New York Times* | editorial | approving the Dominican government's handling of the taxi strike | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
+1964-06-12 | *New York Times* | news report | on the Soviet-East German treaty, that morning, cited by Westrick (perhaps on whether it is a peace treaty) | FRUS 1964-68, XV, doc. 52 (not read in the paper) | frus-1964-06-5
+1964-06-14 | *Washington Star* (Sunday) | news story | Sayre taking over Latin American affairs at the NSC, closer to the State view than Dungan and Goodwin had been | FRUS 1964-68, XXXI, doc. 17 n.2 (not read in the paper) | frus-1964-06-6
+1964-06-15 | *Washington Post* (Bonn correspondent) | news report | "Bonn Balks at New U.S. Germany Policy" | FRUS 1964-68, XV, doc. 57 (not read in the paper) | frus-1964-06-6
+1964-06 (June 9-14) | New York press | coverage | the Shah's visit, not overly sensational, favorable in tone | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
+1964-06 (June 10-12) | Los Angeles press | coverage | sensational on the "dogfight" over UCLA and the Empress's shopping, on balance not harmful | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
+1964-06-16 | *Izvestiya* | article | attempted rebuttal of a Chinese charge on the Soviet-East German treaty | FRUS 1964-68, XV, doc. 58 (not read in the paper) | frus-1964-06-7
+1962-07 (before July 14) | (American newsmen at Saigon) | despatch | 8,000 to 9,000 Communists may have been infiltrated from Laos, by South Vietnamese estimates | FRUS 1961-63, II, doc. 243 (not read in the paper) | frus-1962-07-4
+1962-07-14 | American press (not named) | despatch from Saigon | 2,500 to 3,000 Communists across from Laos in five weeks | FRUS 1961-63, II, doc. 243 (not read in the paper) | frus-1962-07-4
