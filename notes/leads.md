@@ -7591,3 +7591,44 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
 - cal.1961-11-14.europe-and-the-alliance: no. 363 dates the state secretaries' meeting Nov. 15, 1961, in the text and Nov. 14 in n.9 (marked "Check").
 - Records cited and not read: *Adenauer, Briefe 1961-1963*, 142-55; *Kabinettsprotokolle* 1962, 355-62 and 445; FRUS 1961-63, XIII, 444-46 and 1081 f.
+
+## FRUS documents of Jan. 20-23, 1962 (frus-1962-01-8; notes/book-checks/frus-1962-01-8-sonnet.md)
+
+- cal.1962-01-20.vietnam: Saigon telegram 305 of Sept. 1, 1961, not read (FRUS 1961-63, II, doc. 30 n.3).
+- cal.1962-01-10.iran, cal.1961-09-13.iran: Holmes's telegrams 349 of Nov. 1 and 445 of Dec. 14, 1961, and Rusk's letter of July 25, 1961, not read (FRUS 1961-63, XVII, doc. 172 nn.3-4).
+- cal.1962-01-22.defense-force-levels-2: Taylor's memorandum of FRUS 1961-63, VII-IX supp., doc. 258, may be the one at cal.1962-01.defense-4; not joined.
+- cal.1962-01-22.defense-force-levels: the attachment's list says "960,000 for FY 1962" where its text says 1963 (FRUS 1961-63, VII-IX supp., doc. 257).
+- cal.1962-01-19.laos: FRUS 1961-63, XXIV, doc. 274 n.1 dates Confe 1062 "September 19"; it is the telegram of Jan. 19.
+- cal.1962-01-21.laos: Bangkok telegram 1047 is given as "both" ministries at FRUS 1961-63, XXIII, doc. 424 n.1 and "either" at XXIV, doc. 276 n.2.
+
+## FRUS documents of Jan. 24-25, 1962 (frus-1962-01-9; notes/book-checks/frus-1962-01-9-sonnet.md)
+
+Sources not reached:
+
+- Telegram 956 from Saigon and State to Saigon 907 (II, docs. 32-33, `cal.1962-01-21.vietnam`, `cal.1962-01-24.vietnam-macv`); Washington National Records Center, RG 84, and Central Files 751K.00.
+- Secto 18 and Secto 19 from Punta del Este, Quito telegram 375 (XII, docs. 138-139); Central Files 371.04, 711.11-KE.
+- Lansdale, "Task 33", Jan. 19 (not found) and the two papers he circulated and took back (X, doc. 296, `cal.1962-01-25.cuba`).
+- OCI document 5757-61 and the agricultural attache's sugar reports of Oct. 7 and 10, 1961 (X-XII mf, docs. 144 and 72).
+- Moscow telegram 2038 and Bohlen to Thompson, Feb. 5 (V, doc. 146); Belgrade telegram 1043 (XVI, doc. 119).
+- CIA-Léopoldville telegrams 39667, 3096, 3100, 40969, 3220, 43881 (XXIII, docs. 108-109).
+- State to USUN 1959, Jan. 26 (XXI, doc. 357, `cal.1962-01-26.angola`).
+- *American Foreign Policy: Current Documents, 1962*, pp. 949-950 and 1068 (`cal.1962-01-30.angola`, `cal.1962-01-31.laos`).
+
+Open questions:
+
+- XXIII, doc. 107: who the two unnamed identities are.
+- cal.1962-01-24.foreign-aid-5 to -10: the identification of "Hansen", "Ioanes" and "Kaplan" (FRUS 1961–63, IX, doc. 194; not in the volume's list of persons).
+
+## FRUS documents of Jan. 26-27, 1962 (frus-1962-01-10; notes/book-checks/frus-1962-01-10-sonnet.md)
+
+Sources not reached:
+
+- The records these documents name and do not print are witness rows with `read: false`; none read.
+- XXIII, doc. 223: item 1 and items 3-13 of Kaysen's memorandum of Jan. 28 are not printed (Kennedy Library, National Security Files, Meetings and Memoranda, Staff Memos, Kaysen; `cal.1962-01-28.west-new-guinea`).
+- Stevenson's statement in the Security Council, Department of State *Bulletin*, Feb. 19, 1962, 304, not read (`cal.1962-01-30.congo-2`).
+
+Open questions:
+
+- XXIV, doc. 279 n.2 gives Bangkok telegram 1079 as Jan. 28, but the Jan. 27 instruction cites it (`cal.1962-01-28.laos`).
+- XXIII, doc. 223 dates Djakarta telegram 1297 Jan. 5 in the text and Jan. 24 in the note (`cal.1962-01-28.west-new-guinea`).
+- XXIV, doc. 281 n.3 gives "Kuznetzov" alone; taken as Vasily V. Kuznetsov (`cal.1962-01-29.laos`).
