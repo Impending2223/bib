@@ -7686,3 +7686,15 @@ Each awaits a source that gives its time; the book gives none.
 ### To check
 - Whether the Joint Chiefs' "22 June" (their paper of 1966) is the day Johnson's letter to Thanom was delivered: cal.1964-06.thailand.
 - cal.1964-06-17.defense-2 and -3 are still claimed in the ledger by frus-1966-05-2-sonnet for McDermott's letter: cal.1964-06-17.defense.
+
+## FRUS June 19-23, 1964 (frus-1964-06-8, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-8-sonnet.md)
+
+### Sources not reached or not read
+
+- FRUS 1964–68, I, doc. 208 (Humphrey's report with Lansdale's proposals) and doc. 220 (the June 23 press conference): not read by this reader.
+- The President's news conference of June 23, 1964 (*Public Papers*, 1963–64, I, 804): announces the desalting meeting; its own units not read here.
+- *Public Papers*, 1963–64, II, 798–801, 814–816: the statements of the İnönü and Papandreou visits, beyond the two joint statements in.
+- Telegram 2319 to Bangkok, June 19, 1964 (POL 27 LAOS): the Thai minister's words, known from XXVII 278 and XXVIII 100.
+- The Embassy's telegrams 1613 (June 13) and 1673 (June 22) from Vientiane (POL 27 LAOS).
+- Khrushchev to Johnson, Feb. 28, 1964 (FRUS 1964–68, XI, doc. 15): the desalting proposal.
+- White House press release of July 16, 1964 (RG 359): the desalting meeting's delegation.
