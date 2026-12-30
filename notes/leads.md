@@ -7586,3 +7586,11 @@ Each awaits a source that gives its time; the book gives none.
 - Undated on the page, not entered: Sakharov's recollection of Khrushchev, "In 1960 we helped to elect Kennedy" (p. 143); Nekrasov's, Simonov's and Okudzhava's war writing, the complaint in Literaturnaya gazeta and Zhukov in Izvestiya (p. 184); a Novyi mir writer's diary entry on preparation for war (p. 185, note 91c); Andropov's "Nobody wants to talk to the weak" (p. 211); Grechko's Politburo charge against Semyonov (p. 215). A source that dates them is needed.
 - cal.1964.soviet-union-ideology-4: Zubok (pp. 195-96) gives Brezhnev's title of general secretary and the Politburo's name no date; place them by the record.
 - cal.1961-04.soviet-union-space-2: whether the reception of Zubok's photograph (p. 157) is that of Apr. 14.
+
+## Lüthi, The Sino-Soviet Split, pp. 146-245 (Dec. 30, 2026; notes/book-checks/luthia-sonnet.md, luthib-sonnet.md)
+
+- The archive documents of the notes are unread (AVPRF, SAPMO-BArch, RGANI, PAAA, AMVnR, AAN, Fondazione Istituto Gramsci, MOL): rows in the witnesses, under the entries of pp. 160-191.
+- Li Danhui on the World Federation of Trade Unions meeting at shenzhihua.net (p. 169 n. 97), not tried; concerns the `cal.1960-06` entries on the Peking council.
+- The debt of July 1960 (p. 178 n. 175): settle Wu Lengxi's figure against "Soviet-Chinese Trade Relations," Nov. 3, 1964, AVPRF, or Wang, *Zhonghua*, II, 256-58 (`cal.1960-07.china-leadership`).
+- `cal.1962.soviet-union-agriculture`: the first grain imports since the October Revolution (p. 199); Pikhoya, *Sovetskii Soyuz*, 176, and the Soviet trade figures.
+- `cal.1961.soviet-union-34`: the month of the silver purchase (p. 200); Borisov and Koloskov, 217.
