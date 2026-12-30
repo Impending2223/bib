@@ -18,7 +18,7 @@ Kennedy's and Rusk's talks with Gaitskell and the Spaak–Ball talks are given n
 
 ## Pairs
 
-- V, 161 and VII, 133: Smirnovsky's delivery of Khrushchev's letter and the letter's contents are cal.1962-02-22.testing and cal.1962-02-21.testing-3 to -6 of `frus-1962-02-8-sonnet`; only the added words of VII, 133 are told here.
+- V, 161 and VII, 133: Smirnovsky's delivery of Khrushchev's letter and the letter's contents are cal.1962-02-22.testing and cal.1962-02-21.testing-12 to -6 of `frus-1962-02-8-sonnet`; only the added words of VII, 133 are told here.
 - XXV, 389: Kennedy's letter of Feb. 21 to Khrushchev is in the same patch (VI, 36).
 - VII, 132, n.1: Bundy's briefing memorandum of Feb. 19 for the Gaitskell talk is cal.1962-02-19.testing-2 of `frus-1962-02-7-sonnet` (VII–IX microfiche supplement, 81); not told again here.
 - V, 162: Thompson's telegram 2284 of Feb. 26 is FRUS II, 84, in `notes/frus-reading/1962-02-10.tsv`; cal.1962-02-26.vietnam-2 here tells it from the editorial note.
