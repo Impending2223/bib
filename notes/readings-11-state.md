@@ -37,3 +37,21 @@ The House report prints no references for notes 37-290 of its Section II.B (p. 6
 - S. Rep. 94-465: 1Spd8zEZmlkT_EvvZII3eMKBYvolGHV5r; less 11 to printed 215, then falling by one at a time: 10 at 216-224, 9 at 225-280, 8 at 281-296, 7 at 297-298, 6 at 299-302, 5 at 303-306, 4 at 307-340, 3 at 341-348, 2 at 349.
 - Garrow's *FBI* and *Bearing the Cross*: less 4 each. Carter: the same to 320, then less 16. Friedly and Gallen (1h4ysYG_0koEd70uoDvE1FAufmMMiJFIu): less 2.
 - Church, Books II and III: https://www.intelligence.senate.gov/sites/default/files/94755_II.pdf and `94755_III.pdf`, fetched whole (404 and 994 PDF pages, with a text layer); printed page = PDF page less 8 and less 5 at their ends, to be checked at each chapter. In the King study of Book III the leaves are out of order: 79-90 are PDF 82-93, 91-93 are PDF 105-107, and from 94 on less 14.
+
+## The owner's reservations about these patches (Dec. 29, 2026), and what they come to
+
+From `rules/owner-words/2026-12.md`, read whole on Dec. 29. The faults were counted by script over the 2,584 entries of this session's patches (House report, S. Rep. 94-465, COINTELPRO Papers, Carter, Church Book III to p. 184); the counts are rough, and none was read through.
+
+| The owner's point | Entries they named that these books touch | In the whole of these patches |
+|---|---|---|
+| A participant's later account of what was done, known or felt goes in the line, not in Commentary | `cal.1963-12.king`, `cal.1963-12-24.king`, `cal.1964-01.king-4` (mended) | 188 items of Commentary to look at, in 287 entries that have any; some are the committee's own judgments, and stay |
+| A document or testimony not itself read goes behind "To check:", the report cited plainly; no "as in" | `cal.1963-12.king-3`, `cal.1964.civil-rights-the-executive-4` (mended) | 42 entries with a testimony or interview cited before "To check:"; one cite "as in" left (`cal.1964-11-19.king-4`) |
+| The sources behind a book's claims are named | the Nixon books; the same fault here | 826 entries with no "To check:"; about 68 rest on a note never registered (35 COINTELPRO Papers, 32 House report, 1 Church); of the rest, many cite pages with no note, not yet looked at |
+| Every sentence has its verb | `cal.1963-10-18.king`, `cal.1963-12.king` (mended) | about 33 to look at |
+| A term the reader could mistake is specified, or given to its author ("New Left," 1959) | `cal.1960-01.intelligence` (attributed; still a Check) | not countable; Book III, 456 is the source to read |
+| Full stops where fragments are stacked with semicolons | - | 27 with four or more |
+| Places named, implied and addressed; offices named by their holder | `cal.1963-10-18.king` and others (names mended) | 695 with no place of any kind |
+| Dates as close as the source admits ("by", "after", the span) rather than the bare year | - | 605 filed by the year alone, 560 by the month |
+| No pointers in the line; no doubled entries; units of one passage joined by `follows:` | - | no pointer left; the last two not counted |
+
+The readers' assignments from Church Book II on carry all of these. The entries above are not yet mended.
