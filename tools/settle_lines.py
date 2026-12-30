@@ -154,6 +154,7 @@ def main(argv):
         new["src"] = src
         if cf:
             new["cut_from"] = cf
+            k.drop_live(new)                                # a number of the line that stands was never cut (cuts.py, STYLE 4)
         keep = [x for x in e["conflict"] if x.get("field") not in FIELDS]
         if keep:
             new["conflict"] = keep
