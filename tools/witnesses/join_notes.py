@@ -25,11 +25,11 @@ STYLE
    more; a quotation of three words or more found in a stretch settles it.
 3. The rows: every letter of the note (n.44a to n.44d) that the registry holds, for the units it carries (`all` where
    it carries them all). More than MANY of them: those whose date or words touch the line, if any do.
+4. An entry with `via` rows for the card is left alone. An entry with no stored map takes the mechanical map's rows
+   and these; a stored map keeps its rows.
 5. --by-record (no copy): a book whose notes are keyed by page and words, its registry rows "274 n.text". A record of
    the page's notes goes to the parts of a line that share its day and a telling word of its description, or, where it
    has no day, three such words. That leaves most of the book's entries, listed by --left, for a reader.
-4. An entry with `via` rows for the card is left alone. An entry with no stored map takes the mechanical map's rows
-   and these; a stored map keeps its rows.
 """
 import collections
 import math
