@@ -1,8 +1,9 @@
 """One person under two keys made one: the entries tagged for the second key take the first; the second's register row
 goes, its name a form of the first's (sources/name-forms.yaml is by hand). Two keys FRUS's lists give are joined in
-sources/frus-joins.yaml besides, by hand.
+sources/frus-joins.yaml besides, by hand. Keep FILE as notes/names/joined-<date>.tsv: the build reads it (lives.joined_keys),
+and the dropped key's old links and tags go to the kept. It runs again as often as a branch brings a dropped key back.
 
-    python3 -I tools/names/join.py FILE.tsv [--write]     rows: kept key, dropped key
+    python3 -I tools/names/join.py FILE.tsv [--write]     rows: kept key, dropped key, the dropped name
     python3 -I tools/names/join.py --twice                name entries whose words are the same in another order
 """
 import os
