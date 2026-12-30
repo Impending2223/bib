@@ -2692,6 +2692,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1960-01-06.soviet-union-9: U Chan Tun Aung as Burma's Foreign Minister; no page reached.
 - cal.1960-01-06.japan-2: that Toki Zenmaro headed the Japanese linguistic society and the delegation; a source of the span or a Japanese reference work. cal.1960-03.japan-2 still writes "Toki 土岐".
 - cal.1960-01-10.congress: the given names of the House study group's other members beyond Kelly; the Committee's report or roster.
+- *Cankao xiaoxi*, Mar. 25-26, 1960 (`cal.1960-03-22.china-3`, `cal.1960-03-12.india-6` and the rest of the two issues): the originals behind the reprints, not read: *The Times* of London, Mar. 8; *National Guardian*, Mar. 21; *Blitz*, Mar. 12; *Christian Science Monitor*, Mar. 5 and 11; *Le Monde*, Mar. 12; *Combat*, Feb. 25; *New Age*, Feb. 21; Bowles's article in *Foreign Affairs*.
 ### Units not yet compared
 - The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
 ## Laos, Aug. 1960 (hammarskjold-4, merged Dec. 23, 2026)
@@ -7625,6 +7626,8 @@ Open questions:
 - `cal.1962-01-31.thailand`: the day and the telegram's number are matched from two notes.
 - `cal.1962-02-07.vietnam-macv-2`: that Harkins's promotion went to the Senate on Feb. 8 as planned is not yet read.
 - `cal.1962-02-07.united-nations-2`: whether Truman held the Kansas City press conference.
+- *Cankao xiaoxi*, Mar. 26, 1960, 3: the French chargé the Central News Agency calls 鲍濆裕, his name.
+- `cal.1960-03-02.iraq-3`: the Arabic title of the Baghdad paper called 国家报 (*Cankao xiaoxi*, Mar. 25, 1960, 1).
 
 ## Cankao xiaoxi, Mar. 20 and 22, 1960 (ckxx-1960-03-20, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-20-sonnet.md)
 
