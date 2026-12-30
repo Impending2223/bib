@@ -7513,3 +7513,10 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
 - cal.1961-11-14.europe-and-the-alliance: no. 363 dates the state secretaries' meeting Nov. 15, 1961, in the text and Nov. 14 in n.9 (marked "Check").
 - Records cited and not read: *Adenauer, Briefe 1961-1963*, 142-55; *Kabinettsprotokolle* 1962, 355-62 and 445; FRUS 1961-63, XIII, 444-46 and 1081 f.
+
+## DDF 1962, II, nos. 51-102 in part (ddf-1962-2-r12, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r12-sonnet.md)
+
+- cal.1961-02.africa: tome II (no. 102, 287 n.3) gives the great Bakongo revolt as Mar. 15-16; cal.1961-03-15.angola is linked to it by "perhaps".
+- cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
+- cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
+- Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.
