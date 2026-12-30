@@ -175,6 +175,14 @@ entries:
     thread: congress
     c: House Appropriations reports the fiscal 1964 Treasury, Post Office and Executive Offices appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1963-04-01.press
+    when: Apr. 1
+    date: '1963-04-01'
+    thread: press
+    also: [elections-1964]
+    c: 'Walter Lippmann in *Newsweek*: the Republicans will nominate Rockefeller, "barring miracles and accidents."'
+    n: '[[w.perlstein-before-the-storm]], 193. See [[cal.1963-04-08.elections-1964]]. Names: Lippmann, Rockefeller.'
+    tags: [name:lippmann-walter, name:rockefeller-nelson]
   - id: cal.1963-04-02.foreign-aid
     when: Apr. 2
     date: '1963-04-02'
@@ -1354,12 +1362,13 @@ entries:
     place: omaha
     thread: elections-1964
     also: [goldwater]
-    c: Omaha, the Municipal Auditorium, a testimonial dinner for Hruska. Goldwater, by telephone, and Curtis talk Goldwater's supporters out of a boycott. Rockefeller's "I am a Republican" speech to a thousand at fifty dollars a plate.
-    n: '[[w.novak-agony-of-the-g]], 104–05. Names: Hruska, Goldwater, Curtis, Rockefeller. Check: the day of the calls.'
+    c: Omaha, the Municipal Auditorium, a testimonial dinner for Hruska. Goldwater, by telephone, and Curtis talk Goldwater's supporters out of a boycott. Rockefeller's "I am a Republican" speech to a thousand at fifty dollars a plate.{1} The boycott is planned because Rockefeller is put on the program of the dinner, the biggest in the State's Republican history; one telephone call from Goldwater ends it.{2}
+    n: '[[w.novak-agony-of-the-g]], 104–05; [[w.perlstein-before-the-storm]], 192. Names: Hruska, Goldwater, Curtis, Rockefeller. Check: the day of the calls.'
     src:
-      c: 10a4905c
+      c: 7333c063
       rows:
-        - 'w.novak-agony-of-the-g 104–05: all'
+        - 'w.novak-agony-of-the-g 104–05: 1'
+        - 'w.perlstein-before-the-storm 192: 2'
     tags: [name:hruska-roman-l, name:goldwater-barry-m, name:curtis-carl-t, name:rockefeller-nelson, city:omaha, a:place:omaha]
     time_range:
       - 1963-04-05T22:00Z
@@ -10269,3 +10278,12 @@ entries:
     c: Scranton declines to address the Young Republicans' national convention at San Francisco and an invitation to be the Republican speaker at the Gridiron dinner.
     n: '[[w.novak-agony-of-the-g]], 168. Names: Scranton.'
     tags: [name:scranton-william-w, state:pa, ok:fields-place]
+  - id: cal.1963-04.goldwater-5
+    when: Apr., early Apr.
+    date: 1963-04
+    at: before 1963-04-08
+    thread: goldwater
+    also: [elections-1964]
+    c: 'Goldwater authorizes Kitchel to give a few key allies copies of his letter to a Phoenix friend: no more idea of running for President than he had of running for the Senate in 1952, but sure of carrying the South if he did. He had run in 1952.'
+    n: '[[w.perlstein-before-the-storm]], 193–94. To check: Kitchel to Kellar, Apr. 8, 1963 (cited by [[w.perlstein-before-the-storm]], 193 n.3). Made public: [[w.perlstein-before-the-storm]], 193–94 (2001). Names: Goldwater, Kitchel. Check: the day, shortly before Apr. 8.'
+    tags: [name:goldwater-barry-m, name:kitchel-denison, state:az, ok:fields-place]
