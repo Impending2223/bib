@@ -7540,3 +7540,12 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1960.robert-kennedy is dated by the year alone: the month *The Enemy Within* came out.
 - cal.1960.elections-1960-kennedy-23 (Oliphant campaigns as a teenager) is a fact about an author, not an event; the owner may want it gone.
 - cal.1965.cuba-bay-of-pigs and -2, -3: the months of publication of Schlesinger's, Sorensen's and Eisenhower's books of 1965.
+
+## White Knight, the entries resting on it alone (b18-white-knight-check, merged Dec. 30, 2026)
+
+- cal.1960.maryland-2, the day of Agnew's letter to the *Sun* on the sitting-judge principle (the Sun's files); cal.1962.maryland-7, the day of DeFilippo's story (News-Post); cal.1965.maryland-4, the day of Gaul's story on the brokers of record (Sun).
+- cal.1967.maryland-31, the court and year of Grogg's federal appeal. cal.1964.maryland-16, the day of Mike Birmingham's death. cal.1962-10.maryland, the day of the Pikesville rally (Johnson's daily diary).
+- Days open: the 1963 slot-machine act; Nixon's column (p. 127); the 1965 water-pollution meeting; Gelston's testimony; Goodell's trip of 1970 and his own words.
+- cal.1968-09-22.elections-1968-nixon-3, the day of Matsunaga's floor speech (*Congressional Record*, vol. 114). Days of the *Washington Post* (Homan, Unna), *Washington Star* (McGrory), *New York Times* (Bigart; the editorials after Oct. 29) and Baltimore *Sun* (the sixty-two names) pieces.
+- p. 285, a California maker's Spiro Agnew watch, sweat shirts and dolls, "in time": undated by any source read.
+- A doubt in White Knight, pp. 265-67: the Pittsburgh visit is the day after Oct. 15, yet the party flies home "on Thursday" with a Detroit television appearance two days after Pittsburgh.

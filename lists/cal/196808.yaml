@@ -916,6 +916,17 @@ entries:
     c: Agnew arrives in Miami Beach uncommitted, holding the Maryland delegation as its favorite son.
     n: '[[w.witcover-white-knight]], 222. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:miami-beach, a:place:maryland]
+  - id: cal.1968-08.elections-1968-miami-12
+    when: Aug. 2–3
+    date: '1968-08-02'
+    place: miami-beach
+    thread: elections-1968-miami
+    also: [maryland]
+    follows:
+      - cal.1968-08-02.elections-1968-miami-7
+    c: Rockefeller, knowing Agnew holds the key to his candidacy, meets him privately; Agnew again stays noncommittal.
+    n: '[[w.witcover-white-knight]], 223. Names: Rockefeller, Agnew. Check: the day.'
+    tags: [name:rockefeller-nelson, name:agnew-spiro-t]
   - id: cal.1968-08-03.soviet-union-czechoslovakia
     when: Aug. 3
     date: '1968-08-03'
@@ -1106,15 +1117,6 @@ entries:
     c: 'Brezhnev takes part in the Bratislava meeting of the party delegations. Telephoned the reception room: Kirilenko, Ustinov, Kapitonov, Chernenko, Savinkin, Puzanov (Sofia), F. D. Kulakov and Yu. Zhukov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 275 (Aug. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 275 (2016). Names: Brezhnev, Kirilenko, Ustinov, Kapitonov, Chernenko, Savinkin, Puzanov, F. D. Kulakov, Yu. Zhukov.'
     tags: [polity:ussr, polity:cs, name:brezhnev-leonid, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:kapitonov, name:chernenko-konstantin-u, name:savinkin, name:puzanov, name:kulakov, name:zhukov-georgi-a, vis:only:ussr, a:place:bratislava, a:place:sofia]
-  - id: cal.1968-08-03.elections-1968-miami-8
-    when: Aug. 3
-    date: '1968-08-03'
-    place: miami-beach
-    thread: elections-1968-miami
-    also: [maryland]
-    c: In an hour-long private caucus Agnew bows out as favorite son and endorses Nixon; with Morton's sixteen, his pressure brings two more, among them Eldred Rinehart, once a staunch Rockefeller man. Eight Rockefeller backers hold out; they withhold a petition asking Agnew not to quit, a verbal appeal is gaveled down by State Chairman Dukert, who hustles Agnew out the door.
-    n: '[[w.witcover-white-knight]], 223. See [[cal.1968-08-05.elections-1968-miami-8]]. Names: Agnew, Morton, Rinehart, Nixon, Dukert. Check: the day: another account has Agnew announce for Nixon on Aug. 5.'
-    tags: [name:agnew-spiro-t, name:morton-rogers-c-b, name:rinehart-d-eldred, name:nixon-richard-m, name:joseph-dukert]
   - id: cal.1968-08-04.opinion
     when: Aug. 4
     date: '1968-08-04'
@@ -1531,16 +1533,20 @@ entries:
     when: Aug. 5
     date: '1968-08-05'
     time: 1968-08-05T22:15Z
+    place: miami-beach
     thread: elections-1968-miami
-    c: Agnew for Nixon, 6:15 p.m.; Maryland's delegation freed from him as favorite son.{1} Agnew is "vigorously" endorsing, sharing "deep ideological bonds"; he will not say how many Maryland votes he can deliver though the move may clinch it, and says it is "not in the cards" that he be running mate.{2}
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2105. [[w.witcover-resurrection-of-richard-nixon]], 341 (Agnew for Nixon); [[w.witcover-white-knight]], 223–24. Check: Witcover, White Knight (223–24), has Agnew announce after the delegation''s caucus of Aug. 3. Names: Agnew, Nixon.'
+    also: [maryland]
+    c: Agnew for Nixon, 6:15 p.m.; Maryland's delegation freed from him as favorite son.{1} Agnew is "vigorously" endorsing, sharing "deep ideological bonds"; he will not say how many Maryland votes he can deliver though the move may clinch it, and says it is "not in the cards" that he be running mate.{2} By another account, at a private caucus on Aug. 3 he bows out; with Morton's sixteen, his pressure wins two more, Eldred Rinehart, once a staunch Rockefeller man, among them. Eight holdouts withhold a petition that he stay, sure he would ignore it; State Chairman Dukert gavels down an appeal and hustles Agnew out.{3}
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2105. [[w.witcover-resurrection-of-richard-nixon]], 341 (Agnew for Nixon); [[w.witcover-white-knight]], 223–24; [[w.witcover-white-knight]], 223. Check: Witcover, White Knight (223–24), has Agnew announce after the delegation''s caucus of Aug. 3. Names: Agnew, Nixon, Morton, Rinehart, Dukert.'
     src:
-      c: f99c75cf
+      c: 250887f0
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2105: 1'
         - 'w.witcover-resurrection-of-richard-nixon 341: ?'
         - 'w.witcover-white-knight 223–24: 2'
-    tags: [name:agnew-spiro-t, name:nixon-richard-m, state:md, a:place:maryland]
+        - 'w.witcover-white-knight 223: 3'
+    tags: [name:agnew-spiro-t, name:nixon-richard-m, state:md, a:place:maryland, name:morton-rogers-c-b, name:rinehart-d-eldred, name:joseph-dukert]
+    aliases: [cal.1968-08-03.elections-1968-miami-8]
   - id: cal.1968-08-05.elections-1968-miami-9
     when: Aug. 5
     date: '1968-08-05'
@@ -2359,7 +2365,7 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     part_of: cal.1968-08-06.elections-1968-miami-2
-    c: By an insider, Nixon pledges the South there no one offensive to its conservative delegates, and in weaker terms the same to New York's and Pennsylvania's.
+    c: By an insider, at the private meetings with Southern delegations Nixon solemnly pledges to pick no one offensive to their conservative delegates, and in less strong terms says much the same to New York's and Pennsylvania's.
     n: '[[w.witcover-white-knight]], 221. Names: Nixon.'
     tags: [name:nixon-richard-m, a:place:new-york-city, a:place:pennsylvania]
   - id: cal.1968-08-06.elections-1968-miami-23
@@ -2955,15 +2961,16 @@ entries:
     thread: elections-1968-miami
     follows:
       - cal.1968-08-08.elections-1968-miami
-    c: 'Agnew to the convention, thirteen minutes: Nixon''s reasons "not directed at me," but "to provide the strongest ticket in November."{1} He stands "with a deep sense of the improbability of this moment."{2} A vice-presidential nominee, he says, succeeds as the presidential nominee''s selection: "I will not be satisfied under any circumstances until I prove" he can do the job.{3}'
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2141. [[w.cq-weekly-report]], Aug. 16, 1968, 2189–90 (the text). [[w.witcover-resurrection-of-richard-nixon]], 360; [[w.witcover-white-knight]], 232, 282 (282: "deep sense of the improbability"). Check: CQ''s text reads "to provide the strongest ticket for the Republican party in November" ([[w.cq-weekly-report]], Aug. 16, 1968, 2190). Order: his acceptance after the nomination. Names: Agnew, Nixon.'
+    c: 'Agnew to the convention, thirteen minutes: Nixon''s reasons "not directed at me," but "to provide the strongest ticket in November."{1} He stands "with a deep sense of the improbability of this moment."{2} A vice-presidential nominee, he says, succeeds as the presidential nominee''s selection: "I will not be satisfied under any circumstances until I prove" he can do the job.{3} What counts now, he says, is action rather than words, flowing from involvement in the problems and a close relationship with the people in them.{4}'
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2141. [[w.cq-weekly-report]], Aug. 16, 1968, 2189–90 (the text). [[w.witcover-resurrection-of-richard-nixon]], 360; [[w.witcover-white-knight]], 232, 282 (282: "deep sense of the improbability"); [[w.witcover-white-knight]], 232. Check: CQ''s text reads "to provide the strongest ticket for the Republican party in November" ([[w.cq-weekly-report]], Aug. 16, 1968, 2190). Order: his acceptance after the nomination. Names: Agnew, Nixon.'
     src:
-      c: 42e34d04
+      c: 3d0336b3
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2141: 1'
         - 'w.cq-weekly-report Aug. 16, 1968, 2189–90: ?'
         - 'w.witcover-resurrection-of-richard-nixon 360: 2'
         - 'w.witcover-white-knight 232, 282: 3'
+        - 'w.witcover-white-knight 232: 4'
     tags: [name:agnew-spiro-t, name:nixon-richard-m]
   - id: cal.1968-08-08.elections-1968-chicago
     when: Aug. 8
@@ -3061,6 +3068,7 @@ entries:
     when: Aug. 8
     date: '1968-08-08'
     time: 1968-08-08T06:15Z
+    time_approx: true
     place: miami-beach
     thread: elections-1968-miami
     also: [republican-party]
@@ -3095,13 +3103,20 @@ entries:
         - 'Nixon, interviewed later by Herbert Parmet: "Agnew was not a lightweight. Agnew was a heavyweight." ([[w.carter-politics-of-rage-1995]], 330).'
         - 'Nixon, in his memoir: he chose Agnew as a "progressive" border-state Republican with a "forward-looking stance on civil rights" who had firmly opposed violence; to Parmet, the substance he gave of Agnew''s record was the Baltimore riots ([[w.carter-politics-of-rage-1995]], 330–331).'
         - 'Carter (1995): Nixon concealed his decision to the last for leverage, but it was a done deal; he wanted a malleable, saleable man who might help a little in the border States without hurting elsewhere; whether he or Mitchell knew of Agnew''s ethical lapses is not clear ([[w.carter-politics-of-rage-1995]], 330).'
+        - 'Witcover (1972): Nixon set out to test his choice, not to open it or to make a unity forum, the sessions being notably barren of the liberal wing of Rockefeller, Lindsay, Hatfield and Percy; an aide, later: the meetings "were like the letters", to make everyone feel "in on it", everyone who had been with him ([[w.witcover-white-knight]], 225).'
+        - 'Agnew was not invited to the first meeting, and his omission caused no stir; a participant, later: Nixon raised him only "to give the guy a credential" ([[w.witcover-white-knight]], 226).'
     tags: [name:nixon-richard-m, name:thurmond-strom, name:dent-harry-s, name:goldwater-barry-m, name:nunn-louie-b, name:brock-bill, name:fannin-paul-j, name:rhodes-john-j, name:rhodes-james-a, name:miller-jack-r, name:brownell-herbert-jr, name:finch-robert-h, name:graham-billy, name:rumsfeld-donald, name:baker-howard-h-jr, name:volpe-john-a, name:agnew-spiro-t, name:bliss-ray-c, name:dirksen-everett, name:ford-gerald-r, name:murphy-george, name:wilson-bob, name:morton-rogers-c-b, name:tower-john-g, name:odonnell-peter, name:lindsay-john-v, name:reagan-ronald, name:mitchell-john-n, name:haldeman-h-r, name:ellsworth-robert, name:sears-john-p, a:place:miami-beach, a:place:miami, a:place:ohio, name:hatfield-mark-o, name:chotiner-murray-m, name:buchanan-patrick-j]
-    aliases: [cal.1968-08-08.elections-1968-miami-24]
+    aliases: [cal.1968-08-08.elections-1968-miami-24, cal.1968-08-08.elections-1968-miami-26]
     variants:
       - unit: '2'
         witness: x.undated.sears-to-chester-hodgson-page-agnew
         reads: Nixon had decided on Agnew ten days before the convention; the night's meetings changed nothing
         at: Chester, Hodgson and Page, 485
+    time_zone: America/New_York
+    time_range:
+      - 1968-08-08T04:00Z
+      - 1968-08-08T10:00Z
+    time_band: predawn
   - id: cal.1968-08-08.elections-1968-4
     when: Aug. 8
     date: '1968-08-08'
@@ -3445,37 +3460,11 @@ entries:
     date: '1968-08-08'
     thread: press
     also: [elections-1968-miami]
-    c: 'Frank DeFilippo, Baltimore *News-American*: ordinary speech, but its delivery added a second dimension, Agnew''s flat nasal voice choking through two octaves, with finger stabs and clenched fists Marylanders do not know.'
+    follows:
+      - cal.1968-08-07.elections-1968-miami-6
+    c: 'Frank DeFilippo, Baltimore *News-American*: many listeners thought the speech ordinary, but its delivery added a second dimension: Agnew''s voice, ordinarily flat and nasal, choked through two octaves, and Marylanders used to seeing him grip the rostrum saw finger stabs, clenched fists and hand-waving.'
     n: '[[w.witcover-white-knight]], 224. See [[cal.1968-08-07.elections-1968-miami-6]]. Names: DeFilippo, Agnew.'
     tags: [name:frank-defilippo, name:agnew-spiro-t, a:place:baltimore]
-  - id: cal.1968-08-08.elections-1968-miami-26
-    when: Aug. 8, about 3 a.m.
-    date: '1968-08-08'
-    time: 1968-08-08T07:00Z
-    time_approx: true
-    place: miami-beach
-    thread: elections-1968-miami
-    part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'Three post-nomination meetings are to test, not open, Nixon''s choice; an aide later: "like the letters," to make everyone feel "in on it." Agnew is not invited; the liberal wing is notably absent.'
-    n: '[[w.witcover-white-knight]], 225–26. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew.'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t]
-    time_zone: America/New_York
-  - id: cal.1968-08-08.elections-1968-miami-29
-    when: Aug. 8, before 5 a.m.
-    date: '1968-08-08'
-    place: miami-beach
-    thread: elections-1968-miami
-    follows:
-      - cal.1968-08-08.elections-1968-miami-26
-    part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'At the first meeting, by a participant, Nixon raises Agnew only "to give the guy a credential," and winds up without a decision: "So your general advice is that I pick a centrist."'
-    n: '[[w.witcover-white-knight]], 226. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew.'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t]
-    time_range:
-      - 1968-08-08T04:00Z
-      - 1968-08-08T10:00Z
-    time_band: predawn
-    time_zone: America/New_York
   - id: cal.1968-08-08.elections-1968-miami-35
     when: Aug. 8
     date: '1968-08-08'
@@ -3484,7 +3473,7 @@ entries:
     follows:
       - cal.1968-08-08.elections-1968-miami-29
     part_of: cal.1968-08-08.elections-1968-miami-2
-    c: At the second Nixon lists nine or ten names from the first, Agnew among them, without enthusiasm; Billy Graham suggests Hatfield, Goldwater Scranton, whom Nixon says is not interested.
+    c: By one account Nixon opens the second meeting by listing nine or ten names mentioned at the first, Agnew's among them, and makes no recommendation. Agnew's name draws no outpouring of support, even when Nixon asks about him and his nominating speech. Billy Graham is said to toss out Mark Hatfield's name; Goldwater reportedly suggests Scranton, and Nixon indicates that Scranton had said he was not interested.
     n: '[[w.witcover-white-knight]], 226–27. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Graham, Hatfield, Goldwater, Scranton, Agnew.'
     tags: [name:nixon-richard-m, name:graham-billy, name:hatfield-mark-o, name:goldwater-barry-m, name:scranton-william-w, name:agnew-spiro-t]
   - id: cal.1968-08-08.elections-1968-miami-37
@@ -3507,7 +3496,13 @@ entries:
         - 'w.ambrose-nixon vol. 2, 173–74: 1, 5, 6, 3, 4'
         - 'via w.ambrose-nixon II, 173 n.36: 6'
         - 'w.black-richard-m-nixon 536: ?'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:finch-robert-h, name:morton-rogers-c-b]
+    gloss:
+      title: Commentary.
+      text:
+        - 'A Nixon intimate, later, to Witcover: Nixon never seriously meant to choose Finch, but was casting around for another name; "It would be like Nixon picking himself to run for Vice-President." Finch was also regarded as a liberal whose choice might offend Reagan ([[w.witcover-white-knight]], 228).'
+        - 'Witcover (1972): several insiders confirm that when Nixon acted he regarded Agnew as a moderate with credentials in civil rights who had only reacted understandably to the militancy and crises around him ([[w.witcover-white-knight]], 228).'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:finch-robert-h, name:morton-rogers-c-b, name:reagan-ronald]
+    aliases: [cal.1968.elections-1968-nixon-34]
   - id: cal.1968-08-08.elections-1968-miami-25
     when: Aug. 8, late morning
     date: '1968-08-08'
@@ -3516,7 +3511,7 @@ entries:
     follows:
       - cal.1968-08-08.elections-1968-miami-37
     part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'Six insiders weigh Volpe, Agnew, Baker, Morton and Finch: Baker too inexperienced; Morton only a congressman; Finch a lieutenant governor and Nixon crony; Volpe, though Italian Catholic, could not carry his own primary against a write-in.'
+    c: 'By various reports six insiders weigh as many as five names, Volpe, Agnew, Baker, Morton and Finch: Baker too inexperienced; Morton only a congressman; Finch only a lieutenant governor and a Nixon crony; Volpe, though Italian Catholic, could not carry his own primary against a write-in.'
     n: '[[w.witcover-white-knight]], 227–28. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Volpe, Baker, Morton, Finch, Agnew.'
     tags: [name:nixon-richard-m, name:volpe-john-a, name:baker-howard-h-jr, name:morton-rogers-c-b, name:finch-robert-h, name:agnew-spiro-t]
     time_range:
@@ -3537,8 +3532,12 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     also: [maryland]
-    c: 'Agnew, in his Eden Roc suite, puts off flying to Freeport with the Walter Joneses, to golf and swim: first one of about ten considered, then "one of four"; Jones cancels the plane and goes to the suite about 9:30.'
+    c: Agnew, in his Eden Roc suite, had planned to fly to Freeport with the Walter Joneses, to golf and swim. By Jones's account Agnew telephones, one of about ten still considered, and will hang around a while, then telephones again, "I'm one of four"; Jones cancels the plane and goes down to the suite about 9:30.
     n: '[[w.witcover-white-knight]], 229. Names: Agnew, Jones.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Jones, later, to Witcover: they "never would have made reservations if there had been any arrangement or agreement that he was a serious candidate" ([[w.witcover-white-knight]], 229).'
     tags: [name:agnew-spiro-t, name:j-walter-jones]
     time_range:
       - 1968-08-08T10:00Z
@@ -3560,8 +3559,12 @@ entries:
     thread: elections-1968-miami
     follows:
       - cal.1968-08-08.elections-1968-miami-4
-    c: 'In Mitchell''s suite Agnew, with Price and Flanigan, picks nominators: Morton to nominate; Lindsay, asked first and by Agnew himself, and Percy to second; Lindsay takes it as a haven from a fool''s errand.'
+    c: 'In Mitchell''s suite Agnew discusses his nominators with his staff and Nixon aides, Ray Price and Peter Flanigan among them: Morton to nominate; of Percy and Lindsay, liberals, Agnew chooses Lindsay first and telephones him to second, and Lindsay accepts; Percy, also asked, agrees.'
     n: '[[w.witcover-white-knight]], 231. See [[cal.1968-08-08.elections-1968-miami-19]]. Names: Agnew, Price, Flanigan, Lindsay, Percy, Morton.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): Lindsay, who could see a challenge to Agnew as a fool''s errand, seized the offer as a haven and a chance to show party regularity, and seconded without saying much about Agnew ([[w.witcover-white-knight]], 231).'
     tags: [name:agnew-spiro-t, name:price-raymond-k-jr, name:flanigan-peter-m, name:lindsay-john-v, name:percy-charles-h, name:morton-rogers-c-b]
   - id: cal.1968-08-08.elections-1968-miami-38
     when: Aug. 8
@@ -3587,6 +3590,29 @@ entries:
     c: 'Nixon is only the eighth person, and second Republican, renominated for President by a major party after losing the first attempt. On the way to the podium Nixon tells Sander Vanocur of NBC: "The office seeks the man, and it did not seek me in 1960, but it does now." In the speech Nixon tells Nixon''s own life in the third person: "He dreams of faraway places." Nixon''s greatest applause in Miami is for "No one will use the American flag as a doormat when I am president," said on arriving, and for "the long, dark night for America is about to end."'
     n: '[[w.black-richard-m-nixon]], 536–37. Names: Nixon, Vanocur.'
     tags: [name:nixon-richard-m, name:sander-vanocur]
+  - id: cal.1968-08-08.elections-1968-miami-29
+    when: Aug. 8, before 5 a.m.
+    date: '1968-08-08'
+    place: miami-beach
+    thread: elections-1968-miami
+    part_of: cal.1968-08-08.elections-1968-miami-2
+    c: 'At the first meeting, Nixon''s question about Agnew goes on, "That was a hell of a nominating speech he made," and he ends without a decision: "So your general advice is that I pick a centrist."'
+    n: '[[w.witcover-white-knight]], 226. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew.'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t]
+    time_range:
+      - 1968-08-08T04:00Z
+      - 1968-08-08T10:00Z
+    time_band: predawn
+    time_zone: America/New_York
+  - id: cal.1968-08-08.elections-1968-miami-40
+    when: Aug. 8
+    date: '1968-08-08'
+    place: miami-beach
+    thread: elections-1968-miami
+    part_of: cal.1968-08-08.elections-1968-miami-4
+    c: Agnew, asked at his news conference what strength he adds to the ticket, says he cannot analyze any strength he brings.
+    n: '[[w.witcover-white-knight]], 230. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
   - id: cal.1968-08-09.court-fortas
     when: Aug. 9
     date: '1968-08-09'
@@ -3956,7 +3982,7 @@ entries:
     place: miami-beach
     thread: elections-1968-nixon
     also: [press, maryland]
-    c: 'To an interviewer in his Eden Roc suite, Agnew frets at being made to seem "a little to the right of King Lear" and defends his civil rights record unprompted by Nixon: he passed the first local public-accommodations law south of the Mason-Dixon line; were he what is painted, Lindsay and Percy would never have seconded him. "But this doesn''t mean that I condone violence."'
+    c: 'To an interviewer in his Eden Roc suite, Agnew frets at being made to seem "a little to the right of King Lear" and defends his civil rights record, on his own and not, he stresses, at Nixon''s instruction: he passed the first local public-accommodations law south of the Mason-Dixon line; were he what is painted, Lindsay and Percy would never have seconded him. "But this doesn''t mean that I condone violence."'
     n: '[[w.witcover-white-knight]], 234–35. "For the son of an immigrant who felt the sting of discrimination, it''s hard to be referred to as a bigot" (234–35). Check: the day is given as "the next day". See [[cal.1968-08.elections-1968-nixon-10]]. Names: Agnew, Lindsay, Nixon, Percy.'
     tags: [ok:name-untagged, name:agnew-spiro-t, name:lindsay-john-v, name:nixon-richard-m, name:percy-charles-h]
   - id: cal.1968-08-09.elections-1968-nixon-3
@@ -6679,7 +6705,7 @@ entries:
     date: '1968-08-21'
     place: detroit
     thread: elections-1968-nixon
-    c: 'Detroit, the Veterans of Foreign Wars'' 69th convention, some 1,500 expecting a pro-Vietnam speech. Agnew speaks of social injustice: with law and order must come justice and equal opportunity, "not, to some, the cracking of black skulls"; "we have too often shut our minds and our consciences to our black countrymen."'
+    c: 'Detroit, the Veterans of Foreign Wars'' 69th convention, some 1,500 expecting a pro-Vietnam speech. Agnew speaks of social injustice: "With law and order must come justice and equal opportunity. Law and order must mean to all of our people the protection of the innocent—not, to some, the cracking of black skulls"; "we have too often shut our minds and our consciences to our black countrymen."'
     n: '[[w.witcover-white-knight]], 239. Agnew''s first major campaign swing, into the Midwest. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:detroit]
   - id: cal.1968-08-22.soviet-union
@@ -11691,12 +11717,12 @@ entries:
   - id: cal.1968-08.elections-1968-nixon-41
     when: Aug., mid
     date: 1968-08
-    at: after 1968-08-10
+    at: after 1968-08-12
     place: baltimore
     thread: elections-1968-nixon
     also: [maryland]
     c: Back in Baltimore on State business before campaigning, Agnew explains to a welcoming crowd what he meant by shooting looters.
-    n: '[[w.witcover-white-knight]], 238. Names: Agnew.'
+    n: '[[w.witcover-white-knight]], 238. Check: the day, in mid-August. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:baltimore]
   - id: cal.1968-08.elections-1968-nixon-44
     when: Aug., after the convention
@@ -11709,12 +11735,11 @@ entries:
   - id: cal.1968-08.maryland
     when: Aug., mid
     date: 1968-08
-    at: after 1968-08-10
-    place: annapolis
+    at: after 1968-08-12
     thread: maryland
     also: [elections-1968-nixon]
     c: 'Dr. Gilbert Ware, the only black on Agnew''s personal staff, whose appointment was hailed as a racial breakthrough, resigns: he can "no longer accept an association, however peripheral, with positions to which I have fundamental objections."'
-    n: '[[w.witcover-white-knight]], 238. Check: the day. Names: Ware, Agnew.'
+    n: '[[w.witcover-white-knight]], 238. Check: the day; it meets Agnew on the return to Baltimore in mid-August. Names: Ware, Agnew.'
     tags: [name:gilbert-ware, name:agnew-spiro-t]
   - id: cal.1968-08.maryland-2
     when: Aug.
@@ -11722,7 +11747,7 @@ entries:
     at: after 1968-08-08
     thread: maryland
     also: [elections-1968-nixon]
-    c: 'Maryland Democrats sue Agnew: Maryland has no lieutenant governor, and his campaigning for Vice President vacates the chief State office.'
+    c: Maryland Democrats sue Agnew, arguing that, Maryland having no lieutenant governor, Agnew's vice-presidential campaigning constitutes a vacancy in the chief State office.
     n: '[[w.witcover-white-knight]], 238. Check: the court and the outcome. See [[cal.1968-08-11.elections-1968-6]]. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:maryland]
   - id: cal.1968-08.elections-1968-nixon-31
@@ -11755,8 +11780,10 @@ entries:
     place: san-diego
     thread: elections-1968-nixon
     also: [press]
-    c: 'After the meeting, at a news conference, Agnew meets the same questions on civil rights and gives the same defense: "Wouldn''t you be concerned if the only questions you got at a press conference were this?" The strategists decide he must first repair his standing as a "centrist."'
-    n: '[[w.witcover-white-knight]], 239. See [[cal.1968-08.elections-1968-nixon-42]]. Names: Agnew.'
+    follows:
+      - cal.1968-08.elections-1968-nixon-42
+    c: 'San Diego. At a news conference after the meeting with city and county officials, Agnew meets the same questions on civil rights and gives the same defense: "Wouldn''t you be concerned if the only questions you got at a press conference were this?" From these circumstances the Nixon strategists determine that Agnew must first repair his standing as a "centrist."'
+    n: '[[w.witcover-white-knight]], 239. The order: after [[cal.1968-08.elections-1968-nixon-42]], the news conference follows the meeting ([[w.witcover-white-knight]], 239). See [[cal.1968-08.elections-1968-nixon-42]]. Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-33
     when: Aug.–Sept.
@@ -11764,8 +11791,12 @@ entries:
     at: after 1968-08-21
     thread: elections-1968-nixon
     also: [press]
-    c: For two weeks Agnew plays the same theme with ideas of his own, the federalization of public welfare and integrated satellite cities in the suburbs to relieve the ghettos, but the press attends to his efforts to balance his civil rights image. In set speeches he is safe; his extemporaneous remarks are the trap.
+    c: For two weeks after the Detroit speech Agnew plays the same theme with ideas of his own, the federalization of public welfare and integrated satellite cities in the suburbs to relieve the inner-city ghettos, but the press attends to his efforts to balance his civil rights image.
     n: '[[w.witcover-white-knight]], 239–40. Names: Agnew.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): in set speeches Agnew was safe; it was the extemporaneous comment, as with most politicians, that posed the pitfalls ([[w.witcover-white-knight]], 240).'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-34
     when: Aug., after the convention
@@ -11773,15 +11804,19 @@ entries:
     at: after 1968-08-10
     place: san-diego
     thread: elections-1968-nixon
-    c: 'Mission Bay, after the convention. Nixon tells Agnew he will not watch over his shoulder or second-guess him: mistakes are to be expected, and whatever happens Nixon will stand behind him, knowing from 1952 how a deserted running mate fares.'
-    n: '[[w.witcover-white-knight]], 243. An aide: Nixon would call and say, "Don''t sweat it, you''re doing a fine job" (243). Nothing comes from the *Tricia* on the "squishy soft" line. See [[cal.1968.elections-1968-nixon-20]]. Names: Nixon, Agnew.'
+    c: 'Mission Bay, after the convention. Nixon tells Agnew he will not have to worry about Nixon watching over his shoulder and second-guessing him: there will be mistakes and bloopers, and whatever happens Nixon will stand behind him.'
+    n: '[[w.witcover-white-knight]], 243. An aide: Nixon would call and say, "Don''t sweat it, you''re doing a fine job" (243). See [[cal.1968.elections-1968-nixon-20]]. Names: Nixon, Agnew.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): Nixon well knew from 1952, when Eisenhower''s men wanted to throw him over, how a deserted running mate fares, and would not treat his partner so; the attitude sustained Agnew through the hardest hours of the campaign ([[w.witcover-white-knight]], 243).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-35
     when: Aug., late
     date: 1968-08
-    at: before 1968-08-21
+    at: after 1968-08-20
     thread: elections-1968-nixon
-    c: Stephen Hess, a fellow at Harvard's Kennedy Institute writing a book, a veteran of Nixon's 1960 and 1962 campaigns, is called by Nixon headquarters to write speeches for Agnew, so far served by Cynthia Rosenwald, William Prendergast, Jim Howard and Robert Goodman, none able to travel much or primarily a speechwriter.
+    c: Stephen Hess, a veteran of Nixon's 1960 and 1962 campaigns, writing a book as a fellow at Harvard's Kennedy Institute, is called by Nixon headquarters to write speeches for Agnew, so far served by Cynthia Rosenwald, who cannot travel much, and by William Prendergast, Jim Howard and Robert Goodman, not primarily speechwriters.
     n: '[[w.witcover-white-knight]], 249. Names: Hess, Agnew, Rosenwald, Prendergast, Howard, Goodman, Nixon.'
     tags: [name:hess-stephen, name:agnew-spiro-t, name:cynthia-rosenwald, name:william-b-prendergast, name:jim-howard, name:robert-goodman, name:nixon-richard-m, ok:name-untagged]
   - id: cal.1968-08.elections-1968-nixon-37
@@ -11789,8 +11824,14 @@ entries:
     date: 1968-08
     at: after 1968-08-10
     thread: elections-1968-nixon
-    c: Sears, whom Agnew at first regards with some wariness, rides all the way on Agnew's jet, the *Michelle Ann II*, named for Agnew's granddaughter; they soon become easy friends, and Sears, in his late twenties, has a positive influence.
-    n: '[[w.witcover-white-knight]], 237. See [[cal.1968-08.elections-1968-nixon-11]]. Names: Sears, Agnew.'
+    follows:
+      - cal.1968-06.elections-1968-nixon-13
+    c: 'Events and Agnew''s gaffes change the plan: Sears rides all the way on Agnew''s jet, the *Michelle Ann II*, named for Agnew''s granddaughter; Agnew at first regards him with some wariness, but they soon become easy friends.'
+    n: '[[w.witcover-white-knight]], 237. The order: after [[cal.1968-06.elections-1968-nixon-13]], the June assignment and the change of plan ([[w.witcover-white-knight]], 237). See [[cal.1968-08.elections-1968-nixon-11]]. Names: Sears, Agnew.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): Sears, still in his late twenties, had a pragmatic political mind and a diplomatic touch with Agnew, and was able to exert a positive influence ([[w.witcover-white-knight]], 237).'
     tags: [name:sears-john-p, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-38
     when: Aug.
@@ -12051,24 +12092,16 @@ entries:
     c: About a month later Dukert reports the Executive Assembly fund disbanded and its balance turned over to the State party.
     n: '[[w.witcover-white-knight]], 220. Names: Dukert. Check: the month; "about a month later."'
     tags: [name:joseph-dukert]
-  - id: cal.1968-08.elections-1968-miami-12
-    when: Aug., early, before the 3rd
-    date: 1968-08
-    at: before 1968-08-01
-    place: miami-beach
-    thread: elections-1968-miami
-    also: [maryland]
-    c: Rockefeller, knowing Agnew holds the key to his candidacy, meets him privately; Agnew again stays noncommittal.
-    n: '[[w.witcover-white-knight]], 223. Names: Rockefeller, Agnew. Check: the day.'
-    tags: [name:rockefeller-nelson, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-36
     when: Aug.
     date: 1968-08
     at: after 1968-08-08
     thread: elections-1968-nixon
     also: [press, maryland]
+    follows:
+      - cal.1968-08-08.elections-1968-miami
     c: 'Richard Homan of the *Washington Post*, assessing Agnew after the nomination: "A bit more stubborn, a bit proud, more than a bit thin-skinned," Agnew invariably opens his regular Annapolis press conferences with a statement to "clarify" an earlier one he feels has been misunderstood.'
-    n: '[[w.witcover-white-knight]], 235. Check: the day. Names: Homan, Agnew.'
+    n: '[[w.witcover-white-knight]], 235. Check: the day. The order: after [[cal.1968-08-08.elections-1968-miami]], the assessment is made after the nomination ([[w.witcover-white-knight]], 235). Names: Homan, Agnew.'
     tags: [name:richard-homan, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-miami-16
     when: Aug., at the convention
@@ -12092,3 +12125,16 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 338: 1'
     tags: [name:nixon-richard-m]
+  - id: cal.1968-10.elections-1968-nixon-33
+    when: Aug.–Oct.
+    date: 1968-08
+    at: after 1968-08-08
+    place:
+      - baltimore
+      - towson
+      - annapolis
+    thread: elections-1968-nixon
+    also: [press, maryland]
+    c: Reporters of several organizations, the *New York Times* among them, search Baltimore, Towson and Annapolis for damaging answers to "Spiro Who?", find rumors and the old charges, Steinbock's of influence in a zoning case, the Bay Bridge land, Agnew's Chesapeake National Bank seat, and can only recount them.
+    n: '[[w.witcover-white-knight]], 271. Names: Steinbock, Agnew.'
+    tags: [name:charles-steinbock-jr, name:agnew-spiro-t, a:place:baltimore]

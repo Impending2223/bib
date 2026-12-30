@@ -6284,17 +6284,23 @@ entries:
     date: '1968-02-24'
     place: detroit
     thread: elections-1968-republican-nomination
-    c: 'Detroit, after a fund-raising luncheon for Romney. Rockefeller: he would accept the Republican nomination if drafted at the convention.{1} He still backs Romney, but the statement smothers that in reports and chills Romney''s camp.{2} His secret strategy is to stay out of the primaries, so as not to reawaken right-wing anger, at least until Oregon in May.{3}'
+    c: 'Detroit, after a fund-raising luncheon for Romney. Rockefeller: he would accept the Republican nomination if drafted at the convention.{1} He still backs Romney, but the statement smothers that in reports and chills Romney''s camp.{2} His secret strategy is to stay out of the primaries, so as not to reawaken right-wing anger, at least until Oregon in May.{3} Romney and some of his aides view Rockefeller''s conduct in these days with deep suspicion.{4}'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418. [[w.witcover-resurrection-of-richard-nixon]], 245–46 (availability and the backing of Romney); [[w.witcover-white-knight]], 192; [[w.wicker-one-of-us]], 302 (the draft in "the unlikely event"; staying out of the primaries); [[w.black-richard-m-nixon]], 513 (Rockefeller would accept a draft). Names: Rockefeller, Romney.'
     src:
-      c: 228e8f23
+      c: 036e2668
       rows:
         - 'w.cq-weekly-report Mar. 1, 1968, 418: 1'
         - 'w.witcover-resurrection-of-richard-nixon 245–46: 2'
-        - 'w.witcover-white-knight 192: 1, 2'
         - 'w.wicker-one-of-us 302: 3'
         - 'w.black-richard-m-nixon 513: ?'
-    tags: [name:rockefeller-nelson, name:romney-george-w, a:place:detroit]
+        - 'w.witcover-white-knight 192: 1, 2, 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Rockefeller, much later: he was committed to Romney to the very end and hoped Romney would stay in the New Hampshire primary all the way ([[w.witcover-white-knight]], 192).'
+        - Romney later told Robert J. Donovan of the Los Angeles Times that the Detroit remarks "cut the ground out from under me, and consequently there was no possibility of my winning the nomination", and were "the decisive factor" in his withdrawal; others involved held Currier's poll, pointing to humiliation, the critical one ([[w.witcover-white-knight]], 192).
+    tags: [name:rockefeller-nelson, name:romney-george-w, a:place:detroit, name:robert-j-donovan, a:place:new-hampshire]
+    aliases: [cal.1968-02.elections-1968-republican-nomination-7, cal.1968.elections-1968-republican-nomination, cal.1968.elections-1968-republican-nomination-3]
     time_range:
       - 1968-02-24T17:00Z
       - 1968-02-24T23:00Z
@@ -7865,7 +7871,6 @@ entries:
   - id: cal.1968-02-28.elections-1968-republican-nomination-2
     when: Feb. 28
     date: '1968-02-28'
-    place: washington
     thread: elections-1968-republican-nomination
     follows:
       - cal.1968-02-28.elections-1968-republican-nomination
@@ -9571,13 +9576,19 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 254. Names: McCarthy, Johnson, Romney.'
     tags: [name:mccarthy-eugene-j, name:johnson-lyndon-b, name:romney-george-w, a:place:new-hampshire]
   - id: cal.1968-02.elections-1968-republican-nomination-3
-    when: Feb., late
+    when: Feb., after the 28th
     date: 1968-02
-    at: after 1968-02-20
+    at: after 1968-02-28
     thread: elections-1968-republican-nomination
     also: [republican-party]
-    c: Rockefeller's citizens' committee chairman. Scranton, asked first, agrees and backs out. Hinman proposes J. Irwin Miller of Cummins Engine; Al Abrahams rejects a political novice and names Agnew, who is chosen for being available.
-    n: '[[w.witcover-white-knight]], 9. Names: Rockefeller, Scranton, Hinman, Miller, Abrahams, Agnew. Check: the day; the committee was set up about three weeks before Mar. 21.'
+    follows:
+      - cal.1968-02-28.elections-1968
+    c: After Romney quits, Rockefeller's side wants a citizens' committee to hold support while he weighs running. William W. Scranton, asked first to chair it, agrees and backs out. George Hinman, Rockefeller's chief political adviser, proposes J. Irwin Miller of Cummins Engine; Al Abrahams, a Washington organizer, says there is no time for a political novice and names Agnew.
+    n: '[[w.witcover-white-knight]], 9, 195. The order: after [[cal.1968-02-28.elections-1968]], the committee answering the offers Romney''s pull-out brought ([[w.witcover-white-knight]], 195). Names: Rockefeller, Scranton, Hinman, Miller, Abrahams, Agnew. The committee was set up about three weeks before Mar. 21 (9), and answered the offers of help after Romney''s pull-out (195). Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): Agnew''s main attraction was not his acumen, his dedication or his long fealty to Rockefeller but that he was available. ([[w.witcover-white-knight]], 9).'
     tags: [name:rockefeller-nelson, name:hinman-george-l, name:al-abrahams, name:scranton-william-w, name:miller-j-irwin, name:agnew-spiro-t]
   - id: cal.1968-02.maryland
     when: Feb., late
@@ -9586,7 +9597,7 @@ entries:
     place: annapolis
     thread: maryland
     also: [students, governors]
-    c: Roland Smith, student body president of Bowie State College, black and state-supported, writes Agnew of the dilapidated dormitories and classrooms and asks action. An aide answers that the operating budget is the highest ever, nearly twice the last one; the capital budget leaves no room for repairs.
+    c: Roland Smith, student body president of Bowie State College, black and state-supported, writes Agnew of the dilapidated dormitories and classrooms and asks action. An aide answers that the operating budget is the highest ever, nearly twice the last one. The capital budget leaves no room to repair the college's buildings.
     n: '[[w.witcover-white-knight]], 10–11. Names: Roland Smith, Agnew. Check: the day; "a few weeks" before Mar. 21.'
     tags: [name:agnew-spiro-t, state:md, name:roland-smith]
   - id: cal.1968-02.maryland-2
@@ -9623,24 +9634,20 @@ entries:
     at: after 1968-02-28
     thread: elections-1968-republican-nomination
     also: [elections-1968-nixon]
-    c: Nixon's New Hampshire intelligence soon dispels his suspicion that Romney's pull-out was staged to draw Rockefeller in, Rockefeller as surprised as anyone, with neither plan nor organization; his operatives see the first "technical knockout" of a presidential primary, ending Nixon's loser image.
+    follows:
+      - cal.1968-02-28.elections-1968
+    c: Nixon's sources of political intelligence in New Hampshire and elsewhere soon dispel his suspicion that Romney's pull-out was staged to draw Rockefeller in, Rockefeller being as surprised as anyone, with neither plan nor organization; it dawns on his operatives that Nixon has scored a technical knockout, shedding his "loser image."
     n: '[[w.witcover-white-knight]], 192. See [[cal.1968-02-28.elections-1968-nixon-3]]. Names: Nixon, Romney, Rockefeller. Check: the day.'
     tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, a:place:new-hampshire]
-  - id: cal.1968-02.elections-1968-republican-nomination-7
-    when: Feb., late
-    date: 1968-02
-    at: before 1968-02-20
-    thread: elections-1968-republican-nomination
-    c: Romney and aides view Rockefeller's conduct in the days before the withdrawal with deep suspicion.
-    n: '[[w.witcover-white-knight]], 192. See [[cal.1968-02-24.elections-1968]]. Names: Romney, Rockefeller.'
-    tags: [name:romney-george-w, name:rockefeller-nelson]
   - id: cal.1968-02.elections-1968-republican-nomination-8
     when: Feb., late, or early Mar.
     date: 1968-02
-    at: after 1968-02-20
+    at: after 1968-02-28
     thread: elections-1968-republican-nomination
+    follows:
+      - cal.1968-02-28.elections-1968-republican-nomination
     c: Agnew, meeting Rockefeller again, reports that Rockefeller has agreed to run if "there is a broad base of support for him," but not as a mere stop-Nixon candidate splitting the party as in 1964.
-    n: '[[w.witcover-white-knight]], 194. Names: Agnew, Rockefeller.'
+    n: '[[w.witcover-white-knight]], 194. The order: after [[cal.1968-02-28.elections-1968-republican-nomination]], the order of telling ([[w.witcover-white-knight]], 194). Names: Agnew, Rockefeller.'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson]
   - id: cal.1968-02.elections-1968-nixon-11
     when: Feb.

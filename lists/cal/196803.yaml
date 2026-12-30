@@ -5438,14 +5438,16 @@ entries:
     place: nyc
     thread: republican-party
     also: [elections-1968]
-    c: New York, 812 Fifth Avenue. A delegation from Oregon urges Rockefeller to run, the State's filing time short.{1}
-    n: '[[w.chester-american-melodrama]], 221; [[w.smith-on-his-own-terms]], 515 (about twenty, three hours at brunch on Sunday; petitions of fifty-one thousand Oregonians; at least twelve days of his own campaigning needed; Hinman to Deardourff after: "I think Nelson''s going"). See [[cal.1968-03-10.republican-party]]. Names: Rockefeller.'
+    c: New York, 812 Fifth Avenue. A delegation from Oregon urges Rockefeller to run, the State's filing time short.{1} McCall in Oregon is interested again; the Oregonians who come East are a large contingent.{2}
+    n: '[[w.chester-american-melodrama]], 221; [[w.smith-on-his-own-terms]], 515 (about twenty, three hours at brunch on Sunday; petitions of fifty-one thousand Oregonians; at least twelve days of his own campaigning needed; Hinman to Deardourff after: "I think Nelson''s going"); [[w.witcover-white-knight]], 195. See [[cal.1968-03-10.republican-party]]. Names: Rockefeller, McCall.'
     src:
-      c: 9dd6a7ac
+      c: 231e944d
       rows:
         - 'w.chester-american-melodrama 221: 1'
         - 'w.smith-on-his-own-terms 515: 1'
-    tags: [name:rockefeller-nelson, state:or, a:place:new-york-city, a:place:oregon]
+        - 'w.witcover-white-knight 195: 2'
+    tags: [name:rockefeller-nelson, state:or, a:place:new-york-city, a:place:oregon, name:mccall-tom]
+    aliases: [cal.1968-03.elections-1968-republican-nomination-6]
     time_range:
       - 1968-03-17T14:00Z
       - 1968-03-17T22:00Z
@@ -6132,6 +6134,28 @@ entries:
     c: King had agreed to come to Memphis to discourage further violence, rearranging his schedule, and sees the garbage workers as epitomizing the problems of the American poor.
     n: '[[w.hsca-final-report]], 280. Names: King.'
     tags: [name:king-martin-luther-jr, city:memphis, state:tn, a:place:memphis]
+  - id: cal.1968-03.elections-1968-republican-nomination-4
+    when: Mar. 18
+    date: '1968-03-18'
+    place: washington
+    thread: elections-1968-republican-nomination
+    c: Washington, the Order of Ahepa's dinner. By Rockefeller's later account he tells Agnew, "Ted, don't take for granted that I'm going to go into this thing," having come to no conclusion and anyone assuming so doing it without any foundation.{1} Rockefeller, mobbed, is asked to a private reception and asks for the general one, since "there are more voters there"; Agnew apparently comes away with a rosier picture, Abrahams says later, than Abrahams had been led to believe existed.{2}
+    n: '[[w.witcover-white-knight]], 8, 197. Rockefeller (8) puts the words at an Ahepa meeting "a matter of days before" Mar. 21, and (197) the advice at the dinner of Mar. 18. See [[cal.1968-03-21.elections-1968]]. Names: Rockefeller, Agnew, Abrahams.'
+    src:
+      c: 9159cc8a
+      rows:
+        - 'w.witcover-white-knight 8: 1'
+        - 'w.witcover-white-knight 197: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Abrahams, later: Agnew came away with a rosier picture than Abrahams had been led to believe existed; he was hearing that it might go the other way, that Happy Rockefeller was against her husband''s running, and from Hinman and others in New York felt more and more that Rockefeller would not go ([[w.witcover-white-knight]], 197).'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:al-abrahams, a:place:washington, a:polity:gr]
+    time_range:
+      - 1968-03-18T23:00Z
+      - 1968-03-19T04:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1968-03-19.students
     when: Mar. 19–23
     date: '1968-03-19'
@@ -6930,6 +6954,10 @@ entries:
       rows:
         - 'w.chester-american-melodrama 222: 1'
         - 'w.witcover-white-knight 7: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Rockefeller, later: a front-page New York Times story saying he would run had been planted, presumably by foes at City Hall, and it was why he decided not to tell anyone, Agnew among them, before the announcement ([[w.witcover-white-knight]], 198).'
     tags: [name:hinman-george-l, name:rockefeller-nelson, name:morton-thruston-b, name:levander-harold, name:agnew-spiro-t, ok:fields-place, name:alice-fringer, a:place:new-york-city, a:place:washington, a:place:minneapolis]
     time_range:
       - 1968-03-21T11:00Z
@@ -6995,7 +7023,12 @@ entries:
         - 'w.ambrose-nixon vol. 2, 145, 146: 1, 2, 3'
         - 'via w.ambrose-nixon II, 146 n.30: 3'
         - 'w.black-richard-m-nixon 518: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Agnew, later in 1968, to the editors of the New York Times: he had personally persuaded influential people, some Democrats who had supported him, to declare for Rockefeller, his political base and strength; "it''s like hitting you where you work", an incursion into his political acceptability, "and, after all, what does a politician have but his credibility?" ([[w.witcover-white-knight]], 201).'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:mccall-tom, name:alice-fringer, state:md, a:place:oregon]
+    aliases: [cal.1968-09.elections-1968-republican-nomination]
     time_range:
       - 1968-03-21T17:00Z
       - 1968-03-21T23:00Z
@@ -7008,8 +7041,12 @@ entries:
     place: annapolis
     thread: elections-1968-republican-nomination
     also: [maryland]
-    c: 'Hinman telephones Abrahams: "Close down. He''s not going"; Rockefeller, he says wrongly, has told Agnew among six calls. Abrahams, near Agnew''s office, says nothing, not to be presumptuous between Nelson and him.'
+    c: 'Hinman telephones Abrahams: "Close down." . . . "He''s not going." Asked whether anyone has told Agnew, Hinman says, wrongly, that Rockefeller talked to him that morning, among six calls. Abrahams, a short walk from Agnew''s office, says nothing, thinking it between Nelson and him.'
     n: '[[w.witcover-white-knight]], 198. See [[cal.1968-03-21.elections-1968-republican-nomination]]. Names: Abrahams, Hinman, Agnew.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Abrahams, later: had he known Agnew had not been told he would have raced up Main Street to tell him; had he known Agnew would hold a press conference with a television set there, he would have run up and smashed the set ([[w.witcover-white-knight]], 198).'
     tags: [name:al-abrahams, name:hinman-george-l, name:agnew-spiro-t]
     time_zone: America/New_York
   - id: cal.1968-03-21.elections-1968-republican-nomination-3
@@ -9383,12 +9420,45 @@ entries:
     date: '1968-03-27'
     place: bowie-md
     thread: maryland
-    also: [students]
+    also: [students, maryland]
     follows:
       - cal.1968-03-15.maryland
-    c: 'Bowie State. Refused tenure for history professor Virginius B. Thornton III, a favorite, with no reason given, stirs the campus: Roland Smith leads more than 200 students in a boycott of classes, sit-ins in the libraries, then the halls. Attendance drops about 90 percent; about 90 students come from Howard to support them.'
-    n: '[[w.witcover-white-knight]], 11. Names: Thornton, Roland Smith. Check: the day of the tenure refusal.'
-    tags: [state:md, name:virginius-b-thornton-iii, name:roland-smith]
+    c: 'Bowie State. Refused tenure for history professor Virginius B. Thornton III, a favorite, with no reason given, stirs the campus: Roland Smith leads more than 200 students in a boycott of classes, sit-ins in the libraries, then the halls. Attendance drops about 90 percent; about 90 students come from Howard to support them.{1} By Smith, later, the students who came early from Howard are thanked for their concern and asked to leave, which they do.{2}'
+    n: '[[w.witcover-white-knight]], 11; [[w.witcover-white-knight]], 164. Names: Thornton, Roland Smith. Check: the day of the tenure refusal.'
+    src:
+      c: a734b0de
+      rows:
+        - 'w.witcover-white-knight 11: 1'
+        - 'w.witcover-white-knight 164: 2'
+    gloss:
+      title: Commentary
+      text:
+        - Smith and Myers, by Witcover, saw the unrest as homegrown, out of long-smoldering complaints on the campus; to Bresler, armed with State and FBI intelligence reports, it was one of a series of related incidents on black campuses going back to Orangeburg ([[w.witcover-white-knight]], 164).
+        - 'An Agnew aide, later: "an outside thing that moved from one place to another, the same organizers"; not a plot, and things were wrong. Bowie, the aide held, had been neglected under the Democrats; Agnew raised it to a State college with a large budget increase; its faculty were "paternalistic, were plantation types", as Agnew was aware ([[w.witcover-white-knight]], 164–165).'
+    tags: [state:md, name:virginius-b-thornton-iii, name:roland-smith, name:charles-bresler]
+    aliases: [cal.1968.students-3]
+  - id: cal.1968-03.maryland
+    when: Mar. 27–28
+    date: '1968-03-27'
+    place: bowie-md
+    thread: maryland
+    also: [students, governors]
+    follows:
+      - cal.1968-03-27.maryland
+    c: 'Bowie State. Agnew sends Charles Bresler, a developer. By Bresler''s account, shouted at to bring Agnew or see the place burned, he holds out a lit cigarette lighter and tells them to burn it: the State would save money. He reports outsiders intent on trouble and frightened students.{1} Myers, sympathetic, had urged Agnew to come; a visit, by Myers, is "out of the question," since to yield under pressure would disparage the office.{2} By Myers, they try to get people close to Agnew to persuade him to see the students, but he is persistent.{3}'
+    n: '[[w.witcover-white-knight]], 12, 163–64; [[w.witcover-white-knight]], 164. Names: Agnew, Bresler, Myers. Bresler''s visit is that of Thursday, Mar. 28 (165).'
+    src:
+      c: af65cb2f
+      rows:
+        - 'w.witcover-white-knight 12: 1'
+        - 'w.witcover-white-knight 163–64: 2'
+        - 'w.witcover-white-knight 164: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Myers (later, when Agnew was Vice President): "It was a fiasco"; Bresler "rubbed the students the wrong way," was brusque, offensive and condescending and "certainly wasn''t an ambassador of good will"; Agnew''s not talking to the students, and sending a person not very tactful, made their reaction that much worse. ([[w.witcover-white-knight]], 13).'
+        - 'Bresler, later, by Witcover: he jumps to a conclusion and moves quickly, where Agnew has "a lawyer''s syndrome" and will have every fact correct before he reaches an end conclusion ([[w.witcover-white-knight]], 164).'
+    tags: [name:agnew-spiro-t, name:charles-bresler, state:md, name:myers-samuel-l]
   - id: cal.1968-03-28.vietnam
     when: Mar. 28
     date: '1968-03-28'
@@ -9853,18 +9923,24 @@ entries:
     date: '1968-03-28'
     place: annapolis
     thread: maryland
-    c: 'Agnew, pleased that the legislature passed nearly half his proposals, the Rockefeller-patterned water-pollution plan above all: relations with Democratic leaders are closer and freer than last year; a minority-party governor "cannot go around beating his breast and throwing his weight around."'
-    n: '[[w.witcover-white-knight]], 156–57. Names: Agnew. Check: whether the date is that of the statement as Witcover gives it.'
-    tags: [name:agnew-spiro-t]
+    c: Agnew says he is pleased that the legislature has passed nearly half his proposals, above all the water-pollution plan patterned on Rockefeller's. His relations with the Democratic leaders are closer and freer than last year, and a minority-party governor "cannot go around beating his breast and throwing his weight around."
+    n: '[[w.witcover-white-knight]], 156–57. Names: Agnew, Rockefeller.'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson]
   - id: cal.1968-03-28.maryland-2
     when: Mar. 28
     date: '1968-03-28'
     place: annapolis
     thread: maryland
-    also: [students]
-    c: 'As Bresler looks into Bowie State''s complaints, Agnew: the State will help; students always object to how colleges are run; assess their objections and make changes where warranted, "but don''t overreact."'
-    n: '[[w.witcover-white-knight]], 157. Names: Agnew, Bresler.'
+    also: [students, maryland]
+    c: 'As Bresler looks into Bowie State''s complaints, Agnew: the State will help; students always object to how colleges are run; assess their objections and make changes where warranted, "but don''t overreact."{1} At the same regular press conference he has no intention of "overreactioning" to the boycott: the students'' recourse, he says, lies with the State colleges'' board of trustees.{2}'
+    n: '[[w.witcover-white-knight]], 157; [[w.witcover-white-knight]], 165. Names: Agnew, Bresler.'
+    src:
+      c: b8ea032a
+      rows:
+        - 'w.witcover-white-knight 157: 1'
+        - 'w.witcover-white-knight 165: 2'
     tags: [name:agnew-spiro-t, name:charles-bresler]
+    aliases: [cal.1968-03-28.students-2]
   - id: cal.1968-03-28.students
     when: Mar. 28
     date: '1968-03-28'
@@ -9880,18 +9956,13 @@ entries:
     place: bowie-md
     thread: students
     also: [maryland]
-    c: Kenneth Brown, a regional NAACP youth leader, counsels running all faucets and tying up administration phones; students reject it, by Smith and Myers, but the next day's news carries it to Annapolis, stiffening Agnew.
+    c: Kenneth Brown, a regional NAACP youth leader, counsels the students to run all the faucets and tie up the campus phones with long-distance calls; by Smith and Myers they reject it, but its substance is in the next day's news stories read in Annapolis.
     n: '[[w.witcover-white-knight]], 166. Names: Brown, Myers, Agnew. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): the news stories stiffened Agnew''s resolve not to "surrender" to pressure, if indeed any further stiffening was needed ([[w.witcover-white-knight]], 166).'
     tags: [name:kenneth-brown, name:myers-samuel-l, name:agnew-spiro-t]
-  - id: cal.1968-03-28.students-2
-    when: Mar. 28
-    date: '1968-03-28'
-    place: annapolis
-    thread: students
-    also: [maryland]
-    c: 'Agnew at his regular press conference: no intention of "overreactioning" to the Bowie boycott; the students'' recourse lies with the State colleges'' board of trustees.'
-    n: '[[w.witcover-white-knight]], 165. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
   - id: cal.1968.maryland-3
     when: By Mar. 28
     date: '1968-03-28'
@@ -10461,7 +10532,7 @@ entries:
     place: bowie-md
     thread: students
     also: [maryland]
-    c: 'Smith and leaders meet eight hours with Myers as the sit-in holds the halls; Myers promises to act on 27 grievances; tentative agreement, but "the buildings were the big things," and those were Agnew''s: now only his coming will do.'
+    c: 'Smith and other leaders meet eight hours with Myers while their followers sit in; Myers promises to act on 27 grievances and a tentative agreement seems reached. But by Smith, later, "these were small things. The buildings were the big things, and the big things were up to Agnew": only Agnew''s coming to the campus will now do.'
     n: '[[w.witcover-white-knight]], 165–66. Names: Smith, Myers, Agnew.'
     tags: [name:roland-smith, name:myers-samuel-l, name:agnew-spiro-t]
   - id: cal.1968-03-29.students-2
@@ -10472,10 +10543,19 @@ entries:
     also: [maryland]
     follows:
       - cal.1968-03-29.students
-    c: Students take the campus and Myers's office. Myers races back from Baltimore, finds it orderly, and telephones Thompson and Agnew, urging him to come; he tells students Agnew cannot yield to an ultimatum, but Agnew forbids him to promise a visit later. Police are moved onto the campus; a tentative settlement is reached, and students wait with growing pessimism for their grievances to be met.
-    n: '[[w.witcover-white-knight]], 13, 166–67. Names: Myers, Agnew, Thompson.'
+    c: Students take the campus and Myers's office. Myers races back from Baltimore, finds it, by his account, orderly, and telephones Herb Thompson, Agnew's press secretary, and Agnew several times, urging him to come. By Myers, he tells students Agnew cannot yield to an ultimatum, but Agnew will not let him even promise that he would see them later.
+    n: '[[w.witcover-white-knight]], 13, 166–67. The police and the settlement are of the next day ([[cal.1968-03-30.students]], [[cal.1968-03-30.students-3]]). Names: Myers, Agnew, Thompson.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Myers, later: "not a serious takeover", an orderly and responsible sit-in; but Brown''s talk of water and telephones made it look from outside as though militants were ravaging a campus, and it is understandable that Agnew, seeing it so, responded as he did ([[w.witcover-white-knight]], 166).'
     tags: [name:myers-samuel-l, name:agnew-spiro-t, name:herb-thompson, state:md, a:place:baltimore]
     aliases: [cal.1968.maryland]
+    time_range:
+      - 1968-03-30T00:00Z
+      - 1968-03-30T09:00Z
+    time_band: night
+    time_zone: America/New_York
   - id: cal.1968-03-29.students-3
     when: Mar. 29, night
     date: '1968-03-29'
@@ -10483,27 +10563,29 @@ entries:
     also: [maryland]
     follows:
       - cal.1968-03-29.students-2
-    c: Agnew tells the state colleges' board he is alerting State police as a contingency.
-    n: '[[w.witcover-white-knight]], 167. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
+    c: By Myers, Agnew, rather than let him promise a visit, informs the State colleges' board of trustees that as a contingency he is alerting the State police.
+    n: '[[w.witcover-white-knight]], 167. Names: Agnew, Myers.'
+    tags: [name:agnew-spiro-t, name:myers-samuel-l]
   - id: cal.1968-03-29.elections-1968-nixon-2
     when: Mar. 29
     date: '1968-03-29'
     thread: elections-1968-nixon
-    c: 'Some Nixon lieutenants think the meeting caught Agnew at the right moment, unburdening himself of Rockefeller as an ingrate; one: "so boiled" that "he had some vengeance in him."{1} Nixon, meeting Agnew in New York, is "impressed by his intelligence and poise", likes the big, good-looking, self-confident governor, asks no pledge and gets none, and is satisfied that Agnew praises him to reporters.{2}'
-    n: '[[w.witcover-white-knight]], 201–02; [[w.ambrose-nixon]], vol. 2, 146. Names: Agnew, Rockefeller, Nixon.'
+    c: 'Some Nixon lieutenants think the meeting caught Agnew at the right moment, unburdening himself of Rockefeller as an ingrate; one: "so boiled" that "he had some vengeance in him."{1} Nixon, meeting Agnew in New York, is "impressed by his intelligence and poise", likes the big, good-looking, self-confident governor, asks no pledge and gets none, and is satisfied that Agnew praises him to reporters.{2} From then on Nixon calls Agnew now and then with his latest moves and asks his advice; Nixon''s staff takes up some of Agnew''s ideas, on new towns, welfare and job training, and John Ehrlichman and Martin Anderson visit him.{3}'
+    n: '[[w.witcover-white-knight]], 201–02; [[w.ambrose-nixon]], vol. 2, 146. [[w.witcover-white-knight]], 202. Names: Agnew, Rockefeller, Nixon, Ehrlichman, Martin Anderson.'
     src:
-      c: 1c7e06ff
+      c: cfb45bc2
       rows:
         - 'w.witcover-white-knight 201–02: 1'
         - 'w.ambrose-nixon vol. 2, 146: 1, 2'
         - 'via w.ambrose-nixon II, 146 n.30: 2'
+        - 'w.witcover-white-knight 202: 3'
     gloss:
       title: Commentary.
       text:
         - 'A Nixon hand, later, to Witcover: "The effect of Nixon and Agnew even being seen together after Rockefeller said he wasn''t going into the primaries" was "to cause some people who had been behind Rockefeller to think twice before they started back on that path, and at least buy some time"; "anybody we could be seen talking to, or pick off or get out of that camp would do a lot to help us lick Rockefeller in the end" ([[w.witcover-white-knight]], 202).'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m, a:place:new-york-city]
-    aliases: [cal.1968-04.elections-1968-nixon-11]
+        - 'Witcover (1972): asking advice was a patented Nixon tactic to make a potential supporter feel a valued counselor; a personal rapport grew almost at once ([[w.witcover-white-knight]], 202).'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m, a:place:new-york-city, name:ehrlichman-john-d, name:anderson-martin]
+    aliases: [cal.1968-04.elections-1968-nixon-11, cal.1968-04.elections-1968-nixon-12]
   - id: cal.1968-03-30.vietnam-205000
     when: Mar. 30
     date: '1968-03-30'
@@ -10966,6 +11048,7 @@ entries:
       title: Commentary.
       text:
         - 'Witcover (1972): like the students, the troopers "conducted themselves in a restrained and responsible way" ([[w.witcover-white-knight]], 167).'
+        - 'Myers, later, on Agnew''s not asking him to close the college: "I have to respect the man who sees my position and sees I can''t do something and therefore does not order me to do it" ([[w.witcover-white-knight]], 167).'
     tags: [name:francis-b-burch, name:myers-samuel-l, name:agnew-spiro-t]
     time_range:
       - 1968-03-30T17:00Z
@@ -10980,8 +11063,12 @@ entries:
     also: [maryland]
     follows:
       - cal.1968-03-30.students
-    c: 'Agnew''s statement: out of the buildings by five and "revert to their status as students," or be removed by whatever means; "Negotiations are impossible in this sort of atmosphere"; "publicity-conscious outsiders" injure higher education.'
+    c: 'Agnew''s statement: out of the buildings by five and "revert to their status as students," or be removed by whatever means; "Negotiations are impossible in this sort of atmosphere"; "publicity-conscious outsiders" injure higher education.{1} Agnew hopes "the responsible students" will let the campus return to normal so that their grievances may be handled properly.{2}'
     n: '[[w.witcover-white-knight]], 167. Names: Agnew.'
+    src:
+      c: 5d887711
+      rows:
+        - 'w.witcover-white-knight 167: 1, 2'
     tags: [name:agnew-spiro-t]
     time_zone: America/New_York
   - id: cal.1968-03-30.students-3
@@ -10992,8 +11079,13 @@ entries:
     also: [maryland]
     follows:
       - cal.1968-03-30.students
-    c: 'Students accept overwhelmingly: Burch to press for action and tour Monday with fiscal legislators, hoping Agnew will meet them by Wednesday. Agnew: "no commitments or promises"; he would discuss only once campus life is normal. Kenneth Brown: without action they will "close the college forever." At night they leave.'
-    n: '[[w.witcover-white-knight]], 167–68. Names: Burch, Agnew, Brown.'
+    c: 'Students accept overwhelmingly: Burch to press for action and tour Monday with fiscal legislators, hoping Agnew will meet them by Wednesday. Agnew: "no commitments or promises"; he would discuss only once campus life is normal. Kenneth Brown: without action they will "close the college forever." At night they leave.{1} In the same statement Agnew says he had been "prepared to issue a proclamation closing down the college indefinitely, had that become necessary."{2}'
+    n: '[[w.witcover-white-knight]], 167–68; [[w.witcover-white-knight]], 168. Names: Burch, Agnew, Brown.'
+    src:
+      c: 027e6e0b
+      rows:
+        - 'w.witcover-white-knight 167–68: 1'
+        - 'w.witcover-white-knight 168: 2'
     tags: [name:francis-b-burch, name:agnew-spiro-t, name:kenneth-brown]
     time_range:
       - 1968-03-31T03:00Z
@@ -11082,7 +11174,9 @@ entries:
         - 'Black (2007): by not tying the Tet victory to the de-escalation, Johnson confirmed the impression that he had gambled with young lives in an imprudent cause and suffered a humiliating defeat. ([[w.black-richard-m-nixon]], 521).'
         - 'Black (2007): the campuses and the Negro areas, grateful for the vote but not forgiving generations of mistreatment, seethe; students occupy the offices of the presidents of Harvard and Columbia; Johnson is harassed by hecklers wherever he goes; a hundred thousand draft dodgers or deserters have fled the country and go on stirring politics from outside; young people complain noisily, their elders thinking them vastly overindulged ([[w.black-richard-m-nixon]], 521).'
         - 'Black (2007): Johnson wrote in his memoirs that the blue-collar worker felt the Democrats had traded the worker''s welfare for the Negro''s, the suburbanite that he was gouged to pay for the poverty programs, and the Negro began demanding his share faster than most of the nation would let him have it ([[w.black-richard-m-nixon]], 520).'
+        - Johnson later said the political competition and outlook had nothing to do with his decision, made much earlier and awaiting only the time to disclose it; Witcover (1972) holds that the efforts for him in the New Hampshire and Wisconsin primaries suggested otherwise ([[w.witcover-white-knight]], 203–04).
     tags: [name:johnson-lyndon-b, name:clifford-clark, name:harriman-w-averell, name:thompson-llewellyn-e, name:johnson-lady-bird, name:busby-horace, name:johnson-lynda-bird, ok:note-substance, a:polity:drv, a:polity:us, a:place:geneva]
+    aliases: [cal.1968-03-31.elections-1968-johnson-18]
     short: Address of Mar. 31
     to:
       - vietnam
@@ -13071,46 +13165,15 @@ entries:
     c: SDS demonstrates in Columbia's Low Library for an immediate break with the Institute for Defense Analyses, the Kirk committee having done little; Kirk's administration moves to discipline SDS leaders and bans demonstrations in university buildings.
     n: '[[w.churchill-cointelpro-papers]], 372 n.70. Names: Kirk.'
     tags: [name:kirk-grayson, city:new-york-city, a:place:columbia]
-  - id: cal.1968-03.elections-1968-republican-nomination-4
-    when: Mar., before the 21st
-    date: 1968-03
-    at: before 1968-03-21
-    place: washington
-    thread: elections-1968-republican-nomination
-    c: 'Washington, a national conference of the Ahepa, a Greek society. Rockefeller tells Agnew, by Rockefeller''s later account, not to take for granted that he will run: he has reached no conclusion, and anyone assuming so does it without foundation.{1} At the dinner, Mar. 18, Rockefeller, mobbed, asks for the general reception, not a private one, since "there are more voters there"; Agnew, watching the acclaim and Rockefeller''s eager response, concludes he will run, though Abrahams is hearing otherwise.{2}'
-    n: '[[w.witcover-white-knight]], 8, 197. See [[cal.1968-03-21.elections-1968]]. Names: Rockefeller, Agnew, Abrahams. Check: the day of the conference.'
-    src:
-      c: 56c2b99b
-      rows:
-        - 'w.witcover-white-knight 8: 1'
-        - 'w.witcover-white-knight 197: 2'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:al-abrahams, a:place:washington, a:polity:gr]
-  - id: cal.1968-03.maryland
-    when: Mar., after the 27th
-    date: 1968-03
-    at: after 1968-03-27
-    place: bowie-md
-    thread: maryland
-    also: [students, governors]
-    follows:
-      - cal.1968-03-27.maryland
-    c: 'Bowie State. Students want Agnew to come; he will not yield to pressure and sends Charles Bresler, a developer. By Bresler''s account, shouted to bring Agnew or see the place burned, he holds out a lit cigarette lighter and tells them to burn it: the State would save money. He reports outsiders intent on trouble and frightened students.{1} Myers, sympathetic, urges Agnew to come; a visit is "out of the question," by Myers because to yield under pressure would disparage the office.{2}'
-    n: '[[w.witcover-white-knight]], 12, 163–64. Names: Agnew, Bresler, Myers. Check: the day.'
-    src:
-      c: 18d08072
-      rows:
-        - 'w.witcover-white-knight 12: 1'
-        - 'w.witcover-white-knight 163–64: 2'
-    tags: [name:agnew-spiro-t, name:charles-bresler, state:md, name:myers-samuel-l]
   - id: cal.1968-03.maryland-2
     when: Mar.
     date: 1968-03
     place: baltimore
     thread: maryland
     also: [civil-rights-organizations]
-    c: Baltimore. A "black unity" meeting brings together black leaders from orthodox politicians, Clarence Mitchell among them, to advocates of black power, Robert B. Moore among them; by published reports, not denied, those present agree not to criticize any black spokesman openly.
-    n: '[[w.witcover-white-knight]], 21–22. Names: Clarence Mitchell, Robert B. Moore.'
-    tags: [name:robert-b-moore, name:clarence-mitchell-2, state:md, a:place:baltimore]
+    c: Baltimore. A "black unity" meeting brings together black leaders from orthodox politicians, Clarence Mitchell among them, to advocates of black power, Robert B. Moore among them. Agnew, on Apr. 11, says that by published reports, not denied, those present agreed not to criticize any black spokesman openly.
+    n: '[[w.witcover-white-knight]], 21–22. Names: Clarence Mitchell, Robert B. Moore, Agnew.'
+    tags: [name:robert-b-moore, name:clarence-mitchell-2, state:md, a:place:baltimore, name:agnew-spiro-t]
   - id: cal.1968-03.elections-1968-nixon-13
     when: Mar.–Apr.
     date: 1968-03
@@ -13127,16 +13190,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 145, 154: 1, 3, 4'
         - 'via w.ambrose-nixon II, 146 n.28: 4'
     tags: [name:nixon-richard-m, a:place:new-hampshire, a:place:wisconsin]
-  - id: cal.1968-03.maryland-3
-    when: Mar., after the Kerner report
-    date: 1968-03
-    at: after 1968-03-01
-    place: annapolis
-    thread: maryland
-    also: [civil-disorders-kerner]
-    c: 'Agnew attacks the Kerner commission''s naming of "white racism": the Rap Browns and moderates'' silence are at fault; riots come from a permissive climate and misguided compassion, not centuries of racism; capitulation to violence is suicidal.'
-    n: '[[w.witcover-white-knight]], 177–78. Names: Agnew, Brown. Check: the day of the statement.'
-    tags: [name:agnew-spiro-t, name:brown-h-rap]
   - id: cal.1968-03.elections-1968-nixon-14
     when: Mar., early
     date: 1968-03
@@ -13147,7 +13200,7 @@ entries:
     follows:
       - cal.1968-02.elections-1968-republican-nomination-8
     c: By an aide, Agnew goes to New York to tell Nixon he will run a draft effort for Rockefeller in Maryland, admiring Nixon highly but thinking Rockefeller could win the Presidency.
-    n: '[[w.witcover-white-knight]], 194. Names: Agnew, Nixon, Rockefeller. Check: the month.'
+    n: '[[w.witcover-white-knight]], 194. Check: the day of the visit. Names: Agnew, Nixon, Rockefeller. Check: the month.'
     tags: [name:agnew-spiro-t, name:nixon-richard-m, name:rockefeller-nelson, a:place:new-york-city, a:place:maryland]
   - id: cal.1968-03.elections-1968-republican-nomination-5
     when: Mar., first three weeks
@@ -13157,14 +13210,6 @@ entries:
     c: Rockefeller and his inner circle, Hinman, Bob Douglas, Hugh Morrow and Ted Braun, spend three weeks of research on whether, the season late and Nixon organized and about to win New Hampshire, it is "do-able"; he does not want 1964's split again. A holding organization is set up to drain off the pressure.
     n: '[[w.witcover-white-knight]], 194–95. Names: Rockefeller, Hinman, Douglas, Morrow, Braun, Nixon.'
     tags: [name:rockefeller-nelson, name:hinman-george-l, name:robert-r-douglas, name:hugh-morrow, name:theodore-braun, name:nixon-richard-m, a:place:new-hampshire]
-  - id: cal.1968-03.elections-1968-republican-nomination-6
-    when: Mar., early
-    date: 1968-03
-    at: before 1968-03-01
-    thread: elections-1968-republican-nomination
-    c: McCall is interested again; a large contingent of Oregonians comes East to urge Rockefeller into the Oregon primary before its filing deadline.
-    n: '[[w.witcover-white-knight]], 195. Names: McCall, Rockefeller.'
-    tags: [name:mccall-tom, name:rockefeller-nelson, a:place:oregon]
   - id: cal.1968-03.elections-1968-republican-nomination-7
     when: Mar., about the 10th
     date: 1968-03
@@ -13172,24 +13217,27 @@ entries:
     place: washington
     thread: elections-1968-republican-nomination
     also: [maryland]
-    c: Abrahams puts together for Agnew the first national "Rockefeller for President" meeting, Republicans from 17 States, some important givers, Stewart Mott among them; Agnew's pep talk makes him look more prophet than neophyte.
+    c: Within a few days Abrahams puts together for Agnew, in Washington, the first national "Rockefeller for President" meeting, Republicans from 17 States, some important givers, Stewart Mott among them, who hear a pep talk from Agnew.
     n: '[[w.witcover-white-knight]], 195. See [[cal.1968-03-06.republican-party]]. Names: Abrahams, Agnew, Mott. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): Agnew now began to look less like a foolish neophyte in national politics and more like a prophet ([[w.witcover-white-knight]], 195).'
     tags: [name:al-abrahams, name:agnew-spiro-t, name:stewart-mott-iii]
-  - id: cal.1968-03.elections-1968-republican-nomination-8
-    when: Mar.
-    date: 1968-03
-    thread: elections-1968-republican-nomination
-    c: 'By Abrahams, "We were dancing until it was decided whether we were going to bed": Hinman told him at the start the three weeks were only exploratory; grass roots must be large to end-run the party machinery, and late.'
-    n: '[[w.witcover-white-knight]], 195. Names: Abrahams, Hinman.'
-    tags: [name:al-abrahams, name:hinman-george-l]
   - id: cal.1968-03.elections-1968-republican-nomination-10
     when: Mar., early
     date: 1968-03
     at: before 1968-03-01
     thread: elections-1968-republican-nomination
-    c: Hinman tells Abrahams the decision is "a close thing, no better than a fifty-fifty chance"; Abrahams passes it to Agnew, who stays optimistic.
-    n: '[[w.witcover-white-knight]], 196. Names: Hinman, Agnew, Abrahams.'
+    c: 'Hinman tells Abrahams the decision is "a close thing, no better than a fifty-fifty chance"; Abrahams passes it to Agnew, who stays optimistic.{1} At the start Hinman told Abrahams that the three weeks were only exploratory: much grass-roots support would be needed to end-run the party''s machinery, and it was late. By Abrahams, later, "We were dancing until it was decided whether we were going to bed."{2}'
+    n: '[[w.witcover-white-knight]], 196; [[w.witcover-white-knight]], 195–96. Names: Hinman, Agnew, Abrahams.'
+    src:
+      c: 1fb5c0c0
+      rows:
+        - 'w.witcover-white-knight 196: 1'
+        - 'w.witcover-white-knight 195–96: 2'
     tags: [name:hinman-george-l, name:agnew-spiro-t, name:al-abrahams]
+    aliases: [cal.1968-03.elections-1968-republican-nomination-8]
   - id: cal.1968-03.elections-1968-republican-nomination-11
     when: Mar., before the 22nd
     date: 1968-03
@@ -13201,8 +13249,9 @@ entries:
   - id: cal.1968-03.elections-1968-republican-nomination-12
     when: Mar.
     date: 1968-03
+    at: after 1968-03-15
     thread: elections-1968-republican-nomination
-    c: A statement entering both primaries is drafted, by a Rockefeller aide; Rockefeller decides against it, since Nebraska was "playing in Nixon's room" and any nomination must come outside divisive primaries.
+    c: By a Rockefeller aide, later, a statement entering both primaries is actually drafted, but Rockefeller decides against it, since Nebraska was "playing in Nixon's room" and, if he is to be nominated, it must be outside the divisive primaries.
     n: '[[w.witcover-white-knight]], 196–97. See [[cal.1968-03.elections-1968-republican-nomination]]. Names: Rockefeller, Nixon.'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, a:place:nebraska]
   - id: cal.1968-03.elections-1968-republican-nomination-13
@@ -13211,7 +13260,7 @@ entries:
     at: before 1968-03-18
     thread: elections-1968-republican-nomination
     c: 'Agnew to reporters: he hopes Rockefeller will not be forced into Nebraska, "probably the top state for Nixon in the whole country"; Rockefeller: "The world isn''t going to be made or broken on one primary."'
-    n: '[[w.witcover-white-knight]], 197. Names: Agnew, Rockefeller, Nixon. Check: the day.'
+    n: '[[w.witcover-white-knight]], 197. Check: the day of Agnew''s and Rockefeller''s remarks. Names: Agnew, Rockefeller, Nixon. Check: the day.'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m, a:place:nebraska]
   - id: cal.1968-03.elections-1968-republican-nomination-14
     when: Mar., after the 21st
@@ -13219,41 +13268,26 @@ entries:
     at: after 1968-03-21
     thread: elections-1968-republican-nomination
     also: [maryland]
+    follows:
+      - cal.1968-03-21.elections-1968
     c: 'Asked whether he has left the "Rockefeller scooter," Agnew: it has stopped for the moment; Rockefeller still the best candidate, but one unwilling is no way to elect anybody; he doubts volunteers can hold their enthusiasm; Nixon "may even be my number-two choice."'
-    n: '[[w.witcover-white-knight]], 200. Names: Agnew, Rockefeller, Nixon.'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m]
-  - id: cal.1968-03.elections-1968-nixon-15
-    when: Mar., after the 21st
-    date: 1968-03
-    at: after 1968-03-21
-    thread: elections-1968-nixon
-    also: [maryland]
-    c: Representative Rogers Morton already in Nixon's camp, Agnew must reassert his leadership or see Maryland's delegation go one way and he nowhere.
-    n: '[[w.witcover-white-knight]], 201. Names: Agnew, Morton.'
-    tags: [name:agnew-spiro-t, name:morton-rogers-c-b, a:place:maryland]
-  - id: cal.1968-03-31.elections-1968-johnson-18
-    when: Mar. 31, later
-    date: '1968-03-31'
-    thread: elections-1968-johnson
-    c: Johnson later says the political competition and outlook had nothing to do with his not running, decided much earlier and only awaiting the time to disclose.
-    n: '[[w.witcover-white-knight]], 203. Names: Johnson. Check: when Johnson said it.'
-    tags: [name:johnson-lyndon-b]
+    n: '[[w.witcover-white-knight]], 200. Names: Agnew, Rockefeller, Nixon, Rogers Morton.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): the decision put Agnew on the spot; with Representative Rogers Morton already in Nixon''s camp, he had to reassert his leadership or see Maryland''s delegation go one way and himself nowhere ([[w.witcover-white-knight]], 201).'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m, name:morton-rogers-c-b, a:place:maryland]
+    aliases: [cal.1968-03.elections-1968-nixon-15]
   - id: cal.1968-03.elections-1968-republican-nomination-9
     when: Mar., after the 21st
     date: 1968-03
     at: after 1968-03-21
     thread: elections-1968-republican-nomination
+    follows:
+      - cal.1968-03-21.elections-1968
     c: Within two or three days Walter Thayer, Jock Whitney, Thomas McCabe, Thomas Gates and Ralph Lazarus report moneyed liberal Republicans refusing Rockefeller's decision and pledging help if he changes his mind.
-    n: '[[w.witcover-white-knight]], 204. Names: Thayer, Whitney, McCabe, Gates, Lazarus, Rockefeller.'
+    n: '[[w.witcover-white-knight]], 204. The order: after [[cal.1968-03-21.elections-1968]], the order of telling ([[w.witcover-white-knight]], 204). Names: Thayer, Whitney, McCabe, Gates, Lazarus, Rockefeller.'
     tags: [name:walter-thayer, name:whitney-john-h, name:thomas-b-mccabe-sr, name:gates-thomas-s-jr, name:ralph-lazarus, name:rockefeller-nelson]
-  - id: cal.1968-03.elections-1968-republican-nomination-15
-    when: Mar., after the 21st
-    date: 1968-03
-    at: after 1968-03-21
-    thread: elections-1968-republican-nomination
-    c: Rockefeller's supporters, and by some evidence he himself, hold his announcement shut the door more than he meant; with Johnson out, a party convinced only a man with Democratic and independent appeal can win might turn from Nixon.
-    n: '[[w.witcover-white-knight]], 204. Names: Rockefeller, Nixon.'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m]
   - id: cal.1968-03-31.elections-1968-nixon-2
     when: Mar. 31
     date: '1968-03-31'
@@ -13334,3 +13368,23 @@ entries:
         - 'w.ambrose-nixon vol. 2, 147: 1, 2'
         - 'w.buchanan-greatest-comeback 232–33: 3'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:kennedy-robert-f, name:buchanan-patrick-j, name:humphrey-hubert-h]
+  - id: cal.1968-04.elections-1968-nixon-13
+    when: Mar.–Apr.
+    date: 1968-03
+    thread: elections-1968-nixon
+    also: [maryland]
+    c: Pat Buchanan's clippings on Agnew's troubles in March and April, funneled to Nixon, lead Nixon, by an aide, to think him "a very tough guy," confirming his first impression of a strong man; after that meeting, the aide says, they think that if they do right they can get him.
+    n: '[[w.witcover-white-knight]], 202–03. See [[cal.1968-03.elections-1968]]. Names: Buchanan, Nixon, Agnew.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:agnew-spiro-t]
+  - id: cal.1968-04.elections-1968-republican-nomination-3
+    when: Mar., after the 21st
+    date: 1968-03
+    at: after 1968-03-23
+    place: new-york
+    thread: elections-1968-republican-nomination
+    also: [maryland]
+    follows:
+      - cal.1968-03.elections-1968-republican-nomination-9
+    c: Hinman, on this interest, calls Abrahams, who is closing down the Annapolis office, and tells him all is not over; Abrahams moves the operation to Whitney's offices in the Time-Life Building.
+    n: '[[w.witcover-white-knight]], 204. Names: Hinman, Abrahams, Whitney.'
+    tags: [name:hinman-george-l, name:al-abrahams, name:whitney-john-h]
