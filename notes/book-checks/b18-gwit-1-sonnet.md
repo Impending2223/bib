@@ -277,8 +277,8 @@ Page numbers are *Campaign of the Century* unless marked Apprentice. A record na
 | cal.1960-07-19.elections-1960-rockefeller | he is no philosophical genius | - | not in Gellman |
 | cal.1960-07-19.elections-1960-rockefeller | Nixon promise to step down after four years | - | not in Gellman |
 | cal.1960.congress-12 | the whole line: Eisenhower often shares a late-afternoon drink with Johnson and Speaker ... | p. 92 n.81 | Eisenhower, Hagerty, Knowland, Saltonstall, McCormack, ...; Eisenhower, Mandate for Change, 493; Unger and Unger, LBJ, 161-176; Caro, Path to Power, 306-334 (and 2 more) |
-| cal.1960.elections-1960-52 | the whole line: Raymond Saulnier, chairman of the Council of Economic Advisers, later ... | p. 91 n.78 | Memo, April 7, B 1, Book II, Krock mss.; Memo, July 7, 1960, B 1, Book III, Krock mss.; DDEP XXI, 2230 |
-| cal.1960.elections-1960-53 | the whole line: Jacqueline Kennedy later recalls that Kennedy has no high regard for ... | p. 91 n.79 | Beschloss, Jacqueline Kennedy: Historic Conversations, ...; Smathers OH, Interview III, July 10, 1964, JFKL |
+| cal.1960.elections-1960-57 | the whole line: Raymond Saulnier, chairman of the Council of Economic Advisers, later ... | p. 91 n.78 | Memo, April 7, B 1, Book II, Krock mss.; Memo, July 7, 1960, B 1, Book III, Krock mss.; DDEP XXI, 2230 |
+| cal.1960.elections-1960-58 | the whole line: Jacqueline Kennedy later recalls that Kennedy has no high regard for ... | p. 91 n.79 | Beschloss, Jacqueline Kennedy: Historic Conversations, ...; Smathers OH, Interview III, July 10, 1964, JFKL |
 | cal.1960-07-18.elections-1960-2 | the whole line: Eisenhower says intelligence briefings will be given Kennedy and Johnson ... | p. 92 n.82 | PPA 1960-61, 582 |
 | cal.1960-01.elections-1960-nixon-3 | Nixon starts the year without a national campaign headquarters | p. 94 n.5 | RN to Duke, Dec. 10, 1959; Finch to Frayn, Feb. 10; RN to Widnall, Feb. 13; Klein to St. John, Feb. 16 (and 1 more) |
 | cal.1960-01-09.elections-1960 | on his forty-seventh birthday | p. 94 n.4 | RN to Auchincloss, Jan. 22; Gainesville Daily Sun, Jan. 17, 1960; Washington Post, Jan. 10, 1960; USNWR, Jan. 11, 1960 (and 2 more) |
@@ -391,7 +391,7 @@ Page numbers are *Campaign of the Century* unless marked Apprentice. A record na
 - cal.1960-03.elections-1960: JFK recording (Listening In)
 - cal.1960-01-05.elections-1960-kennedy-2: JFK recording (Listening In)
 - cal.1960-07-13.elections-1960-los-angeles-8: Sorensen, Kennedy (card)
-- cal.1960.elections-1960-52: Public Papers / Eisenhower Papers item
+- cal.1960.elections-1960-57: Public Papers / Eisenhower Papers item
 - cal.1960-07-18.elections-1960-2: Public Papers / Eisenhower Papers item
 - cal.1960-03-16.farm: Public Papers / Eisenhower Papers item
 - cal.1960.sit-ins: Public Papers / Eisenhower Papers item

@@ -13,7 +13,7 @@ Five readers (Sonnet), merged in order 1 to 5 as `inbox/merged/2026-12-30-b18-gl
 
 ### Session's rulings
 
-- 1960-04-07.elections-1960-nomination: moved to the gloss of cal.1960.elections-1960-53, as Smathers's later view.
+- 1960-04-07.elections-1960-nomination: moved to the gloss of cal.1960.elections-1960-58, as Smathers's later view.
 
 ### Merger's changes
 
@@ -38,12 +38,12 @@ The commentary paragraphs citing the Nixon books in `gloss-1.txt`: 89 entries, 1
 | 1960.elections-1960-nixon-18 | 1 | TOLD | Eisenhower and Nixon helped pass the 1960 Act | 1960-05-06.voting-rights |  |
 | 1960.elections-1960-nixon-18 | 1 | TOLD | Eisenhower and Nixon helped pass the 1960 Act | 1960-05-06.voting-rights c |  |
 | 1960.elections-1960-nixon-18 | 1 | KEEP | southern opposition made the Act largely ineffective | gloss, trimmed | the Act's effect |
-| 1960.elections-1960-nixon-2 | 1 | ENTRY | contempt for senior Republicans; Eisenhower sought opinions, Nixon not | cal.1960.elections-1960-nixon-48 (part of cal.1960.elections-1960-nixon-2) |  |
+| 1960.elections-1960-nixon-2 | 1 | ENTRY | contempt for senior Republicans; Eisenhower sought opinions, Nixon not | cal.1960.elections-1960-nixon-50 (part of cal.1960.elections-1960-nixon-2) |  |
 | 1960.elections-1960-nixon-2 | 2 | KEEP | price paid in television impression | unchanged | the first debate |
 | 1960.elections-1960-nixon-2 | 3 | KEEP | activity his second mistake | unchanged | judgment of strategy |
 | 1960.elections-1960-nixon-2 | 4 | KEEP | advantage and disadvantage of being Vice President | unchanged | the campaign theme |
-| 1960.elections-1960-nixon-2 | 5 | ENTRY | Guylay: did not listen to the National Committee | cal.1960.elections-1960-nixon-48 (part of cal.1960.elections-1960-nixon-2) |  |
-| 1960.elections-1960-nixon-2 | 6 | ENTRY | Jorgensen: "I know the answer" | cal.1960.elections-1960-nixon-48 (part of cal.1960.elections-1960-nixon-2) |  |
+| 1960.elections-1960-nixon-2 | 5 | ENTRY | Guylay: did not listen to the National Committee | cal.1960.elections-1960-nixon-50 (part of cal.1960.elections-1960-nixon-2) |  |
+| 1960.elections-1960-nixon-2 | 6 | ENTRY | Jorgensen: "I know the answer" | cal.1960.elections-1960-nixon-50 (part of cal.1960.elections-1960-nixon-2) |  |
 | 1960.elections-1960-nixon-2 | 6 | OUT | arrogance the position breeds (general opinion) |  |  |
 | 1960.elections-1960-nixon-2 | 7 | KEEP | Haldeman: self-doubt, no management skill | unchanged | why Nixon kept control, here and as President |
 | 1960.elections-1960-nixon-2 | 8 | KEEP | Nixon: no people competent enough to delegate to | unchanged | same |
@@ -75,8 +75,8 @@ The commentary paragraphs citing the Nixon books in `gloss-1.txt`: 89 entries, 1
 | 1960.press-and-broadcasting-12 | 10 | KEEP | Wechsler's charges without merit | moved: press-3 gloss | how far Wechsler is to be trusted |
 | 1960.press-and-broadcasting-13 | 1 | ENTRY | Nixon, July 21, 1961, on Lawrence | cal.1961-07-21.press |  |
 | 1960.press-and-broadcasting-3 | 1 | ENTRY | McClendon; Thomas | cal.1960.press-2 (part of press-and-broadcasting-3) |  |
-| 1960.press-and-broadcasting-3 | 2 | ENTRY | Kennedy comes to despise Nixon | cal.1960.elections-1960-kennedy-33 (part of elections-1960-kennedy-30) |  |
-| 1960.press-and-broadcasting-3 | 3 | ENTRY | Schlesinger: not pals, "no class" | cal.1960.elections-1960-kennedy-33 (part of elections-1960-kennedy-30) |  |
+| 1960.press-and-broadcasting-3 | 2 | ENTRY | Kennedy comes to despise Nixon | cal.1960.elections-1960-kennedy-45 (part of elections-1960-kennedy-30) |  |
+| 1960.press-and-broadcasting-3 | 3 | ENTRY | Schlesinger: not pals, "no class" | cal.1960.elections-1960-kennedy-45 (part of elections-1960-kennedy-30) |  |
 | 1960-01.elections-1960-nixon-6 | 1 | KEEP | most crucial task was Eisenhower's approval | unchanged | Nixon's dealings with Eisenhower |
 | 1960-01-08.elections-1960-nixon-2 | 1 | TOLD | nomination virtually assured | 1960-06-24.elections-1960-nixon-7 c (a June report; the January condition rests there) |  |
 | 1960-01-19.elections-1960-nomination | 1 | LINE | Joseph Kennedy on Hiss; "I'll be for you" | add-words here |  |
@@ -88,8 +88,8 @@ The commentary paragraphs citing the Nixon books in `gloss-1.txt`: 89 entries, 1
 | 1960-03.elections-1960-7 | 2 | TOLD | an aide to Robert Kennedy did the mailing | c here (Corbin; Aitken cited) |  |
 | 1960-03-12.elections-1960-nixon | 1 | KEEP | Eisenhower moving to endorse | unchanged | reads the joke |
 | 1960-04-04.elections-1960-nomination | 1 | LINE | Hagerty and Harlow on Johnson | add-words here |  |
-| 1960-04-07.elections-1960-nomination | 1 | ENTRY | Republicans' view of Kennedy (Saulnier); Kennedy's of Eisenhower (Jacqueline Kennedy, Smathers) | cal.1960.elections-1960-52 (part of elections-1960-2); cal.1960.elections-1960-53 (part of elections-1960-2) |  | [session: moved to the gloss of cal.1960.elections-1960-53, as Smathers's later view]
-| 1960-04-07.elections-1960-nomination | 1 | OUT | Smathers's own view of Eisenhower (conciliator, no great ability) | dropped, a general opinion |  | [session: moved to the gloss of cal.1960.elections-1960-53, as Smathers's later view]
+| 1960-04-07.elections-1960-nomination | 1 | ENTRY | Republicans' view of Kennedy (Saulnier); Kennedy's of Eisenhower (Jacqueline Kennedy, Smathers) | cal.1960.elections-1960-57 (part of elections-1960-2); cal.1960.elections-1960-58 (part of elections-1960-2) |  | [session: moved to the gloss of cal.1960.elections-1960-58, as Smathers's later view]
+| 1960-04-07.elections-1960-nomination | 1 | OUT | Smathers's own view of Eisenhower (conciliator, no great ability) | dropped, a general opinion |  | [session: moved to the gloss of cal.1960.elections-1960-58, as Smathers's later view]
 | 1960-04-07.elections-1960-nomination | 2 | ENTRY | drinks with Johnson and Rayburn; "such a phony" | cal.1960.congress-12 |  |
 | 1960-04-21.elections-1960-nixon-2 | 1 | LINE | Eisenhower often looks to enhance Nixon's standing | add-words cal.1960-04-21.elections-1960-nixon-2 |  |
 | 1960-04-21.elections-1960-nixon-2 | 1 | KEEP | against Kraft's picture | gloss, trimmed | how far Kraft is to be trusted |
@@ -115,7 +115,7 @@ The commentary paragraphs citing the Nixon books in `gloss-1.txt`: 89 entries, 1
 | 1960-06.elections-1960-nomination-8 | 1 | LINE | Smathers and Nixon on Johnson and Kennedy | add-words here |  |
 | 1960-06-08.elections-1960-rockefeller-2 | 1 | LINE | Eisenhower: "party to the quarrel" | add-words here |  |
 | 1960-06-17.specials-2 | 1 | LINE | Nixon's risk either way over Davis | add-words cal.1960-06-17.specials-2 |  |
-| 1960-07.elections-1960 | 1 | ENTRY | Bowles | cal.1960.elections-1960-kennedy-34 |  |
+| 1960-07.elections-1960 | 1 | ENTRY | Bowles | cal.1960.elections-1960-kennedy-46 |  |
 | 1960-07.elections-1960 | 2 | ENTRY | Shriver | kennedy-34 |  |
 | 1960-07.elections-1960 | 3 | ENTRY | Wofford | kennedy-34 |  |
 | 1960-07.elections-1960 | 4 | TOLD | after the King call the civil-rights section casts Kennedy as crusader | the "blue bomb" entries, 1960-10-29 and 11-06 |  |
@@ -222,7 +222,7 @@ The commentary paragraphs citing the Nixon books in `gloss-1.txt`: 89 entries, 1
 | 1960-09-26.elections-1960 | 14 | TOLD | Nixon the better known | 1960-07.elections-1960-3 c |  |
 | 1960-09-26.elections-1960 | 14 | KEEP | the exposure Kennedy needed | gloss, trimmed | estimate |
 | 1960-09-26.elections-1960 | 15 | TOLD | staff did not see to Nixon's looks | 1960-09-26.elections-1960-6 c (makeup declined) |  |
-| 1960-09-26.elections-1960 | 16 | ENTRY | Howard K. Smith; Kennedy's "won the election" | cal.1960-09-26.elections-1960-debates-31 |  |
+| 1960-09-26.elections-1960 | 16 | ENTRY | Howard K. Smith; Kennedy's "won the election" | cal.1960-09-26.elections-1960-debates-35 |  |
 | 1960-09-26.elections-1960 | 17 | ENTRY | Clifford: what Democrats believed | debates-31 |  |
 | 1960-09-26.elections-1960 | 18 | ENTRY | partisans disappointed he agreed too often; Gallup unchanged | cal.1960-09-26.elections-1960-debates-34 (part of 09-26.elections-1960) |  |
 | 1960-09-26.elections-1960 | 18 | KEEP | Sindlinger and the radio claim | gloss, trimmed | source reliability |
@@ -271,7 +271,7 @@ None under C10. The statements ruled OUT are rows above: a general opinion (Jorg
 ### Merger's changes
 
 - Lines the part grew well past 110 words were set back and the added words made parts of their own (part_of), in the patch b18-gloss-2b: the "where it went" column names the parent entry.
-- cal.1962.elections-1962-29 no longer repeats the friend's "In 1960, people said no"; it points to cal.1962.press-and-broadcasting-3, whose page is now 652-53.
+- cal.1962.elections-1962-38 no longer repeats the friend's "In 1960, people said no"; it points to cal.1962.press-and-broadcasting-3, whose page is now 652-53.
 
 ### The tables
 
@@ -288,7 +288,7 @@ None under C10. The statements ruled OUT are rows above: a general opinion (Jorg
 | cal.1960-10-01.elections-1960-kennedy-4 [1] | KEEP | fate of the campaign's promises | stays | how far the pledges were kept |
 | cal.1960-10-02.elections-1960-kennedy-5 [1] | LINE + TOLD + KEEP | McNamara's no missile gap; insisting after briefings | Gates and Dulles briefings to cal.1960-10-02.elections-1960-kennedy-8 (Dulles also at cal.1960-07-23); McNamara told; "despite those briefings" stays | how far the gap charge can be trusted |
 | cal.1960-10-07.elections-1960 [1] | LINE + KEEP | second debate changed few minds; Nixon rebounded | energized supporters and polls to line; "changed few minds" stays | effect of the debate |
-| cal.1960-10-07.elections-1960-2 [1] | ENTRY | eavesdropping on Nixon's room, by Bush's affidavits | cal.1960-10-07.elections-1960-debates-24 |  |
+| cal.1960-10-07.elections-1960-2 [1] | ENTRY | eavesdropping on Nixon's room, by Bush's affidavits | cal.1960-10-07.elections-1960-debates-25 |  |
 | cal.1960-10-10.elections-1960-2 [1] | KEEP | later account of the matter | stays | cause and weight of the episode |
 | cal.1960-10-11.press-and-broadcasting-2 [1] | LINE + KEEP | Reston disliked Nixon, relieved; Ritchie on Pearson | Reston to line; Ritchie stays | press's leaning and how far to trust Pearson |
 | cal.1960-10-13.elections-1960-debates-2 [1] | KEEP | later account of the exchange | stays | effect of the debate answers |
@@ -336,10 +336,10 @@ None under C10. The statements ruled OUT are rows above: a general opinion (Jorg
 | cal.1960-11-08.elections-1960 [10] | KEEP | recession a reason he lost | stays | cause |
 | cal.1960-11-08.elections-1960 [11] | KEEP | 12,000 votes in five States | stays | closeness (a different set of States from Wicker's) |
 | cal.1960-11-08.elections-1960 [12] | KEEP | 270 to 252 absent fraud | stays | estimate of fraud's effect |
-| cal.1960-11-08.elections-1960 [13] | ENTRY | Julie: mistrust of Kennedys, resolve | cal.1960-11.elections-1960-nixon-9 |  |
-| cal.1960-11-08.elections-1960 [14] | ENTRY | Nixon: "more and more numb" | cal.1960-11.elections-1960-nixon-9 |  |
+| cal.1960-11-08.elections-1960 [13] | ENTRY | Julie: mistrust of Kennedys, resolve | cal.1960-11.elections-1960-nixon-10 |  |
+| cal.1960-11-08.elections-1960 [14] | ENTRY | Nixon: "more and more numb" | cal.1960-11.elections-1960-nixon-10 |  |
 | cal.1960-11-08.elections-1960 [15] | OUT | Finch's praise of the campaign | out: a compliment; the judgment of the campaign stands in Ambrose's paragraph |  |
-| cal.1960-11-08.elections-1960 [16] | ENTRY | Republicans castigate the "me too" campaign | cal.1960-11.republican-party-2 |  |
+| cal.1960-11-08.elections-1960 [16] | ENTRY | Republicans castigate the "me too" campaign | cal.1960-11.republican-party-3 |  |
 | cal.1960-11-08.elections-1960-17-2 [1] | KEEP | King calls grossly exaggerated | stays | effect of the calls |
 | cal.1960-11-08.elections-1960-17-2 [2] | KEEP | Wofford on the pamphlet count | stays | how far the figure is to be trusted |
 | cal.1960-11-08.elections-1960-40-2 [1] | ENTRY + KEEP | Holloway: the Negro vote manipulated | voting practices to cal.1960-11-08.elections-1960-55; Holloway's judgment stays | judgment of the Texas vote |
@@ -368,7 +368,7 @@ None under C10. The statements ruled OUT are rows above: a general opinion (Jorg
 | cal.1960-12-05.elections-1960-chicago [1] | KEEP | Sabato: Republicans stole too | stays | the fraud question |
 | cal.1960-12-09.elections-1960-chicago [1] | KEEP | Kallina's count for Adamowski | stays | estimate of scope |
 | cal.1960-12-09.elections-1960-chicago [2] | LINE + KEEP | the biographies; Royko, Biles | charges and dismissal to cal.1961-04-13.elections-1960-chicago; histories stay | how far the histories are to be trusted |
-| cal.1960-12-09.elections-1960-chicago [3] | ENTRY | ward bosses knew what failure meant | cal.1960-11.elections-1960-chicago-9 |  |
+| cal.1960-12-09.elections-1960-chicago [3] | ENTRY | ward bosses knew what failure meant | cal.1960-11.elections-1960-chicago-10 |  |
 | cal.1960-12-12.transition-and-staff [1] | KEEP | Eisenhower: smooth transition | stays | how far his account is to be trusted against his resentment |
 | cal.1960-12-14.elections-1960 [1] | LINE + KEEP | fraud on both sides | poll watchers to cal.1960-11-08.elections-1960-chicago-4; verdicts stay | the fraud question |
 | cal.1960-12-14.elections-1960 [2] | LINE | Stratton delayed until Nixon asked | line |  |
@@ -405,8 +405,8 @@ None under C10. The statements ruled OUT are rows above: a general opinion (Jorg
 | cal.1961-09.congo [1] | TOLD | Tshombe backed by conservatives | cal.1962-04-11.congo (cite added) |  |
 | cal.1961-09.maryland [1] | KEEP | Gede: appointment political | stays | motive for the appointment |
 | cal.1961-12.elections-1962-3 [1] | LINE + KEEP | Ambrose on 1961 | money to line; judgment of the year stays | judgment of the year |
-| cal.1962.elections-1962-2 [1] | ENTRY | staff young, afraid of temper; old friend's "no" | cal.1962.elections-1962-29 |  |
-| cal.1962.elections-1962-2 [2] | ENTRY | Bassett: not a single "no" man | cal.1962.elections-1962-29 |  |
+| cal.1962.elections-1962-2 [1] | ENTRY | staff young, afraid of temper; old friend's "no" | cal.1962.elections-1962-38 |  |
+| cal.1962.elections-1962-2 [2] | ENTRY | Bassett: not a single "no" man | cal.1962.elections-1962-38 |  |
 | cal.1962.elections-1962-2 [3] | LINE + KEEP | Haldeman on Nixon's mistakes | Chotiner and advice to cal.1962.elections-1962-2; judgment stays | cause of the 1962 loss |
 | cal.1962.elections-1962-20 [1] | KEEP | aura not revived; two issues unanswered | stays | cause of the loss |
 | cal.1962.elections-1962-20 [2] | TOLD | not all that eager to be governor | at cal.1961.elections-1962-11 and cal.1961-07-18.elections-1962; 1964 pledge at cal.1961-09-27.elections-1962 | |

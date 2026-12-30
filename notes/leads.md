@@ -7570,7 +7570,7 @@ Each awaits a source that gives its time; the book gives none.
 - McLuhan's words on the first debates (*Understanding Media*, 1964, or an interview; Farrell, 285), in the gloss of cal.1960-09-26.elections-1960.
 - *Listening In*, 281: the date of Kennedy's remark on the recession (cal.1960-03.economy).
 - White, *The Making of the President 1960*: the page for "they watch television" (cal.1961-07.broadcasting).
-- Schlesinger, C-SPAN, Dec. 3, 2000, and Bradlee, *Conversations*, 32 (cal.1960.elections-1960-kennedy-33).
+- Schlesinger, C-SPAN, Dec. 3, 2000, and Bradlee, *Conversations*, 32 (cal.1960.elections-1960-kennedy-45).
 - Aitken, ch. 14 at n.42, gives McGrory as of the Washington *Post*; the line at cal.1960.press does not say so.
 - Melina Mercouri on Pattakos ("born a fascist") and the day she lost her citizenship: Buchanan, 181, gives neither.
 - The date of Nixon's letter or letters to Jack Drown on his mother's death (Farrell, 317–18).

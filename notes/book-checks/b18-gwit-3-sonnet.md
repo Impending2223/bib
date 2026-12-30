@@ -37,8 +37,8 @@ A work with a card is put behind "To check:" by a `to-check` op, with no claim-m
 | cal.1960-09-26.elections-1960-nixon-4 | A, B | 216 n.101 | Six Crises, 339 |  |
 | cal.1960-10-25.king | 1, 6, 10 | 219 n.8 | AC, NYT |  |
 | cal.1960-10-25.king | 8, 9, 11, 12 | 218-19 |  | not on the pages |
-| cal.1960.elections-1960-kennedy-34 | A | 218 n.5b | Bowles, Promises to Keep, 444-46 |  |
-| cal.1960.elections-1960-kennedy-34 | B, C | 218 n.5a | Wofford and Shriver oral histories |  |
+| cal.1960.elections-1960-kennedy-46 | A | 218 n.5b | Bowles, Promises to Keep, 444-46 |  |
+| cal.1960.elections-1960-kennedy-46 | B, C | 218 n.5a | Wofford and Shriver oral histories |  |
 | cal.1960-10-27.king-2 | A-E | 220 n.10a, b | AC, NYT, DMN; Guthman and Shulman (C) |  |
 | cal.1960-10-27.king-3 | A, B | 220 n.10a, b, h | AC, NYT, DMN; King Papers |  |
 | cal.1960-10-26.elections-1960-king-5 | B | 221 n.16a, b | AC Oct. 27; New York Post Nov. 1 |  |
@@ -70,6 +70,6 @@ A work with a card is put behind "To check:" by a `to-check` op, with no claim-m
 - Gallup Poll, III, 1686-87: cal.1960-10-07.elections-1961, cal.1960-10-12.opinion.
 - Great Debates, 286-88, 390-430; Presidential Election and Transition, 104: the debate entries.
 - Klein, Making It Perfectly Clear, 94-97: cal.1960-10-08.elections-1960.
-- Bowles, Promises to Keep, 444-46: cal.1960.elections-1960-kennedy-34.
+- Bowles, Promises to Keep, 444-46: cal.1960.elections-1960-kennedy-46.
 - Caro, Passage of Power, 145-48; Baker, Johnson Eclipse, 80-82; Baker, Wheeling and Dealing, 73: the Oct. 10 entries.
 - Video of the fourth debate, Oct. 21, 1960 (YouTube): cal.1960-10-21.elections-1960.
