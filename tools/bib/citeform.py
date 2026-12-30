@@ -17,9 +17,9 @@ STYLE
  3. `block`: the source sentences that stand one after another in an undivided citation block are one citation sentence,
     a semicolon between the cites, a full stop at the end. A sentence of prose, or one under a label ("Votes: ..."),
     is left where it is, and parts the run.
- 4. `order`: the cites of a footnote or of such a run by date: the day a paper, a letter or a record bears; the year a
-    book was published. A cite with no date the code can read keeps its place after the one before it. Works of one year
-    go by author, then title. A numbered set (SERIES: the FRUS, the AAPD, the DDF, and any set whose short forms differ in
+ 4. `order`: the cites of a footnote or of such a run by date: the day a paper, a letter or a record bears (a document printed
+    in a volume, its own day: documents.py, STYLE 8); the year a book was published. A cite with no date the code can read keeps its place after the one before it. Works of one year
+    go by author, then title. A numbered set cited for its editors' words, or with no document (SERIES: the FRUS, the AAPD, the DDF, and any set whose short forms differ in
     a volume's number alone) stands together, at the earliest year of publication among its volumes cited, its volumes in
     the set's own order (the years covered, the volume, the document, the page).
  5. A work cited again straight after itself is "*id*." in a run as it is in a footnote (footnotes.py, STYLE 4); where
@@ -195,8 +195,11 @@ def _short(series, cid):
 
 def key(series, item):
     """(set or None, its place in the set, the date it sorts by or None, the author's filing, the pinpoint's numbers)."""
-    from . import vis, works
+    from . import documents, vis, works
     cat = series.works
+    doc = documents.dated(series, item)
+    if doc:                                  # a printed document, by its own day (STYLE 4)
+        return None, "~" + doc[1], doc[0], ("",), doc[2]
     m = CARD.match(item)
     if m:
         cid = m.group(1).strip()
@@ -314,10 +317,11 @@ def _pin(item):
 
 def _ids(series, items):
     """The run's cites, one that repeats the work before it as "*id*." (STYLE 5)."""
+    from . import documents
     out, prev = [], None
     for x in items:
         k = _pin(x)
-        if k and prev and k[1] == prev[1] and k[2] and "(http" not in (k[2] or ""):
+        if k and prev and k[1] == prev[1] and not documents.apart(k[1], k[2], prev[2]) and k[2] and "(http" not in (k[2] or ""):
             par = f" {k[3]}" if k[3] else ""
             if k[2] == prev[2]:
                 out.append(f"*id*.{par}")

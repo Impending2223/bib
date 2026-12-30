@@ -77,6 +77,10 @@ def parts(t):
     return head, plain(re.sub(r"<sup.*?</sup>", "", body, flags=re.S)), notes
 
 
+HOUSES = re.compile(r"(?:(?<=\. )|(?<=^))(?:DOS|DOD|NARA|WNRC|NDU|CIA|OSD|JCS|USUN|USAMHI|NYFRC|Department of|Central Intelligence|National|Washington National|Naval|Center|Library|Yale|Princeton|Columbia|"
+                    r"Eisenhower|Kennedy|Johnson|Truman|Seaborg|U\.S\. Army|Harriman|University|Hoover|Minnesota|Michigan)\b(?=[^.]*(?:Files?|Library|Papers|Records?|RG|Center|CF|INR|Lot|Office|S/S|University|Project))")
+
+
 def file_of(note):
     """(the file, whether its end was found) from a source note's text."""
     m = re.match(r"\[?Source: ?", note)
@@ -84,7 +88,11 @@ def file_of(note):
         m = re.search(r"\b\d+ pp?\.,? (?=[A-Z][A-Za-z.]+)", note)
         if not m:
             return "", False
-        return note[m.end():].strip().rstrip(".]"), True
+        f = note[m.end():].strip().rstrip(".]")
+        last = [x.start() for x in HOUSES.finditer(note)]         # a summary of the paper may stand between
+        if last and not HOUSES.match(f):
+            f = note[last[-1]:].strip().rstrip(".]")
+        return (f, True) if HOUSES.match(f) else ("", False)
     t = note[m.end():]
     e = ENDS.search(t)
     if e:

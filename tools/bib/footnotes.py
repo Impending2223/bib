@@ -350,6 +350,9 @@ def _id(cur, prev, head):
         return cur["text"]
     if cur["kind"] != "card":
         return I if cur["text"] == prev["text"] else cur["text"]
+    from . import documents
+    if documents.apart(cur["key"], cur["pin"], prev["pin"]):         # two documents of one volume (documents.py, STYLE 8)
+        return cur["text"]
     paren = (" " + cur["paren"]) if cur["paren"] else ""
     if cur["pin"] == prev["pin"]:
         return I + paren
@@ -1194,7 +1197,9 @@ def _unread(series, e):
             if wh and what and fold(wh).startswith(fold(what)):        # "FRUS IX, doc. 161, FRUS IX, doc. 161, pp. 417-23"
                 what, wh = wh, ""
             what, wh = (_IBID.sub("", x) for x in (what, wh))          # the book's "ibid." points at the book's own note
-            text = what + (f", {wh}" if wh else "")
+            from . import documents         # by the template where the row is in fields (documents.py, STYLE 9)
+            form, wh = documents.unread(series, dict(w, id=x), wh)
+            text = (form or what) + (f", {wh}" if wh else "")
             if edge:
                 text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
             added.append((x, text))
@@ -1249,10 +1254,12 @@ def with_unread(series, e, text):
     """The note (or the footnotes' rest of it) with the entry's unread records joined to its "To check:" (STYLE 7):
     at the end of that sentence, or in a sentence of their own before "See", "Names:" and "Check:" (else last)."""
     from .notemerge import sentences
+    from . import documents
     added, _ = unread(series, e)
-    if not added or not text:
+    more = [t for _, t in added] + documents.originals(series, e)    # a document printed in part (documents.py, STYLE 6)
+    if not more or not text:
         return text
-    more = "; ".join(t for _, t in added)
+    more = "; ".join(more)
     ss = sentences(text)
     for i, s in enumerate(ss):
         if s.startswith("To check: "):

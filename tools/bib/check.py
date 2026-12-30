@@ -151,6 +151,10 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
     msg = docnumber.finding(e)
     if msg:
         out.append((WARN, msg, docnumber.RULE))
+    from . import documents                        # what the template needs of a cited document (documents.py, STYLE 1)
+    for key, what in documents.lacking(series, e):
+        out.append((WARN, f"{key}: its row lacks {' and '.join(what)} (notes/guide/documents.md; put right in "
+                          "sources/printed-docs/rows-fixed.tsv)", "doc-row"))
     from . import citeform                         # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
     if citeform.problems(e):
         out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f, _ in citeform.problems(e))
