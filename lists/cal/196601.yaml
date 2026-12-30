@@ -3251,11 +3251,11 @@ entries:
     when: Jan.
     date: 1966-01
     thread: elections-1966
-    also: [elections-1968]
-    c: Buchanan, an editorial writer of the *St. Louis Globe-Democrat*, joins Nixon's staff, a researcher and speechwriter.{1} Nixon arranges with Amberg a year's leave for Buchanan, who never goes back and, after the 1968 election, becomes a special assistant to the President.{2}
-    n: '[[w.nixon-rn]], 271; [[w.cq-weekly-report]], June 21, 1968, 1533 (the month; a personal aide, from the *Globe-Democrat*); [[w.buchanan-greatest-comeback]], 27; [[w.witcover-resurrection-of-richard-nixon]], 123; [[w.farrell-richard-nixon]], 323 (Buchanan the first outsider hired); [[w.wicker-one-of-us]], 281 (Buchanan hired from the *St. Louis Globe-Democrat*). Check: Buchanan, 20, has him arrive at Nixon, Mudge in December 1965. Names: Buchanan, Nixon, Amberg.'
+    also: [elections-1968, republican-party]
+    c: Buchanan, an editorial writer of the *St. Louis Globe-Democrat*, joins Nixon's staff, a researcher and speechwriter.{1} Nixon arranges with Amberg a year's leave for Buchanan, who never goes back and, after the 1968 election, becomes a special assistant to the President.{2} From their first talks Nixon tells Buchanan that unless the party's base in Congress and the legislatures is restored before 1968 the nomination is almost not worth having; in 1966 he puts leaders in his debt, though his appearance, he says, can only bring a crowd, money and the press.{3}
+    n: '[[w.nixon-rn]], 271; [[w.cq-weekly-report]], June 21, 1968, 1533 (the month; a personal aide, from the *Globe-Democrat*); [[w.buchanan-greatest-comeback]], 27; [[w.witcover-resurrection-of-richard-nixon]], 123; [[w.farrell-richard-nixon]], 323 (Buchanan the first outsider hired); [[w.wicker-one-of-us]], 281 (Buchanan hired from the *St. Louis Globe-Democrat*); [[w.buchanan-greatest-comeback]], 9, 56. Check: Buchanan, 20, has him arrive at Nixon, Mudge in December 1965. Names: Buchanan, Nixon, Amberg.'
     src:
-      c: 4466cf21
+      c: 1e8b27f2
       rows:
         - 'w.nixon-rn 271: 1'
         - 'w.cq-weekly-report June 21, 1968, 1533: 1'
@@ -3263,7 +3263,9 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 123: 1, 2'
         - 'w.farrell-richard-nixon 323: ?'
         - 'w.wicker-one-of-us 281: ?'
+        - 'w.buchanan-greatest-comeback 9, 56: 3'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:richard-h-amberg]
+    aliases: [cal.1966.elections-1968-nixon-7]
     short: Buchanan to Nixon's staff
   - id: cal.1966-01.republican-party
     when: Jan.
@@ -6672,37 +6674,46 @@ entries:
     date: 1966-01
     place: new-york-city
     thread: elections-1968-nixon
-    c: 'By Buchanan''s account: At Nixon, Mudge, Buchanan shares the outer office with Woods and a third secretary. On his first day Nixon has him switch to an electric typewriter and assigns him the origins of the Republican Party, for Lincoln Day speeches on reuniting it.'
-    n: '[[w.buchanan-greatest-comeback]], 27–28. Made public: 2014 ([[w.buchanan-greatest-comeback]], 27–28). Names: Buchanan, Nixon, Woods.'
+    follows:
+      - cal.1966-01.elections-1966
+    c: 'By Buchanan''s account: At Nixon, Mudge, Buchanan shares the outer office with Woods and a third secretary. On his first day Nixon has him switch to an electric typewriter and assigns him the origins of the Republican Party, for Lincoln Day speeches on reuniting it.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 27–28; [[w.buchanan-greatest-comeback]], 35; [[w.wicker-one-of-us]], 275 (Nixon''s words on a life of law alone, from the memoirs, of this period). Made public: 2014 ([[w.buchanan-greatest-comeback]], 27–28). The order: after [[cal.1966-01.elections-1966]], the first day in the office follows the joining ([[w.buchanan-greatest-comeback]], 27–28). Names: Buchanan, Nixon, Woods.'
+    src:
+      c: 44b25b0b
+      rows:
+        - 'w.buchanan-greatest-comeback 27–28: 1'
+        - 'w.buchanan-greatest-comeback 35: ?'
+        - 'w.wicker-one-of-us 275: ?'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:woods-rose-mary]
+    aliases: [cal.1966.elections-1968-nixon]
   - id: cal.1966-01.republican-party-3
     when: Jan.
     date: 1966-01
     place: new-york-city
     thread: republican-party
     also: [elections-1968-nixon]
-    c: 'Buchanan''s "Memo to RN: GOP Circa 1860": the party under Lincoln a potpourri of dissident elements, Know-Nothings, Prohibitionists, Free-Soilers, Barnburners and Old Whigs, united in hope of power and hostility to Jacksonian Democracy.{1} The memo, 700 words: it was Fort Sumter that brought the party together. Buchanan cannot recall Nixon using any of it in Lincoln Day speeches.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 28–29. Made public: 2014 ([[w.buchanan-greatest-comeback]], 28–29). Names: Buchanan, Nixon.'
+    follows:
+      - cal.1966-01.elections-1968-nixon
+    c: 'Buchanan''s "Memo to RN: GOP Circa 1860": the party under Lincoln a potpourri of dissident elements, Know-Nothings, Prohibitionists, Free-Soilers, Barnburners and Old Whigs, united in hope of power and hostility to Jacksonian Democracy.{1} The memo, 700 words: it was Fort Sumter that brought the party together.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 28–29. Whether Nixon used it is Buchanan''s later recollection, in the gloss. Made public: 2014 ([[w.buchanan-greatest-comeback]], 28–29). The order: after [[cal.1966-01.elections-1968-nixon]], the assignment, then the memo "the following day" ([[w.buchanan-greatest-comeback]], 28). Names: Buchanan, Nixon.'
     src:
-      c: 493ae0aa
+      c: 6a5a5e3d
       rows:
         - 'w.buchanan-greatest-comeback 28–29: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "I yet have a copy of the memo, but cannot recall Nixon using any of this in Lincoln Day speeches," there being nothing romantic or relevant in that first Republican stew. ([[w.buchanan-greatest-comeback]], 29).'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m]
-  - id: cal.1966.elections-1968-nixon
-    when: '1966'
-    date: '1966'
-    place: new-york-city
-    thread: elections-1968-nixon
-    c: 'By Buchanan''s account: At Nixon, Mudge: Buchanan works nights on Nixon''s back mail, signing as "Aide to Mr. Nixon," and sends daily "Memo to RN" notes that come back with scribbled comments. Nixon, bored with corporate law, holds two-to-four-hour talks on foreign policy, politics and people: if he had to practice law the rest of his life, "I would be mentally dead in two years and physically dead in four." A senior partner is puzzled at being addressed; Woods tells Buchanan to put on a jacket and not speak to senior partners unless spoken to.'
-    n: '[[w.buchanan-greatest-comeback]], 35; [[w.wicker-one-of-us]], 275 (Nixon''s words on a life of law alone, from the memoirs, of this period). Made public: 2014 ([[w.buchanan-greatest-comeback]], 35). Names: Buchanan, Nixon, Woods.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:woods-rose-mary]
   - id: cal.1966-01.elections-1968-nixon-2
     when: Jan.
     date: 1966-01
     thread: elections-1968-nixon
     also: [republican-party]
+    follows:
+      - cal.1966-01.elections-1966
     c: 'Nixon names whom Buchanan should know: Lasky, McWhorter, Safire; in Washington Stover and Quinn, former Nixon staffers now with Senator Murphy, and Waldron, who writes out questions and answers for Nixon''s press conferences.'
-    n: '[[w.buchanan-greatest-comeback]], 30. Made public: 2014 ([[w.buchanan-greatest-comeback]], 30). Names: Nixon, Buchanan, Lasky, McWhorter, Safire, Stover, Quinn, Murphy, Waldron.'
+    n: '[[w.buchanan-greatest-comeback]], 30. Made public: 2014 ([[w.buchanan-greatest-comeback]], 30). The order: after [[cal.1966-01.elections-1966]], named to Buchanan once aboard ([[w.buchanan-greatest-comeback]], 30). Names: Nixon, Buchanan, Lasky, McWhorter, Safire, Stover, Quinn, Murphy, Waldron.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:lasky-victor, name:safire-william, name:bill-stover, name:sandy-quinn, name:murphy-george, name:agnes-waldron, ok:fields-place, name:charlie-mcwhorter, a:place:washington]
   - id: cal.1966.republican-party
     when: 1966, early
@@ -6711,7 +6722,7 @@ entries:
     place: new-york-city
     thread: republican-party
     c: 'Lunch at the Recess Club: Nixon takes Buchanan, at Woods''s urging, to meet Dewey.'
-    n: '[[w.buchanan-greatest-comeback]], 30–31. Made public: 2014 ([[w.buchanan-greatest-comeback]], 30–31). Names: Nixon, Buchanan, Dewey, Woods.'
+    n: '[[w.buchanan-greatest-comeback]], 30–31. Made public: 2014 ([[w.buchanan-greatest-comeback]], 30–31). Check: the day; the page and the calendar give nothing narrower than the year. Names: Nixon, Buchanan, Dewey, Woods.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:dewey-thomas-e, name:woods-rose-mary]
   - id: cal.1966.press-and-broadcasting
     when: 1966, early
@@ -6740,10 +6751,10 @@ entries:
     also: [conservative-movement]
     follows:
       - cal.1966.elections-1968-nixon-2
-    c: 'Nixon writes on Buchanan''s answer to Whitaker''s advice: "Excellent analysis. I have always shared this view — clearly apart from the politics I don''t happen to believe in this ''liberal'' crap!", the last words scratched out. By Whitaker''s later account, on a plane to a fund-raiser Nixon lectures him: the far right "really don''t give a damn about people and the voters sense that," yet no Republican can stray too far from them.{1} The words Nixon partly scratches out on it: "Clearly apart from the politics I don''t happen to believe in that ''liberal'' crap!"{2}'
-    n: '[[w.buchanan-greatest-comeback]], plates after 120, 33–34. Made public: 2014 ([[w.buchanan-greatest-comeback]], 33–34). Names: Nixon, Buchanan, Whitaker.'
+    c: 'Nixon writes on Buchanan''s answer to Whitaker''s advice: "Excellent analysis. I have always shared this view — clearly apart from the politics I don''t happen to believe in this ''liberal'' crap!", the last words scratched out. By Whitaker''s later account, on a plane to a fund-raiser Nixon lectures him: the far right "really don''t give a damn about people and the voters sense that," yet no Republican can stray too far from them.{1} On the plate the scratched words read "that ''liberal'' crap."{2}'
+    n: '[[w.buchanan-greatest-comeback]], plates after 120, 33–34. Made public: 2014 ([[w.buchanan-greatest-comeback]], 33–34). The plates, after 120, give the scratched words; the second quotation of the sentence is cut to the one word that differs. Names: Nixon, Buchanan, Whitaker.'
     src:
-      c: 16095ef3
+      c: b359c265
       rows:
         - 'w.buchanan-greatest-comeback plates after 120, 33–34: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:whitaker-john-c]
@@ -6754,7 +6765,7 @@ entries:
     place: new-york-city
     thread: conservative-movement
     also: [republican-party]
-    c: 'Lunch, Buchanan''s first with McWhorter, who has fought the New Right in the Young Republicans: it ends nearly in shouting. Nixon''s staff of 1960 and 1962 had not forgiven the Right for what it did to him.'
+    c: 'By Buchanan''s account: lunch, his first with McWhorter, who has fought the New Right in the Young Republicans, ends nearly in shouting; Nixon''s staff of 1960 and 1962 have not forgiven the Right for what it did to him.'
     n: '[[w.buchanan-greatest-comeback]], 43. Made public: 2014 ([[w.buchanan-greatest-comeback]], 43). Names: Buchanan, McWhorter, Nixon.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:charlie-mcwhorter]
   - id: cal.1966.elections-1968-nixon-4
@@ -6763,16 +6774,8 @@ entries:
     place: washington
     thread: elections-1968-nixon
     c: Buchanan travels with Nixon in the aisle seat to keep him from interruption; on their first trip, to Washington, a passenger reaches across Buchanan to greet Nixon.
-    n: '[[w.buchanan-greatest-comeback]], 36. Made public: 2014 ([[w.buchanan-greatest-comeback]], 36). Names: Buchanan, Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 36. Made public: 2014 ([[w.buchanan-greatest-comeback]], 36). Check: the day; the page dates the habit from their first trips and no trip in the calendar fixes it. Names: Buchanan, Nixon.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, a:place:washington]
-  - id: cal.1966.press-and-broadcasting-2
-    when: '1966'
-    date: '1966'
-    thread: press
-    also: [elections-1968-nixon]
-    c: Nixon's staff courts the conservative columnists, Kilpatrick, Kirk, Holmes Alexander, William White, Trohan, Edwards, Chamberlain, Drummond, Moley, Taylor, Lawrence, Wilson, Considine, Thimmesch, Lasky and de Toledano among them, and grants their interview requests.
-    n: '[[w.buchanan-greatest-comeback]], 44–45. Names: Kilpatrick, Kirk, Alexander, White, Trohan, Edwards, Chamberlain, Drummond, Moley, Taylor, Lawrence, Wilson, Considine, Thimmesch, Lasky, Toledano, Nixon.'
-    tags: [name:james-j-kilpatrick, name:russell-kirk, name:holmes-alexander, name:william-s-white, name:walter-trohan, name:willard-edwards, name:john-chamberlain, name:drummond-roscoe, name:raymond-moley, name:taylor-henry-j, name:lawrence-david, name:richard-wilson, name:bob-considine, name:nick-thimmesch, name:lasky-victor, name:ralph-de-toledano, name:nixon-richard-m, ok:fields-place]
   - id: cal.1966.elections-1968-nixon-5
     when: 1966, after March
     date: '1966'
@@ -6785,14 +6788,6 @@ entries:
     c: Huston comes to New York; he and Buchanan plan private meetings with leaders of the conservative organizations.
     n: '[[w.buchanan-greatest-comeback]], 42. Made public: 2014 ([[w.buchanan-greatest-comeback]], 42). Names: Huston, Buchanan.'
     tags: [name:huston-tom-charles, name:buchanan-patrick-j, a:place:new-york-city]
-  - id: cal.1966.press-and-broadcasting-3
-    when: 1966, after March
-    date: '1966'
-    at: after 1966-03-01
-    thread: press
-    c: Nixon sends Steve Roberts a note on his *Esquire* article, mentioning the photograph of Angie Dickinson in flesh-colored pantyhose set in its pages.
-    n: '[[w.buchanan-greatest-comeback]], 44. Made public: 2014 ([[w.buchanan-greatest-comeback]], 44). Names: Nixon, Roberts, Dickinson.'
-    tags: [name:nixon-richard-m, name:steve-roberts, name:angie-dickinson]
   - id: cal.1966.elections-1968-nixon-6
     when: 1966, before Sept.
     date: '1966'
@@ -6826,7 +6821,7 @@ entries:
     thread: conservative-movement
     also: [press]
     c: Buckley, in a column, criticizes the tax deduction for savings lost to inflation; Buchanan answers, citing three economists Buckley admires, Hazlitt, whose idea it was, among them; lunch with Rusher as "moderator" follows. By January they are friends.
-    n: '[[w.buchanan-greatest-comeback]], 38–39. Names: Buckley, Buchanan, Rusher, Hazlitt.'
+    n: '[[w.buchanan-greatest-comeback]], 38–39. Check: the date of Buckley''s syndicated column, late 1966. Names: Buckley, Buchanan, Rusher, Hazlitt.'
     tags: [name:buckley-william-f-jr, name:buchanan-patrick-j, name:rusher-william-a, name:henry-hazlitt]
   - id: cal.1966.conservative-movement-3
     when: 1966, summer
@@ -6834,7 +6829,7 @@ entries:
     at: before 1966-07
     thread: conservative-movement
     c: 'Rusher, in a *National Review* piece: conservative Republicans probably feel, "rather gloomily," that Nixon is the best they can hope for. Buchanan sends it to Nixon, who writes: Rusher "has always been erratic if not a bit on the nut side." Of the Right''s carping Nixon, exasperated, asks Buchanan, "What do they want now?"; once, sourly, that it is sound politics to "give the nuts 20 percent of what they want."'
-    n: '[[w.buchanan-greatest-comeback]], 39. Names: Rusher, Nixon, Buchanan.'
+    n: '[[w.buchanan-greatest-comeback]], 39. Check: the issue of *National Review* with Rusher''s piece, summer 1966. Names: Rusher, Nixon, Buchanan.'
     tags: [name:rusher-william-a, name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1966.press-and-broadcasting-4
     when: '1966'
@@ -6842,46 +6837,43 @@ entries:
     thread: broadcasting
     also: [press, elections-1968-nixon]
     c: 'By Buchanan''s account: Nixon has Buchanan read Allen Drury''s *Capable of Honor*, the novel of television commentators and liberal columnists as distorters of the truth; he loves it and carries it back and forth to work.'
-    n: '[[w.buchanan-greatest-comeback]], 14–15. Made public: 2014 ([[w.buchanan-greatest-comeback]], 14–15). Names: Nixon, Buchanan, Drury.'
+    n: '[[w.buchanan-greatest-comeback]], 14–15. Made public: 2014 ([[w.buchanan-greatest-comeback]], 14–15). Check: the day; the page gives the year alone. Names: Nixon, Buchanan, Drury.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:allen-drury]
-  - id: cal.1966.elections-1968-nixon-7
-    when: '1966'
-    date: '1966'
-    thread: elections-1968-nixon
-    also: [republican-party]
-    c: 'By Buchanan''s account: Nixon, to Buchanan many times: before even thinking about 1968 they must restore the party''s base of House and Senate seats and state legislators, or the nomination is almost not worth having. Through 1966 he works at it, putting Republican leaders in his debt for a run of his own; his appearance for a candidate, he tells Buchanan, is unlikely to prove decisive, but he can bring out a crowd, raise money and attract the press.'
-    n: '[[w.buchanan-greatest-comeback]], 9, 56. Made public: 2014 ([[w.buchanan-greatest-comeback]], 9). Names: Nixon, Buchanan.'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1966-01.elections-1968-nixon-3
-    when: Jan.
+    when: Jan., days after Buchanan joins
     date: 1966-01
+    at: before 1966-01-11
     place: new-york-city
     thread: elections-1968-nixon
     also: [republican-party]
-    c: 'By Buchanan''s account: days after he joins the office, Nixon has him to the apartment to meet half a dozen Harvard students, some of the Ripon Society among them; Nixon urges one, Riegle, thinking of running for Congress, to run and tells him he would win his district, as Riegle does in November.'
-    n: '[[w.buchanan-greatest-comeback]], 49. Made public: 2014 ([[w.buchanan-greatest-comeback]], 49). Names: Nixon, Buchanan, Riegle.'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:riegle-donald-w-jr, ok:fields-at]
-  - id: cal.1966.elections-1968-nixon-8
-    when: '1966'
-    date: '1966'
-    place: new-york-city
-    thread: elections-1968-nixon
     follows:
-      - cal.1966-01.elections-1968-nixon-3
-    c: A Harvard student Nixon was considering hiring tells him, at the office, that he must first be satisfied with Nixon's views on academic freedom; Nixon expounds them, then tells Buchanan alone he never wants to see the kid again.
-    n: '[[w.buchanan-greatest-comeback]], 49. Made public: 2014 ([[w.buchanan-greatest-comeback]], 49). Names: Nixon, Buchanan.'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
+      - cal.1966-01.elections-1966
+    c: 'By Buchanan''s account: days after he joins the office, Nixon has him to the apartment to meet half a dozen Harvard students, some of the Ripon Society among them; Nixon urges one, Riegle, thinking of running for Congress, to run and tells him he would win his district, as Riegle does in November.{1} Nixon considers hiring one; at the office the student says he must first be satisfied with Nixon''s views on academic freedom; Nixon expounds them, then tells Buchanan alone he never wants to see him again.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 49. Buchanan, 49: "Within days of my arrival." Made public: 2014 ([[w.buchanan-greatest-comeback]], 49). The order: after [[cal.1966-01.elections-1966]], "Within days of my arrival" ([[w.buchanan-greatest-comeback]], 49). Names: Nixon, Buchanan, Riegle.'
+    src:
+      c: b111301f
+      rows:
+        - 'w.buchanan-greatest-comeback 49: 1, 2'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:riegle-donald-w-jr, ok:fields-at]
+    aliases: [cal.1966.elections-1968-nixon-8]
   - id: cal.1966.elections-1968-nixon-9
     when: 1966, from January
     date: '1966'
     at: after 1966-01-01
     thread: elections-1968-nixon
-    c: Nixon has no full-time paid staffer for more than a year but Woods and Buchanan, who by the fall campaign handles his political mail and in-box, makes his briefing books, is liaison to the Right, takes press calls, travels with him and writes speech inserts, columns and articles for his byline.
-    n: '[[w.buchanan-greatest-comeback]], 51. Names: Nixon, Buchanan, Woods.'
+    c: Nixon has no full-time paid staffer for more than a year but Woods and Buchanan, who by the fall campaign handles his political mail and in-box, makes his briefing books, is liaison to the Right, takes press calls, travels with him and writes speech inserts, columns and articles for his byline.{1} Before questions Nixon shuts himself away, sometimes two days, studies Buchanan's briefing book, notes on each page, and decides for himself how to deliver the answers, like an actor who rewrites his lines.{2}
+    n: '[[w.buchanan-greatest-comeback]], 51; [[w.buchanan-greatest-comeback]], 361–62. Names: Nixon, Buchanan, Woods.'
+    src:
+      c: 2194dcc3
+      rows:
+        - 'w.buchanan-greatest-comeback 51: 1'
+        - 'w.buchanan-greatest-comeback 361–62: 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:woods-rose-mary, ok:fields-place]
+    aliases: [cal.1966.elections-1968-nixon-22]
   - id: cal.1966.elections-1968-nixon-10
-    when: '1966'
+    when: 1966, early
     date: '1966'
+    at: before 1966-07
     thread: elections-1968-nixon
     also: [poverty, press]
     c: 'Nixon and Buchanan''s first column together, against the War on Poverty: Nixon works days on it, having Buchanan stuff it with war metaphors. Buckley mocks it ("What say, General Nixon?"); Safire defends it. Nixon gives Buchanan widening latitude but drafts the ideas of major speeches himself; Buchanan tells friends writing for him is like Jacob wrestling the angel.{1} The column, 850 words, is full of sergeants, generals, a second front and the need for a Committee on the Conduct of the War.{2}'
@@ -6891,21 +6883,6 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 51–52: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:buckley-william-f-jr, name:safire-william]
-  - id: cal.1966.civil-disorders
-    when: '1966'
-    date: '1966'
-    thread: civil-disorders
-    also: [crime-and-hijacking]
-    c: By 1966 a backlash against violent crime, doubled through the decade; law and order seen as the precondition of a civilized society.
-    n: '[[w.buchanan-greatest-comeback]], 55.'
-  - id: cal.1966.elections-1968-nixon-11
-    when: 1966, the fall campaign
-    date: '1966'
-    at: before 1966-11-08
-    thread: elections-1968-nixon
-    c: Nixon asks Sears to call Bliss; Sears talks to "Ray" as to a boy taking a burger order. Reminded by Buchanan that this is the Republican National Committee's chairman, Sears answers that Bliss had been an insurance salesman.
-    n: '[[w.buchanan-greatest-comeback]], 59. Made public: 2014 ([[w.buchanan-greatest-comeback]], 59). Names: Nixon, Sears, Bliss, Buchanan.'
-    tags: [name:nixon-richard-m, name:sears-john-p, name:bliss-ray-c, name:buchanan-patrick-j]
   - id: cal.1966.elections-1966-2
     when: 1966, the fall campaign
     date: '1966'
@@ -6946,8 +6923,12 @@ entries:
     place: ontario-ca
     thread: elections-1966
     also: [elections-1968-nixon]
-    c: 'Nixon puts immense importance on advance work: men in each district days ahead, no empty seats, every important leader to shake his hand. One night at Ontario, Calif., a hall for hundreds holds eighty, and Nixon chews out the advance men; one, under the pressure, breaks down and disappears, found, Buchanan is told, in a Las Vegas hotel with a woman. Some advance men and old friends will not make the 1968 campaign.'
-    n: '[[w.buchanan-greatest-comeback]], 61–62. Made public: 2014 ([[w.buchanan-greatest-comeback]], 61–62). Names: Nixon, Buchanan.'
+    c: 'Nixon puts immense importance on advance work: men in each district days ahead, no empty seats, every important leader to shake his hand. One night at Ontario, Calif., a hall for hundreds holds eighty, and Nixon chews out the advance men; one, under the pressure, breaks down and disappears, found, Buchanan is told, in a Las Vegas hotel with a woman.'
+    n: '[[w.buchanan-greatest-comeback]], 61–62. Made public: 2014 ([[w.buchanan-greatest-comeback]], 61–62). The last sentence, on 1968, is moved to Commentary, being Buchanan''s of 2014 (62). Names: Nixon, Buchanan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): some advance men and old friends whose ties to Nixon went back years would fail to make the cut in 1968 ([[w.buchanan-greatest-comeback]], 62).'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, a:place:las-vegas]
   - id: cal.1966.elections-1968-nixon-13
     when: 1966, the fall campaign
@@ -6971,43 +6952,49 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 63. Made public: 2014 ([[w.buchanan-greatest-comeback]], 63). Names: Nixon, Buchanan.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-at]
   - id: cal.1966.elections-1966-5
-    when: 1966, the fall campaign
+    when: 1966, after May 6
     date: '1966'
-    at: before 1966-11-08
+    at: after 1966-05-06
     place: fort-smith
     thread: elections-1966
     also: [elections-1968-nixon, governors]
+    follows:
+      - cal.1966-05.elections-1968-nixon
     c: Fort Smith, Ark. Nixon, campaigning for Hammerschmidt's first run for Congress, endorses at a press conference "John Paul Hammer-shit," stops, says it rightly and goes on. At the motel, napping, he is roused by Winthrop Rockefeller, running for governor, hammering at his door, and greets him with smiles. The party leaves Arkansas in "Win with Win" hats.
-    n: '[[w.buchanan-greatest-comeback]], 67–68. Made public: 2014 ([[w.buchanan-greatest-comeback]], 67–68). Names: Nixon, Hammerschmidt, Rockefeller, Buchanan. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 67–68. Made public: 2014 ([[w.buchanan-greatest-comeback]], 67–68). Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read. Check: the month; May 7 and 8 would put the Evansville stop on a Sunday. The order: after [[cal.1966-05.elections-1968-nixon]], "From Mississippi, we traveled to Fort Smith" ([[w.buchanan-greatest-comeback]], 67). Names: Nixon, Hammerschmidt, Rockefeller, Buchanan. Check: the day.'
     tags: [name:nixon-richard-m, name:hammerschmidt-john-p, name:rockefeller-winthrop, name:buchanan-patrick-j, a:place:fort-smith, a:place:arkansas]
   - id: cal.1966.elections-1966-6
-    when: 1966, the fall campaign
+    when: 1966, after May 6
     date: '1966'
-    at: before 1966-11-08
+    at: after 1966-05-06
     place: fort-smith
     thread: elections-1966
+    follows:
+      - cal.1966.elections-1966-5
     c: 'Fort Smith. Buchanan, writing next day''s Indiana releases through the evenings, goes out with LaRue; a quarrel over a young woman at Hammerschmidt''s staff''s table, and Buchanan invites Hammerschmidt''s campaign manager outside. Fearing he has harmed the tour''s courting of allies for 1968, he wakes LaRue: "You did exactly the right thing."'
-    n: '[[w.buchanan-greatest-comeback]], 68. Made public: 2014 ([[w.buchanan-greatest-comeback]], 68). Names: Buchanan, LaRue, Hammerschmidt.'
+    n: '[[w.buchanan-greatest-comeback]], 68. Made public: 2014 ([[w.buchanan-greatest-comeback]], 68). Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read. The order: after [[cal.1966.elections-1966-5]], the order of Buchanan''s narrative ([[w.buchanan-greatest-comeback]], 67–70). Check: the month; May 7 and 8 would put the Evansville stop on a Sunday. Names: Buchanan, LaRue, Hammerschmidt.'
     tags: [name:buchanan-patrick-j, name:larue-frederick-c, name:hammerschmidt-john-p, a:place:indiana]
   - id: cal.1966.elections-1966-7
-    when: 1966, the fall campaign
+    when: 1966, after May 6
     date: '1966'
-    at: before 1966-11-08
+    at: after 1966-05-06
     place: evansville
     thread: elections-1966
+    follows:
+      - cal.1966.elections-1966-6
     c: 'Evansville, Ind. After Hillings comes late to the plane, Nixon, coming in for Zion, who wins in November, motions Buchanan behind the curtain before the press conference and points to Novak, sitting apart: "There is the enemy!"'
-    n: '[[w.buchanan-greatest-comeback]], 69. Made public: 2014 ([[w.buchanan-greatest-comeback]], 69). Names: Nixon, Hillings, Buchanan, Novak, Zion.'
+    n: '[[w.buchanan-greatest-comeback]], 69. Made public: 2014 ([[w.buchanan-greatest-comeback]], 69). Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read. The order: after [[cal.1966.elections-1966-6]], the order of Buchanan''s narrative ([[w.buchanan-greatest-comeback]], 67–70). Check: the month; May 7 and 8 would put the Evansville stop on a Sunday. Names: Nixon, Hillings, Buchanan, Novak, Zion.'
     tags: [name:nixon-richard-m, name:hillings-patrick-j, name:buchanan-patrick-j, name:novak-robert-d, name:zion-roger-h, a:place:evansville]
   - id: cal.1966.elections-1966-8
-    when: 1966, the fall campaign
+    when: 1966, after May 6
     date: '1966'
-    at: before 1966-11-08
+    at: after 1966-05-06
     thread: elections-1966
     also: [press]
     follows:
       - cal.1966.elections-1966-7
     c: To an informal gathering of Indiana Republicans Nixon volunteers that he has probably been more abused by the press than any man in politics; Halleck bellows, "Like hell you have!" and Nixon turns, startled, and laughs.
-    n: '[[w.buchanan-greatest-comeback]], 70. Made public: 2014 ([[w.buchanan-greatest-comeback]], 70). Names: Nixon, Halleck.'
+    n: '[[w.buchanan-greatest-comeback]], 70. Made public: 2014 ([[w.buchanan-greatest-comeback]], 70). Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read. The order: after [[cal.1966.elections-1966-7]], the order of Buchanan''s narrative ([[w.buchanan-greatest-comeback]], 67–70). Check: the month; May 7 and 8 would put the Evansville stop on a Sunday. Names: Nixon, Halleck.'
     tags: [name:nixon-richard-m, name:halleck-charles-a, a:place:indiana]
   - id: cal.1966.elections-1966-9
     when: 1966, the fall campaign
@@ -7027,11 +7014,16 @@ entries:
     at: before 1966-11-08
     thread: elections-1966
     also: [congress, elections-1968-nixon]
-    follows:
-      - cal.1965.congress
-    c: Nixon's campaign seizes on "my Congress," calling Congress "the people's house" and daily a "toothless old lap dog" and a rubber stamp, its role like that of Johnson's beagles, whom Johnson hoisted by their ears for photographers; Republican researchers grade all 295 Democratic Representatives on voting Johnson's line, most 90 to 100 percent, and Buchanan gives Nixon each district's figure.
+    c: Nixon's campaign seizes on "my Congress," calling Congress "the people's house" and daily a "toothless old lap dog" and a rubber stamp, its role like that of Johnson's beagles, whom Johnson hoisted by their ears for photographers; Republican researchers grade all 295 Democratic Representatives on voting Johnson's line, most 90 to 100 percent, and Buchanan gives Nixon each district's figure.{1} Johnson has boasted, while the 89th Congress enacts his Great Society bills, that it is "my Congress."{2}
     n: '[[w.buchanan-greatest-comeback]], 79; [[w.witcover-resurrection-of-richard-nixon]], 157 ("a toothless old lapdog"); [[w.wicker-one-of-us]], 280 ("a toothless old lapdog of Lyndon Johnson"). Names: Nixon, Buchanan, Johnson.'
+    src:
+      c: 7624c5b1
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 157: ?'
+        - 'w.wicker-one-of-us 280: ?'
+        - 'w.buchanan-greatest-comeback 79: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:johnson-lyndon-b]
+    aliases: [cal.1965.congress]
   - id: cal.1966.elections-1966-11
     when: 1966, the fall campaign
     date: '1966'
@@ -7051,15 +7043,6 @@ entries:
     c: 'Leaving an event, Nixon tells a woman pleading with him to be her Lincoln Day speaker that he will be delighted, then, low, to Buchanan: "Now, get me out of it!"'
     n: '[[w.buchanan-greatest-comeback]], 80. Made public: 2014 ([[w.buchanan-greatest-comeback]], 80). Names: Nixon, Buchanan.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-place]
-  - id: cal.1966.vietnam
-    when: 1966, before November
-    date: '1966'
-    at: before 1966-11
-    thread: vietnam
-    also: [united-nations]
-    c: Ambassador Goldberg says the United States would accept a coalition government with the Viet Cong.
-    n: '[[w.buchanan-greatest-comeback]], 94 (said before the Nov. 4 printing of Nixon''s questions). Names: Goldberg. Check: the day.'
-    tags: [name:goldberg-arthur-j, a:polity:us]
   - id: cal.1966.elections-1968-nixon-16
     when: 1966–67, winter
     date: '1966'
@@ -7087,19 +7070,6 @@ entries:
         - 'w.buchanan-greatest-comeback 103–04: 1'
         - 'w.witcover-resurrection-of-richard-nixon 178–79: 2'
     tags: [name:lodge-john, name:nixon-richard-m, name:buchanan-patrick-j, name:richard-h-amberg]
-  - id: cal.1966.press-and-broadcasting-5
-    when: 1966, Nov.–1967, Feb.
-    date: '1966'
-    at: after 1966-11-08
-    thread: press
-    also: [elections-1968-nixon]
-    c: From the election into February, letters signed by Nixon thank publishers, editorial editors, columnists and reporters for coverage of the campaign; many local newsmen outside the big cities write Nixon private encouragement.
-    n: '[[w.buchanan-greatest-comeback]], 104. Made public: 2014 ([[w.buchanan-greatest-comeback]], 104). Names: Nixon, Buchanan.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): "Beneath the gaze of the national press, we were seeding the ground of what we would come to call Middle America." ([[w.buchanan-greatest-comeback]], 104).'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1966.elections-1968-nixon-18
     when: '1966'
     date: '1966'
@@ -7116,27 +7086,6 @@ entries:
         - 'via w.ambrose-nixon II, 85 n.14: 3'
         - 'w.wicker-one-of-us 280–81: ?'
     tags: [name:garment-leonard, name:tom-evans, name:sears-john-p, name:whitaker-john-c, name:nick-ruwe, name:roy-goodearle, name:hillings-patrick-j, name:nixon-richard-m, name:charlie-mcwhorter, name:ehrlichman-john-d, name:ed-morgan, name:dale-grubb, name:chapin-dwight-l, name:merriam-robert-e, name:buchanan-patrick-j, a:place:new-york-city]
-  - id: cal.1966.press-and-broadcasting-6
-    when: 1966, after the moratorium
-    date: '1966'
-    at: after 1966-11-08
-    thread: press
-    c: Witcover, who traveled with Nixon in 1966 when no other reporter did, tells Buchanan he is owed one last interview; Buchanan persuades Nixon to let him ride to the airport.
-    n: '[[w.buchanan-greatest-comeback]], 111. Made public: 2014 ([[w.buchanan-greatest-comeback]], 111). Names: Witcover, Buchanan, Nixon.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): persuading Nixon to give Witcover the ride was a decision Nixon made at his urging that "came back to bite us." ([[w.buchanan-greatest-comeback]], 111).'
-    tags: [name:witcover-jules, name:buchanan-patrick-j, name:nixon-richard-m]
-  - id: cal.1966.elections-1960
-    when: 1966, late summer
-    date: '1966'
-    at: before 1966-09-09
-    thread: elections-1960
-    also: [press]
-    c: Eisenhower, in an interview with Tobin of the *Saturday Review*, confirms that Mamie Eisenhower and his physician Snyder had Nixon ask him not to campaign in 1960 for fear of his heart; Ted Lewis of the *Daily News* relates it Sept. 9.
-    n: '[[w.buchanan-greatest-comeback]], 158. Names: Eisenhower, Tobin, Mamie Eisenhower, Lewis, Nixon.'
-    tags: [name:eisenhower-dwight-d, name:richard-tobin, name:mamie-eisenhower, name:ted-lewis, name:nixon-richard-m]
   - id: cal.1966.elections-1966-12
     when: 1966, the fall campaign
     date: '1966'
@@ -7157,20 +7106,14 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 376. Names: Ziegler, Finch.'
     tags: [name:ziegler-ronald-l, name:finch-robert-h, a:place:california]
   - id: cal.1966.elections-1966-16
-    when: '1966'
+    when: 1966, the fall campaign
     date: '1966'
+    at: before 1966-11-08
     thread: elections-1966
     also: [vietnam]
     c: Nixon, campaigning in 1966, says he has defended Johnson's policies abroad better than many in Johnson's party on Capitol Hill defend them at home.
     n: '[[w.buchanan-greatest-comeback]], 176, 178. Check: the occasions. Names: Nixon, Johnson.'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b]
-  - id: cal.1966.elections-1966-14
-    when: '1966'
-    date: '1966'
-    thread: elections-1966
-    c: Ellsworth, Kansas congressman, loses the Republican primary for the Senate to Senator James Pearson.
-    n: '[[w.buchanan-greatest-comeback]], 203. Check: the day. Names: Ellsworth, James Pearson.'
-    tags: [name:ellsworth-robert, name:pearson-james-b, a:place:kansas]
   - id: cal.1966.elections-1968-nixon-19
     when: '1966'
     date: '1966'
@@ -7184,22 +7127,6 @@ entries:
         - 'w.buchanan-greatest-comeback 203–04: 1'
         - 'w.witcover-resurrection-of-richard-nixon 177–78: 2'
     tags: [name:ellsworth-robert, name:lindsay-john-v, name:nixon-richard-m, a:place:pennsylvania, a:place:kansas, a:place:new-york-city]
-  - id: cal.1966.elections-1968-nixon-20
-    when: '1966'
-    date: '1966'
-    thread: elections-1968-nixon
-    also: [press]
-    c: Buchanan, pressed by Ohio newsmen about Governor Rhodes, says at Nixon's instruction that Rhodes would be on any short list for Vice President and should have been on the covers of *Newsweek* and *Time* with Rockefeller, Reagan and Romney, having won as impressive a victory and brought in new Republican House members.
-    n: '[[w.buchanan-greatest-comeback]], 216. Names: Buchanan, Nixon, Rhodes, Rockefeller, Reagan, Romney.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:rhodes-james-a, name:rockefeller-nelson, name:reagan-ronald, name:romney-george-w, a:place:ohio]
-  - id: cal.1966.robert-kennedy
-    when: '1966'
-    date: '1966'
-    thread: robert-kennedy
-    also: [press, intelligence]
-    c: 'James Reston: if Kennedy did not know of the wiretaps, either he was not doing his job or Hoover went beyond his instructions; if he did, "he was condoning what he now condemns."'
-    n: '[[w.buchanan-greatest-comeback]], 263. Names: Reston, Robert Kennedy, Hoover. Check: the day.'
-    tags: [name:reston-james, name:kennedy-robert-f, name:hoover-j-edgar]
   - id: cal.1966-01-09.france
     when: Jan. 9
     date: '1966-01-09'
@@ -8270,13 +8197,6 @@ entries:
     c: 'Nixon to Witcover: "There''s been no significant change. . . . I fight the battles as they come along. That sort of juvenile self-analysis is something I''ve never done"; he deplores talk of new Nixons.'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 212. Names: Nixon, Witcover.'
     tags: [name:nixon-richard-m, name:witcover-jules]
-  - id: cal.1966.elections-1968-nixon-22
-    when: '1966'
-    date: '1966'
-    thread: elections-1968-nixon
-    c: Nixon prepares for questions by shutting himself away, sometimes two days, with the question-and-answer briefing book Buchanan writes, studying it for hours and noting on each page, then emerges to perform, deciding for himself how to deliver the answers, like an actor who rewrites his lines.
-    n: '[[w.buchanan-greatest-comeback]], 361–62. From the day Buchanan went to work for Nixon, in 1966, through the campaign. Names: Nixon, Buchanan.'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1966.maryland
     when: '1966'
     date: '1966'
@@ -8614,3 +8534,26 @@ entries:
     c: Birdsall tells Rostow directly that Nasser desperately needed a food loan and the U.S. should grant it, a view several passing businessmen had also carried; his contact with Nasser came through Siddiqui of ALCO Products and Ali Hafiz of Egypt's National Assembly.
     n: 'Rostow to Johnson, May 26, 1967, [FRUS 1964–68, XIX, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v19/d78) ("late last year"; no other record found). Made public: FRUS 1964–68, XIX (2004). See [[cal.1966-10-12.egypt]]. Names: Birdsall, Walt Rostow, Nasser, Siddiqui, Ali Hafiz. Check: the day.'
     tags: [name:james-birdsall, name:rostow-walt-w, name:nasser-gamal-abdel, name:siddiqui, name:ali-hafiz, a:polity:uar]
+  - id: cal.1966-05.elections-1968-nixon
+    when: 1966, the fall campaign
+    date: '1966'
+    at: before 1966-11-08
+    place: jackson
+    thread: elections-1968-nixon
+    also: [republican-party]
+    c: 'The night of Nixon''s Mississippi event, over drinks, LaRue, the national committeeman, who had been among those who put the South in Goldwater''s column at the Cow Palace, tells Buchanan: "Pat, I''ve had my last dumb-o. This time I''m gonna get me a college graduate." Next morning in the car Buchanan tells Nixon, who howls: were Reagan to run in 1968, LaRue and Southerners like him would be pivotal.'
+    n: '[[w.buchanan-greatest-comeback]], 66–67. Buchanan, 66–69, puts the Mississippi night on the tour that goes on to Fort Smith, for Hammerschmidt and Winthrop Rockefeller, and to Indiana, in the campaign, not with the May 6 dinner at Jackson. Made public: 2014 ([[w.buchanan-greatest-comeback]], 66–67). Check: the day and the place in Mississippi; the month was tried from the tour''s other entries and Nixon''s autumn itinerary and not found. Names: Buchanan, LaRue, Nixon, Goldwater, Reagan. Check: the day; [[cal.1966-05.republican-party]] has Nixon at Jackson May 6.'
+    tags: [name:reagan-ronald, name:goldwater-barry-m, name:buchanan-patrick-j, name:larue-frederick-c, name:nixon-richard-m, ok:fields-time, a:place:mississippi]
+  - id: cal.1966-01.elections-1968-nixon-4
+    when: Jan.
+    date: 1966-01
+    place: new-york-city
+    thread: elections-1968-nixon
+    c: 'By Buchanan''s account: Buchanan works nights on the back mail as "Aide to Mr. Nixon," and his daily "Memo to RN" notes come back scribbled on. Nixon, bored with law, talks two to four hours on foreign policy, politics and people: practicing it for life, "I would be mentally dead in two years and physically dead in four." A senior partner being puzzled at being addressed, Woods tells him to wear a jacket and speak to partners only when spoken to.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 35; [[w.wicker-one-of-us]], 275 (Nixon''s words on a life of law alone, from the memoirs, of this period). Made public: 2014 ([[w.buchanan-greatest-comeback]], 35). See [[cal.1966-01.elections-1968-nixon]]. Names: Nixon, Buchanan, Woods.'
+    src:
+      c: 81fed782
+      rows:
+        - 'w.buchanan-greatest-comeback 35: 1'
+        - 'w.wicker-one-of-us 275: 1'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:woods-rose-mary]

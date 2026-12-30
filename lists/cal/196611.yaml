@@ -1014,7 +1014,7 @@ entries:
     date: '1966-11-03'
     place: nyc
     thread: elections-1966
-    also: [vietnam-johnson-asia, republican-party]
+    also: [vietnam-johnson-asia, republican-party, united-nations]
     follows:
       - cal.1966-11-03.elections-1968-nixon
     c: 'Nixon''s statement on the Manila communiqué, given the press in New York: mutual withdrawal would "leave the fate of South Vietnam to the Vietcong and the South Vietnamese Army"; tying withdrawal to the level of fighting, "we have offered to surrender a decisive military advantage." Printed in full by the *New York Times*.{1} Put as direct questions: it implies that a lessening of the Communist effort will bring a like lessening of the allied one, leaving the initiative to the aggressor, and "Communist victory would most certainly be the result of ''mutual withdrawal''" if the North kept up its logistical support; Eisenhower is quoted. The *Times* runs it in full with a front-page story. On its appearance on Nov. 4 the war had 400,000 American troops and 5,700 dead.{2}'
@@ -1032,7 +1032,12 @@ entries:
         - 'w.black-richard-m-nixon 488: ?'
         - 'via w.ambrose-nixon II, 94 n.55: D'
         - 'w.wicker-one-of-us 283: ?'
-    tags: [name:nixon-richard-m, a:place:new-york-city, a:polity:rvn]
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014), of the questions Nixon asked and the administration never answered: Ambassador Goldberg had said the United States would accept a coalition government with the Viet Cong ([[w.buchanan-greatest-comeback]], 94).'
+    tags: [name:nixon-richard-m, a:place:new-york-city, a:polity:rvn, name:goldberg-arthur-j, a:polity:us]
+    aliases: [cal.1966.vietnam]
     short: Nixon's campaign and Johnson's attack
     time_range:
       - 1966-11-03T14:00Z
@@ -1124,8 +1129,13 @@ entries:
     also: [press, vietnam]
     follows:
       - cal.1966-10.elections-1968-nixon-3
-    c: New York. Woods and Buchanan finish the draft; by late afternoon reporters, Kempton among them, gather in the law library to read copies, and Safire calls Salisbury and persuades him to read the Appraisal and consider running its text.
-    n: '[[w.buchanan-greatest-comeback]], 86. Made public: 2014 ([[w.buchanan-greatest-comeback]], 86). Names: Woods, Buchanan, Kempton, Safire, Salisbury, Nixon. Check: the day.'
+    c: New York. Woods and Buchanan finish the draft; by late afternoon reporters, Kempton among them, gather in the law library to read copies, and Safire calls Salisbury and persuades him to read the Appraisal and consider running its text.{1}
+    n: '[[w.buchanan-greatest-comeback]], 86; [[w.buchanan-greatest-comeback]], 91–92. Made public: 2014 ([[w.buchanan-greatest-comeback]], 86). Check: the day of Kempton''s column; the New York Post, about November 4, 1966. Names: Woods, Buchanan, Kempton, Safire, Salisbury, Nixon, Holiday, Armstrong. Check: the day, inferred: the *Times* prints the statement the next day, Nov. 4.'
+    src:
+      c: 23553d50
+      rows:
+        - 'w.buchanan-greatest-comeback 86: 1'
+        - 'w.buchanan-greatest-comeback 91–92: ?'
     tags: [name:woods-rose-mary, name:buchanan-patrick-j, name:kempton-murray, name:safire-william, name:salisbury-harrison-e, name:nixon-richard-m, a:place:new-york-city]
     time_range:
       - 1966-11-03T17:00Z
@@ -2123,6 +2133,29 @@ entries:
     c: 'Waterville, Me. Nixon answers Johnson coolly and smiling: the President may be tired and irritable after a long trip, but no epithets will change Nixon''s concern for the soldiers and the cause in Vietnam.'
     n: '[[w.black-richard-m-nixon]], 489. Names: Nixon, Johnson.'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b]
+  - id: cal.1966-11.press-and-broadcasting-3
+    when: Nov. 4
+    date: '1966-11-04'
+    place: washington
+    thread: press
+    also: [white-house]
+    follows:
+      - cal.1966-11-04.elections-1966
+    c: Jack Horner of the *Washington Star* reports Lady Bird Johnson unable to hide her astonishment at her husband's words on Nixon, both feet hitting the floor, lips forming an "oh" or "no", as if about to rise from her chair.
+    n: '[[w.buchanan-greatest-comeback]], 90. The day is the news conference''s, November 4. Names: Horner, Lady Bird Johnson, Johnson, Nixon.'
+    tags: [name:jack-horner, name:johnson-lady-bird, name:johnson-lyndon-b, name:nixon-richard-m]
+  - id: cal.1966-11-04.elections-1968-nixon
+    when: Nov. 4
+    date: '1966-11-04'
+    thread: elections-1968-nixon
+    also: [press, vietnam]
+    c: 'Kempton in the *New York Post*, having read the statement, recalls Billie Holiday on Louis Armstrong, "Maybe Pops toms every now and then, but he toms from the heart," and, after years of being vindictive toward Nixon, finds an affection for him: Nixon might serve the country better if he were "the reckless partisan" and not the "honorable exponent of national unity he showed himself yesterday."{1}'
+    n: '[[w.buchanan-greatest-comeback]], 91–92. Check: the day of Kempton''s column; the New York Post, about November 4, 1966. See [[cal.1966-11-03.elections-1968-nixon]]. Names: Kempton, Nixon, Holiday, Armstrong.'
+    src:
+      c: 5f86dc65
+      rows:
+        - 'w.buchanan-greatest-comeback 91–92: 1'
+    tags: [name:kempton-murray, name:nixon-richard-m]
   - id: cal.1966-11-05.conservation
     when: Nov. 5
     date: '1966-11-05'
@@ -2260,8 +2293,12 @@ entries:
     also: [elections-1966, vietnam]
     follows:
       - cal.1966-11-04.elections-1966
-    c: 'Eight-column front-page headlines: "Johnson Berates Nixon over Vietnam" (*Washington Post*), "LBJ Rips into Nixon on Viet War" (*Washington Star*). The *New York Times*: Nixon "had asked some pertinent and critical questions—which he had every right to do." Eisenhower, Dirksen, Ford and Javits back him; the press comes down on his side, or on the side of his right to ask.'
-    n: '[[w.buchanan-greatest-comeback]], 91. Names: Nixon, Johnson, Eisenhower, Dirksen, Ford, Javits. Check: the day.'
+    c: 'Eight-column front-page headlines: "Johnson Berates Nixon over Vietnam" (*Washington Post*), "LBJ Rips into Nixon on Viet War" (*Washington Star*). The *New York Times*: Nixon "had asked some pertinent and critical questions—which he had every right to do." Eisenhower, Dirksen, Ford and Javits back him.'
+    n: '[[w.buchanan-greatest-comeback]], 91. Names: Nixon, Johnson, Eisenhower, Dirksen, Ford, Javits. Check: the day, inferred from the headlines that followed the Nov. 4 press conference. The line is set to the page, Buchanan, 91.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): Nixon "had emerged from the encounter the clear victor"; "Unanimously the press came down on Nixon''s side or the side of his right to ask such questions." ([[w.buchanan-greatest-comeback]], 91).'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:eisenhower-dwight-d, name:dirksen-everett, name:ford-gerald-r, name:javits-jacob-k]
   - id: cal.1966-11-05.soviet-union-leadership
     when: Nov. 5
@@ -5827,8 +5864,10 @@ entries:
     place: nyc
     thread: elections-1966
     also: [elections-1968]
+    follows:
+      - cal.1966.press
     c: 'Nixon, driving to Kennedy Airport for Florida, his wife and Woods ahead, to Witcover: 47 new House seats against the public 40; Johnson''s attack on his Asia credentials swung the last days, a tired man snapping and building up a spokesman for the other side ("never strike a king unless you kill him"); Vietnam the one issue to leave alone; troops'' welcome abroad makes a President sure he is right; Johnson, unlike Eisenhower, tied himself to "my Congress"; had he campaigned he would have lost every major State.{1}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 173–75; [[w.ambrose-nixon]], vol. 2, 101. Nixon: Republicans lost 19 House seats in 1954 and 47 in 1958 without Eisenhower losing (174). See [[cal.1966.press-and-broadcasting-6]]. Names: Nixon, Johnson, Woods, Witcover, Eisenhower.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 173–75; [[w.ambrose-nixon]], vol. 2, 101. Nixon: Republicans lost 19 House seats in 1954 and 47 in 1958 without Eisenhower losing (174). See [[cal.1966.press]]. Names: Nixon, Johnson, Woods, Witcover, Eisenhower.'
     src:
       c: 76ff464d
       rows:
@@ -5868,6 +5907,17 @@ entries:
     c: 'Chief Justice Warren writes to Brown by hand: he voted for him, and after marking his absentee ballot was "praying that there would be enough thinking voters in California to insure [his] re-election"; the defeat is "unjustified" and leaves him glum.'
     n: '[[w.rarick-california-rising]], 364 and n. 86. To check: Earl Warren and Brown, exchange of letters, Nov. 10 and Dec. 9, 1966, EGB Papers, carton 918 (cited by [[w.rarick-california-rising]], 364 n.86). Names: Warren, Brown. Check: which of the two letters cited is Warren''s.'
     tags: [state:ca, name:warren-earl, name:brown-edmund-g, a:place:california]
+  - id: cal.1966.press
+    when: Nov. 10
+    date: '1966-11-10'
+    thread: press
+    c: Witcover, who traveled with Nixon in 1966 when no other reporter did, tells Buchanan he is owed one last interview; Buchanan persuades Nixon to let him ride to the airport.
+    n: '[[w.buchanan-greatest-comeback]], 111. Made public: 2014 ([[w.buchanan-greatest-comeback]], 111). Names: Witcover, Buchanan, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): persuading Nixon to give Witcover the ride was a decision Nixon made at his urging that "came back to bite us." ([[w.buchanan-greatest-comeback]], 111).'
+    tags: [name:witcover-jules, name:buchanan-patrick-j, name:nixon-richard-m]
   - id: cal.1966-11-11.vietnam
     when: Nov. 11
     date: '1966-11-11'
@@ -10278,6 +10328,13 @@ entries:
     c: 'Brown to Johnson on the loss: "We fought hard, but the tide was just going out."'
     n: '[[w.rarick-california-rising]], 362 and n. 79. To check: Brown to Johnson, Nov. 21, 1966, LBJ Library, White House Confidential File, box 90 (cited by [[w.rarick-california-rising]], 362 n.79). Names: Brown, Johnson.'
     tags: [state:ca, name:brown-edmund-g, name:johnson-lyndon-b]
+  - id: cal.1966-11.press-and-broadcasting
+    when: Nov. 21
+    date: '1966-11-21'
+    thread: press
+    c: 'On Buckley''s *Firing Line*, Novak is asked of Evans''s confirmation to Buckley that he never lost "an opportunity to embarrass Mr. Nixon." Novak: "I think it is a good answer."'
+    n: '[[w.buchanan-greatest-comeback]], 69. The date: [Wikipedia, "List of Firing Line episodes (1966–1969)"](https://en.wikipedia.org/wiki/List_of_Firing_Line_episodes_(1966%E2%80%931969)), "Elections 1966 and 1968," with Novak, November 21, 1966. Check: that the exchange is in this episode, and the air date; the Hoover Institution''s Firing Line transcript. Names: Novak, Evans, Buckley, Nixon.'
+    tags: [name:novak-robert-d, name:evans-rowland-jr, name:buckley-william-f-jr, name:nixon-richard-m]
   - id: cal.1966-11-22.vietnam
     when: Nov. 22
     date: '1966-11-22'
@@ -14447,41 +14504,22 @@ entries:
     c: Liu Wenzhong, about a month after Oct. 1, leaves Shanghai on the exchange of experience, on a schoolmate's borrowed Red Guard card and in his second brother's old army uniform. On Tiananmen Square in Peking he sees Mao receive Red Guards; at Jiangyou, Sichuan, he sees his fourth brother, Liu Wenzheng 刘文正; at Nanjing station he meets Shen Xingding 沈兴定, a schoolmate, who tells him someone has been to the school asking about the lent card. Back in Shanghai Nov. 26. By his own account.
     n: '[[w.fengyu-rensheng-lu]], 4 (the leaving), 3 (the journey). The words: 过了一个月; 串联个把月 (4); 同学兄弟沈兴定 (3). Made public: 2004 ([[w.fengyu-rensheng-lu]]). Names: Liu Wenzhong, Mao Zedong, Liu Wenzheng, Shen Xingding. Check: the days of the journey and of Mao''s review.'
     tags: [polity:prc, name:liu-wenzhong, name:mao-zedong, name:liu-wenzheng, name:shen-xingding, ok:fields-place, a:place:shanghai, a:place:peking, a:place:sichuan, a:place:nanjing]
-  - id: cal.1966-11.press-and-broadcasting
-    when: Nov., after the 8th
-    date: 1966-11
-    at: after 1966-11-08
-    thread: press
-    c: 'On Buckley''s *Firing Line*, Novak is asked of Evans''s confirmation to Buckley that he never lost "an opportunity to embarrass Mr. Nixon." Novak: "I think it is a good answer."'
-    n: '[[w.buchanan-greatest-comeback]], 69. Names: Novak, Evans, Buckley, Nixon.'
-    tags: [name:novak-robert-d, name:evans-rowland-jr, name:buckley-william-f-jr, name:nixon-richard-m]
   - id: cal.1966-11.press-and-broadcasting-2
     when: Nov., after the 4th
     date: 1966-11
     at: after 1966-11-04
     thread: press
     also: [elections-1966, vietnam]
-    c: 'Columnist Clayton Fritchey, who served under Truman, Kennedy and Johnson, faults Johnson: Nixon is on solid ground, raising questions a loyal opposition has a right, if not a duty, to raise. Kempton, of the Manila statement, finds in Nixon a tribute to Armstrong: "he toms from the heart"; and reflects that after years of being so vindictive he might serve the country better as the reckless partisan than as the exponent of national unity he showed himself "yesterday."'
-    n: '[[w.buchanan-greatest-comeback]], 91–92. Names: Fritchey, Johnson, Nixon, Kempton, Truman, Kennedy. Check: the days.'
+    c: 'Columnist Clayton Fritchey, who served under Truman, Kennedy and Johnson, faults Johnson: Nixon is on solid ground, raising questions a loyal opposition has a right, if not a duty, to raise.'
+    n: '[[w.buchanan-greatest-comeback]], 91–92. Kempton''s column is on the Appraisal, not on Johnson''s attack; it stands in [[cal.1966-11-03.elections-1968-nixon]]. Check: the day of Fritchey''s column. Names: Fritchey, Johnson, Nixon, Kempton, Truman, Kennedy. Check: the days.'
     tags: [name:kennedy-john-f, name:truman-harry-s, name:clayton-fritchey, name:johnson-lyndon-b, name:nixon-richard-m, name:kempton-murray, ok:fields-place, a:place:manila]
-  - id: cal.1966-11.press-and-broadcasting-3
-    when: Nov., after the 4th
-    date: 1966-11
-    at: after 1966-11-04
-    thread: press
-    also: [white-house]
-    follows:
-      - cal.1966-11-04.elections-1966
-    c: Jack Horner of the *Washington Star* reports Lady Bird Johnson unable to hide her astonishment at her husband's words on Nixon, both feet hitting the floor, lips forming an "oh" or "no", as if about to rise from her chair.
-    n: '[[w.buchanan-greatest-comeback]], 90. Names: Horner, Lady Bird Johnson, Johnson, Nixon.'
-    tags: [name:jack-horner, name:johnson-lady-bird, name:johnson-lyndon-b, name:nixon-richard-m]
   - id: cal.1966-11.press-and-broadcasting-4
     when: Nov.
     date: 1966-11
     thread: press
     also: [elections-1968-nixon]
     c: 'Mary McGrory, ruefully: "The President has roughly revived him"; Nixon no has-been but a man to be reckoned with, sitting in the catbird seat where a week before he put Robert Kennedy.'
-    n: '[[w.buchanan-greatest-comeback]], 93. Names: McGrory, Johnson, Nixon, Robert Kennedy. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 93. Check: the day of McGrory''s column; the Washington Star, between November 4 and 8, 1966. Names: McGrory, Johnson, Nixon, Robert Kennedy. Check: the day.'
     gloss:
       title: Commentary
       text:
@@ -14501,8 +14539,10 @@ entries:
     at: after 1966-11-08
     place: key-biscayne
     thread: elections-1968-nixon
+    follows:
+      - cal.1966-11.elections-1968-nixon-3
     c: 'Key Biscayne. Nixon calls Buchanan, who is depressed after the weeks of campaigning: this happens in all great campaigns, he says; do not leave work at once, taper off a week, then take a vacation, and stay in touch. Nixon has gone to Florida exhilarated, "back in the hunt."'
-    n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). Names: Nixon, Buchanan.'
+    n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). The order: after [[cal.1966-11.elections-1968-nixon-3]], "After that long celebratory night at El Morocco" ([[w.buchanan-greatest-comeback]], 97). Names: Nixon, Buchanan.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, a:place:key-biscayne, a:place:florida]
   - id: cal.1966-11.elections-1968-nixon-3
     when: Nov., a night or two after the 8th
@@ -14510,25 +14550,23 @@ entries:
     at: after 1966-11-08
     place: new-york-city
     thread: elections-1968-nixon
+    perhaps:
+      - cal.1966-11-08.elections-1966-4
     c: El Morocco. Nixon gives a long celebration to Davies, Sears, Woods, Buchanan and others, with Mrs. Nixon, happier than Buchanan has seen him.
     n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). Names: Nixon, Davies, Sears, Woods, Buchanan, Pat Nixon. Check: the day; [[cal.1966-11-08.elections-1966-4]] has Nixon''s victory supper there on election night.'
     tags: [name:nixon-richard-m, name:john-davies, name:sears-john-p, name:woods-rose-mary, name:buchanan-patrick-j, name:nixon-pat, a:polity:ma]
-  - id: cal.1966-11.elections-1968-nixon-4
-    when: Nov.
-    date: 1966-11
-    thread: elections-1968-nixon
-    also: [elections-1966, press]
-    c: Analysts compare Nixon's 1966 record, on rookie candidates rather than incumbents sure to win, with the lame won-lost records of Robert Kennedy and Humphrey.
-    n: '[[w.buchanan-greatest-comeback]], 99. Names: Nixon, Robert Kennedy, Humphrey. Check: the analysts and the days; Buchanan names none.'
-    tags: [name:nixon-richard-m, name:kennedy-robert-f, name:humphrey-hubert-h]
   - id: cal.1966-11.elections-1968-nixon-5
     when: Nov., after the election
     date: 1966-11
     at: after 1966-11-08
     place: new-york-city
     thread: elections-1968-nixon
-    c: 'Scores of new congressmen owe Nixon, and even losing candidates thank him for coming in. Tom Evans, by Buchanan''s account, to Buchanan: "I don''t think you''re going back to St. Louis."'
-    n: '[[w.buchanan-greatest-comeback]], 101. Made public: 2014 ([[w.buchanan-greatest-comeback]], 101). Names: Nixon, Evans, Buchanan.'
+    c: 'Losing candidates thank Nixon for coming in. Tom Evans, by Buchanan''s account, to Buchanan: "I don''t think you''re going back to St. Louis."'
+    n: '[[w.buchanan-greatest-comeback]], 101. The new congressmen''s debt to Nixon is Buchanan''s judgment, in the gloss. Made public: 2014 ([[w.buchanan-greatest-comeback]], 101). Names: Nixon, Evans, Buchanan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "Scores of new congressmen were in his debt. Even losing candidates were thanking him for coming in for them." ([[w.buchanan-greatest-comeback]], 101).'
     tags: [name:nixon-richard-m, name:tom-evans, name:buchanan-patrick-j, a:place:st-louis]
   - id: cal.1966-11.press-and-broadcasting-5
     when: Nov., after the election
@@ -14538,7 +14576,7 @@ entries:
     thread: press
     also: [elections-1968-nixon]
     c: 'Buchanan writes a 2,000-word "Nixon: GOP''s Big Winner in ''66"; Amberg runs it under his own byline on the front page of the *Globe-Democrat*''s Features section one weekend. Thousands of reprints go to columnists, reporters, editorial writers and party leaders; widely quoted, without attribution.'
-    n: '[[w.buchanan-greatest-comeback]], 101. Made public: 2014 ([[w.buchanan-greatest-comeback]], 101). Names: Buchanan, Amberg, Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 101. Made public: 2014 ([[w.buchanan-greatest-comeback]], 101). Check: which weekend; the Globe-Democrat''s Features section, November 1966. Names: Buchanan, Amberg, Nixon.'
     tags: [name:buchanan-patrick-j, name:richard-h-amberg, name:nixon-richard-m]
   - id: cal.1966-11.morocco
     when: Nov., early
@@ -14850,11 +14888,14 @@ entries:
     date: 1966-11
     thread: elections-1966
     also: [elections-1968-nixon, press]
-    perhaps:
-      - cal.1966-11.elections-1968-nixon-4
     c: Weaver, of the *New York Times*, calculates that 44 of 66 House candidates Nixon campaigned for won, against .448 for 319 Republicans without him; of 86 candidates he helped, 59 won, .686; Democrats helped by Edward Kennedy won at .397, by Robert Kennedy .391.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 170; [[w.ambrose-nixon]], vol. 2, 100. [[w.wicker-one-of-us]], 287 (Weaver''s count: 44 of 66 House candidates, 59 of 86 candidates). Names: Weaver, Nixon, Edward Kennedy, Robert Kennedy.'
-    tags: [name:warren-weaver-jr, name:nixon-richard-m, name:kennedy-edward-m, name:kennedy-robert-f]
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "Analysts were comparing his won-lost record in 1966, where Nixon focused on rookie candidates and not incumbents who had survived 1964 and were sure to win, with the lame won-lost records of Bobby Kennedy and Hubert Humphrey." ([[w.buchanan-greatest-comeback]], 99).'
+    tags: [name:warren-weaver-jr, name:nixon-richard-m, name:kennedy-edward-m, name:kennedy-robert-f, name:humphrey-hubert-h]
+    aliases: [cal.1966-11.elections-1968-nixon-4]
   - id: cal.1966-11.elections-1968-nixon-6
     when: Nov.
     date: 1966-11
@@ -14964,3 +15005,25 @@ entries:
     c: Hornig is named to chair the interagency committee on the technological gap with Europe.
     n: '[FRUS 1964–68, XXXIV, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v34/d11) (n.2). Made public: FRUS 1964–68, XXXIV (1999). Names: Hornig. Check: the place.'
     tags: [name:hornig-donald-f]
+  - id: cal.1966.elections-1968-nixon-20
+    when: Nov., after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    thread: elections-1968-nixon
+    also: [press]
+    c: Buchanan, pressed by Ohio newsmen about Governor Rhodes, says at Nixon's instruction that Rhodes would be on any short list for Vice President and should have been on the covers of *Newsweek* and *Time* with Rockefeller, Reagan and Romney, having won as impressive a victory and brought in new Republican House members.
+    n: '[[w.buchanan-greatest-comeback]], 216. Names: Buchanan, Nixon, Rhodes, Rockefeller, Reagan, Romney.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:rhodes-james-a, name:rockefeller-nelson, name:reagan-ronald, name:romney-george-w, a:place:ohio]
+  - id: cal.1966.press-2
+    when: Nov.–Feb. 1967
+    date: 1966-11
+    at: after 1966-11-08
+    thread: press
+    also: [elections-1968-nixon]
+    c: From the election into February, letters signed by Nixon thank publishers, editorial editors, columnists and reporters for coverage of the campaign; many local newsmen outside the big cities write Nixon private encouragement.
+    n: '[[w.buchanan-greatest-comeback]], 104. Made public: 2014 ([[w.buchanan-greatest-comeback]], 104). Names: Nixon, Buchanan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "Beneath the gaze of the national press, we were seeding the ground of what we would come to call Middle America." ([[w.buchanan-greatest-comeback]], 104).'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j]

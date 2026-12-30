@@ -8828,8 +8828,10 @@ entries:
     place: california
     thread: elections-1962
     also: [republican-party, california]
+    follows:
+      - cal.1962-06.elections-1962-3
     c: California. At midnight at Henry Salvatori's house Nixon and Shell meet; Shell agrees to endorse Nixon, but the bitterness lasts, and late in the race conservatives start a write-in for Shell.
-    n: '[[w.rarick-california-rising]], 235 and n. 19. Names: Salvatori, Nixon, Shell. Check: the day ("two weeks" after June 5).'
+    n: '[[w.rarick-california-rising]], 235 and n. 19. The order: after [[cal.1962-06.elections-1962-3]], the demands come before the agreement ([[w.buchanan-greatest-comeback]], 12). Names: Salvatori, Nixon, Shell. Check: the day ("two weeks" after June 5).'
     tags: [ok:fields-time, state:ca, name:henry-salvatori, name:nixon-richard-m, name:shell-joseph-c, a:place:california]
     time_zone: America/Los_Angeles
   - id: cal.1962-06-19.africa-algeria-morocco-5
@@ -14605,9 +14607,17 @@ entries:
     date: 1962-06
     place: st-louis
     thread: press
-    c: Buchanan, by his account, arrives at the *St. Louis Globe-Democrat* from the Columbia Journalism School. By August he is on its editorial page.
-    n: '[[w.buchanan-greatest-comeback]], 24. Names: Buchanan.'
-    tags: [name:buchanan-patrick-j, a:place:columbia]
+    also: [conservative-movement]
+    c: Buchanan, by his account, arrives at the *St. Louis Globe-Democrat* from the Columbia Journalism School. By August he is on its editorial page.{1} Soon *Human Events* and Loeb's Manchester *Union Leader* reprint his editorials.{2} He spends three years writing on city, county and State issues and Kennedy's and Johnson's domestic policies, his main interest the Cold War.{3}
+    n: '[[w.buchanan-greatest-comeback]], 24; [[w.buchanan-greatest-comeback]], 196; [[w.buchanan-greatest-comeback]], 188. Names: Buchanan, Loeb.'
+    src:
+      c: d4f650ae
+      rows:
+        - 'w.buchanan-greatest-comeback 24: 1'
+        - 'w.buchanan-greatest-comeback 196: 2'
+        - 'w.buchanan-greatest-comeback 188: 3'
+    tags: [name:buchanan-patrick-j, a:place:columbia, name:william-loeb, ok:fields-place]
+    aliases: [cal.1962.press-and-broadcasting-4]
   - id: cal.1962-06.soviet-union
     when: June
     date: 1962-06
@@ -14827,3 +14837,20 @@ entries:
     also: [transition-and-staff]
     c: The interdepartmental committee on foreign economic policy, meeting regularly until late June, recesses, expecting to resume in the fall; it stays inactive six months.
     n: '[FRUS 1961–63, IX, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v09/d5) (the editorial note). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-07-31.trade]]. Check: the place.'
+  - id: cal.1962.elections-1962-12
+    when: June, after the 5th
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    c: Senator Kuchel (R), named to Nixon's seat by Governor Warren, refuses to endorse Nixon for governor.
+    n: '[[w.buchanan-greatest-comeback]], 12, 147. Check: the day; the page puts it after the June primary, and it may be later in the campaign. Names: Kuchel, Nixon. Check: the day.'
+    tags: [name:kuchel-thomas-h, name:nixon-richard-m]
+  - id: cal.1962.elections-1962-13
+    when: June, after the 5th
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    also: [california]
+    c: 'Governor Brown: Nixon wants to "double-park in Sacramento" before running again for President.'
+    n: '[[w.buchanan-greatest-comeback]], 12. Check: the day; the page puts it after the June primary, and it may be later in the campaign. Names: Brown, Nixon. Check: the day.'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, ok:fields-place, a:place:sacramento]

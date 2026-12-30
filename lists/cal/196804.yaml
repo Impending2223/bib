@@ -1962,8 +1962,9 @@ entries:
     place: indianapolis
     thread: robert-kennedy-campaign
     also: [king]
-    follows: [cal.1968-04-04.robert-kennedy]
-    c: 'Invoking the ancient Greeks, Kennedy urges an effort to "tame the savageness of men and to make gentle the life of this world" and calls for a "prayer for our country and our people."'
+    follows:
+      - cal.1968-04-04.robert-kennedy
+    c: Invoking the ancient Greeks, Kennedy urges an effort to "tame the savageness of men and to make gentle the life of this world" and calls for a "prayer for our country and our people."
     n: '[[w.black-richard-m-nixon]], 523. Names: Robert Kennedy.'
     tags: [name:kennedy-robert-f]
   - id: cal.1968-04-04.civil-disorders
@@ -9765,25 +9766,31 @@ entries:
         - 'Buchanan (2014): Nixon was right; they never united, and when they were to break for Rockefeller only Shafer of Pennsylvania did ([[w.buchanan-greatest-comeback]], 233).'
     tags: [name:nixon-richard-m]
   - id: cal.1968-04.open-housing-3
-    when: Apr.
+    when: Apr., after the 10th
     date: 1968-04
+    at: after 1968-04-10
     thread: open-housing
     also: [elections-1968-nixon]
+    follows:
+      - cal.1968-04-11.open-housing
     c: 'Nixon on the Civil Rights Act of 1968: the bill carried the hopes of many decent Negroes and of leaders who counsel change through the law; to shut the door would have weakened them and armed "the black anarchists" against the moderates.'
-    n: '[[w.buchanan-greatest-comeback]], 243. Names: Nixon. Check: the day; Buchanan dates the signing Apr. 10 (the statute, Apr. 11).'
+    n: '[[w.buchanan-greatest-comeback]], 243. The order: after [[cal.1968-04-11.open-housing]], [[w.buchanan-greatest-comeback]], 243. Names: Nixon. Check: the day; Buchanan dates the signing Apr. 10 (the statute, Apr. 11).'
     gloss:
       title: Commentary
       text:
         - 'Buchanan (2014): though the bill may have contradicted what Nixon thought wise and would hurt among conservative Democrats, he backed it for solidarity with the movement and because he thought it right; a divisive issue Wallace could have used was off the table ([[w.buchanan-greatest-comeback]], 244).'
     tags: [name:nixon-richard-m]
   - id: cal.1968-04.elections-1968-nixon-9
-    when: Apr.
+    when: Apr., before the 19th
     date: 1968-04
+    at: before 1968-04-19
     thread: elections-1968-nixon
-    c: 'During a meeting of Nixon''s research and writing staff in the "Bible Building" on what to stress after King''s death, Rose Mary Woods buzzes; W. Clement Stone of Chicago pledges Nixon $500,000, the largest contribution Nixon had received.{1} Nixon: "He just gave us five hundred thousand dollars."{2}'
-    n: '[[w.buchanan-greatest-comeback]], 245. Names: Nixon, Stone, King, Woods. Buchanan writes that Stone "just gave" it. Check: the day.'
+    follows:
+      - cal.1968-04-04.king
+    c: Nixon's research and writing staff meet in the "Bible Building" on what to stress after King's death. Rose Mary Woods buzzes; after the call Nixon says that W. Clement Stone of Chicago "just gave us five hundred thousand dollars."{1} It is the largest contribution he has ever received.{2}
+    n: '[[w.buchanan-greatest-comeback]], 245. The order: after [[cal.1968-04-04.king]], [[w.buchanan-greatest-comeback]], 245. Names: Nixon, Stone, King, Woods. Buchanan writes that Stone "just gave" it. Check: the day. The line is set to the page, Buchanan, 245.'
     src:
-      c: 50f654b0
+      c: 63be5db2
       rows:
         - 'w.buchanan-greatest-comeback 245: 1, 2'
     gloss:
@@ -9806,8 +9813,9 @@ entries:
         - 'w.ambrose-nixon vol. 2, 150–51: 2'
     tags: [name:nixon-richard-m, name:king-martin-luther-jr, name:safire-william, name:garment-leonard, name:mitchell-john-n, a:place:key-biscayne]
   - id: cal.1968-04.civil-disorders
-    when: Apr.
+    when: Apr., after the 4th
     date: 1968-04
+    at: after 1968-04-04
     thread: civil-disorders
     also: [elections-1968-nixon]
     c: 'Greenspan to Nixon, one page: the riots'' "fundamental cause" is the moral sanction the "liberal" community gives Black Power militants; no moral case for violence in a free society; Robert Kennedy is cashing in on recent days, fostering white guilt and dodging whether violence is wrong: call him on it.'
@@ -10114,6 +10122,12 @@ entries:
     date: 1968-04
     at: after 1968-04-29
     thread: elections-1968-nixon
-    c: The Nixon camp's strategy is to encourage leading state figures who are not disposed to come out at once for Nixon to tie up their delegations, the thinking being that once Nixon has swept the primaries the favorite sons will fall in line. Some favorite sons, such as Senator John Tower of Texas, have been brought into the Nixon camp early.
-    n: '[[w.witcover-white-knight]], 206–07. Check: the month, from Agnew''s remarks of Apr. 30, where the page sets out the strategy (206). Names: Nixon, Tower.'
-    tags: [name:nixon-richard-m, name:tower-john-g]
+    c: The Nixon camp's strategy is to encourage leading state figures who are not disposed to come out at once for Nixon to tie up their delegations, the thinking being that once Nixon has swept the primaries the favorite sons will fall in line. Some favorite sons, such as Senator John Tower of Texas, have been brought into the Nixon camp early.{1} Nixon has declared that he will not challenge favorite-son governors, Romney in Michigan, Rockefeller in New York, Rhodes in Ohio or Reagan in California, seeking enough first-ballot delegates without alienating or humiliating any rival.{2}
+    n: '[[w.witcover-white-knight]], 206–07; [[w.buchanan-greatest-comeback]], 258. Check: the month, from Agnew''s remarks of Apr. 30, where the page sets out the strategy (206). Check: the date of the favorite-son policy; Buchanan states it of the Oregon stretch (258). Names: Nixon, Tower, Romney, Rockefeller, Rhodes, Reagan.'
+    src:
+      c: e3572894
+      rows:
+        - 'w.witcover-white-knight 206–07: 1'
+        - 'w.buchanan-greatest-comeback 258: 2'
+    tags: [name:nixon-richard-m, name:tower-john-g, name:romney-george-w, name:rockefeller-nelson, name:rhodes-james-a, name:reagan-ronald, ok:fields-place, a:place:michigan, a:place:new-york-city, a:place:ohio, a:place:california]
+    aliases: [cal.1968-05.elections-1968-republican-nomination-10]

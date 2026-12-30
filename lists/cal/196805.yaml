@@ -7114,8 +7114,8 @@ entries:
     date: '1968-05-28'
     thread: elections-1968-nixon
     also: [czechoslovakia]
-    c: 'Buchanan sends Nixon C. L. Sulzberger''s column that the French May uprising is the distraction for Moscow to "slap down the Czechs": it is hard to see the Soviet empire surviving such a challenge as Czechoslovakia''s.'
-    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Buchanan, Nixon, Sulzberger.'
+    c: 'Buchanan sends Nixon C. L. Sulzberger''s column warning that the May student uprising in Paris is the distraction to cover a Soviet move on the Czechs, with a cover memo: the chaos in France might well induce Moscow to "step in and slap down the Czechs," and it is hard to see how the Soviet empire in Eastern Europe can survive the kind of challenge the Czech revolution throws up to it.'
+    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Buchanan, Nixon, Sulzberger. The line is set to the page, Buchanan, 320.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sulzberger-c-l, ok:fields-place, a:place:moscow, a:polity:cs, a:polity:fr]
   - id: cal.1968-05-28.elections-1968-nixon-4
     when: May 28
@@ -7842,8 +7842,9 @@ entries:
     place: atlanta
     thread: elections-1968-nixon
     also: [republican-party]
-    follows: [cal.1968-05-31.elections-1968]
-    c: 'Tower and Thurmond promise to resist the Reagan forces.'
+    follows:
+      - cal.1968-05-31.elections-1968
+    c: Tower and Thurmond promise to resist the Reagan forces.
     n: '[[w.black-richard-m-nixon]], 526. Names: Tower, Thurmond, Reagan.'
     tags: [name:thurmond-strom, name:reagan-ronald, name:tower-john-g]
   - id: cal.1968-05.elections-1968
@@ -9035,19 +9036,21 @@ entries:
     date: 1968-05
     thread: press
     also: [elections-1968-nixon]
-    c: 'Ward Just in the *Washington Post*: the new Nixon has a sense of humor, detachment, "a new political style and, lo, there is a new man."'
-    n: '[[w.buchanan-greatest-comeback]], 195. Names: Just, Nixon.'
+    c: 'Ward Just in the *Washington Post*: "The new Nixon is a Nixon with a sense of humor, an attitude of detachment ... a new political style and, lo, there is a new man."'
+    n: '[[w.buchanan-greatest-comeback]], 195. Names: Just, Nixon. Check: the day, in the *Washington Post*, May 1968. The line is set to the page, Buchanan, 195.'
     tags: [name:just-ward, name:nixon-richard-m]
   - id: cal.1968-05.elections-1968-republican-nomination-7
-    when: May, late
+    when: May, after the 26th
     date: 1968-05
-    at: before 1968-05-21
+    at: after 1968-05-26
     thread: elections-1968-republican-nomination
     also: [elections-1968-nixon]
-    c: 'Hillings to Nixon and Mitchell, from a Reagan staff member: Reagan was upset that Rockefeller got him out of bed in New Orleans took unfair advantage, and "did not want to talk with Rockefeller"; Nancy Reagan utterly opposed to a Vice Presidential nomination; Reagan calls the office a great waste, showing clippings on Humphrey''s promised "influential role" turned out false.{1}'
-    n: '[[w.buchanan-greatest-comeback]], 236. Names: Hillings, Nixon, Mitchell, Reagan, Rockefeller, Nancy Reagan, Humphrey. Hillings'' memo speaks of New Orleans "last week." Check: the day.'
+    follows:
+      - cal.1968-05-20.elections-1968
+    c: 'Hillings tells Nixon and Mitchell, from a member of Reagan''s staff: Reagan is upset that Rockefeller got him out of bed in New Orleans, "did not want to talk with Rockefeller" and feels Rockefeller took unfair advantage; Nancy Reagan is utterly opposed to the Governor''s taking the Vice Presidential nomination; Reagan calls the office a great waste and shows clippings that Humphrey''s promised "influential role" had "turned out to be false."{1}'
+    n: '[[w.buchanan-greatest-comeback]], 236. The order: after [[cal.1968-05-20.elections-1968]], [[w.buchanan-greatest-comeback]], 236. Names: Hillings, Nixon, Mitchell, Reagan, Rockefeller, Nancy Reagan, Humphrey. Hillings'' memo speaks of New Orleans "last week." Check: the day. The line is set to the page, Buchanan, 236.'
     src:
-      c: 0f8c13f0
+      c: 65fabad1
       rows:
         - 'w.buchanan-greatest-comeback 236: 1'
     gloss:
@@ -9069,8 +9072,13 @@ entries:
     place: oregon
     thread: opinion
     also: [students, elections-1968-nixon]
-    c: 'An Oregon poll on campus protests: handled too harshly 2 percent, too easily 80; of students who seriously disrupt, use violence or invade buildings, forgive 2 percent, expel 37, the rest to disciplinary committees. On the riots after King''s death, seven in ten see legitimate grievances; a plurality want police to put them down decisively; Republicans two to one call restraint on force a mistake.'
-    n: '[[w.buchanan-greatest-comeback]], 256–57. Names: King. Check: the pollster and days.'
+    c: 'An Oregon poll on campus protests: handled too harshly 2 percent, too easily 80; of students who seriously disrupt, use violence or invade buildings, forgive 2 percent, expel 37, the rest to disciplinary committees. On the riots after King''s death, seven in ten see legitimate grievances; a plurality want police to put them down decisively; Republicans two to one call restraint on force a mistake.{1} A plurality of Democrats and independents agree that the restraint was a mistake.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 256–57; [[w.buchanan-greatest-comeback]], 257. Names: King. Check: the pollster and days.'
+    src:
+      c: 001bbc7a
+      rows:
+        - 'w.buchanan-greatest-comeback 256–57: 1'
+        - 'w.buchanan-greatest-comeback 257: 2'
     tags: [name:king-martin-luther-jr, a:place:oregon]
   - id: cal.1968-05.elections-1968-nixon-9
     when: May, early
@@ -9091,17 +9099,21 @@ entries:
     at: before 1968-05-01
     thread: students
     also: [elections-1968-nixon]
+    follows:
+      - cal.1968-04-30.students-columbia
     c: 'Nixon, a statement drafted by Buchanan on Columbia: the occupation a "national tragedy and a national disgrace," "the first major skirmish in a revolutionary struggle to seize the universities"; a university is where reason reigns and dissent is safeguarded; force and coercion are alien, and those who use them have no place. Some staffers think it far too strident.'
-    n: '[[w.buchanan-greatest-comeback]], 255–56. Names: Nixon, Buchanan. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 255–56. The order: after [[cal.1968-04-30.students-columbia]], [[w.buchanan-greatest-comeback]], 255. Names: Nixon, Buchanan. Check: the day.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-place, a:place:columbia]
   - id: cal.1968-05.students-2
-    when: May, late
+    when: May, by the end
     date: 1968-05
-    at: before 1968-05-21
+    at: before 1968-05-31
     thread: students
     also: [elections-1968-republican-nomination]
+    follows:
+      - cal.1968-05.students
     c: Rockefeller calls Nixon's attack on the Columbia radicals "unjust" and praises their "spirit of protest."
-    n: '[[w.buchanan-greatest-comeback]], 257. Names: Rockefeller, Nixon. Buchanan gives "by the end of May." Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 257. The order: after [[cal.1968-05.students]], [[w.buchanan-greatest-comeback]], 257. Names: Rockefeller, Nixon. Buchanan gives "by the end of May." Check: the day.'
     gloss:
       title: Commentary
       text:
@@ -9113,8 +9125,8 @@ entries:
     place: carson-city
     thread: elections-1968-nixon
     also: [press, elections-1968-republican-nomination]
-    c: 'Carson City. After a news conference with Governor Laxalt, James Clarity of the *New York Times* quotes Nixon: "I''ve already won the nomination, now I want to win the election." Nixon meant 1960; Rockefeller attacks him for arrogantly claiming the nomination locked up: the race "remains wide open."'
-    n: '[[w.buchanan-greatest-comeback]], 257–58. Names: Laxalt, Clarity, Nixon, Rockefeller. Check: the day.'
+    c: 'Carson City. After a news conference with Governor Laxalt, James Clarity of the *New York Times* quotes Nixon: "I''ve already won the nomination, now I want to win the election." Rockefeller attacks Nixon for claiming the nomination: whatever Nixon may claim, the race "remains wide open."'
+    n: '[[w.buchanan-greatest-comeback]], 257–58. Names: Laxalt, Clarity, Nixon, Rockefeller. Check: the day. The line is set to the page, Buchanan, 257–58.'
     gloss:
       title: Commentary
       text:
@@ -9126,10 +9138,12 @@ entries:
     place: oregon
     thread: press
     also: [elections-1968-nixon]
-    c: 'Eastern Oregon, midnight, the flight out after a day of campaigning: Nixon orders Buchanan to throw Clarity off the plane; Clarity, contrite, and Ellsworth, under the same order, agree that in South Dakota Clarity will ask and Nixon correct the record. Nixon then takes off, and at the South Dakota availability holds Clarity''s head "under water."{1} Clarity admits he "blew it."{2}'
-    n: '[[w.buchanan-greatest-comeback]], 258–59. Names: Nixon, Buchanan, Clarity, Ellsworth. Check: the day.'
+    follows:
+      - cal.1968-05.elections-1968-nixon-10
+    c: Eastern Oregon, the midnight flight out. Nixon orders Buchanan to throw Clarity off the plane. Clarity is contrite, admitting he "had blown it"; he agrees with Buchanan and Ellsworth, under the same order, to state at the South Dakota press availability what he had written and let Nixon correct it, and Nixon takes off.{1} There Nixon is far from magnanimous and lets the press know what a blunder Clarity made.{2}
+    n: '[[w.buchanan-greatest-comeback]], 258–59. The order: after [[cal.1968-05.elections-1968-nixon-10]], [[w.buchanan-greatest-comeback]], 258. Names: Nixon, Buchanan, Clarity, Ellsworth. Check: the day. The line is set to the page, Buchanan, 258–59.'
     src:
-      c: 60b01003
+      c: e7214ac7
       rows:
         - 'w.buchanan-greatest-comeback 258–59: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:james-clarity, name:ellsworth-robert, ok:fields-time, a:place:oregon, a:place:south-dakota]
@@ -9138,8 +9152,10 @@ entries:
     date: 1968-05
     place: south-dakota
     thread: press
+    follows:
+      - cal.1968-05.press-and-broadcasting-4
     c: 'South Dakota, late afternoon: Clarity plays bridge in the bar with Jayne Brumley, Don Irwin and Ward Just; while he is away they stack the deck so that he is dealt the perfect hand; he throws it down. Nixon and a few aides take the Lear to Key Biscayne; Clarity flies on to New York.'
-    n: '[[w.buchanan-greatest-comeback]], 259–60. Names: Irwin, Clarity, Brumley, Irwin, Just, Nixon. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 259–60. The order: after [[cal.1968-05.press-and-broadcasting-4]], [[w.buchanan-greatest-comeback]], 259. Names: Clarity, Brumley, Irwin, Just, Nixon. Check: the day.'
     tags: [name:james-clarity, name:jayne-brumley, name:irwin-donald-j, name:just-ward, name:nixon-richard-m, ok:fields-time, name:don-irwin, a:place:south-dakota, a:place:key-biscayne, a:place:new-york-city]
   - id: cal.1968-05.elections-1968-nixon-11
     when: May
@@ -9149,9 +9165,9 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 261. Names: Nixon, Buchanan, Rockefeller. Check: the day; Buchanan says "once."'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:rockefeller-nelson]
   - id: cal.1968-05.elections-1968-republican-nomination-9
-    when: May, late
+    when: May, about the 23rd
     date: 1968-05
-    at: before 1968-05-21
+    at: after 1968-05-21
     thread: elections-1968-republican-nomination
     c: Rockefeller calls Nixon a "carpetbagger" who "seems able to change his rhetoric as fast as he once changed his residence."
     n: '[[w.buchanan-greatest-comeback]], 267. Check: the second reader takes the "him" whom Rockefeller called a "carpetbagger" to be Robert Kennedy (267). Names: Rockefeller, Nixon. Buchanan gives two weeks before Robert Kennedy''s death. Check: the day.'
@@ -9170,24 +9186,20 @@ entries:
     place: washington
     thread: king-poor-peoples
     also: [press]
-    c: 'Washington: press reports of Resurrection City largely negative; Abernathy said to stay at a posh downtown hotel; girls camping out allegedly assaulted in their tents. Buchanan''s shuttle pilot tilts over the camp and many passengers laugh.'
-    n: '[[w.buchanan-greatest-comeback]], 273. Names: Abernathy, Buchanan. Buchanan''s account. Check: the days.'
-    tags: [name:abernathy-ralph-david, name:buchanan-patrick-j, a:place:washington]
-  - id: cal.1968-05.elections-1968-republican-nomination-10
-    when: May
-    date: 1968-05
-    thread: elections-1968-republican-nomination
-    also: [elections-1968-nixon]
-    c: 'Nixon, a policy of not challenging favorite sons, Romney in Michigan, Rockefeller in New York, Rhodes in Ohio, Reagan in California: the campaign seeks enough first-ballot delegates without alienating or humiliating any rival.'
-    n: '[[w.buchanan-greatest-comeback]], 258. Names: Nixon, Romney, Rockefeller, Rhodes, Reagan. Buchanan states it of the Oregon stretch. Check: the date of the policy.'
-    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:rhodes-james-a, name:reagan-ronald, ok:fields-place, a:place:michigan, a:place:new-york-city, a:place:ohio, a:place:california]
+    c: On a shuttle from New York to Washington, the pilot tilts the plane coming down the Potomac so that all can see Resurrection City. Many of the passengers break out laughing, Buchanan writes.
+    n: '[[w.buchanan-greatest-comeback]], 273. Names: Buchanan. Buchanan''s account. Check: the days. The line is set to the page, Buchanan, 273.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): the press reports of Resurrection City were largely negative; Abernathy was said to be staying at a posh downtown hotel while conditions there deteriorated, and girls camping out were allegedly being assaulted in their tents ([[w.buchanan-greatest-comeback]], 273).'
+    tags: [name:buchanan-patrick-j, a:place:washington]
   - id: cal.1968-05.elections-1968-nixon-12
     when: May, early
     date: 1968-05
     at: before 1968-05-01
     thread: elections-1968-nixon
-    c: 'A staff mutiny: Glenn Olds, brought in by Garment, asserts authority over research and writing, talks of "doubling and tripling" it and of Cabinet posts; four staffers to Buchanan, and Buchanan to Nixon: they would walk. They want Greenspan as director. Nixon to Mitchell: Olds to personnel projects, Garment out of research. Greenspan takes domestic policy research.'
-    n: '[[w.buchanan-greatest-comeback]], 251–52. Names: Olds, Buchanan, Nixon, Greenspan, Mitchell, Garment.'
+    c: 'Glenn Olds, brought in by Garment, asserts authority over research and writing and talks of "doubling and tripling" the staff and of Cabinet posts. Four staffers come to Buchanan, who tells Nixon they will walk if Olds is put in charge; they want Greenspan as director. Nixon writes to Mitchell: Olds to personnel projects, Garment out of research. Greenspan takes domestic policy research.'
+    n: '[[w.buchanan-greatest-comeback]], 251–52. Names: Olds, Buchanan, Nixon, Greenspan, Mitchell, Garment. The line is set to the page, Buchanan, 251–52.'
     tags: [name:glenn-olds, name:buchanan-patrick-j, name:nixon-richard-m, name:greenspan-alan, name:mitchell-john-n, name:garment-leonard, ok:fields-place]
   - id: cal.1968-05.elections-1968-nixon-13
     when: May
@@ -9235,9 +9247,9 @@ entries:
     date: 1968-05
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
-    c: In May the conservatives in writing and research begin to argue that Reagan may be the sine qua non; Whalen, Huston, Allen, Bell and Phillips judge the campaign must fight Wallace for Texas, Florida, the upper South and Catholic Democrats.
-    n: '[[w.buchanan-greatest-comeback]], 294–95, 304. Made public: 2014 ([[w.buchanan-greatest-comeback]], 294–95, 304). Names: Reagan, Whalen, Huston, Allen, Bell, Phillips, Wallace.'
-    tags: [name:reagan-ronald, name:whalen-richard-j, name:huston-tom-charles, name:allen-richard-v, name:jeffrey-bell, name:phillips-kevin-p, name:wallace-george-c, ok:fields-place, a:place:texas, a:place:florida]
+    c: The conservatives in Nixon's writing and research shops begin to argue that Reagan on the ticket may be the sine qua non of winning.
+    n: '[[w.buchanan-greatest-comeback]], 304. Made public: 2014 ([[w.buchanan-greatest-comeback]], 304). Names: Reagan. The line is set to the page, Buchanan, 294–95.'
+    tags: [name:reagan-ronald, ok:fields-place, a:place:texas, a:place:florida]
   - id: cal.1968-05.students-3
     when: May, a month after
     date: 1968-05

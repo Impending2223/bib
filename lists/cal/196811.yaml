@@ -1184,8 +1184,8 @@ entries:
     thread: elections-1968-nixon
     also: [press]
     part_of: cal.1968-11-04.elections-1968-nixon-3
-    c: 'The telethon: Roger Ailes, 28, produces it, limping from a parachute jump; offstage Buchanan rewrites the phoned-in questions, orders them and sends them to Wilkinson, Social Security asked twice an hour; Nixon does not know them beforehand.'
-    n: '[[w.buchanan-greatest-comeback]], 360–61. Made public: 2014 ([[w.buchanan-greatest-comeback]], 360–61). Names: Roger Ailes, Buchanan, Wilkinson, Nixon.'
+    c: 'The telethon: Roger Ailes, 28, produces it, limping from a parachute jump; offstage Buchanan rewrites the phoned-in questions, orders them and sends them to Wilkinson, Nixon having said he wants Social Security asked twice each hour; Nixon does not know them beforehand.'
+    n: '[[w.buchanan-greatest-comeback]], 360–61. Made public: 2014 ([[w.buchanan-greatest-comeback]], 360–61). Names: Roger Ailes, Buchanan, Wilkinson, Nixon. The line is set to the page, Buchanan, 360–61.'
     tags: [name:ailes-roger, name:buchanan-patrick-j, name:wilkinson-charles-b, name:nixon-richard-m, ok:fields-place]
   - id: cal.1968-11-04.elections-1968-nixon-7
     when: Nov. 4
@@ -1284,8 +1284,9 @@ entries:
     date: '1968-11-05'
     thread: elections-1968
     also: [electoral-college]
-    follows: [cal.1968-11-05.elections-1968]
-    c: 'Some 62 percent of those of voting age take part.'
+    follows:
+      - cal.1968-11-05.elections-1968
+    c: Some 62 percent of those of voting age take part.
     n: '[[w.black-richard-m-nixon]], 559.'
   - id: cal.1968-11-05.specials
     when: Nov. 5
@@ -2132,9 +2133,14 @@ entries:
     date: '1968-11-05'
     place: illinois
     thread: elections-1968
-    c: Illinois. Nixon's poll watching, organized by Nichols, a former FBI agent; Republican counties hold back their totals against Daley in Cook County, then are told to "let 'em go."
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 454 n.. Names: Nixon, Nichols, Daley.'
-    tags: [name:nixon-richard-m, name:lou-nichols, name:daley-richard-j, a:place:illinois]
+    c: Illinois. Nixon's poll watching, organized by Nichols, a former FBI agent; Republican counties hold back their totals against Daley in Cook County, then are told to "let 'em go."{1} Buchanan's side is told that friends in DuPage County, remembering 1960, are holding out Republican votes so that Daley will not know how many he needs; Rose Woods's brother, a former FBI agent, is sheriff of Cook County, and before the election reports had hundreds of FBI agents flooding into Chicago; how much of this is true, Buchanan writes, he is unsure.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 454 n.. [[w.buchanan-greatest-comeback]], 364. Names: Nixon, Nichols, Daley, Buchanan, Rose Woods, Joe Woods.'
+    src:
+      c: d87ad403
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 454 n.: 1'
+        - 'w.buchanan-greatest-comeback 364: 2'
+    tags: [name:nixon-richard-m, name:lou-nichols, name:daley-richard-j, a:place:illinois, name:buchanan-patrick-j, name:woods-rose-mary, name:joe-woods]
   - id: cal.1968-11-05.elections-1968-wallace-2
     when: Nov. 5–6
     date: '1968-11-05'
@@ -2224,8 +2230,9 @@ entries:
     date: '1968-11-05'
     place: new-york
     thread: elections-1968-nixon
-    follows: [cal.1968-11-05.elections-1968-nixon-11]
-    c: 'At 2:30 a.m. Nixon sends for Haldeman, Mitchell, Finch and Chotiner, but does not come out to meet them until three, while the networks and large newspapers still call the election a toss-up.'
+    follows:
+      - cal.1968-11-05.elections-1968-nixon-11
+    c: At 2:30 a.m. Nixon sends for Haldeman, Mitchell, Finch and Chotiner, but does not come out to meet them until three, while the networks and large newspapers still call the election a toss-up.
     n: '[[w.black-richard-m-nixon]], 557. Names: Nixon, Haldeman, Mitchell, Finch, Chotiner.'
     tags: [name:nixon-richard-m, name:haldeman-h-r, name:mitchell-john-n, name:finch-robert-h, name:chotiner-murray-m]
   - id: cal.1968-11-05.elections-1968-6-2
@@ -2300,7 +2307,7 @@ entries:
       - key-biscayne
     thread: transition-and-staff
     also: [elections-1968]
-    c: 'Evening.{1} Nixon flies from New York to Key Biscayne, stopping in Washington to call on Eisenhower at Walter Reed;{2} to Smathers''s house, rented.{3} On an Air Force jet late in the afternoon; the rented house is a three-bedroom bungalow on Biscayne Bay next to Rebozo''s. The first night Nixon sleeps nine hours straight.{4} Johnson, swallowing his disappointment, offers a presidential aircraft for the flight;{6} aboard, away from the press, as Julie recalls, "they turned to each other," embraced, and her father swung her mother around in a pirouette.{7}'
+    c: Evening.{1} Nixon flies from New York to Key Biscayne, stopping in Washington to call on Eisenhower at Walter Reed;{2} to Smathers's house, rented.{3} On an Air Force jet late in the afternoon; the rented house is a three-bedroom bungalow on Biscayne Bay next to Rebozo's. The first night Nixon sleeps nine hours straight.{4} Johnson, swallowing his disappointment, offers a presidential aircraft for the flight;{6} aboard, away from the press, as Julie recalls, "they turned to each other," embraced, and her father swung her mother around in a pirouette.{7}
     cut_from:
       '6': '5'
       '7': '5'
@@ -2323,11 +2330,11 @@ entries:
   - id: cal.1968-11-06.transition-and-staff-2
     when: Nov. 6
     date: '1968-11-06'
-    place:
     thread: transition-and-staff
     also: [elections-1968]
-    follows: [cal.1968-11-06.transition-and-staff]
-    c: 'For the first time the Secret Service and the national press are with the Nixons in strength, and privacy is harder than ever.'
+    follows:
+      - cal.1968-11-06.transition-and-staff
+    c: For the first time the Secret Service and the national press are with the Nixons in strength, and privacy is harder than ever.
     n: '[[w.black-richard-m-nixon]], 560. Names: Nixon.'
     tags: [name:nixon-richard-m]
   - id: cal.1968-11-06.vietnam-paris-2
@@ -2680,9 +2687,9 @@ entries:
     date: '1968-11-06'
     place: new-york-city
     thread: elections-1968
-    c: New York. Fed up with Chicago's holdout, Mitchell telephones Mike Wallace at CBS to demand that Daley throw in his votes; Daley, short of what Humphrey needs, throws them in. By Buchanan's account DuPage County friends had held back Republican votes so that Daley could not learn how many he needed; before the election, reports had hundreds of FBI agents flooding Chicago. Rose Woods's brother, a former FBI agent, is sheriff of Cook County. By 3 a.m. Ohio, Missouri and California look to be Nixon's, and Illinois is not needed.
-    n: '[[w.buchanan-greatest-comeback]], 364. Made public: 2014 ([[w.buchanan-greatest-comeback]], 364). Names: Nixon, Mitchell, Mike Wallace, Daley, Humphrey, Buchanan. Check: whether Daley released returns at Mitchell''s call.'
-    tags: [name:mitchell-john-n, name:mike-wallace, name:daley-richard-j, name:humphrey-hubert-h, name:buchanan-patrick-j, name:nixon-richard-m, ok:fields-time, a:place:new-york-city, a:place:chicago, a:place:ohio, a:place:missouri, a:place:california, a:place:illinois]
+    c: New York. By 3 a.m. Ohio, Missouri and California appear to be going to Nixon, who does not need Illinois. Early Wednesday, fed up with Chicago's holdout, Mitchell telephones Mike Wallace at CBS to demand that Daley throw in his votes; Daley, short of what Humphrey needs, throws them in.
+    n: '[[w.buchanan-greatest-comeback]], 364. Made public: 2014 ([[w.buchanan-greatest-comeback]], 364). Names: Nixon, Mitchell, Mike Wallace, Daley, Humphrey. Check: whether Daley released returns at Mitchell''s call. The line is set to the page, Buchanan, 364.'
+    tags: [name:mitchell-john-n, name:mike-wallace, name:daley-richard-j, name:humphrey-hubert-h, name:nixon-richard-m, ok:fields-time]
   - id: cal.1968-11-06.elections-1968-nixon
     when: Nov. 6, about 5 a.m.
     date: '1968-11-06'
@@ -5340,14 +5347,15 @@ entries:
     date: 1968-11
     thread: republican-party
     also: [elections-1968]
-    c: 'The *Ripon Forum*, November, Kilberg''s letter: "Richard Nixon is a progressive": his support of civil rights, his "clear and original domestic program," his call to reexamine collective security, no ties to the failed policies in Vietnam.'
-    n: '[[w.kabaservice-rule-and-ruin]], 245. To check: William J. Kilberg, letter, *Ripon Forum* 4:11 (November 1968), 21–22 (cited by [[w.kabaservice-rule-and-ruin]], 245 n.101). Names: Kilberg, Nixon.'
+    c: 'The *Ripon Forum*, November, Kilberg''s letter: "Richard Nixon is a progressive": his support of civil rights, his "clear and original domestic program," his call to reexamine collective security, no ties to the failed policies in Vietnam.{1} By Buchanan''s account it defends Agnew as a progressive on civil rights who enacted the first open-housing law south of the Mason-Dixon Line and championed gun control and a graduated income tax, a law-and-order liberal; many of Kilberg''s Ripon colleagues are deserting the ticket.{2}'
+    n: '[[w.kabaservice-rule-and-ruin]], 245; [[w.buchanan-greatest-comeback]], 319. To check: William J. Kilberg, letter, *Ripon Forum* 4:11 (November 1968), 21–22 (cited by [[w.kabaservice-rule-and-ruin]], 245 n.101). Names: Kilberg, Nixon, Buchanan, Agnew.'
     src:
-      c: c78860da
+      c: 886c04a5
       rows:
-        - 'w.kabaservice-rule-and-ruin 245: all'
-        - 'via w.kabaservice-rule-and-ruin 245 n.101: all'
-    tags: [name:kilberg-william-j, name:nixon-richard-m]
+        - 'w.kabaservice-rule-and-ruin 245: 1'
+        - 'via w.kabaservice-rule-and-ruin 245 n.101: 1'
+        - 'w.buchanan-greatest-comeback 319: 2'
+    tags: [name:kilberg-william-j, name:nixon-richard-m, name:buchanan-patrick-j, name:agnew-spiro-t]
   - id: cal.1968-11.transition-and-staff-2
     when: Nov., a few days after the election
     date: 1968-11

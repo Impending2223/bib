@@ -33,8 +33,9 @@ entries:
     date: 1967-10
     thread: elections-1968
     also: [china, vietnam]
-    follows: [cal.1967-10.elections-1968]
-    c: 'Nixon predicts American victory in South Vietnam reasonably soon; proposes a wider successor to SEATO, perhaps reaching "even" India, and an end to Japan''s constitutional limits on arms; a new relationship with China once its leaders "turn their energies inward rather than outward," without instant recognition of Peking.'
+    follows:
+      - cal.1967-10.elections-1968
+    c: Nixon predicts American victory in South Vietnam reasonably soon; proposes a wider successor to SEATO, perhaps reaching "even" India, and an end to Japan's constitutional limits on arms; a new relationship with China once its leaders "turn their energies inward rather than outward," without instant recognition of Peking.
     n: '[[w.black-richard-m-nixon]], 499. Names: Nixon.'
     tags: [name:nixon-richard-m]
   - id: cal.1967-10-01.opinion
@@ -4849,10 +4850,10 @@ entries:
     date: '1967-10-23'
     thread: elections-1968-nixon
     also: [draft, war-opposition]
-    c: 'Buchanan, who came round by 1966 to Nixon calling for an end to the draft, as the war ends, to Nixon: time the volunteer-army statement with care, or it will be said Nixon gives the Pentagon demonstrators the means to avoid service. Nixon: "Ike thinks so"; Eisenhower, consulted, dislikes the idea.{1} Buchanan: the volunteer army was one of the Pentagon peaceniks'' major gripes.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 147–48, 376. Made public: 2014 ([[w.buchanan-greatest-comeback]], 147–48). Names: Buchanan, Nixon, Eisenhower.'
+    c: 'Buchanan, who has recommended that Nixon come out for ending the draft only as the war ends, to Nixon: time and write the volunteer-army statement with care, or it will be said that Nixon gives the Pentagon demonstrators the means to avoid service, and the campaign''s own position be lost. Nixon writes back, "Ike thinks so"; Eisenhower, consulted, dislikes the idea.{1} Buchanan: the draft was one of the antiwar peaceniks'' major gripes at that demonstration.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 147–48, 376. Made public: 2014 ([[w.buchanan-greatest-comeback]], 147–48). Names: Buchanan, Nixon, Eisenhower. The line is set to the page, Buchanan, 147–48.'
     src:
-      c: 6e178cb1
+      c: 6658c498
       rows:
         - 'w.buchanan-greatest-comeback 147–48, 376: 1, 2'
     gloss:
@@ -7236,7 +7237,8 @@ entries:
     date: 1967-10
     thread: elections-1968-nixon
     also: [civil-disorders, press]
-    follows: [cal.1967.elections-1968-nixon-2]
+    follows:
+      - cal.1967.elections-1968-nixon-2
     c: 'In speeches Nixon says the United States has become "the most lawless and violent nation in the history of free peoples": "Far from becoming a Great Society, we are becoming a lawless society."'
     n: '[[w.black-richard-m-nixon]], 502. Names: Nixon.'
     tags: [name:nixon-richard-m]
@@ -7613,10 +7615,12 @@ entries:
   - id: cal.1967-10.elections-1968-nixon-8
     when: Oct., early
     date: 1967-10
+    at: before 1967-10-01
     place: los-angeles
     thread: elections-1968-nixon
     also: [press]
-    follows: [cal.1967-10.elections-1968-nixon-6]
+    follows:
+      - cal.1967-10.elections-1968-nixon-6
     c: 'Their last exchange was two years before, as she faced an operation: to Nixon''s "Don''t give up" she sat up with a great effort and answered, "Richard, don''t you give up."'
     n: '[[w.black-richard-m-nixon]], 503. Names: Nixon, Hannah Nixon.'
     tags: [name:nixon-richard-m]
@@ -7628,3 +7632,24 @@ entries:
     c: 'Wicker, in a *Times* column: the chance that the party repudiates Johnson next year for Robert Kennedy discounted; that Johnson will withdraw, his health good, about as likely as that Rusk will turn dove, Nixon stop running or Hoover retire.'
     n: '[[w.wicker-one-of-us]], 294. Names: Wicker, Johnson, Kennedy, Rusk, Nixon, Hoover.'
     tags: [name:wicker-tom, name:johnson-lyndon-b, name:rusk-dean, name:nixon-richard-m, name:hoover-j-edgar, ok:fields-place, name:kennedy-robert-f]
+  - id: cal.1967.elections-1968-13
+    when: Oct., after the 20th
+    date: 1967-10
+    at: after 1967-10-20
+    thread: elections-1968
+    also: [press]
+    follows:
+      - cal.1967-10.press-and-broadcasting-3
+    c: 'Reagan, at a press conference, on Pearson: three presidents have called him a "liar"; "He''s better with a pencil on [outhouse] walls."'
+    n: '[[w.buchanan-greatest-comeback]], 144. Names: Reagan, Pearson. Check: the day.'
+    tags: [name:reagan-ronald, name:pearson-drew]
+  - id: cal.1967.elections-1968-nixon-13
+    when: Oct., after the 20th
+    date: 1967-10
+    at: after 1967-10-20
+    thread: elections-1968-nixon
+    follows:
+      - cal.1967-10.press-and-broadcasting-3
+    c: 'Woods writes Nofziger that Buchanan is to answer any reporter: "Mr. Nixon never dignifies a Pearson column with comment." Buchanan concludes that Reagan will not enter the primaries, Romney the only opponent, and that Rockefeller cannot declare until Romney collapses.'
+    n: '[[w.buchanan-greatest-comeback]], 144. Made public: 2014 ([[w.buchanan-greatest-comeback]], 144). Names: Woods, Nofziger, Buchanan, Nixon, Pearson, Reagan, Romney, Rockefeller.'
+    tags: [name:woods-rose-mary, name:lyn-nofziger, name:buchanan-patrick-j, name:nixon-richard-m, name:pearson-drew, name:reagan-ronald, name:romney-george-w, name:rockefeller-nelson]

@@ -1,0 +1,787 @@
+patch: b18-buchanan-years-sonnet
+by: b18-buchanan-years (Sonnet reader), Dec. 29, 2026
+ops:
+- add-words:
+    id: cal.1961.elections-1962-4
+    after: end
+    words: She had traveled Nixon's 1960 campaign from the Vice President's office and after the defeat joined others of the staff in California.
+    item: '[[w.buchanan-greatest-comeback]], 113'
+- add-words:
+    id: cal.1961.elections-1962-6
+    after: end
+    words: Shell declares before Nixon and paints him as after a base for a second run for President.
+    item: '[[w.buchanan-greatest-comeback]], 11'
+- add-words:
+    id: cal.1960.elections-1960-nixon-36
+    after: end
+    words: 'Out of office, told by Mazo of hearing that he had not wanted to campaign, Eisenhower explodes: "I wanted to get in there, get my gloves off"; and of Nixon, the best qualified for President, "and he''ll never make it."'
+    item: '[[w.buchanan-greatest-comeback]], 157'
+- add-words:
+    id: cal.1962-06.press-and-broadcasting
+    after: end
+    words: Soon *Human Events* and Loeb's Manchester *Union Leader* reprint his editorials.
+    item: '[[w.buchanan-greatest-comeback]], 196'
+- add-words:
+    id: cal.1962-06.press-and-broadcasting
+    after: end
+    words: He spends three years writing on city, county and State issues and Kennedy's and Johnson's domestic policies, his main interest the Cold War.
+    item: '[[w.buchanan-greatest-comeback]], 188'
+- edit:
+    id: cal.1960.elections-1960-5
+    base: 8ee3a5b8
+    set:
+      when: 1960, the campaign
+      at: before 1960-11-08
+- edit:
+    id: cal.1961.congo-2
+    base: 5a774c3a
+    kind: reword
+    set:
+      when: Feb. or after
+      at: after 1961-02-13
+      c: Moscow names a university for the murdered Lumumba.
+      date: 1961-02
+- edit:
+    id: cal.1962.elections-1962-14
+    base: edbda553
+    set:
+      when: 1962, before the June primary
+      at: before 1962-06-05
+- edit:
+    id: cal.1963.elections-1964-2
+    base: 9a4f311e
+    set:
+      when: 1963, as 1964 approaches
+      at: after 1963-09-01
+- edit:
+    id: cal.1964.elections-1964-goldwater-2
+    base: 65011a4f
+    kind: correct
+    set:
+      when: 1964, the campaign
+      at: before 1964-11-03
+      c: Rockefeller refuses to put on a Goldwater button offered to him.
+      n: '[[w.buchanan-greatest-comeback]], 40. What conservatives thought of him, by Buchanan (40), is moved to Commentary. Names: Rockefeller, Goldwater, Nixon.'
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): to conservatives Rockefeller was now dead, a rich man''s son who had stiffed Nixon and deserted Goldwater ([[w.buchanan-greatest-comeback]], 40).'
+- edit:
+    id: cal.1964.elections-1964-goldwater-3
+    base: 18e1dc7f
+    set:
+      when: 1964, the fall campaign
+      at: before 1964-11-03
+- edit:
+    id: cal.1964-11-03.elections-1964
+    base: bf8f49ba
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Black (2007): it was foreordained that after the campaign Eisenhower would be back in retirement, Goldwater would return to the Senate, never to rise again in presidential terms, Miller to Lockport and Rockefeller to fester in New York with his party''s resentments, and Nixon would be Mr. Republican; after four years of racial frictions and Vietnam, the Democrats would have to do more than pretend Johnson was the Marlboro Man as guardian of Camelot ([[w.black-richard-m-nixon]], 465). The campaign was not exciting: Johnson campaigned at a stately pace, Humphrey the nightly news highlight; Goldwater was a stolid speaker of uncompromising integrity, a symbol rather than the vibrant leader of his movement, and never narrowed Johnson''s lead; there were no debates (468–469).'
+        - 'Tom Wicker later: when the storm had passed it was Nixon who bobbed to the surface, like Ishmael on Queequeg''s coffin ([[w.farrell-richard-nixon]], 317).'
+        - 'Tom Wicker, as Buchanan quotes him: "From the coming disaster, like Ishmael floating on his coffin, Richard Nixon only ''would escape alone to tell thee''—not, in his case, of past tragedy, but of future triumph" ([[w.buchanan-greatest-comeback]], 18).'
+        - 'Buchanan (2014): in 1965 the party was at its nadir and Nixon written off as a chronic loser, in what columnists and authors called "The Party That Lost Its Head" ([[w.buchanan-greatest-comeback]], 19).'
+        - 'Victor Navasky, as Buchanan quotes him: "You can''t have voted for Richard Nixon and be a member of the New York intellectual establishment" ([[w.buchanan-greatest-comeback]], 20).'
+- edit:
+    id: cal.1966-08.elections-1968-nixon
+    base: acdb0225
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): when Wallace and Goldwater ran on "law and order" in 1964, the phrase "was said to be code for racism"; by 1966 violent crime had doubled and a backlash had arisen, law and order seen as "the indispensable preconditions of a civilized society" ([[w.buchanan-greatest-comeback]], 55).'
+- add-words:
+    id: cal.1966.elections-1966-10
+    after: end
+    words: Johnson has boasted, while the 89th Congress enacts his Great Society bills, that it is "my Congress."
+    item: '[[w.buchanan-greatest-comeback]], 79'
+- follows:
+    id: cal.1966.elections-1966-10
+    remove:
+    - cal.1965.congress
+    why: cal.1965.congress is folded into this entry
+- edit:
+    id: cal.1965.vietnam
+    base: 2d778c87
+    set:
+      when: Nov.
+      date: 1965-11
+- check:
+    id: cal.1965.vietnam
+    text: 'Check: the month is that of Romney''s visit to Vietnam by the public record (November 1965); Buchanan gives the year.'
+- add-words:
+    id: cal.1966-01.elections-1968-nixon
+    after: end
+    words: 'He works nights on the back mail as "Aide to Mr. Nixon," and his daily "Memo to RN" notes come back scribbled on. Nixon, bored with law, talks two to four hours on foreign policy, politics and people: practicing it for life, "I would be mentally dead in two years and physically dead in four." A senior partner being puzzled at being addressed, Woods tells him to wear a jacket and speak to partners only when spoken to.'
+    item: '[[w.buchanan-greatest-comeback]], 35'
+- add-words:
+    id: cal.1966-03.conservative-movement-2
+    after: end
+    words: Nixon's staff then courts conservative columnists, Kilpatrick, Kirk, Holmes Alexander, William White, Trohan, Edwards, Chamberlain, Drummond, Moley, Henry Taylor, Lawrence, Wilson, Considine, Thimmesch, Lasky and de Toledano among them, and grants their interview requests.
+    item: '[[w.buchanan-greatest-comeback]], 44–45'
+- add-words:
+    id: cal.1966-03.elections-1968-2
+    after: end
+    words: Nixon sends Roberts a note on it, mentioning the photograph of Angie Dickinson in flesh-colored pantyhose among its pages.
+    item: '[[w.buchanan-greatest-comeback]], 44'
+- add-words:
+    id: cal.1966-01.elections-1966
+    after: end
+    words: From their first talks Nixon tells Buchanan that unless the party's base in Congress and the legislatures is restored before 1968 the nomination is almost not worth having; in 1966 he puts leaders in his debt, though his appearance, he says, can only bring a crowd, money and the press.
+    item: '[[w.buchanan-greatest-comeback]], 9, 56'
+- add-words:
+    id: cal.1966-01.elections-1968-nixon-3
+    after: end
+    words: Nixon considers hiring one; at the office the student says he must first be satisfied with Nixon's views on academic freedom; Nixon expounds them, then tells Buchanan alone he never wants to see him again.
+    item: '[[w.buchanan-greatest-comeback]], 49'
+- add-words:
+    id: cal.1966.elections-1968-nixon-9
+    after: end
+    words: Before questions Nixon shuts himself away, sometimes two days, studies Buchanan's briefing book, notes on each page, and decides for himself how to deliver the answers.
+    item: '[[w.buchanan-greatest-comeback]], 361–62'
+- edit:
+    id: cal.1966.elections-1968-nixon-10
+    base: e495fcad
+    set:
+      when: 1966, early
+      at: before 1966-07
+- edit:
+    id: cal.1966.elections-1968-nixon-11
+    base: d2a400ce
+    set:
+      when: Sept. or after
+      at: after 1966-09-01
+      date: 1966-09
+- edit:
+    id: cal.1966.conservative-movement
+    base: 963d9a5d
+    kind: reword
+    set:
+      c: 'By Buchanan''s account: lunch, his first with McWhorter, who has fought the New Right in the Young Republicans, ends nearly in shouting; Nixon''s staff of 1960 and 1962 have not forgiven the Right for what it did to him.'
+- edit:
+    id: cal.1966.elections-1966-4
+    base: 57e36a17
+    kind: correct
+    set:
+      c: 'Nixon puts immense importance on advance work: men in each district days ahead, no empty seats, every important leader to shake his hand. One night at Ontario, Calif., a hall for hundreds holds eighty, and Nixon chews out the advance men; one, under the pressure, breaks down and disappears, found, Buchanan is told, in a Las Vegas hotel with a woman.'
+      n: '[[w.buchanan-greatest-comeback]], 61–62. Made public: 2014 ([[w.buchanan-greatest-comeback]], 61–62). The last sentence, on 1968, is moved to Commentary, being Buchanan''s of 2014 (62). Names: Nixon, Buchanan.'
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): some advance men and old friends whose ties to Nixon went back years would fail to make the cut in 1968 ([[w.buchanan-greatest-comeback]], 62).'
+- edit:
+    id: cal.1966.elections-1966-5
+    base: 960cc2a3
+    set:
+      when: 1966, after May 6
+      at: after 1966-05-06
+- check:
+    id: cal.1966.elections-1966-5
+    text: 'Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read.'
+- edit:
+    id: cal.1966.elections-1966-6
+    base: f4d3396b
+    set:
+      when: 1966, after May 6
+      at: after 1966-05-06
+- check:
+    id: cal.1966.elections-1966-6
+    text: 'Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read.'
+- edit:
+    id: cal.1966.elections-1966-7
+    base: 3565b8f8
+    set:
+      when: 1966, after May 6
+      at: after 1966-05-06
+- check:
+    id: cal.1966.elections-1966-7
+    text: 'Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read.'
+- edit:
+    id: cal.1966.elections-1966-8
+    base: b1ec48ff
+    set:
+      when: 1966, after May 6
+      at: after 1966-05-06
+- check:
+    id: cal.1966.elections-1966-8
+    text: 'Check: the day; Buchanan, 67, goes on to Fort Smith from the Mississippi visit ([[cal.1966-05.republican-party]]); no other source for the May stop read.'
+- follows:
+    id: cal.1966.elections-1966-6
+    add:
+    - cal.1966.elections-1966-5
+    basis: the order of Buchanan's narrative ([[w.buchanan-greatest-comeback]], 67–70)
+- follows:
+    id: cal.1966.elections-1966-7
+    add:
+    - cal.1966.elections-1966-6
+    basis: the order of Buchanan's narrative ([[w.buchanan-greatest-comeback]], 67–70)
+- follows:
+    id: cal.1966.elections-1966-8
+    add:
+    - cal.1966.elections-1966-7
+    basis: the order of Buchanan's narrative ([[w.buchanan-greatest-comeback]], 67–70)
+- edit:
+    id: cal.1966-11-03.elections-1966
+    base: 8db9f1d0
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014), of the questions Nixon asked and the administration never answered: Ambassador Goldberg had said the United States would accept a coalition government with the Viet Cong ([[w.buchanan-greatest-comeback]], 94).'
+- edit:
+    id: cal.1966.press
+    base: 3a5fc55e
+    set:
+      when: Nov. 10
+      date: '1966-11-10'
+    unset:
+    - at
+- follows:
+    id: cal.1966-11-10.elections-1966-2
+    add:
+    - cal.1966.press
+- edit:
+    id: cal.1966.elections-1966-16
+    base: e9b8e366
+    set:
+      when: 1966, the fall campaign
+      at: before 1966-11-08
+- edit:
+    id: cal.1966.elections-1966-14
+    base: 36e349f3
+    set:
+      when: Aug. 2
+      date: '1966-08-02'
+      n: '[[w.buchanan-greatest-comeback]], 203. The day: the Kansas primary ([[cal.1966-08-02.governors-ks]]). Names: Ellsworth, James Pearson.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1966.elections-1968-nixon-20
+    base: 0dc1da99
+    set:
+      when: Nov., after the 8th
+      at: after 1966-11-08
+      date: 1966-11
+- edit:
+    id: cal.1966.robert-kennedy
+    base: 9189db54
+    set:
+      when: Dec., after the 10th
+      date: 1966-12
+      at: after 1966-12-10
+- perhaps:
+    id: cal.1966.robert-kennedy
+    add:
+    - cal.1966-12-14.press-and-broadcasting
+- add-words:
+    id: cal.1967-11.elections-1968-8
+    after: end
+    words: In his letters he has pressed that Reagan's entry may split the conservatives and open the way to Rockefeller or Romney.
+    item: '[[w.buchanan-greatest-comeback]], 45'
+- edit:
+    id: cal.1967.elections-1968-2
+    base: 1aaeb3ad
+    set:
+      when: Nov., after the 28th
+      date: 1967-11
+      at: after 1967-11-28
+- edit:
+    id: cal.1967.elections-1968-3
+    base: 0366de84
+    set:
+      when: Nov., after the 28th
+      date: 1967-11
+      at: after 1967-11-28
+- follows:
+    id: cal.1967.elections-1968-3
+    add:
+    - cal.1967.elections-1968-2
+- add-words:
+    id: cal.1967-01.press-and-broadcasting
+    after: end
+    words: 'Buchanan sends Nixon the column, "about the roughest job I have seen done on Romney''s speech." Nixon writes back: "You should see what he writes about mine. You might see him in D.C. one day. He''s an interesting character."'
+    item: '[[w.buchanan-greatest-comeback]], 106'
+- edit:
+    id: cal.1968-02-28.elections-1968
+    base: 9595961f
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Farrell (2017): Nixon appeared to have clinched the nomination before a single vote was cast, unless Rockefeller and Reagan joined in a stop-Nixon alliance ([[w.farrell-richard-nixon]], 326).'
+        - 'Buchanan (2014): Romney''s "brutal treatment" in the press went on almost without a break until Romney left the race; his son Mitt, turning twenty, was in France as a Mormon missionary through the winter and spring of 1967 ([[w.buchanan-greatest-comeback]], 108–09).'
+- edit:
+    id: cal.1967.elections-1968-nixon-5
+    base: dc926426
+    kind: correct
+    set:
+      when: July 24
+      date: '1967-07-24'
+      c: 'Buchanan to Nixon, after months of reports of leaks and of nothing done in the Washington office: McCoy, nineteen, to head Youth for Nixon, has no money or experience and the youth side nothing; put Huston on it evenings; "predictable and predicted."{1} Nixon on it: the office "must be a disaster (5 days to get a letter typed)"; "Better get Huston or Timmons to work." Of an analysis by Huston, Nixon: possibly an "organizational genius."{2}'
+      n: '[[w.buchanan-greatest-comeback]], 110–11, 373. The memorandum, reproduced at 373 with Nixon''s note on it, gives the day; the book, 111, prints "This office". Made public: 2014 ([[w.buchanan-greatest-comeback]], 110–11). Names: Nixon, Buchanan, Huston, Timmons, McCoy.'
+    unset:
+    - at
+- add-words:
+    id: cal.1967-08-17.elections-1968
+    after: end
+    words: Percy, six months in the Senate, has made a splash with a program of private investment in housing for the urban poor, and urges an All-Asian conference on Vietnam that U Thant should call.
+    item: '[[w.buchanan-greatest-comeback]], 129–30'
+- add-words:
+    id: cal.1967-03-18.congo
+    after: end
+    words: Tshombe's sentence is for treason, in his absence.
+    item: '[[w.buchanan-greatest-comeback]], 179'
+- edit:
+    id: cal.1967.elections-1968-nixon-9
+    base: 74e09a2a
+    set:
+      when: Aug., after the riots
+      date: 1967-08
+    unset:
+    - at
+- edit:
+    id: cal.1967.king
+    base: 62f4d111
+    set:
+      when: Apr., after the 4th
+      at: after 1967-04-04
+      date: 1967-04
+- edit:
+    id: cal.1967.civil-disorders
+    base: 180c5072
+    set:
+      when: July, after the riots
+      at: after 1967-07-27
+      date: 1967-07
+- add-words:
+    id: cal.1967.civil-disorders
+    after: end
+    words: In a single-page memorandum Greenspan puts the riots' fundamental cause in the "moral sanction given to the Black Power militants by the 'liberal' community."
+    item: '[[w.buchanan-greatest-comeback]], 250'
+- edit:
+    id: cal.1967.court
+    base: ce49c9e3
+    kind: correct
+    set:
+      when: June 12
+      date: '1967-06-12'
+      c: The Supreme Court dismisses as moot the appeal in *Jacobs v. New York*, on the film *Flaming Creatures*; Warren and Douglas dissent, and Fortas would reverse the convictions.
+      n: '[*Jacobs v. New York*, 388 U.S. 431](https://www.law.cornell.edu/supremecourt/text/388/431) (June 12, 1967). [[w.buchanan-greatest-comeback]], 278. The opinion settles the day and the votes: Brennan would affirm, and only Fortas would reverse; Buchanan has Fortas alone holding the film not obscene. Names: Fortas, Warren, Douglas, Brennan.'
+    settles:
+    - 'Check: the day, and the holding and vote against the reports.'
+    - Buchanan gives the year by the case alone.
+- names:
+    id: cal.1967.court
+    add: []
+    tags:
+    - name:warren-earl
+    - name:douglas-william-o
+    - name:brennan-william-j-jr
+- add-words:
+    id: cal.1967-04-17.democratic-party
+    after: end
+    words: 'Humphrey has walked arm in arm with Maddox, who barred Negroes from his Pickrick restaurant with pick handles: "I am happy to be in the presence of a good Democrat"; "The Democratic Party is like a big house. There''s room for all of us."'
+    item: '[[w.buchanan-greatest-comeback]], 298'
+- check:
+    id: cal.1967-04-17.democratic-party
+    text: 'Check: Buchanan, 298, gives no day or place for the walk and the words; joined here as one Georgia visit.'
+- add-words:
+    id: cal.1968-06-10.elections-1968-2
+    after: end
+    words: Nixon's three major writers, Price, Buchanan and Whalen, all come off editorial pages.
+    item: '[[w.buchanan-greatest-comeback]], 155'
+- add-words:
+    id: cal.1968-02.elections-1968-nixon-4
+    after: end
+    words: Under it the campaign, its media staff versed in 1960's mistakes, puts bought and free television over the writing press and attacks only Johnson, Humphrey and Robert Kennedy; a mail operation shows officeholders the worst attacks on Nixon; rivals behind him seem to reopen the wounds of 1964.
+    item: '[[w.buchanan-greatest-comeback]], 199–212'
+- edit:
+    id: cal.1968-02.elections-1968-nixon-4
+    base: bcd102ec
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): Nixon''s 1968 campaign was the first of the modern campaigns ([[w.buchanan-greatest-comeback]], 201).'
+- add-words:
+    id: cal.1968-06.elections-1968-nixon-3
+    after: end
+    words: Buchanan urges Nixon to treat Wallace with the respect the press denies him and, asked whether Wallace is a racist, to answer that Wallace admits believing in segregation and "I oppose segregation," so that his voters find Nixon more acceptable on leaving him.
+    item: '[[w.buchanan-greatest-comeback]], 296'
+- edit:
+    id: cal.1968-06.elections-1968-nixon-3
+    base: e8366337
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): some in the press called respect for Wallace an immoral Southern strategy, yet did not object when Humphrey walked arm in arm with Lester Maddox ([[w.buchanan-greatest-comeback]], 298).'
+- add-words:
+    id: cal.1968-10-17.elections-1968-2
+    after: end
+    words: 'In it Nixon is quoted on Wallace: the vote not entirely racist; many of the 21 percent, 15 million, weighing him are union members and white-collar people concerned about law and order and lost respect abroad, issues Wallace hits "very effectively," if simplistically.'
+    item: '[[w.buchanan-greatest-comeback]], 296'
+- add-words:
+    id: cal.1968-06.elections-1968-nixon-4
+    after: end
+    words: Against a deep divide in the staff, all loyal and arguing constantly, he would crack Roosevelt's coalition with the Republican center, conservatives, Northern Catholic ethnics and Southern Protestants.
+    item: '[[w.buchanan-greatest-comeback]], 293'
+- edit:
+    id: cal.1968.press
+    base: 8535608f
+    set:
+      when: Feb.–May
+      date: 1968-02
+      at: after 1968-02-01
+- edit:
+    id: cal.1968.court-fortas
+    base: c87d10c9
+    kind: correct
+    set:
+      when: 1968, before Oct. 1
+      at: before 1968-10
+      c: Thurmond's office invites Senators to a closed room to see *Flaming Creatures*, a film whose convictions Fortas alone of the Justices voted to reverse, in *Jacobs v. New York*; Senator after Senator watches and leaves shaken to vote against him. Buchanan tells Fentress of *Time* the "Fortas Film Festival" will nail the coffin shut, "No attribution."
+      n: '[[w.buchanan-greatest-comeback]], 278. The vote: [*Jacobs v. New York*, 388 U.S. 431](https://www.law.cornell.edu/supremecourt/text/388/431). See [[cal.1967.court]]. Names: Thurmond, Fortas, Buchanan, Fentress. Buchanan gives no day; the Senate''s hearings were under way. Check: the month.'
+- edit:
+    id: cal.1968.elections-1968-nixon-23
+    base: 3d1112a1
+    set:
+      when: Feb.–early Mar.
+      date: 1968-02
+    unset:
+    - at
+- edit:
+    id: cal.1968.elections-1968-nixon-24
+    base: c48d4e0e
+    set:
+      when: July, after the 10th
+      at: after 1968-07-10
+      date: 1968-07
+- edit:
+    id: cal.1968.elections-1968-nixon-27
+    base: 4f9fe241
+    set:
+      when: June or after
+      at: after 1968-06-01
+      date: 1968-06
+- edit:
+    id: cal.1968.elections-1968-wallace
+    base: e3fd57b5
+    set:
+      when: 1968, by July
+      at: before 1968-08
+- edit:
+    id: cal.1969.kenya
+    base: b5ed2f43
+    kind: correct
+    set:
+      when: July 5
+      date: '1969-07-05'
+      c: Mboya is assassinated in Nairobi; suspicion falls on associates of Kenyatta, Mboya being a rising rival for the presidency. Obama Sr., with him just before, testifies at the killer's trial.
+      n: '[[w.buchanan-greatest-comeback]], 179. Check: the days of the trial and of Obama''s account. The day: the public record (July 5, 1969). Names: Mboya, Kenyatta, Obama.'
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): Obama would later say he had been the target of a hit-and-run incident because of his testimony ([[w.buchanan-greatest-comeback]], 179).'
+    settles:
+    - 'Check: the month; the second reader dates the death July.'
+- edit:
+    id: cal.1969.court
+    base: a97d8a7c
+    kind: reword
+    set:
+      when: May 14
+      date: '1969-05-14'
+      c: Fortas resigns from the Supreme Court amid a scandal.
+      n: '[[w.buchanan-greatest-comeback]], 278. Names: Fortas. Buchanan gives no day; May 14, 1969, is the public record.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1969.civil-rights-the-executive
+    base: b3809f5f
+    set:
+      when: 1969, early
+      at: before 1969-07
+- edit:
+    id: cal.1969.broadcasting
+    base: 57d7a3bc
+    kind: correct
+    set:
+      when: Nov. 13–20
+      date: '1969-11-13'
+      c: Agnew attacks the television networks, in a speech Buchanan writes and Nixon edits, and the national press.
+      n: '[[w.buchanan-greatest-comeback]], 14, 367. Names: Agnew, Buchanan, Nixon. Check: the days; by the public record, the networks Nov. 13 at Des Moines, the press Nov. 20 at Montgomery.'
+    settles:
+    - 'Check: the day.'
+- names:
+    id: cal.1969.broadcasting
+    add: []
+    tags:
+    - name:buchanan-patrick-j
+    - name:nixon-richard-m
+- add-words:
+    id: cal.1970-01-11.nigeria
+    after: end
+    words: The war has taken a million lives.
+    item: '[[w.buchanan-greatest-comeback]], 180'
+- edit:
+    id: cal.1970-01-11.nigeria
+    base: bdabfe8e
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): the Ibo were dragged "bleeding and broken" back into Nigeria ([[w.buchanan-greatest-comeback]], 180).'
+- check:
+    id: cal.1970-01-11.nigeria
+    text: 'Check: the dead (Buchanan, 180, a million).'
+- check:
+    id: cal.1963.elections-1964-3
+    text: 'Check: the day; the page gives the year alone.'
+- check:
+    id: cal.1966.republican-party
+    text: 'Check: the day; the page and the calendar give nothing narrower than the year.'
+- check:
+    id: cal.1967.press-and-broadcasting-6
+    text: 'Check: the day; the page gives the year alone and no dated entry fixes it.'
+- check:
+    id: cal.1967.press-and-broadcasting-7
+    text: 'Check: the day; the page gives the year alone and no dated entry fixes it.'
+- check:
+    id: cal.1966.elections-1968-nixon-4
+    text: 'Check: the day; the page dates the habit from their first trips and no trip in the calendar fixes it.'
+- check:
+    id: cal.1966.press-and-broadcasting-4
+    text: 'Check: the day; the page gives the year alone.'
+- check:
+    id: cal.1967.elections-1968-nixon-34
+    text: 'Check: the day of Gavin''s letter; the page gives the year alone.'
+- edit:
+    id: cal.1966.elections-1968-nixon-3
+    base: 1e8790d2
+    kind: correct
+    set:
+      c: 'Nixon writes on Buchanan''s answer to Whitaker''s advice: "Excellent analysis. I have always shared this view — clearly apart from the politics I don''t happen to believe in this ''liberal'' crap!", the last words scratched out. By Whitaker''s later account, on a plane to a fund-raiser Nixon lectures him: the far right "really don''t give a damn about people and the voters sense that," yet no Republican can stray too far from them.{1} On the plate the scratched words read "that ''liberal'' crap."{2}'
+      n: '[[w.buchanan-greatest-comeback]], plates after 120, 33–34. Made public: 2014 ([[w.buchanan-greatest-comeback]], 33–34). The plates, after 120, give the scratched words; the second quotation of the sentence is cut to the one word that differs. Names: Nixon, Buchanan, Whitaker.'
+- edit:
+    id: cal.1967.elections-1968-nixon-21
+    base: d92f2a2f
+    set:
+      when: 1967, before New Hampshire
+- check:
+    id: cal.1966.conservative-movement-2
+    text: 'Check: the date of Buckley''s syndicated column, late 1966.'
+- check:
+    id: cal.1966.conservative-movement-3
+    text: 'Check: the issue of *National Review* with Rusher''s piece, summer 1966.'
+- check:
+    id: cal.1967.elections-1968-4
+    text: 'Check: the date of Sperling''s article, in the *Christian Science Monitor*, early 1967.'
+- check:
+    id: cal.1967.elections-1968-5
+    text: 'Check: the issue of *Newsweek*, early 1967.'
+- check:
+    id: cal.1967.elections-1968-6
+    text: 'Check: the date of O''Neill''s article, in the Baltimore *Sun*, early 1967.'
+- check:
+    id: cal.1967.elections-1968-8
+    text: 'Check: the issue of *Forbes* with the column, early 1967.'
+- check:
+    id: cal.1967.press-and-broadcasting-5
+    text: 'Check: the dates of Kraft''s columns, 1967.'
+- check:
+    id: cal.1968.elections-1968-3
+    text: 'Check: the day Humphrey''s text was released, in the North Dakota and national press, September and October 1968.'
+- check:
+    id: cal.1968.elections-1968-nixon-5
+    text: 'Check: the day of Nixon''s note; it follows the reply to Humphrey''s North Dakota text.'
+- check:
+    id: cal.1962.elections-1962-12
+    text: 'Check: the day; the page puts it after the June primary, and it may be later in the campaign.'
+- check:
+    id: cal.1962.elections-1962-13
+    text: 'Check: the day; the page puts it after the June primary, and it may be later in the campaign.'
+- check:
+    id: cal.1967.civil-disorders
+    text: 'Check: the month; the memorandum follows the July riots and may be later.'
+- edit:
+    id: cal.1962.elections-1962-12
+    base: 06568c5f
+    set:
+      when: June, after the 5th
+      date: 1962-06
+- edit:
+    id: cal.1962.elections-1962-13
+    base: a53908c0
+    set:
+      when: June, after the 5th
+      date: 1962-06
+- edit:
+    id: cal.1967.elections-1968-13
+    base: 2f7c4d44
+    set:
+      when: Oct., after the 20th
+      date: 1967-10
+- edit:
+    id: cal.1967.elections-1968-nixon-13
+    base: b3168baa
+    set:
+      when: Oct., after the 20th
+      date: 1967-10
+- edit:
+    id: cal.1967.elections-1968-nixon-14
+    base: 873d8039
+    set:
+      when: Nov., after the 20th
+      date: 1967-11
+- edit:
+    id: cal.1967.elections-1968-nixon-18
+    base: 104e0545
+    set:
+      when: Nov., after the 27th
+      date: 1967-11
+- edit:
+    id: cal.1966.press-2
+    base: 0c95d568
+    set:
+      when: Nov.–Feb. 1967
+      date: 1966-11
+- edit:
+    id: cal.1966.elections-1960
+    base: aa362857
+    set:
+      when: Sept., by the 9th
+      date: 1966-09
+      at: before 1966-09-09
+- edit:
+    id: cal.1969.press-world
+    base: 29ee6e65
+    set:
+      when: May 5
+      date: '1969-05-05'
+      n: '[[w.buchanan-greatest-comeback]], 203. The day: the announcement of May 5, as the papers of May 6 reported it (Wikipedia, "1969 Pulitzer Prize"). Names: Adams.'
+- check:
+    id: cal.1969.press-world
+    text: 'Check: the day against the *New York Times* of May 6, 1969.'
+- check:
+    id: cal.1966.elections-1966-5
+    text: 'Check: the month; May 7 and 8 would put the Evansville stop on a Sunday.'
+- check:
+    id: cal.1966.elections-1966-6
+    text: 'Check: the month; May 7 and 8 would put the Evansville stop on a Sunday.'
+- check:
+    id: cal.1966.elections-1966-7
+    text: 'Check: the month; May 7 and 8 would put the Evansville stop on a Sunday.'
+- check:
+    id: cal.1966.elections-1966-8
+    text: 'Check: the month; May 7 and 8 would put the Evansville stop on a Sunday.'
+- add-words:
+    id: cal.1966-09.elections-1966-3
+    after: end
+    words: Sears, at Nixon, Mudge by 1965, took a Georgetown law degree after Notre Dame, which he finished in 1960 at twenty.
+    item: '[[w.buchanan-greatest-comeback]], 59'
+- names:
+    id: cal.1962-06.press-and-broadcasting
+    add:
+    - Loeb
+    tags:
+    - name:william-loeb
+- names:
+    id: cal.1966-03.conservative-movement-2
+    add:
+    - Kilpatrick
+    - Kirk
+    - Alexander
+    - White
+    - Trohan
+    - Edwards
+    - Chamberlain
+    - Drummond
+    - Moley
+    - Taylor
+    - Lawrence
+    - Wilson
+    - Considine
+    - Thimmesch
+    - Lasky
+    - Toledano
+    tags:
+    - name:james-j-kilpatrick
+    - name:russell-kirk
+    - name:holmes-alexander
+    - name:william-s-white
+    - name:walter-trohan
+    - name:willard-edwards
+    - name:john-chamberlain
+    - name:drummond-roscoe
+    - name:raymond-moley
+    - name:taylor-henry-j
+    - name:lawrence-david
+    - name:richard-wilson
+    - name:bob-considine
+    - name:nick-thimmesch
+    - name:lasky-victor
+    - name:ralph-de-toledano
+- names:
+    id: cal.1966-03.elections-1968-2
+    add:
+    - Dickinson
+    tags:
+    - name:angie-dickinson
+- names:
+    id: cal.1967-01.press-and-broadcasting
+    add:
+    - Buchanan
+    - Nixon
+    tags:
+    - name:buchanan-patrick-j
+    - name:nixon-richard-m
+- names:
+    id: cal.1967-08-17.elections-1968
+    add:
+    - U Thant
+    tags:
+    - name:u-thant
+- names:
+    id: cal.1967-03-18.congo
+    add:
+    - Mobutu
+    tags:
+    - name:mobutu-joseph-d
+- names:
+    id: cal.1967-04-17.democratic-party
+    add:
+    - Wallace
+    - Nixon
+    tags:
+    - name:nixon-richard-m
+- names:
+    id: cal.1968-02.elections-1968-nixon-4
+    add:
+    - Johnson
+    - Humphrey
+    - Robert Kennedy
+    - Romney
+    - Rockefeller
+    - Reagan
+    tags:
+    - name:johnson-lyndon-b
+    - name:humphrey-hubert-h
+    - name:kennedy-robert-f
+    - name:romney-george-w
+    - name:rockefeller-nelson
+    - name:reagan-ronald
+- names:
+    id: cal.1968-10-17.elections-1968-2
+    add:
+    - Wallace
+    tags:
+    - name:wallace-george-c
+- names:
+    id: cal.1968-06.elections-1968-nixon-4
+    add:
+    - Franklin Roosevelt
+    tags:
+    - name:franklin-d-roosevelt

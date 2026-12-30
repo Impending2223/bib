@@ -1804,9 +1804,15 @@ entries:
     place: cleveland
     thread: elections-1968-nixon
     also: [civil-rights-organizations]
-    c: 'The New Jersey ACLU charges Nixon with taking part in discrimination against Negroes and Jews at Baltusrol and asks the Justice Department to investigate. Nixon in Cleveland: the club does not discriminate, has Jewish members, and his guests included Jews and Negroes; members should vote within to integrate and bring guests; there are no Negroes in it.'
-    n: '[[w.buchanan-greatest-comeback]], 283–84. Names: Nixon. Buchanan dates it two days after July 8. Check: the day of the Cleveland answers.'
-    tags: [name:nixon-richard-m, a:place:new-jersey, a:place:cleveland]
+    c: 'Nixon in Cleveland: the club does not discriminate, has Jewish members, and his guests included Jews and Negroes; members should vote within to integrate and bring guests; there are no Negroes in it.{1} He asks the press to apply a single standard and have every Presidential candidate list all his clubs and his policy; the block is "the color line," not religion; he brings people as guests and will use his influence on membership votes, and trusts Humphrey, Rockefeller and McCarthy would do the same.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 283–84; [[w.buchanan-greatest-comeback]], 284–85. Names: Nixon, Humphrey, Rockefeller, McCarthy. Buchanan dates it two days after July 8. Check: the day of the Cleveland answers.'
+    src:
+      c: 19edf828
+      rows:
+        - 'w.buchanan-greatest-comeback 283–84: 1'
+        - 'w.buchanan-greatest-comeback 284–85: 2'
+    tags: [name:nixon-richard-m, a:place:new-jersey, a:place:cleveland, name:humphrey-hubert-h, name:rockefeller-nelson, name:mccarthy-eugene-j]
+    aliases: [cal.1968-07.elections-1968-nixon-11]
   - id: cal.1968-07-10.france-2
     when: July 10
     date: '1968-07-10'
@@ -1832,6 +1838,18 @@ entries:
     c: 'The New York office proposes to Hoover that Carmichael be made to seem a CIA informer: a carbon copy of an informant report to the CIA left in a black nationalist friend''s car, and informants told he is an agent, to spread the rumor through large Negro communities.'
     n: 'SAC, New York, to Director, July 10, 1968 (excerpt in facsimile, [[w.churchill-cointelpro-papers]], 128). [[w.churchill-cointelpro-papers]], 126, 128. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover, Carmichael.'
     tags: [name:hoover-j-edgar, name:carmichael-stokely, a:place:new-york-city]
+  - id: cal.1968-07-10.civil-rights-organizations
+    when: July 10
+    date: '1968-07-10'
+    thread: civil-rights-organizations
+    also: [elections-1968-nixon]
+    c: The New Jersey ACLU charges Nixon with taking part in discrimination against Negroes and Jews at Baltusrol and asks the Justice Department to investigate.{1}
+    n: '[[w.buchanan-greatest-comeback]], 283–84. See [[cal.1968-07-10.elections-1968-nixon]]. Names: Nixon.'
+    src:
+      c: 751aaba4
+      rows:
+        - 'w.buchanan-greatest-comeback 283–84: 1'
+    tags: [name:nixon-richard-m]
   - id: cal.1968-07-11.court
     when: July 11
     date: '1968-07-11'
@@ -2345,10 +2363,10 @@ entries:
     date: '1968-07-12'
     thread: press
     also: [elections-1968-nixon]
-    c: 'Roscoe Drummond: Nixon supporters know only Nixon can beat Nixon; they fault his "flying Pueblo" on a military charter released from Soviet airspace, his agreement that a "lame duck" Johnson should not name a Chief Justice, and his sweeping blast at Columbia''s protesters, not showing awareness of student grievances.{1} Drummond: "the only man who can defeat Nixon is Nixon himself"; Nixon sides with Republican senators, not Dirksen.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 278–79. Names: Drummond, Nixon, Johnson.'
+    c: 'Roscoe Drummond: Nixon supporters "are aware that the only man who can defeat Nixon is Nixon himself," and shudder when he seems to speak hastily off the morning headlines.{1} They fault his calling a "flying Pueblo" a military charter that intruded into Soviet airspace and was released after forty-eight hours; his agreeing with Republican senators, not Dirksen, that a "lame duck" Johnson should not name a Chief Justice; and his sweeping blast at Columbia''s protesters, not showing awareness of student grievances.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 278–79. Names: Drummond, Nixon, Johnson. The line is set to the page, Buchanan, 278–79.'
     src:
-      c: 3ec0066e
+      c: 35db5f95
       rows:
         - 'w.buchanan-greatest-comeback 278–79: 1, 2'
     tags: [name:drummond-roscoe, name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place, a:place:pueblo, a:place:columbia, a:polity:ussr]
@@ -2356,8 +2374,8 @@ entries:
     when: July 12
     date: '1968-07-12'
     thread: elections-1968-nixon
-    c: 'Bell to Buchanan, having read Phillips''s book: hardly anyone in the country knows more of national voting patterns down to county level.'
-    n: '[[w.buchanan-greatest-comeback]], 282–83. Names: Bell, Buchanan, Phillips.'
+    c: 'Bell to Buchanan, having read Phillips''s book: in grasp of national voting patterns and issue identification, right down to county level, "I doubt if anybody in the country knows more."'
+    n: '[[w.buchanan-greatest-comeback]], 282–83. Names: Bell, Buchanan, Phillips. The line is set to the page, Buchanan, 282–83.'
     tags: [name:jeffrey-bell, name:buchanan-patrick-j, name:phillips-kevin-p]
   - id: cal.1968-07-12.greece
     when: July 12
@@ -2493,13 +2511,15 @@ entries:
     date: '1968-07-13'
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
-    c: 'Buchanan to Nixon: talk of losing without the Negro and Jewish vote is "a pile of crap"; win the Wallace Protestants and Humphrey Catholics; the Catholic vote is two and a half times the Negro, eight times the Jewish, and easier; from 27 to 35 percent of Catholics equals 20 points of the black vote or 60 of the Jewish.{1} "We have let ourselves be sold a bill of goods"; the Wallace Protestants and the Humphrey Catholics "have half of our victory each." Huston finds the memo too raw.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 283–87. Names: Buchanan, Nixon, Wallace, Humphrey.'
+    c: 'Buchanan to Nixon: talk of losing without the Negro and Jewish vote is "a pile of crap"; win the Wallace Protestants and Humphrey Catholics; the Catholic vote is two and a half times the Negro, eight times the Jewish, and easier; from 27 to 35 percent of Catholics equals 20 points of the black vote or 60 of the Jewish.{1} "We have let ourselves be sold a bill of goods"; the Humphrey Catholics "have half of our victory" and the Wallace Protestants "have the other half." Huston finds the memo too raw.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 283–87; [[w.buchanan-greatest-comeback]], 286. Names: Buchanan, Nixon, Wallace, Humphrey. The line is set to the page, Buchanan, 283–87.'
     src:
-      c: f2f0d2bd
+      c: f13c4ca3
       rows:
         - 'w.buchanan-greatest-comeback 283–87: 1, 2'
+        - 'w.buchanan-greatest-comeback 286: ?'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
+    aliases: [cal.1968-07.elections-1968-nixon-14]
   - id: cal.1968-07-13.elections-1968-nixon-2
     when: July 13
     date: '1968-07-13'
@@ -6039,8 +6059,8 @@ entries:
     date: '1968-07-25'
     thread: opinion
     also: [elections-1968]
-    c: 'Louis Harris: the "loser image" sticks with Nixon, 55 percent agreeing before he declared and 52 percent after the primaries that he has lost too many elections; Rockefeller is personally more popular, ahead on being independent, strong, coolheaded, straightforward and exciting, and among city, suburban, Jewish, Negro, union, college, independent and young voters. Nixon leads only among Republicans, Southerners, small-town and rural voters and those over fifty, and as too clever, old-fashioned, weak, dull and not his own man.'
-    n: '[[w.buchanan-greatest-comeback]], 305–06. The head-to-head figures: [[cal.1968-07-21.opinion-2]]. Names: Harris, Nixon, Rockefeller.'
+    c: 'Louis Harris: the "loser image" sticks with Nixon, 55 percent agreeing before he declared and 52 percent after the primaries that he has lost too many elections; Rockefeller is personally more popular, ahead on being independent, strong, coolheaded, straightforward and exciting, and among city, suburban, Jewish, Negro, union, college, independent and young voters. Nixon leads among Republicans, Southerners, small-town and rural voters and those over fifty, and as too clever, old-fashioned, weak, dull and not his own man.'
+    n: '[[w.buchanan-greatest-comeback]], 305–06. The head-to-head figures: [[cal.1968-07-21.opinion-2]]. Names: Harris, Nixon, Rockefeller. The line is set to the page, Buchanan, 305–06.'
     tags: [name:harris-louis, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1968-07-26.cities-and-housing
     when: July 26
@@ -6788,8 +6808,8 @@ entries:
     also: [vietnam, elections-1968-miami]
     follows:
       - cal.1968-07-28.elections-1968-nixon-2
-    c: 'Buchanan sends Nixon four pages against Whalen''s draft: it damns Johnson for an escalation Nixon urged and supported; "de-Americanizing" means to hawks and doves getting out, a Communist victory; the Communists are more responsible for the "ordeal" than the administration; ruling out victory is a "sop to the doves." He persuades Nixon to gut it.'
-    n: '[[w.buchanan-greatest-comeback]], 300–01. Made public: 2014 ([[w.buchanan-greatest-comeback]], 300–01). Names: Buchanan, Nixon, Whalen, Johnson. Check: the day.'
+    c: 'Buchanan sends Nixon four pages against Whalen''s draft: it is "a bit demagogic" to ram Johnson while praising Eisenhower and Kennedy, who faced no such war (Nixon, Buchanan writes, had himself supported the escalation); "de-Americanizing" means to hawks and doves getting out, a Communist victory; the Communists are more responsible for the "ordeal" than the administration; ruling out victory is a "sop to the doves." He persuades Nixon to gut it.'
+    n: '[[w.buchanan-greatest-comeback]], 300–01. Made public: 2014 ([[w.buchanan-greatest-comeback]], 300–01). Names: Buchanan, Nixon, Whalen, Johnson. Check: the day. The line is set to the page, Buchanan, 300–01.'
     gloss:
       title: Commentary
       text:
@@ -9094,15 +9114,19 @@ entries:
     date: 1968-07
     thread: elections-1968-nixon
     also: [vietnam]
+    follows:
+      - cal.1968-07.elections-1968-nixon-7
     c: 'Bell to Nixon: Rockefeller claims the only viable peace plan; Nixon must be the only candidate with a viable war plan, since Hanoi will take reasonable terms only when attrition leads to its defeat. Nixon writes "Right" at the charge of demagoguery to be steeled against, asks for 10 or 15 examples, and tells Buchanan to follow up.'
-    n: '[[w.buchanan-greatest-comeback]], 280–81. Names: Bell, Nixon, Rockefeller, Buchanan. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 280–81. The order: after [[cal.1968-07.elections-1968-nixon-7]], [[w.buchanan-greatest-comeback]], 280–81. Names: Bell, Nixon, Rockefeller, Buchanan. Check: the day.'
     tags: [name:jeffrey-bell, name:nixon-richard-m, name:rockefeller-nelson, name:buchanan-patrick-j, ok:fields-place, a:place:hanoi]
   - id: cal.1968-07.elections-1968-nixon-9
     when: July
     date: 1968-07
     thread: elections-1968-nixon
-    c: Nixon has Bell's memo sent to Whalen, Ellsworth, Haldeman and Dick Moore; Haldeman sends it to Price and Garment. Research and writing (Buchanan, Whalen, Allen, Anderson, Khachigian, Huston, Bell) against Garment, Price, Safire, Ellsworth and the political men, who worry what the press will say of tough law-and-order articles and the Columbia attack.
-    n: '[[w.buchanan-greatest-comeback]], 281. Names: Nixon, Bell, Whalen, Ellsworth, Haldeman, Moore, Price, Garment, Buchanan, Allen, Anderson, Khachigian, Huston, Safire. Check: the days.'
+    follows:
+      - cal.1968-07.elections-1968-nixon-7
+    c: Nixon has Bell's memo sent to Whalen, Ellsworth, Haldeman and Dick Moore; Haldeman sends it to Price and Garment. By Buchanan's account Bell speaks for research and writing (Buchanan, Whalen, Allen, Anderson, Khachigian, Huston, Bell), opposed by Garment, Price, Safire, Ellsworth and the political men, who agonize over what the press will say of tough law-and-order articles and the Columbia attack.
+    n: '[[w.buchanan-greatest-comeback]], 281. The order: after [[cal.1968-07.elections-1968-nixon-7]], [[w.buchanan-greatest-comeback]], 281. Names: Nixon, Bell, Whalen, Ellsworth, Haldeman, Moore, Price, Garment, Buchanan, Allen, Anderson, Khachigian, Huston, Safire. Check: the days. The line is set to the page, Buchanan, 281.'
     gloss:
       title: Commentary
       text:
@@ -9112,38 +9136,31 @@ entries:
     when: July
     date: 1968-07
     thread: elections-1968-nixon
-    c: 'Haldeman assigns Phillips not to research and writing but to Mitchell, who manages the campaign. Phillips to Buchanan: memoranda on an enclosed-State strategy for New York, Illinois, Missouri, New Jersey and Connecticut, prepared for Mitchell and Flanigan, stressing Catholic support.'
-    n: '[[w.buchanan-greatest-comeback]], 283. Names: Haldeman, Phillips, Mitchell, Buchanan, Flanigan. Check: the days.'
+    follows:
+      - cal.1968-06.elections-1968-nixon-2
+    c: Haldeman assigns Phillips not to research and writing but to Mitchell, who manages the campaign. Phillips writes Buchanan that he has prepared for Mitchell and Flanigan memoranda on an enclosed-State strategy for New York, Illinois, Missouri, New Jersey and Connecticut, stressing Catholic support.
+    n: '[[w.buchanan-greatest-comeback]], 283. The order: after [[cal.1968-06.elections-1968-nixon-2]], [[w.buchanan-greatest-comeback]], 282–83. Names: Haldeman, Phillips, Mitchell, Buchanan, Flanigan. Check: the days. The line is set to the page, Buchanan, 283.'
     tags: [name:haldeman-h-r, name:phillips-kevin-p, name:mitchell-john-n, name:buchanan-patrick-j, name:flanigan-peter-m, ok:fields-place, a:place:new-york-city, a:place:illinois, a:place:missouri, a:place:new-jersey, a:place:connecticut]
-  - id: cal.1968-07.elections-1968-nixon-11
-    when: July
-    date: 1968-07
-    place: cleveland
-    thread: elections-1968-nixon
-    c: 'Cleveland, Nixon to the press: apply a single standard and ask every Presidential candidate to list all his clubs and his policy; the block is the color line, not religion; he brings people as guests and will use his influence on membership votes, and trusts Humphrey, Rockefeller and McCarthy would do the same.'
-    n: '[[w.buchanan-greatest-comeback]], 283–85. Names: Nixon, Humphrey, Rockefeller, McCarthy. Check: the day.'
-    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:rockefeller-nelson, name:mccarthy-eugene-j, a:place:cleveland]
   - id: cal.1968-07.elections-1968-nixon-12
-    when: July
+    when: July, after the 20th
     date: 1968-07
+    at: after 1968-07-20
     thread: elections-1968-nixon
+    follows:
+      - cal.1968-07-20.elections-1968
     c: 'Buchanan puts in Nixon''s briefing book, on whether he will resign from Baltusrol: no, work from within, the only discrimination at the delegates'' gathering was against Democrats; surprised Rockefeller suddenly resigns clubs he partly owned, the Knickerbocker among them, after some twenty years; "good to see the Faith come to one."'
-    n: '[[w.buchanan-greatest-comeback]], 285–86. Names: Buchanan, Nixon, Rockefeller. The last part was written to amuse Nixon. Check: the day; whether Nixon used it.'
+    n: '[[w.buchanan-greatest-comeback]], 285–86. The order: after [[cal.1968-07-20.elections-1968]], [[w.buchanan-greatest-comeback]], 285. Names: Buchanan, Nixon, Rockefeller. The last part was written to amuse Nixon. Check: the day; whether Nixon used it.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1968-07.elections-1968-nixon-13
-    when: July
+    when: July, after the 13th
     date: 1968-07
+    at: after 1968-07-13
     thread: elections-1968-nixon
+    follows:
+      - cal.1968-07-13.elections-1968-nixon
     c: 'Huston to Buchanan: no chance in November without cutting significantly into Wallace and taking a big chunk elsewhere, as among Catholics; the memo too raw, its conservative bias so clear the "Boss" may dismiss it as a dogmatic rightist''s fears, though 100 percent correct.'
-    n: '[[w.buchanan-greatest-comeback]], 288. Names: Huston, Buchanan, Wallace. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 288. The order: after [[cal.1968-07-13.elections-1968-nixon]], [[w.buchanan-greatest-comeback]], 288. Names: Huston, Buchanan, Wallace. Check: the day.'
     tags: [name:huston-tom-charles, name:buchanan-patrick-j, name:wallace-george-c]
-  - id: cal.1968-07.elections-1968-nixon-14
-    when: July
-    date: 1968-07
-    thread: elections-1968-nixon
-    c: In Nixon's political and press shops the talk is that the share of the black and Jewish vote must rise or the campaign loses.
-    n: '[[w.buchanan-greatest-comeback]], 286. Names: Nixon. By Buchanan''s account. Check: the month.'
-    tags: [name:nixon-richard-m]
   - id: cal.1968-07-31.france
     when: July 31
     date: '1968-07-31'
@@ -9216,9 +9233,14 @@ entries:
     date: 1968-07
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
-    c: 'Buchanan, urgently, to Nixon: a two-front war, Wallace on the right and Humphrey in the center, which one candidate can hardly fight at once; Reagan on the ticket would lift "the burden of fighting Wallace"; "nothing bolder than to put the hero of Bedtime for Bonzo on the ticket." Richard Allen concludes the same: Establishment hostility blocks gains from Humphrey, and Reagan''s "old-time religion" is what is missing. Whalen wants a Vice President to "take the heat and lightning" for the President.'
-    n: '[[w.buchanan-greatest-comeback]], 295–96. Allen''s and Whalen''s by Whalen''s Catch the Falling Flag, as Buchanan gives it. Made public: 2014 ([[w.buchanan-greatest-comeback]], 295–96). Names: Buchanan, Nixon, Wallace, Humphrey, Reagan, Allen, Whalen. Check: the month.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:reagan-ronald, name:allen-richard-v, name:whalen-richard-j]
+    c: 'Buchanan, urgently, to Nixon: a two-front war, Wallace on the right and Humphrey in the center, which one candidate can hardly fight at once; Reagan on the ticket would lift "the burden of fighting Wallace"; "nothing bolder than to put the hero of Bedtime for Bonzo on the ticket." Richard Allen concludes the same: Establishment hostility blocks gains from Humphrey, and Reagan''s "old-time religion" is what is missing. Whalen wants a Vice President to "take the heat and lightning" for the President.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 295–96; [[w.buchanan-greatest-comeback]], 294–95. Allen''s and Whalen''s by Whalen''s Catch the Falling Flag, as Buchanan gives it. Made public: 2014 ([[w.buchanan-greatest-comeback]], 295–96). Names: Buchanan, Nixon, Wallace, Humphrey, Reagan, Allen, Whalen, Huston, Bell, Phillips. Check: the month.'
+    src:
+      c: 0f3c2129
+      rows:
+        - 'w.buchanan-greatest-comeback 295–96: 1'
+        - 'w.buchanan-greatest-comeback 294–95: ?'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:reagan-ronald, name:allen-richard-v, name:whalen-richard-j, name:huston-tom-charles, name:jeffrey-bell, name:phillips-kevin-p]
   - id: cal.1968-07-31.elections-1968-miami-6
     when: July 31
     date: '1968-07-31'
@@ -9346,3 +9368,36 @@ entries:
     c: 'Nixon, meeting Agnew, likes Agnew''s big, square-jawed confidence: a sort of smarter George Romney.'
     n: '[[w.black-richard-m-nixon]], 534. Names: Nixon, Agnew, Romney.'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:romney-george-w]
+  - id: cal.1968.elections-1968-nixon-24
+    when: July, after the 10th
+    date: 1968-07
+    at: after 1968-07-10
+    place: springfield-nj
+    thread: elections-1968-nixon
+    c: 'Nixon plays a round at Baltusrol with Wilt Chamberlain, weeks after Rockefeller''s resignation from the Knickerbocker; Garment: "Guess Who''s Coming to Baltusrol."'
+    n: '[[w.buchanan-greatest-comeback]], 285. Names: Rockefeller, Nixon, Chamberlain. Check: the day.'
+    tags: [name:nixon-richard-m, name:wilt-chamberlain, name:rockefeller-nelson]
+  - id: cal.1968-07.elections-1968-nixon-27
+    when: July
+    date: 1968-07
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: 'The talk in Nixon''s political and press shops, which Buchanan answers: the campaign must raise its share of the black and Jewish vote or lose.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 286. See [[cal.1968-07-13.elections-1968-nixon]]. Names: Buchanan, Nixon.'
+    src:
+      c: d9150469
+      rows:
+        - 'w.buchanan-greatest-comeback 286: 1'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
+  - id: cal.1968-07.elections-1968-nixon-28
+    when: July
+    date: 1968-07
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: By Buchanan's account, Whalen, Huston, Allen, Bell and Phillips of writing and research have concluded that while Nixon battles Humphrey for the center the campaign must battle Wallace for Texas, Florida, the upper South and the Catholic working and middle class.{1}
+    n: '[[w.buchanan-greatest-comeback]], 294–95. Check: the month. See [[cal.1968-07.elections-1968-nixon-15]]. Names: Buchanan, Nixon, Wallace, Humphrey, Allen, Whalen, Huston, Bell, Phillips.'
+    src:
+      c: 6cb97e01
+      rows:
+        - 'w.buchanan-greatest-comeback 294–95: 1'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:allen-richard-v, name:whalen-richard-j, name:huston-tom-charles, name:jeffrey-bell, name:phillips-kevin-p]
