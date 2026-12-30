@@ -33,7 +33,7 @@ DASH = "–"
 KEPT = re.compile(r"\]\((?:[^()\s]|\([^()\s]*\))+\)|\[\[[^\]]*\]\]|https?://\S+|\"[^\"]*\"|“[^”]*”|\*[^*]+\*")
 # A number after one of these is a law's, a report's, a file's: no range.
 NOT_RANGE = re.compile(r"(?:\bNos?\.|\bL\.|\bRep\.|\bDoc\.|\bdocs?\.|\bRes\.|\bfiles?|\bFiles?|\bFolder|\bBox|\bSerial|\bCase|\bOrder|"
-                       r"\bHQ|\b[Tt]elegrams|\b[Tt]els?\.|\bRG|\bNIE|\bSNIE|\bNSC|\bNSAM|\bPS|\bFK|\bTIAS|\bPhone|\bphone|\btelephone|#|§§?|\bC\.F\.R\.|\bPub)"
+                       r"\bHQ|\b[Tt]elegrams|\b[Tt]els?\.|\bRG|\bNIE|\bSNIE|\bNSC|\bNSAM|\bPS|\bFK|\bTIAS|\bPhone|\bphone|\btelephone|#|§§?|\bC\.F\.R\.|\bPub\.?)"
                        r"\s*(?:No\.\s*)?$")
 RANGE = re.compile(r"(?<![\w./:$€£#-])(\d{1,5}|\d{1,2},\d{3})[-–](\d{1,5}|\d{1,2},\d{3})(?![\w-]|[.,/:]\d)")
 MONTH = r"(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec)\.|(?:May|June|July|January|February|March|April|August|September|October|November|December)"

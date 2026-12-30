@@ -17,10 +17,12 @@ STYLE
    first tooltip that needs it; so the pages keep their size. The script and its style: nametip.js.
 4. The first on a page (firsts.py, a kind of its own, `_first_full`): the link shows the full name in place of the
    surname, with the characters where the page gives them there (cjk.py, STYLE 3); every later one is as the note has it.
+   In a name entry the firsts are the entry's own (`in_full`), those of its calendar entries as they stand there.
    The data is not changed, and the entry's version (readmarks.py, STYLE 1) does not turn on it.
 """
 import csv
 import hashlib
+import html
 import json
 import os
 import re
@@ -126,6 +128,28 @@ def shown(series, e, url, tok, chars=""):
     return name + (f" {whole}" if chars and whole else chars)
 
 
+NAMES_LINK = re.compile(r'(<a class="nm" href="[^"#]*#([^"]+)">)([^<]*)(.*?</a>)')
+
+
+def in_full(series, li, seen):
+    """A rendered entry whose "Names:" links show the full name of each person not yet in `seen`, which takes them
+    (STYLE 4: a name entry's own firsts, among its calendar entries)."""
+    from . import cjk
+    i = li.rfind("Names: ")
+    if i < 0:
+        return li
+
+    def one(m):
+        k = key_of("#" + m[2])
+        if k in seen:
+            return m[0]
+        seen.add(k)
+        tok, chars = cjk.peel(html.unescape(m[3]))
+        name = full(series, k)
+        return m[1] + html.escape((name if name and len(name) > len(tok) else tok) + chars, quote=False) + m[4]
+    return li[:i] + NAMES_LINK.sub(one, li[i:])
+
+
 # ---------------------------------------------------------------- the files (STYLE 3)
 
 def files(series, out):
@@ -140,7 +164,7 @@ def files(series, out):
         rel = f"tips/{c}.json"
         store.atomic_write(os.path.join(out, rel), json.dumps(dict(sorted(d.items())), ensure_ascii=False,
                                                               separators=(",", ":")))
-        done.append(rel)
+        done.append(os.path.join(out, rel))
     return done
 
 

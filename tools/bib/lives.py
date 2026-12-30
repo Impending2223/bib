@@ -2110,8 +2110,8 @@ def calendar_sentences(ptrs, cal, key=""):
     spans. Each carries the heading of its day block (life_html): the day's, as the calendar's (daybook.day_open), or
     for a span, a month or a loose date its `when` with its year (daybook.block_open). key: the person's, so that an
     entry two persons of one page give has its anchors twice, each its own."""
-    from . import build, daybook, dateline
-    out, renderers = [], {}
+    from . import build, daybook, dateline, nametip
+    out, renderers, seen = [], {}, set()
     own = "|".join(re.escape(k) for k in dict.fromkeys([key] + frus_keys_of(key))) if key else ""
     for e in cal:
         hit = ptrs.series.get(e["id"])
@@ -2130,6 +2130,7 @@ def calendar_sentences(ptrs, cal, key=""):
         li = re.sub(r'href="#(?!f[nr]-)([^"]+)"', lambda m: f'href="{esc(SITE + lst.key)}.html#{m.group(1)}"', li)
         if own:                          # not a name in its own entry (namelinks): his own in the Names: line plain
             li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')(?:~[^"]*|-y\d+)?">(.*?)</a>', r"\2", li)
+        li = nametip.in_full(ptrs.series, li, seen)
         d = str(e.get("date") or "")
         if len(d) == 10 and daybook.end_of(e) == datetime.date.fromisoformat(d):
             head = daybook.day_open(datetime.date.fromisoformat(d), None, True, None) + "</div>"

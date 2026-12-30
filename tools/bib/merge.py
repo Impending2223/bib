@@ -711,7 +711,7 @@ def combine(series, keep_id, drop_id, source, report, touched):
         if f in SKIP or f in SET_FIELDS or f in line:
             continue
         a, b = keep.get(f), drop.get(f)
-        if b is None or a == b:
+        if b is None or a == b or (f == "part_of" and str(b) == keep_id):      # a part folded into its own whole
             continue
         if a is None:
             new[f] = b
