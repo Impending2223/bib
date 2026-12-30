@@ -10339,45 +10339,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d3: 4'
         - 'w.hsca-final-report 99, 106: 1, 2, 3, 4'
         - 'via w.hsca-final-report 106 n.34: 2'
+        - 'w.beschloss-crisis-years 659: 1, 2, 3, 4'
     tags: [name:kennedy-john-f, name:goodwin-richard-n, a:place:miami, a:polity:cu]
-    conflict:
-      - field: src
-        ours:
-          c: 72f3c3f5
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=930: 1, 2, 3'
-            - 'w.schlesinger-robert-kennedy-and-his 554: 2, 3'
-            - 'w.branch-pillar-of-fire 166: 1'
-            - 'w.sorensen-kennedy 537, 723: 1, 2, 3'
-            - 'w.paterson-contesting-castro 261 n.48: 2'
-            - 'w.goodwin-remembering-america 224: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d3: 4'
-            - 'w.hsca-final-report 99, 106: 1, 2, 3, 4'
-            - 'via w.hsca-final-report 106 n.34: 2'
-        theirs:
-          c: 72f3c3f5
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=930: 1, 2, 3'
-            - 'w.schlesinger-robert-kennedy-and-his 554: 2, 3'
-            - 'w.branch-pillar-of-fire 166: 1'
-            - 'w.sorensen-kennedy 537, 723: 1, 2, 3'
-            - 'w.paterson-contesting-castro 261 n.48: 2'
-            - 'w.goodwin-remembering-america 224: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d3: 4'
-            - 'w.hsca-final-report 99, 106: 1, 2, 3, 4'
-            - 'w.beschloss-crisis-years 659: 1, 2, 3, 4'
-        base:
-          c: 72f3c3f5
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=930: 1, 2, 3'
-            - 'w.schlesinger-robert-kennedy-and-his 554: 2, 3'
-            - 'w.branch-pillar-of-fire 166: 1'
-            - 'w.sorensen-kennedy 537, 723: 1, 2, 3'
-            - 'w.paterson-contesting-castro 261 n.48: 2'
-            - 'w.goodwin-remembering-america 224: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d3: 4'
-            - 'w.hsca-final-report 99, 106: 1, 2, 3, 4'
-        from: git merge lists/cal/196311.yaml
   - id: cal.1963-11-18.antisubversion
     when: Nov. 18
     date: '1963-11-18'
@@ -14222,88 +14185,20 @@ entries:
     also: [assassination, crime-and-hijacking]
     follows:
       - cal.1963-11-22.assassination
-    c: 'Robert Kennedy asks Sheridan, at Nashville for the Hoffa trial, to make discreet inquiries (Hoffa pleased, not guilty, Sheridan reports), and Julius Draznin, an NLRB lawyer in Chicago, whether the mob, Giancana, shot his brother: "Do you have any angles on this?" Draznin calls back in a couple of days: nothing. In the days after, he and Kenneth O''Donnell ask several associates about Teamsters or organized-crime involvement; aides who knew of Hoffa''s talk of killing him privately suspect Hoffa. Hearing the news from Dallas, Hoffa says, "Bobby Kennedy is just another lawyer now."'
-    cuts:
-      -
-        - 312
-        - '1'
-      -
-        - 427
-        - '3'
-      -
-        - 498
-        - '4'
-    cut_from:
-      '3': '2'
-      '4': '2'
+    c: 'Robert Kennedy asks Sheridan, at Nashville for the Hoffa trial, to make discreet inquiries (Hoffa pleased, not guilty, Sheridan reports), and Julius Draznin, an NLRB lawyer in Chicago, whether the mob, Giancana, shot his brother: "Do you have any angles on this?" Draznin calls back in a couple of days: nothing.{1} In the days after, he and Kenneth O''Donnell ask several associates about Teamsters or organized-crime involvement;{3} aides who knew of Hoffa''s talk of killing him privately suspect Hoffa.{4} Hearing the news from Dallas, Hoffa says, "Bobby Kennedy is just another lawyer now."{5}'
     n: '[[w.thomas-robert-kennedy]], 277; [[w.hsca-final-report]], 177; [[w.beschloss-crisis-years]], 685. To check: Julius Draznin, interview (Evan Thomas) (cited by [[w.thomas-robert-kennedy]], 451); Fox, 181 (cited by [[w.beschloss-crisis-years]], 685). After the news from Dallas. See [[cal.1963-11-22.robert-kennedy]]. Names: Robert Kennedy, Sheridan, Hoffa, Giancana, O''Donnell.'
     src:
-      c: 0013a3dd
+      c: aa0e6674
       rows:
         - 'w.thomas-robert-kennedy 277: 1'
         - 'via w.thomas-robert-kennedy 277 n.he-was-very-subdued: 1'
         - 'w.hsca-final-report 177: 3, 4'
         - 'via w.hsca-final-report 177 n.348: 3'
+        - 'w.beschloss-crisis-years 685: 5'
+    cut_from:
+      '3': '2'
+      '4': '2'
     tags: [name:kennedy-robert-f, name:sheridan-walter, name:hoffa-james-r, name:giancana-sam, a:place:nashville, a:place:chicago, name:odonnell-kenneth-p, ok:fields-place]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 312
-            - '1'
-          -
-            - 427
-            - '3'
-          -
-            - 498
-            - '4'
-        theirs:
-          -
-            - 312
-            - '1'
-          -
-            - 498
-            - '2'
-          -
-            - 584
-            - '3'
-        base:
-          -
-            - 312
-            - '1'
-          -
-            - 498
-            - '2'
-        from: git merge lists/cal/196311.yaml
-      - field: cut_from
-        ours:
-          '3': '2'
-          '4': '2'
-        theirs: null
-        base: null
-        from: git merge lists/cal/196311.yaml
-      - field: src
-        ours:
-          c: 0013a3dd
-          rows:
-            - 'w.thomas-robert-kennedy 277: 1'
-            - 'via w.thomas-robert-kennedy 277 n.he-was-very-subdued: 1'
-            - 'w.hsca-final-report 177: 3, 4'
-            - 'via w.hsca-final-report 177 n.348: 3'
-        theirs:
-          c: aa0e6674
-          rows:
-            - 'w.thomas-robert-kennedy 277: 1'
-            - 'via w.thomas-robert-kennedy 277 n.he-was-very-subdued: 1'
-            - 'w.hsca-final-report 177: 2'
-            - 'w.beschloss-crisis-years 685: 3'
-        base:
-          c: 0013a3dd
-          rows:
-            - 'w.thomas-robert-kennedy 277: 1'
-            - 'via w.thomas-robert-kennedy 277 n.he-was-very-subdued: 1'
-            - 'w.hsca-final-report 177: 2'
-        from: git merge lists/cal/196311.yaml
   - id: cal.1963-11-22.assassination-7
     when: Nov. 22
     date: '1963-11-22'
@@ -17573,6 +17468,7 @@ entries:
     follows:
       - cal.1963-11-25.assassination-9
       - cal.1963-11-25.assassination-18
+      - cal.1963-11-25.assassination-21
     c: Funeral.{1} Requiem mass at St. Matthew's; burial at Arlington.{2} De Gaulle, Erhard, Haile Selassie, and Mikoyan among the mourners.{3} A national day of mourning by proclamation.{4} Prince Philip, Douglas-Home, Ikeda, de Valera, Pearson and Baudouin also among the mourners. At 11 a.m. the cortege leaves the Capitol for the White House, whence the Kennedys, the Johnsons, the three branches and foreign representatives walk to St. Matthew's; Cardinal Cushing says the pontifical requiem mass.{5} After the burial, visiting world leaders give Mrs. Kennedy their condolences at a White House reception, then meet Johnson in the State Department's reception rooms.{6}
     n: '[Proclamation 3561—National Day of Mourning for President Kennedy](https://www.presidency.ucsb.edu/documents/proclamation-3561-national-day-mourning-for-president-kennedy) (Nov. 23, 1963); [President''s Daily Diary, Nov. 25, 1963](https://catalog.archives.gov/id/192433), images 2, 3 (LBJ Library; National Archives Catalog); image 1, the worksheet: Johnson leaves the Executive Office Building at 11:35 a.m., back at 3:36 p.m. [[w.rusk-as-i-saw-it-1990]], 321 (de Gaulle and Haile Selassie); [[w.dobrynin-in-confidence]], 114 (Mikoyan on foot in the front ranks); [[w.thomas-robert-kennedy]], 282 (Robert Kennedy behind the caisson; at the graveside); [[w.humphrey-education-of-a-public-1976]], 264–65 (the procession from the White House to St. Matthew''s; Cushing''s mass; the burial at Arlington; de Gaulle and Haile Selassie among the mourners); [[w.gaulle-lettres-notes-et-carnets-1986]], 427; [[w.witcover-resurrection-of-richard-nixon]], 63 (the Nixons at St. Matthew''s and Arlington); [[w.cq-weekly-report]], Nov. 29, 1963, 2065, 2066, 2099 (the meetings just before the funeral). The order: after [[cal.1963-11-25.assassination-9]], . The order: after [[cal.1963-11-25.assassination-18]], [[w.obrien-no-final-victories]], 162 ("waiting to join the funeral cortege"). To check: [[w.zelizer-covering-the-body]]. See [[cal.1963-11-22.assassination]]; [[cal.1963-11-25.succession]] (the governors). Names: de Gaulle, Erhard, Haile Selassie I, Mikoyan, Baudouin, Cushing, de Valera, Douglas-Home, Ikeda, Pearson, Prince Philip, Park Chung Hee. Check: by Rusk''s account de Gaulle refused to be driven and walked with Mrs. Kennedy ([[w.rusk-as-i-saw-it-1990]], 321).'
     src:
@@ -17594,17 +17490,6 @@ entries:
         - 'Black (2007): a splendid funeral, suitably solemn and dignified, apart perhaps from the "slightly grating histrionics" of Cardinal Cushing ([[w.black-richard-m-nixon]], 454–455).'
       title: Commentary
     tags: [name:kennedy-john-f, name:de-gaulle-charles, name:erhard-ludwig, name:haile-selassie-i, name:mikoyan-anastas, name:johnson-lyndon-b, name:baudouin, name:cushing-richard-g, name:de-valera-eamon, name:douglas-home-alec, name:ikeda-hayato, name:pearson-lester-b, name:prince-philip, name:kennedy-robert-f, name:kennedy-jacqueline, name:park-chung-hee]
-    conflict:
-      - field: follows
-        ours:
-          - cal.1963-11-25.assassination-9
-          - cal.1963-11-25.assassination-18
-        theirs:
-          - cal.1963-11-25.assassination-9
-          - cal.1963-11-25.assassination-21
-        base:
-          - cal.1963-11-25.assassination-9
-        from: git merge lists/cal/196311.yaml
     time_range:
       - 1963-11-25T16:35Z
       - 1963-11-25T20:36Z

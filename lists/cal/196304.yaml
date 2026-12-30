@@ -2008,19 +2008,13 @@ entries:
     thread: transition-and-staff
     also: [congress]
     c: 'Washington, Monday afternoon. Harriman sworn in as Deputy Under Secretary of State; Ball''s speech recalls the early New Deal. In his new office Harriman to Schlesinger: "This place is dead, dead, dead. What I want to do is to give it a little of the crusading spirit of those earlier times." And: "What is wrong with the President when it comes to dealing with the Congress? These people spend all their time obstructing and sabotaging his program, and yet he treats them with constant consideration and respect." By Schlesinger''s journal.{1} McGhee goes to Bonn and Harriman takes his place. Harriman, later, of his method: a President looks round the room, and "you have a split second"; in the White House he was called "the crocodile": "Mouth open, and I bite, you know."{2}'
-    n: '[[w.schlesinger-journals]], 188; [[w.schlesinger-robert-kennedy-and-his]], 438. Made public: [[w.schlesinger-journals]] (2007). Names: Harriman, Ball, Schlesinger, Kennedy, McGhee.'
+    n: '[[w.schlesinger-journals]], 188; [[w.beschloss-crisis-years]], 590–91; [[w.schlesinger-robert-kennedy-and-his]], 438. Made public: [[w.schlesinger-journals]] (2007). Check: the office; Beschloss, 590–91, calls Harriman Under Secretary for Political Affairs. Names: Harriman, Ball, Schlesinger, Kennedy, McGhee.'
     src:
       c: 66bef921
       rows:
         - 'w.schlesinger-journals 188: 1'
         - 'w.schlesinger-robert-kennedy-and-his 438: 2'
     tags: [name:harriman-w-averell, name:ball-george-w, name:schlesinger-arthur-m-jr, name:kennedy-john-f, city:washington, name:mcghee-george-c, a:place:washington, a:place:bonn]
-    conflict:
-      - field: n
-        ours: '[[w.schlesinger-journals]], 188; [[w.schlesinger-robert-kennedy-and-his]], 438. Made public: [[w.schlesinger-journals]] (2007). Names: Harriman, Ball, Schlesinger, Kennedy, McGhee.'
-        theirs: '[[w.schlesinger-journals]], 188; [[w.beschloss-crisis-years]], 590–91. Made public: [[w.schlesinger-journals]] (2007). Check: the office; Beschloss, 590–91, calls Harriman Under Secretary for Political Affairs. Names: Harriman, Ball, Schlesinger, Kennedy.'
-        base: '[[w.schlesinger-journals]], 188. Made public: [[w.schlesinger-journals]] (2007). Names: Harriman, Ball, Schlesinger, Kennedy.'
-        from: git merge lists/cal/196304.yaml
     time_range:
       - 1963-04-08T17:00Z
       - 1963-04-08T23:00Z
@@ -8497,10 +8491,6 @@ entries:
     thread: republican-party
     also: [cuba]
     c: 'Nixon on Kennedy''s Cuba policy: "we have goofed an invasion, paid tribute to Castro for the prisoners, then given the Soviets squatters'' rights in our backyard";{2} he asks a "command decision" to get the Russians out;{3} he puts the case to the American Society of Newspaper Editors.{4}'
-    cut_from:
-      '2': '1'
-      '3': '1'
-      '4': '1'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 540; [[w.witcover-resurrection-of-richard-nixon]], 44–45; [[w.ambrose-nixon]], vol. 2, 19–20. [[w.black-richard-m-nixon]], 445 (the attack on the Cuban settlement); [[w.beschloss-crisis-years]], 583. To check: the [*New York Times*, Apr. 21, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/21/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 540 n.27). Check: the day and the occasion. Names: Nixon, Kennedy, Castro.'
     src:
       c: 6d5ff334
@@ -8511,38 +8501,12 @@ entries:
         - 'w.ambrose-nixon vol. 2, 19–20: all'
         - 'w.black-richard-m-nixon 445: ?'
         - 'via w.ambrose-nixon II, 20 n.20: 3'
+        - 'w.beschloss-crisis-years 583: 2, 3, 4'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel, a:polity:cu, a:polity:ussr]
-    conflict:
-      - field: src
-        ours:
-          c: 6d5ff334
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 540: all'
-            - 'via w.schlesinger-robert-kennedy-and-his 540 n.27: all'
-            - 'w.witcover-resurrection-of-richard-nixon 44–45: all'
-            - 'w.ambrose-nixon vol. 2, 19–20: all'
-            - 'w.black-richard-m-nixon 445: ?'
-            - 'via w.ambrose-nixon II, 20 n.20: 3'
-        theirs:
-          c: 6d5ff334
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 540: all'
-            - 'via w.schlesinger-robert-kennedy-and-his 540 n.27: all'
-            - 'w.witcover-resurrection-of-richard-nixon 44–45: all'
-            - 'w.ambrose-nixon vol. 2, 19–20: all'
-            - 'w.black-richard-m-nixon 445: ?'
-            - 'via w.ambrose-nixon II, 20 n.20: B'
-            - 'w.beschloss-crisis-years 583: 1'
-        base:
-          c: 6d5ff334
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 540: all'
-            - 'via w.schlesinger-robert-kennedy-and-his 540 n.27: all'
-            - 'w.witcover-resurrection-of-richard-nixon 44–45: all'
-            - 'w.ambrose-nixon vol. 2, 19–20: all'
-            - 'w.black-richard-m-nixon 445: ?'
-            - 'via w.ambrose-nixon II, 20 n.20: B'
-        from: git merge lists/cal/196304.yaml
   - id: cal.1963-04.republican-party-5
     when: Apr.
     date: 1963-04

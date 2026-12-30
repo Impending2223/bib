@@ -12170,34 +12170,10 @@ entries:
     thread: missile-crisis
     also: [press]
     part_of: cal.1962-11-20.press-and-broadcasting-2
-    c: Quarantine lifted. The no-invasion pledge is conditional on U.N. inspection, which Castro never allows, so that the pledge is never officially made. Anti-Castro exiles, learning Kennedy has agreed to stop the raids, consider the deal another betrayal; most observers hold Kennedy to have won. The lifting takes effect at 11 p.m. Greenwich time. Kennedy ends the SAC alert, releases the air reservists and cables Macmillan, de Gaulle and Adenauer that "at this second turning point" Khrushchev "has once again chosen the safer course."
-    cuts:
-      -
-        - 18
-        - '1'
-      -
-        - 148
-        - '2'
-      -
-        - 251
-        - '5'
-      -
-        - 292
-        - '6'
-      -
-        - 328
-        - '7'
-      -
-        - 344
-        - '8'
-    cut_from:
-      '5': '3'
-      '6': '3'
-      '7': '4'
-      '8': '4'
-    n: '[FRUS 1964–68, XXXII, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v32/d272) n.3 (the news conference words). [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
+    c: Quarantine lifted.{1} The no-invasion pledge is conditional on U.N. inspection, which Castro never allows, so that the pledge is never officially made.{2} Anti-Castro exiles, learning Kennedy has agreed to stop the raids, consider the deal another betrayal;{5} most observers hold Kennedy to have won.{6} The lifting takes effect at 11 p.m.{7} Greenwich time.{8} Kennedy ends the SAC alert, releases the air reservists and cables Macmillan, de Gaulle and Adenauer that "at this second turning point" Khrushchev "has once again chosen the safer course."{9}
+    n: '[FRUS 1964–68, XXXII, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v32/d272) n.3 (the news conference words). [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins). The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). [[w.beschloss-crisis-years]], 560. See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
     src:
-      c: db0362e9
+      c: 580b1912
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1'
         - 'w.fursenko-one-hell-of-a 310: 1'
@@ -12209,109 +12185,14 @@ entries:
         - 'via w.hsca-final-report 106 n.28: 1, 2, 5'
         - 'via w.hsca-final-report 106 n.29: 1, 2, 5'
         - 'via w.hsca-final-report 106 n.27: 6, 7'
+        - 'w.beschloss-crisis-years 560: 9'
+    cut_from:
+      '5': '3'
+      '6': '3'
+      '7': '4'
+      '8': '4'
     tags: [name:kennedy-john-f]
     aliases: [cal.1962-11-20.press-and-broadcasting]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 18
-            - '1'
-          -
-            - 148
-            - '2'
-          -
-            - 251
-            - '5'
-          -
-            - 292
-            - '6'
-          -
-            - 328
-            - '7'
-          -
-            - 344
-            - '8'
-        theirs:
-          -
-            - 18
-            - '1'
-          -
-            - 148
-            - '2'
-          -
-            - 292
-            - '3'
-          -
-            - 344
-            - '4'
-          -
-            - 534
-            - '5'
-        base:
-          -
-            - 18
-            - '1'
-          -
-            - 148
-            - '2'
-          -
-            - 292
-            - '3'
-          -
-            - 344
-            - '4'
-        from: git merge lists/cal/196211.yaml
-      - field: cut_from
-        ours:
-          '5': '3'
-          '6': '3'
-          '7': '4'
-          '8': '4'
-        theirs: null
-        base: null
-        from: git merge lists/cal/196211.yaml
-      - field: n
-        ours: '[FRUS 1964–68, XXXII, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v32/d272) n.3 (the news conference words). [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
-        theirs: '[1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). [[w.beschloss-crisis-years]], 560. See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
-        base: '[1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
-        from: git merge lists/cal/196211.yaml
-      - field: src
-        ours:
-          c: db0362e9
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1'
-            - 'w.fursenko-one-hell-of-a 310: 1'
-            - 'w.fursenko-khrushchevs-cold-war 503: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 217: 1'
-            - 'w.khrushchev-dva-tsveta-vremeni II, 773: ?'
-            - 'w.hsca-final-report 106: 2, 5, 6'
-            - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.16: 1, 7, 8'
-            - 'via w.hsca-final-report 106 n.28: 1, 2, 5'
-            - 'via w.hsca-final-report 106 n.29: 1, 2, 5'
-            - 'via w.hsca-final-report 106 n.27: 6, 7'
-        theirs:
-          c: 580b1912
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1'
-            - 'w.fursenko-one-hell-of-a 310: 1'
-            - 'w.fursenko-khrushchevs-cold-war 503: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 217: 1'
-            - 'w.khrushchev-dva-tsveta-vremeni II, 773: ?'
-            - 'w.hsca-final-report 106: 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.16: 1, 4'
-            - 'w.beschloss-crisis-years 560: 5'
-        base:
-          c: db0362e9
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1'
-            - 'w.fursenko-one-hell-of-a 310: 1'
-            - 'w.fursenko-khrushchevs-cold-war 503: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 217: 1'
-            - 'w.khrushchev-dva-tsveta-vremeni II, 773: ?'
-            - 'w.hsca-final-report 106: 2, 3'
-            - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.16: 1, 4'
-        from: git merge lists/cal/196211.yaml
   - id: cal.1962-11-20.missile-crisis-6
     when: Nov. 20
     date: '1962-11-20'
