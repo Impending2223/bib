@@ -66,7 +66,7 @@ You wrote: "all citations sourcing a footnote or an undivided citation block mus
 - C8 [05d4]: "and the line names each part" becomes "and the line still names each item".
 - C9, after "go in the cite, never in the line.": "Nor does the line speak of the calendar's entries or of the page read ("told apart", "as the page gives them", "as listed")."
 
-A question goes with this. The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In about 114 lines that sentence was the only place the line named the item ("Tubman's speech told apart."). The item still prints beneath as a part. The list is in `notes/told-apart-lost-2026-12-29.tsv`. Should the line name those items again in plain words, or is the part beneath enough? The rules session and I advise naming them.
+The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In 114 lines that sentence was the only place the line named the item (`notes/told-apart-lost-2026-12-29.tsv`). You ruled on Dec. 29: "Name the item in plain words in all 114." Done on Dec. 30, 2026. In eight the item lies in another part of the same record, so the parent names it. About 90 more lines use the bare word ("The letter apart."): `notes/leftovers/apart-fragments-2026-12-30.tsv`, not yet mended.
 
 ### D. A condition recalled is not commentary (C16)
 
@@ -108,7 +108,7 @@ You wrote that the items of a single issue of a single paper should be joined be
 
 ### K. Nations a line only implies
 
-You suggested, with a question mark, a mechanical pass that names a thread's nation in "Places:" on every entry of the thread, and your lists ask for nations given only by an adjective ("Congolese negotiators"). Both are now on this branch, on about 20,000 entries. Of about 130 I read, a handful were wrong, so several hundred may be wrong in all. Keep both, keep one, or take them off before the branch is merged? I advise keeping both: a wrong one costs a stray nation in "Places:", and one tag (`x:polity:`) removes it.
+Ruled on Dec. 29, 2026: "I'll keep the nation tags from the line's own words"; and of the nations taken from the threads, "Keep them, but take off those three groups." The three are the general China thread's entries on Taiwan, the offshore islands or Hong Kong tagged PRC, the Hong Kong thread's tagged PRC, and the West New Guinea thread's tagged Indonesia. Done on Dec. 30, 2026 (`tools/bib/about.py`, STYLE 10): 189 entries lost the tag and are listed for a reader in `notes/places/thread-nations-off-2026-12-30.tsv`.
 
 ## What stays by eye
 
