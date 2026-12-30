@@ -1,0 +1,101 @@
+# The 1964 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1964-06-08.china-leadership
+  cut:
+    '8': ['Each province']
+    '15': ['Mao: the French', 'Liu says the problem', 'On whether the United States', 'Khrushchev''s revisionism would', 'Song Renqiong''s material']
+  line: ['1', '2', '3', '4', '11', '16', '15.6', 'On revisionism, on philosophy, on schooling and on war, below.']
+  parts:
+  - u: ['5', '6', '12', '14', '13']
+    t: [china-mao, china-four-cleanups]
+    sub:
+    - ['Mao: it already has', 'Mao, to the enlarged Standing Committee, on whether China may turn revisionist: it already has']
+  - u: ['At the enlarged Standing Committee on June 8:', '15.2', '15.3', '15.5']
+    t: [china-mao, china-polemic]
+    sub:
+    - ['June 8: Mao: the French', 'June 8, Mao: the French']
+  - u: ['At the enlarged Standing Committee on June 8:', '7', '8.1']
+    t: [china-propaganda, china-mao]
+    sub:
+    - ['June 8: Kang Sheng asks', 'June 8, Kang Sheng asks']
+  - u: ['At the enlarged Standing Committee on June 8:', '15.1']
+    t: [china-mao]
+    sub:
+    - ['June 8: Mao on schooling', 'June 8, Mao on schooling']
+  - u: ['At the enlarged Standing Committee on June 8, on war:', '8.2', '9', '15.4']
+    t: [china-army, vietnam]
+    sub:
+    - ['on war: Each province', 'on war: each province']
+  order: false
+  also: [china-propaganda]
+- id: cal.1964-06-17.china-leadership
+  line: ['1', '3', '4', 'Zhou Enlai on grain and the agricultural tax (below).']
+  parts:
+  - u: ['2']
+    s: [0]
+    t: [china-zhou, china-agriculture]
+    sub:
+    - ['Speaks on grain', 'Zhou Enlai, at the Secretariat, speaks on grain']
+  also: [china-four-cleanups]
+- id: cal.1964-06-19.civil-rights-bill
+  line: ['1', '2', '3', '4', '7', '11', '12', 'Goldwater speaks against two titles (below).']
+  parts:
+  - u: ['5', '6', '8', '9']
+    t: [goldwater, civil-rights-bill]
+    sub:
+    - ['Goldwater, June 18:', 'Goldwater, in the Senate, June 18:']
+  also: []
+- id: cal.1964-11-28.vietnam
+  line: ['1', 'On Hoover and King, below.']
+  parts:
+  - u: ['At the press conference at the Ranch Johnson, on Hoover''s statements about King:', '2', '3']
+    t: [king, civil-rights-the-executive]
+    sub:
+    - ['King: On Hoover''s statements about King: "My', 'King: "My']
+  also: []
+- id: cal.1964-12-15.china-leadership
+  line: ['1', '3', '10', '4', '5', '6', '7', '8', '9', 'Zhou Enlai on Khrushchev''s fall (below).']
+  parts:
+  - u: ['2']
+    t: [china-zhou-foreign, china-polemic, soviet-union]
+    sub:
+    - ['Zhou Enlai on Khrushchev''s fall', 'Zhou Enlai, at the Central Work Conference''s opening, on Khrushchev''s fall']
+  also: [china-liu, china-agriculture]
+leave:
+  cal.1964-02-07.cuba-2: 'not split: one item of business'
+  cal.1964-03-27.china-leadership-3: 'not split: one item of business'
+  cal.1964-04-05.china-leadership-4: 'not split: one item of business'
+  cal.1964-04-11.china-leadership-3: 'not split: one speech'
+  cal.1964-05-03.china-leadership-2: 'not split: one item of business'
+  cal.1964-05-09.china-agriculture: 'not split: one forum on one pest'
+  cal.1964-05-10.china-agriculture: 'not a sitting: an editorial'
+  cal.1964-05-10.china-foreign-2: 'not split: one banquet'
+  cal.1964-05-18.china-leadership-9: 'not split: one speech'
+  cal.1964-05-27.china-leadership: 'not split: one item of business'
+  cal.1964-06-02.china-leadership-6: 'not split: one speech'
+  cal.1964-06-23.vietnam-congress: 'not split: one debate on one question, its speakers a line each'
+  cal.1964-06-29.china-leadership: 'not split: one speech'
+  cal.1964-07-22.china-leadership-7: 'not split: one sitting, its items a line each'
+  cal.1964-07-23.china-leadership-3: 'not split: one item of business'
+  cal.1964-08-06.vietnam-congress: 'not split: one debate on one question, its speakers a line each'
+  cal.1964-08-16.china-leadership-2: 'not a sitting: one telegram and its reply'
+  cal.1964-08-19.china-leadership-4: 'not a sitting: one letter'
+  cal.1964-08-21.china-leadership: 'not split: one speech'
+  cal.1964-09.china-leadership-2: 'not split: one sitting, its items a line each'
+  cal.1964-10.china-leadership-15: 'not a sitting: one visit to a competition'
+  cal.1964-10-12.soviet-union-leadership: 'not split: one item of business'
+  cal.1964-10-14.soviet-union: 'not split: parts already tell its speeches'
+  cal.1964-10-14.soviet-union-leadership: 'not split: parts already tell its speeches'
+  cal.1964-10-22.china-leadership: 'not split: one item of business'
+  cal.1964-10-22.soviet-union-leadership: 'not split: parts already tell its items'
+  cal.1964-10-29.soviet-union-leadership: 'not split: one item of business, the other a line'
+  cal.1964-11-03.china-leadership-4: 'not split: one item of business'
+  cal.1964-11-10.china-leadership: 'not split: one item of business'
+  cal.1964-11-16.soviet-union-leadership-2: 'not split: parts already tell its speeches'
+  cal.1964-11-20.china-leadership: 'not split: one speech'
+  cal.1964-11-30.china-leadership-6: 'not split: one speech'
+  cal.1964-12-06.china-leadership: 'not split: one conference on one matter'
+  cal.1964-12-20.china-leadership: 'not split: one item of business'
+  cal.1964-12-27.china-leadership: 'not split: one item of business'
+  cal.1964-12-27.china-leadership-9: 'not split: one speech'
+  cal.1964-12-28.china-leadership: 'not split: one item of business, one speech'
