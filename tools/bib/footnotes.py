@@ -955,7 +955,7 @@ def _where(w, edge):
     wh = "; ".join(keep)
     if wh and fold(wh) in fold(w.get("what")):
         return ""
-    return wh
+    return re.sub(r"(?<![\[\w.])w\.[a-z0-9][a-z0-9-]+(?![\w\]])", r"[[\g<0>]]", wh)       # a card named by its id: its cite
 
 
 def _at(at):

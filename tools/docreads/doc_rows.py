@@ -60,7 +60,9 @@ FAMOUS = [(r"^President", "Johnson", "johnson-lyndon-b"), (r"^President", "Kenne
           (r"President.s (?:Deputy )?Special Assistant|Counselor|Policy Planning", "Rostow", "rostow-walt-w"), (r"President.s Special Assistant", "Bundy", "bundy-mcgeorge"),
           (r"Under Secretary of State for Political Affairs", "Rostow", "rostow-eugene"), (r"Assistant Secretary", "Bundy", "bundy-william"),
           (r"Deputy Under Secretary", "Johnson", "johnson-u-alexis"), (r"Chairman|Premier", "Khrushchev", "khrushchev-nikita-s"),
-          (r"Intelligence and Research", "Hughes", "hughes-thomas-l")]
+          (r"Intelligence and Research", "Hughes", "hughes-thomas-l"), (r"Deputy Director of Central Intelligence", "Carter", "carter-marshall-s"),
+          (r"Ambassador in Peru", "Chapin", "chapin-selden"), (r"Ambassador (?:in|to) the Dominican Republic", "Martin", "martin-john-bartlow"),
+          (r"Secretary of State.s Assistant", "Cutler", None)]
 NOT_NAME = {"Plans", "Intelligence", "Administration", "Support", "Operations", "Policy", "Programs", "Management", "Rear", "Provisional", "Acting", "Designate"}
 RANKS = (r"(?:(?:Acting |Deputy |Under |Assistant |Associate |Vice |Prime |Foreign |First |Former |Field |Brigadier |Major |Lieutenant |"
          r"Rear |Air |Special |Provisional |State |Interior |Economics |Finance |Defense |Tunisian |[A-Z][a-z]+(?:an|ish|ese) )*"
@@ -151,6 +153,11 @@ class People:
     def find(self, sur, key, office="", sender=False, given=""):
         """The person's key, or None (STYLE 2)."""
         k = self._find(sur, key, office, sender, given)
+        if k and k not in self.sent[key] | self.named[key]:                  # the entry's tag, or the volume's list: no one the heading's words deny
+            if given and self._denied(k, given):
+                return None
+            if office and not given and k not in self.vol.get(key.split("/")[0], ()) and self.roles.get(k) and self._fits(k, office) < 0.2:
+                k = None
         if k and office and not given and self._fits(k, office) < 0.34:       # another of the name held the office
             k = self._anywhere(sur, office) or k
         if office:
@@ -190,6 +197,18 @@ class People:
             return next(iter(c))
         got = self._by_office(c, v, office) if c and office else None
         return got or (self._anywhere(sur, office) if office else None)
+
+    def _denied(self, k, given):
+        """Whether the given name printed is not this person's: "Duk Shin" Choi for Choi Kyu-hah, "David E." Murphy for Daniel J."""
+        g = self.fold(re.sub(r"(?<=[A-Z])\.(?=[A-Z])", ". ", given)).split()
+        p = self.rows.get(k)
+        if not p or not g or g[0] in ("intelligence", "speaker", "senators", "congressmen", "senator", "baron", "sir", "lord", "m", "mr", "dr", "sr", "eng", "rt", "his", "h", "cia", "german", "national", "excellence", "lieut"):
+            return False
+        names = [self.fold(n).split() for n in {p["name"], self.full(k) or p["name"]} | set(p.get("names") or ())]
+        if not any(w[0] == g[0][0] for n in names for w in n):
+            return True
+        two = {n[i + 1] for n in names for i, w in enumerate(n[:-1]) if w == g[0] and len(n[i + 1]) == 1}
+        return len(g) > 1 and len(g[1]) == 1 and bool(two) and g[1] not in two
 
     def _fits(self, k, office):
         """How much of the office's words the person's descriptions hold, at best (1 where the office says too little)."""
@@ -311,6 +330,8 @@ def party(ppl, phrase, key, date, sender=False):
     p = re.sub(r"^(?:from|to|by|with) ", "", p, flags=re.I)
     out, sure, post = [], True, ""
     p = re.sub(r"\((" + "|".join(NOT_NAME) + r")\)", r"for \1", p)
+    p = re.sub(r"\bDepartment of the State\b", "Department of State", re.sub(r"^be (?=Department)", "the ", p))
+    p = re.sub(r"^(?=Embassy in )", "the ", p)
     p = re.sub(r"^the (Files?|Record)$", lambda m: "the " + m.group(1).lower(), p)
     p = re.sub(r" \([A-Z]{2,}[^)]*\)", "", p)
     p = re.sub(r",? (?:Jr|Sr)\.,?(?= of\b|$|\))", "", p)
@@ -430,7 +451,21 @@ def lower(kind):
 
 FOREIGN = re.compile(r"\b(?:Foreign (?:Minister|Secretary)|Prime Minister|Premier|Chancellor|H\. ?E\.|His (?:Excellency|Majesty)|Ambassador of|Minister (?:of|for) |USSR|U\.S\.S\.R|Soviet|First Secretary, (?!American|U)"
                      r"|(?!American|United|Asian|African|European|Inter)[A-Z][a-z]+(?:an|ian|ese|ish|ch|i|sh|ani|ak|ek|ne) (?:Ambassador|Embassy|Minister|Charg|Delegation|Foreign|President)|Embassy of (?!the United States)"
-                     r"|President of (?!the United States)|Deputy Premier|(?:Great Britain|United Kingdom|France|Germany|Italy|Japan|India|Pakistan|Israel|Iran|Turkey|Greece|Belgium|Netherlands|Canada|Australia|Mexico|Brazil)$)")
+                     r"|External Affairs|President of (?!the United States)|Deputy Premier|(?:Great Britain|United Kingdom|France|Germany|Italy|Japan|India|Pakistan|Israel|Iran|Turkey|Greece|Belgium|Netherlands|Canada|Australia|Mexico|Brazil)$)")
+
+
+# An American by the words beside the name: a bureau ("EUR—Mr. Kohler", "Mr. McGhee, S/P"), an office only this Government has.
+OURS = re.compile(r"^(?:US|U\.S\.|United States)(?:—|–|:)|^(?:The )?(?:Acting |Under )?(?:Secretary|President|Vice President)(?: of (?:State|the United States))?(?:$|, (?:Mr\. )?[A-Z])|, (?:Acting |Under )?Secretary(?: of State)?$|"
+                  r"^(?:The )?(?:Acting )?Secretary(?: of State| of Defense)? (?:Rusk|Herter|McNamara|Gates|Dillon|Fowler|Anderson)\b|"
+                  r"^(?:The )?(?:President|Vice President|President-elect) (?:Kennedy|Johnson|Eisenhower|Nixon|Humphrey)\b|^(?:The )?(?:Acting )?(?:Under )?Secretary (?!General|of|for)[A-Z]|^Secretary of State [A-Z]|\bCounsel to the President\b|\bLegal Adviser\b|"
+                  r"\bWhite House\b|\b(?:American|U\.S\.|US|United States) (?:Embassy|Ambassador|Mission|Delegation|Charg|Minister|Representative)|\bAmembassy|\bPresident of the United States")
+BUREAU = re.compile(r"^(?:[A-Z]{1,5}(?:/[A-Za-z-]{1,6})*|State|Treasury|Defense|Commerce)(?:—|–| ?- ?)|(?:—|–| - |, )(?:[A-Z]{1,4}/[A-Z-]{1,6}|EUR|ARA|NEA|FE|AF|WE|GER|SOV|BNA|RA|IO|EA|S/S|INR|ACDA|AID|OSD|JCS|NSC|[SULG])\b(?! of)|"
+                    r"\bDepartment of (?:State|Defense)\b|\b(?:Assistant|Under) Secretary\b|\bAsst\. Secy|, Secretary of (?:State|Defense|the Treasury|Commerce|Agriculture|Labor|the Interior|the Army|the Navy)$|\bAmbassador at Large\b")
+
+
+def ours(x):
+    """Whether a line of the list is of an American."""
+    return bool(OURS.search(x) or BUREAU.search(x) and not FOREIGN.search(x) and not re.search(r"\b(?:Foreign Office|Ministry|Permanent Under|Parliamentary Under)\b", x))
 
 
 def between(ppl, h, key, date):
@@ -461,6 +496,11 @@ def participants(ppl, h, key, date):
             d2 = ppl.ds.get(f"{key.split('/')[0]}/d{same.group(1)}")
             return participants(ppl, d2, f"{key.split('/')[0]}/d{same.group(1)}", date) if d2 else ([], False)
         return between(ppl, h, key, date)
+    head = [i for i, x in enumerate(flat) if HEAD.match(x) or COUNTRY.match(x) and not i]
+    if len(lists) == 1 and head[:1] == [0] and (len(head) > 1 or any(COUNTRY.match(x) for x in flat[2:])):       # "Germany, Chancellor Adenauer ..., United States, President Kennedy"
+        head = sorted({*head, *(i for i, x in enumerate(flat) if COUNTRY.match(x))})
+        lists = [flat[a + 1:b] for a, b in zip(head, head[1:] + [len(flat)]) if b > a + 1]
+        flat = [x for g in lists for x in g]
     toks, ok, heads = [], True, 0
     if len(lists) > 1:                       # by country: the first person of each list, a heading within it passed over
         for g in lists[:3]:
@@ -473,12 +513,16 @@ def participants(ppl, h, key, date):
             toks.append(got[0])
             ok = ok and got[1]
     else:                                    # one list: its first person, and the first of the other side, if its words tell one
-        side = [bool(FOREIGN.search(x)) for x in flat]
-        other = next((x for x, s in zip(flat[1:], side[1:]) if s != side[0]), flat[1] if len(flat) > 1 else "") if len(flat) > 2 else "".join(flat[1:2])
+        side = [bool(FOREIGN.search(x)) and not ours(x) for x in flat]
+        us = next((x for x in flat[1:] if ours(x)), None) if side[0] else None      # "Hallstein, his assistant, Mr. Ball": Ball
+        other = us or next((x for x, s in zip(flat[1:], side[1:]) if s != side[0]), flat[1] if len(flat) > 1 else "") if len(flat) > 2 else "".join(flat[1:2])
         for x in [flat[0], other]:
             t, good = participant(ppl, x, key, date)
+            m = re.fullmatch(r"(?:The )?([A-Z][a-z]+(?:an|ian|ese|ish|ch|i) (?:Ambassador|Foreign Minister|Prime Minister|Minister|Chargé|President))", x.strip(" .,"))
+            if not t and m and toks:         # "The French Ambassador", no name given
+                t, good = f"the {m[1]}|{m[1]}|@", True
             if not t:                        # an office with no name in it: the next who is named
-                t, good = next(((a, b) for a, b in (participant(ppl, y, key, date) for y in flat if y not in (flat[0], other)) if a and a not in toks), (None, False))
+                t, good = next(((a, b) for a, b in (participant(ppl, y, key, date) for y in (flat if HEAD.match(x) or COUNTRY.match(x) else sorted(flat, key=lambda y: ours(y) != ours(x))) if y not in (flat[0], other)) if a and a not in toks), (None, False))
             if not t or t in toks:
                 return [], False
             toks.append(t)
@@ -492,12 +536,16 @@ def participants(ppl, h, key, date):
     return toks, ok
 
 
-COUNTRY = re.compile(r"^(?:The )?(?:(?:United|Federal|Great|Soviet|New|South|Saudi|West|East|Republic|of|the|and|[A-Z]\.) ?)*(?:States|Kingdom|Britain|Republic|Germany|Union|France|Italy|US|UK|USSR|FRG|America|Americans?|British|French|Germans?|"
+HEAD = re.compile(r"^(?:For (?:the )?[A-Z][\w ]+|US|UK|U\.S\.|U\.K\.|USSR|FRG|United States|State|Defense|Department of State):?$")
+COUNTRY = re.compile(r"^(?:Argentina|Canada|Panama|Cuba|Ghana|Guinea|Korea|Burma|China|Costa Rica|Venezuela|Kenya|Libya|Turkey|Sweden|Denmark|Norway|(?:The )?Netherlands|"
+                     r"Cyprus|Laos|Honduras|Peru|Chile|(?:The )?Congo|Morocco|Mexico|Viet-?[Nn]am|(?:The )?Philippines|UAR|U\.A\.R\.|Israel|Iran|Iraq|Kuwait|Yemen|Ecuador|Brazil|Portugal):?$|^(?:The )?(?:(?:United|Federal|Great|Soviet|New|South|Saudi|West|East|Republic|of|the|and|[A-Z]\.) ?)*(?:States|Kingdom|Britain|Republic|Germany|Union|France|Italy|US|UK|USSR|FRG|America|Americans?|British|French|Germans?|"
                      r"[A-Z][a-z]+(?:ia|land|an|ay|il|co|ey|ce|el|on|ypt|aq|ish|ese|ians?|ans?))(?: (?:Side|Delegation|Participants))?:?$")
 
 
 def participant(ppl, x, key, date):
     x = re.sub(r" of (?:the )?(?:[A-Z]\w+ ?){1,3}$", "", x.strip(" .;,")) if re.match(r"^(?:The )?(?:Foreign |Prime )?(?:Minister|Ambassador|Senator|Chancellor|President|Premier|King) [A-Z]\w+ [A-Z]\w+ of ", x) else x
+    x = re.sub(r"^(?:US|UK|U\.S\.|U\.K\.|FRG|USSR|France|[A-Z][a-z]+)(?:—|:) ?(?=(?:Mr|Lord|Sir|Dr|Amb|The|M)\b)", "", x)
+    x = re.sub(r"^[A-Z][a-z]+ (?=(?:Foreign Minister|Ambassador|Prime Minister|Minister|President|Chargé) [A-Z][a-z]+ [A-Z])", "", x)      # "Thailand Foreign Minister Thanat Khoman"
     x = re.sub(r"^The Under Secretary$", "The Under Secretary of State", x.strip(" .;,"))
     x = re.sub(r"^The (?:President of the United States|President)$", "The President", x.strip(" .;,"))
     if re.match(r"^The Secretary(?: of State)?(?:$|,)", x):
@@ -595,6 +643,8 @@ def row(ppl, key, heading, date, h):
         if r["kind"] == "Memorandum" and re.search(r"Substance of Discussion|Discussion at", bare):
             r["kind"] = "Memorandum of discussion"
         r["body"] = r["body"].replace("State-Joint", "State–Joint")
+        r["body"] = re.sub(r"^(?:the )?Discussion at (?:the |an? )?(?=.*Meeting)", "", r["body"])
+        r["body"] = re.sub(r"^(Special|Informal|Regular|Joint|Emergency) (?=Meeting)", lambda x: x.group(0).lower(), r["body"])
         r["body"] = re.sub(r"^Substance of Discussions? (?:at|of) (?:an? |the )?(?:Meeting of the )?", "", r["body"])
         r["body"] = re.sub(r"^for the Record of (?:Discussion at |a |the )*", "", r["body"]).strip()
         if r["body"].lower() in ("meeting", "meetings"):
@@ -642,6 +692,9 @@ def row(ppl, key, heading, date, h):
         by, to = halves(m.group("rest"))
     elif m:
         by, to = m.groupdict().get("by") or "", m.group("to") or ""
+        if to and re.search(r"\bfor " + re.escape(to) + "$", bare) and re.search(r"\([^)]*\)$", to) and "(" not in by and \
+                re.search(r"\b(?:Assistant|Secretary|Director|Adviser|Advisor|Deputy|Counselor|Representative|Chief|Coordinator|Officer|Office|Bureau|Desk)$", by):
+            by, to = f"{by} for {to}", ""        # "the President's Special Assistant for National Security Affairs (Bundy)": one person
     if not m:
         if re.fullmatch(r"(?:Draft |Action |Intelligence |Current Intelligence |Research |Briefing |Scope )?(?:Memorandum|Paper|Note|Report|Notes)", bare):
             r["kind"] = lower(bare)
@@ -703,6 +756,10 @@ def finish(ppl, r, h, key):
         r["by"] = signed(ppl, h, key)
         if r["by"]:
             r["sure"] = r["sure"][2:].strip()
+    if r["kind"].lower().endswith("airgram") and not r["no"]:        # its number stands above or below the dateline: "A–898"
+        i = h.find("</h3>")
+        m = re.match(r"(?:.{0,70}?\b19\d\d ?(?:[—–,.]? ?\d{1,2}(?::\d\d)? ?[ap]\.m\.)?[.,]? )?(?:Airgram )?(?:No\. )?((?:CA|CG|A|G) ?[–-] ?\d+)\b", text(h[i + 5:i + 1500]))
+        r["no"] = re.sub(r" ?[–-] ?", "-", m[1]) if m else ""
     dl = re.search(r'<p class="dl[^"]*">(.*?)</p>', h, re.S)
     d = text(dl.group(1)) if dl else ""
     if re.search(r"\bundated\b", d, re.I):
