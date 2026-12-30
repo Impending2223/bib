@@ -7536,3 +7536,8 @@ Each awaits a source that gives its time; the book gives none.
 
 - cal.1962-01-17.congo: State's telegram 1208 to Léopoldville, the preparatory work FRUS 1961-63, XX, doc. 192 asks to have finished, not reached (cited at XX, doc. 185 n.3).
 - The other records behind "To check:" in this run's entries are in the witness registry, open ("not held" or "not found").
+
+## FRUS documents of Jan. 18-19, 1962 (frus-1962-01-7; notes/book-checks/frus-1962-01-7-sonnet.md)
+
+- cal.1962-01-19.iran-6, cal.1962-01-19.foreign-aid: the Lot 70 D 265 record of the NSC Standing Group of Jan. 19 (FRUS 1961-63, XVII, doc. 169; IX, doc. 130); not read.
+- cal.1962-01-03.vietnam-2: Thompson's letter of Jan. 3 to Taylor (NDU, Taylor Papers) and CM-491-62 (FRUS 1961-63, II, docs. 27, 28); not read.
