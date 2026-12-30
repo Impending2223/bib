@@ -224,6 +224,124 @@ Made page by page as the book was read: every dated event in the span the book t
 | 467-68 | 1964-07 | Ashbrook, after the nomination: "We booted a lot of them" | lead (undated) |
 | 468-69 | 1964 | The unsigned monograph "Where Pragmatism Ends," by a rival's staff man | lead (undated) |
 
+## The passed-over rows told (passed-over-republicans, Dec. 30, 2026)
+
+Copy: the Drive PDF named under "The copy", PDF page = printed + 14 (tested at pp. 10 and 400). Each old row above (the grounds "minor", "lead", "private", "undated" no longer stand: C5, C6, C10) is now told or cited; patch `inbox/2026-12-30-passed-over-republicans.yaml`.
+
+| Page | Matter | Told in (`cal.` omitted; + is words added, cite a cite added) |
+|---|---|---|
+| 10 | Amsterdam, N.Y.: a young Republican lawyer disbelieves Rockefeller's praise of Nixon | `1960-10-21.elections-1960-9`, `1960-10.elections-1960-22` |
+| 24 | Lindemer, Michigan's chairman, to a reporter: Nixon cannot make people like him | `1960-11.republican-party-2` |
+| 44 | Goldwater hires Tony Smith as press secretary | `1960.goldwater`, `1961-01.goldwater-3` |
+| 45 | Javits: Goldwater has "made it respectable to be a conservative again" | `1960.goldwater`, `1961.republican-party-15` |
+| 50-51 | Nixon's private conferences with Finch on the governorship | `1961.elections-1962-12`, `1961.republican-party-16` |
+| 60-65 | The conservative battle plan drafted by Goldwater's friends; Goldwater shocked when shown it | `1961.conservative-movement` |
+| 70 | Rockefeller's letters to Republican Congressmen on long-term foreign aid financing; Halleck's rebuke; his wire the next day | `1961.republican-party-17` |
+| 71 | A Republican's call to Hinman on Hughes's book; Hughes off the payroll before publication | `1962.republican-party-6` |
+| 72-73 | Bow telling friends in the Speaker's Lobby he may be for Rockefeller | `1962.republican-party-7` |
+| 78 | Conservatives at dinner at a correspondent's home on Goldwater's cutback | `1962.conservative-movement` |
+| 80 | New York's Republican Congressmen send Miller to the Rockefeller camp: no remarriage before the election | `1962.republican-party-8` |
+| 82 | Columbus Day parade: Rockefeller to Wagner on Morgenthau's Christian Association | `1962-10-12.elections-1962` |
+| 83 | McManus to a reporter: "not at all the kind of campaign we would have liked" | `1962.elections-1962-29` |
+| 87 | Morgenthau demands Rockefeller pledge to serve out his term | `1962.elections-1962-32` |
+| 93-94 | Longstreth in the Harrisburger bar on Scranton | `1961-01.rules-6`, `1962-08.elections-1962-3`, `1962-10.governors` |
+| 94-95 | A House Republican leader's threatening call to Scranton over the Rules Committee vote | `1961-01.rules-6`, `1962-08.elections-1962-3` |
+| 96-98 | Scranton-Dilworth debate at Philadelphia; Dilworth's empty chair at WNEP, Scranton, Scranton taking it | `1962.governors-pa`, `1962.governors-pa-2` |
+| 103 | Gould Lincoln's column, "Rocky No New Frontiersman" | `1963.republican-party-24` |
+| 104 | Goldwater to Cabell Phillips: the party should build in Congress | `1963.goldwater-2` |
+| 111 | Hinman's visit to Case's office; Javits and Keating left waiting on the Senate floor | `1963-04.republican-party-11`, `1963-04.republican-party-12`, `1963-04.republican-party-13` |
+| 112 | A liberal Senator has an aide write a memorandum on Romney | `1963-04.republican-party-13` |
+| 131 | Goldwater to Tony Smith on Rockefeller and Knight | `1963-04.goldwater-4` |
+| 133-35 | Wisconsin's leaders put up Byrnes as favorite son; a California "harmony" slate talked of; Goldwater for favorite sons; Kuchel to friends | `1963.elections-1964-5`, `1963.elections-1964-6`, `1963.elections-1964-7`, `1963.elections-1964-8` |
+| 136-37 | The Draft Goldwater Committee's first pamphlet, the map and table | `1963.elections-1964-9` |
+| 138 | Opinion Research Corporation's New York poll for the draft committee | `1963.elections-1964-10` |
+| 144 | Mathias and the twenty-eight women; Scott's mail | `1963-05.republican-party-4`, `1963-05.republican-party-5` |
+| 145 | Niebuhr's remark; Blake's statement | `1963-05.republican-party-6` |
+| 148 | A national committee member's private letter on the remarriage | `1963-05.republican-party-7` |
+| 155 | A friend to Goldwater on his chance: "Don't say that" | `1963-05.elections-1964-9`, `1963-05.goldwater-5` |
+| 155-56 | Scott's private analysis | `1963-05.elections-1964-9`, `1963-05.goldwater-5` |
+| 168 | Scranton turns down the Young Republicans' convention and the Gridiron dinner | `1963-04.elections-1964-scranton` |
+| 171-72 | Miller in Maine; Joss organizing for Goldwater | `1963-05.goldwater-6` |
+| 179 | Denver, a party worker at breakfast: "this isn't South Africa" | + `1963-06-22.republican-party` |
+| 188 | Dirksen's and Javits's Negro vote | `1961.republican-party-18`, `1962-11.republican-party-6` |
+| 190 n.9 | Kitchel persuades Goldwater that school integration is the law of the land | `1961.goldwater-3`, `1963.goldwater-3` |
+| 202 | Robby Douglass at the YR convention for Hinman; the New York delegation's reports to Rockefeller | `1963-06.republican-party-6` |
+| 203-4 | Hinman's trips to California for Kuchel; Goldwater's warnings to Kuchel, 1961-62 | `1962.republican-party-9`, `1963.elections-1964-11` |
+| 206 | Rockefeller to aides: the reaction to the remarriage promoted by his foes, Goldwater tolerating it | `1963-05.republican-party-8` |
+| 212 n.7 | Evans and Novak's column on Hinman and Johnston; Hinman's call to Johnston | + `1963-07-15.goldwater`, `1963-07.republican-party-7` |
+| 217 | Scranton to friends on the statement | `1963-07.republican-party-8` |
+| 218 | Lankler joins Rockefeller's campaign | `1963-07.elections-1964-8`, `1963-07.republican-party-8` |
+| 224 | Larsen and Folgate at the fairgrounds | + `1963-09-07.republican-party` |
+| 227 | Romney-for-President clubs in Wisconsin and Texas | `1963-09.elections-1964-13` |
+| 230 | Scranton becomes favorite son to hold Pennsylvania's delegation; to aides, "Oh, Barry's not so bad" | `1963.elections-1964-20`, `1963.elections-1964-scranton` |
+| 231 | Nixon in hotel lobbies and by letter: stay uncommitted | `1963.elections-1964-12` |
+| 233 | Renk endorses Goldwater; Ristine all but endorses him; Gillespie bars Durant and keeps Summerfield off | `1963.elections-1964-13`, `1963.elections-1964-14`, `1963.goldwater-4` |
+| 241 | Southern Republicans remonstrate with Goldwater on the TVA: "You either take Goldwater or you leave him" | `1963.goldwater-5` |
+| 244 | A computer for Goldwater's past statements | `1963.goldwater-6` |
+| 245-46 | Tower with Hall; Hall's lunch with Kitchel | `1963.elections-1964-15`, `1963.goldwater-7`, `1963.goldwater-8` |
+| 246 | Kitchel to Chalmers Roberts on Strausz-Hupé | `1963.goldwater-7`, `1963.goldwater-8` |
+| 250-51 | A well-wisher's campaign gimmick at Kitchel's office; Kitchel's evening meetings with academicians | `1963-11-22.elections-1964-8`, + `1963-11-22.goldwater-4` |
+| 251-52 | St. Louis, a Midwestern regional conference: a Republican to Barr, "your man's all through" | `1963-11-22.elections-1964-8` |
+| 256-57 | Visitors and calls to Scranton; Keisling to politicians; the magazines' articles | `1963-12.elections-1964-scranton`, `1963-12.elections-1964-scranton-2`, `1963.republican-party-27` |
+| 261-62 | Nixon to friends: "If Cabot comes home, it will have to be with either a blast or victory" | `1963-12.elections-1964-14` |
+| 266 n.9 | Tower moves his family out of their house for the night | `1963-11-22.conservative-movement`, `1963-11.goldwater-6` |
+| 267 | Telegrams to Goldwater urging him to run (La Puente's Young Republicans) | `1963-12.goldwater-10` |
+| 270 | Goldwater opens his national headquarters in the Duryea Building | + `1964-01.goldwater-6` |
+| 271 n.1 | Rockefeller left to himself at the national committee's reception | `1964-01-10.republican-party-2` |
+| 272-73 | McCabe's earlier lunches for Scranton; Gates on Wall Street | + `1963-10.elections-1964-3`, `1963.elections-1964-scranton-3` |
+| 275-76 | Scranton's men against Hugus: patronage cut, his salary ended, beaten for delegate in the primary | `1964.elections-1964-scranton-2` |
+| 277-78 | Alessandroni's write-in plan for New Hampshire forbidden; Keisling's Oregon idea; Truax's plan | `1964-01.elections-1964-scranton`, `1964-01.elections-1964-scranton-2`, `1964-01.elections-1964-scranton-4`, `1964.elections-1964-scranton-7` |
+| 286 | Goldwater to a friend on Kleindienst: "he's always been loyal to me" | `1964.goldwater-2` |
+| 287 | Kleindienst to a reporter on dividing the delegate hunt with White; Gainey's advice | `1964-01.goldwater-9`, `1964.goldwater-3` |
+| 290-91 | Hood urges Goldwater into Wisconsin; White advises against | `1964.elections-1964-10` |
+| 296 | Scranton at Kansas City (soil conservation) and the New York Economic Club | `1964.elections-1964-scranton-3` |
+| 298-99 | Scranton declines Scull's and Todd's invitations | `1964-01.elections-1964-scranton-3`, `1964.elections-1964-scranton-4` |
+| 299 | Keisling's "Friends of Bill Scranton" under Milton Baker, never formed | `1964-01.elections-1964-scranton-3`, `1964.elections-1964-scranton-4` |
+| 305 | O'Donnell's unbidden visit to New Hampshire; Lamprey's canvassing; Cotton vetoes a visit by White | `1964.elections-1964-11` |
+| 307 | Woodsville, N.H.: Goldwater leaves without shaking hands | `1964.elections-1964-12` |
+| 308 | Peggy Goldwater's mink; the "CADDY" plate | `1964.elections-1964-13` |
+| 318 | Reports of Rockefeller's dissatisfaction with Gregg; Gregg offers to quit; Lankler's late television and mailings | `1964.elections-1964-14` |
+| 323 | The *Concord Daily Monitor*'s editorial: "I. M. Undecided" | `1964-01-24.elections-1964` |
+| 324-25 | Lodge, privately, urges Rockefeller to run despite the remarriage | `1963.elections-1964-16`, `1964-01.elections-1964-primaries-7` |
+| 332-33 | McWhorter's count of non-Goldwater delegates | `1964.elections-1964-19` |
+| 339 | Rabb joins the Lodge drive to hunt delegates | `1964.elections-1964-15`, `1964.elections-1964-scranton-8` |
+| 340-41 | The Scrantons at Hobe Sound | `1964-03.elections-1964-scranton`, + `1964-04-09.elections-1964` |
+| 342 | Scranton predicting to visitors that Lodge will be nominated | `1964.elections-1964-scranton-5` |
+| 346-47 | Fairfax County, Va.: Goldwater's men take the Lake Barcroft district convention by one vote, and the county | `1964.elections-1964-16` |
+| 357-58 | Mullen's background bulletin to correspondents on Illinois | `1964-03-29.elections-1964`, cite `1964-03.elections-1964-primaries-5` |
+| 358 | Young Springfield workers' write-in for Nixon, squelched by Nixon | `1964-03-29.elections-1964`, cite `1964-03.elections-1964-primaries-5` |
+| 365 | White stops the Pennsylvania Goldwater men from challenging Scranton on the ballot | `1964.elections-1964-scranton-6` |
+| 370 | Truax's purchase of space in Oregon's voters' guide; Scranton orders it canceled | `1964-04.elections-1964-scranton` |
+| 373-74 | Shadegg named Western States director; Durno, not Unander, Oregon chairman | `1963.elections-1964-19`, `1964-04.elections-1964-7` |
+| 378 | Shadegg's letter in *National Review* on Oregon | `1964-06-02.elections-1964-4` |
+| 385-86 | Joseph Martin pleads with both camps to stay out of California's primary; the Congressmen's unity delegation; Knowland's front-page editorial in the *Oakland Tribune* | `1963.elections-1964-17`, `1963.elections-1964-18` |
+| 389-91 | Spencer and Roberts's registration drive among Negroes and Mexicans; Rockefeller's petitions filed just before Apr. 3; "Operation Q," 50,000 signatures the first day | cite `1964-03-04.goldwater`, `1964-04.elections-1964-8`, `1964.elections-1964-18`, `1964.elections-1964-20` |
+| 392-93 | San Diego: Knowland's day of twenty-four appearances for Goldwater | `1964-03.goldwater-10`, `1964-04.goldwater-5` |
+| 393-94 | Goldwater at Long Beach, the Sports Arena, and the Bay Area | `1964-03.goldwater-10`, `1964-04.goldwater-5` |
+| 395 | Stassen's petitions ruled invalid; off the ballot | cite `1964-04.elections-1964` |
+| 398-99 | Eisenhower to Gettysburg by train; Humphrey and Harlow keeping him neutral | `1964-05.elections-1964-7` |
+| 420 | McCabe pledges a large sum to Keisling for any Scranton effort | `1964-06.elections-1964-scranton-7`, `1964-06.elections-1964-scranton-9` |
+| 425-26 | Romney absent from the Republican governors' caucus at Miami Beach and the founding meeting of the Republican Governors Association at Denver | `1963.republican-party-25`, `1963.republican-party-26`, + `1964-06-07.republican-party` |
+| 434-35 | Kleindienst to Scranton's aides: "And who needs Pennsylvania?" | + `1964-06-09.elections-1964-scranton-6`, `1964-06.elections-1964-scranton-8` |
+| 467-68 | Ashbrook, after the nomination: "We booted a lot of them" | `1964-07.goldwater-2`, `1964.republican-party-7` |
+| 468-69 | The unsigned monograph "Where Pragmatism Ends," by a rival's staff man | `1964-07.goldwater-2`, `1964.republican-party-7` |
+
+Distinct, of patch-check's "a duplicate of" warnings (read; the rest are matches on common words): `cal.1964-05.elections-1964-7` from `-6` (early May and the train home; May 25 and the article); `cal.1964-01.goldwater-9` from `-goldwater`, `-2`, `-6` (to a reporter); `cal.1964-01.elections-1964-scranton` from `cal.1964-02.elections-1964-2` (Alessandroni's plan; Scranton's public step); `cal.1963.goldwater-7` from `cal.1963.elections-1964-15` (the lunch; Tower's approaches); `cal.1961.elections-1962-12` from `-2` (the two accounts differ on Finch: not reconciled); `cal.1961-01.rules-6` from `cal.1961-01.republican-party-congress-2`; `cal.1961-01.goldwater-3` from `-goldwater-2`; `cal.1961.goldwater-3` from `-goldwater-2`; `cal.1963-07-15.goldwater` carries p. 212's statement by add-words.
+
+Errors of the book seen: p. 244 dates Kitchel's arrival "September of 1964" (1963 is meant; told in the existing entries).
+
+Witnesses: nine new rows in `inbox/witnesses/2026-12-30-passed-over-republicans.yaml`, with their edges, none read (none held). New rows in `sources/people.yaml`: tony-smith, robert-mcmanus, gould-lincoln, cabell-phillips, cyril-joss, robert-douglass, alexander-lankler, ty-gillespie, richard-durant, charles-barr, william-keisling, william-murphy, paul-hugus, wayne-hood, milton-baker, teague, jack-macdonald, robert-mullen, william-roberts, roy-larsen, emmett-folgate, mary-scranton.
+
+## Passed over (passed-over-republicans)
+
+Told besides the rows, from old rows of Passed over above on the same pages: `cal.1962-10.governors` (p. 93, the debates), `cal.1964-01.elections-1964-primaries-7` (p. 324), words added to `cal.1964-06-09.elections-1964-scranton-6` (p. 434). No unit was passed over on a ground of C10 or C11. List made: the pages of the old rows and their notes, read page by page against the calendar; not the whole book. Vote totals on these pages (pp. 93, 98, 365) are returns, not entered again. The sweep was by the rows and by what was seen beside them, not a unit-by-unit ledger of every page: an auditor should read the pages for further units.
+
+## Leads (passed-over-republicans)
+
+- "Where Pragmatism Ends" (468–69): the monograph, not held; its author.
+- The national committee member's private letter (148): the writer.
+- "A Conservative Creed" (190): *Mr. Conservative: Barry Goldwater* (1961), not held; the month.
+
 ## The press (R13)
 
 date | outlet | broadcast, front page or cover | the items | page --- | --- | --- | --- | --- 1960-10 | *Chicago Tribune* | column | Willard Edwards: Nixon's train like Hoover's of 1932 | 7 1963 | Washington *Evening Star* | column | Gould Lincoln, "Rocky No New Frontiersman" | 103 1963-05-03 | *Detroit News* | editorial | "George—Come Home" (cited on its entry) | 162 1963-05-05 | *Washington Post* | | CQ's poll of the 1960 delegates beside the news of the remarriage | 174 n.11 1963-09-17 | *New York Times* | | Cabell Phillips on Dodger Stadium, "a welcome such as is usually reserved for a Presidential candidate" | 226 1963-10 | Washington *Evening Star* | column | McGrory on Goldwater's first visit to New Hampshire | 304 1964-01-07 | *Concord Daily Monitor* | front page, banner | "GOLDWATER SETS GOALS: END SOCIAL SECURITY, HIT CASTRO" | 310 1964-01-24 | *Concord Daily Monitor* | editorial | "I. M. Undecided" | 323 1964-04-10 | *Washington Post* | front page | "SCRANTON ALL BUT QUITS RACE" | 341 1964-04-29 | United Press International | | Durno on Goldwater's Oregon schedule (entered) | 377 1964-05-03 | Associated Press | | from Dallas: Lodge's write-in in Texas the surprise | 366 n.12 1964-05-25 | *New York Herald Tribune* | front page | Eisenhower's article; Drummond's column beside it (cited on its entry) | 399-400 1964-06-02 | *National Review* | | Shadegg's letter on Oregon | 378 1964-06-17 | *New York Times* | | Loftus on Scranton's decision (a witness) | 436-37 1964-11-04 | *New York Herald Tribune* | column | Breslin from Phoenix on Goldwater's concession | 3
