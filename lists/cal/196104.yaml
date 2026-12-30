@@ -7090,6 +7090,7 @@ entries:
   - id: cal.1961-04-12.europe-and-the-alliance-7
     when: Apr. 12
     date: '1961-04-12'
+    time: 1961-04-12T15:00Z
     place: washington
     thread: europe-and-the-alliance
     also: [west-germany, berlin-and-vienna]
@@ -7097,8 +7098,7 @@ entries:
       - cal.1961-04-12.europe-and-the-alliance
     c: Adenauer comes to Washington determined to be reassured that Kennedy will be as stalwart as Eisenhower on Berlin and West Germany, and, facing September elections with his party slipping in polls against Brandt's coalition, to show voters he can work with him.
     n: '[[w.beschloss-crisis-years]], 241. See [[cal.1961-04-12.europe-and-the-alliance]]. Names: Adenauer, Kennedy, Brandt.'
-    tags: ['name:adenauer-konrad', 'name:kennedy-john-f', 'name:brandt-willy']
-    time: 1961-04-12T15:00Z
+    tags: [name:adenauer-konrad, name:kennedy-john-f, name:brandt-willy]
     time_zone: America/New_York
   - id: cal.1961-04-12.europe-and-the-alliance-2
     when: Apr. 12
@@ -17078,10 +17078,13 @@ entries:
   - id: cal.1961-04-22.press-and-broadcasting
     when: Apr. 22
     date: '1961-04-22'
+    time: 1961-04-22T15:00Z
+    time_approx: true
+    time_zone: America/New_York
     thread: press
     also: [cuba-bay-of-pigs]
     c: 'Mid-morning. Kennedy, angry at the morning papers: "The publishers have to understand that we''re never more than a miscalculation away from war." Salinger suggests he say so to the publishers on Apr. 27; Kennedy agrees and has Salinger give his thinking to Sorensen, who will write the speech. By Salinger''s account; he later calls it bad advice.'
-    n: '[[w.salinger-with-kennedy]], 154–55, 158. Check: the day (the morning after the press conference, the A.M. papers critical of it; but "six days" before Apr. 27). See [[cal.1961-04-21.cuba]]. Names: Kennedy, Salinger, Sorensen.'
+    n: '[[w.salinger-with-kennedy]], 154–55, 158; [[w.beschloss-crisis-years]], 313. Check: the day (the morning after the press conference, the A.M. papers critical of it; but "six days" before Apr. 27). See [[cal.1961-04-21.cuba]]. Names: Kennedy, Salinger, Sorensen.'
     tags: [name:salinger-pierre, name:kennedy-john-f, name:sorensen-theodore-c]
   - id: cal.1961-04-22.china-leadership
     when: Apr. 22
@@ -20563,16 +20566,17 @@ entries:
     date: '1961-04-27'
     place: nyc
     thread: press
-    c: 'Address to the newspaper publishers in New York: a call for self-restraint in a cold war.{1} The press reads it as a call for censorship.{2}'
-    n: '[FRUS 1961–63, X, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v10/d196) (Schlesinger: the appeal to the press feeds Europe''s fear). Address "The President and the Press" Before the American Newspaper Publishers Association, [1961 Pub. Papers 334](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=392) (Apr. 27, 1961). [[w.reeves-president-kennedy]], 108–09; [[w.sorensen-kennedy]], 320–21; [[w.salinger-with-kennedy]], 155–57 (the address to the ANPA Bureau of Advertising at the Waldorf-Astoria; the editorials read it as a rebuke and a forewarning of censorship; Daniels''s letter). To check: [[w.kennedy-and-the-press]]; [*New York Times*, Apr. 28, 1961](https://timesmachine.nytimes.com/timesmachine/1961/04/28/issue.html) (cited by [[w.reeves-president-kennedy]], 109).'
+    c: 'Address to the newspaper publishers in New York: a call for self-restraint in a cold war.{1} The press reads it as a call for censorship.{2} He says that if the press awaits a declaration of war, "no war ever posed a greater threat to our security"; editorial writers and columnists see an effort to shift the blame for the Bay of Pigs onto the press.{3}'
+    n: '[FRUS 1961–63, X, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v10/d196) (Schlesinger: the appeal to the press feeds Europe''s fear). Address "The President and the Press" Before the American Newspaper Publishers Association, [1961 Pub. Papers 334](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=392) (Apr. 27, 1961). [[w.reeves-president-kennedy]], 108–09; [[w.sorensen-kennedy]], 320–21; [[w.salinger-with-kennedy]], 155–57 (the address to the ANPA Bureau of Advertising at the Waldorf-Astoria; the editorials read it as a rebuke and a forewarning of censorship; Daniels''s letter); [[w.beschloss-crisis-years]], 313–14. To check: [[w.kennedy-and-the-press]]; [*New York Times*, Apr. 28, 1961](https://timesmachine.nytimes.com/timesmachine/1961/04/28/issue.html) (cited by [[w.reeves-president-kennedy]], 109).'
     src:
-      c: d4d80793
+      c: 357afcdd
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=392: 1, 2'
         - 'w.reeves-president-kennedy 108–09: 1, 2'
         - 'via w.reeves-president-kennedy 109 n.the-publishers-clapped-politely-only-twice: 2'
         - 'w.sorensen-kennedy 320–21: 1, 2'
         - 'w.salinger-with-kennedy 155–57: 1, 2'
+        - 'w.beschloss-crisis-years 313–14: 3'
     tags: [name:kennedy-john-f, a:place:new-york-city]
     short: the publishers' speech
   - id: cal.1961-04-27.japan-and-korea
@@ -24224,3 +24228,33 @@ entries:
     c: At Adenauer's visit, heavily coached and trying to seem spontaneous, Kennedy senses he is "talking not only to a different generation but to a different era, a different world"; he tells Jacqueline Kennedy that Adenauer has hung on too long, turning mean and bitter, and is impatient with his thirst for what Sorensen calls "repetitious reassurances of our love and honor."
     n: '[[w.beschloss-crisis-years]], 241. To check: a draft of *A Thousand Days* from Jacqueline Kennedy''s interview, V, 43–4, VI, 1–4; [[w.sorensen-kennedy]], 559 (cited by [[w.beschloss-crisis-years]], 241). Names: Kennedy, Adenauer, Jacqueline Kennedy, Sorensen. Check: the day.'
     tags: [name:kennedy-john-f, name:adenauer-konrad, name:kennedy-jacqueline, name:sorensen-theodore-c]
+  - id: cal.1961-04.cuba-bay-of-pigs-37
+    when: Apr., after the Bay of Pigs
+    date: 1961-04
+    at: after 1961-04-19
+    thread: cuba-bay-of-pigs
+    also: [robert-kennedy]
+    c: Robert Kennedy tells the President that Khrushchev "must have thought there was something sinister and complicated behind it all or otherwise we would not have done anything quite as stupid."
+    n: '[[w.beschloss-crisis-years]], 293. Made public: [[w.beschloss-crisis-years]] (1991). Names: Robert Kennedy, Kennedy, Khrushchev.'
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1961-04.robert-kennedy
+    when: Apr., after the Bay of Pigs
+    date: 1961-04
+    at: after 1961-04-19
+    thread: robert-kennedy
+    also: [cuba-bay-of-pigs]
+    c: 'Kennedy, of his brother: "I should have had him involved from the beginning." Frustrated by advice from men he had barely known, he drops his qualms about openly using Robert, virtually absent from the February and March meetings on a summit and Cuba, on matters outside Justice.'
+    n: '[[w.beschloss-crisis-years]], 296, 303. Made public: [[w.beschloss-crisis-years]] (1991). Names: Kennedy, Robert Kennedy.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Billings, later: the President "realized how right the old man had been": "When the crunch came, family members were the only ones you could count on"; from then the Presidency was "a sort of collaboration between them" ([[w.beschloss-crisis-years]], 296).'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, ok:fields-place]
+  - id: cal.1961-04.vietnam-3
+    when: Apr., after the Bay of Pigs
+    date: 1961-04
+    at: after 1961-04-19
+    thread: vietnam
+    c: 'Robert Kennedy is advised that the best place to stand and fight in Southeast Asia is not Laos but Vietnam: more unified, its forces larger and better trained, open to the sea and to American air and naval power.'
+    n: '[[w.beschloss-crisis-years]], 337. Made public: [[w.beschloss-crisis-years]] (1991). To check: Rust, *Kennedy in Vietnam*, 34 (cited by [[w.beschloss-crisis-years]], 337). Names: Robert Kennedy. Check: the month.'
+    tags: [name:kennedy-robert-f, ok:fields-place]

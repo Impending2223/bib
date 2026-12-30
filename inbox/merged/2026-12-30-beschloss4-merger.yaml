@@ -1,0 +1,58 @@
+patch: 2026-12-30-beschloss4-merger
+by: merger of Beschloss turn 4 (w.beschloss-crisis-years, pp. 291-352)
+ops:
+- add-words:
+    id: cal.1961-08-31.berlin-and-vienna
+    after: end
+    words: Worried that Khrushchev may test him by downing Western planes to West Berlin, Kennedy approves McNamara's proposal that the aircraft get permission before firing at ground targets.
+    item: '[[w.beschloss-crisis-years]], 295'
+- add-words:
+    id: cal.1961-08-03.testing
+    after: end
+    words: 'Not very hopeful of delaying resumption much beyond the start of 1962: "What we don''t know can hurt us."'
+    item: '[[w.beschloss-crisis-years]], 292'
+- edit:
+    id: cal.1961-08-03.testing-5
+    base: 97da43a3
+    kind: correct
+    set:
+      c: At Thompson's instance Kennedy toys with asking for a limited ban, in the atmosphere and underwater, but fears it would weaken the American position. In early August most advisers think renewed testing inevitable if the Soviets stay against a treaty.
+      when: Aug., early
+      date: 1961-08
+      at: before 1961-08-01
+      n: '[[w.beschloss-crisis-years]], 292. Made public: [[w.beschloss-crisis-years]] (1991). Names: Kennedy, Thompson. The page dates the advisers'' view in early August; the words on resumption by 1962 are of the letter to Macmillan, [[cal.1961-08-03.testing]].'
+      tags:
+      - name:kennedy-john-f
+      - name:thompson-llewellyn-e
+    unset:
+    - part_of
+    - time_range
+    - time_band
+    - time_zone
+    - range_basis
+- edit:
+    id: cal.1962.elections-1962-29
+    base: '55854528'
+    kind: reword
+    set:
+      c: 'Kennedy tells Ben Bradlee, of the *Boston Globe*''s disclosure that Edward Kennedy had cheated on a Harvard Spanish test: "It won''t go over with the WASPs. They take a very dim view of looking over your shoulder at someone else''s exam paper. They go in more for stealing from stockholders and banks."'
+      when: Mar., after the 30th
+      date: 1962-03
+      at: after 1962-03-30
+- follows:
+    id: cal.1962.elections-1962-29
+    add:
+    - cal.1962-03-30.elections-1962
+- edit:
+    id: cal.1961-09-13.ghana-3
+    base: 217806e5
+    kind: reword
+    set:
+      when: Sept., late
+      date: 1961-09
+      n: '[[w.beschloss-crisis-years]], 310 n.*. Made public: [[w.beschloss-crisis-years]] (1991). Names: Rostow, Kennedy, Nkrumah. Check: the day: the book says later in the month, and Rostow''s memorandum of Sept. 13 on the cadets (FRUS 1961–63, XXI, doc. 230) does not have the words.'
+    unset:
+    - part_of
+- check:
+    id: cal.1961-09-05.berlin-and-vienna-12
+    text: 'Check: the day; the page gives none.'

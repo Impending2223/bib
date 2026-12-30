@@ -4114,7 +4114,7 @@ entries:
       - cal.1961-07-08.berlin-and-vienna-2
     c: Khrushchev says Adenauer is "shouting himself hoarse for nuclear weapons"; "These are forced measures, comrades"; Kennedy's call for peaceful competition is "much better" than competing in ever more destructive weapons.
     n: '[[w.beschloss-crisis-years]], 245–46. See [[cal.1961-07-08.berlin-and-vienna-2]]. Names: Khrushchev, Adenauer, Kennedy.'
-    tags: ['name:khrushchev-nikita-s', 'name:adenauer-konrad', 'name:kennedy-john-f']
+    tags: [name:khrushchev-nikita-s, name:adenauer-konrad, name:kennedy-john-f]
   - id: cal.1961-07-08.china-leadership
     when: July 8
     date: '1961-07-08'
@@ -6682,12 +6682,13 @@ entries:
     thread: opinion
     also: [testing]
     c: 'Gallup, June 23–28: the United States to resume nuclear tests now, 55 percent; not, 26.{1}'
-    n: '[[w.gallup-poll]], III, 1726; [[w.sorensen-kennedy]], 618 (more than two to one for resuming).'
+    n: '[[w.gallup-poll]], III, 1726; [[w.sorensen-kennedy]], 618 (more than two to one for resuming); [[w.beschloss-crisis-years]], 292.'
     src:
       c: 5cc76aac
       rows:
         - 'w.gallup-poll III, 1726: 1'
         - 'w.sorensen-kennedy 618: 1'
+        - 'w.beschloss-crisis-years 292: 1'
     tags: [a:polity:us]
   - id: cal.1961-07-12.berlin-and-vienna
     when: July 12
@@ -7751,14 +7752,14 @@ entries:
   - id: cal.1961-07-13.berlin-and-vienna-18
     when: July 13
     date: '1961-07-13'
+    time: 1961-07-13T20:10Z
     place: washington
     thread: berlin-and-vienna
     follows:
       - cal.1961-07-13.berlin-and-vienna
     c: At the NSC on Berlin, McNamara recommends declaring a national emergency, calling up reserves and National Guard, extending active service, bringing dependents home from Europe and asking Congress for $4.3 billion more; Acheson holds that call-ups late in the crisis would sway Khrushchev no more than "dropping bombs after he had forced the issue to the limit"; Johnson says the President "should take the lead," lest Congress think him shifting the burden to it.
     n: '[[w.beschloss-crisis-years]], 247. Check: Beschloss has McNamara recommend the emergency (247); the record has him say it can wait. See [[cal.1961-07-13.berlin-and-vienna]]. Names: McNamara, Acheson, Johnson, Khrushchev.'
-    tags: ['name:mcnamara-robert-s', 'name:acheson-dean-g', 'name:johnson-lyndon-b', 'name:khrushchev-nikita-s']
-    time: 1961-07-13T20:10Z
+    tags: [name:mcnamara-robert-s, name:acheson-dean-g, name:johnson-lyndon-b, name:khrushchev-nikita-s]
   - id: cal.1961-07-13.goldwater
     when: July 13
     date: '1961-07-13'
@@ -10850,9 +10851,11 @@ entries:
       - cal.1961-07-15.berlin-and-vienna-4
     c: Over lunch Nitze warns Menshikov that the Soviet Union would be devastated by the multimegaton attacks in American war plans.
     n: '[[w.beschloss-crisis-years]], 255. See [[cal.1961-07-15.berlin-and-vienna-4]]. Names: Nitze, Menshikov.'
-    tags: ['name:nitze-paul', 'name:menshikov-mikhail']
+    tags: [name:nitze-paul, name:menshikov-mikhail]
     time_zone: America/New_York
-    time_range: ['1961-07-15T15:00Z', '1961-07-15T20:00Z']
+    time_range:
+      - 1961-07-15T15:00Z
+      - 1961-07-15T20:00Z
   - id: cal.1961-07-15.berlin-and-vienna-5
     when: July 15
     date: '1961-07-15'
@@ -11412,7 +11415,7 @@ entries:
       - cal.1961-07-17.berlin-and-vienna-3
     c: Sorensen cautions the President against engaging Khrushchev's prestige "to a point where he felt he could not back down from a showdown" and provoking faster action in the arms race, reflecting the views of Bohlen, Thompson and most White House colleagues.
     n: '[[w.beschloss-crisis-years]], 257. See [[cal.1961-07-17.berlin-and-vienna-3]]. Names: Sorensen, Kennedy, Khrushchev, Bohlen, Thompson.'
-    tags: ['name:sorensen-theodore-c', 'name:kennedy-john-f', 'name:khrushchev-nikita-s', 'name:bohlen-charles-e', 'name:thompson-llewellyn-e']
+    tags: [name:sorensen-theodore-c, name:kennedy-john-f, name:khrushchev-nikita-s, name:bohlen-charles-e, name:thompson-llewellyn-e]
   - id: cal.1961-07-17.china-leadership
     when: July 17
     date: '1961-07-17'
@@ -13840,9 +13843,11 @@ entries:
       - cal.1961-07-19.berlin-and-vienna
     c: Bundy calls the NSC meeting on Berlin "the most important NSC meeting that we have had"; Kennedy, fearing Khrushchev would take the city piece by piece, says that if Khrushchev believes all America has is the atomic bomb he will think it unlikely to be used.
     n: '[[w.beschloss-crisis-years]], 256–57. See [[cal.1961-07-19.berlin-and-vienna]]. Names: McGeorge Bundy, Kennedy, Khrushchev.'
-    tags: ['name:bundy-mcgeorge', 'name:kennedy-john-f', 'name:khrushchev-nikita-s']
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:khrushchev-nikita-s]
     time_zone: America/New_York
-    time_range: ['1961-07-19T20:00Z', '1961-07-19T23:00Z']
+    time_range:
+      - 1961-07-19T20:00Z
+      - 1961-07-19T23:00Z
   - id: cal.1961-07-19.berlin-and-vienna-15
     when: July 19
     date: '1961-07-19'
@@ -13852,9 +13857,11 @@ entries:
       - cal.1961-07-19.berlin-and-vienna-14
     c: 'Kennedy approves a buildup: an airlift, six more divisions to Europe by the December treaty deadline, more naval, bomber, tactical and transport strength, $3.5 billion more, $6 billion in all since the inauguration, and standby authority to triple draft calls, call up reserves and embargo the Warsaw Pact.'
     n: '[[w.beschloss-crisis-years]], 257. See [[cal.1961-07-19.berlin-and-vienna]]. Names: Kennedy.'
-    tags: ['name:kennedy-john-f']
+    tags: [name:kennedy-john-f]
     time_zone: America/New_York
-    time_range: ['1961-07-19T20:00Z', '1961-07-19T23:00Z']
+    time_range:
+      - 1961-07-19T20:00Z
+      - 1961-07-19T23:00Z
   - id: cal.1961-07-19.berlin-and-vienna-16
     when: July 19
     date: '1961-07-19'
@@ -13864,9 +13871,11 @@ entries:
       - cal.1961-07-19.berlin-and-vienna-15
     c: Kennedy trims Acheson's request by $800 million and refuses immediate mobilization, moved in part by a Thompson cable for a measured long buildup; he resolves to "lean forward" on negotiations once resolve is shown and not let Khrushchev choose the "framework of discussion"; a national emergency is "an alarm bell which could only be rung once", which would only convince the Soviets "of our panic."
     n: '[[w.beschloss-crisis-years]], 257. See [[cal.1961-07-19.berlin-and-vienna]]. Names: Kennedy, Acheson, Thompson, Khrushchev.'
-    tags: ['name:kennedy-john-f', 'name:acheson-dean-g', 'name:thompson-llewellyn-e', 'name:khrushchev-nikita-s']
+    tags: [name:kennedy-john-f, name:acheson-dean-g, name:thompson-llewellyn-e, name:khrushchev-nikita-s]
     time_zone: America/New_York
-    time_range: ['1961-07-19T20:00Z', '1961-07-19T23:00Z']
+    time_range:
+      - 1961-07-19T20:00Z
+      - 1961-07-19T23:00Z
   - id: cal.1961-07-19.berlin-and-vienna-17
     when: July 19
     date: '1961-07-19'
@@ -13876,9 +13885,11 @@ entries:
       - cal.1961-07-19.berlin-and-vienna-16
     c: Kennedy raises fallout shelters, told that 79 million would die in an attack without them and 50 million with them, and decides to ask Congress $207 million for civil defense. Acheson insists on an emergency and a call-up no later than September; McNamara calls a rigid timetable wrong, not wanting large reserves on hand with no mission, the six new Army and two Marine divisions able to go at once.
     n: '[[w.beschloss-crisis-years]], 258. Check: Beschloss has Acheson insist on an emergency and a call-up by September and McNamara refuse the timetable (258), where the record has Acheson accept a flexible one. See [[cal.1961-07-19.berlin-and-vienna]]. Names: Kennedy, Acheson, McNamara.'
-    tags: ['name:kennedy-john-f', 'name:acheson-dean-g', 'name:mcnamara-robert-s']
+    tags: [name:kennedy-john-f, name:acheson-dean-g, name:mcnamara-robert-s]
     time_zone: America/New_York
-    time_range: ['1961-07-19T20:00Z', '1961-07-19T23:00Z']
+    time_range:
+      - 1961-07-19T20:00Z
+      - 1961-07-19T23:00Z
   - id: cal.1961-07-19.vietnam
     when: July 19
     date: '1961-07-19'
@@ -18433,9 +18444,11 @@ entries:
       - cal.1961-07-24.berlin-and-vienna
     c: Robert Kennedy holds that a tax would help Americans "understand the seriousness of the situation"; Rusk, McNamara and Johnson agree; Dillon warns it might kill the recovery, and the President, later telling O'Donnell he "couldn't believe" his brother could think of it, overrules them. By O'Donnell, after consulting Wilbur Mills, he tells Robert it "would have been stuck in the House" for twenty-five years.
     n: '[[w.beschloss-crisis-years]], 257–58. See [[cal.1961-07-24.berlin-and-vienna]]. Names: Robert Kennedy, Rusk, McNamara, Johnson, Dillon, Kennedy, O''Donnell, Mills.'
-    tags: ['name:kennedy-robert-f', 'name:rusk-dean', 'name:mcnamara-robert-s', 'name:johnson-lyndon-b', 'name:dillon-c-douglas', 'name:kennedy-john-f', 'name:odonnell-kenneth-p', 'name:mills-wilbur-d']
+    tags: [name:kennedy-robert-f, name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, name:dillon-c-douglas, name:kennedy-john-f, name:odonnell-kenneth-p, name:mills-wilbur-d]
     time_zone: America/New_York
-    time_range: ['1961-07-24T13:00Z', '1961-07-24T21:00Z']
+    time_range:
+      - 1961-07-24T13:00Z
+      - 1961-07-24T21:00Z
     time_band: workday daytime
     range_basis: kind
   - id: cal.1961-07-24.goldwater
@@ -19500,6 +19513,7 @@ entries:
   - id: cal.1961-07-25.berlin-and-vienna-11
     when: July 25
     date: '1961-07-25'
+    time: 1961-07-26T02:00Z
     place: washington
     thread: berlin-and-vienna
     also: [defense, economy]
@@ -19507,11 +19521,11 @@ entries:
       - cal.1961-07-25.berlin-and-vienna
     c: 'In a passage of the Berlin address Taylor suggested, Kennedy says: "West Berlin is militarily untenable. So was Bastogne. And so, in fact, was Stalingrad. . . . We do not want to fight, but we have fought before." At Bundy''s suggestion he acknowledges the Soviet "historical concern" for security after "ravaging invasions"; the U.S. will "remove any irritants in West Berlin" but not its freedom; in a line of Murrow''s, no negotiating with those who say "What''s mine is mine, and what''s yours is negotiable."'
     n: '[[w.beschloss-crisis-years]], 260. See [[cal.1961-07-25.berlin-and-vienna]]. Names: Kennedy, Taylor, McGeorge Bundy, Murrow.'
-    tags: ['name:kennedy-john-f', 'name:taylor-maxwell', 'name:bundy-mcgeorge', 'name:murrow-edward-r']
-    time: 1961-07-26T02:00Z
+    tags: [name:kennedy-john-f, name:taylor-maxwell, name:bundy-mcgeorge, name:murrow-edward-r]
   - id: cal.1961-07-25.berlin-and-vienna-12
     when: July 25
     date: '1961-07-25'
+    time: 1961-07-26T02:00Z
     place: washington
     thread: berlin-and-vienna
     also: [defense, economy]
@@ -19519,8 +19533,7 @@ entries:
       - cal.1961-07-25.berlin-and-vienna-11
     c: The source of trouble and tension is Moscow, Kennedy says in the Berlin address, quoting himself to Khrushchev at Vienna in a line de Gaulle provided; "we seek peace, but we shall not surrender"; he closes with a personal word he had scrawled in his bedroom, asking the country's help, advice and prayers.
     n: '[[w.beschloss-crisis-years]], 260–61. See [[cal.1961-07-25.berlin-and-vienna]]. Names: Kennedy, Khrushchev, de Gaulle.'
-    tags: ['name:kennedy-john-f', 'name:khrushchev-nikita-s', 'name:de-gaulle-charles']
-    time: 1961-07-26T02:00Z
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:de-gaulle-charles]
   - id: cal.1961-07-25.press-and-broadcasting
     when: July 25
     date: '1961-07-25'
@@ -20876,7 +20889,7 @@ entries:
       - cal.1961-07-26.berlin-and-vienna
     c: 'Kennedy seems to Khrushchev, as he tells McCloy, a "reasonable young man" full of energy, but in war would be "the last President of the United States", the next war to be decided by the biggest rockets, which are Soviet. He softens the threat: he still believes in the President''s good sense, both peoples should be friends, and access to Berlin and the German problem, "the only serious one between us," should be negotiated.'
     n: '[[w.beschloss-crisis-years]], 262–63. See [[cal.1961-07-26.berlin-and-vienna]]. Names: Khrushchev, McCloy, Kennedy.'
-    tags: ['name:khrushchev-nikita-s', 'name:mccloy-john-j', 'name:kennedy-john-f']
+    tags: [name:khrushchev-nikita-s, name:mccloy-john-j, name:kennedy-john-f]
   - id: cal.1961-07-26.berlin-and-vienna-22
     when: July 26–27
     date: '1961-07-26'
@@ -21304,7 +21317,7 @@ entries:
       - cal.1961-07-26.berlin-and-vienna-7
     c: Nixon asks why Kennedy does not also resume nuclear testing and move against Castro; he and other Republicans say the President should have raised taxes or cut social programs.
     n: '[[w.beschloss-crisis-years]], 261. See [[cal.1961-07-26.berlin-and-vienna-7]]. Names: Nixon, Kennedy, Castro.'
-    tags: ['name:nixon-richard-m', 'name:kennedy-john-f', 'name:castro-fidel']
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel]
   - id: cal.1961-07-26.ghana
     when: July 26
     date: '1961-07-26'
@@ -21959,12 +21972,12 @@ entries:
     place: pitsunda
     thread: testing
     also: [soviet-union]
-    part_of: cal.1961-07-26.berlin-and-vienna
     follows:
       - cal.1961-07-26.testing-2
+    part_of: cal.1961-07-26.berlin-and-vienna
     c: 'Khrushchev tells McCloy the Soviets now have a hundred-megaton hydrogen bomb, the world''s largest; he had told his scientists: "Don''t piss in your pants. You''ll have your chance soon enough."'
     n: '[[w.beschloss-crisis-years]], 263. Check: Beschloss has Khrushchev claim the bomb in hand, the record that it needs testing (263). See [[cal.1961-07-26.testing-2]]. Names: Khrushchev, McCloy.'
-    tags: ['name:khrushchev-nikita-s', 'name:mccloy-john-j']
+    tags: [name:khrushchev-nikita-s, name:mccloy-john-j]
   - id: cal.1961-07-26.testing-3
     when: July 26–27
     date: '1961-07-26'
@@ -24596,6 +24609,14 @@ entries:
     c: 'Robert Hartmann in the *Los Angeles Times*: Kennedy was "trying very hard to be a great leader of a troubled nation, yet he conveyed the impression that he was the most troubled citizen of all." The *Indianapolis News*: America has been waiting for that kind of talk from the White House.'
     n: '[[w.beschloss-crisis-years]], 261. To check: *Los Angeles Times*, July 28, 1961; *Indianapolis News*, July 28, 1961 (cited by [[w.beschloss-crisis-years]], 261). Names: Hartmann, Kennedy.'
     tags: [name:hartmann-robert-t, name:kennedy-john-f]
+  - id: cal.1961-07-28.soviet-union
+    when: July 28
+    date: '1961-07-28'
+    place: moscow
+    thread: soviet-union
+    c: Thompson reports that by a Soviet Jew once a diplomat under Litvinov, Foreign Ministry officials complain of "no voice in foreign policy" since Adzhubei became his father-in-law's foreign affairs adviser; Khrushchev hesitates to give him party or government rank for fear of charges of nepotism.
+    n: '[[w.beschloss-crisis-years]], 342. Made public: [[w.beschloss-crisis-years]] (1991). To check: Thompson to Rusk, July 28, 1961, JFK Library (cited by [[w.beschloss-crisis-years]], 342). Names: Thompson, Adzhubei, Khrushchev, Litvinov.'
+    tags: [name:thompson-llewellyn-e, name:adzhubei-aleksei, name:khrushchev-nikita-s, name:litvinov]
   - id: cal.1961-07-29.vietnam
     when: July 29
     date: '1961-07-29'
@@ -25125,7 +25146,7 @@ entries:
       - cal.1961-07-30.berlin-and-vienna
     c: 'Fulbright, on the East Germans'' border: "Next week, if they chose to close their borders, they could, without violating any treaty."'
     n: '[[w.beschloss-crisis-years]], 264. See [[cal.1961-07-30.berlin-and-vienna]]. Names: Fulbright.'
-    tags: ['name:fulbright-j-william']
+    tags: [name:fulbright-j-william]
   - id: cal.1961-07-30.opinion
     when: July 30
     date: '1961-07-30'
@@ -25431,16 +25452,31 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union]
-    c: 'The Kremlin''s Oval Room, the Presidium with the weapons scientists: Khrushchev announces that tests will resume in the fall. Sakharov, by note: "a resumption of testing at this time would only favor the USA."{1} At dinner Khrushchev reads it out: "Leave politics to us";{2} of Kennedy at Vienna, "He comes to a meeting, but can''t perform." At the gala dinner he rages at Sakharov''s objection.{3}'
-    n: '[[w.fursenko-one-hell-of-a]], 132–34; [[w.taubman-khrushchev]], 502–03. Check: the day: July 10, by Smirnov of Sakharov''s team to Zubok ([[w.fursenko-khrushchevs-cold-war]], 366 n.95, citing Zubok and Pleshakov, *Inside the Kremlin''s Cold War*, 253). To check: [[w.sakharov-memoirs]], 205–17 (cited by [[w.fursenko-one-hell-of-a]], 132 n.1, 134 n.2). Check: the day; "a month after the summit" (132). Names: Khrushchev, Sakharov, Kennedy.'
+    c: 'The Kremlin''s Oval Room, the Presidium with the weapons scientists: Khrushchev announces that tests will resume in the fall. Sakharov, by note: "a resumption of testing at this time would only favor the USA."{1} At dinner Khrushchev reads it out: "Leave politics to us";{2} of Kennedy at Vienna, "He comes to a meeting, but can''t perform." At the gala dinner he rages at Sakharov''s objection. He gives his reasons, Kennedy''s election among them.{3}'
+    n: '[[w.fursenko-one-hell-of-a]], 132–34; [[w.taubman-khrushchev]], 502–03; [[w.beschloss-crisis-years]], 293–94. Check: the day: July 10, by Smirnov of Sakharov''s team to Zubok ([[w.fursenko-khrushchevs-cold-war]], 366 n.95, citing Zubok and Pleshakov, *Inside the Kremlin''s Cold War*, 253). Check: Beschloss dates the meeting Monday, July 10, two days after the Berlin buildup was announced, and has the toast and harangue at lunch. To check: [[w.sakharov-memoirs]], 205–17 (cited by [[w.fursenko-one-hell-of-a]], 132 n.1, 134 n.2). Check: the day; "a month after the summit" (132). Names: Khrushchev, Sakharov, Kennedy.'
     src:
-      c: 969bdf98
+      c: 327829d6
       rows:
         - 'w.fursenko-one-hell-of-a 132–34: 1, 2, 3'
         - 'via w.fursenko-one-hell-of-a 132 n.1: 1, 2, 3'
         - 'via w.fursenko-one-hell-of-a 134 n.2: 2'
         - 'w.taubman-khrushchev 502–03: 1, 2, 3'
+        - 'w.beschloss-crisis-years 293–94: 1, 2, 3'
     tags: [name:khrushchev-nikita-s, name:sakharov-andrei-d, name:kennedy-john-f, vis:only:ussr, a:place:vienna, ok:fields-time]
+  - id: cal.1961-07.testing-6
+    when: July
+    date: 1961-07
+    place: moscow
+    thread: testing
+    also: [soviet-union]
+    part_of: cal.1961-07.testing
+    c: At the Kremlin meeting on testing Khrushchev says the world situation has worsened and the imperialists must be shown what the Soviet Union can do; the number of tests matters most; Sakharov has moved beyond science into politics; "we helped elect Kennedy last year."{1}
+    n: '[[w.beschloss-crisis-years]], 293–94. Made public: [[w.beschloss-crisis-years]] (1991). Names: Khrushchev, Sakharov, Kennedy.'
+    src:
+      c: 86db4044
+      rows:
+        - 'w.beschloss-crisis-years 293–94: 1'
+    tags: [name:khrushchev-nikita-s, name:sakharov-andrei-d, name:kennedy-john-f]
   - id: cal.1961-07.testing-5
     when: July
     date: 1961-07

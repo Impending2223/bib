@@ -7547,3 +7547,10 @@ Each awaits a source that gives its time; the book gives none.
 - Undated, not entered: critics' ridicule of Kennedy's inaction on Laos (p. 231); Bolshakov later telling Robert Kennedy that Khrushchev had "changed his mind" on inspections before the summit (p. 233).
 - Judgments wanting a gloss by an edit: Beschloss on Vienna (pp. 217, 231-233) and on the Wall, the July 25 speech and the crisis (pp. 250, 254, 263-264, 279-283, 286-287); McNamara and Bundy later on the July 19 meeting (p. 259); Sorensen on what most Americans knew (p. 282); Khrushchev's later recollections of Kennedy at Vienna (pp. 224, 233).
 - Not held: an unsent draft of June 10 from Kennedy to Khrushchev on the gifts, Kennedy Library (p. 746); the Jane Thompson and Geyelin conversations and Schlesinger's journal of Aug. 23, 1962 (pp. 746-752).
+
+## Beschloss, The Crisis Years, pp. 291-352 (Dec. 30, 2026; notes/book-checks/beschlossd-sonnet.md, beschlossj-sonnet.md)
+
+- No time given (pp. 297-299, 303-305): Johnson's "upstart" remarks, Jacqueline Kennedy on the "immigrant side", Billings and Luce on Robert Kennedy; Russell on the appointment (cal.1960-12-16.robert-kennedy); "Second Most Important Man"; "Let Jack be charming"; the Harriman dinner; the pool story; Rusk on Robert Kennedy. A source that dates them is needed.
+- No time given (pp. 313, 329, 333): Salinger's habits and press relations (Cassini, Lisagor, Pierpoint, White); Alsop on Gilpatric as a "human lubricant"; Kennedy's jokes about Gilpatric; Clay on Robert Kennedy; Bundy on Clay's weekly cables.
+- No time given (pp. 342-347): Adzhubei breaking a bottle's neck, the advice to him on discretion, Crankshaw on him; Enthoven's "rubble bounce"; the dates of the later taping installations; Powers and Lincoln on the system; Bradlee on wiretaps; Walters; the press-room bugging claim.
+- cal.1961-11-22.berlin-and-vienna-17: Beschloss's figures for Adenauer (8 to 12 divisions, p. 341) to be checked against FRUS 1961-63, XIV.
