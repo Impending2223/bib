@@ -937,7 +937,17 @@ names:
     label: Ronni–Rostow, E
   - page: names-rostoww-ros
     from: rostow-w
-    label: Rostow, W–Ros
+    label: Rostow, Walt W.
+    only: rostow-walt-w
+    years:
+    - page: names-rostowwaltw-1916-66
+      from: 1916
+      to: 1966
+      label: Rostow, Walt W., 1916–66
+    - page: names-rostowwaltw-1967-2003
+      from: 1967
+      to: 2003
+      label: Rostow, Walt W., 1967–2003
   - page: names-rot-rouf
     from: rot
     label: Rot–Rouf
@@ -995,9 +1005,12 @@ names:
   - page: names-seld-shari
     from: seld
     label: Seld–Shari
-  - page: names-shark-shoo
+  - page: names-shark-shell
     from: shark
-    label: Shark–Shoo
+    label: Shark–Shell
+  - page: names-shelt-shoo
+    from: shelt
+    label: Shelt–Shoo
   - page: names-shor-sle
     from: shor
     label: Shor–Sle
@@ -1704,6 +1717,13 @@ threads:
   - page: threads-india-1963
     from: '1963-01-01'
     label: 1963–1970
+  intelligence:
+  - page: threads-intelligence-1960
+    from: '1960-01-01'
+    label: 1960–1965
+  - page: threads-intelligence-1966
+    from: '1966-01-01'
+    label: 1966–1976
   laos:
   - page: threads-laos-1960Q1
     from: '1960-01-01'
@@ -1851,7 +1871,10 @@ threads:
     label: Jan.–Mar. 1962
   - page: threads-west-germany-1962Q2
     from: '1962-04-01'
-    label: Apr.–Dec. 1962
+    label: Apr.–June 1962
+  - page: threads-west-germany-1962Q3
+    from: '1962-07-01'
+    label: July–Dec. 1962
   - page: threads-west-germany-1963
     from: '1963-01-01'
     label: 1963–1969
@@ -1971,9 +1994,12 @@ places:
   - from: '1965-01-01'
     label: 1965–1966
     page: places-drv-1965
-  - from: '1967-01-01'
-    label: 1967–1970
-    page: places-drv-1967
+  - page: places-drv-1967
+    from: '1967-01-01'
+    label: '1967'
+  - page: places-drv-1968
+    from: '1968-01-01'
+    label: 1968–1972
   dz:
   - from: '1960-01-01'
     label: 1960–1961
@@ -2449,9 +2475,12 @@ places:
   - page: places-rvn-1966
     from: '1966-01-01'
     label: '1966'
-  - from: '1967-01-01'
-    label: 1967–1969
-    page: places-rvn-1967
+  - page: places-rvn-1967
+    from: '1967-01-01'
+    label: '1967'
+  - page: places-rvn-1968
+    from: '1968-01-01'
+    label: 1968–1972
   saigon:
   - page: places-saigon-1960
     from: '1960-01-01'
@@ -2565,9 +2594,15 @@ places:
   - page: places-us-1960-12
     from: '1960-12-01'
     label: Dec. 1960
-  - page: places-us-1961-01
+  - page: places-us-1961-01-early
     from: '1961-01-01'
-    label: Jan. 1961
+    label: Early Jan. 1961
+  - page: places-us-1961-01-mid
+    from: '1961-01-11'
+    label: Mid-Jan. 1961
+  - page: places-us-1961-01-late
+    from: '1961-01-21'
+    label: Late Jan. 1961
   - page: places-us-1961-02
     from: '1961-02-01'
     label: Feb. 1961
@@ -2601,9 +2636,18 @@ places:
   - page: places-us-1961-12
     from: '1961-12-01'
     label: Dec. 1961
-  - page: places-us-1962Q1
+  - page: places-us-1962-01-early
     from: '1962-01-01'
-    label: Jan.–Mar. 1962
+    label: Early Jan. 1962
+  - page: places-us-1962-01-mid
+    from: '1962-01-11'
+    label: Mid-Jan. 1962
+  - page: places-us-1962-01-late
+    from: '1962-01-21'
+    label: Late Jan. 1962
+  - page: places-us-1962-02
+    from: '1962-02-01'
+    label: Feb.–Mar. 1962
   - page: places-us-1962Q2
     from: '1962-04-01'
     label: Apr.–June 1962
@@ -2709,9 +2753,12 @@ places:
   - page: places-us-1967-06
     from: '1967-06-01'
     label: June 1967
-  - from: '1967-07-01'
-    label: July–Sept. 1967
-    page: places-us-1967Q3
+  - page: places-us-1967-07
+    from: '1967-07-01'
+    label: July 1967
+  - page: places-us-1967-08
+    from: '1967-08-01'
+    label: Aug.–Sept. 1967
   - from: '1967-10-01'
     label: Oct.–Dec. 1967
     page: places-us-1967Q4
@@ -2876,9 +2923,12 @@ places:
   - page: places-washington-1964Q3
     from: '1964-07-01'
     label: July–Dec. 1964
-  - from: '1965-01-01'
-    label: '1965'
-    page: places-washington-1965
+  - page: places-washington-1965Q1
+    from: '1965-01-01'
+    label: Jan.–Mar. 1965
+  - page: places-washington-1965Q2
+    from: '1965-04-01'
+    label: Apr.–Dec. 1965
   - page: places-washington-1966Q1
     from: '1966-01-01'
     label: Jan.–Mar. 1966
@@ -3068,6 +3118,7 @@ retired:
 - names-savangvatt-schub
 - names-schul-shari
 - names-schul-shoo
+- names-shark-shoo
 - names-shor-smithhowardk
 - names-shor-songq
 - names-shor-stend
@@ -3115,10 +3166,12 @@ retired:
 - places-us-1960Q1
 - places-us-1960Q1x
 - places-us-1960Q4
+- places-us-1961-01
 - places-us-1961Q1x
 - places-us-1961Q2
 - places-us-1961Q3
 - places-us-1961Q4
+- places-us-1962Q1
 - places-us-1964Q1
 - places-us-1966Q1
 - places-us-1966Q2
@@ -3126,6 +3179,7 @@ retired:
 - places-us-1966Q4
 - places-us-1967Q1
 - places-us-1967Q2
+- places-us-1967Q3
 - places-ussr-1960
 - places-ussr-1960Q1
 - places-ussr-1961
@@ -3141,6 +3195,7 @@ retired:
 - places-washington-1962
 - places-washington-1963
 - places-washington-1964
+- places-washington-1965
 - places-washington-1966
 - places-washington-1967
 - threads-berlin-and-vienna-1961
