@@ -7495,3 +7495,9 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1960.elections-1960-nixon-61: Stewart Alsop, *Nixon and Rockefeller* (1960), 148-49, 192-97, not held; no card.
 - cal.1969-02-03.soviet-union: the President's Handwriting File, box 1, Feb. 3, 1969 (Nixon Records Center).
 - Sources: William Ewald, *Eisenhower the President* (1981), cited by Wicker's chapter at notes 9, 21, 22, 25, 36; no card.
+
+## FRUS 1964-68, documents of May 1964 (frus-1964-05-6, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-6-sonnet.md)
+
+- XV 40 n.5 gives "June 11" for Erhard's policy statement, with Europa Archiv 1964, 318-23; the year is not clear. Check Europa Archiv. Entry: cal.1964-05-18.west-germany-5.
+- XV 40: Khrushchev's remark to the Danish premier about answering a move on Cuba in Berlin; told as Rusk's recall (cal.1964-05-18.west-germany-6). Find the date of the talk.
+- The unread records of the footnotes are in the witnesses file and behind "To check:" on their entries.
