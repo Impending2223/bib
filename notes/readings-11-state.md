@@ -55,3 +55,9 @@ From `rules/owner-words/2026-12.md`, read whole on Dec. 29. The faults were coun
 | No pointers in the line; no doubled entries; units of one passage joined by `follows:` | - | no pointer left; the last two not counted |
 
 The readers' assignments from Church Book II on carry all of these. The entries above are not yet mended.
+
+## The order from Dec. 30, 2026 (the owner, in this session)
+
+"Join and mend first, then start the Book II readers." "After Book II, go on through the list. Don't wait on me." So, without asking between them: the earlier patches mended; Church Book II; the rest of Church Book III, from p. 185, for the calendar's years; Garrow, *The FBI and Martin Luther King, Jr.*; the unread rest of *Bearing the Cross*; Eig; Gage; DeLoach; Weiner; Friedly and Gallen; O'Reilly; Garrow, *Protest at Selma*; Carson. After Carson, ask about the rest of U4 and U5.
+
+Church Book II's pages: the PDF's less 16 to about printed 160, 15 about 165, 14 about 211, 13 about 225, 12 about 343 (blank leaves are missing; read the number on each page). The four assignments are written.
