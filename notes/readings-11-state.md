@@ -61,3 +61,10 @@ The readers' assignments from Church Book II on carry all of these. The entries 
 "Join and mend first, then start the Book II readers." "After Book II, go on through the list. Don't wait on me." So, without asking between them: the earlier patches mended; Church Book II; the rest of Church Book III, from p. 185, for the calendar's years; Garrow, *The FBI and Martin Luther King, Jr.*; the unread rest of *Bearing the Cross*; Eig; Gage; DeLoach; Weiner; Friedly and Gallen; O'Reilly; Garrow, *Protest at Selma*; Carson. After Carson, ask about the rest of U4 and U5.
 
 Church Book II's pages: the PDF's less 16 to about printed 160, 15 about 165, 14 about 211, 13 about 225, 12 about 343 (blank leaves are missing; read the number on each page). The four assignments are written.
+
+## Dec. 30, 2026, 2 a.m. Pacific: the mending merged
+
+- Merged and checked at 8a4b039f: four mending patches (about 450 entry changes) and the script's joins (about 200 entries); 0 errors.
+- `join_notes.py --write` on these books again: refuse the ids already refused (168, and 10 never read). Carter puts one note to a paragraph: 57 of the rows the agents had passed were to a neighboring passage and are out. Score the words just before each mark before trusting a match.
+- Still out: one agent on the 24 year-long summaries and the notes that name only a cataloged work (`mend-settle`).
+- Book II: readers a, b, c started 10:07 UTC; d (pp. 211-290) when the settling agent is done, so that no more than four read at once.
