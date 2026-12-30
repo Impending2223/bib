@@ -7600,3 +7600,10 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
 - cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
 - Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.
+## FRUS May 26-28, 1964 (frus-1964-05-9, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-9-sonnet.md)
+- The unread records of the footnotes are in the witness registry and behind "To check:" on their entries.
+- The Internal Defense Plan for Saudi Arabia, FRUS 1964-68, XXI, doc. 227; doc. 228 does not date it: cal.1964-05-28.saudi-arabia.
+- IX 220 n.2: the writer and day of the handwritten "meaning?" (Johnson Library copy): cal.1964-05-27.farm.
+- Lodge to State, May 21, 1964 (FRUS 1964-68, I, doc. 165), the talk Lodge recalls: cal.1964-05-25.vietnam-saigon.
+- Johnson's May 20 letter to Nasser, FRUS 1964-68, XVIII, doc. 59: cal.1964-05-28.egypt.
+- XXX 33 names "Grant" by surname and title only (Director, Asian Communist Affairs): settle the first name, and the people row "grant": cal.1964-05-28.china.
