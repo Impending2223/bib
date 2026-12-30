@@ -233,8 +233,16 @@ def year_qualified(series, text, year):
             return m.group(0)
         e = hit[2]
         label = date_label(e, year)
+        if m.start() and OPENS_LABEL.match(label) and not text[:m.start()].rstrip().endswith((".", SEP_NOTES)):
+            label = label[0].lower() + label[1:]
         return m.group(0) if label == e["when"] else f"[[{m.group(1)}|{label}]]"
     return REF_RE.sub(sub, text) if text and year else text
+
+
+# A date that opens on a common word keeps its capital at the head of an entry, and takes a small letter in a sentence
+# ("See by Mar. 4; after Apr. 1"; the owner, Dec. 29, 2026).
+OPENS_LABEL = re.compile(r"(?:By|After|Before|About|Between|During|Since|Until|From|Early|Late|Mid|Spring|Summer|Fall|Autumn|Winter|Within|On|In)\b")
+SEP_NOTES = "\n\n"
 
 
 def label_of(series, eid):
@@ -480,6 +488,16 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     if lst.kind == "calendar" and e.get("polls_close"):   # "Polls close 6 p.m. CST: …" (tools/bib/dayorder.py, STYLE 7)
         parts.append(f'<span class="n">{text_html(e["polls_close"], "n")}</span>')
     n = e.get("n")
+
+    def note_html(t):                   # "De Gaulle" where a citation opens its sentence (citeform.py, STYLE 6)
+        h = text_html(t, "n")
+        if lst.kind != "calendar":
+            return h
+        from . import citeform
+        return citeform.opening(h)
+    if lst.kind == "calendar" and not is_thread and n and not fns:   # its cites in one run, by date (citeform.py, 3-5)
+        from . import citeform
+        n = citeform.block(series, n)
     if lst.kind == "calendar" and not is_thread and n:   # the unread records behind "To check:" (footnotes.py, STYLE 7)
         from . import footnotes
         n = footnotes.with_unread(series, e, n)
@@ -499,11 +517,11 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
             bare = zhcite.page_form(series, e, bare, zh_done)
         joined = works.with_first_cites(series, e, bare)                   # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
-        fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, lambda t: text_html(t, "n"))
+        fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, note_html)
         n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
     if cj:                              # the Names: persons' characters, the line's quoted originals (cjk.py, STYLE 3, 7)
         from . import works
-        bare = works.ordered(series, n) if n else ""
+        bare = (works.ordered(series, n) if fns or is_thread else n) if n else ""
         printed |= cjk.printed_by(bare, works.with_first_cites(series, e, bare) if bare else "")
         n = cj.tail(n, printed)
     if n and lst.kind == "calendar" and not is_thread:   # a Chinese paper's item cited again: short (zhcite.py)
@@ -511,7 +529,7 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         n = zhcite.page_form(series, e, n, zh_done)
     if n and lst.kind == "calendar":    # a work's first citation in full (tools/bib/works.py, FIRST CITE)
         from . import works
-        n = works.with_first_cites(series, e, works.ordered(series, n))
+        n = works.with_first_cites(series, e, works.ordered(series, n) if fns or is_thread else n)   # (citeform.block)
     if is_thread:                       # the dates by year, and across the divide (tools/bib/calsplit.py)
         dates = calsplit.thread_dates_html(lst, slug, index_members(lst).get(slug, []), esc)   # its own (STYLE 15)
         if dates:
@@ -527,8 +545,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
             from . import placepages
             where = placepages.line(e)
         if n or where:
-            parts.append(f'<span class="n">{placepages.into_note(text_html(n, "n") if n else "", where)}</span>'
-                         if where else f'<span class="n">{text_html(n, "n")}</span>')
+            parts.append(f'<span class="n">{placepages.into_note(note_html(n) if n else "", where)}</span>'
+                         if where else f'<span class="n">{note_html(n)}</span>')
         if lst.kind == "calendar":          # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
             from . import perhaps
             maybe = perhaps.line(lst, e)

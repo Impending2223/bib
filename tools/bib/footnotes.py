@@ -356,6 +356,8 @@ def _id(cur, prev, head):
     pv, _ = _vol(prev["pin"])
     if not cur["pin"]:
         return cur["text"]
+    if re.match(r"(?:nos?|docs?|tit|ch)\b\.?", cp):      # "*id*., no. 138, 653 n.9"
+        return f"{I}, {cur['pin'] if cv != pv else cp}{paren}"
     if cv == pv or cv is None:
         return f"{I} at {cp}{paren}"
     return f"{I}, {cur['pin']}{paren}"
@@ -394,6 +396,14 @@ def _footnote(cites, prev_note, stat_first, printed):
         body = "; ".join(parts)
         out.append((f"{L}: " if L else "") + body + ("" if body.endswith(".") else "."))
     return " ".join(out)
+
+
+def _in_order(series, cites):
+    """A footnote's cites by date (citeform.py, STYLE 4); "Sources cited *supra*" first, a label's items where they are."""
+    from . import citeform
+    head = [x for x in cites if x["kind"] == "supra"]
+    plain = [x for x in cites if x["kind"] != "supra" and not x.get("label")]
+    return head + citeform.order(series, plain, text=lambda x: x["text"]) + [x for x in cites if x.get("label")]
 
 
 def shared(runs, mode=REPEAT, k=COMMON):
@@ -444,6 +454,7 @@ def build(series, e, _probe=False):
     printed = set()
     groups, notes, prev_note, stats = [], [], None, set()
     for key, last, cites in runs:
+        cites = _in_order(series, cites)
         stats |= {x["stat"] for x in cites if x.get("stat")}
         notes.append(_footnote(cites, prev_note, lambda st: _probe or (e["id"], st) in firsts, printed))
         groups.append((last, len(notes)))

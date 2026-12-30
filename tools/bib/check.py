@@ -146,6 +146,11 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
     msg = docnumber.finding(e)
     if msg:
         out.append((WARN, msg, docnumber.RULE))
+    from . import citeform                         # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
+    if citeform.problems(e):
+        out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f, _ in citeform.problems(e))
+                          + " not in the stored forms (page ranges, day spans, bill numbers): "
+                          "python3 -I tools/calforms.py", "cite-form"))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))

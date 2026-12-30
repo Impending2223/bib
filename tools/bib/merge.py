@@ -490,6 +490,8 @@ def op_edit(series, body, source, report, touched):
             for k in named:
                 base[k] = "\x00unknown"
             note = f"base {_base(body['base'])} not found"
+        from . import citeform                 # a form the save sets is no change of either side's (citeform.py, STYLE 2)
+        base, theirs = citeform.in_form(base), citeform.in_form(theirs)
         merged = three_way(base, cur, theirs, source)
         for c in merged.get("conflict", []):
             if c.get("base") == "\x00unknown":

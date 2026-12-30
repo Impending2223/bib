@@ -350,6 +350,9 @@ def normalize_entry(e, marks=False, canon=False):
         plain, ks = _cuts.strip(e["c"])
         if ks:
             e["c"], e["cuts"] = plain, ks
+    if marks and str(e.get("id") or "").startswith("cal."):      # ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
+        from . import citeform
+        citeform.entry(e)
     ordered = {k: e[k] for k in ENTRY_FIELDS if k in e}
     ordered.update({k: v for k, v in e.items() if k not in ordered})
     return ordered
