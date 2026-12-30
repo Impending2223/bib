@@ -7580,3 +7580,9 @@ Each awaits a source that gives its time; the book gives none.
 
 - Plates (PDF 661-676), not numbered: a caption has Khrushchev walking with Kekkonen ten days after Kennedy's murder; no calendar entry for a Soviet-Finnish meeting of early December 1963 was found.
 - To read: the witnesses of pp. 603-698: 366 new rows unread, 205 not held, 161 in closed archives; held works among them go behind "To check:" at their entries.
+
+## Zubok, A Failed Empire, pp. 94-246 (Dec. 30, 2026; notes/book-checks/zubok-sonnet.md)
+
+- Undated on the page, not entered: Sakharov's recollection of Khrushchev, "In 1960 we helped to elect Kennedy" (p. 143); Nekrasov's, Simonov's and Okudzhava's war writing, the complaint in Literaturnaya gazeta and Zhukov in Izvestiya (p. 184); a Novyi mir writer's diary entry on preparation for war (p. 185, note 91c); Andropov's "Nobody wants to talk to the weak" (p. 211); Grechko's Politburo charge against Semyonov (p. 215). A source that dates them is needed.
+- cal.1964.soviet-union-ideology-4: Zubok (pp. 195-96) gives Brezhnev's title of general secretary and the Politburo's name no date; place them by the record.
+- cal.1961-04.soviet-union-space-2: whether the reception of Zubok's photograph (p. 157) is that of Apr. 14.
