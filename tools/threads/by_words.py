@@ -7,18 +7,22 @@ STYLE
  1. A rule is a row of RULES: the thread, the words, and the entries it may take (US: the entry's own thread, or the one
     over it, is a "U.S.:" thread; ABROAD: it is not; else a test). The words must be the entry's matter: twice in its
     line, or once in its first 90 characters (LOOSE rows: once anywhere; TWICE rows: twice). BLANK is passed over: a
-    committee's name, a cotton coat, an address "on radio and television".
+    committee's name, a cotton coat, a central bank, an address "on radio and television", a station taken in a coup.
  2. A subthread takes the place of the thread over it (C4: a thread never sits beside one above it): where the parent
     was the entry's `thread:`, the subthread is; else it goes in `also:`. Any other thread is added at the end of `also:`.
  3. The Defense subthreads (missiles, air, sea, force levels) take the entries Defense itself holds. An entry whose line
     tells three or more of them is Defense's own (a budget, a posture statement).
  4. Press and broadcasting is an old name: each of its entries goes to Broadcasting, Press, or both, by its words; one
     with neither's goes to Press. An entry of another country's goes to "U.S.: Press" or "U.S.: Broadcasting" only
-    where its line names an American paper, agency or network; else to Press and Radio and television, every country's.
+    where its line names an American paper, agency, network, newsman or official (AMERICAN) before any foreign
+    paper (FOREIGN); else to Press and Radio and television, every country's.
  5. A Comecon entry that names one member and no other state, body or dealing abroad is that member's (one_state). An
     entry tagged state:ny in the States' and cities' threads is New York's too. Other countries' trade, aid and migration are
     in Trade, Foreign aid and Migration, not in "U.S.: Trade" and the rest (not_ours).
- 6. A tag no-thread:SLUG on an entry keeps a thread off it. A second run changes nothing.
+ 6. A tag no-thread:SLUG on an entry keeps a thread off it.
+ 7. It was run once over the calendar (Dec. 30, 2026). Each rule was then read, a sample or the whole; the tags found wrong
+    are in notes/threads/mended-2026-12-30.tsv, with the rates in notes/toolkit-2026-12-30.md, and the rules were made
+    narrower. Do not run it over the calendar again: a second run puts back what a reader took off.
 """
 import argparse
 import collections
@@ -31,14 +35,49 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 URL = re.compile(r"\]\([^)]*\)")
-BLANK = re.compile(r"(?:House|Senate) Banking(?: and Currency)?|Banking (?:and Currency|Subcommittee|Committee)|cotton(?:-padded)? "
-                   r"(?:shoes|coats?|clothes|jackets?|quilts?|tunic)|(?:on|by|over|for) (?:nationwide )?(?:radio|television)(?: and (?:radio|television))?|"
-                   r"(?:radio|television)(?: and (?:radio|television))? (?:address|interview|speech|appearance)|blood[- ]sugar|"
-                   r"sugar sifter|vice-minister of grain|Minister of (?:Grain|Textiles)")
-AMERICAN = re.compile(r"\b(?:New York (?:\*?Times|\*?Herald|\*?Post)|Washington \*?Post|\*?Time\b\*|Newsweek|Wall Street Journal|"
-                      r"Associated Press|AP|UPI|United Press|CBS|NBC|ABC|Voice of America|Murrow|USIA|Lippmann|Reston|Alsop|Sulzberger|"
-                      r"Szulc|Halberstam|Sheehan|Salinger|American (?:press|newspaper|reporter|correspondent|journalist|television|network|radio)\w*|"
-                      r"U\.S\. (?:press|news\w*|reporters|correspondents)|Christian Science Monitor|Life|Look|Baltimore|Chicago|Los Angeles)\b")
+_ON = r"(?:[Rr]adio|[Tt]elevision|TV)\b(?:(?:,| and) (?:radio|television))?"
+BLANK = re.compile(
+    r"(?:House|Senate) Banking(?: and Currency)?|Banking (?:and Currency|Subcommittee|Committee)|"
+    r"[Aa]ntitrust(?: and [Mm]onopoly)? (?:[Ss]ubcommittee|[Cc]ommittee)(?![^.]{0,140}(?:drug|price|monopol))|"
+    r"cotton(?:-padded)? (?:shoes|coats?|clothes|jackets?|quilts?|tunic)|blood[- ]sugar|sugar sifter|coal[- ]tar|"
+    r"vice-minister of grain|Minister of (?:Grain|Textiles)|"
+    # money's own banks: the central ones, the gold pool's, the lending ones, a river's, a surname
+    r"(?:[Cc]entral|[Ww]orld|International|Inter-American Development|Asian Development|African Development|Export-Import|State|"
+    r"Swiss|French|British|German|foreign|tissue|eye|blood|soil|West|left|right|north|south|east|river) [Bb]ank(?:s|ers?|ing)?\b|"
+    r"[Bb]anks of the|(?:Ernie|Dennis|Willie) Banks|"
+    # what is only said on the air, or by a station, or lost in a coup
+    r"(?:on|by|over|for|via|through) (?:(?!the|a\b)[\w*'.-]+ ){0,3}?(?:the |a )?(?<!color )" + _ON +
+    r"(?! (?:news|exchange|stations?|corporation|process|networks?|service|frequenc|time\b))|, radio and television(?=[,.;:]|$)|" + _ON +
+    r" (?:talk|statement|address|interview|speech|appearance|reporters?|debate|call|programs?|sets?|cameras?|crews?|message|broadcast on|audience|viewers)\w*|"
+    r"[Bb]roadcasts? to the (?:nation|people|country|troops)|"
+    r"(?:interview with|told|tells|to|by) the Voice of America|Voice of America(?:,? (?:still |also )?(?:calls|gives|says|reports|quotes|from)\b)|"
+    r"(?:seiz|tak|occup|attack|surround|captur|hold|guard|shell|storm)\w* (?:[^.;:]{0,50}\W)?radio stations?|"
+    r"radio stations? (?:is |are |was |were )?(?:taken|seized|attacked|occupied|surrounded|captured|held)|"
+    r"[A-Z]\w+ Broadcasting (?:Corporation|System|Company|Commission)|"
+    r"(?:Information(?:,? and|,)|[Ii]nformation and) [Bb]roadcasting|"
+    # the carriers that are not ships, and the ships that are not missiles
+    r"(?:commercial|private|personnel|troop|armored|cargo|supplemental|certificated|air|common|contract|scheduled|motor|rail|"
+    r"Air Fleet|M-113|worldwide) carriers?|(?<=waterway )carriers|guided[- ]missile(?= (?:cruisers?|frigates?|destroyers?|ships?))|[Mm]issile [Cc]risis|"
+    r"[Nn]aval (?:[Pp]etroleum|[Oo]il|[Aa]ir [Ss]tation)|[Ww]atershed (?=where|in history|year)")
+AMERICAN = re.compile(
+    r"\b(?:New York (?:\*?Times|\*?Herald|\*?Post|\*?Daily|\*?World|\*?Journal)|Herald Tribune|Washington (?:\*?Post|\*?Star|\*?Evening Star|\*?Daily News)|\*?Time\b\*|Newsweek|"
+    r"Wall Street Journal|U\.S\. News|Saturday Evening Post|Saturday Review|New Republic|\*(?:The )?Nation\*|National (?:Review|Guardian|Observer)|"
+    r"Reporter\*|Commentary\*|Ramparts|Esquire|Harper's|Atlantic\*|Fortune|Foreign Affairs|Aviation Week|Parade|Associated Press|AP|UPI|United Press|Hearst|Scripps|Luce|"
+    r"CBS|NBC|ABC|Voice of America|USIA|Meet the Press|Face the Nation|Issues and Answers|National Press Club|"
+    r"Murrow|Lippmann|Reston|Alsops?|Sulzberger|Krock|Pearson|Jack Anderson|Drummond|Childs|Kraft|Evans and Novak|Rowland Evans|Higgins|I\. F\. Stone|Theodore White|Sevareid|"
+    r"Cronkite|Szulc|Halberstam|Sheehan|Browne|Bigart|Salisbury|Frankel|Arnett|Mohr|Schlesinger|Salinger|Hagerty|Moyers|Christian|Mecklin|Zorthian|MACV|"
+    r"Kennedy|Johnson|Eisenhower|Nixon|Rusk|McNamara|Harriman|Bundy|Lodge|Westmoreland|Lincoln White|"
+    r"the State Department|the White House|"
+    r"(?:American|U\.S\.|US|Washington) (?:press|newspaper|reporter|correspondent|journalist|newsm[ea]n|news|columnist|publicist|television|network|radio|magazine|publisher|papers)\w*|"
+    r"Christian Science Monitor|Miami (?:News|Herald)|Life|Look|Baltimore|Chicago|Los Angeles|Boston Globe|Denver Post|Louisville|St\. Louis Post)\b")
+# a paper or an agency of another country: its word on America is not the American press
+FOREIGN = re.compile(
+    r"\b(?:Xinhua|New China News|Renmin|Reuters|AFP|Agence France|Kyodo|NHK|TASS|Tass|Tanjug|DPA|dpa|ANSA|Pravda|Izvestia|Le Monde|Figaro|Humanit|"
+    r"Die Welt|Die Zeit|Spiegel|Bild|Frankfurter|Allgemeine|Zeitung|Anzeiger|Ta Kung|Wen Wei|Wen Hui|Guardian|Observer|Economist|Financial Times|Daily Telegraph|Daily Express|"
+    r"Daily Mail|Daily Herald|Daily Mirror|Sunday Times|Times\*? of London|London \*?Times|The Times\*? (?:lays|says|of)|New Statesman|Hindu\w*|Times\*? of India|Statesman|Asahi|"
+    r"Mainichi|Yomiuri|Nhan Dan|Nhân Dân|Al[- ]Ahram|Politika|Borba|Trybuna|Scînteia|Rude Pravo|Rudé Právo|Neues Deutschland|Granma|Revoluci|Hoy\*|"
+    r"(?:foreign|Soviet|British|French|German|Japanese|Indian|Italian|Polish|Danish|Swedish|Chinese|Yugoslav|Egyptian|Cuban|Saigon|Vietnamese|Belgian|Dutch|Israeli|Arab|Canadian|"
+    r"Czech\w*|Hungarian|Pakistani|Thai|Korean|Indonesian|Turkish|Greek) (?:press|newspaper|paper|correspondent|journalist|reporter|news|weekly|daily|magazine|editor)\w*)")
 STATES = {"states-and-cities", "state-and-city-finance", "governors", "mayors", "state-constitutions", "legislatures",
           "state-legislatures", "cities-and-housing", "labor-disputes", "states-and-cities-ocean-hill"}
 PEOPLE = ("king", "elections", "robert-kennedy", "transition", "civil-rights", "march-on", "sit-ins", "freedom-rides",
@@ -83,7 +122,7 @@ RULES = [
     ("state-and-local-taxes", r"(?<!poll )(?<!poll-)\b[Tt]ax(?:es|ation)?\b", lambda t: t["own"] in STATES),
     ("waters", r"\b(?:dams?|reservoirs?|[Rr]ivers? and [Hh]arbors|flood control|[Rr]eclamation|irrigation|"
                r"water (?:supply|pollution|resources?|projects?|rights?|shortage|bonds?)|[Dd]esalting|desalination|Seaway|"
-               r"Columbia River|Colorado River|waterways?|watersheds?|navigable)\b", us_not(*PEOPLE)),
+               r"Columbia River|Colorado River|waterways?|watersheds?|navigable)\b", us_not("foreign-aid", "economy", "trade", *PEOPLE)),
     ("freedom-of-information", r"[Ff]reedom of information|[Ee]xecutive privilege|\bright to know|"
                                r"withh[eo]ld\w* (?:information|documents|papers) from", us),
     ("automobiles", r"\b(?:automobiles?|motor cars?|auto (?:makers?|workers?|industry|plants?|safety|sales|output)|General Motors|"
@@ -98,16 +137,16 @@ RULES = [
     ("migration", r"\b(?:refugees?|(?:im|e)migrat\w+|(?:im|e)migrants?|migrants?|resettle\w*|repatriat\w+|guest workers?|foreign workers)\b",
      lambda t: not t["us"] and not {"immigration", "overseas-chinese"} & t["all"]),
     ("radio-and-television", r"\b(?:[Tt]elevision|[Bb]roadcasting|[Bb]roadcasts? to|[Rr]adio (?:stations?|networks?|and television|service)|"
-                             r"transmitters?|jamming|Voice of America|Radio Free Europe|Radio Liberty)\b", abroad),
+                             r"transmitters?|jamming|Voice of America|Radio Free Europe|Radio Liberty)\b", abroad, "TWICE"),
     ("china-collectivization", r"\b(?:[Cc]anteens?|[Mm]ess halls?|[Cc]ollectiviz\w+|[Cc]ommunaliz\w+|[Cc]ommune (?:system|movement|management)|"
                                r"[Uu]rban communes|[Rr]ural communes|[Pp]eople's communes|unit of account(?:ing)?|collective (?:farms?|economy|ownership))\b",
      lambda t: t["own"].startswith("china") and not {"china-sixty-articles", "china-twelve-articles"} & t["all"]),
     ("collectivization", r"\b(?:[Cc]ollectiviz\w+|[Cc]ollective farms|agricultural cooperativ\w+)\b",
      lambda t: not t["own"].startswith("china") and not t["us"]),
     ("overseas-chinese", r"\b[Oo]verseas Chinese\b|\bChinese (?:nationals|residents|traders|minority) (?:in|of) (?!China)",
-     lambda t: True, "LOOSE"),
+     lambda t: True),
     ("taiwan", r"\b(?:Taiwan|Formosa|Taipei|Nationalist China|Chiang Kai-shek|Republic of China(?! )|two Chinas?|two-China)\b",
-     not_in("vietnam", "laos-", "china-mao", "china-leadership", "china-army")),
+     not_in("vietnam", "laos-", "china-mao", "china-leadership", "china-army", "foreign-aid", "economy")),
     ("steel", r"\b(?:steel(?!workers' Hall)|steelworkers|pig iron|iron ore|blast furnaces?)\b", us_not(*PEOPLE), "TWICE"),
     ("china-industry-steel", r"\b(?:steel|pig iron|iron ore|blast furnaces?|rolling mills?)\b",
      lambda t: t["own"].startswith(("china-industry", "china-economy", "china-third", "china-shanghai-1960")), "TWICE"),
@@ -138,8 +177,8 @@ OTHERS = re.compile(r"\b(?:Comecon|CMEA|Council for Mutual|Warsaw (?:Pact|Treaty
 
 ANY_US = re.compile(r"\b(?:America\w*|United States|US|Washington|State Department|Department of State|Congress(?:man|ional)?|Miami|Florida|Tampa|Voorhees|Dade|Commerce Department|Senat\w+|Eisenhower|"
                     r"Kennedy|Johnson|Nixon|Dillon|Herter|Rusk|Ball|Blumenthal|Roth|Rostow|Bundy|McNamara|Harriman|Clay Committee|AID|ICA|DLF|Export-Import|"
-                    r"PL[- ]?480|P\.L\.|Public Law|Mutual Security|MAP|Peace Corps|CQ|the Embassy|dollars?)\b|\$|\bU\.S\.")
-OUR_SOURCE = re.compile(r"history\.state\.gov|\[\[w\.(?:frus|cq-)|Pub\. Papers|govinfo|millercenter|jfklibrary|\bNARA\b|FRUS")
+                    r"PL[- ]?480|P\.L\.|Public Law|Mutual Security|MAP|Peace Corps|CQ|the Embassy|dollars?|the House|House (?:passes|votes|Foreign)|Fulbright|Passman|conferees)\b|\$|\bU\.S\.|\bH\.R\.|\bS\. \d")
+OUR_SOURCE = re.compile(r"history\.state\.gov|\[\[w\.(?:frus|cq-)|Pub\. Papers|govinfo|millercenter|jfklibrary|\bNARA\b|FRUS|\bStat\.|\b[HS]\. ?R(?:ep|ept|es)\b|\bCQ\b")
 WORLD = {"trade": "trade-world", "foreign-aid": "foreign-aid-world", "immigration": "migration"}
 
 
@@ -177,13 +216,15 @@ def one_state(lst, e, c):
 DEFENSE = [
     ("defense-missiles", r"\b(?:[Mm]issiles?|ICBMs?|IRBMs?|Minuteman|Polaris|Atlas|Titan|Skybolt|Nike|Hound Dog|Pershing|Bomarc|"
                          r"Hawks?|Zeus|MIRV|Poseidon|Snark)\b"),
-    ("defense-air", r"\b(?:B-\d\d\w?|F-\d+\w?|RS-70|TFX|C-\d+\w?|bombers?|fighter(?:s|-bombers?| planes?| squadrons?| wings?)|airlift|"
+    ("defense-air", r"\b(?:B-(?!59\b|75\b)\d\d\w?|F-\d+\w?|RS-70|TFX|C-(?!19\b)\d+\w?|bombers?|fighter(?:s|-bombers?| planes?| squadrons?| wings?)|airlift|MATS|Military Air Transport|Civil Reserve Air Fleet|"
                     r"airborne alert|Strategic Air Command|SAC|manned aircraft|air (?:wings?|defense|transport))\b"),
     ("defense-sea", r"\b(?:the Navy|Navy's|[Nn]aval|(?:aircraft|attack) carriers?|carriers?|submarines?|destroyers?|frigates?|cruisers?|"
                     r"(?:Sixth|Seventh|Atlantic|Pacific) Fleet|shipyards?|shipbuilding|warships?)\b"),
-    ("defense-force-levels", r"\b(?:divisions? in (?:Europe|Germany|Korea)|(?:troops?|forces|bases?|dependents) (?:in|abroad|overseas|from) ?(?:Europe|Germany|Korea|Japan|"
-                             r"Okinawa|Asia|Spain|Morocco|Iceland|the Philippines|Thailand)?|overseas (?:bases|troops|forces)|bases (?:abroad|overseas)|"
-                             r"redeploy\w*|deploy(?:ed|s|ment|ments)? (?:to|in|abroad|overseas)|force levels?)\b"),
+    # American forces and bases only; another army's troops are not these
+    ("defense-force-levels", r"\b(?:American|U\.S\.|US|United States|our) (?:[\w-]+ ){0,3}(?:troops?|forces|bases?|divisions?|dependents|garrison) "
+                             r"(?:in|from|abroad|overseas|on Okinawa|at Gu)\b|\bAmerican divisions\b|overseas (?:bases|dependents)|bases (?:abroad|overseas)|"
+                             r"\b(?:troops?|dependents|divisions?) (?:brought |sent |kept )?(?:home |back )?(?:from|in) (?:Europe|Germany|Korea|Japan|Okinawa|Thailand)\b|"
+                             r"\bforce levels?\b|\b[Rr]edeploy\w* (?:from|of (?:American|U\.S\.))"),
 ]
 AIRED = re.compile(r"\b(?:[Tt]elevis\w+|TV|[Bb]roadcast\w*|[Rr]adio|FCC|Federal Communications|CBS|NBC|ABC|[Nn]etworks?|on the air|"
                    r"Meet the Press|Face the Nation|Issues and Answers|Cronkite|Huntley|Brinkley|Murrow|Minow|"
@@ -245,7 +286,8 @@ def press(lst, e):
         new.reverse()
     tops = [str((lst.threads().get(lst.thread_line(t)[-1]) or {}).get("s")) for t in threads if t != old]
     ours = about(lst, e)["us"] and not (threads[0] == old and tops and not any(s.startswith("U.S.: ") for s in tops))
-    if not ours and not AMERICAN.search(c):
+    here, there = AMERICAN.search(c), FOREIGN.search(c)
+    if not ours and (not here or there and there.start() < here.start()):
         new = [{"press": "press-world", "broadcasting": "radio-and-television"}[t] for t in new]
     out = [t for x in threads for t in (new if x == old else [x])]
     out = [t for t in out if f"no-thread:{t}" not in (e.get("tags") or [])] or new

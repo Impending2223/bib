@@ -862,14 +862,15 @@ def main(dry, refresh):
     dated = {k: v for k, v in (old_pol.get("places") or {}).items() if ":" not in str(k)}   # tools/bib/parents.py's
     places = {**merged(old_pol.get("places"), places, refresh), **dated}                    # rows: kept as they stand
 
-    # threads: the table, every other top-level thread the US
+    # threads: the table, a nation's the nation, every other top-level thread the US
     lst = series.lists["cal"]
     threads = {}
     for slug, te in lst.threads().items():
         if slug in THREADS:
             threads[slug] = THREADS[slug]
         elif not te.get("parent"):
-            threads[slug] = ["us"]
+            nation = [k for k, v in {**(old_pol.get("polities") or {}), **POLITIES}.items() if slug in (v.get("aliases") or [])]
+            threads[slug] = nation[:1] or ["us"]        # a country's thread is its own (the Netherlands', not the US's)
     threads = merged(old_pol.get("threads"), threads, refresh)
 
     pols = dict(POLITIES)

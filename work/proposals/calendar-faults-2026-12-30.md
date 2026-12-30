@@ -4,7 +4,7 @@ Your notes are in `rules/owner-words/2026-12.md`. This is the diagnosis you aske
 
 ## In short
 
-Most of the faults have one cause. The series already had, or could cheaply have, a script that mends the fault; the script was run once, when it was written; entries merged later never went through it; and no check failed. The cure is one command run after every run of merges, and a check that fails when it was not run. The command is written (`python3 -I tools/after_merge.py`). It takes about three minutes and no tokens.
+Most of the faults have one cause. The series already had, or could cheaply have, a script that mends the fault; the script was run once, when it was written; entries merged later never went through it; and no check failed. The cure is one command run after every run of merges, and a check that fails when it was not run. The command is written (`python3 -I tools/tidy.py`). It takes about three minutes and no tokens.
 
 The second cause is that agents are asked to do by eye what a script does better: tag names, places, times and threads, order citations, tie a note to a line, copy a catalogue's facts. They do it unevenly, and it costs tokens in reading as well as in writing. Those steps should come off the readers.
 
@@ -28,7 +28,7 @@ The third is a few rules that ask for the thing you object to. C8 tells an agent
 
 ## 2. What is done
 
-- `tools/after_merge.py` runs the passes in order: citation forms, dashes, title case, citation blocks, "told apart", public laws, offices, places, threads. With `--check` it fails if any pass still finds work.
+- `tools/tidy.py` runs the passes in order: citation forms, dashes, title case, citation blocks, "told apart", public laws, offices, places, threads. With `--check` it fails if any pass still finds work.
 - The build joins serial citations and puts them in date order each time it draws a page, whatever order an agent wrote them in, so the order cannot go wrong again.
 - `tools/witnesses/join_notes.py` ties a book's registered notes to its entries.
 - `./bib notes-coverage` reads volumes.
@@ -44,7 +44,7 @@ The rules session read every draft at commit 54c18d14 and advised adopting A to 
 
 ### A. The passes run after every run of merges (S14)
 
-At the end of S14 add: "After the last merge of a run, the session runs `python3 -I tools/after_merge.py`, alone (S13), and commits what it writes, before the check. After a book's last merge, it runs `tools/witnesses/join_notes.py` on the book, and gives a reader the parts it leaves."
+At the end of S14 add: "After the last merge of a run, the session runs `python3 -I tools/tidy.py`, alone (S13), and commits what it writes, before the check. After a book's last merge, it runs `tools/witnesses/join_notes.py` on the book, and gives a reader the parts it leaves."
 
 `./bib prcheck` would then run the passes with `--check`, and fail where one still finds work. A new pass joins the list only after a sample of what it changes has been read.
 

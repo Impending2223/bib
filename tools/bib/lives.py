@@ -62,6 +62,7 @@ STYLE:
 """
 import datetime
 import functools
+import glob
 import json
 import sys
 import os
@@ -328,6 +329,23 @@ def register_problems(series):
             yield where, f"{k}: apart: {ok} names no person"
 
 
+def joined_dir():
+    return os.path.join(store.ROOT, "notes", "names")
+
+
+def joined_keys():
+    """[(kept key, dropped key, the dropped name or None)] of the lists tools/names/join.py was run on
+    (notes/names/joined-*.tsv): two keys of one person made one."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(joined_dir(), "joined-*.tsv"))):
+        with open(path, encoding="utf-8") as f:
+            for ln in f:
+                x = ln.rstrip("\n").split("\t")
+                if len(x) > 1 and not ln.startswith("#"):
+                    out.append((x[0], x[1], x[2] if len(x) > 2 else None))
+    return out
+
+
 def everyone(series):
     """people(), and every person FRUS's lists of persons give whom no name entry holds (sources/frus-names/
     persons.json, written by tools/lives/frus_names.py --all): an entry of his own, with each volume's description.
@@ -372,12 +390,22 @@ def everyone(series):
             sur, given = split_name(v["name"])
             ps.append({"name": v["name"], "sur": sur, "given": given, "names": set(v["names"]) | {v["name"]},
                        "ranks": {(v["name"], 3)}, "frus": True})
+        at = {key_of(p["name"]): i for i, p in enumerate(ps)}
+        for k, d, form in joined_keys():         # a register's key joined to another: still his, an old link's or tag's
+            k = alias.get(k, k)
+            if k not in at or d in at or d in alias:
+                continue
+            i = at[k]
+            new = {form} - set(ps[i]["names"]) if form else set()
+            ps[i] = dict(ps[i], names=set(ps[i]["names"]) | new, spelt=ps[i].get("spelt", set()) | new)
+            union.setdefault(k, [k]).append(d)
+            alias[d] = k
         _CACHE["frus-alias"], _CACHE["frus-union"] = alias, union
         from . import cyrillic                   # a surname in Cyrillic, in every spelling of it (cyrillic.py, STYLE 8)
         for i, p in enumerate(ps):               # `spelt`: those no list prints (register_problems leaves them out)
             new = {v for n in p["names"] for v in cyrillic.variants(n)} - set(p["names"])
             if new:
-                ps[i] = dict(p, names=set(p["names"]) | new, spelt=new)
+                ps[i] = dict(p, names=set(p["names"]) | new, spelt=p.get("spelt", set()) | new)
         return sorted(ps, key=lambda p: (fold(p["sur"]), fold(p["given"])))
     return cached("everyone", make)
 
@@ -825,11 +853,16 @@ def iso_dates(t):
 
 
 _CACHE = {}
+KEPT = None              # the persons as an earlier run made them (sheets.People), where a command has set it
 
 
 def cached(key, make):
     if key not in _CACHE:
+        if KEPT is not None and KEPT.load(key, _CACHE):
+            return _CACHE[key]
         _CACHE[key] = make()
+        if KEPT is not None:
+            KEPT.save(key, _CACHE)
     return _CACHE[key]
 
 
@@ -2029,10 +2062,10 @@ def calendar_tagged(series):
     return cached("calendar-tagged", make)
 
 
-def calendar_of(ptrs, subs, key=None, series=None):
+def calendar_of(ptrs, subs, key=None, series=None, only=None):
     """The calendar entries of a person, in the calendar's order (chron.py): those whose 'Names:' line names one of
     his Part III entries, and those tagged 'name:<his key>' (every person the entry's statement names, President
-    included)."""
+    included). only: a test of an entry; those that fail it are left out (before the sort, the dear part)."""
     out, seen = [], set()
     for l, s, x in subs:
         for e in ptrs.calx.get(x["id"], []):
@@ -2045,8 +2078,13 @@ def calendar_of(ptrs, subs, key=None, series=None):
         if e.get("date") and e["id"] not in seen:
             seen.add(e["id"])
             out.append(e)
+    if only is not None and all("when" in e for e in out):       # (an entry without its `when` is laid out with all)
+        out = [e for e in out if only(e)]
+    if not out:
+        return out
     from . import chron
-    return chron.sort(series if series is not None else ptrs.series, out)
+    out = chron.sort(series if series is not None else ptrs.series, out)
+    return out if only is None else [e for e in out if only(e)]
 
 
 def series_lines(subs, cal):
@@ -3039,8 +3077,8 @@ def race_people(series):
     return cached("race-people", make)
 
 
-def page_entries(series, ptrs, p):
-    """(Part III and subject entries, calendar entries): what a person's Names page points to."""
+def page_entries(series, ptrs, p, only=None):
+    """(Part III and subject entries, calendar entries): what a person's Names page points to (only: calendar_of's)."""
     name = p["name"]
     sfx, strict = person_suffix(series, p)
     # Part III's pointers go by surname and first name: a person Part III does not hold, whose namesake it does
@@ -3049,7 +3087,7 @@ def page_entries(series, ptrs, p):
         es = suffix(re.sub(r"\s*\([^)]*\)\s*$", "", plain(s_)))
         return es == sfx if es not in ("", "Sr") else not strict
     subs = subjects(ptrs, name, ok)
-    cal = calendar_of(ptrs, [x for x in subs if (x[1].code or "").startswith("III")], key_of(name), series)
+    cal = calendar_of(ptrs, [x for x in subs if (x[1].code or "").startswith("III")], key_of(name), series, only)
     return subs, cal
 
 
@@ -3075,11 +3113,12 @@ def joined_problems(series, linker):
         keys = {key_of(p["name"]) for p in ps}
         for p in ps:
             mine = key_of(p["name"])
-            for e in page_entries(series, ptrs, p)[1]:
+
+            def theirs(e):
                 tags = {str(t)[5:] for t in e.get("tags") or [] if str(t).startswith("name:")}
-                theirs = (tags & keys) - {mine}
-                if theirs and mine not in tags:
-                    out.append((e["id"], f"shown on {p['name']}'s Names page, but tagged for {', '.join(sorted(theirs))}"))
+                return None if mine in tags else (tags & keys) - {mine}
+            for e in page_entries(series, ptrs, p, theirs)[1]:
+                out.append((e["id"], f"shown on {p['name']}'s Names page, but tagged for {', '.join(sorted(theirs(e)))}"))
     return out
 
 
