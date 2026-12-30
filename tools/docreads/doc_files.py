@@ -136,7 +136,7 @@ def frus():
                 continue
             sup = "Supp" in v
             src = next((n for n in notes if re.match(r"\[?Source:", n)), notes[0] if sup and notes else "")
-            own = re.search(r"\[(Source: [^\[\]]+?)\]?$", body) if not src else None    # withheld whole: the note is the text
+            own = re.search(r"\[(Source: (?:[^\[\]]|\[[^\[\]]*\])+?)\]?$", body) if not src else None    # withheld whole: the note is the text
             if own:
                 src = own[1]
             f, end = file_of(src) if src else ("", False)

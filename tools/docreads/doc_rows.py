@@ -38,6 +38,7 @@ STYLE
 import argparse
 import collections
 import csv
+import difflib
 import glob
 import html
 import json
@@ -63,7 +64,7 @@ FAMOUS = [(r"^President", "Johnson", "johnson-lyndon-b"), (r"^President", "Kenne
           (r"Under Secretary|Acting Secretary", "Ball", "ball-george-w"), (r"^Secretary of State", "Herter", "herter-christian-a"),
           (r"President.s (?:Deputy )?Special Assistant|Counselor|Policy Planning", "Rostow", "rostow-walt-w"), (r"President.s Special Assistant", "Bundy", "bundy-mcgeorge"),
           (r"Under Secretary of State for Political Affairs", "Rostow", "rostow-eugene"), (r"Assistant Secretary", "Bundy", "bundy-william"),
-          (r"Deputy Under Secretary", "Johnson", "johnson-u-alexis"), (r"Chairman|Premier", "Khrushchev", "khrushchev-nikita-s"),
+          (r"Deputy Under Secretary", "Johnson", "johnson-u-alexis"), (r"^Prime Minister", "Nehru", "nehru-jawaharlal"), (r"Chairman|Premier", "Khrushchev", "khrushchev-nikita-s"),
           (r"Intelligence and Research", "Hughes", "hughes-thomas-l"), (r"Deputy Director of Central Intelligence", "Carter", "carter-marshall-s"),
           (r"Ambassador in Peru", "Chapin", "chapin-selden"), (r"Ambassador (?:in|to) the Dominican Republic", "Martin", "martin-john-bartlow"),
           (r"Secretary of State.s Assistant", "Cutler", None)]
@@ -105,6 +106,7 @@ class People:
             self.rows[k] = p
             for n in {p["name"]} | set(p.get("names") or ()):
                 self.sur[self.fold(self.surname(n))].add(k)
+        self.alias = lives._CACHE.get("frus-alias", {})       # the keys of one person's other spellings -> his own (lives.everyone)
         self.by_series = {}
         self.votes, self.elected = collections.defaultdict(collections.Counter), {}
         self.sent, self.named, self.vol = (collections.defaultdict(set) for _ in range(3))
@@ -112,18 +114,19 @@ class People:
         for f in glob.glob(os.path.join(ROOT, "sources", "frus-names", "?.json")):
             d = json.load(open(f, encoding="utf-8"))
             for k, vs in (d.items() if isinstance(d, dict) else d):
+                first, k = self.fold(k.split("-")[0]), self.alias.get(k, k)
                 for v, r in vs.items():
                     self.vol[v].add(k)
                     self.role[v, k] = r.get("role") or ""
                     self.roles[k].append((v, r.get("role") or ""))
-                    self.sur[self.fold(k.split("-")[0])].add(k)
+                    self.sur[first].add(k)
                     for x in r["named"]:
                         self.named[f"{v}/d{x[0]}"].add(k)
                     for x in r["sent"]:
                         self.sent[f"{v}/d{x[0]}"].add(k)
         self.tags = collections.defaultdict(set)
         for _, e in self.series.lists["cal"].entries():
-            ks = {t[5:] for t in e.get("tags") or [] if t.startswith("name:")}
+            ks = {self.alias.get(t[5:], t[5:]) for t in e.get("tags") or [] if t.startswith("name:")}
             n = e.get("n") or ""
             for u in re.findall(r"historicaldocuments/(frus[\w-]+/\w+)", n):
                 self.tags[u] |= ks
@@ -131,6 +134,11 @@ class People:
                 self.tags[f"aapd-{y}/{no}"] |= ks
             for y, t, no in re.findall(r"\[\[w\.ddf-(\d{4})\]\], ([IVX]+), no\. (\d+)", n):
                 self.tags[f"ddf-{y}/{t}/{no}"] |= ks
+
+    def one(self, sur):
+        """Whether one person alone of all the series holds bears the surname."""
+        ks = {self.alias.get(k, k) for k in self.sur.get(self.fold(sur), ())}
+        return len({k for k in ks if k != self.fold(sur).replace(" ", "-")}) == 1
 
     @staticmethod
     def fold(s):
@@ -209,8 +217,9 @@ class People:
         if not p or not g or g[0] in ("intelligence", "speaker", "senators", "congressmen", "senator", "baron", "sir", "lord", "m", "mr", "dr", "sr", "eng", "rt", "his", "h", "cia", "german", "national", "excellence", "lieut"):
             return False
         names = [self.fold(n).split() for n in {p["name"], self.full(k) or p["name"]} | set(p.get("names") or ())]
-        if not any(w[0] == g[0][0] for n in names for w in n):
-            return True
+        same = [w for n in names for w in n if w[0] == g[0][0]]
+        if not same or len(g[0]) > 3 and not any(len(w) < 4 or w.startswith(g[0][:3]) or difflib.SequenceMatcher(None, w, g[0]).ratio() >= 0.5 for w in same):
+            return True                                          # "Admiral Francisco Castro" is not Fidel
         two = {n[i + 1] for n in names for i, w in enumerate(n[:-1]) if w == g[0] and len(n[i + 1]) == 1}
         return len(g) > 1 and len(g[1]) == 1 and bool(two) and g[1] not in two
 
@@ -233,7 +242,11 @@ class People:
         top = best.most_common(2)
         return top[0][0] if top and top[0][1] >= 0.6 and (len(top) == 1 or top[0][1] - top[1][1] >= 0.25) else None
 
-    def near(self, sur, key, series):
+    def near(self, sur, key, series, given=""):
+        k = self._near(sur, series)
+        return None if k and given and self._denied(k, given) else k         # "Henri Roux" is not Jacques
+
+    def _near(self, sur, series):
         """The one person of the surname tagged on the entries that cite the series, two in three of them (AAPD, DDF: no index)."""
         if series not in self.by_series:
             c = self.by_series[series] = collections.defaultdict(collections.Counter)
@@ -245,7 +258,6 @@ class People:
                             c[s][k] += 1
         c = self.by_series[series][self.fold(sur)].most_common(2)
         if not c and series == "ddf" and len(sur) > 5:              # a letter misread in the volume's text layer: "Aephand"
-            import difflib
             m = difflib.get_close_matches(self.fold(sur), [s for s, n in self.by_series[series].items() if sum(n.values()) >= 12], 1, 0.8)
             c = self.by_series[series][m[0]].most_common(2) if m else []
         return c[0][0] if c and c[0][1] >= 2 and (len(c) == 1 or c[0][1] >= 2 * c[1][1]) else None
@@ -278,6 +290,10 @@ class People:
 
     def show(self, key, sur):
         """Full Name|Surname|key."""
+        own = self.alias.get(key, key)
+        if own != key and "-" not in key and not self.one(sur or key):
+            return f"{sur or key.title()}|{sur or key.title()}|"             # a bare surname that several bear: "Castro", "Nehru"
+        key = own
         full = self.full(key) or ""
         if not full:
             p = self.rows.get(key)
@@ -403,6 +419,11 @@ def _who(ppl, n, key, office_="", sender=False):
     if re.fullmatch(r"(?:Maurice )?Couve de Murville", n):
         return "couve-de-murville-maurice", "Couve de Murville"
     given, sur = _split(n)
+    two = " ".join(n.split()[-2:])
+    if given and len(n.split()) > 2 and ppl.fold(two) in ppl.sur:               # "Mohammad Ayub Khan"
+        k = ppl.find(two, key, office_, sender, " ".join(n.split()[:-2]))
+        if k:
+            return k, two
     k = ppl.find(sur, key, office_, sender, given)
     if not k and given:
         w = n.split()
@@ -431,6 +452,10 @@ def surnames(tok):
     p = tok.split("|")
     if len(p) != 3 or p[2] in ("@", "+"):
         return tok
+    if p[1] == "Couve de Murville" or p[0] == "Couve de Murville":
+        return "Maurice Couve de Murville|Couve de Murville|couve-de-murville-maurice"
+    if p[1] == "Home":                       # in these volumes always the one man
+        return "Alec Douglas-Home|Douglas-Home|douglas-home-alec"
     m = BOTH.search(p[0])
     if m and (p[1] in m.group(0) or p[1].split()[-1] == m.group(0).split()[-1]):
         p[1] = re.sub(r"^Fornier ", "", m.group(0))
@@ -583,6 +608,7 @@ def participant(ppl, x, key, date):
     x = re.sub(r"^[A-Z][a-z]+ (?=(?:Foreign Minister|Ambassador|Prime Minister|Minister|President|Chargé) [A-Z][a-z]+ [A-Z])", "", x)      # "Thailand Foreign Minister Thanat Khoman"
     x = re.sub(r"^The Under Secretary$", "The Under Secretary of State", x.strip(" .;,"))
     x = re.sub(r"^The (?:President of the United States|President)$", "The President", x.strip(" .;,"))
+    x = re.sub(r"^The Presiden$", "The President", x)
     if re.match(r"^The Secretary(?: of State)?(?:$|,)", x):
         x = "The Secretary of State"
     x = re.sub(r"\([^)]*\)", "", x).strip(" .;")
@@ -599,9 +625,11 @@ def participant(ppl, x, key, date):
         if not m:
             continue
         n = m.group("n").strip()
-        if re.search(r"\b(?:Department|State|Office|Embassy|Ministry|Affairs|Secretary|Minister|Ambassador|House|Bureau|Staff|Desk|Director|Division|Adviser|Chief|Country|Counselor|EUR|UNP|NASA)\b", n) or n.isupper():
+        if re.search(r"\b(?:Department|State|Office|Embassy|Ministry|Affairs|Secretary|Minister|Ambassador|House|Bureau|Staff|Desk|Director|Division|Adviser|Chief|Country|Counselor|EUR|UNP|NASA|President|Council)\b", n) or n.isupper():
             continue
-        k, sur = _who(ppl, n, key, " ".join(y for y in parts if y != p), False)
+        rank = re.sub(r"^the ", "", q[:m.start("n")].strip())
+        k = next((k for o, s, k in FAMOUS if rank and re.fullmatch(s, n) and re.search(o, rank)), None)        # "Prime Minister Nehru"
+        k, sur = (k, n) if k else _who(ppl, n, key, " ".join(y for y in parts if y != p), False)
         given = _split(n)[0]
         if k:
             return ppl.show(k, sur), True
@@ -610,7 +638,9 @@ def participant(ppl, x, key, date):
 
 
 # "1894. ", "Secto 38. ", "JCS 3385-63. ", "MAGCH–CS 1438. ", "3192/Secto 26. "; not a day and hour ("141726Z. ")
-NUMBER = re.compile(r"((?:[A-Z][A-Za-z/]{1,9}(?:[–-][A-Z]{1,4})? )?(?:[A-Z]{1,3}[–-])?\d{1,6}(?:/\d+|/[A-Z][a-z]+ \d+|-\d\d)?)\. ")
+NUMBER = re.compile(r"((?:[A-Z][A-Za-z/]{1,9}(?:[–-][A-Z]{1,4})? )?(?:[A-Z]{1,3}[–-])?\d{1,6}(?:/\d+|/[A-Z][a-z]+ \d+|-\d\d)?)\. |"
+                    r"(Dir \d{5}|\d{4})(?= \((?:Out|In) \d+\))|(MAC J[-–]?\w{1,2} \d+|CAS Saigon \d+|Polto Circular \d+)\. |((?:Secto|Tosec|Todel) \d+)\.(?=[A-Z])|"
+                    r"(\d{6}Z)\. |Text of Cable [Ff]rom Ambassador \w+ \(\w+,? (\d{3,5})\)|(\d{3,4})(?:, In| 1\. [A-Z])")
 
 
 def row(ppl, key, heading, date, h):
@@ -750,8 +780,9 @@ def row(ppl, key, heading, date, h):
     r["no"] = m.group("no") or ""
     if not r["no"] and re.match(r"(?:Circular )?(?:telegram|airgram)|Telegram|Airgram|Despatch", r["kind"]):
         n = NUMBER.match(first + " ")
-        if n and not re.match(r"(?:" + "|".join(MONTHS) + r"|No|Para|Part|Page|Section) \d{1,2}$", n.group(1)) and not (n.group(1).isdigit() and int(n.group(1)) < 3):
-            r["no"] = n.group(1).replace("–", "-")
+        n = next(filter(None, n.groups())) if n else ""
+        if n and not re.match(r"(?:" + "|".join(MONTHS) + r"|No|Para|Part|Page|Section) \d{1,2}$", n) and not (n.isdigit() and int(n) < 3):
+            r["no"] = n.replace("–", "-")
     r["sure"] = " ".join(doubt)
     return r
 
@@ -879,7 +910,7 @@ def main():
             finish(ppl, r, h, k)
             out.append(r)
     out += others(ppl)
-    write(out)
+    write(out, ppl)
     n = collections.Counter(x for r in out for x in (r["sure"].split() or ["sure"]))
     print(f"{len(out)} rows; {dict(n)}")
     if a.report:
@@ -969,7 +1000,7 @@ def german(ppl, words, key):
         rest = rest[:1]
     n = " ".join(rest)
     given, sur = _split(n)
-    k = ppl.find(sur, key, "", False, given) or bare(sur) != sur and ppl.find(bare(sur), key, "", False, given) or ppl.near(sur, key, "aapd") or ppl.near(re.sub("^van ", "", bare(sur)), key, "aapd")
+    k = ppl.find(sur, key, "", False, given) or bare(sur) != sur and ppl.find(bare(sur), key, "", False, given) or ppl.near(sur, key, "aapd", given) or ppl.near(re.sub("^van ", "", bare(sur)), key, "aapd", given)
     return (ppl.show(k, sur) if k else f"{n}|{sur}|"), post, bool(k)
 
 
@@ -1109,7 +1140,7 @@ def french(ppl, words, key):
         return ppl.show("couve-de-murville-maurice", "Couve de Murville"), True
     if n.endswith("de Gaulle"):
         return ppl.show("de-gaulle-charles", "de Gaulle"), True
-    k = (ppl.find(n, key) if given else None) or ppl.find(sur, key, "", False, given) or ppl.near(sur, key, "ddf") or (ppl.near(n, key, "ddf") if given else None)
+    k = (ppl.find(n, key) if given else None) or ppl.find(sur, key, "", False, given) or ppl.near(sur, key, "ddf", given) or (ppl.near(n, key, "ddf") if given else None)
     if not k and (re.search(r"[a-z][A-Z]|\w\.\w|\d", n) or re.match(r"(?:de|du|la)\b", sur) and given and len(n.split()) == 3):
         sur = n                              # "Lefebvre de Laboulaye"
     return (ppl.show(k, sur) if k else f"{n}|{sur}|"), bool(k)
@@ -1143,6 +1174,8 @@ def ddf(ppl):
         m = re.match(r"nos (\d+)(?: à|–|-| ) ?(\d+)$", no) or re.match(r"nos (\d+) et (\d+)$", no)
         if m:
             r["no"] = f"nos. {m.group(1)}–{m.group(2)}" if int(m.group(1)) < int(m.group(2)) else ""       # "168 à 17": misread
+        elif (m := re.match(r"nos (\d+) à (\d+) ?[;,] ?(\d+) à (\d+)$", no)):        # one text to two posts
+            r["no"] = f"nos. {m[1]}–{m[2]} and {m[3]}–{m[4]}"
         elif re.match(r"nos? ?|n° ?", no):
             v = re.sub(r"^(?:nos|n°s?|no) ?", "", no).strip()
             if re.match(r"^[\w/.-]+$", v) and re.search(r"\d", v) and "nos" not in no:
@@ -1237,7 +1270,7 @@ def clean(r):
     return r
 
 
-def write(rows):
+def write(rows, ppl):
     for r in rows:
         clean(r)
     whose = collections.defaultdict(collections.Counter)         # a surname only one person of these volumes bears
@@ -1254,7 +1287,7 @@ def write(rows):
             for tok in filter(None, r[c].split("; ")):
                 n, s_, k = tok.replace("- ", "-").split("|")
                 w = whose.get(s_) or {}
-                out.append(next(iter(w)) if not k and n == s_ and len(w) == 1 and sum(w.values()) > 4 else f"{n}|{s_}|{k}")
+                out.append(next(iter(w)) if not k and n == s_ and len(w) == 1 and (ppl.one(s_) or r["key"][0] == "f" and sum(w.values()) >= 60) else f"{n}|{s_}|{k}")
             if len(set(out)) == len(out):
                 r[c] = "; ".join(out)
     with open(OUT, "w", encoding="utf-8", newline="") as f:

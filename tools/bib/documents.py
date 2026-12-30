@@ -188,7 +188,7 @@ def head(r):
         how, who = _group(r["body"])
         base = re.sub(r" of (?:meeting|conference)$", "", k)
         if how is None:
-            m = re.match(r"^((?:meeting|conference|briefing|discussion|session) (?:with|between|on|at|among|in) .+)$", who)
+            m = re.match(r"^((?:meeting|conference|briefing|discussion|session) (?:with|between|on|at|among|in|[Nn]o\.) .+)$", who)
             return (f"{base} of {m.group(1)}" if m else f"{k}, {who}") + end
         if how.lower() == "meeting" and "–" not in who:
             return f"{k}, {who}{end}"
