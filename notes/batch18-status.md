@@ -71,10 +71,15 @@ The owner lets every merge go on through the pause; readers and OCR stop. Stoppe
 
 ## Mending what is merged (from Dec. 29, 2026, on the owner's word)
 
-In this order, before new reading:
+Done, Dec. 30, 2026:
 
-1. Gellman, 107 entries dated by the year: `b18-gellman-years`, running.
-2. Buchanan, 485 entries on the book alone: 128 by the year, `b18-buchanan-years`, running; then 246 by the month and 111 by the day. The 395 that cite Buchanan with others: to be decided after these.
-3. *White Knight*, 555: a sample of 50 checked (`notes/book-checks/b18-white-knight-sample-sonnet.md`), its corrections being written; then the other 505, against the page (the owner: "Check the other 505 after Buchanan and Gellman").
-4. The year-dated entries of the other books, about 340.
-5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`); each book's go to its own agent.
+1. Gellman, the 107 entries dated by the year: 46 folded into entries we had, 19 kept by the year. Not checked: 310 dated by the month (asked of the owner), 579 dated by the day.
+2. Buchanan, the 485 on the book alone: 51 folded, 14 divided off, 1 taken out. Not checked: about 395 that cite Buchanan with others.
+3. *White Knight*, all 555: of the 508 on the book alone read after the sample, 205 stood, 303 corrected, 40 folded.
+
+To do:
+
+4. The year-dated entries of the other books, about 340 (*Resurrection* 75, Farrell 56, Rarick 50, Ambrose 48, HoSang 44, Aitken 42, Black 12, Wicker 8).
+5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`), book by book.
+6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
+7. After any `./bib tidy`: it tags Michael Birmingham of Maryland as the city (`a:place:birmingham`) and "Dutch" Moore as the Netherlands (`a:polity:nl`); take them off again until the script knows them.
