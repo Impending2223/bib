@@ -17,15 +17,21 @@ STYLE
 4. Cuts. A line that had cuts keeps them: each unit keeps its number, a divided unit's pieces take new numbers
    (`cut_from` records the old), a new sentence takes a new number. Map rows and variants follow their units; the map's
    hash is renewed. A row for a date or a time stays with the sitting; a row for the place goes to both.
-5. Cites. A part takes each source of the sitting's note that the map ties to its units (or to `all`); with no map,
+5. Actors (C7): a part is read alone on a thread's page, so its line gives its actor and its sitting: a name in
+   place of a pronoun or before the verb (`sub`, or a lead ending in a colon, after which the next word is in lower
+   case unless a name). Cites. A part takes each source of the sitting's note that the map ties to its units (or to `all`); with no map,
    every source, which stood for the whole line (C25). `s: [0, 2]` names the part's sources by their place in the
    note instead, `plus: [3]` adds to the map's. A source the map ties only to units that left the sitting leaves the
    sitting's note (it is then in a part), unless `keep: true`. No source is lost.
-6. A part's note: its sources, the sitting's "Made public:", the sentences named by `o` (copied) or `mv` (moved from
-   the sitting), "See [[sitting]].", "Names:" of the sitting's names its words give (`names` adds more).
-7. Tags: the `name:` tags of those names, the sitting's `polity:` and `vis:` tags, and `tags`. The sitting loses a
-   name its line no longer gives, and that name's tag. `when`, `date`, `at`, `place` are the sitting's; `thread` and
-   `also` too, unless the part says.
+6. A part's note: its sources, the sitting's "Made public:", the sentences named by `o` (a Check, copied) or `mv`
+   (moved from the sitting), "See [[sitting]].", each "To check:" lead standing once, in the part whose words it
+   bears on (`mv`) or else in the sitting, never copied; "Names:" of the sitting's names its words give (`names` adds more).
+7. Threads (C4): each part is filed by its own words only, given in the spec as `t: [thread, also...]`; nothing is
+   copied from the sitting. `also: [...]` on the entry gives the sitting's new list, where a thread now fits only a
+   part. A part whose thread is not the sitting's takes its id from its own. `when`, `date`, `at`, `place` are the
+   sitting's. Tags: the `name:` tags of the part's names, the sitting's `polity:` and `vis:` tags, and `tags`; the
+   sitting loses a name its line no longer gives, and that name's tag; the `a:` tags are made again from the lines
+   (tools/places/about.py).
 8. `follows`: each part after the one before it, in the line's order, where the line tells the order of a sitting
    (`order: false` where it lists items without one).
 """
@@ -259,6 +265,9 @@ def plan(e, spec, tokens_of):
             out.append(x)
         return out
 
+    for p in spec["parts"]:
+        if not p.get("t"):
+            raise ValueError("a part with no threads (`t`)")
     line = resolve(spec["line"], "line")
     plines = [resolve(p["u"], "part") for p in spec["parts"]]
     taken = collections.Counter(x for items in [line] + plines for x in items if not x.startswith("new"))
@@ -312,7 +321,10 @@ def plan(e, spec, tokens_of):
         cites = [src_items[k].rstrip(".") for k in chosen]
         bits.append("; ".join(cites) + ".")
         bits += [o for o in other if o.startswith("Made public")]
-        bits += [sentence_of(other, s) for s in p.get("o", [])]
+        copied = [sentence_of(other, s) for s in p.get("o", [])]
+        if any(x.startswith("To check") for x in copied):
+            raise ValueError('a "To check:" lead is moved (`mv`) or left in the sitting, never copied')
+        bits += copied
         for s in p.get("mv", []):
             bits.append(sentence_of(other, s))
             moved_sentences.append(sentence_of(other, s))
@@ -443,7 +455,7 @@ def run(spec_path, write=False, root=REPO, quiet=False):
         return [t for t, _ in names_tokens(nl[1])] if nl else []
 
     want = {s["id"]: s for s in spec.get("split", [])}
-    done = {}
+    done, made, writes = {}, [], []
     for sec in lst.walk():
         if not sec.file or not any(e["id"] in want for e in sec.entries):
             continue
@@ -478,6 +490,8 @@ def run(spec_path, write=False, root=REPO, quiet=False):
             if (drop or moved) and "tags" in f:
                 repl["tags"] = [flow_tags([t for t in etags if t not in moved and
                                            not (t.startswith("name:") and t[5:] in drop)])]
+            if "also" in s and s["also"] != (e.get("also") or []):
+                repl["also"] = ["    also: [" + ", ".join(s["also"]) + "]"] if s["also"] else []
             for key in ("src", "variants", "cut_from"):
                 if key in new:
                     repl[key] = dump_field(key, new[key])
@@ -492,22 +506,23 @@ def run(spec_path, write=False, root=REPO, quiet=False):
                     continue
                 out.append(lines[i])
                 i += 1
-            for key in list(repl):                              # a field the entry lacked (cut_from): after `c`
+            for key in [k for k in repl if k not in f]:         # a field the entry lacked (cut_from): after `c`
                 at = next(k for k, ln in enumerate(out) if ln.startswith("    c:")) + 1
                 out[at:at] = repl.pop(key)
             prev = None
             ids = []
             for part in plist:
                 p = part["spec"]
-                thread = p.get("thread", e["thread"])
+                thread = p["t"][0]
                 pid = P.new_id(series, claimed, e["date"], thread)
                 ids.append(pid)
+                made.append(pid)
                 out.append(f"  - id: {pid}")
                 for key in ("when", "date", "at", "place"):
                     if key in f:
                         out += lines[f[key][0]:f[key][1]]
                 out.append(f"    thread: {thread}")
-                also = p.get("also", e.get("also") or [])
+                also = p["t"][1:]
                 if also:
                     out.append("    also: [" + ", ".join(also) + "]")
                 out.append(f"    part_of: {eid}")
@@ -541,14 +556,46 @@ def run(spec_path, write=False, root=REPO, quiet=False):
         if write:
             for a, b, out in sorted(changes, key=lambda x: -x[0]):
                 lines[a:b] = out
-            store.atomic_write(path, "\n".join(lines))
+            writes.append((path, "\n".join(lines)))          # nothing written until every entry has planned
     missing = set(want) - set(done)
     if missing:
         sys.exit(f"not found: {sorted(missing)}")
     if write:
+        for path, text in writes:
+            store.atomic_write(path, text)
+        retag(root, list(done) + made)
         column(root, {**{i: f"split: {n} parts" for i, n in done.items()}, **spec.get("leave", {})})
     print(f"{len(done)} entries split, {sum(done.values())} parts; {len(spec.get('leave', {}))} left")
     return done
+
+
+def retag(root, ids):
+    """The `a:` tags of the entries written, made from their lines now (tools/places/about.py, its own code, run over
+    the whole calendar in memory; only these entries' `tags:` lines are written)."""
+    sys.path.insert(0, os.path.join(root, "tools", "places"))
+    import about as run_about
+    from tools.bib import store as S
+    series = S.Series()
+    run_about.tag_entries(series, dry=True)
+    cal = series.lists["cal"]
+    tags = {e["id"]: [str(t) for t in e.get("tags") or []] for _, e in cal.entries() if e["id"] in set(ids)}
+    for sec in cal.walk():
+        mine = [e["id"] for e in sec.entries if e["id"] in tags] if sec.file else []
+        if not mine:
+            continue
+        path = os.path.join(cal.dir, sec.file)
+        lines = open(path, encoding="utf-8").read().split("\n")
+        where = P.blocks(lines)
+        for eid in sorted(mine, key=lambda i: -where[i][0]):
+            a, b = where[eid]
+            f = spans(lines, a, b)
+            new = [flow_tags(tags[eid])] if tags[eid] else []
+            if "tags" in f:
+                lines[f["tags"][0]:f["tags"][1]] = new
+            elif new:
+                at = f["n"][1] if "n" in f else f["c"][1]
+                lines[at:at] = new
+        S.atomic_write(path, "\n".join(lines))
 
 
 def column(root, says):
@@ -566,8 +613,8 @@ def column(root, says):
 # ---------------------------------------------------------------- the check against the old entries
 
 def words(c):
-    """The line's words, without cut marks, capitals or closing stops (join() may change those)."""
-    return collections.Counter(w.lower().rstrip(";.") for w in re.findall(r"[^\s{}]+", MARK.sub(" ", c)))
+    """The line's words, without cut marks, capitals or the stops and commas at their ends."""
+    return collections.Counter(w.lower().strip(",;:.") for w in re.findall(r"[^\s{}]+", MARK.sub(" ", c)))
 
 
 def links(n):

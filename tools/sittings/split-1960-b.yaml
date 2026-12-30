@@ -1,354 +1,485 @@
+# The 1960 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
 split:
 - id: cal.1960-03-14.cuba
-  cut: {'1': ['what if']}
+  cut:
+    '1': [what if]
   line: ['1.1', 'the question of the Castros'' and Guevara''s disappearance, and the CIA''s covert action plan, below.', '2', '4', '5']
   parts:
   - u: ['The question put to the Special Group:', '1.2']
+    t: [cuba-bay-of-pigs]
     tags: ['name:castro-fidel']
   - u: ['3']
+    t: [cuba-bay-of-pigs]
+    sub:
+    - [Dulles presents a, Dulles presents the Special Group a]
 - id: cal.1960-03-22.united-nations-2
-  line: ['1', 'Tunkin of the USSR and García Amador of Cuba speak (below).']
+  line: ['1', Tunkin of the USSR and García Amador of Cuba speak (below).]
   parts:
   - u: ['2', '3']
-    o: ['To check: U.N. doc.']
+    t: [law-of-the-sea, united-nations, fisheries]
+    sub:
+    - [the USSR argues, 'the USSR argues, in the Committee of the Whole of the Law of the Sea Conference,']
   - u: ['4']
-    o: ['To check: U.N. doc.']
-    tags: ['a:polity:cu']
+    t: [law-of-the-sea, united-nations, fisheries]
+    sub:
+    - ['of Cuba:', 'of Cuba, in the Committee of the Whole of the Law of the Sea Conference:']
+  also: [united-nations]
 - id: cal.1960-04-01.europe-and-the-alliance
   line: ['1', 'On the German memorandum, joint armaments and the planning papers, below.']
   parts:
-  - u: ['2']
-    tags: ['a:place:bonn']
-  - u: ['3']
-  - u: ['4']
-    tags: ['a:polity:uk']
+  - u: ['The NATO Defense Ministers at the Paris Conference:', '2']
+    t: [europe-and-the-alliance]
+    sub:
+    - ['Conference: On', 'Conference: on']
+  - u: ['The NATO Defense Ministers at the Paris Conference:', '3']
+    t: [europe-and-the-alliance]
+    sub:
+    - ['Conference: The', 'Conference: the']
+  - u: ['The NATO Defense Ministers at the Paris Conference:', '4']
+    t: [europe-and-the-alliance, defense]
+    sub:
+    - ['Conference: The', 'Conference: the']
   order: false
+  also: []
 - id: cal.1960-04-06.china-agriculture-2
   line: ['1', '2', 'The bans and the finance system, and the mess halls, below.']
   parts:
   - u: ['At the Shanxi conference:', '3']
     o: ['Check: the day']
-  - u: ['4']
+    t: [china-collectivization]
+    sub:
+    - ['conference: Bans', 'conference: bans']
+  - u: ['At the Shanxi conference:', '4']
     o: ['Check: the day']
+    t: [china-collectivization]
+    sub:
+    - ['conference: Mess', 'conference: mess']
   order: false
 - id: cal.1960-04-10.china-leadership
   line: ['1', '2', '8', '9', '4', '5', '6', '7', 'The change to the Program and the resolution on it, below.']
   parts:
   - u: ['10']
     plus: [0]
+    t: [china-agriculture, china-political-legal]
+    sub:
+    - [The Program passes, The National People's Congress passes the National Program for Agriculture]
+    - [the Program to be met, the Program to be met]
 - id: cal.1960-04-11.europe-and-the-alliance-france
   line: ['1', 'Perrin on uranium for Rapsodie, and Couture on tests and weapons help, below.']
   parts:
   - u: ['2', '3']
+    t: [france]
+    sub:
+    - [Perrin asks for, Perrin asks McCone for]
   - u: ['4']
-    move_tags: ['a:place:geneva']
+    t: [france, testing]
+    sub:
+    - [Couture asks if, Couture asks McCone if]
+  also: []
 - id: cal.1960-04-15.africa-wheelus
-  line: ['1', 'Merchant and Twining speak (below).']
+  line: ['1', Merchant and Twining speak (below).]
   parts:
   - u: ['2', '3']
-    tags: ['name:douglas-james-h-jr', 'a:polity:ly', 'a:polity:et', 'a:place:wheelus']
+    t: [africa-wheelus, libya]
+    tags: ['name:douglas-james-h-jr']
+    sub:
+    - ['Merchant, citing', 'Merchant, at the State–JCS meeting on Libya, citing']
   - u: ['4']
-    tags: ['a:place:wheelus']
+    t: [africa-wheelus, libya]
+    sub:
+    - ['Twining:', 'Twining, at the State–JCS meeting on Libya:']
 - id: cal.1960-06-02.thailand
-  cut: {'2': ['The Philippines, Australia and Thailand attack', 'Herter, Couve and Lloyd urge', 'Herter: planning']}
+  cut:
+    '2': ['The Philippines, Australia and Thailand attack', 'Herter, Couve and Lloyd urge', 'Herter: planning']
   line: ['1', '2.1', 'The quarrel over Peking and West New Guinea, below.', '2.4']
   parts:
-  - u: ['2.2']
+  - u: ['In the SEATO Council''s restricted session:', '2.2']
+    t: [thailand, china, australia-new-zealand]
+    sub:
+    - ['session: The Philippines', 'session: the Philippines']
+    - [attack him over, attack Nash over]
   - u: ['2.3']
-    tags: ['a:polity:id', 'a:place:west-new-guinea']
+    t: [indonesia]
+    sub:
+    - ['Herter, Couve and Lloyd urge', 'Herter, Couve and Lloyd, in the SEATO Council''s restricted session, urge']
 - id: cal.1960-06-07.china
   line: ['1', 'The Taiwan area and the summit, and the newsmen, below.', '4', '6']
   parts:
   - u: ['2', '3']
     o: ['Check: the hour']
+    t: [china, taiwan]
+    sub:
+    - [Beam urges, At the 98th Warsaw meeting Beam urges]
   - u: ['5']
     o: ['Check: the hour']
+    t: [china]
+    sub:
+    - [On newsmen Wang, 'On newsmen, at the 98th Warsaw meeting, Wang']
   order: false
+  also: []
 - id: cal.1960-06-10.china-leadership-2
-  cut: {'2': ['He opens']}
+  cut:
+    '2': [He opens]
   line: ['1', '2.1', '3', 'Liu''s opening and Deng''s remarks, below.']
   parts:
   - u: ['2.2']
-    sub: [['He opens', 'Liu Shaoqi opens the symposium']]
+    sub:
+    - [He opens, Liu Shaoqi opens the Shanghai symposium]
     s: [0]
+    t: [china-liu, china-famine]
   - u: ['4']
+    t: [china-liu]
+    sub:
+    - ['Deng:', 'Deng, at the Shanghai symposium:']
 - id: cal.1960-06-16.soviet-union
-  cut: {'4': ['Kozlov wants', 'Peng answers']}
+  cut:
+    '4': [Kozlov wants, Peng answers]
   line: ['1', '2', 'Kozlov''s charges and Peng''s answer, below.', '4.1', '5', '6']
   parts:
   - u: ['3', '4.2']
+    t: [soviet-union, china-moscow-1960]
+    sub:
+    - [Kozlov faults, 'Kozlov, to Peng Zhen''s delegation, faults']
   - u: ['4.3']
+    t: [soviet-union, china-moscow-1960]
+    sub:
+    - [Peng answers point by point, Peng Zhen answers Kozlov point by point]
 - id: cal.1960-06-18.china-leadership-2
-  cut: {'3': ['"Do more']}
+  cut:
+    '3': ['"Do more']
   line: ['1', '2', '3.2', 'The targets for 1962, and the passage on a revolutionary country, below.']
   parts:
-  - u: ['Mao, closing:', '3.1']
+  - u: ['Mao, closing the Shanghai meeting:', '3.1']
     s: [0]
+    t: [china-industry]
+    sub:
+    - ['meeting: Targets', 'meeting: targets']
   - u: ['4']
+    t: [china-foreign, china-mao]
+    sub:
+    - ['In a passage the volume dates June 18:', 'Mao, at the Shanghai meeting, in a passage the volume dates June 18:']
   order: false
 - id: cal.1960-06-26.soviet-union
   line: ['2', 'The Chinese statement, Khrushchev''s proposal and the afternoon''s quarrel, below.', '9']
   parts:
   - u: ['4']
+    t: [soviet-union, china-moscow-1960]
+    sub:
+    - ['The statement, in', 'The Chinese statement at Bucharest, in']
   - u: ['5']
-    sub: [['does not answer it', 'does not answer the statement']]
+    sub:
+    - [does not answer it, at Bucharest does not answer the Chinese statement]
     plus: [0]
+    t: [soviet-union, china-moscow-1960]
   - u: ['6', '7', '8']
+    t: [soviet-union, china-moscow-1960, bulgaria, albania]
+    sub:
+    - ['Afternoon:', 'Bucharest, the afternoon:']
+  also: [china-leadership, comecon]
 - id: cal.1960-06-30.middle-east-2
   line: ['1', '3', '4', 'Cabell on Iran and Eisenhower on the revolutions, below.']
   parts:
   - u: ['2']
     s: [0]
+    t: [iran]
+    sub:
+    - ['Cabell on Iran:', 'Cabell, briefing the NSC on Iran:']
   - u: ['5']
+    t: [foreign-aid, cuba]
+    sub:
+    - [Eisenhower on, 'Eisenhower, at the NSC, on']
+  also: []
 - id: cal.1960-07-01.foreign-aid-2
   line: ['1', 'The country lists, the reports, the two agencies'' joint working and the DLF paper on Latin America, below.']
   parts:
   - u: ['2']
-    o: ['To check: the Deputies']
-  - u: ['3']
-    o: ['To check: the Deputies']
-  - u: ['4', '5', '6']
-    o: ['To check: the Deputies']
+    t: [foreign-aid]
+    sub:
+    - [Agrees in, 'The National Advisory Council, on the Export-Import Bank and the Development Loan Fund, agrees in']
+  - u: ['The National Advisory Council, on the Export-Import Bank and the Development Loan Fund:', '3']
+    t: [foreign-aid]
+    sub:
+    - ['Fund: Monthly', 'Fund: monthly']
+  - u: ['The National Advisory Council, on the Export-Import Bank and the Development Loan Fund:', '4', '5', '6']
+    t: [foreign-aid]
+    sub:
+    - ['Fund: Joint', 'Fund: joint']
   - u: ['7']
-    o: ['To check: the Deputies']
+    t: [foreign-aid, latin-america]
+    sub:
+    - ['The DLF paper on its role in Latin America:', 'The DLF paper on its role in Latin America, before the National Advisory Council:']
   order: false
 - id: cal.1960-07-08.cuba
-  cut: {'1': ['Dillon and Bonsal fear', 'Merchant, to Lemnitzer', 'Smith: the F.B.I.', 'Burke: Sunday', 'The proposed emergency']}
+  cut:
+    '1': [Dillon and Bonsal fear, 'Merchant, to Lemnitzer', 'Smith: the F.B.I.', 'Burke: Sunday', The proposed emergency]
   line: ['1.1', 'Marines near Cuba, Merchant on policy toward Cuba, and the Havana mass meeting, below.', '1.4', '1.6', '2', '3']
   parts:
   - u: ['1.2']
+    t: [cuba]
+    sub:
+    - [Dillon and Bonsal fear, At the State–Joint Chiefs meeting Dillon and Bonsal fear]
   - u: ['1.3']
+    t: [cuba, latin-america]
+    sub:
+    - ['Merchant, to Lemnitzer,', 'Merchant, to Lemnitzer at the State–Joint Chiefs meeting,']
   - u: ['1.5']
+    t: [cuba]
+    sub:
+    - ['Burke:', 'Burke, at the State–Joint Chiefs meeting:']
+  also: [congo]
 - id: cal.1960-07-15.china
   line: ['1', 'Taiwan, the prisoners and the newsmen, below.', '6']
   parts:
   - u: ['2', '3']
     s: [0]
+    t: [china, taiwan]
+    sub:
+    - [Wang Bingnan attacks, At the 99th Warsaw meeting Wang Bingnan attacks]
   - u: ['4']
     s: [0]
+    t: [china]
+    sub:
+    - [He asks the, At the 99th Warsaw meeting Beam asks the]
   - u: ['5']
     s: [0]
+    t: [china]
+    sub:
+    - [On newsmen Wang's, 'On newsmen, at the 99th Warsaw meeting, Wang''s']
   order: false
+  also: []
 - id: cal.1960-07-18.china-leadership
-  line: ['1', 'Li Fuchun and Mao speak (below).']
+  line: ['1', Li Fuchun and Mao speak (below).]
   parts:
   - u: ['2']
+    t: [china-leadership, china-economy]
+    sub:
+    - ['Li Fuchun on the economy:', 'Li Fuchun, to the Beidaihe plenary session, on the economy:']
   - u: ['3', '4', '5']
     mv: ['Check: [[w.mao-zedong-sixiang-wansui]]']
+    t: [china-leadership, china-moscow, china-collectivization]
+    sub:
+    - ['Mao:', 'Mao, to the Beidaihe plenary session:']
 - id: cal.1960-07-31.china-leadership
-  line: ['1', 'Zhou Enlai and Mao speak (below).', '5', '7']
+  line: ['1', Zhou Enlai and Mao speak (below)., '5', '7']
   parts:
   - u: ['2']
+    t: [china-shanghai-1960, soviet-union, china-zhou-foreign]
+    sub:
+    - [Zhou Enlai on, 'Zhou Enlai, to the Beidaihe plenary session, on']
   - u: ['3', '4']
     mv: ['Check: Wu (337)']
+    t: [china-shanghai-1960, soviet-union]
+    sub:
+    - ['Mao:', 'Mao, at the Beidaihe plenary session, on the Soviet debt:']
   - u: ['6', '8']
+    t: [china-shanghai-1960, soviet-union, china-zhou-foreign]
+    sub:
+    - ['Zhou, at Mao''s request:', 'Zhou, at the Beidaihe plenary session, at Mao''s request:']
+    - [Zhou reports on, Zhou reports on]
+  also: []
 - id: cal.1960-09-06.china-3
-  cut: {'6': ['Jacob D. Beam speaks'], '8': ['Each side reserves']}
-  line: ['2', '3', 'Wang Bingnan and Beam speak (below).', '8.2', '7']
+  cut:
+    '6': [Jacob D. Beam speaks]
+    '8': [Each side reserves]
+  line: ['2', '3', Wang Bingnan and Beam speak (below)., '8.2', '7']
   parts:
   - u: ['4', '6.1']
+    t: [china, taiwan]
+    sub:
+    - ['the Chinese ambassador, says', 'the Chinese ambassador, at the 100th Warsaw meeting, says']
   - u: ['6.2', '8.1']
+    t: [china, taiwan]
+    sub:
+    - [speaks for the United States., speaks for the United States at the 100th Warsaw meeting.]
+  also: []
 - id: cal.1960-09-08.latin-america-dominican-republic-2
-  line: ['1', '2', 'Kuznetsov and Wadsworth speak (below).', '5', '6', '7']
+  line: ['1', '2', Kuznetsov and Wadsworth speak (below)., '5', '6', '7']
   parts:
   - u: ['3']
+    t: [latin-america-dominican-republic, united-nations, soviet-union]
+    sub:
+    - ['Kuznetsov, under', 'Kuznetsov, in the Security Council, under']
   - u: ['4']
+    t: [latin-america-dominican-republic, united-nations]
+    sub:
+    - ['Wadsworth:', 'Wadsworth, in the Security Council on the OAS sanctions:']
 - id: cal.1960-09-15.laos-6
-  cut: {'3': ['The cabinet has also']}
+  cut:
+    '3': [The cabinet has also]
   line: ['2', '3.1', 'The request to Burma for rice and fuel, below.']
   parts:
   - u: ['Souvanna Phouma, at the press conference:', '3.2']
+    t: [laos, burma, thailand]
+    sub:
+    - ['conference: The cabinet', 'conference: the cabinet']
+  also: []
 - id: cal.1960-09-19.soviet-union-2
-  cut: {'1': ['Kozlov speaks first']}
+  cut:
+    '1': [Kozlov speaks first]
   line: ['1.1', 'Kozlov speaks, and Deng and Peng Zhen answer (below).', '6', '7']
   parts:
   - u: ['1.2', '2', '3', '4']
     o: ['Check: the account']
+    t: [soviet-union, china-moscow-1960]
+    sub:
+    - ['Kozlov speaks first:', 'Kozlov speaks first at the second Moscow session:']
   - u: ['5']
     o: ['Check: the account']
+    t: [soviet-union, china-moscow-1960]
+    sub:
+    - [answer point by point, answer Kozlov point by point at the second Moscow session]
 - id: cal.1960-09-26.berlin-and-vienna-4
   line: ['1', '2', 'The attacks expected at the Assembly, and pressure on East Germany, below.']
   parts:
   - u: ['3', '4']
+    t: [berlin-and-vienna, united-nations]
+    sub:
+    - [Grewe expects, 'Grewe, to Kohler, expects']
   - u: ['5', '6']
+    t: [berlin-and-vienna]
+    sub:
+    - ['Kohler: the Federal', 'Kohler, to Grewe: the Federal']
   order: false
 - id: cal.1960-10-03.foreign-aid
-  cut: {'2': ['Several members will', 'The Bank and the DLF', 'A resolution on aid']}
+  cut:
+    '2': [Several members will, The Bank and the DLF, A resolution on aid]
   line: ['3', '4', '2.1', 'Contributions to the U.N. funds and the survey requirements, below.', '2.4']
   parts:
   - u: ['At the Development Assistance Group:', '2.2']
+    t: [foreign-aid-world, united-nations]
+    sub:
+    - ['Group: Several', 'Group: several']
   - u: ['2.3']
+    t: [foreign-aid]
+    sub:
+    - [The Bank and the DLF find, At the Development Assistance Group the Bank and the DLF find]
   order: false
 - id: cal.1960-10-18.china
   line: ['1', 'The newsmen, the military preparations and the nuclear-free zone, below.']
   parts:
   - u: ['2', '3']
+    t: [china]
+    sub:
+    - [Wang criticizes, At the 101st Warsaw meeting Wang criticizes]
   - u: ['4']
+    t: [china, taiwan]
+    sub:
+    - [Wang cites, At the 101st Warsaw meeting Wang cites]
   - u: ['5']
+    t: [china, united-nations]
+    sub:
+    - [Wang attacks, 'Wang, at the 101st Warsaw meeting, attacks']
   order: false
 - id: cal.1960-11-03.cuba
-  cut: {'1': ['Merchant asks'], '2': ['Lansdale, Douglas']}
+  cut:
+    '1': [Merchant asks]
+    '2': ['Lansdale, Douglas']
   line: ['1.1', 'The question of action against the Castros and Guevara, below.', '2.2', '3', '4']
   parts:
   - u: ['1.2', '2.1']
+    t: [cuba-bay-of-pigs]
     tags: ['name:castro-fidel']
+    sub:
+    - [Merchant asks whether, Merchant asks the Special Group whether]
 - id: cal.1960-11-16.thailand
-  cut: {'3': ['and adopt the theater']}
+  cut:
+    '3': [and adopt the theater]
   line: ['1', '3.1', 'The Laos counter-insurgency plan and the estimate for the protocol states, below.']
-  sub: [['aids,', 'aids.'], ['center, agree', 'center and agree']]
+  sub:
+  - ['aids,', aids.]
+  - ['center, agree', center and agree]
   parts:
   - u: ['2']
+    t: [thailand, laos]
+    sub:
+    - ['The Thai adviser, Surajit, adds', 'The Thai adviser, Surajit, at the SEATO Military Advisers'' conference, adds']
   - u: ['3.2']
-    sub: [['And adopt', 'The Advisers adopt']]
+    sub:
+    - [And adopt, The SEATO Military Advisers adopt]
+    t: [thailand, vietnam]
   order: false
-leave:
-  cal.1960-01-03.south-asia-3: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-01-05.china-models: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-01-05.foreign-aid-2: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-01-06.congress: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-01-06.vietnam-hanoi-2: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-01-06.china-economy-5: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-01-06.laos-5: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-01-06.laos-11: "not split: one speech or statement by one speaker"
-  cal.1960-01-07.japan: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-01-11.europe-and-the-alliance-federal-republic-2: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-01-12.european-community: "not split: one speech or statement by one speaker"
-  cal.1960-01-12.china-foreign-5: "not split: one speech or statement by one speaker"
-  cal.1960-01-13.china-foreign-7: "not split: one speech or statement by one speaker"
-  cal.1960-01-13.africa: "not split: one speech or statement by one speaker"
-  cal.1960-01-15.south-asia-6: "not split: one speech or statement by one speaker"
-  cal.1960-01-15.cyprus-2: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-01-15.soviet-union-9: "not split: one speech or statement by one speaker"
-  cal.1960-01-15.european-community-2: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-01-16.china-leadership-6: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-01-16.south-asia-3: "not split: one speech or statement by one speaker"
-  cal.1960-01-18.united-nations-3: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-01-18.indonesia-2: "not split: one speech or statement by one speaker"
-  cal.1960-01-19.testing: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-01-26.laos-5: "not split: one speech or statement by one speaker"
-  cal.1960-01-30.laos: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960.china-leadership-93: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-02-09.cyprus: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-02-09.china-propaganda: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-02-17.europe-and-the-alliance-britain: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-02-17.thailand: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-02-18.china-leadership-5: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-02-18.middle-east-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-02-24.latin-america-trip-3: "not split: one speech or statement by one speaker"
-  cal.1960-02-25.china-leadership-6: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-03-01.latin-america-trip-3: "not split: one speech or statement by one speaker"
-  cal.1960-03-02.latin-america-trip: "not split: one speech or statement by one speaker"
-  cal.1960-03-02.latin-america-trip-2: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-03-05.vietnam-diplomacy: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-03-08.china-agriculture: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-03-09.united-nations: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-03-14.china-economy: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-03-15.africa-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-03-18.vietnam-2: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-03-21.cuba-bay-of-pigs-2: "not split: a conversation on one matter"
-  cal.1960-03-24.china-leadership: "not split: one speech or statement by one speaker"
-  cal.1960-03-24.middle-east-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-03-29.china-economy-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-04-01.laos-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-04-06.europe-and-the-alliance-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-04-10.china-leadership-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-04-10.china-economy-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-04-24.china-leadership-14: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-04-27.laos: "not split: one speech or statement by one speaker"
-  cal.1960-04.china-leadership-27: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-05-02.europe-and-the-alliance: "not split further: its speeches or items are parts already; the line is the sitting's summary"
-  cal.1960-05-02.foreign-aid-3: "not split: one speech or statement by one speaker"
-  cal.1960-05-03.china-famine: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-05-05.transition-and-staff-nsc: "not split further: its speeches or items are parts already; the line is the sitting's summary"
-  cal.1960-05-09.foreign-aid: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-05-11.laos-3: "not split: one speech or statement by one speaker"
-  cal.1960-05-15.china-propaganda: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-05.china-economy-2: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-05.china-economy-6: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-06-03.laos-2: "not split: one speech or statement by one speaker"
-  cal.1960-06-10.china-economy: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-06-11.china: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-06-15.antisubversion: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-06-30.africa-2: "not split: a conversation on one matter"
-  cal.1960-06.china-agriculture: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-07-04.elections-1960: "not split: one speech or statement by one speaker"
-  cal.1960-07-04.china-leadership-4: "not split: one speech or statement by one speaker"
-  cal.1960-07-06.middle-east: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-08.china-leadership: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-07-11.elections-1960-los-angeles-14: "not split: one speech or statement by one speaker"
-  cal.1960-07-12.elections-1960-los-angeles-16: "not split: one speech or statement by one speaker"
-  cal.1960-07-12.china-organization-16: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-13.defense: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-14.china-leadership: "not split: one speech or statement by one speaker"
-  cal.1960-07-14.congo: "not split: a conversation on one matter"
-  cal.1960-07-17.china-propaganda: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-18.cuba-4: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-07-19.china-agriculture: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-19.china-propaganda-8: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-25.transition-and-staff-nsc: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-07-27.china-organization: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-08-04.united-nations: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-08-12.foreign-aid: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-08-14.laos-9: "not split: a conversation on one matter"
-  cal.1960-08-16.laos-2: "not split further: its speeches or items are parts already; the line is the sitting's summary"
-  cal.1960-08-18.china-moscow: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-08-23.laos: "not split further: its speeches or items are parts already; the line is the sitting's summary"
-  cal.1960-08-23.laos-7: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-08-24.vietnam: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-08-25.congo-6: "not split: one speech or statement by one speaker"
-  cal.1960-08-27.china-propaganda: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-06.soviet-union: "not split: one speech or statement by one speaker"
-  cal.1960-09-06.elections-1960-rockefeller: "not split: one speech or statement by one speaker"
-  cal.1960-09-07.elections-1960: "not touched: its claim map is with the stale-maps job (notes/leftovers/stale-maps-2026-12-29.md)"
-  cal.1960-09-07.latin-america: "not split: one speech or statement by one speaker"
-  cal.1960-09-07.congo-15: "not split: a conversation on one matter"
-  cal.1960-09-08.cities-and-housing: "not split: one speech or statement by one speaker"
-  cal.1960-09-08.china-agriculture-2: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-10.china-agriculture: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-12.soviet-union-un: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-12.china-economy: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-18.china-leadership-5: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-20.soviet-union: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-09-20.china-famine: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-09-21.trade: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-23.china-agriculture: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-09-27.united-nations-2: "not split: one speech or statement by one speaker"
-  cal.1960-09-28.laos-7: "not split: one speech or statement by one speaker"
-  cal.1960-09.foreign-aid: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-10-02.soviet-union: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-10-02.laos-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-03.soviet-union-un: "not split: one speech or statement by one speaker"
-  cal.1960-10-03.china: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-04.china-economy-9: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-05.europe-and-the-alliance-turkey: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-05.europe-and-the-alliance-2: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-07.laos-11: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-08.china-economy-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-08.united-nations: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-10-10.china-leadership-7: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-10-14.china-economy-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-18.united-nations-3: "not split: one speech or statement by one speaker"
-  cal.1960-10-19.china-economy: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-22.china-leadership-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-10-22.china-economy: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-24.china-organization-2: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-25.cuba: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-10-28.trade: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10-28.united-nations-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-10.vietnam-hanoi: "not a sitting: an account of events, an article or an editorial"
-  cal.1960-11-03.china-leadership-12: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-11-11.china-leadership-6: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-11-17.vietnam-3: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-11-18.china-leadership-3: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-11-18.united-nations: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-11-22.soviet-union: "not split: one speech of substance and a short reply or short remarks"
-  cal.1960-11-23.laos-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-11-24.china-leadership-10: "not split: one speech or statement by one speaker"
-  cal.1960-11-29.soviet-union-2: "not split: a conversation on one matter"
-  cal.1960-11-29.china-leadership-12: "not split: one speech or statement by one speaker"
-  cal.1960-11-30.soviet-union: "not split further: its speeches or items are parts already; the line is the sitting's summary"
-  cal.1960-12-13.china-leadership-10: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-12-14.laos-3: "not split: one item of business, without two speeches of substance apart from it"
-  cal.1960-12-16.soviet-union-leadership: "not split further: its speeches or items are parts already; the line is the sitting's summary"
-  cal.1960-12-20.china-economy: "not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)"
-  cal.1960-12-23.china-leadership: "not split: one speech or statement by one speaker"
+leave: {cal.1960-01-03.south-asia-3: 'not a sitting: an account of events, an article or an editorial', cal.1960-01-05.china-models: 'not split: one item of business, without two speeches of substance apart
+    from it', cal.1960-01-05.foreign-aid-2: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-01-06.congress: 'not split: one item of business, without two speeches
+    of substance apart from it', cal.1960-01-06.vietnam-hanoi-2: 'not a sitting: an account of events, an article or an editorial', cal.1960-01-06.china-economy-5: 'not a sitting: an account of events,
+    an article or an editorial', cal.1960-01-06.laos-5: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-01-06.laos-11: 'not split: one speech or statement by
+    one speaker', cal.1960-01-07.japan: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-01-11.europe-and-the-alliance-federal-republic-2: 'not split: one speech
+    of substance and a short reply or short remarks', cal.1960-01-12.european-community: 'not split: one speech or statement by one speaker', cal.1960-01-12.china-foreign-5: 'not split: one speech or statement
+    by one speaker', cal.1960-01-13.china-foreign-7: 'not split: one speech or statement by one speaker', cal.1960-01-13.africa: 'not split: one speech or statement by one speaker', cal.1960-01-15.south-asia-6: 'not
+    split: one speech or statement by one speaker', cal.1960-01-15.cyprus-2: 'not a sitting: an account of events, an article or an editorial', cal.1960-01-15.soviet-union-9: 'not split: one speech or statement
+    by one speaker', cal.1960-01-15.european-community-2: 'not a sitting: an account of events, an article or an editorial', cal.1960-01-16.china-leadership-6: 'not a sitting: a paper (a directive, notice,
+    request, report, letter, memorandum, cable, or the approval of one)', cal.1960-01-16.south-asia-3: 'not split: one speech or statement by one speaker', cal.1960-01-18.united-nations-3: 'not a sitting:
+    an account of events, an article or an editorial', cal.1960-01-18.indonesia-2: 'not split: one speech or statement by one speaker', cal.1960-01-19.testing: 'not split: one item of business, without
+    two speeches of substance apart from it', cal.1960-01-26.laos-5: 'not split: one speech or statement by one speaker', cal.1960-01-30.laos: 'not split: one item of business, without two speeches of substance
+    apart from it', cal.1960.china-leadership-93: 'not a sitting: an account of events, an article or an editorial', cal.1960-02-09.cyprus: 'not a sitting: a paper (a directive, notice, request, report,
+    letter, memorandum, cable, or the approval of one)', cal.1960-02-09.china-propaganda: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)',
+  cal.1960-02-17.europe-and-the-alliance-britain: 'not split: one speech of substance and a short reply or short remarks', cal.1960-02-17.thailand: 'not split: one item of business, without two speeches
+    of substance apart from it', cal.1960-02-18.china-leadership-5: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-02-18.middle-east-3: 'not
+    split: one item of business, without two speeches of substance apart from it', cal.1960-02-24.latin-america-trip-3: 'not split: one speech or statement by one speaker', cal.1960-02-25.china-leadership-6: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-03-01.latin-america-trip-3: 'not split: one speech or statement by one speaker',
+  cal.1960-03-02.latin-america-trip: 'not split: one speech or statement by one speaker', cal.1960-03-02.latin-america-trip-2: 'not split: one speech of substance and a short reply or short remarks', cal.1960-03-05.vietnam-diplomacy: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-03-08.china-agriculture: 'not a sitting: a paper (a directive, notice, request,
+    report, letter, memorandum, cable, or the approval of one)', cal.1960-03-09.united-nations: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-03-14.china-economy: 'not
+    split: one item of business, without two speeches of substance apart from it', cal.1960-03-15.africa-3: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the
+    approval of one)', cal.1960-03-18.vietnam-2: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-03-21.cuba-bay-of-pigs-2: 'not split: a conversation on one
+    matter', cal.1960-03-24.china-leadership: 'not split: one speech or statement by one speaker', cal.1960-03-24.middle-east-3: 'not split: one item of business, without two speeches of substance apart
+    from it', cal.1960-03-29.china-economy-3: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-04-01.laos-3: 'not split: one item of business, without two speeches
+    of substance apart from it', cal.1960-04-06.europe-and-the-alliance-3: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-04-10.china-leadership-3: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-04-10.china-economy-3: 'not a sitting: a paper (a directive, notice, request,
+    report, letter, memorandum, cable, or the approval of one)', cal.1960-04-24.china-leadership-14: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-04-27.laos: 'not
+    split: one speech or statement by one speaker', cal.1960-04.china-leadership-27: 'not a sitting: an account of events, an article or an editorial', cal.1960-05-02.europe-and-the-alliance: 'not split
+    further: its speeches or items are parts already; the line is the sitting''s summary', cal.1960-05-02.foreign-aid-3: 'not split: one speech or statement by one speaker', cal.1960-05-03.china-famine: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-05-05.transition-and-staff-nsc: 'not split further: its speeches or items are
+    parts already; the line is the sitting''s summary', cal.1960-05-09.foreign-aid: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-05-11.laos-3: 'not split:
+    one speech or statement by one speaker', cal.1960-05-15.china-propaganda: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-05.china-economy-2: 'not
+    split: one item of business, without two speeches of substance apart from it', cal.1960-05.china-economy-6: 'not a sitting: an account of events, an article or an editorial', cal.1960-06-03.laos-2: 'not
+    split: one speech or statement by one speaker', cal.1960-06-10.china-economy: 'not a sitting: an account of events, an article or an editorial', cal.1960-06-11.china: 'not a sitting: a paper (a directive,
+    notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-06-15.antisubversion: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable,
+    or the approval of one)', cal.1960-06-30.africa-2: 'not split: a conversation on one matter', cal.1960-06.china-agriculture: 'not split: one item of business, without two speeches of substance apart
+    from it', cal.1960-07-04.elections-1960: 'not split: one speech or statement by one speaker', cal.1960-07-04.china-leadership-4: 'not split: one speech or statement by one speaker', cal.1960-07-06.middle-east: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-07-08.china-leadership: 'not split: one speech of substance and a short reply
+    or short remarks', cal.1960-07-11.elections-1960-los-angeles-14: 'not split: one speech or statement by one speaker', cal.1960-07-12.elections-1960-los-angeles-16: 'not split: one speech or statement
+    by one speaker', cal.1960-07-12.china-organization-16: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-07-13.defense: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-07-14.china-leadership: 'not split: one speech or statement by one speaker', cal.1960-07-14.congo: 'not
+    split: a conversation on one matter', cal.1960-07-17.china-propaganda: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-07-18.cuba-4: 'not
+    split: one item of business, without two speeches of substance apart from it', cal.1960-07-19.china-agriculture: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable,
+    or the approval of one)', cal.1960-07-19.china-propaganda-8: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-07-25.transition-and-staff-nsc: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-07-27.china-organization: 'not a sitting: a paper (a directive, notice, request,
+    report, letter, memorandum, cable, or the approval of one)', cal.1960-08-04.united-nations: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval
+    of one)', cal.1960-08-12.foreign-aid: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-08-14.laos-9: 'not split: a conversation
+    on one matter', cal.1960-08-16.laos-2: 'not split further: its speeches or items are parts already; the line is the sitting''s summary', cal.1960-08-18.china-moscow: 'not split: one speech of substance
+    and a short reply or short remarks', cal.1960-08-23.laos: 'not split further: its speeches or items are parts already; the line is the sitting''s summary', cal.1960-08-23.laos-7: 'not a sitting: an
+    account of events, an article or an editorial', cal.1960-08-24.vietnam: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-08-25.congo-6: 'not
+    split: one speech or statement by one speaker', cal.1960-08-27.china-propaganda: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-09-06.soviet-union: 'not
+    split: one speech or statement by one speaker', cal.1960-09-06.elections-1960-rockefeller: 'not split: one speech or statement by one speaker', cal.1960-09-07.elections-1960: 'not touched: its claim
+    map is with the stale-maps job (notes/leftovers/stale-maps-2026-12-29.md)', cal.1960-09-07.latin-america: 'not split: one speech or statement by one speaker', cal.1960-09-07.congo-15: 'not split: a
+    conversation on one matter', cal.1960-09-08.cities-and-housing: 'not split: one speech or statement by one speaker', cal.1960-09-08.china-agriculture-2: 'not a sitting: a paper (a directive, notice,
+    request, report, letter, memorandum, cable, or the approval of one)', cal.1960-09-10.china-agriculture: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the
+    approval of one)', cal.1960-09-12.soviet-union-un: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-09-12.china-economy: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-09-18.china-leadership-5: 'not a sitting: a paper (a directive, notice, request,
+    report, letter, memorandum, cable, or the approval of one)', cal.1960-09-20.soviet-union: 'not split: one speech of substance and a short reply or short remarks', cal.1960-09-20.china-famine: 'not split:
+    one item of business, without two speeches of substance apart from it', cal.1960-09-21.trade: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval
+    of one)', cal.1960-09-23.china-agriculture: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-09-27.united-nations-2: 'not
+    split: one speech or statement by one speaker', cal.1960-09-28.laos-7: 'not split: one speech or statement by one speaker', cal.1960-09.foreign-aid: 'not split: one item of business, without two speeches
+    of substance apart from it', cal.1960-10-02.soviet-union: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-10-02.laos-3: 'not a sitting: a paper (a directive,
+    notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-10-03.soviet-union-un: 'not split: one speech or statement by one speaker', cal.1960-10-03.china: 'not a sitting:
+    a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-10-04.china-economy-9: 'not a sitting: a paper (a directive, notice, request, report, letter,
+    memorandum, cable, or the approval of one)', cal.1960-10-05.europe-and-the-alliance-turkey: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval
+    of one)', cal.1960-10-05.europe-and-the-alliance-2: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-10-07.laos-11: 'not a
+    sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-10-08.china-economy-3: 'not a sitting: a paper (a directive, notice, request, report,
+    letter, memorandum, cable, or the approval of one)', cal.1960-10-08.united-nations: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-10-10.china-leadership-7: 'not
+    split: one item of business, without two speeches of substance apart from it', cal.1960-10-14.china-economy-3: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable,
+    or the approval of one)', cal.1960-10-18.united-nations-3: 'not split: one speech or statement by one speaker', cal.1960-10-19.china-economy: 'not a sitting: a paper (a directive, notice, request, report,
+    letter, memorandum, cable, or the approval of one)', cal.1960-10-22.china-leadership-3: 'not split: one item of business, without two speeches of substance apart from it', cal.1960-10-22.china-economy: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-10-24.china-organization-2: 'not a sitting: a paper (a directive, notice, request,
+    report, letter, memorandum, cable, or the approval of one)', cal.1960-10-25.cuba: 'not split: one speech of substance and a short reply or short remarks', cal.1960-10-28.trade: 'not a sitting: a paper
+    (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-10-28.united-nations-3: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum,
+    cable, or the approval of one)', cal.1960-10.vietnam-hanoi: 'not a sitting: an account of events, an article or an editorial', cal.1960-11-03.china-leadership-12: 'not a sitting: a paper (a directive,
+    notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-11-11.china-leadership-6: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable,
+    or the approval of one)', cal.1960-11-17.vietnam-3: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-11-18.china-leadership-3: 'not
+    split: one speech of substance and a short reply or short remarks', cal.1960-11-18.united-nations: 'not a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval
+    of one)', cal.1960-11-22.soviet-union: 'not split: one speech of substance and a short reply or short remarks', cal.1960-11-23.laos-3: 'not split: one item of business, without two speeches of substance
+    apart from it', cal.1960-11-24.china-leadership-10: 'not split: one speech or statement by one speaker', cal.1960-11-29.soviet-union-2: 'not split: a conversation on one matter', cal.1960-11-29.china-leadership-12: 'not
+    split: one speech or statement by one speaker', cal.1960-11-30.soviet-union: 'not split further: its speeches or items are parts already; the line is the sitting''s summary', cal.1960-12-13.china-leadership-10: 'not
+    a sitting: a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-12-14.laos-3: 'not split: one item of business, without two speeches of substance
+    apart from it', cal.1960-12-16.soviet-union-leadership: 'not split further: its speeches or items are parts already; the line is the sitting''s summary', cal.1960-12-20.china-economy: 'not a sitting:
+    a paper (a directive, notice, request, report, letter, memorandum, cable, or the approval of one)', cal.1960-12-23.china-leadership: 'not split: one speech or statement by one speaker'}

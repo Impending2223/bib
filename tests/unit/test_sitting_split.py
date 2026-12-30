@@ -22,7 +22,7 @@ def tokens(n):
 
 def test_words_maps_and_cites_go_with_their_parts():
     from bib import claims
-    spec = {"line": ["1", "Gates and McCone speak (below)."], "parts": [{"u": ["2"]}, {"u": ["3"]}]}
+    spec = {"line": ["1", "Gates and McCone speak (below)."], "parts": [{"u": ["2"], "t": ["testing"]}, {"u": ["3"], "t": ["testing"]}]}
     new, parts = split.plan(entry(), spec, tokens)
     assert new["c"] == "The Council.{1} Gates and McCone speak (below).{4}"
     assert [p["c"] for p in parts] == ["Gates: it doubts the idea; much is needed.{2}",
@@ -41,7 +41,7 @@ def test_a_divided_unit_and_an_item_named_whole():
 
 
 def test_every_unit_once():
-    spec = {"line": ["1"], "parts": [{"u": ["2"]}]}
+    spec = {"line": ["1"], "parts": [{"u": ["2"], "t": ["testing"]}]}
     try:
         split.plan(entry(), spec, tokens)
     except ValueError as err:
