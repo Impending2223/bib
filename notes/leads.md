@@ -7746,3 +7746,11 @@ Open questions:
 - cal.1960-03-31.china-economy-3, cal.1960-03.taiwan-2 and -3: the *Renmin ribao* editorial of Mar. 31 and Guillain's March article: the originals, not read.
 - cal.1960-03-29.china-foreign, cal.1960-03-31.china-foreign: Felt's and Parsons's testimony in the published House Foreign Affairs hearing on mutual security, 1960, not read; it is the record for both.
 - Names given only in Chinese (Phillips, Müller, Ahmed, Suwardi, the Renault worker, the village of Anyado): the entries carry Checks or need them.
+
+## FRUS documents of Feb. 22-23, 1962 (frus-1962-02-9, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-9-sonnet.md)
+
+### Sources not reached
+
+- Unprinted records named by the volumes stand under "To check:" in the entries.
+- cal.1962-02-23.laos-2: the addressee of the unnumbered White House telegram to Vientiane is not named; FRUS 1961-63, XXIV, doc. 304, for its delivery on Mar. 6.
+- cal.1962-02-19.testing-10, cal.1962-02-24.testing-7: the substance of Rusk's talks with Gaitskell (Bergesen's memoranda, Lot 65 D 330).
