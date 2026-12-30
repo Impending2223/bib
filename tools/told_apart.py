@@ -7,6 +7,7 @@ Dec. 29, 2026). The subentries print under the entry, and "See" links print from
 
 A one-time repair, done on Dec. 29, 2026: `./bib patch-check` refuses the words now (patchcheck.py, STYLE 22). It took the
 only mention of a matter from 114 lines (notes/told-apart-lost-2026-12-29.tsv): read what it would change before running it.
+Those lines name the matter again since Dec. 30, 2026.
 
 STYLE
 1. Goes whole: a sentence that ends "(is, are) told apart", "told separately" or "told in (a, the, its) part(s)" and

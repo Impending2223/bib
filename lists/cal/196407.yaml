@@ -3558,7 +3558,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 121: all'
         - 'via x.1964-07-09.prc-mfa-embassy-congo-brazzaville-embassy-burundi: ?'
-    tags: [polity:prc, vis:only:prc, ok:fields-place, polity:bi, polity:cg, a:place:brazzaville, a:polity:bi, a:polity:zr]
+    tags: [polity:prc, vis:only:prc, ok:fields-place, polity:bi, polity:cg, a:place:brazzaville, a:polity:bi, a:polity:cg]
   - id: cal.1964-07-09.china-leadership-8
     when: July 9
     date: '1964-07-09'
@@ -4289,7 +4289,7 @@ entries:
       c: e0129fe9
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 350: all'
-    tags: [polity:prc, polity:ml, polity:cg, polity:ne, polity:ng, polity:dy, polity:cm, polity:cf, name:lu-xuzhang, polity:bj, a:polity:ml, a:place:brazzaville, a:polity:prc, a:polity:ne, a:polity:ng, a:polity:dy, a:polity:cm, a:polity:cf]
+    tags: [polity:prc, polity:ml, polity:cg, polity:ne, polity:ng, polity:dy, polity:cm, polity:cf, name:lu-xuzhang, polity:bj, a:polity:ml, a:place:brazzaville, a:polity:prc, a:polity:ne, a:polity:ng, a:polity:dy, a:polity:cm, a:polity:cf, a:polity:cg]
   - id: cal.1964-07-11.china-leadership-4
     when: July 11
     date: '1964-07-11'
@@ -5598,15 +5598,16 @@ entries:
     thread: elections-1964-san-francisco
     follows:
       - cal.1964-07-14.elections-1964-san-francisco-2
-    c: 'San Francisco, the Hilton, a press conference shortly after arriving. Nixon, charitable to both Goldwater and Scranton: "I for one Republican don''t intend to sit it out, take a walk." His Cleveland criticisms dismissed: the platform being written will be what Goldwater runs on. Goldwater is "a reasonable man" who could win "great respect" from enemies; the European press has caricatured him as "some kind of a nut, a jerk, a wild man."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 97; [[w.ambrose-nixon]], vol. 2, 52–53. [[w.black-richard-m-nixon]], 464. Check: Black, 464, has the Republicans meet July 15. Names: Nixon, Goldwater, Scranton. Check: the hour.'
+    c: 'San Francisco, the Hilton, a press conference shortly after arriving.{1} Nixon, charitable to both Goldwater and Scranton: "I for one Republican don''t intend to sit it out, take a walk."{2} His Cleveland criticisms dismissed: the platform being written will be what Goldwater runs on.{3} Goldwater is "a reasonable man" who could win "great respect" from enemies; the European press has caricatured him as "some kind of a nut, a jerk, a wild man."{4} He tells the press Goldwater would be an acceptable nominee.{5}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 97; [[w.ambrose-nixon]], vol. 2, 52–53. [[w.black-richard-m-nixon]], 464; [[w.wicker-one-of-us]], 276 ("I, for one Republican, don''t intend to sit it out, take a walk"; Goldwater an acceptable nominee). Check: Black, 464, has the Republicans meet July 15. Names: Nixon, Goldwater, Scranton. Check: the hour.'
     src:
-      c: 535106f0
+      c: ec3f48aa
       rows:
-        - 'w.witcover-resurrection-of-richard-nixon 97: all'
-        - 'w.ambrose-nixon vol. 2, 52–53: all'
-        - 'w.black-richard-m-nixon 464: all'
-        - 'via w.ambrose-nixon II, 54 n.35: B, D, E'
+        - 'w.witcover-resurrection-of-richard-nixon 97: 1, 2, 3, 4'
+        - 'w.ambrose-nixon vol. 2, 52–53: 1, 2, 3, 4'
+        - 'w.black-richard-m-nixon 464: 1, 2, 3, 4'
+        - 'via w.ambrose-nixon II, 54 n.35: 2, 4'
+        - 'w.wicker-one-of-us 276: 5'
     gloss:
       text:
         - 'Black (2007): Nixon had made his dissentient point and did not wish to antagonize the nominee further; he later wrote that "there was no other life for me but politics and public service", that with only his law work he would be "mentally dead in two years and physically dead in four". By "nut, jerk, wild man" he meant, in Black''s reading, that the view was too widely held to be overcome and was not without merit ([[w.black-richard-m-nixon]], 464).'
@@ -6105,7 +6106,7 @@ entries:
     follows:
       - cal.1964-07-16.elections-1964-2
     c: 'The Cow Palace.{1} Keating, of New York, walks out of the convention in anger at Goldwater''s acceptance;{2} forty New York delegates follow him.{3} Goldwater, accepting: "Anyone who joins us in all sincerity, we welcome. Those who do not care for our cause, we don''t expect to enter our ranks"; "extremism in the defense of liberty is no vice"; "moderation in the pursuit of justice is no virtue." In the car carrying Nixon from the Cow Palace afterward, the air is blue.{4} At the words on extremism the delegates erupt; Southern and Southwestern delegates near the front give rebel yells and shake fists at reporters; Goldwater seems somewhat surprised.{5} Nixon''s aides man a war room at San Francisco in case the convention deadlocks; when the Rockefeller and Goldwater forces clash they rush to the hall, but the right has it in hand.{6} Nixon, by his later account, is "almost physically sick."{7}'
-    n: '[[w.young-two-suns-of-the]], 106; [[w.goldberg-barry-goldwater]], 205–7 (the acceptance, July 16: "Any who join us in all sincerity, we welcome"; "Yesterday it was Korea. Today it is Vietnam"; "Extremism in the defense of liberty is no vice. Moderation in the pursuit of justice is no virtue," Jaffa''s lines, underlined in pencil; Judd, Nixon, Burch, White and Shadegg on it; Pat Brown: "the stench of fascism"); [[w.smith-on-his-own-terms]], 452 ("several dozen" of his delegation follow him); [[w.buchanan-greatest-comeback]], 16–17; [[w.witcover-resurrection-of-richard-nixon]], 98–99; [[w.witcover-resurrection-of-richard-nixon]], 99; [[w.witcover-white-knight]], 120; [[w.ambrose-nixon]], vol. 2, 54. [[w.kabaservice-rule-and-ruin]], 116 (Keating walks out at the words on extremism); At the acceptance, after Nixon''s introduction: [[cal.1964-07-16.elections-1964-2]]. [[w.aitken-nixon]], ch. 15 at n.37. [[w.farrell-richard-nixon]], 316; [[w.black-richard-m-nixon]], 465. To check: [[w.nixon-rn]] (cited by [[w.farrell-richard-nixon]], 316). See [[cal.1964-07-15.elections-1964]]. Names: Keating, Goldwater, Nixon. Check: during the speech or after.'
+    n: '[[w.young-two-suns-of-the]], 106; [[w.goldberg-barry-goldwater]], 205–7 (the acceptance, July 16: "Any who join us in all sincerity, we welcome"; "Yesterday it was Korea. Today it is Vietnam"; "Extremism in the defense of liberty is no vice. Moderation in the pursuit of justice is no virtue," Jaffa''s lines, underlined in pencil; Judd, Nixon, Burch, White and Shadegg on it; Pat Brown: "the stench of fascism"); [[w.smith-on-his-own-terms]], 452 ("several dozen" of his delegation follow him); [[w.buchanan-greatest-comeback]], 16–17; [[w.witcover-resurrection-of-richard-nixon]], 98–99; [[w.witcover-resurrection-of-richard-nixon]], 99; [[w.witcover-white-knight]], 120; [[w.ambrose-nixon]], vol. 2, 54. [[w.kabaservice-rule-and-ruin]], 116 (Keating walks out at the words on extremism); At the acceptance, after Nixon''s introduction: [[cal.1964-07-16.elections-1964-2]]. [[w.aitken-nixon]], ch. 15 at n.37. [[w.farrell-richard-nixon]], 316; [[w.black-richard-m-nixon]], 465; [[w.wicker-one-of-us]], 276–77 (the acceptance: "extremism in the defense of liberty is no vice"). To check: [[w.nixon-rn]] (cited by [[w.farrell-richard-nixon]], 316). See [[cal.1964-07-15.elections-1964]]. Names: Keating, Goldwater, Nixon. Check: during the speech or after.'
     src:
       c: 63cc977d
       rows:
@@ -6124,6 +6125,7 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.37: 1, 2, 3, 4, 5'
         - 'w.farrell-richard-nixon 316: 6'
         - 'w.black-richard-m-nixon 465: 7'
+        - 'w.wicker-one-of-us 276–77: ?'
     tags: [name:keating-kenneth-b, name:goldwater-barry-m, name:nixon-richard-m, a:place:new-york-city, a:place:san-francisco]
   - id: cal.1964-07-16.elections-1964-2
     when: July 16
@@ -6131,10 +6133,10 @@ entries:
     place: california
     thread: elections-1964-san-francisco
     also: [republican-party, goldwater]
-    c: 'The Cow Palace. Nixon, the last nominee, presents Goldwater before his acceptance: "Before this convention we were Goldwater Republicans, Rockefeller Republicans, Scranton Republicans, Lodge Republicans, but now that this convention has met and made its decision, we are Republicans, period."{1} Goldwater "Mr. Conservative," now "Mr. Republican," to be "Mr. President."{2} He had volunteered to speak and introduce Goldwater.{3} To those who will sit it out or take a walk, in Goldwater''s words of 1960: "Let''s grow up, Republicans, let''s go to work."{4} Nixon ends: "He is the man who, after the greatest campaign in history, will be Mr. President—Barry Goldwater." A fifteen-minute ovation follows.{5}'
-    n: '[[w.nixon-rn]], 259–60; [[w.white-suite-3505]], 12–13 (Nixon introduces Goldwater, "the finest, and certainly the fightingest" of his speeches; other words: "The only poll that counts ... is the one we all vote in"; "think victory, talk victory, act victory"; not the quotation); [[w.buchanan-greatest-comeback]], 16; [[w.witcover-resurrection-of-richard-nixon]], 98 (Witcover''s text has "sit it out or take a boat ride"); [[w.carter-politics-of-rage-1995]], 325 (Nixon introduces Goldwater); [[w.ambrose-nixon]], vol. 2, 53. [[w.aitken-nixon]], ch. 15 at n.36. [[w.black-richard-m-nixon]], 464–65 (Nixon arranges to speak after the nomination; introduces Goldwater with a plea for unity). See [[cal.1964-07-15.elections-1964]]. Names: Nixon, Goldwater, Rockefeller, Scranton, Lodge.'
+    c: 'The Cow Palace. Nixon, the last nominee, presents Goldwater before his acceptance: "Before this convention we were Goldwater Republicans, Rockefeller Republicans, Scranton Republicans, Lodge Republicans, but now that this convention has met and made its decision, we are Republicans, period."{1} Goldwater "Mr. Conservative," now "Mr. Republican," to be "Mr. President."{2} He had volunteered to speak and introduce Goldwater.{3} To those who will sit it out or take a walk, in Goldwater''s words of 1960: "Let''s grow up, Republicans, let''s go to work."{4} Nixon ends: "He is the man who, after the greatest campaign in history, will be Mr. President—Barry Goldwater." A fifteen-minute ovation follows.{5} The Goldwater delegates cheer lustily; the shell-shocked moderates hear it glumly.{6}'
+    n: '[[w.nixon-rn]], 259–60; [[w.white-suite-3505]], 12–13 (Nixon introduces Goldwater, "the finest, and certainly the fightingest" of his speeches; other words: "The only poll that counts ... is the one we all vote in"; "think victory, talk victory, act victory"; not the quotation); [[w.buchanan-greatest-comeback]], 16; [[w.witcover-resurrection-of-richard-nixon]], 98 (Witcover''s text has "sit it out or take a boat ride"); [[w.carter-politics-of-rage-1995]], 325 (Nixon introduces Goldwater); [[w.ambrose-nixon]], vol. 2, 53. [[w.aitken-nixon]], ch. 15 at n.36. [[w.black-richard-m-nixon]], 464–65 (Nixon arranges to speak after the nomination; introduces Goldwater with a plea for unity); [[w.wicker-one-of-us]], 275, 276 (Nixon arranges with Goldwater''s managers to speak after the nomination; the introduction of Goldwater, a party-unity appeal; its reception). See [[cal.1964-07-15.elections-1964]]. Names: Nixon, Goldwater, Rockefeller, Scranton, Lodge.'
     src:
-      c: 45fc5431
+      c: d68ad429
       rows:
         - 'w.nixon-rn 259–60: 1, 2'
         - 'w.white-suite-3505 12–13: 1'
@@ -6145,6 +6147,7 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.36: 5'
         - 'w.black-richard-m-nixon 464–65: ?'
         - 'via w.ambrose-nixon II, 54 n.35: 1, 3, 4'
+        - 'w.wicker-one-of-us 275, 276: 6'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson, name:scranton-william-w, name:lodge-henry-cabot]
   - id: cal.1964-07-16.vietnam
     when: July 16
@@ -6414,7 +6417,7 @@ entries:
       c: 0c1a3451
       rows:
         - 'w.zhou-enlai-waijiao-huodong 414: all'
-    tags: [polity:prc, polity:cg, name:zhou-enlai, a:place:peking, a:place:brazzaville]
+    tags: [polity:prc, polity:cg, name:zhou-enlai, a:place:peking, a:place:brazzaville, a:polity:cg]
   - id: cal.1964-07-16.china-leadership-2
     when: July 16
     date: '1964-07-16'
@@ -6634,14 +6637,15 @@ entries:
     thread: elections-1964-san-francisco
     also: [republican-party]
     part_of: cal.1964-07-16.elections-1964
-    c: By Nixon's account he is "almost physically sick" at the extremism line; the Goldwater delegates shake their fists at the press gallery, the reporters looking on "with awe and some disbelief."
-    n: '[[w.ambrose-nixon]], vol. 2, 53–54. Names: Goldwater, Nixon.'
+    c: By Nixon's account he is "almost physically sick" at the extremism line; the Goldwater delegates shake their fists at the press gallery, the reporters looking on "with awe and some disbelief."{1} To Wicker and others at the press tables, watching in awe, the delegates' joy seems almost bloodthirsty.{2}
+    n: '[[w.ambrose-nixon]], vol. 2, 53–54. [[w.wicker-one-of-us]], 277 (Nixon "almost physically sick"; the delegates'' joy at the press tables). Names: Goldwater, Nixon, Wicker.'
     src:
-      c: e607f5a1
+      c: 889fd919
       rows:
-        - 'w.ambrose-nixon vol. 2, 53–54: all'
-        - 'w.ambrose-nixon vol. 2, 54: all'
-    tags: [name:goldwater-barry-m, name:nixon-richard-m]
+        - 'w.ambrose-nixon vol. 2, 53–54: 1'
+        - 'w.ambrose-nixon vol. 2, 54: 1'
+        - 'w.wicker-one-of-us 277: 2'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:wicker-tom]
   - id: cal.1964-07-16.elections-1964-san-francisco-7
     when: July 16
     date: '1964-07-16'
@@ -7053,7 +7057,7 @@ entries:
         - 'w.friedman-shadow-cold-war 122: all'
         - 'via x.1964-06-30.prc-embassy-congo-brazzaville-mfa-june-30-2: ?'
         - 'via x.1964-07-17.mfa-embassies-uar-tanzania-kenya-congo-brazzaville: ?'
-    tags: [polity:prc, vis:only:prc, ok:fields-place, polity:cg, polity:dz, polity:ke, polity:tz, a:polity:tz, a:polity:ke, a:place:brazzaville, a:polity:dz]
+    tags: [polity:prc, vis:only:prc, ok:fields-place, polity:cg, polity:dz, polity:ke, polity:tz, a:polity:tz, a:polity:ke, a:place:brazzaville, a:polity:dz, a:polity:cg]
   - id: cal.1964-07-17.china-leadership-9
     when: July 17
     date: '1964-07-17'
@@ -9160,7 +9164,7 @@ entries:
       c: 34a73728
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 351: all'
-    tags: [polity:prc, polity:cg, a:place:brazzaville]
+    tags: [polity:prc, polity:cg, a:place:brazzaville, a:polity:cg]
   - id: cal.1964-07-23.china-leadership-3
     when: July 23
     date: '1964-07-23'
@@ -9609,7 +9613,7 @@ entries:
     thread: china-foreign
     follows:
       - cal.1964-07-24.china-leadership-6
-    c: Shanghai 上海. Chen Yi 陈毅 receives "Baodishi" 包蒂什 of the Austrian *Kurier* 《信使报》 and answers his questions.
+    c: Shanghai 上海. Chen Yi 陈毅 receives "Baodishi" 包蒂什 of the Austrian *Kurier* 信使报 and answers his questions.
     n: '[[w.chen-yi-nianpu]], 1040. The words: 下午 (1040). The order: after [[cal.1964-07-24.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1040, its order on the page). Made public: [[w.chen-yi-nianpu]], 1040 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, polity:at, name:chen-yi, a:place:shanghai]
     time_range:
@@ -11843,10 +11847,10 @@ entries:
     place: washington
     thread: robert-kennedy
     also: [elections-1964]
-    c: 'Lunch in the Mansion, four hours, with three reporters, of the *New York Times*, the *Herald Tribune* and the *Washington Post*: Johnson acts out his meeting with Robert Kennedy of July 29.{1} The reporters are Wicker, Douglas Kiker and Edward Folliard. Johnson says Kennedy''s Adam''s apple "bounded up and down like a yo-yo," gulps at them, mimics his voice, and runs down the possible running mates and how each would hurt him.{2}'
-    n: '[[w.dallek-flawed-giant]], 142; [[w.young-two-suns-of-the]], 127 (the reporters; Kennedy''s anger; Johnson''s denial); [[w.schlesinger-robert-kennedy-and-his]], 662 (the three reporters; the mimicry; Kennedy''s protest and Johnson''s denial, by Kennedy''s memorandum); [[w.shesol-mutual-contempt]], 209–10 (Wicker, Kiker and Folliard; Johnson''s mimicry; Folliard''s account); [[w.bernstein-guns-or-butter]], 135–36 (three correspondents, four hours; Kennedy''s Adam''s apple "going up and down like a Yo-Yo"); [[w.bernstein-guns-or-butter]], 136 (Kennedy to Johnson by telephone; Johnson to check his "schedule"; Kennedy''s friends release his version); [[w.clifford-counsel-to-the-president-2]], 397 (Johnson tells three correspondents of the meeting, off the record, and mimics Kennedy''s "gulp"; Kennedy, told within hours, protests by telephone and calls him a liar; Johnson says he had told no one; not the Mansion, the four hours, the papers or a later meeting); [[w.shesol-mutual-contempt]], 209–10. Check: Bernstein, 135, dates the luncheon July 30. Check: Clifford, 397, has Johnson tell the correspondents "the next afternoon" after the meeting of July 29, July 30, and Kennedy protest by telephone. To check: Robert Kennedy, memorandum dictated Aug. 4–6, 1964, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 662 n.84). See [[cal.1964-07-29.robert-kennedy]]. Kennedy''s charge of a breach of confidence, days later, is an entry of its own. Names: Johnson, Robert Kennedy, Wicker, Folliard, Douglas Kiker.'
+    c: 'Lunch in the Mansion, four hours, with three reporters, of the *New York Times*, the *Herald Tribune* and the *Washington Post*: Johnson acts out his meeting with Robert Kennedy of July 29.{1} The reporters are Wicker, Douglas Kiker and Edward Folliard. Johnson says Kennedy''s Adam''s apple "bounded up and down like a yo-yo," gulps at them, mimics his voice, and runs down the possible running mates and how each would hurt him.{2} Johnson produces a poll showing that Kennedy has a "cop image," from his pursuit of organized crime and of Hoffa, which he believes would damage the ticket.{3}'
+    n: '[[w.dallek-flawed-giant]], 142; [[w.young-two-suns-of-the]], 127 (the reporters; Kennedy''s anger; Johnson''s denial); [[w.schlesinger-robert-kennedy-and-his]], 662 (the three reporters; the mimicry; Kennedy''s protest and Johnson''s denial, by Kennedy''s memorandum); [[w.shesol-mutual-contempt]], 209–10 (Wicker, Kiker and Folliard; Johnson''s mimicry; Folliard''s account); [[w.bernstein-guns-or-butter]], 135–36 (three correspondents, four hours; Kennedy''s Adam''s apple "going up and down like a Yo-Yo"); [[w.bernstein-guns-or-butter]], 136 (Kennedy to Johnson by telephone; Johnson to check his "schedule"; Kennedy''s friends release his version); [[w.clifford-counsel-to-the-president-2]], 397 (Johnson tells three correspondents of the meeting, off the record, and mimics Kennedy''s "gulp"; Kennedy, told within hours, protests by telephone and calls him a liar; Johnson says he had told no one; not the Mansion, the four hours, the papers or a later meeting); [[w.shesol-mutual-contempt]], 209–10; [[w.wicker-one-of-us]], 295. Check: Bernstein, 135, dates the luncheon July 30. Check: Clifford, 397, has Johnson tell the correspondents "the next afternoon" after the meeting of July 29, July 30, and Kennedy protest by telephone. Check: Wicker, 295, names Philip Potter of the *Baltimore Sun* at the lunch, not Folliard. To check: Robert Kennedy, memorandum dictated Aug. 4–6, 1964, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 662 n.84). See [[cal.1964-07-29.robert-kennedy]]. Kennedy''s charge of a breach of confidence, days later, is an entry of its own. Names: Johnson, Robert Kennedy, Wicker, Folliard, Douglas Kiker, Hoffa.'
     src:
-      c: 4997dd67
+      c: d5a877c6
       rows:
         - 'w.dallek-flawed-giant 142: 1'
         - 'w.young-two-suns-of-the 127: 1'
@@ -11856,7 +11860,8 @@ entries:
         - 'w.bernstein-guns-or-butter 136: ?'
         - 'w.clifford-counsel-to-the-president-2 397: ?'
         - 'w.shesol-mutual-contempt 209–10: 1, 2'
-    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:wicker-tom, name:folliard, ok:note-substance, name:douglas-kiker]
+        - 'w.wicker-one-of-us 295: 3'
+    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:wicker-tom, name:folliard, ok:note-substance, name:douglas-kiker, name:hoffa-james-r]
     time_range:
       - 1964-07-31T15:00Z
       - 1964-07-31T20:00Z
@@ -12836,7 +12841,7 @@ entries:
     thread: china-four-cleanups
     also: [china-mao]
     c: 'Mao, at Beidaihe 北戴河, in several talks with his nephew Mao Yuanxin 毛远新, a student at the Military Engineering Institute, Harbin: class struggle a main course, the institute to go to the countryside for the "four cleanups" and to factories for the "five antis"; marks not to be prized; spoon-feeding to be opposed, lecture notes given to students; reform of teaching is chiefly a question of the teachers.{1} Mao: the basic idea of Marxism-Leninism is revolution, the proletariat overthrowing the capitalists and the peasants the landlords, then a worker-peasant regime built and consolidated; the revolution is not finished, and who will overthrow whom is not yet settled.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 304–05 (July 1964; an extract of the record of several talks, printed from *Mao zhuxi lun jiaoyu geming* (Renmin Chubanshe, Dec. 1967)); [[w.yang-jisheng-tiandi-fanfu]], II, 917 (1964, Mao Yuanxin home on holiday: the five conditions of successors, class struggle the students'' main course, the young not to fear hardship; the talk relayed formally among university students); [[w.qian-xiangli-lishi-de-bianju]], 497–98 (the talk dated only 1964); [[w.qian-xiangli-lishi-de-bianju]], 505 (class struggle the university''s "main course" and "required course"; the talk dated only 1964). Made public: 1967 ([[w.jianguo-yilai-mao-zedong]], XVII, 305: *Mao zhuxi lun jiaoyu geming*, Renmin Chubanshe, Dec. 1967). Names: Mao Zedong, Mao Yuanxin. Check: whether that printing of 1967 was open. Check: the days of the talks; several talks in one record.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 304–05 (July 1964; an extract of the record of several talks, printed from [[w.mao-zhuxi-lun-jiaoyu-geming]]); [[w.yang-jisheng-tiandi-fanfu]], II, 917 (1964, Mao Yuanxin home on holiday: the five conditions of successors, class struggle the students'' main course, the young not to fear hardship; the talk relayed formally among university students); [[w.qian-xiangli-lishi-de-bianju]], 497–98 (the talk dated only 1964); [[w.qian-xiangli-lishi-de-bianju]], 505 (class struggle the university''s "main course" and "required course"; the talk dated only 1964). Made public: 1967 ([[w.jianguo-yilai-mao-zedong]], XVII, 305: *Mao zhuxi lun jiaoyu geming*, Renmin Chubanshe, Dec. 1967). Names: Mao Zedong, Mao Yuanxin. Check: whether that printing of 1967 was open. Check: the days of the talks; several talks in one record.'
     src:
       c: b23ecaf4
       rows:

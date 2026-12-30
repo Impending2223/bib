@@ -68,3 +68,13 @@ The owner lets every merge go on through the pause; readers and OCR stop. Stoppe
 - Gellman: 217-249 mended; left there: day order, two adds to compare (`cal.1960-09-30.elections-1960-kennedy`, `cal.1960.elections-1960-nixon-13`), commentary glossed on entries already in; then 250-323.
 - Every *CQ* assignment names `notes/guide/cq-weekly.md` (box scores and Members' scores as data files, race previews by State and race). CQ Dec. 6: the box score of p. 2110 goes to `congress/boxscores/1963-12-06.yaml`; its merger also divides `cal.1963-11-15.elections-1964-15` and `-19` by State and race.
 - Gellman, still to register: the archival witnesses in the notes to pp. 1-59.
+
+## Mending what is merged (from Dec. 29, 2026, on the owner's word)
+
+In this order, before new reading:
+
+1. Gellman, 107 entries dated by the year: `b18-gellman-years`, running.
+2. Buchanan, 485 entries on the book alone: 128 by the year, `b18-buchanan-years`, running; then 246 by the month and 111 by the day. The 395 that cite Buchanan with others: to be decided after these.
+3. *White Knight*, 555: a sample of 50 checked (`notes/book-checks/b18-white-knight-sample-sonnet.md`), its corrections being written; then the other 505, against the page (the owner: "Check the other 505 after Buchanan and Gellman").
+4. The year-dated entries of the other books, about 340.
+5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`); each book's go to its own agent.

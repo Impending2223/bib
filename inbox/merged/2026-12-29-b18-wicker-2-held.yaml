@@ -1,0 +1,130 @@
+patch: b18-wicker-2-sonnet
+by: b18-wicker-2 (Sonnet reader), Dec. 29, 2026
+ops:
+- add:
+    entry:
+      id: cal.1968-03-09.elections-1968-2
+      when: Mar. 9–10
+      date: '1968-03-09'
+      thread: elections-1968
+      place: new-hampshire
+      c: On the weekend before the primary, New Hampshire experts who had expected McCarthy to take no more than 10 percent say he may win 25 to 30. Since Romney's withdrawal the political press has turned to the Democrats, and in the headlines McCarthy's run has become a dramatic challenge to the President and the war.
+      n: '[[w.wicker-one-of-us]], 304. Names: McCarthy, Romney, Johnson.'
+      tags:
+      - name:mccarthy-eugene-j
+      - name:romney-george-w
+      - name:johnson-lyndon-b
+      - state:nh
+- add:
+    entry:
+      id: cal.1968-01-31.vietnam-tet-20
+      when: Jan. 31
+      date: '1968-01-31'
+      thread: vietnam-tet
+      also:
+      - press-and-broadcasting
+      follows:
+      - cal.1968-01-31.vietnam-tet
+      c: 'On the offensive, Walter Cronkite of CBS is quoted: "What the hell is going on? I thought we were winning this war." Senator John Stennis, chairman of Armed Services and a strong supporter of the war, calls the attacks "embarrassing" and "humiliating to the Johnson Administration," and the enemy''s "a victory of surprise" if not "in a military sense."'
+      n: '[[w.wicker-one-of-us]], 288. Names: Cronkite, Stennis, Johnson. Check: the days of the two remarks.'
+      tags:
+      - name:cronkite-walter
+      - name:stennis-john-c
+      - name:johnson-lyndon-b
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1968-01-28.vietnam-tet-3
+      when: Jan. 28–Feb. 3
+      date: '1968-01-28'
+      thread: vietnam-tet
+      c: In the week 416 Americans are killed and 2,757 wounded in Vietnam. Over 100,000 South Vietnamese homes are reckoned damaged or destroyed, and more than $173 million in property.
+      n: '[[w.wicker-one-of-us]], 287. Check: the days the property figures cover.'
+      tags:
+      - polity:rvn
+      - ok:fields-place
+- add-words:
+    id: cal.1964-01-09.elections-1964-2
+    words: 'His strategy taking shape: to play for a deadlock between Goldwater on the right and Rockefeller on the left, the party then to turn to him in the center.'
+    item: '[[w.wicker-one-of-us]], 270–71'
+- names:
+    id: cal.1964-01-09.elections-1964-2
+    add:
+    - Goldwater
+    - Rockefeller
+    tags:
+    - name:goldwater-barry-m
+    - name:rockefeller-nelson
+- add-words:
+    id: cal.1964-07-16.elections-1964-2
+    words: The Goldwater delegates cheer lustily; the shell-shocked moderates hear it glumly.
+    item: '[[w.wicker-one-of-us]], 276'
+- add-words:
+    id: cal.1964-10.elections-1964-goldwater
+    words: Rockefeller and most moderate Republicans keep as far from Goldwater as they can.
+    item: '[[w.wicker-one-of-us]], 277'
+- names:
+    id: cal.1964-10.elections-1964-goldwater
+    add:
+    - Rockefeller
+    tags:
+    - name:rockefeller-nelson
+- add-words:
+    id: cal.1964-11-03.elections-1964
+    words: The Republicans lose two Senate seats and thirty-eight in the House.
+    item: '[[w.wicker-one-of-us]], 277'
+    after: Republicans are cut to 17 governorships and lose 529 State legislative seats, outnumbered 5,071 to 2,520, holding both houses in six States.
+- add-words:
+    id: cal.1966-05.republican-party
+    words: He vows to campaign for a strong two-party system in any State, "whether or not I agree with the local Republicans on every issue."
+    item: '[[w.wicker-one-of-us]], 281'
+- add-words:
+    id: cal.1966-11-06.elections-1966
+    words: He repeats his criticisms of the Manila communiqué.
+    item: '[[w.wicker-one-of-us]], 285–86'
+- add-words:
+    id: cal.1966-11-06.elections-1966-2
+    words: The response to both broadcasts is strongly favorable.
+    item: '[[w.wicker-one-of-us]], 286'
+- add-words:
+    id: cal.1963-05-02.elections-1964
+    words: He believes he has no chance for the Presidency in 1964, or perhaps ever, and does not intend to seek the Republican nomination, Kennedy's reelection seeming assured.
+    item: '[[w.wicker-one-of-us]], 269'
+- add-words:
+    id: cal.1968-02-28.elections-1968
+    words: On Feb. 26 Romney has had from Fred Currier, his pollster, word that Nixon is not only still far ahead in New Hampshire but gaining. By withdrawing he also keeps a pledge made a year before to moderate Republican governors to clear the way for a moderate if he cannot win.
+    item: '[[w.wicker-one-of-us]], 302'
+- add-words:
+    id: cal.1968-03-12.elections-1968
+    words: McCarthy carries Portsmouth with 66 percent to Johnson's less than 30, wins more than 40 percent in Keene, Nashua and Dover, and runs poorly only in Manchester; the Democratic turnout is heavier than in 1964, independents mostly voting against the President.
+    item: '[[w.wicker-one-of-us]], 305–6'
+- add-words:
+    id: cal.1968-03-12.elections-1968-nixon
+    words: 'Nixon tells the press: "That will impress those who have been waiting to find a winner."'
+    item: '[[w.wicker-one-of-us]], 306'
+- cite:
+    id: cal.1966.elections-1966-18
+    item: '[[w.wicker-one-of-us]], 280 (standing in the party; the other leaders'' races)'
+- cite:
+    id: cal.1966-11-08.elections-1966-4
+    item: '[[w.wicker-one-of-us]], 287 (the memoirs on the night)'
+- add-words:
+    id: cal.1968-01-31.vietnam-tet
+    words: The offensive's extent startles even the Administration.
+    item: '[[w.wicker-one-of-us]], 287'
+- edit:
+    id: cal.1966.elections-1966-18
+    base: 6be48c6f
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Wicker (1991): the campaign so financed gave Nixon all but official status as the top Republican leader, in place of Goldwater, the titular head; Romney, Rockefeller and Reagan were preoccupied with their own State races ([[w.wicker-one-of-us]], 280).'
+- edit:
+    id: cal.1966-11-08.elections-1966-4
+    base: c524993f
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Wicker (1991): Nixon writes in the memoirs: "I enjoyed listening to the 1966 election returns"; "for the first time in ten years, I was identified with a smashing victory" ([[w.wicker-one-of-us]], 287).'
