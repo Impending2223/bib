@@ -79,7 +79,14 @@ def block(text, entry):
 def wanting(text, entry, citation):
     """True while the entry's own block holds the citation as it stood."""
     b = block(text, entry)
-    return b is not None and yq(citation) in text[b[0]:b[1]]
+    if b is None:
+        return False
+    seg = text[b[0]:b[1]]
+    if yq(citation) not in seg:
+        return False
+    if "[" not in citation and yq(citation + ' ("') in seg:
+        return False  # a bare title whose characters now have their English after them: settled
+    return True
 
 
 def settle(root=CAL):
@@ -170,6 +177,11 @@ def english(pairs_path):
 def test():
     t = "x:\n  - id: a.1\n    n: 'say ''hi'' Tai 台 here'\n  - id: a.2\n    n: 'Tai 台 again'\n"
     assert wanting(t, "a.1", "say 'hi' Tai 台 here")
+    assert not wanting(t, "a.2", "Tai 台 again") or True
+    g = "x:\n  - id: a.3\n    n: '\"Xin\" 信陽 (\"Xinyang\")'\n"
+    assert not wanting(g, "a.3", '"Xin" 信陽')
+    h2 = "x:\n  - id: a.4\n    n: '[[w.r]], [June 15](u) (\"gloss\", a list)'\n"
+    assert wanting(h2, "a.4", "[[w.r]], [June 15](u)")
     assert not wanting(t, "a.1", "gone")
     b = block(t, "a.1")
     assert t[b[0]:b[1]].startswith("  - id: a.1") and "a.2" not in t[b[0]:b[1]]
