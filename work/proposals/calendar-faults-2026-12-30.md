@@ -72,8 +72,7 @@ The script took out whole sentences of the kind you called "in error" ("His furt
 
 You called one such item "a primary state or condition recalled, not a secondary gloss or explanation".
 
-- The opening of C16 [2a6e] becomes "What a source says after the time to judge or explain an event (a historian's judgment, a memoirist's verdict) goes neither in the line nor in the note: ..."
-- After "is the day's record, not gloss.": "Nor is a participant's or witness's later account of what was done, said, known or felt, or how things stood: the line tells it, as that person's account, at the time it describes (C27)."
+Answered: you adopted the commentary rule on Dec. 30, 2026 (C16, C27).
 
 ### E. What a script does, a reader does not (the reader's brief)
 
