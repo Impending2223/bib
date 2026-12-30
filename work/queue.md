@@ -8,7 +8,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 Hand-off: `notes/handoff-2026-12-29.md`.
 
-- **Pull requests in turn**: PR 311 (this branch) open for the owner; then the local branch `next-round` (checked whole; its result under "Hand-off" in `notes/handoff-2026-12-30.md`), then `round-after`. Nothing is pushed here while a pull request is open. After PR 311: S14 and S17 by the rules session (`notes/rules-s14-s17-tidy.md`). From: the owner, 2026-12-29. Last worked: 2026-12-30.
+- **Pull requests in turn**: PR 311 (this branch) open for the owner, two rounds in it, checked whole; then the local branch `round-after` (`notes/handoff-2026-12-30.md`). Nothing is pushed here while a pull request is open. After PR 311: S14 and S17 by the rules session (`notes/rules-s14-s17-tidy.md`). From: the owner, 2026-12-29. Last worked: 2026-12-30.
 - **Meetings told from both FRUS and the AAPD or DDF** made one; the Biafran entries (`cal.1967-05-30.africa-2`) a thread: the owner's word first. From: the session, 2026-12-24. Last worked: 2026-12-24.
 - **The reading sessions, second to eleventh** (the owner, Dec. 22 to 24), branches `claude/readings-2` to `-8-from-2026-12-22`, `-9` and `-10-from-2026-12-23`, `-11-from-2026-12-24`, each with its own batch (the second: FRUS January to June 1962, then *Cankao xiaoxi*, After the chronologies, the Center documents, Chertok). The owner starts and stops them, each in its own session (Dec. 30): this session starts, stops and asks about none. Each starts from this branch, not `main`, till the fixes are there. They report here; this session merges them in. Last worked: 2026-12-29.
 
