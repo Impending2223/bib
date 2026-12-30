@@ -7568,3 +7568,11 @@ Each awaits a source that gives its time; the book gives none.
 - p. 458 n.: Khrushchev's memoirs on Rusk and the U-2 pictures, against the Soviet record.
 - No time given, not entered (pp. 471, 473-76, 493): Jacqueline Kennedy's small dinners, the "happiness compartment", Billings, Galbraith, Lemnitzer, the letter to Gilpatric, McNamara, Clifton and Ormsby-Gore on her influence, "the wolfhound", her impersonations, her remark on Lleras Camargo; "I trust David as I would my own Cabinet". A source that dates them is needed.
 - cal.1962-10-28.missile-crisis: "To check:" [[w.beschloss-crisis-years]], 431-575 stands until the pages through 575 are read.
+
+## Beschloss, The Crisis Years, pp. 508-602 (Dec. 30, 2026; notes/book-checks/beschlossf-sonnet.md, beschlossh-sonnet.md)
+
+- pp. 551-52: Khrushchev telling Mikoyan it was his bad luck to be born a generation too late, and Harriman struck by "Anastas and myself": the book puts no year on either.
+- p. 578: Phyllis Kohler's edition of Custine: no date given.
+- p. 585 n.: Khrushchev once told Thompson that he and his colleagues may have caused Stalin's death: no date even to the year. Brezhnev may have been conspiring against Khrushchev's life (the book points to its chapter 24).
+- To read: the Aynesworth article (Washington Times, Oct. 26, 1987) and the Leuchtenburg article (American Heritage, May-June 1990); the JFK Library and Harriman Papers items of the witness rows.
+- cal.1963-01-14.cuba-2 and cal.1963-01-01.cuba (perhaps): Castro's "vulgar pirate chief" words, probably one speech; Newsweek, Jan. 14, 1963, and the New York Times, Jan. 2, to settle.

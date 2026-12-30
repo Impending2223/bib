@@ -8424,6 +8424,14 @@ entries:
     c: 'By imperial decree Amini is empowered to make laws without parliament, to take effect on the Shah''s signature, and the government is charged with deep reforms in six fields: the administration, officials'' lot (public housing), land reform, industrial workers (up to 25% of their firms'' shares), taxes, and education, trade schools first.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 89, 439 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ungern-Sternberg''s Schriftbericht 120 of Jan. 18, 1962, B 12 (Referat 708), Bd. 979 (cited there). Names: Amini.'
     tags: [name:amini-ali, name:pahlavi-mohammed-reza]
+  - id: cal.1961-11-14.soviet-union
+    when: Nov. 14
+    date: '1961-11-14'
+    thread: soviet-union
+    also: [laos]
+    c: Khrushchev congratulates Harriman on his seventieth birthday; Harriman replies that if the Chairman would agree with the Americans on Laos, this would "release me to work on other situations."
+    n: '[[w.beschloss-crisis-years]], 591. Made public: [[w.beschloss-crisis-years]] (1991). To check: Harriman to Khrushchev, Nov. 14, 1961, Harriman Papers (cited by [[w.beschloss-crisis-years]], 591). Names: Khrushchev, Harriman. Check: the day of Khrushchev''s greeting.'
+    tags: [name:khrushchev-nikita-s, name:harriman-w-averell]
   - id: cal.1961-11-15.vietnam
     when: Nov. 15
     date: '1961-11-15'
@@ -16435,8 +16443,13 @@ entries:
     thread: transition-and-staff
     follows:
       - cal.1961-11-26.transition-and-staff
-    c: Harriman replaces McConaughy as Assistant Secretary for Far Eastern Affairs; Rostow becomes Counselor and Chairman of the Policy Planning Council; Ball replaces Bowles as Under Secretary.
-    n: '[FRUS 1961–63, XXIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v24/d239) (n.0). See [[cal.1961-11-26.transition-and-staff]]. Names: Harriman, McConaughy, Rostow, Ball, Bowles. Check: the persons list of FRUS 1961–63, XXIV gives McConaughy and Bowles until Dec. 3, Rostow as Bundy''s deputy until Dec. 14.'
+    c: 'Harriman replaces McConaughy as Assistant Secretary for Far Eastern Affairs; Rostow becomes Counselor and Chairman of the Policy Planning Council; Ball replaces Bowles as Under Secretary.{1} Harriman: "Damn, I was hoping it was Europe."{2}'
+    n: '[FRUS 1961–63, XXIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v24/d239) (n.0). [[w.beschloss-crisis-years]], 590. See [[cal.1961-11-26.transition-and-staff]]. Names: Harriman, McConaughy, Rostow, Ball, Bowles. Check: the persons list of FRUS 1961–63, XXIV gives McConaughy and Bowles until Dec. 3, Rostow as Bundy''s deputy until Dec. 14.'
+    src:
+      c: 23ddbd45
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d239: 1'
+        - 'w.beschloss-crisis-years 590: 2'
     tags: [name:harriman-w-averell, name:mcconaughy-walter-p-jr, name:rostow-walt-w, name:ball-george-w, name:bowles-chester]
   - id: cal.1961-11-29.congo-4
     when: Nov. 29
@@ -16631,15 +16644,24 @@ entries:
     date: 1961-11
     place: washington
     thread: press
-    c: 'A White House lunch for publishers. Dealey of the *Dallas Morning News*: "We need a man on horseback to lead this nation, and many people in Texas think that you are riding Caroline''s bicycle."{1} Kennedy: "I''m just as tough as you are, Mr. Dealey."{2} Dealey: "We can annihilate Russia," the government "weak sisters." Kennedy: "Wars are easier to talk about than they are to fight," and he "didn''t get elected by arriving at soft judgments." The *News* reports over 2,000 calls, telegrams and letters, a tribute from H. L. Hunt and over 84 percent approval.{3}'
-    n: '[[w.reeves-president-kennedy]], 271; [[w.sorensen-kennedy]], 327, 335 (the luncheons; Dealey); [[w.beschloss-crisis-years]], 327–28. Check: [[w.beschloss-crisis-years]], 327, reads "riding Caroline''s tricycle.". To check: [[w.schlesinger-thousand-days-1965]], 752 (cited by [[w.reeves-president-kennedy]], 271). Check: the day. Names: Kennedy.'
+    c: 'A White House lunch for publishers.{4} Dealey of the *Dallas Morning News*: "We need a man on horseback to lead this nation, and many people in Texas think that you are riding Caroline''s bicycle."{5} Kennedy: "I''m just as tough as you are, Mr. Dealey."{2} Dealey: "We can annihilate Russia," the government "weak sisters." Kennedy: "Wars are easier to talk about than they are to fight," and he "didn''t get elected by arriving at soft judgments." The *News* reports over 2,000 calls, telegrams and letters, a tribute from H. L. Hunt and over 84 percent approval.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.reeves-president-kennedy]], 271; [[w.sorensen-kennedy]], 327, 335 (the luncheons; Dealey); [[w.beschloss-crisis-years]], 327–28; [[w.beschloss-crisis-years]], 514. Check: [[w.beschloss-crisis-years]], 327, reads "riding Caroline''s tricycle.". To check: [[w.schlesinger-thousand-days-1965]], 752 (cited by [[w.reeves-president-kennedy]], 271). Check: the day. Names: Kennedy.'
     src:
       c: b1b574b1
       rows:
-        - 'w.reeves-president-kennedy 271: 1, 2'
-        - 'w.sorensen-kennedy 327, 335: 1'
+        - 'w.reeves-president-kennedy 271: 4, 5, 2'
+        - 'w.sorensen-kennedy 327, 335: 4, 5'
         - 'w.beschloss-crisis-years 327–28: 3'
+        - 'w.beschloss-crisis-years 514: 4, 5, 2, 3'
     tags: [name:kennedy-john-f, a:place:texas]
+    variants:
+      - unit: '5'
+        witness: w.beschloss-crisis-years
+        reads: '"riding Caroline''s tricycle"'
+        at: '514'
   - id: cal.1961-11.cuba-bay-of-pigs
     when: Nov.
     date: 1961-11
