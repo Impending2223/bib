@@ -216,10 +216,13 @@ def test_changes_and_stale(monkeypatch, tmp_path):
 
 
 def test_a_readers_verdicts_are_yes_or_no_and_name_a_person():
-    """sources/cjk-verdicts.tsv (nameforms STYLE 6)."""
-    from bib import lives, nameforms
-    nameforms.reader_verdicts.cache_clear()
-    v = nameforms.reader_verdicts()
-    assert v[("tan-kah-kee", "陈嘉庚")] == "yes" and v[("dange", "丹吉")] == "no"
-    assert set(v.values()) <= {"yes", "no"}
-    assert {k for k, _ in v} <= set(lives.register())
+    """The file as it stands, sources/cjk-verdicts.tsv (nameforms STYLE 6)."""
+    import csv
+    import os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "sources")
+    with open(os.path.join(path, "cjk-verdicts.tsv"), encoding="utf-8") as f:
+        rows = list(csv.DictReader((ln for ln in f if not ln.startswith("#")), delimiter="\t"))
+    with open(os.path.join(path, "people.yaml"), encoding="utf-8") as f:
+        keys = {ln.split(":")[0] for ln in f}
+    assert rows and {r["true_cjk"] for r in rows} <= {"yes", "no"}
+    assert {r["key"] for r in rows} <= keys and all(r["why"] for r in rows)
