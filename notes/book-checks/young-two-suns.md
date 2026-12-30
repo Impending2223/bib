@@ -72,6 +72,7 @@ Within Jan. 6, 1960–Jan. 20, 1969 and pp. 1–151 only (chapter 1's 1950s are 
 | 28, 36 | Nov. 8, 1960 | the election; Nixon to Eisenhower on running ahead of the ticket | already in (the election's entries); Nixon's remark undated |
 | 33 | spring 1960 | Robert Kennedy at the LBJ Ranch, the shotgun | undated |
 | 35 | July 1960 | Goldwater and Johnson over drinks before the convention; Goldwater's "nauseated" note after | undated (Goldwater's recollection) |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1960-07.elections-1960-24`, `cal.1960-07.elections-1960-23`. |
 | 37 | 1960 | Bailey on the House losses of 1960 | undated remark |
 | 38 | Aug. 1962 | a poll of thirty-five marginal Democratic seats | undated; minor |
 | 39 | 1962 | Kennedy to Smathers on Southern Democrats and adjournment | undated |

@@ -478,6 +478,7 @@ The first reading's 228 "minor" rows, re-ruled: "minor" now only private or soci
 - 606 | 1963-10-31 | Childs with JFK on the hatred in the South | out of the brief: a columnist's conversation, no act
 - 610-11 | 1963-11-22/23 | casket; Lincoln bedroom | minor: private, no act | re-ruled Nov. 6 (R18 as amended): entered: cal.1963-11-23.assassination-6 (the casket: an arrangement of the state funeral, by the Attorney General). The night in the Lincoln bedroom (611): passed over, a personal matter with no bearing on public business (his grief)
 - 612 | 1963-11-24 | RFK's letter to his son Joe | minor: private, no act | re-ruled Nov. 6 (R18 as amended): passed over: a family matter with no bearing on public business (Robert Kennedy's letter to his son Joe, Nov. 24, 1963)
+  - Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-11-24.robert-kennedy`.
 - 613 | 1963-11/12 | Hobe Sound; Lehman's funeral; Christmas parties | minor: private, no act | re-ruled Nov. 6 (R18 as amended): entered: cal.1963-12.robert-kennedy-3 (Lehman's funeral services, Robert Kennedy there) and cal.1963-12.robert-kennedy-4 (McGrory's party for an orphanage, his first public outing); Hobe Sound (the end of November, with friends) and his own Christmas party for poor children: passed over, private and social matters with no bearing on public business
 - 617 | 1964-03 (Easter) | Antigua; The Greek Way | minor: private, no act | re-ruled Nov. 6 (R18 as amended): passed over: a private matter with no bearing on public business (Easter 1964 at Antigua with Jacqueline Kennedy and friends; his reading)
 - 626 | 1963-11-21 | JFK on Johnson "incapable of telling the truth" (Jacqueline Kennedy) | minor: private remark, no act | re-ruled Nov. 6 (R18 as amended): entered: cal.1963-11-21.democratic-party (the President in private on his Vice President, by Jacqueline Kennedy's account)
@@ -535,6 +536,7 @@ The first reading's 228 "minor" rows, re-ruled: "minor" now only private or soci
 - 616 | 1966-10-30 | RFK on the Warren report (journal): will not endorse, unwilling to criticize | minor: private remark, no act | re-ruled Nov. 6 (R18 as amended): entered: cal.1966-10-30.robert-kennedy (Robert Kennedy in private on the Warren report: public business)
 - 761 | 1966-04-24/28 | Schlesinger to RFK, Manchester, Thomas | minor: private advice | re-ruled Nov. 6 (R18 as amended): entered: cal.1966-04-24.assassination and cal.1966-04-28.assassination (Schlesinger's advice on Manchester's treatment of Johnson in the book on the assassination: talk of public business, a publication)
 - 764 | 1967-01 | Ethel Kennedy's horse trial | minor: private, no act | re-ruled Nov. 6 (R18 as amended): passed over: a family matter with no bearing on public business (Ethel Kennedy's trial over a starving horse, Jan. 1967)
+  - Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1967-01.robert-kennedy-4`.
 - 764 | 1966-12 mid | RFK to Newfield on speaking out | minor: private remark, no act | re-ruled Nov. 6 (R18 as amended): entered: cal.1966-12.robert-kennedy-5 (Newfield and Kennedy on speaking out; Check: the day)
 - 765 | 1967-01-30 | RFK with Mitterrand and with Malraux (memoranda) | minor: a repetition of a position entered, nothing new
 - 766 | 1967-02-02, 02-03 | Brandt; Saragat (memoranda) | minor: a repetition of a position entered, nothing new
@@ -804,3 +806,85 @@ National:
 **Batch 10 (Nov. 12, 2026; `inbox/2026-11-12-b10-leads.yaml`): leads of batches 8 and 9 that give a day or month, read on the page.**
 - Lead: Kennedy's remark at his next news conference (398 n.29): entered as `cal.1962-03-29.court` (the twenty-ninth news conference, Mar. 29, 1962, read in the APP text; PPP 274 from the note).
 - Lead: the cigars delivered in February 1961 (482) and the plot's end in February 1963 (485): passed over, already in (`cal.1961-02.cuba-2`, `cal.1963-02.cuba`, each citing the page).
+
+## The rows passed over, read again (Dec. 30, 2026; patch `passed-over-schlesinger-rfk`)
+
+The owner's copy (Drive, 1,110 PDF pages; printed page = PDF page less 24 to p. 524, less 40 from p. 525; the assignment's "plus 40" holds only from p. 525). Read: the pages of the rows from 189 to 234 (189-90, 194, 200-01, 204-05, 209, 212, 233 (its foot), 234) and their notes. Stopped at p. 234: the rows from p. 261 on are not read and stay in `passed-over-for-reader.tsv` (pp. 612 and 764 belong to another reader). Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 258 | 189-90 | added to `cal.1960.robert-kennedy`; Beaverbrook's letter new, `cal.1961-05-11.robert-kennedy-2` |
+| 654, 761 | 194 | pledge cited to `cal.1960-01-05.elections-1960-primaries`; the session, by Bailey's telling, `cal.1960-03-25.elections-1960-kennedy` |
+| 260, 655 | 200-01 | cited to `cal.1960-05.elections-1960-primaries-5`; added to `cal.1960-05.elections-1960-11`; new `cal.1960-01-22.elections-1960-primaries-2` (Lippmann), `cal.1960-04.elections-1960-primaries-4` (payments), `cal.1961.democratic-party-2` (the apology); Rose Kennedy to `cal.1960-04.elections-1960-2`; Humphrey on other candidates' help cited to `cal.1960-04.elections-1960-4` |
+| 261, 328 | 204 | new `cal.1960-07.elections-1960-los-angeles-13` (De Sapio), `-12` (mood), `cal.1960-06-17.elections-1960-kennedy` |
+| 262, 656 | 205 | cited to `cal.1960-07-04.elections-1960-2`, `cal.1960-07-13.elections-1960-5`, `cal.1960-07-13.elections-1960-3`; added to `cal.1960-07-12.elections-1960-2`; new `cal.1960-07.elections-1960-los-angeles-11`, `-14`, `cal.1960-07-12.elections-1960-los-angeles-50` |
+| 657 | 209 | added to `cal.1960-07-14.elections-1960-los-angeles-33` (the same deputation as White's), with the hour |
+| 263, 658 | 212 | White and Jackson were in: added to `cal.1960-07-16.democratic-party`, `cal.1960-07-20.elections-1960-kennedy`, `cal.1960.elections-1960-kennedy-24`; new `cal.1960-10-10.elections-1960-kennedy-7`, `cal.1960.elections-1960-kennedy-32`, `-33` |
+| 264 | 234 | new `cal.1961-01.robert-kennedy-4`, `-5`, `cal.1961-01-09.robert-kennedy` (Bickel); Johnson to Baker added to `cal.1961-01.robert-kennedy`; the press and the Senators to `cal.1961-01-13.robert-kennedy` |
+
+Cites to these pages already made were not rechecked except where an entry above takes them. The day's order: no new `follows:`; the pages show no order among the new entries and others of their days that the existing links do not give. Places left unset where the page gives none (Beaverbrook, Lippmann, Bailey's conference, Eastland's office, Jacksonville, the New York Reform Democrats). The new-york and Jacksonville lines carry `ok:fields-place`. New people row: `richard-wade`. The merge's "a duplicate of" warnings on the new entries (same thread and date or month) were read: each is another act. Witnesses: 26 new rows, none read; edges added to the by-work file.
+
+## Passed over (the rows read again)
+
+The list: the units on the pages above that are neither told nor already in.
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 189 | 1959 | Seigenthaler, a Nieman year ending, helps Robert Kennedy write the book; their walks | outside the span |
+| 190 | 1958-02-22 | Robert Kennedy's speech at Notre Dame | outside the span |
+| 189 | 1957-11-02 | Robert Kennedy's handwritten note on a witness | outside the span |
+
+## Leads (the rows read again)
+
+- p. 194: the day of Robert Kennedy and Bailey's session with DiSalle (the page gives none).
+- p. 234: Johnson's remark on Eastland ("the worst Mississippi flood") is undated on the page.
+- p. 190: Kempton's remarks on Robert Kennedy (interviews of 1969 and 1975) are later comment on the committee years, before the span.
+
+
+
+## The rows passed over, read again, second run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-2`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on pp. 261, 400, 700). Read: the pages of the rows from 261 to 353 and their notes (the text layer). Stopped at p. 353: the rows from p. 358 on are not read and stay in `passed-over-for-reader.tsv`. The calendar was searched by words and dates over `lists/cal/` and each new id put to `./bib dupes`. The cites already made to the book were not rechecked except where a row takes them. Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 265 | 261 | added to `cal.1961-01-10.intelligence` (the same letter) |
+| 266 | 262-63 | added to `cal.1961-03.crime-and-hijacking` |
+| 267 | 267 | new `cal.1961.crime-and-hijacking-14`; the meeting added to `cal.1961-02.crime-and-hijacking` (Check: one meeting with Navasky's) |
+| 268 | 268 | new `cal.1963.crime-and-hijacking-13` |
+| 606 | 268 | already in and citing the page (`cal.1961-04.crime-and-hijacking`, `cal.1961-09-13.crime-and-hijacking`) |
+| 269 | 271 | new `cal.1962.crime-and-hijacking-3` |
+| 271 | 274 | new `cal.1961.intelligence-24` |
+| 272 | 276 | Katzenbach and the Las Vegas bug: a lead (no date) |
+| 388 | 278 | cited to `cal.1961.crime-and-hijacking-11` |
+| 273 | 279 | cited to `cal.1960-12-07.labor`; new `cal.1960.labor-4`, `cal.1961-01-04.labor`, `cal.1960-12-21.labor` |
+| 274 | 279 | new `cal.1961.labor-3` |
+| 389 | 279 | new `cal.1961-10.labor` |
+| 390 | 281 | new `cal.1963-05.labor` |
+| 275 | 283 | added to `cal.1961-02-24.crime-and-hijacking` |
+| 762 | 288 | new `cal.1961-02.civil-rights-commission`, `cal.1961.civil-rights-the-executive-13`; Wofford's memorandum added to `cal.1960-12.civil-rights-the-executive` |
+| 276 | 289 | new `cal.1961-02-09.civil-rights-the-executive-2` |
+| 277 | 289 | added to `cal.1961-02-16.desegregation-schools` |
+| 278 | 292 | new `cal.1962.civil-rights-the-executive-10` |
+| 279 | 295 | already in (`cal.1961-05.freedom-rides-2`, citing the book) |
+| 282 | 312 | new `cal.1962.civil-rights-the-executive-11`; a Check on `cal.1962-05.civil-rights-the-executive` (Taylor) |
+| 283 | 314 | new `cal.1961.civil-rights-commission`; Hesburgh's addendum added to `cal.1961.civil-rights-the-executive-3`; the unpleasant meeting with Robert Kennedy a lead |
+| 284 | 326 | new `cal.1962-10-03.mississippi`; also from the page `cal.1963-04-16.mississippi-9` |
+| 763 | 340 | already in (`cal.1963-05-21.alabama-schools`, citing the book) |
+| 285 | 345-46 | already in (`cal.1963-06-14.civil-rights-the-executive-2`, citing the book) |
+| 360 | 352-53 | already in (`cal.1963-08-23.king`, `cal.1963-08-26.king`, `cal.1963-08-30.king`) |
+
+Duplicates named by patch-check were read: each tells another unit. No new `follows:`: the pages show no order among these days' entries. Places are set where the page or a government paper gives them (Washington with a Check for a paper with none); the other entries leave the place unset, the page giving none, the Justice Department's own acts among them. Witnesses: new rows in `inbox/witnesses/`, none read; edges added to the by-work file. New people rows: `james-dowd`, `paul-healy`, `nathan-lewin`, `robert-troutman-jr`, `h-m-ray`, `karl-wiesenburg`, `budd-schulberg`.
+
+## Passed over (the rows read again, second run)
+
+The list: the rows' units above that are neither told nor already in.
+
+No unit of these rows is passed over on a ground of C10 or C11.
+
+## Leads (the rows read again, second run)
+
+- p. 276: Katzenbach takes an FBI report on Las Vegas casinos showing bugging to Robert Kennedy, who says to have it stopped: the page gives no year (Katzenbach, Hackman interview, 53).
+- p. 314: the commission's "very unpleasant meeting" with Robert Kennedy: no date (Wofford, Hackman interview, Feb. 3, 1969, 147).
+- p. 288: the Southern Regional Council's reminder that the Presidency is "the center of American energy": no date on the page (Brauer).
+- p. 268: the Senate Judiciary hearing of June 6, 1961 on the racketeering bills (the old row's lead, from the Digest, not from this book): not read.

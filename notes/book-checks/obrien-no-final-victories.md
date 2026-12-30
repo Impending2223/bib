@@ -21,6 +21,7 @@ Read on the page, every page: pp. 58-267 (chapter IV, the 1960 primaries and the
 | Variants (10) | Johnson's remark on election night 1960 (O'Brien has Kennedy's quip to Johnson); the vote on Mar. 24, 1961 (186 to 185 against 216 to 203); Yarborough persuaded on the sidewalk, not by telephone; the Rowe telegram and O'Brien's place (Washington, not Massachusetts); the Cabinet meeting of Mar. 24, 1968 (Monday, the 25th); the Wisconsin trip (Wednesday, not Tuesday to Friday); Toots Shor's (Friday, not Saturday) and the apology (in person, the next evening); Humphrey's call of Apr. 2; the debate meeting in Portland (O'Brien tended to favor it). |
 | Checks (12) | Stevenson at Libertyville (just after Oregon); Rayburn's warning (Jan. 24); the Area Redevelopment signing (the anniversary week); Byrd's promise (mid-March 1965); Medicare's Senate passage (August 1964); the platform vote ("two to one"); Murphy's role in the platform; the Gallup poll (Sept. 27); the hour of the Salt Lake City drafting; Edward Kennedy's telegram; the Kappel report (June); McNamara's talk (a few days after Feb. 26). |
 | Passed over (family, no bearing on public business) | The champagne toast of Nov. 25, 1963 and John Jr.'s salute; Humphrey in tears and Green's lunch on Nov. 23, 1963 (grief, nothing said of business); Thanksgiving at the grave (Nov. 28, 1963); Mrs. Kennedy's remarks on the plane; the Victory Special of July 17, 1960 (travel); Larry Jr.'s graduation (June 1963) and the golf score; the Gronouski flight and the Ranch dinner of Aug. 28, 1965 (no business said); Elva's luncheon club; the O'Briens' Thursday and Sunday routines; Kapenstein's cancer anniversary; Mrs. Longworth's tiger paw (p. 150) |
+| | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1961.white-house-2`, `cal.1963-11-22.assassination-66`, `cal.1963-11-23.assassination-17`, `cal.1963-11-25.assassination-18`, `cal.1963-11-28.assassination-3`, `cal.1963-06.white-house`, `cal.1964.white-house`, `cal.1967.white-house`; the flight and Ranch dinner added to `cal.1965-08-29.transition-and-staff`; the flight from Los Angeles (86) added to `cal.1960-07-17.elections-1960-los-angeles`. The tiger's paw at Alice Longworth's (150) a lead, under Leads: the page gives no year. The book has no notes. |
 | Not borne out | None |
 
 ## Leads (undated, or dated to the month at best)
@@ -30,3 +31,17 @@ Paul Fisher at the University of New Hampshire (p. 63-64; Feb.-Mar. 1960); the F
 ## Where batch 11 stopped
 
 At the end of p. 267 (the Johnson and Humphrey farewells of January 1969), with the 1950s, the plates and chapters XIV-XVII (December 1968 on) not read. Rows not settled: the day of every "Check: the day" entry (the work gives weekdays, weeks or months only), the day of the Humphrey statement of July 1968 and the Omaha meeting, and the two variants on the Cabinet meeting of Mar. 24-25 and the Toots Shor's dinner (Mar. 29 or 30), left for the auditor to settle against Bernstein.
+
+## Leads (passed-over-first, Dec. 30, 2026)
+
+- 150: at Alice Roosevelt Longworth's, O'Brien finds the paw of the tiger skin on the piano ("Stew shook hands with it one evening"). No year on the page.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1961.white-house-2`: distinct from `cal.1961.defense-3`.
+- `cal.1963-11-22.assassination-66`: distinct from `cal.1963-11-22.succession`, `cal.1963-11-22.succession-11` and the other 5 listed.
+- `cal.1963-11-23.assassination-17`: distinct from `cal.1963-11-23.succession-16`.
+- `cal.1963-11-25.assassination-18`: distinct from `cal.1963-11-25.trade`, `cal.1963-11-25.assassination-10`.
+- `cal.1964.white-house`: distinct from `cal.1964.defense-3`, `cal.1964.elections-1964-4-2`.
