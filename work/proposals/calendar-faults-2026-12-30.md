@@ -1,6 +1,6 @@
 # The faults in your notes of Dec. 29: their causes, the cheapest cures, and the changes I propose
 
-Your notes are in `rules/owner-words/2026-12.md`. This is the diagnosis you asked for. Section 1 gives the causes, section 2 what is already done, section 3 the changes that need your ruling, each in its exact words. The rules session has these drafts and answers before you rule.
+Your notes are in `rules/owner-words/2026-12.md`. This is the diagnosis you asked for. Section 1 gives the causes, section 2 what is already done, section 3 the changes that need your ruling, each in its exact words. The rules session has reviewed them.
 
 ## In short
 
@@ -36,59 +36,79 @@ The third is a few rules that ask for the thing you object to. C8 tells an agent
 - `tools/threads/by_words.py` proposes and sets threads by an entry's words. `tools/places/from_openings.py` sets the place a line opens with.
 - Recalled register rows carry `authority: recalled`.
 - `./bib patch-check` refuses an edit that only adds words to a line without marking them as a part of their own with their own source. `add-words` marks them.
-- `tools/places/about.py` now tags the nation an entry implies: by its own thread ("Burma"), or by an adjective in its line ("the Congolese negotiators", "Soviet missiles"). You asked for the first with a question mark, and your lists ask for the second case by case. It added a nation to about 20,000 entries. A sample of 100 read right but for three or four. One line of code turns it off.
+- `tools/places/about.py` tags the nation an entry implies, by its thread or by an adjective in its line. This needs your ruling: section 3, K.
 
 ## 3. What needs your ruling
 
+The rules session read every draft at commit 54c18d14 and advised adopting A to F, H and I, most with amended wording, G as a job of its own, and J only after a count. The wording below is as it amended it. All of it fits the size limits. Once you rule, the queue session makes the rule changes in one pull request of their own (S16).
+
 ### A. The passes run after every run of merges (S14)
 
-Add at the end of S14: "After the last merge of a run, the session runs `python3 -I tools/after_merge.py` and commits what it writes, before the check. `./bib prcheck` runs it with `--check`, and fails where a pass still finds work."
+At the end of S14 add: "After the last merge of a run, the session runs `python3 -I tools/after_merge.py`, alone (S13), and commits what it writes, before the check. After a book's last merge, it runs `tools/witnesses/join_notes.py` on the book, and gives a reader the parts it leaves."
 
-Cost: about three minutes of machine time a run. It replaces the by-eye passes that notes like yours now need.
+`./bib prcheck` would then run the passes with `--check`, and fail where one still finds work. A new pass joins the list only after a sample of what it changes has been read.
 
-### B. The order of citations (C20, C21)
+Cost: about three minutes of machine time a run, and no tokens.
 
-You wrote: "all citations sourcing a footnote or an undivided citation block must be sorted chronologically". C20 [a453] and C21 [416f] say the primary record comes first. I have followed your words. The rules should agree.
+### B. The order of citations (C20, C21, and four that go with them)
 
-In C20, for "The primary record, read and linked; the works read, each with its pinpoint;" put: "The sources read, each with its pinpoint, in the order of their dates (a record by its own day, a work by its publication);". In C21, for the title "The primary record first" put "The primary record", and for "cite it first, read and linked" put "cite it, read and linked".
+You wrote: "all citations sourcing a footnote or an undivided citation block must be sorted chronologically". Several rules put the primary record first. The build already follows your words.
 
-Add to C20: "The build puts them in this order; an agent need not."
+- C20 [a453]: "The primary record, read and linked; the works read, each with its pinpoint;" becomes "The sources read, each with its pinpoint;". After "a period at its end." add "The build sorts the cites by date."
+- C21 [416f]: the title becomes "The primary record."; "cite it first, read and linked," becomes "cite it, read and linked,".
+- C17: "from the record the note cites first" becomes "from a record the note cites".
+- C27: "Where a record gives the same event, the record comes first." becomes "Where a record gives the same event, the line follows the record."
+- C30: "it is cited first as the primary record" becomes "it is cited as the primary record".
+- `notes/guide/reading.md` changes in two places to match, and `notes/guide/entries.md` gives the order in full, with your exception for numbered sets (FRUS, AAPD, DDF).
 
-### C. No pointers in the line (C8)
+### C. No pointers in the line (C8, C9)
 
-You wrote that "told apart" and "are told in parts" are not written in the line. In C8, for "and the line names each part" put: "and the line tells the whole in brief; the build links the parts, and the line never mentions them."
+- C8 [05d4]: "and the line names each part" becomes "and the line still names each item".
+- C9, after "go in the cite, never in the line.": "Nor does the line speak of the calendar's entries or of the page read ("told apart", "as the page gives them", "as listed")."
+
+A question goes with this. The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In about 114 lines that sentence was the only place the line named the item ("Tubman's speech told apart."). The item still prints beneath as a part. The list is in `notes/told-apart-lost-2026-12-29.tsv`. Should the line name those items again in plain words, or is the part beneath enough? The rules session and I advise naming them.
 
 ### D. A condition recalled is not commentary (C16)
 
-You wrote that Katzenbach's later testimony on what he had not realized is "a primary state or condition recalled, not a secondary gloss". Add to C16: "A person's later account of what the person did, knew, felt or saw at the time is no commentary: it is told as a unit at the time it describes, as that person's account (C27)."
+You called one such item "a primary state or condition recalled, not a secondary gloss or explanation".
 
-### E. What a script does, a reader does not
+- The opening of C16 [2a6e] becomes "What a source says after the time to judge or explain an event (a historian's judgment, a memoirist's verdict) goes neither in the line nor in the note: ..."
+- After "is the day's record, not gloss.": "Nor is a participant's or witness's later account of what was done, said, known or felt, or how things stood: the line tells it, as that person's account, at the time it describes (C27)."
 
-The reader's brief, step 3, already says that tags set by script are a starting point. I would go further, and replace step 3 with: "Do not tag places, laws, offices or threads, or order citations: scripts do that after the merge. Tag each person the line names, and set the place and the hour of the act where the source gives them, even where it gives them only in passing."
+### E. What a script does, a reader does not (the reader's brief)
 
-Replace step 4 with: "Register every item of the notes of every page you cite (C30), each at the page of the text where its mark stands, never the page of the Notes. A script ties them to the lines. Before you hand in, `./bib notes-coverage <card>` lists no page you cite, or your note says the page has no note."
+- Step 3: "Scripts tag the places, offices and laws a line names, after the merge; correct a wrong tag you meet. You set threads (C4), people (C13), the act's place and time, even if given in passing (C15), and any place the line concerns but does not name (`i:`)."
+- Step 4: "What the source rests on: every item of the notes of every page you cite, registered (C30) at the text page its mark is on. `./bib notes-coverage <card>` then lists only pages without notes."
+- Step 2 loses its last sentence, which `./bib patch-check` enforces anyway.
 
-This takes out of each run the tagging, the "To check:" lines and the `via` rows, for reader and merger both. I have no measured figure for the saving; the first run under it should be compared with one like it before.
+This takes the tagging of named places, offices and laws, and the "To check:" lines, out of each run. I have no measured figure for the saving. The first run under it should be compared with one like it before.
 
 ### F. Duplicates by a sharper list
 
-`./bib dupes` should rank by shared rare words first, and mark a pair above a set score "likely the same". `./bib patch-check` should refuse an `add` with such a pair until the patch answers it (`distinct: ID`, or the entry added to instead). This changes code, not a rule. On the Nixon books it would have raised 75 pairs, 19 of them true.
+`./bib dupes` ranks by shared rare words first, and marks a pair above a set score "likely the same". `./bib patch-check` refuses an `add` with such a pair until the patch adds to the entry found instead, or answers `distinct: ID`. This is code, not a rule. On the Nixon books it would have raised 75 pairs, 19 of them true.
 
 ### G. Fewer warnings, and a faster check
 
-Warnings that a pass can mend become that pass's work, and leave the check. What is left is few enough to read. The check should run only the rules a change can affect, and the whole set before a pull request. This is code, and I would do it as a job of its own.
+Warnings that a pass can mend become that pass's work, and leave the check. What is left is few enough to read. The check runs only the rules a change can affect while work goes on, and the whole set before every pull request that changes entries. This is code, and a job of its own.
 
 ### H. Catalogue facts from the catalogue
 
-A card's title, date, volume and publisher come from a library's record, fetched by script (the Library of Congress, the Deutsche Nationalbibliothek and the Bibliothèque nationale de France all give theirs without charge), with the record's number kept on the card. Nothing on a card is typed from memory. The 1963 volume of the *Documents diplomatiques français* was wrong for this reason.
+A card's title, date, volume and publisher come from the copy's title page where the series has the copy, else from a library's record fetched by script (the Library of Congress, the Deutsche Nationalbibliothek and the Bibliothèque nationale de France give theirs without charge), its number kept on the card. This goes in `notes/guide/works.md`; C2 already bars typing a card from memory.
 
-### I. Recall in the registers (C2)
+### I. Recall in the registers (C2, L5)
 
-You wrote on Dec. 29: "If the sourcing is properly identified in our names or places registers ("recalled") and properly defeasible by better evidence ("check"; "to check"), I would accept it." Add to C2: "The gazetteer and the names register may hold a row from recall, marked `authority: recalled`; any source outweighs it. An entry, card or note may not."
+You wrote on Dec. 29: "If the sourcing is properly identified in our names or places registers ("recalled") and properly defeasible by better evidence ("check"; "to check"), I would accept it."
+
+- At the end of C2 add: "Only rows of the gazetteer and the names register may come from recall, marked `authority: recalled`; any source corrects them."
+- L5: "A Japanese or Korean reading needs a cited authority;" becomes "A Japanese or Korean reading needs an authority, cited or marked as recalled (C2);". A reading worked out from the characters still does not count.
 
 ### J. One paper's issue is one parent
 
-You wrote that the items of a single issue of a single paper should be joined beneath one parent, dated and timed to the morning of its issue. A script can make the parents from the citations. It would add a great many entries (I have not counted them), so I have not done it. It also needs your word on whether the parent has a line of its own, or only the paper's name and day.
+You wrote that the items of a single issue of a single paper should be joined beneath one parent, dated and timed to the morning of its issue. I have not done this. The rules session and I advise counting them first, and then this form: where two or more items of an issue are told, one parent, whose line names the paper, the day and the items. Only items whose event is the publication go under it; an act the paper reports keeps its own day.
+
+### K. Nations a line only implies
+
+You suggested, with a question mark, a mechanical pass that names a thread's nation in "Places:" on every entry of the thread, and your lists ask for nations given only by an adjective ("Congolese negotiators"). Both are now on this branch, on about 20,000 entries. Of about 130 I read, a handful were wrong, so several hundred may be wrong in all. Keep both, keep one, or take them off before the branch is merged? I advise keeping both: a wrong one costs a stray nation in "Places:", and one tag (`x:polity:`) removes it.
 
 ## What stays by eye
 
