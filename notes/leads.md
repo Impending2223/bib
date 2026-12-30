@@ -7629,3 +7629,9 @@ Each awaits a source that gives its time; the book gives none.
 - Department of State Bulletin, June 15, 1964, 924-26: the Romanian joint declaration, cal.1964-06-01.romania.
 - The United Nations' record of the June 4 resolution (not reached).
 - XVIII 62, the earlier instruction to Cairo on the UAR missile program (Deptel 5567): cal.1964-05-30.egypt.
+## FRUS June 4-13 documents (frus-1964-06-4, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-4-sonnet.md)
+- The Vietnam remainder of the June 10 meeting and its paper, FRUS 1964-68, I, 487-92 and 493-96 (XXVIII, docs. 88-89, omit them): cal.1964-06-10.vietnam.
+- The day of the suspension of Kubitschek's political rights (XXXI, doc. 214 does not date it); a Brazilian source: cal.1964-06-09.latin-america-brazil-3.
+- Seebohm's office: XVII, doc. 5 n.3 calls him an East German minister, apparently in error: cal.1964-05-19.west-germany-3.
+- XXXI, doc. 214 n.4 says telegram 2790 arrived after Gordon's call, apparently meaning 1716: cal.1964-06-09.latin-america-brazil-7.
+- XVI, doc. 58: the editors' persons list offers Chalmers B. Wood for "Wood" of the Foreign Office; the entry tags the British Wood: cal.1964-06-09.cyprus.
