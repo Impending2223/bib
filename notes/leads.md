@@ -7681,3 +7681,16 @@ Open questions:
 
 - The records behind the notes (VS-Bd., B 2, B 34, B 66, B 81, B 110 and others): registered as witnesses, none held.
 - *Kabinettsprotokolle* 1962 for the Euphrates sitting of Oct. 10 (464 f.) and the Cabinet of July (313-16), cited by the editors and not read.
+
+## FRUS documents of Jan. 29-31, 1962 (frus-1962-01-11; notes/book-checks/frus-1962-01-11-sonnet.md)
+
+- Nehru's reply of Jan. 27 (XIX 102): full text in the Kennedy Library, not declassified by India.
+- The Athens telegram 859 of Jan. 30 (XVI 326): one page withheld.
+- The embassy Ankara telegram 801 (XVI 377 n.1) and the "junta" among Turkish officers: not read.
+- Kennedy's letter of Jan. 20 to Sarit (XXIV 283 n.2): text in FRUS XXIII.
+- Chiang's approach to Cline of Jan. 24 (XXII 84 n.1): TDCS DB 3/649, 215, not read.
+- Bowles, *Promises to Keep*, 470-71 (XXII 85): not read.
+- Khrushchev's letter of Jan. 6 to Nasser (XVII 182): not read.
+- Seaborg, *Journal*, III, 159 (VII 126): not read; Keeny's summary of the 497th NSC meeting, Kennedy Library.
+- Records of Kennedy's talk with Adoula after lunch on Feb. 5 (XX 200, 201): another reading list's.
+- Akalovsky's summary for Moscow (XIV 277 n.3), telegram 1780: not read.
