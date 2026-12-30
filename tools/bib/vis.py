@@ -740,7 +740,8 @@ def unit_ties(tags, text):
             continue
         cands = {parts[0], parts[-1]} if ns == "name" else {" ".join(parts)}
         if ns == "polity":                      # a nation's old id too (ruling 67): "cuba" ties where `cu` cannot
-            cands |= {a.replace("-", " ") for a, p in aliases().items() if p == canon(k)}
+            ck = canon(k)
+            cands |= {a.replace("-", " ") for a, p in aliases().items() if p == ck}
         if any(len(c) >= 3 and f" {c} " in t for c in cands):
             out.append(g)
     return out
@@ -1108,12 +1109,15 @@ def show_lines(series, lst, e):
     return out
 
 
-def problems(series):
-    """Warnings only (the spec §9.1; never an error, so the site still deploys): (where, message). A claim with nothing
+def problems(series, parts=None):
+    """Warnings only (parts: part()'s for the whole calendar, where the caller has them; the spec §9.1; never an error, so the site still deploys): (where, message). A claim with nothing
     computable (a count, a line); a person tag with no row in sources/polities.yaml (a line each), and those whose
     polity is `?` (a count); a thread with no polities (a line each); the cited works whose country is `?` (a count)."""
     try:
-        return _problems(series)
+        if parts is None:
+            return _problems(series)
+        bad = next((p for p in parts if isinstance(p, str)), None)       # the first that failed (sheets.vis_sheet)
+        return tally(series, parts) if bad is None else [("tools/bib/vis.py", f"the visibility pass failed: {bad}")]
     except Exception as x:                    # warnings only, never fatal (the spec §9.1): it drops warnings, no content
         return [("tools/bib/vis.py", f"the visibility pass failed: {type(x).__name__}: {x}")]
 
@@ -1148,20 +1152,20 @@ def ruling_problems(e, cls):
 
 
 def _problems(series):
-    warns = []
-    ec = entry_claims(series)
-    for _, e, cs in ec:
+    return tally(series, [part(entry_claims(series))])
+
+
+def part(ec):
+    """What _problems reads of some entries' claims (entry_claims' rows), small enough to keep (sheets.py): the rulings'
+    warnings, the claims counted, those with nothing computable, the persons with no polity (the first entry of each)
+    and with `?`, the threads (the first entry of each), the cited works."""
+    names = polities()["names"]
+    warns, none, n, first, unknown, threads, cited = [], [], 0, {}, set(), {}, set()
+    for lst, e, cs in ec:
         for msg in ruling_problems(e, cs):
             warns.append((e["id"], msg))
-    n_cl = sum(len(c) for _, _, c in ec)
-    none = [(e["id"], c["unit"]) for _, e, cs in ec for c in cs if not c["computed"]]
-    if none:
-        ents = sorted({i for i, _ in none})
-        warns.append(("lists/cal/", f"{len(none):,} of {n_cl:,} claims ({len(ents):,} entries) with no computable "
-                                    f"tag, the placeholder US:all (e.g. {', '.join(ents[:3])}; `./bib show ID`)"))
-    names = polities()["names"]
-    first, unknown = {}, set()
-    for lst, e, _ in ec:
+        n += len(cs)
+        none += [e["id"] for c in cs if not c["computed"]]
         for t in e.get("tags") or []:
             t = str(t)
             if t.startswith("name:"):
@@ -1170,21 +1174,38 @@ def _problems(series):
                     first.setdefault(k, e["id"])
                 elif person_polity(k, iso(e.get("date")) or "1965-01-01") is None:
                     unknown.add(k)
+        if e.get("thread"):
+            threads.setdefault(e["thread"], (lst.key, e["id"]))
+        cited |= {w["label"] for c in cs for w in c["witnesses"] if w["basis"] in ("works", "no registry row")}
+    return {"warns": warns, "none": none, "n": n, "first": first, "unknown": unknown, "threads": threads, "cited": cited}
+
+
+def tally(series, parts):
+    """_problems, from the parts in the calendar's order."""
+    warns = [w for p in parts for w in p["warns"]]
+    none = [i for p in parts for i in p["none"]]
+    n_cl = sum(p["n"] for p in parts)
+    if none:
+        ents = sorted(set(none))
+        warns.append(("lists/cal/", f"{len(none):,} of {n_cl:,} claims ({len(ents):,} entries) with no computable "
+                                    f"tag, the placeholder US:all (e.g. {', '.join(ents[:3])}; `./bib show ID`)"))
+    first, unknown, threads, cited = {}, set(), {}, set()
+    for p in parts:
+        for k, eid in p["first"].items():
+            first.setdefault(k, eid)
+        for th, at in p["threads"].items():
+            threads.setdefault(th, at)
+        unknown |= p["unknown"]
+        cited |= p["cited"]
     for k, eid in sorted(first.items()):
         warns.append((eid, f"name:{k}: no polity in sources/polities.yaml (names; python3 -I tools/vis/seed.py adds it)"))
     if unknown:
         warns.append(("sources/polities.yaml", f"{len(unknown):,} tagged persons whose polity is `?` (e.g. "
                                                f"{', '.join(sorted(unknown)[:3])})"))
-    done = set()
-    for lst, e, _ in ec:
-        th = e.get("thread")
-        if th and th not in done:
-            done.add(th)
-            if not thread_polities(lst, th):
-                warns.append((e["id"], f"thread {th!r}: no polities in sources/polities.yaml (threads)"))
+    for th, (key, eid) in threads.items():
+        if not thread_polities(series.lists[key], th):
+            warns.append((eid, f"thread {th!r}: no polities in sources/polities.yaml (threads)"))
     reg = registry()["works"]
-    cited = {w["label"] for _, _, cs in ec for c in cs for w in c["witnesses"]
-             if w["basis"] in ("works", "no registry row")}
     unk = [c for c in cited if (reg.get(c) or {}).get("country", "?") == "?"]
     if unk:
         warns.append(("sources/provenance.yaml", f"{len(unk):,} of {len(cited):,} cited works with country `?` "

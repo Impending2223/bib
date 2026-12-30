@@ -94,11 +94,12 @@ class Pointers:
         cal = defaultdict(list)
         calx = defaultdict(list)
         seen = set()                   # (key, id(entry)): an entry once in a list, by identity
+        known = getattr(linker, "_named_known", None)     # {id(entry): named(it)}, read already (check.py)
         for lst in series.lists.values():
             if lst.kind != "calendar":
                 continue
             for sec, e in lst.entries():
-                for x in self.named(lst, e):
+                for x in self.named(lst, e) if known is None else known.get(id(e), ()):
                     if ("x", x["id"], id(e)) not in seen:
                         seen.add(("x", x["id"], id(e)))
                         calx[x["id"]].append(e)
