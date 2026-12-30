@@ -62,7 +62,7 @@ A pull request that changes nothing outside `rules/`, `work/`, `archive/`, `note
 
 When they run (the owner, Dec. 29, 2026: "Yes to your script timing recommendation"):
 
-- *As an entry is written* (a merge, an additive op, a save): what needs its own words alone. Dashes and page ranges, bill numbers, title case (`tools/bib/citeform.py`, STYLE 2). Nothing to run. `./bib patch-check` refuses a line that says other matters are "told apart".
+- *As an entry is written* (a merge, an additive op, a save): what needs its own words alone. Dashes and page ranges, bill numbers, title case (`tools/bib/citeform.py`, STYLE 2). Nothing to run. `./bib patch-check` refuses a line that says other matters are "told apart", or only points at our own entries for them ("The letter apart.", "Parts: ...", "Those present.").
 - *Before every pull request* that changes entries, or a register or table the scripts read: `./bib tidy`, every permanent script over the whole calendar: citation forms, dashes, title case, "as in" cites, public laws' pages, a person named by the office alone, the places a line names. It takes about two and a half minutes, prints what each changed, and changes nothing on a second run. `./bib prcheck` runs it first and fails where it still found work: read what it changed, commit it, and run `./bib prcheck` again.
 - *A new script, or one whose rules have changed*: only after a sample of what it changes has been read. Until then it stands in `APART` in `tools/tidy.py` and runs by `./bib tidy --only NAME` alone. `threads` stands there now.
 - *A one-time repair* is not in the command.
