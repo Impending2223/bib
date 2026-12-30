@@ -32,7 +32,7 @@ The House report prints no references for notes 37-290 of its Section II.B (p. 6
 
 **Church Book III (`w.sen-church-final-report-book-iii`), pp. 185-920 read: merged Dec. 30, 2026**, by eight Sonnet readers ($41.50; `churche`, letters a-h); 560 new entries, about 340 standing changed. Printed page = PDF page less 14 to 197, 13 to 223, 12 to 351, 10 to 371, 9 to 375, 8 to 679, 7 to 736, 6 to 785, 5 after. 185 rows joined to 156 entries by `join_notes.py` with those figures, each of the 236 matches read; 80 entries refused (the scan loses many marks: the match then falls on the next note) and five single rows taken out. Not done: one in five of the new lines of pp. 185-270 read by the session, all of the rest; flagged doubles past the closest pairs marked distinct by a script's score; pp. 921-986 (the Huston plan, 1970) lie outside the calendar's years and are not read.
 
-**Next, by the owner's words of Dec. 30 ("After Book II, go on through the list. Don't wait on me."):** the ten books in order, Garrow's *FBI* first.
+**Next, by the owner's words of Dec. 30 ("After Book II, go on through the list. Don't wait on me."):** first the Commentary of Church Books II and III is mended by the C16 of Dec. 30, 2026 (what states a fact goes into the line or an entry of its own; about 75 entries), by the owner's word of that afternoon: "Mend the Church commentary first, then start the Garrow readers." Then the ten books in order, Garrow's *FBI* first.
 
 ## Copies
 
