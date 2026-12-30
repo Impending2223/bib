@@ -7582,3 +7582,16 @@ Open questions:
 - XXIV, doc. 279 n.2 gives Bangkok telegram 1079 as Jan. 28, but the Jan. 27 instruction cites it (`cal.1962-01-28.laos`).
 - XXIII, doc. 223 dates Djakarta telegram 1297 Jan. 5 in the text and Jan. 24 in the note (`cal.1962-01-28.west-new-guinea`).
 - XXIV, doc. 281 n.3 gives "Kuznetzov" alone; taken as Vasily V. Kuznetsov (`cal.1962-01-29.laos`).
+
+## FRUS documents of Jan. 29-31, 1962 (frus-1962-01-11; notes/book-checks/frus-1962-01-11-sonnet.md)
+
+- Nehru's reply of Jan. 27 (XIX 102): full text in the Kennedy Library, not declassified by India.
+- The Athens telegram 859 of Jan. 30 (XVI 326): one page withheld.
+- The embassy Ankara telegram 801 (XVI 377 n.1) and the "junta" among Turkish officers: not read.
+- Kennedy's letter of Jan. 20 to Sarit (XXIV 283 n.2): text in FRUS XXIII.
+- Chiang's approach to Cline of Jan. 24 (XXII 84 n.1): TDCS DB 3/649, 215, not read.
+- Bowles, *Promises to Keep*, 470-71 (XXII 85): not read.
+- Khrushchev's letter of Jan. 6 to Nasser (XVII 182): not read.
+- Seaborg, *Journal*, III, 159 (VII 126): not read; Keeny's summary of the 497th NSC meeting, Kennedy Library.
+- Records of Kennedy's talk with Adoula after lunch on Feb. 5 (XX 200, 201): another reading list's.
+- Akalovsky's summary for Moscow (XIV 277 n.3), telegram 1780: not read.
