@@ -32,8 +32,8 @@ STYLE
    failing that, the one person of the surname whom two in three of the entries citing the AAPD or the DDF tag.
 8. DDF: from ddf.tsv, the same way. The minister's own number(s) are kept: "nos. 12–21". An office is given
    in English (FR_OFFICE). A circular's number, and a note's own day, come from the heading as notes/ddf-reading has it.
-9. The surname a later citation gives goes without "von" or "de" ("Etzdorf", "La Tournelle"; but "de Gaulle", "du Gardier",
-   "van Scherpenberg"); a surname of two parts is given whole ("Couve de Murville", BOTH).
+9. The surname a later citation gives goes without "von" or "de" ("Etzdorf", "La Tournelle"; but "de Gaulle", "du
+   Gardier"); a surname of two parts is given whole ("Couve de Murville", BOTH).
 """
 import argparse
 import collections
@@ -49,6 +49,8 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from bib import vis                          # noqa: E402
 OUT = os.path.join(ROOT, "sources", "printed-docs", "rows.tsv")
 COLS = ("key", "kind", "no", "by", "to", "parties", "body", "title", "date", "undated", "post", "sure")
 
@@ -58,7 +60,7 @@ HELD = {"president": [("1960-01-01", "eisenhower-dwight-d"), ("1961-01-20", "ken
         "secretary of defense": [("1960-01-01", "gates-thomas-s"), ("1961-01-21", "mcnamara-robert-s"), ("1968-03-01", "clifford-clark-m"),
                                  ("1969-01-22", "laird-melvin-r")]}
 # Whom a phrase of these volumes always means: (the office's words, the surname) -> the key. The office alone would leave two.
-FAMOUS = [(r"^President", "Johnson", "johnson-lyndon-b"), (r"^President", "Kennedy", "kennedy-john-f"), (r"^President", "Eisenhower|Elsenhower", "eisenhower-dwight-d"),
+FAMOUS = [(r"^President", "Johnson", "johnson-lyndon-b"), (r"^President", "Kennedy", "kennedy-john-f"), (r"External Affairs", "Green", "green-howard-c"), (r"^Colonel", "Legere", "legere-lawrence-j"), (r"^President", "Eisenhower|Elsenhower", "eisenhower-dwight-d"),
           (r"^Vice President", "Johnson", "johnson-lyndon-b"), (r"^Vice President", "Humphrey", "humphrey-hubert-h"), (r"^Vice President", "Nixon", "nixon-richard-m"),
           (r"^(?:Acting |Under |)Secretary of State", "Rusk", "rusk-dean"), (r"^Secretary of Defense", "McNamara", "mcnamara-robert-s"),
           (r"Under Secretary|Acting Secretary", "Ball", "ball-george-w"), (r"^Secretary of State", "Herter", "herter-christian-a"),
@@ -75,7 +77,7 @@ RANKS = (r"(?:(?:Acting |Deputy |Under |Assistant |Associate |Vice |Prime |Forei
          r"Secretary|Minister|Premier|Chancellor|Chairman|Ambassador|Senator|Governor|General|Admiral|Colonel|Marshal|"
          r"Attorney General|Director|Prince|King|Shah|Emperor|Queen|Pope|Archbishop|Mayor|Judge|Justice|Congressman|Representative|"
          r"Representative|Consul General|Chargé|Dr\.|Mr\.|Mrs\.|Miss|Sir|Lord|Professor|Captain|Commander|Lt\. Gen\.|Gen\.|Adm\.|Col\.|"
-         r"Maj\. Gen\.|Brig\. Gen\.|Amb\.|Sen\.|Sec\.|Under Secretary of State|Assistant Secretary of State|Lt\. Col\.|Maj\.|Capt\.|Tunku|Tun|Tan Sri|Marshall))")
+         r"Maj\. Gen\.|Brig\. Gen\.|Amb\.|Sen\.|Sec\.|Under Secretary of State|Assistant Secretary of State|Lt\. Col\.|Maj\.|Capt\.|Tunku|Tun|Tan Sri))")
 NAME = r"(?:(?:[A-Z][\w'’.-]*|de|van|von|al-?\w*|bin|U|el|du|der|den|la|le|ben|Ben|Nu|Haj)(?: |$)){1,6}"
 
 
@@ -90,6 +92,12 @@ def docs():
         for k, v in json.load(lzma.open(f))["docs"].items():
             out[k.removeprefix("frus:")] = v
     return out
+
+
+TITLE_WORDS = (r"\b(?:Chairm[ae]n|Governing|Mayor|Honorable|Sheikh|Shaikh|Secretary-General|Rostow|Califano|Bundy|Anderson|and|Presidency|Presidents?(?:-Elect)?|Monsignor|Defense|Crown|Prince|Special|Assistant|Press|"
+               r"Spokesman|Postmaster|General|Plans|Messrs\.|Major|Madame|International|Development|Foreign|External|Economic|Affairs|First|Dep\.|Deputy|Premier|Minister|PriMin|Under|Asst\.|Secy|Central|Intelligence|"
+               r"Colonel|Ambassadors?|Mr\.|Dr\.|Sir|Lord)(?= |$)")
+NOT_HIM = {"Messrs. Brand", "Colonel Smith", "Edward T. Long"}
 
 
 class People:
@@ -165,6 +173,11 @@ class People:
     def find(self, sur, key, office="", sender=False, given=""):
         """The person's key, or None (STYLE 2)."""
         k = self._find(sur, key, office, sender, given)
+        if k and given and k in self.sent[key] | self.named[key] and re.match(r"[A-Z][a-z]{3}", given) and self._denied(k, given):
+            w = self.fold(re.sub(TITLE_WORDS, "", given)).split()
+            names = [x for n in {self.rows[k]["name"], self.full(k) or ""} | set(self.rows[k].get("names") or ()) for x in self.fold(n).split()]
+            if w and len(w[0]) > 3 and not any(difflib.SequenceMatcher(None, x, w[0]).ratio() >= 0.6 for x in names) or f"{given} {sur}" in NOT_HIM:
+                return None                                                       # the volume's own index leads "Cledwyn Hughes" to Thomas L.
         if k and k not in self.sent[key] | self.named[key]:                  # the entry's tag, or the volume's list: no one the heading's words deny
             if given and self._denied(k, given):
                 return None
@@ -336,7 +349,7 @@ def office(words):
     if re.match(r"^(?:Certain|All)\b", w):
         w = w[0].lower() + re.sub(r"\b(?:Posts|Missions|Diplomatic|Consular|And)\b", lambda m: m.group(0).lower(), w[1:])
         return f"{w}|{w}|@"
-    if re.match(r"^the Mission (?:at|to) the North Atlantic Treaty Organization", w):
+    if re.match(r"^(?:the )?(?:Mission|Office of the Permanent Representative) (?:at|to) the North Atlantic Treaty Organization", w):
         return "the Mission to the North Atlantic Treaty Organization and European Regional Organizations|Mission to NATO|@"
     for a, b in SHORT:
         if w.lower() in (a.lower(), a[4:].lower()):
@@ -351,9 +364,12 @@ def party(ppl, phrase, key, date, sender=False):
     p = re.sub(r"\s+", " ", phrase).strip(" ,.;")
     p = re.sub(r"^(?:from|to|by|with) ", "", p, flags=re.I)
     out, sure, post = [], True, ""
+    m = re.match(r"^(?P<n>[A-Z][^()]*?) of the (?P<o>(?:National Security Council|White House) [Ss]taff)$", p)
+    p = m["n"] if m and not m["n"].startswith("the ") else p         # "John Foster and Harold H. Saunders of the National Security Council Staff"
     p = re.sub(r"\((" + "|".join(NOT_NAME) + r")\)", r"for \1", p)
     p = re.sub(r"\bDepartment of the State\b", "Department of State", re.sub(r"^be (?=Department)", "the ", p))
     p = re.sub(r"^(?=Embassy in )", "the ", p)
+    p = re.sub(r"^the(?=[A-Z])", "the ", p)
     p = re.sub(r"^the (Files?|Record)$", lambda m: "the " + m.group(1).lower(), p)
     p = re.sub(r" \([A-Z]{2,}[^)]*\)", "", p)
     p = re.sub(r",? (?:Jr|Sr)\.,?(?= of\b|$|\))", "", p)
@@ -362,6 +378,9 @@ def party(ppl, phrase, key, date, sender=False):
     elif re.search(r" and ", p) and not re.search(r"\(", p) and all(re.match(RANKS + " " + NAME + "$", x + " ") or re.match(NAME + "$", x + " ") for x in p.split(" and ")) \
             and not re.match(r"the ", p):
         bits = p.split(" and ")
+    elif not re.search(r"\(", p) and len(bits := [x for x in re.split(r",? and |, ", p) if x]) > 1 and \
+            all(re.fullmatch(r"(?:the )?(?:Acting )?(?:Secretary of (?:State|Defense|the Treasury|Commerce|Agriculture)|Ambassador(?: at Large)?|President|Prime Minister|General|Under Secretary of State) [A-Z][a-z]\w+", x) for x in bits):
+        pass                                 # "Secretary of State Rusk, Secretary of Defense McNamara, and Secretary of the Treasury Dillon"
     else:
         bits = [p]
     for b in bits:
@@ -373,6 +392,7 @@ def party(ppl, phrase, key, date, sender=False):
 
 
 def _one(ppl, b, key, date, sender):
+    b = RANK_FIRST.sub("", b)
     m = re.match(r"^(?P<office>.*?)\((?P<n>[A-Z][^()]*)\)(?:,? ?(?:in|at) (?P<post>.+))?(?P<rest>.*)$", b)
     if m and m.group("n") not in NOT_NAME and not re.search(r"\d|Supp|Ad Hoc|[A-Z]{3,}", m.group("n")):
         n = m.group("n").strip()
@@ -381,8 +401,9 @@ def _one(ppl, b, key, date, sender):
         post = (m.group("post") or "").strip(" ,")
         return (ppl.show(k, sur) if k else f"{n}|{sur}|"), post, bool(k)
     post = ""
-    m = re.match(r"^(.*?),? (?:in|at) ((?:the )?[A-Z][\w' -]+)$", b)
-    if m and (re.match(RANKS + " " + NAME + "$", m.group(1) + " ") or m.group(1) in ("Secretary of State", "the Secretary of State")):
+    m = re.match(r"^(.*?),? (?:in|at) ((?:the )?[A-Z][\w' ,-]+)$", b)
+    if m and (re.match("^(?:the )?" + RANKS + " " + NAME + "$", m.group(1) + " ") or re.sub("^the ", "", m.group(1)) in ("Secretary of State", "President", "Vice President", "Acting Secretary of State")
+              or re.fullmatch(r"(?:President|Secretary of State|Vice President) [A-Z][a-z]\w+", m.group(1))):
         b, post = m.group(1), m.group(2)
     if b in PLACES_ALONE or b in CITIES.values() or FIX.get(b) in CITIES.values() or b in ("Mexico City", "Guatemala City", "San Jose", "Geneva"):
         c = FIX.get(b, b)
@@ -440,11 +461,14 @@ BOTH = re.compile(r"(?:Couve de Murville|(?:Fornier )?Seydoux de Clausonne|Trüt
 
 
 def bare(s):
-    """A surname without its "von" or "de": "Etzdorf", "La Tournelle"; "de Gaulle", "du Gardier", "van Scherpenberg" stand (STYLE 2)."""
+    """A surname without its "von" or "de": "Etzdorf", "La Tournelle"; "de Gaulle", "du Gardier", "van Scherpenberg" stand."""
     if re.fullmatch(r"de Gaulle|de Zulueta", s):
         return s
     s = re.sub(r"^[Dd]e [Ll]a (?=[A-ZÉ])", "La ", s)
     return re.sub(r"^(?:von|de) (?=[A-ZÉ])", "", s)
+
+
+RANK_FIRST = re.compile(r"^(?:Vice Presidential Aide|Major|Colonel|Captain|Commander|Lieutenant|Brigadier|Rear|Vice|General|Admiral|Honorable|Rostow and|Bundy and|Messrs\.|Dr\.|Mr\.|Mrs\.)(?: General| Admiral| Colonel)? (?=[A-Z][\w.]+ [A-Z])")
 
 
 def surnames(tok):
@@ -540,6 +564,31 @@ def between(ppl, h, key, date):
     return [x[0] for x in out], all(x[1] for x in out)
 
 
+def polity(ppl, tok):
+    """The nation the register gives a token's person, or None."""
+    k = tok.split("|")[2]
+    v = vis.polities()["names"].get(k) if k and k not in "@+" else None
+    return v.get("polity") if isinstance(v, dict) and not v.get("doubtful") and v.get("polity") != "?" else None
+
+
+def other_side(ppl, toks, ok, flat, key, date):
+    """Where the register puts both persons chosen of a list on one side, the second is the first of another nation, or, of a
+    list of foreigners, the first the list marks as an American: "Yifru, Haile-Mariam, Palmer": Yifru and Palmer."""
+    a = [polity(ppl, t) for t in toks]
+    if len(toks) != 2 or not a[0] or a[0] != a[1]:
+        return toks, ok
+    for x in flat[1:]:
+        if COUNTRY.match(x) or HEAD.match(x) or re.search(r"[Ii]nterpreter", x):
+            continue
+        t, good = participant(ppl, x, key, date)
+        if not t or t in toks:
+            continue
+        p = polity(ppl, t)
+        if p and p != a[0] or not p and (ours(x) if a[0] != "us" else FOREIGN.search(x) and not ours(x) and not re.search(r"\bAmbassador to\b|U\.S\.|American", x)):
+            return [toks[0], t], ok and good
+    return toks, ok
+
+
 def participants(ppl, h, key, date):
     m = re.search(r'<ul class="tl participants">(.*?)</ul>(?=<p|<div|$|<ul class="tl(?: subject)?"|<h)', h, re.S)
     if not m:
@@ -589,6 +638,7 @@ def participants(ppl, h, key, date):
                 return [], False
             toks.append(t)
             ok = ok and good
+        toks, ok = other_side(ppl, toks, ok, flat, key, date)
     if len(toks) < 2:
         return [], False
     if len(set(toks)) < len(toks):
@@ -608,6 +658,9 @@ def participant(ppl, x, key, date):
     x = re.sub(r" of (?:the )?(?:[A-Z]\w+ ?){1,3}$", "", x.strip(" .;,")) if re.match(r"^(?:The )?(?:Foreign |Prime )?(?:Minister|Ambassador|Senator|Chancellor|President|Premier|King) [A-Z]\w+ [A-Z]\w+ of ", x) else x
     x = re.sub(r"^(?:US|UK|U\.S\.|U\.K\.|FRG|USSR|France|[A-Z][a-z]+)(?:—|:) ?(?=(?:Mr|Lord|Sir|Dr|Amb|The|M)\b)", "", x)
     x = re.sub(r"^[A-Z][a-z]+ (?=(?:Foreign Minister|Ambassador|Prime Minister|Minister|President|Chargé) [A-Z][a-z]+ [A-Z])", "", x)      # "Thailand Foreign Minister Thanat Khoman"
+    x = re.sub(r"^The Honorable, ", "", x)
+    x = re.sub(r"^(?:[A-Z]{1,5}(?:/[A-Z]{1,5})*)-(?=[A-Z][a-z]+ [A-Z][a-z])", "", x)                        # "NEA-Phillips Talbot"
+    x = re.sub(r" (?:2nd|2d|II)(?=,|$)", "", x)
     x = re.sub(r"^The Under Secretary$", "The Under Secretary of State", x.strip(" .;,"))
     x = re.sub(r"^The (?:President of the United States|President)$", "The President", x.strip(" .;,"))
     x = re.sub(r"^The Presiden$", "The President", x)
@@ -623,6 +676,7 @@ def participant(ppl, x, key, date):
     best = None
     for p in parts:
         q = re.sub(r"^(?:the )?(?:H\. ?E\. |His Excellency |The Honorable |Hon\. )", "", p, flags=re.I)
+        q = RANK_FIRST.sub("", q)
         m = re.match(r"^(?:the )?(?P<t>" + RANKS + r" )*(?P<n>" + NAME + ")$", q + " ")
         if not m:
             continue
@@ -966,12 +1020,12 @@ def city(p):
     return CITY.get(p, p)
 
 
-DE_TITLE = re.compile(r"(?:[Pp]räsident|[Ss]ekretärs?|[Bb]otschafter\w*|[Kk]ommissar|[Bb]erater|[Bb]ewahrer|[Vv]orsitzenden?r?|[Cc]hef|[Mm]inistern?|genten|[Jj]ournalisten?|Hohen|Staatsseke\w+|"
+DE_TITLE = re.compile(r"(?:[Pp]räsident|[Gg]eneralsekretärs?|[Ss]ekretärs?|[Bb]otschafter\w*|[Kk]ommissar|[Bb]erater|[Bb]ewahrer|[Vv]orsitzenden?r?|[Cc]hef|[Mm]inistern?|genten|[Jj]ournalisten?|Hohen|Staatsseke\w+|"
                       r"^D\.|^[zb]\. ?[bBV]\.?.*|^V\.)$|sz\.b")
 
 
 # Persons these headings spell otherwise than the series, each one man in these volumes: (the name printed) -> the key.
-DE_SPELT = {"Smirnow": "smirnov-andrei-a", "Zarapkin": "tsarapkin-semen-k", "Chruschtschow": "khrushchev-nikita-s", "Semjonow": "semenov-vladimir-s", "Kossygin": "kosygin-aleksei",
+DE_SPELT = {"Bahr": "bahr-egon", "Smirnow": "smirnov-andrei-a", "Zarapkin": "tsarapkin-semen-k", "Chruschtschow": "khrushchev-nikita-s", "Semjonow": "semenov-vladimir-s", "Kossygin": "kosygin-aleksei",
             "Strauß": "strauss-franz-josef", "U Thant": "u-thant", "Pompidou": "pompidou-georges-j-r", "Pearson": "pearson-lester-b", "Erlander": "erlander-tage", "Harlech": "ormsby-gore-david",
             "Lord Harlech": "ormsby-gore-david", "Gordon Walker": "gordon-walker-patrick-c"}
 
@@ -979,6 +1033,7 @@ DE_SPELT = {"Smirnow": "smirnov-andrei-a", "Zarapkin": "tsarapkin-semen-k", "Chr
 def german(ppl, words, key):
     """A person or an office of a German heading: (token, post, sure?), or (None, "", False)."""
     w = re.sub(r"\s+", " ", words).strip(" ,.;")
+    w = re.sub(r"(?<=\w)- (?=[A-ZÄÖÜ])", "-", w)
     w = re.sub(r"\bBen (Natan|Gurion|Salah) Ben$", r"Ben \1", w)
     m = re.search(r"(Außenminister|Botschafter|Vertreter)n? der Drei Mächte", w)
     if m:
@@ -993,7 +1048,7 @@ def german(ppl, words, key):
     w = re.sub(r"^Staats-Sekretär", "Staatssekretär", w)
     w = re.sub(r"[ií]i(?=[a-zß])", "ü", w)                                         # "Schiitter": the text layer's ü
     w = re.sub(r"\bz\. ?[bB]\. ?V\. ", "", w)                                    # "Botschafter z.b. V. Lahr"
-    w = re.sub(r"^.*(?:ministerium|Botschaft|Auswärtigen Amt|Kabinett|Außenamt|Präsidenten|VAR|USA|UdSSR|NATO|EWG|Republik|Regierung), (?=(?:von )?[A-Z][a-zäöüß]\w+$)", "", w)        # "Abteilungsleiter im ... Außenministerium, Kohler"
+    w = re.sub(r"^.*(?:ministerium|Botschaft|Auswärtigen Amt|Kabinett|Außenamt|Präsidenten|VAR|USA|UdSSR|NATO|EWG|Republik|Regierung|Liga|Union|Nationen|Kommission|Gemeinschaften?|Parlaments?|Partei|Staaten|Rates?), (?=(?:von )?[A-Z][a-zäöüß]\w+$)", "", w)        # "Abteilungsleiter im ... Außenministerium, Kohler"
     w = re.sub(r"(?<=\w) in [A-ZÄÖÜ][\w-]+$", "", w) if not DE_BODY.search(w) else w
     if w.endswith("Couve de Murville"):
         return ppl.show("couve-de-murville-maurice", "Couve de Murville"), "", True
