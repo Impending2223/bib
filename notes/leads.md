@@ -7653,3 +7653,9 @@ Open questions:
 - `cal.1962-02-10.press`: the first name of the *Wall Street Journal* reporter (FRUS gives "Henry Beecher"; `cal.1962-02-06.press-and-broadcasting` has the surname alone).
 - `cal.1962-02-10.japan` (dated Feb. 5 at the merge): that the talk on the cotton fee was at the Feb. 5 meeting (XXII, docs. 349, 351; "Check:" on the entry).
 - `cal.1962-01-18.africa-2`: Pusiga is north of Tamale by DDF, in northern Dahomey by FRUS ("Check:" on the entry).
+
+## Cankao xiaoxi, Mar. 23 and 24, 1960 (ckxx-1960-03-23, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-23-sonnet.md)
+
+- `cal.1960-03-17.defense-sea`: the launching at Groton, Apr. 27, of the submarine the copy names 白鱼号 (read as USS Tullibee): a U.S. Navy release.
+- `cal.1960-02-29.france-4`: the French weekly the copy calls 展望, on de Gaulle's foreign policy: its title and issue.
+- `cal.1960-03-23.china-3`: *Renmin ribao* of Mar. 23, 1960, p. 5, on Chiang Kai-shek's re-election: the page itself.
