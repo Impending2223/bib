@@ -952,8 +952,13 @@ entries:
     date: '1969-06-16'
     place: washington
     thread: intelligence
-    c: Thrower, IRS Commissioner, records that Burns has told him of the President's concern "over the fact that tax-exempt funds may be supporting activist groups engaged in stimulating riots both on the campus and within our inner cities."
-    n: '[[w.sen-church-final-report-book-ii]], 95. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Thrower memorandum, June 16, 1969 (cited by [[w.sen-church-final-report-book-ii]], 95). Names: Thrower, Burns, Nixon. Check: the place.'
+    c: Thrower, IRS Commissioner, records that Burns has told him of the President's concern "over the fact that tax-exempt funds may be supporting activist groups engaged in stimulating riots both on the campus and within our inner cities."{1} Thrower later says he may have passed the concern to Bacon, the Assistant Commissioner, but did not discuss such a staff.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 95; [[w.sen-church-final-report-book-iii]], 877 & n.135. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Thrower memorandum, June 16, 1969 (cited by [[w.sen-church-final-report-book-ii]], 95). Names: Thrower, Burns, Nixon. Check: the place.'
+    src:
+      c: e0d94fef
+      rows:
+        - 'w.sen-church-final-report-book-ii 95: 1'
+        - 'w.sen-church-final-report-book-iii 877 & n.135: 2'
     tags: [name:thrower-randolph-w, name:burns-arthur-f, name:nixon-richard-m]
   - id: cal.1969-06-17.soviet-union-leadership
     when: June 17
@@ -1226,13 +1231,33 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition]
-    c: Huston, for Nixon, asks the FBI Intelligence Division for "all information possibly relating to foreign influences and financing of the New Left" and makes like requests of the CIA, NSA and the Defense Intelligence Agency, telling the CIA that "support" is to be construed liberally, to include "encouragement" by Communist countries. The CIA is told that its "present intelligence collection capabilities in this area may be inadequate" and that gaps from "inadequate resources or a low priority of attention" are to be corrected. Huston and Ehrlichman find the answers, the FBI's above all, wanting.
-    n: '[[w.sen-church-final-report-book-ii]], 100, 112, 172. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Huston to Hoover, and Sullivan to DeLoach, memoranda, June 20, 1969; Huston to the Deputy Director of Central Intelligence, June 20, 1969; Huston testimony, May 23, 1975, 19–28 (cited by [[w.sen-church-final-report-book-ii]], 100, 112, 172). Names: Huston, Nixon, Sullivan, Ehrlichman. Check: the place.'
+    c: Huston, for Nixon, asks the FBI Intelligence Division for "all information possibly relating to foreign influences and financing of the New Left" and makes like requests of the CIA, NSA and the Defense Intelligence Agency, telling the CIA that "support" is to be construed liberally, to include "encouragement" by Communist countries.{2} The CIA is told that its "present intelligence collection capabilities in this area may be inadequate" and that gaps from "inadequate resources or a low priority of attention" are to be corrected. Huston and Ehrlichman find the answers, the FBI's above all, wanting.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 100, 112, 172; [[w.sen-church-final-report-book-iii]], 699; [[w.sen-church-final-report-book-iii]], 709 n.108. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Huston to Hoover, and Sullivan to DeLoach, memoranda, June 20, 1969; Huston to the Deputy Director of Central Intelligence, June 20, 1969; Huston testimony, May 23, 1975, 19–28 (cited by [[w.sen-church-final-report-book-ii]], 100, 112, 172). Names: Huston, Nixon, Sullivan, Ehrlichman. Check: the place.'
+    src:
+      c: f472129a
+      rows:
+        - 'w.sen-church-final-report-book-ii 100, 112, 172: 2, 3'
+        - 'w.sen-church-final-report-book-iii 699: 2'
+        - 'w.sen-church-final-report-book-iii 709 n.108: 2'
     gloss:
       title: Commentary
       text:
         - 'Huston (1975): intelligence investigations risked moving "from the kid with a bomb to the kid with a picket sign, and from the kid with the picket sign to the kid with the bumper sticker of the opposing candidate. And you just keep going down the line" ([[w.sen-church-final-report-book-ii]], 177).'
     tags: [name:huston-tom-charles, name:nixon-richard-m, name:sullivan-william-c, name:ehrlichman-john-d]
+  - id: cal.1969-06-20.intelligence-2
+    when: June 20
+    date: '1969-06-20'
+    place: washington
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1969-06-16.intelligence
+    c: Huston writes Barth, assistant to the Commissioner, that the President "is anxious to see some positive action taken against those organizations which are violating existing regulations, and I have assured him that I will keep him advised of the efforts that are presently underway." Barth later cannot recall showing it to the Commissioner or to Bacon.
+    n: '[[w.sen-church-final-report-book-iii]], 878 & n.136. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: T. C. Huston to Roger Barth, June 20, 1969 (cited by [[w.sen-church-final-report-book-iii]], 878 n.136). The order: after [[cal.1969-06-16.intelligence]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 878). Names: Huston, Nixon, Barth, Bacon. Check: the place.'
+    tags: [name:huston-tom-charles, name:nixon-richard-m, name:roger-barth, name:donald-w-bacon]
   - id: cal.1969-06-21.soviet-union-leadership
     when: June 21
     date: '1969-06-21'
@@ -1474,6 +1499,30 @@ entries:
     c: 'Telephoning Brezhnev''s reception room: Tumanova, L. N. Yefremov, Tolstikov, Liventsov, Georgiyev, Loginov, Uvachan, Konovalov, Shcherbina, Tyazhelnikov, Knyazev, Yeshtokin, Zolotukhin, Rasulov, Senkin, Nikolayev, Borodin, Popov, Kovalenko, Voss, Leonov, Shibayev, Petukhov, Malbakhov and Pankin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 346 (June 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 346 (2016). Names: Brezhnev, Tumanova, L. N. Yefremov, Tolstikov, Liventsov, Georgiyev, Loginov, Uvachan, Konovalov, Shcherbina, Tyazhelnikov, Knyazev, Yeshtokin, Zolotukhin, Rasulov, Senkin, Nikolayev, Borodin, Popov, Kovalenko, Voss, Leonov, Shibayev, Petukhov, Malbakhov, Pankin.'
     tags: [polity:ussr, name:brezhnev-leonid, name:z-p-tumanova, name:l-n-yefremov, name:tolstikov, name:v-a-liventsov, name:georgiyev, name:ye-f-loginov, name:v-n-uvachan, name:n-s-konovalov, name:shcherbina, name:ye-m-tyazhelnikov, name:knyazev, name:a-f-yeshtokin, name:g-s-zolotukhin, name:rasulov, name:i-i-senkin, name:k-k-nikolayev, name:l-a-borodin, name:b-v-popov, name:kovalenko, name:a-e-voss, name:p-a-leonov, name:shibayev, name:petukhov, name:malbakhov, name:pankin, vis:only:ussr]
+  - id: cal.1969-06-25.intelligence
+    when: June 25
+    date: '1969-06-25'
+    place: washington
+    thread: intelligence
+    also: [antisubversion, congress]
+    follows:
+      - cal.1969.intelligence-43
+    c: At a hearing the Permanent Subcommittee rakes Green, Deputy Assistant Commissioner (Compliance), "over the coals-organizationally, not individually" for the IRS's lack of work on activist organizations. At once Green recommends a body to gather information on activist and ideological groups, find tax questions and refer them to the field, without power to open investigations or audits, lest its contact with the FBI give it a non-tax bent.
+    n: '[[w.sen-church-final-report-book-iii]], 877, 879–80 & nn.131, 146. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Leon Green testimony, Sept. 12, 1975, p. 65 (cited by [[w.sen-church-final-report-book-iii]], 880 n.146). The order: after [[cal.1969.intelligence-43]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 877, 879–80). Names: Green. Green''s words as the report quotes them. Check: the place.'
+    tags: [name:leon-c-green]
+  - id: cal.1969-06-25.intelligence-2
+    when: June 25
+    date: '1969-06-25'
+    place: washington
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: 'The IRS task force on intelligence retrieval reports: the Central Index has not given agents current useful information, and a formal uniform system run by the districts is needed. Organized crime is the reason, and "subversive and radical elements" are adopting its techniques; the Division "must meet the demands of the President and the Service."'
+    n: '[[w.sen-church-final-report-book-iii]], 901 & nn.240–42. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: John J. Olzewski to William A. Kolar, June 25, 1969 (cited by [[w.sen-church-final-report-book-iii]], 901 n.240); Report of Task Force on Intelligence Gathering and Retrieval System, June 25, 1969 (cited by [[w.sen-church-final-report-book-iii]], 901 n.241). Names: Olzewski, Kolar. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the reference to radical elements is an early sign that such groups were thought fit targets, and the general approach lacked objective criteria ([[w.sen-church-final-report-book-iii]], 901 n.242).'
+    tags: [name:john-j-olzewski, name:william-a-kolar]
   - id: cal.1969-06-26.soviet-union-leadership
     when: June 26
     date: '1969-06-26'
@@ -2002,3 +2051,24 @@ entries:
         - Attorney General Levi (1976) wrote Kraft that the FBI's 115-document file on him "did not indicate that Mr. Kraft's activities posed any risk to the national interest" ([[w.sen-church-final-report-book-iii]], 336).
         - The Committee (1976) found little evidence that any national security issue was involved ([[w.sen-church-final-report-book-iii]], 336).
     tags: [name:ehrlichman-john-d, name:john-caulfield, name:john-ragan, name:kraft-joseph, name:hoover-j-edgar, name:mitchell-john-n, name:ruckelshaus-william-d]
+  - id: cal.1969-06-30.intelligence-3
+    when: June 30
+    date: '1969-06-30'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1969-06-20.intelligence
+    c: 'Deputy Director Cushman sends Huston the CIA''s ten-day review: only very limited foreign Communist aid to American revolutionary protest, little on funding or training, no direction or control, mostly propaganda. It adds that the Katzenbach guidelines have "inhibited our access" to some who might know.'
+    n: '[[w.sen-church-final-report-book-iii]], 699–700. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Robert Cushman to Tom Charles Huston, memorandum, June 30, 1969 (cited by [[w.sen-church-final-report-book-iii]], 700 n.66). Names: Cushman, Huston.'
+    gloss:
+      title: Commentary
+      text:
+        - The CIA's later studies of 1970 and 1971 revised this review; the 1971 one concluded that foreign support did not play a major role in the New Left ([[w.sen-church-final-report-book-iii]], 700).
+    tags: [name:cushman-robert-e-jr, name:huston-tom-charles]
+  - id: cal.1969-06-30.intelligence-2
+    when: June 30
+    date: '1969-06-30'
+    place: washington
+    thread: intelligence
+    c: The IRS Collection Division writes the Assistant Commissioner (Compliance) that 21 investigations or other actions are in progress on people connected with "ideological organizations", virtually all from FBI requests for tax returns. Memoranda of June 25 and June 27 on it go before.
+    n: '[[w.sen-church-final-report-book-iii]], 852 n.42. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Collection Division to Assistant Commissioner (Compliance), June 30, 1969 (cited by [[w.sen-church-final-report-book-iii]], 852 n.42); Collection Division to Assistant Commissioner (Compliance), June 27, 1969 (cited by [[w.sen-church-final-report-book-iii]], 852 n.42); Assistant Commissioner (Compliance) to all IRS Divisions, June 25, 1969 (cited by [[w.sen-church-final-report-book-iii]], 852 n.42). Check: the place.'

@@ -331,6 +331,20 @@ entries:
     c: De Gaulle talks at the Élysée with President Tsiranana of Madagascar.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Feb. 5, 1969. Names: de Gaulle, Tsiranana.'
     tags: [name:de-gaulle-charles, name:tsiranana-philibert, a:polity:mg]
+  - id: cal.1969-02-05.intelligence
+    when: Feb. 5
+    date: '1969-02-05'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1968-12.intelligence-2
+    c: McGiffert writes the Vice Chief of Staff that "our limited assets should not be expended" on detailed information about persons, organizations and movements, which civilian police could gather, and asks for quarterly reports of all covert and overt collection.
+    n: '[[w.sen-church-final-report-book-iii]], 804–05. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from McGiffert to the Vice Chief of Staff, Feb. 5, 1969, 1971 *Hearings*, 1139 (cited by [[w.sen-church-final-report-book-iii]], 805 n.128). Names: McGiffert. The order: after [[cal.1968-12.intelligence-2]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 804–05).'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): McGiffert cited expediency rather than principle ([[w.sen-church-final-report-book-iii]], 804).'
+    tags: [name:mcgiffert-david-e]
   - id: cal.1969-02-06.china
     when: Feb. 6
     date: '1969-02-06'
@@ -1085,13 +1099,17 @@ entries:
     place: washington
     thread: intelligence
     also: [students]
-    c: Helms sends Kissinger the CIA's study "Restless Youth" with a section on American students, so that the paper is extremely sensitive; the White House goes on asking for more and urging the CIA to confirm that dissidents are under foreign control.{1} Helms writes that the American section is "not within the charter of this Agency" and that knowledge of it would be "most embarrassing for all concerned."{2}
-    n: '[[w.sen-church-final-report-book-ii]], 101; [[w.sen-church-final-report-book-ii]], 146. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Helms to Kissinger, letter, Feb. 18, 1969; Helms deposition, Rockefeller Commission, Apr. 24, 1975, 223 (cited by [[w.sen-church-final-report-book-ii]], 101). Names: Helms, Kissinger. Check: the place.'
+    c: Helms sends Kissinger the CIA's study "Restless Youth" with a section on American students, so that the paper is extremely sensitive;{3} the White House goes on asking for more and urging the CIA to confirm that dissidents are under foreign control.{4} Helms writes that the American section is "not within the charter of this Agency" and that knowledge of it would be "most embarrassing for all concerned."{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 101; [[w.sen-church-final-report-book-ii]], 146; [[w.sen-church-final-report-book-iii]], 697. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Helms to Kissinger, letter, Feb. 18, 1969; Helms deposition, Rockefeller Commission, Apr. 24, 1975, 223 (cited by [[w.sen-church-final-report-book-ii]], 101). Names: Helms, Kissinger. Check: the place.'
     src:
       c: ec5c7a28
       rows:
-        - 'w.sen-church-final-report-book-ii 101: 1'
-        - 'w.sen-church-final-report-book-ii 146: 1, 2'
+        - 'w.sen-church-final-report-book-ii 101: 3, 4'
+        - 'w.sen-church-final-report-book-ii 146: 3, 4, 2'
+        - 'w.sen-church-final-report-book-iii 697: 3'
     tags: [name:helms-richard, name:kissinger-henry-a]
   - id: cal.1969-02-18.intelligence-2
     when: Feb. 18
@@ -2350,8 +2368,13 @@ entries:
     date: 1969-02
     thread: intelligence
     also: [war-opposition, black-nationalism]
-    c: By an FBI memo, the Bureau has got the IRS to examine many of 120 anti-war and black militant leaders whose tax records it was given, expecting "considerable consternation, possibly jail sentences," toward "prosecution of any kind" to remove them from the movement. The IRS gave the FBI, and the White House, SDS contributors from an audit.
-    n: '[[w.churchill-cointelpro-papers]], 208. To check: Goldstein, *Political Repression in Modern America*, 481–2; *Intelligence Activities and the Rights of Americans*, Book III, 850–1 (cited by [[w.churchill-cointelpro-papers]], 377 n.122).'
+    c: By an FBI memo, the Bureau has got the IRS to examine many of 120 anti-war and black militant leaders whose tax records it was given, expecting "considerable consternation, possibly jail sentences," toward "prosecution of any kind" to remove them from the movement. The IRS gave the FBI, and the White House, SDS contributors from an audit.{1} A Feb. 3 Headquarters memorandum says returns have been asked on 35 Key Activists, many expected to have filed none.{2}
+    n: '[[w.churchill-cointelpro-papers]], 208; [[w.sen-church-final-report-book-iii]], 851 & n.40. To check: Goldstein, *Political Repression in Modern America*, 481–2; *Intelligence Activities and the Rights of Americans*, Book III, 850–1 (cited by [[w.churchill-cointelpro-papers]], 377 n.122).'
+    src:
+      c: ea7ba348
+      rows:
+        - 'w.churchill-cointelpro-papers 208: 1'
+        - 'w.sen-church-final-report-book-iii 851 & n.40: 2'
   - id: cal.1969-02-28.intelligence
     when: Feb. 28
     date: '1969-02-28'

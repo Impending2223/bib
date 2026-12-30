@@ -3667,6 +3667,14 @@ entries:
     c: The FBI traces the rifle found on South Main Street to the Aeromarine Supply Company in Birmingham.
     n: '[[w.hsca-final-report]], 444. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Rosen to DeLoach, Apr. 5, 1968, MURKIN file 44-38861-177 (cited by [[w.hsca-final-report]], 444 n.95). Check: the place.'
     tags: [a:place:birmingham]
+  - id: cal.1968-04-05.intelligence
+    when: Apr. 5–17
+    date: '1968-04-05'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders, king]
+    c: Though Army forces are not yet officially on the scene, the Army orders the Army Security Agency to monitor civilian radio; until Apr. 17 its units listen at Arlington, the Treasury Building, near Warrenton and at Fort McPherson to citizens, police, taxi, military and amateur bands.
+    n: '[[w.sen-church-final-report-book-iii]], 809–10. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Department of the Army message to ASA, "Use of Resources," Apr. 5, 1968; Kelley memorandum, Feb. 3, 1971; Brust letter, Dec. 15, 1970 (cited by [[w.sen-church-final-report-book-iii]], 809 n.157, 810 n.159-160).'
   - id: cal.1968-04-06.vietnam
     when: Apr. 6–7
     date: '1968-04-06'
@@ -5006,6 +5014,16 @@ entries:
     c: Luxembourg. The Six decide to speed the application of the Kennedy Round tariff cuts.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Apr. 9, 1968.'
     tags: [a:polity:lu]
+  - id: cal.1968-04-09.intelligence
+    when: Apr. 9
+    date: '1968-04-09'
+    place: atlanta
+    thread: intelligence
+    also: [king, civil-disorders]
+    follows:
+      - cal.1968-04-05.intelligence
+    c: Expecting demonstrations in Atlanta, where King is to be buried, the Army again asks the Army Security Agency to monitor radio there before any troops are committed.
+    n: '[[w.sen-church-final-report-book-iii]], 809. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Department of the Army message to ASA, Apr. 9, 1968 (cited by [[w.sen-church-final-report-book-iii]], 809 n.158). The order: after [[cal.1968-04-05.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 809).'
   - id: cal.1968-04-10.open-housing
     when: Apr. 10
     date: '1968-04-10'
@@ -5459,6 +5477,13 @@ entries:
       - 1968-04-11T05:00Z
     time_band: night
     time_zone: America/New_York
+  - id: cal.1968-04-10.civil-disorders
+    when: Apr. 10
+    date: '1968-04-10'
+    place: washington
+    thread: civil-disorders
+    c: The riots after King's death having committed troops at once in Washington, Baltimore and Chicago, as never before, at a meeting with the Secretary of Defense it is agreed that the Army will set up a permanent "task force" on civil disturbances, planning on the theory that it may have to put 10,000 soldiers into each of 25 cities at once.
+    n: '[[w.sen-church-final-report-book-iii]], 798. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Townsend, memorandum for record, "Debrief of SECDEF Meeting," Apr. 10, 1968, 1971 *Hearings*, 1281–82 (cited by [[w.sen-church-final-report-book-iii]], 798 n.66).'
   - id: cal.1968-04-11.open-housing
     when: Apr. 11
     date: '1968-04-11'
@@ -6059,12 +6084,16 @@ entries:
     date: '1968-04-13'
     thread: civil-disorders
     also: [defense]
-    c: 'A steering group of military and civilian officials begins to plan the Directorate for Civil Disturbance Planning and Operations: an Army lieutenant general, an Air Force major general his deputy, some 180 men, "a nerve center" over federal troops in disorders.'
-    n: '[[w.drea-mcnamara-clifford-and-the-2011]], 287.'
+    follows:
+      - cal.1968-04-10.civil-disorders
+    c: 'A steering group of military and civilian officials begins to plan the Directorate for Civil Disturbance Planning and Operations: an Army lieutenant general, an Air Force major general his deputy, some 180 men, "a nerve center" over federal troops in disorders.{1} Under Secretary McGiffert directs the Chief of Staff to set it up, to "maintain an around-the-clock civil disturbance operations center to monitor incipient and on-going disorders . . . and develop intelligence reporting procedures to provide information on civil disturbances occurring or imminent."{2}'
+    n: '[[w.drea-mcnamara-clifford-and-the-2011]], 287; [[w.sen-church-final-report-book-iii]], 798. The order: after [[cal.1968-04-10.civil-disorders]], [[w.sen-church-final-report-book-iii]], 798. Names: McGiffert.'
     src:
-      c: c413f769
+      c: e3debabb
       rows:
-        - 'w.drea-mcnamara-clifford-and-the-2011 287: all'
+        - 'w.drea-mcnamara-clifford-and-the-2011 287: 1'
+        - 'w.sen-church-final-report-book-iii 798: 2'
+    tags: [name:mcgiffert-david-e]
     time_range:
       - 1968-04-13T14:00Z
       - 1968-04-13T22:00Z
@@ -7743,6 +7772,15 @@ entries:
     c: Hoover instructs the Chicago office to develop counterintelligence action against Dick Gregory, the "militant black nationalist."
     n: 'The instruction is cited in Hoover to SAC, Chicago, May 15, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 104). [[w.churchill-cointelpro-papers]], 104. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover, Gregory.'
     tags: [name:hoover-j-edgar, name:gregory-dick, a:place:chicago]
+  - id: cal.1968-04-23.intelligence
+    when: Apr. 23
+    date: '1968-04-23'
+    place: arlington-va
+    thread: intelligence
+    follows:
+      - cal.1968-04-05.intelligence
+    c: 'The Army Security Agency tells NSA of its part in the domestic operations after King''s death: "Similar tasking by DA expected in future whenever Federal troops committed in civil disturbance operations."'
+    n: '[[w.sen-church-final-report-book-iii]], 810. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Army Security Agency message to the National Security Agency, "Civil Disturbance Tasking," Apr. 23, 1968 (cited by [[w.sen-church-final-report-book-iii]], 810 n.161). The report says this is the only sign the Committee staff found that NSA was ever officially told of the Agency''s domestic work. The order: after [[cal.1968-04-05.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 810).'
   - id: cal.1968-04-24.elections-1968
     when: Apr. 24
     date: '1968-04-24'
@@ -9003,6 +9041,15 @@ entries:
     c: Dean Peterson is named permanent director of the Water for Peace Office.
     n: '[FRUS 1964–68, XXXIV, doc. 159](https://history.state.gov/historicaldocuments/frus1964-68v34/d159) (n.2). To check: Department of State Bulletin, May 20, 1968, 668 (cited by FRUS 1964–68, XXXIV, doc. 159 n.2). See [[cal.1967-05-25.foreign-aid]]. Names: Peterson.'
     tags: [name:dean-peterson]
+  - id: cal.1968-04-29.intelligence
+    when: Apr. 29
+    date: '1968-04-29'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1968-04-05.intelligence
+    c: Army intelligence staff meet Federal Communications Commission representatives to seek approval for future Army monitoring of broadcasts during civil disturbances, and the Commission asks for the request in writing.
+    n: '[[w.sen-church-final-report-book-iii]], 810. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum for record, Army Assistant Chief of Staff for Intelligence, June 10, 1968 (cited by [[w.sen-church-final-report-book-iii]], 810 n.162-163). The order: after [[cal.1968-04-05.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 810).'
   - id: cal.1968-04-30.students-columbia
     when: Apr. 30
     date: '1968-04-30'
@@ -10459,3 +10506,21 @@ entries:
         - 'w.sen-church-final-report-book-ii 111: all'
         - 'via w.sen-church-final-report-book-ii 111 n.531: all'
         - 'w.sen-church-final-report-book-iii 365: all'
+  - id: cal.1968-04.intelligence-3
+    when: Apr.
+    date: 1968-04
+    place: washington
+    thread: intelligence
+    also: [king-poor-peoples]
+    c: Army agents penetrate the Poor People's March to Washington, groups coming from Seattle, and the encampment that becomes Resurrection City.
+    n: '[[w.sen-church-final-report-book-iii]], 800. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Stein, testimony, 1971 *Hearings*, 253; Pyle, 1971 *Hearings*, 185 (cited by [[w.sen-church-final-report-book-iii]], 800 n.81-82).'
+  - id: cal.1968-04.intelligence-4
+    when: Apr.
+    date: 1968-04
+    at: after 1968-04-04
+    place: washington
+    thread: intelligence
+    also: [civil-disorders]
+    c: After the riots that follow King's assassination, Mayor Walter Washington tells a White House meeting that the police Intelligence Division lacks means to predict disorders; on White House order the Army transfers $150,000 of its intelligence funds to the District police for intelligence.
+    n: '[[w.sen-church-final-report-book-iii]], 824. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Testimony of Albert C. Hall, House Select Committee on Intelligence hearings, 1975, 219 (cited by [[w.sen-church-final-report-book-iii]], 824 n.248). Names: Washington.'
+    tags: [name:washington-walter-e]

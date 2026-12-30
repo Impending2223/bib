@@ -8692,29 +8692,34 @@ entries:
     date: '1966'
     place: washington
     thread: intelligence
-    c: The FBI ends its own mail opening programs.{2} With Hoover's knowledge it goes on receiving the yield of the CIA's New York project until 1973.{3} Since 1940 it has opened and photographed at least 130,000 first-class letters in eight American cities.{4}
+    c: The FBI ends its own mail opening programs.{2} With Hoover's knowledge it goes on receiving the yield of the CIA's New York project until 1973.{3} Since 1940 it has opened and photographed at least 130,000 first-class letters in eight American cities.{4} Branigan says no thought was then given to ending Hunter, which cost the Bureau nothing and put it at no risk.{5}
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.sen-church-final-report-book-ii]], 143; [[w.sen-church-final-report-book-ii]], 12; [[w.sen-church-final-report-book-ii]], 6. Made public: [[w.sen-church-final-report-book-ii]] (1976). Names: Hoover. Check: the place.'
+    n: '[[w.sen-church-final-report-book-ii]], 143; [[w.sen-church-final-report-book-ii]], 12; [[w.sen-church-final-report-book-ii]], 6; [[w.sen-church-final-report-book-iii]], 624, 625; [[w.sen-church-final-report-book-iii]], 634; [[w.sen-church-final-report-book-iii]], 669–70. Made public: [[w.sen-church-final-report-book-ii]] (1976). Names: Hoover, Branigan. Check: the place.'
     src:
-      c: c7af817e
+      c: 514b3b56
       rows:
         - 'w.sen-church-final-report-book-ii 143: 2, 3'
         - 'w.sen-church-final-report-book-ii 12: 2'
         - 'w.sen-church-final-report-book-ii 6: 4'
-    tags: [name:hoover-j-edgar, a:place:new-york-city]
+        - 'w.sen-church-final-report-book-iii 624, 625: 2, 3, 4'
+        - 'w.sen-church-final-report-book-iii 634: 5'
+        - 'w.sen-church-final-report-book-iii 669–70: 2'
+    tags: [name:hoover-j-edgar, a:place:new-york-city, name:w-a-branigan]
   - id: cal.1966.intelligence-11
     when: 1966–73
     date: '1966'
     thread: intelligence
-    c: Richard Helms later testifies that as Director of Central Intelligence he never seriously questioned the New York mail opening's legality, assuming Allen Dulles had "made his legal peace with [it]."{1} He lets it run his seven years because "from time to time" it gives useful information.{2}
-    n: '[[w.sen-church-final-report-book-ii]], 140–41. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 94, 103 (cited by [[w.sen-church-final-report-book-ii]], 140 n.7). Names: Helms, Dulles.'
+    c: Richard Helms later testifies that as Director of Central Intelligence he never seriously questioned the New York mail opening's legality, assuming Allen Dulles had "made his legal peace with [it]."{1} He lets it run his seven years because "from time to time" it gives useful information.{2} He says he never felt a need to talk of it to Postmasters General Gronouski, O'Brien or Watson.{3}
+    n: '[[w.sen-church-final-report-book-ii]], 140–41; [[w.sen-church-final-report-book-iii]], 589; [[w.sen-church-final-report-book-iii]], 578, 605. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Richard Helms, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 94, 103 (cited by [[w.sen-church-final-report-book-ii]], 140 n.7). Names: Helms, Dulles.'
     src:
-      c: 7e5396e7
+      c: 1b696a26
       rows:
         - 'w.sen-church-final-report-book-ii 140–41: 1, 2'
         - 'via w.sen-church-final-report-book-ii 140 n.7: 1'
+        - 'w.sen-church-final-report-book-iii 589: 3'
+        - 'w.sen-church-final-report-book-iii 578, 605: 1, 2, 3'
     tags: [name:helms-richard, name:dulles-allen-w, ok:fields-place, a:place:new-york-city]
   - id: cal.1966.intelligence-40
     when: '1966'
@@ -8730,3 +8735,38 @@ entries:
         - 'w.sen-church-final-report-book-ii 229 & n.14: 1'
         - 'w.sen-church-final-report-book-iii 489 n.452: 2'
     tags: [name:watson-w-marvin, name:deloach-cartha, name:hoover-j-edgar]
+  - id: cal.1966.intelligence-15
+    when: 1966–72
+    date: '1966'
+    place: washington
+    thread: intelligence
+    c: Field offices several times recommend reinstating mail opening; none succeeds, though senior officials still recommend it in 1972. A New York field official later testifies that the end of the programs was a big influence on his retiring.
+    n: '[[w.sen-church-final-report-book-iii]], 639, 671. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Special Agent No. 2, testimony, Sept. 16, 1975 (cited by [[w.sen-church-final-report-book-iii]], 671 n.564); William Branigan, testimony, Oct. 9, 1975 (cited by [[w.sen-church-final-report-book-iii]], 671 n.564a).'
+  - id: cal.1966.intelligence-12
+    when: '1966'
+    date: '1966'
+    place: washington
+    thread: intelligence
+    c: From this year the U.S. Intelligence Board sends NSA general requirements for foreign intelligence each year, naming broad areas such as international terrorism, which its member agencies supplement with more specific "amplifying requirements".
+    n: '[[w.sen-church-final-report-book-iii]], 738. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+  - id: cal.1966.intelligence-13
+    when: By 1966
+    date: '1966'
+    place: new-york-city
+    thread: intelligence
+    follows:
+      - cal.1963.intelligence-12
+    c: RCA Global's New York office gives NSA only magnetic tapes, while its Washington and San Francisco offices still supply copies of messages for microfilming; RCA employees in Washington think they are providing information only to the FBI.
+    n: '[[w.sen-church-final-report-book-iii]], 772. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1963.intelligence-12]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 772).'
+  - id: cal.1966.intelligence-14
+    when: 1966–69
+    date: '1966'
+    place: washington
+    thread: intelligence
+    c: 'The FBI''s requests for tax returns, by its file: 4 in 1966, 11 in 1967, 65 in 1968 (36 on the New Left, 24 on black extremists) and 18 in 1969.'
+    n: '[[w.sen-church-final-report-book-iii]], 839–40; [[w.sen-church-final-report-book-iii]], 849–50 & nn.25–28. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI requests for tax returns, 1966–75 ("Income Tax Returns Requested" file) (cited by [[w.sen-church-final-report-book-iii]], 850 n.28); Leon Green deposition, Sept. 12, 1975, pp. 6–8 (cited by [[w.sen-church-final-report-book-iii]], 849 n.21). Names: Green. Check: the place.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the IRS never required the FBI or CIA to state the specific purpose of a request, and so could judge neither its propriety nor the use made of the returns ([[w.sen-church-final-report-book-iii]], 839–40).'
+    tags: [name:leon-c-green]

@@ -166,14 +166,15 @@ entries:
     date: '1969-04-01'
     place: washington
     thread: intelligence
-    c: 'Mitchell and Laird send Nixon an interdepartmental action plan for civil disturbances: over the Army General Counsel''s objections, the Army is to take part in intelligence collection on them, the first formal civilian decision specifically authorizing its surveillance of civilian political activity.{1} The plan makes the Attorney General chief civilian officer for civil disturbances, sends raw intelligence to the IDIU for evaluation and provides teams to disturbed areas.{2}'
-    n: '[[w.sen-church-final-report-book-ii]], 85; [[w.sen-church-final-report-book-iii]], 501–02 n.485. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Laird and Mitchell to Nixon, memorandum, Apr. 1, 1969, "Interdepartmental Action Plan for Civil Disturbances"; Robert E. Jordan to the Secretary of the Army, "Review of Civil Disturbance Intelligence History" (cited by [[w.sen-church-final-report-book-ii]], 85). Names: Mitchell, Laird, Nixon, Jordan. Check: the place.'
+    c: 'Mitchell and Laird send Nixon an interdepartmental action plan for civil disturbances: over the Army General Counsel''s objections, the Army is to take part in intelligence collection on them, the first formal civilian decision specifically authorizing its surveillance of civilian political activity.{1} The plan makes the Attorney General chief civilian officer for civil disturbances, sends raw intelligence to the IDIU for evaluation and provides teams to disturbed areas.{2} The Army''s role stays ambiguous. The General Counsel''s initiative puts off McGiffert''s memorandum until his successor, Thaddeus Beal, takes office, and Beal keeps up the collection, with quarterly reports.{3}'
+    n: '[[w.sen-church-final-report-book-ii]], 85; [[w.sen-church-final-report-book-iii]], 501–02 n.485; [[w.sen-church-final-report-book-iii]], 805. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Laird and Mitchell to Nixon, memorandum, Apr. 1, 1969, "Interdepartmental Action Plan for Civil Disturbances"; Robert E. Jordan to the Secretary of the Army, "Review of Civil Disturbance Intelligence History" (cited by [[w.sen-church-final-report-book-ii]], 85). Names: Mitchell, Laird, Nixon, Jordan, McGiffert, Beal. Check: the place.'
     src:
-      c: e88b9913
+      c: 68c742ca
       rows:
         - 'w.sen-church-final-report-book-ii 85: 1'
         - 'w.sen-church-final-report-book-iii 501–02 n.485: 2'
-    tags: [name:mitchell-john-n, name:laird-melvin-r, name:nixon-richard-m, name:jordan-robert-e-iii]
+        - 'w.sen-church-final-report-book-iii 805: 3'
+    tags: [name:mitchell-john-n, name:laird-melvin-r, name:nixon-richard-m, name:jordan-robert-e-iii, name:mcgiffert-david-e, name:beal-thaddeus-r]
   - id: cal.1969-04-02.china-leadership
     when: Apr. 2–13
     date: '1969-04-02'
@@ -716,6 +717,16 @@ entries:
         - 'w.hsca-final-report 316: 2, 3'
         - 'via w.hsca-final-report 316 n.192: 3'
     tags: [name:ray-james-earl, a:place:memphis]
+  - id: cal.1969-04-07.intelligence
+    when: Apr. 7
+    date: '1969-04-07'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1969-04.intelligence-2
+    c: On the day William Cotter is sworn in as Chief Postal Inspector, a CIA memorandum records that unlike Henry Montague, who did not know of the openings and could testify on the Hill so as to protect the project, Cotter "will not be in such a position" and would be "particularly vulnerable" in a flap, given his past in the Agency.
+    n: '[[w.sen-church-final-report-book-iii]], 609, 610. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: SA/C/CI, memorandum "for the Record," Apr. 7, 1969 (cited by [[w.sen-church-final-report-book-iii]], 610 n.228). Names: Cotter, Montague. Check: the date Cotter was sworn in; the memorandum of Apr. 7 is from that day. Check: the place.'
+    tags: [name:william-j-cotter, name:montague-henry-b]
   - id: cal.1969-04-08.china-leadership
     when: Apr. 8
     date: '1969-04-08'
@@ -1016,6 +1027,16 @@ entries:
     c: To strengthen the party daily Rudé právo, an editorial council is formed under the secretary Lenárt.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 442 n.111 (the editors: early April). Names: Lenárt. Check: the day.'
     tags: [polity:cs, name:lenart, ok:fields-at]
+  - id: cal.1969-04-15.intelligence
+    when: Apr. 15
+    date: '1969-04-15'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1969-03-04.intelligence
+    c: The first quarterly report to McGiffert's successor, Thaddeus R. Beal, shows that 35 percent of the Army's 3,219 intelligence reports came from its own agents' operations; the figure causes some alarm at the Army's headquarters but no formal attempt to limit them.
+    n: '[[w.sen-church-final-report-book-iii]], 805. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Jordan, "Review of Civil Disturbance Intelligence History," 1974 *Hearings*, 298 (cited by [[w.sen-church-final-report-book-iii]], 805 n.132-133). Names: Beal. The order: after [[cal.1969-03-04.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 805).'
+    tags: [name:beal-thaddeus-r, name:mcgiffert-david-e]
   - id: cal.1969-04-17.intelligence
     when: Apr. 17
     date: '1969-04-17'
@@ -1034,6 +1055,15 @@ entries:
     c: The FBI prevents a reconciliation meeting between Newton's brother and former Panthers by having the Oakland police tell one that the meeting is a "set up." San Francisco believes this may have kept the dissidents from rejoining the party.
     n: '[[w.sen-church-final-report-book-iii]], 222. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: San Francisco Field Office to FBI Headquarters, memorandum, Apr. 21, 1969 (cited by [[w.sen-church-final-report-book-iii]], 222 n.163). Names: Newton.'
     tags: [name:newton-huey-p, state:ca, city:oakland]
+  - id: cal.1969-04-21.intelligence
+    when: Apr. 21
+    date: '1969-04-21'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1969-03-17.intelligence
+    c: The Army concludes that the net, probably made up of members of the Citizens Band Radio Operators of America, is "devoted to the illegal use of citizens band for hobby purposes. It is not believed to represent a threat to the United States Army."
+    n: '[[w.sen-church-final-report-book-iii]], 813. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Department of the Army message to the Continental Army Command, Apr. 22, 1969 (cited by [[w.sen-church-final-report-book-iii]], 813 n.187). The monitoring ran more than a month. The order: after [[cal.1969-03-17.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 813).'
   - id: cal.1969-04-30.soviet-union-leadership
     when: Apr. 30
     date: '1969-04-30'
@@ -3644,13 +3674,15 @@ entries:
     date: 1969-04
     place: washington
     thread: intelligence
-    c: William Cotter is sworn in as Chief Postal Inspector knowing, from his CIA service of the mid-1950s, that the Agency opens mail in New York.{1} He later testifies he was "very, very uncomfortable" with it but held by the secrecy oath he signed on leaving.{2} For four years he takes no direct action.{3}
-    n: '[[w.sen-church-final-report-book-ii]], 160. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: William Cotter, testimony, Aug. 7, 1975, 45 (cited by [[w.sen-church-final-report-book-ii]], 160 n.117); William Cotter, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 74 (cited by [[w.sen-church-final-report-book-ii]], 160 n.119). Names: Cotter. Check: the place.'
+    c: William Cotter is sworn in as Chief Postal Inspector knowing, from his CIA service of the mid-1950s, that the Agency opens mail in New York.{1} He later testifies he was "very, very uncomfortable" with it but held by the secrecy oath he signed on leaving.{2} For four years he takes no direct action.{3} He later says postal inspectors arrest people every day for opening mail.{4}
+    n: '[[w.sen-church-final-report-book-ii]], 160; [[w.sen-church-final-report-book-iii]], 602; [[w.sen-church-final-report-book-iii]], 589. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: William Cotter, testimony, Aug. 7, 1975, 45 (cited by [[w.sen-church-final-report-book-ii]], 160 n.117); William Cotter, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 74 (cited by [[w.sen-church-final-report-book-ii]], 160 n.119). Names: Cotter. Check: the place.'
     src:
-      c: ac5a6162
+      c: 53c126cc
       rows:
         - 'w.sen-church-final-report-book-ii 160: 1, 2, 3'
         - 'via w.sen-church-final-report-book-ii 160 n.116: 1, 3'
+        - 'w.sen-church-final-report-book-iii 602: 4'
+        - 'w.sen-church-final-report-book-iii 589: 1, 2, 3, 4'
     gloss:
       title: Commentary
       text:
@@ -3666,3 +3698,11 @@ entries:
     c: By Kissinger's later account, at a White House meeting with Nixon, Mitchell and Hoover he is asked for the names of key people with access to leaked information, and Hoover names four as security risks, Morton Halperin among them, to be put under surveillance first.
     n: '[[w.sen-church-final-report-book-iii]], 324. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Kissinger, Responses to Plaintiff''s First Set of Interrogatories, Halperin v. Kissinger, Jan. 12, 1976, 18 (cited by [[w.sen-church-final-report-book-iii]], 324 n.218a–b). Names: Kissinger, Nixon, Mitchell, Hoover, Halperin. Check: the day; Kissinger believes late April. Check: the place.'
     tags: [name:kissinger-henry-a, name:nixon-richard-m, name:mitchell-john-n, name:hoover-j-edgar, name:halperin-morton-h]
+  - id: cal.1969-04.antisubversion
+    when: Apr.
+    date: 1969-04
+    place: new-york
+    thread: antisubversion
+    also: [war-opposition]
+    c: The President of the National Lawyers Guild, at a Guild banquet in New York, says that the Guild has organized young people to work in a radical movement seeking to destroy a corrupt violent society and replace it with one that benefits all, and that its purpose is to advance the "social revolution" under way. A later SSS referral notes that an instructor was a Guild member on May 3, 1967.
+    n: '[[w.sen-church-final-report-book-iii]], 887. Known from an SSS field referral of Mar. 16, 1971. Made public: see the report. Check: the speaker''s name; the report does not give it.'

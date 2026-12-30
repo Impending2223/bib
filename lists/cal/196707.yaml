@@ -17621,13 +17621,17 @@ entries:
     date: 1967-07
     place: stockholm
     thread: war-opposition
-    c: 'Stockholm. The World Conference on Vietnam: some four hundred activists from abroad, Spock, Lens, Homer Jack, Hassler and McReynolds among the Americans; five representatives of the NLF and North Vietnam; the neutralist Buddhists not seated. Jack: "Realism is painful."'
-    n: '[[w.debenedetti-american-ordeal]], 189. Check: the days. Names: Spock.'
+    c: 'Stockholm.{2} The World Conference on Vietnam: some four hundred activists from abroad, Spock, Lens, Homer Jack, Hassler and McReynolds among the Americans; five representatives of the NLF and North Vietnam; the neutralist Buddhists not seated. Jack: "Realism is painful."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.debenedetti-american-ordeal]], 189; [[w.sen-church-final-report-book-iii]], 689. Check: the days. Names: Spock.'
     src:
       c: 742bd757
       rows:
-        - 'w.debenedetti-american-ordeal 189: all'
-        - 'via w.debenedetti-american-ordeal 189 n.88a: all'
+        - 'w.debenedetti-american-ordeal 189: 2, 3'
+        - 'via w.debenedetti-american-ordeal 189 n.88a: 2, 3'
+        - 'w.sen-church-final-report-book-iii 689: 2'
     tags: [name:spock-benjamin, a:place:stockholm, a:polity:drv]
   - id: cal.1967-07.war-opposition-2
     when: July
@@ -19229,3 +19233,11 @@ entries:
     c: 'In London, Selwyn Lloyd, a Conservative front-bencher, reading Reston''s column, stamps a foot: "Twaddle, absolute twaddle! . . . Nixon''s a brilliant strategist, not a Cold War hack," and adds, sadly, that if even Reston has turned on Nixon there is not much hope of the Presidency.'
     n: '[[w.aitken-nixon]], ch. 15 at n.61 (Aitken, then working for Lloyd, saw it). Made public: Aitken, 1993. Names: Lloyd, Nixon, Reston, Aitken.'
     tags: [name:lloyd-selwyn, name:nixon-richard-m, name:reston-james, name:jonathan-aitken, a:place:london]
+  - id: cal.1967-07.civil-disorders-4
+    when: July
+    date: 1967-07
+    thread: civil-disorders
+    also: [civil-disorders-newark, civil-disorders-detroit]
+    c: The Army is put on alert for riot duty in Newark and later deploys troops for eight days in Detroit, its most extensive use of troops since 1962.
+    n: '[[w.sen-church-final-report-book-iii]], 795. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+    tags: [ok:fields-place]

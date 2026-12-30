@@ -469,8 +469,14 @@ entries:
     thread: intelligence
     follows:
       - cal.1965-02-27.intelligence
-    c: Hoover urges the chairman of the Senate Judiciary Committee to see Senator Long by Wednesday morning and caution him that the subcommittee's chief counsel must not question as he did Chief Inspector Montague the week before, which had threatened to reveal the FBI's mail opening.
-    n: '[[w.sen-church-final-report-book-ii]], 153; [[w.sen-church-final-report-book-iii]], 307. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from J. Edgar Hoover to Tolson, Belmont, Gale, Rosen, Sullivan and DeLoach, Mar. 1, 1965 (cited by [[w.sen-church-final-report-book-ii]], 153 n.79). Names: Hoover, Eastland, Long, Montague. Check: the chairman; the report does not name him, and Eastland holds the office. Check: the place.'
+    c: Hoover urges the chairman of the Senate Judiciary Committee to see Senator Long by Wednesday morning and caution him that the subcommittee's chief counsel must not question as he did Chief Inspector Montague the week before, which had threatened to reveal the FBI's mail opening.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 153; [[w.sen-church-final-report-book-iii]], 307; [[w.sen-church-final-report-book-iii]], 676 n.597. Made public: [[w.sen-church-final-report-book-ii]] (1976). Check: [[w.sen-church-final-report-book-iii]], 676 n.597, names the chairman: Senator James O. Eastland. To check: Memorandum from J. Edgar Hoover to Tolson, Belmont, Gale, Rosen, Sullivan and DeLoach, Mar. 1, 1965 (cited by [[w.sen-church-final-report-book-ii]], 153 n.79). Names: Hoover, Eastland, Long, Montague. Check: the chairman; the report does not name him, and Eastland holds the office. Check: the place.'
+    src:
+      c: 113b804b
+      rows:
+        - 'w.sen-church-final-report-book-ii 153: 1'
+        - 'w.sen-church-final-report-book-iii 307: 1'
+        - 'w.sen-church-final-report-book-iii 676 n.597: 1'
     tags: [name:hoover-j-edgar, name:eastland-james-o, name:long-edward-v, name:montague-henry-b, ok:fields-time]
   - id: cal.1965-03-02.vietnam
     when: Mar. 2
@@ -965,9 +971,18 @@ entries:
     thread: intelligence
     follows:
       - cal.1965-02-27.intelligence
-    c: Katzenbach tells Hoover he has talked with Long, who says he does not want to get into any national security area. Katzenbach later tells the Committee (Dec. 3, 1975) that he would have been concerned by the Subcommittee's demands for national security matters and was declining to give Long such information.
-    n: '[[w.sen-church-final-report-book-ii]], 110. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Tolson and others, memorandum, Mar. 2, 1965; Katzenbach testimony, Dec. 3, 1975 (cited by [[w.sen-church-final-report-book-ii]], 110). The order: after [[cal.1965-02-27.intelligence]], the talk Katzenbach said he would have ([[w.sen-church-final-report-book-ii]], 109–10). Names: Hoover, Katzenbach, Long. Check: the place.'
-    tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:long-edward-v]
+    c: Katzenbach tells Hoover he has talked with Long, who says he does not want to get into any national security area.{2} Katzenbach later tells the Committee (Dec. 3, 1975) that he would have been concerned by the Subcommittee's demands for national security matters and was declining to give Long such information.{3} Counsel Fensterwald has former agents who would take the Fifth Amendment if asked whether mail was opened. Katzenbach wants their names first, and Long promises him a look.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-ii]], 110; [[w.sen-church-final-report-book-iii]], 666–67; [[w.sen-church-final-report-book-iii]], 667 n.544. Made public: the Church Committee''s final report, bk. II, Apr. 1976. Check: the memorandum of Mar. 2 has Katzenbach say he talked to Long "last night". To check: Hoover to Tolson and others, memorandum, Mar. 2, 1965; Katzenbach testimony, Dec. 3, 1975 (cited by [[w.sen-church-final-report-book-ii]], 110). The order: after [[cal.1965-02-27.intelligence]], the talk Katzenbach said he would have ([[w.sen-church-final-report-book-ii]], 109–10). Names: Hoover, Katzenbach, Long, Fensterwald. Check: the place.'
+    src:
+      c: a12f8c22
+      rows:
+        - 'w.sen-church-final-report-book-ii 110: 2, 3'
+        - 'w.sen-church-final-report-book-iii 666–67: 2'
+        - 'w.sen-church-final-report-book-iii 667 n.544: 4'
+    tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:long-edward-v, name:bernard-fensterwald]
   - id: cal.1965-03-03.economy
     when: Mar. 3
     date: '1965-03-03'

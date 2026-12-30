@@ -634,6 +634,15 @@ entries:
       - 1963-07-02T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1963-07-02.intelligence
+    when: July 2
+    date: '1963-07-02'
+    place: new-york-city
+    thread: intelligence
+    also: [soviet-union]
+    c: FBI agents arrest two alleged Soviet illegal agents using the names Robert and Joy Ann Baltch.
+    n: '[[w.sen-church-final-report-book-iii]], 663. Names: Robert Baltch, Joy Ann Baltch. Check: the place of the arrest.'
+    tags: [name:robert-baltch, name:joy-ann-baltch]
   - id: cal.1963-07-03.king
     when: July 3
     date: '1963-07-03'
@@ -3103,8 +3112,13 @@ entries:
     date: '1963-07-11'
     place: washington
     thread: intelligence
-    c: The Commissioner of Internal Revenue writes Myer Feldman of expanding the program to make "10,000 examinations of [tax] exempt organizations of all types including the extremist groups." It never fully materializes.
-    n: '[[w.sen-church-final-report-book-ii]], 168. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from the Commissioner, IRS, to Myer Feldman, July 11, 1963 (cited by [[w.sen-church-final-report-book-ii]], 168 n.10). Names: Caplin, Feldman. Check: the report''s text dates the proposal 1964. Check: the Commissioner''s name; the report does not give it, and Caplin holds the office. Check: the place.'
+    c: The Commissioner of Internal Revenue writes Myer Feldman of expanding the program to make "10,000 examinations of [tax] exempt organizations of all types including the extremist groups." It never fully materializes.{1} His report covers seven right-wing groups and nine finished left-wing audits, one more needing study. Past exempt-organization audits, he writes, rarely produced revenue, each man-year costing some $175,000 of income tax audits, and revoking an ideological group's exemption is complex. Two congressional committees have heard their political activity. The White House, brought up to date in July, shows renewed interest.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 168; [[w.sen-church-final-report-book-iii]], 894, 896–97 & nn.205–6, 209. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from the Commissioner, IRS, to Myer Feldman, July 11, 1963 (cited by [[w.sen-church-final-report-book-ii]], 168 n.10). Names: Caplin, Feldman. Check: the report''s text dates the proposal 1964. Check: the Commissioner''s name; the report does not give it, and Caplin holds the office. Check: the place.'
+    src:
+      c: bad0803f
+      rows:
+        - 'w.sen-church-final-report-book-ii 168: 1'
+        - 'w.sen-church-final-report-book-iii 894, 896–97 & nn.205–6, 209: 2'
     tags: [name:caplin-mortimer-m, name:feldman-myer]
   - id: cal.1963-07-12.civil-rights-bill
     when: July 12
@@ -4168,6 +4182,16 @@ entries:
     c: 'Wallace flies south overnight to the South Carolina Broadcasters Association: the "Negro has not received any ill-treatment in the South"; the bill would take property to appease Negroes who "would still be in Africa" but for whites; Washington, D.C., the nightmare. South Carolina papers carry it, the national press does not.'
     n: '[[w.carter-politics-of-rage-1995]], 161. Check: the place; the speech is dated July 15. To check: Speech of July 15, 1963; *Charleston News and Courier*, July 16, 1963; *Columbia State*, July 16, 1963 (cited by [[w.carter-politics-of-rage-1995]], 161 n.12). Names: Wallace.'
     tags: [name:wallace-george-c, a:place:south-carolina, a:place:washington]
+  - id: cal.1963-07-15.intelligence
+    when: July 15
+    date: '1963-07-15'
+    thread: intelligence
+    also: [soviet-union]
+    follows:
+      - cal.1963-07-02.intelligence
+    c: The Baltches are indicted for espionage.
+    n: '[[w.sen-church-final-report-book-iii]], 663. Names: Robert Baltch, Joy Ann Baltch. Check: the place.'
+    tags: [name:robert-baltch, name:joy-ann-baltch]
   - id: cal.1963-07-16.economy
     when: July 16–17
     date: '1963-07-16'
@@ -7177,6 +7201,17 @@ entries:
       rows:
         - 'w.cq-weekly-report Dec. 6, 1963, 2137: 1, 2'
     tags: [name:huddleston-george-jr]
+  - id: cal.1963-07-23.intelligence-4
+    when: July 23
+    date: '1963-07-23'
+    place: washington
+    thread: intelligence
+    also: [federal-taxes, right-and-the-military]
+    follows:
+      - cal.1963-07-11.intelligence-2
+    c: Kennedy telephones the Commissioner, urging an aggressive program against groups on both sides of center and noting that Congress's hearings are set for Jan. 19, 1964. Within the next month IRS officials meet twice with White House staff and once with the Attorney General.
+    n: '[[w.sen-church-final-report-book-iii]], 894 & nn.207–8. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Handwritten notes on the July 11, 1963 memorandum from the Commissioner to Feldman (cited by [[w.sen-church-final-report-book-iii]], 894 n.207). The order: after [[cal.1963-07-11.intelligence-2]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 894). Names: Kennedy, Caplin, Robert Kennedy. Check: the report does not name the Commissioner; Caplin holds the office.'
+    tags: [name:kennedy-john-f, name:caplin-mortimer-m, name:kennedy-robert-f]
   - id: cal.1963-07-24.opinion-5
     when: July 24
     date: '1963-07-24'
@@ -8892,6 +8927,16 @@ entries:
     c: Delaware State and county officials appeal to the Supreme Court in Sincock v. Terry the April 17 ruling that both houses be apportioned by population, holding the "federal analogy" applies because the three counties were once independent.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2260.'
     tags: [state:de, a:place:delaware]
+  - id: cal.1963-07-26.intelligence
+    when: July 26
+    date: '1963-07-26'
+    place: washington
+    thread: intelligence
+    also: [federal-taxes]
+    follows:
+      - cal.1963-07-23.intelligence-4
+    c: 'An IRS conference plans the new surveys: a list of right- and left-wing groups, first examining right-wing groups exempt under section 501(c)(3), absorbing the cases begun after Kennedy''s remarks, checking files for past allegations bearing on exemption, and adopting an outline for field examinations.'
+    n: '[[w.sen-church-final-report-book-iii]], 894–95 & nn.210–12. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Conference report, Political Action Organizations, July 26, 1963 (cited by [[w.sen-church-final-report-book-iii]], 894 n.210). The order: after [[cal.1963-07-23.intelligence-4]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 894–95). Check: the place.'
   - id: cal.1963-07-27.vietnam-hanoi
     when: July 27
     date: '1963-07-27'
