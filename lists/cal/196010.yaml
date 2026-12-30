@@ -5117,97 +5117,26 @@ entries:
     also: [elections-1960-kennedy, latin-america]
     follows:
       - cal.1960-10-06.elections-1960-kennedy
-    c: 'Cincinnati, the Democratic dinner. Kennedy''s speech on Cuba, "the most glaring failure of American foreign policy today": the Castro revolution''s promises broken, a Communist satellite 90 miles from the coast. He cites the testimony of Ambassadors Gardner and Smith that their warnings were ignored, and finds the administration''s errors fourfold, among them arms to Batista and the end of Spanish-language Voice of America broadcasts. "For the present, Cuba is gone".{2} He speaks too of Batista, and of what he would do about Cuba.{6}'
-    cut_from:
-      '2': '1'
+    c: 'Cincinnati, the Democratic dinner. Kennedy''s speech on Cuba, "the most glaring failure of American foreign policy today": the Castro revolution''s promises broken, a Communist satellite 90 miles from the coast.{5} He cites the testimony of Ambassadors Gardner and Smith that their warnings were ignored, and finds the administration''s errors fourfold, among them arms to Batista and the end of Spanish-language Voice of America broadcasts. "For the present, Cuba is gone".{7} He speaks too of Batista, and of what he would do about Cuba.{6}'
     n: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–16; [[w.buchanan-greatest-comeback]], 8 (Kennedy''s harder line on Cuba); [[w.cq-weekly-report]], Oct. 14, 1960, 1715 (Niven: "last night"). [[w.gellman-president-and-the-apprentice]], 552 ("glaring failure"; the policies that turned the neighbors); [[w.beschloss-crisis-years]], 99, 101; [[w.beschloss-crisis-years]], 99. The order: after [[cal.1960-10-06.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 508–10). The hour: "I want to talk with you tonight" ([[w.communications-freedom-of-communications-part]], 510): the evening. Names: Kennedy, Castro, Batista, Gardner, Smith.'
     src:
       c: d055773a
       rows:
-        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 2'
-        - 'w.communications-freedom-of-communications-part 510–16: 2'
+        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 5, 7'
+        - 'w.communications-freedom-of-communications-part 510–16: 5, 7'
         - 'w.buchanan-greatest-comeback 8: ?'
         - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
         - 'w.gellman-president-and-the-apprentice 552: ?'
-        - 'w.beschloss-crisis-years 99, 101: 2'
+        - 'w.beschloss-crisis-years 99, 101: 5, 7'
         - 'w.beschloss-crisis-years 99: 6'
+        - 'via w.gellman-president-and-the-apprentice 552 n.35: 5'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
     tags: [name:kennedy-john-f, name:castro-fidel, name:batista-y-zaldivar-fulgencio, name:smith-earl-e-t, name:gardner-arthur, state:oh, city:cincinnati, a:place:cincinnati, a:polity:cu]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 468
-            - '2'
-          -
-            - 530
-            - '6'
-        theirs:
-          -
-            - 209
-            - '5'
-          -
-            - 468
-            - '6'
-          -
-            - 630
-            - '3'
-          -
-            - 800
-            - '4'
-        base:
-          -
-            - 468
-            - '2'
-          -
-            - 630
-            - '3'
-          -
-            - 800
-            - '4'
-        from: git merge lists/cal/196010.yaml
-      - field: cut_from
-        ours:
-          '2': '1'
-        theirs:
-          '2': '1'
-          '3': '1'
-          '5': '2'
-          '6': '2'
-        base:
-          '2': '1'
-          '3': '1'
-        from: git merge lists/cal/196010.yaml
-      - field: src
-        ours:
-          c: d055773a
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 2'
-            - 'w.communications-freedom-of-communications-part 510–16: 2'
-            - 'w.buchanan-greatest-comeback 8: ?'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
-            - 'w.gellman-president-and-the-apprentice 552: ?'
-            - 'w.beschloss-crisis-years 99, 101: 2'
-            - 'w.beschloss-crisis-years 99: 6'
-        theirs:
-          c: db6732ad
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 5, 6, 3'
-            - 'w.communications-freedom-of-communications-part 510–16: 5, 6, 3'
-            - 'w.buchanan-greatest-comeback 8: ?'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
-            - 'w.cq-weekly-report Jan. 13, 1961, 34: 3, 4'
-            - 'w.gellman-president-and-the-apprentice 552: ?'
-            - 'via w.gellman-president-and-the-apprentice 552 n.35: 5'
-        base:
-          c: db6732ad
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 2, 3'
-            - 'w.communications-freedom-of-communications-part 510–16: 2, 3'
-            - 'w.buchanan-greatest-comeback 8: ?'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
-            - 'w.cq-weekly-report Jan. 13, 1961, 34: 3, 4'
-            - 'w.gellman-president-and-the-apprentice 552: ?'
-        from: git merge lists/cal/196010.yaml
     time_band: evening
     time_range:
       - 1960-10-06T23:00Z
@@ -8506,56 +8435,18 @@ entries:
         - 'w.peirce-mountain-states-of-america 201–02: 2'
         - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1, 2, 3, 4'
         - 'w.cq-weekly-report Oct. 28, 1960, 1768: 5'
+        - 'via x.1960-10-08.washburn-memo-oct-8: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-09.new-york-times: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-10.new-york-times-oct-10: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-11.new-york-times-oct-11: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-12.new-york-times-oct-12: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-09.washington-post-oct-9: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-10.washington-post-oct-10: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-11.washington-post-oct-11: 1, 2, 3, 4, 5'
+        - 'via x.1960-10-12.washington-post-oct-12: 1, 2, 3, 4, 5'
+        - 'via x.undated.cull-cold-war-usia: 1, 2, 3, 4, 5'
       c: 95453ec2
     tags: [name:nixon-richard-m, name:david-o-mckay, name:benson-ezra-taft, name:kennedy-john-f, a:place:rochester-mn, a:place:la-crosse, a:place:milwaukee, a:place:billings, a:place:salt-lake-city, a:place:denver]
-    conflict:
-      - field: src
-        ours:
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-mary-e-sawyer-auditorium-la-crosse-wi: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-the-remarks-the-vice-president-airport-rochester-mn: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-northern-hotel-street-crowd-billings-mt: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-welton-street-outdoor-rally-denver-co: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/speech-the-vice-president-mormon-tabernacle-salt-lake-city-ut: 1, 2'
-            - 'w.nixon-six-crises 346: 1, 2'
-            - 'w.peirce-mountain-states-of-america 201–02: 2'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1, 2, 3, 4'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1768: 5'
-          c: 95453ec2
-        theirs:
-          c: 95453ec2
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-mary-e-sawyer-auditorium-la-crosse-wi: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-the-remarks-the-vice-president-airport-rochester-mn: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-northern-hotel-street-crowd-billings-mt: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-welton-street-outdoor-rally-denver-co: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/speech-the-vice-president-mormon-tabernacle-salt-lake-city-ut: 1, 2'
-            - 'w.nixon-six-crises 346: 1, 2'
-            - 'w.peirce-mountain-states-of-america 201–02: 2'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1, 2, 3, 4'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1768: 5'
-            - 'via x.1960-10-08.washburn-memo-oct-8: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-09.new-york-times: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-10.new-york-times-oct-10: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-11.new-york-times-oct-11: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-12.new-york-times-oct-12: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-09.washington-post-oct-9: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-10.washington-post-oct-10: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-11.washington-post-oct-11: 1, 2, 3, 4, 5'
-            - 'via x.1960-10-12.washington-post-oct-12: 1, 2, 3, 4, 5'
-            - 'via x.undated.cull-cold-war-usia: 1, 2, 3, 4, 5'
-        base:
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-mary-e-sawyer-auditorium-la-crosse-wi: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-the-remarks-the-vice-president-airport-rochester-mn: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-northern-hotel-street-crowd-billings-mt: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/partial-transcript-remarks-the-vice-president-welton-street-outdoor-rally-denver-co: 1, 2'
-            - 'https://www.presidency.ucsb.edu/documents/speech-the-vice-president-mormon-tabernacle-salt-lake-city-ut: 1, 2'
-            - 'w.nixon-six-crises 346: 1, 2'
-            - 'w.peirce-mountain-states-of-america 201–02: 2'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1, 2, 3, 4'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1768: 5'
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-08.elections-1960-nixon-2
     when: Oct. 8–10
     date: '1960-10-08'
@@ -13062,55 +12953,11 @@ entries:
         - 'via w.gellman-campaign-of-the-century 237 n.28b: 4'
         - 'via w.gellman-campaign-of-the-century 237 n.28c: 4'
         - 'via w.gellman-campaign-of-the-century 237 n.28d: 4'
+        - 'via x.1960-10-15.wp-oct-15-17-1960: 1, 2'
+        - 'via x.1960-10-14.nyt-oct-14-15-17-1960: 1, 2'
+        - 'via x.1960-10-31.time-oct-31-1960: 1, 2'
+        - 'via x.undated.lawrence-six-presidents-too-many-wars-230: 1, 2'
     tags: [name:lodge-henry-cabot, name:potter-i-lee, a:place:north-carolina, a:place:harlem, a:place:virginia]
-    conflict:
-      - field: src
-        ours:
-          c: 1a908f80
-          rows:
-            - 'w.gifford-center-cannot-hold 85: 1, 2'
-            - 'w.gifford-center-cannot-hold 161: 1, 2'
-            - 'via w.gifford-center-cannot-hold 85 n.98b: 1, 2'
-            - 'w.nixon-six-crises 350: 2'
-            - 'w.sorensen-kennedy 215: 1, 2'
-            - 'w.cq-weekly-report Oct. 21, 1960, 1747: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 237: ?'
-            - 'via w.gellman-campaign-of-the-century 237 n.28a: 4'
-            - 'via w.gellman-campaign-of-the-century 237 n.28b: 4'
-            - 'via w.gellman-campaign-of-the-century 237 n.28c: 4'
-            - 'via w.gellman-campaign-of-the-century 237 n.28d: 4'
-        theirs:
-          c: 1a908f80
-          rows:
-            - 'w.gifford-center-cannot-hold 85: 1, 2'
-            - 'w.gifford-center-cannot-hold 161: 1, 2'
-            - 'via w.gifford-center-cannot-hold 85 n.98b: 1, 2'
-            - 'w.nixon-six-crises 350: 2'
-            - 'w.sorensen-kennedy 215: 1, 2'
-            - 'w.cq-weekly-report Oct. 21, 1960, 1747: 1, 3'
-            - 'w.gellman-campaign-of-the-century 237: ?'
-            - 'via w.gellman-campaign-of-the-century 237 n.28a: C'
-            - 'via w.gellman-campaign-of-the-century 237 n.28b: C'
-            - 'via w.gellman-campaign-of-the-century 237 n.28c: C'
-            - 'via w.gellman-campaign-of-the-century 237 n.28d: C'
-            - 'via x.1960-10-15.wp-oct-15-17-1960: 1, 2'
-            - 'via x.1960-10-14.nyt-oct-14-15-17-1960: 1, 2'
-            - 'via x.1960-10-31.time-oct-31-1960: 1, 2'
-            - 'via x.undated.lawrence-six-presidents-too-many-wars-230: 1, 2'
-        base:
-          rows:
-            - 'w.gifford-center-cannot-hold 85: 1, 2'
-            - 'w.gifford-center-cannot-hold 161: 1, 2'
-            - 'via w.gifford-center-cannot-hold 85 n.98b: 1, 2'
-            - 'w.nixon-six-crises 350: 2'
-            - 'w.sorensen-kennedy 215: 1, 2'
-            - 'w.cq-weekly-report Oct. 21, 1960, 1747: 1, 3'
-            - 'w.gellman-campaign-of-the-century 237: ?'
-            - 'via w.gellman-campaign-of-the-century 237 n.28a: C'
-            - 'via w.gellman-campaign-of-the-century 237 n.28b: C'
-            - 'via w.gellman-campaign-of-the-century 237 n.28c: C'
-            - 'via w.gellman-campaign-of-the-century 237 n.28d: C'
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-13.laos-2
     when: Oct. 13
     date: '1960-10-13'
@@ -22255,105 +22102,25 @@ entries:
         - 'w.goodwin-remembering-america 125–26: 1, 3'
         - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
         - 'w.witcover-resurrection-of-richard-nixon 45: 3'
-        - 'w.ambrose-nixon-1987 591: 5, 6'
+        - 'w.ambrose-nixon-1987 591: 5, 9, 10'
         - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
-        - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5, 6'
-        - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 6, 7'
+        - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 5, 9, 10'
+        - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 9, 10, 7'
         - 'w.black-richard-m-nixon 412: ?'
-        - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 6, 7, 8'
-        - 'via w.gellman-president-and-the-apprentice 552 n.35: 7'
-        - 'w.beschloss-crisis-years 28: 1, 2, 3, 5, 6, 7, 8'
-        - 'w.beschloss-crisis-years 101: 1, 2, 3, 5, 6, 7, 8'
+        - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 9, 10, 7, 8'
+        - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 9, 10'
+        - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 9, 10'
+        - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 9, 10'
+        - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 9, 10'
+        - 'via w.gellman-president-and-the-apprentice 552 n.35: 1, 10, 7'
+        - 'w.beschloss-crisis-years 28: 1, 2, 3, 5, 9, 10, 7, 8'
+        - 'w.beschloss-crisis-years 101: 1, 2, 3, 5, 9, 10, 7, 8'
     gloss:
       title: Commentary
       text:
         - 'Schlesinger (1965): "in all probability" Kennedy would have approved the statement issued in his name ([[w.wicker-one-of-us]], 232).'
     tags: [name:kennedy-john-f, name:castro-fidel, name:reston-james, name:lippmann-walter, a:polity:cu, a:place:caribbean, a:polity:ussr, ok:fields-place]
-    conflict:
-      - field: src
-        ours:
-          c: 24cd9bbb
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
-            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
-            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
-            - 'w.nixon-rn 220: 1'
-            - 'w.nixon-six-crises 353–54: 1, 3'
-            - 'via w.nixon-six-crises 353 n.text-b: 3'
-            - 'w.sorensen-kennedy 205: 1, 2, 3'
-            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
-            - 'w.wofford-of-kennedys-and-kings 64: ?'
-            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
-            - 'w.schlesinger-journals 90: 1'
-            - 'w.goodwin-remembering-america 125–26: 1, 3'
-            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
-            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
-            - 'w.ambrose-nixon-1987 591: 5, 6'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
-            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
-            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5, 6'
-            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 6, 7'
-            - 'w.black-richard-m-nixon 412: ?'
-            - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 6, 7, 8'
-            - 'via w.gellman-president-and-the-apprentice 552 n.35: 7'
-            - 'w.beschloss-crisis-years 28: 1, 2, 3, 5, 6, 7, 8'
-            - 'w.beschloss-crisis-years 101: 1, 2, 3, 5, 6, 7, 8'
-        theirs:
-          c: 24cd9bbb
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
-            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
-            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
-            - 'w.nixon-rn 220: 1'
-            - 'w.nixon-six-crises 353–54: 1, 3'
-            - 'via w.nixon-six-crises 353 n.text-b: 3'
-            - 'w.sorensen-kennedy 205: 1, 2, 3'
-            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
-            - 'w.wofford-of-kennedys-and-kings 64: ?'
-            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
-            - 'w.schlesinger-journals 90: 1'
-            - 'w.goodwin-remembering-america 125–26: 1, 3'
-            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
-            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
-            - 'w.ambrose-nixon-1987 591: 5, 9, 10'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
-            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
-            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5, 9, 10'
-            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 9, 10, 7'
-            - 'w.black-richard-m-nixon 412: ?'
-            - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 9, 10, 7, 8'
-            - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 9, 10'
-            - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 9, 10'
-            - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 9, 10'
-            - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 9, 10'
-            - 'via w.gellman-president-and-the-apprentice 552 n.35: 1, 10, 7'
-        base:
-          c: 24cd9bbb
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
-            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
-            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
-            - 'w.nixon-rn 220: 1'
-            - 'w.nixon-six-crises 353–54: 1, 3'
-            - 'via w.nixon-six-crises 353 n.text-b: 3'
-            - 'w.sorensen-kennedy 205: 1, 2, 3'
-            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
-            - 'w.wofford-of-kennedys-and-kings 64: ?'
-            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
-            - 'w.schlesinger-journals 90: 1'
-            - 'w.goodwin-remembering-america 125–26: 1, 3'
-            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
-            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
-            - 'w.ambrose-nixon-1987 591: 5, 6'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
-            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
-            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5, 6'
-            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 6, 7'
-            - 'w.black-richard-m-nixon 412: ?'
-            - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 6, 7, 8'
-            - 'via w.gellman-president-and-the-apprentice 552 n.35: 7'
-        from: git merge lists/cal/196010.yaml
     time_range:
       - 1960-10-20T13:00Z
       - 1960-10-20T21:00Z
@@ -23496,6 +23263,14 @@ entries:
         - 'w.black-richard-m-nixon 413: ?'
         - 'via w.ambrose-nixon-1987 589 n.15: 10'
         - 'w.beschloss-crisis-years 30: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
+        - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
+        - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
+        - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
+        - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
     gloss:
       title: Commentary
       text:
@@ -23508,102 +23283,6 @@ entries:
         - '[[w.gellman-campaign-of-the-century]]: Nixon reflected a year later that too much thought had gone to substance and too little to appearance, and that his reserve was a sign of a larger miscalculation ([[w.nixon-six-crises]], 339; [[w.gellman-campaign-of-the-century]], 216). In retrospect Nixon thought the broadcasts had made Kennedy better known, and that it might have been better to take "what loss of face would have [been] involved" in refusing to debate "in order to avoid the greater risk of giving my opponent the visibility which he needed" ([[w.gellman-campaign-of-the-century]], 216).'
         - 'Gellman (2021): Horace Schwerin, the research firm''s president and Gellman''s father-in-law, found in comparative studies that the more two men appeared together on television the more alike viewers found them; that the debates decided the election, as Kennedy proposed, seems an exaggeration: Kennedy gained by fighting Nixon to a draw, and other factors were far more important ([[w.gellman-campaign-of-the-century]], 216).'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:howe-quincy, name:castro-fidel, name:khrushchev-nikita-s, name:chancellor-john, name:frank-singiser, name:cronkite-walter, name:john-edwards, name:truman-harry-s, a:place:new-york-city, a:polity:us, a:polity:cu, a:place:berlin]
-    conflict:
-      - field: src
-        ours:
-          c: 92e7fca7
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
-            - 'w.kallina-kennedy-v-nixon 130: 4'
-            - 'w.nixon-rn 220–21: 1, 3, 4'
-            - 'w.nixon-six-crises 351: 1'
-            - 'w.nixon-six-crises 353: 3'
-            - 'w.nixon-six-crises 355: 4'
-            - 'w.sorensen-kennedy 205–06: 1, 4'
-            - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 2, 3'
-            - 'w.wofford-of-kennedys-and-kings 64: ?'
-            - 'w.gifford-center-cannot-hold 190: ?'
-            - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: ?'
-            - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
-            - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
-            - 'w.ambrose-nixon-1987 589, 592: 10, 11'
-            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
-            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 3'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1795–1801: 1, 2, 3'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1795, 1797, 1801: 8'
-            - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
-            - 'w.black-richard-m-nixon 413: ?'
-            - 'via w.ambrose-nixon-1987 589 n.15: 10'
-            - 'w.beschloss-crisis-years 30: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
-        theirs:
-          c: 92e7fca7
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
-            - 'w.kallina-kennedy-v-nixon 130: 4'
-            - 'w.nixon-rn 220–21: 1, 3, 4'
-            - 'w.nixon-six-crises 351: 1'
-            - 'w.nixon-six-crises 353: 3'
-            - 'w.nixon-six-crises 355: 4'
-            - 'w.sorensen-kennedy 205–06: 1, 4'
-            - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 2, 3'
-            - 'w.wofford-of-kennedys-and-kings 64: ?'
-            - 'w.gifford-center-cannot-hold 190: ?'
-            - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: ?'
-            - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
-            - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
-            - 'w.ambrose-nixon-1987 589, 592: 10, 11'
-            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
-            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 3'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1795–1801: 1, 2, 3'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1795, 1797, 1801: 8'
-            - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
-            - 'w.black-richard-m-nixon 413: ?'
-            - 'via w.ambrose-nixon-1987 589 n.15: 10'
-            - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
-            - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
-            - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
-            - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
-            - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
-            - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
-            - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
-            - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
-        base:
-          c: 92e7fca7
-          rows:
-            - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
-            - 'w.kallina-kennedy-v-nixon 130: 4'
-            - 'w.nixon-rn 220–21: 1, 3, 4'
-            - 'w.nixon-six-crises 351: 1'
-            - 'w.nixon-six-crises 353: 3'
-            - 'w.nixon-six-crises 355: 4'
-            - 'w.sorensen-kennedy 205–06: 1, 4'
-            - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 2, 3'
-            - 'w.wofford-of-kennedys-and-kings 64: ?'
-            - 'w.gifford-center-cannot-hold 190: ?'
-            - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: ?'
-            - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
-            - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
-            - 'w.ambrose-nixon-1987 589, 592: 10, 11'
-            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
-            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
-            - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 3'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1795–1801: 1, 2, 3'
-            - 'w.cq-weekly-report Oct. 28, 1960, 1795, 1797, 1801: 8'
-            - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
-            - 'w.black-richard-m-nixon 413: ?'
-            - 'via w.ambrose-nixon-1987 589 n.15: 10'
-        from: git merge lists/cal/196010.yaml
     time_zone: America/New_York
   - id: cal.1960-10-21.elections-1960-debates-26
     when: Oct. 21
@@ -32282,52 +31961,10 @@ entries:
         - 'via w.gellman-campaign-of-the-century 244 n.60c: 8'
         - 'via w.gellman-campaign-of-the-century 244 n.60e: 8'
         - 'via w.ambrose-nixon-1987 601 n.48: 2, 3'
+        - 'via x.1960.ppa-1960-61-pp-806-807-815: 9, 10, 7'
+        - 'via x.1960-10-28.eisenhower-speech-oct-28-1960-el-mp16: 9, 10, 7'
+        - 'via x.1960-10-29.wp-and-nyt-oct-29-1960: 9, 10, 7'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f, a:place:pennsylvania, a:place:philadelphia, a:polity:us, a:place:pittsburgh]
-    conflict:
-      - field: src
-        ours:
-          c: 7377a914
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867: 9, 10'
-            - 'w.ambrose-nixon-1987 600: 2, 3'
-            - 'w.cq-weekly-report Nov. 4, 1960, 1835: 4, 5'
-            - 'w.cq-weekly-report Nov. 11, 1960, 1877: date'
-            - 'w.gellman-campaign-of-the-century 243–44: 9, 7, 8'
-            - 'w.black-richard-m-nixon 416: ?'
-            - 'via w.gellman-campaign-of-the-century 244 n.60b: 8'
-            - 'via w.gellman-campaign-of-the-century 244 n.60c: 8'
-            - 'via w.gellman-campaign-of-the-century 244 n.60e: 8'
-            - 'via w.ambrose-nixon-1987 601 n.48: 2, 3'
-        theirs:
-          c: 7377a914
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867: 1'
-            - 'w.ambrose-nixon-1987 600: 2, 3'
-            - 'w.cq-weekly-report Nov. 4, 1960, 1835: 4, 5'
-            - 'w.cq-weekly-report Nov. 11, 1960, 1877: date'
-            - 'w.gellman-campaign-of-the-century 243–44: 1, 7, 8'
-            - 'w.black-richard-m-nixon 416: ?'
-            - 'via w.gellman-campaign-of-the-century 244 n.60b: 8'
-            - 'via w.gellman-campaign-of-the-century 244 n.60c: 8'
-            - 'via w.gellman-campaign-of-the-century 244 n.60e: 8'
-            - 'via w.ambrose-nixon-1987 601 n.48: 2, 3'
-            - 'via x.1960.ppa-1960-61-pp-806-807-815: 1, 7'
-            - 'via x.1960-10-28.eisenhower-speech-oct-28-1960-el-mp16: 1, 7'
-            - 'via x.1960-10-29.wp-and-nyt-oct-29-1960: 1, 7'
-        base:
-          c: 7377a914
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867: 1'
-            - 'w.ambrose-nixon-1987 600: 2, 3'
-            - 'w.cq-weekly-report Nov. 4, 1960, 1835: 4, 5'
-            - 'w.cq-weekly-report Nov. 11, 1960, 1877: date'
-            - 'w.gellman-campaign-of-the-century 243–44: 1, 7, 8'
-            - 'w.black-richard-m-nixon 416: ?'
-            - 'via w.gellman-campaign-of-the-century 244 n.60b: 8'
-            - 'via w.gellman-campaign-of-the-century 244 n.60c: 8'
-            - 'via w.gellman-campaign-of-the-century 244 n.60e: 8'
-            - 'via w.ambrose-nixon-1987 601 n.48: 2, 3'
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-28.oil
     when: Oct. 28
     date: '1960-10-28'
