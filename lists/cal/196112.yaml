@@ -934,7 +934,7 @@ entries:
     follows:
       - cal.1961-11-09.soviet-union
     c: 'Kennedy to Khrushchev, answering the Nov. 9 letter on Germany and Berlin, that of Nov. 10 on Laos and Vietnam already answered: the talk with Adzhubei and *Izvestia*''s printing of the whole interview help understanding; glad of Khrushchev''s health after the congress. Keep the private channel free of propaganda and of labels like "occupation regime" or "free city"; both nations have most to lose from war, and the Soviet program, like his own for health, schools, housing and growth, needs peace. What he leaves aside, and his points on West Berlin and on talks, follow.'
-    n: '[FRUS 1961–63, XIV, doc. 230](https://history.state.gov/historicaldocuments/frus1961-63v14/d230); [FRUS 1961–63, VI, doc. 26](https://history.state.gov/historicaldocuments/frus1961-63v06/d26) (the same letter). Made public: FRUS 1961–63, XIV (1993). Names: Kennedy, Khrushchev, Adzhubei.'
+    n: '[FRUS 1961–63, XIV, doc. 230](https://history.state.gov/historicaldocuments/frus1961-63v14/d230); [FRUS 1961–63, VI, doc. 26](https://history.state.gov/historicaldocuments/frus1961-63v06/d26) (the same letter). [[w.taubman-khrushchev]], 538. Made public: FRUS 1961–63, XIV (1993). Names: Kennedy, Khrushchev, Adzhubei.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:adzhubei-aleksei, a:place:berlin, a:polity:la, a:place:west-berlin]
   - id: cal.1961-12-02.berlin-and-vienna-2
     when: Dec. 2
@@ -6176,8 +6176,16 @@ entries:
     place: london
     thread: britain
     also: [congo]
-    c: 'Bruce to State on Macmillan: a shrewd, close political animal, undisputed in his cabinet, forceful beneath a Victorian languor; unable to mediate with Moscow or lean on old friendship, he will go far to chime with Kennedy. Macmillan''s future hangs on Thursday''s Congo debate; Harold Wilson calls the controversy the most dramatic since Suez; a censure overthrow is unlikely. Told apart: Bruce on Macmillan''s views.'
-    n: '[FRUS 1961–63, XIII, doc. 384](https://history.state.gov/historicaldocuments/frus1961-63v13/d384). Made public: FRUS 1961–63, XIII (1994). Names: Bruce, Macmillan, Kennedy, Wilson.'
+    c: 'Bruce to State on Macmillan: a shrewd, close political animal, undisputed in his cabinet, forceful beneath a Victorian languor;{2} subtle in maneuver, embodying "Edwardian and eighteenth-century England in the grand tradition of the Establishment," with "charm, politeness, dry humor, self-assurance, a vivid sense of history, dignity, and character";{4} unable to mediate with Moscow or lean on old friendship, he will go far to chime with Kennedy. Macmillan''s future hangs on Thursday''s Congo debate; Harold Wilson calls the controversy the most dramatic since Suez; a censure overthrow is unlikely. Told apart: Bruce on Macmillan''s views.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIII, doc. 384](https://history.state.gov/historicaldocuments/frus1961-63v13/d384). [[w.beschloss-crisis-years]], 226–27. Made public: FRUS 1961–63, XIII (1994). Names: Bruce, Macmillan, Kennedy, Wilson.'
+    src:
+      c: eecba4bd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d384: 2, 3'
+        - 'w.beschloss-crisis-years 226–27: 4'
     tags: [name:bruce-david-k-e, name:macmillan-harold, name:kennedy-john-f, name:wilson-harold, a:place:moscow, a:polity:zr, a:place:suez]
   - id: cal.1961-12-12.britain-2
     when: Dec. 12
@@ -6765,7 +6773,7 @@ entries:
     follows:
       - cal.1961-12-02.berlin-and-vienna
     c: 'Khrushchev answers Kennedy''s letter of Dec. 2, privately: glad of the Adzhubei interview and of some of its ideas; the two must live in peaceful coexistence, on reason, the real situation and mutual respect, the only basis for a lasting peace. The letter disappoints him: Kennedy said the exchange should not repeat public argument, yet it brings what he cautioned against; its demands read as conditions, to be accepted without fail, for talks on Germany. Told apart: troops and force; occupation; West Berlin and its future; the real situation; talks; a free city; security.'
-    n: '[FRUS 1961–63, XIV, doc. 240](https://history.state.gov/historicaldocuments/frus1961-63v14/d240); [FRUS 1961–63, VI, doc. 27](https://history.state.gov/historicaldocuments/frus1961-63v06/d27) (the same letter; Bohlen''s covering letter to Thompson calls it a "translation as received from the Russians"). Made public: FRUS 1961–63, XIV (1993). To check: the Russian text, Kennedy Library, National Security Files, USSR, Khrushchev Correspondence (cited by FRUS 1961–63, VI, doc. 27 n.0). See [[cal.1961-11-25.berlin-and-vienna]]. Names: Khrushchev, Kennedy, Adzhubei, Bohlen, Thompson.'
+    n: '[FRUS 1961–63, XIV, doc. 240](https://history.state.gov/historicaldocuments/frus1961-63v14/d240); [FRUS 1961–63, VI, doc. 27](https://history.state.gov/historicaldocuments/frus1961-63v06/d27) (the same letter; Bohlen''s covering letter to Thompson calls it a "translation as received from the Russians"). [[w.taubman-khrushchev]], 539. Made public: FRUS 1961–63, XIV (1993). To check: the Russian text, Kennedy Library, National Security Files, USSR, Khrushchev Correspondence (cited by FRUS 1961–63, VI, doc. 27 n.0). See [[cal.1961-11-25.berlin-and-vienna]]. Names: Khrushchev, Kennedy, Adzhubei, Bohlen, Thompson.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:adzhubei-aleksei, name:bohlen-charles-e, name:thompson-llewellyn-e, a:place:west-berlin]
   - id: cal.1961-12-13.berlin-and-vienna-3
     when: Dec. 13
@@ -7739,9 +7747,11 @@ entries:
     date: '1961-12-14'
     place: moscow
     thread: soviet-union-agriculture
+    also: [soviet-union]
     c: A zonal conference of farm workers of the non-black-earth zone, in Moscow.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 775 (VIII, comments, n.1, the editors'' note). Made public: 2009. To check: RGANI, f. 52, op. 1, dd. 325, 381, 369, 390, 391, 406, 425, 437 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 775). The Presidium had resolved after the Twenty-second Congress to hold zonal conferences on the most pressing tasks of farming. The Minsk conference: [[cal.1961.soviet-union-agriculture]].'
-    tags: [polity:ussr, vis:only:ussr, a:place:moscow]
+    tags: [polity:ussr, vis:only:ussr, a:place:moscow, name:khrushchev-nikita-s]
+    aliases: [cal.1961-12-14.soviet-union-agriculture-2]
   - id: cal.1961-12-14.latin-america
     when: Dec. 14
     date: '1961-12-14'
@@ -14081,6 +14091,13 @@ entries:
     c: Jones calls on Subandrio with the Netherlands answer to the American approach; Subandrio suggests that Jones see Sukarno, who has taken the matter into his own hands.
     n: '[FRUS 1961–63, XXIII, doc. 218](https://history.state.gov/historicaldocuments/frus1961-63v23/d218) n.1. Made public: FRUS 1961–63, XXIII (1994). To check: Jones, telegram 1120, Dec. 25, 1961, Department of State, Central Files, 656.9813/12–2561 (cited by FRUS 1961–63, XXIII, doc. 218 n.1). See [[cal.1961-12-27.west-new-guinea]]. Names: Jones, Subandrio, Sukarno. Check: the place, Jakarta.'
     tags: [name:jones-howard-p, name:subandrio, name:sukarno, a:polity:nl]
+  - id: cal.1961-12-25.soviet-union-2
+    when: By Dec. 25, 1961
+    date: '1961-12-25'
+    thread: soviet-union
+    c: 'Menshikov has been inclined to cable Khrushchev what he wants to hear, as that millions of Americans are out of work and a workers'' revolution is near; after seeing America in 1959 Khrushchev discounts him. One of Menshikov''s own staff calls him "*Nash Durak*," "Our Fool." He often checks Menshikov''s reports from Washington with Thompson: "I wonder if what I''m hearing is true."'
+    n: '[[w.beschloss-crisis-years]], 40, 50. To check: *Newsweek*, Dec. 25, 1961; Shevchenko, *Breaking with Moscow*, 196–97; Beschloss, *Mayday*, 203–4 (cited by [[w.beschloss-crisis-years]], 730). Names: Menshikov, Khrushchev. Check: the day of the remark; the date is *Newsweek*''s.'
+    tags: [name:menshikov-mikhail, name:khrushchev-nikita-s, ok:fields-place]
   - id: cal.1961-12-26.robert-kennedy
     when: Dec. 26
     date: '1961-12-26'
@@ -16238,6 +16255,13 @@ entries:
     c: State tells Goodwin, at Rio, to go to Argentina with provisions requiring a report on Cuba's compliance.
     n: '[FRUS 1961–63, XII, doc. 130](https://history.state.gov/historicaldocuments/frus1961-63v12/d130) nn.1, 3. Made public: FRUS 1961–63, XII (1996). Names: Goodwin.'
     tags: [name:goodwin-richard-n, a:polity:ar, a:polity:cu]
+  - id: cal.1961-12-30.soviet-union-2
+    when: Dec. 30–31
+    date: '1961-12-30'
+    thread: soviet-union
+    c: 'Posters in the Siberian city of Chita read "Down with the Khrushchev dictatorship!" and "You''re a blabbermouth, Khrushchev: Where''s that abundance you promised?"'
+    n: '[[w.taubman-khrushchev]], 516. Made public: [[w.taubman-khrushchev]], 516 (2003). To check: [[w.medvedev-khrushchev]], 166; *Neizvestnaya Rossiya: XX vek*, III (1993), 145 (cited by [[w.taubman-khrushchev]], 516 n.33). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
   - id: cal.1961-12-31.opinion-5
     when: Dec. 31
     date: '1961-12-31'
@@ -17785,6 +17809,15 @@ entries:
     c: Saigon. Nolting, after his talks with Diệm, briefs American correspondents alone at his home, against Anspacher's advice, and gives them the Jorden report well before next morning's release to all the press. Non-American correspondents protest; one returns the report, wanting no more American propaganda from a source that keeps its outlets to its own people.
     n: '[FRUS 1961–63, II, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v02/d5). Made public: FRUS 1961–63, II (1990). Names: Nolting, Diệm, Anspacher. Check: the day, a few weeks before Jan. 4.'
     tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem, name:anspacher-john-m, a:place:saigon]
+  - id: cal.1961-12.berlin-and-vienna-3
+    when: Dec.
+    date: 1961-12
+    place: bogota
+    thread: berlin-and-vienna
+    also: [latin-america-colombia]
+    c: In a speech at Bogotá Kennedy says Communist "failure is etched" in the contrast of a free, prosperous Western Europe with the grim poverty of Communist Eastern Europe, the hunger of China, and "the wall which separates West Berlin from East Berlin."
+    n: '[[w.beschloss-crisis-years]], 282 (footnote). To check: Kennedy, speech at Bogotá, Dec. 1961 (cited by [[w.beschloss-crisis-years]], 282). Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-12.united-nations
     when: Dec., before the 20th
     date: 1961-12

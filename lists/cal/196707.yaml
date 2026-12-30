@@ -19672,6 +19672,22 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 210: 1'
         - 'w.black-richard-m-nixon 501, 500: 2'
     tags: [name:nixon-richard-m, name:warren-weaver-jr, name:rockefeller-nelson, name:percy-charles-h, name:reagan-ronald]
+    conflict:
+      - field: src
+        ours:
+          c: 7f3cc214
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 210: 1'
+            - 'w.black-richard-m-nixon 501, 500: 2'
+        theirs:
+          c: 3f9af44b
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 210: all'
+        base:
+          c: 46cb335f
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 210: all'
+        from: git merge lists/cal/196707.yaml
   - id: cal.1967-07.maryland
     when: July, after six months
     date: 1967-07

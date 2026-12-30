@@ -28,6 +28,46 @@ entries:
       text:
         - 'Black (2007): the prediction of victory reasonably soon was perhaps meant to get the Democrats to favor Johnson over Kennedy, a conjecture that fits Nixon''s devious methods; Nixon had listened to Adenauer and Sato and discounted Chiang. ([[w.black-richard-m-nixon]], 499).'
     tags: [name:nixon-richard-m, name:price-raymond-k-jr, a:polity:prc, a:polity:jp, a:polity:us]
+    conflict:
+      - field: src
+        ours:
+          c: 3be1e9af
+          rows:
+            - 'w.nixon-asia-after-viet-nam reprinted, [FRUS 1969–76, I, doc. 3]: 1'
+            - 'w.jian-maos-china-and-the 245: 1'
+            - 'w.nixon-rn 285: 1'
+            - 'w.khoo-collateral-damage 67: ?'
+            - 'w.chang-friends-and-enemies 283–84: ?'
+            - 'w.buchanan-greatest-comeback 120: 2'
+            - 'w.witcover-resurrection-of-richard-nixon 217: 3'
+            - 'w.ambrose-nixon vol. 2, 115–16: 1, 2, 3'
+            - 'w.aitken-nixon ch. 15 at n.63: ?'
+            - 'w.black-richard-m-nixon 499: ?'
+        theirs:
+          c: 3be1e9af
+          rows:
+            - 'w.nixon-asia-after-viet-nam reprinted, [FRUS 1969–76, I, doc. 3]: 1'
+            - 'w.jian-maos-china-and-the 245: 1'
+            - 'w.nixon-rn 285: 1'
+            - 'w.khoo-collateral-damage 67: ?'
+            - 'w.chang-friends-and-enemies 283–84: ?'
+            - 'w.buchanan-greatest-comeback 120: 2'
+            - 'w.witcover-resurrection-of-richard-nixon 217: 3'
+            - 'w.ambrose-nixon vol. 2, 115–16: 1, 2, 3'
+            - 'w.aitken-nixon ch. 15 at n.63: ?'
+        base:
+          c: 10eff8fa
+          rows:
+            - 'w.nixon-asia-after-viet-nam reprinted, [FRUS 1969–76, I, doc. 3]: 1'
+            - 'w.jian-maos-china-and-the 245: 1'
+            - 'w.nixon-rn 285: 1'
+            - 'w.khoo-collateral-damage 67: ?'
+            - 'w.chang-friends-and-enemies 283–84: ?'
+            - 'w.buchanan-greatest-comeback 120: 2'
+            - 'w.witcover-resurrection-of-richard-nixon 217: 3'
+            - 'w.ambrose-nixon vol. 2, 115–16: 1, 2, 3'
+            - 'w.aitken-nixon ch. 15 at n.63: ?'
+        from: git merge lists/cal/196710.yaml
   - id: cal.1967-10.elections-1968-10
     when: Oct.
     date: 1967-10
@@ -17054,6 +17094,34 @@ entries:
       text:
         - 'Buchanan (2014): inside the Republican party "not even Reagan would be able to outflank us on law and order," which would rank with Vietnam as the decisive issue of 1968 and would propel Wallace''s campaign. ([[w.buchanan-greatest-comeback]], 120).'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j]
+    conflict:
+      - field: src
+        ours:
+          c: 9e3cf96e
+          rows:
+            - 'w.buchanan-greatest-comeback 56, 120: 3, 4'
+            - 'w.witcover-resurrection-of-richard-nixon 217–18: 2'
+            - 'w.ambrose-nixon vol. 2, 125: 3, 4, 2'
+            - 'w.farrell-richard-nixon 331: ?'
+            - 'via x.1967-10.nixon-what-has-happened-readers-digest: 3'
+            - 'w.black-richard-m-nixon 502: ?'
+        theirs:
+          c: 9e3cf96e
+          rows:
+            - 'w.buchanan-greatest-comeback 56, 120: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 217–18: 2'
+            - 'w.ambrose-nixon vol. 2, 125: 1, 2'
+            - 'w.farrell-richard-nixon 331: ?'
+            - 'via x.1967-10.nixon-what-has-happened-readers-digest: A'
+        base:
+          c: 15d81adf
+          rows:
+            - 'w.buchanan-greatest-comeback 56, 120: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 217–18: 2'
+            - 'w.ambrose-nixon vol. 2, 125: 1, 2'
+            - 'w.farrell-richard-nixon 331: ?'
+            - 'via x.1967-10.nixon-what-has-happened-readers-digest: A'
+        from: git merge lists/cal/196710.yaml
   - id: cal.1967-10.elections-1968-nixon-7
     when: Oct.
     date: 1967-10

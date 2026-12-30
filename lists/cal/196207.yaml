@@ -1107,7 +1107,20 @@ entries:
     place: moscow
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
-    c: Moscow.{5} Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail.{6} General Dement'yev, head of the Soviet military mission, raises again the U-2s.{7} He arrived July 2 on a two-week working visit.{2}
+    c: Moscow. Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail. General Dement'yev, head of the Soviet military mission, raises again the U-2s. He arrived July 2 on a two-week working visit. Raúl Castro spends two weeks in Moscow negotiating a five-year treaty on the Soviet forces.
+    cuts:
+      -
+        - 7
+        - '5'
+      -
+        - 129
+        - '6'
+      -
+        - 209
+        - '7'
+      -
+        - 256
+        - '2'
     cut_from:
       '5': '1'
       '6': '1'
@@ -1120,6 +1133,80 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
         - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 6'
     tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow, a:polity:cu]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 7
+            - '5'
+          -
+            - 129
+            - '6'
+          -
+            - 209
+            - '7'
+          -
+            - 256
+            - '2'
+        theirs:
+          -
+            - 209
+            - '1'
+          -
+            - 256
+            - '2'
+          -
+            - 348
+            - '5'
+        base:
+          -
+            - 209
+            - '1'
+          -
+            - 256
+            - '2'
+        from: git merge lists/cal/196207.yaml
+      - field: cut_from
+        ours:
+          '5': '1'
+          '6': '1'
+          '7': '1'
+        theirs:
+          '2': '1'
+          '3': '1'
+          '4': '1'
+        base:
+          '2': '1'
+          '3': '1'
+          '4': '1'
+        from: git merge lists/cal/196207.yaml
+      - field: n
+        ours: 'Memorandum prepared in the Office of Current Intelligence, "Cuban Situation" (July 3, 1962), [FRUS 1961–63, X, doc. 349](https://history.state.gov/historicaldocuments/frus1961-63v10/d349). [[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17). Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
+        theirs: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17). [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
+        base: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17). Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
+        from: git merge lists/cal/196207.yaml
+      - field: src
+        ours:
+          c: d4adc5b0
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 444: 5, 6, 7'
+            - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
+            - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 6'
+        theirs:
+          c: a2344220
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 444: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
+            - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 1'
+            - 'w.taubman-khrushchev 551–52: 1, 2'
+            - 'w.taubman-khrushchev 552: 5'
+        base:
+          c: d4adc5b0
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 444: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
+            - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 1'
+        from: git merge lists/cal/196207.yaml
     time_range:
       - 1962-07-03T06:00Z
       - 1962-07-03T14:00Z
@@ -3845,7 +3932,7 @@ entries:
     also: [cuba, defense]
     part_of: cal.1962-07-06.soviet-union-leadership-2
     c: Besides the order of shipments, the Presidium on Cuba has Pliyev as commander; answers Kennedy and Rusk's Independence Day speeches with criticism; has designs of monuments looked at; and makes the republics answerable for metro, metal and tires. Khrushchev and Brezhnev speak. A draft instruction to Pliyev on using his weapons is, the editors think, then discussed.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 571 (doc. 255, Malin''s notes). [[w.prezidium-tsk-kpss-1954]], I, 1103–04 nn.3–4 (the editors: Pliyev, of the North Caucasus district; the draft instruction, with its terms for nuclear weapons). Made public: [[w.prezidium-tsk-kpss-1954]], I, 571 (2003). Names: Pliyev, Kennedy, Rusk, Khrushchev, Brezhnev.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 571 (doc. 255, Malin''s notes); [[w.taubman-khrushchev]], 548. [[w.prezidium-tsk-kpss-1954]], I, 1103–04 nn.3–4 (the editors: Pliyev, of the North Caucasus district; the draft instruction, with its terms for nuclear weapons). Made public: [[w.prezidium-tsk-kpss-1954]], I, 571 (2003). Names: Pliyev, Kennedy, Rusk, Khrushchev, Brezhnev.'
     tags: [name:pliyev-issa-a, name:kennedy-john-f, name:rusk-dean, name:khrushchev-nikita-s, name:brezhnev-leonid, vis:only:ussr, a:polity:cu]
   - id: cal.1962-07-06.testing
     when: July 6
@@ -4570,16 +4657,18 @@ entries:
     date: '1962-07-07'
     thread: missile-crisis-anadyr
     also: [soviet-union]
-    c: 'Khrushchev with eight of his military advisers, after meeting Raúl Castro, reportedly: "So it is impossible to move these forces to Cuba secretly."{1} The SA-2s to go up first, before the ballistic missiles.{2} The Presidium names General Pliyev commander of the forces in Cuba.{3}'
-    n: '[[w.fursenko-one-hell-of-a]], 192–93. To check: *Na Krayu Propasti*, 61 (cited by [[w.fursenko-one-hell-of-a]], 192 n.35, n.36, 193 n.42). [[w.fursenko-one-hell-of-a]], 192, has Khrushchev "reportedly" say it. See [[cal.1962-07.missile-crisis]]. Names: Khrushchev, Raúl Castro.'
+    c: 'Khrushchev with eight of his military advisers, after meeting Raúl Castro, reportedly: "So it is impossible to move these forces to Cuba secretly."{1} The SA-2s to go up first, before the ballistic missiles.{2} The Presidium names General Pliyev commander of the forces in Cuba.{3} Malinovsky approved the plan July 4 and Khrushchev on July 7, for 50,874 men. Khrushchev and Malinovsky pass over the General Staff''s first choice, Lt. Gen. Dankevich, for Pliyev.{4}'
+    n: '[[w.fursenko-one-hell-of-a]], 192–93; [[w.taubman-khrushchev]], 547, 551, 554; [[w.taubman-khrushchev]], 547. To check: *Na Krayu Propasti*, 61 (cited by [[w.fursenko-one-hell-of-a]], 192 n.35, n.36, 193 n.42). [[w.fursenko-one-hell-of-a]], 192, has Khrushchev "reportedly" say it. See [[cal.1962-07.missile-crisis]]. Names: Khrushchev, Raúl Castro.'
     src:
-      c: b0621e79
+      c: 01a5db9c
       rows:
         - 'w.fursenko-one-hell-of-a 192–93: 1, 2, 3'
         - 'via w.fursenko-one-hell-of-a 192 n.35: 1'
         - 'via w.fursenko-one-hell-of-a 192 n.36: 2'
         - 'via w.fursenko-one-hell-of-a 193 n.42a: 3'
         - 'via w.fursenko-one-hell-of-a 193 n.42b: 3'
+        - 'w.taubman-khrushchev 547, 551, 554: 1, 2, 3'
+        - 'w.taubman-khrushchev 547: 4'
     tags: [name:khrushchev-nikita-s, name:castro-raul, vis:only:ussr, a:polity:cu]
     time_range:
       - 1962-07-07T06:00Z
@@ -4964,11 +5053,12 @@ entries:
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
     c: Moscow. Raúl Castro with Khrushchev, the second talk.
-    n: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed). Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07-03.missile-crisis-anadyr]]. Names: Raúl Castro, Khrushchev.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.taubman-khrushchev]], 552. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07-03.missile-crisis-anadyr]]. Names: Raúl Castro, Khrushchev.'
     src:
       c: 9f60b3ed
       rows:
         - 'w.fursenko-khrushchevs-cold-war 444: all'
+        - 'w.taubman-khrushchev 552: all'
     tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow]
     time_range:
       - 1962-07-08T06:00Z
@@ -11116,7 +11206,7 @@ entries:
     date: '1962-07-18'
     thread: latin-america-peru
     c: Peru's army takes power after a disputed election. Relations and aid suspended; restored in August.
-    n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12), docs; [420](https://history.state.gov/historicaldocuments/frus1961-63v12/d420), [426](https://history.state.gov/historicaldocuments/frus1961-63v12/d426). To check: [[w.rabe-most-dangerous-area-in]]. See [[cal.1961-03-13.latin-america]].'
+    n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12), docs. [420](https://history.state.gov/historicaldocuments/frus1961-63v12/d420), [426](https://history.state.gov/historicaldocuments/frus1961-63v12/d426). To check: [[w.rabe-most-dangerous-area-in]]. See [[cal.1961-03-13.latin-america]].'
     tags: [a:polity:pe]
     short: the coup in Peru
   - id: cal.1962-07-18.legislatures-mi
@@ -14706,7 +14796,7 @@ entries:
     thread: vietnam
     also: [vietnam-force-levels]
     c: 'Honolulu.{1} McNamara orders plans for the advisers'' withdrawal by the end of 1965.{2} Harkins: "There is no doubt we are on the winning side"; the Viet Cong''s military potential will be gone a year after the South''s forces are fully operational; some 16,000 advisers.{3} His goal, South Vietnamese forces able to do without American support within three years; military assistance, $101.4 million in fiscal 1961, $177 million in 1962 and $179.4 million in 1963, to be cut early.{4}'
-    n: '[FRUS vol. 2](https://history.state.gov/historicaldocuments/frus1961-63v02), doc; [248](https://history.state.gov/historicaldocuments/frus1961-63v02/d248). [[w.gibbons-u-s-government-and]], II, 125 (Honolulu, July 23; the planning for a reduction ordered); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277; [[w.schulimson-joint-chiefs-of-staff]], 249–51; [[w.futrell-united-states-air-force]], 147 (the conference, July 23); [[w.mcnamara-in-retrospect]], ch. 2 at nn.23, 25 (Harkins: "There is no doubt we are on the winning side"; the Viet Cong''s military potential gone a year after the South''s forces are fully operational; planning for withdrawal on three years; some 16,000 advisers). [[w.selverstone-kennedy-withdrawal]], 78–82, 87 (the sixth conference; the three-year plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277 (military assistance $101.4 million in fiscal 1961, $177 million in 1962, $179.4 million in 1963); [[w.schlesinger-robert-kennedy-and-his]], 709 (in July 1962 Kennedy instructs McNamara to start planning for the phased withdrawal of American military personnel, the target date the end of 1965; the military produces an acceptable plan in May 1963; no day, not Honolulu); [[w.guan-vietnamese-communists-relations-with]], 228 (COMUSMACV to McNamara: "tremendous progress" in six months, the Communists in the South to be eliminated in about a year); [[w.mcnamara-in-retrospect]], ch. 2 at nn.23, 25. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277; [[w.ddf-1962]], II, no. 27, 94 n.3 (the conference of American mission chiefs in Thailand and South Vietnam). To check: [[w.newman-jfk-and-vietnam]]; [[w.kaiser-american-tragedy]]; the Joint Chiefs to McNamara, JCSM-617-62, Aug. 13, 1962, McNamara to the Chiefs, Aug. 23, 1962, ISA files, and "SecDef Honolulu Decisions of July 1962," *United States-Vietnam Relations*, bk. 3, IV; [[w.pentagon-papers]], II, 164 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 228 n.112). B. 4, 4 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277 n.64). Check: Gibbons, II, 125, gives the goal as 1,500 men, the MAAG''s headquarters, by fiscal 1968 (from *Pentagon Papers*, Gravel ed., II, 160); FRUS, II, doc. 248, three years to bring the Viet Cong under control. See [[cal.1961-01-28.vietnam]]. Names: McNamara, Harkins.'
+    n: '[FRUS vol. 2](https://history.state.gov/historicaldocuments/frus1961-63v02), doc. [248](https://history.state.gov/historicaldocuments/frus1961-63v02/d248). [[w.gibbons-u-s-government-and]], II, 125 (Honolulu, July 23; the planning for a reduction ordered); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277; [[w.schulimson-joint-chiefs-of-staff]], 249–51; [[w.futrell-united-states-air-force]], 147 (the conference, July 23); [[w.mcnamara-in-retrospect]], ch. 2 at nn.23, 25 (Harkins: "There is no doubt we are on the winning side"; the Viet Cong''s military potential gone a year after the South''s forces are fully operational; planning for withdrawal on three years; some 16,000 advisers). [[w.selverstone-kennedy-withdrawal]], 78–82, 87 (the sixth conference; the three-year plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277 (military assistance $101.4 million in fiscal 1961, $177 million in 1962, $179.4 million in 1963); [[w.schlesinger-robert-kennedy-and-his]], 709 (in July 1962 Kennedy instructs McNamara to start planning for the phased withdrawal of American military personnel, the target date the end of 1965; the military produces an acceptable plan in May 1963; no day, not Honolulu); [[w.guan-vietnamese-communists-relations-with]], 228 (COMUSMACV to McNamara: "tremendous progress" in six months, the Communists in the South to be eliminated in about a year); [[w.mcnamara-in-retrospect]], ch. 2 at nn.23, 25. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277; [[w.ddf-1962]], II, no. 27, 94 n.3 (the conference of American mission chiefs in Thailand and South Vietnam). To check: [[w.newman-jfk-and-vietnam]]; [[w.kaiser-american-tragedy]]; the Joint Chiefs to McNamara, JCSM-617-62, Aug. 13, 1962, McNamara to the Chiefs, Aug. 23, 1962, ISA files, and "SecDef Honolulu Decisions of July 1962," *United States-Vietnam Relations*, bk. 3, IV; [[w.pentagon-papers]], II, 164 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 228 n.112). B. 4, 4 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277 n.64). Check: Gibbons, II, 125, gives the goal as 1,500 men, the MAAG''s headquarters, by fiscal 1968 (from *Pentagon Papers*, Gravel ed., II, 160); FRUS, II, doc. 248, three years to bring the Viet Cong under control. See [[cal.1961-01-28.vietnam]]. Names: McNamara, Harkins.'
     src:
       c: 60a1bd8c
       rows:
@@ -16081,7 +16171,7 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, testing]
     c: 'Khrushchev with Thompson, about to leave his post, five hours, from his office to the dacha. No hope of a test ban: "he did not think the Pentagon wanted it."{1} Berlin a matter of Soviet prestige, to be settled very soon; should matters come to a head before or after the elections of Nov. 6?{2} He wants to "help him." Thompson: determined, "deeply troubled."{3}'
-    n: 'FRUS 1961–63, XV, docs. [87](https://history.state.gov/historicaldocuments/frus1961-63v15/d87), [88](https://history.state.gov/historicaldocuments/frus1961-63v15/d88) (Thompson''s reports, July 25–26). [[w.fursenko-khrushchevs-cold-war]], 447; [[w.ddf-1962]], II, no. 41, 116 n.3 (two talks of two hours, office and dacha). Check: [[w.ddf-1962]], II, 116 n.3, gives two talks of two hours each, office and dacha. See [[cal.1962-07-17.berlin-and-vienna]]. Names: Khrushchev, Thompson, Kennedy.'
+    n: 'FRUS 1961–63, XV, docs. [87](https://history.state.gov/historicaldocuments/frus1961-63v15/d87), [88](https://history.state.gov/historicaldocuments/frus1961-63v15/d88) (Thompson''s reports, July 25–26). [[w.fursenko-khrushchevs-cold-war]], 447; [[w.ddf-1962]], II, no. 41, 116 n.3 (two talks of two hours, office and dacha). [[w.taubman-khrushchev]], 539. Check: [[w.ddf-1962]], II, 116 n.3, gives two talks of two hours each, office and dacha. Check: Taubman, [[w.taubman-khrushchev]], 539, dates the farewell July 26. See [[cal.1962-07-17.berlin-and-vienna]]. Names: Khrushchev, Thompson, Kennedy.'
     src:
       c: a81385e6
       rows:
@@ -16089,6 +16179,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 447: 1, 2, 3'
         - 'via w.fursenko-khrushchevs-cold-war 447 n.28: 2'
         - 'w.ddf-1962 II, no. 41, 116 n.3: ?'
+        - 'w.taubman-khrushchev 539: 1, 2, 3'
     tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:kennedy-john-f, a:place:berlin]
     time_range:
       - 1962-07-25T06:00Z
@@ -17260,6 +17351,14 @@ entries:
     c: 'Lombardi shows no readiness to compromise: at stake are the principle and survival of arms control; assembly means every stage; a purely legal view will not do; another reading could make the Council think Bonn means to slip out of control. He rejects German visits to subassembly works instead of checks: he must have the right of control.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 312, 1385–86. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.europe-and-the-alliance-6]]. Names: Lombardi.'
     tags: [name:l-lombardi, a:place:bonn]
+  - id: cal.1962-07-26.missile-crisis
+    when: July 26
+    date: '1962-07-26'
+    thread: missile-crisis
+    also: [cuba]
+    c: '*Maria Ulyanova* reaches Cuba, nine more ships following in four days. Equipment moves by night to bases from eleven ports, the troops in civilian clothes under radio silence; lacking passwords, some captains refuse to change ports.'
+    n: '[[w.taubman-khrushchev]], 550. To check: Gribkov and Smith, [[w.gribkov-operation-anadyr]], 26–57 (cited by [[w.taubman-khrushchev]], 551 n.66).'
+    tags: [ok:fields-place]
   - id: cal.1962-07-26.mali
     when: July 26
     date: '1962-07-26'
@@ -19930,6 +20029,15 @@ entries:
     c: California. Brown spends four days hiking, fishing and swimming in Kings Canyon National Park, with a side trip to the General Sherman tree.
     n: '[[w.rarick-california-rising]], 236 and n. 22. To check: "Brown Hikes, Works in the Woods," San Francisco Chronicle, July 31, 1962, 2 (cited by [[w.rarick-california-rising]], 236 n.22). Names: Brown. Check: the days.'
     tags: [state:ca, name:brown-edmund-g, a:place:california]
+  - id: cal.1962-07.missile-crisis-2
+    when: July, mid-
+    date: 1962-07
+    at: before 1962-07-21
+    thread: missile-crisis
+    also: [cuba]
+    c: '*Maria Ulyanova* sails for Cabañas, the first of 85 passenger ships and freighters making about 150 round trips in Operation Anadyr over three months; troops travel as "agricultural advisers", learning their destination from sealed envelopes opened at sea.'
+    n: '[[w.taubman-khrushchev]], 549–50. To check: Gribkov and Smith, [[w.gribkov-operation-anadyr]], 26–57 (cited by [[w.taubman-khrushchev]], 551 n.66); Fursenko and Naftali, [[w.fursenko-one-hell-of-a]], 191–93 (cited by [[w.taubman-khrushchev]], 551 n.66); N. S. Leonov, *Likholetye* (Troubled years) (1997), 58 (cited by [[w.taubman-khrushchev]], 551 n.66).'
+    tags: [ok:fields-place]
   - id: cal.1962-07.intelligence
     when: July
     date: 1962-07

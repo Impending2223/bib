@@ -14514,6 +14514,14 @@ entries:
     c: Filing closes in Michigan.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:mi, ok:fields-place, a:place:michigan]
+  - id: cal.1964-06-16.soviet-union-leadership
+    when: June 16
+    date: '1964-06-16'
+    thread: soviet-union-leadership
+    also: [sweden, denmark, norway]
+    c: Back from Egypt since May 25, Khrushchev leaves for Scandinavia, a trip he later says had no "particular political significance," made chiefly from embarrassment at a long delay in rescheduling; Adzhubei recalls "something sad" about it.
+    n: '[[w.taubman-khrushchev]], 611. To check: [[w.khrushchev-khrushchev-remembers-1974]], 515–27 (cited by [[w.taubman-khrushchev]], 612 n.147). Names: Khrushchev, Adzhubei.'
+    tags: [name:adzhubei-aleksei, name:khrushchev-nikita-s]
   - id: cal.1964-06-16.testing
     when: June 16
     date: '1964-06-16'
@@ -22381,6 +22389,37 @@ entries:
         - 'via w.ambrose-nixon II, 52 n.31: 4'
         - 'w.wicker-one-of-us 275: ?'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, a:place:montauk, name:unger-sherman-e, name:finch-robert-h, name:miller-william-e]
+    conflict:
+      - field: src
+        ours:
+          c: 9d1258e2
+          rows:
+            - 'w.hess-republican-establishment 170: 3, 4, 5'
+            - 'w.white-making-of-the-president-1969 48: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 95–96: 3, 4, 5, 2'
+            - 'w.ambrose-nixon vol. 2, 51: 3, 4, 5, 2'
+            - 'w.ambrose-nixon vol. 2, 52: 3, 4, 5, 2'
+            - 'via w.ambrose-nixon II, 52 n.31: 4'
+            - 'w.wicker-one-of-us 275: ?'
+        theirs:
+          c: 9d1258e2
+          rows:
+            - 'w.hess-republican-establishment 170: 1'
+            - 'w.white-making-of-the-president-1969 48: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 95–96: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 51: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 52: 1, 2'
+            - 'via w.ambrose-nixon II, 52 n.31: B, C'
+        base:
+          c: 09f998ea
+          rows:
+            - 'w.hess-republican-establishment 170: 1'
+            - 'w.white-making-of-the-president-1969 48: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 95–96: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 51: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 52: 1, 2'
+            - 'via w.ambrose-nixon II, 52 n.31: B, C'
+        from: git merge lists/cal/196406.yaml
   - id: cal.1964-06.cyprus
     when: June, after the 26th
     date: 1964-06
@@ -24261,6 +24300,35 @@ entries:
         - 'w.gellman-president-and-the-apprentice 424: all'
         - 'via w.gellman-president-and-the-apprentice 424 n.87: all'
     tags: [name:eisenhower-dwight-d, name:howard-young, name:john-moaney, name:dolores-moaney, ok:fields-at, a:place:wisconsin]
+  - id: cal.1964-06.soviet-union-leadership
+    when: June
+    date: 1964-06
+    place: stockholm
+    thread: soviet-union-leadership
+    also: [sweden]
+    follows:
+      - cal.1964-06-16.soviet-union-leadership
+    c: Oddly distracted on entering Stockholm harbor, where Soviet protocol officers have insisted on a twenty-one-gun salute the Swedes had not planned, Khrushchev asks "What are they firing at?" and walks off to his cabin before the cannon stop; his speeches in Scandinavia lack fire and energy.
+    n: '[[w.taubman-khrushchev]], 611. Made public: [[w.taubman-khrushchev]], 611 (2003). To check: [[w.khrushchev-khrushchev-remembers-1974]], 515–27 (cited by [[w.taubman-khrushchev]], 612 n.147). The order: after [[cal.1964-06-16.soviet-union-leadership]], the printed order ([[w.taubman-khrushchev]], 611). Names: Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1964-06.soviet-union-leadership-2
+    when: June
+    date: 1964-06
+    place: copenhagen
+    thread: soviet-union-leadership
+    also: [denmark]
+    c: In Denmark Nina Khrushcheva breaks the champagne bottle to launch a ship; Khrushchev recounts to the king the hunting of the Soviet regions, and briefs Queen Ingrid and Princess Margrethe on Soviet theater, music and ballet; he later recalls its agricultural "miracles" as long-standing accomplishments elsewhere.
+    n: '[[w.taubman-khrushchev]], 612. Made public: [[w.taubman-khrushchev]], 612 (2003). To check: [[w.khrushchev-khrushchev-remembers-1974]], 515–27; "O vizite v Daniyu", *Diplomatichesky vestnik*, nos. 7–8 (Apr. 1994), 71; Khrushchev memoirs, *Voprosy istorii*, no. 2 (1994), 77–90 (cited by [[w.taubman-khrushchev]], 612 nn.147, 148, 149). Names: Khrushchev, Nina Khrushcheva, Ingrid, Margrethe. Check: the day.'
+    tags: [name:khrushchev-nikita-s, name:khrushcheva, name:princess-margrethe-of-denmark, name:queen-ingrid]
+  - id: cal.1964-06.soviet-union-leadership-3
+    when: June
+    date: 1964-06
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: Khrushchev tries to have three Lysenko followers elected to the Academy of Sciences; after Sakharov, Tamm and others indict Lysenkoism as false science and accuse one of denouncing the geneticist Vavilov, who died in the gulag, that nominee is rejected.
+    n: '[[w.taubman-khrushchev]], 616–17. To check: Soyfer, *Lysenko*, 255–80; Zhores Medvedev, *The Rise and Fall of T. D. Lysenko*, 197–220 (cited by [[w.taubman-khrushchev]], 617 n.168). Names: Khrushchev, Sakharov, Tamm, Lysenko. Check: the year: the book says "In June" after the April 1963 prizes.'
+    tags: [name:igor-tamm, name:khrushchev-nikita-s, name:lysenko, name:sakharov-andrei-d]
   - id: cal.1964-06.italy
     when: June
     date: 1964-06

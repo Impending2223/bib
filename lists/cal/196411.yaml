@@ -11631,6 +11631,27 @@ entries:
       - 'Nixon (1978), in *RN*: a copy of the memorandum also went to John Foster Dulles, technically Secretary of State until Apr. 22, 1959; and he doubts that any single factor decided so close an election ([[w.pfeiffer-official-history-of-the]], III, 242 n.*, 272).'
     tags: [name:nixon-richard-m, name:castro-fidel, name:herter-christian-a, name:eisenhower-dwight-d, name:dulles-allen-w, ok:fields-place, name:kennedy-john-f, a:polity:cu]
     aliases: [cal.1964-11.cuba-bay-of-pigs, cal.1964-11.republican-party-9]
+    conflict:
+      - field: src
+        ours:
+          c: 27d766c3
+          rows:
+            - 'w.pfeiffer-official-history-of-the III, 241–43, 242 n.1: ?'
+            - 'w.ambrose-nixon vol. 2, 49: all'
+            - 'via w.ambrose-nixon II, 50 n.23: 2'
+        theirs:
+          c: 27d766c3
+          rows:
+            - 'w.pfeiffer-official-history-of-the III, 241–43, 242 n.1: ?'
+            - 'w.ambrose-nixon vol. 2, 49: all'
+            - 'via w.ambrose-nixon II, 50 n.23: A'
+        base:
+          c: 9a8260b8
+          rows:
+            - 'w.pfeiffer-official-history-of-the III, 241–43, 242 n.1: ?'
+            - 'w.ambrose-nixon vol. 2, 49: all'
+            - 'via w.ambrose-nixon II, 50 n.23: A'
+        from: git merge lists/cal/196411.yaml
   - id: cal.1964-11.cuba-bay-of-pigs-3
     when: Nov.
     date: 1964-11
@@ -11976,6 +11997,27 @@ entries:
       text:
         - 'Witcover (1970): the theme obliged Nixon to soften a combative image; talk of a "new Nixon" was heard more and more after the Goldwater defeat and into 1965 and 1966 ([[w.witcover-resurrection-of-richard-nixon]], 106).'
     tags: [name:nixon-richard-m, name:romney-george-w]
+    conflict:
+      - field: src
+        ours:
+          c: 8e81fb5d
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 105–6: all'
+            - 'w.ambrose-nixon vol. 2, 57: all'
+            - 'via w.ambrose-nixon II, 57 n.40: 2'
+        theirs:
+          c: 8e81fb5d
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 105–6: all'
+            - 'w.ambrose-nixon vol. 2, 57: all'
+            - 'via w.ambrose-nixon II, 57 n.40: A'
+        base:
+          c: b0f6d51e
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 105–6: all'
+            - 'w.ambrose-nixon vol. 2, 57: all'
+            - 'via w.ambrose-nixon II, 57 n.40: A'
+        from: git merge lists/cal/196411.yaml
   - id: cal.1964-11.republican-party-13
     when: Nov.
     date: 1964-11

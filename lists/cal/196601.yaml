@@ -8209,6 +8209,27 @@ entries:
         - 'w.black-richard-m-nixon 485–86: 3, 4'
         - 'via w.black-richard-m-nixon 486 n.42: 4'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-at, name:mcnamara-robert-s, name:rusk-dean, name:richard-burton, name:elizabeth-taylor]
+    conflict:
+      - field: src
+        ours:
+          c: 88a5799c
+          rows:
+            - 'w.aitken-nixon ch. 15 at n.47: 1'
+            - 'w.black-richard-m-nixon 485–86: 3, 4'
+            - 'via w.black-richard-m-nixon 486 n.42: 4'
+        theirs:
+          c: 88a5799c
+          rows:
+            - 'w.aitken-nixon ch. 15 at n.47: 1'
+            - 'w.black-richard-m-nixon 485–86: 2'
+            - 'via w.black-richard-m-nixon 486 n.42: E'
+        base:
+          c: e56500b1
+          rows:
+            - 'w.aitken-nixon ch. 15 at n.47: 1'
+            - 'w.black-richard-m-nixon 485–86: 2'
+            - 'via w.black-richard-m-nixon 486 n.42: E'
+        from: git merge lists/cal/196601.yaml
   - id: cal.1966.elections-1968-nixon-40
     when: 1966, early
     date: '1966'
@@ -8517,6 +8538,31 @@ entries:
     c: Birdsall tells Rostow directly that Nasser desperately needed a food loan and the U.S. should grant it, a view several passing businessmen had also carried; his contact with Nasser came through Siddiqui of ALCO Products and Ali Hafiz of Egypt's National Assembly.
     n: 'Rostow to Johnson, May 26, 1967, [FRUS 1964–68, XIX, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v19/d78) ("late last year"; no other record found). Made public: FRUS 1964–68, XIX (2004). See [[cal.1966-10-12.egypt]]. Names: Birdsall, Walt Rostow, Nasser, Siddiqui, Ali Hafiz. Check: the day.'
     tags: [name:james-birdsall, name:rostow-walt-w, name:nasser-gamal-abdel, name:siddiqui, name:ali-hafiz, a:polity:uar]
+  - id: cal.1966.soviet-union-leadership-9
+    when: '1966'
+    date: '1966'
+    thread: soviet-union-leadership
+    also: [soviet-union-culture]
+    c: Khrushchev in retirement condemns the arrest and imprisonment of the writers Sinyavsky and Daniel.
+    n: '[[w.taubman-khrushchev]], 631. To check: N. S. Khrushchev, *Khrushchev Remembers: The Glasnost Tapes* (1990), 203 (cited by [[w.taubman-khrushchev]], 631 n.32). Names: Khrushchev, Sinyavsky, Daniel.'
+    tags: [name:khrushchev-nikita-s, name:sinyavsky, name:yuli-daniel]
+  - id: cal.1966.soviet-union-leadership-10
+    when: '1966'
+    date: '1966'
+    thread: soviet-union-leadership
+    also: [soviet-union-publishing]
+    c: His family begins urging Khrushchev, recovered from the pancreatic illness, to write his memoirs, and weekend guests ask whether he is. He, already reminiscing about the war and Stalin's last years, resists at first, having himself refused a KGB proposal to stop Marshal Zhukov writing and knowing the furor his own could raise; ambition and guilt prevail.
+    n: '[[w.taubman-khrushchev]], 631. Names: Khrushchev, Zhukov.'
+    tags: [name:khrushchev-nikita-s, name:zhukov-georgii-konstantinovich]
+  - id: cal.1966.soviet-union-leadership-11
+    when: '1966'
+    date: '1966'
+    at: after 1966-08-01
+    thread: soviet-union-leadership
+    also: [soviet-union-publishing]
+    c: Khrushchev rejects Lev Petrov's edited transcripts ("too much Petrov") and finds Nina Khrushcheva's four-finger typing too slow; he refuses to ask the Central Committee for a typist, and Sergei finds one at his design bureau and edits the typist's pages. The dictation eventually runs to about 250 hours and 3,500 pages of transcript.
+    n: '[[w.taubman-khrushchev]], 632. To check: Adzhubei, *Krusheniye illyuzy* (The collapse of illusions), 320 (cited by [[w.taubman-khrushchev]], 632 n.35); [[w.khrushchev-khrushchev-on-khrushchev]], 235 (cited by [[w.taubman-khrushchev]], 632 n.36). See [[cal.1966-08.soviet-union-leadership-2]]. Names: Khrushchev, Lev Petrov, Nina Khrushcheva, Sergei Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:khrushcheva, name:lev-petrov, name:sergei-khrushchev]
   - id: cal.1966.war-opposition
     when: '1966'
     date: '1966'

@@ -4925,6 +4925,28 @@ entries:
         - 'Wicker (1991): the waiting strategy was ill-conceived; Nixon, like most national reporters and liberal Republicans, missed the power of the conservative army taking the nonprimary States for Goldwater, their eyes on the primaries ([[w.wicker-one-of-us]], 271–72).'
         - 'Wicker (1991): Nixon went anywhere for any Republican, and preached a party unity he fully expected the Goldwater-Rockefeller struggle to tear apart ([[w.wicker-one-of-us]], 271).'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson]
+    conflict:
+      - field: src
+        ours:
+          c: 06a34d94
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 69: 3, 4, 6, 7, 8, 9'
+            - 'w.ambrose-nixon vol. 2, 39: 3, 4, 6, 7, 8, 9'
+            - 'via w.ambrose-nixon II, 39 n.2: 4, 7, 8'
+            - 'w.wicker-one-of-us 270–71: 10'
+        theirs:
+          c: cf538438
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 69: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 39: 1, 2'
+            - 'via w.ambrose-nixon II, 39 n.2: B, D, E'
+        base:
+          c: 620c39e6
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 69: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 39: 1, 2'
+            - 'via w.ambrose-nixon II, 39 n.2: B, D, E'
+        from: git merge lists/cal/196401.yaml
   - id: cal.1964-01-09.france
     when: Jan. 9
     date: '1964-01-09'
@@ -23331,6 +23353,27 @@ entries:
         - 'w.ambrose-nixon vol. 2, 39: 3, 4, 2'
         - 'via w.ambrose-nixon II, 40 n.3: 3'
     tags: [name:nixon-richard-m, a:place:new-york-city, a:place:new-hampshire, a:place:salisbury, a:place:north-carolina, a:place:philadelphia, a:place:washington, a:polity:cu, a:place:cincinnati, a:place:miami-beach, a:place:peoria, a:place:minneapolis, a:place:kansas]
+    conflict:
+      - field: src
+        ours:
+          c: de2c8273
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 71: 3, 4, 2'
+            - 'w.ambrose-nixon vol. 2, 39: 3, 4, 2'
+            - 'via w.ambrose-nixon II, 40 n.3: 3'
+        theirs:
+          c: de2c8273
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 71: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 39: 1, 2'
+            - 'via w.ambrose-nixon II, 40 n.3: A'
+        base:
+          c: c0cfdb55
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 71: 1, 2'
+            - 'w.ambrose-nixon vol. 2, 39: 1, 2'
+            - 'via w.ambrose-nixon II, 40 n.3: A'
+        from: git merge lists/cal/196401.yaml
   - id: cal.1964.goldwater
     when: '1964'
     date: '1964'
@@ -25346,6 +25389,94 @@ entries:
     c: The Romanian leadership in effect wrecks the holding of a meeting of the Warsaw Treaty's Political Consultative Committee; by the mid-1960s its sabotage has paralyzed the body.
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1139 n.5 (the editors'' note). Made public: 2003.'
     tags: [polity:ro, ok:fields-place]
+  - id: cal.1964.soviet-union-leadership-4
+    when: 1964, autumn
+    date: '1964'
+    at: after 1964-10-15
+    thread: soviet-union-leadership
+    c: Khrushchev is ordered to give up both the Lenin Hills residence and his dacha, for a dacha at Petrovo-Dalneye and a five-room apartment at 19 Starokonyushenny Lane, built for Central Committee employees; he agrees at once, indifferent, Sergei recalls, to where and how he will live.
+    n: '[[w.taubman-khrushchev]], 623. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 190 (cited by [[w.taubman-khrushchev]], 623 n.8). Names: Khrushchev, Sergei Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, ok:fields-place]
+  - id: cal.1964.soviet-union-leadership-5
+    when: 1964, autumn
+    date: '1964'
+    at: after 1964-10-15
+    thread: soviet-union-leadership
+    c: Khrushchev walks the dacha grounds, mostly alone and silent, repeating that nobody needs him and his life is meaningless, at times in tears. Bezzubik calls it the consequence of shock, sits and talks with him for hours and prescribes sleeping pills and tranquilizers; a grandson tells his headmaster that "Grandfather cries."
+    n: '[[w.taubman-khrushchev]], 623–24. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 195 (cited by [[w.taubman-khrushchev]], 623 n.9); [[w.medvedev-khrushchev]], 249 (cited by [[w.taubman-khrushchev]], 623 n.10); Taubman''s interview with A. G. Deshkant (cited by [[w.taubman-khrushchev]], 624 n.11). Names: Khrushchev, Bezzubik.'
+    gloss:
+      - 'The family cook, asked years later: "He sat and cried. He sat and cried." ([[w.taubman-khrushchev]], 624).'
+    tags: [name:khrushchev-nikita-s, name:vladimir-bezzubik]
+  - id: cal.1964.soviet-union-leadership-6
+    when: '1964'
+    date: '1964'
+    place: belovezhskaya-pushcha
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: Fifteen months after their quarrel Khrushchev quarrels with Mazurov again at the same retreat over Byelorussia's economic problems; back in Moscow he says he did not like the way Mazurov behaved, that his proposals will not stand up to criticism and that they will have to think about replacing him.
+    n: '[[w.taubman-khrushchev]], 587 n.41. Made public: [[w.taubman-khrushchev]], 587 (2003). To check: [[w.khrushchev-khrushchev-on-khrushchev]], 49–50 (cited by [[w.taubman-khrushchev]], 587 n.41). Names: Khrushchev, Mazurov. Check: the date: fifteen months after the first quarrel.'
+    tags: [name:khrushchev-nikita-s, name:mazurov-kirill-t]
+  - id: cal.1964.soviet-union-leadership-7
+    when: '1964'
+    date: '1964'
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: By Sergei Khrushchev's later account his father, failing to see what is wrong, grows nervous and angry, quarrels and looks for culprits, beginning to sense that the system does not work, yet unable to change his beliefs.
+    n: '[[w.taubman-khrushchev]], 608. Made public: [[w.taubman-khrushchev]], 608 (2003). To check: [[w.khrushchev-nikita-khrushchev-and-the]], 700–01 (cited by [[w.taubman-khrushchev]], 608 n.129). Names: Khrushchev, Sergei Khrushchev. Check: the date: the book sets it in 1964, without a day.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev]
+  - id: cal.1964.soviet-union-leadership-8
+    when: '1964'
+    date: '1964'
+    thread: soviet-union-leadership
+    c: By Mikoyan's account Khrushchev keeps talking before everyone of enlarging the Presidium with young people, which reminds his colleagues of Stalin in 1952 and makes them fear ouster, creating enemies "without even noticing."
+    n: '[[w.taubman-khrushchev]], 614. Made public: [[w.taubman-khrushchev]], 614 (2003). To check: A. I. Mikoyan, *Tak bylo*, 602 (cited by [[w.taubman-khrushchev]], 614 n.157). Names: Khrushchev, Mikoyan, Stalin. Check: the date: no day is given.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:stalin-joseph]
+  - id: cal.1964.soviet-union-leadership-13
+    when: 1964, summer
+    date: '1964'
+    at: after 1964-06-01
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: On a dacha terrace over the Moscow River, when Khrushchev grumbles that Lysenko is unfairly treated, Rada defends fruit-fly research and with Sergei rejects the denial of the gene; Khrushchev flares up and tells them not to darken his door again if they persist, and, by Sergo Mikoyan's account, stamps, pounds the table and shouts "Shut up!" at his daughter.
+    n: '[[w.taubman-khrushchev]], 617. Made public: [[w.taubman-khrushchev]], 617 (2003). To check: [[w.khrushchev-khrushchev-on-khrushchev]], 44–45; William Taubman, interview with Sergo Mikoyan, May 2000 (cited by [[w.taubman-khrushchev]], 617 n.170). Names: Khrushchev, Rada Adzhubei, Sergei Khrushchev, Sergo Mikoyan, Lysenko. Check: the date: the book sets it before the July plenum.'
+    tags: [name:khrushchev-nikita-s, name:lysenko, name:rada-adzhubei, name:sergei-khrushchev, name:sergo-mikoyan, ok:fields-place]
+  - id: cal.1964.soviet-union-leadership-9
+    when: '1964'
+    date: '1964'
+    thread: soviet-union-leadership
+    c: Khrushchev is away from Moscow, at home or abroad, some 170 days in 1963 and 150 in the first nine and a half months of 1964. With almost everyone against him he spends ever less time in the capital, his travels barren of results.
+    n: '[[w.taubman-khrushchev]], 582; [[w.taubman-khrushchev]], 617. To check: Polyansky, "Takovy, tovarishchi, fakty", 116 (cited by [[w.taubman-khrushchev]], 617 n.171). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1964.soviet-union-leadership-11
+    when: 1964, summer
+    date: '1964'
+    at: after 1964-06-01
+    thread: soviet-union-leadership
+    c: Shevchenko sees Khrushchev explode at his wife, Nina Petrovna.
+    n: '[[w.taubman-khrushchev]], 618. Made public: [[w.taubman-khrushchev]], 618 (2003). To check: William Taubman, interview with Andrei Shevchenko, Aug. 1993; L. N. Yefremov, "Kak snimali Khrushcheva", 47–48 (cited by [[w.taubman-khrushchev]], 618 n.175). Names: Khrushchev, Nina Khrushcheva, Shevchenko. Check: the day.'
+    tags: [name:a-s-shevchenko, name:khrushchev-nikita-s, name:khrushcheva]
+  - id: cal.1964.soviet-union-leadership-10
+    when: '1964'
+    date: '1964'
+    place: moscow
+    thread: soviet-union-leadership
+    c: In the last months someone at a Presidium session questions a proposal of Khrushchev's and he loses his temper in a torrent of curses; after an informal Presidium lunch with two old pensioners from his Donbas days, at which he talks endlessly of the mines, Brezhnev, Podgorny and Kirilenko complain that "the old man is falling back into his childhood."
+    n: '[[w.taubman-khrushchev]], 618 n.175. Made public: [[w.taubman-khrushchev]], 618 (2003). To check: L. N. Yefremov, "Kak snimali Khrushcheva", 47–48 (cited by [[w.taubman-khrushchev]], 618 n.175). Names: Khrushchev, Brezhnev, Podgorny, Kirilenko. Check: the date.'
+    tags: [name:brezhnev-leonid, name:khrushchev-nikita-s, name:kirilenko-andrei-p, name:podgorny-nikolai-v]
+  - id: cal.1964.soviet-union-leadership-12
+    when: '1964'
+    date: '1964'
+    thread: soviet-union-leadership
+    c: Khrushchev's flirtation with radical economic reforms and a new constitution pointing toward changes Gorbachev later adopted stalls.
+    n: '[[w.taubman-khrushchev]], 582. Made public: [[w.taubman-khrushchev]], 582 (2003). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1964.soviet-union-ideology-2
+    when: '1964'
+    date: '1964'
+    thread: soviet-union-ideology
+    also: [soviet-union-leadership]
+    c: By his ouster a full third of the province party committees have not carried out the split, which the Central Committee Secretariat he chairs has found ways to thwart.
+    n: '[[w.taubman-khrushchev]], 587. Made public: [[w.taubman-khrushchev]], 587 (2003). Check: the day.'
   - id: cal.1964-01.latin-america-haiti
     when: Jan.
     date: 1964-01

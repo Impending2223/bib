@@ -4461,6 +4461,24 @@ entries:
         - 'w.ambrose-nixon vol. 2, 40: all'
         - 'via w.ambrose-nixon II, 40 n.4: 3'
     tags: [name:nixon-richard-m, a:place:new-hampshire, a:place:oregon]
+    conflict:
+      - field: src
+        ours:
+          c: a133dce5
+          rows:
+            - 'w.ambrose-nixon vol. 2, 40: all'
+            - 'via w.ambrose-nixon II, 40 n.4: 3'
+        theirs:
+          c: a133dce5
+          rows:
+            - 'w.ambrose-nixon vol. 2, 40: all'
+            - 'via w.ambrose-nixon II, 40 n.4: D, E'
+        base:
+          c: 1b234a0c
+          rows:
+            - 'w.ambrose-nixon vol. 2, 40: all'
+            - 'via w.ambrose-nixon II, 40 n.4: D, E'
+        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03-06.amendments-2
     when: By Mar. 6
     date: '1964-03-06'
@@ -7520,6 +7538,33 @@ entries:
         - 'w.ambrose-nixon vol. 2, 41: 3, 4, 2'
         - 'via w.ambrose-nixon II, 41 n.6: 3'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:goldwater-barry-m, a:place:new-hampshire, a:place:newark]
+    conflict:
+      - field: src
+        ours:
+          c: 541f739d
+          rows:
+            - 'w.perlstein-before-the-storm 298: 3, 4'
+            - 'via w.perlstein-before-the-storm 298 n.3: 3, 4'
+            - 'w.witcover-resurrection-of-richard-nixon 75: 2'
+            - 'w.ambrose-nixon vol. 2, 41: 3, 4, 2'
+            - 'via w.ambrose-nixon II, 41 n.6: 3'
+        theirs:
+          c: 541f739d
+          rows:
+            - 'w.perlstein-before-the-storm 298: 1'
+            - 'via w.perlstein-before-the-storm 298 n.3: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 75: 2'
+            - 'w.ambrose-nixon vol. 2, 41: 1, 2'
+            - 'via w.ambrose-nixon II, 41 n.6: A'
+        base:
+          c: '84949062'
+          rows:
+            - 'w.perlstein-before-the-storm 298: 1'
+            - 'via w.perlstein-before-the-storm 298 n.3: 1'
+            - 'w.witcover-resurrection-of-richard-nixon 75: 2'
+            - 'w.ambrose-nixon vol. 2, 41: 1, 2'
+            - 'via w.ambrose-nixon II, 41 n.6: A'
+        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03-11.succession
     when: Mar. 11
     date: '1964-03-11'
@@ -20827,6 +20872,15 @@ entries:
     c: Saigon. McNamara's party carries "Annex A", an analysis of direct U.S. military action against North Vietnam; Lodge gives McNamara and McNaughton comments on it, and McNaughton later revises it.
     n: '[FRUS 1964–68, I, doc. 108](https://history.state.gov/historicaldocuments/frus1964-68v01/d108). Made public: FRUS 1964–68, I (1992). Names: McNamara, Lodge, McNaughton. Check: the day; Bundy dates it to the visit of McNamara''s mission.'
     tags: [name:mcnamara-robert-s, name:lodge-henry-cabot, name:mcnaughton-john-t, a:place:saigon, a:polity:drv]
+  - id: cal.1964-03.soviet-union-leadership
+    when: Mar., early
+    date: 1964-03
+    at: before 1964-03-10
+    place: moscow
+    thread: soviet-union-leadership
+    c: Brezhnev and Podgorny begin approaching Presidium members about removing Khrushchev.
+    n: '[[w.taubman-khrushchev]], 615. Made public: [[w.taubman-khrushchev]], 615 (2003). To check: [[w.shelest-da-ne-sudimy-budete]], 173–93 (cited by [[w.taubman-khrushchev]], 615 n.161). Names: Brezhnev, Podgorny, Khrushchev.'
+    tags: [name:brezhnev-leonid, name:khrushchev-nikita-s, name:podgorny-nikolai-v]
   - id: cal.1964-03.japan-and-korea-normalization
     when: Mar.
     date: 1964-03

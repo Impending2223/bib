@@ -68,14 +68,15 @@ entries:
     thread: transition-and-staff-cabinet
     follows:
       - cal.1960-12-01.transition-and-staff-2
-    c: 'Lovett with the President-elect, by Clifford''s account: offered State, Defense or the Treasury, he declines again.{1} Lovett to lunch at Georgetown, by Schlesinger''s journal.{2}'
-    n: '[[w.clifford-counsel-to-the-president-2]], 338; [[w.schlesinger-journals]], 95 (the journal of Dec. 1: the drive from the Senate office to Georgetown, a drink at the house; "In due course Bob Lovett came in for lunch"); [[w.schlesinger-thousand-days-1965]], 129–31. See [[cal.1960-12-01.transition-and-staff-2]]. Names: Lovett, Kennedy, Schlesinger.'
+    c: 'Lovett with the President-elect, by Clifford''s account: offered State, Defense or the Treasury, he declines again.{1} Lovett to lunch at Georgetown, by Schlesinger''s journal.{2} They talk at Kennedy''s N Street house of State, and of Rusk.{4}'
+    n: '[[w.clifford-counsel-to-the-president-2]], 338; [[w.schlesinger-journals]], 95 (the journal of Dec. 1: the drive from the Senate office to Georgetown, a drink at the house; "In due course Bob Lovett came in for lunch"); [[w.schlesinger-thousand-days-1965]], 129–31; [[w.beschloss-crisis-years]], 74. See [[cal.1960-12-01.transition-and-staff-2]]. Names: Lovett, Kennedy, Schlesinger.'
     src:
-      c: eca5c8f7
+      c: 0b5eaa19
       rows:
         - 'w.clifford-counsel-to-the-president-2 338: 1'
         - 'w.schlesinger-journals 95: 2'
         - 'w.schlesinger-thousand-days-1965 129–31: 2'
+        - 'w.beschloss-crisis-years 74: 1, 2, 4'
     tags: [name:lovett-robert-a, name:kennedy-john-f, name:schlesinger-arthur-m-jr]
     time_range:
       - 1960-12-01T17:00Z
@@ -83,6 +84,15 @@ entries:
     time_band: workday midday
     time_zone: America/New_York
     range_basis: record
+  - id: cal.1960-12-01.transition-and-staff-cabinet-6
+    when: Dec. 1
+    date: '1960-12-01'
+    place: washington
+    thread: transition-and-staff-cabinet
+    part_of: cal.1960-12-01.transition-and-staff-cabinet
+    c: 'Before lunch at his N Street house Kennedy tells aides that Roosevelt was glad to get Stimson, a New York Republican. Lovett, pleading ill health, refuses State, Defense and the Treasury, and names Acheson for State; Kennedy shakes his head, meaning to make foreign policy himself. Lovett: "Do you want a Secretary of State or do you really want an Under Secretary?" Kennedy laughs: "Well, I guess I want an Under Secretary." Lovett calls Rusk "perfect"; Kennedy asks for "all the information you can" on him.'
+    n: '[[w.beschloss-crisis-years]], 74. Names: Kennedy, Lovett, Acheson, Rusk, Stimson.'
+    tags: [name:kennedy-john-f, name:lovett-robert-a, name:acheson-dean-g, name:rusk-dean, name:henry-stimson]
   - id: cal.1960-12-01.transition-and-staff-3
     when: Dec. 1
     date: '1960-12-01'
@@ -2652,15 +2662,16 @@ entries:
     date: '1960-12-04'
     place: williamsburg-va
     thread: transition-and-staff-cabinet
-    c: 'Williamsburg, Va. The Rockefeller Foundation''s trustees in session, Lovett, McCloy, Bowles, Bunche and Rusk among them. Rusk called out to the telephone: the President-elect asks him to Washington.{1}'
-    n: '[[w.schlesinger-thousand-days-1965]], 141, by Schlesinger''s account; [[w.wofford-of-kennedys-and-kings]], 83 (four days after Kennedy''s breakfast with Bowles; Rusk''s note to Bowles and Bowles''s answer: "He''s going to ask you to become Secretary of State"). [[w.rusk-as-i-saw-it-1990]], 201–02. Made public: [[w.schlesinger-thousand-days-1965]] (1965). See [[cal.1960-12-01.transition-and-staff]]. Names: Lovett, McCloy, Bowles, Bunche, Rusk, Kennedy.'
+    c: 'Williamsburg, Va. The Rockefeller Foundation''s trustees in session, Lovett, McCloy, Bowles, Bunche and Rusk among them. Rusk called out to the telephone: the President-elect asks him to Washington.{1} Rusk is called out for a message from Sargent Shriver and, he says later, thinks it a military aide; he asks Bowles, "What in hell does he want to see me about?" Bowles: "He wants to make you Secretary of State."{2}'
+    n: '[[w.schlesinger-thousand-days-1965]], 141, by Schlesinger''s account; [[w.wofford-of-kennedys-and-kings]], 83 (four days after Kennedy''s breakfast with Bowles; Rusk''s note to Bowles and Bowles''s answer: "He''s going to ask you to become Secretary of State"); [[w.beschloss-crisis-years]], 75. [[w.rusk-as-i-saw-it-1990]], 201–02. Made public: [[w.schlesinger-thousand-days-1965]] (1965). Check: Beschloss, 75, puts the Williamsburg board meeting and the message on Wednesday, Dec. 7, not Dec. 4. See [[cal.1960-12-01.transition-and-staff]]. Names: Lovett, McCloy, Bowles, Bunche, Rusk, Kennedy.'
     src:
-      c: 9b29241c
+      c: 201d5f88
       rows:
         - 'w.schlesinger-thousand-days-1965 141: 1'
         - 'w.rusk-as-i-saw-it-1990 201–02: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.wofford-of-kennedys-and-kings 83: 1'
+        - 'w.beschloss-crisis-years 75: 1, 2'
     tags: [name:lovett-robert-a, name:mccloy-john-j, name:bowles-chester, name:bunche-ralph-j, name:rusk-dean, name:kennedy-john-f, a:place:williamsburg-va, a:place:washington]
     time_range:
       - 1960-12-04T14:00Z
@@ -3713,12 +3724,13 @@ entries:
     thread: laos
     also: [soviet-union]
     c: 'Vientiane airport. Abramov announces the Soviet airlift of petroleum: "The Soviet Government and people always accord assistance to their friends who find themselves in danger." Some of the planes just back from carrying aid to Lumumba''s forces.'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 333. To check: Jacques Nevard, "Soviet Says U.S. Fans War in Laos," [*New York Times*, Dec. 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/12/06/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 333 n.38). See [[cal.1960-12-05.laos]]. Names: Abramov.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 333; [[w.beschloss-crisis-years]], 86. To check: Jacques Nevard, "Soviet Says U.S. Fans War in Laos," [*New York Times*, Dec. 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/12/06/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 333 n.38). See [[cal.1960-12-05.laos]]. Names: Abramov.'
     src:
       c: 261f436e
       rows:
         - 'w.fursenko-khrushchevs-cold-war 333: all'
         - 'via w.fursenko-khrushchevs-cold-war 333 n.38: all'
+        - 'w.beschloss-crisis-years 86: all'
     tags: [name:abramov-aleksandr-n, place:vientiane, a:place:vientiane]
   - id: cal.1960-12-06.china-leadership
     when: Dec. 6
@@ -4686,7 +4698,7 @@ entries:
     place: moscow
     thread: soviet-union
     c: The statement of the conference of 81 Communist and workers' parties at Moscow is issued, and *Pravda* prints it.
-    n: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v05/d16), n.1 (the "81-Party Statement of December 6"; text in *World Marxist Review*, December 1960, vol. 3, no. 12; an extract in RIIA, *Documents on International Affairs, 1960*, 222 ff.). [[w.akten-zur-auswartigen-politik]], no. 10, 65 n.8. [[w.aapd-1961]], no. 170, 760 n.23. [[w.prezidium-tsk-kpss-1954]], I, 1163 n.4 (*Pravda*). To check: the statement. See [[cal.1960-11.soviet-union]].'
+    n: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v05/d16), n.1 (the "81-Party Statement of December 6"; text in *World Marxist Review*, December 1960, vol. 3, no. 12; an extract in RIIA, *Documents on International Affairs, 1960*, 222 ff.). [[w.akten-zur-auswartigen-politik]], no. 10, 65 n.8. [[w.aapd-1961]], no. 170, 760 n.23. [[w.prezidium-tsk-kpss-1954]], I, 1163 n.4 (*Pravda*); [[w.beschloss-crisis-years]], 43. To check: the statement. See [[cal.1960-11.soviet-union]].'
     tags: [a:place:moscow]
   - id: cal.1960-12-06.law-of-the-sea
     when: Dec. 6
@@ -4956,13 +4968,21 @@ entries:
     date: '1960-12-07'
     place: washington
     thread: transition-and-staff-cabinet
+    follows:
+      - cal.1960-12-07.transition-and-staff-cabinet-3
     c: Georgetown, the night. Rusk dines at Bowles's house and asks him in detail about Kennedy.
-    n: '[[w.schlesinger-thousand-days-1965]], 141. They meet the next morning: [[cal.1960-12-08.transition-and-staff]]. Names: Rusk, Bowles, Kennedy.'
+    n: '[[w.schlesinger-thousand-days-1965]], 141; [[w.beschloss-crisis-years]], 75. They meet the next morning: [[cal.1960-12-08.transition-and-staff]]. The order: after [[cal.1960-12-07.transition-and-staff-cabinet-3]], Lovett tells Rusk before that night''s dinner ([[w.beschloss-crisis-years]], 75). Names: Rusk, Bowles, Kennedy.'
     src:
       c: 9641ce47
       rows:
         - 'w.schlesinger-thousand-days-1965 141: all'
+        - 'w.beschloss-crisis-years 75: all'
     tags: [name:rusk-dean, name:bowles-chester, name:kennedy-john-f]
+    time_range:
+      - 1960-12-08T00:00Z
+      - 1960-12-08T03:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1960-12-07.china-leadership
     when: Dec. 7
     date: '1960-12-07'
@@ -5811,6 +5831,16 @@ entries:
     c: 'Hagerty: the naval vessels and aircraft ordered Nov. 7 to patrol the Caribbean against "Communist directed" attacks, at Guatemala''s and Nicaragua''s request, are ordered back to normal operations, both countries saying the emergency has passed.'
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Hagerty. Check: the place.'
     tags: [name:hagerty-james-c, ok:fields-place, a:place:caribbean, a:polity:gt, a:polity:ni]
+  - id: cal.1960-12-07.transition-and-staff-cabinet-3
+    when: Dec. 7
+    date: '1960-12-07'
+    place: williamsburg-va
+    thread: transition-and-staff-cabinet
+    follows:
+      - cal.1960-12-04.transition-and-staff-cabinet
+    c: 'Williamsburg, Va. Lovett, tipped off by the President-elect, tells Rusk that his breakfast with Kennedy next morning is an audition: "I spoiled his sleep for that night and probably digestion as well," Lovett says later.'
+    n: '[[w.beschloss-crisis-years]], 75. To check: Lovett, oral history; Bowles, oral history; Bowles, Promises to Keep, 299–302 (cited by [[w.beschloss-crisis-years]], 75). Names: Lovett, Rusk, Kennedy. Check: Beschloss dates the Rockefeller Foundation meeting Wednesday, Dec. 7; Schlesinger, Dec. 4.'
+    tags: [name:lovett-robert-a, name:rusk-dean, name:kennedy-john-f]
   - id: cal.1960-12-08.laos
     when: Dec. 8–9
     date: '1960-12-08'
@@ -5883,15 +5913,16 @@ entries:
     when: Dec. 8
     date: '1960-12-08'
     thread: transition-and-staff-cabinet
-    c: Rusk and Kennedy meet for the first time. Kennedy speaks of Rusk's *Foreign Affairs* article, "The President," and not of the post;{1} Rusk leaves thinking it came to nothing.{2}
-    n: '[[w.schlesinger-thousand-days-1965]], 140–41; [[w.sorensen-kennedy]], 252, 271 (the first meeting; the article). [[w.rusk-as-i-saw-it-1990]], 202. See [[cal.1960-12-01.transition-and-staff]]. Names: Rusk, Kennedy. Check: Rusk has the meeting at Kennedy''s house in Georgetown the day after the call to Williamsburg, two hours on Bruce, Lovett and Fulbright, Stevenson brushed aside (202). Check: Sorensen has Kennedy call Rusk the next day to say the job was his (271).'
+    c: 'Rusk and Kennedy meet for the first time. Kennedy speaks of Rusk''s *Foreign Affairs* article, "The President," and not of the post;{1} Rusk leaves thinking it came to nothing.{2} Kennedy asks what kind of man would make a good Secretary; Rusk answers that loyalty to the President matters most, finds him vaguely unsure of himself and is not charmed by the papers on the floor. By Bowles''s recollection Rusk then calls it "a complete dud": "Kennedy and I simply found it impossible to communicate."{3}'
+    n: '[[w.schlesinger-thousand-days-1965]], 140–41; [[w.sorensen-kennedy]], 252, 271 (the first meeting; the article); [[w.beschloss-crisis-years]], 75. [[w.rusk-as-i-saw-it-1990]], 202. See [[cal.1960-12-01.transition-and-staff]]. Names: Rusk, Kennedy. Check: Rusk has the meeting at Kennedy''s house in Georgetown the day after the call to Williamsburg, two hours on Bruce, Lovett and Fulbright, Stevenson brushed aside (202). Check: Sorensen has Kennedy call Rusk the next day to say the job was his (271).'
     src:
-      c: 5cd99b1d
+      c: 8e05965c
       rows:
         - 'w.schlesinger-thousand-days-1965 141: 1, 2'
         - 'w.rusk-as-i-saw-it-1990 202: 1, 2'
         - 'w.sorensen-kennedy 252, 271: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+        - 'w.beschloss-crisis-years 75: 1, 2, 3'
     tags: [name:rusk-dean, name:kennedy-john-f]
     time_range:
       - 1960-12-08T14:00Z
@@ -6739,6 +6770,14 @@ entries:
     c: 'Phillip E. Jones of the U.S. Beet Sugar Association, to the National Beet Growers Federation at Yakima: the beet industry needs at least 50,000 more tons of quota a year just to keep its acreage, more to let in new growers; large expansion needs new factories at $13 to $15 million each and a permanent quota increase. The factories now running can about handle that increase.'
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 129. Names: Jones.'
     tags: [name:phillip-e-jones, state:wa, a:place:yakima]
+  - id: cal.1960-12-08.soviet-union-3
+    when: By Dec. 8
+    date: '1960-12-08'
+    thread: soviet-union
+    also: [press]
+    c: The *Reporter* quotes a Soviet journal on Kennedy as a straddler, a "young millionaire who promises everything to everyone," of "flexible if not to say unprincipled position," siding now with Big Labor, now with Big Business, "bourgeois political leaders—conservatives and liberals alike" calling him "their man."
+    n: '[[w.beschloss-crisis-years]], 33. To check: *Reporter*, Dec. 8, 1960 (cited by [[w.beschloss-crisis-years]], 729). Names: Kennedy. Check: the journal and the day it wrote.'
+    tags: [name:kennedy-john-f]
   - id: cal.1960-12-09.middle-east-dimona
     when: Dec. 9
     date: '1960-12-09'
@@ -6806,15 +6845,16 @@ entries:
     when: Dec. 9
     date: '1960-12-09'
     thread: transition-and-staff-cabinet
-    c: Kennedy offers Rusk the State Department, the day after their first meeting.{1}
-    n: '[[w.schlesinger-thousand-days-1965]], 141. [[w.rusk-as-i-saw-it-1990]], 202. See [[cal.1960-12-08.transition-and-staff]]. Names: Kennedy, Rusk. Check: Robert Kennedy''s memorandum of Feb. 9, 1961 ([[w.schlesinger-robert-kennedy-and-his]], 223) has his brother ready on the Friday before the choice to take Bruce, turned to Rusk by Lovett that day at Robert Kennedy''s urging, and calling Rusk "the following day" to come to Florida.'
+    c: 'Kennedy offers Rusk the State Department, the day after their first meeting.{1} Rusk recalls that the call "came as a complete surprise": "Now, wait a minute," he answers, there is much to talk about; Kennedy: "Come on down to Palm Beach."{2}'
+    n: '[[w.schlesinger-thousand-days-1965]], 141; [[w.beschloss-crisis-years]], 76. [[w.rusk-as-i-saw-it-1990]], 202. See [[cal.1960-12-08.transition-and-staff]]. Names: Kennedy, Rusk. Check: Robert Kennedy''s memorandum of Feb. 9, 1961 ([[w.schlesinger-robert-kennedy-and-his]], 223) has his brother ready on the Friday before the choice to take Bruce, turned to Rusk by Lovett that day at Robert Kennedy''s urging, and calling Rusk "the following day" to come to Florida.'
     src:
-      c: 60ab0640
+      c: 800d0643
       rows:
         - 'w.schlesinger-thousand-days-1965 141: 1'
         - 'w.rusk-as-i-saw-it-1990 202: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
-    tags: [name:kennedy-john-f, name:rusk-dean]
+        - 'w.beschloss-crisis-years 76: 1, 2'
+    tags: [name:kennedy-john-f, name:rusk-dean, ok:fields-place]
     time_range:
       - 1960-12-09T14:00Z
       - 1960-12-09T22:00Z
@@ -8196,16 +8236,17 @@ entries:
     also: [press]
     follows:
       - cal.1960-12-10.transition-and-staff-cabinet-3
-    c: Palm Beach. Rusk arrives; at Kennedy's feet the *Washington Post*, its headline naming him Secretary of State, leaked by Kennedy to Philip Graham, its publisher. With Rusk in the room, Kennedy telephones Stevenson and offers him the UN; Stevenson accepts, to serve under Rusk.
-    n: '[[w.reeves-president-kennedy]], 25–26; [[w.odonnell-johnny-we-hardly-knew]], 270 (the *Washington Post*''s front-page headline of Rusk''s appointment before Kennedy''s announcement; Salinger found that Kennedy had told Graham "last night" and had not told him not to use it; not Palm Beach or Stevenson); [[w.salinger-with-kennedy]], 60–61 (the *Post*''s page-one banner on Rusk; Kennedy had talked of it with Graham the night before and not told him to hold it; not the place, Rusk''s arrival or Stevenson). Check: Kennedy, at the Palm Beach news conference of Dec. 12, has Stevenson accepting the night of Dec. 11 ([[w.cq-weekly-report]], Dec. 16, 1960, 1973). To check: Dean Rusk, interview by Reeves (cited by [[w.reeves-president-kennedy]], 25). Check: the day; Reeves has Kennedy tell Rusk, the day after the offer, "I''m going to Palm Beach tomorrow. You come down." See [[cal.1960-12-09.transition-and-staff]]. Names: Rusk, Kennedy, Stevenson.'
+    c: Palm Beach. Rusk arrives; at Kennedy's feet the *Washington Post*, its headline naming him Secretary of State, leaked by Kennedy to Philip Graham, its publisher. With Rusk in the room, Kennedy telephones Stevenson and offers him the UN; Stevenson accepts, to serve under Rusk.{1} On the beach behind his father's house, Kennedy asks whether there is anything he should know; Rusk says that at the Los Angeles convention he wired Harriman to support Stevenson, and Kennedy laughs. Rusk says State would put him "on a thin financial margin" and he can serve one term only; he flies to New York.{2}
+    n: '[[w.reeves-president-kennedy]], 25–26; [[w.odonnell-johnny-we-hardly-knew]], 270 (the *Washington Post*''s front-page headline of Rusk''s appointment before Kennedy''s announcement; Salinger found that Kennedy had told Graham "last night" and had not told him not to use it; not Palm Beach or Stevenson); [[w.salinger-with-kennedy]], 60–61 (the *Post*''s page-one banner on Rusk; Kennedy had talked of it with Graham the night before and not told him to hold it; not the place, Rusk''s arrival or Stevenson); [[w.beschloss-crisis-years]], 76. Check: Kennedy, at the Palm Beach news conference of Dec. 12, has Stevenson accepting the night of Dec. 11 ([[w.cq-weekly-report]], Dec. 16, 1960, 1973). To check: Dean Rusk, interview by Reeves (cited by [[w.reeves-president-kennedy]], 25). Check: the day; Reeves has Kennedy tell Rusk, the day after the offer, "I''m going to Palm Beach tomorrow. You come down." See [[cal.1960-12-09.transition-and-staff]]. Names: Rusk, Kennedy, Stevenson.'
     src:
-      c: 858feb98
+      c: 5f0a7190
       rows:
-        - 'w.reeves-president-kennedy 25–26: all'
-        - 'via w.reeves-president-kennedy 25 n.dean-rusk.a: all'
+        - 'w.reeves-president-kennedy 25–26: 1'
+        - 'via w.reeves-president-kennedy 25 n.dean-rusk.a: 1'
         - 'w.odonnell-johnny-we-hardly-knew 270: ?'
         - 'w.salinger-with-kennedy 60–61: ?'
-    tags: [name:rusk-dean, name:kennedy-john-f, name:stevenson-adlai-e, a:place:palm-beach]
+        - 'w.beschloss-crisis-years 76: 1, 2'
+    tags: [name:rusk-dean, name:kennedy-john-f, name:stevenson-adlai-e, a:place:palm-beach, ok:fields-time]
   - id: cal.1960-12-10.transition-and-staff-cabinet-2
     when: Dec. 10–11
     date: '1960-12-10'
@@ -9078,7 +9119,7 @@ entries:
     place: palm-beach
     thread: transition-and-staff-cabinet
     c: Rusk to State, Stevenson to the UN, Bowles Under Secretary.{1} Kennedy announces the three at a Palm Beach news conference, Rusk with him.{2} Kennedy says Rusk brings "the long view of the student of world affairs", the concern for peace of those who have known war, and working experience in foreign relations. CQ finds Rusk meets those terms.{3}
-    n: '[[w.schlesinger-thousand-days-1965]], 138–41; [[w.rusk-as-i-saw-it-1990]], 202–05 (Stevenson and Bowles, telephoned during Rusk''s meeting with Kennedy at Palm Beach, accept); [[w.wofford-of-kennedys-and-kings]], 84 (Kennedy to Bowles by telephone the evening of Dec. 11); [[w.cq-weekly-report]], Dec. 16, 1960, 1961. [[w.humphrey-education-of-a-public-1976]], 241–42 (Stevenson to the UN, at Humphrey''s urging, by his account); [[w.cq-weekly-report]], Dec. 16, 1960, 1973. [[w.cq-weekly-report]], Feb. 10, 1961, 233. See [[cal.1960-12-01.transition-and-staff]]. Names: Rusk, Stevenson, Bowles, Kennedy. Check: Rusk has himself at Palm Beach the morning after Kennedy''s offer, the *Washington Post* already headlining his appointment (202–03).'
+    n: '[[w.schlesinger-thousand-days-1965]], 138–41; [[w.rusk-as-i-saw-it-1990]], 202–05 (Stevenson and Bowles, telephoned during Rusk''s meeting with Kennedy at Palm Beach, accept); [[w.wofford-of-kennedys-and-kings]], 84 (Kennedy to Bowles by telephone the evening of Dec. 11); [[w.cq-weekly-report]], Dec. 16, 1960, 1961. [[w.humphrey-education-of-a-public-1976]], 241–42 (Stevenson to the UN, at Humphrey''s urging, by his account); [[w.cq-weekly-report]], Dec. 16, 1960, 1973. [[w.cq-weekly-report]], Feb. 10, 1961, 233. [[w.beschloss-crisis-years]], 46. See [[cal.1960-12-01.transition-and-staff]]. Names: Rusk, Stevenson, Bowles, Kennedy. Check: Rusk has himself at Palm Beach the morning after Kennedy''s offer, the *Washington Post* already headlining his appointment (202–03).'
     src:
       c: 0c78c49f
       rows:
@@ -9090,6 +9131,7 @@ entries:
         - 'w.cq-weekly-report Dec. 16, 1960, 1961: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, 1973: 1, 2'
         - 'w.cq-weekly-report Feb. 10, 1961, 233: 1, 3'
+        - 'w.beschloss-crisis-years 46: 1, 2, 3'
     tags: [name:kennedy-john-f, name:rusk-dean, name:stevenson-adlai-e, name:bowles-chester, a:place:palm-beach]
     time_range:
       - 1960-12-12T14:00Z
@@ -9133,14 +9175,16 @@ entries:
     thread: soviet-union
     also: [robert-kennedy, transition-and-staff]
     c: 'Menshikov, the Soviet ambassador, at luncheon with Robert Kennedy at his invitation: Khrushchev admires the President-elect''s "intelligence and vigor" and thinks a "clear and friendly understanding" now possible;{1} past trouble the fault of middle-level American officials; the Soviet Union, by Kennedy''s report to Rusk, has no objection to Berlin''s "remaining free under the United Nations."{2}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 421–22. [FRUS 1961–63, V, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v05/d2) (Bruce''s diary, Jan. 5, 1961: Menshikov''s talks with Harriman, Robert Kennedy, Stevenson and Salisbury, of which there were memoranda). To check: Robert Kennedy to Rusk, Dec. 1960, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 422 n.23). Names: Menshikov, Robert Kennedy, Khrushchev, Rusk.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 421–22; [[w.taubman-khrushchev]], 486; [[w.beschloss-crisis-years]], 41–42. [FRUS 1961–63, V, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v05/d2) (Bruce''s diary, Jan. 5, 1961: Menshikov''s talks with Harriman, Robert Kennedy, Stevenson and Salisbury, of which there were memoranda). To check: Robert Kennedy to Rusk, Dec. 1960, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 422 n.23). Names: Menshikov, Robert Kennedy, Khrushchev, Rusk.'
     src:
       c: 3f7e698a
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 421–22: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d2: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 422 n.23: 1, 2'
-    tags: [name:menshikov-mikhail, name:kennedy-robert-f, name:khrushchev-nikita-s, name:rusk-dean, name:kennedy-john-f, a:polity:ussr, a:place:berlin]
+        - 'w.taubman-khrushchev 486: 1, 2'
+        - 'w.beschloss-crisis-years 41–42: 1, 2'
+    tags: [name:menshikov-mikhail, name:kennedy-robert-f, name:khrushchev-nikita-s, name:rusk-dean, name:kennedy-john-f, a:polity:ussr, a:place:berlin, ok:fields-place]
     short: Menshikov's approaches
     time_range:
       - 1960-12-12T16:00Z
@@ -9915,7 +9959,7 @@ entries:
     also: [transition-and-staff, united-nations]
     part_of: cal.1960-12-12.transition-and-staff-cabinet
     c: Palm Beach news conference. Kennedy praises Rusk; hopes U.S. policy will be seen as for freedom, not merely anti-Communist, against hunger, disease and illiteracy; calls him the best man available, met first last week; calls Europe's tie a bulwark and orderly development to the south the Sixties' great challenge; says Stevenson accepted last night, on an understanding of the UN post; Bowles, lately in Puerto Rico, to be Under Secretary, another for economic affairs to be discussed; a President needs a strong Secretary; no overseas assignment for Rusk before Jan. 20, no special area.
-    n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1973–74. CQ prints a partial transcript. See [[cal.1960-12-12.transition-and-staff-cabinet]]. Names: Kennedy, Rusk, Stevenson, Bowles. Check: Kennedy has Stevenson accepting the night of Dec. 11; [[cal.1960-12-10.transition-and-staff-cabinet]] has Dec. 10.'
+    n: '[[w.cq-weekly-report]], Dec. 16, 1960, 1973–74. CQ prints a partial transcript. [[w.beschloss-crisis-years]], 76. See [[cal.1960-12-12.transition-and-staff-cabinet]]. Names: Kennedy, Rusk, Stevenson, Bowles. Check: Kennedy has Stevenson accepting the night of Dec. 11; [[cal.1960-12-10.transition-and-staff-cabinet]] has Dec. 10.'
     tags: [name:kennedy-john-f, name:rusk-dean, name:stevenson-adlai-e, name:bowles-chester, ok:fields-time, a:place:palm-beach, a:place:puerto-rico]
   - id: cal.1960-12-12.transition-and-staff-cabinet-3
     when: Dec. 12
@@ -9960,7 +10004,7 @@ entries:
     date: '1960-12-13'
     thread: transition-and-staff-cabinet
     c: 'McNamara to Defense.{1} McNamara''s letter of conditions, among them final approval of every appointment in his department;{2} Kennedy, after his brother reads it: "It''s a deal."{3}'
-    n: '[[w.schlesinger-thousand-days-1965]], 131–33 (the approach to McNamara; the day not given); [[w.schlesinger-robert-kennedy-and-his]], 224–25 (the choice, by Robert Kennedy''s memorandum of Feb. 9, 1961; the day not given); [[w.mcnamara-in-retrospect]], ch. 1 (the letter, carried to the N Street house on the Tuesday; the announcement on the front stoop). [[w.reeves-president-kennedy]], 25 (the letter of conditions); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 5; [[w.wofford-of-kennedys-and-kings]], 71 (McNamara decides "in mid-December" to take Defense; not the letter or the words); [[w.watson-into-the-missile-age]], 771 (Kennedy "selected Robert S. McNamara, recently appointed president of the Ford Motor Company, as secretary of defense. McNamara''s appointment was announced on 13 December"); [[w.cq-weekly-report]], Dec. 16, 1960, 1961. [[w.cq-weekly-report]], Feb. 10, 1961, 234. Check: McNamara has Kennedy read the letter and hand it to Robert Kennedy: "I think it''s great"; Kennedy: "So do I. Let''s announce it" (ch. 1). To check: Robert Kennedy, memorandum, Feb. 9, 1961, 1–2, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 225 n.9). See [[cal.1960-12-01.transition-and-staff]]. Names: McNamara, Robert Kennedy, Kennedy. Check: the day of the letter; Reeves has it "a week later" than their first meeting, [[cal.1960-12-08.transition-and-staff-cabinet]].'
+    n: '[[w.schlesinger-thousand-days-1965]], 131–33 (the approach to McNamara; the day not given); [[w.schlesinger-robert-kennedy-and-his]], 224–25 (the choice, by Robert Kennedy''s memorandum of Feb. 9, 1961; the day not given); [[w.mcnamara-in-retrospect]], ch. 1 (the letter, carried to the N Street house on the Tuesday; the announcement on the front stoop). [[w.reeves-president-kennedy]], 25 (the letter of conditions); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 5; [[w.wofford-of-kennedys-and-kings]], 71 (McNamara decides "in mid-December" to take Defense; not the letter or the words); [[w.watson-into-the-missile-age]], 771 (Kennedy "selected Robert S. McNamara, recently appointed president of the Ford Motor Company, as secretary of defense. McNamara''s appointment was announced on 13 December"); [[w.cq-weekly-report]], Dec. 16, 1960, 1961. [[w.cq-weekly-report]], Feb. 10, 1961, 234. [[w.beschloss-crisis-years]], 46. Check: McNamara has Kennedy read the letter and hand it to Robert Kennedy: "I think it''s great"; Kennedy: "So do I. Let''s announce it" (ch. 1). To check: Robert Kennedy, memorandum, Feb. 9, 1961, 1–2, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 225 n.9). See [[cal.1960-12-01.transition-and-staff]]. Names: McNamara, Robert Kennedy, Kennedy. Check: the day of the letter; Reeves has it "a week later" than their first meeting, [[cal.1960-12-08.transition-and-staff-cabinet]].'
     src:
       c: 59bd7d05
       rows:
@@ -9974,6 +10018,7 @@ entries:
         - 'w.watson-into-the-missile-age 771: 1'
         - 'w.cq-weekly-report Dec. 16, 1960, 1961: 1'
         - 'w.cq-weekly-report Feb. 10, 1961, 234: 1'
+        - 'w.beschloss-crisis-years 46: 1, 2, 3'
     tags: [name:kennedy-john-f, name:mcnamara-robert-s, name:kennedy-robert-f]
     time_range:
       - 1960-12-13T14:00Z
@@ -12146,6 +12191,25 @@ entries:
     c: Eisenhower congratulates Prime Minister Holyoake of New Zealand on taking office Dec. 12 and reaffirms close cooperation.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Holyoake. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:holyoake-keith, ok:fields-place, a:polity:nz]
+  - id: cal.1960-12-14.soviet-union
+    when: Dec. 14
+    date: '1960-12-14'
+    thread: soviet-union
+    also: [transition-and-staff]
+    follows:
+      - cal.1960-12-12.soviet-union
+    c: 'Menshikov presses Harriman for secret informal talks "as soon as possible". Khrushchev, he says, wants Harriman or another American as a secret, informal emissary between the leaders before Inauguration Day. Harriman: the new administration cannot hold talks of substance until Kennedy has met his Cabinet and advisers and settled his policies.'
+    n: '[[w.taubman-khrushchev]], 486 (the request for talks); [[w.beschloss-crisis-years]], 42 (the emissary and Harriman''s answer). Made public: [[w.beschloss-crisis-years]], 42 (1991). To check: "Conversation with Ambassador Menshikov", Dec. 14, 1960, POF, JFK Library; Harriman''s memorandum of conversation with Menshikov, Dec. 14, 1960 (cited by [[w.beschloss-crisis-years]], 729). Names: Menshikov, Harriman, Khrushchev, Kennedy.'
+    tags: [name:menshikov-mikhail, name:harriman-w-averell, ok:fields-place, name:khrushchev-nikita-s, name:kennedy-john-f]
+    aliases: [cal.1960-12-14.soviet-union-2]
+  - id: cal.1960-12-14.john-kennedy-health
+    when: Dec. 14
+    date: '1960-12-14'
+    thread: john-kennedy-health
+    also: [transition-and-staff]
+    c: 'Raymond Moley of *Newsweek* warns Nixon that the new President might suffer "palpable mental lapses" leading to "a serious crisis": he went into it thoroughly with Bill Casey, "it is frightening," and it may mean "a one-term Presidency—even the succession of Johnson."'
+    n: '[[w.beschloss-crisis-years]], 187–88. To check: Moley to Nixon, Dec. 14, 1960, Nixon Papers (cited by [[w.beschloss-crisis-years]], 187–88). Names: Moley, Nixon, Casey, Lyndon Johnson.'
+    tags: [name:raymond-moley, name:nixon-richard-m, name:casey-william-j, name:johnson-lyndon-b]
   - id: cal.1960-12-15.transition-and-staff-cabinet
     when: Dec. 15
     date: '1960-12-15'
@@ -13255,6 +13319,16 @@ entries:
     c: John A. O'Donnell of the Philippine Sugar Association announces that President Garcia has ordered the purchase in 1961 of 16.5 million pounds of Virginia leaf tobacco, about $8 million.
     n: '[[w.cq-weekly-report]], Jan. 27, 1961, 129. Names: O''Donnell, Garcia.'
     tags: [name:john-a-odonnell, name:garcia-carlos-p, polity:ph, state:va, a:place:virginia]
+  - id: cal.1960-12-15.soviet-union
+    when: Dec. 15
+    date: '1960-12-15'
+    thread: soviet-union
+    also: [press, transition-and-staff]
+    c: 'Menshikov to Harrison Salisbury, the *New York Times*''s former Moscow correspondent: "No time should be lost"; a year already lost, Khrushchev and Kennedy must meet before those who would not like agreement can prevent it. One day of private informal talk between them, he says, is worth more than all meetings of underlings. Off the record, "Time is of the essence." Salisbury: perhaps Khrushchev would like a vacation in Palm Beach. "But it takes two to make that possible."'
+    n: '[[w.taubman-khrushchev]], 486, 486 n.29 (the meeting before opponents can act); [[w.beschloss-crisis-years]], 42. Made public: [[w.beschloss-crisis-years]], 42 (1991). To check: E. Freedman''s telegram to Blair, *New York Times*, Dec. 16, 1960, Box 125, POF, JFK Library (cited by [[w.taubman-khrushchev]], 486 n.29); Salisbury''s memorandum, Dec. 15, 1960, Kennedy Library (cited by [[w.beschloss-crisis-years]], 730). Names: Menshikov, Salisbury, Khrushchev, Kennedy.'
+    gloss: 'Beschloss (1991): no Soviet leader had before pressed an American President for a summit before his inauguration ([[w.beschloss-crisis-years]], 42). Khrushchev feared that delay would weaken his hand, the Americans growing surer of the missile gap in their favor and of the split with Peking, and that long confrontation would cost him his troop cuts and his job; he wanted to take Kennedy''s measure and to shape him before his policies set (44–45).'
+    tags: [name:menshikov-mikhail, name:salisbury-harrison-e, name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place]
+    aliases: [cal.1960-12-15.soviet-union-2]
   - id: cal.1960-12-16.cuba
     when: Dec. 16
     date: '1960-12-16'
@@ -13323,7 +13397,7 @@ entries:
     thread: robert-kennedy
     also: [transition-and-staff-cabinet]
     c: The President-elect names his brother Attorney General, with Dillon to the Treasury.{1} White to be Deputy Attorney General.{2} The announcement, with Dillon's, that morning on the front steps at N Street; Robert Kennedy brings Goldberg.{3} Robert Kennedy accepts; no President before had appointed a close relative to his Cabinet, and at 35 he is the youngest Attorney General since 1814.{4}
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 229–33, 237 (the appointment, its day not given; White, 237); [[w.navasky-kennedy-justice]], 4 (his taking the office, after consulting McClellan, Douglas, Rogers and Hoover; not the day, Dillon or White); [[w.robert-kennedy-in-his]], 73–74 (his reservations; Ribicoff offered the post first, in Florida; his father for it; not the day, Dillon or White); [[w.thomas-robert-kennedy]], 109–11 (his father''s insistence; the appointment; White his number two); [[w.gavin-gold-dollars-and-power]], 62 (Dillon chosen for the Treasury, for the dollar''s sake); [[w.odonnell-johnny-we-hardly-knew]], 273 (the announcement of Robert Kennedy as Attorney General "along with that of Douglas Dillon as Secretary of the Treasury" on the front steps at N Street; Goldberg, named Labor "the day before," with Robert; "Bobby, ... would you mind combing your hair?"; not White); [[w.odonnell-johnny-we-hardly-knew]], 273; [[w.cq-weekly-report]], Dec. 16, 1960, 1961; [[w.gellman-campaign-of-the-century]], 296 (the most controversial appointment). The cabinet: [[cal.1960-12-01.transition-and-staff]]. [[w.schlesinger-thousand-days-1965]], 135–36, 141–42; [[w.cq-weekly-report]], Feb. 10, 1961, 233. [[w.clifford-counsel-to-the-president-2]], 336–38 (Clifford against the appointment; his errand to Joseph Kennedy; the President-elect''s thought of his brother at Defense; Dec. 16); [[w.cq-weekly-report]], Feb. 10, 1961, 234. To check: [[w.guthman-we-band-of-brothers]]. Names: Kennedy, Robert Kennedy, Dillon, White, Goldberg.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 229–33, 237 (the appointment, its day not given; White, 237); [[w.navasky-kennedy-justice]], 4 (his taking the office, after consulting McClellan, Douglas, Rogers and Hoover; not the day, Dillon or White); [[w.robert-kennedy-in-his]], 73–74 (his reservations; Ribicoff offered the post first, in Florida; his father for it; not the day, Dillon or White); [[w.thomas-robert-kennedy]], 109–11 (his father''s insistence; the appointment; White his number two); [[w.gavin-gold-dollars-and-power]], 62 (Dillon chosen for the Treasury, for the dollar''s sake); [[w.odonnell-johnny-we-hardly-knew]], 273 (the announcement of Robert Kennedy as Attorney General "along with that of Douglas Dillon as Secretary of the Treasury" on the front steps at N Street; Goldberg, named Labor "the day before," with Robert; "Bobby, ... would you mind combing your hair?"; not White); [[w.odonnell-johnny-we-hardly-knew]], 273; [[w.cq-weekly-report]], Dec. 16, 1960, 1961; [[w.gellman-campaign-of-the-century]], 296 (the most controversial appointment). The cabinet: [[cal.1960-12-01.transition-and-staff]]. [[w.schlesinger-thousand-days-1965]], 135–36, 141–42; [[w.cq-weekly-report]], Feb. 10, 1961, 233. [[w.clifford-counsel-to-the-president-2]], 336–38 (Clifford against the appointment; his errand to Joseph Kennedy; the President-elect''s thought of his brother at Defense; Dec. 16); [[w.cq-weekly-report]], Feb. 10, 1961, 234. [[w.beschloss-crisis-years]], 46. To check: [[w.guthman-we-band-of-brothers]]. Names: Kennedy, Robert Kennedy, Dillon, White, Goldberg.'
     src:
       c: d382d61a
       rows:
@@ -13346,6 +13420,7 @@ entries:
         - 'w.cq-weekly-report Feb. 10, 1961, 233: 1'
         - 'w.cq-weekly-report Feb. 10, 1961, 234: 1, 4'
         - 'via w.gellman-campaign-of-the-century 296 n.9: 1, 2'
+        - 'w.beschloss-crisis-years 46: 1, 2, 3, 4'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:dillon-c-douglas, name:white-byron-r, name:goldberg-arthur-j]
     short: named Attorney General
     time_range:
@@ -23205,15 +23280,16 @@ entries:
     when: Dec. 30
     date: '1960-12-30'
     thread: transition-and-staff-nsc
-    c: McGeorge Bundy accepts the post of Special Assistant for National Security Affairs and leaves for Antigua.
-    n: '[[w.bird-color-of-truth]], 153. See [[cal.1961-01-01.transition-and-staff-nsc]]. Names: McGeorge Bundy.'
+    c: 'McGeorge Bundy accepts the post of Special Assistant for National Security Affairs and leaves for Antigua.{1} The offer comes by telephone as Bundy and his family trim their Christmas tree; the post, he judges, lets him work closely with Kennedy: "That seemed to be worth whatever I didn''t know about it."{2}'
+    n: '[[w.bird-color-of-truth]], 153; [[w.beschloss-crisis-years]], 254. See [[cal.1961-01-01.transition-and-staff-nsc]]. Names: McGeorge Bundy, Kennedy.'
     src:
-      c: 2eaf5387
+      c: 53d24897
       rows:
-        - 'w.bird-color-of-truth 153: all'
-        - 'via w.bird-color-of-truth 153 n.105a: all'
-        - 'via w.bird-color-of-truth 153 n.105b: all'
-    tags: [name:bundy-mcgeorge]
+        - 'w.bird-color-of-truth 153: 1'
+        - 'via w.bird-color-of-truth 153 n.105a: 1'
+        - 'via w.bird-color-of-truth 153 n.105b: 1'
+        - 'w.beschloss-crisis-years 254: 2'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f]
   - id: cal.1960-12-30.defense
     when: Dec. 30
     date: '1960-12-30'
@@ -24808,15 +24884,25 @@ entries:
     date: 1960-12
     place: nyc
     thread: transition-and-staff-nsc
-    c: 'The Carlyle, New York: Kennedy asks McGeorge Bundy whether he would be "interested" in the under secretaryship of State for political affairs; days later, by telephone, the job "doesn''t exist any more," Rusk to be Secretary, Bowles under secretary.'
+    c: 'The Carlyle, New York: Kennedy asks McGeorge Bundy whether he would be "interested" in the under secretaryship of State for political affairs; days later, by telephone, the job "doesn''t exist any more," Rusk to be Secretary, Bowles under secretary.{1}'
     n: '[[w.bird-color-of-truth]], 152 (Bundy''s account); [[w.odonnell-johnny-we-hardly-knew]], 266, 274 (after a long talk with Bundy at the Carlyle, Kennedy told O''Donnell he was seriously considering him for Secretary of State and decided he was too young at forty-one; he then wanted him Under Secretary, but Rusk preferred Bowles; Bundy agreed to be the President''s national security assistant; the page has the Carlyle talk at the Secretary of State level, not the under secretaryship). See [[cal.1961-01-01.transition-and-staff-nsc]]. Names: Kennedy, McGeorge Bundy, Rusk, Bowles. Check: the day.'
     src:
-      c: 5029ad2a
+      c: 1fac6a6c
       rows:
         - 'w.bird-color-of-truth 152: ?'
-        - 'via w.bird-color-of-truth 152 n.101: all'
+        - 'via w.bird-color-of-truth 152 n.101: 1'
         - 'w.odonnell-johnny-we-hardly-knew 266, 274: ?'
     tags: [name:kennedy-john-f, name:bundy-mcgeorge, name:rusk-dean, name:bowles-chester, a:place:new-york-city]
+  - id: cal.1960-12.transition-and-staff-nsc-4
+    when: Dec.
+    date: 1960-12
+    place: nyc
+    thread: transition-and-staff-nsc
+    follows:
+      - cal.1960-12.transition-and-staff-nsc-2
+    c: 'At the Carlyle Kennedy tells Bundy he wants no new jobs, no "New Deal bureaucrats lousing up the government"; Bundy, who likes Rusk, agrees. Later Kennedy says Bowles has taken political affairs, leaving economics as number three: "I don''t think *either* of us could keep a straight face if we put you into *that* job." After weeks of "awful silence" comes Under Secretary for Administration; Bundy declines, unable after years as an administrator to straighten out "that crazy department."'
+    n: '[[w.beschloss-crisis-years]], 253–54. See [[cal.1960-12.transition-and-staff-nsc-2]]. Names: Kennedy, McGeorge Bundy, Rusk, Bowles.'
+    tags: [name:kennedy-john-f, name:bundy-mcgeorge, name:rusk-dean, name:bowles-chester]
   - id: cal.1960-12.transition-and-staff-cabinet-7
     when: Dec., before Christmas
     date: 1960-12
@@ -27204,12 +27290,13 @@ entries:
     date: 1960-12
     thread: transition-and-staff
     c: Eisenhower tells Nixon and Morton that McNamara "took the job . . . because he knows nothing about the problems of the Defense Department"; he also cannot understand how Kennedy "let Frank Sinatra and Sammy Davis, Jr. become so prominent in his pre-election activities."
-    n: '[[w.gellman-campaign-of-the-century]], 302. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis. Check: the day.'
+    n: '[[w.gellman-campaign-of-the-century]], 302; [[w.beschloss-crisis-years]], 140–41 n.. Check: Beschloss, 140–41 n., puts Eisenhower''s remark on Sinatra in Jan. 1961. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis. Check: the day.'
     src:
       c: e203cdc2
       rows:
         - 'w.gellman-campaign-of-the-century 302: all'
         - 'via w.gellman-campaign-of-the-century 302 n.37: all'
+        - 'w.beschloss-crisis-years 140–41 n.: all'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:morton-thruston-b, name:mcnamara-robert-s, name:frank-sinatra, name:sammy-davis-jr]
   - id: cal.1960-12.elections-1960-nixon
     when: Dec.
@@ -27279,3 +27366,45 @@ entries:
     c: Washington. Visiting the President-elect, Brown calls the governorship "the second biggest job in the United States, a rough one but enjoyable."
     n: '[[w.rarick-california-rising]], 224 and n. 54. To check: "Kennedy Asks Stevenson to Head UN Delegation," New York Times, Dec. 9, 1960, 1 (cited by [[w.rarick-california-rising]], 224 n.54). Names: Brown, Kennedy. Check: the day.'
     tags: [state:ca, name:brown-edmund-g, name:kennedy-john-f, a:place:washington, a:polity:us]
+  - id: cal.1960-12-31.soviet-union-2
+    when: Dec. 31
+    date: '1960-12-31'
+    time: '1960-12-31T21:00:00Z'
+    place: moscow
+    thread: soviet-union
+    perhaps:
+      - cal.1961-01-01.west-germany
+    c: At the Kremlin New Year reception, 2,000 guests, Jane Thompson goes without her ailing husband. At midnight Khrushchev cries that the new year will be better still, then says the Soviet Union attaches great importance to better relations and hopes "with the coming of a new President, a fresh wind will blow." Kennedy said in the campaign he would have expressed regret over the U-2. "For peaceful coexistence among all peoples!"
+    n: '[[w.beschloss-crisis-years]], 46–47. To check: *Pravda*, Jan. 2, 1961; *New York Times*, Jan. 2, 1961; Jane Thompson, interview with Beschloss (cited by [[w.beschloss-crisis-years]], 730). Names: Khrushchev, Jane Thompson, Thompson, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:jane-thompson, name:thompson-llewellyn-e, name:kennedy-john-f]
+    time_zone: Europe/Moscow
+  - id: cal.1960-12.transition-and-staff-cabinet-14
+    when: Dec., after the 8th
+    date: 1960-12
+    at: after 1960-12-08
+    thread: transition-and-staff-cabinet
+    c: After breakfasting with Rusk, Kennedy still prefers Fulbright, "humanly comfortable" but "lazy". Robert Kennedy sets out to block Fulbright, signer of the Southern Manifesto, whom the Soviets could call a white supremacist; friends of Israel resent his pro-Arab line. The brothers argue; Kennedy turns to Bruce, who has "no fire in his belly"; Marguerite Higgins assures Robert Bruce would be "tough with the Russians"; Robert settles on Rusk as the least of three evils.
+    n: '[[w.beschloss-crisis-years]], 75–76. To check: Robert Kennedy, memorandum, Feb. 9, 1961, quoted in [[w.schlesinger-robert-kennedy-and-his]], 222–23; Robert Kennedy, Bartlett and Bowles, oral histories (cited by [[w.beschloss-crisis-years]], 75–76). Names: Kennedy, Fulbright, Robert Kennedy, Bruce, Higgins, Rusk. Check: the days.'
+    tags: [name:kennedy-john-f, name:fulbright-j-william, name:kennedy-robert-f, name:bruce-david-k-e, name:higgins-marguerite, name:rusk-dean, polity:il]
+  - id: cal.1960-12.transition-and-staff-cabinet-15
+    when: Dec.
+    date: 1960-12
+    thread: transition-and-staff-cabinet
+    c: 'Kennedy to Galbraith, after choosing Rusk: "I must make the appointments now. A year hence, I will know who I really want to appoint."'
+    n: '[[w.beschloss-crisis-years]], 76. To check: Galbraith, Ambassador''s Journal, 6 (cited by [[w.beschloss-crisis-years]], 76). Names: Kennedy, Galbraith, Rusk. Check: the day.'
+    tags: [name:kennedy-john-f, name:galbraith-john-kenneth, name:rusk-dean]
+  - id: cal.1960-12.transition-and-staff-cabinet-16
+    when: Dec.
+    date: 1960-12
+    thread: transition-and-staff-cabinet
+    c: 'McNamara, before agreeing to serve at Defense, exacts Kennedy''s written promise that he may choose his own people. Rusk cannot: Bowles, Stevenson, Harriman and Williams are already appointed.'
+    n: '[[w.beschloss-crisis-years]], 72. To check: McNamara, interview by Beschloss; Robert Kennedy, oral history (cited by [[w.beschloss-crisis-years]], 72). Names: McNamara, Kennedy, Rusk, Bowles, Stevenson, Harriman, Williams. Check: the day.'
+    tags: [name:mcnamara-robert-s, name:kennedy-john-f, name:rusk-dean, name:bowles-chester, name:stevenson-adlai-e, name:harriman-w-averell, name:williams-g-mennen]
+  - id: cal.1960-12.testing-2
+    when: Dec.–Jan.
+    date: 1960-12
+    thread: testing
+    also: [soviet-union]
+    c: In December and January Menshikov quietly assures Kennedy's people that Khrushchev is serious about a test ban treaty.
+    n: '[[w.beschloss-crisis-years]], 85. Names: Menshikov, Khrushchev, Kennedy.'
+    tags: [name:menshikov-mikhail, name:khrushchev-nikita-s, name:kennedy-john-f]

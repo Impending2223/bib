@@ -7527,6 +7527,7 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-06.european-community-2: the Schaetzel-Lee talks on EFTA's neutrals (CW 4872) not found (FRUS 1961-63, XIII, doc. 27).
 
 ## DDF 1962, II, nos. 145-216 in part (ddf-1962-2-r14, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r14-sonnet.md)
+
 ## FRUS reading list 1965-02, part 6 (frus-1965-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-6-sonnet.md)
 
 - XVIII, doc. 155, Rusk's memorandum to Johnson of Feb. 19 (doc. 153 n.2), not on the list: for [[cal.1965-02-18.middle-east]].
@@ -7554,12 +7555,15 @@ Each awaits a source that gives its time; the book gives none.
 - X, doc. 77: the study "Department of Defense Command and Control Support to the President"; a copy to be sought ([[cal.1965-02-26.defense]]).
 - XVIII, doc. 166 n.1: the Johnson–Rusk recordings, Tape F65.09, would settle the day of the two calls ([[cal.1965-02-27.jordan-7]]).
 - II, doc. 169: the full names of Do, Tuyen, Diem, Thuan and the rest of the Quát cabinet; the diacritics of Tran Van An, Tran Thanh Ben and Pham Van Dong ([[cal.1965-02-27.vietnam-saigon-3]]).
+
 ## FRUS 1964-68, documents of May 1964 (frus-1964-05-6, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-6-sonnet.md)
 - XV 40 n.5 gives "June 11" for Erhard's policy statement, with Europa Archiv 1964, 318-23; the year is not clear. Check Europa Archiv. Entry: cal.1964-05-18.west-germany-5.
 - XV 40: Khrushchev's remark to the Danish premier about answering a move on Cuba in Berlin; told as Rusk's recall (cal.1964-05-18.west-germany-6). Find the date of the talk.
 - The unread records of the footnotes are in the witnesses file and behind "To check:" on their entries.
+
 ## FRUS 1964-68, documents of May 21-22, 1964 (frus-1964-05-7, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-7-sonnet.md)
 - The records named in the documents and their notes and not read are behind "To check:" on their entries and in the witness registry: among them the May 18 Angola paper (XXIV 421 n.2), telegram 2318 from Saigon (I 166 n.4), the Vientiane and Paris telegrams of May 21-22 (XXVIII 56), the Nicosia telegrams (XVI 45-47) and FRUS 1964-68, XI, doc. 34 (the June 16 NSC meeting).
+
 ## FRUS May 23-25, 1964 (frus-1964-05-8, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-8-sonnet.md)
 - The unread records of the footnotes are in the witness registry and behind "To check:" on their entries: among them the Bangkok telegrams of May 21 (POL 27 LAOS), Bundy to Johnson, May 6 (NSF, UAR, vol. I), Chayes to William Bundy, May 21, Rusk to Butler, May 22, and Butler to Rusk, May 23.
 - CINCPAC OPLAN 32-64 (Bundy Files): cal.1963-11-06.vietnam-2.
@@ -7569,11 +7573,13 @@ Each awaits a source that gives its time; the book gives none.
 - The "Hairy" project (XXVIII 57 n.7): cal.1964-05-23.laos-3.
 - Helms's China memorandum of May 25 (XXX 32), not declassified: cal.1964-05-25.intelligence-2.
 - XV 43 n.2 dates Bonn telegram 4310 May 10, though the body says the other subjects of May 23 are being reported separately: find the telegram (POL GER W-US): cal.1964-05-23.west-germany.
+
 ## DDF 1962, II, nos. 145-216 in part (ddf-1962-2-r14, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r14-sonnet.md)
 - cal.1962-11-22.saudi-arabia: the Jeddah telegrams 19-26 and 34-39 (Soulié, Nov. 15 and 18, 1962) are known only by the editors' summary (432 n.2-3).
 - cal.1962-11-15.european-community-12: Boegner's telegrams 1195-99 of Nov. 15 on the German and Dutch tactics over the association convention (473 n.2), not printed.
 - cal.1962-11-22.saudi-arabia-2: who "le défunt roi Séoud" is (no. 159).
 - cal.1962-12-19.european-community-2: who Saller was (no. 204; perhaps Raphaël Saller, not checked).
+
 ## DDF 1962, II, nos. 2-49 in part (ddf-1962-2-r11, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r11-sonnet.md)
 - cal.1962-07-20.romania: the Quai d'Orsay file on Franco-Romanian trade and the Galați rolling mill (the Bucharest telegrams and dispatch 743-AP-SR cited at 92 n.4), not printed.
 - cal.1962-07-01.burundi: Frédéric Max's note on the Mwami is dated only Nov. 21, the year not given (55 n.2).
@@ -7594,6 +7600,7 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1968.elections-1968-wallace-70: Wicker's columns on Wallace and "the uses of defiance" (p. 292).
 - cal.1968-02.elections-1968-6: Wicker's column on the Concord session with McCarthy. Look: *New York Times*, early Feb. 1968.
 - Sources not held: Wicker's letter from "Fred" and interview notes; William H. Chafe, *The Unfinished Journey* (1986), no card.
+
 ## FRUS documents of Jan. 16-17, 1962 (frus-1962-01-6; notes/book-checks/frus-1962-01-6-sonnet.md)
 
 - cal.1962-01-17.congo: State's telegram 1208 to Léopoldville, the preparatory work FRUS 1961-63, XX, doc. 192 asks to have finished, not reached (cited at XX, doc. 185 n.3).
@@ -7631,6 +7638,7 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
 - cal.1961-11-14.europe-and-the-alliance: no. 363 dates the state secretaries' meeting Nov. 15, 1961, in the text and Nov. 14 in n.9 (marked "Check").
 - Records cited and not read: *Adenauer, Briefe 1961-1963*, 142-55; *Kabinettsprotokolle* 1962, 355-62 and 445; FRUS 1961-63, XIII, 444-46 and 1081 f.
+
 ## FRUS documents of Jan. 20-23, 1962 (frus-1962-01-8; notes/book-checks/frus-1962-01-8-sonnet.md)
 
 - cal.1962-01-20.vietnam: Saigon telegram 305 of Sept. 1, 1961, not read (FRUS 1961-63, II, doc. 30 n.3).
@@ -7730,6 +7738,7 @@ Open questions:
 - cal.1964-06-05.vietnam-8: which committee Rusk means in the June 5 call with Humphrey; the transcript, Rusk Files, Lot 72 D 192 (doc. 208 n.4).
 - cal.1964-04-21.cuba: the occasion, volume and page of Johnson's April 21 statement on overflights of Cuba (FRUS XIV, doc. 36 n.7 gives Public Papers 1966, Book I, 514, which cannot be right).
 - Records cited and not read (witness registry): Quat and Rowan's memorandum of June 5; Ankara telegram 1599 on Hare and İnönü; the CIA paper "A Reappraisal of Autonomous Operations" of June 3; Harriman's memorandum of his June 8 talk with Dobrynin; Athens telegram 1759 (not found).
+
 ## FRUS May 26-28, 1964 (frus-1964-05-9, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-9-sonnet.md)
 - The unread records of the footnotes are in the witness registry and behind "To check:" on their entries.
 - The Internal Defense Plan for Saudi Arabia, FRUS 1964-68, XXI, doc. 227; doc. 228 does not date it: cal.1964-05-28.saudi-arabia.
@@ -7737,6 +7746,7 @@ Open questions:
 - Lodge to State, May 21, 1964 (FRUS 1964-68, I, doc. 165), the talk Lodge recalls: cal.1964-05-25.vietnam-saigon.
 - Johnson's May 20 letter to Nasser, FRUS 1964-68, XVIII, doc. 59: cal.1964-05-28.egypt.
 - XXX 33 names "Grant" by surname and title only (Director, Asian Communist Affairs): settle the first name, and the people row "grant": cal.1964-05-28.china.
+
 ## FRUS May 29-31, 1964 (frus-1964-05-10, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-10-sonnet.md)
 - Bowles to State, telegram 3572, May 30 (Johnson Library, NSF, Country File, India, Vol. II): cal.1964-05-30.india.
 - Komer to McGeorge Bundy, June 3 (same file): cal.1964-06-03.india-5.
@@ -7763,19 +7773,23 @@ Open questions:
 - IX 223: who "Buddy" was (cf. the Apr. 16 and May 12 entries) and who D. Walker was: cal.1964-06-12.textiles-and-fibers.
 - XXXI 16: who "Jack", to be hounded for a date, was: cal.1964-06-11.latin-america-3.
 - Names: Jorge E. Illueca (jorge-e-illueca) is likely the "Illueca" of 1960 (mr-illueca); one man under two keys.
+
 ## FRUS June 4-13 documents (frus-1964-06-4, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-4-sonnet.md)
 - The Vietnam remainder of the June 10 meeting and its paper, FRUS 1964-68, I, 487-92 and 493-96 (XXVIII, docs. 88-89, omit them): cal.1964-06-10.vietnam.
 - The day of the suspension of Kubitschek's political rights (XXXI, doc. 214 does not date it); a Brazilian source: cal.1964-06-09.latin-america-brazil-3.
 - Seebohm's office: XVII, doc. 5 n.3 calls him an East German minister, apparently in error: cal.1964-05-19.west-germany-3.
 - XXXI, doc. 214 n.4 says telegram 2790 arrived after Gordon's call, apparently meaning 1716: cal.1964-06-09.latin-america-brazil-7.
 - XVI, doc. 58: the editors' persons list offers Chalmers B. Wood for "Wood" of the Foreign Office; the entry tags the British Wood: cal.1964-06-09.cyprus-7.
+
 ## FRUS July 1-5, 1962 (frus-1962-07-1, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-1-sonnet.md)
 - Foreign. Khrushchev's July 2 speech on China (Moscow telegram 12, quoted in XXII, doc. 139 n.2) and the July 3 McCloy lunch: Soviet records not read: cal.1962-07-02.soviet-union, cal.1962-07-03.soviet-union.
 - Foreign. Khrushchev's message to Harriman at the Geneva conference on Laos (Confe 1176), not printed in FRUS 1961-63, XXIV: cal.1962-07-02.laos-3.
 - National. ACDA's fifth revision of the comprehensive test ban draft (June 18), WNRC, RG 383 (VII, doc. 193 n.2); the two other ACDA papers not found: cal.1962-06-18.testing, cal.1962-07-05.testing.
+
 ## AAPD 1962, docs. 364-387 in part (aapd-1962-r33, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r33-sonnet.md)
 - The records behind the notes (VS-Bd., B 2, B 34, B 66, B 81, B 110 and others): registered as witnesses, none held.
 - *Kabinettsprotokolle* 1962 for the Euphrates sitting of Oct. 10 (464 f.) and the Cabinet of July (313-16), cited by the editors and not read.
+
 ## FRUS documents of Jan. 29-31, 1962 (frus-1962-01-11; notes/book-checks/frus-1962-01-11-sonnet.md)
 
 - Nehru's reply of Jan. 27 (XIX 102): full text in the Kennedy Library, not declassified by India.
@@ -8142,3 +8156,39 @@ Points to settle:
 - XV 82 n.1: Sectos 14 and 16, the Gromyko memcons (Lot 65 D 533, CF 2136), Ball's telephone conversations (JFKL, Ball Papers); cal.1962-07-22.berlin-and-vienna-4.
 - XXV 434 n.2: Gilpatric to Kennedy, May 25, 1962, and its attachment; cal.1962-07-21.defense.
 - XII 284 (a draft telegram): Kennedy spoke to Ormsby-Gore on British Guiana "during weekend July 20"; bears on cal.1962-07-20.latin-america-british-guiana.
+
+## Taubman, Khrushchev (Dec. 29, 2026; notes/book-checks/taubmana-sonnet.md, taubmanb-sonnet.md)
+
+- cal.1960-03.europe-and-the-alliance-federal-republic: the "senility" words are not in FRUS 1958-60, IX, doc. 87, which the cited pages print; look in Burr's paper.
+- Eisenhower "once admitted" that nothing would make him "request authority to declare war more quickly than violation of our air space by Soviet aircraft": undated (Taubman, 443, from Bissell, 123); date it from Bissell.
+- Ch. 21: the draft manuscripts and interviews in the witness file, none read.
+- Ch. 19: the dates of Mikoyan's Lenin Hills walk, Gomułka's "summer" talk and the conditions at the Cuban bases are not on the page (flagged "Check:").
+
+## Taubman, Khrushchev, pp. 457-528 and 578-619 (Dec. 30, 2026; notes/book-checks/taubmand-sonnet.md, taubmanc-sonnet.md)
+
+- Kunitsyn has Khrushchev shown the Muratovs' *Our Honest Bread*, Kiev having fired film officials for approving it, and Kiev rescinds the ouster (Taubman, 600, n.95, Kunitsyn's interview): neither page nor note dates it; date it and enter it.
+- The photograph of Khrushchev with Sholokhov on the Don (plates after 588): its date.
+- The sources behind "To check:" (interviews, drafts, archives): none read.
+- cal.1961-07-02.berlin-and-vienna: Taubman (501) puts the ballet warning after July 25; check the date against Roberts's telegram.
+- cal.1961-06-19.soviet-union-leadership: publication of the draft program July 30 against Aug. 30 (Taubman, 511).
+- cal.1960-07-11.soviet-union keeps its "To check:" on this book.
+- The May 1962 price decision: Presidium May 17, up to 35 percent on meat (Taubman, 518), against May 31 and 30 percent in the calendar; 14 tried at Novocherkassk (522) against 93 convicted.
+- by-work/taubman-khrushchev.yaml: the two readers' witness keys differ for p. 511 n.12, p. 514 nn.22, 24 and p. 515 n.29.
+
+## Beschloss, The Crisis Years, pp. 1-67 (Dec. 30, 2026; notes/book-checks/beschlossa-sonnet.md, beschlossn-sonnet.md)
+
+- Undated even to the year, not entered (pp. 3, 5, 9-11): Kennedy on Goulart having had his wife's lover shot (Bradlee, 151); Robert Kennedy to Helms, "You can't trust the Jesuits"; Spalding, Manchester and Rostow on Kennedy's temperament, Smathers on how best to die, "Cook County, Illinois", the Honey Fitz, the pantomimed death at Newport, "best job in the world if it weren't for the Russians", the Vidal horse show (Smathers interview; Vidal, 273; Manchester, *Death of a President*, 121).
+- Undated or before 1960 on the page (pp. 32, 34, 50, 52): Menshikov's Georgetown toast; Khrushchev's "You all went to great schools"; his anger at the German ambassador's inner tube and Bohlen's "little fat friend"; Thompson's sheep-herding joke, milk and crackers, refusal of memoirs; Khrushchev's dressing-down of Thompson at a reception, "letting off steam", the toasting cups and "either way up here or way down there". A source that dates them is needed.
+- The records behind "To check:", chiefly Thompson's cables of Jan. 21, 24 and Feb. 2, 1961, Harriman's memoranda of Nov. 21 and Dec. 14, 1960, and the Estabrook memorandum of Mar. 20, 1961.
+
+## Beschloss, The Crisis Years, pp. 68-210 (Dec. 30, 2026; notes/book-checks/beschlosso-sonnet.md, beschlossb-sonnet.md)
+
+- No year on the page or its note (pp. 70, 84, 100), not entered: Rusk's wire to envoys to stop using "feel" in cables; Ormsby-Gore tutoring Senator Kennedy on the test ban; Kennedy's visits to Florence Smith's New York apartment; his going up the back stairs to her room at Lenox Hill Hospital; Betty Spalding's recollection of that bond.
+- Alexeyev as Khrushchev's channel to Castro (p. 157): no date given.
+- Khrushchev's "if I go with two bombs" remark on praying for peace in a cathedral (p. 176): undated in the text; its source in the notes, p. 743.
+
+## Beschloss, The Crisis Years, pp. 211-290 (Dec. 30, 2026; notes/book-checks/beschlossc-sonnet.md, beschlossi-sonnet.md)
+
+- Undated, not entered: critics' ridicule of Kennedy's inaction on Laos (p. 231); Bolshakov later telling Robert Kennedy that Khrushchev had "changed his mind" on inspections before the summit (p. 233).
+- Judgments wanting a gloss by an edit: Beschloss on Vienna (pp. 217, 231-233) and on the Wall, the July 25 speech and the crisis (pp. 250, 254, 263-264, 279-283, 286-287); McNamara and Bundy later on the July 19 meeting (p. 259); Sorensen on what most Americans knew (p. 282); Khrushchev's later recollections of Kennedy at Vienna (pp. 224, 233).
+- Not held: an unsent draft of June 10 from Kennedy to Khrushchev on the gifts, Kennedy Library (p. 746); the Jane Thompson and Geyelin conversations and Schlesinger's journal of Aug. 23, 1962 (pp. 746-752).
