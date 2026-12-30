@@ -21,7 +21,3 @@ Each reader writes its findings into the work's book-check file (`notes/book-che
 ## Sükhbaatar Square
 
 The Mongolian names now take their marks, so the man is written Su̇khbaatar. One entry names the square in Ulan Bator called after him, "Sükhbaatar Square", which is the square's name in English. Should the square follow the man's spelling? Default meanwhile: the square keeps its English name. Applies to: one entry; `notes/names/russian-romanization.md`. Asked: 2026-12-22.
-
-## The foreign economic figures: the layout, and the reading of the first figures
-
-Asked: 2026-12-30, through "Questions for you". The proposal, with August 1961 as the example: `notes/proposals/foreign-indicators-layout.md`. (1) The full table, the short one, or neither? (2) Are the 495 pages of the *Federal Reserve Bulletin* read first (about $50), after the table shows, or not at all? Default: the figures stay off the site and nothing is read.
