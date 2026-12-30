@@ -51,7 +51,7 @@ cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | merged Dec. 24 (402 added)
 cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | merged Dec. 24 (334 added)
 cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | merged Dec. 24 (212 added)
 cq-1963-12-d | Dec. 27, 1963 | 2241 on | merged Dec. 24 (225 added); CQ paused here
-cq-1964-01-a | *CQ Weekly* | Jan. 3, 1964 | | reading from Dec. 29
+cq-1964-01-a | *CQ Weekly* | Jan. 3, 1964 | | not begun: the owner paused the CQ readers Dec. 23, and has not lifted that by name; asked Dec. 29
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
 
