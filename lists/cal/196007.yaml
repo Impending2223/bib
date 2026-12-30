@@ -1374,14 +1374,15 @@ entries:
     when: July 1
     date: '1960-07-01'
     thread: transition-and-staff
-    c: 'Cabinet. Stans raises the move to a new administration: he hopes "assurances could be given to the American people that this Administration is acting to minimize the problems"; the President to name a White House staffer to work with the bureaucracy and, if they wish, both candidates "on a nonpartisan basis."'
-    n: '[[w.gellman-campaign-of-the-century]], 294. Names: Stans, Eisenhower.'
+    c: 'Cabinet.{1} Stans raises the move to a new administration: he hopes "assurances could be given to the American people that this Administration is acting to minimize the problems"; the President to name a White House staffer to work with the bureaucracy and, if they wish, both candidates "on a nonpartisan basis."{2} Eisenhower, who has planned the transition for months, recalls the one meeting with Truman in 1952, charged with animosity, and resents Truman''s attacks; he wants the President-elect well briefed, a Nixon victory making the torch easy to pass, Nixon knowing the issues and the administration''s approach.{3}'
+    n: '[[w.gellman-campaign-of-the-century]], 294. Names: Stans, Eisenhower, Truman, Nixon.'
     src:
-      c: 1d2df87d
+      c: 7eafd7c7
       rows:
-        - 'w.gellman-campaign-of-the-century 294: all'
-        - 'via w.gellman-campaign-of-the-century 294 n.1: B, C'
-    tags: [name:stans-maurice-h, name:eisenhower-dwight-d]
+        - 'via w.gellman-campaign-of-the-century 294 n.1: 2'
+        - 'w.gellman-campaign-of-the-century 294: 1, 2, 3'
+    tags: [name:stans-maurice-h, name:eisenhower-dwight-d, name:truman-harry-s, name:nixon-richard-m]
+    aliases: [cal.1960.transition-and-staff]
   - id: cal.1960-07-01.jobs-and-wages-5
     when: July 1
     date: '1960-07-01'
@@ -34243,11 +34244,12 @@ entries:
     date: 1960-07
     at: before 1960-07-01
     thread: elections-1960-kennedy
+    also: [elections-1960-king]
     c: Early July.{1} Kennedy and Jackie Robinson, who backs Nixon, meet.{2} By Robinson's account Kennedy says, "I don't know much about the problems of colored people since I come from New England," and "couldn't or wouldn't look me straight in the eye."{3} Chester Bowles arranged the meeting at his Washington home for the evening of June 29;{5} Robinson later tells Nixon that Kennedy admitted he did not know many Black Americans or understand "the Negro problem," and that he came away angry, thinking Kennedy little interested in civil rights.{6}
     cut_from:
       '5': '4'
       '6': '4'
-    n: '[[w.kallina-kennedy-v-nixon]], 145; [[w.gellman-campaign-of-the-century]], 76, 83–84. [[w.branch-parting-the-waters]], 314 (the meeting). Check: the day; the line has early July. Names: Kennedy, Jackie Robinson, Nixon, Bowles. Check: the day. Check: Branch, 314, puts the meeting a week after Kennedy''s breakfast with King of June 23, and a letter from Kennedy promising full support for Negro rights released after it; Robinson to reporters, "not nearly as critical as I have been."'
+    n: '[[w.kallina-kennedy-v-nixon]], 145; [[w.gellman-campaign-of-the-century]], 76, 83–84; [[w.gellman-campaign-of-the-century]], 218. [[w.branch-parting-the-waters]], 314 (the meeting). Check: the day; the line has early July. Names: Kennedy, Jackie Robinson, Nixon, Bowles. Check: the day. Check: Branch, 314, puts the meeting a week after Kennedy''s breakfast with King of June 23, and a letter from Kennedy promising full support for Negro rights released after it; Robinson to reporters, "not nearly as critical as I have been."'
     src:
       c: 5cd5f93c
       rows:
@@ -34256,7 +34258,16 @@ entries:
         - 'w.gellman-campaign-of-the-century 76, 83–84: 1, 2, 3, 5, 6'
         - 'via w.gellman-campaign-of-the-century 84 n.41a: 6'
         - 'via w.gellman-campaign-of-the-century 84 n.41b: 6'
+        - 'w.gellman-campaign-of-the-century 218: 1, 2, 3, 5, 6'
+    gloss:
+      title: Commentary
+      text:
+        - Chester Bowles, at Kennedy's side at many meetings with civil-rights groups, recalled that on almost every occasion Kennedy was "uneasy and occasionally contentious" ([[w.gellman-campaign-of-the-century]], 218).
+        - 'Shriver (later): Kennedy "was not a wild pro-black guy" ([[w.gellman-campaign-of-the-century]], 218).'
+        - 'Wofford (oral history): Kennedy did not "know much about Negroes and Negro issues" ([[w.gellman-campaign-of-the-century]], 218).'
+        - 'Gellman (2021): Kennedy mentioned civil rights very little; after the call to Coretta King his civil-rights section framed him as a crusader, "something he had never been" ([[w.gellman-campaign-of-the-century]], 229).'
     tags: [name:kennedy-john-f, name:robinson-jackie, name:nixon-richard-m, name:bowles-chester, a:place:washington]
+    aliases: [cal.1960.elections-1960-kennedy-20]
   - id: cal.1960-07.elections-1960-2
     when: July
     date: 1960-07
@@ -38163,14 +38174,18 @@ entries:
     date: '1960-07-31'
     thread: elections-1960-nixon
     also: [press]
-    c: '*The New York Times* feature on Mrs. Nixon: anything the average woman can do, she can do better, cook, chaperone, keep house, type, mend, cut her husband''s hair and shake a thousand hands fresh at day''s end; she wears American ready-to-wear and rouses no jealousy.'
-    n: '[[w.ambrose-nixon-1987]], 576. To check: *New York Times*, July 31, 1960 (cited by [[w.ambrose-nixon-1987]], 576 n.66). Names: Pat Nixon, Nixon.'
+    c: '*The New York Times* feature on Mrs. Nixon: anything the average woman can do, she can do better, cook, chaperone, keep house, type, mend, cut her husband''s hair and shake a thousand hands fresh at day''s end; she wears American ready-to-wear and rouses no jealousy.{1} A very private person who does not enjoy campaigning, Pat Nixon supports him fiercely and stands by him through most of the contest, shaking hands with voters and cooperating in photographs, generally without speeches.{2}'
+    n: '[[w.ambrose-nixon-1987]], 576; [[w.gellman-campaign-of-the-century]], 146–47. To check: *New York Times*, July 31, 1960 (cited by [[w.ambrose-nixon-1987]], 576 n.66). Names: Pat Nixon, Nixon.'
     src:
-      c: 4cd70f74
+      c: deeb5ea9
       rows:
-        - 'w.ambrose-nixon-1987 576: all'
-        - 'via w.ambrose-nixon-1987 576 n.66: all'
+        - 'w.ambrose-nixon-1987 576: 1'
+        - 'via w.ambrose-nixon-1987 576 n.66: 1'
+        - 'w.gellman-campaign-of-the-century 146–47: 2'
+        - 'w.gellman-campaign-of-the-century 146–47: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 147 n.16: 2'
     tags: [name:nixon-pat, name:nixon-richard-m]
+    aliases: [cal.1960.elections-1960-nixon-22]
   - id: cal.1960-07.elections-1960-21
     when: July
     date: 1960-07
@@ -38318,9 +38333,20 @@ entries:
     date: 1960-07
     place: chicago
     thread: elections-1960-nixon
-    c: 'Chicago, at the Republican convention that nominates Nixon and Lodge: the Nixon-Lodge Volunteers are launched. Flanigan: "we were ready to launch the Nixon-Lodge Volunteers in full bloom."'
-    n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1670. Flanigan''s words to CQ on Sept. 16. Names: Flanigan, Nixon, Lodge.'
-    tags: [name:flanigan-peter-m, name:nixon-richard-m, name:lodge-henry-cabot, state:il, a:place:chicago]
+    c: 'Chicago, at the Republican convention that nominates Nixon and Lodge: the Nixon-Lodge Volunteers are launched. Flanigan: "we were ready to launch the Nixon-Lodge Volunteers in full bloom."{1} Peter Flanigan, a Catholic on leave from a New York investment firm, who founded New Yorkers for Nixon in October 1959, is national director of the Volunteers, managing "non-party support" to win Democratic and independent swing voters.{2}'
+    n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1670. Flanigan''s words to CQ on Sept. 16. [[w.gellman-campaign-of-the-century]], 191–92. Check: [[w.gellman-campaign-of-the-century]], 191, dates the founding of New Yorkers for Nixon to October 1959 and 108 to the middle of November 1959. To check: New Yorkers for Nixon, Oct. 1959, R 12, Lodge papers; Flanigan to Dear, July 11, B 791, Volunteers, and release, Aug. 15, 1960, B 263, Series 320, Nixon Library; Flanigan interview, July 17, 2003 (cited by [[w.gellman-campaign-of-the-century]], 192 n.100). Names: Flanigan, Nixon, Lodge.'
+    src:
+      c: 91ac981e
+      rows:
+        - 'w.cq-weekly-report Oct. 7, 1960, 1670: 1'
+        - 'w.gellman-campaign-of-the-century 191–92: 2'
+        - 'w.gellman-campaign-of-the-century 191–92: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Flanigan, 43 years after the election: still angry that Nixon would not appeal to the Protestant vote while Kennedy freely appealed to the Catholic ([[w.gellman-campaign-of-the-century]], 192).'
+    tags: [name:flanigan-peter-m, name:nixon-richard-m, name:lodge-henry-cabot, state:il, a:place:chicago, a:place:new-york-city]
+    aliases: [cal.1960.elections-1960-nixon-27]
   - id: cal.1960-07.farm
     when: July
     date: 1960-07

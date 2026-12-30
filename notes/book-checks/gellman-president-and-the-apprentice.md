@@ -66,3 +66,37 @@ How made: the pages above read; each unit the book dates after the span, a row. 
 - p. 492 (Roy Rubottom, oral history, JFD OH: Dulles and Herter compared) and p. 518 (Robert Cushman, oral history: the classified briefcases): the book gives no interview date. Find the dates of the interviews; p. 411's A. Philip Randolph oral history (LBJ Library) the same.
 - p. 432: Squire Behrens's oral history (CCOH) on Knowland in 1958: no interview date.
 - p. 533: Earl Mazo, returning to the Warsaw ghetto "several years later" than 1959, sees the monument built; the year of the return is for Mazo's own account (note 83).
+
+## Entries dated by the year checked (Dec. 30, 2026)
+
+The job b18-gellman-years (Dec. 29, 2026), merged Dec. 30, 2026. Rows whose page is in *Campaign of the Century* are in that book's check file.
+
+### Copy and page offsets
+
+Gellman, *Campaign of the Century*: printed page = PDF page less 22 to about p. 170, less 30 from p. 172 on. The book's own check file gives 22 and was checked only to p. 138. Gellman, *The President and the Apprentice*: printed page = PDF page less 37.
+
+### Pages read
+
+Campaign: x, xii-xv, 24, 56, 62-64, 66, 73-74, 82, 93-94, 96, 98, 108-110, 137, 139-141, 144-147, 149, 163, 169, 172-174, 178, 188, 191-192, 217-218, 220, 223, 227-230, 233-238, 241, 247-249, 260-261, 265-269, 274, 276-279, 289, 292, 294, 299, 307-308, 310-311, 314-316, 320-321, with their notes. Apprentice: 404, 413, 417, 423, 459-461, 486, 495, 550, 559-561.
+
+### Cites held up (C29)
+
+The words moved or added were set beside their pages again: 66 passages, none corrected at that step. Three points where the book disagrees with itself or with another source are written on the entries as "Check:": the founding of New Yorkers for Nixon (October 1959 at 191, mid-November 1959 at 108); Nixon's share on the labor count (268 against *CQ Weekly Report*); the end of Johnson's train (already on the entry).
+
+### Rulings
+
+| Entry | Ruling | Where it went, or its new date | What shows it |
+|---|---|---|---|
+| cal.1960.economy-4 | DATE | 1960, before July (1960) | GA 460; told before the July 1 meeting on the veto |
+| cal.1960.economy-5 | DATE | 1960, after January (1960) | GA 459; "After ... the steel settlement" (January) |
+| cal.1960.economy-6 | DATE | 1960, early (1960) | GA 459; "early in the year"; recession sentence moved to 1960-03.economy |
+| cal.1960.foreign-aid-10 | FOLD (words) | cal.1960-05-10.program | GA 486; same matter told there |
+| cal.1960.jobs-and-wages-3 | DATE | 1960, by mid-year (1960) | GA 417; "By the middle of 1960" |
+| cal.1961.transition-and-staff-7 | DATE | Aug. 16 (1961-08-16) | GA 495; note cites Platter, Aug. 16, 1961 |
+| cal.1962.civil-rights-the-executive-2 | DATE | Dec. (1962-12) | GA 404; Booker, Ebony, Dec. 1962 (GA bibliography) |
+| cal.1962.jobs-and-wages-2 | DATE | May 25 (1962-05-25) | GA 417; memo of May 25, 1962 |
+| cal.1964.civil-rights-the-executive-5 | FOLD (gloss) | cal.1962.civil-rights-the-executive-2 | GA 423; same matter told there |
+| cal.1964.cuba-bay-of-pigs | STAY, placed | 1964, early | GA 559; the line is already placed by season or event |
+| cal.1965.cuba-bay-of-pigs | STAY by year | 1965 | GA 560; a book of 1965; the copy and the calendar give no month of publication |
+| cal.1965.cuba-bay-of-pigs-2 | STAY by year | 1965 | GA 560; a book of 1965; the copy and the calendar give no month of publication |
+| cal.1965.cuba-bay-of-pigs-3 | STAY by year | 1965 | GA 560–61; a book of 1965; the copy and the calendar give no month of publication |

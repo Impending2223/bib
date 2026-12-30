@@ -7534,3 +7534,9 @@ Each awaits a source that gives its time; the book gives none.
 - Sept. 9, 1968: Nixon's shift on Israel, in a television show in Chicago, an interview and a speech to B'nai B'rith (341–42). Belongs before `cal.1968-09.elections-1968-nixon-28`.
 - Aug. 31, 1968: Buchanan's second memorandum to Nixon, on the Chicago visit: the demonstrators as a foil, the Silent Majority (328). Belongs after `cal.1968-08.elections-1968-nixon-27`.
 - July 1968: Hunter Thompson in *Pageant* calls Buchanan "a rude sort of geek with a Southern accent" (214).
+
+## Gellman's two Nixon books, the entries dated by the year (b18-gellman-years, merged Dec. 30, 2026)
+
+- cal.1960.robert-kennedy is dated by the year alone: the month *The Enemy Within* came out.
+- cal.1960.elections-1960-kennedy-23 (Oliphant campaigns as a teenager) is a fact about an author, not an event; the owner may want it gone.
+- cal.1965.cuba-bay-of-pigs and -2, -3: the months of publication of Schlesinger's, Sorensen's and Eisenhower's books of 1965.
