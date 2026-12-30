@@ -79,3 +79,24 @@ def test_the_holder_of_an_office_on_the_day():
 def test_a_running_name_and_its_characters_part():
     from tools.bib import nametip
     assert nametip.running("Kennedy, John F.") == "John F. Kennedy"
+
+
+def test_a_nation_implied_by_its_adjective_or_its_thread():
+    from tools.bib import about
+    got = lambda t, n=None: [g[len(about.NS_POLITY):] for g in about.implied({}, t, n)]
+    assert got("Brussels. The Congolese negotiators and the Belgian government agree.") == ["zr", "be"]
+    assert got("Soviet missiles; the Soviets.") == got("an anti-Soviet march") == got("The Russians.") == ["ussr"]
+    assert got("He speaks French and Russian, and lives in the French Quarter of New Orleans.") == []
+    assert got("Greek Cypriots and Mexican-American voters meet at the Sino-Soviet border.") == []
+    assert got("Nationalist Chinese pilots; North Vietnamese regiments.") == ["roc", "drv"]
+    assert got("The harvest.", "prc") == ["prc"]
+    assert got("West German and East German troops; the German question.") == ["de", "ddr"]
+
+
+def test_an_edit_that_only_adds_words_marks_them():
+    from tools.bib import cuts
+    old = {"c": "The Council meets on the Congo.", "n": "[[w.a]], 1."}
+    more = old["c"] + " Hammarskjold speaks."
+    assert "add-words" in cuts.edit_problems(old, more, {"set": {"c": more}})[0]
+    marked = "The Council meets on the Congo.{1} Hammarskjold speaks.{2}"
+    assert cuts.edit_problems(old, marked, {"set": {"c": marked}}) == []

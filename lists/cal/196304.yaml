@@ -30,7 +30,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d203: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d237: 2'
-    tags: [name:bunker-ellsworth, name:nasser-gamal-abdel, a:polity:ye, a:place:cairo, name:badeau-john-s]
+    tags: [name:bunker-ellsworth, name:nasser-gamal-abdel, name:badeau-john-s, a:polity:ye, a:place:cairo, a:polity:sa]
   - id: cal.1963-04-01.india-and-china
     when: Apr. 1
     date: '1963-04-01'
@@ -76,7 +76,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 338: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 338 n.25: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:polity:mn]
   - id: cal.1963-04-01.china-leadership-3
     when: Apr. 1
     date: '1963-04-01'
@@ -384,7 +384,7 @@ entries:
       c: e29b0878
       rows:
         - 'w.prezidium-tsk-kpss-1954 III, 482–84: ?'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:rusk-dean, name:cousins-norman, polity:ussr, polity:us, polity:va, name:john-xxiii, a:place:new-york-city, a:place:moscow, a:place:geneva, a:polity:cu, i:place:rome]
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:rusk-dean, name:cousins-norman, polity:ussr, polity:us, polity:va, name:john-xxiii, i:place:rome, a:place:new-york-city, a:place:moscow, a:place:geneva, a:polity:cu]
   - id: cal.1963-04-02.testing-3
     when: Apr. 2
     date: '1963-04-02'
@@ -552,7 +552,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 256: 1'
         - 'w.chen-yi-nianpu 961: ?'
         - 'w.kang-sheng-nianpu 316: 2'
-    tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:zhou-enlai, name:deng-xiaoping, a:place:peking, name:kang-sheng]
+    tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:zhou-enlai, name:deng-xiaoping, name:kang-sheng, a:place:peking]
     time_range:
       - 1963-04-02T04:00Z
       - 1963-04-02T10:00Z
@@ -889,7 +889,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 267: all'
         - 'w.prezidium-tsk-kpss-1954 I, 1130 n.5: all'
-    tags: [polity:ussr, a:place:moscow]
+    tags: [polity:ussr, a:place:moscow, a:polity:prc]
   - id: cal.1963-04-03.china-leadership-5
     when: Apr. 3
     date: '1963-04-03'
@@ -1002,7 +1002,7 @@ entries:
     part_of: cal.1963-04-03.soviet-union
     c: 'Robert Kennedy had said the Jupiters in Turkey and Italy would be gone by mid-April. On NATO forces: "multilateral" or "multinational", they open the nuclear club to West German revanchists, and replacing the Jupiters in Turkey and Italy with Polaris at sea upgrades the bases. The United States keeps troops and instructors everywhere and must grant equality; all could go home by agreement. If the surveillance flights over Cuba go on, Cuba will shoot the planes down, and an attack on Cuba the Soviet Union will meet.'
     n: '[[w.prezidium-tsk-kpss-1954]], III, 490–93 (doc. 288.0.4). Made public: 2008. The order: after [[cal.1963-04-03.soviet-union-5]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], III, 490). Names: Dobrynin.'
-    tags: [name:dobrynin-anatoly, polity:ussr, polity:us, polity:cu, polity:it, polity:tr, a:polity:tr, a:polity:it, a:polity:us, a:polity:cu, a:polity:ussr]
+    tags: [name:dobrynin-anatoly, polity:ussr, polity:us, polity:cu, polity:it, polity:tr, a:polity:tr, a:polity:it, a:polity:us, a:polity:cu, a:polity:ussr, a:polity:de]
   - id: cal.1963-04-03.soviet-union-7
     when: Apr. 3
     date: '1963-04-03'
@@ -1238,7 +1238,7 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 256: 1'
         - 'w.kang-sheng-nianpu 316: 2'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking, a:polity:br, name:kang-sheng]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, name:kang-sheng, a:place:peking, a:polity:br]
   - id: cal.1963-04-04.soviet-union
     when: Apr. 4
     date: '1963-04-04'
@@ -1251,7 +1251,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 142: all'
         - 'via x.1963-04-04.pravda-editor-p-sativkov-cc-secretary-l-f: ?'
-    tags: [polity:ussr, polity:id, name:ponomarev-boris-n, name:aidit-dipa-nusantara, vis:only:ussr, a:polity:id]
+    tags: [polity:ussr, polity:id, name:ponomarev-boris-n, name:aidit-dipa-nusantara, vis:only:ussr, a:polity:id, a:polity:prc]
   - id: cal.1963-04-04.china-leadership-6
     when: Apr. 4
     date: '1963-04-04'
@@ -1617,6 +1617,7 @@ entries:
     thread: france
     c: The coal miners' strike, under way since Mar. 1, ends.
     n: '[[w.gaulle-discours-et-messages-vol]], 92; [[w.gaulle-lettres-notes-et-carnets-1986]], 423. Check: the chronology (p. xix) gives Apr. 5. Check: the chronology of the volume has the strike end Apr. 5.'
+    tags: [a:polity:fr]
   - id: cal.1963-04-06.france-2
     when: Apr. 6
     date: '1963-04-06'
@@ -1652,7 +1653,7 @@ entries:
       rows:
         - 'w.white-suite-3505 156: all'
         - 'via w.white-suite-3505 156 n.2: all'
-    tags: [name:goldwater-barry-m, name:kennedy-john-f, a:polity:cu]
+    tags: [name:goldwater-barry-m, name:kennedy-john-f, a:polity:cu, a:polity:ussr]
   - id: cal.1963-04-07.alabama-birmingham
     when: Apr. 7
     date: '1963-04-07'
@@ -1790,7 +1791,7 @@ entries:
     thread: yugoslavia
     c: 'Tito to Kennedy, through Ambassador Mićunović: the Soviet leadership profoundly interested in peace and negotiated understandings.'
     n: 'Telegram from the Department of State to Rusk at New Delhi (Kennedy''s reply of Apr. 30), [FRUS 1961–63, XVI, doc. 159](https://history.state.gov/historicaldocuments/frus1961-63v16/d159). Made public: FRUS 1961–63, XVI (1994). To check: Tito to Kennedy, Apr. 7, 1963 (FRUS 1961–63, XVI, doc. 156). Names: Tito, Kennedy, Mićunović. Check: the day Mićunović delivered it. Check: the place.'
-    tags: [name:tito-josip-broz, name:kennedy-john-f, name:micunovic-veljko]
+    tags: [name:tito-josip-broz, name:kennedy-john-f, name:micunovic-veljko, a:polity:ussr]
   - id: cal.1963-04-07.laos
     when: Apr. 7
     date: '1963-04-07'
@@ -1977,7 +1978,7 @@ entries:
     also: [china-foreign]
     c: 'Zhou Enlai, after a report on literature and the arts, receives nineteen of the Peking Opera Troupe''s Hong Kong party, Ma Lianliang, Zhang Junqiu, Qiu Shengrong, Zhao Yanxia and others, on opera reform: rely on experts. Four ways: experts like Sa Kongliao, Lao She and Ma Yanxiang sort and revise old plays; take plays over from other kinds of opera; take over tunes and martial skills; write new plays. First the historical plays, ancient or modern since the Opium War; plays of the present second, not pitched too high. Of critics: accept the right, ignore the nitpickers.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 545 (Apr. 8, 1963). Made public: 1997. Names: Zhou Enlai, Ma Lianliang, Zhang Junqiu, Qiu Shengrong, Zhao Yanxia, Sa Kongliao, Lao She, Ma Yanxiang.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:lao-she, name:ma-lianliang, name:ma-yanxiang, name:qiu-shengrong, name:sa-kongliao, name:zhang-junqiu, name:zhao-yanxia, a:place:peking, a:place:hong-kong]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:lao-she, name:ma-lianliang, name:ma-yanxiang, name:qiu-shengrong, name:sa-kongliao, name:zhang-junqiu, name:zhao-yanxia, a:place:peking, a:place:hong-kong, a:polity:la]
   - id: cal.1963-04-08.china-leadership-2
     when: Apr. 8
     date: '1963-04-08'
@@ -2103,7 +2104,7 @@ entries:
     also: [vietnam-hanoi]
     c: The International Control Commission writes the South Vietnamese government for its answer to North Vietnam's charge that noxious chemicals are used for "collective reprisals" against the people of the South.
     n: '[FRUS 1961–63, III, doc. 109](https://history.state.gov/historicaldocuments/frus1961-63v03/d109) (n.2). Made public: FRUS 1961–63, III (1991). To check: the Commission''s letter of Apr. 8, sent by airgram A-651, Apr. 23 (cited by FRUS 1961–63, III, doc. 109 n.2).'
-    tags: [a:polity:drv]
+    tags: [a:polity:drv, a:polity:rvn]
   - id: cal.1963-04-08.france
     when: Apr. 8
     date: '1963-04-08'
@@ -2173,7 +2174,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=373: 1'
         - 'w.reeves-president-kennedy 476: 1'
         - 'w.black-richard-m-nixon 456: 2'
-    tags: [name:churchill-winston-s, name:kennedy-john-f, a:polity:us, name:murrow-edward-r]
+    tags: [name:churchill-winston-s, name:kennedy-john-f, name:murrow-edward-r, a:polity:us]
   - id: cal.1963-04-09.republican-party
     when: Apr. 9
     date: '1963-04-09'
@@ -2292,7 +2293,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 268: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1754: ?'
-    tags: [polity:prc, vis:only:prc, a:place:peking, a:polity:yu]
+    tags: [polity:prc, vis:only:prc, a:place:peking, a:polity:yu, a:polity:cl]
     time_range:
       - 1963-04-09T04:00Z
       - 1963-04-09T10:00Z
@@ -2333,6 +2334,7 @@ entries:
       - cal.1963-04-07.yugoslavia
     c: The Assemblies of the six Republics meet to promulgate new Republican constitutions modelled on the Federal Constitution of Apr. 7.
     n: '[[w.keesings-contemporary-archives]], vol. XIV, 19680 (the Republics'' assemblies, Apr. 9–10). See [[cal.1963-04-07.yugoslavia]]. Made public: the Yugoslav publications of the constitutions, as Keesing''s cites them.'
+    tags: [a:polity:yu]
     aliases: [cal.1963-04-09.yugoslavia-2]
   - id: cal.1963-04-09.transportation
     when: Apr. 9
@@ -2599,6 +2601,7 @@ entries:
     thread: italy
     c: The encyclical Pacem in Terris is published.
     n: '[[w.gaulle-discours-et-messages-vol]], xix; [[w.gaulle-lettres-notes-et-carnets-1986]], 424; [[w.gaulle-discours-et-messages-vol]], 160 n.1; [[w.prezidium-tsk-kpss-1954]], III, 1027 n.10.'
+    tags: [a:polity:it]
   - id: cal.1963-04-10.france
     when: Apr. 10
     date: '1963-04-10'
@@ -3017,7 +3020,7 @@ entries:
       c: 87c630a1
       rows:
         - 'w.yang-shangkun-riji II, 269: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:zeng-san, a:place:peking]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:zeng-san, a:place:peking, a:polity:al]
     time_zone: Asia/Shanghai
   - id: cal.1963-04-12.china-leadership-7
     when: Apr. 12
@@ -3442,7 +3445,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 511–12: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 511 n.1: all'
         - 'w.kang-sheng-nianpu 316: all'
-    tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:kang-sheng, name:chen-boda, name:peng-zhen, name:zhou-enlai, vis:only:prc, name:yang-shangkun, name:zhang-wentian]
+    tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:kang-sheng, name:chen-boda, name:peng-zhen, name:zhou-enlai, vis:only:prc, name:yang-shangkun, name:zhang-wentian, a:polity:ussr]
   - id: cal.1963-04-14.china-leadership-3
     when: Apr. 14
     date: '1963-04-14'
@@ -3736,7 +3739,7 @@ entries:
       c: 3e197867
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 256: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking, a:polity:br]
   - id: cal.1963-04-15.soviet-union
     when: Apr. 15
     date: '1963-04-15'
@@ -4341,7 +4344,7 @@ entries:
     also: [economy, europe-and-the-alliance]
     c: 'Nitze to McNamara, passing on the comments of State''s Politico-Military office (Kitchen''s memorandum of April 12 to William Bundy): cutting military aid or oil bought abroad is "simply impossible"; ending more Caribou buying, politically costly and of doubtful saving; cuts in the Far East would commit the United States to an immediate nuclear answer in Korea and reverse Japan''s progress; cuts in Germany, worse than in Britain, would do the same harm to NATO.'
     n: 'Kaysen to Bundy, May 20, [FRUS 1961–63, VII–IX, microfiche supp., doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d326) (para. 3, Nitze''s memorandum not available to Kaysen). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Nitze, McNamara, Kitchen, William Bundy. Check: that "the Secretary of Defense" memorandum of Apr. 18 says what Kaysen reports of it.'
-    tags: [name:nitze-paul, name:mcnamara-robert-s, name:kitchen-jeffrey-c, name:bundy-william, a:polity:us, a:polity:jp, a:polity:de, a:polity:uk]
+    tags: [name:nitze-paul, name:mcnamara-robert-s, name:kitchen-jeffrey-c, name:bundy-william, a:polity:us, a:polity:jp, a:polity:uk]
   - id: cal.1963-04-18.finland
     when: Apr. 18
     date: '1963-04-18'
@@ -4473,7 +4476,7 @@ entries:
       c: 8f36fa78
       rows:
         - 'w.poole-joint-chiefs-of-staff 244: all'
-    tags: [name:kennedy-john-f, a:polity:sa]
+    tags: [name:kennedy-john-f, a:polity:sa, a:polity:ye]
   - id: cal.1963-04-19.china-leadership
     when: Apr. 19
     date: '1963-04-19'
@@ -4833,7 +4836,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 748: 1, 2, 3, 4'
         - 'via w.branch-parting-the-waters 748 n.1: 1, 3'
-    tags: [name:moore-william-l, name:kennedy-john-f, a:place:baltimore, a:place:chattanooga, a:place:mississippi]
+    tags: [name:moore-william-l, name:kennedy-john-f, a:place:baltimore, a:place:chattanooga, a:place:mississippi, a:polity:cu]
   - id: cal.1963-04-20.vietnam
     when: Apr. 20
     date: '1963-04-20'
@@ -4881,7 +4884,7 @@ entries:
       c: ced28008
       rows:
         - 'w.poole-joint-chiefs-of-staff 101: all'
-    tags: [name:mcnamara-robert-s]
+    tags: [name:mcnamara-robert-s, a:polity:ussr]
     time_range:
       - 1963-04-20T14:00Z
       - 1963-04-20T22:00Z
@@ -5046,7 +5049,7 @@ entries:
       c: c3937f7c
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 256: all'
-    tags: [polity:prc, name:peng-zhen, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, a:place:peking, a:polity:br]
   - id: cal.1963-04.republican-party-3
     when: Apr. 20
     date: '1963-04-20'
@@ -5184,7 +5187,7 @@ entries:
         - 'w.preston-war-council 66: 2'
         - 'via w.preston-war-council 66 n.36d: 1, 2'
         - 'w.sen-church-alleged-assassination-plots 170–72: ?'
-    tags: [name:bundy-mcgeorge]
+    tags: [name:bundy-mcgeorge, a:polity:cu]
     time_range:
       - 1963-04-21T14:00Z
       - 1963-04-21T22:00Z
@@ -5334,7 +5337,7 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1755: 1'
         - 'w.kang-sheng-nianpu 317: 2'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:hangzhou, name:kang-sheng]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:kang-sheng, a:place:hangzhou]
     time_range:
       - 1963-04-20T22:00Z
       - 1963-04-21T04:00Z
@@ -5395,7 +5398,7 @@ entries:
       c: 4a4a43d4
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 257: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking, a:polity:ca]
     time_range:
       - 1963-04-21T04:00Z
       - 1963-04-21T10:00Z
@@ -5413,7 +5416,7 @@ entries:
       c: aa41621d
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 258–59: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc+ro, name:dumitru-gheorghiu, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc+ro, name:dumitru-gheorghiu, a:place:peking, a:polity:ro]
     time_range:
       - 1963-04-21T11:00Z
       - 1963-04-21T14:00Z
@@ -5545,7 +5548,7 @@ entries:
       rows:
         - 'w.thomas-robert-kennedy 143: all'
         - 'via x.1963-04-22.attorney-generals-comments-on-cuban-refugees: all'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:polity:cu]
     time_range:
       - 1963-04-22T14:00Z
       - 1963-04-22T22:00Z
@@ -5764,7 +5767,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d671: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d672: 1, 2'
-    tags: [name:howard-lisa, name:castro-fidel, name:tito-josip-broz, name:cottrell-sterling-j, name:martin-edwin-m, a:place:caribbean]
+    tags: [name:howard-lisa, name:castro-fidel, name:tito-josip-broz, name:cottrell-sterling-j, name:martin-edwin-m, a:place:caribbean, a:polity:ussr]
   - id: cal.1963-04-22.latin-america-haiti
     when: Apr. 22
     date: '1963-04-22'
@@ -6124,7 +6127,7 @@ entries:
     also: [china-foreign]
     c: 'Bundy to State: the President is concerned about Burma and asks whether anything more can be done, and whether the U.S. can get closer to Ne Win and turn him from "so pro-Chinese a course."'
     n: '[FRUS 1961–63, XXIII, doc. 56](https://history.state.gov/historicaldocuments/frus1961-63v23/d56). Made public: FRUS 1961–63, XXIII (1994). To check: Bundy''s memorandum of Apr. 23 (cited by FRUS 1961–63, XXIII, doc. 56 n.1, as doc. 55 n.2). Names: Bundy, Ne Win, Kennedy.'
-    tags: [name:bundy-mcgeorge, name:ne-win, name:kennedy-john-f, a:polity:bu]
+    tags: [name:bundy-mcgeorge, name:ne-win, name:kennedy-john-f, a:polity:bu, a:polity:prc]
   - id: cal.1963-04-23.philippines
     when: Apr. 23
     date: '1963-04-23'
@@ -6137,7 +6140,7 @@ entries:
       c: 153f7351
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d384: 1, 2'
-    tags: [name:fulbright-j-william, name:dutton-frederick-g, name:harriman-w-averell]
+    tags: [name:fulbright-j-william, name:dutton-frederick-g, name:harriman-w-averell, a:polity:ph]
   - id: cal.1963-04-23.civil-rights-the-executive
     when: Apr. 23
     date: '1963-04-23'
@@ -6211,7 +6214,7 @@ entries:
     part_of: cal.1963-04-23.middle-east-2
     c: 'At the Gulf talks the two hold generally one view, and Britain disclaims major concern at U.S. actions there. Britain calls the Gulf vital and means to hold it: its presence deters Communism, secures oil, cheap sterling oil above all for the balance of payments, and steadies the Middle East. Kuwait''s sterling matters less, though sudden withdrawal would. Saudi instability is a later threat; the Ruler, while he lives, will keep the British commitment.'
     n: '[FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259). Made public: FRUS 1961–63, XVIII (1995).'
-    tags: [a:polity:uk, a:polity:kw]
+    tags: [a:polity:uk, a:polity:kw, a:polity:sa]
   - id: cal.1963-04-23.congo
     when: Apr. 23
     date: '1963-04-23'
@@ -6627,7 +6630,7 @@ entries:
       c: c22aac5c
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 257: all'
-    tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, a:place:peking, a:polity:ca]
   - id: cal.1963-04-24.china-leadership-15
     when: Apr. 24
     date: '1963-04-24'
@@ -6666,6 +6669,7 @@ entries:
     also: [soviet-union]
     c: National Intelligence Estimate 11-6-63, "The Soviet Role in the Arab World."
     n: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (n.5). Made public: FRUS 1961–63, V (1998). To check: NIE 11-6-63, The Soviet Role in the Arab World (cited by FRUS 1961–63, V, doc. 326 n.5).'
+    tags: [a:polity:ussr]
   - id: cal.1963-04-24.cuba-2
     when: Apr. 24
     date: '1963-04-24'
@@ -6973,7 +6977,7 @@ entries:
       c: ebea79ed
       rows:
         - 'w.poole-joint-chiefs-of-staff 272: all'
-    tags: [name:mcnamara-robert-s, a:polity:in]
+    tags: [name:mcnamara-robert-s, a:polity:in, a:polity:uk]
     time_range:
       - 1963-04-25T14:00Z
       - 1963-04-25T22:00Z
@@ -7315,7 +7319,7 @@ entries:
     thread: congo
     c: 'The Station at Léopoldville reports to CIA headquarters that it has received and reviewed a "first batch" of Tshombe''s papers: letters of Jan. 15, 1961, to Bomboko and Kasavubu approving Lumumba''s transfer to Katanga, and of Jan. 13 to Mobutu offering one million Belgian Congolese francs for his army, which Mobutu had reported to the government and turned over to the army.'
     n: '[FRUS 1964–68, XXIII, doc. 56](https://history.state.gov/historicaldocuments/frus1964-68v23/d56) (editorial note: telegram 6730 to CIA). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1961-01-15.congo-lumumba-2]]. Names: Tshombe, Bomboko, Kasavubu, Lumumba, Mobutu.'
-    tags: [name:tshombe-moise, name:bomboko-justin-marie, name:kasavubu-joseph, name:lumumba-patrice, name:mobutu-joseph-d, a:place:leopoldville, a:place:katanga]
+    tags: [name:tshombe-moise, name:bomboko-justin-marie, name:kasavubu-joseph, name:lumumba-patrice, name:mobutu-joseph-d, a:place:leopoldville, a:place:katanga, a:polity:be]
   - id: cal.1963-04-25.europe-and-the-alliance
     when: Apr. 25
     date: '1963-04-25'
@@ -7346,7 +7350,7 @@ entries:
     part_of: cal.1963-04-25.europe-and-the-alliance
     c: Majonica, for the CDU/CSU, proposes taking the Bundesrat's resolution into the committee as a preamble. For German foreign policy the formula is "Washington and Paris", not "Washington or Paris". He concedes that reunification should have been named in the joint declaration, but France is bound to it by the Germany Treaty. Furler is to be the committee's reporter. He says the Soviet protest notes show the treaty unites the West, rejects a "third force" Europe, and backs a multilateral nuclear force. He says Schröder's proposals at Brussels ended the crisis there (Wehner interjects), and expects a merger of the Communities' executives.
     n: '[[w.bundestag-stenographische-berichte-4-wahlperiode]], [73rd sitting, Apr. 25, 1963](https://dserver.bundestag.de/btp/04/04073.pdf), 3419–24. See [[cal.1963-04-25.europe-and-the-alliance]]. The order: after [[cal.1963-04-25.europe-and-the-alliance-2]], the printed order alone ([[w.bundestag-stenographische-berichte-4-wahlperiode]], 3419–24). Names: Majonica, Schröder, Wehner, Furler.'
-    tags: [polity:de, polity:fr, name:ernst-majonica, name:schroder-gerhard, name:wehner-herbert, a:place:washington, a:place:paris, a:polity:fr, a:polity:de, a:place:brussels, name:dr-furler]
+    tags: [polity:de, polity:fr, name:ernst-majonica, name:schroder-gerhard, name:wehner-herbert, name:dr-furler, a:place:washington, a:place:paris, a:polity:fr, a:polity:de, a:place:brussels, a:polity:ussr]
   - id: cal.1963-04-25.europe-and-the-alliance-4
     when: Apr. 25
     date: '1963-04-25'
@@ -7450,7 +7454,7 @@ entries:
     also: [poland, france]
     c: A French note from Bonn treats German-Polish bilateral relations.
     n: '[[w.ddf-1962]], II, no. 201, 554 n.2. Not printed: the subject only. Made public: [[w.ddf-1962]] (1999).'
-    tags: [a:place:bonn]
+    tags: [a:place:bonn, a:polity:fr]
   - id: cal.1963-04-25.soviet-union-culture-10
     when: Apr. 25
     date: '1963-04-25'
@@ -8031,7 +8035,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 261: ?'
         - 'w.kang-sheng-nianpu 317: 3'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:peking, name:kang-sheng]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:kang-sheng, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-04-27.china-leadership-2
     when: Apr. 27
@@ -8265,7 +8269,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 19–20: all'
         - 'w.black-richard-m-nixon 445: ?'
         - 'via w.ambrose-nixon II, 20 n.20: B'
-    tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel, a:polity:cu]
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel, a:polity:cu, a:polity:ussr]
   - id: cal.1963-04.republican-party-5
     when: Apr.
     date: 1963-04
@@ -8580,7 +8584,7 @@ entries:
       c: fb771570
       rows:
         - 'w.white-suite-3505 156: all'
-    tags: [name:engle-clair, name:goldwater-barry-m, a:polity:cu]
+    tags: [name:engle-clair, name:goldwater-barry-m, a:polity:cu, a:polity:ussr]
   - id: cal.1963-04.goldwater-3
     when: Apr.
     date: 1963-04
@@ -8883,7 +8887,7 @@ entries:
       c: 088828df
       rows:
         - 'w.poole-joint-chiefs-of-staff 233: all'
-    tags: [name:kennedy-john-f, name:mcnamara-robert-s]
+    tags: [name:kennedy-john-f, name:mcnamara-robert-s, a:polity:cu]
   - id: cal.1963-04.vietnam-2
     when: Apr., spring
     date: 1963-04
@@ -8894,6 +8898,7 @@ entries:
       c: 58e71fce
       rows:
         - 'w.poole-joint-chiefs-of-staff 27: all'
+    tags: [a:polity:drv]
   - id: cal.1963-04.testing-3
     when: Apr.
     date: 1963-04
@@ -8904,7 +8909,7 @@ entries:
       c: 7041116c
       rows:
         - 'w.poole-joint-chiefs-of-staff 88: all'
-    tags: [name:kennedy-john-f, a:place:geneva]
+    tags: [name:kennedy-john-f, a:place:geneva, a:polity:ussr]
   - id: cal.1963-04.testing-4
     when: Apr.
     date: 1963-04
@@ -8982,7 +8987,7 @@ entries:
       c: 5d0c0732
       rows:
         - 'w.poole-joint-chiefs-of-staff 277: all'
-    tags: [a:place:indian-ocean]
+    tags: [a:place:indian-ocean, a:polity:uk]
   - id: cal.1963-04.china
     when: Apr.
     date: 1963-04
@@ -8993,7 +8998,7 @@ entries:
       c: 6880d447
       rows:
         - 'w.poole-joint-chiefs-of-staff 280–81: all'
-    tags: [name:mcnamara-robert-s, a:polity:prc]
+    tags: [name:mcnamara-robert-s, a:polity:prc, a:polity:ussr]
   - id: cal.1963-04.alabama-birmingham
     when: Apr.
     date: 1963-04
@@ -9635,14 +9640,14 @@ entries:
     thread: china-nuclear-diplomacy
     c: 'The Joint Chiefs of Staff, at the wish of the highest quarter, send the Secretary of Defense a long report on two ways of striking at China''s nuclear program: indirect, by diplomacy and propaganda; direct, by force; by the United States alone or with its allies, Soviet support, open or tacit, hoped for. The direct options: Nationalist infiltration, sabotage and attack on the mainland; a naval blockade; a South Korean attack on North Korea to press China''s border; conventional air strikes on the nuclear sites; selective tactical nuclear strikes on Chinese targets.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 446. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). Check: the day; the report itself; the book names no source (446).'
-    tags: [polity:us, a:polity:prc, a:polity:us, a:polity:dprk]
+    tags: [polity:us, a:polity:prc, a:polity:us, a:polity:dprk, a:polity:ussr, a:polity:rok]
   - id: cal.1963-04.china-nuclear-diplomacy-2
     when: Apr.
     date: 1963-04
     thread: china-nuclear-diplomacy
     c: 'LeMay, acting chairman of the Joint Chiefs, in a memorandum on their report: openly forcing China is unrealistic, and a treaty forced on China could not be enforced. Unilateral American action, blockade or force, must reckon with Chinese retaliation and escalation, and making it lawful abroad would be harder still; Soviet cooperation, even tacit, would change this, the Soviets standing as a buffer between escalation and forcing terms on Peking.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 446–47. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). See [[cal.1963-04.china-nuclear-diplomacy]]. Names: LeMay. Check: the memorandum''s day; the book names no source (446–47).'
-    tags: [ok:fields-place, polity:us, name:lemay-curtis-e, a:polity:prc, a:place:peking]
+    tags: [ok:fields-place, polity:us, name:lemay-curtis-e, a:polity:prc, a:place:peking, a:polity:ussr]
   - id: cal.1963-04.china-propaganda
     when: Apr.
     date: 1963-04
@@ -9650,7 +9655,7 @@ entries:
     thread: china-propaganda
     c: 'Peking 北京. The second session of the Third National Committee of the Federation of Literary and Art Circles 全国文联. Zhou Yang 周扬 reports, "Strengthen the literary and art front, oppose revisionism": opposing revisionism, above all Soviet revisionism in literature and art, is the present fighting task.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 383. Made public: [[w.qian-xiangli-lishi-de-bianju]], 383 (2008). See [[cal.1963-04-19.china-leadership]]. Names: Zhou Yang. Check: the days: the book gives the month only.'
-    tags: [polity:prc, name:zhou-yang, a:place:peking]
+    tags: [polity:prc, name:zhou-yang, a:place:peking, a:polity:ussr]
   - id: cal.1963-04-30.europe-and-the-alliance-federal-republic
     when: Apr. 30
     date: '1963-04-30'
@@ -9742,6 +9747,7 @@ entries:
       - cal.1963-04-09.yugoslavia
     c: Meetings of electors nominate the candidates for the Communal, District, Republican and Federal Assemblies; they are officially said to have been attended by about 7,000,000 people.
     n: '[[w.keesings-contemporary-archives]], 19680 (General Elections). See [[cal.1963-04-07.yugoslavia]]. Check: the days of the meetings.'
+    tags: [a:polity:yu]
   - id: cal.1963-04.africa
     when: Apr.
     date: 1963-04
@@ -9880,7 +9886,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d51: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d259: 2'
-    tags: [name:talbot-phillips, name:roger-stevens, a:place:persian-gulf, a:place:london, a:polity:uk]
+    tags: [name:talbot-phillips, name:roger-stevens, a:place:persian-gulf, a:place:london, a:polity:uk, a:polity:kw]
   - id: cal.1963-04-30.health
     when: Apr. 30
     date: '1963-04-30'
@@ -10002,6 +10008,7 @@ entries:
       - cal.1963.congo
     c: The CIA, with State and Defense, decides to expand the Congolese air support to more aircraft, pilots and maintenance men.
     n: '[FRUS 1964–68, XXIII, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v23/d168). Made public: FRUS 1964–68, XXIII (2013).'
+    tags: [a:polity:zr]
   - id: cal.1963-04.space
     when: Apr.
     date: 1963-04

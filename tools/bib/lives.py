@@ -141,7 +141,7 @@ def split_name(name):
 # "source/authority" we're relying on"). Nothing else.
 # STYLE, `authority`: one of 'wikidata:Q11626638' (the item), 'wikipedia:ja:野坂参三' (the language and the article),
 # 'w.card-id, 123' (a card of the catalogue, with the page), a web address, or `recalled`: an agent's own knowledge, to
-# check, which any source outweighs (the owner, Dec. 30, 2026). A better authority (the person's own
+# check, which any source outweighs (the owner, Dec. 29, 2026). A better authority (the person's own
 # usage, a source of the span, a reference work) takes the place of Wikidata's or Wikipedia's. A name in quotation marks
 # is Pinyin read from the characters and rests on none. A row with an authority may keep a key older than its name (keys
 # are permanent: shukuya-eiichi, Shukutani Eiichi). The names table shows the authority (tools/names/table.py).

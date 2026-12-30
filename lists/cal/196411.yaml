@@ -104,7 +104,7 @@ entries:
       rows:
         - 'w.westmoreland-soldier-reports 110: 1, 2'
         - 'via x.1964-11-01.westmoreland-request-american-planes: 1'
-    tags: [name:westmoreland-william]
+    tags: [name:westmoreland-william, a:polity:rvn]
     time_range:
       - 1964-11-01T01:00Z
       - 1964-11-01T09:00Z
@@ -1730,7 +1730,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 684: ?'
         - 'w.zhou-enlai-waijiao-huodong 427: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:uk, name:ye-jizhuang, a:polity:prc, name:douglas-jay]
+    tags: [name:zhou-enlai, polity:prc, polity:uk, name:ye-jizhuang, name:douglas-jay, a:polity:prc]
     time_range:
       - 1964-11-02T22:00Z
       - 1964-11-03T04:00Z
@@ -2595,7 +2595,7 @@ entries:
       rows:
         - 'w.kang-sheng-nianpu 357: 1'
         - 'via w.kang-sheng-nianpu 357 n.1718: 1'
-    tags: [name:zhou-enlai, name:he-long, name:kang-sheng, name:liu-xiao, name:wu-xiuquan, name:pan-zili, name:qiao-guanhua, polity:prc]
+    tags: [name:zhou-enlai, name:he-long, name:kang-sheng, name:liu-xiao, name:wu-xiuquan, name:pan-zili, name:qiao-guanhua, polity:prc, a:polity:ussr]
   - id: cal.1964-11-04.vietnam-air-war
     when: Nov. 4
     date: '1964-11-04'
@@ -2967,7 +2967,7 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1834: all'
         - 'w.peng-zhen-nianpu-1902 IV, 369: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:liu-shaoqi, name:peng-zhen, name:chen-boda, name:lu-dingyi, vis:only:prc, a:place:peking]
+    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:liu-shaoqi, name:peng-zhen, name:chen-boda, name:lu-dingyi, vis:only:prc, a:place:peking, a:polity:ussr]
   - id: cal.1964-11-05.china-leadership-10
     when: Nov. 5
     date: '1964-11-05'
@@ -3469,7 +3469,7 @@ entries:
     thread: china-foreign
     c: On the way home from Algeria, Chen Yi 陈毅 cables his greetings to the leaders of the countries he flies over, Mongi Slim of Tunisia, "Maqike" 马齐克 of Libya, Faisal of Saudi Arabia, Bhutto of Pakistan, Swaran Singh of India, and Ne Win and U Thi Han 吴蒂汉 of Burma.
     n: '[[w.chen-yi-nianpu]], 1067. Made public: [[w.chen-yi-nianpu]], 1067 (1995; marking not seen). Names: Chen Yi, Slim, Maziq, Faisal, Bhutto, Swaran Singh, Ne Win, U Thi Han.'
-    tags: [polity:prc, polity:tn, polity:ly, polity:sa, polity:pk, polity:in, polity:bu, name:chen-yi, name:slim-mongi, name:maziq-husayn-yusuf, name:faisal-ibn-abd-al-aziz-al-saud, name:bhutto-zulfikar-ali, name:singh-swaran, name:ne-win, ok:fields-place, polity:dz, a:polity:dz, a:polity:tn, a:polity:ly, a:polity:sa, a:polity:pk, a:polity:in, a:polity:bu, name:u-thi-han]
+    tags: [polity:prc, polity:tn, polity:ly, polity:sa, polity:pk, polity:in, polity:bu, name:chen-yi, name:slim-mongi, name:maziq-husayn-yusuf, name:faisal-ibn-abd-al-aziz-al-saud, name:bhutto-zulfikar-ali, name:singh-swaran, name:ne-win, ok:fields-place, polity:dz, name:u-thi-han, a:polity:dz, a:polity:tn, a:polity:ly, a:polity:sa, a:polity:pk, a:polity:in, a:polity:bu]
   - id: cal.1964-11-06.china-2
     when: Nov. 6
     date: '1964-11-06'
@@ -4347,7 +4347,7 @@ entries:
     thread: soviet-union-leadership
     c: The Presidium (P 171/III) approves the work of the CPSU delegation at its meeting with the Chinese party and government delegation in Moscow for the anniversary of October.
     n: '[[w.khrushchev-1964-stenogrammy]], 356–57 (doc. 33; RGANI, f. 3, op. 18, d. 296, l. 2). Made public: 2007. See [[cal.1964-11-08.china]]. Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:place:moscow]
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:place:moscow, a:polity:prc]
   - id: cal.1964-11-09.china-leadership
     when: Nov. 9
     date: '1964-11-09'
@@ -4904,7 +4904,7 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1836: all'
         - 'w.peng-zhen-nianpu-1902 IV, 370–71: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, vis:only:prc, a:polity:ussr]
   - id: cal.1964-11-10.china-leadership-11
     when: Nov. 10
     date: '1964-11-10'
@@ -4916,7 +4916,7 @@ entries:
       c: 4e75ab05
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 370: all'
-    tags: [polity:prc, name:peng-zhen, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, a:place:peking, a:polity:jp]
     time_range:
       - 1964-11-09T22:00Z
       - 1964-11-10T04:00Z
@@ -5539,7 +5539,7 @@ entries:
       c: 0d0e434b
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 371: all'
-    tags: [polity:prc, name:peng-zhen, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, a:place:peking, a:polity:ro]
     time_range:
       - 1964-11-11T22:00Z
       - 1964-11-12T04:00Z
@@ -5691,7 +5691,7 @@ entries:
       c: 21723e6e
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 69: 3'
-    tags: [name:brezhnev-leonid, name:kozlov-frol-r, polity:ussr, vis:only:ussr, name:v-i-polyakov, name:kulakov]
+    tags: [name:brezhnev-leonid, name:kozlov-frol-r, polity:ussr, vis:only:ussr, name:v-i-polyakov, name:kulakov, a:polity:prc]
     aliases: [cal.1964-11-13.soviet-union-agriculture]
   - id: cal.1964-11-13.china-leadership
     when: Nov. 13
@@ -5959,7 +5959,7 @@ entries:
       c: 1c54ccb7
       rows:
         - 'w.poole-joint-chiefs-of-staff-2012 202: all'
-    tags: [name:lemnitzer-lyman-l]
+    tags: [name:lemnitzer-lyman-l, a:polity:zr, a:polity:be]
     time_range:
       - 1964-11-14T08:00Z
       - 1964-11-14T16:00Z
@@ -6565,7 +6565,7 @@ entries:
         - 'w.friedman-shadow-cold-war 125: ?'
         - 'via x.1964-11-16.speech-brezhnev-communist-party-plenum-november-16: ?'
         - 'w.prezidium-tsk-kpss-1954 I, 1180 n.12, 1183 n.52: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
-    tags: [name:brezhnev-leonid, name:podgorny-nikolai-v, name:kozlov-frol-r, name:adzhubei-aleksei, name:shelest-petro-y, name:shelepin-aleksandr-n, name:demichev-pyotr-n, name:mazurov-kirill-t, polity:ussr, vis:only:ussr@8.10, name:konotop, name:kulakov, name:rashidov, name:satyukov, name:semichastny, name:epishev, name:lutak, name:zhigalin, name:zarobyan]
+    tags: [name:brezhnev-leonid, name:podgorny-nikolai-v, name:kozlov-frol-r, name:adzhubei-aleksei, name:shelest-petro-y, name:shelepin-aleksandr-n, name:demichev-pyotr-n, name:mazurov-kirill-t, polity:ussr, vis:only:ussr@8.10, name:konotop, name:kulakov, name:rashidov, name:satyukov, name:semichastny, name:epishev, name:lutak, name:zhigalin, name:zarobyan, a:polity:prc]
     variants:
       - unit: '6'
         witness: w.schattenberg-brezhnev
@@ -6623,7 +6623,7 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 883: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1837: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 371–72: ?'
-    tags: [name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kim-il-sung, polity:prc, polity:dprk, vis:only:prc+dprk]
+    tags: [name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kim-il-sung, polity:prc, polity:dprk, vis:only:prc+dprk, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1964-11-16.china-leadership-4
     when: Nov. 16
@@ -7276,7 +7276,7 @@ entries:
     part_of: cal.1964-11-16.soviet-union-leadership-2
     c: 'Brezhnev reports on consultations with fraternal parties: the bourgeois press sowed talk of a changed line, disturbing some parties at first; closed information helped; the Presidium received Austrian, British, Hungarian, Danish, Italian and French delegations and met the Polish leadership and Tsedenbal.'
     n: '[[w.khrushchev-1964-stenogrammy]], 410–11 (sec. III, doc. 36, the unedited stenogram; RGANI, f. 2, op. 1, d. 762, ll. 1–133). Made public: 2007. Names: Brezhnev, Tsedenbal.'
-    tags: [name:brezhnev-leonid, name:tsedenbal, polity:ussr, vis:only:ussr]
+    tags: [name:brezhnev-leonid, name:tsedenbal, polity:ussr, vis:only:ussr, a:polity:at, a:polity:uk, a:polity:hu, a:polity:dk, a:polity:it, a:polity:fr, a:polity:pl]
   - id: cal.1964-11-16.soviet-union-leadership-40
     when: Nov. 16
     date: '1964-11-16'
@@ -7292,7 +7292,7 @@ entries:
       c: b7988e4c
       rows:
         - 'w.khrushchev-1964-stenogrammy 411: 2'
-    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:jp, a:polity:id, a:polity:yu]
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:jp, a:polity:id, a:polity:yu, a:polity:prc]
   - id: cal.1964-11-16.china-polemic
     when: Nov. 16
     date: '1964-11-16'
@@ -7402,7 +7402,7 @@ entries:
     part_of: cal.1964-11-16.soviet-union-leadership-2
     c: 'Brezhnev: the Presidium, after consulting fraternal parties, invited delegations of Bulgaria, Hungary, North Vietnam, East Germany, China, Korea, Cuba, Mongolia, Poland, Romania, Czechoslovakia, Yugoslavia and Algeria, Albania through friendship societies; all socialist states but Albania came. The parties back the plenum, though Italians, British and Austrians fault points, Italy its surprise and telling; most doubts are answered.'
     n: '[[w.khrushchev-1964-stenogrammy]], 412 (doc. 36, the unedited stenogram; RGANI, f. 2, op. 1, d. 762, ll. 1–133). Made public: 2007. Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:bg, a:polity:hu, a:polity:drv, a:polity:ddr, a:polity:prc, a:polity:cu, a:polity:mn, a:polity:pl, a:polity:ro, a:polity:cs, a:polity:yu, a:polity:dz, a:polity:al, a:polity:it]
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:bg, a:polity:hu, a:polity:drv, a:polity:ddr, a:polity:prc, a:polity:cu, a:polity:mn, a:polity:pl, a:polity:ro, a:polity:cs, a:polity:yu, a:polity:dz, a:polity:al, a:polity:it, a:polity:uk]
   - id: cal.1964-11-16.soviet-union-leadership-45
     when: Nov. 16
     date: '1964-11-16'
@@ -7686,7 +7686,7 @@ entries:
       rows:
         - 'w.branch-pillar-of-fire 539: 1, 2'
         - 'via x.1964-11-18.chicago-lhm-dated-nov-18-1964-fmx: 1'
-    tags: [name:muhammad-elijah, name:malcolm-x, a:place:chicago]
+    tags: [name:muhammad-elijah, name:malcolm-x, a:place:chicago, a:polity:sa]
   - id: cal.1964-11-18.china-leadership
     when: Nov. 18
     date: '1964-11-18'
@@ -8193,6 +8193,7 @@ entries:
         - 'via x.1995.50-nam-quan-doi-nhan-dan: 1'
         - 'via x.1995.lich-su-dang-cong-san-viet-nam-tap-2: 1'
         - 'w.lich-su-khang-chien-chong-my IV, 34: 1'
+    tags: [a:polity:drv]
   - id: cal.1964-11-20.civil-rights-the-executive
     when: Nov. 20
     date: '1964-11-20'
@@ -8766,7 +8767,7 @@ entries:
     also: [comecon, albania]
     c: Chen Yi 陈毅 and Behar Shtylla 贝哈尔·什图拉, Albania's Foreign Minister, exchange cables on the fifteenth anniversary of relations.
     n: '[[w.chen-yi-nianpu]], 1070. Made public: [[w.chen-yi-nianpu]], 1070 (1995; marking not seen). Names: Chen Yi, Behar Shtylla.'
-    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, a:polity:al, name:behar-shtylla]
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, name:behar-shtylla, a:polity:al]
   - id: cal.1964-11-22.china-leadership-8
     when: Nov. 22
     date: '1964-11-22'
@@ -9049,7 +9050,7 @@ entries:
       c: 01baa6b6
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 373: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc+jp, ok:fields-place]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc+jp, ok:fields-place, a:polity:jp]
   - id: cal.1964-11-23.china-leadership-10
     when: Nov. 23
     date: '1964-11-23'
@@ -9057,7 +9058,7 @@ entries:
     also: [comecon, albania]
     c: Chen Yi 陈毅 at the reception of Nesti Nase 奈斯蒂·纳赛, Albania's Ambassador, for the fifteenth anniversary of relations.
     n: '[[w.chen-yi-nianpu]], 1070. The words: 晚上 (1070). Made public: [[w.chen-yi-nianpu]], 1070 (1995; marking not seen). Names: Chen Yi, Nesti Nase.'
-    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, a:polity:al, name:nesti-nase]
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, name:nesti-nase, a:polity:al]
     time_range:
       - 1964-11-23T11:00Z
       - 1964-11-23T14:00Z
@@ -9088,7 +9089,7 @@ entries:
         - 'w.rusk-as-i-saw-it-1990 279: 2'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 2'
         - 'w.poole-joint-chiefs-of-staff-2012 202: 1, 2, 3'
-    tags: [name:carlson-paul-e, a:place:stanleyville, a:place:paulis]
+    tags: [name:carlson-paul-e, a:place:stanleyville, a:place:paulis, a:polity:be]
     time_range:
       - 1964-11-24T02:00Z
       - 1964-11-24T06:00Z
@@ -9135,6 +9136,7 @@ entries:
         - 'w.macv-command-history-1964 61–62: 1, 2, 3'
         - 'via w.macv-command-history-1964 62 n.33a: 1'
         - 'via w.macv-command-history-1964 62 n.33b: 3'
+    tags: [a:polity:rvn]
     time_range:
       - 1964-11-24T01:00Z
       - 1964-11-24T09:00Z
@@ -9363,7 +9365,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d359: all'
         - 'w.ball-past-has-another-pattern 324–25: all'
-    tags: [name:ball-george-w, name:johnson-lyndon-b, name:spaak-paul-henri, name:mcnamara-robert-s, name:rusk-dean, name:mccone-john-a, name:wheeler-earle, a:place:paulis]
+    tags: [name:ball-george-w, name:johnson-lyndon-b, name:spaak-paul-henri, name:mcnamara-robert-s, name:rusk-dean, name:mccone-john-a, name:wheeler-earle, a:place:paulis, a:polity:fr]
   - id: cal.1964-11-25.vietnam-force-levels
     when: Nov. 25
     date: '1964-11-25'
@@ -9577,7 +9579,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v18/d110: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d6: 2'
-    tags: [name:battle-lucius-d, a:place:cairo, a:place:stanleyville, name:talbot-phillips]
+    tags: [name:battle-lucius-d, name:talbot-phillips, a:place:cairo, a:place:stanleyville, a:polity:be]
   - id: cal.1964-11-26.vietnam-congress
     when: Nov. 26
     date: '1964-11-26'
@@ -9636,7 +9638,7 @@ entries:
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 70: 2'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 52, 70: 3'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 52, 70–71: 4'
-    tags: [polity:ussr, name:brezhnev-leonid, name:malinovsky-rodion-y, name:gromyko-andrei, name:podgorny-nikolai-v, name:shelepin-aleksandr-n, vis:only:ussr, name:solomentsev, ok:note-substance, a:place:rostov, a:place:kuban, a:place:kazakhstan, a:polity:al, a:polity:fi, a:polity:tr, a:place:krasnodar, a:place:uzbekistan]
+    tags: [polity:ussr, name:brezhnev-leonid, name:malinovsky-rodion-y, name:gromyko-andrei, name:podgorny-nikolai-v, name:shelepin-aleksandr-n, vis:only:ussr, name:solomentsev, ok:note-substance, a:place:rostov, a:place:kuban, a:place:kazakhstan, a:polity:al, a:polity:fi, a:polity:tr, a:place:krasnodar, a:place:uzbekistan, a:polity:pl]
   - id: cal.1964-11-26.china-leadership
     when: Nov. 26
     date: '1964-11-26'
@@ -9657,7 +9659,7 @@ entries:
         - 'w.dikotter-cultural-revolution 25 n.33: ?'
         - 'w.qian-xiangli-lishi-de-bianju 389: 4'
         - 'w.qian-xiangli-lishi-de-bianju 397: 3, 5'
-    tags: [name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:li-fuchun, name:bo-yibo, polity:prc, vis:only:prc, name:xie-fuzhi, name:qi-yanming, a:place:yibin]
+    tags: [name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:li-fuchun, name:bo-yibo, polity:prc, vis:only:prc, name:xie-fuzhi, name:qi-yanming, a:place:yibin, a:polity:ussr]
     time_range:
       - 1964-11-26T04:00Z
       - 1964-11-26T10:00Z
@@ -9981,7 +9983,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 374: all'
         - 'w.chen-yi-nianpu 1070: ?'
         - 'w.chen-yi-nianpu 1071: ?'
-    tags: [polity:prc, polity:id, name:chen-yi, name:sukarno, name:subandrio, a:polity:id, name:ahmad-yani]
+    tags: [polity:prc, polity:id, name:chen-yi, name:sukarno, name:subandrio, name:ahmad-yani, a:polity:id]
     time_range:
       - 1964-11-26T23:00Z
       - 1964-11-27T05:00Z
@@ -10206,7 +10208,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 430: 1'
         - 'w.kang-sheng-nianpu 358: 2'
         - 'via w.kang-sheng-nianpu 358 n.1727: 2'
-    tags: [polity:prc, polity:al, name:zhou-enlai, name:deng-yingchao, a:place:peking, a:polity:al, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:kang-sheng]
+    tags: [polity:prc, polity:al, name:zhou-enlai, name:deng-yingchao, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, a:polity:al]
     time_range:
       - 1964-11-28T11:00Z
       - 1964-11-28T14:00Z
@@ -10325,7 +10327,7 @@ entries:
     also: [comecon, albania]
     c: Chen Yi 陈毅 cables Behar Shtylla 贝哈尔·什图拉 on the twentieth anniversary of Albania's liberation.
     n: '[[w.chen-yi-nianpu]], 1071. Made public: [[w.chen-yi-nianpu]], 1071 (1995; marking not seen). Names: Chen Yi, Behar Shtylla.'
-    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, a:polity:al, name:behar-shtylla]
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, name:behar-shtylla, a:polity:al]
   - id: cal.1964-11-28.china-leadership-11
     when: Nov. 28
     date: '1964-11-28'
@@ -10363,7 +10365,7 @@ entries:
     also: [france]
     c: 'De Gaulle to Foccart: when the people of the Congo-Brazzaville missions come to bewail their fate, have them reread Louis Badila''s article in *La Semaine africaine* of Nov. 22 and what it writes of de Gaulle on the attacks; "demagogues in cassocks", as they too often are, will have helped bring on the events threatening them; they should not count on his support until they change attitude and talk.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Nov. 28, 1964, note for Jacques Foccart about a Congo-Brazzaville weekly. Names: de Gaulle, Foccart, Badila. Check: the place.'
-    tags: [name:de-gaulle-charles, name:jacques-foccart, name:louis-badila]
+    tags: [name:de-gaulle-charles, name:jacques-foccart, name:louis-badila, a:polity:zr]
   - id: cal.1964-11-28.defense-soviet-forces
     when: Nov. 28
     date: '1964-11-28'
@@ -10603,7 +10605,7 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1923: ?'
         - 'w.kang-sheng-nianpu 358: 2'
         - 'via w.kang-sheng-nianpu 358 n.1728: 2'
-    tags: [name:mao-zedong, polity:zr, polity:prc, polity:us, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, a:polity:zr, a:place:leopoldville]
+    tags: [name:mao-zedong, polity:zr, polity:prc, polity:us, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, a:polity:zr, a:place:leopoldville, a:polity:be]
     time_range:
       - 1964-11-28T22:00Z
       - 1964-11-29T04:00Z
@@ -11298,7 +11300,7 @@ entries:
       c: dca44d90
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 374: all'
-    tags: [polity:prc, name:peng-zhen, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, a:place:peking, a:polity:cu]
   - id: cal.1964-11-30.china-leadership-5
     when: Nov. 30
     date: '1964-11-30'
@@ -11507,7 +11509,7 @@ entries:
     thread: king
     c: King wants to meet high British officials; on Baumgardner's recommendation the FBI briefs the British, within three days, on King's purported Communist ties and private life.
     n: '[[w.report-of-the-department]], 133. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 133). Names: King, Baumgardner.'
-    tags: [name:king-martin-luther-jr]
+    tags: [name:king-martin-luther-jr, a:polity:uk]
   - id: cal.1964-11.africa-algeria-morocco
     when: Nov.
     date: 1964-11
@@ -11533,7 +11535,7 @@ entries:
       rows:
         - 'w.kang-sheng-nianpu 358: 1'
         - 'via w.kang-sheng-nianpu 358 n.1729: 1'
-    tags: [name:kang-sheng, polity:prc]
+    tags: [name:kang-sheng, polity:prc, a:polity:it]
   - id: cal.1964-11.republican-party-10
     when: Nov., after the election
     date: 1964-11
@@ -11651,7 +11653,7 @@ entries:
     thread: cyprus
     c: The government of Cyprus permits a Turkish troop rotation, the action Bernardes's letter is to cite against it.
     n: '[FRUS 1964–68, XVI, doc. 176](https://history.state.gov/historicaldocuments/frus1964-68v16/d176) (Belcher, Feb. 10, 1965: "GOC action last November permitting rotation"). See [[cal.1965-02-09.cyprus]]. Names: Bernardes. Check: the day; that the rotation was Turkish.'
-    tags: [name:bernardes-carlos-alfredo, a:polity:cy]
+    tags: [name:bernardes-carlos-alfredo, a:polity:cy, a:polity:tr]
   - id: cal.1964-11.elections-1964-2
     when: Nov., after the 3rd
     date: 1964-11
@@ -11872,5 +11874,5 @@ entries:
         - 'w.ambrose-nixon vol. 2, 49: all'
         - 'via w.ambrose-nixon II, 50 n.23: D'
         - 'w.black-richard-m-nixon 463: A, B'
-    tags: [name:kennedy-john-f, a:place:bay-of-pigs, a:polity:cu, name:nixon-richard-m, ok:fields-place]
+    tags: [name:kennedy-john-f, name:nixon-richard-m, ok:fields-place, a:place:bay-of-pigs, a:polity:cu, a:polity:ussr]
     aliases: [cal.1964-11.cuba-bay-of-pigs-5]

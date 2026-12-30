@@ -1,7 +1,7 @@
 """The names of the calendar's foreign persons in their own language's letters, from Wikidata, for the tooltip of a
 "Names:" link and, for a Chinese, Japanese or Korean name, his name entry's heading and his first "Names:" on a page
 (the owner, Dec. 29, 2026, rules/owner-words/2026-12.md, "names": "their standard form in the language's own script").
-A register's fact, by the rule for the registers (the owner, Dec. 30, 2026: a lower minimum of authority, marked, and
+A register's fact, by the rule for the registers (the owner, Dec. 29, 2026: a lower minimum of authority, marked, and
 settled by better evidence): each row names its item, and no line, note or tag of an entry is changed.
 
     python3 -I tools/names/native.py --cache DIR [--write]    ask, and write sources/names-native.tsv

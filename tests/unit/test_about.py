@@ -78,7 +78,8 @@ def test_titles_and_adjectives_not_read(small):
 
 
 def test_exempt_listed_unless_the_entry_holds_it(small):
-    t, ex = tags(small, "Jackson speaks in Germany.")
+    assert tags(small, "Jackson speaks in Germany.")[0] == ["a:polity:de"]             # the Federal Republic
+    t, ex = tags(small, "Jackson speaks of the Soviet forces in Germany.")
     assert t == [] and [x[:3] for x in ex] == [("Jackson", "a:place:jackson", "a tagged person's surname"),
                                                ("Germany", "a:polity:de", "names two places, or a man")]
     t, ex = tags(small, "Jackson: the sit-ins.", place="jackson")                      # its place settles it

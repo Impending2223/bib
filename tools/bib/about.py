@@ -8,8 +8,8 @@ STYLE
  1. The tags. `a:place:<key>` for each row of the gazetteer (sources/places.yaml) the line (`c`) names: a city, a
     U.S. State, a province of China (in Pinyin or in its characters), a region (a Land or Bezirk of the two Germanys, a
     State of India, Viet Bac: rows `kind: region`). `a:polity:<code>` for each nation of sources/polities.yaml the line
-    names by name (its register name less its gloss, and the names of NATION_NAMES); never by an adjective ("Soviet")
-    or an abbreviation ("U.S."), which name an actor more often than a place. The form leaves room for the persons
+    names by name (its register name less its gloss, and the names of NATION_NAMES), or by its adjective or its thread
+    (STYLE 9); never by an abbreviation ("U.S."). The form leaves room for the persons
     (`a:name:<key>`) and for `p:` tags beside them. Stored, never shown on the site.
  2. How a name is found: whole words, case kept, the longest name first over all the names at once ("West Berlin" is
     not also Berlin; "New Mexico" is not Mexico; "Republic of China" is not China); a title's words (italics) and a
@@ -38,8 +38,15 @@ STYLE
     committee's hearing or report, or an act on Capitol Hill, and has no place field, lies at Washington: the run adds
     `i:place:washington`.
  8. An exempt name the words beside it settle (settled): "Washington" is the city but as a man's or the State's; a
-    nation or city abroad whose name is a man's too (ABROAD) is itself in another country's thread; any other after "in",
+    nation or city abroad whose name is a man's too (ABROAD) is itself in another country's thread; one two nations bear
+    (TWO_NATIONS) no preposition settles, nor "in Germany" where the line speaks of the East (EAST); any other after "in",
     "at", "near" and the like, or alone at the head ("Montgomery. ") or with its State ("Montgomery, Ala."), is the place.
+ 9. A nation implied (the owner, Dec. 29, 2026: "places by necessary implication"; "a mechanical "addressed" tag applied
+    to all entries in relevant threads"): the nation whose name the entry's own thread, or the nearest thread over it,
+    bears ("Burma"; "China: Agriculture"); and the nation of an adjective in the line ("the Congolese negotiators",
+    "Soviet missiles"; NATION_OF), but where the word is part of another thing's name or says a language or a descent
+    (NOT_NATION_AFTER, NOT_NATION_BEFORE). An adjective two nations share ("German", "Korean", "Indian", "Dominican",
+    "Guinean") implies none. They are `a:polity:` tags like the rest, and an `x:` tag takes one off.
 """
 import re
 
@@ -94,10 +101,18 @@ STATE_AFTER = re.compile(rf"^, (?:{STATES})(?=\W|$)")
 AFTER_AT = re.compile(r"^(?:[.,;:)]|$| (?!and\b|[A-Z(]))")
 ABROAD = {"Jordan", "Chad", "Aden", "Goa", "Oran", "Colombo", "Holland"}
 CITY_ALWAYS = {"Washington"}
+TWO_NATIONS = {"Korea", "Vietnam", "Viet Nam", "Punjab"}      # "in Korea" does not say which
+# "in Germany" is the Federal Republic, but where the line speaks of the East, of the Reich, or of Germany as a whole
+EAST = re.compile(r"\bEast|\bUlbricht|\bPankow|\bDDR\b|\bGDR\b|\bHitler|\bNazi|\bReich\b|[Rr]eunifi|\b19[1-4]\d\b|\bboth\b|\btwo Germ"
+                  r"|(?:Soviet|Russian)s?(?:['’]s?)? (?:[Tt]roops|[Ff]orces|[Dd]ivisions|[Aa]rm(?:y|ies)|[Mm]issiles)")
+
+
 
 
 def settled(name, before, after, us):
     """True where an exempt name is the place (STYLE 8). us: the entry is a U.S. thread's (None: not known)."""
+    if name in TWO_NATIONS or (name == "Germany" and EAST.search(before + name + after)):
+        return False
     if name in CITY_ALWAYS:
         return not re.match(r"(?:['’]s)? (?:State|Territory|Gov\.|Irving|Platt)\b", after)
     if name in ABROAD and us is False:
@@ -106,6 +121,32 @@ def settled(name, before, after, us):
         return True
     m = re.search(r"\b(?:in|at|near|outside|around|visits?|leaves?|reach(?:es)?|northern|southern|eastern|western)\s$", before, re.I)
     return bool(m) and bool(AFTER_AT.match(after)) and not re.match(r"['’]s\b", after)
+
+
+# A nation's adjective -> its code (STYLE 9).
+NATION_OF = {a: k for k, v in {
+    "af": "Afghan", "al": "Albanian", "dz": "Algerian", "ar": "Argentine", "au": "Australian", "at": "Austrian", "be": "Belgian",
+    "bo": "Bolivian", "br": "Brazilian", "bg": "Bulgarian", "bu": "Burmese", "kh": "Cambodian", "ca": "Canadian", "lk": "Ceylonese",
+    "cl": "Chilean", "co": "Colombian", "zr": "Congolese", "cu": "Cuban", "cy": "Cypriot", "cs": "Czechoslovak|Czechoslovakian",
+    "dk": "Danish", "ec": "Ecuadorean|Ecuadorian", "uar": "Egyptian", "et": "Ethiopian", "fi": "Finnish", "fr": "French", "gh": "Ghanaian",
+    "gr": "Greek", "gt": "Guatemalan", "ht": "Haitian", "hn": "Honduran", "hu": "Hungarian", "id": "Indonesian", "ir": "Iranian",
+    "iq": "Iraqi", "il": "Israeli", "it": "Italian", "jm": "Jamaican", "jp": "Japanese", "jo": "Jordanian", "ke": "Kenyan",
+    "kw": "Kuwaiti", "la": "Lao|Laotian", "lb": "Lebanese", "ly": "Libyan", "ml": "Malian", "mr": "Mauritanian", "mx": "Mexican",
+    "mn": "Mongolian", "ma": "Moroccan", "np": "Nepalese|Nepali", "ni": "Nicaraguan", "ng": "Nigerian", "dprk": "North Korean",
+    "drv": "North Vietnamese", "no": "Norwegian", "pk": "Pakistani", "pa": "Panamanian", "py": "Paraguayan", "pe": "Peruvian",
+    "ph": "Philippine|Filipino", "pl": "Polish", "pt": "Portuguese", "rh": "Rhodesian", "ro": "Rumanian|Romanian", "sa": "Saudi",
+    "sn": "Senegalese", "so": "Somali", "za": "South African", "rok": "South Korean", "rvn": "South Vietnamese", "ussr": "Soviet|Soviets|Russian|Russians",
+    "es": "Spanish", "sd": "Sudanese", "se": "Swedish", "ch": "Swiss", "sy": "Syrian", "th": "Thai", "tn": "Tunisian", "tr": "Turkish",
+    "uk": "British", "uy": "Uruguayan", "ve": "Venezuelan", "de": "West German", "ddr": "East German", "ye": "Yemeni",
+    "yu": "Yugoslav|Yugoslavian", "prc": "Chinese", "nl": "Dutch", "is": "Icelandic", "ie": "Irish", "roc": "Chinese Nationalist|Nationalist Chinese",
+}.items() for a in v.split("|")}
+NATION_ADJ = re.compile(r"(?:(?<![\w-])|(?<=\b[Aa]nti-)|(?<=\b[Pp]ro-))(?:" + "|".join(sorted(map(re.escape, NATION_OF), key=len, reverse=True)) + r")(?![\w-])")
+NOT_NATION_AFTER = re.compile(r"^(?:['’]s? | )?(?:Americans?|Canadians?|Columbia|Honduras|Guiana|Guinea|Togo|Somaliland|Cameroons?|Catholics?|"
+                              r"Quarter|Room|Lick|Hill|Congo|Sudan|Equatorial|Polynesia|Cypriots?|language|speak\w*|text|"
+                              r"restaurant|cuisine|cooking|food|wine|toast|horn|doors?|cheese|accent|descent|origin|ancestry|name|word|gives?|"
+                              r"has|roulette|Tea|Orthodox|prints?|reads?|says?|Harlem|West Indies|Broadcasting|Petroleum|Leyland|Airways|and Creole|Embassy Row|War\b(?! Min| Off))\b")
+NOT_NATION_BEFORE = re.compile(r"(?:\b(?:[Ii]n|into|from|speaks?|speaking|of|knows?|knowing|learn\w*|stud\w+|teach\w*|(?:French|English|German|Spanish) and|good|fluent|perfect|poor|the paper's|Pennsylvania|Overseas|overseas|the|[Aa]nti|pro|ethnic|born)|[\w.]+-) $")
+LANGUAGE_AFTER = re.compile(r"^(?:[.,;:)]|$| (?:and|or|as|by|on|the|a|to|at)\b)")
 
 
 SETTLES = ("a person's name (NAMED_PEOPLE)", "a tagged person's surname", "names two places, or a man", "under four letters")
@@ -237,6 +278,31 @@ class Index:
         for k, p in cnmap.gazetteer().items():
             if p.get("area") and p.get("unit"):
                 self.provinces.setdefault(p["unit"], k)
+
+
+def implied(e, text, nation):
+    """The codes of the nations an entry implies, its thread's (`nation`) and its adjectives' (STYLE 9)."""
+    out = [nation] if nation else []
+    for m in NATION_ADJ.finditer(text):
+        before, after = text[:m.start()], text[m.end():]
+        if NOT_NATION_AFTER.match(after):                          # Greek and Turkish Cypriots are of Cyprus
+            continue
+        if NOT_NATION_BEFORE.search(before) and LANGUAGE_AFTER.match(after) and m.group(0) not in ("Soviets", "Russians"):
+            continue                                                # "in French", "from the Spanish"
+        out.append(NATION_OF[m.group(0)])
+    return [NS_POLITY + k for k in dict.fromkeys(out)]
+
+
+def thread_nations(cal, idx):
+    """{thread: the code of the nation its name, or that of the nearest thread over it, is} (STYLE 9)."""
+    T, out = cal.threads() if hasattr(cal, "threads") else {}, {}
+    for t in T:
+        for x in reversed(cal.thread_line(t)):
+            hit = idx.of.get(str((T.get(x) or {}).get("s")).split(":")[-1].strip())
+            if hit and hit[0] == NS_POLITY:
+                out[t] = hit[1]
+                break
+    return out
 
 
 def _text(c):

@@ -40,7 +40,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..")))
 
-from tools.bib import about, places, store  # noqa: E402
+from tools.bib import about, placepages, places, store, vis  # noqa: E402
 
 TODAY = datetime.date.today().isoformat()
 DE, IN = "Europe/Berlin", "Asia/Kolkata"
@@ -140,6 +140,7 @@ def tag_entries(series, dry, drop_exempt=False, by_hand=False):
     names = {}
     for n, (ns, k) in (idx.of.items() if by_hand else ()):
         names.setdefault(ns + k, []).append(n)
+    nations = about.thread_nations(cal, idx)
     changed, secs, rows = 0, {}, []
     counts = {"a:place": 0, "a:polity": 0, "entries tagged": 0}
     for sec, e in cal.entries():
@@ -156,6 +157,16 @@ def tag_entries(series, dry, drop_exempt=False, by_hand=False):
                                       if str(g).startswith((about.NS_PLACE, about.NS_POLITY))
                                       and str(g) not in tags and any(x[1] == str(g) and x[2] != about.CALLED_WHY for x in exempt)]
         tags = tags + eye
+        cur = [str(g) for g in e.get("tags") or []]
+        more = [g for g in about.implied(e, about._text(e["c"]), nations.get(e.get("thread")))         # about.py, STYLE 9
+                if g not in tags and "x:" + g[2:] not in cur]
+        if more:                                    # not one the entry's place, or a tag it has, gives already
+            w = placepages.where(series, cal, dict(e, tags=[g for g in cur if not g.startswith((about.NS_PLACE, about.NS_POLITY))] + tags))
+            has, date = w["there"]["nation"] | w["tagged"]["nation"], vis.iso(e.get("date")) or "1960-01-01"
+            more = [g for g in more if not set(placepages._with_parents(placepages._fold(g[9:]), date)) <= has]
+        for g in more:
+            tags.append(g)
+            counts["implied"] = counts.get("implied", 0) + 1
         rows += [(e["id"], name, tag, why, words) for name, tag, why, words in exempt if tag not in eye]
         counts["a:place"] += sum(1 for t in tags if t.startswith(about.NS_PLACE))
         counts["a:polity"] += sum(1 for t in tags if t.startswith(about.NS_POLITY))

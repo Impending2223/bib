@@ -407,7 +407,8 @@ def where(series, lst, e):
     seen = dict(e, tags=[g for g in e["tags"] if g not in held]) if held else e
     addr, _, _, basis = vis.address(lst, seen, None, date)
     if basis == "thread":           # a thread's nations are no place of the entry's (the owner, Dec. 16, 2026: "A
-        addr = []                   # number of them seem to be backfilled from the thread nations")
+        addr = []                   # number of them seem to be backfilled from the thread nations"); what
+        #                         it concerns by its thread is an `a:` tag (about.py, STYLE 9)
     tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _with_parents(_fold(p), date)} | named_nations
     return {"there": there, "tagged": tagged, "named": named}
 
