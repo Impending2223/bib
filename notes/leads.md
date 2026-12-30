@@ -7550,3 +7550,21 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-22.defense-force-levels: the attachment's list says "960,000 for FY 1962" where its text says 1963 (FRUS 1961-63, VII-IX supp., doc. 257).
 - cal.1962-01-19.laos: FRUS 1961-63, XXIV, doc. 274 n.1 dates Confe 1062 "September 19"; it is the telegram of Jan. 19.
 - cal.1962-01-21.laos: Bangkok telegram 1047 is given as "both" ministries at FRUS 1961-63, XXIII, doc. 424 n.1 and "either" at XXIV, doc. 276 n.2.
+
+## FRUS documents of Jan. 24-25, 1962 (frus-1962-01-9; notes/book-checks/frus-1962-01-9-sonnet.md)
+
+Sources not reached:
+
+- Telegram 956 from Saigon and State to Saigon 907 (II, docs. 32-33, `cal.1962-01-21.vietnam`, `cal.1962-01-24.vietnam-macv`); Washington National Records Center, RG 84, and Central Files 751K.00.
+- Secto 18 and Secto 19 from Punta del Este, Quito telegram 375 (XII, docs. 138-139); Central Files 371.04, 711.11-KE.
+- Lansdale, "Task 33", Jan. 19 (not found) and the two papers he circulated and took back (X, doc. 296, `cal.1962-01-25.cuba`).
+- OCI document 5757-61 and the agricultural attache's sugar reports of Oct. 7 and 10, 1961 (X-XII mf, docs. 144 and 72).
+- Moscow telegram 2038 and Bohlen to Thompson, Feb. 5 (V, doc. 146); Belgrade telegram 1043 (XVI, doc. 119).
+- CIA-Léopoldville telegrams 39667, 3096, 3100, 40969, 3220, 43881 (XXIII, docs. 108-109).
+- State to USUN 1959, Jan. 26 (XXI, doc. 357, `cal.1962-01-26.angola`).
+- *American Foreign Policy: Current Documents, 1962*, pp. 949-950 and 1068 (`cal.1962-01-30.angola`, `cal.1962-01-31.laos`).
+
+Open questions:
+
+- XXIII, doc. 107: who the two unnamed identities are.
+- cal.1962-01-24.foreign-aid-5 to -10: the identification of "Hansen", "Ioanes" and "Kaplan" (FRUS 1961–63, IX, doc. 194; not in the volume's list of persons).
