@@ -77,6 +77,10 @@ STYLE:
     office, the year once per run; then the date of leaving and how; then the note, in the same style. Acting
     officers say so, with their span.
  3. Authorities link to the Statutes at Large on govinfo by volume and the page the act begins on.
+ 4. On the Executive pages, a holder with more than YEARS_OVER calendar entries has each year with its count, linked to
+    the year's place on his Names page, in place of a link an entry: "Calendar: 1964 (2,310), 1965 (1,870)" (the
+    owner, Dec. 29, 2026: "Years with counts"; calendar_years). A holder with fewer, and the calendar's own copy of
+    the roster (cal_block), keep the dates (datelist.py).
 """
 import os
 import re
@@ -467,14 +471,42 @@ def span(x, y=None):
     return f"{fmt(x)}–{fmt(y)}"
 
 
-def holder_html(h, a, b, ptr, href, o=None):
-    """The name (with grade and title), then one line: the dates, how it ended, and the note."""
+YEARS_OVER = 100          # more calendar entries than this: the years with their counts (STYLE 4)
+
+
+def calendar_years(ptr, name, cal):
+    """'Calendar: 1964 (2,310), 1965 (1,870)': the holder's calendar entries (cal, in order) counted by year, each year
+    linked to the first of its entries his Life shows on his Names page; where it shows none, to the page (of that
+    year, for a person in years). None for YEARS_OVER entries or fewer, or a holder with no name entry (STYLE 4)."""
+    u = namelinks.url(ptr.series, name) if len(cal) > YEARS_OVER else None
+    if not u:
+        return None
+    from . import lives, pages
+    who = namelinks.person(ptr.series, name)
+    shown = lives.cached(("executive-shown", who), lambda: {
+        e["id"] for e in lives.page_entries(ptr.series, ptr, lives.person_for(ptr.series, who))[1]})
+    years = defaultdict(list)
+    for e in cal:
+        years[str(e["date"])[:4]].append(e)
+    out = []
+    for y, es in sorted(years.items()):
+        first = next((e for e in es if e["id"] in shown and str(lives.shown_year(e)) == y), None)
+        to = namelinks.at_entry(ptr.series, u, first or es[0], ptr.linker)
+        if to == u and first and pages.ENTRY_ANCHOR.match(f"x~{first['id']}"):   # his entry on one page
+            to = f"{u}~{first['id']}"
+        out.append(f'<span class="exnw"><a href="{esc(to)}">{y}</a> ({len(es):,})')
+    return "Calendar: " + ",</span> ".join(out) + "</span>"
+
+
+def holder_html(h, a, b, ptr, href, o=None, years=False):
+    """The name (with grade and title), then one line: the dates, how it ended, and the note; and the pointers, a long
+    run of calendar entries by year where years (STYLE 4)."""
     who = f"<b>{namelinks.a(ptr.series, h['name'], esc(h['name'])) if ptr else esc(h['name'])}</b>"
     extra = "; ".join(esc(x) for x in (h.get("rank"), h.get("title")) if x)
     if extra:
         who += f' <span class="exr">{extra}</span>'
     line = holder_line(h, a, b, o) + (" " + to_html(h["n"]) if h.get("n") else "")
-    pts = ptr.lines(h["name"], href) if ptr else []
+    pts = ptr.lines(h["name"], href, (lambda cal: calendar_years(ptr, h["name"], cal)) if years else None) if ptr else []
     return who, f'<span class="exd">{line}</span>' + executive_sources.html(h, (ptr.linker, href) if ptr else None), pts
 
 
@@ -719,7 +751,7 @@ def block(i, units, ptr, href, rid, here=False):
                     gap_label = '<b>Vacant</b>' if x[2] else '<i>No holder recorded</i>'
                     cells.append((f'<span class="exh">{gap_label} <span class="exd">{when}.</span></span>', []))
                     continue
-                who, line, pts = holder_html(x, a, b, ptr, href, o)
+                who, line, pts = holder_html(x, a, b, ptr, href, o, years=True)
                 cells.append((f'<span class="exh{" exac" if x.get("acting") else ""}">{who} {line}</span>', pts))
             nxt = many_html(o, u, i, rid, here, False) if o.get("many") \
                 else neighbor_html(o, u, i, a, b, ptr, rid, here, False)

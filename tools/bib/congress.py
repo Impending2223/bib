@@ -153,7 +153,10 @@ class Pointers:
             ks.append(f"{store.fold(sur)} {g[1]}")
         return ks, suffix
 
-    def lines(self, name, href):
+    def lines(self, name, href, run=None):
+        """The pointers of a person as the rosters write the name: his Part III and subject entries, then his calendar
+        entries' dates. run: a caller's own form for the calendar's line, given the entries in order; where it returns
+        None, the dates (executive.calendar_years)."""
         ks, suffix = self.keys(name)
         out, seen = [], set()
         for k in ks:
@@ -175,7 +178,8 @@ class Pointers:
                     cal.append(e)
         if cal:
             cal = chron.sort(self.series, cal)      # in the calendar's order (chron.py)
-            out.append("Cal. " + datelist.run([(e["date"], f'<a href="{href("cal", e["id"])}">{esc(e["when"])}</a>')
+            out.append((run(cal) if run else None) or
+                       "Cal. " + datelist.run([(e["date"], f'<a href="{href("cal", e["id"])}">{esc(e["when"])}</a>')
                                                for e in cal]))     # by year (datelist STYLE)
         return out
 
