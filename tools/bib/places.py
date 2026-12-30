@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 from . import store
 
 PATH = os.path.join(store.ROOT, "sources", "places.yaml")
+AUTHORITY = re.compile(r"^(?:(?:region )?recalled|geonames:\d+|wikidata:Q[1-9]\d*|w\.[a-z0-9-]+, \S.*|https?://\S+)$")
 KEY = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 _ROWS = None
 _INDEX = None
@@ -88,6 +89,8 @@ def row_problems(r):
         ZoneInfo(str(r.get("zone")))
     except Exception:
         out.append(f"{k}: zone {r.get('zone')!r} is no zone the zone database knows")
+    if r.get("authority") is not None and not AUTHORITY.match(str(r["authority"])):
+        out.append(f"{k}: authority {r['authority']!r}: recalled, geonames:123, wikidata:Q123, a card with its page, or a web address")
     return out
 
 
@@ -134,7 +137,7 @@ def add_row(body, save=True):
     """A place-key op's row added (or, `fix: true`, its name and zone set on the row the key names). Returns an
     error or None."""
     global GEN
-    row = {k: body[k] for k in ("key", "name", "names", "zone", "st", "in", "kind", "aliases", "region")
+    row = {k: body[k] for k in ("key", "name", "names", "zone", "st", "in", "kind", "aliases", "region", "authority")
            if body.get(k) not in (None, "")}
     if "in" in row:                         # a polity by its old id is written with its new one (ruling 67)
         from . import vis

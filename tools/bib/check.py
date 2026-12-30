@@ -275,12 +275,15 @@ def run(series, only=None):
                 for to in store.as_list(te.get("see_also")):  # a statement's See also line (calsplit.py, STYLE 11)
                     if to not in threads or threads[to].get("see") or to == t:
                         add(ERROR, f"{lst.key}.thread.{t}", f"see_also: {to!r} is not another thread")
+                for to in store.as_list(te.get("inherits")):  # a thread of every country's (threads.py, STYLE 11)
+                    if to not in threads or threads[to].get("see") or t in lst.thread_line(to):
+                        add(ERROR, f"{lst.key}.thread.{t}", f"inherits: {to!r} is not another thread")
             for t, te in threads.items():           # a subthread names a thread that exists, and not itself
                 par = te.get("parent")
                 if par and (par not in threads or t in lst.thread_line(par)):
                     add(ERROR, f"{lst.key}.thread.{t}", f"parent {par!r} is not a thread (or comes round to itself)")
             for t in threads:
-                if t not in members and not threads[t].get("see"):
+                if t not in members and not threads[t].get("see") and not threads[t].get("inherits"):
                     add(WARN, f"{lst.key}.thread.{t}", "thread has no entries", "thread-empty")
             # a thread with more than THREAD_SIZE entries of its own (`thread:` it, not its subthreads') in one part
             # of the calendar (a `split:` part, a year's page): a prompt to split it, never a rule (volume.md, section 2)
@@ -695,7 +698,8 @@ def run(series, only=None):
 BLANKET = re.compile(r"(minor|passed over)[^.\n]{0,40}\bthroughout\b|not listed event by event", re.I)
 
 
-THREAD_SORT_AS = {"War on poverty": "poverty", "Bobby Baker": "Baker", "Robert Kennedy": "Kennedy"}
+THREAD_SORT_AS = {"War on poverty": "poverty", "Bobby Baker": "Baker", "Robert Kennedy": "Kennedy",
+                  "John Kennedy": "Kennedy, John"}
 
 
 def thread_key(lst, slug):

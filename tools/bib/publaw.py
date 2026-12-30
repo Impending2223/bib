@@ -39,6 +39,13 @@ import re
 from . import store
 
 _D = {}
+# STYLE 8. A law before 1958 known by its number alone (the owner, Dec. 29, 2026, on "PL 480"): the row make_laws.py would
+#    make, read from the act's own file on govinfo, and the chapter of the 1958 edition that holds it. BARE: the number
+#    with no Congress, which names this law and no other.
+OLD = {"83-480": ["1954-07-10", 68, 454, 459, "STATUTE-68-Pg454-2", "Agricultural Trade Development and Assistance Act of 1954",
+                  "S. 2475"]}
+OLD_CODE = {"83-480": [["1", "454", "7", "1691-1724", ""]]}
+BARE = {"480": "83-480"}
 SEC = re.compile(r"(\d+)([a-z]*)((?:-\d+)?)([a-z]*)")
 
 
@@ -46,6 +53,8 @@ def data():
     if not _D:
         p = os.path.join(store.ROOT, "sources", "public-laws.json")
         _D.update(json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"laws": {}, "code": {}, "moved": {}})
+        _D["laws"] = {**OLD, **_D["laws"]}
+        _D["code"] = {**OLD_CODE, **_D["code"]}
         _D["at"] = {}
         for n, a in _D["laws"].items():
             _D["at"].setdefault((a[1], a[2]), []).append(n)

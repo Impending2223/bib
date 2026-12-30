@@ -58,11 +58,14 @@ def attr(t):
 US_PREFIX = "U.S.: "
 
 
-def thread_label(s):
+def thread_label(s, shown=None):
     """A thread's own name as the site shows it: the stored 'U.S.: ' prefix (th.yaml; tools/threads/us_prefix.py)
     is a mark for the data and is not shown (the owner, Dec. 16, 2026: "on the site, the tags should read
-    'defense,' 'economy,' etc., everywhere")."""
+    'defense,' 'economy,' etc., everywhere"). A row with `us: shown` keeps it, where a thread of every country's has the
+    same name: "U.S.: Trade" beside "Trade" (the owner, Dec. 29, 2026)."""
     s = plain(str(s))
+    if shown == "shown":
+        return s
     return s[len(US_PREFIX):] if s.startswith(US_PREFIX) else s
 
 
@@ -72,7 +75,8 @@ def thread_name(lst, slug):
     if not t:
         return slug
     par = t.get("parent")
-    return f"{thread_name(lst, par)}: {thread_label(t['s'])}" if par and par != slug else thread_label(t["s"])
+    return f"{thread_name(lst, par)}: {thread_label(t['s'], t.get('us'))}" if par and par != slug \
+        else thread_label(t["s"], t.get("us"))
 
 
 def entry_threads(lst, e):
@@ -92,7 +96,7 @@ def entry_subject(lst, e):
     if lst.kind == "calendar" and e.get("parent") and e["id"].startswith(f"{lst.key}.thread."):
         return thread_name(lst, e["id"].split(".", 2)[2])   # a subthread in the index by its full name
     if lst.kind == "calendar" and e["id"].startswith(f"{lst.key}.thread.") and e.get("s"):
-        return thread_label(e["s"])                        # a top-level thread, without the stored 'U.S.: '
+        return thread_label(e["s"], e.get("us"))                        # a top-level thread, without the stored 'U.S.: '
     return e.get("s")
 
 

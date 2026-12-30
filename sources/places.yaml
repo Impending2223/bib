@@ -6,7 +6,11 @@
 # U.S. State's postal code; in: the polity or polities (sources/polities.yaml); kind: state (a State as a place, its
 # zone its capital's where it lay in two, `zones` then listing both); aliases: other keys that name it; part: a
 # United Kingdom place's part, the "Places:" line's name for it in place of "United Kingdom" (Great Britain, Northern
-# Ireland, or the territory abroad: the owner, Nov. 27, 2026; tools/bib/placepages.py, STYLE 7).
+# Ireland, or the territory abroad: the owner, Nov. 27, 2026; tools/bib/placepages.py, STYLE 7);
+# authority: what the row rests on (the owner, Dec. 30, 2026: "If the sourcing is properly identified in our names or places
+# registers ("recalled") and properly defeasible by better evidence ("check"; "to check"), I would accept it"): `recalled`,
+# an agent's own knowledge, to check (`region recalled`: the region alone is); else a gazetteer's id or web address
+# (geonames:1234567, wikidata:Q123, https://…), which takes its place. Any source outweighs a recalled row: correct it.
 - key: a-bia
   name: A Bia
   zone: Asia/Ho_Chi_Minh
@@ -15,6 +19,11 @@
   name: the A Shau Valley
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: abadan
+  name: Abadan
+  zone: Asia/Tehran
+  in: ir
+  authority: recalled
 - key: aberdeen
   name: Aberdeen
   zone: America/Chicago
@@ -47,6 +56,12 @@
   name: Accra
   zone: Africa/Accra
   in: gh
+- key: aceh
+  name: Aceh
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: addis-ababa
   name: Addis Ababa
   zone: Africa/Addis_Ababa
@@ -182,6 +197,11 @@
   name: Altoona, Pa.
   zone: America/New_York
   st: PA
+- key: altus
+  name: Altus, Okla.
+  zone: America/Chicago
+  st: OK
+  authority: recalled
 - key: amarillo
   name: Amarillo
   zone: America/Chicago
@@ -203,6 +223,13 @@
   name: Ambon
   zone: Asia/Jayapura
   in: id
+  region: maluku
+  authority: region recalled
+- key: american-samoa
+  name: American Samoa
+  zone: Pacific/Pago_Pago
+  in: us
+  authority: recalled
 - key: americus-ga
   name: Americus, Ga.
   zone: America/New_York
@@ -231,6 +258,8 @@
   name: Amritsar
   zone: Asia/Kolkata
   in: in
+  region: punjab-india
+  authority: region recalled
 - key: amsterdam
   name: Amsterdam
   zone: Europe/Amsterdam
@@ -300,6 +329,11 @@
   name: Andrews, Md.
   zone: America/New_York
   st: MD
+- key: angola
+  name: Angola
+  zone: Africa/Luanda
+  in: angola
+  authority: recalled
 - key: anguo
   name: Anguo
   zone: Asia/Shanghai
@@ -388,6 +422,11 @@
   name: Ấp Bàu Bàng
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: aqaba
+  name: Aqaba
+  zone: Asia/Amman
+  in: jo
+  authority: recalled
 - key: ardmore-tn
   name: Ardmore, Tenn.
   zone: America/Chicago
@@ -400,6 +439,18 @@
   name: Arequipa
   zone: America/Lima
   in: pe
+- key: arges-county
+  name: Argeș County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: arges-region
+  name: Argeș Region
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: arizona
   name: Arizona
   zone: America/Phoenix
@@ -557,6 +608,11 @@
   name: Ba Xuyên province
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: babaoshan
+  name: Babaoshan
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: babelsberg
   name: Babelsberg
   zone: Europe/Berlin
@@ -574,6 +630,28 @@
   name: Bắc Ruộng
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: bacau
+  name: Bacău
+  zone: Europe/Bucharest
+  in: ro
+  region:
+    - key: bacau-region
+      until: '1968-02-16'
+    - key: bacau-county
+      from: '1968-02-17'
+  authority: recalled
+- key: bacau-county
+  name: Bacău County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: bacau-region
+  name: Bacău Region
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: bad-godesberg
   name: Bad Godesberg
   zone: Europe/Berlin
@@ -604,10 +682,20 @@
   name: Baguio
   zone: Asia/Manila
   in: ph
+- key: bahamas
+  name: the Bahamas
+  zone: America/Nassau
+  in: uk
+  authority: recalled
 - key: bahia-honda
   name: Bahía Honda
   zone: America/Havana
   in: cu
+- key: bahrain
+  name: Bahrain
+  zone: Asia/Bahrain
+  in: uk
+  authority: recalled
 - key: bai-chay
   name: Bãi Cháy
   zone: Asia/Bangkok
@@ -632,6 +720,11 @@
   name: Baiyin
   zone: Asia/Shanghai
   in: prc
+- key: bajaur
+  name: Bajaur
+  zone: Asia/Karachi
+  in: pk
+  authority: recalled
 - key: baker-county-ga
   name: Baker County, Ga.
   zone: America/New_York
@@ -652,10 +745,13 @@
   name: Bali
   zone: Asia/Jakarta
   in: id
+  kind: region
 - key: balikpapan
   name: Balikpapan
   zone: Asia/Makassar
   in: id
+  region: east-kalimantan
+  authority: region recalled
 - key: baltimore
   name: Baltimore
   zone: America/New_York
@@ -704,10 +800,18 @@
   name: Ban Namone
   zone: Asia/Vientiane
   in: la
+- key: banat
+  name: Banat
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: bandung
   name: Bandung
   zone: Asia/Jakarta
   in: id
+  region: west-java
+  authority: region recalled
 - key: bangalore
   name: Bangalore
   zone: Asia/Kolkata
@@ -730,6 +834,13 @@
   name: Bangui
   zone: Africa/Bangui
   in: cf
+- key: banhong
+  name: Banhong
+  zone: Asia/Shanghai
+  in:
+    - bu
+    - prc
+  authority: recalled
 - key: bani-salab
   name: Bani Salab
   zone: Asia/Aden
@@ -738,6 +849,15 @@
   name: Banjarmasin
   zone: Asia/Makassar
   in: id
+  region: south-kalimantan
+  authority: region recalled
+- key: banlao
+  name: Banlao
+  zone: Asia/Shanghai
+  in:
+    - bu
+    - prc
+  authority: recalled
 - key: banska-bystrica
   name: Banská Bystrica
   zone: Europe/Bratislava
@@ -762,6 +882,12 @@
   name: Barce
   zone: Africa/Tripoli
   in: ly
+- key: barrackpur
+  name: Barrackpur
+  zone: Asia/Kolkata
+  in: in
+  region: west-bengal
+  authority: recalled
 - key: barrington-il
   name: Barrington, Ill.
   zone: America/Chicago
@@ -908,6 +1034,13 @@
   name: Bedugul
   zone: Asia/Makassar
   in: id
+  region: bali
+  authority: region recalled
+- key: beersheba
+  name: Beersheba
+  zone: Asia/Jerusalem
+  in: il
+  authority: recalled
 - key: beian
   name: Bei'an
   zone: Asia/Shanghai
@@ -990,6 +1123,14 @@
   name: Bến Tượng
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: benares
+  name: Benares
+  zone: Asia/Kolkata
+  in: in
+  region: uttar-pradesh
+  aliases:
+    - varanasi
+  authority: recalled
 - key: bengbu
   name: Bengbu
   zone: Asia/Shanghai
@@ -998,6 +1139,12 @@
   name: Benghazi
   zone: Africa/Tripoli
   in: ly
+- key: bengkulu
+  name: Bengkulu
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: benxi
   name: Benxi
   zone: Asia/Shanghai
@@ -1026,6 +1173,11 @@
   name: Bern
   zone: Europe/Zurich
   in: ch
+- key: bernalillo-county
+  name: Bernalillo County, N.M.
+  zone: America/Denver
+  st: NM
+  authority: recalled
 - key: berthierville
   name: Berthierville
   zone: America/Toronto
@@ -1120,6 +1272,8 @@
   name: Bhagalpur
   zone: Asia/Kolkata
   in: in
+  region: bihar
+  authority: region recalled
 - key: bhilai
   name: Bhilai
   zone: Asia/Kolkata
@@ -1129,11 +1283,23 @@
   name: Bhopal
   zone: Asia/Kolkata
   in: in
+  region: madhya-pradesh
+  authority: region recalled
 - key: biafra
   name: Biafra
   zone: Africa/Lagos
   in: ng
   kind: region
+- key: bicaz
+  name: Bicaz
+  zone: Europe/Bucharest
+  in: ro
+  region:
+    - key: bacau-region
+      until: '1968-02-16'
+    - key: neamt
+      from: '1968-02-17'
+  authority: recalled
 - key: bien-hoa
   name: Biên Hòa
   zone: Asia/Ho_Chi_Minh
@@ -1262,6 +1428,11 @@
   name: Bizerte
   zone: Africa/Tunis
   in: tn
+- key: black-sea
+  name: the Black Sea
+  zone: Europe/Moscow
+  kind: region
+  authority: recalled
 - key: bladon-springs-al
   name: Bladon Springs, Ala.
   zone: America/Chicago
@@ -1310,6 +1481,8 @@
   name: Bodh Gaya
   zone: Asia/Kolkata
   in: in
+  region: bihar
+  authority: region recalled
 - key: bobo-dioulasso
   name: Bobo-Dioulasso
   zone: Africa/Ouagadougou
@@ -1326,6 +1499,8 @@
   name: Bogor
   zone: Asia/Jakarta
   in: id
+  region: west-java
+  authority: region recalled
 - key: bogota
   name: Bogotá
   zone: America/Bogota
@@ -1377,6 +1552,11 @@
   name: Bordeaux
   zone: Europe/Paris
   in: fr
+- key: borneo
+  name: Borneo
+  zone: Asia/Kuching
+  kind: region
+  authority: recalled
 - key: boston
   name: Boston
   zone: America/New_York
@@ -1410,6 +1590,18 @@
   name: Brasília
   zone: America/Sao_Paulo
   in: br
+- key: brasov-county
+  name: Brașov County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: brasov-region
+  name: Brașov Region
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: bratislava
   name: Bratislava
   zone: Europe/Bratislava
@@ -1463,10 +1655,25 @@
   name: Brive
   zone: Europe/Paris
   in: fr
+- key: brno
+  name: Brno
+  zone: Europe/Prague
+  in: cs
+  authority: recalled
+- key: bronx
+  name: the Bronx
+  zone: America/New_York
+  st: NY
+  authority: recalled
 - key: brookhaven-ms
   name: Brookhaven, Miss.
   zone: America/Chicago
   st: MS
+- key: brooklyn
+  name: Brooklyn
+  zone: America/New_York
+  st: NY
+  authority: recalled
 - key: bruhl
   name: Brühl
   zone: Europe/Berlin
@@ -1583,6 +1790,11 @@
   name: Cairo
   zone: Africa/Cairo
   in: uar
+- key: calais
+  name: Calais
+  zone: Europe/Paris
+  in: fr
+  authority: recalled
 - key: calcutta
   name: Calcutta
   zone: Asia/Kolkata
@@ -1739,6 +1951,12 @@
   name: Caracas
   zone: America/Caracas
   in: ve
+- key: caras-severin
+  name: Caraș-Severin County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: carbondale-il
   name: Carbondale, Ill.
   zone: America/Chicago
@@ -1747,6 +1965,11 @@
   name: Carbondale, Pa.
   zone: America/New_York
   st: PA
+- key: caribbean
+  name: the Caribbean
+  zone: America/Puerto_Rico
+  kind: region
+  authority: recalled
 - key: carpentersville
   name: Carpentersville, Ill.
   zone: America/Chicago
@@ -1843,6 +2066,36 @@
   name: Cedar Rapids
   zone: America/Chicago
   st: IA
+- key: central-highlands
+  name: the Central Highlands
+  zone: Asia/Ho_Chi_Minh
+  in: rvn
+  kind: region
+  authority: recalled
+- key: central-java
+  name: Central Java
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
+- key: central-kalimantan
+  name: Central Kalimantan
+  zone: Asia/Pontianak
+  in: id
+  kind: region
+  authority: recalled
+- key: central-luzon
+  name: Central Luzon
+  zone: Asia/Manila
+  in: ph
+  kind: region
+  authority: recalled
+- key: central-sulawesi
+  name: Central Sulawesi
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
 - key: centralia-il
   name: Centralia, Ill.
   zone: America/Chicago
@@ -1879,6 +2132,10 @@
   name: Chandigarh
   zone: Asia/Kolkata
   in: in
+  region:
+    - key: punjab-india
+      until: '1966-10-31'
+  authority: region recalled
 - key: changan-county
   name: Chang'an county
   zone: Asia/Shanghai
@@ -1895,6 +2152,11 @@
   name: Changde
   zone: Asia/Shanghai
   in: prc
+- key: changge
+  name: Changge
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: changhua
   name: Changhua
   zone: Asia/Taipei
@@ -1983,6 +2245,11 @@
   name: Châu Phú
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: chedong
+  name: Chedong
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: chengde
   name: Chengde
   zone: Asia/Shanghai
@@ -2016,6 +2283,12 @@
   name: Cherchell
   zone: Africa/Algiers
   in: dz
+- key: chernyshevsky
+  name: Chernyshevsky
+  zone: Asia/Yakutsk
+  in: ussr
+  region: yakutia
+  authority: recalled
 - key: cherry-hill-nj
   name: Cherry Hill, N.J.
   zone: America/New_York
@@ -2064,6 +2337,11 @@
   name: Chillicothe, Ohio
   zone: America/New_York
   st: OH
+- key: chinaimo
+  name: Chinaimo
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: chingola
   name: Chingola
   zone: Africa/Lusaka
@@ -2154,6 +2432,8 @@
   name: Cianjur
   zone: Asia/Jakarta
   in: id
+  region: west-java
+  authority: region recalled
 - key: cicero
   name: Cicero
   zone: America/Chicago
@@ -2166,6 +2446,8 @@
   name: Cirebon
   zone: Asia/Jakarta
   in: id
+  region: west-java
+  authority: region recalled
 - key: ciudad-acuna
   name: Ciudad Acuña
   zone: America/Mexico_City
@@ -2262,6 +2544,8 @@
   name: Colombey-les-Deux-Églises
   zone: Europe/Paris
   in: fr
+  aliases:
+    - colombey
 - key: colombo
   name: Colombo
   zone: Asia/Colombo
@@ -2271,6 +2555,11 @@
   zone: America/Denver
   st: CO
   kind: state
+- key: colorado-river
+  name: the Colorado River
+  zone: America/Denver
+  in: us
+  authority: recalled
 - key: colorado-springs
   name: Colorado Springs
   zone: America/Denver
@@ -2349,6 +2638,23 @@
   name: Constanța
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: dobrogea
+      until: '1968-02-16'
+    - key: constanta-county
+      from: '1968-02-17'
+  authority: region recalled
+- key: constanta-county
+  name: Constanța County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: constantine
+  name: Constantine
+  zone: Africa/Algiers
+  in: dz
+  authority: recalled
 - key: conyers
   name: Conyers, Ga.
   zone: America/New_York
@@ -2381,6 +2687,12 @@
   name: Corpus Christi
   zone: America/Chicago
   st: TX
+- key: corsica
+  name: Corsica
+  zone: Europe/Paris
+  in: fr
+  kind: region
+  authority: recalled
 - key: costa-rica
   name: Costa Rica
   zone: America/Costa_Rica
@@ -2414,6 +2726,12 @@
   name: Craiova
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: oltenia
+      until: '1968-02-16'
+    - key: dolj
+      from: '1968-02-17'
+  authority: region recalled
 - key: crawfordville-ga
   name: Crawfordville, Ga.
   zone: America/New_York
@@ -2426,6 +2744,12 @@
   name: Crete, Neb.
   zone: America/Chicago
   st: NE
+- key: crimea
+  name: the Crimea
+  zone: Europe/Simferopol
+  in: ussr
+  kind: region
+  authority: recalled
 - key: crystal-city-tx
   name: Crystal City, Tex.
   zone: America/Chicago
@@ -2470,6 +2794,9 @@
   name: Đà Nẵng
   zone: Asia/Ho_Chi_Minh
   in: rvn
+  aliases:
+    - tourane
+    - danang
 - key: da-nang-air-base
   name: Đà Nẵng air base
   zone: Asia/Ho_Chi_Minh
@@ -2537,6 +2864,12 @@
   in:
     - uar
     - sy
+- key: dambovita
+  name: Dâmbovița County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: dandong
   name: Dandong
   zone: Asia/Shanghai
@@ -2667,6 +3000,11 @@
   name: Delaware County, Pa.
   zone: America/New_York
   st: PA
+- key: dembos
+  name: the Dembos
+  zone: Africa/Luanda
+  in: angola
+  authority: recalled
 - key: demopolis
   name: Demopolis, Ala.
   zone: America/Chicago
@@ -2675,6 +3013,8 @@
   name: Denpasar
   zone: Asia/Jakarta
   in: id
+  region: bali
+  authority: region recalled
 - key: denver
   name: Denver
   zone: America/Denver
@@ -2715,6 +3055,16 @@
   name: Dhahran
   zone: Asia/Riyadh
   in: sa
+- key: dharamsala
+  name: Dharamsala
+  zone: Asia/Kolkata
+  in: in
+  authority: recalled
+- key: dhekelia
+  name: Dhekelia
+  zone: Asia/Nicosia
+  in: uk
+  authority: recalled
 - key: dhola
   name: Dhola
   zone: Asia/Kolkata
@@ -2772,6 +3122,11 @@
   name: Dishon
   zone: Asia/Jerusalem
   in: il
+- key: dishuidong
+  name: Dishuidong
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: djibouti
   name: Djibouti
   zone: Africa/Djibouti
@@ -2794,6 +3149,12 @@
   name: Đỗ Xá
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: dobrogea
+  name: Dobrogea
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: doc-ba-nghia
   name: Dốc Bà Nghĩa
   zone: Asia/Ho_Chi_Minh
@@ -2802,10 +3163,27 @@
   name: Doftana
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: ploiesti-region
+      until: '1968-02-16'
+    - key: prahova
+      from: '1968-02-17'
+  authority: region recalled
 - key: doland
   name: Doland, S.D.
   zone: America/Chicago
   st: SD
+- key: dolj
+  name: Dolj County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: domodedovo
+  name: Domodedovo
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
 - key: doncaster
   name: Doncaster
   zone: Europe/London
@@ -2902,6 +3280,11 @@
   name: Doumen
   zone: Asia/Shanghai
   in: prc
+- key: downey
+  name: Downey, Calif.
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: dresden
   name: Dresden
   zone: Europe/Berlin
@@ -2999,6 +3382,11 @@
   name: Duy Xuyên
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: dyess-afb
+  name: Dyess Air Force Base, Tex.
+  zone: America/Chicago
+  st: TX
+  authority: recalled
 - key: east-berlin
   name: East Berlin
   zone: Europe/Berlin
@@ -3007,10 +3395,28 @@
   name: East Chicago
   zone: America/Chicago
   st: IN
+- key: east-java
+  name: East Java
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
+- key: east-kalimantan
+  name: East Kalimantan
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
 - key: east-lansing
   name: East Lansing, Mich.
   zone: America/Detroit
   st: MI
+- key: east-nusa-tenggara
+  name: East Nusa Tenggara
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
 - key: east-palo-alto
   name: East Palo Alto, Cal.
   zone: America/Los_Angeles
@@ -3048,6 +3454,17 @@
   name: Eglin, Fla.
   zone: America/Chicago
   st: FL
+- key: eilat
+  name: Eilat
+  zone: Asia/Jerusalem
+  in: il
+  authority: recalled
+- key: eisenhuttenstadt
+  name: Eisenhüttenstadt
+  zone: Europe/Berlin
+  in: ddr
+  region: bezirk-frankfurt-oder
+  authority: recalled
 - key: el-paso
   name: El Paso
   zone: America/Denver
@@ -3114,11 +3531,27 @@
   name: Erie County, N.Y.
   zone: America/New_York
   st: NY
+- key: eritrea
+  name: Eritrea
+  zone: Africa/Asmara
+  in: et
+  kind: region
+  authority: recalled
 - key: ernakulam
   name: Ernakulam
   zone: Asia/Kolkata
   in: in
   region: kerala
+- key: escambray
+  name: the Escambray
+  zone: America/Havana
+  in: cu
+  authority: recalled
+- key: essen
+  name: Essen
+  zone: Europe/Berlin
+  in: de
+  authority: recalled
 - key: essex-county-nj
   name: Essex County, N.J.
   zone: America/New_York
@@ -3231,6 +3664,11 @@
   name: Fengcheng, Jiangxi
   zone: Asia/Shanghai
   in: prc
+- key: fenggang
+  name: Fenggang
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: fenghuang
   name: Fenghuang
   zone: Asia/Shanghai
@@ -3247,6 +3685,12 @@
   name: Fengyang
   zone: Asia/Shanghai
   in: prc
+- key: ferozepur
+  name: Ferozepur
+  zone: Asia/Kolkata
+  in: in
+  region: punjab-india
+  authority: recalled
 - key: flagstaff
   name: Flagstaff
   zone: America/Phoenix
@@ -3311,6 +3755,11 @@
   name: Fort Dodge, Iowa
   zone: America/Chicago
   st: IA
+- key: fort-greely
+  name: Fort Greely, Alaska
+  zone: America/Anchorage
+  st: AK
+  authority: recalled
 - key: fort-hood
   name: Fort Hood, Tex.
   zone: America/Chicago
@@ -3396,10 +3845,21 @@
   name: French Lick, Ind.
   zone: America/Indiana/Indianapolis
   st: IN
+- key: french-somaliland
+  name: French Somaliland
+  zone: Africa/Djibouti
+  in: fr
+  kind: region
+  authority: recalled
 - key: fresno
   name: Fresno
   zone: America/Los_Angeles
   st: CA
+- key: friendship-airport
+  name: Friendship Airport, Md.
+  zone: America/New_York
+  st: MD
+  authority: recalled
 - key: frostburg-md
   name: Frostburg
   zone: America/New_York
@@ -3440,6 +3900,11 @@
   name: Fuxin
   zone: Asia/Shanghai
   in: prc
+- key: fuyang
+  name: Fuyang
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: fuyang-anhui
   name: Fuyang (Anhui)
   zone: Asia/Shanghai
@@ -3504,6 +3969,11 @@
   name: Ganzhou
   zone: Asia/Shanghai
   in: prc
+- key: gaojing
+  name: Gaojing
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: gaoyou
   name: Gaoyou
   zone: Asia/Shanghai
@@ -3529,10 +3999,17 @@
   zone: Asia/Kolkata
   in: in
   region: assam
+- key: gawlum
+  name: Gawlum
+  zone: Asia/Yangon
+  in: bu
+  authority: recalled
 - key: gaya
   name: Gaya
   zone: Asia/Kolkata
   in: in
+  region: bihar
+  authority: region recalled
 - key: gaza
   name: Gaza
   zone: Asia/Gaza
@@ -3574,6 +4051,12 @@
   zone: America/New_York
   st: GA
   kind: state
+- key: georgian-ssr
+  name: the Georgian SSR
+  zone: Asia/Tbilisi
+  in: ussr
+  kind: region
+  authority: recalled
 - key: gettysburg
   name: Gettysburg
   zone: America/New_York
@@ -3635,6 +4118,11 @@
   name: Glen Ora
   zone: America/New_York
   st: VA
+- key: glenview-il
+  name: Glenview, Ill.
+  zone: America/Chicago
+  st: IL
+  authority: recalled
 - key: go-boi
   name: Gò Bồi
   zone: Asia/Ho_Chi_Minh
@@ -3659,6 +4147,12 @@
   name: Gò Sỏi
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: goa
+  name: Goa
+  zone: Asia/Kolkata
+  in: pt
+  kind: region
+  authority: recalled
 - key: goldsboro
   name: Goldsboro
   zone: America/New_York
@@ -3667,6 +4161,12 @@
   name: Goliad
   zone: America/Chicago
   st: TX
+- key: gonda
+  name: Gonda
+  zone: Asia/Kolkata
+  in: in
+  region: uttar-pradesh
+  authority: recalled
 - key: gongtan
   name: Gongtan
   zone: Asia/Shanghai
@@ -3679,6 +4179,8 @@
   name: Gorakhpur
   zone: Asia/Kolkata
   in: in
+  region: uttar-pradesh
+  authority: region recalled
 - key: gothenburg
   name: Gothenburg
   zone: Europe/Stockholm
@@ -3695,6 +4197,8 @@
   name: Gowa
   zone: Asia/Makassar
   in: id
+  region: south-sulawesi
+  authority: region recalled
 - key: grand-canyon
   name: the Grand Canyon
   zone: America/Phoenix
@@ -3739,6 +4243,11 @@
   name: Greencastle, Ind.
   zone: America/Indiana/Indianapolis
   st: IN
+- key: greenland
+  name: Greenland
+  zone: America/Nuuk
+  in: dk
+  authority: recalled
 - key: greensboro
   name: Greensboro
   zone: America/New_York
@@ -3791,6 +4300,16 @@
   name: Guabu
   zone: Asia/Shanghai
   in: prc
+- key: guadeloupe
+  name: Guadeloupe
+  zone: America/Guadeloupe
+  in: fr
+  authority: recalled
+- key: guajiatun
+  name: Guajiatun
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: guam
   name: Guam
   zone: Pacific/Guam
@@ -3879,6 +4398,8 @@
   in:
     - drv
     - prc
+  aliases:
+    - tonkin-gulf
 - key: gulfport
   name: Gulfport, Miss.
   zone: America/Chicago
@@ -3887,6 +4408,11 @@
   name: Guoleizhuang
   zone: Asia/Shanghai
   in: prc
+- key: gushi
+  name: Gushi
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: guthrie-center
   name: Guthrie Center, Iowa
   zone: America/Chicago
@@ -3951,6 +4477,11 @@
   name: Hakone
   zone: Asia/Tokyo
   in: jp
+- key: halifax-uk
+  name: Halifax
+  zone: Europe/London
+  in: uk
+  authority: recalled
 - key: ham-tan
   name: Hàm Tân
   zone: Asia/Ho_Chi_Minh
@@ -3995,6 +4526,11 @@
   name: Haneda
   zone: Asia/Tokyo
   in: jp
+- key: hanford
+  name: Hanford, Wash.
+  zone: America/Los_Angeles
+  st: WA
+  authority: recalled
 - key: hang-duong
   name: Hàng Đường
   zone: Asia/Ho_Chi_Minh
@@ -4027,6 +4563,11 @@
   name: Hanzhong
   zone: Asia/Shanghai
   in: prc
+- key: haradh
+  name: Haradh
+  zone: Asia/Riyadh
+  in: sa
+  authority: recalled
 - key: harbin
   name: Harbin
   zone: Asia/Shanghai
@@ -4035,6 +4576,11 @@
   name: Harib
   zone: Asia/Aden
   in: ye
+- key: harlem
+  name: Harlem
+  zone: America/New_York
+  st: NY
+  authority: recalled
 - key: harpsund
   name: Harpsund
   zone: Europe/Stockholm
@@ -4047,6 +4593,12 @@
   name: Harrington Lake, Que.
   zone: America/Toronto
   in: ca
+- key: harrington-northamptonshire
+  name: Harrington
+  zone: Europe/London
+  in: uk
+  region: northamptonshire
+  authority: recalled
 - key: harris-county-tx
   name: Harris County, Tex.
   zone: America/Chicago
@@ -4068,6 +4620,11 @@
   zone: Asia/Kolkata
   in: in
   kind: region
+- key: hassi-zerzour
+  name: Hassi-Zerzour
+  zone: Africa/Casablanca
+  in: ma
+  authority: recalled
 - key: hastings-ne
   name: Hastings, Neb.
   zone: America/Chicago
@@ -4080,6 +4637,11 @@
   name: Hậu Đức
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: haut-mekong
+  name: Haut-Mékong
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: havana
   name: Havana
   zone: America/Havana
@@ -4273,6 +4835,11 @@
   zone: Asia/Kolkata
   in: in
   kind: region
+- key: himalayas
+  name: the Himalayas
+  zone: Asia/Kathmandu
+  kind: region
+  authority: recalled
 - key: hinds-county-ms
   name: Hinds County, Miss.
   zone: America/Chicago
@@ -4438,6 +5005,11 @@
   name: Hotan
   zone: Asia/Shanghai
   in: prc
+- key: houa-khong
+  name: Houa Khong
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: houei-mun
   name: Houei Mun
   zone: Asia/Vientiane
@@ -4454,6 +5026,11 @@
   name: Howth
   zone: Europe/Dublin
   in: ie
+- key: hpimaw
+  name: Hpimaw
+  zone: Asia/Yangon
+  in: bu
+  authority: recalled
 - key: hsinchu
   name: Hsinchu
   zone: Asia/Taipei
@@ -4478,6 +5055,11 @@
   name: Huaminglou
   zone: Asia/Shanghai
   in: prc
+- key: huangcai-reservoir
+  name: the Huangcai Reservoir
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: huangpi
   name: Huangpi
   zone: Asia/Shanghai
@@ -4558,6 +5140,28 @@
   name: Hunan
   zone: Asia/Shanghai
   in: prc
+- key: hunedoara
+  name: Hunedoara
+  zone: Europe/Bucharest
+  in: ro
+  region:
+    - key: hunedoara-region
+      until: '1968-02-16'
+    - key: hunedoara-county
+      from: '1968-02-17'
+  authority: recalled
+- key: hunedoara-county
+  name: Hunedoara County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: hunedoara-region
+  name: Hunedoara Region
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: huntingdon-pa
   name: Huntingdon, Pa.
   zone: America/New_York
@@ -4614,6 +5218,8 @@
   name: Hyderabad
   zone: Asia/Kolkata
   in: in
+  region: andhra-pradesh
+  authority: region recalled
 - key: hye
   name: Hye, Tex.
   zone: America/Chicago
@@ -4659,6 +5265,11 @@
   name: Independence
   zone: America/Chicago
   st: MO
+- key: indian-ocean
+  name: the Indian Ocean
+  zone: Indian/Maldives
+  kind: region
+  authority: recalled
 - key: indiana
   name: Indiana
   zone: America/Indiana/Indianapolis
@@ -4683,6 +5294,8 @@
   name: Indore
   zone: Asia/Kolkata
   in: in
+  region: madhya-pradesh
+  authority: region recalled
 - key: inez
   name: Inez, Ky.
   zone: America/New_York
@@ -4777,14 +5390,33 @@
   name: Jacmel
   zone: America/Port-au-Prince
   in: ht
+- key: jadotville
+  name: Jadotville
+  zone: Africa/Lubumbashi
+  in: zr
+  authority: recalled
 - key: jakarta
   name: Jakarta
   zone: Asia/Jakarta
   in: id
+  aliases:
+    - djakarta
+- key: jakarta-special-capital-region
+  name: the Jakarta Special Capital Region
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: jamaica
   name: Jamaica
   zone: America/Jamaica
   in: west-indies
+- key: jambi
+  name: Jambi
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: jammu-and-kashmir
   name: Jammu and Kashmir
   zone: Asia/Kolkata
@@ -4795,6 +5427,12 @@
   zone: Asia/Kolkata
   in: in
   region: bihar
+- key: java
+  name: Java
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: jefferson-city
   name: Jefferson City, Mo.
   zone: America/Chicago
@@ -4849,6 +5487,18 @@
   name: Jianchuan County
   zone: Asia/Shanghai
   in: prc
+- key: jiangao-shan
+  name: Jiangao Shan
+  zone: Asia/Yangon
+  in:
+    - bu
+    - prc
+  authority: recalled
+- key: jiangbei
+  name: Jiangbei
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: jiange
   name: Jiange
   zone: Asia/Shanghai
@@ -5089,6 +5739,12 @@
   name: Kabul
   zone: Asia/Kabul
   in: af
+- key: kachin-state
+  name: Kachin State
+  zone: Asia/Yangon
+  in: bu
+  kind: region
+  authority: recalled
 - key: kadena
   name: Kadena
   zone: Asia/Tokyo
@@ -5101,6 +5757,11 @@
   name: Kaesong
   zone: Asia/Pyongyang
   in: dprk
+- key: kagnew
+  name: Kagnew Station
+  zone: Africa/Asmara
+  in: et
+  authority: recalled
 - key: kahului
   name: Kahului
   zone: Pacific/Honolulu
@@ -5147,6 +5808,16 @@
   name: Kampot province
   zone: Asia/Phnom_Penh
   in: kh
+- key: kandahar
+  name: Kandahar
+  zone: Asia/Kabul
+  in: af
+  authority: recalled
+- key: kangfang
+  name: Kangfang
+  zone: Asia/Yangon
+  in: bu
+  authority: recalled
 - key: kankan
   name: Kankan
   zone: Africa/Conakry
@@ -5155,6 +5826,8 @@
   name: Kanpur
   zone: Asia/Kolkata
   in: in
+  region: uttar-pradesh
+  authority: region recalled
 - key: kansas
   name: Kansas
   zone: America/Chicago
@@ -5179,6 +5852,14 @@
   name: Karachi
   zone: Asia/Karachi
   in: pk
+- key: karakoram
+  name: the Karakoram
+  zone: Asia/Kolkata
+  in:
+    - in
+    - pk
+    - prc
+  authority: recalled
 - key: karamay
   name: Karamay
   zone: Asia/Shanghai
@@ -5191,6 +5872,11 @@
   name: Karlovy Vary
   zone: Europe/Prague
   in: cs
+- key: karlshorst
+  name: Karlshorst
+  zone: Europe/Berlin
+  in: ddr
+  authority: recalled
 - key: karlsruhe
   name: Karlsruhe
   zone: Europe/Berlin
@@ -5236,6 +5922,17 @@
   name: Katowice
   zone: Europe/Warsaw
   in: pl
+- key: katutura
+  name: Katutura
+  zone: Africa/Windhoek
+  in: south-west-africa
+  authority: recalled
+- key: kazakhstan
+  name: Kazakhstan
+  zone: Asia/Almaty
+  in: ussr
+  kind: region
+  authority: recalled
 - key: kedong-county
   name: Kedong county
   zone: Asia/Shanghai
@@ -5256,6 +5953,11 @@
   name: Kenilworth, Ill.
   zone: America/Chicago
   st: IL
+- key: kenitra
+  name: Kenitra
+  zone: Africa/Casablanca
+  in: ma
+  authority: recalled
 - key: kennebunkport
   name: Kennebunkport, Me.
   zone: America/New_York
@@ -5277,6 +5979,11 @@
   name: Keo Fa Mut
   zone: Asia/Vientiane
   in: la
+- key: keo-tu
+  name: Keo Tu
+  zone: Asia/Bangkok
+  in: drv
+  authority: recalled
 - key: kep
   name: Kép
   zone: Asia/Bangkok
@@ -5318,6 +6025,11 @@
   name: Khâm Đức
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: khammouane
+  name: Khammouane
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: khang-khay
   name: Khang Khay
   zone: Asia/Vientiane
@@ -5330,6 +6042,11 @@
   name: Kharkhorin
   zone: Asia/Ulaanbaatar
   in: mn
+- key: kharkov
+  name: Kharkov
+  zone: Europe/Kyiv
+  in: ussr
+  authority: recalled
 - key: khartoum
   name: Khartoum
   zone: Africa/Khartoum
@@ -5346,6 +6063,12 @@
   name: Khong
   zone: Asia/Vientiane
   in: la
+- key: khuzistan
+  name: Khuzistan
+  zone: Asia/Tehran
+  in: ir
+  kind: region
+  authority: recalled
 - key: kiamesha-lake
   name: Kiamesha Lake, N.Y.
   zone: America/New_York
@@ -5429,6 +6152,12 @@
   name: Kitwe
   zone: Africa/Lusaka
   in: zm
+- key: kivu
+  name: Kivu
+  zone: Africa/Lubumbashi
+  in: zr
+  kind: region
+  authority: recalled
 - key: klagenfurt
   name: Klagenfurt
   zone: Europe/Vienna
@@ -5486,6 +6215,11 @@
   name: Krasnodar
   zone: Europe/Moscow
   in: ussr
+- key: krasnoyarsk
+  name: Krasnoyarsk
+  zone: Asia/Krasnoyarsk
+  in: ussr
+  authority: recalled
 - key: kratie-province
   name: Kratie province
   zone: Asia/Phnom_Penh
@@ -5494,6 +6228,17 @@
   name: Kuala Lumpur
   zone: Asia/Kuala_Lumpur
   in: my
+- key: kuban
+  name: the Kuban
+  zone: Europe/Moscow
+  in: ussr
+  kind: region
+  authority: recalled
+- key: kuibyshev
+  name: Kuibyshev
+  zone: Europe/Samara
+  in: ussr
+  authority: recalled
 - key: kumamoto
   name: Kumamoto
   zone: Asia/Tokyo
@@ -5514,6 +6259,23 @@
   name: Kurnool
   zone: Asia/Kolkata
   in: in
+  region: andhra-pradesh
+  authority: region recalled
+- key: kursk
+  name: Kursk
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
+- key: kutch
+  name: Kutch
+  zone: Asia/Kolkata
+  in: in
+  region:
+    - key: bombay-state
+      until: '1960-04-30'
+    - key: gujarat
+      from: '1960-05-01'
+  authority: recalled
 - key: kuwait
   name: Kuwait
   zone: Asia/Kuwait
@@ -5522,6 +6284,12 @@
   name: Kwajalein
   zone: Pacific/Kwajalein
   in: us
+- key: kwilu
+  name: Kwilu
+  zone: Africa/Kinshasa
+  in: zr
+  kind: region
+  authority: recalled
 - key: ky-sanh
   name: Kỳ Sanh
   zone: Asia/Ho_Chi_Minh
@@ -5554,6 +6322,11 @@
   name: La Isabela
   zone: America/Havana
   in: cu
+- key: la-marsa
+  name: La Marsa
+  zone: Africa/Tunis
+  in: tn
+  authority: recalled
 - key: la-paz
   name: La Paz
   zone: America/La_Paz
@@ -5639,6 +6412,16 @@
   name: Lake County, Ind.
   zone: America/Chicago
   st: IN
+- key: lake-tahoe
+  name: Lake Tahoe
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
+- key: lake-tiberias
+  name: Lake Tiberias
+  zone: Asia/Jerusalem
+  in: il
+  authority: recalled
 - key: lake-villa
   name: Lake Villa, Ill.
   zone: America/Chicago
@@ -5660,6 +6443,12 @@
   name: Lâm Vồ
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: lampung
+  name: Lampung
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: lancaster
   name: Lancaster
   zone: America/New_York
@@ -5700,6 +6489,12 @@
   name: Las Vegas
   zone: America/Los_Angeles
   st: NV
+- key: las-villas
+  name: Las Villas
+  zone: America/Havana
+  in: cu
+  kind: region
+  authority: recalled
 - key: lashio
   name: Lashio
   zone: Asia/Yangon
@@ -5763,6 +6558,12 @@
   zone: Europe/Berlin
   in: ddr
   region: bezirk-leipzig
+- key: leiria-district
+  name: Leiria District
+  zone: Europe/Lisbon
+  in: pt
+  kind: region
+  authority: recalled
 - key: leishan
   name: Leishan
   zone: Asia/Shanghai
@@ -5962,6 +6763,16 @@
   name: Liujiang
   zone: Asia/Shanghai
   in: prc
+- key: liujiaxia
+  name: Liujiaxia
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
+- key: liulangdong
+  name: Liulangdong
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: liuyang
   name: Liuyang
   zone: Asia/Shanghai
@@ -5970,6 +6781,11 @@
   name: Liuzhou
   zone: Asia/Shanghai
   in: prc
+- key: liverpool
+  name: Liverpool
+  zone: Europe/London
+  in: uk
+  authority: recalled
 - key: ljubljana
   name: Ljubljana
   zone: Europe/Belgrade
@@ -6205,6 +7021,11 @@
   name: Ludwigsburg
   zone: Europe/Berlin
   in: de
+- key: lufang
+  name: Lufang
+  zone: Asia/Yangon
+  in: bu
+  authority: recalled
 - key: lufeng
   name: Lufeng
   zone: Asia/Shanghai
@@ -6213,6 +7034,11 @@
   name: Luhe
   zone: Asia/Shanghai
   in: prc
+- key: luhuitou
+  name: Luhuitou
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: lujiang
   name: Lujiang
   zone: Asia/Shanghai
@@ -6327,6 +7153,8 @@
   name: Madras
   zone: Asia/Kolkata
   in: in
+  region: tamil-nadu
+  authority: region recalled
 - key: madrid
   name: Madrid
   zone: Europe/Madrid
@@ -6335,10 +7163,17 @@
   name: Madurai
   zone: Asia/Kolkata
   in: in
+  region: tamil-nadu
+  authority: region recalled
 - key: maebashi
   name: Maebashi
   zone: Asia/Tokyo
   in: jp
+- key: magdeburg
+  name: Magdeburg
+  zone: Europe/Berlin
+  in: ddr
+  authority: recalled
 - key: magnolia-ms
   name: Magnolia, Miss.
   zone: America/Chicago
@@ -6361,14 +7196,28 @@
   name: Maiquetía
   zone: America/Caracas
   in: ve
+- key: majapahit-jakarta
+  name: Majapahit
+  zone: Asia/Jakarta
+  in: id
+  authority: recalled
 - key: makassar
   name: Makassar
   zone: Asia/Makassar
   in: id
+  region: south-sulawesi
+  authority: region recalled
+- key: malaga
+  name: Málaga
+  zone: Europe/Madrid
+  in: es
+  authority: recalled
 - key: malang
   name: Malang
   zone: Asia/Jakarta
   in: id
+  region: east-java
+  authority: region recalled
 - key: malibu
   name: Malibu, Cal.
   zone: America/Los_Angeles
@@ -6377,6 +7226,12 @@
   name: Malta
   zone: Europe/Malta
   in: malta
+- key: maluku
+  name: Maluku
+  zone: Asia/Jayapura
+  in: id
+  kind: region
+  authority: recalled
 - key: mamaroneck-ny
   name: Mamaroneck, N.Y.
   zone: America/New_York
@@ -6398,6 +7253,12 @@
   name: Manchester
   zone: Europe/London
   in: uk
+- key: manchuria
+  name: Manchuria
+  zone: Asia/Shanghai
+  in: prc
+  kind: region
+  authority: recalled
 - key: mandalay
   name: Mandalay
   zone: Asia/Yangon
@@ -6481,6 +7342,11 @@
   name: Marietta, Ohio
   zone: America/New_York
   st: OH
+- key: marin-county-ca
+  name: Marin County, Calif.
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: marion
   name: Marion, Ind.
   zone: America/Indiana/Indianapolis
@@ -6547,6 +7413,16 @@
   name: Massena, N.Y.
   zone: America/New_York
   st: NY
+- key: matadi
+  name: Matadi
+  zone: Africa/Kinshasa
+  in: zr
+  authority: recalled
+- key: matsu
+  name: Matsu
+  zone: Asia/Taipei
+  in: roc
+  authority: recalled
 - key: mattoon-il
   name: Mattoon, Ill.
   zone: America/Chicago
@@ -6559,6 +7435,11 @@
   name: Mauthausen
   zone: Europe/Vienna
   in: at
+- key: maxwell-afb
+  name: Maxwell Air Force Base, Ala.
+  zone: America/Chicago
+  st: AL
+  authority: recalled
 - key: mayville
   name: Mayville, Wis.
   zone: America/Chicago
@@ -6592,10 +7473,17 @@
   name: Medan
   zone: Asia/Jakarta
   in: id
+  region: north-sumatra
+  authority: region recalled
 - key: medea
   name: Médéa
   zone: Africa/Algiers
   in: dz
+- key: mediterranean
+  name: the Mediterranean
+  zone: Europe/Rome
+  kind: region
+  authority: recalled
 - key: meghalaya
   name: Meghalaya
   zone: Asia/Kolkata
@@ -6609,6 +7497,15 @@
   name: Meitan
   zone: Asia/Shanghai
   in: prc
+- key: mekong
+  name: the Mekong
+  zone: Asia/Vientiane
+  in:
+    - la
+    - th
+    - kh
+    - rvn
+  authority: recalled
 - key: mekong-delta
   name: the Mekong Delta
   zone: Asia/Ho_Chi_Minh
@@ -6833,6 +7730,8 @@
   name: Mogadishu
   zone: Africa/Mogadishu
   in: so
+  aliases:
+    - mogadiscio
 - key: mohammedia
   name: Mohammedia
   zone: Africa/Casablanca
@@ -6845,6 +7744,11 @@
   name: Mombasa
   zone: Africa/Nairobi
   in: ke
+- key: mong-pa-liao
+  name: Mong Pa Liao
+  zone: Asia/Yangon
+  in: bu
+  authority: recalled
 - key: monroe-la
   name: Monroe, La.
   zone: America/Chicago
@@ -6992,6 +7896,11 @@
   name: Muong Hiem
   zone: Asia/Vientiane
   in: la
+- key: muong-kassy
+  name: Muong Kassy
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: muong-pek
   name: Muong Pek
   zone: Asia/Vientiane
@@ -7033,6 +7942,11 @@
   zone: Asia/Kolkata
   in: in
   region: uttar-pradesh
+- key: mutawa
+  name: Mutawa
+  zone: Asia/Baghdad
+  in: iq
+  authority: recalled
 - key: my-canh
   name: Mỹ Cảnh
   zone: Asia/Ho_Chi_Minh
@@ -7098,6 +8012,11 @@
   name: Nam Bac
   zone: Asia/Vientiane
   in: la
+- key: nam-ca-dinh
+  name: the Nam Ca Dinh
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: nam-can
   name: Nậm Cắn
   zone: Asia/Bangkok
@@ -7118,10 +8037,17 @@
   name: Nam Tha
   zone: Asia/Vientiane
   in: la
+  aliases:
+    - namtha
 - key: nampa-id
   name: Nampa, Idaho
   zone: America/Boise
   st: ID
+- key: namwan-tract
+  name: the Namwan Assigned Tract
+  zone: Asia/Yangon
+  in: bu
+  authority: recalled
 - key: nanbu
   name: Nanbu
   zone: Asia/Shanghai
@@ -7207,6 +8133,11 @@
   name: Natchitoches, La.
   zone: America/Chicago
   st: LA
+- key: natick
+  name: Natick, Mass.
+  zone: America/New_York
+  st: MA
+  authority: recalled
 - key: naugher
   name: Naugher
   zone: Asia/Aden
@@ -7227,6 +8158,12 @@
   name: Ndola
   zone: Africa/Lusaka
   in: zm
+- key: neamt
+  name: Neamț County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: nebraska
   name: Nebraska
   zone: America/Chicago
@@ -7239,11 +8176,22 @@
   name: Nebraska City
   zone: America/Chicago
   st: NE
+- key: needles
+  name: Needles, Calif.
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: nefa
   name: the North-East Frontier Agency
   zone: Asia/Kolkata
   in: in
   kind: region
+- key: negev
+  name: the Negev
+  zone: Asia/Jerusalem
+  in: il
+  kind: region
+  authority: recalled
 - key: neijiang
   name: Neijiang
   zone: Asia/Shanghai
@@ -7269,6 +8217,11 @@
   name: New Brunswick, N.J.
   zone: America/New_York
   st: NJ
+- key: new-caledonia
+  name: New Caledonia
+  zone: Pacific/Noumea
+  in: fr
+  authority: recalled
 - key: new-castle-pa
   name: New Castle, Pa.
   zone: America/New_York
@@ -7277,6 +8230,13 @@
   name: New Delhi
   zone: Asia/Kolkata
   in: in
+  aliases:
+    - delhi
+- key: new-guinea
+  name: New Guinea
+  zone: Pacific/Port_Moresby
+  kind: region
+  authority: recalled
 - key: new-hampshire
   name: New Hampshire
   zone: America/New_York
@@ -7326,6 +8286,12 @@
   name: Newburgh
   zone: America/New_York
   st: NY
+- key: newfoundland
+  name: Newfoundland
+  zone: America/St_Johns
+  in: ca
+  kind: region
+  authority: recalled
 - key: newport
   name: Newport, R.I.
   zone: America/New_York
@@ -7476,6 +8442,18 @@
   zone: Europe/Berlin
   in: de
   kind: region
+- key: north-sulawesi
+  name: North Sulawesi
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
+- key: north-sumatra
+  name: North Sumatra
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: north-tonawanda
   name: North Tonawanda, N.Y.
   zone: America/New_York
@@ -7484,6 +8462,12 @@
   name: Northampton, Mass.
   zone: America/New_York
   st: MA
+- key: northamptonshire
+  name: Northamptonshire
+  zone: Europe/London
+  in: uk
+  kind: region
+  authority: recalled
 - key: northbrook
   name: Northbrook, Ill.
   zone: America/Chicago
@@ -7528,10 +8512,20 @@
   name: Nuqub
   zone: Asia/Aden
   in: south-arabia
+- key: nusantara-jakarta
+  name: Nusantara
+  zone: Asia/Jakarta
+  in: id
+  authority: recalled
 - key: oak-park
   name: Oak Park
   zone: America/Chicago
   st: IL
+- key: oak-ridge
+  name: Oak Ridge, Tenn.
+  zone: America/New_York
+  st: TN
+  authority: recalled
 - key: oakland
   name: Oakland
   zone: America/Los_Angeles
@@ -7596,6 +8590,18 @@
   name: Oklee, Minn.
   zone: America/Chicago
   st: MN
+- key: olt
+  name: Olt County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
+- key: oltenia
+  name: Oltenia
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: omaha
   name: Omaha
   zone: America/Chicago
@@ -7640,6 +8646,17 @@
   name: Oran
   zone: Africa/Algiers
   in: dz
+- key: oran-department
+  name: Oran Department
+  zone: Africa/Algiers
+  in: dz
+  kind: region
+  authority: recalled
+- key: orange-county-ca
+  name: Orange County, Calif.
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: orangeburg
   name: Orangeburg, S.C.
   zone: America/New_York
@@ -7656,6 +8673,17 @@
   name: Oregon, Ill.
   zone: America/Chicago
   st: IL
+- key: oriente
+  name: Oriente
+  zone: America/Havana
+  in: cu
+  kind: region
+  authority: recalled
+- key: orinda
+  name: Orinda, Calif.
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: orissa
   name: Orissa
   zone: Asia/Kolkata
@@ -7701,6 +8729,16 @@
   name: Oświęcim
   zone: Europe/Warsaw
   in: pl
+- key: otelu-rosu
+  name: Oțelu Roșu
+  zone: Europe/Bucharest
+  in: ro
+  region:
+    - key: banat
+      until: '1968-02-16'
+    - key: caras-severin
+      from: '1968-02-17'
+  authority: recalled
 - key: otoe-county-ne
   name: Otoe County, Neb.
   zone: America/Chicago
@@ -7729,6 +8767,12 @@
   name: Ouidah
   zone: Africa/Porto-Novo
   in: dy
+- key: ovamboland
+  name: Ovamboland
+  zone: Africa/Windhoek
+  in: south-west-africa
+  kind: region
+  authority: recalled
 - key: owosso
   name: Owosso, Mich.
   zone: America/Detroit
@@ -7796,6 +8840,8 @@
   name: Palembang
   zone: Asia/Jakarta
   in: id
+  region: south-sumatra
+  authority: region recalled
 - key: palm-beach
   name: Palm Beach
   zone: America/New_York
@@ -7837,6 +8883,11 @@
   name: Panjin
   zone: Asia/Shanghai
   in: prc
+- key: pankow
+  name: Pankow
+  zone: Europe/Berlin
+  in: ddr
+  authority: recalled
 - key: panmunjom
   name: Panmunjom
   zone: Asia/Seoul
@@ -7875,6 +8926,11 @@
   name: Pasadena
   zone: America/Los_Angeles
   st: CA
+- key: pasar-baru
+  name: Pasar Baru
+  zone: Asia/Jakarta
+  in: id
+  authority: recalled
 - key: paterson
   name: Paterson
   zone: America/New_York
@@ -7884,6 +8940,12 @@
   zone: Asia/Kolkata
   in: in
   region: bihar
+- key: pattambi
+  name: Pattambi
+  zone: Asia/Kolkata
+  in: in
+  region: kerala
+  authority: recalled
 - key: paulis
   name: Paulis
   zone: Africa/Lubumbashi
@@ -7892,6 +8954,11 @@
   name: Pearl Harbor
   zone: Pacific/Honolulu
   st: HI
+- key: pearl-river
+  name: the Pearl River
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: pease
   name: Pease Air Force Base, N.H.
   zone: America/New_York
@@ -7900,6 +8967,9 @@
   name: Peking
   zone: Asia/Shanghai
   in: prc
+  aliases:
+    - peiping
+    - beijing
 - key: pelham-ny
   name: Pelham, N.Y.
   zone: America/New_York
@@ -7908,6 +8978,8 @@
   name: Pemangkat
   zone: Asia/Pontianak
   in: id
+  region: west-kalimantan
+  authority: region recalled
 - key: pendleton-in
   name: Pendleton, Ind.
   zone: America/Indiana/Indianapolis
@@ -7920,15 +8992,31 @@
   name: Pengze
   zone: Asia/Shanghai
   in: prc
+- key: peniche
+  name: Peniche
+  zone: Europe/Lisbon
+  in: pt
+  region: leiria-district
+  authority: recalled
 - key: pennsylvania
   name: Pennsylvania
   zone: America/New_York
   st: PA
   kind: state
+- key: pensacola
+  name: Pensacola, Fla.
+  zone: America/Chicago
+  st: FL
+  authority: recalled
 - key: peoria
   name: Peoria
   zone: America/Chicago
   st: IL
+- key: persian-gulf
+  name: the Persian Gulf
+  zone: Asia/Bahrain
+  kind: region
+  authority: recalled
 - key: peru-in
   name: Peru, Ind.
   zone: America/Indiana/Indianapolis
@@ -7977,6 +9065,11 @@
   name: Phong Định province
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: phongsaly
+  name: Phongsaly
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: phongsavan
   name: Phongsavan
   zone: Asia/Vientiane
@@ -8073,6 +9166,11 @@
   name: Phước Vĩnh
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: pieng-phat
+  name: Pieng Phat
+  zone: Asia/Bangkok
+  in: drv
+  authority: recalled
 - key: piermont
   name: Piermont, N.Y.
   zone: America/New_York
@@ -8130,6 +9228,12 @@
   name: Pitești
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: arges-region
+      until: '1968-02-16'
+    - key: arges-county
+      from: '1968-02-17'
+  authority: region recalled
 - key: pitsunda
   name: Pitsunda
   zone: Asia/Tbilisi
@@ -8162,6 +9266,11 @@
   name: Plaquemines Parish, La.
   zone: America/Chicago
   st: LA
+- key: plattsburgh
+  name: Plattsburgh, N.Y.
+  zone: America/New_York
+  st: NY
+  authority: recalled
 - key: playa-giron
   name: Playa Girón
   zone: America/Havana
@@ -8198,6 +9307,18 @@
   name: Ploiești
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: ploiesti-region
+      until: '1968-02-16'
+    - key: prahova
+      from: '1968-02-17'
+  authority: region recalled
+- key: ploiesti-region
+  name: Ploiești Region
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: plymouth-vt
   name: Plymouth, Vt.
   zone: America/New_York
@@ -8299,6 +9420,12 @@
   name: Prague
   zone: Europe/Prague
   in: cs
+- key: prahova
+  name: Prahova County
+  zone: Europe/Bucharest
+  in: ro
+  kind: region
+  authority: recalled
 - key: prattville
   name: Prattville, Ala.
   zone: America/Chicago
@@ -8307,6 +9434,12 @@
   name: Predeal
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: brasov-region
+      until: '1968-02-16'
+    - key: brasov-county
+      from: '1968-02-17'
+  authority: region recalled
 - key: prescott
   name: Prescott, Ariz.
   zone: America/Phoenix
@@ -8367,6 +9500,11 @@
   name: Puerto Vallarta
   zone: America/Mexico_City
   in: mx
+- key: pugwash
+  name: Pugwash
+  zone: America/Halifax
+  in: ca
+  authority: recalled
 - key: pulaski-county-ar
   name: Pulaski County, Ark.
   zone: America/Chicago
@@ -8404,6 +9542,11 @@
   name: Qatana
   zone: Asia/Damascus
   in: uar
+- key: qattara-depression
+  name: the Qattara Depression
+  zone: Africa/Cairo
+  in: uar
+  authority: recalled
 - key: qianling
   name: Qianling
   zone: Asia/Shanghai
@@ -8490,6 +9633,11 @@
   name: Qiqihar
   zone: Asia/Shanghai
   in: prc
+- key: qiubei
+  name: Qiubei
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: qom
   name: Qom
   zone: Asia/Tehran
@@ -8518,6 +9666,11 @@
   name: Quảng Trị province
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: quantico
+  name: Quantico, Va.
+  zone: America/New_York
+  st: VA
+  authority: recalled
 - key: quanzhou
   name: Quanzhou
   zone: Asia/Shanghai
@@ -8651,6 +9804,11 @@
   name: Red Bluff, Cal.
   zone: America/Los_Angeles
   st: CA
+- key: red-sea
+  name: the Red Sea
+  zone: Asia/Riyadh
+  kind: region
+  authority: recalled
 - key: red-wing
   name: Red Wing, Minn.
   zone: America/Chicago
@@ -8719,6 +9877,15 @@
   name: Reykjavik
   zone: Atlantic/Reykjavik
   in: is
+- key: rhine
+  name: the Rhine
+  zone: Europe/Berlin
+  in:
+    - de
+    - fr
+    - ch
+    - nl
+  authority: recalled
 - key: rhineland-palatinate
   name: Rhineland-Palatinate
   zone: Europe/Berlin
@@ -8742,6 +9909,17 @@
   zone: Europe/Berlin
   in: de
   region: north-rhine-westphalia
+- key: riau
+  name: Riau
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
+- key: richardton
+  name: Richardton, N.D.
+  zone: America/Denver
+  st: ND
+  authority: recalled
 - key: richmond
   name: Richmond
   zone: America/New_York
@@ -8754,6 +9932,11 @@
   name: Ridgewood, N.J.
   zone: America/New_York
   st: NJ
+- key: riga
+  name: Riga
+  zone: Europe/Riga
+  in: ussr
+  authority: recalled
 - key: rimini
   name: Rimini
   zone: Europe/Rome
@@ -8766,6 +9949,13 @@
   name: Rio de Janeiro
   zone: America/Sao_Paulo
   in: br
+- key: rio-grande
+  name: the Rio Grande
+  zone: America/Chicago
+  in:
+    - us
+    - mx
+  authority: recalled
 - key: rio-grande-city
   name: Rio Grande City, Tex.
   zone: America/Chicago
@@ -8855,6 +10045,16 @@
   zone: Europe/Berlin
   in: ddr
   region: bezirk-rostock
+- key: rostov
+  name: Rostov
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
+- key: roswell
+  name: Roswell, N.M.
+  zone: America/Denver
+  st: NM
+  authority: recalled
 - key: rota
   name: Rota
   zone: Europe/Madrid
@@ -8879,6 +10079,12 @@
   name: Rowan County, N.C.
   zone: America/New_York
   st: NC
+- key: ruanda-urundi
+  name: Ruanda-Urundi
+  zone: Africa/Kigali
+  in: be
+  kind: region
+  authority: recalled
 - key: ruian
   name: Rui'an
   zone: Asia/Shanghai
@@ -8904,6 +10110,12 @@
   zone: Europe/London
   in: uk
   part: Great Britain
+- key: ryukyus
+  name: the Ryukyus
+  zone: Asia/Tokyo
+  in: us
+  kind: region
+  authority: recalled
 - key: sa-nho
   name: Sa Nhỏ
   zone: Asia/Ho_Chi_Minh
@@ -8921,6 +10133,16 @@
   zone: Europe/Berlin
   in: de
   kind: region
+  aliases:
+    - saar
+- key: sabah
+  name: Sabah
+  zone: Asia/Kuching
+  in: uk
+  kind: region
+  aliases:
+    - north-borneo
+  authority: recalled
 - key: sackville-new-brunswick
   name: Sackville, New Brunswick
   zone: America/Moncton
@@ -8937,6 +10159,11 @@
   name: Saginaw
   zone: America/Detroit
   st: MI
+- key: sahara
+  name: the Sahara
+  zone: Africa/Algiers
+  kind: region
+  authority: recalled
 - key: saida
   name: Saïda
   zone: Africa/Algiers
@@ -9001,6 +10228,11 @@
   name: Salt Lake City
   zone: America/Denver
   st: UT
+- key: sam-neua
+  name: Sam Neua
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
 - key: samneua
   name: Samneua
   zone: Asia/Vientiane
@@ -9037,6 +10269,11 @@
   name: San Diego County, Cal.
   zone: America/Los_Angeles
   st: CA
+- key: san-fernando-valley
+  name: the San Fernando Valley
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: san-francisco
   name: San Francisco
   zone: America/Los_Angeles
@@ -9045,6 +10282,11 @@
   name: San Ildefonso Pueblo, N.M.
   zone: America/Denver
   st: NM
+- key: san-isidro
+  name: San Isidro
+  zone: America/Santo_Domingo
+  in: do
+  authority: recalled
 - key: san-jose-ca
   name: San Jose, Cal.
   zone: America/Los_Angeles
@@ -9160,6 +10402,16 @@
   name: Saratoga Springs, N.Y.
   zone: America/New_York
   st: NY
+- key: saravane
+  name: Saravane
+  zone: Asia/Vientiane
+  in: la
+  authority: recalled
+- key: sarawak
+  name: Sarawak
+  zone: Asia/Kuching
+  in: uk
+  authority: recalled
 - key: sarnath
   name: Sarnath
   zone: Asia/Kolkata
@@ -9173,6 +10425,11 @@
   name: Sassari
   zone: Europe/Rome
   in: it
+- key: sattahip
+  name: Sattahip
+  zone: Asia/Bangkok
+  in: th
+  authority: recalled
 - key: saumur
   name: Saumur
   zone: Europe/Paris
@@ -9225,6 +10482,10 @@
   zone: Europe/London
   in: uk
   part: Great Britain
+- key: sea-of-japan
+  name: the Sea of Japan
+  zone: Asia/Tokyo
+  authority: recalled
 - key: sea-point
   name: Sea Point
   zone: Africa/Johannesburg
@@ -9257,9 +10518,11 @@
   name: Semarang
   zone: Asia/Jakarta
   in: id
+  region: central-java
+  authority: region recalled
 - key: senayan
   name: Senayan
-  zone: Asia/Makassar
+  zone: Asia/Jakarta
   in: id
 - key: seno
   name: Seno
@@ -9299,6 +10562,19 @@
   zone: Asia/Shanghai
   in: pk
   kind: region
+- key: shalers-triangle
+  name: Shaler's Triangle
+  zone: America/Panama
+  in:
+    - us
+    - pa
+  authority: recalled
+- key: shan-state
+  name: Shan State
+  zone: Asia/Yangon
+  in: bu
+  kind: region
+  authority: recalled
 - key: shandan
   name: Shandan
   zone: Asia/Shanghai
@@ -9355,6 +10631,11 @@
   name: Shaoyang
   zone: Asia/Shanghai
   in: prc
+- key: sharm-el-sheikh
+  name: Sharm el-Sheikh
+  zone: Africa/Cairo
+  in: uar
+  authority: recalled
 - key: sharon-ct
   name: Sharon, Conn.
   zone: America/New_York
@@ -9375,6 +10656,13 @@
   name: Shatoujiao
   zone: Asia/Shanghai
   in: prc
+- key: shatt-al-arab
+  name: the Shatt al-Arab
+  zone: Asia/Baghdad
+  in:
+    - iq
+    - ir
+  authority: recalled
 - key: she-county
   name: She county
   zone: Asia/Shanghai
@@ -9403,6 +10691,11 @@
   name: Shepherdsville, Ky.
   zone: America/Kentucky/Louisville
   st: KY
+- key: sheremetyevo
+  name: Sheremetyevo
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
 - key: shihezi
   name: Shihezi
   zone: Asia/Shanghai
@@ -9472,6 +10765,12 @@
   name: Shunyi
   zone: Asia/Shanghai
   in: prc
+- key: siberia
+  name: Siberia
+  zone: Asia/Novosibirsk
+  in: ussr
+  kind: region
+  authority: recalled
 - key: sichuan
   name: Sichuan
   zone: Asia/Shanghai
@@ -9480,6 +10779,11 @@
   name: Siem Reap
   zone: Asia/Phnom_Penh
   in: kh
+- key: sierra-maestra
+  name: the Sierra Maestra
+  zone: America/Havana
+  in: cu
+  authority: recalled
 - key: silver-spring
   name: Silver Spring
   zone: America/New_York
@@ -9497,6 +10801,14 @@
   zone: Africa/Cairo
   in: uar
   kind: region
+- key: sindh
+  name: Sindh
+  zone: Asia/Karachi
+  in: pk
+  kind: region
+  aliases:
+    - sind
+  authority: recalled
 - key: singapore
   name: Singapore
   zone: Asia/Singapore
@@ -9521,10 +10833,18 @@
   name: Sirsa
   zone: Asia/Kolkata
   in: in
+  region:
+    - key: punjab-india
+      until: '1966-10-31'
+    - key: haryana
+      from: '1966-11-01'
+  authority: region recalled
 - key: situbondo
   name: Situbondo
   zone: Asia/Jakarta
   in: id
+  region: east-java
+  authority: region recalled
 - key: skopje
   name: Skopje
   zone: Europe/Belgrade
@@ -9533,6 +10853,18 @@
   name: Slatina
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: arges-region
+      until: '1968-02-16'
+    - key: olt
+      from: '1968-02-17'
+  authority: region recalled
+- key: slovakia
+  name: Slovakia
+  zone: Europe/Prague
+  in: cs
+  kind: region
+  authority: recalled
 - key: smithtown
   name: Smithtown, N.Y.
   zone: America/New_York
@@ -9589,6 +10921,11 @@
   name: Songjiazhuang
   zone: Asia/Shanghai
   in: prc
+- key: songkhla
+  name: Songkhla
+  zone: Asia/Bangkok
+  in: th
+  authority: recalled
 - key: songnim
   name: Songnim
   zone: Asia/Pyongyang
@@ -9605,6 +10942,12 @@
   name: Sousse
   zone: Africa/Tunis
   in: tn
+- key: south-arabia
+  name: South Arabia
+  zone: Asia/Aden
+  in: uk
+  kind: region
+  authority: recalled
 - key: south-bend
   name: South Bend
   zone: America/Indiana/Indianapolis
@@ -9614,6 +10957,11 @@
   zone: America/New_York
   st: SC
   kind: state
+- key: south-china-sea
+  name: the South China Sea
+  zone: Asia/Manila
+  kind: region
+  authority: recalled
 - key: south-dakota
   name: South Dakota
   zone: America/Chicago
@@ -9622,15 +10970,68 @@
   zones:
     - America/Chicago
     - America/Denver
+- key: south-gate
+  name: South Gate, Calif.
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
+- key: south-hamgyong
+  name: South Hamgyong
+  zone: Asia/Pyongyang
+  in: dprk
+  kind: region
+  authority: recalled
+- key: south-kalimantan
+  name: South Kalimantan
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
+- key: south-kasai
+  name: South Kasai
+  zone: Africa/Lubumbashi
+  in: zr
+  kind: region
+  authority: recalled
 - key: south-queensferry
   name: South Queensferry
   zone: Europe/London
   in: uk
   part: Great Britain
+- key: south-sulawesi
+  name: South Sulawesi
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
+- key: south-sumatra
+  name: South Sumatra
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
+- key: south-tyrol
+  name: South Tyrol
+  zone: Europe/Rome
+  in: it
+  kind: region
+  authority: recalled
+- key: south-west-africa
+  name: South West Africa
+  zone: Africa/Windhoek
+  in: za
+  kind: region
+  authority: recalled
 - key: southampton
   name: Southampton
   zone: Europe/London
   in: uk
+- key: southeast-sulawesi
+  name: Southeast Sulawesi
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
 - key: spartanburg-county-sc
   name: Spartanburg County, S.C.
   zone: America/New_York
@@ -9736,6 +11137,8 @@
   name: Stanleyville
   zone: Africa/Lubumbashi
   in: zr
+  aliases:
+    - kisangani
 - key: starr-county-tx
   name: Starr County, Tex.
   zone: America/Chicago
@@ -9744,6 +11147,11 @@
   name: Staunton
   zone: America/New_York
   st: va
+- key: stavropol
+  name: Stavropol
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
 - key: stella-mo
   name: Stella, Mo.
   zone: America/Chicago
@@ -9829,10 +11237,21 @@
   name: Suixian (Henan)
   zone: Asia/Shanghai
   in: prc
+- key: sukhumi
+  name: Sukhumi
+  zone: Asia/Tbilisi
+  in: ussr
+  authority: recalled
 - key: sullivan-county-ny
   name: Sullivan County, N.Y.
   zone: America/New_York
   st: NY
+- key: sumatra
+  name: Sumatra
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: summersville
   name: Summersville
   zone: America/New_York
@@ -9861,10 +11280,24 @@
   name: Surabaya
   zone: Asia/Jakarta
   in: id
+  region: east-java
+  authority: region recalled
+- key: suriname
+  name: Surinam
+  zone: America/Paramaribo
+  in: nl
+  authority: recalled
 - key: susong
   name: Susong
   zone: Asia/Shanghai
   in: prc
+- key: sutlej-river
+  name: the Sutlej River
+  zone: Asia/Kolkata
+  in:
+    - in
+    - pk
+  authority: recalled
 - key: sutton-place
   name: Sutton Place
   zone: Europe/London
@@ -9922,6 +11355,11 @@
   name: Taegu
   zone: Asia/Seoul
   in: rok
+- key: tahiti
+  name: Tahiti
+  zone: Pacific/Tahiti
+  in: fr
+  authority: recalled
 - key: taian
   name: Taian
   zone: Asia/Shanghai
@@ -9942,6 +11380,13 @@
   name: Taipei
   zone: Asia/Taipei
   in: roc
+- key: taiwan-strait
+  name: the Taiwan Strait
+  zone: Asia/Taipei
+  in:
+    - prc
+    - roc
+  authority: recalled
 - key: taiyuan
   name: Taiyuan
   zone: Asia/Shanghai
@@ -9994,6 +11439,8 @@
   name: Tampaksiring
   zone: Asia/Jakarta
   in: id
+  region: bali
+  authority: region recalled
 - key: tan-an
   name: Tan An
   zone: Asia/Ho_Chi_Minh
@@ -10070,6 +11517,8 @@
   name: Tanjung Redeb
   zone: Asia/Makassar
   in: id
+  region: east-kalimantan
+  authority: region recalled
 - key: tanzhou
   name: Tanzhou
   zone: Asia/Shanghai
@@ -10078,6 +11527,11 @@
   name: Tanzichong
   zone: Asia/Shanghai
   in: prc
+- key: taojiang-gannan
+  name: Taojiang
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: taoyuan-hebei
   name: Taoyuan
   zone: Asia/Shanghai
@@ -10090,6 +11544,12 @@
   name: Târgoviște
   zone: Europe/Bucharest
   in: ro
+  region:
+    - key: ploiesti-region
+      until: '1968-02-16'
+    - key: dambovita
+      from: '1968-02-17'
+  authority: region recalled
 - key: tarrytown
   name: Tarrytown, N.Y.
   zone: America/New_York
@@ -10122,6 +11582,11 @@
   name: Tây Ninh
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: tbilisi
+  name: Tbilisi
+  zone: Asia/Tbilisi
+  in: ussr
+  authority: recalled
 - key: tchepone
   name: Tchepone
   zone: Asia/Vientiane
@@ -10158,6 +11623,12 @@
   name: Teluk Betung
   zone: Asia/Jakarta
   in: id
+  region:
+    - key: south-sumatra
+      until: '1964-03-17'
+    - key: lampung
+      from: '1964-03-18'
+  authority: region recalled
 - key: tema
   name: Tema
   zone: Africa/Accra
@@ -10247,6 +11718,8 @@
   name: Thessaloniki
   zone: Europe/Athens
   in: gr
+  aliases:
+    - salonika
 - key: thi-qua
   name: Thị Qua bridge
   zone: Asia/Ho_Chi_Minh
@@ -10288,6 +11761,11 @@
   zone: Europe/Berlin
   in: ddr
   kind: region
+- key: thysville
+  name: Thysville
+  zone: Africa/Kinshasa
+  in: zr
+  authority: recalled
 - key: tiandeng-county
   name: Tiandeng county
   zone: Asia/Shanghai
@@ -10316,6 +11794,11 @@
   name: Tiaret
   zone: Africa/Algiers
   in: dz
+- key: tibet
+  name: Tibet
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: tieling
   name: Tieling
   zone: Asia/Shanghai
@@ -10400,6 +11883,11 @@
   name: Tongxian county
   zone: Asia/Shanghai
   in: prc
+- key: tongzi
+  name: Tongzi
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: topeka
   name: Topeka
   zone: America/Chicago
@@ -10494,6 +11982,11 @@
   name: Trois-Rivières
   zone: America/Toronto
   in: ca
+- key: trombay
+  name: Trombay
+  zone: Asia/Kolkata
+  in: in
+  authority: recalled
 - key: troy-ny
   name: Troy, N.Y.
   zone: America/New_York
@@ -10502,6 +11995,19 @@
   name: Trung Hòa
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: truong-son-range
+  name: the Trường Sơn range
+  zone: Asia/Vientiane
+  in:
+    - la
+    - drv
+    - rvn
+  authority: recalled
+- key: tua-hai
+  name: Tua Hai
+  zone: Asia/Ho_Chi_Minh
+  in: rvn
+  authority: recalled
 - key: tucson
   name: Tucson
   zone: America/Phoenix
@@ -10526,6 +12032,12 @@
   name: Turin
   zone: Europe/Rome
   in: it
+- key: turkmenia
+  name: Turkmenia
+  zone: Asia/Ashgabat
+  in: ussr
+  kind: region
+  authority: recalled
 - key: turlock
   name: Turlock, Cal.
   zone: America/Los_Angeles
@@ -10582,6 +12094,12 @@
   name: Udorn
   zone: Asia/Bangkok
   in: th
+- key: ukraine
+  name: Ukraine
+  zone: Europe/Kyiv
+  in: ussr
+  kind: region
+  authority: recalled
 - key: ulan-bator
   name: Ulan Bator
   zone: Asia/Ulaanbaatar
@@ -10602,6 +12120,12 @@
   name: Upper Darby
   zone: America/New_York
   st: PA
+- key: urals
+  name: the Urals
+  zone: Asia/Yekaterinburg
+  in: ussr
+  kind: region
+  authority: recalled
 - key: urbana-il
   name: Urbana, Ill.
   zone: America/Chicago
@@ -10610,6 +12134,11 @@
   name: Urumqi
   zone: Asia/Shanghai
   in: prc
+- key: us-virgin-islands
+  name: the Virgin Islands
+  zone: America/Port_of_Spain
+  in: us
+  authority: recalled
 - key: usumbura
   name: Bujumbura
   names:
@@ -10635,6 +12164,12 @@
   name: Uvalde, Tex.
   zone: America/Chicago
   st: TX
+- key: uzbekistan
+  name: Uzbekistan
+  zone: Asia/Tashkent
+  in: ussr
+  kind: region
+  authority: recalled
 - key: valley-forge
   name: Valley Forge, Pa.
   zone: America/New_York
@@ -10695,6 +12230,11 @@
   name: Venice, Ill.
   zone: America/Chicago
   st: IL
+- key: verdun
+  name: Verdun
+  zone: Europe/Paris
+  in: fr
+  authority: recalled
 - key: vermillion-sd
   name: Vermillion, S.D.
   zone: America/Chicago
@@ -10724,6 +12264,11 @@
   name: Vientiane
   zone: Asia/Vientiane
   in: la
+- key: vieques
+  name: Vieques
+  zone: America/Puerto_Rico
+  in: us
+  authority: recalled
 - key: viet-an
   name: Việt An
   zone: Asia/Ho_Chi_Minh
@@ -10814,6 +12359,16 @@
   name: Wahoo
   zone: America/Chicago
   st: NE
+- key: wake-island
+  name: Wake Island
+  zone: Pacific/Wake
+  in: us
+  authority: recalled
+- key: walker-afb
+  name: Walker Air Force Base, N.M.
+  zone: America/Denver
+  st: NM
+  authority: recalled
 - key: wallops-island
   name: Wallops Island, Va.
   zone: America/New_York
@@ -10904,6 +12459,11 @@
   name: Waterville, Me.
   zone: America/New_York
   st: ME
+- key: watts
+  name: Watts
+  zone: America/Los_Angeles
+  st: CA
+  authority: recalled
 - key: waukegan
   name: Waukegan
   zone: America/Chicago
@@ -10978,15 +12538,46 @@
   name: West Berlin
   zone: Europe/Berlin
   in: de
+- key: west-indies
+  name: West Indies
+  zone: America/Port_of_Spain
+  in: uk
+  authority: recalled
+- key: west-java
+  name: West Java
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
+- key: west-kalimantan
+  name: West Kalimantan
+  zone: Asia/Pontianak
+  in: id
+  kind: region
+  authority: recalled
 - key: west-new-guinea
   name: West New Guinea
   zone: Asia/Jayapura
   in: nl
   kind: region
+  aliases:
+    - west-irian
+- key: west-nusa-tenggara
+  name: West Nusa Tenggara
+  zone: Asia/Makassar
+  in: id
+  kind: region
+  authority: recalled
 - key: west-point
   name: West Point, N.Y.
   zone: America/New_York
   st: NY
+- key: west-sumatra
+  name: West Sumatra
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: west-virginia
   name: West Virginia
   zone: America/New_York
@@ -11000,6 +12591,11 @@
   name: Westchester County, N.Y.
   zone: America/New_York
   st: NY
+- key: western-hills
+  name: the Western Hills
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: weston-il
   name: Weston, Ill.
   zone: America/Chicago
@@ -11012,6 +12608,11 @@
   name: Wheeling, W. Va.
   zone: America/New_York
   st: WV
+- key: wheelus
+  name: Wheelus
+  zone: Africa/Tripoli
+  in: ly
+  authority: recalled
 - key: white-plains
   name: White Plains, N.Y.
   zone: America/New_York
@@ -11247,6 +12848,11 @@
   name: Xiantao
   zone: Asia/Shanghai
   in: prc
+- key: xianyang
+  name: Xianyang
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: xiao-county
   name: Xiao county
   zone: Asia/Shanghai
@@ -11263,6 +12869,11 @@
   name: Xiaoxing'anling
   zone: Asia/Shanghai
   in: prc
+- key: xiaozhan
+  name: Xiaozhan
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: xichang
   name: Xichang
   zone: Asia/Shanghai
@@ -11283,6 +12894,11 @@
   name: Xin'an
   zone: Asia/Shanghai
   in: prc
+- key: xinan-river
+  name: the Xin'an River
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: xincheng-hebei
   name: Xincheng county
   zone: Asia/Shanghai
@@ -11327,6 +12943,8 @@
   name: Xinjiang
   zone: Asia/Shanghai
   in: prc
+  aliases:
+    - sinkiang
 - key: xinjin
   name: Xinjin county
   zone: Asia/Shanghai
@@ -11391,6 +13009,12 @@
   name: Yakima
   zone: America/Los_Angeles
   st: WA
+- key: yakutia
+  name: Yakutia
+  zone: Asia/Yakutsk
+  in: ussr
+  kind: region
+  authority: recalled
 - key: yalta
   name: Yalta
   zone: Europe/Simferopol
@@ -11399,6 +13023,11 @@
   name: Yan'an
   zone: Asia/Shanghai
   in: prc
+- key: yangcun
+  name: Yangcun
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: yanggao
   name: Yanggao
   zone: Asia/Shanghai
@@ -11415,6 +13044,11 @@
   name: Yangshuo
   zone: Asia/Shanghai
   in: prc
+- key: yangtze
+  name: the Yangtze
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: yangxin
   name: Yangxin
   zone: Asia/Shanghai
@@ -11447,6 +13081,11 @@
   name: Yaoundé
   zone: Africa/Douala
   in: cm
+- key: yaroslavl
+  name: Yaroslavl
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
 - key: yavapai-county-az
   name: Yavapai County, Ariz.
   zone: America/Phoenix
@@ -11503,6 +13142,11 @@
   name: Yinjiang
   zone: Asia/Shanghai
   in: prc
+- key: yiquan
+  name: Yiquan
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: yixing
   name: Yixing
   zone: Asia/Shanghai
@@ -11519,6 +13163,12 @@
   name: Yogyakarta
   zone: Asia/Jakarta
   in: id
+- key: yogyakarta-special-region
+  name: the Yogyakarta Special Region
+  zone: Asia/Jakarta
+  in: id
+  kind: region
+  authority: recalled
 - key: yokohama
   name: Yokohama
   zone: Asia/Tokyo
@@ -11535,6 +13185,11 @@
   name: Yongding
   zone: Asia/Shanghai
   in: prc
+- key: yongdingmen
+  name: Yongdingmen
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: yongnian
   name: Yongnian
   zone: Asia/Shanghai
@@ -11615,6 +13270,11 @@
   name: Yunxiao
   zone: Asia/Shanghai
   in: prc
+- key: yuqing
+  name: Yuqing
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: yuxi
   name: Yuxi
   zone: Asia/Shanghai
@@ -11643,6 +13303,19 @@
   name: Zanzibar
   zone: Africa/Dar_es_Salaam
   in: tz
+- key: zaporizhzhia
+  name: Zaporizhzhia
+  zone: Europe/Kyiv
+  in: ussr
+  region: ukraine
+  aliases:
+    - zaporozhye
+  authority: recalled
+- key: zarechye
+  name: Zarechye
+  zone: Europe/Moscow
+  in: ussr
+  authority: recalled
 - key: zavidovo
   name: Zavidovo
   zone: Europe/Moscow
@@ -11655,6 +13328,11 @@
   name: Zhalaite Banner
   zone: Asia/Shanghai
   in: prc
+- key: zhangbagou
+  name: Zhangbagou
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: zhanggou
   name: Zhanggou
   zone: Asia/Shanghai
@@ -11679,6 +13357,11 @@
   name: Zhanjiang
   zone: Asia/Shanghai
   in: prc
+- key: zhaogezhuang
+  name: Zhaogezhuang
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: zhaoqing
   name: Zhaoqing
   zone: Asia/Shanghai
@@ -11687,6 +13370,11 @@
   name: Zhejiang
   zone: Asia/Shanghai
   in: prc
+- key: zhenbao
+  name: Zhenbao
+  zone: Asia/Shanghai
+  in: prc
+  authority: recalled
 - key: zhenbao-island
   name: Zhenbao Island
   zone: Asia/Shanghai

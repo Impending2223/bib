@@ -30,7 +30,7 @@ entries:
         - 'w.thomas-robert-kennedy 386: 1, 3, 5'
         - 'w.witcover-resurrection-of-richard-nixon 314: 6'
         - 'w.farrell-richard-nixon 330: ?'
-    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:ca, city:san-francisco, ok:note-substance, a:place:san-francisco, a:place:saigon, a:polity:il, name:nixon-richard-m]
+    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:ca, city:san-francisco, ok:note-substance, name:nixon-richard-m, a:place:san-francisco, a:place:saigon, a:polity:il, a:place:key-biscayne]
     time_zone: America/Los_Angeles
   - id: cal.1968-06-01.governors-tx
     when: June 1
@@ -242,7 +242,7 @@ entries:
       rows:
         - 'w.report-of-the-department 60–61: 1, 2'
         - 'w.hsca-final-report 449: 3'
-    tags: [name:ray-james-earl]
+    tags: [name:ray-james-earl, a:place:ottawa, a:place:toronto, a:place:london]
     time_zone: America/Toronto
   - id: cal.1968-06-01.elections-1968-nixon
     when: June 1
@@ -256,14 +256,14 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 312: 1'
         - 'w.aitken-nixon ch. 16 at n.6: 2'
-    tags: [name:nixon-richard-m, name:thurmond-strom, name:wallace-george-c, name:ellsworth-robert]
+    tags: [name:nixon-richard-m, name:thurmond-strom, name:wallace-george-c, name:ellsworth-robert, a:place:atlanta, a:place:south-carolina]
   - id: cal.1968-06-01.soviet-union-leadership
     when: June 1
     date: '1968-06-01'
     thread: soviet-union-leadership
     c: Brezhnev is at his dacha "Zarechye"; packets of the most important cipher telegrams are sent to him.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (June 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (2016). Names: Brezhnev.'
-    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, ok:fields-place, a:place:zarechye]
   - id: cal.1968-06-01.france
     when: June 1
     date: '1968-06-01'
@@ -308,6 +308,7 @@ entries:
     date: '1968-06-02'
     place: montana
     thread: governors
+    also: [state-and-local-taxes]
     c: 'Montana.{1} Babcock will stake his re-election on tax reform: a 3 percent sales tax.{2}'
     n: '[[w.cq-weekly-report]], July 26, 1968, 1877; [[w.peirce-mountain-states-of-america]], 116 (Babcock for a sales tax). Names: Babcock.'
     src:
@@ -435,7 +436,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev is ill at his dacha in Zarechye; calls his reception room several times; three packets of the most important documents go to him; Tikhonov and Rusakov telephone him.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (June 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (2016). Names: Brezhnev, Tikhonov, Rusakov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:tikhonov, name:rusakov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:tikhonov, name:rusakov, vis:only:ussr, ok:fields-place, a:place:zarechye]
   - id: cal.1968-06-03.court
     when: June 3
     date: '1968-06-03'
@@ -467,7 +468,7 @@ entries:
         - 'w.thomas-robert-kennedy 386-87: 1, 3'
         - 'w.witcover-85-days 247–51: 1, 3'
         - 'w.witcover-resurrection-of-richard-nixon 314–15: 1, 4'
-    tags: [name:kennedy-robert-f, state:ca, a:place:california, a:place:san-francisco, a:place:long-beach, a:place:san-diego]
+    tags: [name:kennedy-robert-f, state:ca, a:place:california, a:place:san-francisco, a:place:long-beach, a:place:san-diego, a:place:los-angeles, a:place:venice]
   - id: cal.1968-06-03.elections-1968-2
     when: June 3
     date: '1968-06-03'
@@ -579,7 +580,7 @@ entries:
       rows:
         - 'w.graham-uncertain-triumph 193–94: all'
         - 'via w.graham-uncertain-triumph 194 n.34: all'
-    tags: [name:califano-joseph-a-jr, name:cater-s-douglass, name:nimetz-matthew, name:price-don-k-jr, name:neustadt-richard-e, a:place:cambridge-ma, a:place:new-york-city, a:place:new-orleans, a:place:austin, a:place:washington]
+    tags: [name:califano-joseph-a-jr, name:cater-s-douglass, name:nimetz-matthew, name:price-don-k-jr, name:neustadt-richard-e, a:place:cambridge-ma, a:place:new-york-city, a:place:washington, a:place:new-orleans, a:place:austin]
     time_range:
       - 1968-06-03T13:00Z
       - 1968-06-03T21:00Z
@@ -680,7 +681,7 @@ entries:
     date: '1968-06-03'
     place: washington
     thread: king-poor-peoples
-    also: [press-and-broadcasting, american-indians]
+    also: [press, american-indians]
     c: 'The National Press Club, Fourteenth and F Streets NW: some 40 Indians of the Campaign protest against the press. Hank Adams, their spokesman: "Last week at the Supreme Court we sought justice ... and today we seek truth"; the broken windows "almost insignificant" beside "broken treaties."'
     n: '"Press Building Here Is Target of Indian Poor," *Washington Evening Star*, June 3, 1968, as printed in [114 Cong. Rec. 15,785](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt12/pdf/GPO-CRECB-1968-pt12-4-1.pdf#page=33) (1968). The time: "the morning rush-hour protest" (the *Star*). See [[cal.1968-05-29.king-poor-peoples]].'
     time_range:
@@ -697,7 +698,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev receives Demichev, Kapitonov, Ponomarev, Chernenko and Aleksandrov; speaks by telephone with Shelepin, Demichev, Gromyko, Kirilenko and others; telephoned him: Podgorny, Rashidov (Tashkent), Kochinyan (Yerevan), M. N. Tsuranov, R. Ya. Malinovskaya; he leaves at 7 p.m.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (June 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (2016). Names: Brezhnev, Demichev, Kapitonov, Ponomarev, Chernenko, Aleksandrov, Shelepin, Gromyko, Kirilenko, Podgorny, Rashidov, Kochinyan, M. N. Tsuranov, R. Ya. Malinovskaya.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:demichev-pyotr-n, name:kapitonov, name:ponomarev-boris-n, name:chernenko-konstantin-u, name:aleksandrov-agentov-andrei-m, name:shelepin-aleksandr-n, name:gromyko-andrei, name:kirilenko-andrei-p, name:podgorny-nikolai-v, name:rashidov, name:a-ye-kochinyan, name:m-n-tsuranov, name:raisa-malinovskaya, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:demichev-pyotr-n, name:kapitonov, name:ponomarev-boris-n, name:chernenko-konstantin-u, name:aleksandrov-agentov-andrei-m, name:shelepin-aleksandr-n, name:gromyko-andrei, name:kirilenko-andrei-p, name:podgorny-nikolai-v, name:rashidov, name:a-ye-kochinyan, name:m-n-tsuranov, name:raisa-malinovskaya, vis:only:ussr, a:place:tashkent]
     time_zone: Europe/Moscow
   - id: cal.1968-06-04.elections-1968
     when: June 4
@@ -1013,7 +1014,7 @@ entries:
       rows:
         - 'w.white-making-of-the-president-1969 139: ?'
         - 'w.witcover-resurrection-of-richard-nixon 313–14: 2, 3'
-    tags: [name:nixon-richard-m, name:haldeman-h-r, name:mitchell-john-n, name:kleindienst-richard-g, name:klein-herbert-g, name:garment-leonard, name:flanigan-peter-m, name:ellsworth-robert, a:place:key-biscayne, a:place:atlanta, name:ehrlichman-john-d, name:buchanan-patrick-j, name:price-raymond-k-jr, name:sears-john-p, name:chapin-dwight-l]
+    tags: [name:nixon-richard-m, name:haldeman-h-r, name:mitchell-john-n, name:kleindienst-richard-g, name:klein-herbert-g, name:garment-leonard, name:flanigan-peter-m, name:ellsworth-robert, name:ehrlichman-john-d, name:buchanan-patrick-j, name:price-raymond-k-jr, name:sears-john-p, name:chapin-dwight-l, a:place:key-biscayne, a:place:atlanta, a:place:california, a:place:ohio, a:place:illinois, a:place:pennsylvania, a:place:new-jersey]
     time_range:
       - 1968-06-04T13:00Z
       - 1968-06-04T21:00Z
@@ -1025,7 +1026,7 @@ entries:
     date: '1968-06-04'
     place: malibu
     thread: robert-kennedy-campaign-california
-    also: [press-and-broadcasting]
+    also: [broadcasting]
     c: 'Malibu, Frankenheimer''s house, the primary day, with Theodore White.{1} Robert Kennedy pulls his son David from the undertow.{2} CBS''s early sampling: Kennedy 49 percent, McCarthy 41, Lynch-Humphrey 10;{3} Kennedy: two more votes a precinct, and a clean majority. Of McCarthy''s offer to step aside after one term: "Can you imagine that?"{4}'
     n: '[[w.white-making-of-the-president-1969]], 180–81 (the week ahead: two days'' rest, then New York''s forty-one districts to the primary of June 18); [[w.thomas-robert-kennedy]], 387 (Frankenheimer''s house at Malibu; Kennedy dives after David in the undertow; after 3 p.m. the first exit polls, Kennedy 49, McCarthy 41); [[w.witcover-85-days]], 253–54 (the Frankenheimer beach house at Malibu; lunch with Ethel, six children and Theodore White; Kennedy dives in and brings up David, twelve, pulled down by an undertow; the CBS first sample phoned about 3 p.m. to Mankiewicz, "about 49 percent"; not McCarthy''s or the Lynch figures or D or E). Check: Thomas''s note: Schlesinger has David bruise his head; Frankenheimer recalled it was Kennedy himself (476). See [[cal.1968-06-05.robert-kennedy]]. Names: Robert Kennedy, Theodore White, McCarthy.'
     src:
@@ -1039,7 +1040,7 @@ entries:
   - id: cal.1968-06-04.press-and-broadcasting
     when: June 4
     date: '1968-06-04'
-    thread: press-and-broadcasting
+    thread: press
     also: [robert-kennedy-campaign]
     c: 'The day of the California primary, Harwood of the *Washington Post* asks Bradlee to take him off the Kennedy campaign: "I''m falling in love with this guy."'
     n: '[[w.thomas-robert-kennedy]], 377. See [[cal.1968-03-28.press-and-broadcasting]]. Names: Bradlee, Robert Kennedy. Check: Thomas gives no source but his interview with Harwood (470).'
@@ -1275,7 +1276,7 @@ entries:
     also: [defense-soviet-forces]
     c: 'Brezhnev receives Savinkin, Ivanovsky (the new commander of the Moscow military district; Brezhnev''s note: receive Ivanovsky), Ryabikov, Kulakov, Karlov, Golikov, Pannikov, Novikov, Aleksandrov, Chernenko and Tsuranov; speaks by telephone with Kosygin, Podgorny, Kirilenko, Andropov, Gromyko, Pannikov, Yefremov, Kruchina, Kovalenko (Orenburg), Nuriyev, Usubaliyev (Frunze); Mzhavanadze telephones him; he leaves at 8 p.m.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 307 (№ 72), 340 n.57 (the editors); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (June 4). Made public: 2016. Names: Brezhnev, Savinkin, Ivanovsky, Ryabikov, Kulakov, Karlov, Golikov, Pannikov, Novikov, Aleksandrov, Chernenko, M. N. Tsuranov, Kosygin, Podgorny, Kirilenko, Andropov, Gromyko, L. N. Yefremov, Kruchina, Kovalenko, Nuriyev, Usubaliyev, Mzhavanadze. Check: the place.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:e-f-ivanovsky, vis:only:ussr, name:savinkin, name:ryabikov, name:kulakov, name:golikov, name:aleksandrov-agentov-andrei-m, name:chernenko-konstantin-u, name:m-n-tsuranov, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:gromyko-andrei, name:l-n-yefremov, name:n-ye-kruchina, name:kovalenko, name:nuriyev, name:t-u-usubaliyev, name:mzhavanadze, ok:name-untagged]
+    tags: [polity:ussr, name:brezhnev-leonid, name:e-f-ivanovsky, vis:only:ussr, name:savinkin, name:ryabikov, name:kulakov, name:golikov, name:aleksandrov-agentov-andrei-m, name:chernenko-konstantin-u, name:m-n-tsuranov, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:gromyko-andrei, name:l-n-yefremov, name:n-ye-kruchina, name:kovalenko, name:nuriyev, name:t-u-usubaliyev, name:mzhavanadze, ok:name-untagged, a:place:moscow]
     aliases: [cal.1968-06-04.soviet-union-leadership-2]
     time_zone: Europe/Moscow
   - id: cal.1968-06-05.robert-kennedy
@@ -1814,6 +1815,7 @@ entries:
     thread: france
     c: 'Work resumes: June 5 at Électricité de France, the coal mines and steel, June 6 on the railways, June 7 at the posts and telecommunications; from June 4 to 18 it resumes, first in the public services, then in industry.'
     n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, headnote; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 4–6, 1968 (work resuming).'
+    tags: [a:polity:fr]
   - id: cal.1968-06-05.soviet-union-leadership
     when: June 5
     date: '1968-06-05'
@@ -1825,7 +1827,7 @@ entries:
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 304: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 262: 2'
-    tags: [name:goryachev, polity:ussr, name:brezhnev-leonid, name:knyazev, name:kokarev, name:kabin, name:snieckus, vis:only:ussr, ok:fields-place, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kirilenko-andrei-p, name:suslov-mikhail-a, name:shelest-petro-y, name:masherov, name:demichev-pyotr-n, name:kapitonov, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:rusakov, name:l-a-borodin, name:gromyko-andrei, name:v-i-stepakov, name:zimyanin-mikhail-v, name:l-n-tolkunov, name:chervonenko-stepan-v, name:yakubovsky]
+    tags: [name:goryachev, polity:ussr, name:brezhnev-leonid, name:knyazev, name:kokarev, name:kabin, name:snieckus, vis:only:ussr, ok:fields-place, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kirilenko-andrei-p, name:suslov-mikhail-a, name:shelest-petro-y, name:masherov, name:demichev-pyotr-n, name:kapitonov, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:rusakov, name:l-a-borodin, name:gromyko-andrei, name:v-i-stepakov, name:zimyanin-mikhail-v, name:l-n-tolkunov, name:chervonenko-stepan-v, name:yakubovsky, a:place:novosibirsk, a:place:krasnoyarsk, a:place:astrakhan, a:place:riga]
   - id: cal.1968-06-05.soviet-union-leadership-2
     when: June 5
     date: '1968-06-05'
@@ -1868,7 +1870,7 @@ entries:
     also: [intelligence]
     c: 'A progress report to the 303 Committee on support to Guyana''s anti-Jagan parties (approved Apr. 7, 1967; reviewed Aug. 7, 1967, and Feb. 16, 1968): the money programmed for fiscal 1967 and 1968 is spent; more is needed for the rest of fiscal 1968 and for 1969, part of it from reserve (sums not declassified), and its approval is recommended. It also describes Guyana''s border disputes with Venezuela and Surinam.'
     n: '[FRUS 1964–68, XXXII, doc. 433](https://history.state.gov/historicaldocuments/frus1964-68v32/d433) (sections 4–8 omitted; the meetings of Aug. 7 and Feb. 16 were review and discussion, n.4). Made public: FRUS 1964–68, XXXII (2005). Names: Jagan.'
-    tags: [name:jagan-cheddi-b]
+    tags: [name:jagan-cheddi-b, a:polity:gy, a:polity:ve, a:place:suriname]
   - id: cal.1968-06-05.latin-america-british-guiana-2
     when: June 5
     date: '1968-06-05'
@@ -1886,7 +1888,7 @@ entries:
     part_of: cal.1968-06-05.latin-america-british-guiana
     c: 'The report: the census of those 14 and over for the voter lists is delayed; the company''s contract expired and its men gone, Guyanese finish it; the government privately says it will not end until the end of July, closing registration. Burnham recently said he believes registration can be done in time for elections in early December 1968, though they may not be held until February 1969 (due by March 1969). Overseas registration is slow but reasonably satisfactory in the U.S. and Britain, snagged in Canada, steps being taken; perhaps 20,000 voters in Britain, 15,000 in the U.S. and Canada, up to 25,000 for PNC or Force.'
     n: '[FRUS 1964–68, XXXII, doc. 433](https://history.state.gov/historicaldocuments/frus1964-68v32/d433). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-06-05.latin-america-british-guiana]]. Names: Burnham.'
-    tags: [name:burnham-forbes]
+    tags: [name:burnham-forbes, a:polity:uk, a:polity:ca]
   - id: cal.1968-06-06.europe-and-the-alliance-france
     when: June 6
     date: '1968-06-06'
@@ -2224,7 +2226,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Suslov, Kirilenko, Ustinov, Kapitonov, V. N. Novikov, Shchelokov, Gromyko, Chernenko and others; telephoned him: V. N. Chelomei, Manyakin (Omsk), Usubaliyev (Frunze), P. V. Dementyev, Ponomarev, Panyushkin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (June 6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 262 (2016). Names: Brezhnev, Suslov, Kirilenko, Ustinov, Kapitonov, V. N. Novikov, Shchelokov, Gromyko, Chernenko, Chelomei, Manyakin, Usubaliyev, P. V. Dementyev, Ponomarev, Panyushkin.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:kapitonov, name:v-n-novikov, name:shchelokov, name:gromyko-andrei, name:chernenko-konstantin-u, name:chelomei, name:manyakin, name:t-u-usubaliyev, name:p-v-dementyev, name:ponomarev-boris-n, name:panyushkin, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:kapitonov, name:v-n-novikov, name:shchelokov, name:gromyko-andrei, name:chernenko-konstantin-u, name:chelomei, name:manyakin, name:t-u-usubaliyev, name:p-v-dementyev, name:ponomarev-boris-n, name:panyushkin, vis:only:ussr, a:place:omsk]
   - id: cal.1968-06-06.elections-1968-nixon
     when: June 6
     date: '1968-06-06'
@@ -2246,7 +2248,7 @@ entries:
     also: [robert-kennedy]
     c: 'De Gaulle to Ambassador Sargent Shriver on Robert Kennedy''s death: youth, energy and talent once more destroyed by a madman''s act; France shares the American people''s sadness; he had told Mrs. Shriver and Mrs. Edward Kennedy the day before how he valued the Senator''s mind and character; condolences, with his wife''s, to Mrs. Robert Kennedy, her children and the family.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], June 6, 1968, to Shriver, and 1968 n.44. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Sargent Shriver, Eunice Shriver, Joan Kennedy, Robert Kennedy, Ethel Kennedy, Yvonne de Gaulle. Check: the place.'
-    tags: [name:shriver-r-sargent, name:shriver-eunice-kennedy, name:joan-kennedy, name:kennedy-robert-f, name:ethel-kennedy, name:yvonne-de-gaulle]
+    tags: [name:shriver-r-sargent, name:shriver-eunice-kennedy, name:joan-kennedy, name:kennedy-robert-f, name:ethel-kennedy, name:yvonne-de-gaulle, a:polity:fr]
   - id: cal.1968-06-06.france-2
     when: June 6
     date: '1968-06-06'
@@ -2263,7 +2265,7 @@ entries:
     also: [france]
     c: 'De Gaulle telegraphs Mrs. Robert Kennedy at McLean on the Senator''s death: France shares the family''s grief; he and his wife send deep sympathy.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], June 6, 1968, telegram to Mrs. Kennedy. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Ethel Kennedy, Robert Kennedy, Yvonne de Gaulle. Check: the place.'
-    tags: [name:ethel-kennedy, name:kennedy-robert-f, name:yvonne-de-gaulle]
+    tags: [name:ethel-kennedy, name:kennedy-robert-f, name:yvonne-de-gaulle, a:polity:fr]
   - id: cal.1968-06-07.republican-party
     when: June 7
     date: '1968-06-07'
@@ -2283,7 +2285,7 @@ entries:
         - 'w.chester-american-melodrama 290: 1, 2, 3'
         - 'via x.1968-06.chester-hodgson-page-at-wallaces-meeting: 2'
         - 'w.carter-politics-of-rage-1995 334: 4'
-    tags: [name:wallace-george-c, a:place:atlanta]
+    tags: [name:wallace-george-c, a:place:atlanta, a:place:tennessee, a:place:florida, a:place:louisiana, a:place:mississippi, a:place:texas]
   - id: cal.1968-06-07.soviet-union
     when: June 7
     date: '1968-06-07'
@@ -2307,6 +2309,7 @@ entries:
     when: June 7
     date: '1968-06-07'
     thread: governors
+    also: [new-york]
     c: Ruebhausen to Rockefeller, "Senatorial Vacancy," by memorandum, on Robert Kennedy's seat.
     n: '[[w.smith-on-his-own-terms]], 540. To check: Oscar Ruebhausen to Rockefeller, June 7, 1968; [*New York Times*, June 11, 1968](https://timesmachine.nytimes.com/timesmachine/1968/06/11/issue.html) (cited by [[w.smith-on-his-own-terms]], 540). Check: what it advises. See [[cal.1968-06-06.robert-kennedy-2]]. Names: Rockefeller, Robert Kennedy.'
     src:
@@ -2440,7 +2443,7 @@ entries:
       title: Commentary
       text:
         - The task force (1977) judged that the FBI should have pursued the Ray family's help to the fugitive more thoroughly ([[w.report-of-the-department]], 101, 105–106).
-    tags: [name:ray-james-earl, name:jerry-ray]
+    tags: [name:ray-james-earl, name:jerry-ray, a:place:st-louis, a:polity:ca]
   - id: cal.1968-06-07.france
     when: June 7
     date: '1968-06-07'
@@ -2448,7 +2451,7 @@ entries:
     thread: france
     c: 'De Gaulle to Michel Droit on radio and television: on May 29 he was tempted to retire, as after Dakar in 1940, in London in March 1942, in 1946, when he left, in 1954 and on the evening of the first ballot of 1965; he stayed lest subversion sweep away the Republic, and the answer of May 30 confirmed him.'
     n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit; [[w.gaulle-lettres-notes-et-carnets-2]], editor''s note 60 to the letter of June 13, 1966, to Michel Droit (Droit''s television interview with de Gaulle); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 7, 1968 (the interview with Droit). Names: de Gaulle, Droit.'
-    tags: [name:de-gaulle-charles, name:michel-droit, ok:fields-time]
+    tags: [name:de-gaulle-charles, name:michel-droit, ok:fields-time, a:place:dakar, a:place:london]
     time_range:
       - 1968-06-07T18:00Z
       - 1968-06-07T21:00Z
@@ -2464,7 +2467,7 @@ entries:
       - cal.1968-06-07.france
     c: 'De Gaulle: the Romanian visit was essential for East-West relations and peace; he risked something for five days, the situation at home still impossible to grasp, but was in touch with Paris hour by hour.'
     n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-05-14.france]]. The order: after [[cal.1968-06-07.france]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:place:paris]
     time_range:
       - 1968-06-07T18:00Z
       - 1968-06-07T21:00Z
@@ -2585,7 +2588,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev receives Ustinov, Voronov, Zimyanin, Chernenko and others; speaks by telephone with Shelest (Kyiv), Kunayev, Andropov (Alma-Ata), M.-S. I. Umakhanov (Dagestan; printed "Ukhakhanov"), Shchetinin (Ulan Bator), Usubaliyev (Frunze), Suslov, Kosygin, Podgorny, Kirilenko, Rusakov, Katushev, Kapitonov and others; telephoned him: Rusakov, Trapeznikov, Stepakov; he leaves at 8:45.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (June 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (2016). Names: Brezhnev, Ustinov, Voronov, Zimyanin, Chernenko, Shelest, Kunayev, Andropov, M.-S. I. Umakhanov, Shchetinin, Usubaliyev, Suslov, Kosygin, Podgorny, Kirilenko, Rusakov, Katushev, Kapitonov, Trapeznikov, Stepakov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:voronov-gennady-i, name:zimyanin-mikhail-v, name:chernenko-konstantin-u, name:shelest-petro-y, name:kunaev, name:andropov-yuriy-vladimirovich, name:umakhanov, name:s-n-shchetinin, name:t-u-usubaliyev, name:suslov-mikhail-a, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:rusakov, name:katushev-konstantin-f, name:kapitonov, name:s-p-trapeznikov, name:v-i-stepakov, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:voronov-gennady-i, name:zimyanin-mikhail-v, name:chernenko-konstantin-u, name:shelest-petro-y, name:kunaev, name:andropov-yuriy-vladimirovich, name:umakhanov, name:s-n-shchetinin, name:t-u-usubaliyev, name:suslov-mikhail-a, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:rusakov, name:katushev-konstantin-f, name:kapitonov, name:s-p-trapeznikov, name:v-i-stepakov, vis:only:ussr, a:place:kiev, a:place:alma-ata, a:place:ulan-bator]
     time_zone: Europe/Moscow
   - id: cal.1968-06-07.france-9
     when: June 7
@@ -2754,12 +2757,13 @@ entries:
     thread: robert-kennedy
     c: 'Elizabeth, N.J., 1:24 p.m., the funeral train, twenty-one cars, New York to Washington. Mourners on the tracks; the *Admiral*, Chicago to New York, passes on another track and kills John Curia and Antoinette Severini, both fifty-six; six others hurt, a granddaughter of three and a half among them. Bruno, the advance man, to the railroad: a guarantee that no more trains will pass, or "we''ll stop this train right now." The railroad agrees.'
     n: '[[w.witcover-85-days]], 308–09 (the Mass and the train the morning after June 7, 304). See [[cal.1968-06-08.robert-kennedy]].'
-    tags: [name:kennedy-robert-f, state:nj, city:elizabeth-nj, a:place:elizabeth-nj, a:place:new-york-city, a:place:chicago, a:place:washington]
+    tags: [name:kennedy-robert-f, state:nj, city:elizabeth-nj, a:place:elizabeth-nj, a:place:new-york-city, a:place:washington, a:place:chicago]
   - id: cal.1968-06-08.vietnam-hanoi
     when: June 8
     date: '1968-06-08'
     place: hanoi
     thread: vietnam-hanoi
+    also: [grains]
     c: 'The Secretariat''s resolution no. 179-NQ/TW: the management and distribution of grain to be unified in the state and the farm cooperatives, the free market in grain narrowed and then abolished. In two steps: first education and the policies of procurement and distribution; then the free market in paddy, rice, maize, flour and dried cassava and potato ended, the village markets included. In force from the 1968 spring harvest in the delta and midlands.'
     n: '*Nghị quyết của Ban Bí thư số 179-NQ/TW, ngày 8 tháng 6 năm 1968, Về thống nhất quản lý, phân phối lương thực vào Nhà nước và hợp tác xã nông nghiệp, tích cực thu hẹp và tiến tới xoá bỏ thị trường tự do về lương thực*, signed for the Secretariat by Lê Văn Lương. [[w.van-kien-dang-toan]], XXIX, 539–64. Made public: 2004.'
     tags: [polity:drv, vis:only:drv]
@@ -2792,7 +2796,7 @@ entries:
     also: [soviet-union-leadership]
     c: Brezhnev talks with a guest from Czechoslovakia, B. Chňoupek by the editors, 11 to 2:35.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (June 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (2016). Names: Brezhnev, Chňoupek.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:bohuslav-chnoupek, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:bohuslav-chnoupek, vis:only:ussr, a:polity:cs]
     time_range:
       - 1968-06-08T08:00Z
       - 1968-06-08T11:35Z
@@ -2905,7 +2909,7 @@ entries:
     date: '1968-06-09'
     place: washington
     thread: king-poor-peoples
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'Kilpatrick''s column in the *Washington Sunday Star*: "Resurrection City—A Vast Amount of Sham."'
     n: '[[w.mcknight-last-crusade]], 173 n.68 (the column, its title, its day, E-4). To check: James J. Kilpatrick, "Resurrection City—A Vast Amount of Sham," *Washington Sunday Star*, June 9, 1968, at E-4 (cited by [[w.mcknight-last-crusade]], 173 n.68).'
     gloss:
@@ -2917,7 +2921,7 @@ entries:
     date: '1968-06-09'
     place: washington
     thread: king-poor-peoples
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'William Raspberry''s column in the *Washington Post*: "Campaign Nearing Poor People''s Fiasco."'
     n: '[[w.mcknight-last-crusade]], 173 n.68 (the column, its title, its day, D-1). To check: William Raspberry, "Campaign Nearing Poor People''s Fiasco," *Washington Post*, June 9, 1968, at D-1 (cited by [[w.mcknight-last-crusade]], 173 n.68). See [[cal.1968-06-09.king-poor-peoples]].'
   - id: cal.1968-06-09.soviet-union-leadership
@@ -2926,7 +2930,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev is at his dacha "Zarechye" and calls his reception room twice.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (June 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (2016). Names: Brezhnev.'
-    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, ok:fields-place, a:place:zarechye]
   - id: cal.1968-06-09.crime-and-hijacking-guns-2
     when: June 9
     date: '1968-06-09'
@@ -2943,14 +2947,14 @@ entries:
     when: June 9
     date: '1968-06-09'
     thread: king
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'John Ray to the St. Louis *Post-Dispatch*: if James killed King it was for a lot of money, and those who paid would not want him talking in court; he and Jerry are the closest in the family to James, who would do anything for them. He last saw James at the prison; both are strong Wallace supporters and may have talked of Wallace.'
     n: '[[w.hsca-final-report]], 332, 338, 369. To check: John Ray''s interview with the St. Louis *Post-Dispatch*, MLK exhibit F-642, VIII HSCA-MLK hearings, 589 (cited by [[w.hsca-final-report]], 653 n.24); his testimony of Dec. 1, 1978, VIII, 119 (n.25). Names: John Ray, Jerry Ray, Ray, Wallace, King. Check: the report gives no date for the remark on Wallace.'
     gloss:
       title: Commentary
       text:
         - 'John Ray to the House committee (Nov. 1978), asked whether the paper quoted him rightly: "I expect so." ([[w.hsca-final-report]], 332).'
-    tags: [name:john-ray, name:jerry-ray, name:ray-james-earl, name:wallace-george-c, name:king-martin-luther-jr, ok:fields-place]
+    tags: [name:john-ray, name:jerry-ray, name:ray-james-earl, name:wallace-george-c, name:king-martin-luther-jr, ok:fields-place, a:place:st-louis]
   - id: cal.1968-06-10.crime-and-hijacking-guns
     when: June 10–11
     date: '1968-06-10'
@@ -3063,7 +3067,7 @@ entries:
     date: '1968-06-10'
     place: nyc
     thread: elections-1968
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'The *New York Times*, Reston, "The Final Irony of Death": Kennedy''s murder "virtually assures the nomination of Hubert Humphrey and Richard Nixon, the Old Guard Kennedy came into the presidential election to defeat."'
     n: '[[w.kabaservice-rule-and-ruin]], 237. To check: James Reston, "The Final Irony of Death," [*New York Times*, June 10, 1968](https://timesmachine.nytimes.com/timesmachine/1968/06/10/issue.html) (cited by [[w.kabaservice-rule-and-ruin]], 237 n.58). Names: Reston, Kennedy, Humphrey, Nixon.'
     src:
@@ -3165,7 +3169,7 @@ entries:
       c: 3bf30816
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 197: all'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:tibet]
   - id: cal.1968-06-10.china-leadership
     when: June 10
     date: '1968-06-10'
@@ -3207,7 +3211,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev receives Kosygin, 10 to 1:40, and during the day Katushev, Ponomarev, Kulakov, Golikov, Pannikov, Karlov, Novikov, G. S. Pavlov and Aleksandrov; leaves at 10 p.m. Telephoned him: Nuriyev, Rashidov, Orlov (Kuibyshev), Kochinyan (Yerevan).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (June 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (2016). Names: Brezhnev, Kosygin, Katushev, Ponomarev, Kulakov, Golikov, Pannikov, Karlov, Novikov, G. S. Pavlov, Aleksandrov, Nuriyev, Rashidov, V. P. Orlov, Kochinyan.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:katushev-konstantin-f, name:ponomarev-boris-n, name:kulakov, name:golikov, name:g-s-pavlov, name:aleksandrov-agentov-andrei-m, name:nuriyev, name:rashidov, name:v-p-orlov, name:a-ye-kochinyan, vis:only:ussr, ok:name-untagged]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:katushev-konstantin-f, name:ponomarev-boris-n, name:kulakov, name:golikov, name:g-s-pavlov, name:aleksandrov-agentov-andrei-m, name:nuriyev, name:rashidov, name:v-p-orlov, name:a-ye-kochinyan, vis:only:ussr, ok:name-untagged, a:place:kuibyshev]
     time_range:
       - 1968-06-10T07:00Z
       - 1968-06-10T19:00Z
@@ -3231,7 +3235,7 @@ entries:
       c: a87f85fb
       rows:
         - 'w.buchanan-greatest-comeback 266–67: 1'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sears-john-p, name:anderson-martin, name:harlow-bryce-n]
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sears-john-p, name:anderson-martin, name:harlow-bryce-n, a:place:oregon]
   - id: cal.1968-06-10.crime-and-hijacking-2
     when: June 10
     date: '1968-06-10'
@@ -3255,10 +3259,10 @@ entries:
   - id: cal.1968-06-10.press-and-broadcasting
     when: June 10
     date: '1968-06-10'
-    thread: press-and-broadcasting
+    thread: press
     c: 'Dick Schaap in *New York*: Nixon "fell short of being the personification of evil" he expected, seeming an appealing underdog "in the grand style of the New York Mets"; the left, having "lost faith" after offering its heart to Johnson, now sees opposing views as "black and grey"; if "law and order" is a racial code word, Nixon "is merely playing the game," and "he did not invent it."'
     n: '[[w.farrell-richard-nixon]], 325. Names: Schaap, Nixon, Johnson.'
-    tags: [name:dick-schaap, name:nixon-richard-m, name:johnson-lyndon-b]
+    tags: [name:dick-schaap, name:nixon-richard-m, name:johnson-lyndon-b, a:place:new-york-city]
   - id: cal.1968-06-10.intelligence
     when: June 10
     date: '1968-06-10'
@@ -3267,7 +3271,7 @@ entries:
     also: [war-opposition]
     c: Hoover tells Newark its May 27 letter is general and "indicates a negative attitude," and ignores David Dellinger, a Key Activist of its office; it is to report by return mail as the May 10 letter required and put an experienced, imaginative agent on the program.
     n: 'Director, FBI, to SAC, Newark, June 10, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 180. Made public: [[w.churchill-cointelpro-papers]] (1990). See [[cal.1968-05-27.intelligence]]. Names: Hoover, Dellinger. Check: the place.'
-    tags: [name:hoover-j-edgar, name:dellinger-david, city:washington]
+    tags: [name:hoover-j-edgar, name:dellinger-david, city:washington, a:place:newark]
   - id: cal.1968-06-11.vietnam-paris
     when: June 11
     date: '1968-06-11'
@@ -3396,7 +3400,7 @@ entries:
       rows:
         - 'w.cq-weekly-report June 21, 1968, 1544: 1'
         - 'w.carter-politics-of-rage-1995 335: 2'
-    tags: [name:wallace-george-c, a:place:memphis, a:place:chattanooga, a:place:atlanta, a:place:nashville, a:place:alabama, a:place:charlotte, a:place:richmond]
+    tags: [name:wallace-george-c, a:place:memphis, a:place:chattanooga, a:place:atlanta, a:place:nashville, a:place:alabama, a:place:washington, a:place:columbia, a:place:jacksonville, a:place:dallas, a:place:charlotte, a:place:richmond]
   - id: cal.1968-06-11.elections-1968-4
     when: June 11
     date: '1968-06-11'
@@ -3457,7 +3461,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev works on documents, 9 to 10:30; receives Katushev and Rusakov, 10:30 to 12:30, and Stepakov, Chernenko, G. S. Pavlov and Aleksandrov; leaves at 7:30 p.m. Telephoned him: Ustinov, Nuriyev, P. P. Lobanov, G. I. Vorobyev, Tolstikov (Leningrad), V. S. Fedorov, M. V. Nesterov, Trapeznikov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (June 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (2016). Names: Brezhnev, Katushev, Rusakov, Stepakov, Chernenko, G. S. Pavlov, Aleksandrov, Ustinov, Nuriyev, P. P. Lobanov, G. I. Vorobyev, Tolstikov, V. S. Fedorov, Nesterov, Trapeznikov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:katushev-konstantin-f, name:rusakov, name:v-i-stepakov, name:chernenko-konstantin-u, name:g-s-pavlov, name:aleksandrov-agentov-andrei-m, name:ustinov-dmitriy-f, name:nuriyev, name:p-p-lobanov, name:g-i-vorobyov, name:tolstikov, name:v-s-fedorov, name:m-v-nesterov, name:s-p-trapeznikov, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:katushev-konstantin-f, name:rusakov, name:v-i-stepakov, name:chernenko-konstantin-u, name:g-s-pavlov, name:aleksandrov-agentov-andrei-m, name:ustinov-dmitriy-f, name:nuriyev, name:p-p-lobanov, name:g-i-vorobyov, name:tolstikov, name:v-s-fedorov, name:m-v-nesterov, name:s-p-trapeznikov, vis:only:ussr, a:place:leningrad]
     time_range:
       - 1968-06-11T06:00Z
       - 1968-06-11T16:30Z
@@ -3469,7 +3473,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Podgorny, Kosygin, Suslov, Kirilenko, Polyansky, Shelest (Kyiv), Rashidov (Tashkent), Kochinyan (Yerevan), Goryachev (Novosibirsk), V. P. Orlov (Kuibyshev), Chervonenko (Prague), Grishin, Andropov, Chernenko, G. S. Pavlov, Gromyko and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (June 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 263 (2016). Names: Brezhnev, Podgorny, Kosygin, Suslov, Kirilenko, Polyansky, Shelest, Rashidov, Kochinyan, Goryachev, V. P. Orlov, Chervonenko, Grishin, Andropov, Chernenko, G. S. Pavlov, Gromyko.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:polyansky-dmitri-s, name:shelest-petro-y, name:rashidov, name:a-ye-kochinyan, name:goryachev, name:v-p-orlov, name:chervonenko-stepan-v, name:grishin, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:g-s-pavlov, name:gromyko-andrei, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:polyansky-dmitri-s, name:shelest-petro-y, name:rashidov, name:a-ye-kochinyan, name:goryachev, name:v-p-orlov, name:chervonenko-stepan-v, name:grishin, name:andropov-yuriy-vladimirovich, name:chernenko-konstantin-u, name:g-s-pavlov, name:gromyko-andrei, vis:only:ussr, a:place:kiev, a:place:tashkent, a:place:novosibirsk, a:place:kuibyshev, a:place:prague]
   - id: cal.1968-06-11.france
     when: June 11
     date: '1968-06-11'
@@ -3477,6 +3481,7 @@ entries:
     thread: france
     c: Paris. The last large student demonstrations.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 11, 1968.'
+    tags: [a:place:paris]
   - id: cal.1968-06-11.king-2
     when: By June 11
     date: '1968-06-11'
@@ -3496,7 +3501,7 @@ entries:
     thread: king
     c: 'Hoover to Attorney General Clark: the May 13 request to tap and bug the Ray family is withdrawn, Ray having been taken in London.'
     n: '[[w.hsca-final-report]], 448. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Director to Attorney General, June 11, 1968, "Electronic Surveillance," MURKIN file 44-38861 (cited by [[w.hsca-final-report]], 448 n.119). Names: Hoover, Clark, Ray.'
-    tags: [name:hoover-j-edgar, name:clark-ramsey, name:ray-james-earl]
+    tags: [name:hoover-j-edgar, name:clark-ramsey, name:ray-james-earl, a:place:london]
   - id: cal.1968-06-11.intelligence
     when: By June 11
     date: '1968-06-11'
@@ -3504,7 +3509,7 @@ entries:
     also: [elections-1968, war-opposition]
     c: 'A Western professor, late president of a local peace center and now chairman of the state''s McCarthy campaign: the Bureau gives a newspaper editor who had branded SDS and black power groups "professional revolutionists" the fact that the professor''s wife was a Communist in the early 1950s, to expose such people and disrupt the peace center. Headquarters writes Phoenix June 11.'
     n: '[[w.sen-church-final-report-book-iii]], 61, 61 n.247. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from FBI Headquarters to Phoenix Field Office, June 11, 1968 (cited by [[w.sen-church-final-report-book-iii]], 61 n.247). Check: the day the information was given, and the place.'
-    tags: [ok:fields-place]
+    tags: [ok:fields-place, a:place:phoenix]
   - id: cal.1968-06-12.testing
     when: June 12
     date: '1968-06-12'
@@ -3544,7 +3549,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: 'Los Angeles. Rockefeller at a high school in Watts, unscheduled: the nation can "no longer tolerate" the racism, poverty and hunger there. That evening, with Reagan''s chief backers.'
     n: '[[w.cq-weekly-report]], June 21, 1968, 1541. Rockefeller: "there were some real friendships made" (1541). Names: Rockefeller, Reagan.'
-    tags: [name:rockefeller-nelson, name:reagan-ronald, a:place:los-angeles]
+    tags: [name:rockefeller-nelson, name:reagan-ronald, a:place:los-angeles, a:place:watts]
   - id: cal.1968-06-12.elections-1968-4
     when: June 12
     date: '1968-06-12'
@@ -3617,7 +3622,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Kosygin, Podgorny, Suslov, Shelepin, Ponomarev, Kapitonov, J. Kádár (Budapest), Chernenko, Chervonenko (Prague), Trapeznikov, G. S. Pavlov, Andropov and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 264 (June 12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 264 (2016). Names: Brezhnev, Kosygin, Podgorny, Suslov, Shelepin, Ponomarev, Kapitonov, J. Kádár, Chernenko, Chervonenko, Trapeznikov, G. S. Pavlov, Andropov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:shelepin-aleksandr-n, name:ponomarev-boris-n, name:kapitonov, name:kadar-janos, name:chernenko-konstantin-u, name:chervonenko-stepan-v, name:s-p-trapeznikov, name:g-s-pavlov, name:andropov-yuriy-vladimirovich, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:shelepin-aleksandr-n, name:ponomarev-boris-n, name:kapitonov, name:kadar-janos, name:chernenko-konstantin-u, name:chervonenko-stepan-v, name:s-p-trapeznikov, name:g-s-pavlov, name:andropov-yuriy-vladimirovich, vis:only:ussr, a:place:budapest, a:place:prague]
   - id: cal.1968-06-12.crime-and-hijacking-guns
     when: June 12
     date: '1968-06-12'
@@ -3625,7 +3630,7 @@ entries:
     also: [elections-1968-nixon]
     c: 'Buchanan sends Nixon Anderson''s position: recent polls, about 85 percent of Americans for more gun control. Nixon writes: find a way for him to get out of his Oregon telethon position, perhaps a statement by Klein answering a press inquiry, "and then add to it."'
     n: '[[w.buchanan-greatest-comeback]], 267. Names: Buchanan, Nixon, Anderson, Klein. Buchanan dates it two days after June 10. Check: the day.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:anderson-martin, name:klein-herbert-g]
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:anderson-martin, name:klein-herbert-g, a:place:oregon]
   - id: cal.1968-06-12.elections-1968-republican-nomination
     when: June 12
     date: '1968-06-12'
@@ -3638,7 +3643,7 @@ entries:
     when: June 12
     date: '1968-06-12'
     thread: france
-    also: [press-and-broadcasting]
+    also: [press-world]
     c: The strike at the ORTF ends.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 12, 1968.'
   - id: cal.1968-06-12.king
@@ -3647,7 +3652,7 @@ entries:
     thread: king
     c: Chastain writes Warren Hinckle of *Ramparts*, in San Francisco, that the FBI had questioned him at length in 1965 on Walker's allegation.
     n: '[[w.hsca-final-report]], 401, 667 n.354. To check: Letter, Dr. C. W. Chastain to Warren Hinckle, Ramparts magazine, June 12, 1968 (MLK document 290016) (cited by [[w.hsca-final-report]], 401 n.354). Made public: [[w.hsca-final-report]] (1979). See [[cal.1965.king-5]]. Names: Chastain, Delano Walker, Hinckle.'
-    tags: [name:c-w-chastain, name:delano-elmer-walker, name:warren-hinckle, ok:fields-place]
+    tags: [name:c-w-chastain, name:delano-elmer-walker, name:warren-hinckle, ok:fields-place, a:place:san-francisco]
   - id: cal.1968-06-12.elections-1968-wallace
     when: June 12
     date: '1968-06-12'
@@ -3656,7 +3661,7 @@ entries:
     also: [civil-rights-the-executive]
     c: 'Chattanooga, the municipal auditorium, 6,000. The Rev. John S. Lanham: but for Christ''s return, "the only salvation of the country is the election of George Wallace." Wallace, eleven ovations: muggers, rioters, HEW, judges, both parties'' "out-of-touch politicians"; in an Alabama cotton picker''s sack, shake them up, no change. Nixon''s party has chased the "colored vote" since 1953; Nixon is "just like the national Democrats," for "all this Federal invasion" of the States'' rights.'
     n: '[[w.carter-politics-of-rage-1995]], 334–35. To check: Birmingham Post-Herald, June 25, 1968 (cited by [[w.carter-politics-of-rage-1995]], 510 n.40); Chattanooga Times, June 13, 1968 (cited by [[w.carter-politics-of-rage-1995]], 510 n.40). Names: Lanham, George Wallace, Nixon. Check: the day; Carter cites the *Chattanooga Times* of June 13 and the *Birmingham Post-Herald* of June 25 (510 n.40).'
-    tags: [name:john-s-lanham, name:wallace-george-c, name:nixon-richard-m]
+    tags: [name:john-s-lanham, name:wallace-george-c, name:nixon-richard-m, a:place:chattanooga, a:place:alabama]
   - id: cal.1968-06-13.soviet-union
     when: June 13
     date: '1968-06-13'
@@ -3691,7 +3696,7 @@ entries:
   - id: cal.1968-06-13.elections-1968-3
     when: June 13
     date: '1968-06-13'
-    thread: press-and-broadcasting
+    thread: broadcasting
     also: [elections-1968]
     c: 'ABC: it has asked Nixon and Rockefeller to appear on *Issues and Answers*; Rockefeller accepts, Nixon has not answered, a second invitation sent.'
     n: '[[w.cq-weekly-report]], June 21, 1968, 1540. Names: Nixon, Rockefeller.'
@@ -3907,7 +3912,7 @@ entries:
       - cal.1968-05-23.intelligence
     c: 'Boston reports under "Immorality," from an informant: New Left members in the area hold meetings on Vietnam and the draft nude, live and sleep together, and some wear the same clothes for weeks; the newest members are the worst, but habits improve with time in the movement.'
     n: '[[w.sen-church-final-report-book-iii]], 24–25 n.105. Made public: the Church Committee''s final report, bk. III, Apr. 1976. The order: after [[cal.1968-05-23.intelligence]], [[w.sen-church-final-report-book-iii]], 24–25 n.105 (under the "Immorality" caption). To check: Boston Field Office to FBI headquarters, memorandum, June 13, 1968 (cited by [[w.sen-church-final-report-book-iii]], 24–25 n.105). See [[cal.1968-05-09.intelligence]]. Check: the report, 24 n.105, gives it as an answer to the Oct. 9 letter, but dates it June 13.'
-    tags: [city:boston, state:ma]
+    tags: [city:boston, state:ma, a:place:boston]
   - id: cal.1968-06-14.war-opposition
     when: June 14
     date: '1968-06-14'
@@ -3963,7 +3968,7 @@ entries:
       rows:
         - 'w.cq-weekly-report July 26, 1968, 1983: 1'
         - 'w.witcover-resurrection-of-richard-nixon 317: 2, 3'
-    tags: [name:levander-harold, state:mn, a:place:minnesota, name:nixon-richard-m, name:rockefeller-nelson, name:reagan-ronald]
+    tags: [name:levander-harold, state:mn, name:nixon-richard-m, name:rockefeller-nelson, name:reagan-ronald, a:place:minnesota, a:place:duluth]
   - id: cal.1968-06-14.elections-1968-2
     when: June 14
     date: '1968-06-14'
@@ -4071,7 +4076,7 @@ entries:
     also: [czechoslovakia, soviet-union-czechoslovakia]
     c: Budapest. A Czechoslovak party and government delegation visits Hungary for talks, of which Kádár informs the Soviet side.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 341 n.78, 342 n.96 (the editors: planned for June 13). Names: Kádár. Check: the editors give June 13 as planned and June 14 as the visit.'
-    tags: [polity:ussr, polity:hu, polity:cs, name:kadar-janos]
+    tags: [polity:ussr, polity:hu, polity:cs, name:kadar-janos, a:place:budapest, a:polity:hu]
   - id: cal.1968-06-14.soviet-union-leadership-2
     when: June 14
     date: '1968-06-14'
@@ -4089,7 +4094,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Podgorny, Kosygin, Kulakov, Suslov, Kirilenko, Golikov, Shelest (Kyiv), Ustinov, Andropov, Chervonenko (Prague), Gromyko, Yakubovsky, Galanshin (Perm), Kapitonov, Demichev, V. N. Novikov, I. T. Novikov, Zimyanin, Rusakov, Panyushkin and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 264 (June 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 264 (2016). Names: Brezhnev, Podgorny, Kosygin, Kulakov, Suslov, Kirilenko, Golikov, Shelest, Ustinov, Andropov, Chervonenko, Gromyko, Yakubovsky, Galanshin, Kapitonov, Demichev, V. N. Novikov, I. T. Novikov, Zimyanin, Rusakov, Panyushkin.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kulakov, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:golikov, name:shelest-petro-y, name:ustinov-dmitriy-f, name:andropov-yuriy-vladimirovich, name:chervonenko-stepan-v, name:gromyko-andrei, name:yakubovsky, name:galanshin, name:kapitonov, name:demichev-pyotr-n, name:v-n-novikov, name:i-t-novikov, name:zimyanin-mikhail-v, name:rusakov, name:panyushkin, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kulakov, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:golikov, name:shelest-petro-y, name:ustinov-dmitriy-f, name:andropov-yuriy-vladimirovich, name:chervonenko-stepan-v, name:gromyko-andrei, name:yakubovsky, name:galanshin, name:kapitonov, name:demichev-pyotr-n, name:v-n-novikov, name:i-t-novikov, name:zimyanin-mikhail-v, name:rusakov, name:panyushkin, vis:only:ussr, a:place:kiev, a:place:prague]
   - id: cal.1968-06-14.crime-and-hijacking-guns
     when: June 14
     date: '1968-06-14'
@@ -4114,7 +4119,7 @@ entries:
       text:
         - 'HSCA (1979): DeLoach testified that after that refusal (see [[cal.1968.king-20]]) the Bureau would have taken the Department to oppose a grand jury in the investigation generally; the committee found this inadequate ([[w.hsca-final-report]], 452).'
         - 'HSCA (1979): Ramsey Clark testified that no situation warranted a grand jury, with hundreds or thousands of agents hunting Ray and hundreds searching millions of passport applications ([[w.hsca-final-report]], 452–53).'
-    tags: [name:branigan, name:sullivan-william-c, name:ray-james-earl, city:washington, state:dc]
+    tags: [name:branigan, name:sullivan-william-c, name:ray-james-earl, city:washington, state:dc, a:place:missouri]
   - id: cal.1968-06-14.black-nationalism
     when: June 14
     date: '1968-06-14'
@@ -4123,7 +4128,7 @@ entries:
     also: [intelligence, crime-and-hijacking]
     c: Detroit proposes an anonymous letter with a black hand and "watch out" to a minister, "the best known black militant in Detroit," to set Negro numbers operators, reported to give money to the local "black power movement," against the Italian hoodlum element, and perhaps to frighten the minister off them, out of activity or out of Detroit. Headquarters answers June 28.
     n: '[[w.sen-church-final-report-book-iii]], 50 n.212. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from Detroit Field Office to FBI Headquarters, June 14, 1968 (cited by [[w.sen-church-final-report-book-iii]], 50 n.212); Memorandum from FBI Headquarters to Detroit Field Office, June 28, 1968 (cited by [[w.sen-church-final-report-book-iii]], 50 n.212). Check: the day the letter was sent.'
-    tags: [state:mi]
+    tags: [state:mi, a:place:detroit]
   - id: cal.1968-06-15.elections-1968-state-conventions
     when: June 15
     date: '1968-06-15'
@@ -4251,7 +4256,7 @@ entries:
     date: '1968-06-15'
     place: washington
     thread: king-poor-peoples
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'Pearson and Anderson''s column in the *Washington Post*: "It''s Time for the Poor to Go Home."'
     n: '[[w.mcknight-last-crusade]], 173 n.68 (the column, its title, its day, D-13). To check: Drew Pearson and Jack Anderson, "It''s Time for the Poor to Go Home," *Washington Post*, June 15, 1968, at D-13 (cited by [[w.mcknight-last-crusade]], 173 n.68). See [[cal.1968-06-09.king-poor-peoples]]. Names: Pearson, Anderson.'
     tags: [name:pearson-drew, name:anderson-jack]
@@ -4285,7 +4290,7 @@ entries:
     also: [elections-1968-nixon]
     c: 'Buchanan to Nixon, backing Pollner: hit Johnson hard for holding up the crime bill, which has gun controls, and endorse his call for a follow-up gun bill; Buchanan is going to Washington to talk it over with Harlow and, at dinner, with Loeb and the head of the NRA.'
     n: '[[w.buchanan-greatest-comeback]], 269. Names: Buchanan, Nixon, Pollner, Johnson, Harlow, Loeb.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:marty-pollner, name:johnson-lyndon-b, name:harlow-bryce-n, name:william-loeb, ok:fields-time, ok:fields-place]
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:marty-pollner, name:johnson-lyndon-b, name:harlow-bryce-n, name:william-loeb, ok:fields-time, ok:fields-place, a:place:washington]
   - id: cal.1968-06-15.africa-algeria-morocco
     when: June 15
     date: '1968-06-15'
@@ -4303,7 +4308,7 @@ entries:
     n: '[[w.hsca-final-report]], 378. To check: FBI headquarters MURKIN file 44-38861-497 (cited by [[w.hsca-final-report]], 378 n.28). Made public: [[w.hsca-final-report]] (1979). Names: Ray.'
     gloss:
       - A House committee in 1978 found that the Wisconsin Telephone Company had never employed the supposed operator ([[w.hsca-final-report]], 379).
-    tags: [name:ray-james-earl, state:wi, city:racine]
+    tags: [name:ray-james-earl, state:wi, city:racine, a:place:racine, a:place:north-carolina]
   - id: cal.1968-06-16.opinion
     when: June 16
     date: '1968-06-16'
@@ -4341,7 +4346,7 @@ entries:
     date: '1968-06-16'
     place: tulsa
     thread: elections-1968
-    also: [press-and-broadcasting]
+    also: [broadcasting, press]
     c: '*Meet the Press*, Republican governors from Tulsa. Romney: no endorsement before late July, perhaps not before the convention; favorite sons moving now could settle it for Nixon. Bartlett will free his delegates before the first ballot: 17 of Oklahoma''s for Nixon, five for Reagan, he estimates. Agnew: Rockefeller "waited too long"; Nixon "a very likely winner."'
     n: '[[w.cq-weekly-report]], June 21, 1968, 1547–48; [[w.witcover-resurrection-of-richard-nixon]], 318 (Romney and Agnew making pro-Nixon sounds, Agnew leaning to Nixon). All four (Shafer the fourth): Nixon far ahead, Rockefeller still a chance (1548). Names: Romney, Bartlett, Agnew, Nixon, Reagan, Rockefeller.'
     tags: [name:romney-george-w, name:bartlett-dewey-f, name:agnew-spiro-t, name:nixon-richard-m, name:reagan-ronald, name:rockefeller-nelson, name:shafer-raymond-p, a:place:tulsa, a:place:oklahoma]
@@ -4353,7 +4358,7 @@ entries:
     also: [war-opposition]
     c: 'Chicago. Baugher of the Commission on Youth Welfare meets Rennie Davis, the Mobilization''s first contact with the city: permits for parades, rallies and sleeping in the parks, Garfield and Washington Parks among them. Baugher warns of parks in black neighborhoods; Davis asks to meet city and Park District officials.'
     n: '[[w.rights-in-conflict-convention-week]], 61. See [[cal.1968-03-26.elections-1968-chicago]]. Names: Davis.'
-    tags: [name:davis-rennie, state:il, city:chicago, a:place:chicago]
+    tags: [name:davis-rennie, state:il, city:chicago, a:place:chicago, a:place:washington]
     time_range:
       - 1968-06-16T14:00Z
       - 1968-06-16T22:00Z
@@ -4552,7 +4557,7 @@ entries:
     when: June 17
     date: '1968-06-17'
     thread: assassination
-    also: [press-and-broadcasting]
+    also: [press]
     c: '*The Nation*, "''For God''s Sake''," on Johnson''s address of June 5: "perfunctory and platitudinous"; "he responds to events with programmed jerks that are faithfully echoed in the articulated jerks of his platform delivery. That is what Robert Kennedy was fighting."'
     n: '[[w.shesol-mutual-contempt]], 456. To check: *Nation*, June 17, 1968, at 779–80 (cited by [[w.shesol-mutual-contempt]], 456). See [[cal.1968-06-05.civil-disorders-2]]. Names: Johnson, Robert Kennedy.'
     src:
@@ -4607,7 +4612,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev works on documents in the daytime; receives G. F. Sizov, Chernenko, N. P. Gusev and Samoteikin; speaks by telephone with Podgorny, Kosygin, Suslov, Kirilenko, Demichev, Andropov, Katushev, G. F. Sizov, Kulakov, Chernenko, Gromyko, Yakubovsky, Kochinyan (Yerevan), Chervonenko (Prague, twice), A. M. Borodin (Kustanai), Kruchina (Tselinograd), N. K. Kirichenko (Crimea), I. A. Bondarenko (Rostov), Georgiyev (Altai) and many others; leaves at 10:30.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 264–65 (June 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 264–65 (2016). Names: Brezhnev, G. F. Sizov, Chernenko, N. P. Gusev, Samoteikin, Podgorny, Kosygin, Suslov, Kirilenko, Demichev, Andropov, Katushev, Kulakov, Gromyko, Yakubovsky, Kochinyan, Chervonenko, A. M. Borodin, Kruchina, N. K. Kirichenko, I. A. Bondarenko, Georgiyev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:g-f-sizov, name:chernenko-konstantin-u, name:n-p-gusev, name:ye-m-samoteikin, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:demichev-pyotr-n, name:andropov-yuriy-vladimirovich, name:katushev-konstantin-f, name:kulakov, name:gromyko-andrei, name:yakubovsky, name:a-ye-kochinyan, name:chervonenko-stepan-v, name:borodin, name:n-ye-kruchina, name:n-k-kirichenko, name:i-a-bondarenko, name:georgiyev, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:g-f-sizov, name:chernenko-konstantin-u, name:n-p-gusev, name:ye-m-samoteikin, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:demichev-pyotr-n, name:andropov-yuriy-vladimirovich, name:katushev-konstantin-f, name:kulakov, name:gromyko-andrei, name:yakubovsky, name:a-ye-kochinyan, name:chervonenko-stepan-v, name:borodin, name:n-ye-kruchina, name:n-k-kirichenko, name:i-a-bondarenko, name:georgiyev, vis:only:ussr, a:place:prague, a:place:crimea, a:place:rostov]
     time_zone: Europe/Moscow
   - id: cal.1968-06-17.crime-and-hijacking
     when: June 17
@@ -4620,16 +4625,16 @@ entries:
       c: 31db9616
       rows:
         - 'w.buchanan-greatest-comeback 272, 379: 1, 2'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:jeffrey-bell, name:safire-william, ok:fields-place, name:rockefeller-nelson, name:hahn]
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:jeffrey-bell, name:safire-william, ok:fields-place, name:rockefeller-nelson, name:hahn, a:place:washington]
   - id: cal.1968-06-17.intelligence
     when: June 17
     date: '1968-06-17'
     place: washington
     thread: intelligence
-    also: [press-and-broadcasting]
+    also: [press]
     c: Headquarters writes Indianapolis on using the press to disrupt a "closed" meeting of a target group by arriving unannounced.
     n: '[[w.sen-church-final-report-book-iii]], 31 & n.133. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Indianapolis Field Office, memorandum, June 17, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.133). Check: the place.'
-    tags: [city:washington]
+    tags: [city:washington, a:place:indianapolis]
   - id: cal.1968-06-18.governors-in
     when: June 18
     date: '1968-06-18'
@@ -4937,7 +4942,7 @@ entries:
     thread: soviet-union-leadership
     c: 'In the morning Brezhnev receives Suslov, Kulakov, Struyev, A. P. Klimov, Chernenko, Samoteikin and Yelyutin; speaks by telephone with Podgorny, Suslov, Kirilenko, Andropov, Chazov, Tyazhelnikov, Trapeznikov, Moralev, Kochinyan (Yerevan) and others; telephoned him: V. N. Novikov, Abrasimov (Berlin), Shcherbina (Tyumen), Ponomarev (Budapest); he leaves at 8 p.m.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 265 (June 18). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 265 (2016). Names: Brezhnev, Suslov, Kulakov, Struyev, A. P. Klimov, Chernenko, Samoteikin, Yelyutin, Podgorny, Kirilenko, Andropov, Chazov, Tyazhelnikov, Trapeznikov, Moralev, Kochinyan, V. N. Novikov, Abrasimov, Shcherbina, Ponomarev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kulakov, name:struyev, name:a-p-klimov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:yelyutin, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:e-i-chazov, name:ye-m-tyazhelnikov, name:s-p-trapeznikov, name:moralev, name:a-ye-kochinyan, name:v-n-novikov, name:abrasimov-pyotr-a, name:shcherbina, name:ponomarev-boris-n, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:kulakov, name:struyev, name:a-p-klimov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:yelyutin, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:e-i-chazov, name:ye-m-tyazhelnikov, name:s-p-trapeznikov, name:moralev, name:a-ye-kochinyan, name:v-n-novikov, name:abrasimov-pyotr-a, name:shcherbina, name:ponomarev-boris-n, vis:only:ussr, a:place:berlin, a:place:budapest]
     time_zone: Europe/Moscow
   - id: cal.1968-06-18.soviet-union-leadership-3
     when: June 18
@@ -4955,9 +4960,10 @@ entries:
     when: June 18–26
     date: '1968-06-18'
     thread: france
-    also: [trade]
+    also: [trade-world]
     c: Work resumes generally; France restores quotas and export aid.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 18–26, 1968. Check: the day.'
+    tags: [a:polity:fr]
   - id: cal.1968-06-18.intelligence
     when: June 18
     date: '1968-06-18'
@@ -4966,7 +4972,7 @@ entries:
     also: [students]
     c: Headquarters, writing Cincinnati, takes all of Antioch College as a target of the New Left program, "vanguard of the New Left."
     n: '[[w.sen-church-final-report-book-iii]], 5 & n.13. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Cincinnati Field Office, memorandum, June 18, 1968 (cited by [[w.sen-church-final-report-book-iii]], 5 & n.13). See [[cal.1968-05-09.intelligence]]. Check: the place.'
-    tags: [city:washington]
+    tags: [city:washington, a:place:cincinnati]
   - id: cal.1968-06-19.crime-and-hijacking
     when: June 19
     date: '1968-06-19'
@@ -5103,7 +5109,7 @@ entries:
       rows:
         - 'w.drea-mcnamara-clifford-and-the-2011 496: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 340 n.60: 2'
-    tags: [a:place:warsaw, a:polity:cs]
+    tags: [a:polity:cs]
   - id: cal.1968-06-19.open-housing
     when: June 19
     date: '1968-06-19'
@@ -5206,7 +5212,7 @@ entries:
     also: [vietnam-hanoi, vietnam, china-foreign]
     c: Beijing. Zhou to Phạm Hùng, Ba Long, Ngô Minh Loan and Trần Văn Quang, on the Khmer Communists, who fight in the border area and complain that Vietnam gave them no arms when the time was ripe. China has no direct relations with them; Zhou asks Vietnam to talk with them, to teach its troops passing through Cambodia to treat the Khmer as equals, and to invite them to Tay Ninh or the Central Highlands to join the fight against the Americans first. If Sihanouk moves against them China can no longer arm Cambodia.
     n: 'Zhou Enlai with Phạm Hùng, Beijing, June 19, 1968, doc. 36, [[w.77-conversations-between-chinese]], [133–35](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=131) (excerpts; 133 n.200, the delegation, Phạm Hùng, Ba Long, Ngô Minh Loan, Trần Văn Quang; 134 n.201, Son Ngoc Minh; no hour). Made public: 1998. To check: [[w.zhou-enlai-waijiao-huodong]] (June 19, 1968). Names: Zhou Enlai, Phạm Hùng, Lê Trọng Tấn, Ngô Minh Loan, Trần Văn Quang, Sihanouk.'
-    tags: [name:zhou-enlai, name:ngo-minh-loan, name:norodom-sihanouk, polity:prc, polity:drv, vis:only:prc+drv, name:pham-hung, name:tran-van-quang, name:le-trong-tan, a:polity:prc, a:polity:kh]
+    tags: [name:zhou-enlai, name:ngo-minh-loan, name:norodom-sihanouk, polity:prc, polity:drv, vis:only:prc+drv, name:pham-hung, name:tran-van-quang, name:le-trong-tan, a:place:peking, a:polity:prc, a:polity:kh, a:place:central-highlands]
   - id: cal.1968-06-19.vietnam-khe-sanh
     when: June 19
     date: '1968-06-19'
@@ -5246,7 +5252,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Podgorny, Kosygin, Suslov, Kirilenko, Andropov, Ponomarev (Budapest), Katushev, Masherov (Minsk), Abrasimov (Berlin), Chervonenko (Prague), Savinkin, Gromyko, Rusakov, Chernenko, Shchelokov, Trapeznikov, Lesechko, Furtseva, M. V. Zakharov, N. V. Bannikov (Irkutsk) and many others; telephoned him: Yangel, Mukhitdinov, S. P. Pavlov, Chazov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 265 (June 19). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 265 (2016). Names: Brezhnev, Podgorny, Kosygin, Suslov, Kirilenko, Andropov, Ponomarev, Katushev, Masherov, Abrasimov, Chervonenko, Savinkin, Gromyko, Rusakov, Chernenko, Shchelokov, Trapeznikov, Lesechko, Furtseva, Zakharov, N. V. Bannikov, Yangel, Mukhitdinov, S. P. Pavlov, Chazov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:katushev-konstantin-f, name:masherov, name:abrasimov-pyotr-a, name:chervonenko-stepan-v, name:savinkin, name:gromyko-andrei, name:rusakov, name:chernenko-konstantin-u, name:shchelokov, name:s-p-trapeznikov, name:lesechko, name:furtseva-yekaterina-a, name:zakharov-matvei-vasileevich, name:n-v-bannikov, name:yangel, name:mukhitdinov-nuritdin-a, name:s-p-pavlov, name:e-i-chazov, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:katushev-konstantin-f, name:masherov, name:abrasimov-pyotr-a, name:chervonenko-stepan-v, name:savinkin, name:gromyko-andrei, name:rusakov, name:chernenko-konstantin-u, name:shchelokov, name:s-p-trapeznikov, name:lesechko, name:furtseva-yekaterina-a, name:zakharov-matvei-vasileevich, name:n-v-bannikov, name:yangel, name:mukhitdinov-nuritdin-a, name:s-p-pavlov, name:e-i-chazov, vis:only:ussr, a:place:budapest, a:place:minsk, a:place:berlin, a:place:prague, a:place:irkutsk]
   - id: cal.1968-06-19.king-2
     when: June 19
     date: '1968-06-19'
@@ -5556,7 +5562,7 @@ entries:
     date: '1968-06-20'
     place: moscow
     thread: soviet-union-leadership
-    also: [soviet-union-agriculture]
+    also: [soviet-union-agriculture, collectivization]
     c: 'The Politburo: largely agrees to the RSFSR''s proposal on turning some collective farms into state farms; discusses vegetables, procurement and trade. Brezhnev''s notes: small villages, what to do; vegetable prices and production plans; 5,000–10,000 vehicles for consumer cooperation; ministries for land-reclamation and livestock-and-feed machinery; farmsteads in the Baltic republics.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 311, 313–14 (№ 72), 342–43 nn.86, 99 (the editors). Made public: 2016. Names: Brezhnev. Check: the place.'
     tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
@@ -5568,7 +5574,7 @@ entries:
     also: [testing-missile-talks, korea, soviet-union-ideology]
     c: The Politburo adds Gromyko's report on the international situation to the Supreme Soviet session's agenda; considers talks with the United States on peaceful nuclear explosions and on limiting strategic arms; economic ties with Comecon members; benefits for coal miners; an air route to Pyongyang from Khabarovsk. It does not take up Kerch's award.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 312 (№ 72), 342–43 nn.91, 93–95, 111 (the editors); 341 n.72. Made public: 2016. Names: Gromyko. Check: the place.'
-    tags: [polity:ussr, polity:dprk, name:gromyko-andrei, vis:only:ussr]
+    tags: [polity:ussr, polity:dprk, name:gromyko-andrei, vis:only:ussr, a:polity:us, a:place:pyongyang, a:place:khabarovsk]
   - id: cal.1968-06-20.soviet-union-leadership-4
     when: By June 20
     date: '1968-06-20'
@@ -5576,7 +5582,7 @@ entries:
     also: [korea, middle-east, testing-missile-talks]
     c: 'Brezhnev''s notes: Korean flights over Soviet territory; something must be done on contacts with India and Pakistan, with some information on the Middle East; ask L. V. Smirnov about the Copenhagen conference on missile defense, who goes and on what directives; four weeks'' leave for workers.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 309, 312 (№ 72), 320 (№ 76), 342–43 nn.94, 111 (the editors). Made public: 2016. Names: Brezhnev, Smirnov. Check: the editors date № 76 by content. Check: the leave is for working people, four weeks for workers, by the note.'
-    tags: [polity:ussr, polity:dprk, name:brezhnev-leonid, name:smirnov-leonid-vasilyevich, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, polity:dprk, name:brezhnev-leonid, name:smirnov-leonid-vasilyevich, vis:only:ussr, ok:fields-place, a:polity:in, a:polity:pk, a:place:copenhagen]
   - id: cal.1968-06-20.soviet-union-leadership-5
     when: June 20
     date: '1968-06-20'
@@ -5596,7 +5602,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Kosygin, Podgorny, Suslov, Kirilenko, Katushev, Shelest (Kyiv), Gromyko, Grechko, Zimyanin and others; telephoned him: Mukhitdinov, Chazov, A. A. Bulgakov, A. U. Modogoyev=Modogoyev, L. N. Yefremov, Savinkin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 265 (June 20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 265 (2016). Names: Brezhnev, Kosygin, Podgorny, Suslov, Kirilenko, Katushev, Shelest, Gromyko, Grechko, Zimyanin, Mukhitdinov, Chazov, A. A. Bulgakov, A. U. Modogoyev=Modogoyev, L. N. Yefremov, Savinkin.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:katushev-konstantin-f, name:shelest-petro-y, name:gromyko-andrei, name:grechko-andrei-a, name:zimyanin-mikhail-v, name:mukhitdinov-nuritdin-a, name:e-i-chazov, name:a-a-bulgakov, name:l-n-yefremov, name:savinkin, vis:only:ussr, ok:name-untagged]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:katushev-konstantin-f, name:shelest-petro-y, name:gromyko-andrei, name:grechko-andrei-a, name:zimyanin-mikhail-v, name:mukhitdinov-nuritdin-a, name:e-i-chazov, name:a-a-bulgakov, name:l-n-yefremov, name:savinkin, vis:only:ussr, ok:name-untagged, a:place:kiev]
   - id: cal.1968-06-20.crime-and-hijacking-guns-2
     when: June 20
     date: '1968-06-20'
@@ -5612,7 +5618,7 @@ entries:
     thread: france
     c: 'Paris, the Porte de Versailles exhibition park: a great meeting of the committees for the defense of the Republic, Malraux presiding.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, June 20, 1968. Names: Malraux.'
-    tags: [name:malraux-andre]
+    tags: [name:malraux-andre, a:place:paris, a:place:versailles]
   - id: cal.1968-06-20.west-germany
     when: June 20
     date: '1968-06-20'
@@ -5620,7 +5626,7 @@ entries:
     also: [france]
     c: 'De Gaulle to Bishop Paul Adenauer: moved that Adenauer joined to his message the memory of his father, the Chancellor, de Gaulle''s friend; thanks for his prayers for France.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], June 20, 1968, to Paul Adenauer, and 1968 n.47. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Paul Adenauer, Konrad Adenauer.'
-    tags: [name:de-gaulle-charles, name:paul-adenauer, name:adenauer-konrad]
+    tags: [name:de-gaulle-charles, name:paul-adenauer, name:adenauer-konrad, a:polity:fr]
   - id: cal.1968-06-20.king
     when: June 20
     date: '1968-06-20'
@@ -5632,7 +5638,7 @@ entries:
       rows:
         - 'w.hsca-final-report 325: 1'
         - 'w.hsca-final-report 449: 2'
-    tags: [name:hoover-j-edgar, name:clark-ramsey, name:ray-james-earl, name:king-martin-luther-jr, ok:fields-place]
+    tags: [name:hoover-j-edgar, name:clark-ramsey, name:ray-james-earl, name:king-martin-luther-jr, ok:fields-place, a:place:memphis]
   - id: cal.1968-06-21.testing
     when: June 21
     date: '1968-06-21'
@@ -5848,7 +5854,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Podgorny, Kosygin, Kirilenko, Andropov, Demichev, Katushev, Grishin, V. K. Akulintsev (Karaganda), Manyakin (Omsk), Kalmyk (Smolensk), V. I. Cherny (Tambov), Abrasimov (Berlin), Gromyko, Chernenko, Chazov and others; telephoned him: Trapeznikov, V. N. Novikov, A. A. Bulgakov, Mukhitdinov, J. Kádár (Budapest), Grizodubova, Ustinov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (June 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (2016). Names: Brezhnev, Podgorny, Kosygin, Kirilenko, Andropov, Demichev, Katushev, Grishin, V. K. Akulintsev, Manyakin, Kalmyk, V. I. Cherny, Abrasimov, Gromyko, Chernenko, Chazov, Trapeznikov, V. N. Novikov, A. A. Bulgakov, Mukhitdinov, J. Kádár, Grizodubova, Ustinov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:demichev-pyotr-n, name:katushev-konstantin-f, name:grishin, name:v-k-akulintsev, name:manyakin, name:kalmyk, name:v-i-cherny, name:abrasimov-pyotr-a, name:gromyko-andrei, name:chernenko-konstantin-u, name:e-i-chazov, name:s-p-trapeznikov, name:v-n-novikov, name:a-a-bulgakov, name:mukhitdinov-nuritdin-a, name:kadar-janos, name:valentina-grizodubova, name:ustinov-dmitriy-f, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:demichev-pyotr-n, name:katushev-konstantin-f, name:grishin, name:v-k-akulintsev, name:manyakin, name:kalmyk, name:v-i-cherny, name:abrasimov-pyotr-a, name:gromyko-andrei, name:chernenko-konstantin-u, name:e-i-chazov, name:s-p-trapeznikov, name:v-n-novikov, name:a-a-bulgakov, name:mukhitdinov-nuritdin-a, name:kadar-janos, name:valentina-grizodubova, name:ustinov-dmitriy-f, vis:only:ussr, a:place:omsk, a:place:berlin, a:place:budapest]
   - id: cal.1968-06-21.elections-1968-wallace
     when: June 21
     date: '1968-06-21'
@@ -5856,7 +5862,7 @@ entries:
     thread: elections-1968-wallace
     c: 'Jackson, Miss., the end of a three-day swing: volunteers have collected $450,000 in cash and checks; Dick Smith, the finance director, has a former Mississippi State football player stomp them down into twelve mail bags.'
     n: '[[w.carter-politics-of-rage-1995]], 335. To check: Montgomery Advertiser, July 26, 1993 (cited by [[w.carter-politics-of-rage-1995]], 510 n.42). Names: Dick Smith, George Wallace.'
-    tags: [name:dick-smith, name:wallace-george-c]
+    tags: [name:dick-smith, name:wallace-george-c, a:place:jackson, a:place:mississippi]
   - id: cal.1968-06-22.testing-missile-talks
     when: June 22
     date: '1968-06-22'
@@ -5943,7 +5949,7 @@ entries:
       rows:
         - 'w.cq-weekly-report July 26, 1968, 1982–83, 1986, 2000: 1'
         - 'w.witcover-resurrection-of-richard-nixon 319: 1, 2'
-    tags: [name:treen-david-c, name:agnew-spiro-t, name:babcock-tim-m, name:cargo-david-f, name:evans-daniel-j, state:la, state:md, state:mt, state:nm, state:wa, a:place:louisiana, a:place:maryland, a:place:montana, a:place:new-mexico, name:nixon-richard-m]
+    tags: [name:treen-david-c, name:agnew-spiro-t, name:babcock-tim-m, name:cargo-david-f, name:evans-daniel-j, state:la, state:md, state:mt, state:nm, state:wa, name:nixon-richard-m, a:place:louisiana, a:place:maryland, a:place:montana, a:place:new-mexico, a:place:washington]
   - id: cal.1968-06-22.elections-1968-2
     when: June 22
     date: '1968-06-22'
@@ -5956,7 +5962,7 @@ entries:
         - 'w.cq-weekly-report July 26, 1968, 1987: 1'
         - 'w.witcover-resurrection-of-richard-nixon 312: 1, 2'
         - 'w.farrell-richard-nixon 328: ?'
-    tags: [name:thurmond-strom, name:nixon-richard-m, state:sc]
+    tags: [name:thurmond-strom, name:nixon-richard-m, state:sc, a:place:south-carolina, a:place:miami-beach]
   - id: cal.1968-06-22.elections-1968-3
     when: June 22
     date: '1968-06-22'
@@ -6059,7 +6065,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev is at work from 10 to 2, receives Kulakov and works on documents; speaks by telephone with J. Kádár (Budapest) and Chervonenko (Prague); Mukhitdinov telephones him; in the evening he calls his reception room; a packet of cipher telegrams and summaries goes to his dacha.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (June 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (2016). Names: Brezhnev, Kulakov, J. Kádár, Chervonenko, Mukhitdinov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kulakov, name:kadar-janos, name:chervonenko-stepan-v, name:mukhitdinov-nuritdin-a, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kulakov, name:kadar-janos, name:chervonenko-stepan-v, name:mukhitdinov-nuritdin-a, vis:only:ussr, a:place:budapest, a:place:prague]
     time_range:
       - 1968-06-22T07:00Z
       - 1968-06-22T11:00Z
@@ -6069,14 +6075,14 @@ entries:
     date: '1968-06-22'
     place: washington
     thread: crime-and-hijacking
-    also: [elections-1968-nixon, press-and-broadcasting]
+    also: [elections-1968-nixon, press]
     c: 'Washington, Nixon before the Republican congressional candidates: the disorders are "a cause for acute national concern"; "freedom from fear must be re-established," the administration not equal to it; a Nixon administration would double the police and triple courts and prosecutors if needed and "sweep the streets" clean. The *Post* leads page one, "Nixon Labels D.C. a ''Crime Capital,''" and prints it in full; the *Star* praises it.'
     n: '[[w.buchanan-greatest-comeback]], 272–73. Check: Buchanan has "Saturday, June 23" (272), Saturday being June 22; the second reader dates it June 23. Names: Nixon. Buchanan says Saturday, June 23, a Sunday; the Saturday was June 22. Check: the day.'
     gloss:
       title: Commentary
       text:
         - 'Buchanan (2014): a ten-strike; where Nixon saw an opening to score, he moved decisively ([[w.buchanan-greatest-comeback]], 272–273).'
-    tags: [name:nixon-richard-m]
+    tags: [name:nixon-richard-m, a:place:washington]
   - id: cal.1968-06-22.court-fortas-2
     when: June 22
     date: '1968-06-22'
@@ -6099,7 +6105,7 @@ entries:
     also: [maryland]
     c: At the Maryland Republican convention the members, weighted to Nixon, stay committed to Agnew, who stays uncommitted and vows not "under any circumstances" to take the Vice-Presidential nomination or any appointment before his term ends.
     n: '[[w.witcover-white-knight]], 213. See [[cal.1968-06-22.elections-1968-state-conventions-3]]. Names: Agnew, Nixon.'
-    tags: [name:agnew-spiro-t, name:nixon-richard-m]
+    tags: [name:agnew-spiro-t, name:nixon-richard-m, a:place:maryland]
   - id: cal.1968-06-23.opinion
     when: June 23
     date: '1968-06-23'
@@ -6244,7 +6250,7 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 320: 2, 3'
         - 'w.buchanan-greatest-comeback 297: ?'
         - 'w.ambrose-nixon vol. 2, 164: 1, 2, 3, 4'
-    tags: [name:callaway-howard-h, name:rockefeller-nelson, name:nixon-richard-m, name:wallace-george-c, name:mitchell-john-n]
+    tags: [name:callaway-howard-h, name:rockefeller-nelson, name:nixon-richard-m, name:wallace-george-c, name:mitchell-john-n, a:place:atlanta, a:place:new-york-city]
   - id: cal.1968-06-24.governors-ny
     when: June 24
     date: '1968-06-24'
@@ -6321,7 +6327,7 @@ entries:
     thread: soviet-union-leadership
     c: In the morning Brezhnev receives Katushev, Rusakov, Kulakov and Samoteikin; in the day Balysh Ovezov (Ashkhabad), Shcherbina (Tyumen), B. V. Popov (Arkhangelsk), G. S. Zolotukhin (Krasnodar), Leonov (Yuzhno-Sakhalinsk), Kandrenkov (Kaluga), Kirilenko, Samoteikin, Chernenko and Kochinyan (Yerevan); holds a meeting, 8 to 9:30, with Kulakov, Golikov, Karlov, M. P. Novikov and Pannikov; leaves at 10 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (June 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (2016). Names: Brezhnev, Katushev, Rusakov, Kulakov, Samoteikin, Ovezov, Shcherbina, B. V. Popov, G. S. Zolotukhin, Leonov, Kandrenkov, Kirilenko, Chernenko, Kochinyan, Golikov, Karlov, M. P. Novikov, Pannikov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:katushev-konstantin-f, name:rusakov, name:kulakov, name:ye-m-samoteikin, name:ovezov, name:shcherbina, name:b-v-popov, name:g-s-zolotukhin, name:leonov, name:kandrenkov, name:kirilenko-andrei-p, name:chernenko-konstantin-u, name:a-ye-kochinyan, name:golikov, name:m-p-novikov, vis:only:ussr, ok:name-untagged]
+    tags: [polity:ussr, name:brezhnev-leonid, name:katushev-konstantin-f, name:rusakov, name:kulakov, name:ye-m-samoteikin, name:ovezov, name:shcherbina, name:b-v-popov, name:g-s-zolotukhin, name:leonov, name:kandrenkov, name:kirilenko-andrei-p, name:chernenko-konstantin-u, name:a-ye-kochinyan, name:golikov, name:m-p-novikov, vis:only:ussr, ok:name-untagged, a:place:arkhangelsk, a:place:krasnodar]
     time_zone: Europe/Moscow
   - id: cal.1968-06-24.soviet-union-leadership-2
     when: June 24
@@ -6330,7 +6336,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Kosygin, Podgorny, Suslov, Kirilenko, Kunayev, Mzhavanadze, Grishin, Ponomarev, Chervonenko (Prague), Furtseva and Rashidov.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (June 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (2016). Names: Brezhnev, Kosygin, Podgorny, Suslov, Kirilenko, Kunayev, Mzhavanadze, Grishin, Ponomarev, Chervonenko, Furtseva, Rashidov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:kunaev, name:mzhavanadze, name:grishin, name:ponomarev-boris-n, name:chervonenko-stepan-v, name:furtseva-yekaterina-a, name:rashidov, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:kunaev, name:mzhavanadze, name:grishin, name:ponomarev-boris-n, name:chervonenko-stepan-v, name:furtseva-yekaterina-a, name:rashidov, vis:only:ussr, a:place:prague]
   - id: cal.1968-06-24.soviet-union-leadership-3
     when: June 24
     date: '1968-06-24'
@@ -6347,7 +6353,7 @@ entries:
     also: [soviet-union-leadership]
     c: Brezhnev, with Kosygin and Podgorny, negotiates in the Kremlin with Kekkonen, President of Finland, 11 to 1:30.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (June 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 266 (2016). Names: Brezhnev, Kosygin, Podgorny, Kekkonen.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kekkonen-urho, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kekkonen-urho, vis:only:ussr, a:polity:fi]
     time_range:
       - 1968-06-24T08:00Z
       - 1968-06-24T10:30Z
@@ -6363,7 +6369,7 @@ entries:
       c: 6798ea5e
       rows:
         - 'w.buchanan-greatest-comeback 269–70: 1'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, ok:fields-place]
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, ok:fields-place, a:place:alaska, a:place:new-york-city]
   - id: cal.1968-06-24.elections-1968-nixon
     when: June 24
     date: '1968-06-24'
@@ -6486,7 +6492,7 @@ entries:
     time: 1968-06-25T11:30Z
     place: peking
     thread: china-zhou-foreign
-    also: [latin-america, china-foreign, tanzania]
+    also: [latin-america, china-foreign, tanzania, sugar]
     c: 'Zhou Enlai talks with Nyerere at the capital airport as he passes through Peking from North Korea: to find an economic outlet the United States has made a pan-American economic unification, to tie an all-in economy to its own and its investment abroad;{1} coffee countries can only grow coffee and sugar countries sugar, all machines and parts come from the United States, and it invests where profit is highest. Neo-colonialism controls more tightly than the old.{2}'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 236–37 (June 25, 1968); [[w.zhou-enlai-waijiao-huodong]], 526 (June 25, 1968; 7:30 p.m., the capital airport, Nyerere passing through Peking on his return from Korea); [[w.chen-yi-nianpu]], 1205 (June 25, 1968; Chen Yi at the airport to meet and see off Nyerere, passing through Peking on his way home from North Korea). Made public: 1993. Names: Zhou Enlai, Nyerere.'
     src:
@@ -6519,7 +6525,7 @@ entries:
     also: [soviet-union]
     c: Moscow. The fourth session of the Supreme Soviet of the seventh convocation sits; Gromyko reports on the international situation and Soviet foreign policy.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 342 n.93 (the editors). Names: Gromyko.'
-    tags: [polity:ussr, name:gromyko-andrei]
+    tags: [polity:ussr, name:gromyko-andrei, a:place:moscow]
   - id: cal.1968-06-25.soviet-union-leadership-2
     when: June 25
     date: '1968-06-25'
@@ -6539,7 +6545,7 @@ entries:
     thread: soviet-union-leadership
     c: In the afternoon Brezhnev receives Chernenko, Zimyanin, Kulakov, Samoteikin, Kovalenko (Orenburg), L. N. Yefremov (Stavropol), Georgiyev (Barnaul), Monashev (Kursk), I. S. Gustov (Pskov), Petukhov (Kirov), Yeshtokin (Kemerovo), A. S. Drygin (Vologda), Kalmyk (Smolensk), I. A. Bondarenko (Rostov), K. I. Galanshin (Perm), Usubaliyev (Frunze), Käbin (Tallinn), A. N. Smirnov (Ivanovo; printed "A. I."), Akhundov (Baku), M. K. Krakhmalev (Bryansk), T. I. Sokolov (Orel), V. N. Bazovsky (Novgorod), A. I. Shibaev (Saratov), Manyakin (Omsk).
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 267 (June 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 267 (2016). Names: Brezhnev, Chernenko, Zimyanin, Kulakov, Samoteikin, Kovalenko, L. N. Yefremov, Georgiyev, Monashev, Gustov, Petukhov, Yeshtokin, A. S. Drygin, Kalmyk, I. A. Bondarenko, Galanshin, Usubaliyev, Käbin, A. N. Smirnov, Akhundov, Krakhmalev, T. I. Sokolov, Bazovsky, Shibaev, Manyakin.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, name:zimyanin-mikhail-v, name:kulakov, name:ye-m-samoteikin, name:kovalenko, name:l-n-yefremov, name:georgiyev, name:l-g-monashev, name:i-s-gustov, name:petukhov, name:a-f-yeshtokin, name:a-s-drygin, name:kalmyk, name:i-a-bondarenko, name:galanshin, name:t-u-usubaliyev, name:kabin, name:a-n-smirnov, name:akhundov, name:m-k-krakhmalev, name:t-i-sokolov, name:v-n-bazovsky, name:shibayev, name:manyakin, vis:only:ussr, ok:fields-time]
+    tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, name:zimyanin-mikhail-v, name:kulakov, name:ye-m-samoteikin, name:kovalenko, name:l-n-yefremov, name:georgiyev, name:l-g-monashev, name:i-s-gustov, name:petukhov, name:a-f-yeshtokin, name:a-s-drygin, name:kalmyk, name:i-a-bondarenko, name:galanshin, name:t-u-usubaliyev, name:kabin, name:a-n-smirnov, name:akhundov, name:m-k-krakhmalev, name:t-i-sokolov, name:v-n-bazovsky, name:shibayev, name:manyakin, vis:only:ussr, ok:fields-time, a:place:stavropol, a:place:kursk, a:place:rostov, a:place:baku, a:place:omsk]
   - id: cal.1968-06-25.soviet-union-leadership-4
     when: June 25
     date: '1968-06-25'
@@ -6547,7 +6553,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Kosygin, Podgorny, Shelepin, Suslov, Shelest, Katushev, Solomentsev, Rusakov, Chervonenko (Prague), Gusev, Kulakov; telephoned him: Rashidov, G. S. Pavlov, Shcherbitsky.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 267 (June 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 267 (2016). Names: Brezhnev, Kosygin, Podgorny, Shelepin, Suslov, Shelest, Katushev, Solomentsev, Rusakov, Chervonenko, Gusev, Kulakov, Rashidov, G. S. Pavlov, Shcherbitsky.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:shelepin-aleksandr-n, name:suslov-mikhail-a, name:shelest-petro-y, name:katushev-konstantin-f, name:solomentsev, name:rusakov, name:chervonenko-stepan-v, name:gusev, name:kulakov, name:rashidov, name:g-s-pavlov, name:v-v-shcherbitsky, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:shelepin-aleksandr-n, name:suslov-mikhail-a, name:shelest-petro-y, name:katushev-konstantin-f, name:solomentsev, name:rusakov, name:chervonenko-stepan-v, name:gusev, name:kulakov, name:rashidov, name:g-s-pavlov, name:v-v-shcherbitsky, vis:only:ussr, a:place:prague]
   - id: cal.1968-06-25.court-fortas-2
     when: June 25
     date: '1968-06-25'
@@ -6732,7 +6738,7 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 275–76: 1'
         - 'w.ambrose-nixon vol. 2, 159–60: 1, 2'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:warren-earl, name:fortas-abe]
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:warren-earl, name:fortas-abe, a:place:michigan, a:place:lansing]
   - id: cal.1968-06-26.court-fortas-3
     when: June 26
     date: '1968-06-26'
@@ -6907,6 +6913,7 @@ entries:
     thread: king
     c: The FBI identifies the subscribers, a used-car dealer and his two brothers in North Carolina; local officers say a third brother deals in stolen cars and bad checks; the two brothers deny knowing of the calls or his doings; the Bureau finds no Klan tie and drops the lead.
     n: '[[w.hsca-final-report]], 379. To check: FBI airtel, Charlotte to Director, June 17, 1968, FBI headquarters MURKIN file 44-38861-4669 (cited by [[w.hsca-final-report]], 379 n.32); FBI airtel, Milwaukee to Director, June 27, 1968, FBI headquarters MURKIN file 44-38861-4949 (cited by [[w.hsca-final-report]], 379 n.33). Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-06-15.king]]. Check: the day; the cited airtels are of June 17 and 27, 1968.'
+    tags: [a:place:north-carolina]
   - id: cal.1968-06-27.czechoslovakia
     when: June 27
     date: '1968-06-27'
@@ -6914,7 +6921,7 @@ entries:
     thread: czechoslovakia
     c: 'Prague. *Práce*, *Zemědělské noviny*, *Literární listy* and *Mladá fronta* publish the manifesto "Two Thousand Words", written by Vaculík and signed by seventy people from many parts of society: the party''s answerability for the errors of the 1950s and 1960s, the need to democratize political and public life.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 343 n.112 (the editors). Names: Vaculík.'
-    tags: [polity:cs, name:vaculik]
+    tags: [polity:cs, name:vaculik, a:place:prague]
   - id: cal.1968-06-27.elections-1968-nixon
     when: June 27
     date: '1968-06-27'
@@ -6941,11 +6948,12 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Kosygin, Suslov, Podgorny, Kulakov, Solomentsev, Demichev, Chervonenko, Yakubovsky, Gromyko and others; telephoned him or called at the reception room: Grishin, V. N. Novikov, Chazov, B. V. Popov (Arkhangelsk), Voss (Riga), Bodyul (Chișinău), L. A. Borodin (Astrakhan), Nikonov (Yoshkar-Ola), M. A. Ponomarev (Vladimir), Shcherbina (Tyumen).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 267 (June 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 267 (2016). Names: Brezhnev, Kosygin, Suslov, Podgorny, Kulakov, Solomentsev, Demichev, Chervonenko, Yakubovsky, Gromyko, Grishin, V. N. Novikov, Chazov, B. V. Popov, Voss, Bodyul, L. A. Borodin, Nikonov, M. A. Ponomarev, Shcherbina.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:suslov-mikhail-a, name:podgorny-nikolai-v, name:kulakov, name:solomentsev, name:demichev-pyotr-n, name:chervonenko-stepan-v, name:yakubovsky, name:gromyko-andrei, name:grishin, name:v-n-novikov, name:e-i-chazov, name:b-v-popov, name:a-e-voss, name:bodyul, name:l-a-borodin, name:v-p-nikonov, name:m-a-ponomarev, name:shcherbina, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:suslov-mikhail-a, name:podgorny-nikolai-v, name:kulakov, name:solomentsev, name:demichev-pyotr-n, name:chervonenko-stepan-v, name:yakubovsky, name:gromyko-andrei, name:grishin, name:v-n-novikov, name:e-i-chazov, name:b-v-popov, name:a-e-voss, name:bodyul, name:l-a-borodin, name:v-p-nikonov, name:m-a-ponomarev, name:shcherbina, vis:only:ussr, a:place:arkhangelsk, a:place:riga, a:place:astrakhan]
   - id: cal.1968-06-28.economy-surcharge
     when: June 28
     date: '1968-06-28'
     thread: economy-surcharge
+    also: [federal-taxes]
     c: 'Revenue and Expenditure Control Act signed, [82 Stat. 251](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg251.pdf): a 10 percent surcharge on income taxes, from Jan. 1 for corporations and Apr. 1 for others, to June 30, 1969;{1} fiscal 1969 expenditures cut $6 billion from the January budget, new obligational authority $10 billion;{2} recommendations to rescind $8 billion of old;{3} civilian employment limited;{4} the excises on automobiles and telephones kept. Johnson: $20 billion off the deficit; Congress will "shift to the President the responsibility" for the cuts. A memorandum to the agencies. The Treasury''s estimate in the next January''s budget of the revenue gained: $16.0 billion in the first fiscal year, $4.7 billion in the second; 1.74 and 0.45 percent of GDP.{5}'
     n: 'Statement by the President Upon Signing the Tax Bill, [1968–69 Pub. Papers 754](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=832); Memorandum on the Need for Reduced Spending by Federal Agencies Following Enactment of the Tax Bill, [1968–69 Pub. Papers 756](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=834) (June 28, 1968). [[w.tempalski-revenue-effects-of-major]], Table 2, pp. 16–17; [[w.zelizer-taxing-america]], 277–78 (the cuts). [[w.califano-triumph-and-tragedy-of]], 288 (the $6 billion cut called unwise, its reductions put off; fiscal 1969 ends with a $3.2 billion surplus); [[w.bernstein-guns-or-butter]], 377 (the signing); [[w.graham-uncertain-triumph]], 182, 190, 259 n.23 (signed in private; the $6 billion cut; 245,000 civilian employees). To check: House and Senate conferees, Revenue and Expenditure Control Act of 1968, June 10, 1968, 90th Cong., 2d sess., Committee print, H1174 (cited by [[w.zelizer-taxing-america]], 277 n.99); Summary of the Decisions of the Conferees on H.R. 15414: Revenue and Expenditure Control Act of 1968, May 9, 1968, Committee print, S1643 (cited by [[w.zelizer-taxing-america]], 277 n.99). See [[cal.1968-06-20.economy]]. Names: Johnson.'
     src:
@@ -7039,6 +7047,7 @@ entries:
     when: June 28
     date: '1968-06-28'
     thread: economy-surcharge
+    also: [federal-taxes]
     follows:
       - cal.1968-06-28.economy-surcharge
     c: 'The Budget Bureau''s guidelines for the surcharge act''s cut in employment, effective July 1: appointments not over 75 percent of separations; each agency head responsible; no contracting for personnel services.'
@@ -7086,7 +7095,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 237: ?'
         - 'w.zhou-enlai-waijiao-huodong 526: 1'
-    tags: [polity:prc, polity:al, name:zhou-enlai, vis:only:prc+al, a:polity:prc, a:place:sanmenxia]
+    tags: [polity:prc, polity:al, name:zhou-enlai, vis:only:prc+al, a:polity:prc, a:place:yangtze, a:place:sanmenxia]
   - id: cal.1968-06-28.china-leadership-3
     when: June 28
     date: '1968-06-28'
@@ -7155,17 +7164,17 @@ entries:
     when: June 28
     date: '1968-06-28'
     thread: elections-1968-wallace
-    also: [press-and-broadcasting, alabama]
+    also: [broadcasting, alabama]
     c: Robert Shelton's handshake with his old friend Wallace is filmed by an ABC crew; an Alabama trooper wrests the camera from the newsman, opens the spool and exposes the film.
     n: '[[w.carter-politics-of-rage-1995]], 342. To check: New York Times, June 28, 1968 (cited by [[w.carter-politics-of-rage-1995]], 511 n.68). Names: Shelton, George Wallace. Check: the day; Carter cites the *New York Times* of June 28 (511 n.68).'
-    tags: [name:shelton-robert-m, name:wallace-george-c, ok:fields-place]
+    tags: [name:shelton-robert-m, name:wallace-george-c, ok:fields-place, a:place:alabama]
   - id: cal.1968-06-28.elections-1968-wallace-2
     when: June 28
     date: '1968-06-28'
     thread: elections-1968-wallace
     c: 'Alabama reporters see Wallace changed since his wife''s death; a follower: "Once he got a dose of the crowds, he was the same old George, full of vinegar and ready to take on those brief-case totin'' bureaucrats in Washington."'
     n: '[[w.carter-politics-of-rage-1995]], 335. To check: Montgomery Independent, June 28, 1968 (cited by [[w.carter-politics-of-rage-1995]], 510 n.41). Names: George Wallace. Check: the day; Carter cites the *Montgomery Independent* of June 28 (510 n.41).'
-    tags: [name:wallace-george-c, ok:fields-place]
+    tags: [name:wallace-george-c, ok:fields-place, a:place:alabama, a:place:washington]
   - id: cal.1968-06-29.court-fortas
     when: June 29
     date: '1968-06-29'
@@ -7280,7 +7289,7 @@ entries:
     also: [soviet-union-leadership]
     c: Podgorny visits Berlin for Ulbricht's seventy-fifth birthday.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 342 n.92 (the editors). Names: Podgorny, Ulbricht.'
-    tags: [polity:ussr, polity:ddr, name:podgorny-nikolai-v, name:ulbricht-walter]
+    tags: [polity:ussr, polity:ddr, name:podgorny-nikolai-v, name:ulbricht-walter, a:place:berlin]
   - id: cal.1968-06-29.soviet-union-leadership
     when: June 29
     date: '1968-06-29'
@@ -7288,7 +7297,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev is at work from 10 to 3, receives Kapitonov, Chernenko and Samoteikin and works on documents; speaks by telephone with Polyansky, Kapitonov, Chernenko, Gromyko, Udaltsov (Prague), Suslov and others; Kulakov, Rusakov and Mukhitdinov telephone him. In the evening he asks that Chernenko and Gromyko telephone him at his dacha; materials and two summaries go to him; a copy of his speech to the teachers' congress goes urgently to Gromyko.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 268 (June 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 268 (2016). Names: Brezhnev, Kapitonov, Chernenko, Samoteikin, Polyansky, Gromyko, Udaltsov, Suslov, Kulakov, Rusakov, Mukhitdinov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kapitonov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:polyansky-dmitri-s, name:gromyko-andrei, name:i-udaltsov, name:suslov-mikhail-a, name:kulakov, name:rusakov, name:mukhitdinov-nuritdin-a, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kapitonov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:polyansky-dmitri-s, name:gromyko-andrei, name:i-udaltsov, name:suslov-mikhail-a, name:kulakov, name:rusakov, name:mukhitdinov-nuritdin-a, vis:only:ussr, a:place:prague]
     time_range:
       - 1968-06-29T07:00Z
       - 1968-06-29T12:00Z
@@ -7321,6 +7330,7 @@ entries:
     when: June 30
     date: '1968-06-30'
     thread: state-and-city-finance
+    also: [state-and-local-taxes]
     c: Fiscal 1968 closes in forty-seven States. The fifty State governments' taxes for the year $36.4 billion, $183.34 a head; federal aid $15.2 billion; long-term debt $33.6 billion (Census). By Census's columns, first revenue from general sales taxes in Minnesota and Nebraska, individual income taxes in Michigan and Nebraska.
     n: 'Census, [*State Government Finances in 1968*](https://www2.census.gov/programs-surveys/gov-finances/datasets/historical/1900-1992%20State%20Government%20Finance.zip) (GF68 No. 3, 1969), tables 3, 4, 6, 7, 8, 12, 20. To check: [[w.bureau-data-base-on-historical]]; [[w.bureau-data-base-on-historical-2010]]. See [[cal.1960-06-30.state-and-city-finance-us]].'
     tags: [statefin:1968, state:mi, state:mn, state:ne, a:place:minnesota, a:place:nebraska, a:place:michigan]
@@ -7418,7 +7428,7 @@ entries:
     thread: elections-1968-mccarthy
     c: 'McCarthy''s organization at mid-June. Washington headquarters: Blair Clark national campaign manager; Gans in the day-to-day decisions; Stephen Mitchell, the convention; Sam Brown, the students; Philip Murphy, press. Arnold Hiatt finance director. In New York, the Coalition for a Democratic Alternative, Harold Ickes and Sarah Kovner directors, and Finletter''s Citizens for McCarthy.'
     n: '[[w.cq-weekly-report]], June 21, 1968, 1537–38. CQ''s list besides: Grace Bassett; Tom Mechling, Donald Green and Thomas Finney, the delegates; Peter Barnes, Norval Reece, Jed Schilling, Arthur Michaelson; Jerry Eller, Emerson Hynes and Louise FitzSimons of his Senate staff; Lowell, traveling with him; Jonathan Schell, Jeremy Larner and Michael Arlen, speeches; Goodwin expected back; Charles Callanan; Howard Stein, Coretta King, Alvin Friedman and Martin Peretz, fund-raising; the CDA''s cochairmen Eleanor Clark French, Clarence Jones and Richard Lipsitz; John Shea; Republicans for McCarthy; a Science Advisory Board, Kistiakowsky and Paul Dudley White among its members; an economic group of twelve, Galbraith, Robert Gordon and Robert Triffin among them; supporters Rauh, David Riesman, Henry Steele Commager, Don Edwards, Paul Newman, Julian Bond, Reinhold Niebuhr. Names: McCarthy, Gans, Mitchell, Brown, Finletter.'
-    tags: [name:mccarthy-eugene-j, name:gans-curtis, name:mitchell-stephen-a, name:brown-sam, name:finletter-thomas-k, name:lowell-robert, name:goodwin-richard-n, name:king-coretta-scott, name:kistiakowsky-george-b, name:galbraith-john-kenneth, name:rauh-joseph-l-jr, name:edwards-william-d, name:bond-julian, a:place:new-york-city, a:place:washington]
+    tags: [name:mccarthy-eugene-j, name:gans-curtis, name:mitchell-stephen-a, name:brown-sam, name:finletter-thomas-k, name:lowell-robert, name:goodwin-richard-n, name:king-coretta-scott, name:kistiakowsky-george-b, name:galbraith-john-kenneth, name:rauh-joseph-l-jr, name:edwards-william-d, name:bond-julian, a:place:washington, a:place:new-york-city]
   - id: cal.1968-06.elections-1968-7
     when: June, mid
     date: 1968-06
@@ -7598,7 +7608,7 @@ entries:
     at: before 1968-06-18
     place: nyc
     thread: governors
-    also: [mayors]
+    also: [mayors, new-york]
     c: 'New York, Rockefeller''s apartment, by Lindsay''s account to Hentoff. Rockefeller: "Tell me why I should appoint you to the Senate, John." Lindsay: "Are you making me an offer?" Rockefeller: "I''ve told you that you''re my first choice." "Then that''s an offer." "No it isn''t." The press to be told no offer was made.'
     n: '[[w.smith-on-his-own-terms]], 540–41 (other accounts: McGrath''s; Sweet''s, an offer conveyed through Dewey and Brownell and refused). To check: [[w.hentoff-political-life]], 207–12; [*New York Times*, June 30, 1968](https://timesmachine.nytimes.com/timesmachine/1968/06/30/issue.html) (cited by [[w.smith-on-his-own-terms]], 540). Check: the day, "less than two weeks after" Kennedy''s death. See [[cal.1968-06-07.governors-ny]]. Names: Rockefeller, Lindsay.'
     src:
@@ -7670,7 +7680,7 @@ entries:
   - id: cal.1968-06.press-and-broadcasting
     when: June
     date: 1968-06
-    thread: press-and-broadcasting
+    thread: press
     also: [robert-kennedy-campaign]
     c: 'Kempton, "RFK—In Sorrow and Shame": "in the shadow of death" his earlier "language of dismissal" sounds "horrible"; "I had forgotten, from being bitter about a temporary course of his, how much I liked Senator Kennedy."'
     n: '[[w.wofford-of-kennedys-and-kings]], 442. Check: the day and the paper. Names: Robert Kennedy, Kempton.'
@@ -7749,7 +7759,7 @@ entries:
     when: June, by the 11th
     date: 1968-06
     thread: governors
-    also: [robert-kennedy]
+    also: [robert-kennedy, new-york]
     c: Robert Kennedy's Senate seat. Gilpatric and Burke Marshall, of Kennedy's circle, suggest each other to Rockefeller; Gardner is proposed too.
     n: '[[w.smith-on-his-own-terms]], 540. To check: [*New York Times*, June 11, 1968](https://timesmachine.nytimes.com/timesmachine/1968/06/11/issue.html); Ruebhausen to the Governor, "Senatorial Vacancy," June 7, 1968, Rockefeller Archive Center (cited by [[w.smith-on-his-own-terms]], 540). Check: the day. See [[cal.1968-06-07.governors-ny]]. Names: Gilpatric, Burke Marshall, Gardner, Rockefeller.'
     src:
@@ -7762,6 +7772,7 @@ entries:
     when: June–Sept.
     date: 1968-06
     thread: governors
+    also: [new-york]
     c: Emmet Hughes urges Rockefeller to appoint Coretta Scott King to Robert Kennedy's seat.
     n: '[[w.smith-on-his-own-terms]], 540. Check: the day. Names: Hughes, Rockefeller, Coretta Scott King.'
     src:
@@ -7773,6 +7784,7 @@ entries:
     when: June–Aug., the summer
     date: 1968-06
     thread: governors
+    also: [new-york]
     c: 'By McGrath''s account, Rockefeller through Harry O''Donnell, once press secretary to both: would Lindsay like the Senate seat? "If he wants it, have him call me." Lindsay: "If he wants to appoint me senator from New York, tell him to call me."'
     n: '[[w.smith-on-his-own-terms]], 540–41 (Sweet''s version, 540 n.: an offer through Dewey and Brownell, refused). Check: the day. See [[cal.1968-06.governors-ny]]. Names: Rockefeller, Lindsay.'
     src:
@@ -7882,6 +7894,7 @@ entries:
     when: June
     date: 1968-06
     thread: china-class-ranks
+    also: [textiles-and-fibers]
     c: 'The central authorities announce a further cut in the yearly cotton cloth ration and end the supplementary rations, among them one for children in cities open to foreign visitors. The announcement opens with Mao''s words of the autumn before: the situation "not merely good, but excellent."'
     n: '[[w.macfarquhar-maos-last-revolution]], 270. To check: the announcement, in [[w.wuchanjieji-wenhua-dageming-wenjian]], II, 1007–11 (cited by [[w.macfarquhar-maos-last-revolution]], 270 n.70). Names: Mao Zedong.'
     src:
@@ -8019,7 +8032,7 @@ entries:
     thread: king
     c: Ray's extradition from England. An assistant to the FBI Director accuses Attorney General Clark of falsifications and hangs up on him after Clark complains of being "kept in the dark"; the legal attaché in London is ordered to be "diplomatic but firm with Vinson and that under no circumstances should Vinson be allowed to push our personnel around."
     n: '[[w.report-of-the-department]], 111 (Fred Vinson, Assistant Attorney General, in England for the Department); [[w.hsca-final-report]], 288 (the extradition proceedings). Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 111). Names: Ramsey Clark, Vinson, Ray.'
-    tags: [name:clark-ramsey, name:ray-james-earl]
+    tags: [name:clark-ramsey, name:ray-james-earl, a:place:london]
   - id: cal.1968-06.king-2
     when: June
     date: 1968-06
@@ -8057,7 +8070,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 318: 1, 2'
         - 'w.witcover-white-knight 211–12: 3'
-    tags: [name:agnew-spiro-t, name:nixon-richard-m]
+    tags: [name:agnew-spiro-t, name:nixon-richard-m, a:place:tulsa, a:place:baltimore]
   - id: cal.1968-06.elections-1968-polls
     when: June
     date: 1968-06
@@ -8069,7 +8082,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 318–19: 1'
         - 'w.witcover-resurrection-of-richard-nixon 318: 2'
-    tags: [name:nixon-richard-m, name:j-e-bachelder, name:rockefeller-nelson]
+    tags: [name:nixon-richard-m, name:j-e-bachelder, name:rockefeller-nelson, a:place:new-jersey, a:place:pennsylvania, a:place:ohio, a:place:illinois]
   - id: cal.1968-06.elections-1968-republican-nomination-7
     when: June
     date: 1968-06
@@ -8081,7 +8094,7 @@ entries:
       c: cfb5f5a2
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 319: 1, 2, 3'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m]
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, a:place:chicago, a:place:paris, a:place:illinois, a:place:pennsylvania, a:place:new-york-city]
   - id: cal.1968-06.france
     when: June
     date: 1968-06
@@ -8106,7 +8119,7 @@ entries:
     also: [yugoslavia, communist-parties-abroad]
     c: A delegation of Soviet party workers visits Yugoslavia.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 274 n.88 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
-    tags: [polity:ussr, vis:only:ussr]
+    tags: [polity:ussr, vis:only:ussr, a:polity:yu]
   - id: cal.1968-06-30.soviet-union-leadership
     when: June 30
     date: '1968-06-30'
@@ -8119,14 +8132,14 @@ entries:
     date: 1968-06
     at: before 1968-06-01
     thread: elections-1968-nixon
-    also: [press-and-broadcasting]
+    also: [press]
     c: After Oregon the traveling press and staff grow; Haldeman and Ehrlichman arrive; a curtain falls between Nixon in the front of the plane and staff and press behind; now and then a reporter is brought forward and sent back.
     n: '[[w.buchanan-greatest-comeback]], 261–62. Names: Nixon, Haldeman, Ehrlichman. Buchanan writes that the new reporters did not know the staff and that all had heard from Nixon "The press is the enemy."'
     gloss:
       title: Commentary
       text:
         - 'Buchanan (2014): the coverage in the fall was another story, fault for which must lie in part with Nixon''s staff ([[w.buchanan-greatest-comeback]], 262).'
-    tags: [name:nixon-richard-m, name:haldeman-h-r, name:ehrlichman-john-d]
+    tags: [name:nixon-richard-m, name:haldeman-h-r, name:ehrlichman-john-d, a:place:oregon]
   - id: cal.1968-06-30.crime-and-hijacking-guns
     when: June 30
     date: '1968-06-30'
@@ -8155,12 +8168,12 @@ entries:
       c: c456026b
       rows:
         - 'w.buchanan-greatest-comeback 274–75: 1'
-    tags: [name:robinson-jackie, name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson]
+    tags: [name:robinson-jackie, name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson, a:place:stamford]
   - id: cal.1968-06.press-and-broadcasting-2
     when: June, late
     date: 1968-06
     at: before 1968-06-21
-    thread: press-and-broadcasting
+    thread: press
     also: [elections-1968-nixon]
     c: 'Buckley, a column sent to Nixon: Robinson endorsed Nixon in 1960 and "Mr. Nixon has backed every single civil rights bill written and unwritten"; what has changed?{1}'
     n: '[[w.buchanan-greatest-comeback]], 274–75. Names: Buckley, Nixon, Robinson. Check: the day.'
@@ -8175,10 +8188,10 @@ entries:
     at: before 1968-06-11
     place: philadelphia
     thread: court
-    also: [press-and-broadcasting, elections-1968-nixon]
+    also: [press, elections-1968-nixon]
     c: 'The Philadelphia *Inquirer*: Warren "confided to friends" he would resign, lest a likely President Nixon name a Chief Justice pledged to overturn rulings on criminals'' rights. Nixon, on the clipping: "Why doesn''t Thurmond send this to Southern papers — opinion leaders?"'
     n: '[[w.buchanan-greatest-comeback]], 273, 275. Names: Warren, Nixon, Thurmond. Buchanan dates it a week after Robert Kennedy''s funeral. Check: the day.'
-    tags: [name:warren-earl, name:nixon-richard-m, name:thurmond-strom]
+    tags: [name:warren-earl, name:nixon-richard-m, name:thurmond-strom, a:place:philadelphia]
   - id: cal.1968-06.elections-1968-nixon-2
     when: June, late
     date: 1968-06
@@ -8196,7 +8209,7 @@ entries:
     when: June, mid
     date: 1968-06
     at: before 1968-06-11
-    thread: press-and-broadcasting
+    thread: press
     also: [elections-1968-republican-nomination, elections-1968-nixon]
     c: As Rockefeller begins to savage Nixon, an ex-FBI agent writes to Rose Mary Woods with a clipping of Prescott Bush's 1963 commencement address at Rosemary Hall, on Rockefeller's remarriage.
     n: '[[w.buchanan-greatest-comeback]], 226–27. Names: Rockefeller, Nixon, Woods, Prescott Bush. Buchanan writes that he came on the letter only in writing his book. Check: the day.'
@@ -8221,7 +8234,7 @@ entries:
     thread: king
     c: Ray, arrested in London, takes Arthur Hanes Sr., who had defended the Klansmen charged with Viola Liuzzo's murder, as his first attorney.
     n: '[[w.hsca-final-report]], 380, 656 n.39 (Ray said he knew of Hanes only as mayor of Birmingham); [[w.hsca-final-report]], 451. Names: Ray, Hanes, Liuzzo.'
-    tags: [name:ray-james-earl, name:arthur-hanes-sr, name:liuzzo-viola, ok:fields-place]
+    tags: [name:ray-james-earl, name:arthur-hanes-sr, name:liuzzo-viola, ok:fields-place, a:place:london]
   - id: cal.1968-06.king-8
     when: June
     date: 1968-06
@@ -8231,7 +8244,7 @@ entries:
     n: '[[w.hsca-final-report]], 392. To check: FBI airtel, Buffalo to Director, June 14, 1968, FBI headquarters MURKIN file 44-38861-4541 (cited by [[w.hsca-final-report]], 392 n.203). Names: Kimble, Ray.'
     gloss:
       - Royal Canadian Mounted Police files said a man named Kimble, in Montreal, telephoned New Orleans daily, listened to police broadcasts, carried guns and made racist remarks ([[w.hsca-final-report]], 392).
-    tags: [name:jules-ricco-kimble, name:ray-james-earl]
+    tags: [name:jules-ricco-kimble, name:ray-james-earl, a:place:montreal, a:place:new-orleans]
   - id: cal.1968-06.king-7
     when: June
     date: 1968-06
@@ -8247,7 +8260,7 @@ entries:
     thread: king
     c: Atlanta. By Robert Byron Watson's account, Lawrence Meier confronts him after Ray's arrest and threatens him with violence if he talks about what he overheard.
     n: '[[w.hsca-final-report]], 396. Made public: [[w.hsca-final-report]] (1979). Names: Watson, Meier, Ray. Check: Watson''s account; a House committee judged him unreliable and his story false.'
-    tags: [name:robert-byron-watson, name:lawrence-meier, name:ray-james-earl, state:ga, city:atlanta]
+    tags: [name:robert-byron-watson, name:lawrence-meier, name:ray-james-earl, state:ga, city:atlanta, a:place:atlanta]
   - id: cal.1968-06.king-6
     when: June, after the 8th
     date: 1968-06
@@ -8256,7 +8269,7 @@ entries:
     thread: king
     c: 'London: J. B. Stoner''s Patriotic Legal Fund offers Ray, under arrest, to finance his defense; Ray refuses for now.'
     n: '[[w.hsca-final-report]], 381–82 (Ray first heard of Stoner when the offer came). To check: Edward R. Fields, letter "To Whom It May Concern," re James Earl Ray case, June 14, 1968 (cited by [[w.hsca-final-report]], 382 n.71). Made public: [[w.hsca-final-report]] (1979). Names: Stoner, Ray.'
-    tags: [name:j-b-stoner, name:ray-james-earl]
+    tags: [name:j-b-stoner, name:ray-james-earl, a:place:london]
   - id: cal.1968-06.king-4
     when: June
     date: 1968-06
@@ -8281,7 +8294,7 @@ entries:
       title: Commentary
       text:
         - 'The House committee (1979): Eist testified in good faith; the psychological motive could not be dismissed ([[w.hsca-final-report]], 329–30).'
-    tags: [name:alexander-eist, name:ray-james-earl]
+    tags: [name:alexander-eist, name:ray-james-earl, a:place:london]
   - id: cal.1968-06.king-11
     when: June, after the 8th
     date: 1968-06
@@ -8289,7 +8302,7 @@ entries:
     thread: king
     c: London and after. Ray, arrested, gives his attorneys and others an account of the escape he later admits false; to William Bradford Huie he says he scaled the prison wall without help from other inmates.
     n: '[[w.hsca-final-report]], 429. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Huie. Check: the days; the telling to Huie is not dated.'
-    tags: [name:ray-james-earl, name:william-bradford-huie, ok:fields-place]
+    tags: [name:ray-james-earl, name:william-bradford-huie, ok:fields-place, a:place:london]
   - id: cal.1968-06-30.elections-1968-wallace
     when: By June 30
     date: '1968-06-30'
@@ -8303,7 +8316,7 @@ entries:
     thread: elections-1968-wallace
     c: Central Texas, one of more than twenty Wallace rallies through the South that month. John Patterson, once his opponent, joins him, astonished at poor working people opening their wallets; on the three-hour flight back aides count $35,000 in change and small bills. Reporters take the buckets for a down-home public-relations ploy.
     n: '[[w.carter-politics-of-rage-1995]], 337. To check: John Patterson, Alabama Public Television interview (cited by [[w.carter-politics-of-rage-1995]], 510 n.50). Names: John Patterson, George Wallace.'
-    tags: [name:patterson-john, name:wallace-george-c]
+    tags: [name:patterson-john, name:wallace-george-c, a:place:texas]
   - id: cal.1968-06-30.elections-1968-wallace-2
     when: June 30
     date: '1968-06-30'
@@ -8319,7 +8332,7 @@ entries:
     thread: elections-1968-wallace
     c: 'Trammell and Earl Morgan sound out congressmen and senators in Washington; none will join Wallace''s ticket. On the way home they hit on A. B. (Happy) Chandler, 70: "He''s the one." Wallace, cautious: "that fellow''s liberal now . . . the commissioner that integrated baseball."'
     n: '[[w.carter-politics-of-rage-1995]], 354–55. To check: Seymore Trammell, interview by Carter, Jan. 11, 1989 (cited by [[w.carter-politics-of-rage-1995]], 512 n.105); Seymore Trammell, interview by Carter, Jan. 11, 1989 (cited by [[w.carter-politics-of-rage-1995]], 512 n.106). See [[cal.1968-09-09.elections-1968-2]]. Names: Trammell, Earl Morgan, Chandler, George Wallace.'
-    tags: [name:seymore-trammell, name:earl-morgan, name:chandler-a-b, name:wallace-george-c]
+    tags: [name:seymore-trammell, name:earl-morgan, name:chandler-a-b, name:wallace-george-c, a:place:washington]
   - id: cal.1968-06.black-nationalism
     when: June
     date: 1968-06
@@ -8327,7 +8340,7 @@ entries:
     thread: black-nationalism
     c: The Black Panthers recruit nearly 800 members in New York City in this month alone.
     n: '[[w.churchill-cointelpro-papers]], 356–57 n.66. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: Goldstein, *Political Repression in Modern America*, 524 (cited by [[w.churchill-cointelpro-papers]], 356 n.66).'
-    tags: [state:ny]
+    tags: [state:ny, a:place:new-york-city]
   - id: cal.1968-06.students
     when: June
     date: 1968-06
@@ -8336,7 +8349,7 @@ entries:
     also: [civil-disorders, france]
     c: 'Berkeley: police attack a peaceful crowd hearing speeches for the student uprising in France, then for a week tear-gas houses, beat moviegoers, gas first-aid stations, break into a church and smash news cameras; at least 37 go to hospital; an official inquiry reports that civilians'' commonest remark was that the police had "gone berserk."'
     n: '[[w.churchill-cointelpro-papers]], 217–18. To check: Stark, *Police Riots*, 32–54 (cited by [[w.churchill-cointelpro-papers]], 377 n.134). Check: the days.'
-    tags: [city:berkeley]
+    tags: [city:berkeley, a:place:berkeley, a:polity:fr]
   - id: cal.1968-06.elections-1968-nixon-3
     when: June
     date: 1968-06
@@ -8361,7 +8374,7 @@ entries:
     also: [czechoslovakia]
     c: Richard Allen predicts to Nixon, by memo, a Soviet invasion of Czechoslovakia.
     n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Allen, Nixon.'
-    tags: [name:allen-richard-v, name:nixon-richard-m]
+    tags: [name:allen-richard-v, name:nixon-richard-m, a:polity:cs]
   - id: cal.1968-06.elections-1968-republican-nomination-10
     when: June
     date: 1968-06
@@ -8388,7 +8401,7 @@ entries:
     part_of: cal.1968-06.elections-1968-republican-nomination-6
     c: 'At Tulsa, where Rockefeller pitches him again, Agnew to reporters on Rockefeller''s Vietnam statement: "I don''t know what it says." Puzzled by his lack of views on disorders; Nixon''s "firm" position perhaps the best; polls putting Rockefeller ahead wrong, after "a tremendous surge to Nixon" on King''s death and the riots, a mood from "fear of change," the Maryland constitution''s rejection one sign.'
     n: '[[w.witcover-white-knight]], 211. See [[cal.1968-06.elections-1968-republican-nomination-6]]. Names: Agnew, Rockefeller, Nixon.'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m]
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m, a:place:tulsa, a:place:maryland]
   - id: cal.1968-06.elections-1968-nixon-10
     when: June, about six days after Tulsa
     date: 1968-06
@@ -8449,7 +8462,7 @@ entries:
     thread: elections-1968-nixon
     c: After Oregon, Nixon calls on Goldwater in Phoenix, Tower in Dallas and Thurmond in Atlanta, lieutenants in denying the South to Reagan, and settles at Key Biscayne, favorite sons to announce for him one by one against Rockefeller or Reagan.
     n: '[[w.witcover-white-knight]], 216. Names: Nixon, Goldwater, Tower, Thurmond, Reagan, Rockefeller. Check: the days.'
-    tags: [name:nixon-richard-m, name:goldwater-barry-m, name:tower-john-g, name:thurmond-strom, name:reagan-ronald, name:rockefeller-nelson]
+    tags: [name:nixon-richard-m, name:goldwater-barry-m, name:tower-john-g, name:thurmond-strom, name:reagan-ronald, name:rockefeller-nelson, a:place:oregon, a:place:phoenix, a:place:atlanta, a:place:key-biscayne]
   - id: cal.1968-06.elections-1968-nixon-9
     when: June, mid
     date: 1968-06
@@ -8465,7 +8478,7 @@ entries:
     thread: elections-1968-nixon
     c: 'Key Biscayne. Planning for the vice-presidential arm of the fall campaign: Nixon, after Lodge in 1960, insists on much closer communication between the two entourages; John Sears is assigned liaison between the candidate''s plane, the *Tricia*, and the running mate''s party, whoever he proves to be, to shuttle between them with information and assessments.'
     n: '[[w.witcover-white-knight]], 237. "About two months earlier" than Mission Bay. See [[cal.1968-08.elections-1968-nixon-11]]. Names: Nixon, Sears, Lodge.'
-    tags: [name:nixon-richard-m, name:sears-john-p, name:lodge-henry-cabot]
+    tags: [name:nixon-richard-m, name:sears-john-p, name:lodge-henry-cabot, a:place:key-biscayne]
   - id: cal.1968-06.elections-1968-nixon-16
     when: June
     date: 1968-06
@@ -8486,7 +8499,7 @@ entries:
     thread: elections-1968-nixon
     c: Nixon, still wanting Eisenhower's endorsement before the convention, has Harlow write urging it; no reply. He persuades Strauss to go to Gettysburg to solicit it, telling him to get it before the old man dies; Strauss fails.
     n: '[[w.ambrose-nixon]], vol. 2, 160. To check: [[w.nixon-rn]], 307; Goldwater, *Goldwater*, 257 (cited by [[w.ambrose-nixon]], vol. 2, 671 n.12). Names: Nixon, Eisenhower, Harlow, Strauss. Check: the month.'
-    tags: [ok:fields-place, name:nixon-richard-m, name:eisenhower-dwight-d, name:harlow-bryce-n, name:strauss-lewis-l]
+    tags: [ok:fields-place, name:nixon-richard-m, name:eisenhower-dwight-d, name:harlow-bryce-n, name:strauss-lewis-l, a:place:gettysburg]
   - id: cal.1968-06.health
     when: June
     date: 1968-06

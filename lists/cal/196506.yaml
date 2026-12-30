@@ -148,7 +148,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 459: 1'
         - 'w.chen-yi-nianpu 1101: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1935: ?'
-    tags: [name:zhou-enlai, polity:prc, polity:pk, polity:tz, a:polity:pk, a:polity:tz, a:polity:prc]
+    tags: [name:zhou-enlai, polity:prc, polity:pk, polity:tz, a:place:peking, a:polity:pk, a:polity:tz, a:polity:prc]
     time_range:
       - 1965-05-31T22:00Z
       - 1965-06-01T04:00Z
@@ -372,7 +372,7 @@ entries:
       c: c8c18984
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 June 1, 1965, to Urho Kekkonen: 1, 2'
-    tags: [name:de-gaulle-charles, name:kekkonen-urho]
+    tags: [name:de-gaulle-charles, name:kekkonen-urho, a:place:paris, a:polity:fr, a:polity:fi]
   - id: cal.1965-06-01.south-asia
     when: June 1–3
     date: '1965-06-01'
@@ -386,7 +386,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, June 1–3, 1965: 1'
         - 'w.gaulle-discours-et-messages-5 Apr. 11, 1967, toast to Maiwandwal, and 1967 n.9: 1'
         - 'w.gaulle-discours-et-messages-vol 361–63: 2'
-    tags: [name:zahir-shah-mohammed, name:de-gaulle-charles, name:alfred-foucher, name:queen-homaira]
+    tags: [name:zahir-shah-mohammed, name:de-gaulle-charles, name:alfred-foucher, name:queen-homaira, a:polity:af, a:polity:fr, a:place:orly]
   - id: cal.1965-06-01.soviet-union-leadership-2
     when: June 1
     date: '1965-06-01'
@@ -406,7 +406,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Telephoned Brezhnev: Shitikov (Khabarovsk), Mzhavanadze, Shelest, Gromyko and Serbin (he speaks with them); Slavsky, Kirichenko, Savinkin, Churayev, Karlov, Rumyantsev, Mikhailov, Semichastny, Boiko, Stepakov, V. N. Novikov, Neporozhny, V. V. Shcherbitsky, M. T. Yefremov and Ponomarev (reported).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 33–34 (June 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 33–34 (2016). Names: Brezhnev, Shitikov, Mzhavanadze, Shelest, Gromyko, Serbin, Slavsky, Kirichenko, Savinkin, Churayev, Karlov, Rumyantsev, Mikhailov, Semichastny, Boiko, Stepakov, V. N. Novikov, Neporozhny, V. V. Shcherbitsky, M. T. Yefremov, Ponomarev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:shitikov, name:mzhavanadze, name:shelest-petro-y, name:gromyko-andrei, name:serbin, name:slavsky, name:kirichenko-aleksei-i, name:savinkin, name:churaev, name:karlov, name:a-m-rumyantsev, name:mikhailov, name:semichastny, name:v-e-boiko, name:v-i-stepakov, name:v-n-novikov, name:neporozhny, name:v-v-shcherbitsky, name:m-t-yefremov, name:ponomarev-boris-n, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:shitikov, name:mzhavanadze, name:shelest-petro-y, name:gromyko-andrei, name:serbin, name:slavsky, name:kirichenko-aleksei-i, name:savinkin, name:churaev, name:karlov, name:a-m-rumyantsev, name:mikhailov, name:semichastny, name:v-e-boiko, name:v-i-stepakov, name:v-n-novikov, name:neporozhny, name:v-v-shcherbitsky, name:m-t-yefremov, name:ponomarev-boris-n, vis:only:ussr, ok:fields-place, a:place:khabarovsk]
   - id: cal.1965-06-02.opinion
     when: June 2
     date: '1965-06-02'
@@ -439,7 +439,7 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 231–32: all'
         - 'via w.branch-at-canaans-edge 231 n.violence-struck-bogalusa: all'
-    tags: [state:la, city:bogalusa, a:place:bogalusa]
+    tags: [state:la, city:bogalusa, a:place:bogalusa, a:place:washington]
   - id: cal.1965-06-02.vietnam
     when: June 2
     date: '1965-06-02'
@@ -451,7 +451,7 @@ entries:
       rows:
         - 'w.solberg-hubert-humphrey 281: all'
         - 'via w.solberg-hubert-humphrey 281 n.msu: all'
-    tags: [name:humphrey-hubert-h, a:place:michigan, a:place:hanoi, a:place:peking]
+    tags: [name:humphrey-hubert-h, a:place:michigan, a:place:washington, a:place:hanoi, a:place:peking]
   - id: cal.1965-06-02.cuba
     when: June 2
     date: '1965-06-02'
@@ -755,15 +755,15 @@ entries:
     also: [yugoslavia]
     c: Tito visits Czechoslovakia.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 120 (the editors'' n.28). Names: Tito.'
-    tags: [name:tito-josip-broz, polity:ussr, ok:polity-tag]
+    tags: [name:tito-josip-broz, polity:ussr, ok:polity-tag, a:polity:cs]
   - id: cal.1965-06-02.press-and-broadcasting
     when: June 2
     date: '1965-06-02'
     place: los-angeles
-    thread: press-and-broadcasting
+    thread: press
     c: 'Ross telephones the FBI from Los Angeles: his agency does not want to endanger the retrial but wants it known that it is much interested in Rowe''s story. He is told that nothing has changed, and Wick''s office keeps the inquiry on record.'
     n: '[[w.fbi-liuzzo-file]], part 12, PDF p. 3 (DeLoach to Mohr, memorandum, June 2). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Ross, Rowe, Wick.'
-    tags: [name:hal-ross, name:gary-thomas-rowe-jr, ok:fields-place, name:robert-wick]
+    tags: [name:hal-ross, name:gary-thomas-rowe-jr, ok:fields-place, name:robert-wick, a:place:los-angeles]
   - id: cal.1965-06-02.soviet-union-leadership
     when: June 2
     date: '1965-06-02'
@@ -783,7 +783,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Kosygin, Podgorny, Polyansky, Ustinov, Ponomarev, Yegorychev, Stepakov, Tolkunov, Rudnev (in hospital), Semichastny, Slavsky, Kabkov, Kirilenko, L. N. Yefremov (Stavropol), Manyakin (Omsk), Tolstikov (Leningrad), Lukich (Dnepropetrovsk) and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 34 (June 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 34 (2016). Names: Brezhnev, Kosygin, Podgorny, Polyansky, Ustinov, Ponomarev, Yegorychev, Stepakov, Tolkunov, Rudnev, Semichastny, Slavsky, Kabkov, Kirilenko, L. N. Yefremov, Manyakin, Tolstikov, Lukich.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:polyansky-dmitri-s, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:egorychev, name:v-i-stepakov, name:l-n-tolkunov, name:rudnev, name:semichastny, name:slavsky, name:ya-i-kabkov, name:kirilenko-andrei-p, name:l-n-yefremov, name:manyakin, name:tolstikov, name:lukich, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:polyansky-dmitri-s, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:egorychev, name:v-i-stepakov, name:l-n-tolkunov, name:rudnev, name:semichastny, name:slavsky, name:ya-i-kabkov, name:kirilenko-andrei-p, name:l-n-yefremov, name:manyakin, name:tolstikov, name:lukich, vis:only:ussr, ok:fields-place, a:place:stavropol, a:place:omsk, a:place:leningrad, a:place:dnepropetrovsk]
   - id: cal.1965-06-02.soviet-union-leadership-3
     when: June 2
     date: '1965-06-02'
@@ -807,7 +807,7 @@ entries:
     thread: economy
     c: 'Coinage message. Silver out of the dime and quarter: faces of the nickel''s copper-nickel on a copper core. The half dollar from 90 percent silver to 40. The Treasury to use more than 300 million ounces of silver for coins this year, more than the free world mines. Senate passes the Coinage Act June 24, [74–9](https://voteview.com/rollcall/RS0890130).'
     n: 'Special Message to the Congress Proposing Changes in the Coinage System, [1965 Pub. Papers 620](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=94) (June 3, 1965). [111 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt11/pdf/GPO-CRECB-1965-pt11-3-1.pdf) (1965). See [[cal.1965-05-17.economy]]. Check: the page.'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, i:place:washington]
     time_range:
       - 1965-06-03T13:00Z
       - 1965-06-03T21:00Z
@@ -847,7 +847,7 @@ entries:
       c: c4573e5a
       rows:
         - 'w.gibbons-u-s-government-and III, 301: all'
-    tags: [name:fulbright-j-william]
+    tags: [name:fulbright-j-william, a:place:mekong]
     time_range:
       - 1965-06-03T13:00Z
       - 1965-06-03T21:00Z
@@ -916,7 +916,7 @@ entries:
     thread: states-and-cities
     c: 'St. Thomas, V.I. Lady Bird Johnson gives the commencement address at the College of the Virgin Islands, its first, eleven graduates, Governor Paiewonsky introducing her: train the islands'' young at home to keep their brains and talent. She stands in the reception line an hour and a half, at least two thousand people.'
     n: '[[w.johnson-white-house-diary]], 281–82 (Mrs. Johnson''s account). Names: Johnson.'
-    tags: [name:johnson-lady-bird, a:place:st-thomas]
+    tags: [name:johnson-lady-bird, a:place:st-thomas, a:place:us-virgin-islands]
   - id: cal.1965-06-03.china-leadership
     when: June 3
     date: '1965-06-03'
@@ -1125,7 +1125,7 @@ entries:
     also: [france, italy]
     c: De Gaulle's talks at the Élysée in turn with Presidents Grunitzky of Togo and M'ba of Gabon and Italy's Foreign Minister Fanfani.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 3–4, 1965. Names: de Gaulle, Grunitzky, M''ba, Fanfani. Check: the place.'
-    tags: [name:de-gaulle-charles, name:nicolas-grunitzky, name:leon-mba, name:fanfani-amintore]
+    tags: [name:de-gaulle-charles, name:nicolas-grunitzky, name:leon-mba, name:fanfani-amintore, a:polity:tg, a:polity:ga, a:polity:it]
   - id: cal.1965-06-03.yugoslavia
     when: June 3
     date: '1965-06-03'
@@ -1144,6 +1144,7 @@ entries:
     thread: civil-rights-the-executive
     c: Headquarters lets the Mobile office give its report of May 25 on Wilkins's trial at once to the Justice Department attorney at Selma and the U.S. Attorney; Mobile had held the copies until then.
     n: '[[w.fbi-liuzzo-file]], part 9, PDF pp. 45 (Director to SAC Mobile, airtel, June 3), 44 (SAC Mobile to Director, May 25). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d.'
+    tags: [a:place:mobile, a:place:selma]
   - id: cal.1965-06-03.soviet-union-leadership
     when: June 3
     date: '1965-06-03'
@@ -1499,7 +1500,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev receives K. A. Novikov (the Arkhangelsk party secretary), Ustinov and Vorobyev (of the Krasnodar territory committee); speaks by telephone with Povaly, Matskevich, Mazurov, Kosygin, Kirilenko, Gromyko and Savinkin; is telephoned by Stepakov, Pankin, Ponomarev, Gromyko and S. V. Kal'chenko (Barnaul); and at 4 p.m. attends the unveiling of a monument to Lermontov.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 35 (June 4). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 35 (2016). Names: Brezhnev, K. A. Novikov, Ustinov, Vorobyev, Povaly, Matskevich, Mazurov, Kosygin, Kirilenko, Gromyko, Savinkin, Stepakov, Pankin, Ponomarev, S. V. Kal''chenko.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:k-a-novikov, name:ustinov-dmitriy-f, name:vorobyev, name:povaly, name:matskevich-vladimir-v, name:mazurov-kirill-t, name:kosygin-aleksei, name:kirilenko-andrei-p, name:gromyko-andrei, name:savinkin, name:v-i-stepakov, name:pankin, name:ponomarev-boris-n, name:s-v-kalchenko, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:k-a-novikov, name:ustinov-dmitriy-f, name:vorobyev, name:povaly, name:matskevich-vladimir-v, name:mazurov-kirill-t, name:kosygin-aleksei, name:kirilenko-andrei-p, name:gromyko-andrei, name:savinkin, name:v-i-stepakov, name:pankin, name:ponomarev-boris-n, name:s-v-kalchenko, vis:only:ussr, ok:fields-place, a:place:arkhangelsk, a:place:krasnodar]
     time_zone: Europe/Moscow
   - id: cal.1965-06-05.vietnam
     when: June 5
@@ -1772,7 +1773,7 @@ entries:
         - 'w.kang-sheng-nianpu 367: 2'
         - 'w.kang-sheng-nianpu 367: ?'
         - 'via w.kang-sheng-nianpu 367 n.1808: 1, 2'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:polity:nz, name:kang-sheng]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:kang-sheng, a:polity:nz, a:place:canton]
     time_range:
       - 1965-06-04T22:00Z
       - 1965-06-05T04:00Z
@@ -1857,7 +1858,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev receives A. P. Rudakov, Tsukanov, Aleksandrov-Agentov and Golikov. Telephoned him (reported): Kosygin, Kirilenko, Rashidov (Tashkent), Ponomarev, V. N. Novikov, Stepakov, Malin, Mikoyan, Neporozhny, V. S. Fedorov, Gromyko, Semichastny, Dement''yeva, Rotmistrov, Kolomiets, Lubennikov, Pankin, Lunev, Mukhitdinov, Kolodyazhny and others.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 35–36 (June 5). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 35–36 (2016). Names: Brezhnev, A. P. Rudakov, Tsukanov, Aleksandrov-Agentov, Golikov, Kosygin, Kirilenko, Rashidov, Ponomarev, V. N. Novikov, Stepakov, Malin, Mikoyan, Neporozhny, V. S. Fedorov, Gromyko, Semichastny, Dement''yeva, Rotmistrov, Kolomiets, Lubennikov, Pankin, Lunev, Mukhitdinov, Kolodyazhny.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:a-p-rudakov, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:golikov, name:kosygin-aleksei, name:kirilenko-andrei-p, name:rashidov, name:ponomarev-boris-n, name:v-n-novikov, name:v-i-stepakov, name:v-n-malin, name:mikoyan-anastas, name:neporozhny, name:v-s-fedorov, name:gromyko-andrei, name:semichastny, name:r-f-dementyeva, name:rotmistrov, name:kolomiets, name:lubennikov, name:pankin, name:n-s-lunev, name:mukhitdinov-nuritdin-a, name:kolodyazhny, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-p-rudakov, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:golikov, name:kosygin-aleksei, name:kirilenko-andrei-p, name:rashidov, name:ponomarev-boris-n, name:v-n-novikov, name:v-i-stepakov, name:v-n-malin, name:mikoyan-anastas, name:neporozhny, name:v-s-fedorov, name:gromyko-andrei, name:semichastny, name:r-f-dementyeva, name:rotmistrov, name:kolomiets, name:lubennikov, name:pankin, name:n-s-lunev, name:mukhitdinov-nuritdin-a, name:kolodyazhny, vis:only:ussr, ok:fields-place, a:place:tashkent]
   - id: cal.1965-06-06.vietnam
     when: June 6
     date: '1965-06-06'
@@ -1893,7 +1894,7 @@ entries:
       title: Estimates
       text:
         - Chang puts the Chinese support personnel in North Vietnam (engineers, workers, technicians) at 40,000 during the first part of 1966 ([[w.chang-friends-and-enemies]], 272, after [[w.rogers-sino-american-relations-and]], 306–9, [[w.kahin-intervention]], 340–41, and René Dabernat, "How a French Authority Sees U.S. Role in Asia," *U.S. News and World Report*, Jan. 23, 1967, 93–97, 272 n.41).
-    tags: [place:gulf-of-tonkin, a:polity:drv]
+    tags: [place:gulf-of-tonkin, a:polity:drv, a:place:gulf-of-tonkin]
     variants:
       - unit: '3'
         witness: x.1993.whiting-chinas-role-in-the-vietnam-war
@@ -2334,7 +2335,7 @@ entries:
     also: [vietnam-operations]
     c: Central Highlands. The night of June 7 Region 5's forces destroy the Hoành Châm strongpoint, besiege the Thuần Mẫn district seat and threaten Route 14 from Pleiku to Ban Mê Thuột.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 431. Check: the place not given.'
-    tags: [polity:drv, ok:fields-place, a:place:pleiku, a:place:ban-me-thuot]
+    tags: [polity:drv, ok:fields-place, a:place:central-highlands, a:place:pleiku, a:place:ban-me-thuot]
     time_range:
       - 1965-06-07T14:00Z
       - 1965-06-07T16:00Z
@@ -2391,7 +2392,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev receives Sen'kin (the Karelian party secretary), Gromyko, Suslov, Ponomarev, Stepakov and Malin, and Shkolnikov, Sinitsyn and Yakubanets of Volgograd.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 36 (June 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 36 (2016). Names: Brezhnev, Sen''kin, Gromyko, Suslov, Ponomarev, Stepakov, Malin, Shkolnikov, Sinitsyn, Yakubanets. Check: the record writes S. E. Yakubonets; the editors, S. E. Yakubanets.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:i-i-senkin, name:gromyko-andrei, name:suslov-mikhail-a, name:ponomarev-boris-n, name:v-i-stepakov, name:v-n-malin, name:shkolnikov, name:sinitsyn, name:s-e-yakubanets, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:i-i-senkin, name:gromyko-andrei, name:suslov-mikhail-a, name:ponomarev-boris-n, name:v-i-stepakov, name:v-n-malin, name:shkolnikov, name:sinitsyn, name:s-e-yakubanets, vis:only:ussr, ok:fields-place, a:place:volgograd]
   - id: cal.1965-06-07.soviet-union-leadership-2
     when: June 7
     date: '1965-06-07'
@@ -2650,7 +2651,7 @@ entries:
       title: Commentary
       text:
         - 'Moss and Paul (2019): Wallace never came back to Huntsville for the rest of the Moon program ([Steven Moss and Richard Paul, "Wernher von Braun''s Record on Civil Rights," PBS, *American Experience*](https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-von-braun-record-on-civil-rights) (May 11, 2019)).'
-    tags: [name:wallace-george-c, name:von-braun-wernher, name:webb-james-e, state:al, city:huntsville]
+    tags: [name:wallace-george-c, name:von-braun-wernher, name:webb-james-e, state:al, city:huntsville, a:place:alabama]
   - id: cal.1965-06-08.civil-rights-the-executive-2
     when: June 8
     date: '1965-06-08'
@@ -2661,7 +2662,7 @@ entries:
       - cal.1965-06-08.civil-rights-the-executive
     c: That evening Webb to the contractors' association, praising Cummings, Arthur Pilling and the group for having "truly taken affirmative action to assure equal employment opportunity in Huntsville."
     n: '[[w.dunar-power-to-explore]], 123, 132 n.41. To check: "Remarks for Mr. Webb to Use at Meeting with Association of Huntsville Area Contractors," June 8, 1965, Webb Papers, Truman Library (cited by [[w.dunar-power-to-explore]], 132 n.41). Names: Webb, Cummings, Pilling. Check: the words are from the draft of the remarks.'
-    tags: [name:webb-james-e, name:milton-k-cummings, name:arthur-pilling, state:al, city:huntsville]
+    tags: [name:webb-james-e, name:milton-k-cummings, name:arthur-pilling, state:al, city:huntsville, a:place:huntsville]
     time_range:
       - 1965-06-08T23:00Z
       - 1965-06-09T04:00Z
@@ -2683,7 +2684,7 @@ entries:
     also: [yugoslavia]
     c: Tito visits East Germany.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 120 (the editors'' n.28). Names: Tito.'
-    tags: [name:tito-josip-broz, polity:ussr, ok:polity-tag]
+    tags: [name:tito-josip-broz, polity:ussr, ok:polity-tag, a:polity:ddr]
   - id: cal.1965-06-08.soviet-union-leadership
     when: June 8
     date: '1965-06-08'
@@ -2711,16 +2712,16 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Kosygin, Podgorny, Kirichenko, Podugol'nikov, Lunev, Galanshin (Perm), Yelagin, N. A. Mikhailov, Basov, Isakov, Abrasimov (Berlin), N. N. Romanov and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 37 (June 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 37 (2016). Names: Brezhnev, Kosygin, Podgorny, Kirichenko, Podugol''nikov, Lunev, Galanshin, Yelagin, N. A. Mikhailov, Basov, Isakov, Abrasimov, N. N. Romanov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirichenko-aleksei-i, name:m-p-podugolnikov, name:n-s-lunev, name:galanshin, name:s-d-yelagin, name:mikhailov, name:basov, name:v-f-isakov, name:abrasimov-pyotr-a, name:n-n-romanov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirichenko-aleksei-i, name:m-p-podugolnikov, name:n-s-lunev, name:galanshin, name:s-d-yelagin, name:mikhailov, name:basov, name:v-f-isakov, name:abrasimov-pyotr-a, name:n-n-romanov, vis:only:ussr, ok:fields-place, a:place:berlin]
   - id: cal.1965-06-08.soviet-union-leadership-4
     when: June 8
     date: '1965-06-08'
     place: moscow
     thread: soviet-union-leadership
-    also: [britain]
+    also: [britain, communist-parties-abroad]
     c: Brezhnev receives the British Communist Party's delegation, led by General Secretary John Gollan, with Alexander, the general secretary's assistant, and John Mahon, secretary of the London district, from noon to 1:35; Ponomarev, I. V. Mikhailov of the international department and Besedin take part.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 37 (June 8). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 37 (2016). Names: Brezhnev, John Gollan, Alexander, John Mahon, Ponomarev, I. V. Mikhailov, Besedin.'
-    tags: [polity:ussr, polity:uk, name:brezhnev-leonid, name:gollan, name:william-alexander, name:john-mahon, name:ponomarev-boris-n, name:i-v-mikhailov, name:g-p-besedin]
+    tags: [polity:ussr, polity:uk, name:brezhnev-leonid, name:gollan, name:william-alexander, name:john-mahon, name:ponomarev-boris-n, name:i-v-mikhailov, name:g-p-besedin, a:place:london]
     time_range:
       - 1965-06-08T09:00Z
       - 1965-06-08T10:35Z
@@ -3034,7 +3035,7 @@ entries:
     also: [france]
     c: De Gaulle talks at the Élysée with President Kamuzu Banda of Malawi.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 9, 1965. Names: de Gaulle, Banda. Check: the place.'
-    tags: [name:de-gaulle-charles, name:banda-hastings-k]
+    tags: [name:de-gaulle-charles, name:banda-hastings-k, a:polity:mw]
   - id: cal.1965-06-09.soviet-union-leadership
     when: June 9
     date: '1965-06-09'
@@ -3094,7 +3095,7 @@ entries:
     when: June 10
     date: '1965-06-10'
     thread: states-and-cities
-    also: [mayors]
+    also: [mayors, new-york]
     c: Wagner will not seek a fourth term as mayor of New York.{1} Lindsay, Republican of the 17th District, already a candidate since May 13.{2} Check the date.{3}
     n: '[[w.kabaservice-rule-and-ruin]], 147 (Lindsay''s announcement, May 1965). To check: [[w.cannato-ungovernable-city]]; [[w.buckley-unmaking-of-a-mayor]]. Names: Wagner, Lindsay.'
     src:
@@ -3276,7 +3277,7 @@ entries:
         - 'w.kang-sheng-nianpu 367: 3'
         - 'w.kang-sheng-nianpu 367: ?'
         - 'via w.kang-sheng-nianpu 367 n.1810: 1, 2, 3'
-    tags: [name:zhou-enlai, polity:prc, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:kang-sheng]
+    tags: [name:zhou-enlai, polity:prc, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, a:place:peking]
     time_range:
       - 1965-06-10T04:00Z
       - 1965-06-10T06:00Z
@@ -3386,7 +3387,7 @@ entries:
     date: '1965-06-10'
     place: paris
     thread: labor
-    also: [france, economy]
+    also: [france, economy, federal-taxes]
     c: 'De Gaulle''s draft notes of an audience of the CGC cadres'' confederation: regional recovery and a mobility fund; accepting incomes policy for all incomes; retirement at 65; company reform and workers'' co-ownership; a stronger Economic and Social Council; shorter hours, in the mines by plan; the coal round table; training of adults and teachers; weak investment and easier taxes as in America and Germany; social security, the Paris financial market, concentration and balance sheets.{1} Also: pay realigned by category; family dependants; unions and parties distinguished; the CFTC''s representation at the SNCF and EDF; cadres absent from regional development commissions; nothing for non-manuals in accelerated training; professional bodies to help train teachers; Finance late on vocational training; a margin of ten hours; tax help for mergers and specialization; balance sheets under-revalued after past inflation; nothing for the cadres at this year''s conference.{2}'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 10, 1965, "brouillon de notes" of an audience of the Confédération générale des cadres; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 10, 1965. The editor: views put by the CGC. Names: de Gaulle. Check: the place. Check: the draft has words marked illegible.'
     src:
@@ -3394,7 +3395,7 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, June 10, 1965: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 June 10, 1965, "brouillon de notes" of an audience of the Confédération générale des cadres: 1, 2'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:place:paris]
   - id: cal.1965-06-10.soviet-union-leadership
     when: June 10
     date: '1965-06-10'
@@ -3402,7 +3403,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Shelest, Rudakov, Ponomarev, V. V. Grishin and Shelepin (Kislovodsk), receives Ovezov and Kabkov, sits in the Presidium from 3 to 7 p.m., works on documents and leaves at 11.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 38 (June 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 38 (2016). Names: Brezhnev, Shelest, Rudakov, Ponomarev, V. V. Grishin, Shelepin, Ovezov, Kabkov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:shelest-petro-y, name:a-p-rudakov, name:ponomarev-boris-n, name:grishin, name:shelepin-aleksandr-n, name:ovezov, name:ya-i-kabkov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:shelest-petro-y, name:a-p-rudakov, name:ponomarev-boris-n, name:grishin, name:shelepin-aleksandr-n, name:ovezov, name:ya-i-kabkov, vis:only:ussr, ok:fields-place, a:place:kislovodsk]
     time_range:
       - 1965-06-10T12:00Z
       - 1965-06-10T20:00Z
@@ -3641,7 +3642,7 @@ entries:
     also: [west-germany]
     c: De Gaulle's official visit to Bonn, June 11–12.
     n: '[[w.gaulle-discours-et-messages-vol]], xxv. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:place:bonn]
   - id: cal.1965-06-11.west-germany
     when: June 11 or 12
     date: '1965-06-11'
@@ -3650,7 +3651,7 @@ entries:
     also: [france, european-community, europe-and-the-alliance]
     c: 'De Gaulle''s draft plan of a speech at Bonn: Europeans build cathedrals; Western Europe''s union has its foundation in Franco-German reconciliation, its pillars in the Six''s Community and its crown to be in political cooperation; when built it stays open to others, and may one day give way to a greater union of all Europe.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 11 or 12, 1965, draft plan of an address at Bonn. Names: de Gaulle. Check: the day, and the speech as delivered.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:place:bonn]
   - id: cal.1965-06-11.west-germany-2
     when: June 11–12
     date: '1965-06-11'
@@ -3659,7 +3660,7 @@ entries:
     also: [france]
     c: De Gaulle's talks at Bonn with Chancellor Erhard.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 11–12, 1965. Names: de Gaulle, Erhard.'
-    tags: [name:de-gaulle-charles, name:erhard-ludwig]
+    tags: [name:de-gaulle-charles, name:erhard-ludwig, a:place:bonn]
   - id: cal.1965-06-11.soviet-union-leadership
     when: June 11
     date: '1965-06-11'
@@ -3667,7 +3668,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev receives Ustinov from 9 to 10:30, then speaks by telephone with Solomentsev (Rostov) and Kunayev (Alma-Ata) and works on documents; chairs the Presidium in the Kremlin from 3 to 5:30 p.m.; receives Shelest to 7:30, Kirilenko to 8:30, Podgorny to 9:30 and Tikhonov to 10:15; leaves at 11.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 38–39 (June 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 38–39 (2016). Names: Brezhnev, Ustinov, Solomentsev, Kunayev, Shelest, Kirilenko, Podgorny, Tikhonov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:solomentsev, name:kunaev, name:shelest-petro-y, name:kirilenko-andrei-p, name:podgorny-nikolai-v, name:tikhonov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:solomentsev, name:kunaev, name:shelest-petro-y, name:kirilenko-andrei-p, name:podgorny-nikolai-v, name:tikhonov, vis:only:ussr, ok:fields-place, a:place:rostov, a:place:alma-ata]
     time_range:
       - 1965-06-11T06:00Z
       - 1965-06-11T20:00Z
@@ -3687,7 +3688,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev lunches in honor of Erlander, the Prime Minister of Sweden, June 11 from 12:30 to 3, and receives him June 12 from noon to 1.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 38–39 (June 11–12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 38–39 (2016). Names: Brezhnev, Erlander.'
-    tags: [polity:ussr, polity:se, name:brezhnev-leonid, name:erlander-tage]
+    tags: [polity:ussr, polity:se, name:brezhnev-leonid, name:erlander-tage, a:polity:se]
     time_range:
       - 1965-06-11T09:30Z
       - 1965-06-11T12:00Z
@@ -3987,7 +3988,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev is at work from 11 to 2 p.m., speaks by telephone with Vatchenko (Cherkassy), L. V. Smirnov, Voronov (Yalta) and Polyansky (in the country hospital) and works on documents.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 39 (June 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 39 (2016). Names: Brezhnev, Vatchenko, L. V. Smirnov, Voronov, Polyansky.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:vatchenko, name:smirnov-leonid-vasilyevich, name:voronov-gennady-i, name:polyansky-dmitri-s, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:vatchenko, name:smirnov-leonid-vasilyevich, name:voronov-gennady-i, name:polyansky-dmitri-s, vis:only:ussr, ok:fields-place, a:place:yalta]
     time_range:
       - 1965-06-13T08:00Z
       - 1965-06-13T11:00Z
@@ -4151,7 +4152,7 @@ entries:
     date: '1965-06-14'
     place: nyc
     thread: vietnam-congress
-    also: [press-and-broadcasting]
+    also: [press-world]
     c: 'Wicker in the *Times* on Congress: Democrats and some moderate Republicans troubled by Johnson''s efforts to stifle debate, his high-handedness and his reliance on a few advisers. Senators in foreign affairs see "''tension and strain''" in the President and are irritated "by his habit of lecturing them at length in private sessions"; one meeting four hours. Conservatives of both parties approve his course in Vietnam.'
     n: '[[w.gibbons-u-s-government-and]], III, 300. To check: [*New York Times*, June 14, 1965](https://timesmachine.nytimes.com/timesmachine/1965/06/14/issue.html) (cited by [[w.gibbons-u-s-government-and]], III, 300 n.65). Names: Wicker, Johnson.'
     src:
@@ -4248,7 +4249,7 @@ entries:
       - cal.1965-06-14.china-leadership
     c: Zhou, told Li Zongren has flown from the United States to Zurich, tells Cheng Siyuan in Hong Kong to come to Beijing to settle Li's return. See [[cal.1965-07-12.china-leadership]].
     n: '[[w.zhou-enlai-nianpu-1949]], II, 737 (June 14, 1965). Made public: 1997. The order: after [[cal.1965-06-14.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 737, its order on the page). Names: Zhou Enlai, Cheng Siyuan, Li Zongren.'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:cheng-siyuan, name:li-zongren, a:polity:us, a:place:zurich, a:place:hong-kong]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:cheng-siyuan, name:li-zongren, a:polity:us, a:place:zurich, a:place:hong-kong, a:place:peking]
   - id: cal.1965-06-14.china-leadership-3
     when: June 14
     date: '1965-06-14'
@@ -4355,11 +4356,11 @@ entries:
   - id: cal.1965-06-14.press-and-broadcasting
     when: June 14
     date: '1965-06-14'
-    thread: press-and-broadcasting
+    thread: press
     also: [space, civil-rights-the-executive, alabama]
     c: 'Ben A. Franklin, *New York Times*: "Von Braun Fights Alabama Racism." It takes von Braun''s "shackles of the past" as a reference to slavery.'
     n: '[Steven Moss and Richard Paul, "Wernher von Braun''s Record on Civil Rights," PBS, *American Experience*](https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-von-braun-record-on-civil-rights) (May 11, 2019). To check: Franklin, "Von Braun Fights Alabama Racism," *New York Times*, June 14, 1965, 39 (cited by the PBS article). Names: Franklin, von Braun.'
-    tags: [name:ben-a-franklin, name:von-braun-wernher, state:al]
+    tags: [name:ben-a-franklin, name:von-braun-wernher, state:al, a:place:alabama]
   - id: cal.1965-06-14.soviet-union-leadership-2
     when: June 14
     date: '1965-06-14'
@@ -4387,7 +4388,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Telephoned Brezhnev (reported): Shelepin, Demichev (Sochi), Rashidov, Mzhavanadze, Marisov (Izhevsk), Pigalev, Rumyantsev, Korolev, Mel''nik, Rudenko, Churayev, A. I. Alekseyev, Lunev, Neporozhny, V. S. Fedorov, Grizodubova, Mukhitdinov, Kholostyakov, I. T. Novikov and Dymshits.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 40 (June 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 40 (2016). Names: Brezhnev, Shelepin, Demichev, Rashidov, Mzhavanadze, Marisov, Pigalev, Rumyantsev, Korolev, Mel''nik, Rudenko, Churayev, A. I. Alekseyev, Lunev, Neporozhny, V. S. Fedorov, Grizodubova, Mukhitdinov, Kholostyakov, I. T. Novikov, Dymshits.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:shelepin-aleksandr-n, name:demichev-pyotr-n, name:rashidov, name:mzhavanadze, name:v-k-marisov, name:p-f-pigalev, name:a-m-rumyantsev, name:korolev, name:g-a-melnik, name:rudenko, name:churaev, name:alekseyev-aleksandr-i, name:n-s-lunev, name:neporozhny, name:v-s-fedorov, name:valentina-grizodubova, name:mukhitdinov-nuritdin-a, name:kholostyakov, name:i-t-novikov, name:dymshits-veniamin-e, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:shelepin-aleksandr-n, name:demichev-pyotr-n, name:rashidov, name:mzhavanadze, name:v-k-marisov, name:p-f-pigalev, name:a-m-rumyantsev, name:korolev, name:g-a-melnik, name:rudenko, name:churaev, name:alekseyev-aleksandr-i, name:n-s-lunev, name:neporozhny, name:v-s-fedorov, name:valentina-grizodubova, name:mukhitdinov-nuritdin-a, name:kholostyakov, name:i-t-novikov, name:dymshits-veniamin-e, vis:only:ussr, ok:fields-place, a:place:sochi]
   - id: cal.1965-06-14.china-polemic
     when: June 14
     date: '1965-06-14'
@@ -4706,7 +4707,7 @@ entries:
     also: [mongolia]
     c: Brezhnev receives Sambuu of Mongolia from 10 to 11.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 40 (June 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 40 (2016). Names: Brezhnev, Sambuu.'
-    tags: [polity:ussr, polity:mn, name:brezhnev-leonid, name:sambuu]
+    tags: [polity:ussr, polity:mn, name:brezhnev-leonid, name:sambuu, a:polity:mn]
     time_range:
       - 1965-06-15T07:00Z
       - 1965-06-15T08:00Z
@@ -4719,7 +4720,7 @@ entries:
     also: [black-nationalism]
     c: The New York office writes Hoover that the SWP's influence on the followers of Malcolm X can be disrupted by stressing the party's atheism against "the basic religious orientation" of the Organization of Afro-American Unity; Hoover quickly approves.
     n: '[[w.churchill-cointelpro-papers]], 57; [[w.churchill-cointelpro-papers]], 103. Made public: Perkus (1975), as cited there. To check: the memorandum, quoted at Perkus, ed., *COINTELPRO*, 63 (cited by [[w.churchill-cointelpro-papers]], 343 n.18). Names: Hoover, Malcolm X.'
-    tags: [name:hoover-j-edgar, name:malcolm-x, state:ny, city:nyc]
+    tags: [name:hoover-j-edgar, name:malcolm-x, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1965-06-15.intelligence-2
     when: June 15
     date: '1965-06-15'
@@ -4880,6 +4881,7 @@ entries:
     when: June 16
     date: '1965-06-16'
     thread: congress
+    also: [federal-taxes]
     c: 'Manatos on the Senate''s week: foreign aid, excise tax repeal, saline water, the debt limit, the wheat agreement, the Grand Coulee powerhouse, cigarette labeling, seven bills passed; silver coinage next, then the health bills.'
     n: '[[w.bernstein-guns-or-butter]], 174. To check: Manatos to O''Brien, June 16, 1965, Manatos Papers, LBJ Library (cited by [[w.bernstein-guns-or-butter]], 174 n.4). Names: Manatos.'
     src:
@@ -4991,13 +4993,14 @@ entries:
     also: [france]
     c: France repays early a large part of its external debt.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 16, 1965. [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (most of the external debts).'
+    tags: [a:polity:fr]
   - id: cal.1965-06-16.france
     when: June 16–20
     date: '1965-06-16'
     thread: france
     c: De Gaulle's tour, with speeches, of the Yvelines (Saint-Germain-en-Laye, Mantes-la-Jolie, Rambouillet, Versailles), Pontoise, Étampes, Champs, Chelles, Meaux, Coulommiers, Provins, Montereau, Nemours, Fontainebleau and Melun, and Nogent-le-Rotrou, Châteaudun, Dreux and Chartres.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 16–20, 1965. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles, ok:fields-place]
+    tags: [name:de-gaulle-charles, ok:fields-place, a:place:rambouillet, a:place:versailles, a:place:fontainebleau, a:place:melun, a:place:chartres]
   - id: cal.1965-06-16.soviet-union-leadership
     when: June 16
     date: '1965-06-16'
@@ -5096,7 +5099,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d6: 1, 2, 3'
         - 'w.zhai-china-and-the-vietnam 160: 2'
-    tags: [name:wilson-harold, name:bruce-david-k-e, polity:gh, polity:ng, a:place:london, a:polity:uk, a:polity:gh, a:polity:ng, a:polity:us]
+    tags: [name:wilson-harold, name:bruce-david-k-e, polity:gh, polity:ng, a:place:london, a:polity:uk, a:polity:gh, a:polity:ng, a:polity:tt, a:polity:us]
     time_range:
       - 1965-06-17T08:00Z
       - 1965-06-17T16:00Z
@@ -5191,7 +5194,7 @@ entries:
     when: June 17
     date: '1965-06-17'
     thread: robert-kennedy
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'DeLoach to Tolson, "Re: The ''Washington Evening Star''s'' Animosity Towards the President," on Johnson''s belief that Robert Kennedy bought "considerable stock" in the *Star*: Kennedy has no investment in it.'
     n: '[[w.shesol-mutual-contempt]], 314. Check: what the memorandum says; Shesol gives the finding as the investigation''s. To check: DeLoach to Tolson, June 17, 1965, Hoover Official and Confidential File no. 92 (cited by [[w.shesol-mutual-contempt]], 314). Names: DeLoach, Tolson, Johnson, Robert Kennedy.'
     src:
@@ -5199,7 +5202,7 @@ entries:
       rows:
         - 'w.shesol-mutual-contempt 314: all'
         - 'via x.1965-06-17.deloach-to-tolson-star-animosity: all'
-    tags: [name:deloach-cartha, name:tolson-clyde-a, name:johnson-lyndon-b, name:kennedy-robert-f]
+    tags: [name:deloach-cartha, name:tolson-clyde-a, name:johnson-lyndon-b, name:kennedy-robert-f, a:place:washington]
     time_range:
       - 1965-06-17T13:00Z
       - 1965-06-17T21:00Z
@@ -5285,7 +5288,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 737: ?'
         - 'w.zhou-enlai-waijiao-huodong 462: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 33: 1'
-    tags: [name:zhou-enlai, polity:prc, name:deng-yingchao, a:polity:prc]
+    tags: [name:zhou-enlai, polity:prc, name:deng-yingchao, a:place:peking, a:polity:prc]
     time_range:
       - 1965-06-17T04:00Z
       - 1965-06-17T10:00Z
@@ -5399,6 +5402,7 @@ entries:
     date: '1965-06-17'
     place: peking
     thread: china-industry-light
+    also: [textiles-and-fibers]
     c: Peking 北京. Zhu De 朱德 inspects the Peking watch factory 北京手表厂 and the Peking No. 2 woolen mill 北京第二毛纺织厂.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1936. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1936 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking]
@@ -5445,7 +5449,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Mikoyan, Kosygin, Andropov, Ponomarev, Gromyko, Matskevich, Yegorychev, Kirilenko, Grigoryan and others. Telephoned him (reported): V. S. Fedorov, Chernyayev, A. N. Kuznetsov, Kunayev (Alma-Ata), Pigalev, Lukich, Dyagilev, N. G. Rodionov, Churayev and Korniyets.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 41 (June 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 41 (2016). Names: Brezhnev, Mikoyan, Kosygin, Andropov, Ponomarev, Gromyko, Matskevich, Yegorychev, Kirilenko, Grigoryan, V. S. Fedorov, Chernyayev, A. N. Kuznetsov, Kunayev, Pigalev, Lukich, Dyagilev, N. G. Rodionov, Churayev, Korniyets.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:gromyko-andrei, name:matskevich-vladimir-v, name:egorychev, name:kirilenko-andrei-p, name:g-t-grigoryan, name:v-s-fedorov, name:chernyayev, name:a-n-kuznetsov, name:kunaev, name:p-f-pigalev, name:lukich, name:m-v-dyagilev, name:n-g-rodionov, name:churaev, name:korniyets, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:gromyko-andrei, name:matskevich-vladimir-v, name:egorychev, name:kirilenko-andrei-p, name:g-t-grigoryan, name:v-s-fedorov, name:chernyayev, name:a-n-kuznetsov, name:kunaev, name:p-f-pigalev, name:lukich, name:m-v-dyagilev, name:n-g-rodionov, name:churaev, name:korniyets, vis:only:ussr, ok:fields-place, a:place:alma-ata]
   - id: cal.1965-06-18.vietnam
     when: June 18
     date: '1965-06-18'
@@ -5622,7 +5626,7 @@ entries:
       rows:
         - 'w.department-of-state-bulletin [July 5, 1965, 5]: all'
         - 'w.gibbons-u-s-government-and III, 308: all'
-    tags: [name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, a:place:hanoi, a:place:moscow]
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, a:place:hanoi, a:place:peking, a:place:moscow]
     time_range:
       - 1965-06-18T13:00Z
       - 1965-06-18T21:00Z
@@ -5672,7 +5676,7 @@ entries:
     also: [comecon, yugoslavia]
     c: Moscow. Tito and the Yugoslav delegation. Brezhnev meets Tito on arrival, June 18, 2 to 4 p.m., receives him at 6 and is at the reception for him 7 to 9, talking there with Kosygin, Kirilenko, Malinovsky, Gromyko, Mikoyan, Suslov, Sidorovich and Grechko; negotiates June 19, 9:30 to 1 and 3 to 6, with a lunch given by the Yugoslavs between.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 41–42 (June 18–19). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 41–42 (2016). The secretaries'' record gives 6 p.m. for the reception of Tito, II, 42. Names: Brezhnev, Tito, Kosygin, Kirilenko, Malinovsky, Gromyko, Mikoyan, Suslov, Sidorovich, Grechko.'
-    tags: [name:brezhnev-leonid, name:tito-josip-broz, polity:ussr, polity:yu, name:kosygin-aleksei, name:kirilenko-andrei-p, name:malinovsky-rodion-y, name:gromyko-andrei, name:mikoyan-anastas, name:suslov-mikhail-a, name:grechko-andrei-a, ok:name-untagged]
+    tags: [name:brezhnev-leonid, name:tito-josip-broz, polity:ussr, polity:yu, name:kosygin-aleksei, name:kirilenko-andrei-p, name:malinovsky-rodion-y, name:gromyko-andrei, name:mikoyan-anastas, name:suslov-mikhail-a, name:grechko-andrei-a, ok:name-untagged, a:place:moscow]
     time_range:
       - 1965-06-18T11:00Z
       - 1965-06-18T13:00Z
@@ -5698,7 +5702,7 @@ entries:
         - 'w.kang-sheng-nianpu 368: 3'
         - 'w.kang-sheng-nianpu 368: ?'
         - 'via w.kang-sheng-nianpu 368 n.1813: 1, 2, 3'
-    tags: [name:zhou-enlai, name:chen-yi, polity:prc, polity:uar, name:cheng-siyuan, name:li-zongren, name:ping-jiesan, name:tong-xiaopeng, name:xu-bing, name:zhou-rongxin, a:polity:ch, a:place:zurich, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:kang-sheng]
+    tags: [name:zhou-enlai, name:chen-yi, polity:prc, polity:uar, name:cheng-siyuan, name:li-zongren, name:ping-jiesan, name:tong-xiaopeng, name:xu-bing, name:zhou-rongxin, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, a:polity:ch, a:place:zurich]
     variants:
       - unit: '1'
         witness: w.peng-zhen-nianpu-1902
@@ -5769,7 +5773,7 @@ entries:
       - cal.1965-06-18.china-leadership
     c: Flying over the Karakoram 喀喇昆仑山 on the way to Cairo, Chen Yi 陈毅 writes two *ci*, "Kalakunlunshan chuhang" 喀喇昆仑山初航 ("First flight over the Karakoram").
     n: '[[w.chen-yi-nianpu]], 1103. Made public: [[w.chen-yi-nianpu]], 1103 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi, ok:fields-place, a:place:cairo]
+    tags: [polity:prc, name:chen-yi, ok:fields-place, a:place:karakoram, a:place:cairo]
   - id: cal.1965-06-18.soviet-union
     when: June 18
     date: '1965-06-18'
@@ -5816,7 +5820,7 @@ entries:
     also: [japan, communist-parties-abroad]
     c: Kang Sheng 康生 receives and gives a dinner for "Qianchuan Qianci" 浅川谦次 and "Qiaoben Xingnan" 桥本幸男 of the Japanese Communist Party Central Committee's committee to translate the first three volumes of Mao's Selected Works into Japanese, come to China on the translation.
     n: '[[w.kang-sheng-nianpu]], 368. The words: 下午 (368). Check: the two Japanese names'' readings. To check: [[w.renmin-ribao]], June 19, 1965 (cited by [[w.kang-sheng-nianpu]], 368 n.1814). Names: Kang Sheng, Qianchuan Qianci, Qiaoben Xingnan.'
-    tags: [polity:prc, name:kang-sheng, name:qianchuan-qianci, name:qiaoben-xingnan]
+    tags: [polity:prc, name:kang-sheng, name:qianchuan-qianci, name:qiaoben-xingnan, a:polity:prc]
     time_range:
       - 1965-06-18T04:00Z
       - 1965-06-18T10:00Z
@@ -6018,7 +6022,7 @@ entries:
       c: 6b19e014
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1866: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:polity:np]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:polity:np, a:place:tibet]
   - id: cal.1965-06-19.china-leadership-9
     when: June 19
     date: '1965-06-19'
@@ -6099,7 +6103,7 @@ entries:
     thread: california
     c: Sacramento. The Legislature passes the budget, $4.18 billion as the *Chronicle* gives it, and adjourns, key issues unsettled; the budget is unbalanced and is squared by minor tax increases; Brown plans big cuts.
     n: '[[w.rarick-california-rising]], 316 and nn. 7, 8. To check: "Solons Okeh Budget, Quit; Brown Plans Big Slash," Sacramento Bee, June 19, 1965, 1 (cited by [[w.rarick-california-rising]], 316 n.7); "The Legislature Adjourns--Key Issues Unsettled" and "$4.18 Billion State Budget Is Adopted," San Francisco Chronicle, June 19, 1965, 1 (cited by [[w.rarick-california-rising]], 316 n.7). Names: Brown.'
-    tags: [state:ca, name:brown-edmund-g]
+    tags: [state:ca, name:brown-edmund-g, a:place:sacramento]
   - id: cal.1965-06-19.soviet-union-leadership
     when: June 19
     date: '1965-06-19'
@@ -6144,7 +6148,7 @@ entries:
     date: '1965-06-20'
     place: nyc
     thread: robert-kennedy
-    also: [press-and-broadcasting]
+    also: [press]
     c: The *New York Times Magazine*, Warren Weaver Jr., "Will the Real Robert Kennedy Stand Up?"
     n: '[[w.shesol-mutual-contempt]], 305. To check: *New York Times Magazine*, June 20, 1965, at 8–9 (cited by [[w.shesol-mutual-contempt]], 305). Names: Robert Kennedy.'
     src:
@@ -6275,7 +6279,7 @@ entries:
     also: [france]
     c: 'De Gaulle thanks Bourguiba by telegram for his wishes for June 18: France does not forget the Tunisians who fought beside her sons for their common liberty, and wishes the Tunisian people a happy future.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 20, 1965, telegram to Habib Bourguiba. Names: de Gaulle, Bourguiba. Check: the place.'
-    tags: [name:de-gaulle-charles, name:bourguiba-habib-ben-ali]
+    tags: [name:de-gaulle-charles, name:bourguiba-habib-ben-ali, a:polity:fr]
   - id: cal.1965-06-20.europe-and-the-alliance
     when: June 20
     date: '1965-06-20'
@@ -6293,7 +6297,7 @@ entries:
     also: [latin-america-dominican-republic, space]
     c: Humphrey, in Paris for the Air Show with two astronauts, meets de Gaulle for 80 minutes on U.S. policy in the Dominican Republic; Humphrey later calls it frank and friendly and says he reported it fully to Johnson.
     n: '[FRUS 1964–68, XII, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v12/d57) (and n.2; Humphrey''s account from the memorandum of Mar. 31, 1966). To check: the Paris embassy''s telegram of June 21, 1965, RG 59, Central Files, POL 7 US/HUMPHREY (cited by FRUS 1964–68, XII, doc. 57 n.2). Names: Humphrey, de Gaulle, Johnson.'
-    tags: [name:humphrey-hubert-h, name:de-gaulle-charles, name:johnson-lyndon-b]
+    tags: [name:humphrey-hubert-h, name:de-gaulle-charles, name:johnson-lyndon-b, a:place:paris, a:polity:do]
   - id: cal.1965-06-20.california
     when: June 20
     date: '1965-06-20'
@@ -6314,6 +6318,7 @@ entries:
     time: 1965-06-21T20:00Z
     place: washington
     thread: economy
+    also: [federal-taxes]
     c: 'Excise Tax Reduction Act signed, [79 Stat. 136](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg136.pdf): $1.75 billion off at midnight, $1.75 billion more Jan. 1, 1966;{1} $4.7 billion in all by 1969.{2} House, June 2, [401–6](https://voteview.com/rollcall/RH0890061);{3} Senate, June 15, [84–3](https://voteview.com/rollcall/RS0890116).{4}'
     n: 'Remarks at the Signing of the Excise Tax Reduction Bill, [1965 Pub. Papers 691](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=165) (June 21, 1965); The President''s Statement to the Cabinet Following Passage of the Excise Tax Reductions, [1965 Pub. Papers 686](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=160) (June 18, 1965). [111 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt9/pdf/GPO-CRECB-1965-pt9-6-2.pdf) (1965); [111 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt10/pdf/GPO-CRECB-1965-pt10-5-1.pdf) (1965). [[w.zelizer-taxing-america]], 250 (a $4.8 billion excise reduction enacted in mid-June, its cut in the same income brackets as the higher payroll tax easing "fiscal drag"). Check: Zelizer gives $4.8 billion (250). See [[cal.1965-05-17.economy]]. Check: the pages.'
     src:
@@ -6404,7 +6409,7 @@ entries:
     when: June 21
     date: '1965-06-21'
     thread: vietnam-support
-    also: [press-and-broadcasting]
+    also: [broadcasting, radio-and-television]
     c: 'McGeorge Bundy debates Hans Morgenthau on the war on CBS television, against Johnson''s wishes.{1} Bundy: Morgenthau "giving vent to his congenital pessimism."{2} Morgenthau: "I may have been dead wrong on Laos, but that doesn''t prove that I am dead wrong on Vietnam."{3}'
     n: '[Johnson and Bundy, 12:45 p.m., May 31, 1965](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-mcgeorge-bundy-may-31-1965-3), Conversation WH6505-34-7852 (Miller Center) (Johnson''s wishes). [[w.branch-at-canaans-edge]], 244; [[w.bird-color-of-truth]], 321 (the debate televised); [[w.bernstein-guns-or-butter]], 381 ("three weeks later"); [[w.gibbons-u-s-government-and]], III, 271; [[w.wells-war-within]], 32–33 (the CBS "dialogue" of June 21, Sevareid moderating); [[w.zaroulis-who-spoke-up]], 45–46 (the CBS broadcast, Sevareid moderating; Morgenthau''s "congenital pessimism"; Laos). Check: the network; Branch says "on national television." See [[cal.1965-05-15.students]]. Check: [[w.wells-war-within]] has the format arranged with CBS by Bundy and his aides (32–33). To check: CBS News Special Report, "Vietnam Dialogue: Mr. Bundy and the Professors," June 21, 1965, Thomson Papers, JFK Library (cited by [[w.bird-color-of-truth]], 321 n.48). Names: McGeorge Bundy, Johnson.'
     src:
@@ -6451,6 +6456,7 @@ entries:
     date: '1965-06-21'
     place: washington
     thread: economy
+    also: [federal-taxes]
     c: Ways and Means in executive session on H.R. 4750, the tax extended two years. No final action.
     n: 'Daily Digest, [111 Cong. Rec. D326](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=324); [111 Cong. Rec. D331](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=329); [111 Cong. Rec. D337](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=335); [111 Cong. Rec. D342](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=340). Check: the bill''s introduction and the day reported. See [[cal.1965-02-10.economy]].'
     src:
@@ -6485,7 +6491,7 @@ entries:
     also: [middle-east]
     c: Moscow. Brezhnev, with Kosygin and Gromyko, negotiates with the Shah of Iran, Mohammad Reza Pahlavi, in the Kremlin June 22, 9:30 to 2, and June 26, 10 to 1, and attends the reception for the Shah and the Empress in the Grand Kremlin Palace June 26, 1 to 2:30.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 42–45 (June 22–26; a word struck out and illegible on June 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 42–45 (2016). The secretaries'' record puts the first talks on June 22, II, 42. Names: Brezhnev, Pahlavi, Farah, Kosygin, Gromyko.'
-    tags: [name:brezhnev-leonid, name:pahlavi-mohammed-reza, polity:ussr, polity:ir, polity:dz, name:pahlavi-farah-diba, name:kosygin-aleksei, name:gromyko-andrei]
+    tags: [name:brezhnev-leonid, name:pahlavi-mohammed-reza, polity:ussr, polity:ir, polity:dz, name:pahlavi-farah-diba, name:kosygin-aleksei, name:gromyko-andrei, a:place:moscow, a:polity:ir]
     time_range:
       - 1965-06-22T06:30Z
       - 1965-06-22T11:00Z
@@ -6650,7 +6656,7 @@ entries:
     thread: alabama
     c: Birmingham tells Hoover that its Klan sources have found nothing to show that Shelton or those around him plan a trip to the West Coast; agents are to report any sign that the Klan knows where the informer now lives. Shelton was in Tuscaloosa, and Ralph Roton in Birmingham, as late as June 9.
     n: '[[w.fbi-liuzzo-file]], part 12, PDF pp. 4 and 6 (SAC Birmingham to Director, airtel, June 21; informer''s name struck). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Shelton, Roton, Hoover.'
-    tags: [name:shelton-robert-m, name:ralph-roton, name:hoover-j-edgar, ok:fields-place]
+    tags: [name:shelton-robert-m, name:ralph-roton, name:hoover-j-edgar, ok:fields-place, a:place:birmingham, a:place:tuscaloosa]
   - id: cal.1965-06-21.soviet-union-leadership-3
     when: June 21
     date: '1965-06-21'
@@ -6658,7 +6664,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev receives A. I. Smirnov (the Chita party secretary), Povaly and Gromyko and holds a commission with Suslov, Ponomarev, Andropov and Gromyko; speaks by telephone with Tolstikov (Leningrad), Kosygin, Gromyko, Stepakov and Semichastny; I. T. Novikov, Korniyets, V. S. Fedorov, Churayev and Masherov are reported to him, and he speaks with Savinkin and Kabkov.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 42 (June 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 42 (2016). Names: Brezhnev, A. I. Smirnov, Povaly, Gromyko, Suslov, Ponomarev, Andropov, Tolstikov, Kosygin, Stepakov, Semichastny, I. T. Novikov, Korniyets, V. S. Fedorov, Churayev, Masherov, Savinkin, Kabkov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:a-i-smirnov, name:povaly, name:gromyko-andrei, name:suslov-mikhail-a, name:ponomarev-boris-n, name:andropov-yuriy-vladimirovich, name:tolstikov, name:kosygin-aleksei, name:v-i-stepakov, name:semichastny, name:i-t-novikov, name:korniyets, name:v-s-fedorov, name:churaev, name:masherov, name:savinkin, name:ya-i-kabkov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:a-i-smirnov, name:povaly, name:gromyko-andrei, name:suslov-mikhail-a, name:ponomarev-boris-n, name:andropov-yuriy-vladimirovich, name:tolstikov, name:kosygin-aleksei, name:v-i-stepakov, name:semichastny, name:i-t-novikov, name:korniyets, name:v-s-fedorov, name:churaev, name:masherov, name:savinkin, name:ya-i-kabkov, vis:only:ussr, ok:fields-place, a:place:leningrad]
   - id: cal.1965-06-22.japan-and-korea
     when: June 22
     date: '1965-06-22'
@@ -6924,7 +6930,7 @@ entries:
     thread: civil-rights-the-executive
     c: The Birmingham office asks the Bureau and the Department whether to go ahead with revoking Wilkins's probation, on which the U.S. Attorney held back until the State's trial ended, lest it interfere with a retrial.
     n: '[[w.fbi-liuzzo-file]], part 9, PDF pp. 66–67 (SAC Birmingham to Director, airtel, June 22: Wilkins was released on a $500 bond on a probation violator''s warrant). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Wilkins.'
-    tags: [name:wilkins-collie-leroy-jr, state:al]
+    tags: [name:wilkins-collie-leroy-jr, state:al, a:place:birmingham]
   - id: cal.1965-06-22.california
     when: June 22
     date: '1965-06-22'
@@ -6952,7 +6958,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Telephoned Brezhnev: Mikoyan, Kosygin, Semichastny, Ponomarev, Gromyko, N. G. Ignatov and Kirilenko (Sverdlovsk), with all of whom he speaks, Masherov (Minsk), N. F. Ignatov (Orel), Muravyeva, Korniyets, Alekseyevsky, V. S. Fedorov, Kholostyakov, Klimushev, N. G. Rodionov and others.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 43 (June 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 43 (2016). Names: Brezhnev, Mikoyan, Kosygin, Semichastny, Ponomarev, Gromyko, N. G. Ignatov, Kirilenko, Masherov, N. F. Ignatov, Muravyeva, Korniyets, Alekseyevsky, V. S. Fedorov, Kholostyakov, Klimushev, N. G. Rodionov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:semichastny, name:ponomarev-boris-n, name:gromyko-andrei, name:ignatov-nikolai-g, name:kirilenko-andrei-p, name:masherov, name:n-f-ignatov, name:muravyeva, name:korniyets, name:alekseevsky, name:v-s-fedorov, name:kholostyakov, name:v-ya-klimushev, name:n-g-rodionov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:semichastny, name:ponomarev-boris-n, name:gromyko-andrei, name:ignatov-nikolai-g, name:kirilenko-andrei-p, name:masherov, name:n-f-ignatov, name:muravyeva, name:korniyets, name:alekseevsky, name:v-s-fedorov, name:kholostyakov, name:v-ya-klimushev, name:n-g-rodionov, vis:only:ussr, ok:fields-place, a:place:sverdlovsk, a:place:minsk]
   - id: cal.1965-06-23.robert-kennedy
     when: June 23
     date: '1965-06-23'
@@ -6984,6 +6990,7 @@ entries:
     date: '1965-06-23'
     place: albany
     thread: state-and-city-finance
+    also: [new-york]
     c: Albany, N.Y. The Assembly passes Wagner's fiscal bills for the city's budget of 1965–66, among them leave to borrow against future revenue to meet current expenses. Check the measures and the sums.
     n: '[*New York Times*, June 23, 1965](https://www.nytimes.com/1965/06/23/archives/assembly-passes-city-fiscal-bills-session-near-end-wagner-package.html). To check: [[w.morris-cost-of-good-intentions]]; [[w.shefter-political-crisis-fiscal-crisis]]. Names: Wagner.'
     tags: [state:ny, city:nyc, name:wagner-robert-f-jr, a:place:albany]
@@ -7307,7 +7314,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev receives Ustinov, Kolomiets and Malin and speaks by telephone with Kosygin, Georgadze, Shkolnikov, Kirilenko, Mikoyan, Yepishev, V. N. Novikov, Alekseyevsky, Tolkunov, Ponomarev, Kapitonov, Stepakov and Rumyantsev; Shelest telephones from Kharkov; Panyushkin speaks with him, and Rudenko and A. M. Markov telephone. A special event at 7 p.m.; Rasulov is given 9 a.m. on June 24.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 43–44 (June 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 43–44 (2016). Names: Brezhnev, Ustinov, Kolomiets, Malin, Kosygin, Georgadze, Shkolnikov, Kirilenko, Mikoyan, Yepishev, V. N. Novikov, Alekseyevsky, Tolkunov, Ponomarev, Kapitonov, Stepakov, Rumyantsev, Shelest, Panyushkin, Rudenko, A. M. Markov, Rasulov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:kolomiets, name:v-n-malin, name:kosygin-aleksei, name:georgadze, name:shkolnikov, name:kirilenko-andrei-p, name:mikoyan-anastas, name:yepishev-a-a, name:v-n-novikov, name:alekseevsky, name:l-n-tolkunov, name:ponomarev-boris-n, name:kapitonov, name:v-i-stepakov, name:a-m-rumyantsev, name:shelest-petro-y, name:panyushkin, name:rudenko, name:a-m-markov, name:rasulov, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:ustinov-dmitriy-f, name:kolomiets, name:v-n-malin, name:kosygin-aleksei, name:georgadze, name:shkolnikov, name:kirilenko-andrei-p, name:mikoyan-anastas, name:yepishev-a-a, name:v-n-novikov, name:alekseevsky, name:l-n-tolkunov, name:ponomarev-boris-n, name:kapitonov, name:v-i-stepakov, name:a-m-rumyantsev, name:shelest-petro-y, name:panyushkin, name:rudenko, name:a-m-markov, name:rasulov, vis:only:ussr, ok:fields-place, a:place:kharkov]
     time_zone: Europe/Moscow
   - id: cal.1965-06-23.soviet-union-leadership-2
     when: June 23
@@ -7330,7 +7337,7 @@ entries:
       rows:
         - 'w.kang-sheng-nianpu 368: all'
         - 'via w.kang-sheng-nianpu 368 n.1819: all'
-    tags: [polity:prc, name:kang-sheng, name:lippe-just]
+    tags: [polity:prc, name:kang-sheng, name:lippe-just, a:polity:prc]
     time_range:
       - 1965-06-23T04:00Z
       - 1965-06-23T10:00Z
@@ -7340,7 +7347,7 @@ entries:
     when: June 24
     date: '1965-06-24'
     thread: mayors
-    also: [elections-1965, conservative-movement]
+    also: [elections-1965, conservative-movement, new-york]
     c: Buckley announces for mayor of New York, the Conservative Party's candidate, against Lindsay.{1} Check the date.{2}
     n: '[[w.kabaservice-rule-and-ruin]], 151 (his first press conference, late in June: votes expected, "Conservatively speaking, one"; elected, he would "Demand a recount"). To check: [[w.buckley-unmaking-of-a-mayor]]; [[w.tanenhaus-buckley]]; [[w.mahoney-actions-speak-louder]]; [[w.cannato-ungovernable-city]]; Murray Kempton, "Nice Place to Visit," *New York World-Telegram & Sun*, June 25, 1965 (cited by [[w.kabaservice-rule-and-ruin]], 151 n.128). See [[cal.1965-06-10.states-and-cities]]. Names: Buckley, Lindsay.'
     src:
@@ -7749,6 +7756,7 @@ entries:
     also: [france]
     c: South Vietnam breaks diplomatic relations with France.
     n: '[[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 24, 1965.'
+    tags: [a:polity:rvn, a:polity:fr]
     aliases: [cal.1965-06-24.vietnam-diplomacy-2]
   - id: cal.1965-06-24.france
     when: June 24
@@ -7822,7 +7830,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d6: 1, 2'
         - 'w.zhai-china-and-the-vietnam 161: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 36: 1'
-    tags: [a:place:peking, a:place:london, a:place:geneva, a:place:moscow]
+    tags: [a:place:peking, a:place:london, a:place:moscow]
     time_range:
       - 1965-06-25T01:00Z
       - 1965-06-25T09:00Z
@@ -8063,7 +8071,7 @@ entries:
       - cal.1965-06-22.civil-rights-the-executive
     c: 'Headquarters answers Birmingham''s question of June 22: revoking Wilkins''s probation is wholly for the U.S. Attorney and the Department; the Bureau cannot say whether to begin it.'
     n: '[[w.fbi-liuzzo-file]], part 9, PDF pp. 64–65 (Director to SAC Birmingham, airtel, June 25: the probation was for a National Firearms Act violation; retrial expected in September). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Wilkins.'
-    tags: [name:wilkins-collie-leroy-jr]
+    tags: [name:wilkins-collie-leroy-jr, a:place:birmingham]
   - id: cal.1965-06-25.civil-rights-the-executive-2
     when: June 25
     date: '1965-06-25'
@@ -8073,7 +8081,7 @@ entries:
     thread: civil-rights-the-executive
     c: 'The Mobile office sends headquarters two photographs: one of Murphy with Creel, the other of Murphy with Eaton, Wilkins, Eugene Thomas and Creel.'
     n: '[[w.fbi-liuzzo-file]], part 9, PDF pp. 61–63 (SAC Mobile to Director, memorandum, June 25, with the photographs). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Murphy, Creel, Eaton, Wilkins, Eugene Thomas. Check: when the photographs were taken.'
-    tags: [name:matt-h-murphy-jr, name:creel-robert-c, name:william-orville-eaton, name:wilkins-collie-leroy-jr, name:eugene-thomas]
+    tags: [name:matt-h-murphy-jr, name:creel-robert-c, name:william-orville-eaton, name:wilkins-collie-leroy-jr, name:eugene-thomas, a:place:mobile]
   - id: cal.1965-06-25.soviet-union-leadership
     when: June 25
     date: '1965-06-25'
@@ -8081,7 +8089,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev receives Povaly, A. I. Alekseyev (ambassador to Cuba), Yegorychev, Andropov and I. T. Novikov (to see him another day); then a delegation back from the GDR, Gusev, Florent'yev, P. L. Smirnov and others, with Polyansky, from 4 to 5; a special event at 6:30.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 44 (June 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 44 (2016). Names: Brezhnev, Povaly, A. I. Alekseyev, Yegorychev, Andropov, I. T. Novikov, Gusev, Florent''yev, P. L. Smirnov, Polyansky.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:povaly, name:alekseyev-aleksandr-i, name:egorychev, name:andropov-yuriy-vladimirovich, name:i-t-novikov, name:gusev, name:l-ya-florentyev, name:p-l-smirnov, name:polyansky-dmitri-s, vis:only:ussr]
+    tags: [polity:ussr, name:brezhnev-leonid, name:povaly, name:alekseyev-aleksandr-i, name:egorychev, name:andropov-yuriy-vladimirovich, name:i-t-novikov, name:gusev, name:l-ya-florentyev, name:p-l-smirnov, name:polyansky-dmitri-s, vis:only:ussr, a:polity:cu]
     time_range:
       - 1965-06-25T13:00Z
       - 1965-06-25T15:30Z
@@ -8092,7 +8100,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Suslov, Voronov (Gagra), Podgorny (Yalta) and L. N. Yefremov (Stavropol). Telephoned him: Goryachev (Novosibirsk), Korniyets, Kirichenko, Dymshits, Kolomiets, Krestyaninov and Loginov (reported), Gromyko and Atambayev.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 44 (June 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 44 (2016). Names: Brezhnev, Suslov, Voronov, Podgorny, L. N. Yefremov, Goryachev, Korniyets, Kirichenko, Dymshits, Kolomiets, Krestyaninov, Loginov, Gromyko, Atambayev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:voronov-gennady-i, name:podgorny-nikolai-v, name:l-n-yefremov, name:goryachev, name:korniyets, name:kirichenko-aleksei-i, name:dymshits-veniamin-e, name:kolomiets, name:krestyaninov, name:ye-f-loginov, name:gromyko-andrei, name:u-d-atambayev, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:voronov-gennady-i, name:podgorny-nikolai-v, name:l-n-yefremov, name:goryachev, name:korniyets, name:kirichenko-aleksei-i, name:dymshits-veniamin-e, name:kolomiets, name:krestyaninov, name:ye-f-loginov, name:gromyko-andrei, name:u-d-atambayev, vis:only:ussr, ok:fields-place, a:place:gagra, a:place:yalta, a:place:stavropol, a:place:novosibirsk]
   - id: cal.1965-06-25.soviet-union-leadership-3
     when: June 25
     date: '1965-06-25'
@@ -8360,6 +8368,7 @@ entries:
       - cal.1965-04-08.latin-america-peru
     c: Lima. A provisional agreement on US assistance to the Special Police Emergency Unit is signed.
     n: '[FRUS 1964–68, XXXI, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v31/d471) (editorial note). Made public: FRUS 1964–68, XXXI (2004).'
+    tags: [a:place:lima]
   - id: cal.1965-06-26.soviet-union-leadership
     when: June 26
     date: '1965-06-26'
@@ -8375,7 +8384,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Telephoned Brezhnev: Suslov, Rudakov, Andropov, Rudnev, Gromyko and Dymshits (he speaks with them), Kirilenko (from Omsk), Kunayev (from Alma-Ata), Atambayev (East Kazakhstan), Petukhov (from Kirov), Kolomiets, Krestyaninov and others, Ustinov and Bakharev.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 45 (June 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 45 (2016). Names: Brezhnev, Suslov, Rudakov, Andropov, Rudnev, Gromyko, Dymshits, Kirilenko, Kunayev, Atambayev, Petukhov, Kolomiets, Krestyaninov, Ustinov, Bakharev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:a-p-rudakov, name:andropov-yuriy-vladimirovich, name:rudnev, name:gromyko-andrei, name:dymshits-veniamin-e, name:kirilenko-andrei-p, name:kunaev, name:u-d-atambayev, name:petukhov, name:kolomiets, name:krestyaninov, name:ustinov-dmitriy-f, name:bakharev, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:a-p-rudakov, name:andropov-yuriy-vladimirovich, name:rudnev, name:gromyko-andrei, name:dymshits-veniamin-e, name:kirilenko-andrei-p, name:kunaev, name:u-d-atambayev, name:petukhov, name:kolomiets, name:krestyaninov, name:ustinov-dmitriy-f, name:bakharev, vis:only:ussr, ok:fields-place, a:place:omsk, a:place:alma-ata, a:place:kazakhstan]
   - id: cal.1965-06-27.opinion
     when: June 27
     date: '1965-06-27'
@@ -8912,7 +8921,7 @@ entries:
       - cal.1965-06-28.africa-2
     c: De Gaulle tells Foccart that Houphouët-Boigny, speaking he said for many of his OCAM peers, pressed him to resume relations with Nigeria; he answered that, despite how Nigeria broke them, the question could be examined out of regard for them, by a Nigerian note through Côte d'Ivoire, a French reply in principle favorable and a Nigerian minister's visit to Paris.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 28, 1965, note for Jacques Foccart. The order: after [[cal.1965-06-28.africa-2]], the note reports what Houphouët-Boigny asked, on the day the chronology gives their talk. Names: de Gaulle, Foccart, Houphouët-Boigny. Check: the place.'
-    tags: [name:de-gaulle-charles, name:jacques-foccart, name:houphouet-boigny-felix]
+    tags: [name:de-gaulle-charles, name:jacques-foccart, name:houphouet-boigny-felix, a:polity:ng, a:place:paris]
   - id: cal.1965-06-28.africa-2
     when: June 28
     date: '1965-06-28'
@@ -8930,7 +8939,7 @@ entries:
     also: [alabama]
     c: St. John Barrett of the Civil Rights Division says Mr. Liuzzo has written the White House asking for his wife's wedding ring and other things back and compensation for the car, which Alabama holds as evidence; the Department will write the state and send claim forms. On the memorandum Hoover writes that Liuzzo "seems more interested in cash rather than in grief over his wife's death."
     n: '[[w.fbi-liuzzo-file]], part 9, PDF pp. 68–69 (Rosen to Belmont, memorandum, June 28; the remark signed "H"). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: Anthony Liuzzo, Barrett, Hoover, Liuzzo. Check: the hand, signed "H".'
-    tags: [name:anthony-j-liuzzo, name:st-john-barrett, name:hoover-j-edgar, name:liuzzo-viola]
+    tags: [name:anthony-j-liuzzo, name:st-john-barrett, name:hoover-j-edgar, name:liuzzo-viola, a:place:alabama]
   - id: cal.1965-06-28.soviet-union-leadership
     when: June 28
     date: '1965-06-28'
@@ -8948,7 +8957,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev speaks by telephone with Mikoyan, Kosygin, Gromyko, Semichastny, Grechko, Kirilenko, I. T. Novikov, Ustinov, Shelepin, Petukhov (Kirov), Goryachev (Novosibirsk), Solomentsev (Rostov), Vorobyev (Krasnodar), Krestyaninov, Goryunov, Andropov and others; Atambayev, Kholostyakov, Kunayev and Churayev are reported.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 45 (June 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 45 (2016). Names: Brezhnev, Mikoyan, Kosygin, Gromyko, Semichastny, Grechko, Kirilenko, I. T. Novikov, Ustinov, Shelepin, Petukhov, Goryachev, Solomentsev, Vorobyev, Krestyaninov, Goryunov, Andropov, Atambayev, Kholostyakov, Kunayev, Churayev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:gromyko-andrei, name:semichastny, name:grechko-andrei-a, name:kirilenko-andrei-p, name:i-t-novikov, name:ustinov-dmitriy-f, name:shelepin-aleksandr-n, name:petukhov, name:goryachev, name:solomentsev, name:vorobyev, name:krestyaninov, name:goryunov, name:andropov-yuriy-vladimirovich, name:u-d-atambayev, name:kholostyakov, name:kunaev, name:churaev, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:gromyko-andrei, name:semichastny, name:grechko-andrei-a, name:kirilenko-andrei-p, name:i-t-novikov, name:ustinov-dmitriy-f, name:shelepin-aleksandr-n, name:petukhov, name:goryachev, name:solomentsev, name:vorobyev, name:krestyaninov, name:goryunov, name:andropov-yuriy-vladimirovich, name:u-d-atambayev, name:kholostyakov, name:kunaev, name:churaev, vis:only:ussr, ok:fields-place, a:place:novosibirsk, a:place:rostov, a:place:krasnodar]
   - id: cal.1965-06-28.soviet-union-leadership-3
     when: June 28
     date: '1965-06-28'
@@ -9052,7 +9061,7 @@ entries:
     also: [comecon, yugoslavia]
     c: Moscow. Brezhnev negotiates with Tito June 29, 10 to 1, and is at the reception for him at the Sovetskaya hotel, 5:30 to 8; June 30 receives him 10 to 11 in the Central Committee's new hall, is at the award of jubilee medals to Tito and Jovanka Broz at 1:05, the Soviet–Yugoslav friendship rally 2 to 4:30, the signing of the joint communiqué at 5:20 and the reception 5:30 to 7; sees Tito off at Vnukovo July 1, 9:40 to 10:30.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 46–47 (June 29–July 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 46–47 (2016). Names: Brezhnev, Tito, Jovanka Broz.'
-    tags: [name:brezhnev-leonid, name:tito-josip-broz, polity:ussr, polity:yu, name:jovanka-broz, ok:fields-place]
+    tags: [name:brezhnev-leonid, name:tito-josip-broz, polity:ussr, polity:yu, name:jovanka-broz, ok:fields-place, a:place:moscow, a:place:vnukovo]
     time_range:
       - 1965-06-29T07:00Z
       - 1965-06-29T10:00Z
@@ -9062,6 +9071,7 @@ entries:
     date: '1965-06-29'
     place: hanoi
     thread: vietnam-hanoi
+    also: [grains-rice]
     c: 'The Secretariat''s instruction no. 101-CT/TW on food: the winter-spring rice crop good, quotas met and passed in many provinces; some localities, in their food balances, deduct sums at will, against the Prime Minister''s instruction.'
     n: '*Chỉ thị của Ban Bí thư số 101-CT/TW về việc tăng cường lãnh đạo công tác lương thực hiện nay*, signed for the Secretariat by Phạm Hùng. [[w.van-kien-dang-toan]], XXVI, 218–21. Made public: 2003.'
     tags: [polity:drv, vis:only:drv]
@@ -9239,7 +9249,7 @@ entries:
     also: [france, cameroon]
     c: De Gaulle's talks at the Élysée in turn with Presidents Nyerere of Tanzania, Ahidjo of Cameroon and Dacko of the Central African Republic.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 29, 1965. Names: de Gaulle, Nyerere, Dacko. Check: the place. Check: which Ahidjo.'
-    tags: [name:de-gaulle-charles, name:nyerere-julius-k, name:david-dacko]
+    tags: [name:de-gaulle-charles, name:nyerere-julius-k, name:david-dacko, a:polity:tz, a:polity:cm, a:polity:cf]
   - id: cal.1965-06-29.soviet-union-leadership-2
     when: June 29
     date: '1965-06-29'
@@ -9257,7 +9267,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev speaks by telephone with Malinovsky, Gromyko, Mazurov (Yalta) and Kunayev. Telephoned him: V. I. Kozlov, Mzhavanadze, Kirilenko, Panyushkin, Kokarev, Kholostyakov, Solomentsev (from Rostov), Denisov, Malin, Ponomarev, Korneichuk, Churayev, Ustinov, Mikoyan and Kosygin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 46 (June 29). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 46 (2016). Names: Brezhnev, Malinovsky, Gromyko, Mazurov, Kunayev, V. I. Kozlov, Mzhavanadze, Kirilenko, Panyushkin, Kokarev, Kholostyakov, Solomentsev, Denisov, Malin, Ponomarev, Korneichuk, Churayev, Ustinov, Mikoyan, Kosygin.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:malinovsky-rodion-y, name:gromyko-andrei, name:mazurov-kirill-t, name:kunaev, name:v-i-kozlov, name:mzhavanadze, name:kirilenko-andrei-p, name:panyushkin, name:kokarev, name:kholostyakov, name:solomentsev, name:denisov, name:v-n-malin, name:ponomarev-boris-n, name:aleksandr-korneychuk, name:churaev, name:ustinov-dmitriy-f, name:mikoyan-anastas, name:kosygin-aleksei, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:malinovsky-rodion-y, name:gromyko-andrei, name:mazurov-kirill-t, name:kunaev, name:v-i-kozlov, name:mzhavanadze, name:kirilenko-andrei-p, name:panyushkin, name:kokarev, name:kholostyakov, name:solomentsev, name:denisov, name:v-n-malin, name:ponomarev-boris-n, name:aleksandr-korneychuk, name:churaev, name:ustinov-dmitriy-f, name:mikoyan-anastas, name:kosygin-aleksei, vis:only:ussr, ok:fields-place, a:place:yalta, a:place:rostov]
   - id: cal.1965-06-29.intelligence
     when: June 29
     date: '1965-06-29'
@@ -9297,7 +9307,7 @@ entries:
     also: [pakistan]
     c: 'India and Pakistan sign, at New Delhi and Karachi, the agreement ending the fighting in the Rann of Kutch, through Britain''s good offices: a cease-fire, troops withdrawn, the boundary to arbitration. Johnson congratulates Wilson. The same day Washington asks the World Bank to put off the July meeting of Pakistan''s aid consortium; military deliveries to both held up.'
     n: 'FRUS 1964–68, XXV, docs. [137](https://history.state.gov/historicaldocuments/frus1964-68v25/d137), [138](https://history.state.gov/historicaldocuments/frus1964-68v25/d138), [139](https://history.state.gov/historicaldocuments/frus1964-68v25/d139). To check: [[w.mcmahon-cold-war-on-the]]. See [[cal.1964-05-27.india-and-china]]. Names: Johnson, Wilson.'
-    tags: [name:johnson-lyndon-b, name:wilson-harold, a:polity:in, a:polity:pk, a:place:new-delhi, a:place:karachi, a:polity:uk]
+    tags: [name:johnson-lyndon-b, name:wilson-harold, a:polity:in, a:polity:pk, a:place:new-delhi, a:place:karachi, a:place:kutch, a:polity:uk, a:place:washington]
     short: the Rann of Kutch agreement
   - id: cal.1965-06.crime-and-hijacking-ny
     when: June
@@ -9371,6 +9381,7 @@ entries:
     when: June 30
     date: '1965-06-30'
     thread: state-and-city-finance
+    also: [state-and-local-taxes]
     c: Fiscal 1965 closes in forty-seven States. The fifty State governments' taxes for the year $26.1 billion, $135.61 a head; federal aid $9.9 billion; long-term debt $26.2 billion (Census).
     n: 'Census, [*Compendium of State Government Finances in 1965*](https://www2.census.gov/programs-surveys/gov-finances/datasets/historical/1900-1992%20State%20Government%20Finance.zip) (GF-No. 4, 1966), tables 3, 4, 6, 7, 8, 12, 20. To check: [[w.bureau-data-base-on-historical]]; [[w.bureau-data-base-on-historical-2010]]. See [[cal.1960-06-30.state-and-city-finance-us]].'
     tags: [statefin:1965]
@@ -9914,7 +9925,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 371: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 371 n.152c: all'
-    tags: [polity:prc, polity:uar, name:zhou-enlai, name:nasser-gamal-abdel, vis:only:prc+uar, a:place:cairo, a:polity:prc]
+    tags: [polity:prc, polity:uar, name:zhou-enlai, name:nasser-gamal-abdel, vis:only:prc+uar, a:place:cairo, a:place:peking, a:polity:prc]
   - id: cal.1965-06.china-leadership-3
     when: June
     date: 1965-06
@@ -9980,7 +9991,7 @@ entries:
     also: [vietnam-operations]
     c: Phú Bổn. June 30 a task force of two paratroop battalions (1st and 5th) and the 2d Battalion of the 40th Regiment, 22d Division, comes up from Cheo Reo to relieve the Central Highlands posts; Regiment 2 ambushes it about 10 km from Cheo Reo and fights until dark; 1 a.m., July 1, it attacks the pocket and after an hour finishes it.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 431. The time is the attack''s, "1 giờ đêm ngày 1-7" (III, 431); the history does not say whose clock, Saigon''s or Hanoi''s: the range covers both. The ambush of June 30 has no hour. Check: the result is cut off at III, 431.'
-    tags: [polity:drv, a:place:cheo-reo]
+    tags: [polity:drv, a:place:cheo-reo, a:place:central-highlands]
     time_zone: Asia/Ho_Chi_Minh
     time_range:
       - 1965-06-30T17:00Z
@@ -10002,7 +10013,7 @@ entries:
     also: [vietnam-operations]
     c: Central Highlands. In early June part of Regiment 12 raids the Ea Nu strongpoint, beats the relief and cuts Route 7 from Mlá to Ea Nu; the rest of the regiment fights on Route 19 and cuts it from Măng Giang to An Khê.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 431. Check: the day; the place.'
-    tags: [polity:drv, ok:fields-place, a:place:an-khe]
+    tags: [polity:drv, ok:fields-place, a:place:central-highlands, a:place:an-khe]
   - id: cal.1965-06.vietnam-hanoi-2
     when: June
     date: 1965-06
@@ -10010,7 +10021,7 @@ entries:
     also: [vietnam-operations]
     c: Central Highlands. In June Regiment 10 goes deep on Route 21, stops the supply convoy of Saigon's II Corps, destroys the escort company and takes or burns over 100 tons of rice, by the history's count. Routes 19, 7 and 21 are cut at the same time.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 431. Check: the day; the place.'
-    tags: [polity:drv, ok:fields-place, a:place:saigon]
+    tags: [polity:drv, ok:fields-place, a:place:central-highlands, a:place:saigon]
   - id: cal.1965-06.vietnam-hanoi-3
     when: June
     date: 1965-06
@@ -10051,7 +10062,7 @@ entries:
     when: June
     date: 1965-06
     thread: middle-east
-    also: [soviet-union]
+    also: [soviet-union, grains]
     c: A shipment of wheat bound for Odessa is diverted to Alexandria.
     n: '[[w.friedman-shadow-cold-war]], 133–34. To check: Ferris, “Egypt, the Cold War, and the Civil War in Yemen, 1962–1966,” 207–8 (cited by [[w.friedman-shadow-cold-war]], 134 n.151).'
     src:
@@ -10197,7 +10208,7 @@ entries:
     also: [space, alabama]
     c: 'Before Wallace''s visit: von Braun, watching a push in the legislature for a George Wallace Space Museum at Huntsville; to Webb, secretly recorded in von Braun''s office, "perfectly plain that this is not just NASA, but also the government." Webb: call the Army commander next door; the Secretary of the Army is in on it and agrees Wallace makes no move without meeting Webb. Von Braun: Wallace may cancel if he knows Webb will meet him "in the schoolhouse door." Wallace meanwhile speaks at length on the "Communist conspiracy" behind civil rights.'
     n: '[Steven Moss and Richard Paul, "Wernher von Braun''s Record on Civil Rights," PBS, *American Experience*](https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-von-braun-record-on-civil-rights) (May 11, 2019). To check: von Braun''s office recording (cited by the PBS article). Names: von Braun, Webb, Wallace. Check: the days of the conversation and of the speech.'
-    tags: [name:von-braun-wernher, name:webb-james-e, name:wallace-george-c, state:al, city:huntsville]
+    tags: [name:von-braun-wernher, name:webb-james-e, name:wallace-george-c, state:al, city:huntsville, a:place:huntsville]
   - id: cal.1965-06.britain
     when: June
     date: 1965-06
@@ -10205,6 +10216,7 @@ entries:
     also: [testing]
     c: The United States proposes that the renewed civil atomic agreement provide for IAEA safeguards on any material transferred. Britain agrees for enriched uranium bought for its civil power program under a new agreement, reserving its position on Euratom safeguards should it join Euratom; for highly enriched uranium for civil research the two cannot agree, Britain's civil and military programs being mixed.
     n: 'Editorial Note, [FRUS 1964–68, XI, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v11/d133). Made public: FRUS 1964–68, XI (1997). To check: Department of State, Central Files, AE 4 UK-US (cited by FRUS 1964–68, XI, doc. 133). Check: the day of Britain''s answer.'
+    tags: [a:polity:us, a:polity:uk]
   - id: cal.1965-06.space
     when: June
     date: 1965-06
@@ -10218,13 +10230,14 @@ entries:
     thread: trade
     c: GATT's contracting parties, by decision, extend the U.S. waiver under Article XXV to June 30, 1966, the United States to report on the negotiations.
     n: '[FRUS 1964–68, VIII, doc. 313](https://history.state.gov/historicaldocuments/frus1964-68v08/d313) (nn.1–2; the decision''s text in *Basic Instruments and Selected Documents*, 14th Supplement, 43). To check: *Basic Instruments and Selected Documents*, Fourteenth Supplement (Geneva, July 1966), 43 (cited by FRUS 1964–68, VIII, doc. 313 n.2). Check: the place.'
+    tags: [a:polity:us]
   - id: cal.1965-06.africa-algeria-morocco
     when: June
     date: 1965-06
     thread: africa-algeria-morocco
     c: The Ninth World Festival of Youth and Students, due at Algiers, is not held after the army removes Ben Bella.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 130 (the editors'' n.131). Names: Ben Bella.'
-    tags: [name:ben-bella-ahmed, polity:ussr, ok:polity-tag]
+    tags: [name:ben-bella-ahmed, polity:ussr, ok:polity-tag, a:place:algiers]
   - id: cal.1965-06-30.indonesia
     when: June 30
     date: '1965-06-30'
@@ -10233,7 +10246,7 @@ entries:
     also: [soviet-union]
     c: The Presidium resolves on the Indonesian party delegation's visit to the Soviet Union (July 7–31).
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 123 (the editors'' n.78). Made public: 2016. Check: the place.'
-    tags: [polity:ussr, vis:only:ussr]
+    tags: [polity:ussr, vis:only:ussr, a:polity:ussr]
   - id: cal.1965-06-30.alabama
     when: June 30
     date: '1965-06-30'
@@ -10241,7 +10254,7 @@ entries:
     thread: alabama
     c: Birmingham. Murphy files a notice to take Rowe's deposition on July 8 in his suit, addressed to Paul Johnston, Rowe's attorney.
     n: '[[w.fbi-liuzzo-file]], part 9, PDF pp. 74–76 (Birmingham to Director, airtel, July 2; Director to Civil Rights Division, July 7; the notice, filed June 30 in the Tenth Judicial Circuit). Names: Murphy, Rowe, Johnston. Check: the notice is dated June 29 by the memorandum of July 7.'
-    tags: [name:matt-h-murphy-jr, name:gary-thomas-rowe-jr, name:paul-johnston, state:al]
+    tags: [name:matt-h-murphy-jr, name:gary-thomas-rowe-jr, name:paul-johnston, state:al, a:place:birmingham]
   - id: cal.1965-06-30.soviet-union-leadership
     when: June 30
     date: '1965-06-30'
@@ -10249,7 +10262,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev receives Trapeznikov, Malinovsky, Denisov, Chernyayev, V. I. Kozlov, Kokarev and Georgiyev during the day; speaks by telephone with Polyansky, Kirilenko, Andropov, Mzhavanadze (Tbilisi), Gromyko, I. T. Novikov, Slavsky, Pysin and others. Telephoned him (reported): Panyushkin, Biryukov, N. G. Ignatov (Yalta), Andropov, Abrasimov and Korneichuk.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 46 (June 30). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 46 (2016). Names: Brezhnev, Trapeznikov, Malinovsky, Denisov, Chernyayev, V. I. Kozlov, Kokarev, Georgiyev, Polyansky, Kirilenko, Andropov, Mzhavanadze, Gromyko, I. T. Novikov, Slavsky, Pysin, Panyushkin, Biryukov, N. G. Ignatov, Abrasimov, Korneichuk.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:s-p-trapeznikov, name:malinovsky-rodion-y, name:denisov, name:chernyayev, name:v-i-kozlov, name:kokarev, name:georgiyev, name:polyansky-dmitri-s, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:mzhavanadze, name:gromyko-andrei, name:i-t-novikov, name:slavsky, name:pysin-konstantin-g, name:panyushkin, name:a-e-biryukov, name:ignatov-nikolai-g, name:abrasimov-pyotr-a, name:aleksandr-korneychuk, vis:only:ussr, ok:fields-place]
+    tags: [polity:ussr, name:brezhnev-leonid, name:s-p-trapeznikov, name:malinovsky-rodion-y, name:denisov, name:chernyayev, name:v-i-kozlov, name:kokarev, name:georgiyev, name:polyansky-dmitri-s, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:mzhavanadze, name:gromyko-andrei, name:i-t-novikov, name:slavsky, name:pysin-konstantin-g, name:panyushkin, name:a-e-biryukov, name:ignatov-nikolai-g, name:abrasimov-pyotr-a, name:aleksandr-korneychuk, vis:only:ussr, ok:fields-place, a:place:tbilisi, a:place:yalta]
   - id: cal.1965-06.china-propaganda
     when: June
     date: 1965-06
@@ -10288,4 +10301,4 @@ entries:
     thread: california
     c: 'Sacramento. The Democratic feud goes public in the budget fight: Unruh accuses Brown of "blackmail," Brown accuses Unruh of "fiscal irresponsibility," Senator George Miller speaks of the "alleged leadership of the Assembly" and accuses it of lying; the *Sacramento Bee* calls the session "nightmarish."'
     n: '[[w.rarick-california-rising]], 316 and nn. 7, 8. Names: Unruh, Brown, Miller.'
-    tags: [state:ca, name:unruh-jesse-m, name:brown-edmund-g, name:george-miller-jr]
+    tags: [state:ca, name:unruh-jesse-m, name:brown-edmund-g, name:george-miller-jr, a:place:sacramento]

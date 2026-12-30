@@ -379,7 +379,7 @@ def where(series, lst, e):
                 put(tagged, r)
         elif ns == "province" and (k in prov or k in _vn_units()):   # a province of Vietnam has no page (STYLE 7)
             tagged["province"].add(k)
-        elif g.startswith("a:place:"):
+        elif g.startswith(("a:place:", "i:place:")):          # named, or implied or addressed (about.py, STYLE 6)
             r = places.get(g[8:])
             if r is None:
                 continue
@@ -391,7 +391,7 @@ def where(series, lst, e):
             put(tagged, r, city=False)
             if r.get("kind") not in ("state", "region"):
                 named.add(r["key"])
-        elif g.startswith("a:polity:"):
+        elif g.startswith(("a:polity:", "i:polity:")):
             named_nations |= set(_with_parents(_fold(g[9:]), date))
     tagged["city"] |= named
     held = []                       # the city and place tags whose nations a date changes: by the date, not the register

@@ -15,6 +15,7 @@
 # 6. A calendar entry that tells a signing by the bill's number alone gets the page of the law it became: "S. 1358, [74
 #    Stat. 219](…), a headquarters site" (the owner, Dec. 23, 2026). The bill is looked up in its own Congress, and the
 #    law must be of the entry's month. Where the entry tells one day and the Statutes another, it is reported too.
+# 7. A law called by its number alone ("PL 480") is one of publaw.BARE: its page, linked, in parentheses at its first mention.
 # Running it twice changes nothing the second time.
 """
 import collections, os, re, sys
@@ -23,6 +24,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 from bib import claims, cuts, notemerge, publaw, store  # noqa: E402
 
 PL = re.compile(r'(?:Pub\. ?L\.(?: No\.)?|P\. ?L\.|Public Laws?|\bPL) (\d{2})[-–](\d{1,3})\b')
+BARE = re.compile(rf"\b(?:P\. ?L\.|Public Law|PL) ({'|'.join(publaw.BARE)})\b(?![-–])")
 RUN = re.compile(r'\s*(?:(?:to|through|and|,)\s+(?:\d{2}[-–])?\d{2,3}\b(?! Stat)|[-–]\d)')
 AFTER = re.compile(r'(?:, (§ ?\d+[^,\]]{0,12}))?, (?:[A-Z][a-z]+\.? \d{1,2}, \d{4}, )?(\d{2}) Stat\. (\d+)([-–]\d+)?(?:, (\d+))?')
 LAWLINK = re.compile(r'\[(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(?:(§ ?\d+[^,\]]{0,12}), )?(\d{2}) Stat\. (\d+)[^\]]*\]\((https://www\.govinfo\.gov/content/pkg/STATUTE[^)]*)\)')
@@ -85,6 +87,14 @@ def edits(t, field, others, say, cited=()):
             if re.match(r' [a-z]', t[end:]):
                 new += ','
             out.append((j, end, new))
+    for m in BARE.finditer(t):          # rule 7: a law called by its number alone, at its first mention, in parentheses
+        pl = publaw.BARE[m[1]]
+        if any(a <= m.start() < b for a, b in links) or quoted(t, m.start()) or any(a <= m.start() < b for a, b in behind):
+            continue
+        if publaw.stat(pl).split('](')[1].rstrip(')') not in t and not (field == 'n' and pl in cited):
+            code = publaw.code(pl) if field == 'n' else None
+            out.append((m.end(), m.end(), f" ({publaw.stat(pl)}{', ' + code if code else ''})"))
+        break
     if field == 'c' and others:
         for m in LAWLINK.finditer(t):
             pl = m[1] or publaw.at(m[3], m[4], m[5])
@@ -163,7 +173,7 @@ def main():
             say = lambda why, what, e=e: report[why].append(f"{e['id']}: {what}")
             c, note = str(e.get('c') or ''), str(e.get('n') or '')
             told = cal and SIGN.search(c) and BILL.search(c)
-            if 'Stat.' not in c + note and not PL.search(c + note) and not told:
+            if 'Stat.' not in c + note and not PL.search(c + note) and not BARE.search(c + note) and not told:
                 continue
             if e.get('work'):
                 if any(edits(x, 'n', False, lambda *a: None) for x in (c, note)):
@@ -172,7 +182,8 @@ def main():
             ec = edits(c, 'c', not cal, say)
             newc = put(c, ec)
             cited = {m[1] or publaw.at(m[3], m[4], m[5]) for m in LAWLINK.finditer(newc)} \
-                | {f'{m[1]}-{int(m[2])}' for m in PL.finditer(c)}
+                | {f'{m[1]}-{int(m[2])}' for m in PL.finditer(c)} \
+                | {publaw.BARE[m[1]] for m in BARE.finditer(c)}
             if told:
                 ec += signings(e, c, byb, cited, say)
                 newc = put(c, ec)

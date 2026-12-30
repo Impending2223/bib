@@ -27,6 +27,7 @@ The steps (sources/china/README.md states the rules and the counts):
     A point that falls outside the county of its own name but within 5 km of it takes that county and its province
     (`near` in the row): the lines are approximate, and a county seat on a border river falls across it. A place of
     Hong Kong or Macau whose point falls off the colony as drawn is in that colony (Macau's own point lies 1 km off).
+ 7. A place already placed keeps its row, unless --refresh; one whose key names its province is in no other.
  6. WIKI: a point from Wikipedia's article where Wikidata's for the same item is wrong (one place).
 
 Writes sources/china/places.json: {"read": date, "places": [{key, zh, lat, lon, src, q, wiki, why, unit, county, c,
@@ -69,6 +70,12 @@ CAPITAL = {"peking", "shanghai", "tianjin", "taiyuan", "hohhot", "shenyang", "ch
 HAND = {
     "aksai-chin": (None, "a region on the border, not a place with one point"),
     "peking": ("Q956", "the capital"),
+    "gannan": (None, "the entries: the autonomous prefecture in Gansu, not the county in Heilongjiang nor the south of Jiangxi"),
+    "taojiang-gannan": (None, "a county of southern Jiangxi (Gannan); neither source has it under the name"),
+    "linan": (None, "the entries name two: the county in Zhejiang, and Jianshui, Yunnan, by its old name"),
+    "gaojing": (None, "the entries: the power station site 高井 of Peking; neither source has it under the name"),
+    "yiquan": (None, "a commune of Meitan county, Guizhou; neither source has it"),
+    "manchuria": (None, "a region, not a place with one point"),
     "anning": ("Q567193", "the entries: the hot springs 40 km from Kunming"),
     "changan-county": ("Q1061858", "the entries: Chang'an county, by Xi'an (Yang Shangkun's stay in Shaanxi)"),
     "doumen": ("Q11080535", "the entries: Doumen of Chang'an county, where the Niujiao brigade goes to a meeting"),
@@ -482,6 +489,19 @@ def main():
         rows.append(row)
         counts["the Yearbook's cities" if k in CITY else why if k not in HAND and k not in WIKI
                else "by hand, from the entries' words"] += 1
+    # STYLE 7: a place already placed keeps its row (a second item of the name, read later, moves nothing), but with
+    # --refresh; and a place whose key names its province is in that one: a point found in another is not its own.
+    old = {}
+    path = os.path.join(OUT, "places.json")
+    if os.path.exists(path) and "--refresh" not in sys.argv:
+        old = {r["key"]: r for r in json.load(open(path, encoding="utf-8"))["places"] if r.get("unit")}
+    units = {u for r in rows + list(old.values()) for u in [r.get("unit")] if u}
+    for i, r in enumerate(rows):
+        want = next((u for u in units if r["key"].endswith("-" + u)), None)
+        if r["key"] in old:
+            rows[i] = old[r["key"]]
+        elif want and r.get("unit") and r["unit"] != want:
+            rows[i] = {"key": r["key"], "unplaced": f"the point found lies in {r['unit']}, not in {want}"}
     json.dump({"read": READ, "source": "Wikidata (CC0), items' coordinates (P625) and English Wikipedia sitelinks",
                "places": rows}, open(os.path.join(OUT, "places.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(rows), "places:", dict(counts))

@@ -91,7 +91,7 @@ entries:
   - id: cal.1963-07-01.press-and-broadcasting
     when: July 1
     date: '1963-07-01'
-    thread: press-and-broadcasting
+    thread: press
     also: [robert-kennedy]
     c: 'Monday. Robert Kennedy summons Dom Frasca and James Horan of the *Journal-American* to his office, Courtney Evans of the FBI sitting in. The "high elected American official," they say, is the President. Kennedy: published "without any further check being made to get to the truth of the matter." The paper prints no more.'
     n: '[[w.thomas-robert-kennedy]], 254. To check: Courtney Evans to Director, "Interview by the Attorney General with Dom Frasca and James Horan of the N.Y. Journal-American, July 1, 1963," July 3, 1963, Hoover Official and Confidential files, FBI; Director, FBI, to Attorney General, "Christine Keeler" et al., July 5, 1963, "Bow Tie" File, FBI (cited by [[w.thomas-robert-kennedy]], 444). See [[cal.1963-06-29.press-and-broadcasting]]. Names: Robert Kennedy, Evans, Kennedy.'
@@ -132,7 +132,7 @@ entries:
       rows:
         - 'w.nixon-rn 248, 250: 1'
         - 'w.black-richard-m-nixon 447: 2'
-    tags: [name:kennedy-john-f, name:nixon-richard-m, a:place:rome]
+    tags: [name:kennedy-john-f, name:nixon-richard-m, a:place:rome, a:polity:de, a:place:athens, a:place:venice]
   - id: cal.1963-07-01.china-leadership
     when: July 1
     date: '1963-07-01'
@@ -299,7 +299,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 241: all'
         - 'via x.1963-07-01.barr-memo-harriman-knuth-winterfeldt: all'
-    tags: [polity:us, polity:dk, vis:only:us+dk, name:harriman-w-averell, name:khrushchev-nikita-s, ok:fields-place, a:place:moscow]
+    tags: [polity:us, polity:dk, vis:only:us+dk, name:harriman-w-averell, name:khrushchev-nikita-s, ok:fields-place, a:place:moscow, a:place:peking]
   - id: cal.1963-07-01.intelligence
     when: July 1
     date: '1963-07-01'
@@ -321,7 +321,7 @@ entries:
     thread: israel
     c: Hart answers Talbot on the proposed guarantee to Israel.
     n: '[FRUS 1961–63, XVIII, doc. 253](https://history.state.gov/historicaldocuments/frus1961-63v18/d253) (n.1). Made public: FRUS 1961–63, XVIII (1995). To check: Hart to Talbot, July 1, 1963, Central Files, POL ARAB-ISR (cited by FRUS 1961–63, XVIII, doc. 253 n.1). See [[cal.1963-05-27.israel]]. Names: Hart, Talbot. Check: what Hart said.'
-    tags: [name:hart-parker-t, name:talbot-phillips]
+    tags: [name:hart-parker-t, name:talbot-phillips, a:polity:il]
   - id: cal.1963-07-01.vietnam-operations
     when: July 1
     date: '1963-07-01'
@@ -381,7 +381,7 @@ entries:
         - 'w.chang-friends-and-enemies 241: ?'
         - 'w.qian-xiangli-lishi-de-bianju 356: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 1134 n.4: 1, 2, 3, 4'
-    tags: [name:khrushchev-nikita-s, name:ball-george-w, name:kennedy-john-f, a:place:east-berlin, a:polity:ussr, a:place:warsaw, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, name:ball-george-w, name:kennedy-john-f, ok:fields-place, a:place:east-berlin, a:polity:ussr]
   - id: cal.1963-07-02.robert-kennedy
     when: July 2
     date: '1963-07-02'
@@ -498,7 +498,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 563: ?'
         - 'w.zhou-enlai-waijiao-huodong 363: 1'
-    tags: [polity:prc, polity:gh, polity:in, name:zhou-enlai, vis:only:prc+gh, a:polity:gh, a:polity:in, a:polity:prc]
+    tags: [polity:prc, polity:gh, polity:in, name:zhou-enlai, vis:only:prc+gh, a:polity:gh, a:polity:in, a:place:colombo, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-07-02.china-leadership-4
     when: July 2
@@ -541,7 +541,7 @@ entries:
       c: 0a33c2ee
       rows:
         - 'w.yang-shangkun-riji II, 292: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking, a:place:moscow]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-07-02T04:00Z
       - 1963-07-02T10:00Z
@@ -621,14 +621,14 @@ entries:
         - 'w.civil-rights-rules-hearings-hr-7152 396, 400: ?'
         - 'via x.1963-07-02.justice-department-brief-danville: 1'
         - 'via x.1963-07-02.ap-dispatch-washington-on-judge-aiken: 1'
-    tags: [name:kennedy-robert-f, name:a-m-aiken, state:va, a:place:danville, city:danville, ok:city-tag]
+    tags: [name:kennedy-robert-f, name:a-m-aiken, state:va, city:danville, ok:city-tag, i:place:danville, a:place:virginia, a:place:washington]
   - id: cal.1963-07-02.china-propaganda
     when: July 2
     date: '1963-07-02'
     thread: china-propaganda
     c: 'Wang Zilin writes that Kang Sheng came to the China Bookstore in the morning: the books he wanted to be paid for, the rest returned, two volumes of the *Nan Song zhuan* 南宋传 among them; having read both volumes of the Yishi 异史, Kang finds it after all the earlier text and uncut, but the Zhuxuezhai 铸雪斋 blocks are made and cost much, so the Zhuxuezhai text with corrections added after will do, the difference being small.'
     n: '[[w.kang-sheng-nianpu]], 319. The words: 上午 (319). Made public: 2006 (Wang Zilin''s writings, as cited by [[w.kang-sheng-nianpu]], 319 n.1475). To check: Wang Yu 王雨, Wang Zilin guji banbenxue wenji, III, 81 (cited by [[w.kang-sheng-nianpu]], 319 n.1475). Names: Kang Sheng 康生, Wang Zilin 王子霖.'
-    tags: [polity:prc, name:kang-sheng, name:wang-zilin]
+    tags: [polity:prc, name:kang-sheng, name:wang-zilin, a:polity:prc]
     time_range:
       - 1963-07-01T22:00Z
       - 1963-07-02T04:00Z
@@ -815,7 +815,7 @@ entries:
       - cal.1963-04-24.civil-rights-bill
     c: 'Wyoming''s deputy attorney general, Dean W. Borthwick, to Ervin: against making the Commission permanent, the courts being capable and new agencies due only when a need is "conclusively established"; S. 1117''s rulemaking power too broad, inviting "administrative fiat."'
     n: '[[w.civil-rights-commission-hearings-1963]], 345. Names: Borthwick, Ervin.'
-    tags: [name:ervin-sam-j-jr, name:dean-w-borthwick, state:wy]
+    tags: [name:ervin-sam-j-jr, name:dean-w-borthwick, state:wy, a:place:wyoming]
   - id: cal.1963-07-03.france
     when: July 3
     date: '1963-07-03'
@@ -833,6 +833,7 @@ entries:
     thread: hungary
     c: The Budapest legation reports on American cultural programming in Hungary.
     n: '[FRUS 1964–68, XVII, doc. 102](https://history.state.gov/historicaldocuments/frus1964-68v17/d102) (n.2: airgram A–3 from Budapest). Made public: FRUS 1964–68, XVII (1996). To check: airgram A–3, July 3, 1963, Department of State, Central Files, CUL 11 HUNG (cited by FRUS 1964–68, XVII, doc. 102 n.2).'
+    tags: [a:place:budapest, a:polity:hu]
   - id: cal.1963-07-03.desegregation-public-places
     when: July 3
     date: '1963-07-03'
@@ -850,7 +851,7 @@ entries:
       rows:
         - 'w.civil-rights-rules-hearings-hr-7152 396–97, 400: ?'
         - 'via x.1963-07-03.anderson-to-tuck: 3'
-    tags: [name:george-b-anderson, name:a-m-aiken, name:kennedy-robert-f, name:tuck-william-m, state:va, city:danville, a:place:danville]
+    tags: [name:george-b-anderson, name:a-m-aiken, name:kennedy-robert-f, name:tuck-william-m, state:va, city:danville, i:place:danville]
   - id: cal.1963-07-03.europe-and-the-alliance
     when: July 3
     date: '1963-07-03'
@@ -858,7 +859,7 @@ entries:
     also: [testing]
     c: Kennedy calls the Soviet proposal of a nonaggression pact between the two blocs unacceptable, since it would amount to recognizing the Sovietization of East Germany and Eastern Europe.
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1144 n.3 (the editors'' note). Names: Kennedy. Check: that Kennedy so stated, and the day.'
-    tags: [name:kennedy-john-f, polity:us]
+    tags: [name:kennedy-john-f, polity:us, a:polity:ddr]
   - id: cal.1963-07-03.mongolia
     when: July 3
     date: '1963-07-03'
@@ -867,7 +868,7 @@ entries:
     also: [soviet-union]
     c: 'The Central Committee approved drafts for Mongolia''s joining the Warsaw Pact: a protocol of the members'' consent, a second extending the Article 4 pledge of aid against attack in Europe to members outside Europe, ratification to be lodged in Warsaw, and a communiqué.'
     n: 'Drafts approved by the Central Committee on July 3 (Protocol 104), printed with Protocol 107. [[w.prezidium-tsk-kpss-1954]], III, 551–53 (docs. 295.1.2–295.1.4). Made public: 2008. Check: the place.'
-    tags: [polity:ussr, polity:mn]
+    tags: [polity:ussr, polity:mn, a:polity:mn, a:place:warsaw]
   - id: cal.1963-07-04.elections-1964
     when: July 4
     date: '1963-07-04'
@@ -940,7 +941,7 @@ entries:
         - 'w.branch-pillar-of-fire 124: 1'
         - 'w.witcover-white-knight 76–77: 2'
         - 'w.witcover-white-knight 75–77: 1, 2'
-    tags: [state:md, a:place:baltimore, name:eugene-l-king-sr, name:robert-j-lally]
+    tags: [state:md, name:eugene-l-king-sr, name:robert-j-lally, a:place:baltimore, a:place:maryland]
   - id: cal.1963-07-04.civil-rights-organizations
     when: July 4
     date: '1963-07-04'
@@ -1304,7 +1305,7 @@ entries:
       c: '46756609'
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 347: 1, 2'
-    tags: [name:de-gaulle-charles, name:adenauer-konrad]
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, a:place:bonn]
   - id: cal.1963-07-04.middle-east-yemen
     when: July 4
     date: '1963-07-04'
@@ -1314,6 +1315,7 @@ entries:
       - cal.1963-06-11.middle-east
     c: The U.N. Yemen Observation Mission is established, to observe the Saudi and U.A.R. disengagement; renewed every two months with both parties' consent and money.
     n: '[FRUS 1964–68, XXI, doc. 332](https://history.state.gov/historicaldocuments/frus1964-68v21/d332) (n.3).'
+    tags: [a:polity:ye]
   - id: cal.1963-07-05.goldwater
     when: July 5
     date: '1963-07-05'
@@ -1669,7 +1671,7 @@ entries:
       title: Commentary
       text:
         - 'L. C. McMillan (*Huntsville Times*, 1966), the group''s executive director: he had expected six months of preparatory meetings and found them wanting to "get right down to the meat of a problem" ([[w.dunar-power-to-explore]], 120).'
-    tags: [name:milton-k-cummings, state:al, city:huntsville]
+    tags: [name:milton-k-cummings, state:al, city:huntsville, a:place:huntsville]
   - id: cal.1963-07-05.vietnam
     when: By July 5
     date: '1963-07-05'
@@ -1677,7 +1679,7 @@ entries:
     thread: vietnam
     c: 'General Krulak reports on his visit to South Vietnam, June 25 to July 1, to review the counterinsurgency: moving forward militarily and economically, with reason for optimism; the strategic hamlets gaining momentum and balance; offensives growing, if not always good, and putting the Viet Cong on the defensive; amnesty effective; advisors and counterparts efficient and respectful; the Buddhist issue serious but not yet harming essential programs; Laos a growing worry. Granting the gravity of Saigon politics and the Laos risk, we are indeed winning the war; the course is sound.'
     n: '[FRUS 1961–63, III, doc. 207](https://history.state.gov/historicaldocuments/frus1961-63v03/d207) (report, undated; attached to Taylor''s memorandum to McNamara of July 5; McNamara saw it, by a handwritten note; the trip in the provinces, with two earlier visits at five-month intervals; a map of the 15 places not printed, the answers of the Military Assistance Command to questions not found attached; Krulak: "confidence, achievement and cautious optimism", morale of American forces "classic"). Made public: FRUS 1961–63, III (1991). To check: Taylor to McNamara, transmittal memorandum for Krulak''s report (Washington National Records Center, RG 330, FRC 67 A 4564). Names: Krulak, Taylor, McNamara. Check: the day of the report. Check: the place.'
-    tags: [name:krulak-victor-h, name:taylor-maxwell, name:mcnamara-robert-s]
+    tags: [name:krulak-victor-h, name:taylor-maxwell, name:mcnamara-robert-s, a:polity:rvn, a:polity:la, a:place:saigon]
   - id: cal.1963-07-06.republican-party
     when: July 6
     date: '1963-07-06'
@@ -1887,7 +1889,7 @@ entries:
     when: July 7
     date: '1963-07-07'
     place: saigon
-    thread: press-and-broadcasting
+    thread: press
     also: [vietnam]
     c: 'Saigon. Plainclothes police stop a Buddhist procession from the Chantareansey pagoda and set on the American reporters photographing it: Arnett thrown to the ground, cameras broken.{1} Trueheart, reporting, is not satisfied the harassment was planned.{2} Halberstam, Sheehan, Browne and Kalischer protest to Kennedy.{3}'
     n: '[FRUS 1961–63, III, doc. 210](https://history.state.gov/historicaldocuments/frus1961-63v03/d210) (Trueheart, July 7, 6 p.m.). [[w.moyar-triumph-forsaken]], 225 (the scuffle; Trueheart''s refusal to act; the reporters'' letter; Salinger''s answer, Manning to go to Saigon); [[w.bernstein-guns-or-butter]], 327 (undated: the police and the Sûreté corner Arnett, Halberstam, Browne and Sheehan in an alley; Halberstam drives them off); [[w.salinger-with-kennedy]], 327 (the telegram to Kennedy signed by Halberstam, Browne, Sheehan and Kalisher: nine newsmen attacked by plainclothes police at a pagoda, one knocked down and kicked, a camera smashed; they ask him to protest). Names: Arnett, Trueheart, Halberstam, Sheehan, Browne, Kalischer.'
@@ -2050,7 +2052,7 @@ entries:
     when: July 8
     date: '1963-07-08'
     thread: vietnam
-    also: [press-and-broadcasting]
+    also: [press]
     c: On the correspondents' telegram Salinger recommends sending Manning to Saigon at once for a survey; Kennedy agrees. By Salinger's account.
     n: '[[w.salinger-with-kennedy]], 327. Check: the day (the book dates only the attack, July 7). See [[cal.1963-07-07.press-and-broadcasting]]. Names: Salinger, Manning, Kennedy.'
     tags: [name:salinger-pierre, name:manning-robert-j, name:kennedy-john-f, a:place:saigon]
@@ -2058,7 +2060,7 @@ entries:
     when: July 8
     date: '1963-07-08'
     thread: vietnam
-    also: [press-and-broadcasting]
+    also: [press]
     follows:
       - cal.1963-07-08.vietnam-2
     c: 'Salinger''s telegram to the correspondents in Saigon, several hours after theirs reached the President: the embassy has protested; Manning will be in Saigon the next week. By Salinger''s account.'
@@ -2136,7 +2138,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 283: 6'
         - 'w.brothers-in-arms 383: 7'
         - 'w.kang-sheng-nianpu 320: 1, 2, 3, 4, 9, 5, 6, 7, 8'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc+ussr, name:peng-zhen, name:suslov-mikhail-a, a:place:moscow, a:polity:hu, a:place:camp-david, a:place:bucharest, name:kang-sheng]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc+ussr, name:peng-zhen, name:suslov-mikhail-a, name:kang-sheng, a:place:moscow, a:polity:hu, a:place:camp-david, a:place:bucharest, a:polity:prc]
   - id: cal.1963-07-08.china
     when: July 8
     date: '1963-07-08'
@@ -2226,13 +2228,13 @@ entries:
     also: [africa]
     c: 'Kaysen sends Kennedy State''s status report of African reactions to civil rights in the United States: direct approaches at the highest levels have won a greater understanding and were appreciated; federal limits on progress are better grasped, though not fully; the President''s words and acts are clearly understood and appreciated, but several posts report a latent concern that could surface if things worsen.'
     n: 'Editorial Note, [FRUS 1961–63, XXI, doc. 221](https://history.state.gov/historicaldocuments/frus1961-63v21/d221). Made public: FRUS 1961–63, XXI (1995). To check: Kaysen to Kennedy, July 8, 1963, Kennedy Library, National Security Files, Countries Series, Africa (cited by FRUS 1961–63, XXI, doc. 221). See [[cal.1963-06-19.civil-rights-the-executive-2]]. Names: Kaysen, Kennedy. Check: the place.'
-    tags: [name:kaysen-carl, name:kennedy-john-f]
+    tags: [name:kaysen-carl, name:kennedy-john-f, a:polity:us]
   - id: cal.1963-07-08.space
     when: July 8
     date: '1963-07-08'
     place: washington
     thread: space
-    also: [soviet-union-space]
+    also: [soviet-union-space-cooperation]
     c: Dryden writes Blagonravov on the cooperative space agreement.
     n: '[FRUS 1961–63, XXV, doc. 400](https://history.state.gov/historicaldocuments/frus1961-63v25/d400) (the Editorial Note gives the date only). Made public: FRUS 1961–63, XXV (2001). To check: Department of State Bulletin, Sept. 9, 1963, 405 (cited by FRUS 1961–63, XXV, doc. 400). Names: Dryden, Blagonravov.'
     tags: [name:dryden-hugh-l, name:blagonravov-anatoli-a]
@@ -2520,7 +2522,7 @@ entries:
     also: [congress]
     c: Becker of New York files a petition to discharge from Judiciary a constitutional amendment (H. Res. 407) to overturn the Supreme Court’s 1962 school prayer decision; 110 signatures.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2129. Names: Becker.'
-    tags: [name:becker-frank-j]
+    tags: [name:becker-frank-j, a:place:new-york-city]
   - id: cal.1963-07-09.confirmations
     when: July 9
     date: '1963-07-09'
@@ -2529,7 +2531,7 @@ entries:
     also: [congress, court]
     c: Kennedy appoints Representative Homer Thornberry of Texas, of the Rules Committee, to a federal judgeship.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2267. Names: Thornberry, Kennedy.'
-    tags: [name:thornberry-william-h, name:kennedy-john-f]
+    tags: [name:thornberry-william-h, name:kennedy-john-f, a:place:texas]
   - id: cal.1963-07-09.vietnam
     when: July 9
     date: '1963-07-09'
@@ -2777,6 +2779,7 @@ entries:
     also: [britain, france]
     c: 'Common Market Council of Ministers, July 10–11: France agrees to use the Western European Union to keep contacts between the Six and Britain on economic policy.'
     n: '[[w.gaulle-discours-et-messages-vol]], 129 n.2.'
+    tags: [a:polity:fr, a:polity:uk]
   - id: cal.1963-07-10.civil-rights-bill-2
     when: July 10
     date: '1963-07-10'
@@ -2792,6 +2795,7 @@ entries:
     also: [soviet-union]
     c: State cables the New Delhi embassy on Soviet military assistance to India.
     n: '[FRUS 1964–68, XXV, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v25/d18) (point 5(D)). Made public: FRUS 1964–68, XXV (2000). To check: Deptel 96, July 10, 1963 (cited by FRUS 1964–68, XXV, doc. 18 n.7, as not found). Check: what it says. Check: the place, taken as the government''s capital.'
+    tags: [a:place:new-delhi, a:polity:in]
   - id: cal.1963-07-10.africa
     when: July 10
     date: '1963-07-10'
@@ -2799,7 +2803,7 @@ entries:
     also: [france]
     c: Grunitzky, now Togo's President, signs important cooperation agreements with France.
     n: '[[w.gaulle-discours-et-messages-vol]], 187 n.2. Names: Grunitzky.'
-    tags: [name:nicolas-grunitzky]
+    tags: [name:nicolas-grunitzky, a:polity:tg, a:polity:fr]
   - id: cal.1963-07-10.transportation-auto-safety
     when: July 10
     date: '1963-07-10'
@@ -2814,7 +2818,7 @@ entries:
     thread: legislatures
     c: St. Louis residents sue in federal court to reapportion the Missouri House, weighted toward rural areas; a like suit is filed in the State Supreme Court. The Senate was redistricted by population in 1961.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2261–62. Check: the day of the State suit.'
-    tags: [state:mo]
+    tags: [state:mo, a:place:st-louis, a:place:missouri]
   - id: cal.1963-07-11.desegregation-schools-okc
     when: July 11
     date: '1963-07-11'
@@ -3023,7 +3027,7 @@ entries:
     when: July 11
     date: '1963-07-11'
     thread: desegregation-schools
-    also: [press-and-broadcasting, jobs-and-wages]
+    also: [press, jobs-and-wages]
     c: '*New York Herald Tribune* editorial: racial quotas are ''as un-American as discrimination itself,'' contradicting equal opportunity.{1} True equality, it says, is not a ''nice balance'' or preferential hiring.{2}'
     n: '[[w.civil-rights-presidents-program-1963]], 301 (quoted by Lawrence).'
     tags: [polity:us, ok:fields-place]
@@ -3046,7 +3050,7 @@ entries:
       c: 2e52aa5a
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 351: 1, 2'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:place:mers-el-kebir]
   - id: cal.1963-07-11.transportation
     when: July 11
     date: '1963-07-11'
@@ -3070,7 +3074,7 @@ entries:
     also: [california]
     c: 'Beverly Hills. NAACP member E. J. Franklin, to more than 1,100 at the high school: "Everybody is upset about conditions in Mississippi and Birmingham; but they should be upset about conditions in Los Angeles." Another NAACP leader: more racial residential segregation in Los Angeles than in any major southern city.'
     n: '[[w.hosang-racial-propositions]], 60, 60 n.35. To check: "Negroes Raise Civil Rights War Chant in Westside Mass Meeting," Westwood Hills Citizen, July 11, 1963 (cited by [[w.hosang-racial-propositions]], 60 n.35). Names: Franklin. Check: the day of the meeting.'
-    tags: [name:e-j-franklin, state:ca, city:beverly-hills]
+    tags: [name:e-j-franklin, state:ca, city:beverly-hills, a:place:mississippi, a:place:birmingham, a:place:los-angeles]
   - id: cal.1963-07-11.defense
     when: July 11
     date: '1963-07-11'
@@ -3111,7 +3115,7 @@ entries:
     date: '1963-07-12'
     place: nyc
     thread: march-on-washington
-    also: [press-and-broadcasting, king]
+    also: [press, king]
     c: 'New York. King and Wilkins taped together for NET''s "For Freedom Now," aired July 22, promoting the march. Wilkins: "What Martin Luther King and his associates did in Birmingham made the nation realize that at last the crisis had arrived."'
     n: '[[w.branch-parting-the-waters]], 849. To check: "For Freedom Now," NET, aired July 22, 1963, King Papers, KS4; King''s log, SC29 (cited by [[w.branch-parting-the-waters]], 849 n.1). Names: Martin Luther King, Wilkins.'
     src:
@@ -3229,7 +3233,7 @@ entries:
         - 'w.yang-shangkun-riji II, 296: 1, 4'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
         - 'w.kang-sheng-nianpu 320: 1, 2, 3, 8, 4, 5, 6, 7'
-    tags: [polity:prc, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:peng-zhen, name:castro-fidel, polity:dz, a:place:moscow, a:place:bucharest, a:polity:prc, a:polity:al, a:polity:cu, name:kang-sheng]
+    tags: [polity:prc, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:peng-zhen, name:castro-fidel, polity:dz, name:kang-sheng, a:place:moscow, a:place:bucharest, a:polity:prc, a:polity:al, a:polity:ussr, a:polity:cu]
     time_zone: Europe/Moscow
     variants:
       - unit: '1'
@@ -3319,9 +3323,10 @@ entries:
     date: '1963-07-12'
     place: brussels
     thread: europe-and-the-alliance
-    also: [france, trade]
+    also: [france, trade-world]
     c: At Brussels the Six and Britain agree on periodic contacts within the Western European Union.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425.'
+    tags: [a:place:brussels, a:polity:uk]
   - id: cal.1963-07-12.france
     when: July 12
     date: '1963-07-12'
@@ -3330,7 +3335,7 @@ entries:
     also: [economy]
     c: De Gaulle to Jacques Rueff on L'Âge de l'inflation, its ideas the stronger for their compact form; he has heard Kennedy means to take up the subject publicly for the United States in an imminent speech. Rueff has chaired de Gaulle's committee of financial experts since 1959.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 352 and n.53. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Rueff, Kennedy. Check: the place.'
-    tags: [name:de-gaulle-charles, name:rueff-jacques, name:kennedy-john-f]
+    tags: [name:de-gaulle-charles, name:rueff-jacques, name:kennedy-john-f, a:polity:us]
   - id: cal.1963-07-12.france-2
     when: July 12
     date: '1963-07-12'
@@ -3345,7 +3350,7 @@ entries:
     thread: civil-rights-the-executive
     c: Louis F. Fetterly, a Los Angeles attorney, asks the Commission on Civil Rights for a copy of its questionnaire to colleges on fraternities' admission policies, and how these private groups concern its study.
     n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 572. Exhibit F-1. Names: Fetterly.'
-    tags: [name:louis-f-fetterly, ok:fields-place]
+    tags: [name:louis-f-fetterly, ok:fields-place, a:place:los-angeles]
   - id: cal.1963-07-12.civil-rights-bill-3
     when: July 12
     date: '1963-07-12'
@@ -3519,7 +3524,7 @@ entries:
     also: [california]
     c: Torrance. The owner of a segregated tract agrees to integrate it, the *Los Angeles Times* reports.
     n: '[[w.hosang-racial-propositions]], 60 n.36. To check: "Owner Agrees to Integrate Torrance Tract," Los Angeles Times, July 13, 1963 (cited by [[w.hosang-racial-propositions]], 60 n.36). The source is the headline the note gives, "Owner Agrees to Integrate Torrance Tract." Check: the terms and the day.'
-    tags: [state:ca, city:torrance]
+    tags: [state:ca, city:torrance, a:place:torrance]
   - id: cal.1963-07-14.elections-1964
     when: July 14
     date: '1963-07-14'
@@ -3600,7 +3605,7 @@ entries:
       c: d4d57535
       rows:
         - 'w.zhou-enlai-waijiao-huodong 365: all'
-    tags: [polity:prc, polity:id, name:zhou-enlai, a:place:peking]
+    tags: [polity:prc, polity:id, name:zhou-enlai, a:place:peking, a:place:east-java]
   - id: cal.1963-07-14.soviet-union
     when: July 14
     date: '1963-07-14'
@@ -3884,7 +3889,7 @@ entries:
     when: July 15
     date: '1963-07-15'
     place: miami
-    thread: press-and-broadcasting
+    thread: press-world
     also: [cuba]
     c: 'The *Miami News*, "Backstage with Bobby": the anti-Castro bases in Central America and Robert Kennedy''s talks with the Cuban exiles.'
     n: '[[w.thomas-robert-kennedy]], 258. To check: *Miami News*, July 15, 1963 (cited by [[w.thomas-robert-kennedy]], 445). Names: Robert Kennedy.'
@@ -4059,7 +4064,7 @@ entries:
     thread: legislatures
     c: Liberal Democratic legislators and party leaders sue in federal court at Houston, holding the Texas Senate and House districts discriminate against city residents, and ask a bar on primaries or elections until they are redrawn by population.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2263.'
-    tags: [state:tx]
+    tags: [state:tx, a:place:houston, a:place:texas]
   - id: cal.1963-07-15.civil-rights-bill-7
     when: July 15–16
     date: '1963-07-15'
@@ -4069,7 +4074,7 @@ entries:
     part_of: cal.1963-07-15.civil-rights-bill
     c: 'Wallace leads off the southern parade before the Senate Commerce Committee, two days: the bill part of "centralized socialist control"; the President in a "mad scramble for the minority bloc vote", telling blacks "you should continue rioting in the streets"; pass it and bring the troops home from Berlin and Vietnam to police America.'
     n: '[[w.carter-politics-of-rage-1995]], 157. To check: Hearings, July 15 and 16, 1963; Statement by Wallace, July 15, 1963 (cited by [[w.carter-politics-of-rage-1995]], 157 n.5). Names: Wallace, Kennedy.'
-    tags: [name:wallace-george-c, name:kennedy-john-f]
+    tags: [name:wallace-george-c, name:kennedy-john-f, a:place:berlin]
   - id: cal.1963-07-15.civil-rights-bill-3
     when: July 15–16
     date: '1963-07-15'
@@ -4103,7 +4108,7 @@ entries:
     part_of: cal.1963-07-15.civil-rights-bill
     c: Wallace points in the photograph to Aubrey Williams, a Montgomery radical a witness once named a Communist, and blames men like him for the South's strife; Williams, dying of cancer at seventy-two, had fled to Washington in mid-May, sure the new governor would haul him before a state committee; he "just couldn't take it."
     n: '[[w.carter-politics-of-rage-1995]], 158–59. Check: Carter gives the flight in mid-May. To check: *Birmingham News*, July 15, 1963 (cited by [[w.carter-politics-of-rage-1995]], 159 n.9). Names: Wallace, Williams.'
-    tags: [name:wallace-george-c, name:aubrey-williams]
+    tags: [name:wallace-george-c, name:aubrey-williams, a:place:washington]
   - id: cal.1963-07-15.civil-rights-bill-5
     when: July 15–16
     date: '1963-07-15'
@@ -4122,21 +4127,22 @@ entries:
     also: [desegregation-public-places]
     c: 'Bruce Bennett, Arkansas''s attorney general, follows Wallace: the Little Rock unrest of 1957 was planned by the Communist Party under a Moscow directive of 1928.'
     n: '[[w.carter-politics-of-rage-1995]], 160. To check: Hearings, July 15, 1963 (cited by [[w.carter-politics-of-rage-1995]], 160 n.10). Names: Bennett, Wallace.'
-    tags: [name:bennett-bruce, name:wallace-george-c]
+    tags: [name:bennett-bruce, name:wallace-george-c, a:place:arkansas, a:place:little-rock, a:place:moscow]
   - id: cal.1963-07-15.alabama
     when: July 15–16, overnight
     date: '1963-07-15'
     time: 1963-07-16T01:00Z
     time_approx: true
     thread: alabama
-    also: [press-and-broadcasting, civil-rights-bill]
+    also: [broadcasting, press, civil-rights-bill]
     c: 'Wallace flies south overnight to the South Carolina Broadcasters Association: the "Negro has not received any ill-treatment in the South"; the bill would take property to appease Negroes who "would still be in Africa" but for whites; Washington, D.C., the nightmare. South Carolina papers carry it, the national press does not.'
     n: '[[w.carter-politics-of-rage-1995]], 161. Check: the place; the speech is dated July 15. To check: Speech of July 15, 1963; *Charleston News and Courier*, July 16, 1963; *Columbia State*, July 16, 1963 (cited by [[w.carter-politics-of-rage-1995]], 161 n.12). Names: Wallace.'
-    tags: [name:wallace-george-c]
+    tags: [name:wallace-george-c, a:place:south-carolina, a:place:washington]
   - id: cal.1963-07-16.economy
     when: July 16–17
     date: '1963-07-16'
     thread: economy
+    also: [banking]
     c: The Board (Martin) approves the discount rate from 3 to 3½ percent at seven Reserve Banks, New York among them, effective July 17; the other five by July 26.{2} The Regulation Q ceiling on time deposits of 90 days to a year raised to 4 percent, from 2½ and 3½. The first change in the rate since 1960; the stated aim, to check short-term capital outflows.{3}
     cut_from:
       '2': '1'
@@ -4406,7 +4412,7 @@ entries:
   - id: cal.1963-07-16.europe-and-the-alliance
     when: July 16
     date: '1963-07-16'
-    thread: defense
+    thread: defense-air
     also: [japan, economy]
     follows:
       - cal.1963-07-16.economy-2
@@ -4454,7 +4460,7 @@ entries:
     also: [robert-kennedy]
     c: 'Senate Judiciary, 10:45 a.m., on S. 1731 and S. 1750: Robert Kennedy goes unheard, his statement released; members speak first, Eastland refusing Kefauver''s plea to hear him. Hart, in full support: highest priority, Birmingham closer to disaster than Cuba. Dirksen recounts its making, can sponsor all but title II, the rest keeping the 1960 platform''s pledges; a voluntary substitute went to Commerce. Kefauver: the released statement differs somewhat from earlier ones; Ervin: Kennedy gave his views to the House. Dirksen, Johnston, Hart reserve; Dodd wishes to speak; Long, Keating file, Hruska will; Ervin opposes, Dirksen looking on. Noon recess.'
     n: '[[w.civil-rights-presidents-program-1963]], 1, 23–25, 42, 44 (Present: Eastland, Kefauver, Johnston, McClellan, Ervin, Dodd, Hart, Long, Edward Kennedy, Dirksen, Hruska, Keating). [[w.purdum-idea-whose-time-has-2014]], 81 (Ervin''s speech, Dirksen looking on); [[w.cq-weekly-report]], Nov. 1, 1963, 1878 (the hearings). The hearing, 25, has Ervin say that Kennedy presented his viewpoint to the House committee. Names: Robert Kennedy, Eastland, Kefauver, Hart, Dirksen, Long, Ervin, Keating, Hruska, Johnston, Dodd. Check: Purdum, 81, calls it Robert Kennedy''s first appearance on the administration''s bill; the record, 23–25, has him leave unheard.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:dirksen-everett, name:eastland-james-o, name:kefauver-estes, name:hart-philip-a, name:long-edward-v, name:keating-kenneth-b, name:hruska-roman-l, name:johnston-olin-d, name:mcclellan-john-l, name:dodd-thomas-j, name:kennedy-edward-m]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:dirksen-everett, name:eastland-james-o, name:kefauver-estes, name:hart-philip-a, name:long-edward-v, name:keating-kenneth-b, name:hruska-roman-l, name:johnston-olin-d, name:mcclellan-john-l, name:dodd-thomas-j, name:kennedy-edward-m, a:place:birmingham, a:polity:cu]
   - id: cal.1963-07-16.china-leadership
     when: July 16
     date: '1963-07-16'
@@ -4521,7 +4527,7 @@ entries:
     part_of: cal.1963-07-16.civil-rights-bill-2
     c: 'Long, a statement filed with Senate Judiciary: law can require what morality demands, as the wage and child-labor laws do; the bill creates no new right, only makes the Constitution''s guarantees real. The protests recall Boston''s in the 1770s; Evers''s killing, six whites shot in Cambridge and Birmingham''s dogs and nightsticks appall. Kennedy has "reclaimed" moral leadership; Johnson''s employment committee has done outstanding work. All seven titles, title II the most disputed, should pass quickly, though no panacea; Negroes must still strive, and Missouri''s efforts would welcome Federal help.'
     n: '[[w.civil-rights-presidents-program-1963]], 20–22. Names: Long, Evers, Kennedy, Johnson.'
-    tags: [name:long-edward-v, name:evers-medgar, name:kennedy-john-f, name:johnson-lyndon-b]
+    tags: [name:long-edward-v, name:evers-medgar, name:kennedy-john-f, name:johnson-lyndon-b, a:place:boston, a:place:birmingham, a:place:missouri]
     time_range:
       - 1963-07-16T14:45Z
       - 1963-07-16T16:00Z
@@ -4588,7 +4594,7 @@ entries:
     part_of: cal.1963-07-16.civil-rights-bill-2
     c: 'Keating, a statement filed: a cosponsor of S. 1731, open to amendment; the highest priority, no need to repeat other committees'' hearings. Washington has been timid, declarations replacing action. Toilets for migrant farm workers pass unchallenged, civil rights bills raise thunder. The Area Redevelopment Administrator exempts transient lodging from nondiscrimination, though a fourth of its loans go to public accommodations. No legislative or executive evasions; a majority of Congress is ready.'
     n: '[[w.civil-rights-presidents-program-1963]], 43–44 (statement filed). The order: after [[cal.1963-07-16.civil-rights-bill-6]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 43). Names: Keating.'
-    tags: [name:keating-kenneth-b]
+    tags: [name:keating-kenneth-b, a:place:washington]
     time_range:
       - 1963-07-16T14:45Z
       - 1963-07-16T16:00Z
@@ -4611,7 +4617,7 @@ entries:
     part_of: cal.1963-07-16.civil-rights-bill-2
     c: 'Ervin, on why he fights: time to show the Attorney General not free from error. He apologizes for the committee''s time but holds it his duty as Senator, to preserve constitutional government, power divided between Washington and the States, and owners'' use of their property; Federal dictation here could reach every field and virtually end ownership. He expects an hour; Dirksen asks him to sit in front. Hruska and Dirksen jest about "Mrs. Murphy''s" boardinghouse.'
     n: '[[w.civil-rights-presidents-program-1963]], 23, 25, 36, 42. The order: after [[cal.1963-07-16.civil-rights-bill-6]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 23). Names: Ervin, Dirksen, Hruska.'
-    tags: [name:ervin-sam-j-jr, name:dirksen-everett, name:hruska-roman-l, ok:name-untagged]
+    tags: [name:ervin-sam-j-jr, name:dirksen-everett, name:hruska-roman-l, ok:name-untagged, a:place:washington]
     time_range:
       - 1963-07-16T14:45Z
       - 1963-07-16T16:00Z
@@ -4623,12 +4629,12 @@ entries:
     thread: elections-1964
     c: Hatfield urges Rockefeller and Goldwater to debate face to face in Oregon's 1964 primary, "as in the high level objective tone of the Dewey-Stassen debate."
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1965. Names: Hatfield, Rockefeller, Goldwater.'
-    tags: [name:hatfield-mark-o, name:rockefeller-nelson, name:goldwater-barry-m, ok:fields-place]
+    tags: [name:hatfield-mark-o, name:rockefeller-nelson, name:goldwater-barry-m, ok:fields-place, a:place:oregon]
   - id: cal.1963-07-16.press-and-broadcasting
     when: July 16 and after
     date: '1963-07-16'
     place: washington
-    thread: press-and-broadcasting
+    thread: broadcasting
     also: [civil-rights-bill]
     c: 'The *New York Times* runs long excerpts of Wallace''s statement; the *Washington Post* gives him page one three days; the networks make him the voice of southern opposition. The *Birmingham News*: "Senators Admire Spunky Governor". Senator Clair Engle: you have to admire the way he presents his case, "He''s smart."'
     n: '[[w.carter-politics-of-rage-1995]], 160. To check: *Birmingham News*, July 16, 1963; *Washington Post*, July 16, 1963 (cited by [[w.carter-politics-of-rage-1995]], 160 n.11). Names: Wallace, Engle.'
@@ -4696,7 +4702,7 @@ entries:
       rows:
         - 'https://static.case.law/f-supp/220/case-pdfs/0149-01.pdf: 1'
         - 'w.cq-weekly-report Dec. 27, 1963, 2262–63: 1, 2'
-    tags: [state:ok, a:place:oklahoma]
+    tags: [state:ok, a:place:oklahoma, a:place:tulsa]
     time_range:
       - 1963-07-17T14:00Z
       - 1963-07-17T23:00Z
@@ -4708,7 +4714,7 @@ entries:
     date: '1963-07-17'
     place: north-dakota
     thread: state-constitutions
-    also: [state-and-city-finance, cities-and-housing]
+    also: [state-and-city-finance, cities-and-housing, state-and-local-taxes]
     c: North Dakota, special election on five laws referred to the people; all disapproved.{1} A graduated income tax, 19,021 to 108,575, 14.9 percent;{2} an adjusted income tax, 19,219 to 108,057, 15.1 percent; withholding of income taxes, 25,673 to 101,100, 20.3 percent; a tax levy for further urban renewal projects, 23,399 to 98,553, 19.2 percent; limits on school district levies, 24,859 to 98,328, 20.2 percent.{3}
     n: '[*Statement of the Findings of the State Board of Canvassers, Special Election Held July 17, 1963*](https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1963-07-17-special.pdf). [[w.peirce-great-plains-states-of]], 167 (McCarney''s referral of Guy''s tax increase, undated). Check: Peirce has McCarney''s repealer of the tax increase Guy proposed "approved by the people, seven to one," undated ([[w.peirce-great-plains-states-of]], 167); the figures here give some six to one on the income taxes, four to one on withholding.'
     src:
@@ -4766,7 +4772,7 @@ entries:
     date: '1963-07-17'
     time: 1963-07-18T01:51Z
     place: washington
-    thread: economy
+    thread: balance-of-payments
     c: 'State to the missions, by circular telegram, 9:51 p.m.: the balance of payments message at noon July 18. To draw attention abroad: about $1 billion a year less in the government''s dollar spending overseas; an interest equalization tax adding about 1 percent to foreigners'' cost of capital here; a $500 million IMF standby. Nothing to be released before the hour.'
     n: '[FRUS 1961–63, IX: Foreign Economic Policy, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v09/d76) (drafted by Widman of the Treasury and Caplan; cleared by Roosa). Made public: FRUS 1961–63, IX (1995). See [[cal.1963-07-18.economy]]. Names: Rusk.'
     src:
@@ -4784,6 +4790,7 @@ entries:
       c: 39123b2d
       rows:
         - 'w.risen-bill-of-the-century 98–99: all'
+    tags: [i:place:washington]
   - id: cal.1963-07-17.civil-rights-bill-3
     when: July 17
     date: '1963-07-17'
@@ -4884,7 +4891,7 @@ entries:
     part_of: cal.1963-07-17.civil-rights-bill-3
     c: 'Ervin, resuming: under the Civil Rights Cases of 1883 and Harlan in Peterson v. Greenville, a license does not make the owner''s choice of customers State action, no more than a revolver license makes the State a murderer. Johnston agrees. Hruska asks whether taxes then make everything State action; Ervin: on the bill''s theory, yes, and Congress could regulate homes and farms. He files North Carolina''s license-tax list, "Mrs. Murphy''s" tourist home and the gypsy fortuneteller on it, and extracts from Purdy v. Moise and Camp Walden v. Johnson on tourist courts and homes.'
     n: '[[w.civil-rights-presidents-program-1963]], 45–51 (Johnston, 46; Hruska, 46–47; the extracts, 47–48; the list, 49–51). Names: Ervin, Hruska, Johnston, Harlan.'
-    tags: [name:ervin-sam-j-jr, name:hruska-roman-l, name:johnston-olin-d, name:harlan-john-marshall, ok:name-untagged]
+    tags: [name:ervin-sam-j-jr, name:hruska-roman-l, name:johnston-olin-d, name:harlan-john-marshall, ok:name-untagged, a:place:north-carolina]
   - id: cal.1963-07-17.civil-rights-bill-5
     when: July 17
     date: '1963-07-17'
@@ -4919,7 +4926,7 @@ entries:
     part_of: cal.1963-07-17.civil-rights-bill-3
     c: 'Ervin: the Civil Rights Commission agitates, the Civil Rights Division aggravates; a Community Relations Service would soon ask power to coerce. Title VI, drawn in extreme haste, gives the President undefined power over some $80 billion a year, over deposit insurance, VA house sales, Hill-Burton hospital wards: "no dictator could ask for more power." He quotes Lord Acton, that power corrupts and absolute power corrupts absolutely, not charging the President with dictatorship. Johnston: it would delegate legislative power to any department head. Ervin agrees: Washington never gives powers back.'
     n: '[[w.civil-rights-presidents-program-1963]], 58–60. The order: after [[cal.1963-07-17.desegregation-schools]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 58). The hearing, 59: "no dictator could ask for more power than title VI confers." Names: Ervin, Johnston.'
-    tags: [name:ervin-sam-j-jr, name:johnston-olin-d, ok:name-untagged]
+    tags: [name:ervin-sam-j-jr, name:johnston-olin-d, ok:name-untagged, a:place:washington]
   - id: cal.1963-07-17.civil-rights-bill-7
     when: July 17
     date: '1963-07-17'
@@ -4963,7 +4970,8 @@ entries:
   - id: cal.1963-07-18.economy
     when: July 18
     date: '1963-07-18'
-    thread: economy
+    thread: balance-of-payments
+    also: [federal-taxes]
     c: 'Balance of payments message.{1} An interest equalization tax on Americans'' purchases of foreign securities, 2.75 to 15 percent, from that day through 1965.{2} A $500 million IMF standby.{3} Federal spending abroad to fall about $1 billion by 1965.{4} The Fed has raised the discount rate from 3 to 3½ percent.{5} The argument: capital flows out for America''s developed markets and low rates, and the tax, temporary, raises foreigners'' cost by about 1 percent a year on bonds.{6}'
     n: '[FRUS 1964–68, VIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v08/d5) (the message and the proposed equalization tax, n.3). [FRUS 1961–63, IX: Foreign Economic Policy, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v09/d29) (editorial note). Special Message to the Congress on Balance of Payments, [1963 Pub. Papers 574](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=632) (July 18, 1963). [[w.gavin-gold-dollars-and-power]], 103 (the tax and the drawing on the Fund prepared); [[w.meltzer-history-of-the-federal]], 418 & n.255 (the message; the tax on securities of three years or more, 2.75 to 15 percent); [[w.meltzer-history-of-the-federal]], 417 (the discount rate, effective July 17); [[w.cq-weekly-report]], Dec. 20, 1963, 2213. [[w.sorensen-kennedy]], 409 (the interest equalization tax). To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.eichengreen-globalizing-capital]]; [[w.kunz-butter-and-guns]]. See [[cal.1961-01-05.economy]].'
     src:
@@ -5158,7 +5166,7 @@ entries:
       c: f3b1d4d6
       rows:
         - 'w.prezidium-tsk-kpss-1954 III, 462–63: 1'
-    tags: [name:khrushchev-nikita-s, polity:ussr, a:place:moscow]
+    tags: [name:khrushchev-nikita-s, polity:ussr, i:place:moscow]
   - id: cal.1963-07-18.china-leadership
     when: July 18
     date: '1963-07-18'
@@ -5227,7 +5235,7 @@ entries:
       c: a1228181
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 289: all'
-    tags: [polity:prc, polity:drv, polity:us, a:place:geneva, a:polity:prc, a:polity:rvn]
+    tags: [polity:prc, polity:drv, polity:us, a:polity:prc, a:polity:rvn]
   - id: cal.1963-07-18.china-leadership-4
     when: July 18
     date: '1963-07-18'
@@ -5269,7 +5277,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Robert Kennedy: the bill is needed; one State registers under 25,000 of 442,000 voting-age Negroes; guidebooks take dogs where they refuse Negroes; the Guard patrols Cambridge, Savannah and Danville boil. Title II matters most, causing most demonstrations; 32 States have such laws, most wider; some Southern and border cities desegregated by choice, hundreds of towns need law. Cover transient lodgings, amusements, restaurants, stores; 99 percent of cases clear; "substantial" improvable. Basis: commerce (38 Federal statutes read in) and, against State-backed segregation, the Fourteenth. A licensing theory would overrule the 1883 cases and reach doctors and lawyers.'
     n: '[[w.civil-rights-presidents-program-1963]], 93–98 (the Federal statutes under the commerce clause, 94–96). The hearing, 97, covers lodgings that are public and their guests transient. Names: Robert Kennedy.'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:place:savannah]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5286,7 +5294,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Robert Kennedy on title III: over 2,000 districts still segregate; in 11 States 12,800 of 2.8 million Negro pupils attend desegregated schools. Watson v. Memphis, last May: "present rights"; "deliberate speed" is no indefinite delay. High-school graduates: nearly 70 percent of young whites, 40 of young Negroes. Under five years'' schooling: 22.1 percent nonwhite, 6.2 white; Alabama 36 and 9, Mississippi 39 and 7, Louisiana 40.9 and 13.5. Automation takes unskilled jobs; test gaps follow environment. Aid, a survey, suits for the poor or intimidated; segregation will not vanish.'
     n: '[[w.civil-rights-presidents-program-1963]], 98–99. The order: after [[cal.1963-07-18.civil-rights-bill-2]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 98). Names: Robert Kennedy.'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:place:memphis, a:place:alabama, a:place:mississippi, a:place:louisiana]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5303,7 +5311,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Robert Kennedy on title I: at least 193 counties have under 15 percent of eligible Negroes registered, 74 of Mississippi''s 82; 13 Southern counties register none. Leflore: 268 Negroes, 1.9 percent, against 92.8 percent of whites; Tallahatchie: five, against 84.8. Autauga, Ala., 1.5 percent; Dallas, Ala., 1.6. In Dallas a white man of seventh-grade schooling passed with a barely legible answer; a Negro teacher of 28 years was rejected, as was a Negro soldier''s full answer; Louisiana registrars refused applicants over the word for their color.'
     n: '[[w.civil-rights-presidents-program-1963]], 99–102 (the examples of rejected applicants, 100–02). The order: after [[cal.1963-07-18.civil-rights-bill-3]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 99). Names: Robert Kennedy.'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:place:mississippi, a:place:dallas, a:place:louisiana]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5337,7 +5345,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Robert Kennedy: a Community Relations Service to mediate quietly, on Marshall''s Birmingham example of May; the President urged biracial committees on the mayors meeting in Hawaii. Extend the Commission four years as a clearinghouse. Cut Federal funds at discretion, not automatically. Give Johnson''s employment committee, over 2.3 million Federal and 20 million contract workers, statutory authority. The $10 billion tax cut would help open jobs; unemployment is 10.3 percent nonwhite, 5 white, poverty half of nonwhites, under 20 percent of whites. No cure-all, but the most now possible.'
     n: '[[w.civil-rights-presidents-program-1963]], 103–05. The order: after [[cal.1963-07-18.voting-rights-2]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 103). The hearing, 104, has the tax program "help open the door to full employment." Names: Robert Kennedy, Burke Marshall, Johnson.'
-    tags: [name:kennedy-robert-f, name:marshall-burke, name:johnson-lyndon-b]
+    tags: [name:kennedy-robert-f, name:marshall-burke, name:johnson-lyndon-b, a:place:birmingham, a:place:hawaii]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5371,7 +5379,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Ervin, citing Milligan and Cooley: written constitutions hold against troubled times; with Learned Hand, courts should leave most reversals to lawmakers. Kennedy: demonstrations accentuate the matter, are not why; courts may overrule; no Mississippi or Alabama election official is prosecuted, conviction virtually impossible. Ervin: that indicts a whole people, though the last administration did no better; private suits lie under section 1983. He calls the bill the most sharp and decisive since 1867, recalls charging the Court with lack of restraint, wants press help, denies filibustering. Jests, Keating joining.'
     n: '[[w.civil-rights-presidents-program-1963]], 108–15 (Ervin on his Harvard Law School Association speech in New York, "Alexander Hamilton''s Phantom," 111–12; the objection to meeting, 115). The order: after [[cal.1963-07-18.civil-rights-bill-5]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 108). The hearing, 112–13, has Cooley on written constitutions and Learned Hand on when courts should overrule. Names: Ervin, Robert Kennedy, Keating.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:keating-kenneth-b]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:keating-kenneth-b, a:place:mississippi, a:place:alabama]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5381,7 +5389,7 @@ entries:
     when: July 18
     date: '1963-07-18'
     thread: desegregation-schools
-    also: [press-and-broadcasting, jobs-and-wages]
+    also: [press, jobs-and-wages]
     c: '*New York Times* editorial: quotas in jobs or schools are unjust and inhumane; no busing or zoning can make white the city''s 117 elementary schools 90 percent or more Negro or Puerto Rican; give the Negro better schools. It quotes Lyford: poor Negro and Puerto Rican parents in Manhattan ask about teachers, not racial percentages.{1} Negro and Puerto Rican children are 76.5 percent of Manhattan''s elementary pupils, so no quota can be met.{2}'
     n: '[[w.civil-rights-presidents-program-1963]], 301 (quoted by Lawrence). Page 301 gives the 117 as schools 90 percent or more Negro or Puerto Rican. Names: Lyford. Check: the day; Lawrence''s column of July 19 calls it "yesterday".'
     tags: [name:joseph-p-lyford, polity:us, ok:fields-place]
@@ -5396,7 +5404,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Robert Kennedy: violence from no side excused; Negro leaders of the demonstrations and white leaders in every community bear great responsibility, the Nation the plainest: act or fail to act. Turning a man from a public place for color is an intolerable insult, unexcused by its age. Undereducation, a direct result of racial oppression, cripples Negro job seekers. The administration believes in States rights, the less Federal intervention the better, but Mississippi''s Negro, who pays taxes and fights in wars, is an American citizen.'
     n: '[[w.civil-rights-presidents-program-1963]], 94, 99, 105. The order: after [[cal.1963-07-18.civil-rights-bill-4]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 94). Names: Robert Kennedy.'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:place:mississippi]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5413,7 +5421,7 @@ entries:
     part_of: cal.1963-07-18.civil-rights-bill
     c: 'Ervin: his opposition owes nothing to race. As legislator, he introduced a bond bill for a Negro school; as school board member, lawyer and judge he sought equal schooling and equality before law. Election officials who deny qualified voters should be prosecuted. Kennedy bids him ask colleagues from Alabama and Mississippi; Ervin would question them as witnesses. He would be glad to see owners open their places to all by choice, never by law''s coercion.'
     n: '[[w.civil-rights-presidents-program-1963]], 111, 114. The order: after [[cal.1963-07-18.civil-rights-bill-6]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 111). Names: Ervin, Robert Kennedy.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, a:place:alabama, a:place:mississippi]
     time_range:
       - 1963-07-18T14:40Z
       - 1963-07-18T16:00Z
@@ -5451,7 +5459,7 @@ entries:
     also: [britain]
     c: Macmillan writes Kennedy that Britain has decided to impose proportional representation without a referendum and hold elections under it, expecting to renew direct rule for six months to a year while a new constitution is introduced.
     n: '[FRUS 1964–68, XXXII, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v32/d371) (attachment, quoting the letter; Prime Minister Macmillan and Kennedy had agreed Guiana should not become independent under Jagan). Made public: FRUS 1964–68, XXXII (2005). To check: Macmillan to Kennedy, letter, July 18, 1963 (cited by FRUS 1964–68, XXXII, doc. 371 n.4). Names: Macmillan, Kennedy, Jagan. Check: the place; London taken as the government’s capital.'
-    tags: [name:macmillan-harold, name:kennedy-john-f, name:jagan-cheddi-b]
+    tags: [name:macmillan-harold, name:kennedy-john-f, name:jagan-cheddi-b, a:polity:uk]
   - id: cal.1963-07-18.congress
     when: July 18
     date: '1963-07-18'
@@ -5483,7 +5491,7 @@ entries:
     part_of: cal.1963-07-18.soviet-union-leadership
     c: 'Khrushchev there: Moscow housing funds of 995 million rubles for 1960–62 planned 6.8 million square metres, but almost 10 million were built, 2.8 million on ministries'' money, by wrong, half-criminal ways, at the city party''s asking. Slavsky, given defense funds, put 21 million rubles into 148,000 square metres; Beshchev built 437,000, 8.5 percent of his ministry''s housing for under 5 percent of its staff. So in other capitals: Kiev takes over 13 percent of Ukraine''s new housing with under 6 percent of its townspeople.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 724–25 (VIII, doc. 17; RGANI, f. 52, op. 1, d. 359, ll. 140–50); [[w.prezidium-tsk-kpss-1954]], III, 457. Made public: 2009. Names: Khrushchev, Slavsky, Beshchev.'
-    tags: [name:khrushchev-nikita-s, name:slavsky, name:beshchev, polity:ussr, vis:only:ussr, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, name:slavsky, name:beshchev, polity:ussr, vis:only:ussr, ok:fields-place, a:place:moscow, a:place:kiev, a:place:ukraine]
   - id: cal.1963-07-18.soviet-union-leadership-4
     when: July 18
     date: '1963-07-18'
@@ -5505,7 +5513,7 @@ entries:
     part_of: cal.1963-07-18.soviet-union-leadership
     c: 'Khrushchev there sets two 1962 trusts side by side: Zaporozhalyuminstroi met its contract plan but left new plant capacities unfinished; Stavropolkhimstroi, at Nevinnomyssk, fell a little short yet delivered capacities and housing at less cost. Ruble targets reward dear materials, as Moscow''s granite kerbs show; reward capacity put in fast and cheap. Choose sites by raw materials, labour and transport: dozens of plants lack materials, or workers for want of housing.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 726–27 (VIII, doc. 17; RGANI, f. 52, op. 1, d. 359, ll. 140–50); [[w.prezidium-tsk-kpss-1954]], III, 459. Made public: 2009. Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place, a:place:moscow]
   - id: cal.1963-07-18.soviet-union-leadership-6
     when: July 18
     date: '1963-07-18'
@@ -5516,7 +5524,7 @@ entries:
     part_of: cal.1963-07-18.soviet-union-leadership
     c: 'Khrushchev there: housing draws workers and adds shifts, so estimates for new works, in the north, as he wrote after Murmansk and Arkhangelsk, and wherever labour is short, should include homes and children''s and service buildings. The 1964–65 plan should already go by project, on approved building times, so that building is not drawn out; Gosplan''s regional commissions have a large part, the centre reviews, party bodies watch.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 727–28 (VIII, doc. 17; RGANI, f. 52, op. 1, d. 359, ll. 140–50); [[w.prezidium-tsk-kpss-1954]], III, 460–61. Made public: 2009. The northern note: VIII, doc. 4. Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place, a:place:murmansk, a:place:arkhangelsk]
   - id: cal.1963-07-18.soviet-union-leadership-7
     when: July 18
     date: '1963-07-18'
@@ -5550,7 +5558,7 @@ entries:
     thread: trade
     c: The Senate passes H.R. 2513 with an amendment, sponsored by Magnuson, that sawed lumber may not be exempted from marking; Magnuson calls it a more "equitable" footing for U.S. lumber. State holds it breaks lumber agreements with Canada and would provoke retaliation.
     n: '[[w.cq-weekly-report]], Dec. 20, 1963, 2211. Names: Magnuson. Check: the day of Magnuson''s and State''s words.'
-    tags: [name:magnuson-warren-g]
+    tags: [name:magnuson-warren-g, a:polity:ca]
   - id: cal.1963-07-19.opinion
     when: July 19
     date: '1963-07-19'
@@ -5698,7 +5706,7 @@ entries:
         - 'w.kang-sheng-nianpu 320–24: 1, 2, 3, 4, 5, 6, 7, 8'
         - 'w.kang-sheng-nianpu 320–21: 9'
         - 'w.kang-sheng-nianpu 321–24: 10'
-    tags: [polity:prc, polity:ussr, name:mao-zedong, name:kang-sheng, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:peng-zhen, name:khrushchev-nikita-s, name:ponomarev-boris-n, a:place:moscow]
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:kang-sheng, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:peng-zhen, name:khrushchev-nikita-s, name:ponomarev-boris-n, a:place:moscow, a:polity:prc, a:polity:ussr]
     variants:
       - unit: '3'
         witness: w.lengxi-shinian-lunzhan-1956-1966
@@ -5882,7 +5890,7 @@ entries:
     when: July 19
     date: '1963-07-19'
     thread: desegregation-schools
-    also: [press-and-broadcasting]
+    also: [press]
     c: 'David Lawrence, ''False Theories of Integration,'' in the *Washington Evening Star*: quotas in jobs and schools impractical, Northern papers beginning to see it; the Negro''s best friends want changes that truly help him.{1} The view that a segregated school cannot educate a Negro child as well he calls ''more theoretical than practical.''{2}'
     n: '[[w.civil-rights-presidents-program-1963]], 300–01. Names: David Lawrence.'
     src:
@@ -5907,7 +5915,7 @@ entries:
     thread: france
     c: 'De Gaulle to Brouillet, ambassador in Vienna: thanks for his thought on the new grandson (Pierre, born June 20 to Philippe de Gaulle) and compliments on his children''s successes. Brouillet was de Gaulle''s director of cabinet, 1959–61.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 353 and n.57. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Brouillet, Pierre de Gaulle, Philippe de Gaulle. Check: the place.'
-    tags: [name:de-gaulle-charles, name:rene-brouillet, name:pierre-de-gaulle-2, name:philippe-de-gaulle]
+    tags: [name:de-gaulle-charles, name:rene-brouillet, name:pierre-de-gaulle-2, name:philippe-de-gaulle, a:place:vienna]
   - id: cal.1963-07-19.france-2
     when: July 19
     date: '1963-07-19'
@@ -5916,7 +5924,7 @@ entries:
     also: [defense, belgium]
     c: 'De Gaulle to Messmer: no reason to wait longer to announce the decision to build France''s own AMX 30 tank; waiting lets false witnesses in Belgium, the Netherlands and elsewhere get German tanks ordered, the Germans having decided.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 353. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Messmer. Check: the place.'
-    tags: [name:de-gaulle-charles, name:messmer-pierre-a]
+    tags: [name:de-gaulle-charles, name:messmer-pierre-a, a:polity:fr, a:polity:be, a:polity:nl]
   - id: cal.1963-07-20.opinion
     when: July 20
     date: '1963-07-20'
@@ -6259,6 +6267,7 @@ entries:
     also: [european-community]
     c: The Yaoundé convention associating African countries with the European Economic Community is signed.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425; [[w.aapd-1963]], no. 31, 98 n.5.'
+    tags: [a:place:yaounde]
   - id: cal.1963-07-20.south-africa
     when: July 20
     date: '1963-07-20'
@@ -6267,6 +6276,7 @@ entries:
     also: [defense, united-nations]
     c: The Joint Chiefs give U.S. military requirements in South Africa for the Security Council session, ranking them second to those in Portugal's territories and North Africa.
     n: '[FRUS 1964–68, XXIV, doc. 583](https://history.state.gov/historicaldocuments/frus1964-68v24/d583) (JCSM-528-63, as recalled in JCSM-309-64). Made public: FRUS 1964–68, XXIV (1999). To check: JCSM-528-63, July 20, 1963 (cited by FRUS 1964–68, XXIV, doc. 583 n.4).'
+    tags: [a:polity:za, a:polity:pt]
   - id: cal.1963-07-21.opinion
     when: July 21
     date: '1963-07-21'
@@ -6419,7 +6429,7 @@ entries:
       - cal.1963-07-21.states-and-cities-us
     c: 'Miami Beach, the governors'' conference. Brown: Goldwater cannot carry California, whose voters will not "support a segregationist"; pressed, "I certainly do" mean he favors separation of the races. Reporters poll the governors; Wallace says he does not know about Goldwater but is a segregationist himself.'
     n: '[[w.rarick-california-rising]], 267 and n. 42. To check: "Brown Says Goldwater Is a Segregationist," Los Angeles Times, July 22, 1963, 1 (cited by [[w.rarick-california-rising]], 267 n.42). Names: Brown, Goldwater, Wallace.'
-    tags: [state:ca, name:brown-edmund-g, name:goldwater-barry-m, name:wallace-george-c]
+    tags: [state:ca, name:brown-edmund-g, name:goldwater-barry-m, name:wallace-george-c, a:place:miami-beach, a:place:california]
   - id: cal.1963-07-22.railroads
     when: July 22
     date: '1963-07-22'
@@ -6463,7 +6473,7 @@ entries:
   - id: cal.1963-07-22.press-and-broadcasting
     when: July 22
     date: '1963-07-22'
-    thread: press-and-broadcasting
+    thread: press
     also: [opinion, king]
     c: '*Newsweek*''s special issue, "The Negro in America," dated July 29: "The Big Man Is Martin Luther King"; its poll, King backed by 88 percent of Negroes; since the civil rights bill, Negro voters for the President 30 to 1 over any Republican.'
     n: '[[w.branch-parting-the-waters]], 856. To check: *Newsweek*, July 29, 1963, on the newsstands July 22 (cited by [[w.branch-parting-the-waters]], 856 n.2). Names: Martin Luther King, Kennedy.'
@@ -6638,7 +6648,7 @@ entries:
     thread: congress
     c: Pastore, with Pell, introduces S. 1936, to let Rhode Island keep and run the Mount Hope Bay bridge; the Senate passes H.R. 2485, on communicable disease, amended.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: Pastore, Pell.'
-    tags: [name:pastore-john-o, name:pell-claiborne-d]
+    tags: [name:pastore-john-o, name:pell-claiborne-d, a:place:rhode-island]
   - id: cal.1963-07-22.romania
     when: July 22
     date: '1963-07-22'
@@ -6647,7 +6657,7 @@ entries:
     also: [mongolia, soviet-union]
     c: Andropov, Gromyko and Grechko advised taking up Mongolia's joining the Warsaw Pact only if the Romanians agreed beforehand; if not, the meeting should be confined to Marshal Grechko's report on the readiness of the joint forces, and the Mongolian question left for the Central Committee to discuss later.
     n: 'Note to the Central Committee. [[w.prezidium-tsk-kpss-1954]], III, 554 (doc. 295.1.5). Made public: 2008. Names: Andropov, Gromyko, Grechko.'
-    tags: [name:andropov-yuriy-vladimirovich, name:gromyko-andrei, name:grechko-andrei-a, polity:ussr, polity:ro, polity:mn]
+    tags: [name:andropov-yuriy-vladimirovich, name:gromyko-andrei, name:grechko-andrei-a, polity:ussr, polity:ro, polity:mn, a:polity:mn]
   - id: cal.1963-07-23.program
     when: July 23
     date: '1963-07-23'
@@ -6777,6 +6787,7 @@ entries:
     when: July 23
     date: '1963-07-23'
     thread: economy
+    also: [federal-taxes]
     c: 'Sproul to Blough, by letter: the Blough commission has reported to Dillon for lower taxes, higher interest rates and less military aid and government spending abroad, but not for the interest equalization tax. Sproul''s complaints of the administration: "there never was enough power and pressure put behind tax reduction"; "happy illusions" about the deficit; interest rates raised too late.'
     n: '[[w.meltzer-history-of-the-federal]], 424 (by the letter, Sproul papers). To check: Sproul to Blough, July 23, 1963, Sproul papers (cited by [[w.meltzer-history-of-the-federal]], 424). Check: the commission, Meltzer''s "Blough commission." See [[cal.1963-07-18.economy]]. Names: Blough, Dillon.'
     src:
@@ -7053,7 +7064,7 @@ entries:
     also: [mongolia]
     c: 'The Presidium set the order of the Warsaw Pact meetings opening July 26 at 10 a.m. in the Kremlin''s St. George Hall: Khrushchev leads the Soviet delegation, with Gromyko and Grechko; the Soviet side proposes Poland take the chair; Mongolia and the joint forces'' readiness are taken up, with a government reception for some 300.'
     n: 'P 107/III and the proposed order of business. [[w.prezidium-tsk-kpss-1954]], III, 547–51 (docs. 295.1, 295.1.1). Made public: 2008. See [[cal.1963-07-23.china]]. Names: Khrushchev, Gromyko, Grechko.'
-    tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:grechko-andrei-a, polity:ussr]
+    tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:grechko-andrei-a, polity:ussr, a:polity:pl, a:polity:mn]
   - id: cal.1963-07-23.soviet-union-leadership
     when: July 23–24
     date: '1963-07-23'
@@ -7068,7 +7079,7 @@ entries:
     thread: china-propaganda
     c: Wang Zilin writes that Kang Sheng and Cao Yiou came to the China Bookstore to see Guo Moruo's horizontal couplet and Minister Qi Yanming's writing; no books to show, and Kang returned a little over 18 yuan on the Tianjin calligraphy-stele papers.
     n: '[[w.kang-sheng-nianpu]], 324. Made public: 2006 (Wang Zilin''s writings, as cited by [[w.kang-sheng-nianpu]], 324 n.1494). To check: Wang Yu 王雨, Wang Zilin guji banbenxue wenji, III, 81 (cited by [[w.kang-sheng-nianpu]], 324 n.1494). Names: Kang Sheng 康生, Cao Yiou 曹轶欧, Wang Zilin 王子霖, Qi Yanming 齐燕铭, Guo Moruo 郭沫若.'
-    tags: [polity:prc, name:kang-sheng, name:cao-yiou, name:wang-zilin, name:qi-yanming, name:guo-moruo, ok:fields-place]
+    tags: [polity:prc, name:kang-sheng, name:cao-yiou, name:wang-zilin, name:qi-yanming, name:guo-moruo, ok:fields-place, a:polity:prc, a:place:tianjin]
   - id: cal.1963-07-23.defense
     when: July 23
     date: '1963-07-23'
@@ -7078,7 +7089,7 @@ entries:
     part_of: cal.1963-07-23.civil-rights-bill
     c: 'Johnson to the Governors'' Conference: no one can responsibly imply the millennium in East-West relations is at hand, or shut the opening door; the U.S. is far ahead in practical uses of space, the Soviets lead in heavy launches; since 1961, alert-force warheads up 100 percent, fleet construction and conversion 100, counter-guerrilla forces 200, airlift 60, combat-ready divisions 45, tactical air squadrons perhaps 30; economic advances.'
     n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2080. Names: Johnson.'
-    tags: [name:johnson-lyndon-b, a:place:miami-beach]
+    tags: [name:johnson-lyndon-b, i:place:miami-beach]
   - id: cal.1963-07-23.intelligence
     when: July 23–25
     date: '1963-07-23'
@@ -7143,7 +7154,7 @@ entries:
       text:
         - 'Marshall (1976): the problem was a political one, how to be honest with the Senators without giving ammunition to opponents of the legislation; the movement had long been called Communist-infiltrated ([[w.sen-church-final-report-book-iii]], 100).'
         - 'Evans (1975) was unsure that the idea of a tap began with Kennedy, recalling pressures from both sides: the Bureau wanting more information, the Department wanting the question of Communist influence resolved ([[w.sen-church-final-report-book-iii]], 102).'
-    tags: [name:kennedy-robert-f, name:evans-courtney-a, name:hoover-j-edgar, name:king-martin-luther-jr, a:place:new-york-city]
+    tags: [name:kennedy-robert-f, name:evans-courtney-a, name:hoover-j-edgar, name:king-martin-luther-jr, a:place:new-york-city, a:place:atlanta]
     time_range:
       - 1963-07-24T13:00Z
       - 1963-07-24T21:00Z
@@ -7314,7 +7325,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 247–48: all'
         - 'via x.1963-07-24.rusk-to-ambassador-bonn: all'
-    tags: [polity:us, polity:de, vis:only:us+de, name:rusk-dean, a:place:bonn, a:polity:prc]
+    tags: [polity:us, polity:de, vis:only:us+de, name:rusk-dean, a:place:bonn, a:place:peking, a:polity:prc]
   - id: cal.1963-07-24.testing-4
     when: July 24
     date: '1963-07-24'
@@ -7392,7 +7403,7 @@ entries:
     part_of: cal.1963-07-24.civil-rights-bill
     c: 'Robert Kennedy grants Ervin that civil suits and three criminal statutes now reach officials who deny the vote, and that Justice has prosecuted none for it in his time, vote-fraud cases apart. Ervin is glad Justice so venerates trial by jury. The 1960 Act lets referees hear applicants ex parte; unheard applicants may vote provisionally. More law is needed. To Keating: the statutes allow no injunctive suits by the Attorney General save on voting. Ervin means to preserve rights bought in blood; Kennedy: Negroes bought them too. Keating miscalls Ervin South Carolina''s senator and apologizes.'
     n: '[[w.civil-rights-presidents-program-1963]], 117–20, 134–36 (the 1957 and 1960 Acts printed, 121–33). Names: Robert Kennedy, Ervin, Keating.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:keating-kenneth-b]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:keating-kenneth-b, a:place:south-carolina]
     time_range:
       - 1963-07-24T14:40Z
       - 1963-07-24T16:05Z
@@ -7409,7 +7420,7 @@ entries:
     part_of: cal.1963-07-24.civil-rights-bill
     c: 'Kennedy: the sixth-grade presumption, contestable in court, sets no qualification, protects the 15th Amendment right against patterned discrimination; States keep the power to test; most literacy-test States, asked last year, saw no harm. Ervin: it covers idiots and the insane; Kennedy: the State can turn them down. The strongest Oxford riot cases before a grand jury convicted no one; in four or five States a Negro gets equal justice only with great difficulty. Ervin jests that the President''s handwriting would fail him; Kennedy: it runs in the family. Negroes have waited 100 years. He files a book of examples.'
     n: '[[w.civil-rights-presidents-program-1963]], 136–41 (the book, 139). The order: after [[cal.1963-07-24.voting-rights]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 136). The hearing, 140, has Kennedy call equal justice there very difficult for a Negro to get. Names: Robert Kennedy, Ervin, Kennedy.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:kennedy-john-f]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:kennedy-john-f, a:place:oxford]
     time_range:
       - 1963-07-24T14:40Z
       - 1963-07-24T16:05Z
@@ -7426,7 +7437,7 @@ entries:
     part_of: cal.1963-07-24.civil-rights-bill
     c: 'Ervin: where the complaint alleges under 15 percent registered, referees act without prior trial; Kennedy concedes it, but none is registered until a judge rules. Delays: Terrell, Ga., suit Dec. 1958 to Sept. 1960; Macon, Ala., Feb. 1959 to Mar. 1961; a Louisiana parish, June 1960 to Aug. 1961; Bullock, Jan. 1961 to July 1962; Dallas, Apr. 1961, Clarke and Forrest, Miss., July 1961, still open. One suit took 36,000 records and 180 witnesses. By and large, outside the discriminating States, no literacy official finds the presumption a hindrance.'
     n: '[[w.civil-rights-presidents-program-1963]], 141–48 (the list of suits, 148). The order: after [[cal.1963-07-24.voting-rights-2]], the transcript''s order ([[w.civil-rights-presidents-program-1963]], 141). See [[cal.1961-04.voting-rights]]. Names: Ervin, Robert Kennedy. Check: Kennedy, July 18, gives Montgomery County''s suit 36,000 pages and 185 witnesses; here 36,000 records and 180 witnesses, the suit not named.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, a:place:macon, a:place:louisiana]
     time_range:
       - 1963-07-24T14:40Z
       - 1963-07-24T16:05Z
@@ -7471,10 +7482,10 @@ entries:
     date: '1963-07-24'
     place: philadelphia
     thread: civil-rights-bill
-    also: [press-and-broadcasting]
+    also: [press]
     c: '*The Evening Bulletin* (Philadelphia), Laurence H. Eldredge, "The ''Right to Be Nasty''": sympathetic to the Negro''s grievances, but a national law compelling every seller and server to serve all comers would be a revolutionary change; it cannot be enforced without community support, as prohibition showed; resting it on commerce is intellectual dishonesty. Private owners have a right to be unreasonable. The Senate Judiciary Committee has invited Eldredge to present views. Eldredge, reporter of the Supreme Court of Pennsylvania, holds the Fourteenth Amendment the only rational basis, and deep prejudice curable only by education and persuasion.'
     n: '[[w.civil-rights-presidents-program-1963]], 233–35 (the article reprinted, put in by Ervin). The newspaper''s own printing not read. Names: Eldredge.'
-    tags: [name:laurence-h-eldredge]
+    tags: [name:laurence-h-eldredge, a:place:philadelphia, a:place:pennsylvania]
   - id: cal.1963-07-24.china-nuclear
     when: July 24
     date: '1963-07-24'
@@ -7483,6 +7494,7 @@ entries:
     also: [china]
     c: The special estimate on China's advanced weapons program, foreshadowed May 1, is issued.
     n: 'National Intelligence Estimate 13–63, [FRUS 1961–63, XXII, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v22/d176) (n.1: published as SNIE 13-2-63, "Communist China''s Advanced Weapons Program"). Made public: FRUS 1961–63, XXII (1996). To check: SNIE 13-2-63, July 24, 1963 (FRUS 1961–63, VIII, pp. 492–94). See [[cal.1963-05-01.china-2]]. Check: the place.'
+    tags: [a:polity:prc]
   - id: cal.1963-07-24.voting-rights-5
     when: July 24
     date: '1963-07-24'
@@ -7537,7 +7549,7 @@ entries:
     thread: comecon
     c: First secretaries and heads of government of the Comecon states met in Moscow on economic cooperation, heard Gromyko on the test-ban talks and, on July 25, approved their results.
     n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1029 n.5. Names: Gromyko.'
-    tags: [name:gromyko-andrei, polity:ussr]
+    tags: [name:gromyko-andrei, polity:ussr, a:place:moscow]
   - id: cal.1963-07-24.elections-1964
     when: July 24
     date: '1963-07-24'
@@ -7558,6 +7570,7 @@ entries:
     date: '1963-07-24'
     place: washington
     thread: farm
+    also: [textiles-and-fibers]
     c: The House Rules Committee clears the cotton bill, H.R. 6196; it does not reach the floor until Dec. 3.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2112.'
   - id: cal.1963-07-25.testing
@@ -7636,7 +7649,7 @@ entries:
     when: July 25
     date: '1963-07-25'
     place: atlanta
-    thread: press-and-broadcasting
+    thread: press
     also: [king, antisubversion]
     c: 'The *Atlanta Constitution*, McGill''s paper, front page, copyrighted: "Onetime Communist Organizer Heads Rev. King''s Office in N.Y.," on O''Dell, much of it in the *Birmingham News* a month before.'
     n: '[[w.branch-parting-the-waters]], 857; [[w.sen-church-final-report-book-iii]], 102. To check: *Atlanta Constitution*, July 25, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 857 n.4). See [[cal.1963-06-30.press-and-broadcasting]]. Names: McGill, Martin Luther King, O''Dell.'
@@ -7744,7 +7757,7 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVII, 22 n.1b: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 22 n.1c: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 22 n.1d: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:castro-fidel, name:dorticos-torrado-osvaldo, polity:cu, a:polity:cu, a:place:havana, a:polity:us]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:castro-fidel, name:dorticos-torrado-osvaldo, polity:cu, a:polity:cu, a:polity:us]
   - id: cal.1963-07-25.china-leadership-4
     when: July 25
     date: '1963-07-25'
@@ -7861,7 +7874,7 @@ entries:
     also: [robert-kennedy]
     c: Senate Judiciary Committee, 10:45 a.m., Room G-308, Eastland presiding, with Johnston, Ervin, Dodd, Hart, Long of Missouri, Kennedy, Bayh, Dirksen and Keating; staff Davis, clerk, Lipscomb and Young. Robert Kennedy, with Marshall, continues under Ervin's examination on the voting title, the Forrest County suit, public accommodations under the Fourteenth Amendment, the Thirteenth and the remedy for voting wrongs. Hart leaves for the Commerce Committee's public accommodations hearings. Recessed at noon, subject to call.
     n: '[[w.civil-rights-presidents-program-1963]], 155–73; 169 (Hart). "At 10:45 a.m."; "at 12 noon, the committee adjourned, subject to call of the Chair." Names: Eastland, Johnston, Ervin, Dodd, Hart, Long, Kennedy, Bayh, Dirksen, Keating, Marshall, Davis, Lipscomb, Young.'
-    tags: [name:kennedy-robert-f, name:eastland-james-o, name:ervin-sam-j-jr, name:dodd-thomas-j, name:keating-kenneth-b, name:marshall-burke, name:johnston-olin-d, name:hart-philip-a, name:long-edward-v, name:kennedy-edward-m, name:bayh-birch, name:dirksen-everett, name:joseph-a-davis, name:l-p-b-lipscomb, name:robert-young]
+    tags: [name:kennedy-robert-f, name:eastland-james-o, name:ervin-sam-j-jr, name:dodd-thomas-j, name:keating-kenneth-b, name:marshall-burke, name:johnston-olin-d, name:hart-philip-a, name:long-edward-v, name:kennedy-edward-m, name:bayh-birch, name:dirksen-everett, name:joseph-a-davis, name:l-p-b-lipscomb, name:robert-young, a:place:missouri]
     time_zone: America/New_York
     time_range:
       - 1963-07-25T14:45Z
@@ -7876,7 +7889,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Kennedy: voting cases have proved very hard to win in some States, and Mississippians are told daily that, after Khrushchev, Washington is their greatest danger, as high school students'' letters show; a Negro against a white often fares badly; the bill is needed even were criminal prosecution to work. Ervin: Georgia juries, federally chosen, should convict; prosecute under 18 U.S.C. 242 by information, with no grand jury and federally chosen jurors. Ervin tells of Francis Garrou of Valdese, made mayor against his will, who reckoned that being sworn in and cussed out qualified him.'
     n: '[[w.civil-rights-presidents-program-1963]], 155–60. Kennedy: "Mr. Khrushchev might be dangerous, but certainly the second greatest danger to the people of Mississippi" (156). Ervin''s story of Garrou (157) gives no year. Names: Kennedy, Ervin, Garrou.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, state:ms, name:francis-garrou]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, state:ms, name:francis-garrou, a:place:washington]
   - id: cal.1963-07-25.voting-rights
     when: July 25
     date: '1963-07-25'
@@ -7888,7 +7901,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Kennedy and Marshall on Forrest County, Miss.: Justice sued July 6, 1961, with 14 of about 7,495 voting-age Negroes registered; the Fifth Circuit granted an injunction pending appeal; some 95 of the first 106 Negroes then applying were rejected, some highly educated; contempt proceedings went to trial in Sept. 1962, and civil contempt was adjudged about a week or two ago. Eastland: the clerk was ordered to register 43. Ervin, quoting the 1883 Civil Rights Cases, says the 1960 act denies State officials a part in referee trials and this bill strips their power without notice, evidence, trial or judgment.'
     n: '[[w.civil-rights-presidents-program-1963]], 160–62. [*United States v. Lynd*, 301 F.2d 818](https://static.case.law/f2d/301/case-pdfs/0818-01.pdf) (5th Cir. 1962) (suit filed July 6, 1961). The order: after [[cal.1963-07-25.civil-rights-bill-15]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 160). See [[cal.1961-07-06.voting-rights]]; [[cal.1963-07-15.mississippi]]. The hearing, 161, settles Ervin''s point. Names: Kennedy, Marshall, Eastland, Ervin.'
-    tags: [name:kennedy-robert-f, name:marshall-burke, name:eastland-james-o, name:ervin-sam-j-jr, state:ms]
+    tags: [name:kennedy-robert-f, name:marshall-burke, name:eastland-james-o, name:ervin-sam-j-jr, state:ms, a:place:forrest-county-ms]
   - id: cal.1963-07-25.civil-rights-bill-5
     when: July 25
     date: '1963-07-25'
@@ -7912,7 +7925,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Kennedy: the Thirteenth may also support title II, since segregation carries on slavery''s treating the Negro as property; no decision holds it, but he thinks the Court now would, Jim Crow laws, some still on the books with State and police support, Barnett at Oxford and Wallace in Alabama having changed things; commerce is the firm ground. Ervin: Jim Crow laws are void, the exclusion private, the only servitude the restaurant keeper''s; 1883 and United States v. Harris reject the claim; the Attorney General''s English, he jests, is as bad as his law. Kennedy: it is mutual.'
     n: '[[w.civil-rights-presidents-program-1963]], 163–68. Kennedy: "I think it is clearly constitutional under the commerce clause" (164). The order: after [[cal.1963-07-25.civil-rights-bill-5]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 164). Names: Kennedy, Ervin, Barnett, Wallace.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:barnett-ross-r, name:wallace-george-c]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:barnett-ross-r, name:wallace-george-c, a:place:oxford, a:place:alabama, a:polity:us]
   - id: cal.1963-07-25.civil-rights-bill-8
     when: July 25
     date: '1963-07-25'
@@ -7924,7 +7937,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Kennedy: until fifteen years ago few Negroes were registered in many States, and in one only 25,000 of some 400,000 of age are now. Ervin: Negroes have always voted in North Carolina; he would not remake constitutional government for Barnett''s illegal or Wallace''s unwise acts; he grieves at Kennedy''s want of confidence in the Court. Kennedy: Ervin was wrong that the 1957 and 1960 acts were unconstitutional. Ervin: only two provisions, rightly, and this bill would be bad even if constitutional, reaching into personal and commercial life in every nook and corner.'
     n: '[[w.civil-rights-presidents-program-1963]], 164–68. The order: after [[cal.1963-07-25.civil-rights-bill-6]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 165). Names: Kennedy, Ervin, Barnett, Wallace.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:barnett-ross-r, name:wallace-george-c]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, name:barnett-ross-r, name:wallace-george-c, a:place:north-carolina]
   - id: cal.1963-07-25.voting-rights-2
     when: July 25
     date: '1963-07-25'
@@ -7936,7 +7949,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Kennedy asks what Ervin would do about delay and discrimination in voting. Ervin: he has not investigated, but the Civil Rights Commission finds 94.1 percent of voting-age Negroes in his county registered; he takes Kennedy''s word that some areas discriminate; existing civil and criminal statutes suffice, and he would prosecute even without hope of a verdict; registration is rising, most in North Carolina; these bills are shortcuts around constitutional principles; he recalls Federal troops in his hometown until about 1874. Kennedy: the statutes have not worked since 1870; other weapons are needed to speed registration.'
     n: '[[w.civil-rights-presidents-program-1963]], 168–70. The order: after [[cal.1963-07-25.civil-rights-bill-8]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 168). Names: Kennedy, Ervin.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, a:place:north-carolina]
   - id: cal.1963-07-25.civil-rights-bill-13
     when: July 25
     date: '1963-07-25'
@@ -7948,7 +7961,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Ervin: Meredith''s case shows nothing of what Mississippi juries will do; Alabama and Georgia have three federal districts, Louisiana and Mississippi two, with jurors who seldom know the accused; try one prosecution first. Kennedy: the Government had evidence against a man arrested with guns, come to fight it, and failed; beating cases are hard. Eastland: the Oxford testimony conflicted; newspapermen reported General Walker, denouncing Barnett, urging peace, and he was not indicted; Mississippi juries are honest; he once saw a Negro lawyer of Mound Bayou beat two white lawyers before a white jury. Kennedy: not material.'
     n: '[[w.civil-rights-presidents-program-1963]], 155–59. The order: after [[cal.1963-07-25.civil-rights-bill-4]], the printed order alone ([[w.civil-rights-presidents-program-1963]], 157). Names: Ervin, Kennedy, Eastland, Barnett, Walker.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:eastland-james-o, name:walker-edwin-a, name:barnett-ross-r, state:ms]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:eastland-james-o, name:walker-edwin-a, name:barnett-ross-r, state:ms, a:place:mississippi, a:place:alabama, a:place:louisiana, a:place:oxford]
   - id: cal.1963-07-25.civil-rights-bill-15
     when: July 25
     date: '1963-07-25'
@@ -7960,7 +7973,7 @@ entries:
     part_of: cal.1963-07-25.civil-rights-bill-3
     c: 'Ervin: title I would hand judges or referees the registrar''s power over Negro voters on the Attorney General''s unproved allegations, without notice or trial, denying Fifth Amendment due process and safeguards even Al Capone had. Kennedy: the bill does none of that, read it; the State is heard first; in Georgia Negroes now register, and discrimination brought to local officials has been remedied without suit. Ervin: he has about memorized it. Eastland corrects the record: the Forrest County suit is still undetermined.'
     n: '[[w.civil-rights-presidents-program-1963]], 159–60. The order: after [[cal.1963-07-25.civil-rights-bill-13]], the printed order alone ([[w.civil-rights-presidents-program-1963]], 159). Names: Ervin, Kennedy, Eastland.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:eastland-james-o, state:ga, state:ms]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:eastland-james-o, state:ga, state:ms, a:place:georgia]
   - id: cal.1963-07-25.civil-rights-bill-7
     when: July 25
     date: '1963-07-25'
@@ -7998,7 +8011,7 @@ entries:
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1144 n.5: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 1034 n.5: 2'
-    tags: [polity:ussr, ok:fields-place]
+    tags: [polity:ussr, ok:fields-place, a:place:moscow]
   - id: cal.1963-07-25.comecon
     when: July 25–26
     date: '1963-07-25'
@@ -8006,7 +8019,7 @@ entries:
     thread: comecon
     c: Comecon's eighteenth session in Moscow worked out practical steps to carry out the meeting's decisions on further economic cooperation.
     n: The editors' note. [[w.prezidium-tsk-kpss-1954]], III, 1029 n.6.
-    tags: [polity:ussr]
+    tags: [polity:ussr, a:place:moscow]
   - id: cal.1963-07-25.west-germany
     when: July 25, 1963
     date: '1963-07-25'
@@ -8033,7 +8046,7 @@ entries:
     also: [conservation]
     c: Washington. Brown, landing at 8:15 a.m. after an all-night flight delayed by mechanical trouble, goes unshaven to a meeting on western water with Interior Secretary Udall and the governors of Arizona and Nevada.
     n: '[[w.rarick-california-rising]], 267 and n. 43. To check: "A Day Full of Troubles," San Francisco Chronicle, July 26, 1963, 11 (cited by [[w.rarick-california-rising]], 267 n.43). Names: Brown, Udall. Check: the day.'
-    tags: [state:ca, name:brown-edmund-g, name:udall-stewart-l]
+    tags: [state:ca, name:brown-edmund-g, name:udall-stewart-l, a:place:washington, a:place:arizona, a:place:nevada]
     time_zone: America/New_York
   - id: cal.1963-07-25.king-2
     when: July 25
@@ -8432,7 +8445,7 @@ entries:
     part_of: cal.1963-07-26.china-nuclear-diplomacy
     c: 'On Germany: Khrushchev holds a NATO–Warsaw Pact nonaggression pact ripe, opposed only by Adenauer, whom de Gaulle backs; a German peace treaty must come before disarmament; if the United States keeps the Germans from one, another Rapallo, in five or ten years. The wall stays until a unified socialist Germany, even after a treaty. Three "corns" he may tread on: civil flights to West Berlin, which would be forced down; the Allies'' low tariffs on cargo; their near-free use of East German cables. Harriman ties access to West Berlin to a nonaggression arrangement, for Rusk to take up; Khrushchev: no result on that basis. Kohler: the United States has said only that force will not change the borders, not recognized them.'
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Harriman to the Department, telegram 365, Moscow, July 27, 1963, noon: its Germany passages). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Adenauer, de Gaulle, Harriman, Rusk, Kohler.'
-    tags: [polity:us, polity:ussr, polity:de, name:khrushchev-nikita-s, name:adenauer-konrad, name:de-gaulle-charles, name:harriman-w-averell, name:rusk-dean, name:kohler-foy-d, a:polity:de, a:place:warsaw, a:polity:us, a:place:west-berlin]
+    tags: [polity:us, polity:ussr, polity:de, name:khrushchev-nikita-s, name:adenauer-konrad, name:de-gaulle-charles, name:harriman-w-averell, name:rusk-dean, name:kohler-foy-d, a:polity:de, a:polity:us, a:place:west-berlin]
     time_zone: Europe/Moscow
   - id: cal.1963-07-26.soviet-union
     when: July 26
@@ -8463,7 +8476,7 @@ entries:
     also: [europe-and-the-alliance, belgium]
     c: Khrushchev talks with Spaak. By Khrushchev's word to Harriman, Spaak favors a NATO–Warsaw Pact nonaggression pact; by Harriman's, Khrushchev tells Spaak that the Soviets will tread on the President's corns, and will take off his hat and bow in apology after.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Khrushchev: "He had spoken with Spaak and Wilson"; Harriman: the corns simile used "in conversation with Spaak", the hat and the bow; Secret, Eyes Only). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Spaak. Check: the day; the record dates the talk only by its report on July 26, and gives no place; whether the pact and the corns were one conversation.'
-    tags: [polity:ussr, name:khrushchev-nikita-s, name:spaak-paul-henri, polity:be, ok:fields-place, a:place:warsaw]
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:spaak-paul-henri, polity:be, ok:fields-place]
   - id: cal.1963-07-26.berlin-and-vienna-2
     when: By July 26
     date: '1963-07-26'
@@ -8471,7 +8484,7 @@ entries:
     also: [europe-and-the-alliance, britain]
     c: Khrushchev talks with Wilson, the British Labour leader. By Khrushchev's word to Harriman, Wilson favors a NATO–Warsaw Pact nonaggression pact.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Khrushchev: "He had spoken with Spaak and Wilson"; n.2 Wilson, "British Labour Party leader"; Secret, Eyes Only). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Wilson. Check: the day; the record dates the talk only by its report on July 26, and gives no place.'
-    tags: [polity:ussr, name:khrushchev-nikita-s, name:wilson-harold, polity:uk, ok:fields-place, a:place:warsaw]
+    tags: [polity:ussr, name:khrushchev-nikita-s, name:wilson-harold, polity:uk, ok:fields-place]
   - id: cal.1963-07-26.berlin-and-vienna-3
     when: By July 26
     date: '1963-07-26'
@@ -8601,7 +8614,7 @@ entries:
   - id: cal.1963-07-26.defense
     when: By July 26
     date: '1963-07-26'
-    thread: defense
+    thread: defense-air
     also: [soviet-union]
     c: U.S. generals and others attack Khrushchev's speech on the obsolescence of bombers under present conditions and deny that it is accurate, by Khrushchev's account to Harriman.
     n: '[FRUS 1961–63, VII: Arms Control and Disarmament, doc. 354](https://history.state.gov/historicaldocuments/frus1961-63v07/d354), 859 (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Secret, Eyes Only; Khrushchev: "when he had made statement re obsolescence of bombers under present conditions, his speech had been attacked by Generals and others in US, who denied accuracy of that statement"). To check: the denials (no speaker or day named). See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev, Harriman. Check: the day and the speakers; the record gives neither; whether the speech is that of Jan. 14, 1960, which has bomber production stopped, the record does not say.'
@@ -8661,7 +8674,7 @@ entries:
     also: [berlin-and-vienna, europe-and-the-alliance]
     c: Adenauer opposes a nonaggression pact between NATO and the Warsaw Pact, alone among the NATO governments, by Khrushchev's account to Harriman.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201), 539 (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Secret, Eyes Only; Khrushchev: "Everybody supported this except one man who was against, i.e., Adenauer"). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-25.testing]]. Names: Adenauer, Khrushchev, Harriman. Check: the day and the form of the opposition; the record gives none, so by July 26; the account is Khrushchev''s alone.'
-    tags: [polity:de, polity:ussr, polity:us, name:adenauer-konrad, name:khrushchev-nikita-s, name:harriman-w-averell, ok:fields-place, a:place:warsaw]
+    tags: [polity:de, polity:ussr, polity:us, name:adenauer-konrad, name:khrushchev-nikita-s, name:harriman-w-averell, ok:fields-place]
   - id: cal.1963-07-26.europe-and-the-alliance-france-4
     when: By July 26
     date: '1963-07-26'
@@ -8805,7 +8818,7 @@ entries:
     also: [france, uganda, tanzania]
     c: De Gaulle answers President Nyerere of Tanganyika on Africa's future after the Addis Ababa conference, in whose success France rejoices; notes the possible federation with Uganda and Kenya; France favours cooperation with African states and holds to non-interference in others' affairs, in Africa as elsewhere.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 354–55. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Nyerere. Check: the place.'
-    tags: [name:de-gaulle-charles, name:nyerere-julius-k]
+    tags: [name:de-gaulle-charles, name:nyerere-julius-k, a:place:addis-ababa, a:polity:fr, a:polity:ug, a:polity:ke]
   - id: cal.1963-07-26.china-foreign
     when: July 26
     date: '1963-07-26'
@@ -8814,7 +8827,7 @@ entries:
     also: [poland]
     c: State gives Cabot guidance for his meeting with Wang Bingnan on Aug. 7 at Warsaw.
     n: '[FRUS 1964–68, XXX, doc. 22](https://history.state.gov/historicaldocuments/frus1964-68v30/d22) (n.3, on para. 10 of the guidance, which treats suspending the talks). Made public: FRUS 1964–68, XXX (1998). To check: State to Warsaw, telegram 138, July 26, 1963, RG 59, Central Files (cited by FRUS 1964–68, XXX, doc. 22 n.3). Names: Cabot, Wang Bingnan. Check: what the guidance says beyond the talks'' suspension.'
-    tags: [name:cabot-john-m, name:wang-bingnan]
+    tags: [name:cabot-john-m, name:wang-bingnan, a:place:warsaw]
   - id: cal.1963-07-26.legislatures
     when: July 26
     date: '1963-07-26'
@@ -8823,7 +8836,7 @@ entries:
     also: [court]
     c: Delaware State and county officials appeal to the Supreme Court in Sincock v. Terry the April 17 ruling that both houses be apportioned by population, holding the "federal analogy" applies because the three counties were once independent.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2260.'
-    tags: [state:de]
+    tags: [state:de, a:place:delaware]
   - id: cal.1963-07-27.vietnam-hanoi
     when: July 27
     date: '1963-07-27'
@@ -9004,7 +9017,7 @@ entries:
     thread: california
     c: Brown begins a six-week European tour, part vacation and part trade trip, with Bernice, Kathleen, his press secretary Burby and Burby's wife. In Ireland he visits Tipperary, his grandfather's home; in London he sees Macmillan and Harold Wilson, asks about the national health insurance system and attacks remarks of Nixon. Jerry, working in Paris, joins the party at times.
     n: '[[w.rarick-california-rising]], 268 and n. 44. To check: "Brown in Ireland for Tour''s Start," San Francisco Chronicle, July 28, 1963, 11 (cited by [[w.rarick-california-rising]], 268 n.44); "Brown, in Britain, Drumming up Business, Raps Nixon Remarks," Sacramento Bee, July 31, 1963, 3 (cited by [[w.rarick-california-rising]], 268 n.44). Names: Brown, Burby, Bernice Brown, Kathleen Brown, Macmillan, Wilson, Nixon, Jerry Brown. Check: the days.'
-    tags: [state:ca, name:brown-edmund-g, name:jack-burby, name:bernice-brown, name:kathleen-brown, name:macmillan-harold, name:wilson-harold, name:nixon-richard-m, name:jerry-brown]
+    tags: [state:ca, name:brown-edmund-g, name:jack-burby, name:bernice-brown, name:kathleen-brown, name:macmillan-harold, name:wilson-harold, name:nixon-richard-m, name:jerry-brown, a:polity:ie, a:place:london, a:place:paris]
   - id: cal.1963-07-28.opinion-5
     when: July 28
     date: '1963-07-28'
@@ -9185,7 +9198,7 @@ entries:
         - 'w.keesings-contemporary-archives 19776: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d478: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d432: 1'
-    tags: [name:belaunde-terry-fernando]
+    tags: [name:belaunde-terry-fernando, a:place:new-jersey]
   - id: cal.1963-07-29.economy
     when: July 29
     date: '1963-07-29'
@@ -9306,6 +9319,7 @@ entries:
     when: July 29
     date: '1963-07-29'
     thread: economy
+    also: [federal-taxes]
     c: 'Coombs to Sproul, by letter, answering his comments on the tax: "I hasten to assure you that neither Al Hayes nor I hatched this ''turkey'' . . . but we have been doing our best to minimize . . . its unsettling effects on the markets."'
     n: '[[w.meltzer-history-of-the-federal]], 424 n.264 (by the letter, Sproul papers). To check: Coombs to Sproul, July 29, 1963, Sproul papers (cited by [[w.meltzer-history-of-the-federal]], 424 n.264). See [[cal.1963-07-23.economy-2]]. Names: Coombs.'
     src:
@@ -9410,7 +9424,7 @@ entries:
     also: [europe-and-the-alliance]
     c: Élysée. De Gaulle's press conference, on the economy and social cooperation, amnesty, the United States, the Moscow test-ban agreement, Europe and Germany, and Greece.
     n: '[[w.gaulle-discours-et-messages-vol]], 112–30; [[w.gaulle-lettres-notes-et-carnets-1986]], 425. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:us, a:place:moscow, a:polity:gr]
   - id: cal.1963-07-29.france-2
     when: July 29
     date: '1963-07-29'
@@ -9432,7 +9446,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: 'On appeasement over Algeria: the subversion is beaten; the government will, in time, show indulgence to the least guilty, then France''s pardon; the courts to finish in the autumn, and no hasty releases now.'
     n: '[[w.gaulle-discours-et-messages-vol]], 117–18. The order: after [[cal.1963-07-29.france-2]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 117). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:dz, a:polity:fr]
   - id: cal.1963-07-29.france-4
     when: July 29
     date: '1963-07-29'
@@ -9443,7 +9457,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: 'On the United States: American press agitation against France; friendship and alliance are not in question, and in general war France would be beside America; France no longer depends as after 1940, repays its debts and builds its own force, so relations must change.'
     n: '[[w.gaulle-discours-et-messages-vol]], 118–22. The order: after [[cal.1963-07-29.france-3]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 118). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:us, a:polity:fr]
   - id: cal.1963-07-29.france-5
     when: July 29
     date: '1963-07-29'
@@ -9455,7 +9469,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: 'On Europe and East–West: no Anglo-Saxon and Soviet arrangement over Europe''s head; no NATO–Warsaw Pact nonaggression pact, though France will never attack first; with America''s nuclear monopoly gone, integration no longer suits France; Europe not to dissolve in an Atlantic Community.'
     n: '[[w.gaulle-discours-et-messages-vol]], 122–25. The order: after [[cal.1963-07-29.france-4]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 122). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:fr]
   - id: cal.1963-07-29.france-6
     when: July 29
     date: '1963-07-29'
@@ -9467,7 +9481,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: 'On the Peking–Moscow break he will not argue ideology, which covers ambitions. The Moscow test ban is welcome but of little practical weight: both giants keep their arsenals.'
     n: '[[w.gaulle-discours-et-messages-vol]], 125–26. The order: after [[cal.1963-07-29.france-5]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 125). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:place:peking, a:place:moscow]
   - id: cal.1963-07-29.france-7
     when: July 29
     date: '1963-07-29'
@@ -9479,7 +9493,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: France, De Gaulle says, will arm itself; before year's end it means to invite the other atomic powers to study disarmament of delivery vehicles; asked whether it would sign if America and Britain armed it, he answers no hypotheses.
     n: '[[w.gaulle-discours-et-messages-vol]], 126–28. The order: after [[cal.1963-07-29.france-6]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 126). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:fr, a:polity:uk]
   - id: cal.1963-07-29.france-8
     when: July 29
     date: '1963-07-29'
@@ -9491,7 +9505,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: 'On the Franco-German treaty: the first government meeting under it, at Bonn early in July, De Gaulle with Adenauer and Erhard; the Common Market''s farm regulations, due by Dec. 31, are its test; 1963 decisive for Europe.'
     n: '[[w.gaulle-discours-et-messages-vol]], 128–30. The order: after [[cal.1963-07-29.france-7]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 128). Names: de Gaulle, Adenauer, Erhard.'
-    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:erhard-ludwig]
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:erhard-ludwig, a:place:bonn]
   - id: cal.1963-07-29.france-9
     when: July 29
     date: '1963-07-29'
@@ -9503,7 +9517,7 @@ entries:
     part_of: cal.1963-07-29.france
     c: 'On Greece: excellent impressions; the Athens contacts strengthen European solidarity, as the Premier has just done in Turkey; it is for the Six to bring Europe to birth.'
     n: '[[w.gaulle-discours-et-messages-vol]], 130. The order: after [[cal.1963-07-29.france-8]], the printed order of the text ([[w.gaulle-discours-et-messages-vol]], 130). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:gr, a:place:athens, a:polity:tr]
   - id: cal.1963-07-29.france-10
     when: By July 29
     date: '1963-07-29'
@@ -9511,7 +9525,7 @@ entries:
     also: [economy]
     c: A law is passed requiring notice before any strike in the public services, after sudden strikes, notably in Paris transport.
     n: '[[w.gaulle-discours-et-messages-vol]], 115 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 425. Check: the day of the vote. Check: the chronology of the volume dates the vote of the strike law July 27.'
-    tags: [ok:fields-place]
+    tags: [ok:fields-place, a:place:paris]
   - id: cal.1963-07-29.trade
     when: By July 29
     date: '1963-07-29'
@@ -9526,12 +9540,13 @@ entries:
     also: [vietnam]
     c: A Phase I, II and III plan for Laos is described to Kennedy.
     n: '[FRUS 1964–68, XXVIII, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v28/d4) (n.3, referring to FRUS 1961–63, XXIV, 1033–40). To check: FRUS 1961–63, XXIV, 1033–40 (cited by FRUS 1964–68, XXVIII, doc. 4 n.3). Names: Kennedy. Check: the place.'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:la]
   - id: cal.1963-07-29.congress
     when: July 29
     date: '1963-07-29'
     place: washington
     thread: congress
+    also: [grains-rice]
     c: House Agriculture reports H.J. Res. 192, the rice allotments.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
   - id: cal.1963-07-29.antisubversion
@@ -9558,7 +9573,7 @@ entries:
     also: [jobs-and-wages]
     c: Myart charges Motorola before the Illinois Fair Employment Practice Commission with refusing to hire because of race; the commission investigates and files a complaint.
     n: 'Motorola statement, 110 Cong. Rec. 9024–25 (1964) (Tower), read as reprinted in [[w.legislative-history-of-titles]], 3134. See [[cal.1963-07-15.civil-rights-bill-2]]. Names: Myart. Check: the place.'
-    tags: [state:il, name:myart-leon]
+    tags: [state:il, name:myart-leon, a:place:illinois]
   - id: cal.1963-07-29.civil-rights-bill
     when: July 29
     date: '1963-07-29'
@@ -9567,7 +9582,7 @@ entries:
     also: [labor]
     c: 'Henry Spitz, general counsel of the New York State Commission for Human Rights, before the Senate Labor subcommittee: only 4 complaints under New York''s law ended in cease-and-desist orders.'
     n: '110 Cong. Rec. 7207 (Apr. 8, 1964), reprinted in [[w.legislative-history-of-titles]], 3245. The table''s note reads the House committee survey''s 6 orders against this ([[w.legislative-history-of-titles]], 3245). Names: Spitz.'
-    tags: [name:henry-spitz]
+    tags: [name:henry-spitz, a:place:new-york-city]
   - id: cal.1963-07-29.legislatures
     when: July 29
     date: '1963-07-29'
@@ -9575,7 +9590,7 @@ entries:
     thread: legislatures
     c: 'A three-judge court in Chicago dismisses, 2–1, Democrats'' and labor leaders'' suit against the area-based Senate (34 of 58 seats downstate): the State "has done no more and no less than to follow the example of the founding fathers"; "Must the subject be more royal than the king?" Plaintiffs plan to appeal to the Supreme Court.'
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2260.'
-    tags: [state:il]
+    tags: [state:il, a:place:chicago]
   - id: cal.1963-07-29.king
     when: July 29
     date: '1963-07-29'
@@ -9591,11 +9606,11 @@ entries:
     also: [robert-kennedy]
     c: 'Hoover sends the Justice Department the New York office''s report of July 22, "Martin Luther King, Jr.: Affiliation with the Communist Movement."'
     n: '[[w.sen-church-final-report-book-iii]], 103 (the entry on "Evidence of Communist Party Sympathies" is deleted from the Committee''s copy). Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI report of special agent, July 22, 1963 (cited by [[w.sen-church-final-report-book-iii]], 103). Names: Hoover, King.'
-    tags: [name:hoover-j-edgar, name:king-martin-luther-jr, ok:fields-place]
+    tags: [name:hoover-j-edgar, name:king-martin-luther-jr, ok:fields-place, a:place:new-york-city]
   - id: cal.1963-07-30.defense
     when: July 30
     date: '1963-07-30'
-    thread: defense
+    thread: defense-sea
     c: Anderson leaves as Chief of Naval Operations after one two-year term, for Lisbon as ambassador.{1} McDonald succeeds him, Aug. 1.{2}
     n: 'Remarks Upon Presenting the Distinguished Service Medal to Adm. George W. Anderson, Jr, [1963 Pub. Papers 606](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=664) (July 30, 1963). [[w.sorensen-kennedy]], 608 (Anderson not reappointed, named Ambassador to Portugal; LeMay''s term extended one year); [[w.poole-joint-chiefs-of-staff]], 4, 299; [[w.cq-weekly-report]], Nov. 8, 1963, 1901 (Anderson''s term). Check: Poole (4, 299) gives Aug. 1 for Anderson''s leaving and McDonald''s succeeding. See [[cal.1961-02-06.defense]]. Names: George Anderson, McDonald.'
     src:
@@ -9639,6 +9654,7 @@ entries:
     when: July 30
     date: '1963-07-30'
     thread: economy
+    also: [federal-taxes]
     c: 'The Open Market Committee. Hayes: the tax has brought a boom in foreign term loans in place of securities. The staff: no effect of the announcements on covered interest differentials. Balderston: controls where they would work, on the government''s own spending and lending abroad.{1} Martin denies a commitment to the administration on monetary policy.{2}'
     n: '[[w.meltzer-history-of-the-federal]], 418, 420 & n.259 (by the minutes). To check: FOMC Minutes, July 30, 1963, 6, 55 (cited by [[w.meltzer-history-of-the-federal]], 418, 420). See [[cal.1963-07-18.economy]]. Names: Balderston, Martin.'
     src:
@@ -9780,7 +9796,7 @@ entries:
     also: [robert-kennedy]
     c: Senate Judiciary Committee, 10:35 a.m. to 12:15 p.m., Room G-308, Eastland presiding, with Kefauver, Johnston, Ervin, Hart, Long, Kennedy, Dirksen, Hruska, Keating and Scott; staff Davis, clerk, Lipscomb and Young. Robert Kennedy, with Marshall, answers Ervin on the Fourteenth Amendment, restaurants and interstate commerce and Howard Johnson's and shoeshine boys. Keating praises the Rochester company that publishes the digest Ervin reads.
     n: '[[w.civil-rights-presidents-program-1963]], 175–205; 185 (the company). "At 10:35 a.m."; "at 12:15 p.m., the committee adjourned." Names: Eastland, Kefauver, Johnston, Ervin, Hart, Long, Kennedy, Dirksen, Hruska, Keating, Scott, Marshall, Davis, Lipscomb, Young.'
-    tags: [name:kennedy-robert-f, name:eastland-james-o, name:ervin-sam-j-jr, name:keating-kenneth-b, name:marshall-burke, name:kefauver-estes, name:johnston-olin-d, name:hart-philip-a, name:long-edward-v, name:kennedy-edward-m, name:dirksen-everett, name:hruska-roman-l, name:scott-hugh-d-jr, name:joseph-a-davis, name:l-p-b-lipscomb, name:robert-young]
+    tags: [name:kennedy-robert-f, name:eastland-james-o, name:ervin-sam-j-jr, name:keating-kenneth-b, name:marshall-burke, name:kefauver-estes, name:johnston-olin-d, name:hart-philip-a, name:long-edward-v, name:kennedy-edward-m, name:dirksen-everett, name:hruska-roman-l, name:scott-hugh-d-jr, name:joseph-a-davis, name:l-p-b-lipscomb, name:robert-young, a:place:rochester]
     time_zone: America/New_York
     time_range:
       - 1963-07-30T14:35Z
@@ -9795,7 +9811,7 @@ entries:
     part_of: cal.1963-07-30.civil-rights-bill
     c: 'Ervin: the Fourteenth Amendment''s first clause only undid Dred Scott and defined citizenship; he challenges Kennedy and Justice''s 900 Washington lawyers to show otherwise. Kennedy denies saying the Court could throw out all its decisions; it can be argued, as the dissent of 1883 did and Dean Griswold told the Commerce Committee last week, though the Court has narrowed it and it is not the strongest argument; lawyers within Justice disagree. Ervin: the other eight justices rejected that dissent, and the dissenter''s grandson disagrees. Ervin tells Kennedy, "You are a witness."'
     n: '[[w.civil-rights-presidents-program-1963]], 175–80. The Commerce Committee testimony of Dean Griswold is not read. Names: Ervin, Kennedy, Griswold, Harlan.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:griswold-erwin-n, name:harlan-john-marshall]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, name:griswold-erwin-n, name:harlan-john-marshall, a:place:washington]
   - id: cal.1963-07-30.civil-rights-bill-3
     when: July 30
     date: '1963-07-30'
@@ -9807,7 +9823,7 @@ entries:
     part_of: cal.1963-07-30.civil-rights-bill
     c: 'Ervin: the amendment reaches State action alone, as Cruikshank, Harris, Shelley, Burton and Peterson hold, and lists cases. Kennedy: Jim Crow laws, some still in force (Birmingham''s only lately gone), and their effects are State action; in several States 40 percent of Negroes never finished fifth grade. Ervin: North Carolina, with Negroes on city councils and the State school board, five State college presidents and a deputy sheriff, has more than Massachusetts; he asks, then withdraws, for a Massachusetts one. Kennedy: North Carolina has progressed tremendously; many Northern States preach more than they do.'
     n: '[[w.civil-rights-presidents-program-1963]], 180–89. The lists: 181, 188, 189. The order: after [[cal.1963-07-30.civil-rights-bill-2]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 180). Names: Ervin, Kennedy.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, state:nc, state:ma, city:birmingham]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, state:nc, state:ma, city:birmingham, a:place:birmingham, a:place:north-carolina, a:place:massachusetts]
   - id: cal.1963-07-30.civil-rights-bill-4
     when: July 30
     date: '1963-07-30'
@@ -9819,7 +9835,7 @@ entries:
     part_of: cal.1963-07-30.civil-rights-bill
     c: 'Ervin presses whether title II makes a restaurant serve anyone without regard to race, color, religion or origin; Kennedy: yes on those grounds, though he may refuse for dress or unpaid bills, and only places affecting interstate commerce are covered. Ervin: show one case letting Congress regulate a local restaurant for serving travelers; then it could regulate everything. Kennedy: no; discrimination''s cumulative effect on commerce reaches it, as with oleomargarine, with Interstate Commerce and Motor Carrier Act precedent. It would cover a restaurant in Springfield, Mass., as in Greenville, N.C.'
     n: '[[w.civil-rights-presidents-program-1963]], 189–95. Ervin also has the whole of *Williams v. Howard Johnson''s Restaurant* (1959) put in the record (195–98). The order: after [[cal.1963-07-30.civil-rights-bill-3]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 189). Names: Ervin, Kennedy.'
-    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f]
+    tags: [name:ervin-sam-j-jr, name:kennedy-robert-f, a:place:springfield-ma, a:place:greenville-nc]
   - id: cal.1963-07-30.civil-rights-bill-5
     when: July 30
     date: '1963-07-30'
@@ -9900,12 +9916,13 @@ entries:
     also: [france]
     c: De Gaulle receives Houphouët-Boigny, President of the Ivory Coast, at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425. Names: de Gaulle, Houphouët-Boigny.'
-    tags: [name:de-gaulle-charles, name:houphouet-boigny-felix]
+    tags: [name:de-gaulle-charles, name:houphouet-boigny-felix, a:polity:ci]
   - id: cal.1963-07-30.congress
     when: July 30
     date: '1963-07-30'
     place: washington
     thread: congress
+    also: [waters]
     c: House Public Works reports H.R. 1696, on reservoirs.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
   - id: cal.1963-07-30.conservation
@@ -9922,6 +9939,7 @@ entries:
         - 'w.cq-weekly-report Nov. 29, 1963, 2107: 1'
         - 'w.cq-weekly-report Dec. 6, 1963, 2113: 2'
         - 'w.cq-weekly-report Dec. 20, 1963, 2206–07: 1, 2'
+    tags: [a:place:missouri, a:place:mississippi]
   - id: cal.1963-07-31.opinion-5
     when: July 31
     date: '1963-07-31'
@@ -10053,7 +10071,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 23: 2'
         - 'w.ambrose-nixon vol. 2, 23: 1, 2'
         - 'w.black-richard-m-nixon 446: 3'
-    tags: [name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson, a:place:frankfurt]
+    tags: [name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson, a:place:frankfurt, a:place:budapest]
   - id: cal.1963-07.republican-party-congress
     when: July, after the 14th
     date: 1963-07
@@ -10213,7 +10231,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 849-50: 1, 2, 3'
         - 'via w.branch-parting-the-waters 850 n.1b: 2'
-    tags: [name:rustin-bayard, state:ny, city:nyc, a:place:washington]
+    tags: [name:rustin-bayard, state:ny, city:nyc, a:place:harlem, a:place:washington]
   - id: cal.1963-07.king
     when: July
     date: 1963-07
@@ -10313,7 +10331,7 @@ entries:
     thread: civil-rights-organizations
     c: 'New York and Newark. Picket lines and sit-ins at public construction sites against the building trades'' exclusion of Negroes (Check): Harlem Hospital; the Downstate Medical Center, Brooklyn; Barringer High School, Newark (Check).'
     n: 'To check: [[w.sugrue-affirmative-action-from-below]]; [[w.taylor-black-churches-of-brooklyn]]; [[w.biondi-to-stand-and-fight]]; [[w.freeman-working-class-new-york]]. See [[cal.1963-05.civil-rights-organizations]]. Check: the sites, the days and the leaders, recalled; the agreement with Rockefeller on Downstate.'
-    tags: [state:ny, city:nyc, state:nj, city:newark, a:place:new-york-city, a:place:newark]
+    tags: [state:ny, city:nyc, state:nj, city:newark, a:place:new-york-city, a:place:newark, a:place:harlem, a:place:brooklyn]
   - id: cal.1963-07.vietnam-hanoi
     when: July
     date: 1963-07
@@ -10385,7 +10403,7 @@ entries:
       c: 597e115a
       rows:
         - 'w.poole-joint-chiefs-of-staff 277: all'
-    tags: [name:kennedy-john-f, name:rusk-dean]
+    tags: [name:kennedy-john-f, name:rusk-dean, a:place:indian-ocean]
   - id: cal.1963-07.georgia
     when: July
     date: 1963-07
@@ -10527,7 +10545,7 @@ entries:
     when: July–Aug.
     date: 1963-07
     thread: conservative-movement
-    also: [press-and-broadcasting]
+    also: [press]
     c: '*National Review*, an editorial on Rockefeller''s statement against the radical right: "Let Mr. Rockefeller preach his ideas of the principled life to his various families, and spare the nation his cynical moralizing."'
     n: '[[w.smith-on-his-own-terms]], 412–13. Check: the issue. See [[cal.1963-07-14.elections-1964]]. Names: Rockefeller.'
     src:
@@ -10900,7 +10918,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 242: all'
         - 'via w.chang-friends-and-enemies 242 n.27e: all'
-    tags: [polity:prc, name:kennedy-john-f, ok:fields-place, a:polity:ussr, a:polity:prc, a:place:moscow, a:place:peking]
+    tags: [polity:prc, name:kennedy-john-f, ok:fields-place, a:polity:ussr, a:polity:prc, a:place:moscow, a:place:peking, a:place:washington]
   - id: cal.1963-07.soviet-union-2
     when: July
     date: 1963-07
@@ -11026,6 +11044,7 @@ entries:
     when: July
     date: 1963-07
     thread: west-germany
+    also: [sugar]
     c: Deputy Sander and others move in the Bundestag to raise the sugar-beet minimum price (BT-Drs. IV/1416).
     n: '[[w.kabinettsprotokolle-1963]], 96th session ([Oct. 23, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/ec09616f-c6a0-403c-ad66-09ff2723f585)), n.9. See [[cal.1963-10-23.europe-and-the-alliance-federal-republic-12]]. To check: BT-Drs. IV/1416, for the day.'
     tags: [polity:de]
@@ -11179,7 +11198,7 @@ entries:
     part_of: cal.1963-07-31.civil-rights-bill-2
     c: 'Kennedy: discrimination burdens commerce, cutting customers, capital, labor and Negro travel; 639 demonstrations since May 20, in 174 cities, 32 States and the District, 302 solely over public accommodations; Wickard, Darby, Jones & Laughlin, Wrightwood Dairy, Shreveport and Mandel Brothers support the bill. Ervin asks why not ban the demonstrations; Kennedy: they aim at injustices with no other remedy. The objection, Kennedy says, is policy, not constitutional, though Ervin argued the Fourteenth forcefully. Ervin: the Sullivan and oleomargarine rules merely stop evasion of shipping bans.'
     n: '[[w.civil-rights-presidents-program-1963]], 215–19. The order: after [[cal.1963-07-31.civil-rights-bill-4]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 215). Names: Kennedy, Ervin.'
-    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, ok:name-untagged]
+    tags: [name:kennedy-robert-f, name:ervin-sam-j-jr, ok:name-untagged, a:place:shreveport]
   - id: cal.1963-07-31.civil-rights-bill-6
     when: July 31
     date: '1963-07-31'
@@ -11234,7 +11253,7 @@ entries:
     thread: elections-1964
     c: Representative Lipscomb and other members of California's House Republican delegation propose an uninstructed delegation to the 1964 convention; by November less and less talk of it.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1966. Names: Lipscomb.'
-    tags: [name:lipscomb-glenard-p, ok:fields-place]
+    tags: [name:lipscomb-glenard-p, ok:fields-place, a:place:california]
   - id: cal.1963-07-31.laos
     when: July 31
     date: '1963-07-31'
@@ -11244,6 +11263,7 @@ entries:
       - cal.1963-07-29.laos
     c: NSAM 256 authorizes certain actions in Phase II of the Laos action program.
     n: '[FRUS 1964–68, XXVIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v28/d5) (para. 1; NSAM 256, July 31, 1963). [FRUS 1964–68, XXVIII, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v28/d6) (the graduated actions of the memorandum attached to NSAM 256). To check: NSAM 256, Laos Planning, Department of State, S/S Files: Lot 62 D 317 (cited by FRUS 1964–68, XXVIII, doc. 5 n.2); FRUS 1961–63, XXIV, 1036–40. Check: Anthony dates NSAM 256 July 30 (see [[cal.1963-06-25.laos]]).'
+    tags: [a:polity:la]
   - id: cal.1963-07.desegregation-public-places
     when: July, after the 3rd
     date: 1963-07
@@ -11259,7 +11279,7 @@ entries:
       rows:
         - 'w.civil-rights-rules-hearings-hr-7152 396, 399–400: ?'
         - 'via x.1963.american-legion-danville-resolution: 1'
-    tags: [name:daniel-wilbur-c, name:julian-r-stinson, name:t-edward-temple, name:a-m-aiken, state:va, city:danville, a:place:danville]
+    tags: [name:daniel-wilbur-c, name:julian-r-stinson, name:t-edward-temple, name:a-m-aiken, state:va, city:danville, i:place:danville]
   - id: cal.1963-07.civil-rights-bill-2
     when: July
     date: 1963-07
@@ -11274,7 +11294,7 @@ entries:
     thread: laos
     c: Kennedy's action plan for Laos is initiated.
     n: '[FRUS 1964–68, XXVIII, doc. 246](https://history.state.gov/historicaldocuments/frus1964-68v28/d246) (para. 9, Colby; n.3 on FRUS 1961–63, XXIV, 1019–43). Made public: FRUS 1964–68, XXVIII (1998). To check: FRUS 1961–63, XXIV, 1019–43 (cited by FRUS 1964–68, XXVIII, doc. 246 n.3). See [[cal.1963-06-25.laos]]. Names: Kennedy. Check: the plan''s day, and whether it is NSAM 249''s or the first phase Anthony gives as NSAM 256, July 30.'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:la]
   - id: cal.1963-07.civil-rights-bill-3
     when: July
     date: 1963-07
@@ -11283,6 +11303,7 @@ entries:
     also: [labor]
     c: 'Senate Labor subcommittee hearings on fair employment: Pitney-Bowes''s chairman testifies that Connecticut''s law brought no dramatic upheaval, no spate of court cases, no unjust hounding, discrimination being found in about half the cases; a Minneapolis Honeywell executive and Davidson Bros.''s president testify for Federal law.'
     n: '110 Cong. Rec. 7207 (Apr. 8, 1964), reprinted in [[w.legislative-history-of-titles]], 3245. Check: the days of the testimony, and who they were.'
+    tags: [a:place:connecticut, a:place:minneapolis]
   - id: cal.1963-07.soviet-union-leadership
     when: July
     date: 1963-07
@@ -11301,7 +11322,7 @@ entries:
     thread: africa
     c: Shermarke, Prime Minister of Somalia, visits the Soviet Union.
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1157 n.20 (the editors'' note). Names: Shermarke.'
-    tags: [polity:ussr, polity:so, name:abdirashid-ali-shermarke]
+    tags: [polity:ussr, polity:so, name:abdirashid-ali-shermarke, a:polity:so, a:polity:ussr]
   - id: cal.1963-07.china-propaganda
     when: July
     date: 1963-07
@@ -11335,10 +11356,10 @@ entries:
     at: after 1963-07-01
     place: gettysburg
     thread: alabama
-    also: [press-and-broadcasting]
+    also: [broadcasting, press]
     c: 'Gettysburg, the battle''s centennial: Wallace, praising northern heroes, is the center of attention among half a dozen governors, ringed by television, radio and the major newspapers, "good copy," Jack Nelson of the *Los Angeles Times* says. The Harrisburg paper''s half-page calls him "favorite with the Centennial crowds."'
     n: '[[w.carter-politics-of-rage-1995]], 157. Check: the days. To check: *Harrisburg Patriot*, July 3, 1963 (cited by [[w.carter-politics-of-rage-1995]], 157 nn.3–4). Names: Wallace, Nelson.'
-    tags: [name:wallace-george-c, name:jack-nelson]
+    tags: [name:wallace-george-c, name:jack-nelson, a:place:gettysburg, a:place:harrisburg]
   - id: cal.1963-07.alabama-2
     when: July, about the 24th
     date: 1963-07
@@ -11357,7 +11378,7 @@ entries:
     also: [alabama-schools]
     c: Chambliss, the Klan's Robert Shelton and Jerry Dutton of the States' Rights Party disrupt a meeting called to back peaceful school integration in Birmingham, Detective Thomas Cook noting "Dynamite Bob."
     n: '[[w.carter-politics-of-rage-1995]], 167. Check: the day. To check: Lt. Thomas H. Cook to Chief Jamie Moore, July 18, 1963, Boutwell Papers (cited by [[w.carter-politics-of-rage-1995]], 167 n.35). Names: Chambliss, Shelton, Dutton, Cook.'
-    tags: [name:robert-chambliss, name:shelton-robert-m, name:jerry-dutton, name:thomas-h-cook]
+    tags: [name:robert-chambliss, name:shelton-robert-m, name:jerry-dutton, name:thomas-h-cook, a:place:birmingham]
   - id: cal.1963-07.maryland
     when: July, early
     date: 1963-07
@@ -11459,7 +11480,7 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 23–24: 1'
         - 'w.black-richard-m-nixon 447: 2'
-    tags: [ok:fields-at, name:nixon-richard-m, name:kennedy-john-f, name:khrushchev-nikita-s]
+    tags: [ok:fields-at, name:nixon-richard-m, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:berlin, a:polity:us, a:place:east-berlin]
   - id: cal.1963-07.testing-4
     when: July, mid
     date: 1963-07
@@ -11469,7 +11490,7 @@ entries:
     also: [republican-party]
     c: Nixon from Paris, as the test ban treaty is initialed in Moscow, announces support and urges Republican senators to vote for ratification, the treaty having been first proposed by Eisenhower four years before.
     n: '[[w.ambrose-nixon]], vol. 2, 23. [[w.black-richard-m-nixon]], 446 (support for the test ban, Eisenhower''s idea). To check: *New York Times*, July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.35). Names: Nixon, Eisenhower. Check: the day.'
-    tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, a:place:paris, a:place:moscow]
   - id: cal.1963-07.europe-and-the-alliance-2
     when: July
     date: 1963-07
@@ -11484,7 +11505,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 23–24: 1'
         - 'w.aitken-nixon ch. 15 at n.29: 2'
         - 'w.black-richard-m-nixon 446: ?'
-    tags: [ok:fields-at, name:nixon-richard-m, name:de-gaulle-charles, name:nixon-pat, name:bohlen-charles-e]
+    tags: [ok:fields-at, name:nixon-richard-m, name:de-gaulle-charles, name:nixon-pat, name:bohlen-charles-e, a:place:paris, a:polity:us, a:polity:fr, a:polity:prc]
   - id: cal.1963-07.california
     when: July
     date: 1963-07
@@ -11493,7 +11514,7 @@ entries:
     also: [open-housing]
     c: 'California. Brown, by executive order, forbids discrimination by any holder of a State license and requires State managers to "positively encourage Negroes and other minority group members to apply for jobs in state government": "Simply not discriminating is not enough."'
     n: '[[w.rarick-california-rising]], 267 and n. 41. To check: "Equality and State Jobs," San Francisco Chronicle, July 6, 1963, 7 (cited by [[w.rarick-california-rising]], 267 n.41); "Sweeping State Bias Ban," San Francisco Chronicle, Aug. 4, 1963, 13 (cited by [[w.rarick-california-rising]], 267 n.41). Names: Brown. Check: the day or days of the order; the cited reports are of July 6 and Aug. 4.'
-    tags: [state:ca, name:brown-edmund-g]
+    tags: [state:ca, name:brown-edmund-g, a:place:california]
   - id: cal.1963-07.elections-1964-7
     when: July, late
     date: 1963-07
@@ -11512,7 +11533,7 @@ entries:
     also: [france, testing]
     c: 'At the Paris lunch Nixon quotes Rousseau and surveys the alliance. De Gaulle: negotiate with China while it needs American friendship, and seek détente; "Are you going to break down the Berlin Wall? If you are not ready to make war, make peace," from strength. The toast: "I realise that you have been checked in the pursuit of your goals. But I have a great sense that some time in the future, without doubt, you will serve your country again in an even higher capacity." Bohlen calls it several times "a really remarkable statement"; Nixon says it is the first time anybody has said so.'
     n: '[[w.aitken-nixon]], ch. 15 at nn.29, 31. Made public: Aitken, 1993. See [[cal.1963-07.europe-and-the-alliance-2]]. Names: Nixon, de Gaulle, Bohlen.'
-    tags: [name:nixon-richard-m, name:de-gaulle-charles, name:bohlen-charles-e]
+    tags: [name:nixon-richard-m, name:de-gaulle-charles, name:bohlen-charles-e, a:place:paris, a:polity:prc, a:place:berlin]
   - id: cal.1963-07.comecon
     when: July
     date: 1963-07

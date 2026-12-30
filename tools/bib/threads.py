@@ -66,6 +66,11 @@ STYLE
     day to cal.html#d<date> (`onward`). A part a later plan dropped is its own thread's by its whole name, the page's
     less its unit (`retired_of`), never a thread's whose name its name begins with; where the thread is one page
     again, it forwards there.
+11. A thread of every country's ("Iron and steel", "Trade") names in `inherits:` the national threads of its matter
+    ("U.S.: Steel", "China: Industry: Iron and steel"): its page lists their entries and their subthreads' beside its own
+    (the owner, Dec. 29, 2026: "global; with its own thread page to 'inherit' the national X threads"), and its head
+    names them. The entries themselves take the national thread alone; the calendar's index dates each thread by its
+    own entries, as before.
 """
 import datetime
 import html
@@ -113,15 +118,35 @@ def part_index(ps, iso):
     return i
 
 
+def inherited(lst, slug):
+    """The threads whose entries slug's page lists beside its own (STYLE 11), those with entries, in th.yaml's order."""
+    from . import build
+    T, fam = lst.threads(), build.thread_members(lst)
+    return [s for s in store.as_list((T.get(slug) or {}).get("inherits")) if s in T and fam.get(s)]
+
+
+def _with_inherited(lst, slug, own):
+    """own, and the families of the threads slug inherits, an entry once, in the calendar's order."""
+    from . import build, chron
+    more = inherited(lst, slug)
+    if not more:
+        return own
+    fam, all_ = build.thread_members(lst), {e["id"]: e for e in own}
+    for s in more:
+        all_.update((e["id"], e) for e in fam[s])
+    return chron.sort(lst, list(all_.values()))
+
+
 def members(lst, slug):
     from . import build
-    return build.index_members(lst).get(slug, [])
+    return _with_inherited(lst, slug, build.index_members(lst).get(slug, []))
 
 
 def family(lst, slug):
-    """The entries of the thread and of every thread under it, an entry once (build.thread_members)."""
+    """The entries of the thread, of every thread under it and of those it inherits, an entry once
+    (build.thread_members)."""
     from . import build
-    return build.thread_members(lst).get(slug, [])
+    return _with_inherited(lst, slug, build.thread_members(lst).get(slug, []))
 
 
 def slugs(lst):
@@ -150,7 +175,7 @@ def name_under(lst, slug, top):
     from . import build
     line = lst.thread_line(slug)
     line = line[:line.index(top)] if top in line else line
-    return ": ".join(build.thread_label(lst.threads()[s].get("s") or s) for s in reversed(line))
+    return ": ".join(build.thread_label(lst.threads()[s].get("s") or s, lst.threads()[s].get("us")) for s in reversed(line))
 
 
 def span(ents):
@@ -512,10 +537,14 @@ def _head(series, lst, slug, text_html, lo, hi, n, whole):
     par, have = te.get("parent"), slugs(lst)
     if par and par != slug and par in have:
         links.append(f'Part of <a href="{page_of(par)}.html">{esc(build.thread_name(lst, par))}</a>')
+    heirs = [s for s in inherited(lst, slug) if s in have]
+    if heirs:                               # STYLE 11
+        links.append("It lists too the entries of " + ", ".join(
+            f'<a href="{page_of(s)}.html">{esc(build.thread_name(lst, s))}</a>' for s in heirs))
     kids = [s for s in have if lst.threads()[s].get("parent") == slug and s != slug]
     if kids and not whole:                  # a part: the subthreads' names; the list is on the thread's own page
         links.append("Subthreads: " + ", ".join(
-            f'<a href="{page_of(s)}.html">{esc(build.thread_label(lst.threads()[s].get("s") or s))}</a>' for s in kids))
+            f'<a href="{page_of(s)}.html">{esc(build.thread_label(lst.threads()[s].get("s") or s, lst.threads()[s].get("us")))}</a>' for s in kids))
     links.append('<a href="threads.html">All threads</a>')
     out.append(f'<p class="logic">{line} ' + ". ".join(links) + ".</p>")
     if whole:
