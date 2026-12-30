@@ -7392,26 +7392,8 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1568: all'
         - 'w.brothers-in-arms 364 & n.24: ?'
+        - 'w.luthi-sino-soviet-split 173: all'
     tags: [polity:prc, vis:only:prc+ussr]
-    conflict:
-      - field: src
-        ours:
-          c: 465198cf
-          rows:
-            - 'w.deng-xiaoping-nianpu-1904 III, 1568: all'
-            - 'w.brothers-in-arms 364 & n.24: ?'
-        theirs:
-          c: da78d24f
-          rows:
-            - 'w.deng-xiaoping-nianpu-1904 III, 1568: all'
-            - 'w.brothers-in-arms 364 & n.24: ?'
-            - 'w.luthi-sino-soviet-split 173: all'
-        base:
-          c: da78d24f
-          rows:
-            - 'w.deng-xiaoping-nianpu-1904 III, 1568: all'
-            - 'w.brothers-in-arms 364 & n.24: ?'
-        from: git merge lists/cal/196007.yaml
   - id: cal.1960-07-06.states-and-cities
     when: July 6
     date: '1960-07-06'
@@ -24211,7 +24193,7 @@ entries:
     place: beidaihe
     thread: china-leadership
     c: Beidaihe, the plenary session, Mao presiding.{1} Li Fuchun and Mao speak (below).{6}
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 18, 1960; [[w.yang-shangkun-riji]], I, 528 (July 18, 1960; 4 to 8:30 p.m.; Li Fuchun on planning); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 18, 1960; Deng at the plenary; Li Fuchun''s report on the plan). [[w.peng-zhen-nianpu-1902]], IV, 47 (July 18, 1960, afternoon; Peng Zhen at the plenary hearing Li Fuchun on the economic plan); [[w.lin-yunhui-wutuobang-yundong]], 584 n.138 (Mao''s speech of July 18 at Beidaihe: self-reliance, hard work). Made public: 1999. Names: Mao Zedong, Li Fuchun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 18, 1960; [[w.yang-shangkun-riji]], I, 528 (July 18, 1960; 4 to 8:30 p.m.; Li Fuchun on planning); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 18, 1960; Deng at the plenary; Li Fuchun''s report on the plan). [[w.peng-zhen-nianpu-1902]], IV, 47 (July 18, 1960, afternoon; Peng Zhen at the plenary hearing Li Fuchun on the economic plan); [[w.lin-yunhui-wutuobang-yundong]], 584 n.138 (Mao''s speech of July 18 at Beidaihe: self-reliance, hard work); [[w.luthi-sino-soviet-split]], 176–77. Made public: 1999. Names: Mao Zedong, Li Fuchun.'
     src:
       c: ad4d0472
       rows:
@@ -24220,46 +24202,8 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1566: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 47: ?'
         - 'w.lin-yunhui-wutuobang-yundong 584 n.138: ?'
+        - 'w.luthi-sino-soviet-split 176–77: 1'
     tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, a:place:beidaihe]
-    conflict:
-      - field: n
-        ours: '[[w.zedong-mao-zedong-nianpu]], IV, July 18, 1960; [[w.yang-shangkun-riji]], I, 528 (July 18, 1960; 4 to 8:30 p.m.; Li Fuchun on planning); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 18, 1960; Deng at the plenary; Li Fuchun''s report on the plan). [[w.peng-zhen-nianpu-1902]], IV, 47 (July 18, 1960, afternoon; Peng Zhen at the plenary hearing Li Fuchun on the economic plan); [[w.lin-yunhui-wutuobang-yundong]], 584 n.138 (Mao''s speech of July 18 at Beidaihe: self-reliance, hard work). Made public: 1999. Names: Mao Zedong, Li Fuchun.'
-        theirs: '[[w.zedong-mao-zedong-nianpu]], IV, July 18, 1960; [[w.lengxi-shinian-lunzhan-1956-1966]], 335 (Mao, as Li Fuchun spoke of Khrushchev''s pressing the Chinese at Bucharest: the Soviet people''s past help not to be forgotten, but self-reliance now; Lenin''s road, socialism in one country; Mao stressed it on the 18th because the CPSU''s letter of the 16th had come); [[w.yang-shangkun-riji]], I, 528 (July 18, 1960; 4 to 8:30 p.m.; Li Fuchun on planning); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 18, 1960; Deng at the plenary; Li Fuchun''s report on the plan); [[w.mao-zedong-zhuan]], V, ch. 66 (July 18: Li Fuchun reports to the conference on the domestic economy, and the conference turns to domestic questions). [[w.peng-zhen-nianpu-1902]], IV, 47 (July 18, 1960, afternoon; Peng Zhen at the plenary hearing Li Fuchun on the economic plan); [[w.mao-zedong-sixiang-wansui]], IV, 335; [[w.lin-yunhui-wutuobang-yundong]], 584 n.138 (Mao''s speech of July 18 at Beidaihe: self-reliance, hard work); [[w.luthi-sino-soviet-split]], 176–77. Made public: 1999. Check: [[w.mao-zedong-sixiang-wansui]], IV, 335 prints the extract in two parts, set apart by a row of crosses; whether the second, on the team and the plots, is of this session. Names: Mao Zedong, Li Fuchun, Khrushchev.'
-        base: '[[w.zedong-mao-zedong-nianpu]], IV, July 18, 1960; [[w.lengxi-shinian-lunzhan-1956-1966]], 335 (Mao, as Li Fuchun spoke of Khrushchev''s pressing the Chinese at Bucharest: the Soviet people''s past help not to be forgotten, but self-reliance now; Lenin''s road, socialism in one country; Mao stressed it on the 18th because the CPSU''s letter of the 16th had come); [[w.yang-shangkun-riji]], I, 528 (July 18, 1960; 4 to 8:30 p.m.; Li Fuchun on planning); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 18, 1960; Deng at the plenary; Li Fuchun''s report on the plan); [[w.mao-zedong-zhuan]], V, ch. 66 (July 18: Li Fuchun reports to the conference on the domestic economy, and the conference turns to domestic questions). [[w.peng-zhen-nianpu-1902]], IV, 47 (July 18, 1960, afternoon; Peng Zhen at the plenary hearing Li Fuchun on the economic plan); [[w.mao-zedong-sixiang-wansui]], IV, 335; [[w.lin-yunhui-wutuobang-yundong]], 584 n.138 (Mao''s speech of July 18 at Beidaihe: self-reliance, hard work). Made public: 1999. Check: [[w.mao-zedong-sixiang-wansui]], IV, 335 prints the extract in two parts, set apart by a row of crosses; whether the second, on the team and the plots, is of this session. Names: Mao Zedong, Li Fuchun, Khrushchev.'
-        from: git merge lists/cal/196007.yaml
-      - field: src
-        ours:
-          c: ad4d0472
-          rows:
-            - 'w.zedong-mao-zedong-nianpu IV, July 18, 1960: 1'
-            - 'w.yang-shangkun-riji I, 528: 1'
-            - 'w.deng-xiaoping-nianpu-1904 III, 1566: ?'
-            - 'w.peng-zhen-nianpu-1902 IV, 47: ?'
-            - 'w.lin-yunhui-wutuobang-yundong 584 n.138: ?'
-        theirs:
-          c: 9c275c3e
-          rows:
-            - 'w.zedong-mao-zedong-nianpu IV, July 18, 1960: 1, 2, 3, 4'
-            - 'w.lengxi-shinian-lunzhan-1956-1966 335: 3'
-            - 'w.yang-shangkun-riji I, 528: 1'
-            - 'w.deng-xiaoping-nianpu-1904 III, 1566: ?'
-            - 'w.mao-zedong-zhuan V, ch. 66: 2'
-            - 'w.peng-zhen-nianpu-1902 IV, 47: ?'
-            - 'w.mao-zedong-sixiang-wansui IV, 335: 3, 5'
-            - 'w.lin-yunhui-wutuobang-yundong 584 n.138: ?'
-            - 'w.luthi-sino-soviet-split 176–77: 1, 2, 3, 4, 5'
-        base:
-          c: 9c275c3e
-          rows:
-            - 'w.zedong-mao-zedong-nianpu IV, July 18, 1960: 1, 2, 3, 4'
-            - 'w.lengxi-shinian-lunzhan-1956-1966 335: 3'
-            - 'w.yang-shangkun-riji I, 528: 1'
-            - 'w.deng-xiaoping-nianpu-1904 III, 1566: ?'
-            - 'w.mao-zedong-zhuan V, ch. 66: 2'
-            - 'w.peng-zhen-nianpu-1902 IV, 47: ?'
-            - 'w.mao-zedong-sixiang-wansui IV, 335: 3, 5'
-            - 'w.lin-yunhui-wutuobang-yundong 584 n.138: ?'
-        from: git merge lists/cal/196007.yaml
     time_range:
       - 1960-07-18T04:00Z
       - 1960-07-18T10:00Z

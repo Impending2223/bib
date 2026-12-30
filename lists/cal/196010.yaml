@@ -416,9 +416,6 @@ entries:
     place: nyc
     thread: soviet-union-un
     c: Khrushchev to the General Assembly; he attacks the United States and its allies, and says only the admission of Communist China can avert the danger of nuclear war. Wadsworth speaks the same day.{1} In the agenda debate on Chinese representation, Khrushchev answers Wadsworth's case against inclusion and asks what happens if the socialist countries leave the United Nations.{5} Boland rules his remarks on Franco out of order, and they are left out of the record.{6} Only Communist China's admission, he says, could bring the U.N. normal work and in time disarmament.{3}
-    cut_from:
-      '5': '2'
-      '6': '2'
     n: '[FRUS 1958–60, II, doc. 200](https://history.state.gov/historicaldocuments/frus1958-60v02/d200) (editorial note; U.N. doc. A/PV.881); [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note). [[w.cq-weekly-report]], Oct. 7, 1960, 1680. [[w.prezidium-tsk-kpss-1954]], I, 1077 n.1 (the editors); [[w.luthi-sino-soviet-split]], 186. To check: U.N. doc. A/PV.881; The New York Times, Oct. 2, 1960; [[w.khrushchev-khrushchev-remembers-1974]], 472–73 (by FRUS 1958–60, II, doc. 200, an account that apparently runs this day together with Oct. 11). See [[cal.1960-09-23.soviet-union]]. Names: Khrushchev, Wadsworth, Boland, Franco.'
     src:
       c: 8a1374cd
@@ -427,32 +424,13 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 5, 6'
         - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
         - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 5'
+        - 'w.luthi-sino-soviet-split 186: 1, 5, 6, 3'
+    cut_from:
+      '5': '2'
+      '6': '2'
+      '3': '2'
+      '4': '2'
     tags: [name:khrushchev-nikita-s, name:wadsworth-james-j, name:boland-frederick-h, name:franco-y-bahamonde-francisco, a:polity:us, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: 8a1374cd
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 5, 6'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
-            - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 5'
-        theirs:
-          c: 8a1374cd
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 2'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
-            - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 2'
-            - 'w.luthi-sino-soviet-split 186: 1, 2, 3'
-        base:
-          c: 8a1374cd
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 2'
-            - 'w.cq-weekly-report Oct. 7, 1960, 1680: 3'
-            - 'w.prezidium-tsk-kpss-1954 I, 1077 n.1: 2'
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-01.soviet-union-un-3
     when: Oct. 1–2
     date: '1960-10-01'
