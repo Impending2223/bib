@@ -12,6 +12,7 @@ The rules, field by field (three-way: base = what the editor started from):
     unchanged on one side      -> take the other side's change
     same change on both sides  -> take it
     tags / also / aliases      -> set merge: keep both sides' additions, honor removals
+    cut_from                   -> goes with the cuts: a conflict wherever they are one (cuts.py, STYLE 4)
     different text changes     -> CONFLICT: ours stays in place; both versions are
                                   recorded in the entry's `conflict:` list
 A conflict never blocks the merge. It is data: `./bib conflicts` lists them,
@@ -46,6 +47,7 @@ def three_way(base, ours, theirs, source):
     """Merge one entry. base may be None (unknown). Returns the merged entry."""
     out = {"id": ours.get("id") or theirs.get("id")}
     conflicts = list(ours.get("conflict", [])) + [c for c in theirs.get("conflict", []) if c not in ours.get("conflict", [])]
+    had = len(conflicts)
     fields = [f for f in store.ENTRY_FIELDS if f not in SKIP]
     fields += [f for f in list(ours) + list(theirs) if f not in fields and f not in SKIP]
     for f in fields:
@@ -53,6 +55,9 @@ def three_way(base, ours, theirs, source):
         o, t = ours.get(f), theirs.get(f)
         if o == t:
             v = o
+        elif f == "cut_from" and any(c.get("field") == "cuts" for c in conflicts[had:]):
+            v = o                   # ours, with our cuts: theirs alone would say a number of our line had been cut
+            conflicts.append({"field": f, "ours": o, "theirs": t, "base": b, "from": source})
         elif f in SET_FIELDS:
             v = _set_merge(b if base else [], o, t) or None
         elif base is not None and b == o:
@@ -500,7 +505,8 @@ def op_edit(series, body, source, report, touched):
     if not body.get("base"):
         # No base: the editor did not say which version they changed. Apply,
         # and say so; use a base whenever two hands may be at work.
-        merged = theirs
+        from . import cuts as _cuts
+        merged = _cuts.drop_live(theirs)      # its line may have a number since cut in two (cuts.py, STYLE 4)
         note = "applied without a base (last writer wins)"
     else:
         base = find_base(series, eid, _base(body["base"]))
@@ -832,6 +838,9 @@ def resolve(series, eid, take, field=None):
     else:
         new.pop("conflict", None)
     new = store.normalize_entry(new)
+    if not any(c.get("field") in LINE_FIELDS[:3] for c in left):
+        from . import cuts as _cuts
+        _cuts.drop_live(new)                  # the line taken may have a number the other side cut (cuts.py, STYLE 4)
     if new.get("c") != cur.get("c"):
         # The line settled to another text: renew the map's hash where its parts are all still in the line, as
         # op_edit does on a clean merge (cuts.py, STYLE 12; Dec. 18, 2026: 41 maps left stale by tools/threeway.py).

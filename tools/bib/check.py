@@ -222,17 +222,6 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
                           "day with the tag ok:loose-at)", "loose-at-differs"))
     return out
 
-def ids_twice(series):
-    """An id two entries hold: a link to it reaches one of them alone, and the index is made whole at every merged op."""
-    held = {}
-    for lst in series.lists.values():
-        for sec, e in lst.entries():
-            if "id" in e:
-                held.setdefault(e["id"], []).append(sec.file or sec.id)
-    return [(ERROR, eid, "general", f"id held by {len(f)} entries ({', '.join(f)}): give the later one its own "
-             "(./bib new-id)") for eid, f in held.items() if len(f) > 1]
-
-
 def run(series, only=None, context=None):
     """Every problem, (level, where, rule, message), in the steps' order (steps()), whatever process found it and
     whether read now or kept. The list files' sheets (sheets.py) are read or made, and the steps that need none of them
@@ -248,7 +237,7 @@ def run(series, only=None, context=None):
             got.update(zip(names, probs))
     finally:
         markup.WORKS = shown
-    out = [] if only else ids_twice(series)
+    out = []
     for name, _, _ in todo:
         for lvl, where, rule, msg in got[name]:
             if not (lvl == WARN and f"ok:{rule}" in tags.get(where, ())):
@@ -626,7 +615,7 @@ def warns_from(rule, get):
 
 
 def ids(w):
-    out, seen = [], {}
+    out, seen, whole = [], {}, set()
     for lst in w.series.lists.values():
         for sec, e in lst.entries():
             eid = e.get("id")
@@ -637,6 +626,9 @@ def ids(w):
                 out.append((ERROR, eid, "general", f"id must start with '{lst.key}.'"))
             if not re.match(r"^[a-z0-9][a-z0-9.\-]*$", eid):
                 out.append((ERROR, eid, "general", "id may hold only a-z, 0-9, '.', '-'"))
+            if eid in whole:                  # Dec. 30, 2026: one id stood on two entries from Dec. 24, unseen
+                out.append((ERROR, eid, "general", "the id stands on two entries: give one another id, or combine them"))
+            whole.add(eid)
             for k in [eid] + e.get("aliases", []):
                 if k in seen and seen[k] != eid:
                     out.append((ERROR, eid, "general", f"id or alias {k!r} also used by {seen[k]}"))
@@ -786,6 +778,11 @@ def cuts_step(w):
         if cf is not None and (not isinstance(cf, dict) or not e.get("cuts") or
                                any(not re.fullmatch(r"\d+", str(k)) or not re.fullmatch(r"\d+", str(v)) for k, v in cf.items())):
             out.append((ERROR, e["id"], "cuts", "cut_from: {new number: the number it was cut from}, on a line with cuts"))
+        else:
+            for new, old in cuts.live_olds(e):
+                out.append((ERROR, e["id"], "cuts", f"cut_from: {new} is said to be cut from {old}, and {old} is still in "
+                            "the line, so a row that names it takes in both: take the cut_from line out, once each such "
+                            "row names the numbers of its own words (cuts.py, STYLE 4)"))
     return out
 
 
