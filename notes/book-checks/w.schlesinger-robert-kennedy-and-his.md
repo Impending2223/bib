@@ -888,3 +888,48 @@ No unit of these rows is passed over on a ground of C10 or C11.
 - p. 314: the commission's "very unpleasant meeting" with Robert Kennedy: no date (Wofford, Hackman interview, Feb. 3, 1969, 147).
 - p. 288: the Southern Regional Council's reminder that the Presidency is "the center of American energy": no date on the page (Brauer).
 - p. 268: the Senate Judiciary hearing of June 6, 1961 on the racketeering bills (the old row's lead, from the Digest, not from this book): not read.
+
+## The rows passed over, read again, third run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-3`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on pp. 358, 400, and plus 40 on p. 724). Read: the pages of the rows from 358 to 402 and their notes (the text layer). Stopped at p. 402: the rows from p. 411 on are not read and stay in `passed-over-for-reader.tsv`. The calendar was searched by words and dates over `lists/cal/` and each new id put to `./bib dupes`. The cites already made to the book were not rechecked except where a row takes them. Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 286 | 358 | added to `cal.1963-06.king` (Young's account; Levison's) |
+| 287 | 362 | new `cal.1963-08-28.king` |
+| 609 | 363-64 | cited to `cal.1964-11-21.civil-rights-the-executive` |
+| 409, 626 | 364 | already in: cited to `cal.1963-11-01.civil-rights-bill`, with a Check |
+| 288 | 369 | cited to `cal.1961-08-05.democratic-party`; added to `cal.1961-05-22.democratic-party`; new `cal.1962-02-01.democratic-party`, `cal.1961.transition-and-staff-10` |
+| 288, 289 | 369-70 | new `cal.1963-06-02.robert-kennedy`, `cal.1962-05-02.transition-and-staff`; the Bailey letter was in (`cal.1961-07-19.democratic-party`) |
+| 289 | 370 | new `cal.1962.elections-1962-33` |
+| 290 | 372 | new `cal.1962.elections-1962-34` |
+| 291 | 374-75 | new `cal.1961.court-2` (Hughes); Bohanon and Garza are leads |
+| 610 | 382-83 | new `cal.1961.crime-and-hijacking-15`; added to `cal.1961-10-09.crime-and-hijacking`, `cal.1962-06.crime-and-hijacking` |
+| 292 | 383-84 | Chacharis and the McCloskey suit are leads |
+| 293 | 386-87 | new `cal.1961.crime-and-hijacking-16`, `cal.1961-01-20.transition-and-staff-18`; added to `cal.1961-02-22.robert-kennedy` |
+| 611 | 387-89 | new `cal.1961.robert-kennedy-5`; added to `cal.1961-04-15.latin-america-dominican-republic`, `cal.1961-12.robert-kennedy`, `cal.1963-04.robert-kennedy` |
+| 612 | 389-91 | added to `cal.1963-07.robert-kennedy`, `cal.1963-08-02.robert-kennedy`, `cal.1963-08-30.robert-kennedy`, `cal.1963-09-03.robert-kennedy` (a Check: Staten Island); new `cal.1963-09-03.robert-kennedy-2` |
+| 613 | 392-93 | added to `cal.1961-04-07.robert-kennedy`, `cal.1961-03-28.robert-kennedy`; new `cal.1963.court-6`, `cal.1963-03.court`, `cal.1964.court` |
+| 614 | 393 | cited to `cal.1963-03-08.court` with a Check (the book has the Criminal Justice Act bill drafted after Gideon; it went to Congress before); added to `cal.1963.crime-and-hijacking-12`; new `cal.1961-11-06.robert-kennedy`, `cal.1962-07-03.robert-kennedy` |
+| 294 | 395-96 | new `cal.1963.intelligence-9`; Service's back pay a lead; Biddle's letters were in |
+| 295 | 400 | added to `cal.1964-02-04.legislatures` |
+| 296 | 401-02 | new `cal.1962.antitrust`, `cal.1963.antitrust`; added to `cal.1961-11-13.robert-kennedy` |
+
+Duplicates named by patch-check were read (`cal.1962-02-01.robert-kennedy`, Robert Kennedy's departure on tour, against the Evans memorandum; `cal.1963-03.robert-kennedy` and `-2` against the bail order; the others are loose dates on other matters): each tells another unit. One new `follows:` (the ride to the Capitol before the inauguration) and one (the Willard after the March). Witnesses: new rows in `inbox/witnesses/`, none read; edges added to the by-work file. New people rows: `francis-a-allen`, `william-g-hundley`, `j-vincent-keogh`, `justin-feldman`, `peter-maas`.
+
+## Passed over (the rows read again, third run)
+
+The list: the rows' units above that are neither told nor already in nor among the leads below.
+
+No unit of these rows is passed over on a ground of C10 or C11.
+
+## Leads (the rows read again, third run)
+
+- p. 369: Robert Kennedy's three telephone calls in one afternoon to Day over one rural letter carrier for a town in Mississippi, and his word on postmaster appointments: no date on the page (Day, *My Appointed Round*, 9).
+- p. 374-75: Kerr's demand that Luther L. Bohanon be named district judge, the ABA and Justice finding him unqualified, White and Geoghegan telling Kerr, the stalled tax bill, the President asking through Bobby Baker, Robert Kennedy giving way: the page gives no year (RFK, Lewis interview, Dec. 4, 1964; Baker, *Wheeling and Dealing*, 84). Bohanon's commission would date it.
+- p. 375: Reynaldo Garza's appointment, the ABA's three refusals, Johnson's exhortation: no date on the page (Clark, Hackman interview, 71-74).
+- p. 383-84: George Chacharis, mayor of Gary, brought by Ray Madden to Robert Kennedy, indicted, convicted: no date on the page.
+- p. 384: the Civil Division's suit against McCloskey's firm over a Veterans' Administration hospital, approved by Robert Kennedy: no date on the page (Douglas, Hackman interview, June 11, 1970, 30).
+- p. 388: the Dominican consul general's report to Trujillo of Cassini's offer to arrange a meeting with Joseph Kennedy or the President, and the payments of nearly $200,000: "at an early point", no date.
+- p. 393: the Office of Criminal Justice, and the halfway houses: no date on the page.
+- p. 395: John Stewart Service's suit for back pay, settled on Robert Kennedy's word: no date on the page (Douglas, Hackman interview, 31-32).
