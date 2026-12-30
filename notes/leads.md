@@ -7593,7 +7593,6 @@ Open questions:
 - Bowles, *Promises to Keep*, 470-71 (XXII 85): not read.
 - Khrushchev's letter of Jan. 6 to Nasser (XVII 182): not read.
 - Seaborg, *Journal*, III, 159 (VII 126): not read; Keeny's summary of the 497th NSC meeting, Kennedy Library.
-- Records of Kennedy's talk with Adoula after lunch on Feb. 5 (XX 200, 201): another reading list's.
 - Akalovsky's summary for Moscow (XIV 277 n.3), telegram 1780: not read.
 
 ## FRUS documents of Feb. 1-3, 1962 (frus-1962-02-1; notes/book-checks/frus-1962-02-1-sonnet.md)
@@ -7611,3 +7610,18 @@ Open questions:
 - XXIII, doc. 426: which Johnson reported on Thailand ("Check:" on the entry).
 - VII-IX mf, doc. 79: the "Dr. Gerald W. Sol" and "General Austin W. Bathe" of the list of those present.
 - II, doc. 44: the oppositionist "Dr. Den" ("Check:" on the entry).
+
+## FRUS documents of Feb. 4-7, 1962 (frus-1962-02-2; notes/book-checks/frus-1962-02-2-sonnet.md)
+
+### Sources not reached
+
+- Unprinted records named in the footnotes, registered as witnesses (the file above): Young's telegrams 1098, 1777 and of Feb. 3 (XXIII 427); Brown 1102 and Vientiane 1089 (XXIV 288); Brown 1123 (XXIV 291); the British record of the Roberts-Pushkin talk (XXIV 288 n.4); Stikker's talks with Kohler, McGhee and Ball (XIII 125 n.0); Elisabethville and Department telegrams on Tshombe's visa (XX 202); the Kohler paper on German bilateral talks (XIV 282 n.6).
+- `cal.1962-02-01.europe-and-the-alliance`: NDP 62/2 itself, not found (XIII 125 n.1).
+
+### Events and figures not settled
+
+- `cal.1962-02-07.vietnam-pacification` and parts: Thompson's Delta Plan is told as by Feb. 7, the day pencilled on its covering note; its place names stand as printed (Rinh Duong, Ben Gat, Minh Long, Vinh Rinh).
+- `cal.1962-02-05.japan-4`: the Chinese loans to Burma are printed "#160 million".
+- `cal.1962-01-31.thailand`: the day and the telegram's number are matched from two notes.
+- `cal.1962-02-07.vietnam-macv-2`: that Harkins's promotion went to the Senate on Feb. 8 as planned is not yet read.
+- `cal.1962-02-07.united-nations-2`: whether Truman held the Kansas City press conference.
