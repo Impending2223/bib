@@ -7637,3 +7637,19 @@ Open questions:
 ### Sources not reached
 
 - Named by the documents, none opened: the U.S. base survey team's report of Mar. 7 (771.56311/3-762; XXI 131); XXV 52, the Mar. 30 meeting (`cal.1962-03-30.transition-and-staff`); the Soviet paper, Moscow telegram 2177 (XIV 284 n.2); Linner's letter of Feb. 10 (U.N. doc. S/5053/Add.7; *American Foreign Policy: Current Documents, 1961*, 834-36; XX 204 n.4); the White House announcement of Feb. 16 (*American Foreign Policy: Current Documents, 1962*, 1411-12; IX 242).
+
+## FRUS documents of Feb. 10-12, 1962 (frus-1962-02-4; notes/book-checks/frus-1962-02-4-sonnet.md)
+
+### Sources not reached
+
+- `cal.1962-02-12.ghana`: the body of the paper on Ghanaian subversion is not printed (FRUS 1961-63, XXI, doc. 244).
+- `cal.1962-02-12.west-new-guinea-5`: no record found of Ball's talk with van Roijen of Feb. 12 beyond Ball's account (XXIII, doc. 229 n.3).
+- `cal.1962-02-12.laos`: no account of the President's meeting of 4:15 to 6:20 found (XXIV, doc. 293 n.1); the day is not named.
+- `cal.1962-02-12.vietnam-pacification`: the draft NISC directive is not printed.
+- The other records behind "To check:" in this run's entries are in the witness registry.
+
+### Events and figures not settled
+
+- `cal.1962-02-10.press`: the first name of the *Wall Street Journal* reporter (FRUS gives "Henry Beecher"; `cal.1962-02-06.press-and-broadcasting` has the surname alone).
+- `cal.1962-02-10.japan` (dated Feb. 5 at the merge): that the talk on the cotton fee was at the Feb. 5 meeting (XXII, docs. 349, 351; "Check:" on the entry).
+- `cal.1962-01-18.africa-2`: Pusiga is north of Tamale by DDF, in northern Dahomey by FRUS ("Check:" on the entry).
