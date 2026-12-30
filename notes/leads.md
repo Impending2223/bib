@@ -7698,3 +7698,9 @@ Each awaits a source that gives its time; the book gives none.
 - The Embassy's telegrams 1613 (June 13) and 1673 (June 22) from Vientiane (POL 27 LAOS).
 - Khrushchev to Johnson, Feb. 28, 1964 (FRUS 1964–68, XI, doc. 15): the desalting proposal.
 - White House press release of July 16, 1964 (RG 359): the desalting meeting's delegation.
+
+## FRUS June 24-26, 1964 (frus-1964-06-9, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-9-sonnet.md)
+
+### Sources not reached or not read
+- FRUS 1964–68, I, doc. 228 (Johnson's letter to Taylor as sent): cal.1964-06-25.vietnam-3.
+- FRUS 1961–63, XIII, doc. 338 and notes (Rusk's talks on the forged paper with Franco Nogueira in Athens and Pereira in Washington): cal.1964-06-26.angola.
