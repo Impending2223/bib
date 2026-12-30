@@ -15,7 +15,9 @@ STYLE
    remark, a quotation, a second document: no row, and the `what` is printed as it stands. Nothing is guessed.
 2. The date in the words must be the row's.
 3. A person: the row's `agent`, where the surname is his; else, by the entries whose claims rest on the record, the one tagged
-   person of the surname; else the name as written. Presidents' initials are theirs.
+   person of the surname; else the name as written. Presidents' initials are theirs. A bare "Johnson" or "Kennedy" of a file in
+   his library, while he was President, is he; a bare surname that the volumes' documents give, sixty times or more, to one man
+   alone (rows.tsv: "Rusk", "McNamara"), and "Nixon", is that man's.
 4. A telegram's post is the city the words give ("from Kabul"), with no embassy added: which country's it was is not said.
 """
 import argparse
@@ -62,7 +64,7 @@ FORMS = [re.compile(p) for p in (
 KIND = {"memo": "Memorandum", "cable": "Telegram", "tel.": "Telegram", "cable no.": "Telegram", "msg": "Telegram", "deptel": "Telegram", "embtel": "Telegram", "circ. tel.": "Circular telegram",
         "circular tel.": "Circular telegram", "circ. telegram": "Circular telegram"}
 INITIALS = {"LBJ": "johnson-lyndon-b", "JFK": "kennedy-john-f", "RFK": "kennedy-robert-f", "RN": "nixon-richard-m", "DDE": "eisenhower-dwight-d", "HHH": "humphrey-hubert-h", "MLK": "king-martin-luther-jr"}
-OFFICES = {"State": "the Department of State|State|@", "Department of State": "the Department of State|State|@", "DOS": "the Department of State|State|@", "Dept. of State": "the Department of State|State|@",
+OFFICES = {"State Dept.": "the Department of State|State|@", "State Dept": "the Department of State|State|@", "State": "the Department of State|State|@", "Department of State": "the Department of State|State|@", "DOS": "the Department of State|State|@", "Dept. of State": "the Department of State|State|@",
            "the Department": "the Department of State|State|@", "SecDef": "", "CIA": "the Central Intelligence Agency|CIA|@", "USUN": "the Mission to the United Nations|Mission to the UN|@"}
 NOT_A_NAME = re.compile(r"\b(?:Department|Embassy|Office|Committee|Council|Staff|Bureau|Agency|Board|Ministry|Chiefs|SecDef|Congress|Division|Commission|Mission|Files?|Group|House|Government|Party|Union|Secretariat|Memo|Letter|"
                         r"Cable|Conference|Command|JCSM?|MACV|CINCPAC|COMUSMACV|FBI|SAC|Director|Record|Attorney|Report|Members|President|Secretary|National|University|Press|Consul|Politburo|Bundes\w+|Staats\w+|Botschaft\w*|USIA|NSC|Task|Force|Republicans|Democrats|All|Governors|Senators|Delegates|Friends)\b|^[A-Z]{2,}$|\d")
@@ -86,6 +88,12 @@ def iso(d):
 class Names:
     def __init__(self):
         self.p = doc_rows.People()
+        n = collections.defaultdict(collections.Counter)
+        for r in csv.DictReader(open(doc_rows.OUT, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
+            for t in "; ".join((r["by"], r["to"], r["parties"])).split("; "):
+                if t.count("|") == 2 and t.split("|")[2] not in ("@", "+"):
+                    n[t.split("|")[1]][t] += 1
+        self.sole = {x: next(iter(c)) for x, c in n.items() if len(c) == 1 and (sum(c.values()) >= 60 or x == "Nixon") and x not in ("Chase", "Cleveland")}
         self.tags = collections.defaultdict(set)
         from bib import claims, footnotes
         reg = footnotes._register(self.p.series)
@@ -125,7 +133,10 @@ class Names:
             if k:
                 return self.p.show(k, sur)
             return f"{n}|{sur}|"
-        return f"{sur}|{sur}|"
+        for s_, a, b, lib in (("Johnson", "1963-11-22", "1969-01-20", r"Johnson Library|\bLBJ"), ("Kennedy", "1961-01-20", "1963-11-22", r"National Security File|\bNSF\b|President[’']s Office File|\bPOF\b")):
+            if sur == s_ and a <= str(w.get("date") or "") < b and re.search(lib, f"{w.get('where') or ''} {w.get('what')}"):
+                return self.p.show({"Johnson": "johnson-lyndon-b", "Kennedy": "kennedy-john-f"}[s_], "")
+        return self.sole.get(sur) or f"{sur}|{sur}|"
 
 
 def row(names, w):
