@@ -6,12 +6,12 @@ Read a section when your task touches it.
 
 ## The records
 
-Cite the primary record first, read and linked (C21), in these forms and from these places:
+Cite the primary record, read and linked (C21), in these forms and from these places:
 - The statute, "[77 Stat. 56](…)"; the session laws; a treaty by U.S.T. and U.N.T.S.
 - The Public Papers, "Title, [1961 Pub. Papers 1](…) (Jan. 20, 1961)" (`notes/guide/public-papers.md`). APP, linked, only where the Papers do not print the document (orders, proclamations, platforms, the campaign of 1960).
 - The Federal Register. The Congressional Record by chamber and day, "[106 Cong. Rec. 13,819](…) (1960)".
 - A hearing: govinfo; the Daily Digest's rows (`daybook/committees/`) give its day and page.
-- FRUS, with its volume's title and the document: "FRUS 1961–63, XXIV: Laos Crisis, doc. 4". The text is in `sources/frus-text/`. The link forms: "Citation forms".
+- A document that a volume prints, FRUS's among them, by the template in `documents.md`. The text is in `sources/frus-text/`. The link forms: "Citation forms".
 - The case: the U.S. Reports at the Library of Congress; the Court's own site for its Journal, records and briefs, and the recent volumes; the lower courts on case.law (`notes/guide/entries.md`, "Markup inside text"). Not Justia or CourtListener, which refuse this host.
 - The Attorney General's and OLC's opinions: `daybook/opinions.yaml`. The *Bulletin*: `daybook/bulletin/`, `sources/dsb-pages.json`.
 - A recording: the Miller Center's free page (`daybook/recordings/millercenter.yaml`); PRDE's only where the Miller Center has none, marked "(PRDE only)". Never PRDE's transcripts.
@@ -168,7 +168,7 @@ Edge kinds: copy, print, edition, transcription, translation, quotation, citatio
 
 Roots and branches. A root has nothing identifiable and recoverable upstream for the claim; a claim often has several. A branch is followed through a card you have, the daybook's FRUS, the Public Papers, a recording, the Diary, an open scan. An open upstream is named exactly, with why the branch ends, and is a lead. The tree is drawn for each part of `c`.
 
-Tying a witness to the line: a `src` op, `{id, row: 'via x.1965-02-07.bundy-to-johnson', on: '…'}`, or through the work's edge, `via w.dallek-flawed-giant 251 n.14`. A witness the series has: read it; if it supports its parts, cite it first in `n` as the primary record and set `read: true`. An unread one goes behind "To check:": "To check: Bundy to Johnson, Feb. 7, 1965, NSF, LBJ Library (cited by [[w.dallek-flawed-giant]], 251 n.14)." A witness that disputes a part is a variant, never a `via` row.
+Tying a witness to the line: a `src` op, `{id, row: 'via x.1965-02-07.bundy-to-johnson', on: '…'}`, or through the work's edge, `via w.dallek-flawed-giant 251 n.14`. A witness the series has: read it; if it supports its parts, cite it in `n` as the primary record and set `read: true`. An unread one goes behind "To check:": "To check: Bundy to Johnson, Feb. 7, 1965, NSF, LBJ Library (cited by [[w.dallek-flawed-giant]], 251 n.14)." A witness that disputes a part is a variant, never a `via` row.
 
 Amending a witness, or joining two that are one record: a row in your pending file, `{amend: x.…, set: {…}, add_from: […], add_copies: […], absorbs: x.…, why: …}` (the docstring of `witnesses.py`). FRUS duplicates: `tools/witnesses/join_frus.py`.
 
