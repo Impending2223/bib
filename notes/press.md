@@ -250,3 +250,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1967-09 | *Le Monde* | article (André Fontaine; day not given, by Sept. 25) | French withdrawal from the North Atlantic Treaty | FRUS 1964–68, XIII, doc. 266 | frus-1967-09-5
 1967-09 | (Heikal; paper not named) | article | strategic conclusions from the June war | FRUS 1964–68, XIX, doc. 449 | frus-1967-09-5
 1967-10 | (the press; papers not named) | reports, late Oct. | Yamani advocating an association of Arab oil exporting countries | FRUS 1964–68, XXXIV, doc. 266 | frus-1967-09-5
+1967-10-08 | *New York Times* | editorial | Johnson not panicking before the protectionist lobby | FRUS 1964–68, VIII, doc. 372 | frus-1967-10-3

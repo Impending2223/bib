@@ -7653,3 +7653,80 @@ Each awaits a source that gives its time; the book gives none.
 - The Humphrey-Seda memorandum of Oct. 3 (XXVI doc. 245 n.2) and the Rusk-Miki memoranda of Sept. 14 and 16 (XXIX, pt. 2, doc. 97 n.2).
 - The other parts of the Rusk-Muller talk (XXIV doc. 645, part 6 of 8).
 - The paper of May 20, 1966, on 303 Committee submissions, not found (XXXIII doc. 269 n.2).
+
+## FRUS Oct. 1-4 and after, 1967 (frus-1967-10-1, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-1-sonnet.md)
+
+- XXXIII, doc. 127: the report's body beyond the printed summary and extracts is not printed.
+- XIX, doc. 456: the discussion of technology, communications and regional cooperation is not printed; only its themes are told.
+- XI, doc. 212: the day of Foster's talk with Mendelevich rests on "yesterday" in a memorandum drafted Oct. 5.
+- The unread records registered in the witnesses file, among them the CIA's "Rolling Thunder" memorandum (V, doc. 345 n.2), and the Cabriolet memoranda cited by XI, doc. 213.
+- XXXIII, doc. 128: the Career Principals report, printed in the Foreign Service Journal, Nov. 1967, pp. 30A-30D.
+- XI, doc. 212 nn.2, 4, 6: Documents on Disarmament, 1967, for Castañeda, Miki and McNamara's posture statement.
+
+## FRUS Oct. 1967, Oct. 2-10 documents and after (frus-1967-10-3, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-3-sonnet.md)
+
+- The unprinted NSF, RG 59 and RG 330 records registered in the witnesses file (among them McNamara's talk with McMahon, I-26044/67): not read.
+- XXVII, doc. 31: whether Hasluck spoke to the General Assembly on Oct. 13.
+- XIX, doc. 464: the day of the Eban-Anderson meeting whose notes are headed "Monday, October 10", and the day of their first talk as McPherson reports it.
+
+## FRUS Oct. 1967, Oct. 4-11 documents (frus-1967-10-2, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-2-sonnet.md)
+
+Records not reached:
+- cal.1967-10-08.australia-new-zealand: Katzenbach's memorandum of Oct. 7 (FRUS 1964-68, XXVII, doc. 42) is referred to, its points not told here.
+- cal.1967-10-09.australia-new-zealand-5: Hasluck's promised memorandum is the attachment to FRUS 1964-68, XXVII, doc. 32.
+- cal.1967-10-09.malaya: Johnson's talk with Tan is FRUS 1964-68, XXVI, doc. 283.
+- cal.1967-10-05.vietnam-force-levels: telegrams 4163 and 47003 (attached, not printed).
+
+Points to settle:
+- cal.1967-10-06.angola: the matter of the 303 Committee memorandum (two pages withheld).
+- The Thai troop figures (documents 362-364) agree with the September entries: a 10,800-man brigade counts the 2,300 already going, so 8,500 are added; Johnson asks 10,000 added.
+
+## FRUS Oct. 1967, Oct. 11-19 documents and after (frus-1967-10-5, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-5-sonnet.md)
+
+Records not reached:
+- cal.1967-10-11.europe-and-the-alliance: the four sub-group reports and the Ditchley Park resume of the Harmel study (FRUS 1964-68, XIII, docs. 270-271), not printed.
+- cal.1967-10-12.west-germany-3: the Soviet memorandum of Oct. 12, Documents on Germany, 1944-1985, pp. 964-966 (XV, doc. 233 n.2).
+- cal.1967-10-12.indonesia-2: Marshall Green, Indonesia: Crisis and Transformation, 1965-1968, pp. 109-110 (XXVI, doc. 246 n.2).
+- cal.1967-10-18.singapore-3: three pages not declassified (XXVI, doc. 286).
+
+Points to settle:
+- cal.1967-12-14.foreign-aid: FRUS 1964-68, XXXI, doc. 495 n.4 dates Congress's passage of the Conte-Long amendment Jan. 8, 1968; Public Law 90-249 was approved Jan. 2.
+- cal.1967-10-19.europe-and-the-alliance-11: which Holmes. cal.1967-10-18.middle-east-six-day-war-aftermath: which Hope.
+
+## FRUS Oct. 1967, Oct. 11-13 documents (frus-1967-10-4, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-4-sonnet.md)
+
+Records not reached:
+- cal.1967-10-21.middle-east, cal.1967-11-21.middle-east-six-day-war-aftermath: the texts of the Kosygin-Johnson letters of Oct. 20 and 23 and Nov. 19 and 21 (FRUS 1964-68, XIV, doc. 251 refers them to vol. XIX).
+- The unprinted records named in the footnotes of these documents are registered as witnesses (sources/witnesses/1967.yaml).
+
+Points to settle:
+- cal.1967-10-13.singapore-2: a line of XXVI, doc. 284 on the frictions with Lee two years before is not declassified.
+- cal.1967-10-12.egypt-2: four and a half lines of XIX, doc. 469 on Nasser are not declassified.
+- cal.1967-10-13.singapore-7: Lee's "stop the bombing" communique with India is not dated (XXVI, doc. 284).
+- cal.1967-10-09.australia-new-zealand-11: part of the text of the Australian memorandum is missing (XXVII, doc. 32).
+- Places not given: the McNamara-Eban talk, the Goldberg-Dobrynin and Rostow-Chernyakov talks, the balance-of-payments committee, the British Minister's words to the Iranians.
+
+## FRUS Oct. 1967, Oct. 20-24 documents and after (frus-1967-10-6, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-6-sonnet.md)
+
+National:
+- cal.1967-10-20.laos: no reply by Sullivan to the request for his private views found (FRUS 1964-68, XXVIII, doc. 315 n.3).
+- cal.1967-10-24.latin-america-mexico: the volume has no evidence that Johnson raised Ford's quota with Diaz Ordaz (XXXI, doc. 359 n.4).
+- The meeting of Ramos and Westmoreland: telegram 9951 from Saigon, Oct. 30, not read (XXVI, doc. 357 n.5).
+- Chadbourn to Bundy, Oct. 18, on de Venecia's proposals, not read (XXVI, doc. 358 n.2).
+
+Foreign:
+- Rusk and Dobrynin, Oct. 19: no record of the meeting found (XIX, doc. 481 n.2).
+- Goldberg's dinner with Kuznetsov, Oct. 25: the report not read (XIX, doc. 481).
+- Telegram 2081 from Jidda, Dec. 10, not read (XXI, doc. 304 n.3).
+
+## FRUS Oct. 1967, Oct. 21-26 documents (frus-1967-10-7, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-7-sonnet.md)
+
+National:
+- cal.1967-10-26.canada: confirm that Canada made the announcement on internal waters and that State issued its statement (Canada's and State's releases of Oct. 26).
+- cal.1967-10-25.middle-east-six-day-war-aftermath-17: the day and number of the Security Council's cease-fire resolution (Security Council records, Oct. 1967).
+
+Foreign:
+- cal.1967-10-06.angola-2: Schlosser's article itself (Rheinischer Merkur, Oct. 6, 1967) not read.
+
+Places the sources do not give, left unset:
+- The Nehru talk of Oct. 21 (XXV, doc. 467); the July and Aug. 17 units of XIII, doc. 273; the Nov. 29 Dobrynin talk (XIV, doc. 252 n.5); Hassan with Tasca (XXIV, doc. 140); the June 1967 briefing paper and the May 18, 1966 agreement (XXVI, doc. 359); Giscard's stand and the German proposal of steady pressure (XIII, doc. 272); the July Soviet message to Israel (XIX, doc. 491).

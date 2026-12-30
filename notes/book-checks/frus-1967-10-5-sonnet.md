@@ -8,11 +8,12 @@ Documents: all 25 of `notes/frus-reading/1967-10-5.tsv`, read and then printed a
 
 ## Cites held up (C29)
 
-- New entries: 113. All cite the document they are written from.
+- New entries: 120 as merged (the reader wrote 113). All cite the document they are written from.
 - Held after the check from the page, mended: 52 of the new entries, and the words added to cal.1967-10-19.economy-2 (XII, doc. 277).
 - Splits made in mending: 3 new entries on XIX, doc. 476.
 - The mends restored hedges, attributions, causes and small points to the lines.
 - Not found in the copy: none cited.
+- At the merge (Dec. 30, 2026): 65 of the reader's lines mended or split; 10 entries added by splits and one for Read's briefing book (XXVIII, doc. 311, n.2); 4 adds folded into entries the tree holds (Peru, Oct. 4; Libya, May; India, June; the Conte-Long amendment).
 
 ## Passed over
 
