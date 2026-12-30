@@ -92,8 +92,35 @@ def test_the_lines_words_settle_a_name(small):
     assert tags(small, "The Congo: Lumumba.")[0] == ["a:polity:zr"]
     t, ex = tags(small, "The Congo and Brazzaville.")
     assert t == [] and ex[0][:2] == ("Congo", "a:polity:zr")
+    assert tags(small, "The Congo and Brazzaville.", thread="congo")[0] == ["a:polity:zr"]
     assert tags(small, "Guinea and New Guinea")[0] == ["a:polity:gn"]
     assert tags(small, "New Guinea")[0] == [] and tags(small, "New Guinea")[1] == []
+
+
+def test_the_two_congos(small):
+    of = lambda c, **kw: [t[9:] for t in tags(small, c, **kw)[0]]
+    assert of("Zhou receives the envoy of the Congo (Brazzaville).") == ["cg"]
+    assert of("Youlou's Congo; de Gaulle talks with President Fulbert Youlou of the Congo.") == ["cg"]
+    assert of("Envoys of the Congo (Brazzaville) and of the Congo (Léopoldville).") == ["cg", "zr"]
+    assert of("Lukens presents his credentials to the Republic of Congo.", thread="congo-brazzaville") == ["cg"]
+    assert of("Congo (Brazzaville) speaks for Kasavubu on the Congo.", thread="congo") == ["cg", "zr"]
+    assert of("The heads of Chad, Congo and Gabon meet at Brazzaville.", tags=["polity:cg"]) == ["cg"]
+    imp = lambda c, n=None, **kw: [t[9:] for t in about.implied(dict(kw), c, n)]
+    assert imp("The Congo (Brazzaville) embassy; the Congolese revolution.") == ["cg"]
+    assert imp("The Brazzaville conference; the Congolese parties.") == ["zr"]
+    assert imp("The Congolese Government.", "cg", thread="congo-brazzaville") == ["cg"]
+
+
+def test_three_groups_take_no_nation_from_their_thread():
+    imp = lambda th, c, n: [t[9:] for t in about.implied({"thread": th}, c, n)]
+    for c in ("Drumright talks with President Chiang.", "Lei Chen prosecuted.", "The Joint Chiefs comment on NSC 6007.",
+              "Wei: the Republic aims to recover the mainland.", "The Republic of China signs.", "Refugees reach Hong Kong 香港."):
+        assert imp("china", c, "prc") == []
+    assert imp("china", "The People's Republic of China protests.", "prc") == ["prc"]
+    assert imp("china", "Beam sends his comments on the 96th meeting.", "prc") == ["prc"]
+    assert imp("china-foreign", "Chiang's planes.", "prc") == ["prc"]          # a thread under it lends as before
+    assert imp("hong-kong", "A fire.", "prc") == [] and imp("west-new-guinea", "Bot calls on Hare.", "id") == []
+    assert imp("west-new-guinea", "The Indonesian claim.", "id") == ["id"]     # the line's own word stays
 
 
 def test_a_word_of_the_language(small):

@@ -592,7 +592,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 517: 1'
         - 'w.mao-zedong-zhuan VI, ch. 76 n.78: 2, 4'
         - 'via w.mao-zedong-zhuan VI, ch.76 n.78: 2, 4'
-    tags: [name:mao-zedong, name:zhou-enlai, name:li-xiannian, name:chen-yi, polity:prc, polity:cg, vis:only:prc+cg@2.3.4, name:noumazalaye, name:xu-yixin, a:place:brazzaville]
+    tags: [name:mao-zedong, name:zhou-enlai, name:li-xiannian, name:chen-yi, polity:prc, polity:cg, vis:only:prc+cg@2.3.4, name:noumazalaye, name:xu-yixin, a:place:brazzaville, a:polity:cg]
     time_zone: Asia/Shanghai
   - id: cal.1967-10-03.china-leadership-2
     when: Oct. 3
@@ -631,7 +631,7 @@ entries:
       c: 3b32f825
       rows:
         - 'w.zhou-enlai-waijiao-huodong 517: all'
-    tags: [polity:prc, name:zhou-enlai, name:noumazalaye, polity:cg, a:place:brazzaville, a:place:peking]
+    tags: [polity:prc, name:zhou-enlai, name:noumazalaye, polity:cg, a:place:brazzaville, a:place:peking, a:polity:cg]
     time_range:
       - 1967-10-03T04:00Z
       - 1967-10-03T06:00Z
@@ -642,7 +642,7 @@ entries:
     date: '1967-10-03'
     place: peking
     thread: china-zhou-foreign
-    also: [china-foreign, pakistan, radio-and-television]
+    also: [china-foreign, pakistan]
     follows:
       - cal.1967-10-03.china-leadership-4
     c: Zhou receives Shahabuddin, Pakistan's minister of information and broadcasting, and his wife, and the Pakistani government friendship delegation he leads.
@@ -672,7 +672,7 @@ entries:
       c: fe4336e3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 517: all'
-    tags: [polity:prc, name:zhou-enlai, polity:cg, a:place:brazzaville]
+    tags: [polity:prc, name:zhou-enlai, polity:cg, a:place:brazzaville, a:polity:cg]
     time_zone: Asia/Shanghai
   - id: cal.1967-10-03.china-leadership-7
     when: Oct. 3
@@ -1186,7 +1186,7 @@ entries:
     date: '1967-10-05'
     place: peking
     thread: china-zhou-foreign
-    also: [china-foreign, china-collectivization, congo-brazzaville]
+    also: [china-foreign, congo-brazzaville]
     c: 'Zhou Enlai, in the second talks with Noumazalaye: a collective economy rests chiefly on self-reliance;{1} if tools, livestock and funds all come from the state, it collapses when circumstances change.{2}'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 188 (under Sept. 29, 1967); [[w.zhou-enlai-waijiao-huodong]], 518 (Oct. 5, 1967; afternoon, Building 5, Diaoyutai guesthouse, the second talks with Noumazalay). Made public: 1993. See [[cal.1967-09-29.china-leadership-2]]. Names: Zhou Enlai, Noumazalaye.'
     src:
@@ -1236,7 +1236,7 @@ entries:
     date: '1967-10-05'
     place: peking
     thread: china-wuhan
-    c: 'Peng Dehuai 彭德怀 begins to study *Political Economy* 《政治经济学》: he read it four months in 1960, he says.'
+    c: 'Peng Dehuai 彭德怀 begins to study *Political Economy* 政治经济学: he read it four months in 1960, he says.'
     n: '[[w.peng-dehuai-nianpu]], 813. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
   - id: cal.1967-10-05.laos
@@ -3103,8 +3103,14 @@ entries:
       - nyc
       - washington
     thread: elections-1968
-    c: 'New York harbor, the *Independence* sailing, Rockefeller on the sun deck to reporters on *Time*''s cover: "I''m not a candidate, I''m not going to be a candidate, and I don''t want to be President." Asked whether he would refuse a nomination, irritably: "I don''t want to be President." Agnew, refusing to quit: "That''s pretty definite," but it would take "a pretty emphatic individual to turn down a genuine draft." Nixon, in Washington with Republican Congressional leaders, has no doubt Rockefeller would take it.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 218–19; [[w.witcover-white-knight]], 187–88. See [[cal.1967-10-16.elections-1968]]. Names: Rockefeller, Agnew, Nixon.'
+    c: 'New York harbor, the *Independence* sailing, Rockefeller on the sun deck to reporters on *Time*''s cover: "I''m not a candidate, I''m not going to be a candidate, and I don''t want to be President." Asked whether he would refuse a nomination, irritably: "I don''t want to be President." Agnew, refusing to quit: "That''s pretty definite," but it would take "a pretty emphatic individual to turn down a genuine draft." Nixon, in Washington with Republican Congressional leaders, has no doubt Rockefeller would take it.{1} Rockefeller has financed much of Romney''s campaign, and Romney is widely taken for his stalking horse. He issues frequent bulletins that he is not a candidate; few political leaders, Nixon least, take him seriously.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 218–19; [[w.witcover-white-knight]], 187–88; [[w.wicker-one-of-us]], 298. See [[cal.1967-10-16.elections-1968]]. Names: Rockefeller, Agnew, Nixon.'
+    src:
+      c: 939e8374
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 218–19: 1'
+        - 'w.witcover-white-knight 187–88: 1'
+        - 'w.wicker-one-of-us 298: 2'
     tags: [name:rockefeller-nelson, name:agnew-spiro-t, name:nixon-richard-m, a:place:new-york-city, a:place:washington]
   - id: cal.1967.elections-1968-nixon-11
     when: Oct. 16
@@ -3393,7 +3399,7 @@ entries:
     place: daoxian
     thread: china-wuhan
     c: 'Ma''anqiao 馬鞍橋, Daoxian. The brigade head Yi Changjin 易長進 and the militia head Tang Guiting 唐貴庭 of the Shangba brigade 上壩大隊, Qiaotou commune 橋頭公社, Xianjiao district 仙腳區, accusing the middle peasant He Yuxiang 何余祥 of joining a "Chinese Freedom Party," shoot him with a fowling piece: the massacre''s last killing.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 674. Made public: Tan Hecheng 譚合成, *Xue de shenhua* (Hong Kong, 2010; by its catalogue record), the section''s source as Yang cites it ([[w.yang-jisheng-tiandi-fanfu]], II, 667 n.t1). To check: Tan Hecheng 譚合成, *Xue de shenhua: gongyuan 1967 nian Hunan Daoxian da tusha jishi* 《血的神話——公元1967年湖南道縣大屠殺紀實》 (Tiandi tushu, Hong Kong) (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 667 n.t1).'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 674. Made public: Tan Hecheng 譚合成, *Xue de shenhua* (Hong Kong, 2010; by its catalogue record), the section''s source as Yang cites it ([[w.yang-jisheng-tiandi-fanfu]], II, 667 n.t1). To check: Tan Hecheng 譚合成, *Xue de shenhua: gongyuan 1967 nian Hunan Daoxian da tusha jishi* 血的神話——公元1967年湖南道縣大屠殺紀實 (Tiandi tushu, Hong Kong) (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 667 n.t1).'
     src:
       c: 683f9dff
       rows:
@@ -3945,7 +3951,7 @@ entries:
   - id: cal.1967-10-19.press-and-broadcasting-3
     when: Oct. 19
     date: '1967-10-19'
-    thread: press-world
+    thread: press
     also: [vietnam-support]
     c: 'Johnson to Robert Manning of the *Atlantic*: he never thought there should not have been intervention or bombing; if history indicts them for Vietnam it will be for fighting a war without stirring up patriotism.'
     n: '[[w.dallek-flawed-giant]], 486. Names: Johnson, Manning.'
@@ -3999,7 +4005,7 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, Oct. 6–11: Republicans'' choice for 1968: Nixon 42 percent, Rockefeller 18, Reagan 14, Romney 13, Percy 6, Hatfield 3, Lindsay 1; no preference 3.'
-    n: '[[w.gallup-poll]], III, 2086; [[w.witcover-resurrection-of-richard-nixon]], 222 (the Republican choice). Names: Nixon, Rockefeller, Reagan, Romney, Percy, Hatfield, Lindsay.'
+    n: '[[w.gallup-poll]], III, 2086; [[w.witcover-resurrection-of-richard-nixon]], 222 (the Republican choice); [[w.wicker-one-of-us]], 301 (Nixon 42 percent, Rockefeller 18, Reagan 14, Romney 13). Names: Nixon, Rockefeller, Reagan, Romney, Percy, Hatfield, Lindsay.'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:reagan-ronald, name:romney-george-w, name:percy-charles-h, name:hatfield-mark-o, name:lindsay-john-v]
   - id: cal.1967-10-20.states-and-cities-us
     when: Oct. 20
@@ -4527,13 +4533,14 @@ entries:
     thread: opinion
     also: [elections-1968-polls, robert-kennedy-campaign]
     c: 'Gallup, Oct. 6–11: Nixon 49 percent, Johnson 45; Rockefeller 54, Johnson 40; Romney 48, Johnson 45. Robert Kennedy as the Democrat: Nixon 48, Kennedy 47; Rockefeller 47, Kennedy 46.{1} For the first time Nixon bests Johnson in a two-man test, 6 percent undecided.{2}'
-    n: '[[w.gallup-poll]], III, 2086–87; [[w.shesol-mutual-contempt]], 385 n.. [[w.witcover-resurrection-of-richard-nixon]], 222 (Nixon over Johnson). Names: Johnson, Nixon, Rockefeller, Romney, Kennedy.'
+    n: '[[w.gallup-poll]], III, 2086–87; [[w.shesol-mutual-contempt]], 385 n.. [[w.witcover-resurrection-of-richard-nixon]], 222 (Nixon over Johnson); [[w.wicker-one-of-us]], 301 (Nixon 49, Johnson 45, the first time ahead). Names: Johnson, Nixon, Rockefeller, Romney, Kennedy.'
     src:
       c: 86a73d91
       rows:
         - 'w.gallup-poll III, 2086–87: 1'
         - 'w.shesol-mutual-contempt 385 n.: 1'
         - 'w.witcover-resurrection-of-richard-nixon 222: 2'
+        - 'w.wicker-one-of-us 301: ?'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:rockefeller-nelson, name:romney-george-w, name:kennedy-robert-f]
   - id: cal.1967-10-22.war-opposition
     when: Oct. 22
@@ -4589,7 +4596,7 @@ entries:
     also: [spain, andorra]
     c: De Gaulle visits and speaks at Ax-les-Thermes in the Ariège, in Andorra (of which he is co-prince, and where he visits the radio station at Saint-Julia), at Perpignan, at Leucate in the Aude and at La Grande-Motte in the Hérault, seeing the works on the Languedoc-Roussillon coast.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Oct. 22–24, 1967. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:ad]
   - id: cal.1967-10-23.antisubversion
     when: Oct. 23
     date: '1967-10-23'
@@ -4840,7 +4847,7 @@ entries:
     also: [spain, andorra]
     c: 'De Gaulle''s address for Ramon Iglesias Navarri, bishop of Urgel and co-prince of Andorra: attachment to the ancient co-sovereignty of which the two hold the titles; the Valleys must share in economic development and social progress, which he will help.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Oct. 23, 1967, address for the bishop of Urgel, and 1967 n.104. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Iglesias Navarri.'
-    tags: [name:de-gaulle-charles, name:ramon-iglesias-navarri]
+    tags: [name:de-gaulle-charles, name:ramon-iglesias-navarri, a:polity:ad]
   - id: cal.1967-10-23.press-and-broadcasting
     when: Oct. 23
     date: '1967-10-23'
@@ -6455,17 +6462,18 @@ entries:
     date: 1967-10
     thread: democratic-party
     also: [elections-1968]
-    c: 'Lowenstein, sent by Robert Kennedy, to McGovern: McGovern, up for reelection, will not be the peace candidate; points him to Metcalf and Eugene McCarthy.{1} Metcalf: "it''s ridiculous."{2} McCarthy to McGovern: "I think I may do it." By McGovern''s account.{3} McCarthy first tells Lowenstein he thinks "Bobby should do it," then accedes, deeply disturbed by the war and what it does to American values, to the country''s view of the world and to the people''s power over policy.{4}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 825–26; [[w.witcover-resurrection-of-richard-nixon]], 227–28 (McCarthy). [[w.chester-american-melodrama]], 66–67 (by McGovern''s account). To check: George McGovern, oral history interview by L. J. Hackman, July 16, 1970, 38, 47–48, RFK Oral History Program (cited by [[w.schlesinger-robert-kennedy-and-his]], 826 n.16). Check: the days. Names: Lowenstein, Robert Kennedy, McGovern, Metcalf, Eugene McCarthy.'
+    c: 'Lowenstein, sent by Robert Kennedy, to McGovern: McGovern, up for reelection, will not be the peace candidate; points him to Metcalf and Eugene McCarthy.{1} Metcalf: "it''s ridiculous."{2} McCarthy to McGovern: "I think I may do it." By McGovern''s account.{3} McCarthy first tells Lowenstein he thinks "Bobby should do it," then accedes, deeply disturbed by the war and what it does to American values, to the country''s view of the world and to the people''s power over policy.{4} Lowenstein fails too to persuade General James Gavin and John Kenneth Galbraith to take on Johnson.{5}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 825–26; [[w.witcover-resurrection-of-richard-nixon]], 227–28 (McCarthy); [[w.wicker-one-of-us]], 295. [[w.chester-american-melodrama]], 66–67 (by McGovern''s account). To check: George McGovern, oral history interview by L. J. Hackman, July 16, 1970, 38, 47–48, RFK Oral History Program (cited by [[w.schlesinger-robert-kennedy-and-his]], 826 n.16). Check: the days. Names: Lowenstein, Robert Kennedy, McGovern, Metcalf, Eugene McCarthy, Gavin, Galbraith.'
     src:
-      c: 8c00bbf8
+      c: 2e621e4c
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 825–26: 1, 2, 3'
         - 'via w.schlesinger-robert-kennedy-and-his 826 n.16: 1, 2, 3'
         - 'w.chester-american-melodrama 66–67: 1, 3'
         - 'via x.undated.george-mcgovern-to-chester-hodgson-and-page: 1, 3'
         - 'w.witcover-resurrection-of-richard-nixon 227–28: 4'
-    tags: [name:lowenstein-allard, name:kennedy-robert-f, name:mcgovern-george, name:metcalf-lee-w, name:mccarthy-eugene-j]
+        - 'w.wicker-one-of-us 295: 5'
+    tags: [name:lowenstein-allard, name:kennedy-robert-f, name:mcgovern-george, name:metcalf-lee-w, name:mccarthy-eugene-j, name:gavin-james-m, name:galbraith-john-kenneth]
   - id: cal.1967-10.economy-surcharge
     when: Oct.
     date: 1967-10
@@ -7186,16 +7194,19 @@ entries:
     also: [civil-disorders, press]
     follows:
       - cal.1967.elections-1968-nixon-9
-    c: 'Nixon returns to the law-and-order theme at length in *Reader''s Digest*, then of 19 million circulation, "What Has Happened to America?": "Men of intellectual and moral eminence who encourage public disobedience of the law are responsible" for the followers, "the poor, the ignorant and the impressionable"; "Our judges have gone too far in weakening the peace forces as against the criminal forces"; opinion-makers and teachers in excusing lawbreaking; the "*primary* civil right" the protection from domestic violence.{1} Most of it a hard pitch for repressive police measures, the slums'' social problems granted: "we cannot have patience with urban violence. Immediate and decisive force must be the first response."{2}'
+    c: 'Nixon returns to the law-and-order theme at length in *Reader''s Digest*, then of 19 million circulation, "What Has Happened to America?": "Men of intellectual and moral eminence who encourage public disobedience of the law are responsible" for the followers, "the poor, the ignorant and the impressionable";{3} "Our judges have gone too far in weakening the peace forces as against the criminal forces"; opinion-makers and teachers in excusing lawbreaking; the "*primary* civil right" the protection from domestic violence.{4} Most of it a hard pitch for repressive police measures, the slums'' social problems granted: "we cannot have patience with urban violence. Immediate and decisive force must be the first response."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.buchanan-greatest-comeback]], 56, 120; [[w.witcover-resurrection-of-richard-nixon]], 217–18 (the Reader''s Digest article; the article''s argument); [[w.ambrose-nixon]], vol. 2, 125. [[w.farrell-richard-nixon]], 331 ("What Has Happened to America?"). Names: Nixon, Buchanan.'
     src:
-      c: 15d81adf
+      c: 9e3cf96e
       rows:
-        - 'w.buchanan-greatest-comeback 56, 120: 1'
+        - 'w.buchanan-greatest-comeback 56, 120: 3, 4'
         - 'w.witcover-resurrection-of-richard-nixon 217–18: 2'
-        - 'w.ambrose-nixon vol. 2, 125: 1, 2'
+        - 'w.ambrose-nixon vol. 2, 125: 3, 4, 2'
         - 'w.farrell-richard-nixon 331: ?'
-        - 'via x.1967-10.nixon-what-has-happened-readers-digest: A'
+        - 'via x.1967-10.nixon-what-has-happened-readers-digest: 3'
     gloss:
       title: Commentary
       text:
@@ -7218,7 +7229,7 @@ entries:
         - 'w.buchanan-greatest-comeback 119: 1'
         - 'w.ambrose-nixon vol. 2, 128: 1, 2'
         - 'w.farrell-richard-nixon 318: 3'
-        - 'via x.1978-04-29.nixon-to-drown-apr-29-1978: D, E'
+        - 'via x.1978-04-29.nixon-to-drown-apr-29-1978: 3'
     tags: [name:nixon-richard-m, name:hillings-patrick-j, name:buchanan-patrick-j, name:graham-billy, name:jack-drown, name:nixon-pat, a:place:los-angeles]
   - id: cal.1967-10.china
     when: Oct.
@@ -7387,12 +7398,17 @@ entries:
     place: nyc
     thread: elections-1968
     c: Speculation grows that Rockefeller and Reagan might be brought together on a "dream ticket"; the governors charter the S.S. *Independence* for nine days, taxpayers' criticism aside, the two the star attractions, a *Time* cover showing them as possible running mates.{1} News photographers aboard drive the two together with cajolery and bullying, keeping the talk alive.{2}
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 218–19; [[w.witcover-white-knight]], 187. Names: Rockefeller, Reagan.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 218–19; [[w.witcover-white-knight]], 187; [[w.wicker-one-of-us]], 299 (the "dream ticket"). Names: Rockefeller, Reagan.'
     src:
       c: 7f9a1d7b
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 218–19: 1'
         - 'w.witcover-white-knight 187: 2'
+        - 'w.wicker-one-of-us 299: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Wicker (1991): the dream ticket was mostly a liberal Republican inspiration, to get the conservative opposition off Rockefeller''s back; neither governor wanted the other, and with Romney discredited the talk left Nixon in the center ([[w.wicker-one-of-us]], 299).'
     tags: [name:rockefeller-nelson, name:reagan-ronald]
   - id: cal.1967-10.vietnam-5
     when: Oct., mid
@@ -7460,7 +7476,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 222: 1'
         - 'w.ambrose-nixon vol. 2, 126: 1, 2'
-        - 'via w.ambrose-nixon II, 126 n.18: D'
+        - 'via w.ambrose-nixon II, 126 n.18: 2'
     tags: [name:nixon-richard-m, a:place:laconia, a:place:waukesha]
   - id: cal.1967-10-27.elections-1968
     when: Oct.
@@ -7509,16 +7525,25 @@ entries:
     thread: elections-1968
     also: [china, vietnam]
     part_of: cal.1967-10.elections-1968
-    c: '"America is a Pacific power"; a Vietnam legacy will be "a deep reluctance" to intervene again, the role of world policeman limited; Japan, Taiwan, Hong Kong, South Korea, Thailand, Singapore and Malaysia are rising; against China, a regional alliance, economic and military, without the United States as a member; Japan to assume its own defense, nuclear weapons included.{1} Policy must "come urgently to grips with the reality of China" without rushing to recognize Peking; "the world cannot be safe until China changes"; Soviet parity and a Chinese nuclear capability could bring a crisis in the seventies; dialogue when Peking''s leaders "turn their energies inward"; against the new isolationists, a Pacific community to match the Atlantic.{2}'
+    c: '"America is a Pacific power";{3} a Vietnam legacy will be "a deep reluctance" to intervene again, the role of world policeman limited;{4} Japan, Taiwan, Hong Kong, South Korea, Thailand, Singapore and Malaysia are rising;{6} against China, a regional alliance, economic and military, without the United States as a member;{7} Japan to assume its own defense, nuclear weapons included.{8} Policy must "come urgently to grips with the reality of China" without rushing to recognize Peking; "the world cannot be safe until China changes";{9} Soviet parity and a Chinese nuclear capability could bring a crisis in the seventies; dialogue when Peking''s leaders "turn their energies inward"; against the new isolationists, a Pacific community to match the Atlantic.{10}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+      '6': '5'
+      '7': '5'
+      '8': '5'
+      '9': '2'
+      '10': '2'
     n: '[[w.ambrose-nixon]], vol. 2, 115, 116.'
     src:
       c: d7037783
       rows:
-        - 'w.ambrose-nixon vol. 2, 115: 1'
-        - 'w.ambrose-nixon vol. 2, 116: 2'
-        - 'via w.ambrose-nixon II, 115 n.29: B'
-        - 'via w.ambrose-nixon II, 116 n.32: D, H, I, J'
-        - 'via w.ambrose-nixon II, 115 n.30: E'
+        - 'w.ambrose-nixon vol. 2, 115: 3, 4, 6, 7, 8'
+        - 'w.ambrose-nixon vol. 2, 116: 9, 10'
+        - 'via w.ambrose-nixon II, 115 n.29: 4'
+        - 'via w.ambrose-nixon II, 116 n.32: 7, 10'
+        - 'via w.ambrose-nixon II, 115 n.30: 8'
     tags: [a:polity:jp, a:polity:roc, a:place:hong-kong, a:polity:rok, a:polity:th, a:polity:sg, a:polity:my, a:polity:prc, a:polity:us, a:place:peking, a:polity:ussr]
   - id: cal.1967.elections-1968-nixon-39
     when: Oct.
@@ -7526,13 +7551,16 @@ entries:
     thread: elections-1968-nixon
     also: [civil-disorders, press]
     part_of: cal.1967.elections-1968-nixon-2
-    c: The Negro family is in crisis, Nixon writes, because welfare "provides money for dependent children only as long as the father stays away from home"; welfare reform and investment cannot solve racism and riots, the black community first having to reject lawlessness.{1} The country has become "the most lawless and violent in the history of free peoples," with a "growing tolerance of lawlessness" among civil-rights groups; he asks more police, better paid and trained.{2}
+    c: The Negro family is in crisis, Nixon writes, because welfare "provides money for dependent children only as long as the father stays away from home"; welfare reform and investment cannot solve racism and riots, the black community first having to reject lawlessness.{1} The country has become "the most lawless and violent in the history of free peoples," with a "growing tolerance of lawlessness" among civil-rights groups;{3} he asks more police, better paid and trained.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.ambrose-nixon]], vol. 2, 125. Names: Nixon.'
     src:
       c: 7f8ea27f
       rows:
-        - 'w.ambrose-nixon vol. 2, 125: 1, 2'
-        - 'via w.ambrose-nixon II, 125 n.17: C'
+        - 'w.ambrose-nixon vol. 2, 125: 1, 3, 4'
+        - 'via w.ambrose-nixon II, 125 n.17: 3'
     tags: [name:nixon-richard-m]
   - id: cal.1967-10.elections-1968-nixon-6
     when: Oct., early
@@ -7552,3 +7580,11 @@ entries:
     also: [intelligence]
     c: The 303 Committee authorizes money, the sum not declassified, to aid National Assembly candidates of the Dai Viet and the Vietnamese Confederation of Trade Unions.
     n: '[FRUS 1964–68, V, doc. 288 n.3](https://history.state.gov/historicaldocuments/frus1964-68v05/d288). Made public: FRUS 1964–68, V (2002). Check: the day. Check: the place.'
+  - id: cal.1967-10-31.elections-1968
+    when: Oct. 31
+    date: '1967-10-31'
+    thread: elections-1968
+    also: [press]
+    c: 'Wicker, in a *Times* column: the chance that the party repudiates Johnson next year for Robert Kennedy discounted; that Johnson will withdraw, his health good, about as likely as that Rusk will turn dove, Nixon stop running or Hoover retire.'
+    n: '[[w.wicker-one-of-us]], 294. Names: Wicker, Johnson, Kennedy, Rusk, Nixon, Hoover.'
+    tags: [name:wicker-tom, name:johnson-lyndon-b, name:rusk-dean, name:nixon-richard-m, name:hoover-j-edgar, ok:fields-place, name:kennedy-robert-f]

@@ -111,17 +111,22 @@ def found(series, e):
 
 def survey(series):
     """[(score, id, what)], strongest first."""
+    return sorted(part(series, (e for _, e in claims.calendar(series))), key=lambda r: (-r[0], r[1]))
+
+
+def part(series, entries):
+    """survey's rows for some of the calendar's entries, in their order (sheets.py keeps them a file at a time)."""
     out = []
-    for _, e in claims.calendar(series):
+    for e in entries:
         score, what = found(series, e)
         if score:
             out.append((score, e["id"], "; ".join(what)))
-    return sorted(out, key=lambda r: (-r[0], r[1]))
+    return out
 
 
-def problems(series):
-    """One warning for `check`: the counts."""
-    rows = survey(series)
+def problems(series, rows=None):
+    """One warning for `check`: the counts (`rows`: survey's, in any order, where the caller has them)."""
+    rows = survey(series) if rows is None else rows
     if not rows:
         return []
     strong = sum(1 for r in rows if r[0] >= 3)

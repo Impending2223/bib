@@ -94,11 +94,12 @@ class Pointers:
         cal = defaultdict(list)
         calx = defaultdict(list)
         seen = set()                   # (key, id(entry)): an entry once in a list, by identity
+        known = getattr(linker, "_named_known", None)     # {id(entry): named(it)}, read already (check.py)
         for lst in series.lists.values():
             if lst.kind != "calendar":
                 continue
             for sec, e in lst.entries():
-                for x in self.named(lst, e):
+                for x in self.named(lst, e) if known is None else known.get(id(e), ()):
                     if ("x", x["id"], id(e)) not in seen:
                         seen.add(("x", x["id"], id(e)))
                         calx[x["id"]].append(e)
@@ -153,7 +154,10 @@ class Pointers:
             ks.append(f"{store.fold(sur)} {g[1]}")
         return ks, suffix
 
-    def lines(self, name, href):
+    def lines(self, name, href, run=None):
+        """The pointers of a person as the rosters write the name: his Part III and subject entries, then his calendar
+        entries' dates. run: a caller's own form for the calendar's line, given the entries in order; where it returns
+        None, the dates (executive.calendar_years)."""
         ks, suffix = self.keys(name)
         out, seen = [], set()
         for k in ks:
@@ -175,7 +179,8 @@ class Pointers:
                     cal.append(e)
         if cal:
             cal = chron.sort(self.series, cal)      # in the calendar's order (chron.py)
-            out.append("Cal. " + datelist.run([(e["date"], f'<a href="{href("cal", e["id"])}">{esc(e["when"])}</a>')
+            out.append((run(cal) if run else None) or
+                       "Cal. " + datelist.run([(e["date"], f'<a href="{href("cal", e["id"])}">{esc(e["when"])}</a>')
                                                for e in cal]))     # by year (datelist STYLE)
         return out
 

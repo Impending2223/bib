@@ -138,7 +138,7 @@ A ZIP has no printed pages of its own. Delete the ZIP and the extracted files wh
 - *Peking Review*, from 1958, every issue with its supplements: massline.org/PekingReview/ (by year, e.g. `https://www.massline.org/PekingReview/PR1963/PR1963-36.pdf`), and the same scans at marxists.org/subject/china/peking-review/ (`.../1963/PR1963-36.pdf`). Page scans with no text layer: OCR to find the page, then read the page image (§5, §6).
 - *Hongqi* (Red Flag), 1958–69: bannedthought.net, China/Magazines/Hongqi/. Page scans with no text layer.
 - 国务院公报 (State Council Gazette), 1954–66: Wikimedia Commons, one category a year under "State Council Gazette", one PDF per issue.
-- *Renmin ribao* and *Cankao xiaoxi*: cn.govopendata.com, `/renminribao/YYYY/MM/DD/PAGE/` and `/cankaoxiaoxi/YYYY/MM/DD/PAGE/`, full text; fetch with `curl -s -A 'Mozilla/5.0' URL`, a few seconds apart.
+- *Renmin ribao* and *Cankao xiaoxi*: cn.govopendata.com, `/renminribao/YYYY/MM/DD/PAGE/` and `/cankaoxiaoxi/YYYY/MM/DD/PAGE/`, full text; fetch with `curl -s -A 'Mozilla/5.0' URL`, a few seconds apart. Where it answers 403 with "Just a moment..." (first seen Dec. 30, 2026) it is refusing scripts: stop, do not work round it, and leave the page for another day.
 - Before you say a work has no copy, look here and in `notes/proposals/document-collections-inventory.md` (the collections found online, with where each is), not only on the Drive.
 
 A host the session's network does not allow fails with a proxy error. Say which host in your report; do not go round it.
@@ -148,7 +148,7 @@ A host the session's network does not allow fails with a proxy error. Say which 
 - Delete the PDF, the EPUB's files, the text dumps and the page images when you finish with a work: `rm -rf "$D/<the work's files>"`. Nothing of a copyrighted source stays on disk or goes into the repository.
 - Quote no more than a few words of a copyrighted work anywhere.
 - Change nothing on Drive: no moves, no renames, no sharing changes, no trash. Each trash needs the owner's word, file by file, so no step may count on one. The one file a session adds is a copy's OCR text (`<copy's name>.ocr.txt`, made by `tools/survey/ocr.py`). Never make a file on Drive to test or as a draft. Where a copy's OCR text is already there (its Drive id is in the work's book-check file), update that file in place; never make a second.
-- Wait for a long command in the foreground: run `./bib patch-check` (it takes several minutes on the full tree) with the Bash tool's longest timeout, 600000 ms, and read its whole output, not in the background with a watch. Before you report, stop every watch and background command you started (the Nov. 27, 2026 lesson: a reader's watches, left set, woke it after its report and it sent the report three times). Report once, and then end.
+- Wait for a long command in the foreground: run `./bib patch-check` (about ten seconds for a small patch, twice that after a change to the sources; longer when many commands run at once) with the Bash tool's longest timeout, 600000 ms, and read its whole output, not in the background with a watch. Before you report, stop every watch and background command you started (the Nov. 27, 2026 lesson: a reader's watches, left set, woke it after its report and it sent the report three times). Report once, and then end.
 
 ## 9. When something still fails
 

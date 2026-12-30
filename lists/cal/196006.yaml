@@ -343,7 +343,7 @@ entries:
     date: '1960-06-01'
     place: washington
     thread: europe-and-the-alliance
-    also: [west-germany, defense-missiles, defense-force-levels]
+    also: [west-germany, defense-missiles]
     follows:
       - cal.1960-06-01.europe-and-the-alliance-3
     part_of: cal.1960-06-01.europe-and-the-alliance-2
@@ -669,16 +669,16 @@ entries:
     date: '1960-06-01'
     place: washington
     thread: congress
-    c: House agrees by voice to the Treasury–Post Office conference report, H.R. 10569, keeping the franked-mail provision. Gary says the Postmaster General "surreptitiously" ordered first-class airlift on Apr. 1; Cunningham, that Congress must stop letting officials dictate such things.{1} Gary says only an experimental program was authorized.{2}
+    c: House agrees by voice to the Treasury–Post Office conference report, H.R. 10569, keeping the franked-mail provision.{4} Gary says the Postmaster General "surreptitiously" ordered first-class airlift on Apr. 1; Cunningham, that Congress must stop letting officials dictate such things.{5} Gary says only an experimental program was authorized.{2}
     cut_from:
-      '2': '1'
-      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.cq-weekly-report]], July 1, 1960, 1132; [[w.cq-weekly-report]], June 10, 1960, 991 (the agreement and the provision). To check: the *Congressional Record* for the day, June 1. Names: Gary, Cunningham.'
     src:
       c: f4f2ca56
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1132: 1, 2'
-        - 'w.cq-weekly-report June 10, 1960, 991: 1'
+        - 'w.cq-weekly-report July 1, 1960, 1132: 4, 5, 2'
+        - 'w.cq-weekly-report June 10, 1960, 991: 4'
     tags: [name:gary-julian-v, name:cunningham-glenn-c]
   - id: cal.1960-06-01.opinion
     when: June 1
@@ -971,7 +971,7 @@ entries:
     also: [congress]
     follows:
       - cal.1960-05-24.conservation
-    c: 'The House passes by voice S. 1892: the Norman, Okla., project ($19,042,000 if Interior builds it all, $12,920,000 if the Central Oklahoma Master Conservancy District builds the aqueducts), and interest on Colorado River Storage projects begun after June 1 pegged to the average on all long-term federal bonds outstanding. The committee amendment is adopted on a standing vote, 86-44, then by roll call, 228-124, Democrats 200–20, Republicans 28–104; the Treasury and Budget Bureau oppose it. CQ: the Norman authorization is relatively uncontroversial.'
+    c: 'The House passes by voice S. 1892: the Norman, Okla., project ($19,042,000 if Interior builds it all, $12,920,000 if the Central Oklahoma Master Conservancy District builds the aqueducts), and interest on Colorado River Storage projects begun after June 1 pegged to the average on all long-term federal bonds outstanding. The committee amendment is adopted on a standing vote, 86–44, then by roll call, 228–124, Democrats 200–20, Republicans 28–104; the Treasury and Budget Bureau oppose it. CQ: the Norman authorization is relatively uncontroversial.'
     n: '[[w.cq-weekly-report]], June 3, 1960, 958.'
     gloss:
       title: The vote
@@ -1348,7 +1348,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 283: all'
         - 'w.chen-yi-nianpu 820: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 31: ?'
-    tags: [polity:prc, polity:al, name:zhou-enlai, name:liu-shaoqi, a:place:peking, a:polity:prc]
+    tags: [polity:prc, polity:al, name:zhou-enlai, name:liu-shaoqi, a:place:peking, a:polity:prc, name:haxhi-lleshi]
     time_range:
       - 1960-06-02T04:00Z
       - 1960-06-02T10:00Z
@@ -1563,19 +1563,53 @@ entries:
     place: washington
     thread: thailand
     also: [china, australia-new-zealand]
-    c: 'SEATO Council, restricted session, set for June 2: Lloyd to give Britain''s view of what recognition of Peking has gained, as Herter asked; New Zealand''s Minister to seek more on the military planners'' work.{1} In the restricted session, 2½ hours, Nash, for New Zealand, wants military planning strictly military, secret and free of political commitment, and SEATO not to back a government only because it calls its opposition Communist. The Philippines, Australia and Thailand attack him over recognizing Peking; Menzies: handing Taiwan over would be "ecstasy of suicide" for SEATO. Thanat bitterly protests Nash''s plenary remarks on dictatorships; Nash would sooner New Zealand left, "in minority of one." Herter, Couve and Lloyd urge restraining Indonesia over West New Guinea; Dillon defends U.S. aid there. Herter: planning is vital; no advance political decision is meant. Nothing to the press.{2}'
-    n: '[FRUS 1958–60, XVI, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v16/d63) (circular airgram CA-10436, June 14; Secret; Conference Files: Lot 64 D 559, CF 1688; drafted by Johnson; sent June 14; the restricted session of the morning of June 2, 2½ hours, principals and two advisers only; no word of it to the press); [FRUS 1958–60, XVI, doc. 62](https://history.state.gov/historicaldocuments/frus1958-60v16/d62) (circular telegram 1507, Washington, June 1, 10:35 p.m.; Secret; drafted by Anderson, signed Herter) (the session set for June 2). Made public: FRUS 1958–60, XVI (1992). To check: the transcripts of the sessions, Conference Files: Lot 64 D 559, CF 1687. See [[cal.1960-06-01.thailand]]. Names: Lloyd, Herter, Nash, Serrano, Menzies, Thanat Khoman, Couve de Murville, Dillon, Qadir.'
+    c: 'SEATO Council, restricted session, set for June 2: Lloyd to give Britain''s view of what recognition of Peking has gained, as Herter asked; New Zealand''s Minister to seek more on the military planners'' work.{1} In the restricted session, 2½ hours, Nash, for New Zealand, wants military planning strictly military, secret and free of political commitment, and SEATO not to back a government only because it calls its opposition Communist.{3} The quarrel over Peking and West New Guinea, below.{7} Herter: planning is vital; no advance political decision is meant. Nothing to the press.{6}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
+      '6': '2'
+    n: '[FRUS 1958–60, XVI, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v16/d63) (circular airgram CA-10436, June 14; Secret; Conference Files: Lot 64 D 559, CF 1688; drafted by Johnson; sent June 14; the restricted session of the morning of June 2, 2½ hours, principals and two advisers only; no word of it to the press); [FRUS 1958–60, XVI, doc. 62](https://history.state.gov/historicaldocuments/frus1958-60v16/d62) (circular telegram 1507, Washington, June 1, 10:35 p.m.; Secret; drafted by Anderson, signed Herter) (the session set for June 2). Made public: FRUS 1958–60, XVI (1992). To check: the transcripts of the sessions, Conference Files: Lot 64 D 559, CF 1687. See [[cal.1960-06-01.thailand]]. Names: Lloyd, Herter, Nash, Serrano, Qadir.'
     src:
-      c: a3c2f2d3
+      c: 3731ac40
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d62: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d63: 1, 2'
-    tags: [name:lloyd-selwyn, name:herter-christian-a, name:nash-walter, name:serrano-felixberto-m, name:menzies-robert-g, name:thanat-khoman, name:couve-de-murville-maurice, name:dillon-c-douglas, name:qadir-manzur, a:polity:uk, a:place:peking, a:polity:nz, a:polity:ph, a:polity:au, a:polity:th, a:polity:roc, a:polity:id, a:place:west-new-guinea]
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d63: 1, 3, 6'
+    tags: [name:lloyd-selwyn, name:herter-christian-a, name:nash-walter, name:serrano-felixberto-m, name:qadir-manzur, a:polity:uk, a:place:peking, a:polity:nz, a:place:west-new-guinea, a:polity:th]
     time_range:
       - 1960-06-02T10:00Z
       - 1960-06-02T16:00Z
     time_band: morning
     time_zone: America/New_York
+  - id: cal.1960-06-02.thailand-7
+    when: June 2
+    date: '1960-06-02'
+    place: washington
+    thread: thailand
+    also: [china, australia-new-zealand]
+    part_of: cal.1960-06-02.thailand
+    c: 'In the SEATO Council''s restricted session: the Philippines, Australia and Thailand attack Nash over recognizing Peking; Menzies: handing Taiwan over would be "ecstasy of suicide" for SEATO. Thanat bitterly protests Nash''s plenary remarks on dictatorships; Nash would sooner New Zealand left, "in minority of one."{4}'
+    n: '[FRUS 1958–60, XVI, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v16/d63) (circular airgram CA-10436, June 14; Secret; Conference Files: Lot 64 D 559, CF 1688; drafted by Johnson; sent June 14; the restricted session of the morning of June 2, 2½ hours, principals and two advisers only; no word of it to the press). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-06-02.thailand]]. Names: Nash, Menzies, Thanat Khoman.'
+    src:
+      c: 6b2e6ab2
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d63: 4'
+    tags: [name:nash-walter, name:menzies-robert-g, name:thanat-khoman, a:polity:ph, a:polity:au, a:polity:th, a:place:peking, a:polity:roc, a:polity:nz]
+  - id: cal.1960-06-02.indonesia-6
+    when: June 2
+    date: '1960-06-02'
+    place: washington
+    thread: indonesia
+    follows:
+      - cal.1960-06-02.thailand-7
+    part_of: cal.1960-06-02.thailand
+    c: Herter, Couve and Lloyd, in the SEATO Council's restricted session, urge restraining Indonesia over West New Guinea; Dillon defends U.S. aid there.{5}
+    n: '[FRUS 1958–60, XVI, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v16/d63) (circular airgram CA-10436, June 14; Secret; Conference Files: Lot 64 D 559, CF 1688; drafted by Johnson; sent June 14; the restricted session of the morning of June 2, 2½ hours, principals and two advisers only; no word of it to the press). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-06-02.thailand]]. Names: Lloyd, Herter, Couve de Murville, Dillon.'
+    src:
+      c: 7b6983e1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d63: 5'
+    tags: [name:lloyd-selwyn, name:herter-christian-a, name:couve-de-murville-maurice, name:dillon-c-douglas, a:polity:id, a:place:west-new-guinea]
   - id: cal.1960-06-02.thailand-2
     when: June 2
     date: '1960-06-02'
@@ -3995,7 +4029,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 and Liao Luyan 廖鲁言, Minister of Agriculture, take Haxhi Lleshi 哈奇·列希 and the other guests to the national agricultural exhibition hall 全国农业展览馆.
     n: '[[w.chen-yi-nianpu]], 820. Made public: [[w.chen-yi-nianpu]], 820 (1995; marking not seen). See [[cal.1960-06-02.china-leadership]]. The words: 上午 (820). Names: Chen Yi, Liao Luyan.'
-    tags: [polity:prc, polity:al, name:chen-yi, name:liao-luyan]
+    tags: [polity:prc, polity:al, name:chen-yi, name:liao-luyan, name:haxhi-lleshi]
     time_range:
       - 1960-06-03T22:00Z
       - 1960-06-04T04:00Z
@@ -4019,7 +4053,7 @@ entries:
     date: '1960-06-04'
     place: hangzhou
     thread: china-propaganda
-    c: 'Hangzhou 杭州. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡 and He Zhanchun 何占春, head of the opera group of the Shanghai People''s Radio 上海人民广播电台: the pingtan 评弹 *Qingchun zhi ge* 《青春之歌》, heard on tape, is good, but wrong on two points: a yuan before the war of 1937 bought what two and a half or three yuan buy now, not two flat cakes; and the March 18 massacre 三一八惨案 was not Chiang Kai-shek''s 蒋介石, whose army had not reached Peking 北京. *Ku cai hua* 《苦菜花》 has six of its thirteen episodes of the good suffering: a line of revolutionary victory should run through it.'
+    c: 'Hangzhou 杭州. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡 and He Zhanchun 何占春, head of the opera group of the Shanghai People''s Radio 上海人民广播电台: the pingtan 评弹 *Qingchun zhi ge* 青春之歌, heard on tape, is good, but wrong on two points: a yuan before the war of 1937 bought what two and a half or three yuan buy now, not two flat cakes; and the March 18 massacre 三一八惨案 was not Chiang Kai-shek''s 蒋介石, whose army had not reached Peking 北京. *Ku cai hua* 苦菜花 has six of its thirteen episodes of the good suffering: a line of revolutionary victory should run through it.'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 37. Made public: 2015. Names: Chen Yun, Chiang Kai-shek.'
     tags: [polity:prc, name:chen-yun, name:chiang-kai-shek, vis:only:prc, a:place:hangzhou, a:place:shanghai, a:place:peking]
   - id: cal.1960-06-04.europe-and-the-alliance
@@ -4780,7 +4814,7 @@ entries:
     date: '1960-06-05'
     place: hangzhou
     thread: china-propaganda
-    c: Hangzhou 杭州. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡, gives the Shanghai People's Pingtan Troupe 上海市人民评弹团 a *Short General History of China* 《简明中国通史》, an atlas of the provinces 《中国分省地图》 and a *Ciyuan* 《辞源》, the atlas and the *Ciyuan* his own used copies, to rouse an interest in checking history and geography.
+    c: Hangzhou 杭州. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡, gives the Shanghai People's Pingtan Troupe 上海市人民评弹团 a *Short General History of China* 简明中国通史, an atlas of the provinces 《中国分省地图》 and a *Ciyuan* 辞源, the atlas and the *Ciyuan* his own used copies, to rouse an interest in checking history and geography.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 37. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition). Names: Chen Yun. Check: whether the 1983 first edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc, a:place:hangzhou, a:place:shanghai]
   - id: cal.1960-06-05.comecon
@@ -5294,7 +5328,7 @@ entries:
     thread: china
     c: P. J. Halla drafts Gray's briefing note on NSC 6007 for the Council's meeting of June 8.
     n: '[FRUS 1958–60, XIX, doc. 334](https://history.state.gov/historicaldocuments/frus1958-60v19/d334) n.9 (filed in the minutes and attached to the memorandum of discussion; not printed). Made public: FRUS 1958–60, XIX (1996). To check: Gray''s briefing note, June 6, 1960 (cited by [FRUS 1958–60, XIX, doc. 334](https://history.state.gov/historicaldocuments/frus1958-60v19/d334) n.9). Names: Gray.'
-    tags: [name:halla-philip-j, name:gray-gordon, a:polity:prc]
+    tags: [name:halla-philip-j, name:gray-gordon]
   - id: cal.1960-06-06.china-3
     when: June 6
     date: '1960-06-06'
@@ -5811,36 +5845,41 @@ entries:
     date: '1960-06-07'
     thread: elections-1960-primaries
     also: [california]
-    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.{3} CQ: in California, Brown 1,354,031, 67.7 percent, over the slate of George H. McLain, the old-age pension advocate, 646,387; Nixon 1,517,652.{4} Nixon is unopposed in California; in its 16th District''s Republican primary Alphonzo E. Bell beats Murray Chotiner, 33,551 to 12,225; in the 6th, Baldwin draws 7,465 Democratic write-ins.{5} Chotiner is a former political aide of Nixon. James C. Corman is unopposed for the Democratic nomination in the 22nd, Lemoine Blanchard facing eight Republicans; John H. Rousselot beats three well-known opponents in the 25th.{6} Nixon has 58.6 percent of the Republican voters. Finch: "People now believe with justification that Nixon and the Republicans can carry California." In all the primaries 4.9 million of the 5.5 million Republicans voting, nearly 90 percent, have chosen Nixon. Republicans are overjoyed that he has outpolled the governor.{7} By CQ, South Dakota''s Republican slate is pledged to Nixon.{9} Chotiner, cut loose by Nixon after a Senate committee''s influence-peddling questioning, is absent from Nixon''s 1960 campaign.{10}'
+    c: 'Primaries in California and South Dakota.{16} Republican: Nixon in California;{17} unpledged delegates in South Dakota.{19} Democratic: Brown in California; Humphrey in South Dakota.{20} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.{3} CQ: in California, Brown 1,354,031, 67.7 percent, over the slate of George H. McLain, the old-age pension advocate, 646,387; Nixon 1,517,652.{4} Nixon is unopposed in California; in its 16th District''s Republican primary Alphonzo E. Bell beats Murray Chotiner, 33,551 to 12,225; in the 6th, Baldwin draws 7,465 Democratic write-ins.{5} Chotiner is a former political aide of Nixon. James C. Corman is unopposed for the Democratic nomination in the 22nd, Lemoine Blanchard facing eight Republicans; John H. Rousselot beats three well-known opponents in the 25th.{6} Nixon has 58.6 percent of the Republican voters.{11} Finch: "People now believe with justification that Nixon and the Republicans can carry California."{12} In all the primaries 4.9 million of the 5.5 million Republicans voting, nearly 90 percent, have chosen Nixon.{14} Republicans are overjoyed that he has outpolled the governor.{15} By CQ, South Dakota''s Republican slate is pledged to Nixon.{9} Chotiner, cut loose by Nixon after a Senate committee''s influence-peddling questioning, is absent from Nixon''s 1960 campaign.{10}'
     cut_from:
-      '4': '1'
-      '5': '1'
-      '6': '1'
-      '7': '6'
-      '8': '6'
+      '11': '7'
+      '12': '7'
+      '13': '7'
+      '14': '13'
+      '15': '13'
+      '16': '1'
+      '17': '1'
+      '18': '1'
+      '19': '18'
+      '20': '18'
     n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Oct. 28, 1960, 1769–70; [[w.cq-weekly-report]], Apr. 1, 1960, 565. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, ii, 1958, 1959, 1966, 1996. [[w.gellman-campaign-of-the-century]], 102–03; [[w.farrell-richard-nixon]], 262 (Chotiner). [[w.cq-weekly-report]], Dec. 9, 1960, 1944. [[w.cq-weekly-report]], June 10, 1960, 997; [[w.cq-weekly-report]], June 24, 1960, 12–13. Check: CQ Weekly Report, June 24, 1960, 13, says South Dakota''s Republican slate was pledged to Nixon, not unpledged. To check: Murray M. Chotiner, "Statement by Murray M. Chotiner, June 4, 1956" (Chotiner Senate hearing transcript), Nixon Library (cited by [[w.farrell-richard-nixon]], 262); "Textile Procurement in the Military Services," hearings, Senate Permanent Subcommittee on Investigations, 1955 (cited by [[w.farrell-richard-nixon]], 262). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass, McLain, Bell, Chotiner, Baldwin, McLain, George McLain, Corman, Blanchard, Rousselot, Kennedy, Finch, McLain.'
     src:
       c: 880baf27
       rows:
-        - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
-        - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
+        - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 16, 17, 19, 20'
+        - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 16, 17, 19, 20'
         - 'w.cq-weekly-report July 1, 1960, 1141: 2'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report July 8, 1960, 1202: 3'
         - 'w.cq-weekly-report Oct. 28, 1960, 1769–70: 4, 5'
         - 'w.cq-weekly-report Dec. 9, 1960, 1944: 6'
-        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959, 1966, 1996: 1, 2, 4'
-        - 'w.gellman-campaign-of-the-century 102–03: 7'
+        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959, 1966, 1996: 16, 17, 19, 20, 2, 4'
+        - 'w.gellman-campaign-of-the-century 102–03: 11, 12, 14, 15'
         - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
         - 'w.cq-weekly-report June 10, 1960, 997: 4'
-        - 'w.cq-weekly-report June 24, 1960, 12–13: 1, 4, 9'
+        - 'w.cq-weekly-report June 24, 1960, 12–13: 17, 20, 4, 9'
         - 'w.farrell-richard-nixon 262: 10'
-        - 'via w.gellman-campaign-of-the-century 103 n.50e: Q'
-        - 'via w.gellman-campaign-of-the-century 103 n.50f: Q'
-        - 'via w.gellman-campaign-of-the-century 103 n.50g: Q'
-        - 'via w.gellman-campaign-of-the-century 103 n.50h: Q'
-        - 'via w.gellman-campaign-of-the-century 103 n.51: R'
+        - 'via w.gellman-campaign-of-the-century 103 n.50e: 12'
+        - 'via w.gellman-campaign-of-the-century 103 n.50f: 12'
+        - 'via w.gellman-campaign-of-the-century 103 n.50g: 12'
+        - 'via w.gellman-campaign-of-the-century 103 n.50h: 12'
+        - 'via w.gellman-campaign-of-the-century 103 n.51: 14'
     tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:norman-h-martell, name:norman-hass, name:bell-alphonzo, name:chotiner-murray-m, name:baldwin-john-f-jr, name:george-h-mclain, name:corman-james-c, name:lemoine-blanchard, name:rousselot-john-h, name:kennedy-john-f, name:finch-robert-h]
     time_range:
       - 1960-06-08T02:00Z
@@ -6164,10 +6203,28 @@ entries:
     date: '1960-06-07'
     place: warsaw
     thread: china
-    also: [taiwan]
-    c: The 98th Beam–Wang meeting, two hours ten minutes. Beam urges removing the threat of force in the Taiwan area and the U.S. proposal to renounce force. Wang attacks U.S. acts at the summit and in the western Pacific and calls the President's planned Taiwan visit a provocation; Beam denies U.S. responsibility for the summit's failure, citing the President's speech of May 25 and the Secretary's testimony of May 27, and rejects the protest. Wang repeats that Bishop Walsh was justly sentenced. On newsmen Wang calls the United States "arrogant" and insists on a signed agreement, but, offered an agreed public statement, reserves and will reply next time. Next meeting July 15.
+    c: The 98th Beam–Wang meeting, two hours ten minutes. The Taiwan area and the summit, and the newsmen, below. Wang repeats that Bishop Walsh was justly sentenced. Next meeting July 15.
     n: '[FRUS 1958–60, XIX, doc. 333](https://history.state.gov/historicaldocuments/frus1958-60v19/d333) (Beam''s telegram 1906, Warsaw, June 7, 6 p.m.; Confidential, Priority, Limit Distribution; Central Files 611.93/6–760; n.1). Made public: FRUS 1958–60, XIX (1996). To check: transcript, airgram G–238, June 10 (Central Files 611.93/6–1060). See [[cal.1960-05-13.china]]; [[cal.1960-05-17.china]]; [[cal.1960-06-06.china-3]]. Names: Beam, Wang Bingnan, Eisenhower, Herter. Check: the hour of the meeting.'
-    tags: [ok:fields-time, name:beam-jacob-d, name:wang-bingnan, name:eisenhower-dwight-d, name:herter-christian-a, a:polity:roc, a:polity:us]
+    tags: [ok:fields-time, name:beam-jacob-d, name:wang-bingnan, name:eisenhower-dwight-d, name:herter-christian-a, a:polity:roc]
+  - id: cal.1960-06-07.china-4
+    when: June 7
+    date: '1960-06-07'
+    place: warsaw
+    thread: china
+    also: [taiwan]
+    part_of: cal.1960-06-07.china
+    c: At the 98th Warsaw meeting Beam urges removing the threat of force in the Taiwan area and the U.S. proposal to renounce force. Wang attacks U.S. acts at the summit and in the western Pacific and calls the President's planned Taiwan visit a provocation; Beam denies U.S. responsibility for the summit's failure, citing the President's speech of May 25 and the Secretary's testimony of May 27, and rejects the protest.
+    n: '[FRUS 1958–60, XIX, doc. 333](https://history.state.gov/historicaldocuments/frus1958-60v19/d333) (Beam''s telegram 1906, Warsaw, June 7, 6 p.m.; Confidential, Priority, Limit Distribution; Central Files 611.93/6–760; n.1). Made public: FRUS 1958–60, XIX (1996). Check: the hour of the meeting. See [[cal.1960-06-07.china]]. Names: Beam, Wang Bingnan.'
+    tags: [name:beam-jacob-d, name:wang-bingnan, a:place:warsaw, a:polity:roc]
+  - id: cal.1960-06-07.china-5
+    when: June 7
+    date: '1960-06-07'
+    place: warsaw
+    thread: china
+    part_of: cal.1960-06-07.china
+    c: On newsmen, at the 98th Warsaw meeting, Wang calls the United States "arrogant" and insists on a signed agreement, but, offered an agreed public statement, reserves and will reply next time.
+    n: '[FRUS 1958–60, XIX, doc. 333](https://history.state.gov/historicaldocuments/frus1958-60v19/d333) (Beam''s telegram 1906, Warsaw, June 7, 6 p.m.; Confidential, Priority, Limit Distribution; Central Files 611.93/6–760; n.1). Made public: FRUS 1958–60, XIX (1996). Check: the hour of the meeting. See [[cal.1960-06-07.china]]. Names: Wang Bingnan.'
+    tags: [name:wang-bingnan, a:place:warsaw, a:polity:us]
   - id: cal.1960-06-07.south-asia-3
     when: By June 7
     date: '1960-06-07'
@@ -6541,7 +6598,7 @@ entries:
       - cal.1960-05-16.africa-9
     c: 'The French Community affairs sub-directorate on the new Union: Youlou, backed by Dacko and Tombalbaye against M''ba''s reluctance, pushed it, the Congo''s independence due June 30 and the same peoples on both banks of the Pool threatening his rule; Gabon stayed out for its memory of the old federation, its separate French past, its okoumé, manganese and iron revenues, and M''ba''s rivalry with Youlou. The three will ask together for the Community''s powers, Gabon alone and soon. The customs union stands, and the new Union''s leaders mean to negotiate with Gabon to harmonize foreign and economic policy. The old A.E.F. has broken up unless Gabon changes course.'
     n: '[[w.ddf-1960]], I, no. 257, 782–88. Made public: [[w.ddf-1960]] (1995). Names: Youlou, Dacko, Tombalbaye, M''ba.'
-    tags: [name:youlou, name:david-dacko, name:tombalbaye-francois, name:leon-mba, a:polity:zr, a:polity:ga]
+    tags: [name:youlou, name:david-dacko, name:tombalbaye-francois, name:leon-mba, a:polity:ga, a:polity:cg]
   - id: cal.1960-06-07.china-2
     when: June 7
     date: '1960-06-07'
@@ -7249,7 +7306,12 @@ entries:
     thread: elections-1960-rockefeller
     follows:
       - cal.1960-06-08.elections-1960-rockefeller-2
-    c: 'Rockefeller, in a statement: those taking control of the Republican Party have not made clear where it is heading.{1} A program of his own, defense first;{2} Nixon asked to state his.{3} Emmet Hughes its author.{4} Breakfast with Eisenhower that morning, the statement not raised. It runs 2,700 words: "We have come to a time that calls for plain talk"; $3 billion more for defense, $500 million for civil defense.{5} Hinman warns it will cost him the nomination.{6} He and Hughes finish it on the flight to New York; after meeting the State party leaders he gives it out. It asks $3.5 billion more in all for defense and civil defense, a government reorganized after the U-2 and the summit, compulsory arbitration of disputes endangering the national welfare, a far broader civil-rights program, aid to education, medical care for the aged under Social Security and help to low-income farmers, and calls Nixon''s settlement of the 1959 steel strike inflationary.{7} The statement finds it unreasonable that the leading candidate for the nomination would make known his program only after it.{8} CQ: the statement criticizes Administration policies.{9}'
+    c: 'Rockefeller, in a statement: those taking control of the Republican Party have not made clear where it is heading.{1} A program of his own, defense first;{2} Nixon asked to state his.{3} Emmet Hughes its author.{4} Breakfast with Eisenhower that morning, the statement not raised. It runs 2,700 words: "We have come to a time that calls for plain talk"; $3 billion more for defense, $500 million for civil defense.{5} Hinman warns it will cost him the nomination.{6} He and Hughes finish it on the flight to New York;{10} after meeting the State party leaders he gives it out.{12} It asks $3.5 billion more in all for defense and civil defense, a government reorganized after the U-2 and the summit, compulsory arbitration of disputes endangering the national welfare, a far broader civil-rights program, aid to education, medical care for the aged under Social Security and help to low-income farmers, and calls Nixon''s settlement of the 1959 steel strike inflationary.{13} The statement finds it unreasonable that the leading candidate for the nomination would make known his program only after it.{8} CQ: the statement criticizes Administration policies.{9}'
+    cut_from:
+      '10': '7'
+      '11': '7'
+      '12': '11'
+      '13': '11'
     n: '[[w.young-two-suns-of-the]], 27 (defense; Nixon asked to state his views; Young gives no day); [[w.white-making-of-the-president]], 183–84 (the statement, quoted; a nine-point program; Hinman''s warning that it would cost him the nomination); [[w.smith-on-his-own-terms]], 339–41 (drafted with Hughes at Pocantico over Memorial Day; Hinman: the party would never forgive him; breakfast with Eisenhower that morning; 2,700 words, "We have come to a time that calls for plain talk"; no "banner aloft whose emblem is a question mark"; $3 billion more for defense, $500 million for civil defense; the *Herald Tribune*: "quite indefensible"; Nixon, in private, "a good swift kick"; Eisenhower: "I see the fine hand of Emmet in this"); [[w.novak-agony-of-the-g]], 42 (June 1960: the attack on the administration''s foreign and domestic policies; Nixon challenged on defense and civil rights); [[w.watson-into-the-missile-age]], 769 (June 8: Rockefeller "issued a public statement calling for increases in defense programs that he estimated at $3 billion"; not the party''s course, Nixon or Hughes); [[w.smith-on-his-own-terms]], 339–40; [[w.white-making-of-the-president]], 183; [[w.smith-on-his-own-terms]], 339; [[w.gellman-campaign-of-the-century]], 112; [[w.cq-weekly-report]], July 22, 1960, 1312; [[w.cq-weekly-report]], June 10, 1960, 993–94; [[w.cq-weekly-report]], June 10, 1960, 993; [[w.cq-weekly-report]], June 17, 1960, 1046; [[w.cq-weekly-report]], June 24, 1960, 14; [[w.wicker-one-of-us]], 222 (June 8; the $3.5 billion for defense). [[w.kallina-kennedy-v-nixon]], 88 (a June statement, his candidacy renewed). [[w.gifford-center-cannot-hold]], 46–48. [[w.kabaservice-rule-and-ruin]], 27 (an early-June statement: an action program for growth, civil rights and defense). Check the wording against the text ([*New York Times*, June 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/06/09/issue.html)). The order: after [[cal.1960-06-08.elections-1960-rockefeller-2]], To check: [[w.persico-imperial-rockefeller]]. Check: Wicker, 222, gives the $3.5 billion as an increase in the Pentagon budget, to answer the missile gap. Names: Rockefeller, Nixon, Emmet Hughes, Hinman, Eisenhower, Hughes.'
     src:
       c: f3ffd3ff
@@ -7273,18 +7335,18 @@ entries:
         - 'w.smith-on-his-own-terms 339–40: 5'
         - 'w.white-making-of-the-president 183: 6'
         - 'w.smith-on-his-own-terms 339: 6'
-        - 'w.gellman-campaign-of-the-century 112: 7'
+        - 'w.gellman-campaign-of-the-century 112: 10, 12, 13'
         - 'w.cq-weekly-report July 22, 1960, 1312: 1'
         - 'w.cq-weekly-report June 10, 1960, 993–94: 2'
         - 'w.cq-weekly-report June 10, 1960, 993: 8'
         - 'w.cq-weekly-report June 17, 1960, 1046: 3'
         - 'w.cq-weekly-report June 24, 1960, 14: 3, 9'
         - 'w.wicker-one-of-us 222: ?'
-        - 'via w.gellman-campaign-of-the-century 112 n.34a: I, K'
-        - 'via w.gellman-campaign-of-the-century 112 n.34b: I, K'
-        - 'via w.gellman-campaign-of-the-century 112 n.34c: I, K'
-        - 'via w.gellman-campaign-of-the-century 112 n.34d: I, K'
-        - 'via w.wicker-one-of-us 223 n.9: I'
+        - 'via w.gellman-campaign-of-the-century 112 n.34a: 10, 13'
+        - 'via w.gellman-campaign-of-the-century 112 n.34b: 10, 13'
+        - 'via w.gellman-campaign-of-the-century 112 n.34c: 10, 13'
+        - 'via w.gellman-campaign-of-the-century 112 n.34d: 10, 13'
+        - 'via w.wicker-one-of-us 223 n.9: 10'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, name:hughes-emmet-john, name:hinman-george-l, name:eisenhower-dwight-d, ok:note-substance, a:place:new-york-city]
     time_range:
       - 1960-06-08T13:00Z
@@ -7580,14 +7642,14 @@ entries:
         - 'http://tech.mit.edu/V82/PDF/V82-N11.pdf: 1'
         - 'w.gellman-campaign-of-the-century 112, 115: 1, 2'
         - 'w.wicker-one-of-us 222–23: 3, 4'
-        - 'via w.gellman-campaign-of-the-century 115 n.43a: A'
-        - 'via w.gellman-campaign-of-the-century 115 n.43b: A'
-        - 'via w.gellman-campaign-of-the-century 115 n.43c: A'
-        - 'via w.gellman-campaign-of-the-century 115 n.43d: A'
-        - 'via w.gellman-campaign-of-the-century 115 n.43e: A'
-        - 'via w.gellman-campaign-of-the-century 112 n.35a: B'
-        - 'via w.gellman-campaign-of-the-century 112 n.35b: B'
-        - 'via w.gellman-campaign-of-the-century 112 n.35c: B'
+        - 'via w.gellman-campaign-of-the-century 115 n.43a: 1'
+        - 'via w.gellman-campaign-of-the-century 115 n.43b: 1'
+        - 'via w.gellman-campaign-of-the-century 115 n.43c: 1'
+        - 'via w.gellman-campaign-of-the-century 115 n.43d: 1'
+        - 'via w.gellman-campaign-of-the-century 115 n.43e: 1'
+        - 'via w.gellman-campaign-of-the-century 112 n.35a: 2'
+        - 'via w.gellman-campaign-of-the-century 112 n.35b: 2'
+        - 'via w.gellman-campaign-of-the-century 112 n.35c: 2'
     tags: [name:eisenhower-dwight-d, name:rockefeller-nelson, name:hughes-emmet-john, name:nixon-richard-m]
   - id: cal.1960-06-08.europe-and-the-alliance
     when: June 8
@@ -8152,7 +8214,7 @@ entries:
     also: [japan-and-korea-rhee, taiwan]
     c: 'Drumright''s despatch 671: the Embassy''s assessment of the effect of Korea''s uprising on Taiwan.'
     n: '[FRUS 1958–60, XIX, doc. 354](https://history.state.gov/historicaldocuments/frus1958-60v19/d354) n.5 (despatch 671, June 8, Central Files 793.00/6–860; not printed). Made public: FRUS 1958–60, XIX (1996). See [[cal.1960-05-24.china-2]]. Names: Drumright. Check: the despatch.'
-    tags: [name:drumright-everett-f, ok:fields-time, a:polity:roc, a:polity:prc]
+    tags: [name:drumright-everett-f, ok:fields-time, a:polity:roc]
   - id: cal.1960-06-08.china-moscow-1960
     when: June 8
     date: '1960-06-08'
@@ -8819,10 +8881,10 @@ entries:
         - 'w.nixon-six-crises 313: 1'
         - 'w.gellman-campaign-of-the-century 113: 3, 4'
         - 'w.cq-weekly-report June 17, 1960, 1046: 4, date'
-        - 'via w.gellman-campaign-of-the-century 113 n.37a: D, E, F, G, H, I'
-        - 'via w.gellman-campaign-of-the-century 113 n.37b: D, E, F, G, H, I'
-        - 'via w.gellman-campaign-of-the-century 113 n.37c: D, E, F, G, H, I'
-        - 'via w.gellman-campaign-of-the-century 113 n.37d: D, E, F, G, H, I'
+        - 'via w.gellman-campaign-of-the-century 113 n.37a: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 113 n.37b: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 113 n.37c: 3, 4'
+        - 'via w.gellman-campaign-of-the-century 113 n.37d: 3, 4'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:cahill-william-t, a:place:camden-nj]
     time_range:
       - 1960-06-09T13:00Z
@@ -8843,7 +8905,7 @@ entries:
         - 'w.sundquist-politics-and-policy 186–87: 1'
         - 'via w.sundquist-politics-and-policy 187 n.104: 1'
         - 'w.ambrose-nixon-1987 536 n.5: 2'
-        - 'via w.ambrose-nixon-1987 536 n.5: B, C'
+        - 'via w.ambrose-nixon-1987 536 n.5: 2'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:rockefeller-nelson, a:polity:pe]
     time_range:
       - 1960-06-09T13:00Z
@@ -9435,11 +9497,11 @@ entries:
         - 'w.ambrose-nixon-1987 536: 1'
         - 'w.gellman-campaign-of-the-century 113: 2'
         - 'w.black-richard-m-nixon 391: ?'
-        - 'via w.gellman-campaign-of-the-century 113 n.36a: B, C, D, E'
-        - 'via w.gellman-campaign-of-the-century 113 n.36b: B, C, D, E'
-        - 'via w.gellman-campaign-of-the-century 113 n.36c: B, C, D, E'
-        - 'via w.ambrose-nixon-1987 536 n.5: A'
-        - 'via w.black-richard-m-nixon 391 n.14: A'
+        - 'via w.gellman-campaign-of-the-century 113 n.36a: 2'
+        - 'via w.gellman-campaign-of-the-century 113 n.36b: 2'
+        - 'via w.gellman-campaign-of-the-century 113 n.36c: 2'
+        - 'via w.ambrose-nixon-1987 536 n.5: 1'
+        - 'via w.black-richard-m-nixon 391 n.14: 1'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:rockefeller-nelson, name:dirksen-everett, name:gates-thomas-s-jr, a:polity:pe]
   - id: cal.1960-06-09.africa-algeria-morocco
     when: June 9
@@ -9931,9 +9993,9 @@ entries:
       rows:
         - 'w.gellman-campaign-of-the-century 158: 1'
         - 'w.farrell-richard-nixon 290: 2'
-        - 'via w.gellman-campaign-of-the-century 158 n.1: A, B'
-        - 'via x.1960-06-03.hoover-to-nixon-june-3: C'
-        - 'via x.1960-10-05.hoover-to-woods-oct-5: C'
+        - 'via w.gellman-campaign-of-the-century 158 n.1: 1'
+        - 'via x.1960-06-03.hoover-to-nixon-june-3: 2'
+        - 'via x.1960-10-05.hoover-to-woods-oct-5: 2'
     tags: [name:hoover-j-edgar, name:nixon-richard-m, name:woods-rose-mary, name:kennedy-john-f, name:rockefeller-nelson]
   - id: cal.1960-06-09.space
     when: June 9
@@ -10021,25 +10083,31 @@ entries:
     date: '1960-06-10'
     thread: elections-1960-nixon
     also: [civil-rights-the-executive]
-    c: 'Jackie Robinson''s column prints, with Nixon''s leave, Nixon''s letter to him on civil rights: no party may take the Negro vote "for granted"; a strong stand "not only for the clear-cut moral considerations involved" but for the country''s standing abroad, for unless the federal government took "consistent, direct action," "we will suffer in the eyes of the emerging nations"; to deny the struggle "the full talent and energies of 17 million Negro Americans" would be "stupidity of the greatest magnitude." Rockefeller''s challenge a "healthy stimulus."{1} Nixon had lunched with Robinson, who then wrote a favorable column.{2} Robinson endorses Nixon.{3} On June 3 Nixon sends Robinson copies of Nixon''s civil-rights votes, rulings and positions.{4}'
+    c: 'Jackie Robinson''s column prints, with Nixon''s leave, Nixon''s letter to him on civil rights: no party may take the Negro vote "for granted";{5} a strong stand "not only for the clear-cut moral considerations involved" but for the country''s standing abroad, for unless the federal government took "consistent, direct action," "we will suffer in the eyes of the emerging nations";{7} to deny the struggle "the full talent and energies of 17 million Negro Americans" would be "stupidity of the greatest magnitude."{8} Rockefeller''s challenge a "healthy stimulus."{9} Nixon had lunched with Robinson, who then wrote a favorable column.{2} Robinson endorses Nixon.{3} On June 3 Nixon sends Robinson copies of Nixon''s civil-rights votes, rulings and positions.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '6'
+      '8': '6'
+      '9': '6'
     n: '[[w.gifford-center-cannot-hold]], 74–75; [[w.ambrose-nixon-1987]], 538; [[w.gellman-campaign-of-the-century]], 83, 97; [[w.gellman-campaign-of-the-century]], 235 (the June 10 column). Check: the days of the lunch and the column; the biography dates neither, and has Nixon''s letter of June 3. Check: Gellman, 83, has Nixon answer by letter at the end of the month that no party may take the Negro vote for granted; this line has the letter printed June 10. To check: *New York Post*, June 10, 1960, at 96 (cited by [[w.gifford-center-cannot-hold]], 75 n.55); Nixon to Jackie Robinson, June 3, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 538 n.11). See [[cal.1960-05-11.elections-1960]]. Names: Jackie Robinson, Nixon, Rockefeller.'
     src:
       c: 5efa8cb6
       rows:
-        - 'w.gifford-center-cannot-hold 74–75: 1'
-        - 'via w.gifford-center-cannot-hold 75 n.55: 1'
-        - 'w.ambrose-nixon-1987 538: 1, 2'
+        - 'w.gifford-center-cannot-hold 74–75: 5, 7, 8, 9'
+        - 'via w.gifford-center-cannot-hold 75 n.55: 5, 7, 8, 9'
+        - 'w.ambrose-nixon-1987 538: 5, 7, 8, 9, 2'
         - 'w.gellman-campaign-of-the-century 83, 97: 3, 4'
         - 'w.gellman-campaign-of-the-century 235: ?'
-        - 'via w.gellman-campaign-of-the-century 83 n.40a: A'
-        - 'via w.gellman-campaign-of-the-century 83 n.40b: A'
-        - 'via w.gellman-campaign-of-the-century 83 n.40c: A'
-        - 'via w.gellman-campaign-of-the-century 83 n.40d: A'
-        - 'via w.gellman-campaign-of-the-century 98 n.25b: C, G'
-        - 'via w.gellman-campaign-of-the-century 98 n.25c: C, G'
-        - 'via w.gellman-campaign-of-the-century 235 n.17a: E'
-        - 'via w.gellman-campaign-of-the-century 235 n.17b: E'
-        - 'via w.ambrose-nixon-1987 538 n.11: A, B, C, E'
+        - 'via w.gellman-campaign-of-the-century 83 n.40a: 5'
+        - 'via w.gellman-campaign-of-the-century 83 n.40b: 5'
+        - 'via w.gellman-campaign-of-the-century 83 n.40c: 5'
+        - 'via w.gellman-campaign-of-the-century 83 n.40d: 5'
+        - 'via w.gellman-campaign-of-the-century 98 n.25b: 8, 4'
+        - 'via w.gellman-campaign-of-the-century 98 n.25c: 8, 4'
+        - 'via w.gellman-campaign-of-the-century 235 n.17a: 2'
+        - 'via w.gellman-campaign-of-the-century 235 n.17b: 2'
+        - 'via w.ambrose-nixon-1987 538 n.11: 5, 7, 8, 2'
     tags: [name:robinson-jackie, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1960-06-10.soviet-union-u2
     when: June 10
@@ -10082,20 +10150,52 @@ entries:
     place: shanghai
     thread: china-liu
     also: [china-industry, china-transport]
-    c: 'Shanghai.{1} Liu Shaoqi presides at the symposium of the regions'', provinces'', cities'' and central departments'' chief officials. He opens: in the last half-year the work has had serious problems, in grain, dropsy, abnormal deaths, accidents and the fulfillment of the plan. Everyone wants more and faster, a bigger plate, more construction; the plan has been too high, the demands too urgent, the press too loud, and the Center is included. The Lushan meeting meant to sum this up, but the Peng Dehuai affair pushed it aside. If not corrected the problems, now one finger, may grow to two or three.{2} Deng Xiaoping attends. Bo Yibo, Tan Zhenlin, Li Xiannian and Li Fuchun report on industry and communications, agriculture, grain and livelihood, and the supplementary plan.{3} Deng: not to forget the "one finger" or less; heads warm but cooler still; some comrades have lost the Party''s tradition of seeking truth from facts.{4}'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 488–89 (June 10, 1960); [[w.yang-shangkun-riji]], I, 517 (June 10, 1960; morning and afternoon, unfinished); [[w.deng-xiaoping-nianpu-1904]], III, 1558 (June 10, 1960; Deng attends; Bo Yibo, Tan Zhenlin, Li Xiannian and Li Fuchun on industry and communications, agriculture, grain and livelihood, and the supplementary plan. Deng: those present are the ones in charge; not to forget the "one finger" or less; heads hot but cooler; some comrades have lost the Party''s tradition of seeking truth from facts; for the three-year plan "right opportunism" better, with room to spare); [[w.deng-xiaoping-nianpu-1904]], III, 1558. Made public: 1996. Names: Liu Shaoqi, Peng Dehuai, Deng Xiaoping, Bo Yibo, Tan Zhenlin, Li Xiannian, Li Fuchun.'
+    c: Shanghai.{1} Liu Shaoqi presides at the symposium of the regions', provinces', cities' and central departments' chief officials.{5} Deng Xiaoping attends. Bo Yibo, Tan Zhenlin, Li Xiannian and Li Fuchun report on industry and communications, agriculture, grain and livelihood, and the supplementary plan.{3} Liu's opening and Deng's remarks, below.{7}
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 488–89 (June 10, 1960); [[w.yang-shangkun-riji]], I, 517 (June 10, 1960; morning and afternoon, unfinished); [[w.deng-xiaoping-nianpu-1904]], III, 1558 (June 10, 1960; Deng attends; Bo Yibo, Tan Zhenlin, Li Xiannian and Li Fuchun on industry and communications, agriculture, grain and livelihood, and the supplementary plan. Deng: those present are the ones in charge; not to forget the "one finger" or less; heads hot but cooler; some comrades have lost the Party''s tradition of seeking truth from facts; for the three-year plan "right opportunism" better, with room to spare); [[w.deng-xiaoping-nianpu-1904]], III, 1558. Made public: 1996. Names: Liu Shaoqi, Deng Xiaoping, Bo Yibo, Tan Zhenlin, Li Xiannian, Li Fuchun.'
     src:
-      c: d15884d8
+      c: a5d505ec
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 488–89: ?'
         - 'w.yang-shangkun-riji I, 517: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1558: 3, 4'
-    tags: [polity:prc, name:liu-shaoqi, name:peng-dehuai, vis:only:prc, name:deng-xiaoping, name:bo-yibo, name:tan-zhenlin, name:li-xiannian, name:li-fuchun, a:place:shanghai, a:place:lushan]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1558: 3'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:deng-xiaoping, name:bo-yibo, name:tan-zhenlin, name:li-xiannian, name:li-fuchun, a:place:shanghai]
     time_range:
       - 1960-06-09T22:00Z
       - 1960-06-10T04:00Z
     time_zone: Asia/Shanghai
     time_band: morning
+  - id: cal.1960-06-10.china-liu
+    when: June 10
+    date: '1960-06-10'
+    place: shanghai
+    thread: china-liu
+    also: [china-famine]
+    part_of: cal.1960-06-10.china-leadership-2
+    c: 'Liu Shaoqi opens the Shanghai symposium: in the last half-year the work has had serious problems, in grain, dropsy, abnormal deaths, accidents and the fulfillment of the plan. Everyone wants more and faster, a bigger plate, more construction; the plan has been too high, the demands too urgent, the press too loud, and the Center is included. The Lushan meeting meant to sum this up, but the Peng Dehuai affair pushed it aside. If not corrected the problems, now one finger, may grow to two or three.{6}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 488–89 (June 10, 1960). Made public: 1996. See [[cal.1960-06-10.china-leadership-2]]. Names: Liu Shaoqi, Peng Dehuai.'
+    src:
+      c: d84dcbe5
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 488–89: ?'
+    tags: [name:liu-shaoqi, name:peng-dehuai, polity:prc, vis:only:prc, a:place:shanghai, a:place:lushan]
+  - id: cal.1960-06-10.china-liu-2
+    when: June 10
+    date: '1960-06-10'
+    place: shanghai
+    thread: china-liu
+    follows:
+      - cal.1960-06-10.china-liu
+    part_of: cal.1960-06-10.china-leadership-2
+    c: 'Deng, at the Shanghai symposium: not to forget the "one finger" or less; heads warm but cooler still; some comrades have lost the Party''s tradition of seeking truth from facts.{4}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1558 (June 10, 1960; Deng attends; Bo Yibo, Tan Zhenlin, Li Xiannian and Li Fuchun on industry and communications, agriculture, grain and livelihood, and the supplementary plan. Deng: those present are the ones in charge; not to forget the "one finger" or less; heads hot but cooler; some comrades have lost the Party''s tradition of seeking truth from facts; for the three-year plan "right opportunism" better, with room to spare). Made public: 1996. See [[cal.1960-06-10.china-leadership-2]]. Names: Deng Xiaoping.'
+    src:
+      c: 2e9475a8
+      rows:
+        - 'w.deng-xiaoping-nianpu-1904 III, 1558: 4'
+    tags: [name:deng-xiaoping, polity:prc, vis:only:prc, a:place:shanghai]
   - id: cal.1960-06-10.china-leadership-3
     when: June 10
     date: '1960-06-10'
@@ -10835,7 +10935,6 @@ entries:
     date: '1960-06-10'
     place: beian
     thread: china-industry-machines
-    also: [china-industry-steel]
     c: The Qinghua Tool Plant 庆华工具厂 reports 27 automatic production lines, 276 automatic machine tools and 1,473 hand operations mechanized, the plant over 90 percent mechanized. It has built plants of 10,000 tons a year of pig iron, cement and coke and of 10,000 cubic meters of oxygen, and 105 small satellite plants for silicon steel, silicon iron, calcium carbide and the like; 50 of them are in production.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 205 (the Qinghua Tool Plant''s material of June 10, 1960, printed with the Center''s directive of Oct. 4; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
     tags: [polity:prc, vis:only:prc]
@@ -11389,7 +11488,11 @@ entries:
     also: [republican-party]
     follows:
       - cal.1960-06-11.elections-1960-rockefeller
-    c: 'Rockefeller telephones Eisenhower for advice on his candidacy: his statement no criticism of the administration, but of the Vice President''s want of leadership.{1} He asks whether he should be an avowed candidate. Eisenhower: it is not right to alarm people unnecessarily about defense; Rockefeller should take his delegation to Chicago, where a name may be offered from the floor; if Nixon loses, Rockefeller will be strong for 1964, and should support the nominee. By June Rockefeller, who entered no early primary against Nixon, spends large sums to gather delegates and leans on polls he pays for himself.{2} Eisenhower says that Rockefeller, having quit the race once, should not go "off again, on again, gone again, Finnegan"; nomination from the floor is possible but the chances "very remote"; he trusts Rockefeller''s common sense not to attack the administration or become "a lone wolf" without party backing: "Do not make mistakes in a hurry," write your own speeches and pledge to support the nominee. Rockefeller seems to agree, adding some minor criticism of Nixon.{3}'
+    c: 'Rockefeller telephones Eisenhower for advice on his candidacy: his statement no criticism of the administration, but of the Vice President''s want of leadership.{1} He asks whether he should be an avowed candidate.{4} Eisenhower: it is not right to alarm people unnecessarily about defense; Rockefeller should take his delegation to Chicago, where a name may be offered from the floor; if Nixon loses, Rockefeller will be strong for 1964, and should support the nominee.{5} By June Rockefeller, who entered no early primary against Nixon, spends large sums to gather delegates and leans on polls he pays for himself.{6} Eisenhower says that Rockefeller, having quit the race once, should not go "off again, on again, gone again, Finnegan"; nomination from the floor is possible but the chances "very remote"; he trusts Rockefeller''s common sense not to attack the administration or become "a lone wolf" without party backing: "Do not make mistakes in a hurry," write your own speeches and pledge to support the nominee. Rockefeller seems to agree, adding some minor criticism of Nixon.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '2'
     n: '[[w.kallina-kennedy-v-nixon]], 88; [[w.smith-on-his-own-terms]], 341 (Eisenhower returns the call two days late: "positive, realistic terms rather than in terms of personal criticism"; "off again, on again, gone again, Finnegan"; prospects "very remote"; not "a lone wolfer—a La Follette"; "Don''t let anyone else write your speeches"); [[w.ambrose-nixon-1987]], 540; [[w.gellman-campaign-of-the-century]], 114; [[w.aitken-nixon]], ch. 13 at n.73 (the call to Eisenhower). [[w.black-richard-m-nixon]], 392 (Rockefeller''s call; not to alarm people about defense; go to the convention and support the nominee; "off again, on again"); [[w.wicker-one-of-us]], 222–23 (the call to ask whether to become an active candidate; Eisenhower after lecturing him on military spending). Check: Smith, 341, has Rockefeller telephone June 9 and Eisenhower return the call two days later. Check: the call; the biography has Rockefeller telephone on June 11. The order: after [[cal.1960-06-11.elections-1960-rockefeller]], Check: Gellman has Eisenhower telephone Rockefeller. Check: Wicker, 222, has Rockefeller telephone "the next day" after June 8, and Ann Whitman record the conversation. To check: *Washington Post*, Apr. 8 and May 26, 1960; [*New York Times*, May 26, 1960](https://timesmachine.nytimes.com/timesmachine/1960/05/26/issue.html); Ann Whitman to Eisenhower, June 9, 1960, Eisenhower Library; memorandum of conversation, Eisenhower and Rockefeller, June 11, 1960, Eisenhower Library (cited by [[w.kallina-kennedy-v-nixon]], 88 n.20); telephone calls, June 11, 1960, Whitman Diary, Eisenhower Library (cited by [[w.ambrose-nixon-1987]], 540 n.24). See [[cal.1960-06-08.elections-1960]]. Names: Rockefeller, Eisenhower, Nixon. Check: the day, from Kallina''s note (234 n.20: a memorandum of the conversation, June 11).'
     src:
       c: a08736bc
@@ -11401,13 +11504,13 @@ entries:
         - 'via w.kallina-kennedy-v-nixon 88 n.20d: 1'
         - 'via w.kallina-kennedy-v-nixon 88 n.20e: 1'
         - 'w.smith-on-his-own-terms 341: ?'
-        - 'w.ambrose-nixon-1987 540: 2'
+        - 'w.ambrose-nixon-1987 540: 4, 5, 6'
         - 'w.gellman-campaign-of-the-century 114: 3'
         - 'w.aitken-nixon ch. 13 at n.73: ?'
         - 'w.black-richard-m-nixon 392: ?'
         - 'w.wicker-one-of-us 222–23: ?'
-        - 'via w.gellman-campaign-of-the-century 114 n.41: G, H, I, J'
-        - 'via w.ambrose-nixon-1987 540 n.24: C, D, E'
+        - 'via w.gellman-campaign-of-the-century 114 n.41: 3'
+        - 'via w.ambrose-nixon-1987 540 n.24: 5'
     tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, name:nixon-richard-m, a:place:chicago]
     time_range:
       - 1960-06-11T13:00Z
@@ -12020,9 +12123,9 @@ entries:
         - 'w.gellman-campaign-of-the-century 115: 3, 4, 5'
         - 'w.cq-weekly-report June 17, 1960, 1040: 7, 8'
         - 'w.cq-weekly-report June 17, 1960, 1052: 3, 4, 6'
-        - 'via w.gellman-campaign-of-the-century 115 n.44a: G, H'
-        - 'via w.gellman-campaign-of-the-century 115 n.44b: G, H'
-        - 'via w.gellman-campaign-of-the-century 115 n.44c: G, H'
+        - 'via w.gellman-campaign-of-the-century 115 n.44a: 5'
+        - 'via w.gellman-campaign-of-the-century 115 n.44b: 5'
+        - 'via w.gellman-campaign-of-the-century 115 n.44c: 5'
     tags: [name:eisenhower-dwight-d, name:garcia-carlos-p, name:nixon-richard-m, a:place:anchorage, a:place:manila, a:polity:ph, a:polity:roc, a:polity:jp, a:place:okinawa, a:place:alaska, a:place:hawaii]
     short: Eisenhower's Far East tour
   - id: cal.1960-06-12.elections-1960
@@ -13314,23 +13417,23 @@ entries:
     place: washington
     thread: elections-1960-nomination
     also: [soviet-union]
-    c: 'Kennedy in the Senate, "A Time of Decision," after Paris: the real issue not "the ill-considered timing of the U-2" but "the lack of long-range preparation, the lack of policy planning."{1} A program in twelve points: the deterrent, forces for limited war, NATO, aid to the poorer nations with Western Europe and Japan, Latin America, the Middle East, Africa, Berlin, Eastern Europe, China, arms control, a stronger America. Mansfield, Humphrey, Gore, Church, Capehart and Gruening in colloquy.{2} He says the United States was not ready and had no position of strength, the Soviets having more to gain from American decline than from concessions; no president should again cross the seas with vague hopes only to be publicly humiliated; an invulnerable, hidden and mobile deterrent, forces for limited war and a rebuilt NATO come first; Berlin must be defended without hesitation and settled only within German unification and arms cuts from the Atlantic to the Urals, the U.N.''s moral authority meanwhile explored for West Berlin''s security.{3} He would not recognize the People''s Republic of China or let it into the United Nations.{4} He calls the summit''s collapse the "direct result" of Soviet policy but the effort "doomed to failure" for eight years'' neglect of strength; no more summits until a national strategy is set; on China, his bar holds short of a change of attitude; he wants better communications, and China drawn into test-ban talks.{5}'
+    c: 'Kennedy in the Senate, "A Time of Decision," after Paris: the real issue not "the ill-considered timing of the U-2" but "the lack of long-range preparation, the lack of policy planning."{1} A program in twelve points: the deterrent, forces for limited war, NATO, aid to the poorer nations with Western Europe and Japan, Latin America, the Middle East, Africa, Berlin, Eastern Europe, China, arms control, a stronger America.{6} Mansfield, Humphrey, Gore, Church, Capehart and Gruening in colloquy.{7} He says the United States was not ready and had no position of strength, the Soviets having more to gain from American decline than from concessions; no president should again cross the seas with vague hopes only to be publicly humiliated; an invulnerable, hidden and mobile deterrent, forces for limited war and a rebuilt NATO come first; Berlin must be defended without hesitation and settled only within German unification and arms cuts from the Atlantic to the Urals, the U.N.''s moral authority meanwhile explored for West Berlin''s security.{3} He would not recognize the People''s Republic of China or let it into the United Nations.{4} He calls the summit''s collapse the "direct result" of Soviet policy but the effort "doomed to failure" for eight years'' neglect of strength; no more summits until a national strategy is set; on China, his bar holds short of a change of attitude; he wants better communications, and China drawn into test-ban talks.{5}'
     cut_from:
-      '3': '2'
-      '4': '2'
+      '6': '2'
+      '7': '2'
     n: 'Kennedy, "A Time of Decision," [106 Cong. Rec. 12,522–29](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt10/pdf/GPO-CRECB-1960-pt10-1-1.pdf#page=26) (1960) (Senate, June 14, 1960) (the speech, 12522–26; the colloquy, 12526–29). [[w.sorensen-kennedy]], 149–50 (the speech, on foreign policy); [[w.gellman-campaign-of-the-century]], 77; [[w.ddf-1960]], I, no. 277, 839–41; [[w.prezidium-tsk-kpss-1954]], III, 1013 n.8; [[w.cq-weekly-report]], June 17, 1960, 1049. The Senate sat from noon to 6:02 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D349](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=347). To check: [Remarks of Senator John F. Kennedy in the Senate](https://www.jfklibrary.org/archives/other-resources/john-f-kennedy-speeches/united-states-senate-u-2-incident-19600614) (June 14, 1960), JFK Library; [[w.strategy-of-peace]] (the speech reprinted); [[w.preble-john-f-kennedy-and]]; [[w.dallek-unfinished-life]]. Names: Kennedy, Mansfield, Humphrey, Gore, Church, Capehart, Gruening.'
     src:
       c: d11139a4
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt10/pdf/GPO-CRECB-1960-pt10-1-1.pdf#page=26: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt10/pdf/GPO-CRECB-1960-pt10-1-1.pdf#page=26: 1, 6, 7'
         - 'w.sorensen-kennedy 149–50: 1'
         - 'w.ddf-1960 I, no. 277, 839–41: 3'
         - 'w.gellman-campaign-of-the-century 77: 4'
-        - 'w.prezidium-tsk-kpss-1954 III, 1013 n.8: 1, 2'
-        - 'w.cq-weekly-report June 17, 1960, 1049: 2, 5'
-        - 'via w.gellman-campaign-of-the-century 77 n.7a: H'
-        - 'via w.gellman-campaign-of-the-century 77 n.7b: H'
-        - 'via w.gellman-campaign-of-the-century 77 n.7c: H'
+        - 'w.prezidium-tsk-kpss-1954 III, 1013 n.8: 1, 6, 7'
+        - 'w.cq-weekly-report June 17, 1960, 1049: 6, 5'
+        - 'via w.gellman-campaign-of-the-century 77 n.7a: 4'
+        - 'via w.gellman-campaign-of-the-century 77 n.7b: 4'
+        - 'via w.gellman-campaign-of-the-century 77 n.7c: 4'
     tags: [name:kennedy-john-f, name:mansfield-mike, name:humphrey-hubert-h, name:gore-albert-sr, name:church-frank, name:capehart-homer-e, name:gruening-ernest, a:place:paris, a:polity:jp, a:place:berlin, a:polity:prc, a:polity:us, a:place:urals, a:place:west-berlin]
     time_range:
       - 1960-06-14T16:00Z
@@ -13588,7 +13691,7 @@ entries:
     place: washington
     thread: cuba
     c: 'A National Intelligence Estimate on Cuba for six months, the Intelligence Board concurring: Castro has replaced Batista''s military dictatorship with a radical-nationalist one, increasingly influenced by Communists; he will almost certainly stay in power through 1960, and if he went Raúl Castro and Guevara would try to carry on, with a better than even chance of widespread disorder. The Communists, near de facto control, will not bid for overt power soon. More Bloc recognition and aid, some military, are likely. Hostility to the U.S. may bring a demand to leave Guantánamo or a break; Castro would probably sponsor armed intervention if Trujillo fell.{1} The militia, "only partially armed, and for the most part poorly trained," has "little, if any, effectiveness as an organized combat force in conventional operations"; no strong opposition leader has emerged, and the opposition poses no serious threat to the regime.{2}'
-    n: '[FRUS 1958–60, VI, doc. 531](https://history.state.gov/historicaldocuments/frus1958-60v06/d531) (NIE 85–2–60; Secret; INR–NIE Files; concurred in by the U.S. Intelligence Board, June 14, the AEC and FBI abstaining; State''s intelligence director would read "may be" for "are" near control). [[w.pfeiffer-official-history-of-the]], III, 106–07, and 107 n.90 (the NIE, as Pfeiffer quotes it). Made public: FRUS 1958–60, VI (1991). Names: Fidel Castro, Raúl Castro, Guevara, Trujillo.'
+    n: '[FRUS 1958–60, VI, doc. 531](https://history.state.gov/historicaldocuments/frus1958-60v06/d531) (NIE 85-2-60; Secret; INR–NIE Files; concurred in by the U.S. Intelligence Board, June 14, the AEC and FBI abstaining; State''s intelligence director would read "may be" for "are" near control). [[w.pfeiffer-official-history-of-the]], III, 106–07, and 107 n.90 (the NIE, as Pfeiffer quotes it). Made public: FRUS 1958–60, VI (1991). Names: Fidel Castro, Raúl Castro, Guevara, Trujillo.'
     src:
       c: 2dbb7436
       rows:
@@ -14570,7 +14673,7 @@ entries:
     follows:
       - cal.1960-06-15.europe-and-the-alliance-britain-3
     c: 'Macmillan to Eisenhower: the two defense ministers'' understanding on Skybolt should now be put into a precise agreement, with detailed arrangements for development; it must serve both the Strategic Air Command and Bomber Command, and he asks his Ambassador to take it up and sends experts. On Polaris he will do his best on Scottish ports, as he told the President at Camp David, but it is a big decision, politically hard with British opinion; he will put it to the Cabinet early next week, when Parliament reassembles, and send a further message.'
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 377](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d377) (letter; Top Secret; Eisenhower Library, Whitman File, International File; sent under a covering note from Lord Hood). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-06-06.europe-and-the-alliance-britain]]. Names: Macmillan, Eisenhower.'
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 377](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d377) (letter; Top Secret; Eisenhower Library, Whitman File, International File; sent under a covering note from Lord Hood). [[w.ddf-1962]], II, no. 216, 603 n.3. Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-06-06.europe-and-the-alliance-britain]]. Names: Macmillan, Eisenhower.'
     tags: [name:macmillan-harold, name:eisenhower-dwight-d, a:place:camp-david]
   - id: cal.1960-06-15.vietnam
     when: June 15
@@ -14847,7 +14950,7 @@ entries:
     date: '1960-06-15'
     place: washington
     thread: states-and-cities
-    also: [transportation, antitrust]
+    also: [transportation]
     c: Celler's Antitrust Subcommittee subpoenas Tobin, Colt and Carty for all Port Authority records since 1921.
     n: '[[w.cq-weekly-report]], July 1, 1960, 1169. Names: Celler, Tobin, Colt, Carty.'
     tags: [name:celler-emanuel, name:austin-j-tobin, name:s-sloan-colt, name:joseph-g-carty]
@@ -15050,26 +15153,26 @@ entries:
     follows:
       - cal.1960-06-15.jobs-and-wages-6
       - cal.1960-06-15.jobs-and-wages-4
-    c: 'House passes the federal pay raise bill, H.R. 9883; the Senate committee reports its own, S. 3672.{1} The Senate committee''s S. 3672 (S. Rept. 1590) is identical to H.R. 9883 as amended by Morrison.{3} The House passes H.R. 9883 amended, 378–40, a 7½ percent raise for 1,569,900 federal workers, after rejecting Rees''s motion to recommit for 5 percent, 94–324. It had agreed by voice to discharge the Rules Committee (H. Res. 537) and to Morrison''s substitute, which drops the $350 minimum increase. The raise would cost $680 million to $700 million a year from July 1: 980,000 classified employees, 535,000 postal workers (who also keep, made permanent, a temporary 2½ percent raise of 1958, which Eisenhower supports), 19,300 Veterans Administration, 15,000 Agricultural Stabilization and Conservation committee, 8,100 Foreign Service, 7,500 Legislative and 5,000 Judicial Branch employees. The 7½ percent in place of 9 percent was meant to better the chance of overriding the veto. Eisenhower''s Jan. 18 Budget Message opposed a general raise until a comprehensive federal pay policy was developed. CQ: a veto is expected once the Senate passes it.{4} By party, Democrats 255–12 and Republicans 123–28 for passage, 30–237 and 64–87 on recommittal; a nay on passage was the President''s side.{5} The Senate committee holds that federal white-collar pay has "not kept pace" with private industry and that the government is losing many highly trained people.{6} CQ: striking the minimum was also to better the odds of overriding a veto.{7}'
+    c: 'House passes the federal pay raise bill, H.R. 9883;{8} the Senate committee reports its own, S. 3672.{9} The Senate committee''s S. 3672 (S. Rept. 1590) is identical to H.R. 9883 as amended by Morrison.{3} The House passes H.R. 9883 amended, 378–40, a 7½ percent raise for 1,569,900 federal workers, after rejecting Rees''s motion to recommit for 5 percent, 94–324. It had agreed by voice to discharge the Rules Committee (H. Res. 537) and to Morrison''s substitute, which drops the $350 minimum increase. The raise would cost $680 million to $700 million a year from July 1: 980,000 classified employees, 535,000 postal workers (who also keep, made permanent, a temporary 2½ percent raise of 1958, which Eisenhower supports), 19,300 Veterans Administration, 15,000 Agricultural Stabilization and Conservation committee, 8,100 Foreign Service, 7,500 Legislative and 5,000 Judicial Branch employees. The 7½ percent in place of 9 percent was meant to better the chance of overriding the veto. Eisenhower''s Jan. 18 Budget Message opposed a general raise until a comprehensive federal pay policy was developed. CQ: a veto is expected once the Senate passes it.{4} By party, Democrats 255–12 and Republicans 123–28 for passage, 30–237 and 64–87 on recommittal; a nay on passage was the President''s side.{5} The Senate committee holds that federal white-collar pay has "not kept pace" with private industry and that the government is losing many highly trained people.{6} CQ: striking the minimum was also to better the odds of overriding a veto.{7}'
     cut_from:
-      '3': '1'
-      '4': '1'
+      '8': '1'
+      '9': '1'
     n: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], June 17, 1960, 1068; [[w.cq-weekly-report]], June 17, 1960, 1035; [[w.cq-weekly-report]], June 24, 1960, 1083. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 19. Names: Morrison, Rees, Eisenhower.'
     src:
       c: 0c7f2aec
       rows:
         - 'w.cq-weekly-report July 8, 1960, 1187: 4'
-        - 'w.cq-weekly-report June 17, 1960, 1035: 4, date'
+        - 'w.cq-weekly-report June 17, 1960, 1035: 3, 4, date'
         - 'w.cq-weekly-report June 17, 1960, 1068: 5, date'
         - 'w.cq-weekly-report June 24, 1960, 1083: 6'
-        - 'w.cq-weekly-report July 1, 1960, ii: 1'
+        - 'w.cq-weekly-report July 1, 1960, ii: 8, 9'
         - 'w.cq-weekly-report July 15, 1960, ii: date'
-        - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, ii: 8'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
-        - 'w.cq-weekly-report July 8, 1960, ii: 1'
-        - 'w.cq-weekly-report July 22, 1960, ii: 1'
-        - 'w.cq-weekly-report July 29, 1960, ii: 1'
-        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 19: 1, 7'
+        - 'w.cq-weekly-report July 8, 1960, ii: 8, 9'
+        - 'w.cq-weekly-report July 22, 1960, ii: 8, 9'
+        - 'w.cq-weekly-report July 29, 1960, ii: 8, 9'
+        - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 19: 8, 7'
     tags: [name:morrison-james-h, name:edward-h-rees, name:eisenhower-dwight-d]
   - id: cal.1960-06-15.foreign-aid-2
     when: June 15
@@ -15123,9 +15226,6 @@ entries:
     thread: court
     also: [congress]
     c: 'House Judiciary reports H.R. 12552 (H. Rept. 1875), for 35 new federal judgeships.{1} Neither it nor S. 2673, for 25, which Senate Judiciary reported in 1959, reaches the floor before the recess.{2} CQ: for the third year running a Democratic Congress refused a Republican President the lifetime posts, rejecting half a loaf in hope of the whole after the 1960 election, though the Administration had assured a 50–50 party split; Rogers had asked 45.{4}'
-    cut_from:
-      '2': '1'
-      '3': '1'
     n: '[[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 20. Names: Rogers. [[w.cq-weekly-report]], June 17, 1960, 1063.'
     src:
       c: 9da6d11d
@@ -15218,7 +15318,6 @@ entries:
     date: '1960-06-15'
     place: washington
     thread: consumers
-    also: [coal]
     c: 'The Food and Drug Administration announces a tentative order banning 14 coal-tar colors in lipstick, with 20 days for objections. Commissioner George Larrick: it rests on the evidence of extensive hearings.'
     n: '[[w.cq-weekly-report]], June 17, 1960, 1036. Names: Larrick.'
     tags: [name:larrick-george-p]
@@ -16611,23 +16710,60 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-leadership]
-    c: Moscow.{1} Peng Zhen's delegation, arrived from Peking the day before, meets Kozlov of the Presidium for eight hours of argument.{2} Kozlov faults the three Lenin articles and the Peking trade-union meeting, in theory and in organization, a typed document of some twenty pages in hand; asked how the Bucharest meeting is to go, he says it will be settled there. The delegation cables that it is not a good sign.{3} Liu Xiao is there. Kozlov wants "the mutual relations of the two parties" discussed and faults the Chinese line on the epoch, war and peace, coexistence, peaceful transition, relations between parties, domestic policy, the "hundred flowers," the economy and India. Peng answers point by point; at the end he says the two parties should and can unite and should exchange views often.{4} The talks run from 3 to 11:20 p.m. Moscow time and end without result.{5} Kang Sheng is of the delegation.{6}
+    c: Moscow.{1} Peng Zhen's delegation, arrived from Peking the day before, meets Kozlov of the Presidium for eight hours of argument.{2} Kozlov's charges and Peng's answer, below.{10} Liu Xiao is there.{7} The talks run from 3 to 11:20 p.m. Moscow time and end without result.{5} Kang Sheng is of the delegation.{6}
+    cut_from:
+      '7': '4'
+      '8': '4'
+      '9': '4'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 279–80; [[w.brothers-in-arms]], 363 (Chen Yi to Chervonenko, Aug. 4, 1960: Peng Zhen''s talks with Kozlov at Moscow brought no unity); [[w.peng-zhen-nianpu-1902]], IV, 35–36 (June 17, 1960, 3 to 11:20 p.m. Moscow time, at the CPSU Central Committee''s building; Peng Zhen''s delegation with Kozlov and other Presidium members, Liu Xiao there; the Soviet side wants "the mutual relations of the two parties" discussed and faults the Chinese line on the epoch, war and peace, coexistence, peaceful transition, relations between parties, domestic policy, the "hundred flowers," the economy and India; Peng answers point by point; over eight hours; Peng at the end: the two parties should and can unite, and should exchange views often); [[w.deng-xiaoping-nianpu-1904]], III, 1565 n.1 (the talks of June 17, 1960); [[w.lin-yunhui-wutuobang-yundong]], 579 (talks with Kozlov, June 17); [[w.kang-sheng-nianpu]], 276. The day: the Peng Zhen nianpu dates the talks June 17 (IV, 35), with the delegation leaving Peking and reaching Moscow June 16; Wu has the delegation reach Moscow June 16 and meet Kozlov "the next day" (279). Made public: abroad, [[w.brothers-in-arms]], 363 (1998; Chen Yi''s account in the Soviet record of Aug. 4, 1960); in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 279–80 (1999; copyright page seen: no 内部 mark). Check: [[w.friedman-shadow-cold-war]], 52 n.105 (Kozlov''s report to the July plenum), has a Soviet delegation led by Kozlov, Kuusinen, Ponomarev and Andropov ask the Chinese delegation of Peng Zhen and Kang Sheng, at a meeting before the Romanian congress, "Are you looking for allies for yourselves in a struggle against the CPSU?"; it puts that meeting "at the beginning of July.". See [[cal.1960-06-12.china-leadership]]. Names: Peng Zhen, Kozlov, Liu Xiao, Kang Sheng.'
     src:
-      c: a943139d
+      c: aeb83360
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 279–80: 1, 2, 3'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 279–80: 1, 2'
         - 'w.brothers-in-arms 363: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 35–36: 1, 2, 4'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1565 n.1: 2, 4'
+        - 'w.peng-zhen-nianpu-1902 IV, 35–36: 1, 2, 7'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1565 n.1: 2, 7'
         - 'w.lin-yunhui-wutuobang-yundong 579: ?'
         - 'w.kang-sheng-nianpu 276: 5, 6'
-    tags: [polity:prc, name:peng-zhen, name:kozlov-frol-r, vis:only:prc+ussr, name:liu-xiao, ok:note-substance, name:kang-sheng, a:place:moscow, a:place:peking, a:place:bucharest, a:polity:in]
+    tags: [polity:prc, name:peng-zhen, name:kozlov-frol-r, vis:only:prc+ussr, name:liu-xiao, ok:note-substance, name:kang-sheng, a:place:moscow, a:place:peking]
     range_basis: record
     time_range:
       - 1960-06-17T12:00Z
       - 1960-06-17T20:20Z
     time_zone: Europe/Moscow
+  - id: cal.1960-06-17.soviet-union
+    when: June 17
+    date: '1960-06-17'
+    place: moscow
+    thread: soviet-union
+    also: [china-moscow-1960]
+    part_of: cal.1960-06-16.soviet-union
+    c: Kozlov, to Peng Zhen's delegation, faults the three Lenin articles and the Peking trade-union meeting, in theory and in organization, a typed document of some twenty pages in hand; asked how the Bucharest meeting is to go, he says it will be settled there. The delegation cables that it is not a good sign.{3} Kozlov wants "the mutual relations of the two parties" discussed and faults the Chinese line on the epoch, war and peace, coexistence, peaceful transition, relations between parties, domestic policy, the "hundred flowers," the economy and India.{8}
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 279–80; [[w.peng-zhen-nianpu-1902]], IV, 35–36 (June 17, 1960, 3 to 11:20 p.m. Moscow time, at the CPSU Central Committee''s building; Peng Zhen''s delegation with Kozlov and other Presidium members, Liu Xiao there; the Soviet side wants "the mutual relations of the two parties" discussed and faults the Chinese line on the epoch, war and peace, coexistence, peaceful transition, relations between parties, domestic policy, the "hundred flowers," the economy and India; Peng answers point by point; over eight hours; Peng at the end: the two parties should and can unite, and should exchange views often); [[w.deng-xiaoping-nianpu-1904]], III, 1565 n.1 (the talks of June 17, 1960). Made public: abroad, [[w.brothers-in-arms]], 363 (1998; Chen Yi''s account in the Soviet record of Aug. 4, 1960); in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 279–80 (1999; copyright page seen: no 内部 mark). See [[cal.1960-06-16.soviet-union]]. Names: Peng Zhen, Kozlov.'
+    src:
+      c: 090e7b27
+      rows:
+        - 'w.lengxi-shinian-lunzhan-1956-1966 279–80: 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 35–36: 8'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1565 n.1: 8'
+    tags: [name:peng-zhen, name:kozlov-frol-r, polity:prc, vis:only:prc+ussr, a:place:peking, a:place:bucharest, a:polity:in]
+  - id: cal.1960-06-17.soviet-union-2
+    when: June 17
+    date: '1960-06-17'
+    place: moscow
+    thread: soviet-union
+    also: [china-moscow-1960]
+    follows:
+      - cal.1960-06-17.soviet-union
+    part_of: cal.1960-06-16.soviet-union
+    c: Peng Zhen answers Kozlov point by point; at the end he says the two parties should and can unite and should exchange views often.{9}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 35–36 (June 17, 1960, 3 to 11:20 p.m. Moscow time, at the CPSU Central Committee''s building; Peng Zhen''s delegation with Kozlov and other Presidium members, Liu Xiao there; the Soviet side wants "the mutual relations of the two parties" discussed and faults the Chinese line on the epoch, war and peace, coexistence, peaceful transition, relations between parties, domestic policy, the "hundred flowers," the economy and India; Peng answers point by point; over eight hours; Peng at the end: the two parties should and can unite, and should exchange views often); [[w.deng-xiaoping-nianpu-1904]], III, 1565 n.1 (the talks of June 17, 1960). Made public: abroad, [[w.brothers-in-arms]], 363 (1998; Chen Yi''s account in the Soviet record of Aug. 4, 1960); in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 279–80 (1999; copyright page seen: no 内部 mark). See [[cal.1960-06-16.soviet-union]]. Names: Peng Zhen, Kozlov.'
+    src:
+      c: 091b4bda
+      rows:
+        - 'w.peng-zhen-nianpu-1902 IV, 35–36: 9'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1565 n.1: 9'
+    tags: [name:peng-zhen, name:kozlov-frol-r, polity:prc, vis:only:prc+ussr]
   - id: cal.1960-06-17.vietnam-saigon
     when: June 17
     date: '1960-06-17'
@@ -16692,8 +16828,8 @@ entries:
     date: '1960-06-17'
     place: saigon
     thread: vietnam-saigon
-    c: 'Williams, in Saigon, to Lansdale: Thuận is worried that Lansdale has not answered his letter of May 28. Williams does not know what it says and would like to.'
-    n: '[FRUS 1958–60, I, doc. 175](https://history.state.gov/historicaldocuments/frus1958-60v01/d175) n.2 (Williams''s message of June 17; Center of Military History, Williams Papers). See [[cal.1960-05-28.vietnam-saigon]]. Made public: FRUS 1958–60, I (1986). Names: Williams, Thuận, Lansdale.'
+    c: 'Williams, in Saigon, to Lansdale: Thuần is worried that Lansdale has not answered his letter of May 28. Williams does not know what it says and would like to.'
+    n: '[FRUS 1958–60, I, doc. 175](https://history.state.gov/historicaldocuments/frus1958-60v01/d175) n.2 (Williams''s message of June 17; Center of Military History, Williams Papers). See [[cal.1960-05-28.vietnam-saigon]]. Made public: FRUS 1958–60, I (1986). Names: Williams, Thuần, Lansdale.'
     tags: [name:williams-samuel-t, name:nguyen-dinh-thuan, name:lansdale-edward-g, a:place:saigon]
   - id: cal.1960-06-17.latin-america-peru
     when: June 17
@@ -17077,7 +17213,7 @@ entries:
     thread: health
     also: [congress, welfare]
     c: 'The Senate passes H.R. 11390, 63–6, to conference: $4,482,539,931 for Labor, HEW and related agencies, $464,866,950 over the requests, $301,766,200 over the House. It rejects, 13–57, Dirksen''s motion to recommit and cut $250 million from HEW, and adds by voice Thomas Kuchel''s $1 million for the Surgeon General''s study of automobile exhaust and Humphrey''s $700,000 for social security research. The President favors Dirksen''s cut and opposes passage.'
-    n: '[[w.cq-weekly-report]], June 24, 1960, 1079, 1102. HEW $473 million over the President. NIH $664 million in all, $264 million over the request; the largest increase over requests, $393,286,000, to the Public Health Service. Labor $547,245,300; HEW $3,912,341,631; related $22,953,000; indefinite appropriations $3,249,000. Exhaust study under P.L. 86-493, [74 Stat. 162](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg162.pdf), law June 8. Names: Dirksen, Kuchel, Humphrey.'
+    n: '[[w.cq-weekly-report]], June 24, 1960, 1079, 1102. HEW $473 million over the President. NIH $664 million in all, $264 million over the request; the largest increase over requests, $393,286,000, to the Public Health Service. Labor $547,245,300; HEW $3,912,341,631; related $22,953,000; indefinite appropriations $3,249,000. Exhaust study under P.L. 86-493, [74 Stat. 162](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg162.pdf), [42 U.S.C. § 1857a note](https://www.loc.gov/item/uscode1958-016042015b/) (1958 Supp. II), law June 8. Names: Dirksen, Kuchel, Humphrey.'
     tags: [name:dirksen-everett, name:kuchel-thomas-h, name:humphrey-hubert-h]
   - id: cal.1960-06-17.health-3
     when: June 17
@@ -17375,21 +17511,50 @@ entries:
     follows:
       - cal.1960-06-18.china-leadership
       - cal.1960-06-18.china-leadership-5
-    c: 'Shanghai, the enlarged Politburo''s closing session;{1} Mao speaks.{2} Targets for 1962 to the Eighth Congress''s third session: steel 28.5 million tons (not the inner 32), iron 32, coal 500, electricity 85 billion kwh, fertilizer 4.5 million tons; Zhou Enlai: grain about 550 billion jin, cotton 45 million dan. "Do more, say less." On the "Ten-Year Summary": Soviet experience fit for China still to be copied.{3} In a passage the volume dates June 18: a country (the name left blank) is revolutionary; most people friends or friends to be, the enemy few, the guide of China''s work abroad now and long; "all the world''s victories are ours."{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, June 18, 1960; [[w.lengxi-shinian-lunzhan-1956-1966]], 278 (Mao''s talk "Ten-Year Summary" takes up relations with the CPSU: anti-revisionist propaganda to pause June to September; no polemic like the Lenin articles for four months; prepare for the fight at the parties'' meeting); [[w.yang-shangkun-riji]], I, 519 (June 18, 1960; 5 to 7:30 p.m.; Mao: "less blindness, more necessity, that is, less passivity, more initiative"; the Shanghai meeting then ends); [[w.deng-xiaoping-nianpu-1904]], III, 1559 (June 18, 1960; Deng at the closing session. Deng: Mao''s "Ten-year summary" the meeting''s greatest gain, raised to epistemology and method; cadres who know a project is hard but fight for it, say possible what is not; many central ministries and provinces not turned round; self-criticism, as Mao makes his); [[w.mao-zedong-zhuan]], V, ch. 66 n.43 (June 18, the closing session, Mao on the three-year supplementary plan and the Summary: the Planning Commission''s plan of June 17 still too cautious, to be adjusted again; Zhou Enlai and Deng Xiaoping also speak; the plan''s fourteen targets cut hard). [[w.mao-zedong-sixiang-wansui]], IV, 292; [[w.lin-yunhui-wutuobang-yundong]], 556–59 n.95–96 (the closing session of the Shanghai meeting, June 10–18; Mao''s talk of June 18). Made public: 1999. The order: after [[cal.1960-06-18.china-leadership-5]], the diary''s parts of the day ([[w.yang-shangkun-riji]], I, 519: 中午, the lunch; 下午5时, the closing session). To check: Mao Zedong 毛泽东, speech at the closing session of the enlarged Politburo meeting 中共中央政治局扩大会议, Shanghai, June 18, 1960 (record 讲话记录; with the remarks of Zhou Enlai and Deng Xiaoping, n.41, n.45) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.43). Names: Mao Zedong, Zhou Enlai, Li Fuchun.'
+    c: 'Shanghai, the enlarged Politburo''s closing session;{1} Mao speaks.{2} "Do more, say less." On the "Ten-Year Summary": Soviet experience fit for China still to be copied.{6} The targets for 1962, and the passage on a revolutionary country, below.{7}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, June 18, 1960; [[w.lengxi-shinian-lunzhan-1956-1966]], 278 (Mao''s talk "Ten-Year Summary" takes up relations with the CPSU: anti-revisionist propaganda to pause June to September; no polemic like the Lenin articles for four months; prepare for the fight at the parties'' meeting); [[w.yang-shangkun-riji]], I, 519 (June 18, 1960; 5 to 7:30 p.m.; Mao: "less blindness, more necessity, that is, less passivity, more initiative"; the Shanghai meeting then ends); [[w.deng-xiaoping-nianpu-1904]], III, 1559 (June 18, 1960; Deng at the closing session. Deng: Mao''s "Ten-year summary" the meeting''s greatest gain, raised to epistemology and method; cadres who know a project is hard but fight for it, say possible what is not; many central ministries and provinces not turned round; self-criticism, as Mao makes his); [[w.mao-zedong-zhuan]], V, ch. 66 n.43 (June 18, the closing session, Mao on the three-year supplementary plan and the Summary: the Planning Commission''s plan of June 17 still too cautious, to be adjusted again; Zhou Enlai and Deng Xiaoping also speak; the plan''s fourteen targets cut hard). [[w.lin-yunhui-wutuobang-yundong]], 556–59 n.95–96 (the closing session of the Shanghai meeting, June 10–18; Mao''s talk of June 18). Made public: 1999. The order: after [[cal.1960-06-18.china-leadership-5]], the diary''s parts of the day ([[w.yang-shangkun-riji]], I, 519: 中午, the lunch; 下午5时, the closing session). To check: Mao Zedong 毛泽东, speech at the closing session of the enlarged Politburo meeting 中共中央政治局扩大会议, Shanghai, June 18, 1960 (record 讲话记录; with the remarks of Zhou Enlai and Deng Xiaoping, n.41, n.45) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.43). Names: Mao Zedong, Li Fuchun.'
     src:
-      c: 54337b99
+      c: 0ed7eb62
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, June 18, 1960: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu IV, June 18, 1960: 1, 2, 6'
         - 'w.lengxi-shinian-lunzhan-1956-1966 278: 2'
         - 'w.yang-shangkun-riji I, 519: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1559: ?'
         - 'w.mao-zedong-zhuan V, ch. 66 n.43: 2'
         - 'via w.mao-zedong-zhuan V, ch.66 n.43: 2'
-        - 'w.mao-zedong-sixiang-wansui IV, 292: 4'
         - 'w.lin-yunhui-wutuobang-yundong 556–59 n.95–96: ?'
-    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:li-fuchun, vis:only:prc, a:place:shanghai, a:polity:prc, a:polity:ussr]
+    tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, a:place:shanghai, a:polity:prc, a:polity:ussr]
     time_zone: Asia/Shanghai
+  - id: cal.1960-06-18.china-industry
+    when: June 18
+    date: '1960-06-18'
+    place: shanghai
+    thread: china-industry
+    part_of: cal.1960-06-18.china-leadership-2
+    c: 'Mao, closing the Shanghai meeting: targets for 1962 to the Eighth Congress''s third session: steel 28.5 million tons (not the inner 32), iron 32, coal 500, electricity 85 billion kwh, fertilizer 4.5 million tons; Zhou Enlai: grain about 550 billion jin, cotton 45 million dan.{5}'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, June 18, 1960. Made public: 1999. See [[cal.1960-06-18.china-leadership-2]]. Names: Mao Zedong, Zhou Enlai.'
+    src:
+      c: b9a896c3
+      rows:
+        - 'w.zedong-mao-zedong-nianpu IV, June 18, 1960: 5'
+    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, vis:only:prc, a:place:shanghai]
+  - id: cal.1960-06-18.china-foreign
+    when: June 18
+    date: '1960-06-18'
+    place: shanghai
+    thread: china-foreign
+    also: [china-mao]
+    part_of: cal.1960-06-18.china-leadership-2
+    c: 'Mao, at the Shanghai meeting, in a passage the volume dates June 18: a country (the name left blank) is revolutionary; most people friends or friends to be, the enemy few, the guide of China''s work abroad now and long; "all the world''s victories are ours."{4}'
+    n: '[[w.mao-zedong-sixiang-wansui]], IV, 292. Made public: 1999. See [[cal.1960-06-18.china-leadership-2]]. Names: Mao Zedong.'
+    src:
+      c: 6cdfc34b
+      rows:
+        - 'w.mao-zedong-sixiang-wansui IV, 292: 4'
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, a:place:shanghai, a:polity:prc]
   - id: cal.1960-06-18.china-leadership-3
     when: June 18
     date: '1960-06-18'
@@ -17457,7 +17622,6 @@ entries:
     date: '1960-06-18'
     place: zhengzhou
     thread: china-famine
-    also: [china-collectivization]
     c: In a cotton factory in Zhengzhou 鄭州 the canteen's staff raid the storeroom as their own larder, a cook eating twenty salted eggs in a day, others kilos of tinned meat; the canteen's meat, fish and vegetables shared out among them; the workers on three bowls of rice gruel a day, many too weak to work.
     n: '[[w.dikotter-maos-great-famine]], 194. Made public: 2010. To check: Guangdong Provincial Archives, June 18, 1960, 231-1-242, pp. 63–5 (cited by [[w.dikotter-maos-great-famine]], 194 n.12).'
     src:
@@ -18284,16 +18448,16 @@ entries:
     place: bucharest
     thread: soviet-union
     also: [china-leadership, comecon, romania]
-    c: 'Bucharest.{1} The Romanian Workers'' Party''s third congress, June 20–25. Khrushchev''s long speech is cheered; Peng Zhen''s greeting, on the views of the three Lenin articles, is applauded by the hall and coldly met on the platform. The Chinese delegation is shut off: other delegations do not call, the Romanian liaison will not say where they stay, visits are not arranged.{2} Delegations of 46 countries'' parties are invited.{3} Kang Sheng is of the delegation.{4} On June 21 Khrushchev reaffirms peaceful coexistence, communism''s final triumph and détente despite Paris''s failure, has a passage on de Gaulle and Macmillan, and does not mention Algeria.{5} By the second tome of the French documents, in a speech of the 23rd he declares capitalism''s last hour struck, but only the mad and maniacs call for a second world war; many phrases imply quarrels among those present.{6}'
+    c: 'Bucharest.{1} The Romanian Workers'' Party''s third congress, June 20–25.{7} Khrushchev''s long speech is cheered;{8} Peng Zhen''s greeting, on the views of the three Lenin articles, is applauded by the hall and coldly met on the platform. The Chinese delegation is shut off: other delegations do not call, the Romanian liaison will not say where they stay, visits are not arranged.{9} Delegations of 46 countries'' parties are invited.{3} Kang Sheng is of the delegation.{4} On June 21 Khrushchev reaffirms peaceful coexistence, communism''s final triumph and détente despite Paris''s failure, has a passage on de Gaulle and Macmillan, and does not mention Algeria.{5} By the second tome of the French documents, in a speech of the 23rd he declares capitalism''s last hour struck, but only the mad and maniacs call for a second world war; many phrases imply quarrels among those present.{6}'
     cut_from:
-      '3': '2'
-      '4': '2'
-      '5': '2'
+      '7': '2'
+      '8': '2'
+      '9': '2'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 280; [[w.westad-introduction]], 25 (the Romanian congress at Bucharest, June 20–25, 1960; Khrushchev decides at the last moment to lead the Soviet delegation and defend his line; his words on the two world systems and on Lenin); [[w.peng-zhen-nianpu-1902]], IV, 36 (June 20, 1960, 9 a.m. local time; Peng Zhen leads the delegation at the congress; the delegations or representatives of the parties of forty-six countries invited); [[w.guan-vietnamese-communists-relations-with]], 150 (a routine congress of a minor party at first; Hồ represented by Lê Duẩn. The Soviets circulate an eight-page letter on China''s shortcomings, the first detailed Soviet case against China for the bloc''s senior members: China has reneged on the 1957 Moscow Conference; Peng Zhen rebuts it and turns the charge back); [[w.chang-friends-and-enemies]], 215 (in June Khrushchev assails the Chinese party before the leading parties at the Romanian congress in Bucharest, most falling in line behind him); [[w.lin-yunhui-wutuobang-yundong]], 579–81 (the Romanian congress, June 20–25; the twelve parties'' meeting of June 24); [[w.kang-sheng-nianpu]], 276; [[w.ddf-1960]], I, no. 303, 916 and n.2. [[w.ddf-1960]], I, no. 299, 903 n.1. [[w.ddf-1960]], II, no. 10, 41 n.2; [[w.prezidium-tsk-kpss-1954]], I, 1076 n.2 (the editors). Made public (the Chinese delegation''s isolation; the congress''s sittings were open): [[w.lengxi-shinian-lunzhan-1956-1966]], 280 (1999; copyright page seen: no 内部 mark). Check: DDF 1960, II, no. 10, 41 n.2, dates the speech it quotes June 23; the line has Khrushchev speak on June 21; one speech or two. Check: [[w.prezidium-tsk-kpss-1954]], I, 1076 n.2 and 1079 n.14, date the Romanian congress June 18–25; this entry has June 20–25. To check: [[w.china-and-the-soviet]], 19–20 (cited by [[w.westad-introduction]], 25 n.86); [[w.crankshaw-new-cold-war]], ch. 10 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.72a); [[w.whiting-sino-soviet-split-in]] (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.72b); Central Intelligence Agency, "The Sino-Soviet Dispute and Its Significance," Apr. 1, 1961, TS #142274-b (cited by Whiting) (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.72c); Agerpres in English, 19 June 1960, SWB/EE/C/11 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.73a); Bucharest Home Service, 23 June 1960, SWB/EE/370/C/23 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.73c). Names: Khrushchev, Peng Zhen, Kang Sheng. Check: the delegation''s account as relayed; Khrushchev''s speech date within the congress. Check: whether [[w.crankshaw-new-cold-war]], ch. 10 (1965), or [[w.china-and-the-soviet]], 19–20 (1985), tells of the Chinese delegation''s isolation; if so, Made public names each country: abroad, that work; in China, Wu Lengxi (1999).'
     src:
       c: f2874b90
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 280: 1, 2'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 280: 1, 7, 8, 9'
         - 'w.westad-introduction 25: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 36: ?'
         - 'w.guan-vietnamese-communists-relations-with 150: ?'
@@ -18303,9 +18467,9 @@ entries:
         - 'w.lin-yunhui-wutuobang-yundong 579–81: ?'
         - 'w.kang-sheng-nianpu 276: 3, 4'
         - 'w.ddf-1960 I, no. 303, 916 and n.2: 5'
-        - 'w.ddf-1960 I, no. 299, 903 n.1: 1, 2, 5'
+        - 'w.ddf-1960 I, no. 299, 903 n.1: 1, 7, 8, 9, 5'
         - 'w.ddf-1960 II, no. 10, 41 n.2: 6'
-        - 'w.prezidium-tsk-kpss-1954 I, 1076 n.2: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 1076 n.2: 8'
     tags: [polity:prc, name:khrushchev-nikita-s, name:peng-zhen, name:kang-sheng, a:place:bucharest, a:place:paris, a:polity:dz]
   - id: cal.1960-06-20.china-leadership
     when: June 20
@@ -19572,16 +19736,20 @@ entries:
       - north-dakota
     thread: elections-1960-nixon
     also: [farm, specials]
-    c: 'North Dakota: the Nixons land at Williston, welcomed by Governor Davis. Nixon addresses the American Legion convention before 5,000, holds a press conference in Fargo and speaks at a dinner in Minot, saying the Democratic Congress hurt farmers by not passing Eisenhower''s farm bills; Rockefeller''s year of grain reserves against nuclear attack has merit, as have more commercial uses of farm products and food surpluses for the world''s hungry. Nixon does not regard the Minot speech as a "Farm Program."{1} He went to meet farmers'' complaints about price supports and to prop up Davis; Davis is grateful.{2}'
+    c: 'North Dakota: the Nixons land at Williston, welcomed by Governor Davis.{3} Nixon addresses the American Legion convention before 5,000, holds a press conference in Fargo and speaks at a dinner in Minot, saying the Democratic Congress hurt farmers by not passing Eisenhower''s farm bills; Rockefeller''s year of grain reserves against nuclear attack has merit, as have more commercial uses of farm products and food surpluses for the world''s hungry.{4} Nixon does not regard the Minot speech as a "Farm Program."{5} He went to meet farmers'' complaints about price supports and to prop up Davis; Davis is grateful.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.gellman-campaign-of-the-century]], 115–16. Names: Nixon, Pat Nixon, Davis, Rockefeller, Eisenhower. Check: the hours and order.'
     src:
       c: 896e94a9
       rows:
-        - 'w.gellman-campaign-of-the-century 115–16: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 116 n.49a: B, C'
-        - 'via w.gellman-campaign-of-the-century 116 n.50a: D'
-        - 'via w.gellman-campaign-of-the-century 116 n.50b: D'
-        - 'via w.gellman-campaign-of-the-century 116 n.50c: D'
+        - 'w.gellman-campaign-of-the-century 115–16: 3, 4, 5, 2'
+        - 'via w.gellman-campaign-of-the-century 116 n.49a: 4'
+        - 'via w.gellman-campaign-of-the-century 116 n.50a: 5'
+        - 'via w.gellman-campaign-of-the-century 116 n.50b: 5'
+        - 'via w.gellman-campaign-of-the-century 116 n.50c: 5'
     tags: [name:nixon-richard-m, name:nixon-pat, name:davis-john-e, name:rockefeller-nelson, name:eisenhower-dwight-d, ok:fields-time, a:place:north-dakota, a:place:fargo]
   - id: cal.1960-06-20.elections-1960-nixon-2
     when: June 20
@@ -19595,26 +19763,29 @@ entries:
       c: ad57cc9d
       rows:
         - 'w.gellman-campaign-of-the-century 116–17: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 117 n.53a: C'
-        - 'via w.gellman-campaign-of-the-century 117 n.53b: C'
-        - 'via w.gellman-campaign-of-the-century 117 n.53c: C'
-        - 'via w.gellman-campaign-of-the-century 117 n.53d: C'
-        - 'via w.gellman-campaign-of-the-century 117 n.53e: C'
+        - 'via w.gellman-campaign-of-the-century 117 n.53a: 2'
+        - 'via w.gellman-campaign-of-the-century 117 n.53b: 2'
+        - 'via w.gellman-campaign-of-the-century 117 n.53c: 2'
+        - 'via w.gellman-campaign-of-the-century 117 n.53d: 2'
+        - 'via w.gellman-campaign-of-the-century 117 n.53e: 2'
     tags: [name:nixon-richard-m, name:nixon-pat, name:rockefeller-nelson, a:place:st-louis, a:polity:ussr]
   - id: cal.1960-06-20.elections-1960-religion
     when: June 20
     date: '1960-06-20'
     thread: elections-1960-religion
-    c: 'Kennedy to Daniel Poling, apologizing: he would have spoken at the 1950 dinner for Massachusetts or Congress, not as "a spokesman for the Catholic Church"; his church-and-state record is "well known," and pursuing "this ancient misunderstanding" would not serve brotherhood. He hopes they will "set the record straight." Poling never forgives him.{1} Kennedy had accepted and then, on the archdiocese''s advice, canceled at the last moment.{2}'
+    c: 'Kennedy to Daniel Poling, apologizing: he would have spoken at the 1950 dinner for Massachusetts or Congress, not as "a spokesman for the Catholic Church"; his church-and-state record is "well known," and pursuing "this ancient misunderstanding" would not serve brotherhood. He hopes they will "set the record straight."{3} Poling never forgives him.{4} Kennedy had accepted and then, on the archdiocese''s advice, canceled at the last moment.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.gellman-campaign-of-the-century]], 183, 184. Check: Gellman, 183, dates the dinner 1950; 182 n.56 gives Dec. 15, 1947. To check: Kennedy to Poling, June 20, 1960, Part I, R 6, John F. Kennedy Library (cited by [[w.gellman-campaign-of-the-century]], 184 n.64). See [[cal.1960-04-15.elections-1960-religion]]. Names: Kennedy, Poling.'
     src:
       c: b02171e2
       rows:
-        - 'w.gellman-campaign-of-the-century 184: 1'
+        - 'w.gellman-campaign-of-the-century 184: 3, 4'
         - 'w.gellman-campaign-of-the-century 183: 2'
-        - 'via w.gellman-campaign-of-the-century 184 n.64: A, B, C'
-        - 'via w.gellman-campaign-of-the-century 184 n.65: D'
-        - 'via w.gellman-campaign-of-the-century 183 n.63: E'
+        - 'via w.gellman-campaign-of-the-century 184 n.64: 3'
+        - 'via w.gellman-campaign-of-the-century 184 n.65: 4'
+        - 'via w.gellman-campaign-of-the-century 183 n.63: 2'
     tags: [name:kennedy-john-f, name:daniel-a-poling, a:place:massachusetts]
   - id: cal.1960-06-21.latin-america-dominican-republic
     when: June 21
@@ -19652,10 +19823,10 @@ entries:
     when: June 21
     date: '1960-06-21'
     thread: china-mao
-    c: 'Mao 毛泽东 to Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Deng Xiaoping 邓小平, on Montgomery''s *A Sober Approach* 《一种清醒的作法》: read, very interesting, a book to be read.'
+    c: 'Mao 毛泽东 to Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Deng Xiaoping 邓小平, on Montgomery''s *A Sober Approach* 一种清醒的作法: read, very interesting, a book to be read.'
     n: '[[w.jianguo-yilai-mao-zedong]], XV, 255–56 (June 21, 1960; Mao''s note of June 21, written on the cover of the internal reading edition (Shijie Zhishi Chubanshe 世界知识出版社, March 1960); printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: [[w.montgomery-yizhong-qingxing-de-zuofa]] 《一种清醒的作法——东西方关系研究》 (the Beijing Bianyishe 北京编译社 translation for internal reading; his two Oxford lectures during the 1959 foreign ministers'' conference and *Sunday Times* articles) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 255 n.1). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Montgomery. Check: the English original''s title; ''A Sober Approach'' renders the Chinese.'
     src:
-      c: 6321934a
+      c: 1bed356d
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 255–56: all'
         - 'via w.jianguo-yilai-mao-zedong XV, 255 n.1: all'
@@ -19891,7 +20062,7 @@ entries:
     date: '1960-06-21'
     place: washington
     thread: somalia
-    c: The U.S. Intelligence Board concurs in NIE 76–60, Probable Trends in the Horn of Africa. The Horn will see considerable tension, the Bloc and the U.A.R. competing with the West. Somalia, independent July 1 from the trust territory and British Somaliland, will be weak and poor, politically unstable, needing at least $10–14 million a year, and open to Bloc offers. No present threat to the Emperor's authority in Ethiopia; his death would bring a struggle for power and perhaps secession in Eritrea or the Ogaden. Soviet and Czech credits mark a shift toward neutralism. Border incidents are likely over the 350,000 Somalis in Ethiopia. The AEC and FBI abstained.{1} The Somali Republic's minimum outside aid needs, $10–14 million a year.{2}
+    c: The U.S. Intelligence Board concurs in NIE 76-60, Probable Trends in the Horn of Africa. The Horn will see considerable tension, the Bloc and the U.A.R. competing with the West. Somalia, independent July 1 from the trust territory and British Somaliland, will be weak and poor, politically unstable, needing at least $10–14 million a year, and open to Bloc offers. No present threat to the Emperor's authority in Ethiopia; his death would bring a struggle for power and perhaps secession in Eritrea or the Ogaden. Soviet and Czech credits mark a shift toward neutralism. Border incidents are likely over the 350,000 Somalis in Ethiopia. The AEC and FBI abstained.{1} The Somali Republic's minimum outside aid needs, $10–14 million a year.{2}
     n: '[FRUS 1958–60, XIV, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v14/d55) n.13 (paragraph 31 of NIE 76-60 quoted); [FRUS 1958–60, XIV, doc. 49](https://history.state.gov/historicaldocuments/frus1958-60v14/d49) (Secret; submitted by the Director of Central Intelligence). Made public: FRUS 1958–60, XIV (1992).'
     src:
       c: 7da3c72e
@@ -19980,15 +20151,15 @@ entries:
     date: '1960-06-21'
     place: washington
     thread: vietnam-saigon
-    c: 'Lansdale to Williams, privately: he has answered Thuận''s letter, which concerned Williams, and asks Williams to get the answer to him. Diệm and Thuận want Williams''s tour extended; Lansdale doubts it can be done. McGarr, Lemnitzer''s choice, is to replace him. The fight over Lansdale''s own visit goes on. Unless the race is Nixon against Johnson, the names for Secretary of State are Stevenson, Kennan, Nitze. Best for Williams to be in Washington while Durbrow is.'
-    n: '[FRUS 1958–60, I, doc. 175](https://history.state.gov/historicaldocuments/frus1958-60v01/d175) (Williams Papers, Lansdale 1960; the place given as "[Washington,?]"). See [[cal.1960-06-17.vietnam-saigon-2]]; [[cal.1960-06-09.vietnam]]. Made public: FRUS 1958–60, I (1986). Names: Lansdale, Williams, Thuận, Diệm, McGarr, Lemnitzer, Nixon, Johnson, Stevenson, Kennan, Nitze, Durbrow.'
+    c: 'Lansdale to Williams, privately: he has answered Thuần''s letter, which concerned Williams, and asks Williams to get the answer to him. Diệm and Thuần want Williams''s tour extended; Lansdale doubts it can be done. McGarr, Lemnitzer''s choice, is to replace him. The fight over Lansdale''s own visit goes on. Unless the race is Nixon against Johnson, the names for Secretary of State are Stevenson, Kennan, Nitze. Best for Williams to be in Washington while Durbrow is.'
+    n: '[FRUS 1958–60, I, doc. 175](https://history.state.gov/historicaldocuments/frus1958-60v01/d175) (Williams Papers, Lansdale 1960; the place given as "[Washington,?]"). See [[cal.1960-06-17.vietnam-saigon-2]]; [[cal.1960-06-09.vietnam]]. Made public: FRUS 1958–60, I (1986). Names: Lansdale, Williams, Thuần, Diệm, McGarr, Lemnitzer, Nixon, Johnson, Stevenson, Kennan, Nitze, Durbrow.'
     tags: [name:lansdale-edward-g, name:williams-samuel-t, name:nguyen-dinh-thuan, name:ngo-dinh-diem, name:mcgarr-lionel-c, name:lemnitzer-lyman-l, name:nixon-richard-m, name:johnson-lyndon-b, name:stevenson-adlai-e, name:kennan-george-f, name:nitze-paul, name:durbrow-elbridge, ok:name-untagged, a:place:washington]
   - id: cal.1960-06-21.vietnam-saigon-2
     when: By June 21
     date: '1960-06-21'
     thread: vietnam-saigon
-    c: Lansdale answers Thuận's letter of May 28, holding out some hope on Williams, and tells him the little he knows of McGarr.
-    n: '[FRUS 1958–60, I, doc. 175](https://history.state.gov/historicaldocuments/frus1958-60v01/d175) and n.2 (the reply not found). See [[cal.1960-05-28.vietnam-saigon]]. Made public: FRUS 1958–60, I (1986). Names: Lansdale, Thuận, Williams, McGarr. Check: the day.'
+    c: Lansdale answers Thuần's letter of May 28, holding out some hope on Williams, and tells him the little he knows of McGarr.
+    n: '[FRUS 1958–60, I, doc. 175](https://history.state.gov/historicaldocuments/frus1958-60v01/d175) and n.2 (the reply not found). See [[cal.1960-05-28.vietnam-saigon]]. Made public: FRUS 1958–60, I (1986). Names: Lansdale, Thuần, Williams, McGarr. Check: the day.'
     tags: [name:lansdale-edward-g, name:nguyen-dinh-thuan, name:williams-samuel-t, name:mcgarr-lionel-c]
   - id: cal.1960-06-21.vietnam
     when: By June 21
@@ -21199,7 +21370,7 @@ entries:
         - 'w.pfeiffer-official-history-of-the III, 260–62, and 261 n.18, 262 nn.18a, 19: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 3'
         - 'w.gellman-president-and-the-apprentice 551: 4'
-        - 'via w.gellman-president-and-the-apprentice 551 n.31: U'
+        - 'via w.gellman-president-and-the-apprentice 551 n.31: 4'
     tags: [name:cabell-charles-p, name:herter-christian-a, name:castro-fidel, name:nixon-richard-m, name:batista-y-zaldivar-fulgencio, name:anderson-robert-b, name:dillon-c-douglas, name:gates-thomas-s-jr, name:khrushchev-nikita-s, name:gray-gordon, a:polity:cu, a:place:moscow, a:polity:us, a:polity:gt]
     time_range:
       - 1960-06-22T18:30Z
@@ -22199,8 +22370,8 @@ entries:
     date: '1960-06-23'
     place: saigon
     thread: vietnam-saigon
-    c: Saigon. Walton, Chief of the Public Safety Division of USOM, explains in detail to Nguyễn Đình Thuận, Secretary of State at the Presidency, the problems USOM meets in carrying out the Civil Guard project. Thuận has Walton and Coster, USOM's Acting Director, see Ngô Đình Diệm the next day.
-    n: '[FRUS 1958–60, I, doc. 176](https://history.state.gov/historicaldocuments/frus1958-60v01/d176) (memorandum of conversation drafted by Coster, ¶1; Secret; Washington National Records Center, RG 330, Lansdale Papers, FRC 63 A 1803, Vietnam). Made public: FRUS 1958–60, I (1986). Names: Walton, Thuận, Coster, Ngô Đình Diệm.'
+    c: Saigon. Walton, Chief of the Public Safety Division of USOM, explains in detail to Nguyễn Đình Thuần, Secretary of State at the Presidency, the problems USOM meets in carrying out the Civil Guard project. Thuần has Walton and Coster, USOM's Acting Director, see Ngô Đình Diệm the next day.
+    n: '[FRUS 1958–60, I, doc. 176](https://history.state.gov/historicaldocuments/frus1958-60v01/d176) (memorandum of conversation drafted by Coster, ¶1; Secret; Washington National Records Center, RG 330, Lansdale Papers, FRC 63 A 1803, Vietnam). Made public: FRUS 1958–60, I (1986). Names: Walton, Thuần, Coster, Ngô Đình Diệm.'
     tags: [name:walton-frank, name:nguyen-dinh-thuan, name:coster-donald-q, name:ngo-dinh-diem, a:place:saigon]
   - id: cal.1960-06-23.congo
     when: June 23
@@ -23229,8 +23400,8 @@ entries:
     time: 1960-06-24T08:00Z
     place: saigon
     thread: vietnam-saigon
-    c: 'Saigon, the Palace, 4 p.m. to after 9. Ngô Đình Diệm, with Thuận, receives Coster and Walton on the Civil Guard. Walton lists USOM''s complaints: operational reports stopped by the Interior Secretary, changes made without notice, Colonel Phat unavailable, no order for the communications network agreed March 19. Diệm blames the Americans: the Guard put under Interior, the military group making it a police force. He wants it trained first like the army, to relieve the army of internal security; holds the forces at 150,000, needing 170,000; asks 50,000 ponchos. Then roads, schools, agrovilles (12 now, 20 by year''s end), the French, two hours on his rise to power. He expects the Viet Cong''s next big day Sept. 2.'
-    n: '[FRUS 1958–60, I, doc. 176](https://history.state.gov/historicaldocuments/frus1958-60v01/d176) (memorandum of conversation drafted by Coster; Secret; Washington National Records Center, RG 330, Lansdale Papers, FRC 63 A 1803, Vietnam; ¶3: "a full 5 hours", leaving "after 9:00 p.m."; ¶22: Coster finds him worried about his position; nn.2–3, 6: Williams''s notes in the margin). Made public: FRUS 1958–60, I (1986). See [[cal.1960-06-23.vietnam-saigon-2]], [[cal.1960-03-19.vietnam-saigon]]. Names: Ngô Đình Diệm, Thuận, Coster, Walton.'
+    c: 'Saigon, the Palace, 4 p.m. to after 9. Ngô Đình Diệm, with Thuần, receives Coster and Walton on the Civil Guard. Walton lists USOM''s complaints: operational reports stopped by the Interior Secretary, changes made without notice, Colonel Phat unavailable, no order for the communications network agreed March 19. Diệm blames the Americans: the Guard put under Interior, the military group making it a police force. He wants it trained first like the army, to relieve the army of internal security; holds the forces at 150,000, needing 170,000; asks 50,000 ponchos. Then roads, schools, agrovilles (12 now, 20 by year''s end), the French, two hours on his rise to power. He expects the Viet Cong''s next big day Sept. 2.'
+    n: '[FRUS 1958–60, I, doc. 176](https://history.state.gov/historicaldocuments/frus1958-60v01/d176) (memorandum of conversation drafted by Coster; Secret; Washington National Records Center, RG 330, Lansdale Papers, FRC 63 A 1803, Vietnam; ¶3: "a full 5 hours", leaving "after 9:00 p.m."; ¶22: Coster finds him worried about his position; nn.2–3, 6: Williams''s notes in the margin). Made public: FRUS 1958–60, I (1986). See [[cal.1960-06-23.vietnam-saigon-2]], [[cal.1960-03-19.vietnam-saigon]]. Names: Ngô Đình Diệm, Thuần, Coster, Walton.'
     tags: [name:ngo-dinh-diem, name:nguyen-dinh-thuan, name:coster-donald-q, name:walton-frank, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1960-06-24.vietnam-saigon-2
@@ -25431,29 +25602,74 @@ entries:
     time_approx: true
     place: bucharest
     thread: soviet-union
-    also: [china-leadership, comecon, bulgaria, albania]
+    also: [china-leadership, comecon]
     follows:
       - cal.1960-06-26.soviet-union-2
-    c: 'Bucharest, the meeting, near 11. Peng Zhen''s amendments to the communique refused by Khrushchev, "not a word"; near noon Peng says China will sign for unity, and the delegation hands its statement round.{2} The statement, in the Central Committee''s name: Khrushchev broke the brother parties'' rule of consultation and the prior agreement to exchange views only, springing an unshown draft communiqué, and treats the parties as father and son; the differences are partial; the draft, silent on modern revisionism, the chief danger, cannot be accepted; amendments or a drafting committee proposed.{4} Khrushchev does not answer it; he proposes the parties'' meeting for the October Revolution''s anniversary, the drafting committee the twelve and ten more; China proposes Japan and Australia, agreed.{5} Afternoon: Khrushchev''s rejoinder; Peng answers, on the "father party" and the forced signature, and they quarrel, Khrushchev on the long-wave station;{6} at his call Zhivkov adds a dozen labels; Hysni Kapo of Albania: his Central Committee does not approve such a meeting. Gheorghiu-Dej closes, the communique adopted.{7} In the afternoon session Khrushchev, enraged by the statement, calls the Chinese Party "madmen" who "want to start war" and take up the banner of the imperialist monopoly bourgeoisie and "pure nationalism"; Peng answers that he lets no one differ, gangs up on those who do and bars them from defending themselves; the two quarrel.{8} Kang Sheng 康生 attends.{9}'
+    c: Bucharest, the meeting, near 11. Peng Zhen's amendments to the communique refused by Khrushchev, "not a word"; near noon Peng says China will sign for unity, and the delegation hands its statement round.{2} The Chinese statement, Khrushchev's proposal and the afternoon's quarrel, below.{10} Kang Sheng 康生 attends.{9}
     cut_from:
       '2': '1'
       '3': '1'
       '5': '3'
       '6': '3'
       '7': '3'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 294–98 ("near 11", 294); [[w.deng-xiaoping-nianpu-1904]], III, 1561 (June 26, 1960; the amendments refused, the delegation signs the communiqué for the camp''s unity and hands round its statement: the surprise draft "an extremely bad precedent"; no yielding to views against Marxism–Leninism; the two parties can find a way to settle the differences); [[w.brothers-in-arms]], 363 (Chen Yi, Aug. 4, 1960: the Chinese party signed the Bucharest communique, with reservations); [[w.peng-zhen-nianpu-1902]], IV, 40–41 (June 26, 1960, 10:50 a.m., the second meeting of the twelve; Peng: authorized to sign for unity, but the draft silent on the great questions and on the chief danger in the labor movement, so "不能接受这个草案" as it stands; amendments handed round; failing agreement, a drafting committee of the twelve socialist parties and fourteen of capitalist countries, at Moscow, this autumn, called by the CPSU); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIV, 359–62; [[w.lin-yunhui-wutuobang-yundong]], 581 (the afternoon of June 26: Khrushchev''s rejoinder, Peng Zhen''s answer); [[w.lin-yunhui-wutuobang-yundong]], 581; [[w.kang-sheng-nianpu]], 277. Made public: 1998 ([[w.brothers-in-arms]], 363, Chen Yi''s account in the Soviet record of Aug. 4, 1960). See [[cal.1960-06-26.soviet-union-2]]. Names: Khrushchev, Peng Zhen, Hysni Kapo, Kang Sheng. Check: the day: Wu says "the next day" after the 25th; the account is the delegation''s.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 294–98 ("near 11", 294); [[w.deng-xiaoping-nianpu-1904]], III, 1561 (June 26, 1960; the amendments refused, the delegation signs the communiqué for the camp''s unity and hands round its statement: the surprise draft "an extremely bad precedent"; no yielding to views against Marxism–Leninism; the two parties can find a way to settle the differences); [[w.brothers-in-arms]], 363 (Chen Yi, Aug. 4, 1960: the Chinese party signed the Bucharest communique, with reservations); [[w.peng-zhen-nianpu-1902]], IV, 40–41 (June 26, 1960, 10:50 a.m., the second meeting of the twelve; Peng: authorized to sign for unity, but the draft silent on the great questions and on the chief danger in the labor movement, so "不能接受这个草案" as it stands; amendments handed round; failing agreement, a drafting committee of the twelve socialist parties and fourteen of capitalist countries, at Moscow, this autumn, called by the CPSU); [[w.lin-yunhui-wutuobang-yundong]], 581; [[w.kang-sheng-nianpu]], 277. Made public: 1998 ([[w.brothers-in-arms]], 363, Chen Yi''s account in the Soviet record of Aug. 4, 1960). See [[cal.1960-06-26.soviet-union-2]]. Names: Khrushchev, Peng Zhen, Kang Sheng. Check: the day: Wu says "the next day" after the 25th; the account is the delegation''s.'
     src:
-      c: 20dff007
+      c: b77c5c70
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 294–98: 2, 5, 6, 7'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 294–98: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1561: ?'
         - 'w.brothers-in-arms 363: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 40–41: ?'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIV, 359–62: 4'
-        - 'w.lin-yunhui-wutuobang-yundong 581: 6, 8'
         - 'w.kang-sheng-nianpu 277: 9'
-    tags: [polity:prc, name:khrushchev-nikita-s, name:peng-zhen, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn, name:hysni-kapo, name:kang-sheng, a:place:bucharest, a:polity:prc, a:polity:jp, a:polity:au, a:polity:al]
+    tags: [polity:prc, name:khrushchev-nikita-s, name:peng-zhen, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn, name:kang-sheng, a:place:bucharest, a:polity:prc]
     time_zone: Europe/Bucharest
+  - id: cal.1960-06-26.soviet-union-4
+    when: June 26
+    date: '1960-06-26'
+    place: bucharest
+    thread: soviet-union
+    also: [china-moscow-1960]
+    part_of: cal.1960-06-26.soviet-union
+    c: 'The Chinese statement at Bucharest, in the Central Committee''s name: Khrushchev broke the brother parties'' rule of consultation and the prior agreement to exchange views only, springing an unshown draft communiqué, and treats the parties as father and son; the differences are partial; the draft, silent on modern revisionism, the chief danger, cannot be accepted; amendments or a drafting committee proposed.{4}'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIV, 359–62. Made public: 1998 ([[w.brothers-in-arms]], 363, Chen Yi''s account in the Soviet record of Aug. 4, 1960). See [[cal.1960-06-26.soviet-union]]. Names: Khrushchev.'
+    src:
+      c: 702d47fd
+      rows:
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIV, 359–62: 4'
+    tags: [name:khrushchev-nikita-s, polity:prc, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn, a:place:bucharest]
+  - id: cal.1960-06-26.soviet-union-5
+    when: June 26
+    date: '1960-06-26'
+    place: bucharest
+    thread: soviet-union
+    also: [china-moscow-1960]
+    follows:
+      - cal.1960-06-26.soviet-union-4
+    part_of: cal.1960-06-26.soviet-union
+    c: Khrushchev at Bucharest does not answer the Chinese statement; he proposes the parties' meeting for the October Revolution's anniversary, the drafting committee the twelve and ten more; China proposes Japan and Australia, agreed.{5}
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 294–98 ("near 11", 294). Made public: 1998 ([[w.brothers-in-arms]], 363, Chen Yi''s account in the Soviet record of Aug. 4, 1960). See [[cal.1960-06-26.soviet-union]]. Names: Khrushchev.'
+    src:
+      c: 5c687ebe
+      rows:
+        - 'w.lengxi-shinian-lunzhan-1956-1966 294–98: 5'
+    tags: [name:khrushchev-nikita-s, polity:prc, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn, a:place:bucharest, a:polity:prc, a:polity:jp, a:polity:au]
+  - id: cal.1960-06-26.soviet-union-6
+    when: June 26
+    date: '1960-06-26'
+    place: bucharest
+    thread: soviet-union
+    also: [china-moscow-1960, bulgaria, albania]
+    follows:
+      - cal.1960-06-26.soviet-union-5
+    part_of: cal.1960-06-26.soviet-union
+    c: 'Bucharest, the afternoon: Khrushchev''s rejoinder; Peng answers, on the "father party" and the forced signature, and they quarrel, Khrushchev on the long-wave station;{6} at his call Zhivkov adds a dozen labels; Hysni Kapo of Albania: his Central Committee does not approve such a meeting. Gheorghiu-Dej closes, the communique adopted.{7} In the afternoon session Khrushchev, enraged by the statement, calls the Chinese Party "madmen" who "want to start war" and take up the banner of the imperialist monopoly bourgeoisie and "pure nationalism"; Peng answers that he lets no one differ, gangs up on those who do and bars them from defending themselves; the two quarrel.{8}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 294–98 ("near 11", 294); [[w.lin-yunhui-wutuobang-yundong]], 581 (the afternoon of June 26: Khrushchev''s rejoinder, Peng Zhen''s answer). Made public: 1998 ([[w.brothers-in-arms]], 363, Chen Yi''s account in the Soviet record of Aug. 4, 1960). See [[cal.1960-06-26.soviet-union]]. Names: Khrushchev, Peng Zhen, Hysni Kapo.'
+    src:
+      c: d486e565
+      rows:
+        - 'w.lengxi-shinian-lunzhan-1956-1966 294–98: 6, 7'
+        - 'w.lin-yunhui-wutuobang-yundong 581: 6, 8'
+    tags: [name:khrushchev-nikita-s, name:peng-zhen, name:hysni-kapo, polity:prc, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn, a:place:bucharest, a:polity:al]
   - id: cal.1960-06-26.china-leadership
     when: June 26
     date: '1960-06-26'
@@ -25746,7 +25962,6 @@ entries:
     date: '1960-06-27'
     time: 1960-06-27T23:30Z
     thread: japan-and-korea-far-east
-    also: [radio-and-television]
     c: 'Home by Honolulu, June 26.{2} Eisenhower''s report on the trip, radio and television: the disorders in Tokyo "Communist-inspired."{3} The Soviet walkout from the ten-nation disarmament talks that morning he calls "regrettable"; he has no other trip in mind.{4} The Japanese disorders "were not occasioned by America"; the treaty''s ratification a "defeat for international Communism," more than compensating for the blocked visit to Japan. He has no plans for another trip but would not hesitate to make one if an unforeseen situation should call for it.{5} He has visited 27 nations in the series of tours; later in the year the crown prince and princess of Japan and the king and queen of Denmark are to come.{6} CQ prints the full text. He reports the trip: 27 nations visited in ten months; relations with the Philippines, Taiwan, Korea and Okinawa strengthened. He charges the Communists with the Tokyo disorders, aimed at blocking the Japanese-American treaty, and with the Paris cancellation of his Soviet visit; ratification of the treaty is a defeat for international Communism. He has no plans for another trip abroad, though a future President will find reciprocal visits valuable. Later in the year, the crown prince and princess of Japan and the king and queen of Denmark are to visit.{7} The Communists in Moscow and Peking, he says, went to great length and expense to create the disorders; more than 70 heads of state and prime ministers have visited the U.S. in seven and a half years. He warns against letting the events disrupt economic ties with Japan and against the Communist aim of splitting the free world, and says peace can never be won by arms alone.{8}'
     cut_from:
       '2': '1'
@@ -26156,8 +26371,8 @@ entries:
     date: '1960-06-27'
     place: saigon
     thread: vietnam-saigon
-    c: 'Durbrow to Thuận: the United States will require counterpart deposits at a rate substantially higher than the present one, commensurate with the dollar value of its aid, the executive branch having to answer Congress on the Mansfield report by Sept. 30; the IMF''s current visit the occasion for exchange reform. No date set.'
-    n: '[FRUS 1958–60, I, doc. 180](https://history.state.gov/historicaldocuments/frus1958-60v01/d180) n.4 (telegram 3570 from Saigon, June 27; telegram 3519, June 22, and telegram 2320 to Saigon, June 23, the instruction). To check: telegram 3570 from Saigon, June 27, Department of State, Central Files, 851K.131/6–2760 (cited by FRUS 1958–60, I, doc. 180 n.4). Names: Durbrow, Nguyễn Đình Thuận.'
+    c: 'Durbrow to Thuần: the United States will require counterpart deposits at a rate substantially higher than the present one, commensurate with the dollar value of its aid, the executive branch having to answer Congress on the Mansfield report by Sept. 30; the IMF''s current visit the occasion for exchange reform. No date set.'
+    n: '[FRUS 1958–60, I, doc. 180](https://history.state.gov/historicaldocuments/frus1958-60v01/d180) n.4 (telegram 3570 from Saigon, June 27; telegram 3519, June 22, and telegram 2320 to Saigon, June 23, the instruction). To check: telegram 3570 from Saigon, June 27, Department of State, Central Files, 851K.131/6–2760 (cited by FRUS 1958–60, I, doc. 180 n.4). Names: Durbrow, Nguyễn Đình Thuần.'
     tags: [name:durbrow-elbridge, name:nguyen-dinh-thuan, a:polity:us]
   - id: cal.1960-06-27.middle-east-3
     when: June 27
@@ -27262,27 +27477,31 @@ entries:
     date: '1960-06-28'
     place: north-dakota
     thread: specials
-    c: 'North Dakota, Senate, special, for Langer''s seat. Burdick (D) over Governor John E. Davis (R), 104,593 to 103,475, 49.7 percent, a 1,118-vote margin.{1} The State Canvassing Board is to certify the count by July 18, the *New York Times* reports.{2} Burdick''s strength was rural, read as farm protest against Secretary Benson''s policies, which Davis repudiated; with 2,310 of 2,313 precincts the unofficial count was 104,375 to 103,422.{3} The board confirms the count July 18, Burdick 50.3 percent, Davis 49.7; after Davis certifies it, Burdick is to be sworn in when the Senate reconvenes Aug. 8.{4} CQ: Burdick''s slogan was "Beat Benson With Burdick."{5} CQ: Davis ran strongest in the cities and appears to have suffered heavily from the unpopularity of the Administration''s farm record.{6} Davis leads narrowly in the early city and town returns, but the rural areas overtake him: Burdick 104,593, Davis 103,475, a margin of 1,118.{7}'
+    c: 'North Dakota, Senate, special, for Langer''s seat.{8} Burdick (D) over Governor John E. Davis (R), 104,593 to 103,475, 49.7 percent, a 1,118-vote margin.{9} The State Canvassing Board is to certify the count by July 18, the *New York Times* reports.{2} Burdick''s strength was rural, read as farm protest against Secretary Benson''s policies, which Davis repudiated; with 2,310 of 2,313 precincts the unofficial count was 104,375 to 103,422.{3} The board confirms the count July 18, Burdick 50.3 percent, Davis 49.7; after Davis certifies it, Burdick is to be sworn in when the Senate reconvenes Aug. 8.{4} CQ: Burdick''s slogan was "Beat Benson With Burdick."{5} CQ: Davis ran strongest in the cities and appears to have suffered heavily from the unpopularity of the Administration''s farm record.{6} Davis leads narrowly in the early city and town returns, but the rural areas overtake him: Burdick 104,593, Davis 103,475, a margin of 1,118.{7}'
+    cut_from:
+      '8': '1'
+      '9': '1'
     n: '[N.D. *Official Abstract*, June 28, 1960, p. 3](https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06-28-special.pdf). "Burdick Lead Grows," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html), at 20 (unofficial, forty-six counties: Burdick 104,492, Davis 103,382). [[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], July 22, 1960, 1308; [[w.cq-weekly-report]], Oct. 21, 1960, 1735. [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], Jan. 8, 1960, 45 (the special election set for June 28). [[w.gellman-campaign-of-the-century]], 110, 116. See [[cal.1960-03-08.specials]]. Names: Burdick, Davis, Benson.'
     src:
+      c: 138115b4
       rows:
-        - 'https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06-28-special.pdf: 1'
+        - 'https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06-28-special.pdf: 8, 9'
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html: 2'
         - 'w.cq-weekly-report Jan. 1, 1960, 1: date'
         - 'w.cq-weekly-report Jan. 8, 1960, 45: date'
         - 'w.cq-weekly-report July 22, 1960, 1308: 4'
         - 'w.cq-weekly-report Oct. 21, 1960, 1735: 5'
         - 'w.cq-weekly-report July 1, 1960, 1139: 3, 6'
-        - 'w.gellman-campaign-of-the-century 110, 116: 1, 2, 7'
-        - 'via w.gellman-campaign-of-the-century 116 n.48a: A'
-        - 'via w.gellman-campaign-of-the-century 116 n.48b: A'
-        - 'via w.gellman-campaign-of-the-century 116 n.48c: A'
-        - 'via w.gellman-campaign-of-the-century 116 n.48d: A'
-        - 'via w.gellman-campaign-of-the-century 116 n.51a: B, J'
-        - 'via w.gellman-campaign-of-the-century 116 n.51b: B, J'
-        - 'via w.gellman-campaign-of-the-century 116 n.51c: B, J'
-        - 'via w.gellman-campaign-of-the-century 116 n.51d: B, J'
-        - 'via w.gellman-campaign-of-the-century 116 n.51e: B, J'
+        - 'w.gellman-campaign-of-the-century 110, 116: 8, 9, 2, 7'
+        - 'via w.gellman-campaign-of-the-century 116 n.48a: 8'
+        - 'via w.gellman-campaign-of-the-century 116 n.48b: 8'
+        - 'via w.gellman-campaign-of-the-century 116 n.48c: 8'
+        - 'via w.gellman-campaign-of-the-century 116 n.48d: 8'
+        - 'via w.gellman-campaign-of-the-century 116 n.51a: 9, 7'
+        - 'via w.gellman-campaign-of-the-century 116 n.51b: 9, 7'
+        - 'via w.gellman-campaign-of-the-century 116 n.51c: 9, 7'
+        - 'via w.gellman-campaign-of-the-century 116 n.51d: 9, 7'
+        - 'via w.gellman-campaign-of-the-century 116 n.51e: 9, 7'
     tags: [special:1960-06-28-s-ND-1, name:burdick-quentin-n, name:davis-john-e, a:place:north-dakota, name:benson-ezra-taft]
     short: Burdick for Langer, by 1,118 votes
     time_range:
@@ -27477,7 +27696,7 @@ entries:
     also: [comecon, albania]
     c: Chen Yi 陈毅 at the airport to welcome Haxhi Lleshi 哈奇·列希 and Liri Belishova 利丽·贝利绍娃, Politburo member and secretary of the Albanian Party of Labor, passing through Peking 北京 from Korea and Mongolia; with Dong Biwu 董必武 and others lunches with them at the airport.
     n: '[[w.chen-yi-nianpu]], 823. Made public: [[w.chen-yi-nianpu]], 823 (1995; marking not seen). See [[cal.1960-06-02.china-leadership]]. The words: 中午 (823). Names: Chen Yi, Dong Biwu.'
-    tags: [polity:prc, polity:al, name:chen-yi, name:dong-biwu, a:place:peking, a:polity:mn]
+    tags: [polity:prc, polity:al, name:chen-yi, name:dong-biwu, a:place:peking, a:polity:mn, name:haxhi-lleshi]
     time_range:
       - 1960-06-28T04:00Z
       - 1960-06-28T06:00Z
@@ -27610,7 +27829,7 @@ entries:
     also: [taiwan]
     c: 'The Policy Planning Staff''s 23-page memorandum, "Taiwan Straits and Offshore Islands Problem": the United States should work for the early evacuation of the offshore islands, by argument and inducement addressed to the Republic of China, not threats; the present policy is "holding an intermittently live wire." Herter notes on one copy that he wants to see it on his return.'
     n: '[FRUS 1958–60, XIX, doc. 341](https://history.state.gov/historicaldocuments/frus1958-60v19/d341) n.1 (another copy indicates Rice as drafter). To check: the Policy Planning Staff memorandum, June 28, Eisenhower Library, Herter Papers, Meetings with the President, 1960; the other copy, Department of State, FE Files: Lot 65 D 497, S/P 1959 (cited by FRUS 1958–60, XIX, doc. 341 n.1). Names: Herter, Chiang Kai-shek. Check: the author, Rice by another copy.'
-    tags: [name:herter-christian-a, name:chiang-kai-shek, a:polity:roc, a:polity:us, a:polity:prc]
+    tags: [name:herter-christian-a, name:chiang-kai-shek, a:polity:roc, a:polity:us]
   - id: cal.1960-06-28.testing
     when: June 28
     date: '1960-06-28'
@@ -28649,7 +28868,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1141: 1'
         - 'w.cq-weekly-report July 8, 1960, 1200: 1'
         - 'w.gellman-campaign-of-the-century 80: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 80 n.20h: B, C'
+        - 'via w.gellman-campaign-of-the-century 80 n.20h: 2'
     tags: [ok:fields-place, ok:name-untagged, name:truman-harry-s, state:mo, a:place:missouri]
   - id: cal.1960-06-29.china-leadership-8
     when: June 29
@@ -29390,7 +29609,7 @@ entries:
         - 'w.ddf-1960 II, no. 17, 57 n.4: 1, 2, 3, 4, 5'
         - 'w.prezidium-tsk-kpss-1954 I, 1077 n.5: 1'
         - 'w.ddf-1962 II, no. 200, 548 n.1: 1, 2, 3, 4, 5, 6'
-        - 'via w.gellman-campaign-of-the-century 146 n.12: A, B'
+        - 'via w.gellman-campaign-of-the-century 146 n.12: 1, 2'
     tags: [name:lumumba-patrice, name:kasavubu-joseph, name:tshombe-moise, name:murphy-robert-d, name:eisenhower-dwight-d, name:baudouin, a:polity:zr, a:place:leopoldville, a:place:katanga, a:place:washington]
     short: independence
     variants:
@@ -29449,7 +29668,7 @@ entries:
     cut_from:
       '15': '10'
       '16': '10'
-    n: 'Veto of a Bill To Increase the Salaries of Federal Employees, [1960–61 Pub. Papers 544](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596) (June 30, 1960). [[w.cq-weekly-report]], Nov. 29, 1963, 2084. [[w.cq-weekly-report]], July 1, 1960, 1161; [[w.cq-weekly-report]], July 1, 1960, iv; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 8, 1960, 1218, 1220; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 5 for S. 3672''s report; June 15 in the issue of July 1, ii); [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. Pub. L. 86–568, [74 Stat. 296](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg296.pdf). [[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1553. [[w.cq-weekly-report]], Sept. 9, 1960, 1575. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1613. [[w.cq-weekly-report]], Sept. 30, 1960, 1641. [[w.cq-weekly-report]], Oct. 7, 1960, 1662, 1665; [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 19. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 23. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 26. Check: CQ''s Boxscore gives the veto as June 29 ([[w.cq-weekly-report]], July 1, 1960, ii). To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower, Johnson, Morrison.'
+    n: 'Veto of a Bill To Increase the Salaries of Federal Employees, [1960–61 Pub. Papers 544](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596) (June 30, 1960). [[w.cq-weekly-report]], Nov. 29, 1963, 2084. [[w.cq-weekly-report]], July 1, 1960, 1161; [[w.cq-weekly-report]], July 1, 1960, iv; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 8, 1960, 1218, 1220; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 5 for S. 3672''s report; June 15 in the issue of July 1, ii); [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. Pub. L. 86-568, [74 Stat. 296](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg296.pdf). [[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1553. [[w.cq-weekly-report]], Sept. 9, 1960, 1575. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1613. [[w.cq-weekly-report]], Sept. 30, 1960, 1641. [[w.cq-weekly-report]], Oct. 7, 1960, 1662, 1665; [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 19. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 23. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 26. Check: CQ''s Boxscore gives the veto as June 29 ([[w.cq-weekly-report]], July 1, 1960, ii). To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower, Johnson, Morrison.'
     src:
       c: 803192a2
       rows:
@@ -29602,9 +29821,9 @@ entries:
         - 'via w.gifford-center-cannot-hold 75 n.57a: 1'
         - 'via w.gifford-center-cannot-hold 75 n.57b: 1'
         - 'w.gellman-campaign-of-the-century 117: 2'
-        - 'via w.gellman-campaign-of-the-century 117 n.55a: H, I'
-        - 'via w.gellman-campaign-of-the-century 117 n.55b: H, I'
-        - 'via w.gellman-campaign-of-the-century 117 n.55c: H, I'
+        - 'via w.gellman-campaign-of-the-century 117 n.55a: 2'
+        - 'via w.gellman-campaign-of-the-century 117 n.55b: 2'
+        - 'via w.gellman-campaign-of-the-century 117 n.55c: 2'
     tags: [name:rockefeller-nelson, state:ny, city:buffalo, a:place:buffalo, name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1960-06.congress-powell
     when: June, after the 23rd
@@ -29623,7 +29842,7 @@ entries:
         - 'via w.branch-parting-the-waters 314 n.3b: 1, 2, 3'
         - 'via w.branch-parting-the-waters 314 n.4: 2'
         - 'w.gellman-campaign-of-the-century 180: 4'
-        - 'via w.gellman-campaign-of-the-century 180 n.48: F, G'
+        - 'via w.gellman-campaign-of-the-century 180 n.48: 4'
     tags: [name:king-martin-luther-jr, name:powell-adam-clayton-jr, name:rustin-bayard, name:randolph-a-philip, a:place:rio-de-janeiro, a:place:los-angeles, name:graham-billy, name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-06.elections-1960-9
     when: June
@@ -29944,8 +30163,8 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 203: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 203 n.55: 1'
         - 'w.gellman-campaign-of-the-century 78, 79: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 79 n.18a: E, F'
-        - 'via w.gellman-campaign-of-the-century 79 n.18c: E, F'
+        - 'via w.gellman-campaign-of-the-century 79 n.18a: 2'
+        - 'via w.gellman-campaign-of-the-century 79 n.18c: 2'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:schlesinger-arthur-m-jr, a:place:hyannis-port]
   - id: cal.1960-06-30.republican-party-congress
     when: June 30
@@ -30164,7 +30383,7 @@ entries:
     date: 1960-06
     thread: china-famine
     c: The Meitan 湄潭 county's former first secretary is judged a degenerate and is arrested and sentenced by law; several commune leaders are seized too. The county sets up a large special-case team, puts several hundred cadres through study classes for judgment.
-    n: '[[w.yang-jisheng-mubei]], I, 574 n.12. Made public: 2007 (Liu Xingsheng 劉興盛, article on the Meitan 湄潭 incident, *Yanhuang chunqiu* 2007 no. 11, the section''s source: I, 574 n.12). To check: [[w.liu-lishi-de-beiju-chentong]] (cited by [[w.yang-jisheng-mubei]], I, 574 n.12). Check: the book gives the man''s name as xxx (withheld); the day is not given.'
+    n: '[[w.yang-jisheng-mubei]], I, 574 n.12. Made public: 2007 (Liu Xingsheng 劉興盛, article on the Meitan 湄潭 incident, [[w.yan-huang-chun-qiu]] 2007 no. 11, the section''s source: I, 574 n.12). To check: [[w.liu-lishi-de-beiju-chentong]] (cited by [[w.yang-jisheng-mubei]], I, 574 n.12). Check: the book gives the man''s name as xxx (withheld); the day is not given.'
     src:
       c: '17843636'
       rows:
@@ -30266,7 +30485,7 @@ entries:
     when: June
     date: 1960-06
     thread: china-leadership
-    c: Chen Yi 陈毅 writes a poem for He Xiangning's 何香凝 painting *Tall Pines* 《高松图》.
+    c: Chen Yi 陈毅 writes a poem for He Xiangning's 何香凝 painting *Tall Pines* 高松图.
     n: '[[w.chen-yi-nianpu]], 823. Names: Chen Yi, He Xiangning.'
     tags: [polity:prc, name:chen-yi, name:he-xiangning]
   - id: cal.1960-06.china-leadership-11
@@ -30354,7 +30573,7 @@ entries:
     date: 1960-06
     place: shanghai
     thread: china-zhou
-    c: Shanghai 上海. Chen Yun 陈云 and Zhou Enlai 周恩来 see the Shanghai Pingtan Troupe 上海评弹团 perform *Die lian hua* 《蝶恋花》.
+    c: Shanghai 上海. Chen Yun 陈云 and Zhou Enlai 周恩来 see the Shanghai Pingtan Troupe 上海评弹团 perform *Die lian hua* 蝶恋花.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 39. Made public: [[w.chen-yun-nianpu-xiuding]], III, 39 (2015; marking not seen). Names: Chen Yun, Zhou Enlai.'
     tags: [polity:prc, name:chen-yun, name:zhou-enlai, a:place:shanghai]
   - id: cal.1960-06.china-leadership-16
@@ -30439,7 +30658,7 @@ entries:
     thread: west-new-guinea
     c: Netherlands New Guinea. Dutch military activity grows at Manokwari and Biak; two marine battalions there, two army battalions to follow, about 3,000 men; a Papuan battalion of 600 recruiting; a reinforcing detachment due from the Netherlands.
     n: 'Tillman Durdin, "Dutch on Alert in New Guinea; Troops Guard Against Indonesia," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. Check: the days.'
-    tags: [a:polity:nl, a:place:new-guinea, a:place:manokwari, a:polity:id]
+    tags: [a:polity:nl, a:place:new-guinea, a:place:manokwari]
   - id: cal.1960-06-30.congress
     when: June 30
     date: '1960-06-30'
@@ -30594,10 +30813,30 @@ entries:
     date: '1960-06-30'
     place: washington
     thread: iran
-    also: [cuba]
-    c: 'NSC, 449th meeting. Cabell on Iran: relations with Moscow strained, ambassadors withdrawn; dissatisfaction with the Shah; some army officers plotting against him for months. Gray briefs on NSC 6010; Herter would send updated papers, no change of policy, for adoption by memorandum. The Council, with the Joint Chiefs'' views of June 27, adopts NSC 6010 without amendment; such revisions to go by memorandum action unless split (NSC Action 2256). Eisenhower on the rash of revolutions, in Cuba, Turkey and almost in Japan, and the charge that aid only keeps ruling classes in power: support for governments that will not reform is like giving a juvenile delinquent money for a "hot rod"; he is "especially concerned" at Cuba, "at our backdoor."'
+    c: NSC, 449th meeting. Gray briefs on NSC 6010; Herter would send updated papers, no change of policy, for adoption by memorandum. The Council, with the Joint Chiefs' views of June 27, adopts NSC 6010 without amendment; such revisions to go by memorandum action unless split (NSC Action 2256). Cabell on Iran and Eisenhower on the revolutions, below.
     n: 'FRUS 1958–60, XII, docs. [291](https://history.state.gov/historicaldocuments/frus1958-60v12/d291) (Boggs''s memorandum of discussion, June 30; the Iran items and item 4 in part), [293](https://history.state.gov/historicaldocuments/frus1958-60v12/d293) (actions a and b); [FRUS 1958–60, V, microfiche supp., doc. ETA–33](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/eta_d33) n.2 (the President''s words on Cuba, quoting the same memorandum). Names: Cabell, Gray, Herter, Eisenhower, Pahlavi.'
-    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:gray-gordon, name:cabell-charles-p, a:polity:ir, a:place:moscow, a:polity:cu, a:polity:tr, a:polity:jp, name:pahlavi-mohammed-reza]
+    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:gray-gordon, name:cabell-charles-p, name:pahlavi-mohammed-reza, a:polity:ir]
+  - id: cal.1960-06-30.iran
+    when: June 30
+    date: '1960-06-30'
+    place: washington
+    thread: iran
+    part_of: cal.1960-06-30.middle-east-2
+    c: 'Cabell, briefing the NSC on Iran: relations with Moscow strained, ambassadors withdrawn; dissatisfaction with the Shah; some army officers plotting against him for months.'
+    n: 'FRUS 1958–60, XII, docs. [291](https://history.state.gov/historicaldocuments/frus1958-60v12/d291) (Boggs''s memorandum of discussion, June 30; the Iran items and item 4 in part), [293](https://history.state.gov/historicaldocuments/frus1958-60v12/d293) (actions a and b). See [[cal.1960-06-30.middle-east-2]]. Names: Cabell.'
+    tags: [name:cabell-charles-p, a:polity:ir, a:place:moscow]
+  - id: cal.1960-06-30.foreign-aid-11
+    when: June 30
+    date: '1960-06-30'
+    place: washington
+    thread: foreign-aid
+    also: [cuba]
+    follows:
+      - cal.1960-06-30.iran
+    part_of: cal.1960-06-30.middle-east-2
+    c: 'Eisenhower, at the NSC, on the rash of revolutions, in Cuba, Turkey and almost in Japan, and the charge that aid only keeps ruling classes in power: support for governments that will not reform is like giving a juvenile delinquent money for a "hot rod"; he is "especially concerned" at Cuba, "at our backdoor."'
+    n: 'FRUS 1958–60, XII, docs. [291](https://history.state.gov/historicaldocuments/frus1958-60v12/d291) (Boggs''s memorandum of discussion, June 30; the Iran items and item 4 in part), [293](https://history.state.gov/historicaldocuments/frus1958-60v12/d293) (actions a and b); [FRUS 1958–60, V, microfiche supp., doc. ETA–33](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/eta_d33) n.2 (the President''s words on Cuba, quoting the same memorandum). See [[cal.1960-06-30.middle-east-2]]. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, a:polity:cu, a:polity:tr, a:polity:jp]
   - id: cal.1960-06.congo
     when: June, late
     date: 1960-06
@@ -30683,7 +30922,7 @@ entries:
     date: '1960-06-30'
     thread: foreign-aid
     c: 'Eisenhower signs the International Development Association Act, [74 Stat. 293](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf): the President may accept U.S. membership in the Association.{1} Spence''s bill of Mar. 9, reported June 8 and passed by the House June 29; Senate Foreign Relations reported S. 3074 May 13; the Senate passed the bill June 29.{2}'
-    n: '[74 Stat. 293](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf) (Pub. L. 86–565); [FRUS 1958–60, IV, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v04/d204) n.1. [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 9 for the House''s vote; the roll call is of June 29, [[cal.1960-06-29.foreign-aid]]); [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1638. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii. Names: Eisenhower, Spence.'
+    n: '[74 Stat. 293](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg293.pdf) (Pub. L. 86-565); [FRUS 1958–60, IV, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v04/d204) n.1. [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 9 for the House''s vote; the roll call is of June 29, [[cal.1960-06-29.foreign-aid]]); [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, 1638. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii. Names: Eisenhower, Spence.'
     src:
       c: f8e6f217
       rows:
@@ -31304,7 +31543,7 @@ entries:
     place: leopoldville
     thread: congo
     c: The Congo's Chamber of Representatives and Senate elect their presidents. Lumumba's forces win the Chamber 74 to 58, taking from Kasavubu the right to form a government; in the Senate the margin tilts the other way, 41 to 30 on the third ballot, and Ileo becomes its President. Lumumba cannot therefore put his own man in as Chief of State, which takes two thirds of both houses in joint session; he in the end backs Kasavubu.
-    n: '[FRUS 1964–68, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v23/d6) (editorial note) (Chief of Station, Léopoldville, dispatch to the CIA, July 1; CIA Files, Job 82–00450R, Box 6). Made public: FRUS 1964–68, XXIII (2013). Names: Lumumba, Kasavubu, Ileo. Check: the day of each vote: FRUS gives only the dispatch of July 1 and the mention of Ileo on June 30.'
+    n: '[FRUS 1964–68, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v23/d6) (editorial note) (Chief of Station, Léopoldville, dispatch to the CIA, July 1; CIA Files, Job 82-00450R, Box 6). Made public: FRUS 1964–68, XXIII (2013). Names: Lumumba, Kasavubu, Ileo. Check: the day of each vote: FRUS gives only the dispatch of July 1 and the mention of Ileo on June 30.'
     tags: [name:lumumba-patrice, name:kasavubu-joseph, name:ileo-joseph, a:polity:zr]
   - id: cal.1960-06-30.congo-5
     when: June 30
@@ -31465,7 +31704,7 @@ entries:
     thread: china-moscow-1960
     also: [soviet-union]
     c: 'Liu Ningyi 劉寧一 reports to the Center on the World Federation of Trade Unions'' council: to open a full struggle against semi-revisionism and to knock over the baton of the council''s voting machine is a first at a trade-union meeting; the fight with revisionism and semi-revisionism reflects class struggle on a world scale, and the session will have deep effects.'
-    n: '[[w.lin-yunhui-wutuobang-yundong]], 578 and 578 n.130 (Liu Ningyi, *Lishi huiyi* 《歷史回憶》 (Peking: Renmin ribao chubanshe, 1996); the report "after the meeting ended", no day). Made public: 1996. To check: Liu Ningyi, *Lishi huiyi* (1996), cited by Lin Yunhui, 578 n.130. See [[cal.1960-06.china]]. Names: Liu Ningyi. Check: the day.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 578 and 578 n.130 ([[w.ningyi-lishi-huiyi]]; the report "after the meeting ended", no day). Made public: 1996. To check: [[w.ningyi-lishi-huiyi]], cited by Lin Yunhui, 578 n.130. See [[cal.1960-06.china]]. Names: Liu Ningyi. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:liu-ningyi]
   - id: cal.1960-06.china-nuclear-diplomacy
     when: June
@@ -32514,16 +32753,19 @@ entries:
     date: 1960-06
     at: after 1960-06-14
     thread: elections-1960-nomination
-    c: 'Stevenson appreciates his supporters'' efforts and resents Kennedy''s pressure: he thinks he launched Kennedy at the 1956 convention and has done nothing to impede him since, and is provoked by Kennedy''s men warning that without an endorsement he will not be considered for Secretary of State. In the third week of June he writes that Kennedy''s tactics "are coercive, but effective," and that if Kennedy slips "the victims will turn on him like wolves"; Kennedy "bright and able but too young and unseasoned for the presidency," likely to lose for his faith; Johnson too regional, Symington unqualified; a deadlock might turn to him.{1} By a report, Stevenson is offered the State Department if he backs Kennedy; Eleanor Roosevelt urges him to run outright.{2}'
+    c: 'Stevenson appreciates his supporters'' efforts and resents Kennedy''s pressure: he thinks he launched Kennedy at the 1956 convention and has done nothing to impede him since, and is provoked by Kennedy''s men warning that without an endorsement he will not be considered for Secretary of State.{3} In the third week of June he writes that Kennedy''s tactics "are coercive, but effective," and that if Kennedy slips "the victims will turn on him like wolves"; Kennedy "bright and able but too young and unseasoned for the presidency," likely to lose for his faith; Johnson too regional, Symington unqualified; a deadlock might turn to him.{4} By a report, Stevenson is offered the State Department if he backs Kennedy; Eleanor Roosevelt urges him to run outright.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.gellman-campaign-of-the-century]], 79; [[w.black-richard-m-nixon]], 394. Names: Stevenson, Kennedy, Johnson, Symington, Eleanor Roosevelt.'
     src:
       c: 8985d6d7
       rows:
-        - 'w.gellman-campaign-of-the-century 79: 1'
+        - 'w.gellman-campaign-of-the-century 79: 3, 4'
         - 'w.black-richard-m-nixon 394: 2'
-        - 'via w.gellman-campaign-of-the-century 79 n.16a: A'
-        - 'via w.gellman-campaign-of-the-century 79 n.16b: A'
-        - 'via w.gellman-campaign-of-the-century 79 n.17: B, C, D, E'
+        - 'via w.gellman-campaign-of-the-century 79 n.16a: 3'
+        - 'via w.gellman-campaign-of-the-century 79 n.16b: 3'
+        - 'via w.gellman-campaign-of-the-century 79 n.17: 4'
     tags: [name:stevenson-adlai-e, name:kennedy-john-f, name:johnson-lyndon-b, name:symington-william-s, name:roosevelt-eleanor]
   - id: cal.1960-06.elections-1960-nixon-2
     when: June
@@ -32593,12 +32835,12 @@ entries:
       c: '60033722'
       rows:
         - 'w.gellman-campaign-of-the-century 103–04: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 104 n.56a: A'
-        - 'via w.gellman-campaign-of-the-century 104 n.56b: A'
-        - 'via w.gellman-campaign-of-the-century 104 n.56c: A'
-        - 'via w.gellman-campaign-of-the-century 104 n.56d: A'
-        - 'via w.gellman-campaign-of-the-century 104 n.56e: A'
-        - 'via w.gellman-campaign-of-the-century 104 n.56f: A'
+        - 'via w.gellman-campaign-of-the-century 104 n.56a: 1'
+        - 'via w.gellman-campaign-of-the-century 104 n.56b: 1'
+        - 'via w.gellman-campaign-of-the-century 104 n.56c: 1'
+        - 'via w.gellman-campaign-of-the-century 104 n.56d: 1'
+        - 'via w.gellman-campaign-of-the-century 104 n.56e: 1'
+        - 'via w.gellman-campaign-of-the-century 104 n.56f: 1'
     tags: [name:samuel-lubell, name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f, name:khrushchev-nikita-s]
   - id: cal.1960-06.elections-1960-nixon-6
     when: June, mid

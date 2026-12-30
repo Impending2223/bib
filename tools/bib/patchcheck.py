@@ -106,6 +106,10 @@ STYLE
     before as often is not the patch's. The tag ok:names-source silences an entry.
 22. A line the patch adds or changes that says other matters are "told apart" (check.POINTER) is refused: it speaks of
     our own division of the record, and the parts print under the entry (the owner, Dec. 29, 2026).
+23. The threads the words of an added calendar entry call for, by the rules of tools/threads/by_words.py, where it has
+    neither the thread nor one under it: a warning, [thread-words], and a suggestion only, for the reader to weigh: read over the calendar,
+    a rule's rate of wrong threads ran from none in 30 to one in 20 (notes/toolkit-2026-12-30.md). Nothing is written, and an
+    edited entry is not asked again.
 """
 import collections
 import os
@@ -325,6 +329,7 @@ def check(series, path, legacy=False, tags=None):
         if hit and lst is not None and hit[0] is lst and not str(eid).startswith(f"{lst.key}.thread."):
             old_c, old_n = sbefore.get(eid, (None, None))
             warnings += [f"{eid}: {m}" for m in cankao_sources(hit[2], old_n) + names_source(series, hit[2], old_c)]
+    warnings += thread_words(series, ops, lst)            # STYLE 23
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
     warnings += pw
     if tags is not None:
@@ -699,6 +704,31 @@ def untagged_warnings(series, ops, lst, before):
            for i, k, w in nametags.findings(series, ents) if (i, k) not in old]
     old = {(i, k) for i, k, _ in nametags.wide_findings(series, list(before.values()))}
     return out + [f"{i}: {m} [{nametags.RULE}]" for i, k, m in nametags.wide_findings(series, ents) if (i, k) not in old]
+
+
+def thread_words(series, ops, lst):
+    """STYLE 23."""
+    ids = [i for i in cal_ids(ops, lst, ("add",)) if series.get(i)]
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "threads", "by_words.py")
+    if not ids or not os.path.exists(path):
+        return []
+    import copy
+    import importlib.util
+    sp = importlib.util.spec_from_file_location("by_words", path)
+    by_words = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(by_words)
+    out = []
+    for i in ids:
+        e = series.get(i)[2]
+        if not e.get("thread") or e["thread"] not in lst.threads():
+            continue
+        new = copy.deepcopy(e)
+        by_words.entry(lst, new)
+        was = {e["thread"], *(e.get("also") or [])}
+        more = [t for t in [new["thread"], *(new.get("also") or [])] if t not in was and t in lst.threads()]
+        if more:
+            out.append(f"{i}: its words may call for the thread {' and '.join(more)}: add it if it fits, and leave it if not [thread-words]")
+    return out
 
 
 def person_keys_ready(series):

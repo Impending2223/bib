@@ -82,8 +82,11 @@ cards:
     title: Iran Between Two Revolutions
     year: '1982'
   - id: w.abram-day-is-short
-    c: Abram, *The Day Is Short*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - Morris B. Abram
+    title: The Day Is Short
+    year: '1982'
   - id: w.abramson-spanning-the-century
     n: Laos, the test ban, and the cable of Aug. 24, 1963.
     aliases: [w.abramson-life-of-w-averell]
@@ -217,21 +220,22 @@ cards:
     title: Africa and the Communist World
     year: '1963'
   - id: w.africa-report
+    kind: periodical
     c: '*Africa Report*'
     n: African-American Institute. CiNii Books NCID AA00018657.
-    kind: periodical
   - id: w.africa-research-bulletin
+    kind: periodical
     c: '*Africa Research Bulletin*'
     n: Africa Research, in two series, political, social and cultural, and economic, financial and technical. CiNii Books NCID AA10499700, AA10499686.
-    kind: periodical
   - id: w.after-vietnam
     editor:
       - Charles Neu
     title: 'After Vietnam: Legacies of a Lost War'
     year: '2000'
   - id: w.against-the-crime-of
-    c: '*Against the Crime of Silence*'
-    tags: [source:second-hand, lacks:year]
+    tags: [source:second-hand]
+    title: Against the Crime of Silence
+    year: '1968'
   - id: w.agency-chinas-foreign-relations
     author:
       - Home News Library, Xinhua News Agency
@@ -440,8 +444,13 @@ cards:
     n: Speaker from 1971. Next in line for the presidency while the vice presidency stood empty, October–December 1973.
     aliases: [w.albert-little-giant]
   - id: w.aleksandrov-agentov-ot-kollontay-do-gorbacheva
-    c: Aleksandrov-Agentov, *Ot Kollontay do Gorbacheva*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    n: 'Cyrillic: Russian Wikipedia, the article on A. M. Aleksandrov-Agentov.'
+    tags: [source:second-hand]
+    author:
+      - A. M. Aleksandrov-Agentov
+    title: Ot Kollontay do Gorbacheva
+    year: '1994'
+    script: От Коллонтай до Горбачева
   - id: w.alexander-african-tightrope
     n: Memoir of the British general who commanded Ghana's forces, including its troops in the Congo.
     author:
@@ -454,9 +463,9 @@ cards:
     title: Financing the 1968 Election
     year: '1971'
   - id: w.ali-greatest
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Ali
+      - Muhammad Ali
     title: The Greatest
     year: '1975'
   - id: w.alitto-last-confucian
@@ -505,6 +514,12 @@ cards:
       - George W. Allen
     title: 'None So Blind: A Personal Account of the Intelligence Failure in Vietnam'
     year: '2001'
+  - id: w.allen-secret-formula
+    author:
+      - Frederick Allen
+    title: Secret Formula
+    year: '1994'
+    tags: [source:second-hand]
   - id: w.allen-until-the-last-man
     author:
       - Michael J. Allen
@@ -759,6 +774,25 @@ cards:
     page: '145'
     link: https://doi.org/10.1080/09592310802061349
     year: '2008'
+  - id: w.andreas-hongse-gongchengshi-de-jueqi
+    author:
+      - An Zhou 安舟 [Joel Andreas]
+    translator:
+      - He Daming 何大明
+    title: 'Hongse gongchengshi de jueqi: Qinghua Daxue yu Zhongguo jishu guanliao jieji de qiyuan'
+    script: 紅色工程師的崛起：清華大學與中國技術官僚階級的起源
+    trans: 'The rise of the red engineers: Tsinghua University and the origins of China''s technocratic class'
+    year: '2017'
+    place: Hong Kong
+    publisher: Zhongwen daxue chubanshe 中文大學出版社
+    translates: w.andreas-rise-of-the-red
+  - id: w.andreas-rise-of-the-red
+    author:
+      - Joel Andreas
+    title: 'Rise of the Red Engineers: The Cultural Revolution and the Origins of China''s New Class'
+    year: '2009'
+    place: Stanford, Calif.
+    publisher: Stanford University Press
   - id: w.andrew-first-fight
     author:
       - Rod Andrew Jr.
@@ -842,9 +876,9 @@ cards:
     title: 'Annäherung und Abgrenzung: Aspekte deutsch-deutscher Beziehungen 1956–1969'
     year: '1993'
   - id: w.annee-politique
+    kind: periodical
     c: '*L''Année politique, économique, sociale et diplomatique en France*'
     n: The annual chronicle of the French year. Presses universitaires de France; CiNii Books NCID BA43058243.
-    kind: periodical
   - id: w.annis-big-jim-eastland
     author:
       - J. Lee Annis Jr.
@@ -928,10 +962,12 @@ cards:
     title: Revolutionary Discourse in Mao's Republic
     year: '1994'
   - id: w.arbatov-chelovek-sistemy
+    n: 'Cyrillic: Russian Wikipedia, the article on P. N. Demichev (references).'
     author:
       - Georgi Arbatov
-    title: 'Chelovek sistemy: Nabliudeniia i razmyshleniia ochevidtsa ee raspada'
+    title: 'Chelovek sistemy: Nablyudeniya i razmyshleniya ochevidtsa yeye raspada'
     year: '2002'
+    script: 'Человек системы: наблюдения и размышления очевидца ее распада'
   - id: w.arbatov-system
     author:
       - Georgi Arbatov
@@ -1010,12 +1046,12 @@ cards:
     title: 'The Artful Albanian: The Memoirs of Enver Hoxha'
     year: '1986'
   - id: w.asahi-nenkan
-    c: '*Asahi nenkan* 朝日年鑑'
-    n: Annual, Asahi Shinbunsha. CiNii Books NCID BN00310320.
     kind: periodical
     script: 朝日年鑑
     trans: Asahi yearbook
+    c: '*Asahi nenkan* 朝日年鑑'
     short: '*Asahi nenkan*'
+    n: Annual, Asahi Shinbunsha. CiNii Books NCID BN00310320.
   - id: w.asbell-my-son-didnt-die
     c: Bernard Asbell, *My Son Didn't Die in Vain!*, Good Housekeeping, May 1965
     tags: [source:second-hand]
@@ -1049,13 +1085,13 @@ cards:
     title: 'Kennedy, Macmillan and the Cold War: The Irony of Interdependence'
     year: '2002'
   - id: w.asian-recorder
+    kind: periodical
     c: '*Asian Recorder*'
     n: A weekly digest of Asian events, from 1955. CiNii Books NCID AA0003917X.
-    kind: periodical
   - id: w.asian-survey
+    kind: periodical
     c: '*Asian Survey*'
     n: Monthly from 1961, University of California Press; its January and February numbers review each country's year. CiNii Books NCID AA00039260.
-    kind: periodical
   - id: w.asprey-war-in-the-shadows
     c: 'Robert B. Asprey, *War in the Shadows: The Guerrilla in History*, 2 vols. (1975)'
   - id: w.asselin-bitter-peace
@@ -1155,9 +1191,9 @@ cards:
     title: 'With Honor: Melvin Laird in War, Peace, and Politics'
     year: '2008'
   - id: w.atti-parlamentari-camera-discussioni
+    kind: periodical
     c: '*Atti parlamentari*, Camera dei deputati, Discussioni'
     n: 'The verbatim sittings of the Italian Chamber: the III legislature (1958–63), the IV (1963–68) and the V (from 1968), a PDF a sitting at legislature.camera.it. Cited by legislature, sitting date and page.'
-    kind: periodical
     access: camera
   - id: w.attica-attica
     c: 'New York State Special Commission on Attica, *Attica: The Official Report* (1972)'
@@ -1179,8 +1215,11 @@ cards:
     title: 'Außenpolitik der Bundesrepublik Deutschland: Vom Kalten Krieg zum Frieden in Europa; Dokumente von 1949–1989'
     year: '1990'
   - id: w.auletta-streets-were-paved-with
-    c: Ken Auletta, *The Streets Were Paved with Gold*
-    tags: [source:second-hand, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - Ken Auletta
+    title: The Streets Were Paved with Gold
+    year: '1979'
   - id: w.aurelie-basha-i-novosejt
     aliases: [w.mcnamara-aurelie-basha-i-novosejt]
     author:

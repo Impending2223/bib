@@ -382,11 +382,41 @@ def findings(series, entries=None):
 
 def problems(series):
     """(id, message) for every calendar entry whose `c` names a person it does not tag ([name-untagged])."""
-    _, names = table(series)
-    for eid, k, words in findings(series):
-        yield eid, message(k, words, names)
+    yield from messages(series, [part(series, calendar_entries(series))])
     for eid, _, msg in wide_findings(series):
         yield eid, msg
+
+
+def part(series, entries):
+    """What the calendar entries given hold for this check, each read by itself (sheets.py keeps it a file at a time):
+    `chars`, the characters written after a tagged person's name; `open`, (id, entry_hits' untagged forms); `words`,
+    `polls`, `tags`, for the wider check's table (wide_words)."""
+    from . import lives
+    entries = list(entries)
+    index, _ = table(series)
+    alias = lives._CACHE.get("frus-alias", {})
+    chars, open_ = [], []
+    for e in entries:
+        hs = entry_hits(e, index, alias)
+        chars += [(k, run) for k, _, run, ok in hs if ok and run]
+        mine = [h for h in hs if not h[3]]
+        if mine and "ok:" + RULE not in (e.get("tags") or []):
+            open_.append((e["id"], mine))
+    lower, polls, tags = wide_words(entries, alias)
+    return {"chars": chars, "open": open_, "words": lower, "polls": polls, "tags": tags}
+
+
+def messages(series, parts):
+    """The full forms' findings (STYLE 1-4), from the parts in the calendar's order."""
+    index, names = table(series)
+    known = {}
+    for p in parts:
+        for k, run in p["chars"]:
+            known.setdefault(k, set()).add(run)
+    for p in parts:
+        for eid, found in p["open"]:
+            for k, words in entry_findings({"id": eid}, index, {}, lambda: known, found):
+                yield eid, message(k, words, names)
 
 
 
@@ -465,13 +495,14 @@ def surname_forms(name, givens=()):
     return [f for f in dict.fromkeys(out) if len(f) > 1 and f[:1].isupper() and not f.isupper() and f not in TITLE_WORDS]
 
 
-def wide_table(series):
-    """Wide for the series (lives' cache): the people from lives.everyone, the calendar read once."""
+def wide_table(series, read=None):
+    """Wide for the series (lives' cache): the people from lives.everyone, the calendar read once (`read`: what
+    wide_words gives for it, where the caller has it)."""
     from . import lives
-    return lives.cached("name-untagged-wide", lambda: _wide_table(series))
+    return lives.cached("name-untagged-wide", lambda: _wide_table(series, read))
 
 
-def _wide_table(series):
+def _wide_table(series, read=None):
     from . import lives, places
     index, names = table(series)
     ev = lives.everyone(series)
@@ -495,7 +526,7 @@ def _wide_table(series):
             k = lives.key_of(p["name"])
             sur[k] = [f for f in sur[k] if store.fold(f) not in plw]
     longer = plw | {w for ws in words.values() for w in ws}
-    return build_wide(calendar_entries(series), alias, index, words, sur, surwords, names, pl, longer)
+    return build_wide(calendar_entries(series), alias, index, words, sur, surwords, names, pl, longer, read)
 
 
 def place_names(rows):
@@ -512,9 +543,10 @@ def place_names(rows):
     return out
 
 
-def build_wide(entries, alias, index, words, sur, surwords, names, places, longer=()):
-    """Wide from the calendar's entries and the persons' words and surnames."""
-    lower, thread, polls = set(), {}, set()
+def wide_words(entries, alias):
+    """What the wider check's table reads of the calendar's entries: (the words `c` writes in lower case, the
+    pollsters' names, {thread: the persons its entries tag})."""
+    lower, polls, tags = set(), set(), {}
     for e in entries:
         for c in store.as_list(e.get("c")):
             if isinstance(c, str):
@@ -523,9 +555,18 @@ def build_wide(entries, alias, index, words, sur, surwords, names, places, longe
         th = e.get("thread")
         if not th:
             continue
+        tags.setdefault(th, set()).update(alias.get(k, k) for k in tagged(e, alias))
+    return lower, polls, tags
+
+
+def build_wide(entries, alias, index, words, sur, surwords, names, places, longer=(), read=None):
+    """Wide from the calendar's entries (or `read`, what wide_words gives for them) and the persons' words and
+    surnames."""
+    lower, polls, tags = read or wide_words(entries, alias)
+    thread = {}
+    for th, ks in tags.items():
         forms = thread.setdefault(th, {})
-        for k in tagged(e, alias):
-            k = alias.get(k, k)
+        for k in ks:
             for f in sur.get(k, ()):
                 forms.setdefault(f, set()).add(k)
     byfirst = {}

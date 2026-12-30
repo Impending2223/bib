@@ -99,6 +99,7 @@ A deliberate exception to a `check` warning is tagged `ok:<rule>` on the entry (
 
 - `reading.md`: the mechanics of the content rules: records, the press, *Renmin ribao*, Made public, citation forms, the claim map, witnesses, times and the day's order, people rows.
 - `reading-a-copy.md`: getting a source from the Drive whatever its size, finding the page, reading a scan. Read it before you fetch or cite any page.
+- `documents.md`: the template for citing a document (a memorandum, telegram, letter, minutes), printed in a volume or only named in a note.
 - `entries.md`: entry fields, glosses, spans, subentries, markup, house style, election results, places, Vietnamese names, characters, loose dates, thread statements.
 - `places.md`: the place field and the gazetteer.
 - `changing.md`: patches, additive ops, the ledger, patch-check, merge, git.

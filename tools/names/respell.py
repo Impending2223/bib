@@ -2,6 +2,7 @@
 
     python3 -I tools/names/respell.py            dry run: the counts, the report written
     python3 -I tools/names/respell.py --write    the entries rewritten
+    python3 -I tools/names/respell.py --person [--write]    only the names of PERSONS (STYLE 6), no report written
 
 STYLE
  1. The table (TABLE) is the owner's rulings of Nov. 24, 2026, and the defaults of ruling 54: Guangzhou for Canton;
@@ -15,6 +16,9 @@ STYLE
  4. The line is changed in its stored form, so its cut marks move with their words; the map's hash is renewed where
     it was current (a respelling changes no unit's sources).
  5. The report: notes/names/respell-2026-11-24.tsv (id, field, the change, or why it was left).
+ 6. PERSONS: a part of one man's name, wrong everywhere, in the entries tagged for him: the tag, the wrong form, the
+    right one, and the words before it that make it another name or a place (Bình Thuận, Trần Quang Thuận). The
+    diacritics are the series' own, so a quotation is changed too.
 """
 import os
 import re
@@ -26,6 +30,7 @@ from bib import store, claims  # noqa: E402
 
 TABLE = [("Canton", "Guangzhou"), ("Qinghua", "Tsinghua"), ("Jinmen", "Quemoy"), ("Yangzi", "Yangtze"),
          ("Sinkiang", "Xinjiang"), ("Guomindang", "Kuomintang"), ("Ulanfu", "Ulanhu")]
+PERSONS = [("name:nguyen-dinh-thuan", "Thuận", "Thuần", "Bình Ninh Quang Văn Vĩnh Hàm Phước Song".split())]
 PROTECT = re.compile(r'"[^"]*"|“[^”]*”|\*[^*]+\*|\[\[[^\]]*\]\]|\[[^\]]*\]\([^)]*\)')
 
 
@@ -65,15 +70,27 @@ def respell(text, e, log, field):
     return "".join(out)
 
 
+def persons(text, e):
+    """The text with the names of PERSONS put right (STYLE 6)."""
+    for tag, old, new, before in PERSONS:
+        if tag in (e.get("tags") or []):
+            text = re.sub(rf"(?<!\w)((?:\w+ )?){old}\b(?! (?:Hóa|Ninh|An|Điền)\b)",
+                          lambda m: m[0] if m[1].strip() in before else m[1] + new, text)
+    return text
+
+
 def main():
-    write = "--write" in sys.argv
+    write, person = "--write" in sys.argv, "--person" in sys.argv
     series = store.Series()
     log, touched, n = [], set(), 0
     for sec, e in claims.calendar(series):
         st = store.stored_form(e)
         new = dict(st)
         for f in ("c", "n", "at"):
-            if isinstance(st.get(f), str) and any(re.search(rf"\b{old}\b", st[f]) for old, _ in TABLE):
+            if person:
+                if isinstance(st.get(f), str):
+                    new[f] = persons(st[f], e)
+            elif isinstance(st.get(f), str) and any(re.search(rf"\b{old}\b", st[f]) for old, _ in TABLE):
                 new[f] = respell(st[f], e, log, f)
         if new == st:
             continue
@@ -89,6 +106,9 @@ def main():
     if write:
         for sec in touched:
             series.save_section(sec)
+    if person:
+        print(f"{n} entries change" + ("; written" if write else "; dry run"))
+        return
     os.makedirs(os.path.join(ROOT, "notes", "names"), exist_ok=True)
     with open(os.path.join(ROOT, "notes", "names", "respell-2026-11-24.tsv"), "w", encoding="utf-8") as fh:
         fh.write("id\tfield\twhat\n")

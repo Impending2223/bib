@@ -114,6 +114,8 @@ def left(pl, sec, say):
     if publaw.rewritten(pl):
         say('rewritten since: look up its sections', pl)
         return
+    if not sec and publaw.hand(pl):
+        return
     for x in publaw.rows(pl, sec)[1]:
         say('no such chapter in the edition of the day', f'{pl}: {x}')
 

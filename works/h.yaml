@@ -98,8 +98,11 @@ cards:
     title: The Powers That Be
     year: '1979'
   - id: w.halberstam-unfinished-odyssey-of-robert
-    c: David Halberstam, *The Unfinished Odyssey of Robert Kennedy*
-    tags: [source:second-hand, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - David Halberstam
+    title: The Unfinished Odyssey of Robert Kennedy
+    year: '1968'
   - id: w.haldeman-ends-of-power
     c: H.R. Haldeman with Joseph DiMona, *The Ends of Power* (1978)
     n: The ghostwriter's framing is heavier than the diaries'. Also Adm.
@@ -243,6 +246,13 @@ cards:
       - William M. Hammond
     title: 'Reporting Vietnam: Media and Military at War'
     year: '1998'
+  - id: w.hampton-voices-of-freedom
+    tags: [source:second-hand]
+    author:
+      - Henry Hampton
+      - Steve Fayer
+    title: 'Voices of Freedom: An Oral History of the Civil Rights Movement from the 1950s through the 1980s'
+    year: '1990'
   - id: w.hamrin-alternatives-within-chinese-marxism
     author:
       - Carol Lee Hamrin
@@ -277,6 +287,7 @@ cards:
     title: Dangdai Zhongguo jundui de junshi gongzuo
     trans: The military work of the armed forces of contemporary China
     year: '1989'
+    script: 当代中国军队的军事工作
   - id: w.han-dismissal-of-hai-rui
     author:
       - Wu Han
@@ -365,18 +376,18 @@ cards:
     title: Lebenserinnerungen eines Botschafters
     year: '1967'
   - id: w.hansard-commons-5th-series
-    c: '*Parliamentary Debates (Hansard)*, House of Commons Official Report, 5th series'
-    n: 'The verbatim record of the House of Commons. Cited by date, volume and column. Title and series: CiNii Books NCID AA00350529 (H.M.S.O.).'
     kind: periodical
     online: https://api.parliament.uk/historic-hansard/
+    c: '*Parliamentary Debates (Hansard)*, House of Commons Official Report, 5th series'
     short: '*Hansard* (Commons)'
+    n: 'The verbatim record of the House of Commons. Cited by date, volume and column. Title and series: CiNii Books NCID AA00350529 (H.M.S.O.).'
     access: hansard
   - id: w.hansard-lords-5th-series
-    c: '*Parliamentary Debates (Hansard)*, House of Lords Official Report, 5th series'
-    n: 'The verbatim record of the House of Lords. Cited by date, volume and column. Title and series: CiNii Books NCID AA0035053X (H.M.S.O.).'
     kind: periodical
     online: https://api.parliament.uk/historic-hansard/
+    c: '*Parliamentary Debates (Hansard)*, House of Lords Official Report, 5th series'
     short: '*Hansard* (Lords)'
+    n: 'The verbatim record of the House of Lords. Cited by date, volume and column. Title and series: CiNii Books NCID AA0035053X (H.M.S.O.).'
     access: hansard
   - id: w.hansen-bac-di-cu
     kind: article
@@ -531,9 +542,9 @@ cards:
     title: Decision
     year: '1971'
   - id: w.harris-dreams-die-hard
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Harris
+      - David Harris
     title: Dreams Die Hard
     year: '1982'
   - id: w.harris-early-military-history-of
@@ -690,6 +701,13 @@ cards:
       - Mark W.T. Harvey
     title: 'Wilderness Forever: Howard Zahniser and the Path to the Wilderness Act'
     year: '2005'
+  - id: w.harwood-lyndon
+    tags: [source:second-hand]
+    author:
+      - Richard Harwood
+      - Haynes Johnson
+    title: Lyndon
+    year: '1973'
   - id: w.hasford-short-timers
     n: Parris Island and Huế. Source of *Full Metal Jacket* (I.B).
     author:
@@ -713,9 +731,9 @@ cards:
     title: Not Quite So Simple
     year: '1968'
   - id: w.hauser-muhammad-ali
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Hauser
+      - Thomas Hauser
     title: Muhammad Ali
     year: '1991'
   - id: w.havens-fire-across-the-sea
@@ -950,9 +968,9 @@ cards:
     title: 'Lumumba: The Last Fifty Days'
     year: '1969'
   - id: w.heirich-beginning
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Heirich
+      - Max Heirich
     title: The Beginning
     year: '1968'
   - id: w.helgerson-getting-to-know-the
@@ -1323,9 +1341,9 @@ cards:
     title: 'Dancing Bear: An Inside Look at California Politics'
     year: '1968'
   - id: w.hilliard-this-side-of-glory
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Hilliard
+      - David Hilliard
     title: This Side of Glory
     year: '1993'
   - id: w.hilsman-counter-insurgency
@@ -1336,14 +1354,17 @@ cards:
     title: 'To Move a Nation: The Politics of Foreign Policy in the Administration of John F. Kennedy'
     year: '1967'
   - id: w.hilton-delta-ministry
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Hilton
+      - Bruce Hilton
     title: The Delta Ministry
     year: '1969'
   - id: w.hilty-robert-kennedy
-    c: 'James W. Hilty, *Robert Kennedy: Brother Protector*'
-    tags: [source:second-hand, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - James W. Hilty
+    title: 'Robert Kennedy: Brother Protector'
+    year: '1997'
   - id: w.hinh-indochina-monographs
     c: 'Nguyễn Duy Hinh, *Indochina Monographs: Lam Son* 719 (1979)'
   - id: w.hinton-communist-china-in-world
@@ -1372,9 +1393,9 @@ cards:
     title: Shenfan
     year: n.d.
   - id: w.hispanic-american-report
+    kind: periodical
     c: '*Hispanic American Report*'
     n: Cited by issue and page. CiNii Books NCID AA00206930.
-    kind: periodical
   - id: w.history-nuoc-viet-nam-la
     c: Viện Sử Học [Institute of History], *Nước Việt Nam là một, dân tộc Việt Nam là một* [The Country of Vietnam is One, the People of Vietnam are One] (1976)
   - id: w.history-of-the-chinese
@@ -1451,6 +1472,12 @@ cards:
       - Elizabeth Cobbs Hoffman
     title: 'All You Need Is Love: The Peace Corps and the Spirit of the 1960s'
     year: '1998'
+  - id: w.hoffman-mississippi-notebook
+    tags: [source:second-hand]
+    author:
+      - Nicholas von Hoffman
+    title: Mississippi Notebook
+    year: '1964'
   - id: w.hoffmann-india-and-the-china
     n: 'Berkeley: University of California Press, 1990.'
     author:
@@ -1526,6 +1553,12 @@ cards:
     c: David Holm, *The Strange Case of Liu Zhidan*, Austl. J. Chinese Affs., no. 27, Jan. 1992
     tags: [source:second-hand]
     kind: article
+  - id: w.holt-summer-that-didnt-end
+    tags: [source:second-hand]
+    author:
+      - Len Holt
+    title: The Summer That Didn't End
+    year: '1965'
   - id: w.holton-opportunity-time
     n: Virginia's first Republican governor since Reconstruction. Walked his daughter into a Richmond school in 1970.
     author:
@@ -1533,9 +1566,9 @@ cards:
     title: Opportunity Time
     year: '2008'
   - id: w.honey-black-workers-remember
-    tags: [source:second-hand, lacks:given-name]
+    tags: [source:second-hand]
     author:
-      - Honey
+      - Michael K. Honey
     title: Black Workers Remember
     year: '1999'
   - id: w.honey-communism-in-north-vietnam
@@ -1615,12 +1648,40 @@ cards:
       - Shen Rong 沈容
     title: Hongse jiyi
     year: '2005'
+  - id: w.hongse-xinwenbing
+    author:
+      - Li Zhensheng 李振盛
+    title: 'Hongse xinwenbing: yi ge sheyingjizhe micang dipian zhong de wenhua dageming'
+    script: 紅色新聞兵：一個攝影記者密藏底片中的文化大革命
+    trans: 'Red-color news soldier: the Great Cultural Revolution in a press photographer''s hidden negatives'
+    year: '2018'
+    place: Hong Kong
+    publisher: Zhongwen daxue chubanshe 中文大學出版社
+    translates: w.zhensheng-red-color-news-soldier
+  - id: w.hongshuiyuan
+    author:
+      - Gao Qun 高群
+    title: 'Hongshuiyuan: Wuhan Shuili Dianli Xueyuan wenge jishi'
+    script: 红水院：武汉水利电力学院文革记实
+    trans: 'The red Water Institute: the Cultural Revolution at the Wuhan Institute of Water Conservancy and Electric Power'
+    year: '2019'
+    place: Hong Kong
+    publisher: Zhongguo wenhua chuanbo chubanshe 中国文化传播出版社
   - id: w.hongweibing-jiu-ping-wang-li
     n: 'Beijing. Translation of the title: Nine Critiques of Wang Li.'
     author:
       - Shoudu hongdaihui Beijing di er waiguoyu xueyuan hongweibing
     title: Jiu ping Wang Li
     year: '1967'
+  - id: w.hongweibing-riji
+    author:
+      - Chen Huanren 陳煥仁
+    title: Hongweibing riji
+    script: 紅衛兵日記
+    trans: A Red Guard's diary
+    year: '2006'
+    place: Hong Kong
+    publisher: Zhongwen daxue chubanshe 中文大學出版社
   - id: w.hongweibing-shidai-japanese-ed
     n: 'Tokyo: Iwanami shinsho, 1992; in Japanese. Bu Weihua, *Zalan jiu shijie* (2008), 147 n.92, cites it by the Chinese title 《紅衛兵時代》 (日文版); the Japanese title is not given there.'
     author:
@@ -1629,6 +1690,15 @@ cards:
     script: 紅衛兵時代
     trans: The age of the Red Guards
     year: '1992'
+  - id: w.hongweibing-xiaobao-zhubian-zishu
+    author:
+      - Zhou Ziren 周孜仁
+    title: 'Hongweibing xiaobao zhubian zishu: Zhongguo wenge sishi nian ji'
+    script: 紅衛兵小報主編自述：中國文革四十年祭
+    trans: 'By the chief editor of a Red Guard tabloid: a memorial at forty years of China''s Cultural Revolution'
+    year: '2006'
+    place: Fort Worth, Tex.
+    publisher: Xiliu chubanshe 溪流出版社
   - id: w.hongweibing-xingshuai-lu
     n: 'Hong Kong: Deshi chuban youxian gongsi, 2006.'
     author:
@@ -1640,9 +1710,14 @@ cards:
     trans: 'A record of the rise and fall of the Red Guards: notes of an old Red Guard of the Tsinghua middle school'
     year: '2006'
   - id: w.honorable-profession
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    tags: [source:second-hand]
     title: An Honorable Profession
-    paren: Salinger, Guthman, Mankiewicz & Seigenthaler eds.
+    editor:
+      - Pierre Salinger
+      - Edwin Guthman
+      - Frank Mankiewicz
+      - John Seigenthaler
+    year: '1968'
   - id: w.hooper-united-states-navy-and
     author:
       - Edwin B. Hooper
@@ -1866,6 +1941,7 @@ cards:
     title: Wenren luonan ji
     trans: Accounts of the disasters that befell men of letters
     year: '2011'
+    script: 文人落難記
   - id: w.hu-yaobang-1915-1989
     n: '3 vols. Beijing: Beijing lianhe chuban gongsi, 2015; vols. 2 and 3 written by Yan Ruping. The same editors'' Hu Yaobang zhuan 胡耀邦传, vol. 1 (1915–1976; Beijing: Renmin chubanshe and Zhonggong dangshi chubanshe, 2005; written by Tang Fei), covers the years of vol. 1.'
     editor:
@@ -1994,6 +2070,7 @@ cards:
     trans: Interviews with Wang Guangmei
     year: '2006'
     publisher: Zhongyang wenxian chubanshe
+    script: 王光美访谈录
   - id: w.huang-zheng-fengyu-wuhui
     n: 'Beijing: Renmin wenxuan, 2015. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 25 n.4 (the title printed "Fengyu wuhui: duihua Wang Guangmei: Duihua Wang Guangmei").'
     author:
@@ -2110,6 +2187,12 @@ cards:
     title: '"''Sannian ziran zaihai'' beiwanglu"'
     paren: Shehui (Shanghai), nos. 4–5 (1993)
     year: '1993'
+  - id: w.huie-three-lives-for-mississippi
+    tags: [source:second-hand]
+    author:
+      - William Bradford Huie
+    title: Three Lives for Mississippi
+    year: '1965'
   - id: w.huishou-wenge-2-vols
     n: 'Translation of the title: Looking Back on the "Cultural Revolution". Beijing: Zhonggong dangshi chubanshe. The year is the one MacFarquhar and Schoenhals cite, the earliest; Bu Weihua cites the same pages (Gong Yuzhi, I, 286–287, 305; Li Xuefeng, II, 595–603) as of 2003 (*Zalan jiu shijie*, 28 n.47, 92 n.21), and Yang Jisheng as of 2007 (*Tiandi fanfu*, I, 122 n.36): later printings, the pages unchanged. Characters: *Zalan jiu shijie*, 92 n.21, citing it (audit of Bu run 2, Nov. 21, 2026).'
     editor:

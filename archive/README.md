@@ -40,7 +40,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 |---|---|
 | R0 | C1 [8fa1] |
 | R1 | C3 [a8f3] |
-| R2 | C4 [3d69] |
+| R2 | C4 [23f0] |
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [ba73] |
 | R5 to R16, R13 | C5 [f2e4]; the press list: `notes/guide/reading.md`, "The press" |
@@ -50,25 +50,25 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R18 | C10 [956b] |
 | R18a | C11 [41d2] |
 | R19, R57 | C12 [7e7d] |
-| R20, R21 | C13 [4834], C20 [a453]; `notes/guide/reading.md`, "People rows" |
+| R20, R21 | C13 [4834], C20 [89b9]; `notes/guide/reading.md`, "People rows" |
 | R19a | C14 [09ca]; `rules/languages.md`, L1 [73fa] to L8 [8b73] |
 | R25, R25a, R25c | C15 [e64a]; `notes/guide/reading.md`, "Times and the day's order" |
 | R19b | C16 [2a6e] |
-| R22 | C17 [86e1] |
+| R22 | C17 [8f12] |
 | R33a, R33b | C18 [e53f] |
 | R23 | C19 [9e06] |
-| R26, R26a | C20 [a453]; `notes/guide/reading.md`, "The press" |
+| R26, R26a | C20 [89b9]; `notes/guide/reading.md`, "The press" |
 | R26b | C10 [956b]; `notes/guide/reading.md`, "*Renmin ribao*" |
-| R28 | C21 [416f]; `notes/guide/reading.md`, "The records" |
+| R28 | C21 [34cf]; `notes/guide/reading.md`, "The records" |
 | R29, R53 (cards) | C22 [86a4] |
 | R30 | C23 [47b0] |
 | R31 | C24 [28c5] |
 | R32, R34 | C25 [79a3]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
-| R24 | C27 [10a1] |
+| R24 | C27 [60e8] |
 | R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
 | R33 | C29 [f2ce] |
-| R35 to R43 | C30 [857a]; `notes/guide/reading.md`, "Witnesses" |
+| R35 to R43 | C30 [09d4]; `notes/guide/reading.md`, "Witnesses" |
 | R44, R48 | C31 [b1dd] |
 | R50 | C32 [03a9] |
 | R49, R51, R52, R53 (files) | C35 [74b9] |

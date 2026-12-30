@@ -9,7 +9,8 @@ STYLE (the standard; every list of calendar dates follows it):
  3. Where the run follows a label ("Cal."), the label, a space, the run.
 
 Used by the calendar's thread index (tools/bib/calsplit.py), the pointers under each member of the Congress rosters and
-each holder of the Executive roster, executive.html's and the calendar's alike (tools/bib/congress.py), and the
+each holder of the Executive roster, executive.html's and the calendar's alike (tools/bib/congress.py; on executive.html
+a holder with more than 100 has the years with their counts: executive.py, STYLE 4), and the
 "In the series" line of the Names (tools/bib/lives.py).
 """
 import re

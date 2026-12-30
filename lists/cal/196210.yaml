@@ -52,24 +52,26 @@ entries:
     place: san-francisco
     thread: elections-1962
     also: [governors, california]
-    c: 'San Francisco, before newspaper editors and publishers: Nixon and Brown''s one joint appearance.{2} Braden, a publisher, asks of the Hughes Tool Company''s loan to Nixon''s family.{3} Nixon: $205,000 lent his brother six years before, his mother''s property the security; "Governor Brown has a chance to stand up as a man and charge me with misconduct. Do it, sir!"{4} Nixon''s answer on the loan, and Brown''s reply.{5} Nixon: "I went to Washington for 15 years with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage"; Brown, he says, is doing the smearing. Brown backs down: "I never said anything about it other than in casual conversation from time to time."{6}'
+    c: 'San Francisco, before newspaper editors and publishers: Nixon and Brown''s one joint appearance.{2} Braden, a publisher, asks of the Hughes Tool Company''s loan to Nixon''s family.{3} Nixon: $205,000 lent his brother six years before, his mother''s property the security;{7} "Governor Brown has a chance to stand up as a man and charge me with misconduct. Do it, sir!"{8} Nixon''s answer on the loan, and Brown''s reply.{5} Nixon: "I went to Washington for 15 years with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage"; Brown, he says, is doing the smearing. Brown backs down: "I never said anything about it other than in casual conversation from time to time."{6}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
+      '7': '4'
+      '8': '4'
     n: '[[w.nixon-rn]], 242–43; [[w.witcover-resurrection-of-richard-nixon]], 31 (the Hughes loan an issue; not this occasion); [[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 239–41; [[w.aitken-nixon]], ch. 14 at n.91 (Nixon''s answer on the loan). [[w.farrell-richard-nixon]], 307; [[w.black-richard-m-nixon]], 435 (the joint appearance). To check: *San Francisco Chronicle*, *Los Angeles Times* and *Los Angeles Herald Examiner*, Oct. 2, 1962 (cited by [[w.ambrose-nixon-1987]], 662–63 nn.48–49). See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden, Hillings, Donald Nixon, Hannah Nixon, Hughes, Finch, Kennedy, Klein.'
     src:
       c: b100e844
       rows:
-        - 'w.nixon-rn 242–43: 2, 3, 4'
+        - 'w.nixon-rn 242–43: 2, 3, 7, 8'
         - 'w.witcover-resurrection-of-richard-nixon 31: 3'
         - 'w.ambrose-nixon-1987 661–63: 5'
-        - 'w.rarick-california-rising 239–41: 2, 3, 4, 5'
+        - 'w.rarick-california-rising 239–41: 2, 3, 7, 8, 5'
         - 'w.aitken-nixon ch. 14 at n.91: ?'
         - 'w.farrell-richard-nixon 307: 6'
         - 'w.black-richard-m-nixon 435: ?'
-        - 'via w.ambrose-nixon-1987 663 n.51: E'
-        - 'via w.black-richard-m-nixon 435 n.66: D'
+        - 'via w.ambrose-nixon-1987 663 n.51: 5'
+        - 'via w.black-richard-m-nixon 435 n.66: 8'
         - 'via x.1962-10-01.text-nixon-brown-upi-oct-1: all'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:braden-thomas, state:ca, name:hillings-patrick-j, name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:finch-robert-h, name:kennedy-john-f, name:klein-herbert-g, a:place:san-francisco, a:place:washington]
   - id: cal.1962-10-01.mississippi-ole-miss-2
@@ -407,15 +409,19 @@ entries:
     follows:
       - cal.1962-10-01.elections-1962-3
     part_of: cal.1962-10-01.elections-1962
-    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly." Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually; he refuses any further joint appearance.{1}'
+    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly."{2} Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually;{3} he refuses any further joint appearance.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.ambrose-nixon-1987]], 661–63; [[w.rarick-california-rising]], 241; [[w.black-richard-m-nixon]], 435 (the Hughes loan exchange). Names: Nixon, Brown, Finch, Hughes.'
     src:
-      c: 86d175c6
+      c: 5d0a5d5a
       rows:
-        - 'w.ambrose-nixon-1987 661–63: 1'
-        - 'w.rarick-california-rising 241: 1'
-        - 'via w.ambrose-nixon-1987 663 n.49: D'
-        - 'via w.ambrose-nixon-1987 663 n.50: E'
+        - 'w.ambrose-nixon-1987 661–63: 2, 3, 4'
+        - 'w.rarick-california-rising 241: 2, 3, 4'
+        - 'via w.ambrose-nixon-1987 663 n.49: 3'
+        - 'via w.ambrose-nixon-1987 663 n.50: 4'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:finch-robert-h, name:hughes-howard-r-jr, state:ca, a:place:washington]
   - id: cal.1962-10-01.japan
     when: By Oct. 1
@@ -585,6 +591,15 @@ entries:
         - 'w.black-richard-m-nixon 435: all'
         - 'via w.black-richard-m-nixon 435 n.66: C'
     tags: [name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:nixon-richard-m, name:brown-edmund-g, state:ca]
+  - id: cal.1962-10-01.middle-east-yemen
+    when: Oct. 1
+    date: '1962-10-01'
+    place: moscow
+    thread: middle-east-yemen
+    also: [soviet-union]
+    c: The Soviet Union recognizes the Sallal government.
+    n: '[[w.ddf-1962]], II, no. 154, 422 n.1. Names: Sallal. Check: the place.'
+    tags: [name:sallal-abdullah-al, a:polity:ussr]
   - id: cal.1962-10-02.mayors-cleveland
     when: Oct. 2
     date: '1962-10-02'
@@ -2044,7 +2059,6 @@ entries:
     date: '1962-10-04'
     place: paris
     thread: france
-    also: [radio-and-television]
     c: 'Élysée, radio and television, before the censure debate. De Gaulle: the President must have the nation''s direct confidence; attacks on his life oblige him to leave a solid Republic; on Oct. 28 the answers will say whether he can and should go on.{1} Under the Constitution, he says, France has stability and prosperity, and Algeria accedes to cooperation; he asks each Yes.{2} He looks to France one day contributing "à la détente, puis à l''entente, entre les peuples de l''Est et de l''Ouest" (to détente, then understanding, between the peoples of East and West).{3}'
     n: '[[w.gaulle-discours-et-messages-vol]], 30–33; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (the address); [[w.akten-zur-auswartigen-politik]], no. 396, 1705. Names: de Gaulle.'
     src:
@@ -2718,6 +2732,15 @@ entries:
     c: Schroeder, in a program speech at Wiesbaden, announces that the government is studying trade missions in Eastern Europe, as relations between Bonn and the people's democracies' capitals improve.
     n: '[[w.ddf-1962]], II, no. 201, 554 n.2. The note goes on to the German-Polish talks, a proposal of talks with Yugoslavia on compensating Yugoslav victims of Nazism, and talks to come with Hungary, perhaps Romania. Names: Schroeder.'
     tags: [name:schroder-gerhard, ok:fields-place, a:place:wiesbaden, a:place:bonn]
+  - id: cal.1962-10-05.burundi
+    when: Oct. 5
+    date: '1962-10-05'
+    place: usumbura
+    thread: burundi
+    also: [france]
+    c: The French embassy at Usumbura reports on Burundi's official independence festivities.
+    n: '[[w.ddf-1962]], II, no. 11, 55 n.1. Made public: [[w.ddf-1962]] (1999). To check: Usumbura dispatch 275/AL, Oct. 5, 1962 (cited by [[w.ddf-1962]], II, 55 n.1). Check: the day of the festivities.'
+    tags: [a:place:usumbura, a:polity:bi, a:polity:fr]
   - id: cal.1962-10-06.governors-hi
     when: Oct. 6
     date: '1962-10-06'
@@ -2975,7 +2998,7 @@ entries:
       - cal.1962-10-06.china-leadership-11
     c: Chen Yi 陈毅 speaks at the reception of Josef Hegen, the East German Ambassador, at the embassy for the GDR's thirteenth anniversary; backs the Soviet and German stand on a peace treaty and East Germany's defense against the United States and West Germany.
     n: '[[w.chen-yi-nianpu]], 937. The words: 晚上 (937). The order: after [[cal.1962-10-06.china-leadership-11]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 937). Made public: [[w.chen-yi-nianpu]], 937 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, polity:ddr, name:chen-yi, a:polity:ddr, a:polity:us, a:polity:de]
+    tags: [polity:prc, polity:ddr, name:chen-yi, a:polity:ddr, a:polity:us, a:polity:de, name:josef-hegen]
     time_range:
       - 1962-10-06T11:00Z
       - 1962-10-06T14:00Z
@@ -3055,7 +3078,7 @@ entries:
     also: [france]
     c: 'Élysée: de Gaulle with Fulbert Youlou.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 420. Names: de Gaulle, Youlou.'
-    tags: [name:de-gaulle-charles, name:youlou]
+    tags: [name:de-gaulle-charles, name:youlou, a:polity:cg]
   - id: cal.1962-10-06.berlin-and-vienna
     when: Oct. 6
     date: '1962-10-06'
@@ -3577,7 +3600,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 337–38: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 338 n.25: all'
-    tags: [polity:prc, vis:only:prc, a:polity:mn]
+    tags: [polity:prc, vis:only:prc, a:polity:mn, name:ulanhu]
   - id: cal.1962-10-08.china-leadership-3
     when: Oct. 8
     date: '1962-10-08'
@@ -4617,7 +4640,7 @@ entries:
     date: '1962-10-11'
     thread: trade
     c: Trade Expansion Act signed, [76 Stat. 872](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf).{1} Herter named to negotiate, Nov. 15.{2} Congress having voted to end Yugoslavia's most-favored-nation status, the Act carries the amendment.{3}
-    n: '[FRUS 1964–68, VIII, doc. 231](https://history.state.gov/historicaldocuments/frus1964-68v08/d231) (n.5). [FRUS 1964–68, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v13/d2) (n.4: approved Oct. 11, 1962, P.L. 87–794, [76 Stat. 872](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf)). [[w.sorensen-kennedy]], 411–12 (the act, adjustment assistance intact); [[w.obrien-no-final-victories]], 131 (Kennedy signs the Trade Expansion Act of 1962 on Oct. 11, "the most important international piece of legislation since the Marshall Plan"; not Herter); [[w.reeves-president-kennedy]], 632; [[w.cq-weekly-report]], Nov. 15, 1963, 1933; [[w.aapd-1963]], no. 31, 101 n.22. [[w.akten-zur-auswartigen-politik]], no. 398, 1716 n.18. See [[cal.1962-01-25.trade]]. Names: Herter.'
+    n: '[FRUS 1964–68, VIII, doc. 231](https://history.state.gov/historicaldocuments/frus1964-68v08/d231) (n.5). [FRUS 1964–68, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v13/d2) (n.4: approved Oct. 11, 1962, P.L. 87-794, [76 Stat. 872](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf)). [[w.sorensen-kennedy]], 411–12 (the act, adjustment assistance intact); [[w.obrien-no-final-victories]], 131 (Kennedy signs the Trade Expansion Act of 1962 on Oct. 11, "the most important international piece of legislation since the Marshall Plan"; not Herter); [[w.reeves-president-kennedy]], 632; [[w.cq-weekly-report]], Nov. 15, 1963, 1933; [[w.aapd-1963]], no. 31, 101 n.22. [[w.akten-zur-auswartigen-politik]], no. 398, 1716 n.18. See [[cal.1962-01-25.trade]]. Names: Herter.'
     src:
       c: 7ad150eb
       rows:
@@ -4935,7 +4958,7 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 665: 1, 2'
         - 'w.black-richard-m-nixon 436: 3'
-        - 'via w.ambrose-nixon-1987 666 n.54: A, B'
+        - 'via w.ambrose-nixon-1987 666 n.54: 1'
     tags: [name:brown-edmund-g, name:nixon-richard-m, state:ca, ok:fields-place]
   - id: cal.1962-10-11.italy-2
     when: Oct. 11
@@ -5728,7 +5751,7 @@ entries:
     date: '1962-10-13'
     place: nyc
     thread: africa-algeria-morocco
-    also: [united-nations, radio-and-television]
+    also: [united-nations]
     c: 'Ben Bella on American television (WOR-TV, then ABC): he does not favor an Arab-Muslim bloc at the United Nations; he raises the French nuclear bases in the Sahara and opposes keeping them.'
     n: '[[w.ddf-1962]], II, no. 106, 305 and n.2. The English text was sent from New York by the French press service on Oct. 16. Names: Ben Bella. Check: the editors date the broadcasts Saturday the 14th and Sunday the 15th; those days were Sunday and Monday.'
     tags: [name:ben-bella-ahmed, polity:dz, a:place:sahara, a:polity:fr]
@@ -5876,7 +5899,7 @@ entries:
     thread: china-tenth-plenum
     also: [china-liu]
     c: 'Liu Shaoqi recommends two articles to his children Maomao (Liu Yunruo) and Taotao (Liu Tao), "On the principle of proletarian morality and utilitarianism" (*Guangming ribao*, Oct. 5, 1962) and "The sources and the course of development of Greek ethical thought" (*Wenhui bao*, Sept. 9, 1962), and writes to them: ethics or moral science is a social science, treating the different standards of morality of the several classes of society, a tool of class struggle, its basic object good and evil (loyal and traitor, good and bad); if you find people judge good and evil of a social phenomenon differently, you will find their class stands differ; for all social and political phenomena class analysis is a basic method, Marxism''s way to know them correctly.'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561–62 (Oct. 14, 1962). Made public: 1996. To check: "On the principle of proletarian morality and utilitarianism," [[w.guangming-ribao]], Oct. 5, 1962; "The sources and the course of development of Greek ethical thought," *Wenhui bao*, Sept. 9, 1962 (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561). Names: Liu Shaoqi, Liu Yunruo, Liu Tao.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561–62 (Oct. 14, 1962). Made public: 1996. To check: "On the principle of proletarian morality and utilitarianism," [[w.guangming-ribao]], Oct. 5, 1962; "The sources and the course of development of Greek ethical thought," [[w.wenhui-bao]], Sept. 9, 1962 (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561). Names: Liu Shaoqi, Liu Yunruo, Liu Tao.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:liu-tao, name:liu-yunruo, a:polity:gr]
   - id: cal.1962-10-14.china-2
     when: Oct. 14
@@ -6486,10 +6509,19 @@ entries:
     date: '1962-10-15'
     place: nyc
     thread: africa-algeria-morocco
-    also: [france, testing, radio-and-television]
+    also: [france, testing]
     c: In New York, talking with Adlai Stevenson on Canadian television, Ben Bella says the French tests took place in the Sahara, where there are unhappily still nuclear bases, and that Algeria wants no more talk of war, above all nuclear war.
     n: '[[w.ddf-1962]], II, no. 196, 525 n.1. Names: Ben Bella, Stevenson.'
     tags: [name:ben-bella-ahmed, name:stevenson-adlai-e, a:place:new-york-city, a:place:sahara, a:polity:dz, a:polity:ca, a:polity:fr]
+  - id: cal.1962-10-15.romania
+    when: Oct. 15
+    date: '1962-10-15'
+    place: bucharest
+    thread: romania
+    also: [britain]
+    c: Britain's first industrial exhibition in Bucharest opens.
+    n: '[[w.ddf-1962]], II, no. 39, 114 n.3. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:polity:uk, a:place:bucharest]
   - id: cal.1962-10-16.missile-crisis
     when: Oct. 16
     date: '1962-10-16'
@@ -6894,7 +6926,7 @@ entries:
     when: Oct. 16
     date: '1962-10-16'
     thread: africa-algeria-morocco
-    also: [canada, france, radio-and-television]
+    also: [canada, france]
     c: 'Ben Bella on Canadian radio-television: his government will respect Évian, but the accords are a compromise in some ways incompatible with the country''s socialist outlook; he criticizes their land-reform clauses as needing change.'
     n: '[[w.ddf-1962]], II, no. 106, 305 and n.1. Names: Ben Bella. Check: the place of the interview.'
     tags: [name:ben-bella-ahmed, polity:dz, ok:fields-place, a:place:evian, a:polity:ca]
@@ -7020,6 +7052,15 @@ entries:
     c: Lancrenon presents himself to the King of Laos, who is very favorable to the mission.
     n: '[[w.ddf-1962]], II, no. 151, 415 n.8; [[w.ddf-1962]], II, no. 151, 416. Made public: [[w.ddf-1962]] (1999). To check: Falaize to Couve, telegram nos. 1420–26, Oct. 16, 1962 (cited by [[w.ddf-1962]], II, 415 n.8). Names: Lancrenon, Savang Vatthana. Check: the day.'
     tags: [name:robert-lancrenon, name:savang-vatthana, a:polity:la]
+  - id: cal.1962-10-16.romania
+    when: Oct. 16
+    date: '1962-10-16'
+    place: bucharest
+    thread: romania
+    also: [france]
+    c: The French legation in Bucharest reports on the Romanian oil and equipment contracts.
+    n: '[[w.ddf-1962]], II, no. 26, 92 n.4. To check: Bucharest dispatch 743-AP-SR, Oct. 16, 1962 (cited by [[w.ddf-1962]], II, 92 n.4).'
+    tags: [a:place:bucharest, a:polity:fr]
   - id: cal.1962-10-17.opinion
     when: Oct. 17
     date: '1962-10-17'
@@ -7076,6 +7117,23 @@ entries:
         - 'via w.fursenko-one-hell-of-a 228 n.26b: 4'
         - 'w.reeves-president-kennedy 377: 1'
     tags: [name:mccone-john-a, name:kennedy-john-f, a:place:pearl-harbor, a:place:havana, a:polity:prc]
+  - id: cal.1962-10-17.middle-east-yemen
+    when: Oct. 17
+    date: '1962-10-17'
+    thread: middle-east-yemen
+    also: [soviet-union]
+    c: 'A Yemeni-Soviet assistance agreement is renewed: the training of the staff needed to enlarge the port of Hodeida, and Soviet cereals.'
+    n: '[[w.ddf-1962]], II, no. 154, 422 n.1.'
+    tags: [a:polity:ye, a:polity:ussr]
+  - id: cal.1962-10-17.romania
+    when: Oct. 17
+    date: '1962-10-17'
+    place: bucharest
+    thread: romania
+    also: [britain, france]
+    c: The French legation in Bucharest reports on the first British exhibition there.
+    n: '[[w.ddf-1962]], II, no. 39, 114 n.3. To check: Bucharest telegram 1007 and dispatch 753/CA-SR, Oct. 17, 1962 (cited by [[w.ddf-1962]], II, 114 n.3).'
+    tags: [a:place:bucharest, a:polity:fr, a:polity:uk]
   - id: cal.1962-10-17.missile-crisis
     when: Oct. 18
     date: '1962-10-18'
@@ -7218,10 +7276,10 @@ entries:
     date: '1962-10-17'
     thread: soviet-union-leadership
     also: [textiles-and-fibers]
-    c: 'Khrushchev, a note to the Presidium on cotton for the Soviet Union and the other socialist countries: the seven-year plan''s cotton unmet, over 800,000 tons of raw cotton short in three years and the mills short of fiber; Gosplan''s miscalculation, resting on yields. Without the virgin lands the commercial grain would have been 1.9 to 2.1 billion poods, a catastrophe. Hungry Steppe farms cost some 3,000 rubles a hectare and gave 10.8 centners the first year, 13.8 expected.{1}'
+    c: 'Khrushchev, a note to the Presidium on cotton for the Soviet Union and the other socialist countries: the seven-year plan''s cotton unmet, over 800,000 tons of raw cotton short in three years and the mills short of fiber; Gosplan''s miscalculation, resting on yields. Without the virgin lands the commercial grain would have been 1.9 to 2.1 billion poods, a catastrophe. Hungry Steppe farms cost some 3,000 rubles a hectare and gave 10.8 centners the first year, 13.8 expected.{1} He reckons that two years'' cotton pays back the outlay, looks for higher yields, and will honor the contracts to 1965.{2}'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 190–94 (V, doc. 27; RGANI, f. 52, op. 1, d. 355, ll. 78–84). Made public: 2009. See [[cal.1962-10-16.soviet-union]]. Names: Khrushchev.'
     src:
-      c: afa9ef7c
+      c: 0eaea580
       rows:
         - 'w.khrushchev-dva-tsveta-vremeni II, 190–94: ?'
     tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, a:polity:ussr]
@@ -7969,7 +8027,6 @@ entries:
     date: '1962-10-18'
     place: paris
     thread: france
-    also: [radio-and-television]
     c: Élysée, radio and television, ten days before the referendum. De Gaulle asks for Yes to election by universal suffrage; if No, or a weak Yes, his task will be over at once and for good.{1} The old parties and all the factious, he says, want No.{2}
     n: '[[w.gaulle-discours-et-messages-vol]], 34–36; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the address). Names: de Gaulle.'
     src:
@@ -8121,7 +8178,7 @@ entries:
     when: Oct. 19
     date: '1962-10-19'
     thread: missile-crisis-excomm
-    also: [press-world]
+    also: [press]
     c: Evening. Ball, keeping his date to speak to the board of directors of the United States Chamber of Commerce, Rusk having canceled his speech at Hot Springs, Va., answers the questions on Cuba "in circumlocutions," by his account.
     n: '[[w.ball-past-has-another-pattern]], 293. See [[cal.1962-10-14.missile-crisis]]. Names: Ball, Rusk.'
     src:
@@ -9587,37 +9644,37 @@ entries:
       - cal.1962-10-22.missile-crisis-35
       - cal.1962-10-22.missile-crisis-quarantine-2
       - cal.1962-10-22.missile-crisis-diplomacy-4
-    c: Address, 7 p.m. Quarantine.{1} A missile from Cuba to bring full retaliation on the Soviet Union.{2} Kennedy names ballistic missiles and Ilyushin-28 bombers in Cuba, says any Soviet ship with arms will be intercepted and puts the armed forces on maximum alert.{3}
+    c: Address, 7 p.m.{5} Quarantine.{6} A missile from Cuba to bring full retaliation on the Soviet Union.{2} Kennedy names ballistic missiles and Ilyushin-28 bombers in Cuba, says any Soviet ship with arms will be intercepted and puts the armed forces on maximum alert.{3}
     cut_from:
-      '3': '1'
-      '4': '1'
+      '5': '1'
+      '6': '1'
     n: 'Radio and Television Report to the American People on the Soviet Arms Buildup in Cuba, [1962 Pub. Papers 806](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866) (Oct. 22, 1962). [[w.fursenko-one-hell-of-a]], 245–46; [[w.sorensen-kennedy]], 697–702; [[w.fursenko-khrushchevs-cold-war]], 475; [[w.graham-uncertain-triumph]], 38; [[w.lengxi-shinian-lunzhan-1956-1966]], 500–01 (Wu, from Robert Kennedy''s account: Kennedy''s television address the evening of Oct. 22, the naval quarantine within 500 miles of Cuba, more than a hundred warships; the CIA''s U-2 had found the missile sites Oct. 16); [[w.macfarquhar-origins-of-the-cultural]], III, 315–16 (Kennedy reveals the discovery, demands that the missiles be removed and announces a naval quarantine); [[w.yang-shangkun-riji]], II, 218 (Oct. 22, 1962; as noted at Peking: Kennedy proclaims a blockade of Cuba and calls on the Soviet Union to remove its offensive weapons; note 1: Kennedy); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on NATO, n.31. After the entries their sources set before the address: [[cal.1962-10-22.soviet-union|the Presidium]]; [[cal.1962-10-22.missile-crisis-6|Rusk with Dobrynin]]; [[cal.1962-10-22.missile-crisis-10|Clifford''s calls]]; [[cal.1962-10-22.missile-crisis-11|Rockefeller''s statement]]; [[cal.1962-10-22.missile-crisis-13|Obote]]; [[cal.1962-10-22.missile-crisis-15|Robert Kennedy''s notes]]; [[cal.1962-10-22.missile-crisis-18|the calls to the former Presidents]]. [[w.ddf-1962]], II, no. 109, 310 n.2. [[w.aapd-1963]], no. 1, 4 n.4. [[w.hsca-final-report]], 27; [[w.hsca-final-report]], 105. [[w.prezidium-tsk-kpss-1954]], III, 1009 n.9. [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.12 (the editors'' note). [[w.akten-zur-auswartigen-politik]], no. 455, 1959 n.9. [[w.black-richard-m-nixon]], 438 (the address). To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]].'
     src:
       c: 5113459e
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866: 1, 2'
-        - 'w.fursenko-one-hell-of-a 245–46: 1, 2'
-        - 'w.sorensen-kennedy 697–702: 1, 2'
-        - 'w.fursenko-khrushchevs-cold-war 475: 1'
-        - 'w.graham-uncertain-triumph 38: 1'
-        - 'w.lengxi-shinian-lunzhan-1956-1966 500–01: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866: 5, 6, 2'
+        - 'w.fursenko-one-hell-of-a 245–46: 5, 6, 2'
+        - 'w.sorensen-kennedy 697–702: 5, 6, 2'
+        - 'w.fursenko-khrushchevs-cold-war 475: 5, 6'
+        - 'w.graham-uncertain-triumph 38: 5, 6'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 500–01: 5, 6'
         - 'w.macfarquhar-origins-of-the-cultural III, 315–16: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106c: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106d: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106e: ?'
-        - 'w.yang-shangkun-riji II, 218: 1'
-        - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on NATO, n.31: 1, 2'
-        - 'w.ddf-1962 II, no. 109, 310 n.2: 1, 2'
-        - 'w.aapd-1963 no. 1, 4 n.4: 1, 2'
+        - 'w.yang-shangkun-riji II, 218: 5, 6'
+        - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on NATO, n.31: 5, 6, 2'
+        - 'w.ddf-1962 II, no. 109, 310 n.2: 5, 6, 2'
+        - 'w.aapd-1963 no. 1, 4 n.4: 5, 6, 2'
         - 'w.hsca-final-report 27: 3'
-        - 'w.hsca-final-report 105: 1, 2, 3'
-        - 'w.prezidium-tsk-kpss-1954 III, 1009 n.9: 1, 2'
-        - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.12: 1'
-        - 'w.akten-zur-auswartigen-politik no. 455, 1959 n.9: 1, 2'
+        - 'w.hsca-final-report 105: 5, 6, 2, 3'
+        - 'w.prezidium-tsk-kpss-1954 III, 1009 n.9: 5, 6, 2'
+        - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.12: 6'
+        - 'w.akten-zur-auswartigen-politik no. 455, 1959 n.9: 5, 6, 2'
         - 'w.black-richard-m-nixon 438: ?'
-        - 'via w.black-richard-m-nixon 439 n.68: C'
+        - 'via w.black-richard-m-nixon 439 n.68: 2'
     tags: [name:kennedy-john-f, a:polity:cu, a:polity:ussr]
   - id: cal.1962-10-22.robert-kennedy
     when: Oct. 22
@@ -10057,7 +10114,10 @@ entries:
     place: paris
     thread: missile-crisis-diplomacy
     also: [france]
-    c: 'Paris, 5 p.m.{1} Acheson, with Lyon, gives de Gaulle the President''s letter and the first part of his address;{2} Sherman Kent ready with the photographs.{3} De Gaulle: no French objection to the blockade, though he doubts it will get the missiles out;{4} Moscow more likely to answer in Berlin; "France will act in accord with you."{5} He appreciates being informed, after the decision.{6} Kennedy''s letter also says he need not draw de Gaulle''s attention to what the Soviet step may do in Berlin. Acheson''s account, de Gaulle''s judgment and the photographs are in their own entries.{7}'
+    c: 'Paris, 5 p.m.{1} Acheson, with Lyon, gives de Gaulle the President''s letter and the first part of his address;{2} Sherman Kent ready with the photographs.{3} De Gaulle: no French objection to the blockade, though he doubts it will get the missiles out;{4} Moscow more likely to answer in Berlin; "France will act in accord with you."{5} He appreciates being informed, after the decision.{6} Kennedy''s letter also says he need not draw de Gaulle''s attention to what the Soviet step may do in Berlin.{8} Acheson''s account, de Gaulle''s judgment and the photographs are in their own entries.{9}'
+    cut_from:
+      '8': '7'
+      '9': '7'
     n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v11/d46) (Lyon to Rusk, 9 p.m.). [[w.sorensen-kennedy]], 697, 705 (Acheson the emissary to de Gaulle and NATO; de Gaulle''s backing, no complaint of no advance consultation); [[w.gaulle-discours-et-messages-vol]], xviii; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (dates the talks with Acheson and Dixon Oct. 21); [[w.ddf-1962]], II, no. 112, 315 and n.3, 316–19. [[w.akten-zur-auswartigen-politik]], no. 409, 1762 n.2. [[w.akten-zur-auswartigen-politik]], no. 455, 1961 n.15. [[w.black-richard-m-nixon]], 438 (Acheson with de Gaulle). Check: the 1986 chronology of the *Lettres, notes et carnets* dates de Gaulle''s talks with Acheson Oct. 21; de Gaulle''s letter of Oct. 22 puts Acheson that afternoon. See [[cal.1962-10-22.missile-crisis-8]]. Names: Acheson, de Gaulle, Kent.'
     src:
       c: 534ea8b0
@@ -10066,11 +10126,11 @@ entries:
         - 'w.sorensen-kennedy 697, 705: 2, 4, 6'
         - 'w.gaulle-discours-et-messages-vol xviii: 1, 2, 3, 4, 5, 6'
         - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
-        - 'w.ddf-1962 II, no. 112, 315 and n.3, 316–19: 7'
-        - 'w.akten-zur-auswartigen-politik no. 409, 1762 n.2: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.ddf-1962 II, no. 112, 315 and n.3, 316–19: 8, 9'
+        - 'w.akten-zur-auswartigen-politik no. 409, 1762 n.2: 1, 2, 3, 4, 5, 6, 8, 9'
         - 'w.akten-zur-auswartigen-politik no. 455, 1961 n.15: 2'
         - 'w.black-richard-m-nixon 438: ?'
-        - 'via w.black-richard-m-nixon 439 n.68: I'
+        - 'via w.black-richard-m-nixon 439 n.68: 9'
     tags: [name:acheson-dean-g, name:de-gaulle-charles, name:kent-sherman, a:place:paris, a:place:moscow, a:place:berlin, a:polity:fr]
   - id: cal.1962-10-22.missile-crisis-23
     when: Oct. 22
@@ -11112,7 +11172,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 418, 1797 n.7: 2, 3, 4, 5'
         - 'w.akten-zur-auswartigen-politik no. 455, 1960 n.12: 4'
         - 'w.black-richard-m-nixon 438: 6'
-        - 'via w.black-richard-m-nixon 439 n.68: F'
+        - 'via w.black-richard-m-nixon 439 n.68: 6'
     tags: [name:stevenson-adlai-e, name:kennedy-john-f, name:mario-garcia-inchaustegui, name:zorin-valerian, a:polity:cu, a:polity:ussr]
   - id: cal.1962-10-23.missile-crisis-5
     when: Oct. 23
@@ -11223,7 +11283,7 @@ entries:
     when: Oct. 23
     date: '1962-10-23'
     thread: missile-crisis-quarantine
-    also: [defense-air]
+    also: [defense]
     c: 'Late in the day. Foxtrot C-19 surfaces for the news; Shumkov, its captain, tells the crew of the blockade: "in our path stood an American fleet ... we were going to continue to carry out our mission." None of the four submarines gets an order to turn.'
     n: '[[w.fursenko-khrushchevs-cold-war]], 480 (Shumkov: "we couldn''t use our weapons independently"; twenty-two torpedoes, one nuclear). To check: transcripts, interviews with Nikolai Shumkov and "Albert" Chebrasov, BBC Scotland (cited by [[w.fursenko-khrushchevs-cold-war]], 480 n.53, n.54). See [[cal.1962-10-23.soviet-union]].'
     src:
@@ -13194,8 +13254,13 @@ entries:
     place: belgrade
     thread: west-germany
     also: [yugoslavia, france]
-    c: The French embassy in Belgrade reports on the German problem and Yugoslav opinion.
-    n: '[[w.ddf-1962]], II, no. 201, 558 n.1. Dispatch 687/EU, not printed: the subject only. Made public: [[w.ddf-1962]] (1999).'
+    c: The French embassy in Belgrade reports on the German problem and Yugoslav opinion.{1} Its dispatch treats the need for a negotiated solution of the German problem.{2}
+    n: '[[w.ddf-1962]], II, no. 201, 558 n.1. Dispatch 687/EU, not printed: the subject only. [[w.ddf-1962]], II, no. 145, 398 n.1. Made public: [[w.ddf-1962]] (1999).'
+    src:
+      c: f07a0d4d
+      rows:
+        - 'w.ddf-1962 II, no. 201, 558 n.1: 1'
+        - 'w.ddf-1962 II, no. 145, 398 n.1: 2'
     tags: [a:place:belgrade, a:polity:de, a:polity:fr]
   - id: cal.1962-10-24.missile-crisis-diplomacy-27
     when: Oct. 24
@@ -13619,10 +13684,10 @@ entries:
     date: '1962-10-25'
     thread: india
     also: [soviet-union, china]
-    c: '*Pravda* prints an article in effect accepting the justice of China''s territorial claims against India (the editors'' account).{1}'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1107 n.3 (the editors: a step toward Peking in the Cuban crisis; Moscow went back to its neutral line later); [[w.lengxi-shinian-lunzhan-1956-1966]], 498 (Wu: *Pravda*''s editorial of Oct. 25 supports China''s position, holds the McMahon line illegal and backs the proposals of the Chinese statement of Oct. 24 for a peaceful settlement); [[w.macfarquhar-origins-of-the-cultural]], III, 314 (the Pravda editorial says only that the McMahon Line had been imposed on both Indians and Chinese, that the Chinese never recognized it and that Beijing''s statement of the previous day was a satisfactory basis for negotiations; the People''s Daily reports it on the back page, after the stories of press support in North Korea and North Vietnam); [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 30, Moscow momentarily supporting Peking). [[w.akten-zur-auswartigen-politik]], no. 422, 1808 n.6 (*Pravda*, Oct. 25, "V interesakh narodov, vo imya vseobshchego mira"). To check: [[w.pravda]], Oct. 25, 1962, the article''s title and page (cited by [[w.prezidium-tsk-kpss-1954]], I, 1107 n.3); [[w.whiting-chinese-calculus-of-deterrence]], 131–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98a); [[w.maxwell-indias-china-war]], 397–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98b); [[w.gittings-survey-of-the-sino]], 178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98c); Renmin Ribao, Oct. 24, 1962 ([[w.renmin-ribao]]) (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.99a); Renmin Ribao, Oct. 27, 1962 (the North Vietnamese Foreign Minister''s speech and the notice of the Pravda editorial) ([[w.renmin-ribao]]) (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.99b). See [[cal.1962-10-18.south-asia]].'
+    c: '*Pravda* prints an article in effect accepting the justice of China''s territorial claims against India (the editors'' account).{1} Dejean reports the same day that the paper takes the occasion to treat the whole problem of relations among the Soviet Union, China and India.{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1107 n.3 (the editors: a step toward Peking in the Cuban crisis; Moscow went back to its neutral line later); [[w.lengxi-shinian-lunzhan-1956-1966]], 498 (Wu: *Pravda*''s editorial of Oct. 25 supports China''s position, holds the McMahon line illegal and backs the proposals of the Chinese statement of Oct. 24 for a peaceful settlement); [[w.macfarquhar-origins-of-the-cultural]], III, 314 (the Pravda editorial says only that the McMahon Line had been imposed on both Indians and Chinese, that the Chinese never recognized it and that Beijing''s statement of the previous day was a satisfactory basis for negotiations; the People''s Daily reports it on the back page, after the stories of press support in North Korea and North Vietnam); [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 30, Moscow momentarily supporting Peking). [[w.akten-zur-auswartigen-politik]], no. 422, 1808 n.6 (*Pravda*, Oct. 25, "V interesakh narodov, vo imya vseobshchego mira"). [[w.ddf-1962]], II, no. 158, 429 n.2. [[w.ddf-1962]], II, no. 158, 429 (Kaul''s account: China''s view that the McMahon line was arbitrary). To check: [[w.pravda]], Oct. 25, 1962, the article''s title and page (cited by [[w.prezidium-tsk-kpss-1954]], I, 1107 n.3); [[w.whiting-chinese-calculus-of-deterrence]], 131–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98a); [[w.maxwell-indias-china-war]], 397–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98b); [[w.gittings-survey-of-the-sino]], 178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98c); Renmin Ribao, Oct. 24, 1962 ([[w.renmin-ribao]]) (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.99a); Renmin Ribao, Oct. 27, 1962 (the North Vietnamese Foreign Minister''s speech and the notice of the Pravda editorial) ([[w.renmin-ribao]]) (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.99b). See [[cal.1962-10-18.south-asia]]. Names: Dejean.'
     src:
-      c: d41e689c
+      c: a4b95d01
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1107 n.3: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 498: 1'
@@ -13633,7 +13698,9 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 314 n.99a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 314 n.99b: 1'
         - 'w.akten-zur-auswartigen-politik no. 422, 1808 n.6: ?'
-    tags: [polity:ussr, polity:prc, polity:in, a:polity:prc, a:polity:in]
+        - 'w.ddf-1962 II, no. 158, 429 n.2: 2'
+        - 'w.ddf-1962 II, no. 158, 429: ?'
+    tags: [polity:ussr, polity:prc, polity:in, a:polity:prc, a:polity:in, name:dejean-maurice, a:polity:ussr]
   - id: cal.1962-10-25.missile-crisis-diplomacy-2
     when: Oct. 25
     date: '1962-10-25'
@@ -14230,7 +14297,7 @@ entries:
     time: 1962-10-27T02:00Z
     time_approx: true
     thread: missile-crisis-quarantine
-    also: [defense-air]
+    also: [defense]
     c: About 10 p.m. C-19, its batteries low, surfaces to recharge; two or three hours, then four American antisubmarine ships close in. Shumkov dives; a destroyer passes over the conning tower; three grenades dropped. "I thought they were bombing us." A leak, repaired.
     n: '[[w.fursenko-khrushchevs-cold-war]], 486–87 (a try on Oct. 25 given up on sighting an American ship). To check: transcript, interview with Nikolai Shumkov, BBC Scotland (cited by [[w.fursenko-khrushchevs-cold-war]], 487 n.79). See [[cal.1962-10-23.missile-crisis-10]]. The hour: "about 10:00 P.M. East Coast time (2:25 A.M., Zulu time) on October 26" ([[w.fursenko-khrushchevs-cold-war]], 487); the two clocks differ by twenty-five minutes, and the time set is the East Coast hour, 10 p.m.'
     src:
@@ -14281,7 +14348,7 @@ entries:
     time: 1962-10-26T16:00Z
     time_approx: true
     thread: missile-crisis-excomm
-    also: [press-world]
+    also: [press]
     c: Noon. Lincoln White, State's press officer, announcing the work going on at the missile sites, refers reporters to the address's "further action will be justified." Headlines that an invasion or an air strike is near. Kennedy, his temper lost, calls Rusk, the Assistant Secretary, then White.
     n: '[[w.sorensen-kennedy]], 711–12; [[w.akten-zur-auswartigen-politik]], no. 419, 1800 n.9. See [[cal.1962-10-22.missile-crisis]]. Check: the hour. Names: White, Rusk, Kennedy.'
     src:
@@ -14657,7 +14724,6 @@ entries:
     date: '1962-10-26'
     place: paris
     thread: france
-    also: [radio-and-television]
     c: 'Élysée, radio and television, two days before the referendum. De Gaulle: the old parties and the factious call for No; if the nation disowns him or gives only a doubtful confidence, his historic task is impossible and ended.'
     n: '[[w.gaulle-discours-et-messages-vol]], 40–41; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the address). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
@@ -14945,6 +15011,15 @@ entries:
     c: Lancrenon writes to Paris on the mission, with a copy of a letter he handed Souvanna Phouma.
     n: '[[w.ddf-1962]], II, no. 151, 415; [[w.ddf-1962]], II, no. 151, 415 n.4. Made public: [[w.ddf-1962]] (1999). To check: Lancrenon, letter no. 1264, Oct. 26, 1962 (cited by [[w.ddf-1962]], II, 415 n.4). Names: Lancrenon, Souvanna Phouma. Check: the place.'
     tags: [name:robert-lancrenon, name:souvanna-phouma, ok:fields-place, a:place:paris]
+  - id: cal.1962-10-26.mali
+    when: Oct. 26
+    date: '1962-10-26'
+    place: bamako
+    thread: mali
+    also: [france]
+    c: The French embassy in Bamako reports the positions of the two sides as the second phase of the Franco-Malian monetary talks begins.
+    n: '[[w.ddf-1962]], II, no. 177, 468 n.1. Telegram 547–53, not printed, with Paris telegrams 582–87 and 596–600 on the same. Made public: [[w.ddf-1962]] (1999).'
+    tags: [a:place:bamako, a:polity:fr]
   - id: cal.1962-10-27.missile-crisis-2
     when: Oct. 27
     date: '1962-10-27'
@@ -15226,7 +15301,7 @@ entries:
     when: Oct. 27
     date: '1962-10-27'
     thread: missile-crisis-quarantine
-    also: [defense-sea]
+    also: [defense]
     c: The Defense Department calls up twenty-four Air Force Reserve troop carrier squadrons.
     n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v11/d100) (the call-up of the air reserves, announced by the Department of Defense Saturday). [[w.sorensen-kennedy]], 715 (twenty-four squadrons); [[w.akten-zur-auswartigen-politik]], no. 419, 1800 n.7. Check: the announcement''s text and number of men. See [[cal.1962-10-23.missile-crisis-14]].'
     src:
@@ -15265,7 +15340,7 @@ entries:
     when: Oct. 27
     date: '1962-10-27'
     thread: missile-crisis
-    also: [defense-sea, defense-air]
+    also: [defense-sea]
     c: American ships force the Soviet submarine B-59 to the surface. It carries a nuclear-tipped torpedo; its commander, thinking himself attacked, is tempted to arm it and does not. Washington learns of the submarines' nuclear weapons only in 2002.
     n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 212–13. Check: Kaplan gives the submarine''s mission as a naval base at Mariel.'
     src:
@@ -15811,7 +15886,7 @@ entries:
     date: '1962-10-27'
     place: washington
     thread: missile-crisis-diplomacy
-    also: [france, defense, radio-and-television]
+    also: [france, defense]
     c: 'Alphand asks Paris for $200,000 to buy a property and a radio station near Kennedy''s wartime command post, for the embassy to move to if hostilities open: the British, Germans and Swiss have bought there, fitted radios to hold touch with their capitals if the cables are cut, and posted standing staff.'
     n: '[[w.ddf-1962]], II, no. 125, 342. A message for Vimont, director of personnel. Made public: [[w.ddf-1962]] (1999). Names: Alphand, Kennedy, Vimont.'
     tags: [name:alphand-herve, name:kennedy-john-f, name:jacques-vimont, a:place:paris, a:polity:ch]
@@ -16026,6 +16101,14 @@ entries:
       - 1962-10-27T04:00Z
       - 1962-10-27T11:00Z
     time_zone: Europe/Madrid
+  - id: cal.1962-10-27.mali
+    when: Oct. 27
+    date: '1962-10-27'
+    thread: mali
+    also: [france]
+    c: 'The Franco-Malian delegations meet. The Malians have handed in a memorandum, "Observations of the Malian delegation on the technical note" of the French finance minister''s cabinet. France restates its lines: no advance account, but consolidation of the 1962 treasury advances and arrangements for the FIDES debts, if Mali eases the transfer regime.'
+    n: '[[w.ddf-1962]], II, no. 177, 468 n.1. The day of the memorandum is not given. Made public: [[w.ddf-1962]] (1999). Check: the place.'
+    tags: [a:polity:fr, a:polity:ml]
   - id: cal.1962-10-28.missile-crisis
     when: Oct. 28
     date: '1962-10-28'
@@ -17400,7 +17483,7 @@ entries:
   - id: cal.1962-10-30.press-and-broadcasting
     when: Oct. 30
     date: '1962-10-30'
-    thread: press-world
+    thread: press
     also: [missile-crisis]
     c: 'The Executive Committee, by its record of action: members to "avoid all discussion with reporters, except with his specific approval"; a plan approved in principle for State, Defense and the White House to "give a consistent story of the Cuban crisis."'
     n: '[[w.reeves-president-kennedy]], 427. To check: Executive Committee, Record of Action, Oct. 30, 1962, Declassified Documents Reference System (1991), 3411 (cited by [[w.reeves-president-kennedy]], 427). Check: the day; Reeves has it at the first meeting after Khrushchev''s announcement. Names: Kennedy.'
@@ -18711,7 +18794,7 @@ entries:
     at: after 1962-10-10
     place: suzhou
     thread: china-propaganda
-    c: 'Suzhou 苏州. Chen Yun 陈云 talks with the heads of the city''s culture bureau and pingtan 评弹 troupe on adapting *Meng Lijun* 《孟丽君》: the ancients in places speak like moderns, which will not do: "Confucius cannot wear a Lenin suit."'
+    c: 'Suzhou 苏州. Chen Yun 陈云 talks with the heads of the city''s culture bureau and pingtan 评弹 troupe on adapting *Meng Lijun* 孟丽君: the ancients in places speak like moderns, which will not do: "Confucius cannot wear a Lenin suit."'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 138–39. Made public: 2015. Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, vis:only:prc, a:place:suzhou]
   - id: cal.1962-10.china-leadership-9
@@ -18735,7 +18818,7 @@ entries:
     at: before 1962-10-11
     place: peking
     thread: china-propaganda
-    c: Deng Tuo 鄧拓, in "Farewell to my readers" 告別讀者, tells his readers that, his spare-time attention having turned to other things, he no longer writes *Yanshan yehua* 《燕山夜話》.
+    c: Deng Tuo 鄧拓, in "Farewell to my readers" 告別讀者, tells his readers that, his spare-time attention having turned to other things, he no longer writes *Yanshan yehua* 燕山夜話.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 776. Made public: [[w.lin-yunhui-wutuobang-yundong]], 776 (2008). See [[cal.1962-09.china-leadership]]. Names: Deng Tuo. Check: where it appeared; the book gives no source.'
     gloss:
       title: Commentary
@@ -18816,7 +18899,7 @@ entries:
         - 'w.aitken-nixon ch. 14 at n.98: 2'
         - 'w.farrell-richard-nixon 308: 3'
         - 'w.black-richard-m-nixon 440: ?'
-        - 'via w.ambrose-nixon-1987 666 n.56: A, B, C'
+        - 'via w.ambrose-nixon-1987 666 n.56: 1'
     gloss:
       title: Commentary
       text:
@@ -18827,15 +18910,18 @@ entries:
     date: '1962-10-31'
     thread: elections-1962
     also: [missile-crisis, california]
-    c: 'Nixon charges Brown with "gross negligence that potentially endangers the lives of 17 million Californians": Brown has ignored fallout shelters, and the State is "completely naked" to enemy attack. Brown answers that California and New York are rated first in civil defense readiness, that Nixon "doesn''t know anything about civil defense," and that "we never heard a word of complaint from him about civil defense until the last 48 hours of the campaign."{1} Nixon also charges that Brown is trying to "hoodwink the people of California into a false sense of security."{2} Brown scorns Nixon''s late conversion to civil defense.{3}'
+    c: 'Nixon charges Brown with "gross negligence that potentially endangers the lives of 17 million Californians": Brown has ignored fallout shelters, and the State is "completely naked" to enemy attack.{4} Brown answers that California and New York are rated first in civil defense readiness, that Nixon "doesn''t know anything about civil defense," and that "we never heard a word of complaint from him about civil defense until the last 48 hours of the campaign."{5} Nixon also charges that Brown is trying to "hoodwink the people of California into a false sense of security."{2} Brown scorns Nixon''s late conversion to civil defense.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.ambrose-nixon-1987]], 666–67; [[w.rarick-california-rising]], 245; [[w.black-richard-m-nixon]], 440 (the "gross negligence" charge; from "Brown scorns Nixon''s late conversion"). Check: the second reader dates the charge Oct. 27 (Ambrose: "a couple of days later" than Oct. 25). To check: *Los Angeles Times*, Oct. 31, and *Los Angeles Herald Examiner*, Nov. 3, 1962 (cited by [[w.ambrose-nixon-1987]], 666–67 nn.58–59). Names: Nixon, Brown. Check: the days.'
     src:
       c: 05847000
       rows:
-        - 'w.ambrose-nixon-1987 666–67: 1'
+        - 'w.ambrose-nixon-1987 666–67: 4, 5'
         - 'w.rarick-california-rising 245: 2'
         - 'w.black-richard-m-nixon 440: 3'
-        - 'via w.ambrose-nixon-1987 667 n.59: B'
+        - 'via w.ambrose-nixon-1987 667 n.59: 5'
     tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca, ok:fields-place, a:place:california, a:place:new-york-city]
   - id: cal.1962-10.elections-1962-6
     when: Oct., last third
@@ -18900,7 +18986,7 @@ entries:
     also: [indonesia, united-nations]
     c: The Netherlands resigns itself to entrusting West Irian to the United Nations.
     n: '[[w.ddf-1960]], I, no. 261, 797 n.1. Check: the year, which the editors'' note does not print.'
-    tags: [a:polity:nl, a:place:west-new-guinea, a:polity:id]
+    tags: [a:polity:nl, a:place:west-new-guinea]
   - id: cal.1962-10-31.china-leadership-10
     when: Oct. 31
     date: '1962-10-31'
@@ -19259,6 +19345,32 @@ entries:
     date: '1962-10-31'
     thread: defense-soviet-forces
     also: [intelligence]
-    c: 'NIE 11–3–62, Soviet Bloc air and missile defense to mid-1967: almost the same conclusion as NIE 11–3–61 on Soviet missile defenses and overall weakness, somewhat more effectiveness against bombers by the period''s end.'
-    n: '[FRUS 1961–63, VIII, doc. 36](https://history.state.gov/historicaldocuments/frus1961-63v08/d36) (n.2). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-07-11.defense-soviet-forces]]. To check: NIE 11–3–62, CIA Files, Job 79-R01012A (cited by FRUS 1961–63, VIII, doc. 36 n.2).'
+    c: 'NIE 11-3-62, Soviet Bloc air and missile defense to mid-1967: almost the same conclusion as NIE 11-3-61 on Soviet missile defenses and overall weakness, somewhat more effectiveness against bombers by the period''s end.'
+    n: '[FRUS 1961–63, VIII, doc. 36](https://history.state.gov/historicaldocuments/frus1961-63v08/d36) (n.2). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-07-11.defense-soviet-forces]]. To check: NIE 11-3-62, CIA Files, Job 79-R01012A (cited by FRUS 1961–63, VIII, doc. 36 n.2).'
     tags: [a:polity:ussr]
+  - id: cal.1962-10.middle-east-yemen
+    when: Oct.
+    date: 1962-10
+    thread: middle-east-yemen
+    c: Sallal's troops fight Bedouin tribes of the mountainous north that stay loyal to the fallen dynasty.
+    n: '[[w.ddf-1962]], II, no. 154, 421 n.1. Names: Sallal.'
+    tags: [name:sallal-abdullah-al]
+  - id: cal.1962-10-31.middle-east-yemen
+    when: Oct. 31
+    date: '1962-10-31'
+    place: sanaa
+    thread: middle-east-yemen
+    also: [egypt]
+    c: Sallal proclaims the new constitution of the Yemen Arab Republic and becomes its president; Egyptian military aid to the regime grows. In the cabinet of the day Sallal is also prime minister and commander-in-chief and Baydani vice-premier and foreign minister. Jaifi heads the Yemeni delegation to the joint military command at Cairo, and Numan becomes permanent representative to the Arab League.
+    n: '[[w.ddf-1962]], II, no. 154, 421 n.1–4. Jaifi was defense minister and Numan minister of social affairs in the first Sallal government. Numan is a former leader of the Free Yemenis in Egypt. Names: Baydani, Jaifi, Numan, Sallal. Check: the place.'
+    tags: [name:abdul-rahman-al-baydani, name:jaifi, name:ahmed-mohammed-numan, name:sallal-abdullah-al, a:polity:ye, a:place:cairo]
+  - id: cal.1962-10-31.mali
+    when: Oct. 31
+    date: '1962-10-31'
+    thread: mali
+    also: [france]
+    follows:
+      - cal.1962-10-27.mali
+    c: At a second meeting France again restates its lines on the monetary dispute with Mali.
+    n: '[[w.ddf-1962]], II, no. 177, 468 n.1. Made public: [[w.ddf-1962]] (1999). Check: the place.'
+    tags: [a:polity:fr, a:polity:ml]

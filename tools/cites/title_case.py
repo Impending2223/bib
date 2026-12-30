@@ -42,7 +42,7 @@ import re
 import sys
 
 SHORT = ("from",)               # the owner may widen it: the articles, conjunctions and prepositions of four letters or fewer
-
+CAPS = tuple(w.capitalize() for w in SHORT)
 WORD = re.compile(r"\b(" + "|".join(w.capitalize() for w in SHORT) + r")\b")
 MASK = re.compile(r"\]\([^)\s]*\)|\[\[[^\]]*\]\]|https?://\S+|`[^`]*`")
 CLOSERS = "\"'”’*"
@@ -87,7 +87,7 @@ def _unmask(t, held):
 
 def places(text):
     """[(offset in the masked text, word)]: each short word inside a title that is not yet in lower case."""
-    if not text or not isinstance(text, str):
+    if not text or not isinstance(text, str) or not any(w in text for w in CAPS):     # (most texts: no such word)
         return []
     t, _ = _masked(text)
     return [(m.start(), m.group(1)) for m in WORD.finditer(t) if _mid(t, m.start())]

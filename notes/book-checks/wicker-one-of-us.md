@@ -56,3 +56,84 @@ How made: each page's dated units set against the tree and the five patches; uni
 ### Left
 
 Printed 265–386 (Book II on) and their notes are not read. The next reader starts at p. 265.
+
+## Pp. 265-306 (Dec. 29, 2026)
+
+Sonnet reader, Dec. 29, 2026 (two passes; patch `b18-wicker-2-sonnet`); merged Dec. 30, with the held ops and the witnesses folded.
+
+Copy: the PDF of 760 pages, text layer; printed page = PDF page less 22.
+
+### Pages read
+
+Printed 267–285 (Book II opens at 265, pp. 265–266 carry no text; chapter 7, "Tides", to the reply of Nov. 4–6, 1966), with chapter 7's notes 1–4 (pp. 697) and the foot notes. P. 285 ends mid-sentence ("repeated his criticisms of the Manila"): the next reader starts at p. 286. Left unread: pp. 286–386 and their notes (chapters 7 (rest), 8, 9 and the start of what follows).
+
+Of pp. 207–264: notes 3, 4, 5 and 6 of chapter 6 (pp. 215, 217, 220) and the Gallup foot note of p. 237 are registered. The other pages `notes-coverage` lists between 187 and 264 (216, 224–227, 230, 233, 236, 239, 244, 250, 253, 258, 261–264) show no note marker in the text layer; p. 252's foot notes name no source. P. 187 is outside these runs; pp. 395–398 and 696 were not read.
+
+### Cites (C29)
+
+The card had no calendar cite on pp. 267–285 before this run.
+
+### Differences noted (written as Checks)
+
+| p. | entry | difference |
+|---|---|---|
+| 269 | cal.1961-03-28.defense | a 1961 decision to build five thousand Minuteman missiles |
+| 273 | cal.1964-05-12.elections-1964 | Goldwater 49.5 and Nixon 31.5 percent, against the canvass |
+| 280 | cal.1966-04-10.opinion | Gallup "by mid-1966", Nixon almost two to one over Lodge: no such poll of that date found in the calendar |
+
+### Passed over
+
+The list: each page's dated statements set against the calendar by search; the rows are what is outside the span.
+
+| p. | date | unit | ground |
+|---|---|---|---|
+| 268 | 1978 (RN) | the memoirs' words on the Great Society and on permissiveness in the sixties | outside the span |
+| 267 n., 268 n., 279 n. | 1962; 1920–1972; 1966 | Wicker's preface note, the five tickets, Reagan's first office | outside the span (the author's 1991 notes on matters told elsewhere) |
+
+The author's later judgments on pp. 271–85 are in the glosses of the entries concerned (C16).
+
+### Leads
+
+- Calendar, cal.1966-04-10.opinion: Wicker, 280, Gallup "by mid-1966" (Nixon to Lodge almost two to one). Look: [[w.gallup-poll]], III, mid-1966.
+- Calendar, cal.1966-10.vietnam-asian-trip-4: the papers that called the communiqué "surrender on the installment plan". Look: the press of Oct. 26–31, 1966.
+- Sources: Wicker's letter from "Fred" and interview notes; not held.
+
+### Pp. 286–306
+
+Read: printed 286–306, to the foot of p. 306 (mid-sentence, "dividing a Demo-"), with the foot notes and chapter 8's notes 1–2. **Left: pp. 307–386 and their notes (chapter 8 from p. 307 to p. 335; chapter 9 opens at p. 336).** The next reader starts at p. 307.
+
+The add-words first refused (held) were merged after the patch; the letter maps of cal.1964-01-09.elections-1964-2, cal.1966-05.republican-party and cal.1966-11-06.elections-1966-2 were converted to numbered parts by hand. At the merge the casualties of Tet, the remarks of Cronkite and Stennis, McCarthy's reception in late 1967 and the weekend forecast in New Hampshire went into entries of their own; the author's judgments went into glosses.
+
+No entry dated by a year or month alone where the thing is told already: the first reader's cal.1963.elections-1964-5, cal.1964.elections-1964-10 and cal.1966-10.vietnam-asian-trip-4 are taken out of the patch and put as words or gloss on cal.1963-05-02.elections-1964, cal.1963-11-23.elections-1964-3, cal.1964-01-09.elections-1964-2 and cal.1966-10-24.vietnam-asian-trip. Month entries kept: cal.1967-12.elections-1968-14 (the page: late December) and cal.1968-02.elections-1968-6 (after Tet's news, before the column that quoted McCarthy, not found).
+
+Johnson's "10 percent" words (p. 291, "in 1966") are in the news conference of July 20, 1966 (1966 Pub. Papers 746, read at govinfo), and are on cal.1966-07-20.vietnam-prisoners.
+
+### Differences noted
+
+| p. | entry | difference |
+|---|---|---|
+| 295 | cal.1964-07-31.robert-kennedy | Potter of the *Baltimore Sun* at the lunch, not Folliard |
+| 295 | cal.1967-08-17.vietnam-commitments | Katzenbach's testimony dated to November |
+| 298 | cal.1967-09.opinion | Romney's Harris fall given as sixteen points |
+| 301 | cal.1967-12.elections-1968-9 | the Palm Beach conference dated to October |
+| 302 | cal.1968-02-28.elections-1968 | Romney's withdrawal dated Feb. 29 |
+| 303 | cal.1968-02-08.robert-kennedy | the speech dated Feb. 9 |
+| 289 | cal.1968-08-20.soviet-union-czechoslovakia-3 | Johnson due to fly to Moscow the day of the invasion |
+
+### Passed over, pp. 286–306
+
+The list: each page set again beside the lines written from it.
+
+| p. | date | unit | ground |
+|---|---|---|---|
+| 286 | 1958 | Nixon's use of optimism in 1958 | outside the span |
+| 289 | the 1950s | the college life of the fifties | outside the span |
+| 292 | 1958 | Wallace's vow after his first race for Governor | outside the span |
+| 295 | 1884, 1948 | Blaine and Arthur; the move to dump Truman | outside the span |
+| 304 | 1954 | Nixon's goal of military victory since 1954 | outside the span |
+
+### Leads, pp. 286–306
+
+- Calendar, cal.1968.elections-1968-wallace-70: Wallace told Wicker that his success owed much to "the uses of defiance" (p. 292, "once", undated). Look: Wicker's columns on Wallace.
+- Calendar, cal.1968-02.elections-1968-6: Wicker's account of the Concord session with McCarthy ("pats of butter on a red-hot griddle", p. 300). Look: *New York Times*, early Feb. 1968.
+- Sources: William H. Chafe, *The Unfinished Journey* (1986), not held; no card.

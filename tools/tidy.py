@@ -12,7 +12,7 @@ STYLE
     the words instead, patchcheck.py, STYLE 22).
  2. A new pass, or one whose rules have changed, goes in APART until a sample of what it changes has been read; then in
     PASSES, with the sample's error rate in notes/toolkit-2026-12-30.md. APART runs only by --only.
- 3. What a pass changed is counted by the calendar's files (their bytes before and after) and by lines, so that a pass
+ 3. What a pass changed is counted by the files of lists/, works/ and sources/ (their bytes before and after) and by lines, so that a pass
     need not say. A pass that fails is reported and the rest go on; the exit code is then 2.
  4. The order: the text's form first (forms, dashes, titles), then what is read from the text (laws, names, places). The
     first three are made as an entry is written, too (citeform.py, STYLE 2); here they reach the other lists, the cards,
@@ -40,9 +40,12 @@ APART = [                                   # STYLE 2
 ]
 
 
+WRITTEN = (("lists", "*"), ("works",), ("sources",))          # where the passes write (STYLE 3)
+
+
 def state():
     out = {}
-    for f in glob.glob(os.path.join(ROOT, "lists", "cal", "*.yaml")) + glob.glob(os.path.join(ROOT, "sources", "*.yaml")):
+    for f in [f for at in WRITTEN for f in glob.glob(os.path.join(ROOT, *at, "*.yaml"))]:
         with open(f, "rb") as h:
             b = h.read()
         out[f] = (hashlib.sha1(b).digest(), {hash(x) for x in b.split(b"\n")})
