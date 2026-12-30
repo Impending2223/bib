@@ -7561,3 +7561,17 @@ Each awaits a source that gives its time; the book gives none.
 
 - cal.1962-01-19.iran-6, cal.1962-01-19.foreign-aid: the Lot 70 D 265 record of the NSC Standing Group of Jan. 19 (FRUS 1961-63, XVII, doc. 169; IX, doc. 130); not read.
 - cal.1962-01-03.vietnam-2: Thompson's letter of Jan. 3 to Taylor (NDU, Taylor Papers) and CM-491-62 (FRUS 1961-63, II, docs. 27, 28); not read.
+
+## FRUS reading list 1965-02, part 6 (frus-1965-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-6-sonnet.md)
+
+- XVIII, doc. 155, Rusk's memorandum to Johnson of Feb. 19 (doc. 153 n.2), not on the list: for [[cal.1965-02-18.middle-east]].
+- *Public Papers* 1965, book II, p. 715 n.: the SST appropriation of Oct. 31, 1965 (P.L. 89-309); the calendar has no entry on supersonic transport for October-November 1965.
+- IX, doc. 165 n.6 prints the writer of the Feb. 2 letter to Miller as "Buddy"; the original would settle whether it is Bundy ([[cal.1965-02-02.trade]]).
+- XXXIV, doc. 324 n.2: London's telegram 3370 of Jan. 20 sets out the Foreign Office position, not given there.
+- XXII, doc. 69: the Iranian Ambassador the Shah decides to discharge is not named ([[cal.1965-02-13.iran]]).
+
+## FRUS reading list 1965-02, part 7 (frus-1965-02-7, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-7-sonnet.md)
+
+- XXV, doc. 88: the day of Zhou Enlai's visit to Trombay, which Bhabha places only "some years ago" (Zhou's chronology, the Indian press); the unnamed Indonesian at the Bombay plutonium plant's opening ([[cal.1965-02-22.india-5]]).
+- II, doc. 144: China's ambassador in Paris is given by office only; taken as Huang Zhen ([[cal.1965-02-13.vietnam-diplomacy-2]]).
+- Unprinted records the footnotes cite (witnesses): McNamara to Healey on the F-111 ([[cal.1965-02-11.britain-2]]); the State circulars of Feb. 7, 8 and 11 on Vietnam.
