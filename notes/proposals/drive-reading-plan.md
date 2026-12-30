@@ -349,7 +349,7 @@ The Czechoslovak reports of Radio Free Europe's *Background Reports* (card `w.rf
 - Stage 1, histories and studies, readers 1 to 29: Never Had It So Good: A History of Britain (1 to 14); White Heat: A History of Britain in the (15 to 29).
 - Stage 2, lives, memoirs and diaries, readers 30 to 112: The Labour Government, 1964–1970: A Personal (30 to 42); The Cecil King Diary 1965–1970 (43 to 45); The Diaries of a Cabinet Minister, vol. 1: (46 to 51); The Diaries of a Cabinet Minister, vol. 2: (52 to 57); The Diaries of a Cabinet Minister, vol. 3: (58 to 64); The Castle Diaries 1964–70 (65 to 70); Out of the Wilderness: Diaries 1963–67 (71 to 75); Office Without Power: Diaries 1968–72 (76 to 79); Harold Wilson (80 to 92); Wilson: The Authorised Life of Lord Wilson of (93 to 102); Years of Hope: Diaries, Letters and Papers (103 to 106); The Macmillan Diaries: Prime Minister and [remainder] (107 to 112).
 
-Read beside these, online: Hansard, both Houses, to 2005, on the historic site (api.parliament.uk/historic-hansard). The current site, hansard.parliament.uk, refuses this session, so it is not used. Macmillan's diaries and the three volumes of Crossman's diaries are on the Drive and are rows above.
+Read beside these, online: Hansard, both Houses, to 2005, on the historic site (api.parliament.uk/historic-hansard; cards `w.hansard-commons-5th-series` and `w.hansard-lords-5th-series`). The current site, hansard.parliament.uk, refuses this session, so it is not used. Macmillan's diaries and the three volumes of Crossman's diaries are on the Drive and are rows above.
 
 #### To procure (the owner's)
 
@@ -366,7 +366,7 @@ Read beside these, on the Drive: the *Documents diplomatiques français* volumes
 
 #### To procure (the owner's)
 
-*L'Année politique, économique, sociale et diplomatique en France*, the annual chronicle of each year (no card yet, and no copy the series has found); the *Journal officiel*, the debates of the Assemblée nationale (the periodicals note says they are free online; the Assemblée's main site answers, but its archive site, archives.assemblee-nationale.fr, does not, and Légifrance refuses, 403); and *Le Monde* (card `w.le-monde`; its archive refuses this session, 402). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+*L'Année politique, économique, sociale et diplomatique en France*, the annual chronicle of each year (card `w.annee-politique`; no copy the series has found); the *Journal officiel*, the debates of the Assemblée nationale (card `w.journal-officiel-debats-assemblee-nationale`; the periodicals note says they are free online; the Assemblée's main site answers, but its archive site, archives.assemblee-nationale.fr, does not, and Légifrance refuses, 403); and *Le Monde* (card `w.le-monde`; its archive refuses this session, 402). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W3. Berlin, Germany and Western Europe
 
@@ -377,14 +377,14 @@ Read beside these, on the Drive: the *Documents diplomatiques français* volumes
 - Stage 4, lives, memoirs and diaries, readers 131 to 142: Adenauer Bd: 2: Der Staatsmann : 1952 - 1967 (131 to 142).
 
 Read beside these, online (each address tried Dec. 20):
-- The Bundestag's verbatim record, the *Stenographische Berichte*, at dserver.bundestag.de, one PDF a sitting with a text layer (btp/03/03100.pdf, 04/04100.pdf and 05/05100.pdf all answer). The card `w.bundestag-stenographische-berichte-4-wahlperiode` covers the fourth term, 1961 to 1965. The third term, 1957 to 1961, and the fifth, 1965 to 1969, are at the same site and have no card.
+- The Bundestag's verbatim record, the *Stenographische Berichte*, at dserver.bundestag.de, one PDF a sitting with a text layer (btp/03/03100.pdf, 04/04100.pdf and 05/05100.pdf all answer). The card `w.bundestag-stenographische-berichte-4-wahlperiode` covers the fourth term, 1961 to 1965. The third term, 1957 to 1961, and the fifth, 1965 to 1969, are at the same site (cards `w.bundestag-stenographische-berichte-3-wahlperiode` and `-5-wahlperiode`).
 - The Federal Cabinet's minutes, the *Kabinettsprotokolle* (card `w.kabinettsprotokolle` and a card a year, `-1960` to `-1969`). The series has read sittings of 1962 and 1963 from them (the runs kabinett-1962, kabinett-1963 and german-cabinet-1963), so they are on hand. The edition's front page is a script page that a plain fetch cannot read. The list of a year's sittings, with each sitting's id and date, comes from `https://kapro-api.bundesarchiv.de/exist/apps/kabinettsprotokolle-API/api/minutes?volume=vol_15_1962&range=60&page=1` (the volumes `vol_13_1960` to `vol_22_1969` all answer), and a sitting is the PDF `https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/<id>.pdf`, minutes and notes on a text layer. The sources/access.yaml entry for it (partial, "API not found") is out of date.
-- The Italian Chamber's *Atti parlamentari*, the Discussioni (the verbatim sittings): legislature.camera.it/_dati/leg03/lavori/stenografici/sedNNNN/sedNNNN.pdf, and the same with leg04 and leg05 (the third legislature, 1958 to 1963; the fourth, 1963 to 1968; the fifth from 1968). A PDF a sitting with a text layer; no card. Italy has no batch of its own, and W3 is Western Europe, so it stands here.
+- The Italian Chamber's *Atti parlamentari*, the Discussioni (the verbatim sittings): legislature.camera.it/_dati/leg03/lavori/stenografici/sedNNNN/sedNNNN.pdf, and the same with leg04 and leg05 (the third legislature, 1958 to 1963; the fourth, 1963 to 1968; the fifth from 1968). A PDF a sitting with a text layer; card `w.atti-parlamentari-camera-discussioni`. Italy has no batch of its own, and W3 is Western Europe, so it stands here.
 - *Der Spiegel*'s year pages (spiegel.de/spiegel/print/index-1962.html and the issue pages) answer, but the page a plain fetch gets lists no 1962 articles, and no article of the 1960s was reached. So it is not on hand until one article is read; it is filed here (card `w.der-spiegel`), with the German press and not with P1, which holds the books on the press, CQ Weekly and the American magazines. Read on the Drive, already in Stage 2 above: the AAPD.
 
 #### To procure (the owner's)
 
-*Das Parlament*, the weekly of the Bundestag's debates, from the Federal Agency for Civic Education (no copy tested); *Europa-Archiv*, the German foreign-policy documents, twice a month (no copy tested); *Archiv der Gegenwart*, the German twin of Keesing's, which the access file marks dead-end (the owner's ruling 64 on Keesing's applies); the Istituto Cattaneo's political yearbook for Italy, from about 1963 (no card, no copy tested); and the Italian Senate's *Atti parlamentari* (senato.it gives a script check this session). The *Documenti diplomatici italiani* are not listed: the published volumes end in 1953 (the Italian Wikipedia page on the series), so none reaches the 1960s. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+*Das Parlament*, the weekly of the Bundestag's debates (card `w.das-parlament`; no copy tested); *Europa-Archiv*, the German foreign-policy documents, twice a month (card `w.europa-archiv`; no copy tested); *Archiv der Gegenwart*, the German twin of Keesing's, which the access file marks dead-end (the owner's ruling 64 on Keesing's applies); the Istituto Cattaneo's political yearbook for Italy, from about 1963 (no card, no copy tested); and the Italian Senate's *Atti parlamentari* (senato.it gives a script check this session). The *Documenti diplomatici italiani* are not listed: the published volumes end in 1953 (the Italian Wikipedia page on the series), so none reaches the 1960s. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W4. Cuba, the missile crisis and Latin America
 
@@ -394,7 +394,7 @@ Read beside these, online (each address tried Dec. 20):
 
 #### To procure (the owner's)
 
-*Hispanic American Report* (Stanford, monthly to 1964) and *Latin America* (London, weekly from 1967): no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+*Hispanic American Report* (Stanford, monthly to 1964; card `w.hispanic-american-report`) and *Latin America* (London, weekly from 1967; no card yet): no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W5. Africa
 
@@ -404,7 +404,7 @@ Read beside these, online (each address tried Dec. 20):
 
 #### To procure (the owner's)
 
-*Africa Research Bulletin* (Exeter, monthly from 1964; each item is sourced to a named paper or broadcast) and *Africa Report*: no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+*Africa Research Bulletin* (Exeter, monthly from 1964; each item is sourced to a named paper or broadcast) and *Africa Report* (cards `w.africa-research-bulletin` and `w.africa-report`): no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W6. The Middle East
 
@@ -414,7 +414,7 @@ Read beside these, online (each address tried Dec. 20):
 
 #### To procure (the owner's)
 
-*Middle East Record* (Tel Aviv; the volumes for 1960, 1961 and 1967 to 1970 are to be checked) and the quarterly chronology of the *Middle East Journal*: no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+*Middle East Record* (Tel Aviv; the volumes for 1960, 1961 and 1967 to 1970; card `w.middle-east-record`) and the quarterly chronology of the *Middle East Journal*: no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W7. Korea, Japan and South Asia
 
@@ -423,11 +423,11 @@ Read beside these, online (each address tried Dec. 20):
 - Stage 2, histories and studies, readers 36 to 70: Protest in Tokyo: The Security Treaty Crisis (36 to 42); Pyongyang Between Peking and Moscow: North [remainder] (43 to 46); Kim Il Sung in the Khrushchev Era: (47 to 52); Nation Building in South Korea: Koreans, (53 to 57); The Park Chung Hee Era: The Transformation of (58 to 70).
 - Stage 3, lives, memoirs and diaries, readers 71 to 80: Ambassador's Journal: A Personal Account of (71 to 80).
 
-Read beside these, online: the Japanese Diet's minutes, the *Kokkai kaigiroku* of the National Diet Library (kokkai.ndl.go.jp; the meeting list answers, tried Dec. 20 for June 1960 and it gave 49 records; no card): every sitting of both Houses and of their committees since 1947, in full text.
+Read beside these, online: the Japanese Diet's minutes, the *Kokkai kaigiroku* of the National Diet Library (kokkai.ndl.go.jp; the meeting list answers, tried Dec. 20 for June 1960 and it gave 49 records; card `w.kokkai-kaigiroku`): every sitting of both Houses and of their committees since 1947, in full text.
 
 #### To procure (the owner's)
 
-For Japan: the Foreign Ministry's *Diplomatic Bluebook* (*Waga gaikō no kinkyō*; the Ministry's site refuses this session, and the National Diet Library's digital collections answer but their holdings are not tested); the *Asahi nenkan*, by subscription; and *Japan Quarterly*. For India: the Lok Sabha's and the Rajya Sabha's debates (the Parliament's library does not answer this session); the Ministry of External Affairs' monthly *Foreign Affairs Record*; the *Economic Weekly* (to 1965) and the *Economic and Political Weekly* (from 1966); Nehru's fortnightly *Letters to Chief Ministers* (to 1964); the *Selected Works of Jawaharlal Nehru*, second series (card `w.selected-works-of-jawaharlal`; whether it reaches 1964 is to be checked); and *Asian Recorder*. For both countries and Korea: *Asian Survey*'s yearly reviews ("Japan in 1964", "India in 1962", "Korea in 1961" and so on), which go to this batch by country, as the other countries' go to A6 and V1; the University of California Press site gives 403 and JSTOR a script check this session. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+For Japan: the Foreign Ministry's *Diplomatic Bluebook* (*Waga gaikō no kinkyō*; the Ministry's site refuses this session, and the National Diet Library's digital collections answer but their holdings are not tested); the *Asahi nenkan*, by subscription; and *Japan Quarterly*. For India: the Lok Sabha's and the Rajya Sabha's debates (the Parliament's library does not answer this session); the Ministry of External Affairs' monthly *Foreign Affairs Record*; the *Economic Weekly* (to 1965) and the *Economic and Political Weekly* (from 1966); Nehru's fortnightly *Letters to Chief Ministers* (to 1964); the *Selected Works of Jawaharlal Nehru*, second series (card `w.selected-works-of-jawaharlal`; whether it reaches 1964 is to be checked); and *Asian Recorder*. For both countries and Korea: *Asian Survey*'s yearly reviews ("Japan in 1964", "India in 1962", "Korea in 1961" and so on), which go to this batch by country, as the other countries' go to A6 and V1; the University of California Press site gives 403 and JSTOR a script check this session. The list is put to the owner when this batch is called, and nothing in this batch waits on it. Cards made for these: `w.waga-gaiko-no-kinkyo`, `w.asahi-nenkan`, `w.japan-quarterly`, `w.lok-sabha-debates`, `w.foreign-affairs-record`, `w.economic-weekly`, `w.economic-and-political-weekly`, `w.asian-recorder` and `w.asian-survey`; none yet for the Rajya Sabha's debates.
 
 ### P1. The press and the periodicals (read by date)
 
@@ -437,14 +437,16 @@ For Japan: the Foreign Ministry's *Diplomatic Bluebook* (*Waga gaikō no kinkyō
 - Stage 3, lives, memoirs and diaries, readers 32 to 37: Confessions of a muckraker : the inside story (32 to 37).
 - Added Dec. 21: the Stanford folder's newspapers and *Facts on File* of 1960-70 (3,281 files, scans; ProQuest's papers, the London *Times*), read by date, once they are downloaded and listed by paper (`notes/stanford-folder/README.md`). The counts above do not include them.
 
+Read beside these, each by date, as press of record, each in its turn (the owner, Dec. 6): the *Far Eastern Economic Review* (card `w.far-eastern-economic-review`; no copy tested), *China News Analysis* (card `w.china-news-analysis`; one issue of 1960 is on the Drive), the *Current Digest of the Soviet Press* (card `w.current-digest-of-the-soviet-press`; no copy tested), the Radio Free Europe research reports (card `w.rfe-background-reports`; see A1) and *Peking Review* (card `w.peking-review`; massline.org, every issue from 1958).
+
 ### P2. Daily translations and bulletins (proposed Dec. 17; read by date, beside P1)
 
-This batch is proposed in `notes/proposals/drive-additions-2026-12-17.md` and is in the Drive reading plan's data file (`drive-reading-plan.tsv`, 96 rows) but not in the table above, which was last counted before it. It holds two things from the Drive, each read by date, as P1 is: 76 rows of the *FBIS Daily Report* (81 ZIPs, 1960 to 1962; card `w.fbis-daily-report`), each ZIP a few days' issues in page texts (46 to 962 page files a ZIP), eight of the 1961 ones the supplement on the 22d Congress of the CPSU; and 20 daily issues of the CIA's *Central Intelligence Bulletin* of January 1960 (20 rows, one PDF each; no card yet). It would add the foreign governments' public word by the day (Hanoi, Peking, Moscow and others) for 1960 to 1962.
+This batch is proposed in `notes/proposals/drive-additions-2026-12-17.md` and is in the Drive reading plan's data file (`drive-reading-plan.tsv`, 96 rows) but not in the table above, which was last counted before it. It holds two things from the Drive, each read by date, as P1 is: 76 rows of the *FBIS Daily Report* (81 ZIPs, 1960 to 1962; card `w.fbis-daily-report`), each ZIP a few days' issues in page texts (46 to 962 page files a ZIP), eight of the 1961 ones the supplement on the 22d Congress of the CPSU; and 20 daily issues of the CIA's *Central Intelligence Bulletin* of January 1960 (20 rows, one PDF each; card `w.central-intelligence-bulletin`). It would add the foreign governments' public word by the day (Hanoi, Peking, Moscow and others) for 1960 to 1962.
 - Added Dec. 21: the Stanford folder's 35 FBIS files of 1960-70 (51 pages, scans without text), read by date with the bulletins; zip in the Drive (`notes/stanford-folder/README.md`).
 
 #### To procure (the owner's)
 
-The *FBIS Daily Report* volumes that are not on the Drive: single volumes are on HathiTrust, which gives 403 this session, and on Google Books, whose search feed answers but whose full-view downloads are not tested (the API gave 429); the full run is by subscription from Readex. The BBC's *Summary of World Broadcasts*: no copy found by the series. The other issues of the *Central Intelligence Bulletin*, which the CIA's reading room may hold (not tested). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+The *FBIS Daily Report* volumes that are not on the Drive: single volumes are on HathiTrust, which gives 403 this session, and on Google Books, whose search feed answers but whose full-view downloads are not tested (the API gave 429); the full run is by subscription from Readex. The BBC's *Summary of World Broadcasts* (card `w.summary-of-world-broadcasts`): no copy found by the series. The other issues of the *Central Intelligence Bulletin*, which the CIA's reading room may hold (not tested). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### O1. Oral histories (JFK and RFK libraries)
 

@@ -7495,3 +7495,10 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1960.elections-1960-nixon-61: Stewart Alsop, *Nixon and Rockefeller* (1960), 148-49, 192-97, not held; no card.
 - cal.1969-02-03.soviet-union: the President's Handwriting File, box 1, Feb. 3, 1969 (Nixon Records Center).
 - Sources: William Ewald, *Eisenhower the President* (1981), cited by Wicker's chapter at notes 9, 21, 22, 25, 36; no card.
+
+## FRUS documents of Jan. 5-6, 1962 (frus-1962-01-2; notes/book-checks/frus-1962-01-2-sonnet.md)
+
+- cal.1962-01-17.cuba: SNIE 80-62 itself, FRUS 1961-63, X, 706-709, not read.
+- cal.1962-01-09.vietnam-2: the Lemnitzer talking paper, *United States-Vietnam Relations, 1945-1967*, book 12, 428-439, not read; the day it was written is not given.
+- cal.1962-01-05.berlin-and-vienna-11: memorandum of the Rusk-Ormsby Gore talk, Central Files 762.00/1-562, not read.
+- cal.1962-01-06.laos-9: McCone's memorandum for the record, DCI-McCone Files, not read.

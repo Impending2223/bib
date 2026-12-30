@@ -1,6 +1,6 @@
 # AAPD 1962 and DDF 1962: where the reading stopped (Dec. 24, 2026)
 
-The tenth session read these three volumes by run, first the chief documents (order 1), then the rest (order 2). It stopped on the owner's word of Dec. 23 to pace the work. Everything read has been reread, merged and checked. The rest needs the owner's word.
+The tenth session read these three volumes by run, first the chief documents (order 1), then the rest (order 2). It stopped on the owner's word of Dec. 23 to pace the work. Everything read has been reread, merged and checked. On the owner's word of Dec. 29 the rest is being read (r37 with r36); this note is rewritten when it is done.
 
 | Volume | Read and merged | Not read |
 |---|---|---|

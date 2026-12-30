@@ -30,7 +30,7 @@ STYLE:
     (th-cal1961); the index's list of threads, th, its lines cal.thread.<slug>.
  4. At each seam, muted, in sans: at the head of a part's first day, "‹ Dec. 31, 1960, in Cal. 1960"; at the foot of
     the part before's last, "Jan. 1, 1961, in Cal. 1961 ›", by the parts' abbr and their dated sections' first and last
-    days (seam: 1969's last, Jan. 20, and the primaries' first, Mar. 1, 1972).
+    days (seam: 1969's last, Jan. 20, and the primaries' first, Jan. 1, 1972).
  5. On a part's page a link to an anchor that lives in another part goes to that page; on every other page, a link to
     any part's page, to the index or to an old part's page (cal.html#X, cal63.html#X) goes to the page that holds X
     (route): by the data's anchors (entries, days, sections and their old ids), and, in a build that has built the
