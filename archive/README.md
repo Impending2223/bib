@@ -59,7 +59,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R23 | C19 [9e06] |
 | R26, R26a | C20 [89b9]; `notes/guide/reading.md`, "The press" |
 | R26b | C10 [956b]; `notes/guide/reading.md`, "*Renmin ribao*" |
-| R28 | C21 [4242]; `notes/guide/reading.md`, "The records" |
+| R28 | C21 [34cf]; `notes/guide/reading.md`, "The records" |
 | R29, R53 (cards) | C22 [86a4] |
 | R30 | C23 [47b0] |
 | R31 | C24 [28c5] |
