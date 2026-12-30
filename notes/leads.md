@@ -7637,3 +7637,12 @@ Each awaits a source that gives its time; the book gives none.
 - XXVIII 81: 1 1/2 lines not declassified in the Harriman and McCone exchange: cal.1964-06-07.laos-10.
 - XXIX pt. 1, 17: McNamara's "decide now" in Rusk's draft against his wish of June 5 to put the matter off (n.4): cal.1964-06-08.korea.
 - XXXII 7 and 8: a name withheld (the first attaché with Reid); no record of Mann's meeting with Bonilla of June 8: cal.1964-06-07.latin-america-dominican-republic, cal.1964-06-06.latin-america-dominican-republic-3.
+
+## FRUS June 11-12, 1964 (frus-1964-06-5, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-5-sonnet.md)
+
+- XXVIII 92 n.2: Deptel 1158 ("Document 84"), which Unger drew on, has neither day nor content in this copy: read doc. 84. cal.1964-06-11.laos.
+- XV 52 n.2: extracts of the Soviet-East German communiqué, Documents on Germany, 1944-1985, 872-875; n.3: the U.S. statement, American Foreign Policy: Current Documents, 1964, 536. cal.1964-06-12.berlin-and-vienna.
+- XXII 42: the day of the UCLA ceremony and the Los Angeles demonstrations, cal.1964-06-12.iran-2; the two earlier Washington meetings on air defense are likely those of docs. 39-40.
+- IX 223: who "Buddy" was (cf. the Apr. 16 and May 12 entries) and who D. Walker was: cal.1964-06-12.textiles-and-fibers.
+- XXXI 16: who "Jack", to be hounded for a date, was: cal.1964-06-11.latin-america-3.
+- Names: Jorge E. Illueca (jorge-e-illueca) is likely the "Illueca" of 1960 (mr-illueca); one man under two keys.

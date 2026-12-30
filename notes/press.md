@@ -254,3 +254,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-04 | (Santo Domingo papers, not named) | front page | Reid Cabral on Alliance-financed roads, ports and hospitals | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
 1964-06-04 and 06-05 | (Santo Domingo papers, not named) | stories | a "subversive group" discovered within the police | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
 1964-06 (by June 5) | *New York Times* | editorial | approving the Dominican government's handling of the taxi strike | FRUS 1964-68, XXXII, doc. 6 | frus-1964-06-2
+1964-06-12 | *New York Times* | news report | on the Soviet-East German treaty, that morning, cited by Westrick (perhaps on whether it is a peace treaty) | FRUS 1964-68, XV, doc. 52 (not read in the paper) | frus-1964-06-5
